@@ -1,0 +1,64 @@
+[[Fichier:Entrer dans ruines.png|center]]
+
+Les [[:Catégorie:Ruines|Ruines]], ce qui inclue le [[Temple des devs]], est un mode de jeux de 650km où le joueur avance dans un labyrinthe pour trouver des objets rares (Livres, équipement ou ressources spécials,...). Plusieurs fois, les joueurs font face à des choix et des actions uniques pour les permettre d'avancer dans les ruines.
+
+Les ruines sont composées de salles, si l'ordre de ses salles dans le parcours du joueur sont aléatoires, les salles elles-mêmes sont toujours identiques.
+
+==Mécanismes de jeu des ruines==
+===Entrer dans les ruines===
+[[Image:Entrer_dans_les_ruines.gif|center]]
+Chaque île possède leur propre ruine mais pour y entrer il faut attendre leur ouverture. L'ouverture d'une ruine est un évènement annoncé par les administrateurs du jeu et ne dure que quelques jours.
+
+Pour entrer, il suffit de se rendre sur le terrain Ruine d'une île lorsque l'ouverture des Ruines pour cette île est annoncée et d'effectuer l'action Entrer dans les ruines qui demande 90% d'Énergie.
+
+===Se déplacer===
+Une fois dans les ruines, aucune énergie n'est perdue (sauf pour une action dans la salle de l'armoire aux lions : -15%), jusqu'à ce qu'on en ressorte.
+
+Le joueur se déplace dans le labyrinthe des ruines en en allant de salles en salles. Chaque salle proprose une action spéciales selon les choix du joueurs ou ses statistiques il peut passer à un autre salle ou perdre et sortir des ruines.
+
+<center>[[Image:Aller_à_gauche.gif]][[Image:Aller_tout_droit.gif]][[Image:Aller_à_droite.gif]]</center>
+Certaines salles offrent juste pour actions de choisir une direction pour continuer entre tout droit, à gauche ou à droite (les trois directions ne sont pas toujours proposées et parfois ce sera seulement une ou deux).
+
+[[Image:Sortir_des_ruines.gif|center]]
+Chaque salles offrent la possibilité de sortir des ruines avec l'action Sortir des ruines. Ceux-ci est aussi pratique lorsque le joueur tombe sur une salle cul-de-sacs où il n'y a plus de direction possible à part sortir des ruines.
+
+==Plan des ruines==
+Chaque ruine est composée de 81 cases que ce soit pour des salles ou des raccourcis. Cependant contrairement à lorsqu'ils se déplacent sur les îles, les joueurs n'ont pas de cartes pour se repérer.
+
+===Organisations des salles===
+
+[[Image:Plan des ruines de Shaolan.png|thumb|Exemple de plan de ruines]]
+:Voir la [[Salles des ruines|Liste des salles]]
+
+Le plan des salles diffère selon les ruines (les ruines de Shaolan n'ont pas le même ordre de salles que les ruines d'Inhao par exemple), mais pour une même ruine le plan reste le même.
+
+Les salles sont divisées en sept catégories et chaque catégorie comporte une dizaine de salles environ. Au final, sur le plan d'une ruine, la catégorie des salles ne change pas mais la salle elle-même change aléatoirement parmi les salles incluses dans cette même catégorie.
+
+Certains salles sont dîtes invariables (ou fixes). Il s'agit d'une huitième catégorie de salles, dont les salles sont déterminées à l'avance et ne changent pas. Ces salles sont généralement pour faire avancer une quête, recevoir une récompense à la fin des ruines, ...
+
+===Catégories des salles===
+Les catégories de salles sont nommées après des personnages populaires dans l'animation :
+* [https://fr.wikipedia.org/wiki/Les_Bisounours_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation) Bisounours]
+* [https://fr.wikipedia.org/wiki/Candy_Candy Candy]
+* Esteban (de [https://fr.wikipedia.org/wiki/Les_Myst%C3%A9rieuses_Cit%C3%A9s_d%27or_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation,_1982) "Les Mystérieuses Cités d'or"])
+* [https://fr.wikipedia.org/wiki/Inspecteur_Gadget_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation,_1983) Inspecteur Gadget]
+* [https://fr.wikipedia.org/wiki/Ulysse_31 Ulysse 31]
+* Son Gokû (de "[https://fr.wikipedia.org/wiki/Dragon_Ball_Z Dragon Ball Z]")
+* [https://fr.wikipedia.org/wiki/Ken_le_Survivant Ken le survivant]
+
+Étant donné que les catégories des salles qui apparaissent plus tôt dans la progression dans les ruines sont nommées après des personnages plus enfantin et mignon (Bisounours, Candy), alors que les catégories qui apparaissent plus tard sont des personnages de combattants (Son Gôku et Ken le Survivant). On peut conclure que les personnages choisis pour représenter une catégorie ont un niveau de combat qui suit la difficulté des salles.
+
+==Trivia==
+*Les Ruines étaient déjà présentes dans la [[650km#Lancement|V1]] de 650km, surtout sous la forme de labyrinthe. Le concept disparu avec le lancement de la [[650km#Version_2|V2]] avant de revenir le 23 juillet 2008 <ref>https://www.jeuxonline.info/actualite/19272/ruines-nouveau-ouvertes</ref> avec des événements scénarisés.
+[[Fichier:Plaque-ruine.jpg|vignette|Énigme pour l'ouverture des Ruines]]
+* Pour célébrer l'ouverture des premières Ruines, [[Omegames]] partagea une énigme aux joueurs sur le forum. Les joueurs devaient déchiffrer un texte écrit en symboles. Ce texte : ''"Ici les anciens ont emprisonné les parleurs. Seul le vaillant pourra y entrer. La divine lumière de la nuit ouvrira le passage pour le vaillant. Garde à vos nuits qui seront tourmentées par la voix des parleurs. Le dormeur tranquille passera son chemin."''
+
+* La communauté de joueur a déterminé des noms pour les ruines, même si non-officiels ces noms furent soutenus par les administrateurs:
+**[[Ruines de Shaolan]] : Marae Huna ("Temple secret" en Maori)
+**[[Ruines de Inaho]] : Dédale d'Omphalos (Référence à la [https://fr.wikipedia.org/wiki/Omphalos pierre qu'avala le dieu grec Cronos])
+**[[Ruines de Mokona]] : La crypte du Krak
+**[[Ruines de Karaho]] : Karakula
+
+==Sources==
+[[Catégorie:Ruines]]
+[[Catégorie:Terrain]]

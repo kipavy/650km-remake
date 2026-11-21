@@ -1,0 +1,207 @@
+[[Image:Cueillir des plantes.gif|Action Cueillir des plantes|vignette]]
+Les ressources végétales sont pour la majorité des cas, des plantes et des fleurs médicinales et permettent donc la fabrication de médicament. 
+On peut les obtenir avec l'action Cueillir des plantes ou lors de certaines actions dans les ruines (sauf les algues gluantes et les amanites phalloïdes).
+
+==Inclus dans les sacs de plantes==
+Ces plantes sont incluses dans le [[Fichier:Sac de plantes.gif|30px|link=Artefacts de ressource#Sac de plantes]] [[Artefacts de ressource#Sac de plantes|Sac de plantes]].
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Pour fabriquer
+!Location
+|-
+|[[Image:Agripaume.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Agripaume</h3>
+Pousse près des ruines ou des chemins jusqu'à 1 000 mètres.
+Propriétés : antispasmodique, cicatrisante, expectorante, tonique.
+|[[Image:Anti diarrhée léger.gif|30px|link=Bidouilles de santé#Anti diarrhée léger]] [[Image:Baume de soins léger.gif|30px|link=Bidouilles de santé#Baume de soins léger]]
+|{{terrain|Lisière}}
+|-
+|[[Image:Bourrache.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Bourrache</h3>
+Pousse surtout dans des terrains incultes, décombres jusqu'à 1 800 mètres.
+Propriétés : dépurative, diurétique, laxative et sudorifique.
+|[[Image:Anti fièvre léger.gif|30px|link=Bidouilles de santé#Anti fièvre léger]]
+|{{terrain|Colline}}  {{terrain|Montagne}}
+|-
+|[[Image:Cynorrhodon.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Cynorrhodon</h3>
+Pousse en prairie et bois jusqu'à 1 600 mètres. Propriétés : antiseptique, astringent.
+|
+|{{terrain|Lisière}}
+|-
+|[[Image:Eucalyptus.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Eucalyptus</h3>
+Pousse dans des milieux méridionaux jusqu'à 1 000 mètres.
+Propriétés : antiseptique, astringent, fébrifuge, stimulant, bactéricide.
+|[[Image:Anti fièvre moyen.gif|30px|link=Bidouilles de santé#Anti fièvre moyen]]
+|{{terrain|Source}}
+|-
+|[[Image:Euphraise.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Euphraise</h3>
+Pousse dans les prairies, bruyères, clairières jusqu'à 3 000 mètres.
+Propriétés : analgésique, astringente, anti-inflammatoire.
+|[[Image:Anti rhume moyen.gif|30px|link=Bidouilles de santé#Anti rhume moyen]]
+|{{terrain|Plaine}} {{terrain|Clairière}}
+|-
+|[[Image:Houx.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Houx</h3>
+Pousse en sous-bois, forêt et clairière jusqu'à 2 000 mètres. Propriétés : antispasmodique, tonique, fébrifuge.
+|[[Image:Glu.gif|30px|link=Bidouilles de fixation#Glu]]
+|{{terrain|Jungle}} {{terrain|Lisière}} {{terrain|Forêt dense}}
+|-
+|[[Image:Joubarbe.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Joubarbe</h3>
+Pousse dans des ruines, rochers, jusqu'à 2 800 mètres. 
+Propriétés : antispasmodique, astringente, émolliente, vulnéraire.
+|[[Image:Anti diarrhée moyen.gif|30px|link=Bidouilles de santé#Anti diarrhée moyen]]  [[Image:Baume de soins moyen.gif|30px|link=Bidouilles de santé#Baume de soins moyen]]
+|{{terrain|Montagne}} {{terrain|Ruine}}
+|-
+|[[Image:Laiteron.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Laiteron</h3>
+Une plante à la fleur jaune assez commune autrement appelée herbe à lapin.
+|[[Image:Élastique.gif|30px|link=Bidouilles de fixation#Élastique]]
+|{{terrain|Plaine}}
+|-
+|[[Image:Lierre terrestre.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Lierre terrestre</h3>
+Pousse dans les bois, lisières jusqu'à 1 600 mètres.
+Propriétés : expectorant, antiseptique, diurétique.
+|[[Image:Anti rhume fort.gif|30px|link=Bidouilles de santé#Anti rhume fort]]
+|{{terrain|Jungle}} {{terrain|Forêt dense}}
+|-
+|[[Image:Millepertuis.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Millepertuis</h3>
+Pousse dans les ruines et lisières jusqu'à 1 600 mètres.
+Propriétés : cicatrisant, anti-inflammatoire, sédatif.
+|[[Image:Huile de soins forte.gif|30px|link=Bidouilles de santé#Huile de soins forte]][[Image:Statue de l'ancien de Karaho.gif|30px|link=Équipement du campement#Monument de Karaho]]
+|{{terrain|Clairière}}
+|-
+
+|[[Image:Myrte.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Myrte</h3>
+Vit en général dans les maquis, jungles ou garrigues jusqu'à 800 mètres.
+Propriétés : antiseptique, astringent.
+|[[Image:Anti rhume léger.gif|30px|link=Bidouilles de santé#Anti rhume léger]] [[Image:Anti bronchite léger.gif|30px|link=Bidouilles de santé#Anti bronchite léger]]
+|{{terrain|Plage}}
+|-
+
+|[[Image:Quintefeuille.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Quintefeuille</h3>
+Pousse dans les lisières et collines jusqu'à 1 700 mètres.
+Propriétés : dépurative, astringente et digestive.
+|[[Image:Anti fièvre fort.gif|30px|link=Bidouilles de santé#Anti fièvre fort]]
+|{{terrain|Colline}}
+|-
+|[[Image:Serpolet.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Serpolet</h3>
+Vit en général dans les lieux arides, jusqu'à 2 500 mètres.
+Propriétés : antiseptique, antispasmodique, carminatif, hémostatique.
+|
+|{{terrain|Désert}}  {{terrain|Désert aride}}
+|}
+
+==Non-inclus dans les sacs de plantes==
+Ces plantes sont excluses du [[Fichier:Sac de plantes.gif|30px|link=Artefacts de ressource#Sac de plantes]] [[Artefacts de ressource#Sac de plantes|Sac de plantes]].
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Pour fabriquer
+!Location
+|-
+|[[Image:Bétoine.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Bétoine</h3>
+Pousse surtout dans les sous-bois, clairières jusqu'à 1 700 mètres. Propriétés : astringente, expectorante, stomachique.
+|
+|{{terrain|Clairière}}
+|-
+|[[Image:Cerise.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Cerise</h3>
+Pousse près des sources d'eau ou dans les plaines jusqu'à 1 000 mètres. Propriétés : dépurative, anti-inflammatoire, laxative.
+|
+|{{terrain|Plaine}} {{terrain|Source}} {{terrain|Colline}} {{terrain|Lisière}}
+|-
+|[[Image:Coing.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Coing</h3>
+Pousse surtout dans les sous-bois, lisières jusqu'à 1 300 mètres. Propriétés : anti-diarrhéique, astringent.
+|
+|{{terrain|Lisière}}
+|-
+|[[Image:Guimauve.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Guimauve</h3>
+Pousse surtout dans les zones côtières, sources d'eau jusqu'à 300 mètres. Propriétés : béchique, émolliente.
+|[[Image:Anti abcès léger.gif|30px|link=Bidouilles de santé#Anti abcès léger]]
+|{{terrain|Plage}} {{terrain|Source}} {{terrain|Grotte}} {{terrain|Grotte humide}}
+|-
+|[[Image:Millet.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Millet</h3>
+Pousse surtout dans les marais, jusqu'à 300 mètres. Propriétés : diurétique, anti-laiteux.
+|[[Image:Pain pita.gif|30px|link=Bidouilles de cuisine#Pain pita]]
+|{{terrain|Marais}} {{terrain|Ruine}}
+|-
+|[[Image:Muget.gif|60px]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Muget</h3>
+Du muguet de mai, il symbolise le retour du bonheur. Haka en est très friand. Se nomme aussi Brin de muget dans le jeu.
+|
+|{{terrain|Clairière}} {{terrain|Jungle}}
+|-
+|[[Image:Noyer.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Noyer</h3>
+Pousse surtout dans les forêts denses, jusqu'à 700 mètres. Propriétés : antiseptique, tonique, vermifuge.
+|[[Image:Anti angine léger.gif|30px|link=Bidouilles de santé#Anti angine léger]][[Fichier:Bouteille d'huile.gif|30px|link=Bidouilles de cuisine#Bouteille d'huile]]
+|{{terrain|Jungle}} {{terrain|Forêt dense}}
+|-
+|[[Image:Salsepareille.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Salsepareille</h3>
+Pousse surtout près des ruines, jusqu'à 300 mètres. Propriétés : sudorifique, diurétique, dépurative.
+|[[Image:Anti asthme léger.gif|30px|link=Bidouilles de santé#Anti asthme léger]]
+|{{terrain|Ruine}}
+|-
+|[[Image:Saponaire.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Saponaire</h3>
+Pousse surtout dans les plaines, lisières, collines, jusqu'à 1 600 mètres. Propriétés : diurétique, cholérétique.
+|
+|{{terrain|Plaine}} {{terrain|Lisière}} {{terrain|Colline}}  {{terrain|Clairière}}
+|-
+|[[Image:Scabieuse succise.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Scabieuse succise</h3>
+Pousse surtout dans les marais, jusqu'à 2 000 mètres. Propriétés : expectorante, astringente, dépurative.
+|
+|{{terrain|Colline}}  {{terrain|Montagne}}
+|-
+|[[Image:Sureau noir.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Sureau noir</h3>
+Vit en général dans les lieux arides, jusqu'à 2 500 mètres.
+Propriétés : antiseptique, antispasmodique, carminatif, hémostatique.
+|
+|{{terrain|Lisière}}  {{terrain|Ruine}}
+|}
+
+==Evènements==
+Ces ressources végétales sont disponibles durant des quêtes et évènements. 
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Pour fabriquer
+!Location
+|-
+|[[Image:Algues gluantes.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Algues gluantes</h3>
+Ces algues sont humides et gluantes. Elles envahissent les parois des grottes et prolifèrent à grande vitesse lors des moussons.
+|[[Image:84086202.gif|30px|link=Objets_de_quête#Radeau creux]]
+|{{terrain|Grotte humide}}
+|-
+|[[Image:Amanite phalloïde.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Amanite phalloïde</h3>
+
+Un champignon vénéneux et mortel en cas d'ingestion.
+|[[Image:Lance empoisonnée.gif|30px|link=Armes#Lance empoisonnée]]
+|{{terrain|Colline}} {{terrain|Jungle}}<br/>Durant quêtes seulement
+|-
+|}
+
+
+==Liens externes==
+*[https://web.archive.org/web/20100110085057/http://forum.650km.com/index.php?topic=44762.0 Forum: Les Ressources] (archive) 
+[[Catégorie:Ressources]]

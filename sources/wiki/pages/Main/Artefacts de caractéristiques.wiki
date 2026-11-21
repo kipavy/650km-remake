@@ -1,0 +1,214 @@
+Ces artefacts contribuent aux [[Caractéristiques du joueur#Caractéristiques vitales|Caractéristiques vitales]] : Santé, Soif, Hygiène, Faim et Énergie.
+
+==Usage Unique==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Pour Fabriquer
+!Trouvable
+|-
+|[[Image:Barre de céréales.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Barre de céréales</h3>
+Une simple barre de céréales.
+| Faim : +30%
+|[[Image:Appât d'insectes.gif|30px|link=Appâts#Appât d'insectes]]
+|Se donne à l'inscription
+|-
+|[[Image:Sachet de thé.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Sachet de thé</h3>
+Un rasoir jetable Kic en plastique orange.
+|Énergie : +30%
+|
+|20 donnés à l'inscription
+|-
+|[[Image:Graines de guarana.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Graines de guarana</h3>
+Bourré d'énergie.
+| Énergie: +50%
+|[[Image:Café chaud.gif|30px|link=Artefacts_de_caractéristiques#Café chaud]]
+|Boutique ou Arbre à Guarana
+|-
+|[[Image:23782486.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Bouteille de thé glacé</h3>
+Une boisson désaltérante.
+| Soif : +30%
+|
+|
+|-
+|[[Image:69563713.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Rasoir jetable</h3>
+Un rasoir jetable Kic en plastique orange.
+|Hygiène : +20%
+|
+|
+|-
+|[[Image:Lingette parfumée.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Lingette parfumée</h3>
+Des lingettes aux senteurs des îles.
+|Hygiène : +30%
+|[[Image:Insectes gluants.gif|30px|link=Matières Premières#Insectes gluants]]
+|
+|-
+|[[Image:Pansement.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Pansement</h3>
+Le remède idéal pour les petits bobos.
+|Santé : +30%
+|
+|
+|-
+|[[Image:Pet de lapin.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Pet de lapin</h3>
+Une odeur pestilentielle qui réveillerait un mort.
+|Pour sortir du coma
+|
+|[[Image:Lapin.gif|30px|link=Animaux#Lapin]]
+|-
+|[[Image:53668309.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Baril de vin</h3>
+Un vieux baril en bois rempli de bon vin.
+|width="150px"| Santé : +50%
+Soif : +50%<br/>
+Hygiène : -50%
+|
+|
+|-
+|[[Image:Café chaud.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Café chaud</h3>
+Ce café à base de guarana vous remettra complètement d'aplomb.
+|Santé : +100%
+Faim : +100%<br/>
+Soif : +100%<br/>
+Hygiène : +100%
+|
+|'''Fabrication :''' 
+1 [[Image:Gobelet à café.gif|30px|link=Objets_de_quête#Gobelet à café]]<br/>
+1 [[Image:Touillette à café.gif|30px|link=Objets_de_quête#Touillette à café]]<br/>
+5 [[Image:Sucre.gif|30px|link=Bidouilles de cuisine#Sucre]]<br/>
+1 [[Image:Graines de guarana.gif|30px|link=Artefacts de caractéristiques#Graines de guarana]]<br/>
+Dans le temple des Devs
+|-
+|[[Image:4821717.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Haka burger</h3>
+Les sandwichs préparés par Haka sont toujours un succès.
+| Énergie: +50%
+|
+|{{Terrain|Pirogue de Haka}}
+|-
+|[[Image:15019436.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Haka frites</h3>
+Des frites grasses et succulentes, un vrai délice.
+| Faim: +50%
+|
+|{{Terrain|Pirogue de Haka}}
+|-
+|[[Image:45464463.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Haka soda</h3>
+Une boisson sucrée très rafraichissante.
+|Soif: +50%
+|
+|{{Terrain|Pirogue de Haka}}
+|-
+|[[Image:Lapin_de_paques.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Lapin de Pâques</h3>
+Un petit lapin de Pâques tout en chocolat.
+|Santé : +30%
+Faim : +30%<br/>
+Hygiène : -10%
+|
+|Event
+|-
+|[[Image:Oeuf_de_paques.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Œuf de Pâques</h3>
+Un petit lapin de Pâques tout en chocolat.
+|Santé : +30%
+Faim : +30%<br/>
+Hygiène : -10%
+|
+|Event
+|-
+|[[Image:42597669.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Pomme bleue</h3>
+Une grosse pomme mais toute bleue !
+|Santé : +50%
+Faim : +100%
+|
+|Event
+|-
+|}
+
+==Bonus==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Durée
+!Trouvable
+|-
+|[[Image:Baton_de_sourcier.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Bâton de sourcier</h3>
+Une brindille qui trouve les bons points d'eau.
+| +10% Soif sur chaque action de soif
+|3 jours
+|
+|-
+|[[Image:Boite_pharmacie.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Boîte à pharmacie</h3>
+Une boîte renfermant des éléments de soins.
+| +30% Santé chaque nuit
+|5 jours
+|
+|-
+|[[Image:Cadeau_de_la_saint_vcalentin.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Cadeau de la Saint Valentin</h3>
+Ce cadeau de la St Valentin donne 10 points d'énergie, 1 point de faim et soif et 2 points d'hygiènes par heure durant 4 heure !
+| +10% Énergie chaque heure
++2% Hygiène chaque heure<br/>
++1% Faim chaque heure
+|4 heures
+|Boutique
+Lors de la Saint Valentin
+|-
+|[[Image:36364245.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Savon de Marseille</h3>
+Un savon jaune et carré sentant très bon.
+| +30% Hygiène sur chaque action d'hygiène
+|4 jours
+|
+|-
+|}
+
+==Boîtes==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Contenu
+!Trouvable
+|-
+|[[Image:43862420.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Boîte de pansements</h3>
+Une petite boîte contenant 5 pansements
+|5[[Image:Pansement.gif|30px|link=Artefacts de caractéristiques#Pansement]]
+|
+|-
+|[[Image:Boite_thes.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Boîte de thé</h3>
+Une jolie boîte contenant 20 sachets de thé.
+|20[[Image:Sachet de thé.gif|30px|link=Artefacts de caractéristiques#Sachet de thé]]
+|Quête de la carte au trésor.
+|-
+|[[Image:74240676.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Haka menu</h3>
+Un menu très nutritionnel échangé avec Haka contre quelques boîtes d'asticots.
+|1[[Image:Haka burger.gif|30px|link=Artefacts de caractéristiques#Haka burger]], 1[[Image:Haka frites.gif|30px|link=Artefacts de caractéristiques#Haka frites]], 1[[Image:Haka soda.gif|30px|link=Artefacts de caractéristiques#Haka soda]]
+<br/>
+Plus un de ces objets au hasard:<br/>
+[[Image:30635865.gif|30px|link=Vêtements#Vêtements de l'élu]] / [[Image:Sarbacane étrange.gif|30px|link=Armes#Sarbacane étrange]] / [[Image:Slip d'Angelstar.gif|30px|link=Vêtements#Slip d'Angelstar]] / [[Image:Point_aventure.gif|30px|link=Points d'aventure]]
+|{{Terrain|Pirogue de Haka}}
+|-
+|}
+
+==Liens externes==
+*[https://web.archive.org/web/20090508050334/http://forum.650km.com/index.php?topic=45440.0 Forum: Aide Artefacts] (archive)
+
+[[Catégorie:Artefact]]

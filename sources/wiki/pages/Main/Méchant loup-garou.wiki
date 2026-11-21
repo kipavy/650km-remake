@@ -1,0 +1,508 @@
+'''Le Méchant Loup-Garou''' est une des quêtes proposées aux joueurs dans 650km. 
+
+Elle est accessible en tout temps dans le Temple des devs, sur [[Namoha]].
+
+==Solution==
+Les étapes de la quête étant rangées par catégorie (selon un personnage) et étant principalement ordonnées dans un ordre aléatoire. La solution est divisée ci-dessous en personnage:
+===Préparatifs===
+{|class="article-table" border="0" cellpadding="1" cellspacing="1" 
+|[[File:Temple_devs.png|center]]
+|Rendez-vous dans le Temple des Devs sur Namoha avec:
+*Plus de 51% de Santé (et suffisament de ressources pour vous soignez)
+*Plus de 76% d'Hygiène
+*20 [[File:Lingette_parfumée.gif|30px]]lingette parfumées
+*60 [[File:Guimauve.gif|30px]]Guimauves
+*Un ensemble de [[File:Veste_en_peau_argentée.gif|30px]]Vêtements argentés
+*1 [[File:Epée_de_cérémonie.gif|30px]]Épée de cérémonie
+|-
+|}
+
+===Plan du Temple===
+Pour trouver les personnages de la quête, il vous faut suivre ce plan et allez dans les salles Loup-garou:
+{|
+|[[Fichier:Plan_du_temple_des_dévotions_complet.jpg|center|200px]]
+|
+*Le Survivant : F4
+*La Starlette : D9
+*Le Petit Vieux : H1
+*Le Marine : E3
+*Le Loup-garou : I1 et I7
+*Le Sataniste : G7
+*Le Botaniste : D8
+|}
+
+===Le Survivant===
+{|class="article-table" border="0" cellpadding="1" cellspacing="1" 
+|[[Image:Survivant.png|center]]
+|
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+
+ ''Alors que vous pénétrez dans le temple en ruines, vous vous retrouvez face à une foule qui court vers vous… ou plutôt vers la sortie, vous bousculant plusieurs fois au passage. Au milieu du chahut, vous repérez un Survivant qui semble comme figé au milieu de la pièce. En voilà un qui pourra peut-être vous expliquer ce qu'il se passe...''
+|}
+|-
+|[[Image:Survivant.png|center]][[File:Starlette.png|center]]
+|En parcourrant le Temple des devs, vous rencontrerez en premier le Survivant parmi les personnages de la quête.
+Faîtes l'action ''Parler au survivant''. Le survivant vous donne 1 [[File:Starlette.png|30px|link=Objets_de_quête#Photo_dédicacée]]Photo dédicacée et 1 [[File:37213546.gif|30px]]point de développement.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Pourquoi tout le monde sort en courant ? Personne ne t'a dit ? Parait qu'il y aurait un animal surhumain très féroce qui rôderait dans le labyrinthe! Il aurait déjà agressé plusieurs explorateurs qui en sont revenus les bras et le visage en sang, et un air de grande frayeur sur le visage. Ils sont en état de choc, ils n'ont pas pu en dire plus. Moi, je serais toi, je sortirais. Ça devient trop dangereux là dedans.Mais si vraiment tu veux en savoir plus...''
+ 
+ ''Y'a une blonde, qui joue les starlettes, même qu'elle m'a donné une photo dédicacée. Elle prétend avoir des infos. Je l'ai vue s'enfoncer dans le labyrinthe...''
+ 
+ ''Voilà sa photo, tu la reconnaîtras facilement avec ça.''
+|}
+|-
+|}
+
+===La Starlette===
+{|class="article-table" border="0" cellpadding="1" cellspacing="1" 
+|colspan="2" align="center"|[[Image:Starlette.jpg|center]]
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous entrez dans la salle et en une seconde, votre regard se fixe sur la robe''
+ ''rose bonbon d’une blonde plutôt plantureuse ... Impossible de la louper ça'' 
+ ''c’est sûr !''
+ 
+ ''Ce bonbon acidulé rose trône sur un fauteuil en tatou argenté au fond de la ''
+ ''pièce. A travers ses grosses lunettes de soleil style Starlette de la'' 
+ ''Croisette, elle écarquille les yeux de toutes ses forces en croisant et'' 
+ ''décroisant ses longues jambes galbées prolongées de talons aiguilles'' 
+ ''vertigineux.''
+ 
+ ''Elle semble très concentrée sur sa lecture !''
+|}
+|-
+|[[Image:Parler_à_la_Starlette.gif|center]]
+|Une fois la 1 [[File:Starlette.png|30px|link=Objets_de_quête#Photo_dédicacée]]Photo dédicacée en possession. Faites l'action ''Parler à la Starlette'', attention vous devez avoir une Hygiène au niveau vert et des vêtements argentés.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+'''Si vous n'avez pas une bonne hygiène et des vêtements argentés:'''
+ ''La grande blonde lève les yeux sur vous et voit tout de suite la photo''
+ ''dédicacée que vous tenez dans votre main. Elle ferme son livre avec''
+ ''empressement et se lève pour mieux vous observer.''
+ 
+ '''''- OOOOh, mais vous êtes un de mes fans à ce que je vois ! Hum...'''''
+ 
+ ''Vous avez comme l'impression que son enthousiasme s'est soudain envolé.''
+ ''Elle vous regarde de haut en bas avec un air de désapprobation et une''
+ ''lueur de mépris dans les yeux, puis finit par retourner à sa lecture,''
+ ''en marmonnant, vous ignorant totalement.''
+ 
+ '''''- Et dire que je suis condamnée à errer dans ce labyrinthe boueux, moi'''''
+ '''''qui aimais tant le strass, les paillettes étincelantes et les feux'''''
+ '''''des projecteurs, moi qu'on admirait sur les marches...'''''
+
+'''Si vous avez une bonne hygiène et des vêtements argentés:'''
+ '''''- OOOOh, mais vous êtes un de mes fans à ce que je vois ! Mais oui, je me'''''
+ '''''souviens très bien vous avoir signé cet autographe, comment aurais-je pu vous'''''
+ '''''oublier ! Dites, ça serait super adorable de votre part de m'aider à attraper'''''
+ '''''le gros livre là haut, il est tellement beau, il doit être très intéressant !'''''
+ 
+ ''Elle vous montre du doigt un ouvrage intitulé « Réparer une chasse d'eau en 5''
+ ''leçons ». Mais bien sûr, il est tout en haut de l'armoire.Il semblerait que ''
+ ''deux options s'offrent à vous. ''
+|}
+|-
+|[[Fichier:Faire_la_courte_échelle.gif|center]]
+|De nouvelles actions sont alors disponibles. Effectuez la première, ''Faire la courte échelle'' avant de faire la seconde.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+ ''Vous vous accroupissez pour faire un marchepied avec vos mains et soulevez la starlette aussi haut que possible. Vous bénéficiez au passage d'un point de vue plutôt intéressant !''
+ 
+ ''Voyant qu'elle n'arrive toujours pas à l'atteindre, vous tentez de la lever plus haut quand un moustique tigre fonce sur elle et la déstabilise. Elle glisse et tombe lourdement dans la boue.''
+ 
+ ''Ce n'est pas bien joli à voir ... toute cette boue sur son visage, sa robe, ses longs cheveux filandreux ... Son visage devient rouge écarlate alors qu'elle commence à hurler...''
+ 
+ ''Vous feriez mieux de vous faire pardonner et vite. Si vous l'aidiez à se nettoyer elle vous lâcherait le bras et vous pourriez aller voir ailleurs si vous y êtes.''
+|}
+|-
+|[[Fichier:Donner_20_lingettes_parfumées.gif|center]] 
+|Une nouvelle action apparaît ''Donner 20 lingettes parfumées'', exécutez la pour 20 [[File:Lingette_parfumée.gif|30px]]lingette parfumées.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+ ''Elle vous prend les lingettes des mains sans dire un mot et commence à nettoyer son minois. Elle est passablement énervée et exige que vous lui donniez son livre sur le champs.''
+|}
+|-
+|[[Fichier:Faire_tomber_le_livre.gif|center]]
+|Effectuez maintenant la seconde action, ''Faire tomber le livre''.
+Si vous tentez d'effectuer cette action avant les précédentes, vous obtiendrez un refus.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+'''Si vous faîtes l'action dans le mauvais ordre:'''
+ ''- Beurk ! Tu ne vas pas toucher mon beau livre avec ton bout de bois tout moche. Non mais ! Allez va t'en, j'attendrai ici tranquillement qu'un vrai prince charmant me donne ce livre à ta place.''
+'''Si vous faîtes l'action au bon moment:''' 
+ ''Vous vous emparez d'un bâton gisant non loin de là. Il fera très bien l'affaire pour votre « mission ». Armé de votre outil, vous montez sur la première étagère et vous étirez de tout votre long pour atteindre le livre convoité.''
+ 
+ ''Alors que vous pensiez ne jamais réussir à le faire tomber, voilà que vous vous retrouvez avec le livre en pleine figure, vous laissant au passage, une belle marque sur le front. '''Vous perdez 1 point de santé''' mais récupérez '''1 ramette de papier''' qui est tombée avec le livre.''
+ 
+ ''La blonde, elle, n'a d'yeux que pour l'ouvrage tombé au sol. Il faut croire que les chasses d'eau sont une passion chez elle ! Elle semble ravie.''
+ 
+ ''Vous lui demandez alors des informations au sujet de la bête, mais elle prend un air mutin.''
+ 
+ ''- Mon cher, je vous aiderai si vous m'offrez un cadeau digne de moi.''
+|}
+|-
+|[[Fichier:Faire_un_cadeau.gif|center]]
+|Faîtes l'action ''Faire un cadeau'' qui coûte 60 [[File:Guimauve.gif|30px]]Guimauves
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+ ''Vous lui offrez un bouquet de 60 fleurs de guimauve, parfaitement assorties à sa robe rose bonbon. Elle se fend alors d'un large sourire, vous gratifie d'un baiser claquant qui laisse une belle trace rouge sur votre joue et vous conseille d'aller voir le « vieux sage » qui se promène dans le labyrinthe.''
+ 
+ ''- Tenez ! Prenez cette mèche de cheveux, elle vous portera bonheur dans ces effrayants dédales...''
+|}
+|-
+|[[File:Mèche_blonde.gif|center]]
+|Vous recevez 1 [[File:Mèche_blonde.gif|30px|Link=Objets_de_quête#Mèche blonde]]mèche blonde, 5 [[File:37213546.gif|30px]]points de développement.
+|-
+|[[File:Lirepancarte.gif|center]]
+|Une fois la rencontre complétée avec La Starlette, les autres personnages apparaîtront dans un ordre aléatoire lors de la visite du Temple des devs. 
+|}
+
+===Le Petit Vieux===
+{|class="article-table" border="0" cellpadding="1" cellspacing="1" 
+|colspan="2" align="center"|[[Fichier:Vieux.jpg|center]]
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+
+ ''Vous vous introduisez avec difficulté dans une pièce exigüe, aux murs très rapprochés et au plafond haut. Tout au long de ces murs et jusqu'en haut, vous voyez de magnifiques vignes chargées de raisins, un beau raisin appétissant. C'est alors que vous remarquez un petit vieux dans un coin de la pièce qui récolte des fruits, avec une difficulté visible. Il a l'air complètement étranger au brouhaha venant des galeries et des couloirs environnants.''
+|}
+|-
+|[[Image:Petitvieux.png|center]]
+| Faites l'action ''Parler au ptit vieux''. Vous perdez 1 [[File:Mèche_blonde.gif|30px|Link=Objets_de_quête#Mèche blonde]]mèche blonde.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+ ''Vous vous avancez vers lui et vous l'apostrophez. Le vieillard se tourne vers vous, l'air surpris et méfiant. Il vous regarde vraiment d'un drôle d'œil. C'est alors qu'il voit la mèche blonde dépassant de votre poche. Il la prend et l'examine attentivement.''
+
+ ''- Ah !!! Vous êtes un ami de ma petite fille à ce que je vois !! Je saurais reconnaître ses cheveux parmi des centaines d'autres ! Elle est si belle ma petite fille, c'est ma fierté! Vous devez être quelqu'un de bien pour qu'elle vous ait fait confiance en vous faisant ce cadeau ! D'ailleurs, pourriez-vous me donner cette mèche ? ça fait longtemps que je n'ai l'ai pas vue ma petite fille, ça la rapprochera un peu de moi...''
+ 
+ ''- Si vous me donnez un petit coup de main avec ce raisin, j'aurai peut-être quelque chose pour vous moi aussi !''
+ 
+  ''Il regarde le haut de la pièce, portant avec peine son lourd panier déjà bien rempli. Vous hésitez entre deux manières de l'aider.''
+|}
+|-
+|[[Fichier:Porte_le_vieux_sur_vox_épaules.gif|center]]
+|Deux actions apparraissent, commencer par éxécuter ''Porter le vieux sur vos épaules'', ce qui vous coûtes 47% à 50% de santé et le Petit Vieux disparait de la salle.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+ ''Vous portez le vieux pour l'aider à attraper le raisin jaune en haut de l'arbuste. Il en profite pour remplir son panier à ras bord mais vous vous rendez compte que mine de rien, il fait son poids ce petit vieux !!''
+ 
+ ''Dès que vous voyez qu'il a rempli son panier, vous vous empressez de le redéposer sur le sol mais vous sentez que quelque chose dans votre dos a claqué. La douleur est si forte que vous faites un malaise. A votre réveil, le vieux a disparu.''
+|}
+|-
+|[[Fichier:Porter_son_lourd_panier.gif|center]][[File:Panier_en_osier_fait_main.gif|center]]
+|Lors de votre parcours dans le Temple des devs vous serez peut-être amené à recroiser le Petit Vieux. Dans ce cas, faîtes la seconde action, ''Porter son lourd panier''. Vous recevez un [[File:Panier_en_osier_fait_main.gif|30px]]panier en osier fait main, 5 000 [[File:Fruits et légumes.gif|30px]] Fruits et légumes et 10 [[File:37213546.gif|30px]]points de développement.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+ ''Vous insistez cette fois pour porter son panier, en vous souvenant de votre dernière tentative.''
+ 
+ ''Regardant avec une joie visible son panier rempli de beaux raisins, il va dans un coin de la petite pièce et sort un panier identique au sien et le remplit de ses plus belles grappes de raisin. Il semble ravi de vous l'offrir en remerciement de votre aide.''
+ 
+ ''Il vous conseille d'aller trouver son neveu qui doit trainer quelque part dans les ruines, comme à son habitude.''
+'''Si vous faîtes cette action avec ''Porter le vieux sur vos épaules'''''
+ ''- Et bien, vous croyez que le vieux Baptiste n'est plus capable de porter un panier tout seul ? Je souhaite seulement accéder à ces belles grappes en haut. Pourriez-vous me porter ?''
+|}
+|}
+
+===Le Marine===
+{|class="article-table" border="0" cellpadding="1" cellspacing="1" 
+|colspan="2" align="center"|[[Fichier:Marine.jpg|center]]
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous pénétrez dans une grande salle éclairée par de nombreuses torches accrochées aux murs. Au centre de la pièce, un homme gesticule violemment tout en poussant des cris virils. Vous croyez d'abord qu'il chasse les mouches, et vous trouvez que pour un épouvantail, il fait beaucoup de bruit pour rien ... Mais vous finissez par comprendre qu'en fait, il s'entraîne. Il vous fait vaguement penser à ces militaires de la Marine, des hommes surentraînés, justement...''
+ 
+ ''Celui-ci a l'air un peu louche, mais vous vous approchez quand même.''
+|}
+|-
+|[[Image:marine.gif|center]]
+| Faites l'action ''Parler au marine''. Vous devez être équippé d'une [[File:Epée_de_cérémonie.gif|30px]]Épée de cérémonie
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+ ''L'homme vous regarde, l'air suspicieux. Mais, dès que vous lui dites que c'est le vieux Baptiste qui vous envoie, ses traits se détendent.''
+ 
+ ''- Le vieux Baptiste? Ah! Mais c'est mon oncle ça ! Si c'est lui qui t'envoie, c'est qu'il a confiance. Je vois qu'il t'a donné un de ses fameux paniers en osier. Ça tombe bien je lui en avait commandé un. Tu viens pour t'entraîner, c'est ça ?''
+ 
+ ''Il vous regarde un moment, l'air sceptique. Vous n'êtes pas ce qu'on peut appeler une armoire à glace, non, vous, vous boxeriez plutôt dans la catégorie des portants en aluminium.''
+ 
+ ''Qui plus est, vous ne semblez pas très doué avec les armes  ... Il vous déclare alors « Reviens me voir quand tu sauras manier les armes dangereuses, petit. »''
+ 
+ ''Puis, il se détourne et continue ses échauffements...''
+
+'''Si vous êtes équipé d'une Epée de cérémonie, le message continue'''
+
+ ''Pourtant, vous avez l'air de vous y connaître en armes, comme l'atteste l'épée que vous portez.''
+ 
+ ''Il hausse les épaules et vous propose un marché : si vous arrivez à le vaincre, il vous donnera une arme redoutable''
+|}
+|-
+|[[Image:Combatmarine.gif|center]]
+|Deux actions apparraissent, commencer par éxécuter ''Tentative de combat'', le combat est déterminé comme perdu d'avance et vous perdez 50% de Santé. Cependant une nouvelle action apparaît ''Engager le combat''.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+ ''Vous acceptez sa proposition et vous préparez au combat.''
+ 
+ ''Très rapidement, vous vous dites que ce n'étais pas une bonne idée, pas une bonne idée du tout. L'homme est incroyablement musclé, agile, rapide et surtout, il a dans les yeux comme une lueur inquiétante.''
+ 
+ ''Effectivement, vous vous faites maitriser et mettre à terre en quelques instants par cette brute, qui vous explique joyeusement avec une de ses rangers sur votre joue que vous manquez encore un peu de technique.''
+|}
+|-
+| [[Image:Parlementermarine.gif]]
+|Faîtes la seconde action, ''Parlementer''. Si vous faîtes cette action avant ''Engager le combat'', vous perdrez 100% d'Hygiène et 5 point de solidité sur votre équipement.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+ ''Après vous avoir lancé un rictus de mépris, le marine entreprend de vous expliquer quelques techniques de combat qui pourront, dit-il, vous être très utiles dans un futur proche.''
+ 
+ ''La « leçon » dure près d'une heure et vous vous voyez déjà en train de prendre votre revanche sur cette brute écervelée.''
+
+'''Si par ailleurs, vous essayez d'effectuer la seconde action avant la première, vous obtiendrez ce résultat :'''
+
+ ''Vous commencez à discuter, enfin. .. Plutôt, vous essayez de commencer à discuter. Vous vous apprêtez donc à lui raconter une histoire qui vous est arrivée un jour, pour illustrer votre propos : « Imaginez la scène suivante : une rue calme, une boutique éclairée en pleine nuit, et là, dans la vitrine, à côté d'un parapluie, une...» Mais vous n'avez pas le temps de continuer que déjà, le militaire vous a plaqué au sol, déchirant un peu votre veste au passage et vous vous retrouvez le nez dans la boue.''
+ 
+ ''Visiblement, sa manière de négocier et la vôtre n'ont pas grand chose en commun. Il éclate de rire en vous aidant à vous relever. « Bah mon gars, faudra revenir quand tu seras un peu plus balèze que ça, sinon l'Autre, il fera qu'une bouchée de toi ! » Et il part dans un rire tonitruant...''
+|}
+|-
+|[[Image:Combatmarine.gif|center]][[File:Couteauchasse.gif|center]] 
+|Faîtes la troisième action, ''Engager le combat''.  Vous recevez un [[File:Couteauchasse.gif|30px|link=Armes#Couteau_de_chasse]]Couteau de chasse et 10 [[File:37213546.gif|30px]]points de développement.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+ ''Vous acceptez sa proposition et vous préparez au combat.''
+ 
+ ''Très rapidement, vous vous dites que ce n'était pas une bonne idée, pas une bonne idée du tout. L'homme est incroyablement musclé, agile, rapide et surtout, il a dans les yeux comme une lueur inquiétante.''
+ 
+ ''Malgré tout, vous vous défendez de votre mieux, repensant à tous ces combats contre les terribles bêtes sauvages qui pullulent dans l'archipel, comme les tigres, les grizzlys ou encore, pire que tout, les termites carnivores et les moustiques tigres.''
+ 
+ ''Le combat s'éternise, contre toute attente, vous n'êtes pas si ridicule que ça et même si au bout de vingt minutes vous finissez par vous avouer vaincu, l'homme vous aide à vous relever avec un sourire et vous annonce qu'il est plutôt fier de vous. Vous avez gagné sa confiance et par la même occasion, son couteau de chasse.''
+ 
+ ''Vous quittez alors la pièce, enfin prêt à affronter la fameuse bête qui fait si peur aux simples survivants en slip.''
+|}
+|-
+|[[File:Couteauchasse.gif|center]] 
+|Si vous perdez le [[File:Couteauchasse.gif|30px|link=Armes#Couteau_de_chasse]]Couteau de chasse avant la fin de la quête, vous pouvez retourner voir le Marine qui vous en donnera un autre.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+ ''L'homme vous regarde, l'air suspicieux, avant de vous reconnaître et de vous accueillir avec une grande tape dans le dos qui manque de vous projeter au sol.''
+ 
+ ''Assez penaud, vous lui expliquez que vous avez perdu l'arme qu'il vous avait confiée. Il devient soudain plus sombre et vous voyez une franche déception envahir ses traits, ainsi qu'une lueur de réprobation.''
+ 
+ ''Il vous confie néanmoins un nouveau couteau de chasse sans mot dire.''
+|}
+|}
+
+===Loup-garou (1ère renconre)===
+{|class="article-table" border="0" cellpadding="1" cellspacing="1" 
+|colspan="2" align="center"|[[Fichier:Loup-garou.jpg|center]]
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''De loin déjà, il vous avait semblé entendre des grognements inquiétants, mais là vous pouvez être certain qu'il ne s'agissait pas de votre imagination car vous faites à présent face à une bête monstrueuse, que vous ne pensiez voir que dans les lignes d'un roman fantastique d'une bibliothèque.''
+ 
+ ''Devant vous se dresse un loup-garou de grande taille, dont le pelage est aussi noir que les ténèbres et les yeux aussi rouges que l'enfer. Il vous a vu et à présent , ses canines luisent à la lueur des torches accrochées aux murs. Soudain, l'animal lève son museau en l'air et lance un hurlement glacial, signe qu'il va partir en chasse. Et quelque chose vous dit que vous êtes sa proie.''
+ 
+ ''Plus aucune chance de faire demi-tour, car il semble courir beaucoup plus rapidement que vous l'animal !''
+ 
+ ''Il vous faut donc faire face et combattre.''
+|}
+|-
+|[[Image:LoupGarou.gif|center]]
+[[File:Poils.gif|center]]
+|Équipez-vous du [[File:Couteauchasse.gif|30px|link=Armes#Couteau_de_chasse]]Couteau de chasse et faîtes l'action ''Attaquer le loup-garou''. Vous gagnez 1 [[File:Poils.gif|30px|link=Objets_de_quête#Poignée_de_poils]]Poignée de poil et 20 [[File:37213546.gif|30px]]points de développement. Cependant, votre Santé descendra à 1%.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''A votre tour, vous hurlez, plus pour vous donner du courage que pour faire peur au lycan, puis foncez sur l'animal. Couteau en main ,vous l'attaquez courageusement. Mais en un coup de patte, vous tombez à terre, ayant à peine égratigné la bête malgré tous vos efforts. Il ne vous reste plus qu'1 point de santé et 1poignée de poils dans les mains.''
+ 
+ ''Allongé par terre, sous le choc de la douleur, vous voyez l'animal prendre la direction de la sortie. On dirait qu'il vous manque quelque chose pour le battre ... Vous sortez en claudiquant de la pièce et décidez d'aller explorer encore un peu les ruines pour voir s'il n'y a pas quelqu'un d'autre qui pourrait vous aider.''
+|}
+|-
+|}
+
+===Le Sataniste===
+{|class="article-table" border="0" cellpadding="1" cellspacing="1" 
+|colspan="2" align="center"|[[Fichier:Sataniste.jpg|center]]
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous pénétrez dans une salle que vous n'aviez jamais vue auparavant. Elle semble encore plus sombre que toutes celles que vous avez visitées jusqu'ici. L'ambiance également est différente, sans trop savoir pourquoi vous vous sentez oppressé, et une peur primaire s'empare de vous. Malgré ça, votre curiosité prend le dessus et vous décidez d'explorer plus en profondeur cette pièce.''
+ 
+ ''Vos yeux finissant par s'habituer à l'obscurité, vous apercevez aux quatre coins de la pièce des bougies consumées et sur les murs étranges des signes cabalistiques tracés à la craie. Au fond, une étagère où divers bocaux sont disposés en vrac, et des livres très anciens empilés sans ordre précis apparent.''
+ 
+ ''Soudain du mouvement dans le coin le plus sombre vous fait sursauter et une forme s'approche vers vous.''
+ 
+ ''C'est un drôle de type, aussi sombre que cette salle et vous ne savez si vous devez être soulagé ou non de ne pas être tombé sur un monstre quelconque, car de cet homme émane une aura maléfique qui vous glace les sangs.''
+|}
+|-
+|[[Image:Sataniste.png|centre]]
+|Faîtes l'action ''Parler au drôle de type''.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Quand l'homme s'approche, vous remarquez qu'il à la peau très rouge, comme si elle était à vif. Il tend vers vous un index accusateur :''
+ 
+ ''- Je sais ce que tu viens faire ici ! Je peux clairement lire ton âme ... Tu te prends pour un héros, n'est-ce pas ? Peuh ! Sais-tu qui je suis ? Le messager du diable, en personne ! Je pourrais facilement combler tous tes désirs d'un simple claquement de doigts, il te suffirait d'accepter un simple marché. Une toute petite signature sur ce parchemin et tous tes vœux les plus fous pourront être réalisés.''
+ 
+ ''Si ça ne t'intéresse pas ... Alors je peux également te proposer un autre type de marché, qui te coûtera quelque chose cette fois, je ne vais pas tout te faire gratuitement tout de même ! Car après tout, si tu préfères décliner ma proposition d'aide et foncer tête baissée dans la quête que tu as commencée ... Libre à toi de rejoindre les enfers plus rapidement, tu es le seul maître de ton destin n'est-ce pas ? ... Mouahahahahahah !''
+|}
+|-
+|[[Image:Choisir_le_second_marché.gif|center]]
+[[Image:Fiole.gif|center]]
+|Deux actions apparaissent, ''Signer le pacte'' ou ''Opter pour le second marché''. Il s'agit d'un choix à faire, sélectionner ''Opter pour le second marché''. Vous obtenez 1 [[File:Fiole.gif|30px|Link=Objets_de_quête#Fiole_de_sang_maudit]]Fiole de sang maudit
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous décidez d'accepter le second choix, nullement dupe quant aux conséquences qu'entrainerait le premier. L'homme plonge son regard dans le vôtre et pendant un instant, il semble capable de lire dans vos pensées. Puis il se détourne et s'éloigne vers ses potions qu'il manipule alors, versant le contenu de certaines dans une fiole. Il s'empare d'une craie et trace d'autres signes au sol, puis après quelques murmures incompréhensibles, se dirige vers vous un petit poignard à la main. Avant que vous n'ayez pu protester, il s'empare de la vôtre et y fait une légère entaille, récupérant dans la petite fiole quelques précieuses gouttes de sang.''
+ 
+ ''Puis il s'inflige la même entaille et son sang finit d'emplir le récipient qu'il rebouche et vous tend sans plus d'explication. Vous la prenez et disparaissez sans réclamer davantage, trop heureux de pouvoir quitter cet endroit sinistre.''
+|}
+|-
+|[[Image:Signer_le_pacte_(énergie_infinie,_coffre_de_l'armure_de_l'élu...).gif|center]]
+|Faire le premier choix ''Signer le pacte'' à la place de ''Opter pour le second marché'', vous sort du Temple des devs avec 85 points de Santé en moins!
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Sans prendre le temps de lire, vous attrapez la plume de corbeau qui trempe dans un encrier et écrivez avec une encre d'un rouge sang votre nom.''
+ 
+ ''Puis tout devient soudainement flou, la pièce tourne et la dernière chose dont vous vous souviendrez sera le rire machiavélique de l'homme.''
+|}
+|}
+
+===Le Botaniste===
+{|class="article-table" border="0" cellpadding="1" cellspacing="1" 
+|colspan="2" align="center"|[[Fichier:Botaniste.jpg|center]]
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous pénétrez dans une grande salle et, immédiatement, vous êtes surpris par l'odeur chargée qui plane dans l'air. Des senteurs de rose, de bois, d'herbe, de tabac et de café flottent partout autour de vous ... et comme un air de déjà vu, aussi. La nature semble avoir repris ses droits ici, ce qui semble tout à fait impossible en plein cœur d'un dédale de salles obscures, mais c'est pourtant bien le cas.''
+ 
+ ''Et là, au milieu de la végétation luxuriante, trône un drôle de petit bonhomme accoutré d'une blouse verte avec des motifs floraux, un bloc note à la main, et visiblement très absorbé par l'étude des plantes qui se trouvent à ses pieds. Lorsque vous éternuez, gêné par le mélange de pollens, il se tourne vers vous et vous regarde avec curiosité.'' 
+|}
+|-
+|[[Image:Parlerbotaniste.png|center]]
+| Faites l'action ''Parler au botaniste''.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+ ''Vous vous approchez de l'homme et comprenez, aux premiers mots échangés, qu'il n'est pas d'origine française, mais plutôt germanique, à moins qu'il ne soit hongrois. Ou un mélange des deux.''
+ 
+ ''Il fouz explique ... Euh ... Il vous explique qu'il est botaniste de formation et qu'il a gardé cette passion pour les plantes malgré son crash sur cette île. Et justement, cette prolifération incroyable de plantes au beau milieu du temple l'intéresse au plus haut point.''
+ 
+ ''Vous réalisez alors que l'homme peut sans doute vous aider : il est sûrement capable de fabriquer toutes sortes de potions utiles...''
+|}
+|-
+|[[Image:Demanderpotion.png|center]]
+[[File:Couteauempoisonne.gif|center]]
+|L'action ''Demander une potion au botaniste'' apparait, exéctutez-la. Pour que l'action réussisse, vous devez posséder le [[File:Couteauchasse.gif|30px|link=Armes#Couteau_de_chasse]]Couteau de chasse, la [[File:Poils.gif|30px|link=Objets_de_quête#Poignée_de_poils]]Poignée de poil et la [[File:Fiole.gif|30px|Link=Objets_de_quête#Fiole_de_sang_maudit]]Fiole de sang maudit. Vous récupérez en échange des objets un [[File:Couteauempoisonne.gif|30px|link=Armes#Couteau_empoisonné]]Couteau empoisonné et 10 [[File:37213546.gif|30px]]points de développement.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"  width="80%"
+| <strong>Dialogue :</strong>
+|-
+|
+ ''Le botaniste vous considère un instant, songeur, puis une lueur se met à pétiller dans ses yeux, encore plus fort que les bulles de champagnes. Il commence à s'activer, cueillant toutes sortes de plantes, récupère quelques poils que vous avez arrachés sur le loup garou, ainsi que quelques gouttes de sang maudit. Il vous dit de ne pas bouger et disparaît vers la sortie, les bras chargés.''
+ 
+ ''Il revient au bout de trente minutes, alors que vous commenciez à vous demander s'il ne vous avait pas tout simplement oublié. A son air enthousiaste, vous devinez qu'il est satisfait de lui-même.''
+ 
+ ''Puis il vous confie avec précaution une fiole de poison, vous mettant en garde contre sa violence. Vous en enduisez immédiatement la lame de votre couteau de chasse, la bête ne devrait plus vous résister !''
+|}
+|-
+|}
+
+===Loup-garou (2ème renconre)===
+{|class="article-table" border="0" cellpadding="1" cellspacing="1" 
+|colspan="2" align="center"|[[Fichier:Loup-garou.jpg|center]]
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''De loin déjà, il vous avait semblé entendre des grognements inquiétants, mais là vous pouvez être certain qu'il ne s'agissait pas de votre imagination car vous faites à présent face à une bête monstrueuse, que vous ne pensiez voir que dans les lignes d'un roman fantastique d'une bibliothèque.''
+ 
+ ''Devant vous se dresse un loup-garou de grande taille, dont le pelage est aussi noir que les ténèbres et les yeux aussi rouges que l'enfer. Il vous a vu et à présent , ses canines luisent à la lueur des torches accrochées aux murs. Soudain, l'animal lève son museau en l'air et lance un hurlement glacial, signe qu'il va partir en chasse. Et quelque chose vous dit que vous êtes sa proie.''
+ 
+ ''Plus aucune chance de faire demi-tour, car il semble courir beaucoup plus rapidement que vous l'animal !''
+ 
+ ''Il vous faut donc faire face et combattre.''
+|}
+|-
+|[[Image:LoupGarou.gif|center]][[File:Dentloupgarou.gif|center]]
+|Équipez-vous du [[File:Couteauempoisonne.gif|30px|link=Armes#Couteau_empoisonné]]Couteau empoisonné. La victoire n'est pas garantie vous pouvez toujours perdre le combat. Si vous perdez, recommencer jusqu'à vaincre le Loup-Garou.
+
+Si vous gagnez le combat, vous remportez une [[File:Dentloupgarou.gif|30px|link=Objets_de_quête#Dent_de_loup-garou]]Dent de loup-garou, 100 [[File:37213546.gif|30px]]points de développement et 100 [[File:Point_aventure.gif|30px|link=Points_d'aventure]] 
+
+Si vous perdez le combat, votre Santé descend à 1% et votre [[File:Couteauempoisonne.gif|30px|link=Armes#Couteau_empoisonné]]Couteau empoisonné perd un nombre aléatoire de Solidité
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+'''Vous gagnez le combat'''
+ ''Vous foncez sur le loup-garou en hurlant de toutes vos forces, tenant bien fermement le couteau dans votre main, prêt à frapper. Arrivé à hauteur de l'animal, vous abattez votre bras vers lui mais le ratez lamentablement et roulez un peu plus loin.'' 
+ 
+ ''Vous n'avez pas le temps de vous relever que l'animal est sur vous. Vous sentez son haleine fétide vous brûler le visage, et voyez ses crocs prêts à se refermer sur votre gorge.''
+ 
+ ''Dans un dernier geste désespéré, vous levez votre bras et enfoncez profondément votre couteau dans le dos de votre assaillant, qui tombe alors sur le côté. Sous l'effet de l'adrénaline, vous vous relevez avec célérité, récupérez votre arme et sans lui laisser le temps de se relever, vous plantez à nouveau la lame, cette fois-ci, en plein cœur. L'animal pousse alors une longue plainte avant de s'affaisser définitivement. Il n'effrayera plus personne désormais.''
+ 
+ ''Vous prélevez du cadavre de votre adversaire une de ses canines affutées, symbole et preuve de votre exploit héroïque. Étrangement, celle que vous avez choisie semble être gravée de trois lettres étranges : « JdA » ... Qu'est-ce que cela peut bien signifier ?''
+ 
+'''Vous perdez le combat'''
+ ''Vous foncez sur le loup-garou en hurlant de toutes vos forces, tenant bien fermement le couteau dans votre main, prêt à frapper. Mais l'animal anticipe votre attaque et l'esquive. Lorsque vous lui passez devant, il vous décoche un coup de patte qui vous déstabilise et vous fait tomber. Au passage, vous manquez de peu de vous blesser avec votre propre arme.''
+|}
+|-
+|}
+
+==Récompenses==
+En complétant cette quête, le joueur gagne:
+
+{|align="center"
+|[[File:Couteauempoisonne.gif|link=Armes#Couteau_empoisonné]]
+|[[File:37213546.gif]]
+|[[File:Point_aventure.gif|link=Points_d'aventure]]
+|[[File:Dentloupgarou.gif|link=Objets_de_quête#Dent_de_loup-garou]]
+|-
+|'''1'''
+|'''185'''
+|'''100'''
+|'''1'''
+|}
+
+[[Catégorie:Quêtes]]
+[[Catégorie:Ruines]]

@@ -1,0 +1,233 @@
+'''Le chemin du pirate''' est une des quêtes proposés aux joueurs dans [[650km]]. Il s'agit d'une des quêtes temporaires. Elle était composé de deux chapitres.
+
+==Indices==
+Cet après-midi j'ai décidé d'améliorer un peu mon campement et comme je sais désormais comment on fabrique des briques, je suis parti sur Namoha, là où je peux facilement trouver de l'argile. J'étais donc tranquillement en train de patauger dans la boue lorsque j'ai entendu une déflagration ! Autour de moi plusieurs de ces cristaux bleus, que j'ai trouvés dans les ruines, ont commencé à pleuvoir, puis soudainement j'ai vu Lline sortir des fourrés le visage noirci.
+
+« Tout va bien ! Tout va bien ! Je récupère mes cristaux et j'y retourne ! »
+
+Je n'ai même pas eu le temps de lui demander où elle allait qu'elle était déjà repartie dans la jungle. J'ai entendu pas mal de bruit d'explosion aujourd’hui... pauvre Lline, je ne sais pas où elle est, mais j'espère qu'elle va bien. Une nouvelle quête est disponible dès maintenant et s'arrêtera à la fin du mois de juillet !
+
+==Solution==
+===Chapitre 1===
+{|class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+|[[image:Sabre_pirate.gif]]
+|Équipez-vous du [[Image:Sabre_pirate.gif|30px|link=Armes#Sabre_pirate]]Sabre pirate, ce sera nécessaire pour faire apparaître les nouvelles actions tout au lent de ce chapitre.
+|-
+|[[Image:S'approcher_de_la_roche_brillante.gif]]
+[[Image:Message de Rackham.gif]]
+|Rendez-vous sur à [[Namoha]] à la case F5 et faite la nouvelle action ''Approcher votre cristal de la pierre brillante.'' en échange de 1 [[Image:Cristaux_luminescents.gif|30px|link=Ressources_minérales#Cristaux_luminescents]]Cristaux luminescents, 1 Tissu et 1 Point de Santé. Vous récupérez le [[Image:Message de Rackham.gif|30px|link=Objets_de_quête#Message_de_Rackham]]Message de Rackham.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous prenez un morceau de tissu que vous avez sur vous et notez ce qui est écrit avec un peu de votre sang. Le cristal bleu que vous avez trouvé dans les ruines s'illumine en même temps que la sorte de stèle qui est devant vous. Vous passez donc le cristal devant la pierre et vous voyez qu'un message y est gravé : 
+  ''"Moi Rackham le pirate à la barbe pourpre ai trouvé mon refuge. Caché aux yeux de tous il ne sera révélé qu'aux partisans de ma cause. Frère pirate, trouve-moi! Nous ferons la peau à ce Brigand le bon Jean de malheur. ''
+     ''R."''
+|}
+|-
+|[[Image:couper les branche epaisse.gif]]
+[[Image:11081290.gif]]
+|Rendez-vous sur à [[Namoha]] à la case G4, équipez vous de 1 Machette épaisse (en plus du [[Image:Sabre_pirate.gif|30px|link=Armes#Sabre_pirate]]Sabre pirate) et faite la nouvelle action ''Couper des branches épaisses'' dix fois pour 10 Énergie par action (donc 100 au total). Vous récupérez le [[Image:Message du grimoire de Rackham.gif|30px|link=Objets_de_quête#Message_du_grimoire_de_Rackham]]Message du grimoire de Rackham
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous approchez un cristal bleu d'un gros rocher qui se dégage de l'environnement. Vous voyez qu'un message y est gravé : ''
+ ''"Frère pirate, trouver mon refuge ne sera pas une chose aisée. J'ai parcouru tant de chemin dans cet archipel et placé maints indices pour que tu me trouves. Là où la terre crache du feu sera l'étape pour que l'on se retrouve. En cherchant bien tu trouveras la roche bleue à creuser. Si tu es digne de me rencontrer tu sauras comment ouvrir cette pierre qui me sert de grimoire car un trésor s'y cache. Rejoins-moi frère pirate !''
+     ''R."''
+|}
+|-
+|[[image:Ouvrir_la_pierre.gif]]
+|Ensuite faite la nouvelle action ''Ouvrir la pierre'' en échange de 1 Masse et de 5 [[Image:Cristaux_luminescents.gif|30px|link=Ressources_minérales#Cristaux_luminescents]]Cristaux luminescents. Vous récupérez 1 Javelot, 50 Fer et 20 Points d'aventure.
+|-
+|[[image:Creuser_la_terre_bleue.gif]]
+|Rendez-vous sur à [[Mokona]] à la case B7, faite l'action ''Creuser la terre bleue'' dix fois, chaque action coûte 10 Énergie et 1 [[Image:Pelle_rudimentaire.gif|30px|link=Bidouilles_d'outillage#Pelle_rudimentaire]]Pelle rudimentaire. Il faut donc dépenser un total de 100 Énergie et 10 [[Image:Pelle_rudimentaire.gif|30px|link=Bidouilles_d'outillage#Pelle_rudimentaire]]Pelle rudimentaire.
+|-
+|[[image:Ramasser le coffre.gif]]
+[[Image:25977390.gif]]
+|Ensuite faite la nouvelle action ''Ramasser le coffre''. Vous récupérez 1 Bouclier en fer, 20 Bouteilles d'alcool, 50 Unités de grès, 1 Moule pour lame en fer et le [[Image:25977390.gif|30px|link=Objets_de_quête#Parchemin crasseux de Rackham]]Parchemin crasseux de Rackham.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+    "Frère pirate, j'ai laissé dans ce coffre ce qu'il te faudra pour survivre à l'étape suivante. J'ai perdu une main il y a quelques mois, dévorée par un terrible requin. Heureusement j'arrive toujours à tenir une bouteille de l'autre main. Retrouve le requin qui m'a mutilé quand je tenais l'indice que j'allais dissimuler dans le coffre. Ces bêtes se dévorant entre elles, cela risque d'être compliqué de trouver le bon, mais un pirate ne se laisse pas décourager par une partie de pêche difficile ! Je t'attends frère !
+    R."
+|}
+|-
+|[[image:Chasser_le_grand_requin_blanc.gif]]
+[[Image:60397388.gif]]
+|Rendez-vous sur une case Lagon de [[Mokona]] (A1, B1, C3, E9, G8, G9, H9, I9) et faîtes l'action ''Chasser le grand requin blanc''. L'action apparaît sur l'une des cases Lagon de manière aléatoire une fois par heure. Si vous vainquez le Grand requin blanc, vous obtenez 900 Poisson, 50 Point d'aventure, 100 Pointe en os et la [[Image:60397388.gif|30px|link=Objets_de_quête#Bouteille avec un message dedans]]Bouteille avec un message dedans.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ Le message de la bouteille est le suivant :
+
+ "Frère pi..te, qu'y a-t-il de pl.s t.is.e pour nous que d'être o..igé de p.rcou..r les terres, ar..es de su.croît...
+ Je dois abs.lu.ment rendre l'ac..s à mon refuge d.g.e de nous, a.nsi je ser.. à l'abri de mon sat.né c..sin.
+ Il n'aura pas mon t.és.., il app.rtient aux P.r.es !
+ Le .ode est .orme., les ..ens d'un pirate lui .ppar.ie..ent jusqu'à ce qu'un a.tre lui p..nne.
+ Sur ce.te .le où le .éser. ..mpe tu devras br.le. là ou est i.scri. notre .a.q.e. Tu tro..eras alors la c.é qui ser...a à .uv.ir mon r.fu.e.
+ Je t'at..nds frè.e !
+ R."
+
+'''Taduction :'''
+ "Frère pirate, qu'y a-t-il de plus triste pour nous que d'être obligé de parcourir les terres, arides de surcroît.
+ Je dois absolument rendre l'accès à mon refuge digne de nous, ainsi je serai à l'abri de mon satané cousin.
+ Il n'aura pas mon trésor, il appartient aux Pirates !
+ Le code est formel, les biens d'un pirate lui appartiennent jusqu'à ce qu'un autre lui prenne.
+ Sur cette ile où le désert rampe, tu devras brûler là où est inscrit notre marque. Tu troqueras alors la clé qui servira à ouvrir mon refuge.
+ Je t'attends frère !
+ R."
+|}
+|-
+|}
+
+===Chapitre 2===
+{|class="article-table" border="0" cellpadding="1" cellspacing="1"
+|-
+|[[image:Sabre_pirate.gif]]
+|Équipez-vous du [[Image:Sabre_pirate.gif|30px|link=Armes#Sabre_pirate]]Sabre pirate, ce sera nécessaire pour faire apparaître les nouvelles actions tout au lent de ce chapitre.
+|-
+|[[image:Brûler_la_marque_pirate.gif]]
+|Rendez-vous à [[Karaho]] à la case C8 et faites la nouvelle action ''Brûler la marque pirate'' en échange de 5 [[Image:Bidon d'essence.gif|30px|linkArtefacts_spéciaux#Bidon_d'essence]]Bidons d'essence et 30[[Image:Boîte d'allumettes.gif|30px|linkArtefacts_spéciaux#Boîte d'allumettes]] Boîtes d'allumettes.
+|-
+|[[image:Fouiller_les_cendres.gif]]
+|Executez la nouvelle action ''Fouiller les cendres'' pour récupérer 1[[Image:Idole_en_jade.gif|30px|link=Objets de quête#Idole en jade]]Idole en jade, 2[[Image:Pointe_en_fer.gif|30px|link=Bidouilles_d'outillage#Pointe_en_fer]] pointes en fer, 50[[Fichier:Point aventure.gif|30px|link=Points_d'aventure]] points d'aventure
+|-
+|[[image:Présenter_l'idole_à_la_source.gif]]
+|Rendez-vous à [[Shaolan]] à la case F7 et faites la nouvelle action ''Présenter l'idole à la source'' pour vous rendre dans la Cachette de Rackham.
+|-
+|[[image:Fouiller_la_partie_droite.gif]]
+|Dans la cachette de Rackham, vous avez la possibilité d'effectuer les cinq actions suivantes dans l'ordre de votre choix:
+* ''Fouiller la partie droite''
+* ''Fouiller la partie gauche''
+* ''Fouiller la partie supérieure''
+* ''Fouiller la tourelle Nord''
+* ''Fouiller la tourelle Sud''
+Une fois ces cinq actions complétés, une nouvelle action apparaît: ''Fouiller le fond du fortin''.
+|-
+|[[image:Fouiller_la_partie_droite.gif]]
+|Si vous faites l'action ''Fouiller la partie droite'', cela vous coûte 1000 [[Fichier:Pierre.gif|30px|link=Matières premières#Pierres]]Pierres. Vous gagnez 5 Cordelettes, 5 Tissus épais, 1 Anti-poison et 20 Munitions pour pistolet à silex.
+
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+"Vous enjambez des poutres et des caisses, vous manquez à plusieurs reprises de trébucher. Vous entrez dans une sorte de remise et vous fouillez les lieux. Vous ouvrez une porte d'où provient une forte odeur de soufre. Vous voyez une énorme cage dans un coin de la salle avec une sorte de tapis bondé d'objets divers. Vous voyez au fond de cette salle différents trous avec des annotations au-dessus : 50cm, 25cm, 10cm. Il s'agit d'un jeu comme à la fête foraine! Il faut jeter des objets dans les trous pour faire tourner le tapis afin d'amener les objets au bord de la cage.  Vous prenez une énorme quantité de pierre et vous commencez à jouer... après un très long moment vous gagnez!"
+|}
+|-
+|[[image:Fouiller_la_partie_gauche.gif]]
+|Si vous faites l'action ''Fouiller la partie gauche'', cela vous coûte 100 Cristaux luminescents et 1 Pioche de mineur. Vous gagnez 1 Bouclier en bois, 1 Pistolet a silex, 1 Sabre pirate.
+|-
+|[[image:Fouiller_la_partie_supérieure.gif]]
+|Si vous faites l'action ''Fouiller la partie supérieure'', cela vous coûte 1 Hache de bûcheron. Vous gagnez 20 Grès, 20 Fer, 20 Sable à vert, 100 Bois, 5 Poudre noire.
+
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+"Vous gravissez l'escalier en bois en essayant de ne pas traverser une marche pourrie. Vous êtes sur la palissade, vous surplombez le fortin et d'où vous êtes vous voyez l'envers de la cascade. Il y a tout un tas de débris ici, vous fouillez un peu le coin et tombez sur plusieurs sacs suspendus à une énorme poutre. Vous prenez votre hache de bûcheron et abattez cette poutre."
+|}
+|-
+|}
+
+
+
+====Fouiller la tourelle Nord====
+
+[[image:Fouiller_la_tourelle_Nord.gif]]
+
+► Matériel nécessaire :
+*Pioche de mineur : 1
+*Ciseau à tôle : 1
+*Loupe : 1
+
+► Le message :
+
+ Vous arrivez difficilement à mettre un pied devant l'autre tellement il y a des débris au sol, lorsque vous vous arrêtez net.
+ Vous avez senti un filet d'air vous souffler sur le visage provenant d'une partie rocheuse de la tourelle. C'est un passage secret.
+ Vous prenez votre pioche et frappez sur la pierre puis vous arrivez à vous frayer un chemin et entrer dans un couloir humide. Près d'une centaine de mètres plus loin, vous arrivez dans un cul de sac et faites face à un sarcophage en métal blanc assez fin.
+ Vous prenez un ciseau à tôle et entamez l'ouverture du sarcophage. Cela vous prend plusieurs heures et à la fin vous arrivez à dégager les parties métalliques.
+ Vous voyez une grosse grille protégeant une armoire métallique et vous êtes fasciné par le système d'ouverture qui est devant vous.
+ Des tubes, des glissières, des billes de métal, des ressorts, un vrai casse-tête.
+ Vous comprenez que le point de départ est cette bouteille qui contient un liquide bleu qui, lorsqu'il sera en ébullition soulèvera le bouchon, déclenchant tout le reste du mécanisme.
+ Bizarrement dans cette pièce sombre vous remarquez un filet de lumière provenant du plafond.
+ Vous prenez un morceau du sarcophage pour dévier la lumière puis vous la faites passer dans la loupe en direction de la bouteille.
+ Au bout d'un instant vous voyez des bulles ! Ça marche !
+ Le bouchon saute, entraînant le départ d'une bille sur des rails qui vient heurter un morceau de bois qui bascule pour laisser passer un filet d'eau etc... Tout ce chemin dure quelques secondes puis vous sentez que la grille bouge.
+ Vous ouvrez l'armoire facilement.
+
+► Gain :
+*Livre de poterie 1 : 1
+*Arc des anciens : 1
+*Gros fer de masse : 1
+*Petit fer de masse : 1
+*Fer de pioche : 1
+*Fer de hache : 1
+*Lame en fer : 1
+*Pierres d'affûtage : 2
+
+
+====Fouiller la tourelle Sud====
+
+[[image:Fouiller_la_tourelle_Sud.gif]]
+
+► Matériel nécessaire :
+*Fusée : 1
+*Lance : 1
+*Ficelles : 10
+*Cordelettes : 50
+
+► Le message :
+
+ Vous empruntez l'escalier en colimaçon de la tourelle puis, au bout de quelques minutes vous arrivez au sommet.
+ Vous jetez un œil par les créneaux en pierre de la tour, et votre regard s'arrête sur une sorte de promontoire naturel de la grotte, inaccessible à pied et qui ne peut être remarqué que de ce point de vue.
+ Sur ce promontoire vous voyez une très grosse caisse.
+ Vous prenez une lance et une fusée de détresse que vous attachez fortement l'une à l'autre avec de la ficelle. Vous attachez la cordelette au bout de la lance.
+ Vous placez la lance sur un créneau, visez un peu au dessus de la caisse et mettez le feu à la fusée.
+ La lance fonce vers le promontoire et se plante violemment dans la roche. Vous testez la lance en tirant sur la cordelette puis attachez cette dernière autour d'un créneau.
+ Vous avez fait une tyrolienne que vous empruntez jusqu'au promontoire.
+ Vous ouvrez la grosse caisse...
+
+► Gain :
+*Casserole : 20
+*Unités de lapis-lazuli : 50
+*Tube en acier : 1
+*Flèches des anciens : 200
+*Billes de plomb : 5
+
+====Fouiller le fond du fortin====
+
+[[Image:Fouiller le fond du fortin.gif]]
+
+► Matériel nécessaire :
+*Idole en jade : 1
+*Avoir fouillé tout le reste du fortin
+
+► Le message :
+
+ Vous vous dirigez vers l'arrière du fortin et vous remarquez un escalier qui descend dans le sol.
+ Vous arrivez dans une salle assez bien éclairée et vous remarquez une stèle en pierre où est posé un livre.
+ Cette scène vous rappelle vaguement quelque chose et vous sortez l'idole de votre poche.
+ 
+ Vous vous approchez de la stèle, vous frottez le menton, dépoussiérez l'idole,  puis vous vous frottez les doigts engourdis par le stress.
+ Vous pensez même entendre une musique dans votre tête !
+ Vous approchez votre main gauche du livre tandis que votre main droite tient l'idole.
+ D'un geste sûr et habile vous retirez le livre et posez l'idole !
+ 
+ Vous ressortez de la salle en vous disant que finalement ce n'était pas si compliqué que ça !
+
+► Gain :
+*livre d'arme 5.
+
+==Exclusivités==
+Éléments présents dans le jeu temporairement pour la durée de la quête.
+
+===Objets===
+[[Image:Message de Rackham.gif|link=Objets de quête#Message de Rackham]][[Image:60397388.gif|link=Objets de quête#Bouteille avec un message dedans]][[Image:61547904.gif|link=Objets de quête#Pointe en os]][[Image:14622004.gif|link=Objets de quête#Billes de plomb]][[Image:Idole_en_jade.gif|link=Objets de quête#Idole en jade]][[Image:11081290.gif|link=Objets de quête#Message du grimoire de Rackham]][[Image:25977390.gif|link=Objets de quête#Parchemin crasseux de Rackham]]
+
+
+[[Catégorie:Quêtes]]
+[[Catégorie:Pages à retravailler]]

@@ -1,0 +1,90 @@
+'''La quête de l'élu légendaire''' est une des quêtes proposées aux joueurs dans [[650km]].
+
+
+==Indices==
+Message d'annoncement:
+
+ '''"Un avion de goodies japonais s'est écrasé sur une des îles..."'''
+
+ '''"...mais son contenu s'est déversé dans tout l'archipel."'''
+
+ '''"En cas de danger, seul l'élu pourra de l'aide trouver..."'''
+ 
+ '''"Sur les sites de crash, j'ai perdu toutes mes affaires !!!"'''
+
+ 
+==Solution==
+{|class="article-table" border="0" cellpadding="1" cellspacing="1"
+|[[Fichier:Pantalon_de_l'elu.gif|center]] 
+[[Fichier:Veste_de_l'elu.gif|center]] 
+[[Fichier:Bottes_de_l'elu.gif|center]] 
+[[Fichier:Bonnet_de_l'elu.gif|center]]
+[[Fichier:L'epee de l'elu.gif|center]]
+[[Fichier:Gant gauche de l'elu.gif|center]]
+[[Fichier:Gant droit de l'elu.gif|center]]
+|Récupérez les [[Vêtements#Vêtements_de_l'élu|vêtements de l'élu]] sur les sites de crash ou en se baladant sur les îles. Les vêtements de l'élu sont aussi disponibles dans les [[Ruines]] d'[[Inaho]] (à travers les Salles de l'élu. Le chemin le plus court pour les Ruines vers la salle de l'élu est le suivant : DGCCCCD) ou en boutique avec l'achat du [[Artefacts_d'ensemble#Cristal_de_la_tenue_de_l'élu|Cristal de la tenue de l'élu]] 
+|-
+|[[Fichier:Ocarina.gif|center]]
+[[Fichier:Ocarina_de_l'elu.gif|center]]
+|Équippez-vous des vêtements de l'élu et rendez-vous dans la salle de l'élu (dans les Ruines d'Inaho) pour obtenir l'ocarina.
+|-
+|[[Fichier:Entrer_dans_les_ruines.gif|center]]
+|Sortez et allez dans la salle Ocarina.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ '' Lorsque vous entrez dans cette salle vous entendez des chants d’oiseaux qui harmonisent les lieux. Face à vous vous voyez une sorte de Harpe incrustée dans la pierre, mais en guise de corde pour voyez de longs cristaux qui semblent s’illuminer au chant des oiseaux.
+ Sous la harpe vous voyez une inscription : « Joue pour moi la belle mélodie entendue. » Vous sortez votre Ocarina et soufflez dedans. Soudainement tous les chants s’arrêtent, comme si les oiseaux attendaient une mélodie.''
+|}
+|-
+|[[Fichier:Note_rouge.gif|center]]
+[[Fichier:Note_vert.gif|center]]
+[[Fichier:Note_bleue.gif|center]]
+[[Fichier:Note_jaune.gif|center]]
+|Quatre actions apparaissent: Jouer une note courte et aiguë (Rouge), Jouer une note courte et grave (vert), Jouer une note longue et aiguë (Bleu) et Jouer une note longue et grave (Jaune).
+
+Les joueurs sont invités à deviner l'ordre de la musique en essayant différentes combinaisons, une fausse note et l'orcarina se brise vous forçant à refaire la quête. En faisant une fausse note, vous risquez aussi de perdre 60% de santé et 6 de solidité à vos vêtements.
+
+Exécuter dans l'ordre suivant ces actions:
+J-V-V-V-V-V-R-R-V-V-V-V-V-R-R-V-V-V-V-V-R-R-B-V-J-R-R-R-R-B
+
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+'''Vous faîtes la bonne combinaison de notes:'''
+ Vous soufflez dans l'instrument et un son se fait entendre. Au bout d'un moment vous entendez le chant des oiseaux qui semblent mimer votre musique. Vous voyez les cristaux s'illuminer d'une vive lumière blanche lorsque vous voyez la harpe s'avancer vers vous. En fait l'instrument cachait l'entrée d'une salle qui est malheureusement vide!''
+ 
+'''Vous faîtes une fausse note:'''
+ Vous observez les oiseaux mais ils semblent toujours profondément endormis. La mélodie commençait bien mais n'est pas arrivé à son terme. Le son horrible qui est sorti de l'ocarina l'a détruite. "
+ 
+'''Vous faîtes une fausse note (et perdez votre Santé):'''
+ '' Vous soufflez dans l'instrument et un son se fait entendre. Vous voyez la harpe vibrer, les cristaux commencent à s'illuminer d'un bleu très vif. La lumière devient de plus en plus intense et un son strident se fait entendre, ça devient insupportable! Au bout d'un instant les cristaux éclatent en milliers de petits morceaux bien tranchants. Vous êtes transpercé de partout et heureusement que vos vêtements sont là pour vous protéger. L'ocarina s'est détruit suite à cet enchaînement de notes.
+|}
+|-
+
+|[[Fichier:Bouclier des anciens.gif|center]]
+[[Fichier:Point_aventure.gif|center]] 
+|L'ocanira se brise une fois la bonne combinaison faite. Le joueur reçoit un bouclier des anciens et 20 points d'aventure.
+|}
+
+==Récompenses==
+En exécutant la bonne combinaison de note dans la salle de l'ocarina. Le joueur reçoit:
+
+{|align="center"
+|[[image:Bouclier des anciens.gif|center|link=Boucliers#Bouclier_des_anciens]]
+|[[image:Point_aventure.gif|center|link=Points d'aventure]]
+|-
+|'''1'''
+|'''20'''
+|}
+
+Attention cependant pour chaque fausse combinaison, le joueur recevait au hasard une de ces santions:
+*-30% de santé, l'ocarina détruit mais 1 bouteille d'alcool, 1 pansement ou 1 touillette à café
+*-60% de santé, -6 points de solidité à tout l'équipement et l'ocarina détruit
+*-100% d'hygiène, -4 points de solidité à tout l'équipement et l'ocarina détruit
+*L'ocarina détruit
+
+
+[[Catégorie:Quêtes]]

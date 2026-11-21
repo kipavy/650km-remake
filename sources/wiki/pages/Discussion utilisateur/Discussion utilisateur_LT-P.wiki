@@ -1,0 +1,82 @@
+Je suis d'accord c'est C.... pas de labo de chimie, pas de livre de chimie, pas de vêtement de l'élu AUCUN, pas vu la salle des dés, pas de hache de cérémonie, pas de    enfin bref un livre du forgeron et un escabeau ouais!!!
+
+Bon tout d'abord, je ne sais pas ou envoyer un message perso donc je passe par ici, si c'est une erreur, dit le moi tout de suite.
+
+J'ai créer un robot capable de visité les ruines tout seul, normalement c'est autorisé , vue que ce n'est pas de la triche (je suis juste les liens mais par un programme informatique).
+
+Enfin bref, je ne suis pas la pour sa : le fait est que j'ai fini les ruines de Karaho (146 salles pour moi), et mon robot tourne actuellement sur les ruines d'Inaho (actuellement 89 salles de trouvé).
+
+Je voulais savoir si les résultats de mes recherches vous interressez ou pas pour votre wiki.
+
+:Évidemment ;)
+:Ton robot détecte le type de salle ? (le plus intéressant) [[Utilisateur:MrSoul|MrSoul]] 29 juillet 2008 à 19:13 (UTC)
+
+:Si tu cherchais à me laisser un message, c'est effectivement le bon endroit : tu es sur ma page de discussion :)
+:Lors de ma première visite des ruines, j'avais également songé à faire un truc du genre à base de curl faisant un recouvrement avec un DFS. Et puis, finalement j'ai renoncé : je n'étais pas assez motivé par le jeu pour que ça m'amuse. Mais effectivement, c'est intéressant. Aussi bien les résultats (arbres) que le code (je suis curieux de voir comment tu as géré l'authentification). [[Utilisateur:LT-P|LT-P]] 29 juillet 2008 à 19:22 (UTC)
+
+== plan des ruines ==
+
+Bon si je suis au bonne endroit alors. par contre si tu veux me laisse ton msn, parce que expliquer le code ici.
+
+Aller jme lance : 
+J'ai une formation PHP, Mysql, HTML, javascript (enfin j'ai appris sa quoi).
+
+donc j'ai lancé un serveur local, et j'appelle un page web qui fait parti de se serveur, avec une iframe qui contient la page de 650km (je me suis logué avec un autre onglet sous firefox), mon JS Rafraichis cette page mais en envoyant en plus le contenu de l'iframe (le code source).
+
+apres coté php j'analyse la page (non sans mal, en parsant le XML, d'ailleur Omegame devrait faire gaffe a leur code, il est tout bugué, j'ai du le corrigé avec des fonctions byu me). Je trouve les icones dispos, dissocie les direction dispo avec les actions) . si y a des actions je renvoie la page avec ladresse de l'action pour l'iframe en stockant le log dans une BDD, sinon je me déplace en choisissant la direction grace a un algo de resolution de labyrinthe que j'ai créer. 
+Bon mes explications sont un peu floue je sais ^^
+
+Enfin bref, si tu veux un avant gout de ma fonction pour afficher les infos de la BDD, va voir ici : [http://giefa.fr/divers/650km/inaho.htm ICI (inaho pas fini] ou ici : [http://giefa.fr/divers/650km/karaho.htm ICI (karaho sans actions], tout les liens sont bugué (vers mon serveur local donc c'est pas la peine d'essayer...), c'est mon début d'Inaho, pour karaho j'ai aucune action, donc je le relancerais peut etre...
+
+[[Utilisateur:Tukan|Tukan]] 29 juillet 2008 à 19:49 (UTC)
+
+
+PS : Je veux faire un script pour les notes de musiques mais sa donne 1152921504606846976 (4^30) possibilité... Est-ce que dès qu'on fait une fausse note sa le dit? Dans ce cas la on pourrait descendre le nombre de possibilité (j'ai pas le calcul sous la main, faudrait que je refléchisse 5 minutes). Enfin bref, je sais pas ou tu en est dans cette quete mais si tu a des infos pourrait tu mes les fournir. Merci d'avance.
+
+PS2 : Je vien de finir la parti gauche quand on rentre d'Inaho, soit 187 salles..., qui a dit que les ruines était petites ^^
+
+
+29 juillet 2008 à 21:21 Bochon : WOAW,j'ai rien compris,mais je vous fais part de toute mon ADMIRATION; pour le boulot fourni et pour le partage de vos résultats(enfin je crois pas trouvé mais pas douée du tout) De tout coeur chapeau bas
+
+[[Utilisateur:Tukan|Tukan]] 30 juillet 2008 à 12:54 (UTC) : Merci beaucoup, pour Inaho, maintenant j'en suis a 172 salles donc il va falloir que fasse un script pour pouvoir trouver les similitude et les regroupé (les redondances), pour simplifié le schéma enfin je ferais sa quand les ruines seront fermer, pour le moment j'essaye de faire un max de salles...
+
+:J'avais commencé à faire un outil à base de curl qui utilisait mon jeton d'authentification pour se connecter, qui récupérerait la page web et passait un parser dessus pour faire une extraction des actions et résultats. J'ai rapidement arrêté quand je me suis rendu compte, qu'au fond, je n'étais pas a suffisamment intéressé par le jeu pour me taper toutes les regexp du parser, et surtout répercuter les modifications lors des mises à jour du jeu. L'ontologie des ruines simple, surtout depuis qu'elles sont un arbre et non plus un graphe. En revanche, gérer les cas particuliers (attaque aléatoire d'animaux, actions uniquement disponible après d'autres actions au résultat aléatoire, etc) est chiant au possible.
+:Si ça intéresse des gens, je peux essayer de me motiver sur les données qui ont été extraites par Tukan et produire des cartes. Il me faudra juste une présentation du format utilisé pour que je ne passe pas des heures à faire de l'ingénierie inverse :) Mais comme je l'ai dis, 650km ne m'intéresse plus, donc il faudra vraiment me motiver. [[Utilisateur:LT-P|LT-P]] 31 juillet 2008 à 18:22 (UTC)
+::Aller LP-T, Aller LP-T, Alleeeeeerrrr...
+::ou encore
+::Vas-y LP-T, montre nous tes carteuux, vas-y LP-T montre nous ton... grrr, je trouve pas la bonne rime, j'abandonne :D [[Utilisateur:MrSoul|MrSoul]] 31 juillet 2008 à 19:02 (UTC)
+
+Go,go, go j'ai tant d"admiration pour ce boulot si tu laisses tomber c'esi une icône qui s'écroule!!!
+
+Tukan 1 août 2008 à 09:49 (UTC) : Moi j'ai utiliser un parser XML existant, mais c vrai qu'il y avait bcp d'aléatoire mais finalement, j'ai réussi ^^ Par Contre si tu veux faire un plan par rapport a ce que j'ai fait, il serait plus simple que se soit moi qu'il le fasse, tu me dit quelle outils tu utilise pour créer une carte. Si tu veux savoir comment sont stocker les données, elle sont stocké dans une Base De Donnée MySQL, sous la forme d'une liste doublement chainé en un peut plus compliqué (Chaque enregistrement, qui représente chacun une salle, contient L'ID de l'enregistrement de la salle parent, la direction utiliser pour acceder a cette salle (gauche, ttdroit, droite), les directions possible a partir de cette salle, et les ID des salles correspondant a ces directions), voila pour le stockage brut des données. Apres, j'ai créer une fonction récursive pour voir l'arbre.
+
+Mais je pense qu'il y a énormément de redondance dans les ruines d'Inaho, j'ai par exemple 7 salles pour combattre le dinosaure...
+
+== Adoption ==
+
+Salut !<br />
+Je suis actuellement en train de recenser les wikis francophones. Celui-ci a peu d'activité récente et tu ne t'es pas connecté depuis un certain temps.<br />
+Reste-t-il des choses à effectuer sur le wiki ? Si oui, puis-je proposer ce wiki à l'adoption ?<br />
+[[Utilisateur:Wyz|Wyz]] novembre 25, 2010 à 22:49 (UTC)
+
+== Adoption ==
+
+Salut !<br />
+Je suis actuellement en train de recenser les wikis francophones. Celui-ci a peu d'activité récente et tu ne t'es pas connecté depuis un certain temps.<br />
+Reste-t-il des choses à effectuer sur le wiki ? Si oui, puis-je proposer ce wiki à l'adoption ?<br />
+[[Utilisateur:Wyz|Wyz]] novembre 25, 2010 à 22:51 (UTC)
+
+----
+
+Bonjour Wyz,
+
+Je me permet de répondre à votre question, puisque comme vous le dites, cet utilisateur ne s'est plus connecté depuis un certain temps. Je m'excuse si je n'avais pas le droit de donner mon avis ici.
+
+Pour vous répondre, oui il reste des choses à effectuer, puisque il traite d'un jeu qui a une constante évolution dans le temps. Donc à chaque nouveauté, ce wiki s'agrandit :)
+
+Après, il reste certaines pages qui sont incomplètes, et qui là aussi évolue fréquemment. Pour faire simple et prendre un exemple. Une action peut donner différents résultats, et parfois ceux-ci ne sont pas recensés car pas encore obtenu.
+
+Bonne journée.
+
+
+[[Utilisateur:Psikopat|Psikopat]] novembre 27, 2010 à 14:26 (UTC)

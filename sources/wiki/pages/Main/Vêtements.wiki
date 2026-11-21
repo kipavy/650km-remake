@@ -1,0 +1,1221 @@
+Il est possible d'équiper des Vêtements pour augmenter sa défense et/ou son attaque.
+
+Les vêtements sont généralement présentés comme des kits avec une pièce pour chaque partie du corps: la tête, les mains droite et gauche, le corps, les jambes et les pieds. S'il n'est pas possible de fabriquer un kit en une fois, il faut fabriquer chaque pièce une par une. Toutefois, il est possible d'acheter des kits complets en boutiques.
+
+==Vêtements fabricables==
+===Vêtements en tissu===
+Disponible avec le [[Livres#Manuels de couture|Manuel de couture 1]].
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Calot en tissu
+!Veste en tissu
+!Pantalon en tissu
+|-
+!
+|[[Image:9598175.gif]]
+|[[Image:Veste en tissu.gif]]
+|[[Image:19466425.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|Un calot en tissu fait main.
+|Une veste en tissu faite main.
+|Un pantalon en tissu fait main.
+|-
+!Effet
+|Défense : +2
+Solidité : 10
+|Défense : +3
+Solidité : 10
+|Défense : +2
+Solidité : 15
+|-
+!Fabrication
+|20{{objet|Tissu|Ressources de base}}
+|100{{objet|Tissu|Ressources de base}}
+|50{{objet|Tissu|Ressources de base}}
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Gant droit en tissu
+!Gant gauche en tissu
+!Chaussettes en tissu
+|-
+!
+|[[Image:48569536.gif]]
+|[[Image:38960753.gif]]
+|[[Image:47380238.gif]]
+|-
+!Emplacement
+|Main droite
+|Main gauche
+|Pieds
+|-
+!Description
+|Un gant droit en tissu fait main.
+|Un gant gauche en tissu fait main.
+|Une paire de chaussettes en tissu faite main.
+|-
+!Effet
+|Défense : +1
+Solidité : 5
+|Défense : +1
+Solidité : 5
+|Défense : +1
+Solidité : 10
+|-
+!Fabrication
+|10{{objet|Tissu|Ressources de base}}
+|10{{objet|Tissu|Ressources de base}}
+|30{{objet|Tissu|Ressources de base}}
+|-
+|}
+
+===Vêtements en toile===
+Disponible avec le [[Livres#Manuels de couture|Manuel de couture 2]].
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Calot en toile
+!Veste en toile
+!Pantalon en toile
+|-
+!
+|[[Image:41354936.gif]]
+|[[Image:Veste en toile.gif]]
+|[[Image:58628646.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|Un calot en toile grossière.
+|Une veste en toile grossière.
+|Un pantalon en toile grossière.
+|-
+!Effet
+|Défense : +2
+Solidité : 15
+|Défense : +4
+Solidité : 20
+|Défense : +8
+Solidité : 20
+|-
+!Fabrication
+|2{{objet|Toile imperméable|Matières premières}}
+5{{objet|Ficelle|Bidouilles de fixation}}
+|5{{objet|Toile imperméable|Matières premières}}
+20{{objet|Ficelle|Bidouilles de fixation}}
+|4{{objet|Toile imperméable|Matières premières}}
+10{{objet|Ficelle|Bidouilles de fixation}}
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Gant droit en toile
+!Gant gauche en toile
+!Chaussettes en toile
+|-
+!
+|[[Image:29869092.gif]]
+|[[Image:90592120.gif]]
+|[[Image:59417620.gif]]
+|-
+!Emplacement
+|Main droite
+|Main gauche
+|Pieds
+|-
+!Description
+|Un gant droit en toile grossière.
+|Un gant gauche en toile grossière.
+|Une paire de chaussettes en toile grossière.
+|-
+!Effet
+|Défense : +2
+Solidité : 10
+|Défense : +2
+Solidité : 10
+|Défense : +2
+Solidité : 15
+|-
+!Fabrication
+|1{{objet|Toile imperméable|Matières premières}}
+1{{objet|Ficelle|Bidouilles de fixation}}
+|1{{objet|Toile imperméable|Matières premières}}
+1{{objet|Ficelle|Bidouilles de fixation}}
+|2{{objet|Toile imperméable|Matières premières}}
+2{{objet|Ficelle|Bidouilles de fixation}}
+|}
+
+===Vêtements en peau argentée===
+Disponible avec le [[Livres#Manuels de couture|Manuel de couture 3]].
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Calot argenté
+!Veste argentée
+!Pantalon argenté
+|-
+!
+|[[Image:12652451.gif]]
+|[[Image:Veste en peau argentée.gif]]
+|[[Image:59328217.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|Un très beau calot en peau argentée.
+|Une très jolie veste en peau argentée.
+|Un très joli pantalon en peau argentée.
+|-
+!Effet
+|Défense : +3
+Solidité : 20
+|Défense : +10
+Solidité : 25
+|Défense : +8
+Solidité : 25
+|-
+!Fabrication
+|15{{objet|Peau argentée|Matières premières}}
+15{{objet|Ficelle|Bidouilles de fixation}}
+|15{{objet|Peau argentée|Matières premières}}
+30{{objet|Ficelle|Bidouilles de fixation}}
+|10{{objet|Peau argentée|Matières premières}}
+20{{objet|Ficelle|Bidouilles de fixation}}
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Gant droit argenté
+!Gant gauche argenté
+!Chaussettes argentées
+|-
+!
+|[[Image:35262280.gif]]
+|[[Image:3659021.gif]]
+|[[Image:45107625.gif]]
+|-
+!Emplacement
+|Main droite
+|Main gauche
+|Pieds
+|-
+!Description
+|Un très beau gant droit en peau argentée.
+|Un très beau gauche droit en peau argentée.
+|Une très belle paire de chaussettes en peau argentée.
+|-
+!Effet
+|Défense : +3
+Solidité : 15
+|Défense : +3
+Solidité : 15
+|Défense : +3
+Solidité : 20
+|-
+!Fabrication
+|5{{objet|Peau argentée|Matières premières}}
+5{{objet|Ficelle|Bidouilles de fixation}}
+|5{{objet|Peau argentée|Matières premières}}
+5{{objet|Ficelle|Bidouilles de fixation}}
+|10{{objet|Peau argentée|Matières premières}}
+10{{objet|Ficelle|Bidouilles de fixation}}
+|}
+
+===Vêtements en cuir===
+Disponible avec le [[Livres#Manuels de couture|Manuel de couture 3]] ou achetable avec [[Image:Valise d'habits du survivant.gif|30px|link=Artefacts_d'ensemble#Valise d'habits du survivant]][[Artefacts_d'ensemble#Valise d'habits du survivant|Valise d'habits du survivant]] en boutique.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Calot en cuir
+!Veste en cuir
+!Pantalon en cuir
+|-
+!
+|[[Image:27505473.gif]]
+|[[Image:Veste en cuir.gif]]
+|[[Image:42478478.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|Un calot en cuir.
+|Une veste en cuir.
+|Un pantalon en cuir.
+|-
+!Effet
+|Défense : +4
+Solidité : 25
+|Défense : +14
+Solidité : 30
+|Défense : +10
+Solidité : 30
+|-
+!Fabrication
+|10{{objet|Pièce de cuir|Matières premières}}
+15{{objet|Ficelle|Bidouilles de fixation}}
+|50{{objet|Pièce de cuir|Matières premières}}
+30{{objet|Ficelle|Bidouilles de fixation}}
+|30{{objet|Pièce de cuir|Matières premières}}
+10{{objet|Ficelle|Bidouilles de fixation}}
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Gant droit en cuir
+!Gant gauche en cuir
+!Chaussettes en cuir
+|-
+!
+|[[Image:15161826.gif]]
+|[[Image:30913000.gif]]
+|[[Image:1848173.gif]]
+|-
+!Emplacement
+|Main droite
+|Main gauche
+|Pieds
+|-
+!Description
+|Un gant droit en cuir.
+|Un gant gauche en cuir.
+|Une paire de chaussettes en cuir.
+|-
+!Effet
+|Défense : +4
+Solidité : 20
+|Défense : +4
+Solidité : 20
+|Défense : +4
+Solidité : 25
+|-
+!Fabrication
+|2{{objet|Pièce de cuir|Matières premières}}
+10{{objet|Ficelle|Bidouilles de fixation}}
+|2{{objet|Pièce de cuir|Matières premières}}
+10{{objet|Ficelle|Bidouilles de fixation}}
+|8{{objet|Pièce de cuir|Matières premières}}
+20{{objet|Ficelle|Bidouilles de fixation}}
+|}
+
+===Vêtements en cuir tanné===
+Disponible avec le [[Livres#Manuels de couture|Manuel de couture 4]].
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Calot en cuir tanné
+!Veste en cuir tanné
+!Pantalon en cuir tanné
+|-
+!
+|[[Image:15194962.gif]]
+|[[Image:Veste en cuir tanné.gif]]
+|[[Image:73502644.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|Un calot en cuir tanné.
+|Une veste en cuir tanné.
+|Un pantalon en cuir tanné.
+|-
+!Effet
+|Défense : +5
+Solidité : 30
+|Défense : +17
+Solidité : 35
+|Défense : +13
+Solidité : 35
+|-
+!Fabrication
+|30{{objet|Pièce de cuir|Matières premières}}
+20{{objet|Silex|Matières premières}}<br/>
+25{{objet|Ficelle|Bidouilles de fixation}}
+|70{{objet|Pièce de cuir|Matières premières}}
+20{{objet|Silex|Matières premières}}<br/>
+40{{objet|Ficelle|Bidouilles de fixation}}
+|50{{objet|Pièce de cuir|Matières premières}}
+10{{objet|Silex|Matières premières}}<br/>
+30{{objet|Ficelle|Bidouilles de fixation}}
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Gant droit en cuir tanné
+!Gant gauche en cuir tanné
+!Chaussettes en cuir tanné
+|-
+!
+|[[Image:86767572.gif]]
+|[[Image:26856790.gif]]
+|[[Image:99385383.gif]]
+|-
+!Emplacement
+|Main droite
+|Main gauche
+|Pieds
+|-
+!Description
+|Un gant droit en cuir tanné.
+|Un gant gauche en cuir tanné.
+|Une paire de chaussettes en cuir tanné.
+|-
+!Effet
+|Défense : +5
+Solidité : 25
+|Défense : +5
+Solidité : 25
+|Défense : +5
+Solidité : 30
+|-
+!Fabrication
+|10{{objet|Pièce de cuir|Matières premières}}
+5{{objet|Silex|Matières premières}}<br/>
+15{{objet|Ficelle|Bidouilles de fixation}}
+|10{{objet|Pièce de cuir|Matières premières}}
+5{{objet|Silex|Matières premières}}<br/>
+15{{objet|Ficelle|Bidouilles de fixation}}
+|20{{objet|Pièce de cuir|Matières premières}}
+10{{objet|Silex|Matières premières}}<br/>
+20{{objet|Ficelle|Bidouilles de fixation}}
+|}
+
+===Vêtements en peau d'ours blanc===
+Disponible avec le [[Livres#Manuels de couture|Manuel de couture 4]] ou achetable avec [[Image:Malle de rosiesite.gif|30px|link=Artefacts_d'ensemble#Malle de rosiesite]][[Artefacts_d'ensemble#Malle de rosiesite|Malle de rosiesite]] en boutique. Ce kit fut créé par le joueur Rosiesite.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Capuche en peau d'ours blanc
+!Veste en peau d'ours blanc
+!Veste en cuir
+|-
+!
+|[[Image:Capucheours.gif]]
+|[[Image:Vesteours.gif]]
+|[[Image:Pantalonours.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|Cette capuche en fourrure blanche représente la tête d'un ours.
+|Cette veste en fourrure d'ours blanc a un col en peau de serpent naja.
+|Ce pantalon en fourrure d'ours blanc tient très chaud.
+|-
+!Effet
+|Défense : +7
+Solidité : 35
+|Défense : +20
+Solidité : 40
+|Défense : +15
+Solidité : 40
+|-
+!Fabrication
+|35{{objet|Pièce de cuir|Matières premières}}
+25{{objet|Fourrure d'ours blanc|Matières premières}}<br/>
+1{{objet|Fil et aiguille|Artefacts d'amélioration}}
+|60{{objet|Pièce de cuir|Matières premières}}
+30{{objet|Fourrure d'ours blanc|Matières premières}}<br/>
+2{{objet|Fil et aiguille|Artefacts d'amélioration}}
+|40{{objet|Pièce de cuir|Matières premières}}
+20{{objet|Fourrure d'ours blanc|Matières premières}}<br/>
+2{{objet|Fil et aiguille|Artefacts d'amélioration}}
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Griffe droite d'ours blanc
+!Griffe gauche d'ours blanc
+!Bottes en peau d'ours blanc
+|-
+!
+|[[Image:Griffedroiteours.gif]]
+|[[Image:Griffegaucheours.gif]]
+|[[Image:Bottesours.gif]]
+|-
+!Emplacement
+|Main droite + Arme
+|Main gauche + Bouclier
+|Pieds
+|-
+!Description
+|Ce gant a des griffes acérées comme des rasoirs.
+|Ce gant a des griffes acérées comme des rasoirs.
+|Cette paire de bottes en fourrure d'ours blanc est drôlement agréable.
+|-
+!Effet
+|Défense : +6
+Attaque : +25<br/>
+Solidité : 100<br/>
+''s'utilise comme [[Armes|arme]]''
+|Défense : +6
+Attaque : +25<br/>
+Solidité : 100<br/>
+''s'utilise comme [[Armes|arme]]''
+|Défense : +6
+Solidité : 35
+|-
+!Fabrication
+|20{{objet|Pièce de cuir|Matières premières}}
+10{{objet|Fourrure d'ours blanc|Matières premières}}<br/>
+1{{objet|Fil et aiguille|Artefacts d'amélioration}}<br/>
+1{{objet|Pierre d'affûtage|Artefacts d'amélioration}}
+|20{{objet|Pièce de cuir|Matières premières}}
+10{{objet|Fourrure d'ours blanc|Matières premières}}<br/>
+1{{objet|Fil et aiguille|Artefacts d'amélioration}}<br/>
+1{{objet|Pierre d'affûtage|Artefacts d'amélioration}}
+|30{{objet|Pièce de cuir|Matières premières}}
+20{{objet|Fourrure d'ours blanc|Matières premières}}<br/>
+1{{objet|Fil et aiguille|Artefacts d'amélioration}}
+|-
+|}
+
+===Vêtements en maille légère===
+Disponible avec le [[Livres#Manuels de couture|Manuel de couture 5]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Camail
+!Veste brigandine
+!Haut de cuissarde brigandin
+|-
+!
+|[[Fichier:39606239.gif]]
+|[[Fichier:69369086.gif]]
+|[[Fichier:7719009.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|Un calot souple en maille légère.
+|Une veste brigandine comme celle du Moyen Age.
+|Un haut de cuissarde en maille.
+|-
+!Effet
+|Défense : +7
+Solidité : 35
+|Défense : +22
+Solidité : 40
+|Défense : +15
+Solidité : 40
+|-
+!Fabrication
+|1[[Image:15194962.gif|30px|link=#Vêtements en cuir tanné]]
+1{{objet|Chaîne|Bidouilles de fonderie}}
+|1[[Image:Veste en cuir tanné.gif|30px|link=#Vêtements en cuir tanné]]
+2{{objet|Chaîne|Bidouilles de fonderie}}<br/>
+20{{objet|Pointe en tôle|Bidouilles d'outillage}}
+|1[[Image:73502644.gif|30px|link=#Vêtements en cuir tanné]]
+4{{objet|Chaîne|Bidouilles de fonderie}}<br/>
+10{{objet|Pointe en tôle|Bidouilles d'outillage}}
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Gant droit en maille
+!Gant gauche en maille
+!Bas de cuissarde brigandin
+|-
+!
+|[[Fichier:54987958.gif]]
+|[[Fichier:81278433.gif]]
+|[[Fichier:93244572.gif]]
+|-
+!Emplacement
+|Main droite
+|Main gauche
+|Pieds
+|-
+!Description
+|Un gant maille souple et solide.
+|Un gant maille souple et solide.
+|Un bas de cuissarde en maille légère.
+|-
+!Effet
+|Défense : +7
+Solidité : 30
+|Défense : +7
+Solidité : 30
+|Défense : +7
+Solidité : 35
+|-
+!Fabrication
+|1[[Image:86767572.gif|30px|link=#Vêtements en cuir tanné]]
+1{{objet|Chaîne|Bidouilles de fonderie}}<br/>
+5{{objet|Pointe en tôle|Bidouilles d'outillage}}
+|1[[Image:26856790.gif|30px|link=#Vêtements en cuir tanné]]
+1{{objet|Chaîne|Bidouilles de fonderie}}<br/>
+5{{objet|Pointe en tôle|Bidouilles d'outillage}}
+|1[[Image:99385383.gif|30px|link=#Vêtements en cuir tanné]]
+1{{objet|Chaîne|Bidouilles de fonderie}}<br/>
+50{{objet|Tôle|Ressources de base}}
+|}
+
+
+==Costumes==
+===Vêtements de conquistador===
+Achetable avec le {{objet|Coffre de vêtements du conquistador|Artefacts d'ensemble}}[[Artefacts_d'ensemble#Coffre de vêtements du conquistador|Coffre de vêtements du conquistador]] en boutique.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Casque de conquistador
+!Armure de conquistador
+!Ceinturon de conquistador
+|-
+!
+|[[Image:Casque_conquistador.gif]]
+|[[Image:Armure_conquistador.gif]]
+|[[Image:Ceinturon_conquistador.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|Un casque de conquistador, bien lourd, en métal et orné de gravures et de symboles.
+|Une armure de conquistador, en métal et cuir, une vraie forteresse portative. 
+|Un ceinturon de conquistador avec ses plaques protectrices.
+|-
+!Effet
+|Défense : +10
+Solidité : 30
+|Défense : +20
+Solidité : 40
+|Défense : +9
+Solidité : 40
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Bottes de conquistador
+|-
+!
+|[[Image:Bottes_de_conquistador.gif]]
+|-
+!Emplacement
+|Pied
+|-
+!Description
+|Des bottes de conquistador en cuir et métal.
+|-
+!Effet
+|Défense : +5
+Solidité : 15
+|-
+|}
+
+
+===Vêtements de pirate===
+Achetable avec le {{objet|Tonneau des vêtements pirate|Artefacts d'ensemble}}[[Artefacts_d'ensemble#Tonneau des vêtements pirate|Tonneau des vêtements pirate]] en boutique.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Tricorne de pirate
+!Veste de pirate
+!Pantalon de pirate
+|-
+!
+|[[Image:23263521.gif]]
+|[[Image:46429599.gif]]
+|[[Image:13028141.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|Un vrai tricorne de pirate en bon état.
+|Une vraie veste de pirate rayée rouge et blanc. 
+|Un vrai pantalon de pirate rayé rouge et blanc.
+|-
+!Effet
+|Défense : +3
+Solidité : 25
+|Défense : +10
+Solidité : 30
+|Défense : +8
+Solidité : 30
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Bottes de pirate
+!Sabre pirate
+|-
+!
+|[[Image:98526215.gif]]
+|[[Image:Sabre pirate.gif]]
+|-
+!Emplacement
+|Pied
+|Arme
+|-
+!Description
+|De vraies bottes de pirates en cuir.
+|Un sabre de pirate en parfait état de conservation.
+|-
+!Effet
+|Défense : +3
+Solidité : 20
+|Voir [[Armes#Sabre pirate|Armes]]
+|-
+|}
+
+===Vêtements de l'élu===
+Achetable avec {{objet|Cristal de la tenue de l'élu|Artefacts d'ensemble}}[[Artefacts_d'ensemble#Cristal de la tenue de l'élu|Cristal de la tenue de l'élu]] en boutique.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Bonnet de l'élu
+!Veste de l'élu
+!Pantalon de l'élu
+|-
+!
+|[[Image:30635865.gif]]
+|[[Image:Veste_de_l'élu.gif]]
+|[[Image:41649324.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|La réplique approximativement exacte du bonnet de l'élu légendaire.
+|La réplique approximativement exacte de la veste de l'élu légendaire. 
+|La réplique approximativement exacte du pantalon de l'élu légendaire.
+|-
+!Effet
+|Défense : +5
+Attaque : +10<br/>
+Solidité : 20<br/>
+Bonus: Quand la santé tombe à 0, une fée apparaît et la durée du coma tombe à 0 (au lieu de 4h) en échange d'un point de solidité du Bonnet.
+|Défense : +10
+Attaque : +15<br/>
+Solidité : 20
+|Défense : +20
+Attaque : +10<br/>
+Solidité : 20
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Gant droit de l'élu
+!Gant gauche de l'élu
+!Bottes de l'élu
+|-
+!
+|[[Image:élu1.gif]]
+|[[Image:34508842.gif]]
+|[[Image:61891634.gif]]
+|-
+!Emplacement
+|Main droite
+|Main gauche
+|Pieds
+|-
+!Description
+|La réplique approximativement exacte du gant droit de l'élu légendaire.
+|La réplique approximativement exacte du gant gauche de l'élu légendaire.
+|La réplique approximativement exacte des bottes de l'élu légendaire.
+|-
+!Effet
+|Défense : +5
+Attaque : +10<br/>
+Solidité : 20
+|Défense : +5
+Attaque : +10<br/>
+Solidité : 20
+|Défense : +15
+Attaque : +10<br/>
+Solidité : 20
+|-
+|}                        
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Epée de l'élu
+!Bouclier de l'élu
+|-
+!
+|[[Image:59381099-1-.gif]]
+|[[Image:94347561.gif]]
+|-
+!Emplacement
+|Arme
+|Bouclier
+|-
+!Description
+|La réplique approximativement exacte de l'épée de l'élu légendaire.
+|La réplique approximativement exacte du bouclier de l'élu légendaire.
+|-
+!Effet
+|Voir [[Armes#Epée de l'élu|Armes]]
+|Voir [[Boucliers#Bouclier de l'élu|Boucliers]]
+|-
+|}
+
+===Vêtements du légionnaire===
+Achetable avec {{objet|Paquetage du légionnaire|Artefacts d'ensemble}}[[Artefacts_d'ensemble#Paquetage du légionnaire|Paquetage du légionnaire]] en boutique. Ce kit fut créé par le joueur Orangevg.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Casque de légionnaire
+!Plastron de légionnaire
+!Ceinturon de légionnaire
+|-
+!
+|[[Fichier:Casque_de_légionnaire.gif]]
+|[[Fichier:Plastron_de_légionnaire.gif]]
+|[[Fichier:Ceinturon_de_légionnaire.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|Un casque de légionnaire romain, léger et solide.
+|Un plastron de légionnaire romain renforcé par une armature en métal.
+|Une culotte faite dans un tissu résistant, avec son ceinturon en cuir.
+|-
+!Effet
+|Défense : +10
+Solidité : 40
+|Défense : +40
+Solidité : 45
+|Défense :+10
+Solidité : 40
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Poignet de force droit de légionnaire
+!Poignet de force gauche de légionnaire
+!Sandales de légionnaire
+|-
+!
+|[[Fichier:Poignet_de_force_droit_de_légionnaire.gif]]
+|[[Fichier:Poignet_de_force_gauche_de_légionnaire.gif]] 
+|[[Fichier:Sandales_de_légionnaire.gif]]
+|-
+!Emplacement
+|Main droite
+|Main gauche
+|Pieds
+|-
+!Description
+|Une épaisse bande de cuir serrée autour du poignet et de l'avant bras.
+|Une épaisse bande de cuir serrée autour du poignet et de l'avant bras.
+|Une robuste paire de sandales cloutées et adaptée aux longues marches. 
+|-
+!Effet
+|Défense : +8
+Attaque : +1<br/>
+Solidité : 20
+|Défense : +8
+Attaque : +1<br/>
+Solidité : 20
+|Défense : +4
+Solidité : 20
+|-
+|} 
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Glaive de légionnaire
+!Bouclier de légionnaire
+|-
+!
+|[[Image:Glaive de légionnaire.gif]]
+|[[Fichier:Bouclier_de_légionnaire.gif]]
+|-
+!Emplacement
+|Arme
+|Bouclier
+|-
+!Description
+|Un court glaive de type Mayence et décoré de bronze. Joli, mais redoutable.
+|Un lourd et imposant bouclier pour une protection maximale.
+|-
+!Effet
+|Voir [[Armes#Glaive de légionnaire|Armes]]
+|Voir [[Boucliers#Bouclier de légionnaire|Boucliers]]
+|-
+|}   
+
+===Costume de Rackham===
+Achetable avec le {{objet|Tonneau du costume de Rackham|Artefacts d'ensemble}}[[Artefacts_d'ensemble#Tonneau_du_costume_de_Rackham|Tonneau du costume de Rackham]] en boutique.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Tricorne de Rackham
+!Veste de Rackham
+!Pantalon de Rackham
+|-
+!
+|[[Image:Tricorne de Rackham.gif]]
+|[[Image:Veste de Rackham.gif]]
+|[[Fichier:Pantalon de Rackham.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|Une réplique exacte du tricorne du grand pirate Rackham.
+|Une réplique exacte de la veste du grand pirate Rackham. 
+|Une réplique exacte du pantalon du grand pirate Rackham. 
+|-
+!Effet
+|Défense : +6
+Solidité : 50
+|Défense : +20
+Solidité : 60
+|Défense : +16
+Solidité : 60
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Crochet de Rackham
+!Gant de Rackham
+!Bottes de Rackham
+|-
+!
+|[[Fichier:Crochet de Rackham.gif]]
+|[[Fichier:Gant de Rackham.gif]] 
+|[[Fichier:Bottes de Rackham.gif]]
+|-
+!Emplacement
+|Main droite
+|Main gauche
+|Pieds
+|-
+!Description
+|Une réplique exacte du crochet du grand pirate Rackham.
+|Une réplique exacte du gant du grand pirate Rackham.
+|Une réplique exacte des bottes du grand pirate Rackham. 
+|-
+!Effet
+|Attaque : +5
+Solidité : 40
+|Défense : +6
+Solidité : 20
+|Défense : +6
+Solidité : 40
+|-
+|} 
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Sabre de Rackham
+|-
+!
+|[[Image:Sabre de Rackham.gif]]
+|-
+!Emplacement
+|Arme
+|-
+!Description
+|Une réplique exacte du sabre du grand pirate Rackham.
+|-
+!Effet
+|Voir [[Armes#Sabre de Rackham|Armes]]
+|-
+|}
+
+===Armure en os===
+Achetable avec le {{objet|Coffret de l'armure en os|Artefacts d'ensemble}}[[Artefacts_d'ensemble#Coffret de l'armure en os|Coffret de l'armure en os]] en boutique.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Casque en os
+!Plastron en os
+!Jambière en os
+|-
+!
+|[[Image:Casque en os.gif]]
+|[[Image:Plastron en os.gif]]
+|[[Image:Jambières en os.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|Un casque en os bien solide.
+|Un lourd plastron en os très solide.
+|Des jambières en os très solides.
+|-
+!Effet
+|Défense : +8
+Attaque : -1<br/>
+Solidité : 50
+|Défense : +10
+Attaque : -2<br/>
+Solidité : 100
+|Défense : +8
+Attaque : -2<br/>
+Solidité : 50
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Gantelet droit en os
+!Gantelet gauche en os
+!Bottes en os
+|-
+!
+|[[Image:Gantelet droit en os.gif]]
+|[[Image:Gantelet gauche en os.gif]]
+|[[Image:Bottes en os.gif]]
+|-
+!Emplacement
+|Main droite
+|Main gauche
+|Pieds
+|-
+!Description
+|Un lourd gantelet en os très solide.
+|Un lourd gantelet en os très solide.
+|De lourdes bottes en os très solides.
+|-
+!Effet
+|Défense : +5
+Attaque : -1<br/>
+Solidité : 50
+|Défense : +5
+Attaque : -1<br/>
+Solidité : 50
+|Défense : +6
+Attaque : -1<br/>
+Solidité : 50
+|-
+|} 
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Fouet en os
+!Bouclier en os
+|-
+!
+|[[Image:Fouet_en_os.gif]]
+|[[Fichier:Bouclier_en os.gif]]
+|-
+!Emplacement
+|Arme
+|Bouclier
+|-
+!Description
+|Un fouet en os dont les tranchants sont aiguisés comme des rasoirs !
+|Un lourd bouclier en os.
+|-
+!Effet
+|Voir [[Armes#Fouet en os|Armes]]
+|Voir [[Boucliers#Bouclier en os|Boucliers]]
+|-
+|}
+
+
+===Armure en ivoire===
+Achetable avec le {{objet|Coffret de l'armure en ivoire|Artefacts d'ensemble}}[[Artefacts_d'ensemble#Coffret de l'armure en ivoire|Coffret de l'armure en ivoire]] en boutique.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Casque en ivoire
+!Plastron en ivoire
+!Jambière en ivoire
+|-
+!
+|[[Image:60171532.gif]]
+|[[Image:49803103.gif]]
+|[[Image:67958963.gif]]
+|-
+!Emplacement
+|Tête
+|Corps
+|Jambes
+|-
+!Description
+|Un casque en ivoire très solide.
+|Un lourd plastron en ivoire très solide.
+|Des jambières en ivoire très solide.
+|-
+!Effet
+|Défense : +10
+Attaque : +1<br/>
+Solidité : 80
+|Défense : +15
+Attaque : +2<br/>
+Solidité : 150
+|Défense : +10
+Attaque : +2<br/>
+Solidité : 70
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Gantelet droit en ivoire
+!Gantelet gauche en ivoire
+!Bottes en ivoire
+|-
+!
+|[[Image:97447081.gif]]
+|[[Image:30423204.gif]]
+|[[Image:6526514.gif]]
+|-
+!Emplacement
+|Main droite
+|Main gauche
+|Pieds
+|-
+!Description
+|Un lourd gantelet en ivoire très solide.
+|Un lourd gantelet en ivoire très solide.
+|De lourdes bottes en ivoire très solides.
+|-
+!Effet
+|Défense : +7
+Attaque : +1<br/>
+Solidité : 80
+|Défense : +7
+Attaque : +1<br/>
+Solidité : 80
+|Défense : +8
+Attaque : +1<br/>
+Solidité : 70
+|-
+|} 
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Fouet en ivoire
+!Bouclier en ivoire
+|-
+!
+|[[Image:78178999.gif]]
+|[[Fichier:26409153.gif]]
+|-
+!Emplacement
+|Arme
+|Bouclier
+|-
+!Description
+|Un fouet en ivoire dont les doubles tranchants sont aiguisés comme des rasoirs !
+|Un lourd bouclier en ivoire.
+|-
+!Effet
+|Voir [[Armes#Fouet en ivoire|Armes]]
+|Voir [[Boucliers#Bouclier en ivoire|Boucliers]]
+|-
+|}
+
+==Collectors et divers==
+
+===Slip d'Angelstar===
+Obtenu lors de micro-event.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Slip d'Angelstar
+|-
+!
+|[[Image:59929815.gif]]
+|-
+!Emplacement
+|Jambes
+|-
+!Description
+|Un slip abandonné que son propriétaire recherche activement. Son odeur attire les animaux.
+|-
+!Effet
+|Solidité : 5
+Chasse : +30
+|-
+|} 
+
+===Bonnet de Nowel===
+Obtenu lors de l'évènement de l'ile de Nowel après avoir touché tous les membres du staff avec des boules de neige.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Bonnet de Nowel
+|-
+!
+|[[Image:42754871.gif]]
+|-
+!Emplacement
+|Tête
+|-
+!Description
+|Joli, doux, chaud et confortable...
+|-
+!Effet
+|Solidité : 40
+Augmente légèrement la précision de vos boules de neige.
+|-
+|} 
+
+===Moufles===
+Disponible durant l'évènement de Nowel. Nécessaire pour fabriquer des Boules de neiges.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Moufle droit
+!Moufle droit de luxe
+|-
+!
+|colspan="2"|[[Image:Moufle_bleue.gif|center]]
+|-
+!Emplacement
+|colspan="2"|Main droite
+|-
+!Description
+|Une moufle bien chaude, idéale pour faire de belles boules de neige sans craindre le froid !
+|Une moufle ultra confortable.
+|-
+!Effet
+|Solidité : 20
+|Défense : +5
+Attaque : +5<br/>
+Solidité : 30
+|-
+|} 
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+|
+!Moufle gauche
+!Moufle gauche de luxe
+|-
+!
+|colspan="2"|[[Image:Moufle_rose.gif|center]]
+|-
+!Emplacement
+|colspan="2"|Main gauche
+|-
+!Description
+|Une moufle bien chaude, idéale pour faire de belles boules de neige sans craindre le froid !
+|Une moufle ultra confortable.
+|-
+!Effet
+|Solidité : 20
+|Défense : +5
+Attaque : +5<br/>
+Solidité : 30
+|-
+|} 
+
+==Trivia==
+*Les [[#Vêtements de l'élu|Vêtements de l'élu]] sont une directe référence au personnage de [https://zelda.fandom.com/fr/wiki/Link Link], héros du jeu Nintendo, La Légende de Zelda.
+*Lors de sa campagne de financement participatif en 2013, il fût annoncé Pack Armure d'Ours<ref>https://www.indiegogo.com/projects/650km-com-pack-objets-et-armures--651#/</ref> comme nouvelle objet disponible en boutique ainsi que le Pack Armure de Nowel<ref>https://www.indiegogo.com/projects/650km-prochaines-ruines#/</ref> disponible dans le jeu. Ceci fait fortement référence à de nouveaux vêtements mais malgré les 300$ demandés pour la sortie nouveau pack atteint, le Pack armure d'ours ne fut jamais révélé. 
+
+==Sources externes==
+
+[[Catégorie:Équipement]]

@@ -1,0 +1,74 @@
+'''La chasse aux animaux dangereux''' est une des quêtes proposés aux joueurs dans [[650km]]. Il s'agit d'une des quêtes permanentes signifiants qu'elle était disponible aux joueurs en tout temps.
+
+Cette quête ne peux s'éxectuer qu'une fois.
+
+==Indices==
+Lorsque la quête devient disponible, ces messages apparaissent sur la page de jeu.
+
+''"Mais pourquoi tout le monde se dirige vers les ruines ?"''
+
+''"Forcément quand il y a du monde ça attire les bêtes..."''
+
+==Solution==
+{|class="article-table" border="0" cellpadding="1" cellspacing="1"
+|[[image:Ramasser_ce_qui_traine.gif|center]] 
+|Se rendre sur les {{terrain|Ruine}} (et non à l'intérieur), une nouvelle action apparait: '''Ramasser ce qui traine'''.
+|-
+|[[image:Parchemin_ensanglanté.gif|center]] 
+|Vous obtenez de cette action le '''Parchemin ensanglanté'''. Qui débloqueras dans la Pirogue d'Hake la Parchemin tacheté de rouge et le Gant vert.
+|-
+|[[image:2340324.gif|center]] [[image:parchemin_tacheté_de_rouge.gif|center]] 
+|Obtener le '''Parchemin tacheté de rouge'''. L'objet est échangeable contre 100 points d'aventure à la pirogue d'Haka.
+|-
+|[[image:97554642.gif|center]] [[image:Gant vert.gif|center]]
+|Obtener le '''Gant vert'''. L'objet est échangeable contre 100 points d'aventure à la pirogue d'Haka.
+|-
+|[[image:Ramasser_des_amanites_phalloïdes.gif|center]]
+|Aller dans une {{terrain|Colline}} éxécuter une nouvelle action disponible : '''Ramasser des amanites phalloïdes'''. Attention, il est nécessaire d'avoir le Gant vert avant pour éviter à votre personnage de tomber malade en éxécutant cette action.
+|-
+|[[image:Amanite_phalloïde.gif|center]]
+|Ramasser jusqu'à '''50 Amanites phalloïdes'''
+|-
+|[[image:lance_empoisonnée.gif|center]]
+|Fabriquer la '''Lance empoisonnée''' (50[[Image:Bois.gif|30px|link=Ressources de base#Bois]] 50[[Image:Amanite_phalloïde.gif|30px|link=Ressources Végétales#Amanite_phalloïde]] 2[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]])
+|-
+|[[image:Chasser_des_animaux_puissants.gif|center]]
+|Aller dans une {{terrain|Jungle}} équippé avec la Lance empoisonnée et éxécuter une nouvelle action disponible : '''Chasser des animaux puissants'''.
+|-
+|[[image:Sanglier_furieux.gif|center]]
+|L'action Chasser des animaux puissants vous fera tomber sur divers [[Animaux Puissants#Variante Furieuse|Animaux Furieux]]. Le but du jeu est de trouver et d'abattre le '''Sanglier furieux'''. Dès que vous tuez le sanglier, la quête se termine, vous gagnez les gains mais perdez le parchemin ensanglanté et le parchemin tacheté de rouge, ce qui vous prive de fabriquer une nouvelle Lance empoisonnée.
+|}
+
+==Récompenses==
+En tuant le [[Animaux Puissants#Sanglier furieux|Sanglier furieux]], vous gagnez plusieurs récompenses.
+
+{|align="center"
+|[[image:Viande.gif|center|link=Ressources de base#Viande]]
+|[[image:Flèches.gif|center|link=Armes#Flèches]]
+|[[image:Flèches des anciens.gif|center|link=Armes#Flèches des anciens]]
+|[[Fichier:Point aventure.gif|center|link=Points d'aventure]]
+|[[image:Lame en fer.gif|center|link=Ressources de base#Viande]]
+|[[image:Manuel de survie 5.gif|center|link=Livres#Manuels de survie]]
+|-
+|'''500'''
+|'''20'''
+|'''20'''
+|'''200'''
+|'''2'''
+|Manuel de survie 5
+|}
+
+Étant donné que cette quête permet de recontrer d'autres [[Animaux Puissants#Variante Furieuse|Animaux Furieux]], d'autres récompenses rares sont disponibles si le joueur abât un de ces animaux. Notamment, divers artefacts comme le couteau belge, ou des vêtements.
+[[Catégorie:Quêtes]]
+
+==Exclusivité==
+Élements présents dans le jeu temporairement pour la durée de la quête.
+
+===Objets===
+[[image:Parchemin_ensanglanté.gif]][[image:Gant vert.gif]][[image:parchemin_tacheté_de_rouge.gif]] [[image:lance_empoisonnée.gif]][[image:Amanite_phalloïde.gif]]
+
+===Bestiaire===
+{{Animal|Sanglier_furieux|Animaux Puissants}} {{Animal|Loup_furieux|Animaux Puissants}} {{Animal|Ours furieux|Animaux Puissants}} {{Animal|Panthère furieuse|Animaux Puissants}} {{Animal|Tigre furieux|Animaux Puissants}}
+
+==Liens externes==
+*[https://web.archive.org/web/20151102092924/http://forum.650km.com/index.php?topic=47320.0 Forum: Solution Quête] (archive)

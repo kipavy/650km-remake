@@ -1,0 +1,14 @@
+;Description
+:Un lien de modèle avec un nombre variable de paramètres d'exemple (0-20) qui peut être utilisé pour afficher des exemples d'utilisation.
+:Utilise [[Modèle:M/piece]].
+;Syntaxe
+:{{m|m|paramètre1|paramètre2|paramètre3|paramètre4|...|paramètre20}}
+;Exemple de code
+:<code><nowiki>{{m|bienvenue}}</nowiki></code> donne...
+:{{m|bienvenue}}
+:<code><nowiki>{{m|welcome|Élément1|Élément2|Élément3|Élément4|Élément5|...}}</nowiki></code> donne...
+:{{m|bienvenue|Élément1|Élément2|Élément3|Élément4|Élément5|...}}
+;Voir aussi
+:[[w:c:wow:Template:T|Template:T]] sur WoWWiki
+
+<noinclude>[[Catégorie:Documentation de modèle|{{PAGENAME}}]]</noinclude>

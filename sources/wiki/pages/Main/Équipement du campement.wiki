@@ -1,0 +1,953 @@
+[[Fichier:Equipement campement.jpg|300px|right]]
+Les équipements sont des améliorations constructibles sur la case de votre [[Campement]], elles permettent d'augmenter la sécurtié de votre campement, d'effectuer de nouvelles actions ou de collecter/fabriquer de nouvelles ressources.
+
+==Équipement de base==
+Les équipements de base comprennent la construction même du campement (toit, mur, ...), ils s'améliorent individuellement en sept niveaux, le joueur doit avoir débloquer le niveau précédent pour augementer d'un niveau. Dans certains cas, il est demandé des prérequis pour augmenter d'un niveau.
+===Niveau 1===
+Disponible dès que le joueur à fait l'action ''Installer son campement''.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Nouvelle Action
+!Fabrication
+|-
+|[[Image:Abri de fortune.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Abri de fortune</h4>
+Un abri rudimentaire.
+| Sécurité : +5
+Solidité : 50
+|
+|
+10{{objet|Bois|Ressources de base}}<br/>
+10{{objet|Pierre|Ressources de base}}<br/>
+10{{objet|Feuille|Ressources de base}}
+|-
+|[[Image:Barrière en bois.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Barrière en bois</h4>
+Une barrière rudimentaire.
+| Sécurité : +5
+Solidité : 50
+|
+|
+50{{objet|Bois|Ressources de base}}<br/>
+10{{objet|Pierre|Ressources de base}}<br/>
+5{{objet|Feuille|Ressources de base}}
+|-
+|[[Image:Muret de pierre.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Muret de pierre</h4>
+Un petit muret de pierre contre la faune.
+| Sécurité : +5
+Solidité : 50
+|
+|
+10{{objet|Bois|Ressources de base}}<br/>
+50{{objet|Pierre|Ressources de base}}<br/>
+25{{objet|Silex|Ressources de base}}
+|-
+|[[Image:Digue de retenue.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Digue de retenue</h4>
+Une digue rudimentaire, permet d'encaisser les inondations.
+|Solidité : 50
+|
+|
+50{{objet|Bois|Ressources de base}}<br/>
+10{{objet|Pierre|Ressources de base}}<br/>
+10{{objet|Feuille|Ressources de base}}
+|-
+|[[Image:Douche.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Douche</h4>
+Une douche rudimentaire pour se laver.
+| Solidité : 50
+| [[Fichier:Prendre une douche.gif]]<br/>Hygiène : +5%
+|
+20{{objet|Bois|Ressources de base}}<br/>
+5{{objet|Pierre|Ressources de base}}<br/>
+5{{objet|Feuille|Ressources de base}}
+|-
+|[[Image:Récupérateur d'eau.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Récupérateur d'eau</h4>
+Une réserve d'eau à boire.
+|Solidité : 50
+|[[Fichier:Boir de l'eau.gif]]<br/>Soif : +5%
+|
+10{{objet|Bois|Ressources de base}}<br/>
+5{{objet|Pierre|Ressources de base}}<br/>
+50{{objet|Feuille|Ressources de base}}
+|-
+|[[Image:Toit de feuilles.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Toit de feuilles</h4>
+Un toit protecteur si l'on dort au camp à minuit.
+| Résistance aux maladies : +5%
+Solidité : 50
+|
+|
+20{{objet|Bois|Ressources de base}}<br/>
+5{{objet|Pierre|Ressources de base}}<br/>
+50{{objet|Feuille|Ressources de base}}
+|-
+|}
+
+===Niveau 2===
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Nouvelle Action
+!Fabrication
+|-
+|[[Image:Abri en bois.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Abri en bois</h4>
+Un abri en bois.
+| Sécurité : +10
+Solidité : 100
+|
+|
+100{{objet|Bois|Ressources de base}}<br/>
+100{{objet|Pierre|Ressources de base}}<br/>
+100{{objet|Feuille|Ressources de base}}
+|-
+|[[Image:Barrière en bois renforcée.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Barrière en bois renforcée</h4>
+Une barrière en bois.
+| Sécurité : +10
+Solidité : 100
+|
+|
+50{{objet|Bois|Ressources de base}}<br/>
+100{{objet|Tôle|Ressources de base}}<br/>
+100{{objet|Os|Ressources de base}}
+|-
+|[[Image:Digue de retenue renforcée.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Digue de retenue renforcée</h4>
+Une digue rudimentaire, permet d'encaisser les inondations.
+|Solidité : 100
+|
+|
+200{{objet|Bois|Ressources de base}}<br/>
+50{{objet|Pierre|Ressources de base}}<br/>
+50{{objet|Feuille|Ressources de base}}
+|-
+|[[Image:Muret de pierre renforcé.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Muret de pierre renforcé</h4>
+Un muret de pierre contre la faune.
+| Sécurité : +10
+Solidité : 100
+|
+|
+20{{objet|Bois|Ressources de base}}<br/>
+200{{objet|Pierre|Ressources de base}}<br/>
+50{{objet|Silex|Ressources de base}}
+|-
+|[[Image:Douche fermée.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Douche fermée</h4>
+Une douche en bois pour se laver
+| Solidité : 100
+| [[Fichier:Prendre une douche.gif]]<br/>Hygiène : +10%
+|
+50{{objet|Bois|Ressources de base}}<br/>
+10{{objet|Pierre|Ressources de base}}<br/>
+20{{objet|Feuille|Ressources de base}}
+|-
+|[[Image:Récupérateur d'eau propre.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Récupérateur d'eau propre</h4>
+Une réserve d'eau à boire.
+|Solidité : 100
+|[[Fichier:Boir de l'eau.gif]]<br/>Soif : +10%
+|
+50{{objet|Bois|Ressources de base}}<br/>
+20{{objet|Pierre|Ressources de base}}<br/>
+50{{objet|Tissu|Ressources de base}}
+|-
+|[[Image:Toit de bois.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Toit de bois</h4>
+Un toit protecteur si l'on dort au camp à minuit.
+| Résistance aux maladies : +10%
+Solidité : 100
+|
+|
+200{{objet|Bois|Ressources de base}}<br/>
+20{{objet|Pierre|Ressources de base}}<br/>
+100{{objet|Feuille|Ressources de base}}
+|-
+|}
+
+===Niveau 3===
+Ce niveau est disponible que si tous les autres équipements de base sont au Niveau 2 et avec au moins 1 point de l'aptitude Construction.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Nouvelle Action
+!Fabrication
+|-
+|[[Image:Abri en pierre.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Abri en pierre</h4>
+Un abri renforcé en pierre.
+| Sécurité : +15
+Solidité : 300
+|
+|
+150{{objet|Bois|Ressources de base}}<br/>
+500{{objet|Pierre|Ressources de base}}<br/>
+150{{objet|Feuille|Ressources de base}}
+|-
+|[[Image:Barrière en tôle.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Barrière en tôle</h4>
+Une barrière en tôle pas très stable.
+| Sécurité : +15
+Solidité : 300
+|
+|
+150{{objet|Bois|Ressources de base}}<br/>
+500{{objet|Pierre|Ressources de base}}<br/>
+150{{objet|Feuille|Ressources de base}}
+|-
+|[[Image:Parapet en pierre.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Parapet en pierre</h4>
+Un parapet en pierre, permet d'encaisser les inondations.
+|Solidité : 300
+|
+|
+50{{objet|Bois|Ressources de base}}<br/>
+300{{objet|Pierre|Ressources de base}}<br/>
+100{{objet|Silex|Ressources de base}}
+|-
+|[[Image:Mur de tôle.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Mur de tôle</h4>
+Un mur de tôle contre la faune.
+| Sécurité : +15
+Solidité : 300
+|
+|
+200{{objet|Tôle|Ressources de base}}<br/>
+50{{objet|Silex|Ressources de base}}<br/>
+1{{objet|Masse|Artefacts de ressource}}
+|-
+|[[Fichier:Douche en pierre.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Douche en pierre</h4>
+Une douche en pierre pour se laver.
+| Solidité : 300
+| [[Fichier:Prendre une douche.gif]]<br/>Hygiène : +15%
+|
+200{{objet|Pierre|Ressources de base}}<br/>
+20{{objet|Tôle|Ressources de base}}<br/>
+20{{objet|Tissu|Ressources de base}}
+|-
+|[[Image:Récupérateur d'eau filtrée.gif|60px]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Récupérateur d'eau filtrée</h4>
+Une réserve d'eau filtrée à boire.
+|Solidité : 300
+|[[Fichier:Boir de l'eau.gif]]<br/>Soif : +15%
+|
+100{{objet|Bois|Ressources de base}}<br/>
+100{{objet|Tissu|Ressources de base}}<br/>
+2{{objet|Petit filet de pêche|Outils}}
+|-
+|[[Image:Toit de bois renforcé.gif|60px]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Toit de bois renforcé</h4>
+Un toit protecteur si l'on dort au camp à minuit.
+| Résistance aux maladies : +10%
+Solidité : 200
+|
+|
+200{{objet|Bois|Ressources de base}}<br/>
+20{{objet|Pierre|Ressources de base}}<br/>
+100{{objet|Feuille|Ressources de base}}
+|-
+|}
+
+===Niveau 4===
+Ce niveau est disponible que si tous les autres équipements de base sont au Niveau 2 et avec au moins 1 point de l'aptitude Construction.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Nouvelle Action
+!Fabrication
+|-
+|[[Image:Abri renforcé en pierre et en tôle.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Abri renforcé en pierre et en tôle</h4>
+Un abri renforcé en pierre.
+| Sécurité : +20
+Solidité : 500
+|
+|
+150{{objet|Bois|Ressources de base}}<br/>
+500{{objet|Silex|Ressources de base}}<br/>
+200{{objet|Tôle|Ressources de base}}
+|-
+|[[Image:Barrière en tôle barbelée.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Barrière en tôle barbelée</h4>
+Une barrière en tôle avec des barbelés.
+| Sécurité : +20
+Solidité : 500
+|
+|
+50{{objet|Bois|Ressources de base}}<br/>
+200{{objet|Tôle|Ressources de base}}<br/>
+4{{objet|Fil barbelé|Bidouilles d'outillage}}
+|-
+|[[Image:Parapet en tôle.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Parapet en tôle</h4>
+Un parapet en tôle.
+|Solidité : 500
+|
+|
+50{{objet|Bois|Ressources de base}}<br/>
+500{{objet|Tôle|Ressources de base}}<br/>
+200{{objet|Silex|Ressources de base}}
+|-
+|[[Image:Mur de tôle renforcé.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Mur de tôle renforcé</h4>
+Un mur de tôle contre la faune.
+| Sécurité : +20
+Solidité : 500
+|
+|
+400{{objet|Tôle|Ressources de base}}<br/>
+80{{objet|Silex|Ressources de base}}<br/>
+1{{objet|Masse|Artefacts de ressource}}
+|-
+|[[Fichier:Douche en pierre fermée.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Douche en pierre fermée</h4>
+Une douche en pierre et bois pour se laver.
+| Solidité : 500
+| [[Fichier:Prendre une douche.gif]]<br/>Hygiène : +20%
+|
+50{{objet|Bois|Ressources de base}}<br/>
+300{{objet|Pierre|Ressources de base}}<br/>
+50{{objet|Tôle|Ressources de base}}<br/>
+50{{objet|Tissu|Ressources de base}}
+|-
+|[[Image:Récupérateur d'eau filtrée pure.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Récupérateur d'eau filtrée pure</h4>
+Une réserve d'eau filtrée pure à boire.
+|Solidité : 500
+|[[Fichier:Boir de l'eau.gif]]<br/>Soif : +20%
+|
+200{{objet|Bois|Ressources de base}}<br/>
+200{{objet|Tissu|Ressources de base}}<br/>
+200{{objet|Silex|Ressources de base}}<br/>
+2{{objet|Petit filet de pêche|Outils}}
+|-
+|[[Image:Toit en tôle.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Toit en tôle</h4>
+Un toit protecteur si l'on dort au camp à minuit.
+| Résistance aux maladies : +20%
+Solidité : 300
+|
+|
+200{{objet|Bois|Ressources de base}}<br/>
+20{{objet|Silex|Ressources de base}}<br/>
+100{{objet|Tôle|Ressources de base}}
+|-
+|}
+
+===Niveau 5===
+Ce niveau est disponible que si tous les autres équipements de base sont au Niveau 4 et avec au moins 1 point de l'aptitude Architecture.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Nouvelle Action
+!Fabrication
+|-
+|[[Image:Abri en tôle.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Abri en tôle</h4>
+Un abri blindé entièrement en tôle.
+| Sécurité : +25
+Solidité : 800
+|
+|
+400{{objet|Bois|Ressources de base}}<br/>
+500{{objet|Silex|Ressources de base}}<br/>
+2000{{objet|Tôle|Ressources de base}}<br/>
+1{{objet|Poste à soudure|Artefacts de ressource}}
+|-
+|[[Image:Barrière en tôle renforcée.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Barrière en tôle renforcée</h4>
+Une barrière en tôle très solide.
+| Sécurité : +25
+Solidité : 800
+|
+|
+100{{objet|Bois|Ressources de base}}<br/>
+500{{objet|Tôle|Ressources de base}}<br/>
+1{{objet|Poste à soudure|Artefacts de ressource}}<br/>
+1{{objet|Masse|Artefacts de ressource}}
+|-
+|[[Image:Parapet_en_tôle_renforcé.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Parapet en tôle renforcé</h4>
+Un parapet en tôle renforcé.
+|Solidité : 800
+|
+|
+800{{objet|Tôle|Ressources de base}}<br/>
+500{{objet|Silex|Ressources de base}}<br/>
+1{{objet|Poste à soudure|Artefacts de ressource}}
+|-
+|[[Image:Mur blindé.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Mur blindé</h4>
+Un mur blindé contre la faune.
+| Sécurité : +25
+Solidité : 800
+|
+|
+600{{objet|Tôle|Ressources de base}}<br/>
+200{{objet|Silex|Ressources de base}}<br/>
+1{{objet|Masse|Artefacts de ressource}}<br/>
+1{{objet|Poste à soudure|Artefacts de ressource}}
+|-
+|[[Fichier:Douche en tôle.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Douche en tôle</h4>
+Une douche en tôle pour se laver.
+| Solidité : 800
+| [[Fichier:Prendre une douche.gif]]<br/>Hygiène : +25%
+|
+20{{objet|Bois|Ressources de base}}<br/>
+300{{objet|Tôle|Ressources de base}}<br/>
+200{{objet|Silex|Ressources de base}}<br/>
+1{{objet|Masse|Artefacts de ressource}}
+|-
+|[[Image:Récupérateur d'eau limpide.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Récupérateur d'eau limpide</h4>
+Une réserve d'eau limpide à boire.
+|Solidité : 800
+|[[Fichier:Boir de l'eau.gif]]<br/>Soif : +25%
+|
+500{{objet|Bois|Ressources de base}}<br/>
+500{{objet|Tissu|Ressources de base}}<br/>
+500{{objet|Silex|Ressources de base}}<br/>
+1{{objet|Grand filet de pêche|Outils}}
+|-
+|[[Image:Toit en tôle renforcé.gif|60px]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Toit en tôle renforcé</h4>
+Un toit protecteur si l'on dort au camp à minuit.
+| Résistance aux maladies : +25%
+Solidité : 800
+|
+|
+50{{objet|Bois|Ressources de base}}<br/>
+250{{objet|Feuille|Ressources de base}}<br/>
+450{{objet|Tôle|Ressources de base}}<br/>
+25{{objet|Tissu|Ressources de base}}
+|-
+|}
+
+===Niveau 6===
+Ce niveau est disponible que si tous les autres équipements de base sont au Niveau 4 et avec au moins 15 points de l'aptitude Architecture.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Nouvelle Action
+!Fabrication
+|-
+|[[Image:Abri en tôle renforcé.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Abri en tôle renforcé</h4>
+Un abri blindé en tôle renforcée.
+| Sécurité : +30
+Solidité : 1000
+|
+|
+2500{{objet|Tôle|Ressources de base}}<br/>
+20{{objet|Pointe en tôle|Bidouilles d'outillage}}<br/>
+2{{objet|Masse|Artefacts de ressource}}<br/>
+2{{objet|Poste à soudure|Artefacts de ressource}}
+|-
+|[[Image:Barrière_en_tôle_renforcée_barbelée.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Barrière en tôle renforcée barbelée</h4>
+Une barrière en tôle renforcée très solide.
+| Sécurité : +30
+Solidité : 1000
+|
+|
+1000{{objet|Tôle|Ressources de base}}<br/>
+50{{objet|Pointe en tôle|Bidouilles d'outillage}}<br/>
+1{{objet|Poste à soudure|Artefacts de ressource}}<br/>
+8{{objet|Fil barbelé|Bidouilles d'outillage}}
+|-
+|[[Image:Parapet_en_tôle_blindé.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Parapet en tôle blindé</h4>
+Un parapet en tôle blindé.
+|Solidité : 1000
+|
+|
+1000{{objet|Tôle|Ressources de base}}<br/>
+400{{objet|Pierre|Ressources de base}}<br/>
+500{{objet|Pointe en tôle|Bidouilles d'outillage}}<br/>
+1{{objet|Poste à soudure|Artefacts de ressource}}
+|-
+|[[Image:Mur blindé renforcé.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Mur blindé renforcé</h4>
+Un mur blindé renforcé contre la faune.
+| Sécurité : +30
+Solidité : 1000
+|
+|
+1500{{objet|Tôle|Ressources de base}}<br/>
+200{{objet|Silex|Ressources de base}}<br/>
+50{{objet|Pointe en tôle|Bidouilles d'outillage}}<br/>
+1{{objet|Poste à soudure|Artefacts de ressource}}
+|-
+|[[Fichier:Douche_en_tôle_renforcée.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Douche en tôle renforcée</h4>
+Une douche en tôle blindée pour se laver.
+| Solidité : 1000
+| [[Fichier:Prendre une douche.gif]]<br/>Hygiène : +30%
+|
+200{{objet|Bois|Ressources de base}}<br/>
+800{{objet|Tôle|Ressources de base}}<br/>
+50{{objet|Pointe en tôle|Bidouilles d'outillage}}<br/>
+1{{objet|Poste à soudure|Artefacts de ressource}}
+|-
+|[[Image:Récupérateur d'eau limpide filtrée.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Récupérateur d'eau limpide filtrée</h4>
+Une réserve d'eau limpide filtrée à boire.
+|Solidité : 1000
+|[[Fichier:Boir de l'eau.gif]]<br/>Soif : +30%
+|
+500{{objet|Bois|Ressources de base}}<br/>
+1000{{objet|Tissu|Ressources de base}}<br/>
+500{{objet|Silex|Ressources de base}}<br/>
+1{{objet|Grand filet de pêche|Outils}}
+|-
+|[[Image:Toit en tôle blindé.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Toit en tôle blindé</h4>
+Un toit protecteur si l'on dort au camp à minuit.
+| Résistance aux maladies : +30%
+Solidité : 1000
+|
+|
+1000{{objet|Tôle|Ressources de base}}<br/>
+10{{objet|Toile imperméable|Matières premières}}<br/>
+1{{objet|Poste à soudure|Artefacts de ressource}}
+|-
+|}
+
+===Niveau 7===
+Ce niveau est disponible que si tous les autres équipements de base sont au Niveau 4 et avec au moins 20 points de l'aptitude Architecture.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Nouvelle Action
+!Fabrication
+|-
+|[[Image:Abri en brique.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Abri en brique</h4>
+Un abri en brique bien solide.
+| Sécurité : +35 points
+Solidité : 1500
+|
+|
+100{{objet|Brique|Matières premières}}<br/>
+|-
+|[[Image:Parapet en brique.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Parapet en brique</h4>
+Un parapet en brique.
+|Solidité : 1500
+|
+|
+100{{objet|Brique|Matières premières}}
+|-
+|[[Image:Mur en brique.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Mur en brique</h4>
+Un mur en brique bien solide
+| Sécurité : +35
+Solidité : 1500
+|
+|
+100{{objet|Brique|Matières premières}}
+|-
+|[[Fichier:Douche en brique.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Douche en brique</h4>
+Une douche en brique pour se laver
+| Solidité : 1500
+| [[Fichier:Prendre une douche.gif]]<br/>Hygiène : +35%
+|
+100{{objet|Brique|Matières premières}}
+|-
+|[[Image:Récupérateur d'eau en brique.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Récupérateur d'eau en brique</h4>
+Une réserve d'eau limpide filtrée à boire.
+|Solidité : 1500
+|[[Fichier:Boir de l'eau.gif]]<br/>Soif : +35%
+|
+100{{objet|Brique|Matières premières}}
+|-
+|[[Image:Toit en tuile.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Toit en tuile</h4>
+Un toit protecteur si l'on dort au camp à minuit.
+| Résistance aux maladies : +35%
+Solidité : 1500
+|
+|
+100{{objet|Brique|Matières premières}}
+|-
+|}
+
+==Installations exploitables==
+Les installations exploitables sont des équipements qui permettent d'effectuer une action inédite une fois par jour. Dans la plupart des cas, ces nouvelles actions sont pour récolter des [[Ressources de base]].
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Nouvelle Action
+!Fabrication
+|-
+|[[Image:Hamac.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Hamac</h4>
+Un hamac pour faire une sieste et récupérer de l'énergie de la santé.
+|[[Fichier:Faire une sieste.gif]]
+|
+Vient avec le Campement une fois construit.
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Nouvelle Action
+!Fabrication
+!Se débloque avec
+|-
+|[[Image:Bassin de pisciculture.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Bassin de pisciculture</h4>
+''Niveau 1''<br/>
+Un petit bassin qui piège les poissons.<br/>
+''Solidité : 1000''
+|''Pêcher des poissons d'élevage''
+|
+500{{objet|Poisson|Ressources de Base}}<br/>
+200{{objet|Tôle|Ressources de base}}<br/>
+500{{objet|Pierre|Ressources de base}}
+|[[Fichier:Livre de pêche 3.gif|center|link=Livres#Livres de pêche]][[Livres#Livres de pêche|Livre de pêche 3]]<br/>
+'''Pêche :''' 10
+|-
+|[[Image:Bassin de pisciculture à bac.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Bassin de pisciculture à bac</h4>
+''Niveau 2''<br/>
+Un bassin qui piège et retient les poissons.<br/>
+''Solidité : 2000''
+|''Pêcher des poissons d'élevage''<br/>
+(+100% de poissons)
+|
+1000{{objet|Poisson|Ressources de Base}}<br/>
+200{{objet|Tôle|Ressources de base}}<br/>
+500{{objet|Pierre|Ressources de base}}<br/>
+200{{objet|Bois|Ressources de base}}
+|[[Fichier:Livre de pêche 4.gif|center|link=Livres#Livres de pêche]][[Livres#Livres de pêche|Livre de pêche 4]]<br/>
+'''Pêche :''' 20
+|-
+|}
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Nouvelle Action
+!Fabrication
+!Se débloque avec
+|-
+|[[Image:Jardin.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Jardin</h4>
+''Niveau 1''<br/>
+Un petit jardin pour planter des graines.<br/>
+''Solidité : 300''
+|''Récolter son champ''
+|
+20{{objet|Graines|Matières premières}}<br/>
+1{{objet|Bêche|Bidouilles d'outillage}}
+|'''Maîtrise de la Terre''' : 1
+|-
+|[[Image:Jardin botanique.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Jardin botanique</h4>
+''Niveau 2''<br/>
+Une jolie parcelle de jardin botanique.<br/>
+''Solidité : 800''
+|''Récolter son champ''<br/>
+(+100% de Fruits)
+|
+50{{objet|Graines|Matières premières}}<br/>
+2{{objet|Bêche|Bidouilles d'outillage}}<br/>
+2{{objet|Fil barbelé|Bidouilles d'outillage}}
+|'''Maîtrise de la Terre''' : 20
+'''Maîtrise de l'Eau''' : 1
+|-
+|[[Image:Potager.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Potager</h4>
+''Niveau 3''<br/>
+Un potager à la végétation luxuriante.<br/>
+''Solidité : 1500''
+|''Récolter son champ''<br/>
+(+200% de Fruits)
+|
+500{{objet|Graines|Matières premières}}<br/>
+10{{objet|Bêche|Bidouilles d'outillage}}<br/>
+8{{objet|Fil barbelé|Bidouilles d'outillage}}
+|'''Maîtrise de la Terre''' : 20
+'''Maîtrise de l'Eau''' : 20<br/>
+'''Culture''' : 1
+|-
+|}
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Nouvelle Action
+!Note
+!Se trouve
+|-
+|[[Image:Arbuste à guarana.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Arbuste à guarana</h4>
+Fournit deux graines de guarana chaque jours, et cela à vie!
+|''Récolter des graines de guarana''
+|Le joueur peut accumuler plusieurs Arbustes à guarana pour récolter plusieurs {{objet|Graines de guarana|Artefacts de caractéristiques}} par jour.
+|Boutique
+|}
+
+==Équipement complémentaire==
+Les équipements complémentaires offrent des bonus, des nouvelles actions ou permettent de fabriquer divers [[:Catégorie:Bidouilles|Bidouilles]]. Certains peuvent s'améliorer sur plusieurs niveaux.
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Fabrication
+|-
+|[[Image:Protège feu.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Protège feu</h4>
+''Niveau 1''<br/>
+Permet de maintenir du feu en état.<br/>
+|Solidité : 100
+<br/>Résistance au maladies : +2%<br/>
+Durée plus longue du feu de camps
+|
+30{{objet|Pierre|Ressources de base}}<br/>
+5{{objet|Bois|Ressources de base}}<br/>
+5{{objet|Tissu|Ressources de base}}
+|-
+|[[Image:Protège feu renforcé.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Protège feu renforcé</h4>
+''Niveau 2''<br/>
+Permet de mieux maintenir du feu en état.<br/>
+|Solidité : 200
+<br/>Résistance au maladies : +5%<br/>
+Durée beaucoup plus longue du feu de camps
+|
+50{{objet|Pierre|Ressources de base}}<br/>
+10{{objet|Bois|Ressources de base}}<br/>
+30{{objet|Tissu|Ressources de base}}
+|}
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Fabrication
+!Se débloque avec
+|-
+|[[Image:Garde-manger.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Garde-manger</h4>
+''Niveau 1''<br/>
+Une étagère pour conserver les aliments.<br/>
+|Solidité : 300
+<br/>Ressources consommables: +2 jours de conversation
+|
+500{{objet|Bois|Ressources de base}}<br/>
+200{{objet|Pierre|Ressources de base}}<br/>
+
+|Tous les équipements sont aux [[#Niveau 2|Niveau 2]]
+|-
+|[[Image:Garde-manger hermétique.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Garde-manger hermétique</h4>
+''Niveau 2''<br/>
+Une armoire pour conserver les aliments.<br/>
+|Solidité : 500
+<br/>Ressources consommables: +5 jours de conversation
+|
+500{{objet|Bois|Ressources de base}}<br/>
+300{{objet|Pierre|Ressources de base}}<br/>
+50 {{objet|Pièce de cuir|Matières premières}}
+|'''Construction :''' 15
+|}
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Pour Fabriquer
+!Se débloque avec
+|-
+|[[Image:Atelier_de_poterie.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Atelier de poterie</h4>
+Cet atelier est l’endroit idéal pour fabriquer toute sorte de poterie.
+<br/>''Solidité : 300''
+|
+500{{objet|Argile|Ressources minérales}}<br/>
+500{{objet|Pierre|Ressources de base}}<br/>
+500{{objet|Feuille|Ressources de base}}<br/>
+500{{objet|Bois|Ressources de base}}<br/>
+5{{objet|Outils de poterie en os|Bidouilles d'outillage}}
+|{{objet|Bouteille en terre cuite|Bidouilles de poterie}}
+|[[Fichier:Livre d'outillage 4.gif|center|link=Livres#Livres d'outillage]][[Livres#Livres d'outillage|Livre d'outillage 4]]
+|-
+|[[Image:Forge personnelle.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Forge personnelle</h4>
+Le lieu essentiel à tout bon forgeron.
+Cette forge vous permettra de fabriquer des éléments de fonderie.
+<br/>''Solidité : 2000''
+|
+1{{objet|Enclume|Bidouilles de fonderie}}<br/>
+1{{objet|Soufflet|Bidouilles de fonderie}}<br/>
+10{{objet|Masse|Artefacts de ressource}}<br/>
+10{{objet|Tenailles|Bidouilles de fonderie}}
+|{{objet|Engrenage parfait|Bidouilles mécaniques}}{{objet|Tube en acier|Bidouilles de fonderie}}{{objet|Enclume|Bidouilles de fonderie}}{{objet|Fer de hache|Bidouilles d'outillage}}{{objet|Fer de pioche|Bidouilles d'outillage}}{{objet|Foret|Bidouilles d'outillage}}{{objet|Petit fer de masse|Bidouilles d'outillage}}{{objet|Gros fer de masse|Bidouilles d'outillage}}{{objet|Lame en fer|Bidouilles d'outillage}}{{objet|Maillon en acier|Bidouilles d'outillage}}
+|[[Fichier:Livre du forgeron 1.gif|center|link=Livres#Livres du forgeron]][[Livres#Livres du forgeron|Livre du forgeron 1]][[Fichier:Livre de métallurgie 2.gif|center|link=Livres#Livres de métallurgie]][[Livres#Livresde métallurgie|Livre de métallurgie 2]]
+|-
+|[[Image:Presse à huile.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Presse à huile</h4>
+Cette presse permet d’extraire l’essence de noyer pour en faire de l’huile.
+<br/>''Solidité : 1440''
+|
+1000{{objet|Pierre|Ressources de base}}<br/>
+1000{{objet|Bois|Ressources de base}}<br/>
+100{{objet|Colle d'os|Bidouilles de fixation}}<br/>
+2{{objet|Petite scie à bois|Artefacts de ressource}}
+|{{objet|Bouteille d'huile|Bidouilles de cuisine}}
+|[[Fichier:Manuel de survie 6.gif|center|link=Livres#Manuels de survie]][[Livres#Manuels de survie|Manuel de survie 6]]
+|}
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Pour Fabriquer
+!Se débloque avec
+|-
+|[[Image:Alambic en tôle.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Alambic en tôle</h4>
+''Niveau 1''<br/>
+Fait de l'alcool avec du moût d'une marmite en tôle et une bouteille en terre cuite.
+<br/>''Solidité : 100''
+|
+500{{objet|Pierre|Ressources de base}}<br/>
+50{{objet|Tôle|Ressources de base}}<br/>
+25{{objet|Pointe en tôle|Bidouilles d'outillage}}<br/>
+1{{objet|Poste à soudure|Artefacts de ressource}}
+|{{objet|Alcool|Bidouilles de cuisine}}
+|[[Fichier:Livre de chimie 1.gif|center|link=Livres#Livres de chimie]][[Livres#Livres de chimie|Livre de chimie 1]][[Fichier:Livre de métallurgie 2.gif|center|link=Livres#Livres de métallurgie]][[Livres#Livresde métallurgie|Livre de métallurgie 2]]
+|-
+|[[Image:Alambic en fer.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Alambic en fer</h4>
+''Niveau 2''<br/>
+Fait de l'alcool avec du moût d'une marmite en fer et une bouteille en terre cuite.
+|
+500{{objet|Pierre|Ressources de base}}<br/>
+50{{objet|Plaque de fer|Matières premières}}<br/>
+25{{objet|Pointe en tôle|Bidouilles d'outillage}}<br/>
+1{{objet|Poste à soudure|Artefacts de ressource}}
+|{{objet|Alcool|Bidouilles de cuisine}}
+|[[Fichier:Livre de chimie 1.gif|center|link=Livres#Livres de chimie]][[Livres#Livres de chimie|Livre de chimie 1]][[Fichier:Livre de métallurgie 4.gif|center|link=Livres#Livres de métallurgie]][[Livres#Livresde métallurgie|Livre de métallurgie 4]]
+|}
+
+==Petit Dino==
+Se débloque avec la quête [[Omelette]].
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Nouvelle Action
+!Fabrication
+|-
+|[[Image:Oeuf_géant.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Oeuf géant</h4>
+|''Réchauffer votre oeuf'' 
+Une fois par jour à condition que le feu est allumé''
+|
+|-
+|[[Image:Oeuf géant coloré.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Oeuf géant coloré</h4>
+|''Réchauffer votre oeuf'' 
+Une fois par jour à condition que le feu est allumé
+|Après 3 actions "Réchauffer votre oeuf" avec [[Image:Oeuf_géant.gif|30px]] 
+|-
+|[[Image:Oeuf_de_bébé_dino.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Oeuf de bébé dino</h4>
+|[[Image:Nourrir_le_bébé_dino_(100_viandes).gif]]
+Coûte: 100 {{objet|Viande|Ressources de base}}
+|Après 2 actions "Réchauffer votre oeuf" avec [[Image:Oeuf_géant coloré.gif|30px]] 
+|-
+|[[Image:Petit_dino.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Petit dino</h4>
+|[[Image:Chasse_avec_le_petit_dino.gif]]
++20 à 150 {{objet|Viande|Ressources de base}}
+|Après 3 actions "Nourrir le bébé dino" avec [[Image:Oeuf_de_bébé_dino.gif|30px]] 
+|-
+|}
+
+==Monuments==
+Les Monuments, lié aux Anciens, apportent des bonus aux joueurs. Se débloque avec le [[Livres#Journal des Anciens|Journal des Anciens]].
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Nouvelle Action
+!Effet
+!Fabrication
+|-
+|[[Image:Statue de l'ancien d'Inaho.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Monument d'Inaho</h4>
+Un monument en hommage aux Anciens architectes d'Inaho. 
+|''Faire une prière''
+| +3 Dévotion envers Inaho à chaque offrande
+|
+40 '''Dévotions envers Inaho'''<br/>
+500{{objet|Tôle|Ressources de base}}<br/>
+10{{objet|Plaque de fer|Matières premières}}<br/>
+5{{objet|Engrenage parfait|Bidouilles mécaniques}}
+|-
+|[[Fichier:Statue de l'ancien de Karaho.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Monument de Karaho</h4>
+Un monument en hommage aux Anciens médecins de Karaho.
+|''Faire une prière''
+| +3 Dévotion envers Karaho à chaque offrande
+|
+40 '''Dévotions envers Karaho'''<br/>
+500{{objet|Millepertuis|Ressources végétales}}<br/>
+10{{objet|Huile de soins forte|Bidouilles de santé}}<br/>
+1{{objet|Boîte à pharmacie|Artefacts de caractéristiques}}
+|-
+|[[Fichier:Statue de l'ancien de Melanah.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Monument de Melanah</h4>
+Un monument en hommage aux Anciens prospecteurs de Melanah.
+|''Faire une prière''
+| +3 Dévotion envers Melanah à chaque offrande
+|
+40 '''Dévotions envers Melanah'''<br/>
+500{{objet|Pierre|Ressources de base}}<br/>
+500{{objet|Silex|Ressources de base}}<br/>
+1{{objet|Pioche de mineur|Artefacts de ressource}}
+|-
+|[[Fichier:Statue de l'ancien de Mokona.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Monument de Mokona</h4>
+Un monument en hommage aux Anciens chasseurs de Mokona.
+|''Faire une prière''
+| +3 Dévotion envers Mokona à chaque offrande
+|
+40 '''Dévotions envers Mokona'''<br/>
+500{{objet|Viande|Ressources de base}}<br/>
+500{{objet|Poisson|Ressources de Base}}<br/>
+1{{objet|Arc de chasse|Armes}}
+|-
+|[[Fichier:Statue de l'ancien de Shaolan.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h4>Monument de Shaolan</h4>
+Un monument en hommage aux Anciens forestiers de Shaolan.
+|''Faire une prière''
+| +3 Dévotion envers Shaolan à chaque offrande
+|
+40 '''Dévotions envers Shaolan'''<br/>
+500{{objet|Feuille|Ressources de base}}<br/>
+500{{objet|Bois|Ressources de base}}<br/>
+500{{objet|Fruits et légumes|Ressources de base}}
+|}
+
+==Liens externes==
+* [https://web.archive.org/web/20090512175546/http://forum.650km.com/index.php?topic=41602.0 Forum : Le Campement]
+
+[[Catégorie:Campement]]

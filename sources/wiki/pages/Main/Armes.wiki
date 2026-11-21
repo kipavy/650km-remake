@@ -1,0 +1,550 @@
+Les joueurs peuvent s'équipper d'une Arme qui augmentera leur Attaque, donc les dégâts qu'ils infligeront à un ennemis lors d'un combat.
+
+Les armes ont leur propres emplacements dans l'équipement du joueur mais certaines armes se tiennent à deux mains, signifiant qu'elle prenne aussi l'emplacement du bouclier (arme + bouclier)
+
+==Caractéristiques des Armes==
+===Solidité===
+Lors d'un combat contre un [[Animaux|animal]] l'arme équippée par le joueur s'usent. L'arme perd 1 point de solidité par attaque de votre personnage (1 à 5). Une fois la solidité à 0, l'Arme se brise, disparaît, et ne peux plus être utilisée.
+
+À noter que si le joueur engage un combat avec une arme qui est sur le point de se briser (solidité de 1 par exemple), elle se détruira à coup sûr lors du premier round. Cependant, les bonus engagés par l'Arme lors de l'attaque, seront les même pendants tout le combat malgré la disparition de l'Arme.
+
+==Armes fabricables==
+===Armes à une main===
+Les armes listées ici se tiennent à une main, donc s'équippent sur l'emplacement Arme de votre équippement.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Pour Fabriquer
+!Se débloque avec
+|-
+|[[Image:66051936.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Coutelas en os</h4>
+Un coutelas taillé dans un os animal.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +7
+Chasse: +1<br/>
+Solidité: 15
+|20[[Image:Os.gif|30px|link=Ressources de base#Os]]
+5[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+|[[Fichier:Livre d'arme 2.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 2]]
+|-
+|[[Image:97517575.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Hache rudimentaire</h4>
+Un assemblage judicieux de pièces de récupération.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +10
+Chasse: +5<br/>
+Défense: +10<br/>
+Solidité: 30
+|10[[Image:Silex.gif|30px|link=Ressources de base#Silex]]
+5[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+5[[Image:Tôle.gif|30px|link=Ressources de base#Tôle]]<br/>
+1[[Image:Fil de fer.gif|30px|link=Bidouilles de fixation#Fil de fer]]
+|[[Fichier:Livre d'arme 2.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 2]]
+|-
+|[[Image:86776261.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Boomerang en os</h4>
+Une arme exotique très efficace mais très fragile.
+<br/>''Type: arme de jet''
+|Attaque: +50
+Chasse: +2<br/>
+Solidité: 3
+|50[[Image:Os.gif|30px|link=Ressources de base#Os]]
+10[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+|[[Fichier:Livre d'arme 3.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 3]]
+|-
+|[[Fichier:30305631-1-.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Epée rudimentaire</h4>
+Une arme rudimentaire faite pour bien se défendre.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +25
+Chasse: +5<br/>
+Solidité: 40
+|5[[Image:Cordelette.gif|30px|link=Bidouilles de fixation#Cordelette]]
+5[[Image:Glu.gif|30px|link=Bidouilles de fixation#Glu]]<br/>
+2[[Image:Lame en fer.gif|30px|link=Bidouilles d'outillage#Lame en fer]]<br/>
+1[[Image:Poignée en bois.gif|30px|link=Bidouilles d'outillage#Poignée en bois]]
+|[[Fichier:Livre d'arme 4.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 4]]
+|-
+|[[Image:16138789.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Javelot</h4>
+Ce javelot très maniable peut être tenu comme une lance.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +20
+Chasse: +30<br/>
+Défense: -10<br/>
+Solidité: 50
+|50[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+5[[Image:Cordelette.gif|30px|link=Bidouilles de fixation#Cordelette]]<br/>
+10[[Image:Glu.gif|30px|link=Bidouilles de fixation#Glu]]<br/>
+1[[Image:Lame en fer.gif|30px|link=Bidouilles d'outillage#Lame en fer]]<br/>
+|[[Fichier:Livre d'arme 5.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 5]]
+|-
+|}
+
+===Armes à deux mains===
+Les armes listées ici se tiennent à deux main, donc occupent l'emplacement Arme et Bouclier de votre équippement lorsqu'équippées.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Pour Fabriquer
+!Se débloque avec
+|-
+|[[Image:83583135.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Sagaie</h4>
+Une arme d'hast en bois et rudimentaire mais efficace.
+<br/>''Type: arme d'Hast''
+|Attaque: +7
+Chasse: +1<br/>
+Défense: +6<br/>
+Solidité: 20
+|10[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+10[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+10[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]
+|[[Fichier:Livre d'arme 1.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 1]]
+|-
+|[[Image:35352569.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Sagaie lourde</h4>
+Une sagaie de type néolithique.
+<br/>''Type: arme d'Hast''
+|Attaque: +10
+Chasse: +2<br/>
+Défense: +9<br/>
+Solidité: 40
+|50[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+10[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+20[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]
+|[[Fichier:Livre d'arme 2.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 2]]
+|-
+|[[Image:53103012.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Hache double rudimentaire</h4>
+Une hache à deux mains redoutable.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +20
+Chasse: +20<br/>
+Défense: -10<br/>
+Solidité: 50
+|50[[Image:Silex.gif|30px|link=Ressources de base#Silex]]
+5[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+10[[Image:Tôle.gif|30px|link=Ressources de base#Tôle]]<br/>
+5[[Image:Fil de fer.gif|30px|link=Bidouilles de fixation#Fil de fer]]
+|[[Fichier:Livre d'arme 3.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 3]]
+|-
+|[[Image:43017404.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Lance</h4>
+Une arme digne des légionnaires romains.
+<br/>''Type: arme d'Hast''
+|Attaque: +10
+Chasse: +5<br/>
+Défense: +10<br/>
+Solidité: 80
+|60[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+20[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+20[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]
+|[[Fichier:Livre d'arme 3.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 3]]
+|-
+|[[Image:48620041.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Hallebarde</h4>
+Une hallebarde solide comme celle du moyen-âge.
+<br/>''Type: arme d'Hast''
+|Attaque: +15
+Chasse: +10<br/>
+Défense: +15<br/>
+Solidité: 100
+|50[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+5[[Image:Glu.gif|30px|link=Bidouilles de fixation#Glu]]<br/>
+2[[Image:Lame en fer.gif|30px|link=Bidouilles d'outillage#Lame en fer]]<br/>
+1[[Image:Fer de hache.gif|30px|link=Bidouilles d'outillage#Fer de hache]]
+|[[Fichier:Livre d'arme 4.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 4]]
+|-
+|[[Image:22669162.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Lance empoisonnée</h4>
+Une arme empoisonnée terrifiante.
+<br/>''Type: arme d'Hast''
+|Attaque: +40
+Solidité: 10<br/>
+''Ne se fabrique qu'une fois''
+|50[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+50[[Image:Amanite_phalloïde.gif|30px|link=Ressources Végétales#Amanite_phalloïde]]<br/>
+2[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]
+|[[Fichier:Chasser_des_animaux_puissants.gif|center|link=La chasse aux animaux dangereux]][[La chasse aux animaux dangereux|Objet de quête]]
+|}
+
+===Armes à munition===
+Ces armes à distance, utilise des munitions lorsqu'équippée durant une attaque. Ces armes et leurs munitions se tiennent à deux mains donc occupent l'emplacement Arme (pour l'Arme à munition) et Bouclier (pour les munitions) de votre équippement.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Munitions
+!Pour Fabriquer
+!Se débloque avec
+|-
+|[[Image:6434798.gif]]
+|width="200px" style="padding:10px; text-align:center;"|<h4>Fronde</h4>
+Une simple fronde en bois.
+<br/>''Type: arme à distance''
+|width="150px" style="padding:10px; text-align:center;"|Attaque: +5
+Chasse: +1<br/>
+Solidité: 20
+|[[Image:Silex.gif|30px|link=Ressources de base#Silex]]
+|10[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+5[[Image:Feuille.gif|30px|link=Ressources de base#Feuille]]<br/>
+5[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+|[[Fichier:Livre d'arme 1.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 1]]
+|-
+|[[Image:30270581.gif]]
+|width="200px" style="padding:10px; text-align:center;"|<h4>Arc rudimentaire</h4>
+Une arme peu précise mais assez efficace.
+<br/>''Type: arme à distance''
+|width="150px" style="padding:10px; text-align:center;"|Attaque: +2
+Chasse: +5<br/>
+Défense: -2<br/>
+Solidité: 60
+|[[Image:52679610.gif|30px|link=Armes#Flèches]][[Image:33251295.gif|30px|link=Armes#Flèches doum-doum]][[Image:41634861.gif|30px|link=Armes#Flèches des anciens]]
+|5[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+20[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+2[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]
+|[[Fichier:Livre d'arme 2.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 2]]
+|-
+|[[Image:25750960.gif]]
+|width="200px" style="padding:10px; text-align:center;"|<h4>Fronde de chasse</h4>
+Une belle fronde adaptée pour la chasse.
+<br/>''Type: arme à distance''
+|width="150px" style="padding:10px; text-align:center;"|Attaque: +10
+Chasse: +20<br/>
+Solidité: 30
+|[[Image:Silex.gif|30px|link=Ressources de base#Silex]]
+|10[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+5[[Image:Os.gif|30px|link=Ressources de base#Os]]<br/>
+10[[Image:Tissu.gif|30px|link=Ressources de base#Tissu]]<br/>
+10[[Image:Élastique.gif|30px|link=Bidouilles de fixation#Élastique]]
+|[[Fichier:Livre d'arme 3.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 3]]
+|-
+|[[Image:93666884.gif]]
+|width="200px" style="padding:10px; text-align:center;"|<h4>Arc de chasse</h4>
+L'arc de chasse est une arme redoutable.
+<br/>''Type: arme à distance''
+|width="150px" style="padding:10px; text-align:center;"|Attaque: +5
+Chasse: +15<br/>
+Défense: -5<br/>
+Solidité: 100
+|[[Image:52679610.gif|30px|link=Armes#Flèches]][[Image:33251295.gif|30px|link=Armes#Flèches doum-doum]][[Image:41634861.gif|30px|link=Armes#Flèches des anciens]]
+|5[[Image:Silex.gif|30px|link=Ressources de base#Silex]]
+25[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+5[[Image:Fil de fer.gif|30px|link=Bidouilles de fixation#Fil de fer]]
+|[[Fichier:Livre d'arme 3.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 3]]
+|-
+|}
+
+===Munitions===
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Armes
+!Pour Fabriquer
+!Se débloque avec
+|-
+|[[Image:52679610.gif]]
+|width="200px" style="padding:10px; text-align:center;"|<h4>Flèches</h4>
+Un arc sans flèches ne sert à rien.
+|width="150px" style="padding:10px; text-align:center;"|Attaque: +10
+|[[Image:30270581.gif|30px|link=#Arc rudimentaire]][[Image:93666884.gif|30px|link=#Arc de chasse]][[Image:Arc_ancien.gif|30px|link=#Arc des anciens]]
+|100[[Image:Feuille.gif|30px|link=Ressources de base#Feuille]]
+50[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+25[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]<br/>
+''Lot de 5''
+|[[Fichier:Livre d'arme 2.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 2]]
+|-
+|[[Image:33251295.gif]]
+|width="200px" style="padding:10px; text-align:center;"|<h4>Flèches doum-doum</h4>
+Un arc de chasse sans flèches doum-doum ça ne sert à rien.
+|width="150px" style="padding:10px; text-align:center;"|Attaque: +20
+|[[Image:30270581.gif|30px|link=#Arc rudimentaire]][[Image:93666884.gif|30px|link=#Arc de chasse]][[Image:Arc_ancien.gif|30px|link=#Arc des anciens]]
+|100[[Image:Feuille.gif|30px|link=Ressources de base#Feuille]]
+50[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+50[[Image:Fil de fer.gif|30px|link=Bidouilles de fixation#Fil de fer]]<br/>
+''Lot de 50''
+|[[Fichier:Livre d'arme 3.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 3]]
+|-
+|}
+
+==Armes non-fabricables==
+===Armes à une main===
+Les armes listées ici se tiennent à une main, donc s'équippent sur l'emplacement Arme de votre équippement.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Notes
+|-
+|[[Image:Couteauchasse.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Couteau de chasse</h4>
+Un redoutable couteau à la lame très aiguisée.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +15
+Défense: +15<br/>
+Solidité: 30
+|[[Fichier:LoupGarou.gif|center|link=La quête du méchant loup-garou]][[La quête du méchant loup-garou|Objet de quête]]
+|-
+|[[Image:Couteauempoisonne.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Couteau empoisonné</h4>
+Une lame aiguisée enduite d'un poison fatal...
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +20
+Défense: +15<br/>
+Solidité: 30
+|[[Fichier:LoupGarou.gif|center|link=La quête du méchant loup-garou]][[La quête du méchant loup-garou|Objet de quête]]
+|-
+|[[Image:85176814.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Boomerang en ivoire</h4>
+Ce boomerang est en ivoire, ses côtés sont tranchants et aiguisés.
+<br/>''Type: arme de jet''
+|Attaque: +20
+Solidité: 100
+|[[Fichier:La carte au trésor.png|center|link=La carte au trésor]][[La carte au trésor|Objet de quête]]
+|-
+|[[Image:59381099-1-.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Epée de l'élu</h4>
+La réplique approximativement exacte de l'épée de l'élu légendaire.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +20
+Défense: +25<br/>
+Solidité: 50
+|[[Fichier:Veste de l'elu.gif|center|link=La quête de l'élu légendaire]][[La quête de l'élu légendaire|Objet de quête]]
+|-
+|[[Image:36338109.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Sabre pirate</h4>
+Un sabre de pirate en parfait état de conservation.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +20
+Défense: +20<br/>
+Solidité: 100
+|
+|-
+|[[Fichier:Epée_équilibrée.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Epée équilibrée</h4>
+Une arme rudimentaire faite pour bien se défendre !
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +30
+Chasse: +10<br/>
+Défense: +10<br/>
+Solidité: 50
+|
+|-
+|[[Fichier:Epee magnetique.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Epée magnétique</h4>
+La lame est bleue luminescente et parcourue de courant électrique.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +30
+Chasse: +30<br/>
+Défense: +30<br/>
+Solidité: 30
+|
+|-
+|[[Image:Sabre_de_Rackham.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Sabre de Rackham</h4>
+Une réplique exacte du sabre du grand pirate Rackham.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +30
+Défense: +30<br/>
+Solidité: 150
+|
+|-
+|[[Image:Epee_de_ceremonie.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Epée de cérémonie</h4>
+Une belle arme de cérémonie.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +40
+Chasse: +10<br/>
+Défense: +40<br/>
+Solidité: 20
+|
+|-
+|[[Fichier:Fouet en os.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Fouet en os</h4>
+Un fouet en os dont les tranchants sont aiguisés comme des rasoirs !
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +50
+Solidité: 30
+|
+|-
+|[[Fichier:65929829-1-.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Epée feu et or</h4>
+Une belle épée feu et or.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +50
+Chasse: +50<br/>
+Défense: +50<br/>
+Solidité: 50
+|Devenu introuvable
+|-
+|[[Fichier:26646645.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Glaive de légionaire</h4>
+Un court glaive de type Mayence et décoré de bronze. Joli, mais redoutable.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +60
+Solidité: 50
+|
+|-
+|[[Image:78178999.gif‎]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Fouet en ivoire</h4>
+Un fouet en ivoire dont les doubles tranchants sont aiguisés comme des rasoirs !
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +70
+Solidité: 70
+|
+|-
+|}
+
+===Armes à munition===
+Ces armes à distance, utilise des munitions lorsqu'équippée durant une attaque. Ces armes et leurs munitions se tiennent à deux mains donc occupent l'emplacement Arme (pour l'Arme à munition) et Bouclier (pour les munitions) de votre équippement.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Munitions
+!Notes
+|-
+|[[Image:Arc_ancien.gif]]
+|width="200px" style="padding:10px; text-align:center;"|<h4>Arc des anciens</h4>
+Un magnifique arc en bois d'ébène, très léger et très agréable à manipuler.
+<br/>''Type: arme à distance''
+|width="150px" style="padding:10px; text-align:center;"|Attaque: +5
+Solidité: 80
+|[[Image:52679610.gif|30px|link=Armes#Flèches]][[Image:33251295.gif|30px|link=Armes#Flèches doum-doum]][[Image:41634861.gif|30px|link=Armes#Flèches des anciens]]
+|
+|-
+|[[Image:8948755.gif]]
+|width="200px" style="padding:10px; text-align:center;"|<h4>Pistolet à silex</h4>
+Le pistolet à silex est l'arme du pirate par excellence.
+<br/>''Type: arme à distance''
+|width="150px" style="padding:10px; text-align:center;"|Attaque: +10
+Chasse: +30<br/>
+Défense: -20<br/>
+Solidité: 200
+|[[Image:Munitions_pistolet_silex.gif|30px|link=Armes#Munitions pour pistolet à silex]]
+|[[Fichier:S'approcher de la roche brillante.gif|center|link=Sur le chemin du pirate!]][[Le chemin du pirate|Objet de quête]]
+|-
+|[[Image:56696334.gif]]
+|width="200px" style="padding:10px; text-align:center;"|<h4>Sarbacane étrange</h4>
+Légère et assez fragile, elle est cependant très précise.
+<br/>''Type: arme à distance''
+|width="150px" style="padding:10px; text-align:center;"|Attaque: +10
+Chasse: +50<br/>
+Solidité: 20
+|[[Fichier:Fléchette.png|30px|link=Armes#Fléchette]]
+|Devenu introuvable
+|-
+|}
+
+===Munitions===
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Armes
+!Notes
+|-
+|[[Image:41634861.gif]]
+|width="200px" style="padding:10px; text-align:center;"|<h4>Flèches des anciens</h4>
+Des flèches perforantes très légères adaptées à l’arc des anciens.
+|width="150px" style="padding:10px; text-align:center;"|Attaque: +25
+|[[Image:30270581.gif|30px|link=#Arc rudimentaire]][[Image:93666884.gif|30px|link=#Arc de chasse]][[Image:Arc_ancien.gif|30px|link=#Arc des anciens]]
+|Se trouve en lot de 5
+|-
+|[[Image:Munitions_pistolet_silex.gif]]
+|width="200px" style="padding:10px; text-align:center;"|<h4>Munitions pour pistolet à silex</h4>
+Ce type de munition est adapté aux pistolets à silex. Des billes de plomb et de la poudre noire.
+|width="150px" style="padding:10px; text-align:center;"|Attaque: +60
+|[[Image:8948755.gif|30px|link=#Pistolet à silex]]
+|Se trouve en lot de 5
+|-
+|[[Fichier:Fléchette.png]]
+|width="200px" style="padding:10px; text-align:center;"|<h4>Fléchette</h4>
+20 fléchettes fournies avec la sarbacane étrange.
+|width="150px" style="padding:10px; text-align:center;"|Attaque: +10
+|[[Image:56696334.gif|30px|link=#Sarbacane étrange]]
+|Introuvable
+|-
+|}
+
+===Armes Vêtements===
+Ces armes occupent une place dans l'équippement normallement destiné à un vêtement (majoritairement un gant). Ces armes sont d'ailleurs considérés comme un [[Vêtements|vêtement]] même si elles sont directement utilisées pour infliger des dégâts durant une attaque.
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Pour Fabriquer
+!Se débloque avec
+|-
+|[[Image:Griffedroiteours.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Griffe droite d'ours blanc</h4>
+Ce gant a des griffes acérées comme des rasoirs.
+<br/>''Type: gant droit''
+|Attaque: +25
+Défense: +6<br/>
+Solidité: 100
+|20[[Image:Pièce de cuir.gif|30px|link=Matières Premières#Pièce de cuir]]
+10[[Image:Fourrure d'ours blanc.gif|30px|link=Matières Premières#Fourrure d'ours blanc]]<br/>
+1[[Image:Fil et aiguille.gif|30px|link=Artefacts d'amélioration#Fil et aiguille]]<br/>
+1[[Image:Pierre d'affûtage.gif|30px|link=Artefacts d'amélioration#Pierre d'affûtage]]
+|[[Fichier:Manuel de couture 4.gif|center|link=Livres#Manuels de couture]][[Livres#Manuels de couture|Manuel de couture 4]]
+|-
+|[[Image:Griffegaucheours.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Griffe gauche d'ours blanc</h4>
+Ce gant a des griffes acérées comme des rasoirs.
+<br/>''Type: gant gauche''
+|Attaque: +25
+Défense: +6<br/>
+Solidité: 100
+|20[[Image:Pièce de cuir.gif|30px|link=Matières Premières#Pièce de cuir]]
+10[[Image:Fourrure d'ours blanc.gif|30px|link=Matières Premières#Fourrure d'ours blanc]]<br/>
+1[[Image:Fil et aiguille.gif|30px|link=Artefacts d'amélioration#Fil et aiguille]]<br/>
+1[[Image:Pierre d'affûtage.gif|30px|link=Artefacts d'amélioration#Pierre d'affûtage]]
+|[[Fichier:Manuel de couture 4.gif|center|link=Livres#Manuels de couture]][[Livres#Manuels de couture|Manuel de couture 4]]
+|-
+|[[Fichier:Crochet_de_Rackham.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Crochet de Rackham</h4>
+Une réplique exacte du crochet du grand pirate Rackham.
+<br/>''Type: gant droit''
+|Attaque: +5
+Solidité: 40
+|
+|
+|-
+|}
+
+==Armes à deux mains==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Notes
+|-
+|[[Fichier:La rame Du Maître Des Marées.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Rame Du Maître Des Marées</h4>
+Cette 'arme' n'est donnée qu'à ceux qui ont prouvé leur lien avec l'océan.
+<br/>''Type: arme d'Hast''
+|Attaque: +30
+Défense: +20<br/>
+Solidité: 150
+|[[Fichier:32067418.gif|center|link=Trophée 650km]][[Trophée 650km|Objet de quête]]
+|-
+|[[Image:600299.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Hache de cérémonie</h4>
+Une magnifique hache double certainement forgée par les anciens.
+<br/>''Type: arme de corps-à-corps''
+|Attaque: +80
+Chasse: +10<br/>
+Défense: -25<br/>
+Solidité: 30
+|
+|-
+|}
+
+[[Catégorie:Équipement]]

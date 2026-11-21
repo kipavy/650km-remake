@@ -1,0 +1,219 @@
+Liste des bidouilles contribuant à soigner de maladies ou à la Santé en général.
+
+==Santé==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Fabrication
+!Livre nécessaire
+|-
+|[[Image:Baume de soins léger.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Baume de soins léger</h3>
+Lavez la plaie avec ce baume à base de sommité fleurie d'agripaume.
+| Santé: +5%
+|
+50[[Image:Agripaume.gif|30px|link=Ressources Végétales#Agripaume]]<br/>
+10[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+1 [[Image:Mortier-pilon.gif|30px|link=Bidouilles_de_cuisine#Mortier-pilon]]
+|[[Fichier:Livre d'herbologie 1.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 1]]
+|-
+|[[Image:Baume de soins moyen.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Baume de soins moyen</h3>
+Appliquer ce baume à base de joubarbe sur la plaie et laisser cicatriser.
+| Santé: +15%
+|
+100[[Image:Joubarbe.gif|30px|link=Ressources Végétales#Joubarbe]]<br/>
+20[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+1 [[Image:Mortier-pilon.gif|30px|link=Bidouilles_de_cuisine#Mortier-pilon]]
+|[[Fichier:Livre d'herbologie 2.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 2]]
+|-
+|[[Image:Huile de soins forte.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Huile de soins forte</h3>
+Sirop infusé à partir de cynorrhodons broyés, idéal pour traiter la diarrhée.
+| Santé: +30%
+|
+50[[Image:Millepertuis.gif|30px|link=Ressources Végétales#Millepertuis]]<br/>
+50[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+2 [[Image:Mortier-pilon.gif|30px|link=Bidouilles_de_cuisine#Mortier-pilon]]<br/>
+1 [[Image:Bouteille d'huile.gif|30px|link=Bidouilles_de_cuisine#Bouteille d'huile]]
+|[[Fichier:Livre d'herbologie 3.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 3]]
+|}
+
+==Anti diarrhée==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Fabrication
+!Livre nécessaire
+|-
+|[[Image:Anti diarrhée léger.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anti diarrhée léger</h3>
+Une infusion de sommité fleurie d'agripaume, plutôt efficace pour faire baisser la diarrhée.
+| moins 10 heures de Diarrhée
+|
+20[[Image:Agripaume.gif|30px|link=Ressources Végétales#Agripaume]]<br/>
+20[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+1 [[Image:Mortier-pilon.gif|30px|link=Bidouilles_de_cuisine#Mortier-pilon]]
+|[[Fichier:Livre d'herbologie 1.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 1]]
+|-
+|[[Image:Anti diarrhée moyen.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anti diarrhée moyen</h3>
+Cette infusion de joubarbe a peut-être mauvais goût, mais elle est efficace contre la diarrhée.
+| moins 20 heures de Diarrhée
+|
+10[[Image:Joubarbe.gif|30px|link=Ressources Végétales#Joubarbe]]<br/>
+50[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+1 [[Image:Casserole en tôle.gif|30px|link=Bidouilles_de_cuisine#Casserole en tôle]]
+|[[Fichier:Livre d'herbologie 2.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 2]]
+|-
+|[[Image:Anti diarrhée fort.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anti diarrhée fort</h3>
+Sirop infusé à partir de cynorrhodons broyés, idéal pour traiter la diarrhée.
+| moins 30 heures de Diarrhée
+|
+20[[Image:Cynorrhodon.gif|30px|link=Ressources Végétales#Cynorrhodon]]<br/>
+20[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+10[[Image:Sucre.gif|30px|link=Bidouilles_de_cuisine#Sucre]]<br/>
+2 [[Image:Mortier-pilon.gif|30px|link=Bidouilles_de_cuisine#Mortier-pilon]]
+|[[Fichier:Livre d'herbologie 3.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 3]]
+|}
+
+
+==Anti fièvre==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Fabrication
+!Livre nécessaire
+|-
+|[[Image:Anti fièvre léger.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anti fièvre léger</h3>
+Une petite infusion de fleurs de bourrache broyées, idéal pour faire baisser la fièvre.
+| moins 10 heures de Fièvre
+|
+60[[Image:Bourrache.gif|30px|link=Ressources Végétales#Bourrache]]<br/>
+10[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+1 [[Image:Mortier-pilon.gif|30px|link=Bidouilles_de_cuisine#Mortier-pilon]]
+|[[Fichier:Livre d'herbologie 1.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 1]]
+|-
+|[[Image:Anti fièvre moyen.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anti fièvre moyen</h3>
+Une infusion à base d'eucalyptus, efficace pour faire baisser la fièvre rapidement.
+| moins 20 heures de Fièvre
+|
+50[[Image:Eucalyptus.gif|30px|link=Ressources Végétales#Eucalyptus]]<br/>
+20[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+1 [[Image:Casserole en tôle.gif|30px|link=Bidouilles_de_cuisine#Casserole en tôle]]
+|[[Fichier:Livre d'herbologie 2.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 2]]
+|-
+|[[Image:Anti fièvre fort.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anti fièvre fort</h3>
+Une infusion de quintefeuille, très efficace pour faire baisser la fièvre.
+| moins 30 heures de Fièvre
+|
+50[[Image:Quintefeuille.gif|30px|link=Ressources Végétales#Quintefeuille]]<br/>
+20[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+1 [[Image:Râpe à légumes.gif|30px|link=Bidouilles_de_cuisine#Râpe à légumes]]<br/>
+1 [[Image:Casserole en tôle.gif|30px|link=Bidouilles_de_cuisine#Casserole en tôle]]
+|[[Fichier:Livre d'herbologie 3.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 3]]
+|}
+
+==Anti rhume==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Fabrication
+!Livre nécessaire
+|-
+|[[Image:Anti rhume léger.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anti rhume léger</h3>
+Sirop infusé à partir de myrtes broyées, idéal pour traiter le rhume.
+| moins 10 heures de Rhume
+|
+75[[Image:Myrte.gif|30px|link=Ressources Végétales#Myrte]]<br/>
+10[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+10[[Image:Sucre.gif|30px|link=Bidouilles_de_cuisine#Sucre]]<br/>
+1 [[Image:Mortier-pilon.gif|30px|link=Bidouilles_de_cuisine#Mortier-pilon]]
+|[[Fichier:Livre d'herbologie 1.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 1]]
+|-
+|[[Image:Anti rhume moyen.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anti rhume moyen</h3>
+Mixture préparée à base d'euphraise et à prendre en inhalation.
+| moins 20 heures de Rhume
+|
+25[[Image:Euphraise.gif|30px|link=Ressources Végétales#Euphraise]]<br/>
+10[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+1 [[Image:Casserole en tôle.gif|30px|link=Bidouilles_de_cuisine#Casserole en tôle]]
+|[[Fichier:Livre d'herbologie 2.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 2]]
+|-
+|[[Image:Anti rhume fort.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anti rhume fort</h3>
+Mixture préparée à base de lierre terrestre et à prendre en inhalation.
+| moins 30 heures de Rhume
+|
+50[[Image:Lierre terrestre.gif|30px|link=Ressources Végétales#Lierre terrestre]]<br/>
+20[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+1 [[Image:Râpe à légumes.gif|30px|link=Bidouilles_de_cuisine#Râpe à légumes]]<br/>
+1 [[Image:Casserole en tôle.gif|30px|link=Bidouilles_de_cuisine#Casserole en tôle]]
+|[[Fichier:Livre d'herbologie 3.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 3]]
+|}
+
+==Autres==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Fabrication
+!Livre nécessaire
+|-
+|[[Image:Anti abcès léger.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anti abcès léger</h3>
+Cataplasme préparé à base de guimauve.
+| moins 4 heures d'Abcès
+|
+20[[Image:Guimauve.gif|30px|link=Ressources Végétales#Guimauve]]<br/>
+10[[Image:Viande.gif|30px|link=Ressources de Base#Viande]]<br/>
+1 [[Image:Alcool.gif|30px|link=Bidouilles_de_cuisine#Alcool]]
+|[[Fichier:Livre d'herbologie 4.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 4]]
+|-
+|[[Image:Anti angine léger.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anti angine léger</h3>
+Décoction préparée à base de noyer.
+| moins 10 heures d'Angine
+|
+40[[Image:Noyer.gif|30px|link=Ressources Végétales#Noyer]]<br/>
+10[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+1 [[Image:Casserole en tôle.gif|30px|link=Bidouilles_de_cuisine#Casserole en tôle]]
+|[[Fichier:Livre d'herbologie 4.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 4]]
+|-
+|[[Image:Anti asthme léger.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anti asthme léger</h3>
+Mixture préparée à base de feuille de salsepareille et à utiliser en décoction. 
+| moins 5 heures d'Asthme
+|
+20[[Image:Salsepareille.gif|30px|link=Ressources Végétales#Salsepareille]]<br/>
+10[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+1 [[Image:Casserole en tôle.gif|30px|link=Bidouilles_de_cuisine#Casserole en tôle]]
+|[[Fichier:Livre d'herbologie 4.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 4]]
+|-
+|[[Image:Anti bronchite léger.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anti bronchite léger</h3>
+Mixture préparée à base de feuille de myrte et à prendre en décoction.
+| moins 10 heures de Bronchite
+|
+20[[Image:Myrte.gif|30px|link=Ressources Végétales#Myrte]]<br/>
+10[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+5[[Image:Sucre.gif|30px|link=Bidouilles_de_cuisine#Sucre]]<br/>
+1 [[Image:Casserole en tôle.gif|30px|link=Bidouilles_de_cuisine#Casserole en tôle]]
+|[[Fichier:Livre d'herbologie 4.gif|center|link=Livres#Livres d'herbologie]][[Livres#Livres d'herbologie|Livre d'herbologie 4]]
+|-
+|}
+
+==Liens externes==
+*[https://web.archive.org/web/20090430062847/http://forum.650km.com/index.php?topic=45589.0 Forum : Les Bidouilles] (archive)
+
+[[Catégorie:Bidouilles]]

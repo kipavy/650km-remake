@@ -1,0 +1,172 @@
+Au voleur! était une des quêtes proposés aux joueurs dans 650km. Il s'agit d'une des quêtes permanentes signifiants qu'elle était disponible aux joueurs en tout temps. 
+
+Le joueur est invité à se rendre dans une ruine est volé les ressources des pirates qui s'y trouvent.
+
+==Indices==
+Lorsque la quête devient disponible, ces messages apparaissent sur la page de jeu.
+
+"Mon petit doigt m'a dit que les ruines étaient hantées par un nouveau personnage..."
+
+"Le bruit court que des hurlements de terreur proviennent des ruines..."
+
+==Solution==
+{|class="article-table" border="0" cellpadding="1" cellspacing="1"
+|[[Image:Point_aventure.gif|center]] 
+|Il est conseillé d'être au minimum au '''niveau 10''' pour commencer la quête ainsi que d'avoir une forte quantité de Point d'aventures, de Tissu, de Graisses animales, de coquillages et de poissons.
+|-
+|[[Image:(niveau_*_10)_PA_contre_1_avis_de_recherche.gif|center]]
+[[Image:Avis de recherche.gif|center]] 
+|Rendez-vous sur la Pirogue d'Haka et achetez l''''Avis de recherche''' (pour 10 fois votre niveau dans le jeu en Point d'aventure)
+|-
+|[[Image:Suivre les traces de pas.gif|center]] 
+|Rendez-vous sur la case Ruine sur Melanah (G8) et faites l'action '''Suivre les traces de pas'''. L'action vous emmène à l'intérieur des ruines, gardez en tête que chaque déplacement coûte 10 d'énergie.
+|-
+|[[Image:Suivre les traces de pas.gif|center]] 
+|Vous arrivez à la Salle de garde, un évènement se déclenche:
+''
+ Vous suivez les traces de pas et entrez dans les ruines.
+ Il fait sombre ici, mais étrangement, les traces semblent être fluorescentes... un joli bleu fluo.
+ Vous entendez des aboiements devant vous.
+ Vous voyez un homme armé d'un sabre qui tient un gros molosse au bout d'une corde.
+ 'Halte! Qui t'es toi? T'as rien à faire ici ! dégage ou je lâche le monstre... Du calme Pikachu ! du calme !'
+ L'homme est assez petit et fébrile, si vous arrivez à mater son... Pikachu, il se sentira moins en sécurité.''  
+|-
+|[[Image:Mater le molosse.gif|center]]
+[[Image:canine pointue.gif|center]]
+|Faites l'action '''Mater le molosse''', vous combattez alors le [[Animaux évènement#Molosse|Molosse]]. Une fois l'animal vaincue, vous recevez une '''Canine pointue''' et plusieurs autres bonus. Notez que le Molosse suit des règles spécifiques (à lire sur le bestiaire)
+
+Un évènement se déclenche:
+''
+ Le molosse est couché devant vous, vous fixez d'un regard sombre le voleur qui tremble comme une feuille. Il tend son sabre
+ vers vous, le lâche à terre et s'enfuit des ruines en criant :
+ 'C'est pas ma faute !! C'est pas ma faute...'  
+ Récupérer ce qu'a laissé le voleur
+ Dans sa fuite, le garde a laissé tomber son sabre. La peur que vous lui avez inspiré vous donne confiance en vous.'' 
+|-
+|[[Image:Récupérer ce qu'a laissé le voleur.gif|center]] 
+[[Image:Sabre pirate.gif|center]] 
+|Faites l'action '''Récupérer ce qu'a laissé le voleur''', pour gagner 5 Points d'aventure et un [[Armes#Sabre pirate|Sabre pirate]]
+|-
+|[[Image:Pénétrer dans le repaire des brigands.gif|center]] 
+|Faites l'action '''Pénétrer dans le repaire des brigands''', pour arriver dans la salle Cuisine et lancer un nouvel évènement:
+ Vous passez la porte que gardait Pikachu et son maître, puis suivez encore les traces jusqu'à une salle assez bien éclairée.
+ On dirait une cuisine, vous voyez des fourneaux à bois, des bouteilles cassées, des fûts etc...
+ Et au milieu de toutes ces denrées,vous voyez un homme immense, près de deux mètres de haut, en tablier de cuisine. Il est
+ là, avec une grosse machette, en train de découper de la viande.
+ Vous remarquez tout de suite qu'il a une 'coquetterie' aux yeux (en clair, il louche méchamment !) et vous parle :
+ 'Ghaaaa... Alphonse t'as récupéré les ingrédients que j'attends? Comment veux-tu que je fasse la bonne soupe de poisson
+ pour le chef si tu fais pas ce que j'te dis?!'
+ Manifestement il faudra lui donner ce qu'il attend pour passer à côté de lui sans se faire massacrer...
+|-
+|[[Image:Tenter une diversion.gif|center]] 
+|Faites l'action '''Tenter une diversion.''', ce qui vous coûtera des coquillages, du poisson et de la graisse animale. La quantité s'adapte à votre niveau:
+*(200 x votre niveau) de coquillages
+*(50 x votre niveau) de poissons
+*(5 x (votre niveau / 10)) de graisses animales
+
+Ceci déclenche un évènement:
+ Vous voyez un plan de travail à côté du cuistot, rapidement vous mettez les fruits de mer dessus et faites quelques pas en arrière pour qu’il ne s’aperçoive pas que vous n’êtes pas Alphonse.
+ Le cuistot s’approche du plan de travail et commence à ouvrir les coquillages.
+ Il est tellement concentré sur ce qu’il fait que vous passez tranquillement dans son dos et vous dirigez vers la porte du fond.
+ Au passage vous récupérez quelques bricoles dans la cuisine.
+
+Enfin l'action vous donne des récompenses, adapté à votre niveau. Pour voir les possibles récompenses, c'est [[#Tenter une diversion|ici]]
+|-
+|[[Image:Sortir discrètement de la cuisne.gif|center]]
+|Faites l'action '''Sortir discrètement de la cuisine''', pour arriver dans la Salle du chef et lancer un nouvel évènement:
+ Vous passez doucement la porte et regardez à l’intérieur.
+ Vous voyez un homme de dos, assis à son bureau en train d’écrire.
+ Assez loin dans la pièce vous remarquez une grosse armoire, elle doit contenir tout ce que ces voleurs ont dérobé aux survivants.
+ Vous entendez derrière vous, assez loin, le cuistot éternuer ! Ça vous fait sursauter, et l’homme aussi.
+ Il se lève se retourne et crie : « SILENCE !!! Comment voulez vous que…. !! »
+ Il vous a vu !
+ Il attrape une hache sur le mur et s’approche de vous à grand pas.
+ Vous pouvez encore fuir à temps et revenir plus tard, mais faites vite !!
+|-
+|[[Fichier:Défendre sa vie.gif|center]] 
+|Faites l'action '''Défendre sa vie''', ce qui vous coûtera 200 x votre niveau en Tissu
+Ceci déclenche un évènement:
+ L'homme est à vos pieds, agonisant. Vous n'êtes pas comme eux, alors vous commencez à bander ses blessures avec des morceaux de tissu. Et pour être sûr qu'il ne se rebelle pas en se réveillant, vous le saucissonnez solidement avec le reste des bandages.
+ Il reprend connaissance et vous lui dites d'un regard sombre :
+ 'J'entends encore une fois parler de toi, et t'es de la viande froide...'
+ L'homme acquiesce quand vous remarquez une clé dorée attachée autour de son cou.
+ Vous prenez la clé et vous vous dirigez vers l'armoire.
+ Vous l'ouvrez et là, c'est la caverne d'Ali-baba !
+
+Enfin l'action vous donne des récompenses, adapté à votre niveau. Pour voir les possibles récompenses, c'est [[#Défendre sa vie|ici]]
+|-
+|}
+
+
+==Récompense==
+===Tenter une diversion===
+Lorsque vous complétez l'action Tenter une diversion, vous recevez une récompense. Celle-ci change selon votre Niveau de joueur:
+
+Jusqu'au niveau 20:
+* 1 ou 2 [[Bidouilles de cuisine]]
+* 1 ou 2 [[:Catégorie:Artefact|Artefact]]
+* 1 ou 2 Baril de vin
+
+Du niveau 21 à 60:
+* 1 ou 2 [[Bidouilles de cuisine]]
+* 1 ou 2 [[:Catégorie:Artefact|Artefact]]
+* 1 ou 2 Baril de vin
+* 21 à 60 Munitions
+
+Au-dessus du niveau 60:
+* 1 ou 2 [[Bidouilles de cuisine]]
+* 1 ou 2 [[:Catégorie:Artefact|Artefact]]
+* 1 ou 2 Baril de vin
+* 21 à 60 Munitions
+* 2 à 10 Plaque en tôle
+
+===Défendre sa vie===
+Jusqu'au niveau 29:
+* 12 x niveau en Point d'aventure
+* 1 ou 2 Rasoir jetable
+* 1 ou 2 Savon de Marseille
+* 1 ou 2 Bousole électonique
+* 1 ou 2 Tube d'aspirine
+* 1 ou 2 Balai à pelouse
+* 10 à 210 Silex ou 10 à 210 Feuille
+* 1 ou 2 Petites scie à bois
+* 1 ou 10 Fil de fer
+
+Entre le niveau 30 et 60:
+* 12 x niveau en Point d'aventure
+* 1 ou 2 Rasoir jetable
+* 1 ou 2 Savon de Marseille
+* 1 ou 2 Boussole électronique
+* 1 ou 2 Tube d'aspirine
+* 1 ou 2 Balai à pelouse
+* 10 à 210 Silex ou 10 à 210 Feuille
+* 1 ou 2 Petites scie à bois
+* 1 ou 10 Fil de fer
+* 1 ou 2 éléments du Vêtement de conquistador
+
+Au-dessus du niveau 60:
+* 12 x niveau en Point d'aventure
+* 1 ou 2 Rasoir jetable
+* 1 ou 2 Savon de Marseille
+* 1 ou 2 Boussole électronique
+* 1 ou 2 Tube d'aspirine
+* 1 ou 2 Balai à pelouse
+* 10 à 210 Silex ou 10 à 210 Feuille
+* 1 ou 2 Petites scie à bois
+* 1 ou 10 Fil de fer
+* 1 ou 2 éléments du Vêtement de conquistador
+* 1 Épée de l'élu
+* 1 Bouclier en os
+
+==Exclusivité==
+===Bestiaire===
+{{Animal|Molosse|Animaux évènement}}
+
+===Objet===
+*1 avis de recherche
+*1 canine pointue (qui se range dans la quête "Les chicots à Toutou")
+
+==Liens externes==
+* [https://web.archive.org/web/20151102092921/http://forum.650km.com/index.php?topic=46815.0 Solution sur le Forum] (archivé)
+
+[[Catégorie:Quêtes]]

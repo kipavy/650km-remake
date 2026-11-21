@@ -1,0 +1,170 @@
+{{Jeux
+|image1=650Km logo.png
+|développeur=[[Omegames]]<br/><sup>(2006-2013)</sup><br/>[[Omegames#Talented Frogs Studio|Talented Frogs Studio]] <sup>(2009-2013)</sup><br/>[[Omegames#Les Mots Dits Français|Les Mots Dits Français]] <sup>(2013-2019)</sup>
+|concepteur=[[Omegames|Alain Truffier]]
+|genre=MMOG<br/>Simulation de survie<br/>Aventure
+|plateforme=Navigateur Web
+|lancement=1er février 2006 <sup>V1</sup><br/>1er août 2007 <sup>V2</sup>
+|fermeture=1er août 2019
+|langue(s)=Français<br/> Espagnol}}
+
+650km (ou 650 km: Perdu dans l'océan) était un jeu par navigateur massivement multijoueur (MMOG) de simulation de survie en milieu hostile et d'aventure. Il a été lancé en 2006 par la société française [[Omegames]]. 
+
+Les joueurs avaient l'opportunité d'y explorer un archipel d'îles tropicales, d'amasser des ressources, de développer des compétences dont la chasse ou la pêche. Les joueurs pouvaient aussi interagir entre eux via des trocs.
+
+Le jeu ferma ses portes définitivement en 2019 et est maintenant innacessible.
+
+==Présentation==
+650KM est un jeu dont l’objectif est de survivre. Le joueur se trouvera dans la peau d’un naufragé perdu sur une des îles désertes d'un archipel tropical après l'atterissage forcé de son avion.
+
+Au début du jeu, le joueur se trouvera sur une case de l’île. Afin d’y survivre, il devra construire un campement et chercher sur cette île des ressources naturelles comme du bois, des fruits, des feuilles qui lui serviront pour la suite du jeu.
+
+Grâce à ces ressources, les joueurs se protégeront des maladies et fabriqueront des outils de chasse ou de pêche qui leur permettront de s’alimenter. Toutefois, il n’est pas possible de survivre sans apprendre des aptitudes au fur et à mesure des niveaux tels que la fabrication d'armes ou de vêtements.
+
+Le jeu se base sur une mission principale à laquelle s’ajoute de petites missions et différents types d’évènements.
+
+==Système de Jeu==
+===Survie===
+Dans 650km, les joueurs doivent survivre en gérant les [[Caractéristiques du joueur|caractéristiques vitales]] de leur personnages (Faim, Soif, Hygiène, Santé). Gérér ces caractéristiques nécéssite d'amasser des [[Ressources de base|ressources]] à consommer (fruits, poissons,...), à fabriquer des outils qui ralentiront leur diminution ou en effectuant des actions (se laver, boire, ...). À ceci s'ajoute le risque d'attrapper des [[Maladies|maladies]] qui affecteront vos caractéristiques. Ces [[Actions|actions]] coûtent de l'Énergie au personnage, ce qui signifie que l'Énergie est aussi à gérer. Si l'Énergie remonte progressivement, cela se fait lentement mais il est possible de remonter plus rapidement en consommant des ressources adéquates ou en dormant dans un hamac.
+
+L'une des principales contraintes du jeu est le coma, une fois la Santé descendu à 0, le joueur tombe dans un coma de 4 heures où aucune action n'est possible. Il existe le [[Artefacts de caractéristiques#Pet de lapin|pet de lapin]], un objet permettant la sortie du coma mais ils sont rares. La santé est donc la plus importante des caractéristiques vitales, surtout qu'elle est directement influencée par les autres caractéristique (si la Faim, la Soif et l'Hygiène sont bas la Santé descends).
+
+===Temps===
+La mécanique du temps joue un rôle important dans 650km. Le joueur verra ses caractéristiques vitales descendre au fur des heures forçant le joueur à consommer ses ressources pour éviter le coma. Les maladies accélèrent la diminution des caractéristiques par heure.
+
+De la même façon, les ressources consommables du joueur ne sont pas permanentes et disparaissent par lot chaque jour. Par exemple, un joueur perd 2 unités de viande par jour. Des équipements existent pour ralentir leur péremption.
+
+Enfin, la majorité des équipements fabriqués ont une caractéristique Solidité, signifiant que cette caractéristique peut descendre et, une fois à 0, l'équipement est détruit et le joueur n'y a plus accès. Dans le cas des vêtements et des armes chaque combat contre des animaux diminue leur solidité mais pour les équipements de campement aucune mécanique n'a été intégré pour en diminuer la solidité.
+
+===Carte===
+Les joueurs commencent leur partie sur une des cinq îles du jeu. Celle sur laquelle le joueur commence dépend des rotations du jeu (selon la période, tous les nouveaux joueurs se retrouvent sur la même île).
+Le joueur peut s'y déplacer case par case au choix de 8 directions. Sur chaque île, il y a un total de 81 cases (9x9). En se déplaçant, le joueur peut se retrouver sur un différent [[Terrains|terrain]] (Colline, plage, ruines, ...). Un terrain a sa propre action disponible, un animal à chasser et une ressource à collecter. Certains terrains ne sont accessibles qu'avec le bon équipement ou sont des lieux uniques au jeu, par exemple, le terrain Forêt dense se retrouve seulement sur une case sur l'île de [[Namoha]].
+
+===Progression===
+L'intérêt majeur de 650km est de découvrir les secrets des îles et de se procurer ou de se fabriquer les meilleurs équipements pour affronter ses dangers. 
+
+Explorer l'île ne suffit pas à atteindre ces objectifs, le joueur doit tout d'abord franchir des niveaux pour débloquer la possibilité de rencontrer de nouveaux animaux, de tomber sur de nouveaux objets et d'accéder à de nouvelles quêtes. Pour franchir un niveau, il est demandé de compléter des objectifs (choisis aléatoirement) à atteindre par exemple trouver un nombre prédéfini d'une ressource particulière, tuer plusieurs animaux d'un même type ou encore fabriquer un objet ou vêtement. Au fur et à mesure de l'avancement dans le jeu, ces objectifs deviennent plus complexes.
+Comme précisé ultérieurement, monter de niveau permet de trouver de nouveaux objets, parmi eux les [[Livres|livres]]. Trouver un livre permet de débloquer de nouvelles capacités, en particulier celle de construire de nouveaux objets.
+
+Enfin en gagnant un niveau, le joueur peut augmenter ses [[Aptitudes|aptitudes]]. Une aptitude permet de faire des actions plus efficaces parmi elles la chasse, le scout, la logistique... Un nouveau niveau offre six points à distribuer parmi ses aptitudes. Certaines aptitudes, dites améliorées, doivent être débloquées en atteignant un certain niveau dans d'autres aptitudes. Par exemple, l'aptitude Architecture se débloque après 15 points donnés à l'aptitude Construction.
+
+===Évènement===
+Quotidienement 650km lance des évènements pour l'ensemble des joueurs. Ces évènements sont souvent soit une multiplication de chances de trouver des ressources et en meilleure quantité ou l'apparition d'animaux inédits. Certains évènements plus rares offrent même des équipements inédits et des nouvelles mécaniques de jeu.
+
+Un des évènements principaux de 650km est l'ouverture des ruines. Chaque île possède sa ruine où le joueur pourra traverser un labyrinth à la recherche de ressources rares. 
+
+===Multijoueur===
+Les joueurs peuvent se retrouver s'ils sont sur la même case et que l'un d'eux exécute l'action Appel à l'aide qui listera les joueurs présents sur la case, il sera alors possible de s'ajouter dans la liste d'amis. Si le joueur connait le pseudo d'un autre joueur il peut aussi envoyer une invitation pour qu'il soit amis.
+
+Les amis peuvent troquer des objets à condition de se trouver sur la même case ou s'échanger des messages.
+
+==Développement==
+===Lancement===
+[[Fichier:650kmV0 header.png|center]]
+Le projet fût imaginé en 2005 après la rencontre de Maxime Dehaye, créateur du jeu Adelian et [[Omegames|Alain Truffier]]. Alain souhaita réutiliser le système de jeu d'Adelian avec une idée d'un univers inspiré de la série Lost. Le développement dura 5 mois et a été effectué par la société Blinding Light utilisant le language PHP, SQL et HTML
+[[File:650km_V1_interface.png|200px|right]]
+650km a été lancé le 1er février 2006 <ref>https://forums.jeuxonline.info/sujet/637504/650kilometres</ref> dans une version qui sera plus tard nommé 650km V1. Le jeu a été créé par la société française [[Omegames]], dirigé par Alain Truffier, cette compagnie fut d'ailleurs lancé en même temps que le jeu, 650km étant leur premier projet. Cette version a été développée en PHP et était hébergée sur l'adresse ''650kilometres.com''. A ces débuts, le nom complet du jeu était ''650km, perdu sur une île'' et sera plus tard retitré ''650km, perdu dans l'océan''.
+
+Le 15 février est dévoilé une seconde île [[Mokona]], avant seule [[Shaolan]] était disponible. Une trosième île, [[Inaho]] suivit le 1er mars 2006, une quatrième, [[Karaho]] en avril 2006 et enfin [[Melanah]], la cinquième île apparu le 8 mai 2006.
+
+Ne pouvant supporter les pics importants de connexions simultanées, en août 2006, un serveur supplémentaire a été mis en place. Après un an, le site comptait 100 000 inscrits.
+
+===Version 2===
+[[Fichier:Screenshot V2.jpg|vignette]]Une importante mise à jour de 650 <abbr>km</abbr>.com a été lancée le 1er août 2007. Elle est appelée la V2. Le site migra alors vers l'adresse ''650km.com''. 
+
+Avec le design, les mécaniques de jeu sont peaufinées. Certaines mécaniques sont délaissées, notamment la Sécurité du campement, qui, bien que toujours présente dans la version 2, est bien obsolète pour les joueurs.
+[[File:650km_es_interface.png|vignette]]
+Le 17 décembre 2008, apparait le temps d'un évènement la nouvelle île de [[Nowel]] avec la possibilité de bataille de boules de neige et de chasser des ennemis uniques. Grand évènement, l'île n'est accessible que pour une quinzaine de jours à chaque période de fin d'année suivant son ouverture.
+
+Le 19 décembre 2008, Omegames met officiellement en ligne la version hispanophone du jeu 650km Perdido en el océano, sur l'adresse ''650km.es'' <ref>http://www.650km.es/public/accueil.html</ref>. Cette version fermera définitivement en février 2015 <ref>https://www.dominios.es/sites/dominios/files/files/Altas%20Febrero%202015%20(espa%C3%B1ol).pdf</ref> avec plus de 22 000 inscrits.
+
+Le 28 septembre 2009 sort le premier add-on payant du jeu, offrant aux joueurs expérimentés une nouvelle quête, le [[Réveil des Anciens]]. Vendu à 500 points boutique (5€), il divise la communauté des joueurs entre la peur de contenus exclusifs aux joueurs premium (jugeant que 650km était promis comme étant un jeu entièrement gratuit) et la nécessité de rendre 650km plus rentable pour permettre sa continuation. Face aux retours, Angelstar défend le coût de l'add-on ''"Aujourd'hui nous mettons un add-on qui a couté à l'entreprise plusieurs dizaine de milliers d'euro, et au vu de la crise économique que nous subissons également nous avons du faire un choix"'' <ref>https://web.archive.org/web/20100106010424/http://forum.650km.com/index.php?topic=57624.0</ref>
+
+===Version 2.5===
+[[Fichier:V25 001.jpg|vignette|Maquette de la V2.5]]En mai 2011, Omegames présente le projet d'une version 3 de 650km. La version 3, renommée plus tard [[650km V3|650km V3D]], avait pour ambition de créer un MMORPG en 3D basé sur 650km avec la possibilité d'y jouer sur différente plateforme, notament Facebook. L'annonce eu un retour mitigée de la part de la communauté de joueurs, l'un des principaux arguments contre était le fait qu'il n'y aurait pas de migration de compte entre la V2 et V3D, ce qui signifait tout recommencer à zéro pour un jeu qui se révèlerait très différent. De plus, dans l'annonce il était prévenu que la V2, même si elle existerait séparement de la V3D, ne serait plus mise à jour en faveur du développement et de la modération de la V3D.
+
+Face aux critiques, Omegames et Talented Frog Studio annoncent la version 2.5 qui sera une mise à jour de la V2 avec notamment une refonte graphique, un nouvelle interface et des mini-jeux Flash intégrés à l'aventure. En interne, l'équipe du développement de la V 2.5 serait de 4 personnes et celle de la V 3D de 4 autres membres aussi du studio avec Alain Truffier en charge des deux.
+
+Suite à un article sur le site Jeux Alternatifs <ref>http://www.jeux-alternatifs.com/650km-v2-5-actu272.html</ref>, une date de sortie fut annoncé: fin d'année 2011.
+
+===IndieGogo===
+[[Fichier:Indigogo KMpoints.jpg|vignette]]En 2013, malgré les précédents annoncements promettant du renouveau pour le jeu, ni la version 2.5 ni la version 3D n'est sortie et aucune mise à jour est partagée sur le projet.
+
+Sur les réseaux sociaux de Talented Frog Studio et Omegames, apparaissent alors deux campagnes de financement participatif, respectivement en mai<ref>https://www.indiegogo.com/projects/partez-en-vacances-avec-650km</ref> et en juillet<ref>https://www.indiegogo.com/projects/650km-prochaines-ruines#/</ref>, pour 650km via la plateform IndieGogo. Si cette campagne a pour but de financer des concours entre la communauté ou la création de nouvelles quêtes et ressources, [[Omegames|Alain Truffier]] explique via la description que 650km peine à trouver des financeurs pour leur jeu, et que si ces campagnes Indigogo marchent, elle pourrait convaincre des investisseurs professionels de la rentabilité de 650km.
+
+Aucunes des deux campaignes n'atteignèrent leur but final qui s'élevait à un total de plus de 4 300 € (6 360 CA$).
+
+A travers plusieurs publications en 2017, le Facebook de 650km encourage les joueurs a aidé au financement du jeu via les clics sur les publicités et l'achat en boutique.
+
+===Fermeture===
+[[Fichier:Annonce2019.jpg|vignette|Message de fermeture de 650km]]En avril 2018, [[Omegames|Alain Truffier]] annonce la fermeture du site pour septembre, précisant qu'il n'y a aucune possibilité viable de maintenir le site dans son état actuel. Depuis 2013, le serveur faisait défaut provoquant des inaccessibilités temporaires au site notamment en novembre 2017 où le site fut inaccessible pendant une semaine. Pour profiter des derniers mois de jeu, il fut offert 5 000 sachets de thé et 100 pets de lapins à tous les joueurs.
+
+Il précise néanmoins qu'il gardera le serveur et l'adresse URL avec pour but de relancer le jeu dans une toute nouvelle version repensée sur l'univers de 650 km et en profite pour lancer des offres pour des graphistes, développeurs, traducteurs (anglais, français) et musiciens. Alain Truffier parle de "retour aux sources" et de "monter une équipe amateur ou pro".
+
+Après un peu de délai, le site de 650km ferma ses portes officiellement le 1er août 2019, Alain Truffier précisa que la V2 n'était plus rentable mais il l'a maintenu ouvert plus longtemps à ses frais pour les joueurs <ref>https://650km.fandom.com/wiki/Fichier:Discord_Angelstar.png</ref>. Si en 2018 le créateur partage sur le Discord officiel des informations concernant le développement d'une future version, aucune mise à jour sur une nouvelle version n'a été sortie ou annoncée depuis et l'intégralité du jeu 650km est devenue inaccessible. À la question de savoir si jamais le jeu dans sa Version 2 pouvait être relancé tel quel, il fut répondu que, tant dans l'aspect technique que sécuritaire, la V2 était désormais inutilisable. <ref>https://650km.fandom.com/wiki/Fichier:Discord_oct072023.png</ref>.
+
+En 2023, une session de questions-réponses est organisée sur le Discord officiel entre les membres de la communauté et Alain Truffier. Bien que la discussion porte principalement sur les souvenirs liés à 650km, Alain y annonce avoir relancé un projet de jeu qui reprendra plusieurs éléments de 650km tout en constituant un jeu à part entière. Plus tard, le nom de ce jeu sera confirmé : [[L'île du Point Nemo]]
+
+==Réception==
+[[Fichier:Review.jpg|vignette|Notes sur le site Jeux Alternatifs]]En 12 ans d'activité, 650km comtabilisa plus de 550 000 inscriptions sur son site (550 939 répertoriés le 27 juin 2019)<ref>https://web.archive.org/web/20190626050918/http://www.650km.com/public/accueil.html;jsessionid=27B2F82C00B7E8E385139B688437E74E</ref>, prouvant une importante popularité parmi les internautes francophones.
+
+Sur le site Jeux Alternatifs, 650km reçoit un score de 6,03/10 <ref>http://www.jeux-alternatifs.com/650km-jeu5_critique_1_1.html</ref> après 147 avis et, sur le site jeuxvideo.com, il reçoit une note 18.4/20 <ref>https://www.jeuxvideo.com/jeux/web/00020906-650km.htm</ref> après 178 avis. Durant son activité, 650km était connu pour être régulièrement parmi les jeux les plus haut classés sur le Hit Parade de Jeux Alternatif (top des jeux les plus populaires), son plus haut score étant la première place <ref>https://web.archive.org/web/20110303084531/http://www.jeux-alternatifs.com/650km-jeu5_hit-parade.html</ref>.
+
+Les joueurs célébrèrent la simplicité du jeu, son concept de jeu de rôle de survie sur une île à l'époque où les séries Lost et Koh Lanta étaient populaires. Il était apprécié que le jeu se joue en quelques minutes par jours. De plus, les évènements réguliers en particulier l'ouverture des Ruines et la richesse du jeu comprenant les objets, bestiaires, ainsi que l'histoire et l'univers bâtit autour du jeu furent des points forts pour les joueurs.
+
+Il était regretté que le jeu devienne répetitif, notamment à cause des missions trop similaires. Un des points négatifs les plus critiqués était le manque de multi-joueur, s'il y avait la possibilité de troc avec d'autres joueurs ou de discuter via le forum et des chats, le jeu manquait de vraies intéractions entre les joueurs. Enfin certaines mécaniques de jeu, en particulier avec la transition entre la version 1 et 2, étaient ou devenaient obsolètes ce qui pénalisait l'expérience du jeu.
+
+La boutique de jeu reçut aussi un lot de négativité de la part des joueurs, jugeant que certains objets en vente était trop cher pour leur qualité. En 2009, les joueurs commencèrent à se plaindre que les nouveautés et le jeu en lui-même se tournait trop vers l'encouragement à payer (notamment pour des add-on ou des objets nécessaires mais payants) <ref>https://www.jeuxvideo.com/jeux/web/jeu-20906/avis/#avis_309987</ref>. Ce problème s'accentua lors de la campagne en aide à Haiti après le tremblement de terre de 2010, où 20% des profits des achats in-game s'annonçaient reversé à la Croix Rouge, les joueurs jugèrent que 20% était trop peu et que 650km se servait de cette tragédie pour faire du marketing autour de sa boutique en ligne.
+
+==Crédits==
+===Version 1===
+Ces personnes furent créditées<ref>https://web.archive.org/web/20060207200355/http://www.650kilometres.com/?page=team</ref> pour le développement de 650km :
+* Nicolas Garnault : Webdesign, Programmation
+* Mélanie Buffière (Pop): Graphisme, Animation
+* Alain Truffier (Angelstar): Rédaction, Administration
+* Maxime Dehaye (md.carter) : Conception, Rédaction, Mise en page
+
+Dans une publication sur son blog<ref>https://web.archive.org/web/20071105052300/http://ng.daybattle.com/?p=34</ref>, Taku félicite Alain Truffier, Maxime Dehave mais aussi Sébastien Anchat pour le succès et la création de 650 km, malgré l'absence de Sébastien dans les crédits du site.
+
+===Version 2===
+Ces personnes furent créditées pour le développement de 650km :
+*Alain Truffier (Angelstar) : Conception
+*Franck Anzo : Gestion de projet, Webdesign, Programmation
+*Philippe Hollingue (Philouz) et Romain Lefèvre : Graphisme
+*Maxime Dehaye : Idée originale, Webdesign
+
+En janvier 2009, la page des Crédits sera éditée pour ne laisser qu’Alain Truffier dans le développement en tant que personne en charge de la conception, du scénario, du design, de la communication et du marketing.<ref>https://web.archive.org/web/20171221141917/http://www.650km.com/public/credits.html</ref>
+
+==== Contribution====
+Ces personnes furent créditées pour leur contribution au lancement de la V2 :
+*Stéphane Hanser : Programmation, Webdesign
+*Gabriel Macerot : Programmation
+*Laurent Niasme : Webdesign
+*Frank Anzo: Programmation
+*Philippe Hollingue (Philouz) et Romain Lefèvre: Graphisme
+
+==Trivia==
+*  Le nom 650km vient du nom d'un des devoirs d'étude de Maxime Dehaye où il devait développer une situation à 650km de toute civilisation connue.
+
+==Dossier de Presse==
+<gallery>
+File:DP-L'Aventure.jpg
+File:DP-Le Monde.jpg
+File:DP-Le Survivant.jpg
+File:DP-L'Ergonomie.jpg
+File:DP-Les Actions.jpg
+File:DP-Les Missions.jpg
+File:DP-L'interface du Jeu.jpg
+File:DP-Variétés.jpg
+</gallery>
+
+==Liens externes==
+*[https://web.archive.org/web/20171221143308/http://www.650km.com/public/accueil.html 650km : Perdu dans l'océan] (archive)
+*[https://web.archive.org/web/20190731103029/http://forum.650km.com/ Forum de 650km] (archive)
+*[https://discord.gg/SqxZ6HX Chat Discord]
+
+==Sources==
+
+<references />
+[[Catégorie:Mécaniques de jeu]]
+[[Catégorie:Version]]

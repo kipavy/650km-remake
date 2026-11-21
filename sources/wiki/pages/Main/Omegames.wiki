@@ -1,0 +1,67 @@
+[[Fichier:Omegames mascot.jpg|vignette|La Mascotte d'Omegames]]
+Omegames SARL était une société française de créations de jeux indépendants. Elle fut fondée en 2006 par Alain Truffier lors de la sortie de  [[650km|650km : Perdu dans l'océan]]. Après un partenariat avec une société de jeux en ligne, Talented Frogs Studio, Omegames fermera ses portes en 2013-2014. Par la suite, Alain Truffier tente de relancer une société de jeux indépendants au Québec, successeur d'Omegames : il fondera "Les Mots Dits Français" en 2013 puis Studio Dekronia inc. en 2025.
+
+Omegames recrutera tout au long de son activité, pour soutenir le CEO dans la conception de game design, du modèle économique et technologique des jeux, ainsi que l'approche marketing et la direction artistique.
+
+Omegames est principalement connu pour [[650km]] mais ils sont aussi derrière la création des jeux ''Druidik et Red Conquest''.
+
+==Historique==
+===Projet Gaïa (2004)===
+[[Fichier:Projet Gaïa.jpg|vignette|Capture du développement de Projet Gaïa]]Avant de devenir officiellement une entreprise, Alain Truffier constitue Omegames comme un groupe de développeurs et d'artistes amateurs autour d'un projet nommé "Projet Gaïa" écrit et conceptualisé par lui-même.
+
+En septembre 2004, le projet Gaïa débuta avec un concept de jeu et d'art, notamment avec l'aide du graphiste Romain Lefevre. Le groupe, composé de bénévoles, participa alors au développement d'une démo de jeu vidéo. Ce projet était soutenu par l'association d'émergence de jeu vidéo lilloise, Futurn <ref>[https://web.archive.org/web/20090815085616/http://www.futurn.net/modules.php?ModPath=phpBB2&ModStart=viewtopic&p=2074&recherche=&p=2074&recherche=&sid=fec2e910c22b32eaa2780d05dd0eb02c Futurn: Projet Gaïa]</ref>. À l'époque, Projet Gaïa utilisait le moteur de jeu KJapi qui fut remplacé par le moteur Torque et enfin le moteur de rendu Ogre3D pour créer un monde virtuel 3D du jeu.
+
+Début 2005, le Projet Gaïa fut arrêté. Alain Truffier rencontra Maxime Dehaye, créateur du jeu Adelian, puis, en réutilisant les bases techniques d'Adelian, les deux décidèrent de fonder Omegames et de se lancer dans un nouveau projet qui deviendra 650km.
+
+===Omegames (2006)===
+Localisée à Mitry-Mory en France, la société de jeux indépendants Omegames fut lancée le 31 janvier 2006 en même temps que le premier jeu [[650km|650km : Perdu dans l'océan]]. Elle fut fondée par Alain Truffier, sous le pseudonyme d'Angelstar, Sébastien Anchat, deux anciens cadres d'une SSII, et Maxime Dehaye, étudiant. 650km avait été imaginé dès 2003 par son créateur, inspiré notamment par la série Lost et par le jeu en ligne Adelian. Le développement avait commencé dès 2005 ; l'équipe, majoritairement issue du Projet Gaïa, n'ayant pas de locaux à l'époque, travaillait depuis chez elle.
+
+Le site web de 650km (Version 1.0) fut développé en PHP par la société Blinding Lights et les créations graphiques furent créées par Mélanie Buffière, graphiste indépendante. Devant le succès du jeu et la faiblesse de l'architecture technique du PHP de l'époque, Omegames investit massivement, avec l'aide financière du ministère de l'innovation et de l'industrie, dans la production d'un moteur de jeu Java qui permettra de faire jouer simultanément plusieurs milliers de joueurs sur un seul serveur machine. La deuxième version sortie en août 2007 sera donc développée par Omegames avec un moteur de jeu en Java développé en interne, le Rixengine.
+
+650km se révela un succès dès le lendemain de son lancement et contribua à une meilleure visibilité pour Omegames qui déménagea son siège social à Montreuil. Cependant, leurs tentatives de lancer de nouveaux jeux comme Vampira City<ref name="games">[https://web.archive.org/web/20071102060056/http://www.omegames.com/jeux.html Jeux Omegames] (archive)</ref> ou la version 2 d'Adelian<ref>[https://web.archive.org/web/20091118062752/http://blog.narcissique.fr/post/2007/02/28/Interview-dAlain-Truffier-Entrepreneur-Web-gerant-dOmegames-et-fondateur-de-650Kilometrescom Narcissique Blog : Interview avec Alain Truffier] (archive)</ref> se révéleront difficiles et les projets furent rapidement annulés. Ce fut avec le lancement du jeu de rôle/aventure Druidik le 9 mars 2009 qu'Omegames mena un nouveau projet jusqu'à son lancement, mais avec un succès moindre.
+
+===Talented Frogs Studio (2009)===
+[[Fichier:Talented Frogs Studio .jpg|center]]
+En décembre 2009, Omegames s'associe avec une société montréalaise Talented Frogs Studio, ou TFS, et Alain Truffier déménage à Montréal où il relocalise ses activités. Avec l'accord d'Omegames, TFS prit en charge le développement de la licence du jeu Red Conquest ainsi que le maintien du service de 650km. En 2011, le projet de créer une [[650km V3|version 3D MMORPG de 650km]] fut lancé en développement mais ne verra pas le jour suite à de mauvais retours de la communauté des joueurs de 650km et un manque de financements externes. En mars 2012, Omegames se sépare de Talented Frogs Studio.
+
+===Les Mots Dits Français (2013)===
+[[Fichier:Logo Les Mot Dits Français.jpg|center|250px]]
+Omegames ferme ses portes à la suite d'une liquidation judiciaire, ouverte le 29 janvier 2013 et clôturée pour insuffisance d'actif le 29 janvier 2014 <ref>https://entreprises.lefigaro.fr/omegames-ogs-92/entreprise-488295619</ref>. Alain Truffier lance le successeur d'Omegames à Montréal, '''Les Mots Dits Français''', qui fermera à son tour ses portes en février 2014 après deux tentatives manquées de financements participatifs pour développer 650km.
+
+===Tentative de relancement (2018)===
+[[Fichier:Annonce2018.jpg|vignette]]En 2018, Alain Truffier annonce le relancement d'un remake de 650km, ou du moins, un jeu fortement inspiré par son univers. Il fait un appel d'offres pour des graphistes, des développeurs, des traducteurs (anglais, français) et des musiciens. Alain Truffier parle de "retour aux sources" et de "monter une équipe amateur ou pro". Cependant, rien ne sera annoncé par la suite et 650km fermera finalement ses portes en 2019.
+
+=== Dekronia (2025) ===
+[[Fichier:Logo Dekronia.png|centré|250x250px]]
+En 2024, Alain Truffier présente sur le canal [https://discord.gg/ybehprPax4 Discord] de 650km un premier visuel d'une future version du jeu, il dit avoir trouvé une équipe motivée pour commencer la production d'un jeu qui se produira à son rythme. À partir de 2025, il fonde la société [https://dekronia.com/ Studio Dekronia inc.] à Montréal et relance la production pour moderniser complètement le jeu et le porter sur Unity.  Depuis décembre 2025 des annonces et des visuels sont présentés sur la page du site officiel [https://www.facebook.com/NemoPointIsland/ de 650km sur Facebook] et officialisent ainsi le nom du remake de 650km.com : [[L'île du Point Nemo]]
+
+En mars 2026, il présente une première capture vidéo de Nemo Point Island à la communauté, dont les retours furent majoritairement positifs.
+[[Fichier:Before after map.png|vignette|278x278px]]
+Une annonce est faite sur les réseaux sociaux pour la première présentation de la version "Alpha 2" du jeu. Alain Truffier précise que beaucoup d'éléments présentés sont temporaires (parfois provenant de 650km.com, issus du domaine public ou générés par IA) et seront tous remplacés par les travaux d'artistes au fur et à mesure du financement du jeu.
+
+Fin novembre 2026, le studio Dekronia annonce la réouverture du jeu 650km sous la forme d'une [[650km rétro|version rétro]]<ref>https://www.patreon.com/alainTruffier/posts/650km-revient-le-174892873</ref> en parallèle du développement de l'île du Point Nemo. 650km rétro se voulant fidèle à la V2, il marque le retour du jeu dans une version jouable depuis sa fermeture en 2019.
+
+{{-}}
+
+==Liste de jeux==
+* ''Projet Gaïa'' (jamais sorti)
+* ''Adelian, Académie de magie'' <ref>[https://web.archive.org/web/20060720160216/http://adelian.titanium.meaweb.com/ Adelian] (archive 2006)</ref> (2005-2007)
+* ''[[650km|650km : Perdu dans l'océan]]'' (2006-2019)
+* ''Druidik'' (2009-2013) <ref>[http://www.druidik.com/public/accueil.html%3Bjsessionid%3D63D1E3BDD79C908D39E76316F306D514 Druidik] (archive)</ref>
+* ''Vampira City'' <ref name="games/> (jamais sorti)
+* ''Megalomafia'' <ref>[https://web.archive.org/web/20110807104517/http://www.megalomafia.com/ Megalomafia] (archive)</ref> (2010-2011)
+* ''Red Conquest''<ref>[https://web.archive.org/web/20120130152237/http://www.red-conquest.com/ Red Conquest] (archive)</ref> (2012-2014)
+* ''[[650km V3|650km V3D]]'' (jamais sorti)
+* [https://www.facebook.com/NemoPointIsland/ Nemo Point Island] (production en cours)
+
+==Trivia==
+*Le nom de société Omegames a été repris depuis, deux entreprises encore actives partagent ce nom, avec [https://www.omegamesminis.com/ Omegames Miniature], entreprise de création de figurines, et [https://steamdb.info/publisher/OMEGAMES+STUDIO/ Omegames Studio], studio de jeux vidéo chinois.
+*Le nom de société ''Les Mots Dits Français'' est une référence à Maudits Français une expression commune au Québec pour définir les Français de France dans la province. Au moment de lancer cette société, Alain Truffier était lui-même un Français au Québec.
+*Le jeu navigateur Adelian, Académie de magie fut repris par Studio Gamboo en 2007 puis par Schizo Game. <ref>[https://web.archive.org/web/20210724133525/http://www.adelian.net/index.php?P=Inscription Adelian] (archive 2021)</ref>
+
+==Sources==
+* LinkedIn
+* [https://web.archive.org/web/20071011040140/http://www.omegames.com/accueil.html Site officiel d'Omegames] (archive)
+* [https://web.archive.org/web/20130401231434/http://www.lesmotsditsfrancais.com/ Site officiel Les Mots Dits Français] (archive)
+* [https://web.archive.org/web/20151105030036/https://fr.wikipedia.org/wiki/Omegames Wikipedia: Omegames] (archive)
+[[Catégorie:Staff]]

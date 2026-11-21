@@ -1,0 +1,336 @@
+'''Le tombeau perdu''' est une des quêtes proposés aux joueurs dans [[650km]]. Il s'agit d'une des quêtes permanentes signifiants qu'elle était disponible aux joueurs en tout temps.
+
+==Indices==
+Lorsque la quête devient disponible, ces messages apparaissent sur la page de jeu.
+
+Une nouvelle quête est disponible dès aujourd'hui et sans limite de temps. Vous pourrez la commencer si vous avez terminé la quête "Le chemin du pirate". Vous aurez également besoin de vous rendre sur Namoha vous devez par conséquent avoir fini la quête "Mon rêve était trop beau".
+
+A noter qu'à cette occasion la quête "Le chemin du pirate" devient une quête permanente. Au cours de cette nouvelle aventure, vous allez en découvrir un peu plus sur Rackham le pirate.
+
+Vous allez devoir suivre ses pas. Il n'a pas eu une vie facile, ce pauvre homme, comme vous allez vous en rendre compte. Tout commence sur l'île qu'il avait choisie pour bâtir son fortin. C'est une quête de longue haleine. Soyez patient et courageux !
+
+Bon jeu à tous !
+
+Il y a beaucoup de bruit tout d'un coup...
+
+==Solution==
+{|class="article-table" border="0" cellpadding="1" cellspacing="1"
+|colspan="3"|Pour effectuer la quête, le joueur doit être en possession:
+|-
+|
+* 1 [[File:Loupe.gif|30px|link=Artefacts_de_ressource#Loupe]]Loupe
+* 1 [[File:Marteau-pointe.gif|30px|link=Artefacts_de_ressource#Marteau-pointe]]Marteau-pointe
+* 2 500 [[File:Argile.gif|30px|link=Ressources_minérales#Argile]]Argile
+* 2 000 [[File:Algues_gluantes.gif|30px|link=Ressources_végétales#Algues_gluantes]]Algues Gluantes
+* 3 000 [[File:Pierre.gif|30px|link=Ressources_de_base#Pierre]]Pierre
+* 2 010 [[File:Bois.gif|30px|link=Ressources_de_base#Bois]]Bois
+* 105 [[Image:Tissu_épais.gif|30px|link=Matières_premières#Tissu_épais]]Tissu épais
+* 1 Boîte d’allumettes
+* 16 [[File:Pointe en tôle.gif|30px|link=Bidouilles_d'outillage#Pointe en tôle]]Pointe en tôle
+* 1 Marmite en tôle
+|
+* 1 000 [[File:Fruits et légumes.gif|30px|link=Ressources_de_base#Fruits et légumes]]Fruits et légumes
+* 1 [[File:Bêche.gif|30px|link=Bidouilles_d'outillage#Bêche]]Bêche
+* 5 [[File:Pointe en tôle.gif|30px|link=Machette à bois#Machette à bois]]Machette à bois
+* 5 Coutelas en os
+* 5 [[File:Pelle rudimentaire.gif|30px|link=Bidouilles_d'outillage#Pelle rudimentaire]]Pelle rudimentaire
+* 1 000 [[File:Sable à vert.gif|30px|link=Ressources_minérales#Sable à vert]]Sable à vert
+* 20 [[File:Pointe en fer.gif|30px|link=Bidouilles_d'outillage#Pointe en fer]]Pointe en fer
+* 5 [[File:Marteau.gif|30px|link=Bidouilles_d'outillage#Marteau]]Marteau
+* 25 Cordelettes
+* 50 Pièces de cuir
+|
+* 120 Bouteilles d'alcool
+* 10 [[File:Masse.gif|30px|link=Bidouilles_d'outillage#Masse]]Masse
+* 2 000 [[File:Houille.gif|30px|link=Ressources_minérales#Houille]]Houille
+* 1 000 [[File:Poisson.gif|30px|link=Ressources_de_base#Poisson]]Poisson
+* 1 000 [[File:Coquillage.gif|30px|link=Ressources_de_base#Coquillage]]Coquillage
+* 500 [[File:Opale.gif|30px|link=Ressources_minérales#Opale]]Opale
+* 500 [[File:Grès.gif|30px|link=Ressources_minérales#Grès]]Grès
+* 100 Petit filet
+* 1 Longue vue
+|}
+{|class="article-table" border="0" cellpadding="1" cellspacing="1"
+|[[Image:Arbre_creux.gif|center]]
+[[Image:Parchemin_verdatre.gif|center]]
+|Rendez-vous sur à {{terrain|Arbre Creux}} (Shaolan, case G7) et faite la nouvelle action ''Récupérer le tube en bois dans l’arbre creux''. Vous récupérez le [[Image:Parchemin_verdatre.gif|30px]]Parchemin verdâtre de Brigand.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous voyez un très vieil arbre dont la base du tronc est creuse. Vous voyez un objet à l'intérieur. Vous trouvez un tube en bois que vous ouvrez. Vous en sortez un parchemin verdâtre.''
+
+'''Vous pouvez lire sur le Parchemin verdâtre de Brigand:'''
+ ''"Pitance de phacochère! Il faut que je retrouve mon cousin. Ce Rackham s'est déjà trop longtemps joué de moi. Depuis près de 4 mois, il arrive à se cacher dans cet archipel. Même après avoir retrouvé son refuge je n'arrive pas à mettre la main sur lui ni sur son trésor. Je suis sûr qu'il se cache derrière cette cascade mais j'ignore comment y entrer à nouveau. Une autre idole à trouver peut-être ? Non ce serait trop facile... Je suis retourné sur cette île marécageuse où je suis sûr de trouver un indice."''
+|}
+|-
+|[[Image:Fouiller_l'epave.gif|center]]
+|Rendez-vous sur Namoha A9, {{terrain|Vieille épave}}, et faite la nouvelle action ''Chercher un lieu caché dans le bateau''. Vous devez avoir une [[File:Loupe.gif|30px|link=Artefacts_de_ressource#Loupe]]Loupe pour éxécuter l'action. Vous perdez la loupe avec cette action. Une nouvelle action ''Ouvrir le panneau secret'' apparaît.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous sortez votre loupe et, tel un détective, vous scrutez ce bateau pirate échoué. Au bout de plusieurs investigations, vous remarquez enfin un défaut dans la paroi intérieure de la coque, comme s'il y avait une cachette ici.''
+|}
+|-
+|[[Image:Ouvrir_le_panneau.gif|center]]
+[[Image:Panneau en bois gravé.gif|center]]
+|Faites l'action ''Ouvrir le panneau secret'', cela vous coûte 30% d'Énergie et 1 [[File:Marteau-pointe.gif|30px|link=Artefacts_de_ressource#Marteau-pointe]]Marteau-pointe. Vous obtenez le [[Image:Panneau en bois gravé.gif|30px]]Panneau en bois gravé.  Une nouvelle action apparaît ''Utiliser la clé de feu''. Vu que vous n'avez pas encore la clef de feu, vous ne pouvez pas éxécuter cette action
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous prenez 1 marteau et 1 pointe et dégagez soigneusement le panneau de la cachette. Vous voyez tout de suite un coffre fermé à clé. Un message est gravé sur le revers du panneau de la cachette.''
+|}
+|-
+|[[Image:Chercher_un_amadouvier.gif|center]]
+[[Image:Gros_amadouvier.gif|center]]
+|Rendez-vous sur une case {{terrain|Jungle}} et faîtes l'action ''Chercher un amadouvier'', pour récupérer un Amadouvier. Attention plusieurs tentatives peuvent être nécessaire, l'action donne au hasard un Amadouvier, des Fruits ou Légumes ou des Amanites phalloïdes.
+|-
+|[[Image:Faire_un_barrage.gif]]
+|Rendez-vous sur à {{terrain|Grotte humide}} (Shaolan, case B7) et faite la nouvelle action ''Faire un barrage'' pour le coût de 30% d'Énergie, 2 000 [[File:Argile.gif|30px|link=Ressources_minérales#Argile]]Argiles et 2 000 [[File:Algues_gluantes.gif|30px|link=Ressources_végétales#Algues_gluantes]]Algues Gluantes et 2 000 [[File:Pierre.gif|30px|link=Ressources_de_base#Pierre]]Pierres. Une nouvelle action ''S’enfoncer dans la grotte humide'' apparaît.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous venez de créer un barrage de déviation du flux d'eau.''
+|}
+|-
+|
+[[Image:S'enfoncer_dans_la_grotte_humide.gif|center]]
+|Faîtes l'action ''S’enfoncer dans la grotte humide'', pour entrer dans une carte proche du fonctionnement des [[Ruines]] : 
+* Chaque salle propose une action à réaliser pour la prochaine salle
+* L'action ''Rebrousser chemin'' est toujours présente pour sortir de la grotte humide.
+* Si vous retournez dans la grotte humide vous arrivez directement à la salle la plus loin atteinte.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Après avoir monté la déviation de fortune pour dévier le cours d'eau de la grotte, vous voyez qu'une corniche vous permet de vous enfoncer un peu plus loin.Vous y posez le pied et vous vous agrippez au mur. Vous continuez votre progression sur cette corniche puis arrivez sur un terre-plein où le sol semble stable et sec. Il fait très sombre ici. Il va être dangereux de continuer sans une torche résistante à l'humidité qui règne ici.''
+|}
+|-
+|[[Image:Allumer_une_torche_en_amadouvier.gif|center]]
+[[Image:Torche_d'amadou.gif|center]]
+|Faites l'action ''Allumer une torche'' cela vous coûte 1 [[Image:Gros_amadouvier.gif|30px|link=Objets_de_quête#Gros amadouvier]]Gros amadouvier, 10 [[File:Bois.gif|30px|link=Ressources_de_base#Bois]]Bois, 5 [[Image:Tissu_épais.gif|30px|link=Matières_premières#Tissu_épais]]Tissu épais et 1 Boîte d’allumettes.
+
+Vous récupérez 1 [[Image:Torche_d'amadou.gif|30px|link=Objets_de_quête#Torche_d'amadou]]Torche d'amadou, 38 unités de plomb, 50 points d'aventure.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+| ''Vous entourez de tissu épais quelques morceaux de bois de taille idéale. Vous extrayez un peu d'amadou du gros champignon que vous étalez sur le tissu puis l'allumez. Il fait maintenant très clair dans ce couloir et là vous remarquez tout de suite sur la paroi des petits cristaux qui reflètent la lumière. Vous n'êtes pas expert mais on dirait du plomb sous sa forme naturelle. ''
+|}
+|-
+|[[Image:Torche_d'amadou.gif|center]]
+|Faites la nouvelle action ''Poursuivre sur la corniche''.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+| ''Vous continuez de progresser dans le couloir lorsque vous êtes bloqué face à un véritable mur de ronces. Des racines, des branches, le tout armé d'épines grosses et tranchantes comme des dents de requin. Il va falloir trouver une solution pour se débarrasser de ça.''
+|}
+|-
+|[[Image:Debroussailler.gif|center]]
+|Faites la nouvelle action ''Débroussailler'' au prix de 1 marmite en tôle, 1000 fruits, 1 bêche et 5 machettes à bois. Vous perdrez 5 de solidité à tous vos vêtements.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous vous souvenez soudain d'une vieille recette de votre grand-mère qui réussissait à éradiquer n'importe quelle plante résistante avec sa mixture de pommes de terre. Vous sortez une marmite en tôle, la remplissez d'eau et la faites bouillir sur un tas de bois en feu.  Une fois à ébullition vous ajoutez une incroyable quantité de pommes de terre et laissez bouillir durant plusieurs heures. Pendant ce temps vous tranchez, coupez et arrachez les plus gros morceaux de ronces et de racines que vous pouvez mais vos vêtements en prennent un coup.  Enfin, une fois la mixture complètement bouillie, vous versez l'eau des pommes de terre sur le sol pour éviter que les ronces repoussent. C'est sûr, quand vous repasserez ici, la route sera sans danger.''
+|}
+|-
+|[[Image:Debroussailler.gif|center]]
+|Faites la nouvelle action ''Se faufiler dans le mur de ronces'', ce qui vous donne 1 boule en fer, 200 unités de noyer et 100 points d'aventure.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous traversez le mur de ronces et poursuivez votre lente progression lorsque vous remarquez un objet singulier coincé dans des racines.''
+|}
+|-
+|
+|Faites la nouvelle action ''Progresser dans le couloir''
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous commencez à être fatigué et vous avez un de ces maux de tête... Vous faites une halte. Rien à faire, vous avez l'impression d'entendre votre coeur palpiter entre vos tempes, ça devient insupportable... Une chose vous ferait du bien, un peu de détente, une boisson fraîche, un brin de musique douce et une compagnie agréable. Mais là, vous êtes dans une grotte humide, ça pue... vous aussi. Côté musique, c'est le chant des moustiques et côté compagnie, c'est plutôt les cafards... Hmmmmm !! Ca y est ! C'est reparti de plus belle... Il faut trouver quelque chose ! Il y a bien une plante qui est capable de soigner ce mal de crâne ?''
+|}
+|-
+|[[Image:Cueillir_des_graines_de_griffonia.gif|center]]
+|Allez dans le désert aride sur Karaho (C-8) et faites la nouvelle action ''Chercher des graines de griffonia''. L'action vous fait récolter des Fruits et Légumes mais avec de la chance vous finirez par trouver 1 Tas de graines de griffonia.
+|-
+|-
+|[[Image:Soigner_le_mal_de_tete.gif|center]]
+|Rendez-vous sur à {{terrain|Grotte humide}} (Shaolan, case B7) puis ''S’enfoncer dans la grotte humide''. Faites la nouvelle action ''Soigner ce mal de tête'' pour le coût de 1 tas de graines de griffonia et 5 coutelas en os. Vous regaganez 100% de Santé et perdez toute maladie, vous remportez aussi 1 Pièce d'or et 120 Points d'aventure.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous sortez les graines de griffonia, ouvrez la coque et absorbez le contenu. C'est dingue !! Au bout de quelques minutes, ça va déjà mieux ! Vous reprenez votre incursion dans ce couloir qui devient de plus en plus large et haut. Au bout d'un instant, vous sentez une forte odeur, comme du soufre. Vous voyez, enfiché dans la paroi du couloir, un squelette, comme si le couloir l'avait digéré. Au pied du cadavre, vous voyez une petite bourse, vous l'ouvrez...''
+|}
+|-
+|
+|Faites la nouvelle action ''Continuer votre route''
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous arrivez au bout du couloir semble-t-il. Vous traversez sous un porche naturel et entrez dans un lieu où la température est proche de zéro. Il neige ! Vous ne vous souveniez même plus de la sensation des flocons qui fondent sur votre visage mais aussi étrange que cela puisse paraître, ici... il neige... En levant la tête, vous ne voyez qu'un gros brouillard d'où tombe cette neige et en plongeant votre regard loin devant vous, vous remarquez une grosse masse se diriger vers vous... Il s'agit d'un... UN OURS POLAIRE !!?? Manifestement, pour avancer plus loin, il va falloir lui montrer qui est le plus fort ! En souhaitant que ce soit vous...''
+|}
+|-
+|[[Image:Chasser_l'ours_polaire.gif|center]]
+|Faites la nouvelle action ''Chasser l’Ours polaire'', une attaque contre un Ours polaire s'enclenche.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|Après avoir battu l'Ours polaire:
+ ''Bon, c'est vous le plus fort ! HA ! Haaaa !! Bon, ce n'est pas tout mais toute cette neige est un véritable obstacle entre vous et le chemin que vous apercevez plus loin.''
+|}
+|-
+|[[Image:Degager_le_chemin.gif|center]]
+|Faites la nouvelle action ''Dégager le chemin'' pour le coût de 5 Pelles rudimentaires et 1000 Sables à vert. Vous gagnez 150 points d'aventure.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous prenez une pelle puis commencez à dégager le chemin. Au bout d'une heure, votre pelle se casse. En voyant ce que vous avez dégagé, vous comprenez que ça va vous prendre un bon gros moment. Vous jetez du sable sur le chemin et commencez à boire de l'eau, beaucoup d'eau... Au début, vous commencez par écrire votre prénom dans la neige... souvenir d'enfance (Techniquement, si vous êtes une femme, c'est aussi possible sans se mouiller les pieds !) puis vous urinez abondamment sur le sable pour garder le chemin un peu désenneigé. ''
+|}
+|-
+|[[Image:Degager_le_chemin.gif|center]]
+|Faites la nouvelle action ''Suivre le chemin désenneigé''.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Vous quittez ce lieu où il neigeait et vous commencez à vous réchauffer un peu. Mais par contre, dans ce couloir, il commence à faire chaud... vraiment très chaud ! Vous voyez face à vous une cascade... de lave... bloquer le couloir. En effet, cette coulée bloque le couloir comme si un rideau de feu était tendu devant vous. Il est impossible de vous approcher à moins de 50 mètres de la cascade, votre peau commencerait à sentir le cochon grillé. Vous distinguez, difficilement, une excroissance rocheuse au plafond, juste derrière ce rideau de lave. Si seulement vous arriviez à faire tomber ces rochers, peut-être que le rideau de lave serait bouché ou contourné ? Mais comment faire pour atteindre ce rocher... Vous ne pouvez pas vous approcher plus sans brûler vif.''
+|}
+|-
+|[[Image:Boucher_le_flux_de_lave.gif|center]]
+|Faites la nouvelle action ''Boucher le flux de lave'' pour le coût de 1 boule en fer, 2 000 bois, 20 pointes en fer, 5 marteaux, 25 cordelettes et 50 pièces de cuir. Vous gagnez 50 unités d'obsidienne et 200 points d'aventure.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ ''Bon, aux grands problèmes il faut trouver de grandes solutions ! Vous décidez de vous reposer ici... vous trouverez bien quelque chose. Après votre sieste, vous vous étirez en regardant votre prochain défi, quand un éclair de génie vous frappe ! Vous montez une structure en bois, solidifiée avec quelques pointes en fer et fabriquez une petite baliste fixée aux parois du couloir par des armatures en bois. Vous préparez un système de lancer comme une fronde géante avec des cordelettes et des morceaux de cuir pour placer la boule en fer que vous avez trouvée quelques salles plus tôt. Vous n'avez droit qu'à un seul essai. ''
+ ''L'idée est de tirer la boule en fer suffisamment fort pour traverser la cascade de lave afin de fracasser le rocher placé juste derrière. L'éboulement des rochers devant boucher la cascade de lave... Vous ajustez le boulet dans le réceptacle en cuir, bandez la structure en bois en tirant sur les cordelettes, visez, un peu comme vous pouvez, puis vous lâchez ! ''
+ ''Le boulet file... traverse la cascade de lave et vient s'écraser dans la masse rocheuse avec un 'SPLATCH'... Vous vous attendiez surtout à un 'BOUM' mais bon... Au bout d'un instant vous entendez d'autres bruits... Tout d'abord le petit 'boum' du boulet en fer qui tombe de la masse rocheuse puis un 'ploc ploc' puis un 'shiiiiittttt'. C'est à ce moment que vous comprenez ce qui se passe. Vous venez de 'déboucher' une arrivée d'eau et vous craignez le pire lorsque la lave et l'eau entreront en contact. Courageusement, vous fuyez à toute vitesse et retournez sous la neige. Vous sentez que la terre tremble, un vacarme incroyable provient du couloir et ce n'est qu'au bout de quelques heures que le silence revient. ''
+ ''Vous retournez prudemment à la cascade et vous voyez un bloc de roche noire et brillante remplacer la coulée de lave. Vous passez votre chemin et ramassez quelques objets au passage.''
+|}
+|-
+|[[Image:Passer_l'obstacle.gif]]
+|Faites la nouvelle action ''Traverser sur la roche noire et brillante'' puis la nouvelle action ''Passer l’obstacle''. Cette-dernière coûte: 20 bouteilles d’alcool, 100 tissus épais, 16 pointes en tole, 10 masses, 2 000 houilles. Vous gagnez 200 points d'aventure mais vous perdez 100% d'hygiène.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+ '''Traverser sur la roche noire et brillante'''
+ ''Le couloir semble interminable... Vous avancez et sentez quelque chose se coller sur votre visage. Ce n'est qu'un petit fil d'araignée, rien de bien méchant. Au bout de quelques pas, vous êtes obligé d'écarter les toiles avec votre torche, puis vous vous arrêtez devant un mur blanc opaque qui se dresse devant vous. C'est étonnant ! La quantité impressionnante de fils d'araignée collés entre eux forme une structure solidifiée. Vous frappez du poing, ça sonne creux, c'est élastique, très solide... Comment passer cet obstacle ?"''
+
+ '''Passer l’obstacle'''
+  ''Vous le savez, le fil d'araignée est le plus solide élément naturel de la création. Aussi souple qu'un cheveu et aussi résistant que l'acier, il est clair que ce mur est indestructible. Vous allez essayer de l'effriter, en espérant que les fibres de cette toile ne soient pas si compressés que ça. Vous prenez des pointes en tôle et vous les plantez là où la toile est un peu plus souple et fragile. Vous placez une grande quantité de houille sous les pointes que vous avez plantées, préparez des cocktails Molotov, puis vous vous écartez un peu du mur. Vous lancez le premier cocktail sur la houille qui s'embrase rapidement. Vous continuez à lancer vos projectiles sur le gros tas de houille.  Il commence à faire très chaud ici et vous voyez les pointes en tôle devenir rouges, ça marche ! Le mur commence à se consumer de l'intérieur.''
+  ''Au bout de quelques heures, la houille est complètement consumée et le mur est totalement brûlé. Vous donnez un grand coup de pied dans la masse qui s'effondre dans un tas de suie crasseuse. ''
+|}
+|-
+|[[Image:Passer_l'obstacle.gif]]
+|Une nouvelle action apparaît ''Franchir le mur en fil d’araignée''.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+  ''Le couloir devient plus clair, vous entendez une cascade qui coule au loin, vous pensez que le fortin de Rackham n'est plus très loin ! Vous arrivez sur un promontoire où le fortin se situe en contrebas à au moins 100 mètres de votre position mais surtout à près de 30 mètres de haut... Vous vous penchez, regardez sur les côtés du promontoire pour trouver un moyen de descendre... rien. Comment faire pour descendre de là ? Sauter ? C'est la mort assurée. Alors que vous alliez rebrousser chemin, vous remarquez quelque chose dans la roche à votre hauteur, caché derrière des racines. Vous époussetez et voyez une plaque de métal avec une inscription :''
+  
+  '''Le divin pose ses mains sur mon front, et laisse sa marque à mes pieds,'''
+  '''Il ouvre ses mains, tend ses doigts puis me demande des offrandes'''
+  '''Toi qui nais de la mer et meurs dans la mer, tu seras l'offrande'''
+  '''Toi qui nais de la mer et meurs sur la terre, tu seras l'offrande'''
+  '''Toi qui nais de la montagne et vis éternellement, tu seras l'offrande'''
+  
+  '''Il ouvre sa main droite et tend ses doigts puis me demande des offrandes'''
+  '''Toi qui viens de la terre, éclatant de verre, gis ici, tu seras l'offrande'''
+  '''Toi qui viens de la terre, boueuse et amoureuse, tu seras l'offrande'''
+  '''Toi qui viens de la terre, rouge et fragile, tu seras l'offrande'''
+  
+  '''Fermant sa main il me tend l'index et me demande
+  '''Toi qui es divin par le fruit et malin par le fût, tu seras l'offrande
+  '''Toi qui est l'ami des marins et l'outil des veuves, tu seras l'offrande
+  
+  '''Pliant son index il me tend son pouce et me demande'''
+  '''Toi le borgne, vois comme un cyclope, laisse ton œil, il sera l'offrande'''
+  '''Le divin, ravi de ses cadeaux, s'en va vers son domaine et me montre le chemin.'''
+  
+  ''Encore une énigme de Rackham, je crois que l'histoire des doigts et des mains doit indiquer une quantité et le reste la nature des offrandes...  Au sol, juste en dessous de la plaque, vous voyez un trou creusé dans la roche.''
+
+|}
+|-
+|[[Image:Donner_les_offrandes.gif]]
+|Une nouvelle action apparaît ''Donner les offrandes''. Le but du joueur est de déchiffrer les offrandes demandées à travers le poème de l'inscription, voici les réponses:
+*Il ouvre ses mains et tend ses doigts puis me demande des offrandes
+** Toi qui nais de la mer, et meurs dans la mer, tu seras l’offrande : 1 000 [[File:Poisson.gif|30px|link=Ressources_de_base#Coquillage]]Poisson
+** Toi qui nais de la mer et meurs sur la terre, tu seras l’offrande : 1 000 [[File:Coquillage.gif|30px|link=Ressources_de_base#Coquillage]]Coquillage
+** Toi qui nais de la montagne, et vit éternellement, tu seras l’offrande  : 1 000 [[File:Pierre.gif|30px|link=Ressources_de_base#Pierre]]
+
+*Il ouvre sa main droite et tend ses doigts puis me demande des offrandes
+**Toi qui viens de la terre, éclatant de verre, gis ici, tu seras l’offrande : 500 [[File:Opale.gif|30px|link=Ressources_minérales#Opale]]Opale
+**Toi qui viens de la terre, boueuse et amoureuse, tu seras l’offrande : 500 [[File:Argile.gif|30px|link=Ressources_minérales#Argile]]Argile
+**Toi qui viens de la terre, rouge et fragile, tu seras l’offrande : 500 [[File:Grès.gif|30px|link=Ressources_minérales#Grès]]Grès
+
+*Fermant sa main il me tend l’index et me demande
+**Toi qui es divin par le fruit et malin par le fût, tu seras l’offrande : 100 Alcool
+**Toi qui es l’ami des marins et l’outil des veuves, tu seras l’offrande : 100 Petit filet
+
+*Pliant son index il me tend son pouce et me demande
+**Toi le borgne, vois comme un cyclope, laisse ton œil, il sera l’offrande : 1 Longue-vue
+
+Si vous avez toutes les ressources nécessaires, l'action pourra se conclure. Vous obtenez 1 clé de feu, 200 points d’aventure et les cinq premiers Rouleau de Rackham.
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong> Dialogue :</strong>
+|-
+|
+  ''Il ne se passe rien… vous attendez une bonne heure, toujours rien. Vous entrez dans une fureur folle ! Après tout ce que vous avez fait, tout ce temps pour ramasser ces ressources, fabriquer ces objets, braver des dangers et tout ça pour que le foutu pirate se moque de vous !! Vous crachez par terre, donnez des coups de pied dans ce trou en maudissant (et le mot est faible) ce pirate, puis, emporté par votre rage, vous mettez un gros coup de boule sur la plaque en fer…''
+
+  ''Quelques instants plus tard, vous revenez à vous avec une grosse bosse sur le front, vous vous relevez et remarquez que la plaque de fer s’est enfoncée sous le choc avec votre crâne, comme quoi, des fois… se servir de sa tête, ça sert ! Bref, vous poussez fortement la plaque qui s’enfonce puis s’échappe dans le mur de gauche. Vous trouvez une série de rouleaux et une clé avec un anneau en forme de flamme.''
+ ''
+|}
+|-
+|[[Image:Ouvrir_le_coffre_avec_la_clé_de_feu.gif|center]]
+|Retour sur Namoha (A9) et faîtes l'action ''Ouvrir le coffre avec la clé de feu.'' Pour obtenir les récompenses finales:
+* 300 cristaux luminescents
+* 300 unités de lapis-lazuli
+* 300 unités de fer
+* 300 unités d'opale
+* 1 pistolet à silex
+* 200 munitions pour pistolet
+* 1 coffret armure en ivoire
+* 200 points d'aventure
+|}
+
+==Récompenses==
+En plus des récompenses finales données par le coffre, le joueur aura acculmulé plusieurs récompenses dans son aventure.
+
+{|align="center"
+|[[Fichier:Point aventure.gif|center|link=Points d'aventure]]
+|[[File:Plomb.gif|center|link=Ressources_minérales#Plomb]]
+|[[File:Noyer.gif|center|link=Ressources_végétales#Noyer]]
+|[[File:Obsidienne.gif|center|link=Ressources_minérales#Obsidienne]]
+|[[File:Cristaux luminescents.gif|center|link=Ressources_minérales#Cristaux luminescents]]
+|[[File:Lapis-lazuli.gif|center|link=Ressources_minérales#Lapis-lazuli]]
+|[[File:Fer.gif|center|link=Ressources_minérales#Fer]]
+|[[File:Opale.gif|center|link=Ressources_minérales#Opale]]
+|[[File:Pistolet_à_silex.gif|center|link=Armes#Pistolet_à_silex]]
+|[[File:Munitions_pistolet_silex.gif|center|link=Armes#Munitions_pour_pistolet_à_silex]]
+|[[File:Coffret_de_l'armure_en_ivoire.gif|center|link=Artefacts_d'ensemble#Coffret_de_l'armure_en_ivoire]]
+|-
+|align="center"|'''1 220'''
+|align="center"|'''38'''
+|align="center"|'''200'''
+|align="center"|'''50'''
+|align="center"|'''300'''
+|align="center"|'''300'''
+|align="center"|'''300'''
+|align="center"|'''300'''
+|align="center"|'''1'''
+|align="center"|'''200'''
+|align="center"|'''1'''
+|}
+
+
+[[Catégorie:Quêtes]]

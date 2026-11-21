@@ -1,0 +1,114 @@
+Avec l'action Poser un piège, le joueur pose un piège qu'il possède dans son inventaire sur une case de la carte. Toutes les cases sauf marines peuvent recevoir un piège. 
+
+Une fois posé, le joueur peut faire une action de Relever le piège, une fois toutes les heures, une heure après qu'il a été posé. Se faisant, le joueur récupère de la Viande [[Image:Viande.gif|30px|link=Ressources de base#Viande]], des Poissons [[Image:Poisson.gif|30px|link=Ressources de base#Poisson]] ou des Coquillages [[Image:Coquillage.gif|30px|link=Ressources de base#Coquillage]] selon le type de piège. La quantité reçu dépends des aptitudes du joueur.
+
+==Viandes==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Utilisation
+!Se débloque avec
+|-
+|[[Image:Collet.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Collet</h3>
+Permet d'attraper du très petit gibier.
+|5[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+5[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+2[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]
+|Relevabe 10 fois
+|[[Fichier:Livre de chasse 1.gif|center|link=Livres#Livres de chasse]][[Livres#Livres de chasse|Livre de chasse 1]]
+|-
+|[[Image:Collet tranchant.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Collet tranchant</h3>
+Permet d'attraper du petit gibier.
+|10[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+5[[Image:Tôle.gif|30px|link=Ressources de base#Tôle]]<br/>
+2[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]
+|Relevabe 15 fois
+|[[Fichier:Livre de chasse 1.gif|center|link=Livres#Livres de chasse]][[Livres#Livres de chasse|Livre de chasse 1]]
+|-
+|[[Image:Piège à loup.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Piège à loup</h3>
+Permet d'attraper du gibier de taille moyenne.
+|10[[Image:Tôle.gif|30px|link=Ressources de base#Tôle]]
+10[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+10[[Image:Fil de fer.gif|30px|link=Bidouilles de fixation#Fil de fer]]
+|Relevabe 30 fois
+|[[Fichier:Livre de chasse 2.gif|center|link=Livres#Livres de chasse]][[Livres#Livres de chasse|Livre de chasse 2]]
+|-
+|[[Image:Piège à loup acéré.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Piège à loup acéré</h3>
+Permet d'attraper du gros gibier.
+|10[[Image:Tôle.gif|30px|link=Ressources de base#Tôle]]
+10[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+1[[Image:Fil barbelé.gif|30px|link=Bidouilles d'outillage#Fil barbelé]]
+|Relevabe 50 fois
+|[[Fichier:Livre de chasse 3.gif|center|link=Livres#Livres de chasse]][[Livres#Livres de chasse|Livre de chasse 3]]
+|-
+|[[Image:Fosse à ours.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Fosse à ours</h3>
+Cette fosse à ours vous permettra de piéger de gros animaux.
+|100[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+100[[Image:Fruits et légumes.gif|30px|link=Ressources de base#Fruits et légumes]]<br/>
+1[[Image:Pelle rudimentaire.gif|30px|link=Bidouilles d'outillage#Pelle rudimentaire]]
+|Relevabe 50 fois
+|[[Fichier:Livre de chasse 4.gif|center|link=Livres#Livres de chasse]][[Livres#Livres de chasse|Livre de chasse 4]]
+|-
+|}
+
+==Coquillages==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Utilisation
+!Se débloque avec
+|-
+|[[Image:Panier de crabes.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Panier de crabes</h3>
+Permet de récupérer de nombreux coquillages.
+|100[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+20[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]<br/>
+20[[Image:Hameçon.gif|30px|link=Bidouilles de pêche#Hameçon]]<br/>
+2[[Image:Boîte d'asticots.gif|30px|link=Objets de quête#Boîtes d'asticots]]
+|Relevabe 25 fois
+|[[Fichier:Livre de pêche 5.gif|center|link=Livres#Livres de pêche]][[Livres#Livres de pêche|Livre de pêche 5]]
+|-
+|[[Image:Panier à huîtres.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Panier à huîtres</h3>
+Permet de récupérer énormément de coquillages.
+|
+|Relevabe 50 fois
+|{{Terrain|Labyrinthe des Ruines}}
+|-
+|}
+
+==Poissons==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Utilisation
+!Se débloque avec
+|-
+|[[Image:Petit filet de pêche.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Petit filet de pêche</h3>
+Permet de récupérer quelques petits poissons.
+|5[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+10[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]
+|Relevabe 30 fois
+|[[Fichier:Livre de pêche 1.gif|center|link=Livres#Livres de pêche]][[Livres#Livres de pêche|Livre de pêche 1]]
+|-
+|[[Image:Grand filet de pêche.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Grand filet de pêche</h3>
+Permet de récupérer de nombreux poissons.
+|50[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+50[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]<br/>
+25[[Image:Hameçon-grappin.gif|30px|link=Bidouilles de pêche#Hameçon-grappin]]
+|Relevabe 50 fois
+|[[Fichier:Livre de pêche 2.gif|center|link=Livres#Livres de pêche]][[Livres#Livres de pêche|Livre de pêche 2]]
+|-
+|}
+[[Catégorie:Pièges]]
+[[Catégorie:Bidouilles]]

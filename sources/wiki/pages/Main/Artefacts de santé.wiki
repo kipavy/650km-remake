@@ -1,0 +1,42 @@
+Artefacts pouvant soigner des [[Maladies]] ou du poison. Ces artefacts sont tous à usage unique.
+
+__TOC__
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Trouvable
+|-
+|[[Image:23829053.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Fiole d'anti poison léger</h3>
+Réduit l'effet du poison léger de 2 heures.
+| [[Maladies#Poison_léger|Poison léger]] : -2 heures
+|{{Terrain|Ruine}}
+|-
+|[[Image:Sachet_de_riz.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Sachet de riz</h3>
+Des féculents pour un effet rapide.
+|Soigne la [[Maladies#Diarrhée|Diarrhée]]
+|
+|-
+|[[Image:Sirop.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Sirop</h3>
+Un flacon qui apaise la gorge et les bronches.
+|Soigne le [[Maladies#Rhume|Rhume]]
+|
+|-
+|[[Image:Tube_aspirine.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Tube d'aspirine</h3>
+Un tube de petits comprimés de paracétamol.
+|Soigne la [[Maladies#Fièvre|Fièvre]] et les [[Maladies#Infection|Infections]]
+|
+|-
+|[[Image:Vaccin.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Vaccin</h3>
+Une seringue dans un emballage stérile.
+|Soigne la [[Maladies#Grippe|Grippe]] et la [[Maladies#Tuberculose|Tuberculose]]
+|
+|-
+|}
+[[Catégorie:Artefact]]

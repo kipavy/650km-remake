@@ -1,0 +1,3008 @@
+Dans les [[Ruines]], le joueur se déplace en allant de salle en salle. Chaque salle propose une action spéciale qui rapporte la plupart du temps aléatoirement des récompenses ou des sanctions. L'option de sortir des ruines est aussi proposée tout au long du parcours du joueur.
+
+Les salles sont divisées en sept catégories selon leur niveau de difficulté, avec une huitième catégorie dite invariable (ou fixe).
+
+==Salles "Bisounours"==
+{|class="article-table" border="0" cellpadding="1" cellspacing="1"
+|- style="vertical-align: top;"
+!width="25%"|Salle
+!width="20%"|Action(s)
+!Récompense au hasard
+|- style="vertical-align: top;"
+|<h3>Salle du tas de débris</h3>
+|[[Image:Débris_entassés.gif]]<br/>''Chercher un objet''
+| 1[[File:Balai-brosse.gif|30px|link=Artefacts_de_ressource#Balai-brosse]] / 1[[File:Boîte_à_pharmacie.gif|30px|link=Artefacts_de_caractéristiques#Boîte_à_pharmacie]] / 1[[File:Boîte_d%27allumettes.gif|30px|link=Artefacts_spéciaux#Boîte_d'allumettes]] / 1[[File:Boîte_d%27asticots.gif|30px|link=Points_d%27aventure#Boîte_d'asticots]] / 1[[File:Casse-noisette.gif|30px|link=Artefacts_de_ressource#Casse-noisette]] / 1[[File:Ciseaux_à_tôle.gif|30px|link=Artefacts_de_ressource#Ciseaux_à_tôle]] / 1[[File:Lingette_parfumée.gif|30px|link=Artefacts_de_caractéristiques#Lingette_parfumée]] / 1[[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]] / -5% {{objet|Santé|Caractéristiques du joueur}}
+|- style="vertical-align: top;"
+|<h3>Salle de la stalactite</h3>
+|[[Image:Stalagtite.gif]]<br/>''Boire l'eau de la stalactite''
+| +50% {{objet|Hygiène|Caractéristiques du joueur}} / +20% {{objet|Santé|Caractéristiques du joueur}} / 1 [[Maladies#Diarrhée|Diarrhée]]
+|- style="vertical-align: top;"
+|<h3>Salle du tas de pierres</h3>
+|[[Image:Tas_de_cailloux.gif]]<br/>''Ramasser les cailloux''
+|20, 50 ou 100[[File:Pierre.gif|30px|link=Matières premières#Pierre]] / 1[[File:Pierre_d%27affûtage.gif|30px|link=Artefacts_d%27amélioration#Pierre_d'affûtage]] / Rien ne se passe
+|- style="vertical-align: top;"
+|<h3>Salle de l'objet derrière un rocher</h3>
+|[[Image:Objet_derriere_un_rocher.gif]]<br/>''Aller voir le rocher''
+|
+*1 barre de céréales
+*1 bidon d'essence
+*1 bouteille d'alcool
+*1 bouteille de thé glacé
+*1 fusée de détresse
+*1 gobelet à café
+*1 machette à bois
+*1 machette épaisse
+*1 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]]
+*1 masse
+*1 pansement
+*1 petit appeau
+*1 poste à soudure
+*1 scalpel
+*10 tissus
+*1 touillette à café
+* Combat un [[Animaux|animal]]
+* -30% {{objet|Hygiène|Caractéristiques du joueur}}
+|- style="vertical-align: top;"
+|<h3>Salle de la sacoche</h3>
+|[[Image:Saccoche.gif]]<br/>''Ouvrir la sacoche''
+|
+*5 barres de céréales
+*1 sac de plantes
+*1 ramette de papier
+* -15% {{objet|Santé|Caractéristiques du joueur}}
+|- style="vertical-align: top;"
+|<h3>Salle du parchemin dans le mur</h3>
+|[[Image:recupere le parchemin.gif]]<br/>''Récupérer le parchemin''
+|1 morceau de parchemin
+|- style="vertical-align: top;"
+|<h3>Salle du coffret jauni</h3>
+|[[Image:Coffret_jaune.gif]]<br/>''Ouvrir le coffret jauni''
+|
+*1 ou 2 anti-abcès léger
+*1 ou 2 anti-angine léger
+*1 anti-asthme léger
+*1 ou 2 anti-bronchite léger
+*1 ou 2 anti-diarrhée fort
+*1 ou 2 anti-diarrhée léger
+*2 anti-diarrhée moyen
+*1 ou 2 anti-fièvre fort
+*1 ou 2 anti-fièvre léger
+*1 ou 2 anti-fièvre moyen
+*1 anti-rhume fort
+*1 ou 2 anti-rhume léger
+*1 ou 2 anti-rhume moyen
+*1 ou 2 appâts bouillis
+*1 ou 2 appâts d'herbe
+*1 ou 2 appâts d'insectes
+*1 ou 2 appâts de crustacés
+*1 ou 2 appâts de graines
+*1 ou 2 appâts de légumes
+*1 ou 2 appâts de poissons
+*2 appâts de viandes fines
+*1 ou 2 appâts de viandes puantes
+*1 ou 2 appâts exotiques
+*1 ou 2 appâts pour carnassiers
+*1 appât pour grands carnassiers
+*1 ou 2 appâts pour prédateurs
+*1 ou 2 baumes de soins légers
+*1 ou 2 baumes de soins moyens
+*19 à 48 bois
+*17 bois et 8 fers
+*20 bois et 20 opales
+*10 bois et 9 sables à vert
+*19 citrines
+*11 à 49 coquillages
+*14 coquillages et 11 argiles
+*49 coquillages et 19 houilles
+*23 coquillages et 16 obsidiennes
+*13 cuivres
+*14 à 44 feuilles
+*28 feuilles et 6 quartz
+*20 feuilles et 4 sables à vert
+*27 à 40 fruits et légumes
+*34 fruits et légumes et 10 houilles
+*17 fruits et légumes et 13 lapis-lazuli
+*1 ou 2 huiles de soins forts
+*6 ou 9 lapis-lazuli
+*26 à 46 os
+*25 os et 18 fer
+*36 os et 3 opales
+*15 à 26 [[File:Pierre.gif|30px|link=Matières premières#Pierre]]
+*12 [[File:Pierre.gif|30px|link=Matières premières#Pierre]] et 20 fer
+*41 [[File:Pierre.gif|30px|link=Matières premières#Pierre]] et 5 magnétites
+*23 à 42 poissons
+*16 poissons et 2 argiles
+*42 poissons et 13 corindons
+*32 poissons et 14 opales
+*13 poissons et 2 quartz
+*16 à 48 silex
+*42 silex et 2 plombs
+*19 à 38 tissus
+*14 tissus et 20 citrines
+*35 tissus et 11 houilles
+*31 ou 37 tôles
+*43 tôles et 18 fers
+*41 tôles et 13 houilles
+*1 vêtement en cuir
+*12 à 47 viandes
+*22 viandes et 20 quartz
+*-25% {{objet|Santé|Caractéristiques du joueur}}
+|- style="vertical-align: top;"
+|<h3>Salle de l'engrenage</h3>
+Seulement dans les ruines de [[Melanah]]
+|[[Image:Engrenage2.gif]]<br/>''Fabriquer un engrenage simple et 5 cordelettes''<br/>Coût: 1 engrenage, 5 cordelettes
+|
+*18 aciers
+*8 amidons
+*6 à 16 briques
+*19 cristaux luminescents
+*12 à 17 fourrures d'ours blancs
+*13 graines
+*14 graisses animales
+*5 insectes gluants
+*5 à 7 peaux argentées
+*11 pièces de cuir
+*5 à 17 plaques de fer
+*11 à 19 plaques en tôle
+*12 à 19 planches de bois
+*17 poudres noires
+*12 à 19 tissus épais
+*17 toiles imperméables
+*-5% à -14% {{objet|Santé|Caractéristiques du joueur}}
+|-
+|<h3>Salle Manger de la Viande</h3>
+Seulement dans les ruines d'[[Inaho]]
+|[[Fichier:91668082.gif]]<br/>''Manger de la viande''
+|
+*5 insectes gluants mais -10% {{objet|Hygiène|Caractéristiques du joueur}}
+*+30% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]] et +15% {{objet|Santé|Caractéristiques du joueur}}
+|
+|- style="vertical-align: top;"
+|<h3>Salle du trou dans le plafond</h3>
+Absente des ruines de [[Mokona]]<br/>
+Salle évènement (temporaire)
+|[[Fichier:66228843.gif]]<br/>''Regarder par un trou dans le plafond''
+|
+|
+|-
+|}
+
+==Salles "Candy"==
+
+==='''Salle du filet d'eau'''===
+[[Image:Filet_d'eau.gif]]
+
+''Boire de l'eau''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+10% ou +20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*+50% de soif
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*1 diarrhée
+Pas très interressant à part pour la soif et la santé. Attention toujours à la diarrhée!
+
+==='''Salle du cadavre animal avec une sacoche'''===
+
+[[Image:Animal_avec_saccoche.gif]]
+
+''Fouiller la sacoche de la selle''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 bouteille d'huile
+*3 à 5 pièces de cuir
+*1 vêtement en toile
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+==='''Salle des champignons'''===
+
+[[Image:Champignons.gif]]
+
+''Goûter les champignons''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*20 fruits et légumes
+*+50% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+*-50% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]]
+*-30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+Assez dangereux.
+
+==='''Salle de la sculpture recouverte de mousse'''===
+
+[[Image:Sculpture_recouverte_de_mousse.gif]]
+
+''Mettre le doigt dans un trou au hasard''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 1 fil et aiguille mais -2% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+* Un [http://650km.wikia.com/wiki/Objets_de_qu%C3%AAte#Anno_1486.2C_Le_11_septembre parchemin daté du 11-09]
+* +20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et +20% d'énergie
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+* -10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+Pour l'énergie, le fil et l'aiguille et le parchemin, à faire.
+
+==='''Salle du cadavre de pirate tenant un objet en argile'''===
+
+[[Image:Cadavre_de_pirate.gif]]
+
+''Tenter de récupérer l'objet''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*20 argiles
+*1 parchemin historique
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+==='''Salle tachée de sang'''===
+
+[[Image:Salle_tachée_de_sang.gif]]
+
+''S'approcher de ce qui bouge''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 escabeau
+*5 houilles
+*1 statue grecque
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-25% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+==='''Salle aux lames acérées'''===
+'''(Inaho)'''
+
+[[Image:Marcher sur les plaques gravées.gif]]
+
+====''Marcher sur les plaques gravées''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*5 lames en fer mais -5 points de solidité à la veste
+*+30 points de solidité à tout l'équipement et +30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+[[Image:Marcher sur les plaques lisses.gif]]
+
+====''Marcher sur les plaques lisses''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*2 hallebardes
+*1 lance de pêche étrange et 1 petit filet de pêche
+*2 lances
+*2 sagaies
+*2 sagaies lourdes
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-40% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+==='''Salle de la caisse'''===
+
+[[Image:Caisse_en_bois.gif]]
+
+''Ouvrir la caisse''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 appât quelconque
+*1 barre de céréales
+*1 bidon d'essence
+*1 bouteille d'alcool
+*1 bouteille de thé glacé
+*1 coutelas en os
+*1 épée de l'élu
+*1 épée feu et or
+*1 épée magnétique
+*1 épée rudimentaire
+*1 fusée de détresse
+*1 gobelet à café
+*1 hache double rudimentaire
+*1 hache rudimentaire
+*1 machette à bois
+*1 machette épaisse
+*1 masse
+*1 pansement
+*1 petit appeau
+*1 sabre de Rackham
+*1 sabre pirate
+*1 savon de Marseille
+*1 touillette à café
+*3 vieilles couvertures
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-15% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et la destruction de l'arme équipée
+
+==='''Salle des fumées'''===
+'''(Shaolan)'''
+
+[[Image:Fumée_bleue.gif]]
+
+====''Respirer la fumée bleue''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 bouteille d'alcool
+*+30% d'énergie
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-50% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]] et -50% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+[[Image:Fumée_rouge.gif]]
+
+====''Respirer la fumée rouge''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+100% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]]
+*20 ressources minérales quelconques
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -100% de soif
+
+==='''Salle du mannequin'''===
+'''(Inaho, Karaho, Melanah, Shaolan)'''
+
+[[Image:Coupdeboule.gif]]
+
+====''Donner un coup de boule''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 boîte de croquettes pour chien
+*1 boussole électronique
+*1 crécelle en bois
+*1 petit appeau
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-15% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+[[Image:Crochetdroit.gif]]
+
+====''Donner un crochet du droit''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 fiole d'anti poison léger
+*1 sachet de riz
+*1 sirop
+*1 tube d'aspirine
+*1 vaccin
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+[[Image:Pompe.gif]]
+
+====''Donner un gros coup de pompe''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 à 3 plaques en tôle
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-25% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+==='''Salle des statuettes'''===
+
+[[Image:Examiner_les_statuettes.gif]]
+
+''Examiner les statuettes''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*31 à 79 os
+*1 rasoir jetable
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*Combat contre un serpent naja
+*Un poison léger
+
+==Salles "Esteban"==
+
+==='''Salle obscure'''===
+
+[[Image:Salle_obscure.gif]]
+
+''Chercher un objet à terre''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 baril de vin
+*1 boite d'allumettes
+*10 fils de fer
+*1 fil et aiguille
+*10 flèches doum-doum
+*1 fusée de détresse
+*1 hache de bûcheron
+*5 houilles
+*1 maillet en fonte
+*1 pioche de mineur
+*50 plantes quelconques
+*1 râteau de plage
+*1 statue grecque
+*1 tube en acier
+
+==='''Salle du cadavre de pirate'''===
+
+[[Image:Cadavre_de_pirate_sans_poterie.gif]]
+
+''Fouiller le cadavre du pirate''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 vêtement de pirate (sabre compris)
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+Toujours interressants, les vêtements.
+
+==='''Salle des lichens'''===
+
+[[Image:Lichens.gif]]
+
+''Manger des lichens''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+20% ou +30% d'énergie
+*+30% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]]
+*+10% ou +100% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*1 diarrhée
+
+==='''Salle de l'objet'''===
+
+[[Image:Débris_inconnus.gif]]
+
+''Tâtonner le sol''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 fronde
+*1 hache double rudimentaire
+*50 os
+*1 sagaie
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-5% ou -15% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+==='''Salle du dessin sur le mur'''===
+
+[[Image:29107674.gif]]
+
+''Se diriger vers le mur''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*10 fils de fer
+*1 râteau de plage mais -5% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et une infection
+
+==='''Salle des flèches'''===
+'''(Inaho)'''
+
+[[Image:Courir.gif]]
+
+====''Courir''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 balai à pelouse
+*1 baril de vin
+*1 [[File:Boîte_à_pharmacie.gif|30px|link=Artefacts_de_caractéristiques#Boîte_à_pharmacie]]
+*1 [[File:Boîte_d%27allumettes.gif|30px|link=Artefacts_spéciaux#Boîte_d'allumettes]]
+*1 boîte de pansements
+*1 croquettes pour chien
+*1 fusée de détresse
+*1 hache de bûcheron
+*1 kit de couture
+*1 maillet en fonte
+*1 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]]-pointe
+*1 petite scie à bois
+*1 pioche de mineur
+*1 râteau de plage
+*1 sachet de riz
+*1 tube en acier
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -5 points de solidité au pantalon
+
+[[Image:Marcher.gif]]
+
+====''Marcher''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 2 aciers
+* 2 amidons
+* 2 briques
+* 2 charbons de bois
+* 2 cristaux luminescents
+* 2 fourrures d'ours blanc
+* 2 graines
+* 2 graisses animales
+* 2 insectes gluants
+* 2 peaux argentées
+* 2 pièces de cuir
+* 2 planches de bois
+* 2 plaques de fer
+* 2 plaques en tôle
+* 2 plaques en cuivre
+* 2 poudres noire
+* 2 tissus épais
+* 2 toiles imperméables
+*50 viandes, 20 flèches des anciens, 5 pièces de cuir mais -25% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]], -25% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -5 points de solidité à toutes vos protections
+
+==='''Salle des tumuli'''===
+'''(Karaho)'''
+
+[[Image:Tumulusboue.jpg]]
+
+====''Fouiller le tumulus de boue''====
+
+''(-2 pelles rudimentaires)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*2 ou 3 aciers
+*1 à 3 amidons
+*1 à 2 briques
+*1 à 3 charbons de bois
+*1 à 3 cristaux luminescents
+*1 à 3 fourrures d'ours blancs
+*2 ou 3 graines
+*2 graisses animales
+*1 ou 2 insectes gluants
+*1 à 3 peaux argentées
+*1 à 3 pièces de cuir
+*1 à 3 planches de bois
+*1 à 3 plaques de fer
+*1 à 3 plaques en cuivre
+*1 à 3 plaques en tôle
+*1 à 3 poudres noires
+*1 à 3 tissus épais
+*1 à 3 toiles imperméables
++5 à 49 argiles mais -80% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+[[Image:Tumuluspierre.jpg]]
+
+====''Fouiller le tumulus de pierre''====
+
+''(-1 pioche de mineur)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 à 3 colles d'os
+*1 à 3 cordelettes
+*1 à 3 élastiques
+*1 ou 2 ficelles
+*1 à 3 fils de fer
+*1 ou 2 glus
++5 à 48 [[File:Pierre.gif|30px|link=Matières premières#Pierre]], 6 à 49 silex mais -60% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+[[Image:Tumulusetrange.jpg]]
+
+====''Fouiller le tumulus étrange''====
+
+''(-3 machettes épaisses)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*2 à 9 amidons, 2 à 9 graisses animales, 2 à 9 insectes gluants, 2 à 5 appâts quelconques mais -100% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -100% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]]
+
+==='''Salle de la pêche'''===
+'''(Shaolan)'''
+
+[[Image:Pêcher_tranquillement_(-1_canne_à_pêche_-1_boîte_d\'asticots).gif]]
+
+====''Pêcher tranquillement''====
+
+''(-1 canne à pêche et -1 [[File:Boîte_d%27asticots.gif|30px|link=Points_d%27aventure#Boîte_d'asticots]])''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*54 à 189 poissons
+
+[[Image:Pêcher_avec_attention_(-1_lancé_de_pêche_-1_boîte_d\'asticots).gif]]
+
+====''Pêcher avec attention''====
+
+''(-1 lancé de pêche et -1 [[File:Boîte_d%27asticots.gif|30px|link=Points_d%27aventure#Boîte_d'asticots]])''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*63 à 390 poissons
+
+[[Image:Pêcher_comme_un_pro_(-1_lance_de_pêche_étrange_-1_appât_de_poissons).gif]]
+
+====''Pêcher comme un pro''====
+
+''(-1 lance de pêche étrange et -1 appât de poissons)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*63 à 815 poissons
+
+==='''Salle de la toile d'araignée'''===
+'''(Shaolan)'''
+
+[[Image:Araigneegauche.gif]]
+
+====''Mettre la main dans le trou de gauche''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+*1 sac de plantes, 12 coquillages, 1 appât pour prédateurs
+*1 sac de plantes, 33 [[File:Pierre.gif|30px|link=Matières premières#Pierre]], 1 appât de viandes fines
+*1 sac de plantes, 12 [[File:Pierre.gif|30px|link=Matières premières#Pierre]], 2 appâts d'herbe
+*1 sac de plantes, 20 silex, 2 appâts pour carnassiers
+*1 sac de plantes, 18 ou 43 tôles, 1 ou 2 appâts de légumes
+*1 sac de plantes, 11 tôles, 1 appât exotique
+*1 sac de plantes, 29 viandes, 1 appât d'insectes
+*1 sac de plantes, 16 viandes, 1 appât de poissons
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*1 infection ? ( à confirmé ) (infection de 30h le 12/03/2015)
+
+[[Image:Araigneecentre.gif]]
+
+====''Mettre la main dans le trou du centre''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 vêtement en toile
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*1 poison léger
+
+[[Image:Araigneedroite.gif]]
+
+====''Mettre la main dans le trou de droite''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 artefact de ressources et 1 piège à loup acéré
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-19% à -58% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+==='''Salle de la cascade'''===
+
+[[Image:Cascade.gif]]
+
+''Boire l'eau de la cascade''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+7% à 19% de soif
+*+31% de soif et +17% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*1 abcès ou 1 infection, -11% à 17% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -7% à -14% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]]
+*1 diarrhée ou 1 rhume
+
+==='''Salle du levier en bois'''===
+
+'''(Shaolan)'''
+
+[[Fichier:Levierbois.gif]]
+
+''Abaisser le levier''
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*sortie des ruines
+
+==='''Salle des sculptures'''===
+'''(Karaho)'''
+
+https://archive.is/20130626231121/img31.imageshack.us/img31/3580/fairelatourdepise.jpg
+
+====''Faire la tour de Pise''====
+
+''(-200 argiles et -20 bois)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 bâton d'explosif léger
+*3 bêches
+*2 cristaux luminescents
+*2 forets
+*2 graisses animales
+*1 lame en fer
+*2 à 3 maillons en acier
+*1 ou 2 masque à charbon
+*3 pelles rudimentaires
+*1 petit moulin à eau rudimentaire
+*2 plaques de cuivre
+*1 plaque en tôle
+*1 ou 2 planches de bois
+*1 pointe en fer
+*1 ou 3 poudres noires
+*2 tissus de polissage
+Mais -10% à -20% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-9% à -20% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+https://archive.is/20130626231121/img31.imageshack.us/img31/8870/faireungrostrucbizarre.jpg
+
+====''Faire un gros truc bizarre''====
+
+''(-300 argiles, -50 opales, -50 lapis-lazuli)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*2 [[File:Balai-brosse.gif|30px|link=Artefacts_de_ressource#Balai-brosse]]s, 5 zincs et 2 collets tranchants
+*3 balais à pelouse, 8 sables à vert et 3 pièges à loups
+*2 grosses branches, 8 grès et 2 paniers de crabe
+*1 hache de bûcheron, 8 grès et 1 panier de crabe
+*3 machettes épaisses, 9 fers et 3 pièges à loups acérés
+*2 maillets en fonte, 8 zoncs et 2 paniers à huitres
+*3 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]]x-pointes, 10 cuivres et 3 collets
+*1 masse, 5 cuivres et 1 collet tranchant
+*1 petite scie à bois, 5 grès et 1 piège à loup acéré
+*2 pioches de mineur, 5 lapis-lazuli et 2 collets tranchants
+*1 poisson d'avril, 9 magnétites et 1 piège à loup acéré
+
+*2 ramettes de papier, 10 obsidiennes et 2 pièges à loup acérés
+*1 râteau de plage, 9 cuivres et 1 collet
+*1 sac de plantes, 5 quartz et 1 panier à huître
+*2 squelettes animals, 10 argiles et 2 pièges à loups
+*1 statue grecque, 9 argiles et 1 panier de crabe
+*3 statues grecques, 10 corindons et 3 paniers de crabe
+*2 statues grecques, 8 quartz et 2 fosses à ours
+
+Mais -32% à -80% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10% à -18% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+https://archive.is/20130626231120/img31.imageshack.us/img31/9414/faireunpetitlapin.jpg
+
+====''Faire un petit lapin''====
+
+''(-100 argiles)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*16 flèches
+*30 ou 40 flèches des anciens
+*11 ou 38 munitions pour pistolet à silex
+*1 à 3 sacs de plantes
+
+Mais -5% à -10% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-5% à -17% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+==='''Salle vide'''===
+'''(Karaho)'''
+
+[[Fichier:Fouiller_la_salle.gif]]
+
+''Fouiller la salle''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+*5 charbons de bois
+*1 fouet en os et 1 engrenage parfait
+*1 [[File:Pierre_d%27affûtage.gif|30px|link=Artefacts_d%27amélioration#Pierre_d'affûtage]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-15% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et une infection
+
+==='''Salle recouverte d'eau'''===
+'''(Karaho)'''
+
+[[Fichier:24146593.gif]]
+
+''Traverser''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 [[File:Balai-brosse.gif|30px|link=Artefacts_de_ressource#Balai-brosse]]
+*1 bidon d'essence
+*1 bouteille d'alcool
+*20 points d'aventure mais -18% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*70 à 140 poissons
+*1 poste à soudure
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*1 rhume
+
+==='''Salle de l'étrange fleur'''===
+'''(Karaho)'''
+
+[[Fichier:63073715.gif]]
+
+''Inspecter l'étrange fleur''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 armure conquistador
+*+15% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*50 points d'aventure mais -5% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+==='''Salle du halo lumineux'''===
+'''(Shaolan)'''
+
+[[Fichier:18208108.gif]]
+
+''Pénétrer dans le halo lumineux''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*20 ressources minérales et 1 artefact ou une bidouille (alcool)
+*+10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et +10% d’énergie
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-15% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*-3 points de solidité à tout l'équipement
+*-5 points de solidité à votre calot
+
+==Salles "Inspecteur Gadget"==
+
+==='''Salle des plantes'''===
+
+[[Image:Plantes_au_sol.gif]]
+
+''Arracher une poignée de plantes au hasard''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 5 plantes quelconques
+* tas de mousse et de racine sans aucune utilité
+
+==='''Salle du cadavre'''===
+
+[[Image:Cadavre.gif]]
+
+''Fouiller le cadavre''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 arc de chasse
+*1 arc rudimentaire
+*1 fil de fer
+*1 hache rudimentaire
+*1 hameçon-grappin
+*1 ramette de papier
+*1 sagaie lourde
+*1 toile imperméable
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -5 points de solidité aux gants
+*-30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et une infection
+
+==='''Salle du cadavre de conquistador'''===
+
+[[Image:Cadavre_de_conquistador.gif]]
+
+''Fouiller le cadavre du conquistador''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 paire de chaussettes en cuir
+*1 vêtement de conquistador
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et une infection
+
+==='''Salle du tas de pierres cachant un objet'''===
+
+[[Image:Tas_de_cailloux_inconnus.gif]]
+
+''Retirer les pierres''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 bidon d'essence
+*1 pansement
+*1 petite scie à bois
+*2 [[File:Pierre_d%27affûtage.gif|30px|link=Artefacts_d%27amélioration#Pierre_d'affûtage]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*Combat contre un serpent naja
+*-40% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -20 points de solidité à la veste
+
+==='''Salle du coffre'''===
+
+[[Image:Coffre.gif]]
+
+''Tirer le loquet et ouvrir le coffre''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 godet de fortune
+*1 loupe
+*1 panier en osier
+*3 vieilles couvertures
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*Combat contre un serpent naja
+*-15% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -5 points de solidité à tout l'équipement
+
+==='''Salle de la statue qui se bouche les oreilles'''===
+
+[[Image:Extraire_le_parchemin.gif]]
+
+''Extraire le parchemin''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 morceau de parchemin
+* rien (pas d'ongle pour attraper le parchemin) !
+
+==='''Salle de la boîte'''===
+'''(Inaho, Karaho, Melanah)'''
+
+[[Image:Placer_un_tas_de_briques_à_la_place_de_la_boite.gif]]
+
+====''Placer un tas de briques à la place de la boîte'' (-5 briques)====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*10 briques
+*5 colles d'os
+*5 cordelettes
+*5 ficelles
+*5 fils de fer
+*5 glus
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+[[Image:Prendre_la_boite_rapidement.gif]]
+
+====''Prendre la boîte rapidement''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+20% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*1 veste argentée et 1 pantalon argenté mais -20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-40% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]] et -40% de soif
+
+==='''Salle des ressources'''===
+'''(Mokona)'''
+
+[[Image:Salle os.gif]]
+
+====''Vider la salle d'ossement''====
+
+''(-2 [[File:Casse-noisette.gif|30px|link=Artefacts_de_ressource#Casse-noisette]])''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*134 à 289 os, 15 à 45 salpêtres ou 36 soufres
+
+[[Image:Salle pierre.gif]]
+
+====''Vider la salle de pierre''====
+
+''(-2 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]]x)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*328 [[File:Pierre.gif|30px|link=Matières premières#Pierre]] et 32 quartz
+*112 [[File:Pierre.gif|30px|link=Matières premières#Pierre]] et 34 obsidiennes
+
+[[Image:Salle tole.gif]]
+
+====''Vider la salle de tôle''====
+
+''(-2 [[File:Ciseaux_à_tôle.gif|30px|link=Artefacts_de_ressource#Ciseaux_à_tôle]])''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*10 à 235 tôles et 25 à 50 points d'aventure
+
+[[Image:Salle vege.gif]]
+
+====''Vider la salle de végétaux''====
+
+''(-2 [[File:Balai-brosse.gif|30px|link=Artefacts_de_ressource#Balai-brosse]]s)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*10 à 99 feuilles et X plantes végétales <span style="color:red;">'''(à compléter)'''</span>
+
+==='''Salle des combats de crabes'''===
+
+[[Fichier:Parier_sur_le_crabe_bleu_clair.gif]]
+
+====''Parier sur le crabe bleu clair''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*43 citrines
+*26 à 34 corindons
+*24 cuivres
+*10 fers
+*15 houilles
+*29 lapis-lazuli
+*10 opales
+*20 plombs
+*5 à 17 points d'aventure
+*32 zincs
+
+[[Fichier:Parier_sur_le_crabe_bleu_foncé.gif]]
+
+====''Parier sur le crabe bleu foncé''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*3 appâts de crustacés
+*3 appâts de graines
+*2 à 3 bouteilles en argile séchée
+*2 à 3 bouteilles en terre cuite
+
+==='''Salle du trou'''===
+'''(Melanah)'''
+
+[[Fichier:Appeler_quelqu'un_dans_le_trou.gif]]
+
+''Appeler quelqu'un dans le trou''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*50 [[File:Pierre.gif|30px|link=Matières premières#Pierre]] et 50 silex mais une fièvre
+*1 bidon d'essence et 1 petit appeau
+*1 bouteille de thé glacé et 1 machette épaisse
+*1 bouteille de thé glacé et 1 masse<br />
+*1 gobelet à café et 1 bouteille d'alcool
+*1 [http://650km.wikia.com/wiki/Livres#Livre_de_min.C3.A9ralogie_4 livre de minéralogie 4] mais -5% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 machette à bois et 1 masse
+*1 pansement et 1 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]]
+*30 plombs mais -5% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 poste à soudure et 1 scalpel
+*1 savon de Marseille et 1 machette épaisse
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-15% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+==='''Salle du ruisseau'''===
+'''(Inaho)'''
+
+[[Fichier:4386194.gif]]
+
+====''Boire de l'eau du ruisseau''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*+20% de soif
+*10 à 48 soufres mais une diarrhée
+
+[[Fichier:87321499.gif]]
+
+====''Remplir une bouteille avec l'eau du ruisseau''====
+
+''(-1 bouteille en argile séchée)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 bouteille d'alcool
+*1 bouteille d'huile
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-5 points de solidité à tout l'équipement
+
+==='''Salle du tas de neige'''===
+'''(Karaho)'''
+
+[[Fichier:Fouiller_le_tas_de_neige.gif]]
+
+''Fouiller le tas de neige''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 barre de céréales
+*1 [[File:Boîte_d%27asticots.gif|30px|link=Points_d%27aventure#Boîte_d'asticots]]
+*1 pansement
+*1 touillette à café
+*33 à 56 viandes, 33 à 51 poissons et 45 à 59 fruits et légumes
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -3 points de solidité à l'équipement
+
+==Salles "Ulysse 31"==
+
+==='''Salle du coffre à lueur bleue'''===
+
+[[Image:Coffre_à_lueur_bleue.gif]]
+
+''Ouvrir le coffre''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 bouclier en os
+*1 épée de cérémonie
+*1 fouet en os
+*1 hache de cérémonie
+*1 lance de pêche étrange
+*1 râteau de plage
+*80 tôles
+* rien du tout (le coffre a été vidé depuis longtemps) !
+
+==='''Salle du serpent naja aux yeux rouges'''===
+
+[[Image:Cobra_aux_yeux_rouges.gif]]
+
+''Essayer de retirer les joyaux''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 [http://650km.wikia.com/wiki/Objets_de_qu%C3%AAte#Anno_1501.2C_Le_2_avril parchemin daté du 2 avril] (objet de quête)
+*1 petit appeau
+*+30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], +30% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]], -30% de soif et -30% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et une infection
+
+==='''Salle de la commode'''===
+
+[[Image:Commode.gif]]
+
+''Fouiller le tiroir''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*50 bois
+*10 flèches doum-doum
+*10 hameçons-grappins
+*[http://650km.wikia.com/wiki/Livres#livre_des_anciens_1 Le livre des anciens 1]
+*5 pièces de cuir
+*1 sécateur
+*1 verre kaléidoscopique
+
+==='''Salle du cadavre animal'''===
+
+[[Image:50819249.gif]]
+
+''Fouiller dans les entrailles de l'animal''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 5 appâts quelconques
+* 1 bille de plomb
+* 1 fer de hache
+* 1 fil barbelé
+* 1 foret
+* 1 gros fer de masse
+* 1 lance
+* 1 lunette de vision prismatique
+* 1 masque à charbon
+* 1 outil de poterie en os
+* 1 poignée en bois
+* 1 pointe en fer
+* 1 pointe en os
+* 1 pointe en tôle
+* 1 sagaie
+* 1 sagaie lourde
+* 1 tissu de polissage
+
+Mais -30% ou -40% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-20% ou -30% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*-40% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]], -15% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et une infection
+
+==='''Salle de l'épée dans le mur'''===
+
+[[Image:Épée_dans_le_mur.gif]]
+
+''Tenter de désincruster l'épée''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 épée de cérémonie mais -5 points de solidité sur le pantalon
+*1 lame en fer
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-40% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]], -20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et une infection
+*-20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+==='''Salle des cadavres pourris'''===
+'''(Karaho)'''
+
+[[Image:90062805.gif]]
+
+====''Brûler les cadavres''====
+
+''(-2 bidons d'essence, -5 [[File:Boîte_d%27allumettes.gif|30px|link=Artefacts_spéciaux#Boîte_d'allumettes]], -1 masque à charbon)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*2 à 10 pointes en fer, 2 à 10 billes de plomb et 20 cristaux luminescents mais -100% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]], -100% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]] et -100% de soif
+
+[[Image:29070767.gif]]
+
+====''Disséquer les cadavres''====
+
+''(-3 scalpels, -1 petite scie à bois, -1 masque à charbon)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*2 à 20 flèches, 2 à 19 flèches doum-doum, 2 à 20 flèches des anciens et 2 à 20 munitions pour pistolet à silex mais -100% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et une infection
+
+[[Image:28957193.gif]]
+
+====''Enterrer les cadavres''====
+
+''(-30% d'énergie, -1 pelle rudimentaire, -1 masque à charbon)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*20 à 99 points d'aventure
+
+[[Image:27838248.gif]]
+
+====''Fouiller la salle''====
+
+''(-1 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]]-pointe, -1 masque à charbon)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*12 à 60 salpêtres
+
+==='''Salle du plateau'''===
+
+[[Fichier:Plateaupierre.gif]]
+
+''Placer des pierres sur le plateau''
+
+''(-200 [[File:Pierre.gif|30px|link=Matières premières#Pierre]])''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+20% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]], +10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] mais -20% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*50 ressources minérales
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-15% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et une infection
+
+==='''Salle de la torche'''===
+'''(Mokona - Shaolan)'''
+
+[[Fichier:Avancer_a_tatons.gif]]
+
+====''Avancer à tâtons''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 coutelas en os mais -5% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et une infection
+*30 fers
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -20% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+[[Fichier:98367008.gif]]
+
+====''Utiliser une torche''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 armure de conquistador
+*2 bouteilles d'alcool
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], -15 points de solidité sur tout l'équipement mais +15 points d'aventure
+
+==='''Salle des machines'''===
+'''(Inaho,?)'''
+
+[[Fichier:60435862.gif]]
+
+''Inspecter les machines''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 à 3 engrenages simples
+
+==='''Salle des chaudrons'''===
+'''(Shaolan)'''
+
+[[Fichier:21567673.gif]]
+
+====''Faire du thé dans le chaudron''====
+
+''(-5 sachets de thé)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*100 argiles
+*1 baril de vin
+*100 fers
+*1 fusée de détresse
+*100 grès
+*100 obsidiennes
+*100 plombs
+*200 points d'aventure
+*1 râteau de plage
+*1 sachet de riz
+*1 tube en acier
+*100 zincs
+*Santé, soif et faim remis au maximum
+
+[[Fichier:588154.gif]]
+
+====''Fouiller les lieux''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+15% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*3 sacs de plantes
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*Combat contre un animal
+*-15% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -2 points de solidité sur tout l'équipement
+
+==='''Salle de l'écho'''===
+'''(Shaolan)'''
+
+[[Fichier:Crier_un_bon_coup.gif]]
+
+''Crier un bon coup...''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 balai à pelouse
+*1 [[File:Boîte_à_pharmacie.gif|30px|link=Artefacts_de_caractéristiques#Boîte_à_pharmacie]]
+*1 [[File:Boîte_d%27allumettes.gif|30px|link=Artefacts_spéciaux#Boîte_d'allumettes]]
+*1 boîte de pansements
+*1 croquettes pour chien
+*+10% d'énergie
+*1 fusée de détresse
+*1 hache de bûcheron
+*1 maillet en fonte
+*1 petite scie à bois
+*55 à 149 [[File:Pierre.gif|30px|link=Matières premières#Pierre]] mais -10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -10 points de solidité à votre protection de tête
+*1 râteau de plage
+*1 tube en acier
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et un asthme
+
+==Salles "Son Gokû"==
+
+==='''Salle du visage dans la paroi'''===
+
+[[Image:Visage_dans_le_mur.gif]]
+
+''Mettre la main dans la bouche''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 boîte de pansements
+*1 collet tranchant
+*10 hameçons '''mais -1% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]'''
+*1 machette épaisse
+*1 pointe en tôle
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*1 bronchite
+
+==='''Salle de la mare bouillonnante'''===
+
+[[Image:Mare_bleue.gif]]
+
+''Goûter le liquide bleu''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+20% d'énergie
+*+50% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]]
+*-1% de soif
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-5% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], -10% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -40% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]]
+*-30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -60% de soif
+
+==='''Salle du squelette avec besace'''===
+
+[[Image:Squelette_avec_besace.gif]]
+
+''Fouiller la besace''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 bâton de sourcier
+*1 crécelle en bois
+*1 fouet en os
+*5 morceaux de sucre
+*1 petit appeau
+*1 rasoir jetable
+*1 savon de Marseille
+*5 sucres
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et une fièvre
+
+==='''Salle de la balance de Roberval'''===
+
+[[Image:Salle_des_colonnes.gif‎]]
+
+''Poser 100 unités de silex sur la colonne''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*2 barils de vin
+*2 bêches
+*20 bois
+*1 boîte de pansements, 1 boîte de thé, 1 baril de vin, 1 savon de Marseille et +50 points de solidité à tout l'équipement
+*20 cerises
+*2 épuisettes
+*10 feuilles
+*20 guimauves
+*20 houx
+*20 joubarbes
+*20 laiterons
+*20 lierres
+*10 pièces de cuir
+*50 [[File:Pierre.gif|30px|link=Matières premières#Pierre]]
+*1 pioche de mineur et 1 hache de bûcheron
+*1 ramette de papier
+*2 sabres de pirate
+*10 ou 20 tissus
+*5 toiles imperméables
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*Combat contre un serpent naja
+*-20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*-50% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -20% d'énergie
+*-50% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -20 points de solidité à tout l'équipement
+* 1 point de vie restant
+* 1 point de vie restant et -20 points de solidité à tout l'équipement
+*-10 ou -20 points de solidité à tout l'équipement
+*-10 point de solidité à tout l'équipement mais +10 tissus
+
+==='''Salle des cages'''===
+'''(Inaho, Karaho, Melanah, Shaolan)'''
+
+[[Image:Cage_conquistador.gif]]
+
+====''Ouvrir la cage du conquistador''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 vêtement de conquistador
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*1 angine, asthme ou bronchite
+
+[[Image:Cage_pirate.gif]]
+
+====''Ouvrir la cage du pirate''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 vêtement de pirate
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*1 abcès, angine, asthme, bronchite ou infection
+
+==='''Salle du fourneau'''===
+'''(Shaolan)'''
+
+[[Image:Mettre_100_unités_de_bois_dans_le_fourneau.gif]]
+
+====''Mettre du bois''====
+
+''(-100 bois)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+3% à +15% d'énergie
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-6% à -29% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+[[Image:Mettre_150_unités_de_houille_et_1_bouteille_d\'alcool_dans_le_fourneau.gif]]
+
+====''Mettre houilles et alcool''====
+
+''(-150 houilles et -1 bouteille d'alcool)''
+
+'''On obtient à la fois récompense et sanction en même temps !'''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*21 corindons, 1 sac de plantes, 1 vieille couverture, 1 statue grecque et 1 kit de couture
+*26 corindons, 1 sac de plantes, 1 vieille couverture, 1 scie à métaux et 1 kit de couture
+*10 cuivres, 1 sac de plantes, 1 vieille couverture, 1 sécateur et 1 kit de couture
+*13 fers, 1 sac de plantes, 1 vieille couverture, 1[[File:Ciseaux_à_tôle.gif|30px|link=Artefacts_de_ressource#Ciseaux_à_tôle]] et 1 kit de couture
+*26 grès, 1 sac de plantes, 1 vieille couverture, 1 armoire normande et 1 kit de couture
+*11 magnétites, 1 sac de plantes, 1 vieille couverture, 1 sécateur et 1 kit de couture
+*18 opales, 1 sac de plantes, 1 vieille couverture, 1 poste à soudure et 1 kit de couture
+*11 plombs, 1 sac de plantes, 1 vieille couverture, 1 statue grecque et 1 kit de couture
+*12 quartz, 1 sac de plantes, 1 vieille couverture, 1 scalpel et 1 kit de couture
+*22 zincs, 1 sac de plantes, 1 vieille couverture, 1 [[File:Casse-noisette.gif|30px|link=Artefacts_de_ressource#Casse-noisette]] et 1 kit de couture
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-5 à -14 points de solidité à tout l'équipement, -19 à -65% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -53 à -99% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+[[Image:Mettre_250_unités_de_houille_dans_le_fourneau.gif]]
+
+====''Mettre houilles''====
+
+''(-250 houilles)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*2 à 5 bidouilles [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*12 à 14 bouteilles en argile séchée
+*6 à 10 bouteilles en terre cuite
+*2 ou 3 masques à charbon
+*2 à 5 tissus de polissage
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-6% à -59% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+==='''Salle aux murs de craie blancs'''===
+'''(Melanah/Inaho/Karaho/Shaolan)'''
+
+[[Image:Dessiner_une_maisson_et_un_grooos_soleil_(-100_houille).gif]]
+
+====''Dessiner une maison et un grooos soleil''====
+
+''(-100 houilles)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 armoire normande, 1 pomme bleue, 1 sirop, 124 bétoines mais -36 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -17 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 armoire normande, 3 pommes bleues, 1 sachet de riz, 85 eucalyptus mais -34 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -16 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 armoire normande, 2 pommes bleues, 1 sachet de riz, 134 noyers mais -21 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -10 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 boussole électronique, 1 pomme bleue, 1 sirop, 64 sureaux noirs mais -42 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -6 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 boussole électronique, 1 pomme bleue, 1 vaccin, 123 quintefeuilles mais -28 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -8 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 boussole électronique, 3 pommes bleues, 1 sirop, 109 lierres terrestres mais -21 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -11 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 kit de couture, 3 pommes bleues, 1 sachet de riz, 94 houx mais -45 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -19 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 [[File:Pierre_d%27affûtage.gif|30px|link=Artefacts_d%27amélioration#Pierre_d'affûtage]], 2 pommes bleues, 1 sirop, 56 bourraches mais -20 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -13 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 ramette de papier, 1 pomme bleue, 1 fiole d'anti poison léger, 136 eucalyptus mais -26 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -16 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 ramette de papier, 2 pommes bleues, 1 fiole d'anti poison léger, 50 noyers mais -31 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -19 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 sirop, 2 pommes bleues, 1 sachet de riz, 96 millepertuis mais -20 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -10 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 sirop, 3 pommes bleues, 1 sachet de riz, 117 muguets mais -44 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -12 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 squelette animal, 1 pomme bleue, 1 fiole d'anti poison léger, 143 cerises mais -48 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -6 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 squelette animal, 2 pommes bleues, 1 fiole d'anti poison léger, 93 cynorhodons mais -22 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -6 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 statue grecque, 3 pommes bleues, 1 sirop, 81 scabieuses succises mais -21 points d’hygiène et -10 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 tube d'aspirine, 1 pomme bleue, 1 vaccin, 125 sonchus oleraceaus mais -31 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -15 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 vaccin, 1 pomme bleue, 1 vaccin, 114 saponaires mais -42 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -14 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+'''= En fait, toujours 1 artefact, de 1 à 3 pommes bleues, 1 artefact [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et de 50 à 143 plantes ainsi que -20 à -48 points [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -6 à -19 points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]].'''
+
+[[Image:Faire_un_gros_kiki_en_relief_(_-300_argile,_-100_algues_gluantes).gif]]
+
+====''Faire un gros kiki en relief''====
+
+''(-300 argiles, -100 algues gluantes)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 arc des anciens
+*1 épée de cérémonie
+*7 flèches
+*1 gant droit de l'élu
+*1 gant gauche de l'élu
+*1 pantalon de l'élu
+*50 à 99 points d'aventure
+
+==='''Salle au mur de flammes'''===
+'''(Mokona-Shaolan)'''
+
+[[Image:Etoufferfeu.gif]]
+
+====''Essayer d'étouffer le feu''====
+
+''(-300 feuilles)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 [[File:Boîte_d%27allumettes.gif|30px|link=Artefacts_spéciaux#Boîte_d'allumettes]], 1 boîte de pansements et 1 pioche de mineur mais -50% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*30% de soif et 30% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+[[Image:Cuireviande.gif]]
+
+====''Faire cuire de la viande''====
+
+''(-5 viandes)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 épée de cérémonie et 1 hache de cérémonie
+*+25% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et +50% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-50% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], -20% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -20 points de solidité à tout l'équipement
+
+==='''Salle dans la jungle'''===
+'''(Melanah)'''
+
+[[Fichier:S'enfoncer_dans_la_jungle.gif]]
+
+''S'enfoncer dans la jungle''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 balai à pelouse
+*1 baril de vin
+*1 [[File:Boîte_à_pharmacie.gif|30px|link=Artefacts_de_caractéristiques#Boîte_à_pharmacie]]
+*1 croquettes pour chien
+*1 fil et aiguille
+*1 hache de bûcheron
+*1 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]]-pointe
+*1 piège à loup acéré mais -15% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 pioche de mineur
+*1 sachet de riz
+*1 tube en acier
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*Combat contre un tigre
+*1 poison virulent
+
+==='''Salle du coffre sous les fils'''===
+'''(Melanah)'''
+
+[[Fichier:Se_faufiler_jusqu'au_coffre.gif]]
+
+''Se faufiler jusqu'au coffre''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 balai à pelouse mais -10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 barre de céréales
+*1 [[File:Boîte_d%27allumettes.gif|30px|link=Artefacts_spéciaux#Boîte_d'allumettes]] mais -10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 bouteille de thé glacé
+*53 à 93 citrines
+*1 fil et une aiguille mais -10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 hache de bûcheron mais -10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 [http://650km.wikia.com/wiki/Livres#Livre_de_min.C3.A9ralogie_5 livre de minéralogie 5]
+*1 machette à bois
+*1 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]]-pointe mais -10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 masse
+*1 pansement
+*1 petite scie à bois mais -10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 sachet de riz mais -10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*1 scalpel
+*1 touillette à café
+*1 tube en acier mais -10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-29% à -66% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -2 à -4 points de solidité à tous les vêtements
+
+==Salles "Ken le survivant"==
+
+==='''Salle de la fosse à os'''===
+
+[[Image:Fosse_à_os.gif]]
+
+''Mettre 100 unités d'os dans le trou''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 kit de couture complet
+*2 mortiers-pilons
+*10 pointes en tôle
+*+30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], +30% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]], +30% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]] et +30% de soif
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*-30% d’hygiène, -30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], -60% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]] et -60% de soif
+
+==='''Salle des statues d'ours'''===
+
+[[Image:Statues_d'ours.gif]]
+
+''Grimper sur un ours au hasard''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 collet tranchant
+*1 épée de cérémonie
+*1 javelot
+*1 piège à loup acéré
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*Combat contre un animal
+*-10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -5 points de solidité à tous les vêtements
+
+==='''Salle de la fosse'''===
+
+[[Image:Fosse.gif]]
+
+''Descendre dans la fosse''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 vêtement en os
+*2 vieilles couvertures et 1fiole d'anti poison léger
+*1 vieille couverture et 1 sachet de riz
+*1 vieille couverture et 1 sirop
+*2 vieilles couvertures et 1 tube d'aspirine
+*2 vieilles couvertures et 1 vaccin
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-7% à -54% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], -4 à -10 points de solidité au pantalon
+
+==='''Salle effondrée par la forêt'''===
+'''(Inaho/Karaho/Melanah/Shaolan)'''
+
+[[Image:12536062.gif|Cramer tout ce bois (-1 [[File:Boîte_d%27allumettes.gif|30px|link=Artefacts_spéciaux#Boîte_d'allumettes]])]]
+
+====''Cramer tout ce bois''====
+
+''(-1 [[File:Boîte_d%27allumettes.gif|30px|link=Artefacts_spéciaux#Boîte_d'allumettes]])''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+1 à +4 points de solidité à tout l'équipement '''mais -62% à -98% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]'''
+*2 bouteilles d'alcool, 1 bouteille d'huile, 1 marmite en tôle, 2 marmites en fer, 1 ou 2 mortiers-pilons, 1 moût dans une marmite en tôle ou 1 sucre et 1 vêtement en cuir tanné '''mais -20% à -45% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -1 à -5 points de solidité à tout l' équipement'''
+
+[[Image:54088059.gif|Trancher dans le tas (-1 hache de bûcheron)]]
+
+====''Trancher dans le tas''====
+
+''(-1 hache de bûcheron)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*134 à 199 bois
+*345 à 472 bois mais -24% à -82% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-7% à -12% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*-60% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+==='''Salle des 3 manettes'''===
+'''(Inaho, Karaho, Melanah, Shaolan)'''
+
+[[Image:3_manettes_1.gif]]
+
+====''Tenter une combinaison : Bas-Bas-Bas''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*3 appâts de crustacés
+*3 appâts de légumes
+*5 appâts pour prédateurs
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+[[Image:3_manettes_2.gif]]
+
+====''Tenter une combinaison : Bas-Bas-Haut''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*3 anti-angine léger
+*2 ou 3 (?) baumes de soins moyens
+*3 anti-diarrhée fort
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-11% ou -20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -3 ou -5 points de solidité à tout l'équipement
+
+[[Image:3_manettes_3.gif]]
+
+====''Tenter une combinaison : Bas-Haut-Bas''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*4 bâtons d'explosifs légers
+*4 bêches
+*4 fers de hache
+*2 fers de pioche
+*4 gros aimants rudimentaires
+*5 maillons en acier
+*2 masques à charbon
+*3 à 5 pelles rudimentaires
+*5 petits fers de masse
+*5 pointes en fer
+*4 pointes en os
+*2 tissus de polissage
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-5% ou -19% points [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*-20 tissus
+
+[[Image:3_manettes_4.gif]]
+
+====''Tenter une combinaison : Bas-Haut-Haut''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*2 cordelettes et 1 fiole d'anti-poison léger
+*3 élastiques et 1 ou 2 fioles d'anti-poison léger
+*1 glu et 3 fioles d'anti-poison léger
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -29 feuilles
+*-2% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -36 silexs 
+
+[[Image:3_manettes_5.gif]]
+
+====''Tenter une combinaison : Haut-Bas-Bas''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*122 bois
+*80 coquillages
+*113 tôle
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-2% santé et -32 poissons
+*-80% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et une infection
+
+[[Image:3_manettes_6.gif]]
+
+====''Tenter une combinaison : Haut-Bas-Haut''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*131 cynorhodons
+*106 millets
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-25% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et un venin
+
+[[Image:3_manettes_7.gif]]
+
+====''Tenter une combinaison : Haut-Haut-Bas''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*72 à 108 argiles
+*60 à 114 citrines
+*56 à 113 corindons
+*85 à 140 cuivres
+*55 à 125 fers
+*104 ou 110 grès
+*78 houilles
+*81 à 143 lapis-lazuli
+*120 magnétites
+*93 à 128 obsidiennes
+*91 ou 137 opales
+*6 à 13 [[File:Pierre.gif|30px|link=Matières premières#Pierre]], 1 ficelle, 5 à 12 tissus mais -25% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et un abcès
+*56 ou 70 quartz
+*68 ou 91 sables à vert
+*98 ou 119 zinc
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-25% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et un abcès
+
+[[Image:3_manettes_8.gif]]
+
+====''Tenter une combinaison : Haut-Haut-Haut''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*116 salpêtres, 99 bois, 147 opales, 121 eucalyptus
+*59 salpêtres, 110 fruits et légumes, 68 argiles, 71 millets
+*76 salpêtres, 149 [[File:Pierre.gif|30px|link=Matières premières#Pierre]], 99 grès, 101 salsepareilles
+*135 salpêtres, 102 poissons, 147 grès, 61 cynorhodons
+*146 salpêtres, 141 poissons, 89 sables à vert, 76 millets
+*52 salpêtres, 64 poissons, 64 sables à vert, 146 guimauves
+*86 salpêtres, 101 poissons, 141 sables à vert, 74 sureaux noirs
+*75 salpêtres, 93 tôles, 63 quartz, 52 joubarbes
+*147 soufres, 146 bois, 80 corindons, 114 cynorhodons
+*137 soufres, 77 bois, 64 plombs, 84 euphraises
+*61 soufres, 110 coquillages, 99 grès, 106 houx
+*116 soufres, 118 coquillages, 132 grès, 137 millets
+*100 soufres, 67 feuilles, 96 magnétites, 75 houx
+*53 soufres, 127 fruits, 144 opales, 118 myrtes
+*54 soufres, 149 os, 136 argiles, 105 scabieuses succises
+*143 soufres, 109 silex, 112 corindons, 126 coings
+*77 soufres, 88 silex, 118 magnétites, 86 joubarbes
+*132 soufres, 121 tôles, 134 citrines, 128 sureaux noirs
+*98 soufres, 60 viandes, 67 cuivres, 74 serpolets
+
+= '''toujours de 52 à 149 ressources chimiques, de 52 à 149 ressources de base, de 52 à 149 ressources minérales, de 52 à 149 ressources végétales'''
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-100% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]], -100% de soif, -100% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]], -25% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et une bronchite
+*rien du tout (sur shaolan le 13/03/2015)
+* '''Vous perdez :'''
+100% d'hygi?ne
+100% de soif
+100% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]]
+25% de sant?
+Et attrapez une bronchite'''<nowiki/>'''
+Sûrement le meilleur choix, car la sanction n'est pas fréquente et les gains sont importants. (NB : pas sûr! :s )
+
+==='''Salle du laboratoire'''===
+'''(Shaolan)'''
+
+[[Fichier:Labo.gif]]
+
+''Fouiller le laboratoire''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*2 [[File:Boîte_à_pharmacie.gif|30px|link=Artefacts_de_caractéristiques#Boîte_à_pharmacie]]
+*+15% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]] mais -40% de soif
+*2 fils et aiguilles
+*1 gros aimant rudimentaire mais -20% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*2 haches de bûcheron
+*2 tubes en acier
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-80% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -50% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+==='''Salle de la statue de guerrier'''===
+'''(Shaolan)'''
+
+[[Fichier:85136204.gif]]
+
+''Combattre''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 fouet en os et 1 bouclier en os
+*100 ou 200 points d'aventure
+*1 sabre pirate et 1 bouclier en fer
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-12% à -50% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -1 ou -4 points de solidité à tout l'équipement
+
+==='''Salle de Yapa'''===
+'''(Melanah)'''
+
+[[Fichier:1871270.gif]]
+
+====''Engager la conversation''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 armoire normande, mais -3 points de solidité sur tout l'équipement
+*1 balai brosse et 1 touillette à café
+*1 bouteille d'alcool et 1 poste à soudure
+*1 machette à bois et 1 petit appeau
+*1 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]] et 1 [[File:Balai-brosse.gif|30px|link=Artefacts_de_ressource#Balai-brosse]]
+*1 pansement et 1 bouteille de thé glacé
+*1 pansement et 1 gobelet à café
+*1 pansement et 1 petit appeau
+*1 petit appeau et 1 [[File:Balai-brosse.gif|30px|link=Artefacts_de_ressource#Balai-brosse]]
+*1 ramette de papier, mais -3 points de solidité sur tout l'équipement
+*1 sirop, mais -3 points de solidité sur tout l'équipement
+*1 vaccin, mais -3 points de solidité sur tout l'équipement
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-50 à -132 viandes
+*-25 % [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -25 % [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+[[Fichier:Yapa.gif]]
+
+====''Essayer de contourner l'individu suspect''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 fil et aiguille
+*1 hache de bûcheron
+*1 râteau de plage
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-35% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]], -35% de soif et -35% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+
+==='''Salle du long couloir en pente'''===
+'''(Karaho)'''
+
+[[Fichier:41985075.gif]]
+
+''Courir !''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 1 gobelet à café
+* 150 sables à vert mais -15% de soif et -5% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+* 1 sirop
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10 points de solidité sur l'équipement et -30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+==='''Salle sous le volcan de Melanah'''===
+'''(Melanah)'''
+
+[[Fichier:Avancer_jusqu'au_bout_de_la_salle_(-1_pioche).gif]]
+
+''Avancer jusqu'au bout de la salle''
+
+''(-1 pioche)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+100% à toutes les caractéristiques
+*1 armoire normande
+*1 aspirine
+*1 boussole électronique
+*80 ou 120 corindons
+*1 cristal de la tenue de l'élu mais -50% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -50% de soif
+*98 ou 172 cuivres
+*135 fers
+*1 fil et aiguille
+* 84 obsidienne
+*1 [[File:Pierre_d%27affûtage.gif|30px|link=Artefacts_d%27amélioration#Pierre_d'affûtage]]
+*150 quartz
+*1 ramette de papier
+*1 sirop
+*1 statue grecque
+
+Mais -3 à -5 points de solidité à tout l'équipement
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], -80% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]], -80% de soif et -10 points de solidité à tout l'équipement
+
+==Salles fixes==
+
+==='''Salles de la clef cruciforme'''===
+
+===='''Salle de la boule suspendue'''====
+'''(Karaho)'''
+
+[[Image:22699837.gif]]
+
+=====''Donner du bois''=====
+
+''(-100 bois)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 coutelas en os
+*1 fiole d'anti poison léger
+*1 hache double rudimentaire
+*10 lapis-lazuli
+*1 sabre de Rackham
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-50% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -30 points de solidité à tout l'équipement
+
+[[Image:75362081.gif]]
+
+=====''Donner des coquillages''=====
+
+''(-100 coquillages)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*3 bidouilles [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] quelconques
+*1 [http://650km.wikia.com/wiki/Objets_de_qu%C3%AAte#Cl.C3.A9_cruciforme clé cruciforme]
+*50 ressources végétales
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-40% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], -30% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -20% d'énergie
+
+[[Image:14486446.gif]]
+
+=====''Donner de son sang''=====
+
+''(-25% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]])''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*Accès à une autre salle
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -10 points de solidité au pantalon
+
+[[Image:30013160.gif]]
+
+=====''Attendre et regarder ce qu'il se passe''=====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 bêche
+*4 cristaux luminescents
+*1 fer de pioche
+*1 fil barbelé
+*1 foret
+*1 kit de couture
+*1 lame en fer
+*1 lunette de vision prismatique
+*1 maillon en acier
+*1 poignée en bois
+*1 pointe en fer
+*1 tissu de polissage
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+[[Image:79013605.gif]]
+
+=====''Entrer dans la petite salle sombre''=====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*4 cristaux luminescents
+*1 opale et +10 points de solidité au pantalon
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -5 points de solidité au pantalon
+
+===='''Salle de la sphère enchaînée'''====
+
+[[Image:Sphere.gif]]
+
+''Enfoncer la sphère enchaînée''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*10 cristaux bleus luminescents, 13 citrines
+*17 ou 18 cristaux bleus luminescents, 13 à 24 corindons
+*11 cristaux bleus luminescents, 11 grès
+*9 à 12 cristaux bleus luminescents, 20 à 27 houilles
+*22 cristaux bleus luminescents, 16 lapis-lazuli
+*21 cristaux bleus luminescents, 12 obsidiennes
+*12 cristaux bleus luminescents, 21 opales
+*19 cristaux bleus luminescents, 22 plombs
+*18 cristaux bleus luminescents, 28 quartz
+*22 à 27 cristaux bleus luminescents, 16 à 25 sables à vert
+*1 [http://650km.wikia.com/wiki/Objets_de_qu%C3%AAte#Panneton panneton en bronze]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -5 points de solidité à tout l'équipement
+
+==='''Salle du dinosaure'''===
+'''(Inaho)''' (requiert la lanterne)
+
+[[Image:Dinosaure.gif]]
+
+''Combattre le dinosaure''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*200 viandes, 20 pièces de cuir, 350 os, 20 cristaux luminescents, 20 flèches des Anciens et 50 points d'aventure
+
+==='''Salle derrière la porte cachée, après le dino sauvage'''===
+
+[[Image:Porte_cachée.gif]]
+
+[[Image:Donner son sang.gif]]
+
+''Donner de son sang''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+'''Vous avez perdu 50% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] :'''
+*[http://650km.wikia.com/wiki/Livres#manuel_de_survie_5 Livre de survie 5]
+
+'''Vous avez perdu 60% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] :'''
+*10 colles d'os
+*<s>10</s> 2 cordelettes
+*<strike>10</strike> 2 élastiques
+*<strike>10</strike> 2 ficelles
+*<strike>10</strike> 2 fils de fer
+*<strike>10</strike> 2 glus
+
+'''Vous avez perdu 70% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] :'''
+*<strike>100</strike> 20 flèches
+*<strike>100</strike> 20 flèches de cupidon
+*<strike>100</strike> 20 flèches des anciens
+*100 flèches doum-doum
+*<strike>100</strike> 20 munitions pour pistolet à silex
+
+'''Vous avez perdu 80% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] :'''
+*50 aciers
+*50 amidons
+*50 briques
+*50 charbons de bois
+*50 cristaux luminescents
+*<s>50</s> 20 fourrures d'ours blancs
+*<s>50</s> 20 graines
+*50 graisses animales
+*50 insectes gluants
+*50 peaux argentées
+*<s>50</s> 20 planches de bois
+*<s>50</s> 20 plaques en cuivre
+*50 plaques en fer
+*50 plaques en tôle
+*50 poudres noires
+*<s>50</s> 20 tissus épais
+*<strike>50</strike> 20 toiles imperméables
+
+'''Vous avez perdu 90% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] :'''
+*20 bâtons d'explosifs légers
+*20 bêches
+*20 billes de plomb
+*20 fers de haches
+*20 fers de pioches
+*20 fils barbelés
+*20 forets
+*20 gros aimants rudimentaires
+*<strike>20</strike> 10 gros fers de masse
+*20 lames en fer
+*20 lunettes de vision prismatique
+*20 maillons en acier
+*20 masques à charbon
+*20 outils de poterie en os
+*20 pelles rudimentaires
+*<strike>20</strike> 10 petits fers de masse
+*<strike>20</strike> 10 petits moulins à eau rudimentaires
+*20 poignées en bois
+*20 pointes en fer
+*20 pointes en os
+*20 pointes en tôle
+*20 tissus de polissage
+
+'''Vous avez perdu 95% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] :'''
+*<strike>100</strike> 20 cristaux luminescents, 1 arc des anciens, 1 épée des anciens et 1 hache de cérémonie
+*1 épée de cérémonie, 1 hache de cérémonie et 1 arc des anciens
+
+'''Vous avez perdu 99% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] :'''
+*L'armure complète en ivoire
+
+==='''Salle de la porte Bleue'''===
+
+[[Image:Porte_bleue.gif]]
+
+''Placer les rubis''
+
+<span style="color:green;"><u>'''Pour ouvrir la porte, il faut'''</u>''' :'''</span>
+
+*Trouver deux verres kaléidoscopiques (ils se trouvent de manière aléatoire dans les coffres et tiroirs).
+*Trouver le livre des anciens (dans une armoire à tête de lion ou dans un coffre ou dans un tiroir).
+*Fabriquer une paire de lunettes kaléidoscopiques.
+*Échanger une hache de cérémonie sur la vieille épave de bateau contre un rubis.
+*Échanger un complet de pirate (tricorne, veste, pantalon, sabre de pirate) sur l'épave du bateau pirate contre un rubis.
+
+'''La porte s'ouvre si vous avez les deux rubis.'''
+
+===Salle derrière la porte bleue : le tas d'ordures===
+
+[[Image:Fouiller_le_tas_d'ordures.gif‎]]
+
+''Fouiller le tas d'ordures''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 arc des anciens
+*1 boussole électronique
+*2 bouteilles d'alcool
+*2 bouteilles d'huile
+*2 casseroles en tôle
+*5 charbons
+*2 cristaux luminescents
+*1 hache de cérémonie
+*1 hache rudimentaire
+*1 parchemin
+*2 peaux argentées
+*1 [[File:Pierre.gif|30px|link=Matières premières#Pierre]]
+*1 [[File:Pierre_d%27affûtage.gif|30px|link=Artefacts_d%27amélioration#Pierre_d'affûtage]]
+*2 planches de bois
+*2 râpes à légumes
+*50 ressources végétales
+*2 sucres
+*2 tamis
+*2 tissu épais
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -100% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*-5 points de solidité à tout l'équipement et un poison léger
+
+==='''Salle complètement noire'''===
+
+[[Image:Fouiller_cette_salle.gif]]
+
+''Fouiller cette salle''
+
+==='''Salle derrière la porte bleue : l'homme en noir'''===
+
+[[Image:Parle_et_échange....JPG|500px]]
+
+====Il échange====
+
+=====Catégorie AIR=====
+
+[[Image:Choisir_la_catégorie_Air.gif]]
+
+* [[Image:Troquer_10_fusées_de_détresse.gif]]10 fusées de détresse = 2 hameçons ou 100 lapis-lazuli
+* [[Image:Troquer_10_machettes_épaisses.gif]]10 machettes épaisses = 100 quartz
+* [[Image:Troquer_10_petits_appeaux.gif]]10 petits appeaux = 3 hameçons, 2 hameçons-grappins ou 100 sables à vert
+* [[Image:Troquer_10_sachets_de_riz.gif]]10 sachets de riz = 2 hameçons-grappins ou 100 obsidiennes
+* [[Image:Troquer_20_boites_d'asticot.gif]]20 [[File:Boîte_d%27asticots.gif|30px|link=Points_d%27aventure#Boîte_d'asticots]] = 300 bois, 35 coquillages, 30 ou 50 poissons ou 33 tissus
+* [[Image:Troquer_20_ciseaux_à_tôle.gif]]20 [[File:Ciseaux_à_tôle.gif|30px|link=Artefacts_de_ressource#Ciseaux_à_tôle]] = 20 bois, 300 pierres ou 40 tissus
+* [[Image:Troquer_20_lingettes_parfumées.gif]]20 [[File:Lingette_parfumée.gif|30px|link=Artefacts_de_caractéristiques#Lingette_parfumée]] = 300 fruits et légumes
+* [[Image:Troquer_20_longues-vues.gif]]20 longues vues = 300 tôles
+
+=====Catégorie EAU=====
+
+[[Image:Choisir_la_catégorie_Eau.gif]]
+
+* [[Fichier:10_cannes_à_pêche.gif]]10 cannes à pêche = 1 lancé de pêche ou 42 tôles
+* [[Fichier:10_collets.gif]]10 collets = 1 piège à loup
+* [[Fichier:10_collets_tranchants.gif]]10 collets tranchants = 1 piège à loup acéré
+* [[Fichier:10_lancés_de_pêche.gif]]10 lancés de pêche = 1 lance de pêche étrange
+* [[Fichier:100_opales.gif]]100 opales = 1 boomerang en os ou 28 [[File:Pierre.gif|30px|link=Matières premières#Pierre]]
+* [[Fichier:100_tissus.gif]]100 tissus = 1 cordelette
+* [[Fichier:5_coutelas_en_os.gif]]5 coutelas en os = 2 [[File:Balai-brosse.gif|30px|link=Artefacts_de_ressource#Balai-brosse]]s, 1 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]], 1 rasoir jetable kic ou rien
+* [[Fichier:50_amidons.gif]]50 amidon = 2 à 4 hameçons ou 1 [[File:Pierre_d%27affûtage.gif|30px|link=Artefacts_d%27amélioration#Pierre_d'affûtage]]
+
+=====Catégorie FEU=====
+
+[[Image:Choisir_la_catégorie_Feu.gif]]
+
+* [[Fichier:60035290.gif]] 10 arcs de chasse = 1 arc des anciens ou rien
+* [[Fichier:28993834.gif]] 5 arc rudimentaires = 1 arc de chasse
+* [[Fichier:33037938.gif]] 5 frondes = 1 fronde de chasse, 31 os ou 32 silex ou 20 fruits et légumes
+* [[Fichier:61338825.gif]] 5 haches doubles rudimentaires = 2 [[File:Boîte_d%27asticots.gif|30px|link=Points_d%27aventure#Boîte_d'asticots]], 1 [[File:Ciseaux_à_tôle.gif|30px|link=Artefacts_de_ressource#Ciseaux_à_tôle]] ou 1 hallebarde
+* [[Fichier:53169194.gif]] 5 haches rudimentaires = 1 [[File:Balai-brosse.gif|30px|link=Artefacts_de_ressource#Balai-brosse]], 1 hache double rudimentaire ou 1 hallebarde
+* [[Fichier:8472692.gif]] 5 hallebardes = 1 hache de cérémonie ou rien
+* [[Fichier:39189312.gif]] 5 sabres pirates = 1 épée de cérémonie
+* [[Fichier:350484.gif]] 500 flèches doum-doum = 1 boomerang en os ou 100 flèches des anciens
+
+=====Catégorie TERRE=====
+
+[[Image:Choisir_la_catégorie_Terre.gif]]
+
+* [[Fichier:10_barres_de_céréales.gif]]10 barres de céréales = 3 hameçons, 1 ou 2 hameçons-grappins ou 1 pomme bleue
+* [[Fichier:10_boîtes_d'allumettes.gif]]10 boites d'allumettes = 1 bidon d'essence
+* [[Fichier:10_bouteilles_d'alcool.gif]]10 bouteilles d'alcool = 1 baril de vin, 1 [[File:Boîte_d%27allumettes.gif|30px|link=Artefacts_spéciaux#Boîte_d'allumettes]], 1 [[File:Boîte_d%27asticots.gif|30px|link=Points_d%27aventure#Boîte_d'asticots]] ou 2 [[File:Casse-noisette.gif|30px|link=Artefacts_de_ressource#Casse-noisette]]
+* [[Fichier:5_[[File:Balai-brosse.gif|30px|link=Artefacts_de_ressource#Balai-brosse]]s.gif]]5 [[File:Balai-brosse.gif|30px|link=Artefacts_de_ressource#Balai-brosse]]s = 1 balai à pelouse
+* [[Fichier:5_[[File:Casse-noisette.gif|30px|link=Artefacts_de_ressource#Casse-noisette]].gif]]5 [[File:Casse-noisette.gif|30px|link=Artefacts_de_ressource#Casse-noisette]] = 1 scalpel ou rien
+* [[Fichier:5_machettes_à_bois.gif]]5 machettes à bois = 1 scie à bois
+* [[Fichier:5_[[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]]x.gif]]5 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]]x = 2 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]]x
+* [[Fichier:5_masses.gif]]5 masses= 1 maillet en fonte
+* [[Fichier:5_aspirines.gif]]5 aspirine = 1 anti-poison léger
+
+====Il parle====
+
+[[Image:Ecouter_l'homme_sombre.gif]]
+
+'''(Mokona)'''
+
+=====L'œuf=====
+
+[[Image:20793923.gif]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*94 grès
+*75 sables à vert
+*26 zincs
+*66 citrines
+
+=====Le placenta=====
+
+[[Image:Placenta.gif]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*76 tôles
+*10 viandes
+
+=====Le téléphone portable=====
+
+[[Image:Telephonne.gif]]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*37 fruits et légumes
+*16 poissons
+*97 tissus
+
+=====L'Arche=====
+
+[[Fichier:82506386.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 1 hache de cérémonie
+* 1 veste de l'élu + 1 gantelet gauche en os
+* 72 unité(s) de opale + 148 unité(s) de magnétite<br />
+
+==='''Salle de l'élu'''===
+'''(Inaho)'''
+
+[[Image:Ocarina.gif‎]][[Image:Veste_de_l'elu.gif‎]][[Image:Bonnet_de_l'elu.gif‎]][[Image:Gant_droit_de_l'elu.gif‎]][[Image:Gant_gauche_de_l'elu.gif‎]][[Image:pantalon_de_l'elu.gif‎]][[Image:bottes_de_l'elu.gif‎]][[Image:bouclier_de_l'elu.gif‎]][[Image:l'epee_de_l'elu.gif‎]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*L'ocarina '''(nécessite la tenue entière de l'élu équipée)'''
+*Un vêtement de l'élu
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-10% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et -100% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*-20% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], -50% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et un poison léger.
+*-50% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] et un poison virulent
+
+===Salle de l'ocarina===
+'''(Inaho)'''
+
+[[Fichier:Note_rouge.gif]][[Fichier:Note_vert.gif]][[Fichier:Note_bleue.gif]][[Fichier:Note_jaune.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 bouclier des anciens et 20 points d'aventure
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-30% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], l'ocarina détruit mais 1 bouteille d'alcool, 1 pansement ou 1 touillette à café
+*-60% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], -6 points de solidité à tout l'équipement et l'ocarina détruit
+*-100% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]], -4 points de solidité à tout l'équipement et l'ocarina détruit
+*L'ocarina détruit
+
+==='''Salle de l'armoire aux lions'''===
+
+[[Image:Armoire_aux_Lions.gif‎]]
+
+''Fouiller l'armoire''
+
+''(-15% d'énergie)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*18 à 33 aciers
+*18 à 49 agripaumes
+*16 à 28 amidons
+*35 argiles
+*30 bétoines
+*1 bisou de YaPaDeSouci
+*1 bouteille d'alcool
+*1 bouteille d'huile
+*12 à 28 briques
+*1 casserole en tôle
+*19 à 27 cerises
+*11 à 36 charbons de bois
+*13 à 47 citrines
+*36 corindons
+*25 à 40 cristaux luminescents
+*25 à 44 cuivres
+*17 à 39 cynorrhodons
+*12 à 31 eucalyptus
+*22 à 42 euphraises
+*18 fers
+*28 à 40 fourrures d'ours blanc
+*31 à 49 graines
+*26 à 45 graisses animales
+*31 grès
+*26 à 49 guimauves
+*11 à 41 houilles
+*21 à 29 houx
+*30 ou 37 insectes gluants
+*19 ou 44 joubarbes
+*13 à 18 laiterons
+*29 à 32 lapis-lazuli
+*10 à 49 magnétites
+*1 marmite en fer
+*1 marmite en tôle
+*1 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]]
+*12 à 47 millepertuis
+*23 millets
+*1 mortier-pilon
+*1 moût dans une marmite en tôle
+*11 à 18 myrtes
+*25 à 26 noyers
+*13 à 43 obsidiennes
+*13 à 46 opales
+*29 à 44 peaux argentées
+*41 pièces de cuir
+*16 à 40 planches de bois
+*19 plaques de fer
+*15 à 22 plaques de tôle
+*17 à 33 plaques en cuivre
+*28 à 32 plombs
+*23 à 40 poudres noires
+*37 quartz
+*38 à 46 quintefeuilles
+*1 râpe à légumes
+*29 à 42 sables à vert
+*17 salsepareilles
+*12 à 43 saponaires
+*19 scabieuses succises
+*16 à 47 serpolets
+*1 sucre
+*1 tamis
+*24 à 35 tissus épais
+*10 à 24 toiles imperméables
+*26 à 44 zincs
+*rien
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-50% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+----
+====''Mettre la main sur un autre livre rouge (livre d'armes)''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*[http://650km.wikia.com/wiki/Livres#livre_d.27armes_4 Le livre d'armes 4]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-1 à -3 points de solidité à l'arme
+* -50% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]] à cause d'une flèche dans le dos (12/03/2015)
+
+[[Fichier:Gris.gif]]
+
+====''Mettre la main sur un gros livre gris (livre de métallurgie)''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*[http://650km.wikia.com/wiki/Livres#livre_de_m.C3.A9tallurgie_4 Le livre de métallurgie 4]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-40% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], -40% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]], -40% de soif et -40% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*-50% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+
+[[Fichier:Blanc.gif]]
+
+====''Mettre la main sur un gros livre blanc (livre de survie)''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*[http://650km.wikia.com/wiki/Livres#manuel_de_survie_6 Le livre de survie 6]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-50% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*Venin pendant 10 heures (31/03/17)
+
+[[Fichier:Violet.gif]]
+
+====''Mettre la main sur un gros livre violet (livre de chimie)''====
+
+[[Fichier:71133253.gif]]
+
+====''Mettre la main sur un livre jaune'' (livre de couture)====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*[http://650km.wikia.com/wiki/Livres#manuel_de_couture_5 Le manuel de couture 5]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-50% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]]
+*-5 ou -9 points de solidité sur la veste
+
+==='''Salle des dés'''===
+'''(Karaho)'''
+
+[[Image:Miser_veste_et_pantalon_de_cuir.gif]]
+
+====''Miser veste et pantalon en cuir''====
+
+''(-1 veste et -1 pantalon en cuir)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*Si vous faites 1 : Rien.
+*Si vous faites 2 : 1 vêtement de Rackham ou de pirate
+*Si vous faites 3 : 1 vêtement de conquistador
+*Si vous faites 4 : 1 vêtement en os
+*Si vous faites 5 : 1 vêtement de l'élu
+*Si vous faites 6 : 1 arme des anciens
+
+[[Image:Miser_des_frondes.gif]]
+
+====''Miser des frondes''====
+
+''(-10 frondes)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*Si vous faites 1 : Rien
+*Si vous faites 2 : 1 arc de chasse et 50 flèches
+*Si vous faites 3 : 1 pantalon et 1 veste en cuir
+*Si vous faites 4 : 5 fils barbelés
+*Si vous faites 5 : 1 petit appeau et 1 crécelle en bois
+*Si vous faites 6 : 3 anti-rhume léger ou fort
+
+[[Image:Miser_des_fleches.gif]]
+
+====''Miser des flèches''====
+
+''(-100 flèches)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*Si vous faites 1 : Rien
+*Si vous faites 2 : 5 pointes en tôle
+*Si vous faites 3 : 2 machettes épaisses
+*Si vous faites 4 : 10 élastiques et 10 colles d'os
+*Si vous faites 5 : 5 sacs de plantes
+*Si vous faites 6 : 200 munitions pour pistolet à silex
+
+[[Image:Miser_de_la_viande.gif]]
+
+====''Miser de la viande''====
+
+''(-100 viandes)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*Si vous faites 1 : Rien
+*Si vous faites 2 : 1 fronde
+*Si vous faites 3 : 1 pantalon et 1 veste en tissu
+*Si vous faites 4 : 2 lances de pêche
+*Si vous faites 5 : 2 pièges à loup
+*Si vous faites 6 : 3 casseroles en tôle
+
+[[Image:Miser_des_boites_d'allumettes.gif]]
+
+====''Miser des [[File:Boîte_d%27allumettes.gif|30px|link=Artefacts_spéciaux#Boîte_d'allumettes]]''====
+
+''(-20 [[File:Boîte_d%27allumettes.gif|30px|link=Artefacts_spéciaux#Boîte_d'allumettes]])''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*Si vous faites 1 : Rien
+*Si vous faites 2 : 1 lame en fer, 1 maillon en acier, 1 fer de hache ou 2 marmites en fer
+*Si vous faites 3 : 2 appâts d'insectes, 2 appâts de poissons ou 2 appâts d'herbe
+*Si vous faites 4 : 2 bouteilles d'huile, 2 mortiers-pilons, 2 marmites en tôle, 2 moûts dans une marmite en tôle
+*Si vous faites 5 : 2 fils de fer, 2 ficelles
+*Si vous faites 6 : 5 graines
+
+[[Image:Miser_des_bouteilles_de_thé_glacé.gif]]
+
+====''Miser des bouteilles de thé glacé''====
+
+''(-20 bouteilles de thé glacé)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*Si vous faites 1 : Rien
+*Si vous faites 2 : 1 hache rudimentaire
+*Si vous faites 3 : 1 pantalon 1 veste en toile
+*Si vous faites 4 : 1 petit filet de pêche
+*Si vous faites 5 : 1 fosse à ours
+*Si vous faites 6 : 2 sachets de thé
+
+[[Image:Miser_des_pierres.gif]]
+
+====''Miser des pierres''====
+
+''(-500 [[File:Pierre.gif|30px|link=Matières premières#Pierre]])''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*Si vous faites 1 : Rien
+*Si vous faites 2 : 5 [[File:Boîte_d%27allumettes.gif|30px|link=Artefacts_spéciaux#Boîte_d'allumettes]]
+*Si vous faites 3 : 2 masses
+*Si vous faites 4 : 1 poste à soudure
+*Si vous faites 5 : 1 ramette de papier
+*Si vous faites 6 : 5 appâts de poissons ou viandes puantes
+
+==='''Salles de Roger et Ginette'''===
+
+3 salles, réparties sur trois îles
+
+===='''Salle de l'alcôve'''====
+'''(Karaho)'''
+
+[[Image:Alcôve.gif]]
+
+''Dégager l'alcôve''
+
+''(-1 [[File:Casse-noisette.gif|30px|link=Artefacts_de_ressource#Casse-noisette]])''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 1 [[File:Boîte_d%27asticots.gif|30px|link=Points_d%27aventure#Boîte_d'asticots]], 1 casserole ou 1 tamis
+* 1 bouteille d'alcool, 1 ficelle
+* 1 bidon d'essence, 1 colle d'os ou 1 ficelle
+* 1 [[File:Casse-noisette.gif|30px|link=Artefacts_de_ressource#Casse-noisette]], 1 marmite en tôle
+* 1 [[File:Lingette_parfumée.gif|30px|link=Artefacts_de_caractéristiques#Lingette_parfumée]], 1 moût dans une marmite en tôle
+* 1 [[File:Lingette_parfumée.gif|30px|link=Artefacts_de_caractéristiques#Lingette_parfumée]], 1 râpe à légumes
+* 1 [[File:Marteau.gif|30px|link=Artefacts_de_ressource#Marteau]], 1 marmite en tôle
+* 1 [http://650km.wikia.com/wiki/Objets_de_qu%C3%AAte#Opinel_de_Roger opinel de Roger]
+* 1 pansement, 1 cordelette
+* 1 petit appeau, 1 cordelette
+* 1 poste à soudure, 1 colle d'os
+* 1 savon de Marseille, 1 ficelle
+* 1 touillette à café, 1 cordelette ou 1 élastique
++ 100% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]]
+
+===='''Salle aux bougies lilas'''====
+'''(Shaolan)'''
+
+[[Image:Bougies.gif]]
+
+=====''Faire un peu d'aromathérapie''=====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+10% d'énergie
+*1 [http://650km.wikia.com/wiki/Objets_de_qu%C3%AAte#Miche_de_pain_dans_son_torchon miche de pain dans son torchon] (objet de quête)
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-100% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*-100% de soif
+*-100% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]]
+
+[[Image:Lit.gif]]
+
+=====''Faire une sieste''=====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+10% d'énergie mais -80% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*8 flèches et 5 argiles
+*17 ou 18 flèches et 13 à 15 corindons
+*15 à 18 flèches et 5 à 14 cuivres
+*15 flèches et 10 houilles
+*5 flèches et 14 lapis-lazuli
+*15 flèches et 13 obsidiennes
+*19 flèches et 6 opales
+*13 flèches et 18 plombs
+*13 flèches et 12 sables à vert
+*9 à 17 flèches et 10 ou 11 zincs
+*15 flèches de cupidon et 7 corindons
+*15 flèches de cupidon et 6 fers
+*11 flèches de cupidon et 19 lapis-lazuli
+*13 flèches de cupidon et 17 magnétites
+*6 flèches de cupidon et 10 obsidiennes
+*16 flèches de cupidon et 7 opales
+*12 flèches de cupidon et 17 ou 18 plombs
+*8 flèches des anciens et 13 citrines
+*8 à 10 flèches des anciens et 6 à 18 fers
+*7 à 19 flèches des anciens et 6 à 17 grès
+*11 flèches des anciens et 11 houilles
+*6 à 19 flèches des anciens et 11 à 16 lapis-lazuli
+*13 flèches des anciens et 5 magnétites
+*5 à 19 flèches des anciens et 15 obsidiennes
+*11 flèches des anciens et 6 opales
+*18 flèches doum-doum et 6 citrines
+*12 ou 13 flèches doum-doum et 5 ou 16 cuivres
+*7 flèches doum-doum et 11 grès
+*11 flèches doum-doum et 12 lapis-lazuli
+*9 flèches doum-doum et 13 magnétites
+*8 flèches doum-doum et 19 obsidiennes
+*15 flèches doum-doum et 18 opales
+*9 flèches doum-doum et 8 sables à vert
+*17 flèches doum-doum et 5 zincs
+*11 munitions pour pistolet à silex et 12 argiles
+*9 à 17 munitions pour pistolet à silex et 5 à 17 corindons
+*16 ou 17 munitions pour pistolet à silex et 11 à 15 citrines
+*15 ou 16 munitions pour pistolet à silex et 8 à 16 fers
+*15 munitions pour pistolet à silex et 17 grès
+*12 munitions pour pistolet à silex et 7 houilles
+*10 munitions pour pistolet à silex et 8 lapis-lazuli
+*6 munitions pour pistolet à silex et 14 magnétites
+*11 munitions pour pistolet à silex et 6 sables à vert
+*1 [http://650km.wikia.com/wiki/Objets_de_qu%C3%AAte#saucisson_.27Justin_Boudou.27 saucisson sec Justin Boudou] (objet de quête)
+En fait, toujours de 5 à 19 munitions et de 5 à 19 ressources minérales pour les gains de ce type.
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-80% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]]
+*1 infection
+
+===='''Salle de Roger et Ginette'''====
+'''(Melanah)'''
+
+[[Image:Cassedalle.gif]]
+
+=====''Concours de casse-dalle''=====
+
+''(Action proposée si on possède à la fois la miche de pain, le saucisson et l'opinel)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 1 à 3 bouteilles d'huile, 2 à 4 bouteilles d'alcool, 13 à 42 argiles, 16 à 33 houillse, 10 à 49 billes de plomb, 87 à 208 points d'aventure et +30% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]].
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*+9% [[File:Faim.gif|30px|link=Caractéristiques_du_joueur#Faim]] mais vous perdez le saucisson Justin Boudou, la miche de pain dans son torchon, l'opinel de Roger et -10% de soif.
+
+[[Image:Boulette.gif]]
+
+=====''Faire un concours de boulette de pain''=====
+
+''(Action proposée si on possède la miche de pain)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 28 fers, 13 grès, 14 cuivres et 24 points d'aventure
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+* Vous perdez la miche de pain dans son torchon, -58% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]], -3 points de solidité à tout l'équipement
+
+[[Image:Faire_un_duel_de_saucisson_Justin_Boudou.gif]]
+
+=====''Faire un duel de saucisson Justin Boudou''=====
+
+''(Action proposée si on possède le saucisson)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*21 magnétites, 11 obsidiennes, 9 corindons et 69 points d'aventure
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*Vous perdez le saucisson Justin Boudou, -50% [[File:Hygiène.gif|30px|link=Caractéristiques_du_joueur#Hygiène]] et -13% [[File:Santé.gif|30px|link=Caractéristiques_du_joueur#Santé]].
+
+[[Image:Rouletteopinel.gif]]
+
+=====''Jouer à la roulette romaine avec l'opinel de Roger''=====
+
+''(Action proposée si on possède l'opinel)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*8 aciers, 2 barils de vin, 13 flèches doum-doum et 28 points d'aventure
+
+==='''Salle des graines'''===
+'''(Melanah)'''
+
+[[Image:Jeter_2_graines_de_guarana_dans_une_flaque_de_boue_bleue.gif]]
+
+====''Jeter 2 graines de guarana dans une flaque de boue bleue''====
+
+''(-2 graines de guarana)''
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*1 ou 2 graines de guarana
+
+[[Image:Jeter_2_graines_de_guarana_dans_une_flaque_de_boue_rouge.gif]]
+
+====''Jeter 2 graines de guarana dans une flaque de boue rouge''====
+
+''(-2 graines de guarana)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 arc des anciens
+*1 fouet en ivoire
+*1 ou 2 vêtements en peau d'ours blanc, 1 vêtement en ivoire et 1 vêtement de légionnaire
+
+
+
+[[Image:Jeter_3_graines_de_guarana_dans_une_flaque_de_boue_jaune.gif]]
+
+====''Jeter 3 graines de guarana dans une flaque de boue jaune''====
+
+''(-3 graines de guarana)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*+50% à toutes les caractéristiques, durée de maladie divisée par 2, 12 points d'aventure
+
+==='''Salles des papillons'''===
+'''(Mokona)'''
+
+[[Image:Attraper_des_papillons_à_la_main.gif]]
+
+====''Attraper des papillons à la main''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 [http://650km.wikia.com/wiki/Objets_de_qu%C3%AAte#Sac_.C3.A0_papillons_plein sac à papillons plein]
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-1 sac à papillons
+
+[[Image:Suivre_votre_instinct.gif]]
+
+====''Suivre votre instinct''====
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*La lettre A sur un bout de tissu
+*La lettre R sur un bout de tissu
+*La lettre C sur un bout de tissu
+*La lettre H sur un bout de tissu
+*La lettre E sur un bout de tissu
+
+===Trivia===
+Les catégories de salles sont nommées après des personnages populaires dans l'animation :
+* [https://fr.wikipedia.org/wiki/Les_Bisounours_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation) Bisounours]
+* [https://fr.wikipedia.org/wiki/Candy_Candy Candy]
+* Esteban (de [https://fr.wikipedia.org/wiki/Les_Myst%C3%A9rieuses_Cit%C3%A9s_d%27or_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation,_1982) "Les Mystérieuses Cités d'or"])
+* [https://fr.wikipedia.org/wiki/Inspecteur_Gadget_(s%C3%A9rie_t%C3%A9l%C3%A9vis%C3%A9e_d%27animation,_1983) Inspecteur Gadget]
+* [https://fr.wikipedia.org/wiki/Ulysse_31 Ulysse 31]
+* Son Gokû (de "[https://fr.wikipedia.org/wiki/Dragon_Ball_Z Dragon Ball Z]")
+* [https://fr.wikipedia.org/wiki/Ken_le_Survivant Ken le survivant]
+
+Étant donné que les catégories des salles qui apparaissent plus tôt dans la progression dans les ruines sont nommées après des personnages plus enfantin et mignon (Bisounours, Candy), alors que les catégories qui apparaissent plus tard sont des personnages de combattants (Son Gôku et Ken le Survivant). On peut conclure que les personnages choisis pour représenter une catégorie ont un niveau de combat qui suit la difficulté des salles.
+[[Catégorie:Ruines]]
+[[Catégorie:Pages à retravailler]]

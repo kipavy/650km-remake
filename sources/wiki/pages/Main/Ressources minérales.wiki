@@ -1,0 +1,147 @@
+[[Image:chercher des mineraux.gif|vignette|Action Chercher des minéraux]] Les ressources minérales se trouve avec l'action Chercher des minéraux. Cette action se trouve dans les montagnes, dans les collines, à la source, en zone volcanique (sur [[Mokona]]) et sur le cratère de Melanah. Il faut s'équiper d'une pioche de mineur et avoir des livres de minéralogie pour l'effectuer.
+
+À noter que l'argile peut se ramasser sans artefact et que le sable à vert nécessite un tamis et non une pioche.
+
+==Se trouve avec une Pioche de mineur==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Pour fabriquer
+!Location
+!Livre nécessaire
+|-
+|[[Image:Citrine.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Citrine</h3>
+De la citrine à l'état minéral. 
+|
+|{{terrain|Pic du volcan}}
+|[[Fichier:Livre de minéralogie 3.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 3]]
+|-
+|[[Image:Corindon.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Corindon</h3>
+Ce minerai très difficile à extraire est très proche de la composition du diamant. On en trouve dans les zones montagneuses.
+|
+|{{terrain|Labyrinthe des Ruines}}
+|[[Fichier:Livre de minéralogie 5.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 5]]
+|-
+|[[Image:Cuivre.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Cuivre</h3>
+Le cuivre est un métal assez commun et facile à extraire dans les roches montagneuses.
+|
+|{{terrain|Volcan}}
+|[[Fichier:Livre de minéralogie 3.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 3]]
+|-
+|[[Image:Fer.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Fer</h3>
+Du fer sous sa forme minérale.
+|{{objet|Acier|Matières premières}} {{objet|Plaque de fer|Matières premières}} {{objet|Fer de hache|Bidouilles d'outillage}}  {{objet|Fer de pioche|Bidouilles d'outillage}} {{objet|Foret|Bidouilles d'outillage}} {{objet|Gros fer de masse|Bidouilles d'outillage}} {{objet|Lame en fer|Bidouilles d'outillage}} {{objet|Petit fer de masse|Bidouilles d'outillage}} {{objet|Pointe en fer|Bidouilles d'outillage}}
+|{{terrain|Montagne}}
+|[[Fichier:Livre de minéralogie 1.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 1]]
+|-
+|[[Image:Grès.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Grès</h3>
+Du grès bien dur !
+|{{objet|Tissu de polissage|Bidouilles d'outillage}}
+|{{terrain|Source}}  {{terrain|Marais}}
+|[[Fichier:Livre de minéralogie 1.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 1]]
+|-
+|[[Image:Houille.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Houille</h3>
+La houille est une roche que les cheminots utilisaient dans les trains à vapeur il y a fort longtemps.
+|{{objet|Acier|Matières premières}} {{objet|Masque à charbon|Bidouilles d'outillage}}
+|{{terrain|Cratère}}  {{terrain|Volcan}}
+|[[Fichier:Livre de minéralogie 2.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 2]]
+|-
+|[[Image:Lapis-lazuli.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Lapis-lazuli</h3>
+Cette roche d'un bleu intense sert surtout à la fabrication d’ornements décoratifs.
+|{{objet|Cristaux luminescents|Matières premières}}{{objet|Verre prismatique|Bidouilles mécaniques}}
+|{{terrain|Cratère}}  {{terrain|Marais}}
+|[[Fichier:Livre de minéralogie 2.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 2]]
+|-
+|[[Image:Magnétite.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Magnétite</h3>
+De la magnétite sous sa forme minérale.
+|{{objet|Gros aimant rudimentaire|Bidouilles d'outillage}}
+|{{terrain|Volcan}}
+|[[Fichier:Livre de minéralogie 2.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 2]]
+|-
+|[[Image:Obsidienne.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Obsidienne</h3>
+De l'obsidienne sous sa forme minérale.
+|
+|{{terrain|Labyrinthe des Ruines}}
+|[[Fichier:Livre de minéralogie 5.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 5]]
+|-
+|[[Image:Opale.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Opale</h3>
+Ce minerai est surtout utilisé pour la fabrication d’ornements.
+|{{objet|Cristaux luminescents|Matières premières}}{{objet|Verre prismatique|Bidouilles mécaniques}}
+|{{terrain|Colline}} {{terrain|Pic du volcan}}
+|[[Fichier:Livre de minéralogie 1.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 1]]
+|-
+|[[Image:Plomb.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Plomb</h3>
+Ce plomb extrait de la galène est un métal toxique et très malléable. On en trouve dans les zones montagneuses et les collines.
+|
+|{{terrain|Labyrinthe des Ruines}}
+|[[Fichier:Livre de minéralogie 4.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 4]]
+|-
+|[[Image:Quartz.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Quartz</h3>
+Ce minerai aux propriétés diverses s’extrait assez difficilement dans les zones montagneuses et volcaniques.
+|{{objet|Cristaux luminescents|Matières premières}}{{objet|Monocle de bijoutier|Bidouilles d'outillage}}{{objet|Détecteur de minerai à spectre faible|Bidouilles d'outillage}}{{objet|Verre prismatique|Bidouilles mécaniques}}
+|{{terrain|Cratère}} {{terrain|Montagne}}
+|[[Fichier:Livre de minéralogie 3.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 3]]
+|-
+|[[Image:Zinc.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Zinc</h3>
+Ce minerai est un élément de base de beaucoup d’alliages, il sert également dans l’agroalimentaire. On en trouve dans les zones volcaniques et près des fleuves.
+|
+|{{terrain|Labyrinthe des Ruines}}
+|[[Fichier:Livre de minéralogie 4.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 4]]
+|}
+
+==Se trouve avec un Tamis==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Pour fabriquer
+!Location
+!Livre nécessaire
+|-
+|[[Image:Argile.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Argile</h3>
+L'argile est une roche sédimentaire qui a la particularité d'être malléable. Utilisée depuis la nuit des temps, son emploi est très varié.
+|{{objet|Brique|Matières premières}} {{objet|Bouteille en argile séchée|Bidouilles de poterie}} {{objet|Bouteille en terre cuite|Bidouilles de poterie}} {{objet|Moule en sable à vert pour enclume|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour engrenage parfait|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour fer de hache|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour fer de pioche|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour foret|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour gros fer de masse|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour lame en fer|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour maillon en acier|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour petit fer de masse|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour tube en acier|Bidouilles de fonderie}} {{objet|Atelier de poterie|Équipement du campement}}
+|{{terrain|Marais}}
+|
+|-
+|[[Image:Sable à vert.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Sable à vert</h3>
+Vous avez déjà vu ce type de sable dans des aquariums, il y a longtemps.
+|{{objet|Moule en sable à vert pour enclume|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour engrenage parfait|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour fer de hache|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour fer de pioche|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour foret|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour gros fer de masse|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour lame en fer|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour maillon en acier|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour petit fer de masse|Bidouilles de fonderie}} {{objet|Moule en sable à vert pour tube en acier|Bidouilles de fonderie}}
+|{{terrain|Source}}
+|[[Fichier:Livre de minéralogie 1.gif|center|link=Livres#Livres_de_minéralogie]][[Livres#Livres_de_minéralogie|Livre de minéralogie 1]]
+|}
+
+==Se trouve avec des bottes à talons creux==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Pour fabriquer
+!Location
+!Livre nécessaire
+|-
+|[[Image:Cristaux_luminescents.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Cristaux luminescents</h3>
+Des cristaux bleus qui émettent une vive lueur lorsque la lumière est faible. 
+|
+|{{terrain|Montagne}} {{terrain|Cratère}} {{terrain|Volcan}} {{terrain|Site de crash}}
+|
+|-
+|}
+
+==Liens externes==
+*[https://web.archive.org/web/20100110085057/http://forum.650km.com/index.php?topic=44762.0 Forum: Les Ressources] (archive) 
+[[Catégorie:Ressources]]

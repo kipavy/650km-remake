@@ -1,0 +1,108 @@
+Bidouille se rapportant à la pêche.
+
+==Régulier==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Pour fabriquer
+!Se débloque avec
+|-
+|[[Image:Hameçon.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Hameçon</h3>
+Nécessaire à la fabrication de certains matériels de pêche.
+|5[[Image:Os.gif|30px|link=Ressources de base#Os]]
+1[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]
+|[[Image:Hameçon-grappin.gif|30px|link=Bidouilles de pêches#Hameçon-grappin]][[Image:Panier de crabes.gif|30px|link=Pièges#Panier de crabes]][[Image:Canne à pêche.gif|30px|link=Bidouilles de pêche#Canne à pêche]]
+|[[Fichier:Manuel de survie 1.gif|center|link=Livres#Manuels de survie]][[Livres#Manuels de survie|Manuel de survie 1]]
+|-
+|[[Image:Hameçon-grappin.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Hameçon-grappin</h3>
+Permet de prendre de plus gros poissons.
+|3[[Image:Hameçon.gif|30px|link=Bidouilles de pêches#Hameçon]]
+1[[Image:Fil de fer.gif|30px|link=Bidouilles de fixation#Fil de fer]]
+|[[Image:Grand filet de pêche.gif|30px|link=Pièges#Grand filet de pêche]][[Image:Lancé de pêche.gif|30px|link=Bidouilles de pêche#Lancé de pêche]]
+|[[Fichier:Manuel de survie 2.gif|center|link=Livres#Manuels de survie]][[Livres#Manuels de survie|Manuel de survie 2]]
+|-
+|}
+
+==Bonus Pêche==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Bonus
+!Se débloque avec
+|-
+|[[Image:Canne à pêche.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Canne à pêche</h3>
+Permet d'attraper des petits poissons.
+|5[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+5[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]<br/>
+1[[Image:Hameçon.gif|30px|link=Bidouilles de pêches#Hameçon]]
+| +5 Pêche
+Durée: 15 Actions Pêche
+|[[Fichier:Livre de pêche 1.gif|center|link=Livres#Livres de pêche]][[Livres#Livres de pêche|Livre de pêche 1]]
+|-
+|[[Image:Lancé de pêche.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Lancé de pêche</h3>
+Permet d'attraper des gros poissons.
+|10[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+20[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]<br/>
+1[[Image:Hameçon-grappin.gif|30px|link=Bidouilles de pêches#Hameçon-grappin]]
+| +10 Pêche
+Durée: 25 Actions Pêche
+|[[Fichier:Livre de pêche 2.gif|center|link=Livres#Livres de pêche]][[Livres#Livres de pêche|Livre de pêche 2]]
+|-
+|[[Image:Harpon.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Harpon</h3>
+Ce harpon vous donne des bonus en pêche.
+|50[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+10[[Image:Fil de fer.gif|30px|link=Bidouilles de fixation#Fil de fer]]<br/>
+1[[Image:Lame en fer.gif|30px|link=Bidouilles d'outillage#Lame en fer]]
+| +20 Pêche
+Durée: 50 Actions Pêche
+|[[Fichier:Livre de pêche 5.gif|center|link=Livres#Livres de pêche]][[Livres#Livres de pêche|Livre de pêche 5]]
+|-
+|[[Image:Lance de pêche étrange.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Lance de pêche étrange</h3>
+Une lance de pêche dont la pointe a été forgée dans un métal bleu légèrement luminescent.
+|
+| +30 Pêche
+Durée: 50 Actions Pêche
+|{{Terrain|Labyrinthe des Ruines}}
+|-
+|}
+
+==Bonus Divers==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Bonus
+!Se débloque avec
+|-
+|[[Image:Épuisette.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Épuisette</h3>
+Permet de récupérer des poissons dans un bassin de pisciculture.
+|10[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+10[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]<br/>
+1[[Image:Petit filet de pêche.gif|30px|link=Pièges#Petit filet de pêche]]
+| Pour utiliser:
+[[Image:Bassin de pisciculture.gif|30px|link=Équipement_du_campement#Bassin_de_pisciculture]][[Image:Bassin de pisciculture à bac.gif|30px|link=Équipement_du_campement#Bassin_de_pisciculture_à_bac]]<br/>
+Solidité: 50
+|[[Fichier:Livre de pêche 3.gif|center|link=Livres#Livres de pêche]][[Livres#Livres de pêche|Livre de pêche 3]]
+|-
+|[[Image:Barque.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Barque</h3>
+Une jolie petite barque en bois qui permet de voguer tout autour de l'île.
+|350[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+200[[Image:Tissu.gif|30px|link=Ressources de base#Tissu]]<br/>
+5[[Image:Toile imperméable.gif|30px|link=Matières Premières#Toile imperméable]]
+| Pour se déplacer sur les cases maritimes
+(Pas besoin de s'en équiper)
+|[[Fichier:Livre de pêche 4.gif|center|link=Livres#Livres de pêche]][[Livres#Livres de pêche|Livre de pêche 4]]
+|-
+|}
+
+[[Catégorie:Bidouilles]]

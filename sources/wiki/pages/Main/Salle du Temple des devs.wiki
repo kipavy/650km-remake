@@ -1,0 +1,878 @@
+Dans le [[Temple des devs]], le joueur se déplace en allant de salle en salle. Chaque salle propose une action spéciale qui rapporte la plupart du temps aléatoirement des récompenses ou des sanctions.
+
+Les salles sont divisées en six catégories selon leur niveau de difficulté, avec une septième catégorie dite invariable (ou fixe). 
+
+==Entrée==
+{|class="article-table" border="0" cellpadding="1" cellspacing="1"
+|- style="vertical-align: top;"
+!width="25%"|Salle
+!width="20%"|Action(s)
+!Récompense
+|- style="vertical-align: top;"
+|<h3>Entrée</h3>
+|[[Image:Lirepancarte.gif]]<br/>''Lire la pancarte''
+| Vous sortez du Temple des devs avec +20% d'énergie
+|}
+
+
+==Salles Osiris==
+{|class="article-table" border="0" cellpadding="1" cellspacing="1"
+|- style="vertical-align: top;"
+!width="25%"|Salle
+!width="20%"|Action(s)
+!Récompense au hasard
+|- style="vertical-align: top;"
+|<h3>Salle des cafards</h3>
+|[[Image:Ecrasercafards.png]]<br/>''Écraser les cafards''
+''Coût: 10% d'énergie''
+|
+* 10, 20, 30 ou 40 argiles
+* 3 boîtes d'allumettes
+* 2 ou 3 boîtes d'asticots
+* 2 ou 3 casse-noisettes
+* 2 ou 3 ciseaux à tôle
+* 20, 30 ou 40 citrines
+* 10, 20, 30 ou 40 corindons
+* 30 ou 40 cuivres
+* 20 ou 40 fers
+* 30 ou 40 grès
+* 10, 20, 30 ou 40 houilles
+* 2 à 5 insectes gluants
+* 20, 30 ou 40 lapis-lazuli
+* 2 ou 3 lingettes parfumées
+* 10, 20 ou 40 magnétites
+* 2 ou 3 marteaux
+* 10, 20, 30 ou 40 obsidiennes
+* 20 opales
+* 10, 20, 30 ou 40 pierres
+* 40 plombs
+* 20, 30 ou 40 quartz
+* 10 ou 40 sables à vert
+* 30 ou 40 zinc
+* + 2 points de développement, et -25% d'hygiène
+* -50% de santé, -100% d'hygiène, -2 à -5 points de solidité à tout l'équipement, +1 point de développement
+|}
+
+
+
+===Tirer sur la pierre===
+[[Image:Tirerpierre.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 1 balai à pelouse
+* 1 balai-brosse
+* 1 barre de céréales
+* 1 bidon d'essence
+* 1 bouteille d'alcool
+* 1 bouteille de thé glacé
+* 1 fusée de détresse
+* 1 gobelet à café
+* 1 machette à bois
+* 1 machette épaisse
+* 1 marteau
+* 1 masse
+* 1 pansement
+* 1 petit appeau
+* 1 poste à soudure
+* 1 savon de Marseille
+* 1 scalpel
+* 1 touillette à café
++ 1 point de développement
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+* - 5% de santé (+ parfois un poison léger de 48 h)
+
+===Se prosterner devant la statue===
+[[Image:Prosterner.jpg]]
+
+Beaucoup d'humour dans les réponses à cette action. Les "vraies" récompenses et sanctions possibles sont :
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+* L'air con
+* Le droit de réessayer
+* 5 points de développement (toutes les 50 prosternations)
+
+<span style="color:green;"><u>'''Sanctions possibles :'''</u></span>
+* -50% d'hygiène, -10% de santé
+* Votre fierté
+* Votre patience
+* Votre temps
+
+===S'approcher du félin===
+[[Image:S'approcher_du_félin.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*2 ou 4 anti-abcès léger
+*2 à 4 anti-angine léger
+*2 à 4 anti-asthme léger
+*2 à 4 anti-bronchite léger
+*2 à 4 anti-diarrhée léger
+*2 à 4 anti-diarrhée moyen
+*2 ou 3 anti-diarrhée fort
+*2 à 4 anti-fièvre léger
+*2 ou 4 anti-fièvre moyen
+*2 à 4 anti-fièvre fort
+*2 à 4 anti-rhume léger
+*2 à 4 anti-rhume moyen
+*2 à 4 anti-rhume fort
+*2 à 4 baumes de soins légers
+*2 à 4 baumes de soins moyens
+*2 à 4 bouteilles d'alcool
+*2 à 4 bouteilles d'huile
+*2 à 4 casseroles en tôle
+*2 à 4 huiles de soins forts
+*2 à 4 marmites en fer
+*2 à 4 marmites en tôle
+*2 à 4 mortiers-pilons
+*2 à 4 moûts dans une marmite en tôle
+*2 à 4 râpes à légumes
+*2 à 4 sucres
+*2 à 4 tamis
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+* -10% ou -20% de santé
+
+===Traire la vache===
+[[Image:Vache.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+
+* +25% de santé (parce que le lait c'est la santé)
+
+<span style="color:green;"><u>'''Sanctions possibles :'''</u></span>
+
+* -25% de santé
+
+==Salles "Shang Di"==
+
+===Mettre son bras dans la flaque===
+[[Image:Flaque.png]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+* 10, 20, 30, 40 ou 50 poissons, 1 à 3 hameçons ou hameçons-grappins, 2 points de développement et 1 petit filet de pêche
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+* -50% de santé + parfois un abcès (12 h), une fièvre (15 h), un poison léger (48 h) ou un rhume (20 h)
+
+===Les kebabs===
+[[Image:Dinokebab.jpg]] [[Image:Maxidinokebab.jpg]] [[Image:Supremedinokebab.jpg]]
+
+====Se faire un kebab====
+[[Image:Dinokebab.jpg]]
+
+''(-1 machette à bois et -1 pain pita)''
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+
+* 5, 10, 15, 20 ou 25 graisses animales
++50% de faim et 5 points de développement, mais -50% d'hygiène
+
+====Se faire un maxi kebab====
+[[Image:Maxidinokebab.jpg]]
+
+''(-1 machette à bois, -1 casserole en tôle, -1 pain pita, -100 fruits, -20 graisses animales et -1 maxi œuf au plat)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+* 1 pioche de mineur
+* 2 barils de vin
+* 1 petite scie à bois
+* 2 sachets de riz
+
++100% de faim, 10, 20, 30 ou 40 graisses animales, 15, 20 ou 25 amidons et 40 points de développement, mais -100% d'hygiène et -5% de santé
+
+====Se faire un suprême Dino-kebab====
+[[Image:Supremedinokebab.jpg]]
+
+''(-1 machette à bois, -1 pain pita, -300 fruits, -1 casserole en tôle, -1 bouteille d'huile, et -2 maxi œufs au plat)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+* 1 sirop
+* 1 squelette animal
+* 1 tube d'aspirine
+* 1 vaccin
+
++100% de faim, 10, 20, 40 ou 50 graisses animales, 10, 15, 20 ou 25 amidons, 2 ou 3 appâts de viandes puantes et 40 points de développement, mais -100% d'hygiène et -50% de santé.
+
+===Shooter dans le tas de feuilles===
+
+[[Image:Shooter_dans_un_tas_de_feuilles.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+* 1 calot en tissu, 20 feuilles
+* 1 gant droit en tissu, 10, 40 ou 60 feuilles
+* 1 gant gauche en tissu, 40 ou 70 feuilles
+* 1 veste en tissu, 20, 30, 40 ou 50 feuilles
+* 1 pantalon en tissu, 20, 40 ou 50 feuilles
+* 1 chaussettes en tissu, 20, 30 ou 50 feuilles
+* 1 calot en toile, 30 feuilles
+* 1 gant droit en toile, 20 ou 70 feuilles
+* 1 gant gauche en toile, 30 ou 60 feuilles
+* 1 veste en toile, 30 feuilles
+* 1 pantalon en toile, 30 ou 70 feuilles
+* 1 chaussettes en toile, 10 ou 60 feuilles
+* 1 calot argenté, 20, 30 ou 60 feuilles
+* 1 gant droit argenté, 20, 30 ou 50 feuilles
+* 1 gant gauche argenté, 30 ou 40 feuilles
+* 1 veste argentée, 60 feuilles
+* 1 pantalon argenté, 70 feuilles
+* 1 chaussettes argentées, 50 feuilles
+* 1 pantalon en cuir, 20 feuilles
++5 points de développement
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-20% de soif et -20% d'hygiène
+
+*Vous sentez soudain comme un courant d'air froid et réalisez qu'il vous a retiré tous vos vêtements en une fraction de seconde. Pris de panique, vous ramassez vos affaires au sol et vous vous enfuyez en courant.
+
+->tous les vêtements portés
+
+=== Salle des vêtements ===
+
+[[Image:Prendre_un_vêtement_en_tissus.gif]] [[Image:Prendre_un_vêtement_en_peau_argentée.gif]] [[Image:Prendre_un_vêtement_en_cuir_tanné.gif]]
+
+====Prendre un vêtement en tissu====
+[[Image:Prendre_un_vêtement_en_tissus.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+
+*1 point de Développement + 1 vêtement en tissu
+
+<span style="color:green;"><u>'''Sanctions possibles :'''</u></span>
+
+*-30% d'hygiène
+
+====Prendre un vêtement en peau argentée====
+[[Image:Prendre_un_vêtement_en_peau_argentée.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+
+*1 point de Développement + 1 vêtement argenté
+<span style="color:green;"><u>'''Sanctions possibles :'''</u></span>
+
+*- 30% d'hygiène
+
+====Prendre un vêtement en cuir tanné====
+[[Image:Prendre_un_vêtement_en_cuir_tanné.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 point de développement + 1 vêtement en cuir tanné
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-30% d'hygiène
+
+==Salles "Tezcatlipoca"==
+
+===Salle des boutons vert et rouge===
+
+[[Image:Boutonrouge.jpg]] [[Image:Boutonvert.jpg]]
+
+====Appuyer le bouton rouge====
+
+[[Image:Boutonrouge.jpg]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 1 balai à pelouse
+* 1 baril de vin
+* 1 boîte à pharmacie
+* 1 boîte d'allumettes
+* 1 boîte de pansements
+* 1 croquettes pour chien
+* 1 fil et aiguille
+* 1 fusée de détresse
+* 1 hache de bûcheron
+* 1 maillet en fonte
+* 1 marteau-pointe
+* 1 petite scie à bois
+* 1 pioche de mineur
+* 1 râteau de plage
+* 1 sachet de riz
+* 1 tube en acier
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+* -20%, -30% ou -40% de santé
+
+====Appuyer sur le bouton vert====
+
+[[Image:Boutonvert.jpg]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 1 balai-brosse
+* 1 barre de céréales
+* 1 bidon d'essence
+* 1 bouteille d'alcool
+* 1 bouteille de thé glacé
+* 1 fusée de détresse
+* 1 gobelet à café
+* 1 machette à bois
+* 1 machette épaisse
+* 1 marteau
+* 1 masse
+* 1 pansement
+* 1 petit appeau
+* 1 poste à soudure
+* 1 savon de Marseille
+* 1 scalpel
+* 1 touillette à café
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+* -10%, -20% ou -30% de santé
+
+===Salle de sport===
+
+''(NB : la première des deux actions n'est pas toujours présente)''
+
+[[Image:Engrenage.gif]] [[Image:Sallesport.png]]
+
+====Tenter de retirer l'objet====
+[[Image:Engrenage.gif]]
+
+''(-1 casse-noisettes)''
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+
+* 1 acier
+* 1 bouteille de terre cuite
+* 1 ficelle
+* 7 munitions pour pistolet à silex
+* 1 peau argentée
+* 1 pelle rudimentaire
+* 1 plaque en tôle
+* 1 sac de plantes
+
+====Ramer====
+[[Image:Sallesport.png]]
+
+''(-30% d'énergie et -2 lingettes parfumées)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u> :</span>
+
+* 2 aciers
+* 1 amidon
+* 3 billes de plomb
+* 1 bouteille en argile séchée
+* 1 à 3 bouteilles en terre cuite
+* 1 brique
+* 1 colle d'os
+* 2 cordelettes
+* 1 ou 3 cristaux luminescents
+* 2 ou 3 élastiques
+* 2 ficelles
+* 4 flèches des anciens
+* 2, 7 ou 9 flèches doum-doum
+* 2 fers de pioche
+* 2 fourrures d'ours blanc
+* 1 ou 2 glus
+* 1 ou 3 graines
+* 3 graisses animales
+* 2 lames en fer
+* 7 ou 8 munitions pour pistolet à silex
+* 2 ou 3 outils de poterie en os
+* 2 peaux argentées
+* 2 plaques en cuivre
+* 3 plaques en tôle
+* 2 poignées en bois
+* 3 pointes en fer
+* 1 pointe en tôle
+* 15 points de développement, +50% de santé
+* 1 ou 2 sacs de plantes
+* 3 tissus de polissage
+* 3 toiles imperméables
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u> :</span>
+
+* +20% de santé, -100% d'hygiène et -50% de soif
+
+===Salle des Devs===
+[[Image:Masserpieds.gif]] [[Image:Bouquet.gif]] [[Image:Barbecue.gif]]
+
+====Leur masser les pieds====
+[[Image:Masserpieds.gif]]
+
+''(-1 bouteille d'huile et 10 sureaux noirs)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+*1 armoire normande
+*1 balai à pelouse
+*1 balai-brosse
+*1 casse-noisettes
+*1 ciseaux à tôle
+*1 couteau belge
+*1 escabeau
+*1 feuille de bananier
+*1 fruit exotique
+*1 godet de fortune
+*1 grosse branche
+*1 hache de bûcheron
+*1 machette à bois
+*1 machette épaisse
+*1 maillet en fonte
+*1 marteau
+*1 marteau-pointe
+*1 masse
+*1 panier en osier
+*1 petite scie à bois
+*1 poisson d'avril
+*1 poste à soudure
+*1 ramette de papier
+*1 râteau de plage
+*1 sac de plantes
+*1 scalpel
+*1 scie à métaux
+*1 sécateur
+*1 squelette animal
+*1 statue grecque
+*1 vieille couverture
++ 5 points de développement
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+* -15% de santé.
+
+====Leur offrir 1 bouquet====
+[[Image:Bouquet.gif]]
+
+''(-20 joubarbes, -20 serpolets, -20 saponaires et -20 bétoines)''
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+
+* 8 points de développement et un bisou de YaPaDeSouci
+
+<span style="color:green;"><u>'''Sanctions possibles :'''</u></span>
+
+* -15% de santé
+
+====Préparer un barbecue====
+[[Image:Barbecue.gif]]
+
+''(-100 bois, -1 boîte d'allumettes, -3 pointes en tôle, -50 viandes et -1 baril de vin)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+*1 balai à pelouse, 1 arc rudimentaire et 3 appâts d'herbe
+*1 balai à pelouse, 1 boomerang en ivoire et 3 appâts de graines
+*1 balai à pelouse, 1 fronde et 3 appâts de viandes puantes
+*1 balai à pelouse, 1 hallebarde et 3 appâts de légumes
+*1 baril de vin, 1 arc des anciens et 3 appâts de graines
+*1 baril de vin, 1 sabre pirate et 3 appâts pour carnassiers
+*1 baril de vin, 1 sagaie et 3 appâts exotiques
+*1 boîte à pharmacie, 1 arc de chasse et 3 appâts de poissons
+*1 boîte à pharmacie, 1 arc des anciens et 3 appâts pour prédateurs
+*1 boîte à pharmacie, 1 épée de cérémonie et 3 appâts pour grands carnassiers
+*1 boîte à pharmacie, 1 sagaie et 3 appâts exotiques
+*1 boîte d'allumettes, 1 hallebarde et 3 appâts bouillis
+*1 boîte d'allumettes, 1 sagaie et 3 appâts de viande fine
+*1 boîte d'allumettes, 1 sarbacane étrange et 3 appâts de graines
+*1 boîte de pansements, 1 arc des anciens et 3 appâts pour carnassiers
+*1 boîte de pansements, 1 boomerang en os et 3 appâts pour prédateurs
+*1 boîte de pansements, 1 épée de l'élu et 3 appâts de poissons
+*1 boîte de pansements, 1 hallebarde et 3 appâts de poissons
+*1 boîte de pansements, 1 lance et 3 appâts de graines
+*1 boîte de pansements, 1 sagaie et 3 appâts d'insectes
+*1 croquettes pour chien, 1 coutelas en os et 3 appâts bouillis
+*1 croquettes pour chien, 1 hallebarde et 3 appâts de poissons
+*1 croquettes pour chien, 1 lance et 3 appâts de poissons
+*1 croquettes pour chien, 1 sabre pirate et 3 appâts de légumes
+*1 fil et aiguille, 1 hache de cérémonie et 3 appâts de viandes puantes
+*1 fil et aiguille, 1 sagaie lourde et 3 appâts d'insectes
+*1 fusée de détresse, 1 sabre de Rackham et 3 appâts bouillis
+*1 hache de bûcheron, 1 arc de chasse et 3 appâts pour prédateurs
+*1 hache de bûcheron, 1 arc des anciens et 3 appâts exotiques
+*1 hache de bucheron, 1 épée de cérémonie et 3 appâts pour carnassiers
+*1 hache de bucheron, 1 épée magnétique et 3 appâts de légumes
+*1 hache de bucheron, 1 hache double rudimentaire et 3 appâts de graines
+*1 hache de bûcheron, 1 sagaie et 3 appâts d'herbe
+*1 hache de bûcheron, 1 sarbacane étrange et 3 appâts de viandes puante
+*1 maillet en fonte, 1 arc de chasse et 3 appâts de légumes
+*1 maillet en fonte, 1 épée de l'élu et 3 appâts de poissons
+*1 maillet en fonte, 1 fronde de chasse et 3 appâts de légumes
+*1 maillet en fonte, 1 fronde de chasse et 3 appâts pour prédateurs
+*1 maillet en fonte, 1 hache de cérémonie et 3 appâts exotiques
+*1 maillet en fonte, 1 lance et 3 appâts de graines
+*1 marteau-pointe, 1 épée de cérémonie et 3 appâts de viande fine
+*1 marteau-pointe, 1 épée rudimentaire et 3 appâts bouillis
+*1 marteau-pointe, 1 lance et 3 appâts pour grands carnassiers
+*1 petite scie à bois, 1 arc des anciens et 3 appâts de viande fine
+*1 petite scie à bois, 1 arc rudimentaire et 3 appâts pour prédateurs
+*1 petite scie à bois, 1 hache rudimentaire et 3 appâts d'herbe
+*1 petite scie à bois, 1 sabre pirate et 3 appâts pour grands carnassiers
+*1 petite scie à bois, 1 sagaie et 3 appâts de viandes puantes
+*1 pioche de mineur, 1 épée de cérémonie et 3 appâts bouillis
+*1 pioche de mineur, 1 épée de cérémonie et 3 appâts d'insectes
+*1 pioche de mineur, 1 fronde et 3 appâts d'herbe
+*1 pioche de mineur, 1 hache de cérémonie et 3 appâts de crustacés
+*1 râteau de plage, 1 épée de cérémonie et 3 appâts de crustacés
+*1 râteau de plage, 1 sabre de pirate et 3 appâts pour prédateurs
+*1 râteau de plage, 1 sabre de Rackham et 3 appâts de légumes
+*1 râteau de plage, 1 sagaie et 3 appâts de graines
+*1 sachet de riz, 1 arc de chasse et 3 appâts pour prédateurs
+*1 tube en acier, 1 épée de l'élue 3 appâts pour carnassiers
+*1 tube en acier, 1 hache double rudimentaire et 3 appâts d'herbe
+*1 tube en acier, 1 javelot et 3 appâts bouillis
+*1 tube en acier, 1 lance et 3 appâts de poissons
+
++ 10 points de développement
+
+'''En fait, toujours 1 artefact (ou un tube en acier) + 1 arme + 3 appâts + 10 points de développement'''
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+*-5% d'énergie et -10% de santé
+
+===Tenter de retirer un tube===
+[[Image:Tenter_de_retirer_un_tube.jpg]]
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+
+* 1 tube en acier
+
+<span style="color:green;"><u>'''Sanctions possibles :'''</u></span>
+
+*-15% de santé et une infection (30 h)
+
+==Salles "Aphrodite"==
+
+===Embrasser la statue===
+[[Image:Kissstatue.gif]]
+
+''(-1 bisou de YaPaDeSouci)''
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+
+* 1 lingette parfumée
+* 1 rasoir jetable kic
+* 1 savon de Marseille
+
+Si on a toutes ses stats à 100% (ou au moins son hygiène ?), on a un message spécial qui nous donne un numéro :
+
+Après avoir délicatement posé vos lèvres sur le marbre froid de la statue, vous restez aux aguets pour déceler la moindre réaction dans votre environnement. A ce moment, une trappe s'ouvre dans le socle de la statue. A l'intérieur, vous trouvez un bout de papier sur lequel est inscrit :
+
+'79' ... '06' (NB : chiffre variable) peut être le numéro de téléphone de yapadesouci.
+
+Vous avez comme l'impression d'avoir assisté à un miracle...
+
+* 1 point de développement
+
+<span style="color:green;"><u>'''Sanctions possibles :'''</u></span>
+*-10% de santé ''(si pas de bisou en stock)''
+
+===Boucher la porte et se laisser porter par l'eau===
+[[Image:Boucherporte.png]]
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+
+* 1 tricorne de pirate, 1 veste de pirate, 1 pantalon de pirate, 1 paire de bottes de pirate et 5 points de développement.
+
+<span style="color:green;"><u>'''Sanctions possibles :'''</u></span>
+
+* -60% de santé, -15 points de solidité à tout votre équipement.
+
+===Faire confiance à son instinct===
+[[Image:Oursblanc.jpg]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 10, 20 ou 30 viandes, -20% d'hygiène
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+* Combat contre un ours blanc en colère (40 viandes, 8 graisses animales, 35 os, 5 points de développement, 40 points d'aventure, 4 fourrures d'ours blanc si victoire)
+
+===Mettre le chapeau sur sa tête===
+[[Image:Chapeau.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+*1 balai à pelouse
+*1 baril de vin
+*1 boîte à pharmacie
+*1 boîte d'allumettes
+*1 boîte de pansements
+*1 croquettes pour chien
+*1 fil et aiguille
+*1 fusée de détresse
+*1 hache de bûcheron
+*1 maillet en fonte
+*1 marteau-pointe
+*1 pioche de mineur
+*1 râteau de plage
+*1 sachet de riz
+*1 tube en acier
++5 points de développement
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+*-15% de santé et -15% d'hygiène.
+
+==Salles fixes==
+
+===Préparer un café chaud===
+[[Image:Cafe.png]]
+
+''(-1 touillette à café, -1 gobelet à café, -1 graine de guarana et -5 sucres)''
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+* 1 café chaud (toutes les stats à 100%) et 5 points de développement
+
+===Ramasser l'œuf géant===
+
+[[Image:Ramasser_un_oeuf_géant.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+
+* 1 maxi œuf sur le plat et 2 points de développement
+* 1 œuf géant et 5 points de développement
+<span style="color:green;"><u>'''Sanctions possibles :'''</u></span>
+
+* -25% de santé
+* -25% de santé ainsi que vos bottes
+
+===Fouiller les automates===
+[[Image:Automates.png]]
+
+''(-1 loupe)''
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+
+* 1 [http://650km.wikia.com/wiki/Objets_de_qu%C3%AAte#Dentier_ab.C3.AEm.C3.A9 dentier abîmé] (objet de quête)
+* 1 à 5 élastiques, 2 à 5 pointes en tôle et 1 à 5 pointes en fer.
+* 1 machette
+* 1 masse
+* 1 petit appeau
+* 1 savon de Marseille
+* 1 touillette à café
+* 1 tube en acier
+
+===Inscription de l'énigme===
+
+====Lire l'inscription====
+
+[[Image:Inscription.png]]
+
+====Tenter la résolution de l'énigme====
+
+[[Image:Enigme.png]]
+
+* 1 bisou de YaPaDeSouci.
+
+'''NB : Il faut avoir cliqué sur l'action Lire l'inscription, puis afficher le code source de la page et chercher la phrase'''
+Vous soufflez sur la poussière qui recouvre à moitié les caractères et pouvez lire : Pour un survivant, l'accoutrement se passe de codes, pour vous en convaincre, rendez-vous à la source. 
+Là, vous aurez une phrase écrite disant qu'il faut seulement être équipé d'un des vêtement d'ours blanc (tenue de Rosiesite). Le vêtement précis varie selon les joueurs, donc vous devez vraiment aller lire ce code source pour savoir lequel fabriquer et porter.
+
+<span style="color:red;">'''Attention !!!!'''</span>
+Il faut regarder le code source à chaque passage car le vêtement change !
+
+===Tenter d'arracher un os===
+
+[[Image:Tenter_d'arracher_un_aos.gif]]
+
+''(-1 marteau)''
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+* 3 balais-brosses et 7 houilles
+* 1 [http://650km.wikia.com/wiki/Objets_de_qu%C3%AAte#Dent_cari.C3.A9e dent cariée] (objet de quête)
+* 1 gobelet à café et 5 houilles
+* 3 marteaux et 9 obsidiennes
+* 2 masses et 9 quartz
+* 4 à 16 os mais -20% de santé
+* 2 pansements et 5 corindons
+* 2 postes à soudure et 5 fers
+
+===Combattre les tomates tueuses===
+
+[[Image:Les_Tomates_Furieuses.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+*1 [http://650km.wikia.com/wiki/Objets_de_qu%C3%AAte#Dent_cari.C3.A9e dent cariée] (objet de la quête) et -95% de santé
+
+<span style="color:green;"><u>'''Sanctions possibles :'''</u></span>
+
+*-30% de santé
+
+===Salle de garde de légionnaire===
+
+[[Image:Insérer_quelque_chose_dans_le_trou.gif]] [[Image:Tirer_sur_une_chainette_au_hasard_casque.gif]] [[Image:Tirer_sur_une_chainette_au_hasard_armure.gif]] [[Image:Tirer_sur_une_chainette_au_hasard_pentallon.gif]] [[Image:Tirer_sur_une_chainette_au_hasard_chausure.gif]] [[Image:Tirer_sur_une_chainette_au_hasard_gauche.gif]] [[Image:Tirer_sur_une_chainette_au_hasard_droite.gif]] [[Image:Tirer_sur_une_chainette_au_hasard_arme.gif]] [[Image:Tirer_sur_une_chainette_au_hasard_bouclier.gif]]
+
+====Insérer quelque chose dans le trou====
+
+[[Image:Insérer_quelque_chose_dans_le_trou.gif]]
+
+<span style="color:green;"><u>'''Sanctions possibles :'''</u></span>
+
+* -10, -50, -100, -150 ou -200 feuilles
+* -10, -50, -100, -150 ou -200 tissus
+* -10, -50, -100, -150 ou -200 tôles
+
+====Tirer sur une chaînette au hasard (casque)====
+
+[[Image:Tirer_sur_une_chainette_au_hasard_casque.gif]]
+
+<span style="color:green;"><u>'''Récompenses possible :'''</u></span>
+
+*1 casque de légionnaire, 10 points de développement
+
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+* -30% de santé
+
+====Tirer sur une chaînette au hasard (armure)====
+
+[[Image:Tirer_sur_une_chainette_au_hasard_armure.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+
+* 1 armure du légionnaire, 10 points de développement
+* 3 fils de fer
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+* -30% de santé
+
+====Tirer sur une chaînette au hasard (pantalon)====
+
+[[Image:Tirer_sur_une_chainette_au_hasard_pentallon.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 ceinturon de légionnaire, 10 points de développement
+*3 fils de fer
+* 1 point de développement
+<span style="color:green;"><u>'''Sanctions possibles'''</u>''' :'''</span>
+
+* -30% de santé
+
+====Tirer sur une chaînette au hasard (chaussures)====
+
+[[Image:Tirer_sur_une_chainette_au_hasard_chausure.gif]]
+
+* 3 fils de fer
+* 1 sandale de légionnaire, 10 points de développement
+
+====Tirer sur une chaînette au hasard (main gauche)====
+
+[[Image:Tirer_sur_une_chainette_au_hasard_gauche.gif]]
+
+* 3 fils de fer
+* 1 poignet de force gauche de légionnaire, 10 points de développement
+
+====Tirer sur une chaînette au hasard (main droite)====
+
+[[Image:Tirer_sur_une_chainette_au_hasard_droite.gif]]
+
+* 1 poignet de force droit de légionnaire, 10 points de développement
+
+====Tirer sur une chaînette au hasard (dague)====
+
+[[Image:Tirer_sur_une_chainette_au_hasard_arme.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles :'''</u></span>
+
+* 3 fils de fer
+* 1 glaive de légionnaire, 10 points de développement
+* 1 point de développement
+
+<span style="color:green;"><u>'''Sanctions possibles :'''</u></span>
+
+* -30% de santé
+
+====Tirer sur une chaînette au hasard (bouclier)====
+
+[[Image:Tirer_sur_une_chainette_au_hasard_bouclier.gif]]
+
+<span style="color:green;"><u>'''Récompenses possibles'''</u>''' :'''</span>
+
+*1 bouclier de légionnaire, 10 points de développement
+*3 fils de fer
+
+===Appeler une fée===
+
+[[Image:Jeter_mes_points_de_dev_dans_la_fontaine.gif]]
+
+''Jeter mes points de dev dans la fontaine''
+
+'''''(Soit X le nombre total de points de développement que vous avez déjà accumulés)'''''
+
+<span style="color:green;"><u>'''Si vous avez totalisé moins de 500 points de développement :'''</u></span>
+
+Vous avez donné aux Dieux ''X'' points de développement ce qui fait de vous une personne de niveau INAMICAL à leurs yeux.
+
+Vous devez jeter encore ''(500 - X)'' points de développement pour accéder au niveau NEUTRE.
+
+<span style="color:green;"><u>'''Si vous avez totalisé entre 500 et 2000 points de développement :'''</u></span>
+
+Vous avez donné aux Dieux ''X'' points de développement ce qui fait de vous une personne de niveau NEUTRE à leurs yeux.
+
+Vous devez jeter encore ''(2000 - X)'' points de développement pour accéder au niveau AMICAL.
+
+<span style="color:green;"><u>'''Si vous avez totalisé entre 2000 et 5000 points de développement :'''</u></span>
+
+Vous avez donné aux Dieux ''X'' points de développement ce qui fait de vous une personne de niveau AMICAL à leurs yeux.
+
+Vous devez jeter encore ''(5000 - X)'' points de développement pour accéder au niveau HONORE.
+
+<span style="color:green;"><u>'''Si vous avez totalisé entre 5000 et 10000 points de développement :'''</u></span>
+
+Vous avez donné aux Dieux ''X'' points de développement ce qui fait de vous une personne de niveau HONORE à leurs yeux.
+
+Vous devez jeter encore ''(5000 - X)'' points de développement pour accéder au niveau REVERE.
+
+*Le niveau '''NEUTRE''' nécessite '''500''' points de développement.
+*Le niveau '''AMICAL''' nécessite '''2 000''' points de développement.
+*Le niveau '''HONORE''' nécessite '''5 000''' points de développement.
+*Le niveau '''REVERE''' nécessite '''10 000''' points de développement.
+
+==Salles Loup-Garou==
+Ces salles et les personnages qui s'y trouvent font partie de la quête [[Méchant loup-garou]].
+
+===Le Survivant===
+Alors que vous pénétrez dans le temple en ruines, vous vous retrouvez face à une foule qui court vers vous… ou plutôt vers la sortie, vous bousculant plusieurs fois au passage. Au milieu du chahut, vous repérez un Survivant qui semble comme figé au milieu de la pièce. En voilà un qui pourra peut-être vous expliquer ce qu'il se passe...
+
+Action : Parler au survivant
+
+[[Image:Survivant.png]] il vous donne une photo dédicacée
+
+===Le Botaniste===
+On rencontre un mystérieux botaniste.... On peut lui parler :
+
+[[Image:Parlerbotaniste.png]]
+
+===Le Sataniste===
+C'est un drôle de type, aussi sombre que cette salle et vous ne savez si vous devez être soulagé ou non de ne pas être tombé sur un monstre quelconque, car de cet homme émane une aura maléfique qui vous glace les sangs.
+
+Action : Parler au drôle de type
+
+[[Image:Sataniste.png]]
+
+===Le Marine===
+Il vous fait vaguement penser à ces militaires de la Marine, des hommes surentraînés, justement...
+Celui-ci a l'air un peu louche, mais vous vous approchez quand même.
+
+[[Image:marine.gif]]
+
+===La Starlette===
+Vous entrez dans la salle et en une seconde, votre regard se fixe sur la robe rose bonbon d’une blonde plutôt plantureuse... Impossible de la louper ça c’est sûr !
+
+Action : Parler à la Starlette
+
+[[Image:Parler_à_la_Starlette.gif]]
+
+===Le Vieux===
+C'est alors que vous remarquez un petit vieux dans un coin de la pièce qui récolte des fruits, avec une difficulté visible. Il a l'air complètement étranger au brouhaha venant des galeries et des couloirs environnants.
+
+Action : Parler au ptit vieux
+
+[[Image:Petitvieux.png]]
+
+===Le Loup-garou===
+De loin déjà, il vous avait semblé entendre des grognements inquiétants, mais là vous pouvez être certain qu'il ne s'agissait pas de votre imagination car vous faites à présent face à une bête monstrueuse, que vous ne pensiez voir que dans les lignes d'un roman fantastique d'une bibliothèque.
+
+[[Image:LoupGarou.gif]]
+[[Catégorie:Ruines]]
+[[Catégorie:Pages à retravailler]]

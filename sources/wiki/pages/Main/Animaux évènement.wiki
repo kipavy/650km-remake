@@ -1,0 +1,545 @@
+Parmi les [[Animaux]] que le joueur peut rencontrer durant le jeu, certains apparaissent seulement lors d'un événement ou dans les ruines. Ces animaux, de par leur rareté, sont généralement un défi à trouver et à vaincre, mais offrent de bonnes récompenses.
+
+
+{{animal|Araignée à 20 pattes|Animaux évènement}} {{animal|Oie avec des dents|Animaux évènement}} {{animal|Renard cyclope|Animaux évènement}} {{animal|Nasique bleu|Animaux évènement}} {{animal|Crocodile cornu|Animaux évènement}} {{animal|PhilouZ|Animaux évènement}} {{animal|Dino sauvage|Animaux évènement}} {{animal|Grand_requin_blanc|Animaux évènement}} {{animal|Pingouin de Nowel|Animaux évènement}} {{animal|Aigle de Nowel|Animaux évènement}} {{animal|Cerf de Nowel|Animaux évènement}} {{animal|Lapin de Nowel|Animaux évènement}} {{animal|Moustique de Nowel|Animaux évènement}} {{animal|Ours de Nowel|Animaux évènement}} {{animal|Panthère de Nowel|Animaux évènement}} {{animal|Python de Nowel|Animaux évènement}} {{animal|Renard de Nowel|Animaux évènement}} {{animal|Le Grinch|Animaux évènement}} {{animal|Lapin Rose|Animaux évènement}} {{animal|Rat agressif|Animaux évènement}} {{animal|Molosse|Animaux évènement}}
+
+==Quêtes==
+{{Ficheanimal evenement
+|nom=Araignée à 20 pattes
+|minattaque=15
+|maxattaque=36
+|minvie=122
+|maxvie=150
+|lieu1=[[Fichier:Chasser_un_animal_bizarre.gif|link=Juan Sebastian devient fou !]]<br>Quête<br>Juan Sebastian devient fou !
+|lieu2=[[Fichier:Chasser_un_animal_bizarre.gif|link=Juan Sebastian devient fou !]]<br>Action<br>Chasser un animal bizarre
+|donne=1 {{objet|Viande|Ressources de base}}, 2 {{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Oie avec des dents
+|minattaque=40
+|maxattaque=40
+|minvie=80
+|maxvie=80
+|lieu1=[[Fichier:Chasser_un_animal_bizarre.gif|link=Juan Sebastian devient fou !]]<br>Quête<br>Juan Sebastian devient fou !
+|lieu2=[[Fichier:Chasser_un_animal_bizarre.gif|link=Juan Sebastian devient fou !]]<br>Action<br>Chasser un animal bizarre
+|donne=5 {{objet|Viande|Ressources de base}}, 5 {{objet|Os|Ressources de base}}, 1 {{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Renard cyclope
+|minattaque=89
+|maxattaque=89
+|minvie=150
+|maxvie=150
+|lieu1=[[Fichier:Chasser_un_animal_bizarre.gif|link=Juan Sebastian devient fou !]]<br>Quête<br>Juan Sebastian devient fou !
+|lieu2=[[Fichier:Chasser_un_animal_bizarre.gif|link=Juan Sebastian devient fou !]]<br>Action<br>Chasser un animal bizarre
+|donne=25 {{objet|Viande|Ressources de base}}, 10 {{objet|Point d'aventure|Points d'aventure}}, 5 {{objet|Flèches|Armes}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Nasique bleu
+|minattaque=85
+|maxattaque=145
+|minvie=200
+|maxvie=200
+|lieu1=[[Fichier:Chasser_un_animal_bizarre.gif|link=Juan Sebastian devient fou !]]<br>Quête<br>Juan Sebastian devient fou !
+|lieu2=[[Fichier:Chasser_un_animal_bizarre.gif|link=Juan Sebastian devient fou !]]<br>Action<br>Chasser un animal bizarre
+|donne=30 {{objet|Viande|Ressources de base}}, 15 {{objet|Point d'aventure|Points d'aventure}}, 5 {{objet|Flèches doum-doum|Armes}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Crocodile cornu
+|minattaque=96
+|maxattaque=156
+|minvie=250
+|maxvie=283
+|lieu1=[[Fichier:Chasser_un_animal_bizarre.gif|link=Juan Sebastian devient fou !]]<br>Quête<br>Juan Sebastian devient fou !
+|lieu2=[[Fichier:Chasser_un_animal_bizarre.gif|link=Juan Sebastian devient fou !]]<br>Action<br>Chasser un animal bizarre
+|donne=100 {{objet|Viande|Ressources de base}}, 50 {{objet|Pièce de cuir|Matières premières}}, 100 {{objet|Os|Ressources de base}}, <br>50 {{objet|Amidon|Matières premières}}, 50 {{objet|Opale|Ressources minérales}}, 1 [[Fichier:59053241-1-.gif|30px|link=Objets_de_quête#Anneau_de_maintien]],<br> 200 {{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=PhilouZ
+|minattaque=100
+|maxattaque=590
+|minvie=20
+|maxvie=120
+|lieu1=[[Fichier:PhilouZ.gif|link=Un chasseur sachant chasser]]<br>Quête<br>Un chasseur sachant chasser
+|lieu2=
+|donne=20 {{objet|Viande|Ressources de base}}, 10 {{objet|Flèches doum-doum|Armes}}, 1 {{objet|Flèches des anciens|Armes}}
+<br>ou<br>
+1 {{objet|Slip d'Angelstar|Vêtements}}, 300 {{objet|Point d'aventure|Points d'aventure}}
+<br>ou<br>
+1 {{objet|Fronde|Armes}}, 1 {{objet|Alcool|Bidouilles de cuisine}}, 1 {{objet|Sucre|Bidouilles de cuisine}}
+<br>ou<br>
+2 {{objet|Pièce de cuir|Matières premières}}, 2 [[Fichier:Cordelette.gif|30px|link=Bidouilles_de_fixation#Cordelette]], 2 [[Fichier:Fil_de_fer.gif|30px|link=Bidouilles_de_fixation#Fil_de_fer]], 2 {{objet|Peau argentée|Matières premières}}
+<br>ou<br>
+1 [[Fichier:Longue vue.gif|30px|link=Objets_de_quête#Longue_vue]], 1 [[Fichier:48763841.gif|30px|link=Artefacts_de_ressource#Scie_à_métaux]]
+<br>ou<br>
+10 {{objet|Tôle|Ressources de base}}, 10 {{objet|Silex|Ressources de base}}
+<br>ou<br>
+1 [[Fichier:Loupe.gif|30px|link=Artefacts_de_ressource#Loupe]], 1 [[Fichier:59381099-1-.gif|30px|link=Armes#Epée_de_l'élu]], 1 [[Fichier:Veste_en_cuir_tanné.gif|30px|link=Vêtements#Vêtements_en_cuir_tanné]]
+<br>ou<br>
+1 [[Fichier:Veste_en_peau_argentée.gif|30px|link=Vêtements#Vêtements_en_peau_argentée]], 1 {{objet|Epée de cérémonie|Armes}}
+<br>ou<br>
+1 [[Fichier:Arc_rudimentaire.gif|30px|link=Armes#Arc_rudimentaire]], 1 [[Fichier:Algues_gluantes.gif|30px|linkObjets_de_quête#Algues_gluantes]]
+<br>ou<br>
+1 [[Fichier:Arc_rudimentaire.gif|30px|link=Armes#Arc_rudimentaire]], 1 [[Fichier:Baume_de_soins_léger.gif|30px|link=Bidouilles_de_santé#Baume_de_soins_léger]]
+<br>ou<br>
+1 {{objet|Pansement|Artefacts de caractéristiques}}, 1 [[Fichier:Baume_de_soins_léger.gif|30px|link=Bidouilles_de_santé#Baume_de_soins_léger]]
+|note=Les récompenses que donne PhilouZ dépendent de l'heure où les joueurs le vainquent
+}}
+
+{{Ficheanimal evenement
+|nom=Grand requin blanc
+|minattaque=100
+|maxattaque=100
+|minvie=109
+|maxvie=117
+|lieu1=[[Fichier:S'approcher_de_la_roche_brillante.gif|link=Le_chemin_du_pirate]]<br>Quête<br>Le chemin du pirate
+|lieu2=[[Fichier:Chasser_le_grand_requin_blanc.gif|link=Le_chemin_du_pirate]]<br>Action<br>Chasser le grand requin blanc
+|donne=900{{objet|Poisson|Ressources de base}}, 1[[Fichier:60397388.gif|30px|link=Objets_de_quête#Bouteille_avec_un_message_dedans]], 100[[Image:61547904.gif|30px|link=Objets de quête#Pointe en os]],  50{{objet|Point d'aventure|Points d'aventure}}
+|note=Rendez-vous sur une case Lagon de [[Mokona]] (A1, B1, C3, E9, G8, G9, H9, I9), pour avoir l'action ''Chasser le grand requin blanc''. L'action apparaît sur l'une des cases Lagon de manière aléatoire une fois par heure.
+}}
+
+{{Ficheanimal evenement
+|nom=Cerf blanc agressif
+|minattaque=27
+|maxattaque=61
+|minvie=146
+|maxvie=150
+|lieu1=[[Fichier:Chimère_en_os.gif|link=Le_chemin_du_pirate]]<br>Quête<br>La chimère d'os
+|lieu2=
+|donne=10{{objet|Pièce de cuir|Matières premières}},  1[[Image:Os_fin.gif|30px|link=Objets de quête#Os fin]],  50{{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Loup blanc agressif
+|minattaque=27
+|maxattaque=60
+|minvie=150
+|maxvie=164
+|lieu1=[[Fichier:Chimère_en_os.gif|link=Le_chemin_du_pirate]]<br>Quête<br>La chimère d'os
+|lieu2=
+|donne=1[[Fichier:41354936.gif|30px|link=Vêtements#Vêtements_en_toile]],  1[[Image:Cage_thoracique.gif|30px|link=Objets de quête#Cage thoracique]],  30{{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Ours blanc agressif
+|minattaque=87
+|maxattaque=90
+|minvie=128
+|maxvie=174
+|lieu1=[[Fichier:Chimère_en_os.gif|link=Le_chemin_du_pirate]]<br>Quête<br>La chimère d'os
+|lieu2=
+|donne=1{{objet|Graisse animale|Matières premières}},  1[[Image:Gros_os_épais.gif|30px|link=Objets de quête#Gros_os_épais]],  80{{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Python blanc agressif
+|minattaque=31
+|maxattaque=50
+|minvie=150
+|maxvie=173
+|lieu1=[[Fichier:Chimère_en_os.gif|link=Le_chemin_du_pirate]]<br>Quête<br>La chimère d'os
+|lieu2=
+|donne=100{{objet|Lierre terrestre|Ressources végétales}},  1[[Image:Queue_en_os.gif|30px|link=Objets de quête#Queue_en_os]],  15{{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Requin blanc agressif
+|minattaque=90
+|maxattaque=95
+|minvie=147
+|maxvie=150
+|lieu1=[[Fichier:Chimère_en_os.gif|link=Le_chemin_du_pirate]]<br>Quête<br>La chimère d'os
+|lieu2=
+|donne=100{{objet|Poisson|Matières premières}},  1[[Image:Gros_os.gif|30px|link=Objets de quête#Gros_os]],  80{{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Tigre blanc agressif
+|minattaque=80
+|maxattaque=137
+|minvie=157
+|maxvie=181
+|lieu1=[[Fichier:Chimère_en_os.gif|link=Le_chemin_du_pirate]]<br>Quête<br>La chimère d'os
+|lieu2=
+|donne=200[[Fichier:Viande.gif|30px|link=Matières_premières#Viande]], 200{{objet|Amidon|Matières premières}}, 6[[Fichier:Appât_pour_carnassiers.gif|30px|link=Appâts#Appât_pour_carnassiers]],<br/> 1[[Image:Os_cassé.gif|30px|link=Objets de quête#Os cassé]],  200{{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Molosse
+|minattaque=var.
+|maxattaque=var.
+|minvie=var.
+|maxvie=var.
+|lieu1=[[Fichier:(niveau_*_10)_PA_contre_1_avis_de_recherche.gif|link=Au voleur !]]<br>Quête<br>Au voleur !
+|lieu2=
+|donne=(niveau x 5)[[Fichier:Viande.gif|30px|link=Matières_premières#Viande]], (niveau x 5)[[Fichier:Os.gif|30px|link=Matières_premières#Os]],<br/>(niveau / 2){{objet|Pièce de cuir|Matières premières}}, 1[[Fichier:Canine_pointue.gif|30px|link=Objets_de_quête#Canine_pointue]]
+|note=Le Molosse possède des statistiques basées sur le niveau du joueur. Il a une attaque de (Niveau  x1.36)+5 et une vie de (Niveau x 1.87)-20. Les récompenses s'adaptent aussi au niveau du joueur.
+}}
+
+{{Ficheanimal evenement
+|nom=Fantôme croquant
+|minattaque=40
+|maxattaque=120
+|minvie=45
+|maxvie=130
+|lieu1=[[Fichier:Ramasser_des_citrouilles.gif|link=La grande fête d'Halloween !]]<br>Quête<br>La grande fête d'Halloween !
+|lieu2=
+|donne=50{{objet|Viande|Ressources de base}}, 10{{objet|Os|Ressources de base}},<br/> 1[[Image:Pelle_a_citruille.gif|30px|link=Objets de quête#Pelle à citrouille]],  10{{objet|Point d'aventure|Points d'aventure}}
+|note=Correspond à l'[[Animaux#Ours brun|ours brun]]
+}}
+
+{{Ficheanimal evenement
+|nom=Fantôme hurlant
+|minattaque=15
+|maxattaque=45
+|minvie=25
+|maxvie=75
+|lieu1=[[Fichier:Ramasser_des_citrouilles.gif|link=La grande fête d'Halloween !]]<br>Quête<br>La grande fête d'Halloween !
+|lieu2=
+|donne=15{{objet|Viande|Ressources de base}}, 3{{objet|Os|Ressources de base}}<br/> 1[[Image:60342002-1-.gif|30px|link=Objets de quête#Râteau à citrouille]],  10{{objet|Point d'aventure|Points d'aventure}}
+|note=Correspond au [[Animaux#Loup|loup]]
+}}
+
+{{Ficheanimal evenement
+|nom=Fantôme flottant
+|minattaque=7
+|maxattaque=22
+|minvie=5
+|maxvie=15
+|lieu1=[[Fichier:Ramasser_des_citrouilles.gif|link=La grande fête d'Halloween !]]<br>Quête<br>La grande fête d'Halloween !
+|lieu2=
+|donne=2{{objet|Viande|Ressources de base}}, 1[[Image:11324297.gif|30px|link=Objets de quête#Gants à citrouilles]]
+|note=Correspond à l'[[Animaux#Aigle|aigle]]
+}}
+
+==Dans les Ruines==
+Animaux exclusifs aux [[Ruines]]
+
+{{Ficheanimal evenement
+|nom=Dino sauvage
+|minattaque=80
+|maxattaque=299
+|minvie=162
+|maxvie=296
+|lieu1=[[Fichier:Entrer_dans_les_ruines.gif|link=Ruines_de_Inaho]]<br>Ruines de Inaho
+|lieu2=[[Fichier:Dinosaure.gif|link=Ruines_de_Inaho#Salle_du_dino_sauvage]]<br>Salle du dino sauvage
+|donne=250 {{objet|Viande|Ressources de base}}, 20 {{objet|Pièce de cuir|Matières premières}}, 300 {{objet|Os|Ressources de base}},<br/> 25 [[Fichier:Cristaux luminescents.gif|30px|link=Matières_premières#Cristaux_luminescents]], 50 {{objet|Point d'aventure|Points d'aventure}}, 20 {{objet|Flèches des anciens|Armes}}
+|note=La [[Juan_Sebastian_devient_fou_!#Récompenses|Lanterne éternelle]] est nécessaire pour rencontrer le Dino sauvage dans les ruines, sans cet objet la Salle du dino sauvage sera vide.
+}}
+
+{{Ficheanimal evenement
+|nom=Rat agressif
+|minattaque=7
+|maxattaque=22
+|minvie=56
+|maxvie=83
+|lieu1=[[Fichier:Entrer_dans_les_ruines.gif|link=Ruines]]<br>Ruines
+|lieu2=
+|donne=5[[Fichier:Os.gif|30px|Matières premières#Os]], 3{{objet|Viande|Ressources de base}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Chien sauvage agressif
+|minattaque=18
+|maxattaque=42
+|minvie=102
+|maxvie=142
+|lieu1=[[Fichier:Entrer_dans_les_ruines.gif|link=Ruines]]<br>Ruines
+|lieu2=
+|donne=30{{objet|Flèches|Armes}}, 10{{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Crocodile agessif
+|minattaque=34
+|maxattaque=86
+|minvie=70
+|maxvie=120
+|lieu1=[[Fichier:Entrer_dans_les_ruines.gif|link=Ruines]]<br>Ruines
+|lieu2=
+|donne=1[[Fichier:Grand_filet_de_pêche.gif|30px|link=Pièges#Grand_filet_de_pêche]], 10{{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Jaguar agressif
+|minattaque=25
+|maxattaque=73
+|minvie=130
+|maxvie=180
+|lieu1=[[Fichier:Entrer_dans_les_ruines.gif|link=Ruines]]<br>Ruines
+|lieu2=
+|donne=1[[Fichier:Hache_de_cérémonie.gif|30px|link=Armes#Hache_de_cérémonie]], 15{{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Lion agressif
+|minattaque=21
+|maxattaque=57
+|minvie=148
+|maxvie=188
+|lieu1=[[Fichier:Entrer_dans_les_ruines.gif|link=Ruines]]<br>Ruines
+|lieu2=
+|donne=1{{objet|Epée de cérémonie|Armes}}, 15{{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Petite araignée agressive
+|minattaque=7
+|maxattaque=37
+|minvie=56
+|maxvie=83
+|lieu1=[[Fichier:Entrer_dans_les_ruines.gif|link=Ruines]]<br>Ruines
+|lieu2=
+|donne=1{{objet|Boîte de pansements|Artefacts de caractéristiques}}, 5{{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+==Îles événementielles==
+Animaux exclusifs aux îles événementielles [[Nowel]] et [[Pasquanea]]
+
+{{Ficheanimal evenement
+|nom=Pingouin de Nowel
+|minattaque=1
+|maxattaque=2
+|minvie=8
+|maxvie=10
+|lieu1=[[Fichier:Ile_Nowel.png|link=Nowel]]<br>île de Nowel
+|lieu2=
+|donne=1{{objet|Sucre d'orge|Objets de quête}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Aigle de Nowel
+|minattaque=15
+|maxattaque=19
+|minvie=25
+|maxvie=30
+|lieu1=[[Fichier:Ile_Nowel.png|link=Nowel]]<br>île de Nowel
+|lieu2=[[Fichier:Montagne_enneigée.png|link=Nowel]]<br>Montagne enneigée
+|donne=1{{objet|Sucre d'orge|Objets de quête}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Cerf de Nowel
+|minattaque=15
+|maxattaque=15
+|minvie=80
+|maxvie=80
+|lieu1=[[Fichier:Ile_Nowel.png|link=Nowel]]<br>île de Nowel
+|lieu2=
+|donne=1{{objet|Sucre d'orge|Objets de quête}}, 20{{objet|Viande|Ressources de base}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Lapin de Nowel
+|minattaque=0
+|maxattaque=1
+|minvie=5
+|maxvie=10
+|lieu1=[[Fichier:Ile_Nowel.png|link=Nowel]]<br>île de Nowel
+|lieu2=
+|donne=5{{objet|Viande|Ressources de base}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Moustique de Nowel
+|minattaque=4
+|maxattaque=5
+|minvie=40
+|maxvie=50
+|lieu1=[[Fichier:Ile_Nowel.png|link=Nowel]]<br>île de Nowel
+|lieu2=
+|donne=(rien)
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Ours de Nowel
+|minattaque=53
+|maxattaque=53
+|minvie=150
+|maxvie=166
+|lieu1=[[Fichier:Ile_Nowel.png|link=Nowel]]<br>île de Nowel
+|lieu2=[[Fichier:Montagne_enneigée.png|link=Nowel]]<br>Montagne enneigée
+|donne=2{{objet|Sucre d'orge|Objets de quête}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Panthère de Nowel
+|minattaque=50
+|maxattaque=50
+|minvie=84
+|maxvie=119
+|lieu1=[[Fichier:Ile_Nowel.png|link=Nowel]]<br>île de Nowel
+|lieu2=[[Fichier:Montagne_enneigée.png|link=Nowel]]<br>Montagne enneigée
+|donne=2{{objet|Sucre d'orge|Objets de quête}}, 2{{objet|Viande|Ressources de base}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Python de Nowel
+|minattaque=50
+|maxattaque=50
+|minvie=67
+|maxvie=69
+|lieu1=[[Fichier:Ile_Nowel.png|link=Nowel]]<br>île de Nowel
+|lieu2=[[Fichier:Colline_enneigée.png|link=Nowel]]<br>Colline enneigée
+|donne=1{{objet|Sucre d'orge|Objets de quête}}, 5{{objet|Viande|Ressources de base}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Renard de Nowel
+|minattaque=18
+|maxattaque=26
+|minvie=20
+|maxvie=22
+|lieu1=[[Fichier:Ile_Nowel.png|link=Nowel]]<br>île de Nowel
+|lieu2=
+|donne=1{{objet|Sucre d'orge|Objets de quête}}
+|note=
+}}
+
+{{Ficheanimal evenement
+|nom=Le Grinch
+|minattaque=32
+|maxattaque=34
+|minvie=75 000
+|maxvie=75 000
+|lieu1=[[Fichier:Ile_Nowel.png|link=Nowel]]<br>île de Nowel
+|lieu2=
+|donne=1{{objet|Grinch|Objets de quête}}
+|note=La position du Grinch sur [[Nowel]] change selon l'heure: 
+de 00h00 à 08h00, en I-5
+de 08h00 à 12h00, en F-3
+de 12h00 à 16h00, en B-5
+de 16h00 à 18h00, il disparaît de l’île Nowel
+de 18h00 à 00h00, en A-9.
+}}
+
+{{Ficheanimal evenement
+|nom=Lapin Rose
+|minattaque=var.
+|maxattaque=var.
+|minvie=40 000
+|maxvie=40 000
+|lieu1=[[Fichier:99892466.gif|link=Pasquanea]]<br>île Pasquanea
+|lieu2=
+|donne=5{{objet|Graisse animale|Matières premières}}, 2{{objet|Pet de lapin|Artefacts de caractéristiques}}, 5{{objet|Amidon|Matières premières}}<br>
+10{{objet|Flèches doum-doum|Armes}} , 5{{objet|Pansement|Artefacts de caractéristiques}}<br>
+5{{objet|Flèches des anciens|Armes}}, 350{{objet|Point d'aventure|Points d'aventure}}, 2[[Fichier:14622004.gif|30px|link=Objets_de_quête#Billes_de_plomb]]<br>
+15{{objet|Flèches|Armes}}, 1{{objet|Lame en fer|Bidouilles d'outillage}}, 20 rose rouge
+|note=L'attaque varie en fonction du niveau du joueur.
+}}
+
+==Variantes secrètes==
+Ces variantes ne sont pas présentées comme telles, mais il s'agit bien d'animaux basiques dont les statistiques sont augmentées le temps d'un événement.
+{{Ficheanimal evenement
+|nom=Calamar Géant
+|minattaque=167
+|maxattaque=167
+|minvie=240
+|maxvie=240
+|lieu1=[[Fichier:Lagon.png|link=Terrains#Lagon]]<br>Lagon
+|lieu2=[[Fichier:Barrière de corail.png|link=Terrains#Barrière de corail]]<br>Barrière de corail
+|donne=100 {{objet|Poisson|Ressources de base}}, 50 {{objet|Viande|Ressources de base}}, 50 {{objet|Point d'aventure|Points d'aventure}}
+|note=
+}}
+
+
+==La chasse aux animaux dangereux==
+===Loup furieux===
+[[Image:38299780-1-.gif]]
+
+Caractéristiques de l'animal :
+* Attaque : 16 - 33
+* Vie : 100
+
+Donne :
+* 30 viandes
+* 1 lame en fer
+* 30 points d'aventure
+
+===Ours furieux===
+[[Image:79840760-1-.gif]]
+
+Caractéristiques de l'animal :
+* Attaque : 28 - 50
+* Vie : 100
+
+Donne :
+* 30 viandes
+* 30 points d'aventure
+* 1 calot en cuir tanné [dans les ruines : 8 pièces de cuir]
+
+===Panthère furieuse===
+[[Image:54852834-1-.gif]]
+
+Caractéristiques de l'animal :
+* Attaque : 50
+* Vie : 100
+
+Donne :
+* 30 viandes
+* 30 points d'aventure
+* 10 flèches doum-doum
+
+===Sanglier furieux===
+[[Image:Sanglier_furieux.gif]]
+
+Caractéristiques de l'animal :
+* Attaque : 20 - 40
+* Vie : 130 - 160
+
+Donne :
+* 500 viandes
+* 1 manuel de survie 5
+* 20 flèches doum-doum
+* 200 points d'aventure
+* 20 flèches des anciens
+* 20 flèches
+* 2 lames en fer
+
+===Tigre furieux===
+[[Image:94437076-1-.gif]]
+
+Caractéristiques de l'animal :
+* Attaque : 40 - 54
+* Vie : 100
+
+Donne :
+* 30 viandes
+* 30 points d'aventure
+* 1 couteau belge [dans les ruines: 8 flèches des anciens + 1 fer de hache]
+
+
+
+[[Catégorie:Bestiaire]]
+[[Catégorie:Pages à retravailler]]
+[[Catégorie:Quêtes]]

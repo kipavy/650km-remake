@@ -1,0 +1,48 @@
+'''Omelette''' est une des quêtes proposés aux joueurs dans [[650km]]. Il s'agit d'une des quêtes permanentes signifiants qu'elle était disponible aux joueurs en tout temps.
+
+==Indices==
+Lorsque la quête devient disponible, ces messages apparaissent sur la page de jeu.
+*''Imaginez un peu la taille de l'omelette que l'on pourrait faire avec ça !''
+*''Quelle est cette étrange fumée noire qui s'élève de la montagne en feu''
+
+D'autres indices apparaissent durant la quête:
+*''Il faut juste faire en sorte que ça ne refroidisse pas...''
+*''On ne sait jamais ce qu'il pourrait se passer sinon...''
+*''Un souci dans son campement ou ailleurs serait si vite arrivé...''
+*''Ne tentez cette quête que si vous êtes courageux, braves et persévérants...''
+
+==Solution==
+{|class="article-table" border="0" cellpadding="1" cellspacing="1"
+|[[image:Ramasser_un_oeuf_géant.gif|center]] 
+|Se rendre sur le {{terrain|Volcan}} à [[Mokona]] (B7) ou, selon la version, sur le {{terrain|Temple des devs}} à [[Namoha]] (E3). Une fois là, faire la nouvelle action "Ramasser un œuf géant".
+
+Dans le temple, pour arriver à la salle de l'Oeuf géant (Salle I4) il faut suivre ce chemin dès l'entrée: Centre, Gauche, Gauche, Droite, Droite, Centre, Centre, Centre, Gauche, Gauche, Centre.
+|-
+|[[Image:Oeuf_géant.gif]]
+|Un Oeuf géant apparait dans l'onglet campement.
+|-
+|
+|Se rendre sur votre campement, où vous pourrez faire la nouvelle action Réchauffer votre oeuf, une fois par jour (à condiation que le feu est allumé)
+|-
+|[[Image:Oeuf_géant_coloré.gif]]
+|Après trois actions "Réchauffer votre oeuf", l'oeuf se colore.
+|-
+|[[Image:Oeuf_de_bébé_dino.gif]]
+|Après deux actions supplémentaire de "Réchauffer votre oeuf" (donc cinq fois en tout), l'oeuf éclot et apparaît le bébé dino.
+|-
+|[[Image:Nourrir_le_bébé_dino_(100_viandes).gif]]
+|Une fois éclot, vous devez nourrir votre bébé dino avec 100 viandes et cela pendant trois jours d'affilés.
+|-
+|[[Image:Petit_dino.gif]]
+|Enfin, le bébé dino grandit et vous obtenez dans votre campement le petit dino, qui permet de récupérer 20 à 150 viandes par jour, sans coût en énergie.
+|-
+|[[Image:omelette geant.gif]]
+|Attention, l'action "Réchauffer votre oeuf" doit se faire sur cinq jour d'affilé, si vous manquez un jour. À la place du Petit dino vous obtiendrez l'omelette
+|}
+
+==Récompenses==
+[[Image:Chasse_avec_le_petit_dino.gif|center]]
+Vous obtenez dans votre campement le Petit dino, qui permet de récupérer 20 à 150 viandes par jour, sans coût en énergie avec la nouvelle action "Chasse avec le petit dino.".
+
+Attention, au bout d'un moment, votre petit dino s'enfuit. Il est tout à fait possible de refaire la quête.
+[[Catégorie:Quêtes]]

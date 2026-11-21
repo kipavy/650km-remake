@@ -1,0 +1,577 @@
+Il y a 64 livres différents répartis en 15 catégories. 
+
+Jusqu'au niveau 10, certains livres sont demandés dans les objectifs. 
+
+On peut généralement les trouver au hasard des déplacements sur l'île, excepté sur les cases maritimes. Certains ne sont trouvables que dans les ruines ou pendant des quêtes.
+
+==Livres d'armes==
+Les livres d'armes permettent de fabriquer des armes et boucliers.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan="6"|Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Fichier:6279546.gif]]1
+|[[Fichier:FrondeN.gif|60px|link=Armes#Fronde]]
+|
+|[[Fichier:83583135.gif|60px|link=Armes#Sagaie]]
+|
+|
+|
+|Au Niveau 3
+|-
+! scope="row" style="text-align:center;" |[[Fichier:1687642.gif]]2
+|
+|[[Fichier:97517575.gif|60px|link=Armes#Hache rudimentaire]]
+|[[Fichier:35352569.gif|60px|link=Armes#Sagaie lourde]]
+|[[Fichier:30270581.gif|60px|link=Armes#Arc rudimentaire]]
+|[[Fichier:52679610.gif|60px|link=Armes#Flèche]]
+|[[Fichier:Coutelas en os.gif|60px|link=Armes#Coutelas en os]]
+|Au Niveau 11
+|-
+! scope="row" style="text-align:center;" |[[Fichier:67859372.gif]]3
+|[[Fichier:25750960.gif|60px|link=Armes#Fronde de chasse]]
+|[[Fichier:53103012.gif|60px|link=Armes#Hache double rudimentaire]]
+|[[Fichier:Lance.gif|60px|link=Armes#Lance]]
+|[[Fichier:93666884.gif|60px|link=Armes#Arc de chasse]]
+|[[Fichier:33251295.gif|60px|link=Armes#Flèche doum-doum]]
+|[[Fichier:86776261.gif|60px|link=Armes#Boomerang en os]]
+|Au Niveau 15
+|-
+! scope="row" style="text-align:center;" |[[Fichier:46768146.gif]]4
+|[[Fichier:95994888.gif|60px|link=Armes#Protection en bois]]
+|[[Fichier:30305631.gif|60px|link=Armes#Epée rudimentaire]]
+|[[Fichier:48620041.gif|60px|link=Armes#Hallebarde]]
+|
+|
+|
+|Au Niveau 20
+|-
+! scope="row" |[[Fichier:50464838.gif]]5
+|[[Fichier:24524364.gif|60px|link=Armes#Bouclier en bois]]
+|[[Fichier:16138789.gif|60px|link=Armes#Javelot]]
+|
+|
+|
+|
+|[[Le chemin du pirate]]
+|}
+
+==Livres d'herbologie==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan="4"|Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:26785514.gif]]1
+|[[Fichier:Anti diarrhée léger.gif|link=Bidouilles de santé#Anti diarrhée léger]]
+|[[Fichier:Anti fièvre léger.gif|link=Bidouilles de santé#Anti fièvre léger]]
+|[[Fichier:Anti rhume léger.gif|link=Bidouilles de santé#Anti rhume léger]]
+|[[Fichier:Baume de soins léger.gif|link=Bidouilles de santé#Baume de soins léger]]
+|Au niveau 11
+|-
+! scope="row" style="text-align:center;" |[[Image:15618783.gif]]2
+|[[Fichier:Anti diarrhée moyen.gif|link=Bidouilles de santé#Anti diarrhée moyen]]
+|[[Fichier:Anti fièvre moyen.gif|link=Bidouilles de santé#Anti fièvre moyen]]
+|[[Fichier:Anti rhume moyen.gif|link=Bidouilles de santé#Anti rhume moyen]]
+|[[Fichier:Baume de soins moyen.gif|link=Bidouilles de santé#Baume de soins moyen]]
+|Au niveau 15
+|-
+! scope="row" style="text-align:center;" |[[Image:51123832.gif]]3
+|[[Fichier:Anti diarrhée fort.gif|link=Bidouilles de santé#Anti diarrhée fort]]
+|[[Fichier:Anti fièvre fort.gif|link=Bidouilles de santé#Anti fièvre fort]]
+|[[Fichier:Anti rhume fort.gif|link=Bidouilles de santé#Anti rhume fort]]
+|[[Fichier:Huile de soins forte.gif|link=Bidouilles de santé#Huile de soins forte]]
+|Au niveau 20
+|-
+! scope="row" style="text-align:center;" |[[Image:'herbologie_4.gif]]4
+|[[Fichier:Anti bronchite léger.gif|link=Bidouilles de santé#Anti bronchite léger]]
+|[[Fichier:Anti angine léger.gif|link=Bidouilles de santé#Anti angine léger]]
+|[[Fichier:Anti asthme léger.gif|link=Bidouilles de santé#Anti asthme léger]]
+|[[Fichier:Anti abcès léger.gif|link=Bidouilles de santé#Anti abcès léger]]
+|Au niveau 25
+|-
+|}
+
+==Livres d'outillage==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan="3"|Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:41031713.gif]]1
+|[[Fichier:Marteau.gif|link=Bidouilles d'outillage#Marteau]]
+|[[Fichier:Machette à bois.gif|link=Bidouilles d'outillage#Machette à bois]]
+|[[Fichier:Machette épaisse.gif|link=Bidouilles d'outillage#Machette épaisse]]
+|Au niveau 15
+|-
+! scope="row" style="text-align:center;" |[[Image:43121834.gif]]2
+|[[Fichier:Masse.gif|link=Bidouilles d'outillage#Masse]]
+|[[Fichier:Hache de bûcheron.gif|link=Bidouilles d'outillage#Hache de bûcheron]]
+|[[Fichier:Pioche de mineur.gif|link=Bidouilles d'outillage#Pioche de mineur]]
+|Au niveau 20
+|-
+! scope="row" style="text-align:center;" |[[Image:58736433.gif]]3
+|[[Fichier:Petite scie à bois.gif|link=Bidouilles d'outillage#Petite scie à bois]]
+|[[Fichier:Râteau de plage.gif|link=Bidouilles d'outillage#Râteau de plage]]
+|[[Fichier:Pelle rudimentaire.gif|link=Bidouilles d'outillage#Pelle rudimentaire]]
+|Au niveau 25
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_d'outillage_4.gif]]4
+|[[Fichier:Atelier de poterie.gif|link=Équipement du campement#Atelier de poterie]]
+|[[Fichier:Outils_de_poterie_en_os.gif|link=Bidouilles d'outillage#Outils de poterie en os]]
+|
+|Au niveau 30
+|-
+! scope="row" style="text-align:center;" |[[Image:99385746.gif]]5
+|[[Fichier:Lunettes de vision prismatique.gif|link=Bidouilles d'outillage#Lunettes de vision prismatique]]
+|[[Fichier:Gros aimant rudimentaire.gif|link=Bidouilles d'outillage#Gros aimant rudimentaire]]
+|[[Fichier:No.png|link=Bidouilles d'outillage#Bâton d'explosif léger]]
+|Au niveau 35
+|-
+! scope="row" style="text-align:center;" |[[Fichier:Outillage6.gif]]6
+|[[Fichier:Monocle de bijoutier.gif|link=Bidouilles d'outillage#Monocle de bijoutier]]
+|[[Fichier:Détecteur de minerai à spectre faible.gif|link=Bidouilles d'outillage#Détecteur de minerai à spectre faible]]
+|[[Fichier:No.png|link=Bidouilles d'outillage#Petit moulin à eau rudimentaire]]
+|Au niveau 40
+|}
+
+==Livres de cuisine==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan="3"|Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:24490393.gif]]1
+|[[Fichier:Sucre.gif|link=Bidouilles de cuisine#Sucre]]
+|[[Fichier:Mortier-pilon.gif|link=Bidouilles de cuisine#Mortier-pilon]]
+|[[Fichier:Pain pita.gif|link=Artefacts de ressource#Pain pita]]
+|Au niveau 15
+|-
+! scope="row" style="text-align:center;" |[[Image:73911472.gif]]2
+|[[Fichier:Tamis.gif|link=Bidouilles de cuisine#Tamis]]
+|[[Fichier:Râpe à légumes.gif|link=Bidouilles de cuisine#Râpe à légumes]]
+|
+|Au niveau 20
+|}
+
+==Livres de métallurgie==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan="6"|Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_de_métallurgie_1.gif]]1
+|[[Fichier:Casserole en tôle.gif|link=Bidouilles de cuisine#Casserole en tôle]]
+|[[Fichier:Plaque de tôle.gif|link=Matières Premières#Plaque de tôle]]
+|[[Fichier:Pointe en tôle.gif|link=Bidouilles d'outillage#Pointe en tôle]]
+|
+|
+|
+|Au niveau 15
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_métallurgie_2.gif]]2
+|[[Fichier:Soufflet.gif|link=Bidouilles de fonderie#Soufflet]]
+|[[Fichier:Enclume.gif|link=Bidouilles de fonderie#Enclume]]
+|[[Fichier:Pointe en fer.gif|link=Bidouilles d'outillage#Pointe en fer]]
+|[[Fichier:Marmite en tôle.gif|link=Bidouilles de cuisine#Marmite en tôle]]
+|[[Fichier:Tube en acier.gif|link=Bidouilles de fonderie#Tube en acier]]
+|[[Fichier:Alambic en tôle.gif|link=Équipement du campement#Alambic en tôle]]
+|Au niveau 20
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_de_métallurgie 3.gif]]3
+|[[Fichier:Engrenage simple.gif|link=Bidouilles mécaniques#Engrenage simple]]
+|[[Fichier:Plaque de fer.gif|link=Matières Premières#Plaque de fer]]
+|[[Fichier:Lame en fer.gif|link=Bidouilles d'outillage#Lame en fer]]
+|[[Fichier:Marmite en fer.gif|link=Bidouilles de cuisine#Marmite en fer]]
+|[[Fichier:Petit fer de masse.gif|link=Bidouilles d'outillage#Petit fer de masse]]
+|
+|Au niveau 25
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_de_métallurgie 4.gif]]4
+|[[Fichier:Engrenage parfait.gif|link=Bidouilles mécaniques#Engrenage parfait]]
+|[[Fichier:Maillon en acier.gif|link=Bidouilles d'outillage#Maillon en acier]]
+|[[Fichier:Chaîne.gif|link=Bidouilles de fonderie#Chaîne]]
+|[[Fichier:Foret.gif|link=Bidouilles d'outillage#Foret]]
+|
+|[[Fichier:Alambic en fer.gif|link=Équipement du campement#Alambic en fer]]
+|Au niveau 30
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_de_métallurgie 4.gif]]5
+|[[Fichier:Fer de hache.gif|link=Bidouilles d'outillage#Fer de hache]]
+|[[Fichier:Fer de pioche.gif|link=Bidouilles d'outillage#Fer de pioche]]
+|
+|
+|[[Fichier:Gros fer de masse.gif|link=Bidouilles d'outillage#Gros fer de masse]]
+|
+|Au niveau 35
+|}
+
+==Livres de zoologie==
+Les livres de zoologie permettent de fabriquer des appâts pour trouver et chasser des [[Animaux|animaux]] précis et de débloquer l'action Appâter.
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan="3"|Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:27059195.gif]]1
+|[[Fichier:Appât de légumes.gif|60px|link=Appâts#Appât de légumes]]
+|
+|
+|Au Niveau 11
+|-
+! scope="row" style="text-align:center;" |[[Image:26230387.gif]]2
+|[[Fichier:Appât de graines.gif|60px|link=Appâts#Appât de graines]]
+|[[Fichier:Appât d'insectes.gif|60px|link=Appâts#Appât d'insectes]]
+|[[Fichier:Appât exotique.gif|60px|link=Appâts#Appât exotique]]
+|Au Niveau 15
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_de_zoologie_3.gif]]3
+|[[Fichier:Appât bouilli.gif|60px|link=Appâts#Appât bouilli]]
+|[[Fichier:Appât d'herbe.gif|60px|link=Appâts#Appât d'herbe]]
+|
+|Au Niveau 20
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_de_zoologie_3.gif]]4
+|[[Fichier:Appât de crustacés.gif|60px|link=Appâts#Appât de crustacés]]
+|[[Fichier:Appât de viande fine.gif|60px|link=Appâts#Appât de viande fine]]
+|
+|Au Niveau 25
+|-
+! scope="row" style="text-align:center;" |[[Image:90160262.gif]]5
+|[[Fichier:Appât de viandes puantes.gif|60px|link=Appâts#Appât de viandes puantes]]
+|[[Fichier:Appât de poissons.gif|60px|link=Appâts#Appât de poissons]]
+|
+|Au Niveau 30
+|-
+! scope="row" style="text-align:center;" |[[Image:20607516.gif]]6
+|[[Fichier:Appât pour carnassiers.gif|60px|link=Appâts#Appât pour carnassiers]]
+|[[Fichier:Appât pour prédateurs.gif|60px|link=Appâts#Appât pour prédateurs]]
+|
+|Au Niveau 35
+|-
+! scope="row" style="text-align:center;" |[[Image:31283112.gif]]7
+|[[Fichier:Appât pour grands carnassiers.gif|60px|link=Appâts#Appât pour grands carnassiers]]
+|
+|
+|Au Niveau 40
+|-
+! scope="row" style="text-align:center;" |[[Image:32473559.gif]]8
+|
+|
+|
+|Au Niveau 45
+|}
+
+==Livres des anciens==
+Il s'agit plus d'un tas de parchemins grossièrement reliés que d'un livre.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan|Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:5781173.gif]]
+|[[Fichier:Lunettes kaléidoscopiques.gif|60px|link=Objets de quête#Lunettes_kaléidoscopiques]]
+|Dans les [[Ruines]]
+|}
+
+==Livres de chasse==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan="2"|Permet de fabriquer
+!|Avec [[#Lives de zoologie|Livre de zoologie]]
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:81488669.gif]]1
+|[[Fichier:Collet.gif|link=Outils#Collet]]
+|[[Fichier:Collet tranchant.gif|link=Outils#Collet tranchant]]
+|[[Fichier:Appâter.gif|link=Appâts]]
+|Au niveau 5
+|-
+! scope="row" style="text-align:center;" |[[Image:50814494.gif]]2
+|[[Fichier:Piège à loup.gif|link=Outils#Piège à loup]]
+|
+|[[Fichier:Appâter.gif|link=Appâts]]
+|Au niveau 11
+|-
+! scope="row" style="text-align:center;" |[[Image:32775542.gif]]3
+|[[Fichier:Piège à loup acéré.gif|link=Outils#Piège à loup acéré]]
+|
+|[[Fichier:Appâter.gif|link=Appâts]]
+|Au niveau 15
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre de chasse 4.gif]]4
+|[[Fichier:Fosse à ours.gif|link=Outils#Fosse à ours]]
+|[[Fichier:Graisse animale.gif|link=Matières Premières#Graisse animale]]
+|[[Fichier:Appâter.gif|link=Appâts]]
+|Au niveau 20
+|-
+! scope="row" style="text-align:center;" |[[Image:11592048.gif]]5
+|
+|
+|[[Fichier:Appâter.gif|link=Appâts]]
+|Au niveau 25
+|-
+! scope="row" style="text-align:center;" |[[Image:1557540.gif]]6
+|
+|
+|[[Fichier:Appâter.gif|link=Appâts]]
+|Au niveau 30
+|}
+
+==Livres de pêche==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan="3"|Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:28139186.gif]]1
+|[[Fichier:Canne à pêche.gif|link=Outils#Canne à pêche.gif]]
+|[[Fichier:Petit filet de pêche.gif|link=Outils#Petit filet de pêche]]
+|
+|Au niveau 6
+|-
+! scope="row" style="text-align:center;" |[[Image:47112683.gif]]2
+|[[Fichier:Lancé de pêche.gif|link=Outils#Lancé de pêche.gif]]
+|[[Fichier:Grand filet de pêche.gif|link=Outils#Grand filet de pêche]]
+|[[Image:Insectes gluants.gif|link=Matières Premières#Insectes gluants]]
+|Au niveau 11
+|-
+! scope="row" style="text-align:center;" |[[Image:34155537.gif]]3
+|[[Fichier:Épuisette.gif|link=Outils#Épuisette]]
+|
+|[[Fichier:Bassin de pisciculture.gif|link=Équipement du campement#Bassin de pisciculture]]
+|Au niveau 15
+|-
+! scope="row" style="text-align:center;" |[[Image:16720511.gif]]4
+|[[Fichier:Barque.gif|link=Outils#Barque]]
+|
+|[[Fichier:Bassin de pisciculture à bac.gif|link=Équipement du campement#Bassin de pisciculture à bac]]
+|Au niveau 20
+|-
+! scope="row" style="text-align:center;" |[[Image:90282627.gif]]5
+|[[Fichier:Harpon.gif|link=Bidouilles de pêche#Harpon]]
+|[[Fichier:Panier de crabes.gif|link=Outils#Panier de crabes]]
+|
+|Au niveau 25
+|-
+|}
+
+==Manuels de couture==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan="2"|Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:Manuel de couture 1.gif]]1
+|[[Fichier:Veste en tissu.gif|link=Vêtements#Vêtements en tissu]]
+|
+|Au niveau 2
+|-
+! scope="row" style="text-align:center;" |[[Image:Manuel de couture 2.gif]]2
+|[[Fichier:Veste en toile.gif|link=Vêtements#Vêtements en toile]]
+|
+|Au niveau 11
+|-
+! scope="row" style="text-align:center;" |[[Image:Manuel de couture 3.gif]]3
+|[[Fichier:Veste en cuir.gif|link=Vêtements#Vêtements en cuir]]
+|[[Fichier:Veste en peau argentée.gif|link=Vêtements#Vêtements en peau argentée]]
+|Au niveau 15
+|-
+! scope="row" style="text-align:center;" |[[Image:Manuel de couture 4.gif]]4
+|[[Fichier:Veste en cuir tanné.gif|link=Vêtements#Vêtements en cuir tanné]]
+|[[Fichier:Veste en peau d'ours blanc.gif|link=Vêtements#Vêtements en peau d'ours blanc]]
+|Au niveau 20
+|-
+! scope="row" style="text-align:center;" |[[Image:Manuel de couture 5.gif]]5
+|[[Fichier:Veste brigandine.gif|link=Vêtements#Vêtements en maille légère]]
+|
+|Au niveau 25
+|-
+|}
+
+==Manuels de survie==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan="5"|Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:10026539.gif]]1
+|[[Fichier:Ficelle.gif|link=Bidouilles de fixation#Ficelle]]
+|[[Fichier:Hameçon.gif|link=Bidouilles de pêche#Hameçon]]
+|
+|
+|
+|Au niveau 4
+|-
+! scope="row" style="text-align:center;" |[[Image:67220898.gif]]2
+|[[Fichier:Fil de fer.gif|link=Bidouilles de fixation#Fil de fer]]
+|[[Fichier:Hameçon-grappin.gif|link=Bidouilles de pêche#Hameçon-grappin]]
+|[[Fichier:Toile imperméable.gif|link=Matières Premières#Toile imperméable]]
+|
+|
+|Au niveau 11
+|-
+! scope="row" style="text-align:center;" |[[Image:68172886.gif]]3
+|[[Fichier:Fil barbelé.gif|link=Bidouilles d'outillage#Fil barbelé]]
+|[[Fichier:Bêche.gif|link=Bidouilles d'outillage#Bêche]]
+|[[Fichier:Pièce de cuir.gif|link=Matières Premières#Pièce de cuir]]
+|[[Fichier:Planches de bois.gif|link=Matières Premières#Planches de bois]]
+|[[Fichier:Graines.gif|link=Matières Premières#Graines]]
+|Au niveau 15
+|-
+! scope="row" style="text-align:center;" |[[Image:46617503.gif]]4
+|[[Fichier:Colle d'os.gif|link=Bidouilles de fixation#Colle d'os]]
+|[[Fichier:Glu.gif|link=Bidouilles de fixation#Glu]]
+|
+|[[Fichier:Élastique.gif|link=Bidouilles de fixation#Élastique]]
+|[[Fichier:Poignée en bois.gif|link=Bidouilles d'outillage#Poignée en bois]]
+|Au niveau 20
+|-
+! scope="row" style="text-align:center;" |[[Image:18859664.gif]]5
+|[[Fichier:Cordelette.gif|link=Bidouilles de fixation#Cordelette]]
+|[[Fichier:Amidon.gif|link=Matières Premières#Amidon]]
+|[[Fichier:Tissu épais.gif|link=Matières Premières#Tissu épais]]
+|
+|
+|En tuant le Sanglier furieux
+|-
+! scope="row" style="text-align:center;" |[[Image:23387425.gif]]6
+|[[Fichier:Bouteille d'huile.gif|link=Bidouilles de cuisine#Bouteille d'huile]]
+|[[Fichier:Outils de jardinage.gif|link=Bidouilles d'outillage#Outils de jardinage]]
+|
+|[[Fichier:Presse à huile.gif|link=Équipement du campement#Presse à huile]]
+|
+|Au niveau 30
+|}
+
+==Livres de poterie==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan="2"|Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:59544999.gif]]
+|[[Fichier:Bouteille en argile séchée.gif|60px|link=Bidouilles de poterie#Bouteille en argile séchée]]
+|[[Fichier:Bouteille en terre cuite.gif|60px|link=Bidouilles de poterie#Bouteille en terre cuite]]
+|[[Le chemin du pirate]]<br/>Étape 5, tourelle Nord uniquement.
+|}
+
+==Livres du forgeron==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan="4"|Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:2337402.gif]]1
+|[[Fichier:Tenailles.gif|link=Bidouilles de fonderie#Tenailles]]
+|[[Fichier:Moule en sable à vert pour enclume.gif|link=Bidouilles de fonderie#Moule en sable à vert pour enclume]]
+|[[Fichier:Forge personnelle.gif|link=Équipement du campement#Forge personnelle]]
+|La [[Campement#Forge personnelle|Forge personnelle]]<br/>nécessite le [[#Livres de métallurgie|Livre de métallurgie 2]]
+|Au niveau 15
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_forgeron_2.gif]]1
+|[[Fichier:Acier.gif|link=Matières Premières#Acier]]
+|[[Fichier:Moule en sable à vert pour lame en fer.gif|link=Bidouilles de fonderie#Moule en sable à vert pour lame en fer]]
+|[[Fichier:Moule en sable à vert pour tube en acier.gif|link=Bidouilles de fonderie#Moule en sable à vert pour tube en acier]]
+|[[Fichier:Moule en sable à vert pour petit fer de masse.gif|link=Bidouilles de fonderie#Moule en sable à vert pour petit fer de masse]]
+|Au niveau 20
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_forgeron_3.gif]]3
+|
+|[[Fichier:Moule en sable à vert pour fer de pioche.gif|link=Bidouilles de fonderie#Moule en sable à vert pour fer de pioche]]
+|[[Fichier:Moule en sable à vert pour fer de hache.gif|link=Bidouilles de fonderie#Moule en sable à vert pour fer de hache]]
+|[[Fichier:Moule en sable à vert pour gros fer de masse.gif|link=Bidouilles de fonderie#Moule en sable à vert pour gros fer de masse]]
+|Au niveau 25
+|-
+! scope="row" style="text-align:center;" |[[Fichier:61153051.gif]]4
+|
+|[[Fichier:Moule en sable à vert pour engrenage parfait.gif|link=Bidouilles de fonderie#Moule en sable à vert pour engrenage parfait]]
+|[[Fichier:Moule en sable à vert pour foret.gif|link=Bidouilles de fonderie#Moule en sable à vert pour foret]]
+|[[Fichier:Moule en sable à vert pour maillon en acier.gif|link=Bidouilles de fonderie#Moule en sable à vert pour maillon en acier]]
+|Au niveau 30
+|-
+|}
+
+==Livres de chimie==
+Permet de reconnaître et de manipuler des [[Ressources chimiques]] et de comprendre le procédé de fermentation.
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!Permet de trouver
+!colspan="2"|Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre de chimie 1.gif]]
+|[[Fichier:Souffre.gif|60px|link=Ressources Chimiques#Souffre]]
+|[[Fichier:Moût dans une marmite en tôle.gif|60px|link=Bidouilles de cuisine#Moût dans une marmite en tôle]]
+|[[Fichier:Alambic en tôle.gif|60px|link=Équipement du campement#Alambic en tôle]]
+|Au niveau 15
+|}
+
+==Livres de minéralogie==
+Permet de reconnaître des minéraux et de comprendre les techniques d'extraction.
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!colspan="4"|Permet de trouver
+!Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_minéralogie_1.gif]]1
+|[[Fichier:Sable à vert.gif|60px|link=Ressources Minérales#Sable à vert]]
+|[[Fichier:Grès.gif|60px|link=Ressources Minérales#Grès]]
+|[[Fichier:Fer.gif|60px|link=Ressources Minérales#Fer]]
+|[[Fichier:Opale.gif|60px|link=Ressources Minérales#Opale]]
+|
+|Au niveau 13
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_minéralogie_2.gif]]2
+|[[Fichier:Houille.gif|60px|link=Ressources Minérales#Houille]]
+|[[Fichier:Magnétite.gif|60px|link=Ressources Minérales#Magnétite]]
+|[[Fichier:Lapis-lazuli.gif|60px|link=Ressources Minérales#Lapis-lazuli]]
+|
+|[[Fichier:Tissu de polissage.gif|60px|link=Bidouilles d'outillage#Tissu de polissage]]
+|Au niveau 20
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_de_minéralogie_3.gif]]3
+|[[Fichier:Quartz.gif|60px|link=Ressources Minérales#Quartz]]
+|[[Fichier:Cuivre.gif|60px|link=Ressources Minérales#Cuivre]]
+|[[Fichier:Citrine.gif|60px|link=Ressources Minérales#Citrine]]
+|
+|
+|Au niveau 25
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_de_minéralogie_4.gif]]4
+|[[Fichier:Plomb.gif|60px|link=Ressources Minérales#Plomb]]
+|[[Fichier:Zinc.gif|60px|link=Ressources Minérales#Zinc]]
+|
+|
+|[[Fichier:Cristaux luminescents.gif|60ox|link=Matières Premières#Cristaux luminescents]]
+|Au niveau 30
+|-
+! scope="row" style="text-align:center;" |[[Image:Livre_de_minéralogie_5.gif]]5
+|[[Fichier:Corindon.gif|60px|link=Ressources Minérales#Corindon]]
+|[[Fichier:Obsidienne.gif|60px|link=Ressources Minérales#Obsidienne]]
+|
+|
+|
+|Au niveau 35
+|}
+
+==Journal des Anciens==
+Permet de lancer le système des [[Réveil des Anciens|Anciens]].
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Livre
+!Permet de fabriquer
+!Se trouve
+|-
+! scope="row" style="text-align:center;" |[[Fichier:Journal des anciens.gif]]
+|[[Fichier:Statue de l'ancien d'Inaho.gif|link=Équipement du campement##Monument d'Inaho]][[Fichier:Statue de l'ancien de Karaho.gif|link=Équipement du campement##Monument de Karaho]][[Fichier:Statue de l'ancien de Melanah.gif|link=Équipement du campement##Monument de Melanah]][[Fichier:Statue de l'ancien de Mokona.gif|link=Équipement du campement##Monument de Mokona]][[Fichier:Statue de l'ancien de Shaolan.gif|link=Équipement du campement##Monument de Shaolan]]
+|Achetable dans l'onglet Dévotion
+|}
+
+==Liens externes==
+* [https://web.archive.org/web/20100109163332/http://forum.650km.com/index.php?topic=42085.0 Forum : Les Livres] (archive)
+[[Catégorie:Livres]]
+[[Catégorie:Aptitude]]

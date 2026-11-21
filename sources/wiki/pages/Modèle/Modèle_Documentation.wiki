@@ -1,0 +1,4 @@
+<noinclude><div style='display:none;'></noinclude><div style='border:1px solid black; margin:1em; margin-top:3em;'><div style='background:#ddd; color:#111; padding:1em; margin:0em;'>'''Documentation de modèle''' <span style='font-size:85%;'>(pour le modèle ci-dessus, parfois caché ou invisible)</span></div><div style='padding:1em; padding-bottom:0em; margin:0em;'>{{Sommaireàdroite}}
+{{{{PAGENAME}}/doc}}
+</div><br style='clear:both;'/><div style='background:#ddd; color:#111; padding:0.5em; margin:0em; font-size:85%; text-align:right;'>Visitez [[Modèle:{{PAGENAME}}/doc]] pour modifier ce texte ! ([[Modèle:Documentation|Comment ça fonctionne]] ?)</div></div><noinclude></div>
+{{documentation}}[[Catégorie:Documentation de modèle| ]]</noinclude>

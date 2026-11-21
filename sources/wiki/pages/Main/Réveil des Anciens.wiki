@@ -1,0 +1,94 @@
+[[File:Cercle_des_Devotions.gif|vignette]]
+Le Réveil des Anciens est un add-on à [[650km]], il permet de débloquer de nouvelles [[Aptitudes]] à travers un système de points Dévotions qui s'accumule en complétant de nouvelles missions et en faisant des offrandes aux Anciens de l'archipel.
+
+Sortie le 28 septembre 2009, cet add-on, longuement annoncé avait pour but d'offrir un nouveau défi aux joueurs expérimentés, en particulier ceux qui avaient atteint le niveau 100.
+
+Il s'agit du premier add-on payant du jeu, disponible à sa sortie pour 500 points boutiques soit 5 euros.
+
+==Le Journal des anciens==
+[[Fichier:Journal des anciens.gif|center]]
+Il était demandé aux joueurs d'acheter le [[Livres#Journal_des_Anciens|Journal des Anciens]] pour lancer l'add-on. Celui-ci était achetable pour 500 points boutiques dans l'onglet Dévotion, un nouveau menu apparus avec la sortie de l'add-on.
+
+En plus de débloquer l'add-on le Journal des anciens, réduisait de 50% tous les objectifs de ressources, de points d'aventure et de chasse pour passer de [[Niveaux|niveau]] (à partir du niveau 11).
+
+
+[[File:Achat_Addon_des_Anciens.jpg|300px|center]]
+
+==Les Anciens==
+Les anciens sont décrit comme des grands sages représentants l'Île sur laquelle, il aurait vécu. Chaque ancien a donc une île d'attache mais aussi un savoir-faire spécifique.
+
+* L'Ancien d'[[Inaho]] représente l'Architecture
+* L'Ancien de [[Karaho]] représente la Médecine
+* L'Ancien de [[Melanah]] représente la Prospection
+* L'Ancien de [[Mokona]] représente la Chasse
+* L'Ancien de [[Shaolan]] représente la Forêt
+
+===Allié et enemis===
+Chaque Ancien a deux allié parmi les quatres autres Anciens et deux ennemis. Ces relations entre eux influençent la mécanique des points dévotions.
+[[Fichier:Ecran Reveil des anciens.jpg|vignette]]
+==Les Offrandes==
+Une fois que le joueur trouve la Statue de l'Ancien sur une des îles parmi [[Inaho]], [[Karaho]], [[Melanah]], [[Mokona]] ou [[Shaolan]], le joueur peut '''Proposer son aide''' à l'ancien que la statue représente.
+
+En se faisant vous recevez une demande d'offrande. Comme pour les missions, il s'agit d'accumuler des ressources ou objets spécifiques pour ensuite les donner, donc sous forme d'offrande, à l'Ancien qui les feront disparaître de l'inventaire du joueur.
+
+Tant que le joueur n'a pas complété l'offrande à l'Ancien, il ne peut pas Proposer son aide à un autre Ancien.
+
+===Points Dévotions===
+Une offrande complétée permet de gagner des points dévotions non seulement avec l'Ancien avec qui a demandé l'offrande mais aussi avec les Anciens alliés de celui-ci. De cette même façon, une offrande complétée enlève des points dévotions aux Anciens ennemis de celui pour qui est l'offrande:
+
+* '''+ 2 points''' de dévotions à votre Ancien ('''+ 5 points''' si vous avez le monument de l'Ancien)
+* '''+ 1 point''' de dévotions aux Anciens alliés
+* '''- 2 points''' de dévotions aux Anciens ennemis
+
+Les points de dévotions d'un Ancien ne peuvent être négatifs.
+
+==Les Monuments==
+Construire le [[Équipement du campement#Monuments|monument d'un Ancien]] dans votre campement permet la nouvelle action '''Faire une prière''' ainsi que d'augmenter à 5 points de dévotions les offrandes à cet Ancien.
+
+
+'''Faire une prière''' à un Ancien coûte 25 points de dévotions et permet d'obtenir une [[Artefacts_spéciaux#Idoles_des_Anciens|Idole]] en relation avec le Monument. L'idole ainsi obtenue vous ajoutera 1 point à la [[Aptitudes#Aptitudes_des_Anciens|nouvelle aptitude]] unique à l'ancien.
+
+==Les Aptitudes des Anciens==
+Maximiser les aptitudes uniques des Anciens est la grande finalité de cet add-on. Celles-ci, comme les autres [[Aptitudes]] offrent d'avantageux bonus aux joueurs.
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Ancien
+!Nom
+!Bonus
+|-
+|[[Fichier:Statue de l'ancien d'Inaho.gif]]'''Inaho'''
+|[[Aptitudes#Génie Logistique|'''Génie Logistique''']]
+|Augmente la solidité des constructions du campement et augmente la durée de conservation des denrées alimentaires
+|-
+|[[Fichier:Statue de l'ancien de Karaho.gif]]'''Karaho'''
+|[[Aptitudes#Main guérisseuse|'''Main guérisseuse''']]
+|Diminue les chances de tomber malade et réduit la durée des maladies, redonne des points de santé lorsque vous faites une sieste, augmente vos chances de trouver des amis survivants, et augmente la quantité de ramassage des coquillages.
+|-
+|[[Fichier:Statue de l'ancien de Melanah.gif]]'''Melanah'''
+|[[Aptitudes#Colonisation|'''Colonisation''']]
+|Augmente la quantité de ramassage de silex, de pierre, de fruits et légumes ainsi que d'os. Augmente également les chances de trouver un artefact civilisé.
+|-
+|[[Fichier:Statue de l'ancien de Mokona.gif]]'''Mokona'''
+|[[Aptitudes#Instinct prédateur|'''Instinct prédateur''']]
+|Augmente la probabilité de réussir à chasser un animal, donne un bonus à la valeur d'attaque, augmente la probabilité de réussir à pêcher un poisson et donne un bonus à la quantité de poisson ramassé.
+|-
+|[[Fichier:Statue de l'ancien de Shaolan.gif]]'''Shaolan'''
+|[[Aptitudes#Symbiose|'''Symbiose''']]
+|Augmente la quantité de ramassage de bois, feuille et pierre, augmente la durée du feu dans le campement ainsi que l'immunité aux maladies, et apporte un bonus aux actions des compétences maîtrise du feu, de la terre et de l'eau.
+|}
+
+==Onglet Dévotion==
+[[Fichier:Ecran Reveil des anciens.jpg|center|400px]]
+Un nouvel onglet Dévotion, apparu dans le menu bannière du site le jour de la sortie de l'add-on, permet aux joueurs de visualiser les points de dévotions possédés ainsi que leur répartition parmi les Anciens.
+
+En survolant la souris sur les différents Anciens encerclés, le joueur a une aperçu de la quantité de points Dévotions de l'ancien (en vert pâle), la quantité de ses alliés (vert foncé) et la quantité de ses ennemis (en rouge).
+
+==Trivia==
+*Les Anciens ne sont pas nommées officiellement mais la communeauté de joueur nommèrent l'Ancien de Shaolan, Whakapapa, et le décrivèrent comme divinité forestière qui se révèle aux guerriers les plus aguerris pour quérir leur aide.
+*Étant le premier add-on payant de 650km, l'annonce eu un retour mitigé de la part des joueurs qui avait peur que le jeu devienennt de plus en plus ciblés aux joueurs prenium mais comprenait le besoin de rendre 650km rentable pour pouvoir le faire évoluer. L'annonce fut aussi une surprise, puisque l'add-on fut annoncé longtemps avant d'être révelé comme payant, laissant croire aux joueurs qu'il serait gratuit.
+
+==Liens externes==
+* [http://forum.650km.com/index.php?topic=46409.msg593086#msg593086 Aide: Réveil des Anciens]
+[[Catégorie:Add-on]]
+[[Catégorie:Aptitude]]
+[[Catégorie:Mécaniques de jeu]]

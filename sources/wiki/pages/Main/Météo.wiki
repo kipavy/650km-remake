@@ -1,0 +1,22 @@
+La météo est une mécanique mise en place durant la version 1 qui a disparu avec la version 2. Malgré, les projets d'[[Omegames]] de remettre en place la météo dans la V2 sous une version améliorée cela n'a pas été fait dût au manque de ressource de la part des dévellopeurs.
+
+==Mécaniques==
+===Version 1===
+Dans la version 1, la météo agit principalement sur la santé du joueur. Dépendamment de la météo, le joueur avait plus de chances d'attrapper une des différentes [[Maladies]].
+Pour éviter de tomber malade durant une mauvaise météo, le joueur pouvait rester dans son [[Campement]] où les équipements et le feu de camps pouvaient protéger des maladies.
+
+===Liste===
+*Pluie
+*Tempête
+*Mousson
+*Sécheresse
+*Tornade
+
+==Visuel==
+<gallery>
+File:Meteo_Pluie.png
+Fichier:Meteo Mousson.gif
+Fichier:Meteo Secheresse.gif
+Fichier:Meteo Tornarde.gif
+</gallery>
+[[Catégorie:Mécaniques de jeu]]

@@ -1,0 +1,6 @@
+;Description
+:Ce modèle permet de faire flotter le sommaire de la page à droite. Cela forcera aussi un sommaire alors qu'il n'est pas normalement censé s'y trouver.
+:À n'utiliser que quand c'est nécessaire.
+;Syntaxe
+:Saisissez <code>{{m|sommaireàdroite}}</code>
+<noinclude>[[Catégorie:Documentation de modèle|{{PAGENAME}}]]</noinclude>

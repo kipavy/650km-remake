@@ -1,0 +1,1274 @@
+Cette page liste les objets exclusifs aux quêtes.
+__TOC__
+==Mon rêve était trop beau==
+Les objets qui apparaissent durant la quête [[Mon rêve était trop beau]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:35732377.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Parchemin usé</h3>
+Ce vieux parchemin a été écrit par Rackham, le pirate à la barbe pourpre.
+|
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"
+| <strong>
+Permet de lire:</strong>
+|-
+|
+ ''Moi Rackham, le pirate à la barbe pourpre, j'ai trouvé MA terre promise.''
+ ''Mon cousin, Brigand le bon Jean, a décidé de devenir le seul héritier de tous mes trésors.''
+ ''Jamais il ne les trouvera !''
+ ''Parti de cette île creusée par les cieux, j'ai trouvé le moyen de lui échapper.''
+ ''Diable merci, le radeau de fortune que j'ai pu fabriquer grâce aux trésors que j'ai trouvé dans les lieux singuliers de cet''
+ archipel, m'a permis de sauver ma carcasse de vieux renard des océans.
+ ''Jamais il ne me trouvera !''
+ ''Peut-être finirai-je mes jours là où ces dauphins m'ont débarqué...''
+ ''Peut-être trouverai-je la force de bâtir un fortin pour protéger mes biens les plus précieux...''
+ ''Brigand le bon Jean et ses sbires trembleront d'avoir voulu me trancher la tête !''
+ ''Jamais ils ne m'auront ! ?''
+ '''Vous trouvez au dos de ce parchemin un plan pour construire un radeau vraiment spécial.'''
+|}
+|{{terrain|Plage}}
+|-
+|[[Image:10.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Enorme fémur creux</h3>
+Ces fémurs mesurent presque 4 mètres et sonnent creux! Mais de quel animal ces os proviennent-ils?
+|Permet de fabriquer:
+[[Image:84086202.gif|30px|link=Objets_de_quête#Radeau creux]]
+|{{terrain|Cimetière}}
+|-
+|[[Image:Pierreponce.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Pierre ponce</h3>
+Il s'agit d'un tas de pierres ponces. Ce sont des pierres de nature volcanique qui flottent sur l'eau.
+|Permet de fabriquer:
+[[Image:84086202.gif|30px|link=Objets_de_quête#Radeau creux]]
+|{{terrain|Désert aride}}
+|-
+|[[Image:Seve.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Sève de cactus</h3>
+De la sève de cactus, assez difficile à se procurer. Elle est extrêmement collante lorsqu'elle est séchée.
+|Permet de fabriquer:
+[[Image:84086202.gif|30px|link=Objets_de_quête#Radeau creux]]
+|{{terrain|Désert aride}}
+|-
+|[[Image:Algues gluantes.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Algues gluantes</h3>
+Ces algues sont humides et gluantes. Elles envahissent les parois des grottes et prolifèrent à grande vitesse lors des moussons.
+|Permet de fabriquer:
+[[Image:84086202.gif|30px|link=Objets_de_quête#Radeau creux]]
+|{{terrain|Grotte humide}}
+|-
+|[[Image:84086202.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Radeau creux</h3>
+Un radeau de fortune. Ça tient comme ça peut, mais ça flotte.
+|
+|Se Fabrique:
+1 [[Image:10.gif|30px|link=Objets_de_quête#Enorme fémur creux]]<br/>
+1[[Image:Pierreponce.gif|30px|link=Objets_de_quête#Pierre ponce]]<br/>
+1[[Image:Seve.gif|30px|link=Objets_de_quête#Sève de cactus]]<br/>
+150[[Image:Algues gluantes.gif|30px|link=Objets_de_quête#Algues gluantes]]
+|-
+|[[Fichier:Gratte-algues.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Gratte-algues</h3>
+Cet objet étrange vous permet de récupérer 2 fois plus d'algues gluantes
+|Usage unique:
+*Ramassage d'algues : +100%
+*Durée : 3 jours
+|Se Fabrique:
+50[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+40[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]<br/>
+1[[Image:Fil barbelé.gif|30px|link=Bidouilles_d'outillage#Fil barbelé]]<br/>
+1[[Image:Petit_filet_de_pêche.gif|30px|link=ièges#Petit_filet_de_pêche]]<br/>
+|-
+|[[Fichier:Gratte-algues parfait.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Gratte-algues parfait</h3>
+Une fois équipé de cet objet, vous ramassez 5 fois plus d'algues à chaque action !
+|Usage unique:
+*Ramassage d'algues : +500%
+*Durée : 30 jours
+|Boutique
+|-
+|}
+
+==Le téléphone rouge==
+Les objets qui apparaissent durant la quête [[Le téléphone rouge]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:10620929.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Câble téléphonique</h3>
+Un câble téléphonique classique et qui semble en parfait état.
+|
+|
+|-
+|[[Image:11833737.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Bloc téléphone</h3>
+Il s'agit d'un outil que tout le monde connait mais il en manque des morceaux. 
+|Parmi les objets à trouver pour monter de niveau
+|Se trouve au hasard en se déplaçant sur [[Shaolan]]
+|-
+|[[Image:29605967.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Combiné</h3>
+Un élément indispensable au téléphone pour pouvoir communiquer avec la personne au bout du fil.
+|Parmi les objets à trouver pour monter de niveau
+|
+|-
+|[[Image:Cadran_de_téléphone.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Cadran de téléphone</h3>
+Pour réparer le téléphone à cadran et qu'il puisse faire du bruit en tournant.
+|
+|
+|-
+|[[Image:38863669.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Annuaire</h3>
+Un annuaire dont les pages sont toutes mouillées et collées les unes aux autres.
+|
+|
+|-
+|[[Image:13634150.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Sèche-cheveux portatif</h3>
+Un appareil avec juste assez de batterie pour sécher les pages de l'annuaire.
+|
+|
+|-
+|}
+
+==Juan Sebastian devient fou !==
+
+Les objets qui apparaissent durant la quête [[Juan Sebastian devient fou !]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:Parchemin_brillant.png]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Parchemin brillant</h3>
+Un parchemin qui brille et scintille.
+|
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"
+| <strong>
+Permet de lire:</strong>
+|-
+|
+ ''J'ai suivi le capitaine dans toutes ses aventures mais là je m'y refuse.''
+ Agdjindan m'a confié que même le second commence à avoir peur de ses réactions, depuis qu'il a trouvé cette lanterne qui ne s'éclaire que dans certaines salles lointaines du vieux temple, il s'enfonce de plus en plus dans un délire malsain. La semaine dernière personne n'a voulu le suivre dans cette salle d'où provenait ce terrible grognement, lui, bien sûr est entré puis est réapparu quelques heures plus tard un sac plein de trésor! Il n'a pas voulu nous montrer ses trouvailles! Il a juste dit « Si vous voulez vous enrichir il vous faudra passer la bête! Celui qui a ce courage peut emprunter la lanterne éternelle ». Personne n'a voulu lui prendre la lanterne, mais moi je l'ai fais à son insu! Pas pour trouver ces trésors inconnus, mais pour éviter qu'il nous force à retourner dans ce lieu maudit de Dieu. J'ai démonté la lanterne en 4 morceaux que j'ai dispersés sur cette île. J'ai jeté un morceau dans les marais, un autre a été dévoré par un animal bizarre, je me suis débarrassé du troisième mais je ne me souviens plus où, et le dernier je l'ai mis en lieu sûr. Le rocher pourpre me sert de lieu de refuge le temps de trouver mieux. Celui qui lira ces mots doit savoir que retrouver cette lanterne vous apportera la richesse et la folie ! Je suis damné et j'accepte mon sort...
+|}
+|{{terrain|Rocher pourpre}}
+|-
+|[[Image:59053241-1-.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Anneau de maintien</h3>
+Un anneau de maintien en métal adapté pour une cage en métal.
+|Permet de fabriquer:
+[[Image:Lampe éternelle.gif|30px|link=Objets_de_quête#Lanterne éternelle]]
+|
+|-
+|[[Image:Cage de lanterne.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Cage de lanterne</h3>
+Une cage de lanterne en métal.
+|Permet de fabriquer:
+[[Image:Lampe éternelle.gif|30px|link=Objets_de_quête#Lanterne éternelle]]
+|{{terrain|Marais}}
+|-
+|[[Image:2855719-1-.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Miroir réfléchissant</h3>
+Un miroir réfléchissant. Calé derrière une lanterne, il permet de concentrer la lumière dans une direction.
+|Permet de fabriquer:
+[[Image:Lampe éternelle.gif|30px|link=Objets_de_quête#Lanterne éternelle]]
+|{{terrain|Pirogue de Haka}}
+|-
+|[[Image:63205663-1-.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Porte flamme</h3>
+Un porte flamme en métal.
+|Permet de fabriquer:
+[[Image:Lampe éternelle.gif|30px|link=Objets_de_quête#Lanterne éternelle]]
+|{{terrain|Rocher pourpre}}
+|-
+|[[Image:Lampe éternelle.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Lanterne éternelle</h3>
+Cette lanterne ne contient pas d'essence ni aucune autre forme de combustible. Pourtant elle semble s'illuminer de temps en temps.
+|Permet de rencontrer le Dinosaure dans les Ruines.
+|Se Fabrique:
+1 [[Image:Cage_de_lanterne.gif|30px|link=Objets_de_quête#Cage_de_lanterne]]<br/>
+1 [[image:59053241-1-.gif|30px|link=Objets_de_quête#Anneau de maintien]]<br/>
+1 [[image:2855719-1-.gif|30px|link=Objets_de_quête#Miroir réfléchissant]]<br/>
+1 [[image:63205663-1-.gif|30px|link=Objets_de_quête#Porte flamme]]
+|}
+
+==Un chasseur sachant chasser==
+Les objets qui apparaissent durant la quête [[Un chasseur sachant chasser]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:Longue_vue.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Longue vue</h3>
+...
+|Permet de récupérer la clef de feu pour conclure la quête [[Le tombeau perdu]]
+|Se récupère en chassant:
+{{animal|PhilouZ|Animaux évènement}}
+|}
+
+==île de Nowel==
+Les objets qui apparaissent sur [[Nowel|l'île de Nowel]] durant la quête exclusive à l'île de [[Nowel#La chasse au Grinch|La chasse au Grinch]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:Fronde à Neige.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Fronde à Neige</h3>
+|Arme nécessaire pour affronter le Grinch
+|
+|-
+|[[Image:Boule_de_neige.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Boule de neige</h3>
+Arme nécessaire pour affronter le Grinch
+|
+|
+|-
+|[[Fichier:Sucre d'orge.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Sucre d'orge</h3>
+|Permet de s'échanger contre des cadeaux à l'[[Nowel#Arbre de Nowel|Arbre de Nowel]]
+|
+|-
+|[[Image:Grinch.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Tête de Grinch</h3>
+Un trophée de chasse unique en son genre...
+|Permet de s'échanger contre un cadeau vert à l'[[Nowel#Arbre de Nowel|Arbre de Nowel]]
+|
+|-
+|}
+
+==La porte bleue==
+
+===Verre kaléidoscopique===
+[[Image:74362282.gif]]
+
+Des verres bien étranges car en regardant à travers, les formes et les couleurs changent.
+
+===Lunettes kaléidoscopiques===
+[[Image:71535233.gif]]
+
+Une paire de lunettes aux verres étranges qui améliorent le champ de vision. (pas besoin de l'équiper pour en bénéficier)
+
+
+===Rubis===
+[[Image:Rubis.gif]]
+
+Un rubis, on dirait un oeil... il y a une encoche en forme de vague.
+
+Échangé au fantôme du pirate de la vieille épave contre une hache de cérémonie après avoir complété les lunettes kaléidoscopiques.
+
+===Rubis inversé===
+[[Image:Rubis inversé.gif]]
+
+Un rubis, on dirait un oeil... il y a une encoche en forme de goutte d'eau.
+
+Échangé au fantôme du pirate de la vieille épave contre une tenue de pirate( pantalon, veste, tricorne et sabre) après avoir complété les lunettes kaléidoscopiques.
+
+===Anno 1486, Le 7 Juillet===
+[[image:Anno_1486,_Le_7_Juillet.gif]]
+
+Un bout de journal de bord déchiré datant du 7 juillet 1486.
+
+ '''Anno 1486, Le 7 Juillet'''
+ ''Cela fait déjà quelques jours que nous sommes arrivés sur cette île et nos relations avec la tribu locale semblent plutôt''
+ cordiales.
+ ''Nous leurs avons offert des cuillères en fer contre des objets locaux qui semblent être ornés de pierres précieuses.''
+ ''Pour notre première nuit dans leur village, le chef a ordonné une fête, non pas en notre honneur, mais en l'honneur "des''
+ âmes volantes"... d'après Agdjindan c'est ainsi qu'ils appellent les fantômes dans cet archipel.
+ ''Le chef m'a raconté que les âmes volantes sortent de leur monde chaque fois que le cercle de la nuit est plein.''
+ ''C'est semble-t-il également le moment où les vivants peuvent visiter leur monde sans craindre d'y rester bloqués.''
+ ''Il semble que l'alcool de messe que nous avons dans nos cales délie enfin les langues de ce peuple si sympathique!''
+ ''Pour la Sainte couronne,''
+ ''Juan Sebastian''
+
+===Anno 1486, Le 12 aout===
+[[image:Anno_1486,_le_12_aout.gif]]
+
+Un bout de journal de bord déchiré datant du 12 aout 1486.
+
+ '''Anno 1486, le 12 aout'''
+ ''Ce soir nous avons entendu des hurlements de terreur provenant de la plage, là où notre navire a accosté.''
+ ''Accompagné de quelques compagnons nous avons traversé la lisière aussi vite que possible. En voyant la fumée s'élevant dans''
+ le ciel nous n'osions comprendre ce qu'il se passait, le El tenebrosso était en train de prendre feu !!
+ ''Après quelques coups de corne d'alerte, tout notre équipage s'affaira à éteindre les flammes mais en vain, le souffle marin''
+ et la puissance du feu nous obligèrent à nous écarter du navire nous laissant ainsi spectateurs de notre impuissance.
+ ''6 matelots de notre équipage ont péri ce soir, nous retrouverons leurs restes et nous les enterrerons avec les honneurs.''
+ ''Pour la sainte couronne''
+ ''Juan sébastian''
+
+===Anno 1486, Le 11 septembre===
+[[image:Anno_1486,_le_11_septembre.gif]]
+
+Un bout de journal de bord déchiré datant du 11 septembre 1486.
+
+ '''Anno 1486, le 11 septembre'''
+ ''Nous tentons désespérément de trouver les ressources suffisantes pour réparer les dégâts du El tenebrosso mais il nous''
+ manque des pièces essentielles difficiles à fabriquer sur place. Avec une petite expédition nous avons parcouru une bonne
+ partie de l'île.
+ ''Nous avons trouvé un bateau échoué, il semble que ces marchands français n'aient pas eu autant de chance que nous, et à la''
+ grâce de Dieu leur navire pourrait posséder les éléments nécessaires. Guiseppe et Fancho sont montés sur le navire pour le
+ fouiller tandis que Manolo, Vincezo et Paolo commencent à préparer notre gîte du soir.
+ ''La fameuse pièce à été trouvée, nous nous en occuperons dès l'aube car cette longue marche sous le soleil nous a épuisés.''
+ ''Cette nuit Guiseppe a eu une sorte de crise d'épilepsie. Complètement livide, les yeux hagards il ne cessait de répéter''
+ qu'il était damné et que seuls les morts pouvaient voir des morts.
+ ''Il se mit à hurler en pointant l'épave du doigt, juste le temps de voir une sorte de brume lumineuse se disperser sur le''
+ pont du navire, puis de me retourner pour assister au décès de mon matelot, le visage déformé par la terreur.
+ ''De retour à notre campement, la pièce a été placée sur le navire, mais la rumeur d'une malédiction s'est vite diffusée''
+ parmi les hommes.
+ ''Je ne sais comment gérer cette situation nouvelle, en espérant que notre seigneur nous vienne en aide pour rentrer au''
+ pays.
+ ''Pour la sainte couronne''
+ ''Juan Sebastian''
+
+===Anno 1486, Le 10 novembre===
+[[image:Anno_1486,_Le_10_novembre.gif]]
+
+Un bout de journal de bord déchiré datant du 10 novembre 1486.
+
+ '''Anno 1486, Le 10 novembre'''
+ ''Mes compagnons ne comprennent pas comment ouvrir cette satanée porte et bien qu'ayant une culture bien supérieure à eux,''
+ je suis tout aussi impuissant devant cette...chose.
+ ''Les indigènes semblent avoir peur de s'en approcher, Pedro dû abattre deux d'entre eux pour forcer les autres à nous guider''
+ dans ce maudit labyrinthe tellement la crainte de ces lieux semble être puissante dans leurs pitoyables croyances
+ primitives!
+ ''La veille j'ai réussi à arracher du corps refroidi de leurs chef de tribu, une sorte de verre de monocle qu'il portait au''
+ cou, sous la menace le vieil homme a indiqué à Agdjindan, notre traducteur, que cet objet permettrais de trouver la clé!
+ ''Comme prévu j'ai porté à la vue ce monocle étrange, et mis à part un flot de couleur chatoyante, je n'ai vu aucune serrure''
+ apparaître! Je vais être obligé de retourner dans ce village pour punir ces sauvages de s'être joué de nous ainsi!
+ ''Pour la Sainte couronne,''
+ ''Juan Sebastian''
+
+===Anno 1487, Le 1er janvier===
+[[image:Anno_1487,_Le_1er_janvier.gif]]
+
+Un bout de journal de bord déchiré datant du 1 janvier 1487.
+
+ '''Anno 1487, Le 1er janvier'''
+ ''5 de mes matelots sont morts cette semaine. Les consignes que je leurs ai données sont difficiles à tenir pour ces hommes''
+ qui viennent de si loin, puis découvrent finalement que leur destin est scellé à cette terre éloignée de notre sainte patrie
+ l'Espagne...
+ ''Carlos Monzo Del Cabra, mon second de cabine ne s'est pas remis de cette maladie qu'il a attrapée après avoir ouvert ce''
+ flacon.
+ ''C'est en crachant ses derniers sangs qu'il a rejoint notre seigneur. A moins que celui-ci ne nous ai abandonnés ici-bas!''
+ ''Les renseignements que nous avons à propos de cette salle sont pourtant clairs, il nous faut ces 2 objets pour l'ouvrir!''
+ Mais la sainte Eglise ne nous accueillera pas en son sein si nous nous donnons la mort...Alors comment trouver ces cristaux?
+ ''Je trouverai le moyen... Dieu m'en est témoin, je finirai par quitter cette île!!''
+ ''Pour la Sainte couronne,''
+ ''Juan Sebastian''
+
+===Anno 1487, Le 22 avril===
+[[image:Anno_1487,_Le_22_avril.gif]]
+
+Un bout de journal de bord déchiré datant du 22 avril 1487
+
+ '''Anno 1487, Le 22 avril'''
+ ''Presque tous mes compagnons sont morts !''
+ ''Atteints de maladies abjectes ils sont passés de vie à trépas en quelques heures, mais leur sacrifice semble avoir porté''
+ ses fruits, j'ai enfin réussi à récupérer ce joyau !
+ ''Il semble coller parfaitement, je n'ai plus qu'à retourner dans ce labyrinthe pour ouvrir cette maudite porte !!!''
+ ''Tout sera à moi !! Rien qu'à moi !''
+ ''Juan Sebastian''
+
+===Anno 1487, Le 29 décembre===
+
+Un bout de journal de bord déchiré datant du 29 décembre 1487
+
+ '''Anno 1487, Le 29 décembre'''
+ ''Une nouvelle année vas bientôt s’achever pour laisser apparaître une nouvelle, peut-être celle de notre libération. ''
+ Le reste de mon équipage ne désespère pas de réparer le navire, mais la tâche est rude, une petite poignée de matelot tente
+ d’effectuer les travaux que notre apprenti batelier à commencé, juste avant de succomber à l’attaque d’une bête sauvage il
+ y a plusieurs mois de cela. 
+ Que mon esprit soit embrumé par la peur du lendemain, il est alors possible que des hallucinations viennent combler la
+ place laissée par ma foi. Je suis persuadé d’avoir vu un démon sortir du donjon, une de ces chimères des mondes oubliés,
+ dont notre archevêque nous comptait les dangers. 
+ Une bête de plusieurs pieds de haut munie d’une corne immense entre les yeux…
+ Je suis sûr que ce démon m’a vu et c’est pour cela que je reste sur mes gardes, crucifix en main et bible sur le cœur en
+ attendant sa futur visite, en espérant que le seigneur ai pitié de ses brebis égarées.
+ Notre apothicaire n’a pas encore réussi à trouver l’application de ces cristaux que nous trouvons de temps en temps dans le
+ vieux temple, mais il continue ses recherches et je ne sais si je dois acquiescer sa requête. Le laisser seul dans cette
+ salle étrange pour travailler sur ces cristaux… je crains pour sa vie, mais il semble porter plus d’intérêt pour ses
+ futures découverte que par la possibilité de partager ses connaissances.
+ Je me méfie tout de même de lui, il pourrait me trahir, voir même signer un pacte avec le démon. 
+ Juan Sebastian
+
+===Anno 1501, Le 2 avril===
+[[image:Anno_1501,_le_2_avril.gif]]
+
+Un bout de journal de bord déchiré datant du 02 avril 1501.
+
+ '''Anno 1501, le 2 avril'''
+ ''Aujourd'hui j'ai décidé de laisser des traces de mon passage sur ces îles en plaçant des messages comme celui-ci dans des''
+ lieux où d'autre gens pourront me lire.
+ ''Ce message s'adresse à vous qui me lisez, sachez que je ne suis pas fou, et que les écrits que vous trouverez un peu''
+ partout auront été laissés ici pour de très bonnes raisons.
+ ''Je ne sais si le reste de mon équipage et moi-même repartirons un jour de ces lieux maudits, mais sachez qu'il existe une''
+ voie !
+ ''Elle apparaît à notre conscience comme n'importe quelle voie romaine mais elle sera tout autant salutaire.''
+ ''C'est en tout cas la réflexion que j'ai pu me faire après les nombreuses recherches que j'ai pu entreprendre depuis toutes''
+ ces années.
+ ''Le peuple de primitifs devrait avoir été décimé par mes soldats, il ne devrait plus vous poser de problème et ne pourra''
+ vous embrumer l'esprit comme il a tenté de le faire avec nous.
+ ''Je sais maintenant ce que je dois chercher!''
+ ''Juan Sebastian''
+
+===Anno 1503, date inconnue===
+[[image:Anno_1503,_date_inconnue.gif]]
+
+Un bout de journal de bord déchiré datant de l'année 1503, le jour n'est pas indiqué.
+
+ '''Anno 1503, date inconnue'''
+ ''Je relis ces pages et je me rends compte du chemin que j'ai parcouru pour arriver à mes fins !''
+ ''Le matelot Ernesto et moi-même sommes les seuls survivants du El tenebroso, vaisseau de la sainte couronne d'Espagne...''
+ Sainte couronne... Je me demande à présent qu'a cette fichue couronne de sainte !!
+ ''La gangrène d'Ernesto aura raison de lui ce soir... De toute évidence les Dieux protecteurs ont décidé de m'épargner,''
+ à moins qu'ils ne me punissent des actes que j'ai pu perpétrer sur cette île, pour enfin découvrir ce secret qui aura coûté
+ tant de vies...
+ ''Durant laquelle de mes vies pourrai-je enfin profiter de mon trésor ?''
+ ''Le parleur m'aura mis devant ce choix impossible à prendre, à moins que le christianisme qui coule dans mes veines''
+ s'estompe autant que mon respect pour la couronne d'Espagne.
+ ''Faudra t-il que j'attende la disparition de ce monde pour faire valoir mon butin et ma place ?''
+ ''Juan Sebastian''
+
+==Le chemin du pirate==
+Les objets qui apparaissent durant la quête [[Le chemin du pirate]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:Message de Rackham.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Message de Rackham</h3>
+Morceau de tissu où vous avez recopié le contenu du texte avec un peu de votre sang.
+|
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"
+| <strong>
+Permet de lire:</strong>
+|-
+|
+ Moi Rackham le pirate à la barbe pourpre ai trouvé mon refuge. Caché aux yeux de tous il ne sera révélé qu'aux partisans de ma cause. Frère pirate, trouve-moi! Nous ferons la peau à ce Brigand le bon Jean de malheur. -R.
+|}
+|Nahoma, F5
+|-
+|[[Image:60397388.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Bouteille avec un message dedans</h3>
+Une bouteille avec un message dedans.
+|
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"
+| <strong>
+Permet de lire:</strong>
+|-
+|
+ Frère pi..te, qu'y a-t-il de pl.s t.is.e pour nous que d'être o..igé de p.rcou..r les terres, ar..es de su.croît... Je dois abs.lu.ment rendre l'ac..s à mon refuge d.g.e de nous, a.nsi je ser.. à l'abri de mon sat.né c..sin. Il n'aura pas mon t.és.., il app.rtient aux P.r..es! Le .ode est .orme., les ..ens d'un pirate lui .ppar.ie..ent jusqu'à ce qu'un a.tre lui p..nne. Sur ce.te .le où le .éser. ..mpe tu devras br.le. là ou est i.scri. notre .a.q.e. Tu tro..eras alors la c.é qui ser...a à .uv.ir mon r.fu.e. Je t'at..nds frè.e! -R.
+
+'''Traduction:'''
+ Frère pirate, qu'y a-t-il de plus triste pour nous que d'être obligé de parcourir les terres, arides de surcroît... Je dois absolument rendre l'accès à mon refuge digne de nous, ainsi je serai à l'abri de mon satané cousin. Il n'aura pas mon trésor, il appartient aux Pirates! Le code est formel, les biens d'un pirate lui appartiennent jusqu'à ce qu'un autre lui prenne. Sur cette île où le désert rampe tu devras brûler là ou est inscrit notre marque. Tu trouveras alors la clé qui servira à ouvrir mon refuge. Je t'attends frère! -R.
+|}
+|
+|-
+|[[Image:61547904.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Pointe en os</h3>
+Une pointe faite en os.
+|
+|
+|-
+|[[Image:14622004.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Billes de plomb</h3>
+Des billes de plomb pas toujours sphériques, multi-usages.
+|
+|
+|-
+|[[Image:Idole_en_jade.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Idole de jade</h3>
+Cette idole est la clé. Là où l'eau coule un peu plus qu'ailleurs, tu trouveras mon refuge.
+|
+|
+|-
+|[[Image:11081290.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Message du grimoire de Rackham</h3>
+Morceau de tissu où vous avez recopié le contenu du texte avec un peu de votre sang.
+|
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"
+| <strong>
+Permet de lire:</strong>
+|-
+|
+ Frère pirate, trouver mon refuge ne sera pas une chose aisée. J'ai parcouru tant de chemin dans cet archipel et placé maints indices pour que tu me trouves. Là où la terre crache du feu sera l'étape pour que l'on se retrouve. En cherchant bien tu trouveras la roche bleue à creuser. Si tu es digne de me rencontrer tu sauras comment ouvrir cette pierre qui me sert de grimoire car un trésor s'y cache. Rejoins-moi frère pirate! -R.
+|}
+|
+|-
+|[[Image:25977390.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Parchemin crasseux de Rackham</h3>
+Ce vieux parchemin crasseux contient des informations sur le refuge de Rackham.
+|
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"
+| <strong>
+Permet de lire:</strong>
+|-
+|
+ Frère pirate, j'ai laissé dans ce coffre ce qu'il te faudra pour survivre à l'étape suivante. J'ai perdu une main il y a quelques mois, dévorée par un terrible requin. Heureusement j'arrive toujours à tenir une bouteille de l'autre main. Retrouve le requin qui m'a mutilé quand je tenais l'indice que j'allais dissimuler dans le coffre. Ces bêtes se dévorant entre elles, cela risque d'être compliqué de trouver le bon, mais un pirate ne se laisse pas décourager par une partie de pêche difficile! Je t'attends frère! -R.
+|}
+|
+|-
+|}
+
+=La chimère en os=
+
+==Pavé==
+[[Image:Pavé.gif]]
+
+Un petit pavé retiré des ruines sur lequel est inscrit une étrange histoire…
+
+ '''pavé'''
+ ''"En mon temps l'armure de chimère était celle donnée au héros.''
+ ''Perdu dans ce petit monde d'autres héros pourront la trouver s'ils cherchent les morceaux qui la composent.''
+ ''Les chimères se dévorant entre elles, il ne sera pas étonnant de trouver des morceaux à la suite d'une chasse victorieuse.''
+ ''Une fois tous les morceaux réunis, tranquille dans son logis, le héros percera le secret de la chimère."''
+ '''Vous pouvez commencer la quête de la chimère d'os. Parcourez l'île et trouvez les 7 morceaux de la chimère.'''
+
+==Corne cassée==
+[[Image:corne cassée.gif]]
+
+Une corne de rhinocéros, enfin je crois… Il y a une marque gravée dessus : "1/7".
+
+==Cage thoracique==
+[[Image:Cage_thoracique.gif]]
+
+La cage thoracique d'un animal inconnu pris dans l'estomac d'un loup blanc. (2/7)
+
+==Gros os épais==
+[[Image:Gros os épais.gif]]
+
+Le gros os épais d'un animal inconnu pris dans l'estomac d'un ours blanc. (3/7)
+
+==Os cassé==
+[[Image:Os_cassé.gif]]
+
+L'os cassé d'un animal inconnu pris dans l'estomac d'un tigre blanc. (4/7)
+
+==Gros os==
+[[Image:Gros os.gif]]
+
+L'os d'un animal inconnu, pris dans l'estomac d'un requin blanc. (5/7)
+
+==Os fin==
+[[Image:Os_fin.gif]]
+
+L'os fin d'un animal inconnu pris dans l'estomac d'un cerf blanc. (6/7)
+
+==Queue en os==
+[[Image:Queue en os.gif]]
+
+Le squelette d'une queue d'un animal inconnu pris dans l'estomac d'un python blanc. (7/7)
+
+==Chimère en os==
+[[Image:Chimère_en_os.gif]]
+
+La reconstitution d'un animal vraiment particulier…
+
+
+==La carte au trésor==
+Les objets qui apparaissent durant la quête [[La carte au trésor]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:45944770.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Vieux parchemin pirate</h3>
+Ce vieux morceau de parchemin usé raconte comment 4 morceaux de cartes perdues mènent à un trésor caché. 
+|
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"
+| <strong>
+Permet de lire:</strong>
+|-
+|
+ ''Ce chien de pirate ne cessera jamais de me poursuivre !''
+ ''Ce satané bois sans soif de Capitaine Crochet-maudit a décidé de s'emparer du magot que nous avons pillé sur les navires hollandais et français ces derniers mois.''
+ ''J'ai décidé de disséminer sur plusieurs îles nombre de nos trésors, chacun d'entre eux est indiqué par une croix sur une carte, comme l'exige le code des pirates.''
+ ''J'ai décidé de disperser aux 4 vents cette carte en 4 morceaux ! Il ne sera possible de trouver notre magot qu'une fois les 4 bouts de cartes réunis.''
+ ''Signé : Le terrible Capitaine Dent-hurlante''
+|}
+Débloque la chance de trouver les quatre Morceau de carte.
+|
+|-
+|[[Image:70174809.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Morceau de carte 1</h3>
+Un morceau de carte en tissu usé. Il s'agit de la partie supérieure gauche de la carte.
+|Permet de fabriquer:
+[[Image:80812319.gif|30px|link=Objets_de_quête#Carte au trésor]]
+|
+|-
+|[[Image:46201555.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Morceau de carte 2</h3>
+Un morceau de carte en tissu usé. Il s'agit de la partie supérieure gauche de la carte.
+|Permet de fabriquer:
+[[Image:80812319.gif|30px|link=Objets_de_quête#Carte au trésor]]
+|
+|-
+|[[Image:12843821.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Morceau de carte 3</h3>
+Un morceau de carte en tissu usé. Il s'agit de la partie supérieure gauche de la carte.
+|Permet de fabriquer:
+[[Image:80812319.gif|30px|link=Objets_de_quête#Carte au trésor]]
+|
+|-
+|[[Image:42062518.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Morceau de carte 4</h3>
+Un morceau de carte en tissu usé. Il s'agit de la partie supérieure gauche de la carte.
+|Permet de fabriquer:
+[[Image:80812319.gif|30px|link=Objets_de_quête#Carte au trésor]]
+|
+|-
+|[[Image:80812319.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Carte au trésor</h3>
+Il s'agit des 4 morceaux de carte de la chasse au trésor réunis en un parchemin.
+|
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed"
+| <strong>
+Permet de lire:</strong>
+|-
+|
+ ''Si vous marchez tout le jour durant, en croisant la dune des 3 cocotiers à votre droite, marchez 100 pas en direction de la brise de l'ouest jusqu'au grand rocher noir.''
+ ''A l'heure où la pleine lune éclaire le ciel, le soleil brillera de mille feux à ses côtés et le coffre masqué à vos yeux  sera révélé dans un éclat doré.''
+ ''Vous êtes sur le point de trouver le coffre aux trésors.''
+|}
+Débloque la chance de trouver le coffre au trésor.
+|Se Fabrique:
+1[[Image:70174809.gif|30px|link=Objets_de_quête#Morceau de carte 1]]<br/>
+1[[Image:46201555.gif|30px|link=Objets_de_quête#Morceau de carte 2]]<br/>
+1[[Image:12843821.gif|30px|link=Objets_de_quête#Morceau de carte 3]]<br/>
+1[[Image:42062518.gif|30px|link=Objets_de_quête#Morceau de carte 4]]
+|-
+|[[Image:No.png]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Coffre au trésor</h3>
+Un coffre au trésor en bois précieux orné de plaques dorées et étincelantes.
+|Offre:
+1 [[image:Boîte de thé.gif|30px|link=Artefacts de caractéristiques#Boîte de thé]]<br/>
+1 [[image:Boomerang en ivoire.gif|30px|link=Armes#Boomerang en ivoire]]<br/>
+1 [[image:Ciseaux de couturier plaqués or.gif|30px|link=Artefacts de ressource#Ciseaux de couturier plaqués or]]
+|
+|}
+
+=Les diapos de vacances=
+
+==Certificat en or==
+[[Image:47001760.gif]]
+
+Ce certificat est marqué un sceau doré. 
+Vous l’avez gagné grâce à votre persévérance au jeu concours « nagez avec les dauphins ».
+
+==Certificat en argent==
+[[Image:Certificat_en_argent.jpg]]
+
+Ce certificat est marqué un sceau argenté. 
+Vous l’avez gagné grâce à votre persévérance au jeu concours « nagez avec les dauphins ».
+
+==Certificat en bronze==
+[[Image:certificat en bronze.gif]]
+
+Ce certificat est marqué un sceau couleur ocre.
+Vous l’avez gagné grâce à votre persévérance au jeu concours « nagez avec les dauphins ».
+
+==Diapos de vacances==
+[[Image:Diapo_de_vacances.gif]]
+
+Une diapositive de vos dernières vacances.
+
+=La clé cruciforme=
+
+==Clé cruciforme==
+[[Image:Clecruciforme.gif]]
+
+Une clé incomplète sans panneton avec un embout torsadé.
+
+==Panneton==
+[[Image:Panneton.gif]]
+
+Ce panneton semble s'emboîter parfaitement avec la clé cruciforme.
+
+
+
+=La lance empoisonnée=
+
+==Gant vert==
+[[Image:4682433.gif]]
+
+Un gant spécialement conçu pour cueillir des champignons vénéneux.
+
+==Parchemin ensanglanté==
+[[Image:8475054.gif]]
+
+Un parchemin ensanglanté avec des inscriptions écrites.
+
+==Parchemin tacheté de rouge==
+[[Image:76669691.gif]]
+
+Un parchemin où est écrit la recette pour fabriquer une lance empoisonnée.
+Echangeable contre 100 points d'aventure à la pirogue d'Haka.
+
+
+==Préparer un café chaud==
+Les objets qui apparaissent durant la quête [[Préparer un café]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:49820044.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Gobelet à café</h3>
+Un gobelet en plastique écrasé par la pression excessive d’un développeur exalté.
+|Permet de fabriquer:
+[[Image:Café_chaud.gif|30px|link=Artefacts_de_caractéristiques#Café_chaud]]
+|Se trouve au hasard en se déplaceant
+|-
+|[[Image:26568686.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Touillette à café</h3>
+Une touillette à café utilisée par Tourix ou un membre de l'équipe de développement au cours des semaines passées.
+|Permet de fabriquer:
+[[Image:Café_chaud.gif|30px|link=Artefacts_de_caractéristiques#Café_chaud]]
+|Se trouve au hasard en se déplaceant
+|-
+|}
+
+=Le parchemin du masque à charbon=
+
+
+==Morceau gauche du parchemin==
+[[Image:Parchemin_gauche.gif]]
+
+La partie gauche d'un parchemin déchiré...
+
+==Morceau droit du parchemin==
+[[Image:Parchemin_droite.gif]]
+
+La partie droite d'un parchemin déchiré...
+
+==Parchemin du masque==
+[[Image:Parchemin_du_masque.gif]]
+
+Ce parchemin est un feuillet du livre des anciens. Il vous permet de fabriquer un nouvel élément très utile.
+
+==Masque à charbon==
+[[Image:3780388.gif]]
+
+Un masque en tissu sur lequel sont accrochés des petits morceaux de charbons. Il permet de filtrer l'air et de mieux respirer.
+
+Fabrication :
+*Parchemin du masque : 1
+*Élastiques : 2
+*Houilles : 5
+*Tissus : 2
+
+==La quête de l'élu légendaire==
+Les objets qui apparaissent durant la quête [[La quête de l'élu légendaire]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:Ocarina_de_l'elu.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Ocarina de l'élu</h3>
+Cet instrument de musique permet d'obtenir des sons mélodieux, comme le chant des oiseaux.
+|Permet de faires les actions suivantes dans la salle de l'ocarina (Ruines d'Inaho)
+[[Fichier:Note_rouge.gif]][[Fichier:Note_vert.gif]][[Fichier:Note_bleue.gif]][[Fichier:Note_jaune.gif]]
+|[[Fichier:Labyrinthe_des_Ruines.png|link=Salles des ruines#Salle de l'élu]]
+|}
+
+==Le tombeau perdu==
+Les objets qui apparaissent durant la quête [[Le tombeau perdu]]
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:Parchemin_verdatre.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Parchemin verdâtre de Brigand</h3>
+Il s’agit du message qui se trouvait dans l’arbre creux.
+|
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong>Permet de lire :</strong>
+|-
+|
+ ''"Pitance de phacochère! Il faut que je retrouve mon cousin. Ce Rackham s'est déjà trop longtemps joué de moi. Depuis près de 4 mois, il arrive à se cacher dans cet archipel. Même après avoir retrouvé son refuge je n'arrive pas à mettre la main sur lui ni sur son trésor. Je suis sûr qu'il se cache derrière cette cascade mais j'ignore comment y entrer à nouveau. Une autre idole à trouver peut-être ? Non ce serait trop facile... Je suis retourné sur cette île marécageuse où je suis sûr de trouver un indice."''
+|}
+|{{terrain|Arbre Creux}}
+|-
+|[[Image:Panneau_en_bois_gravé.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Panneau en bois gravé</h3>
+Un morceau de l'épave pirate sur lequel on peut lire un message de Rackham. 
+|
+{| role="presentation" class="wikitable mw-collapsible mw-collapsed" width="80%"
+| <strong>Permet de lire :</strong>
+|-
+|
+ ''Moi Rackham, le plus grand des pirates je suis obligé de fuir comme un lâche! Brigand, mon satané cousin ne cesse de me poursuivre. Il veut mon trésor mais ne réussira qu'à attirer la malédiction de cet archipel sur lui. L'entrée de mon refuge est gardée jour et nuit. Il m'est impossible d'y accéder par la cascade.''
+ ''Heureusement que j'ai trouvé ce passage secret dans les montagnes. Je prépare ma vengeance... Cette île sera son tombeau.''
+|}
+|{{terrain|Vieille épave}}
+|-
+|[[Image:Gros_amadouvier.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Gros amadouvie</h3>
+Un gros amadouvier qui devrait vous permettre d'allumer une torche.
+|Permet de fabriquer: 
+[[Image:Torche_d'amadou.gif|30px|link=Objets de quête#Torche d'amadou]]
+|{{terrain|Jungle}}
+|-
+|[[Image:Torche_d'amadou.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Torche d'amadou</h3>
+Une torche d'amadou permettant d'émettre une lumière vive. 
+|Permet l'action
+''Poursuivre sur la corniche''
+|Se Fabrique:
+1 [[Image:Gros_amadouvier.gif|30px|link=Objets de quête#Gros amadouvier]]<br/>
+10 [[File:Bois.gif|30px|link=Ressources_de_base#Bois]]Bois<br/>
+5 [[Image:Tissu_épais.gif|30px|link=Matières_premières#Tissu_épais]]Tissu épais<br/>
+1 boîte d’allumettes
+|-
+|[[Image:Boule_de_fer.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Boule de fer</h3>
+Une grosse boule tout en fer.
+|Permet l'action 
+[[Image:Boucher_le_flux_de_lave.gif]]
+|{{terrain|Grotte humide}}
+|-
+|[[Image:Graines_de_griffonia.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Tas de graines de griffonia</h3>
+Un tas de graines de griffonia permettant de soigner les maux de tête.
+|Permet l'action 
+[[Image:Soigner_le_mal_de_tete.gif]]
+|{{terrain|Désert aride}}
+|-
+|[[Image:Pièce d'or.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Pièce d'or</h3>
+Une pièce en or qui brille au soleil.
+|
+|{{terrain|Grotte humide}}
+|-
+|[[File:Clé de feu.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Clé de feu</h3>
+|Permet l'action 
+[[Image:Ouvrir_le_coffre_avec_la_clé_de_feu.gif]]
+|{{terrain|Grotte humide}}
+|-
+|}
+
+== Rouleaux du journal de Rackham ==
+
+===1er rouleau de Rackham===
+
+Le premier rouleau du journal de Rackham.
+
+ J’ai enfin réussi à berner la garde à l’extérieur de mon refuge, la porte de la liberté est enfin franchie.
+ Mon cousin est vraiment stupide de croire que je n’ai pas choisi un endroit où je pourrais avoir une autre issue pour entrer
+ et sortir, tant d’orgueil de sa part ne m’étonne pas !
+ Cet endroit mystérieux, qui répond à l’idole de vieux sage, m’offre aujourd’hui tout ce qu’il me faut pour préparer ma
+ vengeance.
+ Qui pourra résoudre les énigmes que j’ai disséminées sur l’archipel, des pirates avertis m’auraient déjà rejoints…
+ Le Vieux Sage m’a parlé d’une crypte sauvage protégée par un quartz magique qui servait de lieu de sacrifice et d’offrande
+ il y a fort longtemps.
+ Il croit que ce lieu n’est qu’une légende populaire car les nombreuses histoires qui parlent de cette crypte servent à faire
+ peur aux enfants de son peuple, et il n’y a plus de trace de sa réelle existence.
+ La vérité, c’est que j’ai peut-être trouvé le chemin de l’entrée…
+
+===2ème rouleau de Rackham===
+
+Le deuxième rouleau du journal de Rackham.
+
+ Je me suis aventuré au fond de ce puits en pierres bleues, et j’ai trouvé quelque chose d’étonnant !
+ Un deuxième monde s’ouvre à moi et ici je pense pouvoir élaborer mes plans de vengeance tranquillement.
+ J’ai trouvé ici de quoi fabriquer des armes et des munitions, et le lieu semble vraiment paisible.
+ Pas de faune agressive, des fruits jaunes, des eaux bleu azur, une terre riche en ressources.
+ Cela faisait tellement longtemps que je n’avais réussi à m’endormir sans craindre à ma vie.
+ Encore quelques pièces de feu et je remonterai à la surface donner une leçon à ce traître.
+ Je poserai alors mes défenses sur mon fortin et j’attendrai que mon satané cousin me trouve histoire de lui montrer de quel
+ bois je me chauffe !
+ Il m’aura fallu près de 3 semaines pour mener mon plan à terme, je ne pensais pas mettre toute cette énergie !
+ J’ai si hâte de lui montrer la puissance que possèdent mes armes, ce sera là l’aboutissement de ma vengeance.
+
+===3ème rouleau de Rackham===
+
+Le troisième rouleau du journal de Rackham.
+
+ 4 semaines que j’ai quitté la surface et mon cousin semble avoir quitté l’archipel, aurait-il enfin décidé de me laisser
+ tranquille ?
+ Tout cela ressemble à une supercherie, il fallait que je sois sûr qu’on ne me tende pas un piège !
+ J’ai fait le tour de l’île et je n’ai vu ni trace d’homme ni de navire.
+ J’ai parcouru également les îles que je connaissais, et tout semble avoir changé, je dois aller sur l’île sanctuaire pour
+ voir si les indigènes sont toujours là.
+ Mais pour l’heure j’ai décidé de quitter mon fortin et retourner dans ce deuxième monde, là je serais certainement plus en
+ sécurité.
+ Je vais préparer ma retraire définitive dans ce monde aux milles lumières.
+ Une vie se termine pour moi, et une autre commence enfin !
+
+===4ème rouleau de Rackham===
+
+Le quatrième rouleau du journal de Rackham.
+
+ Personne, il n’y a plus âme qui vive sur l’île sanctuaire, mais où sont-ils tous passés ?
+ En revanche j’ai fais une bien inquiétante découverte, la tombe de mon cousin est là, avec celles du reste de son équipage.
+ Je ne verserais aucune larme pour lui, son compte est bon et les richesses qu’il voulait me voler resteront dans mon monde.
+ Tous morts, mais que leurs ai-t-il arrivé ?
+ Tués par ces indigènes pacifiques, je ne peux y croire, mais alors quoi ?
+ Une mutinerie qui aurait dégénérée, soit, mais pourquoi donc ces indigènes auraient enterrés ce pirate dans leur sanctuaire ?
+ Tant de questions et personne pour me répondre.
+ J’ai décidé de fouiller un peu plus ces îles, je trouverai certainement des réponses…
+
+===5ème rouleau de Rackham===
+
+Le cinquième rouleau du journal de Rackham.
+
+ 3.1.15 - 1.7.15 - 4.2.19 – 3.4.21 – 1.2.33 – 1.4.2 – 3.7.3 – 2.7.22 – 1.3.18 – 1.6.25 – 1.4.14 -  4.1.8 – 2.9.11 – 3.6.11 –
+ 4.3.5 – 2.4.10 – 3.1.9 - 3.6.11 – 1.5.14 – 2.4.7
+
+ 1.6.4 – 2.4.14 – 4.6.15 – 2.9.15 – 4.1.10 – 1.5.1 – 1.7.12 – 4.8.14 – 1.5.24 – 3.3.9 – 1.4.2 – 2.6.12 – 4.5.3 – 4.3.14
+
+ 1.5.1 – 1.7.12 – 2.2.4 – 2.2.5- 4.5.12 – 2.1.5 - 4.6.15
+
+ 2.8.11 – 1.1.14 – 6.2.11 – 3.1.7 – 1.1.16, 2.6.10 – 6.6.13 – 2.2.5 – 1.7.11 – 3.4.21, 1.1.6 – 6.3.5 – 6.6.17 – 3.7.3 –
+ 6.2.11 – 4.3.21 – 6.6.25 – 2.4.5 – 6.4.8 – 4.4.2.
+
+Traduction du rouleau numéro 5 :
+
+ L’entrée du sanctuaire ne pourra se montrer qu’aux pirates qui possèdent mille larmes bleues et mille quartz jaunes.
+ Ce riche pirate sera sur le chemin des offrandes et pourra donner ces richesses.
+ Le chemin s’ouvre alors au pirate.
+ Mon refuge cache la porte, la porte ouvre le sanctuaire, la bonne clé se cache dans celui des monstres morts.
+
+===6ème rouleau de Rackham===
+
+[[Image:6eme_rouleau_rackam.gif]]
+
+Le sixième rouleau du journal de Rackham.
+
+ J'ai parcouru toutes les îles encore une fois, mais je ne trouve aucune trace des indigènes
+ à 100 lieux à la ronde.
+ Le vieux sage m'avait confié que son peuple se cache aussi bien que le caméléon et est
+ plus silencieux que le souffle d'une pierre.
+ J'ai eu la bonne idée de retourner dans le monde souterrain pour chercher ce peuple.
+ J'ai entendu de puissants cris de monstres, même ici je ne trouverai la paix...
+ J'ai vu l'ombre d'un animal gigantesque sur le flanc d'une colline,
+ j'ai pris la fuite en espérant qu'il ne me trouvera pas.
+ Peur que ce monstre vienne dans mon monde,
+ j'ai refermé la porte et caché une clé dans la dernière demeure de mon cousin,
+ celui-là ne passera pas.
+ Peut être que je pourrais réfléchir ici, dans le calme de mon fortin...
+ après avoir placé les pièces de feu sur les créneaux.
+
+== clé de feu ==
+
+=Mais où est passée Ginette ?=
+
+==Opinel de Roger==
+
+[[Image:Opinel_roger.gif]]
+
+Un joli opinel avec une belle poignée en acajou avec un message gravé sur la lame : « pour mon Roger rien qu’à moi ».
+
+==Miche de pain dans son torchon==
+
+[[Image:1_miche_de_pain_dans_son_torchon.gif]]
+
+Une miche de pain enveloppée dans un torchon.
+
+
+==saucisson 'Justin Boudou'==
+
+[[Image:Saucisson_\'Justin_Boudou\'.gif]]
+
+Périmé depuis plusieurs années, mais qui semble encore parfaitement comestible.
+
+=Au voleur !=
+
+==Avis de recherche==
+
+[[Image:Avis_de_recherche.gif]]
+
+Ces trois brigands n'ont pas l'air commodes...
+
+ Ce matin, avec des amis survivants, nous nous sommes réunis pour nous lier contre une bande de voleurs qui n'hésite pas à
+ nous attaquer pendant que l'on essaye de sauver notre peau.
+ Il s'agit certainement de hors la loi qui se trouvaient dans l'avion et qui continuent leurs délits ici.
+ De nombreuses ressources et objets ont été volés par ces brigands et nous prions pour trouver un aventurier courageux qui
+ saura nous débarrasser de ces vautours !
+ Attention ! Ils sont armés et très dangereux...
+ Nous autorisons ce courageux aventurier à garder tous les objets qu'il trouvera lors de sa traque
+ Vous devez trouver les trois voleurs qui terrorisent les survivants de cette île.
+
+=Les chicots à Toutou=
+
+==Canine pointue==
+
+[[Image:Canine_pointue.gif]]
+
+Une canine pointue et partiellement brisée. Elle est jaune et sens plutôt mauvais quand on l’approche trop près de son nez.
+
+==Dentier abîmé==
+
+[[Image:Dentier.png]]
+
+Sûrement possédé par quelqu'un de peu soigneux. Peut-être celui d'une grand-mère acariâtre ou d'un pirate des bacs à sable.
+
+==Dent cariée==
+
+
+
+[[Fichier:56028896.gif]]
+
+Une dent noircie et creusée de part en part. En y passant un fil, on pourrait en faire un collier...
+
+==La grande fête d'Halloween !==
+Les objets qui apparaissent durant l'événement du [[La grande fête d'Halloween !]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:Citrouille_normale.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Citrouille normale</h3>
+|Une citrouille banale qui mériterait d'être un peu retravaillée....
+|Valeur : 1 point citrouille
+|
+|-
+|[[Image:Citrouille_brillante.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Citrouille brillante</h3>
+|Cette citrouille est très jolie et fera l'affaire pour Halloween ! 
+|Valeur : 10 points citrouille
+|
+|-
+|[[Image:Citrouille_brillante.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Citrouille parfaite</h3>
+|Cette citrouille est parfaite pour fêter Halloween !
+|Valeur : 100 points citrouille
+|
+|-
+|[[Image:Canine.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Outils très boooh!</h3>
+|Ces outils permettent de retravailler vos citrouilles pour les rendre encore plus belles.
+|
+|
+|-
+|[[Image:Cageot.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Cageot de citrouilles</h3>
+|Un gros cageot de 500 citrouilles normales !
+|Gagne 500 citrouilles normales.
+|
+|-
+|[[Fichier:11324297.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Gants à citrouille</h3>
+|Ces gants maléfiques permettent de récupérer des citrouilles.
+|Solidité : 5
+|En tuant un fantôme volant.
+|-
+|[[Fichier:Pelle_a_citruille.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Pelle à citrouille</h3>
+|Cette pelle maléfique permet de récupérer des citrouilles.
+|Solidité : 15
+|En tuant un fantôme croquant.
+|-
+|[[Fichier:60342002-1-.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Râteau à citrouille</h3>
+|Ce râteau maléfique permet de récupérer des citrouilles.
+|Solidité : 10
+|En tuant un fantôme hurlant.
+|-
+|}
+
+
+==Défi de PhilouZ==
+Les objets qui apparaissent durant la quête [[Défi de PhilouZ]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|
+|width="300px" style="padding:10px; text-align:center;"|<h3>Défi de PhilouZ</h3>
+Une lettre de défi du grand PhilouZ. Il vous attend dans la grotte la plus proche...
+|
+|
+|-
+|}
+
+==Méchant loup-garou==
+Les objets qui apparaissent durant la quête [[Méchant loup-garou]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:Starlette.png]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Photo dédicacée</h3>
+Une blonde plantureuse arborant de grosses lunettes noires. Au dos est écrit : 'J'aime les livres, on peut se culturer beaucoup avec!'
+|Permet de faires l'action suivante dans la salle de la Starlette
+[[Fichier:Parler_à_la_Starlette.gif]]
+|{{Terrain|Temple des devs}}<br/>
+Salle du Survivant
+|-
+|[[Fichier:Mèche_blonde.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Mèche blonde</h3>
+Une belle mèche de cheveux, d'un blond authentique, censée porter bonheur.
+|Permet de faires l'action suivante dans la salle du Petit Vieux
+[[Fichier:Petitvieux.png]]
+|{{Terrain|Temple des devs}}<br/>
+Salle de la Starlette
+|-
+|[[Fichier:Panier_en_osier_fait_main.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Panier en osier fait main</h3>
+Un joli panier en osier, sûrement l'œuvre d'un vannier très doué.
+|Permet de faires l'action suivante dans la salle du Marine
+[[Fichier:Marine.gif]]
+|{{Terrain|Temple des devs}}<br/>
+Salle du Petit Vieux
+|-
+|[[Image:Fiole.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Fiole de sang maudit</h3>
+Une fiole contenant un mélange de votre sang et de celui du drôle de type.
+|Si vous utilisez, vous attrapez une [[Maladies#Infection|Infection]]
+|{{Terrain|Temple des devs}}<br/>
+|-
+|[[Image:Poils.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Poignée de poils</h3>
+Ces poils appartiennent à l'horrible loup qui sévit dans le temple des Devs.
+|
+|{{Terrain|Temple des devs}}<br/>
+Salle du Loup-garou
+|-
+|[[Image:Dentloupgarou.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Dent de loup-garou</h3>
+Une canine affûtée de loup-garou, gravée de trois lettres étranges : JdA.
+|
+|{{Terrain|Temple des devs}}<br/>
+Salle du Loup-garou
+|-
+|}
+
+==Le mariage d'Hina / Quête des papillons==
+Les objets qui apparaissent durant les quêtes [[Le mariage d'Hina]] et [[La quête des papillons]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:Sac_à_papillons.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Sac à papillons</h3>
+Un sac en tissu assez grand pour garder ces jolis papillons intacts...
+|
+|{{terrain|Pirogue de Haka}}
+|-
+|
+|width="300px" style="padding:10px; text-align:center;"|<h3>Grand sac à papillons</h3>
+|
+|Boutique
+|-
+|[[Image:Papillons_blancs.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Papillons blancs</h3>
+De beaux papillons, Haka sera content.
+|
+|
+|-
+|[[Image:Sac_à_papillons_plein.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Sac à papillons plein</h3>
+Le sac est à présent rempli de nombreux papillons blancs.
+|Un Sac à papillons se remplit lorsqu'il contient 1 000 papillons.
+|
+|-
+|
+|width="300px" style="padding:10px; text-align:center;"|<h3>Grand sac à papillons plein</h3>
+Le sac est à présent rempli de nombreux papillons blancs.
+|Un Grand sac à papillons se remplit lorsqu'il contient 2 000 papillons.
+|
+|-
+|
+|width="300px" style="padding:10px; text-align:center;"|<h3>Filet à papillons</h3>
+|Nouvelle action:
+''Attraper des papillons avec un filet''
+Ramasse jusqu'à 500 papillons par action
+|Boutique
+|-
+|[[Image:La_lettre_A_sur_un_bout_de_tissu.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Lettre A sur un bout de tissu</h3>
+Une lettre que les papillons ont tracée sur le mur.
+|
+|
+|-
+|
+|width="300px" style="padding:10px; text-align:center;"|<h3>Lettre C sur un bout de tissu</h3>
+Une lettre que les papillons ont tracée sur le mur.
+|
+|
+|-
+|
+|width="300px" style="padding:10px; text-align:center;"|<h3>Lettre R sur un bout de tissu</h3>
+Une lettre que les papillons ont tracée sur le mur.
+|
+|
+|-
+|
+|width="300px" style="padding:10px; text-align:center;"|<h3>Lettre E sur un bout de tissu</h3>
+Une lettre que les papillons ont tracée sur le mur.
+|
+|
+|-
+|
+|width="300px" style="padding:10px; text-align:center;"|<h3>Lettre H sur un bout de tissu</h3>
+Une lettre que les papillons ont tracée sur le mur.
+|
+|
+|}
+
+==Trophée 650km==
+Les objets qui apparaissent durant l'événement du [[Trophée 650km]]
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Note
+|-
+|[[Image:Voile_Fleur.png]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Voile fleur</h3>
+|
+|L'action "Faire la course" coûte 5 d'énergie au lieu de 10, mais le joueur parcourt moins de kilomètres.
+|{{terrain|Pirogue de Haka}}
+|-
+|[[Image:Voile_Pirate.png]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Voile pirate</h3>
+|
+|L'action "Faire la course" coûte 15 d'énergie au lieu de 10, mais le joueur parcourt plus de kilomètres.
+|{{terrain|Pirogue de Haka}}
+|-
+|
+|}
+=Restant à classer=
+
+
+
+==Parchemin déchiré==
+[[Image:Parchemin_déchiré.gif]]
+
+==Clé de la cale==
+[[Image:Clé_de_la_cale.gif]]
+
+Une clé qui permet d'accéder à la cale.
+
+[[Catégorie:Quêtes]]

@@ -1,0 +1,95 @@
+[[File:Chasse_Aigle.jpg|right|450px]]La chasse d'animaux est une des mécaniques principales du jeu [[650km]]. Le joueur sera souvent amené à rencontrer des [[Animaux]] sauvages qu'ils devront affronter pour ne pas tomber dans le coma ou pour récupérer des ressources précieuses.
+
+La chasse repose sur deux principes: la probabilité de trouver l'animal et la probabilité de l'abattre.
+__TOC__
+{{-}}
+==Rencontrer un animal==
+La chance de rencontrer un animal lorsque le joueur se déplace sur la carte dépend de la caractéristique Chasse du joueur. 
+
+Deux aptitudes permettent d'augmenter cette caractéristique : [[Aptitudes#Chasse|Chasse]] et [[Aptitudes#Secret du chasseur|Secret du chasseur]]. Tant que ces aptitudes ne sont pas développées les chances de rencontrer un animal sont très faibles.
+
+Certaines [[Armes]] et [[:Catégorie:Artefact|Artefacts]] offrent aussi des bonus de Chasse.
+
+===Rencontrer des animaux marins===
+Il est possible de chasser les animaux marins en équipant une arme d'hast ou une arme de jet et en se rendant sur certaines cases Épave Pirate et Vieille Épave de l'île. Elles se trouvent aussi sur la barrière de corail (nécessite d'avoir le bateau).
+
+===Rencontrer un animal en particulier===
+La probabilité de trouver un animal en particulier fait appel à une grande part d'aléatoire, l'autre part étant déterminée par la rareté de l'animal.
+
+==Attaque et Défense==
+Après avoir trouvé un animal, la probabilité de l'abattre fait appel à trois paramètres, l'Attaque, la Défense mais aussi une part aléatoire.
+
+===Attaque===
+Le joueur démarre avec 0 point d'Attaque.
+
+Il y a plusieurs façon d'augmenter:
+*A chaque 10% de Santé, le joueur reçoit un bonus de +1 d'Attaque. Être en pleine forme (100%) offre un bonus de +10.
+*L'aptitude [[Aptitudes#Secret du chasseur|Secret du chasseur]] offre +1 d'Attaque à chaque niveau. Donc +30 au dernier niveau.
+*Les  [[Armes]] (et munitions) permettent d'augementer votre Attaque mais aussi certains [[Vêtements]] et [[Boucliers]]
+
+===Défense===
+Le joueur démarre avec 0 point de Défense.
+
+Il y a plusieurs façon d'augmenter:
+*A chaque 10% de Santé, le joueur reçoit un bonus de +1 de Défense. Être en pleine forme (100%) offre un bonus de +10.
+*Les [[Vêtements]] et [[Boucliers]] permettent d'augementer votre Défense mais aussi certaines [[Armes]]
+
+==Combat==
+
+Lors du combat, vous mettez en concurrence vos valeurs d'attaque, de défense et de vie aux valeurs d'attaque et de vie de l'animal (l'animal n'a pas de défense). Les valeurs d'attaque et de vie de l'animal sortiront aléatoirement ; cependant, ces valeurs ont une valeur minimum et maximum.
+
+Le combat se déroule en 5 rounds (moins si vous ou l'animal meurt).
+
+À chaque round :
+#L'animal vous attaque avec une valeur de puissance aléatoire, son minimum est 1, sa valeur maximum est celle de la valeur d'attaque. Votre bonus de défense réduit la puissance de l'attaque de l'animal, si le résultat est encore positif, vous perdez des points de vie.
+#Vous attaquez l'animal avec une valeur de puissance aléatoire, son minimum est 1, sa valeur maximum est celle de votre valeur d'attaque. Vous blessez l'animal avec un nombre de point égal à cette valeur d'attaque.
+
+Si au bout des 5 rounds, vos attaques ont coûté un nombre de dégâts supérieur aux points de vie de l'animal, vous gagnez l'affrontement. Si vous subissez un nombre de dégâts supérieur à vos points de vie, vous tombez dans le coma.
+
+===Usure de l'équipement===
+Lors de chaque combat, votre [[:Catégorie:Équipement|Équipement]] s'use; en outre, vous perdez éventuellement des munitions.
+
+Les [[Armes]] équippées perdent 1 point de Solidité par Attaque de votre personnage.
+
+Les [[Vêtements]] perdent de 0 à 3 points de solidité par Attaque de l'animal. Il est possible que les vêtements ne s'usent pas pendant un combat.
+
+Si le joueur engage avec un combat avec une arme, un vêtement ou un bouclier avec une Solidité faible (1 par exemple), l'équipement se détruira à coup sûr lors du premier round, cependant, le bonus de l'équipement ne sera pas annulé et restara le même pendant tout le combat.
+
+===Exemple===
+
+Je suis équipé d'une parure complète en tissu et d'une sagaie lourde usée comme pas possible qui va se fracturer pendant le combat (voir le chapitre usure de arme) et j'ai l'aptitude secret du chasseur au maximum.
+
+'''Vous combattez un tigre'''
+*Caractéristiques de l'animal = Attaque : 58 - Vie : 100
+*Vos caractéristiques avant le combat = Attaque : 50 - Défense : 28
+
+'''Round 1'''
+*Coup reçu : L'animal attaque avec une puissance de 3
+*Info : Vous ne subissez aucun dommage, vous avez paré l'attaque
+*Attaque : Votre attaque a coûté 36 point(s) de vie à la bête
+*Info : Votre sagaie lourde a été détruit(e).
+
+'''Round 2'''
+*Coup reçu : L'animal attaque avec une puissance de 49
+*Dégât : Vous perdez 21 point(s) de vie
+*Attaque : Votre attaque a coûté 12 point(s) de vie à la bête
+
+'''Round 3'''
+*Coup reçu : L'animal attaque avec une puissance de 38
+*Dégât : Vous perdez 10 point(s) de vie
+*Attaque : Votre attaque a coûté 44 point(s) de vie à la bête
+
+'''Round 4'''
+*Coup reçu : L'animal attaque avec une puissance de 30
+*Dégât : Vous perdez 2 point(s) de vie
+*Attaque : Votre attaque a coûté 5 point(s) de vie à la bête
+
+'''Round 5'''
+*Coup reçu : L'animal attaque avec une puissance de 53
+*Dégât : Vous perdez 25 point(s) de vie
+*Attaque : Votre attaque a coûté 45 point(s) de vie à la bête
+
+Mes attaques ont coûté 142 points, l'animal n'a que 100 points de vie, je gagne donc l'affrontement.
+
+À l'issue du combat, il me reste 42 points de vie, 34 en attaque et 14 en défense.
+[[Catégorie:Mécaniques de jeu]]

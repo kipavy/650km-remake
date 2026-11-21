@@ -1,0 +1,196 @@
+La liste des Matières Premières.
+
+__TOC__
+==Fabricables==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Pour fabriquer
+!Se débloque avec
+|-
+|[[Image:Toile imperméable.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Toile imperméable</h3>
+Fabrique une toile de tissu cousu très serré.
+|5[[Image:Tissu.gif|30px|link=Ressources de Base#Tissu]]
+5[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]<br/>
+5[[Image:Fil de fer.gif|30px|link=Bidouilles de fixation#Fil de fer]]
+|[[Image:Toit en tôle blindé.gif|30px|link=Équipement_du_campement#Toit en tôle blindé]][[Image:Veste en toile.gif|30px|link=Vêtements#Vêtements en toile]][[Image:Barque.gif|30px|link=Outils#Barque]]
+|[[Fichier:Manuel de survie 2.gif|center|link=Livres#Manuels de survie]][[Livres#Manuels de survie|Manuel de survie 2]]
+|-
+|[[Image:Graines.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Graines</h3>
+Extrait 10 graines à partir de fruits et légumes.
+|10[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]
+10[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]
+|[[Image:Jardin.gif|30px|link=Équipement_du_campement#Jardin]][[Image:Jardin botanique.gif|30px|link=Équipement_du_campement#Jardin botanique]][[Image:Potager.gif|30px|link=Équipement_du_campement#Potager]][[Image:Appât d'herbe.gif|30px|link=Appâts#Appât d'herbe]][[Image:Appât de graines.gif|30px|link=Appâts#Appât de graines]][[Image:Appât exotique.gif|30px|link=Appâts#Appât exotique]]
+|[[Fichier:Manuel de survie 3.gif|center|link=Livres#Manuels de survie]][[Livres#Manuels de survie|Manuel de survie 3]]
+|-
+|[[Image:Pièce de cuir.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Pièce de cuir</h3>
+Récupérée sur la peau des animaux.
+|10[[Image:Viande.gif|30px|link=Ressources de Base#Viande]]
+10[[Image:Silex.gif|30px|link=Ressources de Base#Silex]]<br/>
+10[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]
+|[[Fichier:Garde-manger hermétique.gif|30px|link=Équipement du campement#Garde-manger hermétique]][[Image:Veste_en_cuir.gif|30px|link=Vêtements#Vêtements en cuir]][[Image:Veste_en_cuir tanné.gif|30px|link=Vêtements#Vêtements en cuir tanné]][[Image:Veste en peau d'ours blanc.gif|30px|link=Vêtements#Vêtements en peau d'ours blanc]][[Image:No.png |30px|link=Bidouilles d'outillage#Bâton d'explosif léger]][[Image:Soufflet.gif|30px|link=Bidouilles de fonderie#Soufflet]]
+|[[Fichier:Manuel de survie 3.gif|center|link=Livres#Manuels de survie]][[Livres#Manuels de survie|Manuel de survie 3]]
+|-
+|[[Image:Planches de bois.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Planches de bois</h3>
+Un assemblage de planches de bois brut.
+|20[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]
+5[[Image:Colle d'os.gif|30px|link=Bidouilles de fixation#Colle d'os]]
+|[[Fichier:Gros aimant rudimentaire.gif|30px|link=Bidouilles d'outillage#Gros aimant rudimentaire]][[Fichier:Protection en bois.gif|30px|link=Bouclier#Protection en bois]]
+|[[Fichier:Manuel de survie 3.gif|center|link=Livres#Manuels de survie]][[Livres#Manuels de survie|Manuel de survie 3]]
+|-
+|[[Image:Amidon.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Amidon</h3>
+L'amidon végétal possède des propriétés extrêmement variées.
+|50[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]
+1[[Image:Casserole en tôle.gif|30px|link=Bidouilles de cuisine#Casserole en tôle]]<br/>
+''Lot de 5''
+|[[Image:Cordelette.gif|30px|link=Bidouilles de fixation#Cordelette]][[Image:Bouclier en bois.gif|30px|link=Boucliers#Bouclier en bois]]
+|[[Fichier:Manuel de survie 5.gif|center|link=Livres#Manuels de survie]][[Livres#Manuels de survie|Manuel de survie 5]]
+|-
+|[[Image:Tissu épais.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Tissu épais</h3>
+Du tissu, de la ficelle et un peu d'amidon pour renforcer le tout.
+|4[[Image:Tissu.gif|30px|link=Matières Premières#Tissu]]
+1[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]<br/>
+4[[Image:Amidon.gif|30px|link=Matières Premières#Amidon]]
+|[[Image:Tissu de polissage.gif|30px|link=Bidouilles d'outillage#Tissu de polissage]][[Image:Tenailles.gif|30px|link=Bidouilles de fonderie#Tenailles]]
+|[[Fichier:Manuel de survie 5.gif|center|link=Livres#Manuels de survie]][[Livres#Manuels de survie|Manuel de survie 5]]
+|-
+|[[Image:Brique.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Brique</h3>
+Un élément solide fait à base d’argile et d’eau. Utilisé depuis des siècles dans la construction.
+|10[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]
+50[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+''Lot de 5''
+|[[Fichier:Abri en brique.gif|30px|link=Équipement du campement#Abri en brique]][[Fichier:Parapet en brique.gif|30px|link=Équipement du campement#Parapet en brique]][[Fichier:Mur en brique.gif|30px|link=Équipement du campement#Mur en brique]][[Fichier:Douche en brique.gif|30px|link=Équipement du campement#Douche en brique]][[Fichier:Récupérateur d'eau en brique.gif|30px|link=Équipement du campement#Récupérateur d'eau en brique]][[Fichier:Toit en tuile.gif|30px|link=Équipement du campement#Toit en tuile]]
+|[[Fichier:Atelier de poterie.gif|center|link=Équipement du campement#Atelier de poterie]]
+|-
+|[[Image:Graisse animale.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Graisse animale</h3>
+Il s'agit de graisse récupérée sous la peau de certains animaux.
+|5[[Image:Viande.gif|30px|link=Ressources de Base#Viande]]
+1[[Image:Casserole en tôle.gif|30px|link=Bidouilles de cuisine#Casserole en tôle]]<br/>
+1[[Image:Coutelas en os.gif|30px|link=Armes#Coutelas en os]]<br/>
+''Lot de 5''
+|[[Image:Insectes gluants.gif|30px|link=Matières Premières#Insectes gluants]][[Image:Appât bouilli.gif|30px|link=Appâts#Appât bouilli]][[Image:Appât de graines.gif|30px|link=Appâts#Appât de graines]][[Image:Appât de légumes.gif|30px|link=Appâts#Appât de légumes]][[Image:Appât de viande fine.gif|30px|link=Appâts#Appât de viande fine]][[Image:Appât de viandes puantes.gif|30px|link=Appâts#Appât de viandes puantes]][[Image:Appât pour carnassiers.gif|30px|link=Appâts#Appât pour carnassiers]][[Image:Appât pour grands carnassiers.gif|30px|link=Appâts#Appât pour grands carnassiers]][[Image:Appât pour prédateurs.gif|30px|link=Appâts#Appât pour prédateurs]]
+|[[Fichier:Livre du chasseur 4.gif|center|link=Livres#Livres du chasseur]][[Livres#Livres du chasseur|Livre du chasseur 4]]
+|-
+|[[Image:Insectes gluants.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Insectes gluants</h3>
+Il s'agit d'un piège gluant et odorant qui colle les insectes s'en approchant.
+|10[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]
+1[[Image:Graisse animale.gif|30px|link=Matières Premières#Graisse animale]]<br/>
+1[[Image:Lingette parfumée.gif|30px|link=Artefacts de caractéristiques#Lingette parfumée]]
+|[[Image:Appât d'insectes.gif|30px|link=Appâts#Appât d'insectes]][[Image:Appât exotique.gif|30px|link=Appâts#Appât exotique]]
+|[[Fichier:Livre de pêche 2.gif|center|link=Livres#Livres de pêche]][[Livres#Livres de pêche|Livre de pêche 2]]
+|-
+|[[Image:Acier.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Acier</h3>
+L’acier est un alliage de fer et de carbone.
+|10[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]
+2[[Image:Houille.gif|30px|link=Ressources Minérales#Houille]]
+|[[Image:Enclume.gif|30px|link=Bidouilles de fonderie#Enclume]][[Image:Tube en acier.gif|30px|link=Bidouilles de fonderie#Tube en acier]][[Image:Engrenage parfait.gif|30px|link=Bidouilles mécaniques#Engrenage parfait]][[Image:Maillon en acier.gif|30px|link=Bidouilles d'outillage#Maillon en acier]]
+|[[Fichier:Livre du forgeron 2.gif|center|link=Livres#Livres du forgeron]][[Livres#Livres du forgeron|Livre du forgeron 2]]
+|-
+|[[Image:Plaque de tôle.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Plaque de tôle</h3>
+Un gros tas de tôle consolidé par des pointes en tôles et quelques coups de marteau bien ajustés.
+|50[[Image:Tôle.gif|30px|link=Ressources de Base#Tôle]]
+10[[Image:Pointe en tôle.gif|30px|link=Bidouilles d'outillage#Pointe en tôle]]<br/>
+1[[Image:Marteau.gif|30px|link=Artefacts de ressource#Marteau]]
+|[[Image:Plaque de fer.gif|30px|link=Matières Premières#Plaque de fer]]
+|[[Fichier:Livre de métallurgie 1.gif|center|link=Livres#Livres de métallurgie]][[Livres#Livres de métallurgie|Livre de métallurgie 1]]
+|-
+|[[Image:Plaque de fer.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Plaque de fer</h3>
+Une belle plaque de fer, faite grâce à du fer en fusion versé sur des plaques en tôle.
+|100[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]
+4[[Image:Plaque de tôle.gif|30px|link=Matières Premières#Plaque de tôle]]<br/>
+1[[Image:Marteau.gif|30px|link=Artefacts de ressource#Marteau]]
+|[[Image:Alambic en fer.gif|30px|link=Équipement_du_campement#Alambic en fer]][[Image:Statue_de_l'ancien_d'Inaho.gif|30px|link=Équipement_du_campement#Monument d'Inaho]]
+|[[Fichier:Livre de métallurgie 3.gif|center|link=Livres#Livres de métallurgie]][[Livres#Livres de métallurgie|Livre de métallurgie 3]]
+|-
+|[[Image:Cristaux luminescents.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Cristaux luminescents</h3>
+Des cristaux bleus qui émettent une vive lueur lorsque la lumière est faible.
+|5[[Image:Opale.gif|30px|link=Ressources Minérales#Opale]]
+5[[Image:Quartz.gif|30px|link=Ressources Minérales#Quartz]]<br/>
+5[[Image:Lapis-lazuli.gif|30px|link=Ressources Minérales#Lapis-lazuli]]<br/>
+''Lot de 5''
+|
+|[[Fichier:Livre de minéralogie 4.gif|center|link=Livres#Livres de minéralogie]][[Livres#Livres de minéralogie|Livre de minéralogie 4]]
+[[Fichier:Cube philosophal.gif|center|30px|link=Artefacts Spéciaux#Cube philosophal]]
+|-
+|}
+
+==Trouvable==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Pour fabriquer
+!Location/Animal
+!Livre nécessaire
+|-
+|[[Image:Charbon de bois.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Charbon de bois</h3>
+Ce charbon de bois est d'excellente qualité !
+|
+|{{terrain|Labyrinthe des Ruines}}
+|
+|-
+|[[Image:Cristaux luminescents.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Cristaux luminescents</h3>
+Des cristaux bleus qui émettent une vive lueur lorsque la lumière est faible.
+|
+|{{terrain|Labyrinthe des Ruines}}{{terrain|Crash}}
+|[[Fichier:Livre de minéralogie 4.gif|center|link=Livres#Livres de minéralogie]][[Livres#Livres de minéralogie|Livre de minéralogie 4]]
+|-
+|[[Image:Fourrure d'ours blanc.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Fourrure d'ours blanc</h3>
+De la peau récupérée sur un ours blanc suite à un combat acharné.
+|[[Image:Griffe droite d'ours blanc.gif|30px|link=Armes#Griffe droite d'ours blanc]][[Image:Griffe gauche d'ours blanc.gif|30px|link=Armes#Griffe gauche d'ours blanc]][[Image:Veste_en_peau_d'ours_blanc.gif|30px|link=Armes#Vêtements en peau d'ours blanc]]
+|{{animal|Ours Blanc}}
+|
+|-
+|[[Image:Graisse animale.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Graisse animale</h3>
+Il s'agit de graisse récupérée sous la peau de certains animaux.
+|[[Image:Insectes gluants.gif|30px|link=Matières Premières#Insectes gluants]][[Image:Appât bouilli.gif|30px|link=Appâts#Appât bouilli]][[Image:Appât de graines.gif|30px|link=Appâts#Appât de graines]][[Image:Appât de légumes.gif|30px|link=Appâts#Appât de légumes]][[Image:Appât de viande fine.gif|30px|link=Appâts#Appât de viande fine]][[Image:Appât de viandes puantes.gif|30px|link=Appâts#Appât de viandes puantes]][[Image:Appât pour carnassiers.gif|30px|link=Appâts#Appât pour carnassiers]][[Image:Appât pour grands carnassiers.gif|30px|link=Appâts#Appât pour grands carnassiers]][[Image:Appât pour prédateurs.gif|30px|link=Appâts#Appât pour prédateurs]]
+|{{animal|Ours Brun}}{{animal|Grizzly}}{{animal|Cerf}}{{animal|Tatou}}{{animal|Cochon Sauvage}}{{animal|Tigre}}{{animal|Lion}}{{animal|Nasique}}{{animal|Renard}}{{animal|Bélier}}
+|
+|-
+|[[Image:Pièce de cuir.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Pièce de cuir</h3>
+Récupérée sur la peau des animaux.
+|[[Fichier:Garde-manger hermétique.gif|30px|link=Équipement du campement#Garde-manger hermétique]][[Image:Veste_en_cuir.gif|30px|link=Vêtements#Vêtements en cuir]][[Image:Veste_en_cuir tanné.gif|30px|link=Vêtements#Vêtements en cuir tanné]][[Image:Veste en peau d'ours blanc.gif|30px|link=Vêtements#Vêtements en peau d'ours blanc]][[Image:No.png |30px|link=Bidouilles d'outillage#Bâton d'explosif léger]][[Image:Soufflet.gif|30px|link=Bidouilles de fonderie#Soufflet]]
+|{{animal|Grizzly}}
+|
+|-
+|[[Image:Peau argentée.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Peau argentée</h3>
+De la peau animale aux reflets argentés.
+|[[Image:Veste en peau argentée.gif|30px|link=Vêtements#Vêtements en peau argentée]]
+|{{animal|Tatou Argenté}}{{animal|Renard Argenté}}
+|
+|-
+|[[Image:Poudre noire.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Poudre noire</h3>
+Un mélange très intime de charbon, soufre et salpêtre.
+|
+|{{terrain|Labyrinthe des Ruines}}
+|
+|-
+|[[Image:Plaque de cuivre.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Plaque de cuivre</h3>
+Une belle plaque de cuivre, faite grâce à du cuivre en fusion versé sur des plaques en tôle.
+|
+|{{terrain|Labyrinthe des Ruines}}
+|
+|-
+|}
+[[Catégorie:Bidouilles]]

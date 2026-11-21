@@ -1,0 +1,6 @@
+<bloglist summary=true timestamp=true count=42>
+<type>plain</type>
+<title>Billets récents</title>
+<category>Billets de blog</category>
+</bloglist>
+[[Catégorie:BlogListingPage]]

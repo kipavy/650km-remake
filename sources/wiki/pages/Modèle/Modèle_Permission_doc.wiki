@@ -1,0 +1,5 @@
+;Description
+:Ce modèle est utilisé pour marquer les images sous copyright, mais le détenteur du copyright a autorisé son utilisation.
+;Syntaxe
+:Saisissez <code>{{m|permission}}</code> sur la page d'information de l'image.
+<noinclude>[[Catégorie:Documentation de modèle|{{PAGENAME}}]]</noinclude>

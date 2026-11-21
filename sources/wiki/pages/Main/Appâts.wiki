@@ -1,0 +1,131 @@
+Les appâts sont des bidouilles de chasse qui permettent d'appâter, donc d'attirer un [[Animaux|animal]] pour pouvoir le chasser.
+
+Les appâts se "fabriquent" par lots de trois.
+__TOC__
+
+==Liste==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Pour appâter
+!Se débloque avec
+|-
+|[[Image:Appât de légumes.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Appât de légumes</h3>
+Un appât idéal pour attirer les lapins, les lièvres, les castors et les belettes.
+|50[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]
+1[[Image:Graisse animale.gif|30px|link=Matières Premières#Graisse animale]]
+|[[Image:Lapin.gif|30px|link=Animaux#Lapin]][[Image:Lièvre.gif|30px|link=Animaux#Lièvre]][[Image:Belette.gif|30px|link=Animaux#Belette]]
+|[[Fichier:Livre_de_zoologie_1.gif|center|link=Livres#Livres de zoologie]][[Livres#Livres de zoologie|Livre de zoologie 1]]
+|-
+|[[Image:Appât de graines.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Appât de graines</h3>
+Un appât idéal pour attirer les oies et les pigeons.
+|3[[Image:Graines.gif|30px|link=Matières Premières#Graines]]
+1[[Image:Graisse animale.gif|30px|link=Matières Premières#Graisse animale]]
+|[[Image:Pigeon.gif|30px|link=Animaux#Pigeon]][[Image:Oie.gif|30px|link=Animaux#Oie]]
+|[[Fichier:Livre_de_zoologie_2.gif|center|link=Livres#Livres de zoologie]][[Livres#Livres de zoologie|Livre de zoologie 2]]
+|-
+|[[Image:Appât d'insectes.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Appât d'insectes</h3>
+Un appât idéal pour attirer les fourmiliers, les moustiques tigres, les araignées matoutous et les petites araignées.
+|1[[Image:Barre de céréales.gif|30px|link=Artefacts de caractéristiques#Barre de céréales]]
+2[[Image:Insectes gluants.gif|30px|link=Matières Premières#Insectes gluants]]
+|[[Image:Fourmilier.gif|30px|link=Animaux#Fourmilier]][[Image:Moustique Tigre.gif|30px|link=Animaux#Moustique Tigre]][[Image:Araignée Matoutou.gif|30px|link=Animaux#Araignée Matoutou]][[Image:Petite Araignée.gif|30px|link=Animaux#Petite Araignée]]
+|[[Fichier:Livre_de_zoologie_2.gif|center|link=Livres#Livres de zoologie]][[Livres#Livres de zoologie|Livre de zoologie 2]]
+|-
+|[[Image:Appât exotique.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Appât exotique</h3>
+Un appât idéal pour attirer le nasique, le tatou argenté et le tatou.
+|50[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]
+50[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumese]]<br/>
+3[[Image:Graines.gif|30px|link=Matières Premières#Graines]]<br/>
+3[[Image:Insectes gluants.gif|30px|link=Matières Premières#Insectes gluants]]
+|[[Image:Nasique.gif|30px|link=Animaux#Nasique]][[Image:Tatou Argenté.gif|30px|link=Animaux#Tatou Argenté]][[Image:Tatou.gif|30px|link=Animaux#Tatou]]
+|[[Fichier:Livre_de_zoologie_2.gif|center|link=Livres#Livres de zoologie]][[Livres#Livres de zoologie|Livre de zoologie 2]]
+|-
+|[[Image:Appât bouilli.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Appât bouilli</h3>
+Un appât idéal pour attirer les cochons sauvages, les chiens sauvages et les termites carnivores.
+|10[[Image:Viande.gif|30px|link=Ressources de Base#Viande]]
+10[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+5[[Image:Graisse animale.gif|30px|link=Matières Premières#Graisse animale]]
+|[[Image:Cochon Sauvage.gif|30px|link=Animaux#Cochon Sauvage]][[Image:Chien Sauvage.gif|30px|link=Animaux#Chien Sauvage]][[Image:Termites Carnivores.gif|30px|link=Animaux#Termites Carnivores]]
+|[[Fichier:Livre_de_zoologie_3.gif|center|link=Livres#Livres de zoologie]][[Livres#Livres de zoologie|Livre de zoologie 3]]
+|-
+|[[Image:Appât d'herbe.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Appât d'herbe</h3>
+Un appât idéal pour attirer les chèvres, les cerfs et les béliers.
+|50[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]
+50[[Image:Graines.gif|30px|link=Matières Premières#Graines]]
+|[[Image:Bélier.gif|30px|link=Animaux#Bélier]][[Image:Chèvre.gif|30px|link=Animaux#Chèvre]][[Image:Cerf.gif|30px|link=Animaux#Cerf]]
+|[[Fichier:Livre_de_zoologie_3.gif|center|link=Livres#Livres de zoologie]][[Livres#Livres de zoologie|Livre de zoologie 3]]
+|-
+|[[Image:Appât de viande fine.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Appât de viande fine</h3>
+Un appât idéal pour attirer les aigles, les renards, les renards argentés, les loups, les serpents najas et les varans venimeux.
+|80[[Image:Viande.gif|30px|link=Ressources de Base#Coquillage]]
+5[[Image:Graisse animale.gif|30px|link=Matières Premières#Graisse animale]]
+|[[Image:Renard.gif|30px|link=Animaux#Renard]][[Image:Aigle.gif|30px|link=Animaux#Aigle]][[Image:Loup.gif|30px|link=Animaux#Loup]][[Image:Serpent Naja.gif|30px|link=Animaux#Serpent Naja]][[Image:Varan Venimeux.gif|30px|link=Animaux#Varan Venimeux]]
+|[[Fichier:Livre_de_zoologie_3.gif|center|link=Livres#Livres de zoologie]][[Livres#Livres de zoologie|Livre de zoologie 4]]
+|-
+|[[Image:Appât de crustacés.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Appât de crustacés</h3>
+Un appât idéal pour attirer les fugus, les narvals et les crabes.
+|100[[Image:Coquillage.gif|30px|link=Ressources de Base#Coquillage]]
+1[[Image:Boîte d'asticots.gif|30px|link=Objets de quête#Boîtes d'asticots]]
+|[[Image:Fugu.gif|30px|link=Animaux#Fugu]][[Image:Narval.gif|30px|link=Animaux#Narval]][[Image:Crabe.gif|30px|link=Animaux#Crabe]]
+|[[Fichier:Livre_de_zoologie_3.gif|center|link=Livres#Livres de zoologie]][[Livres#Livres de zoologie|Livre de zoologie 4]]
+|-
+|[[Image:Appât de poissons.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Appât de poissons</h3>
+Un appât idéal pour attirer le bélouga, le pélican, le poisson torpille et le thon.
+|80[[Image:Coquillage.gif|30px|link=Ressources de Base#Coquillage]]
+80[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+1[[Image:Boîte d'asticots.gif|30px|link=Objets de quête#Boîtes d'asticots]]
+|[[Image:Bélouga.gif|30px|link=Animaux#Bélouga]][[Image:Pélican.gif|30px|link=Animaux#Pélican]][[Image:Poisson Torpille.gif|30px|link=Animaux#Poisson Torpille]][[Image:Thon.gif|30px|link=Animaux#Thon]]
+|[[Fichier:Livre_de_zoologie_5.gif|center|link=Livres#Livres de zoologie]][[Livres#Livres de zoologie|Livre de zoologie 5]]
+|-
+|[[Image:Appât de viandes puantes.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Appât de viandes puantes</h3>
+Un appât idéal pour attirer le lynx, le lion, le tigre et la panthère noire.
+|80[[Image:Viande.gif|30px|link=Ressources de Base#Coquillage]]
+80[[Image:Os.gif|30px|link=Ressources de Base#Os]]<br/>
+10[[Image:Graisse animale.gif|30px|link=Matières Premières#Graisse animale]]
+|[[Image:Lynx.gif|30px|link=Animaux#Lynx]][[Image:Lion.gif|30px|link=Animaux#Lion]][[Image:Tigre.gif|30px|link=Animaux#Tigre]][[Image:Panthère Noire.gif|30px|link=Animaux#Panthère Noire]]
+|[[Fichier:Livre_de_zoologie_5.gif|center|link=Livres#Livres de zoologie]][[Livres#Livres de zoologie|Livre de zoologie 5]]
+|-
+|[[Image:Appât pour carnassiers.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Appât pour carnassiers</h3>
+Un appât idéal pour attirer le crocodile, l'ours brun, le requin bleu et le python.
+|100[[Image:Viande.gif|30px|link=Ressources de Base#Coquillage]]
+80[[Image:Os.gif|30px|link=Ressources de Base#Os]]<br/>
+80[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+10[[Image:Graisse animale.gif|30px|link=Matières Premières#Graisse animale]]
+|[[Image:Crocodile.gif|30px|link=Animaux#Crocodile]][[Image:Ours Brun.gif|30px|link=Animaux#Ours Brun]][[Image:Requin Bleu.gif|30px|link=Animaux#Requin Bleu]][[Image:Python.gif|30px|link=Animaux#Python]]
+|[[Fichier:Livre_de_zoologie_6.gif|center|link=Livres#Livres de zoologie]][[Livres#Livres de zoologie|Livre de zoologie 6]]
+|-
+|[[Image:Appât pour prédateurs.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Appât pour prédateurs</h3>
+Un appât idéal pour attirer l'espadon, le requin-marteau et le requin-scie.
+|150[[Image:Viande.gif|30px|link=Ressources de Base#Coquillage]]
+150[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+100[[Image:Os.gif|30px|link=Ressources de Base#Os]]<br/>
+15[[Image:Graisse animale.gif|30px|link=Matières Premières#Graisse animale]]
+|[[Image:Espadon.gif|30px|link=Animaux#Espadon]][[Image:Requin Marteau.gif|30px|link=Animaux#Requin Marteau]][[Image:Requin Scie.gif|30px|link=Animaux#Requin Scie]]
+|[[Fichier:Livre_de_zoologie_6.gif|center|link=Livres#Livres de zoologie]][[Livres#Livres de zoologie|Livre de zoologie 6]]
+|-
+|[[Image:Appât pour grands carnassiers.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Appât pour grands carnassiers</h3>
+Un appât idéal pour attirer l'épaulard, le calamar géant et le grizzly.
+|200[[Image:Viande.gif|30px|link=Ressources de Base#Coquillage]]
+200[[Image:Os.gif|30px|link=Ressources de Base#Os]]<br/>
+200[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+15[[Image:Graisse animale.gif|30px|link=Matières Premières#Graisse animale]]
+|[[Image:Épaulard.gif|30px|link=Animaux#Épaulard]][[Image:Calamar Géant.gif|30px|link=Animaux#Calamar Géant]][[Image:Grizzly.gif|30px|link=Animaux#Grizzly]]
+|[[Fichier:Livre_de_zoologie_7.gif|center|link=Livres#Livres de zoologie]][[Livres#Livres de zoologie|Livre de zoologie 7]]
+|-
+|}
+
+[[Catégorie:Bidouilles]]

@@ -1,0 +1,511 @@
+Cette page a pour but de recenser le coût de fabrication en [[Ressources de base]] de chaque objets. Ceci permet d'évaluer le coût réel de certaines fabrication.
+
+Par exemple, le ''piège à loup acéré'' coûte ''770 ressources'' de base, alors que la ''fosse à ours'' ne coûte que ''310 unités'' de ses mêmes ressources, et ''produit le double de viande''.
+
+
+==Livres d'armes==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Fabrication
+!Ressource de bases
+!Total ressources
+|-
+|colspan="4" |'''Livre 1'''
+|-
+|[[Fichier:FrondeN.gif|60px|link=Armes#Fronde]]
+<h4>Fronde</h4>
+|10[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+5[[Image:Feuille.gif|30px|link=Ressources de base#Feuille]]<br/>
+5[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+|10[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+5[[Image:Feuille.gif|30px|link=Ressources de base#Feuille]]<br/>
+5[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+|20 ressources
+|-
+|[[Fichier:83583135.gif|60px|link=Armes#Sagaie]]
+<h4>Sagaie</h4>
+|10[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+10[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+10[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]
+|10[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+10[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+50[[Image:Feuille.gif|30px|link=Ressources de base#Feuille]]
+|70 ressources
+|-
+|colspan="4" |'''Livre 2'''
+|-
+|[[Fichier:97517575.gif|60px|link=Armes#Hache rudimentaire]]
+<h4>Hache rudimentaire</h4>
+|10[[Image:Silex.gif|30px|link=Ressources de base#Silex]]
+5[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+5[[Image:Tôle.gif|30px|link=Ressources de base#Tôle]]<br/>
+1[[Image:Fil de fer.gif|30px|link=Bidouilles de fixation#Fil de fer]]
+|10[[Image:Silex.gif|30px|link=Ressources de base#Silex]]
+5[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+10[[Image:Tôle.gif|30px|link=Ressources de base#Tôle]]
+|25  ressources
+|-
+|[[Fichier:35352569.gif|60px|link=Armes#Sagaie lourde]]
+<h4>Sagaie lourde</h4>
+|50[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+10[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+20[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]
+|50[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+10[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+100[[Image:Feuille.gif|30px|link=Ressources de base#Feuille]]
+|160 ressources
+|-
+|[[Fichier:30270581.gif|60px|link=Armes#Arc rudimentaire]]
+<h4>Arc rudimentaire</h4>
+|5[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+20[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+2[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]
+|5[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+20[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+10[[Image:Feuille.gif|30px|link=Ressources de base#Feuille]]
+|35 ressources
+|-
+|[[Fichier:52679610.gif|60px|link=Armes#Flèche]]
+<h4>Flèches</h4>
+''Lot de 5''
+|100[[Image:Feuille.gif|30px|link=Ressources de base#Feuille]]
+50[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+25[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+|100[[Image:Feuille.gif|30px|link=Ressources de base#Feuille]]
+50[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+25[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+|175 ressources
+|-
+|[[Fichier:Coutelas en os.gif|60px|link=Armes#Coutelas en os]]
+<h4>Coutelas en os</h4>
+|20[[Image:Os.gif|30px|link=Ressources de base#Os]]<br/>
+5[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+|20[[Image:Os.gif|30px|link=Ressources de base#Os]]<br/>
+5[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+|25 ressources
+|-
+|}
+
+==Livres d'outillage==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Fabrication
+!Ressource de bases
+!Total ressources
+|-
+|colspan="4" |'''Livre 1'''
+|-
+|[[Fichier:Marteau.gif|link=Bidouilles d'outillage#Marteau]]
+<h4>Marteau</h4>
+|10[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+5[[Image:Glu.gif|30px|link=Bidouilles de fixation#Glu]]<br/>
+1[[Image:Pointe en tôle.gif|30px|link=Bidouilles d'outillage#Pointe en tôle]]<br/>
+1[[Image:Petit fer de masse.gif|30px|link=Bidouilles d'outillage#Petit fer de masse]]<br/>
+|195[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+50[[Image:Houx.gif|30px|link=Ressources_végétales#Houx]]<br/>
+200[[Image:Tôle.gif|30px|link=Ressources de base#Tôle]]<br/>
+395[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+65[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+70[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]<br/>
+50[[Image:Grès.gif|30px|link=Ressources Minérales#Grès]]<br/>
+375[[Image:Os.gif|30px|link=Ressources de Base#Os]]<br/>
+375[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+20[[Image:Tissu.gif|30px|link=Matières Premières#Tissu]]<br/>
+25[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]<br/>
+250[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]<br/>
+50[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+50[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|2 170 ressources
+|-
+|colspan="4" |'''Livre 2'''
+|-
+|[[Fichier:Masse.gif|link=Bidouilles d'outillage#Masse]]
+<h4>Masse</h4>
+|55[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+10[[Image:Glu.gif|30px|link=Bidouilles de fixation#Glu]]<br/>
+1[[Image:Marteau.gif|30px|link=Bidouilles d'outillage#Marteau]]<br/>
+1[[Image:Gros fer de masse.gif|30px|link=Bidouilles d'outillage#Gros fer de masse]]
+|620[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+150[[Image:Houx.gif|30px|link=Ressources_végétales#Houx]]<br/>
+1 145[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+560[[Image:Tôle.gif|30px|link=Ressources de base#Tôle]]<br/>
+195[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]<br/>
+170[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]<br/>
+150[[Image:Grès.gif|30px|link=Ressources Minérales#Grès]]<br/>
+1 075[[Image:Os.gif|30px|link=Ressources de Base#Os]]<br/>
+1 075[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+60[[Image:Tissu.gif|30px|link=Matières Premières#Tissu]]<br/>
+75[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]<br/>
+750[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]<br/>
+150[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+150[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|6 325 ressources
+|-
+|}
+
+==Livre de minéralogie==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Fabrication
+!Ressource de bases
+!Total ressources
+|-
+|colspan="4" |'''Livre 2'''
+|-
+|[[Fichier:Tissu de polissage.gif|link=Bidouilles_d%27outillage#Tissu_de_polissage]]
+<h4>Tissu de polissage</h4>
+''Lot de 5''
+|50[[Image:Grès.gif|30px|link=Ressources Minérales#Grès]]
+50[[Image:Colle d'os.gif|30px|link=Bidouilles de fixation#Colle d'os]]<br/>
+5[[Image:Tissu épais.gif|30px|link=Matières Premières#:Tissu épais]]
+|50[[Image:Grès.gif|30px|link=Ressources Minérales#Grès]]
+375[[Image:Os.gif|30px|link=Ressources de Base#Os]]
+375[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+150[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+275[[Image:Silex.gif|30px|link=Ressources de Base#Silex]]<br/>
+150[[Image:Tôle.gif|30px|link=Ressources de Base#Tôle]]<br/>
+15[[Image:Pierre.gif|30px|link=Ressources de Base#Pierre]]<br/>
+20[[Image:Tissu.gif|30px|link=Matières Premières#Tissu]]<br/>
+25[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]<br/>
+250[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]
+|1 260 ressources
+|-
+|}
+
+==Livres de métallurgie==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Fabrication
+!Ressource de bases
+!Total ressources
+|-
+|colspan="4" |'''Livre 1'''
+|-
+|[[Fichier:Casserole en tôle.gif|link=Bidouilles de cuisine#Casserole en tôle]]
+<h4>Casserole en tôle</h4>
+|5[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+5[[Image:Silex.gif|30px|link=Ressources de Base#Silex]]<br/>
+5[[Image:Tôle.gif|30px|link=Ressources de Base#Tôle]]<br/>
+|5[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+5[[Image:Silex.gif|30px|link=Ressources de Base#Silex]]<br/>
+5[[Image:Tôle.gif|30px|link=Ressources de Base#Tôle]]
+|15 ressources
+|-
+|colspan="4" |'''Livre 2'''
+|-
+|[[Fichier:Soufflet.gif|link=Bidouilles de fonderie#Soufflet]]
+<h4>Soufflet</h4>
+|50[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]
+50[[Image:Pièce de cuir.gif|30px|link=Matières Premières#Pièce de cuir]]<br/>
+2[[Image:Poignée en bois.gif|30px|link=Bidouilles d'outillage#Poignée en bois]]<br/>
+1[[Image:Tube en acier.gif|30px|link=Bidouilles de fonderie#Tube en acier]]<br/>
+|560[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+500[[Image:Viande.gif|30px|link=Ressources de base#Viande]]<br/>
+500[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+600[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]<br/>
+120[[Image:Houille.gif|30px|link=Ressources Minérales#Houille]]<br/>
+100[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+100[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]<br/>
+40[[Image:Tissu.gif|30px|link=Ressources de base#Tissu]]<br/>
+20[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]
+|2 540 ressources
+|-
+|[[Fichier:Enclume.gif|link=Bidouilles de fonderie#Enclume]]
+<h4>Enclume</h4>
+|100[[Image:Acier.gif|30px|link=Matières Premières#Acier]]
+1[[Image:Moule_en_sable_à_vert_pour_enclume.gif|30px|link=Bidouilles de fonderie#Moule en sable à vert pour enclume]]
+|1 000[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]<br/>
+200[[Image:Houille.gif|30px|link=Ressources Minérales#Houille]]<br/>
+1 000[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+1 000[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|3 200 ressources
+|-
+|colspan="4" |'''Livre 3'''
+|-
+|[[Fichier:Petit fer de masse.gif|link=Bidouilles_d%27outillage#Petit fer de masse]]
+<h4>Petit fer de masse</h4>
+|50[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]
+5[[Image:Tissu de polissage.gif|30px|link=Bidouilles d'outillage#Tissu de polissage]]<br/>
+1[[Image:Moule en sable à vert pour petit fer de masse.gif|30px|link=Bidouilles_de_fonderie#Moule en sable à vert pour petit fer de masse]]
+|50[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]
+50[[Image:Grès.gif|30px|link=Ressources Minérales#Grès]]
+375[[Image:Os.gif|30px|link=Ressources de Base#Os]]
+375[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+150[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+275[[Image:Silex.gif|30px|link=Ressources de Base#Silex]]<br/>
+150[[Image:Tôle.gif|30px|link=Ressources de Base#Tôle]]<br/>
+15[[Image:Pierre.gif|30px|link=Ressources de Base#Pierre]]<br/>
+20[[Image:Tissu.gif|30px|link=Matières Premières#Tissu]]<br/>
+25[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]<br/>
+250[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]<br/>
+50[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+50[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|1 835 ressources
+|-
+|[[Fichier:Gros fer de masse.gif|link=Bidouilles_d%27outillage#Gros fer de masse]]
+<h4>Gros fer de masse</h4>
+''Lot de 2''
+|100[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]
+10[[Image:Tissu de polissage.gif|30px|link=Bidouilles d'outillage#Tissu de polissage]]<br/>
+1[[Image:Moule en sable à vert pour gros fer de masse.gif|30px|link=Bidouilles_de_fonderie#Moule en sable à vert pour gros fer de masse]]
+|100[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]<br/>
+100[[Image:Grès.gif|30px|link=Ressources Minérales#Grès]]<br/>
+750[[Image:Os.gif|30px|link=Ressources de Base#Os]]<br/>
+750[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+300[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+550[[Image:Silex.gif|30px|link=Ressources de Base#Silex]]<br/>
+300[[Image:Tôle.gif|30px|link=Ressources de Base#Tôle]]<br/>
+30[[Image:Pierre.gif|30px|link=Ressources de Base#Pierre]]<br/>
+40[[Image:Tissu.gif|30px|link=Matières Premières#Tissu]]<br/>
+50[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]<br/>
+500[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]
+100[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+100[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|3 670 ressources
+|-
+|colspan="4" |'''Livre 4'''
+|-
+|[[Fichier:Tube en acier.gif|link=Bidouilles de fonderie#Tube en acier]]
+<h4>Tube en acier</h4>
+''Lot de 2''
+|60[[Image:Acier.gif|30px|link=Matières Premières#Acier]]<br/>
+1[[Image:Moule_en_sable_à_vert_pour_tube en acier.gif|30px|link=Bidouilles de fonderie#Moule en sable à vert pour_tube en acier]]
+|600[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]<br/>
+120[[Image:Houille.gif|30px|link=Ressources Minérales#Houille]]<br/>
+100[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+100[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|920 ressources
+|-
+|colspan="4" |'''Livre 5'''
+|-
+|[[Fichier:Fer de pioche.gif|link=Bidouilles_d%27outillage#Fer_de_pioche]]
+<h4>Fer de pioche</h4>
+''Lot de 2''
+|80[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]
+20[[Image:Tissu de polissage.gif|30px|link=Bidouilles d'outillage#Tissu de polissage]]<br/>
+1[[Image:Moule en sable à vert pour fer de pioche.gif|30px|link=Bidouilles_de_fonderie#Moule en sable à vert pour fer de pioche]]
+|80[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]
+200[[Image:Grès.gif|30px|link=Ressources Minérales#Grès]]<br/>
+1 500[[Image:Os.gif|30px|link=Ressources de Base#Os]]<br/>
+1 500[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+600[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+1 100[[Image:Silex.gif|30px|link=Ressources de Base#Silex]]<br/>
+600[[Image:Tôle.gif|30px|link=Ressources de Base#Tôle]]<br/>
+60[[Image:Pierre.gif|30px|link=Ressources de Base#Pierre]]<br/>
+80[[Image:Tissu.gif|30px|link=Matières Premières#Tissu]]<br/>
+100[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]<br/>
+1 000[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]
+100[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+100[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|7 020 ressources
+|-
+|}
+
+==Manuels de survie==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Fabrication
+!Ressource de bases
+!Total ressources
+|-
+|colspan="4" |'''Livre 1'''
+|-
+|[[Fichier:Ficelle.gif|link=Bidouilles de fixation#Ficelle]]
+<h4>Ficelle</h4>
+|5[[Image:Feuille.gif|30px|link=Ressources de base#Feuille]]
+|5[[Image:Feuille.gif|30px|link=Ressources de base#Feuille]]
+|5 ressources
+|-
+|colspan="4" |'''Livre 2'''
+|-
+|[[Fichier:Pièce de cuir.gif|link=Matières Premières#Pièce de cuir]]
+<h4>Pièce de cuir</h4>
+|10[[Image:Viande.gif|30px|link=Ressources de base#Viande]]<br/>
+10[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+10[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+|10[[Image:Viande.gif|30px|link=Ressources de base#Viande]]<br/>
+10[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+10[[Image:Bois.gif|30px|link=Ressources de base#Bois]]
+|30 ressources
+|-
+|colspan="4" |'''Livre 4'''
+|-
+|[[Fichier:Colle d'os.gif|link=Bidouilles de fixation#Colle d'os]]
+<h4>Colle d'os</h4>
+''Lot de 2''
+|15[[Image:Os.gif|30px|link=Ressources de Base#Os]]
+15[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+1[[Image:Casserole en tôle.gif|30px|link=Bidouilles de cuisine#Casserole en tôle]]<br/>
+1[[Image:Mortier-pilon.gif|30px|link=Bidouilles de cuisine#Mortier-pilon]]
+|15[[Image:Os.gif|30px|link=Ressources de Base#Os]]
+15[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+5[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+10[[Image:Silex.gif|30px|link=Ressources de Base#Silex]]<br/>
+5[[Image:Tôle.gif|30px|link=Ressources de Base#Tôle]]<br/>
+5[[Image:Pierre.gif|30px|link=Ressources de Base#Pierre]]
+|55 ressources
+|-
+|[[Fichier:Glu.gif|link=Bidouilles de fixation#Glu]]
+<h4>Glu</h4>
+|10[[Image:Houx.gif|30px|link=Ressources Végétales#Houx]]
+1[[Image:Casserole en tôle.gif|30px|link=Bidouilles de cuisine#Casserole en tôle]]<br/>
+2[[Image:Mortier-pilon.gif|30px|link=Bidouilles de cuisine#Mortier-pilon]]<br/>
+1[[Image:Râpe à légumes.gif|30px|link=Bidouilles de cuisine#Râpe à légumes]]
+|10[[Image:Houx.gif|30px|link=Ressources_végétales#Houx]]<br/>
+7[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+20[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+6[[Image:Tôle.gif|30px|link=Ressources de base#Tôle]]<br/>
+10[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]
+|53 ressources
+|-
+|[[Fichier:Poignée en bois.gif|link=Bidouilles d'outillage#Poignée en bois]]
+<h4>Poignée en bois</h4>
+|20[[Image:Tissu.gif|30px|link=Ressources de base#Tissu]]
+5[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+2[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]
+|20[[Image:Tissu.gif|30px|link=Ressources de base#Tissu]]
+5[[Image:Bois.gif|30px|link=Ressources de base#Bois]]<br/>
+10[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]
+|35 ressources
+|-
+|colspan="4" |'''Livre 5'''
+|-
+|[[Fichier:Amidon.gif|link=Matières Premières#Amidon]]
+<h4>Amidon</h4>
+''Lot de 2''
+|50[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]<br/>
+1[[Image:Casserole en tôle.gif|30px|link=Bidouilles de cuisine#Casserole en tôle]]
+|50[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]<br/>
+5[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+5[[Image:Silex.gif|30px|link=Ressources de Base#Silex]]<br/>
+5[[Image:Tôle.gif|30px|link=Ressources de Base#Tôle]]
+|65 ressources
+|-
+|[[Fichier:Tissu épais.gif|link=Matières Premières#Tissu épais]]
+<h4>Tissu épais</h4>
+|4[[Image:Tissu.gif|30px|link=Matières Premières#Tissu]]<br/>
+1[[Image:Ficelle.gif|30px|link=Bidouilles de fixation#Ficelle]]<br/>
+4[[Image:Amidon.gif|30px|link=Matières Premières#Amidon]]
+|4[[Image:Tissu.gif|30px|link=Matières Premières#Tissu]]<br/>
+5[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]<br/>
+50[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]<br/>
+5[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+5[[Image:Silex.gif|30px|link=Ressources de Base#Silex]]<br/>
+5[[Image:Tôle.gif|30px|link=Ressources de Base#Tôle]]
+|74 ressources
+|-
+|}
+
+==Livres du forgeron==
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Fabrication
+!Ressource de bases
+!Total ressources
+|-
+|colspan="4" |'''Livre 1'''
+|-
+|[[Fichier:Tenailles.gif|link=Bidouilles_de_fonderie#Tennailles]]
+<h4>Tenailles</h4>
+|10[[Image:Tissu épais.gif|30px|link=Matières Premières#Tissu épais]]
+1[[Image:Masse.gif|30px|link=Artefacts de ressource#Masse]]<br/>
+2[[Image:Fer de pioche.gif|30px|link=Bidouilles d'outillage#Fer de pioche]]<br/>
+2[[Image:Tube en acier.gif|30px|link=Bidouilles de fonderie#Tube en acier]]
+|180[[Image:Tissu.gif|30px|link=Matières Premières#Tissu]]<br/>
+845[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]<br/>
+2 250[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]<br/>
+650[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+2 295[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+1 210[[Image:Tôle.gif|30px|link=Ressources de Base#Tôle]]<br/>
+150[[Image:Houx.gif|30px|link=Ressources_végétales#Houx]]<br/>
+255[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]<br/>
+850[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]<br/>
+350[[Image:Grès.gif|30px|link=Ressources Minérales#Grès]]<br/>
+2 575[[Image:Os.gif|30px|link=Ressources de Base#Os]]<br/>
+2 575[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+350[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+350[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]<br/>
+120[[Image:Houille.gif|30px|link=Ressources Minérales#Houille]]<br/>
+|15 005 ressources
+|-
+|[[Fichier:Moule en sable à vert pour enclume.gif|link=Bidouilles de fonderie#Moule en sable à vert pour enclume]]
+<h4>Moule en sable à vert pour enclume</h4>
+|1 000[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+1 000[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|1 000[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+1 000[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|2 000 ressources
+|-
+|[[Fichier:Forge personnelle.gif|link=Équipement du campement#Forge personnelle]]
+<h4>Forge personnelle</h4>
+|1[[Image:Enclume.gif|30px|link=Bidouilles de fonderie#Enclume]]<br/>
+1[[Image:Soufflet.gif|30px|link=Bidouilles de fonderie#Soufflet]]<br/>
+10[[Image:Masse.gif|30px|link=Artefacts de ressource#Masse]]<br/>
+10[[Image:Tenailles.gif|30px|link=Bidouilles de fonderie#Tennailles]]
+|2 440[[Image:Tissu.gif|30px|link=Matières Premières#Tissu]]<br/>
+9 220[[Image:Feuille.gif|30px|link=Ressources de Base#Feuille]]<br/>
+30 560[[Image:Fruits et légumes.gif|30px|link=Ressources de Base#Fruits et légumes]]<br/>
+12 700[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]<br/>
+34 900[[Image:Silex.gif|30px|link=Ressources de base#Silex]]<br/>
+17 700[[Image:Tôle.gif|30px|link=Ressources de Base#Tôle]]<br/>
+3 000[[Image:Houx.gif|30px|link=Ressources_végétales#Houx]]<br/>
+4 500[[Image:Pierre.gif|30px|link=Ressources de base#Pierre]]<br/>
+11 800[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]<br/>
+5 000[[Image:Grès.gif|30px|link=Ressources Minérales#Grès]]<br/>
+36 500[[Image:Os.gif|30px|link=Ressources de Base#Os]]<br/>
+36 500[[Image:Poisson.gif|30px|link=Ressources de Base#Poisson]]<br/>
+6 100[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+6 100[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]<br/>
+1 520[[Image:Houille.gif|30px|link=Ressources Minérales#Houille]]<br/>
+500[[Image:Viande.gif|30px|link=Ressources de base#Viande]]<br/>
+|219 040 ressources
+|-
+|colspan="4" |'''Livre 2'''
+|-
+|[[Fichier:Acier.gif|link=Matières Premières#Acier]]
+<h4>Acier</h4>
+|10[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]<br/>
+2[[Image:Houille.gif|30px|link=Ressources Minérales#Houille]]
+|10[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]<br/>
+2[[Image:Houille.gif|30px|link=Ressources Minérales#Houille]]
+|12 ressources
+|-
+|[[Fichier:Moule en sable à vert pour tube en acier.gif|link=Bidouilles de fonderie#Moule en sable à vert pour tube en acier]]
+<h4>Moule en sable à vert pour tube en acier</h4>
+|100[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+100[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|100[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+100[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|200 ressources
+|-
+|[[Fichier:Moule en sable à vert pour gros fer de masse.gif|link=Bidouilles de fonderie#Moule en sable à vert pour petit fer de masse]]
+<h4>Moule en sable à vert pour gros fer de masse</h4>
+|50[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+50[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|50[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+50[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|100 ressources
+|-
+|[[Fichier:Moule en sable à vert pour petit fer de masse.gif|link=Bidouilles de fonderie#Moule_en_sable_à_vert_pour_gros_fer_de_masse]]
+<h4>Moule en sable à vert pour petit fer de masse</h4>
+|100[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+100[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|100[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+100[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|200 ressources
+|-
+|colspan="4" |'''Livre 3'''
+|-
+|[[Fichier:Moule en sable à vert pour fer de pioche.gif|link=Bidouilles_de_fonderie#Moule_en_sable_à_vert_pour_fer_de_pioche]]
+<h4>Moule en sable à vert pour fer de pioche</h4>
+|100[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+100[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|100[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]<br/>
+100[[Image:Sable_à_vert.gif|30px|link=Ressources Minérales#Sable_à_vert]]
+|200 ressources
+|-
+|}
+
+
+[[Catégorie:Astuces]]

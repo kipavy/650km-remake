@@ -1,0 +1,60 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <data source="développeur">
+    <label>Développeur</label>
+  </data>
+  <data source="concepteur">
+    <label>Concepteur</label>
+  </data>
+  <data source="genre">
+    <label>Genre</label>
+  </data>
+  <data source="plateforme">
+    <label>Plateforme</label>
+  </data>
+  <data source="lancement">
+    <label>Lancement</label>
+  </data>
+  <data source="fermeture">
+    <label>Fermeture</label>
+  </data>
+  <data source="langue(s)">
+    <label>Langue(s)</label>
+  </data>
+</infobox>
+<noinclude>
+Exemple d&amp;#039;utilisation :
+<pre>
+{{Jeux
+
+  | title1=Exemple
+
+  | image1=Exemple
+
+  | caption1=Exemple
+
+  | développeur=Exemple
+
+  | concepteur=Exemple
+
+  | genre=Exemple
+
+  | plateforme=Exemple
+
+  | lancement=Exemple
+
+  | fermeture=Exemple
+
+  | langue(s)=Exemple
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true},"image1":{"suggested":true},"caption1":{"suggested":true},"d\u00e9veloppeur":{"suggested":true},"concepteur":{"suggested":true},"genre":{"suggested":true},"plateforme":{"suggested":true},"lancement":{"suggested":true},"fermeture":{"suggested":true},"langue(s)":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>

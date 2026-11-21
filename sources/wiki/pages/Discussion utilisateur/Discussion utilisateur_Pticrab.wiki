@@ -1,0 +1,13 @@
+== Bienvenue ==
+Je vous souhaite le bonjour sur cette page de discussion.
+
+Je suis en train de reprendre les pages concernant les ruines parce qu'après avoir découvert l'astuce consistant à relever sa position à travers le flux XML du jeu, je me suis aperçu en fabriquant ma propre carte que c'était le grand n'importe quoi dans ce wiki. Pas par la faute des contributeurs, mais plutôt parce que tout le monde s'obstine à représenter le plan des ruines comme une arborescence !
+
+C'est sûrement dû à l'outil de tracé de plan de la "cabane des troqueurs" - qui est en passant un excellent outil - qui n'est pas très souple pour tracer des raccourcis. Et tous, nous avons fait des plans de 150, 200 ou 300 salles joyeusement, sans se rendre compte qu'on ne traçait pas un plan, mais des chemins... qui passaient en fait par les mêmes salles.
+
+Et pour cela nous avons bien été aidés par les développeurs du jeu et le forum de 650km qui laissent planer le doute quand à ce que l'on trouve dans les salles, où elles se trouvent etc.
+
+Autre erreur commune : attribuer des noms aux salles dans les plans (salle du tas de débris, salle de la stalactite, etc) alors que c'est bien spécifié dans les aides du jeu : si les catégories des salles ne changent jamais, leur contenu change à chaque passage. Seules les salles FIXES (porte bleue, armoire aux lions, salle de l'élu, etc) ne bougent pas.
+
+
+Voilà, j'essaie donc d'apporter ma pierre à l'édifice de ce wikia en reprenant les pages avec les plans. Et si vous n'approuvez pas ma démarche, je vous invite à consulter le flux XML de votre joueur pendant que vous vous déplacez dans les ruines et vous verrez bien que je ne dis pas que des c...ries.

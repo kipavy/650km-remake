@@ -1,0 +1,76 @@
+<blockquote class="pull-quote">
+	<div class="pull-quote__text">{{{text|Texte...}}}</div>
+	<p style="text-align: right"><cite>—{{{speaker|orateur}}}{{#if:{{{receiver|}}}|, à {{{receiver|}}}}}{{#if:{{{attribution|}}}|, {{{attribution|}}}}}{{#if:{{{source|}}}|, {{{source|}}}}}</cite></p>
+</blockquote>
+<noinclude>
+==Description==
+Un modèle utilisé pour les Citations Structurées ( ''<nowiki>{{#SQuote:}}</nowiki>'' ). Si vous souhaitez exploiter tout le potentiel des Citations Structurées, évitez d'utiliser directement ce modèle et optez plutôt pour une marge de ''<nowiki>{{#SQuote:}}</nowiki>''.
+Voir https://community.fandom.com/fr/wiki/Aide:Citations_structurées pour plus d'informations sur les Citations Structurées.
+
+==Syntaxe==
+<pre>
+{{StructuredQuote
+| text   =
+| speaker =
+| receiver =
+| attribution =
+| source  =
+}}
+</pre>
+
+==Échantillons==
+{{StructuredQuote
+|text=La taille d'importance n'a pas. Regardez-moi. Vous me jugez sur ma taille, n'est-ce pas? Hmm? Hmm. Et bien vous ne devriez pas. (...)
+|speaker=[[w:c:fr.starwars:Yoda|Yoda]]
+|receiver=[[w:c:fr.starwars:Luke_Skywalker|Luke Skywalker]]
+|source=[[w:c:fr.starwars:Star Wars épisode V : L'Empire contre-attaque|Star Wars : Épisode V L'Empire contre-attaque]]
+}}
+<pre>
+{{StructuredQuote
+|text=La taille d'importance n'a pas. Regardez-moi. Vous me jugez sur ma taille, n'est-ce pas? Hmm? Hmm. Et bien vous ne devriez pas. (...)
+|speaker=[[Yoda]]
+|receiver=[[Luke Skywalker]]
+|source=[[Star Wars : Épisode V L'Empire contre-attaque]]
+}}
+</pre>
+
+== TemplateData ==
+
+<templatedata>
+	{
+		"params": {
+			"text": {
+				"label": "Texte de citation",
+				"description": "texte de citation",
+				"type": "content",
+				"required": true
+			},
+			"speaker": {
+				"label": "Personne(s) citées",
+				"description": "personne(s) ayant prononcé ou écrit les mots cités (liens wikitext, séparés par des virgules)",
+				"type": "content",
+				"required": true
+			},
+			"receiver": {
+				"label": "Personne(s) à qui la citation a été adressée",
+				"description": "personne à qui la citation a été adressée (liens wikitext, séparés par des virgules)",
+				"type": "content",
+				"suggested": true
+			},
+			"attribution": {
+				"label": "Attribution(s)",
+				"description": "attribution (liens wikitext, séparés par des virgules)",
+				"type": "content",
+				"suggested": true
+			},
+			"source": {
+				"label": "Source de la citation",
+				"description": "lieu où elle a été prononcée (lien wikitext)",
+				"type": "content",
+				"suggested": true
+			}
+		},
+		"format": "block"
+	}
+</templatedata>
+</noinclude>

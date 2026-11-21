@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>|| getexpi ||</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/styles.css">
+
+	<script>
+		function getDomainName(){
+			return window.location.hostname.split('.').slice(-2).join('.');
+		}
+		var language = (navigator.language || navigator.userLanguage).substr(0, 2)
+		if(language == 'fr'){
+			document.title = getDomainName() + ' est à vendre sur Getexpi.com';
+			var text1 = '<h1>Ce <span class="expi-italic expi-orange">domaine</span> est à vendre sur <a href="https://getexpi.com" target="_blank"> <span class="expi-orange">Getexpi.com !</span></a></h1>';
+			var text2 = '<a href="https://fr.getexpi.com/?domain_referer=' + getDomainName() + '" target="_blank"><button class="expi-btn">L\'ACHETER MAINTENANT</button></a>';
+		} else {
+			document.title = getDomainName() + ' is for sale on Getexpi.com';
+			var text1 = '<h1>This <span class="expi-italic expi-orange">domain</span> is for sale on <a href="https://getexpi.com" target="_blank"> <span class="expi-orange">Getexpi.com !</span></a></h1>';
+			var text2 = '<a href="https://en.getexpi.com/?domain_referer=' + getDomainName() + '" target="_blank"><button class="expi-btn">BUY IT NOW</button></a>';
+		}
+	</script>
+</head>
+
+<body>
+	<main class="expi-main">
+		<section>
+			<div class="card-inner">
+				<div class="logo-wrap">
+					<a href="https://getexpi.com" target="_blank"><img src="/images/getexpiLogo.png" alt="getexpi Logo"></a>
+				</div>
+
+				<script>document.write(text1);</script>
+				<script>document.write(text2);</script>
+
+			</div>
+		</section>
+	</main>
+</body>
+</html>

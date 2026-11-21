@@ -1,0 +1,755 @@
+En se déplaçant sur la carte, le joueur traverse différents terrains. Chaque case de la carte correspond à un terrain et chaque terrain ont leurs propres spécificités: Action, Ressource, [[Animaux]]
+
+Pour faciliter l'ordre, certains terrains sont identifiés comme des [[#Locations|locations]], ils sont des lieux plus ou moins uniques avec leur propre mécanisme de jeu.
+
+<center>'''[[#Terrains classiques|Terrains classiques]]'''</center>
+{| style="text-align:center; table-layout: fixed; width:80%;" align="center"
+|[[Fichier:650_Clairière.png|link=#Clairière]]
+|[[Fichier:650_Colline.png|link=#Colline]]
+|[[Fichier:650_Désert.png|link=#Désert]]
+|[[Fichier:650_Montagne.png|link=#Montagne]]
+|-
+|<small>[[#Clairière|Clairière]]</small>
+|<small>[[#Colline|Colline]]</small>
+|<small>[[#Désert|Désert]]</small>
+|<small>[[#Montagne|Montagne]]</small>
+|}
+{| style="text-align:center; table-layout: fixed; width:80%;" align="center"
+|[[Fichier:650_Jungle.png|link=#Jungle]]
+|[[Fichier:650_Lisière.png|link=#Lisière]]
+|[[Fichier:650_Plage.png|link=#Plage]]
+|[[Fichier:650_Plaine.png|link=#Plaine]]
+|-
+|<small>[[#Jungle|Jungle]]</small>
+|<small>[[#Lisière|Lisière]]</small>
+|<small>[[#Plage|Plage]]</small>
+|<small>[[#Plaine|Plaine]]</small>
+|}
+
+{| style="text-align:center; table-layout: fixed; width:80%;" align="center"
+|[[Fichier:650_Cimetière.png|link=#Cimetière]]
+|[[Fichier:650_Cratère.png|link=#Cratère]]
+|[[Fichier:650_Marais.png|link=#Marais]]
+|[[Fichier:650_Volcan.png|link=#Volcan]]
+|-
+|<small>[[#Cimetière|Cimetière]]</small>
+|<small>[[#Cratère|Cratère]]</small>
+|<small>[[#Marais|Marais]]</small>
+|<small>[[#Volcan|Volcan]]</small>
+|}
+<center>'''[[#Terrains marins|Terrains marins]]'''</center>
+{| style="text-align:center; table-layout: fixed; width:80%;" align="center"
+|
+|[[Fichier:650_Barrière de corail.png|link=#Barrière de corail]]
+|[[Fichier:650_Lagon.png|link=#Lagon]]
+|
+|-
+|
+|<small>[[#Barrière de corail|Barrière de corail]]</small>
+|<small>[[#Lagon|Lagon]]</small>
+|
+|}
+<center>'''[[#Terrains rares|Terrains rares]]'''</center>
+{| style="text-align:center; table-layout: fixed; width:80%;" align="center"
+|[[Fichier:650_Site de crash.png|link=#Site de crash]]
+|[[Fichier:650_Épave pirate.png|link=#Épave pirate]]
+|[[Fichier:650_Grotte.png|link=#Grotte]]
+|[[Fichier:650_Îlot.png|link=#Îlot]]
+|-
+|<small>[[#Site de crash|Site de crash]]</small>
+|<small>[[#Épave pirate|Épave pirate]]</small>
+|<small>[[#Grotte|Grotte]]</small>
+|<small>[[#Îlot|Îlot]]</small>
+|}
+{| style="text-align:center; table-layout: fixed; width:80%;" align="center"
+|[[Fichier:650_Vieille épave.png|link=#Vieille épave]]
+|[[Fichier:650_Arbre creux.png|link=#Arbre creux]]
+|[[Fichier:650_Désert aride.png|link=#Désert aride]]
+|[[Fichier:650_Grotte humide.png|link=#Grotte humide]]
+|-
+|<small>[[#Vieille épave|Vieille épave]]</small>
+|<small>[[#Arbre creux|Arbre creux]]</small>
+|<small>[[#Désert aride|Désert aride]]</small>
+|<small>[[#Grotte humide|Grotte humide]]</small>
+|}
+{| style="text-align:center; table-layout: fixed; width:80%;" align="center"
+|[[Fichier:650_Forêt dense.png|link=#Forêt dense]]
+|[[Fichier:650_Pic du volcan.png|link=#Pic du volcan]]
+|[[Fichier:650_Rocher pourpre.png|link=#Rocher pourpre]]
+||[[Fichier:650_Source.png|link=#Source]]
+|-
+|<small>[[#Forêt dense|Forêt dense]]</small>
+|<small>[[#Pic du volcan|Pic du volcan]]</small>
+|<small>[[#Rocher pourpre|Rocher pourpre]]</small>
+|<small>[[#Source|Source]]</small>
+|}
+<center>'''[[#Terrains spéciaux|Terrains spéciaux]]'''</center>
+{| style="text-align:center; table-layout: fixed; width:80%;" align="center"
+|[[Fichier:650_Capitale.png|link=#Capitale]]
+|[[Fichier:650_Crique sauvage.png|link=#Crique sauvage]]
+|[[Fichier:650_Pirogue de Haka.png|link=#Pirogue de Haka]]
+|[[Fichier:650_Ruine.png|link=#Ruine]]
+|-
+|<small>[[#Capitale|Capitale]]</small>
+|<small>[[#Crique sauvage|Crique sauvage]]</small>
+|<small>[[#Pirogue de Haka|Pirogue de Haka]]</small>
+|<small>[[#Ruine|Ruine]]</small>
+|}
+{| style="text-align:center; table-layout: fixed; width:80%;" align="center"
+|[[Fichier:650_Les six frères.png|link=#Les six frères]]
+|[[Fichier:650_Statue de l'ancien.png|link=#Statue de l'ancien]]
+|[[Fichier:650_Temple des devs.png|link=#Temple des dev]]
+|-
+|<small>[[#Les six frères|Les six frères]]</small>
+|<small>[[#Statue de l'ancien|Statue de l'ancien]]</small>
+|<small>[[#Temple des devs|Temple des devs]]</small>
+|}
+__NOTOC__
+==Terrains classiques==
+{{Ficheterrain
+|banniere=[[File:BG_Clairiere.jpg|center]]
+|nom=Clairière
+|couleur=#c9fd63
+|police=#000000
+|action=[[Fichier:Chasser.gif]]  [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]]  [[Fichier:Appâter.gif]] [[Fichier:Ramasser des feuilles.gif]] [[Fichier:Ceuillir des fruits.gif]] [[Fichier:Cueillir des plantes.gif]] [[Fichier:Couper des feuilles.gif]]  [[Fichier:Installer son campement.gif]] {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+'''Autre:''' Creuser/Vérifier le contenu de votre fosse à ours 
+|bestiaire= {{animal|Aigle}}  {{animal|Cerf}}  {{animal|Chèvre}}  {{animal|Lapin}}  {{animal|Lièvre}}
+  {{animal|Nasique}}  {{animal|Panthère Noire}}   {{animal|Python}}
+|rbase=[[Fichier:Feuille.gif|link=Ressources de base#Feuille]] [[Fichier:Fruits et légumes.gif|link=Ressources de base#Fruits et légumes]]
+|rvégétales={{végétal|Millepertuis}} {{végétal|Euphraise}} {{végétal|Saponaire}} {{végétal|Muget}}
+|rminérales=
+|cShaolan=1 case
+|cnShaolan=G5
+|cMokona=8 cases
+|cnMokona=D5, D6, D7, E4, E5, E6, E7, F6
+|cInaho=1 case
+|cnInaho=E6
+|cKaraho=3 cases
+|cnKaraho=B4, E7, G7
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Colline
+|couleur=#ceff6b
+|police=#000000
+|action=[[Fichier:Ramasser des feuilles.gif]] [[Fichier:Couper des feuilles.gif]]  [[Fichier:Récolter des champignons.gif]]  [[Fichier:Recueillir des racines.gif]]  [[Fichier:Cueillir des plantes.gif]] [[Fichier:Ramasser des pierres.gif]]  [[File:Chercher des mineraux.gif]]  [[Fichier:Appâter.gif]]  [[Fichier:Chasser.gif]]  [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]]  [[Fichier:Installer son campement.gif]]  {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+'''Autres:''' Creuser/Vérifier le contenu de votre fosse à ours
+|bestiaire= {{animal|Bélier}}  {{animal|Chèvre}}  {{animal|Cochon Sauvage}}  {{animal|Loup}}  {{animal|Lynx}}
+  {{animal|Oie}}  {{animal|Pigeon}}  {{animal|Renard}}
+|rbase=[[Fichier:Feuille.gif|link=Ressources de base#Feuille]] [[Fichier:Pierre.gif|link=Ressources de base#Pierre]] [[Fichier:Fruits et légumes.gif|link=Ressources de base#Fruits et légumes]]
+|rvégétales={{végétal|Bourrache}} {{végétal|Quintefeuille}} {{végétal|Amanite phalloïde}} {{végétal|Cerise}} {{végétal|Saponaire}} {{végétal|Scabieuse succise}}  
+|rminérales={{minéral|Opale}}
+|cShaolan=4 cases
+|cnShaolan=B6, C6, C7, C8
+|cMokona=4 cases
+|cnMokona=C5, C6, C7, C8
+|cInaho=3 cases
+|cnInaho=G4, G5, H4
+|cKaraho=3 cases
+|cnKaraho=G4, G5, H4
+|cMelanah=6 cases
+|cnMelanah=A2, A3, B1, B2, B3, C2
+|cNamoha=13 cases
+|cnNamoha=B2, B3, B6, B7, B8, C1, C2, C4, C5, C6, C8, D5, D6
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Désert
+|couleur=#fffe07
+|police=#000000
+|action=[[Fichier:Cueillir des plantes.gif]]  [[Fichier:Appâter.gif]]  [[Fichier:Chasser.gif]]  [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]]  [[Fichier:Installer son campement.gif]] {{action|Boire de l'eau d'un cactus}} {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+|bestiaire= {{animal|Lion}}  {{animal|Serpent Naja}}  {{animal|Termites Carnivores}}
+|rbase=-
+|rvégétales={{végétal|Serpolet}}
+|rminérales=
+|cMokona=2 cases
+|cnMokona=A3, B3
+|cInaho=6 cases
+|cnInaho=B4, B5, C3, C4, C6, C7
+|cKaraho=4 cases
+|cnKaraho=B7, C7, D8, E8
+}}
+
+{{Ficheterrain
+|banniere=[[Fichier:Bannière Montagne.png|700px|center]]
+|nom=Montagne
+|couleur=#e1c6a6
+|police=#000000
+|action=[[Fichier:Chasser.gif]]  [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]] [[Fichier:Appâter.gif]] [[Fichier:Ramasser des oeufs.gif]]  [[Fichier:Ramasser des pierres.gif]] [[Fichier:Ramasser des silex.gif]]  [[Fichier:Cueillir des plantes.gif]] [[File:Chercher des mineraux.gif]]  [[File:Excaver des pierres.gif]]  [[File:Excaver des silex.gif]]  {{action|Claquer du talon}}  [[Fichier:Installer son campement.gif]]  {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+|bestiaire= {{animal|Aigle}}  {{animal|Bélier}}  {{animal|Cochon Sauvage}}  {{animal|Grizzly}}  {{animal|Loup}}
+  {{animal|Lynx}}  {{animal|Ours Brun}}
+|rbase=[[Fichier:Viande.gif|link=Ressources de base#Viande]] [[Fichier:Pierre.gif|link=Ressources de base#Pierre]]
+|rvégétales={{végétal|Bourrache}} {{végétal|Joubarbe}} {{végétal|Scabieuse Succise}}
+|rminérales={{minéral|Cuivre}} {{minéral|Fer}} {{minéral|Quartz}}
+|cShaolan=4 cases
+|cnShaolan=A7, A8, A9, B8, B9
+|cMokona=3 cases
+|cnMokona=G6, G7, H7
+|cInaho=7 cases
+|cnInaho=G7, G8, H2, H3, H6, H7, H8
+|cKaraho=4 cases
+|cnKaraho=H7, H8, H9, I8, I9
+|cMelanah=13 cases
+|cnMelanah=F2, F3, F4, G1, G2, G3, G4, H1, H2, I1, I2, I3, I4
+}}
+
+{{Ficheterrain
+|banniere=[[File:BG_Jungle.jpg|center]]
+|nom=Jungle
+|couleur=#b9f836
+|police=#000000
+|action=[[Fichier:Chasser.gif]]  [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]]  [[Fichier:Appâter.gif]] [[Fichier:Ramasser des feuilles.gif]] [[Fichier:Ceuillir des fruits.gif]] [[Fichier:Cueillir des plantes.gif]] [[Fichier:Ramasser du bois.gif]]  [[Fichier:Ramasser des ossements.gif]]   [[Fichier:Couper du bois.gif]]   [[Fichier:Couper des feuilles.gif]]  [[Fichier:Installer son campement.gif]] {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+'''Autres:''' Creuser/Vérifier le contenu de votre fosse à ours
+|bestiaire= {{animal|Araignée Matoutou}}  {{animal|Crocodile}}  {{animal|Fourmilier}}  {{animal|Lion}}  {{animal|Nasique}}
+  {{animal|Panthère Noire}}  {{animal|Python}}  {{animal|Tatou}}  {{animal|Tigre}}  {{animal|Varan Venimeux}}
+|rbase=[[Fichier:Bois.gif|link=Ressources de base#Bois]] [[Fichier:Feuille.gif|link=Ressources de base#Feuille]] [[Fichier:Os.gif|link=Ressources de base#Os]] [[Fichier:Fruits et légumes.gif|link=Ressources de base#Fruits et légumes]]
+|rvégétales={{végétal|Houx}} {{végétal|Lierre terrestre}} {{végétal|Amanite phalloïde}} {{végétal|Noyer}} {{végétal|Muget}}
+|rminérales=aucune
+|cShaolan=13 cases
+|cnShaolan=B2, C3, C4, F3, F4, F5, F6, F8, G3, G4, G6, G8 
+|cMokona=10 cases
+|cnMokona=F2, F3, G2, G3, G4, G5, H2, H3, H4, H5
+|cInaho=8 cases
+|cnInaho=A1, B1, B2, D3, D4, D6, E5, F6
+|cKaraho=8 cases
+|cnKaraho=C5, D3, D4, D5, D6, E4, E5, F6
+|cMelanah=8 cases
+|cnMelanah=B5, C4, C5, D5, D6, E4, E6, E7
+|cNamoha=4 cases
+|cnNamoha=G3, H4, H5, I5, I6
+}}
+
+{{Ficheterrain
+|banniere=[[File:BG_Lisière.jpg|center]]
+|nom=Lisière
+|couleur=#c9fd63
+|police=#000000
+|action=[[Fichier:Ramasser du bois.gif]]  [[Fichier:Couper du bois.gif]]  [[Fichier:Recueillir des racines.gif]]  [[Fichier:Cueillir des plantes.gif]]  [[Fichier:Appâter.gif]]  [[Fichier:Chasser.gif]]  [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]]  [[Fichier:Installer son campement.gif]] {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+'''Autre:''' Creuser/Vérifier le contenu de votre fosse à ours 
+|bestiaire= {{animal|Araignée Matoutou}}  {{animal|Belette}}  {{animal|Castor}}  {{animal|Cerf}}  {{animal|Chien Sauvage}}
+  {{animal|Cochon Sauvage}}  {{animal|Oie}}  {{animal|Petite Araignée}}  {{animal|Renard}}
+|rbase=[[Fichier:Bois.gif|link=Ressources de base#Bois]] [[Fichier:Fruits et légumes.gif|link=Ressources de base#Fruits et légumes]]
+|rvégétales={{végétal|Agripaume}} {{végétal|Cynorrhodon}} {{végétal|Houx}} {{végétal|Cerise}} {{végétal|Coing}} {{végétal|Saponaire}} {{végétal|Sureau noir}}
+|rminérales=
+|cShaolan=11 cases
+|cnShaolan=E5, E6, E7, E8, G2, H2, H3, H4, H5, H7, H8
+|cMokona=2 cases
+|cnMokona=E2, F5
+|cInaho=6 cases
+|cnInaho=D7, E3, E4, E7, F5, G6
+|cKaraho=9 cases
+|cnKaraho=
+|cMelanah=9 cases
+|cnMelanah=
+|cNamoha=4 cases
+|cnNamoha=D2, D3, D4, D8
+}}
+
+{{Ficheterrain
+|banniere=[[File:BG_Plage.jpg|center]]
+|nom=Plage
+|couleur=#fffdad
+|police=#000000
+|action=[[File:Ramasser_des_coquillages.gif]]  [[File:Ramasser_des_galets.gif]]  [[Fichier:Cueillir des plantes.gif]]  [[Fichier:Appâter.gif]]  [[Fichier:Pêcher.gif]]  [[Fichier:Boire de l'eau salée.gif]]  [[Fichier:Poser un filet.gif]]  [[Fichier:Relever un filet.gif]]  [[Fichier:Se laver.gif]]  [[Fichier:Installer son campement.gif]] {{action|Poser votre panier de crabes}} {{action|Vérifier le contenu de votre panier de crabes}}
+|bestiaire= {{animal|Chien Sauvage}}  {{animal|Crabe}}  {{animal|Pélican}} {{animal|Varan Venimeux}}  
+|rbase=[[File:Poisson.gif|link=Ressources de base#Poisson]] [[File:Pierre.gif|link=Ressources de base#Pierre]] [[File:Coquillage.gif|link=Ressources de base#Coquillage]]
+|rvégétales={{végétal|Myrte}} {{végétal|Guimauve}}
+|rminérales=
+|cShaolan=
+|cnShaolan=
+|cMelanah=
+|cnMelanah=
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Plaine
+|couleur=#c9fd63
+|police=#000000
+|action=[[Fichier:Ramasser des feuilles.gif]] [[Fichier:Couper des feuilles.gif]]  [[Fichier:Recueillir des racines.gif]]  [[Fichier:Cueillir des plantes.gif]]  [[Fichier:Appâter.gif]]  [[Fichier:Chasser.gif]]  [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]]  [[Fichier:Installer son campement.gif]] {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}  
+'''Autre:''' Creuser/Vérifier le contenu de votre fosse à ours 
+|bestiaire= {{animal|Belette}}  {{animal|Fourmilier}}  {{animal|Lapin}} {{animal|Lièvre}} {{animal|Lion}} {{animal|Loup}} {{animal|Lynx}} {{animal|Pigeon}}  {{animal|Renard}}
+|rbase=[[Fichier:Feuille.gif|link=Ressources de base#Feuille]] [[Fichier:Fruits et légumes.gif|link=Ressources de base#Fruits et légumes]]
+|rvégétales={{végétal|Euphraise}} {{végétal|Laiteron}} {{végétal|Cerise}} {{végétal|Saponaire}}
+|rminérales=
+|cShaolan=
+|cnShaolan=
+|cMelanah=
+|cnMelanah=
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Cimetière
+|couleur=#dfc8a2
+|police=#000000
+|action=[[Fichier:Ramasser des ossements.gif]]  [[Fichier:Appâter.gif]]  [[Fichier:Chasser.gif]] {{action|Boire de l'eau d'un cactus}}
+'''Autres:''' Poser/Relever un piège à loup
+|bestiaire= {{animal|Petite Araignée}}  {{animal|Termites Carnivores}}
+|rbase=[[Fichier:Os.gif|link=Ressources de base#Os]]
+|rvégétales=
+|rminérales=
+|cInaho=2 cases
+|cnInaho=H9, I9
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Cratère
+|couleur=#dbb68a
+|police=#000000
+|action=[[Fichier:Appâter.gif]] [[Fichier:Ramasser des oeufs.gif]]  [[Fichier:Ramasser des pierres.gif]] [[Fichier:Ramasser des silex.gif]] [[File:Chercher des mineraux.gif]]  [[File:Excaver des pierres.gif]]  [[File:Excaver des silex.gif]] {{action|Claquer du talon}}  [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]]  [[Fichier:Installer son campement.gif]] {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+|bestiaire= {{animal|Aigle}}  {{animal|Bélier}}  {{animal|Panthère Noire}}  {{animal|Serpent Naja}}  {{animal|Tigre}}
+  {{animal|Renard Argenté}}
+|rbase=[[Fichier:Viande.gif|link=Ressources de base#Viande]] [[Fichier:Pierre.gif|link=Ressources de base#Pierre]] [[Fichier:Silex.gif|link=Ressources de base#Silex]]
+|rvégétales=
+|rminérales={{minéral|Houille}} {{minéral|Lapis-lazuli}} {{minéral|Quartz}}
+|cMelanah=8 cases
+|cnMelanah=A7, A8, A9, B7, B8, B9, C8, C9
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Marais
+|couleur=#64b998
+|action=[[Fichier:Ramasser des feuilles.gif]]  [[Fichier:Couper des feuilles.gif]]  [[Fichier:Cueillir des plantes.gif]]  [[File:Chercher des mineraux.gif]]  [[Fichier:Appâter.gif]]  [[Fichier:Chasser.gif]]  [[Fichier:Installer son campement.gif]] {{action|Chercher de l'argile}}
+'''Autre:''' Creuser/Vérifier le contenu de votre fosse à ours
+|bestiaire= {{animal|Crocodile}}  {{animal|Fourmilier}}  {{animal|Moustique Tigre}}  
+|rbase=[[Fichier:Feuille.gif|link=Ressources de base#Feuille]]
+|rvégétales={{végétal|Millet}}
+|rminérales={{minéral|Argile}} {{minéral|Grès}} {{minéral|Lapis-lazuli}}
+|cNamoha=18 cases
+|cnNamoha=E2, E4, E5, E7, E8, F2, F3, F4, F5, F6, F7, F8, G5, G6, G7, G8, H6, H7
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Volcan
+|couleur=#e7aea2
+|action=[[Fichier:Ramasser des pierres.gif]]  [[File:Excaver des pierres.gif]]  [[Fichier:Ramasser des silex.gif]]  [[File:Excaver des silex.gif]] [[File:Chercher des mineraux.gif]]  {{action|Claquer du talon}}  [[Fichier:Cueillir des plantes.gif]]  [[Fichier:Appâter.gif]] [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]]  [[Fichier:Installer son campement.gif]]  [[Fichier:Allumer une torche.gif]] {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+|bestiaire= {{animal|Aigle}} {{animal|Lynx}} {{animal|Tatou}}
+|rbase=[[Fichier:Pierre.gif|link=Ressources de base#Pierre]] [[Fichier:Silex.gif|link=Ressources de base#Silex]]
+|rminérales={{minéral|Cuivre}}  {{minéral|Houille}} {{minéral|Magnétite}} {{minéral|Quartz}}
+|cMokona=2 cases
+|cnMokona=B6, B9
+}}
+
+==Terrains marins==
+Une [[Bidouilles_de_pêche#Barque|barque]] est nécessaire pour se déplacer sur ses terrains.
+
+{{Ficheterrain
+|banniere=
+|nom=Barrière de corail
+|couleur=#2fcdfe
+|police=#000000
+|action=[[Fichier:Ramasser des crustacés.gif]]  [[Fichier:Appâter.gif]]  [[Fichier:Chasser un animal marin.gif]]  [[Fichier:Pêcher.gif]] [[Fichier:Poser un filet.gif]]  [[Fichier:Relever un filet.gif]] [[Fichier:Boire de l'eau salée.gif]]  [[Fichier:Se laver.gif]] {{action|Plonger admirer les coraux}}  {{action|Poser votre panier de crabes}} {{action|Vérifier le contenu de votre panier de crabes}}
+|bestiaire= {{animal|Calamar Géant}}  {{animal|Épaulard}}  {{animal|Fugu}}  {{animal|Narval}}  {{animal|Requin Bleu}}
+  {{animal|Requin Marteau}}  {{animal|Requin Scie}}   {{animal|Thon}}
+|rbase=[[Fichier:Coquillage.gif|link=Ressources de base#Coquillage]] [[Fichier:Poisson.gif|link=Ressources de base#Poisson]] [[Fichier:Icone Artefact.gif|link=:Catégorie:Artefact]]
+|cShaolan=3 cases
+|cnShaolan=D1, E1, F1
+|cMokona=1 case
+|cnMokona=B4
+|cInaho=2 cases
+|cnInaho=A9, I1
+|cKaraho=6 cases
+|cnKaraho=A9, E1, E9, F9, G1, I1
+}}
+
+{{Ficheterrain
+|banniere=[[File:BG_Lagon.jpg|center]]
+|nom=Lagon
+|couleur=#30ccff
+|police=#000000
+|action=[[Fichier:Appâter.gif]]  [[Fichier:Chasser un animal marin.gif]]  [[Fichier:Pêcher.gif]] [[Fichier:Poser un filet.gif]]  [[Fichier:Relever un filet.gif]] [[Fichier:Boire de l'eau salée.gif]]  [[Fichier:Se laver.gif]] {{action|Poser votre panier de crabes}} {{action|Vérifier le contenu de votre panier de crabes}}
+|bestiaire= {{animal|Crocodile}}  {{animal|Calamar Géant}}  {{animal|Épaulard}}  {{animal|Espadon}}  {{animal|Narval}}
+  {{animal|Requin Bleu}}  {{animal|Requin Marteau}}  {{animal|Requin Scie}}
+|rbase=[[Fichier:Poisson.gif|link=Ressources de base#Poisson]]
+|cShaolan=10 cases
+|cnShaolan=A1, A3, A4, A5, A6, B1, D5, E3, I1
+|cMokona=9 cases
+|cnMokona=A1, B1, C3, E9, F9, G8, G9, H9, I9
+|cInaho=15 cases
+|cnInaho=A2, A8, B9, C1, C9, D1, D9, E1, E9, F1, G1, I2, I3, I4, I5
+|cMelanah=7 cases
+|cnMelanah=D1, D9, E1, E9, F9, H4, H6
+|cNamoha=18 cases
+|cnNamoha=A1, C3, C7, D1, D9, G1, G2, G9, H1, H2, H8, H9, I1, I2, I3, I7, I8, I9
+}}
+
+==Terrains rares==
+Les Terrains rares sont uniques à une île, ou se retrouvent une seule (voir exceptionnellement deux fois) sur chaque île. Elles sont souvent rattachées à une quête. Aucun terrain marin n'est compris dans cette catégorie.
+{{Ficheterrain
+|banniere=[[File:BG_Site de crash.jpg|center]]
+|nom=Site de crash
+|couleur=#fa8780
+|action=[[Fichier:Ramasser des tôles.gif]]  [[Fichier:Ramasser du tissu.gif]] [[Fichier:Allumer une torche.gif]] [[Fichier:Chercher des amis.gif]]  [[Fichier:Chercher des objets civilisés.gif]]  [[Fichier:Appâter.gif]]
+|bestiaire= {{animal|Belette}}  {{animal|Chèvre}}  {{animal|Fourmilier}}  {{animal|Oie}}  {{animal|Pigeon}}  {{animal|Tatou}}    
+|rbase=[[Fichier:Tôle.gif|link=Ressources de base#Tôle]]  [[Fichier:Tissu.gif|link=Ressources de base#Tissu]]  [[Fichier:Artefact.gif|link=:Catégorie:Artefact]]
+|cShaolan=2 cases
+|cnShaolan=B3, H6
+|cMokona=2 cases
+|cnMokona=B5, I1
+|cInaho=2 cases
+|cnInaho=A5, H5
+|cKaraho=2 cases
+|cnKaraho=B8, H5
+|cMelanah=2 cases
+|cnMelanah=A1, H8
+|cNamoha=2 cases
+|cnNamoha=A7, I4
+}}
+
+{{Ficheterrain
+|banniere=[[File:BG_Épave pirate.jpg|center]]
+|nom=Épave pirate
+|couleur=#86e6fc
+|action=[[Fichier:Appâter.gif]]  [[Fichier:Pêcher.gif]]  [[Fichier:Chasser un animal marin.gif]] [[Fichier:Récupérer des bouts de bateau.gif]]  {{action|Rechercher du vieux tissu pirate}}
+|bestiaire= {{animal|Crabe}}  {{animal|Pélican}}  {{animal|Petite Araignée}}  {{animal|Bélouga}}  {{animal|Espadon}}  {{animal|Fugu}}  {{animal|Poisson Torpille}}   {{animal|Requin Marteau}}   {{animal|Thon}} 
+|rbase=[[Fichier:Bois.gif|link=Ressources de base#Bois]]  [[Fichier:Poisson.gif|link=Ressources de base#Poisson]]  [[Fichier:Tissu.gif|link=Ressources de base#Tissu]]
+|cShaolan=1 case
+|cnShaolan=I3
+|cMokona=2 cases
+|cnMokona=A2, F7
+|cInaho=1 case
+|cnInaho=B7
+|cKaraho=1 case
+|cnKaraho=E2
+|cMelanah=1 case
+|cnMelanah=E8
+|cNamoha=1 case
+|cnNamoha=A9
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Grotte
+|couleur=#cfb680
+|police=#000000
+|action=[[Fichier:Cueillir des plantes.gif]]  [[Fichier:Appâter.gif]]  [[Fichier:Chasser.gif]]  [[Fichier:Boire de l'eau fraîche.gif]]  [[Fichier:Se baigner en eau vive.gif]]  {{action|Plonger dans le lac souterrain}}
+|bestiaire= {{animal|Crocodile}}  {{animal|Grizzly}}  {{animal|Ours Brun}}  {{animal|Serpent Naja}}  {{animal|Tigre}}
+  {{animal|Varan Venimeux}}
+|rbase=[[Fichier:Artefact.gif|link=:Catégorie:Artefact]]
+|rvégétales={{végétal|Guimauve}}
+|cKaraho=1 case
+|cnKaraho=I7
+|cMelanah=1 case
+|cnMelanah=H3
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Îlot
+|couleur=#35c9ff
+|police=#000000
+|action=[[File:Ramasser_des_coquillages.gif]]  [[File:Ramasser_des_galets.gif]]  [[Fichier:Appâter.gif]]  [[Fichier:Pêcher.gif]]  [[Fichier:Boire de l'eau salée.gif]]  [[Fichier:Poser un filet.gif]]  [[Fichier:Relever un filet.gif]]  [[Fichier:Se laver.gif]] {{action|Poser votre panier de crabes}} {{action|Vérifier le contenu de votre panier de crabes}}
+|bestiaire= {{animal|Castor}}  {{animal|Chien Sauvage}}  {{animal|Crabe}}  {{animal|Crocodile}} {{animal|Moustique Tigre}}
+  {{animal|Pélican}} {{animal|Petite Araignée}}  
+|rbase=[[File:Poisson.gif|link=Ressources de base#Poisson]] [[File:Pierre.gif|link=Ressources de base#Pierre]] [[File:Coquillage.gif|link=Ressources de base#Coquillage]]
+|cShaolan=1 case
+|cnShaolan=E2
+|cMelanah=1 case
+|cnMelanah=H5
+}}
+
+{{Ficheterrain
+|banniere=[[File:BG_Vieille épave.jpg|center]]
+|nom=Vieille épave
+|couleur=#86e6fc
+|action=[[Fichier:Appâter.gif]]  [[Fichier:Pêcher.gif]]  [[Fichier:Chasser un animal marin.gif]]  [[Fichier:Ramasser du tissu.gif]]  [[Fichier:Récupérer des bouts de bateau.gif]]
+|bestiaire= {{animal|Crabe}}  {{animal|Moustique Tigre}}  {{animal|Bélouga}}  {{animal|Espadon}}  {{animal|Fugu}}  {{animal|Poisson Torpille}}   {{animal|Requin Scie}}   
+|rbase=[[Fichier:Bois.gif|link=Ressources de base#Bois]]  [[Fichier:Poisson.gif|link=Ressources de base#Poisson]]  [[Fichier:Tissu.gif|link=Ressources de base#Tissu]]
+|cShaolan=1 case
+|cnShaolan=A2
+|cMokona=1 case
+|cnMokona=E3
+|cInaho=1 case
+|cnInaho=H1
+|cKaraho=1 case
+|cnKaraho=H1
+|cMelanah=1 case
+|cnMelanah=F1
+|cNamoha=1 case
+|cnNamoha=F1
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Arbre creux
+|couleur=#c3fd5f
+|police=#000000
+|action=[[Fichier:Chasser.gif]]  [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]]  [[Fichier:Appâter.gif]] [[Fichier:Ramasser des feuilles.gif]] [[Fichier:Ceuillir des fruits.gif]] [[Fichier:Cueillir des plantes.gif]] [[Fichier:Couper des feuilles.gif]]  [[Fichier:Installer son campement.gif]] {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+'''Autre:''' Creuser/Vérifier le contenu de votre fosse à ours 
+|bestiaire= {{animal|Aigle}}  {{animal|Cerf}}  {{animal|Chèvre}}  {{animal|Lapin}}  {{animal|Lièvre}}
+  {{animal|Nasique}}  {{animal|Panthère Noire}}   {{animal|Python}}
+|rbase=[[Fichier:Feuille.gif|link=Ressources de base#Feuille]] [[Fichier:Fruits et légumes.gif|link=Ressources de base#Fruits et légumes]]
+|rvégétales={{végétal|Millepertuis}} {{végétal|Euphraise}} {{végétal|Saponaire}}
+|cShaolan=1 case
+|cnShaolan=G7
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Désert aride
+|couleur=#fffe07
+|police=#000000
+|action=[[Fichier:Cueillir des plantes.gif]]  [[Fichier:Appâter.gif]]  [[Fichier:Chasser.gif]]  [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]]  [[Fichier:Installer son campement.gif]] {{action|Boire de l'eau d'un cactus}} {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+|bestiaire= {{animal|Lion}}  {{animal|Serpent Naja}}  {{animal|Termites Carnivores}}
+|rbase=-
+|rvégétales={{végétal|Serpolet}}
+|rminérales=
+|cKaraho=1 case
+|cnKaraho=C8
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Grotte humide
+|couleur=#d3a07d
+|police=#000000
+|action=[[Fichier:Cueillir des plantes.gif]]  [[Fichier:Appâter.gif]]  [[Fichier:Chasser.gif]]  [[Fichier:Boire de l'eau fraîche.gif]]  [[Fichier:Se baigner en eau vive.gif]] {{action|Plonger dans le lac souterrain}}
+|bestiaire= {{animal|Crocodile}}  {{animal|Grizzly}}  {{animal|Ours Brun}}  {{animal|Serpent Naja}}  {{animal|Tigre}}
+  {{animal|Varan Venimeux}}
+|rbase=[[Fichier:Icone Artefact.gif|link=:Catégorie:Artefact]]
+|rvégétales={{végétal|Guimauve}} {{végétal|Algues gluantes}}
+|cShaolan=1 case
+|cnShaolan=B7
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Forêt dense
+|couleur=#9ceb0f
+|police=#000000
+|action=[[Fichier:Chasser.gif]]  [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]]  [[Fichier:Appâter.gif]] [[Fichier:Ramasser des feuilles.gif]] [[Fichier:Ceuillir des fruits.gif]] [[Fichier:Cueillir des plantes.gif]] [[Fichier:Ramasser du bois.gif]]  [[Fichier:Ramasser des ossements.gif]]   [[Fichier:Couper du bois.gif]]   [[Fichier:Couper des feuilles.gif]]  [[Fichier:Installer son campement.gif]] {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+'''Autres:''' Creuser/Vérifier le contenu de votre fosse à ours
+|bestiaire= {{animal|Araignée Matoutou}}  {{animal|Crocodile}}  {{animal|Fourmilier}}  {{animal|Lion}}  {{animal|Nasique}}
+  {{animal|Panthère Noire}}  {{animal|Python}}  {{animal|Tatou}}  {{animal|Tigre}}  {{animal|Varan Venimeux}}
+|rbase=[[Fichier:Bois.gif|link=Ressources de base#Bois]] [[Fichier:Feuille.gif|link=Ressources de base#Feuille]] [[Fichier:Os.gif|link=Ressources de base#Os]] [[Fichier:Fruits et légumes.gif|link=Ressources de base#Fruits et légumes]]
+|rvégétales={{végétal|Houx}} {{végétal|Lierre terrestre}} {{végétal|Amanite phalloïde}} {{végétal|Noyer}}
+|cNamoha=1 case
+|cnNamoha=G4
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Pic du volcan
+|couleur=#dfb3a0
+|action=[[Fichier:Ramasser des pierres.gif]]  [[File:Excaver des pierres.gif]]  [[Fichier:Ramasser des silex.gif]]  [[File:Excaver des silex.gif]] [[File:Chercher des mineraux.gif]]  [[Fichier:Cueillir des plantes.gif]]  [[Fichier:Appâter.gif]] [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]]  [[Fichier:Installer son campement.gif]]  [[Fichier:Allumer une torche.gif]] {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+|bestiaire= {{animal|Aigle}} {{animal|Lynx}} {{animal|Tatou}}
+|rbase=[[Fichier:Pierre.gif|link=Ressources de base#Pierre]] [[Fichier:Silex.gif|link=Ressources de base#Silex]]
+|rminérales={{minéral|Cuivre}}  {{minéral|Houille}} {{minéral|Magnétite}} {{minéral|Quartz}}
+|cMokona=1 case
+|cnMokona=B7
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Rocher pourpre
+|couleur=#6ad8f9
+|police=#000000
+|action=[[Fichier:Appâter.gif]]  [[Fichier:Chasser un animal marin.gif]]  [[Fichier:Pêcher.gif]] [[Fichier:Poser un filet.gif]]  [[Fichier:Relever un filet.gif]] [[Fichier:Boire de l'eau salée.gif]]  [[Fichier:Se laver.gif]]
+'''Autres:''' Poser / Vérifier le contenu de votre panier
+|bestiaire= {{animal|Crocodile}}  {{animal|Calamar Géant}}  {{animal|Épaulard}}  {{animal|Espadon}}  {{animal|Narval}}
+  {{animal|Requin Bleu}}  {{animal|Requin Marteau}}  {{animal|Requin Scie}}
+|rbase=[[Fichier:Poisson.gif|link=Ressources de base#Poisson]]
+|rvégétales=
+|rminérales=
+|cNamoha=1 case
+|cnNamoha=D7
+}}
+
+{{Ficheterrain
+|banniere=[[File:BG_Source.jpg|center]]
+|nom=Source
+|couleur=#d0ee8d
+|police=#000000
+|action=[[Fichier:Attraper_des_poissons.gif]]  [[File:Chercher des mineraux.gif]]  [[File:Chercher_du_sable_vert.gif]] [[Fichier:Cueillir des plantes.gif]]  [[Fichier:Appâter.gif]]  [[Fichier:Pêcher.gif]] [[Fichier:Poser un filet.gif]]  [[Fichier:Relever un filet.gif]]  [[Fichier:Boire de l'eau de source.gif]]  [[Fichier:Se baigner en eau vive.gif]] {{action|Poser votre panier de crabes}} {{action|Vérifier le contenu de votre panier de crabes}}
+|bestiaire= {{animal|Castor}}  {{animal|Moustique Tigre}}  {{animal|Pélican}}  {{animal|Tatou}}
+|rbase=[[Fichier:Poisson.gif|link=Ressources de base#Poisson]]
+|rvégétales={{végétal|Eucalyptus}} {{végétal|Cerise}} {{végétal|Guimauve}}
+|rminérales={{minéral|Grès}}  {{minéral|Sable à vert}}
+|cShaolan=2 cases
+|cnShaolan=C5, F7
+|cMokona=1 case
+|cnMokona=F4
+|cInaho=1 case
+|cnInaho=D5
+|cKaraho=1 case
+|cnKaraho=E6
+|cMelanah=1 case
+|cnMelanah=D4
+|cNamoha=1 case
+|cnNamoha=E6
+}}
+
+==Terrains spéciaux==
+{{Ficheterrain
+|banniere=
+|nom=Capitale
+|couleur=#ebdbc2
+|police=#000000
+|action=''Les capitales sont des locations non-officielles déterminées par la communauté de joueurs. Elles ont pour but de faciliter les trocs en devant des lieux de haute fréquentation entre survivants. Ce lieu ne remplace pas le terrain d'origine sur lequel il est, il offre des actions supplémentaires.''
+|cShaolan=2 cases
+|cnShaolan=F6 (Shaolis), C3 (Olana)
+|cMokona=1 case
+|cnMokona=F5 (Mataliki)
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Crique sauvage
+|couleur=#87e7ff
+|police=#000000
+|action=[[Fichier:Shaolan icon.gif]] [[Fichier:88511186.gif]] [[Fichier:43613240.gif]] [[Fichier:28571061.gif]] [[Fichier:14651835.gif]] [[Fichier:15932414.gif]] 
+|cShaolan=1 case
+|cnShaolan=I9
+|cMokona=1 case
+|cnMokona=B2
+|cInaho=1 case
+|cnInaho=G2
+|cKaraho=1 case
+|cnKaraho=F1
+|cMelanah=1 case
+|cnMelanah=I5
+|cNamoha=1 case
+|cnNamoha=H3
+}}
+
+{{Ficheterrain
+|banniere=[[File:Haka---Pirogue1.gif|center]] 
+|nom=Pirogue de Haka
+|couleur=#86e3f4
+|police=#000000
+|action=''Lieu de commerce où les joueurs peuvent échanger des [[Points d'aventure]] contre des ressources et artefacts.''
+''Pour plus d'information voir la page'' [[Pirogue de Haka]]
+|cShaolan=1 case
+|cnShaolan=D4
+|cMokona=1 case
+|cnMokona=D3
+|cInaho=1 case
+|cnInaho=A4
+|cKaraho=1 case
+|cnKaraho=D1
+|cMelanah=1 case
+|cnMelanah=G5
+|cNamoha=1 case
+|cnNamoha=F9
+}}
+
+{{Ficheterrain
+|banniere=[[File:BG_Ruine.jpg|center]]
+|nom=Ruine
+|couleur=#d5ed90
+|police=#000000
+|action=[[Fichier:Récupérer des pierres des fondations.gif]] [[Fichier:Entrer dans les ruines.gif]]  [[Fichier:Appâter.gif]] [[Fichier:Poser un piège.gif]] [[Fichier:Relever un piège.gif]] [[Fichier:Chercher des survivants.gif]] [[Fichier:Débrousailler.gif|60px]] {{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+'''Autres:''' Creuser / Vérifier le contenu de votre fosse
+
+Pour plus d'information, voir la page [[Ruines]]
+|bestiaire= {{animal|Grizzly}}  {{animal|Ours Brun}}  {{animal|Pélican}}  {{animal|Python}}  {{animal|Serpent Naja}}
+  {{animal|Termites Carnivores}}  {{animal|Ours Blanc}}  {{animal|Renard Argenté}}  {{animal|Tatou Argenté}}
+|rbase=[[Fichier:Pierre.gif|link=Ressources de base#Pierre]]  [[Fichier:Icone Artefact.gif|link=:Catégorie:Artefact]]
+|cShaolan=1 case
+|cnShaolan=D8 (Maraé Huna)
+|cMokona=1 case
+|cnMokona=D8 (La crypte du Krak)
+|cInaho=1 case
+|cnInaho=F3 (Dédale d'Omphalos)
+|cKaraho=1 case
+|cnKaraho=G4 (Karakula)
+|cMelanah=1 case
+|cnMelanah=G8 (Mit-Rahina)
+}}
+
+{{Ficheterrain
+|banniere=[[File:Buck2.jpg|center]] 
+|nom=Les six frères
+|couleur=#ffffff
+|police=#000000
+|action=''Lieux où les joueurs peuvent seulement à des heures précises échanger leur ressource contre d'autres. Ce lieu ne remplace pas le terrain d'origine sur lequel il est, il offre des actions supplémentaires lorsque le frère est présent.''
+
+''Pour plus d'information, voir la page'' [[Les six frères]]
+|cShaolan=1 case
+|cnShaolan=C6 (Chuck)
+|cMokona=1 case
+|cnMokona=E2 (Buck)
+|cInaho=1 case
+|cnInaho=E5 (Jack)
+|cKaraho=1 case
+|cnKaraho=I9 (Zack)
+|cMelanah=1 case
+|cnMelanah=G7 (Mike)
+|cNamoha=1 case
+|cnNamoha=E6 (Vince)
+}}
+
+{{Ficheterrain
+|banniere=
+|nom=Statue de l'ancien
+|couleur=#e9e5e1
+|police=#000000
+|action=[[Fichier:Chercher des survivants.gif]]
+'''Autres:''' Fouiller les lieux, Tenter de récupérer des pierres de la statue, Proposer son aide à l'Ancien, Faire une offrande à l'Ancien 
+''Pour plus d'information, voir la page'' [[Réveil des Anciens]]
+|rbase=[[Fichier:Pierre.gif|link=Ressources de base#Pierre]]
+|cShaolan=1 case
+|cnShaolan=C2
+|cMokona=1 case
+|cnMokona=H7
+|cInaho=1 case
+|cnInaho=C5
+|cKaraho=1 case
+|cnKaraho=A1
+|cMelanah=1 case
+|cnMelanah=C7
+}}
+
+{{Ficheterrain
+|banniere=[[File:BG_Temple_des_devs.jpg|center]]
+|nom=Temple des devs
+|couleur=#5d7c56
+|police=#000000
+|action=[[Image:Deplayer_temple_devs.gif]] 
+'''Autre:''' Essayer de déblayer l'entrée, Entrer dans le Temple des Dévs
+
+Pour plus d'information, voir la page [[Temple des devs]]
+|bestiaire= {{animal|Crocodile}}  {{animal|Moustique Tigre}} {{animal|Ours Blanc}}  {{animal|Renard Argenté}}  {{animal|Tatou Argenté}}
+|rbase=-
+|cNamoha=1 case
+|cnNamoha=E3
+}}
+
+==Trivia==
+*Certains terrains sont identifiés comme des Terrains Jumeaux. Ces terrains possèdent les mêmes actions qu'un des terrains classiques, mis à part qu'ils proposent en plus des actions spéciales pour une ou plusieurs quêtes.
+
+{| align="center"|
+!align="center"|Terrain jumeau
+!align="center"|Terrain classique
+|-
+|align="center"|{{Terrain|Arbre Creux}}
+|align="center"|{{Terrain|Clairière}}
+|-
+|align="center"|{{Terrain|Désert aride}}
+|align="center"|{{Terrain|Désert}}
+|-
+|align="center"|{{Terrain|Forêt dense}}
+|align="center"|{{Terrain|Jungle}}
+|-
+|align="center"|{{Terrain|Grotte humide}}
+|align="center"|{{Terrain|Grotte}}
+|-
+|align="center"|{{Terrain|Rocher pourpre}}
+|align="center"|{{Terrain|Lagon}}
+|-
+|align="center"|{{Terrain|Pic du volcan}}
+|align="center"|{{Terrain|Volcan}}
+|-
+|}
+
+
+
+==Liens externes==
+*[https://web.archive.org/web/20090717033113/http://forum.650km.com/index.php?topic=45560.0 Forum: Terrains]
+[[Catégorie:Terrain]]

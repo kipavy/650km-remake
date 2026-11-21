@@ -1,0 +1,14 @@
+jours = new Array("Dimanche","Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi");
+mois = new Array("01","02","03","04","05","06","07","08","09","10","11","12");
+calendrier = new Date();
+datecal = calendrier.getDate();
+jourcal = calendrier.getDay();
+moiscal = calendrier.getMonth();
+anneecal = calendrier.getFullYear();
+mjour = jours[jourcal];
+mmois = mois[moiscal];
+chronos = datecal add "/" add mmois add "/" add anneecal;
+_root.seconde = sec;
+_root.minute = mn;
+_root.heure = heure;
+_root.ok = 1;
