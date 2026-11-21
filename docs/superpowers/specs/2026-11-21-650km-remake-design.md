@@ -45,7 +45,8 @@ Le résultat attendu est un remake **le plus proche possible de l'identique** de
 
 - **Droits.** Les textes, images, sons et le code de 650km appartiennent à Studio Dekronia. L'autorisation du créateur couvre l'archivage et la préservation.
   - **Le dépôt de code reste privé pour toujours.** Il n'a pas vocation à être publié (décision du 2026-11-21). Les textes de l'interface (menus, boutons, noms d'actions, messages) peuvent donc rester directement dans les gabarits, comme dans l'original.
-  - **Les assets binaires (images, SWF, sons) et les gros contenus ne sont pas versionnés.** Les fichiers de données de contenu (5.3) suivent la même règle. Tout cela reste dans l'archive locale (`C:\Users\kikik\650km-archive`), copiée sur le serveur et lue au démarrage via un chemin configuré. Ce choix sert surtout à garder un dépôt léger.
+  - **Tous les textes du jeu sont versionnés dans le dépôt** (décision du 2026-11-21). Cela couvre les textes de l'interface dans les gabarits, ainsi que les fichiers de données de contenu (5.3) avec leurs noms, descriptions, textes de quêtes et valeurs. Chaque correction est ainsi tracée dans git.
+  - **Seuls les assets binaires (images, SWF, sons, polices) ne sont pas versionnés.** Ils restent dans l'archive locale (`C:\Users\kikik\650km-archive`), copiée sur le serveur et lue au démarrage via un chemin configuré, pour garder un dépôt léger.
 - **Sources.** Le serveur d'origine (Java/Spring Security) n'est pas récupérable. La logique est reconstruite à partir de sources, par ordre de priorité :
   1. les captures de 650km rétro, faites à partir du 2026-11-28 (HTML de chaque écran, comportement observé) ;
   2. le wiki Fandom (archivé en entier : 3 424 pages, 2 281 images) ;
@@ -70,8 +71,8 @@ Le propriétaire a choisi A.
 
 - **Un seul binaire Go** (`net/http`, `html/template`), compilable sans CGO. Pilote SQLite en Go pur, par exemple `modernc.org/sqlite`, pour compiler aussi bien pour x64 qu'ARM64.
 - **SQLite** en mode WAL. Un fichier unique, sauvegardé avec le LXC.
-- **Les gabarits sont dans le dépôt** : HTML maison, structure calquée sur les captures.
-  - **Les textes et assets du jeu sont hors du dépôt**, servis depuis le répertoire d'assets configuré : images, SWF, CSS d'origine et fichiers de données de contenu (voir 5.3).
+- **Les gabarits et les données de contenu sont dans le dépôt** : HTML calqué sur les captures, plus le contenu en YAML (voir 5.3).
+  - **Les assets binaires sont hors du dépôt**, servis depuis le répertoire d'assets configuré : images, SWF, sons et CSS d'origine.
   - Les gabarits contiennent la structure HTML et les textes de l'interface. Les libellés liés au contenu (noms et descriptions d'objets, textes de quêtes) viennent des fichiers de données.
 - **Ruffle** est auto-hébergé, dans une version figée, et servi depuis le répertoire d'assets.
 - **Les URL reprennent celles de l'original** autant que possible : `/public/accueil.html`, `/jeu/jouer.html`, `/j_security_check`, `/media/7/...`, etc. Ainsi, les liens internes du HTML et des SWF capturés fonctionnent sans réécriture.
@@ -115,7 +116,7 @@ Le propriétaire a choisi A.
 
 ### 5.3 Données de contenu
 
-- Le contenu est décrit dans des **fichiers de données YAML**, hors du dépôt, à côté des assets. Il comprend :
+- Le contenu est décrit dans des **fichiers de données YAML versionnés dans le dépôt** (`data/`). Il comprend :
   - objets, ressources et leurs durées de péremption ;
   - recettes (coût de fabrication, livre requis, aptitude requise) ;
   - terrains et leurs actions ;
@@ -130,7 +131,7 @@ Le propriétaire a choisi A.
   - quêtes, ruines et événements.
 - **Chaque valeur porte sa provenance** : `retro`, `wiki`, `forum` ou `guess`. Un rapport (« registre de fidélité ») liste toutes les valeurs `guess` restantes.
 - **Un outil d'extraction** (dans le dépôt) produit une première version de ces fichiers à partir du wikitext archivé (tableaux, modèles `{{objet|...}}`). Elle est ensuite relue et corrigée à la main.
-- **Le dépôt contient un schéma** et des tests de validation des fichiers de données, sans les données elles-mêmes. Il fournit aussi un mini-jeu de données fictif pour les tests.
+- **Le dépôt contient aussi un schéma** et des tests de validation des fichiers de données. Les tests du moteur utilisent un mini-jeu de données fictif, pour ne pas casser à chaque correction de contenu.
 - **Quêtes et ruines** : des machines à étapes décrites en données (conditions, actions disponibles, récompenses, textes). Un point d'accroche en Go est permis pour les cas que les données ne savent pas exprimer.
 
 ### 5.4 Comptes, social, administration
