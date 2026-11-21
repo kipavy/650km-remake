@@ -21,11 +21,12 @@ type server struct {
 	now     func() time.Time
 	mux     *http.ServeMux
 	pages   map[string]*pageTemplate
+	rng     *lockedRNG
 }
 
 // New builds the HTTP handler. now drives every time-dependent output.
 func New(cfg config.Config, c *content.Content, st *store.Store, now func() time.Time) http.Handler {
-	s := &server{cfg: cfg, content: c, st: st, now: now, mux: http.NewServeMux(), pages: loadTemplates()}
+	s := &server{cfg: cfg, content: c, st: st, now: now, mux: http.NewServeMux(), pages: loadTemplates(), rng: newLockedRNG()}
 	s.routes()
 	return s
 }
@@ -51,7 +52,8 @@ func (s *server) routes() {
 	s.mux.HandleFunc("POST /j_security_check", s.login)
 	s.mux.HandleFunc("/j_acegi_logout", s.logout)
 
-	s.mux.Handle("GET /jeu/jouer.html", s.requireUser(http.HandlerFunc(s.jouerPlaceholder)))
+	s.mux.Handle("GET /jeu/jouer.html", s.requireUser(http.HandlerFunc(s.jouer)))
+	s.mux.Handle("POST /jeu/action.html", s.requireUser(http.HandlerFunc(s.action)))
 }
 
 var contentTypes = map[string]string{

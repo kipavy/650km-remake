@@ -54,7 +54,7 @@ func checkCSRF(r *http.Request) bool {
 	if want == "" {
 		return false
 	}
-	return hmac.Equal([]byte(r.FormValue("_csrf")), []byte(want))
+	return hmac.Equal([]byte(r.PostFormValue("_csrf")), []byte(want))
 }
 
 func (s *server) requireUser(next http.Handler) http.Handler {

@@ -1,0 +1,92 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta http-equiv="Content-Language" content="fr" />
+    <title>650km :: Perdu dans l'océan, le jeu des aventuriers en slip!</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/media/7/css/style.css" type="text/css" />
+    <script language="JavaScript" type="text/javascript" src="/javascript/infobulle.js"></script>
+    <script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={publicPath:"/ruffle/",autoplay:"on",unmuteOverlay:"hidden",splashScreen:false,contextMenu:"off",letterbox:"on",warnOnUnsupportedContent:false,showSwfDownload:false};</script><script src="/ruffle/ruffle.js?v=3"></script>
+    <style type="text/css">
+        /* Provisional layout, to be recalibrated on the captured original. */
+        #menu-jeu li a { position: static; }
+        .niveau-vert { color: #5c8204; } .niveau-jaune { color: #b89500; }
+        .niveau-orange { color: #e98a15; } .niveau-rouge { color: #cd4f41; }
+        .jauge { display: block; height: 14px; }
+        #deplacer { float: left; width: 130px; margin: 7px 5px 0 0; }
+        #deplacer table { border-collapse: collapse; }
+        #deplacer td { width: 40px; height: 40px; text-align: center; padding: 0; }
+        #deplacer button { width: 38px; height: 38px; font-size: 16pt; cursor: pointer; background: #e7f2d2; border: 1px solid #557707; }
+        #deplacer .centre { font-size: 7pt; background: #F5EDE1; border: 1px solid #9B856D; }
+        #deplacer .coord { font-weight: bold; font-size: 9pt; }
+        #banniere-terrain { clear: both; width: 700px; margin: 5px 0; text-align: center; font-weight: bold; }
+        #mini-carte { float: right; width: 162px; margin: 7px 0 0 0; }
+        #mini-carte .carte-ligne { height: 18px; }
+        #mini-carte .carte-case { float: left; width: 16px; height: 16px; border: 1px solid #fff; font-size: 0; }
+        #mini-carte .ici { border-color: #cd4f41; }
+        #mini-carte .campement { border-color: #000; }
+        #liste-actions { list-style: none; margin: 0; padding: 0; }
+        #liste-actions li { float: left; margin: 4px; }
+        #liste-actions button { width: 100px; min-height: 60px; font-size: 7pt; cursor: pointer; background: #F5EDE1; border: 1px solid #9B856D; }
+        #liste-actions img { display: block; margin: 0 auto 2px; max-width: 50px; max-height: 50px; }
+        #se-nourrir { clear: both; width: 700px; margin-top: 10px; }
+        #se-nourrir input[type=number] { width: 4em; }
+        #objectifs ul { margin: 3px 0 0 15px; padding: 0; }
+    </style>
+</head>
+
+<body>
+<div id="page">
+    <div id="bulle"></div>
+    <div id="bulle-image"></div>
+    <div id="menu">
+        <div id="horloge-container">
+            <object type="application/x-shockwave-flash" data="/media/7/images/heure.swf" width="100" height="85">
+                <param name="movie" value="/media/7/images/heure.swf" />
+                <param name="flashvars" value="heure={{.Heure}}&amp;mn={{.Mn}}&amp;sec={{.Sec}}" />
+            </object>
+        </div>
+    </div>
+
+    <div id="main-menu-div">
+        <a id="mma1" href="/jeu/jouer.html" title="News"><i></i></a>
+        <a id="mma2" href="https://650km.fandom.com/wiki/Accueil" target="_blank" title="Aide"><i></i></a>
+        <a id="mma8" href="/j_acegi_logout" title="Déconnexion"><i></i></a>
+    </div>
+
+    <div id="maincol">
+        <div id="content">
+            <ul id="menu-jeu">
+                <li><a id="aobjectifs" class="active" href="/jeu/jouer.html">Jouer</a></li>
+                <li><a id="acampement">Campement</a></li>
+                <li><a id="aaptitudes">Aptitudes</a></li>
+                <li><a id="aressources">Ressources</a></li>
+                <li><a id="aartefacts">Artefacts</a></li>
+                <li><a id="alivres">Livres</a></li>
+                <li><a id="aequipment">Équipement</a></li>
+                <li><a id="abidouilles">Bidouilles</a></li>
+                <li><a id="aoutils">Outils</a></li>
+                <li><a id="aobjets_quete">Objets de quête</a></li>
+                <li><a id="afabrication">Fabrication</a></li>
+                <li><a id="adevotion">Dévotion</a></li>
+            </ul>
+
+            <div id="jeu">
+{{template "content" .}}
+            </div>
+            <div id="footer" style="height:40px;">
+                <ul style="margin-top:10px;">
+                    <li><a href="/public/reglement.html">Conditions d'utilisation</a></li>
+                    <li>-</li>
+                    <li><a href="/public/confidentialite.html">Confidentialité</a></li>
+                </ul>
+            </div>
+        </div>
+        <div id="main-bottom"></div>
+        <div style="clear:both"></div>
+        <div id="footer" style="margin-top:30px">650km © Omegames / Dekronia — archive privée</div>
+    </div>
+</div>
+</body>
+</html>

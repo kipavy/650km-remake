@@ -1,0 +1,88 @@
+{{define "content"}}
+{{with .Flash}}<div id="message">{{if .Error}}<div id="message-erreur">{{range .Messages}}{{.}} {{end}}</div>{{else}}<div id="message-information">{{range .Messages}}<b>{{.}}</b><br />{{end}}</div>{{end}}</div>{{end}}
+
+<div id="jouer-top">
+    <div id="deplacer">
+        {{if .MoveID}}
+        <table>
+            {{range .Moves}}<tr>
+                {{range .}}{{if .Center}}<td class="centre"><span class="coord">{{.Coord}}</span><br />{{.Name}}</td>{{else}}<td><form action="/jeu/action.html" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="action" value="{{$.MoveID}}" /><button type="submit" name="dir" value="{{.Dir}}" title="{{.Title}}">{{.Arrow}}</button></form></td>{{end}}
+                {{end}}
+            </tr>{{end}}
+        </table>
+        {{else}}
+        <p><span class="coord">{{.Coord}}</span><br />{{.Terrain.Name}}</p>
+        {{end}}
+    </div>
+
+    <div id="stats-joueur">
+        <fieldset>
+            <legend>État</legend>
+            <div id="info-joueur">
+                <div id="info-joueur-nom">Niveau {{.Level}}</div>
+                <div id="info-joueur-ile">{{.Island}}</div>
+            </div>
+            <div id="stats-energie">
+                <div id="energie-texte"><p>{{.Energy.Name}} :</p></div>
+                <div id="energie-barre">
+                    <div class="petite-barre-image-barre"><span class="jauge" style="width:{{.Energy.Width}}px;background:{{.Energy.Color}}"></span></div>
+                    <p>&nbsp;{{.Energy.Value}}%</p>
+                </div>
+            </div>
+            <div id="etat-sante">
+                {{range .Vitals}}<div class="petite-barre">
+                    <div class="petite-barre-texte">{{.Name}} : <span class="niveau-{{.Level}}">{{.Label}}</span> ({{.Value}}%)</div>
+                    <div class="petite-barre-image"><div class="petite-barre-image-barre"><span class="jauge" style="width:{{.Width}}px;background:{{.Color}}"></span></div></div>
+                </div>{{end}}
+            </div>
+            {{if .InComa}}<div id="maladie" class="maladie-texte">Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</div>{{end}}
+        </fieldset>
+    </div>
+
+    <div id="mini-carte" title="{{.Island}}">
+        {{range .Map}}<div class="carte-ligne">{{range .}}<span class="carte-case{{if .Here}} ici{{end}}{{if .Camp}} campement{{end}}" style="background:{{.Color}}" title="{{.Title}}"></span>{{end}}</div>
+        {{end}}
+    </div>
+</div>
+
+<div id="banniere-terrain">
+    {{if .Terrain.Banner}}<img src="/wiki-img/{{.Terrain.Banner}}" alt="{{.Terrain.Name}}" />{{else}}{{.Terrain.Name}}{{end}}
+</div>
+
+<div id="jouer-middle">
+    <div id="objectifs">
+        <fieldset>
+            <legend>Objectifs du niveau {{.Level}}</legend>
+            {{if .Objectives}}<ul>
+                {{range .Objectives}}<li class="{{if .Done}}objectif-atteint{{else}}objectif-non-atteint{{end}}">{{.Text}} : {{.Have}} / {{.Need}}</li>
+                {{end}}
+            </ul>{{else}}<p>Aucun objectif.</p>{{end}}
+        </fieldset>
+    </div>
+</div>
+
+<div id="jouer-bottom">
+    <div id="actions">
+        <fieldset>
+            <legend>Actions</legend>
+            {{if .Actions}}<ul id="liste-actions">
+                {{range .Actions}}<li><form action="/jeu/action.html" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><button type="submit" name="action" value="{{.ID}}" title="{{.Name}}">{{if .Image}}<img src="/wiki-img/{{.Image}}" alt="" />{{end}}{{.Name}}{{if .Energy}}<br />({{.Energy}} énergie){{end}}</button></form></li>
+                {{end}}
+            </ul>{{else}}<p>Aucune action possible ici.</p>{{end}}
+        </fieldset>
+    </div>
+</div>
+
+<div id="se-nourrir">
+    <fieldset>
+        <legend>Se nourrir</legend>
+        {{if .Food}}<form action="/jeu/action.html" method="post">
+            <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+            <input type="hidden" name="action" value="manger" />
+            {{range .Food}}<label>{{if .Image}}<img src="/wiki-img/{{.Image}}" alt="" width="25" height="25" />{{end}}{{.Name}} (x{{.Qty}}) <input type="number" name="eat[{{.ID}}]" min="0" max="{{.Qty}}" value="" /></label>
+            {{end}}
+            <input type="submit" class="submit" value="Manger" />
+        </form>{{else}}<p>Vous n'avez rien à manger.</p>{{end}}
+    </fieldset>
+</div>
+{{end}}

@@ -6,6 +6,7 @@ import (
 	"errors"
 	"html/template"
 	"net/http"
+	"slices"
 	"strings"
 
 	"km650/internal/store"
@@ -16,14 +17,19 @@ var templateFS embed.FS
 
 type pageTemplate = template.Template
 
-var publicPages = []string{"accueil", "inscription", "reglement", "confidentialite"}
+var (
+	publicPages = []string{"accueil", "inscription", "reglement", "confidentialite"}
+	jeuPages    = []string{"jouer", "nouveau"}
+)
 
 func loadTemplates() map[string]*pageTemplate {
 	pages := map[string]*pageTemplate{}
 	for _, p := range publicPages {
 		pages[p] = template.Must(template.ParseFS(templateFS, "templates/layout_public.tmpl", "templates/"+p+".tmpl"))
 	}
-	pages["jouer"] = template.Must(template.ParseFS(templateFS, "templates/jouer_placeholder.tmpl"))
+	for _, p := range jeuPages {
+		pages[p] = template.Must(template.ParseFS(templateFS, "templates/layout_jeu.tmpl", "templates/"+p+".tmpl"))
+	}
 	return pages
 }
 
@@ -57,8 +63,8 @@ func (s *server) render(w http.ResponseWriter, name string, data any) {
 }
 
 func templateRoot(name string) string {
-	if name == "jouer" {
-		return "jouer_placeholder.tmpl"
+	if slices.Contains(jeuPages, name) {
+		return "layout_jeu.tmpl"
 	}
 	return "layout_public.tmpl"
 }
@@ -134,10 +140,4 @@ func (s *server) inscriptionSubmit(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	http.Redirect(w, r, "/public/accueil.html?inscrit=1", http.StatusFound)
-}
-
-// jouerPlaceholder stands in until the game page exists.
-func (s *server) jouerPlaceholder(w http.ResponseWriter, r *http.Request) {
-	uid, _ := currentUser(r)
-	s.render(w, "jouer", struct{ UID int64 }{uid})
 }

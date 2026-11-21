@@ -357,11 +357,11 @@ func TestCSRF(t *testing.T) {
 	var okGood, okBad, okNone bool
 	s.requireUser(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		tok = csrfToken(r)
-		r.Form = url.Values{"_csrf": {tok}}
+		r.PostForm = url.Values{"_csrf": {tok}}
 		okGood = checkCSRF(r)
-		r.Form = url.Values{"_csrf": {"00" + tok[2:]}}
+		r.PostForm = url.Values{"_csrf": {"00" + tok[2:]}}
 		okBad = checkCSRF(r)
-		r.Form = url.Values{}
+		r.PostForm = url.Values{}
 		okNone = checkCSRF(r)
 	})).ServeHTTP(httptest.NewRecorder(), req)
 	if len(tok) != 64 || !okGood || okBad && tok[:2] != "00" || okNone {
