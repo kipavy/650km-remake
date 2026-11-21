@@ -1,11 +1,14 @@
 package web
 
 import (
+	"database/sql"
 	"net/http"
 	"net/url"
 	"regexp"
 	"strings"
 	"testing"
+
+	_ "modernc.org/sqlite"
 )
 
 func (e *testEnv) admin(t *testing.T) *http.Cookie {
@@ -87,5 +90,24 @@ func TestAdminCreatesInvite(t *testing.T) {
 	}
 	if !strings.Contains(body, "libre") {
 		t.Error("free invite not labelled")
+	}
+}
+
+func TestAdminSurvivesCorruptPlayerState(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	e.player(t)
+	uid, _ := e.st.Authenticate("Robinson", "vendredi")
+	db, err := sql.Open("sqlite", e.path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer db.Close()
+	if _, err := db.Exec(`UPDATE players SET state_json = '{garbage' WHERE user_id = ?`, uid); err != nil {
+		t.Fatal(err)
+	}
+	c := e.admin(t)
+	body := e.get(t, c, "/admin/")
+	if !strings.Contains(body, "Robinson") || !strings.Contains(body, "état illisible") {
+		t.Error("corrupt player not shown as unreadable")
 	}
 }

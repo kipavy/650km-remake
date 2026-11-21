@@ -30,6 +30,7 @@ type inviteView struct {
 type playerView struct {
 	Login, Island, Coord string
 	Level                int
+	Corrupt              bool
 }
 
 type adminData struct {
@@ -59,6 +60,10 @@ func (s *server) admin(w http.ResponseWriter, r *http.Request) {
 		island := s.content.Islands[p.Island].Name
 		if island == "" {
 			island = p.Island
+		}
+		if p.Corrupt {
+			d.Players = append(d.Players, playerView{Login: p.Login, Corrupt: true})
+			continue
 		}
 		d.Players = append(d.Players, playerView{Login: p.Login, Island: island, Coord: content.CellLabel(p.Row, p.Col), Level: p.Level})
 	}

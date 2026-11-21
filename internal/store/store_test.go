@@ -384,3 +384,28 @@ func TestListPlayers(t *testing.T) {
 		t.Errorf("alice %+v", got[0])
 	}
 }
+
+func TestListPlayersCorruptState(t *testing.T) {
+	s := openTest(t)
+	a := registerUser(t, s, "Alice", "secret1")
+	b := registerUser(t, s, "bob", "secret1")
+	if err := s.CreatePlayer(a, game.State{Level: 2}); err != nil {
+		t.Fatal(err)
+	}
+	if err := s.CreatePlayer(b, game.State{Level: 1}); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := s.db.Exec(`UPDATE players SET state_json = '{garbage' WHERE user_id = ?`, a); err != nil {
+		t.Fatal(err)
+	}
+	got, err := s.ListPlayers()
+	if err != nil || len(got) != 2 {
+		t.Fatalf("ListPlayers: %v, %+v", err, got)
+	}
+	if !got[0].Corrupt || got[0].UID != a || got[0].Login != "Alice" {
+		t.Errorf("corrupt row %+v", got[0])
+	}
+	if got[1].Corrupt || got[1].Level != 1 {
+		t.Errorf("healthy row %+v", got[1])
+	}
+}

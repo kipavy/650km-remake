@@ -20,8 +20,9 @@ import (
 var fixedNow = time.Date(2026, 11, 21, 17, 32, 56, 0, time.UTC)
 
 type testEnv struct {
-	h  http.Handler
-	st *store.Store
+	h    http.Handler
+	st   *store.Store
+	path string
 }
 
 func newEnv(t *testing.T, assets string) *testEnv {
@@ -32,14 +33,15 @@ func newEnv(t *testing.T, assets string) *testEnv {
 	if err != nil {
 		t.Fatal(err)
 	}
-	st, err := store.Open(filepath.Join(t.TempDir(), "test.db"))
+	dbPath := filepath.Join(t.TempDir(), "test.db")
+	st, err := store.Open(dbPath)
 	if err != nil {
 		t.Fatal(err)
 	}
 	t.Cleanup(func() { st.Close() })
 	now := func() time.Time { return fixedNow }
 	st.SetClock(now)
-	return &testEnv{h: New(cfg, c, st, now), st: st}
+	return &testEnv{h: New(cfg, c, st, now), st: st, path: dbPath}
 }
 
 func (e *testEnv) do(t *testing.T, method, target string, form url.Values, cookies ...*http.Cookie) *httptest.ResponseRecorder {

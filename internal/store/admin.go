@@ -1,6 +1,7 @@
 package store
 
 import (
+	"log"
 	"time"
 )
 
@@ -18,6 +19,7 @@ type PlayerSummary struct {
 	Level    int
 	Island   string
 	Row, Col int
+	Corrupt  bool // state_json could not be decoded
 }
 
 // ListInvites returns every invitation, newest first.
@@ -59,7 +61,10 @@ func (s *Store) ListPlayers() ([]PlayerSummary, error) {
 		}
 		st, err := decodeState(raw)
 		if err != nil {
-			return nil, err
+			log.Printf("store: player %d (%s): unreadable state: %v", p.UID, p.Login, err)
+			p.Corrupt = true
+			out = append(out, p)
+			continue
 		}
 		p.Level, p.Island, p.Row, p.Col = st.Level, st.Pos.Island, st.Pos.Row, st.Pos.Col
 		out = append(out, p)

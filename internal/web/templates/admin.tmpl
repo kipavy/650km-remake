@@ -17,7 +17,7 @@
         <legend>Joueurs</legend>
         {{if .Players}}<table>
             <tr><th>Login</th><th>Niveau</th><th>Île</th><th>Case</th></tr>
-            {{range .Players}}<tr><td>{{.Login}}</td><td>{{.Level}}</td><td>{{.Island}}</td><td>{{.Coord}}</td></tr>
+            {{range .Players}}<tr><td>{{.Login}}</td>{{if .Corrupt}}<td colspan="3"><i>état illisible</i></td>{{else}}<td>{{.Level}}</td><td>{{.Island}}</td><td>{{.Coord}}</td>{{end}}</tr>
             {{end}}
         </table>{{else}}<p>Aucun joueur.</p>{{end}}
     </fieldset>
