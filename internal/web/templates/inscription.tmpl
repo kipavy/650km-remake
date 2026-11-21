@@ -1,0 +1,61 @@
+{{define "content"}}
+<div id="fond-inscription"><img src="/media/7/images/inscription.jpg" alt="Bienvenue sur l'île"/></div>
+
+<div class="inscription">
+    {{if .Erreur}}
+    <div id="erreur">
+        <div class="titre">Inscription impossible</div>
+        <div class="souligne"></div>
+        <ul><li>{{.Erreur}}</li></ul>
+    </div>
+    {{end}}
+    <form method="POST" action="/public/inscription.html">
+        <h2>Rejoindre 650km!</h2>
+        <div class="souligne" style="width: 470px;"></div>
+        <div class="spacer-10h"></div>
+        <table>
+            <tr>
+                <td>Login <span class="asterix">*</span> :</td>
+                <td><input type="text" name="joueur.login" value="{{.Login}}" size="40" /></td>
+            </tr>
+            <tr>
+                <td>Mot de passe <span class="asterix">*</span> : </td>
+                <td><input type="password" name="joueur.password" value="" size="40" /></td>
+            </tr>
+            <tr>
+                <td>Mot de passe (confirmation) <span class="asterix">*</span>  : </td>
+                <td><input type="password" name="password2" value="" size="40" /></td>
+            </tr>
+            <tr>
+                <td>Code d'invitation <span class="asterix">*</span> :</td>
+                <td><input type="text" name="invitation" value="{{.Invitation}}" size="40" /></td>
+            </tr>
+        </table>
+
+        <div class="spacer-10h"></div>
+        <div class="spacer-10h"></div>
+
+        <h2>Finalisation</h2>
+        <div class="souligne"></div>
+        <div class="spacer-10h"></div>
+        <table class="validation">
+            <tr>
+                <td>
+                    <input type="checkbox" class="option" value="reglement" name="reglementChk"/>
+                    J'accepte les <a href="/public/reglement.html" target="_blank">conditions d'utilisation</a> et la <a href="/public/confidentialite.html" target="_blank">politique de confidentialité</a>
+                </td>
+            </tr>
+            <tr>
+                <td>&nbsp;</td>
+            </tr>
+            <tr>
+                <td>
+                    <div align="center">
+                        <input type="submit" class="submit" value="S'inscrire" />
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </form>
+</div>
+{{end}}

@@ -1,0 +1,89 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta http-equiv="Content-Language" content="fr" />
+    <title>650km :: Perdu dans l'océan, le jeu des aventuriers en slip!</title>
+    <meta name="Description" content="Jeu d'aventure gratuit sur le thème de la survie, jouable à partir d'un navigateur web. Faire évoluer son campement, fabriquer ses propres vêtements et explorer les îles sauvages."/>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/media/7/css/style.css" type="text/css" />
+
+    <script language="JavaScript" type="text/javascript" src="/javascript/infobulle.js"></script>
+    <script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={publicPath:"/ruffle/",autoplay:"on",unmuteOverlay:"hidden",splashScreen:false,contextMenu:"off",letterbox:"on",warnOnUnsupportedContent:false,showSwfDownload:false};</script><script src="/ruffle/ruffle.js?v=3"></script>
+    <style type="text/css">#main-menu-div-public{left:392px !important;width:259px !important;background:url(/media/7/images/menu_deconnecte_2026.png) 0 0 no-repeat !important}</style>
+</head>
+
+<body>
+<div id="page">
+    <div id="bulle"></div>
+    <div id="bulle-image"></div>
+    <div id="menu">
+        <div id="horloge-container">
+            <object type="application/x-shockwave-flash" data="/media/7/images/heure.swf" width="100" height="85">
+                <param name="movie" value="/media/7/images/heure.swf" />
+                <param name="flashvars" value="heure={{.Heure}}&amp;mn={{.Mn}}&amp;sec={{.Sec}}" />
+            </object>
+        </div>
+
+        <ul id="menu-connexion">
+            <li id="menuform">
+                <form action="/j_security_check" method="post">
+                    <input type="text" name="j_username" value="login" size="12" onFocus="if (value == 'login') {value =''}" onBlur="if (value == '') {value = 'login'}"/><br />
+                    <input type="password" name="j_password" value="password" size="12" onFocus="if (value == 'password') {value =''}" onBlur="if (value == '') {value = 'password'}"/><br />
+                    <input type="checkbox" class="noborder" name="_acegi_security_remember_me"/>Retenir<br />
+                    <input type="submit" class="submit" value="Connexion"/>
+                </form>
+            </li>
+            <li id="enligne" class="stats">{{.EnLigne}}</li>
+            <li id="nbinscrits" class="stats">{{.Inscrits}}</li>
+        </ul>
+    </div>
+
+    <div id="main-menu-div-public">
+        <a id="mmpa1" href="/public/accueil.html"><i>Accueil</i></a>
+        <a id="mmpa2" href="/public/inscription.html"><i>Inscription</i></a>
+        <a id="mmpa3" href="https://650km.fandom.com/wiki/Accueil" target="_blank"><i>Aide</i></a>
+    </div>
+
+    <div id="maincol">
+
+        <div id="content">
+            <object type="application/x-shockwave-flash" width="700" height="140" data="/media/7/images/header.swf">
+                <param id="banniereobj" name="movie" value="/media/7/images/header.swf" />
+            </object>
+
+            <div>
+
+<script type="text/javascript">
+(function () {
+  if (!document.addEventListener || window.gardeEnvoi) return; window.gardeEnvoi = 1;
+  document.addEventListener('submit', function (e) {
+    var f = e.target; if (!f || f.tagName !== 'FORM') return;
+    if (f.getAttribute('data-envoye')) { e.preventDefault(); return; }
+    if (e.defaultPrevented) return;
+    f.setAttribute('data-envoye', '1');
+    setTimeout(function () { f.removeAttribute('data-envoye'); }, 8000);
+  }, false);
+})();
+</script>
+
+{{template "content" .}}
+
+            </div>
+            <div id="footer" style="height:40px;">
+                <ul style="margin-top:10px;">
+                    <li><a href="/public/reglement.html">Conditions d'utilisation</a></li>
+                    <li>-</li>
+                    <li><a href="/public/confidentialite.html">Confidentialité</a></li>
+                </ul>
+            </div>
+        </div>
+        <div id="main-bottom">
+        </div>
+
+<div>
+		<div style="clear:both"></div>
+		<div id="footer" style="margin-top:30px">650km © Omegames / Dekronia — archive privée</div>
+    </div>
+</body>
+</html>

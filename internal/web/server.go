@@ -1,0 +1,111 @@
+// Package web serves the original assets, the public pages and the game pages.
+package web
+
+import (
+	"crypto/rand"
+	"net/http"
+	"os"
+	"path"
+	"strings"
+	"time"
+
+	"km650/internal/config"
+	"km650/internal/content"
+	"km650/internal/store"
+)
+
+type server struct {
+	cfg     config.Config
+	content *content.Content
+	st      *store.Store
+	now     func() time.Time
+	mux     *http.ServeMux
+	pages   map[string]*pageTemplate
+}
+
+// New builds the HTTP handler. now drives every time-dependent output.
+func New(cfg config.Config, c *content.Content, st *store.Store, now func() time.Time) http.Handler {
+	s := &server{cfg: cfg, content: c, st: st, now: now, mux: http.NewServeMux(), pages: loadTemplates()}
+	s.routes()
+	return s
+}
+
+func (s *server) ServeHTTP(w http.ResponseWriter, r *http.Request) { s.mux.ServeHTTP(w, r) }
+
+func (s *server) routes() {
+	static := staticHandler(s.cfg.Assets)
+	for _, p := range []string{"/media/", "/ruffle/", "/javascript/", "/wiki-img/"} {
+		s.mux.Handle("GET "+p, static)
+	}
+	s.mux.Handle("GET /favicon.ico", static)
+
+	s.mux.HandleFunc("GET /{$}", func(w http.ResponseWriter, r *http.Request) {
+		http.Redirect(w, r, "/public/accueil.html", http.StatusFound)
+	})
+	s.mux.HandleFunc("GET /public/accueil.html", s.accueil)
+	s.mux.HandleFunc("GET /public/inscription.html", s.inscriptionForm)
+	s.mux.HandleFunc("POST /public/inscription.html", s.inscriptionSubmit)
+	s.mux.HandleFunc("GET /public/reglement.html", s.staticPage("reglement"))
+	s.mux.HandleFunc("GET /public/confidentialite.html", s.staticPage("confidentialite"))
+
+	s.mux.HandleFunc("POST /j_security_check", s.login)
+	s.mux.HandleFunc("/j_acegi_logout", s.logout)
+
+	s.mux.Handle("GET /jeu/jouer.html", s.requireUser(http.HandlerFunc(s.jouerPlaceholder)))
+}
+
+var contentTypes = map[string]string{
+	".css":  "text/css; charset=utf-8",
+	".js":   "text/javascript; charset=utf-8",
+	".wasm": "application/wasm",
+	".swf":  "application/x-shockwave-flash",
+	".png":  "image/png",
+	".gif":  "image/gif",
+	".jpg":  "image/jpeg",
+	".jpeg": "image/jpeg",
+	".webp": "image/webp",
+	".svg":  "image/svg+xml",
+	".ico":  "image/x-icon",
+	".mp3":  "audio/mpeg",
+	".xml":  "text/xml; charset=utf-8",
+}
+
+// noDirFS hides directories so http.FileServer never lists them.
+type noDirFS struct{ http.FileSystem }
+
+func (f noDirFS) Open(name string) (http.File, error) {
+	file, err := f.FileSystem.Open(name)
+	if err != nil {
+		return nil, err
+	}
+	st, err := file.Stat()
+	if err != nil || st.IsDir() {
+		file.Close()
+		return nil, os.ErrNotExist
+	}
+	return file, nil
+}
+
+func staticHandler(root string) http.Handler {
+	fsrv := http.FileServer(noDirFS{http.Dir(root)})
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		p := path.Clean("/" + r.URL.Path)
+		if strings.HasSuffix(r.URL.Path, "/") || strings.Contains(r.URL.Path, "..") {
+			http.NotFound(w, r)
+			return
+		}
+		// Windows' registry may map extensions to odd types; pin the ones we serve.
+		if ct, ok := contentTypes[strings.ToLower(path.Ext(p))]; ok {
+			w.Header().Set("Content-Type", ct)
+		}
+		fsrv.ServeHTTP(w, r)
+	})
+}
+
+func randomKey() []byte {
+	k := make([]byte, 32)
+	if _, err := rand.Read(k); err != nil {
+		panic(err)
+	}
+	return k
+}
