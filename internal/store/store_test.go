@@ -329,3 +329,58 @@ func TestWithPlayerRollbackOnError(t *testing.T) {
 		t.Fatalf("state changed after failing fn: %+v", got)
 	}
 }
+
+func TestListInvites(t *testing.T) {
+	s := openTest(t)
+	now := time.Unix(1000, 0)
+	s.SetClock(func() time.Time { return now })
+	free, err := s.CreateInvite(7)
+	if err != nil {
+		t.Fatal(err)
+	}
+	now = now.Add(time.Hour)
+	used, err := s.CreateInvite(0)
+	if err != nil {
+		t.Fatal(err)
+	}
+	uid, err := s.Register("Vendredi", "secret1", used)
+	if err != nil {
+		t.Fatal(err)
+	}
+	got, err := s.ListInvites()
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(got) != 2 {
+		t.Fatalf("got %d invites", len(got))
+	}
+	if got[0].Code != used || got[0].UsedBy != uid || got[0].UsedByLogin != "Vendredi" || got[0].CreatedAt.Unix() != now.Unix() {
+		t.Errorf("newest invite %+v", got[0])
+	}
+	if got[1].Code != free || got[1].CreatedBy != 7 || got[1].UsedBy != 0 || got[1].UsedByLogin != "" {
+		t.Errorf("oldest invite %+v", got[1])
+	}
+}
+
+func TestListPlayers(t *testing.T) {
+	s := openTest(t)
+	b := registerUser(t, s, "bob", "secret1")
+	a := registerUser(t, s, "Alice", "secret1")
+	registerUser(t, s, "nostate", "secret1")
+	for uid, lvl := range map[int64]int{a: 3, b: 1} {
+		st := game.State{Level: lvl, Pos: game.Pos{Island: "ile1", Row: 2, Col: int(uid)}}
+		if err := s.CreatePlayer(uid, st); err != nil {
+			t.Fatal(err)
+		}
+	}
+	got, err := s.ListPlayers()
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(got) != 2 || got[0].Login != "Alice" || got[1].Login != "bob" {
+		t.Fatalf("players %+v", got)
+	}
+	if got[0].UID != a || got[0].Level != 3 || got[0].Island != "ile1" || got[0].Row != 2 || got[0].Col != int(a) {
+		t.Errorf("alice %+v", got[0])
+	}
+}

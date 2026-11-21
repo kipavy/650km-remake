@@ -1,0 +1,25 @@
+{{define "content"}}
+{{template "flash" .Flash}}
+<div id="admin">
+    <fieldset>
+        <legend>Invitations</legend>
+        <form action="/admin/invitation" method="post">
+            <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+            <input type="submit" class="submit" value="Créer une invitation" />
+        </form>
+        {{if .Invites}}<table>
+            <tr><th>Code</th><th>Créée le</th><th>État</th></tr>
+            {{range .Invites}}<tr><td><code>{{.Code}}</code></td><td>{{.Created}}</td><td>{{if .UsedBy}}utilisée par {{.UsedBy}}{{else}}libre{{end}}</td></tr>
+            {{end}}
+        </table>{{else}}<p>Aucune invitation.</p>{{end}}
+    </fieldset>
+    <fieldset>
+        <legend>Joueurs</legend>
+        {{if .Players}}<table>
+            <tr><th>Login</th><th>Niveau</th><th>Île</th><th>Case</th></tr>
+            {{range .Players}}<tr><td>{{.Login}}</td><td>{{.Level}}</td><td>{{.Island}}</td><td>{{.Coord}}</td></tr>
+            {{end}}
+        </table>{{else}}<p>Aucun joueur.</p>{{end}}
+    </fieldset>
+</div>
+{{end}}

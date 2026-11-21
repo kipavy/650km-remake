@@ -72,8 +72,12 @@ func decodeFlash(s string) (flash, bool) {
 }
 
 func newFlashCookie(r *http.Request, value string, maxAge int) *http.Cookie {
+	path := "/jeu/"
+	if strings.HasPrefix(r.URL.Path, "/admin/") {
+		path = "/admin/"
+	}
 	return &http.Cookie{
-		Name: flashCookieName, Value: value, Path: "/jeu/", MaxAge: maxAge,
+		Name: flashCookieName, Value: value, Path: path, MaxAge: maxAge,
 		HttpOnly: true, SameSite: http.SameSiteLaxMode, Secure: r.TLS != nil,
 	}
 }

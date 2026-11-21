@@ -23,12 +23,17 @@ type pageBase struct {
 	Heure, Mn, Sec int
 	CSRF           string
 	Flash          *flash
+	IsAdmin        bool
 }
 
 // chrome fills the clock and CSRF token shared by every game page.
 func (s *server) chrome(r *http.Request) pageBase {
 	paris := s.now().In(s.cfg.Location)
-	return pageBase{Heure: paris.Hour(), Mn: paris.Minute(), Sec: paris.Second(), CSRF: csrfToken(r)}
+	b := pageBase{Heure: paris.Hour(), Mn: paris.Minute(), Sec: paris.Second(), CSRF: csrfToken(r)}
+	if uid, ok := currentUser(r); ok {
+		b.IsAdmin, _ = s.st.IsAdmin(uid)
+	}
+	return b
 }
 
 // base is chrome plus the pending flash, which it consumes.
@@ -65,18 +70,29 @@ func (s *server) loadState(w http.ResponseWriter, r *http.Request, onNew func(ui
 
 type mutation func(st *game.State) (game.Result, error)
 
+// guardPost caps the body and checks the CSRF token; it writes the refusal and returns false on failure.
+func guardPost(w http.ResponseWriter, r *http.Request) bool {
+	r.Body = http.MaxBytesReader(w, r.Body, maxActionBody)
+	if !checkCSRF(r) {
+		http.Error(w, "Requête refusée.", http.StatusForbidden)
+		return false
+	}
+	return true
+}
+
+// redirectFlash stores f and sends the browser back to page with a 303.
+func redirectFlash(w http.ResponseWriter, r *http.Request, page string, f flash) {
+	setFlash(w, r, f)
+	http.Redirect(w, r, page, http.StatusSeeOther)
+}
+
 // postHandler runs the common POST pipeline; parse validates the form before the player lock is taken.
 func (s *server) postHandler(page string, parse func(form url.Values) (mutation, string)) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
-		r.Body = http.MaxBytesReader(w, r.Body, maxActionBody)
-		if !checkCSRF(r) {
-			http.Error(w, "Requête refusée.", http.StatusForbidden)
+		if !guardPost(w, r) {
 			return
 		}
-		done := func(f flash) {
-			setFlash(w, r, f)
-			http.Redirect(w, r, page, http.StatusSeeOther)
-		}
+		done := func(f flash) { redirectFlash(w, r, page, f) }
 		fn, bad := parse(r.PostForm)
 		if bad != "" {
 			done(flash{Error: true, Messages: []string{bad}})
