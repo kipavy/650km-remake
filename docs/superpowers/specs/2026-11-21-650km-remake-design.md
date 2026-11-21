@@ -44,8 +44,8 @@ Le résultat attendu est un remake **le plus proche possible de l'identique** de
 ## 3. Contraintes
 
 - **Droits.** Les textes, images, sons et le code de 650km appartiennent à Studio Dekronia. L'autorisation du créateur couvre l'archivage et la préservation.
-  - Le dépôt de code ne contient **aucun asset ni texte du jeu**. Ils restent dans l'archive locale (`C:\Users\kikik\650km-archive`), copiée sur le serveur et lue au démarrage via un chemin configuré.
-  - Le dépôt de code reste privé.
+  - **Le dépôt de code reste privé pour toujours.** Il n'a pas vocation à être publié (décision du 2026-11-21). Les textes de l'interface (menus, boutons, noms d'actions, messages) peuvent donc rester directement dans les gabarits, comme dans l'original.
+  - **Les assets binaires (images, SWF, sons) et les gros contenus ne sont pas versionnés.** Les fichiers de données de contenu (5.3) suivent la même règle. Tout cela reste dans l'archive locale (`C:\Users\kikik\650km-archive`), copiée sur le serveur et lue au démarrage via un chemin configuré. Ce choix sert surtout à garder un dépôt léger.
 - **Sources.** Le serveur d'origine (Java/Spring Security) n'est pas récupérable. La logique est reconstruite à partir de sources, par ordre de priorité :
   1. les captures de 650km rétro, faites à partir du 2026-11-28 (HTML de chaque écran, comportement observé) ;
   2. le wiki Fandom (archivé en entier : 3 424 pages, 2 281 images) ;
@@ -72,7 +72,7 @@ Le propriétaire a choisi A.
 - **SQLite** en mode WAL. Un fichier unique, sauvegardé avec le LXC.
 - **Les gabarits sont dans le dépôt** : HTML maison, structure calquée sur les captures.
   - **Les textes et assets du jeu sont hors du dépôt**, servis depuis le répertoire d'assets configuré : images, SWF, CSS d'origine et fichiers de données de contenu (voir 5.3).
-  - Les gabarits contiennent la structure HTML. Les libellés propres au jeu (descriptions d'objets, textes de quêtes) viennent des fichiers de données.
+  - Les gabarits contiennent la structure HTML et les textes de l'interface. Les libellés liés au contenu (noms et descriptions d'objets, textes de quêtes) viennent des fichiers de données.
 - **Ruffle** est auto-hébergé, dans une version figée, et servi depuis le répertoire d'assets.
 - **Les URL reprennent celles de l'original** autant que possible : `/public/accueil.html`, `/jeu/jouer.html`, `/j_security_check`, `/media/7/...`, etc. Ainsi, les liens internes du HTML et des SWF capturés fonctionnent sans réécriture.
 
@@ -105,8 +105,9 @@ Le propriétaire a choisi A.
   - les remises à zéro quotidiennes (stèle, sieste).
 
   Ces tâches sont rattrapables au redémarrage : on les calcule depuis la date, sans dépendre d'une exécution manquée.
+- **Le multiplicateur de temps sert aux tests et à l'admin**, pas à un mode de jeu accéléré. Il n'accélère que les vitesses : jauges, énergie, maladies, coma, péremption. Le calendrier reste réel (jours Europe/Paris, événements quotidiens, ouverture des ruines, Nowel, remises à zéro quotidiennes). Une horloge injectable permet aussi les tests.
 - **Fichier de configuration** (`config.yaml`) :
-  - multiplicateur de temps ;
+  - multiplicateur de temps (1 par défaut) ;
   - surcharges de probabilités et de formules ;
   - chemin des assets et des données ;
   - comptes administrateurs ;
@@ -160,6 +161,10 @@ Le propriétaire a choisi A.
    - les écarts relevés avec le wiki.
 
    Le compte progressera au fil de parties normales, que le propriétaire joue lui-même. Aucun automate ne joue.
+
+   Le compte de capture **n'est pas membre Patreon**. Les valeurs observées sont donc celles de la V2 : pas d'énergie accélérée ni d'actions moins chères, et aucun écran réservé aux membres Patreon.
+   - Si une capture montre un élément propre à Patreon, il est exclu du catalogue.
+   - L'accès anticipé (réservé aux membres Patreon) n'est pas utilisé : la capture commence le 2026-11-28.
 1. **Boucle de base**, jouable de bout en bout sur une île :
    - inscription et connexion ;
    - installation du campement ;
