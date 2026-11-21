@@ -1,5 +1,7 @@
 # Rapport de fidélité
 
+Ce rapport compte les sources par entrée. Le détail des estimations au niveau des champs, les rapprochements carte/wiki des îles et les données ignorées sont dans `data/extract-log.md` (journal de l'extraction) et `data/CHANGES.md` (relecture et corrections).
+
 ## Provenance par fichier
 
 | Fichier | retro | wiki | forum | guess | Total |

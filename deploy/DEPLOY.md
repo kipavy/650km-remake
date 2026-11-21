@@ -30,7 +30,7 @@ pct start <CTID>
 pct enter <CTID>
 ```
 
-Le jeu n'a besoin que d'un seul port TCP (8650 par défaut) et de ~200 Mo de disque pour les fichiers (assets inclus), plus la base SQLite.
+Le jeu n'a besoin que d'un seul port TCP (8650 par défaut) et d'environ 100 Mo de disque pour les fichiers (binaire ~15 Mo, `assets/` ~55 Mo, `data/` < 1 Mo), plus la base SQLite.
 
 ## 3. Préparer l'utilisateur et le répertoire (dans le LXC)
 
@@ -42,7 +42,7 @@ install -d -o km650 -g km650 -m 750 /opt/650km
 
 ## 4. Copier les fichiers (depuis le poste de dev)
 
-Partir de `config.example.yaml`, copié en `config.yaml` puis édité : changer **impérativement** `admin.login` et `admin.password`.
+Partir de `config.example.yaml`, copié en `config.yaml` puis édité : changer **impérativement** `admin.login` et `admin.password`. Le serveur refuse de démarrer si `admin.login` est déjà le nom d'un compte joueur, et signale au démarrage un mot de passe resté à `change-me`.
 
 ```bash
 cp config.example.yaml config.yaml    # éditer admin.login / admin.password
@@ -104,7 +104,8 @@ La base SQLite (`/opt/650km/650km.db`) est dans le rootfs du CT, donc couverte p
 # poste de dev
 git pull && bash deploy/build.sh
 scp bin/650km-linux-amd64 root@<IP_LXC>:/opt/650km/650km-linux-amd64.new
-rsync -av assets/ data/ ...   # seulement si ces dossiers ont changé (data/ vers /opt/650km/data/, assets/ vers /opt/650km/assets/)
+rsync -av assets/ root@<IP_LXC>:/opt/650km/assets/   # seulement si assets/ a changé
+rsync -av data/   root@<IP_LXC>:/opt/650km/data/     # seulement si data/ a changé
 
 # dans le LXC
 mv /opt/650km/650km-linux-amd64.new /opt/650km/650km-linux-amd64

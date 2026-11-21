@@ -75,7 +75,11 @@ func Report(c *content.Content, cfg config.Config) string {
 	var b strings.Builder
 	fs := files(c)
 
-	b.WriteString("# Rapport de fidélité\n\n## Provenance par fichier\n\n")
+	b.WriteString("# Rapport de fidélité\n\n")
+	b.WriteString("Ce rapport compte les sources par entrée. Le détail des estimations au niveau des champs, " +
+		"les rapprochements carte/wiki des îles et les données ignorées sont dans " +
+		"`data/extract-log.md` (journal de l'extraction) et `data/CHANGES.md` (relecture et corrections).\n\n")
+	b.WriteString("## Provenance par fichier\n\n")
 	b.WriteString("| Fichier | " + strings.Join(sources, " | ") + " | Total |\n")
 	b.WriteString("|---|" + strings.Repeat("---:|", len(sources)+1) + "\n")
 	totals := map[string]int{}
