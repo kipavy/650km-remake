@@ -182,7 +182,7 @@ type stockView struct {
 	Equipped        bool
 }
 
-type slotView struct{ Slot, Name, Image string }
+type slotView struct{ Slot, Name, Image, Silhouette string }
 
 type inventaireData struct {
 	pageBase

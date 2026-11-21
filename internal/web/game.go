@@ -6,6 +6,7 @@ import (
 	"encoding/binary"
 	"encoding/json"
 	"fmt"
+	"log"
 	"net/http"
 	"net/url"
 	"sort"
@@ -121,10 +122,16 @@ var vitalLabels = map[content.Vital][4]string{
 
 var levelNames = [4]string{"vert", "jaune", "orange", "rouge"}
 
-var levelColors = map[string]string{"vert": "#5c8204", "jaune": "#d9b300", "orange": "#e98a15", "rouge": "#cd4f41"}
+// Bar fills sampled from Screenshot_V2.jpg (orange gauges, energy bar). The screenshot shows no
+// green, yellow or red gauge: those three are guesses in the same light palette.
+var levelColors = map[string]string{
+	"vert":   "#b6e67c", // guess
+	"jaune":  "#f6dc6a", // guess
+	"orange": "#f8b76a",
+	"rouge":  "#f2897a", // guess
+}
 
-// energyColor is the green of the energy bar on the V2 screenshot.
-const energyColor = "#8fe07a"
+const energyColor = "#8cec7b"
 
 // vitalLevel maps a gauge value to its label and level: 76-100, 51-75, 26-50, 0-25.
 func vitalLevel(v content.Vital, n int) (label, level string) {
@@ -213,6 +220,12 @@ var equipmentSlots = [4][3]string{
 	{"outil", "pieds", ""},
 }
 
+// slotSilhouettes are the faded outlines the original drew in empty slots (none for tete and outil).
+var slotSilhouettes = map[string]string{
+	"arme": "Arme_grand.gif", "bouclier": "Bouclier_grand.gif", "corps": "Veste_grand.gif", "jambes": "Pantalon_grand.gif",
+	"main_droite": "Maind_grand.gif", "main_gauche": "Maing_grand.gif", "pieds": "Pieds_grand.gif",
+}
+
 // campObjectiveImage illustrates the own_camp objective (icon of the action).
 const campObjectiveImage = "Installer_son_campement.gif"
 
@@ -231,7 +244,10 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	d.Player = s.playerChrome(st)
 	d.AtCamp = st.Camp != nil && *st.Camp == st.Pos
 	if uid, ok := currentUser(r); ok {
-		d.Login, _ = s.st.Login(uid)
+		var err error
+		if d.Login, err = s.st.Login(uid); err != nil {
+			log.Printf("login of user %d: %v", uid, err)
+		}
 	}
 	if !st.Created.IsZero() {
 		d.HasDays = true
@@ -273,7 +289,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	d.Defense = d.Attack
 	for i, row := range equipmentSlots {
 		for j, slot := range row {
-			d.Equipment[i][j].Slot = slot
+			d.Equipment[i][j] = slotView{Slot: slot, Silhouette: imgURL(slotSilhouettes[slot])}
 			if id := st.Equipped[slot]; slot != "" && id != "" {
 				d.Equipment[i][j] = slotView{Slot: slot, Name: s.name(id), Image: s.image(id)}
 			}

@@ -8,40 +8,52 @@ import (
 	"km650/internal/game"
 )
 
+// miniMapSize is the side of the mini-map box (the commented-out #carte rule of style.css).
+const miniMapSize = 90
+
 // playerChrome is the per-player part of the game layout: terrain banner and mini-map.
 type playerChrome struct {
 	Banner, Terrain string
 	Island          string
 	MapImage        string
+	Map             *miniMapView
 	Here, Camp      *marker
 }
 
-// marker is a position on the mini-map image, in percent of its size.
+// miniMapView scales and shifts the map image so that its 9x9 grid exactly fills the box (px).
+type miniMapView struct{ W, H, X, Y string }
+
+// marker is the centre of a cell on the mini-map, in percent of the grid.
 type marker struct{ Left, Top string }
 
-// mapMarker centres a marker on cell p of the island's map grid; nil without a map.
-func mapMarker(is content.Island, p game.Pos) *marker {
+func cellMarker(p game.Pos) *marker {
+	return &marker{
+		Left: fmt.Sprintf("%.2f", (float64(p.Col)+0.5)*100/9),
+		Top:  fmt.Sprintf("%.2f", (float64(p.Row)+0.5)*100/9),
+	}
+}
+
+// miniMap crops the island image to its grid area; nil without a usable map.
+func miniMap(is content.Island) *miniMapView {
 	g := is.MapGrid
-	if is.MapImage == "" || g.Width == 0 || g.Height == 0 {
+	if is.MapImage == "" || g.Cell <= 0 {
 		return nil
 	}
-	x := g.X + (float64(p.Col)+0.5)*g.Cell
-	y := g.Y + (float64(p.Row)+0.5)*g.Cell
-	return &marker{
-		Left: fmt.Sprintf("%.2f", x*100/float64(g.Width)),
-		Top:  fmt.Sprintf("%.2f", y*100/float64(g.Height)),
-	}
+	k := miniMapSize / (9 * g.Cell)
+	px := func(v float64) string { return fmt.Sprintf("%.1f", v) }
+	return &miniMapView{W: px(float64(g.Width) * k), H: px(float64(g.Height) * k), X: px(-g.X * k), Y: px(-g.Y * k)}
 }
 
 func (s *server) playerChrome(st *game.State) *playerChrome {
 	t, _ := game.TerrainAt(s.content, st.Pos)
 	is := s.content.Islands[st.Pos.Island]
-	pc := &playerChrome{
-		Banner: imgURL(t.Banner), Terrain: t.Name, Island: is.Name,
-		MapImage: imgURL(is.MapImage), Here: mapMarker(is, st.Pos),
+	pc := &playerChrome{Banner: imgURL(t.Banner), Terrain: t.Name, Island: is.Name, MapImage: imgURL(is.MapImage), Map: miniMap(is)}
+	if pc.Map == nil {
+		return pc
 	}
+	pc.Here = cellMarker(st.Pos)
 	if st.Camp != nil && st.Camp.Island == st.Pos.Island {
-		pc.Camp = mapMarker(is, *st.Camp)
+		pc.Camp = cellMarker(*st.Camp)
 	}
 	return pc
 }

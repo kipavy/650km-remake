@@ -205,6 +205,7 @@ func leaveComa(s *State, cfg config.Config, now time.Time, res *Result) error {
 	} else {
 		s.Pos = s.Start
 	}
+	visit(s, s.Pos)
 	res.Messages = append(res.Messages, "Vous sortez du coma.")
 	return nil
 }

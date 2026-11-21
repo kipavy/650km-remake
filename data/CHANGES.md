@@ -105,6 +105,11 @@ Désaccords carte / wiki (la carte l'emporte) :
 
 ## Ressources
 
+Icônes non archivées (fichiers numérotés du wiki, ex. `71125274.gif`) remplacées dans l'extracteur
+(`resourceImageFix`) par l'icône archivée au nom de la ressource : Bois, Fruits et légumes,
+Scabieuse succise, Silex, Tissu. 78 icônes d'objets restent non archivées (journal du test
+`TestResourceImagesExist`).
+
 `Ressources de base` (11) plus `Ressources minérales`, `végétales` et `chimiques`
 (44, non consommables) : les recettes en ont besoin. Aucune action ne les produit encore.
 

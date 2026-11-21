@@ -285,11 +285,15 @@ func TestLeaveComaAfterDuration(t *testing.T) {
 	s = comaState(c)
 	camp := Pos{"test", 6, 6}
 	s.Camp = &camp
+	s.Visited = nil // the wake-up cell must be marked by leaving the coma itself
 	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: ActionComaExit}, late); err != nil {
 		t.Fatal(err)
 	}
 	if s.Pos != camp {
 		t.Errorf("pos %+v, want camp", s.Pos)
+	}
+	if !IsVisited(&s, camp) {
+		t.Errorf("wake-up cell not visited: %v", s.Visited)
 	}
 }
 

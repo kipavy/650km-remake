@@ -63,6 +63,9 @@ func resourceRow(row []string, consumable bool) (content.Resource, bool) {
 	}
 	name := wikitext.PlainText(m[1])
 	r := content.Resource{ID: ID(name), Name: name, Image: firstFile(row[0]), Consumable: consumable, Source: "wiki"}
+	if f, ok := resourceImageFix[r.ID]; ok {
+		r.Image = f
+	}
 	if sm := spoilRe.FindStringSubmatch(all); sm != nil {
 		r.SpoilPerDay = atoi(sm[1])
 	}
@@ -76,4 +79,14 @@ func resourceRow(row []string, consumable bool) (content.Resource, bool) {
 		r.Consumable = true
 	}
 	return r, true
+}
+
+// resourceImageFix replaces resource icons whose file (an uploaded number such as
+// 71125274.gif) was not archived by the archived icon named after the resource.
+var resourceImageFix = map[string]string{
+	"bois":              "Bois.gif",
+	"fruits_et_legumes": "Fruits_et_légumes.gif",
+	"scabieuse_succise": "Scabieuse_Succise.gif",
+	"silex":             "Silex.gif",
+	"tissu":             "Tissu.gif",
 }

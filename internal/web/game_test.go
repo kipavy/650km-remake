@@ -122,6 +122,8 @@ func TestJouerShowsVitalsAndActions(t *testing.T) {
 		`src="/wiki-img/Plage.png"`, `src="/wiki-img/Sant%C3%A9.gif"`, `id="equipement-attaque"><p>10<`, `id="equipement-defense"><p>10<`,
 		"Se nourrir", `action="/jeu/action.html"`,
 		`id="main-menu-div"`, `id="menu-jeu"`, "/j_acegi_logout",
+		`src="/wiki-img/Pieds_grand.gif"`, `src="/wiki-img/Arme_grand.gif"`, `href="/jeu/jouer.html">Actualiser<`,
+		`background:#8cec7b`, `background:#b6e67c`,
 		`id="objectifs"`, "Niveau 1 - Objectifs restants", `src="/wiki-img/feuille.png"`, "Feuille : 0 / 5",
 	} {
 		if !strings.Contains(body, want) {
@@ -341,8 +343,10 @@ func TestJouerMiniMap(t *testing.T) {
 	body := e.get(t, c, "/jeu/jouer.html")
 	for _, want := range []string{
 		`<a href="/jeu/carte.html"`, `id="carte"`, `src="/wiki-img/Carte_shaolan.jpg"`,
-		// B2 on a 500x525 map whose grid starts at (20, 20) with 53.33 px cells.
-		`class="marqueur-position" style="left:20.00%;top:19.05%"`,
+		// The 500x525 map is scaled by 90/(9*53.33) and shifted by its (20, 20) grid origin.
+		`style="width:93.8px;height:98.4px;left:-3.8px;top:-3.8px"`,
+		// markers are placed over the grid only: B2 is the centre of row 1, column 1.
+		`class="marqueur-position" style="left:16.67%;top:16.67%"`,
 	} {
 		if !strings.Contains(body, want) {
 			t.Errorf("jouer lacks %q", want)
@@ -358,7 +362,7 @@ func TestJouerMiniMap(t *testing.T) {
 	}); err != nil {
 		t.Fatal(err)
 	}
-	if body := e.get(t, c, "/jeu/jouer.html"); !strings.Contains(body, `class="marqueur-campement" style="left:94.66%;top:90.15%"`) {
+	if body := e.get(t, c, "/jeu/jouer.html"); !strings.Contains(body, `class="marqueur-campement" style="left:94.44%;top:94.44%"`) {
 		t.Error("camp marker missing or misplaced")
 	}
 }
@@ -395,5 +399,24 @@ func TestCarteShowsDiscoveredCells(t *testing.T) {
 	}
 	if strings.Contains(body, "ZgotmplZ") {
 		t.Error("template produced ZgotmplZ")
+	}
+}
+
+func TestEquippedItemReplacesSilhouette(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	uid, _ := e.st.Authenticate("Robinson", "vendredi")
+	if err := e.st.WithPlayer(uid, func(s *game.State) error {
+		s.Equipped["pieds"] = "ficelle"
+		return nil
+	}); err != nil {
+		t.Fatal(err)
+	}
+	body := e.get(t, c, "/jeu/jouer.html")
+	if strings.Contains(body, "Pieds_grand.gif") || !strings.Contains(body, `src="/wiki-img/ficelle.png" alt="Ficelle"`) {
+		t.Error("equipped item does not replace the feet silhouette")
+	}
+	if !strings.Contains(body, "Arme_grand.gif") {
+		t.Error("empty weapon slot lost its silhouette")
 	}
 }

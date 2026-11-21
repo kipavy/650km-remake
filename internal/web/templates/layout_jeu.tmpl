@@ -13,8 +13,8 @@
            (geometry measured on sources/wiki/images/Screenshot_V2.jpg and SeDeplacer.jpg). */
         /* mini-map: the commented-out #carte rule of style.css, plus the markers */
         #menu-extras li#mini-carte { height: auto; padding-bottom: 10px; }
-        #carte { display: block; position: relative; height: 90px; width: 90px; border: solid #9b856d 1px; }
-        #carte img { display: block; width: 90px; height: 90px; }
+        #carte { display: block; position: relative; overflow: hidden; height: 90px; width: 90px; border: solid #9b856d 1px; }
+        #carte img { position: absolute; } /* scaled and shifted so that only the 9x9 grid shows */
         #carte span { position: absolute; width: 6px; height: 6px; margin: -4px 0 0 -4px; border: 1px solid #fff; font-size: 0; }
         #carte .marqueur-position { background: #cd4f41; border-radius: 4px; }
         #carte .marqueur-campement { background: #000; }
@@ -31,10 +31,14 @@
         #deplacer .fleche-o { left: 8px; top: 53px; } #deplacer .fleche-e { left: 96px; top: 53px; }
         #deplacer .fleche-so { left: 11px; top: 94px; } #deplacer .fleche-s { left: 52px; top: 97px; } #deplacer .fleche-se { left: 92px; top: 94px; }
         #position-texte { width: 115px; text-align: center; font-weight: bold; }
-        /* equipment panel: the 180x264 #equipement of style.css, scaled to the top band of the screenshot */
-        #jouer-top #equipement { float: left; margin: 9px 0 0 10px; zoom: 0.8; }
-        #equipement-attaque, #equipement-defense { float: left; }
-        #equipement .equipement-case img { width: 50px; height: 50px; margin-top: 8px; }
+        /* equipment panel: style.css sizes it 180x264 (combat page); the screenshot's is about 157x205 */
+        #jouer-top #equipement { float: left; width: 156px; height: 204px; margin: 7px 0 0 10px; }
+        #jouer-top #equipement .equipement-case { width: 52px; height: 51px; }
+        #jouer-top #equipement-attaque, #jouer-top #equipement-defense { float: left; width: 52px; height: 51px; padding: 0; }
+        #jouer-top #equipement-attaque p, #jouer-top #equipement-defense p { margin-left: 0; padding-top: 8px; }
+        #jouer-top #equipement .equipement-case img { width: 48px; height: 48px; margin-top: 1px; }
+        /* « > Actualiser » after the objectives legend */
+        #objectifs .actualiser { color: #505050; font-weight: normal; font-style: italic; }
         /* action icons are POST buttons */
         .action-icone button, #actions-disponibles button { border: 0; padding: 0; background: none; cursor: pointer; }
         #actions-disponibles form { display: inline; }
@@ -63,7 +67,7 @@
         </div>
 
         <ul id="menu-extras">
-            {{with .Player}}<li id="mini-carte"><a href="/jeu/carte.html" title="Carte de {{.Island}}"><span id="carte"><img src="{{.MapImage}}" alt="Carte de {{.Island}}" />{{with .Camp}}<span class="marqueur-campement" style="left:{{.Left}}%;top:{{.Top}}%"></span>{{end}}{{with .Here}}<span class="marqueur-position" style="left:{{.Left}}%;top:{{.Top}}%"></span>{{end}}</span></a></li>{{end}}
+            {{with .Player}}{{if .Map}}<li id="mini-carte"><a href="/jeu/carte.html" title="Carte de {{.Island}}"><span id="carte"><img src="{{.MapImage}}" alt="Carte de {{.Island}}" style="width:{{.Map.W}}px;height:{{.Map.H}}px;left:{{.Map.X}}px;top:{{.Map.Y}}px" />{{with .Camp}}<span class="marqueur-campement" style="left:{{.Left}}%;top:{{.Top}}%"></span>{{end}}{{with .Here}}<span class="marqueur-position" style="left:{{.Left}}%;top:{{.Top}}%"></span>{{end}}</span></a></li>{{end}}{{end}}
             <li><a href="/jeu/jouer.html">Jouer</a></li>
             <li><a href="/jeu/inventaire.html">Inventaire</a></li>
             <li><a href="/jeu/fabrication.html">Fabrication</a></li>

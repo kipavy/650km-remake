@@ -254,7 +254,7 @@ func TestResources(t *testing.T) {
 	if v.SpoilPerDay != 2 || !reflect.DeepEqual(v.Eat, map[content.Vital]int{"faim": 5, "sante": 2, "hygiene": -2}) {
 		t.Errorf("viande = %+v", v)
 	}
-	if b := byID["bois"]; b.Consumable || b.Name != "Bois" || b.Image != "45343258.gif" {
+	if b := byID["bois"]; b.Consumable || b.Name != "Bois" || b.Image != "Bois.gif" {
 		t.Errorf("bois = %+v", b)
 	}
 	if _, ok := byID["fer"]; !ok {
@@ -523,5 +523,36 @@ func TestIslandMaps(t *testing.T) {
 		if cfg.Width != g.Width || cfg.Height != g.Height || g.Cell <= 0 {
 			t.Errorf("%s: map_grid %+v, image is %dx%d", i.ID, g, cfg.Width, cfg.Height)
 		}
+	}
+}
+
+const assetImagesDir = "../../assets/wiki-img"
+
+func TestResourceImagesExist(t *testing.T) {
+	c, err := content.Load("../../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	entries, err := os.ReadDir(assetImagesDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	served := map[string]bool{}
+	for _, e := range entries {
+		served[e.Name()] = true
+	}
+	for _, id := range sortedKeys(c.Resources) {
+		if img := c.Resources[id].Image; img == "" || !served[img] {
+			t.Errorf("resource %s: image %q not in %s", id, img, assetImagesDir)
+		}
+	}
+	var missing []string
+	for _, id := range sortedKeys(c.Items) {
+		if img := c.Items[id].Image; img != "" && !served[img] {
+			missing = append(missing, id+" ("+img+")")
+		}
+	}
+	if len(missing) > 0 {
+		t.Logf("known gap: %d item image(s) not archived: %v", len(missing), missing)
 	}
 }

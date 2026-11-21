@@ -34,7 +34,7 @@
     </div>
 
     <div id="equipement">
-        {{range $i, $row := .Equipment}}{{range $j, $c := $row}}{{if and (eq $i 0) (eq $j 0)}}<div id="equipement-attaque"><p>{{$.Attack}}</p></div>{{else if and (eq $i 0) (eq $j 2)}}<div id="equipement-defense"><p>{{$.Defense}}</p></div>{{else}}<div class="equipement-case">{{if $c.Image}}<img src="{{$c.Image}}" alt="{{$c.Name}}" title="{{$c.Name}}" />{{end}}</div>{{end}}{{end}}{{end}}
+        {{range $i, $row := .Equipment}}{{range $j, $c := $row}}{{if and (eq $i 0) (eq $j 0)}}<div id="equipement-attaque"><p>{{$.Attack}}</p></div>{{else if and (eq $i 0) (eq $j 2)}}<div id="equipement-defense"><p>{{$.Defense}}</p></div>{{else}}<div class="equipement-case">{{if $c.Image}}<img src="{{$c.Image}}" alt="{{$c.Name}}" title="{{$c.Name}}" />{{else if $c.Silhouette}}<img src="{{$c.Silhouette}}" alt="" />{{end}}</div>{{end}}{{end}}{{end}}
     </div>
 </div>
 
@@ -52,7 +52,7 @@
 <div id="jouer-middle">
     <div id="objectifs">
         <fieldset>
-            <legend>Niveau {{.Level}} - Objectifs restants</legend>
+            <legend>Niveau {{.Level}} - Objectifs restants <span class="actualiser">&gt; <a href="/jeu/jouer.html">Actualiser</a></span></legend>
             {{range .Objectives}}<div class="objectif" title="{{.Name}} : {{.Have}} / {{.Need}}">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="40" height="40" />{{else}}{{.Name}}{{end}}<br />{{if .Done}}<img src="/media/7/images/ok.png" alt="atteint" />{{else}}{{.Remaining}}{{end}}</div>
             {{else}}<p>Aucun objectif.</p>{{end}}
         </fieldset>

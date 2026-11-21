@@ -35,7 +35,7 @@
   source: wiki
 - id: bois
   name: Bois
-  image: 45343258.gif
+  image: Bois.gif
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -135,7 +135,7 @@
   source: wiki
 - id: fruits_et_legumes
   name: Fruits et légumes
-  image: 71125274.gif
+  image: Fruits_et_légumes.gif
   consumable: true
   spoil_per_day: 5
   eat:
@@ -329,7 +329,7 @@
   source: wiki
 - id: scabieuse_succise
   name: Scabieuse succise
-  image: Scabieuse_succise.gif
+  image: Scabieuse_Succise.gif
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -343,7 +343,7 @@
   source: wiki
 - id: silex
   name: Silex
-  image: 64952438.gif
+  image: Silex.gif
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -364,7 +364,7 @@
   source: wiki
 - id: tissu
   name: Tissu
-  image: 58576106.gif
+  image: Tissu.gif
   consumable: false
   spoil_per_day: 0
   eat: {}
