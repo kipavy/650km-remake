@@ -28,9 +28,14 @@ type testEnv struct {
 
 func newEnv(t *testing.T, assets string) *testEnv {
 	t.Helper()
+	return newEnvData(t, assets, "../content/testdata/mini")
+}
+
+func newEnvData(t *testing.T, assets, data string) *testEnv {
+	t.Helper()
 	cfg := config.Default()
 	cfg.Assets = assets
-	c, err := content.Load("../content/testdata/mini")
+	c, err := content.Load(data)
 	if err != nil {
 		t.Fatal(err)
 	}
