@@ -59,16 +59,16 @@
         <div id="content">
             <ul id="menu-jeu">
                 <li><a id="aobjectifs" class="active" href="/jeu/jouer.html">Jouer</a></li>
-                <li><a id="acampement">Campement</a></li>
-                <li><a id="aaptitudes">Aptitudes</a></li>
-                <li><a id="aressources">Ressources</a></li>
+                <li><a id="acampement" href="/jeu/campement.html">Campement</a></li>
+                <li><a id="aaptitudes" href="/jeu/aptitudes.html">Aptitudes</a></li>
+                <li><a id="aressources" href="/jeu/inventaire.html">Ressources</a></li>
                 <li><a id="aartefacts">Artefacts</a></li>
                 <li><a id="alivres">Livres</a></li>
                 <li><a id="aequipment">Équipement</a></li>
                 <li><a id="abidouilles">Bidouilles</a></li>
                 <li><a id="aoutils">Outils</a></li>
                 <li><a id="aobjets_quete">Objets de quête</a></li>
-                <li><a id="afabrication">Fabrication</a></li>
+                <li><a id="afabrication" href="/jeu/fabrication.html">Fabrication</a></li>
                 <li><a id="adevotion">Dévotion</a></li>
             </ul>
 
@@ -90,3 +90,4 @@
 </div>
 </body>
 </html>
+{{define "flash"}}{{with .}}<div id="message">{{if .Error}}<div id="message-erreur">{{range .Messages}}{{.}} {{end}}</div>{{else}}<div id="message-information">{{range .Messages}}<b>{{.}}</b><br />{{end}}</div>{{end}}</div>{{end}}{{end}}

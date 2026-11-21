@@ -54,6 +54,14 @@ func (s *server) routes() {
 
 	s.mux.Handle("GET /jeu/jouer.html", s.requireUser(http.HandlerFunc(s.jouer)))
 	s.mux.Handle("POST /jeu/action.html", s.requireUser(http.HandlerFunc(s.action)))
+	s.mux.Handle("GET /jeu/inventaire.html", s.requireUser(http.HandlerFunc(s.inventaire)))
+	s.mux.Handle("POST /jeu/inventaire.html", s.requireUser(s.equipPost()))
+	s.mux.Handle("GET /jeu/fabrication.html", s.requireUser(http.HandlerFunc(s.fabrication)))
+	s.mux.Handle("POST /jeu/fabrication.html", s.requireUser(s.craftPost()))
+	s.mux.Handle("GET /jeu/campement.html", s.requireUser(http.HandlerFunc(s.campement)))
+	s.mux.Handle("GET /jeu/aptitudes.html", s.requireUser(http.HandlerFunc(s.aptitudes)))
+	s.mux.Handle("POST /jeu/aptitudes.html", s.requireUser(s.allocatePost()))
+	s.mux.Handle("POST /jeu/niveau.html", s.requireUser(s.levelUpPost()))
 }
 
 var contentTypes = map[string]string{

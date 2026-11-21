@@ -1,5 +1,5 @@
 {{define "content"}}
-{{with .Flash}}<div id="message">{{if .Error}}<div id="message-erreur">{{range .Messages}}{{.}} {{end}}</div>{{else}}<div id="message-information">{{range .Messages}}<b>{{.}}</b><br />{{end}}</div>{{end}}</div>{{end}}
+{{template "flash" .Flash}}
 
 <div id="jouer-top">
     <div id="deplacer">

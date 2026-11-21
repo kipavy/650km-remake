@@ -1,0 +1,24 @@
+{{define "content"}}
+{{template "flash" .Flash}}
+<div id="campement">
+    <fieldset>
+        <legend>Campement</legend>
+        {{if .HasCamp}}<p>Votre campement est en <b>{{.CampCoord}}</b>.{{if not .AtCamp}} Rendez-vous sur place pour utiliser ses équipements.{{end}}</p>
+        {{else}}<p>Vous n'avez pas encore de campement.</p>{{end}}
+    </fieldset>
+    <fieldset>
+        <legend>Équipements</legend>
+        {{if .Gear}}<ul>
+            {{range .Gear}}<li>{{if .Image}}<img src="{{.Image}}" alt="" width="25" height="25" /> {{end}}{{.Name}} : {{if .Owned}}possédé{{else}}non possédé{{end}}</li>
+            {{end}}
+        </ul>{{else}}<p>Aucun équipement de campement.</p>{{end}}
+    </fieldset>
+    {{if .AtCamp}}<fieldset>
+        <legend>Actions du campement</legend>
+        {{if .Actions}}<ul id="liste-actions">
+            {{range .Actions}}<li><form action="/jeu/action.html" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><button type="submit" name="action" value="{{.ID}}" title="{{.Name}}">{{if .Image}}<img src="{{.Image}}" alt="" />{{end}}{{.Name}}{{if .Energy}}<br />({{.Energy}} énergie){{end}}</button></form></li>
+            {{end}}
+        </ul><div style="clear:both"></div>{{else}}<p>Aucune action disponible.</p>{{end}}
+    </fieldset>{{end}}
+</div>
+{{end}}
