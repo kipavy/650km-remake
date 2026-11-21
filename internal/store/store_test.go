@@ -1,6 +1,7 @@
 package store
 
 import (
+	"database/sql"
 	"errors"
 	"path/filepath"
 	"strings"
@@ -174,8 +175,8 @@ func TestSessionExpiry(t *testing.T) {
 	if len(short) != 64 || short == long {
 		t.Fatalf("tokens %q %q", short, long)
 	}
-	if got, err := s.SessionUser(short); err != nil || got != uid {
-		t.Fatalf("SessionUser = %d, %v", got, err)
+	if got, err := s.SessionUser(short); err != nil || got.UserID != uid {
+		t.Fatalf("SessionUser = %+v, %v", got, err)
 	}
 	other := registerUser(t, s, "vendredi", "secret1")
 	if _, _, err := s.NewSession(other, false); err != nil {
@@ -196,8 +197,8 @@ func TestSessionExpiry(t *testing.T) {
 	if _, err := s.SessionUser(short); !errors.Is(err, ErrNoSession) {
 		t.Fatalf("expired short session: got %v", err)
 	}
-	if got, err := s.SessionUser(long); err != nil || got != uid {
-		t.Fatalf("remembered session = %d, %v", got, err)
+	if got, err := s.SessionUser(long); err != nil || got.UserID != uid {
+		t.Fatalf("remembered session = %+v, %v", got, err)
 	}
 	if n, err := s.CountActiveSessions(now); err != nil || n != 2 {
 		t.Fatalf("CountActiveSessions after expiry = %d, %v; want 2", n, err)
@@ -407,5 +408,85 @@ func TestListPlayersCorruptState(t *testing.T) {
 	}
 	if got[1].Corrupt || got[1].Level != 1 {
 		t.Errorf("healthy row %+v", got[1])
+	}
+}
+
+func TestSessionSlides(t *testing.T) {
+	s := openTest(t)
+	uid := registerUser(t, s, "robinson", "secret1")
+	t0 := time.Date(2026, 11, 21, 12, 0, 0, 0, time.UTC)
+	now := t0
+	s.SetClock(func() time.Time { return now })
+	short, _, err := s.NewSession(uid, false)
+	if err != nil {
+		t.Fatal(err)
+	}
+	long, _, err := s.NewSession(uid, true)
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	now = t0.Add(30 * time.Minute) // extended less than 1 h ago: unchanged
+	got, err := s.SessionUser(short)
+	if err != nil || got.Extended || !got.ExpiresAt.Equal(t0.Add(24*time.Hour)) || got.Remember {
+		t.Fatalf("after 30 min: %+v, %v", got, err)
+	}
+
+	now = t0.Add(2 * time.Hour)
+	got, err = s.SessionUser(short)
+	if err != nil || !got.Extended || !got.ExpiresAt.Equal(now.Add(24*time.Hour)) {
+		t.Fatalf("after 2 h: %+v, %v", got, err)
+	}
+	got, err = s.SessionUser(long)
+	if err != nil || !got.Extended || !got.Remember || !got.ExpiresAt.Equal(now.Add(30*24*time.Hour)) {
+		t.Fatalf("remember after 2 h: %+v, %v", got, err)
+	}
+
+	now = t0.Add(25 * time.Hour) // past the original 24 h, within the slid one
+	if got, err := s.SessionUser(short); err != nil || got.UserID != uid {
+		t.Fatalf("slid session: %+v, %v", got, err)
+	}
+	now = now.Add(25 * time.Hour)
+	if _, err := s.SessionUser(short); !errors.Is(err, ErrNoSession) {
+		t.Fatalf("idle 25 h: %v", err)
+	}
+}
+
+func TestSessionsMigratesOldTable(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "old.db")
+	db, err := sql.Open("sqlite", path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if _, err := db.Exec(`CREATE TABLE sessions (token TEXT PRIMARY KEY, user_id INTEGER NOT NULL, expires_at INTEGER NOT NULL)`); err != nil {
+		t.Fatal(err)
+	}
+	db.Close()
+	s, err := Open(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer s.Close()
+	uid := registerUser(t, s, "robinson", "secret1")
+	tok, _, err := s.NewSession(uid, true)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got, err := s.SessionUser(tok); err != nil || got.UserID != uid || !got.Remember {
+		t.Fatalf("%+v, %v", got, err)
+	}
+}
+
+func TestEnsureAdminRefusesTakeover(t *testing.T) {
+	s := openTest(t)
+	registerUser(t, s, "robinson", "secret1")
+	if err := s.EnsureAdmin("Robinson", "new-pass"); err == nil {
+		t.Fatal("existing player account taken over")
+	}
+	if _, err := s.Authenticate("robinson", "secret1"); err != nil {
+		t.Fatalf("player password changed: %v", err)
+	}
+	if err := s.EnsureAdmin("ad min!", "new-pass"); !errors.Is(err, ErrLoginInvalid) {
+		t.Fatalf("invalid login: %v", err)
 	}
 }

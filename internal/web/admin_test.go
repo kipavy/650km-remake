@@ -65,9 +65,7 @@ func TestAdminCreatesInvite(t *testing.T) {
 	if csrf == nil {
 		t.Fatal("no csrf field")
 	}
-	if rec := e.do(t, "POST", "/admin/invitation", url.Values{"_csrf": {"bad"}}, c); rec.Code != http.StatusForbidden {
-		t.Errorf("bad csrf: status %d", rec.Code)
-	}
+	expectExpired(t, e.do(t, "POST", "/admin/invitation", url.Values{"_csrf": {"bad"}}, c), "/admin/")
 	rec := e.do(t, "POST", "/admin/invitation", url.Values{"_csrf": {csrf[1]}}, c)
 	if rec.Code != http.StatusSeeOther || rec.Header().Get("Location") != "/admin/" {
 		t.Fatalf("POST: status %d, Location %q", rec.Code, rec.Header().Get("Location"))

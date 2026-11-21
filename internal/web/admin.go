@@ -71,7 +71,7 @@ func (s *server) admin(w http.ResponseWriter, r *http.Request) {
 }
 
 func (s *server) adminInvite(w http.ResponseWriter, r *http.Request) {
-	if !guardPost(w, r) {
+	if !guardPost(w, r, "/admin/") {
 		return
 	}
 	uid, _ := currentUser(r)

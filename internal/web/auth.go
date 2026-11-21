@@ -8,13 +8,15 @@ import (
 	"errors"
 	"log"
 	"net/http"
+	"time"
 
 	"km650/internal/store"
 )
 
 const sessionCookieName = "JSESSIONID"
 
-// csrfKey is regenerated at each start; tokens are only valid for the process lifetime.
+// csrfKey is regenerated at each start; tokens are only valid for the process lifetime
+// (guardPost turns a stale token into a "page expired" redirect).
 var csrfKey = randomKey()
 
 type ctxKey int
@@ -64,7 +66,7 @@ func (s *server) requireUser(next http.Handler) http.Handler {
 			http.Redirect(w, r, "/public/accueil.html", http.StatusFound)
 			return
 		}
-		uid, err := s.st.SessionUser(c.Value)
+		sess, err := s.st.SessionUser(c.Value)
 		if errors.Is(err, store.ErrNoSession) {
 			http.Redirect(w, r, "/public/accueil.html", http.StatusFound)
 			return
@@ -73,7 +75,10 @@ func (s *server) requireUser(next http.Handler) http.Handler {
 			s.serverError(w, err)
 			return
 		}
-		ctx := context.WithValue(r.Context(), sessionKey, session{uid: uid, token: c.Value})
+		if sess.Extended && sess.Remember {
+			http.SetCookie(w, sessionCookieFor(r, c.Value, sess.ExpiresAt))
+		}
+		ctx := context.WithValue(r.Context(), sessionKey, session{uid: sess.UserID, token: c.Value})
 		next.ServeHTTP(w, r.WithContext(ctx))
 	})
 }
@@ -94,14 +99,10 @@ func (s *server) login(w http.ResponseWriter, r *http.Request) {
 		s.serverError(w, err)
 		return
 	}
-	c := &http.Cookie{
-		Name: sessionCookieName, Value: token, Path: "/",
-		HttpOnly: true, SameSite: http.SameSiteLaxMode, Secure: r.TLS != nil,
+	if !remember {
+		exp = time.Time{} // browser-session cookie
 	}
-	if remember {
-		c.Expires = exp
-	}
-	http.SetCookie(w, c)
+	http.SetCookie(w, sessionCookieFor(r, token, exp))
 	http.Redirect(w, r, "/jeu/jouer.html", http.StatusFound)
 }
 
@@ -122,4 +123,12 @@ func (s *server) logout(w http.ResponseWriter, r *http.Request) {
 func (s *server) serverError(w http.ResponseWriter, err error) {
 	log.Printf("web: %v", err)
 	http.Error(w, "Erreur interne du serveur.", http.StatusInternalServerError)
+}
+
+// sessionCookieFor builds the session cookie; a zero exp makes it a browser-session cookie.
+func sessionCookieFor(r *http.Request, token string, exp time.Time) *http.Cookie {
+	return &http.Cookie{
+		Name: sessionCookieName, Value: token, Path: "/", Expires: exp,
+		HttpOnly: true, SameSite: http.SameSiteLaxMode, Secure: r.TLS != nil,
+	}
 }

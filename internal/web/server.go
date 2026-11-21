@@ -34,7 +34,7 @@ func New(cfg config.Config, c *content.Content, st *store.Store, now func() time
 func (s *server) ServeHTTP(w http.ResponseWriter, r *http.Request) { s.mux.ServeHTTP(w, r) }
 
 func (s *server) routes() {
-	static := staticHandler(s.cfg.Assets)
+	static := noWriteDeadline(staticHandler(s.cfg.Assets))
 	for _, p := range []string{"/media/", "/ruffle/", "/javascript/", "/wiki-img/"} {
 		s.mux.Handle("GET "+p, static)
 	}
@@ -111,7 +111,20 @@ func staticHandler(root string) http.Handler {
 		if ct, ok := contentTypes[strings.ToLower(path.Ext(p))]; ok {
 			w.Header().Set("Content-Type", ct)
 		}
+		// The original assets never change; FileServer drops this header on errors.
+		w.Header().Set("Cache-Control", staticCacheControl)
 		fsrv.ServeHTTP(w, r)
+	})
+}
+
+const staticCacheControl = "public, max-age=604800"
+
+// noWriteDeadline lifts the server-wide WriteTimeout, which would cut large files
+// (the ~14 MB Ruffle wasm) on slow links; pages keep the timeout.
+func noWriteDeadline(h http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		_ = http.NewResponseController(w).SetWriteDeadline(time.Time{}) // unsupported writers keep their defaults
+		h.ServeHTTP(w, r)
 	})
 }
 

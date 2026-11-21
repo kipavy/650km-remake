@@ -20,9 +20,10 @@ import (
 var fixedNow = time.Date(2026, 11, 21, 17, 32, 56, 0, time.UTC)
 
 type testEnv struct {
-	h    http.Handler
-	st   *store.Store
-	path string
+	h     http.Handler
+	st    *store.Store
+	path  string
+	clock time.Time // read by the handler and the store; starts at fixedNow
 }
 
 func newEnv(t *testing.T, assets string) *testEnv {
@@ -39,9 +40,11 @@ func newEnv(t *testing.T, assets string) *testEnv {
 		t.Fatal(err)
 	}
 	t.Cleanup(func() { st.Close() })
-	now := func() time.Time { return fixedNow }
+	e := &testEnv{st: st, path: dbPath, clock: fixedNow}
+	now := func() time.Time { return e.clock }
 	st.SetClock(now)
-	return &testEnv{h: New(cfg, c, st, now), st: st, path: dbPath}
+	e.h = New(cfg, c, st, now)
+	return e
 }
 
 func (e *testEnv) do(t *testing.T, method, target string, form url.Values, cookies ...*http.Cookie) *httptest.ResponseRecorder {

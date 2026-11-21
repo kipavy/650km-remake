@@ -124,7 +124,8 @@ func TestPagesCSRFAndBadFields(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
 	for _, p := range []string{"/jeu/fabrication.html", "/jeu/inventaire.html", "/jeu/aptitudes.html", "/jeu/niveau.html"} {
-		if rec := e.do(t, "POST", p, url.Values{"item": {"ficelle"}, "n": {"1"}}, c); rec.Code != http.StatusForbidden {
+		rec := e.do(t, "POST", p, url.Values{"item": {"ficelle"}, "n": {"1"}}, c)
+		if rec.Code != http.StatusSeeOther || flashCookie(rec) == nil {
 			t.Errorf("%s without csrf: %d", p, rec.Code)
 		}
 	}

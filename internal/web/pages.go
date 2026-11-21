@@ -71,13 +71,23 @@ func (s *server) loadState(w http.ResponseWriter, r *http.Request, onNew func(ui
 type mutation func(st *game.State) (game.Result, error)
 
 // guardPost caps the body and checks the CSRF token; it writes the refusal and returns false on failure.
-func guardPost(w http.ResponseWriter, r *http.Request) bool {
+// With a valid session, a bad token (e.g. issued before a restart) sends the player back to page,
+// a fixed handler constant, with a "page expired" flash; without one it answers 403.
+func guardPost(w http.ResponseWriter, r *http.Request, page string) bool {
 	r.Body = http.MaxBytesReader(w, r.Body, maxActionBody)
-	if !checkCSRF(r) {
-		http.Error(w, "Requête refusée.", http.StatusForbidden)
+	if err := r.ParseForm(); err != nil {
+		http.Error(w, "Requête refusée.", http.StatusBadRequest)
 		return false
 	}
-	return true
+	if checkCSRF(r) {
+		return true
+	}
+	if _, ok := sessionFrom(r); ok {
+		redirectFlash(w, r, page, flash{Error: true, Messages: []string{"La page avait expiré, réessayez."}})
+	} else {
+		http.Error(w, "Requête refusée.", http.StatusForbidden)
+	}
+	return false
 }
 
 // redirectFlash stores f and sends the browser back to page with a 303.
@@ -89,7 +99,7 @@ func redirectFlash(w http.ResponseWriter, r *http.Request, page string, f flash)
 // postHandler runs the common POST pipeline; parse validates the form before the player lock is taken.
 func (s *server) postHandler(page string, parse func(form url.Values) (mutation, string)) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
-		if !guardPost(w, r) {
+		if !guardPost(w, r, page) {
 			return
 		}
 		done := func(f flash) { redirectFlash(w, r, page, f) }

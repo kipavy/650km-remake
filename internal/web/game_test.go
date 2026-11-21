@@ -253,15 +253,11 @@ func TestActionCSRF(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
 	tok := e.csrf(t, c)
-	if rec := e.do(t, "POST", "/jeu/action.html", url.Values{"action": {"ramasser_des_feuilles"}}, c); rec.Code != http.StatusForbidden {
-		t.Errorf("no _csrf: status %d", rec.Code)
+	expectExpired(t, e.do(t, "POST", "/jeu/action.html", url.Values{"action": {"ramasser_des_feuilles"}}, c), "/jeu/jouer.html")
+	if tok[:2] != "00" {
+		expectExpired(t, e.do(t, "POST", "/jeu/action.html", url.Values{"_csrf": {"00" + tok[2:]}, "action": {"ramasser_des_feuilles"}}, c), "/jeu/jouer.html")
 	}
-	if rec := e.do(t, "POST", "/jeu/action.html", url.Values{"_csrf": {"00" + tok[2:]}, "action": {"ramasser_des_feuilles"}}, c); rec.Code != http.StatusForbidden && tok[:2] != "00" {
-		t.Errorf("bad _csrf: status %d", rec.Code)
-	}
-	if rec := e.do(t, "POST", "/jeu/action.html?_csrf="+tok, url.Values{"action": {"ramasser_des_feuilles"}}, c); rec.Code != http.StatusForbidden {
-		t.Errorf("query-string _csrf accepted: status %d", rec.Code)
-	}
+	expectExpired(t, e.do(t, "POST", "/jeu/action.html?_csrf="+tok, url.Values{"action": {"ramasser_des_feuilles"}}, c), "/jeu/jouer.html")
 	if s := e.state(t); s.Vitals[content.Energie] != 100 {
 		t.Errorf("energy %d after forged posts", s.Vitals[content.Energie])
 	}

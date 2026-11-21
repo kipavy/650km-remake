@@ -6,6 +6,7 @@ import (
 	"database/sql"
 	"encoding/hex"
 	"errors"
+	"fmt"
 	"regexp"
 	"time"
 	"unicode/utf8"
@@ -133,18 +134,36 @@ func (s *Store) Authenticate(login, pass string) (int64, error) {
 	return uid, nil
 }
 
-// EnsureAdmin creates the admin account or resets its password and admin flag.
+// ErrNotAdmin is returned by EnsureAdmin when the login belongs to a player account.
+var ErrNotAdmin = errors.New("store: login belongs to an existing non-admin account")
+
+// EnsureAdmin creates the admin account or resets the password of an existing admin.
+// It never promotes an existing player account.
 func (s *Store) EnsureAdmin(login, pass string) error {
+	if !loginRe.MatchString(login) {
+		return ErrLoginInvalid
+	}
 	hash, err := bcrypt.GenerateFromPassword([]byte(pass), bcrypt.DefaultCost)
 	if err != nil {
 		return err
 	}
-	_, err = s.db.Exec(`INSERT INTO users(login, pass_hash, is_admin, created_at) VALUES(?, ?, 1, ?)
-		ON CONFLICT(login) DO UPDATE SET pass_hash = excluded.pass_hash, is_admin = 1`,
-		login, string(hash), s.now().Unix())
-	return err
+	return s.immediate(func(ctx context.Context, c *sql.Conn) error {
+		var admin bool
+		err := c.QueryRowContext(ctx, `SELECT is_admin FROM users WHERE login = ?`, login).Scan(&admin)
+		switch {
+		case errors.Is(err, sql.ErrNoRows):
+			_, err = c.ExecContext(ctx, `INSERT INTO users(login, pass_hash, is_admin, created_at) VALUES(?, ?, 1, ?)`,
+				login, string(hash), s.now().Unix())
+			return err
+		case err != nil:
+			return err
+		case !admin:
+			return fmt.Errorf("%w: %q", ErrNotAdmin, login)
+		}
+		_, err = c.ExecContext(ctx, `UPDATE users SET pass_hash = ? WHERE login = ?`, string(hash), login)
+		return err
+	})
 }
-
 func (s *Store) IsAdmin(uid int64) (bool, error) {
 	var admin bool
 	err := s.db.QueryRow(`SELECT is_admin FROM users WHERE id = ?`, uid).Scan(&admin)
@@ -175,23 +194,49 @@ func (s *Store) NewSession(uid int64, remember bool) (string, time.Time, error) 
 	if _, err := s.db.Exec(`DELETE FROM sessions WHERE expires_at <= ?`, now.Unix()); err != nil {
 		return "", time.Time{}, err
 	}
-	if _, err := s.db.Exec(`INSERT INTO sessions(token, user_id, expires_at) VALUES(?, ?, ?)`,
-		token, uid, exp.Unix()); err != nil {
+	if _, err := s.db.Exec(`INSERT INTO sessions(token, user_id, expires_at, ttl) VALUES(?, ?, ?, ?)`,
+		token, uid, exp.Unix(), int64(ttl/time.Second)); err != nil {
 		return "", time.Time{}, err
 	}
 	return token, exp, nil
 }
 
-func (s *Store) SessionUser(token string) (int64, error) {
-	var uid int64
-	err := s.db.QueryRow(`SELECT user_id FROM sessions WHERE token = ? AND expires_at > ?`,
-		token, s.now().Unix()).Scan(&uid)
-	if errors.Is(err, sql.ErrNoRows) {
-		return 0, ErrNoSession
-	}
-	return uid, err
+// Session describes a valid session as returned by SessionUser.
+type Session struct {
+	UserID    int64
+	ExpiresAt time.Time
+	Remember  bool // 30-day class
+	Extended  bool // ExpiresAt was just pushed back
 }
 
+// sessionSlide is how often an active session's expiry is pushed back by its TTL.
+const sessionSlide = time.Hour
+
+// SessionUser resolves a token. Sessions slide: when the expiry was last set more than
+// an hour ago, it is pushed back to now plus the session's TTL (24 h or 30 days).
+func (s *Store) SessionUser(token string) (Session, error) {
+	now := s.now()
+	var exp, ttl int64
+	out := Session{}
+	err := s.db.QueryRow(`SELECT user_id, expires_at, ttl FROM sessions WHERE token = ? AND expires_at > ?`,
+		token, now.Unix()).Scan(&out.UserID, &exp, &ttl)
+	if errors.Is(err, sql.ErrNoRows) {
+		return Session{}, ErrNoSession
+	}
+	if err != nil {
+		return Session{}, err
+	}
+	out.Remember = ttl >= int64(rememberTTL/time.Second)
+	if lastSet := exp - ttl; now.Unix()-lastSet > int64(sessionSlide/time.Second) && now.Unix()+ttl > exp {
+		exp = now.Unix() + ttl
+		if _, err := s.db.Exec(`UPDATE sessions SET expires_at = ? WHERE token = ?`, exp, token); err != nil {
+			return Session{}, err
+		}
+		out.Extended = true
+	}
+	out.ExpiresAt = time.Unix(exp, 0)
+	return out, nil
+}
 func (s *Store) DeleteSession(token string) error {
 	_, err := s.db.Exec(`DELETE FROM sessions WHERE token = ?`, token)
 	return err

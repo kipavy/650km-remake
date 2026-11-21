@@ -48,7 +48,8 @@ CREATE TABLE IF NOT EXISTS invites (
 CREATE TABLE IF NOT EXISTS sessions (
 	token      TEXT PRIMARY KEY,
 	user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-	expires_at INTEGER NOT NULL
+	expires_at INTEGER NOT NULL,
+	ttl        INTEGER NOT NULL DEFAULT 86400
 );
 CREATE INDEX IF NOT EXISTS sessions_expires ON sessions(expires_at);
 CREATE TABLE IF NOT EXISTS players (
@@ -65,7 +66,7 @@ func Open(path string) (*Store, error) {
 	if err != nil {
 		return nil, err
 	}
-	if _, err := db.Exec(schema); err != nil {
+	if err := migrate(db); err != nil {
 		db.Close()
 		return nil, fmt.Errorf("store: migrate: %w", err)
 	}
@@ -104,5 +105,21 @@ func (s *Store) immediate(fn func(ctx context.Context, c *sql.Conn) error) (err 
 		return err
 	}
 	committed = true
+	return nil
+}
+
+func migrate(db *sql.DB) error {
+	if _, err := db.Exec(schema); err != nil {
+		return err
+	}
+	// sessions.ttl was added after the first deployments.
+	var n int
+	if err := db.QueryRow(`SELECT COUNT(*) FROM pragma_table_info('sessions') WHERE name = 'ttl'`).Scan(&n); err != nil {
+		return err
+	}
+	if n == 0 {
+		_, err := db.Exec(`ALTER TABLE sessions ADD COLUMN ttl INTEGER NOT NULL DEFAULT 86400`)
+		return err
+	}
 	return nil
 }
