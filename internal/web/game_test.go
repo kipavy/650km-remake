@@ -118,11 +118,11 @@ func TestJouerShowsVitalsAndActions(t *testing.T) {
 		"Énergie", "Faim", "Soif", "Hygiène", "Santé",
 		"Ventre plein", "Bien hydraté", "Sent la rose", "En pleine forme",
 		`value="ramasser_des_feuilles"`, "Ramasser des feuilles",
-		`class="coord">B2<`, "Plage", "Île de test",
+		`class="coord">B-2<`, "Plage", "Île de test", "Robinson", "sur Île de test depuis 0 jour(s)",
+		`src="/wiki-img/Plage.png"`, `src="/wiki-img/Sant%C3%A9.gif"`, `id="equipement-attaque"><p>10<`, `id="equipement-defense"><p>10<`,
 		"Se nourrir", `action="/jeu/action.html"`,
 		`id="main-menu-div"`, `id="menu-jeu"`, "/j_acegi_logout",
-		`style="background:#e8d9a0"`, `style="background:#3a9fd8"`,
-		`id="objectifs"`, "Feuille", "0 / 5",
+		`id="objectifs"`, "Niveau 1 - Objectifs restants", `src="/wiki-img/feuille.png"`, "Feuille : 0 / 5",
 	} {
 		if !strings.Contains(body, want) {
 			t.Errorf("jouer lacks %q", want)
@@ -135,9 +135,6 @@ func TestJouerShowsVitalsAndActions(t *testing.T) {
 		if !strings.Contains(body, `name="dir" value="`+d+`"`) {
 			t.Errorf("missing direction %q", d)
 		}
-	}
-	if n := strings.Count(body, `class="carte-case`); n != 81 {
-		t.Errorf("mini-map has %d cells, want 81", n)
 	}
 	if strings.Contains(body, "ZgotmplZ") {
 		t.Error("template produced ZgotmplZ")
@@ -183,7 +180,7 @@ func TestActionMoveRedirects(t *testing.T) {
 		t.Errorf("after move: Pos %+v, energy %d", s.Pos, s.Vitals[content.Energie])
 	}
 	body := e.do(t, "GET", "/jeu/jouer.html", nil, c, f).Body.String()
-	if !strings.Contains(body, `class="coord">C3<`) {
+	if !strings.Contains(body, `class="coord">C-3<`) {
 		t.Error("new coordinate C3 not shown")
 	}
 	if !strings.Contains(body, "Vous vous déplacez : Plage.") || !strings.Contains(body, `id="message-information"`) {
@@ -335,5 +332,68 @@ func TestConcurrentActions(t *testing.T) {
 	f := e.post(t, c, url.Values{"_csrf": {tok}, "action": {"ramasser_des_feuilles"}})
 	if fl, ok := decodeFlash(f.Value); !ok || !fl.Error {
 		t.Errorf("21st gather not refused: %+v", fl)
+	}
+}
+
+func TestJouerMiniMap(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	body := e.get(t, c, "/jeu/jouer.html")
+	for _, want := range []string{
+		`<a href="/jeu/carte.html"`, `id="carte"`, `src="/wiki-img/Carte_shaolan.jpg"`,
+		// B2 on a 500x525 map whose grid starts at (20, 20) with 53.33 px cells.
+		`class="marqueur-position" style="left:20.00%;top:19.05%"`,
+	} {
+		if !strings.Contains(body, want) {
+			t.Errorf("jouer lacks %q", want)
+		}
+	}
+	if strings.Contains(body, `class="marqueur-campement"`) {
+		t.Error("camp marker without a camp")
+	}
+	uid, _ := e.st.Authenticate("Robinson", "vendredi")
+	if err := e.st.WithPlayer(uid, func(s *game.State) error {
+		s.Camp = &game.Pos{Island: "test", Row: 8, Col: 8}
+		return nil
+	}); err != nil {
+		t.Fatal(err)
+	}
+	if body := e.get(t, c, "/jeu/jouer.html"); !strings.Contains(body, `class="marqueur-campement" style="left:94.66%;top:90.15%"`) {
+		t.Error("camp marker missing or misplaced")
+	}
+}
+
+func TestCarteShowsDiscoveredCells(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	body := e.get(t, c, "/jeu/carte.html")
+	if !strings.Contains(body, `id="grande-carte"`) || !strings.Contains(body, `id="zecarte"`) {
+		t.Fatal("no big map")
+	}
+	if n := strings.Count(body, `class="element"`); n != 81 {
+		t.Errorf("%d cells, want 81", n)
+	}
+	if n := strings.Count(body, `src="/wiki-img/Plage.png"`); n != 1 {
+		t.Errorf("%d discovered plage tiles, want 1 (start cell only)", n)
+	}
+	if strings.Contains(body, `src="/wiki-img/Lagon.png"`) {
+		t.Error("undiscovered lagoon shown")
+	}
+	if n := strings.Count(body, `id="position-actuelle"`); n != 1 {
+		t.Errorf("%d position markers", n)
+	}
+	if strings.Contains(body, `id="image-campement"`) {
+		t.Error("camp marker without a camp")
+	}
+	e.post(t, c, url.Values{"_csrf": {e.csrf(t, c)}, "action": {"se_deplacer"}, "dir": {"se"}})
+	if !game.IsVisited(e.state(t), game.Pos{Island: "test", Row: 2, Col: 2}) {
+		t.Error("moving did not mark C3 visited")
+	}
+	body = e.get(t, c, "/jeu/carte.html")
+	if n := strings.Count(body, `src="/wiki-img/Plage.png"`); n != 2 {
+		t.Errorf("%d discovered plage tiles after a move, want 2", n)
+	}
+	if strings.Contains(body, "ZgotmplZ") {
+		t.Error("template produced ZgotmplZ")
 	}
 }

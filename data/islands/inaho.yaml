@@ -22,4 +22,11 @@ special:
   G2: crique_sauvage
   H1: vieille_epave
   H5: site_de_crash
+map_image: Inaho_environnement.jpg
+map_grid:
+  x: 20
+  "y": 20
+  cell: 53.33
+  width: 500
+  height: 525
 source: wiki

@@ -60,6 +60,7 @@ func (s *server) routes() {
 	s.mux.Handle("POST /jeu/fabrication.html", s.requireUser(s.craftPost()))
 	s.mux.Handle("GET /jeu/campement.html", s.requireUser(http.HandlerFunc(s.campement)))
 	s.mux.Handle("GET /jeu/aptitudes.html", s.requireUser(http.HandlerFunc(s.aptitudes)))
+	s.mux.Handle("GET /jeu/carte.html", s.requireUser(http.HandlerFunc(s.carte)))
 	s.mux.Handle("POST /jeu/aptitudes.html", s.requireUser(s.allocatePost()))
 	s.mux.Handle("POST /jeu/niveau.html", s.requireUser(s.levelUpPost()))
 

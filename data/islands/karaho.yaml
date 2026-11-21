@@ -24,4 +24,11 @@ special:
   H5: site_de_crash
   I7: grotte
   I9: les_six_freres
+map_image: Karaho_environnement.jpg
+map_grid:
+  x: 20
+  "y": 20
+  cell: 53.33
+  width: 500
+  height: 525
 source: wiki

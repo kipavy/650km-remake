@@ -3,6 +3,7 @@ package game
 import (
 	"errors"
 	"fmt"
+	"slices"
 	"sort"
 	"time"
 
@@ -61,6 +62,12 @@ func clone(s State) State {
 	}
 	if s.Log != nil {
 		out.Log = append([]string{}, s.Log...)
+	}
+	if s.Visited != nil {
+		out.Visited = make(map[string][]string, len(s.Visited))
+		for k, v := range s.Visited {
+			out.Visited[k] = slices.Clone(v)
+		}
 	}
 	return out
 }
@@ -288,6 +295,7 @@ func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Inp
 		}
 		p := s.Pos
 		s.Camp = &p
+		visit(s, p)
 		res.Messages = append(res.Messages, "Vous installez votre campement.")
 		// Wiki (Hamac): « Vient avec le Campement une fois construit ».
 		if _, ok := c.Items[NapItem]; ok {
@@ -329,6 +337,7 @@ func move(s *State, c *content.Content, act content.Action, dir string, res *Res
 	}
 	s.Vitals[content.Energie] -= act.Energy
 	s.Pos = dest
+	visit(s, dest)
 	res.Messages = append(res.Messages, "Vous vous déplacez : "+t.Name+".")
 	return nil
 }

@@ -9,30 +9,44 @@
     <script language="JavaScript" type="text/javascript" src="/javascript/infobulle.js"></script>
     <script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={publicPath:"/ruffle/",autoplay:"on",unmuteOverlay:"hidden",splashScreen:false,contextMenu:"off",letterbox:"on",warnOnUnsupportedContent:false,showSwfDownload:false};</script><script src="/ruffle/ruffle.js?v=3"></script>
     <style type="text/css">
-        /* Provisional layout, to be recalibrated on the captured original. */
-        #menu-jeu li a { position: static; }
-        .niveau-vert { color: #5c8204; } .niveau-jaune { color: #b89500; }
-        .niveau-orange { color: #e98a15; } .niveau-rouge { color: #cd4f41; }
+        /* Glue for parts of the V2 page whose rules are missing from the archived style.css
+           (geometry measured on sources/wiki/images/Screenshot_V2.jpg and SeDeplacer.jpg). */
+        /* mini-map: the commented-out #carte rule of style.css, plus the markers */
+        #menu-extras li#mini-carte { height: auto; padding-bottom: 10px; }
+        #carte { display: block; position: relative; height: 90px; width: 90px; border: solid #9b856d 1px; }
+        #carte img { display: block; width: 90px; height: 90px; }
+        #carte span { position: absolute; width: 6px; height: 6px; margin: -4px 0 0 -4px; border: 1px solid #fff; font-size: 0; }
+        #carte .marqueur-position { background: #cd4f41; border-radius: 4px; }
+        #carte .marqueur-campement { background: #000; }
+        /* gauges are drawn over bg-barre_etat.gif */
         .jauge { display: block; height: 14px; }
-        #deplacer { float: left; width: 130px; margin: 7px 5px 0 0; }
-        #deplacer table { border-collapse: collapse; }
-        #deplacer td { width: 40px; height: 40px; text-align: center; padding: 0; }
-        #deplacer button { width: 38px; height: 38px; font-size: 16pt; cursor: pointer; background: #e7f2d2; border: 1px solid #557707; }
-        #deplacer .centre { font-size: 7pt; background: #F5EDE1; border: 1px solid #9B856D; }
-        #deplacer .coord { font-weight: bold; font-size: 9pt; }
-        #banniere-terrain { clear: both; width: 700px; margin: 5px 0; text-align: center; font-weight: bold; }
-        #mini-carte { float: right; width: 162px; margin: 7px 0 0 0; }
-        #mini-carte .carte-ligne { height: 18px; }
-        #mini-carte .carte-case { float: left; width: 16px; height: 16px; border: 1px solid #fff; font-size: 0; }
-        #mini-carte .ici { border-color: #cd4f41; }
-        #mini-carte .campement { border-color: #000; }
-        #liste-actions { list-style: none; margin: 0; padding: 0; }
-        #liste-actions li { float: left; margin: 4px; }
-        #liste-actions button { width: 100px; min-height: 60px; font-size: 7pt; cursor: pointer; background: #F5EDE1; border: 1px solid #9B856D; }
-        #liste-actions img { display: block; margin: 0 auto 2px; max-width: 50px; max-height: 50px; }
-        #se-nourrir { clear: both; width: 700px; margin-top: 10px; }
-        #se-nourrir input[type=number] { width: 4em; }
-        #objectifs ul { margin: 3px 0 0 15px; padding: 0; }
+        .niveau-rouge { color: #cd4f41; }
+        /* move box: SeDeplacer.jpg (arrows) under the current terrain tile, 8 invisible buttons on the arrows */
+        #position-div { width: 120px; }
+        #deplacer { position: relative; width: 115px; height: 111px; margin: 7px 0 0 0; background: url(/wiki-img/SeDeplacer.jpg) -1px -1px no-repeat; }
+        #deplacer .case-terrain { position: absolute; left: 21px; top: 22px; width: 70px; height: 70px; background: #fff; }
+        #deplacer form { display: inline; }
+        #deplacer button { position: absolute; width: 14px; height: 14px; border: 0; padding: 0; background: transparent; cursor: pointer; font-size: 0; }
+        #deplacer .fleche-no { left: 11px; top: 11px; } #deplacer .fleche-n { left: 51px; top: 8px; } #deplacer .fleche-ne { left: 92px; top: 11px; }
+        #deplacer .fleche-o { left: 8px; top: 53px; } #deplacer .fleche-e { left: 96px; top: 53px; }
+        #deplacer .fleche-so { left: 11px; top: 94px; } #deplacer .fleche-s { left: 52px; top: 97px; } #deplacer .fleche-se { left: 92px; top: 94px; }
+        #position-texte { width: 115px; text-align: center; font-weight: bold; }
+        /* equipment panel: the 180x264 #equipement of style.css, scaled to the top band of the screenshot */
+        #jouer-top #equipement { float: left; margin: 9px 0 0 10px; zoom: 0.8; }
+        #equipement-attaque, #equipement-defense { float: left; }
+        #equipement .equipement-case img { width: 50px; height: 50px; margin-top: 8px; }
+        /* action icons are POST buttons */
+        .action-icone button, #actions-disponibles button { border: 0; padding: 0; background: none; cursor: pointer; }
+        #actions-disponibles form { display: inline; }
+        /* bottom band of the screenshot: result box beside the actions, then objectives and food */
+        #jouer-bottom #resultat { float: left; width: 248px; margin-left: 10px; border: 1px solid #9b856d; padding: 5px; }
+        #content #jouer-middle { clear: both; padding-top: 10px; height: auto; overflow: hidden; }
+        #jouer-middle #se-nourrir { float: left; width: 322px; margin-left: 10px; font-weight: bold; }
+        #se-nourrir .objectif { width: 50px; }
+        #se-nourrir .objectif input { width: 40px; }
+        #se-nourrir .submit { float: right; margin: 20px 5px 0 0; width: 60px; }
+        /* big map: current cell outlined (style.css sizes #position-actuelle but its image is not archived) */
+        #grande-carte #zecarte #position-actuelle { box-shadow: inset 0 0 0 3px #cd4f41; }
     </style>
 </head>
 
@@ -47,46 +61,61 @@
                 <param name="flashvars" value="heure={{.Heure}}&amp;mn={{.Mn}}&amp;sec={{.Sec}}" />
             </object>
         </div>
+
+        <ul id="menu-extras">
+            {{with .Player}}<li id="mini-carte"><a href="/jeu/carte.html" title="Carte de {{.Island}}"><span id="carte"><img src="{{.MapImage}}" alt="Carte de {{.Island}}" />{{with .Camp}}<span class="marqueur-campement" style="left:{{.Left}}%;top:{{.Top}}%"></span>{{end}}{{with .Here}}<span class="marqueur-position" style="left:{{.Left}}%;top:{{.Top}}%"></span>{{end}}</span></a></li>{{end}}
+            <li><a href="/jeu/jouer.html">Jouer</a></li>
+            <li><a href="/jeu/inventaire.html">Inventaire</a></li>
+            <li><a href="/jeu/fabrication.html">Fabrication</a></li>
+            <li><a href="/jeu/campement.html">Campement</a></li>
+            <li><a href="/jeu/aptitudes.html">Aptitudes</a></li>
+            <li><a href="/jeu/carte.html">Carte</a></li>
+            {{if .IsAdmin}}<li><a href="/admin/">Admin</a></li>{{end}}
+            <li><a href="/j_acegi_logout">Déconnexion</a></li>
+            <li id="last"></li>
+        </ul>
     </div>
 
     <div id="main-menu-div">
-        <a id="mma1" href="/jeu/jouer.html" title="News"><i></i></a>
-        <a id="mma2" href="https://650km.fandom.com/wiki/Accueil" target="_blank" title="Aide"><i></i></a>
-        <a id="mma8" href="/j_acegi_logout" title="Déconnexion"><i></i></a>
+        <a id="mma2" href="https://650km.fandom.com/wiki/Accueil" target="_blank" title="Aide"><i>Aide</i></a>
+        <a id="mma8" href="/j_acegi_logout" title="Déconnexion"><i>Déconnexion</i></a>
     </div>
 
     <div id="maincol">
         <div id="content">
+            {{if and .Player .Player.Banner}}<img id="banniereimg" src="{{.Player.Banner}}" width="700" height="140" alt="{{.Player.Terrain}}" />{{else}}<object type="application/x-shockwave-flash" width="700" height="140" data="/media/7/images/header.swf">
+                <param id="banniereobj" name="movie" value="/media/7/images/header.swf" />
+            </object>{{end}}
+
             <ul id="menu-jeu">
-                <li><a id="aobjectifs" class="active" href="/jeu/jouer.html">Jouer</a></li>
-                <li><a id="acampement" href="/jeu/campement.html">Campement</a></li>
-                <li><a id="aaptitudes" href="/jeu/aptitudes.html">Aptitudes</a></li>
-                <li><a id="aressources" href="/jeu/inventaire.html">Ressources</a></li>
+                <li><a id="aobjectifs" class="active" href="/jeu/jouer.html" title="Jouer">Jouer</a></li>
+                <li><a id="acampement" href="/jeu/campement.html" title="Campement">Campement</a></li>
+                <li><a id="aaptitudes" href="/jeu/aptitudes.html" title="Aptitudes">Aptitudes</a></li>
+                <li><a id="aressources" href="/jeu/inventaire.html" title="Ressources">Ressources</a></li>
                 <li><a id="aartefacts">Artefacts</a></li>
                 <li><a id="alivres">Livres</a></li>
                 <li><a id="aequipment">Équipement</a></li>
                 <li><a id="abidouilles">Bidouilles</a></li>
                 <li><a id="aoutils">Outils</a></li>
                 <li><a id="aobjets_quete">Objets de quête</a></li>
-                <li><a id="afabrication" href="/jeu/fabrication.html">Fabrication</a></li>
+                <li><a id="afabrication" href="/jeu/fabrication.html" title="Fabrication">Fabrication</a></li>
                 <li><a id="adevotion">Dévotion</a></li>
-                {{if .IsAdmin}}<li><a id="aadmin" href="/admin/">Admin</a></li>{{end}}
             </ul>
 
             <div id="jeu">
 {{template "content" .}}
             </div>
-            <div id="footer" style="height:40px;">
-                <ul style="margin-top:10px;">
+            <div id="footer">
+                <ul>
                     <li><a href="/public/reglement.html">Conditions d'utilisation</a></li>
                     <li>-</li>
                     <li><a href="/public/confidentialite.html">Confidentialité</a></li>
+                    <li>-</li>
+                    <li>650km © Omegames / Dekronia — archive privée</li>
                 </ul>
             </div>
         </div>
         <div id="main-bottom"></div>
-        <div style="clear:both"></div>
-        <div id="footer" style="margin-top:30px">650km © Omegames / Dekronia — archive privée</div>
     </div>
 </div>
 </body>

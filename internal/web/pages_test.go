@@ -290,7 +290,7 @@ func TestPagesNoStateRedirect(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	e.register(t, "Robinson", "vendredi")
 	c := sessionCookie(e.login(t, "Robinson", "vendredi", false))
-	for _, p := range []string{"inventaire", "fabrication", "campement", "aptitudes"} {
+	for _, p := range []string{"inventaire", "fabrication", "campement", "aptitudes", "carte"} {
 		rec := e.do(t, "GET", "/jeu/"+p+".html", nil, c)
 		if rec.Code != http.StatusSeeOther || rec.Header().Get("Location") != "/jeu/jouer.html" {
 			t.Errorf("%s: %d %q", p, rec.Code, rec.Header().Get("Location"))
@@ -302,7 +302,7 @@ func TestMenuLinks(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
 	body := e.get(t, c, "/jeu/jouer.html")
-	for _, p := range []string{"inventaire", "fabrication", "campement", "aptitudes"} {
+	for _, p := range []string{"inventaire", "fabrication", "campement", "aptitudes", "carte"} {
 		if !strings.Contains(body, `href="/jeu/`+p+`.html"`) {
 			t.Errorf("menu lacks %s", p)
 		}

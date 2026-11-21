@@ -101,11 +101,13 @@ func takeFlash(w http.ResponseWriter, r *http.Request) *flash {
 
 // ---- vitals ----
 
+// vitalNames is in the order of the V2 screenshot (Santé, Faim / Hygiène, Soif), with the wiki icons.
 var vitalNames = []struct {
-	v    content.Vital
-	name string
+	v          content.Vital
+	name, icon string
 }{
-	{content.Faim, "Faim"}, {content.Soif, "Soif"}, {content.Hygiene, "Hygiène"}, {content.Sante, "Santé"},
+	{content.Sante, "Santé", "Santé.gif"}, {content.Faim, "Faim", "Faim.gif"},
+	{content.Hygiene, "Hygiène", "Hygiène.gif"}, {content.Soif, "Soif", "Soif.gif"},
 }
 
 // Labels from the wiki, from the best level (vert) to the worst (rouge); "Affamé", "Légère soif"
@@ -120,6 +122,9 @@ var vitalLabels = map[content.Vital][4]string{
 var levelNames = [4]string{"vert", "jaune", "orange", "rouge"}
 
 var levelColors = map[string]string{"vert": "#5c8204", "jaune": "#d9b300", "orange": "#e98a15", "rouge": "#cd4f41"}
+
+// energyColor is the green of the energy bar on the V2 screenshot.
+const energyColor = "#8fe07a"
 
 // vitalLevel maps a gauge value to its label and level: 76-100, 51-75, 26-50, 0-25.
 func vitalLevel(v content.Vital, n int) (label, level string) {
@@ -136,8 +141,8 @@ func vitalLevel(v content.Vital, n int) (label, level string) {
 }
 
 type vitalView struct {
-	Name, Label, Level, Color string
-	Value, Width              int
+	Name, Label, Level, Color, Icon string
+	Value, Width                    int
 }
 
 func barView(n int) (int, int) {
@@ -147,17 +152,7 @@ func barView(n int) (int, int) {
 
 // ---- page data ----
 
-type dirCell struct {
-	Center      bool
-	Dir, Arrow  string
-	Title       string
-	Coord, Name string
-}
-
-type mapCell struct {
-	Color, Title string
-	Here, Camp   bool
-}
+type moveView struct{ Dir, Title string }
 
 type actionView struct {
 	ID, Name, Image string
@@ -170,103 +165,139 @@ type foodView struct {
 }
 
 type objectiveView struct {
-	Text       string
-	Have, Need int
-	Done       bool
+	Text, Name, Image string
+	Have, Need        int
+	Remaining         int
+	Done              bool
 }
 
 type jeuData struct {
 	pageBase
 
-	Island, Coord string
-	Terrain       content.Terrain
-	InComa        bool
-	ComaUntil     string
-	Vitals        []vitalView
-	Energy        vitalView
-	MoveID        string
-	Moves         [3][3]dirCell
-	Map           [9][9]mapCell
-	Actions       []actionView
-	Food          []foodView
-	Level         int
-	Objectives    []objectiveView
+	Login           string
+	Island, Coord   string
+	CoordDash       string // "G-6", as under the move arrows
+	Days            int
+	HasDays         bool
+	Terrain         content.Terrain
+	TerrainTile     string
+	AtCamp          bool
+	InComa          bool
+	ComaUntil       string
+	Vitals          []vitalView
+	Energy          vitalView
+	MoveID          string
+	Moves           []moveView
+	Attack, Defense int
+	Equipment       [4][3]slotView
+	Actions         []actionView
+	Food            []foodView
+	Level           int
+	Objectives      []objectiveView
 }
 
-var dirGrid = [3][3]struct{ dir, arrow string }{
-	{{"no", "↖"}, {"n", "↑"}, {"ne", "↗"}},
-	{{"o", "←"}, {"", ""}, {"e", "→"}},
-	{{"so", "↙"}, {"s", "↓"}, {"se", "↘"}},
+// moveDirs lists the 8 arrows of the move box (SeDeplacer.jpg) with their row/column deltas.
+var moveDirs = []struct {
+	dir    string
+	dr, dc int
+}{
+	{"no", -1, -1}, {"n", -1, 0}, {"ne", -1, 1}, {"o", 0, -1}, {"e", 0, 1}, {"so", 1, -1}, {"s", 1, 0}, {"se", 1, 1},
 }
+
+// equipmentSlots places the item slots on the 3x4 #equipement grid; the top corners hold
+// attack and defense.
+var equipmentSlots = [4][3]string{
+	{"", "tete", ""},
+	{"arme", "corps", "bouclier"},
+	{"main_droite", "jambes", "main_gauche"},
+	{"outil", "pieds", ""},
+}
+
+// campObjectiveImage illustrates the own_camp objective (icon of the action).
+const campObjectiveImage = "Installer_son_campement.gif"
 
 func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	now := s.now()
 	c := s.content
+	coord := content.CellLabel(st.Pos.Row, st.Pos.Col)
 	d := jeuData{
-		pageBase: s.chrome(r),
-		Island:   c.Islands[st.Pos.Island].Name,
-		Coord:    content.CellLabel(st.Pos.Row, st.Pos.Col),
-		InComa:   st.InComa,
-		Level:    st.Level,
+		pageBase:  s.chrome(r),
+		Island:    c.Islands[st.Pos.Island].Name,
+		Coord:     coord,
+		CoordDash: coord[:1] + "-" + coord[1:],
+		InComa:    st.InComa,
+		Level:     st.Level,
+	}
+	d.Player = s.playerChrome(st)
+	d.AtCamp = st.Camp != nil && *st.Camp == st.Pos
+	if uid, ok := currentUser(r); ok {
+		d.Login, _ = s.st.Login(uid)
+	}
+	if !st.Created.IsZero() {
+		d.HasDays = true
+		d.Days = max(int(now.Sub(st.Created).Hours()/24), 0)
 	}
 	if st.InComa {
 		d.ComaUntil = st.ComaUntil.In(s.cfg.Location).Format("02/01 à 15h04")
 	}
 	d.Terrain, _ = game.TerrainAt(c, st.Pos)
+	d.TerrainTile = imgURL(d.Terrain.Image)
 
 	for _, vn := range vitalNames {
 		label, level := vitalLevel(vn.v, st.Vitals[vn.v])
 		val, w := barView(st.Vitals[vn.v])
-		d.Vitals = append(d.Vitals, vitalView{Name: vn.name, Label: label, Level: level, Color: levelColors[level], Value: val, Width: w})
+		d.Vitals = append(d.Vitals, vitalView{Name: vn.name, Label: label, Level: level, Color: levelColors[level], Icon: imgURL(vn.icon), Value: val, Width: w})
 	}
 	val, w := barView(st.Vitals[content.Energie])
-	d.Energy = vitalView{Name: "Énergie", Value: val, Width: w, Color: "#3a7fc4"}
+	d.Energy = vitalView{Name: "Énergie", Value: val, Width: w, Color: energyColor}
 
 	for _, a := range game.Available(st, c, s.cfg, now) {
 		if a.Kind == "move" {
 			d.MoveID = a.ID
 			continue
 		}
-		d.Actions = append(d.Actions, actionView{ID: a.ID, Name: a.Name, Image: a.Image, Energy: a.Energy})
+		d.Actions = append(d.Actions, actionView{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy})
 	}
 
-	for i, row := range dirGrid {
-		for j, g := range row {
-			if g.dir == "" {
-				d.Moves[i][j] = dirCell{Center: true, Coord: d.Coord, Name: d.Terrain.Name}
-				continue
-			}
-			title := "Hors de l'île"
-			dest := game.Pos{Island: st.Pos.Island, Row: st.Pos.Row + i - 1, Col: st.Pos.Col + j - 1}
-			if t, ok := game.TerrainAt(c, dest); ok {
-				title = content.CellLabel(dest.Row, dest.Col) + " : " + t.Name
-			}
-			d.Moves[i][j] = dirCell{Dir: g.dir, Arrow: g.arrow, Title: title}
+	for _, m := range moveDirs {
+		title := "Hors de l'île"
+		dest := game.Pos{Island: st.Pos.Island, Row: st.Pos.Row + m.dr, Col: st.Pos.Col + m.dc}
+		if t, ok := game.TerrainAt(c, dest); ok {
+			title = content.CellLabel(dest.Row, dest.Col) + " : " + t.Name
 		}
+		d.Moves = append(d.Moves, moveView{Dir: m.dir, Title: title})
 	}
 
-	for row := 0; row < 9; row++ {
-		for col := 0; col < 9; col++ {
-			p := game.Pos{Island: st.Pos.Island, Row: row, Col: col}
-			t, _ := game.TerrainAt(c, p)
-			d.Map[row][col] = mapCell{
-				Color: t.Color, Title: content.CellLabel(row, col) + " : " + t.Name,
-				Here: p == st.Pos, Camp: st.Camp != nil && *st.Camp == p,
+	// Plan 1 has no weapon or clothing bonus yet: both values come from health alone.
+	d.Attack = st.Vitals[content.Sante] / 10
+	d.Defense = d.Attack
+	for i, row := range equipmentSlots {
+		for j, slot := range row {
+			d.Equipment[i][j].Slot = slot
+			if id := st.Equipped[slot]; slot != "" && id != "" {
+				d.Equipment[i][j] = slotView{Slot: slot, Name: s.name(id), Image: s.image(id)}
 			}
 		}
 	}
 
 	for id, q := range st.Inventory {
 		if rs, ok := c.Resources[id]; ok && rs.Consumable && q > 0 {
-			d.Food = append(d.Food, foodView{ID: id, Name: rs.Name, Image: rs.Image, Qty: q})
+			d.Food = append(d.Food, foodView{ID: id, Name: rs.Name, Image: imgURL(rs.Image), Qty: q})
 		}
 	}
 	sort.Slice(d.Food, func(i, j int) bool { return d.Food[i].Name < d.Food[j].Name })
 
 	for _, p := range game.Progress(st, c) {
-		d.Objectives = append(d.Objectives, objectiveView{
-			Text: s.objectiveText(p.Objective), Have: p.Have, Need: max(p.Objective.Count, 1), Done: p.Done,
-		})
+		o := p.Objective
+		need := max(o.Count, 1)
+		v := objectiveView{
+			Text: s.objectiveText(o), Name: s.name(o.Target), Image: s.image(o.Target),
+			Have: p.Have, Need: need, Remaining: max(need-p.Have, 0), Done: p.Done,
+		}
+		if o.Kind == "own_camp" {
+			v.Name, v.Image = "Campement", imgURL(campObjectiveImage)
+		}
+		d.Objectives = append(d.Objectives, v)
 	}
 	return d
 }

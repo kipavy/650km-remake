@@ -28,4 +28,11 @@ special:
   H6: site_de_crash
   I3: epave_pirate
   I9: crique_sauvage
+map_image: Carte_shaolan.jpg
+map_grid:
+  x: 20
+  "y": 20
+  cell: 53.33
+  width: 500
+  height: 525
 source: wiki

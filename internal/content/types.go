@@ -31,6 +31,7 @@ type Terrain struct {
 	Name        string   `yaml:"name"`
 	Color       string   `yaml:"color"`
 	Banner      string   `yaml:"banner"`
+	Image       string   `yaml:"image,omitempty"` // tile icon
 	Marine      bool     `yaml:"marine"`
 	CampAllowed bool     `yaml:"camp_allowed"`
 	Actions     []string `yaml:"actions"`
@@ -39,12 +40,23 @@ type Terrain struct {
 }
 
 type Island struct {
-	ID      string            `yaml:"id"`
-	Name    string            `yaml:"name"`
-	Start   bool              `yaml:"start"`
-	Grid    [9][9]string      `yaml:"grid"`
-	Special map[string]string `yaml:"special"`
-	Source  string            `yaml:"source"`
+	ID       string            `yaml:"id"`
+	Name     string            `yaml:"name"`
+	Start    bool              `yaml:"start"`
+	Grid     [9][9]string      `yaml:"grid"`
+	Special  map[string]string `yaml:"special"`
+	MapImage string            `yaml:"map_image,omitempty"`
+	MapGrid  MapGrid           `yaml:"map_grid,omitempty"`
+	Source   string            `yaml:"source"`
+}
+
+// MapGrid locates the 9x9 grid on an island map image, in image pixels.
+type MapGrid struct {
+	X      float64 `yaml:"x"`
+	Y      float64 `yaml:"y"`
+	Cell   float64 `yaml:"cell"`
+	Width  int     `yaml:"width"`
+	Height int     `yaml:"height"`
 }
 
 type Action struct {

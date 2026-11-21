@@ -52,6 +52,7 @@ func terrainSheets(dir string) ([]terrainSheet, error) {
 			sh.ID, sh.Name, sh.Source = ID(name), name, "wiki"
 			sh.Color = strings.TrimSpace(p["couleur"])
 			sh.Banner = firstFile(p["banniere"])
+			sh.Image = terrainImage(sh.ID, name)
 			sh.Marine = kind == marine || mapMarine[sh.ID] != ""
 			sh.CampAllowed = strings.Contains(p["action"], "Installer son campement")
 			sh.Overlay = strings.Contains(p["action"], "ne remplace pas le terrain d'origine")
@@ -138,4 +139,16 @@ func appendUnique(list []string, s string) []string {
 var mapMarine = map[string]string{
 	"ilot":           "Melanah : 7 lagons + l'îlot = 8 maritimes",
 	"rocher_pourpre": "Namoha : 18 lagons + le rocher pourpre = 19 maritimes ; « jumeau » du Lagon",
+}
+
+// terrainImageFix maps terrains whose Modèle:Ficheterrain icon ([[Fichier:{{{nom}}}.png]])
+// has another case in the archived wiki files.
+var terrainImageFix = map[string]string{"arbre_creux": "Arbre_Creux.png"}
+
+// terrainImage returns the terrain icon drawn by Modèle:Ficheterrain.
+func terrainImage(id, name string) string {
+	if f, ok := terrainImageFix[id]; ok {
+		return f
+	}
+	return fileName(name + ".png")
 }

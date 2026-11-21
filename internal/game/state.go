@@ -2,6 +2,7 @@
 package game
 
 import (
+	"slices"
 	"time"
 
 	"km650/internal/config"
@@ -31,6 +32,8 @@ type State struct {
 	LastEnergy     time.Time
 	LastDay        string // YYYY-MM-DD, cfg.Location
 	Log            []string
+	Created        time.Time           `json:",omitzero"`
+	Visited        map[string][]string `json:",omitempty"` // island id -> discovered cell labels
 }
 
 var allVitals = []content.Vital{content.Faim, content.Soif, content.Hygiene, content.Sante, content.Energie}
@@ -41,7 +44,7 @@ func NewState(c *content.Content, cfg config.Config, start Pos, now time.Time) S
 	for _, v := range allVitals {
 		vitals[v] = 100
 	}
-	return State{
+	s := State{
 		Vitals:     vitals,
 		Pos:        start,
 		Start:      start,
@@ -52,5 +55,24 @@ func NewState(c *content.Content, cfg config.Config, start Pos, now time.Time) S
 		LastHour:   hourFloor(now),
 		LastEnergy: now.UTC().Truncate(energyStep(cfg)),
 		LastDay:    dayIn(now, location(cfg)),
+		Created:    now.UTC(),
 	}
+	visit(&s, start)
+	return s
+}
+
+// visit records p as a discovered cell.
+func visit(s *State, p Pos) {
+	if p.Island == "" || IsVisited(s, p) {
+		return
+	}
+	if s.Visited == nil {
+		s.Visited = map[string][]string{}
+	}
+	s.Visited[p.Island] = append(s.Visited[p.Island], content.CellLabel(p.Row, p.Col))
+}
+
+// IsVisited reports whether the player has discovered p.
+func IsVisited(s *State, p Pos) bool {
+	return slices.Contains(s.Visited[p.Island], content.CellLabel(p.Row, p.Col))
 }

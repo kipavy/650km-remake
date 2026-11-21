@@ -50,7 +50,7 @@ func (s *server) admin(w http.ResponseWriter, r *http.Request) {
 		s.serverError(w, err)
 		return
 	}
-	d := adminData{pageBase: s.base(w, r)}
+	d := adminData{pageBase: s.base(w, r, nil)}
 	for _, i := range invites {
 		d.Invites = append(d.Invites, inviteView{
 			Code: i.Code, UsedBy: i.UsedByLogin, Created: i.CreatedAt.In(s.cfg.Location).Format(time.DateTime),

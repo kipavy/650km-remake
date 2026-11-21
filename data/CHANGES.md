@@ -58,6 +58,10 @@ Désaccords carte / wiki (la carte l'emporte) :
   Source (E6) : `special` garde `les_six_freres`.
 - `special` contient aussi chaque case de la grille occupée par un terrain des sections
   « Terrains rares » et « Terrains spéciaux ».
+- `map_image` / `map_grid` : la carte affichée en mini-carte. Shaolan a une illustration
+  (`Carte_shaolan.jpg`) ; les autres îles utilisent `<Île>_environnement.jpg`
+  (`Carte_nahoma.jpg` est une tuile 70x70, pas une carte). Les deux formats font 500x525 avec
+  la même grille 9x9 : lignes mesurées à x, y = 20 + 53,33·k.
 - **Nowel** n'est pas générée : `Carte_nowel.jpg` est un dessin (un sapin enneigé sur un
   quadrillage), pas une icône par case ; les limites banquise / plaine / colline / montagne
   enneigées ne se lisent pas case par case, et ces terrains n'ont pas de fiche dans
@@ -76,6 +80,8 @@ Désaccords carte / wiki (la carte l'emporte) :
   et les icônes de la Crique sauvage.
 - `banner` est le nom du fichier du wiki (espaces remplacés par `_`, comme dans
   `sources/wiki/images.json`). Toutes les images (`image`, `banner`) suivent cette forme.
+- `image` est l'icône du terrain dessinée par `Modèle:Ficheterrain` (`[[Fichier:{{{nom}}}.png]]`) ;
+  seul l'Arbre creux a un fichier archivé d'une autre casse (`Arbre_Creux.png`).
 
 ## Actions
 

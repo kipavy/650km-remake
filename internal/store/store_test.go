@@ -490,3 +490,14 @@ func TestEnsureAdminRefusesTakeover(t *testing.T) {
 		t.Fatalf("invalid login: %v", err)
 	}
 }
+
+func TestLogin(t *testing.T) {
+	s := openTest(t)
+	uid := registerUser(t, s, "Robinson", "vendredi")
+	if got, err := s.Login(uid); err != nil || got != "Robinson" {
+		t.Errorf("Login = %q, %v", got, err)
+	}
+	if _, err := s.Login(uid + 99); err == nil {
+		t.Error("Login of an unknown user succeeded")
+	}
+}

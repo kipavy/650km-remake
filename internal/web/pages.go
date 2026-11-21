@@ -24,6 +24,7 @@ type pageBase struct {
 	CSRF           string
 	Flash          *flash
 	IsAdmin        bool
+	Player         *playerChrome // nil outside a player's pages (admin)
 }
 
 // chrome fills the clock and CSRF token shared by every game page.
@@ -36,9 +37,12 @@ func (s *server) chrome(r *http.Request) pageBase {
 	return b
 }
 
-// base is chrome plus the pending flash, which it consumes.
-func (s *server) base(w http.ResponseWriter, r *http.Request) pageBase {
+// base is chrome plus the pending flash, which it consumes, and the player's banner and mini-map when st is set.
+func (s *server) base(w http.ResponseWriter, r *http.Request, st *game.State) pageBase {
 	b := s.chrome(r)
+	if st != nil {
+		b.Player = s.playerChrome(st)
+	}
 	b.Flash = takeFlash(w, r)
 	return b
 }
@@ -191,7 +195,7 @@ func (s *server) inventaire(w http.ResponseWriter, r *http.Request) {
 	if !ok {
 		return
 	}
-	d := inventaireData{pageBase: s.base(w, r)}
+	d := inventaireData{pageBase: s.base(w, r, &st)}
 	equipped := map[string]bool{}
 	for slot, id := range st.Equipped {
 		equipped[id] = true
@@ -264,7 +268,7 @@ func (s *server) fabrication(w http.ResponseWriter, r *http.Request) {
 	if !ok {
 		return
 	}
-	d := fabricationData{pageBase: s.base(w, r)}
+	d := fabricationData{pageBase: s.base(w, r, &st)}
 	groups := map[string]*bookGroup{}
 	for _, rec := range game.Craftable(&st, s.content) {
 		rv := recipeView{Item: rec.Item, Name: s.name(rec.Item), Image: s.image(rec.Item), Count: max(rec.Count, 1), Max: -1}
@@ -354,7 +358,7 @@ func (s *server) campement(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	c := s.content
-	d := campementData{pageBase: s.base(w, r)}
+	d := campementData{pageBase: s.base(w, r, &st)}
 	if st.Camp != nil {
 		d.HasCamp = true
 		d.CampCoord = content.CellLabel(st.Camp.Row, st.Camp.Col)
@@ -410,7 +414,7 @@ func (s *server) aptitudes(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	c := s.content
-	d := aptitudesData{pageBase: s.base(w, r), Level: st.Level, Points: st.AptitudePoints}
+	d := aptitudesData{pageBase: s.base(w, r, &st), Level: st.Level, Points: st.AptitudePoints}
 	allDone := false
 	for _, p := range game.Progress(&st, c) {
 		allDone = true

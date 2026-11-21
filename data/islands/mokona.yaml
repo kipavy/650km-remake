@@ -25,4 +25,11 @@ special:
   F7: epave_pirate
   H7: statue_de_l_ancien
   I1: site_de_crash
+map_image: Mokona_environnement.jpg
+map_grid:
+  x: 20
+  "y": 20
+  cell: 53.33
+  width: 500
+  height: 525
 source: wiki

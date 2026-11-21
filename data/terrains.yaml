@@ -2,6 +2,7 @@
   name: Arbre creux
   color: '#c3fd5f'
   banner: ""
+  image: Arbre_Creux.png
   marine: false
   camp_allowed: true
   actions:
@@ -23,6 +24,7 @@
   name: Barrière de corail
   color: '#2fcdfe'
   banner: ""
+  image: Barrière_de_corail.png
   marine: true
   camp_allowed: false
   actions:
@@ -43,6 +45,7 @@
   name: Capitale
   color: '#ebdbc2'
   banner: ""
+  image: Capitale.png
   marine: false
   camp_allowed: false
   actions: []
@@ -52,6 +55,7 @@
   name: Cimetière
   color: '#dfc8a2'
   banner: ""
+  image: Cimetière.png
   marine: false
   camp_allowed: false
   actions:
@@ -65,6 +69,7 @@
   name: Clairière
   color: '#c9fd63'
   banner: BG_Clairiere.jpg
+  image: Clairière.png
   marine: false
   camp_allowed: true
   actions:
@@ -86,6 +91,7 @@
   name: Colline
   color: '#ceff6b'
   banner: ""
+  image: Colline.png
   marine: false
   camp_allowed: true
   actions:
@@ -109,6 +115,7 @@
   name: Cratère
   color: '#dbb68a'
   banner: ""
+  image: Cratère.png
   marine: false
   camp_allowed: true
   actions:
@@ -130,6 +137,7 @@
   name: Crique sauvage
   color: '#87e7ff'
   banner: ""
+  image: Crique_sauvage.png
   marine: false
   camp_allowed: false
   actions: []
@@ -139,6 +147,7 @@
   name: Désert
   color: '#fffe07'
   banner: ""
+  image: Désert.png
   marine: false
   camp_allowed: true
   actions:
@@ -153,6 +162,7 @@
   name: Désert aride
   color: '#fffe07'
   banner: ""
+  image: Désert_aride.png
   marine: false
   camp_allowed: true
   actions:
@@ -167,6 +177,7 @@
   name: Épave pirate
   color: '#86e6fc'
   banner: BG_Épave_pirate.jpg
+  image: Épave_pirate.png
   marine: false
   camp_allowed: false
   actions:
@@ -187,6 +198,7 @@
   name: Forêt dense
   color: '#9ceb0f'
   banner: ""
+  image: Forêt_dense.png
   marine: false
   camp_allowed: true
   actions:
@@ -213,6 +225,7 @@
   name: Grotte
   color: '#cfb680'
   banner: ""
+  image: Grotte.png
   marine: false
   camp_allowed: false
   actions:
@@ -230,6 +243,7 @@
   name: Grotte humide
   color: '#d3a07d'
   banner: ""
+  image: Grotte_humide.png
   marine: false
   camp_allowed: false
   actions:
@@ -247,6 +261,7 @@
   name: Îlot
   color: '#35c9ff'
   banner: ""
+  image: Îlot.png
   marine: true
   camp_allowed: false
   actions:
@@ -267,6 +282,7 @@
   name: Jungle
   color: '#b9f836'
   banner: BG_Jungle.jpg
+  image: Jungle.png
   marine: false
   camp_allowed: true
   actions:
@@ -293,6 +309,7 @@
   name: Lagon
   color: '#30ccff'
   banner: BG_Lagon.jpg
+  image: Lagon.png
   marine: true
   camp_allowed: false
   actions:
@@ -312,6 +329,7 @@
   name: Les six frères
   color: '#ffffff'
   banner: Buck2.jpg
+  image: Les_six_frères.png
   marine: false
   camp_allowed: false
   actions: []
@@ -321,6 +339,7 @@
   name: Lisière
   color: '#c9fd63'
   banner: BG_Lisière.jpg
+  image: Lisière.png
   marine: false
   camp_allowed: true
   actions:
@@ -343,6 +362,7 @@
   name: Marais
   color: '#64b998'
   banner: ""
+  image: Marais.png
   marine: false
   camp_allowed: true
   actions:
@@ -358,6 +378,7 @@
   name: Montagne
   color: '#e1c6a6'
   banner: Bannière_Montagne.png
+  image: Montagne.png
   marine: false
   camp_allowed: true
   actions:
@@ -380,6 +401,7 @@
   name: Pic du volcan
   color: '#dfb3a0'
   banner: ""
+  image: Pic_du_volcan.png
   marine: false
   camp_allowed: true
   actions:
@@ -397,6 +419,7 @@
   name: Pirogue de Haka
   color: '#86e3f4'
   banner: Haka---Pirogue1.gif
+  image: Pirogue_de_Haka.png
   marine: false
   camp_allowed: false
   actions: []
@@ -406,6 +429,7 @@
   name: Plage
   color: '#fffdad'
   banner: BG_Plage.jpg
+  image: Plage.png
   marine: false
   camp_allowed: true
   actions:
@@ -424,6 +448,7 @@
   name: Plaine
   color: '#c9fd63'
   banner: ""
+  image: Plaine.png
   marine: false
   camp_allowed: true
   actions:
@@ -446,6 +471,7 @@
   name: Rocher pourpre
   color: '#6ad8f9'
   banner: ""
+  image: Rocher_pourpre.png
   marine: true
   camp_allowed: false
   actions:
@@ -465,6 +491,7 @@
   name: Ruine
   color: '#d5ed90'
   banner: BG_Ruine.jpg
+  image: Ruine.png
   marine: false
   camp_allowed: false
   actions:
@@ -484,6 +511,7 @@
   name: Site de crash
   color: '#fa8780'
   banner: BG_Site_de_crash.jpg
+  image: Site_de_crash.png
   marine: false
   camp_allowed: false
   actions:
@@ -501,6 +529,7 @@
   name: Source
   color: '#d0ee8d'
   banner: BG_Source.jpg
+  image: Source.png
   marine: false
   camp_allowed: false
   actions:
@@ -517,6 +546,7 @@
   name: Statue de l'ancien
   color: '#e9e5e1'
   banner: ""
+  image: Statue_de_l'ancien.png
   marine: false
   camp_allowed: false
   actions: []
@@ -526,6 +556,7 @@
   name: Temple des devs
   color: '#5d7c56'
   banner: BG_Temple_des_devs.jpg
+  image: Temple_des_devs.png
   marine: false
   camp_allowed: false
   actions: []
@@ -540,6 +571,7 @@
   name: Vieille épave
   color: '#86e6fc'
   banner: BG_Vieille_épave.jpg
+  image: Vieille_épave.png
   marine: false
   camp_allowed: false
   actions:
@@ -558,6 +590,7 @@
   name: Volcan
   color: '#e7aea2'
   banner: ""
+  image: Volcan.png
   marine: false
   camp_allowed: true
   actions:

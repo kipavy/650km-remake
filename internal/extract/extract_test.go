@@ -1,6 +1,10 @@
 package extract
 
 import (
+	"image"
+	_ "image/jpeg"
+	"os"
+	"path/filepath"
 	"reflect"
 	"sort"
 	"testing"
@@ -459,5 +463,65 @@ func TestDataStartCell(t *testing.T) {
 	}
 	if tr := c.Terrains[id]; tr.ID != "plage" || !tr.CampAllowed {
 		t.Errorf("start cell %s %s is %q (camp_allowed=%v)", island, content.CellLabel(row, col), id, tr.CampAllowed)
+	}
+}
+
+const imagesDir = "../../sources/wiki/images"
+
+// exactFiles lists the wiki images by exact name (the Windows file system ignores case).
+func exactFiles(t *testing.T) map[string]bool {
+	t.Helper()
+	entries, err := os.ReadDir(imagesDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	m := map[string]bool{}
+	for _, e := range entries {
+		m[e.Name()] = true
+	}
+	return m
+}
+
+func TestTerrainImagesExist(t *testing.T) {
+	ts, err := Terrains(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	files := exactFiles(t)
+	for _, tr := range ts {
+		if tr.Image == "" || !files[tr.Image] {
+			t.Errorf("%s: image %q not in %s", tr.ID, tr.Image, imagesDir)
+		}
+	}
+}
+
+func TestIslandMaps(t *testing.T) {
+	is, err := Islands(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	files := exactFiles(t)
+	for _, i := range is {
+		want := i.Name + "_environnement.jpg"
+		if i.ID == "shaolan" {
+			want = "Carte_shaolan.jpg"
+		}
+		if i.MapImage != want || !files[i.MapImage] {
+			t.Errorf("%s: map_image %q, want %q (present: %v)", i.ID, i.MapImage, want, files[i.MapImage])
+			continue
+		}
+		f, err := os.Open(filepath.Join(imagesDir, i.MapImage))
+		if err != nil {
+			t.Fatal(err)
+		}
+		cfg, _, err := image.DecodeConfig(f)
+		f.Close()
+		if err != nil {
+			t.Fatal(err)
+		}
+		g := i.MapGrid
+		if cfg.Width != g.Width || cfg.Height != g.Height || g.Cell <= 0 {
+			t.Errorf("%s: map_grid %+v, image is %dx%d", i.ID, g, cfg.Width, cfg.Height)
+		}
 	}
 }

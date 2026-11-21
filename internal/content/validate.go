@@ -81,6 +81,15 @@ func (c *Content) Validate() error {
 				}
 			}
 		}
+		g := is.MapGrid
+		switch {
+		case is.MapImage == "" && g != MapGrid{}:
+			v.add(file, id, "map_grid without map_image")
+		case is.MapImage != "" && (g.Cell <= 0 || g.Width <= 0 || g.Height <= 0):
+			v.add(file, id, "map_image %q needs a map_grid with cell, width and height", is.MapImage)
+		case is.MapImage != "" && (g.X < 0 || g.Y < 0 || g.X+9*g.Cell > float64(g.Width)+0.5 || g.Y+9*g.Cell > float64(g.Height)+0.5):
+			v.add(file, id, "map_grid %+v outside the %dx%d image", g, g.Width, g.Height)
+		}
 		for _, label := range sortedKeys(is.Special) {
 			if _, _, err := ParseCell(label); err != nil {
 				v.add(file, id, "special: %v", err)

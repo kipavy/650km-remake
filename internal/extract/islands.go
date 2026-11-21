@@ -59,6 +59,7 @@ func islands(dir string, log *Log) ([]content.Island, error) {
 
 func island(dir, name string, sheets []terrainSheet, byID map[string]terrainSheet, log *Log) (content.Island, bool, error) {
 	is := content.Island{ID: ID(name), Name: name, Start: ID(name) == startIslandID, Special: map[string]string{}, Source: "wiki"}
+	is.MapImage, is.MapGrid = islandMap(is.ID, name)
 	cells := map[string][]string{} // terrain id -> cells, from Terrains.wiki
 	var order []string
 	for _, s := range sheets {
@@ -269,4 +270,21 @@ func claimWinner(ids []string, byID map[string]terrainSheet) string {
 		}
 	}
 	return win
+}
+
+// mapGrid is the 9x9 grid of every 500x525 island map of the wiki (Carte_shaolan.jpg and
+// the <Île>_environnement.jpg maps share the frame): grid lines measured at x, y = 20 + 53.33·k,
+// column numbers above and row letters on the left, the land/sea caption below.
+var mapGrid = content.MapGrid{X: 20, Y: 20, Cell: 53.33, Width: 500, Height: 525}
+
+// mapIllustrations lists the illustrated island maps; Carte_nahoma.jpg is a 70x70 tile, not a map,
+// and Carte_nowel.jpg belongs to Nowel, which is not generated.
+var mapIllustrations = map[string]string{"shaolan": "Carte_shaolan.jpg"}
+
+// islandMap returns the map image of an island: its illustration, else its icon map.
+func islandMap(id, name string) (string, content.MapGrid) {
+	if f, ok := mapIllustrations[id]; ok {
+		return f, mapGrid
+	}
+	return fileName(name + "_environnement.jpg"), mapGrid
 }

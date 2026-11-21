@@ -180,3 +180,35 @@ func TestValidateStartCell(t *testing.T) {
 	}
 	mustContain(t, c.Validate(), "test", "camp")
 }
+
+func TestLoadMiniMapAndTiles(t *testing.T) {
+	c := loadMini(t)
+	is := c.Islands["test"]
+	want := MapGrid{X: 20, Y: 20, Cell: 53.33, Width: 500, Height: 525}
+	if is.MapImage != "Carte_shaolan.jpg" || is.MapGrid != want {
+		t.Errorf("map %q %+v, want Carte_shaolan.jpg %+v", is.MapImage, is.MapGrid, want)
+	}
+	if c.Terrains["plage"].Image != "Plage.png" {
+		t.Errorf("plage image %q", c.Terrains["plage"].Image)
+	}
+}
+
+func TestValidateMapGrid(t *testing.T) {
+	cases := []struct {
+		image string
+		grid  MapGrid
+		want  string
+	}{
+		{"Carte.jpg", MapGrid{}, "map_grid"},
+		{"Carte.jpg", MapGrid{X: 20, Y: 20, Cell: 60, Width: 500, Height: 525}, "outside"},
+		{"Carte.jpg", MapGrid{X: -1, Y: 20, Cell: 50, Width: 500, Height: 525}, "outside"},
+		{"", MapGrid{X: 20, Y: 20, Cell: 50, Width: 500, Height: 525}, "map_image"},
+	}
+	for _, tc := range cases {
+		c := loadMini(t)
+		is := c.Islands["test"]
+		is.MapImage, is.MapGrid = tc.image, tc.grid
+		c.Islands["test"] = is
+		mustContain(t, c.Validate(), "islands/test.yaml", tc.want)
+	}
+}

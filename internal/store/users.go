@@ -248,3 +248,10 @@ func (s *Store) CountActiveSessions(now time.Time) (int, error) {
 	err := s.db.QueryRow(`SELECT COUNT(DISTINCT user_id) FROM sessions WHERE expires_at > ?`, now.Unix()).Scan(&n)
 	return n, err
 }
+
+// Login returns the login of a user.
+func (s *Store) Login(uid int64) (string, error) {
+	var login string
+	err := s.db.QueryRow(`SELECT login FROM users WHERE id = ?`, uid).Scan(&login)
+	return login, err
+}
