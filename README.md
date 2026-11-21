@@ -9,6 +9,7 @@ Go remake of the French browser game 650km, kept as a private preservation proje
 - `assets/` files served as-is (`/media/7/...`, `/ruffle/...`, `/javascript/...`, `/favicon.ico`, `/wiki-img/`)
 - `sources/` archive of the original site, wiki, decompiled client, Wayback captures, scrapers (`ARCHIVE.md` describes the archive)
 - `scripts/` setup and import scripts
+- `deploy/` Linux build script, systemd unit, LXC deployment guide (`DEPLOY.md`)
 - `.tools/` portable toolchain (gitignored)
 
 ## Commands
@@ -20,3 +21,7 @@ bash scripts/setup-go.sh                      # portable Go into .tools/go (idem
 bash scripts/import-archive.sh <archiveDir>   # copy the archive into assets/ and sources/
 GO=.tools/go/bin/go; $GO version
 ```
+
+## Deployment
+
+`bash deploy/build.sh` builds the static Linux binary; see `deploy/DEPLOY.md` (French) for the Proxmox LXC guide.
