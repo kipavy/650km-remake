@@ -1,0 +1,3104 @@
+- id: abri_de_fortune
+  name: Abri de fortune
+  image: Abri_de_fortune.gif
+  category: camp
+  slot: ""
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: abri_en_bois
+  name: Abri en bois
+  image: Abri_en_bois.gif
+  category: camp
+  slot: ""
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: abri_en_brique
+  name: Abri en brique
+  image: Abri_en_brique.gif
+  category: camp
+  slot: ""
+  durability: 1500
+  book_level: 0
+  source: wiki
+- id: abri_en_pierre
+  name: Abri en pierre
+  image: Abri_en_pierre.gif
+  category: camp
+  slot: ""
+  durability: 300
+  book_level: 0
+  source: wiki
+- id: abri_en_tole
+  name: Abri en tôle
+  image: Abri_en_tôle.gif
+  category: camp
+  slot: ""
+  durability: 800
+  book_level: 0
+  source: wiki
+- id: abri_en_tole_renforce
+  name: Abri en tôle renforcé
+  image: Abri_en_tôle_renforcé.gif
+  category: camp
+  slot: ""
+  durability: 1000
+  book_level: 0
+  source: wiki
+- id: abri_renforce_en_pierre_et_en_tole
+  name: Abri renforcé en pierre et en tôle
+  image: Abri_renforcé_en_pierre_et_en_tôle.gif
+  category: camp
+  slot: ""
+  durability: 500
+  book_level: 0
+  source: wiki
+- id: acier
+  name: Acier
+  image: Acier.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: alambic_en_fer
+  name: Alambic en fer
+  image: Alambic_en_fer.gif
+  category: camp
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: alambic_en_tole
+  name: Alambic en tôle
+  image: Alambic_en_tôle.gif
+  category: camp
+  slot: ""
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: alcool
+  name: Alcool
+  image: Alcool.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: amidon
+  name: Amidon
+  image: Amidon.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anti_abces_leger
+  name: Anti abcès léger
+  image: Anti_abcès_léger.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anti_angine_leger
+  name: Anti angine léger
+  image: Anti_angine_léger.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anti_asthme_leger
+  name: Anti asthme léger
+  image: Anti_asthme_léger.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anti_bronchite_leger
+  name: Anti bronchite léger
+  image: Anti_bronchite_léger.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anti_diarrhee_fort
+  name: Anti diarrhée fort
+  image: Anti_diarrhée_fort.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anti_diarrhee_leger
+  name: Anti diarrhée léger
+  image: Anti_diarrhée_léger.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anti_diarrhee_moyen
+  name: Anti diarrhée moyen
+  image: Anti_diarrhée_moyen.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anti_fievre_fort
+  name: Anti fièvre fort
+  image: Anti_fièvre_fort.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anti_fievre_leger
+  name: Anti fièvre léger
+  image: Anti_fièvre_léger.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anti_fievre_moyen
+  name: Anti fièvre moyen
+  image: Anti_fièvre_moyen.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anti_rhume_fort
+  name: Anti rhume fort
+  image: Anti_rhume_fort.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anti_rhume_leger
+  name: Anti rhume léger
+  image: Anti_rhume_léger.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anti_rhume_moyen
+  name: Anti rhume moyen
+  image: Anti_rhume_moyen.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: arbuste_a_guarana
+  name: Arbuste à guarana
+  image: Arbuste_à_guarana.gif
+  category: camp
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: arc_de_chasse
+  name: Arc de chasse
+  image: 93666884.gif
+  category: weapon
+  slot: arme
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: arc_des_anciens
+  name: Arc des anciens
+  image: Arc_ancien.gif
+  category: weapon
+  slot: arme
+  durability: 80
+  book_level: 0
+  source: wiki
+- id: arc_rudimentaire
+  name: Arc rudimentaire
+  image: 30270581.gif
+  category: weapon
+  slot: arme
+  durability: 60
+  book_level: 0
+  source: wiki
+- id: armure_de_conquistador
+  name: Armure de conquistador
+  image: Armure_conquistador.gif
+  category: clothing
+  slot: corps
+  durability: 40
+  book_level: 0
+  source: wiki
+- id: atelier_de_poterie
+  name: Atelier de poterie
+  image: Atelier_de_poterie.gif
+  category: camp
+  slot: ""
+  durability: 300
+  book_level: 0
+  source: wiki
+- id: barque
+  name: Barque
+  image: Barque.gif
+  category: tool
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: barriere_en_bois
+  name: Barrière en bois
+  image: Barrière_en_bois.gif
+  category: camp
+  slot: ""
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: barriere_en_bois_renforcee
+  name: Barrière en bois renforcée
+  image: Barrière_en_bois_renforcée.gif
+  category: camp
+  slot: ""
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: barriere_en_tole
+  name: Barrière en tôle
+  image: Barrière_en_tôle.gif
+  category: camp
+  slot: ""
+  durability: 300
+  book_level: 0
+  source: wiki
+- id: barriere_en_tole_barbelee
+  name: Barrière en tôle barbelée
+  image: Barrière_en_tôle_barbelée.gif
+  category: camp
+  slot: ""
+  durability: 500
+  book_level: 0
+  source: wiki
+- id: barriere_en_tole_renforcee
+  name: Barrière en tôle renforcée
+  image: Barrière_en_tôle_renforcée.gif
+  category: camp
+  slot: ""
+  durability: 800
+  book_level: 0
+  source: wiki
+- id: barriere_en_tole_renforcee_barbelee
+  name: Barrière en tôle renforcée barbelée
+  image: Barrière_en_tôle_renforcée_barbelée.gif
+  category: camp
+  slot: ""
+  durability: 1000
+  book_level: 0
+  source: wiki
+- id: bas_de_cuissarde_brigandin
+  name: Bas de cuissarde brigandin
+  image: 93244572.gif
+  category: clothing
+  slot: pieds
+  durability: 35
+  book_level: 0
+  source: wiki
+- id: bassin_de_pisciculture
+  name: Bassin de pisciculture
+  image: Bassin_de_pisciculture.gif
+  category: camp
+  slot: ""
+  durability: 1000
+  book_level: 0
+  source: wiki
+- id: bassin_de_pisciculture_a_bac
+  name: Bassin de pisciculture à bac
+  image: Bassin_de_pisciculture_à_bac.gif
+  category: camp
+  slot: ""
+  durability: 2000
+  book_level: 0
+  source: wiki
+- id: baton_d_explosif_leger
+  name: Bâton d'explosif léger
+  image: No.png
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: baume_de_soins_leger
+  name: Baume de soins léger
+  image: Baume_de_soins_léger.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: baume_de_soins_moyen
+  name: Baume de soins moyen
+  image: Baume_de_soins_moyen.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: beche
+  name: Bêche
+  image: Bêche.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: bonnet_de_l_elu
+  name: Bonnet de l'élu
+  image: 30635865.gif
+  category: clothing
+  slot: tete
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: bonnet_de_nowel
+  name: Bonnet de Nowel
+  image: 42754871.gif
+  category: clothing
+  slot: tete
+  durability: 40
+  book_level: 0
+  source: wiki
+- id: boomerang_en_ivoire
+  name: Boomerang en ivoire
+  image: 85176814.gif
+  category: weapon
+  slot: arme
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: boomerang_en_os
+  name: Boomerang en os
+  image: 86776261.gif
+  category: weapon
+  slot: arme
+  durability: 3
+  book_level: 0
+  source: wiki
+- id: bottes_a_talons_creux
+  name: Bottes à talons creux
+  image: Bottes_à_talons_creux.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: bottes_de_conquistador
+  name: Bottes de conquistador
+  image: Bottes_de_conquistador.gif
+  category: clothing
+  slot: pieds
+  durability: 15
+  book_level: 0
+  source: wiki
+- id: bottes_de_l_elu
+  name: Bottes de l'élu
+  image: 61891634.gif
+  category: clothing
+  slot: pieds
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: bottes_de_pirate
+  name: Bottes de pirate
+  image: 98526215.gif
+  category: clothing
+  slot: pieds
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: bottes_de_rackham
+  name: Bottes de Rackham
+  image: Bottes_de_Rackham.gif
+  category: clothing
+  slot: pieds
+  durability: 40
+  book_level: 0
+  source: wiki
+- id: bottes_en_ivoire
+  name: Bottes en ivoire
+  image: 6526514.gif
+  category: clothing
+  slot: pieds
+  durability: 70
+  book_level: 0
+  source: wiki
+- id: bottes_en_os
+  name: Bottes en os
+  image: Bottes_en_os.gif
+  category: clothing
+  slot: pieds
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: bottes_en_peau_d_ours_blanc
+  name: Bottes en peau d'ours blanc
+  image: Bottesours.gif
+  category: clothing
+  slot: pieds
+  durability: 35
+  book_level: 0
+  source: wiki
+- id: bouclier_de_l_elu
+  name: Bouclier de l'élu
+  image: 94347561.gif
+  category: shield
+  slot: bouclier
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: bouclier_de_legionnaire
+  name: Bouclier de légionnaire
+  image: Bouclier_de_légionnaire.gif
+  category: shield
+  slot: bouclier
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: bouclier_des_anciens
+  name: Bouclier des anciens
+  image: Bouclier_des_anciens.gif
+  category: shield
+  slot: bouclier
+  durability: 150
+  book_level: 0
+  source: wiki
+- id: bouclier_en_bois
+  name: Bouclier en bois
+  image: Bouclier_en_bois.gif
+  category: shield
+  slot: bouclier
+  durability: 25
+  book_level: 0
+  source: wiki
+- id: bouclier_en_fer
+  name: Bouclier en fer
+  image: 32227288.gif
+  category: shield
+  slot: bouclier
+  durability: 40
+  book_level: 0
+  source: wiki
+- id: bouclier_en_ivoire
+  name: Bouclier en ivoire
+  image: Bouclier_en_ivoire.gif
+  category: shield
+  slot: bouclier
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: bouclier_en_os
+  name: Bouclier en os
+  image: Bouclier_en_os.gif
+  category: shield
+  slot: bouclier
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: bouteille_d_huile
+  name: Bouteille d'huile
+  image: Bouteille_d'huile.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: bouteille_en_argile_sechee
+  name: Bouteille en argile séchée
+  image: Bouteille_en_argile_séchée.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: bouteille_en_terre_cuite
+  name: Bouteille en terre cuite
+  image: Bouteille_en_terre_cuite.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: brique
+  name: Brique
+  image: Brique.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: calot_argente
+  name: Calot argenté
+  image: 12652451.gif
+  category: clothing
+  slot: tete
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: calot_en_cuir
+  name: Calot en cuir
+  image: 27505473.gif
+  category: clothing
+  slot: tete
+  durability: 25
+  book_level: 0
+  source: wiki
+- id: calot_en_cuir_tanne
+  name: Calot en cuir tanné
+  image: 15194962.gif
+  category: clothing
+  slot: tete
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: calot_en_tissu
+  name: Calot en tissu
+  image: 9598175.gif
+  category: clothing
+  slot: tete
+  durability: 10
+  book_level: 0
+  source: wiki
+- id: calot_en_toile
+  name: Calot en toile
+  image: 41354936.gif
+  category: clothing
+  slot: tete
+  durability: 15
+  book_level: 0
+  source: wiki
+- id: camail
+  name: Camail
+  image: 39606239.gif
+  category: clothing
+  slot: tete
+  durability: 35
+  book_level: 0
+  source: wiki
+- id: canne_a_peche
+  name: Canne à pêche
+  image: Canne_à_pêche.gif
+  category: bidouille
+  slot: outil
+  durability: 0
+  book_level: 0
+  source: guess
+- id: capuche_en_peau_d_ours_blanc
+  name: Capuche en peau d'ours blanc
+  image: Capucheours.gif
+  category: clothing
+  slot: tete
+  durability: 35
+  book_level: 0
+  source: wiki
+- id: casque_de_conquistador
+  name: Casque de conquistador
+  image: Casque_conquistador.gif
+  category: clothing
+  slot: tete
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: casque_de_legionnaire
+  name: Casque de légionnaire
+  image: Casque_de_légionnaire.gif
+  category: clothing
+  slot: tete
+  durability: 40
+  book_level: 0
+  source: wiki
+- id: casque_en_ivoire
+  name: Casque en ivoire
+  image: 60171532.gif
+  category: clothing
+  slot: tete
+  durability: 80
+  book_level: 0
+  source: wiki
+- id: casque_en_os
+  name: Casque en os
+  image: Casque_en_os.gif
+  category: clothing
+  slot: tete
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: casserole_en_tole
+  name: Casserole en tôle
+  image: Casserole_en_tôle.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: ceinturon_de_conquistador
+  name: Ceinturon de conquistador
+  image: Ceinturon_conquistador.gif
+  category: clothing
+  slot: jambes
+  durability: 40
+  book_level: 0
+  source: wiki
+- id: ceinturon_de_legionnaire
+  name: Ceinturon de légionnaire
+  image: Ceinturon_de_légionnaire.gif
+  category: clothing
+  slot: jambes
+  durability: 40
+  book_level: 0
+  source: wiki
+- id: chaine
+  name: Chaîne
+  image: Chaîne.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: charbon_de_bois
+  name: Charbon de bois
+  image: Charbon_de_bois.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: chaussettes_argentees
+  name: Chaussettes argentées
+  image: 45107625.gif
+  category: clothing
+  slot: pieds
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: chaussettes_en_cuir
+  name: Chaussettes en cuir
+  image: 1848173.gif
+  category: clothing
+  slot: pieds
+  durability: 25
+  book_level: 0
+  source: wiki
+- id: chaussettes_en_cuir_tanne
+  name: Chaussettes en cuir tanné
+  image: 99385383.gif
+  category: clothing
+  slot: pieds
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: chaussettes_en_tissu
+  name: Chaussettes en tissu
+  image: 47380238.gif
+  category: clothing
+  slot: pieds
+  durability: 10
+  book_level: 0
+  source: wiki
+- id: chaussettes_en_toile
+  name: Chaussettes en toile
+  image: 59417620.gif
+  category: clothing
+  slot: pieds
+  durability: 15
+  book_level: 0
+  source: wiki
+- id: colle_d_os
+  name: Colle d'os
+  image: Colle_d'os.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: collet
+  name: Collet
+  image: Collet.gif
+  category: tool
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: collet_tranchant
+  name: Collet tranchant
+  image: Collet_tranchant.gif
+  category: tool
+  slot: outil
+  durability: 0
+  book_level: 0
+  source: guess
+- id: cordelette
+  name: Cordelette
+  image: Cordelette.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: couteau_de_chasse
+  name: Couteau de chasse
+  image: Couteauchasse.gif
+  category: weapon
+  slot: arme
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: couteau_empoisonne
+  name: Couteau empoisonné
+  image: Couteauempoisonne.gif
+  category: weapon
+  slot: arme
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: coutelas_en_os
+  name: Coutelas en os
+  image: 66051936.gif
+  category: weapon
+  slot: arme
+  durability: 15
+  book_level: 0
+  source: wiki
+- id: crochet_de_rackham
+  name: Crochet de Rackham
+  image: Crochet_de_Rackham.gif
+  category: weapon
+  slot: arme
+  durability: 40
+  book_level: 0
+  source: wiki
+- id: detecteur_de_minerai_a_spectre_faible
+  name: Détecteur de minerai à spectre faible
+  image: Détecteur_de_minerai_à_spectre_faible.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: digue_de_retenue
+  name: Digue de retenue
+  image: Digue_de_retenue.gif
+  category: camp
+  slot: ""
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: digue_de_retenue_renforcee
+  name: Digue de retenue renforcée
+  image: Digue_de_retenue_renforcée.gif
+  category: camp
+  slot: ""
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: douche
+  name: Douche
+  image: Douche.gif
+  category: camp
+  slot: ""
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: douche_en_brique
+  name: Douche en brique
+  image: Douche_en_brique.gif
+  category: camp
+  slot: ""
+  durability: 1500
+  book_level: 0
+  source: wiki
+- id: douche_en_pierre
+  name: Douche en pierre
+  image: Douche_en_pierre.gif
+  category: camp
+  slot: ""
+  durability: 300
+  book_level: 0
+  source: wiki
+- id: douche_en_pierre_fermee
+  name: Douche en pierre fermée
+  image: Douche_en_pierre_fermée.gif
+  category: camp
+  slot: ""
+  durability: 500
+  book_level: 0
+  source: wiki
+- id: douche_en_tole
+  name: Douche en tôle
+  image: Douche_en_tôle.gif
+  category: camp
+  slot: ""
+  durability: 800
+  book_level: 0
+  source: wiki
+- id: douche_en_tole_renforcee
+  name: Douche en tôle renforcée
+  image: Douche_en_tôle_renforcée.gif
+  category: camp
+  slot: ""
+  durability: 1000
+  book_level: 0
+  source: wiki
+- id: douche_fermee
+  name: Douche fermée
+  image: Douche_fermée.gif
+  category: camp
+  slot: ""
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: elastique
+  name: Élastique
+  image: Élastique.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: enclume
+  name: Enclume
+  image: Enclume.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: engrenage_parfait
+  name: Engrenage parfait
+  image: Engrenage_parfait.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: engrenage_simple
+  name: Engrenage simple
+  image: Engrenage_simple.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: epee_de_ceremonie
+  name: Epée de cérémonie
+  image: Epee_de_ceremonie.gif
+  category: weapon
+  slot: arme
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: epee_de_l_elu
+  name: Epée de l'élu
+  image: 59381099-1-.gif
+  category: weapon
+  slot: arme
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: epee_equilibree
+  name: Epée équilibrée
+  image: Epée_équilibrée.gif
+  category: weapon
+  slot: arme
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: epee_feu_et_or
+  name: Epée feu et or
+  image: 65929829-1-.gif
+  category: weapon
+  slot: arme
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: epee_magnetique
+  name: Epée magnétique
+  image: Epee_magnetique.gif
+  category: weapon
+  slot: arme
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: epee_rudimentaire
+  name: Epée rudimentaire
+  image: 30305631-1-.gif
+  category: weapon
+  slot: arme
+  durability: 40
+  book_level: 0
+  source: wiki
+- id: epuisette
+  name: Épuisette
+  image: Épuisette.gif
+  category: bidouille
+  slot: ""
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: fer_de_hache
+  name: Fer de hache
+  image: Fer_de_hache.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: fer_de_pioche
+  name: Fer de pioche
+  image: Fer_de_pioche.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: ficelle
+  name: Ficelle
+  image: Ficelle.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: fil_barbele
+  name: Fil barbelé
+  image: Fil_barbelé.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: fil_de_fer
+  name: Fil de fer
+  image: Fil_de_fer.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: fleches
+  name: Flèches
+  image: 52679610.gif
+  category: weapon
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: fleches_des_anciens
+  name: Flèches des anciens
+  image: 41634861.gif
+  category: weapon
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: fleches_doum_doum
+  name: Flèches doum-doum
+  image: 33251295.gif
+  category: weapon
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: flechette
+  name: Fléchette
+  image: Fléchette.png
+  category: weapon
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: foret
+  name: Foret
+  image: Foret.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: forge_personnelle
+  name: Forge personnelle
+  image: Forge_personnelle.gif
+  category: camp
+  slot: ""
+  durability: 2000
+  book_level: 0
+  source: wiki
+- id: fosse_a_ours
+  name: Fosse à ours
+  image: Fosse_à_ours.gif
+  category: tool
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: fouet_en_ivoire
+  name: Fouet en ivoire
+  image: 78178999.gif‎
+  category: weapon
+  slot: arme
+  durability: 70
+  book_level: 0
+  source: wiki
+- id: fouet_en_os
+  name: Fouet en os
+  image: Fouet_en_os.gif
+  category: weapon
+  slot: arme
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: fourrure_d_ours_blanc
+  name: Fourrure d'ours blanc
+  image: Fourrure_d'ours_blanc.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: fronde
+  name: Fronde
+  image: 6434798.gif
+  category: weapon
+  slot: arme
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: fronde_de_chasse
+  name: Fronde de chasse
+  image: 25750960.gif
+  category: weapon
+  slot: arme
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: gant_de_rackham
+  name: Gant de Rackham
+  image: Gant_de_Rackham.gif
+  category: clothing
+  slot: main_gauche
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: gant_droit_argente
+  name: Gant droit argenté
+  image: 35262280.gif
+  category: clothing
+  slot: main_droite
+  durability: 15
+  book_level: 0
+  source: wiki
+- id: gant_droit_de_l_elu
+  name: Gant droit de l'élu
+  image: Élu1.gif
+  category: clothing
+  slot: main_droite
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: gant_droit_en_cuir
+  name: Gant droit en cuir
+  image: 15161826.gif
+  category: clothing
+  slot: main_droite
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: gant_droit_en_cuir_tanne
+  name: Gant droit en cuir tanné
+  image: 86767572.gif
+  category: clothing
+  slot: main_droite
+  durability: 25
+  book_level: 0
+  source: wiki
+- id: gant_droit_en_maille
+  name: Gant droit en maille
+  image: 54987958.gif
+  category: clothing
+  slot: main_droite
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: gant_droit_en_tissu
+  name: Gant droit en tissu
+  image: 48569536.gif
+  category: clothing
+  slot: main_droite
+  durability: 5
+  book_level: 0
+  source: wiki
+- id: gant_droit_en_toile
+  name: Gant droit en toile
+  image: 29869092.gif
+  category: clothing
+  slot: main_droite
+  durability: 10
+  book_level: 0
+  source: wiki
+- id: gant_gauche_argente
+  name: Gant gauche argenté
+  image: 3659021.gif
+  category: clothing
+  slot: main_gauche
+  durability: 15
+  book_level: 0
+  source: wiki
+- id: gant_gauche_de_l_elu
+  name: Gant gauche de l'élu
+  image: 34508842.gif
+  category: clothing
+  slot: main_gauche
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: gant_gauche_en_cuir
+  name: Gant gauche en cuir
+  image: 30913000.gif
+  category: clothing
+  slot: main_gauche
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: gant_gauche_en_cuir_tanne
+  name: Gant gauche en cuir tanné
+  image: 26856790.gif
+  category: clothing
+  slot: main_gauche
+  durability: 25
+  book_level: 0
+  source: wiki
+- id: gant_gauche_en_maille
+  name: Gant gauche en maille
+  image: 81278433.gif
+  category: clothing
+  slot: main_gauche
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: gant_gauche_en_tissu
+  name: Gant gauche en tissu
+  image: 38960753.gif
+  category: clothing
+  slot: main_gauche
+  durability: 5
+  book_level: 0
+  source: wiki
+- id: gant_gauche_en_toile
+  name: Gant gauche en toile
+  image: 90592120.gif
+  category: clothing
+  slot: main_gauche
+  durability: 10
+  book_level: 0
+  source: wiki
+- id: gantelet_droit_en_ivoire
+  name: Gantelet droit en ivoire
+  image: 97447081.gif
+  category: clothing
+  slot: main_droite
+  durability: 80
+  book_level: 0
+  source: wiki
+- id: gantelet_droit_en_os
+  name: Gantelet droit en os
+  image: Gantelet_droit_en_os.gif
+  category: clothing
+  slot: main_droite
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: gantelet_gauche_en_ivoire
+  name: Gantelet gauche en ivoire
+  image: 30423204.gif
+  category: clothing
+  slot: main_gauche
+  durability: 80
+  book_level: 0
+  source: wiki
+- id: gantelet_gauche_en_os
+  name: Gantelet gauche en os
+  image: Gantelet_gauche_en_os.gif
+  category: clothing
+  slot: main_gauche
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: garde_manger
+  name: Garde-manger
+  image: Garde-manger.gif
+  category: camp
+  slot: ""
+  durability: 300
+  book_level: 0
+  source: wiki
+- id: garde_manger_hermetique
+  name: Garde-manger hermétique
+  image: Garde-manger_hermétique.gif
+  category: camp
+  slot: ""
+  durability: 500
+  book_level: 0
+  source: wiki
+- id: glaive_de_legionaire
+  name: Glaive de légionaire
+  image: 26646645.gif
+  category: weapon
+  slot: arme
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: glaive_de_legionnaire
+  name: Glaive de légionnaire
+  image: Glaive_de_légionnaire.gif
+  category: weapon
+  slot: arme
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: glu
+  name: Glu
+  image: Glu.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: graines
+  name: Graines
+  image: Graines.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: graisse_animale
+  name: Graisse animale
+  image: Graisse_animale.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: grand_filet_de_peche
+  name: Grand filet de pêche
+  image: Grand_filet_de_pêche.gif
+  category: tool
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: griffe_droite_d_ours_blanc
+  name: Griffe droite d'ours blanc
+  image: Griffedroiteours.gif
+  category: weapon
+  slot: arme
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: griffe_gauche_d_ours_blanc
+  name: Griffe gauche d'ours blanc
+  image: Griffegaucheours.gif
+  category: weapon
+  slot: arme
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: gros_aimant_rudimentaire
+  name: Gros aimant rudimentaire
+  image: Gros_aimant_rudimentaire.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: gros_fer_de_masse
+  name: Gros fer de masse
+  image: Gros_fer_de_masse.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: hache_de_bucheron
+  name: Hache de bûcheron
+  image: Hache_de_bûcheron.gif
+  category: tool
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: hache_de_ceremonie
+  name: Hache de cérémonie
+  image: 600299.gif
+  category: weapon
+  slot: arme
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: hache_double_rudimentaire
+  name: Hache double rudimentaire
+  image: 53103012.gif
+  category: weapon
+  slot: arme
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: hache_rudimentaire
+  name: Hache rudimentaire
+  image: 97517575.gif
+  category: weapon
+  slot: arme
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: hallebarde
+  name: Hallebarde
+  image: 48620041.gif
+  category: weapon
+  slot: arme
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: hamac
+  name: Hamac
+  image: Hamac.gif
+  category: camp
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: hamecon
+  name: Hameçon
+  image: Hameçon.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: hamecon_grappin
+  name: Hameçon-grappin
+  image: Hameçon-grappin.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: harpon
+  name: Harpon
+  image: Harpon.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: haut_de_cuissarde_brigandin
+  name: Haut de cuissarde brigandin
+  image: 7719009.gif
+  category: clothing
+  slot: jambes
+  durability: 40
+  book_level: 0
+  source: wiki
+- id: huile_de_soins_forte
+  name: Huile de soins forte
+  image: Huile_de_soins_forte.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: insectes_gluants
+  name: Insectes gluants
+  image: Insectes_gluants.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: jambiere_en_ivoire
+  name: Jambière en ivoire
+  image: 67958963.gif
+  category: clothing
+  slot: jambes
+  durability: 70
+  book_level: 0
+  source: wiki
+- id: jambiere_en_os
+  name: Jambière en os
+  image: Jambières_en_os.gif
+  category: clothing
+  slot: jambes
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: jardin
+  name: Jardin
+  image: Jardin.gif
+  category: camp
+  slot: ""
+  durability: 300
+  book_level: 0
+  source: wiki
+- id: jardin_botanique
+  name: Jardin botanique
+  image: Jardin_botanique.gif
+  category: camp
+  slot: ""
+  durability: 800
+  book_level: 0
+  source: wiki
+- id: javelot
+  name: Javelot
+  image: 16138789.gif
+  category: weapon
+  slot: arme
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: journal_des_anciens
+  name: Journal des Anciens
+  image: Journal_des_anciens.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: lame_en_fer
+  name: Lame en fer
+  image: Lame_en_fer.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: lance
+  name: Lance
+  image: 43017404.gif
+  category: weapon
+  slot: arme
+  durability: 80
+  book_level: 0
+  source: wiki
+- id: lance_de_peche
+  name: Lancé de pêche
+  image: Lancé_de_pêche.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: lance_de_peche_etrange
+  name: Lance de pêche étrange
+  image: Lance_de_pêche_étrange.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: lance_empoisonnee
+  name: Lance empoisonnée
+  image: 22669162.gif
+  category: weapon
+  slot: arme
+  durability: 10
+  book_level: 0
+  source: wiki
+- id: livre_d_armes_1
+  name: Livre d'armes 1
+  image: 6279546.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 3
+  source: wiki
+- id: livre_d_armes_2
+  name: Livre d'armes 2
+  image: 1687642.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 11
+  source: wiki
+- id: livre_d_armes_3
+  name: Livre d'armes 3
+  image: 67859372.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 15
+  source: wiki
+- id: livre_d_armes_4
+  name: Livre d'armes 4
+  image: 46768146.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 20
+  source: wiki
+- id: livre_d_armes_5
+  name: Livre d'armes 5
+  image: 50464838.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: livre_d_herbologie_1
+  name: Livre d'herbologie 1
+  image: 26785514.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 11
+  source: wiki
+- id: livre_d_herbologie_2
+  name: Livre d'herbologie 2
+  image: 15618783.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 15
+  source: wiki
+- id: livre_d_herbologie_3
+  name: Livre d'herbologie 3
+  image: 51123832.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 20
+  source: wiki
+- id: livre_d_herbologie_4
+  name: Livre d'herbologie 4
+  image: '''herbologie_4.gif'
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 25
+  source: wiki
+- id: livre_d_outillage_1
+  name: Livre d'outillage 1
+  image: 41031713.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 15
+  source: wiki
+- id: livre_d_outillage_2
+  name: Livre d'outillage 2
+  image: 43121834.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 20
+  source: wiki
+- id: livre_d_outillage_3
+  name: Livre d'outillage 3
+  image: 58736433.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 25
+  source: wiki
+- id: livre_d_outillage_4
+  name: Livre d'outillage 4
+  image: Livre_d'outillage_4.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 30
+  source: wiki
+- id: livre_d_outillage_5
+  name: Livre d'outillage 5
+  image: 99385746.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 35
+  source: wiki
+- id: livre_d_outillage_6
+  name: Livre d'outillage 6
+  image: Outillage6.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 40
+  source: wiki
+- id: livre_de_chasse_1
+  name: Livre de chasse 1
+  image: 81488669.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 5
+  source: wiki
+- id: livre_de_chasse_2
+  name: Livre de chasse 2
+  image: 50814494.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 11
+  source: wiki
+- id: livre_de_chasse_3
+  name: Livre de chasse 3
+  image: 32775542.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 15
+  source: wiki
+- id: livre_de_chasse_4
+  name: Livre de chasse 4
+  image: Livre_de_chasse_4.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 20
+  source: wiki
+- id: livre_de_chasse_5
+  name: Livre de chasse 5
+  image: 11592048.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 25
+  source: wiki
+- id: livre_de_chasse_6
+  name: Livre de chasse 6
+  image: 1557540.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 30
+  source: wiki
+- id: livre_de_chimie
+  name: Livre de chimie
+  image: Livre_de_chimie_1.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 15
+  source: wiki
+- id: livre_de_cuisine_1
+  name: Livre de cuisine 1
+  image: 24490393.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 15
+  source: wiki
+- id: livre_de_cuisine_2
+  name: Livre de cuisine 2
+  image: 73911472.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 20
+  source: wiki
+- id: livre_de_metallurgie_1
+  name: Livre de métallurgie 1
+  image: Livre_de_métallurgie_1.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 15
+  source: wiki
+- id: livre_de_metallurgie_2
+  name: Livre de métallurgie 2
+  image: Livre_métallurgie_2.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 20
+  source: wiki
+- id: livre_de_metallurgie_3
+  name: Livre de métallurgie 3
+  image: Livre_de_métallurgie_3.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 25
+  source: wiki
+- id: livre_de_metallurgie_4
+  name: Livre de métallurgie 4
+  image: Livre_de_métallurgie_4.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 30
+  source: wiki
+- id: livre_de_metallurgie_5
+  name: Livre de métallurgie 5
+  image: Livre_de_métallurgie_4.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 35
+  source: wiki
+- id: livre_de_mineralogie_1
+  name: Livre de minéralogie 1
+  image: Livre_minéralogie_1.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 13
+  source: wiki
+- id: livre_de_mineralogie_2
+  name: Livre de minéralogie 2
+  image: Livre_minéralogie_2.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 20
+  source: wiki
+- id: livre_de_mineralogie_3
+  name: Livre de minéralogie 3
+  image: Livre_de_minéralogie_3.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 25
+  source: wiki
+- id: livre_de_mineralogie_4
+  name: Livre de minéralogie 4
+  image: Livre_de_minéralogie_4.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 30
+  source: wiki
+- id: livre_de_mineralogie_5
+  name: Livre de minéralogie 5
+  image: Livre_de_minéralogie_5.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 35
+  source: wiki
+- id: livre_de_peche_1
+  name: Livre de pêche 1
+  image: 28139186.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 6
+  source: wiki
+- id: livre_de_peche_2
+  name: Livre de pêche 2
+  image: 47112683.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 11
+  source: wiki
+- id: livre_de_peche_3
+  name: Livre de pêche 3
+  image: 34155537.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 15
+  source: wiki
+- id: livre_de_peche_4
+  name: Livre de pêche 4
+  image: 16720511.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 20
+  source: wiki
+- id: livre_de_peche_5
+  name: Livre de pêche 5
+  image: 90282627.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 25
+  source: wiki
+- id: livre_de_poterie
+  name: Livre de poterie
+  image: 59544999.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: livre_de_zoologie_1
+  name: Livre de zoologie 1
+  image: 27059195.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 11
+  source: wiki
+- id: livre_de_zoologie_2
+  name: Livre de zoologie 2
+  image: 26230387.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 15
+  source: wiki
+- id: livre_de_zoologie_3
+  name: Livre de zoologie 3
+  image: Livre_de_zoologie_3.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 20
+  source: wiki
+- id: livre_de_zoologie_4
+  name: Livre de zoologie 4
+  image: Livre_de_zoologie_3.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 25
+  source: wiki
+- id: livre_de_zoologie_5
+  name: Livre de zoologie 5
+  image: 90160262.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 30
+  source: wiki
+- id: livre_de_zoologie_6
+  name: Livre de zoologie 6
+  image: 20607516.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 35
+  source: wiki
+- id: livre_de_zoologie_7
+  name: Livre de zoologie 7
+  image: 31283112.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 40
+  source: wiki
+- id: livre_de_zoologie_8
+  name: Livre de zoologie 8
+  image: 32473559.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 45
+  source: wiki
+- id: livre_des_anciens
+  name: Livre des anciens
+  image: 5781173.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: livre_du_forgeron_1
+  name: Livre du forgeron 1
+  image: 2337402.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 15
+  source: wiki
+- id: livre_du_forgeron_2
+  name: Livre du forgeron 2
+  image: Livre_forgeron_2.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 20
+  source: wiki
+- id: livre_du_forgeron_3
+  name: Livre du forgeron 3
+  image: Livre_forgeron_3.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 25
+  source: wiki
+- id: livre_du_forgeron_4
+  name: Livre du forgeron 4
+  image: 61153051.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 30
+  source: wiki
+- id: lunettes_de_vision_prismatique
+  name: Lunettes de vision prismatique
+  image: Lunettes_de_vision_prismatique.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: machette_a_bois
+  name: Machette à bois
+  image: Machette_à_bois.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: machette_epaisse
+  name: Machette épaisse
+  image: Machette_épaisse.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: maillon_en_acier
+  name: Maillon en acier
+  image: Maillon_en_acier.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: manuel_de_couture_1
+  name: Manuel de couture 1
+  image: Manuel_de_couture_1.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 2
+  source: wiki
+- id: manuel_de_couture_2
+  name: Manuel de couture 2
+  image: Manuel_de_couture_2.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 11
+  source: wiki
+- id: manuel_de_couture_3
+  name: Manuel de couture 3
+  image: Manuel_de_couture_3.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 15
+  source: wiki
+- id: manuel_de_couture_4
+  name: Manuel de couture 4
+  image: Manuel_de_couture_4.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 20
+  source: wiki
+- id: manuel_de_couture_5
+  name: Manuel de couture 5
+  image: Manuel_de_couture_5.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 25
+  source: wiki
+- id: manuel_de_survie_1
+  name: Manuel de survie 1
+  image: 10026539.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 4
+  source: wiki
+- id: manuel_de_survie_2
+  name: Manuel de survie 2
+  image: 67220898.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 11
+  source: wiki
+- id: manuel_de_survie_3
+  name: Manuel de survie 3
+  image: 68172886.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 15
+  source: wiki
+- id: manuel_de_survie_4
+  name: Manuel de survie 4
+  image: 46617503.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 20
+  source: wiki
+- id: manuel_de_survie_5
+  name: Manuel de survie 5
+  image: 18859664.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: manuel_de_survie_6
+  name: Manuel de survie 6
+  image: 23387425.gif
+  category: book
+  slot: ""
+  durability: 0
+  book_level: 30
+  source: wiki
+- id: marmite_en_fer
+  name: Marmite en fer
+  image: Marmite_en_fer.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: marmite_en_tole
+  name: Marmite en tôle
+  image: Marmite_en_tôle.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: marteau
+  name: Marteau
+  image: Marteau.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: masse
+  name: Masse
+  image: Masse.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: monocle_de_bijoutier
+  name: Monocle de bijoutier
+  image: Monocle_de_bijoutier.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: monument_d_inaho
+  name: Monument d'Inaho
+  image: Statue_de_l'ancien_d'Inaho.gif
+  category: camp
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: monument_de_karaho
+  name: Monument de Karaho
+  image: Statue_de_l'ancien_de_Karaho.gif
+  category: camp
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: monument_de_melanah
+  name: Monument de Melanah
+  image: Statue_de_l'ancien_de_Melanah.gif
+  category: camp
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: monument_de_mokona
+  name: Monument de Mokona
+  image: Statue_de_l'ancien_de_Mokona.gif
+  category: camp
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: monument_de_shaolan
+  name: Monument de Shaolan
+  image: Statue_de_l'ancien_de_Shaolan.gif
+  category: camp
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: mortier_pilon
+  name: Mortier-pilon
+  image: Mortier-pilon.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: moufle_droit
+  name: Moufle droit
+  image: Moufle_bleue.gif
+  category: clothing
+  slot: main_droite
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: moufle_droit_de_luxe
+  name: Moufle droit de luxe
+  image: Moufle_bleue.gif
+  category: clothing
+  slot: main_droite
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: moufle_gauche
+  name: Moufle gauche
+  image: Moufle_rose.gif
+  category: clothing
+  slot: main_gauche
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: moufle_gauche_de_luxe
+  name: Moufle gauche de luxe
+  image: Moufle_rose.gif
+  category: clothing
+  slot: main_gauche
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: moule_en_sable_a_vert_pour_enclume
+  name: Moule en sable à vert pour enclume
+  image: Moule_en_sable_à_vert_pour_enclume.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: moule_en_sable_a_vert_pour_engrenage_parfait
+  name: Moule en sable à vert pour engrenage parfait
+  image: Moule_en_sable_à_vert_pour_engrenage_parfait.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: moule_en_sable_a_vert_pour_fer_de_hache
+  name: Moule en sable à vert pour fer de hache
+  image: Moule_en_sable_à_vert_pour_fer_de_hache.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: moule_en_sable_a_vert_pour_fer_de_pioche
+  name: Moule en sable à vert pour fer de pioche
+  image: Moule_en_sable_à_vert_pour_fer_de_pioche.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: moule_en_sable_a_vert_pour_foret
+  name: Moule en sable à vert pour foret
+  image: Moule_en_sable_à_vert_pour_foret.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: moule_en_sable_a_vert_pour_gros_fer_de_masse
+  name: Moule en sable à vert pour gros fer de masse
+  image: Moule_en_sable_à_vert_pour_gros_fer_de_masse.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: moule_en_sable_a_vert_pour_lame_en_fer
+  name: Moule en sable à vert pour lame en fer
+  image: Moule_en_sable_à_vert_pour_lame_en_fer.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: moule_en_sable_a_vert_pour_maillon_en_acier
+  name: Moule en sable à vert pour maillon en acier
+  image: Moule_en_sable_à_vert_pour_maillon_en_acier.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: moule_en_sable_a_vert_pour_petit_fer_de_masse
+  name: Moule en sable à vert pour petit fer de masse
+  image: Moule_en_sable_à_vert_pour_petit_fer_de_masse.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: moule_en_sable_a_vert_pour_tube_en_acier
+  name: Moule en sable à vert pour tube en acier
+  image: Moule_en_sable_à_vert_pour_tube_en_acier.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: mout_dans_une_marmite_en_tole
+  name: Moût dans une marmite en tôle
+  image: Moût_dans_une_marmite_en_tôle.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: munitions_pour_pistolet_a_silex
+  name: Munitions pour pistolet à silex
+  image: Munitions_pistolet_silex.gif
+  category: weapon
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: mur_blinde
+  name: Mur blindé
+  image: Mur_blindé.gif
+  category: camp
+  slot: ""
+  durability: 800
+  book_level: 0
+  source: wiki
+- id: mur_blinde_renforce
+  name: Mur blindé renforcé
+  image: Mur_blindé_renforcé.gif
+  category: camp
+  slot: ""
+  durability: 1000
+  book_level: 0
+  source: wiki
+- id: mur_de_tole
+  name: Mur de tôle
+  image: Mur_de_tôle.gif
+  category: camp
+  slot: ""
+  durability: 300
+  book_level: 0
+  source: wiki
+- id: mur_de_tole_renforce
+  name: Mur de tôle renforcé
+  image: Mur_de_tôle_renforcé.gif
+  category: camp
+  slot: ""
+  durability: 500
+  book_level: 0
+  source: wiki
+- id: mur_en_brique
+  name: Mur en brique
+  image: Mur_en_brique.gif
+  category: camp
+  slot: ""
+  durability: 1500
+  book_level: 0
+  source: wiki
+- id: muret_de_pierre
+  name: Muret de pierre
+  image: Muret_de_pierre.gif
+  category: camp
+  slot: ""
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: muret_de_pierre_renforce
+  name: Muret de pierre renforcé
+  image: Muret_de_pierre_renforcé.gif
+  category: camp
+  slot: ""
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: oeuf_de_bebe_dino
+  name: Oeuf de bébé dino
+  image: Oeuf_de_bébé_dino.gif
+  category: camp
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: oeuf_geant
+  name: Oeuf géant
+  image: Oeuf_géant.gif
+  category: camp
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: oeuf_geant_colore
+  name: Oeuf géant coloré
+  image: Oeuf_géant_coloré.gif
+  category: camp
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: outils_de_jardinage
+  name: Outils de jardinage
+  image: Outils_de_jardinage.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: outils_de_poterie_en_os
+  name: Outils de poterie en os
+  image: Outils_de_poterie_en_os.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: pain_pita
+  name: Pain pita
+  image: Pain_pita.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: panier_a_huitres
+  name: Panier à huîtres
+  image: Panier_à_huîtres.gif
+  category: tool
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: panier_de_crabes
+  name: Panier de crabes
+  image: Panier_de_crabes.gif
+  category: tool
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: pantalon_argente
+  name: Pantalon argenté
+  image: 59328217.gif
+  category: clothing
+  slot: jambes
+  durability: 25
+  book_level: 0
+  source: wiki
+- id: pantalon_de_l_elu
+  name: Pantalon de l'élu
+  image: 41649324.gif
+  category: clothing
+  slot: jambes
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: pantalon_de_pirate
+  name: Pantalon de pirate
+  image: 13028141.gif
+  category: clothing
+  slot: jambes
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: pantalon_de_rackham
+  name: Pantalon de Rackham
+  image: Pantalon_de_Rackham.gif
+  category: clothing
+  slot: jambes
+  durability: 60
+  book_level: 0
+  source: wiki
+- id: pantalon_en_cuir
+  name: Pantalon en cuir
+  image: 42478478.gif
+  category: clothing
+  slot: jambes
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: pantalon_en_cuir_tanne
+  name: Pantalon en cuir tanné
+  image: 73502644.gif
+  category: clothing
+  slot: jambes
+  durability: 35
+  book_level: 0
+  source: wiki
+- id: pantalon_en_tissu
+  name: Pantalon en tissu
+  image: 19466425.gif
+  category: clothing
+  slot: jambes
+  durability: 15
+  book_level: 0
+  source: wiki
+- id: pantalon_en_toile
+  name: Pantalon en toile
+  image: 58628646.gif
+  category: clothing
+  slot: jambes
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: parapet_en_brique
+  name: Parapet en brique
+  image: Parapet_en_brique.gif
+  category: camp
+  slot: ""
+  durability: 1500
+  book_level: 0
+  source: wiki
+- id: parapet_en_pierre
+  name: Parapet en pierre
+  image: Parapet_en_pierre.gif
+  category: camp
+  slot: ""
+  durability: 300
+  book_level: 0
+  source: wiki
+- id: parapet_en_tole
+  name: Parapet en tôle
+  image: Parapet_en_tôle.gif
+  category: camp
+  slot: ""
+  durability: 500
+  book_level: 0
+  source: wiki
+- id: parapet_en_tole_blinde
+  name: Parapet en tôle blindé
+  image: Parapet_en_tôle_blindé.gif
+  category: camp
+  slot: ""
+  durability: 1000
+  book_level: 0
+  source: wiki
+- id: parapet_en_tole_renforce
+  name: Parapet en tôle renforcé
+  image: Parapet_en_tôle_renforcé.gif
+  category: camp
+  slot: ""
+  durability: 800
+  book_level: 0
+  source: wiki
+- id: peau_argentee
+  name: Peau argentée
+  image: Peau_argentée.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: pelle_rudimentaire
+  name: Pelle rudimentaire
+  image: Pelle_rudimentaire.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: petit_dino
+  name: Petit dino
+  image: Petit_dino.gif
+  category: camp
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: petit_fer_de_masse
+  name: Petit fer de masse
+  image: Petit_fer_de_masse.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: petit_filet_de_peche
+  name: Petit filet de pêche
+  image: Petit_filet_de_pêche.gif
+  category: tool
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: petit_moulin_a_eau_rudimentaire
+  name: Petit moulin à eau rudimentaire
+  image: ""
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: petite_scie_a_bois
+  name: Petite scie à bois
+  image: Petite_scie_à_bois.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: piece_de_cuir
+  name: Pièce de cuir
+  image: Pièce_de_cuir.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: piege_a_loup
+  name: Piège à loup
+  image: Piège_à_loup.gif
+  category: tool
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: piege_a_loup_acere
+  name: Piège à loup acéré
+  image: Piège_à_loup_acéré.gif
+  category: tool
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: pioche_de_mineur
+  name: Pioche de mineur
+  image: Pioche_de_mineur.gif
+  category: tool
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: pistolet_a_silex
+  name: Pistolet à silex
+  image: 8948755.gif
+  category: weapon
+  slot: arme
+  durability: 200
+  book_level: 0
+  source: wiki
+- id: planches_de_bois
+  name: Planches de bois
+  image: Planches_de_bois.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: plaque_de_cuivre
+  name: Plaque de cuivre
+  image: Plaque_de_cuivre.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: plaque_de_fer
+  name: Plaque de fer
+  image: Plaque_de_fer.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: plaque_de_tole
+  name: Plaque de tôle
+  image: Plaque_de_tôle.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: plastron_de_legionnaire
+  name: Plastron de légionnaire
+  image: Plastron_de_légionnaire.gif
+  category: clothing
+  slot: corps
+  durability: 45
+  book_level: 0
+  source: wiki
+- id: plastron_en_ivoire
+  name: Plastron en ivoire
+  image: 49803103.gif
+  category: clothing
+  slot: corps
+  durability: 150
+  book_level: 0
+  source: wiki
+- id: plastron_en_os
+  name: Plastron en os
+  image: Plastron_en_os.gif
+  category: clothing
+  slot: corps
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: poignee_en_bois
+  name: Poignée en bois
+  image: Poignée_en_bois.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: poignet_de_force_droit_de_legionnaire
+  name: Poignet de force droit de légionnaire
+  image: Poignet_de_force_droit_de_légionnaire.gif
+  category: clothing
+  slot: main_droite
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: poignet_de_force_gauche_de_legionnaire
+  name: Poignet de force gauche de légionnaire
+  image: Poignet_de_force_gauche_de_légionnaire.gif
+  category: clothing
+  slot: main_gauche
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: pointe_en_fer
+  name: Pointe en fer
+  image: Pointe_en_fer.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: pointe_en_tole
+  name: Pointe en tôle
+  image: Pointe_en_tôle.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: potager
+  name: Potager
+  image: Potager.gif
+  category: camp
+  slot: ""
+  durability: 1500
+  book_level: 0
+  source: wiki
+- id: poudre_noire
+  name: Poudre noire
+  image: Poudre_noire.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: presse_a_huile
+  name: Presse à huile
+  image: Presse_à_huile.gif
+  category: camp
+  slot: ""
+  durability: 1440
+  book_level: 0
+  source: wiki
+- id: protection_en_bois
+  name: Protection en bois
+  image: Protection_en_bois.gif
+  category: shield
+  slot: bouclier
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: protege_feu
+  name: Protège feu
+  image: Protège_feu.gif
+  category: camp
+  slot: ""
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: protege_feu_renforce
+  name: Protège feu renforcé
+  image: Protège_feu_renforcé.gif
+  category: camp
+  slot: ""
+  durability: 200
+  book_level: 0
+  source: wiki
+- id: rame_du_maitre_des_marees
+  name: Rame Du Maître Des Marées
+  image: La_rame_Du_Maître_Des_Marées.gif
+  category: weapon
+  slot: arme
+  durability: 150
+  book_level: 0
+  source: wiki
+- id: rape_a_legumes
+  name: Râpe à légumes
+  image: Râpe_à_légumes.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: rateau_de_plage
+  name: Râteau de plage
+  image: Râteau_de_plage.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: recuperateur_d_eau
+  name: Récupérateur d'eau
+  image: Récupérateur_d'eau.gif
+  category: camp
+  slot: ""
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: recuperateur_d_eau_en_brique
+  name: Récupérateur d'eau en brique
+  image: Récupérateur_d'eau_en_brique.gif
+  category: camp
+  slot: ""
+  durability: 1500
+  book_level: 0
+  source: wiki
+- id: recuperateur_d_eau_filtree
+  name: Récupérateur d'eau filtrée
+  image: Récupérateur_d'eau_filtrée.gif
+  category: camp
+  slot: ""
+  durability: 300
+  book_level: 0
+  source: wiki
+- id: recuperateur_d_eau_filtree_pure
+  name: Récupérateur d'eau filtrée pure
+  image: Récupérateur_d'eau_filtrée_pure.gif
+  category: camp
+  slot: ""
+  durability: 500
+  book_level: 0
+  source: wiki
+- id: recuperateur_d_eau_limpide
+  name: Récupérateur d'eau limpide
+  image: Récupérateur_d'eau_limpide.gif
+  category: camp
+  slot: ""
+  durability: 800
+  book_level: 0
+  source: wiki
+- id: recuperateur_d_eau_limpide_filtree
+  name: Récupérateur d'eau limpide filtrée
+  image: Récupérateur_d'eau_limpide_filtrée.gif
+  category: camp
+  slot: ""
+  durability: 1000
+  book_level: 0
+  source: wiki
+- id: recuperateur_d_eau_propre
+  name: Récupérateur d'eau propre
+  image: Récupérateur_d'eau_propre.gif
+  category: camp
+  slot: ""
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: sabre_de_rackham
+  name: Sabre de Rackham
+  image: Sabre_de_Rackham.gif
+  category: weapon
+  slot: arme
+  durability: 150
+  book_level: 0
+  source: wiki
+- id: sabre_pirate
+  name: Sabre pirate
+  image: 36338109.gif
+  category: weapon
+  slot: arme
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: sagaie
+  name: Sagaie
+  image: 83583135.gif
+  category: weapon
+  slot: arme
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: sagaie_lourde
+  name: Sagaie lourde
+  image: 35352569.gif
+  category: weapon
+  slot: arme
+  durability: 40
+  book_level: 0
+  source: wiki
+- id: sandales_de_legionnaire
+  name: Sandales de légionnaire
+  image: Sandales_de_légionnaire.gif
+  category: clothing
+  slot: pieds
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: sarbacane_etrange
+  name: Sarbacane étrange
+  image: 56696334.gif
+  category: weapon
+  slot: arme
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: slip_d_angelstar
+  name: Slip d'Angelstar
+  image: 59929815.gif
+  category: clothing
+  slot: jambes
+  durability: 5
+  book_level: 0
+  source: wiki
+- id: soufflet
+  name: Soufflet
+  image: Soufflet.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: sucre
+  name: Sucre
+  image: Sucre.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: tamis
+  name: Tamis
+  image: Tamis.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: tenailles
+  name: Tenailles
+  image: Tenailles.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: tissu_de_polissage
+  name: Tissu de polissage
+  image: Tissu_de_polissage.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: tissu_epais
+  name: Tissu épais
+  image: Tissu_épais.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: toile_impermeable
+  name: Toile imperméable
+  image: Toile_imperméable.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: toit_de_bois
+  name: Toit de bois
+  image: Toit_de_bois.gif
+  category: camp
+  slot: ""
+  durability: 100
+  book_level: 0
+  source: wiki
+- id: toit_de_bois_renforce
+  name: Toit de bois renforcé
+  image: Toit_de_bois_renforcé.gif
+  category: camp
+  slot: ""
+  durability: 200
+  book_level: 0
+  source: wiki
+- id: toit_de_feuilles
+  name: Toit de feuilles
+  image: Toit_de_feuilles.gif
+  category: camp
+  slot: ""
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: toit_en_tole
+  name: Toit en tôle
+  image: Toit_en_tôle.gif
+  category: camp
+  slot: ""
+  durability: 300
+  book_level: 0
+  source: wiki
+- id: toit_en_tole_blinde
+  name: Toit en tôle blindé
+  image: Toit_en_tôle_blindé.gif
+  category: camp
+  slot: ""
+  durability: 1000
+  book_level: 0
+  source: wiki
+- id: toit_en_tole_renforce
+  name: Toit en tôle renforcé
+  image: Toit_en_tôle_renforcé.gif
+  category: camp
+  slot: ""
+  durability: 800
+  book_level: 0
+  source: wiki
+- id: toit_en_tuile
+  name: Toit en tuile
+  image: Toit_en_tuile.gif
+  category: camp
+  slot: ""
+  durability: 1500
+  book_level: 0
+  source: wiki
+- id: tricorne_de_pirate
+  name: Tricorne de pirate
+  image: 23263521.gif
+  category: clothing
+  slot: tete
+  durability: 25
+  book_level: 0
+  source: wiki
+- id: tricorne_de_rackham
+  name: Tricorne de Rackham
+  image: Tricorne_de_Rackham.gif
+  category: clothing
+  slot: tete
+  durability: 50
+  book_level: 0
+  source: wiki
+- id: tube_en_acier
+  name: Tube en acier
+  image: Tube_en_acier.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: verre_prismatique
+  name: Verre prismatique
+  image: Verre_prismatique.gif
+  category: bidouille
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: veste_argentee
+  name: Veste argentée
+  image: Veste_en_peau_argentée.gif
+  category: clothing
+  slot: corps
+  durability: 25
+  book_level: 0
+  source: wiki
+- id: veste_brigandine
+  name: Veste brigandine
+  image: 69369086.gif
+  category: clothing
+  slot: corps
+  durability: 40
+  book_level: 0
+  source: wiki
+- id: veste_de_l_elu
+  name: Veste de l'élu
+  image: Veste_de_l'élu.gif
+  category: clothing
+  slot: corps
+  durability: 20
+  book_level: 0
+  source: wiki
+- id: veste_de_pirate
+  name: Veste de pirate
+  image: 46429599.gif
+  category: clothing
+  slot: corps
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: veste_de_rackham
+  name: Veste de Rackham
+  image: Veste_de_Rackham.gif
+  category: clothing
+  slot: corps
+  durability: 60
+  book_level: 0
+  source: wiki
+- id: veste_en_cuir
+  name: Veste en cuir
+  image: Veste_en_cuir.gif
+  category: clothing
+  slot: corps
+  durability: 30
+  book_level: 0
+  source: wiki
+- id: veste_en_cuir_tanne
+  name: Veste en cuir tanné
+  image: Veste_en_cuir_tanné.gif
+  category: clothing
+  slot: corps
+  durability: 35
+  book_level: 0
+  source: wiki
+- id: veste_en_peau_d_ours_blanc
+  name: Veste en peau d'ours blanc
+  image: Vesteours.gif
+  category: clothing
+  slot: corps
+  durability: 40
+  book_level: 0
+  source: wiki
+- id: veste_en_tissu
+  name: Veste en tissu
+  image: Veste_en_tissu.gif
+  category: clothing
+  slot: corps
+  durability: 10
+  book_level: 0
+  source: wiki
+- id: veste_en_toile
+  name: Veste en toile
+  image: Veste_en_toile.gif
+  category: clothing
+  slot: corps
+  durability: 20
+  book_level: 0
+  source: wiki

@@ -1,0 +1,29 @@
+{{define "content"}}
+{{template "flash" .Flash}}
+<div id="aptitudes">
+    <fieldset>
+        <legend>Niveau {{.Level}}</legend>
+        {{if .Objectives}}<ul>
+            {{range .Objectives}}<li class="{{if .Done}}objectif-atteint{{else}}objectif-non-atteint{{end}}">{{if .Done}}&#10003; {{end}}{{.Text}} : {{.Have}} / {{.Need}}</li>
+            {{end}}
+        </ul>{{else}}<p>Aucun objectif.</p>{{end}}
+        <form action="/jeu/niveau.html" method="post">
+            <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+            <input type="submit" id="niveau-suivant"{{if not .CanLevelUp}} disabled{{end}} class="submit" value="Passer au niveau suivant" />
+            {{if .NoNext}}<span>Niveau maximal atteint.</span>{{end}}
+        </form>
+    </fieldset>
+    <fieldset>
+        <legend>Aptitudes</legend>
+        <p>{{.Points}} point(s) d'aptitude disponible(s).</p>
+        {{range .Aptitudes}}<form action="/jeu/aptitudes.html" method="post">
+            <input type="hidden" name="_csrf" value="{{$.CSRF}}" />
+            <input type="hidden" name="apt" value="{{.ID}}" />
+            <b>{{.Name}}</b> : {{.Have}} / {{.Max}}{{if .Prereq}} <i>({{.Prereq}})</i>{{end}}
+            <input type="number" name="pts" min="1" value="1" />
+            <input type="submit" class="submit" value="Investir"{{if not .CanAllocate}} disabled{{end}} />
+        </form>
+        {{end}}
+    </fieldset>
+</div>
+{{end}}

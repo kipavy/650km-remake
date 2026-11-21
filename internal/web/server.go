@@ -1,0 +1,138 @@
+// Package web serves the original assets, the public pages and the game pages.
+package web
+
+import (
+	"crypto/rand"
+	"net/http"
+	"os"
+	"path"
+	"strings"
+	"time"
+
+	"km650/internal/config"
+	"km650/internal/content"
+	"km650/internal/store"
+)
+
+type server struct {
+	cfg     config.Config
+	content *content.Content
+	st      *store.Store
+	now     func() time.Time
+	mux     *http.ServeMux
+	pages   map[string]*pageTemplate
+	rng     *lockedRNG
+}
+
+// New builds the HTTP handler. now drives every time-dependent output.
+func New(cfg config.Config, c *content.Content, st *store.Store, now func() time.Time) http.Handler {
+	s := &server{cfg: cfg, content: c, st: st, now: now, mux: http.NewServeMux(), pages: loadTemplates(), rng: newLockedRNG()}
+	s.routes()
+	return s
+}
+
+func (s *server) ServeHTTP(w http.ResponseWriter, r *http.Request) { s.mux.ServeHTTP(w, r) }
+
+func (s *server) routes() {
+	static := noWriteDeadline(staticHandler(s.cfg.Assets))
+	for _, p := range []string{"/media/", "/ruffle/", "/javascript/", "/wiki-img/"} {
+		s.mux.Handle("GET "+p, static)
+	}
+	s.mux.Handle("GET /favicon.ico", static)
+
+	s.mux.HandleFunc("GET /{$}", func(w http.ResponseWriter, r *http.Request) {
+		http.Redirect(w, r, "/public/accueil.html", http.StatusFound)
+	})
+	s.mux.HandleFunc("GET /public/accueil.html", s.accueil)
+	s.mux.HandleFunc("GET /public/inscription.html", s.inscriptionForm)
+	s.mux.HandleFunc("POST /public/inscription.html", s.inscriptionSubmit)
+	s.mux.HandleFunc("GET /public/reglement.html", s.staticPage("reglement"))
+	s.mux.HandleFunc("GET /public/confidentialite.html", s.staticPage("confidentialite"))
+
+	s.mux.HandleFunc("POST /j_security_check", s.login)
+	s.mux.HandleFunc("/j_acegi_logout", s.logout)
+
+	s.mux.Handle("GET /jeu/jouer.html", s.requireUser(http.HandlerFunc(s.jouer)))
+	s.mux.Handle("POST /jeu/action.html", s.requireUser(s.action()))
+	s.mux.Handle("GET /jeu/inventaire.html", s.requireUser(http.HandlerFunc(s.inventaire)))
+	s.mux.Handle("POST /jeu/inventaire.html", s.requireUser(s.equipPost()))
+	s.mux.Handle("GET /jeu/fabrication.html", s.requireUser(http.HandlerFunc(s.fabrication)))
+	s.mux.Handle("POST /jeu/fabrication.html", s.requireUser(s.craftPost()))
+	s.mux.Handle("GET /jeu/campement.html", s.requireUser(http.HandlerFunc(s.campement)))
+	s.mux.Handle("GET /jeu/aptitudes.html", s.requireUser(http.HandlerFunc(s.aptitudes)))
+	s.mux.Handle("GET /jeu/carte.html", s.requireUser(http.HandlerFunc(s.carte)))
+	s.mux.Handle("POST /jeu/aptitudes.html", s.requireUser(s.allocatePost()))
+	s.mux.Handle("POST /jeu/niveau.html", s.requireUser(s.levelUpPost()))
+
+	s.mux.Handle("GET /admin/{$}", s.requireUser(s.requireAdmin(http.HandlerFunc(s.admin))))
+	s.mux.Handle("POST /admin/invitation", s.requireUser(s.requireAdmin(http.HandlerFunc(s.adminInvite))))
+}
+
+var contentTypes = map[string]string{
+	".css":  "text/css; charset=utf-8",
+	".js":   "text/javascript; charset=utf-8",
+	".wasm": "application/wasm",
+	".swf":  "application/x-shockwave-flash",
+	".png":  "image/png",
+	".gif":  "image/gif",
+	".jpg":  "image/jpeg",
+	".jpeg": "image/jpeg",
+	".webp": "image/webp",
+	".svg":  "image/svg+xml",
+	".ico":  "image/x-icon",
+	".mp3":  "audio/mpeg",
+	".xml":  "text/xml; charset=utf-8",
+}
+
+// noDirFS hides directories so http.FileServer never lists them.
+type noDirFS struct{ http.FileSystem }
+
+func (f noDirFS) Open(name string) (http.File, error) {
+	file, err := f.FileSystem.Open(name)
+	if err != nil {
+		return nil, err
+	}
+	st, err := file.Stat()
+	if err != nil || st.IsDir() {
+		file.Close()
+		return nil, os.ErrNotExist
+	}
+	return file, nil
+}
+
+func staticHandler(root string) http.Handler {
+	fsrv := http.FileServer(noDirFS{http.Dir(root)})
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		p := path.Clean("/" + r.URL.Path)
+		if strings.HasSuffix(r.URL.Path, "/") || strings.Contains(r.URL.Path, "..") {
+			http.NotFound(w, r)
+			return
+		}
+		// Windows' registry may map extensions to odd types; pin the ones we serve.
+		if ct, ok := contentTypes[strings.ToLower(path.Ext(p))]; ok {
+			w.Header().Set("Content-Type", ct)
+		}
+		// The original assets never change; FileServer drops this header on errors.
+		w.Header().Set("Cache-Control", staticCacheControl)
+		fsrv.ServeHTTP(w, r)
+	})
+}
+
+const staticCacheControl = "public, max-age=604800"
+
+// noWriteDeadline lifts the server-wide WriteTimeout, which would cut large files
+// (the ~14 MB Ruffle wasm) on slow links; pages keep the timeout.
+func noWriteDeadline(h http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		_ = http.NewResponseController(w).SetWriteDeadline(time.Time{}) // unsupported writers keep their defaults
+		h.ServeHTTP(w, r)
+	})
+}
+
+func randomKey() []byte {
+	k := make([]byte, 32)
+	if _, err := rand.Read(k); err != nil {
+		panic(err)
+	}
+	return k
+}

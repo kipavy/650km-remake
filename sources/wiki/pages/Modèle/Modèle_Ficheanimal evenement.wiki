@@ -1,0 +1,34 @@
+<div align="center" style="background-color:#ffffff; color:#525252; font-family: verdana, sans-serif; font-size: small; border: 5px #ffffff solid; border-radius: 10px; box-shadow: 2px 2px; margin-bottom:5px;">
+<h4 style="font-size: 12pt; color: #6600CC; font-weight:bold">{{{nom|Dino sauvage}}}</h4>
+[[Fichier:{{{nom|Dino sauvage}}}.gif]]
+<table>
+<tr>
+<td valign="top"><div align="center"><span style="font-size: 8pt; line-height: 1.3em;"><span style="color: #6600CC;">'''Attaque'''</span> :&nbsp; <span style="color: #99cc00;">{{{minattaque|80}}}</span>&nbsp; |&nbsp; <span style="color: red;">{{{maxattaque|299}}}</span><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-size: 7pt; line-height: 1.3em;"><span style="color: #99cc00;">min</span>&nbsp; &nbsp; &nbsp;<span style="color: red;">max</span></span></span></div></td><td  valign="top"> </td><td  valign="top"><b></b><div align="center"><span style="font-size: 8pt; line-height: 1.3em;"><b><span style="color: #6600CC;">Vie </span></b> :&nbsp; <span style="color: #99cc00;">{{{minvie|162}}}</span>&nbsp; |&nbsp; <span style="color: red;">{{{maxvie|296}}}</span><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-size: 7pt; line-height: 1.3em;"><span style="color: #99cc00;">min</span>&nbsp; &nbsp; <span style="color: red;">max</span></span></span></div></td></tr>
+<tr>
+<td  valign="top">
+<div align="center"><span style="color: #6600CC;">________________________________</span></div>
+</td>
+<td  valign="top"><div align="center"></div></td>
+<td  valign="top"><div align="center"><span style="color: #6600CC;">________________________________</span></div></td>
+</tr>
+<tr>
+<td  valign="top" align="center" style="color: #6600CC; font-size: 7pt;"><span style="font-size: 8pt; font-weight:bold ">Le trouver :</span>
+<table >
+<tr>
+<td  valign="top" align="center">{{{lieu1|[[Fichier:Entrer_dans_les_ruines.gif|link=Ruines_de_Inaho]]<br>Ruines de Inaho}}}</td>
+<td  valign="top" align="center">{{{lieu2|[[Fichier:Dinosaure.gif|link=Ruines_de_Inaho#Salle_du_dino_sauvage]]<br>Salle du dino sauvage}}}</td>
+</tr>
+</table>
+</td>
+<td  valign="top"></td>
+<td  valign="top" align="center" style="color: #6600CC; font-size: 7pt;"><span style="font-size: 8pt; font-weight:bold ">Donne :</span><br/>
+<table >
+<tr>
+'''{{{donne|250 [[Fichier:Viande.gif|30px|link=Ressources de Base#Viande]], 20 [[Fichier:Pièce de cuir.gif|30px|link=Matières Premières#Pièce de cuir]], 300 [[Fichier:Os.gif|30px|link=Ressources de Base#Os]],<br/> 25 [[Fichier:Cristaux luminescents.gif|30px|link=Matières_premières#Cristaux_luminescents]], 50 [[Fichier:Point aventure.gif|30px|link=Points_d'aventure]], 20 [[Fichier:Flèches_des_anciens.gif|30px|link=Armes#Flèches_des_anciens]]}}}'''
+</tr>
+</table>
+</td>
+</tr>
+</table>
+{{#if: {{{note|La laterne éternelle est nécessaire pour rencontrer le Dino sauvage dans les ruines, sans cet objet la Salle du dino sauvage sera vide.}}} |<br/> <span style="color: #6600CC;">'''Note'''</span>: {{{note|La [[Juan_Sebastian_devient_fou_!#Récompenses|Lanterne éternelle]] est nécessaire pour rencontrer le Dino sauvage dans les ruines, sans cet objet la Salle du dino sauvage sera vide.}}} }} 
+</div>

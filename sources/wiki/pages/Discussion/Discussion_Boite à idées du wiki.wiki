@@ -1,0 +1,21 @@
+=Upload d'image=
+ Il manque des images dans certaine catégorie, je les ai pourtant je n'arrive pas à les ajouter. Quelqu'un pourrait expliquer comment on fait ?
+
+Pour copier une image, c'est très simple, pour faire bien, sur 650km, fait un clic droit sur l'image, puis propriété, ensuite, copie le texte alternatif, par exemple "Ramasser des amanites phalloïdes".
+Ensuite, ferme cette petite fenêtre puis clique droit sur l'image et enregistrer l'image sous, puis tu colle le texte alternatif avant le .png (si il n'est pas masqué) pour avoir comme dans l'exemple "Ramasser des amanites phalloïdes.png".
+Tu auras donc le fichier sur ton disque dur, rien de bien compliqué.
+
+Ensuite, sur wikia, dans le menu de gauche, tu as un lien "Importer un fichier".
+Sur cette page, tu clique sur le bouton "Parcourir...", tu choisir le fichier image que tu as sauvegardé sur ton disque.
+"Nom sous lequel le fichier sera enregistré:" wikia aura mis le nom de fichier en remplaçant automatiquement les espaces par des _.
+Tu copie ce nom de fichier puis tu le colle dans Description et enfin, tu remplace les _ par des espace et tu vire le .png : "Ramasser_des_amanites_phalloïdes.png" par "Ramasser des amanites phalloïdes".
+Enfin, tu clique sur le bouton "Importer le fichier".
+Le fichier est désormais chez Wikia.
+
+Pour placer une image dans une page, rien de plus simple, il faut utiliser cette balise :
+
+ [Image:Ramasser_des_amanites_phalloïdes.png] (il faut doubler les crochets pour que ça marche)
+
+[[Utilisateur:MrSoul|MrSoul]] 11 septembre 2008 à 12:54 (UTC)
+
+P-e mettre plus que simplement les détails technique et l'informations qu'on y trouve dans le jeux, comme par exemple la lampe éternelle. Elle donne quoi au jeux?

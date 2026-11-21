@@ -1,0 +1,41 @@
+Bidouilles en lien avec la mécaniques
+
+==Liste==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Pour Fabriquer
+!Se débloque avec
+|-
+|[[Image:Engrenage simple.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Engrenage simple</h3>
+Un engrenage pas très efficace fait avec des morceaux d'ossements et de tôles déformées à coup de pierres.
+|25[[Image:Os.gif|30px|link=Ressources de Base#Os]]<br/>
+25[[Image:Pierre.gif|30px|link=Ressources de Base#Pierre]]<br/>
+25[[Image:Tôle.gif|30px|link=Ressources de Base#Tôle]]
+|
+[[Image:No.png|30px|link=Bidouilles d'outillage#Petit moulin à eau rudimentaire]][[Fichier:Lunettes de vision prismatique.gif|30px|link=Bidouilles d'outillage#Lunettes de vision prismatique]]
+|[[Fichier:Livre de métallurgie 3.gif|center|link=Livres#Livres de métallurgie]][[Livres#Livres de métallurgie|Livre de métallurgie 3]]
+|-
+|[[Image:Engrenage parfait.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Engrenage parfait</h3>
+Un engrenage parfait en acier qui reste la base de la mécanique motrice.
+|1[[Image:Moule en sable à vert pour engrenage parfait.gif|30px|link=Bidouilles de fonderie#Moule en sable à vert pour engrenage parfait]]<br/>
+30[[Image:Acier.gif|30px|link=Matières Premières#Acier]]<br/>
+Se fabrique par lot de 3
+|[[Fichier:Statue de l'ancien d'Inaho.gif|30px|link=Équipement du campement#Monument d'Inaho]]
+|[[Fichier:Livre de métallurgie 4.gif|center|link=Livres#Livres de métallurgie]][[Livres#Livres de métallurgie|Livre de métallurgie 4]]<br/>
+<center>[[Image:Forge personnelle.gif|30px|link=Équipement du campement#Forge personnelle]]</center>
+|-
+|[[Image:Verre prismatique.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Verre prismatique</h3>
+Un petit verre prismatique, on croirait voir un arc-en-ciel en reflet de l'objet.
+|100[[Image:Quartz.gif|30px|link=Ressources Minérales#Quartz]]<br/>
+100[[Image:Opale.gif|30px|link=Ressources Minérales#Opale]]<br/>
+100[[Image:Lapis-lazuli.gif|30px|link=Ressources Minérales#Lapis-lazuli]]
+|[[Fichier:Lunettes de vision prismatique.gif|30px|link=Bidouilles d'outillage#Lunettes de vision prismatique]]
+|[[Fichier:Livre d'outillage 4.gif|center|link=Livres#Livres d'outillage]][[Livres#Livres d'outillage|Livre d'outillage 4]]<br/>
+|}
+
+[[Catégorie:Bidouilles]]

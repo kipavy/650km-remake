@@ -1,0 +1,18 @@
+id: test
+name: Île de test
+start: true
+source: guess
+grid:
+  - [lagon, lagon, lagon, lagon, lagon, lagon, lagon, lagon, lagon]
+  - [lagon, plage, plage, plage, plage, plage, plage, plage, lagon]
+  - [lagon, plage, plage, plage, plage, plage, plage, plage, lagon]
+  - [lagon, plage, plage, plage, plage, plage, plage, plage, lagon]
+  - [lagon, plage, plage, plage, plage, plage, plage, plage, lagon]
+  - [lagon, plage, plage, plage, plage, plage, plage, plage, lagon]
+  - [lagon, plage, plage, plage, plage, plage, plage, plage, lagon]
+  - [lagon, plage, plage, plage, plage, plage, plage, plage, lagon]
+  - [lagon, lagon, lagon, lagon, lagon, lagon, lagon, lagon, lagon]
+special:
+  D4: lagon
+map_image: Carte_shaolan.jpg
+map_grid: {x: 20, y: 20, cell: 53.33, width: 500, height: 525}

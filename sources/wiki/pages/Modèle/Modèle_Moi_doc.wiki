@@ -1,0 +1,5 @@
+;Description
+:Ce modèle est utilisé pour marquer les images qui ont été téléversées par le photographe ou son auteur.
+;Syntaxe
+:Saisissez <code>{{m|moi}}</code> sur la page d'information de l'image.
+<noinclude>[[Catégorie:Documentation de modèle|{{PAGENAME}}]]</noinclude>

@@ -1,0 +1,34 @@
+id: karaho
+name: Karaho
+start: false
+grid:
+  - [statue_de_l_ancien, plage, plage, plage, plage, plage, plage, plage, barriere_de_corail]
+  - [plage, plaine, plaine, clairiere, lisiere, plage, desert, site_de_crash, plage]
+  - [plage, plaine, lisiere, ruine, jungle, lisiere, desert, desert_aride, plage]
+  - [pirogue_de_haka, plage, jungle, jungle, jungle, jungle, lisiere, desert, plage]
+  - [barriere_de_corail, epave_pirate, lisiere, jungle, jungle, source, clairiere, desert, barriere_de_corail]
+  - [crique_sauvage, plage, lisiere, lisiere, lisiere, jungle, lisiere, plage, barriere_de_corail]
+  - [barriere_de_corail, plage, plage, colline, colline, lisiere, clairiere, plaine, plage]
+  - [vieille_epave, plage, plaine, colline, site_de_crash, plaine, montagne, montagne, montagne]
+  - [barriere_de_corail, plage, plage, plage, plage, plage, grotte, montagne, montagne]
+special:
+  A1: statue_de_l_ancien
+  B8: site_de_crash
+  C4: ruine
+  C8: desert_aride
+  D1: pirogue_de_haka
+  E2: epave_pirate
+  E6: source
+  F1: crique_sauvage
+  H1: vieille_epave
+  H5: site_de_crash
+  I7: grotte
+  I9: les_six_freres
+map_image: Karaho_environnement.jpg
+map_grid:
+  x: 20
+  "y": 20
+  cell: 53.33
+  width: 500
+  height: 525
+source: wiki

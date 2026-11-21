@@ -1,0 +1,420 @@
+Lorsqu'un joueur arrive sur une case d'un des [[Terrains]], il apparait une liste d'Action possible.
+
+Ces actions permettent de se déplacerm, de ramasser des [[:Catégorie:Ressources|ressources]] et [[:Catégorie:Artefact|artefacts]], ou de soigner les [[Caractéristiques du joueur]]. Il y a aussi certaines actions spéciales qui peuvent influencer de multiples façons le jeu.
+
+Une action coûte au joueur 5% d'Énergie sauf l'ation se déplacer qui n'en coûte que 2% et l'action de poser ou relever un [[Pièges|piège]] qui elle ne coûte rien en énergie.
+
+==Déplacer==
+Le joueur peut se déplacer sur la carte en utilisant les 8 flèches de direction présentent sur sa case déplacement. Chaque déplacement coûte aux joueurs 2% d'énergie.
+
+[[Fichier:SeDeplacer.jpg|center]]
+
+En changeant de case, si le terrain change, le graphisme de l'icône au centre de la case déplacement et la bannière du jeu changeront en fonction du type de [[Terrains|terrain]]. Il est aussi à noter que certains [[Terrains#Terrains_marins|terrains]] se trouve sur l'eau nécessite une [[Bidouilles_de_pêche#Barque|barque]] pour s'y déplacer, se déplacer en barque utilise le même pourcentage d'énergie. 
+
+Les coordonnées et la nature du terrain sont aussi indiquées sous les flèches de direction.
+
+Une mini-carte de l'île est aussi présente pour favoriser les déplacement, elle offre une vision globale des cases découvertues sur l'île et des terrains présents selon les cases.
+
+==Ramassage==
+Récolter des ressources est nécessaires à la fabrication, aux objectifs, et à la survie le ramassage. La majorité des terrains ont une ou plusieurs actions disponible pour 5% d'énergie permettont de ramasser des ressources.
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Feuille.gif|link=Ressources de base#Feuille]]
+|'''Action'''
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Ramasser des feuilles.gif]]<br/>Ramasser des feuilles
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Couper des feuilles.gif]]<br/>Couper des feuilles 
+|-
+|'''Quantité'''
+|Normale 
+|Haute
+|-
+|'''Nécessite'''
+|
+|[[Image:Hache_de_bûcheron.gif|30px|link=Bidouilles_d'outillage#Hache_de_bûcheron]]
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Coquillage.gif|link=Ressources de base#Coquillage]]
+|'''Action'''
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Ramasser_des_coquillages.gif]]<br/>Ramasser des coquillages
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Ramasser_des_crustacés.gif]]<br/>Ramasser des crustacés
+|-
+|'''Quantité'''
+|Normale 
+|Haute
+|-
+|'''Nécessite'''
+|
+|
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Bois.gif|link=Ressources de base#Bois]]
+|'''Action'''
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Ramasser du bois.gif]]<br/>Ramasser du bois
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Couper du bois.gif]]<br/>Couper du bois
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Récupérer des bouts de bateau.gif]]<br/>Récupérer des bouts de bateau
+|align="center" valign="top" style="width:100px; font-size:smaller;"|Ramasser du bois (avec un castor)
+|-
+|'''Quantité'''
+|Normale 
+|Haute
+|Normale
+|Haute
+|-
+|'''Nécessite'''
+|
+|[[Image:Hache_de_bûcheron.gif|30px|link=Bidouilles_d'outillage#Hache_de_bûcheron]]
+|
+|[[Image:Castor aux longues dents.gif|30px|link=Artefacts_de_ressource#Castor aux longues dents]]
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Pierre.gif|link=Ressources de base#Pierre]]
+|'''Action'''
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Ramasser_des_pierres.gif]]<br/>Ramasser des pierres
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Ramasser_des_galets.gif]]<br/>Ramasser des galets
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Excaver_des_pierres.gif]]<br/>Excaver des pierres
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Récupérer_des_pierres_des_fondations.gif]]<br/>Récupérer des pierres des fondations
+|-
+|'''Quantité'''
+|Normale 
+|Petite
+|Haute
+|Normale
+|-
+|'''Nécessite'''
+|
+|
+|[[Image:Pioche de mineur.gif|30px|link=Bidouilles_d'outillage#Pioche de mineur]]
+|
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Viande.gif|link=Ressources de base#Viande]]
+|'''Action'''
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Ramasser_des_oeufs.gif]]<br/>Ramasser des oeufs
+|-
+|'''Quantité'''
+|Normale 
+|-
+|'''Nécessite'''
+|
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="4"  style="background:#ffffff"| [[Image:Poisson.gif|link=Ressources de base#Poisson]]
+|'''Action'''
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Attraper des poissons.gif]]<br/>Attraper des poissons
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Pêcher.gif]]<br/>Pêcher
+|align="center" valign="top" style="width:100px; font-size:smaller;"|Pêcher des poissons d'élevage
+|-
+|'''Quantité'''
+|Normale
+|Change
+|Change
+|-
+|'''Nécessite'''
+|
+|[[Image:Canne à pêche.gif|30px|link=Bidouilles de pêche#Canne à pêche]]/[[Image:Lancé de pêche.gif|30px|link=Bidouilles de pêche#Lancé de pêche]]/[[Image:Harpon.gif|30px|link=Bidouilles de pêche#Harpon]]/[[Image:Lance de pêche étrange.gif|30px|link=Bidouilles de pêche#Lance de pêche étrange]]
+|[[Image:Bassin de pisciculture.gif|30px|link=Équipement_du_campement#Bassin de pisciculture]]/[[Image:Bassin de pisciculture à bac.gif|30px|link=Équipement_du_campement#Bassin de pisciculture à bac]]
+|-
+|'''Notes'''
+|
+|
+|Campement uniquement
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Fruits et légumes.gif|link=Ressources de base#Fruits et légumes]]
+|'''Action'''
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Ceuillir des fruits.gif]]<br/>Ceuillir des fruits
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Récolter des champignons.gif]]<br/>Récolter des champignons
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Recueillir des racines.gif]]<br/>Recueillir des racines
+|align="center" valign="top" style="width:100px; font-size:smaller;"|{{action|Récolter son champ}}<br/>Récolter son champ
+|-
+|'''Quantité'''
+|Normale 
+|Normale
+|Normale 
+|Change
+|-
+|'''Nécessite'''
+|
+|
+|
+|[[Image:Jardin.gif|30px|link=Équipement_du_campement#Jardin]]/[[Image:Jardin botanique.gif|30px|link=Équipement_du_campement#Jardin botanique]]/[[Image:Potager.gif|30px|link=Équipement_du_campement#Potager]]
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Os.gif|link=Ressources de base#Os]]
+|'''Action'''
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Ramasser_des_ossements.gif]]<br/>Ramasser des ossements
+|-
+|'''Quantité'''
+|Normale 
+|-
+|'''Nécessite'''
+|
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Silex.gif|link=Ressources de base#Silex]]
+|'''Action'''
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Ramasser_des_silex.gif]]<br/>Ramasser des silex
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Excaver_des_silex.gif]]<br/>Excaver des silex
+|-
+|'''Quantité'''
+|Normale 
+|Haute
+|-
+|'''Nécessite'''
+|
+|[[Image:Pioche de mineur.gif|30px|link=Bidouilles_d'outillage#Pioche de mineur]]
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Tôle.gif|link=Ressources de base#Tôle]]
+|'''Action'''
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Ramasser_des_tôles.gif]]<br/>Ramasser des tôles
+|-
+|'''Quantité'''
+|Normale 
+|-
+|'''Nécessite'''
+|
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Tissu.gif|link=Ressources de base#Tissu]]
+|'''Action'''
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Ramasser_du_tissu.gif]]<br/>Ramasser du tissu
+|align="center" valign="top" style="width:100px; font-size:smaller;"|{{action|Rechercher du vieux tissu pirate}}<br/>Rechercher du vieux tissu pirate 
+|-
+|'''Quantité'''
+|Normale 
+|Normale
+|-
+|'''Nécessite'''
+|
+|
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Artefact.gif|link=:Catégorie:Artefact]]
+|'''Action'''
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Chercher des objets civilisés.gif]]<br/>Chercher des objets civilisés
+|align="center" valign="top" style="width:100px; font-size:smaller;"|{{action|Plonger admirer les coraux}}<br/>Plonger admirer les coraux
+|align="center" valign="top" style="width:100px; font-size:smaller;"|{{action|Plonger dans le lac souterrain}}<br/>Plonger dans le lac souterrain 
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Débrousailler.gif|60px]]<br/>Débrousailler
+|-
+|'''Quantité'''
+|Normale 
+|Normale
+|Normale 
+|Normale 
+|-
+|'''Nécessite'''
+|
+|
+|
+|
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Sac_de_plantes.gif|link=Ressources_végétales]]
+|'''Action'''
+|align="center" valign="top" style="width:200px; font-size:smaller;"|[[Fichier:Cueillir_des_plantes.gif]]<br/>Cueillir des plantes
+|-
+|'''Quantité'''
+|Normale 
+|-
+|'''Pour obtenir'''
+|[[Image:Agripaume.gif|30px|link=Ressources Minérales#Agripaume]] [[Image:Bourrache.gif|30px|link=Ressources Minérales#Bourrache]] [[Image:Cynorrhodon.gif|30px|link=Ressources Minérales#Cynorrhodon]] [[Image:Eucalyptus.gif|30px|link=Ressources Minérales#Eucalyptus]] [[Image:Euphraise.gif|30px|link=Ressources Minérales#Euphraise]] [[Image:Houx.gif|30px|link=Ressources Minérales#Houx]] [[Image:Joubarbe.gif|30px|link=Ressources Minérales#Joubarbe]] [[Image:Laiteron.gif|30px|link=Ressources Minérales#Laiteron]] [[Image:Lierre terrestre.gif|30px|link=Ressources Minérales#Lierre terrestre]] [[Image:Millepertuis.gif|30px|link=Ressources Minérales#Millepertuis]] [[Image:Myrte.gif|30px|link=Ressources Minérales#Myrte]] [[Image:Quintefeuille.gif|30px|link=Ressources Minérales#Quintefeuille]] [[Image:Serpolet.gif|30px|link=Ressources Minérales#Serpolet]]
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="4"  style="background:#ffffff"| [[Image:Ressources_minérales.gif|link=Ressources_minérales]]
+|'''Action'''
+|align="center" valign="top" style="width:200px; font-size:smaller;"|[[Fichier:Chercher_des_mineraux.gif]]<br/>Chercher des mineraux
+|align="center" valign="top" style="width:100px; font-size:smaller;"|[[Fichier:Chercher_du_sable_vert.gif]]<br/>Chercher du sable vert
+|align="center" valign="top" style="width:100px; font-size:smaller;"|{{action|Chercher de l'argile}}<br/>Chercher de l'argile
+|align="center" valign="top" style="width:100px; font-size:smaller;"|{{action|Claquer du talon}}<br/>Claquer du talon
+|-
+|'''Quantité'''
+|Normale
+|Normale
+|Normale
+|Normale
+|-
+|'''Nécessite'''
+|[[Image:Pioche de mineur.gif|30px|link=Bidouilles_d'outillage#Pioche de mineur]]
+|[[Image:Tamis.gif|30px|link=Bidouilles de cuisine#Tamis]]
+|[[Image:Tamis.gif|30px|link=Bidouilles de cuisine#Tamis]]
+|[[Image:Bottes à talons creux.gif|30px|link=Bidouilles_d'outillage#Bottes_à_talons_creux]]
+|-
+|'''Pour obtenir'''
+|[[Image:Citrine.gif|30px|link=Ressources Minérales#Citrine]] [[Image:Corindon.gif|30px|link=Ressources Minérales#Corindon]] [[Image:Cuivre.gif|30px|link=Ressources Minérales#Cuivre]] [[Image:Fer.gif|30px|link=Ressources Minérales#Fer]] [[Image:Grès.gif|30px|link=Ressources Minérales#Grès]] [[Image:Houille.gif|30px|link=Ressources Minérales#Houille]] [[Image:Lapis-lazuli.gif|30px|link=Ressources Minérales#Lapis-lazuli]] [[Image:Magnétite.gif|30px|link=Ressources Minérales#Magnétite]] [[Image:Obsidienne.gif|30px|link=Ressources Minérales#Obsidienne]] [[Image:Opale.gif|30px|link=Ressources Minérales#Opale]] [[Image:Plomb.gif|30px|link=Ressources Minérales#Plomb]] [[Image:Quartz.gif|30px|link=Ressources Minérales#Quartz]] [[Image:Zinc.gif|30px|link=Ressources Minérales#Zinc]]
+|[[Image:Sable à vert.gif|30px|link=Ressources Minérales#Sable à vert]]
+|[[Image:Argile.gif|30px|link=Ressources Minérales#Argile]]
+|[[Image:Cristaux_luminescents.gif|30px|link=Ressources Minérales#Cristaux luminescents]] 
+|-
+|}
+
+===Pièges===
+Avec les pièges, le joueur peut faire une action ''Poser un piège'' pour ensuite faire l'action de ''Relever un piège'', une fois toutes les heures, une heure après qu'il a été posé. Se faisant, le joueur récupère des ressources. 
+
+Ces actions ne coûtent pas d'Énergie aux joueurs.
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Coquillage.gif|link=Ressources de base#Coquillage]]
+| rowspan="2" |'''Action'''
+|align="center" style="width:160px; font-size:smaller;"|{{action|Poser votre panier de crabes}}  {{action|Vérifier le contenu de panier de crabes}}
+|-
+|align="center" style="width:160px; font-size:smaller;"|Poser / Vérifier le contenu de votre panier
+|-
+|'''Nécessite'''
+|[[Image:Panier_de_crabes.gif|30px|link=Pièges#Panier_de_crabes]]/[[Image:Panier_à_huîtres.gif|30px|link=Pièges#Panier_à_huîtres]]
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Poisson.gif|link=Ressources de base#Poisson]]
+| rowspan="2" |'''Action'''
+|align="center" style="width:160px; font-size:smaller;"|[[Image:Poser_un_filet.gif]]  [[Image:Relever_un_filet.gif]]
+|-
+|align="center" style="width:160px; font-size:smaller;"|Poser / Vérifier un filet
+|-
+|'''Nécessite'''
+|[[Image:Petit filet de pêche.gif|30px|link=Pièges#Petit filet de pêche]]/[[Image:Grand filet de pêche.gif|30px|link=Pièges#Grand filet de pêche]]
+|-
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Viande.gif|link=Ressources de base#Viande]]
+| rowspan="2" |'''Action'''
+|align="center" style="width:160px; font-size:smaller;"|[[Image:Poser_un_collet.gif]]  [[Image:Relever_un_collet.gif]]
+|align="center" style="width:160px; font-size:smaller;"|{{action|Poser un piège à loup}}  {{action|Relever un piège à loup}}
+|align="center" style="width:160px; font-size:smaller;"|
+|-
+|align="center" style="width:160px; font-size:smaller;"|Poser / Vérifier un collet
+|align="center" style="width:160px; font-size:smaller;"|Poser/Relever un piège à loup
+|align="center" style="width:160px; font-size:smaller;"|Creuser/Vérifier le contenu de votre fosse à ours
+|-
+|'''Nécessite'''
+|[[Image:Collet.gif|30px|link=Pièges#Collet]]/[[Image:Collet tranchant.gif|30px|link=Pièges#Collet tranchant]]
+|[[Image:Piège à loup.gif|30px|link=Pièges#Piège à loup]]/[[Image:Piège à loup acéré.gif|30px|link=Pièges#Piège à loup acéré]]
+|[[Image:Fosse à ours.gif|30px|link=Pièges#Fosse à ours]]
+|-
+|}
+
+==Caractéristiques vitales==
+Prendre soin de ses [[Caractéristiques du joueur#Caractéristiques vitales|Caractéristiques vitales]] est une des parts importantes dans une partie de 650km. Certains terrains proposent des actions pour soigner certaines caractéristiques du joueur mais la majorité de ses actions se trouve dans le [[Campement]] du joueur.
+
+
+{| class="wikitable" align="center"
+|-
+| rowspan="4"  style="background:#ffffff"| [[Image:Hygiène.gif|60px|link=Caractéristiques du joueur#Hygiène]]
+|'''Action'''
+|align="center" style="width:100px; font-size:smaller;"|[[Fichier:Se laver.gif]]<br/>Se laver
+|align="center" style="width:100px; font-size:smaller;"|[[Fichier:Se_baigner_en_eau_vive.gif]]<br/>Se baigner en eau vive
+|align="center" style="width:100px; font-size:smaller;"|[[Fichier:Prendre une douche.gif]]<br/>Prendre une douche
+|-
+|'''Quantité'''
+|
+|
+| +5% à +35%
+|-
+|'''Nécessite'''
+|
+|
+|[[Image:Douche.gif|30px|link=Équipement_du_campement#Douche]]/[[Image:Douche fermée.gif|30px|link=Équipement_du_campement#Douche fermée]]/[[Image:Douche en pierre.gif|30px|link=Équipement_du_campement#Douche en pierre]]/[[Image:Douche en pierre fermée.gif|30px|link=Équipement_du_campement#Douche en pierre fermée]]/[[Image:Douche en tôle.gif|30px|link=Équipement_du_campement#Douche en tôle]]/[[Image:Douche en tôle renforcée.gif|30px|link=Équipement_du_campement#Douche en tôle renforcée]]/[[Image:Douche en brique.gif|30px|link=Équipement_du_campement#Douche en brique]]
+|-
+|'''Notes'''
+|Risque de maladie
+|Risque de maladie
+|Campement uniquement
+|}
+
+{| class="wikitable" align="center"
+|-
+| rowspan="4"  style="background:#ffffff"| [[Image:Soif.gif|60px|link=Caractéristiques du joueur#Soif]]
+|'''Action'''
+|align="center" style="width:100px; font-size:smaller;"|[[Fichier:Boire_de_l'eau_salée.gif]]<br/>Boire de l'eau salée
+|align="center" style="width:100px; font-size:smaller;"|[[Fichier:Boire_de_l'eau_fraîche.gif]]<br/>Boire de l'eau fraîche
+|align="center" style="width:100px; font-size:smaller;"|[[Fichier:Boire_de_l'eau_de_source.gif]]<br/>Boire de l'eau de source
+|align="center" style="width:100px; font-size:smaller;"|{{action|Boire de l'eau d'un cactus}}<br/>Boire de l'eau d'un cactus
+|align="center" style="width:100px; font-size:smaller;"|[[Fichier:Boir_de_l'eau.gif]]<br/>Boire de l'eau
+|align="center" style="width:100px; font-size:smaller;"|[[File:Manger de la neige.gif]]<br/>Manger de la neige
+|-
+|'''Quantité'''
+|
+|
+|
+|
+| +5% à +35%
+|
+|-
+|'''Nécessite'''
+|
+|
+|
+|
+|[[Image:Récupérateur d'eau.gif|30px|link=Équipement_du_campement#Récupérateur d'eau]]/[[Image:Récupérateur d'eau propre.gif|30px|link=Équipement_du_campement#Récupérateur d'eau propre]]/[[Image:Récupérateur d'eau filtrée.gif|30px|link=Équipement_du_campement#Récupérateur d'eau filtrée]]/[[Image:Récupérateur d'eau filtrée pure.gif|30px|link=Équipement_du_campement#Récupérateur d'eau filtrée pure]]/[[Image:Récupérateur d'eau limpide.gif|30px|link=Équipement_du_campement#Récupérateur d'eau limpide]]/[[Image:Récupérateur d'eau limpide filtrée.gif|30px|link=Équipement_du_campement#Récupérateur d'eau limpide filtrée]]/[[Image:Récupérateur_d'eau_en_brique.gif|30px|link=Équipement_du_campement#Récupérateur d'eau en brique.gif]]
+|
+|-
+|'''Notes'''
+|Risque de maladie
+|Risque de maladie
+|Risque de maladie
+|
+|Campement uniquement
+|
+|}
+
+===Se nourrir===
+[[Fichier:Se Nourrir.png|center]]
+Se nourrir est une action principalement pour soigner la Caractéristique vitale de [[Caractéristiques du joueur#Faim|Faim]]. 
+
+Cette action se retrouve toujours en bas de la page de jeu. Le joueur peut choisir la quantité de [[Ressources_de_base#Consommables|nourritures]] qu'il désire consommer, il peut manger plusieurs types (Viandes, Poissons, Coquillages, Fruits et Légumes) en même temps.
+
+Cette action ne nécessite pas d'Énergie. 
+
+Si cette actions est principalement pour soinger la Faim, elle peut aussi, selon la nourriture, soigner la Soif, la Santé et même diminuer l'Hygiène.
+
+==Actions Quêtes et Ruines==
+Lors d'une quête ou à l'intérieur du labyrinthe des ruines, le joueur fait face à des actions inédites que ce soit pour ramasser ou fabriquer des objets quêtes ou pour faire un choix qui déterminera son avancé dans la quête ou les ruines.
+
+Pour plus de détails sur ces actions uniques veuillez consulter la page des [[:Catégorie:Quêtes|Quêtes]] ou des [[:Catégorie:Ruines|Ruines]].
+
+[[Catégorie:Mécaniques de jeu]]
+[[Catégorie:Caractéristique]]

@@ -1,0 +1,9 @@
+- {id: bois, name: Bois, image: bois.png, source: retro}
+- {id: feuille, name: Feuille, image: feuille.png, source: retro}
+- id: fruits_et_legumes
+  name: Fruits et légumes
+  image: fruits.png
+  consumable: true
+  spoil_per_day: 5
+  eat: {faim: 1, soif: 1}
+  source: retro

@@ -1,0 +1,179 @@
+Cette page représente Mit-Rahina, les ruines de Melanah pour la session de février 2011.
+
+Chaque île a ses propres ruines, donc son propre plan !
+=Notice=
+
+Comment comprendre le plan des ruines et le mettre à jour ?
+
+C'est très simple :
+*'''"G"''' représente la gauche ;
+*'''"C"''' représente le centre ;
+*'''"D"''' représente la droite ;
+*'''"A"''' ou une autre lettre en gras représente tout élément non commun des ruines (par exemple l'armoire à tête de lion) ;
+*'''"(g/c/d)"''' représente les autres choix possible de navigation ;
+*'''"X"''' représente le cul de sac.
+
+Dès qu'un choix se pose, allez à gauche si ce n'est pas annoté sur le plan, puis centre, puis droite.
+
+D'autres joueurs peuvent partir dans l'autre sens pour gagner du temps, mais gardez le même sens de rédaction pour le plan (si vous commencez par la droite, écrivez la ligne à la fin pour que ce plan soit toujours classé, puis remontez).
+'''Gardez l'ordre de rédaction : g puis c puis d sur le même carrefour, merci.'''
+
+N'oubliez pas de noter les autres choix possible, ça facilite la rédaction du plan à plusieurs.
+
+
+=Plan des ruines=
+
+Les ruines de Melanah contiennent 77 salles et 4 raccourcis. Voir "Où suis-je ?" ci-dessous.
+
+
+[[Fichier:Plan_des_ruines_de_Melanah.png|thumb|left|250px|Plan des ruines de Melanah]]
+
+Télécharger le plan en format PDF<br />
+(Adobe Acrobat Reader requis) :<br />
+[[Fichier:Plan_des_ruines_de_Melanah.pdf]]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=Salles fixes=
+(Modifier ou confirmer de nouveau la mise à jour, à chaque réouverture des ruines, Merci !!)
+
+==Salle de l'armoire aux lions==
+
+[[Image:Armoire_aux_Lions.gif‎]]<br />
+[http://forum.650km.com/index.php?topic=45978.msg588936#msg588936 Description de la salle]<br />
+[[Ruines#Salle_de_l.27armoire_aux_lions|Récompenses et sanctions]]
+
+Un seul chemin y mène :
+*5 mouvements : CGDDG(lions)x-
+
+==Salle de la porte bleue==
+
+[[Image:Porte_bleue.gif]]<br />
+[http://forum.650km.com/index.php?topic=45978.msg588934#msg588934 Description de la salle]<br />
+[[Ruines#Salle_de_la_porte_Bleue|Récompenses et sanctions]]
+
+Cette porte n'apparait que si on a l'équipement adapté, voir "[[Ruines#Salle_de_la_porte_Bleue|la porte bleue]]" dans la page concernant les ruines.
+
+Trois chemins, tous valables, y mènent :
+*6 mouvements : CDGDDD(porte bleue)x-
+*9 mouvements : CGGDGDDDD(porte bleue)x-
+*15 mouvements : CGDGCDDDDDGDDDD(porte bleue)x-
+
+==Salle de Roger et Ginette==
+[[Image:Cassedalle.gif]] [[Image:Boulette.gif]] [[Image:Faire_un_duel_de_saucisson_Justin_Boudou.gif]] [[Image:Rouletteopinel.gif]]<br />
+[http://forum.650km.com/index.php?topic=45978.msg592906#msg592906 Description de la salle]<br />
+[[Ruines#Salle_de_Roger_et_Ginette|Récompenses et sanctions]]
+
+Cette salle n'apparaît que si l'on dispose d'au moins l'un des objets suivants :
+*[[Fichier:1_miche_de_pain_dans_son_torchon.gif|20px]] Miche de pain
+*[[Fichier:Saucisson_\'Justin_Boudou\'.gif|20px]] Saucisson
+*[[Fichier:Opinel_roger.gif|20px]]Opinel de Roger
+Ces objets se trouvent en réalisant la quête "[[Quêtes#Mais_o.C3.B9_est_pass.C3.A9e_Ginette_.3F|Mais où est passée Ginette ?]]"
+
+Trois chemins, tous valables, y mènent :
+*7 mouvements : CDGDDGD(roger et ginette)x-
+*10 mouvements : CGGDGDDDGD(roger et ginette)x-
+*16 mouvements : CGDGCDDDDDGDDDGD(roger et ginette)x-
+
+==Salle des graines==
+[[Image:Jeter_2_graines_de_guarana_dans_une_flaque_de_boue_bleue.gif]] [[Image:Jeter_2_graines_de_guarana_dans_une_flaque_de_boue_rouge.gif]] [[Image:Jeter_3_graines_de_guarana_dans_une_flaque_de_boue_jaune.gif]]<br />
+[http://forum.650km.com/index.php?topic=45978.msg653934#msg653934 Description de la salle]<br />
+[[Ruines#Salle_des_graines|Récompenses et sanctions]]
+
+Un seul chemin y mène :
+*10 mouvements : CGDGCDDDGC(graines)x-
+
+
+=Salles particulières=
+Ces salles n'existent pas dans toutes les ruines, mais on les trouve sur Melanah
+
+==Salle de la cascade==
+[[Image:Cascade.gif]]<br />
+[http://forum.650km.com/index.php?topic=45978.msg588927#msg588927 Description de la salle]<br />
+[[Ruines#Salle_de_la_cascade|Récompenses et sanctions]]
+
+Cette salle, de type "Esteban", apparaît aléatoirement dans l'une des salles de ce type (en saumon dans le plan ci-dessus).
+
+==Salle de la boîte==
+[[Image:Placer_un_tas_de_briques_à_la_place_de_la_boite.gif]] [[Image:Prendre_la_boite_rapidement.gif]]<br />
+[http://forum.650km.com/index.php?topic=45978.msg588928#msg588928 Description de la salle]<br />
+[[Ruines#Salle_de_la_bo.C3.AEte|Récompenses et sanctions]]
+
+Cette salle, de type "Inspecteur Gadget", apparaît aléatoirement dans l'une des salles de ce type (en vert dans le plan ci-dessus). Cette salle existe aussi dans les ruines d'Inaho et Karaho.
+
+==Salle du trou==
+[[Image:Appeler_quelqu'un_dans_le_trou.gif]]<br />
+[http://forum.650km.com/index.php?topic=45978.msg588928#msg588928 Description de la salle]<br />
+[[Ruines#Salle_du_trou|Récompenses et sanctions]]
+
+Cette salle, de type "Inspecteur Gadget", apparaît aléatoirement dans l'une des salles de ce type (en vert dans le plan ci-dessus).
+
+==Salle dans la jungle==
+[[Image:S'enfoncer_dans_la_jungle.gif]]<br />
+[http://forum.650km.com/index.php?topic=45978.msg588930#msg588930 Description de la salle]<br />
+[[Ruines#Salle_dans_la_jungle|Récompenses et sanctions]]
+
+Cette salle, de type "Son Gokû", apparaît aléatoirement dans l'une des salles de ce type (en orange dans le plan ci-dessus).
+
+==Salle du coffre sous les fils==
+[[Image:Se_faufiler_jusqu'au_coffre.gif]]<br />
+[http://forum.650km.com/index.php?topic=45978.msg588930#msg588930 Description de la salle]<br />
+[[Ruines#Salle_du_coffre_sous_les_fils|Récompenses et sanctions]]
+
+Cette salle, de type "Son Gokû", apparaît aléatoirement dans l'une des salles de ce type (en orange dans le plan ci-dessus).
+
+==Salle de Yapa==
+[[Image:1871270.gif]] [[Image:Yapa.gif]]<br />
+[http://forum.650km.com/index.php?topic=45978.msg588931#msg588931 Description de la salle]<br />
+[[Ruines#Salle_de_Yapa|Récompenses et sanctions]]
+
+Cette salle, de type "Ken le survivant", apparaît aléatoirement dans l'une des salles de ce type (en rouge dans le plan ci-dessus).
+
+==Salle sous le volcan de Melanah==
+[[Image:Avancer_jusqu'au_bout_de_la_salle_(-1_pioche).gif]]<br />
+[http://forum.650km.com/index.php?topic=45978.msg588931#msg588931 Description de la salle]<br />
+[[Ruines#Salle_sous_le_volcan_de_Melanah|Récompenses et sanctions]]
+
+Cette salle, de type "Ken le survivant", apparaît aléatoirement dans l'une des salles de ce type (en rouge dans le plan ci-dessus).
+
+
+=Parcours=
+
+Les parcours les plus courts dans les ruines de Melanah jusqu'à être obligé d'en sortir comptent 5 salles :
+*4 mouvements : CGGCx-
+*4 mouvements : CGCCx-
+*4 mouvements : CDGGx-
+*4 mouvements : CDDGx-
+Les parcours le plus longs dans les ruines de Melanah jusqu'à être obligé d'en sortir comptent 26 salles :
+*25 mouvements : CGDGCDDDDDGDDGCCCGCGDCCCGx-
+*25 mouvements : CGDGCDDDDDGDDGCCCGCGDCCCDx-
+
+
+=Où suis-je ?=
+
+Chaque ruine est un graphe de 81 salles et/ou raccourcis. Chaque salle, chaque raccourci peut-être localisé avec une coordonnée de type "bataille navale", comme lorsqu'on est sur un île. Cependant, pour compliquer la tâche du joueur et lui permettre de se perdre, les coordonnées ne s'affichent pas sur la page du jeu.
+
+Mais, en activant le flux XML du joueur et en l'interrogeant, on peut récupérer la localisation exacte de la salle dans laquelle il se trouve. Une fois toutes les salles découvertes, il est alors possible de déterminer les coordonnées des raccourcis.
+
+Pour activer la fonction "Où suis-je", il faut :
+#Activer le flux XML : dans la barre d'outils supérieure de la page de jeu, cliquer sur "Options" puis dans la page des options cliquer sur "Activer le flux XML",
+#Connaître son identifiant joueur : dans la barre d'outils supérieure de la page de jeu, cliquer sur "Profil" puis dans la page de profil relever le nombre entre parenthèses derrière le nom du joueur. Attention, juste le nombre, le numéro quoi ! ;-)
+#Interroger le flux XML : Ouvrir un nouvel onglet dans son navigateur et entrer l'URL suivant :<br />http:// www.650km.com/xml/request.xml?type=all&id='''nnnnn'''<br />En remplaçant '''nnnnn''' par l'identifiant joueur.
+Le flux XML s'affiche dans la page. Il suffit alors de chercher la balise ''player'' qui commence ainsi :<br />
+<player login="''votre_login''" gender="''votre_titre''" location="'''Mit-Rahina A1'''" ...<br />
+L'attribut ''location'' indique la position du joueur. Ici "Mit-Rahina A1"... Mit-Rahina est le nom des ruines de Melanah, et A1 est la coordonnée de la salle dans laquelle se trouve le naufragé.
+[[Catégorie:Ruines]]
+[[Catégorie:Pages à retravailler]]

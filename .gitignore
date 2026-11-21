@@ -1,0 +1,7 @@
+.tools/
+.superpowers/
+*.db
+*.db-wal
+*.db-shm
+config.yaml
+/bin/

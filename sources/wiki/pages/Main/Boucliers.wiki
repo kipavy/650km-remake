@@ -1,0 +1,87 @@
+Les boucliers sont des objets que le joueur peut sélectionner et placer sur la case bouclier de son équipement. S'équipper d'un bouclier offre des bonus en Défense mais peut aussi offrir d'autres bonus tels qu'en attaque.
+
+==Boucliers fabricables==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Fabrication
+!Se débloque avec
+|-
+|[[Image:Protection en bois.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Protection en bois</h4>
+Un assemblage de planches en guise de bouclier rudimentaire.
+|Défense: +5
+Solidité: 20
+|5[[Image:Glu.gif|30px|link=Bidouilles de fixation#Glu]]
+1[[Image:Poignée en bois.gif|30px|link=Bidouilles d'outillage#Poignée en bois]]<br/>
+1[[Image:Planches de bois.gif|30px|link=Matières Premières#Planches de bois]]
+|[[Fichier:Livre d'arme 4.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 4]]
+|-
+|[[Image:Bouclier en bois.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Bouclier en bois</h4>
+Une protection en bois, poncé, durci à l’amidon et graissé.
+|Défense: +7
+Solidité: 25
+|20[[Image:Graisse animale.gif|30px|link=Matières Premières#Graisse animale]]
+20[[Image:Amidon.gif|30px|link=Matières Premières#Amidon]]<br/>
+10[[Image:Tissu de polissage.gif|30px|link=Bidouilles_d'outillage#Tissu de polissage]]<br/>
+1[[Image:Protection en bois.gif|30px|link=Boucliers#Protection en bois]]
+|[[Fichier:Livre d'arme 5.gif|center|link=Livres#Livres d'arme]][[Livres#Livres d'arme|Livre d'arme 5]]
+|-
+|}
+
+==Boucliers Trouvables==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Trouvable
+|-
+|[[Image:32227288.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Bouclier en fer</h4>
+Un super bouclier en fer de la mort qui tue grave.
+|Défense: +9
+Solidité: 40
+|
+|-
+|[[Image:Bouclier_en_os.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Bouclier en os</h4>
+Un lourd bouclier en os.
+|width="200px"|Défense: +15
+Attaque: -1<br/>
+Solidité: 50
+|Trouvable dans le coffre qui scintille de bleu dans les ruines.
+|-
+|[[Image:Bouclier en ivoire.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Bouclier en ivoire</h4>
+Un lourd bouclier en ivoire.
+|width="200px"|Défense: +30
+Attaque: +2<br/>
+Solidité: 100
+|Trouvable derrière le Dino dans les ruines avec le reste de l'armure en ivoire.
+|-
+|[[Image:94347561.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Bouclier de l'élu</h4>
+La réplique approximativement exacte du bouclier de l'élu légendaire.
+|Défense: +30
+Solidité: 30
+|
+|-
+|[[Image:Bouclier de légionnaire.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Bouclier de légionnaire</h4>
+Un lourd et imposant bouclier pour une protection maximale.
+|Défense: +45
+Solidité: 50
+|Temple des Devs
+|-
+|[[Fichier:Bouclier des anciens.gif]]
+|width="250px" style="padding:10px; text-align:center;"|<h4>Bouclier des anciens</h4>
+Le bouclier des anciens que tout le monde recherche dans les ruines.
+|Défense: +50
+Solidité: 150
+|Quête de l'ocarina
+|-
+|}
+
+[[Catégorie:Équipement]]

@@ -1,0 +1,5 @@
+- item: ficelle
+  book: manuel_de_survie_1
+  needs: {feuille: 5}
+  count: 1
+  source: retro

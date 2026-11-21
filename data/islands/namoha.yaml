@@ -1,0 +1,32 @@
+id: namoha
+name: Namoha
+start: false
+grid:
+  - [lagon, plage, plage, plage, plage, plage, site_de_crash, plage, epave_pirate]
+  - [plage, colline, colline, plaine, plaine, colline, colline, colline, plage]
+  - [colline, colline, lagon, colline, colline, colline, lagon, colline, plage]
+  - [lagon, lisiere, lisiere, lisiere, colline, colline, rocher_pourpre, lisiere, lagon]
+  - [plage, marais, marais, marais, marais, source, marais, marais, plage]
+  - [vieille_epave, marais, marais, marais, marais, marais, marais, marais, pirogue_de_haka]
+  - [lagon, lagon, jungle, foret_dense, marais, marais, marais, marais, lagon]
+  - [lagon, lagon, crique_sauvage, jungle, jungle, marais, marais, lagon, lagon]
+  - [lagon, lagon, lagon, site_de_crash, jungle, jungle, lagon, lagon, lagon]
+special:
+  A7: site_de_crash
+  A9: epave_pirate
+  D7: rocher_pourpre
+  E3: temple_des_devs
+  E6: les_six_freres
+  F1: vieille_epave
+  F9: pirogue_de_haka
+  G4: foret_dense
+  H3: crique_sauvage
+  I4: site_de_crash
+map_image: Namoha_environnement.jpg
+map_grid:
+  x: 20
+  "y": 20
+  cell: 53.33
+  width: 500
+  height: 525
+source: wiki

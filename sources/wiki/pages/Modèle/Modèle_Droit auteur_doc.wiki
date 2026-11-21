@@ -1,0 +1,5 @@
+;Description
+:Ce modèle est utilisé pour marquer les images qui sont soumises au droit d'auteur, applicable dans les pays tels que la France, la Belgique et le Canada, et dont le statut du copyright n'est pas précisé.
+;Syntaxe
+:Saisissez <code>{{m|droit auteur}}</code> sur la page d'information de l'image.
+<noinclude>[[Catégorie:Documentation de modèle|{{PAGENAME}}]]</noinclude>

@@ -1,0 +1,47 @@
+=A faire :=
+
+==Livre de métallurgie 2==
+
+===Pointe en fer===
+*Fer : 20
+*Pierre : 20
+===Enclume===
+*Moule en sable à vert pour emclume : 1 
+*Acier : 100
+
+===Soufflet===
+*Cuir : 50
+*Poignée en bois : 2
+*Tube en acier : 1
+*Bois : 50
+===Marmite en tôle===
+*Marteau : 1
+*Plaque en tôle : 20
+*Pointe en tôle : 10
+===Tube en acier===
+*Acier : 60
+*Moule en sable à vert pour tube en acier : 1
+===Alambic en tôle===
+*Elément du campement, nécessite le livre de chimie 1
+
+
+=Livres du Forgeron=
+
+==Livre du forgeron 1==
+
+===Tenaille===
+*Fer de pioche : 2
+*Masse : 1
+*Tissu épais : 10
+*Tube en acier : 2
+
+===Moule à sable vert pour enclume===
+*Argile : 1000
+*Sable vert : 1000
+
+===Forge personnelle===
+*Nécessite le livre de métallurgie 2
+*Enclume : 1
+*Soufflet : 1
+*Masses : 10
+*Tenailles : 10

@@ -1,0 +1,924 @@
+=Pour la V1=
+
+A partir du niveau 10, les ressources sont demandées aléatoirement, avec un mode opératoire classique (Du moins, ça l'était depuis la V1) :
+
+Pour calculer le nombre de ressources nécessaires au passage d'un niveau, c'est presque simple !
+
+Il faut prendre le nombre en stock de la ressource demandée puis l'augmenter de 26%.
+
+Par exemple, si vous avez 200 feuilles en stock, il vous faudra 252 feuilles.
+
+S = Ressource en stock.
+
+Rd = Ressource demandée.
+
+S x 1.26 = Rd
+
+Ex : 200 x 1.26 = 252
+
+
+Ensuite, il faut savoir qu'il est demandé un nombre de ressources minimum par niveau.
+
+C'est le carré du niveau en cours, si vous êtes au niveau 12, c'est 144 ressources minimum qui seront demandées.
+
+N = votre niveau actuel.
+Rm = le nombre de ressources minimum demandées.
+
+N² = Rm
+
+Ex :
+
+12² = 144
+
+Avec ceci, il est tout à fait possible de calculer le nombre de ressources minimum qu'il faut pour passer un niveau sans difficulté.
+
+Avant de cliquer sur l'icône miraculeux, il faudra donc utiliser toutes ces ressources qui ne sont pas nécessaires au passage de niveau.
+
+Quelques exemples :
+
+*Niveau : 10
+*Ressource minimum : 100/1.26
+*Stock max : 79 max
+
+*Niveau : 11
+*Ressource minimum : 121/1.26
+*Stock max : 96
+
+*Niveau : 12
+*Ressource minimum : 144/1.26
+*Stock max : 114
+
+*Niveau : 13
+*Ressource minimum : 169/1.26
+*Stock max : 134
+
+*Niveau : 14
+*Ressource minimum : 196/1.26
+*Stock max : 155
+
+*Niveau : 15
+*Ressource minimum : 225/1.26
+*Stock max : 178
+
+*Niveau : 16
+*Ressource minimum : 256/1.26
+*Stock max : 203
+
+*Niveau : 17
+*Ressource minimum : 289/1.26
+*Stock max : 229
+
+*Niveau : 18
+*Ressource minimum : 324/1.26
+*Stock max : 257
+
+*Niveau : 19
+*Ressource minimum : 361/1.26
+*Stock max : 286
+
+*Niveau : 20
+*Ressource minimum : 400/1.26
+*Stock max : 317
+
+--[[Utilisateur:MrSoul|MrSoul]] 13 novembre 2007 à 22:22 (UTC)
+----
+
+
+=Pour la V2=
+
+
+'''Attention''', ne rassembler ici que les passages de niveaux relatifs à la V2 !
+
+==Notes sur les calculs de la V2==
+*Il y a les ressources dont les quantités demandées sont en fonction de notre niveau (+ un facteur que je n'ai pas recherché).
+*Il y a les améliorations du campement.
+*Il y a les chasses dont le nombre d'animaux supplémentaires tient plus compte de notre niveau que du nombre déjà tué.
+*Il y a les recherches d'amis mais à chaque fois cet objectif était déjà validé chez moi.
+*Il y a les fabrications de bidouilles en fonction des livres que l'on possède, cependant on peut nous demander un truc présent sur un de nos livres et qui nécessitera pour sa fabrication une autre bidouille dont on n'a pas encore la recette.
+*Et enfin les barres de caractéristiques qui m'ont l'air assez aléatoire mais toujours avec des bons %
+
+
+==Niveau 1==
+*Posséder 1 campement.
+*Posséder 50 unités de fruits & légumes.
+
+==Niveau 2==
+*Posséder 1 abri de fortune.
+*Posséder 1 récupérateur d'eau.
+*Posséder 50 unités de bois.
+*Posséder 50 unités de feuille.
+*Posséder 50 unités de pierre.
+
+==Niveau 3==
+*Posséder 1 manuel de couture 1.
+*Posséder 1 pantalon en tissu.
+*Posséder 1 veste en tissu.
+
+==Niveau 4==
+*Posséder 1 livre d'armes 1.
+*Posséder 25 unités de viande.
+*Etre équipé d'une fronde.
+
+==Niveau 5==
+*Posséder 1 manuel de survie 1.
+*Posséder 10 unités de ficelle.
+*Posséder 5 unités d'hameçon.
+
+==Niveau 6==
+*Posséder 1 livre de chasse 1.
+*Posséder 50 unités de viande.
+*Etre équipé d'un collet tranchant.
+
+==Niveau 7==
+*Posséder 1 livret du pêcheur 1.
+*Posséder 25 unités de poisson.
+*Etre équipé d'une canne à pêche.
+
+==Niveau 8==
+*Posséder 100 unités de coquillage.
+*Posséder 100 unités de tôle.
+*Posséder 100 unités de bois.
+*Posséder 3 amis.
+
+==Niveau 11==
+*Posséder 126 unités de fruits & légumes
+*Posséder 219 unités de silex
+*Posséder 179 unités de viande
+*Posséder une barrière de bois
+
+==Niveau 12==
+*Posséder 305 unités de point d'aventure.
+*Posséder 663 unités de feuille.
+*Posséder 203 unités de bois.
+*Posséder 231 unités de silex.
+
+==Niveau 15==
+* Posséder 1 bloc téléphone
+* Posséder 0 ami
+* Tuer une belette
+
+==Niveau 16==
+* Posséder 1 petit filet de pêche
+* Posséder 1 pantalon en cuir
+* Posséder 1 gant droit en toile
+* Tuer 1 fourmilier
+
+==niveau 17==
+* Posséder 1 arc de chasse
+* Posséder 1 gant gauche en cuir
+* Posséder 1 calot en toile
+* Posséder 1 ami
+
+==Niveau 18==
+===Orq64===
+*Tuer 1 cochon sauvage.
+
+===Cmoi===
+*Posséder 1 collet tranchant.
+*Posséder 1 hache rudimentaire.
+*Posséder 1 arc rudimentaire.
+*Atteindre 98% de santé.
+*Atteindre 82% de faim.
+*Atteindre 84% de soif.
+*Atteindre 85% d'hygiène.
+
+==Niveau 19==
+===Orq64===
+*Tuer 2 cochons sauvages.
+*Posséder 0 ami. (réalisé)
+
+===Cmoi===
+*Posséder 642 unités de coquillage (manque 424)
+*Posséder 762 unités de tissu. (manque 432)
+*Posséder 424 unités de pierre. (manque 424)
+*Posséder 1 ami(s).
+
+==Niveau 20==
+===Orq64===
+*Tuer 1 renard (manque 1)
+*Atteindre 90% de santé.
+*Atteindre 93% de faim.
+*Atteindre 97% de soif.
+*Atteindre 84% d'hygiène.
+
+==Niveau 21==
+*Posséder 1 digue renforcée
+*Avoir 10 amis
+
+==Niveau 22==
+===Orq64===
+*Posséder 868 unités d'os. (manque 545)
+*Posséder 699 unités de coquillage. (manque 532)
+*Posséder 516 unités de fruits et légumes. (manque 516)
+*Tuer 3 araignées matoutou.
+
+==Niveau 23==
+===Orq64===
+*Posséder 0 ami. (réalisé)
+*Tuer 2 pigeons. (manque 1)
+*Posséder 1 petit filet de pêche. (réalisé)
+*Posséder 1 unité de canne à pêche. (réalisé)
+*Atteindre 99% de santé. (manque 14%)
+*Atteindre 85% de faim. (réalisé)
+*Atteindre 91% de soif. (manque 11%)
+*Atteindre 88% d'hygiène. (manque 4%)
+
+==Niveau 24==
+===Orq64===
+*Posséder  1032 unités de point d'aventure.
+*Posséder  2 unités de hameçon-grappin
+*Posséder  1 sagaie lourde.
+*Posséder  1 sagaie.
+*Posséder  1 combiné
+
+==Niveau 25==
+===Orq64===
+*Posséder 1 combiné téléphonique (manquant)
+*Posséder 1 unité de gant droit en tissu. (réalisé)
+*Posséder 1 sagaie. (réalisé)
+*Posséder 1 unité de canne à pêche. (réalisé)
+
+==Niveau 26==
+*Posséder 20 amis.
+*Tuer 1 python.
+
+===Orq64===
+*Posséder 1 unité de gant droit en cuir. (manque 1)
+*Posséder 1 unité de veste en cuir tanné. (manque 1)
+*Posséder 1 unité de veste en tissu. (manque 1)
+*Posséder 1592 unités d'os. (manque 689)
+*Posséder 837 unités de pierre. (manque 801)
+*Posséder 802 unités de tissu. (manque 704)
+
+==Niveau 27==
+===Orq64===
+*Posséder 2 amis. (réalisé)
+*Tuer 7 renards. (manque 1)
+
+===Orq64===
+'''Deuxième objectif au même niveau après bug du passage de niveau inopérant'''
+*Posséder 2 amis. (réalisé)
+*Tuer 2 loups. (manque 1)
+
+==Niveau 28==
+*Posséder 1 barrière en tôle barbelée.
+*Posséder 33 amis.
+
+===Orq64===
+*Posséder 1 récupérateur d'eau filtrée pure. (à construire)
+*Tuer 2 aigles. (manque 2)
+
+==Niveau 29==
+===Orq64===
+*Posséder 2 amis. (réalisé)
+*Atteindre 99% de santé. (manque 14%)
+*Atteindre 85% de faim. (réalisé)
+*Atteindre 91% de soif. (manque 11%)
+*Atteindre 88% d'hygiène. (manque 4%)
+
+==Niveau 30==
+===Orq64===
+*Posséder 1280 unités de viande. (manque 1078)
+*Posséder 1062 unités de bois. (manque 1038)
+*Posséder 1068 unités de fruits et légumes. (manque 1068)
+*Tuer 14 béliers. (manque 1)
+
+==Niveau 31==
+===Orq64===
+*Posséder 3 amis. (réalisé)
+*Construire un jardin. (à construire)
+
+==Niveau 32==
+*Avoir 3 amis
+*Tuer 3 moustiques-tigres
+
+===Orq64===
+*Posséder 5 unités de chaussettes en tissu. (manque 2)
+*Posséder 3 unités de gant gauche en tissu. (réalisé)
+*Posséder 2 unités de canne à pêche. (manque 1)
+*Posséder 1253 unités de feuille. (manque 1099)
+*Posséder 1333 unités de silex. (manque 1188)
+*Posséder 1925 unités de fruits et légumes. (manque 1054)
+
+==Niveau 33==
+
+===LT-P===
+*Posséder 2 unités de gant droit en toile.
+*Posséder 3 unités de tamis.
+*Posséder 2 unités de veste en cuir tanné.
+*Posséder 1226 unités de fruits et légumes.
+*Posséder 1956 unités d'os.
+*Posséder 1331 unités de pierre.
+
+===Orq64===
+*Posséder 2 unités de pièce de cuir. (manque 2)
+*Posséder 2 unités de pantalon en toile. (manque 2)
+*Posséder 2 unités de chaussettes en cuir tanné. (manque 2)
+*Posséder 4680 unités de bois. (manque 1095)
+*Posséder 2550 unités de silex. (manque 1214)
+*Posséder 1273 unités de coquillage. (manque 1273)
+
+==Niveau 34==
+*Posséder 1177 unités de bois.
+*Posséder 1180 unités de silex.
+*Posséder 1409 unités de poisson.
+*Posséder 1 abri en pierre renforcé.
+
+===Orq64===
+*Posséder 2 unités de calot en cuir tanné. (manque 2)
+*Posséder 2 barques. (manque 2)
+*Posséder 2 unités de gant gauche en tissu. (manque 2)
+*Tuer 8 serpents najas. (manque 1)
+
+==Niveau 35==
+*Tuer 8 castors.
+*Atteindre 98% de santé.
+*Atteindre 86% de faim.
+*Atteindre 91% de soif.
+*Atteindre 97% d'hygiène.
+
+===Orq64===
+*Posséder 2 unités de pantalon en cuir. (manque 2)
+*Posséder 3 unités de veste en tissu. (manque 2)
+*Posséder 2 unités de gant droit en toile. (manque 2)
+*Atteindre 95% de santé.
+*Atteindre 85% de faim.
+*Atteindre 84% de soif.
+*Atteindre 96% d'hygiène.
+
+==Niveau 36==
+*Posséder 1 mur de tôle renforcé.
+*Atteindre 95% de santé.
+*Atteindre 86% de faim.
+*Atteindre 81% de soif.
+*Atteindre 88% d'hygiène.
+
+===Orq64===
+*Posséder 3152 unités de feuille. (manque 1536)
+*Posséder 2933 unités d'os. (manque 1451)
+*Posséder 1408 unités de fruits et légumes. (manque 1381)
+*Posséder 14 amis (réalisé)
+
+==Niveau 37==
+*Posséder 2774 unités de silex.
+*Posséder 1486 unités de tôle.
+*Posséder 1423 unités de tissu.
+*Tuer 9 pélicans.
+
+===Orq64===
+*Posséder 6529 unités de feuille. (manque 1412)
+*Posséder 4526 unités d'os. (manque 1590)
+*Posséder 1617 unités de tissu. (manque 1605)
+*Posséder 14 amis (réalisé)
+
+==Niveau 38==
+* 4 narval(s) (manque 2)
+* 85% de santé (manque 24)
+* 90% de faim (manque 44)
+* 89% de soif (manque 43)
+* 88% de hygiène (manque 46)
+
+===Orq64===
+
+*Posséder 4543 unités de bois. (manque 1642)
+*Posséder 5913 unités de tôle. (manque 1627)
+*Posséder 1832 unités de coquillage. (manque 1470)
+*Posséder 2 unités de casserole en tôle. (manque 2)
+*Posséder 2 unités de gant droit en toile. (manque 2)
+*Posséder 3 unités d'arc de chasse. (manque 2)
+
+==Niveau 39==
+* Posséder 2 unités de arc rudimentaire. (manque 2)
+* Posséder 7 unités de machette épaisse. (manque 2)
+* Posséder 2 unités de hache double rudimentaire. (manque2)
+* Tuez 2 lynx(s). (manque 1)
+
+===Orq64===
+* Posséder 3484 unités de coquillage. (manque 1628)
+* Posséder 2254 unités de fruits et légumes. (manque 1529)
+* Posséder 2166 unités de viande. (manque 1792)
+* Atteindre 84% de santé (manque 6%)
+* Atteindre 82% de faim (manque 71%)
+* Atteindre 96% de soif (manque 65%)
+* Atteindre 91% d'hygiène (manque 91%)
+
+==Niveau 40==
+*Posséder 1 annuaire. (ok)
+*Tuez 3 loup(s). (manque 1)
+*Atteindre 91% de sante. (manque 41)
+*Atteindre 95% de faim. (manque 45)
+*Atteindre 98% de soif. (manque 48)
+*Atteindre 93% de hygiene. (manque 43)
+
+===Orq64===
+
+*Posséder 4016 unités de viande. (manque 1830)
+*Posséder 5554 unités de feuille. (manque 1709)
+*Posséder 5089 unités de coquillage. (manque 1605)
+*Posséder 2 unités de fil barbelé. (manque 2)
+*Posséder 4 unités de gant droit en cuir. (manque 2)
+*Posséder 2 unités de sagaie lourde. (manque 2)
+*Posséder 1 annuaire. (manque 1)
+
+==Niveau 41==
+*Tuez 17 python(s). (manque 1)
+*Atteindre 99% de sante. (ok)
+*Atteindre 83% de faim. (ok)
+*Atteindre 92% de soif. (ok)
+*Atteindre 98% de hygiene. (ok)
+
+===Orq64===
+*Posséder 3312 unités de tissu. (manque 1705)
+*Posséder 3350 unités de bois. (manque 2083)
+*Posséder 5985 unités de viande. (manque 1856)
+*Posséder 4 unités de calot en toile. (manque 2)
+*Posséder 2 unités de veste en toile. (manque 2)
+*Posséder 7 unités de hache rudimentaire. (manque 2)
+
+==Niveau 42==
+*Posséder 3482 unités de tissu. (manque 2046)
+*Posséder 3463 unités de poisson. (manque 3463)
+*Posséder 2042 unités de feuille. (manque 1951)
+*Tuez 3 épaulard(s). (manque 1)
+
+===Orq64===
+*Posséder 2 unités d'hameçon. (manque 2)
+*Posséder 13 unités de râteau. (manque 2)
+*Posséder 2 unités de graines. (manque 2)
+*Tuez 20 chèvres. (manque 3)
+
+==Niveau 43==
+===Orq64===
+*Posséder 17 amis. (réalisé)
+*Tuez 25 renards. (manque 3)
+
+===LT-P===
+*Posséder 8 ami(s). (ok)
+*Atteindre 82% de sante.(manque 31%)
+*Atteindre 98% de faim. (manque 98%)
+*Atteindre 88% de soif. (manque 88%)
+*Atteindre 83% de hygiene. (manque 83%)
+===Morgan97===
+*Posséder 2780 unités de bois.
+*Posséder 5034 unités de poisson.
+*Posséder 1872 unités de tôle.
+
+==Niveau 44==
+===Orq64===
+*Posséder un abri en pierre renforcé. (manque 1)
+*Tuez 6 loups. (manque 1)
+
+===LT-P===
+*Posséder 5577 unités de tissu. (manque 1942)
+*Posséder 4233 unités de feuille. (manque 2004)
+*Posséder 5488 unités de poisson. (manque 2025)
+*Tuez 1 tigre(s). (manque 1)
+
+==Niveau 45==
+===Orq64===
+*Posséder 18 amis. (réalisé)
+*Tuez 16 varans venimeux. (manque 2)
+
+==Niveau 46==
+===Orq64===
+*Posséder 2 unités de gant gauche en toile. (manque 2)
+*Posséder 10 unités de machette épaisse. (manque 2)
+*Posséder 9 unités de protection en bois. (manque 2)
+*Atteindre 87% de santé. (réalisé)
+*Atteindre 97% de faim. (manque 20%)
+*Atteindre 95% de soif. (manque 16%)
+*Atteindre 81% d'hygiène. (manque 63%)
+
+===Gargantuel===
+*Posséder 6097 unités de tôle. (manque encore 2361 unités)
+*Posséder 5404 unités de coquillage. (manque encore 2689 unités)
+*Posséder 2756 unités de pierre. (manque encore 2361 unités)
+*Posséder 4 unités de râpe à légumes. (ok)
+*Posséder 2 unités de calot en cuir tanné. (ok)
+*Posséder 2 unités de pantalon en cuir tanné. (manque 2)
+
+==Niveau 47==
+===Orq64===
+*Posséder 7 unités de sucre. (manque 2)
+*Posséder 2 unités de fil de fer. (manque 2)
+*Posséder 2 unités de veste en cuir. (manque 2)
+*Tuez 24 chèvres. (manque 2)
+
+==Niveau 48==
+===Orq64===
+*Posséder 5469 unités de bois.
+*Posséder 3287 unités de silex.
+*Posséder 6303 unités de tissu.
+*Tuez 19 lions.
+
+==Niveau 49==
+===Orq64===
+*Posséder 1 mur de tôle renforcé. (manque 1)
+*Atteindre 84% de santé.
+*Atteindre 95% de faim.
+*Atteindre 82% de soif.
+*Atteindre 87% d'hygiène.
+
+==Niveau 50==
+===Orq64===
+*Posséder 20 amis. (réalisé)
+*Posséder 1 toit en tôle renforcé. (manque 1)
+
+==Niveau 51==
+===Orq64===
+*Tuez 33 pythons. (manque 2)
+*Atteindre 81% de santé.
+*Atteindre 94% de faim.
+*Atteindre 95% de soif.
+*Atteindre 96% d'hygiène.
+
+==Niveau 52==
+===Orq64===
+*Posséder 1 toit en tôle blindé. (manque 1)
+*Atteindre 90% de santé.
+*Atteindre 98% de faim.
+*Atteindre 98% de soif.
+*Atteindre 99% d'hygiène.
+
+==Niveau 53==
+===Orq64===
+*Posséder 3 unités de chaussettes en cuir. (manque 3)
+*Posséder 3 unités de flèches. (manque 3)
+*Posséder 3 unités de fronde. (manque 3)
+*Atteindre 85% de santé.
+*Atteindre 94% de faim.
+*Atteindre 83% de soif.
+*Atteindre 94% d'hygiène.
+
+==Niveau 54==
+===Orq64===
+*Posséder 1 jardin botanique. (manque 1)
+*Posséder 10 unités de protection en bois. (manque 3)
+*Posséder 3 unités de toile imperméable. (manque 3)
+*Posséder 3 unités de veste en toile. (manque 3)
+*Posséder 1 sèche-cheveux portatif. (manque 1)
+
+==Niveau 55==
+===Orq64===
+*Posséder 3 unités de piège à loup. (manque 3)
+*Posséder 3 unités de fosse à ours.(manque 3)
+*Posséder 6 unités de toile imperméable. (manque 3)
+*Posséder 22 amis. (réalisé)
+
+==Niveau 56==
+===Orq64===
+*Posséder 3152 unités de fruits et légumes. (manque 3124)
+*Posséder 3930 unités de coquillage. (manque 3285)
+*Posséder 4159 unités de pierre. (manque 3382)
+*Atteindre 97% de santé. (manque 21%)
+*Atteindre 99% de faim. (manque 94%)
+*Atteindre 84% de soif. (manque 60%)
+*Atteindre 83% d'hygiène. (manque 83%)
+
+==Niveau 57==
+===Orq64===
+*Tuez 21 fourmiliers.(manque 5)
+*Atteindre 97% de santé.
+*Atteindre 99% de faim.
+*Atteindre 95% de soif.
+*Atteindre 90% d'hygiène.
+
+==Niveau 58==
+===Orq64===
+*Posséder 84482 unités de viande. (manque 3323)
+*Posséder 8670 unités de feuille. (manque 3561)
+*Posséder 7525 unités de coquillage. (manque 3594)
+*Posséder 3 unités de planches de bois. (manque 3)
+*Posséder 3 unités de piège à loup. (manque 3)
+*Posséder 8 unités de râpe à légumes. (manque 3)
+
+==Niveau 59==
+===Orq64===
+*Posséder 10907 unités de coquillage. (manque 3370)
+*Posséder 7999 unités d'os. (manque 3161)
+*Posséder 5628 unités de fruits et légumes. (manque 3613)
+*Atteindre 85% de santé. (réalisé)
+*Atteindre 98% de faim. (manque 84%)
+*Atteindre 81% de soif. (manque 6%)
+*Atteindre 95% d'hygiène. (manque 95%)
+
+==Niveau 60==
+===Orq64===
+*Posséder 17223 unités de feuille. (manque 3627)
+*Posséder 86470 unités de viande. (manque 3734)
+*Posséder 9042 unités de fruits et légumes. (manque 3414)
+*Posséder 24 amis. (réalisé)
+
+==Niveau 61==
+===Orq64===
+*Tuez 111 najas. (manque 4)
+*Atteindre 99% de santé. (manque 11%)
+*Atteindre 93% de faim. (manque 56%)
+*Atteindre 89% de soif. (manque 43%)
+*Atteindre 93% d'hygiène. (manque 93%)
+
+==Niveau 62==
+===Orq64===
+*Tuez 58 pythons. (manque 3)
+*Atteindre 81% de santé. (réalisé)
+*Atteindre 98% de faim. (réalisé)
+*Atteindre 94% de soif. (manque 5%)
+*Atteindre 98% d'hygiène. (manque 2%)
+
+==Niveau 63==
+===Orq64===
+*Posséder 3 unités de pantalon en cuir tanné. (manque 3)
+*Posséder 3 unités de veste en tissu. (manque 3)
+*Posséder 3 unités de veste en cuir. (manque 3)
+*Posséder 7796 unités de fruits et légumes. (manque 3639)
+*Posséder 23358 unités de bois. (manque 3905)
+*Posséder 4228 unités de tôle. (manque 3639)
+
+==Niveau 64==
+===Orq64===
+*Posséder 26 amis. (réalisé)
+*Atteindre 93% de santé.
+*Atteindre 96% de faim.
+*Atteindre 95% de soif.
+*Atteindre 97% d'hygiène.
+
+==Niveau 65==
+===Orq64===
+*Posséder 28 unités de râteaux de plage. (manque 3)
+*Posséder 11 unités de râpes à légume. (manque 3)
+*Posséder 3 unités de sagaie. (manque 3)
+
+==Niveau 66==
+===Orq64===
+*Posséder 25822 unités de poisson.(manque 4211)
+*Posséder 13194 unités de feuille(manque 3850).
+*Posséder 21922 unités de pierre (manque 4371).
+*Posséder 26 amis. (réalisé)
+
+==Niveau 67==
+===Orq64===
+*Tuez 27 renards argentés. (manque 4)
+*Posséder 27 amis. (réalisé)
+
+==Niveau 68==
+===Orq64===
+*Tuez 12 requins marteaux. (manque 3)
+*Posséder 27 amis. (réalisé)
+
+==Niveau 69==
+===Orq64===
+*Posséder 22606 unités de bois. (manque 4422)
+*Posséder 6591 unités de tôle. (manque 3832)
+*Posséder 10547 unités de silex. (manque 4379)
+*Posséder 4 unités de chaussettes en cuir tanné. (manque 4)
+*Posséder 4 unités de collets. (manque 4)
+*Posséder 4 unités de pièges à loup acérés. (manque 4)
+*Posséder 1 câble télephonique (réalisé)
+
+==Niveau 70==
+===Orq64===
+*Posséder 26647 unités de bois. (manque 4018)
+*Posséder 10566 unités de tôle. (manque 3932)
+*Posséder 7878 unités de tissu. (manque 3975)
+*Atteindre 83% de santé. (réalisé)
+*Atteindre 94% de faim. (manque 64%)
+*Atteindre 98% de soif. (manque 30%)
+*Atteindre 85% d'hygiène. (manque 85%)
+
+==Niveau 71==
+===Orq64===
+*Posséder 4 unités de gant droit en cuir tanné. (manque 4)
+*Posséder 4 unités de calot en toile. (manque 4)
+*Posséder 4 unités d'hameçon-grappin. (manque 4)
+*Atteindre 95% de santé. (manque 3)
+*Atteindre 87% de faim. (réalisé)
+*Atteindre 86% de soif. (réalisé)
+*Atteindre 91% d'hygiène. (réalisé)
+
+==Niveau 72==
+===Orq64===
+*Posséder 8 unités de calot en toile. (manque 4)
+*Posséder 32 unités de râteau de plage. (manque 4)
+*Posséder 384 unités de ficelle. (manque 4)
+*Posséder 29 amis.(réalisé)
+
+==Niveau 73==
+===Orq64===
+*Posséder 5 unités de pointe en tôle. (manque 4)
+*Posséder 4 unités de pantalon en tissu. (manque 4)
+*Posséder 4 unités de toile imperméable. (manque 4)
+
+==Niveau 74==
+===Orq64===
+*Posséder 4484 unités d'os. (manque 4055)
+*Posséder 9897 unités de silex. (manque 4190)
+*Posséder 9419 unités de tôle. (manque 4415)
+*Atteindre 95% de santé. (réalisé)
+*Atteindre 95% de faim. (réalisé)
+*Atteindre 85% de soif. (réalisé)
+*Atteindre 96% d'hygiène. (manque 4%)
+
+==Niveau 75==
+===Orq64===
+*Posséder 30 amis. (réalisé)
+*Atteindre 84% de santé. (réalisé)
+*Atteindre 87% de faim. (réalisé)
+*Atteindre 100% de soif. (manque 7%)
+*Atteindre 81% d'hygiène. (réalisé)
+
+==Niveau 76==
+===Orq64===
+*Posséder 30 amis. (réalisé)
+*Tuez 5 requins bleus (manque 3)
+
+==Niveau 77==
+===Orq64===
+*Posséder 54 amis. (réalisé)
+*Tuez 18 pélicans (manque 7)
+
+==Niveau 78==
+===Orq64===
+*Posséder 5 unités de bêches. (manque 4)
+*Posséder 7 unités de pantalon en cuir tanné. (manque 4)
+*Posséder 4 unités de gant gauche en tissu. (manque 4)
+*Posséder 55 amis. (réalisé)
+
+==Niveau 79==
+===Orq64===
+*Posséder 10145 unités de tôle. (manque 4796)
+*Posséder 21520 unités de pierre. (manque 4607)
+*Posséder 8872 unités d'os. (manque 4702)
+*Tuez 26 aigles. (manque 7)
+
+==Niveau 80==
+===Orq64===
+*Tuez 14 épaulards. (manque 5)
+*Atteindre 95% de santé. (réalisé)
+*Atteindre 90% de faim. (manque 38%)
+*Atteindre 97% de soif. (manque 13%)
+*Atteindre 85% d'hygiène. (manque 85%)
+
+==Niveau 81==
+===Orq64===
+*Posséder 71761 unités de viande. (manque 5268)
+*Posséder 25674 unités de pierre. (manque 4495)
+*Posséder 11368 unités d'os. (manque 4495)
+*Atteindre 99% de santé (manque 3%)
+*Atteindre 87% de faim (réalisé)
+*Atteindre 84% de soif (réalisé)
+*Atteindre 87% d'hygiène (manque 2%)
+
+==Niveau 82==
+===Orq64===
+*Posséder 1 parapet en tôle blindée.
+*Tuez 16 bélougas. (manque 7)
+
+==Niveau 83==
+===Orq64===
+*Posséder 29434 unités de pierre. (manque 4615)
+*Posséder 8913 unités de feuille. (manque 4419)
+*Posséder 12138 unités de fruits. (manque 4861)
+*Tuez 27 ours bruns. (manque 4)
+
+==Niveau 84==
+===Orq64===
+*Tuez 31 ours bruns. (manque 4)
+*Atteindre 98% de santé (manque 4%)
+*Atteindre 84% de faim (réalisé)
+*Atteindre 98% de soif (manque 23%)
+*Atteindre 100% d'hygiène (manque 70%)
+
+==Niveau 85==
+*Tuez 8 aigles. (-8)
+*Atteindre 83% de santé.
+*Atteindre 89% de faim.
+*Atteindre 87% de soif.
+*Atteindre 89% d'hygiène.
+
+===Orq64===
+*Posséder 13746 unités d'os. (manque 5129)
+*Posséder 76886 unités de viande. (manque 4980)
+*Posséder 34935 unités de pierre. (manque 5229)
+*Tuez 32 lions. (manque 5)
+
+==Niveau 86==
+===Orq64===
+*Posséder 1 mur de brique.
+*Atteindre 88% de santé (réalisé)
+*Atteindre 95% de faim (manque 62%)
+*Atteindre 89% de soif (manque 33%)
+*Atteindre 92% d'hygiène (manque 92%)
+
+==Niveau 86==
+* 8950 poissons
+* 7643 bois
+* 7120 pierres
+* 8 pélicans (-8)
+
+==Niveau 87==
+===Orq64===
+*Posséder 4 unités de gant gauche en toile. (manque 4)
+*Posséder 4 unités de fil barbelé. (manque 4)
+*Posséder 4 unités de calot en cuir. (manque 4)
+*Posséder 272 amis. (réalisé)
+
+
+==Niveau 87==
+* 10790 os (-5263 à ramasser)(donc j'en avais déjà 10790-5263)
+* 9597 fruits (-5263)
+* 14452 poissons (-5162)
+* 95 amis
+
+
+==Niveau 88==
+* 15986 os (-5194)
+* 19095 poissons (-4640)
+* 8135 viande (-5295)
+* 9 belettes (-8)
+
+
+==Niveau 89==
+* 8600 coquillages (-5124)
+* 8172 pierres (-5073)
+* 8772 tôles (-5327)
+* 19 renards (-7)
+
+
+==Niveau 90==
+* 11 mortier-pilon (-5)
+* 6 calots en tissu (-5)
+* 10 vestes en tissu (-5)
+* cadran de téléphone
+* 8 nasiques (-8)
+
+
+==Niveau 91==
+* potager
+* 273 amis
+
+
+==Niveau 92==
+* 5 chaussettes en toîle (-5)
+* 25 lancés de pêche (-5)
+* 5 vestes en cuir (-5)
+* 15 belougas (-8)
+
+
+==Niveau 93==
+* 13024 coquillages (-5384)
+* 8490 fruits (-5022)
+* 6297 bois (-5695)
+* 279 amis (théoriquement 6 de plus que la dernière fois qu'on m'en a demandé)
+
+
+==Niveau 94==
+* 282 amis
+* 31 cerfs (-7 apparemment si j'en ai déjà tué pas mal on m'en demande un peu moins)
+
+
+==Niveau 95==
+* 8530 os (-5588)
+* 17679 coquillages (-5535)
+* 10797 poissons (-4961)
+* 26 belettes (-9 difficile à cerner en fait)
+
+
+==Niveau 96==
+* 8630 viande (-5191)
+* 22450 coquillages (-4771)
+* 16150 poissons (-5348)
+* 288 amis
+
+
+==Niveau 97==
+* 7555 pierres (-5788)
+* 10545 feuilles (-5683)
+* 27979 coquillages (-525)
+* 96% santé (-20)
+* 91% faim
+* 83% soif (-67)
+- 87% hygiène (-87)
+
+
+==Niveau 98==
+* 5 casseroles en tôle (-5)
+* 1145 flèches (-5)
+* 5 lances (-5)
+* 23 lièvres (-9)
+
+
+==Niveau 99==
+* 5 chaussettes en cuir tanné (-5)
+* 5 pantalons en cuir (-5)
+* 10 haches rudimentaires (-5)
+* 8388 os (-5299)
+* 13164 viandes (-5617)
+* 33949 coquillages (-5670)
+
+
+==Niveau 100==
+* 18 sagaies lourdes (-5)
+* 12 arcs de chasse (-5)
+* 6 arcs rudimentaires (-5)
+* les 6 objets de quête (je les avais déjà tous)
+* 25 crocodiles (-5)

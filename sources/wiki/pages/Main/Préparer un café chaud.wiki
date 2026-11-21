@@ -1,0 +1,32 @@
+'''Préparer un café chaud''' est une des quêtes proposés aux joueurs dans [[650km]]. Il s'agit d'une des quêtes permanentes signifiants qu'elle était disponible aux joueurs en tout temps.
+
+Le joueur est invité à se préparer des cafés qui redonnent force et vitalité.
+
+==Indices==
+Lorsque la quête devient disponible, ce message apparaisse sur la page de jeu.
+''""Quand c'est froid, c'est pas bon..."''
+''"Rendez-vous au pied de la cascade..."''
+''"Quand c'est amer, c'est pas bon..."''
+''"Ne viens surtout pas les mains vides..."''
+''"Tu verras, ça remet bien d'aplomb !"''
+
+==Solution==
+{|class="article-table" border="0" cellpadding="1" cellspacing="1"
+|[[image:Gobelet à café.gif|center]] 
+|Collecter en pré-requis 1 [[Image:Gobelet à café.gif|30px|link=Objets_de_quête#Gobelet à café]]Gobelet à café, 1 [[Image:Touillette à café.gif|30px|link=Objets_de_quête#Touillette à café]]Touillette à café, 5 [[Image:Sucre.gif|30px|link=Bidouilles de cuisine#Sucre]]Sucre, 
+1 [[Image:Graines de guarana.gif|30px|link=Artefacts de caractéristiques#Graines de guarana]]Graines de guarana
+|-
+|[[Fichier:650_Temple_des_devs.png|center]]
+|Se rendre dans le {{Terrain|Temple des devs}} (Namoha, E3) et trouver la salle Café chaud (salle C4).
+Pour la trouver en partant de l'entrée, prenez les directions: Centre, Gauche, Gauche, Droite, Centre
+|-
+|[[Image:Cafe_chaud.gif|center]]
+|Effectuer l'action "Préparer un café chaud", ce qui échange contre 1 [[Image:Café_chaud.gif|30px|link=Artefacts_de_caractéristiques#Café_chaud]].
+|}
+
+==Récompenses==
+En finissant cette quête, vous vous êtes préparez un café chaud. Le café chaud remet bien d'aplomb et vous redonne 100% de vos stats (énergie, santé, hygiène, faim et soif).
+
+[[Image:Café_chaud.gif|link=Artefacts_de_caractéristiques#Café_chaud|center]]
+<center>'''1'''</center>
+[[Catégorie:Quêtes]]

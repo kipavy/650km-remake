@@ -1,0 +1,6 @@
+;Description
+:Ce modèle est utilisé pour marquer les images qui ont été téléversées sur [[wikipedia:fr:|Wikipédia]] ou un autre projet de [[wikimedia:Accueil|Wikimedia]].
+;Syntaxe
+:Saisissez <code>{{m|de Wikimedia}}</code> sur la page d'information de l'image.
+
+<noinclude>[[Catégorie:Documentation de modèle|{{PAGENAME}}]]</noinclude>

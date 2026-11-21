@@ -1,0 +1,3 @@
+{{#ifeq: {{{1|---}}}|---||{{!}}<font color='gray'>''<{{{1}}}>''</font>}}<noinclude>
+{{documentation}}
+[[Catégorie:Espace Modèle|{{PAGENAME}}]]</noinclude>

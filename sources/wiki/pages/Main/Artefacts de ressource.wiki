@@ -1,0 +1,349 @@
+Ces artefacts aident à l'accumulation de ressources.
+
+==Usage Unique==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Trouvable
+|-
+|[[Image:Grosse branche.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Grosse branche</h3>
+Une grosse branche d'arbre.
+| +50{{objet|Bois|Ressources de base}}
+|{{Terrain|Labyrinthe des Ruines}}
+|-
+|[[Image:Armoire normande.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Armoire normande</h3>
+Une armoire massive en bois.
+| +500{{objet|Bois|Ressources de base}}
+|
+|-
+|[[Image:Feuille de bananier.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Feuille de bananier</h3>
+Une grande feuille de bananier.
+| +50{{objet|Feuille|Ressources de base}}
+|{{Terrain|Labyrinthe des Ruines}}
+|-
+|[[Image:Ramette de papier.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Ramette de papier</h3>
+Un stock important de feuilles blanches.
+| +500{{objet|Feuille|Ressources de base}}
+|
+|-
+|[[Image:Fruits exotiques.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Fruits exotiques</h3>
+De gros fruits exotiques.
+| +50{{objet|Fruits et légumes|Ressources de base}}
+|{{Terrain|Labyrinthe des Ruines}}
+|-
+|[[Image:Squelette_animal.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Squelette d'animal</h3>
+Le squelette plus ou moins entier d'un animal.
+| +250{{objet|Os|Ressources de base}}
+|
+|-
+|[[Image:Statue grecque.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Statue grecque</h3>
+Une statue en pierres de taille humaine.
+| +500{{objet|Pierre|Ressources de base}}
+|
+|-
+|[[Image:Vieille couverture.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Vieille couverture</h3>
+Une vieille couverture qui gratte.
+| +200[{{objet|Tissu|Ressources de base}}
+|''Se trouve en lot de 3''
+|-
+|[[Fichier:Poisson_d'avril.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Poisson d’avril</h3>
+Une grosse roche brillante en forme de poisson, elle semble contenir quelque chose...
+| +100 de un ces choix:
+[[Image:Citrine.gif|30px|link=Ressources Minérales#Citrine]]/[[Image:Corindon.gif|30px|link=Ressources Minérales#Corindon]]/[[Image:Cuivre.gif|30px|link=Ressources Minérales#Cuivre]]/[[Image:Fer.gif|30px|link=Ressources Minérales#Fer]]/[[Image:Grès.gif|30px|link=Ressources Minérales#Grès]]/[[Image:Houille.gif|30px|link=Ressources Minérales#Houille]]/ [[Image:Lapis-lazuli.gif|30px|link=Ressources Minérales#Lapis-lazuli]]/[[Image:Magnétite.gif|30px|link=Ressources Minérales#Magnétite]]/[[Image:Obsidienne.gif|30px|link=Ressources Minérales#Obsidienne]]/[[Image:Opale.gif|30px|link=Ressources Minérales#Opale]]/[[Image:Plomb.gif|30px|link=Ressources Minérales#Plomb]]/[[Image:Quartz.gif|30px|link=Ressources Minérales#Quartz]]/[[Image:Zinc.gif|30px|link=Ressources Minérales#Zinc]]/{{objet|Argile|Ressources minérales}}/[[Image:Sable à vert.gif|30px|link=Ressources Minérales#Sable à vert]]
+|
+|-
+|[[Image:Sac de plantes.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Sac de plantes</h3>
+Un sac plein de plantes différentes.
+| +5[[Image:Agripaume.gif|30px|link=Ressources Minérales#Agripaume]], +5[[Image:Bourrache.gif|30px|link=Ressources Minérales#Bourrache]], +5[[Image:Cynorrhodon.gif|30px|link=Ressources Minérales#Cynorrhodon]], +5[[Image:Eucalyptus.gif|30px|link=Ressources Minérales#Eucalyptus]], +5[[Image:Euphraise.gif|30px|link=Ressources Minérales#Euphraise]], +5[[Image:Houx.gif|30px|link=Ressources Minérales#Houx]], +5[[Image:Joubarbe.gif|30px|link=Ressources Minérales#Joubarbe]], +5[[Image:Laiteron.gif|30px|link=Ressources Minérales#Laiteron]], +5[[Image:Lierre terrestre.gif|30px|link=Ressources Minérales#Lierre terrestre]], +5[[Image:Millepertuis.gif|30px|link=Ressources Minérales#Millepertuis]], +5[[Image:Myrte.gif|30px|link=Ressources Minérales#Myrte]], +5[[Image:Quintefeuille.gif|30px|link=Ressources Minérales#Quintefeuille]], +5[[Image:Serpolet.gif|30px|link=Ressources Minérales#Serpolet]]
+|
+|-
+|}
+
+==Bonus==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Pour Fabriquer
+!Trouvable
+|-
+|[[Image:5791961.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Balai-brosse</h3>
+Une brosse en parfait état accrochée au bout d'un manche en bois.
+|Ramassage {{objet|Feuille|Ressources de base}} : +10%
+Durée : 5 jours
+|
+|
+|-
+|[[Image:5886458.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Balai à pelouse</h3>
+Un balai dont le manche est en bon état.
+|Ramassage {{objet|Feuille|Ressources de base}} : +30%
+Durée : 5 jours
+|
+|
+|-
+|[[Image:30652918.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Casse-noisette</h3>
+Un outil permettant de broyer de petits objets.
+|Ramassage {{objet|Os|Ressources de base}} : +10%
+Durée : 5 jours
+|
+|
+|-
+|[[Image:Scalpel.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Scalpel</h3>
+Un scalpel en inox extrêmement tranchant.
+|Ramassage {{objet|Os|Ressources de base}} : +30%
+Durée : 5 jours
+|[[Image:Outils de poterie en os.gif|30px|link=Bidouilles d'outillage#Outils de poterie en os]]
+|
+|-
+|[[Image:54039303.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Panier en osier</h3>
+Un petit panier en osier tressé.
+|Ramassage {{objet|Fruits et légumes|Ressources de base}} : +10%
+Durée : 2 jours
+|
+|
+|-
+|[[Image:81006986.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Marteau-pointe</h3>
+Un marteau et une pointe en acier.
+|Ramassage {{objet|Pierre|Ressources de base}} : +30%
+Durée : 5 jours
+|
+|
+|-
+|[[Image:77577809.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Ciseaux à tôle</h3>
+Des ciseaux capables de couper le métal.
+|Ramassage {{objet|Tôle|Ressources de base}} : +10%
+Durée : 5 jours
+|
+|
+|-
+|[[Image:Poste à soudure.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Poste à soudure</h3>
+Très utile pour débarrasser un avion de son fuselage en un rien de temps.
+|Ramassage {{objet|Tôle|Ressources de base}} : +30%
+Durée : 5 jours
+|[[Image:Abri en tôle.gif|30px|link=Équipement_du_campement#Abri en tôle]][[Image:Barrière en tôle renforcée.gif|30px|link=Équipement_du_campement#Barrière en tôle renforcée]][[Image:Parapet en tôle renforcé.gif|30px|link=Équipement_du_campement#Parapet en tôle renforcé]][[Image:Mur blindé.gif|30px|link=Équipement_du_campement#Mur blindé]][[Image:Abri en tôle renforcé.gif|30px|link=Équipement_du_campement#Abri en tôle renforcé]][[Image:Barrière en tôle renforcée barbelée.gif|30px|link=Équipement_du_campement#Barrière en tôle renforcée barbelée]][[Image:Parapet en tôle blindé.gif|30px|link=Équipement_du_campement#Parapet en tôle blindé]][[Image:Mur blindé renforcé.gif|30px|link=Équipement_du_campement#Mur blindé renforcé]][[Image:Douche en tôle renforcée.gif|30px|link=Équipement_du_campement#Douche en tôle renforcée]][[Image:Toit en tôle blindé.gif|30px|link=Équipement_du_campement#Toit en tôle blindé]][[Image:Alambic en tôle.gif|30px|link=Équipement_du_campement#Alambic en tôle]][[Image:Alambic en fer.gif|30px|link=Équipement_du_campement#Alambic en fer]][[Image:Chaîne.gif|30px|link=Bidouilles de fonderie#Chaîne]]
+|{{Terrain|Pirogue de Haka}}
+|-
+|[[Image:48763841.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Scie à métaux</h3>
+Excellent outil pour découper des métaux en tout genre.
+|Ramassage {{objet|Tôle|Ressources de base}} : +100%
+Durée : 1 jours
+|
+|{{Terrain|Pirogue de Haka}}
+|-
+|[[Image:Ciseaux de couturier plaqués or.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Ciseaux de couturier plaqués or</h3>
+De magnifiques ciseaux plaqués or.
+|Ramassage [{{objet|Tissu|Ressources de base}} : +10%
+Durée : 30 jours
+|
+|[[Fichier:La carte au trésor.png|center|link=La carte au trésor]]
+{{Terrain|Pirogue de Haka}}
+|-
+|[[Image:18464623.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Maillet en fonte</h3>
+Un maillet assez lourd pour briser les silex.
+|Ramassage {{objet|Silex|Ressources de base}} : +30%
+Durée : 5 jours
+|
+|
+|-
+|[[Image:Castor_aux_longues_dents.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Castor aux longues dents</h3>
+Ce castor vous permet de récupérer entre 25 et 50 unités de bois, grâce à une action spéciale qui ne coûte que 2% d'énergie.
+|Nouvelle action:
+*"Ramassage de bois"
+*Rammasse entre 25 et 50 {{objet|Bois|Ressources de base}}
+*Coût: 2% Énergie
+Durée : 24 heures
+|
+|
+|-
+|[[Image:Couteau belge.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Couteau belge</h3>
+Un couteau au design pop-art.
+|Ramassage {{objet|Bois|Ressources de base}} : +100%
+Ramassage {{objet|Feuille|Ressources de base}} : +100%<br/>
+Durée : 3 jours
+|
+|
+|-
+|[[Image:Escabeau.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Escabeau</h3>
+Pour atteindre les branches hautes.
+|Ramassage {{objet|Bois|Ressources de base}} : +50%
+Ramassage {{objet|Feuille|Ressources de base}} : +50%<br/>
+Ramassage {{objet|Fruits et légumes|Ressources de base}} : +50%<br/>
+Durée : 3 jours
+|
+|
+|-
+|[[Image:Godet de fortune.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Godet de fortune</h3>
+Un gros godet rudimentaire.
+|Ramassage {{objet|Argile|Ressources minérales}} : +25%
+Durée : 3 jours
+|
+|
+|-
+|[[Image:Sécateur.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Sécateur</h3>
+Ce sécateur vous permet de récupérer plus de plantes.
+|Ramassage [[Ressources végétales]] : +25%
+Durée : 3 jours
+|
+|
+|-
+|[[Image:Loupe.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Loupe</h3>
+L'ustensile utile du parfait détective.
+|Aptitude Recherche: +30 points
+Durée : 5 jours
+|
+|{{Terrain|Pirogue de Haka}}
+|-
+|[[Image:Souvenir_du_printemps.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Souvenir du printemps</h3>
+A utiliser pour se souvenir du bon vieux printemps.
+|Ramassage de [[:Catégorie:Ressources|Ressources]] : +300%
+Durée : Évènements
+|
+|
+|-
+|}
+
+==Bidouilles d'outillage==
+Ces objets furent listés entant qu'Artefacts de ressource par le jeu malgré qu'ils correspondent davantage à des [[Bidouilles d'outillage]] (ils peuvent être fabriqués, leur fabrication se débloque avec un Livre d'outillage et offre les mêmes types de bonus que d'autres bidouilles d'outillage).
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Effet
+!Pour Fabriquer
+!Se débloque avec
+|-
+|[[Fichier:Machette à bois.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Machette à bois</h3>
+Une machette digne d'un aventurier.
+|20{{objet|Bois|Ressources de base}}
+2[[Image:Fil de fer.gif|30px|link=Bidouilles de fixation#Fil de fer]]<br/>
+2{{objet|Colle d'os|Bidouilles de fixation}}<br/>
+1[[Image:Lame en fer.gif|30px|link=Bidouilles d'outillage#Lame en fer]]
+| +10% Ramassage : {{objet|Bois|Ressources de base}}
+Durée: 5 jours
+|
+|[[Fichier:Livre d'outillage 1.gif|center|link=Livres#Livres d'outillage]][[Livres#Livres d'outillage|Livre d'outillage 1]]
+À l'inscription
+|-
+|[[Fichier:Machette épaisse.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Machette épaisse</h3>
+Une machette avec une lame très large.
+|50{{objet|Bois|Ressources de base}}
+5[[Image:Fil de fer.gif|30px|link=Bidouilles de fixation#Fil de fer]]<br/>
+10{{objet|Colle d'os|Bidouilles de fixation}}<br/>
+1[[Image:Lame en fer.gif|30px|link=Bidouilles d'outillage#Lame en fer]]
+| +20% Ramassage : {{objet|Bois|Ressources de base}}
+Durée: 3 jours
+|
+|[[Fichier:Livre d'outillage 1.gif|center|link=Livres#Livres d'outillage]][[Livres#Livres d'outillage|Livre d'outillage 1]]
+|-
+|[[Fichier:Marteau.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Marteau</h3>
+Un marteau abandonné sur l'île.
+|10{{objet|Bois|Ressources de base}}
+5{{objet|Glu|Bidouilles de fixation}}<br/>
+1[[Image:Pointe en tôle.gif|30px|link=Bidouilles d'outillage#Pointe en tôle]]<br/>
+1[[Image:Petit fer de masse.gif|30px|link=Bidouilles d'outillage#Petit fer de masse]]
+| +10% Ramassage : {{objet|Pierre|Ressources de base}}
+Durée: 5 jours
+|[[Image:Masse.gif|30px|link=Bidouilles d'outillage#Masse]][[Image:Marmite en tôle.gif|30px|link=Bidouilles de cuisine#Marmite en tôle]][[Image:Marmite en fer.gif|30px|link=Bidouilles de cuisine#Marmite en fer]]
+|[[Fichier:Livre d'outillage 1.gif|center|link=Livres#Livres d'outillage]][[Livres#Livres d'outillage|Livre d'outillage 1]]
+|-
+|[[Fichier:Hache de bûcheron.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Hache de bûcheron</h3>
+L'outil indispensable d'un bon bûcheron.
+|5{{objet|Bois|Ressources de base}}
+10{{objet|Glu|Bidouilles de fixation}}<br/>
+1[[Image:Masse.gif|30px|link=Bidouilles d'outillage#Masse]]<br/>
+1[[Image:Fer de hache.gif|30px|link=Bidouilles d'outillage#Fer de hache]]
+|Nouvelles actions:
+[[File:Couper du bois.gif|30px]] [[File:Couper des feuilles.gif|30px]]
+<br/>Durée: 10 jours
+|
+|[[Fichier:Livre d'outillage 2.gif|center|link=Livres#Livres d'outillage]][[Livres#Livres d'outillage|Livre d'outillage 2]]
+Aptitude Bûcheronnage: niveau 1
+|-
+|[[Fichier:Masse.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Masse</h3>
+Un outil pratique pour récupérer du silex.
+|5{{objet|Bois|Ressources de base}}
+10{{objet|Glu|Bidouilles de fixation}}<br/>
+1[[Image:Marteau.gif|30px|link=Bidouilles d'outillage#Marteau]]<br/>
+1[[Image:Gros fer de masse.gif|30px|link=Bidouilles d'outillage#Gros fer de masse]]
+| +10% Ramassage : {{objet|Silex|Ressources de base}}
+Durée: 5 jours
+|[[Image:Hache de bûcheron.gif|30px|link=Bidouilles d'outillage#Hache de bûcheron]][[Image:Pioche de mineur.gif|30px|link=Bidouilles d'outillage#Pioche de mineur]][[Image:Mur de tôle.gif|30px|link=Équipement_du_campement#Mur de tôle]][[Image:Mur de tôle renforcé.gif|30px|link=Équipement_du_campement#Mur de tôle renforcé]][[Image:Barrière en tôle renforcée.gif|30px|link=Équipement_du_campement#Barrière en tôle renforcée]][[Image:Mur blindé.gif|30px|link=Équipement_du_campement#Mur blindé]][[Image:Douche en tôle.gif|30px|link=Équipement_du_campement#Douche en tôle]][[Image:Abri en tôle renforcé.gif|30px|link=Équipement_du_campement#Abri en tôle renforcé]][[Image:Forge personnelle.gif|30px|link=Équipement_du_campement#Forge personnelle]]
+|[[Fichier:Livre d'outillage 2.gif|center|link=Livres#Livres d'outillage]][[Livres#Livres d'outillage|Livre d'outillage 2]]
+|-
+|[[Fichier:Pioche de mineur.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Pioche de mineur</h3>
+L'outil indispensable d'un bon mineur.
+|5{{objet|Bois|Ressources de base}}
+10{{objet|Glu|Bidouilles de fixation}}<br/>
+1[[Image:Masse.gif|30px|link=Bidouilles d'outillage#Masse]]<br/>
+1[[Image:Fer de pioche.gif|30px|link=Bidouilles d'outillage#Fer de pioche]]
+|Nouvelles actions:
+[[File:Chercher des mineraux.gif|30px]] [[File:Excaver des pierres.gif|30px]] [[File:Excaver des silex.gif|30px]] 
+<br/>Durée: 10 jours
+|[[Image:Statue_de_l'ancien_de_Melanah.gif|30px|link=Équipement_du_campement#Monument de Melanah]]
+|[[Fichier:Livre d'outillage 2.gif|center|link=Livres#Livres d'outillage]][[Livres#Livres d'outillage|Livre d'outillage 2]]
+Aptitude Excavation: niveau 1
+|-
+|[[Fichier:Petite scie à bois.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Petite scie à bois</h3>
+Une petite scie à bois à peine rouillée.
+|50{{objet|Pierre|Ressources de base}}
+50{{objet|Tôle|Ressources de base}}<br/>
+10{{objet|Bois|Ressources de base}}<br/>
+10{{objet|Colle d'os|Bidouilles de fixation}}
+| +30% Ramassage : {{objet|Bois|Ressources de base}}
+Durée: 5 jours
+|
+|[[Fichier:Livre d'outillage 3.gif|center|link=Livres#Livres d'outillage]][[Livres#Livres d'outillage|Livre d'outillage 3]]
+|-
+|[[Fichier:Râteau de plage.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Râteau de plage</h3>
+Un râteau pour les grands enfants.
+|50{{objet|Os|Ressources de base}}
+10{{objet|Bois|Ressources de base}}<br/>
+1{{objet|Colle d'os|Bidouilles de fixation}}<br/>
+2[[Image:Fil de fer.gif|30px|link=Bidouilles de fixation#Fil de fer]]
+| +20% Ramassage : {{objet|Coquillage|Ressources de base}}
+Durée: 3 jours
+|
+|[[Fichier:Livre d'outillage 3.gif|center|link=Livres#Livres d'outillage]][[Livres#Livres d'outillage|Livre d'outillage 3]]
+|-
+|}
+
+
+[[Catégorie:Artefact]]

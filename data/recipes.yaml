@@ -1,0 +1,1655 @@
+- item: abri_de_fortune
+  book: ""
+  needs:
+    bois: 10
+    feuille: 10
+    pierre: 10
+  count: 1
+  source: wiki
+- item: abri_en_bois
+  book: ""
+  needs:
+    bois: 100
+    feuille: 100
+    pierre: 100
+  count: 1
+  source: wiki
+- item: abri_en_brique
+  book: ""
+  needs:
+    brique: 100
+  count: 1
+  source: wiki
+- item: abri_en_pierre
+  book: ""
+  needs:
+    bois: 150
+    feuille: 150
+    pierre: 500
+  count: 1
+  source: wiki
+- item: abri_renforce_en_pierre_et_en_tole
+  book: ""
+  needs:
+    bois: 150
+    silex: 500
+    tole: 200
+  count: 1
+  source: wiki
+- item: acier
+  book: livre_du_forgeron_2
+  needs:
+    fer: 10
+    houille: 2
+  count: 1
+  source: wiki
+- item: alcool
+  book: livre_de_chimie
+  needs:
+    bouteille_en_terre_cuite: 1
+    mout_dans_une_marmite_en_tole: 1
+  count: 1
+  source: wiki
+- item: amidon
+  book: manuel_de_survie_5
+  needs:
+    casserole_en_tole: 1
+    fruits_et_legumes: 50
+  count: 2
+  source: wiki
+- item: anti_abces_leger
+  book: livre_d_herbologie_4
+  needs:
+    alcool: 1
+    guimauve: 20
+    viande: 10
+  count: 1
+  source: wiki
+- item: anti_angine_leger
+  book: livre_d_herbologie_4
+  needs:
+    bois: 10
+    casserole_en_tole: 1
+    noyer: 40
+  count: 1
+  source: wiki
+- item: anti_asthme_leger
+  book: livre_d_herbologie_4
+  needs:
+    bois: 10
+    casserole_en_tole: 1
+    salsepareille: 20
+  count: 1
+  source: wiki
+- item: anti_bronchite_leger
+  book: livre_d_herbologie_4
+  needs:
+    bois: 10
+    casserole_en_tole: 1
+    myrte: 20
+    sucre: 5
+  count: 1
+  source: wiki
+- item: anti_diarrhee_fort
+  book: livre_d_herbologie_3
+  needs:
+    bois: 20
+    cynorrhodon: 20
+    mortier_pilon: 2
+    sucre: 10
+  count: 1
+  source: wiki
+- item: anti_diarrhee_leger
+  book: livre_d_herbologie_1
+  needs:
+    agripaume: 20
+    bois: 20
+    mortier_pilon: 1
+  count: 1
+  source: wiki
+- item: anti_diarrhee_moyen
+  book: livre_d_herbologie_2
+  needs:
+    bois: 50
+    casserole_en_tole: 1
+    joubarbe: 10
+  count: 1
+  source: wiki
+- item: anti_fievre_fort
+  book: livre_d_herbologie_3
+  needs:
+    bois: 20
+    casserole_en_tole: 1
+    quintefeuille: 50
+    rape_a_legumes: 1
+  count: 1
+  source: wiki
+- item: anti_fievre_leger
+  book: livre_d_herbologie_1
+  needs:
+    bois: 10
+    bourrache: 60
+    mortier_pilon: 1
+  count: 1
+  source: wiki
+- item: anti_fievre_moyen
+  book: livre_d_herbologie_2
+  needs:
+    bois: 20
+    casserole_en_tole: 1
+    eucalyptus: 50
+  count: 1
+  source: wiki
+- item: anti_rhume_fort
+  book: livre_d_herbologie_3
+  needs:
+    bois: 20
+    casserole_en_tole: 1
+    lierre_terrestre: 50
+    rape_a_legumes: 1
+  count: 1
+  source: wiki
+- item: anti_rhume_leger
+  book: livre_d_herbologie_1
+  needs:
+    bois: 10
+    mortier_pilon: 1
+    myrte: 75
+    sucre: 10
+  count: 1
+  source: wiki
+- item: anti_rhume_moyen
+  book: livre_d_herbologie_2
+  needs:
+    bois: 10
+    casserole_en_tole: 1
+    euphraise: 25
+  count: 1
+  source: wiki
+- item: arc_de_chasse
+  book: livre_d_armes_3
+  needs:
+    bois: 25
+    fil_de_fer: 5
+    silex: 5
+  count: 1
+  source: wiki
+- item: arc_rudimentaire
+  book: livre_d_armes_2
+  needs:
+    bois: 20
+    ficelle: 2
+    pierre: 5
+  count: 1
+  source: wiki
+- item: atelier_de_poterie
+  book: livre_d_outillage_4
+  needs:
+    argile: 500
+    bois: 500
+    feuille: 500
+    outils_de_poterie_en_os: 5
+    pierre: 500
+  count: 1
+  source: wiki
+- item: barque
+  book: livre_de_peche_4
+  needs:
+    bois: 350
+    tissu: 200
+    toile_impermeable: 5
+  count: 1
+  source: wiki
+- item: barriere_en_bois
+  book: ""
+  needs:
+    bois: 50
+    feuille: 5
+    pierre: 10
+  count: 1
+  source: wiki
+- item: barriere_en_bois_renforcee
+  book: ""
+  needs:
+    bois: 50
+    os: 100
+    tole: 100
+  count: 1
+  source: wiki
+- item: barriere_en_tole
+  book: ""
+  needs:
+    bois: 150
+    feuille: 150
+    pierre: 500
+  count: 1
+  source: wiki
+- item: barriere_en_tole_barbelee
+  book: ""
+  needs:
+    bois: 50
+    fil_barbele: 4
+    tole: 200
+  count: 1
+  source: wiki
+- item: bas_de_cuissarde_brigandin
+  book: manuel_de_couture_5
+  needs:
+    chaine: 1
+    chaussettes_en_cuir_tanne: 1
+    tole: 50
+  count: 1
+  source: wiki
+- item: bassin_de_pisciculture
+  book: livre_de_peche_3
+  needs:
+    pierre: 500
+    poisson: 500
+    tole: 200
+  count: 1
+  source: wiki
+- item: bassin_de_pisciculture_a_bac
+  book: livre_de_peche_4
+  needs:
+    bois: 200
+    pierre: 500
+    poisson: 1000
+    tole: 200
+  count: 1
+  source: wiki
+- item: baume_de_soins_leger
+  book: livre_d_herbologie_1
+  needs:
+    agripaume: 50
+    bois: 10
+    mortier_pilon: 1
+  count: 1
+  source: wiki
+- item: baume_de_soins_moyen
+  book: livre_d_herbologie_2
+  needs:
+    bois: 20
+    joubarbe: 100
+    mortier_pilon: 1
+  count: 1
+  source: wiki
+- item: beche
+  book: manuel_de_survie_3
+  needs:
+    bois: 10
+    ficelle: 5
+    pierre: 5
+  count: 1
+  source: wiki
+- item: boomerang_en_os
+  book: livre_d_armes_3
+  needs:
+    os: 50
+    pierre: 10
+  count: 1
+  source: wiki
+- item: bouclier_en_bois
+  book: livre_d_armes_5
+  needs:
+    amidon: 20
+    graisse_animale: 20
+    protection_en_bois: 1
+    tissu_de_polissage: 10
+  count: 1
+  source: wiki
+- item: bouteille_d_huile
+  book: manuel_de_survie_6
+  needs:
+    bouteille_en_argile_sechee: 1
+    noyer: 500
+  count: 1
+  source: wiki
+- item: bouteille_en_argile_sechee
+  book: livre_de_poterie
+  needs:
+    argile: 50
+  count: 1
+  source: wiki
+- item: bouteille_en_terre_cuite
+  book: livre_de_poterie
+  needs:
+    argile: 50
+    outils_de_poterie_en_os: 1
+  count: 1
+  source: wiki
+- item: brique
+  book: ""
+  needs:
+    argile: 50
+    feuille: 10
+  count: 5
+  source: wiki
+- item: calot_argente
+  book: manuel_de_couture_3
+  needs:
+    ficelle: 15
+    peau_argentee: 15
+  count: 1
+  source: wiki
+- item: calot_en_cuir
+  book: manuel_de_couture_3
+  needs:
+    ficelle: 15
+    piece_de_cuir: 10
+  count: 1
+  source: wiki
+- item: calot_en_cuir_tanne
+  book: manuel_de_couture_4
+  needs:
+    ficelle: 25
+    piece_de_cuir: 30
+    silex: 20
+  count: 1
+  source: wiki
+- item: calot_en_tissu
+  book: manuel_de_couture_1
+  needs:
+    tissu: 20
+  count: 1
+  source: wiki
+- item: calot_en_toile
+  book: manuel_de_couture_2
+  needs:
+    ficelle: 5
+    toile_impermeable: 2
+  count: 1
+  source: wiki
+- item: camail
+  book: manuel_de_couture_5
+  needs:
+    calot_en_cuir_tanne: 1
+    chaine: 1
+  count: 1
+  source: wiki
+- item: canne_a_peche
+  book: livre_de_peche_1
+  needs:
+    bois: 5
+    ficelle: 5
+    hamecon: 1
+  count: 1
+  source: wiki
+- item: casserole_en_tole
+  book: livre_de_metallurgie_1
+  needs:
+    bois: 5
+    silex: 5
+    tole: 5
+  count: 1
+  source: wiki
+- item: chaussettes_argentees
+  book: manuel_de_couture_3
+  needs:
+    ficelle: 10
+    peau_argentee: 10
+  count: 1
+  source: wiki
+- item: chaussettes_en_cuir
+  book: manuel_de_couture_3
+  needs:
+    ficelle: 20
+    piece_de_cuir: 8
+  count: 1
+  source: wiki
+- item: chaussettes_en_cuir_tanne
+  book: manuel_de_couture_4
+  needs:
+    ficelle: 20
+    piece_de_cuir: 20
+    silex: 10
+  count: 1
+  source: wiki
+- item: chaussettes_en_tissu
+  book: manuel_de_couture_1
+  needs:
+    tissu: 30
+  count: 1
+  source: wiki
+- item: chaussettes_en_toile
+  book: manuel_de_couture_2
+  needs:
+    ficelle: 2
+    toile_impermeable: 2
+  count: 1
+  source: wiki
+- item: colle_d_os
+  book: manuel_de_survie_4
+  needs:
+    casserole_en_tole: 1
+    mortier_pilon: 1
+    os: 15
+    poisson: 15
+  count: 2
+  source: wiki
+- item: collet
+  book: livre_de_chasse_1
+  needs:
+    bois: 5
+    ficelle: 2
+    pierre: 5
+  count: 1
+  source: wiki
+- item: collet_tranchant
+  book: livre_de_chasse_1
+  needs:
+    bois: 10
+    ficelle: 2
+    tole: 5
+  count: 1
+  source: wiki
+- item: cordelette
+  book: manuel_de_survie_5
+  needs:
+    amidon: 1
+    ficelle: 3
+  count: 1
+  source: wiki
+- item: coutelas_en_os
+  book: livre_d_armes_2
+  needs:
+    os: 20
+    pierre: 5
+  count: 1
+  source: wiki
+- item: detecteur_de_minerai_a_spectre_faible
+  book: livre_d_outillage_6
+  needs:
+    cordelette: 4
+    cristaux_luminescents: 100
+    gant_gauche_en_tissu: 1
+    quartz: 100
+  count: 1
+  source: wiki
+- item: digue_de_retenue
+  book: ""
+  needs:
+    bois: 50
+    feuille: 10
+    pierre: 10
+  count: 1
+  source: wiki
+- item: digue_de_retenue_renforcee
+  book: ""
+  needs:
+    bois: 200
+    feuille: 50
+    pierre: 50
+  count: 1
+  source: wiki
+- item: douche
+  book: ""
+  needs:
+    bois: 20
+    feuille: 5
+    pierre: 5
+  count: 1
+  source: wiki
+- item: douche_en_brique
+  book: ""
+  needs:
+    brique: 100
+  count: 1
+  source: wiki
+- item: douche_en_pierre
+  book: ""
+  needs:
+    pierre: 200
+    tissu: 20
+    tole: 20
+  count: 1
+  source: wiki
+- item: douche_en_pierre_fermee
+  book: ""
+  needs:
+    bois: 50
+    pierre: 300
+    tissu: 50
+    tole: 50
+  count: 1
+  source: wiki
+- item: douche_en_tole
+  book: ""
+  needs:
+    bois: 20
+    masse: 1
+    silex: 200
+    tole: 300
+  count: 1
+  source: wiki
+- item: douche_fermee
+  book: ""
+  needs:
+    bois: 50
+    feuille: 20
+    pierre: 10
+  count: 1
+  source: wiki
+- item: elastique
+  book: manuel_de_survie_4
+  needs:
+    alcool: 1
+    casserole_en_tole: 1
+    laiteron: 5
+    mortier_pilon: 1
+  count: 3
+  source: wiki
+- item: enclume
+  book: livre_de_metallurgie_2
+  needs:
+    acier: 100
+    moule_en_sable_a_vert_pour_enclume: 1
+  count: 1
+  source: wiki
+- item: engrenage_parfait
+  book: livre_de_metallurgie_4
+  needs:
+    acier: 30
+    moule_en_sable_a_vert_pour_engrenage_parfait: 1
+  count: 1
+  source: wiki
+- item: engrenage_simple
+  book: livre_de_metallurgie_3
+  needs:
+    os: 25
+    pierre: 25
+    tole: 25
+  count: 1
+  source: wiki
+- item: epee_rudimentaire
+  book: livre_d_armes_4
+  needs:
+    cordelette: 5
+    glu: 5
+    lame_en_fer: 2
+    poignee_en_bois: 1
+  count: 1
+  source: wiki
+- item: epuisette
+  book: livre_de_peche_3
+  needs:
+    bois: 10
+    ficelle: 10
+    petit_filet_de_peche: 1
+  count: 1
+  source: wiki
+- item: fer_de_hache
+  book: livre_de_metallurgie_4
+  needs:
+    fer: 80
+    moule_en_sable_a_vert_pour_fer_de_hache: 1
+    tissu_de_polissage: 20
+  count: 2
+  source: wiki
+- item: fer_de_pioche
+  book: livre_de_metallurgie_5
+  needs:
+    fer: 80
+    moule_en_sable_a_vert_pour_fer_de_pioche: 1
+    tissu_de_polissage: 20
+  count: 2
+  source: wiki
+- item: ficelle
+  book: manuel_de_survie_1
+  needs:
+    feuille: 5
+  count: 1
+  source: wiki
+- item: fil_barbele
+  book: manuel_de_survie_3
+  needs:
+    bois: 50
+    fil_de_fer: 50
+    os: 200
+  count: 1
+  source: wiki
+- item: fil_de_fer
+  book: manuel_de_survie_2
+  needs:
+    tole: 5
+  count: 1
+  source: wiki
+- item: fleches
+  book: livre_d_armes_2
+  needs:
+    bois: 50
+    feuille: 100
+    pierre: 25
+  count: 5
+  source: wiki
+- item: fleches_doum_doum
+  book: livre_d_armes_3
+  needs:
+    feuille: 100
+    fil_de_fer: 50
+    silex: 50
+  count: 50
+  source: wiki
+- item: foret
+  book: livre_de_metallurgie_4
+  needs:
+    fer: 60
+    moule_en_sable_a_vert_pour_foret: 1
+  count: 2
+  source: wiki
+- item: forge_personnelle
+  book: livre_du_forgeron_1
+  needs:
+    enclume: 1
+    masse: 10
+    soufflet: 1
+    tenailles: 10
+  count: 1
+  source: wiki
+- item: fosse_a_ours
+  book: livre_de_chasse_4
+  needs:
+    bois: 100
+    fruits_et_legumes: 100
+    pelle_rudimentaire: 1
+  count: 1
+  source: wiki
+- item: fronde
+  book: livre_d_armes_1
+  needs:
+    bois: 10
+    feuille: 5
+    pierre: 5
+  count: 1
+  source: wiki
+- item: fronde_de_chasse
+  book: livre_d_armes_3
+  needs:
+    bois: 10
+    elastique: 10
+    os: 5
+    tissu: 10
+  count: 1
+  source: wiki
+- item: gant_droit_argente
+  book: manuel_de_couture_3
+  needs:
+    ficelle: 5
+    peau_argentee: 5
+  count: 1
+  source: wiki
+- item: gant_droit_en_cuir
+  book: manuel_de_couture_3
+  needs:
+    ficelle: 10
+    piece_de_cuir: 2
+  count: 1
+  source: wiki
+- item: gant_droit_en_cuir_tanne
+  book: manuel_de_couture_4
+  needs:
+    ficelle: 15
+    piece_de_cuir: 10
+    silex: 5
+  count: 1
+  source: wiki
+- item: gant_droit_en_maille
+  book: manuel_de_couture_5
+  needs:
+    chaine: 1
+    gant_droit_en_cuir_tanne: 1
+    pointe_en_tole: 5
+  count: 1
+  source: wiki
+- item: gant_droit_en_tissu
+  book: manuel_de_couture_1
+  needs:
+    tissu: 10
+  count: 1
+  source: wiki
+- item: gant_droit_en_toile
+  book: manuel_de_couture_2
+  needs:
+    ficelle: 1
+    toile_impermeable: 1
+  count: 1
+  source: wiki
+- item: gant_gauche_argente
+  book: manuel_de_couture_3
+  needs:
+    ficelle: 5
+    peau_argentee: 5
+  count: 1
+  source: wiki
+- item: gant_gauche_en_cuir
+  book: manuel_de_couture_3
+  needs:
+    ficelle: 10
+    piece_de_cuir: 2
+  count: 1
+  source: wiki
+- item: gant_gauche_en_cuir_tanne
+  book: manuel_de_couture_4
+  needs:
+    ficelle: 15
+    piece_de_cuir: 10
+    silex: 5
+  count: 1
+  source: wiki
+- item: gant_gauche_en_maille
+  book: manuel_de_couture_5
+  needs:
+    chaine: 1
+    gant_gauche_en_cuir_tanne: 1
+    pointe_en_tole: 5
+  count: 1
+  source: wiki
+- item: gant_gauche_en_tissu
+  book: manuel_de_couture_1
+  needs:
+    tissu: 10
+  count: 1
+  source: wiki
+- item: gant_gauche_en_toile
+  book: manuel_de_couture_2
+  needs:
+    ficelle: 1
+    toile_impermeable: 1
+  count: 1
+  source: wiki
+- item: garde_manger
+  book: ""
+  needs:
+    bois: 500
+    pierre: 200
+  count: 1
+  source: wiki
+- item: garde_manger_hermetique
+  book: ""
+  needs:
+    bois: 500
+    piece_de_cuir: 50
+    pierre: 300
+  count: 1
+  source: wiki
+- item: glu
+  book: manuel_de_survie_4
+  needs:
+    casserole_en_tole: 1
+    houx: 10
+    mortier_pilon: 2
+    rape_a_legumes: 1
+  count: 1
+  source: wiki
+- item: graines
+  book: manuel_de_survie_3
+  needs:
+    feuille: 10
+    fruits_et_legumes: 10
+  count: 1
+  source: wiki
+- item: graisse_animale
+  book: livre_de_chasse_4
+  needs:
+    casserole_en_tole: 1
+    coutelas_en_os: 1
+    viande: 5
+  count: 5
+  source: wiki
+- item: grand_filet_de_peche
+  book: livre_de_peche_2
+  needs:
+    bois: 50
+    ficelle: 50
+    hamecon_grappin: 25
+  count: 1
+  source: wiki
+- item: gros_aimant_rudimentaire
+  book: livre_d_outillage_5
+  needs:
+    cristaux_luminescents: 50
+    magnetite: 100
+    planches_de_bois: 1
+    tissu: 100
+  count: 1
+  source: wiki
+- item: gros_fer_de_masse
+  book: livre_de_metallurgie_3
+  needs:
+    fer: 100
+    moule_en_sable_a_vert_pour_gros_fer_de_masse: 1
+    tissu_de_polissage: 10
+  count: 2
+  source: wiki
+- item: hache_de_bucheron
+  book: livre_d_outillage_2
+  needs:
+    bois: 5
+    fer_de_hache: 1
+    glu: 10
+    masse: 1
+  count: 1
+  source: wiki
+- item: hache_double_rudimentaire
+  book: livre_d_armes_3
+  needs:
+    bois: 5
+    fil_de_fer: 5
+    silex: 50
+    tole: 10
+  count: 1
+  source: wiki
+- item: hache_rudimentaire
+  book: livre_d_armes_2
+  needs:
+    bois: 5
+    fil_de_fer: 1
+    silex: 10
+    tole: 5
+  count: 1
+  source: wiki
+- item: hallebarde
+  book: livre_d_armes_4
+  needs:
+    bois: 50
+    fer_de_hache: 1
+    glu: 5
+    lame_en_fer: 2
+  count: 1
+  source: wiki
+- item: hamecon
+  book: manuel_de_survie_1
+  needs:
+    ficelle: 1
+    os: 5
+  count: 1
+  source: wiki
+- item: hamecon_grappin
+  book: manuel_de_survie_2
+  needs:
+    fil_de_fer: 1
+    hamecon: 3
+  count: 1
+  source: wiki
+- item: harpon
+  book: livre_de_peche_5
+  needs:
+    bois: 50
+    fil_de_fer: 10
+    lame_en_fer: 1
+  count: 1
+  source: wiki
+- item: haut_de_cuissarde_brigandin
+  book: manuel_de_couture_5
+  needs:
+    chaine: 4
+    pantalon_en_cuir_tanne: 1
+    pointe_en_tole: 10
+  count: 1
+  source: wiki
+- item: huile_de_soins_forte
+  book: livre_d_herbologie_3
+  needs:
+    bois: 50
+    bouteille_d_huile: 1
+    millepertuis: 50
+    mortier_pilon: 2
+  count: 1
+  source: wiki
+- item: jardin
+  book: ""
+  needs:
+    beche: 1
+    graines: 20
+  count: 1
+  source: wiki
+- item: jardin_botanique
+  book: ""
+  needs:
+    beche: 2
+    fil_barbele: 2
+    graines: 50
+  count: 1
+  source: wiki
+- item: javelot
+  book: livre_d_armes_5
+  needs:
+    bois: 50
+    cordelette: 5
+    glu: 10
+    lame_en_fer: 1
+  count: 1
+  source: wiki
+- item: lame_en_fer
+  book: livre_de_metallurgie_3
+  needs:
+    fer: 50
+    moule_en_sable_a_vert_pour_lame_en_fer: 1
+    tissu_de_polissage: 2
+  count: 2
+  source: wiki
+- item: lance
+  book: livre_d_armes_3
+  needs:
+    bois: 60
+    ficelle: 20
+    silex: 20
+  count: 1
+  source: wiki
+- item: lance_de_peche
+  book: livre_de_peche_2
+  needs:
+    bois: 10
+    ficelle: 20
+    hamecon_grappin: 1
+  count: 1
+  source: wiki
+- item: lance_empoisonnee
+  book: ""
+  needs:
+    amanite_phalloide: 50
+    bois: 50
+    ficelle: 2
+  count: 1
+  source: wiki
+- item: machette_a_bois
+  book: livre_d_outillage_1
+  needs:
+    bois: 20
+    colle_d_os: 2
+    fil_de_fer: 2
+    lame_en_fer: 1
+  count: 1
+  source: wiki
+- item: machette_epaisse
+  book: livre_d_outillage_1
+  needs:
+    bois: 50
+    colle_d_os: 10
+    fil_de_fer: 5
+    lame_en_fer: 1
+  count: 1
+  source: wiki
+- item: maillon_en_acier
+  book: livre_de_metallurgie_4
+  needs:
+    acier: 5
+    moule_en_sable_a_vert_pour_maillon_en_acier: 1
+  count: 2
+  source: wiki
+- item: marmite_en_fer
+  book: livre_de_metallurgie_3
+  needs:
+    marteau: 1
+    plaque_de_fer: 20
+    pointe_en_fer: 10
+  count: 1
+  source: wiki
+- item: marmite_en_tole
+  book: livre_de_metallurgie_2
+  needs:
+    marteau: 1
+    pointe_en_tole: 10
+    tole: 20
+  count: 1
+  source: wiki
+- item: marteau
+  book: livre_d_outillage_1
+  needs:
+    bois: 10
+    glu: 5
+    petit_fer_de_masse: 1
+    pointe_en_tole: 1
+  count: 1
+  source: wiki
+- item: masse
+  book: livre_d_outillage_2
+  needs:
+    bois: 55
+    glu: 10
+    gros_fer_de_masse: 1
+    marteau: 1
+  count: 1
+  source: wiki
+- item: monument_d_inaho
+  book: journal_des_anciens
+  needs:
+    engrenage_parfait: 5
+    plaque_de_fer: 10
+    tole: 500
+  count: 1
+  source: wiki
+- item: monument_de_melanah
+  book: journal_des_anciens
+  needs:
+    pierre: 500
+    pioche_de_mineur: 1
+    silex: 500
+  count: 1
+  source: wiki
+- item: monument_de_mokona
+  book: journal_des_anciens
+  needs:
+    arc_de_chasse: 1
+    poisson: 500
+    viande: 500
+  count: 1
+  source: wiki
+- item: monument_de_shaolan
+  book: journal_des_anciens
+  needs:
+    bois: 500
+    feuille: 500
+    fruits_et_legumes: 500
+  count: 1
+  source: wiki
+- item: mortier_pilon
+  book: livre_de_cuisine_1
+  needs:
+    pierre: 5
+    silex: 5
+  count: 1
+  source: wiki
+- item: moule_en_sable_a_vert_pour_enclume
+  book: livre_du_forgeron_1
+  needs:
+    argile: 1000
+    sable_a_vert: 1000
+  count: 1
+  source: wiki
+- item: moule_en_sable_a_vert_pour_engrenage_parfait
+  book: livre_du_forgeron_4
+  needs:
+    argile: 200
+    engrenage_simple: 5
+    sable_a_vert: 200
+  count: 1
+  source: wiki
+- item: moule_en_sable_a_vert_pour_fer_de_hache
+  book: livre_du_forgeron_3
+  needs:
+    argile: 100
+    sable_a_vert: 100
+  count: 1
+  source: wiki
+- item: moule_en_sable_a_vert_pour_fer_de_pioche
+  book: livre_du_forgeron_3
+  needs:
+    argile: 100
+    sable_a_vert: 100
+  count: 1
+  source: wiki
+- item: moule_en_sable_a_vert_pour_foret
+  book: livre_du_forgeron_4
+  needs:
+    argile: 50
+    sable_a_vert: 50
+  count: 1
+  source: wiki
+- item: moule_en_sable_a_vert_pour_gros_fer_de_masse
+  book: livre_du_forgeron_3
+  needs:
+    argile: 100
+    sable_a_vert: 100
+  count: 1
+  source: wiki
+- item: moule_en_sable_a_vert_pour_lame_en_fer
+  book: livre_du_forgeron_2
+  needs:
+    argile: 50
+    sable_a_vert: 50
+  count: 1
+  source: wiki
+- item: moule_en_sable_a_vert_pour_maillon_en_acier
+  book: livre_du_forgeron_4
+  needs:
+    argile: 50
+    sable_a_vert: 50
+  count: 1
+  source: wiki
+- item: moule_en_sable_a_vert_pour_petit_fer_de_masse
+  book: livre_du_forgeron_2
+  needs:
+    argile: 50
+    sable_a_vert: 50
+  count: 1
+  source: wiki
+- item: moule_en_sable_a_vert_pour_tube_en_acier
+  book: livre_du_forgeron_2
+  needs:
+    argile: 100
+    sable_a_vert: 100
+  count: 1
+  source: wiki
+- item: mout_dans_une_marmite_en_tole
+  book: livre_de_chimie
+  needs:
+    bois: 50
+    fruits_et_legumes: 500
+    marmite_en_tole: 1
+    sucre: 100
+  count: 10
+  source: wiki
+- item: mur_de_tole
+  book: ""
+  needs:
+    masse: 1
+    silex: 50
+    tole: 200
+  count: 1
+  source: wiki
+- item: mur_de_tole_renforce
+  book: ""
+  needs:
+    masse: 1
+    silex: 80
+    tole: 400
+  count: 1
+  source: wiki
+- item: mur_en_brique
+  book: ""
+  needs:
+    brique: 100
+  count: 1
+  source: wiki
+- item: muret_de_pierre
+  book: ""
+  needs:
+    bois: 10
+    pierre: 50
+    silex: 25
+  count: 1
+  source: wiki
+- item: muret_de_pierre_renforce
+  book: ""
+  needs:
+    bois: 20
+    pierre: 200
+    silex: 50
+  count: 1
+  source: wiki
+- item: outils_de_jardinage
+  book: manuel_de_survie_6
+  needs:
+    cordelette: 5
+    lame_en_fer: 1
+    pointe_en_fer: 5
+    tissu_de_polissage: 1
+  count: 1
+  source: wiki
+- item: pain_pita
+  book: livre_de_cuisine_1
+  needs:
+    fruits_et_legumes: 10
+    millet: 50
+  count: 1
+  source: wiki
+- item: pantalon_argente
+  book: manuel_de_couture_3
+  needs:
+    ficelle: 20
+    peau_argentee: 10
+  count: 1
+  source: wiki
+- item: pantalon_en_cuir
+  book: manuel_de_couture_3
+  needs:
+    ficelle: 10
+    piece_de_cuir: 30
+  count: 1
+  source: wiki
+- item: pantalon_en_cuir_tanne
+  book: manuel_de_couture_4
+  needs:
+    ficelle: 30
+    piece_de_cuir: 50
+    silex: 10
+  count: 1
+  source: wiki
+- item: pantalon_en_tissu
+  book: manuel_de_couture_1
+  needs:
+    tissu: 50
+  count: 1
+  source: wiki
+- item: pantalon_en_toile
+  book: manuel_de_couture_2
+  needs:
+    ficelle: 10
+    toile_impermeable: 4
+  count: 1
+  source: wiki
+- item: parapet_en_brique
+  book: ""
+  needs:
+    brique: 100
+  count: 1
+  source: wiki
+- item: parapet_en_pierre
+  book: ""
+  needs:
+    bois: 50
+    pierre: 300
+    silex: 100
+  count: 1
+  source: wiki
+- item: parapet_en_tole
+  book: ""
+  needs:
+    bois: 50
+    silex: 200
+    tole: 500
+  count: 1
+  source: wiki
+- item: pelle_rudimentaire
+  book: livre_d_outillage_3
+  needs:
+    bois: 5
+    colle_d_os: 1
+    tole: 20
+  count: 1
+  source: wiki
+- item: petit_fer_de_masse
+  book: livre_de_metallurgie_3
+  needs:
+    fer: 50
+    moule_en_sable_a_vert_pour_petit_fer_de_masse: 1
+    tissu_de_polissage: 5
+  count: 1
+  source: wiki
+- item: petit_filet_de_peche
+  book: livre_de_peche_1
+  needs:
+    bois: 5
+    ficelle: 10
+  count: 1
+  source: wiki
+- item: petit_moulin_a_eau_rudimentaire
+  book: livre_d_outillage_6
+  needs:
+    cordelette: 3
+    engrenage_simple: 2
+    foret: 1
+    poignee_en_bois: 1
+  count: 1
+  source: wiki
+- item: petite_scie_a_bois
+  book: livre_d_outillage_3
+  needs:
+    bois: 10
+    colle_d_os: 10
+    pierre: 50
+    tole: 50
+  count: 1
+  source: wiki
+- item: piece_de_cuir
+  book: manuel_de_survie_3
+  needs:
+    bois: 10
+    silex: 10
+    viande: 10
+  count: 1
+  source: wiki
+- item: piege_a_loup
+  book: livre_de_chasse_2
+  needs:
+    fil_de_fer: 10
+    silex: 10
+    tole: 10
+  count: 1
+  source: wiki
+- item: piege_a_loup_acere
+  book: livre_de_chasse_3
+  needs:
+    fil_barbele: 1
+    silex: 10
+    tole: 10
+  count: 1
+  source: wiki
+- item: pioche_de_mineur
+  book: livre_d_outillage_2
+  needs:
+    bois: 5
+    fer_de_pioche: 1
+    glu: 10
+    masse: 1
+  count: 1
+  source: wiki
+- item: planches_de_bois
+  book: manuel_de_survie_3
+  needs:
+    bois: 20
+    colle_d_os: 5
+  count: 1
+  source: wiki
+- item: plaque_de_fer
+  book: livre_de_metallurgie_3
+  needs:
+    fer: 100
+    marteau: 1
+    plaque_de_tole: 4
+  count: 1
+  source: wiki
+- item: plaque_de_tole
+  book: livre_de_metallurgie_1
+  needs:
+    marteau: 1
+    pointe_en_tole: 10
+    tole: 50
+  count: 1
+  source: wiki
+- item: poignee_en_bois
+  book: manuel_de_survie_4
+  needs:
+    bois: 5
+    ficelle: 2
+    tissu: 20
+  count: 1
+  source: wiki
+- item: pointe_en_fer
+  book: livre_de_metallurgie_2
+  needs:
+    fer: 20
+    pierre: 20
+  count: 1
+  source: wiki
+- item: pointe_en_tole
+  book: livre_de_metallurgie_1
+  needs:
+    silex: 20
+    tole: 20
+  count: 3
+  source: wiki
+- item: potager
+  book: ""
+  needs:
+    beche: 10
+    fil_barbele: 8
+    graines: 500
+  count: 1
+  source: wiki
+- item: presse_a_huile
+  book: manuel_de_survie_6
+  needs:
+    bois: 1000
+    colle_d_os: 100
+    petite_scie_a_bois: 2
+    pierre: 1000
+  count: 1
+  source: wiki
+- item: protection_en_bois
+  book: livre_d_armes_4
+  needs:
+    glu: 5
+    planches_de_bois: 1
+    poignee_en_bois: 1
+  count: 1
+  source: wiki
+- item: protege_feu
+  book: ""
+  needs:
+    bois: 5
+    pierre: 30
+    tissu: 5
+  count: 1
+  source: wiki
+- item: protege_feu_renforce
+  book: ""
+  needs:
+    bois: 10
+    pierre: 50
+    tissu: 30
+  count: 1
+  source: wiki
+- item: rape_a_legumes
+  book: livre_de_cuisine_2
+  needs:
+    bois: 2
+    silex: 5
+    tole: 1
+  count: 1
+  source: wiki
+- item: rateau_de_plage
+  book: livre_d_outillage_3
+  needs:
+    bois: 10
+    colle_d_os: 1
+    fil_de_fer: 2
+    os: 50
+  count: 1
+  source: wiki
+- item: recuperateur_d_eau
+  book: ""
+  needs:
+    bois: 10
+    feuille: 50
+    pierre: 5
+  count: 1
+  source: wiki
+- item: recuperateur_d_eau_en_brique
+  book: ""
+  needs:
+    brique: 100
+  count: 1
+  source: wiki
+- item: recuperateur_d_eau_filtree
+  book: ""
+  needs:
+    bois: 100
+    petit_filet_de_peche: 2
+    tissu: 100
+  count: 1
+  source: wiki
+- item: recuperateur_d_eau_filtree_pure
+  book: ""
+  needs:
+    bois: 200
+    petit_filet_de_peche: 2
+    silex: 200
+    tissu: 200
+  count: 1
+  source: wiki
+- item: recuperateur_d_eau_limpide
+  book: ""
+  needs:
+    bois: 500
+    grand_filet_de_peche: 1
+    silex: 500
+    tissu: 500
+  count: 1
+  source: wiki
+- item: recuperateur_d_eau_limpide_filtree
+  book: ""
+  needs:
+    bois: 500
+    grand_filet_de_peche: 1
+    silex: 500
+    tissu: 1000
+  count: 1
+  source: wiki
+- item: recuperateur_d_eau_propre
+  book: ""
+  needs:
+    bois: 50
+    pierre: 20
+    tissu: 50
+  count: 1
+  source: wiki
+- item: sagaie
+  book: livre_d_armes_1
+  needs:
+    bois: 10
+    ficelle: 10
+    silex: 10
+  count: 1
+  source: wiki
+- item: sagaie_lourde
+  book: livre_d_armes_2
+  needs:
+    bois: 50
+    ficelle: 20
+    silex: 10
+  count: 1
+  source: wiki
+- item: soufflet
+  book: livre_de_metallurgie_2
+  needs:
+    bois: 50
+    piece_de_cuir: 50
+    poignee_en_bois: 2
+    tube_en_acier: 1
+  count: 1
+  source: wiki
+- item: sucre
+  book: livre_de_cuisine_1
+  needs:
+    bois: 5
+    fruits_et_legumes: 20
+    tissu: 1
+  count: 2
+  source: wiki
+- item: tamis
+  book: livre_de_cuisine_2
+  needs:
+    bois: 10
+    os: 30
+    tole: 2
+  count: 1
+  source: wiki
+- item: tenailles
+  book: livre_du_forgeron_1
+  needs:
+    fer_de_pioche: 2
+    masse: 1
+    tissu_epais: 10
+    tube_en_acier: 2
+  count: 1
+  source: wiki
+- item: tissu_de_polissage
+  book: livre_de_mineralogie_2
+  needs:
+    colle_d_os: 50
+    gres: 50
+    tissu_epais: 5
+  count: 5
+  source: wiki
+- item: tissu_epais
+  book: manuel_de_survie_5
+  needs:
+    amidon: 4
+    ficelle: 1
+    tissu: 4
+  count: 1
+  source: wiki
+- item: toile_impermeable
+  book: manuel_de_survie_2
+  needs:
+    ficelle: 5
+    fil_de_fer: 5
+    tissu: 5
+  count: 1
+  source: wiki
+- item: toit_de_bois
+  book: ""
+  needs:
+    bois: 200
+    feuille: 100
+    pierre: 20
+  count: 1
+  source: wiki
+- item: toit_de_bois_renforce
+  book: ""
+  needs:
+    bois: 200
+    feuille: 100
+    pierre: 20
+  count: 1
+  source: wiki
+- item: toit_de_feuilles
+  book: ""
+  needs:
+    bois: 20
+    feuille: 50
+    pierre: 5
+  count: 1
+  source: wiki
+- item: toit_en_tole
+  book: ""
+  needs:
+    bois: 200
+    silex: 20
+    tole: 100
+  count: 1
+  source: wiki
+- item: toit_en_tole_renforce
+  book: ""
+  needs:
+    bois: 50
+    feuille: 250
+    tissu: 25
+    tole: 450
+  count: 1
+  source: wiki
+- item: toit_en_tuile
+  book: ""
+  needs:
+    brique: 100
+  count: 1
+  source: wiki
+- item: tube_en_acier
+  book: livre_de_metallurgie_2
+  needs:
+    acier: 60
+    moule_en_sable_a_vert_pour_tube_en_acier: 1
+  count: 2
+  source: wiki
+- item: verre_prismatique
+  book: livre_d_outillage_4
+  needs:
+    lapis_lazuli: 100
+    opale: 100
+    quartz: 100
+  count: 1
+  source: wiki
+- item: veste_argentee
+  book: manuel_de_couture_3
+  needs:
+    ficelle: 30
+    peau_argentee: 15
+  count: 1
+  source: wiki
+- item: veste_brigandine
+  book: manuel_de_couture_5
+  needs:
+    chaine: 2
+    pointe_en_tole: 20
+    veste_en_cuir_tanne: 1
+  count: 1
+  source: wiki
+- item: veste_en_cuir
+  book: manuel_de_couture_3
+  needs:
+    ficelle: 30
+    piece_de_cuir: 50
+  count: 1
+  source: wiki
+- item: veste_en_cuir_tanne
+  book: manuel_de_couture_4
+  needs:
+    ficelle: 40
+    piece_de_cuir: 70
+    silex: 20
+  count: 1
+  source: wiki
+- item: veste_en_tissu
+  book: manuel_de_couture_1
+  needs:
+    tissu: 100
+  count: 1
+  source: wiki
+- item: veste_en_toile
+  book: manuel_de_couture_2
+  needs:
+    ficelle: 20
+    toile_impermeable: 5
+  count: 1
+  source: wiki

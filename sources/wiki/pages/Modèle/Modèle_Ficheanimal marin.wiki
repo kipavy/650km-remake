@@ -1,0 +1,54 @@
+<div align="center" style="background-color:#ffffff; color:#525252; font-family: verdana, sans-serif; font-size: small; border: 5px #ffffff solid; border-radius: 10px; box-shadow: 2px 2px; margin-bottom:5px;">
+<h4 style="font-size: 12pt; color: #30ccff; font-weight:bold">{{{nom|Fugu}}}</h4>
+[[Fichier:{{{nom|Fugu}}}.gif]]
+<table>
+<tr>
+<td valign="top" align="center"><span style="font-size: 8pt; ">Peut être chassé<br>à partir du <span style="color: #30ccff; font-weight:bold">Niveau {{{niveau|2}}}</span></span>
+</td>
+<td  valign="top">
+</td>
+<td  valign="top" align="center" style="font-size: 8pt; ">Donne :<br>'''{{{donne|2 [[Fichier:Viande.gif]]}}}'''
+</td>
+</tr>
+<tr>
+<td valign="top"><div align="center"><span style="font-size: 8pt; line-height: 1.3em;"><span style="color: #30ccff;">'''Attaque'''</span> :&nbsp; <span style="color: #99cc00;">{{{minattaque|7}}}</span>&nbsp; |&nbsp; <span style="color: red;">{{{maxattaque|22}}}</span><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-size: 7pt; line-height: 1.3em;"><span style="color: #99cc00;">min</span>&nbsp; &nbsp; &nbsp;<span style="color: red;">max</span></span></span></div></td><td  valign="top"> </td><td  valign="top"><b></b><div align="center"><span style="font-size: 8pt; line-height: 1.3em;"><b><span style="color: #30ccff;">Vie </span></b> :&nbsp; <span style="color: #99cc00;">{{{minvie|5}}}</span>&nbsp; |&nbsp; <span style="color: red;">{{{maxvie|15}}}</span><br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-size: 7pt; line-height: 1.3em;"><span style="color: #99cc00;">min</span>&nbsp; &nbsp; <span style="color: red;">max</span></span></span></div></td></tr>
+<tr>
+<td  valign="top">
+<div align="center"><span style="color: #30ccff;">________________________________</span></div>
+</td>
+<td  valign="top" style="text-align:center;"><span style="color: white;">_______________</span><br/><br/><span style="font-size: 8pt; font-weight:bold ">Localisation :</span>
+</td>
+<td  valign="top"><div align="center"><span style="color: #30ccff;">________________________________</span></div></td>
+</tr>
+<tr>
+<td  valign="top" align="center" style="color: #038cfc; font-size: 7pt;">Se chasse
+<table >
+<tr>
+<td  valign="top" align="center">[[Fichier:Chasse marin.png|46px]]</td>
+<td  valign="top" align="center" style="font-size: 7pt; ">[[Fichier:{{{chasselieu1|Clairière}}}.png|link=Terrains#{{{chasselieu1|Clairière}}}]]<br>{{{chasselieu1|Clairière}}}</td>
+{{#if: {{{chasselieu2|}}}|<td  valign="top" align="center" style="font-size: 7pt; ">[[Fichier:{{{chasselieu2|Montagne}}}.png|link=Terrains#{{{chasselieu2|Montagne}}}]]<br>{{{chasselieu2|Montagne}}}</td>|<td  valign="top"></td>}}
+{{#if: {{{chasselieu3|}}}|<td  valign="top" align="center" style="font-size: 7pt; ">[[Fichier:{{{chasselieu3|Montagne}}}.png|link=Terrains#{{{chasselieu3|Montagne}}}]]<br>{{{chasselieu3|Montagne}}}</td>|<td  valign="top"></td>}}
+{{#if: {{{chasselieu4|}}}|<td  valign="top" align="center" style="font-size: 7pt; ">[[Fichier:{{{chasselieu4|Montagne}}}.png|link=Terrains#{{{chasselieu4|Montagne}}}]]<br>{{{chasselieu4|Montagne}}}</td>}}
+{{#if: {{{chasselieu5|}}}|<td  valign="top" align="center" style="font-size: 7pt; ">[[Fichier:{{{chasselieu5|Montagne}}}.png|link=Terrains#{{{chasselieu5|Montagne}}}]]<br>{{{chasselieu5|Montagne}}}</td>|<td  valign="top"></td>}}
+{{#if: {{{chasselieu6|}}}|<td  valign="top" align="center" style="font-size: 7pt; ">[[Fichier:{{{chasselieu6|Montagne}}}.png|link=Terrains#{{{chasselieu6|Montagne}}}]]<br>{{{chasselieu6|Montagne}}}</td>}}
+</tr>
+</table>
+</td>
+<td  valign="top"></td>
+<td  valign="top" align="center" style="color: #038cfc; font-size: 7pt;">Se rencontre ou s'appâte
+<table >
+<tr>
+<td  valign="top" align="center">[[Fichier:{{{appat|Appât de viande fine}}}.gif|link=Appâts#{{{appat|Appât de viande fine}}}|45px]]</td>
+<td  valign="top" align="center" style="font-size: 7pt; ">[[Fichier:{{{appatlieu1|Clairière}}}.png|link=Terrains#{{{appatlieu1|Clairière}}}]]<br>{{{appatlieu1|Clairière}}}</td>
+<td  valign="top" align="center" style="font-size: 7pt; ">[[Fichier:{{{appatlieu2|Volcan}}}.png|link=Terrains#{{{appatlieu2|Volcan}}}]]<br>{{{appatlieu2|Volcan}}}</td>
+{{#if: {{{appatlieu3|}}}|<td  valign="top" align="center" style="font-size: 7pt; ">[[Fichier:{{{appatlieu3|Montagne}}}.png|link=Terrains#{{{appatlieu3|Montagne}}}]]<br>{{{appatlieu3|Montagne}}}</td>|<td  valign="top"></td>}}
+{{#if: {{{appatlieu4|}}}|<td  valign="top" align="center" style="font-size: 7pt; ">[[Fichier:{{{appatlieu4|Montagne}}}.png|link=Terrains#{{{appatlieu4|Montagne}}}]]<br>{{{appatlieu4|Montagne}}}</td>}}
+{{#if: {{{appatlieu5|}}}|<td  valign="top" align="center" style="font-size: 7pt; ">[[Fichier:{{{appatlieu5|Montagne}}}.png|link=Terrains#{{{appatlieu5|Montagne}}}]]<br>{{{appatlieu3|Montagne}}}</td>|<td  valign="top"></td>}}
+{{#if: {{{appatlieu6|}}}|<td  valign="top" align="center" style="font-size: 7pt; ">[[Fichier:{{{appatlieu6|Montagne}}}.png|link=Terrains#{{{appatlieu6|Montagne}}}]]<br>{{{appatlieu4|Montagne}}}</td>}}
+</tr>
+</table>
+</td>
+</tr>
+</table>
+{{#if: {{{note|}}} |<br/> <span style="color: #30ccff;">'''Note'''</span>: {{{note|Aucune}}} }} 
+</div>

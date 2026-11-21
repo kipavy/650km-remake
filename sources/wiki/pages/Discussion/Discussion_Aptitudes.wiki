@@ -1,0 +1,12 @@
+Je viens de remanier la page [[aptitudes]], il ne reste plus qu'à compléter avec les valeurs requises pour débloquer les aptitudes améliorées et évoluées (le secret du chasseur m'intéresse tout particulièrement).
+
+Il serait peut-être intéressant d'importer les images des aptitudes, vu que ça risque d'être une étape très chiante, je propose d'adopter un procédé commun pour le nom des fichiers, "apt_" pour aptitude, le nom de la compétence et un chiffre :
+
+Exemple :
+*Pour les nom simples : scout = apt_scout_1.png, apt_scout_2.png, apt_scout_3.png, [...] apt_scout_30.png
+*Pour les nom composés : Maîtrise de l'eau = apt_mde_1.png, apt_mde_2.png, apt_mde_3.png, [...] apt_mde_30.png
+
+oups désoler j'avais déjà commencer hier, a mettre les images mais je n'avait pas vu ton message. Donc j'ai appelé les images simplement peche1.png,peche2.png et ainsi de suite de même pour l'appel a l'aide. je continue comme sa ? je recommence tout (pas trop envie) ? on je change a partir de maintenant ? [[Utilisateur:Topi|Topi]] 4 août 2008 à 06:17 (UTC)
+:Pour ce que tu as commencer, ce n'est pas bien grave, mais essaie de changer à partir de maintenant ;) [[Special:Contributions/213.41.142.57|213.41.142.57]] 4 août 2008 à 13:59 (UTC)
+
+ok ok ^^ [[Utilisateur:Topi|Topi]] 4 août 2008 à 17:13 (UTC)

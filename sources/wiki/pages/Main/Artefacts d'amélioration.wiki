@@ -1,0 +1,50 @@
+Artefacts qui permettent de réparer la solidité d'un équipement.
+
+==Vêtements==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Trouvable
+!Pour Fabriquer
+|-
+|[[Image:Fil et aiguille.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Fil et aiguille</h3>
+Une simple bobine de fil avec une belle aiguille en métal.
+| +10 Solidité des vêtements portés
+(Sans dépasser leur solidité de base)
+|
+|[[Image:Griffe droite d'ours blanc.gif|30px|link=Armes#Griffe droite d'ours blanc]][[Image:Griffe gauche d'ours blanc.gif|30px|link=Armes#Griffe gauche d'ours blanc]][[Image:Veste_en_peau_d'ours_blanc.gif|30px|link=Armes#Vêtements en peau d'ours blanc]]
+|-
+|[[Image:Kit de couture.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Kit de couture</h3>
+Un kit complet permettant de réparer les vêtements portés.
+| +30 Solidité des vêtements portés
+(Sans dépasser leur solidité de base)
+|
+|
+|-
+|}
+
+==Armes==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Trouvable
+!Pour Fabriquer
+|-
+|[[Image:Pierre d'affûtage.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Pierre d'affûtage</h3>
+Une pierre d’affûtage qui redonne de la solidité aux armes.
+| +10 Solidité de l'armes équipée
+(Peut dépasser sa solidité de base)
+|
+|[[Image:Griffe droite d'ours blanc.gif|30px|link=Armes#Griffe droite d'ours blanc]][[Image:Griffe gauche d'ours blanc.gif|30px|link=Armes#Griffe gauche d'ours blanc]]
+|-
+|}
+
+==Liens externes==
+*[https://web.archive.org/web/20090508050334/http://forum.650km.com/index.php?topic=45440.0 Forum: Aide Artefacts] (archive)
+
+[[Catégorie:Artefact]]

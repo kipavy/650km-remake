@@ -1,0 +1,108 @@
+Cette partage plusieurs astuces pour faciliter le développement du joueur dans sa partie sur [[650km]].
+
+==Aptitudes==
+Il est nécessaire de développer ses [[Aptitudes]], toutefois certaines aptitudes ne donnent que peu d'avantage à être développées et ralentient la progression.
+
+L'astuce consiste à développer en premier les aptitudes permettant de trouver plus d'[[:Catégorie:Artefact|artefacts]] et de ressources, permettant de monter de niveaux. Ensuite, développer les aptitudes de combat pour facilement finir les quêtes, en particulier si une quête nécessite de combattre un animaux puissants.
+
+Monter le plus rapidement possible [[Aptitudes#Recherche|Recherche]]. Elle fonctionne de façon automatique et permet de récupérer des [[:Catégorie:Artefact|artefacts]] améliorant la récupération de ressources.
+
+Privilégier également [[Aptitudes#Chasse|Chasse]] permettant non seulement de réaliser les objectifs de chasse qui sont toujours longs et consommateurs de ressources pour les [[Armes]], mais en plus cela permet de récupérer des ressources comme le cuir et la graisse animale qui serviront à la réalisation d'objectifs. Une fois débloquée, il faudra également monter l'aptitude [[Aptitudes#Secret du chasseur|Secret du chasseur]].
+
+Débloquer et monter le plus rapidement les aptitudes de ressources ne nécessitant pas de matériel particulier. [[Aptitudes#Scout|Scout]], [[Aptitudes#Maîtrise de la terre|Maîtrise de la terre]], [[Aptitudes#Maîtrise de l'eau|Maîtrise de l'eau]] et [[Aptitudes#Maîtrise de la nature|Maîtrise de la nature]].
+
+En revanche, il '''ne faut pas''' augmenter les aptitudes [[Aptitudes#Premiers soins|Premiers soins]] et [[Aptitudes#Médecine|Médecine]], elles sont pénalisantes pour la récupération optimisée d'énergie.
+
+La [[Aptitudes#Pêche|Pêche]] n'est pas une aptitude importante. Contrairement à la viande qui permet de regagner rapidement de la vie (utile pour les périodes de ruines et les objectifs de chasse), le poisson ne fait pas gagner grand chose. La compétence de pêche n'intervenant qu'à moitié pour la chasse d'animaux marins, on peut donc se concentrer sur cette dernière. Les seules occasions où les aptitudes [[Aptitudes#Pêche|Pêche]] et [[Aptitudes#Secret du pêcheur|Secret du pêcheur]] sont utiles sont pour la réalisation d'objectifs de pêche, qui sont rares.
+
+Enfin, il est vivement déconseiller d'augementer [[Aptitudes#Maîtrise du feu|Maîtrise du feu]] et [[Aptitudes#Construction|Construction]] qui n'ont, depuis le passage à la Version 2 aucun effet sur la partie. Idem pour [[Aptitudes#Appel à l'aide|Appel à l'aide]], trouver des amis sur le forum est plus facile au point de rendre inutile cette aptitude.
+
+===Récapitulatif===
+*'''[[Aptitudes#Recherche|Recherche]] (au max) :''' Permet de trouver très facilement des artefacts qui vous permettront de trouver plus de ressources nécessaires au passage des niveaux. La compétence recherche n'influence pas la recherche de livres, de la carte au trésor et des objets de quête.
+*'''[[Aptitudes#Bivouac|Bivouac]] (jusqu'à 20) :''' Elle vous permet de débloquer l'aptitude Scout.
+*'''[[Aptitudes#Scout|Scout]] (au max) :''' Elle vous permet de ramasser plus de ressources (et permet donc de passer les niveaux plus rapidement).
+*'''[[Aptitudes#Chasse|Chasse]] (jusqu'à 20) :''' Augmente la chance de trouver un animal lors de vos parties de chasse, nécessaire pour débloquer l'aptitude secret du chasseur.
+*'''[[Aptitudes#Maîtrise de la nature|Maîtrise de la nature]] (jusqu'à 20) :''' Permet de débloquer Maîtrise de la terre.
+*'''[[Aptitudes#Maîtrise de la terre|Maîtrise de la terre]] (jusqu'à 10) :''' Permet de ramasser plus de fruits et légumes et d'os, nécessaire pour débloquer l'aptitude Secret du chasseur.
+*'''[[Aptitudes#Secret du chasseur|Secret du chasseur]] (au max) :''' Augmente vos points d'attaque, absolument nécessaire pour les quêtes avec  des animaux puissants.
+
+==Caractéristiques de jeu==
+Dans la majorité des cas, il est pénalisant de maintenir les [[Caractéristiques du joueur]] élevées. Faim, hygiène, soif et santé ne servent pas.
+
+Tomber dans le coma n'est pas pénalisant. Le joueur revient 4 heures plus tard avec 100% d'Énergie. Or, en 4 heures de jeu, on ne récupère que 60% (4*15%) d'Énergie. Le coma devient donc avantageaux. Attention à ne pas tomber dans le coma lorsque l'on possède déjà plus de 40% d'Énergie sinon cette méthode se révèle pénalisante, l'Énergie est perdue.
+
+Le seul élément à prendre en compte est la distance de la case sur laquelle vous voulez être : un déplacement coûtant 2%, un léger calcul s'impose pour savoir si tomber dans le coma est rentable.
+
+La façon de tomber dans le coma qui est la plus simple reste de se déséquiper totalement et de récupérer les pierres des ruines (cela implique le déplacement jusqu'au ruine et l'action 1 à 2 fois succès garanti)
+
+==Équipement==
+===Recyclage===
+Faites attention à l'état de votre équipement et changez les vêtements/armes qui ont 1 ou 2 de solidité. 
+
+Gardez les usagés en inventaire, vous pourrez échanger 2 armures complètes usagées contre 1 neuve de niveau supérieur, notament avec l'aide des [[Les six frères|frères]] Chuck, Vince et Mike.
+
+===Équipements Rares===
+L'une des combinaisons les plus puissantes vous offre ce bonus suivant :
+*Attaque : 170 (10 de santé + 30 de compétence + 60 de vêtement + 70 d'arme)
+*Défense : 125 (10 de santé + 65 de vêtement + 50 de bouclier)
+
+Elle est composée de la parure complète de l'élu (vêtements que l'on trouve dans les ruines avec beaucoup de difficulté), le fouet en ivoire (arme unique très difficile à avoir), ainsi que le bouclier des anciens (objet de quête unique également très difficile à avoir), avec l'aptitude secret du chasseur au maximum.
+
+Il est conseillé de conservers les équipements rares et puissants pour combattre les animaux de quêtes généralement très puissants (sanglier furieux, ours polaire, grand requin blanc, dinosaure).
+
+===Meilleur équippement===
+En règle générale, il est préférable d'utiliser le "grand classique":
+*Vêtements en tissu (+10 Défense) ou en toile (+20 Défense) - ils ne coûtent rien
+*Hache rudimentaire - suffisant pour les animaux courants, meilleur ratio Solidité / Coût de construction (25 ressources de bases pour 30 de solidité)
+Avec ça, le joueur aura en moyenne une attaque de 50 et une défense de 30.
+
+Les autres équipements ont des ratio solidité/construction très inférieurs et nécessitent même parfois des ressources avancées (colle, lames, etc) qui ralentiront le joueur dans sa collecte de ressources et de fabrication.
+
+==Chasse==
+Avoir les meilleurs chances de rencontrer des animaux sauvages à chaque action serait de développer au maximum les aptitudes [[Aptitudes#Chasse|Chasse]] et [[Aptitudes#Secret du chasseur|Secret du chasseur]]. Ces aptitudes augmenteront la caractéristique Chasse du joueur.
+
+Vous aurez aussi un bonus de Chasse en utilisant certaines armes et artfacts:
+*Javelot et le pistolet à silex sont champions dans cette catégorie avec +30
+*Petit appeau, croquettes pour chien, boussole électronique et crécelle en bois, cette dernière apportant +100 ! 
+
+
+==Ressources==
+===Ramasser du tissu===
+Vous ramasserez beaucoup plus d'unités de tissu si vous vous trouvez sur les cases Épaves que sur les cases Crash d'avion.
+
+===Ramasser des os===
+Vous ramasserez beaucoup plus d'os sur [[:Catégorie:Inaho|Inaho]] :
+* H9 (Cimetière)
+* I9 (Cimetière)
+
+===Ramasser des silex===
+Vous ramasserez beaucoup plus de silex sur [[:Catégorie:Mokona|Mokona :]]
+* B6 (Volcan)
+* B8 (Volcan)
+* A7 (Sur Shaolan)
+
+===Ramasser du bois===
+* dans toutes les épaves de chaque île action Récupérer des bouts du bateau
+
+===Ramasser des coquillages===
+Vous ramasserez plus de coquillages sur la barrière de corail avec l'action ramasser des crustacés.
+
+
+==Ruines==
+Les ruines sont une étape critique dans le jeu. Elles permettent de récupérer des objets introuvables ailleurs. Comme il est très facile de perdre son temps à avancer à l'aveuglette dans les ruines, pour en sortir au final les mains vides, je recommande de consulter les différents plans des ruines et de suivre la liste des objectifs suivants.
+
+Objectifs à réaliser en priorité dans les ruines :
+#piller l'armoire aux lions pour récupérer des livres : les livres permettent de débloquer de nouvelles possibilités, et donc de progresser
+#récupérer une tenue de pirate (veste, pantalon, sabre) : on ne trouve les vêtements de pirates que dans les ruines, et ceux-ci sont nécessaires pour ouvrir la porte bleue. Également, le sabre de pirate est requis pour trouver la cachette de Rackam.
+#récupérer des haches ou des épées de cérémonies : la hache de cérémonie est l'arme faisant le plus de dégâts, elle est donc très pratique pour tuer les gros monstres des quêtes. Comme toutes autres armes, elles peuvent être régénérées grâce à des pierres à aiguiser.
+
+===Réparer et booster son équipement===
+Quand les ruines sont ouvertes, il est possible de réparer des armes ou vêtements usés voire, et c'est là le meilleur de l'astuce, d'augmenter leurs solidités quand ceux-ci sont neufs. Ceci est particulièrement utile pour les armes rares, ou unique aux quêtes.
+
+Déplacez-vous dans les [[Plan des ruines de Inaho|ruines d'Inaho]], quand vous tombez sur la [[Ruines#Salle_aux_lames_acérées|salle aux lames acérées]], équipez vous des équipements que vous souhaitez renforcer puis marchez sur les plaques gravées :
+
+[[Image:Marcher sur les plaques gravées.gif]]
+
+Il y a près de 2 chances sur 3 de gagner 30 points de solidité sur vos armes, bouclier et vêtements, ainsi que 30% de santé. Sinon, vous ne risquez pas grand chose, perdre 5 points de solidité sur votre veste (avec 5 lames en cadeau tout de même) ou perdre 30% de santé sans aucun gain (seulement 15 morceaux de viandes, c'est vraiment pas quelque chose de grave ;) ).  
+[[Image:Exemple.jpg]]
+[[Catégorie:Astuces]]

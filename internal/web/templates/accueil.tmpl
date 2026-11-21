@@ -1,0 +1,10 @@
+{{define "content"}}
+{{if .Erreur}}<div id="message-erreur">{{.Erreur}}</div>{{end}}
+{{if .Info}}<div id="message-information">{{.Info}}</div>{{end}}
+<div id="flashaccueil">
+    <object type="application/x-shockwave-flash" width="700" height="350" data="/media/7/images/accueil.swf">
+        <param name="movie" value="/media/7/images/accueil.swf" />
+    </object>
+    <a href="/public/inscription.html"><img id="accueil-inscription" src="/media/7/images/inscription.gif" alt="header" height="62px" width="700px"/></a>
+</div>
+{{end}}

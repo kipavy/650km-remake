@@ -1,0 +1,43 @@
+Artefacts qui augmente les aptitudes liées à la chasse.
+
+==Liste==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Durée
+!Trouvable
+|-
+|[[Image:Petit appeau.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Petit appeau</h3>
+Un petit sifflet qui imite les cris d'animaux.
+| +5 point Chasse
+|3 jours
+|
+|-
+|[[Image:Croquettes pour chien.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Croquettes pour chien</h3>
+Des croquettes pour attirer les animaux.
+| +10 point Chasse
+|5 jours
+|
+|-
+|[[Image:Boussole électronique.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Boussole électronique</h3>
+Un petit appareil pouvant aider à se repérer.
+| +30 point Chasse
+|3 jours
+|
+|-
+|[[Image:Crecelle_en_bois.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Crécelle en bois</h3>
+Une crécelle en bois, bien bruyante qui va forcément attirer l'attention.
+| +100 point Chasse
+|3 jours
+|
+|-
+|}
+
+==Liens externes==
+*[https://web.archive.org/web/20090508050334/http://forum.650km.com/index.php?topic=45440.0 Forum: Aide Artefacts] (archive)
+[[Catégorie:Artefact]]

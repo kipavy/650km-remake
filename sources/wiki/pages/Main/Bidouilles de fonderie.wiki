@@ -1,0 +1,151 @@
+Les Bidouilles en lien avec les actions de fonderie
+__TOC__
+==Réguliers==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Pour fabriquer
+!Se débloque avec
+|-
+|[[Image:Tenailles.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Tenailles</h3>
+Des tenailles spéciales pour forger des métaux.
+|10[[Image:Tissu épais.gif|30px|link=Matières Premières#Fer de pioche]]
+1[[Image:Masse.gif|30px|link=Artefacts de ressource#Masse]]<br/>
+2[[Image:Fer de pioche.gif|30px|link=Bidouilles d'outillage#Fer de pioche]]<br/>
+2[[Image:Tube en acier.gif|30px|link=Bidouilles de fonderie#Tube en acier]]
+|[[Image:Forge personnelle.gif|30px|link=Équipement_du_campement#Forge personnelle]]
+|[[Fichier:Livre du forgeron 1.gif|center|link=Livres#Livres du forgeron]][[Livres#Livres du forgeron|Livre du forgeron 1]]
+|-
+|[[Image:Enclume.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Enclume</h3>
+L'outil essentiel à tout bon forgeron.
+|100[[Image:Acier.gif|30px|link=Matières Premières#Acier]]
+1[[Image:Moule_en_sable_à_vert_pour_enclume.gif|30px|link=Bidouilles de fonderie#Moule en sable à vert pour enclume]]
+|[[Image:Forge personnelle.gif|30px|link=Équipement_du_campement#Forge personnelle]]
+|[[Fichier:Livre de métallurgie 2.gif|center|link=Livres#Livres de métallurgie]][[Livres#Livres de métallurgie|Livre de métallurgie 2]]
+<center>[[Image:Forge personnelle.gif|30px|link=Équipement_du_campement#Forge personnelle]]</center>
+|-
+|[[Image:Tube en acier.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Tube en acier</h3>
+L'outil essentiel à tout bon forgeron.
+|60[[Image:Acier.gif|30px|link=Matières Premières#Acier]]
+1[[Image:Moule_en_sable_à_vert_pour_tube en acier.gif|30px|link=Bidouilles de fonderie#Moule en sable à vert pour_tube en acier]]<br/>
+''Lot de 2''
+|[[Image:Tenailles.gif|30px|link=Bidouilles de fonderie#Tenailles]][[Image:Soufflet.gif|30px|link=Bidouilles de fonderie#Soufflet]]
+|[[Fichier:Livre de métallurgie 2.gif|center|link=Livres#Livres de métallurgie]][[Livres#Livres de métallurgie|Livre de métallurgie 2]]
+<center>[[Image:Forge personnelle.gif|30px|link=Équipement_du_campement#Forge personnelle]]</center>
+|-
+|[[Image:Soufflet.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Soufflet</h3>
+Ce soufflet vous permet de concentrer un flux d'air à un endroit précis.
+|50[[Image:Bois.gif|30px|link=Ressources de Base#Bois]]
+50[[Image:Pièce de cuir.gif|30px|link=Matières Premières#Pièce de cuir]]<br/>
+2[[Image:Poignée en bois.gif|30px|link=Bidouilles d'outillage#Poignée en bois]]<br/>
+1[[Image:Tube en acier.gif|30px|link=Bidouilles de fonderie#Tube en acier]]
+|[[Image:Forge personnelle.gif|30px|link=Équipement_du_campement#Forge personnelle]]
+|[[Fichier:Livre de métallurgie 2.gif|center|link=Livres#Livres de métallurgie]][[Livres#Livres de métallurgie|Livre de métallurgie 2]]
+|-
+|[[Image:Chaîne.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Chaîne</h3>
+Une belle chaîne en acier.
+|15[[Image:Maillon en acier.gif|30px|link=Bidouilles d'outillage#Maillon en acier]]
+1[[Image:Poste à soudure.gif|30px|link=Artefacts de ressource#Poste à soudure]]
+|[[Image:Veste brigandine.gif|30px|link=Vêtements#Vêtements en maille légère]]
+|[[Fichier:Livre de métallurgie 4.gif|center|link=Livres#Livres de métallurgie]][[Livres#Livres de métallurgie|Livre de métallurgie 4]]
+|-
+|}
+
+
+==Moules en sable à vert==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Fabrication
+!Pour fabriquer
+!Se débloque avec
+|-
+|[[Image:Moule_en_sable_à_vert_pour_enclume.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Moule en sable à vert pour enclume</h3>
+Un énorme moule pour fabriquer une enclume en acier.
+|1000[[Image:Argile.gif|30px|link=Ressources minérales#Argile]]
+1000[[Image:Sable à vert.gif|30px|link=Ressources minérales#Sable à vert]]
+|[[Image:Enclume.gif|30px|link=Bidouilles_de_fonderie#Enclume]]
+|[[Fichier:Livre du forgeron 1.gif|center|link=Livres#Livres du forgeron]][[Livres#Livres du forgeron|Livre du forgeron 1]]
+|-
+|[[Image:Moule_en_sable_à_vert_pour lame en fer.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Moule en sable à vert pour lame en fer</h3>
+Un moule en sable qui a la forme d’une lame.
+|50[[Image:Argile.gif|30px|link=Ressources minérales#Argile]]
+50[[Image:Sable à vert.gif|30px|link=Ressources minérales#Sable à vert]]
+|[[Image:Lame en fer.gif|30px|link=Bidouilles d'outillage#Lame en fer]]
+|[[Fichier:Livre du forgeron 2.gif|center|link=Livres#Livres du forgeron]][[Livres#Livres du forgeron|Livre du forgeron 2]]
+|-
+|[[Image:Moule_en_sable_à_vert_pour tube en acier.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Moule en sable à vert pour tube en acier</h3>
+Un moule en sable qui a la forme d'un tube en acier.
+|100[[Image:Argile.gif|30px|link=Ressources minérales#Argile]]
+100[[Image:Sable à vert.gif|30px|link=Ressources minérales#Sable à vert]]
+|[[Image:Tube en acier.gif|30px|link=Bidouilles de fonderie#Tube en acier]]
+|[[Fichier:Livre du forgeron 2.gif|center|link=Livres#Livres du forgeron]][[Livres#Livres du forgeron|Livre du forgeron 2]]
+|-
+|[[Image:Moule_en_sable_à_vert_pour petit fer de masse.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Moule en sable à vert pour petit fer de masse</h3>
+Un moule en sable qui a la forme d'un petit fer de masse.
+|50[[Image:Argile.gif|30px|link=Ressources minérales#Argile]]
+50[[Image:Sable à vert.gif|30px|link=Ressources minérales#Sable à vert]]
+|[[Image:Petit fer de masse.gif|30px|link=Bidouilles d'outillage#Petit fer de masse]]
+|[[Fichier:Livre du forgeron 2.gif|center|link=Livres#Livres du forgeron]][[Livres#Livres du forgeron|Livre du forgeron 2]]
+|-
+|[[Image:Moule_en_sable_à_vert_pour gros fer de masse.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Moule en sable à vert pour gros fer de masse</h3>
+Un moule en sable qui a la forme d'un gros fer de masse.
+|100[[Image:Argile.gif|30px|link=Ressources minérales#Argile]]
+100[[Image:Sable à vert.gif|30px|link=Ressources minérales#Sable à vert]]
+|[[Image:Gros fer de masse.gif|30px|link=Bidouilles d'outillage#Gros fer de masse]]
+|[[Fichier:Livre du forgeron 3.gif|center|link=Livres#Livres du forgeron]][[Livres#Livres du forgeron|Livre du forgeron 3]]
+|-
+|[[Image:Moule_en_sable_à_vert_pour fer de pioche.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Moule en sable à vert pour fer de pioche</h3>
+Un moule en sable qui a la forme d'un gros fer de pioche.
+|100[[Image:Argile.gif|30px|link=Ressources minérales#Argile]]
+100[[Image:Sable à vert.gif|30px|link=Ressources minérales#Sable à vert]]
+|[[Image:Fer de pioche.gif|30px|link=Bidouilles d'outillage#Fer de pioche]]
+|[[Fichier:Livre du forgeron 3.gif|center|link=Livres#Livres du forgeron]][[Livres#Livres du forgeron|Livre du forgeron 3]]
+|-
+|[[Image:Moule_en_sable_à_vert_pour_fer de hache.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Moule en sable à vert pour fer de hache</h3>
+Un moule en sable qui a la forme d'un fer de hache.
+|100[[Image:Argile.gif|30px|link=Ressources minérales#Argile]]
+100[[Image:Sable à vert.gif|30px|link=Ressources minérales#Sable à vert]]
+|[[Image:Fer de hache.gif|30px|link=Bidouilles d'outillage#Fer de hache]]
+|[[Fichier:Livre du forgeron 3.gif|center|link=Livres#Livres du forgeron]][[Livres#Livres du forgeron|Livre du forgeron 3]]
+|-
+|[[Image:Moule_en_sable_à_vert_pour foret.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Moule en sable à vert pour foret</h3>
+Un petit moule pour faire des forets.
+|50[[Image:Argile.gif|30px|link=Ressources minérales#Argile]]
+50[[Image:Sable à vert.gif|30px|link=Ressources minérales#Sable à vert]]
+|[[Image:Foret.gif|30px|link=Bidouilles d'outillage#Foret]]
+|[[Fichier:Livre du forgeron 4.gif|center|link=Livres#Livres du forgeron]][[Livres#Livres du forgeron|Livre du forgeron 4]]
+|-
+|[[Image:Moule_en_sable_à_vert_pour maillon en acier.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Moule en sable à vert pour maillon en acier</h3>
+Un moule en sable qui a la forme d'un maillon.
+|50[[Image:Argile.gif|30px|link=Ressources minérales#Argile]]
+50[[Image:Sable à vert.gif|30px|link=Ressources minérales#Sable à vert]]
+|[[Image:Maillon en acier.gif|30px|link=Bidouilles d'outillage#Maillon en acier]]
+|[[Fichier:Livre du forgeron 4.gif|center|link=Livres#Livres du forgeron]][[Livres#Livres du forgeron|Livre du forgeron 4]]
+|-
+|[[Image:Moule_en_sable_à_vert_pour_engrenage parfait.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Moule en sable à vert pour engrenage parfait</h3>
+Un moule en sable qui a la forme d'un engrenage parfait.
+|200[[Image:Argile.gif|30px|link=Ressources minérales#Argile]]
+200[[Image:Sable à vert.gif|30px|link=Ressources minérales#Sable à vert]]<br/>
+5[[Image:Engrenage simple.gif|30px|link=Bidouilles mécaniques#Engrenage simple]]
+|[[Image:Engrenage parfait.gif|30px|link=Bidouilles mécaniques#Engrenage parfait]]
+|[[Fichier:Livre du forgeron 4.gif|center|link=Livres#Livres du forgeron]][[Livres#Livres du forgeron|Livre du forgeron 4]]
+|}
+
+[[Catégorie:Bidouilles]]

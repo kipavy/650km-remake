@@ -1,0 +1,10 @@
+{{define "content"}}
+{{template "flash" .Flash}}
+<div id="etat-boite">Carte de {{.Player.Island}} : {{.Discovered}} case(s) découverte(s) sur 81</div>
+<div id="grande-carte">
+    <div id="zecarte">
+        {{range .Cells}}<div class="element" title="{{.Label}}{{if .Name}} : {{.Name}}{{end}}">{{if .Tile}}<img src="{{.Tile}}" alt="{{.Name}}" width="70" height="70" />{{end}}</div>{{if .Camp}}<div id="image-campement"><img src="/wiki-img/Installer_son_campement.gif" alt="Campement" title="Campement ({{.Label}})" width="50" height="50" /></div>{{end}}{{if .Here}}<div id="position-actuelle" title="Vous êtes ici ({{.Label}})"></div>{{end}}
+        {{end}}
+    </div>
+</div>
+{{end}}

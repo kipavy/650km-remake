@@ -1,0 +1,34 @@
+id: melanah
+name: Melanah
+start: false
+grid:
+  - [site_de_crash, colline, colline, plage, lisiere, plage, cratere, cratere, cratere]
+  - [colline, colline, colline, lisiere, jungle, plage, cratere, cratere, cratere]
+  - [plage, colline, lisiere, jungle, jungle, lisiere, statue_de_l_ancien, cratere, cratere]
+  - [lagon, plage, plaine, source, jungle, jungle, lisiere, plage, lagon]
+  - [lagon, plage, lisiere, jungle, lisiere, jungle, jungle, epave_pirate, lagon]
+  - [vieille_epave, montagne, montagne, montagne, plage, lisiere, lisiere, plage, lagon]
+  - [montagne, montagne, montagne, montagne, pirogue_de_haka, plage, plaine, ruine, plage]
+  - [montagne, montagne, grotte, lagon, ilot, lagon, plage, site_de_crash, plaine]
+  - [montagne, montagne, montagne, montagne, crique_sauvage, plage, plage, plage, plage]
+special:
+  A1: site_de_crash
+  C7: statue_de_l_ancien
+  D4: source
+  E8: epave_pirate
+  F1: vieille_epave
+  G5: pirogue_de_haka
+  G7: les_six_freres
+  G8: ruine
+  H3: grotte
+  H5: ilot
+  H8: site_de_crash
+  I5: crique_sauvage
+map_image: Melanah_environnement.jpg
+map_grid:
+  x: 20
+  "y": 20
+  cell: 53.33
+  width: 500
+  height: 525
+source: wiki

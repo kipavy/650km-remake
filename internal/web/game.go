@@ -1,0 +1,429 @@
+package web
+
+import (
+	"crypto/rand"
+	"encoding/base64"
+	"encoding/binary"
+	"encoding/json"
+	"fmt"
+	"log"
+	"net/http"
+	"net/url"
+	"sort"
+	"strconv"
+	"strings"
+	"sync"
+
+	"km650/internal/content"
+	"km650/internal/game"
+)
+
+const (
+	flashCookieName = "flash"
+	maxActionBody   = 64 << 10
+	barWidth        = 170 // px, width of bg-barre_etat.gif
+)
+
+// lockedRNG shares one generator between concurrent requests of different players.
+type lockedRNG struct {
+	mu sync.Mutex
+	r  game.RNG
+}
+
+func newLockedRNG() *lockedRNG {
+	var b [8]byte
+	if _, err := rand.Read(b[:]); err != nil {
+		panic(err)
+	}
+	return &lockedRNG{r: game.NewRNG(int64(binary.LittleEndian.Uint64(b[:])))}
+}
+
+func (l *lockedRNG) Intn(n int) int {
+	l.mu.Lock()
+	defer l.mu.Unlock()
+	return l.r.Intn(n)
+}
+
+func (l *lockedRNG) Float64() float64 {
+	l.mu.Lock()
+	defer l.mu.Unlock()
+	return l.r.Float64()
+}
+
+// ---- flash messages ----
+
+type flash struct {
+	Error    bool     `json:"e,omitempty"`
+	Messages []string `json:"m"`
+}
+
+func encodeFlash(f flash) string {
+	b, _ := json.Marshal(f)
+	return base64.RawURLEncoding.EncodeToString(b)
+}
+
+func decodeFlash(s string) (flash, bool) {
+	var f flash
+	b, err := base64.RawURLEncoding.DecodeString(s)
+	if err != nil || json.Unmarshal(b, &f) != nil || len(f.Messages) == 0 {
+		return flash{}, false
+	}
+	return f, true
+}
+
+func newFlashCookie(r *http.Request, value string, maxAge int) *http.Cookie {
+	path := "/jeu/"
+	if strings.HasPrefix(r.URL.Path, "/admin/") {
+		path = "/admin/"
+	}
+	return &http.Cookie{
+		Name: flashCookieName, Value: value, Path: path, MaxAge: maxAge,
+		HttpOnly: true, SameSite: http.SameSiteLaxMode, Secure: r.TLS != nil,
+	}
+}
+
+func setFlash(w http.ResponseWriter, r *http.Request, f flash) {
+	http.SetCookie(w, newFlashCookie(r, encodeFlash(f), 60))
+}
+
+// takeFlash returns the pending flash, if any, and clears it.
+func takeFlash(w http.ResponseWriter, r *http.Request) *flash {
+	c, err := r.Cookie(flashCookieName)
+	if err != nil || c.Value == "" {
+		return nil
+	}
+	http.SetCookie(w, newFlashCookie(r, "", -1))
+	f, ok := decodeFlash(c.Value)
+	if !ok {
+		return nil
+	}
+	return &f
+}
+
+// ---- vitals ----
+
+// vitalNames is in the order of the V2 screenshot (Santé, Faim / Hygiène, Soif), with the wiki icons.
+var vitalNames = []struct {
+	v          content.Vital
+	name, icon string
+}{
+	{content.Sante, "Santé", "Santé.gif"}, {content.Faim, "Faim", "Faim.gif"},
+	{content.Hygiene, "Hygiène", "Hygiène.gif"}, {content.Soif, "Soif", "Soif.gif"},
+}
+
+// Labels from the wiki, from the best level (vert) to the worst (rouge); "Affamé", "Légère soif"
+// and "Mal en point" are guesses.
+var vitalLabels = map[content.Vital][4]string{
+	content.Faim:    {"Ventre plein", "Petit creux", "Fringale", "Affamé"},
+	content.Soif:    {"Bien hydraté", "Légère soif", "Gorge sèche", "Mort de soif"},
+	content.Hygiene: {"Sent la rose", "Pue un peu", "Attire les mouches", "Nauséabond"},
+	content.Sante:   {"En pleine forme", "Légèrement blessé", "Amoché", "Mal en point"},
+}
+
+var levelNames = [4]string{"vert", "jaune", "orange", "rouge"}
+
+// Bar fills sampled from Screenshot_V2.jpg (orange gauges, energy bar). The screenshot shows no
+// green, yellow or red gauge: those three are guesses in the same light palette.
+var levelColors = map[string]string{
+	"vert":   "#b6e67c", // guess
+	"jaune":  "#f6dc6a", // guess
+	"orange": "#f8b76a",
+	"rouge":  "#f2897a", // guess
+}
+
+const energyColor = "#8cec7b"
+
+// vitalLevel maps a gauge value to its label and level: 76-100, 51-75, 26-50, 0-25.
+func vitalLevel(v content.Vital, n int) (label, level string) {
+	i := 3
+	switch {
+	case n > 75:
+		i = 0
+	case n > 50:
+		i = 1
+	case n > 25:
+		i = 2
+	}
+	return vitalLabels[v][i], levelNames[i]
+}
+
+type vitalView struct {
+	Name, Label, Level, Color, Icon string
+	Value, Width                    int
+}
+
+func barView(n int) (int, int) {
+	n = min(max(n, 0), 100)
+	return n, n * barWidth / 100
+}
+
+// ---- page data ----
+
+type moveView struct{ Dir, Title string }
+
+type actionView struct {
+	ID, Name, Image string
+	Energy          int
+}
+
+type foodView struct {
+	ID, Name, Image string
+	Qty             int
+}
+
+type objectiveView struct {
+	Text, Name, Image string
+	Have, Need        int
+	Remaining         int
+	Done              bool
+}
+
+type jeuData struct {
+	pageBase
+
+	Login           string
+	Island, Coord   string
+	CoordDash       string // "G-6", as under the move arrows
+	Days            int
+	HasDays         bool
+	Terrain         content.Terrain
+	TerrainTile     string
+	AtCamp          bool
+	InComa          bool
+	ComaUntil       string
+	Vitals          []vitalView
+	Energy          vitalView
+	MoveID          string
+	Moves           []moveView
+	Attack, Defense int
+	Equipment       [4][3]slotView
+	Actions         []actionView
+	Food            []foodView
+	Level           int
+	Objectives      []objectiveView
+}
+
+// moveDirs lists the 8 arrows of the move box (SeDeplacer.jpg) with their row/column deltas.
+var moveDirs = []struct {
+	dir    string
+	dr, dc int
+}{
+	{"no", -1, -1}, {"n", -1, 0}, {"ne", -1, 1}, {"o", 0, -1}, {"e", 0, 1}, {"so", 1, -1}, {"s", 1, 0}, {"se", 1, 1},
+}
+
+// equipmentSlots places the item slots on the 3x4 #equipement grid; the top corners hold
+// attack and defense.
+var equipmentSlots = [4][3]string{
+	{"", "tete", ""},
+	{"arme", "corps", "bouclier"},
+	{"main_droite", "jambes", "main_gauche"},
+	{"outil", "pieds", ""},
+}
+
+// slotSilhouettes are the faded outlines the original drew in empty slots (none for tete and outil).
+var slotSilhouettes = map[string]string{
+	"arme": "Arme_grand.gif", "bouclier": "Bouclier_grand.gif", "corps": "Veste_grand.gif", "jambes": "Pantalon_grand.gif",
+	"main_droite": "Maind_grand.gif", "main_gauche": "Maing_grand.gif", "pieds": "Pieds_grand.gif",
+}
+
+// campObjectiveImage illustrates the own_camp objective (icon of the action).
+const campObjectiveImage = "Installer_son_campement.gif"
+
+func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
+	now := s.now()
+	c := s.content
+	coord := content.CellLabel(st.Pos.Row, st.Pos.Col)
+	d := jeuData{
+		pageBase:  s.chrome(r),
+		Island:    c.Islands[st.Pos.Island].Name,
+		Coord:     coord,
+		CoordDash: coord[:1] + "-" + coord[1:],
+		InComa:    st.InComa,
+		Level:     st.Level,
+	}
+	d.Player = s.playerChrome(st)
+	d.AtCamp = st.Camp != nil && *st.Camp == st.Pos
+	if uid, ok := currentUser(r); ok {
+		var err error
+		if d.Login, err = s.st.Login(uid); err != nil {
+			log.Printf("login of user %d: %v", uid, err)
+		}
+	}
+	if !st.Created.IsZero() {
+		d.HasDays = true
+		d.Days = max(int(now.Sub(st.Created).Hours()/24), 0)
+	}
+	if st.InComa {
+		d.ComaUntil = st.ComaUntil.In(s.cfg.Location).Format("02/01 à 15h04")
+	}
+	d.Terrain, _ = game.TerrainAt(c, st.Pos)
+	d.TerrainTile = imgURL(d.Terrain.Image)
+
+	for _, vn := range vitalNames {
+		label, level := vitalLevel(vn.v, st.Vitals[vn.v])
+		val, w := barView(st.Vitals[vn.v])
+		d.Vitals = append(d.Vitals, vitalView{Name: vn.name, Label: label, Level: level, Color: levelColors[level], Icon: imgURL(vn.icon), Value: val, Width: w})
+	}
+	val, w := barView(st.Vitals[content.Energie])
+	d.Energy = vitalView{Name: "Énergie", Value: val, Width: w, Color: energyColor}
+
+	for _, a := range game.Available(st, c, s.cfg, now) {
+		if a.Kind == "move" {
+			d.MoveID = a.ID
+			continue
+		}
+		d.Actions = append(d.Actions, actionView{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy})
+	}
+
+	for _, m := range moveDirs {
+		title := "Hors de l'île"
+		dest := game.Pos{Island: st.Pos.Island, Row: st.Pos.Row + m.dr, Col: st.Pos.Col + m.dc}
+		if t, ok := game.TerrainAt(c, dest); ok {
+			title = content.CellLabel(dest.Row, dest.Col) + " : " + t.Name
+		}
+		d.Moves = append(d.Moves, moveView{Dir: m.dir, Title: title})
+	}
+
+	// Plan 1 has no weapon or clothing bonus yet: both values come from health alone.
+	d.Attack = st.Vitals[content.Sante] / 10
+	d.Defense = d.Attack
+	for i, row := range equipmentSlots {
+		for j, slot := range row {
+			d.Equipment[i][j] = slotView{Slot: slot, Silhouette: imgURL(slotSilhouettes[slot])}
+			if id := st.Equipped[slot]; slot != "" && id != "" {
+				d.Equipment[i][j] = slotView{Slot: slot, Name: s.name(id), Image: s.image(id)}
+			}
+		}
+	}
+
+	for id, q := range st.Inventory {
+		if rs, ok := c.Resources[id]; ok && rs.Consumable && q > 0 {
+			d.Food = append(d.Food, foodView{ID: id, Name: rs.Name, Image: imgURL(rs.Image), Qty: q})
+		}
+	}
+	sort.Slice(d.Food, func(i, j int) bool { return d.Food[i].Name < d.Food[j].Name })
+
+	for _, p := range game.Progress(st, c) {
+		o := p.Objective
+		need := max(o.Count, 1)
+		v := objectiveView{
+			Text: s.objectiveText(o), Name: s.name(o.Target), Image: s.image(o.Target),
+			Have: p.Have, Need: need, Remaining: max(need-p.Have, 0), Done: p.Done,
+		}
+		if o.Kind == "own_camp" {
+			v.Name, v.Image = "Campement", imgURL(campObjectiveImage)
+		}
+		d.Objectives = append(d.Objectives, v)
+	}
+	return d
+}
+
+func (s *server) objectiveText(o content.Objective) string {
+	name := o.Target
+	if rs, ok := s.content.Resources[o.Target]; ok {
+		name = rs.Name
+	} else if it, ok := s.content.Items[o.Target]; ok {
+		name = it.Name
+	}
+	switch o.Kind {
+	case "own_camp":
+		return "Installer son campement"
+	case "equipped":
+		return "Équiper : " + name
+	case "own_resource", "own_item":
+		return "Posséder : " + name
+	}
+	return name
+}
+
+// ---- handlers ----
+
+func (s *server) jouer(w http.ResponseWriter, r *http.Request) {
+	st, ok := s.loadState(w, r, func(uid int64) { s.nouveau(w, r, uid) })
+	if !ok {
+		return
+	}
+	d := s.jeuData(r, &st)
+	d.Flash = takeFlash(w, r)
+	s.render(w, "jouer", d)
+}
+
+func (s *server) nouveau(w http.ResponseWriter, r *http.Request, uid int64) {
+	island, row, col, err := s.content.StartPos()
+	if err != nil {
+		s.serverError(w, err)
+		return
+	}
+	start := game.Pos{Island: island, Row: row, Col: col}
+	st := game.NewState(s.content, s.cfg, start, s.now())
+	if err := s.st.CreatePlayer(uid, st); err != nil {
+		// A concurrent first visit may have created it already.
+		if _, gerr := s.st.GetPlayer(uid); gerr != nil {
+			s.serverError(w, err)
+			return
+		}
+		http.Redirect(w, r, "/jeu/jouer.html", http.StatusSeeOther)
+		return
+	}
+	s.render(w, "nouveau", s.jeuData(r, &st))
+}
+
+const badRequest = "Requête invalide."
+
+// parseInput reads action, dir and eat[<id>] from the body; any other field is refused.
+func parseInput(form url.Values) (game.Input, string) {
+	var in game.Input
+	for k, vs := range form {
+		if len(vs) != 1 {
+			return in, badRequest
+		}
+		v := strings.TrimSpace(vs[0])
+		switch {
+		case k == "_csrf":
+		case k == "action":
+			in.Action = v
+		case k == "dir":
+			in.Dir = v
+		case strings.HasPrefix(k, "eat[") && strings.HasSuffix(k, "]") && len(k) > 5:
+			if v == "" {
+				continue
+			}
+			q, err := strconv.Atoi(v)
+			if err != nil {
+				return in, "Quantité invalide."
+			}
+			if q == 0 {
+				continue
+			}
+			if in.Eat == nil {
+				in.Eat = map[string]int{}
+			}
+			in.Eat[k[4:len(k)-1]] = q
+		default:
+			return in, badRequest
+		}
+	}
+	switch {
+	case in.Action == "":
+		return in, "Aucune action choisie."
+	case len(in.Eat) > 0 && in.Action != game.ActionEat:
+		return in, badRequest
+	}
+	return in, ""
+}
+
+func (s *server) action() http.HandlerFunc {
+	return s.postHandler("/jeu/jouer.html", func(form url.Values) (mutation, string) {
+		in, bad := parseInput(form)
+		if bad != "" {
+			return nil, bad
+		}
+		return func(st *game.State) (game.Result, error) {
+			return game.Do(st, s.content, s.cfg, s.rng, in, s.now())
+		}, ""
+	})
+}
+
+func refusalText(err error) string {
+	return strings.TrimPrefix(err.Error(), fmt.Sprintf("%s: ", game.ErrRefused))
+}

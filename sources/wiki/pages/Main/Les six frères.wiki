@@ -1,0 +1,197 @@
+Les six frères, ou "6 Frères!", est un add-on qui permet aux joueurs de rencontrer l'un des six frères, un par île, dans le but de faire des échanges d'artefacts, de vêtements ou d'armes. Chaque frère correspond à une catégorie d'objet, par exemple [[#Chuck|Chuck]] n'échange que des vêtements.
+
+Les frères n'apparaissent que pendant une période spécifique et réguilière, une fois par jour et que sur une case définie. Ainsi, par exemple, pour rencontrer Jack, le joueur doit se trouver sur la case E5 de Inaho entre 10h00 et 16h00.
+
+Sorti en 2010, il s'agit du second, et dernier, add-on après le [[Réveil des Anciens]].
+
+==Les Frères==
+===Chuck===
+{|class="wikitable" width="80%"
+!colspan="2"|'''Frère'''
+!'''Location'''
+!'''Heures'''
+|-
+|colspan="2" style="background:#ffffff"|[[Fichier:Chuck.jpg|center]]
+|align="center"|[[Shaolan]] - C6
+|align="center"|01h00 à 07h30
+|-
+!colspan="4"|Échanges - [[Vêtements]]
+|-
+|align="center"|[[Fichier:ÉchangeChuck2.gif]]
+|align="center"|[[Fichier:ÉchangeChuck3.gif]]
+|align="center"|[[Fichier:ÉchangeChuck.gif]]
+|align="center"|[[Fichier:ÉchangeChuck4.gif]]
+|-
+|2 [[Vêtements#Vêtements_en_tissu|Ensembles en tissu]]<br/>'''>''' 1 [[Vêtements#Vêtements_en_toile|Ensemble en toile]]
+|2 [[Vêtements#Vêtements_en_toile|Ensembles en toile]]<br/>'''>''' 1 [[Vêtements#Vêtements en peau argentée|Ensemble en peau argentée]]
+|2 [[Vêtements#Vêtements en peau argentée|Ensembles en peau argentée]]<br/>'''>''' 1 [[Vêtements#Vêtements en cuir|Ensemble en cuir]]
+|2 [[Vêtements#Vêtements en cuir|Ensembles en cuir]]<br/>'''>''' 1 [[Vêtements#Vêtements en cuir tanné|Ensemble en cuir tanné]]
+|-
+!colspan="4"|Dialogue
+|-
+|colspan="4"|''Salut chez '''Chuck''', je ressemble à mes frères, mais ils m'envient pour ma coupe ! les jaloux !''
+|}
+
+===Jack===
+{|class="wikitable" width="80%"
+!colspan="2|'''Frère'''
+!'''Location'''
+!'''Heures'''
+|-
+|colspan="2"style="background:#ffffff"|[[Fichier:Jack.jpg|center]]
+|align="center"|[[Inaho]] - E5
+|align="center"|10h00 à 16h00
+|-
+!colspan="4"|Échanges - [[Artefacts de ressource]]
+|-
+|align="center"|[[Fichier:ÉchangeJack.gif]]
+|align="center"|[[Fichier:ÉchangeJack2.gif]]
+|align="center"|[[Fichier:ÉchangeJack3.gif]]
+|align="center"|[[Fichier:ÉchangeJack4.gif]]
+|-
+|2 [[Image:Balai-brosse.gif|30px|link=Artefacts_de_ressource#Balai-brosse]]<br/>'''>''' 1  [[Image:Balai à pelouse.gif|30px|link=Artefacts_de_ressource#Balai à pelouse]]
+|2 [[Image:Machette à bois.gif|30px|link=Artefacts_de_ressource#Machette à bois]]<br/>'''>''' 1  [[Image:Machette épaisse.gif|30px|link=Artefacts_de_ressource#Machette épaisse]]
+|2  [[Image:Machette épaisse.gif|30px|link=Artefacts_de_ressource#Machette épaisse]]<br/>'''>''' 1  [[Image:Petite scie à bois.gif|30px|link=Artefacts_de_ressource#Petite scie à bois]]
+|2  [[Image:Masse.gif|30px|link=Artefacts_de_ressource#Masse]]<br/>'''>''' 1  [[Image:Maillet en fonte.gif|30px|link=Artefacts_de_ressource#Maillet en fonte]]
+|-
+!colspan="4"|Dialogue
+|-
+|colspan="4"|''Coucou, je suis '''Jack''', je ressemble à mes frères, mais ils m'envient pour mon regard de star ! Bah c'est pas grave, ils s'y feront.''
+|}
+
+===Vince===
+{|class="wikitable" width="80%"
+!colspan="2"|'''Frère'''
+!colspan="2"|'''Location'''
+!colspan="2"|'''Heures'''
+|-
+|colspan="2" style="background:#ffffff"|[[Fichier:Vince.jpg|center]]
+|align="center" colspan="2"|[[Namoha]] - E6
+|align="center" colspan="2"|03h00 à 04h00<br/>11h00 à 12h00<br/>19h00 à 20h00
+|-
+!colspan="6"|Échanges - [[Armes]]
+|-
+|align="center"|[[Fichier:ÉchangeVince.gif]]
+|align="center"|[[Fichier:ÉchangeVince2.gif]]
+|align="center"|[[Fichier:ÉchangeVince3.gif]]
+|align="center"|[[Fichier:ÉchangeVince4.gif]]
+|align="center"|[[Fichier:ÉchangeVince5.gif]]
+|align="center"|[[Fichier:ÉchangeVince6.gif]]
+|-
+|2 [[Image:Sabre pirate.gif|30px|link=Armes#Sabre pirate]]<br/>'''>''' 1 [[Image:Sabre de Rackham.gif|30px|link=Armes#Sabre de Rackham]]
+|20 [[Image:Flèches doum-doum.gif|30px|link=Armes#Flèches doum-doum]]<br/>'''>''' 10 [[Image:Flèches des anciens.gif|30px|link=Armes#Flèches des anciens]]
+|3 [[Image:Boomerang en os.gif|30px|link=Armes#Boomerang en os]]<br/>'''>''' 1 [[Image:Boomerang en ivoire.gif|30px|link=Armes#Boomerang en ivoire]]
+|4 [[Image:Arc de chasse.gif|30px|link=Armes#Arc de chasse]]<br/>'''>''' 1 [[Image:Arc des anciens.gif|30px|link=Armes#Arc des anciens]]
+|4 [[Image:Hache double rudimentaire.gif|30px|link=Armes#Hache double rudimentaire]]<br/>'''>''' 1  [[Image:Hache de cérémonie.gif|30px|link=Armes#Hache de cérémonie]]
+|4 [[Image:Javelot.gif|30px|link=Armes#Javelot]]<br/>'''>''' 1 [[Image:Epée de cérémonie.gif|30px|link=Armes#Epée de cérémonie]]
+|-
+!colspan="6"|Dialogue
+|-
+|colspan="6"|''Hola yé soui '''Vince''', yé rechemble à mes flèles, mais ils m'envie poul mon axxent qui les fait toutes tomber ! Merci mama !''
+|}
+
+===Zack===
+{|class="wikitable" width="80%"
+!colspan="2"|'''Frère'''
+!colspan="2"|'''Location'''
+!colspan="2"|'''Heures'''
+|-
+|colspan="2" style="background:#ffffff"|[[Fichier:Zack.gif|center]]
+|colspan="2" align="center"|[[Karaho]] - I9
+|colspan="2" align="center"|14h00 à 18h00
+|-
+!colspan="6"|Échanges - [[Artefacts de chasse]] et [[Artefacts de ressource]]
+|-
+|align="center"|[[Fichier:ÉchangeZack.gif]]
+|align="center"|[[Fichier:ÉchangeZack2.gif]]
+|align="center"|[[Fichier:ÉchangeZack3.gif]]
+|align="center"|[[Fichier:ÉchangeZack4.gif]]
+|align="center"|[[Fichier:ÉchangeZack5.gif]]
+|align="center"|[[Fichier:ÉchangeZack6.gif]]
+|-
+|2 [[Image:Petit appeau.gif|30px|link=Artefacts de chasse#Petit appeau]]<br/>'''>''' 1 [[Image:Croquettes pour chien.gif|30px|link=Artefacts de chasse#Croquettes pour chien]]
+|2 [[Image:Croquettes pour chien.gif|30px|link=Artefacts de chasse#Croquettes pour chien]]<br/>'''>''' 1 [[Image:Boussole électronique.gif|30px|link=Artefacts de chasse#Boussole électronique]]
+|2 [[Image:Boussole électronique.gif|30px|link=Artefacts de chasse#Boussole électronique]]<br/>'''>''' 1 [[Image:Crécelle en bois.gif|30px|link=Artefacts de chasse#Crécelle en bois]]
+|3 [[Image:Casse-noisette.gif|30px|link=Artefacts_de_ressource#Casse-noisette]]<br/>'''>''' 1 [[Image:Scalpel.gif|30px|link=Artefacts_de_ressource#Scalpel]]
+|3 [[Image:Ciseaux à tôle.gif|30px|link=Artefacts_de_ressource#Ciseaux à tôle]]<br/>'''>''' 1 [[Image:Poste à soudure.gif|30px|link=Artefacts_de_ressource#Poste à soudure]]
+|4 [[Image:Râteau de plage.gif|30px|link=Artefacts_de_ressource#Râteau de plage]]<br/>'''>''' 1 [[Image:Sécateur.gif|30px|link=Artefacts_de_ressource#Sécateur]]
+|-
+!colspan="6"|Dialogue
+|-
+|colspan="6"|''Hooo, moi c'est '''Zack''', je ressemble à mes frères, mais ils m'envient pour ma grande taille, c'est tous des nains les frèrots !''
+|}
+
+===Buck===
+{|class="wikitable" width="80%"
+!colspan="2"|'''Frère'''
+!'''Location'''
+!'''Heures'''
+|-
+|colspan="2" style="background:#ffffff"|[[Fichier:Buck.jpg|center]]
+|align="center"|[[Mokona]] - E2
+|align="center"|08h00 à 12h00
+|-
+!colspan="4"|Échanges - [[Vêtements]]
+|-
+|align="center"|[[Fichier:ÉchangeBuck2.gif]]
+|align="center"|[[Fichier:ÉchangeBuck3.gif]]
+|align="center"|[[Fichier:ÉchangeBuck.gif]]
+|align="center"|[[Fichier:ÉchangeBuck4.gif]]
+|-
+|2 [[Vêtements#Vêtements de pirate|Ensembles de pirate]]<br/>'''>''' 1 [[Vêtements#Vêtements_de conquistador|Ensemble de conquistador]]
+|2 [[Vêtements#Vêtements_de conquistador|Ensembles de conquistador]]<br/>'''>''' 1 [[Vêtements#Vêtements du légionnaire|Ensemble du légionnaire]]
+|3 [[Vêtements#Vêtements du légionnaire|Ensembles du légionnaire]]<br/>'''>''' 1 [[Vêtements#Armure en os|Armure en os]]
+|3 [[Vêtements#Armure en os|Armures en os]]<br/>'''>''' 1 [[Vêtements#Armure en ivoire|Armure en ivoire]]
+|-
+!colspan="4"|Dialogue
+|-
+|colspan="4"|''Bienvenue chez Buck, je ressemble à mes frères, mais ils m'envient pour mon sourire ravageur ! c'est normal, je peux pas leur en vouloir !''
+|}
+
+===Mike===
+{|class="wikitable" width="80%"
+!colspan="2"|'''Frère'''
+!colspan="3"|'''Location'''
+!colspan="2"|'''Heures'''
+|-
+|colspan="2" style="background:#ffffff"|[[Fichier:Mike.jpg|center]]
+|align="center" colspan="3"|[[Melanah]] - G7
+|align="center" colspan="2"|16h00 à 22h00
+|-
+!colspan="7"|Échanges - [[Armes]]
+|-
+|align="center"|[[Fichier:ÉchangeMike.gif]]
+|align="center"|[[Fichier:ÉchangeMike2.gif]]
+|align="center"|[[Fichier:ÉchangeMike3.gif]]
+|align="center"|[[Fichier:ÉchangeMike4.gif]]
+|align="center"|[[Fichier:ÉchangeMike5.gif]]
+|align="center"|[[Fichier:ÉchangeMike6.gif]]
+|align="center"|[[Fichier:ÉchangeMike7.gif]]
+|-
+|2 [[Image:Arc rudimentaire.gif|30px|link=Armes#:Arc rudimentaire]]<br/>'''>''' 1 [[Image:Arc de chasse.gif|30px|link=Armes#Arc de chasse]]
+|2 [[Image:Fronde.gif|30px|link=Armes#Fronde]]<br/>'''>''' 1 [[Image:Fronde de chasse.gif|30px|link=Armes#Fronde de chasse]]
+|2 [[Image:Hache rudimentaire.gif|30px|link=Armes#Hache rudimentaire]]<br/>'''>''' 1 [[Image:Hache double rudimentaire.gif|30px|link=Armes#Hache double rudimentaire]]
+|2 [[Image:Lance.gif|30px|link=Armes#Lance]]<br/>'''>''' 1 [[Image:Hallebarde.gif|30px|link=Armes#Hallebarde]]
+|2 [[Image:Sagaie.gif|30px|link=Armes#Sagaie]]<br/>'''>''' 1  [[Image:Sagaie lourde.gif|30px|link=Armes#Sagaie lourde]]
+|2 [[Image:Sagaie lourde.gif|30px|link=Armes#Sagaie lourde]]<br/>'''>''' 1 [[Image:Epée de cérémonie.gif|30px|link=Armes#Epée de cérémonie]]
+|20 [[Image:Flèches.gif|30px|link=Armes#Flèches]]<br/>'''>''' 10 [[Image:Flèches doum-doum.gif|30px|link=Armes#Flèches doum-doum]]
+|-
+!colspan="7"|Dialogue
+|-
+|colspan="7"|''Salut chez '''Mike''', je ressemble à mes frères, mails ils m'envient pour ma musculature ! tous des gringalets les frères !''
+|}
+
+==Bannière==
+[[Fichier:Chuck2.jpg|center]]
+[[Fichier:Jack2.jpg|center]]
+[[Fichier:Vince2.jpg|center]]
+[[Fichier:Zack2.jpg|center]]
+[[Fichier:Buck2.jpg|center]]
+[[Fichier:Mike2.jpg|center]]
+
+==Trivia==
+*Il est possible d'échanger même des équipement usagé (avec une Solidité faible) avec les frères.
+[[Catégorie:Quêtes]]
+[[Catégorie:Add-on]]
+[[Catégorie:Mécaniques de jeu]]
+[[Catégorie:Terrain]]

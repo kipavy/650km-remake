@@ -1,0 +1,121 @@
+Les Maladies sont des malus temporaires que les joueurs peuvent attraper en exécutant certaines actions. Une maladie descendra certaine de vos caractéristiques toutes les heures.
+Il est possible de réduire la durée d'une maladie en consommant un [[Bidouilles de santé]] adéquat.
+
+==Système==
+===Attraper une maladie===
+Il y a une chance d'attraper une maladie en exécutant certaines actions.
+
+Ramasser des champignons, Se Baigner en Eau Vive, Plonger dans une grotte ou Boire de l'eau vive sont les principales actions qui peuvent amener une maladie.
+
+Une faible Hygiène peut aussi contribuer à être plus à risque aux maladies.
+
+Enfin, certaines actions dans les ruines comme Manger des lichens ou Examiner les statuettes peuvent amener une maladie.
+
+===Soins===
+La majorité des maladies ont un remède qui permette de réduire la durée totale de la maladie. Ainsi consommer Anti fièvre légère diminue de 10 heures la durée de Fièvre (qui est de 15 heures).
+
+Tomber dans le coma n'interrompt pas la maladie, mais l'empêche d'agir pendant les 4 heures de coma.
+
+===Cumul===
+Il est possible d'attraper plusieurs maladies en même temps. Dans ce cas, on ne subit pas l'ensemble des maladies en même temps, mais la durée de la maladie en cours est allongée.
+
+* Si c'est une maladie de même niveau, on garde la même maladie et le temps qu'il reste et on ajoute la moitié du temps de la maladie que l'on vient d'attraper.
+Par exemple, si j'attrape un rhume qui dure 20 heures et que j'avais auparavant une diarrhée dont il me restait 5 h, je reste avec ma diarrhée mais d'une nouvelle durée de 20/2+5 = 15 heures.
+
+* Si c'est une maladie de niveau supérieur, on attrape la nouvelle maladie, mais le calcul de la durée est le même.
+Par exemple, si j'attrape une tuberculose de 48 h alors que j'avais un rhume pendant encore 12 h, ma maladie devient une tuberculose de 48+(12/2) = 48+6 = 54 heures.
+
+==Liste des maladies==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Nom
+!Effet
+!Durée
+!Remède
+|-
+|<h3>Abcès</h3>
+| -10% Faim / heure
+| 12 heures
+|
+[[Image:Anti abcès léger.gif|30px|link=Bidouilles de santé#Anti abcès léger]]
+|-
+|<h3>Angine</h3>
+| -10% Soif, -1% Faim, -5% Hygiène / heure
+| 25 heures
+|
+[[Image:Anti angine léger.gif|30px|link=Bidouilles de santé#Anti angine léger]]
+|-
+|<h3>Asthme</h3>
+| -10% Hygiène, -3% Santé / heure
+| 12 heures
+|
+[[Image:Anti asthme léger.gif|30px|link=Bidouilles de santé#Anti asthme léger]]
+|-
+|<h3>Bronchite</h3>
+| -10% Soif, -1% Santé, -2% Hygiène / heure
+| 24 heures
+|
+[[Image:Anti bronchite léger.gif|30px|link=Bidouilles de santé#Anti bronchite léger]]
+|-
+|<h3>Diarrhée</h3>
+| -5% Soif, -0,5% Santé / heure
+| 20 heures
+|
+[[Image:Anti diarrhée léger.gif|30px|link=Bidouilles de santé#Anti diarrhée léger]][[Image:Anti diarrhée moyen.gif|30px|link=Bidouilles de santé#Anti diarrhée moyen]][[Image:Anti diarrhée fort.gif|30px|link=Bidouilles de santé#Anti diarrhée fort]][[Image:Sachet de riz.gif|30px|link=Artefacts de santé#Sachet de riz]]
+|
+|-
+|<h3>Fièvre</h3>
+| -5% Hygiène, -1% Santé / heure
+| 15 heures
+|
+[[Image:Anti fièvre léger.gif|30px|link=Bidouilles de santé#Anti fièvre léger]][[Image:Anti fièvre moyen.gif|30px|link=Bidouilles de santé#Anti fièvre moyen]][[Image:Anti fièvre fort.gif|30px|link=Bidouilles de santé#Anti fièvre fort]][[Image:Tube d'aspirine.gif|30px|link=Artefacts de santé#Tube d'aspirine]]
+|-
+|<h3>Grippe</h3>
+| -10% Hygiène, -5% Santé / heure
+| 48 heures
+|
+[[Image:Vaccin.gif|30px|link=Artefacts de santé#Vaccin]]
+|
+|-
+|<h3>Infection</h3>
+| -2% Santé / heure
+| 30 heures
+|
+[[Image:Tube d'aspirine.gif|30px|link=Artefacts de santé#Tube d'aspirine]]
+|-
+|<h3>Rhume</h3>
+| -1% Santé, -1% Faim, -5% Soif / heure
+| 20 heures
+|
+[[Image:Anti rhume léger.gif|30px|link=Bidouilles de santé#Anti fièvre léger]][[Image:Anti rhume moyen.gif|30px|link=Bidouilles de santé#Anti fièvre moyen]][[Image:Anti rhume fort.gif|30px|link=Bidouilles de santé#Anti fièvre fort]][[Image:Sirop.gif|30px|link=Artefacts de santé#Sirop]]
+|-
+|<h3>Tuberculose</h3>
+| -5% Santé, -10% Faim / heure
+| 48 heures
+|
+[[Image:Vaccin.gif|30px|link=Artefacts de santé#Vaccin]]
+|-
+|<h3>Poison léger</h3>
+| ???
+| 8 heures
+|
+[[Image:Fiole d'anti poison léger.gif|30px|link=Artefacts de santé#Fiole d'anti poison léger]]
+|-
+|<h3>Poison virulent</h3>
+| -10% Santé, -5% Énergie / heure
+| 8 heures
+|
+Aucun
+|-
+|}
+
+==Comparaison V1 et V2==
+La mécanique des maladies est une des mécaniques qui a le plus changé entre la V1 et la V2.
+
+Plus présente dans la V1, le joueur risquait une maladie si la [[météo]] était mauvaise (Pluie, Moisson, Tempête,...). Pour éviter de tomber malade durant une mauvaise météo, le joueur pouvait rester dans son camp où les équipements et le feu de camps pouvaient protéger des maladies. 
+
+Pour améliorer la Résistance aux maladies de son campement, le joueur devait améliorer son toit, son feu de camps, mais pouvait aussi améliorer des [[Aptitudes]] telles que Maitrise de l'eau et Maîtrise du feu qui, elles aussi, renforcé la Résistance aux maladies.
+
+Avec la V2, le système de maladie dût à la météo fut retiré du jeu rendant obsolète la Résistance aux maladies. Depuis, seule des actions peut rendre le joueur malade.
+
+[[Catégorie:Caractéristique]]
+[[Catégorie:Mécaniques de jeu]]

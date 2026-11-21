@@ -1,0 +1,35 @@
+id: mokona
+name: Mokona
+start: false
+grid:
+  - [lagon, epave_pirate, desert, plage, plage, plage, plage, plage, plage]
+  - [lagon, crique_sauvage, desert, barriere_de_corail, site_de_crash, volcan, pic_du_volcan, volcan, plage]
+  - [plage, plage, lagon, plage, colline, colline, colline, colline, plage]
+  - [plage, plage, pirogue_de_haka, plage, clairiere, clairiere, clairiere, ruine, plage]
+  - [plage, lisiere, vieille_epave, clairiere, clairiere, clairiere, clairiere, plage, lagon]
+  - [plage, jungle, jungle, source, lisiere, clairiere, epave_pirate, plage, lagon]
+  - [plage, jungle, jungle, jungle, jungle, montagne, montagne, lagon, lagon]
+  - [plage, jungle, jungle, jungle, jungle, montagne, statue_de_l_ancien, plage, lagon]
+  - [site_de_crash, plage, plage, plage, plage, plage, plage, plage, lagon]
+special:
+  A2: epave_pirate
+  B2: crique_sauvage
+  B5: site_de_crash
+  B7: pic_du_volcan
+  D3: pirogue_de_haka
+  D8: ruine
+  E2: les_six_freres
+  E3: vieille_epave
+  F4: source
+  F5: capitale
+  F7: epave_pirate
+  H7: statue_de_l_ancien
+  I1: site_de_crash
+map_image: Mokona_environnement.jpg
+map_grid:
+  x: 20
+  "y": 20
+  cell: 53.33
+  width: 500
+  height: 525
+source: wiki

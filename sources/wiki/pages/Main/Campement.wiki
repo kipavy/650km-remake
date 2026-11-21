@@ -1,0 +1,53 @@
+[[Image:Camp2py6.gif|thumb]]
+Le campement est un lieu de repos et d'habitation où le joueur peut améliorer tout le long de sa partie. Chaque joueur ne possède qu'un seul campement dont il choisit l'emplacement en début de partie. Il est possible plus tard dans la partie de déménager la position du campement en utilisant l'artefact {{objet|Chariot vide|Artefacts spéciaux}}[[Artefacts spéciaux#Chariot vide|chariot vide]].
+
+En cas de comas, le campement devient la position de réveil.
+
+==Caractéristiques==
+Avec les équipements implantés et améliorés dans votre campement, le joueur peut augmenter les différentes caractéristiques de son campement. Il est à noter cependant que toutes ces caractéristiques, bien qu'améliorables, et malgré leur description, ne sont associées à aucune mécanique de jeu, les rendant obsolètes.
+
+*'''Résistance aux maladies''' : Diminue les chances d'attraper des maladies durant la nuit dans votre campement. Améliorable de 0% à 40%.
+*'''Durée du feu de camp''' : La durée d'un feu de camp une fois allumée. Un feu allumé permet un bonus temporaire de +2% sur la Résistance aux maladies.
+*'''Sécurité''' : Diminue les chances d'être attaqué durant la nuit dans votre camp. Améliorable de 0 à 70 points. 
+*'''Encaissement d'inondation''' : Caractéristique obsolète. Sans niveau d'amélioration apparent. 
+
+==Actions==
+===Installer son campement===
+[[Fichier:Installer son campement.gif|center]]
+Cette action installe le campement sur la case où le joueur se trouve, à condition que le [[Terrains|terrain]] le permette.  Une fois installée, le joueur peut bénéficier de toutes les actions et bonus du campement.
+
+Cette action ne coûte pas d'énergie, mais ne peut se faire qu'une seule fois. Cependant, en utilisant le [[Artefacts spéciaux#Chariot vide|chariot vide]], le joueur retire son campement et a la possibilité de refaire l'action Installer son campement sur une autre case.
+
+===Faire la sieste===
+[[Fichier:Faire une sieste.gif|center]]
+Construire un hamac permet, une fois par jour, de faire l'action Faire la sieste.
+
+Cette action, gratuite en énergie et en ressource, redonne 100% d'énergie au joueur et 20% de santé, bonus qui sont augmentable avec certaines aptitudes.
+
+===Allumer un feu de camp===
+<center>[[Image:allumer un feu de camp.gif]][[Image:feu de camp.gif]][[Image:feu allumer.gif]]</center>
+Construire un feu de camps et l'allumer permet d'augementer de 2% votre résistance aux maladies
+Pour allumer le feu il vous faut 30 {{objet|Bois|Ressources de base}} et pour l'alimenter, et donc relancer la durée du feu, il faut 10 {{objet|Bois|Ressources de base}} de plus.
+
+La durée du feu dépends de votre équipement avec le [[Équipement_du_campement#Protège_feu|Protège Feu]].
+
+==Équipement==
+: Voir [[Équipement du campement|la liste des équipements]]
+Le joueur peut équiper son campement en construisant divers équipants avec l'option parfois des les améliorer. Ceci permet d'augmenter les caractéristiques du campement, d'effectuer de nouvelles actions ou de collecter/fabriquer de nouvelles ressources.
+
+Il est possible  d'améliorer les équipements de son campement, pour cela, il faut débloquer les aptitudes "Construction" et "Architecture". Ces aptitudes permettent d'augmenter la Solidité des équipements construits et de le faire passer à une niveau supérieur.
+
+Les améliorations et les constructions ne peuvent se faire que si le joueur est présent sur la case de son campement.
+
+==Comparaison avec la Version 1==
+Durant la version 1, le joueur devait se rendre à son campement la nuit pour profiter de la Résistance à la maladie donner par son équipement. Une mauvaise [[météo]] pouvait causer des maladies. De plus, il était possible d'être attaqué durant la nuit, ce pourquoi le joueur devait augmenter la caractéristique Sécurité pour en diminuer les chances.
+
+Avec la version 2, il n'est plus possible d'être attaqué durant la nuit dans son camps ou d'attraper une maladie dut au mauvais temps, rendant la Sécurité et le Résistance aux maladies de votre campement des caractéristiques obsolètes, bien qu'améliorable.
+
+Le campement, depuis la V2, ne sert donc plus qu'à faire des actions comme Faire la sieste ou Se Laver.
+
+==Liens externes==
+* [https://web.archive.org/web/20090505144710/http://forum.650km.com/index.php?topic=46409.msg593051#msg593051 Forum : Grimoire de l'Archipel]
+
+[[Catégorie:Campement]]
+[[Catégorie:Mécaniques de jeu]]

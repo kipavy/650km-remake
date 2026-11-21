@@ -1,0 +1,99 @@
+- "n": 1
+  objectives:
+    - kind: own_camp
+      target: ""
+      count: 1
+    - kind: own_resource
+      target: fruits_et_legumes
+      count: 50
+  source: wiki
+- "n": 2
+  objectives:
+    - kind: own_item
+      target: abri_de_fortune
+      count: 1
+    - kind: own_item
+      target: recuperateur_d_eau
+      count: 1
+    - kind: own_resource
+      target: bois
+      count: 50
+    - kind: own_resource
+      target: feuille
+      count: 50
+    - kind: own_resource
+      target: pierre
+      count: 50
+  source: wiki
+- "n": 3
+  objectives:
+    - kind: own_item
+      target: manuel_de_couture_1
+      count: 1
+    - kind: own_item
+      target: pantalon_en_tissu
+      count: 1
+    - kind: own_item
+      target: veste_en_tissu
+      count: 1
+  source: wiki
+- "n": 4
+  objectives:
+    - kind: own_item
+      target: livre_d_armes_1
+      count: 1
+    - kind: own_resource
+      target: viande
+      count: 25
+    - kind: equipped
+      target: fronde
+      count: 1
+  source: wiki
+- "n": 5
+  objectives:
+    - kind: own_item
+      target: manuel_de_survie_1
+      count: 1
+    - kind: own_item
+      target: ficelle
+      count: 10
+    - kind: own_item
+      target: hamecon
+      count: 5
+  source: wiki
+- "n": 6
+  objectives:
+    - kind: own_item
+      target: livre_de_chasse_1
+      count: 1
+    - kind: own_resource
+      target: viande
+      count: 50
+    - kind: equipped
+      target: collet_tranchant
+      count: 1
+  source: wiki
+- "n": 7
+  objectives:
+    - kind: own_item
+      target: livre_de_peche_1
+      count: 1
+    - kind: own_resource
+      target: poisson
+      count: 25
+    - kind: equipped
+      target: canne_a_peche
+      count: 1
+  source: wiki
+- "n": 8
+  objectives:
+    - kind: own_resource
+      target: coquillage
+      count: 100
+    - kind: own_resource
+      target: tole
+      count: 100
+    - kind: own_resource
+      target: bois
+      count: 100
+  source: wiki

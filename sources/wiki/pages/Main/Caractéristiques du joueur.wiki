@@ -1,0 +1,129 @@
+Une des mécaniques importantes pour le joueur dans [[650km]] est d'améliorer des caractéristiques pour faciliter sa survie en général mais aussi pour débloquer de nouvelles actions et ressources.
+
+==Caractéristiques vitales==
+Les joueurs peuvent survivre en gérant les caractéristiques vitales de leur personnage. Ces caractéristiques diminuent avec le temps et demande aux joueurs d'éxecuter des actions pour les remonter.
+Les [[Maladies]] accélèrent directement la diminution de ses caractéristques et forcent le joueur à prendre des [[Bidouilles de santé]] pour se guérir où diminuer les effets d'une maladie.
+
+===Faim===
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Faim.gif|60px]]
+| colspan="4"| Le joueur point 2% de Faim par heure.
+
+Nécessite que le joueur consomme des [[Ressources de base#Consommables|Aliments]] (Fruits et légumes, Poissons, Viandes et Coquillages) qu'il aura récolté pour se soigner ou des [[Artefacts de caractéristiques]].
+|-
+|'''Niveau vert'''<br/>(76%-100%)
+|'''Niveau jaune'''<br/>(51-75%)
+|'''Niveau orange'''<br/>(26%-50%)
+|'''Niveau rouge'''<br/>(0%-25%)
+|-
+|Ventre plein
+|Petit creux
+|Fringale
+|
+|}
+
+===Soif===
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Soif.gif|60px]]
+| colspan="4"| Le joueur point 1% de Soif par heure.
+
+Nécessite que le joueur éxécute des [[Actions]] pour boire de l'eau pour se soigner.
+|-
+|'''Niveau vert'''<br/>(76%-100%)
+|'''Niveau jaune'''<br/>(51-75%)
+|'''Niveau orange'''<br/>(26%-50%)
+|'''Niveau rouge'''<br/>(0%-25%)
+|-
+|Bien hydraté
+|
+|Gorge sèche
+|Mort de soif
+|}
+
+===Hygiène===
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Hygiène.gif|60px]]
+| colspan="4"| Le joueur point 1% d'Hygiène par heure.
+
+Nécessite que le joueur éxécute des [[Actions]] pour se laver pour se soigner. Cette caractéristique diminue lorsque le joueur consomme de la nourriture.
+|-
+|'''Niveau vert'''<br/>(76%-100%)
+|'''Niveau jaune'''<br/>(51-75%)
+|'''Niveau orange'''<br/>(26%-50%)
+|'''Niveau rouge'''<br/>(0%-25%)
+|-
+|Sent la rose
+|Pue un peu
+|Attire les mouches
+|Nauséabond
+|}
+
+===Santé===
+{| class="wikitable" align="center"
+|-
+| rowspan="3"  style="background:#ffffff"| [[Image:Santé.gif|60px]]
+| colspan="4"| La Santé ne diminue pas avec le temps mais diminue après un combat contre un [[Animaux|animal]] ou si son taux de Faim, Soif et/ou Hygiène est à 0%:
+*Si Hygiène est 0% : -1% de Santé toutes les deux heures.
+*Si Soif est 0% : -2% de Santé par heure.
+*Si Faim est 0% : -1% de Santé par heure.
+
+La Santé influence aussi directement sur l'[[#Attaque|Attaque]] et la [[#Défense|Défense]] du joueur. Pour 10% de santé, un bonus de +1 point d'Attaque et +1 point de Défense. Être en pleine forme rajoute donc +10 points d'Attaque et de Défense.
+|-
+|'''Niveau vert'''<br/>(76%-100%)
+|'''Niveau jaune'''<br/>(51-75%)
+|'''Niveau orange'''<br/>(26%-50%)
+|'''Niveau rouge'''<br/>(0%-25%)
+|-
+|En pleine forme
+|Légèrement blessé
+|Amoché
+|
+|}
+
+===Coma===
+À 0% de Santé, le joueur tombe dans un coma de quatre heures où aucune action n'est possible. 
+
+La durée du coma est de 4 heures. Au bout de cette durée, une nouvelle action apparaît: ''Sortir du coma''.
+[[File:sortir_coma.jpg|center]]
+
+Il existe le [[Artefacts de caractéristiques#Pet%20de%20lapin|pet de lapin]], un objet permettant la sortie du coma, mais il est rare.
+
+==Caractéristiques de chasse==
+Durant une attaque (combat) contre un [[Animaux|animal]], deux caractéristiques détermineront l'issue du combat, la défense du joueur et son attaque. Une troisième caractéristique, Chasse, influence les animaux que vous rencontrez.
+
+===Attaque===
+Représente les dégâts que le joueur peut infliger à un animal lors d'une attaque.
+
+L'Attaque peut être augmentée de 0 à 220 points. Cette caractéristique s'améliore avec:
+* Des équipements (jusqu'à +150) comme des [[Armes]], [[Vêtements]] et [[Boucliers]]
+* Les aptitudes [[Aptitudes#Secret du chasseur|Secret du chasseur]] et [[Aptitudes#Instinct prédateur|Instinct prédateur]] (jusqu'à +60).
+* La [[#Santé|Santé]] de joueur (jusqu'à +10). Pour tous 10% de SAnté le joueur gagne +1 d'Attaque.
+
+===Défense===
+Soustrait les dégats que le joueurs peut recevoir d'un animal lors d'une attaque.
+
+La Défense peut être augmentée de 0 à 211 points. Cette caractéristique s'améliore avec:
+* Des équipements (jusqu'à +201) comme des [[Vêtements]], [[Boucliers]] et [[Armes]].
+* La [[#Santé|Santé]] de joueur (jusqu'à +10). Pour tous 10% de SAnté le joueur gagne +1 de Défense.
+
+===Chasse===
+Augmente les probabilités de rencontrer un animal en faisant une action comme la chasse ou un simple déplacement. 
+
+La probabilité de Chasse peut être augmentée de 0 à 235 points. Cette caractéristique s'augemente aves certaines [[Armes]] (jusqu'à +30) et les aptitudes [[Aptitudes#Secret du chasseur|Secret du chasseur]] et [[Aptitudes#Instinct prédateur|Instinct prédateur]] (jusqu'à +60). Elle s'augemente aussi, mais de façon limité dans le temps, avec des [[Artefacts de chasse]] (jusqu'à +145).
+
+==Caractéristique du campement==
+Les joueurs peuvent établir leur [[campement]] dès le début de leur parties. Le campement a ses propres caractéristiques améliorables avec la construction d'équipement. Cependant depuis les changements de la [[650km#V2|V2]], aucune de ses caractéritisques n'influencent en quoi que ce soit le jeu.
+
+* '''Résistance aux maladies''' : Diminue les chances d'attrapper des maladies durant la nuit dans votre camps. Améliorable de 0% à 40%.
+* '''Durée du feu de camp''' : La durée d'un feu de camp une fois allumée. Un feu allumé permet un bonus temporaire de +2% sur la Résistance aux maladies.
+* '''Sécurité''' : Diminue les chances d'être attaqué durant la nuit dans votre camps. Améliorable de 0 à 70 points.
+* '''Encaissement d'inondation''' : Caractéristique obsolète. Sans niveau d'amélioration apparent.
+
+==Trivia==
+*L'icône de la Faim a changé de [[Fichier:Faim ancien.gif]] à [[Fichier:Faim.gif|60px]]
+
+[[Catégorie:Caractéristique]]
+[[Catégorie:Mécaniques de jeu]]

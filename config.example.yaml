@@ -1,0 +1,37 @@
+# 650km remake server configuration. Omitted keys keep the defaults below.
+# Values marked "# guess" are not sourced from the original game.
+
+listen: ":8650"
+db: "650km.db"
+assets: "assets"
+data: "data"
+
+admin:
+  login: "admin"
+  password: "change-me"
+
+time:
+  multiplier: 1            # >0; 2 = twice as fast
+  timezone: "Europe/Paris"
+
+energy:
+  regen: 30                # points regained every `every`
+  every: "30m"             # guess: aligned on the hour / half hour
+
+decay:                     # guess: ticks aligned on the hour / half hour
+  faim: 2
+  soif: 1
+  hygiene: 1
+
+coma:
+  duration: "4h"
+  wake_health: 20          # guess
+
+gather:
+  normal: [2, 6]           # guess
+  high: [5, 12]            # guess
+
+books:
+  find_chance: 0.03        # guess
+
+craft_energy: 5            # guess

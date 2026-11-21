@@ -1,0 +1,104 @@
+Dans 650km, le joueur peut augmenter son niveau au fur et à mesure de sa partie. Monter de niveau permet de faire évoluer les [[Aptitudes]] mais aussi de débloquer de nouveaux objets à trouver ou d'accéder à de nouvelles mécaniques de jeu, notament le [[Réveil des Anciens]].
+
+==Objectifs==
+Pour monter d'un niveau à l'autre, le joueur doit compléter de deux à six objectifs. Il y a différents types d'objectifs:
+* Atteindre un certain pourcentage d'une des [[Caractéristiques_du_joueur#Caractéristiques_vitales|caractéristiques vitales]] (Hygiène, Soif, Faim, Santé)
+* Atteindre à certain nombre d'une ressource indiquée
+* Fabriquer un certain nombre d'un équipement ou bidouille indiqué
+* Tuer un certain nombre d'un [[Animaux|animal]] indiqué
+* Objet de quête ou livre à trouver
+* Un nombre d'amis à avoir
+* S'équipper d'un objet spécifique
+
+Pour permettre aux joueurs de suivre leur évolution dans les objectifs. Les objectifs apparaissent sous forme de décompte sur la page principale.
+[[Fichier:Objectifs.jpg|center]]
+
+===Liste des objectifs par niveaux===
+Les dix premiers niveaux du jeu ont des objectifs spécifiques qui sont communs à tous les joueurs. Une fois au niveau 11, les objectifs sont aléatoires mais montent toujours en difficulté.
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!Niveau
+!Objectifs
+|-
+|'''<big>1</big>'''
+|
+*Posséder 1 campement.
+*Posséder 50 unités de fruits & légumes.
+|-
+|'''<big>2</big>'''
+|
+*Posséder 1 abri de fortune.
+*Posséder 1 récupérateur d'eau.
+*Posséder 50 unités de bois.
+*Posséder 50 unités de feuille.
+*Posséder 50 unités de pierre.
+|-
+|'''<big>3</big>'''
+|
+*Posséder 1 manuel de couture 1.
+*Posséder 1 pantalon en tissu.
+*Posséder 1 veste en tissu.
+|-
+|'''<big>4</big>'''
+|
+*Posséder 1 livre d'armes 1.
+*Posséder 25 unités de viande.
+*Etre équipé d'une fronde.
+|-
+|'''<big>5</big>'''
+|
+*Posséder 1 manuel de survie 1.
+*Posséder 10 unités de ficelle.
+*Posséder 5 unités d'hameçon.
+|-
+|'''<big>6</big>'''
+|
+*Posséder 1 livre de chasse 1.
+*Posséder 50 unités de viande.
+*Etre équipé d'un collet tranchant.
+|-
+|'''<big>7</big>'''
+|
+*Posséder 1 livret du pêcheur 1.
+*Posséder 25 unités de poisson.
+*Etre équipé d'une canne à pêche.
+|-
+|'''<big>8</big>'''
+|
+*Posséder 100 unités de coquillage.
+*Posséder 100 unités de tôle.
+*Posséder 100 unités de bois.
+*Posséder 3 amis.
+|-
+|'''<big>50</big>'''*
+|
+*Posséder 20 amis.
+*Posséder 1 toit en tôle renforcé. 
+|-
+|'''<big>99</big>'''*
+|
+* 5 chaussettes en cuir tanné
+* 5 pantalons en cuir
+* 10 haches rudimentaires
+* 8388 os
+* 13164 viandes
+* 33949 coquillages
+|-
+|'''<big>100</big>'''*
+|
+* 18 sagaies lourdes
+* 12 arcs de chasse
+* 6 arcs rudimentaires
+* les 6 objets de quête
+* 25 crocodiles
+|}
+''*:Exemples d'objectif seulement car à partir du niveau 11 les objectifs sont aléatoires''
+
+==Aptitudes==
+: Plus d'information sur les [[Aptitudes]]
+
+A chaque niveau franchit, les joueurs recoivent 6 Points Aptitude (aussi appelé Point d'Ermitage) à distribué librement parmi les aptitudes disponibles. Les aptitudes, ou compétences, sont des bonus offerts au joueur, à chaque fois que le joueur distribut ces points aptitudes sur une aptitudes les bonus de celle-ci en devient plus important.
+
+Par exemple, l'Aptitude Pêche permet d'augmente la probabilité de réussir à pêcher un Poisson. Le joueur peut distribuer jusqu'à 30 points sur une aptitude et donc augementer significativement le bonus de pêche.
+
+[[Catégorie:Mécaniques de jeu]]

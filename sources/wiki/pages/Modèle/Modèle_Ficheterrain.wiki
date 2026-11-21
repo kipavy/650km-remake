@@ -1,0 +1,46 @@
+{| class="wikitable" width="100%" 
+|-
+
+!colspan="6" style="background-color:{{{couleur|#323c3c}}}; color:{{{police|#ffffff}}}; border:none;"| [[Fichier:{{{nom|Clairière}}}.png]]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<h4 style="display:inline-block;">{{{nom|Clairière}}}</h4>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[Fichier:{{{nom|Clairière}}}.png]]
+|-
+{{#if:{{{banniere|}}}|
+{{!}} colspan="6" style="color:{{{police|#ffffff}}}; border:none;"{{!}} {{{banniere|}}}
+{{!}}-}}
+| '''Actions'''
+| colspan="5" | {{{action|}}}
+|-
+{{#if: {{{bestiaire|}}} |{{!}} '''Bestiaire'''
+{{!}} colspan="5" {{!}}{{{bestiaire|}}}
+{{!}}-}}
+
+{{#if: {{{rbase|}}} |
+{{!}} colspan="6" align="center" style="background-color:{{{couleur|#323c3c}}}; color:{{{police|#ffffff}}};"{{!}} '''Ressources'''
+{{!}}-
+{{!}} '''de Base'''
+{{!}} colspan="5" {{!}} {{{rbase|}}}
+{{!}}-}}
+{{#if: {{{rvégétales|}}} |{{!}} '''Végétales'''
+{{!}} colspan="5" {{!}}{{{rvégétales|}}}
+{{!}}-}}
+{{#if: {{{rminérales|}}} |{{!}} '''Minérales'''
+{{!}} colspan="5" {{!}}{{{rminérales|}}}
+{{!}}-}}
+! colspan="6" align="center" style="background-color:{{{couleur|#323c3c}}}; color:{{{police|#ffffff}}};"| '''Cases'''
+|-
+|align="center"| '''[[Shaolan]]'''
+|align="center"| '''[[Mokona]]'''
+|align="center"| '''[[Inaho]]'''
+|align="center"| '''[[Karaho]]'''
+|align="center"| '''[[Melanah]]'''
+|align="center"| '''[[Namoha]]'''
+|-
+|align="center"|'''{{{cShaolan|aucune}}}'''<br/>{{{cnShaolan|}}}
+|align="center"|'''{{{cMokona|aucune}}}'''<br/>{{{cnMokona|}}}
+|align="center"|'''{{{cInaho|aucune}}}'''<br/>{{{cnInaho|}}}
+|align="center"|'''{{{cKaraho|aucune}}}'''<br/>{{{cnKaraho|}}}
+|align="center"|'''{{{cMelanah|aucune}}}'''<br/>{{{cnMelanah|}}}
+|align="center"|'''{{{cNamoha|aucune}}}'''<br/>{{{cnNamoha|}}}
+|-
+|}
+
+-----

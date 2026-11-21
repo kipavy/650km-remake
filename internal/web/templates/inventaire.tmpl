@@ -1,0 +1,29 @@
+{{define "content"}}
+{{template "flash" .Flash}}
+<div id="inventaire">
+    <fieldset>
+        <legend>Équipement porté</legend>
+        {{if .Equipped}}<ul>
+            {{range .Equipped}}<li>{{.Slot}} : {{if .Image}}<img src="{{.Image}}" alt="" width="25" height="25" /> {{end}}{{.Name}}</li>
+            {{end}}
+        </ul>{{else}}<p>Rien n'est équipé.</p>{{end}}
+    </fieldset>
+    {{if or .Resources .Items}}
+    <fieldset>
+        <legend>Ressources</legend>
+        {{if .Resources}}<ul>
+            {{range .Resources}}<li>{{if .Image}}<img src="{{.Image}}" alt="" width="25" height="25" /> {{end}}{{.Name}} x{{.Qty}}{{if .Spoil}} <span class="peremption">(−{{.Spoil}} par jour)</span>{{end}}</li>
+            {{end}}
+        </ul>{{else}}<p>Aucune ressource.</p>{{end}}
+    </fieldset>
+    <fieldset>
+        <legend>Objets</legend>
+        {{if .Items}}<ul>
+            {{range .Items}}<li>{{if .Image}}<img src="{{.Image}}" alt="" width="25" height="25" /> {{end}}{{.Name}} x{{.Qty}}{{if .Equipped}} (équipé){{end}}
+                {{if .Equippable}}<form action="/jeu/inventaire.html" method="post" style="display:inline"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><button type="submit" name="equip" value="{{.ID}}">Équiper</button></form>{{end}}</li>
+            {{end}}
+        </ul>{{else}}<p>Aucun objet.</p>{{end}}
+    </fieldset>
+    {{else}}<p>Votre inventaire est vide.</p>{{end}}
+</div>
+{{end}}

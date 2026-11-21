@@ -1,0 +1,114 @@
+=ATTENTION=
+
+Il faut impérativement scinder cette page, elle devient énormissime (+36Ko juste au niveau des textes, et comme le dit très justement la notice, certains navigateurs peuvent avoir du mal avec des pages aussi grosses).
+Il faudrait une page par quête, la page classique servant d'index.
+
+
+==Question sur les armes==
+
+Bon, alors grande question du jour, comment faites-vous pour tuer les vilaines grosses bêtes des quêtes ?
+
+Quel couple d'arme/protection utilisez vous ? Les aptitudes ou le niveau du joueur peuvent-elles changer la donne ?
+[[Utilisateur:MrSoul|MrSoul]] 22 juin 2008 à 17:56 (UTC)
+
+----
+
+Salut
+
+Alors, moi j'utilise habituellement comme arme la hallebarde, car meilleur rapport coût/rendement, comme l'a si bien écrit notre ami LT-P ici même. Mais pour les dernières quêtes, j'ai pris une arme de catégorie supérieure, la hache de cérémonie en l'occurrence, car j'avais des points d'aventure pour pouvoir en prendre à Haka.
+Tout comme mon niveau actuel me permet d'être habillé de cuir tanné pour ce genre d'occasion, voire en permanence, même si du cuir simple suffit bien souvent. J'ai aussi des tenues spécifiques complètes ou partielles (gagnées lors d'events, quêtes ou concours) au cas où, mais je les garde en collector pour le moment.
+J'ai utilisé aussi une protection en bois lorsque l'arme que j'utilisais le permettait.
+Pour augmenter ton attaque, la tenue de l'élu est pas mal.
+La santé compte aussi (plus tu es proche de 100%, plus tu as de points) tout comme les points dans les 2 aptitudes de chasse bien évidemment. 
+
+De mon côté, j'ai des images à mettre ici. Je ne sais comment faire. Qui veut bien m'apprendre ? Laissez votre pseudo que je puisse vous contacter par mp sur le forum de 650km.
+
+Orq64
+
+==Problème upload images==
+
+Vu que je ne vais jamais sur le forum pour cause de total dégout de la modération (pourtant je suis un gros utilisateur de forum), je vais te répondre ici, tu n'auras qu'à effacer quand tu auras compris.
+
+Pour copier une image, c'est très simple, pour faire bien, sur 650km, fait un clic droit sur l'image, puis propriété, ensuite, copie le texte alternatif, par exemple "Ramasser des amanites phalloïdes".
+Ensuite, ferme cette petite fenêtre puis clique droit sur l'image et enregistrer l'image sous, puis tu colle le texte alternatif avant le .png (si il n'est pas masqué) pour avoir comme dans l'exemple "Ramasser des amanites phalloïdes.png".
+Tu auras donc le fichier sur ton disque dur, rien de bien compliqué.
+
+Ensuite, sur wikia, dans le menu de gauche, tu as un lien "Importer un fichier".
+Sur cette page, tu clique sur le bouton "Parcourir...", tu choisir le fichier image que tu as sauvegardé sur ton disque.
+"Nom sous lequel le fichier sera enregistré:" wikia aura mis le nom de fichier en remplaçant automatiquement les espaces par des _.
+Tu copie ce nom de fichier puis tu le colle dans Description et enfin, tu remplace les _ par des espace et tu vire le .png : "Ramasser_des_amanites_phalloïdes.png" par "Ramasser des amanites phalloïdes".
+Enfin, tu clique sur le bouton "Importer le fichier".
+Le fichier est désormais chez Wikia.
+
+Pour placer une image dans une page, rien de plus simple, il faut utiliser cette balise :
+
+ [Image:Ramasser_des_amanites_phalloïdes.png] (il faut doubler les crochets pour que ça marche)
+[[Utilisateur:MrSoul|MrSoul]] 22 juin 2008 à 17:56 (UTC)
+
+----
+
+Merci à toi. Ca marche. Je viens de mettre les bottes de l'élu (pour essayer), je continue tout à l'heure après le match de foot.
+
+Orq64
+
+==Problème cristaux==
+
+Tsss, vraiment trop naz, je ne peux pas faire cette quête, je n'ai pas de cristaux bleu, et pourtant, j'ai parcouru 300 salles, mais pas de hache de cérémonie pour le troc... Grrrr ! [[Utilisateur:MrSoul|MrSoul]] 11 juillet 2008 à 16:12 (UTC)
+
+:Mon cher MrSoul, j'étais dans le même cas que toi jusqu'à ce que je m'aperçoive qu'on peut trouver des cristaux sur les sites de crash. J'en ai déjà trouvé 2 en 10 clics.
+
+::Alors là, merci, vous êtes trop aimable, j'y fonce ! [[Utilisateur:MrSoul|MrSoul]] 12 juillet 2008 à 15:34 (UTC)
+::C'est finalement plus difficile qu'il n'y parrait, ça fait une semaine et je n'en ai trouvé que 4, il m'en manque plus qu'un pour casser ce $*)_€ cristal ! [[Utilisateur:MrSoul|MrSoul]] 17 juillet 2008 à 15:30 (UTC)
+
+Toujours sais comment en avoir en quantité(100) ? car ce qu'il y a dans le fortin m'interesse franchement ! et avec les crash j'en ai que 22 ! Il y a une date limite à cette derniere ?
+:De mémoire, en cassant la tête à Dino, dans les ruines. Il en donne 50 ou 100. [[Utilisateur:LT-P|LT-P]] 28 juillet 2008 à 14:04 (UTC)
+c'est exactement ça, si tu tue le dino tu récupères 50 cristaux luminescents!
+
+Et ou se trouve le dino dans les ruines ? (et la porte ? je l'ai trouvée, mais ct pile la seule fois ou je ne notais pas mon chemin...)
+
+== Problème sur la quête du pirate ==
+
+Je suis bloqué au moment où il faut creuser la terre bleue au volcan de Mokona.
+
+*je suis bien en B7 (le pic),
+*j'ai 10 pelles rudimentaires
+*j'ai 100 énergies
+*j'ai le message de Rackham et le message du grimoire de Rackham
+
+Mon problème est que je ne vois pas l'action « creuser la terre bleue ». J'ai raté une étape ? [[Utilisateur:LT-P|LT-P]] 18 juillet 2008 à 14:29 (UTC)
+:Bon, j'ai trouvé : il faut en fait aussi s'équiper d'un sabre de pirate pour voir l'action « creuser la terre bleue » [[Utilisateur:LT-P|LT-P]] 18 juillet 2008 à 14:32 (UTC)
+::Il faut l'avoir pour toutes les actions de la quêtes, même pour présenter l'idole.
+
+=Fond du fortin=
+Je présume que cette action n'est disponible qu'après avoir visité toutes les salles (relou cette histoire de cristaux) ?
+Si c'est le cas, il faudrait le préciser ;)
+:C'est bien le cas; l'info est ajoutée [[Utilisateur:LT-P|LT-P]] 21 juillet 2008 à 16:40 (UTC)
+
+== Rubis du pirate ==
+
+Je galère sec pour trouver une tenue de pirate (veste + pantalon) afin d'avoir le rubis du pirate sur l'épave. En dehors des ruines, ça se trouve où ? [[Utilisateur:LT-P|LT-P]] 21 juillet 2008 à 16:42 (UTC)
+:Malheureusement, certains artéfacts ne se trouve que dans les ruines, c'est le cas de la tenu et des armes pirate, de conquistador ou autre arme de cérémonie (rhaa,  moi je cherche la hache !) [[Utilisateur:MrSoul|MrSoul]] 21 juillet 2008 à 16:49 (UTC)
+::800 points d'aventure chez Haka, il me semble, non ? [[Utilisateur:LT-P|LT-P]] 21 juillet 2008 à 17:44 (UTC)
+:::Pense tu... Ils l'ont viré pour la quête et je ne crois pas que ce soit à nouveau dispo. [[Utilisateur:MrSoul|MrSoul]] 21 juillet 2008 à 18:42 (UTC)
+
+==Quete pirate, requin blanc==
+
+Bonjour, j'ai utiliser mes dernier équipement de l'élu pour essayé de tué le requin blanc, j'ai pu de pierre d'affutage pour mon sabre de pirate, et jai que de l'équipement de base...que me conseillé vous pour le tué, car je voit que la récompense du fortin est énormisime ! merci d'avance !
+
+Equipe toi avec ce qui se fait de mieux niveau protection.
+Ensuite, équipe toi avec un artéfacte de chasse (le plus puissant de préférence), d'après mes essaie, je crois que ça influance ta force (à vérifier, mais autant mettre le plus de chances de ton coté).
+Équipe toi avec de gros vêtements qui te protèges bien... et ensuite, tout dépend de ton niveau en chasse.
+Pour une fois, je trouve que cet animal n'est pas trop difficile à battre, donc tu ne devrais pas avoir trop de problème.
+
+== Quête de l'ocarina ==
+
+ J-V-V-V-V-V-R-R-V-V-V-V-V-R-R-V-V-V-V-V-R-R-B-V-J-R-R-R-R-B
+
+On récupère le magnifique bouclier des Anciens.
+
+==Mon rêve était trop beau==
+
+* Mokona (B-8) : 1 pierre ponce ;
+* Karaho (C-8) : 1 sève de cactus ;
+* Inaho (I-9) : 1 énormes fémurs creux ;
+* Shaolan (B-7) : 150 algues gluantes.

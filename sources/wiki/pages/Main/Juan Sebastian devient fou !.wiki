@@ -1,0 +1,50 @@
+'''Juan Sebastian devient fou !''' est une des quêtes proposés aux joueurs dans [[650km]]. Il s'agit d'une des quêtes évènements signifiants qu'elle était disponible aux joueurs que pendant une certaine période de temps.
+
+==Indices==
+Message d'annoncement:
+ Bonjour à tous les survivants,
+ Une nouvelle quête est disponible aujourd’hui sur 650km.com.
+ Elle est destinée aux hauts niveaux (ou à partir du niveau 20 et bien équipé).
+ Nous vous laissons découvrir l’aventure par vous-même, et sachez que l’objet que vous récupèrerez à la fin de la quête vous apportera quelque chose de complètement inédit et qui vous sera très utile dans quelques jours !
+ Petit indice : l’aventure commence au rocher pourpre.
+ Amusez vous bien !
+ L’équipe 650km
+
+Lorsque la quête devient disponible, ces messages apparaissent sur la page de jeu.
+*''Tous les vieux aventuriers vont sur Namoha ? Pourquoi faire ?''
+*''J'ai vu des blessés graves dans les marais...''
+
+==Solution==
+{|class="article-table" border="0" cellpadding="1" cellspacing="1"
+|[[Image:Ramasser_le_bras_squelettique.gif]]<br/>[[Image:Parchemin_brillant.png]]
+|Se rendre sur le {{terrain|Rocher pourpre}} à à [[Namoha]] (D7). Une fois là, faire la nouvelle action "Ramasser le bras squelettique". Avec cette action vous récupérez le parchemin brillant.
+|-
+|[[Image:Fouiller_dans_le_marais.gif]]<br/>[[Image:Cage_de_lanterne.gif]]
+|Effectuer l'action Fouiller dans le marais dans une {{terrain|Marais}} pour obtenir la Cage de lanterne
+|-
+|[[Image:Chasser_un_animal_bizarre.gif]]
+|Effectuer l'action Chasser un animal bizarre pour affronter des [[Animaux évènement]], attention, un bon équipement est conseillé.
+|-
+|[[Image:Crocodile_cornu.gif]]<br/>[[image:59053241-1-.gif]]
+|Continuer de Chasser un animal bizarre jusqu'à rencontrer un Crocodile cornu. Une fois vaincu, il donnera une Anneau de maintien.
+|-
+|[[image:2855719-1-.gif]]
+|Se rendre sur la {{terrain|Pirogue de Haka}} pour échanger le Miroir réfléchissant contre 500 points aventure.
+|-
+|[[image:63205663-1-.gif]]
+|Retourner sur le {{terrain|Rocher pourpre}}, faites la nouvelle action Fouiller pour récupérer le Porte flamme.
+|-
+|[[image:Lampe_éternelle.gif]]
+|Fabriquer la Lanterne éternelle (1 [[Image:Cage_de_lanterne.gif|30px]], 1 [[image:59053241-1-.gif|30px]], 1 [[image:2855719-1-.gif|30px]], 1 [[image:63205663-1-.gif|30px]])
+|}
+
+==Récompenses==
+[[image:Lampe_éternelle.gif|center]]
+Vous obtenez la Lanterne éternelle qui servivra plus tard dans les ruines pour trouver le Dinosaure.
+
+==Exclusivité==
+===Bestiaire===
+Avec la nouvelle action '''Chasser des animaux bizarres''', vous rencontrerez ces animaux exclusifs:
+{{Animal|Araignée à 20 pattes|Animaux évènement}}  {{Animal|Oie avec des dents|Animaux évènement}}  {{Animal|Renard cyclope|Animaux évènement}}  {{Animal|Nasique bleu|Animaux évènement}}  {{Animal|Crocodile cornu|Animaux évènement}}
+
+[[Catégorie:Quêtes]]

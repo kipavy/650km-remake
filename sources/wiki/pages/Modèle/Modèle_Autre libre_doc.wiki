@@ -1,0 +1,5 @@
+;Description
+:Ce modèle est utilisé pour marquer les images sous une licence libre non couverte par les autres modèles de licence d'image.
+;Syntaxe
+:Saisissez <code>{{m|autre libre}}</code> sur la page d'information de l'image.
+<noinclude>[[Catégorie:Documentation de modèle|{{PAGENAME}}]]</noinclude>

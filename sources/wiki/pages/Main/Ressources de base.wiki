@@ -1,0 +1,94 @@
+Ces ressources, surnommées Ressources de Base, sont généralement trouvables en les ramassant sur différents [[terrains]] où peut se gagner suite à des actions comme la chasse.
+
+==Permanents==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Location
+|-
+|[[Image:45343258.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Bois</h3>
+Tout simplement du bois, des morceaux de tronc, des brindilles, des branches et des écorces.
+|{{terrain|Jungle}} {{terrain|Vieille épave}} {{terrain|Épave pirate}} {{terrain|Lisière}}
+|-
+|[[Image:Feuille.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Feuille</h3>
+Des feuilles de toutes les tailles, des lianes plus ou moins résistantes, bref des végétaux.
+|{{terrain|Jungle}} {{terrain|Colline}} {{terrain|Clairière}}
+|-
+|[[Image:30395615.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Os</h3>
+Récupéré sur des cadavres d'animaux, l'os devient une matière première pour un survivant perdu sur une île.
+|{{terrain|Jungle}} {{terrain|Cimetière}}
+|-
+|[[Image:Pierre.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Pierre</h3>
+Des gros cailloux aux petits galets, de la bonne pierre bien dure.
+|{{terrain|Montagne}} {{terrain|Cratère}} {{terrain|Colline}} {{terrain|Plage}} {{terrain|Ruine}}
+|-
+|[[Image:64952438.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Silex</h3>
+Déjà utilisés par nos ancêtres, ils sont tranchants et pas très faciles à manier.
+|{{terrain|Montagne}} {{terrain|Colline}} {{terrain|Volcan}}
+|-
+|[[Image:58576106.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Tissu</h3>
+Du tissu de différentes natures et qualités, il reste tout de même assez fin et fragile.
+|{{terrain|Crash}} {{terrain|Épave pirate}} {{terrain|Vieille épave}}
+|-
+|[[Image:Tôle.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Tôle</h3>
+Récupérée sur toute partie métallique qu'un survivant peut trouver, un avion par exemple.
+|{{terrain|Crash}}
+|}
+
+==Consommables==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Caractéristique
+!Location
+|-
+|[[Image:Coquillage.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Coquillage</h3>
+Fruits de mer, coquillages et crustacés.
+| 
+*10 unités perdues par jour
+*Faim : +1%
+*Hygiène : -1%
+|{{terrain|Plage}} {{terrain|Barrière de corail}}
+|-
+|[[Image:71125274.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Fruits et légumes</h3>
+Des tubercules, des baies, des fruits.
+| 
+*5 unités perdues par jour
+*Faim : +1%
+*Soif : +1%
+|{{terrain|Lisière}} {{terrain|Jungle}} {{terrain|Colline}} {{terrain|Clairière}}
+|-
+|[[Image:Poisson.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Poisson</h3>
+Des poissons de toute taille, tout simplement.
+| 
+*2 unités perdues par jour
+*Faim : +2%
+*Santé : +1%
+*Hygiène: -1%
+|{{terrain|Plage}} {{terrain|Lagon}} {{terrain|Vieille épave}} {{terrain|Épave pirate}}
+|-
+|[[Image:Viande.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Viande</h3>
+De la viande récupérée sur des animaux.
+| 
+*2 unités perdues par jour
+*Faim : +5%
+*Santé : +2%
+*Hygiène: -2%
+|{{terrain|Montagne}}
+|}
+
+==Liens externes==
+*[https://web.archive.org/web/20100110085057/http://forum.650km.com/index.php?topic=44762.0 Forum: Les Ressources] (archive) 
+
+[[Catégorie:Ressources]]

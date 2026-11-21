@@ -1,0 +1,33 @@
+;Description
+:Ce modèle est utilisé pour insérer des descriptions sur les pages de modèle.
+;Syntaxe
+:Saisissez <code><nowiki><noinclude></nowiki>{{m|documentation}}<nowiki></noinclude></nowiki></code> à la fin de la page du modèle.
+
+==Utilisation générale==
+===Sur la page du modèle===
+<pre>
+Code du modèle<includeonly>Toute catégorie à insérer dans les pages par le biais du modèle</includeonly><noinclude>
+{{documentation}}</noinclude>
+</pre>
+
+À noter que, en fonction du modèle, vous pouvez avoir besoin d'ajouter un clear ou finir un tableau/div avant que <code><nowiki>{{documentation}}</nowiki></code> soit inséré (dans les balises noinclude).
+
+Le saut de ligne est aussi utile comme il aide à éviter que la documentation du modèle chevauche le code au-dessus.
+
+===Sur la page Modèle/doc page===
+<pre>
+;Description
+:Ce modèle est utilisé pour faire ceci.
+;Syntaxe
+:Saisissez <code>{{m|nomdumodèle}}</code> quelque part.
+;Exemple d'utilisation
+:<code><nowiki>{{nomdumodèle|truc}}</nowiki></code> donne...
+:{{nomdumodèle|truc}}
+
+<includeonly>N'importe quelle catégorie pour le modèle lui-même</includeonly><noinclude>[[Catégorie:Documentation de modèle|{{PAGENAME}}]]</noinclude>
+</pre>
+
+Utilisez n'importe quelle ou toutes les sections ci-dessus. Vous pouvez aussi vouloir ajouter une section « Voir aussi » ainsi que d'autres à titre d'information.
+
+À noter que l'exemple ci-dessus utilise aussi les modèles [[Modèle:M]] et [[Modèle:M/piece]].
+<noinclude>[[Catégorie:Documentation de modèle|{{PAGENAME}}]]</noinclude>

@@ -1,0 +1,2 @@
+- {id: manuel_de_survie_1, name: Manuel de survie 1, image: manuel.png, category: book, book_level: 1, source: retro}
+- {id: ficelle, name: Ficelle, image: ficelle.png, category: bidouille, source: retro}

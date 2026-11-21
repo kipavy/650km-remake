@@ -1,0 +1,18 @@
+- id: plage
+  name: Plage
+  color: "#e8d9a0"
+  banner: plage.png
+  image: Plage.png
+  marine: false
+  camp_allowed: true
+  actions: [ramasser_des_feuilles, se_deplacer]
+  animals: [crabe]
+  source: retro
+- id: lagon
+  name: Lagon
+  color: "#3a9fd8"
+  banner: lagon.png
+  image: Lagon.png
+  marine: true
+  actions: [se_deplacer]
+  source: retro

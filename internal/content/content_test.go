@@ -1,0 +1,214 @@
+package content
+
+import (
+	"io/fs"
+	"os"
+	"path/filepath"
+	"strings"
+	"testing"
+)
+
+func loadMini(t *testing.T) *Content {
+	t.Helper()
+	c, err := Load("testdata/mini")
+	if err != nil {
+		t.Fatalf("Load: %v", err)
+	}
+	return c
+}
+
+func mustContain(t *testing.T, err error, subs ...string) {
+	t.Helper()
+	if err == nil {
+		t.Fatalf("expected an error containing %v, got nil", subs)
+	}
+	for _, s := range subs {
+		if !strings.Contains(err.Error(), s) {
+			t.Errorf("error %q does not contain %q", err, s)
+		}
+	}
+}
+
+func TestLoadMini(t *testing.T) {
+	c := loadMini(t)
+	if len(c.Islands["test"].Grid) != 9 {
+		t.Fatal("grid is not 9 rows")
+	}
+	if c.Resources["fruits_et_legumes"].Eat[Faim] != 1 || c.Islands["test"].Special["D4"] != "lagon" {
+		t.Fatalf("unexpected content: %+v", c.Resources["fruits_et_legumes"])
+	}
+	if len(c.Levels) != 2 || len(c.Recipes) != 1 || len(c.Aptitudes) != 2 {
+		t.Fatal("missing levels, recipes or aptitudes")
+	}
+}
+
+func TestLoadMissingFile(t *testing.T) {
+	_, err := Load(t.TempDir())
+	mustContain(t, err, "resources.yaml")
+}
+
+func TestValidateUnknownRef(t *testing.T) {
+	c := loadMini(t)
+	c.Recipes[0].Needs = map[string]int{"inexistant": 1}
+	mustContain(t, c.Validate(), "recipes.yaml", "inexistant")
+}
+
+func TestValidateSourceRequired(t *testing.T) {
+	c := loadMini(t)
+	r := c.Resources["bois"]
+	r.Source = ""
+	c.Resources["bois"] = r
+	mustContain(t, c.Validate(), "resources.yaml: bois:", "source")
+}
+
+func TestValidateGridTerrain(t *testing.T) {
+	c := loadMini(t)
+	is := c.Islands["test"]
+	is.Grid[1][6] = "x"
+	c.Islands["test"] = is
+	mustContain(t, c.Validate(), `islands/test.yaml: test B7: unknown terrain "x"`)
+}
+
+func TestValidateOtherRules(t *testing.T) {
+	c := loadMini(t)
+	a := c.Actions["ramasser_des_feuilles"]
+	a.Energy = 101
+	a.Min, a.Max = 5, 1
+	a.Yields = "nope"
+	c.Actions[a.ID] = a
+	tr := c.Terrains["plage"]
+	tr.Actions = []string{"ghost"}
+	c.Terrains["plage"] = tr
+	is := c.Islands["test"]
+	is.Start = false
+	is.Special = map[string]string{"Z9": "plage"}
+	c.Islands["test"] = is
+	c.Levels[0].Objectives[0].Target = "nope2"
+	err := c.Validate()
+	mustContain(t, err, "energy", "min", `"nope"`, `"ghost"`, "start", "Z9", `"nope2"`)
+}
+
+func copyMini(t *testing.T) string {
+	t.Helper()
+	dir := t.TempDir()
+	err := filepath.WalkDir("testdata/mini", func(p string, d fs.DirEntry, err error) error {
+		if err != nil {
+			return err
+		}
+		rel, _ := filepath.Rel("testdata/mini", p)
+		if d.IsDir() {
+			return os.MkdirAll(filepath.Join(dir, rel), 0o755)
+		}
+		b, err := os.ReadFile(p)
+		if err != nil {
+			return err
+		}
+		return os.WriteFile(filepath.Join(dir, rel), b, 0o644)
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	return dir
+}
+
+func appendFile(t *testing.T, path, s string) {
+	t.Helper()
+	f, err := os.OpenFile(path, os.O_APPEND|os.O_WRONLY, 0o644)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer f.Close()
+	if _, err := f.WriteString(s); err != nil {
+		t.Fatal(err)
+	}
+}
+
+func TestLoadDuplicateID(t *testing.T) {
+	dir := copyMini(t)
+	appendFile(t, filepath.Join(dir, "resources.yaml"), "- {id: bois, name: Bois2, source: retro}\n")
+	b, _ := os.ReadFile(filepath.Join(dir, "islands", "test.yaml"))
+	if err := os.WriteFile(filepath.Join(dir, "islands", "copy.yaml"), b, 0o644); err != nil {
+		t.Fatal(err)
+	}
+	_, err := Load(dir)
+	mustContain(t, err, "resources.yaml: bois: duplicate id", "islands/test.yaml: test: duplicate id")
+}
+
+func TestLoadEmptyID(t *testing.T) {
+	dir := copyMini(t)
+	appendFile(t, filepath.Join(dir, "actions.yaml"), "- {name: Sans id, kind: move, source: retro}\n")
+	if err := os.WriteFile(filepath.Join(dir, "islands", "noid.yaml"), []byte("name: x\nsource: guess\n"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	_, err := Load(dir)
+	mustContain(t, err, "actions.yaml: #2: empty id", "islands/noid.yaml: #0: empty id")
+}
+
+func TestLoadUnknownKey(t *testing.T) {
+	dir := copyMini(t)
+	appendFile(t, filepath.Join(dir, "actions.yaml"), "- {id: typo, name: Typo, kind: move, requries: bois, source: retro}\n")
+	_, err := Load(dir)
+	mustContain(t, err, "actions.yaml", "requries")
+
+	dir = copyMini(t)
+	appendFile(t, filepath.Join(dir, "islands", "test.yaml"), "camp_alowed: true\n")
+	_, err = Load(dir)
+	mustContain(t, err, "islands/test.yaml", "camp_alowed")
+}
+
+func TestStartPos(t *testing.T) {
+	c := loadMini(t)
+	island, row, col, err := c.StartPos()
+	if err != nil || island != "test" || CellLabel(row, col) != "B2" {
+		t.Fatalf("StartPos = %s %s, %v", island, CellLabel(row, col), err)
+	}
+	is := c.Islands["test"]
+	is.Special = map[string]string{"B2": "lagon"}
+	c.Islands["test"] = is
+	if _, row, col, _ := c.StartPos(); CellLabel(row, col) != "B3" {
+		t.Errorf("special override ignored: %s", CellLabel(row, col))
+	}
+}
+
+func TestValidateStartCell(t *testing.T) {
+	c := loadMini(t)
+	tr := c.Terrains["plage"]
+	tr.CampAllowed = false
+	c.Terrains["plage"] = tr
+	if _, _, _, err := c.StartPos(); err == nil {
+		t.Fatal("StartPos: expected an error")
+	}
+	mustContain(t, c.Validate(), "test", "camp")
+}
+
+func TestLoadMiniMapAndTiles(t *testing.T) {
+	c := loadMini(t)
+	is := c.Islands["test"]
+	want := MapGrid{X: 20, Y: 20, Cell: 53.33, Width: 500, Height: 525}
+	if is.MapImage != "Carte_shaolan.jpg" || is.MapGrid != want {
+		t.Errorf("map %q %+v, want Carte_shaolan.jpg %+v", is.MapImage, is.MapGrid, want)
+	}
+	if c.Terrains["plage"].Image != "Plage.png" {
+		t.Errorf("plage image %q", c.Terrains["plage"].Image)
+	}
+}
+
+func TestValidateMapGrid(t *testing.T) {
+	cases := []struct {
+		image string
+		grid  MapGrid
+		want  string
+	}{
+		{"Carte.jpg", MapGrid{}, "map_grid"},
+		{"Carte.jpg", MapGrid{X: 20, Y: 20, Cell: 60, Width: 500, Height: 525}, "outside"},
+		{"Carte.jpg", MapGrid{X: -1, Y: 20, Cell: 50, Width: 500, Height: 525}, "outside"},
+		{"", MapGrid{X: 20, Y: 20, Cell: 50, Width: 500, Height: 525}, "map_image"},
+	}
+	for _, tc := range cases {
+		c := loadMini(t)
+		is := c.Islands["test"]
+		is.MapImage, is.MapGrid = tc.image, tc.grid
+		c.Islands["test"] = is
+		mustContain(t, c.Validate(), "islands/test.yaml", tc.want)
+	}
+}

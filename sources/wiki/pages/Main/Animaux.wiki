@@ -1,0 +1,829 @@
+Durant sa partie le joueur va rencontrer des animaux, chaque rencontre se déroule en combat où si le joueur gagne, l'animal est vaincu et offre des ressources (majoritaiment de la Viande) au joueur.
+
+Il y a plusieurs façon de rencontrer des animaux:
+* Avec l'action Chasser
+* Avec l'utilisation d'appât
+* En se déplaçant (seulement si le joueur est au au-dessus du niveau 11)
+* En effectuant une action (seulement si le joueur est au au-dessus du niveau 11) comme prendre les oeufs dans un nid d'[[#Aigle|aigles]].
+
+Un joueur peut chasser un spécific type d'animal en le cherchant dans un terrain où il se trouve.
+
+Certains animaux apparaissent que si le joueur a atteint un certain niveau (même durant une action Chasse). Par exemple, un [[#Grizzly|Grizzly]] ne peut pas apparaître lors d'une action chasse avant le niveau 30.
+__NOTOC__
+==Index==
+===Animaux communs===
+{{animal|Aigle}}
+ {{animal|Araignée Matoutou}} {{animal|Belette}} {{animal|Bélier}}  {{animal|Castor}} {{animal|Cerf}} {{animal|Chèvre}} {{animal|Chien Sauvage}} {{animal|Cochon Sauvage}} {{animal|Crabe}} {{animal|Crocodile}} 
+  {{animal|Fourmilier}}
+ {{animal|Grizzly}}  {{animal|Lapin}}
+{{animal|Lièvre}} {{animal|Lion}} {{animal|Loup}} {{animal|Lynx}} {{animal|Moustique Tigre}} {{animal|Nasique}}  
+{{animal|Oie}}  
+
+ {{animal|Ours Brun}} {{animal|Panthère Noire}} {{animal|Petite Araignée}} {{animal|Pélican}} {{animal|Pigeon}} {{animal|Python}}
+  {{animal|Renard}} {{animal|Serpent Naja}} {{animal|Tatou}} {{animal|Termites Carnivores}}  {{animal|Tigre}}
+ {{animal|Varan Venimeux}}         
+
+===Animaux marins===
+Ces animaux trouvent dans les terrains aquatiques ou semi-aquatiques et se chassent en utilisant l'action ''Chasser un animal marin''.
+{{animal|Bélouga}} {{animal|Calamar Géant}} {{animal|Épaulard}} {{animal|Espadon}} {{animal|Fugu}} {{animal|Narval}} {{animal|Poisson Torpille}} {{animal|Requin Bleu}} {{animal|Requin Marteau}} {{animal|Requin Scie}} {{animal|Thon}} 
+
+===Animaux spéciaux===
+Ces animaux sont rares mais ne correspondent pas à un évènement, il est possible de les rencontrer en tout temps.
+{{animal|Ours Blanc}} {{animal|Renard Argenté}} {{animal|Tatou Argenté}}
+
+==Animaux communs==
+{{ficheanimal
+|nom=Aigle
+|niveau=2
+|donne=2 {{objet|Viande|Ressources de base}}
+|minattaque=7
+|maxattaque=22
+|minvie=5
+|maxvie=15
+|chasselieu1=Clairière
+|chasselieu2=Montagne
+|appat=Appât de viande fine
+|appatlieu1=Clairière
+|appatlieu2=Volcan
+|appatlieu3=Montagne
+|note=Possibilité d'attaque avec l'action Ramasser des œufs en montagne.
+}}
+
+{{ficheanimal
+|nom=Araignée Matoutou
+|niveau=1
+|donne=1 {{objet|Viande|Ressources de base}}
+|minattaque=5
+|maxattaque=14
+|minvie=10
+|maxvie=30
+|chasselieu1=Jungle
+|chasselieu2=Lisière
+|appat=Appât d'insectes
+|appatlieu1=Ruine
+|appatlieu2=Jungle
+|appatlieu3=Lisière
+|note=
+}}
+
+{{ficheanimal
+|nom=Belette
+|niveau=1
+|donne=1 {{objet|Viande|Ressources de base}}
+|minattaque=0
+|maxattaque=1
+|minvie=7
+|maxvie=22
+|chasselieu1=Lisière
+|chasselieu2=Plaine
+|appat=Appât de légumes
+|appatlieu1=Site de crash
+|appatlieu2=Lisière
+|appatlieu3=Plaine
+}}
+
+{{ficheanimal
+|nom=Bélier
+|niveau=5
+|donne=7 {{objet|Viande|Ressources de base}}, 2 {{objet|Os|Ressources de base}}
+|minattaque=7
+|maxattaque=22
+|minvie=7
+|maxvie=22
+|chasselieu1=Montagne
+|chasselieu2=Colline
+|appat=Appât d'herbe
+|appatlieu1=Montagne
+|appatlieu2=Cratère
+|appatlieu3=Colline
+|note=Donne +1 {{objet|Graisse animale|Matières premières}} durant des évènements
+}}
+
+{{ficheanimal
+|nom=Castor
+|niveau=1
+|donne=2 {{objet|Viande|Ressources de base}}
+|minattaque=1
+|maxattaque=3
+|minvie=7
+|maxvie=22
+|chasselieu1=Lisière
+|chasselieu2=Îlot
+|appat=Appât de légumes
+|appatlieu1=Source
+|appatlieu2=Îlot
+|appatlieu3=Lisière
+|note=
+}}
+
+{{ficheanimal
+|nom=Cerf
+|niveau=20
+|donne=50 {{objet|Viande|Ressources de base}}, 10 {{objet|Os|Ressources de base}}
+|minattaque=10
+|maxattaque=30
+|minvie=40
+|maxvie=120
+|chasselieu1=Lisière
+|chasselieu2=Clairière
+|appat=Appât d'herbe
+|appatlieu1=Lisière
+|appatlieu2=Clairière
+|note=Donne +5 {{objet|Graisse animale|Matières premières}} durant des évènements
+}}
+
+{{ficheanimal
+|nom=Chèvre
+|niveau=5
+|donne=7 {{objet|Viande|Ressources de base}}, 2 {{objet|Os|Ressources de base}}
+|minattaque=10
+|maxattaque=30
+|minvie=40
+|maxvie=120
+|chasselieu1=Clairière
+|chasselieu2=Colline
+|appat=Appât d'herbe
+|appatlieu1=Site de crash
+|appatlieu2=Clairière
+|appatlieu3=Colline
+}}
+
+{{ficheanimal
+|nom=Chien Sauvage
+|niveau=10
+|donne=5 {{objet|Viande|Ressources de base}}
+|minattaque=10
+|maxattaque=30
+|minvie=7
+|maxvie=22
+|chasselieu1=Lisière
+|chasselieu2=îlot
+|appat=Appât bouilli
+|appatlieu1=Plage
+|appatlieu2=îlot
+|appatlieu3=Lisière
+}}
+
+{{ficheanimal
+|nom=Cochon Sauvage
+|niveau=10
+|donne=10 {{objet|Viande|Ressources de base}}, 5 {{objet|Os|Ressources de base}}
+|minattaque=7
+|maxattaque=22
+|minvie=10
+|maxvie=30
+|chasselieu1=Colline
+|chasselieu2=Montagne
+|chasselieu3=Lisière
+|appat=Appât bouilli
+|appatlieu1=Colline
+|appatlieu2=Montagne
+|appatlieu3=Lisière
+|note=Donne +3 {{objet|Graisse animale|Matières premières}} durant des évènements
+}}
+
+{{ficheanimal
+|nom=Crabe
+|niveau=1
+|donne=5 {{objet|Coquillage|Ressources de base}}
+|minattaque=1
+|maxattaque=3
+|minvie=3
+|maxvie=7
+|chasselieu1=Vieille épave
+|chasselieu2=Épave pirate
+|chasselieu3=îlot
+|appat=Appât de crustacés
+|appatlieu1=Plage
+|appatlieu2=îlot
+|appatlieu3=Vieille épave
+|appatlieu4=Épave pirate
+}}
+
+{{ficheanimal
+|nom=Crocodile
+|niveau=45
+|donne=20 {{objet|Viande|Ressources de base}}, 5 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=25
+|maxattaque=75
+|minvie=40
+|maxvie=120
+|chasselieu1=Jungle
+|chasselieu2=Lagon
+|chasselieu3=Marais
+|chasselieu4=Temple
+|chasselieu5=Grotte
+|chasselieu6=Îlot
+|appat=Appât pour carnassiers
+|appatlieu1=Source
+|appatlieu2=Marais
+|appatlieu3=Îlot
+|appatlieu4=Jungle
+|appatlieu5=Lagon
+|appatlieu6=Grotte
+}}
+
+{{ficheanimal
+|nom=Fourmilier
+|niveau=11
+|donne=7 {{objet|Viande|Ressources de base}}, 5 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=0
+|maxattaque=2
+|minvie=25
+|maxvie=75
+|chasselieu1=Plaine
+|chasselieu2=Jungle
+|chasselieu3=Marais
+|chasselieu4=Temple
+|appat=Appât d'insectes
+|appatlieu1=Plaine
+|appatlieu2=Site de crash
+|appatlieu3=Jungle
+|appatlieu4=Marais
+}}
+
+{{ficheanimal
+|nom=Grizzly
+|niveau=50
+|donne=40 {{objet|Viande|Ressources de base}}, 20 {{objet|Os|Ressources de base}}, 2 {{objet|Pièce de cuir|Matières premières}}, 30 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=40
+|maxattaque=120
+|minvie=45
+|maxvie=135
+|chasselieu1=Grotte
+|chasselieu2=Montagne
+|appat=Appât pour grands carnassiers
+|appatlieu1=Grotte
+|appatlieu2=Montagne
+|appatlieu3=Ruine
+|note=Possibilité d'attaque avec l'action Ramasser des ressources dans les ruines.<br/>Donne +5 {{objet|Graisse animale|Matières premières}} durant des évènements
+}}
+
+{{ficheanimal
+|nom=Lapin
+|niveau=1
+|donne=5 {{objet|Viande|Ressources de base}}
+|minattaque=0
+|maxattaque=1
+|minvie=5
+|maxvie=15
+|chasselieu1=Clairière
+|chasselieu2=Plaine
+|appat=Appât de légumes
+|appatlieu1=Clairière
+|appatlieu2=Plaine
+|note=Donne +1 {{objet|Pet de lapin|Pet de lapin}} durant des évènements
+}}
+
+{{ficheanimal
+|nom=Lièvre
+|niveau=1
+|donne=2 {{objet|Viande|Ressources de base}}
+|minattaque=0
+|maxattaque=1
+|minvie=5
+|maxvie=15
+|chasselieu1=Clairière
+|chasselieu2=Plaine
+|appat=Appât de légumes
+|appatlieu1=Clairière
+|appatlieu2=Plaine
+}}
+
+{{ficheanimal
+|nom=Lion
+|niveau=30
+|donne=20 {{objet|Viande|Ressources de base}}, 7 {{objet|Os|Ressources de base}}, 15 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=20
+|maxattaque=60
+|minvie=25
+|maxvie=75
+|chasselieu1=Désert
+|chasselieu2=Plaine
+|chasselieu3=Jungle
+|appat=Appât de viandes puantes
+|appatlieu1=Désert
+|appatlieu2=Plaine
+|appatlieu3=Jungle
+|note=Donne +2 {{objet|Graisse animale|Matières premières}} durant des évènements
+}}
+
+{{ficheanimal
+|nom=Loup
+|niveau=25
+|donne=15 {{objet|Viande|Ressources de base}}, 3 {{objet|Os|Ressources de base}}, 10 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=15
+|maxattaque=45
+|minvie=25
+|maxvie=75
+|chasselieu1=Colline
+|chasselieu2=Montagne
+|chasselieu3=Plaine
+|appat=Appât de viande fine
+|appatlieu1=Colline
+|appatlieu2=Montagne
+|appatlieu3=Plaine
+}}
+
+{{ficheanimal
+|nom=Lynx
+|niveau=25
+|donne=10 {{objet|Viande|Ressources de base}}, 10 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=15
+|maxattaque=45
+|minvie=15
+|maxvie=45
+|chasselieu1=Colline
+|chasselieu2=Montagne
+|chasselieu3=Plaine
+|appat=Appât de viandes puantes
+|appatlieu1=Colline
+|appatlieu2=Montagne
+|appatlieu3=Volcan
+|appatlieu4=Plaine
+}}
+
+{{ficheanimal
+|nom=Moustique Tigre
+|niveau=1
+|donne=(aucune récompense)
+|minattaque=2
+|maxattaque=7
+|minvie=5
+|maxvie=15
+|chasselieu1=Îlot
+|chasselieu2=Marais
+|chasselieu3=Temple
+|chasselieu4=Vieille épave
+|appat=Appât d'insectes
+|appatlieu1=Vieille épave
+|appatlieu2=Source
+|appatlieu3=Îlot
+|appatlieu4=Marais
+}}
+
+{{ficheanimal
+|nom=Nasique
+|niveau=5
+|donne=10 {{objet|Viande|Ressources de base}}, 10 {{objet|Os|Ressources de base}}
+|minattaque=5
+|maxattaque=15
+|minvie=10
+|maxvie=30
+|chasselieu1=Clairière
+|chasselieu2=Jungle
+|appat=Appât exotique
+|appatlieu1=Clairière
+|appatlieu2=Jungle
+|note=Donne +2 {{objet|Graisse animale|Matières premières}} durant des évènements
+}}
+
+{{ficheanimal
+|nom=Oie
+|niveau=1
+|donne=2 {{objet|Viande|Ressources de base}}
+|minattaque=1
+|maxattaque=4
+|minvie=5
+|maxvie=15
+|chasselieu1=Colline
+|chasselieu2=Lisière
+|appat=Appât de graines
+|appatlieu1=Lisière
+|appatlieu2=Colline
+|appatlieu3=Site de crash
+}}
+
+{{ficheanimal
+|nom=Ours Brun
+|niveau=40
+|donne=50 {{objet|Viande|Ressources de base}}, 10 {{objet|Os|Ressources de base}}, 10 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=35
+|maxattaque=105
+|minvie=40
+|maxvie=120
+|chasselieu1=Grotte
+|chasselieu2=Montagne
+|appat=Appât pour carnassiers
+|appatlieu1=Montagne
+|appatlieu2=Volcan
+|appatlieu3=Grotte
+|appatlieu2=Ruine
+|note=Donne +5 {{objet|Graisse animale|Matières premières}} durant des évènements
+}}
+
+{{ficheanimal
+|nom=Panthère Noire
+|niveau=50
+|donne=30 {{objet|Viande|Ressources de base}}, 10 {{objet|Os|Ressources de base}}, 20 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=20
+|maxattaque=60
+|minvie=40
+|maxvie=120
+|chasselieu1=Clairière
+|chasselieu2=Jungle
+|appat=Appât de viandes puantes
+|appatlieu1=Clairière
+|appatlieu2=Cratère
+|appatlieu3=Jungle
+}}
+
+{{ficheanimal
+|nom=Pélican
+|niveau=1
+|donne=5 {{objet|Viande|Ressources de base}}
+|minattaque=5
+|maxattaque=15
+|minvie=5
+|maxvie=15
+|chasselieu1=Épave pirate
+|chasselieu2=Îlot
+|appat=Appât de poissons
+|appatlieu1=Îlot
+|appatlieu2=Plage
+|appatlieu3=Source
+|appatlieu4=Ruine
+}}
+
+{{ficheanimal
+|nom=Petite Araignée
+|niveau=1
+|donne=1 {{objet|Viande|Ressources de base}}, 1 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=12
+|maxattaque=37
+|minvie=2
+|maxvie=7
+|chasselieu1=Cimetière
+|chasselieu2=Épave pirate
+|chasselieu3=Îlot
+|chasselieu4=Lisière
+|appat=Appât d'insectes
+|appatlieu1=Cimetière
+|appatlieu2=Épave pirate
+|appatlieu3=Îlot
+|appatlieu4=Lisière
+}}
+
+{{ficheanimal
+|nom=Pigeon
+|niveau=1
+|donne=1 {{objet|Viande|Ressources de base}}
+|minattaque=0
+|maxattaque=1
+|minvie=5
+|maxvie=15
+|chasselieu1=Colline
+|chasselieu2=Plaine
+|appat=Appât de graines
+|appatlieu1=Plaine
+|appatlieu2=Colline
+|appatlieu3=Site de crash
+}}
+
+{{ficheanimal
+|nom=Python
+|niveau=25
+|donne=10 {{objet|Viande|Ressources de base}}, 2 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=15
+|maxattaque=45
+|minvie=20
+|maxvie=60
+|minattaque=15
+|maxattaque=45
+|minvie=20
+|maxvie=60
+|chasselieu1=Clairière
+|chasselieu2=Jungle
+|appat=Appât pour carnassiers
+|appatlieu1=Clairière
+|appatlieu2=Jungle
+|appatlieu3=Ruine
+}}
+
+{{ficheanimal
+|nom=Renard
+|niveau=10
+|donne=10 {{objet|Viande|Ressources de base}}, 1 {{objet|Os|Ressources de base}}, 5 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=10
+|maxattaque=30
+|minvie=10
+|maxvie=30
+|chasselieu1=Colline
+|chasselieu2=Lisière
+|chasselieu3=Plaine
+|appat=Appât de viande fine
+|appatlieu1=Lisière
+|appatlieu2=Colline
+|appatlieu3=Plaine
+|note=Donne +1 {{objet|Graisse animale|Matières premières}} durant des évènements
+}}
+
+{{ficheanimal
+|nom=Serpent Naja
+|niveau=20
+|donne=2 {{objet|Viande|Ressources de base}}, 2 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=15
+|maxattaque=45
+|minvie=10
+|maxvie=30
+|chasselieu1=Cratère
+|chasselieu2=Désert
+|chasselieu3=Grotte
+|appat=Appât de viande fine
+|appatlieu1=Désert
+|appatlieu2=Cratère
+|appatlieu3=Grotte
+|appatlieu4=Ruine
+}}
+
+{{ficheanimal
+|nom=Tatou
+|niveau=50
+|donne=40 {{objet|Viande|Ressources de base}}, 5 {{objet|Os|Ressources de base}}, 10 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=2
+|maxattaque=7
+|minvie=60
+|maxvie=180
+|chasselieu1=Jungle
+|appat=Appât exotique
+|appatlieu1=Site de crash
+|appatlieu2=Source
+|appatlieu3=Volcan
+|appatlieu4=Jungle
+|note=Donne +5 {{objet|Graisse animale|Matières premières}} durant des évènements
+}}
+
+{{ficheanimal
+|nom=Termites Carnivores
+|niveau=15
+|donne=1 {{objet|Viande|Ressources de base}}, 5 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=20
+|maxattaque=60
+|minvie=5
+|maxvie=15
+|chasselieu1=Cimetière
+|chasselieu2=Désert
+|appat=Appât bouilli
+|appatlieu1=Cimetière
+|appatlieu2=Désert
+|appatlieu3=Ruine
+}}
+
+{{ficheanimal
+|nom=Tigre
+|niveau=40
+|donne=40 {{objet|Viande|Ressources de base}}, 10 {{objet|Os|Ressources de base}}, 30 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=35
+|maxattaque=105
+|minvie=50
+|maxvie=150
+|chasselieu1=Grotte
+|chasselieu2=Jungle
+|appat=Appât de viandes puantes
+|appatlieu1=Grotte
+|appatlieu2=Cratère
+|appatlieu3=Jungle
+|note=Donne +2 {{objet|Graisse animale|Matières premières}} durant des évènements
+}}
+
+{{ficheanimal
+|nom=Varan Venimeux
+|niveau=20
+|donne=7 {{objet|Viande|Ressources de base}}, 4 {{objet|Os|Ressources de base}}, 2 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=15
+|maxattaque=45
+|minvie=12
+|maxvie=37
+|chasselieu1=Grotte
+|chasselieu2=Jungle
+|appat=Appât de viandes puantes
+|appatlieu1=Jungle
+|appatlieu2=Plage
+|appatlieu3=Grotte
+}}
+
+==Animaux marins==
+{{ficheanimal marin
+|nom=Bélouga
+|niveau=11
+|donne=10 {{objet|Poisson|Ressources de base}}
+|minattaque=5
+|maxattaque=15
+|minvie=25
+|maxvie=75
+|chasselieu1=Vieille épave
+|chasselieu2=Épave pirate
+|appat=Appât de poissons
+|appatlieu1=Vieille épave
+|appatlieu2=Épave pirate
+|note=
+}}
+
+{{ficheanimal marin
+|nom=Calamar Géant
+|niveau=50
+|donne=50 {{objet|Poisson|Ressources de base}}, 50 {{objet|Viande|Ressources de base}}, 50 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=30
+|maxattaque=90
+|minvie=60
+|maxvie=180
+|chasselieu1=Lagon
+|chasselieu2=Barrière de corail
+|appat=Appât pour grands carnassiers
+|appatlieu1=Lagon
+|appatlieu2=Barrière de corail
+}}
+
+{{ficheanimal marin
+|nom=Épaulard
+|niveau=30
+|donne=15 {{objet|Poisson|Ressources de base}}, 2 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=15
+|maxattaque=45
+|minvie=30
+|maxvie=90
+|chasselieu1=Lagon
+|chasselieu2=Barrière de corail
+|appat=Appât pour grands carnassiers
+|appatlieu1=Lagon
+|appatlieu2=Barrière de corail
+}}
+
+{{ficheanimal marin
+|nom=Espadon
+|niveau=15
+|donne=15 {{objet|Poisson|Ressources de base}}, 2 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=15
+|maxattaque=45
+|minvie=15
+|maxvie=45
+|chasselieu1=Lagon
+|chasselieu2=Vieille épave
+|chasselieu3=Épave pirate
+|appat=Appât pour prédateurs
+|appatlieu1=Lagon
+|appatlieu2=Vieille épave
+|appatlieu3=Épave pirate
+|note=Possibilité d'attaque avec l'action Ramasser des ressources sur les épaves.
+}}
+
+{{ficheanimal marin
+|nom=Fugu
+|niveau=1
+|donne=5 {{objet|Poisson|Ressources de base}}, 5 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=7
+|maxattaque=22
+|minvie=12
+|maxvie=37
+|chasselieu1=Barrière de corail
+|chasselieu2=Vieille épave
+|chasselieu3=Épave pirate
+|appat=Appât de crustacés
+|appatlieu1=Barrière de corail
+|appatlieu2=Vieille épave
+|appatlieu3=Épave pirate
+|note=Possibilité d'attaque avec l'action Ramasser des ressources sur les épaves.
+}}
+
+{{ficheanimal marin
+|nom=Narval
+|niveau=15
+|donne=5 {{objet|Poisson|Ressources de base}}, 1 {{objet|Viande|Ressources de base}}
+|minattaque=7
+|maxattaque=22
+|minvie=12
+|maxvie=37
+|chasselieu1=Barrière de corail
+|chasselieu2=Lagon
+|appat=Appât de crustacés
+|appatlieu1=Lagon
+|appatlieu2=Barrière de corail
+}}
+
+{{ficheanimal marin
+|nom=Poisson Torpille
+|niveau=20
+|donne=8 {{objet|Poisson|Ressources de base}}, 5 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=25
+|maxattaque=75
+|minvie=10
+|maxvie=30
+|chasselieu1=Épave pirate
+|chasselieu2=Vieille épave
+|appat=Appât de poissons
+|appatlieu1=Épave pirate
+|appatlieu2=Vieille épave
+}}
+
+{{ficheanimal marin
+|nom=Requin Bleu
+|niveau=40
+|donne=50 {{objet|Poisson|Ressources de base}}, 10 {{objet|Viande|Ressources de base}}, 1 [[Fichier:Chaussettes en cuir.gif|30x30px|link=Vêtements#Vêtements en cuir]], 15 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=35
+|maxattaque=105
+|minvie=40
+|maxvie=120
+|chasselieu1=Barrière de corail
+|chasselieu2=Lagon
+|appat=Appât pour carnassiers
+|appatlieu1=Barrière de corail
+|appatlieu2=Lagon
+}}
+
+{{ficheanimal marin
+|nom=Requin Marteau
+|niveau=30
+|donne=30 {{objet|Poisson|Ressources de base}}, 5 {{objet|Viande|Ressources de base}}, 1 [[Fichier:Gant_gauche_en_cuir.gif|30x30px|link=Vêtements#Vêtements en cuir]], 5 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=30
+|maxattaque=90
+|minvie=35
+|maxvie=105
+|chasselieu1=Barrière de corail
+|chasselieu2=Épave pirate
+|chasselieu3=Lagon
+|appat=Appât pour prédateurs
+|appatlieu1=Lagon
+|appatlieu2=Barrière de corail
+|appatlieu3=Épave pirate
+}}
+
+{{ficheanimal marin
+|nom=Requin Scie
+|niveau=25
+|donne=20 {{objet|Poisson|Ressources de base}}, 1 [[Fichier:Gant_droit_en_cuir.gif|30x30px|link=Vêtements#Vêtements en cuir]], 15 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=25
+|maxattaque=75
+|minvie=30
+|maxvie=90
+|chasselieu1=Barrière de corail
+|chasselieu2=Vieille épave
+|appat=Appât pour prédateurs
+|appatlieu1=Lagon
+|appatlieu2=Barrière de corail
+|appatlieu3=Vieille épave
+}}
+
+{{ficheanimal marin
+|nom=Thon
+|niveau=1
+|donne=5 {{objet|Poisson|Ressources de base}}
+|minattaque=2
+|maxattaque=7
+|minvie=10
+|maxvie=30
+|chasselieu1=Barrière de corail
+|chasselieu2=Épave pirate
+|appat=Appât de poissons
+|appatlieu1=Barrière de corail
+|appatlieu2=Épave pirate
+}}
+
+==Animaux spéciaux==
+{{ficheanimal
+|nom=Ours Blanc
+|niveau=30
+|donne=30 {{objet|Viande|Ressources de base}}, 25 {{objet|Os|Ressources de base}}, 5 {{objet|Graisse animale|Matières premières}}, 4 {{objet|Fourrure d'ours blanc|Matières premières}}, 40 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=30
+|maxattaque=90
+|minvie=60
+|maxvie=120
+|chasselieu1=Temple
+|chasselieu2=Ruine
+|appat=
+|appatlieu1=Temple
+|appatlieu2=Ruine
+}}
+
+{{ficheanimal
+|nom=Renard Argenté
+|niveau=20
+|donne=2 {{objet|Viande|Ressources de base}}, 10 {{objet|Peau argentée|Matières premières}}, 40 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=10
+|maxattaque=30
+|minvie=60
+|maxvie=120
+|chasselieu1=Temple
+|chasselieu2=Ruine
+|appat=Appât de viande fine
+|appatlieu1=Ruine
+|appatlieu2=Cratère
+}}
+
+{{ficheanimal
+|nom=Tatou Argenté
+|niveau=50
+|donne=60 {{objet|Viande|Ressources de base}}, 15 {{objet|Os|Ressources de base}}, 3 {{objet|Peau argentée|Matières premières}}, 30 {{objet|Point d'aventure|Points d'aventure}}
+|minattaque=2
+|maxattaque=7
+|minvie=90
+|maxvie=270
+|chasselieu1=Temple
+|chasselieu2=Ruine
+|appat=Appât exotique
+|appatlieu1=Temple
+|appatlieu2=Ruine
+}}
+
+==Liens externes==
+* [https://web.archive.org/web/20090504201844/http://forum.650km.com/index.php?topic=45548.0 Bestiaire du forum] (archive)
+[[Catégorie:Bestiaire]]

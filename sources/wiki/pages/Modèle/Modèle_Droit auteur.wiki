@@ -1,0 +1,4 @@
+<div style='background-color: #F9F9F9;border: 1px solid #A8ACA8;font-size: 95%;margin: 4px 10%;padding: 4px;text-align: center;width: 80%; background-color:#FFFFCC;'><div>''Ce fichier est soumis au '''[[wikipedia:fr:Droit d'auteur|droit d'auteur]]''', il reste la propriété de son auteur. Il est utilisé ici à des fins d'illustration.''</div></div>
+<includeonly>[[Catégorie:Fichiers soumis au droit d'auteur|{{PAGENAME}}]]</includeonly><noinclude>
+{{documentation}}
+[[Catégorie:Modèles de licence|Droit d'auteur]]</noinclude>

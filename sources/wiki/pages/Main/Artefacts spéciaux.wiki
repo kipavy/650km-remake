@@ -1,0 +1,131 @@
+Ces artefacts offrent des bonus uniques aux joueurs.
+
+==Usage unique==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Trouvable
+|-
+|[[Image:Bisou de YaPaDeSouci.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Bisou de YaPaDeSouci</h3>
+Ce bisou vous remercie d'avoir cliqué pendant 10 minutes sans vous arrêter.
+| Moral : +25%
+''(Sans effet)''
+|
+|-
+|[[Image:Chariot vide.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Chariot vide</h3>
+Un chariot vide, bien solide, profilé pour le charger à mort !
+| Enlever le [[Campement]], pour le mettre ailleurs
+|{{Terrain|Pirogue de Haka}}
+|-
+|[[Image:Clé magique.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Clé magique</h3>
+Une clé étrange ... Elle doit servir à ouvrir quelque chose, quelque chose de précieux...
+| Nouvelle Action:
+* Ouvrir le coffre
+* Seulement sur les Épaves pirates
+* Action unique
+|Boutique
+|-
+|[[Image:Trèfle à quatre feuilles.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Trèfle à quatre feuilles</h3>
+Réduit la quantité d'objets nécessaires pour votre objectif en cours !!
+|Les objectifs de ressources pour le prochain niveau sont tous diminués de 15%
+|Boutique
+|-
+|-
+|[[Image:Bidon d'essence.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Bidon d'essence</h3>
+|Demandé pour des fabrications ou des actions
+|
+|-
+|[[Image:Boîte d'allumettes.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Boîte d'allumettes</h3>
+|Demandé pour des fabrications ou des actions
+|
+|-
+|[[Image:no.png]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Fusée de détresse</h3>
+|Aide à trouver d'autres survivants
+|
+|-
+|}
+
+==Bonus==
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Trouvable
+|-
+|[[Image:Compteur kilométrique portatif.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Compteur kilométrique portatif</h3>
+Ce compteur kilométrique portatif optimise vos déplacements !
+| Déplacement coûtent 1% (au lieu de 2%)
+Durée: 3 jours
+|Boutique
+|-
+|[[Image:Cube philosophal.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Cube philosophal</h3>
+Ce cube étrange vous permet de transformer des opale, quartz et lapis-lazuli en cristaux luminescents !
+| Débloque la fabrication de [[Image:Cristaux luminescents.gif|30px|link=Matières Premières#Cristaux luminescents]]
+|Boutique
+|-
+|[[Image:Torche.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Torche</h3>
+Un morceau de bois dont le tissu est enflammé.
+| Allumer le feu de camps sans utiliser de [[Image:Bois.gif|30px|link=Ressources de Base#Bois]]
+Durée : 5 heures
+|{{Terrain|Crash}}
+|-
+|}
+
+==Idoles des Anciens==
+Les Idoles sont des artefacts à usages uniques qui font partis du add-on [[Réveil des Anciens]]. 
+
+{| class="article-table" border="0" cellpadding="1" cellspacing="1"
+!
+!Description
+!Effet
+!Trouvable
+|-
+|[[Image:Idole d'Inaho.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Idole d'Inaho</h3>
+Une idole à l'effigie des anciens architectes d'Inaho qui augmente définitivement votre aptitude génie logistique.
+| +1 [[Aptitudes#Génie_logistique|Génie logistique]]
+|Faire l'Action '''Faire une prière''' contre 25 [[Réveil_des_Anciens#Points Dévotions|points de dévotions]] au
+[[Équipement_du_campement#Monument_d'Inaho|Monument d'Inaho]]
+|-
+|[[Image:Idole_de_Karaho.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Idole de Karaho</h3>
+Une idole à l'effigie des anciens médecins de Karaho qui augmente définitivement votre aptitude main guérisseuse.
+| +1 [[Aptitudes#Main guérisseuse|Main guérisseuse]]
+|Faire l'Action '''Faire une prière''' contre 25 [[Réveil_des_Anciens#Points Dévotions|points de dévotions]] au
+[[Équipement_du_campement#Monument de Karaho|Monument de Karaho]]
+|-
+|[[Image:Idole_de_Melanah.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Idole de Melanah</h3>
+Une idole à l'effigie des anciens prospecteurs de Melanah qui augmente définitivement votre aptitude colonisation.
+| +1 [[Aptitudes#Colonisation|Colonisation]]
+|Faire l'Action '''Faire une prière''' contre 25 [[Réveil_des_Anciens#Points Dévotions|points de dévotions]] au
+[[Équipement_du_campement#Monument de Melanah|Monument de Melanah]]
+|-
+|[[Image:Idole_de_Mokona.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Idole de Mokona</h3>
+Une idole à l'effigie des anciens chasseurs de Mokona qui augmente définitivement votre aptitude instincts prédateurs.
+| +1 [[Aptitudes#Instinct prédateur|Instinct prédateur]]
+|Faire l'Action '''Faire une prière''' contre 25 [[Réveil_des_Anciens#Points Dévotions|points de dévotions]] au
+[[Équipement_du_campement#Monument de Mokona|Monument de Mokona]]
+|-
+|[[Image:Idole_de_Shaolan.gif]]
+|width="300px" style="padding:10px; text-align:center;"|<h3>Idole de Shaolan</h3>
+Une idole à l'effigie des anciens forestiers de Shaolan qui augmente définitivement votre aptitude symbiose.
+| +1 [[Aptitudes#Symbiose|Symbiose]]
+|Faire l'Action '''Faire une prière''' contre 25 [[Réveil_des_Anciens#Points Dévotions|points de dévotions]] au
+[[Équipement_du_campement#Monument de Shaolan|Monument de Shaolan]]
+|-
+|}
+
+[[Catégorie:Artefact]]
