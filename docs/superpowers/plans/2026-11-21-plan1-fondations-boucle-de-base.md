@@ -88,7 +88,7 @@ deploy/                       650km.service, build.sh, DEPLOY.md
   - Il est idempotent : si `.tools/go/bin/go.exe` existe, il ne fait rien.
 - [ ] **Step 2 : lancer `bash scripts/setup-go.sh && .tools/go/bin/go version`.** Résultat attendu : `go version go1.xx windows/arm64`.
 - [ ] **Step 3 : écrire `.gitignore`** (`.tools/`, `*.db`, `*.db-wal`, `*.db-shm`, `config.yaml`, `/bin/`).
-- [ ] **Step 4 : écrire `scripts/import-archive.sh <archiveDir>`.** Il copie `C:\Users\kikik\650km-archive` ainsi :
+- [ ] **Step 4 : écrire `scripts/import-archive.sh <archiveDir>`.** Il copie `C:\Users\kikik\650km\archive` ainsi :
 
   | Source dans l'archive | Destination dans le dépôt |
   |---|---|
@@ -575,7 +575,7 @@ Tous les POST suivent le schéma PRG + flash + CSRF de la Task 12.
 - [ ] **Step 1 : lancer `bash deploy/build.sh && file bin/650km-linux-amd64`.** Résultat attendu : `ELF 64-bit LSB executable, x86-64, statically linked`.
 - [ ] **Step 2 : test de fumée local.** `$GO build -o bin/650km.exe ./cmd/server && ./bin/650km.exe -config config.example.yaml` démarre, puis `curl -s localhost:8650/public/accueil.html | grep -c j_username` affiche `1`.
 - [ ] **Step 3 : écrire `DEPLOY.md`.** Le déploiement réel sur pve est laissé au propriétaire, ou fait ensemble sur demande : il touche à son infrastructure.
-- [ ] **Step 4 : importer le forum.** Quand `C:\Users\kikik\650km-archive\forum.log` se termine par `done`, relancer `scripts/import-archive.sh` pour copier `forum/`.
+- [ ] **Step 4 : importer le forum.** Quand `C:\Users\kikik\650km\archive\forum.log` se termine par `done`, relancer `scripts/import-archive.sh` pour copier `forum/`.
   - Si `git count-objects -vH` dépasse environ 1 Go après ajout, remplacer `sources/forum/` par `sources/forum.tar.zst`, conformément à la spec.
 - [ ] **Step 5 : `$GO test ./...` et `$GO vet ./...`** doivent passer.
 - [ ] **Step 6 : commit** (`chore: build Linux, service systemd, guide de déploiement, forum archivé`).
