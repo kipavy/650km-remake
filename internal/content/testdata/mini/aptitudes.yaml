@@ -1,0 +1,2 @@
+- {id: construction, name: Construction, max: 30, source: retro}
+- {id: architecture, name: Architecture, max: 30, requires_aptitude: construction, requires_points: 15, source: retro}

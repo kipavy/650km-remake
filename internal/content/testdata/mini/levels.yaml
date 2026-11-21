@@ -1,0 +1,9 @@
+- n: 1
+  objectives:
+    - {kind: own_resource, target: feuille, count: 5}
+  source: guess
+- n: 2
+  objectives:
+    - {kind: own_item, target: ficelle, count: 1}
+    - {kind: own_camp}
+  source: guess
