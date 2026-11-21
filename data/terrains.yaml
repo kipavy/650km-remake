@@ -376,15 +376,6 @@
     - lynx
     - ours_brun
   source: wiki
-- id: ocean
-  name: Océan
-  color: '#30ccff'
-  banner: ""
-  marine: true
-  camp_allowed: false
-  actions: []
-  animals: []
-  source: guess
 - id: pic_du_volcan
   name: Pic du volcan
   color: '#dfb3a0'

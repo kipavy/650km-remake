@@ -9,12 +9,6 @@ import (
 	"km650/internal/wikitext"
 )
 
-// Ocean is the placeholder terrain for cells no wiki terrain sheet covers.
-var Ocean = content.Terrain{
-	ID: "ocean", Name: "Océan", Color: "#30ccff", Marine: true,
-	Actions: []string{}, Animals: []string{}, Source: "guess",
-}
-
 type terrainKind int
 
 const (
@@ -116,13 +110,13 @@ func actionAliases(dir string) (map[string]string, error) {
 	return m, nil
 }
 
-// Terrains extracts every terrain sheet of Terrains.wiki, plus the ocean placeholder.
+// Terrains extracts every terrain sheet of Terrains.wiki.
 func Terrains(dir string) ([]content.Terrain, error) {
 	sheets, err := terrainSheets(dir)
 	if err != nil {
 		return nil, err
 	}
-	out := []content.Terrain{Ocean}
+	var out []content.Terrain
 	for _, s := range sheets {
 		out = append(out, s.Terrain)
 	}

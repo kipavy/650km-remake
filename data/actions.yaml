@@ -225,13 +225,13 @@
   kind: gather
   energy: 5
   yields: pierre
-  quantity: low
+  quantity: normal
   requires: ""
   camp_only: false
   vital: ""
   min: 0
   max: 0
-  source: wiki
+  source: guess
 - id: ramasser_des_oeufs
   name: Ramasser des oeufs
   image: Ramasser_des_oeufs.gif

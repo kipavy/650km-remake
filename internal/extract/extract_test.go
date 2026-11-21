@@ -56,9 +56,10 @@ func TestTerrainsClairiere(t *testing.T) {
 }
 
 // Shaolan.wiki terrain table versus the Terrains.wiki coordinates: plage (18)
-// and plaine (4) have no coordinates anywhere on the wiki, so they end up as
-// ocean placeholders; jungle and lagon list one cell fewer than the table and
-// montagne one more (see data/CHANGES.md).
+// and plaine (4) have no coordinates anywhere on the wiki and fill the empty
+// cells (heuristic, source guess). Terrains.wiki lists 5 montagnes where the
+// table says 4, so with 23 empty cells for 24 missing ones the table's 13th
+// jungle cannot be placed (see data/CHANGES.md).
 func TestIslandShaolan(t *testing.T) {
 	is, err := Islands(wikiDir)
 	if err != nil {
@@ -86,15 +87,20 @@ func TestIslandShaolan(t *testing.T) {
 		}
 	}
 	want := map[string]int{
-		// classic terrains (Shaolan.wiki table, corrected as documented)
-		"jungle": 12, "lisiere": 11, "lagon": 9, "colline": 4, "montagne": 5,
-		"barriere_de_corail": 3, "clairiere": 1, "ilot": 1,
+		// classic terrains (Shaolan.wiki table; montagne 5 / jungle 12 as documented)
+		"plage": 18, "jungle": 12, "lisiere": 11, "lagon": 10, "colline": 4, "montagne": 5,
+		"plaine": 4, "barriere_de_corail": 3, "clairiere": 1, "ilot": 1,
 		// rare terrains (Shaolan.wiki "Terrains rares" table)
 		"arbre_creux": 1, "crique_sauvage": 1, "epave_pirate": 1, "grotte_humide": 1,
 		"pirogue_de_haka": 1, "ruine": 1, "site_de_crash": 2, "source": 2,
 		"statue_de_l_ancien": 1, "vieille_epave": 1,
-		// 18 plage + 4 plaine + 1 jungle + 1 lagon - 1 montagne without coordinates
-		"ocean": 23,
+	}
+	if s.Source != "guess" {
+		t.Errorf("shaolan source %q, want guess (heuristic fill)", s.Source)
+	}
+	// Shaolan.wiki: C1 looks maritime but is land
+	if s.Grid[2][0] != "plage" {
+		t.Errorf("C1 = %q", s.Grid[2][0])
 	}
 	if !reflect.DeepEqual(counts, want) {
 		t.Errorf("counts = %v\nwant %v", counts, want)
@@ -111,6 +117,35 @@ func TestIslandShaolan(t *testing.T) {
 	// capitals and the six brothers do not replace the terrain underneath
 	if s.Grid[2][2] != "jungle" || s.Grid[2][5] != "colline" {
 		t.Errorf("C3 %q C6 %q", s.Grid[2][2], s.Grid[2][5])
+	}
+}
+
+func TestIslandsFullyFilled(t *testing.T) {
+	is, err := Islands(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, i := range is {
+		for r, row := range i.Grid {
+			for c, id := range row {
+				if id == "" || id == "ocean" {
+					t.Errorf("%s %s = %q", i.ID, content.CellLabel(r, c), id)
+				}
+			}
+		}
+		// Inaho: only plage is short, by exactly the number of empty cells
+		if i.ID == "inaho" && i.Source != "wiki" {
+			t.Errorf("inaho source %q, want wiki", i.Source)
+		}
+	}
+	ts, err := Terrains(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, tr := range ts {
+		if tr.ID == "ocean" {
+			t.Error("ocean placeholder terrain must be gone")
+		}
 	}
 }
 
@@ -180,6 +215,7 @@ func TestActions(t *testing.T) {
 	check("installer_son_campement", content.Action{Kind: "camp_install", Energy: 0, Source: "wiki"})
 	check("ramasser_des_feuilles", content.Action{Kind: "gather", Energy: 5, Yields: "feuille", Quantity: "normal", Source: "wiki"})
 	check("couper_du_bois", content.Action{Kind: "gather", Energy: 5, Yields: "bois", Quantity: "high", Requires: "hache_de_bucheron", Source: "wiki"})
+	check("ramasser_des_galets", content.Action{Kind: "gather", Energy: 5, Yields: "pierre", Quantity: "normal", Source: "guess"})
 	check("prendre_une_douche", content.Action{Kind: "wash", Energy: 5, Vital: "hygiene", Min: 5, Max: 35, CampOnly: true, Requires: "douche", Source: "wiki"})
 	check("boire_de_l_eau", content.Action{Kind: "drink", Energy: 5, Vital: "soif", Min: 5, Max: 35, CampOnly: true, Requires: "recuperateur_d_eau", Source: "wiki"})
 	check("se_laver", content.Action{Kind: "wash", Energy: 5, Vital: "hygiene", Min: 5, Max: 20, Source: "guess"})

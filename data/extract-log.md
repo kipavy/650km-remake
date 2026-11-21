@@ -4,7 +4,6 @@
 
 - boire_de_l_eau : 7 objets requis au choix sur le wiki, seul recuperateur_d_eau est gardé
 - prendre_une_douche : 7 objets requis au choix sur le wiki, seul douche est gardé
-- ramasser_des_galets : quantité « Petite » notée low (Task 6 ne connaît que normal et high)
 - recolter_son_champ : 3 objets requis au choix sur le wiki, seul jardin est gardé
 
 ## Actions de terrain retirées (non modélisées)
@@ -179,6 +178,7 @@
 - boire_de_l_eau_salee : gain soif 5 à 20 (guess), absent du wiki
 - canne_a_peche : emplacement "outil" (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement
 - collet_tranchant : emplacement "outil" (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement
+- ramasser_des_galets : quantité « Petite » notée normal (guess ; le modèle ne connaît que normal et high)
 - recolter_son_champ : camp_only déduit du jardin requis (guess)
 - recolter_son_champ : quantité « Change » notée normal (guess)
 - se_baigner_en_eau_vive : gain hygiene 5 à 20 (guess), absent du wiki
@@ -186,37 +186,28 @@
 
 ## Îles
 
-- Inaho : 22 cases sans aucune fiche terrain deviennent ocean (guess)
-- Karaho : 41 cases sans aucune fiche terrain deviennent ocean (guess)
-- Melanah : 28 cases sans aucune fiche terrain deviennent ocean (guess)
-- Mokona : 30 cases sans aucune fiche terrain deviennent ocean (guess)
 - Mokona H7 revendiquée par montagne et statue_de_l_ancien ; statue_de_l_ancien l'emporte
-- Namoha : 13 cases sans aucune fiche terrain deviennent ocean (guess)
 - Namoha E6 : source sous le lieu les_six_freres ; special garde les_six_freres
 - Nowel : aucune coordonnée dans Terrains.wiki (ses terrains enneigés n'y ont pas de fiche) ; île non générée
-- Shaolan : 23 cases sans aucune fiche terrain deviennent ocean (guess)
+
+## Îles : cases sans coordonnées
+
+- Inaho : 22 cases sans coordonnées, seul plage manque (22) : rempli avec certitude (wiki)
+- Karaho : 41 cases sans coordonnées, manques map[lisiere:9 plage:25 plaine:5] ; placement heuristique (guess) : plage 25/25, lisiere 9/9, plaine 5/5, 2 cases restantes en plage
+- Melanah : 28 cases sans coordonnées, manques map[lisiere:9 plage:16 plaine:3] ; placement heuristique (guess) : plage 16/16, lisiere 9/9, plaine 3/3
+- Mokona : 30 cases sans coordonnées, manques map[montagne:2 plage:29] ; placement heuristique (guess) : plage 29/29, montagne 1/2
+- Namoha : 13 cases sans coordonnées, manques map[plage:11 plaine:2] ; placement heuristique (guess) : plage 11/11, plaine 2/2
+- Shaolan : 23 cases sans coordonnées, manques map[jungle:1 lagon:1 plage:18 plaine:4] ; placement heuristique (guess) : plage 18/18, lagon 1/1, plaine 4/4, jungle 0/1
 
 ## Îles : contrôle croisé avec les pages d'île
 
-- Inaho : plage compte 22 sur Inaho.wiki, 0 dans la grille
 - Karaho : grotte (I7) absent du tableau des terrains rares de Karaho.wiki ; conservé
-- Karaho : lisiere compte 9 sur Karaho.wiki, 0 dans la grille
-- Karaho : plage compte 25 sur Karaho.wiki, 0 dans la grille
-- Karaho : plaine compte 5 sur Karaho.wiki, 0 dans la grille
+- Karaho : plage compte 25 sur Karaho.wiki, 27 dans la grille
 - Karaho : ruine en G4 dans Terrains.wiki, en C4 sur Karaho.wiki ; corrigé d'après la page d'île
 - Melanah : grotte (H3) absent du tableau des terrains rares de Melanah.wiki ; conservé
 - Melanah : ilot (H5) absent du tableau des terrains rares de Melanah.wiki ; conservé
-- Melanah : lisiere compte 9 sur Melanah.wiki, 0 dans la grille
-- Melanah : plage compte 16 sur Melanah.wiki, 0 dans la grille
-- Melanah : plaine compte 3 sur Melanah.wiki, 0 dans la grille
-- Mokona : montagne compte 4 sur Mokona.wiki, 2 dans la grille
-- Mokona : plage compte 29 sur Mokona.wiki, 0 dans la grille
-- Namoha : plage compte 11 sur Namoha.wiki, 0 dans la grille
-- Namoha : plaine compte 2 sur Namoha.wiki, 0 dans la grille
+- Mokona : montagne compte 4 sur Mokona.wiki, 3 dans la grille
 - Namoha : source (E6) absent du tableau des terrains rares de Namoha.wiki ; conservé
 - Shaolan : ilot (E2) absent du tableau des terrains rares de Shaolan.wiki ; conservé
 - Shaolan : jungle compte 13 sur Shaolan.wiki, 12 dans la grille
-- Shaolan : lagon compte 10 sur Shaolan.wiki, 9 dans la grille
 - Shaolan : montagne compte 4 sur Shaolan.wiki, 5 dans la grille
-- Shaolan : plage compte 18 sur Shaolan.wiki, 0 dans la grille
-- Shaolan : plaine compte 4 sur Shaolan.wiki, 0 dans la grille

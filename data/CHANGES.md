@@ -14,23 +14,39 @@ et le tableau « Terrains rares » (coordonnées) de chaque page d'île.
 
 ## Îles
 
-Source : champs `cn<Île>` des fiches de `Terrains.wiki`. Une case sans fiche devient
-`ocean` (terrain marin, `source: guess`).
+Source : champs `cn<Île>` des fiches de `Terrains.wiki`.
 
 **Le wiki ne donne aucune coordonnée pour la Plage et la Plaine, ni pour la Lisière de
-Karaho et de Melanah.** Ce sont pourtant les terrains les plus fréquents. Ces cases sont
-donc des `ocean` de remplissage, pas de la vraie mer :
+Karaho et de Melanah.** Ce sont pourtant les terrains les plus fréquents. Les tableaux de
+chaque page d'île totalisent 81 cases sans case « mer » à part lagon et barrière : les cases
+sans coordonnées sont donc des terres. Elles sont remplies avec les terrains dont le
+compte de la page d'île dépasse les coordonnées trouvées (règle H du contrôleur) :
 
-| Île | cases `ocean` | cases sans coordonnées selon la page d'île |
-|---|---|---|
-| Shaolan | 23 | plage 18, plaine 4, + 1 jungle, + 1 lagon, − 1 montagne (voir plus bas) |
-| Mokona | 30 | plage 29, + 2 montagne, − 1 (statue en H7) |
-| Inaho | 22 | plage 22 |
-| Karaho | 41 | plage 25, lisière 9, plaine 5, + 2 cases que Karaho.wiki ne compte nulle part |
-| Melanah | 28 | plage 16, lisière 9, plaine 3 |
-| Namoha | 13 | plage 11, plaine 2 |
+- si un seul terrain manque, et exactement autant que de cases vides, le remplissage est
+  certain (`source: wiki`) ;
+- sinon, heuristique, et l'île passe en `source: guess` :
+  1. les cases vides sont classées « côtières » (bord de la grille, ou voisine — 8 directions —
+     d'un terrain marin) ou « intérieures », chacune dans l'ordre de lecture (A1, A2… I9) ;
+  2. la plage prend d'abord les cases côtières, puis les terrains marins manquants les
+     côtières restantes, puis les autres terrains (plus gros manque d'abord) les intérieures
+     en premier ;
+  3. un manque qui dépasse les cases vides est tronqué ; des cases vides en trop deviennent plage.
 
-Il faudra les cartes (images) ou une capture du jeu pour remplacer ces `ocean`.
+Le terrain `ocean` n'existe plus.
+
+| Île | cases vides | manques (page d'île − coordonnées) | résultat | source |
+|---|---|---|---|---|
+| Shaolan | 23 | plage 18, plaine 4, jungle 1, lagon 1 | plage 18, lagon 1, plaine 4, jungle 0/1 | guess |
+| Mokona | 30 | plage 29, montagne 2 | plage 29, montagne 1/2 | guess |
+| Inaho | 22 | plage 22 | plage 22 | wiki |
+| Karaho | 41 | plage 25, lisière 9, plaine 5 | plage 25 + 2 en trop, lisière 9, plaine 5 | guess |
+| Melanah | 28 | plage 16, lisière 9, plaine 3 | plage 16, lisière 9, plaine 3 | guess |
+| Namoha | 13 | plage 11, plaine 2 | plage 11, plaine 2 | guess |
+
+Après remplissage, seuls restent en écart avec les pages d'île : Shaolan jungle 12/13 et
+montagne 5/4 (voir plus bas), Mokona montagne 3/4, Karaho plage 27/25. Shaolan C1, que
+Shaolan.wiki dit terrestre, est une plage. Les cartes (images) ou une capture du jeu
+permettraient de remplacer les placements devinés.
 
 Corrections et incohérences relevées :
 
@@ -42,15 +58,15 @@ Corrections et incohérences relevées :
   et `Shaolan.wiki` en annoncent 4 ; 12 jungles et 9 lagons au lieu de 13 et 10. Le tableau
   de Shaolan.wiki totalise exactement 81 cases avec les terrains rares, donc une des 5
   montagnes est fausse et il manque une jungle et un lagon. Sans la carte, impossible de
-  savoir lesquels : les 5 montagnes sont gardées, la jungle et le lagon manquants sont parmi
-  les `ocean`.
+  savoir lesquels : les 5 montagnes sont gardées ; le lagon manquant est placé par l'heuristique,
+  la jungle manquante ne trouve plus de case vide (23 cases pour 24 manques).
 - **Mokona H7** : revendiquée par la Montagne et la Statue de l'ancien (les deux pages
   d'île et de terrains placent la statue en H7) ; la statue l'emporte (règle « rare »).
   Mokona.wiki annonce 4 montagnes, `Terrains.wiki` n'en liste que 3 (2 après la statue).
 - **Lieux posés sur un terrain** : la Capitale et Les six frères « ne remplacent pas le
   terrain d'origine » (Terrains.wiki). Ils vont seulement dans `special`, la grille garde le
   terrain dessous. À Namoha, Vince est sur la Source (E6) : `special` garde `les_six_freres`,
-  la grille garde `source`. À Melanah, Mike (G7) est posé sur une case `ocean` de remplissage.
+  la grille garde `source`. À Melanah, Mike (G7) est posé sur une case remplie par l'heuristique.
 - Terrains rares de `Terrains.wiki` absents du tableau de la page d'île, gardés : Grotte
   (Karaho I7, Melanah H3), Îlot (Melanah H5, Shaolan E2 — Shaolan.wiki le compte dans les
   terrains classiques), Source (Namoha E6).
@@ -61,8 +77,8 @@ Corrections et incohérences relevées :
 
 ## Terrains
 
-- `marine: true` seulement pour la section « Terrains marins » (Barrière de corail, Lagon) et
-  `ocean`. Le wiki précise qu'aucun terrain rare n'est marin.
+- `marine: true` seulement pour la section « Terrains marins » (Barrière de corail, Lagon).
+  Le wiki précise qu'aucun terrain rare n'est marin.
 - Les actions d'un terrain sont limitées aux actions extraites (voir `extract-log.md`,
   « Actions de terrain retirées ») : chasse, appâts, pièges, filets, panier de crabes, pêche,
   cueillette de plantes, recherche de minéraux, plongées, torches, ruines, survivants,
@@ -83,8 +99,8 @@ Corrections et incohérences relevées :
 - `Récolter son champ` : quantité « Change » notée `normal`, `camp_only` déduit du jardin
   requis, `requires: jardin` (jardin botanique et potager acceptés aussi sur le wiki) —
   `source: guess`.
-- `Ramasser des galets` : quantité « Petite », notée `low` (Task 6 ne connaît que `normal` et
-  `high`).
+- `Ramasser des galets` : quantité « Petite », notée `normal` (`source: guess`) ; le modèle ne
+  connaît que `normal` et `high`.
 - `Couper du bois/des feuilles` et `Excaver des pierres/silex` demandent aussi une aptitude
   (Bûcheronnage, Excavation) : non modélisé.
 - Ignorées : pièges, pêche (Pêcher, poissons d'élevage), artefacts, plantes et minéraux

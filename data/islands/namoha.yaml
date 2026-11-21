@@ -2,11 +2,11 @@ id: namoha
 name: Namoha
 start: false
 grid:
-  - [lagon, ocean, ocean, ocean, ocean, ocean, site_de_crash, ocean, epave_pirate]
-  - [ocean, colline, colline, ocean, ocean, colline, colline, colline, ocean]
-  - [colline, colline, lagon, colline, colline, colline, lagon, colline, ocean]
+  - [lagon, plage, plage, plage, plage, plage, site_de_crash, plage, epave_pirate]
+  - [plage, colline, colline, plage, plaine, colline, colline, colline, plage]
+  - [colline, colline, lagon, colline, colline, colline, lagon, colline, plage]
   - [lagon, lisiere, lisiere, lisiere, colline, colline, rocher_pourpre, lisiere, lagon]
-  - [ocean, marais, temple_des_devs, marais, marais, source, marais, marais, ocean]
+  - [plage, marais, temple_des_devs, marais, marais, source, marais, marais, plaine]
   - [vieille_epave, marais, marais, marais, marais, marais, marais, marais, pirogue_de_haka]
   - [lagon, lagon, jungle, foret_dense, marais, marais, marais, marais, lagon]
   - [lagon, lagon, crique_sauvage, jungle, jungle, marais, marais, lagon, lagon]
@@ -22,4 +22,4 @@ special:
   G4: foret_dense
   H3: crique_sauvage
   I4: site_de_crash
-source: wiki
+source: guess

@@ -20,7 +20,7 @@ var (
 	fileLinkRe   = regexp.MustCompile(`\[\[(?:Image|Fichier|File):[^\]]*\]\]`)
 	templateRe   = regexp.MustCompile(`\{\{[^{}]*\}\}`)
 	vitalRangeRe = regexp.MustCompile(`\+(\d+)%\s*à\s*\+(\d+)%`)
-	quantities   = map[string]string{"normale": "normal", "haute": "high", "petite": "low", "change": "normal"}
+	quantities   = map[string]string{"normale": "normal", "haute": "high", "petite": "normal", "change": "normal"}
 	// fishing proper (tools, fish farm) is not modelled yet
 	skippedActions = map[string]string{
 		"pecher":                          "pêche (canne, lancé, harpon) non modélisée",
@@ -115,7 +115,8 @@ func actionTable(table [][]string, isResource map[string]bool, log *Log) []conte
 			a.Quantity = quantities[q]
 			switch q {
 			case "petite":
-				log.Add("Actions", "%s : quantité « Petite » notée low (Task 6 ne connaît que normal et high)", a.ID)
+				a.Source = "guess"
+				log.Add("Valeurs devinées", "%s : quantité « Petite » notée normal (guess ; le modèle ne connaît que normal et high)", a.ID)
 			case "change":
 				a.Source = "guess"
 				log.Add("Valeurs devinées", "%s : quantité « Change » notée normal (guess)", a.ID)
