@@ -46,7 +46,15 @@ Le résultat attendu est un remake **le plus proche possible de l'identique** de
 - **Droits.** Les textes, images, sons et le code de 650km appartiennent à Studio Dekronia. L'autorisation du créateur couvre l'archivage et la préservation.
   - **Le dépôt de code reste privé pour toujours.** Il n'a pas vocation à être publié (décision du 2026-11-21). Les textes de l'interface (menus, boutons, noms d'actions, messages) peuvent donc rester directement dans les gabarits, comme dans l'original.
   - **Tous les textes du jeu sont versionnés dans le dépôt** (décision du 2026-11-21). Cela couvre les textes de l'interface dans les gabarits, ainsi que les fichiers de données de contenu (5.3) avec leurs noms, descriptions, textes de quêtes et valeurs. Chaque correction est ainsi tracée dans git.
-  - **Seuls les assets binaires (images, SWF, sons, polices) ne sont pas versionnés.** Ils restent dans l'archive locale (`C:\Users\kikik\650km-archive`), copiée sur le serveur et lue au démarrage via un chemin configuré, pour garder un dépôt léger.
+  - **Tout le reste est aussi versionné** (décision du 2026-11-21). Le dépôt est l'archive de préservation complète :
+    - `assets/` : assets binaires servis par le jeu (images, SWF, sons, CSS d'origine, Ruffle figé) ;
+    - `sources/` : toutes les sources brutes (dump du wiki, miroir du site, forum archivé, SWF décompilés, captures du rétro, index Wayback) ;
+    - `data/` : données de contenu ;
+    - le code.
+  - **Exclus du dépôt :**
+    - les outils retéléchargeables (JRE et JPEXS portables) ;
+    - la base SQLite d'une instance en marche, sauvegardée par PBS.
+  - Si le forum rend le dépôt trop lourd (plus d'environ 1 Go une fois compressé par git), il est stocké sous forme d'archive compressée dans `sources/`, plutôt qu'en milliers de fichiers.
 - **Sources.** Le serveur d'origine (Java/Spring Security) n'est pas récupérable. La logique est reconstruite à partir de sources, par ordre de priorité :
   1. les captures de 650km rétro, faites à partir du 2026-11-28 (HTML de chaque écran, comportement observé) ;
   2. le wiki Fandom (archivé en entier : 3 424 pages, 2 281 images) ;
@@ -72,7 +80,7 @@ Le propriétaire a choisi A.
 - **Un seul binaire Go** (`net/http`, `html/template`), compilable sans CGO. Pilote SQLite en Go pur, par exemple `modernc.org/sqlite`, pour compiler aussi bien pour x64 qu'ARM64.
 - **SQLite** en mode WAL. Un fichier unique, sauvegardé avec le LXC.
 - **Les gabarits et les données de contenu sont dans le dépôt** : HTML calqué sur les captures, plus le contenu en YAML (voir 5.3).
-  - **Les assets binaires sont hors du dépôt**, servis depuis le répertoire d'assets configuré : images, SWF, sons et CSS d'origine.
+  - **Les assets binaires sont dans `assets/` du dépôt**, servis depuis ce répertoire : images, SWF, sons, CSS d'origine. Le chemin reste configurable pour le déploiement.
   - Les gabarits contiennent la structure HTML et les textes de l'interface. Les libellés liés au contenu (noms et descriptions d'objets, textes de quêtes) viennent des fichiers de données.
 - **Ruffle** est auto-hébergé, dans une version figée, et servi depuis le répertoire d'assets.
 - **Les URL reprennent celles de l'original** autant que possible : `/public/accueil.html`, `/jeu/jouer.html`, `/j_security_check`, `/media/7/...`, etc. Ainsi, les liens internes du HTML et des SWF capturés fonctionnent sans réécriture.
