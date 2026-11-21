@@ -1,0 +1,348 @@
+package game
+
+import (
+	"errors"
+	"fmt"
+	"sort"
+	"time"
+
+	"km650/internal/config"
+	"km650/internal/content"
+)
+
+const (
+	BoatItem = "barque"
+	NapItem  = "hamac"
+
+	// ActionComaExit and ActionEat are built-in actions that are not part of the data files.
+	ActionComaExit = "sortir_du_coma"
+	ActionEat      = "manger"
+
+	napHealth = 20
+)
+
+var ErrRefused = errors.New("refused")
+
+type Input struct {
+	Action string
+	Dir    string // n, ne, e, se, s, so, o, no
+	Eat    map[string]int
+}
+
+type Result struct {
+	Messages []string
+	Found    map[string]int
+}
+
+var dirDelta = map[string][2]int{
+	"n": {-1, 0}, "ne": {-1, 1}, "e": {0, 1}, "se": {1, 1},
+	"s": {1, 0}, "so": {1, -1}, "o": {0, -1}, "no": {-1, -1},
+}
+
+// builtinMove is used when the content defines no se_deplacer action.
+var builtinMove = content.Action{ID: "se_deplacer", Name: "Se déplacer", Kind: "move", Energy: 2}
+
+// comaExit is a built-in action: Kind is "" because content validation does not allow a coma kind.
+var comaExit = content.Action{ID: ActionComaExit, Name: "Sortir du coma"}
+
+func refuse(format string, args ...any) error {
+	return fmt.Errorf("%w: %s", ErrRefused, fmt.Sprintf(format, args...))
+}
+
+func clone(s State) State {
+	out := s
+	out.Vitals = cloneMap(s.Vitals)
+	out.Inventory = cloneMap(s.Inventory)
+	out.Equipped = cloneMap(s.Equipped)
+	out.Aptitudes = cloneMap(s.Aptitudes)
+	if s.Camp != nil {
+		p := *s.Camp
+		out.Camp = &p
+	}
+	if s.Log != nil {
+		out.Log = append([]string{}, s.Log...)
+	}
+	return out
+}
+
+func cloneMap[K comparable, V any](m map[K]V) map[K]V {
+	if m == nil {
+		return nil
+	}
+	out := make(map[K]V, len(m))
+	for k, v := range m {
+		out[k] = v
+	}
+	return out
+}
+
+func owns(s *State, id string) bool { return id == "" || s.Inventory[id] > 0 }
+
+func atCamp(s *State) bool { return s.Camp != nil && *s.Camp == s.Pos }
+
+// terrainAt resolves a cell's terrain, honouring the island's per-cell overrides.
+func terrainAt(c *content.Content, p Pos) (content.Terrain, bool) {
+	is, ok := c.Islands[p.Island]
+	if !ok || p.Row < 0 || p.Row > 8 || p.Col < 0 || p.Col > 8 {
+		return content.Terrain{}, false
+	}
+	id := is.Grid[p.Row][p.Col]
+	if sp, ok := is.Special[content.CellLabel(p.Row, p.Col)]; ok {
+		id = sp
+	}
+	t, ok := c.Terrains[id]
+	return t, ok
+}
+
+func moveAction(c *content.Content) content.Action {
+	if a, ok := c.Actions["se_deplacer"]; ok {
+		return a
+	}
+	return builtinMove
+}
+
+// cellActions lists the actions that belong to the current cell, before any state-dependent filtering.
+func cellActions(s *State, c *content.Content) []content.Action {
+	var out []content.Action
+	seen := map[string]bool{}
+	add := func(a content.Action) {
+		if !seen[a.ID] {
+			seen[a.ID] = true
+			out = append(out, a)
+		}
+	}
+	camp := atCamp(s)
+	if t, ok := terrainAt(c, s.Pos); ok {
+		for _, id := range t.Actions {
+			if a, ok := c.Actions[id]; ok && (camp || !a.CampOnly) {
+				add(a)
+			}
+		}
+	}
+	if camp {
+		var ids []string
+		for id, a := range c.Actions {
+			if a.CampOnly {
+				ids = append(ids, id)
+			}
+		}
+		sort.Strings(ids)
+		for _, id := range ids {
+			add(c.Actions[id])
+		}
+	}
+	add(moveAction(c))
+	return out
+}
+
+// Available lists the actions possible now on the player's cell, evaluated at the current time.
+// The built-in coma exit is a content.Action with an empty Kind. Terrain actions are listed even
+// when their required item is missing (Do refuses them); camp actions are listed only when owned.
+func Available(s *State, c *content.Content) []content.Action {
+	return availableAt(s, c, time.Now())
+}
+
+func availableAt(s *State, c *content.Content, now time.Time) []content.Action {
+	if s.InComa {
+		if !now.Before(s.ComaUntil) {
+			return []content.Action{comaExit}
+		}
+		return nil
+	}
+	today := dayIn(now, parisLoc)
+	camp := atCamp(s)
+	var out []content.Action
+	for _, a := range cellActions(s, c) {
+		switch a.Kind {
+		case "camp_install":
+			t, _ := terrainAt(c, s.Pos)
+			if s.Camp != nil || !t.CampAllowed {
+				continue
+			}
+		case "nap":
+			if !camp || s.Inventory[NapItem] <= 0 || s.NapDay == today {
+				continue
+			}
+		}
+		if a.CampOnly && !owns(s, a.Requires) {
+			continue
+		}
+		out = append(out, a)
+	}
+	return out
+}
+
+// Do advances the clocks and executes one action. A refusal leaves s untouched.
+func Do(s *State, c *content.Content, cfg config.Config, r RNG, in Input, now time.Time) (Result, error) {
+	w := clone(*s)
+	Advance(&w, c, cfg, now)
+	res := Result{}
+	var err error
+	switch in.Action {
+	case ActionComaExit:
+		err = leaveComa(&w, cfg, now, &res)
+	case ActionEat:
+		err = eat(&w, c, in.Eat, &res)
+	default:
+		err = doCellAction(&w, c, cfg, r, in, now, &res)
+	}
+	if err != nil {
+		return Result{}, err
+	}
+	*s = w
+	return res, nil
+}
+
+func leaveComa(s *State, cfg config.Config, now time.Time, res *Result) error {
+	if !s.InComa || now.Before(s.ComaUntil) {
+		return refuse("Vous n'êtes pas en mesure de sortir du coma.")
+	}
+	s.InComa = false
+	s.Vitals[content.Sante] = max(cfg.ComaWakeHealth, 1)
+	if s.Camp != nil {
+		s.Pos = *s.Camp
+	} else {
+		s.Pos = s.Start
+	}
+	res.Messages = append(res.Messages, "Vous sortez du coma.")
+	return nil
+}
+
+func eat(s *State, c *content.Content, eatMap map[string]int, res *Result) error {
+	if s.InComa {
+		return refuse("Vous êtes dans le coma.")
+	}
+	if len(eatMap) == 0 {
+		return refuse("Vous n'avez rien choisi à manger.")
+	}
+	ids := make([]string, 0, len(eatMap))
+	for id, q := range eatMap {
+		rs, ok := c.Resources[id]
+		switch {
+		case !ok || !rs.Consumable:
+			return refuse("Vous ne pouvez pas manger cela.")
+		case q < 1:
+			return refuse("Quantité invalide.")
+		case q > s.Inventory[id]:
+			return refuse("Vous n'en avez pas assez : %s.", rs.Name)
+		}
+		ids = append(ids, id)
+	}
+	sort.Strings(ids)
+	for _, id := range ids {
+		q := eatMap[id]
+		rs := c.Resources[id]
+		for i := 0; i < q; i++ {
+			for _, v := range allVitals {
+				if d, ok := rs.Eat[v]; ok {
+					addVital(s, v, d)
+				}
+			}
+		}
+		if s.Inventory[id] -= q; s.Inventory[id] <= 0 {
+			delete(s.Inventory, id)
+		}
+		res.Messages = append(res.Messages, fmt.Sprintf("Vous mangez %d x %s.", q, rs.Name))
+	}
+	return nil
+}
+
+func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Input, now time.Time, res *Result) error {
+	if s.InComa {
+		return refuse("Vous êtes dans le coma.")
+	}
+	var act content.Action
+	found := false
+	for _, a := range cellActions(s, c) {
+		if a.ID == in.Action {
+			act, found = a, true
+			break
+		}
+	}
+	if !found {
+		return refuse("Cette action n'est pas possible ici.")
+	}
+	if !owns(s, act.Requires) {
+		return refuse("Il vous manque un objet nécessaire.")
+	}
+	if s.Vitals[content.Energie] < act.Energy {
+		return refuse("Vous n'avez pas assez d'énergie.")
+	}
+	switch act.Kind {
+	case "move":
+		return move(s, c, act, in.Dir, res)
+	case "gather":
+		return gather(s, cfg, r, act, res)
+	case "drink", "wash":
+		if act.Vital == "" || act.Max < act.Min {
+			return refuse("Action indisponible.")
+		}
+		s.Vitals[content.Energie] -= act.Energy
+		addVital(s, act.Vital, act.Min+r.Intn(act.Max-act.Min+1))
+		res.Messages = append(res.Messages, act.Name+".")
+	case "camp_install":
+		t, _ := terrainAt(c, s.Pos)
+		if s.Camp != nil {
+			return refuse("Vous avez déjà un campement.")
+		}
+		if !t.CampAllowed {
+			return refuse("Impossible d'installer un campement ici.")
+		}
+		p := s.Pos
+		s.Camp = &p
+		res.Messages = append(res.Messages, "Vous installez votre campement.")
+	case "nap":
+		today := dayIn(now, parisLoc)
+		switch {
+		case !atCamp(s):
+			return refuse("Vous devez être à votre campement.")
+		case s.Inventory[NapItem] <= 0:
+			return refuse("Il vous faut un hamac.")
+		case s.NapDay == today:
+			return refuse("Vous avez déjà fait la sieste aujourd'hui.")
+		}
+		s.NapDay = today
+		s.Vitals[content.Energie] = 100
+		addVital(s, content.Sante, napHealth)
+		res.Messages = append(res.Messages, "Vous faites une sieste réparatrice.")
+	default:
+		return refuse("Action inconnue.")
+	}
+	return nil
+}
+
+func move(s *State, c *content.Content, act content.Action, dir string, res *Result) error {
+	d, ok := dirDelta[dir]
+	if !ok {
+		return refuse("Direction invalide.")
+	}
+	dest := Pos{Island: s.Pos.Island, Row: s.Pos.Row + d[0], Col: s.Pos.Col + d[1]}
+	t, ok := terrainAt(c, dest)
+	if !ok {
+		return refuse("Vous ne pouvez pas aller dans cette direction.")
+	}
+	if t.Marine && s.Inventory[BoatItem] <= 0 {
+		return refuse("Il vous faut une barque pour aller sur l'eau.")
+	}
+	s.Vitals[content.Energie] -= act.Energy
+	s.Pos = dest
+	res.Messages = append(res.Messages, "Vous vous déplacez : "+t.Name+".")
+	return nil
+}
+
+// gather treats an empty Quantity as "normal".
+func gather(s *State, cfg config.Config, r RNG, act content.Action, res *Result) error {
+	rng := cfg.GatherNormal
+	if act.Quantity == "high" {
+		rng = cfg.GatherHigh
+	}
+	if act.Yields == "" || rng[1] < rng[0] {
+		return refuse("Action indisponible.")
+	}
+	q := rng[0] + r.Intn(rng[1]-rng[0]+1)
+	s.Vitals[content.Energie] -= act.Energy
+	s.Inventory[act.Yields] += q
+	res.Found = map[string]int{act.Yields: q}
+	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, act.Yields))
+	return nil
+}

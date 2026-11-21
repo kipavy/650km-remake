@@ -16,6 +16,7 @@ type Pos struct {
 type State struct {
 	Vitals         map[content.Vital]int
 	Pos            Pos
+	Start          Pos
 	Camp           *Pos
 	Inventory      map[string]int
 	Equipped       map[string]string
@@ -42,6 +43,7 @@ func NewState(c *content.Content, start Pos, now time.Time) State {
 	return State{
 		Vitals:     vitals,
 		Pos:        start,
+		Start:      start,
 		Inventory:  map[string]int{},
 		Equipped:   map[string]string{},
 		Level:      1,
