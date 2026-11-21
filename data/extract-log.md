@@ -63,6 +63,8 @@
 
 - Coût de fabrication, ligne moule_en_sable_a_vert_pour_gros_fer_de_masse ignorée : lignes petit/gros fer de masse inversées (liens croisés ; les totaux de la même page, Bidouilles de fonderie et Livres.wiki donnent 100 argile + 100 sable à vert, Livre du forgeron 3)
 - Coût de fabrication, ligne moule_en_sable_a_vert_pour_petit_fer_de_masse ignorée : lignes petit/gros fer de masse inversées (liens croisés ; les totaux de la même page, Bidouilles de fonderie et Livres.wiki donnent 50 argile + 50 sable à vert, Livre du forgeron 2)
+- ilot : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — Melanah : 7 lagons + l'îlot = 8 maritimes
+- rocher_pourpre : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — Namoha : 18 lagons + le rocher pourpre = 19 maritimes ; « jumeau » du Lagon
 
 ## Livres
 
@@ -186,28 +188,25 @@
 
 ## Îles
 
-- Mokona H7 revendiquée par montagne et statue_de_l_ancien ; statue_de_l_ancien l'emporte
 - Namoha E6 : source sous le lieu les_six_freres ; special garde les_six_freres
 - Nowel : aucune coordonnée dans Terrains.wiki (ses terrains enneigés n'y ont pas de fiche) ; île non générée
 
-## Îles : cases sans coordonnées
+## Îles : carte (image) contre Terrains.wiki
 
-- Inaho : 22 cases sans coordonnées, seul plage manque (22) : rempli avec certitude (wiki)
-- Karaho : 41 cases sans coordonnées, manques map[lisiere:9 plage:25 plaine:5] ; placement heuristique (guess) : plage 25/25, lisiere 9/9, plaine 5/5, 2 cases restantes en plage
-- Melanah : 28 cases sans coordonnées, manques map[lisiere:9 plage:16 plaine:3] ; placement heuristique (guess) : plage 16/16, lisiere 9/9, plaine 3/3
-- Mokona : 30 cases sans coordonnées, manques map[montagne:2 plage:29] ; placement heuristique (guess) : plage 29/29, montagne 1/2
-- Namoha : 13 cases sans coordonnées, manques map[plage:11 plaine:2] ; placement heuristique (guess) : plage 11/11, plaine 2/2
-- Shaolan : 23 cases sans coordonnées, manques map[jungle:1 lagon:1 plage:18 plaine:4] ; placement heuristique (guess) : plage 18/18, lagon 1/1, plaine 4/4, jungle 0/1
+- Inaho A4 : plage sur la carte, pirogue_de_haka dans Terrains.wiki ; la carte l'emporte
+- Karaho G4 : colline sur la carte, ruine dans Terrains.wiki ; la carte l'emporte
+- Mokona B9 : plage sur la carte, volcan dans Terrains.wiki ; la carte l'emporte
+- Namoha E3 : marais sur la carte, temple_des_devs dans Terrains.wiki ; la carte l'emporte
+- Namoha E3 : temple_des_devs absent de la carte (qui montre marais) ; gardé dans special seulement
 
 ## Îles : contrôle croisé avec les pages d'île
 
-- Karaho : grotte (I7) absent du tableau des terrains rares de Karaho.wiki ; conservé
-- Karaho : plage compte 25 sur Karaho.wiki, 27 dans la grille
-- Karaho : ruine en G4 dans Terrains.wiki, en C4 sur Karaho.wiki ; corrigé d'après la page d'île
-- Melanah : grotte (H3) absent du tableau des terrains rares de Melanah.wiki ; conservé
-- Melanah : ilot (H5) absent du tableau des terrains rares de Melanah.wiki ; conservé
-- Mokona : montagne compte 4 sur Mokona.wiki, 3 dans la grille
-- Namoha : source (E6) absent du tableau des terrains rares de Namoha.wiki ; conservé
-- Shaolan : ilot (E2) absent du tableau des terrains rares de Shaolan.wiki ; conservé
-- Shaolan : jungle compte 13 sur Shaolan.wiki, 12 dans la grille
-- Shaolan : montagne compte 4 sur Shaolan.wiki, 5 dans la grille
+- Inaho : pirogue_de_haka en A4 sur Inaho.wiki, en A3 sur la carte
+- Karaho : lisiere compte 9 sur Karaho.wiki, 10 sur la carte
+- Karaho : plaine compte 5 sur Karaho.wiki, 6 sur la carte
+- Mokona : montagne compte 4 sur Mokona.wiki, 3 sur la carte
+- Namoha : marais compte 18 sur Namoha.wiki, 19 sur la carte
+- Shaolan : jungle compte 13 sur Shaolan.wiki, 12 sur la carte
+- Shaolan : lagon compte 10 sur Shaolan.wiki, 9 sur la carte
+- Shaolan : montagne compte 4 sur Shaolan.wiki, 5 sur la carte
+- Shaolan : plage compte 18 sur Shaolan.wiki, 19 sur la carte

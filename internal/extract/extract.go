@@ -50,6 +50,9 @@ func Extract(dir string) (*Bundle, *Log, error) {
 		return nil, nil, err
 	}
 
+	for _, id := range sortedKeys(mapMarine) {
+		log.Add("Corrections", "%s : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — %s", id, mapMarine[id])
+	}
 	known := map[string]bool{}
 	for _, a := range b.Actions {
 		known[a.ID] = true

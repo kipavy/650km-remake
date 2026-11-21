@@ -52,7 +52,7 @@ func terrainSheets(dir string) ([]terrainSheet, error) {
 			sh.ID, sh.Name, sh.Source = ID(name), name, "wiki"
 			sh.Color = strings.TrimSpace(p["couleur"])
 			sh.Banner = firstFile(p["banniere"])
-			sh.Marine = kind == marine
+			sh.Marine = kind == marine || mapMarine[sh.ID] != ""
 			sh.CampAllowed = strings.Contains(p["action"], "Installer son campement")
 			sh.Overlay = strings.Contains(p["action"], "ne remplace pas le terrain d'origine")
 			sh.Actions = terrainActions(p["action"], alias)
@@ -131,4 +131,11 @@ func appendUnique(list []string, s string) []string {
 		}
 	}
 	return append(list, s)
+}
+
+// mapMarine lists rare terrains that the island map captions count as
+// maritime although Terrains.wiki files them as land.
+var mapMarine = map[string]string{
+	"ilot":           "Melanah : 7 lagons + l'îlot = 8 maritimes",
+	"rocher_pourpre": "Namoha : 18 lagons + le rocher pourpre = 19 maritimes ; « jumeau » du Lagon",
 }

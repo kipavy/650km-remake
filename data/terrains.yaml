@@ -247,7 +247,7 @@
   name: Îlot
   color: '#35c9ff'
   banner: ""
-  marine: false
+  marine: true
   camp_allowed: false
   actions:
     - ramasser_des_coquillages
@@ -446,7 +446,7 @@
   name: Rocher pourpre
   color: '#6ad8f9'
   banner: ""
-  marine: false
+  marine: true
   camp_allowed: false
   actions:
     - boire_de_l_eau_salee

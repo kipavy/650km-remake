@@ -7,78 +7,69 @@ est régénéré dans `extract-log.md`. Les corrections sont codées dans l'extr
 (`internal/extract`) pour que la régénération les reproduise ; rien n'est retouché à la main
 dans les YAML.
 
-Les images du wiki n'ont pas été archivées (`sources/wiki/images` est vide, le CDN Fandom
-répond 403). La comparaison des grilles avec `Carte_<île>.jpg` prévue au plan est donc
-impossible ; les grilles sont contrôlées contre le tableau « Terrains » (nombre de cases)
-et le tableau « Terrains rares » (coordonnées) de chaque page d'île.
+Les grilles des îles viennent des cartes du wiki (`sources/wiki/images/<Île>_environnement.jpg`,
+une icône de terrain par case), retranscrites case par case dans
+`internal/extract/grids/<île>.txt` (règle H2 du contrôleur : la carte fait foi).
 
 ## Îles
 
-Source : champs `cn<Île>` des fiches de `Terrains.wiki`.
+Source de la grille : la transcription de la carte (`internal/extract/grids/<île>.txt`,
+9 lignes de 9 ids, `source: wiki`). Chaque icône a été comparée aux icônes de terrain de
+`sources/wiki/images` (Plage, Jungle — plusieurs palmiers —, Lisière — un palmier et un
+buisson —, Plaine — une touffe —, Clairière — touffes et buisson —, Colline, Montagne, Grotte —
+montagne percée —, etc.) en agrandissant les cartes. Les cercles bleus unis sont des Lagons :
+c'est l'icône du Lagon, et chacun correspond exactement à une coordonnée Lagon de
+`Terrains.wiki` ; le terrain `mer` n'a donc pas été nécessaire. Les coordonnées de
+`Terrains.wiki` ne servent plus qu'aux lieux posés sur un terrain (Capitale, Les six frères)
+et au contrôle croisé.
 
-**Le wiki ne donne aucune coordonnée pour la Plage et la Plaine, ni pour la Lisière de
-Karaho et de Melanah.** Ce sont pourtant les terrains les plus fréquents. Les tableaux de
-chaque page d'île totalisent 81 cases sans case « mer » à part lagon et barrière : les cases
-sans coordonnées sont donc des terres. Elles sont remplies avec les terrains dont le
-compte de la page d'île dépasse les coordonnées trouvées (règle H du contrôleur) :
+Terres / mers comptées sur la grille contre la légende de chaque carte (mers = terrains
+`marine`) :
 
-- si un seul terrain manque, et exactement autant que de cases vides, le remplissage est
-  certain (`source: wiki`) ;
-- sinon, heuristique, et l'île passe en `source: guess` :
-  1. les cases vides sont classées « côtières » (bord de la grille, ou voisine — 8 directions —
-     d'un terrain marin) ou « intérieures », chacune dans l'ordre de lecture (A1, A2… I9) ;
-  2. la plage prend d'abord les cases côtières, puis les terrains marins manquants les
-     côtières restantes, puis les autres terrains (plus gros manque d'abord) les intérieures
-     en premier ;
-  3. un manque qui dépasse les cases vides est tronqué ; des cases vides en trop deviennent plage.
+| Île | grille | légende | |
+|---|---|---|---|
+| Shaolan | 68 / 13 | 67 / 14 | écart ; Shaolan.wiki note que A2 et C1 « paraissent maritimes mais sont terrestres » |
+| Mokona | 71 / 10 | 71 / 10 | = |
+| Inaho | 64 / 17 | 64 / 17 | = |
+| Karaho | 75 / 6 | 75 / 6 | = |
+| Melanah | 73 / 8 | 73 / 8 | = (l'îlot compte comme mer) |
+| Namoha | 62 / 19 | 62 / 19 | = (le rocher pourpre compte comme mer) |
 
-Le terrain `ocean` n'existe plus.
+Désaccords carte / wiki (la carte l'emporte) :
 
-| Île | cases vides | manques (page d'île − coordonnées) | résultat | source |
-|---|---|---|---|---|
-| Shaolan | 23 | plage 18, plaine 4, jungle 1, lagon 1 | plage 18, lagon 1, plaine 4, jungle 0/1 | guess |
-| Mokona | 30 | plage 29, montagne 2 | plage 29, montagne 1/2 | guess |
-| Inaho | 22 | plage 22 | plage 22 | wiki |
-| Karaho | 41 | plage 25, lisière 9, plaine 5 | plage 25 + 2 en trop, lisière 9, plaine 5 | guess |
-| Melanah | 28 | plage 16, lisière 9, plaine 3 | plage 16, lisière 9, plaine 3 | guess |
-| Namoha | 13 | plage 11, plaine 2 | plage 11, plaine 2 | guess |
-
-Après remplissage, seuls restent en écart avec les pages d'île : Shaolan jungle 12/13 et
-montagne 5/4 (voir plus bas), Mokona montagne 3/4, Karaho plage 27/25. Shaolan C1, que
-Shaolan.wiki dit terrestre, est une plage. Les cartes (images) ou une capture du jeu
-permettraient de remplacer les placements devinés.
-
-Corrections et incohérences relevées :
-
-- **Karaho, Ruine** : `Terrains.wiki` la place en G4, où elle écrase une Colline ;
-  `Karaho.wiki` la place en C4. Avec C4, les 3 collines (G4, G5, H4) correspondent au tableau
-  de Karaho.wiki : la page d'île est retenue (règle générale : quand le tableau « Terrains
-  rares » d'une page d'île contredit `Terrains.wiki`, la page d'île l'emporte).
-- **Shaolan** : `Terrains.wiki` liste 5 montagnes (A7, A8, A9, B8, B9) alors que la fiche
-  et `Shaolan.wiki` en annoncent 4 ; 12 jungles et 9 lagons au lieu de 13 et 10. Le tableau
-  de Shaolan.wiki totalise exactement 81 cases avec les terrains rares, donc une des 5
-  montagnes est fausse et il manque une jungle et un lagon. Sans la carte, impossible de
-  savoir lesquels : les 5 montagnes sont gardées ; le lagon manquant est placé par l'heuristique,
-  la jungle manquante ne trouve plus de case vide (23 cases pour 24 manques).
-- **Mokona H7** : revendiquée par la Montagne et la Statue de l'ancien (les deux pages
-  d'île et de terrains placent la statue en H7) ; la statue l'emporte (règle « rare »).
-  Mokona.wiki annonce 4 montagnes, `Terrains.wiki` n'en liste que 3 (2 après la statue).
+- **Shaolan** : la carte compte plage 19, jungle 12, lagon 9, montagne 5 ; Shaolan.wiki dit
+  18, 13, 10, 4 (même total). Toutes les coordonnées de `Terrains.wiki` sont confirmées par
+  la carte.
+- **Mokona** : Volcan en B6 et B8 sur la carte, B6 et B9 dans `Terrains.wiki` (B9 est une
+  plage). 3 montagnes (G6, G7, H6) contre 4 sur Mokona.wiki ; H7 est la Statue de l'ancien
+  (les deux sources wiki la mettent aussi en H7).
+- **Inaho** : Pirogue de Haka en A3 sur la carte, A4 dans `Terrains.wiki` et Inaho.wiki
+  (A4 est une plage). Le reste correspond exactement au tableau d'Inaho.wiki.
+- **Karaho** : Ruine en C4 (comme Karaho.wiki ; `Terrains.wiki` dit G4, qui est une colline).
+  Lisière 10 et plaine 6 contre 9 et 5 sur Karaho.wiki. La Grotte (I7) et le Désert aride
+  (C8) sont bien sur la carte.
+- **Melanah** : la carte correspond exactement au tableau de Melanah.wiki.
+- **Namoha** : la carte montre un Marais en E3, où `Terrains.wiki` place le Temple des devs
+  (lieu sans doute ajouté après la carte) ; marais 19 contre 18 sur Namoha.wiki. Le temple
+  est gardé dans `special` (E3) au-dessus du marais.
 - **Lieux posés sur un terrain** : la Capitale et Les six frères « ne remplacent pas le
-  terrain d'origine » (Terrains.wiki). Ils vont seulement dans `special`, la grille garde le
-  terrain dessous. À Namoha, Vince est sur la Source (E6) : `special` garde `les_six_freres`,
-  la grille garde `source`. À Melanah, Mike (G7) est posé sur une case remplie par l'heuristique.
-- Terrains rares de `Terrains.wiki` absents du tableau de la page d'île, gardés : Grotte
-  (Karaho I7, Melanah H3), Îlot (Melanah H5, Shaolan E2 — Shaolan.wiki le compte dans les
-  terrains classiques), Source (Namoha E6).
-- **Nowel** n'est pas générée : ses terrains enneigés (banquise, plaine/colline/montagne
-  enneigées) n'ont pas de fiche dans `Terrains.wiki`, donc aucune coordonnée.
-- `special` contient tous les terrains des sections « Terrains rares » et « Terrains
-  spéciaux ».
+  terrain d'origine » (Terrains.wiki) ; ils ne sont pas dessinés sur les cartes et vont
+  seulement dans `special`, aux coordonnées de `Terrains.wiki`. À Namoha, Vince est sur la
+  Source (E6) : `special` garde `les_six_freres`.
+- `special` contient aussi chaque case de la grille occupée par un terrain des sections
+  « Terrains rares » et « Terrains spéciaux ».
+- **Nowel** n'est pas générée : `Carte_nowel.jpg` est un dessin (un sapin enneigé sur un
+  quadrillage), pas une icône par case ; les limites banquise / plaine / colline / montagne
+  enneigées ne se lisent pas case par case, et ces terrains n'ont pas de fiche dans
+  `Terrains.wiki`.
 
 ## Terrains
 
-- `marine: true` seulement pour la section « Terrains marins » (Barrière de corail, Lagon).
-  Le wiki précise qu'aucun terrain rare n'est marin.
+- `marine: true` pour la section « Terrains marins » (Barrière de corail, Lagon), et aussi
+  pour l'**Îlot** et le **Rocher pourpre** bien que `Terrains.wiki` dise qu'aucun terrain rare
+  n'est marin : les légendes des cartes les comptent parmi les cases maritimes (Melanah :
+  7 lagons + l'îlot = 8 ; Namoha : 18 lagons + le rocher = 19), et le Rocher pourpre est le
+  « jumeau » du Lagon. Il faut donc une barque pour y aller.
 - Les actions d'un terrain sont limitées aux actions extraites (voir `extract-log.md`,
   « Actions de terrain retirées ») : chasse, appâts, pièges, filets, panier de crabes, pêche,
   cueillette de plantes, recherche de minéraux, plongées, torches, ruines, survivants,

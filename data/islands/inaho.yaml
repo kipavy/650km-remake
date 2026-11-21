@@ -2,7 +2,7 @@ id: inaho
 name: Inaho
 start: false
 grid:
-  - [jungle, lagon, plage, pirogue_de_haka, site_de_crash, plage, plage, lagon, barriere_de_corail]
+  - [jungle, lagon, pirogue_de_haka, plage, site_de_crash, plage, plage, lagon, barriere_de_corail]
   - [jungle, jungle, plage, desert, desert, plage, epave_pirate, plage, lagon]
   - [lagon, plage, desert, desert, statue_de_l_ancien, desert, desert, plage, lagon]
   - [lagon, plage, jungle, jungle, source, jungle, lisiere, plage, lagon]
@@ -12,7 +12,7 @@ grid:
   - [vieille_epave, montagne, montagne, colline, site_de_crash, montagne, montagne, montagne, cimetiere]
   - [barriere_de_corail, lagon, lagon, lagon, lagon, plage, plage, plage, cimetiere]
 special:
-  A4: pirogue_de_haka
+  A3: pirogue_de_haka
   A5: site_de_crash
   B7: epave_pirate
   C5: statue_de_l_ancien

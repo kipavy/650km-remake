@@ -1,6 +1,7 @@
 package extract
 
 import (
+	"embed"
 	"fmt"
 	"regexp"
 	"sort"
@@ -11,12 +12,12 @@ import (
 )
 
 var (
-	cellRe          = regexp.MustCompile(`\b([A-I])\s*-?\s*([1-9])\b`)
-	terrainLinkRe   = regexp.MustCompile(`\[\[Terrains#([^|\]]+)`)
-	startIslandID   = "shaolan"
-	topicIslands    = "Îles"
-	topicIslandChk  = "Îles : contrôle croisé avec les pages d'île"
-	topicIslandFill = "Îles : cases sans coordonnées"
+	cellRe         = regexp.MustCompile(`\b([A-I])\s*-?\s*([1-9])\b`)
+	terrainLinkRe  = regexp.MustCompile(`\[\[Terrains#([^|\]]+)`)
+	startIslandID  = "shaolan"
+	topicIslands   = "Îles"
+	topicIslandChk = "Îles : contrôle croisé avec les pages d'île"
+	topicIslandImg = "Îles : carte (image) contre Terrains.wiki"
 )
 
 func parseCells(s string) []string {
@@ -27,7 +28,9 @@ func parseCells(s string) []string {
 	return out
 }
 
-// Islands builds the 9x9 grid of every island from the cn<Island> fields of Terrains.wiki.
+// Islands builds every island from the transcription of its map image
+// (grids/<island>.txt), cross-checked against the cn<Island> fields of
+// Terrains.wiki, which also place the locations drawn on no map.
 func Islands(dir string) ([]content.Island, error) {
 	return islands(dir, nil)
 }
@@ -75,27 +78,11 @@ func island(dir, name string, sheets []terrainSheet, byID map[string]terrainShee
 	if err != nil {
 		return is, false, err
 	}
+	img, err := imageGrid(is.ID, byID)
+	if err != nil {
+		return is, false, err
+	}
 	counts, rares := islandPageTables(page)
-	for _, id := range sortedKeys(rares) {
-		if _, known := byID[id]; !known {
-			log.Add(topicIslandChk, "%s : terrain rare %q de la page d'île inconnu de Terrains.wiki", name, id)
-			continue
-		}
-		got, want := cells[id], rares[id]
-		if !sameSet(got, want) {
-			log.Add(topicIslandChk, "%s : %s en %s dans Terrains.wiki, en %s sur %s.wiki ; corrigé d'après la page d'île",
-				name, id, strings.Join(got, ", "), strings.Join(want, ", "), name)
-			if _, ok := cells[id]; !ok {
-				order = append(order, id)
-			}
-			cells[id] = want
-		}
-	}
-	for _, id := range order {
-		if k := byID[id].Kind; (k == rare || k == special) && rares[id] == nil {
-			log.Add(topicIslandChk, "%s : %s (%s) absent du tableau des terrains rares de %s.wiki ; conservé", name, id, strings.Join(cells[id], ", "), name)
-		}
-	}
 
 	claims := map[string][]string{}
 	for _, id := range order {
@@ -111,25 +98,16 @@ func island(dir, name string, sheets []terrainSheet, byID map[string]terrainShee
 			claims[c] = append(claims[c], id)
 		}
 	}
+	onImage := map[string]bool{}
 	for r := 0; r < 9; r++ {
 		for col := 0; col < 9; col++ {
 			label := content.CellLabel(r, col)
-			ids := claims[label]
-			switch {
-			case len(ids) == 0:
-				continue // filled by fillUncovered
-			case len(ids) > 1:
-				win := ids[0]
-				for _, id := range ids {
-					if k := byID[id].Kind; k == rare || k == special {
-						win = id
-					}
-				}
-				log.Add(topicIslands, "%s %s revendiquée par %s ; %s l'emporte", name, label, strings.Join(ids, " et "), win)
-				ids = []string{win}
-			}
-			id := ids[0]
+			id := img[r][col]
 			is.Grid[r][col] = id
+			onImage[id] = true
+			if wiki := claimWinner(claims[label], byID); wiki != "" && wiki != id {
+				log.Add(topicIslandImg, "%s %s : %s sur la carte, %s dans Terrains.wiki ; la carte l'emporte", name, label, id, wiki)
+			}
 			if k := byID[id].Kind; k == rare || k == special {
 				if prev, ok := is.Special[label]; ok {
 					log.Add(topicIslands, "%s %s : %s sous le lieu %s ; special garde %s", name, label, id, prev, prev)
@@ -139,8 +117,34 @@ func island(dir, name string, sheets []terrainSheet, byID map[string]terrainShee
 			}
 		}
 	}
-
-	fillUncovered(&is, counts, byID, log)
+	// rare locations of Terrains.wiki that the map does not show at all are kept
+	// as locations on top of the mapped terrain
+	for _, id := range order {
+		s := byID[id]
+		if s.Overlay || (s.Kind != rare && s.Kind != special) || onImage[id] {
+			continue
+		}
+		for _, c := range cells[id] {
+			if _, ok := is.Special[c]; !ok {
+				is.Special[c] = id
+				r, col, _ := content.ParseCell(c)
+				log.Add(topicIslandImg, "%s %s : %s absent de la carte (qui montre %s) ; gardé dans special seulement", name, c, id, is.Grid[r][col])
+			}
+		}
+	}
+	for _, id := range sortedKeys(rares) {
+		var mapped []string
+		for r := 0; r < 9; r++ {
+			for col := 0; col < 9; col++ {
+				if is.Grid[r][col] == id || is.Special[content.CellLabel(r, col)] == id {
+					mapped = append(mapped, content.CellLabel(r, col))
+				}
+			}
+		}
+		if !sameSet(mapped, rares[id]) {
+			log.Add(topicIslandChk, "%s : %s en %s sur %s.wiki, en %s sur la carte", name, id, strings.Join(rares[id], ", "), name, strings.Join(mapped, ", "))
+		}
+	}
 
 	got := map[string]int{}
 	for _, row := range is.Grid {
@@ -150,10 +154,42 @@ func island(dir, name string, sheets []terrainSheet, byID map[string]terrainShee
 	}
 	for _, id := range sortedKeys(counts) {
 		if counts[id] != got[id] {
-			log.Add(topicIslandChk, "%s : %s compte %d sur %s.wiki, %d dans la grille", name, id, counts[id], name, got[id])
+			log.Add(topicIslandChk, "%s : %s compte %d sur %s.wiki, %d sur la carte", name, id, counts[id], name, got[id])
 		}
 	}
 	return is, true, nil
+}
+
+// imageGrid reads the checked-in transcription of the island's map image
+// (grids/<island>.txt: 9 lines of 9 terrain ids, '#' starts a comment).
+func imageGrid(island string, byID map[string]terrainSheet) ([9][9]string, error) {
+	var g [9][9]string
+	b, err := gridFiles.ReadFile("grids/" + island + ".txt")
+	if err != nil {
+		return g, err
+	}
+	r := 0
+	for _, line := range strings.Split(strings.ReplaceAll(string(b), "\r\n", "\n"), "\n") {
+		line = strings.TrimSpace(line)
+		if line == "" || strings.HasPrefix(line, "#") {
+			continue
+		}
+		f := strings.Fields(line)
+		if r >= 9 || len(f) != 9 {
+			return g, fmt.Errorf("grids/%s.txt: line %d: want 9 rows of 9 terrain ids", island, r+1)
+		}
+		for c, id := range f {
+			if _, ok := byID[id]; !ok {
+				return g, fmt.Errorf("grids/%s.txt: %s: unknown terrain %q", island, content.CellLabel(r, c), id)
+			}
+			g[r][c] = id
+		}
+		r++
+	}
+	if r != 9 {
+		return g, fmt.Errorf("grids/%s.txt: %d rows, want 9", island, r)
+	}
+	return g, nil
 }
 
 // islandPageTables reads the "Terrains" (counts) and "Terrains rares" (cells) tables of an island page.
@@ -211,120 +247,26 @@ func sortedKeys[T any](m map[string]T) []string {
 	return keys
 }
 
-const beachID = "plage"
+//go:embed grids/*.txt
+var gridFiles embed.FS
 
-// fillUncovered gives every cell no terrain sheet covers one of the terrains
-// whose island-page count is short of the coordinates found. When a single
-// terrain is short by exactly the number of empty cells the result is certain
-// (source wiki); otherwise cells are placed by a heuristic and the island is
-// marked source guess:
-//   - empty cells are split into coastal ones (outer ring, or next to a marine
-//     terrain) and inland ones, each in reading order;
-//   - plage takes coastal cells first, then marine terrains the remaining
-//     coastal cells, then the other land terrains (largest shortfall first)
-//     take inland cells first;
-//   - shortfalls beyond the empty cells are dropped, extra empty cells become plage.
-func fillUncovered(is *content.Island, counts map[string]int, byID map[string]terrainSheet, log *Log) {
-	var coastal, inland []string
-	have := map[string]int{}
-	for r := 0; r < 9; r++ {
-		for c := 0; c < 9; c++ {
-			id := is.Grid[r][c]
-			if id != "" {
-				have[id]++
-				continue
-			}
-			label := content.CellLabel(r, c)
-			if r == 0 || r == 8 || c == 0 || c == 8 || nextToMarine(is, r, c, byID) {
-				coastal = append(coastal, label)
-			} else {
-				inland = append(inland, label)
-			}
-		}
-	}
-	empty := len(coastal) + len(inland)
-	if empty == 0 {
-		return
-	}
-	short := map[string]int{}
-	total := 0
-	for id, n := range counts {
-		if d := n - have[id]; d > 0 {
-			short[id] = d
-			total += d
-		}
-	}
-	if len(short) == 1 && total == empty {
-		for id := range short {
-			for _, l := range append(coastal, inland...) {
-				set(is, l, id)
-			}
-			log.Add(topicIslandFill, "%s : %d cases sans coordonnées, seul %s manque (%d) : rempli avec certitude (wiki)", is.Name, empty, id, short[id])
-		}
-		return
-	}
-
-	is.Source = "guess"
-	var marines, lands []string
-	for _, id := range sortedKeys(short) {
-		switch {
-		case id == beachID:
-		case byID[id].Marine:
-			marines = append(marines, id)
-		default:
-			lands = append(lands, id)
-		}
-	}
-	sort.SliceStable(lands, func(i, j int) bool { return short[lands[i]] > short[lands[j]] })
-	take := func(id string, n int, first, then *[]string) int {
-		placed := 0
-		for _, q := range []*[]string{first, then} {
-			for placed < n && len(*q) > 0 {
-				set(is, (*q)[0], id)
-				*q = (*q)[1:]
-				placed++
-			}
-		}
-		return placed
-	}
-	var parts []string
-	place := func(id string, first, then *[]string) {
-		got := take(id, short[id], first, then)
-		parts = append(parts, fmt.Sprintf("%s %d/%d", id, got, short[id]))
-	}
-	if short[beachID] > 0 {
-		place(beachID, &coastal, &inland)
-	}
-	for _, id := range marines {
-		place(id, &coastal, &inland)
-	}
-	for _, id := range lands {
-		place(id, &inland, &coastal)
-	}
-	if left := len(coastal) + len(inland); left > 0 {
-		take(beachID, left, &coastal, &inland)
-		parts = append(parts, fmt.Sprintf("%d cases restantes en %s", left, beachID))
-	}
-	log.Add(topicIslandFill, "%s : %d cases sans coordonnées, manques %v ; placement heuristique (guess) : %s",
-		is.Name, empty, short, strings.Join(parts, ", "))
-}
-
-func nextToMarine(is *content.Island, r, c int, byID map[string]terrainSheet) bool {
-	for dr := -1; dr <= 1; dr++ {
-		for dc := -1; dc <= 1; dc++ {
-			rr, cc := r+dr, c+dc
-			if rr < 0 || rr > 8 || cc < 0 || cc > 8 || (dr == 0 && dc == 0) {
-				continue
-			}
-			if byID[is.Grid[rr][cc]].Marine {
-				return true
-			}
+func contains(list []string, s string) bool {
+	for _, v := range list {
+		if v == s {
+			return true
 		}
 	}
 	return false
 }
 
-func set(is *content.Island, label, id string) {
-	r, c, _ := content.ParseCell(label)
-	is.Grid[r][c] = id
+// claimWinner resolves a cell claimed by several Terrains.wiki sheets: a rare
+// or special terrain beats a classic one.
+func claimWinner(ids []string, byID map[string]terrainSheet) string {
+	win := ""
+	for _, id := range ids {
+		if k := byID[id].Kind; win == "" || k == rare || k == special {
+			win = id
+		}
+	}
+	return win
 }

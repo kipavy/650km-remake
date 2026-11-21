@@ -3,14 +3,14 @@ name: Shaolan
 start: true
 grid:
   - [lagon, vieille_epave, lagon, lagon, lagon, lagon, montagne, montagne, montagne]
-  - [lagon, jungle, site_de_crash, plage, plage, colline, grotte_humide, montagne, montagne]
+  - [lagon, jungle, site_de_crash, plaine, plaine, colline, grotte_humide, montagne, montagne]
   - [plage, statue_de_l_ancien, jungle, jungle, source, colline, colline, colline, plage]
-  - [barriere_de_corail, plage, plage, pirogue_de_haka, lagon, plage, plaine, ruine, plage]
+  - [barriere_de_corail, plage, plage, pirogue_de_haka, lagon, plaine, plaine, ruine, plage]
   - [barriere_de_corail, ilot, lagon, plage, lisiere, lisiere, lisiere, lisiere, plage]
   - [barriere_de_corail, plage, jungle, jungle, jungle, jungle, source, jungle, plage]
   - [plage, lisiere, jungle, jungle, clairiere, jungle, arbre_creux, jungle, plage]
   - [plage, lisiere, lisiere, lisiere, lisiere, site_de_crash, lisiere, lisiere, plage]
-  - [lagon, plage, epave_pirate, plage, lagon, plaine, plaine, plaine, crique_sauvage]
+  - [lagon, plage, epave_pirate, plage, plage, plage, plage, plage, crique_sauvage]
 special:
   A2: vieille_epave
   B3: site_de_crash
@@ -28,4 +28,4 @@ special:
   H6: site_de_crash
   I3: epave_pirate
   I9: crique_sauvage
-source: guess
+source: wiki

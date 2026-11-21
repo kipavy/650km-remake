@@ -55,11 +55,9 @@ func TestTerrainsClairiere(t *testing.T) {
 	}
 }
 
-// Shaolan.wiki terrain table versus the Terrains.wiki coordinates: plage (18)
-// and plaine (4) have no coordinates anywhere on the wiki and fill the empty
-// cells (heuristic, source guess). Terrains.wiki lists 5 montagnes where the
-// table says 4, so with 23 empty cells for 24 missing ones the table's 13th
-// jungle cannot be placed (see data/CHANGES.md).
+// The Shaolan grid comes from the map image (grids/shaolan.txt). It agrees
+// with the Shaolan.wiki table except plage 19/18, jungle 12/13, lagon 9/10 and
+// montagne 5/4 (same total; the map wins, see data/CHANGES.md).
 func TestIslandShaolan(t *testing.T) {
 	is, err := Islands(wikiDir)
 	if err != nil {
@@ -87,16 +85,16 @@ func TestIslandShaolan(t *testing.T) {
 		}
 	}
 	want := map[string]int{
-		// classic terrains (Shaolan.wiki table; montagne 5 / jungle 12 as documented)
-		"plage": 18, "jungle": 12, "lisiere": 11, "lagon": 10, "colline": 4, "montagne": 5,
+		// classic terrains (map image)
+		"plage": 19, "jungle": 12, "lisiere": 11, "lagon": 9, "colline": 4, "montagne": 5,
 		"plaine": 4, "barriere_de_corail": 3, "clairiere": 1, "ilot": 1,
-		// rare terrains (Shaolan.wiki "Terrains rares" table)
+		// rare terrains (Shaolan.wiki "Terrains rares" table, same cells on the map)
 		"arbre_creux": 1, "crique_sauvage": 1, "epave_pirate": 1, "grotte_humide": 1,
 		"pirogue_de_haka": 1, "ruine": 1, "site_de_crash": 2, "source": 2,
 		"statue_de_l_ancien": 1, "vieille_epave": 1,
 	}
-	if s.Source != "guess" {
-		t.Errorf("shaolan source %q, want guess (heuristic fill)", s.Source)
+	if s.Source != "wiki" {
+		t.Errorf("shaolan source %q, want wiki", s.Source)
 	}
 	// Shaolan.wiki: C1 looks maritime but is land
 	if s.Grid[2][0] != "plage" {
@@ -133,9 +131,8 @@ func TestIslandsFullyFilled(t *testing.T) {
 				}
 			}
 		}
-		// Inaho: only plage is short, by exactly the number of empty cells
-		if i.ID == "inaho" && i.Source != "wiki" {
-			t.Errorf("inaho source %q, want wiki", i.Source)
+		if i.Source != "wiki" {
+			t.Errorf("%s source %q, want wiki", i.ID, i.Source)
 		}
 	}
 	ts, err := Terrains(wikiDir)
@@ -146,6 +143,77 @@ func TestIslandsFullyFilled(t *testing.T) {
 		if tr.ID == "ocean" {
 			t.Error("ocean placeholder terrain must be gone")
 		}
+	}
+}
+
+// Land/sea counts against the caption of each <Île>_environnement.jpg map.
+// Shaolan's caption says 67/14 but its map shows 13 sea cells; Shaolan.wiki
+// itself notes that A2 and C1 "look maritime but are land".
+func TestIslandMapCaptions(t *testing.T) {
+	is, err := Islands(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	ts, err := Terrains(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	marine := map[string]bool{}
+	for _, tr := range ts {
+		marine[tr.ID] = tr.Marine
+	}
+	want := map[string][2]int{
+		"shaolan": {68, 13}, "mokona": {71, 10}, "inaho": {64, 17},
+		"karaho": {75, 6}, "melanah": {73, 8}, "namoha": {62, 19},
+	}
+	got := map[string][2]int{}
+	for _, i := range is {
+		var land, sea int
+		for _, row := range i.Grid {
+			for _, id := range row {
+				if marine[id] {
+					sea++
+				} else {
+					land++
+				}
+			}
+		}
+		got[i.ID] = [2]int{land, sea}
+	}
+	if !reflect.DeepEqual(got, want) {
+		t.Errorf("land/sea = %v\nwant %v", got, want)
+	}
+}
+
+func TestIslandMapOverridesWiki(t *testing.T) {
+	is, err := Islands(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	cell := map[string]string{}
+	special := map[string]string{}
+	for _, i := range is {
+		for r, row := range i.Grid {
+			for c, id := range row {
+				cell[i.ID+" "+content.CellLabel(r, c)] = id
+			}
+		}
+		for k, v := range i.Special {
+			special[i.ID+" "+k] = v
+		}
+	}
+	for k, want := range map[string]string{
+		"inaho A3": "pirogue_de_haka", "inaho A4": "plage", // Terrains.wiki and Inaho.wiki: A4
+		"mokona B8": "volcan", "mokona B9": "plage", // Terrains.wiki: B6, B9
+		"namoha E3": "marais", // the map shows no temple
+		"karaho C4": "ruine", "karaho G4": "colline",
+	} {
+		if cell[k] != want {
+			t.Errorf("%s = %q, want %q", k, cell[k], want)
+		}
+	}
+	if special["namoha E3"] != "temple_des_devs" {
+		t.Errorf("namoha E3 special = %q", special["namoha E3"])
 	}
 }
 
@@ -371,13 +439,4 @@ func TestDataLoads(t *testing.T) {
 	if !reflect.DeepEqual(ids, []string{"inaho", "karaho", "melanah", "mokona", "namoha", "shaolan"}) {
 		t.Errorf("islands = %v", ids)
 	}
-}
-
-func contains(list []string, s string) bool {
-	for _, v := range list {
-		if v == s {
-			return true
-		}
-	}
-	return false
 }

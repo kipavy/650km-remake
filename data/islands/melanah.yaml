@@ -2,15 +2,15 @@ id: melanah
 name: Melanah
 start: false
 grid:
-  - [site_de_crash, colline, colline, plage, plage, plage, cratere, cratere, cratere]
-  - [colline, colline, colline, lisiere, jungle, lisiere, cratere, cratere, cratere]
+  - [site_de_crash, colline, colline, plage, lisiere, plage, cratere, cratere, cratere]
+  - [colline, colline, colline, lisiere, jungle, plage, cratere, cratere, cratere]
   - [plage, colline, lisiere, jungle, jungle, lisiere, statue_de_l_ancien, cratere, cratere]
-  - [lagon, plage, lisiere, source, jungle, jungle, lisiere, plage, lagon]
+  - [lagon, plage, plaine, source, jungle, jungle, lisiere, plage, lagon]
   - [lagon, plage, lisiere, jungle, lisiere, jungle, jungle, epave_pirate, lagon]
-  - [vieille_epave, montagne, montagne, montagne, lisiere, plaine, plaine, plage, lagon]
-  - [montagne, montagne, montagne, montagne, pirogue_de_haka, plage, plage, ruine, plage]
-  - [montagne, montagne, grotte, lagon, ilot, lagon, plage, site_de_crash, plage]
-  - [montagne, montagne, montagne, montagne, crique_sauvage, plage, plage, plage, plaine]
+  - [vieille_epave, montagne, montagne, montagne, plage, lisiere, lisiere, plage, lagon]
+  - [montagne, montagne, montagne, montagne, pirogue_de_haka, plage, plaine, ruine, plage]
+  - [montagne, montagne, grotte, lagon, ilot, lagon, plage, site_de_crash, plaine]
+  - [montagne, montagne, montagne, montagne, crique_sauvage, plage, plage, plage, plage]
 special:
   A1: site_de_crash
   C7: statue_de_l_ancien
@@ -24,4 +24,4 @@ special:
   H5: ilot
   H8: site_de_crash
   I5: crique_sauvage
-source: guess
+source: wiki

@@ -3,13 +3,13 @@ name: Karaho
 start: false
 grid:
   - [statue_de_l_ancien, plage, plage, plage, plage, plage, plage, plage, barriere_de_corail]
-  - [plage, plage, lisiere, clairiere, lisiere, lisiere, desert, site_de_crash, plage]
-  - [plage, lisiere, lisiere, ruine, jungle, lisiere, desert, desert_aride, plage]
+  - [plage, plaine, plaine, clairiere, lisiere, plage, desert, site_de_crash, plage]
+  - [plage, plaine, lisiere, ruine, jungle, lisiere, desert, desert_aride, plage]
   - [pirogue_de_haka, plage, jungle, jungle, jungle, jungle, lisiere, desert, plage]
   - [barriere_de_corail, epave_pirate, lisiere, jungle, jungle, source, clairiere, desert, barriere_de_corail]
-  - [crique_sauvage, plage, lisiere, plaine, plaine, jungle, plaine, plage, barriere_de_corail]
-  - [barriere_de_corail, plage, plaine, colline, colline, plaine, clairiere, plage, plage]
-  - [vieille_epave, plage, plage, colline, site_de_crash, plage, montagne, montagne, montagne]
+  - [crique_sauvage, plage, lisiere, lisiere, lisiere, jungle, lisiere, plage, barriere_de_corail]
+  - [barriere_de_corail, plage, plage, colline, colline, lisiere, clairiere, plaine, plage]
+  - [vieille_epave, plage, plaine, colline, site_de_crash, plaine, montagne, montagne, montagne]
   - [barriere_de_corail, plage, plage, plage, plage, plage, grotte, montagne, montagne]
 special:
   A1: statue_de_l_ancien
@@ -24,4 +24,4 @@ special:
   H5: site_de_crash
   I7: grotte
   I9: les_six_freres
-source: guess
+source: wiki
