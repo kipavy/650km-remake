@@ -25,13 +25,22 @@ type pageBase struct {
 	Flash          *flash
 }
 
-func (s *server) base(w http.ResponseWriter, r *http.Request) pageBase {
+// chrome fills the clock and CSRF token shared by every game page.
+func (s *server) chrome(r *http.Request) pageBase {
 	paris := s.now().In(s.cfg.Location)
-	return pageBase{Heure: paris.Hour(), Mn: paris.Minute(), Sec: paris.Second(), CSRF: csrfToken(r), Flash: takeFlash(w, r)}
+	return pageBase{Heure: paris.Hour(), Mn: paris.Minute(), Sec: paris.Second(), CSRF: csrfToken(r)}
+}
+
+// base is chrome plus the pending flash, which it consumes.
+func (s *server) base(w http.ResponseWriter, r *http.Request) pageBase {
+	b := s.chrome(r)
+	b.Flash = takeFlash(w, r)
+	return b
 }
 
 // loadState applies Advance, saves, and returns a copy; ok is false when a response was already written.
-func (s *server) loadState(w http.ResponseWriter, r *http.Request) (game.State, bool) {
+// A player without state goes to onNew, or is redirected to jouer.html when onNew is nil.
+func (s *server) loadState(w http.ResponseWriter, r *http.Request, onNew func(uid int64)) (game.State, bool) {
 	uid, _ := currentUser(r)
 	var st game.State
 	err := s.st.WithPlayer(uid, func(p *game.State) error {
@@ -40,7 +49,11 @@ func (s *server) loadState(w http.ResponseWriter, r *http.Request) (game.State, 
 		return nil
 	})
 	if errors.Is(err, store.ErrNoPlayer) {
-		http.Redirect(w, r, "/jeu/jouer.html", http.StatusSeeOther)
+		if onNew != nil {
+			onNew(uid)
+		} else {
+			http.Redirect(w, r, "/jeu/jouer.html", http.StatusSeeOther)
+		}
 		return st, false
 	}
 	if err != nil {
@@ -156,7 +169,7 @@ type inventaireData struct {
 }
 
 func (s *server) inventaire(w http.ResponseWriter, r *http.Request) {
-	st, ok := s.loadState(w, r)
+	st, ok := s.loadState(w, r, nil)
 	if !ok {
 		return
 	}
@@ -229,7 +242,7 @@ type fabricationData struct {
 }
 
 func (s *server) fabrication(w http.ResponseWriter, r *http.Request) {
-	st, ok := s.loadState(w, r)
+	st, ok := s.loadState(w, r, nil)
 	if !ok {
 		return
 	}
@@ -318,7 +331,7 @@ type campementData struct {
 }
 
 func (s *server) campement(w http.ResponseWriter, r *http.Request) {
-	st, ok := s.loadState(w, r)
+	st, ok := s.loadState(w, r, nil)
 	if !ok {
 		return
 	}
@@ -374,7 +387,7 @@ type aptitudesData struct {
 }
 
 func (s *server) aptitudes(w http.ResponseWriter, r *http.Request) {
-	st, ok := s.loadState(w, r)
+	st, ok := s.loadState(w, r, nil)
 	if !ok {
 		return
 	}

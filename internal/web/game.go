@@ -16,7 +16,6 @@ import (
 
 	"km650/internal/content"
 	"km650/internal/game"
-	"km650/internal/store"
 )
 
 const (
@@ -174,9 +173,7 @@ type objectiveView struct {
 }
 
 type jeuData struct {
-	Heure, Mn, Sec int
-	CSRF           string
-	Flash          *flash
+	pageBase
 
 	Island, Coord string
 	Terrain       content.Terrain
@@ -201,15 +198,13 @@ var dirGrid = [3][3]struct{ dir, arrow string }{
 
 func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	now := s.now()
-	paris := now.In(s.cfg.Location)
 	c := s.content
 	d := jeuData{
-		Heure: paris.Hour(), Mn: paris.Minute(), Sec: paris.Second(),
-		CSRF:   csrfToken(r),
-		Island: c.Islands[st.Pos.Island].Name,
-		Coord:  content.CellLabel(st.Pos.Row, st.Pos.Col),
-		InComa: st.InComa,
-		Level:  st.Level,
+		pageBase: s.chrome(r),
+		Island:   c.Islands[st.Pos.Island].Name,
+		Coord:    content.CellLabel(st.Pos.Row, st.Pos.Col),
+		InComa:   st.InComa,
+		Level:    st.Level,
 	}
 	if st.InComa {
 		d.ComaUntil = st.ComaUntil.In(s.cfg.Location).Format("02/01 à 15h04")
@@ -316,19 +311,8 @@ func startPos(c *content.Content) (game.Pos, error) {
 }
 
 func (s *server) jouer(w http.ResponseWriter, r *http.Request) {
-	uid, _ := currentUser(r)
-	var st game.State
-	err := s.st.WithPlayer(uid, func(p *game.State) error {
-		game.Advance(p, s.content, s.cfg, s.now())
-		st = *p
-		return nil
-	})
-	if errors.Is(err, store.ErrNoPlayer) {
-		s.nouveau(w, r, uid)
-		return
-	}
-	if err != nil {
-		s.serverError(w, err)
+	st, ok := s.loadState(w, r, func(uid int64) { s.nouveau(w, r, uid) })
+	if !ok {
 		return
 	}
 	d := s.jeuData(r, &st)
@@ -399,41 +383,16 @@ func parseInput(form url.Values) (game.Input, string) {
 	return in, ""
 }
 
-func (s *server) action(w http.ResponseWriter, r *http.Request) {
-	r.Body = http.MaxBytesReader(w, r.Body, maxActionBody)
-	if !checkCSRF(r) {
-		http.Error(w, "Requête refusée.", http.StatusForbidden)
-		return
-	}
-	done := func(f flash) {
-		setFlash(w, r, f)
-		http.Redirect(w, r, "/jeu/jouer.html", http.StatusSeeOther)
-	}
-	in, bad := parseInput(r.PostForm)
-	if bad != "" {
-		done(flash{Error: true, Messages: []string{bad}})
-		return
-	}
-	uid, _ := currentUser(r)
-	var res game.Result
-	err := s.st.WithPlayer(uid, func(st *game.State) error {
-		var err error
-		res, err = game.Do(st, s.content, s.cfg, s.rng, in, s.now())
-		return err
-	})
-	switch {
-	case errors.Is(err, game.ErrRefused):
-		done(flash{Error: true, Messages: []string{refusalText(err)}})
-	case errors.Is(err, store.ErrNoPlayer):
-		http.Redirect(w, r, "/jeu/jouer.html", http.StatusSeeOther)
-	case err != nil:
-		s.serverError(w, err)
-	default:
-		if len(res.Messages) == 0 {
-			res.Messages = []string{"C'est fait."}
+func (s *server) action() http.HandlerFunc {
+	return s.postHandler("/jeu/jouer.html", func(form url.Values) (mutation, string) {
+		in, bad := parseInput(form)
+		if bad != "" {
+			return nil, bad
 		}
-		done(flash{Messages: res.Messages})
-	}
+		return func(st *game.State) (game.Result, error) {
+			return game.Do(st, s.content, s.cfg, s.rng, in, s.now())
+		}, ""
+	})
 }
 
 func refusalText(err error) string {

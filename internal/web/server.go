@@ -53,7 +53,7 @@ func (s *server) routes() {
 	s.mux.HandleFunc("/j_acegi_logout", s.logout)
 
 	s.mux.Handle("GET /jeu/jouer.html", s.requireUser(http.HandlerFunc(s.jouer)))
-	s.mux.Handle("POST /jeu/action.html", s.requireUser(http.HandlerFunc(s.action)))
+	s.mux.Handle("POST /jeu/action.html", s.requireUser(s.action()))
 	s.mux.Handle("GET /jeu/inventaire.html", s.requireUser(http.HandlerFunc(s.inventaire)))
 	s.mux.Handle("POST /jeu/inventaire.html", s.requireUser(s.equipPost()))
 	s.mux.Handle("GET /jeu/fabrication.html", s.requireUser(http.HandlerFunc(s.fabrication)))
