@@ -84,13 +84,9 @@ func atCamp(s *State) bool { return s.Camp != nil && *s.Camp == s.Pos }
 func TerrainAt(c *content.Content, p Pos) (content.Terrain, bool) { return terrainAt(c, p) }
 
 func terrainAt(c *content.Content, p Pos) (content.Terrain, bool) {
-	is, ok := c.Islands[p.Island]
-	if !ok || p.Row < 0 || p.Row > 8 || p.Col < 0 || p.Col > 8 {
+	id, ok := c.CellTerrain(p.Island, p.Row, p.Col)
+	if !ok {
 		return content.Terrain{}, false
-	}
-	id := is.Grid[p.Row][p.Col]
-	if sp, ok := is.Special[content.CellLabel(p.Row, p.Col)]; ok {
-		id = sp
 	}
 	t, ok := c.Terrains[id]
 	return t, ok

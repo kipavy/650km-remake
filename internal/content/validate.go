@@ -92,6 +92,8 @@ func (c *Content) Validate() error {
 	}
 	if starts == 0 {
 		v.add("islands/*.yaml", "-", "no island has start: true")
+	} else if _, _, _, err := c.StartPos(); err != nil {
+		v.add("islands/*.yaml", "start", "%v", err)
 	}
 
 	for _, id := range sortedKeys(c.Actions) {

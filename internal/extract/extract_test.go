@@ -440,3 +440,24 @@ func TestDataLoads(t *testing.T) {
 		t.Errorf("islands = %v", ids)
 	}
 }
+
+func TestDataStartCell(t *testing.T) {
+	c, err := content.Load("../../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	island, row, col, err := c.StartPos()
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !c.Islands[island].Start {
+		t.Errorf("%s is not a start island", island)
+	}
+	id := c.Islands[island].Grid[row][col]
+	if sp, ok := c.Islands[island].Special[content.CellLabel(row, col)]; ok {
+		id = sp
+	}
+	if tr := c.Terrains[id]; tr.ID != "plage" || !tr.CampAllowed {
+		t.Errorf("start cell %s %s is %q (camp_allowed=%v)", island, content.CellLabel(row, col), id, tr.CampAllowed)
+	}
+}

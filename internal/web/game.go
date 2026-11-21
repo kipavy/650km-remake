@@ -5,7 +5,6 @@ import (
 	"encoding/base64"
 	"encoding/binary"
 	"encoding/json"
-	"errors"
 	"fmt"
 	"net/http"
 	"net/url"
@@ -292,28 +291,6 @@ func (s *server) objectiveText(o content.Objective) string {
 
 // ---- handlers ----
 
-// startPos is the first camp-allowed plage cell of the start island, in reading order (guess).
-func startPos(c *content.Content) (game.Pos, error) {
-	ids := make([]string, 0, len(c.Islands))
-	for id, is := range c.Islands {
-		if is.Start {
-			ids = append(ids, id)
-		}
-	}
-	sort.Strings(ids)
-	for _, id := range ids {
-		for row := 0; row < 9; row++ {
-			for col := 0; col < 9; col++ {
-				p := game.Pos{Island: id, Row: row, Col: col}
-				if t, ok := game.TerrainAt(c, p); ok && t.ID == "plage" && t.CampAllowed {
-					return p, nil
-				}
-			}
-		}
-	}
-	return game.Pos{}, errors.New("no camp-allowed plage cell on a start island")
-}
-
 func (s *server) jouer(w http.ResponseWriter, r *http.Request) {
 	st, ok := s.loadState(w, r, func(uid int64) { s.nouveau(w, r, uid) })
 	if !ok {
@@ -325,11 +302,12 @@ func (s *server) jouer(w http.ResponseWriter, r *http.Request) {
 }
 
 func (s *server) nouveau(w http.ResponseWriter, r *http.Request, uid int64) {
-	start, err := startPos(s.content)
+	island, row, col, err := s.content.StartPos()
 	if err != nil {
 		s.serverError(w, err)
 		return
 	}
+	start := game.Pos{Island: island, Row: row, Col: col}
 	st := game.NewState(s.content, start, s.now())
 	if err := s.st.CreatePlayer(uid, st); err != nil {
 		// A concurrent first visit may have created it already.

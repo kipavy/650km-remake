@@ -143,3 +143,40 @@ func TestLoadEmptyID(t *testing.T) {
 	_, err := Load(dir)
 	mustContain(t, err, "actions.yaml: #2: empty id", "islands/noid.yaml: #0: empty id")
 }
+
+func TestLoadUnknownKey(t *testing.T) {
+	dir := copyMini(t)
+	appendFile(t, filepath.Join(dir, "actions.yaml"), "- {id: typo, name: Typo, kind: move, requries: bois, source: retro}\n")
+	_, err := Load(dir)
+	mustContain(t, err, "actions.yaml", "requries")
+
+	dir = copyMini(t)
+	appendFile(t, filepath.Join(dir, "islands", "test.yaml"), "camp_alowed: true\n")
+	_, err = Load(dir)
+	mustContain(t, err, "islands/test.yaml", "camp_alowed")
+}
+
+func TestStartPos(t *testing.T) {
+	c := loadMini(t)
+	island, row, col, err := c.StartPos()
+	if err != nil || island != "test" || CellLabel(row, col) != "B2" {
+		t.Fatalf("StartPos = %s %s, %v", island, CellLabel(row, col), err)
+	}
+	is := c.Islands["test"]
+	is.Special = map[string]string{"B2": "lagon"}
+	c.Islands["test"] = is
+	if _, row, col, _ := c.StartPos(); CellLabel(row, col) != "B3" {
+		t.Errorf("special override ignored: %s", CellLabel(row, col))
+	}
+}
+
+func TestValidateStartCell(t *testing.T) {
+	c := loadMini(t)
+	tr := c.Terrains["plage"]
+	tr.CampAllowed = false
+	c.Terrains["plage"] = tr
+	if _, _, _, err := c.StartPos(); err == nil {
+		t.Fatal("StartPos: expected an error")
+	}
+	mustContain(t, c.Validate(), "test", "camp")
+}
