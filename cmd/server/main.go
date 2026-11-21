@@ -2,13 +2,17 @@
 package main
 
 import (
+	"context"
 	"errors"
 	"flag"
 	"fmt"
 	"io/fs"
 	"log"
+	"net"
 	"net/http"
 	"os"
+	"os/signal"
+	"syscall"
 	"time"
 
 	"km650/internal/config"
@@ -16,6 +20,9 @@ import (
 	"km650/internal/store"
 	"km650/internal/web"
 )
+
+// examplePassword is the admin password shipped in config.example.yaml.
+const examplePassword = "change-me"
 
 func main() {
 	if err := run(); err != nil {
@@ -49,7 +56,13 @@ func run() error {
 	defer st.Close()
 	if cfg.AdminLogin != "" && cfg.AdminPassword != "" {
 		if err := st.EnsureAdmin(cfg.AdminLogin, cfg.AdminPassword); err != nil {
+			if errors.Is(err, store.ErrNotAdmin) {
+				return fmt.Errorf("admin account: %q is an existing player account; choose another admin.login in %s", cfg.AdminLogin, *cfgPath)
+			}
 			return fmt.Errorf("admin account: %w", err)
+		}
+		if cfg.AdminPassword == examplePassword {
+			log.Printf("warning: the admin password is still %q; change admin.password in %s", examplePassword, *cfgPath)
 		}
 	}
 
@@ -58,10 +71,37 @@ func run() error {
 		Handler:           web.New(cfg, c, st, time.Now),
 		ReadHeaderTimeout: 10 * time.Second,
 		ReadTimeout:       30 * time.Second,
-		WriteTimeout:      60 * time.Second,
+		WriteTimeout:      60 * time.Second, // lifted for static files, see web.noWriteDeadline
 		IdleTimeout:       120 * time.Second,
 		MaxHeaderBytes:    1 << 20,
 	}
+
+	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
+	defer stop()
+	ln, err := net.Listen("tcp", cfg.Listen)
+	if err != nil {
+		return err
+	}
 	log.Printf("650km listening on %s", cfg.Listen)
-	return srv.ListenAndServe()
+	return serve(ctx, srv, ln) // the deferred st.Close runs after the shutdown
+}
+
+const shutdownTimeout = 10 * time.Second
+
+// serve runs srv on ln until ctx is done, then shuts it down gracefully.
+func serve(ctx context.Context, srv *http.Server, ln net.Listener) error {
+	errc := make(chan error, 1)
+	go func() { errc <- srv.Serve(ln) }()
+	select {
+	case err := <-errc:
+		return err
+	case <-ctx.Done():
+	}
+	log.Print("shutting down")
+	sctx, cancel := context.WithTimeout(context.Background(), shutdownTimeout)
+	defer cancel()
+	if err := srv.Shutdown(sctx); err != nil {
+		return fmt.Errorf("shutdown: %w", err)
+	}
+	return nil
 }
