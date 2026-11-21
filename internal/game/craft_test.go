@@ -1,6 +1,7 @@
 package game
 
 import (
+	"math"
 	"reflect"
 	"testing"
 
@@ -181,5 +182,31 @@ func TestBookLevelZeroNeverFound(t *testing.T) {
 	}
 	if s.Inventory["livre_de_quete"] != 0 {
 		t.Errorf("quest book found: %v", s.Inventory)
+	}
+}
+
+func TestCraftHugeQuantityRefused(t *testing.T) {
+	c := richMini(t)
+	c.Recipes = append(c.Recipes, content.Recipe{Item: "gratuit", Count: 7})
+	for name, tc := range map[string]struct {
+		item string
+		n    int
+	}{
+		"MaxInt":     {"ficelle", math.MaxInt},
+		"MaxInt/5+1": {"ficelle", math.MaxInt/5 + 1},
+		"no needs":   {"gratuit", math.MaxInt},
+		"over cap":   {"gratuit", MaxCraft + 1},
+	} {
+		s := craftState(c)
+		before := clone(s)
+		_, err := Craft(&s, c, config.Default(), tc.item, tc.n, noon)
+		if err == nil {
+			t.Errorf("%s: no error", name)
+			continue
+		}
+		refused(t, err)
+		if !reflect.DeepEqual(before, s) {
+			t.Errorf("%s: state changed", name)
+		}
 	}
 }

@@ -9,6 +9,9 @@ import (
 	"km650/internal/content"
 )
 
+// MaxCraft caps the units crafted in one call.
+const MaxCraft = 1000
+
 // Craftable lists the recipes whose book is owned, or that need no book.
 func Craftable(s *State, c *content.Content) []content.Recipe {
 	var out []content.Recipe
@@ -39,6 +42,9 @@ func craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 	if n < 1 {
 		return refuse("Quantité invalide.")
 	}
+	if n > MaxCraft {
+		return refuse("Quantité trop grande.")
+	}
 	var rec content.Recipe
 	found := false
 	for _, r := range c.Recipes {
@@ -53,11 +59,11 @@ func craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 	if !owns(s, rec.Book) {
 		return refuse("Il vous manque le livre nécessaire.")
 	}
-	if s.Vitals[content.Energie] < n*cfg.CraftEnergy {
+	if cfg.CraftEnergy > 0 && n > s.Vitals[content.Energie]/cfg.CraftEnergy {
 		return refuse("Vous n'avez pas assez d'énergie.")
 	}
 	for id, q := range rec.Needs {
-		if s.Inventory[id] < q*n {
+		if q > 0 && n > s.Inventory[id]/q {
 			return refuse("Il vous manque des ingrédients.")
 		}
 	}
