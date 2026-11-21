@@ -1,27 +1,42 @@
-# 650km remake
+# 650km — remake de préservation
 
-Go remake of the French browser game 650km, kept as a private preservation project.
+Remake fidèle de **650km : perdu dans l'océan** (Omegames, 2006-2019), jeu de survie multijoueur par navigateur, pour l'héberger soi-même entre amis et le préserver durablement.
 
-**This repository is private and must stay private.** It contains material (assets, texts, archived pages) that the game's creator authorised only for archival purposes; do not publish or redistribute it.
+> **Dépôt privé, à ne jamais rendre public.** Il contient les assets, textes et pages archivés du jeu original. Leur récupération a été autorisée par le créateur uniquement à des fins d'archivage et de préservation. Le jeu officiel continue sur *650km rétro* (Dekronia).
 
-## Layout
+## Principe
 
-- `assets/` files served as-is (`/media/7/...`, `/ruffle/...`, `/javascript/...`, `/favicon.ico`, `/wiki-img/`)
-- `sources/` archive of the original site, wiki, decompiled client, Wayback captures, scrapers (`ARCHIVE.md` describes the archive)
-- `scripts/` setup and import scripts
-- `deploy/` Linux build script, systemd unit, LXC deployment guide (`DEPLOY.md`)
-- `.tools/` portable toolchain (gitignored)
+- **Fidèle à la V2** : mêmes écrans, mêmes URL (`/public/…`, `/jeu/…`, `/media/7/…`), images et SWF d'origine joués par [Ruffle](https://ruffle.rs).
+- **Serveur léger** : un binaire Go sans dépendances + un fichier SQLite. Le temps de jeu est calculé à la demande (jauges, énergie, coma, péremption), en temps réel comme l'original.
+- **Contenu en données** : îles, terrains, objets, recettes, niveaux… dans `data/*.yaml`, extraits du wiki. Chaque valeur indique sa source (`retro`, `wiki`, `forum` ou `guess`) ; les estimations sont listées dans `docs/fidelity.md`.
 
-## Commands
+**État** : boucle de base jouable (inscription sur invitation, îles de la V2, ramassage, survie, campement, fabrication, niveaux 1-8, aptitudes, admin). À venir : capture du rétro, chasse et maladies, social, ruines, quêtes et événements.
 
-Git Bash on Windows; nothing is installed system-wide.
+## Démarrer
+
+Sous Windows (Git Bash), rien n'est installé sur le système :
 
 ```sh
-bash scripts/setup-go.sh                      # portable Go into .tools/go (idempotent)
-bash scripts/import-archive.sh <archiveDir>   # copy the archive into assets/ and sources/
-GO=.tools/go/bin/go; $GO version
+bash scripts/setup-go.sh               # Go portable dans .tools/go
+cp config.example.yaml config.yaml     # puis définir admin.login / admin.password
+.tools/go/bin/go run ./cmd/server -config config.yaml
 ```
 
-## Deployment
+Ouvrir <http://localhost:8650>, se connecter avec le compte admin, puis créer des invitations sur `/admin/`.
 
-`bash deploy/build.sh` builds the static Linux binary; see `deploy/DEPLOY.md` (French) for the Proxmox LXC guide.
+Tests : `.tools/go/bin/go test ./...`
+
+## Déployer
+
+`bash deploy/build.sh` produit le binaire Linux statique ; le guide pour un conteneur LXC Proxmox est dans [`deploy/DEPLOY.md`](deploy/DEPLOY.md).
+
+## Organisation
+
+| Dossier | Contenu |
+|---|---|
+| `cmd/` | `server`, `extract-wiki` (wiki → `data/`), `fidelity` (rapport des estimations) |
+| `internal/` | `game` (règles), `content` (modèle + validation), `store` (SQLite), `web` (HTTP), `extract`, `wikitext`, `config` |
+| `data/` | contenu du jeu en YAML (+ `CHANGES.md`, `extract-log.md`) |
+| `assets/` | fichiers servis tels quels (media, Ruffle, images du wiki) |
+| `sources/` | archive brute : site, wiki, SWF décompilés, Wayback, scripts de récupération |
+| `docs/` | conception, plans, rapport de fidélité |
