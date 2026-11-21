@@ -117,7 +117,8 @@ Désaccords carte / wiki (la carte l'emporte) :
   l'emplacement du wiki (`tete`, `corps`, `jambes`, `main_droite`, `main_gauche`, `pieds` ;
   « Pied » normalisé en `pieds`). `canne_a_peche` et `collet_tranchant` reçoivent l'emplacement
   `outil` (`source: guess`) parce que les niveaux 6 et 7 demandent de s'en équiper.
-- `hamac` : catégorie `camp`, sans recette (« Vient avec le Campement une fois construit »).
+- `hamac` : catégorie `camp`, sans recette (« Vient avec le Campement une fois construit ») :
+  l'action `camp_install` en donne un à l'installation du campement (source wiki, `game.NapItem`).
 - `barque` : catégorie `tool`, Livre de pêche 4, 350 bois, 200 tissu, 5 toiles imperméables.
 - Livres : nom = section au singulier + numéro (« Livres d'armes », ligne 1 → `livre_d_armes_1`).
   `book_level` = « Au niveau N ». Les livres de quête, des ruines ou tombés d'un monstre

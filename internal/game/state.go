@@ -4,6 +4,7 @@ package game
 import (
 	"time"
 
+	"km650/internal/config"
 	"km650/internal/content"
 )
 
@@ -25,17 +26,17 @@ type State struct {
 	Aptitudes      map[string]int
 	ComaUntil      time.Time
 	InComa         bool
-	NapDay         string // YYYY-MM-DD, Europe/Paris
+	NapDay         string // YYYY-MM-DD, cfg.Location
 	LastHour       time.Time
 	LastEnergy     time.Time
-	LastDay        string // YYYY-MM-DD, Europe/Paris
+	LastDay        string // YYYY-MM-DD, cfg.Location
 	Log            []string
 }
 
 var allVitals = []content.Vital{content.Faim, content.Soif, content.Hygiene, content.Sante, content.Energie}
 
 // NewState returns a fresh player at start; clocks are set to now so nothing applies retroactively.
-func NewState(c *content.Content, start Pos, now time.Time) State {
+func NewState(c *content.Content, cfg config.Config, start Pos, now time.Time) State {
 	vitals := make(map[content.Vital]int, len(allVitals))
 	for _, v := range allVitals {
 		vitals[v] = 100
@@ -49,7 +50,7 @@ func NewState(c *content.Content, start Pos, now time.Time) State {
 		Level:      1,
 		Aptitudes:  map[string]int{},
 		LastHour:   hourFloor(now),
-		LastEnergy: now.UTC().Truncate(defaultEnergyStep),
-		LastDay:    dayIn(now, parisLoc),
+		LastEnergy: now.UTC().Truncate(energyStep(cfg)),
+		LastDay:    dayIn(now, location(cfg)),
 	}
 }

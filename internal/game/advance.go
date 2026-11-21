@@ -65,10 +65,7 @@ func advanceHours(s *State, cfg config.Config, mult float64, now time.Time) {
 }
 
 func advanceEnergy(s *State, cfg config.Config, mult float64, now time.Time) {
-	step := cfg.EnergyRegenEvery
-	if step <= 0 {
-		step = defaultEnergyStep
-	}
+	step := energyStep(cfg)
 	n := stepTicks(s.LastEnergy, now, step)
 	if n == 0 {
 		return
@@ -83,10 +80,7 @@ func advanceEnergy(s *State, cfg config.Config, mult float64, now time.Time) {
 }
 
 func advanceDays(s *State, c *content.Content, cfg config.Config, now time.Time) {
-	loc := cfg.Location
-	if loc == nil {
-		loc = parisLoc
-	}
+	loc := location(cfg)
 	today := dayIn(now, loc)
 	if s.LastDay != "" && today <= s.LastDay {
 		return

@@ -8,11 +8,25 @@ import (
 
 const dayLayout = "2006-01-02"
 
-// defaultEnergyStep and parisLoc are used by NewState, which has no Config;
-// Advance re-aligns on cfg.EnergyRegenEvery and cfg.Location.
+// defaultEnergyStep and parisLoc stand in for unset cfg.EnergyRegenEvery and cfg.Location.
 const defaultEnergyStep = 30 * time.Minute
 
 var parisLoc = config.Default().Location
+
+// location is the time zone of the game day (nap, spoilage).
+func location(cfg config.Config) *time.Location {
+	if cfg.Location == nil {
+		return parisLoc
+	}
+	return cfg.Location
+}
+
+func energyStep(cfg config.Config) time.Duration {
+	if cfg.EnergyRegenEvery <= 0 {
+		return defaultEnergyStep
+	}
+	return cfg.EnergyRegenEvery
+}
 
 func hourFloor(t time.Time) time.Time { return t.UTC().Truncate(time.Hour) }
 

@@ -222,7 +222,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	val, w := barView(st.Vitals[content.Energie])
 	d.Energy = vitalView{Name: "Énergie", Value: val, Width: w, Color: "#3a7fc4"}
 
-	for _, a := range game.Available(st, c, now) {
+	for _, a := range game.Available(st, c, s.cfg, now) {
 		if a.Kind == "move" {
 			d.MoveID = a.ID
 			continue
@@ -308,7 +308,7 @@ func (s *server) nouveau(w http.ResponseWriter, r *http.Request, uid int64) {
 		return
 	}
 	start := game.Pos{Island: island, Row: row, Col: col}
-	st := game.NewState(s.content, start, s.now())
+	st := game.NewState(s.content, s.cfg, start, s.now())
 	if err := s.st.CreatePlayer(uid, st); err != nil {
 		// A concurrent first visit may have created it already.
 		if _, gerr := s.st.GetPlayer(uid); gerr != nil {

@@ -31,7 +31,7 @@ var start = Pos{Island: "ile", Row: 4, Col: 4}
 
 func TestNewState(t *testing.T) {
 	c := loadMini(t)
-	s := NewState(c, start, utc(2026, 11, 21, 10, 10))
+	s := NewState(c, config.Default(), start, utc(2026, 11, 21, 10, 10))
 	for _, v := range []content.Vital{content.Faim, content.Soif, content.Hygiene, content.Sante, content.Energie} {
 		if s.Vitals[v] != 100 {
 			t.Errorf("%s = %d, want 100", v, s.Vitals[v])
@@ -45,7 +45,7 @@ func TestNewState(t *testing.T) {
 func TestAdvanceHourlyDecay(t *testing.T) {
 	c := loadMini(t)
 	cfg := config.Default()
-	s := NewState(c, start, utc(2026, 11, 21, 10, 10))
+	s := NewState(c, config.Default(), start, utc(2026, 11, 21, 10, 10))
 	Advance(&s, c, cfg, utc(2026, 11, 21, 13, 5))
 	if s.Vitals[content.Faim] != 94 || s.Vitals[content.Soif] != 97 || s.Vitals[content.Hygiene] != 97 {
 		t.Errorf("vitals = %v, want faim 94 soif 97 hygiene 97", s.Vitals)
@@ -58,14 +58,14 @@ func TestAdvanceHourlyDecay(t *testing.T) {
 func TestAdvanceEnergyHalfHours(t *testing.T) {
 	c := loadMini(t)
 	cfg := config.Default()
-	s := NewState(c, start, utc(2026, 11, 21, 10, 10))
+	s := NewState(c, config.Default(), start, utc(2026, 11, 21, 10, 10))
 	s.Vitals[content.Energie] = 10
 	Advance(&s, c, cfg, utc(2026, 11, 21, 11, 40))
 	if got := s.Vitals[content.Energie]; got != 100 {
 		t.Errorf("energie = %d, want 100", got)
 	}
 
-	s = NewState(c, start, utc(2026, 11, 21, 10, 10))
+	s = NewState(c, config.Default(), start, utc(2026, 11, 21, 10, 10))
 	s.Vitals[content.Energie] = 10
 	Advance(&s, c, cfg, utc(2026, 11, 21, 10, 35))
 	if got := s.Vitals[content.Energie]; got != 40 {
@@ -76,7 +76,7 @@ func TestAdvanceEnergyHalfHours(t *testing.T) {
 func TestAdvanceHealthLossAtZero(t *testing.T) {
 	c := loadMini(t)
 	cfg := config.Default()
-	s := NewState(c, start, utc(2026, 11, 21, 10, 10))
+	s := NewState(c, config.Default(), start, utc(2026, 11, 21, 10, 10))
 	s.Vitals[content.Soif] = 0
 	s.Vitals[content.Faim] = 0
 	s.Vitals[content.Hygiene] = 0
@@ -97,7 +97,7 @@ func TestAdvanceHealthLossAtZero(t *testing.T) {
 		{utc(2026, 11, 21, 11, 10), utc(2026, 11, 21, 12, 5), 49},
 		{utc(2026, 11, 21, 12, 10), utc(2026, 11, 21, 13, 5), 50},
 	} {
-		s := NewState(c, start, tc.from)
+		s := NewState(c, config.Default(), start, tc.from)
 		s.Vitals[content.Hygiene] = 0
 		s.Vitals[content.Sante] = 50
 		Advance(&s, c, cfg, tc.to)
@@ -110,7 +110,7 @@ func TestAdvanceHealthLossAtZero(t *testing.T) {
 func TestAdvanceComaOnce(t *testing.T) {
 	c := loadMini(t)
 	cfg := config.Default()
-	s := NewState(c, start, utc(2026, 11, 21, 10, 10))
+	s := NewState(c, config.Default(), start, utc(2026, 11, 21, 10, 10))
 	s.Vitals[content.Sante] = 3
 	s.Vitals[content.Soif] = 0
 	Advance(&s, c, cfg, utc(2026, 11, 21, 15, 5))
@@ -128,7 +128,7 @@ func TestAdvanceComaOnce(t *testing.T) {
 func TestAdvanceSpoilageDaily(t *testing.T) {
 	c := loadMini(t)
 	cfg := config.Default()
-	s := NewState(c, start, paris(2026, 11, 21, 23, 0))
+	s := NewState(c, config.Default(), start, paris(2026, 11, 21, 23, 0))
 	s.Inventory["fruits_et_legumes"] = 12
 	s.Inventory["bois"] = 7
 	Advance(&s, c, cfg, paris(2026, 11, 23, 1, 0))
@@ -139,7 +139,7 @@ func TestAdvanceSpoilageDaily(t *testing.T) {
 		t.Errorf("bois = %d, want 7 (not consumable)", got)
 	}
 
-	s = NewState(c, start, paris(2026, 11, 21, 12, 0))
+	s = NewState(c, config.Default(), start, paris(2026, 11, 21, 12, 0))
 	s.Inventory["fruits_et_legumes"] = 3
 	Advance(&s, c, cfg, paris(2026, 11, 22, 12, 0))
 	if got := s.Inventory["fruits_et_legumes"]; got != 0 {
@@ -151,7 +151,7 @@ func TestAdvanceLongAbsence(t *testing.T) {
 	c := loadMini(t)
 	cfg := config.Default()
 	from := utc(2026, 11, 1, 10, 10)
-	s := NewState(c, start, from)
+	s := NewState(c, config.Default(), start, from)
 	s.Inventory["fruits_et_legumes"] = 50
 	begin := time.Now()
 	Advance(&s, c, cfg, from.Add(30*24*time.Hour))
@@ -196,7 +196,7 @@ func TestAdvanceDST(t *testing.T) {
 			if got := hourTicks(tc.from.Truncate(time.Hour), tc.to); got != tc.ticks {
 				t.Errorf("hourTicks = %d, want %d", got, tc.ticks)
 			}
-			s := NewState(c, start, tc.from)
+			s := NewState(c, config.Default(), start, tc.from)
 			s.Inventory["fruits_et_legumes"] = 100
 			Advance(&s, c, cfg, tc.to)
 			if got := s.Vitals[content.Soif]; got != 100-tc.ticks {
@@ -213,13 +213,13 @@ func TestAdvanceMultiplier(t *testing.T) {
 	c := loadMini(t)
 	cfg := config.Default()
 	cfg.TimeMultiplier = 2
-	s := NewState(c, start, utc(2026, 11, 21, 10, 10))
+	s := NewState(c, config.Default(), start, utc(2026, 11, 21, 10, 10))
 	Advance(&s, c, cfg, utc(2026, 11, 21, 11, 5))
 	if got := s.Vitals[content.Faim]; got != 96 {
 		t.Errorf("faim = %d, want 96", got)
 	}
 
-	s = NewState(c, start, utc(2026, 11, 21, 10, 10))
+	s = NewState(c, config.Default(), start, utc(2026, 11, 21, 10, 10))
 	s.Vitals[content.Sante] = 1
 	s.Vitals[content.Soif] = 0
 	Advance(&s, c, cfg, utc(2026, 11, 21, 11, 5))
@@ -231,7 +231,7 @@ func TestAdvanceMultiplier(t *testing.T) {
 func TestAdvanceIdempotent(t *testing.T) {
 	c := loadMini(t)
 	cfg := config.Default()
-	s := NewState(c, start, paris(2026, 11, 21, 22, 10))
+	s := NewState(c, config.Default(), start, paris(2026, 11, 21, 22, 10))
 	s.Vitals[content.Energie] = 10
 	s.Inventory["fruits_et_legumes"] = 20
 	now := paris(2026, 11, 23, 3, 40)
@@ -247,7 +247,7 @@ func TestAdvanceIdempotent(t *testing.T) {
 func TestAdvanceClockBackwards(t *testing.T) {
 	c := loadMini(t)
 	cfg := config.Default()
-	s := NewState(c, start, utc(2026, 11, 21, 10, 10))
+	s := NewState(c, config.Default(), start, utc(2026, 11, 21, 10, 10))
 	before, _ := json.Marshal(s)
 	Advance(&s, c, cfg, utc(2026, 11, 20, 10, 10))
 	after, _ := json.Marshal(s)
@@ -258,7 +258,7 @@ func TestAdvanceClockBackwards(t *testing.T) {
 
 func TestStateJSONRoundTrip(t *testing.T) {
 	c := loadMini(t)
-	s := NewState(c, start, paris(2026, 11, 21, 10, 10))
+	s := NewState(c, config.Default(), start, paris(2026, 11, 21, 10, 10))
 	s.Camp = &Pos{Island: "ile", Row: 1, Col: 2}
 	s.Inventory["bois"] = 3
 	b, err := json.Marshal(s)

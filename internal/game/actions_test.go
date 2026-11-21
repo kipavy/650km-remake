@@ -3,6 +3,7 @@ package game
 import (
 	"errors"
 	"reflect"
+	"strings"
 	"testing"
 	"time"
 
@@ -37,7 +38,7 @@ func richMini(t *testing.T) *content.Content {
 	return c
 }
 
-func newBeach(c *content.Content) State { return NewState(c, beach, noon) }
+func newBeach(c *content.Content) State { return NewState(c, config.Default(), beach, noon) }
 
 func refused(t *testing.T, err error) {
 	t.Helper()
@@ -85,7 +86,7 @@ func TestMoveDirections(t *testing.T) {
 
 func TestMoveOffGridRefused(t *testing.T) {
 	c := richMini(t)
-	s := NewState(c, Pos{"test", 0, 0}, noon)
+	s := NewState(c, config.Default(), Pos{"test", 0, 0}, noon)
 	s.Inventory[BoatItem] = 1
 	before := clone(s)
 	_, err := Do(&s, c, config.Default(), NewRNG(1), Input{Action: "se_deplacer", Dir: "no"}, noon)
@@ -99,7 +100,7 @@ func TestMoveOffGridRefused(t *testing.T) {
 
 func TestMoveIntoSeaRefusedWithoutBoat(t *testing.T) {
 	c := richMini(t)
-	s := NewState(c, Pos{"test", 1, 1}, noon)
+	s := NewState(c, config.Default(), Pos{"test", 1, 1}, noon)
 	before := clone(s)
 	_, err := Do(&s, c, config.Default(), NewRNG(1), Input{Action: "se_deplacer", Dir: "no"}, noon)
 	refused(t, err)
@@ -260,7 +261,7 @@ func TestComaBlocksActions(t *testing.T) {
 	if !reflect.DeepEqual(before, s) {
 		t.Error("state changed")
 	}
-	if got := Available(&s, c, noon); len(got) != 0 {
+	if got := Available(&s, c, config.Default(), noon); len(got) != 0 {
 		t.Errorf("available during coma: %v", got)
 	}
 }
@@ -271,7 +272,7 @@ func TestLeaveComaAfterDuration(t *testing.T) {
 	late := noon.Add(2 * time.Hour)
 	s := comaState(c)
 	s.Pos = Pos{"test", 2, 2}
-	if got := Available(&s, c, late); len(got) != 1 || got[0].ID != ActionComaExit {
+	if got := Available(&s, c, config.Default(), late); len(got) != 1 || got[0].ID != ActionComaExit {
 		t.Fatalf("available = %v", got)
 	}
 	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: ActionComaExit}, late); err != nil {
@@ -295,7 +296,7 @@ func TestLeaveComaAfterDuration(t *testing.T) {
 func TestInstallCampOnce(t *testing.T) {
 	c := richMini(t)
 	s := newBeach(c)
-	if !hasAction(Available(&s, c, noon), "installer_son_campement") {
+	if !hasAction(Available(&s, c, config.Default(), noon), "installer_son_campement") {
 		t.Fatal("install not listed")
 	}
 	if _, err := Do(&s, c, config.Default(), NewRNG(1), Input{Action: "installer_son_campement"}, noon); err != nil {
@@ -304,7 +305,7 @@ func TestInstallCampOnce(t *testing.T) {
 	if s.Camp == nil || *s.Camp != beach {
 		t.Fatalf("camp %v", s.Camp)
 	}
-	if hasAction(Available(&s, c, noon), "installer_son_campement") {
+	if hasAction(Available(&s, c, config.Default(), noon), "installer_son_campement") {
 		t.Error("install still listed")
 	}
 	before := clone(s)
@@ -323,7 +324,7 @@ func TestInstallCampNotAllowedOnTerrain(t *testing.T) {
 	s := newBeach(c)
 	_, err := Do(&s, c, config.Default(), NewRNG(1), Input{Action: "installer_son_campement"}, noon)
 	refused(t, err)
-	if hasAction(Available(&s, c, noon), "installer_son_campement") {
+	if hasAction(Available(&s, c, config.Default(), noon), "installer_son_campement") {
 		t.Error("install listed")
 	}
 }
@@ -361,7 +362,7 @@ func TestNapOncePerParisDay(t *testing.T) {
 	if s.Vitals[content.Energie] != 100 || s.Vitals[content.Sante] != 70 || s.NapDay != "2026-11-21" {
 		t.Errorf("vitals %v nap %s", s.Vitals, s.NapDay)
 	}
-	if hasAction(Available(&s, c, day), "faire_une_sieste") {
+	if hasAction(Available(&s, c, config.Default(), day), "faire_une_sieste") {
 		t.Error("nap still listed")
 	}
 	before := clone(s)
@@ -371,7 +372,7 @@ func TestNapOncePerParisDay(t *testing.T) {
 		t.Error("state changed")
 	}
 	next := paris(2026, 11, 22, 0, 30)
-	if !hasAction(Available(&s, c, next), "faire_une_sieste") {
+	if !hasAction(Available(&s, c, config.Default(), next), "faire_une_sieste") {
 		t.Error("nap not listed next Paris day")
 	}
 	s.Vitals[content.Sante] = 50
@@ -383,7 +384,7 @@ func TestNapOncePerParisDay(t *testing.T) {
 func TestAvailableListsMove(t *testing.T) {
 	c := richMini(t)
 	s := newBeach(c)
-	got := Available(&s, c, noon)
+	got := Available(&s, c, config.Default(), noon)
 	for _, id := range []string{"se_deplacer", "ramasser_des_feuilles"} {
 		if !hasAction(got, id) {
 			t.Errorf("%s missing from %v", id, got)
@@ -392,4 +393,61 @@ func TestAvailableListsMove(t *testing.T) {
 	if hasAction(got, "boire_de_l_eau") || hasAction(got, "pecher") {
 		t.Errorf("unexpected actions %v", got)
 	}
+}
+
+func TestInstallCampGrantsHammock(t *testing.T) {
+	c := richMini(t)
+	s := newBeach(c)
+	res, err := Do(&s, c, config.Default(), NewRNG(1), Input{Action: "installer_son_campement"}, noon)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if s.Inventory[NapItem] != 1 {
+		t.Errorf("hamac = %d, want 1", s.Inventory[NapItem])
+	}
+	if !reflect.DeepEqual(res.Messages, []string{"Vous installez votre campement.", "Vous recevez : Hamac."}) {
+		t.Errorf("messages %q", res.Messages)
+	}
+	if !hasAction(Available(&s, c, config.Default(), noon), "faire_une_sieste") {
+		t.Error("nap not listed after installing the camp")
+	}
+}
+
+func TestGatherMessageUsesName(t *testing.T) {
+	c := richMini(t)
+	cfg := config.Default()
+	cfg.BookFindChance = 0
+	s := newBeach(c)
+	res, err := Do(&s, c, cfg, NewRNG(1), Input{Action: "ramasser_des_feuilles"}, noon)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(res.Messages) != 1 || !strings.HasSuffix(res.Messages[0], " x Feuille.") {
+		t.Errorf("messages %q", res.Messages)
+	}
+}
+
+func TestNonParisLocation(t *testing.T) {
+	c := richMini(t)
+	cfg := config.Default()
+	cfg.Location = time.FixedZone("UTC-10", -10*3600)
+	s := NewState(c, cfg, beach, utc(2026, 11, 21, 8, 0)) // 20 Nov, 22:00 local
+	if s.LastDay != "2026-11-20" {
+		t.Errorf("LastDay = %s, want local day 2026-11-20", s.LastDay)
+	}
+	s.Camp = &Pos{"test", 4, 4}
+	s.Inventory[NapItem] = 1
+	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: "faire_une_sieste"}, utc(2026, 11, 21, 20, 0)); err != nil {
+		t.Fatal(err)
+	}
+	if s.NapDay != "2026-11-21" {
+		t.Errorf("NapDay = %s", s.NapDay)
+	}
+	// 22 Nov in Paris but still 21 Nov locally: the nap stays used.
+	later := utc(2026, 11, 22, 1, 0)
+	if hasAction(Available(&s, c, cfg, later), "faire_une_sieste") {
+		t.Error("nap listed again on the same local day")
+	}
+	_, err := Do(&s, c, cfg, NewRNG(1), Input{Action: "faire_une_sieste"}, later)
+	refused(t, err)
 }

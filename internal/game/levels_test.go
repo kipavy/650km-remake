@@ -4,7 +4,9 @@ import (
 	"errors"
 	"reflect"
 	"testing"
+	"time"
 
+	"km650/internal/config"
 	"km650/internal/content"
 )
 
@@ -28,7 +30,7 @@ func levelContent() *content.Content {
 }
 
 func levelState() State {
-	return State{Level: 1, Inventory: map[string]int{}, Equipped: map[string]string{}, Aptitudes: map[string]int{}}
+	return NewState(nil, config.Default(), Pos{}, noon)
 }
 
 func TestProgressLevel1(t *testing.T) {
@@ -73,7 +75,7 @@ func TestLevelUpGrantsSix(t *testing.T) {
 	s := levelState()
 	s.Camp = &Pos{}
 	s.Inventory["fruit"] = 50
-	if err := LevelUp(&s, c); err != nil {
+	if err := LevelUp(&s, c, config.Default(), noon); err != nil {
 		t.Fatal(err)
 	}
 	if s.Level != 2 || s.AptitudePoints != 6 {
@@ -85,7 +87,7 @@ func TestLevelUpRefusedIncomplete(t *testing.T) {
 	c := levelContent()
 	s := levelState()
 	before := clone(s)
-	if err := LevelUp(&s, c); !errors.Is(err, ErrRefused) {
+	if err := LevelUp(&s, c, config.Default(), noon); !errors.Is(err, ErrRefused) {
 		t.Fatalf("err %v", err)
 	}
 	if !reflect.DeepEqual(s, before) {
@@ -99,7 +101,7 @@ func TestLevelUpRefusedNoNextLevel(t *testing.T) {
 	s.Level = 2
 	s.Equipped["main"] = "hache"
 	s.Inventory["ficelle"] = 2
-	if err := LevelUp(&s, c); !errors.Is(err, ErrRefused) || s.Level != 2 {
+	if err := LevelUp(&s, c, config.Default(), noon); !errors.Is(err, ErrRefused) || s.Level != 2 {
 		t.Errorf("err %v level %d", err, s.Level)
 	}
 }
@@ -109,14 +111,14 @@ func TestAllocatePrereq(t *testing.T) {
 	s := levelState()
 	s.AptitudePoints = 5
 	s.Aptitudes["construction"] = 14
-	if err := Allocate(&s, c, "architecture", 1); !errors.Is(err, ErrRefused) {
+	if err := Allocate(&s, c, config.Default(), "architecture", 1, noon); !errors.Is(err, ErrRefused) {
 		t.Fatalf("err %v", err)
 	}
 	if s.AptitudePoints != 5 || s.Aptitudes["architecture"] != 0 {
 		t.Error("state changed")
 	}
 	s.Aptitudes["construction"] = 15
-	if err := Allocate(&s, c, "architecture", 2); err != nil {
+	if err := Allocate(&s, c, config.Default(), "architecture", 2, noon); err != nil {
 		t.Fatal(err)
 	}
 	if s.Aptitudes["architecture"] != 2 || s.AptitudePoints != 3 {
@@ -129,7 +131,7 @@ func TestAllocateOverMaxRefused(t *testing.T) {
 	s := levelState()
 	s.AptitudePoints = 6
 	s.Aptitudes["construction"] = 29
-	if err := Allocate(&s, c, "construction", 2); !errors.Is(err, ErrRefused) {
+	if err := Allocate(&s, c, config.Default(), "construction", 2, noon); !errors.Is(err, ErrRefused) {
 		t.Fatalf("err %v", err)
 	}
 	if s.Aptitudes["construction"] != 29 || s.AptitudePoints != 6 {
@@ -145,8 +147,49 @@ func TestAllocateInvalid(t *testing.T) {
 		apt string
 		pts int
 	}{{"construction", 0}, {"construction", 4}, {"inconnue", 1}} {
-		if err := Allocate(&s, c, tc.apt, tc.pts); !errors.Is(err, ErrRefused) {
+		if err := Allocate(&s, c, config.Default(), tc.apt, tc.pts, noon); !errors.Is(err, ErrRefused) {
 			t.Errorf("%v: err %v", tc, err)
 		}
+	}
+}
+
+func TestLevelUpAdvancesFirst(t *testing.T) {
+	c := levelContent()
+	c.Resources = map[string]content.Resource{"fruit": {ID: "fruit", Consumable: true, SpoilPerDay: 5}}
+	cfg := config.Default()
+	s := NewState(c, cfg, Pos{}, paris(2026, 11, 21, 23, 0))
+	s.Camp = &Pos{}
+	s.Inventory["fruit"] = 52
+	before := clone(s)
+	err := LevelUp(&s, c, cfg, paris(2026, 11, 22, 0, 30)) // 52 - 5 spoiled = 47 < 50
+	if !errors.Is(err, ErrRefused) || !reflect.DeepEqual(s, before) {
+		t.Fatalf("err %v, state changed %v", err, !reflect.DeepEqual(s, before))
+	}
+	s.Inventory["fruit"] = 55
+	if err := LevelUp(&s, c, cfg, paris(2026, 11, 22, 0, 30)); err != nil {
+		t.Fatal(err)
+	}
+	if s.Inventory["fruit"] != 50 || s.LastDay != "2026-11-22" {
+		t.Errorf("fruit %d lastDay %s", s.Inventory["fruit"], s.LastDay)
+	}
+}
+
+func TestLevelUpAndAllocateRefusedInComa(t *testing.T) {
+	c := levelContent()
+	cfg := config.Default()
+	s := levelState()
+	s.Camp = &Pos{}
+	s.Inventory["fruit"] = 50
+	s.AptitudePoints = 6
+	s.InComa, s.ComaUntil = true, noon.Add(time.Hour)
+	before := clone(s)
+	if err := LevelUp(&s, c, cfg, noon); !errors.Is(err, ErrRefused) {
+		t.Errorf("level up in coma: %v", err)
+	}
+	if err := Allocate(&s, c, cfg, "construction", 1, noon); !errors.Is(err, ErrRefused) {
+		t.Errorf("allocate in coma: %v", err)
+	}
+	if !reflect.DeepEqual(s, before) {
+		t.Error("state changed")
 	}
 }

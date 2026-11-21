@@ -1,6 +1,11 @@
 package game
 
-import "km650/internal/content"
+import (
+	"time"
+
+	"km650/internal/config"
+	"km650/internal/content"
+)
 
 // AptitudePointsPerLevel is granted on each level-up.
 const AptitudePointsPerLevel = 6
@@ -49,8 +54,13 @@ func Progress(s *State, c *content.Content) []ObjectiveProgress {
 	return out
 }
 
-// LevelUp passes to the next level when every objective is done and the next level exists.
-func LevelUp(s *State, c *content.Content) error {
+// LevelUp advances the clocks and passes to the next level when every objective is done and the
+// next level exists. A refusal leaves s untouched.
+func LevelUp(s *State, c *content.Content, cfg config.Config, now time.Time) error {
+	return commit(s, c, cfg, now, func(s *State) error { return levelUp(s, c) })
+}
+
+func levelUp(s *State, c *content.Content) error {
 	ps := Progress(s, c)
 	if ps == nil {
 		return refuse("Niveau suivant indisponible.")
@@ -68,8 +78,12 @@ func LevelUp(s *State, c *content.Content) error {
 	return nil
 }
 
-// Allocate spends pts aptitude points on apt.
-func Allocate(s *State, c *content.Content, apt string, pts int) error {
+// Allocate advances the clocks and spends pts aptitude points on apt. A refusal leaves s untouched.
+func Allocate(s *State, c *content.Content, cfg config.Config, apt string, pts int, now time.Time) error {
+	return commit(s, c, cfg, now, func(s *State) error { return allocate(s, c, apt, pts) })
+}
+
+func allocate(s *State, c *content.Content, apt string, pts int) error {
 	a, ok := c.Aptitudes[apt]
 	switch {
 	case !ok:

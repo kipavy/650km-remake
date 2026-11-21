@@ -141,15 +141,7 @@ func formFields(form url.Values, allowed ...string) (map[string]string, string) 
 	return out, ""
 }
 
-func (s *server) name(id string) string {
-	if rs, ok := s.content.Resources[id]; ok && rs.Name != "" {
-		return rs.Name
-	}
-	if it, ok := s.content.Items[id]; ok && it.Name != "" {
-		return it.Name
-	}
-	return id
-}
+func (s *server) name(id string) string { return game.Name(s.content, id) }
 
 // imgURL returns the /wiki-img URL of an image file name, or "" when there is none.
 func imgURL(file string) string {
@@ -225,7 +217,7 @@ func (s *server) equipPost() http.HandlerFunc {
 			return nil, bad
 		}
 		return func(st *game.State) (game.Result, error) {
-			if err := game.Equip(st, s.content, f["equip"]); err != nil {
+			if err := game.Equip(st, s.content, s.cfg, f["equip"], s.now()); err != nil {
 				return game.Result{}, err
 			}
 			return game.Result{Messages: []string{"Vous équipez : " + s.name(f["equip"]) + "."}}, nil
@@ -373,7 +365,7 @@ func (s *server) campement(w http.ResponseWriter, r *http.Request) {
 	}
 	sort.Slice(d.Gear, func(i, j int) bool { return d.Gear[i].Name < d.Gear[j].Name })
 	if d.AtCamp {
-		for _, a := range game.Available(&st, c, s.now()) {
+		for _, a := range game.Available(&st, c, s.cfg, s.now()) {
 			if a.CampOnly || a.Kind == "nap" {
 				d.Actions = append(d.Actions, campAction{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy})
 			}
@@ -448,7 +440,7 @@ func (s *server) levelUpPost() http.HandlerFunc {
 			return nil, bad
 		}
 		return func(st *game.State) (game.Result, error) {
-			if err := game.LevelUp(st, s.content); err != nil {
+			if err := game.LevelUp(st, s.content, s.cfg, s.now()); err != nil {
 				return game.Result{}, err
 			}
 			return game.Result{Messages: []string{"Vous passez au niveau " + strconv.Itoa(st.Level) + " !"}}, nil
@@ -467,7 +459,7 @@ func (s *server) allocatePost() http.HandlerFunc {
 			return nil, "Quantité invalide."
 		}
 		return func(st *game.State) (game.Result, error) {
-			if err := game.Allocate(st, s.content, f["apt"], pts); err != nil {
+			if err := game.Allocate(st, s.content, s.cfg, f["apt"], pts, s.now()); err != nil {
 				return game.Result{}, err
 			}
 			return game.Result{Messages: []string{strconv.Itoa(pts) + " point(s) investi(s) en " + s.content.Aptitudes[f["apt"]].Name + "."}}, nil

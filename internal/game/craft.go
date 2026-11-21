@@ -75,17 +75,17 @@ func craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 	s.Vitals[content.Energie] -= n * cfg.CraftEnergy
 	count := max(rec.Count, 1)
 	s.Inventory[item] += n * count
-	name := item
-	if it, ok := c.Items[item]; ok && it.Name != "" {
-		name = it.Name
-	}
 	res.Found = map[string]int{item: n * count}
-	res.Messages = append(res.Messages, fmt.Sprintf("Vous fabriquez %d x %s.", n*count, name))
+	res.Messages = append(res.Messages, fmt.Sprintf("Vous fabriquez %d x %s.", n*count, Name(c, item)))
 	return nil
 }
 
-// Equip puts an owned item into its slot.
-func Equip(s *State, c *content.Content, item string) error {
+// Equip advances the clocks and puts an owned item into its slot. A refusal leaves s untouched.
+func Equip(s *State, c *content.Content, cfg config.Config, item string, now time.Time) error {
+	return commit(s, c, cfg, now, func(s *State) error { return equip(s, c, item) })
+}
+
+func equip(s *State, c *content.Content, item string) error {
 	it, ok := c.Items[item]
 	switch {
 	case !ok:

@@ -133,17 +133,17 @@ func cellActions(s *State, c *content.Content) []content.Action {
 	return out
 }
 
-// Available lists the actions possible on the player's cell at now (Paris day for the nap, coma end).
+// Available lists the actions possible on the player's cell at now (cfg.Location day for the nap, coma end).
 // The built-in coma exit is a content.Action with an empty Kind. Terrain actions are listed even
 // when their required item is missing (Do refuses them); camp actions are listed only when owned.
-func Available(s *State, c *content.Content, now time.Time) []content.Action {
+func Available(s *State, c *content.Content, cfg config.Config, now time.Time) []content.Action {
 	if s.InComa {
 		if !now.Before(s.ComaUntil) {
 			return []content.Action{comaExit}
 		}
 		return nil
 	}
-	today := dayIn(now, parisLoc)
+	today := dayIn(now, location(cfg))
 	camp := atCamp(s)
 	var out []content.Action
 	for _, a := range cellActions(s, c) {
@@ -266,7 +266,7 @@ func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Inp
 	case "move":
 		return move(s, c, act, in.Dir, res)
 	case "gather":
-		if err := gather(s, cfg, r, act, res); err != nil {
+		if err := gather(s, c, cfg, r, act, res); err != nil {
 			return err
 		}
 		findBook(s, c, cfg, r, res)
@@ -289,8 +289,13 @@ func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Inp
 		p := s.Pos
 		s.Camp = &p
 		res.Messages = append(res.Messages, "Vous installez votre campement.")
+		// Wiki (Hamac): « Vient avec le Campement une fois construit ».
+		if _, ok := c.Items[NapItem]; ok {
+			s.Inventory[NapItem]++
+			res.Messages = append(res.Messages, "Vous recevez : "+Name(c, NapItem)+".")
+		}
 	case "nap":
-		today := dayIn(now, parisLoc)
+		today := dayIn(now, location(cfg))
 		switch {
 		case !atCamp(s):
 			return refuse("Vous devez être à votre campement.")
@@ -329,7 +334,7 @@ func move(s *State, c *content.Content, act content.Action, dir string, res *Res
 }
 
 // gather treats an empty Quantity as "normal".
-func gather(s *State, cfg config.Config, r RNG, act content.Action, res *Result) error {
+func gather(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, res *Result) error {
 	rng := cfg.GatherNormal
 	if act.Quantity == "high" {
 		rng = cfg.GatherHigh
@@ -341,6 +346,31 @@ func gather(s *State, cfg config.Config, r RNG, act content.Action, res *Result)
 	s.Vitals[content.Energie] -= act.Energy
 	s.Inventory[act.Yields] += q
 	res.Found = map[string]int{act.Yields: q}
-	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, act.Yields))
+	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, act.Yields)))
+	return nil
+}
+
+// Name returns the display name of a resource or item, or id when it has none.
+func Name(c *content.Content, id string) string {
+	if rs, ok := c.Resources[id]; ok && rs.Name != "" {
+		return rs.Name
+	}
+	if it, ok := c.Items[id]; ok && it.Name != "" {
+		return it.Name
+	}
+	return id
+}
+
+// commit runs fn on an advanced copy of s, refusing during a coma, and keeps the copy only on success.
+func commit(s *State, c *content.Content, cfg config.Config, now time.Time, fn func(w *State) error) error {
+	w := clone(*s)
+	Advance(&w, c, cfg, now)
+	if w.InComa {
+		return refuse("Vous êtes dans le coma.")
+	}
+	if err := fn(&w); err != nil {
+		return err
+	}
+	*s = w
 	return nil
 }

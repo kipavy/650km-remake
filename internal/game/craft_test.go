@@ -4,6 +4,7 @@ import (
 	"math"
 	"reflect"
 	"testing"
+	"time"
 
 	"km650/internal/config"
 	"km650/internal/content"
@@ -109,20 +110,20 @@ func TestEquipRequiresOwnership(t *testing.T) {
 	c.Items["machette"] = content.Item{ID: "machette", Name: "Machette", Category: "tool", Slot: "main", Source: "guess"}
 	s := newBeach(c)
 	before := clone(s)
-	refused(t, Equip(&s, c, "machette"))
+	refused(t, Equip(&s, c, config.Default(), "machette", noon))
 	if !reflect.DeepEqual(before, s) {
 		t.Error("state changed")
 	}
 	s.Inventory["machette"] = 1
-	if err := Equip(&s, c, "machette"); err != nil {
+	if err := Equip(&s, c, config.Default(), "machette", noon); err != nil {
 		t.Fatal(err)
 	}
 	if s.Equipped["main"] != "machette" {
 		t.Errorf("equipped %v", s.Equipped)
 	}
 	s.Inventory["ficelle"] = 1
-	refused(t, Equip(&s, c, "ficelle")) // no slot
-	refused(t, Equip(&s, c, "nope"))
+	refused(t, Equip(&s, c, config.Default(), "ficelle", noon)) // no slot
+	refused(t, Equip(&s, c, config.Default(), "nope", noon))
 }
 
 func TestBookFoundOnGather(t *testing.T) {
@@ -208,5 +209,18 @@ func TestCraftHugeQuantityRefused(t *testing.T) {
 		if !reflect.DeepEqual(before, s) {
 			t.Errorf("%s: state changed", name)
 		}
+	}
+}
+
+func TestEquipRefusedInComa(t *testing.T) {
+	c := richMini(t)
+	c.Items["machette"] = content.Item{ID: "machette", Name: "Machette", Category: "tool", Slot: "main", Source: "guess"}
+	s := newBeach(c)
+	s.Inventory["machette"] = 1
+	s.InComa, s.ComaUntil = true, noon.Add(time.Hour)
+	before := clone(s)
+	refused(t, Equip(&s, c, config.Default(), "machette", noon))
+	if !reflect.DeepEqual(before, s) {
+		t.Error("state changed")
 	}
 }
