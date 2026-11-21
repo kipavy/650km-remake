@@ -1,6 +1,9 @@
 package content
 
 import (
+	"io/fs"
+	"os"
+	"path/filepath"
 	"strings"
 	"testing"
 )
@@ -83,4 +86,60 @@ func TestValidateOtherRules(t *testing.T) {
 	c.Levels[0].Objectives[0].Target = "nope2"
 	err := c.Validate()
 	mustContain(t, err, "energy", "min", `"nope"`, `"ghost"`, "start", "Z9", `"nope2"`)
+}
+
+func copyMini(t *testing.T) string {
+	t.Helper()
+	dir := t.TempDir()
+	err := filepath.WalkDir("testdata/mini", func(p string, d fs.DirEntry, err error) error {
+		if err != nil {
+			return err
+		}
+		rel, _ := filepath.Rel("testdata/mini", p)
+		if d.IsDir() {
+			return os.MkdirAll(filepath.Join(dir, rel), 0o755)
+		}
+		b, err := os.ReadFile(p)
+		if err != nil {
+			return err
+		}
+		return os.WriteFile(filepath.Join(dir, rel), b, 0o644)
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	return dir
+}
+
+func appendFile(t *testing.T, path, s string) {
+	t.Helper()
+	f, err := os.OpenFile(path, os.O_APPEND|os.O_WRONLY, 0o644)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer f.Close()
+	if _, err := f.WriteString(s); err != nil {
+		t.Fatal(err)
+	}
+}
+
+func TestLoadDuplicateID(t *testing.T) {
+	dir := copyMini(t)
+	appendFile(t, filepath.Join(dir, "resources.yaml"), "- {id: bois, name: Bois2, source: retro}\n")
+	b, _ := os.ReadFile(filepath.Join(dir, "islands", "test.yaml"))
+	if err := os.WriteFile(filepath.Join(dir, "islands", "copy.yaml"), b, 0o644); err != nil {
+		t.Fatal(err)
+	}
+	_, err := Load(dir)
+	mustContain(t, err, "resources.yaml: bois: duplicate id", "islands/test.yaml: test: duplicate id")
+}
+
+func TestLoadEmptyID(t *testing.T) {
+	dir := copyMini(t)
+	appendFile(t, filepath.Join(dir, "actions.yaml"), "- {name: Sans id, kind: move, source: retro}\n")
+	if err := os.WriteFile(filepath.Join(dir, "islands", "noid.yaml"), []byte("name: x\nsource: guess\n"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	_, err := Load(dir)
+	mustContain(t, err, "actions.yaml: #2: empty id", "islands/noid.yaml: #0: empty id")
 }

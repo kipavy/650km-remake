@@ -21,10 +21,18 @@ func readYAML(dir, name string, out any) error {
 	return nil
 }
 
-func indexBy[T any](list []T, id func(T) string) map[string]T {
+func indexBy[T any](file string, list []T, id func(T) string, errs *[]error) map[string]T {
 	m := make(map[string]T, len(list))
-	for _, v := range list {
-		m[id(v)] = v
+	for i, v := range list {
+		k := id(v)
+		switch _, dup := m[k]; {
+		case k == "":
+			*errs = append(*errs, fmt.Errorf("%s: #%d: empty id", file, i))
+		case dup:
+			*errs = append(*errs, fmt.Errorf("%s: %s: duplicate id", file, k))
+		default:
+			m[k] = v
+		}
 	}
 	return m
 }
@@ -68,17 +76,24 @@ func Load(dir string) (*Content, error) {
 			errs = append(errs, err)
 			continue
 		}
-		c.Islands[is.ID] = is
+		switch _, dup := c.Islands[is.ID]; {
+		case is.ID == "":
+			errs = append(errs, fmt.Errorf("%s: #0: empty id", name))
+		case dup:
+			errs = append(errs, fmt.Errorf("%s: %s: duplicate id", name, is.ID))
+		default:
+			c.Islands[is.ID] = is
+		}
 	}
+
+	c.Resources = indexBy("resources.yaml", resources, func(r Resource) string { return r.ID }, &errs)
+	c.Terrains = indexBy("terrains.yaml", terrains, func(t Terrain) string { return t.ID }, &errs)
+	c.Actions = indexBy("actions.yaml", actions, func(a Action) string { return a.ID }, &errs)
+	c.Items = indexBy("items.yaml", items, func(i Item) string { return i.ID }, &errs)
+	c.Aptitudes = indexBy("aptitudes.yaml", aptitudes, func(a Aptitude) string { return a.ID }, &errs)
 	if len(errs) > 0 {
 		return nil, errors.Join(errs...)
 	}
-
-	c.Resources = indexBy(resources, func(r Resource) string { return r.ID })
-	c.Terrains = indexBy(terrains, func(t Terrain) string { return t.ID })
-	c.Actions = indexBy(actions, func(a Action) string { return a.ID })
-	c.Items = indexBy(items, func(i Item) string { return i.ID })
-	c.Aptitudes = indexBy(aptitudes, func(a Aptitude) string { return a.ID })
 	if err := c.Validate(); err != nil {
 		return nil, err
 	}
