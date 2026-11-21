@@ -17,6 +17,7 @@ var (
 	ErrLoginTaken       = errors.New("store: login already taken")
 	ErrLoginInvalid     = errors.New("store: login must be 3-20 chars [A-Za-z0-9_-]")
 	ErrPasswordTooShort = errors.New("store: password shorter than 6 chars")
+	ErrPasswordTooLong  = errors.New("store: password longer than 72 bytes")
 	ErrBadCredentials   = errors.New("store: bad credentials")
 	ErrNoSession        = errors.New("store: no such session")
 	ErrNoPlayer         = errors.New("store: no such player")

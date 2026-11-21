@@ -19,6 +19,7 @@ const (
 	inviteLen      = 12
 	inviteAlphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
 	minPassLen     = 6
+	maxPassBytes   = 72 // bcrypt limit
 )
 
 var loginRe = regexp.MustCompile(`^[A-Za-z0-9_-]{3,20}$`)
@@ -72,6 +73,9 @@ func (s *Store) Register(login, pass, invite string) (int64, error) {
 	}
 	if utf8.RuneCountInString(pass) < minPassLen {
 		return 0, ErrPasswordTooShort
+	}
+	if len(pass) > maxPassBytes {
+		return 0, ErrPasswordTooLong
 	}
 	hash, err := bcrypt.GenerateFromPassword([]byte(pass), bcrypt.DefaultCost)
 	if err != nil {
@@ -193,9 +197,9 @@ func (s *Store) DeleteSession(token string) error {
 	return err
 }
 
-// CountActiveSessions counts unexpired session rows at now.
+// CountActiveSessions counts distinct users holding an unexpired session at now.
 func (s *Store) CountActiveSessions(now time.Time) (int, error) {
 	var n int
-	err := s.db.QueryRow(`SELECT COUNT(*) FROM sessions WHERE expires_at > ?`, now.Unix()).Scan(&n)
+	err := s.db.QueryRow(`SELECT COUNT(DISTINCT user_id) FROM sessions WHERE expires_at > ?`, now.Unix()).Scan(&n)
 	return n, err
 }

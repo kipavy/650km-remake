@@ -3,6 +3,7 @@ package store
 import (
 	"errors"
 	"path/filepath"
+	"strings"
 	"sync"
 	"testing"
 	"time"
@@ -81,6 +82,8 @@ func TestRegisterValidation(t *testing.T) {
 		{"bad login", "secret1", ErrLoginInvalid},
 		{"été", "secret1", ErrLoginInvalid},
 		{"vendredi", "12345", ErrPasswordTooShort},
+		{"vendredi", strings.Repeat("é", 37), ErrPasswordTooLong}, // 37 runes, 74 bytes
+		{"vendredi", strings.Repeat("a", 73), ErrPasswordTooLong},
 	}
 	for i, c := range cases {
 		code, err := s.CreateInvite(0)
@@ -94,6 +97,15 @@ func TestRegisterValidation(t *testing.T) {
 		if _, err := s.Register("ok_user-"+string(rune('a'+i)), "secret1", code); err != nil {
 			t.Errorf("invite consumed by failed registration (%q): %v", c.login, err)
 		}
+	}
+}
+
+func TestRegisterPassword72BytesAccepted(t *testing.T) {
+	s := openTest(t)
+	pass := strings.Repeat("é", 36) // 72 bytes
+	registerUser(t, s, "robinson", pass)
+	if _, err := s.Authenticate("robinson", pass); err != nil {
+		t.Fatalf("Authenticate with 72-byte password: %v", err)
 	}
 }
 
@@ -165,8 +177,19 @@ func TestSessionExpiry(t *testing.T) {
 	if got, err := s.SessionUser(short); err != nil || got != uid {
 		t.Fatalf("SessionUser = %d, %v", got, err)
 	}
+	other := registerUser(t, s, "vendredi", "secret1")
+	if _, _, err := s.NewSession(other, false); err != nil {
+		t.Fatal(err)
+	}
+	// Three sessions, two distinct users.
 	if n, err := s.CountActiveSessions(now); err != nil || n != 2 {
-		t.Fatalf("CountActiveSessions = %d, %v; want 2", n, err)
+		t.Fatalf("CountActiveSessions = %d, %v; want 2 distinct users", n, err)
+	}
+	if _, _, err := s.NewSession(other, true); err != nil {
+		t.Fatal(err)
+	}
+	if n, err := s.CountActiveSessions(now); err != nil || n != 2 {
+		t.Fatalf("CountActiveSessions with 4 sessions = %d, %v; want 2 distinct users", n, err)
 	}
 
 	now = now.Add(25 * time.Hour)
@@ -176,8 +199,8 @@ func TestSessionExpiry(t *testing.T) {
 	if got, err := s.SessionUser(long); err != nil || got != uid {
 		t.Fatalf("remembered session = %d, %v", got, err)
 	}
-	if n, err := s.CountActiveSessions(now); err != nil || n != 1 {
-		t.Fatalf("CountActiveSessions after expiry = %d, %v; want 1", n, err)
+	if n, err := s.CountActiveSessions(now); err != nil || n != 2 {
+		t.Fatalf("CountActiveSessions after expiry = %d, %v; want 2", n, err)
 	}
 
 	if err := s.DeleteSession(long); err != nil {
