@@ -1,0 +1,25 @@
+id: inaho
+name: Inaho
+start: false
+grid:
+  - [jungle, lagon, ocean, pirogue_de_haka, site_de_crash, ocean, ocean, lagon, barriere_de_corail]
+  - [jungle, jungle, ocean, desert, desert, ocean, epave_pirate, ocean, lagon]
+  - [lagon, ocean, desert, desert, statue_de_l_ancien, desert, desert, ocean, lagon]
+  - [lagon, ocean, jungle, jungle, source, jungle, lisiere, ocean, lagon]
+  - [lagon, ocean, lisiere, lisiere, jungle, clairiere, lisiere, ocean, lagon]
+  - [lagon, ocean, ruine, ocean, lisiere, jungle, ocean, ocean, ocean]
+  - [lagon, crique_sauvage, ocean, colline, colline, lisiere, montagne, montagne, ocean]
+  - [vieille_epave, montagne, montagne, colline, site_de_crash, montagne, montagne, montagne, cimetiere]
+  - [barriere_de_corail, lagon, lagon, lagon, lagon, ocean, ocean, ocean, cimetiere]
+special:
+  A4: pirogue_de_haka
+  A5: site_de_crash
+  B7: epave_pirate
+  C5: statue_de_l_ancien
+  D5: source
+  E5: les_six_freres
+  F3: ruine
+  G2: crique_sauvage
+  H1: vieille_epave
+  H5: site_de_crash
+source: wiki

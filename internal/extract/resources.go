@@ -1,0 +1,79 @@
+package extract
+
+import (
+	"regexp"
+	"sort"
+	"strings"
+
+	"km650/internal/content"
+	"km650/internal/wikitext"
+)
+
+var (
+	spoilRe = regexp.MustCompile(`(\d+)\s*unités? perdues? par jour`)
+	eatRe   = regexp.MustCompile(`(?i)(Faim|Soif|Santé|Hygiène|Énergie)\s*:\s*([+-]?\d+)\s*%`)
+	vitals  = map[string]content.Vital{
+		"faim": content.Faim, "soif": content.Soif, "sante": content.Sante,
+		"hygiene": content.Hygiene, "energie": content.Energie,
+	}
+)
+
+// resourcePages are read in order; the first page defining an id wins.
+var resourcePages = []string{"Ressources de base", "Ressources minérales", "Ressources végétales", "Ressources chimiques"}
+
+// Resources extracts base, mineral, plant and chemical resources.
+func Resources(dir string) ([]content.Resource, error) {
+	return resources(dir, nil)
+}
+
+func resources(dir string, log *Log) ([]content.Resource, error) {
+	seen := map[string]bool{}
+	var out []content.Resource
+	for _, title := range resourcePages {
+		src, err := readPage(dir, title)
+		if err != nil {
+			return nil, err
+		}
+		for _, s := range sections(src) {
+			for _, table := range wikitext.Tables(s.Body) {
+				for _, row := range table {
+					r, ok := resourceRow(row, s.Title == "Consommables")
+					if !ok {
+						continue
+					}
+					if seen[r.ID] {
+						log.Add("Ressources", "%s présente deux fois (%s) ; première occurrence gardée", r.ID, title)
+						continue
+					}
+					seen[r.ID] = true
+					out = append(out, r)
+				}
+			}
+		}
+	}
+	sort.Slice(out, func(i, j int) bool { return out[i].ID < out[j].ID })
+	return out, nil
+}
+
+func resourceRow(row []string, consumable bool) (content.Resource, bool) {
+	all := strings.Join(row, "\n")
+	m := itemNameRe.FindStringSubmatch(all)
+	if m == nil || len(row) == 0 {
+		return content.Resource{}, false
+	}
+	name := wikitext.PlainText(m[1])
+	r := content.Resource{ID: ID(name), Name: name, Image: firstFile(row[0]), Consumable: consumable, Source: "wiki"}
+	if sm := spoilRe.FindStringSubmatch(all); sm != nil {
+		r.SpoilPerDay = atoi(sm[1])
+	}
+	for _, em := range eatRe.FindAllStringSubmatch(all, -1) {
+		if r.Eat == nil {
+			r.Eat = map[content.Vital]int{}
+		}
+		r.Eat[vitals[ID(em[1])]] = atoi(strings.TrimPrefix(em[2], "+"))
+	}
+	if r.Eat != nil {
+		r.Consumable = true
+	}
+	return r, true
+}

@@ -1,0 +1,27 @@
+id: melanah
+name: Melanah
+start: false
+grid:
+  - [site_de_crash, colline, colline, ocean, ocean, ocean, cratere, cratere, cratere]
+  - [colline, colline, colline, ocean, jungle, ocean, cratere, cratere, cratere]
+  - [ocean, colline, ocean, jungle, jungle, ocean, statue_de_l_ancien, cratere, cratere]
+  - [lagon, ocean, ocean, source, jungle, jungle, ocean, ocean, lagon]
+  - [lagon, ocean, ocean, jungle, ocean, jungle, jungle, epave_pirate, lagon]
+  - [vieille_epave, montagne, montagne, montagne, ocean, ocean, ocean, ocean, lagon]
+  - [montagne, montagne, montagne, montagne, pirogue_de_haka, ocean, ocean, ruine, ocean]
+  - [montagne, montagne, grotte, lagon, ilot, lagon, ocean, site_de_crash, ocean]
+  - [montagne, montagne, montagne, montagne, crique_sauvage, ocean, ocean, ocean, ocean]
+special:
+  A1: site_de_crash
+  C7: statue_de_l_ancien
+  D4: source
+  E8: epave_pirate
+  F1: vieille_epave
+  G5: pirogue_de_haka
+  G7: les_six_freres
+  G8: ruine
+  H3: grotte
+  H5: ilot
+  H8: site_de_crash
+  I5: crique_sauvage
+source: wiki

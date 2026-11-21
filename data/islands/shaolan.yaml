@@ -1,0 +1,31 @@
+id: shaolan
+name: Shaolan
+start: true
+grid:
+  - [lagon, vieille_epave, lagon, lagon, lagon, lagon, montagne, montagne, montagne]
+  - [lagon, jungle, site_de_crash, ocean, ocean, colline, grotte_humide, montagne, montagne]
+  - [ocean, statue_de_l_ancien, jungle, jungle, source, colline, colline, colline, ocean]
+  - [barriere_de_corail, ocean, ocean, pirogue_de_haka, lagon, ocean, ocean, ruine, ocean]
+  - [barriere_de_corail, ilot, lagon, ocean, lisiere, lisiere, lisiere, lisiere, ocean]
+  - [barriere_de_corail, ocean, jungle, jungle, jungle, jungle, source, jungle, ocean]
+  - [ocean, lisiere, jungle, jungle, clairiere, jungle, arbre_creux, jungle, ocean]
+  - [ocean, lisiere, lisiere, lisiere, lisiere, site_de_crash, lisiere, lisiere, ocean]
+  - [lagon, ocean, epave_pirate, ocean, ocean, ocean, ocean, ocean, crique_sauvage]
+special:
+  A2: vieille_epave
+  B3: site_de_crash
+  B7: grotte_humide
+  C2: statue_de_l_ancien
+  C3: capitale
+  C5: source
+  C6: les_six_freres
+  D4: pirogue_de_haka
+  D8: ruine
+  E2: ilot
+  F6: capitale
+  F7: source
+  G7: arbre_creux
+  H6: site_de_crash
+  I3: epave_pirate
+  I9: crique_sauvage
+source: wiki

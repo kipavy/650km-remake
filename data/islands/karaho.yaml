@@ -1,0 +1,27 @@
+id: karaho
+name: Karaho
+start: false
+grid:
+  - [statue_de_l_ancien, ocean, ocean, ocean, ocean, ocean, ocean, ocean, barriere_de_corail]
+  - [ocean, ocean, ocean, clairiere, ocean, ocean, desert, site_de_crash, ocean]
+  - [ocean, ocean, ocean, ruine, jungle, ocean, desert, desert_aride, ocean]
+  - [pirogue_de_haka, ocean, jungle, jungle, jungle, jungle, ocean, desert, ocean]
+  - [barriere_de_corail, epave_pirate, ocean, jungle, jungle, source, clairiere, desert, barriere_de_corail]
+  - [crique_sauvage, ocean, ocean, ocean, ocean, jungle, ocean, ocean, barriere_de_corail]
+  - [barriere_de_corail, ocean, ocean, colline, colline, ocean, clairiere, ocean, ocean]
+  - [vieille_epave, ocean, ocean, colline, site_de_crash, ocean, montagne, montagne, montagne]
+  - [barriere_de_corail, ocean, ocean, ocean, ocean, ocean, grotte, montagne, montagne]
+special:
+  A1: statue_de_l_ancien
+  B8: site_de_crash
+  C4: ruine
+  C8: desert_aride
+  D1: pirogue_de_haka
+  E2: epave_pirate
+  E6: source
+  F1: crique_sauvage
+  H1: vieille_epave
+  H5: site_de_crash
+  I7: grotte
+  I9: les_six_freres
+source: wiki

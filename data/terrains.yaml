@@ -1,0 +1,582 @@
+- id: arbre_creux
+  name: Arbre creux
+  color: '#c3fd5f'
+  banner: ""
+  marine: false
+  camp_allowed: true
+  actions:
+    - ramasser_des_feuilles
+    - ceuillir_des_fruits
+    - couper_des_feuilles
+    - installer_son_campement
+  animals:
+    - aigle
+    - cerf
+    - chevre
+    - lapin
+    - lievre
+    - nasique
+    - panthere_noire
+    - python
+  source: wiki
+- id: barriere_de_corail
+  name: Barrière de corail
+  color: '#2fcdfe'
+  banner: ""
+  marine: true
+  camp_allowed: false
+  actions:
+    - ramasser_des_crustaces
+    - boire_de_l_eau_salee
+    - se_laver
+  animals:
+    - calamar_geant
+    - epaulard
+    - fugu
+    - narval
+    - requin_bleu
+    - requin_marteau
+    - requin_scie
+    - thon
+  source: wiki
+- id: capitale
+  name: Capitale
+  color: '#ebdbc2'
+  banner: ""
+  marine: false
+  camp_allowed: false
+  actions: []
+  animals: []
+  source: wiki
+- id: cimetiere
+  name: Cimetière
+  color: '#dfc8a2'
+  banner: ""
+  marine: false
+  camp_allowed: false
+  actions:
+    - ramasser_des_ossements
+    - boire_de_l_eau_d_un_cactus
+  animals:
+    - petite_araignee
+    - termites_carnivores
+  source: wiki
+- id: clairiere
+  name: Clairière
+  color: '#c9fd63'
+  banner: BG_Clairiere.jpg
+  marine: false
+  camp_allowed: true
+  actions:
+    - ramasser_des_feuilles
+    - ceuillir_des_fruits
+    - couper_des_feuilles
+    - installer_son_campement
+  animals:
+    - aigle
+    - cerf
+    - chevre
+    - lapin
+    - lievre
+    - nasique
+    - panthere_noire
+    - python
+  source: wiki
+- id: colline
+  name: Colline
+  color: '#ceff6b'
+  banner: ""
+  marine: false
+  camp_allowed: true
+  actions:
+    - ramasser_des_feuilles
+    - couper_des_feuilles
+    - recolter_des_champignons
+    - recueillir_des_racines
+    - ramasser_des_pierres
+    - installer_son_campement
+  animals:
+    - belier
+    - chevre
+    - cochon_sauvage
+    - loup
+    - lynx
+    - oie
+    - pigeon
+    - renard
+  source: wiki
+- id: cratere
+  name: Cratère
+  color: '#dbb68a'
+  banner: ""
+  marine: false
+  camp_allowed: true
+  actions:
+    - ramasser_des_oeufs
+    - ramasser_des_pierres
+    - ramasser_des_silex
+    - excaver_des_pierres
+    - excaver_des_silex
+    - installer_son_campement
+  animals:
+    - aigle
+    - belier
+    - panthere_noire
+    - serpent_naja
+    - tigre
+    - renard_argente
+  source: wiki
+- id: crique_sauvage
+  name: Crique sauvage
+  color: '#87e7ff'
+  banner: ""
+  marine: false
+  camp_allowed: false
+  actions: []
+  animals: []
+  source: wiki
+- id: desert
+  name: Désert
+  color: '#fffe07'
+  banner: ""
+  marine: false
+  camp_allowed: true
+  actions:
+    - installer_son_campement
+    - boire_de_l_eau_d_un_cactus
+  animals:
+    - lion
+    - serpent_naja
+    - termites_carnivores
+  source: wiki
+- id: desert_aride
+  name: Désert aride
+  color: '#fffe07'
+  banner: ""
+  marine: false
+  camp_allowed: true
+  actions:
+    - installer_son_campement
+    - boire_de_l_eau_d_un_cactus
+  animals:
+    - lion
+    - serpent_naja
+    - termites_carnivores
+  source: wiki
+- id: epave_pirate
+  name: Épave pirate
+  color: '#86e6fc'
+  banner: BG_Épave_pirate.jpg
+  marine: false
+  camp_allowed: false
+  actions:
+    - recuperer_des_bouts_de_bateau
+    - rechercher_du_vieux_tissu_pirate
+  animals:
+    - crabe
+    - pelican
+    - petite_araignee
+    - belouga
+    - espadon
+    - fugu
+    - poisson_torpille
+    - requin_marteau
+    - thon
+  source: wiki
+- id: foret_dense
+  name: Forêt dense
+  color: '#9ceb0f'
+  banner: ""
+  marine: false
+  camp_allowed: true
+  actions:
+    - ramasser_des_feuilles
+    - ceuillir_des_fruits
+    - ramasser_du_bois
+    - ramasser_des_ossements
+    - couper_du_bois
+    - couper_des_feuilles
+    - installer_son_campement
+  animals:
+    - araignee_matoutou
+    - crocodile
+    - fourmilier
+    - lion
+    - nasique
+    - panthere_noire
+    - python
+    - tatou
+    - tigre
+    - varan_venimeux
+  source: wiki
+- id: grotte
+  name: Grotte
+  color: '#cfb680'
+  banner: ""
+  marine: false
+  camp_allowed: false
+  actions:
+    - boire_de_l_eau_fraiche
+    - se_baigner_en_eau_vive
+  animals:
+    - crocodile
+    - grizzly
+    - ours_brun
+    - serpent_naja
+    - tigre
+    - varan_venimeux
+  source: wiki
+- id: grotte_humide
+  name: Grotte humide
+  color: '#d3a07d'
+  banner: ""
+  marine: false
+  camp_allowed: false
+  actions:
+    - boire_de_l_eau_fraiche
+    - se_baigner_en_eau_vive
+  animals:
+    - crocodile
+    - grizzly
+    - ours_brun
+    - serpent_naja
+    - tigre
+    - varan_venimeux
+  source: wiki
+- id: ilot
+  name: Îlot
+  color: '#35c9ff'
+  banner: ""
+  marine: false
+  camp_allowed: false
+  actions:
+    - ramasser_des_coquillages
+    - ramasser_des_galets
+    - boire_de_l_eau_salee
+    - se_laver
+  animals:
+    - castor
+    - chien_sauvage
+    - crabe
+    - crocodile
+    - moustique_tigre
+    - pelican
+    - petite_araignee
+  source: wiki
+- id: jungle
+  name: Jungle
+  color: '#b9f836'
+  banner: BG_Jungle.jpg
+  marine: false
+  camp_allowed: true
+  actions:
+    - ramasser_des_feuilles
+    - ceuillir_des_fruits
+    - ramasser_du_bois
+    - ramasser_des_ossements
+    - couper_du_bois
+    - couper_des_feuilles
+    - installer_son_campement
+  animals:
+    - araignee_matoutou
+    - crocodile
+    - fourmilier
+    - lion
+    - nasique
+    - panthere_noire
+    - python
+    - tatou
+    - tigre
+    - varan_venimeux
+  source: wiki
+- id: lagon
+  name: Lagon
+  color: '#30ccff'
+  banner: BG_Lagon.jpg
+  marine: true
+  camp_allowed: false
+  actions:
+    - boire_de_l_eau_salee
+    - se_laver
+  animals:
+    - crocodile
+    - calamar_geant
+    - epaulard
+    - espadon
+    - narval
+    - requin_bleu
+    - requin_marteau
+    - requin_scie
+  source: wiki
+- id: les_six_freres
+  name: Les six frères
+  color: '#ffffff'
+  banner: Buck2.jpg
+  marine: false
+  camp_allowed: false
+  actions: []
+  animals: []
+  source: wiki
+- id: lisiere
+  name: Lisière
+  color: '#c9fd63'
+  banner: BG_Lisière.jpg
+  marine: false
+  camp_allowed: true
+  actions:
+    - ramasser_du_bois
+    - couper_du_bois
+    - recueillir_des_racines
+    - installer_son_campement
+  animals:
+    - araignee_matoutou
+    - belette
+    - castor
+    - cerf
+    - chien_sauvage
+    - cochon_sauvage
+    - oie
+    - petite_araignee
+    - renard
+  source: wiki
+- id: marais
+  name: Marais
+  color: '#64b998'
+  banner: ""
+  marine: false
+  camp_allowed: true
+  actions:
+    - ramasser_des_feuilles
+    - couper_des_feuilles
+    - installer_son_campement
+  animals:
+    - crocodile
+    - fourmilier
+    - moustique_tigre
+  source: wiki
+- id: montagne
+  name: Montagne
+  color: '#e1c6a6'
+  banner: Bannière_Montagne.png
+  marine: false
+  camp_allowed: true
+  actions:
+    - ramasser_des_oeufs
+    - ramasser_des_pierres
+    - ramasser_des_silex
+    - excaver_des_pierres
+    - excaver_des_silex
+    - installer_son_campement
+  animals:
+    - aigle
+    - belier
+    - cochon_sauvage
+    - grizzly
+    - loup
+    - lynx
+    - ours_brun
+  source: wiki
+- id: ocean
+  name: Océan
+  color: '#30ccff'
+  banner: ""
+  marine: true
+  camp_allowed: false
+  actions: []
+  animals: []
+  source: guess
+- id: pic_du_volcan
+  name: Pic du volcan
+  color: '#dfb3a0'
+  banner: ""
+  marine: false
+  camp_allowed: true
+  actions:
+    - ramasser_des_pierres
+    - excaver_des_pierres
+    - ramasser_des_silex
+    - excaver_des_silex
+    - installer_son_campement
+  animals:
+    - aigle
+    - lynx
+    - tatou
+  source: wiki
+- id: pirogue_de_haka
+  name: Pirogue de Haka
+  color: '#86e3f4'
+  banner: Haka---Pirogue1.gif
+  marine: false
+  camp_allowed: false
+  actions: []
+  animals: []
+  source: wiki
+- id: plage
+  name: Plage
+  color: '#fffdad'
+  banner: BG_Plage.jpg
+  marine: false
+  camp_allowed: true
+  actions:
+    - ramasser_des_coquillages
+    - ramasser_des_galets
+    - boire_de_l_eau_salee
+    - se_laver
+    - installer_son_campement
+  animals:
+    - chien_sauvage
+    - crabe
+    - pelican
+    - varan_venimeux
+  source: wiki
+- id: plaine
+  name: Plaine
+  color: '#c9fd63'
+  banner: ""
+  marine: false
+  camp_allowed: true
+  actions:
+    - ramasser_des_feuilles
+    - couper_des_feuilles
+    - recueillir_des_racines
+    - installer_son_campement
+  animals:
+    - belette
+    - fourmilier
+    - lapin
+    - lievre
+    - lion
+    - loup
+    - lynx
+    - pigeon
+    - renard
+  source: wiki
+- id: rocher_pourpre
+  name: Rocher pourpre
+  color: '#6ad8f9'
+  banner: ""
+  marine: false
+  camp_allowed: false
+  actions:
+    - boire_de_l_eau_salee
+    - se_laver
+  animals:
+    - crocodile
+    - calamar_geant
+    - epaulard
+    - espadon
+    - narval
+    - requin_bleu
+    - requin_marteau
+    - requin_scie
+  source: wiki
+- id: ruine
+  name: Ruine
+  color: '#d5ed90'
+  banner: BG_Ruine.jpg
+  marine: false
+  camp_allowed: false
+  actions:
+    - recuperer_des_pierres_des_fondations
+  animals:
+    - grizzly
+    - ours_brun
+    - pelican
+    - python
+    - serpent_naja
+    - termites_carnivores
+    - ours_blanc
+    - renard_argente
+    - tatou_argente
+  source: wiki
+- id: site_de_crash
+  name: Site de crash
+  color: '#fa8780'
+  banner: BG_Site_de_crash.jpg
+  marine: false
+  camp_allowed: false
+  actions:
+    - ramasser_des_toles
+    - ramasser_du_tissu
+  animals:
+    - belette
+    - chevre
+    - fourmilier
+    - oie
+    - pigeon
+    - tatou
+  source: wiki
+- id: source
+  name: Source
+  color: '#d0ee8d'
+  banner: BG_Source.jpg
+  marine: false
+  camp_allowed: false
+  actions:
+    - attraper_des_poissons
+    - boire_de_l_eau_de_source
+    - se_baigner_en_eau_vive
+  animals:
+    - castor
+    - moustique_tigre
+    - pelican
+    - tatou
+  source: wiki
+- id: statue_de_l_ancien
+  name: Statue de l'ancien
+  color: '#e9e5e1'
+  banner: ""
+  marine: false
+  camp_allowed: false
+  actions: []
+  animals: []
+  source: wiki
+- id: temple_des_devs
+  name: Temple des devs
+  color: '#5d7c56'
+  banner: BG_Temple_des_devs.jpg
+  marine: false
+  camp_allowed: false
+  actions: []
+  animals:
+    - crocodile
+    - moustique_tigre
+    - ours_blanc
+    - renard_argente
+    - tatou_argente
+  source: wiki
+- id: vieille_epave
+  name: Vieille épave
+  color: '#86e6fc'
+  banner: BG_Vieille_épave.jpg
+  marine: false
+  camp_allowed: false
+  actions:
+    - ramasser_du_tissu
+    - recuperer_des_bouts_de_bateau
+  animals:
+    - crabe
+    - moustique_tigre
+    - belouga
+    - espadon
+    - fugu
+    - poisson_torpille
+    - requin_scie
+  source: wiki
+- id: volcan
+  name: Volcan
+  color: '#e7aea2'
+  banner: ""
+  marine: false
+  camp_allowed: true
+  actions:
+    - ramasser_des_pierres
+    - excaver_des_pierres
+    - ramasser_des_silex
+    - excaver_des_silex
+    - installer_son_campement
+  animals:
+    - aigle
+    - lynx
+    - tatou
+  source: wiki

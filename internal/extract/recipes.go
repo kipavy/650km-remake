@@ -1,0 +1,514 @@
+package extract
+
+import (
+	"fmt"
+	"regexp"
+	"sort"
+	"strings"
+
+	"km650/internal/content"
+	"km650/internal/wikitext"
+)
+
+const topicItems = "Objets et recettes"
+
+type itemPage struct {
+	Title, Category string
+}
+
+// itemPages are read in order; the first page defining an item id wins.
+var itemPages = []itemPage{
+	{"Équipement du campement", "camp"},
+	{"Armes", "weapon"},
+	{"Boucliers", "shield"},
+	{"Bidouilles de fixation", "bidouille"},
+	{"Bidouilles d'outillage", "bidouille"},
+	{"Bidouilles de cuisine", "bidouille"},
+	{"Bidouilles de fonderie", "bidouille"},
+	{"Bidouilles de pêche", "bidouille"},
+	{"Bidouilles de poterie", "bidouille"},
+	{"Bidouilles de santé", "bidouille"},
+	{"Bidouilles mécaniques", "bidouille"},
+	{"Matières premières", "bidouille"},
+	{"Pièges", "tool"},
+}
+
+var (
+	levelRe    = regexp.MustCompile(`(?i)niveau\s*(\d+)`)
+	bookNumRe  = regexp.MustCompile(`Livre\s+(\d+)`)
+	slots      = map[string]string{"weapon": "arme", "shield": "bouclier"}
+	boatItemID = "barque"
+	hammockID  = "hamac"
+)
+
+// costRowsIgnored lists Coût de fabrication rows contradicted by the rest of the wiki.
+var costRowsIgnored = map[string]string{
+	"moule_en_sable_a_vert_pour_gros_fer_de_masse": "lignes petit/gros fer de masse inversées (liens croisés ; les totaux de la même page, " +
+		"Bidouilles de fonderie et Livres.wiki donnent 100 argile + 100 sable à vert, Livre du forgeron 3)",
+	"moule_en_sable_a_vert_pour_petit_fer_de_masse": "lignes petit/gros fer de masse inversées (liens croisés ; les totaux de la même page, " +
+		"Bidouilles de fonderie et Livres.wiki donnent 50 argile + 50 sable à vert, Livre du forgeron 2)",
+}
+
+type rawItem struct {
+	content.Item
+	Page     string
+	Needs    []ingredient
+	BookRef  string // book name as written on the wiki
+	BookCell string // full unlock cell, for logging conditions we cannot model
+	Count    int
+}
+
+// ItemsAndRecipes extracts books, camp equipment, clothes, weapons, shields,
+// bidouilles, raw materials and traps, with their recipes.
+func ItemsAndRecipes(dir string) ([]content.Item, []content.Recipe, error) {
+	return itemsAndRecipes(dir, nil)
+}
+
+func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, error) {
+	books, bookIDs, unlocks, err := bookItems(dir, log)
+	if err != nil {
+		return nil, nil, err
+	}
+	res, err := resources(dir, nil)
+	if err != nil {
+		return nil, nil, err
+	}
+	isResource := map[string]bool{}
+	byImage := map[string]string{}
+	for _, r := range res {
+		isResource[r.ID] = true
+		byImage[r.Image] = r.ID
+	}
+
+	items := map[string]content.Item{}
+	for _, b := range books {
+		items[b.ID] = b
+		byImage[b.Image] = b.ID
+	}
+	var raws []rawItem
+	for _, p := range itemPages {
+		src, err := readPage(dir, p.Title)
+		if err != nil {
+			return nil, nil, err
+		}
+		raws = append(raws, rowItems(p, src)...)
+	}
+	src, err := readPage(dir, "Vêtements")
+	if err != nil {
+		return nil, nil, err
+	}
+	raws = append(raws, clothes(src)...)
+
+	recipeFrom := map[string]rawItem{}
+	for _, r := range raws {
+		if isResource[r.ID] {
+			log.Add(topicItems, "%s (%s) est déjà une ressource ; pas d'objet créé", r.ID, r.Page)
+			continue
+		}
+		if prev, dup := items[r.ID]; dup {
+			if prev.Category != r.Category || recipeFrom[r.ID].Page != r.Page {
+				log.Add(topicItems, "%s décrit aussi dans %s ; fiche de %s gardée", r.ID, r.Page, recipeFrom[r.ID].Page)
+			}
+		} else {
+			items[r.ID] = r.Item
+			byImage[r.Image] = r.ID
+		}
+		if _, has := recipeFrom[r.ID]; !has || len(recipeFrom[r.ID].Needs) == 0 {
+			recipeFrom[r.ID] = r
+		}
+	}
+
+	resolve := func(in ingredient) string {
+		for _, n := range in.Names {
+			id := ID(n)
+			if isResource[id] {
+				return id
+			}
+			if _, ok := items[id]; ok {
+				return id
+			}
+		}
+		for _, n := range in.Names {
+			if id, ok := byImage[fileName(n)+".gif"]; ok {
+				return id
+			}
+		}
+		return ""
+	}
+	pageRecipes := map[string]content.Recipe{}
+	for _, id := range sortedKeys(recipeFrom) {
+		if r := recipeFrom[id]; len(r.Needs) > 0 {
+			if rec, ok := buildRecipe(r, resolve, bookIDs, log); ok {
+				pageRecipes[id] = rec
+			}
+		}
+	}
+	cost, err := costRecipes(dir)
+	if err != nil {
+		return nil, nil, err
+	}
+	costRecipes := map[string]content.Recipe{}
+	for _, c := range cost {
+		if why, ok := costRowsIgnored[c.ID]; ok {
+			log.Add("Corrections", "Coût de fabrication, ligne %s ignorée : %s", c.ID, why)
+			continue
+		}
+		if _, ok := items[c.ID]; !ok {
+			log.Add(topicItems, "Coût de fabrication : %s n'a pas de fiche objet ; recette ignorée", c.ID)
+			continue
+		}
+		if rec, ok := buildRecipe(c, resolve, bookIDs, log); ok {
+			costRecipes[c.ID] = rec
+		}
+	}
+	// Coût de fabrication wins for ingredients and batch size; the book is
+	// voted between Coût de fabrication, the item page and Livres.wiki.
+	recipes := map[string]content.Recipe{}
+	for id, page := range pageRecipes {
+		recipes[id] = page
+	}
+	for id, c := range costRecipes {
+		if page, ok := pageRecipes[id]; ok && (fmt.Sprint(page.Needs) != fmt.Sprint(c.Needs) || page.Count != c.Count) {
+			log.Add(topicItems, "%s : Coût de fabrication (%v, lot %d) l'emporte sur la fiche objet (%v, lot %d)",
+				id, c.Needs, c.Count, page.Needs, page.Count)
+		}
+		recipes[id] = c
+	}
+	for id, rec := range recipes {
+		rec.Book = voteBook(id,
+			[]string{"Coût de fabrication", "fiche objet", "Livres.wiki"},
+			[]string{costRecipes[id].Book, pageRecipes[id].Book, unlocks[id]}, log)
+		recipes[id] = rec
+	}
+
+	acts, err := actions(dir, nil)
+	if err != nil {
+		return nil, nil, err
+	}
+	tools := map[string]bool{boatItemID: true}
+	for _, a := range acts {
+		if a.Requires != "" {
+			tools[a.Requires] = true
+		}
+	}
+	for id := range tools {
+		if it, ok := items[id]; ok && it.Category == "bidouille" {
+			it.Category = "tool"
+			items[id] = it
+			log.Add(topicItems, "%s : catégorie tool (objet requis par une action ou barque)", id)
+		}
+	}
+	if _, ok := items[boatItemID]; !ok {
+		return nil, nil, fmt.Errorf("item %q not found on the wiki", boatItemID)
+	}
+	if _, ok := items[hammockID]; !ok {
+		return nil, nil, fmt.Errorf("item %q not found on the wiki", hammockID)
+	}
+
+	outItems := make([]content.Item, 0, len(items))
+	for _, id := range sortedKeys(items) {
+		outItems = append(outItems, items[id])
+	}
+	outRecipes := make([]content.Recipe, 0, len(recipes))
+	for _, id := range sortedKeys(recipes) {
+		outRecipes = append(outRecipes, recipes[id])
+	}
+	return outItems, outRecipes, nil
+}
+
+func buildRecipe(r rawItem, resolve func(ingredient) string, bookIDs map[string]string, log *Log) (content.Recipe, bool) {
+	rec := content.Recipe{Item: r.ID, Needs: map[string]int{}, Count: 1, Source: "wiki"}
+	if r.Count > 0 {
+		rec.Count = r.Count
+	}
+	for _, in := range r.Needs {
+		id := resolve(in)
+		if id == "" {
+			log.Add(topicItems, "recette %s (%s) ignorée : ingrédient %q inconnu (artefact ou objet non modélisé)", r.ID, r.Page, strings.Join(in.Names, " / "))
+			return rec, false
+		}
+		rec.Needs[id] += in.Qty
+	}
+	if r.BookRef != "" {
+		id, ok := lookupBook(r.BookRef, bookIDs)
+		if !ok {
+			log.Add(topicItems, "recette %s (%s) ignorée : livre %q introuvable dans Livres.wiki", r.ID, r.Page, r.BookRef)
+			return rec, false
+		}
+		rec.Book = id
+	}
+	if extra := unlockLeftover(r.BookCell, r.BookRef); extra != "" {
+		log.Add("Non modélisé", "recette %s : condition « %s » non modélisée", r.ID, extra)
+	}
+	if r.BookRef == "" {
+		for _, f := range wikitext.FileLinks(r.BookCell) {
+			log.Add("Non modélisé", "recette %s : débloquée par %s, non modélisé", r.ID, cleanName(stem(f)))
+		}
+	}
+	return rec, true
+}
+
+func lookupBook(ref string, bookIDs map[string]string) (string, bool) {
+	k := bookKey(ref)
+	if id, ok := bookIDs[k]; ok {
+		return id, true
+	}
+	// single-volume series are named without a number in Livres.wiki
+	if id, ok := bookIDs[strings.TrimSuffix(k, " 1")]; ok {
+		return id, true
+	}
+	return "", false
+}
+
+func unlockLeftover(cell, book string) string {
+	t := wikitext.PlainText(templateRe.ReplaceAllString(cell, ""))
+	t = strings.TrimSpace(strings.Replace(t, book, "", 1))
+	return strings.Trim(t, " :")
+}
+
+// rowItems parses the one-row-per-item tables used by most item pages.
+func rowItems(p itemPage, src string) []rawItem {
+	var out []rawItem
+	for _, s := range sections(src) {
+		for _, table := range wikitext.Tables(s.Body) {
+			if len(table) < 2 {
+				continue
+			}
+			col := map[string]int{}
+			for i, h := range table[0] {
+				col[ID(wikitext.PlainText(h))] = i
+			}
+			needCol, ok := col["fabrication"]
+			if !ok {
+				needCol, ok = col["pour_fabriquer"]
+			}
+			if !ok {
+				needCol = -1
+			}
+			bookCol, ok := col["se_debloque_avec"]
+			if !ok {
+				bookCol, ok = col["livre_necessaire"]
+			}
+			if !ok {
+				bookCol = -1
+			}
+			for _, row := range table[1:] {
+				it, ok := rowItem(p, s, row, needCol, bookCol)
+				if ok {
+					out = append(out, it)
+				}
+			}
+		}
+	}
+	return out
+}
+
+func rowItem(p itemPage, s section, row []string, needCol, bookCol int) (rawItem, bool) {
+	all := strings.Join(row, "\n")
+	m := itemNameRe.FindStringSubmatch(all)
+	if m == nil {
+		return rawItem{}, false
+	}
+	name := wikitext.PlainText(m[1])
+	it := rawItem{Page: p.Title}
+	it.ID, it.Name, it.Image, it.Category, it.Source = ID(name), name, firstFile(row[0]), p.Category, "wiki"
+	it.Slot = slots[p.Category]
+	if p.Category == "weapon" && s.Title == "Munitions" {
+		it.Slot = ""
+	}
+	var rest []string
+	for i, c := range row {
+		switch i {
+		case needCol:
+			it.Needs = ingredients(c)
+		case bookCol:
+			it.BookCell = c
+			it.BookRef = bookRef(c)
+		default:
+			rest = append(rest, c)
+		}
+	}
+	if d := durabilityRe.FindStringSubmatch(strings.Join(rest, "\n")); d != nil {
+		it.Durability = atoi(d[1])
+	}
+	if l := lotRe.FindStringSubmatch(all); l != nil {
+		it.Count = atoi(l[1])
+	}
+	return it, true
+}
+
+func bookRef(cell string) string {
+	if m := bookLinkRe.FindStringSubmatch(cell); m != nil {
+		return strings.TrimSpace(m[1])
+	}
+	if m := bookTextRe.FindStringSubmatch(wikitext.PlainText(cell)); m != nil {
+		return strings.TrimSpace(m[1])
+	}
+	return ""
+}
+
+// clothes parses Vêtements.wiki, whose tables have one column per item.
+func clothes(src string) []rawItem {
+	var out []rawItem
+	for _, s := range sections(src) {
+		ref := bookRef(strings.SplitN(s.Body, "{|", 2)[0])
+		for _, table := range wikitext.Tables(s.Body) {
+			if len(table) < 2 {
+				continue
+			}
+			rows := map[string][]string{}
+			for _, row := range table[1:] {
+				if len(row) > 0 {
+					rows[ID(wikitext.PlainText(row[0]))] = row
+				}
+			}
+			for j := 1; j < len(table[0]); j++ {
+				name := wikitext.PlainText(table[0][j])
+				if name == "" {
+					continue
+				}
+				it := rawItem{Page: "Vêtements", BookRef: ref}
+				it.ID, it.Name, it.Category, it.Source = ID(name), name, "clothing", "wiki"
+				it.Image = firstFile(cellAt(rows[""], j))
+				it.Slot = ID(wikitext.PlainText(cellAt(rows["emplacement"], j)))
+				switch it.Slot {
+				case "pied":
+					it.Slot = "pieds"
+				case "arme":
+					it.Category = "weapon"
+				case "bouclier":
+					it.Category = "shield"
+				}
+				if d := durabilityRe.FindStringSubmatch(cellAt(rows["effet"], j)); d != nil {
+					it.Durability = atoi(d[1])
+				}
+				it.Needs = ingredients(cellAt(rows["fabrication"], j))
+				out = append(out, it)
+			}
+		}
+	}
+	return out
+}
+
+// bookItems parses Livres.wiki: one book per row, named after its section
+// ("Livres d'armes" row 1 gives "Livre d'armes 1"). It also returns, for every
+// item id listed under "Permet de fabriquer", the id of the book that unlocks it.
+func bookItems(dir string, log *Log) (books []content.Item, ids, unlocks map[string]string, err error) {
+	src, err := readPage(dir, "Livres")
+	if err != nil {
+		return nil, nil, nil, err
+	}
+	ids, unlocks = map[string]string{}, map[string]string{}
+	for _, s := range sections(src) {
+		if s.Level != 2 || s.Title == "Liens externes" {
+			continue
+		}
+		series := singularFirst(s.Title)
+		var rows [][]string
+		for _, row := range wikitext.Table(s.Body) {
+			if len(row) > 0 && len(wikitext.FileLinks(row[0])) > 0 {
+				rows = append(rows, row)
+			}
+		}
+		used := map[string]bool{}
+		for i, row := range rows {
+			name := series
+			n := strings.TrimSpace(wikitext.PlainText(row[0]))
+			if used[n] {
+				log.Add("Livres", "%s : le volume %d est numéroté %s sur Livres.wiki (doublon) ; renuméroté %d", series, i+1, n, i+1)
+				n = fmt.Sprint(i + 1)
+			}
+			used[n] = true
+			if n != "" {
+				name += " " + n
+			} else if len(rows) > 1 {
+				name += fmt.Sprintf(" %d", i+1)
+			}
+			b := content.Item{ID: ID(name), Name: name, Image: firstFile(row[0]), Category: "book", Source: "wiki"}
+			if m := levelRe.FindStringSubmatch(row[len(row)-1]); m != nil {
+				b.BookLevel = atoi(m[1])
+			}
+			books = append(books, b)
+			ids[bookKey(name)] = b.ID
+			for _, c := range row[1 : len(row)-1] {
+				for _, ref := range fileLinkRe.FindAllString(c, -1) {
+					for _, n := range refNames(ref) {
+						unlocks[ID(n)] = b.ID
+					}
+				}
+			}
+		}
+	}
+	return books, ids, unlocks, nil
+}
+
+// voteBook picks the book given by most sources; ties go to the earlier source.
+func voteBook(item string, sources []string, books []string, log *Log) string {
+	count := map[string]int{}
+	for _, b := range books {
+		if b != "" {
+			count[b]++
+		}
+	}
+	best := ""
+	for _, b := range books {
+		if b != "" && count[b] > count[best] {
+			best = b
+		}
+	}
+	if len(count) > 1 {
+		var parts []string
+		for i, b := range books {
+			if b != "" {
+				parts = append(parts, sources[i]+" "+b)
+			}
+		}
+		log.Add(topicItems, "%s : livres divergents (%s) ; %s retenu (majorité)", item, strings.Join(parts, ", "), best)
+	}
+	return best
+}
+
+func singularFirst(title string) string {
+	words := strings.SplitN(title, " ", 2)
+	words[0] = strings.TrimSuffix(words[0], "s")
+	return strings.Join(words, " ")
+}
+
+// costRecipes parses Coût de fabrication.wiki: sections name the book series,
+// "Livre N" rows the volume, then one row per item with its ingredients.
+func costRecipes(dir string) ([]rawItem, error) {
+	src, err := readPage(dir, "Coût de fabrication")
+	if err != nil {
+		return nil, err
+	}
+	var out []rawItem
+	for _, s := range sections(src) {
+		if s.Level != 2 {
+			continue
+		}
+		series := singularFirst(s.Title)
+		volume := ""
+		for _, row := range wikitext.Table(s.Body) {
+			if len(row) == 0 {
+				continue
+			}
+			if m := bookNumRe.FindStringSubmatch(wikitext.PlainText(row[0])); m != nil && !strings.Contains(row[0], "<h4>") {
+				volume = m[1]
+				continue
+			}
+			m := itemNameRe.FindStringSubmatch(row[0])
+			if m == nil || len(row) < 2 {
+				continue
+			}
+			name := wikitext.PlainText(m[1])
+			it := rawItem{Page: "Coût de fabrication", Needs: ingredients(row[1]), BookRef: series + " " + volume}
+			it.ID, it.Name = ID(name), name
+			if l := lotRe.FindStringSubmatch(row[0]); l != nil {
+				it.Count = atoi(l[1])
+			}
+			out = append(out, it)
+		}
+	}
+	sort.SliceStable(out, func(i, j int) bool { return out[i].ID < out[j].ID })
+	return out, nil
+}

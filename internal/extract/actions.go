@@ -1,0 +1,153 @@
+package extract
+
+import (
+	"regexp"
+	"sort"
+	"strings"
+
+	"km650/internal/content"
+	"km650/internal/wikitext"
+)
+
+const (
+	actionEnergy = 5 // Actions.wiki: "Une action coûte au joueur 5% d'Énergie"
+	moveEnergy   = 2
+	guessMin     = 5
+	guessMax     = 20
+)
+
+var (
+	fileLinkRe   = regexp.MustCompile(`\[\[(?:Image|Fichier|File):[^\]]*\]\]`)
+	templateRe   = regexp.MustCompile(`\{\{[^{}]*\}\}`)
+	vitalRangeRe = regexp.MustCompile(`\+(\d+)%\s*à\s*\+(\d+)%`)
+	quantities   = map[string]string{"normale": "normal", "haute": "high", "petite": "low", "change": "normal"}
+	// fishing proper (tools, fish farm) is not modelled yet
+	skippedActions = map[string]string{
+		"pecher":                          "pêche (canne, lancé, harpon) non modélisée",
+		"pecher_des_poissons_d_elevage":   "pêche en bassin de pisciculture non modélisée",
+		"ramasser_du_bois_avec_un_castor": "nécessite un artefact (Castor aux longues dents), artefacts non modélisés",
+		"manger_de_la_neige":              "action de l'île Nowel, non générée",
+	}
+)
+
+// Actions extracts the gathering and vital-care actions of Actions.wiki plus
+// moving, installing the camp and napping (Campement.wiki).
+func Actions(dir string) ([]content.Action, error) {
+	return actions(dir, nil)
+}
+
+func actions(dir string, log *Log) ([]content.Action, error) {
+	src, err := readPage(dir, "Actions")
+	if err != nil {
+		return nil, err
+	}
+	res, err := resources(dir, nil)
+	if err != nil {
+		return nil, err
+	}
+	isResource := map[string]bool{}
+	for _, r := range res {
+		isResource[r.ID] = true
+	}
+	out := []content.Action{
+		{ID: "se_deplacer", Name: "Se déplacer", Image: "SeDeplacer.jpg", Kind: "move", Energy: moveEnergy, Source: "wiki"},
+		{ID: "installer_son_campement", Name: "Installer son campement", Image: "Installer_son_campement.gif", Kind: "camp_install", Energy: 0, Source: "wiki"},
+		{ID: "faire_une_sieste", Name: "Faire une sieste", Image: "Faire_une_sieste.gif", Kind: "nap", Energy: 0, CampOnly: true, Requires: "hamac", Source: "wiki"},
+	}
+	for _, s := range sections(src) {
+		switch s.Title {
+		case "Ramassage", "Caractéristiques vitales":
+		case "Pièges":
+			log.Add("Non modélisé", "Actions.wiki « Pièges » : pièges (collets, filets, paniers, fosse) ignorés")
+			continue
+		default:
+			continue
+		}
+		for _, table := range wikitext.Tables(s.Body) {
+			out = append(out, actionTable(table, isResource, log)...)
+		}
+	}
+	sort.Slice(out, func(i, j int) bool { return out[i].ID < out[j].ID })
+	return out, nil
+}
+
+func actionTable(table [][]string, isResource map[string]bool, log *Log) []content.Action {
+	if len(table) == 0 || len(table[0]) < 3 {
+		return nil
+	}
+	subject := ID(stem(firstFile(table[0][0])))
+	rows := map[string][]string{}
+	for _, row := range table {
+		if len(row) >= 2 {
+			rows[ID(wikitext.PlainText(row[1]))] = row
+		}
+	}
+	head := rows["action"]
+	var out []content.Action
+	for col := 2; col < len(head); col++ {
+		name := wikitext.PlainText(templateRe.ReplaceAllString(head[col], ""))
+		if name == "" {
+			continue
+		}
+		a := content.Action{ID: ID(name), Name: name, Image: firstFile(head[col]), Energy: actionEnergy, Source: "wiki"}
+		qty := cellAt(rows["quantite"], col)
+		req := cellAt(rows["necessite"], col)
+		notes := wikitext.PlainText(cellAt(rows["notes"], col))
+		if why, skip := skippedActions[a.ID]; skip {
+			log.Add("Non modélisé", "action %s ignorée : %s", a.ID, why)
+			continue
+		}
+		switch {
+		case subject == "hygiene" || subject == "soif":
+			a.Kind, a.Vital = "wash", content.Hygiene
+			if subject == "soif" {
+				a.Kind, a.Vital = "drink", content.Soif
+			}
+			if m := vitalRangeRe.FindStringSubmatch(qty); m != nil {
+				a.Min, a.Max = atoi(m[1]), atoi(m[2])
+			} else {
+				a.Min, a.Max, a.Source = guessMin, guessMax, "guess"
+				log.Add("Valeurs devinées", "%s : gain %s %d à %d (guess), absent du wiki", a.ID, a.Vital, guessMin, guessMax)
+			}
+		case isResource[subject]:
+			a.Kind, a.Yields = "gather", subject
+			q := ID(wikitext.PlainText(qty))
+			a.Quantity = quantities[q]
+			switch q {
+			case "petite":
+				log.Add("Actions", "%s : quantité « Petite » notée low (Task 6 ne connaît que normal et high)", a.ID)
+			case "change":
+				a.Source = "guess"
+				log.Add("Valeurs devinées", "%s : quantité « Change » notée normal (guess)", a.ID)
+			}
+		default:
+			log.Add("Non modélisé", "action %s ignorée : produit %s (artefacts, plantes et minéraux aléatoires non modélisés)", a.ID, subject)
+			continue
+		}
+		if alts := fileLinkRe.FindAllString(req, -1); len(alts) > 0 {
+			a.Requires = ID(refNames(alts[0])[0])
+			if len(alts) > 1 {
+				log.Add("Actions", "%s : %d objets requis au choix sur le wiki, seul %s est gardé", a.ID, len(alts), a.Requires)
+			}
+		}
+		if strings.Contains(notes, "Campement uniquement") {
+			a.CampOnly = true
+		}
+		if a.ID == "recolter_son_champ" {
+			a.CampOnly, a.Source = true, "guess"
+			log.Add("Valeurs devinées", "recolter_son_champ : camp_only déduit du jardin requis (guess)")
+		}
+		if strings.Contains(notes, "Risque de maladie") {
+			log.Add("Non modélisé", "%s : « Risque de maladie » ignoré (maladies au plan 2)", a.ID)
+		}
+		out = append(out, a)
+	}
+	return out
+}
+
+func cellAt(row []string, i int) string {
+	if i < len(row) {
+		return row[i]
+	}
+	return ""
+}
