@@ -260,7 +260,7 @@ func TestComaBlocksActions(t *testing.T) {
 	if !reflect.DeepEqual(before, s) {
 		t.Error("state changed")
 	}
-	if got := availableAt(&s, c, noon); len(got) != 0 {
+	if got := Available(&s, c, noon); len(got) != 0 {
 		t.Errorf("available during coma: %v", got)
 	}
 }
@@ -271,7 +271,7 @@ func TestLeaveComaAfterDuration(t *testing.T) {
 	late := noon.Add(2 * time.Hour)
 	s := comaState(c)
 	s.Pos = Pos{"test", 2, 2}
-	if got := availableAt(&s, c, late); len(got) != 1 || got[0].ID != ActionComaExit {
+	if got := Available(&s, c, late); len(got) != 1 || got[0].ID != ActionComaExit {
 		t.Fatalf("available = %v", got)
 	}
 	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: ActionComaExit}, late); err != nil {
@@ -295,7 +295,7 @@ func TestLeaveComaAfterDuration(t *testing.T) {
 func TestInstallCampOnce(t *testing.T) {
 	c := richMini(t)
 	s := newBeach(c)
-	if !hasAction(availableAt(&s, c, noon), "installer_son_campement") {
+	if !hasAction(Available(&s, c, noon), "installer_son_campement") {
 		t.Fatal("install not listed")
 	}
 	if _, err := Do(&s, c, config.Default(), NewRNG(1), Input{Action: "installer_son_campement"}, noon); err != nil {
@@ -304,7 +304,7 @@ func TestInstallCampOnce(t *testing.T) {
 	if s.Camp == nil || *s.Camp != beach {
 		t.Fatalf("camp %v", s.Camp)
 	}
-	if hasAction(availableAt(&s, c, noon), "installer_son_campement") {
+	if hasAction(Available(&s, c, noon), "installer_son_campement") {
 		t.Error("install still listed")
 	}
 	before := clone(s)
@@ -323,7 +323,7 @@ func TestInstallCampNotAllowedOnTerrain(t *testing.T) {
 	s := newBeach(c)
 	_, err := Do(&s, c, config.Default(), NewRNG(1), Input{Action: "installer_son_campement"}, noon)
 	refused(t, err)
-	if hasAction(availableAt(&s, c, noon), "installer_son_campement") {
+	if hasAction(Available(&s, c, noon), "installer_son_campement") {
 		t.Error("install listed")
 	}
 }
@@ -361,7 +361,7 @@ func TestNapOncePerParisDay(t *testing.T) {
 	if s.Vitals[content.Energie] != 100 || s.Vitals[content.Sante] != 70 || s.NapDay != "2026-11-21" {
 		t.Errorf("vitals %v nap %s", s.Vitals, s.NapDay)
 	}
-	if hasAction(availableAt(&s, c, day), "faire_une_sieste") {
+	if hasAction(Available(&s, c, day), "faire_une_sieste") {
 		t.Error("nap still listed")
 	}
 	before := clone(s)
@@ -371,7 +371,7 @@ func TestNapOncePerParisDay(t *testing.T) {
 		t.Error("state changed")
 	}
 	next := paris(2026, 11, 22, 0, 30)
-	if !hasAction(availableAt(&s, c, next), "faire_une_sieste") {
+	if !hasAction(Available(&s, c, next), "faire_une_sieste") {
 		t.Error("nap not listed next Paris day")
 	}
 	s.Vitals[content.Sante] = 50
@@ -383,7 +383,7 @@ func TestNapOncePerParisDay(t *testing.T) {
 func TestAvailableListsMove(t *testing.T) {
 	c := richMini(t)
 	s := newBeach(c)
-	got := availableAt(&s, c, noon)
+	got := Available(&s, c, noon)
 	for _, id := range []string{"se_deplacer", "ramasser_des_feuilles"} {
 		if !hasAction(got, id) {
 			t.Errorf("%s missing from %v", id, got)

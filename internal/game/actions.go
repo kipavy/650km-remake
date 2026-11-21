@@ -135,14 +135,10 @@ func cellActions(s *State, c *content.Content) []content.Action {
 	return out
 }
 
-// Available lists the actions possible now on the player's cell, evaluated at the current time.
+// Available lists the actions possible on the player's cell at now (Paris day for the nap, coma end).
 // The built-in coma exit is a content.Action with an empty Kind. Terrain actions are listed even
 // when their required item is missing (Do refuses them); camp actions are listed only when owned.
-func Available(s *State, c *content.Content) []content.Action {
-	return availableAt(s, c, time.Now())
-}
-
-func availableAt(s *State, c *content.Content, now time.Time) []content.Action {
+func Available(s *State, c *content.Content, now time.Time) []content.Action {
 	if s.InComa {
 		if !now.Before(s.ComaUntil) {
 			return []content.Action{comaExit}
