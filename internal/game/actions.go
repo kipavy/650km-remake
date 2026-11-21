@@ -268,7 +268,11 @@ func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Inp
 	case "move":
 		return move(s, c, act, in.Dir, res)
 	case "gather":
-		return gather(s, cfg, r, act, res)
+		if err := gather(s, cfg, r, act, res); err != nil {
+			return err
+		}
+		findBook(s, c, cfg, r, res)
+		return nil
 	case "drink", "wash":
 		if act.Vital == "" || act.Max < act.Min {
 			return refuse("Action indisponible.")
