@@ -29,7 +29,7 @@ func TestStaticIgnoresServerWriteTimeout(t *testing.T) {
 	for _, tc := range []struct {
 		h      http.Handler
 		wantOK bool
-	}{{slow, false}, {noWriteDeadline(slow), true}} {
+	}{{slow, false}, {longWriteDeadline(slow), true}} {
 		srv := httptest.NewUnstartedServer(tc.h)
 		srv.Config.WriteTimeout = 100 * time.Millisecond
 		srv.Start()
@@ -56,5 +56,26 @@ func TestRememberCookieSlides(t *testing.T) {
 	nc := sessionCookie(rec)
 	if nc == nil || nc.Value != c.Value || !nc.Expires.Equal(e.clock.Add(30*24*time.Hour).Truncate(time.Second)) {
 		t.Fatalf("refreshed cookie %+v", nc)
+	}
+}
+
+func TestStaticWriteDeadlineIsFinite(t *testing.T) {
+	old := staticWriteTimeout
+	staticWriteTimeout = 300 * time.Millisecond
+	defer func() { staticWriteTimeout = old }()
+	stuck := http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		time.Sleep(600 * time.Millisecond)
+		io.WriteString(w, "ok")
+	})
+	srv := httptest.NewUnstartedServer(longWriteDeadline(stuck))
+	srv.Config.WriteTimeout = 100 * time.Millisecond
+	srv.Start()
+	defer srv.Close()
+	if res, err := http.Get(srv.URL); err == nil {
+		b, rerr := io.ReadAll(res.Body)
+		res.Body.Close()
+		if rerr == nil && string(b) == "ok" {
+			t.Error("the write deadline was lifted entirely")
+		}
 	}
 }

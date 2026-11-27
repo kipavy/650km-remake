@@ -3,6 +3,7 @@ package game
 import (
 	"errors"
 	"reflect"
+	"strings"
 	"testing"
 	"time"
 
@@ -23,7 +24,7 @@ func levelContent() *content.Content {
 			}},
 		},
 		Aptitudes: map[string]content.Aptitude{
-			"construction": {ID: "construction", Max: 30},
+			"construction": {ID: "construction", Name: "Construction", Max: 30},
 			"architecture": {ID: "architecture", Max: 30, RequiresAptitude: "construction", RequiresPoints: 15},
 		},
 	}
@@ -113,6 +114,9 @@ func TestAllocatePrereq(t *testing.T) {
 	s.Aptitudes["construction"] = 14
 	if err := Allocate(&s, c, config.Default(), "architecture", 1, noon); !errors.Is(err, ErrRefused) {
 		t.Fatalf("err %v", err)
+	}
+	if err := Allocate(&s, c, config.Default(), "architecture", 1, noon); !strings.Contains(err.Error(), "15 points en Construction") {
+		t.Errorf("prerequisite not shown by name: %v", err)
 	}
 	if s.AptitudePoints != 5 || s.Aptitudes["architecture"] != 0 {
 		t.Error("state changed")

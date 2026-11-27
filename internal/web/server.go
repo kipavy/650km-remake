@@ -34,7 +34,7 @@ func New(cfg config.Config, c *content.Content, st *store.Store, now func() time
 func (s *server) ServeHTTP(w http.ResponseWriter, r *http.Request) { s.mux.ServeHTTP(w, r) }
 
 func (s *server) routes() {
-	static := noWriteDeadline(staticHandler(s.cfg.Assets))
+	static := longWriteDeadline(staticHandler(s.cfg.Assets))
 	for _, p := range []string{"/media/", "/ruffle/", "/javascript/", "/wiki-img/"} {
 		s.mux.Handle("GET "+p, static)
 	}
@@ -120,11 +120,13 @@ func staticHandler(root string) http.Handler {
 
 const staticCacheControl = "public, max-age=604800"
 
-// noWriteDeadline lifts the server-wide WriteTimeout, which would cut large files
-// (the ~14 MB Ruffle wasm) on slow links; pages keep the timeout.
-func noWriteDeadline(h http.Handler) http.Handler {
+// staticWriteTimeout replaces the server-wide WriteTimeout for static files, which would cut large
+// ones (the ~14 MB Ruffle wasm) on slow links.
+var staticWriteTimeout = 10 * time.Minute
+
+func longWriteDeadline(h http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		_ = http.NewResponseController(w).SetWriteDeadline(time.Time{}) // unsupported writers keep their defaults
+		_ = http.NewResponseController(w).SetWriteDeadline(time.Now().Add(staticWriteTimeout)) // unsupported writers keep their defaults
 		h.ServeHTTP(w, r)
 	})
 }
