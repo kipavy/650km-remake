@@ -71,6 +71,7 @@ func Repair(s *State, c *content.Content) {
 		}
 	}
 	assignBookCells(s, c)
+	ensureObjectives(s, c)
 	if _, ok := c.Items[NapItem]; ok && s.Camp != nil && s.Inventory[NapItem] <= 0 {
 		if s.Inventory == nil {
 			s.Inventory = map[string]int{}

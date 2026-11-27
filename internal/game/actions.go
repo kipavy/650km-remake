@@ -64,6 +64,7 @@ func clone(s State) State {
 	out.Wear = cloneMap(s.Wear)
 	out.BookCells = cloneMap(s.BookCells)
 	out.Islands = slices.Clone(s.Islands)
+	out.Objectives = slices.Clone(s.Objectives)
 	if s.Camp != nil {
 		p := *s.Camp
 		out.Camp = &p
@@ -430,6 +431,9 @@ func Name(c *content.Content, id string) string {
 	}
 	if it, ok := c.Items[id]; ok && it.Name != "" {
 		return it.Name
+	}
+	if a, ok := c.Animals[id]; ok && a.Name != "" {
+		return a.Name
 	}
 	return id
 }

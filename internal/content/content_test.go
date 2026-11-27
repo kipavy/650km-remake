@@ -305,3 +305,13 @@ func TestValidateKillObjective(t *testing.T) {
 		t.Fatalf("hunt action refused: %v", err)
 	}
 }
+
+func TestValidateGeneratedObjectiveKinds(t *testing.T) {
+	c := loadMini(t)
+	c.Levels[0].Objectives = []Objective{{Kind: "ap", Count: 100}, {Kind: "vital", Target: "faim", Count: 80}}
+	if err := c.Validate(); err != nil {
+		t.Fatalf("ap/vital objectives refused: %v", err)
+	}
+	c.Levels[0].Objectives = []Objective{{Kind: "ap", Target: "bois", Count: 1}, {Kind: "vital", Target: "moral", Count: 80}, {Kind: "vital", Target: "faim", Count: 120}}
+	mustContain(t, c.Validate(), `ap objective must have no target, got "bois"`, `objective targets unknown vital "moral"`, "vital objective count 120")
+}

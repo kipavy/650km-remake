@@ -13,7 +13,7 @@ var (
 	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true}
 	validQuantity   = map[string]bool{"": true, "normal": true, "high": true, "small": true}
 	validWeaponType = map[string]bool{"": true, "hast": true, "distance": true, "corps_a_corps": true}
-	validObjective  = map[string]bool{"own_camp": true, "own_item": true, "own_resource": true, "equipped": true, "kill": true}
+	validObjective  = map[string]bool{"own_camp": true, "own_item": true, "own_resource": true, "equipped": true, "kill": true, "ap": true, "vital": true}
 )
 
 type validator struct {
@@ -224,6 +224,12 @@ func (c *Content) Validate() error {
 				v.add("levels.yaml", id, "objective targets unknown animal %q", o.Target)
 			case o.Kind == "own_camp" && o.Target != "":
 				v.add("levels.yaml", id, "own_camp objective must have no target, got %q", o.Target)
+			case o.Kind == "ap" && o.Target != "":
+				v.add("levels.yaml", id, "ap objective must have no target, got %q", o.Target)
+			case o.Kind == "vital" && !validVitals[Vital(o.Target)]:
+				v.add("levels.yaml", id, "objective targets unknown vital %q", o.Target)
+			case o.Kind == "vital" && (o.Count < 1 || o.Count > 100):
+				v.add("levels.yaml", id, "vital objective count %d outside 1..100", o.Count)
 			}
 		}
 	}

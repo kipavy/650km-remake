@@ -69,8 +69,11 @@ func TestProgressEquippedAndNoData(t *testing.T) {
 		t.Errorf("progress %v", ps)
 	}
 	s.Level = 9
-	if Progress(&s, c) != nil {
-		t.Error("expected nil for level without data")
+	if n := len(Progress(&s, c)); n < 2 || n > 6 {
+		t.Errorf("level beyond the data: %d generated objectives", n)
+	}
+	if Progress(&s, &content.Content{}) != nil {
+		t.Error("expected nil without level data")
 	}
 }
 
@@ -101,6 +104,7 @@ func TestLevelUpRefusedIncomplete(t *testing.T) {
 
 func TestLevelUpRefusedNoNextLevel(t *testing.T) {
 	c := levelContent()
+	c.Levels = c.Levels[:0:0]
 	s := levelState()
 	s.Level = 2
 	s.Equipped["main"] = "hache"

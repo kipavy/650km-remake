@@ -357,3 +357,33 @@ func TestInventoryUseForgedRefused(t *testing.T) {
 		t.Errorf("inventory changed: %v", after.Inventory)
 	}
 }
+
+func TestGeneratedObjectivesMarked(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	if body := e.get(t, c, "/jeu/aptitudes.html"); strings.Contains(body, "Objectifs générés") {
+		t.Error("data level marked as generated")
+	}
+	e.setState(t, func(s *game.State) {
+		s.Level = 3
+		s.ObjectivesLevel = 3
+		s.Objectives = []content.Objective{
+			{Kind: "kill", Target: "crabe", Count: 2},
+			{Kind: "ap", Count: 150},
+			{Kind: "vital", Target: "faim", Count: 80},
+		}
+		s.AP = 40
+	})
+	body := e.get(t, c, "/jeu/aptitudes.html")
+	for _, want := range []string{"Niveau 3 *", "Objectifs générés", "Tuer : Crabe : 0 / 2", "Points d&#39;aventure : 40 / 150", "Faim (%) : 100 / 80"} {
+		if !strings.Contains(body, want) {
+			t.Errorf("aptitudes lacks %q", want)
+		}
+	}
+	if strings.Contains(body, "Niveau maximal atteint") {
+		t.Error("generated levels have no maximum")
+	}
+	if body := e.get(t, c, "/jeu/jouer.html"); !strings.Contains(body, "Crabe : 0 / 2") || !strings.Contains(body, "Faim : 100 / 80") {
+		t.Error("jouer objectives lack the generated kinds")
+	}
+}

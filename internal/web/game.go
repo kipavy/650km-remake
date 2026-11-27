@@ -373,8 +373,13 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 			Text: s.objectiveText(o), Name: s.name(o.Target), Image: s.image(o.Target),
 			Have: p.Have, Need: need, Remaining: max(need-p.Have, 0), Done: p.Done,
 		}
-		if o.Kind == "own_camp" {
+		switch o.Kind {
+		case "own_camp":
 			v.Name, v.Image = "Campement", imgURL(campObjectiveImage)
+		case "ap":
+			v.Name = "Points d'aventure"
+		case "vital":
+			v.Name, v.Image = vitalName(content.Vital(o.Target))
 		}
 		d.Objectives = append(d.Objectives, v)
 	}
@@ -382,12 +387,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 }
 
 func (s *server) objectiveText(o content.Objective) string {
-	name := o.Target
-	if rs, ok := s.content.Resources[o.Target]; ok {
-		name = rs.Name
-	} else if it, ok := s.content.Items[o.Target]; ok {
-		name = it.Name
-	}
+	name := s.name(o.Target)
 	switch o.Kind {
 	case "own_camp":
 		return "Installer son campement"
@@ -395,6 +395,13 @@ func (s *server) objectiveText(o content.Objective) string {
 		return "Équiper : " + name
 	case "own_resource", "own_item":
 		return "Posséder : " + name
+	case "kill":
+		return "Tuer : " + name
+	case "ap":
+		return "Points d'aventure"
+	case "vital":
+		n, _ := vitalName(content.Vital(o.Target))
+		return n + " (%)"
 	}
 	return name
 }
@@ -562,4 +569,14 @@ func (s *server) diseaseView(st *game.State) *diseaseView {
 		v.Effect = strings.Join(parts, ", ") + " par heure"
 	}
 	return v
+}
+
+// vitalName returns the display name and icon URL of a vital.
+func vitalName(v content.Vital) (string, string) {
+	for _, vn := range vitalNames {
+		if vn.v == v {
+			return vn.name, imgURL(vn.icon)
+		}
+	}
+	return string(v), ""
 }

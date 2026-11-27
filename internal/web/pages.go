@@ -180,6 +180,9 @@ func (s *server) image(id string) string {
 	if rs, ok := s.content.Resources[id]; ok {
 		return imgURL(rs.Image)
 	}
+	if a, ok := s.content.Animals[id]; ok {
+		return imgURL(a.Image)
+	}
 	return imgURL(s.content.Items[id].Image)
 }
 
@@ -430,6 +433,7 @@ type aptitudesData struct {
 	Objectives []objectiveView
 	CanLevelUp bool
 	NoNext     bool
+	Generated  bool // objectives drawn by the generator (guess)
 	Points     int
 	Aptitudes  []aptitudeView
 }
@@ -449,12 +453,8 @@ func (s *server) aptitudes(w http.ResponseWriter, r *http.Request) {
 	for _, o := range d.Objectives {
 		allDone = allDone && o.Done
 	}
-	hasNext := false
-	for _, l := range c.Levels {
-		if l.N == st.Level+1 {
-			hasNext = true
-		}
-	}
+	hasNext := game.HasLevel(c, st.Level+1)
+	d.Generated = game.GeneratedLevel(c, st.Level)
 	d.NoNext = !hasNext
 	d.CanLevelUp = allDone && hasNext
 	for id, a := range c.Aptitudes {
