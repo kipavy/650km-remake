@@ -23,6 +23,8 @@
   vital: soif
   min: 5
   max: 35
+  once_per_day: true
+  gain_per_level: 5
   source: wiki
 - id: boire_de_l_eau_d_un_cactus
   name: Boire de l'eau d'un cactus
@@ -49,6 +51,7 @@
   vital: soif
   min: 5
   max: 20
+  disease: 0.05
   source: guess
 - id: boire_de_l_eau_fraiche
   name: Boire de l'eau fraîche
@@ -62,6 +65,7 @@
   vital: soif
   min: 5
   max: 20
+  disease: 0.05
   source: guess
 - id: boire_de_l_eau_salee
   name: Boire de l'eau salée
@@ -179,6 +183,8 @@
   vital: hygiene
   min: 5
   max: 35
+  once_per_day: true
+  gain_per_level: 5
   source: wiki
 - id: ramasser_des_coquillages
   name: Ramasser des coquillages
@@ -225,13 +231,13 @@
   kind: gather
   energy: 5
   yields: pierre
-  quantity: normal
+  quantity: small
   requires: ""
   camp_only: false
   vital: ""
   min: 0
   max: 0
-  source: guess
+  source: wiki
 - id: ramasser_des_oeufs
   name: Ramasser des oeufs
   image: Ramasser_des_oeufs.gif
@@ -348,7 +354,8 @@
   vital: ""
   min: 0
   max: 0
-  source: wiki
+  disease: 0.05
+  source: guess
 - id: recolter_son_champ
   name: Récolter son champ
   image: ""
@@ -361,6 +368,7 @@
   vital: ""
   min: 0
   max: 0
+  once_per_day: true
   source: guess
 - id: recueillir_des_racines
   name: Recueillir des racines
@@ -413,6 +421,7 @@
   vital: hygiene
   min: 5
   max: 20
+  disease: 0.05
   source: guess
 - id: se_deplacer
   name: Se déplacer
@@ -439,4 +448,5 @@
   vital: hygiene
   min: 5
   max: 20
+  disease: 0.05
   source: guess

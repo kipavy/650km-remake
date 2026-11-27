@@ -41,28 +41,19 @@
 - shaolan_icon (crique_sauvage)
 - verifier_le_contenu_de_votre_panier_de_crabes (barriere_de_corail, ilot, lagon, plage, source)
 
+## Animaux
+
+- moustique_tigre : aucun butin lisible dans « (aucune récompense) »
+
 ## Aptitudes
 
-- bucheronnage : prérequis supplémentaire maitrise_de_la_nature 10 non modélisable (un seul prérequis)
-- culture : prérequis supplémentaire maitrise_de_l_eau 10 non modélisable (un seul prérequis)
-- culture : prérequis supplémentaire maitrise_de_la_nature 20 non modélisable (un seul prérequis)
-- culture : prérequis supplémentaire maitrise_de_la_terre 20 non modélisable (un seul prérequis)
-- excavation : prérequis supplémentaire maitrise_de_la_nature 10 non modélisable (un seul prérequis)
-- logistique : prérequis supplémentaire scout 15 non modélisable (un seul prérequis)
 - medecine : 29 paliers illustrés au lieu de 30
-- medecine : prérequis supplémentaire maitrise_de_l_eau 30 non modélisable (un seul prérequis)
-- medecine : prérequis supplémentaire maitrise_de_la_nature 20 non modélisable (un seul prérequis)
-- secret_du_chasseur : prérequis supplémentaire bivouac 20 non modélisable (un seul prérequis)
-- secret_du_chasseur : prérequis supplémentaire maitrise_de_la_terre 10 non modélisable (un seul prérequis)
-- secret_du_chasseur : prérequis supplémentaire scout 10 non modélisable (un seul prérequis)
-- secret_du_pecheur : prérequis supplémentaire bivouac 20 non modélisable (un seul prérequis)
-- secret_du_pecheur : prérequis supplémentaire maitrise_de_l_eau 10 non modélisable (un seul prérequis)
-- secret_du_pecheur : prérequis supplémentaire scout 10 non modélisable (un seul prérequis)
 
 ## Corrections
 
 - Coût de fabrication, ligne moule_en_sable_a_vert_pour_gros_fer_de_masse ignorée : lignes petit/gros fer de masse inversées (liens croisés ; les totaux de la même page, Bidouilles de fonderie et Livres.wiki donnent 100 argile + 100 sable à vert, Livre du forgeron 3)
 - Coût de fabrication, ligne moule_en_sable_a_vert_pour_petit_fer_de_masse ignorée : lignes petit/gros fer de masse inversées (liens croisés ; les totaux de la même page, Bidouilles de fonderie et Livres.wiki donnent 50 argile + 50 sable à vert, Livre du forgeron 2)
+- boire_de_l_eau_salee : pas de risque de maladie malgré la note du wiki — le Grimoire (forum:46409) n'en signale pas, recherche §4 : eau salée 0
 - ilot : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — Melanah : 7 lagons + l'îlot = 8 maritimes
 - rocher_pourpre : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — Namoha : 18 lagons + le rocher pourpre = 19 maritimes ; « jumeau » du Lagon
 
@@ -96,14 +87,48 @@
 - action plonger_admirer_les_coraux ignorée : produit artefact (artefacts, plantes et minéraux aléatoires non modélisés)
 - action plonger_dans_le_lac_souterrain ignorée : produit artefact (artefacts, plantes et minéraux aléatoires non modélisés)
 - action ramasser_du_bois_avec_un_castor ignorée : nécessite un artefact (Castor aux longues dents), artefacts non modélisés
+- animal aigle : note « Possibilité d'attaque avec l'action Ramasser des œufs en montagne. »
+- animal belier : note « Donne +1 Graisse animale durant des évènements »
+- animal cerf : note « Donne +5 Graisse animale durant des évènements »
+- animal cochon_sauvage : note « Donne +3 Graisse animale durant des évènements »
+- animal espadon : note « Possibilité d'attaque avec l'action Ramasser des ressources sur les épaves. »
+- animal fugu : note « Possibilité d'attaque avec l'action Ramasser des ressources sur les épaves. »
+- animal grizzly : note « Possibilité d'attaque avec l'action Ramasser des ressources dans les ruines. Donne +5 Graisse animale durant des évènements »
+- animal lapin : note « Donne +1 Pet de lapin durant des évènements »
+- animal lion : note « Donne +2 Graisse animale durant des évènements »
+- animal nasique : note « Donne +2 Graisse animale durant des évènements »
+- animal ours_brun : note « Donne +5 Graisse animale durant des évènements »
+- animal renard : note « Donne +1 Graisse animale durant des évènements »
+- animal tatou : note « Donne +5 Graisse animale durant des évènements »
+- animal tigre : note « Donne +2 Graisse animale durant des évènements »
 - aptitude colonisation (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
 - aptitude genie_logistique (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
 - aptitude instinct_predateur (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
 - aptitude main_guerisseuse (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
 - aptitude symbiose (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
-- boire_de_l_eau_de_source : « Risque de maladie » ignoré (maladies au plan 2)
-- boire_de_l_eau_fraiche : « Risque de maladie » ignoré (maladies au plan 2)
-- boire_de_l_eau_salee : « Risque de maladie » ignoré (maladies au plan 2)
+- artefact armoire_normande (Artefacts de ressource) ignoré : effet non modélisé
+- artefact baton_de_sourcier (Artefacts de caractéristiques) ignoré : effet non modélisé
+- artefact boite_a_pharmacie (Artefacts de caractéristiques) ignoré : effet non modélisé
+- artefact boite_de_pansements (Artefacts de caractéristiques) ignoré : effet non modélisé
+- artefact boite_de_the (Artefacts de caractéristiques) ignoré : effet non modélisé
+- artefact cadeau_de_la_saint_valentin (Artefacts de caractéristiques) ignoré : effet non modélisé
+- artefact castor_aux_longues_dents (Artefacts de ressource) ignoré : effet non modélisé
+- artefact feuille_de_bananier (Artefacts de ressource) ignoré : effet non modélisé
+- artefact fruits_exotiques (Artefacts de ressource) ignoré : effet non modélisé
+- artefact grosse_branche (Artefacts de ressource) ignoré : effet non modélisé
+- artefact haka_menu (Artefacts de caractéristiques) ignoré : effet non modélisé
+- artefact loupe (Artefacts de ressource) ignoré : effet non modélisé
+- artefact poisson_d_avril (Artefacts de ressource) ignoré : effet non modélisé
+- artefact ramette_de_papier (Artefacts de ressource) ignoré : effet non modélisé
+- artefact sac_de_plantes (Artefacts de ressource) ignoré : effet non modélisé
+- artefact savon_de_marseille (Artefacts de caractéristiques) ignoré : effet non modélisé
+- artefact secateur (Artefacts de ressource) ignoré : effet non modélisé
+- artefact souvenir_du_printemps (Artefacts de ressource) ignoré : effet non modélisé
+- artefact squelette_d_animal (Artefacts de ressource) ignoré : effet non modélisé
+- artefact statue_grecque (Artefacts de ressource) ignoré : effet non modélisé
+- artefact vieille_couverture (Artefacts de ressource) ignoré : effet non modélisé
+- recette alambic_en_fer : condition « Livre de métallurgie 4 » non modélisée
+- recette alambic_en_tole : condition « Livre de métallurgie 2 » non modélisée
 - recette bassin_de_pisciculture : condition « Pêche : 10 » non modélisée
 - recette bassin_de_pisciculture_a_bac : condition « Pêche : 20 » non modélisée
 - recette bouteille_d_huile : débloquée par Presse à huile, non modélisé
@@ -119,11 +144,10 @@
 - recette machette_a_bois : condition « À l'inscription » non modélisée
 - recette pioche_de_mineur : condition « Aptitude Excavation: niveau 1 » non modélisée
 - recette potager : condition « Maîtrise de la Terre : 20 Maîtrise de l'Eau : 20 Culture : 1 » non modélisée
-- se_baigner_en_eau_vive : « Risque de maladie » ignoré (maladies au plan 2)
-- se_laver : « Risque de maladie » ignoré (maladies au plan 2)
 
 ## Objets et recettes
 
+- alambic_en_fer : livres divergents (fiche objet livre_de_chimie, Livres.wiki livre_de_metallurgie_4) ; livre_de_chimie retenu (majorité)
 - amidon : Coût de fabrication (map[casserole_en_tole:1 fruits_et_legumes:50], lot 2) l'emporte sur la fiche objet (map[casserole_en_tole:1 fruits_et_legumes:50], lot 5)
 - barque : catégorie tool (objet requis par une action ou barque)
 - bouclier_de_l_elu décrit aussi dans Vêtements ; fiche de Boucliers gardée
@@ -140,33 +164,24 @@
 - griffe_gauche_d_ours_blanc décrit aussi dans Vêtements ; fiche de Armes gardée
 - gros_fer_de_masse : livres divergents (Coût de fabrication livre_de_metallurgie_3, fiche objet livre_de_metallurgie_3, Livres.wiki livre_de_metallurgie_5) ; livre_de_metallurgie_3 retenu (majorité)
 - hache_de_bucheron : catégorie tool (objet requis par une action ou barque)
+- machette_a_bois décrit aussi dans Artefacts de ressource ; fiche de Bidouilles d'outillage gardée
+- machette_epaisse décrit aussi dans Artefacts de ressource ; fiche de Bidouilles d'outillage gardée
+- marteau décrit aussi dans Artefacts de ressource ; fiche de Bidouilles d'outillage gardée
 - masse : Coût de fabrication (map[bois:55 glu:10 gros_fer_de_masse:1 marteau:1], lot 1) l'emporte sur la fiche objet (map[bois:5 glu:10 gros_fer_de_masse:1 marteau:1], lot 1)
+- masse décrit aussi dans Artefacts de ressource ; fiche de Bidouilles d'outillage gardée
+- petite_scie_a_bois décrit aussi dans Artefacts de ressource ; fiche de Bidouilles d'outillage gardée
 - piece_de_cuir : livres divergents (Coût de fabrication manuel_de_survie_2, fiche objet manuel_de_survie_3, Livres.wiki manuel_de_survie_3) ; manuel_de_survie_3 retenu (majorité)
 - pioche_de_mineur : catégorie tool (objet requis par une action ou barque)
-- recette abri_en_tole (Équipement du campement) ignorée : ingrédient "Poste à soudure" inconnu (artefact ou objet non modélisé)
-- recette abri_en_tole_renforce (Équipement du campement) ignorée : ingrédient "Poste à soudure" inconnu (artefact ou objet non modélisé)
-- recette alambic_en_fer (Équipement du campement) ignorée : ingrédient "Poste à soudure" inconnu (artefact ou objet non modélisé)
-- recette alambic_en_tole (Équipement du campement) ignorée : ingrédient "Poste à soudure" inconnu (artefact ou objet non modélisé)
-- recette barriere_en_tole_renforcee (Équipement du campement) ignorée : ingrédient "Poste à soudure" inconnu (artefact ou objet non modélisé)
-- recette barriere_en_tole_renforcee_barbelee (Équipement du campement) ignorée : ingrédient "Poste à soudure" inconnu (artefact ou objet non modélisé)
+- rateau_de_plage décrit aussi dans Artefacts de ressource ; fiche de Bidouilles d'outillage gardée
 - recette baton_d_explosif_leger (Bidouilles d'outillage) ignorée : ingrédient "No / Fusée de détresse" inconnu (artefact ou objet non modélisé)
 - recette bottes_en_peau_d_ours_blanc (Vêtements) ignorée : ingrédient "Fil et aiguille" inconnu (artefact ou objet non modélisé)
 - recette capuche_en_peau_d_ours_blanc (Vêtements) ignorée : ingrédient "Fil et aiguille" inconnu (artefact ou objet non modélisé)
-- recette chaine (Bidouilles de fonderie) ignorée : ingrédient "Poste à soudure / Poste à soudure" inconnu (artefact ou objet non modélisé)
-- recette douche_en_tole_renforcee (Équipement du campement) ignorée : ingrédient "Poste à soudure" inconnu (artefact ou objet non modélisé)
 - recette griffe_droite_d_ours_blanc (Armes) ignorée : ingrédient "Fil et aiguille / Fil et aiguille" inconnu (artefact ou objet non modélisé)
 - recette griffe_gauche_d_ours_blanc (Armes) ignorée : ingrédient "Fil et aiguille / Fil et aiguille" inconnu (artefact ou objet non modélisé)
-- recette insectes_gluants (Matières premières) ignorée : ingrédient "Lingette parfumée / Lingette parfumée" inconnu (artefact ou objet non modélisé)
 - recette lunettes_de_vision_prismatique (Bidouilles d'outillage) ignorée : ingrédient "Loupe / Loupe" inconnu (artefact ou objet non modélisé)
 - recette monocle_de_bijoutier (Bidouilles d'outillage) ignorée : ingrédient "Loupe / Loupe" inconnu (artefact ou objet non modélisé)
 - recette monument_de_karaho (Équipement du campement) ignorée : ingrédient "Boîte à pharmacie" inconnu (artefact ou objet non modélisé)
-- recette mur_blinde (Équipement du campement) ignorée : ingrédient "Poste à soudure" inconnu (artefact ou objet non modélisé)
-- recette mur_blinde_renforce (Équipement du campement) ignorée : ingrédient "Poste à soudure" inconnu (artefact ou objet non modélisé)
-- recette outils_de_poterie_en_os (Bidouilles d'outillage) ignorée : ingrédient "Scalpel / Scalpel" inconnu (artefact ou objet non modélisé)
 - recette panier_de_crabes (Pièges) ignorée : ingrédient "Boîte d'asticots / Boîtes d'asticots" inconnu (artefact ou objet non modélisé)
-- recette parapet_en_tole_blinde (Équipement du campement) ignorée : ingrédient "Poste à soudure" inconnu (artefact ou objet non modélisé)
-- recette parapet_en_tole_renforce (Équipement du campement) ignorée : ingrédient "Poste à soudure" inconnu (artefact ou objet non modélisé)
-- recette toit_en_tole_blinde (Équipement du campement) ignorée : ingrédient "Poste à soudure" inconnu (artefact ou objet non modélisé)
 - recette veste_en_peau_d_ours_blanc (Vêtements) ignorée : ingrédient "Fil et aiguille" inconnu (artefact ou objet non modélisé)
 - sabre_de_rackham décrit aussi dans Vêtements ; fiche de Armes gardée
 - sabre_pirate décrit aussi dans Vêtements ; fiche de Armes gardée
@@ -174,17 +189,32 @@
 
 ## Valeurs devinées
 
+- abces : gravité 1 (guess, recherche §4)
+- angine : gravité 2 (guess, recherche §4)
+- asthme : gravité 3 (guess, recherche §4)
 - boire_de_l_eau_d_un_cactus : gain soif 5 à 20 (guess), absent du wiki
 - boire_de_l_eau_de_source : gain soif 5 à 20 (guess), absent du wiki
+- boire_de_l_eau_de_source : risque de maladie de base 0.05 (guess, recherche §4)
 - boire_de_l_eau_fraiche : gain soif 5 à 20 (guess), absent du wiki
+- boire_de_l_eau_fraiche : risque de maladie de base 0.05 (guess, recherche §4)
 - boire_de_l_eau_salee : gain soif 5 à 20 (guess), absent du wiki
+- bronchite : gravité 3 (guess, recherche §4)
 - canne_a_peche : emplacement "outil" (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement
 - collet_tranchant : emplacement "outil" (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement
-- ramasser_des_galets : quantité « Petite » notée normal (guess ; le modèle ne connaît que normal et high)
+- fievre : gravité 2 (guess, recherche §4)
+- grippe : gravité 4 (guess, recherche §4)
+- infection : gravité 2 (guess, recherche §4)
+- poison_leger : effet map[sante:-2] par heure (guess), le wiki indique « ??? »
+- poison_leger : gravité 1 (guess, recherche §4)
+- poison_virulent : gravité 3 (guess, recherche §4)
+- recolter_des_champignons : risque de maladie de base 0.05 (guess, recherche §4)
 - recolter_son_champ : camp_only déduit du jardin requis (guess)
 - recolter_son_champ : quantité « Change » notée normal (guess)
+- rhume : gravité 1 (guess, recherche §4)
 - se_baigner_en_eau_vive : gain hygiene 5 à 20 (guess), absent du wiki
+- se_baigner_en_eau_vive : risque de maladie de base 0.05 (guess, recherche §4)
 - se_laver : gain hygiene 5 à 20 (guess), absent du wiki
+- se_laver : risque de maladie de base 0.05 (guess, recherche §4)
 
 ## Îles
 

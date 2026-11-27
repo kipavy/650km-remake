@@ -1,0 +1,174 @@
+package extract
+
+import (
+	"reflect"
+	"testing"
+
+	"km650/internal/content"
+)
+
+func TestAnimals(t *testing.T) {
+	as, err := Animals(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	byID := map[string]content.Animal{}
+	for _, a := range as {
+		byID[a.ID] = a
+	}
+	if len(as) != 47 {
+		t.Errorf("%d animals, want 47", len(as))
+	}
+	ours := byID["ours_blanc"]
+	want := content.Animal{ID: "ours_blanc", Name: "Ours Blanc", Image: "Ours_Blanc.gif", Level: 30,
+		AttackMin: 30, AttackMax: 90, LifeMin: 60, LifeMax: 120,
+		Loot: map[string]int{"viande": 30, "os": 25, "graisse_animale": 5, "fourrure_d_ours_blanc": 4},
+		AP:   40, Source: "wiki"}
+	if !reflect.DeepEqual(ours, want) {
+		t.Errorf("ours_blanc = %+v\nwant %+v", ours, want)
+	}
+	if a := byID["araignee_matoutou"]; a.AP != 0 || a.Loot["viande"] != 1 || a.Marine {
+		t.Errorf("araignee_matoutou = %+v", a)
+	}
+	if a := byID["calamar_geant"]; !a.Marine || a.AP != 50 {
+		t.Errorf("calamar_geant = %+v", a)
+	}
+}
+
+func TestDiseases(t *testing.T) {
+	ds, err := Diseases(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	byID := map[string]content.Disease{}
+	for _, d := range ds {
+		byID[d.ID] = d
+	}
+	if len(ds) != 12 {
+		t.Errorf("%d diseases, want 12", len(ds))
+	}
+	f := byID["fievre"]
+	if !reflect.DeepEqual(f.PerHour, map[content.Vital]float64{content.Hygiene: -5, content.Sante: -1}) || f.DurationHours != 15 || f.Name != "Fièvre" {
+		t.Errorf("fievre = %+v", f)
+	}
+	if !reflect.DeepEqual(f.Remedies, []string{"anti_fievre_leger", "anti_fievre_moyen", "anti_fievre_fort", "tube_d_aspirine"}) {
+		t.Errorf("fievre remedies = %v", f.Remedies)
+	}
+	if d := byID["diarrhee"]; d.Severity != 1 || d.Source != "wiki" || d.PerHour[content.Sante] != -0.5 {
+		t.Errorf("diarrhee = %+v", d)
+	}
+	if d := byID["tuberculose"]; d.Severity != 4 || d.Source != "wiki" || d.DurationHours != 48 {
+		t.Errorf("tuberculose = %+v", d)
+	}
+	if d := byID["rhume"]; d.Severity != 1 || d.Source != "guess" || d.Remedies[0] != "anti_rhume_leger" {
+		t.Errorf("rhume = %+v", d)
+	}
+	if d := byID["poison_virulent"]; len(d.Remedies) != 0 || d.PerHour[content.Energie] != -5 {
+		t.Errorf("poison_virulent = %+v", d)
+	}
+}
+
+func TestItemStats(t *testing.T) {
+	items, _, err := ItemsAndRecipes(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	byID := map[string]content.Item{}
+	for _, i := range items {
+		byID[i.ID] = i
+	}
+	type stats struct {
+		Attack, Defense, Hunt, Fish, Durability int
+		TwoHanded                               bool
+		Ammo                                    string
+	}
+	want := map[string]stats{
+		"coutelas_en_os":     {Attack: 7, Hunt: 1, Durability: 15},
+		"hache_rudimentaire": {Attack: 10, Hunt: 5, Defense: 10, Durability: 30},
+		"sagaie":             {Attack: 7, Hunt: 1, Defense: 6, Durability: 20, TwoHanded: true},
+		"hache_de_ceremonie": {Attack: 80, Hunt: 10, Defense: -25, Durability: 30, TwoHanded: true},
+		"fronde":             {Attack: 5, Hunt: 1, Durability: 20, TwoHanded: true, Ammo: "silex"},
+		"arc_rudimentaire":   {Attack: 2, Hunt: 5, Defense: -2, Durability: 60, TwoHanded: true, Ammo: "fleches"},
+		"fleches":            {Attack: 10},
+		"bouclier_en_os":     {Defense: 15, Attack: -1, Durability: 50},
+		"calot_en_tissu":     {Defense: 2, Durability: 10},
+		"canne_a_peche":      {Fish: 5, Durability: 15},
+	}
+	for id, w := range want {
+		i, ok := byID[id]
+		if !ok {
+			t.Errorf("missing item %s", id)
+			continue
+		}
+		got := stats{i.Attack, i.Defense, i.Hunt, i.Fish, i.Durability, i.TwoHanded, i.Ammo}
+		if got != w {
+			t.Errorf("%s = %+v, want %+v", id, got, w)
+		}
+	}
+}
+
+func TestUsableItems(t *testing.T) {
+	items, _, err := ItemsAndRecipes(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	byID := map[string]content.Item{}
+	for _, i := range items {
+		byID[i.ID] = i
+	}
+	want := map[string]content.ItemUse{
+		"sachet_de_the":             {Vital: map[content.Vital]int{content.Energie: 30}},
+		"graines_de_guarana":        {Vital: map[content.Vital]int{content.Energie: 50}},
+		"barre_de_cereales":         {Vital: map[content.Vital]int{content.Faim: 30}},
+		"cafe_chaud":                {Vital: map[content.Vital]int{content.Sante: 100, content.Faim: 100, content.Soif: 100, content.Hygiene: 100}},
+		"baril_de_vin":              {Vital: map[content.Vital]int{content.Sante: 50, content.Soif: 50, content.Hygiene: -50}},
+		"tube_d_aspirine":           {Cures: []string{"fievre", "infection"}},
+		"fiole_d_anti_poison_leger": {Cures: []string{"poison_leger"}, ReduceDiseaseHours: 2},
+		"pet_de_lapin":              {LeaveComa: true},
+		"machette_a_bois":           {Gather: map[string]float64{"bois": 0.10}, DurationHours: 120},
+		"escabeau":                  {Gather: map[string]float64{"bois": 0.5, "feuille": 0.5, "fruits_et_legumes": 0.5}, DurationHours: 72},
+		"anti_fievre_leger":         {Cures: []string{"fievre"}, ReduceDiseaseHours: 10},
+		"baume_de_soins_leger":      {Vital: map[content.Vital]int{content.Sante: 5}},
+		"anti_abces_leger":          {Cures: []string{"abces"}, ReduceDiseaseHours: 4},
+		"vaccin":                    {Cures: []string{"grippe", "tuberculose"}},
+	}
+	for id, w := range want {
+		i, ok := byID[id]
+		if !ok || i.Use == nil {
+			t.Errorf("item %s missing or not usable: %+v", id, i)
+			continue
+		}
+		if !reflect.DeepEqual(*i.Use, w) {
+			t.Errorf("%s use = %+v, want %+v", id, *i.Use, w)
+		}
+	}
+	if i := byID["sachet_de_the"]; i.Category != "artefact" || i.Source != "wiki" || i.Image != "Sachet_de_thé.gif" {
+		t.Errorf("sachet_de_the = %+v", i)
+	}
+	for _, id := range []string{"coutelas_en_os", "hache_de_bucheron", "canne_a_peche", "douche"} {
+		if byID[id].Use != nil {
+			t.Errorf("%s must not be usable: %+v", id, *byID[id].Use)
+		}
+	}
+}
+
+func TestExtractReconciles(t *testing.T) {
+	b, _, err := Extract(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	animals := map[string]bool{}
+	for _, a := range b.Animals {
+		animals[a.ID] = true
+	}
+	for _, tr := range b.Terrains {
+		for _, a := range tr.Animals {
+			if !animals[a] {
+				t.Errorf("terrain %s: unknown animal %s", tr.ID, a)
+			}
+		}
+	}
+	if len(b.Diseases) == 0 || len(b.Animals) == 0 {
+		t.Error("no diseases or animals in the bundle")
+	}
+}

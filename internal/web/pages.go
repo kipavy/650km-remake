@@ -444,13 +444,13 @@ func (s *server) aptitudes(w http.ResponseWriter, r *http.Request) {
 	d.CanLevelUp = allDone && hasNext
 	for id, a := range c.Aptitudes {
 		v := aptitudeView{ID: id, Name: a.Name, Have: st.Aptitudes[id], Max: a.Max, PrereqMet: true}
-		if a.RequiresAptitude != "" {
-			rn := c.Aptitudes[a.RequiresAptitude].Name
-			if rn == "" {
-				rn = a.RequiresAptitude
+		if ps := game.Prerequisites(c, id); len(ps) > 0 {
+			texts := make([]string, len(ps))
+			for i, p := range ps {
+				texts[i] = p.String()
+				v.PrereqMet = v.PrereqMet && st.Aptitudes[p.ID] >= p.Points
 			}
-			v.Prereq = "Nécessite " + strconv.Itoa(a.RequiresPoints) + " points en " + rn
-			v.PrereqMet = st.Aptitudes[a.RequiresAptitude] >= a.RequiresPoints
+			v.Prereq = "Nécessite " + strings.Join(texts, ", ")
 		}
 		v.CanAllocate = v.PrereqMet && v.Have < v.Max && st.AptitudePoints > 0
 		d.Aptitudes = append(d.Aptitudes, v)

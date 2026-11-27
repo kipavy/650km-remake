@@ -101,6 +101,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    cures:
+      - abces
+    reduce_disease_hours: 4
   source: wiki
 - id: anti_angine_leger
   name: Anti angine léger
@@ -109,6 +113,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    cures:
+      - angine
+    reduce_disease_hours: 10
   source: wiki
 - id: anti_asthme_leger
   name: Anti asthme léger
@@ -117,6 +125,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    cures:
+      - asthme
+    reduce_disease_hours: 5
   source: wiki
 - id: anti_bronchite_leger
   name: Anti bronchite léger
@@ -125,6 +137,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    cures:
+      - bronchite
+    reduce_disease_hours: 10
   source: wiki
 - id: anti_diarrhee_fort
   name: Anti diarrhée fort
@@ -133,6 +149,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    cures:
+      - diarrhee
+    reduce_disease_hours: 30
   source: wiki
 - id: anti_diarrhee_leger
   name: Anti diarrhée léger
@@ -141,6 +161,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    cures:
+      - diarrhee
+    reduce_disease_hours: 10
   source: wiki
 - id: anti_diarrhee_moyen
   name: Anti diarrhée moyen
@@ -149,6 +173,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    cures:
+      - diarrhee
+    reduce_disease_hours: 20
   source: wiki
 - id: anti_fievre_fort
   name: Anti fièvre fort
@@ -157,6 +185,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    cures:
+      - fievre
+    reduce_disease_hours: 30
   source: wiki
 - id: anti_fievre_leger
   name: Anti fièvre léger
@@ -165,6 +197,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    cures:
+      - fievre
+    reduce_disease_hours: 10
   source: wiki
 - id: anti_fievre_moyen
   name: Anti fièvre moyen
@@ -173,6 +209,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    cures:
+      - fievre
+    reduce_disease_hours: 20
   source: wiki
 - id: anti_rhume_fort
   name: Anti rhume fort
@@ -181,6 +221,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    cures:
+      - rhume
+    reduce_disease_hours: 30
   source: wiki
 - id: anti_rhume_leger
   name: Anti rhume léger
@@ -189,6 +233,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    cures:
+      - rhume
+    reduce_disease_hours: 10
   source: wiki
 - id: anti_rhume_moyen
   name: Anti rhume moyen
@@ -197,6 +245,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    cures:
+      - rhume
+    reduce_disease_hours: 20
   source: wiki
 - id: arbuste_a_guarana
   name: Arbuste à guarana
@@ -213,6 +265,11 @@
   slot: arme
   durability: 100
   book_level: 0
+  attack: 5
+  defense: -5
+  hunt: 15
+  two_handed: true
+  ammo: fleches
   source: wiki
 - id: arc_des_anciens
   name: Arc des anciens
@@ -221,6 +278,9 @@
   slot: arme
   durability: 80
   book_level: 0
+  attack: 5
+  two_handed: true
+  ammo: fleches
   source: wiki
 - id: arc_rudimentaire
   name: Arc rudimentaire
@@ -229,6 +289,11 @@
   slot: arme
   durability: 60
   book_level: 0
+  attack: 2
+  defense: -2
+  hunt: 5
+  two_handed: true
+  ammo: fleches
   source: wiki
 - id: armure_de_conquistador
   name: Armure de conquistador
@@ -237,6 +302,7 @@
   slot: corps
   durability: 40
   book_level: 0
+  defense: 20
   source: wiki
 - id: atelier_de_poterie
   name: Atelier de poterie
@@ -246,6 +312,43 @@
   durability: 300
   book_level: 0
   source: wiki
+- id: balai_a_pelouse
+  name: Balai à pelouse
+  image: 5886458.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      feuille: 0.3
+    duration_hours: 120
+  source: wiki
+- id: balai_brosse
+  name: Balai-brosse
+  image: 5791961.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      feuille: 0.1
+    duration_hours: 120
+  source: wiki
+- id: baril_de_vin
+  name: Baril de vin
+  image: 53668309.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      hygiene: -50
+      sante: 50
+      soif: 50
+  source: wiki
 - id: barque
   name: Barque
   image: Barque.gif
@@ -253,6 +356,17 @@
   slot: ""
   durability: 0
   book_level: 0
+  source: wiki
+- id: barre_de_cereales
+  name: Barre de céréales
+  image: Barre_de_céréales.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      faim: 30
   source: wiki
 - id: barriere_en_bois
   name: Barrière en bois
@@ -309,6 +423,7 @@
   slot: pieds
   durability: 35
   book_level: 0
+  defense: 7
   source: wiki
 - id: bassin_de_pisciculture
   name: Bassin de pisciculture
@@ -333,6 +448,12 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      gres: 1
+      houille: 1
+      lapis_lazuli: 1
+    duration_hours: 120
   source: wiki
 - id: baume_de_soins_leger
   name: Baume de soins léger
@@ -341,6 +462,9 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    vital:
+      sante: 5
   source: wiki
 - id: baume_de_soins_moyen
   name: Baume de soins moyen
@@ -349,6 +473,9 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    vital:
+      sante: 15
   source: wiki
 - id: beche
   name: Bêche
@@ -365,6 +492,8 @@
   slot: tete
   durability: 20
   book_level: 0
+  attack: 10
+  defense: 5
   source: wiki
 - id: bonnet_de_nowel
   name: Bonnet de Nowel
@@ -381,6 +510,7 @@
   slot: arme
   durability: 100
   book_level: 0
+  attack: 20
   source: wiki
 - id: boomerang_en_os
   name: Boomerang en os
@@ -389,6 +519,8 @@
   slot: arme
   durability: 3
   book_level: 0
+  attack: 50
+  hunt: 2
   source: wiki
 - id: bottes_a_talons_creux
   name: Bottes à talons creux
@@ -405,6 +537,7 @@
   slot: pieds
   durability: 15
   book_level: 0
+  defense: 5
   source: wiki
 - id: bottes_de_l_elu
   name: Bottes de l'élu
@@ -413,6 +546,8 @@
   slot: pieds
   durability: 20
   book_level: 0
+  attack: 10
+  defense: 15
   source: wiki
 - id: bottes_de_pirate
   name: Bottes de pirate
@@ -421,6 +556,7 @@
   slot: pieds
   durability: 20
   book_level: 0
+  defense: 3
   source: wiki
 - id: bottes_de_rackham
   name: Bottes de Rackham
@@ -429,6 +565,7 @@
   slot: pieds
   durability: 40
   book_level: 0
+  defense: 6
   source: wiki
 - id: bottes_en_ivoire
   name: Bottes en ivoire
@@ -437,6 +574,8 @@
   slot: pieds
   durability: 70
   book_level: 0
+  attack: 1
+  defense: 8
   source: wiki
 - id: bottes_en_os
   name: Bottes en os
@@ -445,6 +584,8 @@
   slot: pieds
   durability: 50
   book_level: 0
+  attack: -1
+  defense: 6
   source: wiki
 - id: bottes_en_peau_d_ours_blanc
   name: Bottes en peau d'ours blanc
@@ -453,6 +594,7 @@
   slot: pieds
   durability: 35
   book_level: 0
+  defense: 6
   source: wiki
 - id: bouclier_de_l_elu
   name: Bouclier de l'élu
@@ -461,6 +603,7 @@
   slot: bouclier
   durability: 30
   book_level: 0
+  defense: 30
   source: wiki
 - id: bouclier_de_legionnaire
   name: Bouclier de légionnaire
@@ -469,6 +612,7 @@
   slot: bouclier
   durability: 50
   book_level: 0
+  defense: 45
   source: wiki
 - id: bouclier_des_anciens
   name: Bouclier des anciens
@@ -477,6 +621,7 @@
   slot: bouclier
   durability: 150
   book_level: 0
+  defense: 50
   source: wiki
 - id: bouclier_en_bois
   name: Bouclier en bois
@@ -485,6 +630,7 @@
   slot: bouclier
   durability: 25
   book_level: 0
+  defense: 7
   source: wiki
 - id: bouclier_en_fer
   name: Bouclier en fer
@@ -493,6 +639,7 @@
   slot: bouclier
   durability: 40
   book_level: 0
+  defense: 9
   source: wiki
 - id: bouclier_en_ivoire
   name: Bouclier en ivoire
@@ -501,6 +648,8 @@
   slot: bouclier
   durability: 100
   book_level: 0
+  attack: 2
+  defense: 30
   source: wiki
 - id: bouclier_en_os
   name: Bouclier en os
@@ -509,6 +658,8 @@
   slot: bouclier
   durability: 50
   book_level: 0
+  attack: -1
+  defense: 15
   source: wiki
 - id: bouteille_d_huile
   name: Bouteille d'huile
@@ -517,6 +668,17 @@
   slot: ""
   durability: 0
   book_level: 0
+  source: wiki
+- id: bouteille_de_the_glace
+  name: Bouteille de thé glacé
+  image: 23782486.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      soif: 30
   source: wiki
 - id: bouteille_en_argile_sechee
   name: Bouteille en argile séchée
@@ -542,6 +704,20 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: cafe_chaud
+  name: Café chaud
+  image: Café_chaud.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      faim: 100
+      hygiene: 100
+      sante: 100
+      soif: 100
+  source: wiki
 - id: calot_argente
   name: Calot argenté
   image: 12652451.gif
@@ -549,6 +725,7 @@
   slot: tete
   durability: 20
   book_level: 0
+  defense: 3
   source: wiki
 - id: calot_en_cuir
   name: Calot en cuir
@@ -557,6 +734,7 @@
   slot: tete
   durability: 25
   book_level: 0
+  defense: 4
   source: wiki
 - id: calot_en_cuir_tanne
   name: Calot en cuir tanné
@@ -565,6 +743,7 @@
   slot: tete
   durability: 30
   book_level: 0
+  defense: 5
   source: wiki
 - id: calot_en_tissu
   name: Calot en tissu
@@ -573,6 +752,7 @@
   slot: tete
   durability: 10
   book_level: 0
+  defense: 2
   source: wiki
 - id: calot_en_toile
   name: Calot en toile
@@ -581,6 +761,7 @@
   slot: tete
   durability: 15
   book_level: 0
+  defense: 2
   source: wiki
 - id: camail
   name: Camail
@@ -589,14 +770,16 @@
   slot: tete
   durability: 35
   book_level: 0
+  defense: 7
   source: wiki
 - id: canne_a_peche
   name: Canne à pêche
   image: Canne_à_pêche.gif
   category: bidouille
   slot: outil
-  durability: 0
+  durability: 15
   book_level: 0
+  fish: 5
   source: guess
 - id: capuche_en_peau_d_ours_blanc
   name: Capuche en peau d'ours blanc
@@ -605,6 +788,7 @@
   slot: tete
   durability: 35
   book_level: 0
+  defense: 7
   source: wiki
 - id: casque_de_conquistador
   name: Casque de conquistador
@@ -613,6 +797,7 @@
   slot: tete
   durability: 30
   book_level: 0
+  defense: 10
   source: wiki
 - id: casque_de_legionnaire
   name: Casque de légionnaire
@@ -621,6 +806,7 @@
   slot: tete
   durability: 40
   book_level: 0
+  defense: 10
   source: wiki
 - id: casque_en_ivoire
   name: Casque en ivoire
@@ -629,6 +815,8 @@
   slot: tete
   durability: 80
   book_level: 0
+  attack: 1
+  defense: 10
   source: wiki
 - id: casque_en_os
   name: Casque en os
@@ -637,6 +825,20 @@
   slot: tete
   durability: 50
   book_level: 0
+  attack: -1
+  defense: 8
+  source: wiki
+- id: casse_noisette
+  name: Casse-noisette
+  image: 30652918.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      os: 0.1
+    duration_hours: 120
   source: wiki
 - id: casserole_en_tole
   name: Casserole en tôle
@@ -653,6 +855,7 @@
   slot: jambes
   durability: 40
   book_level: 0
+  defense: 9
   source: wiki
 - id: ceinturon_de_legionnaire
   name: Ceinturon de légionnaire
@@ -661,6 +864,7 @@
   slot: jambes
   durability: 40
   book_level: 0
+  defense: 10
   source: wiki
 - id: chaine
   name: Chaîne
@@ -685,6 +889,7 @@
   slot: pieds
   durability: 20
   book_level: 0
+  defense: 3
   source: wiki
 - id: chaussettes_en_cuir
   name: Chaussettes en cuir
@@ -693,6 +898,7 @@
   slot: pieds
   durability: 25
   book_level: 0
+  defense: 4
   source: wiki
 - id: chaussettes_en_cuir_tanne
   name: Chaussettes en cuir tanné
@@ -701,6 +907,7 @@
   slot: pieds
   durability: 30
   book_level: 0
+  defense: 5
   source: wiki
 - id: chaussettes_en_tissu
   name: Chaussettes en tissu
@@ -709,6 +916,7 @@
   slot: pieds
   durability: 10
   book_level: 0
+  defense: 1
   source: wiki
 - id: chaussettes_en_toile
   name: Chaussettes en toile
@@ -717,6 +925,31 @@
   slot: pieds
   durability: 15
   book_level: 0
+  defense: 2
+  source: wiki
+- id: ciseaux_a_tole
+  name: Ciseaux à tôle
+  image: 77577809.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      tole: 0.1
+    duration_hours: 120
+  source: wiki
+- id: ciseaux_de_couturier_plaques_or
+  name: Ciseaux de couturier plaqués or
+  image: Ciseaux_de_couturier_plaqués_or.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      tissu: 0.1
+    duration_hours: 720
   source: wiki
 - id: colle_d_os
   name: Colle d'os
@@ -750,6 +983,19 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: couteau_belge
+  name: Couteau belge
+  image: Couteau_belge.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      bois: 1
+      feuille: 1
+    duration_hours: 72
+  source: wiki
 - id: couteau_de_chasse
   name: Couteau de chasse
   image: Couteauchasse.gif
@@ -757,6 +1003,8 @@
   slot: arme
   durability: 30
   book_level: 0
+  attack: 15
+  defense: 15
   source: wiki
 - id: couteau_empoisonne
   name: Couteau empoisonné
@@ -765,6 +1013,8 @@
   slot: arme
   durability: 30
   book_level: 0
+  attack: 20
+  defense: 15
   source: wiki
 - id: coutelas_en_os
   name: Coutelas en os
@@ -773,6 +1023,8 @@
   slot: arme
   durability: 15
   book_level: 0
+  attack: 7
+  hunt: 1
   source: wiki
 - id: crochet_de_rackham
   name: Crochet de Rackham
@@ -781,6 +1033,7 @@
   slot: arme
   durability: 40
   book_level: 0
+  attack: 5
   source: wiki
 - id: detecteur_de_minerai_a_spectre_faible
   name: Détecteur de minerai à spectre faible
@@ -789,6 +1042,13 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      gres: 1
+      houille: 1
+      obsidienne: 1
+      plomb: 1
+    duration_hours: 120
   source: wiki
 - id: digue_de_retenue
   name: Digue de retenue
@@ -901,6 +1161,9 @@
   slot: arme
   durability: 20
   book_level: 0
+  attack: 40
+  defense: 40
+  hunt: 10
   source: wiki
 - id: epee_de_l_elu
   name: Epée de l'élu
@@ -909,6 +1172,8 @@
   slot: arme
   durability: 50
   book_level: 0
+  attack: 20
+  defense: 25
   source: wiki
 - id: epee_equilibree
   name: Epée équilibrée
@@ -917,6 +1182,9 @@
   slot: arme
   durability: 50
   book_level: 0
+  attack: 30
+  defense: 10
+  hunt: 10
   source: wiki
 - id: epee_feu_et_or
   name: Epée feu et or
@@ -925,6 +1193,9 @@
   slot: arme
   durability: 50
   book_level: 0
+  attack: 50
+  defense: 50
+  hunt: 50
   source: wiki
 - id: epee_magnetique
   name: Epée magnétique
@@ -933,6 +1204,9 @@
   slot: arme
   durability: 30
   book_level: 0
+  attack: 30
+  defense: 30
+  hunt: 30
   source: wiki
 - id: epee_rudimentaire
   name: Epée rudimentaire
@@ -941,6 +1215,8 @@
   slot: arme
   durability: 40
   book_level: 0
+  attack: 25
+  hunt: 5
   source: wiki
 - id: epuisette
   name: Épuisette
@@ -949,6 +1225,20 @@
   slot: ""
   durability: 50
   book_level: 0
+  source: wiki
+- id: escabeau
+  name: Escabeau
+  image: Escabeau.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      bois: 0.5
+      feuille: 0.5
+      fruits_et_legumes: 0.5
+    duration_hours: 72
   source: wiki
 - id: fer_de_hache
   name: Fer de hache
@@ -990,6 +1280,18 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: fiole_d_anti_poison_leger
+  name: Fiole d'anti poison léger
+  image: 23829053.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    cures:
+      - poison_leger
+    reduce_disease_hours: 2
+  source: wiki
 - id: fleches
   name: Flèches
   image: 52679610.gif
@@ -997,6 +1299,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  attack: 10
   source: wiki
 - id: fleches_des_anciens
   name: Flèches des anciens
@@ -1005,6 +1308,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  attack: 25
   source: wiki
 - id: fleches_doum_doum
   name: Flèches doum-doum
@@ -1013,6 +1317,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  attack: 20
   source: wiki
 - id: flechette
   name: Fléchette
@@ -1021,6 +1326,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  attack: 10
   source: wiki
 - id: foret
   name: Foret
@@ -1053,6 +1359,7 @@
   slot: arme
   durability: 70
   book_level: 0
+  attack: 70
   source: wiki
 - id: fouet_en_os
   name: Fouet en os
@@ -1061,6 +1368,7 @@
   slot: arme
   durability: 30
   book_level: 0
+  attack: 50
   source: wiki
 - id: fourrure_d_ours_blanc
   name: Fourrure d'ours blanc
@@ -1077,6 +1385,10 @@
   slot: arme
   durability: 20
   book_level: 0
+  attack: 5
+  hunt: 1
+  two_handed: true
+  ammo: silex
   source: wiki
 - id: fronde_de_chasse
   name: Fronde de chasse
@@ -1085,6 +1397,10 @@
   slot: arme
   durability: 30
   book_level: 0
+  attack: 10
+  hunt: 20
+  two_handed: true
+  ammo: silex
   source: wiki
 - id: gant_de_rackham
   name: Gant de Rackham
@@ -1093,6 +1409,7 @@
   slot: main_gauche
   durability: 20
   book_level: 0
+  defense: 6
   source: wiki
 - id: gant_droit_argente
   name: Gant droit argenté
@@ -1101,6 +1418,7 @@
   slot: main_droite
   durability: 15
   book_level: 0
+  defense: 3
   source: wiki
 - id: gant_droit_de_l_elu
   name: Gant droit de l'élu
@@ -1109,6 +1427,8 @@
   slot: main_droite
   durability: 20
   book_level: 0
+  attack: 10
+  defense: 5
   source: wiki
 - id: gant_droit_en_cuir
   name: Gant droit en cuir
@@ -1117,6 +1437,7 @@
   slot: main_droite
   durability: 20
   book_level: 0
+  defense: 4
   source: wiki
 - id: gant_droit_en_cuir_tanne
   name: Gant droit en cuir tanné
@@ -1125,6 +1446,7 @@
   slot: main_droite
   durability: 25
   book_level: 0
+  defense: 5
   source: wiki
 - id: gant_droit_en_maille
   name: Gant droit en maille
@@ -1133,6 +1455,7 @@
   slot: main_droite
   durability: 30
   book_level: 0
+  defense: 7
   source: wiki
 - id: gant_droit_en_tissu
   name: Gant droit en tissu
@@ -1141,6 +1464,7 @@
   slot: main_droite
   durability: 5
   book_level: 0
+  defense: 1
   source: wiki
 - id: gant_droit_en_toile
   name: Gant droit en toile
@@ -1149,6 +1473,7 @@
   slot: main_droite
   durability: 10
   book_level: 0
+  defense: 2
   source: wiki
 - id: gant_gauche_argente
   name: Gant gauche argenté
@@ -1157,6 +1482,7 @@
   slot: main_gauche
   durability: 15
   book_level: 0
+  defense: 3
   source: wiki
 - id: gant_gauche_de_l_elu
   name: Gant gauche de l'élu
@@ -1165,6 +1491,8 @@
   slot: main_gauche
   durability: 20
   book_level: 0
+  attack: 10
+  defense: 5
   source: wiki
 - id: gant_gauche_en_cuir
   name: Gant gauche en cuir
@@ -1173,6 +1501,7 @@
   slot: main_gauche
   durability: 20
   book_level: 0
+  defense: 4
   source: wiki
 - id: gant_gauche_en_cuir_tanne
   name: Gant gauche en cuir tanné
@@ -1181,6 +1510,7 @@
   slot: main_gauche
   durability: 25
   book_level: 0
+  defense: 5
   source: wiki
 - id: gant_gauche_en_maille
   name: Gant gauche en maille
@@ -1189,6 +1519,7 @@
   slot: main_gauche
   durability: 30
   book_level: 0
+  defense: 7
   source: wiki
 - id: gant_gauche_en_tissu
   name: Gant gauche en tissu
@@ -1197,6 +1528,7 @@
   slot: main_gauche
   durability: 5
   book_level: 0
+  defense: 1
   source: wiki
 - id: gant_gauche_en_toile
   name: Gant gauche en toile
@@ -1205,6 +1537,7 @@
   slot: main_gauche
   durability: 10
   book_level: 0
+  defense: 2
   source: wiki
 - id: gantelet_droit_en_ivoire
   name: Gantelet droit en ivoire
@@ -1213,6 +1546,8 @@
   slot: main_droite
   durability: 80
   book_level: 0
+  attack: 1
+  defense: 7
   source: wiki
 - id: gantelet_droit_en_os
   name: Gantelet droit en os
@@ -1221,6 +1556,8 @@
   slot: main_droite
   durability: 50
   book_level: 0
+  attack: -1
+  defense: 5
   source: wiki
 - id: gantelet_gauche_en_ivoire
   name: Gantelet gauche en ivoire
@@ -1229,6 +1566,8 @@
   slot: main_gauche
   durability: 80
   book_level: 0
+  attack: 1
+  defense: 7
   source: wiki
 - id: gantelet_gauche_en_os
   name: Gantelet gauche en os
@@ -1237,6 +1576,8 @@
   slot: main_gauche
   durability: 50
   book_level: 0
+  attack: -1
+  defense: 5
   source: wiki
 - id: garde_manger
   name: Garde-manger
@@ -1261,6 +1602,7 @@
   slot: arme
   durability: 50
   book_level: 0
+  attack: 60
   source: wiki
 - id: glaive_de_legionnaire
   name: Glaive de légionnaire
@@ -1278,6 +1620,18 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: godet_de_fortune
+  name: Godet de fortune
+  image: Godet_de_fortune.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      argile: 0.25
+    duration_hours: 72
+  source: wiki
 - id: graines
   name: Graines
   image: Graines.gif
@@ -1285,6 +1639,17 @@
   slot: ""
   durability: 0
   book_level: 0
+  source: wiki
+- id: graines_de_guarana
+  name: Graines de guarana
+  image: Graines_de_guarana.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      energie: 50
   source: wiki
 - id: graisse_animale
   name: Graisse animale
@@ -1309,6 +1674,8 @@
   slot: arme
   durability: 100
   book_level: 0
+  attack: 25
+  defense: 6
   source: wiki
 - id: griffe_gauche_d_ours_blanc
   name: Griffe gauche d'ours blanc
@@ -1317,6 +1684,8 @@
   slot: arme
   durability: 100
   book_level: 0
+  attack: 25
+  defense: 6
   source: wiki
 - id: gros_aimant_rudimentaire
   name: Gros aimant rudimentaire
@@ -1325,6 +1694,12 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      fer: 1
+      magnetite: 1
+      zinc: 1
+    duration_hours: 72
   source: wiki
 - id: gros_fer_de_masse
   name: Gros fer de masse
@@ -1349,6 +1724,10 @@
   slot: arme
   durability: 30
   book_level: 0
+  attack: 80
+  defense: -25
+  hunt: 10
+  two_handed: true
   source: wiki
 - id: hache_double_rudimentaire
   name: Hache double rudimentaire
@@ -1357,6 +1736,10 @@
   slot: arme
   durability: 50
   book_level: 0
+  attack: 20
+  defense: -10
+  hunt: 20
+  two_handed: true
   source: wiki
 - id: hache_rudimentaire
   name: Hache rudimentaire
@@ -1365,6 +1748,42 @@
   slot: arme
   durability: 30
   book_level: 0
+  attack: 10
+  defense: 10
+  hunt: 5
+  source: wiki
+- id: haka_burger
+  name: Haka burger
+  image: 4821717.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      energie: 50
+  source: wiki
+- id: haka_frites
+  name: Haka frites
+  image: 15019436.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      faim: 50
+  source: wiki
+- id: haka_soda
+  name: Haka soda
+  image: 45464463.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      soif: 50
   source: wiki
 - id: hallebarde
   name: Hallebarde
@@ -1373,6 +1792,10 @@
   slot: arme
   durability: 100
   book_level: 0
+  attack: 15
+  defense: 15
+  hunt: 10
+  two_handed: true
   source: wiki
 - id: hamac
   name: Hamac
@@ -1403,8 +1826,9 @@
   image: Harpon.gif
   category: bidouille
   slot: ""
-  durability: 0
+  durability: 50
   book_level: 0
+  fish: 20
   source: wiki
 - id: haut_de_cuissarde_brigandin
   name: Haut de cuissarde brigandin
@@ -1413,6 +1837,7 @@
   slot: jambes
   durability: 40
   book_level: 0
+  defense: 15
   source: wiki
 - id: huile_de_soins_forte
   name: Huile de soins forte
@@ -1421,6 +1846,9 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    vital:
+      sante: 30
   source: wiki
 - id: insectes_gluants
   name: Insectes gluants
@@ -1437,6 +1865,8 @@
   slot: jambes
   durability: 70
   book_level: 0
+  attack: 2
+  defense: 10
   source: wiki
 - id: jambiere_en_os
   name: Jambière en os
@@ -1445,6 +1875,8 @@
   slot: jambes
   durability: 50
   book_level: 0
+  attack: -2
+  defense: 8
   source: wiki
 - id: jardin
   name: Jardin
@@ -1469,6 +1901,9 @@
   slot: arme
   durability: 50
   book_level: 0
+  attack: 20
+  defense: -10
+  hunt: 30
   source: wiki
 - id: journal_des_anciens
   name: Journal des Anciens
@@ -1493,22 +1928,28 @@
   slot: arme
   durability: 80
   book_level: 0
+  attack: 10
+  defense: 10
+  hunt: 5
+  two_handed: true
   source: wiki
 - id: lance_de_peche
   name: Lancé de pêche
   image: Lancé_de_pêche.gif
   category: bidouille
   slot: ""
-  durability: 0
+  durability: 25
   book_level: 0
+  fish: 10
   source: wiki
 - id: lance_de_peche_etrange
   name: Lance de pêche étrange
   image: Lance_de_pêche_étrange.gif
   category: bidouille
   slot: ""
-  durability: 0
+  durability: 50
   book_level: 0
+  fish: 30
   source: wiki
 - id: lance_empoisonnee
   name: Lance empoisonnée
@@ -1517,6 +1958,32 @@
   slot: arme
   durability: 10
   book_level: 0
+  attack: 40
+  two_handed: true
+  source: wiki
+- id: lapin_de_paques
+  name: Lapin de Pâques
+  image: Lapin_de_paques.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      faim: 30
+      hygiene: -10
+      sante: 30
+  source: wiki
+- id: lingette_parfumee
+  name: Lingette parfumée
+  image: Lingette_parfumée.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      hygiene: 30
   source: wiki
 - id: livre_d_armes_1
   name: Livre d'armes 1
@@ -1949,6 +2416,12 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      cuivre: 1
+      opale: 1
+      quartz: 1
+    duration_hours: 72
   source: wiki
 - id: machette_a_bois
   name: Machette à bois
@@ -1957,6 +2430,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      bois: 0.1
+    duration_hours: 120
   source: wiki
 - id: machette_epaisse
   name: Machette épaisse
@@ -1965,6 +2442,22 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      bois: 0.2
+    duration_hours: 72
+  source: wiki
+- id: maillet_en_fonte
+  name: Maillet en fonte
+  image: 18464623.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      silex: 0.3
+    duration_hours: 120
   source: wiki
 - id: maillon_en_acier
   name: Maillon en acier
@@ -2085,6 +2578,22 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      pierre: 0.1
+    duration_hours: 120
+  source: wiki
+- id: marteau_pointe
+  name: Marteau-pointe
+  image: 81006986.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      pierre: 0.3
+    duration_hours: 120
   source: wiki
 - id: masse
   name: Masse
@@ -2093,6 +2602,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      silex: 0.1
+    duration_hours: 120
   source: wiki
 - id: monocle_de_bijoutier
   name: Monocle de bijoutier
@@ -2101,6 +2614,12 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      citrine: 1
+      corindon: 1
+      lapis_lazuli: 1
+    duration_hours: 72
   source: wiki
 - id: monument_d_inaho
   name: Monument d'Inaho
@@ -2165,6 +2684,8 @@
   slot: main_droite
   durability: 30
   book_level: 0
+  attack: 5
+  defense: 5
   source: wiki
 - id: moufle_gauche
   name: Moufle gauche
@@ -2181,6 +2702,8 @@
   slot: main_gauche
   durability: 30
   book_level: 0
+  attack: 5
+  defense: 5
   source: wiki
 - id: moule_en_sable_a_vert_pour_enclume
   name: Moule en sable à vert pour enclume
@@ -2277,6 +2800,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  attack: 60
   source: wiki
 - id: mur_blinde
   name: Mur blindé
@@ -2342,6 +2866,19 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: oeuf_de_paques
+  name: Œuf de Pâques
+  image: Oeuf_de_paques.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      faim: 30
+      hygiene: -10
+      sante: 30
+  source: wiki
 - id: oeuf_geant
   name: Oeuf géant
   image: Oeuf_géant.gif
@@ -2398,6 +2935,29 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: panier_en_osier
+  name: Panier en osier
+  image: 54039303.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      fruits_et_legumes: 0.1
+    duration_hours: 48
+  source: wiki
+- id: pansement
+  name: Pansement
+  image: Pansement.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      sante: 30
+  source: wiki
 - id: pantalon_argente
   name: Pantalon argenté
   image: 59328217.gif
@@ -2405,6 +2965,7 @@
   slot: jambes
   durability: 25
   book_level: 0
+  defense: 8
   source: wiki
 - id: pantalon_de_l_elu
   name: Pantalon de l'élu
@@ -2413,6 +2974,8 @@
   slot: jambes
   durability: 20
   book_level: 0
+  attack: 10
+  defense: 20
   source: wiki
 - id: pantalon_de_pirate
   name: Pantalon de pirate
@@ -2421,6 +2984,7 @@
   slot: jambes
   durability: 30
   book_level: 0
+  defense: 8
   source: wiki
 - id: pantalon_de_rackham
   name: Pantalon de Rackham
@@ -2429,6 +2993,7 @@
   slot: jambes
   durability: 60
   book_level: 0
+  defense: 16
   source: wiki
 - id: pantalon_en_cuir
   name: Pantalon en cuir
@@ -2437,6 +3002,7 @@
   slot: jambes
   durability: 30
   book_level: 0
+  defense: 10
   source: wiki
 - id: pantalon_en_cuir_tanne
   name: Pantalon en cuir tanné
@@ -2445,6 +3011,7 @@
   slot: jambes
   durability: 35
   book_level: 0
+  defense: 13
   source: wiki
 - id: pantalon_en_tissu
   name: Pantalon en tissu
@@ -2453,6 +3020,7 @@
   slot: jambes
   durability: 15
   book_level: 0
+  defense: 2
   source: wiki
 - id: pantalon_en_toile
   name: Pantalon en toile
@@ -2461,6 +3029,7 @@
   slot: jambes
   durability: 20
   book_level: 0
+  defense: 8
   source: wiki
 - id: parapet_en_brique
   name: Parapet en brique
@@ -2518,6 +3087,16 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: pet_de_lapin
+  name: Pet de lapin
+  image: Pet_de_lapin.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    leave_coma: true
+  source: wiki
 - id: petit_dino
   name: Petit dino
   image: Petit_dino.gif
@@ -2549,6 +3128,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      sable_a_vert: 1
+    duration_hours: 120
   source: wiki
 - id: petite_scie_a_bois
   name: Petite scie à bois
@@ -2557,6 +3140,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      bois: 0.3
+    duration_hours: 120
   source: wiki
 - id: piece_de_cuir
   name: Pièce de cuir
@@ -2597,6 +3184,11 @@
   slot: arme
   durability: 200
   book_level: 0
+  attack: 10
+  defense: -20
+  hunt: 30
+  two_handed: true
+  ammo: munitions_pour_pistolet_a_silex
   source: wiki
 - id: planches_de_bois
   name: Planches de bois
@@ -2637,6 +3229,7 @@
   slot: corps
   durability: 45
   book_level: 0
+  defense: 40
   source: wiki
 - id: plastron_en_ivoire
   name: Plastron en ivoire
@@ -2645,6 +3238,8 @@
   slot: corps
   durability: 150
   book_level: 0
+  attack: 2
+  defense: 15
   source: wiki
 - id: plastron_en_os
   name: Plastron en os
@@ -2653,6 +3248,8 @@
   slot: corps
   durability: 100
   book_level: 0
+  attack: -2
+  defense: 10
   source: wiki
 - id: poignee_en_bois
   name: Poignée en bois
@@ -2669,6 +3266,8 @@
   slot: main_droite
   durability: 20
   book_level: 0
+  attack: 1
+  defense: 8
   source: wiki
 - id: poignet_de_force_gauche_de_legionnaire
   name: Poignet de force gauche de légionnaire
@@ -2677,6 +3276,8 @@
   slot: main_gauche
   durability: 20
   book_level: 0
+  attack: 1
+  defense: 8
   source: wiki
 - id: pointe_en_fer
   name: Pointe en fer
@@ -2693,6 +3294,30 @@
   slot: ""
   durability: 0
   book_level: 0
+  source: wiki
+- id: pomme_bleue
+  name: Pomme bleue
+  image: 42597669.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      faim: 100
+      sante: 50
+  source: wiki
+- id: poste_a_soudure
+  name: Poste à soudure
+  image: Poste_à_soudure.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      tole: 0.3
+    duration_hours: 120
   source: wiki
 - id: potager
   name: Potager
@@ -2725,6 +3350,7 @@
   slot: bouclier
   durability: 20
   book_level: 0
+  defense: 5
   source: wiki
 - id: protege_feu
   name: Protège feu
@@ -2749,6 +3375,9 @@
   slot: arme
   durability: 150
   book_level: 0
+  attack: 30
+  defense: 20
+  two_handed: true
   source: wiki
 - id: rape_a_legumes
   name: Râpe à légumes
@@ -2758,6 +3387,17 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: rasoir_jetable
+  name: Rasoir jetable
+  image: 69563713.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      hygiene: 20
+  source: wiki
 - id: rateau_de_plage
   name: Râteau de plage
   image: Râteau_de_plage.gif
@@ -2765,6 +3405,10 @@
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      coquillage: 0.2
+    duration_hours: 72
   source: wiki
 - id: recuperateur_d_eau
   name: Récupérateur d'eau
@@ -2829,6 +3473,8 @@
   slot: arme
   durability: 150
   book_level: 0
+  attack: 30
+  defense: 30
   source: wiki
 - id: sabre_pirate
   name: Sabre pirate
@@ -2837,6 +3483,30 @@
   slot: arme
   durability: 100
   book_level: 0
+  attack: 20
+  defense: 20
+  source: wiki
+- id: sachet_de_riz
+  name: Sachet de riz
+  image: Sachet_de_riz.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    cures:
+      - diarrhee
+  source: wiki
+- id: sachet_de_the
+  name: Sachet de thé
+  image: Sachet_de_thé.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    vital:
+      energie: 30
   source: wiki
 - id: sagaie
   name: Sagaie
@@ -2845,6 +3515,10 @@
   slot: arme
   durability: 20
   book_level: 0
+  attack: 7
+  defense: 6
+  hunt: 1
+  two_handed: true
   source: wiki
 - id: sagaie_lourde
   name: Sagaie lourde
@@ -2853,6 +3527,10 @@
   slot: arme
   durability: 40
   book_level: 0
+  attack: 10
+  defense: 9
+  hunt: 2
+  two_handed: true
   source: wiki
 - id: sandales_de_legionnaire
   name: Sandales de légionnaire
@@ -2861,6 +3539,7 @@
   slot: pieds
   durability: 20
   book_level: 0
+  defense: 4
   source: wiki
 - id: sarbacane_etrange
   name: Sarbacane étrange
@@ -2869,6 +3548,45 @@
   slot: arme
   durability: 20
   book_level: 0
+  attack: 10
+  hunt: 50
+  two_handed: true
+  ammo: flechette
+  source: wiki
+- id: scalpel
+  name: Scalpel
+  image: Scalpel.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      os: 0.3
+    duration_hours: 120
+  source: wiki
+- id: scie_a_metaux
+  name: Scie à métaux
+  image: 48763841.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      tole: 1
+    duration_hours: 24
+  source: wiki
+- id: sirop
+  name: Sirop
+  image: Sirop.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    cures:
+      - rhume
   source: wiki
 - id: slip_d_angelstar
   name: Slip d'Angelstar
@@ -2877,6 +3595,7 @@
   slot: jambes
   durability: 5
   book_level: 0
+  hunt: 30
   source: wiki
 - id: soufflet
   name: Soufflet
@@ -2997,6 +3716,7 @@
   slot: tete
   durability: 25
   book_level: 0
+  defense: 3
   source: wiki
 - id: tricorne_de_rackham
   name: Tricorne de Rackham
@@ -3005,6 +3725,19 @@
   slot: tete
   durability: 50
   book_level: 0
+  defense: 6
+  source: wiki
+- id: tube_d_aspirine
+  name: Tube d'aspirine
+  image: Tube_aspirine.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    cures:
+      - fievre
+      - infection
   source: wiki
 - id: tube_en_acier
   name: Tube en acier
@@ -3013,6 +3746,18 @@
   slot: ""
   durability: 0
   book_level: 0
+  source: wiki
+- id: vaccin
+  name: Vaccin
+  image: Vaccin.gif
+  category: artefact
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    cures:
+      - grippe
+      - tuberculose
   source: wiki
 - id: verre_prismatique
   name: Verre prismatique
@@ -3029,6 +3774,7 @@
   slot: corps
   durability: 25
   book_level: 0
+  defense: 10
   source: wiki
 - id: veste_brigandine
   name: Veste brigandine
@@ -3037,6 +3783,7 @@
   slot: corps
   durability: 40
   book_level: 0
+  defense: 22
   source: wiki
 - id: veste_de_l_elu
   name: Veste de l'élu
@@ -3045,6 +3792,8 @@
   slot: corps
   durability: 20
   book_level: 0
+  attack: 15
+  defense: 10
   source: wiki
 - id: veste_de_pirate
   name: Veste de pirate
@@ -3053,6 +3802,7 @@
   slot: corps
   durability: 30
   book_level: 0
+  defense: 10
   source: wiki
 - id: veste_de_rackham
   name: Veste de Rackham
@@ -3061,6 +3811,7 @@
   slot: corps
   durability: 60
   book_level: 0
+  defense: 20
   source: wiki
 - id: veste_en_cuir
   name: Veste en cuir
@@ -3069,6 +3820,7 @@
   slot: corps
   durability: 30
   book_level: 0
+  defense: 14
   source: wiki
 - id: veste_en_cuir_tanne
   name: Veste en cuir tanné
@@ -3077,6 +3829,7 @@
   slot: corps
   durability: 35
   book_level: 0
+  defense: 17
   source: wiki
 - id: veste_en_peau_d_ours_blanc
   name: Veste en peau d'ours blanc
@@ -3085,6 +3838,7 @@
   slot: corps
   durability: 40
   book_level: 0
+  defense: 20
   source: wiki
 - id: veste_en_tissu
   name: Veste en tissu
@@ -3093,6 +3847,7 @@
   slot: corps
   durability: 10
   book_level: 0
+  defense: 3
   source: wiki
 - id: veste_en_toile
   name: Veste en toile
@@ -3101,4 +3856,5 @@
   slot: corps
   durability: 20
   book_level: 0
+  defense: 4
   source: wiki

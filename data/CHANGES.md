@@ -88,16 +88,23 @@ Désaccords carte / wiki (la carte l'emporte) :
 - Coûts en énergie (Actions.wiki, Campement.wiki) : 5 par action, 2 pour se déplacer,
   0 pour installer son campement et faire la sieste.
 - `Se laver`, `Se baigner en eau vive`, `Boire de l'eau salée/fraîche/de source/d'un cactus` :
-  le wiki ne donne pas le gain ; 5 à 20 (`source: guess`). Le « Risque de maladie » est ignoré
-  (maladies au plan 2).
+  le wiki ne donne pas le gain ; 5 à 20 (`source: guess`).
+- Risque de maladie (`disease`, probabilité de base, `source: guess`, recherche §4) : 0,05 pour
+  les actions notées « Risque de maladie » par Actions.wiki (se laver, se baigner en eau vive,
+  boire de l'eau fraîche / de source) et pour `recolter_des_champignons` (Maladies.wiki en fait
+  une des principales causes, Actions.wiki ne le note pas). `boire_de_l_eau_salee` reste à 0
+  malgré la note du wiki : le Grimoire n'en parle pas et la recherche (§4) recommande 0.
 - `Prendre une douche` et `Boire de l'eau` : +5 % à +35 %, campement uniquement (wiki). Le wiki
   accepte 7 douches ou 7 récupérateurs différents ; seul le premier (`douche`,
   `recuperateur_d_eau`) est gardé dans `requires`.
+- `Prendre une douche`, `Boire de l'eau` et `Récolter son champ` : `once_per_day: true`
+  (forum:41602) ; douche et eau du campement : `gain_per_level: 5` (+5 % par niveau
+  d'équipement, Équipement du campement.wiki). Énergie et gain aléatoire inchangés : la Task 2
+  du plan 2 les applique.
 - `Récolter son champ` : quantité « Change » notée `normal`, `camp_only` déduit du jardin
   requis, `requires: jardin` (jardin botanique et potager acceptés aussi sur le wiki) —
   `source: guess`.
-- `Ramasser des galets` : quantité « Petite », notée `normal` (`source: guess`) ; le modèle ne
-  connaît que `normal` et `high`.
+- `Ramasser des galets` : quantité « Petite » notée `small` (`source: wiki`).
 - `Couper du bois/des feuilles` et `Excaver des pierres/silex` demandent aussi une aptitude
   (Bûcheronnage, Excavation) : non modélisé.
 - Ignorées : pièges, pêche (Pêcher, poissons d'élevage), artefacts, plantes et minéraux
@@ -148,9 +155,37 @@ Scabieuse succise, Silex, Tissu. 78 icônes d'objets restent non archivées (jou
   - Divergences gardées telles quelles (Coût de fabrication l'emporte) : `masse` 55 bois
     (fiche : 5), `amidon` lot de 2 (fiche : lot de 5).
   - `fer_de_hache` : fiche Livre de métallurgie 4, Livres.wiki 5 ; la fiche est gardée.
-- Recettes ignorées faute d'ingrédient modélisé (artefacts : poste à soudure, fil et aiguille,
-  loupe, scalpel, fusée de détresse, boîte d'asticots, lingette parfumée, boîte à pharmacie) :
-  voir `extract-log.md`.
+- Recettes ignorées faute d'ingrédient modélisé (artefacts : fil et aiguille, loupe, fusée de
+  détresse, boîte d'asticots, boîte à pharmacie) : voir `extract-log.md`. Depuis que les
+  artefacts utilisables sont des objets, les recettes qui demandent un poste à soudure (abris,
+  murs, parapets, barrières et douche en tôle renforcée/blindée, alambics, chaîne), un scalpel
+  (outils de poterie en os) ou une lingette parfumée (insectes gluants) sont extraites.
+- Statistiques (Armes, Boucliers, Vêtements, `source: wiki`) : `attack`, `defense`, `hunt` lus
+  dans « Attaque : +7 / Défense : -2 / Chasse : +1 ». `two_handed` pour les sections « Armes à
+  deux mains » et « Armes à munition » (le wiki : arme et munitions occupent arme + bouclier).
+  `ammo` = première munition de la colonne « Munitions » : la fronde et la fronde de chasse
+  utilisent le **silex** d'après Armes.wiki (le forum:10888 dit « pierres » pour la fronde) ;
+  les arcs, les flèches (premier choix des trois).
+- Outils de pêche (Bidouilles de pêche) : `fish` lu dans « +5 Pêche », et « Durée : 15 Actions
+  Pêche » devient la solidité (`durability`).
+- Objets utilisables (`use`) :
+  - nouvelle catégorie `artefact` ; pages Artefacts de caractéristiques, de santé et de
+    ressource. Seuls les artefacts dont l'effet est modélisé sont gardés (jauges, maladies,
+    sortie du coma, bonus de ramassage temporaire) ; les autres (dons immédiats de ressources,
+    bonus par action, boîtes, loupe, castor…) sont listés dans `extract-log.md` ;
+  - jauges « Énergie : +30% » (sachet de thé, graines de guarana +50, barre de céréales Faim
+    +30 — valeur du wiki, pas un guess —, café chaud +100 sur santé, faim, soif, hygiène…) ;
+  - maladies : « Soigne la [[Maladies#…]] » donne `cures` sans `reduce_disease_hours`
+    (guérison complète : tube d'aspirine = fièvre + infection, vaccin, sirop, sachet de riz) ;
+    « moins 10 heures de Fièvre » (Bidouilles de santé) et « Poison léger : -2 heures » donnent
+    `cures` + `reduce_disease_hours` ;
+  - « Pour sortir du coma » : `leave_coma` (pet de lapin) ;
+  - bonus de ramassage « +10% Ramassage : Bois », « Ramassage Feuille : +30% » ou « x2
+    Ramassage : … » (+100 %) avec « Durée : 5 jours » → `gather` + `duration_hours` (machette
+    à bois +10 % de bois pendant 120 h). Les bidouilles d'outillage qui ont cet effet
+    (machettes, marteau, masse, râteau, détecteurs…) l'ont aussi.
+  - Les équipements du campement (douche, récupérateur) ne sont pas « utilisables » : leur
+    « Hygiène : +5% » est le gain de l'action du campement.
 - Conditions non modélisées (aptitude requise, équipement requis, niveaux d'équipement du
   campement à enchaîner) : listées dans `extract-log.md`.
 - `glaive_de_legionaire` (Armes, faute de frappe du wiki) et `glaive_de_legionnaire`
@@ -164,11 +199,35 @@ Scabieuse succise, Silex, Tissu. 78 icônes d'objets restent non archivées (jou
 
 ## Aptitudes
 
-Maximum 30 (« Une aptitude s'améliore jusqu'à 30 fois »). Le modèle n'accepte qu'un prérequis :
-le premier listé est gardé, les autres sont dans `extract-log.md`. Les aptitudes des Anciens
-(niveau 100 + Journal des Anciens) sont ignorées.
+Maximum 30 (« Une aptitude s'améliore jusqu'à 30 fois »). `requires` liste **tous** les
+prérequis de « Se débloque avec » (14 aptitudes ; ils concordent avec forum:42408) : il faut
+les remplir tous. Les aptitudes des Anciens (niveau 100 + Journal des Anciens) sont ignorées.
+
+## Animaux
+
+`animals.yaml` : les 47 fiches d'Animaux.wiki (`Modèle:Ficheanimal`, 36 terrestres, et
+`Ficheanimal marin`, 11 marins → `marine: true`), `source: wiki`. `level` = « niveau » de la
+fiche (le texte de la page dit qu'un Grizzly n'apparaît pas avant le niveau 30, sa fiche dit 50 :
+la fiche est gardée). Attaque et vie min/max, butin fixe (`loot`, ressources ou objets) ; les
+« Point d'aventure » du butin vont dans `ap` (0 si la fiche n'en donne pas, comme l'Araignée
+Matoutou d'après Points d'aventure.wiki). L'image est `<Nom>.gif` (Modèle:Ficheanimal).
+Le Moustique tigre n'a aucun butin. Les bonus d'évènement des notes (« +1 Graisse animale
+durant des évènements ») ne sont pas modélisés. Les `animals` des terrains renvoient à ces ids
+(validé) ; aucun animal de terrain n'est sans fiche.
+
+## Maladies
+
+`diseases.yaml` : les 12 lignes du tableau de Maladies.wiki (effet par heure, durée, remèdes =
+objets dont l'icône est dans la colonne Remède). Gravité (`severity`, 1 à 4) : seules la
+diarrhée (1) et la tuberculose (4) sont sourcées (forum:46409, `source: wiki`) ; les autres
+suivent la recommandation de la recherche §4 et sont `source: guess` : rhume et abcès 1 ;
+fièvre, angine, infection 2 ; bronchite, asthme 3 ; grippe 4 ; poison léger 1 et poison
+virulent 3 (non classés par la recherche). L'effet du poison léger (« ??? » sur le wiki) est
+deviné à −2 % de santé par heure. Les liens de remède du rhume pointent vers les ancres
+« Anti fièvre » (copier-coller du wiki) : le nom du fichier (`Anti rhume …`) fait foi.
 
 ## Non modélisé (plan 2 et suivants)
 
-Animaux et chasse, appâts, pièges, pêche, maladies, artefacts, quêtes et objets de quête,
-ruines, amis, météo, l'île de Nowel.
+Règles de chasse et de combat, maladies en jeu et objets utilisables (données prêtes, logique
+dans les tâches suivantes du plan 2), appâts, pièges, pêche, artefacts sans effet modélisé,
+artefacts de chasse, quêtes et objets de quête, ruines, amis, météo, l'île de Nowel.

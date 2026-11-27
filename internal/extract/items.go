@@ -1,0 +1,157 @@
+package extract
+
+import (
+	"regexp"
+	"strconv"
+	"strings"
+
+	"km650/internal/content"
+)
+
+const (
+	refPattern  = `(\{\{[Oo]bjet\|[^}]*\}\}|\[\[(?:Image|Fichier|File):[^\]]*\]\])`
+	hoursPerDay = 24
+)
+
+var (
+	statRe         = regexp.MustCompile(`(Attaque|Défense|Chasse)\s*:\s*([+-])\s*(\d+)`)
+	fishRe         = regexp.MustCompile(`([+-])\s*(\d+)\s*Pêche`)
+	usesRe         = regexp.MustCompile(`Durée\s*:\s*(\d+)\s*Actions?`)
+	durationRe     = regexp.MustCompile(`Durée\s*:\s*(\d+)\s*(jours?|heures?)`)
+	diseaseLinkRe  = regexp.MustCompile(`\[\[Maladies#([^|\]]+)[^\]]*\]\](\s*:\s*-\s*(\d+)\s*heures?)?`)
+	diseaseLessRe  = regexp.MustCompile(`moins\s+(\d+)\s+heures?\s+(?:de\s+|d['’]\s*)([^\n|<\[]+)`)
+	gatherAfterRe  = regexp.MustCompile(`Ramassage\s*(?:de\s*)?\[?` + refPattern + `\s*:\s*\+\s*(\d+)\s*%`)
+	gatherBeforeRe = regexp.MustCompile(`\+\s*(\d+)\s*%\s*Ramassage\s*:\s*` + refPattern)
+	gatherTimesRe  = regexp.MustCompile(`x(\d+(?:[.,]\d+)?)\s*Ramassage\s*:\s*((?:` + refPattern + `\s*)+)`)
+	refRe          = regexp.MustCompile(refPattern)
+)
+
+// itemStats reads "Attaque: +7", "Défense : -2", "Chasse: +1" and "+5 Pêche"
+// (with "Durée: 15 Actions Pêche" as durability) from an item's effect text.
+func itemStats(it *content.Item, text string) {
+	for _, m := range statRe.FindAllStringSubmatch(text, -1) {
+		n := atoi(m[3])
+		if m[2] == "-" {
+			n = -n
+		}
+		switch m[1] {
+		case "Attaque":
+			it.Attack = n
+		case "Défense":
+			it.Defense = n
+		case "Chasse":
+			it.Hunt = n
+		}
+	}
+	if m := fishRe.FindStringSubmatch(text); m != nil {
+		it.Fish = atoi(m[2])
+		if m[1] == "-" {
+			it.Fish = -it.Fish
+		}
+		if u := usesRe.FindStringSubmatch(text); u != nil && it.Durability == 0 {
+			it.Durability = atoi(u[1])
+		}
+	}
+}
+
+// gatherRef is one gathering bonus as written on the wiki, before the
+// resource name is resolved to an id.
+type gatherRef struct {
+	Names []string
+	Bonus float64
+}
+
+// rawUse is an item's use effect with unresolved resource references.
+type rawUse struct {
+	content.ItemUse
+	GatherRefs []gatherRef
+}
+
+// itemUse reads the effect of using an item: vitals ("Énergie : +30%"), cured
+// diseases ("Soigne la [[Maladies#Fièvre|...]]", "moins 10 heures de Fièvre"),
+// leaving the coma, and timed gathering bonuses. It returns nil when the text
+// has none of them.
+func itemUse(text string) *rawUse {
+	u := &rawUse{}
+	for _, m := range eatRe.FindAllStringSubmatch(text, -1) {
+		if u.Vital == nil {
+			u.Vital = map[content.Vital]int{}
+		}
+		u.Vital[vitals[ID(m[1])]] = atoi(strings.TrimPrefix(m[2], "+"))
+	}
+	for _, m := range diseaseLinkRe.FindAllStringSubmatch(text, -1) {
+		u.Cures = appendUnique(u.Cures, ID(cleanName(m[1])))
+		if m[3] != "" {
+			u.ReduceDiseaseHours = atoi(m[3])
+		}
+	}
+	for _, m := range diseaseLessRe.FindAllStringSubmatch(text, -1) {
+		u.Cures = appendUnique(u.Cures, ID(m[2]))
+		u.ReduceDiseaseHours = atoi(m[1])
+	}
+	if strings.Contains(text, "sortir du coma") {
+		u.LeaveComa = true
+	}
+	for _, m := range gatherAfterRe.FindAllStringSubmatch(text, -1) {
+		u.GatherRefs = append(u.GatherRefs, gatherRef{refNames(m[1]), float64(atoi(m[2])) / 100})
+	}
+	for _, m := range gatherBeforeRe.FindAllStringSubmatch(text, -1) {
+		u.GatherRefs = append(u.GatherRefs, gatherRef{refNames(m[2]), float64(atoi(m[1])) / 100})
+	}
+	for _, m := range gatherTimesRe.FindAllStringSubmatch(text, -1) {
+		times, _ := strconv.ParseFloat(strings.ReplaceAll(m[1], ",", "."), 64)
+		for _, ref := range refRe.FindAllString(m[2], -1) {
+			u.GatherRefs = append(u.GatherRefs, gatherRef{refNames(ref), times - 1})
+		}
+	}
+	if len(u.GatherRefs) > 0 {
+		if m := durationRe.FindStringSubmatch(text); m != nil {
+			u.DurationHours = atoi(m[1])
+			if strings.HasPrefix(m[2], "jour") {
+				u.DurationHours *= hoursPerDay
+			}
+		}
+	}
+	if u.Vital == nil && u.Cures == nil && !u.LeaveComa && u.GatherRefs == nil {
+		return nil
+	}
+	return u
+}
+
+// resolveItemRefs sets the ammunition and use of it from the raw wiki references.
+func resolveItemRefs(r rawItem, it content.Item, resolve func(ingredient) string, isResource map[string]bool, log *Log) content.Item {
+	if len(r.AmmoRef) > 0 {
+		if id := resolve(ingredient{Names: r.AmmoRef}); id != "" {
+			it.Ammo = id
+		} else {
+			log.Add(topicItems, "%s : munition %q inconnue, ignorée", it.ID, strings.Join(r.AmmoRef, " / "))
+		}
+	}
+	if r.RawUse == nil {
+		return it
+	}
+	u := r.RawUse.ItemUse
+	for _, g := range r.RawUse.GatherRefs {
+		id := resolve(ingredient{Names: g.Names})
+		if !isResource[id] {
+			log.Add("Non modélisé", "%s : bonus de ramassage sur %q ignoré (pas une ressource)", it.ID, strings.Join(g.Names, " / "))
+			continue
+		}
+		if u.Gather == nil {
+			u.Gather = map[string]float64{}
+		}
+		u.Gather[id] = g.Bonus
+	}
+	if u.Gather != nil && u.DurationHours == 0 {
+		log.Add(topicItems, "%s : bonus de ramassage sans durée lisible, ignoré", it.ID)
+		u.Gather = nil
+	}
+	if u.Vital == nil && u.Cures == nil && !u.LeaveComa && u.Gather == nil {
+		return it
+	}
+	if u.Gather == nil {
+		u.DurationHours = 0
+	}
+	it.Use = &u
+	return it
+}

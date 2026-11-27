@@ -28,6 +28,24 @@
     pierre: 500
   count: 1
   source: wiki
+- item: abri_en_tole
+  book: ""
+  needs:
+    bois: 400
+    poste_a_soudure: 1
+    silex: 500
+    tole: 2000
+  count: 1
+  source: wiki
+- item: abri_en_tole_renforce
+  book: ""
+  needs:
+    masse: 2
+    pointe_en_tole: 20
+    poste_a_soudure: 2
+    tole: 2500
+  count: 1
+  source: wiki
 - item: abri_renforce_en_pierre_et_en_tole
   book: ""
   needs:
@@ -41,6 +59,24 @@
   needs:
     fer: 10
     houille: 2
+  count: 1
+  source: wiki
+- item: alambic_en_fer
+  book: livre_de_chimie
+  needs:
+    pierre: 500
+    plaque_de_fer: 50
+    pointe_en_tole: 25
+    poste_a_soudure: 1
+  count: 1
+  source: wiki
+- item: alambic_en_tole
+  book: livre_de_chimie
+  needs:
+    pierre: 500
+    pointe_en_tole: 25
+    poste_a_soudure: 1
+    tole: 50
   count: 1
   source: wiki
 - item: alcool
@@ -232,6 +268,24 @@
     tole: 200
   count: 1
   source: wiki
+- item: barriere_en_tole_renforcee
+  book: ""
+  needs:
+    bois: 100
+    masse: 1
+    poste_a_soudure: 1
+    tole: 500
+  count: 1
+  source: wiki
+- item: barriere_en_tole_renforcee_barbelee
+  book: ""
+  needs:
+    fil_barbele: 8
+    pointe_en_tole: 50
+    poste_a_soudure: 1
+    tole: 1000
+  count: 1
+  source: wiki
 - item: bas_de_cuissarde_brigandin
   book: manuel_de_couture_5
   needs:
@@ -382,6 +436,13 @@
     tole: 5
   count: 1
   source: wiki
+- item: chaine
+  book: livre_de_metallurgie_4
+  needs:
+    maillon_en_acier: 15
+    poste_a_soudure: 1
+  count: 1
+  source: wiki
 - item: chaussettes_argentees
   book: manuel_de_couture_3
   needs:
@@ -519,6 +580,15 @@
     masse: 1
     silex: 200
     tole: 300
+  count: 1
+  source: wiki
+- item: douche_en_tole_renforcee
+  book: ""
+  needs:
+    bois: 200
+    pointe_en_tole: 50
+    poste_a_soudure: 1
+    tole: 800
   count: 1
   source: wiki
 - item: douche_fermee
@@ -895,6 +965,14 @@
     mortier_pilon: 2
   count: 1
   source: wiki
+- item: insectes_gluants
+  book: livre_de_peche_2
+  needs:
+    graisse_animale: 1
+    lingette_parfumee: 1
+    poisson: 10
+  count: 1
+  source: wiki
 - item: jardin
   book: ""
   needs:
@@ -1129,6 +1207,24 @@
     sucre: 100
   count: 10
   source: wiki
+- item: mur_blinde
+  book: ""
+  needs:
+    masse: 1
+    poste_a_soudure: 1
+    silex: 200
+    tole: 600
+  count: 1
+  source: wiki
+- item: mur_blinde_renforce
+  book: ""
+  needs:
+    pointe_en_tole: 50
+    poste_a_soudure: 1
+    silex: 200
+    tole: 1500
+  count: 1
+  source: wiki
 - item: mur_de_tole
   book: ""
   needs:
@@ -1174,6 +1270,13 @@
     lame_en_fer: 1
     pointe_en_fer: 5
     tissu_de_polissage: 1
+  count: 1
+  source: wiki
+- item: outils_de_poterie_en_os
+  book: livre_d_outillage_4
+  needs:
+    os: 100
+    scalpel: 1
   count: 1
   source: wiki
 - item: pain_pita
@@ -1238,6 +1341,23 @@
     bois: 50
     silex: 200
     tole: 500
+  count: 1
+  source: wiki
+- item: parapet_en_tole_blinde
+  book: ""
+  needs:
+    pierre: 400
+    pointe_en_tole: 500
+    poste_a_soudure: 1
+    tole: 1000
+  count: 1
+  source: wiki
+- item: parapet_en_tole_renforce
+  book: ""
+  needs:
+    poste_a_soudure: 1
+    silex: 500
+    tole: 800
   count: 1
   source: wiki
 - item: pelle_rudimentaire
@@ -1578,6 +1698,14 @@
     bois: 200
     silex: 20
     tole: 100
+  count: 1
+  source: wiki
+- item: toit_en_tole_blinde
+  book: ""
+  needs:
+    poste_a_soudure: 1
+    toile_impermeable: 10
+    tole: 1000
   count: 1
   source: wiki
 - item: toit_en_tole_renforce

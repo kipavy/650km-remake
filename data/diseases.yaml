@@ -1,0 +1,128 @@
+- id: abces
+  name: Abcès
+  severity: 1
+  per_hour:
+    faim: -10
+  duration_hours: 12
+  remedies:
+    - anti_abces_leger
+  source: guess
+- id: angine
+  name: Angine
+  severity: 2
+  per_hour:
+    faim: -1
+    hygiene: -5
+    soif: -10
+  duration_hours: 25
+  remedies:
+    - anti_angine_leger
+  source: guess
+- id: asthme
+  name: Asthme
+  severity: 3
+  per_hour:
+    hygiene: -10
+    sante: -3
+  duration_hours: 12
+  remedies:
+    - anti_asthme_leger
+  source: guess
+- id: bronchite
+  name: Bronchite
+  severity: 3
+  per_hour:
+    hygiene: -2
+    sante: -1
+    soif: -10
+  duration_hours: 24
+  remedies:
+    - anti_bronchite_leger
+  source: guess
+- id: diarrhee
+  name: Diarrhée
+  severity: 1
+  per_hour:
+    sante: -0.5
+    soif: -5
+  duration_hours: 20
+  remedies:
+    - anti_diarrhee_leger
+    - anti_diarrhee_moyen
+    - anti_diarrhee_fort
+    - sachet_de_riz
+  source: wiki
+- id: fievre
+  name: Fièvre
+  severity: 2
+  per_hour:
+    hygiene: -5
+    sante: -1
+  duration_hours: 15
+  remedies:
+    - anti_fievre_leger
+    - anti_fievre_moyen
+    - anti_fievre_fort
+    - tube_d_aspirine
+  source: guess
+- id: grippe
+  name: Grippe
+  severity: 4
+  per_hour:
+    hygiene: -10
+    sante: -5
+  duration_hours: 48
+  remedies:
+    - vaccin
+  source: guess
+- id: infection
+  name: Infection
+  severity: 2
+  per_hour:
+    sante: -2
+  duration_hours: 30
+  remedies:
+    - tube_d_aspirine
+  source: guess
+- id: poison_leger
+  name: Poison léger
+  severity: 1
+  per_hour:
+    sante: -2
+  duration_hours: 8
+  remedies:
+    - fiole_d_anti_poison_leger
+  source: guess
+- id: poison_virulent
+  name: Poison virulent
+  severity: 3
+  per_hour:
+    energie: -5
+    sante: -10
+  duration_hours: 8
+  remedies: []
+  source: guess
+- id: rhume
+  name: Rhume
+  severity: 1
+  per_hour:
+    faim: -1
+    sante: -1
+    soif: -5
+  duration_hours: 20
+  remedies:
+    - anti_rhume_leger
+    - anti_rhume_moyen
+    - anti_rhume_fort
+    - sirop
+  source: guess
+- id: tuberculose
+  name: Tuberculose
+  severity: 4
+  per_hour:
+    faim: -10
+    sante: -5
+  duration_hours: 48
+  remedies:
+    - vaccin
+  source: wiki

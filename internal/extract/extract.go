@@ -17,6 +17,8 @@ type Bundle struct {
 	Recipes   []content.Recipe
 	Levels    []content.Level
 	Aptitudes []content.Aptitude
+	Animals   []content.Animal
+	Diseases  []content.Disease
 }
 
 const guessSlot = "outil"
@@ -49,6 +51,13 @@ func Extract(dir string) (*Bundle, *Log, error) {
 	if b.Aptitudes, err = aptitudes(dir, log); err != nil {
 		return nil, nil, err
 	}
+	if b.Animals, err = animals(dir, log); err != nil {
+		return nil, nil, err
+	}
+	if b.Diseases, err = diseases(dir, log); err != nil {
+		return nil, nil, err
+	}
+	reconcileAnimalsAndDiseases(b, log)
 
 	for _, id := range sortedKeys(mapMarine) {
 		log.Add("Corrections", "%s : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — %s", id, mapMarine[id])
@@ -94,4 +103,70 @@ func Extract(dir string) (*Bundle, *Log, error) {
 	}
 	sort.Slice(b.Levels, func(i, j int) bool { return b.Levels[i].N < b.Levels[j].N })
 	return b, log, nil
+}
+
+// reconcileAnimalsAndDiseases drops references the content cannot resolve:
+// terrain animals without a sheet, loot that is neither a resource nor an
+// item, remedies that are not items and cured diseases that do not exist.
+func reconcileAnimalsAndDiseases(b *Bundle, log *Log) {
+	known := map[string]bool{}
+	for _, r := range b.Resources {
+		known[r.ID] = true
+	}
+	for _, it := range b.Items {
+		known[it.ID] = true
+	}
+	animals := map[string]bool{}
+	for i, a := range b.Animals {
+		animals[a.ID] = true
+		for _, k := range sortedKeys(a.Loot) {
+			if !known[k] {
+				log.Add("Animaux", "%s : butin %s %d ignoré (ni ressource ni objet)", a.ID, k, a.Loot[k])
+				delete(b.Animals[i].Loot, k)
+			}
+		}
+	}
+	dropped := map[string][]string{}
+	for i, t := range b.Terrains {
+		kept := []string{}
+		for _, a := range t.Animals {
+			if animals[a] {
+				kept = append(kept, a)
+			} else {
+				dropped[a] = append(dropped[a], t.ID)
+			}
+		}
+		b.Terrains[i].Animals = kept
+	}
+	for _, a := range sortedKeys(dropped) {
+		log.Add("Animaux de terrain retirés (sans fiche dans Animaux.wiki)", "%s (%s)", a, strings.Join(dropped[a], ", "))
+	}
+	diseases := map[string]bool{}
+	for i, d := range b.Diseases {
+		diseases[d.ID] = true
+		kept := []string{}
+		for _, r := range d.Remedies {
+			if known[r] {
+				kept = append(kept, r)
+			} else {
+				log.Add("Maladies", "%s : remède %s ignoré (objet non modélisé)", d.ID, r)
+			}
+		}
+		b.Diseases[i].Remedies = kept
+	}
+	for i, it := range b.Items {
+		if it.Use == nil || len(it.Use.Cures) == 0 {
+			continue
+		}
+		u := *it.Use
+		u.Cures = nil
+		for _, d := range it.Use.Cures {
+			if diseases[d] {
+				u.Cures = append(u.Cures, d)
+			} else {
+				log.Add(topicItems, "%s : soigne %s, maladie inconnue ; ignoré", it.ID, d)
+			}
+		}
+		b.Items[i].Use = &u
+	}
 }

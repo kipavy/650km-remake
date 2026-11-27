@@ -31,7 +31,13 @@ var itemPages = []itemPage{
 	{"Bidouilles mécaniques", "bidouille"},
 	{"Matières premières", "bidouille"},
 	{"Pièges", "tool"},
+	{"Artefacts de caractéristiques", artefact},
+	{"Artefacts de santé", artefact},
+	{"Artefacts de ressource", artefact},
 }
+
+// artefact pages only contribute items that have a modelled use.
+const artefact = "artefact"
 
 var (
 	levelRe    = regexp.MustCompile(`(?i)niveau\s*(\d+)`)
@@ -56,6 +62,8 @@ type rawItem struct {
 	BookRef  string // book name as written on the wiki
 	BookCell string // full unlock cell, for logging conditions we cannot model
 	Count    int
+	AmmoRef  []string // candidate names of the ammunition
+	RawUse   *rawUse
 }
 
 // ItemsAndRecipes extracts books, camp equipment, clothes, weapons, shields,
@@ -100,7 +108,14 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 	raws = append(raws, clothes(src)...)
 
 	recipeFrom := map[string]rawItem{}
+	kept := map[string]rawItem{}
 	for _, r := range raws {
+		if r.Category == artefact && r.RawUse == nil {
+			if _, dup := items[r.ID]; !dup {
+				log.Add("Non modélisé", "artefact %s (%s) ignoré : effet non modélisé", r.ID, r.Page)
+			}
+			continue
+		}
 		if isResource[r.ID] {
 			log.Add(topicItems, "%s (%s) est déjà une ressource ; pas d'objet créé", r.ID, r.Page)
 			continue
@@ -112,6 +127,7 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 		} else {
 			items[r.ID] = r.Item
 			byImage[r.Image] = r.ID
+			kept[r.ID] = r
 		}
 		if _, has := recipeFrom[r.ID]; !has || len(recipeFrom[r.ID].Needs) == 0 {
 			recipeFrom[r.ID] = r
@@ -134,6 +150,9 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 			}
 		}
 		return ""
+	}
+	for _, id := range sortedKeys(kept) {
+		items[id] = resolveItemRefs(kept[id], items[id], resolve, isResource, log)
 	}
 	pageRecipes := map[string]content.Recipe{}
 	for _, id := range sortedKeys(recipeFrom) {
@@ -292,8 +311,12 @@ func rowItems(p itemPage, src string) []rawItem {
 			if !ok {
 				bookCol = -1
 			}
+			ammoCol, ok := col["munitions"]
+			if !ok {
+				ammoCol = -1
+			}
 			for _, row := range table[1:] {
-				it, ok := rowItem(p, s, row, needCol, bookCol)
+				it, ok := rowItem(p, s, row, needCol, bookCol, ammoCol)
 				if ok {
 					out = append(out, it)
 				}
@@ -303,7 +326,7 @@ func rowItems(p itemPage, src string) []rawItem {
 	return out
 }
 
-func rowItem(p itemPage, s section, row []string, needCol, bookCol int) (rawItem, bool) {
+func rowItem(p itemPage, s section, row []string, needCol, bookCol, ammoCol int) (rawItem, bool) {
 	all := strings.Join(row, "\n")
 	m := itemNameRe.FindStringSubmatch(all)
 	if m == nil {
@@ -324,12 +347,27 @@ func rowItem(p itemPage, s section, row []string, needCol, bookCol int) (rawItem
 		case bookCol:
 			it.BookCell = c
 			it.BookRef = bookRef(c)
+		case ammoCol:
+			if refs := fileLinkRe.FindAllString(c, -1); len(refs) > 0 {
+				it.AmmoRef = refNames(refs[0])
+			}
 		default:
 			rest = append(rest, c)
 		}
 	}
-	if d := durabilityRe.FindStringSubmatch(strings.Join(rest, "\n")); d != nil {
+	effect := strings.Join(rest, "\n")
+	if d := durabilityRe.FindStringSubmatch(effect); d != nil {
 		it.Durability = atoi(d[1])
+	}
+	itemStats(&it.Item, effect)
+	if p.Category == "bidouille" || p.Category == artefact {
+		it.RawUse = itemUse(effect)
+	}
+	if p.Category == "weapon" && s.Title != "Munitions" && (s.under("Armes à deux mains") || s.under("Armes à munition")) {
+		it.TwoHanded = true
+	}
+	if p.Category == artefact {
+		it.Needs = nil
 	}
 	if l := lotRe.FindStringSubmatch(all); l != nil {
 		it.Count = atoi(l[1])
@@ -382,6 +420,7 @@ func clothes(src string) []rawItem {
 				if d := durabilityRe.FindStringSubmatch(cellAt(rows["effet"], j)); d != nil {
 					it.Durability = atoi(d[1])
 				}
+				itemStats(&it.Item, cellAt(rows["effet"], j))
 				it.Needs = ingredients(cellAt(rows["fabrication"], j))
 				out = append(out, it)
 			}

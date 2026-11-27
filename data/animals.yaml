@@ -1,0 +1,635 @@
+- id: aigle
+  name: Aigle
+  image: Aigle.gif
+  level: 2
+  attack_min: 7
+  attack_max: 22
+  life_min: 5
+  life_max: 15
+  loot:
+    viande: 2
+  ap: 0
+  marine: false
+  source: wiki
+- id: araignee_matoutou
+  name: Araignée Matoutou
+  image: Araignée_Matoutou.gif
+  level: 1
+  attack_min: 5
+  attack_max: 14
+  life_min: 10
+  life_max: 30
+  loot:
+    viande: 1
+  ap: 0
+  marine: false
+  source: wiki
+- id: belette
+  name: Belette
+  image: Belette.gif
+  level: 1
+  attack_min: 0
+  attack_max: 1
+  life_min: 7
+  life_max: 22
+  loot:
+    viande: 1
+  ap: 0
+  marine: false
+  source: wiki
+- id: belier
+  name: Bélier
+  image: Bélier.gif
+  level: 5
+  attack_min: 7
+  attack_max: 22
+  life_min: 7
+  life_max: 22
+  loot:
+    os: 2
+    viande: 7
+  ap: 0
+  marine: false
+  source: wiki
+- id: belouga
+  name: Bélouga
+  image: Bélouga.gif
+  level: 11
+  attack_min: 5
+  attack_max: 15
+  life_min: 25
+  life_max: 75
+  loot:
+    poisson: 10
+  ap: 0
+  marine: true
+  source: wiki
+- id: calamar_geant
+  name: Calamar Géant
+  image: Calamar_Géant.gif
+  level: 50
+  attack_min: 30
+  attack_max: 90
+  life_min: 60
+  life_max: 180
+  loot:
+    poisson: 50
+    viande: 50
+  ap: 50
+  marine: true
+  source: wiki
+- id: castor
+  name: Castor
+  image: Castor.gif
+  level: 1
+  attack_min: 1
+  attack_max: 3
+  life_min: 7
+  life_max: 22
+  loot:
+    viande: 2
+  ap: 0
+  marine: false
+  source: wiki
+- id: cerf
+  name: Cerf
+  image: Cerf.gif
+  level: 20
+  attack_min: 10
+  attack_max: 30
+  life_min: 40
+  life_max: 120
+  loot:
+    os: 10
+    viande: 50
+  ap: 0
+  marine: false
+  source: wiki
+- id: chevre
+  name: Chèvre
+  image: Chèvre.gif
+  level: 5
+  attack_min: 10
+  attack_max: 30
+  life_min: 40
+  life_max: 120
+  loot:
+    os: 2
+    viande: 7
+  ap: 0
+  marine: false
+  source: wiki
+- id: chien_sauvage
+  name: Chien Sauvage
+  image: Chien_Sauvage.gif
+  level: 10
+  attack_min: 10
+  attack_max: 30
+  life_min: 7
+  life_max: 22
+  loot:
+    viande: 5
+  ap: 0
+  marine: false
+  source: wiki
+- id: cochon_sauvage
+  name: Cochon Sauvage
+  image: Cochon_Sauvage.gif
+  level: 10
+  attack_min: 7
+  attack_max: 22
+  life_min: 10
+  life_max: 30
+  loot:
+    os: 5
+    viande: 10
+  ap: 0
+  marine: false
+  source: wiki
+- id: crabe
+  name: Crabe
+  image: Crabe.gif
+  level: 1
+  attack_min: 1
+  attack_max: 3
+  life_min: 3
+  life_max: 7
+  loot:
+    coquillage: 5
+  ap: 0
+  marine: false
+  source: wiki
+- id: crocodile
+  name: Crocodile
+  image: Crocodile.gif
+  level: 45
+  attack_min: 25
+  attack_max: 75
+  life_min: 40
+  life_max: 120
+  loot:
+    viande: 20
+  ap: 5
+  marine: false
+  source: wiki
+- id: epaulard
+  name: Épaulard
+  image: Épaulard.gif
+  level: 30
+  attack_min: 15
+  attack_max: 45
+  life_min: 30
+  life_max: 90
+  loot:
+    poisson: 15
+  ap: 2
+  marine: true
+  source: wiki
+- id: espadon
+  name: Espadon
+  image: Espadon.gif
+  level: 15
+  attack_min: 15
+  attack_max: 45
+  life_min: 15
+  life_max: 45
+  loot:
+    poisson: 15
+  ap: 2
+  marine: true
+  source: wiki
+- id: fourmilier
+  name: Fourmilier
+  image: Fourmilier.gif
+  level: 11
+  attack_min: 0
+  attack_max: 2
+  life_min: 25
+  life_max: 75
+  loot:
+    viande: 7
+  ap: 5
+  marine: false
+  source: wiki
+- id: fugu
+  name: Fugu
+  image: Fugu.gif
+  level: 1
+  attack_min: 7
+  attack_max: 22
+  life_min: 12
+  life_max: 37
+  loot:
+    poisson: 5
+  ap: 5
+  marine: true
+  source: wiki
+- id: grizzly
+  name: Grizzly
+  image: Grizzly.gif
+  level: 50
+  attack_min: 40
+  attack_max: 120
+  life_min: 45
+  life_max: 135
+  loot:
+    os: 20
+    piece_de_cuir: 2
+    viande: 40
+  ap: 30
+  marine: false
+  source: wiki
+- id: lapin
+  name: Lapin
+  image: Lapin.gif
+  level: 1
+  attack_min: 0
+  attack_max: 1
+  life_min: 5
+  life_max: 15
+  loot:
+    viande: 5
+  ap: 0
+  marine: false
+  source: wiki
+- id: lievre
+  name: Lièvre
+  image: Lièvre.gif
+  level: 1
+  attack_min: 0
+  attack_max: 1
+  life_min: 5
+  life_max: 15
+  loot:
+    viande: 2
+  ap: 0
+  marine: false
+  source: wiki
+- id: lion
+  name: Lion
+  image: Lion.gif
+  level: 30
+  attack_min: 20
+  attack_max: 60
+  life_min: 25
+  life_max: 75
+  loot:
+    os: 7
+    viande: 20
+  ap: 15
+  marine: false
+  source: wiki
+- id: loup
+  name: Loup
+  image: Loup.gif
+  level: 25
+  attack_min: 15
+  attack_max: 45
+  life_min: 25
+  life_max: 75
+  loot:
+    os: 3
+    viande: 15
+  ap: 10
+  marine: false
+  source: wiki
+- id: lynx
+  name: Lynx
+  image: Lynx.gif
+  level: 25
+  attack_min: 15
+  attack_max: 45
+  life_min: 15
+  life_max: 45
+  loot:
+    viande: 10
+  ap: 10
+  marine: false
+  source: wiki
+- id: moustique_tigre
+  name: Moustique Tigre
+  image: Moustique_Tigre.gif
+  level: 1
+  attack_min: 2
+  attack_max: 7
+  life_min: 5
+  life_max: 15
+  loot: {}
+  ap: 0
+  marine: false
+  source: wiki
+- id: narval
+  name: Narval
+  image: Narval.gif
+  level: 15
+  attack_min: 7
+  attack_max: 22
+  life_min: 12
+  life_max: 37
+  loot:
+    poisson: 5
+    viande: 1
+  ap: 0
+  marine: true
+  source: wiki
+- id: nasique
+  name: Nasique
+  image: Nasique.gif
+  level: 5
+  attack_min: 5
+  attack_max: 15
+  life_min: 10
+  life_max: 30
+  loot:
+    os: 10
+    viande: 10
+  ap: 0
+  marine: false
+  source: wiki
+- id: oie
+  name: Oie
+  image: Oie.gif
+  level: 1
+  attack_min: 1
+  attack_max: 4
+  life_min: 5
+  life_max: 15
+  loot:
+    viande: 2
+  ap: 0
+  marine: false
+  source: wiki
+- id: ours_blanc
+  name: Ours Blanc
+  image: Ours_Blanc.gif
+  level: 30
+  attack_min: 30
+  attack_max: 90
+  life_min: 60
+  life_max: 120
+  loot:
+    fourrure_d_ours_blanc: 4
+    graisse_animale: 5
+    os: 25
+    viande: 30
+  ap: 40
+  marine: false
+  source: wiki
+- id: ours_brun
+  name: Ours Brun
+  image: Ours_Brun.gif
+  level: 40
+  attack_min: 35
+  attack_max: 105
+  life_min: 40
+  life_max: 120
+  loot:
+    os: 10
+    viande: 50
+  ap: 10
+  marine: false
+  source: wiki
+- id: panthere_noire
+  name: Panthère Noire
+  image: Panthère_Noire.gif
+  level: 50
+  attack_min: 20
+  attack_max: 60
+  life_min: 40
+  life_max: 120
+  loot:
+    os: 10
+    viande: 30
+  ap: 20
+  marine: false
+  source: wiki
+- id: pelican
+  name: Pélican
+  image: Pélican.gif
+  level: 1
+  attack_min: 5
+  attack_max: 15
+  life_min: 5
+  life_max: 15
+  loot:
+    viande: 5
+  ap: 0
+  marine: false
+  source: wiki
+- id: petite_araignee
+  name: Petite Araignée
+  image: Petite_Araignée.gif
+  level: 1
+  attack_min: 12
+  attack_max: 37
+  life_min: 2
+  life_max: 7
+  loot:
+    viande: 1
+  ap: 1
+  marine: false
+  source: wiki
+- id: pigeon
+  name: Pigeon
+  image: Pigeon.gif
+  level: 1
+  attack_min: 0
+  attack_max: 1
+  life_min: 5
+  life_max: 15
+  loot:
+    viande: 1
+  ap: 0
+  marine: false
+  source: wiki
+- id: poisson_torpille
+  name: Poisson Torpille
+  image: Poisson_Torpille.gif
+  level: 20
+  attack_min: 25
+  attack_max: 75
+  life_min: 10
+  life_max: 30
+  loot:
+    poisson: 8
+  ap: 5
+  marine: true
+  source: wiki
+- id: python
+  name: Python
+  image: Python.gif
+  level: 25
+  attack_min: 15
+  attack_max: 45
+  life_min: 20
+  life_max: 60
+  loot:
+    viande: 10
+  ap: 2
+  marine: false
+  source: wiki
+- id: renard
+  name: Renard
+  image: Renard.gif
+  level: 10
+  attack_min: 10
+  attack_max: 30
+  life_min: 10
+  life_max: 30
+  loot:
+    os: 1
+    viande: 10
+  ap: 5
+  marine: false
+  source: wiki
+- id: renard_argente
+  name: Renard Argenté
+  image: Renard_Argenté.gif
+  level: 20
+  attack_min: 10
+  attack_max: 30
+  life_min: 60
+  life_max: 120
+  loot:
+    peau_argentee: 10
+    viande: 2
+  ap: 40
+  marine: false
+  source: wiki
+- id: requin_bleu
+  name: Requin Bleu
+  image: Requin_Bleu.gif
+  level: 40
+  attack_min: 35
+  attack_max: 105
+  life_min: 40
+  life_max: 120
+  loot:
+    poisson: 50
+    viande: 10
+  ap: 15
+  marine: true
+  source: wiki
+- id: requin_marteau
+  name: Requin Marteau
+  image: Requin_Marteau.gif
+  level: 30
+  attack_min: 30
+  attack_max: 90
+  life_min: 35
+  life_max: 105
+  loot:
+    poisson: 30
+    viande: 5
+  ap: 5
+  marine: true
+  source: wiki
+- id: requin_scie
+  name: Requin Scie
+  image: Requin_Scie.gif
+  level: 25
+  attack_min: 25
+  attack_max: 75
+  life_min: 30
+  life_max: 90
+  loot:
+    poisson: 20
+  ap: 15
+  marine: true
+  source: wiki
+- id: serpent_naja
+  name: Serpent Naja
+  image: Serpent_Naja.gif
+  level: 20
+  attack_min: 15
+  attack_max: 45
+  life_min: 10
+  life_max: 30
+  loot:
+    viande: 2
+  ap: 2
+  marine: false
+  source: wiki
+- id: tatou
+  name: Tatou
+  image: Tatou.gif
+  level: 50
+  attack_min: 2
+  attack_max: 7
+  life_min: 60
+  life_max: 180
+  loot:
+    os: 5
+    viande: 40
+  ap: 10
+  marine: false
+  source: wiki
+- id: tatou_argente
+  name: Tatou Argenté
+  image: Tatou_Argenté.gif
+  level: 50
+  attack_min: 2
+  attack_max: 7
+  life_min: 90
+  life_max: 270
+  loot:
+    os: 15
+    peau_argentee: 3
+    viande: 60
+  ap: 30
+  marine: false
+  source: wiki
+- id: termites_carnivores
+  name: Termites Carnivores
+  image: Termites_Carnivores.gif
+  level: 15
+  attack_min: 20
+  attack_max: 60
+  life_min: 5
+  life_max: 15
+  loot:
+    viande: 1
+  ap: 5
+  marine: false
+  source: wiki
+- id: thon
+  name: Thon
+  image: Thon.gif
+  level: 1
+  attack_min: 2
+  attack_max: 7
+  life_min: 10
+  life_max: 30
+  loot:
+    poisson: 5
+  ap: 0
+  marine: true
+  source: wiki
+- id: tigre
+  name: Tigre
+  image: Tigre.gif
+  level: 40
+  attack_min: 35
+  attack_max: 105
+  life_min: 50
+  life_max: 150
+  loot:
+    os: 10
+    viande: 40
+  ap: 30
+  marine: false
+  source: wiki
+- id: varan_venimeux
+  name: Varan Venimeux
+  image: Varan_Venimeux.gif
+  level: 20
+  attack_min: 15
+  attack_max: 45
+  life_min: 12
+  life_max: 37
+  loot:
+    os: 4
+    viande: 7
+  ap: 2
+  marine: false
+  source: wiki

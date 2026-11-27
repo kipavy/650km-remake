@@ -37,13 +37,11 @@ func aptitudes(dir string, log *Log) ([]content.Aptitude, error) {
 			log.Add("Aptitudes", "%s : %d paliers illustrés au lieu de %d", a.ID, n, aptitudeMax)
 		}
 		if i := strings.Index(s.Body, "Se débloque avec"); i >= 0 {
-			pre := prereqRe.FindAllStringSubmatch(s.Body[i:], -1)
-			for k, m := range pre {
-				if k == 0 {
-					a.RequiresAptitude, a.RequiresPoints = ID(m[1]), atoi(m[2])
-					continue
+			for _, m := range prereqRe.FindAllStringSubmatch(s.Body[i:], -1) {
+				if a.Requires == nil {
+					a.Requires = map[string]int{}
 				}
-				log.Add("Aptitudes", "%s : prérequis supplémentaire %s %s non modélisable (un seul prérequis)", a.ID, ID(m[1]), m[2])
+				a.Requires[ID(m[1])] = atoi(m[2])
 			}
 		}
 		out = append(out, a)

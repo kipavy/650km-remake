@@ -212,3 +212,79 @@ func TestValidateMapGrid(t *testing.T) {
 		mustContain(t, c.Validate(), "islands/test.yaml", tc.want)
 	}
 }
+
+func TestLoadMiniPlan2(t *testing.T) {
+	c := loadMini(t)
+	a := c.Animals["crabe"]
+	if a.Level != 1 || a.AttackMax != 3 || a.LifeMax != 15 || a.Loot["feuille"] != 1 || a.Source != "wiki" {
+		t.Errorf("crabe = %+v", a)
+	}
+	d := c.Diseases["diarrhee"]
+	if d.Severity != 1 || d.PerHour[Sante] != -0.5 || d.DurationHours != 20 || len(d.Remedies) != 1 {
+		t.Errorf("diarrhee = %+v", d)
+	}
+	f := c.Items["fronde"]
+	if f.Attack != 5 || f.Hunt != 1 || !f.TwoHanded || f.Ammo != "bois" || f.Use != nil {
+		t.Errorf("fronde = %+v", f)
+	}
+	u := c.Items["remede"].Use
+	if u == nil || u.Vital[Sante] != 5 || u.Cures[0] != "diarrhee" || u.ReduceDiseaseHours != 10 || u.Gather["bois"] != 0.1 || u.DurationHours != 120 {
+		t.Errorf("remede use = %+v", u)
+	}
+	if c.Aptitudes["architecture"].Requires["construction"] != 15 {
+		t.Errorf("architecture = %+v", c.Aptitudes["architecture"])
+	}
+	if c.Actions["ramasser_des_feuilles"].Disease != 0.05 {
+		t.Errorf("disease chance = %v", c.Actions["ramasser_des_feuilles"].Disease)
+	}
+}
+
+func TestValidateUnknownAnimalInTerrain(t *testing.T) {
+	c := loadMini(t)
+	tr := c.Terrains["plage"]
+	tr.Animals = []string{"crabe", "dahu"}
+	c.Terrains["plage"] = tr
+	mustContain(t, c.Validate(), `terrains.yaml: plage: unknown animal "dahu"`)
+}
+
+func TestValidateUnknownDiseaseInRemedy(t *testing.T) {
+	c := loadMini(t)
+	it := c.Items["remede"]
+	it.Use = &ItemUse{Cures: []string{"peste"}}
+	c.Items["remede"] = it
+	mustContain(t, c.Validate(), `items.yaml: remede: cures unknown disease "peste"`)
+}
+
+func TestValidateUnknownPrerequisite(t *testing.T) {
+	c := loadMini(t)
+	a := c.Aptitudes["architecture"]
+	a.Requires = map[string]int{"construction": 15, "magie": 5}
+	c.Aptitudes["architecture"] = a
+	mustContain(t, c.Validate(), `aptitudes.yaml: architecture: requires unknown aptitude "magie"`)
+}
+
+func TestValidatePlan2Rules(t *testing.T) {
+	c := loadMini(t)
+	an := c.Animals["crabe"]
+	an.AttackMin, an.LifeMin = 9, 99
+	an.Loot = map[string]int{"licorne": 1}
+	c.Animals["crabe"] = an
+	d := c.Diseases["diarrhee"]
+	d.Severity = 5
+	d.PerHour = map[Vital]float64{"moral": -1}
+	d.Remedies = []string{"potion"}
+	c.Diseases["diarrhee"] = d
+	it := c.Items["fronde"]
+	it.Ammo = "caillou"
+	it.Use = &ItemUse{Vital: map[Vital]int{"moral": 5}, Gather: map[string]float64{"or": 0.1}}
+	c.Items["fronde"] = it
+	a := c.Actions["ramasser_des_feuilles"]
+	a.Quantity = "enorme"
+	a.Disease = 1.5
+	c.Actions[a.ID] = a
+	mustContain(t, c.Validate(),
+		"animals.yaml: crabe: attack_min", "life_min", `loot unknown item or resource "licorne"`,
+		"diseases.yaml: diarrhee: severity 5", `unknown vital "moral"`, `remedy unknown item "potion"`,
+		`ammo unknown item or resource "caillou"`, `gather unknown resource "or"`,
+		`invalid quantity "enorme"`, "disease chance 1.5")
+}

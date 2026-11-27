@@ -10,7 +10,8 @@ var (
 	validSources    = map[string]bool{"retro": true, "wiki": true, "forum": true, "guess": true}
 	validVitals     = map[Vital]bool{Faim: true, Soif: true, Hygiene: true, Sante: true, Energie: true}
 	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true}
-	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true}
+	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true}
+	validQuantity   = map[string]bool{"": true, "normal": true, "high": true, "small": true}
 	validObjective  = map[string]bool{"own_camp": true, "own_item": true, "own_resource": true, "equipped": true}
 )
 
@@ -32,12 +33,12 @@ func (v *validator) source(file, id, src string) {
 func (v *validator) isResource(id string) bool { _, ok := v.c.Resources[id]; return ok }
 func (v *validator) isItem(id string) bool     { _, ok := v.c.Items[id]; return ok }
 
-func sortedKeys[T any](m map[string]T) []string {
-	keys := make([]string, 0, len(m))
+func sortedKeys[K ~string, T any](m map[K]T) []K {
+	keys := make([]K, 0, len(m))
 	for k := range m {
 		keys = append(keys, k)
 	}
-	sort.Strings(keys)
+	sort.Slice(keys, func(i, j int) bool { return keys[i] < keys[j] })
 	return keys
 }
 
@@ -62,6 +63,11 @@ func (c *Content) Validate() error {
 		for _, a := range t.Actions {
 			if _, ok := c.Actions[a]; !ok {
 				v.add("terrains.yaml", id, "unknown action %q", a)
+			}
+		}
+		for _, a := range t.Animals {
+			if _, ok := c.Animals[a]; !ok {
+				v.add("terrains.yaml", id, "unknown animal %q", a)
 			}
 		}
 	}
@@ -126,6 +132,15 @@ func (c *Content) Validate() error {
 		if a.Vital != "" && !validVitals[a.Vital] {
 			v.add("actions.yaml", id, "unknown vital %q", a.Vital)
 		}
+		if !validQuantity[a.Quantity] {
+			v.add("actions.yaml", id, "invalid quantity %q (want normal, high or small)", a.Quantity)
+		}
+		if a.Disease < 0 || a.Disease > 1 {
+			v.add("actions.yaml", id, "disease chance %v out of range 0..1", a.Disease)
+		}
+		if a.GainPerLevel < 0 {
+			v.add("actions.yaml", id, "negative gain_per_level %d", a.GainPerLevel)
+		}
 	}
 
 	for _, id := range sortedKeys(c.Items) {
@@ -133,6 +148,32 @@ func (c *Content) Validate() error {
 		v.source("items.yaml", id, i.Source)
 		if !validCategory[i.Category] {
 			v.add("items.yaml", id, "invalid category %q", i.Category)
+		}
+		if i.Ammo != "" && !v.isResource(i.Ammo) && !v.isItem(i.Ammo) {
+			v.add("items.yaml", id, "ammo unknown item or resource %q", i.Ammo)
+		}
+		if u := i.Use; u != nil {
+			for _, vital := range sortedKeys(u.Vital) {
+				if !validVitals[vital] {
+					v.add("items.yaml", id, "unknown vital %q", vital)
+				}
+			}
+			for _, d := range u.Cures {
+				if _, ok := c.Diseases[d]; !ok {
+					v.add("items.yaml", id, "cures unknown disease %q", d)
+				}
+			}
+			for _, r := range sortedKeys(u.Gather) {
+				if !v.isResource(r) {
+					v.add("items.yaml", id, "gather unknown resource %q", r)
+				}
+			}
+			if u.ReduceDiseaseHours < 0 || u.DurationHours < 0 {
+				v.add("items.yaml", id, "negative duration")
+			}
+			if len(u.Gather) > 0 && u.DurationHours == 0 {
+				v.add("items.yaml", id, "gather bonus without duration_hours")
+			}
 		}
 	}
 
@@ -175,9 +216,52 @@ func (c *Content) Validate() error {
 	for _, id := range sortedKeys(c.Aptitudes) {
 		a := c.Aptitudes[id]
 		v.source("aptitudes.yaml", id, a.Source)
-		if a.RequiresAptitude != "" {
-			if _, ok := c.Aptitudes[a.RequiresAptitude]; !ok {
-				v.add("aptitudes.yaml", id, "requires unknown aptitude %q", a.RequiresAptitude)
+		for _, r := range sortedKeys(a.Requires) {
+			if _, ok := c.Aptitudes[r]; !ok {
+				v.add("aptitudes.yaml", id, "requires unknown aptitude %q", r)
+			}
+			if a.Requires[r] < 1 {
+				v.add("aptitudes.yaml", id, "requires %d points in %q", a.Requires[r], r)
+			}
+		}
+	}
+
+	for _, id := range sortedKeys(c.Animals) {
+		a := c.Animals[id]
+		v.source("animals.yaml", id, a.Source)
+		if a.AttackMin < 0 || a.AttackMin > a.AttackMax {
+			v.add("animals.yaml", id, "attack_min %d out of range 0..attack_max %d", a.AttackMin, a.AttackMax)
+		}
+		if a.LifeMin < 1 || a.LifeMin > a.LifeMax {
+			v.add("animals.yaml", id, "life_min %d out of range 1..life_max %d", a.LifeMin, a.LifeMax)
+		}
+		if a.Level < 0 || a.AP < 0 {
+			v.add("animals.yaml", id, "negative level or ap")
+		}
+		for _, k := range sortedKeys(a.Loot) {
+			if !v.isResource(k) && !v.isItem(k) {
+				v.add("animals.yaml", id, "loot unknown item or resource %q", k)
+			}
+		}
+	}
+
+	for _, id := range sortedKeys(c.Diseases) {
+		d := c.Diseases[id]
+		v.source("diseases.yaml", id, d.Source)
+		if d.Severity < 1 || d.Severity > 4 {
+			v.add("diseases.yaml", id, "severity %d out of range 1..4", d.Severity)
+		}
+		if d.DurationHours < 1 {
+			v.add("diseases.yaml", id, "duration_hours %d must be positive", d.DurationHours)
+		}
+		for _, vital := range sortedKeys(d.PerHour) {
+			if !validVitals[vital] {
+				v.add("diseases.yaml", id, "unknown vital %q", vital)
+			}
+		}
+		for _, r := range d.Remedies {
+			if !v.isItem(r) {
+				v.add("diseases.yaml", id, "remedy unknown item %q", r)
 			}
 		}
 	}

@@ -1,6 +1,9 @@
 package game
 
 import (
+	"fmt"
+	"sort"
+	"strings"
 	"time"
 
 	"km650/internal/config"
@@ -94,8 +97,15 @@ func allocate(s *State, c *content.Content, apt string, pts int) error {
 		return refuse("Vous n'avez pas assez de points d'aptitude.")
 	case s.Aptitudes[apt]+pts > a.Max:
 		return refuse("Cette aptitude ne peut pas dépasser %d.", a.Max)
-	case a.RequiresAptitude != "" && s.Aptitudes[a.RequiresAptitude] < a.RequiresPoints:
-		return refuse("Prérequis manquant : %d points en %s.", a.RequiresPoints, aptitudeName(c, a.RequiresAptitude))
+	}
+	var missing []string
+	for _, p := range Prerequisites(c, apt) {
+		if s.Aptitudes[p.ID] < p.Points {
+			missing = append(missing, p.String())
+		}
+	}
+	if len(missing) > 0 {
+		return refuse("Prérequis manquant : %s.", strings.Join(missing, ", "))
 	}
 	if s.Aptitudes == nil {
 		s.Aptitudes = map[string]int{}
@@ -110,4 +120,27 @@ func aptitudeName(c *content.Content, id string) string {
 		return a.Name
 	}
 	return id
+}
+
+// Prereq is one prerequisite of an aptitude: Points in aptitude ID.
+type Prereq struct {
+	ID, Name string
+	Points   int
+}
+
+func (p Prereq) String() string { return fmt.Sprintf("%d points en %s", p.Points, p.Name) }
+
+// Prerequisites lists every prerequisite of apt, sorted by name; all are required.
+func Prerequisites(c *content.Content, apt string) []Prereq {
+	var out []Prereq
+	for id, pts := range c.Aptitudes[apt].Requires {
+		out = append(out, Prereq{ID: id, Name: aptitudeName(c, id), Points: pts})
+	}
+	sort.Slice(out, func(i, j int) bool {
+		if out[i].Name != out[j].Name {
+			return out[i].Name < out[j].Name
+		}
+		return out[i].ID < out[j].ID
+	})
+	return out
 }

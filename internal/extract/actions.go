@@ -20,7 +20,7 @@ var (
 	fileLinkRe   = regexp.MustCompile(`\[\[(?:Image|Fichier|File):[^\]]*\]\]`)
 	templateRe   = regexp.MustCompile(`\{\{[^{}]*\}\}`)
 	vitalRangeRe = regexp.MustCompile(`\+(\d+)%\s*à\s*\+(\d+)%`)
-	quantities   = map[string]string{"normale": "normal", "haute": "high", "petite": "normal", "change": "normal"}
+	quantities   = map[string]string{"normale": "normal", "haute": "high", "petite": "small", "change": "normal"}
 	// fishing proper (tools, fish farm) is not modelled yet
 	skippedActions = map[string]string{
 		"pecher":                          "pêche (canne, lancé, harpon) non modélisée",
@@ -114,9 +114,6 @@ func actionTable(table [][]string, isResource map[string]bool, log *Log) []conte
 			q := ID(wikitext.PlainText(qty))
 			a.Quantity = quantities[q]
 			switch q {
-			case "petite":
-				a.Source = "guess"
-				log.Add("Valeurs devinées", "%s : quantité « Petite » notée normal (guess ; le modèle ne connaît que normal et high)", a.ID)
 			case "change":
 				a.Source = "guess"
 				log.Add("Valeurs devinées", "%s : quantité « Change » notée normal (guess)", a.ID)
@@ -138,13 +135,43 @@ func actionTable(table [][]string, isResource map[string]bool, log *Log) []conte
 			a.CampOnly, a.Source = true, "guess"
 			log.Add("Valeurs devinées", "recolter_son_champ : camp_only déduit du jardin requis (guess)")
 		}
-		if strings.Contains(notes, "Risque de maladie") {
-			log.Add("Non modélisé", "%s : « Risque de maladie » ignoré (maladies au plan 2)", a.ID)
+		if why, ok := noDisease[a.ID]; ok {
+			log.Add("Corrections", "%s : pas de risque de maladie malgré la note du wiki — %s", a.ID, why)
+		} else if strings.Contains(notes, "Risque de maladie") || extraDisease[a.ID] != "" {
+			a.Disease, a.Source = diseaseChance, "guess"
+			log.Add("Valeurs devinées", "%s : risque de maladie de base %v (guess, recherche §4)", a.ID, diseaseChance)
+		}
+		if campDaily[a.ID] {
+			a.OncePerDay = true
+			if a.Vital != "" {
+				a.GainPerLevel = campGainPerLevel
+			}
 		}
 		out = append(out, a)
 	}
 	return out
 }
+
+// diseaseChance is the base chance of catching a disease on a risky action
+// (guess, docs/research/2026-11-27-mecaniques.md §4).
+const diseaseChance = 0.05
+
+// campGainPerLevel: each level of a camp shower or water collector gives +5 %
+// (Équipement du campement.wiki, forum:41602).
+const campGainPerLevel = 5
+
+// extraDisease lists risky actions that Actions.wiki does not flag.
+var extraDisease = map[string]string{
+	"recolter_des_champignons": "Maladies.wiki : « Ramasser des champignons » est une des principales causes",
+}
+
+// noDisease lists actions flagged risky by Actions.wiki that the research keeps safe.
+var noDisease = map[string]string{
+	"boire_de_l_eau_salee": "le Grimoire (forum:46409) n'en signale pas, recherche §4 : eau salée 0",
+}
+
+// campDaily lists the camp actions usable once per day (forum:41602).
+var campDaily = map[string]bool{"boire_de_l_eau": true, "prendre_une_douche": true, "recolter_son_champ": true}
 
 func cellAt(row []string, i int) string {
 	if i < len(row) {
