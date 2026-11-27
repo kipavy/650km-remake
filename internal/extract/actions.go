@@ -31,7 +31,7 @@ var (
 )
 
 // Actions extracts the gathering and vital-care actions of Actions.wiki plus
-// moving, installing the camp and napping (Campement.wiki).
+// moving, installing the camp, napping (Campement.wiki) and hunting (Chasse.wiki).
 func Actions(dir string) ([]content.Action, error) {
 	return actions(dir, nil)
 }
@@ -53,6 +53,9 @@ func actions(dir string, log *Log) ([]content.Action, error) {
 		{ID: "se_deplacer", Name: "Se déplacer", Image: "SeDeplacer.jpg", Kind: "move", Energy: moveEnergy, Source: "wiki"},
 		{ID: "installer_son_campement", Name: "Installer son campement", Image: "Installer_son_campement.gif", Kind: "camp_install", Energy: 0, Source: "wiki"},
 		{ID: "faire_une_sieste", Name: "Faire une sieste", Image: "Faire_une_sieste.gif", Kind: "nap", Energy: 0, CampOnly: true, Requires: "hamac", Source: "wiki"},
+		// Chasse.wiki; the marine hunt needs a hast or throwing weapon (checked by the game).
+		{ID: "chasser", Name: "Chasser", Image: "Chasser.gif", Kind: "hunt", Energy: actionEnergy, Source: "wiki"},
+		{ID: "chasser_un_animal_marin", Name: "Chasser un animal marin", Image: "Chasser_un_animal_marin.gif", Kind: "hunt_marine", Energy: actionEnergy, Source: "wiki"},
 	}
 	for _, s := range sections(src) {
 		switch s.Title {

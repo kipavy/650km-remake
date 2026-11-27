@@ -33,6 +33,7 @@ type Input struct {
 type Result struct {
 	Messages []string
 	Found    map[string]int
+	Combat   *Combat // fight sheet, nil without a fight
 }
 
 var dirDelta = map[string][2]int{
@@ -58,6 +59,8 @@ func clone(s State) State {
 	out.Aptitudes = cloneMap(s.Aptitudes)
 	out.DailyDone = cloneMap(s.DailyDone)
 	out.Disease = cloneDisease(s.Disease)
+	out.Kills = cloneMap(s.Kills)
+	out.Wear = cloneMap(s.Wear)
 	if s.Camp != nil {
 		p := *s.Camp
 		out.Camp = &p
@@ -327,7 +330,13 @@ func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Inp
 func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, in Input, now time.Time, res *Result) error {
 	switch act.Kind {
 	case "move":
-		return move(s, c, act, in.Dir, res)
+		if err := move(s, c, act, in.Dir, res); err != nil {
+			return err
+		}
+		moveEncounter(s, c, cfg, r, now, res)
+		return nil
+	case "hunt", "hunt_marine":
+		return huntAction(s, c, cfg, r, act, now, res)
 	case "gather":
 		if err := gather(s, c, cfg, r, act, res); err != nil {
 			return err

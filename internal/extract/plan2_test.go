@@ -226,3 +226,41 @@ func TestCampEquipmentLevels(t *testing.T) {
 		t.Errorf("fronde = level %d grants %q", it.Level, it.Grants)
 	}
 }
+
+// « Chasser » and « Chasser un animal marin » come from Chasse.wiki (5 % like every action,
+// Actions.wiki) and stay on the terrains that list them in Terrains.wiki.
+func TestHuntActions(t *testing.T) {
+	as, err := Actions(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	byID := map[string]content.Action{}
+	for _, a := range as {
+		byID[a.ID] = a
+	}
+	want := map[string]content.Action{
+		"chasser":                 {ID: "chasser", Name: "Chasser", Image: "Chasser.gif", Kind: "hunt", Energy: 5, Source: "wiki"},
+		"chasser_un_animal_marin": {ID: "chasser_un_animal_marin", Name: "Chasser un animal marin", Image: "Chasser_un_animal_marin.gif", Kind: "hunt_marine", Energy: 5, Source: "wiki"},
+	}
+	for id, w := range want {
+		if got := byID[id]; got != w {
+			t.Errorf("%s = %+v\nwant %+v", id, got, w)
+		}
+	}
+	ts, err := Terrains(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, tr := range ts {
+		switch tr.ID {
+		case "plaine":
+			if !contains(tr.Actions, "chasser") {
+				t.Errorf("plaine actions %v lack chasser", tr.Actions)
+			}
+		case "lagon":
+			if !contains(tr.Actions, "chasser_un_animal_marin") {
+				t.Errorf("lagon actions %v lack chasser_un_animal_marin", tr.Actions)
+			}
+		}
+	}
+}

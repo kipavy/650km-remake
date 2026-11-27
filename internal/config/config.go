@@ -26,6 +26,7 @@ type Config struct {
 	StartTea              int
 	ComaWakeVitals        int
 	Disease               DiseaseConfig
+	Hunt                  HuntConfig
 	Location              *time.Location
 	Listen                string
 	DB                    string
@@ -59,6 +60,7 @@ func Default() Config {
 		StartTea:              50,
 		ComaWakeVitals:        50,
 		Disease:               DefaultDisease(),
+		Hunt:                  DefaultHunt(),
 		Location:              loc,
 		Listen:                ":8650",
 		DB:                    "650km.db",
@@ -95,5 +97,34 @@ func DefaultDisease() DiseaseConfig {
 		SeverityWeights:      [4]float64{60, 25, 12, 3},
 		WaterMasteryPerPoint: 0.01,
 		NotRandom:            []string{"poison_leger", "poison_virulent"},
+	}
+}
+
+// HuntConfig holds the hunting and combat settings (research §2); probabilities are guesses.
+type HuntConfig struct {
+	// « Chasser » meets an animal with min(EncounterMax, EncounterBase + Chasse × EncounterPerHunt).
+	EncounterBase    float64
+	EncounterPerHunt float64
+	EncounterMax     float64
+	// A move from MoveAttackMinLevel on meets an animal with MoveBase + Chasse × MovePerHunt.
+	MoveBase           float64
+	MovePerHunt        float64
+	MoveAttackMinLevel int
+	// Rounds is the maximum number of combat rounds (forum:10888).
+	Rounds int
+	// ClothesWearMax: each worn piece loses randint(0, ClothesWearMax) per animal hit (wiki:Chasse).
+	ClothesWearMax int
+}
+
+func DefaultHunt() HuntConfig {
+	return HuntConfig{
+		EncounterBase:      0.05,
+		EncounterPerHunt:   0.004,
+		EncounterMax:       0.9,
+		MoveBase:           0.02,
+		MovePerHunt:        0.001,
+		MoveAttackMinLevel: 11,
+		Rounds:             5,
+		ClothesWearMax:     3,
 	}
 }

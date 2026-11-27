@@ -6,6 +6,7 @@
   marine: false
   camp_allowed: true
   actions:
+    - chasser
     - ramasser_des_feuilles
     - ceuillir_des_fruits
     - couper_des_feuilles
@@ -29,6 +30,7 @@
   camp_allowed: false
   actions:
     - ramasser_des_crustaces
+    - chasser_un_animal_marin
     - boire_de_l_eau_salee
     - se_laver
   animals:
@@ -60,6 +62,7 @@
   camp_allowed: false
   actions:
     - ramasser_des_ossements
+    - chasser
     - boire_de_l_eau_d_un_cactus
   animals:
     - petite_araignee
@@ -73,6 +76,7 @@
   marine: false
   camp_allowed: true
   actions:
+    - chasser
     - ramasser_des_feuilles
     - ceuillir_des_fruits
     - couper_des_feuilles
@@ -100,6 +104,7 @@
     - recolter_des_champignons
     - recueillir_des_racines
     - ramasser_des_pierres
+    - chasser
     - installer_son_campement
   animals:
     - belier
@@ -151,6 +156,7 @@
   marine: false
   camp_allowed: true
   actions:
+    - chasser
     - installer_son_campement
     - boire_de_l_eau_d_un_cactus
   animals:
@@ -166,6 +172,7 @@
   marine: false
   camp_allowed: true
   actions:
+    - chasser
     - installer_son_campement
     - boire_de_l_eau_d_un_cactus
   animals:
@@ -181,6 +188,7 @@
   marine: false
   camp_allowed: false
   actions:
+    - chasser_un_animal_marin
     - recuperer_des_bouts_de_bateau
     - rechercher_du_vieux_tissu_pirate
   animals:
@@ -202,6 +210,7 @@
   marine: false
   camp_allowed: true
   actions:
+    - chasser
     - ramasser_des_feuilles
     - ceuillir_des_fruits
     - ramasser_du_bois
@@ -229,6 +238,7 @@
   marine: false
   camp_allowed: false
   actions:
+    - chasser
     - boire_de_l_eau_fraiche
     - se_baigner_en_eau_vive
   animals:
@@ -247,6 +257,7 @@
   marine: false
   camp_allowed: false
   actions:
+    - chasser
     - boire_de_l_eau_fraiche
     - se_baigner_en_eau_vive
   animals:
@@ -286,6 +297,7 @@
   marine: false
   camp_allowed: true
   actions:
+    - chasser
     - ramasser_des_feuilles
     - ceuillir_des_fruits
     - ramasser_du_bois
@@ -313,6 +325,7 @@
   marine: true
   camp_allowed: false
   actions:
+    - chasser_un_animal_marin
     - boire_de_l_eau_salee
     - se_laver
   animals:
@@ -346,6 +359,7 @@
     - ramasser_du_bois
     - couper_du_bois
     - recueillir_des_racines
+    - chasser
     - installer_son_campement
   animals:
     - araignee_matoutou
@@ -368,6 +382,7 @@
   actions:
     - ramasser_des_feuilles
     - couper_des_feuilles
+    - chasser
     - installer_son_campement
   animals:
     - crocodile
@@ -382,6 +397,7 @@
   marine: false
   camp_allowed: true
   actions:
+    - chasser
     - ramasser_des_oeufs
     - ramasser_des_pierres
     - ramasser_des_silex
@@ -455,6 +471,7 @@
     - ramasser_des_feuilles
     - couper_des_feuilles
     - recueillir_des_racines
+    - chasser
     - installer_son_campement
   animals:
     - belette
@@ -475,6 +492,7 @@
   marine: true
   camp_allowed: false
   actions:
+    - chasser_un_animal_marin
     - boire_de_l_eau_salee
     - se_laver
   animals:
@@ -575,6 +593,7 @@
   marine: false
   camp_allowed: false
   actions:
+    - chasser_un_animal_marin
     - ramasser_du_tissu
     - recuperer_des_bouts_de_bateau
   animals:

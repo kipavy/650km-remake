@@ -45,7 +45,7 @@
             {{else}}<p>Aucune action possible ici.</p>{{end}}
         </fieldset>
     </div>
-    <div id="resultat">{{template "flash" .Flash}}{{if or .InComa .Disease}}<div id="maladie" class="maladie-texte">{{if .InComa}}<p>Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</p>{{end}}{{with .Disease}}{{if $.InComa}}<br />{{end}}<p>Vous êtes malade : {{.Name}}{{if .Effect}} ({{.Effect}}){{end}} jusqu'au {{.Until}}.</p>{{end}}</div>{{end}}{{with .Journal}}<div id="journal">{{range .}}<i>{{.}}</i><br />{{end}}</div>{{end}}</div>
+    <div id="resultat">{{template "flash" .Flash}}{{template "combat" .Combat}}{{if or .InComa .Disease}}<div id="maladie" class="maladie-texte">{{if .InComa}}<p>Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</p>{{end}}{{with .Disease}}{{if $.InComa}}<br />{{end}}<p>Vous êtes malade : {{.Name}}{{if .Effect}} ({{.Effect}}){{end}} jusqu'au {{.Until}}.</p>{{end}}</div>{{end}}{{with .Journal}}<div id="journal">{{range .}}<i>{{.}}</i><br />{{end}}</div>{{end}}</div>
 </div>
 
 <div id="jouer-middle">
@@ -70,3 +70,11 @@
     </div>
 </div>
 {{end}}
+
+{{define "combat"}}{{with .}}<div id="combat-gauche">
+    <div id="combat-animal">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="60" height="60" />{{end}}<div id="combat-caracteristiques"><p class="caracteristique">{{.Name}}</p><p>Attaque : {{.Attack}} - Vie : {{.Life}}</p><p>Vous : Attaque {{.PlayerAttack}} - Défense {{.PlayerDefense}}</p></div></div>
+    <div class="combat-souligne"></div>
+    {{range .Rounds}}<div class="combat-round"><p class="caracteristique">Round {{.N}}</p>{{if .AnimalHit}}<p class="coup-recu">Coup reçu : L'animal attaque avec une puissance de {{.AnimalHit}}</p>{{if .Damage}}<p class="perte-vie">Dégât : Vous perdez {{.Damage}} point(s) de vie</p>{{else}}<p class="combat-info">Info : Vous ne subissez aucun dommage, vous avez paré l'attaque</p>{{end}}{{else}}<p class="combat-info">Info : L'animal a raté son coup</p>{{end}}{{if .Struck}}<p class="coup-porte">Attaque : Votre attaque a coûté {{.PlayerHit}} point(s) de vie à la bête</p>{{end}}{{if .Ammo}}<p class="combat-info">Info : 1 munition utilisée ({{.Ammo}})</p>{{end}}{{range .Broken}}<p class="combat-info">Info : Votre {{.}} a été détruit(e).</p>{{end}}</div>
+    {{end}}<div class="combat-souligne"></div>
+    <div id="combat-bilan"><p class="caracteristique">{{.Outcome}}</p>{{range .Loot}}<p>Vous récupérez {{.Qty}} unité(s) de {{.Name}}</p>{{end}}{{if .AP}}<p>Vous récupérez {{.AP}} point(s) d'aventure</p>{{end}}</div>
+</div>{{end}}{{end}}

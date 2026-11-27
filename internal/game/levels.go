@@ -44,6 +44,8 @@ func Progress(s *State, c *content.Content) []ObjectiveProgress {
 			}
 		case "own_item", "own_resource":
 			have = s.Inventory[o.Target]
+		case "kill":
+			have = s.Kills[o.Target]
 		case "equipped":
 			for _, id := range s.Equipped {
 				if id == o.Target {

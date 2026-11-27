@@ -38,6 +38,9 @@ type State struct {
 	DailyDone      map[string]string   `json:",omitempty"` // once-per-day action id -> YYYY-MM-DD, cfg.Location
 	Buffs          []Buff              `json:",omitempty"` // active temporary gather bonuses
 	Disease        *ActiveDisease      `json:",omitempty"` // current disease, nil when healthy
+	AP             int                 `json:",omitempty"` // adventure points
+	Kills          map[string]int      `json:",omitempty"` // animal id -> animals killed
+	Wear           map[string]int      `json:",omitempty"` // slot -> durability left of the equipped item
 }
 
 // Buff is a temporary gathering bonus from a used item, active until Until.

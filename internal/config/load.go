@@ -66,6 +66,16 @@ type rawConfig struct {
 		WaterMasteryPerPoint   *float64    `yaml:"water_mastery_per_point"`
 		NotRandom              *[]string   `yaml:"not_random"`
 	} `yaml:"disease"`
+	Hunt struct {
+		EncounterBase      *float64 `yaml:"encounter_base"`
+		EncounterPerHunt   *float64 `yaml:"encounter_per_hunt"`
+		EncounterMax       *float64 `yaml:"encounter_max"`
+		MoveBase           *float64 `yaml:"move_base"`
+		MovePerHunt        *float64 `yaml:"move_per_hunt"`
+		MoveAttackMinLevel *int     `yaml:"move_attack_min_level"`
+		Rounds             *int     `yaml:"rounds"`
+		ClothesWearMax     *int     `yaml:"clothes_wear_max"`
+	} `yaml:"hunt"`
 	SecureCookies bool `yaml:"secure_cookies"`
 }
 
@@ -149,6 +159,15 @@ func Load(path string) (Config, error) {
 	set(&d.SeverityWeights, r.Disease.SeverityWeights)
 	set(&d.WaterMasteryPerPoint, r.Disease.WaterMasteryPerPoint)
 	set(&d.NotRandom, r.Disease.NotRandom)
+	h := &c.Hunt
+	set(&h.EncounterBase, r.Hunt.EncounterBase)
+	set(&h.EncounterPerHunt, r.Hunt.EncounterPerHunt)
+	set(&h.EncounterMax, r.Hunt.EncounterMax)
+	set(&h.MoveBase, r.Hunt.MoveBase)
+	set(&h.MovePerHunt, r.Hunt.MovePerHunt)
+	set(&h.MoveAttackMinLevel, r.Hunt.MoveAttackMinLevel)
+	set(&h.Rounds, r.Hunt.Rounds)
+	set(&h.ClothesWearMax, r.Hunt.ClothesWearMax)
 
 	var errs []error
 	bad := func(format string, args ...any) { errs = append(errs, fmt.Errorf(format, args...)) }
@@ -228,6 +247,24 @@ func Load(path string) (Config, error) {
 	}
 	if total <= 0 {
 		bad("disease.severity_weights: need weights >= 0 with a positive sum, got %v", d.SeverityWeights)
+	}
+	for _, k := range []struct {
+		key string
+		f   float64
+	}{{"hunt.encounter_base", h.EncounterBase}, {"hunt.encounter_per_hunt", h.EncounterPerHunt}, {"hunt.encounter_max", h.EncounterMax},
+		{"hunt.move_base", h.MoveBase}, {"hunt.move_per_hunt", h.MovePerHunt}} {
+		if k.f < 0 || k.f > 1 {
+			bad("%s: must be in [0,1], got %v", k.key, k.f)
+		}
+	}
+	if h.MoveAttackMinLevel < 1 {
+		bad("hunt.move_attack_min_level: must be >= 1, got %d", h.MoveAttackMinLevel)
+	}
+	if h.Rounds < 1 {
+		bad("hunt.rounds: must be >= 1, got %d", h.Rounds)
+	}
+	if h.ClothesWearMax < 0 {
+		bad("hunt.clothes_wear_max: must be >= 0, got %d", h.ClothesWearMax)
 	}
 	if c.StartTea < 0 {
 		bad("start.tea: must be >= 0, got %d", c.StartTea)

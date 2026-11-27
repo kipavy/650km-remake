@@ -15,8 +15,6 @@
 - 88511186 (crique_sauvage)
 - allumer_une_torche (pic_du_volcan, site_de_crash, volcan)
 - appater (arbre_creux, barriere_de_corail, cimetiere, clairiere, colline, cratere, desert, desert_aride, epave_pirate, foret_dense, grotte, grotte_humide, ilot, jungle, lagon, lisiere, marais, montagne, pic_du_volcan, plage, plaine, rocher_pourpre, ruine, site_de_crash, source, vieille_epave, volcan)
-- chasser (arbre_creux, cimetiere, clairiere, colline, desert, desert_aride, foret_dense, grotte, grotte_humide, jungle, lisiere, marais, montagne, plaine)
-- chasser_un_animal_marin (barriere_de_corail, epave_pirate, lagon, rocher_pourpre, vieille_epave)
 - chercher_de_l_argile (marais)
 - chercher_des_amis (site_de_crash)
 - chercher_des_mineraux (colline, cratere, marais, montagne, pic_du_volcan, source, volcan)

@@ -39,6 +39,12 @@ func newEnvData(t *testing.T, assets, data string) *testEnv {
 // newEnvCfg is newEnvData with a hook to adjust the configuration.
 func newEnvCfg(t *testing.T, assets, data string, tweak func(*config.Config)) *testEnv {
 	t.Helper()
+	return newEnvWith(t, assets, data, tweak, nil)
+}
+
+// newEnvWith is newEnvCfg with a hook to edit the loaded content and server options.
+func newEnvWith(t *testing.T, assets, data string, tweak func(*config.Config), edit func(*content.Content), opts ...Option) *testEnv {
+	t.Helper()
 	cfg := config.Default()
 	cfg.Assets = assets
 	if tweak != nil {
@@ -47,6 +53,9 @@ func newEnvCfg(t *testing.T, assets, data string, tweak func(*config.Config)) *t
 	c, err := content.Load(data)
 	if err != nil {
 		t.Fatal(err)
+	}
+	if edit != nil {
+		edit(c)
 	}
 	dbPath := filepath.Join(t.TempDir(), "test.db")
 	st, err := store.Open(dbPath)
@@ -57,7 +66,7 @@ func newEnvCfg(t *testing.T, assets, data string, tweak func(*config.Config)) *t
 	e := &testEnv{st: st, path: dbPath, clock: fixedNow}
 	now := func() time.Time { return e.clock }
 	st.SetClock(now)
-	e.h = New(cfg, c, st, now)
+	e.h = New(cfg, c, st, now, opts...)
 	return e
 }
 

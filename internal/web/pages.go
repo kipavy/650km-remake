@@ -141,7 +141,7 @@ func (s *server) postHandler(page string, parse func(form url.Values) (mutation,
 			if len(res.Messages) == 0 {
 				res.Messages = []string{"C'est fait."}
 			}
-			done(flash{Messages: res.Messages})
+			done(flash{Messages: res.Messages, Combat: res.Combat})
 		}
 	}
 }

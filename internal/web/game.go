@@ -54,8 +54,9 @@ func (l *lockedRNG) Float64() float64 {
 // ---- flash messages ----
 
 type flash struct {
-	Error    bool     `json:"e,omitempty"`
-	Messages []string `json:"m"`
+	Error    bool         `json:"e,omitempty"`
+	Messages []string     `json:"m"`
+	Combat   *game.Combat `json:"c,omitempty"` // fight sheet of the action, shown in #resultat
 }
 
 func encodeFlash(f flash) string {
@@ -204,6 +205,57 @@ type jeuData struct {
 	Level           int
 	Objectives      []objectiveView
 	Journal         []string // log lines shown once
+	Combat          *combatView
+}
+
+type combatView struct {
+	Name, Image                 string
+	Attack, Life                int
+	PlayerAttack, PlayerDefense int
+	Rounds                      []roundView
+	Outcome                     string
+	Loot                        []lootView
+	AP                          int
+}
+
+type roundView struct {
+	N, AnimalHit, Damage, PlayerHit int
+	Struck                          bool
+	Ammo                            string
+	Broken                          []string
+}
+
+type lootView struct {
+	Name string
+	Qty  int
+}
+
+// combatView names the animal, items and loot of a fight sheet (wording of wiki:Chasse).
+func (s *server) combatView(cb *game.Combat) *combatView {
+	if cb == nil {
+		return nil
+	}
+	v := &combatView{Name: cb.Animal, Attack: cb.Attack, Life: cb.Life, PlayerAttack: cb.PlayerAttack,
+		PlayerDefense: cb.PlayerDefense, Outcome: game.CombatMessage(s.content, cb), AP: cb.AP}
+	if a, ok := s.content.Animals[cb.Animal]; ok {
+		v.Name, v.Image = a.Name, imgURL(a.Image)
+	}
+	for i, r := range cb.Rounds {
+		rv := roundView{N: i + 1, AnimalHit: r.AnimalHit, Damage: r.Damage, PlayerHit: r.PlayerHit,
+			Struck: cb.Outcome != game.OutcomeComa || i < len(cb.Rounds)-1}
+		if r.Ammo != "" {
+			rv.Ammo = s.name(r.Ammo)
+		}
+		for _, id := range r.Broken {
+			rv.Broken = append(rv.Broken, s.name(id))
+		}
+		v.Rounds = append(v.Rounds, rv)
+	}
+	for id, q := range cb.Loot {
+		v.Loot = append(v.Loot, lootView{Name: s.name(id), Qty: q})
+	}
+	sort.Slice(v.Loot, func(i, j int) bool { return v.Loot[i].Name < v.Loot[j].Name })
+	return v
 }
 
 // moveDirs lists the 8 arrows of the move box (SeDeplacer.jpg) with their row/column deltas.
@@ -288,9 +340,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 		d.Moves = append(d.Moves, moveView{Dir: m.dir, Title: title})
 	}
 
-	// Plan 1 has no weapon or clothing bonus yet: both values come from health alone.
-	d.Attack = st.Vitals[content.Sante] / 10
-	d.Defense = d.Attack
+	d.Attack, d.Defense = game.Attack(st, c), game.Defense(st, c)
 	for i, row := range equipmentSlots {
 		for j, slot := range row {
 			d.Equipment[i][j] = slotView{Slot: slot, Silhouette: imgURL(slotSilhouettes[slot])}
@@ -350,6 +400,9 @@ func (s *server) jouer(w http.ResponseWriter, r *http.Request) {
 	d := s.jeuData(r, &st)
 	d.Journal = lines
 	d.Flash = takeFlash(w, r)
+	if d.Flash != nil {
+		d.Combat = s.combatView(d.Flash.Combat)
+	}
 	s.render(w, "jouer", d)
 }
 

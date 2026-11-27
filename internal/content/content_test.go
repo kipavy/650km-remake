@@ -290,3 +290,18 @@ func TestValidatePlan2Rules(t *testing.T) {
 		`ammo unknown item or resource "caillou"`, `invalid weapon_type "magie"`, `gather unknown resource "or"`,
 		`invalid quantity "enorme"`, "disease chance 1.5")
 }
+
+func TestValidateKillObjective(t *testing.T) {
+	c := loadMini(t)
+	c.Levels[0].Objectives = []Objective{{Kind: "kill", Target: "crabe", Count: 2}}
+	if err := c.Validate(); err != nil {
+		t.Fatalf("kill objective refused: %v", err)
+	}
+	c.Levels[0].Objectives = []Objective{{Kind: "kill", Target: "dragon", Count: 1}}
+	mustContain(t, c.Validate(), "levels.yaml", "dragon")
+	c.Actions["chasser"] = Action{ID: "chasser", Name: "Chasser", Kind: "hunt", Energy: 5, Source: "wiki"}
+	c.Levels[0].Objectives = nil
+	if err := c.Validate(); err != nil {
+		t.Fatalf("hunt action refused: %v", err)
+	}
+}

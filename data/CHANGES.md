@@ -75,7 +75,7 @@ Désaccords carte / wiki (la carte l'emporte) :
   7 lagons + l'îlot = 8 ; Namoha : 18 lagons + le rocher = 19), et le Rocher pourpre est le
   « jumeau » du Lagon. Il faut donc une barque pour y aller.
 - Les actions d'un terrain sont limitées aux actions extraites (voir `extract-log.md`,
-  « Actions de terrain retirées ») : chasse, appâts, pièges, filets, panier de crabes, pêche,
+  « Actions de terrain retirées ») : appâts, pièges, filets, panier de crabes, pêche,
   cueillette de plantes, recherche de minéraux, plongées, torches, ruines, survivants,
   et les icônes de la Crique sauvage.
 - `banner` est le nom du fichier du wiki (espaces remplacés par `_`, comme dans
@@ -116,6 +116,11 @@ Désaccords carte / wiki (la carte l'emporte) :
 - `Ramasser des galets` : quantité « Petite » notée `small` (`source: wiki`).
 - `Couper du bois/des feuilles` et `Excaver des pierres/silex` (quantité haute) : le jeu
   multiplie le tirage par 1 + 0,0667 × Bûcheronnage ou Excavation (config, `guess`).
+- `Chasser` et `Chasser un animal marin` (Chasse.wiki, icônes de Terrains.wiki) : `kind: hunt`
+  et `hunt_marine`, 5 d'énergie comme toute action (Actions.wiki). Actions.wiki n'a pas de
+  tableau pour elles : l'extracteur les ajoute. L'arme d'hast ou de jet exigée pour la chasse
+  marine (Chasse.wiki, forum:46409) est vérifiée par le jeu (`weapon_type` hast ou distance),
+  pas par `requires`.
 - Ignorées : pièges, pêche (Pêcher, poissons d'élevage), artefacts, plantes et minéraux
   (le modèle n'a qu'une ressource par action), ramassage avec castor, Manger de la neige.
 
@@ -254,6 +259,6 @@ deviné à −2 % de santé par heure. Les liens de remède du rhume pointent ve
 
 ## Non modélisé (plan 2 et suivants)
 
-Règles de chasse et de combat, maladies en jeu et objets utilisables (données prêtes, logique
+Maladies en jeu et objets utilisables (données prêtes, logique
 dans les tâches suivantes du plan 2), appâts, pièges, pêche, artefacts sans effet modélisé,
 artefacts de chasse, quêtes et objets de quête, ruines, amis, météo, l'île de Nowel.

@@ -9,11 +9,11 @@ import (
 var (
 	validSources    = map[string]bool{"retro": true, "wiki": true, "forum": true, "guess": true}
 	validVitals     = map[Vital]bool{Faim: true, Soif: true, Hygiene: true, Sante: true, Energie: true}
-	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true}
+	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true}
 	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true}
 	validQuantity   = map[string]bool{"": true, "normal": true, "high": true, "small": true}
 	validWeaponType = map[string]bool{"": true, "hast": true, "distance": true, "corps_a_corps": true}
-	validObjective  = map[string]bool{"own_camp": true, "own_item": true, "own_resource": true, "equipped": true}
+	validObjective  = map[string]bool{"own_camp": true, "own_item": true, "own_resource": true, "equipped": true, "kill": true}
 )
 
 type validator struct {
@@ -33,6 +33,7 @@ func (v *validator) source(file, id, src string) {
 
 func (v *validator) isResource(id string) bool { _, ok := v.c.Resources[id]; return ok }
 func (v *validator) isItem(id string) bool     { _, ok := v.c.Items[id]; return ok }
+func (v *validator) isAnimal(id string) bool   { _, ok := v.c.Animals[id]; return ok }
 
 func sortedKeys[K ~string, T any](m map[K]T) []K {
 	keys := make([]K, 0, len(m))
@@ -219,6 +220,8 @@ func (c *Content) Validate() error {
 				v.add("levels.yaml", id, "objective targets unknown resource %q", o.Target)
 			case (o.Kind == "own_item" || o.Kind == "equipped") && !v.isItem(o.Target):
 				v.add("levels.yaml", id, "objective targets unknown item %q", o.Target)
+			case o.Kind == "kill" && !v.isAnimal(o.Target):
+				v.add("levels.yaml", id, "objective targets unknown animal %q", o.Target)
 			case o.Kind == "own_camp" && o.Target != "":
 				v.add("levels.yaml", id, "own_camp objective must have no target, got %q", o.Target)
 			}

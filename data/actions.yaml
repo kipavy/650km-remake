@@ -93,6 +93,32 @@
   min: 0
   max: 0
   source: wiki
+- id: chasser
+  name: Chasser
+  image: Chasser.gif
+  kind: hunt
+  energy: 5
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  source: wiki
+- id: chasser_un_animal_marin
+  name: Chasser un animal marin
+  image: Chasser_un_animal_marin.gif
+  kind: hunt_marine
+  energy: 5
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  source: wiki
 - id: couper_des_feuilles
   name: Couper des feuilles
   image: Couper_des_feuilles.gif

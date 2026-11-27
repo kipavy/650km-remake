@@ -119,7 +119,7 @@ func TestLoadExampleIsDefault(t *testing.T) {
 		c.GatherScoutPerPoint != d.GatherScoutPerPoint || c.GatherHighPerPoint != d.GatherHighPerPoint ||
 		c.CraftEnergy != d.CraftEnergy || c.ComaWakeVitals != d.ComaWakeVitals || c.EnergyRegenEvery != d.EnergyRegenEvery || c.ComaDuration != d.ComaDuration ||
 		c.BookFindChance != d.BookFindChance || c.StartTea != d.StartTea || c.Listen != d.Listen || c.Decay[content.Faim] != 2 ||
-		!reflect.DeepEqual(c.Disease, d.Disease) {
+		!reflect.DeepEqual(c.Disease, d.Disease) || c.Hunt != d.Hunt {
 		t.Errorf("example differs from defaults: %+v", c)
 	}
 }
@@ -191,6 +191,27 @@ func TestDiseaseDefaultsAndLoad(t *testing.T) {
 	} {
 		if _, err := Load(writeCfg(t, body)); err == nil || !strings.Contains(err.Error(), "disease") && !strings.Contains(err.Error(), "typo") {
 			t.Errorf("Load(%q) err = %v", body, err)
+		}
+	}
+}
+
+func TestHuntDefaultsAndLoad(t *testing.T) {
+	h := Default().Hunt
+	want := HuntConfig{EncounterBase: 0.05, EncounterPerHunt: 0.004, EncounterMax: 0.9,
+		MoveBase: 0.02, MovePerHunt: 0.001, MoveAttackMinLevel: 11, Rounds: 5, ClothesWearMax: 3}
+	if h != want {
+		t.Errorf("hunt defaults = %+v", h)
+	}
+	c, err := Load(writeCfg(t, "hunt:\n  move_attack_min_level: 1\n  encounter_max: 1\n"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if c.Hunt.MoveAttackMinLevel != 1 || c.Hunt.EncounterMax != 1 || c.Hunt.Rounds != 5 {
+		t.Errorf("loaded %+v", c.Hunt)
+	}
+	for _, body := range []string{"hunt:\n  encounter_max: 1.5\n", "hunt:\n  rounds: 0\n", "hunt:\n  move_per_hunt: -1\n", "hunt:\n  clothes_wear_max: -1\n"} {
+		if _, err := Load(writeCfg(t, body)); err == nil {
+			t.Errorf("Load(%q) = nil error", body)
 		}
 	}
 }
