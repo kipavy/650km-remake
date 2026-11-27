@@ -36,8 +36,8 @@ gather:                    # normal = round(randint(base) x (1 + bonus)), bonus 
   high_per_point: 0.0667   # guess: 60 at 30 points (forum:26475.100)
   small: [1, 5]            # guess: ramasser des galets
 
-books:
-  find_chance: 0.03        # guess
+books:                     # each book has a fixed land cell of the start island, per player (forum:46409)
+  other_chance: 0.25       # guess: found on its cell when not asked by a current objective (level >= book level)
 
 craft_energy: 0            # guess: no source gives a crafting cost
 
@@ -63,5 +63,11 @@ hunt:                      # research §2
   move_attack_min_level: 11  # no attack on moves below this level (forum:46409)
   rounds: 5                # forum:10888
   clothes_wear_max: 3      # each worn piece loses 0..3 per animal hit (wiki:Chasse)
+
+travel:                    # dolphin from the crique sauvage (research §8)
+  known_islands: [shaolan, mokona, inaho, karaho, melanah]  # reachable before being visited (Nowel never)
+  namoha_open: false       # Namoha needs the quest « Mon rêve était trop beau »
+  fish: 150                # poissons per trip (forum:46409)
+  energy: 5                # guess
 
 secure_cookies: false      # true behind a TLS reverse proxy: session and flash cookies get Secure

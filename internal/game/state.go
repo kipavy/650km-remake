@@ -41,6 +41,9 @@ type State struct {
 	AP             int                 `json:",omitempty"` // adventure points
 	Kills          map[string]int      `json:",omitempty"` // animal id -> animals killed
 	Wear           map[string]int      `json:",omitempty"` // item id -> durability left of its worn exemplar (other units are fresh)
+	Seed           int64               `json:",omitempty"` // per-player draw of the book cells (NewState: creation time and start cell)
+	BookCells      map[string]string   `json:",omitempty"` // book id -> fixed cell label on the start island
+	Islands        []string            `json:",omitempty"` // discovered island ids, sorted
 }
 
 // Buff is a temporary gathering bonus from a used item, active until Until.
@@ -72,6 +75,9 @@ func NewState(c *content.Content, cfg config.Config, start Pos, now time.Time) S
 		Created:    now.UTC(),
 	}
 	visit(&s, start)
+	discoverIsland(&s, start.Island)
+	s.Seed = playerSeed(&s)
+	assignBookCells(&s, c)
 	return s
 }
 

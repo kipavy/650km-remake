@@ -9,12 +9,12 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | resources | 0 | 55 | 0 | 0 | 55 |
 | terrains | 0 | 33 | 0 | 0 | 33 |
 | islands | 0 | 6 | 0 | 0 | 6 |
-| actions | 0 | 26 | 0 | 8 | 34 |
+| actions | 0 | 28 | 0 | 8 | 36 |
 | items | 0 | 421 | 0 | 2 | 423 |
 | recipes | 0 | 227 | 0 | 0 | 227 |
 | levels | 0 | 8 | 0 | 0 | 8 |
 | aptitudes | 0 | 20 | 0 | 0 | 20 |
-| **Total** | 0 | 796 | 0 | 10 | 806 |
+| **Total** | 0 | 798 | 0 | 10 | 808 |
 
 ## Valeurs devinées (guess)
 
@@ -41,7 +41,8 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | gather.mastery_per_point | 0.02 |
 | gather.high / high_per_point | [1 20] / 0.0667 |
 | gather.small | [1 5] |
-| books.find_chance | 0.03 |
+| books.other_chance | 0.25 |
+| travel.energy | 5 |
 | craft_energy | 0 |
 | energy.every (alignement heure / demi-heure) | 30m0s |
 | decay.faim / soif / hygiene (alignement heure / demi-heure) | 2 / 1 / 1 |

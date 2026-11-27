@@ -32,11 +32,7 @@ func gatherMany(t *testing.T, c *content.Content, cfg config.Config, action stri
 	return lo, hi
 }
 
-func noBooks() config.Config {
-	cfg := config.Default()
-	cfg.BookFindChance = 0
-	return cfg
-}
+func noBooks() config.Config { return config.Default() }
 
 func TestGatherNormalScoutZero(t *testing.T) {
 	c := richMini(t)

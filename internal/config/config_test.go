@@ -34,8 +34,8 @@ func TestConfigDefaults(t *testing.T) {
 	if c.GatherScoutPerPoint != 0.02 || c.GatherMasteryPerPoint != 0.02 || c.GatherHighPerPoint != 0.0667 || c.GatherBonusCap != 1.4 {
 		t.Errorf("Gather bonus = %v %v %v %v", c.GatherScoutPerPoint, c.GatherMasteryPerPoint, c.GatherHighPerPoint, c.GatherBonusCap)
 	}
-	if c.BookFindChance != 0.03 || c.CraftEnergy != 0 || c.ComaWakeVitals != 50 {
-		t.Errorf("BookFindChance/CraftEnergy/ComaWakeVitals = %v/%v/%v", c.BookFindChance, c.CraftEnergy, c.ComaWakeVitals)
+	if c.BookOtherChance != 0.25 || c.CraftEnergy != 0 || c.ComaWakeVitals != 50 {
+		t.Errorf("BookOtherChance/CraftEnergy/ComaWakeVitals = %v/%v/%v", c.BookOtherChance, c.CraftEnergy, c.ComaWakeVitals)
 	}
 	if c.Listen != ":8650" || c.DB != "650km.db" || c.Assets != "assets" || c.Data != "data" {
 		t.Errorf("paths = %q %q %q %q", c.Listen, c.DB, c.Assets, c.Data)
@@ -87,7 +87,9 @@ func TestLoadRejectsNegative(t *testing.T) {
 		"time:\n  multiplier: 0\n",
 		"time:\n  multiplier: -2\n",
 		"gather:\n  high: [9, 3]\n",
-		"books:\n  find_chance: 1.5\n",
+		"books:\n  other_chance: 1.5\n",
+		"travel:\n  fish: -1\n",
+		"travel:\n  energy: 101\n",
 		"coma:\n  wake_health: 0\n",
 		"coma:\n  wake_vitals: 101\n",
 		"gather:\n  small: [3, 1]\n",
@@ -118,8 +120,8 @@ func TestLoadExampleIsDefault(t *testing.T) {
 	if c.GatherBase != d.GatherBase || c.GatherHigh != d.GatherHigh || c.GatherSmall != d.GatherSmall ||
 		c.GatherScoutPerPoint != d.GatherScoutPerPoint || c.GatherHighPerPoint != d.GatherHighPerPoint ||
 		c.CraftEnergy != d.CraftEnergy || c.ComaWakeVitals != d.ComaWakeVitals || c.EnergyRegenEvery != d.EnergyRegenEvery || c.ComaDuration != d.ComaDuration ||
-		c.BookFindChance != d.BookFindChance || c.StartTea != d.StartTea || c.Listen != d.Listen || c.Decay[content.Faim] != 2 ||
-		!reflect.DeepEqual(c.Disease, d.Disease) || c.Hunt != d.Hunt {
+		c.BookOtherChance != d.BookOtherChance || c.StartTea != d.StartTea || c.Listen != d.Listen || c.Decay[content.Faim] != 2 ||
+		!reflect.DeepEqual(c.Disease, d.Disease) || c.Hunt != d.Hunt || !reflect.DeepEqual(c.Travel, d.Travel) {
 		t.Errorf("example differs from defaults: %+v", c)
 	}
 }
@@ -213,5 +215,20 @@ func TestHuntDefaultsAndLoad(t *testing.T) {
 		if _, err := Load(writeCfg(t, body)); err == nil {
 			t.Errorf("Load(%q) = nil error", body)
 		}
+	}
+}
+
+func TestTravelAndBooksDefaults(t *testing.T) {
+	d := Default()
+	want := TravelConfig{KnownIslands: []string{"shaolan", "mokona", "inaho", "karaho", "melanah"}, Fish: 150, Energy: 5}
+	if !reflect.DeepEqual(d.Travel, want) {
+		t.Errorf("Travel = %+v, want %+v", d.Travel, want)
+	}
+	c, err := Load(writeCfg(t, "books:\n  find_chance: 0.5\ntravel:\n  namoha_open: true\n  known_islands: [shaolan]\n"))
+	if err != nil {
+		t.Fatalf("old books.find_chance must still load: %v", err)
+	}
+	if !c.Travel.NamohaOpen || !reflect.DeepEqual(c.Travel.KnownIslands, []string{"shaolan"}) || c.BookOtherChance != 0.25 {
+		t.Errorf("loaded %+v / %v", c.Travel, c.BookOtherChance)
 	}
 }

@@ -21,12 +21,13 @@ type Config struct {
 	GatherHighPerPoint    float64
 	GatherBonusCap        float64
 	GatherHigh            [2]int
-	BookFindChance        float64
+	BookOtherChance       float64
 	CraftEnergy           int
 	StartTea              int
 	ComaWakeVitals        int
 	Disease               DiseaseConfig
 	Hunt                  HuntConfig
+	Travel                TravelConfig
 	Location              *time.Location
 	Listen                string
 	DB                    string
@@ -55,12 +56,13 @@ func Default() Config {
 		GatherHighPerPoint:    0.0667,
 		GatherBonusCap:        1.40,
 		GatherHigh:            [2]int{1, 20},
-		BookFindChance:        0.03,
+		BookOtherChance:       0.25,
 		CraftEnergy:           0,
 		StartTea:              50,
 		ComaWakeVitals:        50,
 		Disease:               DefaultDisease(),
 		Hunt:                  DefaultHunt(),
+		Travel:                DefaultTravel(),
 		Location:              loc,
 		Listen:                ":8650",
 		DB:                    "650km.db",
@@ -126,5 +128,24 @@ func DefaultHunt() HuntConfig {
 		MoveAttackMinLevel: 11,
 		Rounds:             5,
 		ClothesWearMax:     3,
+	}
+}
+
+// TravelConfig holds the dolphin travel between islands (research §8).
+type TravelConfig struct {
+	// KnownIslands can be reached by dolphin even before being visited.
+	KnownIslands []string
+	// NamohaOpen unlocks Namoha (normally after the quest « Mon rêve était trop beau »).
+	NamohaOpen bool
+	// Fish is the poissons paid per trip (forum:46409); Energy is a guess.
+	Fish   int
+	Energy int
+}
+
+func DefaultTravel() TravelConfig {
+	return TravelConfig{
+		KnownIslands: []string{"shaolan", "mokona", "inaho", "karaho", "melanah"},
+		Fish:         150,
+		Energy:       5,
 	}
 }

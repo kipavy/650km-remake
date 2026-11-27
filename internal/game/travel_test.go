@@ -1,0 +1,142 @@
+package game
+
+import (
+	"reflect"
+	"slices"
+	"testing"
+	"time"
+
+	"km650/internal/config"
+	"km650/internal/content"
+)
+
+// travelMini adds a crique (B2) to the test island and copies it as mokona, namoha, nowel and inconnue
+// with their crique at C3; the player stands on the test island's crique with 200 poissons.
+func travelMini(t *testing.T) (*content.Content, State) {
+	t.Helper()
+	c := richMini(t)
+	c.Terrains[CriqueTerrain] = content.Terrain{ID: CriqueTerrain, Name: "Crique sauvage", Source: "wiki"}
+	home := c.Islands["test"]
+	for _, id := range []string{"mokona", "namoha", "nowel", "inconnue"} {
+		is := home
+		is.ID, is.Start = id, false
+		is.Special = map[string]string{"C3": CriqueTerrain}
+		c.Islands[id] = is
+	}
+	home.Special = map[string]string{"B2": CriqueTerrain, "D4": "lagon"}
+	c.Islands["test"] = home
+	s := newBeach(c)
+	s.Pos = Pos{Island: "test", Row: 1, Col: 1}
+	s.Inventory[FishResource] = 200
+	return c, s
+}
+
+func dolphin(island string) Input { return Input{Action: ActionDolphin, Island: island} }
+
+func TestDolphinRefusedLeavesStateUnchanged(t *testing.T) {
+	cfg := config.Default()
+	for name, setup := range map[string]func(s *State) Input{
+		"not enough fish":  func(s *State) Input { s.Inventory[FishResource] = 149; return dolphin("mokona") },
+		"unknown island":   func(s *State) Input { return dolphin("inconnue") },
+		"namoha locked":    func(s *State) Input { s.Islands = append(s.Islands, "namoha"); return dolphin("namoha") },
+		"nowel":            func(s *State) Input { s.Islands = append(s.Islands, "nowel"); return dolphin("nowel") },
+		"no such island":   func(s *State) Input { return dolphin("atlantide") },
+		"same island":      func(s *State) Input { return dolphin("test") },
+		"no island chosen": func(s *State) Input { return dolphin("") },
+		"not on a crique":  func(s *State) Input { s.Pos = beach; return dolphin("mokona") },
+		"no energy":        func(s *State) Input { s.Vitals[content.Energie] = 4; return dolphin("mokona") },
+		"in coma": func(s *State) Input {
+			s.InComa, s.ComaUntil = true, noon.Add(time.Hour)
+			return dolphin("mokona")
+		},
+	} {
+		c, s := travelMini(t)
+		in := setup(&s)
+		Advance(&s, c, cfg, noon)
+		before := clone(s)
+		_, err := Do(&s, c, cfg, fixedRNG{f: 0.999}, in, noon)
+		refused(t, err)
+		if !reflect.DeepEqual(s, before) {
+			t.Errorf("%s: state changed", name)
+		}
+	}
+}
+
+func TestDolphinTravel(t *testing.T) {
+	c, s := travelMini(t)
+	cfg := config.Default()
+	if !hasAction(Available(&s, c, cfg, noon), ActionDolphin) {
+		t.Fatal("dolphin not listed on the crique")
+	}
+	if got := DolphinDestinations(&s, c, cfg); !slices.Equal(got, []string{"mokona"}) {
+		t.Errorf("destinations %v", got)
+	}
+	res, err := Do(&s, c, cfg, fixedRNG{f: 0.999}, dolphin("mokona"), noon)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if s.Inventory[FishResource] != 50 || s.Vitals[content.Energie] != 95 {
+		t.Errorf("fish %d, energy %d", s.Inventory[FishResource], s.Vitals[content.Energie])
+	}
+	if want := (Pos{Island: "mokona", Row: 2, Col: 2}); s.Pos != want || !IsVisited(&s, want) {
+		t.Errorf("pos %+v, visited %v", s.Pos, s.Visited)
+	}
+	if !slices.Equal(s.Islands, []string{"mokona", "test"}) || len(res.Messages) == 0 {
+		t.Errorf("islands %v, messages %q", s.Islands, res.Messages)
+	}
+	// back home: the start island is always discovered
+	if _, err := Do(&s, c, cfg, fixedRNG{f: 0.999}, dolphin("test"), noon); err == nil {
+		t.Fatal("travel with 50 poissons accepted")
+	}
+	s.Inventory[FishResource] = 150
+	if _, err := Do(&s, c, cfg, fixedRNG{f: 0.999}, dolphin("test"), noon); err != nil {
+		t.Fatal(err)
+	}
+	if s.Pos != (Pos{Island: "test", Row: 1, Col: 1}) || s.Inventory[FishResource] != 0 {
+		t.Errorf("pos %+v, fish %d", s.Pos, s.Inventory[FishResource])
+	}
+	s.Pos = beach
+	if hasAction(Available(&s, c, cfg, noon), ActionDolphin) {
+		t.Error("dolphin listed off the crique")
+	}
+}
+
+func TestDolphinDiscoveredAndNamohaOpen(t *testing.T) {
+	c, s := travelMini(t)
+	cfg := config.Default()
+	cfg.Travel.NamohaOpen = true
+	s.Islands = append(s.Islands, "inconnue", "namoha", "nowel")
+	if got := DolphinDestinations(&s, c, cfg); !slices.Equal(got, []string{"inconnue", "mokona", "namoha"}) {
+		t.Errorf("destinations %v", got)
+	}
+	if _, err := Do(&s, c, cfg, fixedRNG{f: 0.999}, dolphin("namoha"), noon); err != nil {
+		t.Fatal(err)
+	}
+	if s.Pos.Island != "namoha" {
+		t.Errorf("pos %+v", s.Pos)
+	}
+}
+
+func TestComaOnAnotherIslandWakesAtItsCrique(t *testing.T) {
+	c, s := travelMini(t)
+	cfg := config.Default()
+	camp := Pos{Island: "test", Row: 3, Col: 4}
+	s.Camp = &camp
+	s.Pos = Pos{Island: "mokona", Row: 6, Col: 6}
+	s.InComa, s.ComaUntil = true, noon
+	if _, err := Do(&s, c, cfg, fixedRNG{f: 0.999}, Input{Action: ActionComaExit}, noon); err != nil {
+		t.Fatal(err)
+	}
+	if want := (Pos{Island: "mokona", Row: 2, Col: 2}); s.Pos != want {
+		t.Errorf("woke at %+v, want %+v", s.Pos, want)
+	}
+	// at home the camp still wins
+	s.Pos = Pos{Island: "test", Row: 6, Col: 6}
+	s.InComa, s.ComaUntil = true, noon
+	if _, err := Do(&s, c, cfg, fixedRNG{f: 0.999}, Input{Action: ActionComaExit}, noon); err != nil {
+		t.Fatal(err)
+	}
+	if s.Pos != camp {
+		t.Errorf("woke at %+v, want the camp", s.Pos)
+	}
+}

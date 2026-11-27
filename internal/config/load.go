@@ -50,7 +50,8 @@ type rawConfig struct {
 		BonusCap        *float64 `yaml:"bonus_cap"`
 	} `yaml:"gather"`
 	Books struct {
-		FindChance *float64 `yaml:"find_chance"`
+		FindChance  *float64 `yaml:"find_chance"` // removed, kept so old files still load
+		OtherChance *float64 `yaml:"other_chance"`
 	} `yaml:"books"`
 	CraftEnergy *int `yaml:"craft_energy"`
 	Start       struct {
@@ -76,6 +77,12 @@ type rawConfig struct {
 		Rounds             *int     `yaml:"rounds"`
 		ClothesWearMax     *int     `yaml:"clothes_wear_max"`
 	} `yaml:"hunt"`
+	Travel struct {
+		KnownIslands *[]string `yaml:"known_islands"`
+		NamohaOpen   *bool     `yaml:"namoha_open"`
+		Fish         *int      `yaml:"fish"`
+		Energy       *int      `yaml:"energy"`
+	} `yaml:"travel"`
 	SecureCookies bool `yaml:"secure_cookies"`
 }
 
@@ -146,7 +153,7 @@ func Load(path string) (Config, error) {
 	set(&c.GatherMasteryPerPoint, r.Gather.MasteryPerPoint)
 	set(&c.GatherHighPerPoint, r.Gather.HighPerPoint)
 	set(&c.GatherBonusCap, r.Gather.BonusCap)
-	set(&c.BookFindChance, r.Books.FindChance)
+	set(&c.BookOtherChance, r.Books.OtherChance)
 	set(&c.CraftEnergy, r.CraftEnergy)
 	set(&c.StartTea, r.Start.Tea)
 	c.SecureCookies = r.SecureCookies
@@ -168,6 +175,11 @@ func Load(path string) (Config, error) {
 	set(&h.MoveAttackMinLevel, r.Hunt.MoveAttackMinLevel)
 	set(&h.Rounds, r.Hunt.Rounds)
 	set(&h.ClothesWearMax, r.Hunt.ClothesWearMax)
+	tr := &c.Travel
+	set(&tr.KnownIslands, r.Travel.KnownIslands)
+	set(&tr.NamohaOpen, r.Travel.NamohaOpen)
+	set(&tr.Fish, r.Travel.Fish)
+	set(&tr.Energy, r.Travel.Energy)
 
 	var errs []error
 	bad := func(format string, args ...any) { errs = append(errs, fmt.Errorf(format, args...)) }
@@ -217,8 +229,8 @@ func Load(path string) (Config, error) {
 			bad("%s: must be >= 0, got %v", key, f)
 		}
 	}
-	if c.BookFindChance < 0 || c.BookFindChance > 1 {
-		bad("books.find_chance: must be in [0,1], got %v", c.BookFindChance)
+	if c.BookOtherChance < 0 || c.BookOtherChance > 1 {
+		bad("books.other_chance: must be in [0,1], got %v", c.BookOtherChance)
 	}
 	if c.CraftEnergy < 0 {
 		bad("craft_energy: must be >= 0, got %d", c.CraftEnergy)
@@ -265,6 +277,12 @@ func Load(path string) (Config, error) {
 	}
 	if h.ClothesWearMax < 0 {
 		bad("hunt.clothes_wear_max: must be >= 0, got %d", h.ClothesWearMax)
+	}
+	if tr.Fish < 0 {
+		bad("travel.fish: must be >= 0, got %d", tr.Fish)
+	}
+	if tr.Energy < 0 || tr.Energy > 100 {
+		bad("travel.energy: must be in 0..100, got %d", tr.Energy)
 	}
 	if c.StartTea < 0 {
 		bad("start.tea: must be >= 0, got %d", c.StartTea)

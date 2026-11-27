@@ -127,66 +127,6 @@ func TestEquipRequiresOwnership(t *testing.T) {
 	refused(t, Equip(&s, c, config.Default(), "nope", noon))
 }
 
-func TestBookFoundOnGather(t *testing.T) {
-	c := richMini(t)
-	s := newBeach(c)
-	res, err := Do(&s, c, config.Default(), zeroRNG{}, Input{Action: "ramasser_des_feuilles"}, noon)
-	if err != nil {
-		t.Fatal(err)
-	}
-	if s.Inventory["manuel_de_survie_1"] != 1 {
-		t.Fatalf("book not found: %v", s.Inventory)
-	}
-	// zeroRNG also catches the mini action's disease, so the book message is not last.
-	if !slicesContain(res.Messages, "Vous avez trouvé : Manuel de survie 1") {
-		t.Errorf("messages %q", res.Messages)
-	}
-	// already owned: no further book
-	if _, err := Do(&s, c, config.Default(), zeroRNG{}, Input{Action: "ramasser_des_feuilles"}, noon); err != nil {
-		t.Fatal(err)
-	}
-	if s.Inventory["manuel_de_survie_1"] != 1 {
-		t.Errorf("book duplicated: %v", s.Inventory)
-	}
-}
-
-func TestBookFindRespectsLevelAndOrder(t *testing.T) {
-	c := richMini(t)
-	c.Items["manuel_de_survie_2"] = content.Item{ID: "manuel_de_survie_2", Name: "Manuel 2", Category: "book", BookLevel: 2}
-	c.Items["manuel_a"] = content.Item{ID: "manuel_a", Name: "Manuel A", Category: "book", BookLevel: 2}
-	s := newBeach(c)
-	if _, err := Do(&s, c, config.Default(), zeroRNG{}, Input{Action: "ramasser_des_feuilles"}, noon); err != nil {
-		t.Fatal(err)
-	}
-	if s.Inventory["manuel_a"] != 0 || s.Inventory["manuel_de_survie_2"] != 0 {
-		t.Errorf("level-2 book found at level 1: %v", s.Inventory)
-	}
-	s.Level = 2
-	if _, err := Do(&s, c, config.Default(), zeroRNG{}, Input{Action: "ramasser_des_feuilles"}, noon); err != nil {
-		t.Fatal(err)
-	}
-	if s.Inventory["manuel_a"] != 1 || s.Inventory["manuel_de_survie_2"] != 0 {
-		t.Errorf("order BookLevel then id violated: %v", s.Inventory)
-	}
-}
-
-func TestBookLevelZeroNeverFound(t *testing.T) {
-	c := richMini(t)
-	delete(c.Items, "manuel_de_survie_1")
-	c.Items["livre_de_quete"] = content.Item{ID: "livre_de_quete", Name: "Livre de quête", Category: "book", BookLevel: 0}
-	s := newBeach(c)
-	s.Level = 10
-	for i := 0; i < 20; i++ {
-		if _, err := Do(&s, c, config.Default(), zeroRNG{}, Input{Action: "ramasser_des_feuilles"}, noon); err != nil {
-			t.Fatal(err)
-		}
-		s.Vitals[content.Energie] = 100
-	}
-	if s.Inventory["livre_de_quete"] != 0 {
-		t.Errorf("quest book found: %v", s.Inventory)
-	}
-}
-
 func TestCraftHugeQuantityRefused(t *testing.T) {
 	c := richMini(t)
 	c.Recipes = append(c.Recipes, content.Recipe{Item: "gratuit", Count: 7})

@@ -420,7 +420,6 @@ func TestInstallCampGrantsHammock(t *testing.T) {
 func TestGatherMessageUsesName(t *testing.T) {
 	c := richMini(t)
 	cfg := config.Default()
-	cfg.BookFindChance = 0
 	s := newBeach(c)
 	res, err := Do(&s, c, cfg, NewRNG(1), Input{Action: "ramasser_des_feuilles"}, noon)
 	if err != nil {

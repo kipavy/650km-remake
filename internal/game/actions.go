@@ -28,6 +28,7 @@ type Input struct {
 	Action string
 	Dir    string // n, ne, e, se, s, so, o, no
 	Eat    map[string]int
+	Island string // destination of ActionDolphin
 }
 
 type Result struct {
@@ -61,6 +62,8 @@ func clone(s State) State {
 	out.Disease = cloneDisease(s.Disease)
 	out.Kills = cloneMap(s.Kills)
 	out.Wear = cloneMap(s.Wear)
+	out.BookCells = cloneMap(s.BookCells)
+	out.Islands = slices.Clone(s.Islands)
 	if s.Camp != nil {
 		p := *s.Camp
 		out.Camp = &p
@@ -185,6 +188,9 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 		}
 		out = append(out, a)
 	}
+	if onCrique(s, c) {
+		out = append(out, dolphinAction(cfg))
+	}
 	return out
 }
 
@@ -199,6 +205,8 @@ func Do(s *State, c *content.Content, cfg config.Config, r RNG, in Input, now ti
 		err = leaveComa(&w, c, cfg, now, &res)
 	case ActionEat:
 		err = eat(&w, c, in.Eat, &res)
+	case ActionDolphin:
+		err = travel(&w, c, cfg, in.Island, &res)
 	default:
 		err = doCellAction(&w, c, cfg, r, in, now, &res)
 	}
@@ -234,9 +242,15 @@ func wakeFromComa(s *State, c *content.Content, cfg config.Config, res *Result) 
 // CrashSiteTerrain is the terrain id of an island's crash site.
 const CrashSiteTerrain = "site_de_crash"
 
-// wakePos is where a player wakes from a coma: the camp, else the crash site of the
+// wakePos is where a player wakes from a coma: on an island other than the start one and
+// without a camp there, its crique sauvage; else the camp, else the crash site of the
 // current island (first in reading order), else the start (forum:46409).
 func wakePos(s *State, c *content.Content) Pos {
+	if s.Pos.Island != s.Start.Island && (s.Camp == nil || s.Camp.Island != s.Pos.Island) {
+		if p, ok := criquePos(c, s.Pos.Island); ok {
+			return p
+		}
+	}
 	if s.Camp != nil {
 		return *s.Camp
 	}
@@ -334,16 +348,13 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		if err := move(s, c, act, in.Dir, res); err != nil {
 			return err
 		}
+		findBookOnCell(s, c, cfg, r, res)
 		moveEncounter(s, c, cfg, r, now, res)
 		return nil
 	case "hunt", "hunt_marine":
 		return huntAction(s, c, cfg, r, act, now, res)
 	case "gather":
-		if err := gather(s, c, cfg, r, act, res); err != nil {
-			return err
-		}
-		findBook(s, c, cfg, r, res)
-		return nil
+		return gather(s, c, cfg, r, act, res)
 	case "drink", "wash":
 		if act.Vital == "" || (act.GainPerLevel <= 0 && act.Max < act.Min) {
 			return refuse("Action indisponible.")

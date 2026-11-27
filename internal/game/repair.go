@@ -63,6 +63,14 @@ func Repair(s *State, c *content.Content) {
 		}
 	}
 	repairWear(s, c)
+	// saves from before the dolphin and the book cells
+	discoverIsland(s, s.Start.Island)
+	for island := range s.Visited {
+		if _, ok := c.Islands[island]; ok {
+			discoverIsland(s, island)
+		}
+	}
+	assignBookCells(s, c)
 	if _, ok := c.Items[NapItem]; ok && s.Camp != nil && s.Inventory[NapItem] <= 0 {
 		if s.Inventory == nil {
 			s.Inventory = map[string]int{}
