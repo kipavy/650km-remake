@@ -86,9 +86,14 @@ Désaccords carte / wiki (la carte l'emporte) :
 ## Actions
 
 - Coûts en énergie (Actions.wiki, Campement.wiki) : 5 par action, 2 pour se déplacer,
-  0 pour installer son campement et faire la sieste.
-- `Se laver`, `Se baigner en eau vive`, `Boire de l'eau salée/fraîche/de source/d'un cactus` :
-  le wiki ne donne pas le gain ; 5 à 20 (`source: guess`).
+  0 pour installer son campement, faire la sieste et les trois actions du campement
+  (boire de l'eau, prendre une douche, récolter son champ : « bonus qui ne vous demanderont
+  pas d'énergie », forum:46409).
+- `Se laver`, `Se baigner en eau vive`, `Boire de l'eau d'un cactus` : le wiki ne donne pas
+  le gain ; 5 à 20 (`source: guess`).
+- Boissons de terrain différenciées (`source: guess`, recherche « Écarts ») : eau salée 2 à 8
+  (l'eau de mer est moins efficace, forum:46409), eau fraîche 5 à 15, eau de source 10 à 30
+  (« désaltère beaucoup plus que partout ailleurs », forum:10888).
 - Risque de maladie (`disease`, probabilité de base, `source: guess`, recherche §4) : 0,05 pour
   les actions notées « Risque de maladie » par Actions.wiki (se laver, se baigner en eau vive,
   boire de l'eau fraîche / de source) et pour `recolter_des_champignons` (Maladies.wiki en fait
@@ -96,17 +101,21 @@ Désaccords carte / wiki (la carte l'emporte) :
   malgré la note du wiki : le Grimoire n'en parle pas et la recherche (§4) recommande 0.
 - `Prendre une douche` et `Boire de l'eau` : +5 % à +35 %, campement uniquement (wiki). Le wiki
   accepte 7 douches ou 7 récupérateurs différents ; seul le premier (`douche`,
-  `recuperateur_d_eau`) est gardé dans `requires`.
+  `recuperateur_d_eau`) est gardé dans `requires` ; les autres sont reconnus par leur
+  `grants` (voir « Objets et recettes »).
 - `Prendre une douche`, `Boire de l'eau` et `Récolter son champ` : `once_per_day: true`
-  (forum:41602) ; douche et eau du campement : `gain_per_level: 5` (+5 % par niveau
-  d'équipement, Équipement du campement.wiki). Énergie et gain aléatoire inchangés : la Task 2
-  du plan 2 les applique.
+  (forum:41602, une fois par date de Paris) ; douche et eau du campement :
+  `gain_per_level: 5`. Le jeu donne un gain fixe de 5 × niveau de l'équipement possédé
+  (Équipement du campement.wiki : douche +5 %, douche fermée +10 %, … douche en brique +35 %) ;
+  `min`/`max` (5 à 35) ne servent plus qu'à décrire la plage.
+- `Récolter son champ` : la quantité normale est multipliée par le niveau du jardin
+  (jardin ×1, jardin botanique « +100 % de Fruits » ×2, potager « +200 % » ×3, wiki).
 - `Récolter son champ` : quantité « Change » notée `normal`, `camp_only` déduit du jardin
   requis, `requires: jardin` (jardin botanique et potager acceptés aussi sur le wiki) —
   `source: guess`.
 - `Ramasser des galets` : quantité « Petite » notée `small` (`source: wiki`).
-- `Couper du bois/des feuilles` et `Excaver des pierres/silex` demandent aussi une aptitude
-  (Bûcheronnage, Excavation) : non modélisé.
+- `Couper du bois/des feuilles` et `Excaver des pierres/silex` (quantité haute) : le jeu
+  multiplie le tirage par 1 + 0,0667 × Bûcheronnage ou Excavation (config, `guess`).
 - Ignorées : pièges, pêche (Pêcher, poissons d'élevage), artefacts, plantes et minéraux
   (le modèle n'a qu'une ressource par action), ramassage avec castor, Manger de la neige.
 
@@ -189,6 +198,18 @@ Scabieuse succise, Silex, Tissu. 78 icônes d'objets restent non archivées (jou
     (machettes, marteau, masse, râteau, détecteurs…) l'ont aussi.
   - Les équipements du campement (douche, récupérateur) ne sont pas « utilisables » : leur
     « Hygiène : +5% » est le gain de l'action du campement.
+- Équipement du campement : `level` et `grants`.
+  - `level` (1 à 7) vient de la section « ===Niveau N=== » pour l'équipement de base, et de la
+    ligne « ''Niveau N'' » de la description pour les installations (jardin 1, jardin
+    botanique 2, potager 3, bassins, protège-feu…). Chaque niveau est un objet distinct sur le
+    wiki (douche, douche fermée, douche en pierre…), d'où ce champ plutôt qu'un suffixe d'id.
+  - `grants` est l'action de la colonne « Nouvelle Action » (icône ou nom en italique,
+    rapproché des actions extraites : « Boir de l'eau.gif » → `boire_de_l_eau`). Les 7 douches
+    donnent `prendre_une_douche`, les 7 récupérateurs `boire_de_l_eau`, jardin / jardin
+    botanique / potager `recolter_son_champ`, le hamac `faire_une_sieste`. Les actions non
+    extraites (poissons d'élevage, prière, petit dino, guarana) sont retirées et journalisées.
+  - Le jeu accepte n'importe quel objet possédé qui `grants` l'action à la place de `requires`,
+    et prend le plus haut `level` possédé (un objet sans niveau compte pour 1).
 - Conditions non modélisées (aptitude requise, équipement requis, niveaux d'équipement du
   campement à enchaîner) : listées dans `extract-log.md`.
 - `glaive_de_legionaire` (Armes, faute de frappe du wiki) et `glaive_de_legionnaire`

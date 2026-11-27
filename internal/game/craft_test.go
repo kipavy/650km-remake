@@ -28,7 +28,7 @@ func TestCraftConsumesAndProduces(t *testing.T) {
 	if _, err := Craft(&s, c, config.Default(), "ficelle", 2, noon); err != nil {
 		t.Fatal(err)
 	}
-	if s.Inventory["feuille"] != 2 || s.Inventory["ficelle"] != 2 || s.Vitals[content.Energie] != 90 {
+	if s.Inventory["feuille"] != 2 || s.Inventory["ficelle"] != 2 || s.Vitals[content.Energie] != 100 {
 		t.Errorf("inventory %v energy %d", s.Inventory, s.Vitals[content.Energie])
 	}
 }
@@ -48,6 +48,7 @@ func TestCraftCountDefaultsToOneAndMultiplies(t *testing.T) {
 func TestCraftRefusals(t *testing.T) {
 	c := richMini(t)
 	cfg := config.Default()
+	cfg.CraftEnergy = 5 // keep the energy refusal covered
 	cases := map[string]func(s *State) (string, int){
 		"no book":    func(s *State) (string, int) { delete(s.Inventory, "manuel_de_survie_1"); return "ficelle", 1 },
 		"not enough": func(s *State) (string, int) { return "ficelle", 3 },

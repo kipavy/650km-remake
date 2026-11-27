@@ -155,6 +155,12 @@ func (c *Content) Validate() error {
 				v.add("items.yaml", id, "ammo unknown item or resource %q", a)
 			}
 		}
+		if i.Level < 0 {
+			v.add("items.yaml", id, "negative level %d", i.Level)
+		}
+		if _, ok := c.Actions[i.Grants]; i.Grants != "" && !ok {
+			v.add("items.yaml", id, "grants unknown action %q", i.Grants)
+		}
 		if !validWeaponType[i.WeaponType] {
 			v.add("items.yaml", id, "invalid weapon_type %q (want hast, distance or corps_a_corps)", i.WeaponType)
 		}

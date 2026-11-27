@@ -29,7 +29,7 @@ func TestFidelityCounts(t *testing.T) {
 			}
 		}
 	}
-	if !strings.Contains(out, "gather.normal") {
+	if !strings.Contains(out, "gather.high") {
 		t.Errorf("config guess keys missing:\n%s", out)
 	}
 }

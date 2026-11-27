@@ -56,6 +56,7 @@ func clone(s State) State {
 	out.Inventory = cloneMap(s.Inventory)
 	out.Equipped = cloneMap(s.Equipped)
 	out.Aptitudes = cloneMap(s.Aptitudes)
+	out.DailyDone = cloneMap(s.DailyDone)
 	if s.Camp != nil {
 		p := *s.Camp
 		out.Camp = &p
@@ -165,7 +166,10 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 				continue
 			}
 		}
-		if a.CampOnly && !owns(s, a.Requires) {
+		if a.CampOnly && !hasRequired(s, c, a) {
+			continue
+		}
+		if a.OncePerDay && s.DailyDone[a.ID] == today {
 			continue
 		}
 		out = append(out, a)
@@ -181,7 +185,7 @@ func Do(s *State, c *content.Content, cfg config.Config, r RNG, in Input, now ti
 	var err error
 	switch in.Action {
 	case ActionComaExit:
-		err = leaveComa(&w, cfg, now, &res)
+		err = leaveComa(&w, c, cfg, now, &res)
 	case ActionEat:
 		err = eat(&w, c, in.Eat, &res)
 	default:
@@ -194,20 +198,39 @@ func Do(s *State, c *content.Content, cfg config.Config, r RNG, in Input, now ti
 	return res, nil
 }
 
-func leaveComa(s *State, cfg config.Config, now time.Time, res *Result) error {
+func leaveComa(s *State, c *content.Content, cfg config.Config, now time.Time, res *Result) error {
 	if !s.InComa || now.Before(s.ComaUntil) {
 		return refuse("Vous n'êtes pas en mesure de sortir du coma.")
 	}
 	s.InComa = false
-	s.Vitals[content.Sante] = max(cfg.ComaWakeHealth, 1)
-	if s.Camp != nil {
-		s.Pos = *s.Camp
-	} else {
-		s.Pos = s.Start
+	wake := max(cfg.ComaWakeVitals, 1)
+	for _, v := range []content.Vital{content.Sante, content.Faim, content.Soif, content.Hygiene} {
+		s.Vitals[v] = wake
 	}
+	s.Vitals[content.Energie] = 100
+	s.Pos = wakePos(s, c)
 	visit(s, s.Pos)
 	res.Messages = append(res.Messages, "Vous sortez du coma.")
 	return nil
+}
+
+// CrashSiteTerrain is the terrain id of an island's crash site.
+const CrashSiteTerrain = "site_de_crash"
+
+// wakePos is where a player wakes from a coma: the camp, else the crash site of the
+// current island (first in reading order), else the start (forum:46409).
+func wakePos(s *State, c *content.Content) Pos {
+	if s.Camp != nil {
+		return *s.Camp
+	}
+	for row := 0; row < 9; row++ {
+		for col := 0; col < 9; col++ {
+			if id, ok := c.CellTerrain(s.Pos.Island, row, col); ok && id == CrashSiteTerrain {
+				return Pos{Island: s.Pos.Island, Row: row, Col: col}
+			}
+		}
+	}
+	return s.Start
 }
 
 func eat(s *State, c *content.Content, eatMap map[string]int, res *Result) error {
@@ -264,11 +287,21 @@ func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Inp
 	if !found {
 		return refuse("Cette action n'est pas possible ici.")
 	}
-	if !owns(s, act.Requires) {
+	if !hasRequired(s, c, act) {
 		return refuse("Il vous manque un objet nécessaire.")
 	}
 	if s.Vitals[content.Energie] < act.Energy {
 		return refuse("Vous n'avez pas assez d'énergie.")
+	}
+	if act.OncePerDay {
+		today := dayIn(now, location(cfg))
+		if s.DailyDone[act.ID] == today {
+			return refuse("Vous avez déjà fait cela aujourd'hui.")
+		}
+		if s.DailyDone == nil {
+			s.DailyDone = map[string]string{}
+		}
+		s.DailyDone[act.ID] = today // s is a working copy: dropped if the action is refused below
 	}
 	switch act.Kind {
 	case "move":
@@ -280,11 +313,15 @@ func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Inp
 		findBook(s, c, cfg, r, res)
 		return nil
 	case "drink", "wash":
-		if act.Vital == "" || act.Max < act.Min {
+		if act.Vital == "" || (act.GainPerLevel <= 0 && act.Max < act.Min) {
 			return refuse("Action indisponible.")
 		}
+		gain := act.GainPerLevel * EquipmentLevel(s, c, act)
+		if act.GainPerLevel <= 0 {
+			gain = act.Min + r.Intn(act.Max-act.Min+1)
+		}
 		s.Vitals[content.Energie] -= act.Energy
-		addVital(s, act.Vital, act.Min+r.Intn(act.Max-act.Min+1))
+		addVital(s, act.Vital, gain)
 		res.Messages = append(res.Messages, act.Name+".")
 	case "camp_install":
 		t, _ := terrainAt(c, s.Pos)
@@ -340,23 +377,6 @@ func move(s *State, c *content.Content, act content.Action, dir string, res *Res
 	s.Pos = dest
 	visit(s, dest)
 	res.Messages = append(res.Messages, "Vous vous déplacez : "+t.Name+".")
-	return nil
-}
-
-// gather treats an empty Quantity as "normal".
-func gather(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, res *Result) error {
-	rng := cfg.GatherNormal
-	if act.Quantity == "high" {
-		rng = cfg.GatherHigh
-	}
-	if act.Yields == "" || rng[1] < rng[0] {
-		return refuse("Action indisponible.")
-	}
-	q := rng[0] + r.Intn(rng[1]-rng[0]+1)
-	s.Vitals[content.Energie] -= act.Energy
-	s.Inventory[act.Yields] += q
-	res.Found = map[string]int{act.Yields: q}
-	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, act.Yields)))
 	return nil
 }
 

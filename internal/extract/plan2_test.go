@@ -190,3 +190,39 @@ func TestReconcileDropsEmptyUse(t *testing.T) {
 		t.Errorf("the use = %+v", u)
 	}
 }
+
+func TestCampEquipmentLevels(t *testing.T) {
+	b, _, err := Extract(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	byID := map[string]content.Item{}
+	for _, it := range b.Items {
+		byID[it.ID] = it
+	}
+	for id, want := range map[string]struct {
+		level  int
+		grants string
+	}{
+		"douche":                       {1, "prendre_une_douche"},
+		"douche_fermee":                {2, "prendre_une_douche"},
+		"douche_en_pierre":             {3, "prendre_une_douche"},
+		"douche_en_brique":             {7, "prendre_une_douche"},
+		"recuperateur_d_eau":           {1, "boire_de_l_eau"},
+		"recuperateur_d_eau_propre":    {2, "boire_de_l_eau"},
+		"recuperateur_d_eau_en_brique": {7, "boire_de_l_eau"},
+		"jardin":                       {1, "recolter_son_champ"},
+		"jardin_botanique":             {2, "recolter_son_champ"},
+		"potager":                      {3, "recolter_son_champ"},
+		"abri_de_fortune":              {1, ""},
+		"toit_en_tuile":                {7, ""},
+	} {
+		it := byID[id]
+		if it.Level != want.level || it.Grants != want.grants {
+			t.Errorf("%s: level %d grants %q, want %d %q", id, it.Level, it.Grants, want.level, want.grants)
+		}
+	}
+	if it := byID["fronde"]; it.Level != 0 || it.Grants != "" {
+		t.Errorf("fronde = level %d grants %q", it.Level, it.Grants)
+	}
+}

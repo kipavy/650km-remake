@@ -97,9 +97,12 @@ type Item struct {
 	// in wiki order (= order of preference).
 	Ammo []string `yaml:"ammo,omitempty"`
 	// WeaponType is hast, distance or corps_a_corps (weapons only).
-	WeaponType string   `yaml:"weapon_type,omitempty"`
-	Use        *ItemUse `yaml:"use,omitempty"`
-	Source     string   `yaml:"source"`
+	WeaponType string `yaml:"weapon_type,omitempty"`
+	// Level is the camp equipment level (1..7); Grants is the camp action it provides.
+	Level  int      `yaml:"level,omitempty"`
+	Grants string   `yaml:"grants,omitempty"`
+	Use    *ItemUse `yaml:"use,omitempty"`
+	Source string   `yaml:"source"`
 }
 
 // ItemUse is the effect of using (consuming) one unit of an item.

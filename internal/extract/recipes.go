@@ -311,12 +311,16 @@ func rowItems(p itemPage, src string) []rawItem {
 			if !ok {
 				bookCol = -1
 			}
+			actionCol, ok := col["nouvelle_action"]
+			if !ok {
+				actionCol = -1
+			}
 			ammoCol, ok := col["munitions"]
 			if !ok {
 				ammoCol = -1
 			}
 			for _, row := range table[1:] {
-				it, ok := rowItem(p, s, row, needCol, bookCol, ammoCol)
+				it, ok := rowItem(p, s, row, needCol, bookCol, ammoCol, actionCol)
 				if ok {
 					out = append(out, it)
 				}
@@ -326,7 +330,7 @@ func rowItems(p itemPage, src string) []rawItem {
 	return out
 }
 
-func rowItem(p itemPage, s section, row []string, needCol, bookCol, ammoCol int) (rawItem, bool) {
+func rowItem(p itemPage, s section, row []string, needCol, bookCol, ammoCol, actionCol int) (rawItem, bool) {
 	all := strings.Join(row, "\n")
 	m := itemNameRe.FindStringSubmatch(all)
 	if m == nil {
@@ -373,7 +377,43 @@ func rowItem(p itemPage, s section, row []string, needCol, bookCol, ammoCol int)
 	if l := lotRe.FindStringSubmatch(all); l != nil {
 		it.Count = atoi(l[1])
 	}
+	if p.Category == "camp" {
+		it.Level = campLevel(s, effect)
+		if actionCol >= 0 && actionCol < len(row) {
+			it.Grants = grantedAction(row[actionCol])
+		}
+	}
 	return it, true
+}
+
+var campLevelRe = regexp.MustCompile(`''Niveau\s*(\d+)''`)
+
+// campLevel reads a camp equipment level from its "===Niveau N===" section
+// (Équipement de base) or from the italic Niveau N line of its description.
+func campLevel(s section, effect string) int {
+	if s.under("Équipement de base") {
+		if m := levelRe.FindStringSubmatch(s.Title); m != nil {
+			return atoi(m[1])
+		}
+	}
+	if m := campLevelRe.FindStringSubmatch(effect); m != nil {
+		return atoi(m[1])
+	}
+	return 0
+}
+
+var italicRe = regexp.MustCompile(`''(.+?)''`)
+
+// grantedAction returns the id named by a "Nouvelle Action" cell, from its
+// action icon or its italic action name. Extract resolves it against the actions.
+func grantedAction(cell string) string {
+	if f := firstFile(cell); f != "" {
+		return ID(cleanName(stem(f)))
+	}
+	if m := italicRe.FindStringSubmatch(cell); m != nil {
+		return ID(wikitext.PlainText(m[1]))
+	}
+	return ""
 }
 
 func bookRef(cell string) string {

@@ -105,6 +105,9 @@ func actionTable(table [][]string, isResource map[string]bool, log *Log) []conte
 			}
 			if m := vitalRangeRe.FindStringSubmatch(qty); m != nil {
 				a.Min, a.Max = atoi(m[1]), atoi(m[2])
+			} else if g, ok := drinkGuess[a.ID]; ok {
+				a.Min, a.Max, a.Source = g[0], g[1], "guess"
+				log.Add("Valeurs devinées", "%s : gain %s %d à %d (guess, recherche « Écarts »), absent du wiki", a.ID, a.Vital, g[0], g[1])
 			} else {
 				a.Min, a.Max, a.Source = guessMin, guessMax, "guess"
 				log.Add("Valeurs devinées", "%s : gain %s %d à %d (guess), absent du wiki", a.ID, a.Vital, guessMin, guessMax)
@@ -142,7 +145,8 @@ func actionTable(table [][]string, isResource map[string]bool, log *Log) []conte
 			log.Add("Valeurs devinées", "%s : risque de maladie de base %v (guess, recherche §4)", a.ID, diseaseChance)
 		}
 		if campDaily[a.ID] {
-			a.OncePerDay = true
+			// Camp actions are free (Actions.wiki, Campement.wiki, forum:46409).
+			a.OncePerDay, a.Energy = true, 0
 			if a.Vital != "" {
 				a.GainPerLevel = campGainPerLevel
 			}
@@ -150,6 +154,15 @@ func actionTable(table [][]string, isResource map[string]bool, log *Log) []conte
 		out = append(out, a)
 	}
 	return out
+}
+
+// drinkGuess differentiates the terrain drinks the wiki gives no amount for:
+// the spring quenches "beaucoup plus que partout ailleurs" (forum:10888) and sea
+// water less (forum:46409). Amounts are a guess.
+var drinkGuess = map[string][2]int{
+	"boire_de_l_eau_salee":     {2, 8},
+	"boire_de_l_eau_fraiche":   {5, 15},
+	"boire_de_l_eau_de_source": {10, 30},
 }
 
 // diseaseChance is the base chance of catching a disease on a risky action

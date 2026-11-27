@@ -25,15 +25,20 @@ decay:                     # guess: ticks aligned on the hour / half hour
 
 coma:
   duration: "4h"
-  wake_health: 20          # guess
+  wake_vitals: 50          # santé, faim, soif, hygiène at wake-up; énergie goes to 100 (forum:46409)
 
-gather:
-  normal: [2, 6]           # guess
-  high: [5, 12]            # guess
+gather:                    # normal = round(randint(base) x (1 + bonus)), bonus capped at bonus_cap
+  base: [1, 10]            # forum:19402.50
+  scout_per_point: 0.02    # bois, feuille, pierre (forum:19402.100)
+  mastery_per_point: 0.02  # guess: maîtrise de la terre (fruits, os), de l'eau (coquillages)
+  bonus_cap: 1.40          # forum:19402.50 (max 140 %)
+  high: [1, 20]            # guess: x (1 + high_per_point x bûcheronnage / excavation)
+  high_per_point: 0.0667   # guess: 60 at 30 points (forum:26475.100)
+  small: [1, 5]            # guess: ramasser des galets
 
 books:
   find_chance: 0.03        # guess
 
-craft_energy: 5            # guess
+craft_energy: 0            # guess: no source gives a crafting cost
 
 secure_cookies: false      # true behind a TLS reverse proxy: session and flash cookies get Secure

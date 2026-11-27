@@ -288,10 +288,13 @@ func TestActions(t *testing.T) {
 	check("ramasser_des_feuilles", content.Action{Kind: "gather", Energy: 5, Yields: "feuille", Quantity: "normal", Source: "wiki"})
 	check("couper_du_bois", content.Action{Kind: "gather", Energy: 5, Yields: "bois", Quantity: "high", Requires: "hache_de_bucheron", Source: "wiki"})
 	check("ramasser_des_galets", content.Action{Kind: "gather", Energy: 5, Yields: "pierre", Quantity: "small", Source: "wiki"})
-	check("prendre_une_douche", content.Action{Kind: "wash", Energy: 5, Vital: "hygiene", Min: 5, Max: 35, CampOnly: true, Requires: "douche", OncePerDay: true, GainPerLevel: 5, Source: "wiki"})
-	check("boire_de_l_eau", content.Action{Kind: "drink", Energy: 5, Vital: "soif", Min: 5, Max: 35, CampOnly: true, Requires: "recuperateur_d_eau", OncePerDay: true, GainPerLevel: 5, Source: "wiki"})
+	check("prendre_une_douche", content.Action{Kind: "wash", Energy: 0, Vital: "hygiene", Min: 5, Max: 35, CampOnly: true, Requires: "douche", OncePerDay: true, GainPerLevel: 5, Source: "wiki"})
+	check("boire_de_l_eau", content.Action{Kind: "drink", Energy: 0, Vital: "soif", Min: 5, Max: 35, CampOnly: true, Requires: "recuperateur_d_eau", OncePerDay: true, GainPerLevel: 5, Source: "wiki"})
+	check("recolter_son_champ", content.Action{Kind: "gather", Energy: 0, Yields: "fruits_et_legumes", Quantity: "normal", Requires: "jardin", CampOnly: true, OncePerDay: true, Source: "guess"})
+	check("boire_de_l_eau_fraiche", content.Action{Kind: "drink", Energy: 5, Vital: "soif", Min: 5, Max: 15, Disease: 0.05, Source: "guess"})
+	check("boire_de_l_eau_de_source", content.Action{Kind: "drink", Energy: 5, Vital: "soif", Min: 10, Max: 30, Disease: 0.05, Source: "guess"})
 	check("se_laver", content.Action{Kind: "wash", Energy: 5, Vital: "hygiene", Min: 5, Max: 20, Disease: 0.05, Source: "guess"})
-	check("boire_de_l_eau_salee", content.Action{Kind: "drink", Energy: 5, Vital: "soif", Min: 5, Max: 20, Source: "guess"})
+	check("boire_de_l_eau_salee", content.Action{Kind: "drink", Energy: 5, Vital: "soif", Min: 2, Max: 8, Source: "guess"})
 	if a := byID["recolter_des_champignons"]; a.Disease != 0.05 || a.Source != "guess" {
 		t.Errorf("recolter_des_champignons = %+v", a)
 	}

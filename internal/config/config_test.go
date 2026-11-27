@@ -27,11 +27,14 @@ func TestConfigDefaults(t *testing.T) {
 	if c.Decay[content.Faim] != 2 || c.Decay[content.Soif] != 1 || c.Decay[content.Hygiene] != 1 {
 		t.Errorf("Decay = %v", c.Decay)
 	}
-	if c.GatherNormal != [2]int{2, 6} || c.GatherHigh != [2]int{5, 12} {
-		t.Errorf("Gather = %v %v", c.GatherNormal, c.GatherHigh)
+	if c.GatherBase != [2]int{1, 10} || c.GatherHigh != [2]int{1, 20} || c.GatherSmall != [2]int{1, 5} {
+		t.Errorf("Gather = %v %v %v", c.GatherBase, c.GatherHigh, c.GatherSmall)
 	}
-	if c.BookFindChance != 0.03 || c.CraftEnergy != 5 || c.ComaWakeHealth != 20 {
-		t.Errorf("BookFindChance/CraftEnergy/ComaWakeHealth = %v/%v/%v", c.BookFindChance, c.CraftEnergy, c.ComaWakeHealth)
+	if c.GatherScoutPerPoint != 0.02 || c.GatherMasteryPerPoint != 0.02 || c.GatherHighPerPoint != 0.0667 || c.GatherBonusCap != 1.4 {
+		t.Errorf("Gather bonus = %v %v %v %v", c.GatherScoutPerPoint, c.GatherMasteryPerPoint, c.GatherHighPerPoint, c.GatherBonusCap)
+	}
+	if c.BookFindChance != 0.03 || c.CraftEnergy != 0 || c.ComaWakeVitals != 50 {
+		t.Errorf("BookFindChance/CraftEnergy/ComaWakeVitals = %v/%v/%v", c.BookFindChance, c.CraftEnergy, c.ComaWakeVitals)
 	}
 	if c.Listen != ":8650" || c.DB != "650km.db" || c.Assets != "assets" || c.Data != "data" {
 		t.Errorf("paths = %q %q %q %q", c.Listen, c.DB, c.Assets, c.Data)
@@ -48,15 +51,33 @@ func writeCfg(t *testing.T, body string) string {
 }
 
 func TestLoadOverridesDefaults(t *testing.T) {
-	c, err := Load(writeCfg(t, "gather:\n  normal: [1, 3]\nenergy:\n  every: 10m\ntime:\n  timezone: UTC\n"))
+	c, err := Load(writeCfg(t, "gather:\n  base: [1, 3]\n  scout_per_point: 0.05\nenergy:\n  every: 10m\ntime:\n  timezone: UTC\n"))
 	if err != nil {
 		t.Fatal(err)
 	}
-	if c.GatherNormal != [2]int{1, 3} {
-		t.Errorf("GatherNormal = %v", c.GatherNormal)
+	if c.GatherBase != [2]int{1, 3} || c.GatherScoutPerPoint != 0.05 {
+		t.Errorf("GatherBase = %v, scout %v", c.GatherBase, c.GatherScoutPerPoint)
 	}
-	if c.GatherHigh != [2]int{5, 12} || c.EnergyRegenEvery != 10*time.Minute || c.Location.String() != "UTC" {
+	if c.GatherHigh != [2]int{1, 20} || c.EnergyRegenEvery != 10*time.Minute || c.Location.String() != "UTC" {
 		t.Errorf("unexpected: %v %v %v", c.GatherHigh, c.EnergyRegenEvery, c.Location)
+	}
+}
+
+// Old configs keep loading: gather.normal and coma.wake_health map onto the new keys.
+func TestLoadLegacyKeys(t *testing.T) {
+	c, err := Load(writeCfg(t, "gather:\n  normal: [2, 6]\ncoma:\n  wake_health: 20\n"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if c.GatherBase != [2]int{2, 6} || c.ComaWakeVitals != 20 {
+		t.Errorf("GatherBase %v ComaWakeVitals %d", c.GatherBase, c.ComaWakeVitals)
+	}
+	c, err = Load(writeCfg(t, "gather:\n  normal: [2, 6]\n  base: [1, 4]\ncoma:\n  wake_health: 20\n  wake_vitals: 60\n"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if c.GatherBase != [2]int{1, 4} || c.ComaWakeVitals != 60 {
+		t.Errorf("new keys must win: GatherBase %v ComaWakeVitals %d", c.GatherBase, c.ComaWakeVitals)
 	}
 }
 
@@ -67,6 +88,9 @@ func TestLoadRejectsNegative(t *testing.T) {
 		"gather:\n  high: [9, 3]\n",
 		"books:\n  find_chance: 1.5\n",
 		"coma:\n  wake_health: 0\n",
+		"coma:\n  wake_vitals: 101\n",
+		"gather:\n  small: [3, 1]\n",
+		"gather:\n  bonus_cap: -1\n",
 		"time:\n  timezone: Nowhere/Land\n",
 		"decay:\n  faim: -1\n",
 		"typo_key: 1\n",
@@ -90,7 +114,9 @@ func TestLoadExampleIsDefault(t *testing.T) {
 		t.Fatal(err)
 	}
 	d := Default()
-	if c.GatherNormal != d.GatherNormal || c.EnergyRegenEvery != d.EnergyRegenEvery || c.ComaDuration != d.ComaDuration ||
+	if c.GatherBase != d.GatherBase || c.GatherHigh != d.GatherHigh || c.GatherSmall != d.GatherSmall ||
+		c.GatherScoutPerPoint != d.GatherScoutPerPoint || c.GatherHighPerPoint != d.GatherHighPerPoint ||
+		c.CraftEnergy != d.CraftEnergy || c.ComaWakeVitals != d.ComaWakeVitals || c.EnergyRegenEvery != d.EnergyRegenEvery || c.ComaDuration != d.ComaDuration ||
 		c.BookFindChance != d.BookFindChance || c.Listen != d.Listen || c.Decay[content.Faim] != 2 {
 		t.Errorf("example differs from defaults: %+v", c)
 	}
@@ -103,5 +129,17 @@ func TestLoadSecureCookies(t *testing.T) {
 	c, err := Load(writeCfg(t, "secure_cookies: true\n"))
 	if err != nil || !c.SecureCookies {
 		t.Errorf("%v %v", c.SecureCookies, err)
+	}
+}
+
+func TestExampleDropsLegacyKeys(t *testing.T) {
+	b, err := os.ReadFile("../../config.example.yaml")
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, k := range []string{"wake_health", "normal:"} {
+		if strings.Contains(string(b), k) {
+			t.Errorf("config.example.yaml still documents %q", k)
+		}
 	}
 }

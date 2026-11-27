@@ -36,11 +36,18 @@ type rawConfig struct {
 	} `yaml:"decay"`
 	Coma struct {
 		Duration   *duration `yaml:"duration"`
-		WakeHealth *int      `yaml:"wake_health"`
+		WakeVitals *int      `yaml:"wake_vitals"`
+		WakeHealth *int      `yaml:"wake_health"` // legacy alias of wake_vitals
 	} `yaml:"coma"`
 	Gather struct {
-		Normal *[2]int `yaml:"normal"`
-		High   *[2]int `yaml:"high"`
+		Base            *[2]int  `yaml:"base"`
+		Normal          *[2]int  `yaml:"normal"` // legacy alias of base
+		High            *[2]int  `yaml:"high"`
+		Small           *[2]int  `yaml:"small"`
+		ScoutPerPoint   *float64 `yaml:"scout_per_point"`
+		MasteryPerPoint *float64 `yaml:"mastery_per_point"`
+		HighPerPoint    *float64 `yaml:"high_per_point"`
+		BonusCap        *float64 `yaml:"bonus_cap"`
 	} `yaml:"gather"`
 	Books struct {
 		FindChance *float64 `yaml:"find_chance"`
@@ -106,9 +113,16 @@ func Load(path string) (Config, error) {
 	set(&c.EnergyRegen, r.Energy.Regen)
 	setDur(&c.EnergyRegenEvery, r.Energy.Every)
 	setDur(&c.ComaDuration, r.Coma.Duration)
-	set(&c.ComaWakeHealth, r.Coma.WakeHealth)
-	set(&c.GatherNormal, r.Gather.Normal)
+	set(&c.ComaWakeVitals, r.Coma.WakeHealth)
+	set(&c.ComaWakeVitals, r.Coma.WakeVitals)
+	set(&c.GatherBase, r.Gather.Normal)
+	set(&c.GatherBase, r.Gather.Base)
 	set(&c.GatherHigh, r.Gather.High)
+	set(&c.GatherSmall, r.Gather.Small)
+	set(&c.GatherScoutPerPoint, r.Gather.ScoutPerPoint)
+	set(&c.GatherMasteryPerPoint, r.Gather.MasteryPerPoint)
+	set(&c.GatherHighPerPoint, r.Gather.HighPerPoint)
+	set(&c.GatherBonusCap, r.Gather.BonusCap)
 	set(&c.BookFindChance, r.Books.FindChance)
 	set(&c.CraftEnergy, r.CraftEnergy)
 	c.SecureCookies = r.SecureCookies
@@ -147,12 +161,18 @@ func Load(path string) (Config, error) {
 	if c.ComaDuration <= 0 {
 		bad("coma.duration: must be > 0, got %v", c.ComaDuration)
 	}
-	if c.ComaWakeHealth < 1 || c.ComaWakeHealth > 100 {
-		bad("coma.wake_health: must be in 1..100, got %d", c.ComaWakeHealth)
+	if c.ComaWakeVitals < 1 || c.ComaWakeVitals > 100 {
+		bad("coma.wake_vitals: must be in 1..100, got %d", c.ComaWakeVitals)
 	}
-	for key, g := range map[string][2]int{"gather.normal": c.GatherNormal, "gather.high": c.GatherHigh} {
+	for key, g := range map[string][2]int{"gather.base": c.GatherBase, "gather.high": c.GatherHigh, "gather.small": c.GatherSmall} {
 		if g[0] < 0 || g[0] > g[1] {
 			bad("%s: need 0 <= min <= max, got [%d, %d]", key, g[0], g[1])
+		}
+	}
+	for key, f := range map[string]float64{"gather.scout_per_point": c.GatherScoutPerPoint, "gather.mastery_per_point": c.GatherMasteryPerPoint,
+		"gather.high_per_point": c.GatherHighPerPoint, "gather.bonus_cap": c.GatherBonusCap} {
+		if f < 0 {
+			bad("%s: must be >= 0, got %v", key, f)
 		}
 	}
 	if c.BookFindChance < 0 || c.BookFindChance > 1 {

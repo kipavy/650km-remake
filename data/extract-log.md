@@ -156,6 +156,7 @@
 - aptitude instinct_predateur (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
 - aptitude main_guerisseuse (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
 - aptitude symbiose (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
+- arbuste_a_guarana : action recolter_des_graines_de_guarana non modélisée, ignorée
 - artefact armoire_normande (Artefacts de ressource) ignoré : effet non modélisé
 - artefact baton_de_sourcier (Artefacts de caractéristiques) ignoré : effet non modélisé
 - artefact boite_a_pharmacie (Artefacts de caractéristiques) ignoré : effet non modélisé
@@ -177,6 +178,17 @@
 - artefact squelette_d_animal (Artefacts de ressource) ignoré : effet non modélisé
 - artefact statue_grecque (Artefacts de ressource) ignoré : effet non modélisé
 - artefact vieille_couverture (Artefacts de ressource) ignoré : effet non modélisé
+- bassin_de_pisciculture : action pecher_des_poissons_d_elevage non modélisée, ignorée
+- bassin_de_pisciculture_a_bac : action pecher_des_poissons_d_elevage non modélisée, ignorée
+- monument_d_inaho : action faire_une_priere non modélisée, ignorée
+- monument_de_karaho : action faire_une_priere non modélisée, ignorée
+- monument_de_melanah : action faire_une_priere non modélisée, ignorée
+- monument_de_mokona : action faire_une_priere non modélisée, ignorée
+- monument_de_shaolan : action faire_une_priere non modélisée, ignorée
+- oeuf_de_bebe_dino : action nourrir_le_bebe_dino_100_viandes non modélisée, ignorée
+- oeuf_geant : action rechauffer_votre_oeuf non modélisée, ignorée
+- oeuf_geant_colore : action rechauffer_votre_oeuf non modélisée, ignorée
+- petit_dino : action chasse_avec_le_petit_dino non modélisée, ignorée
 - recette alambic_en_fer : condition « Livre de métallurgie 4 » non modélisée
 - recette alambic_en_tole : condition « Livre de métallurgie 2 » non modélisée
 - recette bassin_de_pisciculture : condition « Pêche : 10 » non modélisée
@@ -243,11 +255,11 @@
 - angine : gravité 2 (guess, recherche §4)
 - asthme : gravité 3 (guess, recherche §4)
 - boire_de_l_eau_d_un_cactus : gain soif 5 à 20 (guess), absent du wiki
-- boire_de_l_eau_de_source : gain soif 5 à 20 (guess), absent du wiki
+- boire_de_l_eau_de_source : gain soif 10 à 30 (guess, recherche « Écarts »), absent du wiki
 - boire_de_l_eau_de_source : risque de maladie de base 0.05 (guess, recherche §4)
-- boire_de_l_eau_fraiche : gain soif 5 à 20 (guess), absent du wiki
+- boire_de_l_eau_fraiche : gain soif 5 à 15 (guess, recherche « Écarts »), absent du wiki
 - boire_de_l_eau_fraiche : risque de maladie de base 0.05 (guess, recherche §4)
-- boire_de_l_eau_salee : gain soif 5 à 20 (guess), absent du wiki
+- boire_de_l_eau_salee : gain soif 2 à 8 (guess, recherche « Écarts »), absent du wiki
 - bronchite : gravité 3 (guess, recherche §4)
 - canne_a_peche : emplacement "outil" (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement
 - collet_tranchant : emplacement "outil" (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement

@@ -15,7 +15,7 @@
   name: Boire de l'eau
   image: Boir_de_l'eau.gif
   kind: drink
-  energy: 5
+  energy: 0
   yields: ""
   quantity: ""
   requires: recuperateur_d_eau
@@ -49,8 +49,8 @@
   requires: ""
   camp_only: false
   vital: soif
-  min: 5
-  max: 20
+  min: 10
+  max: 30
   disease: 0.05
   source: guess
 - id: boire_de_l_eau_fraiche
@@ -64,7 +64,7 @@
   camp_only: false
   vital: soif
   min: 5
-  max: 20
+  max: 15
   disease: 0.05
   source: guess
 - id: boire_de_l_eau_salee
@@ -77,8 +77,8 @@
   requires: ""
   camp_only: false
   vital: soif
-  min: 5
-  max: 20
+  min: 2
+  max: 8
   source: guess
 - id: ceuillir_des_fruits
   name: Ceuillir des fruits
@@ -175,7 +175,7 @@
   name: Prendre une douche
   image: Prendre_une_douche.gif
   kind: wash
-  energy: 5
+  energy: 0
   yields: ""
   quantity: ""
   requires: douche
@@ -360,7 +360,7 @@
   name: Récolter son champ
   image: ""
   kind: gather
-  energy: 5
+  energy: 0
   yields: fruits_et_legumes
   quantity: normal
   requires: jardin

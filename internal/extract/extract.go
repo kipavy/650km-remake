@@ -58,6 +58,7 @@ func Extract(dir string) (*Bundle, *Log, error) {
 		return nil, nil, err
 	}
 	reconcileAnimalsAndDiseases(b, log)
+	resolveGrants(b, log)
 
 	for _, id := range sortedKeys(mapMarine) {
 		log.Add("Corrections", "%s : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — %s", id, mapMarine[id])
@@ -172,5 +173,28 @@ func reconcileAnimalsAndDiseases(b *Bundle, log *Log) {
 			continue
 		}
 		b.Items[i].Use = &u
+	}
+}
+
+// resolveGrants maps each camp item's "Nouvelle Action" reference (action id or
+// icon name, e.g. "Boir de l'eau.gif") to an extracted action, dropping the others.
+func resolveGrants(b *Bundle, log *Log) {
+	byRef := map[string]string{}
+	for _, a := range b.Actions {
+		byRef[a.ID] = a.ID
+		if a.Image != "" {
+			byRef[ID(cleanName(stem(a.Image)))] = a.ID
+		}
+	}
+	for i, it := range b.Items {
+		if it.Grants == "" {
+			continue
+		}
+		if id, ok := byRef[it.Grants]; ok {
+			b.Items[i].Grants = id
+			continue
+		}
+		log.Add("Non modélisé", "%s : action %s non modélisée, ignorée", it.ID, it.Grants)
+		b.Items[i].Grants = ""
 	}
 }
