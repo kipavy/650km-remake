@@ -50,10 +50,21 @@ func (s *server) base(w http.ResponseWriter, r *http.Request, st *game.State) pa
 // loadState applies Advance, saves, and returns a copy; ok is false when a response was already written.
 // A player without state goes to onNew, or is redirected to jouer.html when onNew is nil.
 func (s *server) loadState(w http.ResponseWriter, r *http.Request, onNew func(uid int64)) (game.State, bool) {
+	st, _, ok := s.load(w, r, onNew, false)
+	return st, ok
+}
+
+// load is loadState; with takeLog it also returns the log lines not shown yet and marks them seen.
+func (s *server) load(w http.ResponseWriter, r *http.Request, onNew func(uid int64), takeLog bool) (game.State, []string, bool) {
+	var lines []string
 	uid, _ := currentUser(r)
 	var st game.State
 	err := s.st.WithPlayer(uid, func(p *game.State) error {
+		game.Repair(p, s.content)
 		game.Advance(p, s.content, s.cfg, s.now())
+		if takeLog {
+			lines = game.TakeLog(p)
+		}
 		st = *p
 		return nil
 	})
@@ -63,13 +74,13 @@ func (s *server) loadState(w http.ResponseWriter, r *http.Request, onNew func(ui
 		} else {
 			http.Redirect(w, r, "/jeu/jouer.html", http.StatusSeeOther)
 		}
-		return st, false
+		return st, nil, false
 	}
 	if err != nil {
 		s.serverError(w, err)
-		return st, false
+		return st, nil, false
 	}
-	return st, true
+	return st, lines, true
 }
 
 type mutation func(st *game.State) (game.Result, error)

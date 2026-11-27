@@ -30,8 +30,7 @@
                 </div>
             </fieldset>
         </div>
-        {{if .InComa}}<div id="maladie" class="maladie-texte">Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</div>{{end}}
-    </div>
+            </div>
 
     <div id="equipement">
         {{range $i, $row := .Equipment}}{{range $j, $c := $row}}{{if and (eq $i 0) (eq $j 0)}}<div id="equipement-attaque"><p>{{$.Attack}}</p></div>{{else if and (eq $i 0) (eq $j 2)}}<div id="equipement-defense"><p>{{$.Defense}}</p></div>{{else}}<div class="equipement-case">{{if $c.Image}}<img src="{{$c.Image}}" alt="{{$c.Name}}" title="{{$c.Name}}" />{{else if $c.Silhouette}}<img src="{{$c.Silhouette}}" alt="" />{{end}}</div>{{end}}{{end}}{{end}}
@@ -46,7 +45,7 @@
             {{else}}<p>Aucune action possible ici.</p>{{end}}
         </fieldset>
     </div>
-    <div id="resultat">{{template "flash" .Flash}}</div>
+    <div id="resultat">{{template "flash" .Flash}}{{if .InComa}}<div id="maladie" class="maladie-texte">Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</div>{{end}}{{with .Journal}}<div id="journal">{{range .}}<i>{{.}}</i><br />{{end}}</div>{{end}}</div>
 </div>
 
 <div id="jouer-middle">

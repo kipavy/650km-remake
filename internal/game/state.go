@@ -32,6 +32,7 @@ type State struct {
 	LastEnergy     time.Time
 	LastDay        string // YYYY-MM-DD, cfg.Location
 	Log            []string
+	LogSeen        int                 `json:",omitempty"` // Log lines already shown
 	Created        time.Time           `json:",omitzero"`
 	Visited        map[string][]string `json:",omitempty"` // island id -> discovered cell labels
 }

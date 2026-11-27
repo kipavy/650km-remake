@@ -8,6 +8,7 @@ import (
 	"strings"
 	"sync"
 	"testing"
+	"time"
 
 	"km650/internal/content"
 	"km650/internal/game"
@@ -418,5 +419,43 @@ func TestEquippedItemReplacesSilhouette(t *testing.T) {
 	}
 	if !strings.Contains(body, "Arme_grand.gif") {
 		t.Error("empty weapon slot lost its silhouette")
+	}
+}
+
+func TestComaMessageInResultAreaAndLogShownOnce(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	e.setState(t, func(s *game.State) {
+		s.InComa = true
+		s.ComaUntil = e.clock.Add(3 * time.Hour)
+		s.Log = []string{"Vous sombrez dans le coma."}
+	})
+	body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String()
+	i := strings.Index(body, `<div id="resultat">`)
+	if i < 0 || !strings.Contains(body[i:], "Vous êtes dans le coma jusqu'au") || !strings.Contains(body[i:], "Vous sombrez dans le coma.") {
+		t.Fatalf("coma message or log line not in #resultat")
+	}
+	if strings.Contains(body[:i], "jusqu'au") {
+		t.Error("coma message still outside #resultat")
+	}
+	again := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String()
+	if strings.Contains(again, "Vous sombrez dans le coma.") {
+		t.Error("log line shown twice")
+	}
+	if got := e.state(t); got.LogSeen != len(got.Log) {
+		t.Errorf("LogSeen %d, Log %v", got.LogSeen, got.Log)
+	}
+}
+
+func TestLoadRepairsPosition(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	e.setState(t, func(s *game.State) { s.Pos = game.Pos{Island: "disparue", Row: 3, Col: 3} })
+	body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String()
+	if !strings.Contains(body, "Vous vous réveillez ailleurs") {
+		t.Error("repair not announced")
+	}
+	if p := e.state(t).Pos; p.Island == "disparue" {
+		t.Errorf("pos %+v", p)
 	}
 }
