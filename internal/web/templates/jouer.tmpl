@@ -33,7 +33,7 @@
             </div>
 
     <div id="equipement">
-        {{range $i, $row := .Equipment}}{{range $j, $c := $row}}{{if and (eq $i 0) (eq $j 0)}}<div id="equipement-attaque"><p>{{$.Attack}}</p></div>{{else if and (eq $i 0) (eq $j 2)}}<div id="equipement-defense"><p>{{$.Defense}}</p></div>{{else}}<div class="equipement-case">{{if $c.Image}}<img src="{{$c.Image}}" alt="{{$c.Name}}" title="{{$c.Name}}" />{{else if $c.Silhouette}}<img src="{{$c.Silhouette}}" alt="" />{{end}}</div>{{end}}{{end}}{{end}}
+        {{range $i, $row := .Equipment}}{{range $j, $c := $row}}{{if and (eq $i 0) (eq $j 0)}}<div id="equipement-attaque"><p>{{$.Attack}}</p></div>{{else if and (eq $i 0) (eq $j 2)}}<div id="equipement-defense"><p>{{$.Defense}}</p></div>{{else}}<div class="equipement-case">{{if $c.Image}}<img src="{{$c.Image}}" alt="{{$c.Name}}" title="{{$c.Name}}" />{{if $c.Solidity}}<div class="equipement-jauge" title="{{$c.Solidity}}"><span class="jauge" style="width:{{$c.WearWidth}}px;height:4px;margin-left:6px;background:#9b856d"></span></div>{{end}}{{else if $c.Silhouette}}<img src="{{$c.Silhouette}}" alt="" />{{end}}</div>{{end}}{{end}}{{end}}
     </div>
 </div>
 
@@ -43,6 +43,7 @@
             <legend>Actions disponibles</legend>
             {{range .Actions}}<div class="action-icone"><form action="/jeu/action.html" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" />{{with .Islands}}<select name="ile" title="Île de destination">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}{{with .Items}}<select name="objet" title="Piège à poser">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}<button type="submit" name="action" value="{{.ID}}" title="{{.Name}}{{if .Energy}} ({{.Energy}} % d'énergie){{end}}">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="60" height="60" />{{else}}{{.Name}}{{end}}</button></form></div>
             {{else}}<p>Aucune action possible ici.</p>{{end}}
+            {{range .Traps}}<p class="piege-pose" style="clear:both">{{.}}</p>{{end}}
         </fieldset>
     </div>
     <div id="resultat">{{template "flash" .Flash}}{{template "combat" .Combat}}{{if or .InComa .Disease}}<div id="maladie" class="maladie-texte">{{if .InComa}}<p>Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</p>{{end}}{{with .Disease}}{{if $.InComa}}<br />{{end}}<p>Vous êtes malade : {{.Name}}{{if .Effect}} ({{.Effect}}){{end}} jusqu'au {{.Until}}.</p>{{end}}</div>{{end}}{{with .Journal}}<div id="journal">{{range .}}<i>{{.}}</i><br />{{end}}</div>{{end}}</div>

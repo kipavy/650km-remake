@@ -2,6 +2,8 @@ package web
 
 import (
 	"errors"
+	"fmt"
+	"math"
 	"net/http"
 	"net/url"
 	"slices"
@@ -196,14 +198,63 @@ type stockView struct {
 	Equippable      bool
 	Usable          bool
 	Equipped        bool
+	Solidity        string // of the worn exemplar, "" for items that never wear
 }
 
-type slotView struct{ Slot, Name, Image, Silhouette string }
+// percent formats a fraction as a French percentage number (0.1 -> "10", 0.125 -> "12,5").
+func percent(x float64) string {
+	return strings.Replace(strconv.FormatFloat(math.Round(x*1000)/10, 'f', -1, 64), ".", ",", 1)
+}
+
+type slotView struct {
+	Slot, Label, Name, Image, Silhouette string
+	Solidity                             string // "Solidité : 7 / 20", "" for items that never wear
+	WearWidth                            int    // px of the #equipement gauge
+}
+
+// slotLabels names the equipment slots.
+var slotLabels = map[string]string{
+	"arme": "Arme", "bouclier": "Bouclier", "corps": "Corps", "jambes": "Jambes", "main_droite": "Main droite",
+	"main_gauche": "Main gauche", "outil": "Outil", "pieds": "Pieds", "tete": "Tête",
+}
+
+const wearGaugeWidth = 48 // px, under a 60 px #equipement slot
+
+// solidity is the durability left of the worn exemplar of id and its maximum; ok is false
+// for items that never wear.
+func (s *server) solidity(st *game.State, id string) (left, total int, ok bool) {
+	it, known := s.content.Items[id]
+	if !known || it.Durability <= 0 {
+		return 0, 0, false
+	}
+	left = it.Durability
+	if w, worn := st.Wear[id]; worn {
+		left = min(max(w, 0), it.Durability)
+	}
+	return left, it.Durability, true
+}
+
+// equippedView describes the item id equipped in slot, with its solidity.
+func (s *server) equippedView(st *game.State, slot, id string) slotView {
+	v := slotView{Slot: slot, Label: slotLabels[slot], Name: s.name(id), Image: s.image(id)}
+	if v.Label == "" {
+		v.Label = slot
+	}
+	if left, total, ok := s.solidity(st, id); ok {
+		v.Solidity = fmt.Sprintf("Solidité : %d / %d", left, total)
+		v.WearWidth = left * wearGaugeWidth / total
+	}
+	return v
+}
+
+type buffView struct{ Name, Effect, Until string }
 
 type inventaireData struct {
 	pageBase
 	Resources, Items []stockView
 	Equipped         []slotView
+	AP               int
+	Buffs            []buffView
 }
 
 func (s *server) inventaire(w http.ResponseWriter, r *http.Request) {
@@ -211,11 +262,27 @@ func (s *server) inventaire(w http.ResponseWriter, r *http.Request) {
 	if !ok {
 		return
 	}
-	d := inventaireData{pageBase: s.base(w, r, &st)}
+	d := inventaireData{pageBase: s.base(w, r, &st), AP: st.AP}
 	equipped := map[string]bool{}
 	for slot, id := range st.Equipped {
 		equipped[id] = true
-		d.Equipped = append(d.Equipped, slotView{Slot: slot, Name: s.name(id), Image: s.image(id)})
+		d.Equipped = append(d.Equipped, s.equippedView(&st, slot, id))
+	}
+	for _, b := range st.Buffs {
+		if !s.now().Before(b.Until) {
+			continue
+		}
+		ids := make([]string, 0, len(b.Gather))
+		for id := range b.Gather {
+			ids = append(ids, id)
+		}
+		sort.Strings(ids)
+		parts := make([]string, len(ids))
+		for i, id := range ids {
+			parts[i] = "+" + percent(b.Gather[id]) + " % " + s.name(id)
+		}
+		d.Buffs = append(d.Buffs, buffView{Name: s.name(b.Item), Effect: strings.Join(parts, ", "),
+			Until: b.Until.In(s.cfg.Location).Format("02/01 à 15h04")})
 	}
 	sort.Slice(d.Equipped, func(i, j int) bool { return d.Equipped[i].Slot < d.Equipped[j].Slot })
 	for id, q := range st.Inventory {
@@ -233,6 +300,9 @@ func (s *server) inventaire(w http.ResponseWriter, r *http.Request) {
 		v.Equippable = s.content.Items[id].Slot != ""
 		v.Usable = s.content.Items[id].Use != nil
 		v.Equipped = equipped[id]
+		if left, total, ok := s.solidity(&st, id); ok {
+			v.Solidity = fmt.Sprintf("solidité %d / %d", left, total)
+		}
 		d.Items = append(d.Items, v)
 	}
 	for _, l := range [][]stockView{d.Resources, d.Items} {

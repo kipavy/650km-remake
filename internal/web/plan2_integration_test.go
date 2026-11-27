@@ -1,0 +1,276 @@
+package web
+
+import (
+	"net/http"
+	"net/url"
+	"slices"
+	"sort"
+	"strings"
+	"testing"
+	"time"
+
+	"km650/internal/config"
+	"km650/internal/content"
+	"km650/internal/game"
+)
+
+// scriptRNG returns the queued values, then 0.999 (no probability triggers) and 0.
+// Queued Intn values are clamped to n-1.
+type scriptRNG struct {
+	floats []float64
+	ints   []int
+}
+
+func (r *scriptRNG) Float64() float64 {
+	if len(r.floats) == 0 {
+		return 0.999
+	}
+	v := r.floats[0]
+	r.floats = r.floats[1:]
+	return v
+}
+
+func (r *scriptRNG) Intn(n int) int {
+	if len(r.ints) == 0 {
+		return 0
+	}
+	v := r.ints[0]
+	r.ints = r.ints[1:]
+	return min(v, n-1)
+}
+
+// findCell returns the first cell, in island then reading order, whose terrain satisfies ok.
+func findCell(c *content.Content, ok func(island string, t content.Terrain) bool) (game.Pos, bool) {
+	ids := make([]string, 0, len(c.Islands))
+	for id := range c.Islands {
+		ids = append(ids, id)
+	}
+	sort.Strings(ids)
+	for _, id := range ids {
+		for row := 0; row < 9; row++ {
+			for col := 0; col < 9; col++ {
+				p := game.Pos{Island: id, Row: row, Col: col}
+				if t, found := game.TerrainAt(c, p); found && ok(id, t) {
+					return p, true
+				}
+			}
+		}
+	}
+	return game.Pos{}, false
+}
+
+// resultat is the #resultat block of a page.
+func resultat(t *testing.T, body string) string {
+	t.Helper()
+	i := strings.Index(body, `<div id="resultat">`)
+	if i < 0 {
+		t.Fatal("no #resultat")
+	}
+	return body[i:]
+}
+
+// TestRealDataPlan2 plays the Plan 2 mechanics over HTTP on the real data/ content:
+// tea, hunting, dolphin, collet, then a disease until it expires.
+func TestRealDataPlan2(t *testing.T) {
+	rng := &scriptRNG{}
+	e := newEnvWith(t, "../../assets", "../../data", nil, nil, WithRNG(rng))
+	c, err := content.Load("../../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	cfg := config.Default()
+
+	// « Chasser » / « Chasser un animal marin » are only offered where such animals live.
+	for id, tr := range c.Terrains {
+		for _, a := range tr.Actions {
+			if a != "chasser" && a != "chasser_un_animal_marin" {
+				continue
+			}
+			marine := a == "chasser_un_animal_marin"
+			if !slices.ContainsFunc(tr.Animals, func(an string) bool { return c.Animals[an].Marine == marine }) {
+				t.Errorf("terrain %s offers %s without such animals", id, a)
+			}
+		}
+	}
+
+	e.register(t, "Robinson", "vendredi")
+	ck := sessionCookie(e.login(t, "Robinson", "vendredi", false))
+	if ck == nil {
+		t.Fatal("no session cookie")
+	}
+	if rec := e.do(t, "GET", "/jeu/jouer.html", nil, ck); rec.Code != http.StatusOK {
+		t.Fatalf("first visit: status %d", rec.Code)
+	}
+	tok := e.csrf(t, ck)
+	post := func(path, page string, form url.Values) (flash, *http.Cookie) {
+		t.Helper()
+		form.Set("_csrf", tok)
+		fc := e.postTo(t, ck, path, page, form)
+		f, _ := decodeFlash(fc.Value)
+		if f.Error {
+			t.Fatalf("%s %v refused: %v", path, form, f.Messages)
+		}
+		return f, fc
+	}
+	act := func(form url.Values) (flash, *http.Cookie) {
+		t.Helper()
+		return post("/jeu/action.html", "/jeu/jouer.html", form)
+	}
+
+	// 1. Sachet de thé (starting gift): +30 % énergie.
+	if n := e.state(t).Inventory["sachet_de_the"]; n != cfg.StartTea || n == 0 {
+		t.Fatalf("%d sachets de thé at start, want %d", n, cfg.StartTea)
+	}
+	e.setState(t, func(s *game.State) { s.Vitals[content.Energie] = 50 })
+	inv := e.get(t, ck, "/jeu/inventaire.html")
+	if !strings.Contains(inv, `name="use" value="sachet_de_the"`) || !strings.Contains(inv, "<legend>Objets de quête</legend>") {
+		t.Error("inventaire.html: no Utiliser for the tea or no quest objects")
+	}
+	post("/jeu/inventaire.html", "/jeu/inventaire.html", url.Values{"use": {"sachet_de_the"}, "n": {"1"}})
+	if s := e.state(t); s.Vitals[content.Energie] != 80 || s.Inventory["sachet_de_the"] != cfg.StartTea-1 {
+		t.Fatalf("after the tea: energy %d, sachets %d", s.Vitals[content.Energie], s.Inventory["sachet_de_the"])
+	}
+
+	// 2. Hunt a lapin with a forced draw: the fight sheet shows in #resultat.
+	hunt, ok := findCell(c, func(_ string, t content.Terrain) bool {
+		return slices.Contains(t.Actions, "chasser") && slices.Contains(t.Actions, "poser_un_piege") && slices.Contains(t.Animals, "lapin")
+	})
+	if !ok {
+		t.Fatal("no cell to hunt lapins and set a collet")
+	}
+	tr, _ := game.TerrainAt(c, hunt)
+	var cands []string
+	for _, id := range tr.Animals {
+		if a := c.Animals[id]; a.Level <= 1 && !a.Marine {
+			cands = append(cands, id)
+		}
+	}
+	sort.Strings(cands)
+	i := slices.Index(cands, "lapin")
+	for _, id := range cands {
+		if c.Animals[id].Level != 1 {
+			t.Fatalf("candidate %s has level %d: the weights below assume level 1", id, c.Animals[id].Level)
+		}
+	}
+	e.setState(t, func(s *game.State) {
+		s.Pos = hunt
+		s.Level = 1
+		s.Equipped = map[string]string{}
+		s.Vitals[content.Energie] = 100
+	})
+	body := e.get(t, ck, "/jeu/jouer.html")
+	if !strings.Contains(body, `value="chasser"`) || strings.Contains(body, `value="chasser_un_animal_marin"`) {
+		t.Error("land hunt not offered alone on a land hunting cell")
+	}
+	// encounter, then lapin (uniform weights); attack 0, life 5, no hit, player hits for its full attack
+	rng.floats = []float64{0, (float64(i) + 0.5) / float64(len(cands))}
+	rng.ints = []int{0, 0, 0, 1000}
+	_, fc := act(url.Values{"action": {"chasser"}})
+	res := resultat(t, e.do(t, "GET", "/jeu/jouer.html", nil, ck, fc).Body.String())
+	for _, want := range []string{`id="combat-animal"`, "/wiki-img/Lapin.gif", "Attaque : 0 - Vie : 5", `class="combat-round"`,
+		"L'animal a raté son coup", `id="combat-bilan"`, "Vous avez abattu : Lapin.", "5 unité(s) de Viande"} {
+		if !strings.Contains(res, want) {
+			t.Errorf("combat sheet lacks %q", want)
+		}
+	}
+	if s := e.state(t); s.Kills["lapin"] != 1 || s.Inventory["viande"] != 5 {
+		t.Errorf("after the hunt: kills %v, viande %d", s.Kills, s.Inventory["viande"])
+	}
+
+	// 3. Collet: place it, see it, collect it an hour later.
+	e.setState(t, func(s *game.State) { s.Inventory["collet"] = 1 })
+	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), `<option value="collet">Collet</option>`) {
+		t.Error("collet not offered in the trap select")
+	}
+	act(url.Values{"action": {"poser_un_piege"}, "objet": {"collet"}})
+	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), "Piège posé ici : Collet (10 relève(s), prochaine relève à") {
+		t.Error("placed collet not described on jouer.html")
+	}
+	if !strings.Contains(e.get(t, ck, "/jeu/carte.html"), `alt="Collet"`) {
+		t.Error("placed collet not on the big map")
+	}
+	e.clock = e.clock.Add(time.Hour)
+	f, _ := act(url.Values{"action": {"relever_un_piege"}})
+	if s := e.state(t); s.Inventory["viande"] <= 5 || len(s.Traps) != 1 || s.Traps[0].Uses != 9 {
+		t.Errorf("after the collection: viande %d, traps %+v (%v)", s.Inventory["viande"], s.Traps, f.Messages)
+	}
+
+	// 4. Dolphin from the start island's crique to another known island, paid in poissons.
+	start := e.state(t).Start
+	crique, ok := findCell(c, func(island string, t content.Terrain) bool { return island == start.Island && t.ID == game.CriqueTerrain })
+	if !ok {
+		t.Fatal("no crique sauvage on the start island")
+	}
+	e.setState(t, func(s *game.State) {
+		s.Pos = crique
+		s.Inventory[game.FishResource] = 150
+		s.Vitals[content.Energie] = 100
+	})
+	body = e.get(t, ck, "/jeu/jouer.html")
+	var dest string
+	for _, id := range cfg.Travel.KnownIslands {
+		if id != start.Island && strings.Contains(body, `<option value="`+id+`">`) {
+			dest = id
+			break
+		}
+	}
+	if dest == "" || !strings.Contains(body, `value="partir_en_dauphin"`) {
+		t.Fatal("no dolphin to a known island on the crique")
+	}
+	act(url.Values{"action": {game.ActionDolphin}, "ile": {dest}})
+	if s := e.state(t); s.Pos.Island != dest || s.Inventory[game.FishResource] != 150-cfg.Travel.Fish || !slices.Contains(s.Islands, dest) {
+		t.Fatalf("after the dolphin: %+v, poissons %d, islands %v", s.Pos, s.Inventory[game.FishResource], s.Islands)
+	}
+	if body := e.get(t, ck, "/jeu/jouer.html"); !strings.Contains(body, "sur "+c.Islands[dest].Name) {
+		t.Errorf("jouer.html does not show the island %s", c.Islands[dest].Name)
+	}
+
+	// 5. A risky action with a forced draw: the disease shows in #maladie, then expires.
+	risky, ok := findCell(c, func(_ string, t content.Terrain) bool {
+		return slices.ContainsFunc(t.Actions, func(a string) bool { return c.Actions[a].Disease > 0 && c.Actions[a].Kind == "gather" })
+	})
+	if !ok {
+		t.Fatal("no risky gathering cell")
+	}
+	rt, _ := game.TerrainAt(c, risky)
+	var riskyAct string
+	for _, a := range rt.Actions {
+		if c.Actions[a].Disease > 0 && c.Actions[a].Kind == "gather" {
+			riskyAct = a
+			break
+		}
+	}
+	e.setState(t, func(s *game.State) {
+		s.Pos = risky
+		s.Vitals[content.Energie] = 100
+		if r := c.Actions[riskyAct].Requires; r != "" {
+			s.Inventory[r] = 1
+		}
+	})
+	// the disease roll (0 < risk) and the severity (0: severity 1); Intn picks the quantity and the first disease
+	rng.floats = []float64{0, 0}
+	rng.ints = nil
+	f, fc = act(url.Values{"action": {riskyAct}})
+	s := e.state(t)
+	if s.Disease == nil {
+		t.Fatalf("no disease after %s (%v)", riskyAct, f.Messages)
+	}
+	dis := c.Diseases[s.Disease.ID]
+	res = resultat(t, e.do(t, "GET", "/jeu/jouer.html", nil, ck, fc).Body.String())
+	if !strings.Contains(res, `id="maladie"`) || !strings.Contains(res, "Vous êtes malade : "+dis.Name) {
+		t.Errorf("disease %s not shown in #maladie", dis.Name)
+	}
+	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), "Vous êtes malade : "+dis.Name) {
+		t.Error("disease not shown on a later visit")
+	}
+	for !e.clock.After(s.Disease.Until) {
+		e.clock = e.clock.Add(time.Hour)
+		body = e.get(t, ck, "/jeu/jouer.html")
+	}
+	if s := e.state(t); s.Disease != nil {
+		t.Errorf("disease still active at %v: %+v", e.clock, s.Disease)
+	}
+	if strings.Contains(body, "Vous êtes malade") {
+		t.Error("expired disease still shown")
+	}
+}

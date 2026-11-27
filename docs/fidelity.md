@@ -9,21 +9,24 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | resources | 0 | 55 | 0 | 0 | 55 |
 | terrains | 0 | 33 | 0 | 0 | 33 |
 | islands | 0 | 6 | 0 | 0 | 6 |
-| actions | 0 | 28 | 0 | 8 | 36 |
+| actions | 0 | 38 | 0 | 9 | 47 |
 | items | 0 | 421 | 0 | 2 | 423 |
 | recipes | 0 | 227 | 0 | 0 | 227 |
 | levels | 0 | 8 | 0 | 0 | 8 |
 | aptitudes | 0 | 20 | 0 | 0 | 20 |
-| **Total** | 0 | 798 | 0 | 10 | 808 |
+| animals | 0 | 47 | 0 | 0 | 47 |
+| diseases | 0 | 2 | 0 | 10 | 12 |
+| **Total** | 0 | 857 | 0 | 21 | 878 |
 
 ## Valeurs devinées (guess)
 
-### actions (8)
+### actions (9)
 
 - boire_de_l_eau_d_un_cactus
 - boire_de_l_eau_de_source
 - boire_de_l_eau_fraiche
 - boire_de_l_eau_salee
+- pecher
 - recolter_des_champignons
 - recolter_son_champ
 - se_baigner_en_eau_vive
@@ -33,6 +36,19 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 
 - canne_a_peche
 - collet_tranchant
+
+### diseases (10)
+
+- abces
+- angine
+- asthme
+- bronchite
+- fievre
+- grippe
+- infection
+- poison_leger
+- poison_virulent
+- rhume
 
 ## Config (guess)
 

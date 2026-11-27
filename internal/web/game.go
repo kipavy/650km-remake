@@ -206,6 +206,7 @@ type jeuData struct {
 	Attack, Defense int
 	Equipment       [4][3]slotView
 	Actions         []actionView
+	Traps           []string // traps placed on the player's cell
 	Food            []foodView
 	Level           int
 	Objectives      []objectiveView
@@ -328,6 +329,13 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	val, w := barView(st.Vitals[content.Energie])
 	d.Energy = vitalView{Name: "Énergie", Value: val, Width: w, Color: energyColor}
 
+	for _, tr := range game.TrapsAt(st, st.Pos) {
+		next := "prêt à relever"
+		if now.Before(tr.NextAt) {
+			next = "prochaine relève à " + tr.NextAt.In(s.cfg.Location).Format("15h04")
+		}
+		d.Traps = append(d.Traps, fmt.Sprintf("Piège posé ici : %s (%d relève(s), %s)", s.name(tr.Item), tr.Uses, next))
+	}
 	for _, a := range game.Available(st, c, s.cfg, now) {
 		if a.Kind == "move" {
 			d.MoveID = a.ID
@@ -361,7 +369,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 		for j, slot := range row {
 			d.Equipment[i][j] = slotView{Slot: slot, Silhouette: imgURL(slotSilhouettes[slot])}
 			if id := st.Equipped[slot]; slot != "" && id != "" {
-				d.Equipment[i][j] = slotView{Slot: slot, Name: s.name(id), Image: s.image(id)}
+				d.Equipment[i][j] = s.equippedView(st, slot, id)
 			}
 		}
 	}

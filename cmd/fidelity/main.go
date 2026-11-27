@@ -67,6 +67,16 @@ func files(c *content.Content) []file {
 		es = append(es, entry{id, v.Source})
 	}
 	add("aptitudes", es)
+	es = nil
+	for id, v := range c.Animals {
+		es = append(es, entry{id, v.Source})
+	}
+	add("animals", es)
+	es = nil
+	for id, v := range c.Diseases {
+		es = append(es, entry{id, v.Source})
+	}
+	add("diseases", es)
 	return fs
 }
 

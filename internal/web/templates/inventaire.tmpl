@@ -4,10 +4,17 @@
     <fieldset>
         <legend>Équipement porté</legend>
         {{if .Equipped}}<ul>
-            {{range .Equipped}}<li>{{.Slot}} : {{if .Image}}<img src="{{.Image}}" alt="" width="25" height="25" /> {{end}}{{.Name}}</li>
+            {{range .Equipped}}<li>{{.Label}} : {{if .Image}}<img src="{{.Image}}" alt="" width="25" height="25" /> {{end}}{{.Name}}{{if .Solidity}} <span class="solidite">({{.Solidity}})</span>{{end}}</li>
             {{end}}
         </ul>{{else}}<p>Rien n'est équipé.</p>{{end}}
     </fieldset>
+    {{with .Buffs}}<fieldset>
+        <legend>Effets actifs</legend>
+        <ul>
+            {{range .}}<li>{{.Name}} : {{.Effect}} jusqu'au {{.Until}}</li>
+            {{end}}
+        </ul>
+    </fieldset>{{end}}
     {{if or .Resources .Items}}
     <fieldset>
         <legend>Ressources</legend>
@@ -19,12 +26,16 @@
     <fieldset>
         <legend>Objets</legend>
         {{if .Items}}<ul>
-            {{range .Items}}<li>{{if .Image}}<img src="{{.Image}}" alt="" width="25" height="25" /> {{end}}{{.Name}} x{{.Qty}}{{if .Equipped}} (équipé){{end}}
+            {{range .Items}}<li>{{if .Image}}<img src="{{.Image}}" alt="" width="25" height="25" /> {{end}}{{.Name}} x{{.Qty}}{{if .Equipped}} (équipé){{end}}{{if .Solidity}} <span class="solidite">({{.Solidity}})</span>{{end}}
                 {{if .Equippable}}<form action="/jeu/inventaire.html" method="post" style="display:inline"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><button type="submit" name="equip" value="{{.ID}}">Équiper</button></form>{{end}}
                 {{if .Usable}}<form action="/jeu/inventaire.html" method="post" style="display:inline"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="use" value="{{.ID}}" /><input type="number" name="n" value="1" min="1" max="{{.Qty}}" style="width:4em" /> <button type="submit">Utiliser</button></form>{{end}}</li>
             {{end}}
         </ul>{{else}}<p>Aucun objet.</p>{{end}}
     </fieldset>
     {{else}}<p>Votre inventaire est vide.</p>{{end}}
+    <fieldset>
+        <legend>Objets de quête</legend>
+        <p>Points d'aventure : {{.AP}}</p>
+    </fieldset>
 </div>
 {{end}}
