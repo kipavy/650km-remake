@@ -200,8 +200,9 @@ func fight(s *State, c *content.Content, cfg config.Config, r RNG, a content.Ani
 		var rd CombatRound
 		rd.AnimalHit = r.Intn(max(cb.Attack, 0) + 1)
 		if rd.AnimalHit > 0 {
-			rd.Damage = max(0, rd.AnimalHit-cb.PlayerDefense)
-			addVital(s, content.Sante, -rd.Damage)
+			before := s.Vitals[content.Sante]
+			addVital(s, content.Sante, -max(0, rd.AnimalHit-cb.PlayerDefense))
+			rd.Damage = before - s.Vitals[content.Sante] // health actually lost
 			wearClothes(s, c, cfg, r, &rd)
 		}
 		if s.Vitals[content.Sante] == 0 {

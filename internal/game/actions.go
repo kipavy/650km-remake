@@ -245,17 +245,17 @@ func wakeFromComa(s *State, c *content.Content, cfg config.Config, res *Result) 
 // CrashSiteTerrain is the terrain id of an island's crash site.
 const CrashSiteTerrain = "site_de_crash"
 
-// wakePos is where a player wakes from a coma: on an island other than the start one and
-// without a camp there, its crique sauvage; else the camp, else the crash site of the
-// current island (first in reading order), else the start (forum:46409).
+// wakePos is where a player wakes from a coma: the camp when it is on the current island;
+// else, off the start island, its crique sauvage; else the crash site of the current island
+// (first in reading order), else the start (forum:46409).
 func wakePos(s *State, c *content.Content) Pos {
-	if s.Pos.Island != s.Start.Island && (s.Camp == nil || s.Camp.Island != s.Pos.Island) {
+	if s.Camp != nil && s.Camp.Island == s.Pos.Island {
+		return *s.Camp
+	}
+	if s.Pos.Island != s.Start.Island {
 		if p, ok := criquePos(c, s.Pos.Island); ok {
 			return p
 		}
-	}
-	if s.Camp != nil {
-		return *s.Camp
 	}
 	for row := 0; row < 9; row++ {
 		for col := 0; col < 9; col++ {

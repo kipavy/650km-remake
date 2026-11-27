@@ -250,7 +250,7 @@ func TestTrapsAndFishingLoad(t *testing.T) {
 		t.Errorf("loaded %+v / %+v", c.Traps, c.Fishing)
 	}
 	for _, body := range []string{"traps:\n  first_collect: soon\n", "traps:\n  place_energy: 101\n", "traps:\n  yield_max:\n    collet: 0\n",
-		"fishing:\n  base: 2\n", "fishing:\n  quantity: [5, 1]\n", "traps:\n  bonus_per_point: -1\n"} {
+		"fishing:\n  base: 2\n", "fishing:\n  quantity: [5, 1]\n", "fishing:\n  quantity: [0, 3]\n", "traps:\n  bonus_per_point: -1\n"} {
 		if _, err := Load(writeCfg(t, body)); err == nil {
 			t.Errorf("Load(%q) = nil error", body)
 		}

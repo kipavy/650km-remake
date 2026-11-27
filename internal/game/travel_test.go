@@ -140,3 +140,37 @@ func TestComaOnAnotherIslandWakesAtItsCrique(t *testing.T) {
 		t.Errorf("woke at %+v, want the camp", s.Pos)
 	}
 }
+
+// A camp on another island is not a wake-up place: back home the crash site, else the start.
+func TestComaWakeIgnoresCampOfAnotherIsland(t *testing.T) {
+	c, s := travelMini(t)
+	cfg := config.Default()
+	camp := Pos{Island: "mokona", Row: 6, Col: 6}
+	s.Camp = &camp
+	s.Pos = Pos{Island: "test", Row: 6, Col: 6}
+	s.InComa, s.ComaUntil = true, noon
+	if _, err := Do(&s, c, cfg, fixedRNG{f: 0.999}, Input{Action: ActionComaExit}, noon); err != nil {
+		t.Fatal(err)
+	}
+	if s.Pos != s.Start {
+		t.Errorf("woke at %+v, want the start %+v", s.Pos, s.Start)
+	}
+	crash := withCrashSite(c)
+	s.Pos = Pos{Island: "test", Row: 6, Col: 6}
+	s.InComa, s.ComaUntil = true, noon
+	if _, err := Do(&s, c, cfg, fixedRNG{f: 0.999}, Input{Action: ActionComaExit}, noon); err != nil {
+		t.Fatal(err)
+	}
+	if s.Pos != crash {
+		t.Errorf("woke at %+v, want the crash site %+v", s.Pos, crash)
+	}
+	// on the camp's island the camp wins over its crique
+	s.Pos = Pos{Island: "mokona", Row: 0, Col: 0}
+	s.InComa, s.ComaUntil = true, noon
+	if _, err := Do(&s, c, cfg, fixedRNG{f: 0.999}, Input{Action: ActionComaExit}, noon); err != nil {
+		t.Fatal(err)
+	}
+	if s.Pos != camp {
+		t.Errorf("woke at %+v, want the camp %+v", s.Pos, camp)
+	}
+}

@@ -363,3 +363,27 @@ func TestRepairDropsUnknownDisease(t *testing.T) {
 		t.Errorf("unknown disease kept: %+v", s.Disease)
 	}
 }
+
+// A full cure needs one unit: the others stay; a reducing remedy keeps using n units.
+func TestFullCureConsumesOneUnit(t *testing.T) {
+	c := diseaseMini(t)
+	cfg := calmCfg()
+	s := newBeach(c)
+	CatchDisease(&s, c, cfg, "fievre", noon)
+	s.Inventory["tube_d_aspirine"] = 3
+	res, err := Use(&s, c, cfg, "tube_d_aspirine", 3, noon)
+	if err != nil || s.Disease != nil {
+		t.Fatalf("full cure: %v %+v", err, s.Disease)
+	}
+	if s.Inventory["tube_d_aspirine"] != 2 || !slicesContain(res.Messages, "Vous utilisez 1 x Tube d'aspirine.") {
+		t.Errorf("inventory %d, messages %v", s.Inventory["tube_d_aspirine"], res.Messages)
+	}
+	CatchDisease(&s, c, cfg, "fievre", noon)
+	s.Inventory["anti_fievre_leger"] = 2
+	if _, err := Use(&s, c, cfg, "anti_fievre_leger", 2, noon); err != nil {
+		t.Fatal(err)
+	}
+	if s.Inventory["anti_fievre_leger"] != 0 {
+		t.Errorf("reducing remedy: %d left, want 0", s.Inventory["anti_fievre_leger"])
+	}
+}

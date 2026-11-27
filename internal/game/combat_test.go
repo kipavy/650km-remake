@@ -153,7 +153,7 @@ func TestHuntStrongAnimalComaOnce(t *testing.T) {
 	r := &scriptRNG{floats: []float64{0, 0}, ints: []int{150}} // fixed stats are not drawn
 	res := hunt(t, c, &s, r)
 	cb := res.Combat
-	if cb == nil || cb.Outcome != OutcomeComa || len(cb.Rounds) != 1 || cb.Rounds[0].Damage != 147 || cb.Rounds[0].PlayerHit != 0 {
+	if cb == nil || cb.Outcome != OutcomeComa || len(cb.Rounds) != 1 || cb.Rounds[0].Damage != 30 || cb.Rounds[0].PlayerHit != 0 { // 147 raw, 30 health actually lost
 		t.Fatalf("combat = %+v", cb)
 	}
 	if !s.InComa || s.Vitals[content.Sante] != 0 || !s.ComaUntil.Equal(noon.Add(4*time.Hour)) {

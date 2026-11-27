@@ -333,8 +333,8 @@ func Load(path string) (Config, error) {
 			bad("%s: must be in [0,1], got %v", key, f)
 		}
 	}
-	if fi.Quantity[0] < 0 || fi.Quantity[0] > fi.Quantity[1] {
-		bad("fishing.quantity: need 0 <= min <= max, got [%d, %d]", fi.Quantity[0], fi.Quantity[1])
+	if fi.Quantity[0] < 1 || fi.Quantity[0] > fi.Quantity[1] {
+		bad("fishing.quantity: need 1 <= min <= max, got [%d, %d]", fi.Quantity[0], fi.Quantity[1])
 	}
 	if fi.SecretPerPoint < 0 {
 		bad("fishing.secret_per_point: must be >= 0, got %v", fi.SecretPerPoint)

@@ -57,6 +57,9 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 			}
 		}
 	}
+	if len(u.Cures) > 0 && u.ReduceDiseaseHours <= 0 {
+		n = 1 // a full cure needs a single unit, the others stay
+	}
 	if s.Inventory[item] -= n; s.Inventory[item] <= 0 {
 		delete(s.Inventory, item)
 	}
