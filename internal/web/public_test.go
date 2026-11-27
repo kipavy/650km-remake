@@ -478,3 +478,14 @@ func TestStartTeaConfigurable(t *testing.T) {
 		t.Errorf("inventory %v", st.Inventory)
 	}
 }
+
+func TestInscriptionObjetBlockMarkup(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	body := e.do(t, "GET", "/public/inscription.html", nil).Body.String()
+	for _, want := range []string{`class="objet-debuter"`, `<div class="souligne" style="width: 470px;"></div>`, `/media/7/images/ok.png`,
+		`affiche(&quot;&quot;,&quot;3 tubes d'aspirine`, `afficheAvecImage(&quot;cache&quot;)`, `50 sachets de thé offerts`} {
+		if !strings.Contains(body, want) {
+			t.Errorf("inscription markup missing %q", want)
+		}
+	}
+}
