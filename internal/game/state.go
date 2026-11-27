@@ -37,6 +37,7 @@ type State struct {
 	Visited        map[string][]string `json:",omitempty"` // island id -> discovered cell labels
 	DailyDone      map[string]string   `json:",omitempty"` // once-per-day action id -> YYYY-MM-DD, cfg.Location
 	Buffs          []Buff              `json:",omitempty"` // active temporary gather bonuses
+	Disease        *ActiveDisease      `json:",omitempty"` // current disease, nil when healthy
 }
 
 // Buff is a temporary gathering bonus from a used item, active until Until.

@@ -460,3 +460,26 @@ func TestLoadRepairsPosition(t *testing.T) {
 		t.Errorf("pos %+v", p)
 	}
 }
+
+func TestDiseaseShownInMaladieArea(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	until := time.Date(2026, 11, 22, 7, 10, 0, 0, time.UTC) // 08h10 in Paris
+	e.setState(t, func(s *game.State) {
+		s.Disease = &game.ActiveDisease{ID: "diarrhee", Until: until}
+		s.LastHour = e.clock.UTC().Truncate(time.Hour)
+	})
+	body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String()
+	i := strings.Index(body, `<div id="maladie"`)
+	if i < 0 {
+		t.Fatal("no #maladie area")
+	}
+	want := "Vous êtes malade : Diarrhée (−0,5 % Santé, −5 % Soif par heure) jusqu'au 22/11 à 08h10."
+	if !strings.Contains(body[i:], want) {
+		t.Errorf("disease text missing: %s", body[i:min(len(body), i+400)])
+	}
+	e.setState(t, func(s *game.State) { s.Disease = nil })
+	if body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String(); strings.Contains(body, `id="maladie"`) {
+		t.Error("#maladie shown while healthy")
+	}
+}

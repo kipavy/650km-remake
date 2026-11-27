@@ -44,4 +44,14 @@ craft_energy: 0            # guess: no source gives a crafting cost
 start:
   tea: 50                  # sachets de thé offerts à l'inscription (rétro : 50 ; V2 : 20)
 
+disease:                   # risk = action base x health x hygiene x (1 - médecine / medicine_divisor)
+  health_sensitive_actions: [boire_de_l_eau_fraiche, boire_de_l_eau_de_source]
+  full_health_factor: 0.2  # guess: those actions at 100 % santé (0.05 -> 0.01)
+  hygiene_mid: 1.5         # guess: hygiène 25..49
+  hygiene_low: 2           # guess: hygiène < 25
+  medicine_divisor: 60     # guess
+  severity_weights: [60, 25, 12, 3]  # guess: draw weights of severities 1..4
+  water_mastery_per_point: 0.01      # guess: duration x (1 - this x maîtrise de l'eau)
+  not_random: [poison_leger, poison_virulent]  # never drawn by a risky action
+
 secure_cookies: false      # true behind a TLS reverse proxy: session and flash cookies get Secure

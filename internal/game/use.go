@@ -69,7 +69,7 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 		}
 	}
 	if len(u.Cures) > 0 || u.ReduceDiseaseHours > 0 {
-		res.Messages = append(res.Messages, applyCure(s, c, u, n))
+		res.Messages = append(res.Messages, applyCure(s, c, cfg, u, n, now))
 	}
 	if hasBuff {
 		mult := cfg.TimeMultiplier
@@ -81,12 +81,6 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 		res.Messages = append(res.Messages, "Son effet est actif.")
 	}
 	return nil
-}
-
-// applyCure applies the cure effects of n units and returns the message to show.
-// Diseases do not exist yet, so nothing is ever cured.
-func applyCure(s *State, c *content.Content, u *content.ItemUse, n int) string {
-	return "Vous n'êtes pas malade."
 }
 
 // pruneBuffs drops the buffs that have expired at now.

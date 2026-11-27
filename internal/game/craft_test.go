@@ -137,9 +137,9 @@ func TestBookFoundOnGather(t *testing.T) {
 	if s.Inventory["manuel_de_survie_1"] != 1 {
 		t.Fatalf("book not found: %v", s.Inventory)
 	}
-	last := res.Messages[len(res.Messages)-1]
-	if last != "Vous avez trouvé : Manuel de survie 1" {
-		t.Errorf("message %q", last)
+	// zeroRNG also catches the mini action's disease, so the book message is not last.
+	if !slicesContain(res.Messages, "Vous avez trouvé : Manuel de survie 1") {
+		t.Errorf("messages %q", res.Messages)
 	}
 	// already owned: no further book
 	if _, err := Do(&s, c, config.Default(), zeroRNG{}, Input{Action: "ramasser_des_feuilles"}, noon); err != nil {

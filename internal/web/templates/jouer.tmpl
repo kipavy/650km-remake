@@ -45,7 +45,7 @@
             {{else}}<p>Aucune action possible ici.</p>{{end}}
         </fieldset>
     </div>
-    <div id="resultat">{{template "flash" .Flash}}{{if .InComa}}<div id="maladie" class="maladie-texte">Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</div>{{end}}{{with .Journal}}<div id="journal">{{range .}}<i>{{.}}</i><br />{{end}}</div>{{end}}</div>
+    <div id="resultat">{{template "flash" .Flash}}{{if or .InComa .Disease}}<div id="maladie" class="maladie-texte">{{if .InComa}}<p>Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</p>{{end}}{{with .Disease}}{{if $.InComa}}<br />{{end}}<p>Vous êtes malade : {{.Name}}{{if .Effect}} ({{.Effect}}){{end}} jusqu'au {{.Until}}.</p>{{end}}</div>{{end}}{{with .Journal}}<div id="journal">{{range .}}<i>{{.}}</i><br />{{end}}</div>{{end}}</div>
 </div>
 
 <div id="jouer-middle">

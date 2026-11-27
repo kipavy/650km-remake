@@ -7,6 +7,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"log"
+	"math"
 	"net/http"
 	"net/url"
 	"sort"
@@ -191,6 +192,7 @@ type jeuData struct {
 	AtCamp          bool
 	InComa          bool
 	ComaUntil       string
+	Disease         *diseaseView
 	Vitals          []vitalView
 	Energy          vitalView
 	MoveID          string
@@ -257,6 +259,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	if st.InComa {
 		d.ComaUntil = st.ComaUntil.In(s.cfg.Location).Format("02/01 à 15h04")
 	}
+	d.Disease = s.diseaseView(st)
 	d.Terrain, _ = game.TerrainAt(c, st.Pos)
 	d.TerrainTile = imgURL(d.Terrain.Image)
 
@@ -455,4 +458,41 @@ func (s *server) grantStartGifts(uid int64, st *game.State) error {
 		}
 	}
 	return nil
+}
+
+type diseaseView struct {
+	Name, Effect, Until string
+}
+
+// diseaseVitals orders the effects like the gauges, then énergie.
+var diseaseVitals = []struct {
+	v    content.Vital
+	name string
+}{{content.Sante, "Santé"}, {content.Faim, "Faim"}, {content.Hygiene, "Hygiène"}, {content.Soif, "Soif"}, {content.Energie, "Énergie"}}
+
+// diseaseView describes the active disease: name, hourly effect and end time in cfg.Location.
+func (s *server) diseaseView(st *game.State) *diseaseView {
+	if st.Disease == nil {
+		return nil
+	}
+	d, ok := s.content.Diseases[st.Disease.ID]
+	if !ok {
+		return nil
+	}
+	var parts []string
+	for _, vn := range diseaseVitals {
+		if x, ok := d.PerHour[vn.v]; ok && x != 0 {
+			sign := "+"
+			if x < 0 {
+				sign = "−"
+			}
+			n := strings.Replace(strconv.FormatFloat(math.Abs(x), 'f', -1, 64), ".", ",", 1)
+			parts = append(parts, sign+n+" % "+vn.name)
+		}
+	}
+	v := &diseaseView{Name: d.Name, Until: st.Disease.Until.In(s.cfg.Location).Format("02/01 à 15h04")}
+	if len(parts) > 0 {
+		v.Effect = strings.Join(parts, ", ") + " par heure"
+	}
+	return v
 }

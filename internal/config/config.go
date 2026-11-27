@@ -25,6 +25,7 @@ type Config struct {
 	CraftEnergy           int
 	StartTea              int
 	ComaWakeVitals        int
+	Disease               DiseaseConfig
 	Location              *time.Location
 	Listen                string
 	DB                    string
@@ -57,10 +58,42 @@ func Default() Config {
 		CraftEnergy:           0,
 		StartTea:              50,
 		ComaWakeVitals:        50,
+		Disease:               DefaultDisease(),
 		Location:              loc,
 		Listen:                ":8650",
 		DB:                    "650km.db",
 		Assets:                "assets",
 		Data:                  "data",
+	}
+}
+
+// DiseaseConfig holds the guessed disease probabilities (research §4).
+type DiseaseConfig struct {
+	// HealthSensitive lists the actions whose risk is multiplied by FullHealthFactor at full health.
+	HealthSensitive  []string
+	FullHealthFactor float64
+	// HygieneMid applies when hygiene is in 25..49, HygieneLow below 25.
+	HygieneMid float64
+	HygieneLow float64
+	// The risk is multiplied by 1 - médecine / MedicineDivisor.
+	MedicineDivisor float64
+	// SeverityWeights are the draw weights of severities 1..4.
+	SeverityWeights [4]float64
+	// WaterMasteryPerPoint shortens a new disease by this fraction per point of maîtrise de l'eau.
+	WaterMasteryPerPoint float64
+	// NotRandom lists diseases a risky action never draws (poisons come from specific sources).
+	NotRandom []string
+}
+
+func DefaultDisease() DiseaseConfig {
+	return DiseaseConfig{
+		HealthSensitive:      []string{"boire_de_l_eau_fraiche", "boire_de_l_eau_de_source"},
+		FullHealthFactor:     0.2,
+		HygieneMid:           1.5,
+		HygieneLow:           2,
+		MedicineDivisor:      60,
+		SeverityWeights:      [4]float64{60, 25, 12, 3},
+		WaterMasteryPerPoint: 0.01,
+		NotRandom:            []string{"poison_leger", "poison_virulent"},
 	}
 }

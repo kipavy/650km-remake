@@ -57,6 +57,7 @@ func clone(s State) State {
 	out.Equipped = cloneMap(s.Equipped)
 	out.Aptitudes = cloneMap(s.Aptitudes)
 	out.DailyDone = cloneMap(s.DailyDone)
+	out.Disease = cloneDisease(s.Disease)
 	if s.Camp != nil {
 		p := *s.Camp
 		out.Camp = &p
@@ -315,6 +316,15 @@ func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Inp
 		}
 		s.DailyDone[act.ID] = today // s is a working copy: dropped if the action is refused below
 	}
+	risk := DiseaseRisk(s, cfg, act) // on the vitals before the action
+	if err := performCellAction(s, c, cfg, r, act, in, now, res); err != nil {
+		return err
+	}
+	rollDisease(s, c, cfg, r, act, risk, now, res)
+	return nil
+}
+
+func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, in Input, now time.Time, res *Result) error {
 	switch act.Kind {
 	case "move":
 		return move(s, c, act, in.Dir, res)

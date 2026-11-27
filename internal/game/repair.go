@@ -31,6 +31,12 @@ func TakeLog(s *State) []string {
 // Repair fixes states the current content cannot play: a position outside any island goes back to
 // the camp or the start, and a camp installed before the hamac rule gets its hamac.
 func Repair(s *State, c *content.Content) {
+	if s.Disease != nil {
+		if _, ok := c.Diseases[s.Disease.ID]; !ok {
+			log.Printf("repair: unknown disease %q dropped", s.Disease.ID)
+			s.Disease = nil
+		}
+	}
 	if len(s.Log) > LogCap { // saves from before the cap
 		drop := len(s.Log) - LogCap
 		s.Log = append([]string(nil), s.Log[drop:]...)

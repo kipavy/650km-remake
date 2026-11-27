@@ -9,6 +9,7 @@ import (
 	"sort"
 	"testing"
 
+	"km650/internal/config"
 	"km650/internal/content"
 )
 
@@ -569,5 +570,32 @@ func TestResourceImagesExist(t *testing.T) {
 	}
 	if len(missing) > 0 {
 		t.Logf("known gap: %d item image(s) not archived: %v", len(missing), missing)
+	}
+}
+
+// The default disease config names real actions and diseases, and every random disease has a severity.
+func TestDiseaseConfigMatchesData(t *testing.T) {
+	c, err := content.Load("../../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	d := config.Default().Disease
+	for _, id := range d.HealthSensitive {
+		if c.Actions[id].Disease <= 0 {
+			t.Errorf("health-sensitive action %q missing or without risk", id)
+		}
+	}
+	for _, id := range d.NotRandom {
+		if _, ok := c.Diseases[id]; !ok {
+			t.Errorf("not_random disease %q missing", id)
+		}
+	}
+	for _, id := range []string{"recolter_des_champignons", "se_baigner_en_eau_vive", "se_laver"} {
+		if c.Actions[id].Disease <= 0 {
+			t.Errorf("risky action %q has no risk", id)
+		}
+	}
+	if c.Actions["boire_de_l_eau_salee"].Disease != 0 {
+		t.Error("eau salée must be safe")
 	}
 }

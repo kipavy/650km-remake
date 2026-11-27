@@ -18,14 +18,17 @@ func Advance(s *State, c *content.Content, cfg config.Config, now time.Time) {
 	if mult <= 0 {
 		mult = 1
 	}
-	advanceHours(s, cfg, mult, now)
+	advanceHours(s, c, cfg, mult, now)
+	if s.Disease != nil && !now.Before(s.Disease.Until) {
+		endDisease(s, c) // ends at Until, not at the next tick
+	}
 	advanceEnergy(s, cfg, mult, now)
 	advanceDays(s, c, cfg, now)
 	pruneBuffs(s, now)
 	visit(s, s.Pos) // states saved before discovery existed
 }
 
-func advanceHours(s *State, cfg config.Config, mult float64, now time.Time) {
+func advanceHours(s *State, c *content.Content, cfg config.Config, mult float64, now time.Time) {
 	n := hourTicks(s.LastHour, now)
 	if n == 0 {
 		return
@@ -37,12 +40,13 @@ func advanceHours(s *State, cfg config.Config, mult float64, now time.Time) {
 	t := hourFloor(s.LastHour)
 	for i := 0; i < n; i++ {
 		t = t.Add(time.Hour)
-		if s.InComa && allZero(s, decayVitals) {
+		if s.InComa && allZero(s, decayVitals) && s.Disease == nil {
 			break // nothing can change any more
 		}
 		for _, v := range decayVitals {
 			addVital(s, v, -decay[v])
 		}
+		diseaseTick(s, c, mult, t) // before the coma check of this tick
 		if s.InComa {
 			continue
 		}

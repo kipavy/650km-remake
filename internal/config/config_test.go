@@ -3,6 +3,7 @@ package config
 import (
 	"os"
 	"path/filepath"
+	"reflect"
 	"strings"
 	"testing"
 	"time"
@@ -117,7 +118,8 @@ func TestLoadExampleIsDefault(t *testing.T) {
 	if c.GatherBase != d.GatherBase || c.GatherHigh != d.GatherHigh || c.GatherSmall != d.GatherSmall ||
 		c.GatherScoutPerPoint != d.GatherScoutPerPoint || c.GatherHighPerPoint != d.GatherHighPerPoint ||
 		c.CraftEnergy != d.CraftEnergy || c.ComaWakeVitals != d.ComaWakeVitals || c.EnergyRegenEvery != d.EnergyRegenEvery || c.ComaDuration != d.ComaDuration ||
-		c.BookFindChance != d.BookFindChance || c.StartTea != d.StartTea || c.Listen != d.Listen || c.Decay[content.Faim] != 2 {
+		c.BookFindChance != d.BookFindChance || c.StartTea != d.StartTea || c.Listen != d.Listen || c.Decay[content.Faim] != 2 ||
+		!reflect.DeepEqual(c.Disease, d.Disease) {
 		t.Errorf("example differs from defaults: %+v", c)
 	}
 }
@@ -154,5 +156,41 @@ func TestLoadStartTea(t *testing.T) {
 	}
 	if _, err := Load(writeCfg(t, "start:\n  tea: -1\n")); err == nil || !strings.Contains(err.Error(), "start.tea") {
 		t.Errorf("err = %v", err)
+	}
+}
+
+func TestDiseaseDefaultsAndLoad(t *testing.T) {
+	d := Default().Disease
+	if d.FullHealthFactor != 0.2 || d.HygieneMid != 1.5 || d.HygieneLow != 2 || d.MedicineDivisor != 60 ||
+		d.SeverityWeights != [4]float64{60, 25, 12, 3} || d.WaterMasteryPerPoint != 0.01 {
+		t.Errorf("disease defaults = %+v", d)
+	}
+	if len(d.HealthSensitive) != 2 || d.HealthSensitive[0] != "boire_de_l_eau_fraiche" || d.HealthSensitive[1] != "boire_de_l_eau_de_source" {
+		t.Errorf("health sensitive = %v", d.HealthSensitive)
+	}
+	if len(d.NotRandom) != 2 || d.NotRandom[0] != "poison_leger" || d.NotRandom[1] != "poison_virulent" {
+		t.Errorf("not random = %v", d.NotRandom)
+	}
+	c, err := Load(writeCfg(t, "disease:\n  severity_weights: [1, 0, 0, 0]\n  medicine_divisor: 30\n  health_sensitive_actions: []\n"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if c.Disease.SeverityWeights != [4]float64{1, 0, 0, 0} || c.Disease.MedicineDivisor != 30 || len(c.Disease.HealthSensitive) != 0 || c.Disease.HygieneLow != 2 {
+		t.Errorf("loaded %+v", c.Disease)
+	}
+	for _, body := range []string{
+		"disease:\n  full_health_factor: -0.1\n",
+		"disease:\n  hygiene_mid: -1\n",
+		"disease:\n  hygiene_low: -1\n",
+		"disease:\n  medicine_divisor: 0\n",
+		"disease:\n  severity_weights: [0, 0, 0, 0]\n",
+		"disease:\n  severity_weights: [60, -1, 12, 3]\n",
+		"disease:\n  water_mastery_per_point: 1.5\n",
+		"disease:\n  water_mastery_per_point: -0.01\n",
+		"disease:\n  typo: 1\n",
+	} {
+		if _, err := Load(writeCfg(t, body)); err == nil || !strings.Contains(err.Error(), "disease") && !strings.Contains(err.Error(), "typo") {
+			t.Errorf("Load(%q) err = %v", body, err)
+		}
 	}
 }

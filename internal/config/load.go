@@ -56,6 +56,16 @@ type rawConfig struct {
 	Start       struct {
 		Tea *int `yaml:"tea"`
 	} `yaml:"start"`
+	Disease struct {
+		HealthSensitiveActions *[]string   `yaml:"health_sensitive_actions"`
+		FullHealthFactor       *float64    `yaml:"full_health_factor"`
+		HygieneMid             *float64    `yaml:"hygiene_mid"`
+		HygieneLow             *float64    `yaml:"hygiene_low"`
+		MedicineDivisor        *float64    `yaml:"medicine_divisor"`
+		SeverityWeights        *[4]float64 `yaml:"severity_weights"`
+		WaterMasteryPerPoint   *float64    `yaml:"water_mastery_per_point"`
+		NotRandom              *[]string   `yaml:"not_random"`
+	} `yaml:"disease"`
 	SecureCookies bool `yaml:"secure_cookies"`
 }
 
@@ -130,6 +140,15 @@ func Load(path string) (Config, error) {
 	set(&c.CraftEnergy, r.CraftEnergy)
 	set(&c.StartTea, r.Start.Tea)
 	c.SecureCookies = r.SecureCookies
+	d := &c.Disease
+	set(&d.HealthSensitive, r.Disease.HealthSensitiveActions)
+	set(&d.FullHealthFactor, r.Disease.FullHealthFactor)
+	set(&d.HygieneMid, r.Disease.HygieneMid)
+	set(&d.HygieneLow, r.Disease.HygieneLow)
+	set(&d.MedicineDivisor, r.Disease.MedicineDivisor)
+	set(&d.SeverityWeights, r.Disease.SeverityWeights)
+	set(&d.WaterMasteryPerPoint, r.Disease.WaterMasteryPerPoint)
+	set(&d.NotRandom, r.Disease.NotRandom)
 
 	var errs []error
 	bad := func(format string, args ...any) { errs = append(errs, fmt.Errorf(format, args...)) }
@@ -184,6 +203,31 @@ func Load(path string) (Config, error) {
 	}
 	if c.CraftEnergy < 0 {
 		bad("craft_energy: must be >= 0, got %d", c.CraftEnergy)
+	}
+	for _, k := range []struct {
+		key string
+		f   float64
+	}{{"disease.full_health_factor", d.FullHealthFactor}, {"disease.hygiene_mid", d.HygieneMid}, {"disease.hygiene_low", d.HygieneLow}} {
+		if k.f < 0 {
+			bad("%s: must be >= 0, got %v", k.key, k.f)
+		}
+	}
+	if d.MedicineDivisor <= 0 {
+		bad("disease.medicine_divisor: must be > 0, got %v", d.MedicineDivisor)
+	}
+	if d.WaterMasteryPerPoint < 0 || d.WaterMasteryPerPoint > 1 {
+		bad("disease.water_mastery_per_point: must be in [0,1], got %v", d.WaterMasteryPerPoint)
+	}
+	total := 0.0
+	for _, w := range d.SeverityWeights {
+		if w < 0 {
+			total = -1
+			break
+		}
+		total += w
+	}
+	if total <= 0 {
+		bad("disease.severity_weights: need weights >= 0 with a positive sum, got %v", d.SeverityWeights)
 	}
 	if c.StartTea < 0 {
 		bad("start.tea: must be >= 0, got %d", c.StartTea)
