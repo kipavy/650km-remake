@@ -28,7 +28,7 @@ Le résultat attendu est un remake **le plus proche possible de l'identique** de
 - Une instance privée, sur invitation, pour un petit groupe d'amis (une dizaine de joueurs).
 
 **Non-objectifs**
-- Les avantages Patreon du rétro, la boutique et tout paiement.
+- Les avantages Patreon du rétro et **tout paiement réel**.
 - La météo (mécanique V1 seulement, absente de la V2).
 - La V1, la V2.5, la V3/V3D et Nemo Point Island.
 - La version espagnole.
@@ -40,6 +40,15 @@ Le résultat attendu est un remake **le plus proche possible de l'identique** de
 - Une instance publique qui concurrence le rétro officiel. L'autorisation porte sur l'archivage, pas sur une alternative publique.
 - Diffuser les assets du jeu (images, SWF, textes) hors de l'instance privée.
 - Une installation fragile qui nécessite de l'entretien pour continuer à tourner dans dix ans.
+
+## 2 bis. Boutique (décision du 2026-11-27)
+
+La boutique d'origine est reconstituée, mais **sans argent réel** :
+
+- même page et même catalogue que l'original (objets et prix en « points boutique »), dans la mesure où les sources le donnent ;
+- les points boutique sont une monnaie fictive : chaque joueur en reçoit un petit montant par jour (réglable en configuration) ;
+- l'admin peut en donner facilement, à un joueur ou à tous, depuis la page d'administration ;
+- l'add-on « Réveil des Anciens » est ouvert à tous, sans achat.
 
 ## 3. Contraintes
 
