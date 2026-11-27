@@ -36,6 +36,14 @@ type State struct {
 	Created        time.Time           `json:",omitzero"`
 	Visited        map[string][]string `json:",omitempty"` // island id -> discovered cell labels
 	DailyDone      map[string]string   `json:",omitempty"` // once-per-day action id -> YYYY-MM-DD, cfg.Location
+	Buffs          []Buff              `json:",omitempty"` // active temporary gather bonuses
+}
+
+// Buff is a temporary gathering bonus from a used item, active until Until.
+type Buff struct {
+	Item   string
+	Gather map[string]float64
+	Until  time.Time
 }
 
 var allVitals = []content.Vital{content.Faim, content.Soif, content.Hygiene, content.Sante, content.Energie}

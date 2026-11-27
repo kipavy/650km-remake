@@ -190,6 +190,7 @@ type stockView struct {
 	Qty             int
 	Spoil           int
 	Equippable      bool
+	Usable          bool
 	Equipped        bool
 }
 
@@ -226,6 +227,7 @@ func (s *server) inventaire(w http.ResponseWriter, r *http.Request) {
 			continue
 		}
 		v.Equippable = s.content.Items[id].Slot != ""
+		v.Usable = s.content.Items[id].Use != nil
 		v.Equipped = equipped[id]
 		d.Items = append(d.Items, v)
 	}
@@ -237,6 +239,19 @@ func (s *server) inventaire(w http.ResponseWriter, r *http.Request) {
 
 func (s *server) equipPost() http.HandlerFunc {
 	return s.postHandler("/jeu/inventaire.html", func(form url.Values) (mutation, string) {
+		if _, ok := form["use"]; ok {
+			f, bad := formFields(form, "use", "n")
+			if bad != "" {
+				return nil, bad
+			}
+			n, err := strconv.Atoi(f["n"])
+			if err != nil {
+				return nil, "Quantité invalide."
+			}
+			return func(st *game.State) (game.Result, error) {
+				return game.Use(st, s.content, s.cfg, f["use"], n, s.now())
+			}, ""
+		}
 		f, bad := formFields(form, "equip")
 		if bad != "" {
 			return nil, bad

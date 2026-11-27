@@ -41,6 +41,9 @@ func GatherBonus(s *State, c *content.Content, cfg config.Config, resource strin
 			bonus += per * float64(s.Aptitudes[g.aptitude])
 		}
 	}
+	for _, b := range s.Buffs {
+		bonus += b.Gather[resource]
+	}
 	return min(bonus, cfg.GatherBonusCap)
 }
 

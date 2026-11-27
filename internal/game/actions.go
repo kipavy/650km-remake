@@ -61,6 +61,13 @@ func clone(s State) State {
 		p := *s.Camp
 		out.Camp = &p
 	}
+	if s.Buffs != nil {
+		out.Buffs = make([]Buff, len(s.Buffs))
+		for i, b := range s.Buffs {
+			b.Gather = cloneMap(b.Gather)
+			out.Buffs[i] = b
+		}
+	}
 	if s.Log != nil {
 		out.Log = append([]string{}, s.Log...)
 	}
@@ -202,6 +209,12 @@ func leaveComa(s *State, c *content.Content, cfg config.Config, now time.Time, r
 	if !s.InComa || now.Before(s.ComaUntil) {
 		return refuse("Vous n'êtes pas en mesure de sortir du coma.")
 	}
+	wakeFromComa(s, c, cfg, res)
+	return nil
+}
+
+// wakeFromComa ends the coma: every gauge at the wake level, energy full, at the wake position.
+func wakeFromComa(s *State, c *content.Content, cfg config.Config, res *Result) {
 	s.InComa = false
 	wake := max(cfg.ComaWakeVitals, 1)
 	for _, v := range []content.Vital{content.Sante, content.Faim, content.Soif, content.Hygiene} {
@@ -211,7 +224,6 @@ func leaveComa(s *State, c *content.Content, cfg config.Config, now time.Time, r
 	s.Pos = wakePos(s, c)
 	visit(s, s.Pos)
 	res.Messages = append(res.Messages, "Vous sortez du coma.")
-	return nil
 }
 
 // CrashSiteTerrain is the terrain id of an island's crash site.

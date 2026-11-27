@@ -308,3 +308,52 @@ func TestMenuLinks(t *testing.T) {
 		}
 	}
 }
+
+func TestInventoryUseForm(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	e.h.(*server).content.Items["sachet_de_the"] = content.Item{ID: "sachet_de_the", Name: "Sachet de thé", Use: &content.ItemUse{Vital: map[content.Vital]int{content.Energie: 30}}}
+	e.setState(t, func(s *game.State) {
+		s.Inventory["sachet_de_the"] = 3
+		s.Vitals[content.Energie] = 20
+	})
+	body := e.get(t, c, "/jeu/inventaire.html")
+	for _, want := range []string{`name="use" value="sachet_de_the"`, `name="n"`, "Utiliser"} {
+		if !strings.Contains(body, want) {
+			t.Errorf("inventaire lacks %q", want)
+		}
+	}
+	f := e.postTo(t, c, "/jeu/inventaire.html", "/jeu/inventaire.html", url.Values{"use": {"sachet_de_the"}, "n": {"2"}})
+	s := e.state(t)
+	if s.Inventory["sachet_de_the"] != 1 || s.Vitals[content.Energie] < 80 {
+		t.Errorf("inventory %v energy %d", s.Inventory, s.Vitals[content.Energie])
+	}
+	if !strings.Contains(e.get(t, c, "/jeu/inventaire.html", f), "Vous utilisez 2 x Sachet de thé.") {
+		t.Error("use message not shown")
+	}
+}
+
+func TestInventoryUseForgedRefused(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	e.h.(*server).content.Items["sachet_de_the"] = content.Item{ID: "sachet_de_the", Name: "Sachet de thé", Use: &content.ItemUse{Vital: map[content.Vital]int{content.Energie: 30}}}
+	e.setState(t, func(s *game.State) { s.Inventory["sachet_de_the"] = 1 })
+	before := e.state(t)
+	for _, form := range []url.Values{
+		{"use": {"epee_magique"}, "n": {"1"}},
+		{"use": {"sachet_de_the"}, "n": {"2"}},
+		{"use": {"sachet_de_the"}, "n": {"-1"}},
+		{"use": {"sachet_de_the"}, "n": {"abc"}},
+		{"use": {"sachet_de_the"}},
+		{"use": {"sachet_de_the"}, "n": {"1"}, "extra": {"x"}},
+		{"use": {"sachet_de_the", "ficelle"}, "n": {"1"}},
+	} {
+		f := e.postTo(t, c, "/jeu/inventaire.html", "/jeu/inventaire.html", form)
+		if fl, ok := decodeFlash(f.Value); !ok || !fl.Error {
+			t.Errorf("form %v accepted: %+v", form, fl)
+		}
+	}
+	if after := e.state(t); after.Inventory["sachet_de_the"] != before.Inventory["sachet_de_the"] {
+		t.Errorf("inventory changed: %v", after.Inventory)
+	}
+}
