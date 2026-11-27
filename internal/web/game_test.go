@@ -416,6 +416,7 @@ func TestEquippedItemReplacesSilhouette(t *testing.T) {
 	uid, _ := e.st.Authenticate("Robinson", "vendredi")
 	if err := e.st.WithPlayer(uid, func(s *game.State) error {
 		s.Equipped["pieds"] = "ficelle"
+		s.Inventory["ficelle"] = max(s.Inventory["ficelle"], 1) // unowned items leave their slot
 		return nil
 	}); err != nil {
 		t.Fatal(err)

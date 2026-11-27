@@ -279,3 +279,54 @@ func TestRealTrapsHaveYieldMax(t *testing.T) {
 		t.Errorf("%d traps in the data, want 9", n)
 	}
 }
+
+func TestBrokenEquippedRodLeavesSlot(t *testing.T) {
+	c := trapMini(t)
+	rod := c.Items["canne_a_peche"]
+	rod.Slot = "outil"
+	c.Items["canne_a_peche"] = rod
+	c.Levels = []content.Level{{N: 1, Objectives: []content.Objective{{Kind: "equipped", Target: "canne_a_peche", Count: 1}}}}
+	s := lagoon(c)
+	equipped(t, c, &s, "canne_a_peche")
+	if p := Progress(&s, c); !p[0].Done {
+		t.Fatalf("progress %+v", p)
+	}
+	s.Wear["canne_a_peche"] = 1
+	if _, err := Do(&s, c, config.Default(), &scriptRNG{floats: []float64{0.1}}, Input{Action: "pecher"}, noon); err != nil {
+		t.Fatal(err)
+	}
+	if s.Inventory["canne_a_peche"] != 0 {
+		t.Fatalf("rod not broken: %v", s.Inventory)
+	}
+	if _, ok := s.Equipped["outil"]; ok {
+		t.Errorf("broken rod still equipped: %v", s.Equipped)
+	}
+	if p := Progress(&s, c); p[0].Done || p[0].Have != 0 {
+		t.Errorf("broken rod still counts: %+v", p)
+	}
+}
+
+func TestPlacedEquippedTrapLeavesSlot(t *testing.T) {
+	c := trapMini(t)
+	ct := c.Items["collet_tranchant"]
+	ct.Slot = "outil"
+	c.Items["collet_tranchant"] = ct
+	s := newBeach(c)
+	equipped(t, c, &s, "collet_tranchant")
+	if _, err := Do(&s, c, config.Default(), &scriptRNG{}, Input{Action: "poser_un_piege", Item: "collet_tranchant"}, noon); err != nil {
+		t.Fatal(err)
+	}
+	if _, ok := s.Equipped["outil"]; ok {
+		t.Errorf("placed trap still equipped: %v", s.Equipped)
+	}
+}
+
+func TestProgressIgnoresEquippedNotOwned(t *testing.T) {
+	c := trapMini(t)
+	c.Levels = []content.Level{{N: 1, Objectives: []content.Objective{{Kind: "equipped", Target: "collet", Count: 1}}}}
+	s := newBeach(c)
+	s.Equipped["outil"] = "collet" // e.g. a save from before the slot pruning
+	if p := Progress(&s, c); p[0].Done {
+		t.Errorf("unowned equipped item counts: %+v", p)
+	}
+}

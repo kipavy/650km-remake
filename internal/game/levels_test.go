@@ -63,6 +63,7 @@ func TestProgressEquippedAndNoData(t *testing.T) {
 	s := levelState()
 	s.Level = 2
 	s.Equipped["main"] = "hache"
+	s.Inventory["hache"] = 1
 	s.Inventory["ficelle"] = 1
 	ps := Progress(&s, c)
 	if !ps[0].Done || ps[0].Have != 1 || ps[1].Done || ps[1].Have != 1 {

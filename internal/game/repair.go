@@ -98,6 +98,7 @@ func (s *State) fallbacks(c *content.Content) []Pos {
 // entries and drops the rest, then the wear of items no longer owned.
 func repairWear(s *State, c *content.Content) {
 	if len(s.Wear) == 0 {
+		pruneWear(s)
 		return
 	}
 	out := map[string]int{}

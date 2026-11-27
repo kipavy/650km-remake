@@ -62,7 +62,7 @@ func Progress(s *State, c *content.Content) []ObjectiveProgress {
 			have = s.Vitals[content.Vital(o.Target)]
 		case "equipped":
 			for _, id := range s.Equipped {
-				if id == o.Target {
+				if id == o.Target && s.Inventory[id] > 0 {
 					have = 1
 					break
 				}

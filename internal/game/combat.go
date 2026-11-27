@@ -324,11 +324,17 @@ func removeOne(s *State, id string) {
 	}
 }
 
-// pruneWear drops the wear of items no longer owned.
+// pruneWear drops the wear and the equipment slots of items no longer owned (broken,
+// consumed or placed outside a fight).
 func pruneWear(s *State) {
 	for id := range s.Wear {
 		if s.Inventory[id] <= 0 {
 			delete(s.Wear, id)
+		}
+	}
+	for slot, id := range s.Equipped {
+		if s.Inventory[id] <= 0 {
+			delete(s.Equipped, slot)
 		}
 	}
 }
