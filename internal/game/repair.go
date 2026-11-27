@@ -63,6 +63,7 @@ func Repair(s *State, c *content.Content) {
 		}
 	}
 	repairWear(s, c)
+	repairTraps(s, c)
 	// saves from before the dolphin and the book cells
 	discoverIsland(s, s.Start.Island)
 	for island := range s.Visited {

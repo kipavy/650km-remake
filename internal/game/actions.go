@@ -29,6 +29,7 @@ type Input struct {
 	Dir    string // n, ne, e, se, s, so, o, no
 	Eat    map[string]int
 	Island string // destination of ActionDolphin
+	Item   string // trap to place (trap_place); empty takes the first owned
 }
 
 type Result struct {
@@ -65,6 +66,7 @@ func clone(s State) State {
 	out.BookCells = cloneMap(s.BookCells)
 	out.Islands = slices.Clone(s.Islands)
 	out.Objectives = slices.Clone(s.Objectives)
+	out.Traps = slices.Clone(s.Traps)
 	if s.Camp != nil {
 		p := *s.Camp
 		out.Camp = &p
@@ -356,6 +358,12 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		return huntAction(s, c, cfg, r, act, now, res)
 	case "gather":
 		return gather(s, c, cfg, r, act, res)
+	case "trap_place":
+		return placeTrap(s, c, cfg, act, in.Item, now, res)
+	case "trap_collect":
+		return collectTrap(s, c, cfg, r, act, now, res)
+	case "fish":
+		return fish(s, c, cfg, r, act, res)
 	case "drink", "wash":
 		if act.Vital == "" || (act.GainPerLevel <= 0 && act.Max < act.Min) {
 			return refuse("Action indisponible.")

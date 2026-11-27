@@ -280,7 +280,7 @@ func TestActions(t *testing.T) {
 			return
 		}
 		want.ID, want.Name, want.Image = got.ID, got.Name, got.Image
-		if got != want {
+		if !reflect.DeepEqual(got, want) {
 			t.Errorf("%s = %+v\nwant %+v", id, got, want)
 		}
 	}

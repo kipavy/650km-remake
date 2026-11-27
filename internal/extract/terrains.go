@@ -89,6 +89,13 @@ func terrainActions(field string, alias map[string]string) []string {
 	for _, a := range wikitext.Inner(field, "action") {
 		add(a)
 	}
+	for _, o := range terrainOtherActions {
+		if o.re.MatchString(field) {
+			for _, id := range o.ids {
+				add(id)
+			}
+		}
+	}
 	return acts
 }
 

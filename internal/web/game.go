@@ -167,8 +167,10 @@ type actionView struct {
 	ID, Name, Image string
 	Energy          int
 	Islands         []islandOption // dolphin destinations
+	Items           []islandOption // owned traps the action can place
 }
 
+// islandOption is an option of a select (dolphin island, trap item).
 type islandOption struct{ ID, Name string }
 
 type foodView struct {
@@ -337,6 +339,11 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 				av.Islands = append(av.Islands, islandOption{ID: id, Name: c.Islands[id].Name})
 			}
 		}
+		if a.Kind == "trap_place" {
+			for _, id := range game.TrapChoices(st, a) {
+				av.Items = append(av.Items, islandOption{ID: id, Name: s.name(id)})
+			}
+		}
 		d.Actions = append(d.Actions, av)
 	}
 
@@ -448,10 +455,11 @@ func (s *server) nouveau(w http.ResponseWriter, r *http.Request, uid int64) {
 
 const badRequest = "Requête invalide."
 
-// parseInput reads action, dir, ile (dolphin only) and eat[<id>] from the body; any other field is refused.
+// parseInput reads action, dir, ile (dolphin only), objet (trap to place) and eat[<id>] from the body; any other field is refused.
 func parseInput(form url.Values) (game.Input, string) {
 	var in game.Input
 	hasIsland := false
+	hasItem := false
 	for k, vs := range form {
 		if len(vs) != 1 {
 			return in, badRequest
@@ -465,6 +473,8 @@ func parseInput(form url.Values) (game.Input, string) {
 			in.Dir = v
 		case k == "ile":
 			in.Island, hasIsland = v, true
+		case k == "objet":
+			in.Item, hasItem = v, true
 		case strings.HasPrefix(k, "eat[") && strings.HasSuffix(k, "]") && len(k) > 5:
 			if v == "" {
 				continue
@@ -490,6 +500,8 @@ func parseInput(form url.Values) (game.Input, string) {
 	case len(in.Eat) > 0 && in.Action != game.ActionEat:
 		return in, badRequest
 	case hasIsland && in.Action != game.ActionDolphin:
+		return in, badRequest
+	case hasItem && (in.Action == game.ActionEat || in.Action == game.ActionDolphin || in.Action == game.ActionComaExit):
 		return in, badRequest
 	}
 	return in, ""

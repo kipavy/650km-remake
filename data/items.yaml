@@ -997,6 +997,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  trap_uses: 10
   source: wiki
 - id: collet_tranchant
   name: Collet tranchant
@@ -1005,6 +1006,7 @@
   slot: outil
   durability: 0
   book_level: 0
+  trap_uses: 15
   source: guess
 - id: cordelette
   name: Cordelette
@@ -1407,6 +1409,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  trap_uses: 50
   source: wiki
 - id: fouet_en_ivoire
   name: Fouet en ivoire
@@ -1731,6 +1734,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  trap_uses: 50
   source: wiki
 - id: griffe_droite_d_ours_blanc
   name: Griffe droite d'ours blanc
@@ -3010,6 +3014,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  trap_uses: 50
   source: wiki
 - id: panier_de_crabes
   name: Panier de crabes
@@ -3018,6 +3023,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  trap_uses: 25
   source: wiki
 - id: panier_en_osier
   name: Panier en osier
@@ -3209,6 +3215,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  trap_uses: 30
   source: wiki
 - id: petit_moulin_a_eau_rudimentaire
   name: Petit moulin à eau rudimentaire
@@ -3249,6 +3256,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  trap_uses: 30
   source: wiki
 - id: piege_a_loup_acere
   name: Piège à loup acéré
@@ -3257,6 +3265,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  trap_uses: 50
   source: wiki
 - id: pioche_de_mineur
   name: Pioche de mineur

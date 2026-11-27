@@ -295,18 +295,27 @@ func startWear(s *State, c *content.Content, id string) {
 // never wear.
 func wearSlot(s *State, c *content.Content, slot string, loss int, rd *CombatRound) {
 	id := s.Equipped[slot]
+	if wearItem(s, c, id, loss) {
+		delete(s.Equipped, slot)
+		rd.Broken = append(rd.Broken, id)
+	}
+}
+
+// wearItem removes loss durability from the worn exemplar of id and reports whether it
+// broke; a broken exemplar leaves the inventory and the next unit, if any, starts fresh.
+// Items without a durability never wear.
+func wearItem(s *State, c *content.Content, id string, loss int) bool {
 	it, ok := c.Items[id]
 	if !ok || it.Durability <= 0 || loss <= 0 {
-		return
+		return false
 	}
 	startWear(s, c, id)
 	if s.Wear[id] -= loss; s.Wear[id] > 0 {
-		return
+		return false
 	}
 	delete(s.Wear, id)
-	delete(s.Equipped, slot)
 	removeOne(s, id)
-	rd.Broken = append(rd.Broken, id)
+	return true
 }
 
 func removeOne(s *State, id string) {

@@ -26,18 +26,9 @@
 - debrousailler (ruine)
 - deplayer_temple_devs (temple_des_devs)
 - entrer_dans_les_ruines (ruine)
-- pecher (barriere_de_corail, epave_pirate, ilot, lagon, plage, rocher_pourpre, source, vieille_epave)
 - plonger_admirer_les_coraux (barriere_de_corail)
 - plonger_dans_le_lac_souterrain (grotte, grotte_humide)
-- poser_un_filet (barriere_de_corail, ilot, lagon, plage, rocher_pourpre, source)
-- poser_un_piege (arbre_creux, clairiere, colline, cratere, desert, desert_aride, foret_dense, jungle, lisiere, montagne, pic_du_volcan, plaine, ruine, volcan)
-- poser_un_piege_a_loup (arbre_creux, clairiere, colline, cratere, desert, desert_aride, foret_dense, jungle, lisiere, montagne, pic_du_volcan, plaine, ruine, volcan)
-- poser_votre_panier_de_crabes (barriere_de_corail, ilot, lagon, plage, source)
-- relever_un_filet (barriere_de_corail, ilot, lagon, plage, rocher_pourpre, source)
-- relever_un_piege (arbre_creux, clairiere, colline, cratere, desert, desert_aride, foret_dense, jungle, lisiere, montagne, pic_du_volcan, plaine, ruine, volcan)
-- relever_un_piege_a_loup (arbre_creux, clairiere, colline, cratere, desert, desert_aride, foret_dense, jungle, lisiere, montagne, pic_du_volcan, plaine, ruine, volcan)
 - shaolan_icon (crique_sauvage)
-- verifier_le_contenu_de_votre_panier_de_crabes (barriere_de_corail, ilot, lagon, plage, source)
 
 ## Animaux
 
@@ -121,7 +112,6 @@
 
 ## Non modélisé
 
-- Actions.wiki « Pièges » : pièges (collets, filets, paniers, fosse) ignorés
 - action chercher_de_l_argile ignorée : produit ressources_minerales (artefacts, plantes et minéraux aléatoires non modélisés)
 - action chercher_des_mineraux ignorée : produit ressources_minerales (artefacts, plantes et minéraux aléatoires non modélisés)
 - action chercher_des_objets_civilises ignorée : produit artefact (artefacts, plantes et minéraux aléatoires non modélisés)
@@ -130,7 +120,6 @@
 - action cueillir_des_plantes ignorée : produit sac_de_plantes (artefacts, plantes et minéraux aléatoires non modélisés)
 - action debrousailler ignorée : produit artefact (artefacts, plantes et minéraux aléatoires non modélisés)
 - action manger_de_la_neige ignorée : action de l'île Nowel, non générée
-- action pecher ignorée : pêche (canne, lancé, harpon) non modélisée
 - action pecher_des_poissons_d_elevage ignorée : pêche en bassin de pisciculture non modélisée
 - action plonger_admirer_les_coraux ignorée : produit artefact (artefacts, plantes et minéraux aléatoires non modélisés)
 - action plonger_dans_le_lac_souterrain ignorée : produit artefact (artefacts, plantes et minéraux aléatoires non modélisés)
@@ -264,6 +253,7 @@
 - fievre : gravité 2 (guess, recherche §4)
 - grippe : gravité 4 (guess, recherche §4)
 - infection : gravité 2 (guess, recherche §4)
+- pecher : réussite et quantité de pêche tirées par le jeu (guess, recherche §3)
 - poison_leger : effet map[sante:-2] par heure (guess), le wiki indique « ??? »
 - poison_leger : gravité 1 (guess, recherche §4)
 - poison_virulent : gravité 3 (guess, recherche §4)

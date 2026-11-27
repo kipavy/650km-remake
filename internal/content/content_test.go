@@ -315,3 +315,20 @@ func TestValidateGeneratedObjectiveKinds(t *testing.T) {
 	c.Levels[0].Objectives = []Objective{{Kind: "ap", Target: "bois", Count: 1}, {Kind: "vital", Target: "moral", Count: 80}, {Kind: "vital", Target: "faim", Count: 120}}
 	mustContain(t, c.Validate(), `ap objective must have no target, got "bois"`, `objective targets unknown vital "moral"`, "vital objective count 120")
 }
+
+func TestValidateTrapActions(t *testing.T) {
+	c := loadMini(t)
+	c.Items["collet"] = Item{ID: "collet", Name: "Collet", Category: "tool", TrapUses: 10, Source: "wiki"}
+	c.Items["corde"] = Item{ID: "corde", Name: "Corde", Category: "bidouille", Source: "wiki"}
+	c.Actions["poser_un_piege"] = Action{ID: "poser_un_piege", Name: "Poser un collet", Kind: "trap_place", Yields: "bois", Items: []string{"collet"}, Source: "wiki"}
+	c.Actions["pecher"] = Action{ID: "pecher", Name: "Pêcher", Kind: "fish", Energy: 5, Yields: "bois", Items: []string{"corde"}, Source: "guess"}
+	if err := c.Validate(); err != nil {
+		t.Fatalf("trap and fish actions refused: %v", err)
+	}
+	c.Actions["relever_un_piege"] = Action{ID: "relever_un_piege", Name: "Relever", Kind: "trap_collect", Yields: "bois", Items: []string{"corde", "licorne"}, Source: "wiki"}
+	c.Actions["pecher"] = Action{ID: "pecher", Name: "Pêcher", Kind: "fish", Source: "guess"}
+	it := c.Items["collet"]
+	it.TrapUses = -1
+	c.Items["collet"] = it
+	mustContain(t, c.Validate(), `"corde" is not a trap`, `unknown item "licorne"`, "fish action needs items and yields", "negative trap_uses -1")
+}

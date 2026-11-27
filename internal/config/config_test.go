@@ -121,7 +121,8 @@ func TestLoadExampleIsDefault(t *testing.T) {
 		c.GatherScoutPerPoint != d.GatherScoutPerPoint || c.GatherHighPerPoint != d.GatherHighPerPoint ||
 		c.CraftEnergy != d.CraftEnergy || c.ComaWakeVitals != d.ComaWakeVitals || c.EnergyRegenEvery != d.EnergyRegenEvery || c.ComaDuration != d.ComaDuration ||
 		c.BookOtherChance != d.BookOtherChance || c.StartTea != d.StartTea || c.Listen != d.Listen || c.Decay[content.Faim] != 2 ||
-		!reflect.DeepEqual(c.Disease, d.Disease) || c.Hunt != d.Hunt || !reflect.DeepEqual(c.Travel, d.Travel) {
+		!reflect.DeepEqual(c.Disease, d.Disease) || c.Hunt != d.Hunt || !reflect.DeepEqual(c.Travel, d.Travel) ||
+		!reflect.DeepEqual(c.Traps, d.Traps) || c.Fishing != d.Fishing {
 		t.Errorf("example differs from defaults: %+v", c)
 	}
 }
@@ -230,5 +231,28 @@ func TestTravelAndBooksDefaults(t *testing.T) {
 	}
 	if !c.Travel.NamohaOpen || !reflect.DeepEqual(c.Travel.KnownIslands, []string{"shaolan"}) || c.BookOtherChance != 0.25 {
 		t.Errorf("loaded %+v / %v", c.Travel, c.BookOtherChance)
+	}
+}
+
+func TestTrapsAndFishingLoad(t *testing.T) {
+	d := Default()
+	if d.Traps.PlaceEnergy != 0 || d.Traps.CollectMinEnergy != 10 || d.Traps.FirstCollect != FirstCollectNextHour || d.Traps.YieldMax["fosse_a_ours"] != 30 || len(d.Traps.YieldMax) != 9 {
+		t.Errorf("traps defaults = %+v", d.Traps)
+	}
+	if d.Fishing != (FishingConfig{Base: 0.2, PerPoint: 0.01, Max: 0.9, Quantity: [2]int{1, 5}, SecretPerPoint: 0.02}) {
+		t.Errorf("fishing defaults = %+v", d.Fishing)
+	}
+	c, err := Load(writeCfg(t, "traps:\n  place_energy: 5\n  first_collect: one_hour\n  yield_max:\n    collet: 4\nfishing:\n  max: 1\n"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if c.Traps.PlaceEnergy != 5 || c.Traps.FirstCollect != FirstCollectOneHour || c.Traps.YieldMax["collet"] != 4 || c.Traps.YieldMax["collet_tranchant"] != 6 || c.Fishing.Max != 1 {
+		t.Errorf("loaded %+v / %+v", c.Traps, c.Fishing)
+	}
+	for _, body := range []string{"traps:\n  first_collect: soon\n", "traps:\n  place_energy: 101\n", "traps:\n  yield_max:\n    collet: 0\n",
+		"fishing:\n  base: 2\n", "fishing:\n  quantity: [5, 1]\n", "traps:\n  bonus_per_point: -1\n"} {
+		if _, err := Load(writeCfg(t, body)); err == nil {
+			t.Errorf("Load(%q) = nil error", body)
+		}
 	}
 }

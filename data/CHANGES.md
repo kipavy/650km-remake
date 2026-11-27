@@ -75,7 +75,7 @@ Désaccords carte / wiki (la carte l'emporte) :
   7 lagons + l'îlot = 8 ; Namoha : 18 lagons + le rocher = 19), et le Rocher pourpre est le
   « jumeau » du Lagon. Il faut donc une barque pour y aller.
 - Les actions d'un terrain sont limitées aux actions extraites (voir `extract-log.md`,
-  « Actions de terrain retirées ») : appâts, pièges, filets, panier de crabes, pêche,
+  « Actions de terrain retirées ») : appâts,
   cueillette de plantes, recherche de minéraux, plongées, torches, ruines, survivants,
   et les icônes de la Crique sauvage.
 - `banner` est le nom du fichier du wiki (espaces remplacés par `_`, comme dans
@@ -257,8 +257,30 @@ virulent 3 (non classés par la recherche). L'effet du poison léger (« ??? » 
 deviné à −2 % de santé par heure. Les liens de remède du rhume pointent vers les ancres
 « Anti fièvre » (copier-coller du wiki) : le nom du fichier (`Anti rhume …`) fait foi.
 
+## Pièges et pêche
+
+- Actions de pose et de relève (`trap_place`, `trap_collect`) lues dans la section « Pièges »
+  d'Actions.wiki : la ressource de chaque table (viande, poisson, coquillage) devient `yields`,
+  les icônes de la ligne « Nécessite » deviennent `items` (tous les pièges acceptés, pas seulement
+  le premier). Les ids suivent Terrains.wiki (`poser_un_piege` = « Poser un piège.gif » pour les
+  collets) ; noms et icônes suivent Actions.wiki et les images archivées (table `trapFamilies`
+  de `internal/extract/traps.go`). Pose et relève : `energy: 0` (Actions.wiki) ; le Grimoire
+  (forum:41550) dit 5 % pour la pose : réglable par `traps.place_energy` (défaut 0).
+- Fosse à ours : ni icône ni table propre ; actions `creuser_votre_fosse_a_ours` /
+  `verifier_le_contenu_de_votre_fosse_a_ours` (nom de Comment aider le wiki : « Vérifier le
+  contenu de votre fosse à ours »), sans image.
+- Terrains : les lignes « Autre(s) : » de Terrains.wiki ajoutent la fosse (9 terrains, dont la
+  Ruine « Creuser / Vérifier le contenu de votre fosse »), le panier (Rocher pourpre) et le piège
+  à loup (Cimetière).
+- `trap_uses` (objets de Pièges.wiki) = « Relevabe N fois » : collet 10, collet tranchant 15,
+  piège à loup 30, acéré 50, fosse 50, petit filet 30, grand filet 50, panier de crabes 25,
+  panier à huîtres 50.
+- `pecher` : `kind: fish`, `items` = canne à pêche, lancé de pêche, harpon, lance de pêche étrange
+  (colonne « Nécessite ») ; réussite et quantité tirées par le jeu (`fishing` dans la config,
+  `source: guess`).
+
 ## Non modélisé (plan 2 et suivants)
 
 Maladies en jeu et objets utilisables (données prêtes, logique
-dans les tâches suivantes du plan 2), appâts, pièges, pêche, artefacts sans effet modélisé,
+dans les tâches suivantes du plan 2), appâts, pêche en bassin, artefacts sans effet modélisé,
 artefacts de chasse, quêtes et objets de quête, ruines, amis, météo, l'île de Nowel.

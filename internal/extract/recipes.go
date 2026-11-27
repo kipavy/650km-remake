@@ -363,6 +363,9 @@ func rowItem(p itemPage, s section, row []string, needCol, bookCol, ammoCol, act
 	if d := durabilityRe.FindStringSubmatch(effect); d != nil {
 		it.Durability = atoi(d[1])
 	}
+	if m := trapUsesRe.FindStringSubmatch(effect); m != nil && p.Title == "Pièges" {
+		it.TrapUses = atoi(m[1])
+	}
 	itemStats(&it.Item, effect)
 	it.WeaponType = weaponType(effect)
 	if p.Category == "bidouille" || p.Category == artefact {

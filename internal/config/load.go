@@ -83,6 +83,20 @@ type rawConfig struct {
 		Fish         *int      `yaml:"fish"`
 		Energy       *int      `yaml:"energy"`
 	} `yaml:"travel"`
+	Traps struct {
+		PlaceEnergy      *int           `yaml:"place_energy"`
+		CollectMinEnergy *int           `yaml:"collect_min_energy"`
+		FirstCollect     *string        `yaml:"first_collect"`
+		YieldMax         map[string]int `yaml:"yield_max"` // merged over the defaults
+		BonusPerPoint    *float64       `yaml:"bonus_per_point"`
+	} `yaml:"traps"`
+	Fishing struct {
+		Base           *float64 `yaml:"base"`
+		PerPoint       *float64 `yaml:"per_point"`
+		Max            *float64 `yaml:"max"`
+		Quantity       *[2]int  `yaml:"quantity"`
+		SecretPerPoint *float64 `yaml:"secret_per_point"`
+	} `yaml:"fishing"`
 	SecureCookies bool `yaml:"secure_cookies"`
 }
 
@@ -180,6 +194,20 @@ func Load(path string) (Config, error) {
 	set(&tr.NamohaOpen, r.Travel.NamohaOpen)
 	set(&tr.Fish, r.Travel.Fish)
 	set(&tr.Energy, r.Travel.Energy)
+	tp := &c.Traps
+	set(&tp.PlaceEnergy, r.Traps.PlaceEnergy)
+	set(&tp.CollectMinEnergy, r.Traps.CollectMinEnergy)
+	set(&tp.FirstCollect, r.Traps.FirstCollect)
+	set(&tp.BonusPerPoint, r.Traps.BonusPerPoint)
+	for id, k := range r.Traps.YieldMax {
+		tp.YieldMax[id] = k
+	}
+	fi := &c.Fishing
+	set(&fi.Base, r.Fishing.Base)
+	set(&fi.PerPoint, r.Fishing.PerPoint)
+	set(&fi.Max, r.Fishing.Max)
+	set(&fi.Quantity, r.Fishing.Quantity)
+	set(&fi.SecretPerPoint, r.Fishing.SecretPerPoint)
 
 	var errs []error
 	bad := func(format string, args ...any) { errs = append(errs, fmt.Errorf(format, args...)) }
@@ -283,6 +311,33 @@ func Load(path string) (Config, error) {
 	}
 	if tr.Energy < 0 || tr.Energy > 100 {
 		bad("travel.energy: must be in 0..100, got %d", tr.Energy)
+	}
+	for key, e := range map[string]int{"traps.place_energy": tp.PlaceEnergy, "traps.collect_min_energy": tp.CollectMinEnergy} {
+		if e < 0 || e > 100 {
+			bad("%s: must be in 0..100, got %d", key, e)
+		}
+	}
+	if tp.FirstCollect != FirstCollectNextHour && tp.FirstCollect != FirstCollectOneHour {
+		bad("traps.first_collect: want %s or %s, got %q", FirstCollectNextHour, FirstCollectOneHour, tp.FirstCollect)
+	}
+	for id, k := range tp.YieldMax {
+		if k < 1 {
+			bad("traps.yield_max.%s: must be >= 1, got %d", id, k)
+		}
+	}
+	if tp.BonusPerPoint < 0 {
+		bad("traps.bonus_per_point: must be >= 0, got %v", tp.BonusPerPoint)
+	}
+	for key, f := range map[string]float64{"fishing.base": fi.Base, "fishing.per_point": fi.PerPoint, "fishing.max": fi.Max} {
+		if f < 0 || f > 1 {
+			bad("%s: must be in [0,1], got %v", key, f)
+		}
+	}
+	if fi.Quantity[0] < 0 || fi.Quantity[0] > fi.Quantity[1] {
+		bad("fishing.quantity: need 0 <= min <= max, got [%d, %d]", fi.Quantity[0], fi.Quantity[1])
+	}
+	if fi.SecretPerPoint < 0 {
+		bad("fishing.secret_per_point: must be >= 0, got %v", fi.SecretPerPoint)
 	}
 	if c.StartTea < 0 {
 		bad("start.tea: must be >= 0, got %d", c.StartTea)

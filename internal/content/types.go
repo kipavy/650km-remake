@@ -76,8 +76,11 @@ type Action struct {
 	Disease    float64 `yaml:"disease,omitempty"`
 	OncePerDay bool    `yaml:"once_per_day,omitempty"`
 	// GainPerLevel is the vital gain per level of the camp equipment used.
-	GainPerLevel int    `yaml:"gain_per_level,omitempty"`
-	Source       string `yaml:"source"`
+	GainPerLevel int `yaml:"gain_per_level,omitempty"`
+	// Items lists the accepted items, any one of them (traps for trap_place and
+	// trap_collect, fishing tools for fish).
+	Items  []string `yaml:"items,omitempty"`
+	Source string   `yaml:"source"`
 }
 
 type Item struct {
@@ -102,7 +105,9 @@ type Item struct {
 	Level  int      `yaml:"level,omitempty"`
 	Grants string   `yaml:"grants,omitempty"`
 	Use    *ItemUse `yaml:"use,omitempty"`
-	Source string   `yaml:"source"`
+	// TrapUses is the number of collections of a placed trap.
+	TrapUses int    `yaml:"trap_uses,omitempty"`
+	Source   string `yaml:"source"`
 }
 
 // ItemUse is the effect of using (consuming) one unit of an item.

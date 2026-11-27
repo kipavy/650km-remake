@@ -46,6 +46,7 @@ type State struct {
 	Islands         []string            `json:",omitempty"` // discovered island ids, sorted
 	Objectives      []content.Objective `json:",omitempty"` // generated objectives of ObjectivesLevel (levels beyond the data)
 	ObjectivesLevel int                 `json:",omitempty"`
+	Traps           []Trap              `json:",omitempty"` // placed traps
 }
 
 // Buff is a temporary gathering bonus from a used item, active until Until.

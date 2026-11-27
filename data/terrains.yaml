@@ -7,10 +7,16 @@
   camp_allowed: true
   actions:
     - chasser
+    - poser_un_piege
+    - relever_un_piege
     - ramasser_des_feuilles
     - ceuillir_des_fruits
     - couper_des_feuilles
     - installer_son_campement
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
+    - creuser_votre_fosse_a_ours
+    - verifier_le_contenu_de_votre_fosse_a_ours
   animals:
     - aigle
     - cerf
@@ -31,8 +37,13 @@
   actions:
     - ramasser_des_crustaces
     - chasser_un_animal_marin
+    - pecher
+    - poser_un_filet
+    - relever_un_filet
     - boire_de_l_eau_salee
     - se_laver
+    - poser_votre_panier_de_crabes
+    - verifier_le_contenu_de_votre_panier_de_crabes
   animals:
     - calamar_geant
     - epaulard
@@ -64,6 +75,8 @@
     - ramasser_des_ossements
     - chasser
     - boire_de_l_eau_d_un_cactus
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
   animals:
     - petite_araignee
     - termites_carnivores
@@ -77,10 +90,16 @@
   camp_allowed: true
   actions:
     - chasser
+    - poser_un_piege
+    - relever_un_piege
     - ramasser_des_feuilles
     - ceuillir_des_fruits
     - couper_des_feuilles
     - installer_son_campement
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
+    - creuser_votre_fosse_a_ours
+    - verifier_le_contenu_de_votre_fosse_a_ours
   animals:
     - aigle
     - cerf
@@ -105,7 +124,13 @@
     - recueillir_des_racines
     - ramasser_des_pierres
     - chasser
+    - poser_un_piege
+    - relever_un_piege
     - installer_son_campement
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
+    - creuser_votre_fosse_a_ours
+    - verifier_le_contenu_de_votre_fosse_a_ours
   animals:
     - belier
     - chevre
@@ -129,7 +154,11 @@
     - ramasser_des_silex
     - excaver_des_pierres
     - excaver_des_silex
+    - poser_un_piege
+    - relever_un_piege
     - installer_son_campement
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
   animals:
     - aigle
     - belier
@@ -157,8 +186,12 @@
   camp_allowed: true
   actions:
     - chasser
+    - poser_un_piege
+    - relever_un_piege
     - installer_son_campement
     - boire_de_l_eau_d_un_cactus
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
   animals:
     - lion
     - serpent_naja
@@ -173,8 +206,12 @@
   camp_allowed: true
   actions:
     - chasser
+    - poser_un_piege
+    - relever_un_piege
     - installer_son_campement
     - boire_de_l_eau_d_un_cactus
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
   animals:
     - lion
     - serpent_naja
@@ -188,6 +225,7 @@
   marine: false
   camp_allowed: false
   actions:
+    - pecher
     - chasser_un_animal_marin
     - recuperer_des_bouts_de_bateau
     - rechercher_du_vieux_tissu_pirate
@@ -211,6 +249,8 @@
   camp_allowed: true
   actions:
     - chasser
+    - poser_un_piege
+    - relever_un_piege
     - ramasser_des_feuilles
     - ceuillir_des_fruits
     - ramasser_du_bois
@@ -218,6 +258,10 @@
     - couper_du_bois
     - couper_des_feuilles
     - installer_son_campement
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
+    - creuser_votre_fosse_a_ours
+    - verifier_le_contenu_de_votre_fosse_a_ours
   animals:
     - araignee_matoutou
     - crocodile
@@ -278,8 +322,13 @@
   actions:
     - ramasser_des_coquillages
     - ramasser_des_galets
+    - pecher
     - boire_de_l_eau_salee
+    - poser_un_filet
+    - relever_un_filet
     - se_laver
+    - poser_votre_panier_de_crabes
+    - verifier_le_contenu_de_votre_panier_de_crabes
   animals:
     - castor
     - chien_sauvage
@@ -298,6 +347,8 @@
   camp_allowed: true
   actions:
     - chasser
+    - poser_un_piege
+    - relever_un_piege
     - ramasser_des_feuilles
     - ceuillir_des_fruits
     - ramasser_du_bois
@@ -305,6 +356,10 @@
     - couper_du_bois
     - couper_des_feuilles
     - installer_son_campement
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
+    - creuser_votre_fosse_a_ours
+    - verifier_le_contenu_de_votre_fosse_a_ours
   animals:
     - araignee_matoutou
     - crocodile
@@ -326,8 +381,13 @@
   camp_allowed: false
   actions:
     - chasser_un_animal_marin
+    - pecher
+    - poser_un_filet
+    - relever_un_filet
     - boire_de_l_eau_salee
     - se_laver
+    - poser_votre_panier_de_crabes
+    - verifier_le_contenu_de_votre_panier_de_crabes
   animals:
     - crocodile
     - calamar_geant
@@ -360,7 +420,13 @@
     - couper_du_bois
     - recueillir_des_racines
     - chasser
+    - poser_un_piege
+    - relever_un_piege
     - installer_son_campement
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
+    - creuser_votre_fosse_a_ours
+    - verifier_le_contenu_de_votre_fosse_a_ours
   animals:
     - araignee_matoutou
     - belette
@@ -384,6 +450,8 @@
     - couper_des_feuilles
     - chasser
     - installer_son_campement
+    - creuser_votre_fosse_a_ours
+    - verifier_le_contenu_de_votre_fosse_a_ours
   animals:
     - crocodile
     - fourmilier
@@ -398,12 +466,16 @@
   camp_allowed: true
   actions:
     - chasser
+    - poser_un_piege
+    - relever_un_piege
     - ramasser_des_oeufs
     - ramasser_des_pierres
     - ramasser_des_silex
     - excaver_des_pierres
     - excaver_des_silex
     - installer_son_campement
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
   animals:
     - aigle
     - belier
@@ -425,7 +497,11 @@
     - excaver_des_pierres
     - ramasser_des_silex
     - excaver_des_silex
+    - poser_un_piege
+    - relever_un_piege
     - installer_son_campement
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
   animals:
     - aigle
     - lynx
@@ -451,9 +527,14 @@
   actions:
     - ramasser_des_coquillages
     - ramasser_des_galets
+    - pecher
     - boire_de_l_eau_salee
+    - poser_un_filet
+    - relever_un_filet
     - se_laver
     - installer_son_campement
+    - poser_votre_panier_de_crabes
+    - verifier_le_contenu_de_votre_panier_de_crabes
   animals:
     - chien_sauvage
     - crabe
@@ -472,7 +553,13 @@
     - couper_des_feuilles
     - recueillir_des_racines
     - chasser
+    - poser_un_piege
+    - relever_un_piege
     - installer_son_campement
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
+    - creuser_votre_fosse_a_ours
+    - verifier_le_contenu_de_votre_fosse_a_ours
   animals:
     - belette
     - fourmilier
@@ -493,8 +580,13 @@
   camp_allowed: false
   actions:
     - chasser_un_animal_marin
+    - pecher
+    - poser_un_filet
+    - relever_un_filet
     - boire_de_l_eau_salee
     - se_laver
+    - poser_votre_panier_de_crabes
+    - verifier_le_contenu_de_votre_panier_de_crabes
   animals:
     - crocodile
     - calamar_geant
@@ -514,6 +606,12 @@
   camp_allowed: false
   actions:
     - recuperer_des_pierres_des_fondations
+    - poser_un_piege
+    - relever_un_piege
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
+    - creuser_votre_fosse_a_ours
+    - verifier_le_contenu_de_votre_fosse_a_ours
   animals:
     - grizzly
     - ours_brun
@@ -552,8 +650,13 @@
   camp_allowed: false
   actions:
     - attraper_des_poissons
+    - pecher
+    - poser_un_filet
+    - relever_un_filet
     - boire_de_l_eau_de_source
     - se_baigner_en_eau_vive
+    - poser_votre_panier_de_crabes
+    - verifier_le_contenu_de_votre_panier_de_crabes
   animals:
     - castor
     - moustique_tigre
@@ -593,6 +696,7 @@
   marine: false
   camp_allowed: false
   actions:
+    - pecher
     - chasser_un_animal_marin
     - ramasser_du_tissu
     - recuperer_des_bouts_de_bateau
@@ -617,7 +721,11 @@
     - excaver_des_pierres
     - ramasser_des_silex
     - excaver_des_silex
+    - poser_un_piege
+    - relever_un_piege
     - installer_son_campement
+    - poser_un_piege_a_loup
+    - relever_un_piege_a_loup
   animals:
     - aigle
     - lynx

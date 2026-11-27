@@ -70,4 +70,27 @@ travel:                    # dolphin from the crique sauvage (research §8)
   fish: 150                # poissons per trip (forum:46409)
   energy: 5                # guess
 
+traps:                     # research §3
+  place_energy: 0          # guess: wiki:Actions says free, the Grimoire 5 % (forum:41550)
+  collect_min_energy: 10   # collecting is free but needs 10 % energy (forum:654)
+  first_collect: next_hour # guess: next_hour (next full hour) or one_hour (placing time + 1 h); then hourly
+  yield_max:               # guess: k of round(randint(1, k) x (1 + bonus_per_point x aptitude))
+    collet: 3
+    collet_tranchant: 6
+    piege_a_loup: 10
+    piege_a_loup_acere: 15
+    fosse_a_ours: 30
+    petit_filet_de_peche: 10
+    grand_filet_de_peche: 30
+    panier_de_crabes: 20
+    panier_a_huitres: 40
+  bonus_per_point: 0.02    # guess: chasse (viande), secret du pêcheur (poisson), maîtrise de l'eau (coquillages)
+
+fishing:                   # rod fishing, research §3 (guesses)
+  base: 0.2                # success = min(max, base + per_point x (pêche + tool fish bonus))
+  per_point: 0.01
+  max: 0.9
+  quantity: [1, 5]         # x (1 + secret_per_point x secret du pêcheur)
+  secret_per_point: 0.02
+
 secure_cookies: false      # true behind a TLS reverse proxy: session and flash cookies get Secure

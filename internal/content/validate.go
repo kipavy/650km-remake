@@ -9,7 +9,7 @@ import (
 var (
 	validSources    = map[string]bool{"retro": true, "wiki": true, "forum": true, "guess": true}
 	validVitals     = map[Vital]bool{Faim: true, Soif: true, Hygiene: true, Sante: true, Energie: true}
-	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true}
+	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true, "trap_place": true, "trap_collect": true, "fish": true}
 	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true}
 	validQuantity   = map[string]bool{"": true, "normal": true, "high": true, "small": true}
 	validWeaponType = map[string]bool{"": true, "hast": true, "distance": true, "corps_a_corps": true}
@@ -143,6 +143,20 @@ func (c *Content) Validate() error {
 		if a.GainPerLevel < 0 {
 			v.add("actions.yaml", id, "negative gain_per_level %d", a.GainPerLevel)
 		}
+		for _, it := range a.Items {
+			switch item, ok := c.Items[it]; {
+			case !ok:
+				v.add("actions.yaml", id, "items: unknown item %q", it)
+			case (a.Kind == "trap_place" || a.Kind == "trap_collect") && item.TrapUses <= 0:
+				v.add("actions.yaml", id, "items: %q is not a trap (no trap_uses)", it)
+			}
+		}
+		switch a.Kind {
+		case "trap_place", "trap_collect", "fish":
+			if len(a.Items) == 0 || a.Yields == "" {
+				v.add("actions.yaml", id, "%s action needs items and yields", a.Kind)
+			}
+		}
 	}
 
 	for _, id := range sortedKeys(c.Items) {
@@ -155,6 +169,9 @@ func (c *Content) Validate() error {
 			if !v.isResource(a) && !v.isItem(a) {
 				v.add("items.yaml", id, "ammo unknown item or resource %q", a)
 			}
+		}
+		if i.TrapUses < 0 {
+			v.add("items.yaml", id, "negative trap_uses %d", i.TrapUses)
 		}
 		if i.Level < 0 {
 			v.add("items.yaml", id, "negative level %d", i.Level)

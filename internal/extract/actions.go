@@ -21,9 +21,8 @@ var (
 	templateRe   = regexp.MustCompile(`\{\{[^{}]*\}\}`)
 	vitalRangeRe = regexp.MustCompile(`\+(\d+)%\s*à\s*\+(\d+)%`)
 	quantities   = map[string]string{"normale": "normal", "haute": "high", "petite": "small", "change": "normal"}
-	// fishing proper (tools, fish farm) is not modelled yet
+	// actions not modelled yet (fish farm, artefacts, Nowel)
 	skippedActions = map[string]string{
-		"pecher":                          "pêche (canne, lancé, harpon) non modélisée",
 		"pecher_des_poissons_d_elevage":   "pêche en bassin de pisciculture non modélisée",
 		"ramasser_du_bois_avec_un_castor": "nécessite un artefact (Castor aux longues dents), artefacts non modélisés",
 		"manger_de_la_neige":              "action de l'île Nowel, non générée",
@@ -61,7 +60,9 @@ func actions(dir string, log *Log) ([]content.Action, error) {
 		switch s.Title {
 		case "Ramassage", "Caractéristiques vitales":
 		case "Pièges":
-			log.Add("Non modélisé", "Actions.wiki « Pièges » : pièges (collets, filets, paniers, fosse) ignorés")
+			for _, table := range wikitext.Tables(s.Body) {
+				out = append(out, trapTable(table, isResource, log)...)
+			}
 			continue
 		default:
 			continue
@@ -115,6 +116,15 @@ func actionTable(table [][]string, isResource map[string]bool, log *Log) []conte
 				a.Min, a.Max, a.Source = guessMin, guessMax, "guess"
 				log.Add("Valeurs devinées", "%s : gain %s %d à %d (guess), absent du wiki", a.ID, a.Vital, guessMin, guessMax)
 			}
+		case a.ID == fishAction:
+			// Rod fishing: success and amount are drawn by the game (research §3, guess).
+			a.Kind, a.Yields, a.Source = "fish", subject, "guess"
+			log.Add("Valeurs devinées", "%s : réussite et quantité de pêche tirées par le jeu (guess, recherche §3)", a.ID)
+			for _, ref := range fileLinkRe.FindAllString(req, -1) {
+				a.Items = append(a.Items, ID(refNames(ref)[0]))
+			}
+			out = append(out, a)
+			continue
 		case isResource[subject]:
 			a.Kind, a.Yields = "gather", subject
 			q := ID(wikitext.PlainText(qty))
@@ -171,6 +181,9 @@ var drinkGuess = map[string][2]int{
 // diseaseChance is the base chance of catching a disease on a risky action
 // (guess, docs/research/2026-11-27-mecaniques.md §4).
 const diseaseChance = 0.05
+
+// fishAction is the rod fishing action (canne, lancé, harpon, lance étrange).
+const fishAction = "pecher"
 
 // campGainPerLevel: each level of a camp shower or water collector gives +5 %
 // (Équipement du campement.wiki, forum:41602).

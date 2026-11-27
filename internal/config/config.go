@@ -28,6 +28,8 @@ type Config struct {
 	Disease               DiseaseConfig
 	Hunt                  HuntConfig
 	Travel                TravelConfig
+	Traps                 TrapsConfig
+	Fishing               FishingConfig
 	Location              *time.Location
 	Listen                string
 	DB                    string
@@ -63,6 +65,8 @@ func Default() Config {
 		Disease:               DefaultDisease(),
 		Hunt:                  DefaultHunt(),
 		Travel:                DefaultTravel(),
+		Traps:                 DefaultTraps(),
+		Fishing:               DefaultFishing(),
 		Location:              loc,
 		Listen:                ":8650",
 		DB:                    "650km.db",
@@ -148,4 +152,48 @@ func DefaultTravel() TravelConfig {
 		Fish:         150,
 		Energy:       5,
 	}
+}
+
+// First collect of a trap: the next full hour after placing it (guess), or one hour after.
+const (
+	FirstCollectNextHour = "next_hour"
+	FirstCollectOneHour  = "one_hour"
+)
+
+// TrapsConfig holds the traps (research §3); yields are guesses.
+type TrapsConfig struct {
+	// PlaceEnergy: 0 per wiki:Actions, 5 per the Grimoire (forum:41550).
+	PlaceEnergy int
+	// CollectMinEnergy: collecting is free but needs this much energy (forum:654).
+	CollectMinEnergy int
+	FirstCollect     string
+	// YieldMax is k per trap item: a collect gives round(randint(1, k) x (1 + BonusPerPoint x aptitude)).
+	YieldMax      map[string]int
+	BonusPerPoint float64
+}
+
+func DefaultTraps() TrapsConfig {
+	return TrapsConfig{
+		PlaceEnergy:      0,
+		CollectMinEnergy: 10,
+		FirstCollect:     FirstCollectNextHour,
+		YieldMax: map[string]int{
+			"collet": 3, "collet_tranchant": 6, "piege_a_loup": 10, "piege_a_loup_acere": 15, "fosse_a_ours": 30,
+			"petit_filet_de_peche": 10, "grand_filet_de_peche": 30, "panier_de_crabes": 20, "panier_a_huitres": 40,
+		},
+		BonusPerPoint: 0.02,
+	}
+}
+
+// FishingConfig holds rod fishing (research §3, guesses): success
+// min(Max, Base + PerPoint x (pêche + tool fish bonus)), amount
+// round(randint(Quantity) x (1 + SecretPerPoint x secret du pêcheur)).
+type FishingConfig struct {
+	Base, PerPoint, Max float64
+	Quantity            [2]int
+	SecretPerPoint      float64
+}
+
+func DefaultFishing() FishingConfig {
+	return FishingConfig{Base: 0.2, PerPoint: 0.01, Max: 0.9, Quantity: [2]int{1, 5}, SecretPerPoint: 0.02}
 }

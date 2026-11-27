@@ -243,7 +243,7 @@ func TestHuntActions(t *testing.T) {
 		"chasser_un_animal_marin": {ID: "chasser_un_animal_marin", Name: "Chasser un animal marin", Image: "Chasser_un_animal_marin.gif", Kind: "hunt_marine", Energy: 5, Source: "wiki"},
 	}
 	for id, w := range want {
-		if got := byID[id]; got != w {
+		if got := byID[id]; !reflect.DeepEqual(got, w) {
 			t.Errorf("%s = %+v\nwant %+v", id, got, w)
 		}
 	}
@@ -260,6 +260,64 @@ func TestHuntActions(t *testing.T) {
 		case "lagon":
 			if !contains(tr.Actions, "chasser_un_animal_marin") {
 				t.Errorf("lagon actions %v lack chasser_un_animal_marin", tr.Actions)
+			}
+		}
+	}
+}
+
+func TestTrapAndFishActions(t *testing.T) {
+	b, _, err := Extract(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	acts := map[string]content.Action{}
+	for _, a := range b.Actions {
+		acts[a.ID] = a
+	}
+	want := map[string]content.Action{
+		"poser_un_piege":   {ID: "poser_un_piege", Name: "Poser un collet", Image: "Poser_un_collet.gif", Kind: "trap_place", Yields: "viande", Items: []string{"collet", "collet_tranchant"}, Source: "wiki"},
+		"relever_un_piege": {ID: "relever_un_piege", Name: "Relever un collet", Image: "Relever_un_collet.gif", Kind: "trap_collect", Yields: "viande", Items: []string{"collet", "collet_tranchant"}, Source: "wiki"},
+		"poser_un_piege_a_loup": {ID: "poser_un_piege_a_loup", Name: "Poser un piège à loup", Image: "Poser_un_piège_à_loup.gif", Kind: "trap_place", Yields: "viande",
+			Items: []string{"piege_a_loup", "piege_a_loup_acere"}, Source: "wiki"},
+		"verifier_le_contenu_de_votre_fosse_a_ours": {ID: "verifier_le_contenu_de_votre_fosse_a_ours", Name: "Vérifier le contenu de votre fosse à ours", Kind: "trap_collect", Yields: "viande",
+			Items: []string{"fosse_a_ours"}, Source: "wiki"},
+		"poser_un_filet": {ID: "poser_un_filet", Name: "Poser un filet", Image: "Poser_un_filet.gif", Kind: "trap_place", Yields: "poisson",
+			Items: []string{"petit_filet_de_peche", "grand_filet_de_peche"}, Source: "wiki"},
+		"verifier_le_contenu_de_votre_panier_de_crabes": {ID: "verifier_le_contenu_de_votre_panier_de_crabes", Name: "Vérifier le contenu de votre panier de crabes",
+			Image: "Vérifier_le_contenu_de_votre_panier_de_crabes.gif", Kind: "trap_collect", Yields: "coquillage", Items: []string{"panier_de_crabes", "panier_a_huitres"}, Source: "wiki"},
+		"pecher": {ID: "pecher", Name: "Pêcher", Image: "Pêcher.gif", Kind: "fish", Energy: 5, Yields: "poisson",
+			Items: []string{"canne_a_peche", "lance_de_peche", "harpon", "lance_de_peche_etrange"}, Source: "guess"},
+	}
+	for id, w := range want {
+		if got := acts[id]; !reflect.DeepEqual(got, w) {
+			t.Errorf("%s = %+v\nwant %+v", id, got, w)
+		}
+	}
+	uses := map[string]int{"collet": 10, "collet_tranchant": 15, "piege_a_loup": 30, "piege_a_loup_acere": 50, "fosse_a_ours": 50,
+		"petit_filet_de_peche": 30, "grand_filet_de_peche": 50, "panier_de_crabes": 25, "panier_a_huitres": 50}
+	items := map[string]content.Item{}
+	for _, it := range b.Items {
+		items[it.ID] = it
+	}
+	for id, n := range uses {
+		if got := items[id].TrapUses; got != n {
+			t.Errorf("%s trap_uses %d, want %d", id, got, n)
+		}
+	}
+	terrains := map[string]content.Terrain{}
+	for _, tr := range b.Terrains {
+		terrains[tr.ID] = tr
+	}
+	for id, acts := range map[string][]string{
+		"clairiere":      {"poser_un_piege", "relever_un_piege", "poser_un_piege_a_loup", "creuser_votre_fosse_a_ours", "verifier_le_contenu_de_votre_fosse_a_ours"},
+		"ruine":          {"creuser_votre_fosse_a_ours"},
+		"cimetiere":      {"poser_un_piege_a_loup", "relever_un_piege_a_loup"},
+		"rocher_pourpre": {"poser_un_filet", "poser_votre_panier_de_crabes", "verifier_le_contenu_de_votre_panier_de_crabes", "pecher"},
+		"plage":          {"poser_un_filet", "relever_un_filet", "pecher"},
+	} {
+		for _, a := range acts {
+			if !contains(terrains[id].Actions, a) {
+				t.Errorf("%s actions %v lack %s", id, terrains[id].Actions, a)
 			}
 		}
 	}

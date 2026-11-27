@@ -145,6 +145,21 @@
   min: 0
   max: 0
   source: wiki
+- id: creuser_votre_fosse_a_ours
+  name: Creuser votre fosse à ours
+  image: ""
+  kind: trap_place
+  energy: 0
+  yields: viande
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  items:
+    - fosse_a_ours
+  source: wiki
 - id: excaver_des_pierres
   name: Excaver des pierres
   image: Excaver_des_pierres.gif
@@ -196,6 +211,88 @@
   vital: ""
   min: 0
   max: 0
+  source: wiki
+- id: pecher
+  name: Pêcher
+  image: Pêcher.gif
+  kind: fish
+  energy: 5
+  yields: poisson
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  items:
+    - canne_a_peche
+    - lance_de_peche
+    - harpon
+    - lance_de_peche_etrange
+  source: guess
+- id: poser_un_filet
+  name: Poser un filet
+  image: Poser_un_filet.gif
+  kind: trap_place
+  energy: 0
+  yields: poisson
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  items:
+    - petit_filet_de_peche
+    - grand_filet_de_peche
+  source: wiki
+- id: poser_un_piege
+  name: Poser un collet
+  image: Poser_un_collet.gif
+  kind: trap_place
+  energy: 0
+  yields: viande
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  items:
+    - collet
+    - collet_tranchant
+  source: wiki
+- id: poser_un_piege_a_loup
+  name: Poser un piège à loup
+  image: Poser_un_piège_à_loup.gif
+  kind: trap_place
+  energy: 0
+  yields: viande
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  items:
+    - piege_a_loup
+    - piege_a_loup_acere
+  source: wiki
+- id: poser_votre_panier_de_crabes
+  name: Poser votre panier de crabes
+  image: Poser_votre_panier_de_crabes.gif
+  kind: trap_place
+  energy: 0
+  yields: coquillage
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  items:
+    - panier_de_crabes
+    - panier_a_huitres
   source: wiki
 - id: prendre_une_douche
   name: Prendre une douche
@@ -435,6 +532,54 @@
   min: 0
   max: 0
   source: wiki
+- id: relever_un_filet
+  name: Relever un filet
+  image: Relever_un_filet.gif
+  kind: trap_collect
+  energy: 0
+  yields: poisson
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  items:
+    - petit_filet_de_peche
+    - grand_filet_de_peche
+  source: wiki
+- id: relever_un_piege
+  name: Relever un collet
+  image: Relever_un_collet.gif
+  kind: trap_collect
+  energy: 0
+  yields: viande
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  items:
+    - collet
+    - collet_tranchant
+  source: wiki
+- id: relever_un_piege_a_loup
+  name: Relever un piège à loup
+  image: Relever_un_piège_à_loup.gif
+  kind: trap_collect
+  energy: 0
+  yields: viande
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  items:
+    - piege_a_loup
+    - piege_a_loup_acere
+  source: wiki
 - id: se_baigner_en_eau_vive
   name: Se baigner en eau vive
   image: Se_baigner_en_eau_vive.gif
@@ -476,3 +621,34 @@
   max: 20
   disease: 0.05
   source: guess
+- id: verifier_le_contenu_de_votre_fosse_a_ours
+  name: Vérifier le contenu de votre fosse à ours
+  image: ""
+  kind: trap_collect
+  energy: 0
+  yields: viande
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  items:
+    - fosse_a_ours
+  source: wiki
+- id: verifier_le_contenu_de_votre_panier_de_crabes
+  name: Vérifier le contenu de votre panier de crabes
+  image: Vérifier_le_contenu_de_votre_panier_de_crabes.gif
+  kind: trap_collect
+  energy: 0
+  yields: coquillage
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  items:
+    - panier_de_crabes
+    - panier_a_huitres
+  source: wiki
