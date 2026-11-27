@@ -2,10 +2,12 @@
 package web
 
 import (
+	"context"
 	"crypto/rand"
 	"net/http"
 	"os"
 	"path"
+	"slices"
 	"strings"
 	"time"
 
@@ -31,7 +33,22 @@ func New(cfg config.Config, c *content.Content, st *store.Store, now func() time
 	return s
 }
 
-func (s *server) ServeHTTP(w http.ResponseWriter, r *http.Request) { s.mux.ServeHTTP(w, r) }
+type secureKey struct{}
+
+// secureRequest reports whether cookies set for r must be Secure: direct TLS, or secure_cookies behind a TLS proxy.
+func secureRequest(r *http.Request) bool {
+	return r.TLS != nil || r.Context().Value(secureKey{}) != nil
+}
+
+func (s *server) ServeHTTP(w http.ResponseWriter, r *http.Request) {
+	if s.cfg.SecureCookies {
+		r = r.WithContext(context.WithValue(r.Context(), secureKey{}, true))
+	}
+	h := w.Header()
+	h.Set("X-Frame-Options", "SAMEORIGIN")
+	h.Set("Content-Security-Policy", "frame-ancestors 'self'")
+	s.mux.ServeHTTP(w, r)
+}
 
 func (s *server) routes() {
 	static := longWriteDeadline(staticHandler(s.cfg.Assets))
@@ -104,7 +121,7 @@ func staticHandler(root string) http.Handler {
 	fsrv := http.FileServer(noDirFS{http.Dir(root)})
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		p := path.Clean("/" + r.URL.Path)
-		if strings.HasSuffix(r.URL.Path, "/") || strings.Contains(r.URL.Path, "..") {
+		if strings.HasSuffix(r.URL.Path, "/") || hasDotDotSegment(r.URL.Path) {
 			http.NotFound(w, r)
 			return
 		}
@@ -137,4 +154,9 @@ func randomKey() []byte {
 		panic(err)
 	}
 	return k
+}
+
+// hasDotDotSegment reports whether a decoded path has a ".." segment, with / or \ as separators.
+func hasDotDotSegment(p string) bool {
+	return slices.Contains(strings.FieldsFunc(p, func(r rune) bool { return r == '/' || r == '\\' }), "..")
 }

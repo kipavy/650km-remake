@@ -35,3 +35,5 @@ books:
   find_chance: 0.03        # guess
 
 craft_energy: 5            # guess
+
+secure_cookies: false      # true behind a TLS reverse proxy: session and flash cookies get Secure

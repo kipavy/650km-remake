@@ -2,8 +2,12 @@ package web
 
 import (
 	"io"
+	"km650/internal/config"
 	"net/http"
 	"net/http/httptest"
+	"net/url"
+	"os"
+	"path/filepath"
 	"testing"
 	"time"
 )
@@ -77,5 +81,71 @@ func TestStaticWriteDeadlineIsFinite(t *testing.T) {
 		if rerr == nil && string(b) == "ok" {
 			t.Error("the write deadline was lifted entirely")
 		}
+	}
+}
+
+func TestStaticDotDotInFileName(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	rec := e.do(t, "GET", "/wiki-img/"+url.PathEscape("Parle_et_échange....JPG"), nil)
+	if rec.Code != http.StatusOK {
+		t.Errorf("legit file with dots in its name: status %d", rec.Code)
+	}
+}
+
+func TestStaticRefusesTraversal(t *testing.T) {
+	root := t.TempDir()
+	os.WriteFile(filepath.Join(root, "ok.txt"), []byte("ok"), 0o600)
+	os.MkdirAll(filepath.Join(root, "sub"), 0o755)
+	os.WriteFile(filepath.Join(filepath.Dir(root), "secret.txt"), []byte("secret"), 0o600)
+	h := staticHandler(root + "/sub")
+	for _, p := range []string{"/../secret.txt", "/sub/../../secret.txt", "/%2e%2e/secret.txt", "/..%5csecret.txt", `/..\secret.txt`, `/a/..\..\secret.txt`, "/x/", "/.."} {
+		req := httptest.NewRequest("GET", "/", nil)
+		req.URL.Path = p
+		if u, err := url.PathUnescape(p); err == nil {
+			req.URL.Path = u
+		}
+		rec := httptest.NewRecorder()
+		h.ServeHTTP(rec, req)
+		if rec.Code != http.StatusNotFound {
+			t.Errorf("%q: status %d, want 404", p, rec.Code)
+		}
+	}
+}
+
+func TestFramingHeadersOnHTML(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	e.player(t)
+	c := sessionCookie(e.login(t, "Robinson", "vendredi", false))
+	for _, p := range []string{"/public/accueil.html", "/public/reglement.html", "/jeu/jouer.html"} {
+		rec := e.do(t, "GET", p, nil, c)
+		if rec.Header().Get("X-Frame-Options") != "SAMEORIGIN" || rec.Header().Get("Content-Security-Policy") != "frame-ancestors 'self'" {
+			t.Errorf("%s: headers %v", p, rec.Header())
+		}
+	}
+}
+
+func TestSecureCookiesBehindProxy(t *testing.T) {
+	e := newEnvCfg(t, "../../assets", "../content/testdata/mini", func(c *config.Config) { c.SecureCookies = true })
+	e.register(t, "Robinson", "vendredi")
+	rec := e.login(t, "Robinson", "vendredi", false)
+	c := sessionCookie(rec)
+	if c == nil || !c.Secure {
+		t.Fatalf("session cookie %+v", c)
+	}
+	e.do(t, "GET", "/jeu/jouer.html", nil, c)
+	if rec := e.do(t, "POST", "/jeu/action.html", url.Values{"action": {"x"}}, c); flashCookie(rec) == nil || !flashCookie(rec).Secure {
+		t.Errorf("flash cookie %+v", flashCookie(rec))
+	}
+	out := e.do(t, "GET", "/j_acegi_logout", nil, c)
+	for _, k := range out.Result().Cookies() {
+		if !k.Secure {
+			t.Errorf("logout cookie %s not Secure", k.Name)
+		}
+	}
+	// default stays off over plain HTTP
+	e2 := newEnv(t, "../../assets")
+	e2.register(t, "Robinson", "vendredi")
+	if c := sessionCookie(e2.login(t, "Robinson", "vendredi", false)); c == nil || c.Secure {
+		t.Errorf("default cookie %+v", c)
 	}
 }

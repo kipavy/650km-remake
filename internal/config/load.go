@@ -45,7 +45,8 @@ type rawConfig struct {
 	Books struct {
 		FindChance *float64 `yaml:"find_chance"`
 	} `yaml:"books"`
-	CraftEnergy *int `yaml:"craft_energy"`
+	CraftEnergy   *int `yaml:"craft_energy"`
+	SecureCookies bool `yaml:"secure_cookies"`
 }
 
 type duration time.Duration
@@ -110,6 +111,7 @@ func Load(path string) (Config, error) {
 	set(&c.GatherHigh, r.Gather.High)
 	set(&c.BookFindChance, r.Books.FindChance)
 	set(&c.CraftEnergy, r.CraftEnergy)
+	c.SecureCookies = r.SecureCookies
 
 	var errs []error
 	bad := func(format string, args ...any) { errs = append(errs, fmt.Errorf(format, args...)) }

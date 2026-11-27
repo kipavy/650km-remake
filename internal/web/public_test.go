@@ -33,8 +33,17 @@ func newEnv(t *testing.T, assets string) *testEnv {
 
 func newEnvData(t *testing.T, assets, data string) *testEnv {
 	t.Helper()
+	return newEnvCfg(t, assets, data, nil)
+}
+
+// newEnvCfg is newEnvData with a hook to adjust the configuration.
+func newEnvCfg(t *testing.T, assets, data string, tweak func(*config.Config)) *testEnv {
+	t.Helper()
 	cfg := config.Default()
 	cfg.Assets = assets
+	if tweak != nil {
+		tweak(&cfg)
+	}
 	c, err := content.Load(data)
 	if err != nil {
 		t.Fatal(err)

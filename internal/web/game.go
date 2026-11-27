@@ -78,7 +78,7 @@ func newFlashCookie(r *http.Request, value string, maxAge int) *http.Cookie {
 	}
 	return &http.Cookie{
 		Name: flashCookieName, Value: value, Path: path, MaxAge: maxAge,
-		HttpOnly: true, SameSite: http.SameSiteLaxMode, Secure: r.TLS != nil,
+		HttpOnly: true, SameSite: http.SameSiteLaxMode, Secure: secureRequest(r),
 	}
 }
 
