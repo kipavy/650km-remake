@@ -197,7 +197,9 @@ func TestRealDataPlan2(t *testing.T) {
 
 	// 4. Dolphin from the start island's crique to another known island, paid in poissons.
 	start := e.state(t).Start
-	crique, ok := findCell(c, func(island string, t content.Terrain) bool { return island == start.Island && t.ID == game.CriqueTerrain })
+	crique, ok := findCell(c, func(island string, t content.Terrain) bool {
+		return island == start.Island && t.ID == game.CriqueTerrain
+	})
 	if !ok {
 		t.Fatal("no crique sauvage on the start island")
 	}

@@ -315,8 +315,8 @@ func percent(x float64) string {
 
 type slotView struct {
 	Slot, Name, Image, Silhouette string
-	Solidity                             string // "Solidité : 7 / 20", "" for items that never wear
-	WearWidth                            int    // px of the #equipement gauge
+	Solidity                      string // "Solidité : 7 / 20", "" for items that never wear
+	WearWidth                     int    // px of the #equipement gauge
 }
 
 // slotLabels names the equipment slots.
