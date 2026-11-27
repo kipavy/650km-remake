@@ -125,7 +125,7 @@ func TestGatherYieldsInRange(t *testing.T) {
 			t.Fatal(err)
 		}
 		q := s.Inventory["feuille"]
-		if q < 2 || q > 6 || res.Found["feuille"] != q || s.Vitals[content.Energie] != 95 {
+		if q < 1 || q > 10 || res.Found["feuille"] != q || s.Vitals[content.Energie] != 95 {
 			t.Fatalf("seed %d: qty %d found %v energy %d", seed, q, res.Found, s.Vitals[content.Energie])
 		}
 	}
@@ -141,7 +141,7 @@ func TestGatherHighAndEmptyQuantity(t *testing.T) {
 		if _, err := Do(&s, c, config.Default(), NewRNG(seed), Input{Action: "ramasser_des_feuilles"}, noon); err != nil {
 			t.Fatal(err)
 		}
-		if q := s.Inventory["feuille"]; q < 5 || q > 12 {
+		if q := s.Inventory["feuille"]; q < 1 || q > 20 {
 			t.Fatalf("high qty %d", q)
 		}
 	}
@@ -151,7 +151,7 @@ func TestGatherHighAndEmptyQuantity(t *testing.T) {
 	if _, err := Do(&s, c, config.Default(), NewRNG(3), Input{Action: "ramasser_des_feuilles"}, noon); err != nil {
 		t.Fatal(err)
 	}
-	if q := s.Inventory["feuille"]; q < 2 || q > 6 {
+	if q := s.Inventory["feuille"]; q < 1 || q > 10 {
 		t.Fatalf("empty qty %d", q)
 	}
 }
@@ -278,7 +278,7 @@ func TestLeaveComaAfterDuration(t *testing.T) {
 	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: ActionComaExit}, late); err != nil {
 		t.Fatal(err)
 	}
-	if s.InComa || s.Vitals[content.Sante] != cfg.ComaWakeHealth || s.Pos != beach {
+	if s.InComa || s.Vitals[content.Sante] != cfg.ComaWakeVitals || s.Pos != beach {
 		t.Errorf("after coma: %+v", s)
 	}
 
@@ -420,7 +420,6 @@ func TestInstallCampGrantsHammock(t *testing.T) {
 func TestGatherMessageUsesName(t *testing.T) {
 	c := richMini(t)
 	cfg := config.Default()
-	cfg.BookFindChance = 0
 	s := newBeach(c)
 	res, err := Do(&s, c, cfg, NewRNG(1), Input{Action: "ramasser_des_feuilles"}, noon)
 	if err != nil {

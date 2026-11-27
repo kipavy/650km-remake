@@ -68,7 +68,8 @@ func (s *Store) CreateInvite(by int64) (string, error) {
 }
 
 // Register creates an account and consumes the invitation in the same transaction.
-func (s *Store) Register(login, pass, invite string) (int64, error) {
+// startItem is the chosen starting item id, or "" for none.
+func (s *Store) Register(login, pass, invite, startItem string) (int64, error) {
 	if !loginRe.MatchString(login) {
 		return 0, ErrLoginInvalid
 	}
@@ -99,8 +100,8 @@ func (s *Store) Register(login, pass, invite string) (int64, error) {
 		if exists > 0 {
 			return ErrLoginTaken
 		}
-		res, err := c.ExecContext(ctx, `INSERT INTO users(login, pass_hash, is_admin, created_at) VALUES(?, ?, 0, ?)`,
-			login, string(hash), s.now().Unix())
+		res, err := c.ExecContext(ctx, `INSERT INTO users(login, pass_hash, is_admin, created_at, start_item) VALUES(?, ?, 0, ?, ?)`,
+			login, string(hash), s.now().Unix(), sql.NullString{String: startItem, Valid: startItem != ""})
 		if err != nil {
 			return err
 		}
@@ -254,4 +255,13 @@ func (s *Store) Login(uid int64) (string, error) {
 	var login string
 	err := s.db.QueryRow(`SELECT login FROM users WHERE id = ?`, uid).Scan(&login)
 	return login, err
+}
+
+// StartItem returns the starting item id chosen at registration, or "" when there is none.
+func (s *Store) StartItem(uid int64) (string, error) {
+	var v sql.NullString
+	if err := s.db.QueryRow(`SELECT start_item FROM users WHERE id = ?`, uid).Scan(&v); err != nil {
+		return "", err
+	}
+	return v.String, nil
 }

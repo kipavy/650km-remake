@@ -18,7 +18,15 @@ func TestFidelityCounts(t *testing.T) {
 	if !strings.Contains(out, "guess") || !strings.Contains(out, "Valeurs devinées (guess)") || !strings.Contains(out, "Config (guess)") {
 		t.Errorf("missing sections:\n%s", out)
 	}
-	total := len(c.Resources) + len(c.Terrains) + len(c.Islands) + len(c.Actions) + len(c.Items) + len(c.Recipes) + len(c.Levels) + len(c.Aptitudes)
+	total := len(c.Resources) + len(c.Terrains) + len(c.Islands) + len(c.Actions) + len(c.Items) + len(c.Recipes) + len(c.Levels) + len(c.Aptitudes) + len(c.Animals) + len(c.Diseases)
+	if len(c.Animals) == 0 || len(c.Diseases) == 0 {
+		t.Fatal("mini data has no animals or diseases")
+	}
+	for _, row := range []string{"| animals |", "| diseases |"} {
+		if !strings.Contains(out, row) {
+			t.Errorf("missing row %s:\n%s", row, out)
+		}
+	}
 	if !strings.Contains(out, "| **Total** |") {
 		t.Fatalf("no total row:\n%s", out)
 	}
@@ -29,7 +37,7 @@ func TestFidelityCounts(t *testing.T) {
 			}
 		}
 	}
-	if !strings.Contains(out, "gather.normal") {
+	if !strings.Contains(out, "gather.high") {
 		t.Errorf("config guess keys missing:\n%s", out)
 	}
 }

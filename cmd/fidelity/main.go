@@ -67,6 +67,16 @@ func files(c *content.Content) []file {
 		es = append(es, entry{id, v.Source})
 	}
 	add("aptitudes", es)
+	es = nil
+	for id, v := range c.Animals {
+		es = append(es, entry{id, v.Source})
+	}
+	add("animals", es)
+	es = nil
+	for id, v := range c.Diseases {
+		es = append(es, entry{id, v.Source})
+	}
+	add("diseases", es)
 	return fs
 }
 
@@ -123,11 +133,12 @@ func Report(c *content.Content, cfg config.Config) string {
 
 	b.WriteString("## Config (guess)\n\n| Clé | Valeur effective |\n|---|---|\n")
 	rows := [][2]string{
-		{"gather.normal", fmt.Sprint(cfg.GatherNormal)},
-		{"gather.high", fmt.Sprint(cfg.GatherHigh)},
-		{"books.find_chance", fmt.Sprint(cfg.BookFindChance)},
+		{"gather.mastery_per_point", fmt.Sprint(cfg.GatherMasteryPerPoint)},
+		{"gather.high / high_per_point", fmt.Sprintf("%v / %v", cfg.GatherHigh, cfg.GatherHighPerPoint)},
+		{"gather.small", fmt.Sprint(cfg.GatherSmall)},
+		{"books.other_chance", fmt.Sprint(cfg.BookOtherChance)},
+		{"travel.energy", fmt.Sprint(cfg.Travel.Energy)},
 		{"craft_energy", fmt.Sprint(cfg.CraftEnergy)},
-		{"coma.wake_health", fmt.Sprint(cfg.ComaWakeHealth)},
 		{"energy.every (alignement heure / demi-heure)", cfg.EnergyRegenEvery.String()},
 		{"decay.faim / soif / hygiene (alignement heure / demi-heure)", fmt.Sprintf("%d / %d / %d", cfg.Decay[content.Faim], cfg.Decay[content.Soif], cfg.Decay[content.Hygiene])},
 	}

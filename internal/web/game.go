@@ -7,6 +7,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"log"
+	"math"
 	"net/http"
 	"net/url"
 	"sort"
@@ -53,8 +54,9 @@ func (l *lockedRNG) Float64() float64 {
 // ---- flash messages ----
 
 type flash struct {
-	Error    bool     `json:"e,omitempty"`
-	Messages []string `json:"m"`
+	Error    bool         `json:"e,omitempty"`
+	Messages []string     `json:"m"`
+	Combat   *game.Combat `json:"c,omitempty"` // fight sheet of the action, shown in #resultat
 }
 
 func encodeFlash(f flash) string {
@@ -164,7 +166,12 @@ type moveView struct{ Dir, Title string }
 type actionView struct {
 	ID, Name, Image string
 	Energy          int
+	Islands         []islandOption // dolphin destinations
+	Items           []islandOption // owned traps the action can place
 }
+
+// islandOption is an option of a select (dolphin island, trap item).
+type islandOption struct{ ID, Name string }
 
 type foodView struct {
 	ID, Name, Image string
@@ -191,6 +198,7 @@ type jeuData struct {
 	AtCamp          bool
 	InComa          bool
 	ComaUntil       string
+	Disease         *diseaseView
 	Vitals          []vitalView
 	Energy          vitalView
 	MoveID          string
@@ -198,10 +206,62 @@ type jeuData struct {
 	Attack, Defense int
 	Equipment       [4][3]slotView
 	Actions         []actionView
+	Traps           []string // traps placed on the player's cell
 	Food            []foodView
 	Level           int
 	Objectives      []objectiveView
 	Journal         []string // log lines shown once
+	Combat          *combatView
+}
+
+type combatView struct {
+	Name, Image                 string
+	Attack, Life                int
+	PlayerAttack, PlayerDefense int
+	Rounds                      []roundView
+	Outcome                     string
+	Loot                        []lootView
+	AP                          int
+}
+
+type roundView struct {
+	N, AnimalHit, Damage, PlayerHit int
+	Struck                          bool
+	Ammo                            string
+	Broken                          []string
+}
+
+type lootView struct {
+	Name string
+	Qty  int
+}
+
+// combatView names the animal, items and loot of a fight sheet (wording of wiki:Chasse).
+func (s *server) combatView(cb *game.Combat) *combatView {
+	if cb == nil {
+		return nil
+	}
+	v := &combatView{Name: cb.Animal, Attack: cb.Attack, Life: cb.Life, PlayerAttack: cb.PlayerAttack,
+		PlayerDefense: cb.PlayerDefense, Outcome: game.CombatMessage(s.content, cb), AP: cb.AP}
+	if a, ok := s.content.Animals[cb.Animal]; ok {
+		v.Name, v.Image = a.Name, imgURL(a.Image)
+	}
+	for i, r := range cb.Rounds {
+		rv := roundView{N: i + 1, AnimalHit: r.AnimalHit, Damage: r.Damage, PlayerHit: r.PlayerHit,
+			Struck: cb.Outcome != game.OutcomeComa || i < len(cb.Rounds)-1}
+		if r.Ammo != "" {
+			rv.Ammo = s.name(r.Ammo)
+		}
+		for _, id := range r.Broken {
+			rv.Broken = append(rv.Broken, s.name(id))
+		}
+		v.Rounds = append(v.Rounds, rv)
+	}
+	for id, q := range cb.Loot {
+		v.Loot = append(v.Loot, lootView{Name: s.name(id), Qty: q})
+	}
+	sort.Slice(v.Loot, func(i, j int) bool { return v.Loot[i].Name < v.Loot[j].Name })
+	return v
 }
 
 // moveDirs lists the 8 arrows of the move box (SeDeplacer.jpg) with their row/column deltas.
@@ -257,6 +317,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	if st.InComa {
 		d.ComaUntil = st.ComaUntil.In(s.cfg.Location).Format("02/01 à 15h04")
 	}
+	d.Disease = s.diseaseView(st)
 	d.Terrain, _ = game.TerrainAt(c, st.Pos)
 	d.TerrainTile = imgURL(d.Terrain.Image)
 
@@ -268,12 +329,30 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	val, w := barView(st.Vitals[content.Energie])
 	d.Energy = vitalView{Name: "Énergie", Value: val, Width: w, Color: energyColor}
 
+	for _, tr := range game.TrapsAt(st, st.Pos) {
+		next := "prêt à relever"
+		if now.Before(tr.NextAt) {
+			next = "prochaine relève à " + tr.NextAt.In(s.cfg.Location).Format("15h04")
+		}
+		d.Traps = append(d.Traps, fmt.Sprintf("Piège posé ici : %s (%d relève(s), %s)", s.name(tr.Item), tr.Uses, next))
+	}
 	for _, a := range game.Available(st, c, s.cfg, now) {
 		if a.Kind == "move" {
 			d.MoveID = a.ID
 			continue
 		}
-		d.Actions = append(d.Actions, actionView{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy})
+		av := actionView{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy}
+		if a.ID == game.ActionDolphin {
+			for _, id := range game.DolphinDestinations(st, c, s.cfg) {
+				av.Islands = append(av.Islands, islandOption{ID: id, Name: c.Islands[id].Name})
+			}
+		}
+		if a.Kind == "trap_place" {
+			for _, id := range game.TrapChoices(st, a) {
+				av.Items = append(av.Items, islandOption{ID: id, Name: s.name(id)})
+			}
+		}
+		d.Actions = append(d.Actions, av)
 	}
 
 	for _, m := range moveDirs {
@@ -285,14 +364,12 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 		d.Moves = append(d.Moves, moveView{Dir: m.dir, Title: title})
 	}
 
-	// Plan 1 has no weapon or clothing bonus yet: both values come from health alone.
-	d.Attack = st.Vitals[content.Sante] / 10
-	d.Defense = d.Attack
+	d.Attack, d.Defense = game.Attack(st, c), game.Defense(st, c)
 	for i, row := range equipmentSlots {
 		for j, slot := range row {
 			d.Equipment[i][j] = slotView{Slot: slot, Silhouette: imgURL(slotSilhouettes[slot])}
 			if id := st.Equipped[slot]; slot != "" && id != "" {
-				d.Equipment[i][j] = slotView{Slot: slot, Name: s.name(id), Image: s.image(id)}
+				d.Equipment[i][j] = s.equippedView(st, slot, id)
 			}
 		}
 	}
@@ -311,8 +388,13 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 			Text: s.objectiveText(o), Name: s.name(o.Target), Image: s.image(o.Target),
 			Have: p.Have, Need: need, Remaining: max(need-p.Have, 0), Done: p.Done,
 		}
-		if o.Kind == "own_camp" {
+		switch o.Kind {
+		case "own_camp":
 			v.Name, v.Image = "Campement", imgURL(campObjectiveImage)
+		case "ap":
+			v.Name = "Points d'aventure"
+		case "vital":
+			v.Name, v.Image = vitalName(content.Vital(o.Target))
 		}
 		d.Objectives = append(d.Objectives, v)
 	}
@@ -320,12 +402,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 }
 
 func (s *server) objectiveText(o content.Objective) string {
-	name := o.Target
-	if rs, ok := s.content.Resources[o.Target]; ok {
-		name = rs.Name
-	} else if it, ok := s.content.Items[o.Target]; ok {
-		name = it.Name
-	}
+	name := s.name(o.Target)
 	switch o.Kind {
 	case "own_camp":
 		return "Installer son campement"
@@ -333,6 +410,13 @@ func (s *server) objectiveText(o content.Objective) string {
 		return "Équiper : " + name
 	case "own_resource", "own_item":
 		return "Posséder : " + name
+	case "kill":
+		return "Tuer : " + name
+	case "ap":
+		return "Points d'aventure"
+	case "vital":
+		n, _ := vitalName(content.Vital(o.Target))
+		return n + " (%)"
 	}
 	return name
 }
@@ -347,6 +431,9 @@ func (s *server) jouer(w http.ResponseWriter, r *http.Request) {
 	d := s.jeuData(r, &st)
 	d.Journal = lines
 	d.Flash = takeFlash(w, r)
+	if d.Flash != nil {
+		d.Combat = s.combatView(d.Flash.Combat)
+	}
 	s.render(w, "jouer", d)
 }
 
@@ -358,6 +445,10 @@ func (s *server) nouveau(w http.ResponseWriter, r *http.Request, uid int64) {
 	}
 	start := game.Pos{Island: island, Row: row, Col: col}
 	st := game.NewState(s.content, s.cfg, start, s.now())
+	if err := s.grantStartGifts(uid, &st); err != nil {
+		s.serverError(w, err)
+		return
+	}
 	if err := s.st.CreatePlayer(uid, st); err != nil {
 		// A concurrent first visit may have created it already.
 		if _, gerr := s.st.GetPlayer(uid); gerr != nil {
@@ -372,9 +463,11 @@ func (s *server) nouveau(w http.ResponseWriter, r *http.Request, uid int64) {
 
 const badRequest = "Requête invalide."
 
-// parseInput reads action, dir and eat[<id>] from the body; any other field is refused.
+// parseInput reads action, dir, ile (dolphin only), objet (trap to place) and eat[<id>] from the body; any other field is refused.
 func parseInput(form url.Values) (game.Input, string) {
 	var in game.Input
+	hasIsland := false
+	hasItem := false
 	for k, vs := range form {
 		if len(vs) != 1 {
 			return in, badRequest
@@ -386,6 +479,10 @@ func parseInput(form url.Values) (game.Input, string) {
 			in.Action = v
 		case k == "dir":
 			in.Dir = v
+		case k == "ile":
+			in.Island, hasIsland = v, true
+		case k == "objet":
+			in.Item, hasItem = v, true
 		case strings.HasPrefix(k, "eat[") && strings.HasSuffix(k, "]") && len(k) > 5:
 			if v == "" {
 				continue
@@ -410,6 +507,10 @@ func parseInput(form url.Values) (game.Input, string) {
 		return in, "Aucune action choisie."
 	case len(in.Eat) > 0 && in.Action != game.ActionEat:
 		return in, badRequest
+	case hasIsland && in.Action != game.ActionDolphin:
+		return in, badRequest
+	case hasItem && (in.Action == game.ActionEat || in.Action == game.ActionDolphin || in.Action == game.ActionComaExit):
+		return in, badRequest
 	}
 	return in, ""
 }
@@ -428,4 +529,74 @@ func (s *server) action() http.HandlerFunc {
 
 func refusalText(err error) string {
 	return strings.TrimPrefix(err.Error(), fmt.Sprintf("%s: ", game.ErrRefused))
+}
+
+// grantStartGifts adds the tea gift and the item chosen at registration; accounts without a choice get nothing.
+func (s *server) grantStartGifts(uid int64, st *game.State) error {
+	item, err := s.st.StartItem(uid)
+	if err != nil {
+		return err
+	}
+	if item == "" {
+		return nil
+	}
+	if st.Inventory == nil {
+		st.Inventory = map[string]int{}
+	}
+	if s.cfg.StartTea > 0 {
+		st.Inventory["sachet_de_the"] += s.cfg.StartTea
+	}
+	for _, c := range startChoices {
+		if c.item == item {
+			st.Inventory[item] += c.qty
+		}
+	}
+	return nil
+}
+
+type diseaseView struct {
+	Name, Effect, Until string
+}
+
+// diseaseVitals orders the effects like the gauges, then énergie.
+var diseaseVitals = []struct {
+	v    content.Vital
+	name string
+}{{content.Sante, "Santé"}, {content.Faim, "Faim"}, {content.Hygiene, "Hygiène"}, {content.Soif, "Soif"}, {content.Energie, "Énergie"}}
+
+// diseaseView describes the active disease: name, hourly effect and end time in cfg.Location.
+func (s *server) diseaseView(st *game.State) *diseaseView {
+	if st.Disease == nil {
+		return nil
+	}
+	d, ok := s.content.Diseases[st.Disease.ID]
+	if !ok {
+		return nil
+	}
+	var parts []string
+	for _, vn := range diseaseVitals {
+		if x, ok := d.PerHour[vn.v]; ok && x != 0 {
+			sign := "+"
+			if x < 0 {
+				sign = "−"
+			}
+			n := strings.Replace(strconv.FormatFloat(math.Abs(x), 'f', -1, 64), ".", ",", 1)
+			parts = append(parts, sign+n+" % "+vn.name)
+		}
+	}
+	v := &diseaseView{Name: d.Name, Until: st.Disease.Until.In(s.cfg.Location).Format("02/01 à 15h04")}
+	if len(parts) > 0 {
+		v.Effect = strings.Join(parts, ", ") + " par heure"
+	}
+	return v
+}
+
+// vitalName returns the display name and icon URL of a vital.
+func vitalName(v content.Vital) (string, string) {
+	for _, vn := range vitalNames {
+		if vn.v == v {
+			return vn.name, imgURL(vn.icon)
+		}
+	}
+	return string(v), ""
 }

@@ -9,24 +9,35 @@ import (
 )
 
 type Config struct {
-	TimeMultiplier   float64
-	EnergyRegen      int
-	EnergyRegenEvery time.Duration
-	Decay            map[content.Vital]int
-	ComaDuration     time.Duration
-	GatherNormal     [2]int
-	GatherHigh       [2]int
-	BookFindChance   float64
-	CraftEnergy      int
-	ComaWakeHealth   int
-	Location         *time.Location
-	Listen           string
-	DB               string
-	Assets           string
-	Data             string
-	AdminLogin       string
-	AdminPassword    string
-	SecureCookies    bool
+	TimeMultiplier        float64
+	EnergyRegen           int
+	EnergyRegenEvery      time.Duration
+	Decay                 map[content.Vital]int
+	ComaDuration          time.Duration
+	GatherBase            [2]int
+	GatherSmall           [2]int
+	GatherScoutPerPoint   float64
+	GatherMasteryPerPoint float64
+	GatherHighPerPoint    float64
+	GatherBonusCap        float64
+	GatherHigh            [2]int
+	BookOtherChance       float64
+	CraftEnergy           int
+	StartTea              int
+	ComaWakeVitals        int
+	Disease               DiseaseConfig
+	Hunt                  HuntConfig
+	Travel                TravelConfig
+	Traps                 TrapsConfig
+	Fishing               FishingConfig
+	Location              *time.Location
+	Listen                string
+	DB                    string
+	Assets                string
+	Data                  string
+	AdminLogin            string
+	AdminPassword         string
+	SecureCookies         bool
 }
 
 func Default() Config {
@@ -35,20 +46,154 @@ func Default() Config {
 		panic(err) // tzdata is embedded, so this cannot happen
 	}
 	return Config{
-		TimeMultiplier:   1,
-		EnergyRegen:      30,
-		EnergyRegenEvery: 30 * time.Minute,
-		Decay:            map[content.Vital]int{content.Faim: 2, content.Soif: 1, content.Hygiene: 1},
-		ComaDuration:     4 * time.Hour,
-		GatherNormal:     [2]int{2, 6},
-		GatherHigh:       [2]int{5, 12},
-		BookFindChance:   0.03,
-		CraftEnergy:      5,
-		ComaWakeHealth:   20,
-		Location:         loc,
-		Listen:           ":8650",
-		DB:               "650km.db",
-		Assets:           "assets",
-		Data:             "data",
+		TimeMultiplier:        1,
+		EnergyRegen:           30,
+		EnergyRegenEvery:      30 * time.Minute,
+		Decay:                 map[content.Vital]int{content.Faim: 2, content.Soif: 1, content.Hygiene: 1},
+		ComaDuration:          4 * time.Hour,
+		GatherBase:            [2]int{1, 10},
+		GatherSmall:           [2]int{1, 5},
+		GatherScoutPerPoint:   0.02,
+		GatherMasteryPerPoint: 0.02,
+		GatherHighPerPoint:    0.0667,
+		GatherBonusCap:        1.40,
+		GatherHigh:            [2]int{1, 20},
+		BookOtherChance:       0.25,
+		CraftEnergy:           0,
+		StartTea:              50,
+		ComaWakeVitals:        50,
+		Disease:               DefaultDisease(),
+		Hunt:                  DefaultHunt(),
+		Travel:                DefaultTravel(),
+		Traps:                 DefaultTraps(),
+		Fishing:               DefaultFishing(),
+		Location:              loc,
+		Listen:                ":8650",
+		DB:                    "650km.db",
+		Assets:                "assets",
+		Data:                  "data",
 	}
+}
+
+// DiseaseConfig holds the guessed disease probabilities (research §4).
+type DiseaseConfig struct {
+	// HealthSensitive lists the actions whose risk is multiplied by FullHealthFactor at full health.
+	HealthSensitive  []string
+	FullHealthFactor float64
+	// HygieneMid applies when hygiene is in 25..49, HygieneLow below 25.
+	HygieneMid float64
+	HygieneLow float64
+	// The risk is multiplied by 1 - médecine / MedicineDivisor.
+	MedicineDivisor float64
+	// SeverityWeights are the draw weights of severities 1..4.
+	SeverityWeights [4]float64
+	// WaterMasteryPerPoint shortens a new disease by this fraction per point of maîtrise de l'eau.
+	WaterMasteryPerPoint float64
+	// NotRandom lists diseases a risky action never draws (poisons come from specific sources).
+	NotRandom []string
+}
+
+func DefaultDisease() DiseaseConfig {
+	return DiseaseConfig{
+		HealthSensitive:      []string{"boire_de_l_eau_fraiche", "boire_de_l_eau_de_source"},
+		FullHealthFactor:     0.2,
+		HygieneMid:           1.5,
+		HygieneLow:           2,
+		MedicineDivisor:      60,
+		SeverityWeights:      [4]float64{60, 25, 12, 3},
+		WaterMasteryPerPoint: 0.01,
+		NotRandom:            []string{"poison_leger", "poison_virulent"},
+	}
+}
+
+// HuntConfig holds the hunting and combat settings (research §2); probabilities are guesses.
+type HuntConfig struct {
+	// « Chasser » meets an animal with min(EncounterMax, EncounterBase + Chasse × EncounterPerHunt).
+	EncounterBase    float64
+	EncounterPerHunt float64
+	EncounterMax     float64
+	// A move from MoveAttackMinLevel on meets an animal with MoveBase + Chasse × MovePerHunt.
+	MoveBase           float64
+	MovePerHunt        float64
+	MoveAttackMinLevel int
+	// Rounds is the maximum number of combat rounds (forum:10888).
+	Rounds int
+	// ClothesWearMax: each worn piece loses randint(0, ClothesWearMax) per animal hit (wiki:Chasse).
+	ClothesWearMax int
+}
+
+func DefaultHunt() HuntConfig {
+	return HuntConfig{
+		EncounterBase:      0.05,
+		EncounterPerHunt:   0.004,
+		EncounterMax:       0.9,
+		MoveBase:           0.02,
+		MovePerHunt:        0.001,
+		MoveAttackMinLevel: 11,
+		Rounds:             5,
+		ClothesWearMax:     3,
+	}
+}
+
+// TravelConfig holds the dolphin travel between islands (research §8).
+type TravelConfig struct {
+	// KnownIslands can be reached by dolphin even before being visited.
+	KnownIslands []string
+	// NamohaOpen unlocks Namoha (normally after the quest « Mon rêve était trop beau »).
+	NamohaOpen bool
+	// Fish is the poissons paid per trip (forum:46409); Energy is a guess.
+	Fish   int
+	Energy int
+}
+
+func DefaultTravel() TravelConfig {
+	return TravelConfig{
+		KnownIslands: []string{"shaolan", "mokona", "inaho", "karaho", "melanah"},
+		Fish:         150,
+		Energy:       5,
+	}
+}
+
+// First collect of a trap: the next full hour after placing it (guess), or one hour after.
+const (
+	FirstCollectNextHour = "next_hour"
+	FirstCollectOneHour  = "one_hour"
+)
+
+// TrapsConfig holds the traps (research §3); yields are guesses.
+type TrapsConfig struct {
+	// PlaceEnergy: 0 per wiki:Actions, 5 per the Grimoire (forum:41550).
+	PlaceEnergy int
+	// CollectMinEnergy: collecting is free but needs this much energy (forum:654).
+	CollectMinEnergy int
+	FirstCollect     string
+	// YieldMax is k per trap item: a collect gives round(randint(1, k) x (1 + BonusPerPoint x aptitude)).
+	YieldMax      map[string]int
+	BonusPerPoint float64
+}
+
+func DefaultTraps() TrapsConfig {
+	return TrapsConfig{
+		PlaceEnergy:      0,
+		CollectMinEnergy: 10,
+		FirstCollect:     FirstCollectNextHour,
+		YieldMax: map[string]int{
+			"collet": 3, "collet_tranchant": 6, "piege_a_loup": 10, "piege_a_loup_acere": 15, "fosse_a_ours": 30,
+			"petit_filet_de_peche": 10, "grand_filet_de_peche": 30, "panier_de_crabes": 20, "panier_a_huitres": 40,
+		},
+		BonusPerPoint: 0.02,
+	}
+}
+
+// FishingConfig holds rod fishing (research §3, guesses): success
+// min(Max, Base + PerPoint x (pêche + tool fish bonus)), amount
+// round(randint(Quantity) x (1 + SecretPerPoint x secret du pêcheur)).
+type FishingConfig struct {
+	Base, PerPoint, Max float64
+	Quantity            [2]int
+	SecretPerPoint      float64
+}
+
+func DefaultFishing() FishingConfig {
+	return FishingConfig{Base: 0.2, PerPoint: 0.01, Max: 0.9, Quantity: [2]int{1, 5}, SecretPerPoint: 0.02}
 }

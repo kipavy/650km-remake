@@ -1,0 +1,7 @@
+- id: diarrhee
+  name: Diarrhée
+  severity: 1
+  per_hour: {soif: -5, sante: -0.5}
+  duration_hours: 20
+  remedies: [remede]
+  source: wiki

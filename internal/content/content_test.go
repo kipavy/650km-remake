@@ -4,6 +4,7 @@ import (
 	"io/fs"
 	"os"
 	"path/filepath"
+	"reflect"
 	"strings"
 	"testing"
 )
@@ -211,4 +212,123 @@ func TestValidateMapGrid(t *testing.T) {
 		c.Islands["test"] = is
 		mustContain(t, c.Validate(), "islands/test.yaml", tc.want)
 	}
+}
+
+func TestLoadMiniPlan2(t *testing.T) {
+	c := loadMini(t)
+	a := c.Animals["crabe"]
+	if a.Level != 1 || a.AttackMax != 3 || a.LifeMax != 15 || a.Loot["feuille"] != 1 || a.Source != "wiki" {
+		t.Errorf("crabe = %+v", a)
+	}
+	d := c.Diseases["diarrhee"]
+	if d.Severity != 1 || d.PerHour[Sante] != -0.5 || d.DurationHours != 20 || len(d.Remedies) != 1 {
+		t.Errorf("diarrhee = %+v", d)
+	}
+	f := c.Items["fronde"]
+	if f.Attack != 5 || f.Hunt != 1 || !f.TwoHanded || !reflect.DeepEqual(f.Ammo, []string{"bois", "ficelle"}) || f.WeaponType != "distance" || f.Use != nil {
+		t.Errorf("fronde = %+v", f)
+	}
+	u := c.Items["remede"].Use
+	if u == nil || u.Vital[Sante] != 5 || u.Cures[0] != "diarrhee" || u.ReduceDiseaseHours != 10 || u.Gather["bois"] != 0.1 || u.DurationHours != 120 {
+		t.Errorf("remede use = %+v", u)
+	}
+	if c.Aptitudes["architecture"].Requires["construction"] != 15 {
+		t.Errorf("architecture = %+v", c.Aptitudes["architecture"])
+	}
+	if c.Actions["ramasser_des_feuilles"].Disease != 0.05 {
+		t.Errorf("disease chance = %v", c.Actions["ramasser_des_feuilles"].Disease)
+	}
+}
+
+func TestValidateUnknownAnimalInTerrain(t *testing.T) {
+	c := loadMini(t)
+	tr := c.Terrains["plage"]
+	tr.Animals = []string{"crabe", "dahu"}
+	c.Terrains["plage"] = tr
+	mustContain(t, c.Validate(), `terrains.yaml: plage: unknown animal "dahu"`)
+}
+
+func TestValidateUnknownDiseaseInRemedy(t *testing.T) {
+	c := loadMini(t)
+	it := c.Items["remede"]
+	it.Use = &ItemUse{Cures: []string{"peste"}}
+	c.Items["remede"] = it
+	mustContain(t, c.Validate(), `items.yaml: remede: cures unknown disease "peste"`)
+}
+
+func TestValidateUnknownPrerequisite(t *testing.T) {
+	c := loadMini(t)
+	a := c.Aptitudes["architecture"]
+	a.Requires = map[string]int{"construction": 15, "magie": 5}
+	c.Aptitudes["architecture"] = a
+	mustContain(t, c.Validate(), `aptitudes.yaml: architecture: requires unknown aptitude "magie"`)
+}
+
+func TestValidatePlan2Rules(t *testing.T) {
+	c := loadMini(t)
+	an := c.Animals["crabe"]
+	an.AttackMin, an.LifeMin = 9, 99
+	an.Loot = map[string]int{"licorne": 1}
+	c.Animals["crabe"] = an
+	d := c.Diseases["diarrhee"]
+	d.Severity = 5
+	d.PerHour = map[Vital]float64{"moral": -1}
+	d.Remedies = []string{"potion"}
+	c.Diseases["diarrhee"] = d
+	it := c.Items["fronde"]
+	it.Ammo = []string{"bois", "caillou"}
+	it.WeaponType = "magie"
+	it.Use = &ItemUse{Vital: map[Vital]int{"moral": 5}, Gather: map[string]float64{"or": 0.1}}
+	c.Items["fronde"] = it
+	a := c.Actions["ramasser_des_feuilles"]
+	a.Quantity = "enorme"
+	a.Disease = 1.5
+	c.Actions[a.ID] = a
+	mustContain(t, c.Validate(),
+		"animals.yaml: crabe: attack_min", "life_min", `loot unknown item or resource "licorne"`,
+		"diseases.yaml: diarrhee: severity 5", `unknown vital "moral"`, `remedy unknown item "potion"`,
+		`ammo unknown item or resource "caillou"`, `invalid weapon_type "magie"`, `gather unknown resource "or"`,
+		`invalid quantity "enorme"`, "disease chance 1.5")
+}
+
+func TestValidateKillObjective(t *testing.T) {
+	c := loadMini(t)
+	c.Levels[0].Objectives = []Objective{{Kind: "kill", Target: "crabe", Count: 2}}
+	if err := c.Validate(); err != nil {
+		t.Fatalf("kill objective refused: %v", err)
+	}
+	c.Levels[0].Objectives = []Objective{{Kind: "kill", Target: "dragon", Count: 1}}
+	mustContain(t, c.Validate(), "levels.yaml", "dragon")
+	c.Actions["chasser"] = Action{ID: "chasser", Name: "Chasser", Kind: "hunt", Energy: 5, Source: "wiki"}
+	c.Levels[0].Objectives = nil
+	if err := c.Validate(); err != nil {
+		t.Fatalf("hunt action refused: %v", err)
+	}
+}
+
+func TestValidateGeneratedObjectiveKinds(t *testing.T) {
+	c := loadMini(t)
+	c.Levels[0].Objectives = []Objective{{Kind: "ap", Count: 100}, {Kind: "vital", Target: "faim", Count: 80}}
+	if err := c.Validate(); err != nil {
+		t.Fatalf("ap/vital objectives refused: %v", err)
+	}
+	c.Levels[0].Objectives = []Objective{{Kind: "ap", Target: "bois", Count: 1}, {Kind: "vital", Target: "moral", Count: 80}, {Kind: "vital", Target: "faim", Count: 120}}
+	mustContain(t, c.Validate(), `ap objective must have no target, got "bois"`, `objective targets unknown vital "moral"`, "vital objective count 120")
+}
+
+func TestValidateTrapActions(t *testing.T) {
+	c := loadMini(t)
+	c.Items["collet"] = Item{ID: "collet", Name: "Collet", Category: "tool", TrapUses: 10, Source: "wiki"}
+	c.Items["corde"] = Item{ID: "corde", Name: "Corde", Category: "bidouille", Source: "wiki"}
+	c.Actions["poser_un_piege"] = Action{ID: "poser_un_piege", Name: "Poser un collet", Kind: "trap_place", Yields: "bois", Items: []string{"collet"}, Source: "wiki"}
+	c.Actions["pecher"] = Action{ID: "pecher", Name: "Pêcher", Kind: "fish", Energy: 5, Yields: "bois", Items: []string{"corde"}, Source: "guess"}
+	if err := c.Validate(); err != nil {
+		t.Fatalf("trap and fish actions refused: %v", err)
+	}
+	c.Actions["relever_un_piege"] = Action{ID: "relever_un_piege", Name: "Relever", Kind: "trap_collect", Yields: "bois", Items: []string{"corde", "licorne"}, Source: "wiki"}
+	c.Actions["pecher"] = Action{ID: "pecher", Name: "Pêcher", Kind: "fish", Source: "guess"}
+	it := c.Items["collet"]
+	it.TrapUses = -1
+	c.Items["collet"] = it
+	mustContain(t, c.Validate(), `"corde" is not a trap`, `unknown item "licorne"`, "fish action needs items and yields", "negative trap_uses -1")
 }

@@ -2,7 +2,6 @@ package game
 
 import (
 	"fmt"
-	"sort"
 	"time"
 
 	"km650/internal/config"
@@ -31,6 +30,7 @@ func Craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 	if err := craft(&w, c, cfg, item, n, &res); err != nil {
 		return Result{}, err
 	}
+	pruneWear(&w)
 	*s = w
 	return res, nil
 }
@@ -98,32 +98,7 @@ func equip(s *State, c *content.Content, item string) error {
 	if s.Equipped == nil {
 		s.Equipped = map[string]string{}
 	}
+	startWear(s, c, item) // kept across unequip and re-equip
 	s.Equipped[it.Slot] = item
 	return nil
-}
-
-// findBook gives, with probability BookFindChance, the first unowned book of 1 <= BookLevel <= Level.
-// Books with BookLevel 0 (quest, ruin, building) are never found by gathering.
-func findBook(s *State, c *content.Content, cfg config.Config, r RNG, res *Result) {
-	if r.Float64() >= cfg.BookFindChance {
-		return
-	}
-	var books []content.Item
-	for _, it := range c.Items {
-		if it.BookLevel >= 1 && it.BookLevel <= s.Level && s.Inventory[it.ID] <= 0 {
-			books = append(books, it)
-		}
-	}
-	if len(books) == 0 {
-		return
-	}
-	sort.Slice(books, func(i, j int) bool {
-		if books[i].BookLevel != books[j].BookLevel {
-			return books[i].BookLevel < books[j].BookLevel
-		}
-		return books[i].ID < books[j].ID
-	})
-	b := books[0]
-	s.Inventory[b.ID]++
-	res.Messages = append(res.Messages, "Vous avez trouvé : "+b.Name)
 }

@@ -28,7 +28,7 @@ func TestCraftConsumesAndProduces(t *testing.T) {
 	if _, err := Craft(&s, c, config.Default(), "ficelle", 2, noon); err != nil {
 		t.Fatal(err)
 	}
-	if s.Inventory["feuille"] != 2 || s.Inventory["ficelle"] != 2 || s.Vitals[content.Energie] != 90 {
+	if s.Inventory["feuille"] != 2 || s.Inventory["ficelle"] != 2 || s.Vitals[content.Energie] != 100 {
 		t.Errorf("inventory %v energy %d", s.Inventory, s.Vitals[content.Energie])
 	}
 }
@@ -48,6 +48,7 @@ func TestCraftCountDefaultsToOneAndMultiplies(t *testing.T) {
 func TestCraftRefusals(t *testing.T) {
 	c := richMini(t)
 	cfg := config.Default()
+	cfg.CraftEnergy = 5 // keep the energy refusal covered
 	cases := map[string]func(s *State) (string, int){
 		"no book":    func(s *State) (string, int) { delete(s.Inventory, "manuel_de_survie_1"); return "ficelle", 1 },
 		"not enough": func(s *State) (string, int) { return "ficelle", 3 },
@@ -124,66 +125,6 @@ func TestEquipRequiresOwnership(t *testing.T) {
 	s.Inventory["ficelle"] = 1
 	refused(t, Equip(&s, c, config.Default(), "ficelle", noon)) // no slot
 	refused(t, Equip(&s, c, config.Default(), "nope", noon))
-}
-
-func TestBookFoundOnGather(t *testing.T) {
-	c := richMini(t)
-	s := newBeach(c)
-	res, err := Do(&s, c, config.Default(), zeroRNG{}, Input{Action: "ramasser_des_feuilles"}, noon)
-	if err != nil {
-		t.Fatal(err)
-	}
-	if s.Inventory["manuel_de_survie_1"] != 1 {
-		t.Fatalf("book not found: %v", s.Inventory)
-	}
-	last := res.Messages[len(res.Messages)-1]
-	if last != "Vous avez trouvé : Manuel de survie 1" {
-		t.Errorf("message %q", last)
-	}
-	// already owned: no further book
-	if _, err := Do(&s, c, config.Default(), zeroRNG{}, Input{Action: "ramasser_des_feuilles"}, noon); err != nil {
-		t.Fatal(err)
-	}
-	if s.Inventory["manuel_de_survie_1"] != 1 {
-		t.Errorf("book duplicated: %v", s.Inventory)
-	}
-}
-
-func TestBookFindRespectsLevelAndOrder(t *testing.T) {
-	c := richMini(t)
-	c.Items["manuel_de_survie_2"] = content.Item{ID: "manuel_de_survie_2", Name: "Manuel 2", Category: "book", BookLevel: 2}
-	c.Items["manuel_a"] = content.Item{ID: "manuel_a", Name: "Manuel A", Category: "book", BookLevel: 2}
-	s := newBeach(c)
-	if _, err := Do(&s, c, config.Default(), zeroRNG{}, Input{Action: "ramasser_des_feuilles"}, noon); err != nil {
-		t.Fatal(err)
-	}
-	if s.Inventory["manuel_a"] != 0 || s.Inventory["manuel_de_survie_2"] != 0 {
-		t.Errorf("level-2 book found at level 1: %v", s.Inventory)
-	}
-	s.Level = 2
-	if _, err := Do(&s, c, config.Default(), zeroRNG{}, Input{Action: "ramasser_des_feuilles"}, noon); err != nil {
-		t.Fatal(err)
-	}
-	if s.Inventory["manuel_a"] != 1 || s.Inventory["manuel_de_survie_2"] != 0 {
-		t.Errorf("order BookLevel then id violated: %v", s.Inventory)
-	}
-}
-
-func TestBookLevelZeroNeverFound(t *testing.T) {
-	c := richMini(t)
-	delete(c.Items, "manuel_de_survie_1")
-	c.Items["livre_de_quete"] = content.Item{ID: "livre_de_quete", Name: "Livre de quête", Category: "book", BookLevel: 0}
-	s := newBeach(c)
-	s.Level = 10
-	for i := 0; i < 20; i++ {
-		if _, err := Do(&s, c, config.Default(), zeroRNG{}, Input{Action: "ramasser_des_feuilles"}, noon); err != nil {
-			t.Fatal(err)
-		}
-		s.Vitals[content.Energie] = 100
-	}
-	if s.Inventory["livre_de_quete"] != 0 {
-		t.Errorf("quest book found: %v", s.Inventory)
-	}
 }
 
 func TestCraftHugeQuantityRefused(t *testing.T) {

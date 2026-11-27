@@ -9,6 +9,7 @@ import (
 	"sort"
 	"testing"
 
+	"km650/internal/config"
 	"km650/internal/content"
 )
 
@@ -279,7 +280,7 @@ func TestActions(t *testing.T) {
 			return
 		}
 		want.ID, want.Name, want.Image = got.ID, got.Name, got.Image
-		if got != want {
+		if !reflect.DeepEqual(got, want) {
 			t.Errorf("%s = %+v\nwant %+v", id, got, want)
 		}
 	}
@@ -287,10 +288,18 @@ func TestActions(t *testing.T) {
 	check("installer_son_campement", content.Action{Kind: "camp_install", Energy: 0, Source: "wiki"})
 	check("ramasser_des_feuilles", content.Action{Kind: "gather", Energy: 5, Yields: "feuille", Quantity: "normal", Source: "wiki"})
 	check("couper_du_bois", content.Action{Kind: "gather", Energy: 5, Yields: "bois", Quantity: "high", Requires: "hache_de_bucheron", Source: "wiki"})
-	check("ramasser_des_galets", content.Action{Kind: "gather", Energy: 5, Yields: "pierre", Quantity: "normal", Source: "guess"})
-	check("prendre_une_douche", content.Action{Kind: "wash", Energy: 5, Vital: "hygiene", Min: 5, Max: 35, CampOnly: true, Requires: "douche", Source: "wiki"})
-	check("boire_de_l_eau", content.Action{Kind: "drink", Energy: 5, Vital: "soif", Min: 5, Max: 35, CampOnly: true, Requires: "recuperateur_d_eau", Source: "wiki"})
-	check("se_laver", content.Action{Kind: "wash", Energy: 5, Vital: "hygiene", Min: 5, Max: 20, Source: "guess"})
+	check("ramasser_des_galets", content.Action{Kind: "gather", Energy: 5, Yields: "pierre", Quantity: "small", Source: "wiki"})
+	check("prendre_une_douche", content.Action{Kind: "wash", Energy: 0, Vital: "hygiene", Min: 5, Max: 35, CampOnly: true, Requires: "douche", OncePerDay: true, GainPerLevel: 5, Source: "wiki"})
+	check("boire_de_l_eau", content.Action{Kind: "drink", Energy: 0, Vital: "soif", Min: 5, Max: 35, CampOnly: true, Requires: "recuperateur_d_eau", OncePerDay: true, GainPerLevel: 5, Source: "wiki"})
+	check("recolter_son_champ", content.Action{Kind: "gather", Energy: 0, Yields: "fruits_et_legumes", Quantity: "normal", Requires: "jardin", CampOnly: true, OncePerDay: true, Source: "guess"})
+	check("boire_de_l_eau_fraiche", content.Action{Kind: "drink", Energy: 5, Vital: "soif", Min: 5, Max: 15, Disease: 0.05, Source: "guess"})
+	check("boire_de_l_eau_de_source", content.Action{Kind: "drink", Energy: 5, Vital: "soif", Min: 10, Max: 30, Disease: 0.05, Source: "guess"})
+	check("se_laver", content.Action{Kind: "wash", Energy: 5, Vital: "hygiene", Min: 5, Max: 20, Disease: 0.05, Source: "guess"})
+	check("boire_de_l_eau_salee", content.Action{Kind: "drink", Energy: 5, Vital: "soif", Min: 2, Max: 8, Source: "guess"})
+	if a := byID["recolter_des_champignons"]; a.Disease != 0.05 || a.Source != "guess" {
+		t.Errorf("recolter_des_champignons = %+v", a)
+	}
+	check("se_baigner_en_eau_vive", content.Action{Kind: "wash", Energy: 5, Vital: "hygiene", Min: 5, Max: 20, Disease: 0.05, Source: "guess"})
 	check("faire_une_sieste", content.Action{Kind: "nap", Energy: 0, CampOnly: true, Requires: "hamac", Source: "wiki"})
 	if byID["ramasser_des_feuilles"].Image != "Ramasser_des_feuilles.gif" || byID["boire_de_l_eau"].Name != "Boire de l'eau" {
 		t.Errorf("names/images: %+v %+v", byID["ramasser_des_feuilles"], byID["boire_de_l_eau"])
@@ -413,14 +422,21 @@ func TestAptitudes(t *testing.T) {
 	for _, a := range as {
 		byID[a.ID] = a
 	}
-	if a := byID["peche"]; a.Max != 30 || a.RequiresAptitude != "" {
+	if a := byID["peche"]; a.Max != 30 || len(a.Requires) != 0 {
 		t.Errorf("peche = %+v", a)
 	}
-	if a := byID["architecture"]; a.RequiresAptitude != "construction" || a.RequiresPoints != 15 || a.Max != 30 {
+	if a := byID["architecture"]; !reflect.DeepEqual(a.Requires, map[string]int{"construction": 15}) || a.Max != 30 {
 		t.Errorf("architecture = %+v", a)
 	}
-	if a := byID["maitrise_du_feu"]; a.RequiresAptitude != "maitrise_de_la_nature" || a.RequiresPoints != 5 {
+	if a := byID["maitrise_du_feu"]; !reflect.DeepEqual(a.Requires, map[string]int{"maitrise_de_la_nature": 5}) {
 		t.Errorf("maitrise_du_feu = %+v", a)
+	}
+	want := map[string]int{"chasse": 20, "bivouac": 20, "scout": 10, "maitrise_de_la_terre": 10}
+	if a := byID["secret_du_chasseur"]; !reflect.DeepEqual(a.Requires, want) {
+		t.Errorf("secret_du_chasseur = %+v", a)
+	}
+	if a := byID["medecine"]; !reflect.DeepEqual(a.Requires, map[string]int{"premiers_soins": 20, "maitrise_de_l_eau": 30, "maitrise_de_la_nature": 20}) {
+		t.Errorf("medecine = %+v", a)
 	}
 	if _, ok := byID["colonisation"]; ok {
 		t.Error("aptitudes des Anciens are not modeled")
@@ -554,5 +570,32 @@ func TestResourceImagesExist(t *testing.T) {
 	}
 	if len(missing) > 0 {
 		t.Logf("known gap: %d item image(s) not archived: %v", len(missing), missing)
+	}
+}
+
+// The default disease config names real actions and diseases, and every random disease has a severity.
+func TestDiseaseConfigMatchesData(t *testing.T) {
+	c, err := content.Load("../../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	d := config.Default().Disease
+	for _, id := range d.HealthSensitive {
+		if c.Actions[id].Disease <= 0 {
+			t.Errorf("health-sensitive action %q missing or without risk", id)
+		}
+	}
+	for _, id := range d.NotRandom {
+		if _, ok := c.Diseases[id]; !ok {
+			t.Errorf("not_random disease %q missing", id)
+		}
+	}
+	for _, id := range []string{"recolter_des_champignons", "se_baigner_en_eau_vive", "se_laver"} {
+		if c.Actions[id].Disease <= 0 {
+			t.Errorf("risky action %q has no risk", id)
+		}
+	}
+	if c.Actions["boire_de_l_eau_salee"].Disease != 0 {
+		t.Error("eau salée must be safe")
 	}
 }

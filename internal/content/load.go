@@ -49,6 +49,8 @@ func Load(dir string) (*Content, error) {
 		actions   []Action
 		items     []Item
 		aptitudes []Aptitude
+		animals   []Animal
+		diseases  []Disease
 		errs      []error
 	)
 	c := &Content{Islands: map[string]Island{}}
@@ -64,6 +66,8 @@ func Load(dir string) (*Content, error) {
 	add("recipes.yaml", &c.Recipes)
 	add("levels.yaml", &c.Levels)
 	add("aptitudes.yaml", &aptitudes)
+	add("animals.yaml", &animals)
+	add("diseases.yaml", &diseases)
 
 	files, err := filepath.Glob(filepath.Join(dir, "islands", "*.yaml"))
 	if err != nil {
@@ -95,6 +99,8 @@ func Load(dir string) (*Content, error) {
 	c.Actions = indexBy("actions.yaml", actions, func(a Action) string { return a.ID }, &errs)
 	c.Items = indexBy("items.yaml", items, func(i Item) string { return i.ID }, &errs)
 	c.Aptitudes = indexBy("aptitudes.yaml", aptitudes, func(a Aptitude) string { return a.ID }, &errs)
+	c.Animals = indexBy("animals.yaml", animals, func(a Animal) string { return a.ID }, &errs)
+	c.Diseases = indexBy("diseases.yaml", diseases, func(d Disease) string { return d.ID }, &errs)
 	if len(errs) > 0 {
 		return nil, errors.Join(errs...)
 	}

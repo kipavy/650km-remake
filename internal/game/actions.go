@@ -28,11 +28,14 @@ type Input struct {
 	Action string
 	Dir    string // n, ne, e, se, s, so, o, no
 	Eat    map[string]int
+	Island string // destination of ActionDolphin
+	Item   string // trap to place (trap_place); empty takes the first owned
 }
 
 type Result struct {
 	Messages []string
 	Found    map[string]int
+	Combat   *Combat // fight sheet, nil without a fight
 }
 
 var dirDelta = map[string][2]int{
@@ -56,9 +59,24 @@ func clone(s State) State {
 	out.Inventory = cloneMap(s.Inventory)
 	out.Equipped = cloneMap(s.Equipped)
 	out.Aptitudes = cloneMap(s.Aptitudes)
+	out.DailyDone = cloneMap(s.DailyDone)
+	out.Disease = cloneDisease(s.Disease)
+	out.Kills = cloneMap(s.Kills)
+	out.Wear = cloneMap(s.Wear)
+	out.BookCells = cloneMap(s.BookCells)
+	out.Islands = slices.Clone(s.Islands)
+	out.Objectives = slices.Clone(s.Objectives)
+	out.Traps = slices.Clone(s.Traps)
 	if s.Camp != nil {
 		p := *s.Camp
 		out.Camp = &p
+	}
+	if s.Buffs != nil {
+		out.Buffs = make([]Buff, len(s.Buffs))
+		for i, b := range s.Buffs {
+			b.Gather = cloneMap(b.Gather)
+			out.Buffs[i] = b
+		}
 	}
 	if s.Log != nil {
 		out.Log = append([]string{}, s.Log...)
@@ -165,10 +183,16 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 				continue
 			}
 		}
-		if a.CampOnly && !owns(s, a.Requires) {
+		if a.CampOnly && !hasRequired(s, c, a) {
+			continue
+		}
+		if a.OncePerDay && s.DailyDone[a.ID] == today {
 			continue
 		}
 		out = append(out, a)
+	}
+	if onCrique(s, c) {
+		out = append(out, dolphinAction(cfg))
 	}
 	return out
 }
@@ -181,33 +205,66 @@ func Do(s *State, c *content.Content, cfg config.Config, r RNG, in Input, now ti
 	var err error
 	switch in.Action {
 	case ActionComaExit:
-		err = leaveComa(&w, cfg, now, &res)
+		err = leaveComa(&w, c, cfg, now, &res)
 	case ActionEat:
 		err = eat(&w, c, in.Eat, &res)
+	case ActionDolphin:
+		err = travel(&w, c, cfg, in.Island, &res)
 	default:
 		err = doCellAction(&w, c, cfg, r, in, now, &res)
 	}
 	if err != nil {
 		return Result{}, err
 	}
+	pruneWear(&w)
 	*s = w
 	return res, nil
 }
 
-func leaveComa(s *State, cfg config.Config, now time.Time, res *Result) error {
+func leaveComa(s *State, c *content.Content, cfg config.Config, now time.Time, res *Result) error {
 	if !s.InComa || now.Before(s.ComaUntil) {
 		return refuse("Vous n'êtes pas en mesure de sortir du coma.")
 	}
+	wakeFromComa(s, c, cfg, res)
+	return nil
+}
+
+// wakeFromComa ends the coma: every gauge at the wake level, energy full, at the wake position.
+func wakeFromComa(s *State, c *content.Content, cfg config.Config, res *Result) {
 	s.InComa = false
-	s.Vitals[content.Sante] = max(cfg.ComaWakeHealth, 1)
-	if s.Camp != nil {
-		s.Pos = *s.Camp
-	} else {
-		s.Pos = s.Start
+	wake := max(cfg.ComaWakeVitals, 1)
+	for _, v := range []content.Vital{content.Sante, content.Faim, content.Soif, content.Hygiene} {
+		s.Vitals[v] = wake
 	}
+	s.Vitals[content.Energie] = 100
+	s.Pos = wakePos(s, c)
 	visit(s, s.Pos)
 	res.Messages = append(res.Messages, "Vous sortez du coma.")
-	return nil
+}
+
+// CrashSiteTerrain is the terrain id of an island's crash site.
+const CrashSiteTerrain = "site_de_crash"
+
+// wakePos is where a player wakes from a coma: the camp when it is on the current island;
+// else, off the start island, its crique sauvage; else the crash site of the current island
+// (first in reading order), else the start (forum:46409).
+func wakePos(s *State, c *content.Content) Pos {
+	if s.Camp != nil && s.Camp.Island == s.Pos.Island {
+		return *s.Camp
+	}
+	if s.Pos.Island != s.Start.Island {
+		if p, ok := criquePos(c, s.Pos.Island); ok {
+			return p
+		}
+	}
+	for row := 0; row < 9; row++ {
+		for col := 0; col < 9; col++ {
+			if id, ok := c.CellTerrain(s.Pos.Island, row, col); ok && id == CrashSiteTerrain {
+				return Pos{Island: s.Pos.Island, Row: row, Col: col}
+			}
+		}
+	}
+	return s.Start
 }
 
 func eat(s *State, c *content.Content, eatMap map[string]int, res *Result) error {
@@ -264,27 +321,59 @@ func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Inp
 	if !found {
 		return refuse("Cette action n'est pas possible ici.")
 	}
-	if !owns(s, act.Requires) {
+	if !hasRequired(s, c, act) {
 		return refuse("Il vous manque un objet nécessaire.")
 	}
 	if s.Vitals[content.Energie] < act.Energy {
 		return refuse("Vous n'avez pas assez d'énergie.")
 	}
+	if act.OncePerDay {
+		today := dayIn(now, location(cfg))
+		if s.DailyDone[act.ID] == today {
+			return refuse("Vous avez déjà fait cela aujourd'hui.")
+		}
+		if s.DailyDone == nil {
+			s.DailyDone = map[string]string{}
+		}
+		s.DailyDone[act.ID] = today // s is a working copy: dropped if the action is refused below
+	}
+	risk := DiseaseRisk(s, cfg, act) // on the vitals before the action
+	if err := performCellAction(s, c, cfg, r, act, in, now, res); err != nil {
+		return err
+	}
+	rollDisease(s, c, cfg, r, act, risk, now, res)
+	return nil
+}
+
+func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, in Input, now time.Time, res *Result) error {
 	switch act.Kind {
 	case "move":
-		return move(s, c, act, in.Dir, res)
-	case "gather":
-		if err := gather(s, c, cfg, r, act, res); err != nil {
+		if err := move(s, c, act, in.Dir, res); err != nil {
 			return err
 		}
-		findBook(s, c, cfg, r, res)
+		findBookOnCell(s, c, cfg, r, res)
+		moveEncounter(s, c, cfg, r, now, res)
 		return nil
+	case "hunt", "hunt_marine":
+		return huntAction(s, c, cfg, r, act, now, res)
+	case "gather":
+		return gather(s, c, cfg, r, act, res)
+	case "trap_place":
+		return placeTrap(s, c, cfg, act, in.Item, now, res)
+	case "trap_collect":
+		return collectTrap(s, c, cfg, r, act, now, res)
+	case "fish":
+		return fish(s, c, cfg, r, act, res)
 	case "drink", "wash":
-		if act.Vital == "" || act.Max < act.Min {
+		if act.Vital == "" || (act.GainPerLevel <= 0 && act.Max < act.Min) {
 			return refuse("Action indisponible.")
 		}
+		gain := act.GainPerLevel * EquipmentLevel(s, c, act)
+		if act.GainPerLevel <= 0 {
+			gain = act.Min + r.Intn(act.Max-act.Min+1)
+		}
 		s.Vitals[content.Energie] -= act.Energy
-		addVital(s, act.Vital, act.Min+r.Intn(act.Max-act.Min+1))
+		addVital(s, act.Vital, gain)
 		res.Messages = append(res.Messages, act.Name+".")
 	case "camp_install":
 		t, _ := terrainAt(c, s.Pos)
@@ -343,23 +432,6 @@ func move(s *State, c *content.Content, act content.Action, dir string, res *Res
 	return nil
 }
 
-// gather treats an empty Quantity as "normal".
-func gather(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, res *Result) error {
-	rng := cfg.GatherNormal
-	if act.Quantity == "high" {
-		rng = cfg.GatherHigh
-	}
-	if act.Yields == "" || rng[1] < rng[0] {
-		return refuse("Action indisponible.")
-	}
-	q := rng[0] + r.Intn(rng[1]-rng[0]+1)
-	s.Vitals[content.Energie] -= act.Energy
-	s.Inventory[act.Yields] += q
-	res.Found = map[string]int{act.Yields: q}
-	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, act.Yields)))
-	return nil
-}
-
 // Name returns the display name of a resource or item, or id when it has none.
 func Name(c *content.Content, id string) string {
 	if rs, ok := c.Resources[id]; ok && rs.Name != "" {
@@ -367,6 +439,9 @@ func Name(c *content.Content, id string) string {
 	}
 	if it, ok := c.Items[id]; ok && it.Name != "" {
 		return it.Name
+	}
+	if a, ok := c.Animals[id]; ok && a.Name != "" {
+		return a.Name
 	}
 	return id
 }
@@ -381,6 +456,7 @@ func commit(s *State, c *content.Content, cfg config.Config, now time.Time, fn f
 	if err := fn(&w); err != nil {
 		return err
 	}
+	pruneWear(&w)
 	*s = w
 	return nil
 }

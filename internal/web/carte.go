@@ -3,6 +3,7 @@ package web
 import (
 	"fmt"
 	"net/http"
+	"strings"
 
 	"km650/internal/content"
 	"km650/internal/game"
@@ -63,7 +64,11 @@ func (s *server) playerChrome(st *game.State) *playerChrome {
 type bigMapCell struct {
 	Label, Name, Tile string
 	Here, Camp        bool
+	Trap              *trapMarker
 }
+
+// trapMarker draws the traps of a cell with the original .objet-deposes box (icon of the first one).
+type trapMarker struct{ Image, Name, Title string }
 
 type carteData struct {
 	pageBase
@@ -86,8 +91,20 @@ func (s *server) carte(w http.ResponseWriter, r *http.Request) {
 				cell.Name, cell.Tile = t.Name, imgURL(t.Image)
 				d.Discovered++
 			}
+			cell.Trap = s.trapMarker(game.TrapsAt(&st, p), cell.Label)
 			d.Cells = append(d.Cells, cell)
 		}
 	}
 	s.render(w, "carte", d)
+}
+
+func (s *server) trapMarker(traps []game.Trap, label string) *trapMarker {
+	if len(traps) == 0 {
+		return nil
+	}
+	var parts []string
+	for _, t := range traps {
+		parts = append(parts, fmt.Sprintf("%s (%s) : %d relève(s)", s.name(t.Item), label, t.Uses))
+	}
+	return &trapMarker{Image: s.image(traps[0].Item), Name: s.name(traps[0].Item), Title: strings.Join(parts, ", ")}
 }

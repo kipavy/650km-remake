@@ -38,6 +38,7 @@ type publicData struct {
 	EnLigne, Inscrits int
 	Erreur, Info      string
 	Login, Invitation string
+	Objet             string
 }
 
 func (s *server) publicData() (publicData, error) {
@@ -112,13 +113,26 @@ var registerErrors = []struct {
 	{store.ErrPasswordTooLong, "Le mot de passe est trop long (72 octets maximum)."},
 }
 
+type startChoice struct {
+	item string
+	qty  int
+}
+
+// startChoices maps the registration form values of the original site to the starting item.
+var startChoices = map[string]startChoice{
+	"18": {"tube_d_aspirine", 3},
+	"19": {"machette_a_bois", 1},
+	"20": {"barre_de_cereales", 3},
+}
+
 func (s *server) inscriptionSubmit(w http.ResponseWriter, r *http.Request) {
 	login := strings.TrimSpace(r.PostFormValue("joueur.login"))
 	pass := r.PostFormValue("joueur.password")
 	invite := strings.ToUpper(strings.TrimSpace(r.PostFormValue("invitation")))
+	objet := r.PostFormValue("objet")
 	fail := func(msg string) {
 		s.renderPublic(w, "inscription", func(d *publicData) {
-			d.Erreur, d.Login, d.Invitation = msg, login, invite
+			d.Erreur, d.Login, d.Invitation, d.Objet = msg, login, invite, objet
 		})
 	}
 	switch {
@@ -129,7 +143,12 @@ func (s *server) inscriptionSubmit(w http.ResponseWriter, r *http.Request) {
 		fail("Vous devez accepter les conditions d'utilisation.")
 		return
 	}
-	if _, err := s.st.Register(login, pass, invite); err != nil {
+	choice, ok := startChoices[objet]
+	if !ok {
+		fail("Choisissez un objet de départ.")
+		return
+	}
+	if _, err := s.st.Register(login, pass, invite, choice.item); err != nil {
 		for _, e := range registerErrors {
 			if errors.Is(err, e.err) {
 				fail(e.msg)

@@ -1,0 +1,12 @@
+- id: crabe
+  name: Crabe
+  image: Crabe.gif
+  level: 1
+  attack_min: 1
+  attack_max: 3
+  life_min: 5
+  life_max: 15
+  loot: {feuille: 1, ficelle: 1}
+  ap: 0
+  marine: false
+  source: wiki

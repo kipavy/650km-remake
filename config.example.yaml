@@ -25,15 +25,72 @@ decay:                     # guess: ticks aligned on the hour / half hour
 
 coma:
   duration: "4h"
-  wake_health: 20          # guess
+  wake_vitals: 50          # santé, faim, soif, hygiène at wake-up; énergie goes to 100 (forum:46409)
 
-gather:
-  normal: [2, 6]           # guess
-  high: [5, 12]            # guess
+gather:                    # normal = round(randint(base) x (1 + bonus)), bonus capped at bonus_cap
+  base: [1, 10]            # forum:19402.50
+  scout_per_point: 0.02    # bois, feuille, pierre (forum:19402.100)
+  mastery_per_point: 0.02  # guess: maîtrise de la terre (fruits, os), de l'eau (coquillages)
+  bonus_cap: 1.40          # forum:19402.50 (max 140 %)
+  high: [1, 20]            # guess: x (1 + high_per_point x bûcheronnage / excavation)
+  high_per_point: 0.0667   # guess: 60 at 30 points (forum:26475.100)
+  small: [1, 5]            # guess: ramasser des galets
 
-books:
-  find_chance: 0.03        # guess
+books:                     # each book has a fixed land cell of the start island, per player (forum:46409)
+  other_chance: 0.25       # guess: found on its cell when not asked by a current objective (level >= book level)
 
-craft_energy: 5            # guess
+craft_energy: 0            # guess: no source gives a crafting cost
+
+start:
+  tea: 50                  # sachets de thé offerts à l'inscription (rétro : 50 ; V2 : 20)
+
+disease:                   # risk = action base x health x hygiene x (1 - médecine / medicine_divisor)
+  health_sensitive_actions: [boire_de_l_eau_fraiche, boire_de_l_eau_de_source]
+  full_health_factor: 0.2  # guess: those actions at 100 % santé (0.05 -> 0.01)
+  hygiene_mid: 1.5         # guess: hygiène 25..49
+  hygiene_low: 2           # guess: hygiène < 25
+  medicine_divisor: 60     # guess
+  severity_weights: [60, 25, 12, 3]  # guess: draw weights of severities 1..4
+  water_mastery_per_point: 0.01      # guess: duration x (1 - this x maîtrise de l'eau)
+  not_random: [poison_leger, poison_virulent]  # never drawn by a risky action
+
+hunt:                      # research §2
+  encounter_base: 0.05     # guess: « Chasser » meets an animal with min(encounter_max, base + chasse x per_hunt)
+  encounter_per_hunt: 0.004  # guess: 1/250
+  encounter_max: 0.9       # guess
+  move_base: 0.02          # guess: a move meets an animal with move_base + chasse x move_per_hunt
+  move_per_hunt: 0.001     # guess: 1/1000
+  move_attack_min_level: 11  # no attack on moves below this level (forum:46409)
+  rounds: 5                # forum:10888
+  clothes_wear_max: 3      # each worn piece loses 0..3 per animal hit (wiki:Chasse)
+
+travel:                    # dolphin from the crique sauvage (research §8)
+  known_islands: [shaolan, mokona, inaho, karaho, melanah]  # reachable before being visited (Nowel never)
+  namoha_open: false       # Namoha needs the quest « Mon rêve était trop beau »
+  fish: 150                # poissons per trip (forum:46409)
+  energy: 5                # guess
+
+traps:                     # research §3
+  place_energy: 0          # guess: wiki:Actions says free, the Grimoire 5 % (forum:41550)
+  collect_min_energy: 10   # collecting is free but needs 10 % energy (forum:654)
+  first_collect: next_hour # guess: next_hour (next full hour) or one_hour (placing time + 1 h); then hourly
+  yield_max:               # guess: k of round(randint(1, k) x (1 + bonus_per_point x aptitude))
+    collet: 3
+    collet_tranchant: 6
+    piege_a_loup: 10
+    piege_a_loup_acere: 15
+    fosse_a_ours: 30
+    petit_filet_de_peche: 10
+    grand_filet_de_peche: 30
+    panier_de_crabes: 20
+    panier_a_huitres: 40
+  bonus_per_point: 0.02    # guess: chasse (viande), secret du pêcheur (poisson), maîtrise de l'eau (coquillages)
+
+fishing:                   # rod fishing, research §3 (guesses)
+  base: 0.2                # success = min(max, base + per_point x (pêche + tool fish bonus))
+  per_point: 0.01
+  max: 0.9
+  quantity: [1, 5]         # x (1 + secret_per_point x secret du pêcheur)
+  secret_per_point: 0.02
 
 secure_cookies: false      # true behind a TLS reverse proxy: session and flash cookies get Secure

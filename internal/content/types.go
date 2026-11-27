@@ -66,13 +66,21 @@ type Action struct {
 	Kind     string `yaml:"kind"`
 	Energy   int    `yaml:"energy"`
 	Yields   string `yaml:"yields"`
-	Quantity string `yaml:"quantity"`
+	Quantity string `yaml:"quantity"` // "", normal, high or small
 	Requires string `yaml:"requires"`
 	CampOnly bool   `yaml:"camp_only"`
 	Vital    Vital  `yaml:"vital"`
 	Min      int    `yaml:"min"`
 	Max      int    `yaml:"max"`
-	Source   string `yaml:"source"`
+	// Disease is the base probability of catching a disease (0..1).
+	Disease    float64 `yaml:"disease,omitempty"`
+	OncePerDay bool    `yaml:"once_per_day,omitempty"`
+	// GainPerLevel is the vital gain per level of the camp equipment used.
+	GainPerLevel int `yaml:"gain_per_level,omitempty"`
+	// Items lists the accepted items, any one of them (traps for trap_place and
+	// trap_collect, fishing tools for fish).
+	Items  []string `yaml:"items,omitempty"`
+	Source string   `yaml:"source"`
 }
 
 type Item struct {
@@ -83,7 +91,60 @@ type Item struct {
 	Slot       string `yaml:"slot"`
 	Durability int    `yaml:"durability"`
 	BookLevel  int    `yaml:"book_level"`
-	Source     string `yaml:"source"`
+	Attack     int    `yaml:"attack,omitempty"`
+	Defense    int    `yaml:"defense,omitempty"`
+	Hunt       int    `yaml:"hunt,omitempty"`
+	Fish       int    `yaml:"fish,omitempty"`
+	TwoHanded  bool   `yaml:"two_handed,omitempty"`
+	// Ammo lists the resources or items the weapon can consume each round,
+	// in wiki order (= order of preference).
+	Ammo []string `yaml:"ammo,omitempty"`
+	// WeaponType is hast, distance or corps_a_corps (weapons only).
+	WeaponType string `yaml:"weapon_type,omitempty"`
+	// Level is the camp equipment level (1..7); Grants is the camp action it provides.
+	Level  int      `yaml:"level,omitempty"`
+	Grants string   `yaml:"grants,omitempty"`
+	Use    *ItemUse `yaml:"use,omitempty"`
+	// TrapUses is the number of collections of a placed trap.
+	TrapUses int    `yaml:"trap_uses,omitempty"`
+	Source   string `yaml:"source"`
+}
+
+// ItemUse is the effect of using (consuming) one unit of an item.
+type ItemUse struct {
+	Vital map[Vital]int `yaml:"vital,omitempty"`
+	// Cures lists disease ids; with ReduceDiseaseHours 0 the disease is cured outright.
+	Cures              []string `yaml:"cures,omitempty"`
+	ReduceDiseaseHours int      `yaml:"reduce_disease_hours,omitempty"`
+	LeaveComa          bool     `yaml:"leave_coma,omitempty"`
+	// Gather maps resource ids to a gathering bonus (0.1 = +10 %) lasting DurationHours.
+	Gather        map[string]float64 `yaml:"gather,omitempty"`
+	DurationHours int                `yaml:"duration_hours,omitempty"`
+}
+
+type Animal struct {
+	ID        string         `yaml:"id"`
+	Name      string         `yaml:"name"`
+	Image     string         `yaml:"image"`
+	Level     int            `yaml:"level"`
+	AttackMin int            `yaml:"attack_min"`
+	AttackMax int            `yaml:"attack_max"`
+	LifeMin   int            `yaml:"life_min"`
+	LifeMax   int            `yaml:"life_max"`
+	Loot      map[string]int `yaml:"loot"`
+	AP        int            `yaml:"ap"` // adventure points
+	Marine    bool           `yaml:"marine"`
+	Source    string         `yaml:"source"`
+}
+
+type Disease struct {
+	ID            string            `yaml:"id"`
+	Name          string            `yaml:"name"`
+	Severity      int               `yaml:"severity"` // 1..4
+	PerHour       map[Vital]float64 `yaml:"per_hour"`
+	DurationHours int               `yaml:"duration_hours"`
+	Remedies      []string          `yaml:"remedies"` // item ids
+	Source        string            `yaml:"source"`
 }
 
 type Recipe struct {
@@ -107,12 +168,12 @@ type Level struct {
 }
 
 type Aptitude struct {
-	ID               string `yaml:"id"`
-	Name             string `yaml:"name"`
-	Max              int    `yaml:"max"`
-	RequiresAptitude string `yaml:"requires_aptitude"`
-	RequiresPoints   int    `yaml:"requires_points"`
-	Source           string `yaml:"source"`
+	ID   string `yaml:"id"`
+	Name string `yaml:"name"`
+	Max  int    `yaml:"max"`
+	// Requires maps every prerequisite aptitude to the points needed in it.
+	Requires map[string]int `yaml:"requires,omitempty"`
+	Source   string         `yaml:"source"`
 }
 
 type Content struct {
@@ -124,6 +185,8 @@ type Content struct {
 	Recipes   []Recipe
 	Levels    []Level
 	Aptitudes map[string]Aptitude
+	Animals   map[string]Animal
+	Diseases  map[string]Disease
 }
 
 // CellLabel returns the label of a grid cell, e.g. (3,3) -> "D4".

@@ -219,7 +219,7 @@ func TestInventoryShowsSpoilage(t *testing.T) {
 	body := e.get(t, c, "/jeu/inventaire.html")
 	rs := e.h.(*server).content.Resources["fruits_et_legumes"]
 	for _, want := range []string{
-		rs.Name, "x3", "−" + strconv.Itoa(rs.SpoilPerDay) + " par jour", "/wiki-img/" + rs.Image, "Feuille", "x2",
+		rs.Name, "3 en stock", "Périssables : " + strconv.Itoa(rs.SpoilPerDay) + " unités perdues chaque jour.", "/wiki-img/" + rs.Image, "Feuille", "2 en stock", `class="inventaire-element-gauche"`, `class="inventaire-element-droit"`, `<h2 id="ressources">Ressources</h2>`,
 	} {
 		if !strings.Contains(body, want) {
 			t.Errorf("inventaire lacks %q", want)
@@ -228,8 +228,8 @@ func TestInventoryShowsSpoilage(t *testing.T) {
 	if rs.SpoilPerDay == 0 {
 		t.Fatal("test resource does not spoil")
 	}
-	if strings.Count(body, "par jour") != 1 {
-		t.Errorf("%d spoilage notes, want 1", strings.Count(body, "par jour"))
+	if strings.Count(body, "perdues chaque jour") != 1 {
+		t.Errorf("%d spoilage notes, want 1", strings.Count(body, "perdues chaque jour"))
 	}
 }
 
@@ -306,5 +306,98 @@ func TestMenuLinks(t *testing.T) {
 		if !strings.Contains(body, `href="/jeu/`+p+`.html"`) {
 			t.Errorf("menu lacks %s", p)
 		}
+	}
+}
+
+func TestInventoryUseForm(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	e.h.(*server).content.Items["sachet_de_the"] = content.Item{ID: "sachet_de_the", Name: "Sachet de thé", Use: &content.ItemUse{Vital: map[content.Vital]int{content.Energie: 30}}}
+	e.setState(t, func(s *game.State) {
+		s.Inventory["sachet_de_the"] = 3
+		s.Vitals[content.Energie] = 20
+	})
+	body := e.get(t, c, "/jeu/inventaire.html")
+	for _, want := range []string{`name="use" value="sachet_de_the"`, `name="n"`, "Utiliser"} {
+		if !strings.Contains(body, want) {
+			t.Errorf("inventaire lacks %q", want)
+		}
+	}
+	f := e.postTo(t, c, "/jeu/inventaire.html", "/jeu/inventaire.html", url.Values{"use": {"sachet_de_the"}, "n": {"2"}})
+	s := e.state(t)
+	if s.Inventory["sachet_de_the"] != 1 || s.Vitals[content.Energie] < 80 {
+		t.Errorf("inventory %v energy %d", s.Inventory, s.Vitals[content.Energie])
+	}
+	if !strings.Contains(e.get(t, c, "/jeu/inventaire.html", f), "Vous utilisez 2 x Sachet de thé.") {
+		t.Error("use message not shown")
+	}
+}
+
+func TestInventoryUseForgedRefused(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	e.h.(*server).content.Items["sachet_de_the"] = content.Item{ID: "sachet_de_the", Name: "Sachet de thé", Use: &content.ItemUse{Vital: map[content.Vital]int{content.Energie: 30}}}
+	e.setState(t, func(s *game.State) { s.Inventory["sachet_de_the"] = 1 })
+	before := e.state(t)
+	for _, form := range []url.Values{
+		{"use": {"epee_magique"}, "n": {"1"}},
+		{"use": {"sachet_de_the"}, "n": {"2"}},
+		{"use": {"sachet_de_the"}, "n": {"-1"}},
+		{"use": {"sachet_de_the"}, "n": {"abc"}},
+		{"use": {"sachet_de_the"}},
+		{"use": {"sachet_de_the"}, "n": {"1"}, "extra": {"x"}},
+		{"use": {"sachet_de_the", "ficelle"}, "n": {"1"}},
+	} {
+		f := e.postTo(t, c, "/jeu/inventaire.html", "/jeu/inventaire.html", form)
+		if fl, ok := decodeFlash(f.Value); !ok || !fl.Error {
+			t.Errorf("form %v accepted: %+v", form, fl)
+		}
+	}
+	if after := e.state(t); after.Inventory["sachet_de_the"] != before.Inventory["sachet_de_the"] {
+		t.Errorf("inventory changed: %v", after.Inventory)
+	}
+}
+
+func TestGeneratedObjectivesMarked(t *testing.T) {
+	// crabe must be huntable and AP objectives need three AP-giving animals on the island
+	e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, func(c *content.Content) {
+		c.Actions["chasser"] = content.Action{ID: "chasser", Name: "Chasser", Kind: "hunt", Source: "wiki"}
+		pl := c.Terrains["plage"]
+		pl.Actions = append(pl.Actions, "chasser")
+		for _, id := range []string{"crabe", "lapin", "renard"} {
+			a := c.Animals["crabe"]
+			a.ID, a.AP = id, 1
+			c.Animals[id] = a
+			if id != "crabe" {
+				pl.Animals = append(pl.Animals, id)
+			}
+		}
+		c.Terrains["plage"] = pl
+	})
+	c := e.player(t)
+	if body := e.get(t, c, "/jeu/aptitudes.html"); strings.Contains(body, "Objectifs générés") {
+		t.Error("data level marked as generated")
+	}
+	e.setState(t, func(s *game.State) {
+		s.Level = 3
+		s.ObjectivesLevel = 3
+		s.Objectives = []content.Objective{
+			{Kind: "kill", Target: "crabe", Count: 2},
+			{Kind: "ap", Count: 150},
+			{Kind: "vital", Target: "faim", Count: 80},
+		}
+		s.AP = 40
+	})
+	body := e.get(t, c, "/jeu/aptitudes.html")
+	for _, want := range []string{"Niveau 3 *", "Objectifs générés", "Tuer : Crabe : 0 / 2", "Points d&#39;aventure : 40 / 150", "Faim (%) : 100 / 80"} {
+		if !strings.Contains(body, want) {
+			t.Errorf("aptitudes lacks %q", want)
+		}
+	}
+	if strings.Contains(body, "Niveau maximal atteint") {
+		t.Error("generated levels have no maximum")
+	}
+	if body := e.get(t, c, "/jeu/jouer.html"); !strings.Contains(body, "Crabe : 0 / 2") || !strings.Contains(body, "Faim : 100 / 80") {
+		t.Error("jouer objectives lack the generated kinds")
 	}
 }

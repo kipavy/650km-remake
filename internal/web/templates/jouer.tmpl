@@ -33,7 +33,7 @@
             </div>
 
     <div id="equipement">
-        {{range $i, $row := .Equipment}}{{range $j, $c := $row}}{{if and (eq $i 0) (eq $j 0)}}<div id="equipement-attaque"><p>{{$.Attack}}</p></div>{{else if and (eq $i 0) (eq $j 2)}}<div id="equipement-defense"><p>{{$.Defense}}</p></div>{{else}}<div class="equipement-case">{{if $c.Image}}<img src="{{$c.Image}}" alt="{{$c.Name}}" title="{{$c.Name}}" />{{else if $c.Silhouette}}<img src="{{$c.Silhouette}}" alt="" />{{end}}</div>{{end}}{{end}}{{end}}
+        {{range $i, $row := .Equipment}}{{range $j, $c := $row}}{{if and (eq $i 0) (eq $j 0)}}<div id="equipement-attaque"><p>{{$.Attack}}</p></div>{{else if and (eq $i 0) (eq $j 2)}}<div id="equipement-defense"><p>{{$.Defense}}</p></div>{{else}}<div class="equipement-case">{{if $c.Image}}<img src="{{$c.Image}}" alt="{{$c.Name}}" title="{{$c.Name}}" />{{if $c.Solidity}}<div class="equipement-jauge" title="{{$c.Solidity}}"><span style="width:{{$c.WearWidth}}px"></span></div>{{end}}{{else if $c.Silhouette}}<img src="{{$c.Silhouette}}" alt="" />{{end}}</div>{{end}}{{end}}{{end}}
     </div>
 </div>
 
@@ -41,11 +41,12 @@
     <div id="actions">
         <fieldset>
             <legend>Actions disponibles</legend>
-            {{range .Actions}}<div class="action-icone"><form action="/jeu/action.html" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><button type="submit" name="action" value="{{.ID}}" title="{{.Name}}{{if .Energy}} ({{.Energy}} % d'énergie){{end}}">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="60" height="60" />{{else}}{{.Name}}{{end}}</button></form></div>
+            {{range .Actions}}<div class="action-icone"><form action="/jeu/action.html" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" />{{with .Islands}}<select name="ile" title="Île de destination">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}{{with .Items}}<select name="objet" title="Piège à poser">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}<button type="submit" name="action" value="{{.ID}}" title="{{.Name}}{{if .Energy}} ({{.Energy}} % d'énergie){{end}}">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="60" height="60" />{{else}}{{.Name}}{{end}}</button></form></div>
             {{else}}<p>Aucune action possible ici.</p>{{end}}
+            {{range .Traps}}<p class="piege-pose" style="clear:both">{{.}}</p>{{end}}
         </fieldset>
     </div>
-    <div id="resultat">{{template "flash" .Flash}}{{if .InComa}}<div id="maladie" class="maladie-texte">Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</div>{{end}}{{with .Journal}}<div id="journal">{{range .}}<i>{{.}}</i><br />{{end}}</div>{{end}}</div>
+    <div id="resultat">{{template "flash" .Flash}}{{template "combat" .Combat}}{{if or .InComa .Disease}}<div id="maladie" class="maladie-texte">{{if .InComa}}<p>Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</p>{{end}}{{with .Disease}}{{if $.InComa}}<br />{{end}}<p>Vous êtes malade : {{.Name}}{{if .Effect}} ({{.Effect}}){{end}} jusqu'au {{.Until}}.</p>{{end}}</div>{{end}}{{with .Journal}}<div id="journal">{{range .}}<i>{{.}}</i><br />{{end}}</div>{{end}}</div>
 </div>
 
 <div id="jouer-middle">
@@ -70,3 +71,11 @@
     </div>
 </div>
 {{end}}
+
+{{define "combat"}}{{with .}}<div id="combat-gauche">
+    <div id="combat-animal">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="60" height="60" />{{end}}<div id="combat-caracteristiques"><p class="caracteristique">{{.Name}}</p><p>Attaque : {{.Attack}} - Vie : {{.Life}}</p><p>Vous : Attaque {{.PlayerAttack}} - Défense {{.PlayerDefense}}</p></div></div>
+    <div class="combat-souligne"></div>
+    {{range .Rounds}}<div class="combat-round"><p class="caracteristique">Round {{.N}}</p>{{if .AnimalHit}}<p class="coup-recu">Coup reçu : L'animal attaque avec une puissance de {{.AnimalHit}}</p>{{if .Damage}}<p class="perte-vie">Dégât : Vous perdez {{.Damage}} point(s) de vie</p>{{else}}<p class="combat-info">Info : Vous ne subissez aucun dommage, vous avez paré l'attaque</p>{{end}}{{else}}<p class="combat-info">Info : L'animal a raté son coup</p>{{end}}{{if .Struck}}<p class="coup-porte">Attaque : Votre attaque a coûté {{.PlayerHit}} point(s) de vie à la bête</p>{{end}}{{if .Ammo}}<p class="combat-info">Info : 1 munition utilisée ({{.Ammo}})</p>{{end}}{{range .Broken}}<p class="combat-info">Info : Votre {{.}} a été détruit(e).</p>{{end}}</div>
+    {{end}}<div class="combat-souligne"></div>
+    <div id="combat-bilan"><p class="caracteristique">{{.Outcome}}</p>{{range .Loot}}<p>Vous récupérez {{.Qty}} unité(s) de {{.Name}}</p>{{end}}{{if .AP}}<p>Vous récupérez {{.AP}} point(s) d'aventure</p>{{end}}</div>
+</div>{{end}}{{end}}

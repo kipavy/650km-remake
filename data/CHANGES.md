@@ -75,7 +75,7 @@ Désaccords carte / wiki (la carte l'emporte) :
   7 lagons + l'îlot = 8 ; Namoha : 18 lagons + le rocher = 19), et le Rocher pourpre est le
   « jumeau » du Lagon. Il faut donc une barque pour y aller.
 - Les actions d'un terrain sont limitées aux actions extraites (voir `extract-log.md`,
-  « Actions de terrain retirées ») : chasse, appâts, pièges, filets, panier de crabes, pêche,
+  « Actions de terrain retirées ») : appâts,
   cueillette de plantes, recherche de minéraux, plongées, torches, ruines, survivants,
   et les icônes de la Crique sauvage.
 - `banner` est le nom du fichier du wiki (espaces remplacés par `_`, comme dans
@@ -86,20 +86,41 @@ Désaccords carte / wiki (la carte l'emporte) :
 ## Actions
 
 - Coûts en énergie (Actions.wiki, Campement.wiki) : 5 par action, 2 pour se déplacer,
-  0 pour installer son campement et faire la sieste.
-- `Se laver`, `Se baigner en eau vive`, `Boire de l'eau salée/fraîche/de source/d'un cactus` :
-  le wiki ne donne pas le gain ; 5 à 20 (`source: guess`). Le « Risque de maladie » est ignoré
-  (maladies au plan 2).
+  0 pour installer son campement, faire la sieste et les trois actions du campement
+  (boire de l'eau, prendre une douche, récolter son champ : « bonus qui ne vous demanderont
+  pas d'énergie », forum:46409).
+- `Se laver`, `Se baigner en eau vive`, `Boire de l'eau d'un cactus` : le wiki ne donne pas
+  le gain ; 5 à 20 (`source: guess`).
+- Boissons de terrain différenciées (`source: guess`, recherche « Écarts ») : eau salée 2 à 8
+  (l'eau de mer est moins efficace, forum:46409), eau fraîche 5 à 15, eau de source 10 à 30
+  (« désaltère beaucoup plus que partout ailleurs », forum:10888).
+- Risque de maladie (`disease`, probabilité de base, `source: guess`, recherche §4) : 0,05 pour
+  les actions notées « Risque de maladie » par Actions.wiki (se laver, se baigner en eau vive,
+  boire de l'eau fraîche / de source) et pour `recolter_des_champignons` (Maladies.wiki en fait
+  une des principales causes, Actions.wiki ne le note pas). `boire_de_l_eau_salee` reste à 0
+  malgré la note du wiki : le Grimoire n'en parle pas et la recherche (§4) recommande 0.
 - `Prendre une douche` et `Boire de l'eau` : +5 % à +35 %, campement uniquement (wiki). Le wiki
   accepte 7 douches ou 7 récupérateurs différents ; seul le premier (`douche`,
-  `recuperateur_d_eau`) est gardé dans `requires`.
+  `recuperateur_d_eau`) est gardé dans `requires` ; les autres sont reconnus par leur
+  `grants` (voir « Objets et recettes »).
+- `Prendre une douche`, `Boire de l'eau` et `Récolter son champ` : `once_per_day: true`
+  (forum:41602, une fois par date de Paris) ; douche et eau du campement :
+  `gain_per_level: 5`. Le jeu donne un gain fixe de 5 × niveau de l'équipement possédé
+  (Équipement du campement.wiki : douche +5 %, douche fermée +10 %, … douche en brique +35 %) ;
+  `min`/`max` (5 à 35) ne servent plus qu'à décrire la plage.
+- `Récolter son champ` : la quantité normale est multipliée par le niveau du jardin
+  (jardin ×1, jardin botanique « +100 % de Fruits » ×2, potager « +200 % » ×3, wiki).
 - `Récolter son champ` : quantité « Change » notée `normal`, `camp_only` déduit du jardin
   requis, `requires: jardin` (jardin botanique et potager acceptés aussi sur le wiki) —
   `source: guess`.
-- `Ramasser des galets` : quantité « Petite », notée `normal` (`source: guess`) ; le modèle ne
-  connaît que `normal` et `high`.
-- `Couper du bois/des feuilles` et `Excaver des pierres/silex` demandent aussi une aptitude
-  (Bûcheronnage, Excavation) : non modélisé.
+- `Ramasser des galets` : quantité « Petite » notée `small` (`source: wiki`).
+- `Couper du bois/des feuilles` et `Excaver des pierres/silex` (quantité haute) : le jeu
+  multiplie le tirage par 1 + 0,0667 × Bûcheronnage ou Excavation (config, `guess`).
+- `Chasser` et `Chasser un animal marin` (Chasse.wiki, icônes de Terrains.wiki) : `kind: hunt`
+  et `hunt_marine`, 5 d'énergie comme toute action (Actions.wiki). Actions.wiki n'a pas de
+  tableau pour elles : l'extracteur les ajoute. L'arme d'hast ou de jet exigée pour la chasse
+  marine (Chasse.wiki, forum:46409) est vérifiée par le jeu (`weapon_type` hast ou distance),
+  pas par `requires`.
 - Ignorées : pièges, pêche (Pêcher, poissons d'élevage), artefacts, plantes et minéraux
   (le modèle n'a qu'une ressource par action), ramassage avec castor, Manger de la neige.
 
@@ -148,9 +169,52 @@ Scabieuse succise, Silex, Tissu. 78 icônes d'objets restent non archivées (jou
   - Divergences gardées telles quelles (Coût de fabrication l'emporte) : `masse` 55 bois
     (fiche : 5), `amidon` lot de 2 (fiche : lot de 5).
   - `fer_de_hache` : fiche Livre de métallurgie 4, Livres.wiki 5 ; la fiche est gardée.
-- Recettes ignorées faute d'ingrédient modélisé (artefacts : poste à soudure, fil et aiguille,
-  loupe, scalpel, fusée de détresse, boîte d'asticots, lingette parfumée, boîte à pharmacie) :
-  voir `extract-log.md`.
+- Recettes ignorées faute d'ingrédient modélisé (artefacts : fil et aiguille, loupe, fusée de
+  détresse, boîte d'asticots, boîte à pharmacie) : voir `extract-log.md`. Depuis que les
+  artefacts utilisables sont des objets, les recettes qui demandent un poste à soudure (abris,
+  murs, parapets, barrières et douche en tôle renforcée/blindée, alambics, chaîne), un scalpel
+  (outils de poterie en os) ou une lingette parfumée (insectes gluants) sont extraites.
+- Statistiques (Armes, Boucliers, Vêtements, `source: wiki`) : `attack`, `defense`, `hunt` lus
+  dans « Attaque : +7 / Défense : -2 / Chasse : +1 ». `two_handed` pour les sections « Armes à
+  deux mains » et « Armes à munition » (le wiki : arme et munitions occupent arme + bouclier).
+  `ammo` = liste des munitions de la colonne « Munitions », dans l'ordre du wiki (ordre de
+  préférence) : la fronde et la fronde de chasse utilisent le **silex** d'après Armes.wiki (le
+  forum:10888 dit « pierres » pour la fronde) ; les arcs, flèches, flèches doum-doum et flèches
+  des anciens. `weapon_type` d'après « Type : arme … » : `hast`, `distance` (« arme à
+  distance » et « arme de jet », boomerangs) ou `corps_a_corps` ; vide pour les gants armés et
+  les pièces de costume (pas de type sur le wiki).
+- Outils de pêche (Bidouilles de pêche) : `fish` lu dans « +5 Pêche », et « Durée : 15 Actions
+  Pêche » devient la solidité (`durability`).
+- Objets utilisables (`use`) :
+  - nouvelle catégorie `artefact` ; pages Artefacts de caractéristiques, de santé et de
+    ressource. Seuls les artefacts dont l'effet est modélisé sont gardés (jauges, maladies,
+    sortie du coma, bonus de ramassage temporaire) ; les autres (dons immédiats de ressources,
+    bonus par action, boîtes, loupe, castor…) sont listés dans `extract-log.md` ;
+  - jauges « Énergie : +30% » (sachet de thé, graines de guarana +50, barre de céréales Faim
+    +30 — valeur du wiki, pas un guess —, café chaud +100 sur santé, faim, soif, hygiène…) ;
+  - maladies : « Soigne la [[Maladies#…]] » donne `cures` sans `reduce_disease_hours`
+    (guérison complète : tube d'aspirine = fièvre + infection, vaccin, sirop, sachet de riz) ;
+    « moins 10 heures de Fièvre » (Bidouilles de santé) et « Poison léger : -2 heures » donnent
+    `cures` + `reduce_disease_hours` ;
+  - « Pour sortir du coma » : `leave_coma` (pet de lapin) ;
+  - bonus de ramassage « +10% Ramassage : Bois », « Ramassage Feuille : +30% » ou « x2
+    Ramassage : … » (+100 %) avec « Durée : 5 jours » → `gather` + `duration_hours` (machette
+    à bois +10 % de bois pendant 120 h). Les bidouilles d'outillage qui ont cet effet
+    (machettes, marteau, masse, râteau, détecteurs…) l'ont aussi.
+  - Les équipements du campement (douche, récupérateur) ne sont pas « utilisables » : leur
+    « Hygiène : +5% » est le gain de l'action du campement.
+- Équipement du campement : `level` et `grants`.
+  - `level` (1 à 7) vient de la section « ===Niveau N=== » pour l'équipement de base, et de la
+    ligne « ''Niveau N'' » de la description pour les installations (jardin 1, jardin
+    botanique 2, potager 3, bassins, protège-feu…). Chaque niveau est un objet distinct sur le
+    wiki (douche, douche fermée, douche en pierre…), d'où ce champ plutôt qu'un suffixe d'id.
+  - `grants` est l'action de la colonne « Nouvelle Action » (icône ou nom en italique,
+    rapproché des actions extraites : « Boir de l'eau.gif » → `boire_de_l_eau`). Les 7 douches
+    donnent `prendre_une_douche`, les 7 récupérateurs `boire_de_l_eau`, jardin / jardin
+    botanique / potager `recolter_son_champ`, le hamac `faire_une_sieste`. Les actions non
+    extraites (poissons d'élevage, prière, petit dino, guarana) sont retirées et journalisées.
+  - Le jeu accepte n'importe quel objet possédé qui `grants` l'action à la place de `requires`,
+    et prend le plus haut `level` possédé (un objet sans niveau compte pour 1).
 - Conditions non modélisées (aptitude requise, équipement requis, niveaux d'équipement du
   campement à enchaîner) : listées dans `extract-log.md`.
 - `glaive_de_legionaire` (Armes, faute de frappe du wiki) et `glaive_de_legionnaire`
@@ -164,11 +228,69 @@ Scabieuse succise, Silex, Tissu. 78 icônes d'objets restent non archivées (jou
 
 ## Aptitudes
 
-Maximum 30 (« Une aptitude s'améliore jusqu'à 30 fois »). Le modèle n'accepte qu'un prérequis :
-le premier listé est gardé, les autres sont dans `extract-log.md`. Les aptitudes des Anciens
-(niveau 100 + Journal des Anciens) sont ignorées.
+Maximum 30 (« Une aptitude s'améliore jusqu'à 30 fois »). `requires` liste **tous** les
+prérequis de « Se débloque avec » (14 aptitudes ; ils concordent avec forum:42408) : il faut
+les remplir tous. Les aptitudes des Anciens (niveau 100 + Journal des Anciens) sont ignorées.
+
+## Animaux
+
+`animals.yaml` : les 47 fiches d'Animaux.wiki (`Modèle:Ficheanimal`, 36 terrestres, et
+`Ficheanimal marin`, 11 marins → `marine: true`), `source: wiki`. `level` = « niveau » de la
+fiche (le texte de la page dit qu'un Grizzly n'apparaît pas avant le niveau 30, sa fiche dit 50 :
+la fiche est gardée). Attaque et vie min/max, butin fixe (`loot`, ressources ou objets) ; les
+« Point d'aventure » du butin vont dans `ap` (0 si la fiche n'en donne pas, comme l'Araignée
+Matoutou d'après Points d'aventure.wiki). L'image est `<Nom>.gif` (Modèle:Ficheanimal).
+Le Moustique tigre n'a aucun butin. Les bonus d'évènement des notes (« +1 Graisse animale
+durant des évènements ») ne sont pas modélisés, ni les lieux de chasse et d'appât ni l'appât
+de chaque fiche (`chasselieu*`, `appat`, `appatlieu*`) : ils sont recopiés dans
+`extract-log.md` (« Animaux : lieux et appâts non modélisés ») pour les appâts à venir. Les `animals` des terrains renvoient à ces ids
+(validé) ; aucun animal de terrain n'est sans fiche.
+
+## Maladies
+
+`diseases.yaml` : les 12 lignes du tableau de Maladies.wiki (effet par heure, durée, remèdes =
+objets dont l'icône est dans la colonne Remède). Gravité (`severity`, 1 à 4) : seules la
+diarrhée (1) et la tuberculose (4) sont sourcées (forum:46409, `source: wiki`) ; les autres
+suivent la recommandation de la recherche §4 et sont `source: guess` : rhume et abcès 1 ;
+fièvre, angine, infection 2 ; bronchite, asthme 3 ; grippe 4 ; poison léger 1 et poison
+virulent 3 (non classés par la recherche). L'effet du poison léger (« ??? » sur le wiki) est
+deviné à −2 % de santé par heure. Les liens de remède du rhume pointent vers les ancres
+« Anti fièvre » (copier-coller du wiki) : le nom du fichier (`Anti rhume …`) fait foi.
+
+## Pièges et pêche
+
+- Actions de pose et de relève (`trap_place`, `trap_collect`) lues dans la section « Pièges »
+  d'Actions.wiki : la ressource de chaque table (viande, poisson, coquillage) devient `yields`,
+  les icônes de la ligne « Nécessite » deviennent `items` (tous les pièges acceptés, pas seulement
+  le premier). Les ids suivent Terrains.wiki (`poser_un_piege` = « Poser un piège.gif » pour les
+  collets) ; noms et icônes suivent Actions.wiki et les images archivées (table `trapFamilies`
+  de `internal/extract/traps.go`). Pose et relève : `energy: 0` (Actions.wiki) ; le Grimoire
+  (forum:41550) dit 5 % pour la pose : réglable par `traps.place_energy` (défaut 0).
+- Fosse à ours : ni icône ni table propre ; actions `creuser_votre_fosse_a_ours` /
+  `verifier_le_contenu_de_votre_fosse_a_ours` (nom de Comment aider le wiki : « Vérifier le
+  contenu de votre fosse à ours »), sans image.
+- Terrains : les lignes « Autre(s) : » de Terrains.wiki ajoutent la fosse (9 terrains, dont la
+  Ruine « Creuser / Vérifier le contenu de votre fosse »), le panier (Rocher pourpre) et le piège
+  à loup (Cimetière).
+- `trap_uses` (objets de Pièges.wiki) = « Relevabe N fois » : collet 10, collet tranchant 15,
+  piège à loup 30, acéré 50, fosse 50, petit filet 30, grand filet 50, panier de crabes 25,
+  panier à huîtres 50.
+- `pecher` : `kind: fish`, `items` = canne à pêche, lancé de pêche, harpon, lance de pêche étrange
+  (colonne « Nécessite ») ; réussite et quantité tirées par le jeu (`fishing` dans la config,
+  `source: guess`).
 
 ## Non modélisé (plan 2 et suivants)
 
-Animaux et chasse, appâts, pièges, pêche, maladies, artefacts, quêtes et objets de quête,
-ruines, amis, météo, l'île de Nowel.
+Maladies en jeu et objets utilisables (données prêtes, logique
+dans les tâches suivantes du plan 2), appâts, pêche en bassin, artefacts sans effet modélisé,
+artefacts de chasse, quêtes et objets de quête, ruines, amis, météo, l'île de Nowel.
+
+## Images d'objets
+
+- Beaucoup d'objets du wiki pointent vers un fichier numéroté (`93666884.gif` pour l'Arc de
+  chasse) qui n'a pas été archivé, alors que l'icône nommée d'après l'objet l'est
+  (`Arc_de_chasse.gif`). L'extracteur garde l'image si elle est archivée, sinon prend
+  `<Nom>.gif|.png|.jpg` (nom exact, espaces en `_`), sinon une table de noms proches
+  (`itemImageFix` de `internal/extract/images.go` : livres d'arme, gant gauche en maille,
+  livre de poterie). 88 objets corrigés ; restent sans image `fouet_en_ivoire` et
+  `petit_moulin_a_eau_rudimentaire` (section « Images manquantes » de `extract-log.md`).

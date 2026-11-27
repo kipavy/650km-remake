@@ -1,6 +1,9 @@
 package game
 
 import (
+	"fmt"
+	"sort"
+	"strings"
 	"time"
 
 	"km650/internal/config"
@@ -25,14 +28,24 @@ func findLevel(c *content.Content, n int) (content.Level, bool) {
 	return content.Level{}, false
 }
 
-// Progress reports the objectives of the current level, in data order.
+// levelObjectives returns the objectives of the current level: from the data, or generated and stored in s.
+func levelObjectives(s *State, c *content.Content) ([]content.Objective, bool) {
+	if lvl, ok := findLevel(c, s.Level); ok {
+		return lvl.Objectives, true
+	}
+	ensureObjectives(s, c)
+	return s.Objectives, s.ObjectivesLevel == s.Level && len(s.Objectives) > 0
+}
+
+// Progress reports the objectives of the current level, in data (or generation) order. Beyond the
+// data it stores the generated objectives in s when they are missing.
 func Progress(s *State, c *content.Content) []ObjectiveProgress {
-	lvl, ok := findLevel(c, s.Level)
+	objs, ok := levelObjectives(s, c)
 	if !ok {
 		return nil
 	}
-	out := make([]ObjectiveProgress, 0, len(lvl.Objectives))
-	for _, o := range lvl.Objectives {
+	out := make([]ObjectiveProgress, 0, len(objs))
+	for _, o := range objs {
 		have, need := 0, max(o.Count, 1)
 		switch o.Kind {
 		case "own_camp":
@@ -41,9 +54,15 @@ func Progress(s *State, c *content.Content) []ObjectiveProgress {
 			}
 		case "own_item", "own_resource":
 			have = s.Inventory[o.Target]
+		case "kill":
+			have = s.Kills[o.Target]
+		case "ap":
+			have = s.AP
+		case "vital":
+			have = s.Vitals[content.Vital(o.Target)]
 		case "equipped":
 			for _, id := range s.Equipped {
-				if id == o.Target {
+				if id == o.Target && s.Inventory[id] > 0 {
 					have = 1
 					break
 				}
@@ -55,7 +74,7 @@ func Progress(s *State, c *content.Content) []ObjectiveProgress {
 }
 
 // LevelUp advances the clocks and passes to the next level when every objective is done and the
-// next level exists. A refusal leaves s untouched.
+// next level exists (from the data or generated, drawn on entry). Resources are kept (guess, §6). A refusal leaves s untouched.
 func LevelUp(s *State, c *content.Content, cfg config.Config, now time.Time) error {
 	return commit(s, c, cfg, now, func(s *State) error { return levelUp(s, c) })
 }
@@ -65,7 +84,7 @@ func levelUp(s *State, c *content.Content) error {
 	if ps == nil {
 		return refuse("Niveau suivant indisponible.")
 	}
-	if _, ok := findLevel(c, s.Level+1); !ok {
+	if !HasLevel(c, s.Level+1) {
 		return refuse("Niveau suivant indisponible.")
 	}
 	for _, p := range ps {
@@ -75,6 +94,7 @@ func levelUp(s *State, c *content.Content) error {
 	}
 	s.Level++
 	s.AptitudePoints += AptitudePointsPerLevel
+	ensureObjectives(s, c)
 	return nil
 }
 
@@ -94,8 +114,15 @@ func allocate(s *State, c *content.Content, apt string, pts int) error {
 		return refuse("Vous n'avez pas assez de points d'aptitude.")
 	case s.Aptitudes[apt]+pts > a.Max:
 		return refuse("Cette aptitude ne peut pas dépasser %d.", a.Max)
-	case a.RequiresAptitude != "" && s.Aptitudes[a.RequiresAptitude] < a.RequiresPoints:
-		return refuse("Prérequis manquant : %d points en %s.", a.RequiresPoints, aptitudeName(c, a.RequiresAptitude))
+	}
+	var missing []string
+	for _, p := range Prerequisites(c, apt) {
+		if s.Aptitudes[p.ID] < p.Points {
+			missing = append(missing, p.String())
+		}
+	}
+	if len(missing) > 0 {
+		return refuse("Prérequis manquant : %s.", strings.Join(missing, ", "))
 	}
 	if s.Aptitudes == nil {
 		s.Aptitudes = map[string]int{}
@@ -110,4 +137,27 @@ func aptitudeName(c *content.Content, id string) string {
 		return a.Name
 	}
 	return id
+}
+
+// Prereq is one prerequisite of an aptitude: Points in aptitude ID.
+type Prereq struct {
+	ID, Name string
+	Points   int
+}
+
+func (p Prereq) String() string { return fmt.Sprintf("%d points en %s", p.Points, p.Name) }
+
+// Prerequisites lists every prerequisite of apt, sorted by name; all are required.
+func Prerequisites(c *content.Content, apt string) []Prereq {
+	var out []Prereq
+	for id, pts := range c.Aptitudes[apt].Requires {
+		out = append(out, Prereq{ID: id, Name: aptitudeName(c, id), Points: pts})
+	}
+	sort.Slice(out, func(i, j int) bool {
+		if out[i].Name != out[j].Name {
+			return out[i].Name < out[j].Name
+		}
+		return out[i].ID < out[j].ID
+	})
+	return out
 }

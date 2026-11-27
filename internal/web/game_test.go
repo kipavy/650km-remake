@@ -27,6 +27,7 @@ func (e *testEnv) player(t *testing.T) *http.Cookie {
 	if rec := e.do(t, "GET", "/jeu/jouer.html", nil, c); rec.Code != http.StatusOK {
 		t.Fatalf("first visit: status %d", rec.Code)
 	}
+	e.setState(t, func(s *game.State) { s.Inventory = map[string]int{} }) // tests start without the starting gifts
 	return c
 }
 
@@ -191,12 +192,18 @@ func TestActionMoveRedirects(t *testing.T) {
 	}
 }
 
+// maxRNG draws the top of every Intn range and never triggers a probability (disease, book, encounter).
+type maxRNG struct{}
+
+func (maxRNG) Intn(n int) int   { return n - 1 }
+func (maxRNG) Float64() float64 { return 0.999 }
+
 func TestActionGather(t *testing.T) {
-	e := newEnv(t, "../../assets")
+	e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, nil, WithRNG(maxRNG{}))
 	c := e.player(t)
 	f := e.post(t, c, url.Values{"_csrf": {e.csrf(t, c)}, "action": {"ramasser_des_feuilles"}})
 	s := e.state(t)
-	if s.Vitals[content.Energie] != 95 || s.Inventory["feuille"] < 2 {
+	if s.Vitals[content.Energie] != 95 || s.Inventory["feuille"] != 10 {
 		t.Errorf("energy %d, inventory %v", s.Vitals[content.Energie], s.Inventory)
 	}
 	body := e.do(t, "GET", "/jeu/jouer.html", nil, c, f).Body.String()
@@ -409,6 +416,7 @@ func TestEquippedItemReplacesSilhouette(t *testing.T) {
 	uid, _ := e.st.Authenticate("Robinson", "vendredi")
 	if err := e.st.WithPlayer(uid, func(s *game.State) error {
 		s.Equipped["pieds"] = "ficelle"
+		s.Inventory["ficelle"] = max(s.Inventory["ficelle"], 1) // unowned items leave their slot
 		return nil
 	}); err != nil {
 		t.Fatal(err)
@@ -457,5 +465,39 @@ func TestLoadRepairsPosition(t *testing.T) {
 	}
 	if p := e.state(t).Pos; p.Island == "disparue" {
 		t.Errorf("pos %+v", p)
+	}
+}
+
+func TestDiseaseShownInMaladieArea(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	until := time.Date(2026, 11, 22, 7, 10, 0, 0, time.UTC) // 08h10 in Paris
+	e.setState(t, func(s *game.State) {
+		s.Disease = &game.ActiveDisease{ID: "diarrhee", Until: until}
+		s.LastHour = e.clock.UTC().Truncate(time.Hour)
+	})
+	body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String()
+	i := strings.Index(body, `<div id="maladie"`)
+	if i < 0 {
+		t.Fatal("no #maladie area")
+	}
+	want := "Vous êtes malade : Diarrhée (−0,5 % Santé, −5 % Soif par heure) jusqu'au 22/11 à 08h10."
+	if !strings.Contains(body[i:], want) {
+		t.Errorf("disease text missing: %s", body[i:min(len(body), i+400)])
+	}
+	e.setState(t, func(s *game.State) { s.Disease = nil })
+	if body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String(); strings.Contains(body, `id="maladie"`) {
+		t.Error("#maladie shown while healthy")
+	}
+}
+
+func TestPostRepairsBeforeMutation(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	tok := e.csrf(t, c) // the GET repairs, so break the state after it
+	e.setState(t, func(s *game.State) { s.Pos = game.Pos{Island: "disparue", Row: 3, Col: 3} })
+	e.post(t, c, url.Values{"_csrf": {tok}, "action": {"se_deplacer"}, "dir": {"se"}})
+	if p := e.state(t).Pos; p.Island == "disparue" || p.Row != 2 || p.Col != 2 {
+		t.Errorf("pos %+v, want the start then one move south-east", p)
 	}
 }

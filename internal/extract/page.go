@@ -17,6 +17,7 @@ var (
 	itemNameRe   = regexp.MustCompile(`(?s)<h[34]>(.*?)</h[34]>`)
 	durabilityRe = regexp.MustCompile(`Solidit[ée]\s*:\s*(\d+)`)
 	lotRe        = regexp.MustCompile(`Lot de (\d+)`)
+	trapUsesRe   = regexp.MustCompile(`Relevab\w*\s+(\d+)\s+fois`) // Pièges.wiki: "Relevabe 10 fois" (sic)
 	bookLinkRe   = regexp.MustCompile(`\[\[Livres#[^|\]]*\|([^\]]+)\]\]`)
 	bookTextRe   = regexp.MustCompile(`(?i)\b((?:livres?|manuels?|livret|journal)\b[^\n<\[\]|]*?\d+)`)
 	// a quantity directly followed by a file link or an {{objet|...}} template

@@ -35,6 +35,31 @@
         <div class="spacer-10h"></div>
         <div class="spacer-10h"></div>
 
+        <div class="objet-debuter">
+            <h2>Quel objet voulez vous pour débuter ?</h2>
+            <div class="souligne" style="width: 470px;"></div>
+            <div class="spacer-10h"></div>
+            <div class="sous-image-debuter">
+                3 tubes d'aspirine<br>
+                <img onMouseOver="affiche(&quot;&quot;,&quot;3 tubes d'aspirine (soigne les infections)&quot;)" onMouseOut="affiche(&quot;cache&quot;)" src="/media/7/data/objets/18/15981332.gif" alt="tube d'aspirine" title=""/> <br>
+                <input name="objet" type="radio" class="option" value="18"{{if eq .Objet "18"}} checked="checked"{{end}} />
+            </div>
+            <div class="sous-image-debuter">
+                Une machette à bois <br>
+                <img onMouseOver="affiche(&quot;&quot;,&quot;Machette à bois (pour couper plus de bois durant 5 jours)&quot;)" onMouseOut="affiche(&quot;cache&quot;)" src="/media/7/data/objets/19/11054536.gif" alt="machette à bois" title="" /><br>
+                <input name="objet" type="radio" class="option" value="19"{{if eq .Objet "19"}} checked="checked"{{end}} />
+            </div>
+            <div class="sous-image-debuter">
+                3 barres de céréales<br/>
+                <img onMouseOver="affiche(&quot;&quot;,&quot;3 barres de céréales (pour se nourrir en cas de besoin)&quot;)" onMouseOut="affiche(&quot;cache&quot;)" src="/media/7/data/objets/20/41028877.gif" alt="barre de céréales" title="" /><br/>
+                <input name="objet" type="radio" class="option" value="20"{{if eq .Objet "20"}} checked="checked"{{end}} />
+            </div>
+        </div>
+        <div class="spacer-10h"></div>
+        <div class="spacer-10h"></div>
+        <div class="spacer-10h"></div>
+        <div class="spacer-10h"></div>
+
         <h2>Finalisation</h2>
         <div class="souligne"></div>
         <div class="spacer-10h"></div>
@@ -43,6 +68,12 @@
                 <td>
                     <input type="checkbox" class="option" value="reglement" name="reglementChk"/>
                     J'accepte les <a href="/public/reglement.html" target="_blank">conditions d'utilisation</a> et la <a href="/public/confidentialite.html" target="_blank">politique de confidentialité</a>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="/media/7/images/ok.png" alt="ok" onMouseOver="afficheAvecImage(&quot;&quot;,&quot;<img alt='Sachet de thé' src='/wiki-img/Sachet_de_th%C3%A9.gif'/>&quot;)" onMouseOut="afficheAvecImage(&quot;cache&quot;)"/>
+                    50 sachets de thé offerts <i> (permet de jouer plus) </i>
                 </td>
             </tr>
             <tr>

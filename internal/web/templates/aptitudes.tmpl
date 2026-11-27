@@ -2,11 +2,12 @@
 {{template "flash" .Flash}}
 <div id="aptitudes">
     <fieldset>
-        <legend>Niveau {{.Level}}</legend>
+        <legend>Niveau {{.Level}}{{if .Generated}} *{{end}}</legend>
         {{if .Objectives}}<ul>
             {{range .Objectives}}<li class="{{if .Done}}objectif-atteint{{else}}objectif-non-atteint{{end}}">{{if .Done}}&#10003; {{end}}{{.Text}} : {{.Have}} / {{.Need}}</li>
             {{end}}
         </ul>{{else}}<p>Aucun objectif.</p>{{end}}
+        {{if .Generated}}<p><small>* Objectifs générés (estimation) en attendant le relevé de ce niveau dans le jeu d&#39;origine.</small></p>{{end}}
         <form action="/jeu/niveau.html" method="post">
             <input type="hidden" name="_csrf" value="{{.CSRF}}" />
             <input type="submit" id="niveau-suivant"{{if not .CanLevelUp}} disabled{{end}} class="submit" value="Passer au niveau suivant" />

@@ -40,6 +40,8 @@ func run(wiki, out string) error {
 		"recipes.yaml":   b.Recipes,
 		"levels.yaml":    b.Levels,
 		"aptitudes.yaml": b.Aptitudes,
+		"animals.yaml":   b.Animals,
+		"diseases.yaml":  b.Diseases,
 	}
 	for name, v := range files {
 		if err := write(filepath.Join(out, name), v); err != nil {
@@ -57,8 +59,8 @@ func run(wiki, out string) error {
 	if _, err := content.Load(out); err != nil {
 		return fmt.Errorf("generated data does not load: %w", err)
 	}
-	fmt.Printf("resources %d, terrains %d, islands %d, actions %d, items %d, recipes %d, levels %d, aptitudes %d\n",
-		len(b.Resources), len(b.Terrains), len(b.Islands), len(b.Actions), len(b.Items), len(b.Recipes), len(b.Levels), len(b.Aptitudes))
+	fmt.Printf("resources %d, terrains %d, islands %d, actions %d, items %d, recipes %d, levels %d, aptitudes %d, animals %d, diseases %d\n",
+		len(b.Resources), len(b.Terrains), len(b.Islands), len(b.Actions), len(b.Items), len(b.Recipes), len(b.Levels), len(b.Aptitudes), len(b.Animals), len(b.Diseases))
 	return nil
 }
 

@@ -12,6 +12,7 @@ import (
 
 	"km650/internal/config"
 	"km650/internal/content"
+	"km650/internal/game"
 	"km650/internal/store"
 )
 
@@ -25,9 +26,20 @@ type server struct {
 	rng     *lockedRNG
 }
 
+// Option adjusts the server built by New.
+type Option func(*server)
+
+// WithRNG replaces the random generator of the game rules (tests force draws with it).
+func WithRNG(r game.RNG) Option {
+	return func(s *server) { s.rng = &lockedRNG{r: r} }
+}
+
 // New builds the HTTP handler. now drives every time-dependent output.
-func New(cfg config.Config, c *content.Content, st *store.Store, now func() time.Time) http.Handler {
+func New(cfg config.Config, c *content.Content, st *store.Store, now func() time.Time, opts ...Option) http.Handler {
 	s := &server{cfg: cfg, content: c, st: st, now: now, mux: http.NewServeMux(), pages: loadTemplates(), rng: newLockedRNG()}
+	for _, o := range opts {
+		o(s)
+	}
 	s.routes()
 	return s
 }

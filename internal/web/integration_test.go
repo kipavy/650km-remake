@@ -62,6 +62,9 @@ func TestRealDataLevel1(t *testing.T) {
 	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), `value="installer_son_campement"`) {
 		t.Error("camp install not offered on the start cell")
 	}
+	if want := "Nécessite 20 points en Bivouac, 20 points en Chasse, 10 points en Maîtrise de la terre, 10 points en Scout"; !strings.Contains(e.get(t, ck, "/jeu/aptitudes.html"), want) {
+		t.Errorf("aptitudes page lacks %q", want)
+	}
 	s := e.state(t)
 	tr, _ := game.TerrainAt(c, s.Pos)
 	if !c.Islands[s.Pos.Island].Start || tr.ID != "plage" || !tr.CampAllowed {

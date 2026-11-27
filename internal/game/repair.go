@@ -31,6 +31,12 @@ func TakeLog(s *State) []string {
 // Repair fixes states the current content cannot play: a position outside any island goes back to
 // the camp or the start, and a camp installed before the hamac rule gets its hamac.
 func Repair(s *State, c *content.Content) {
+	if s.Disease != nil {
+		if _, ok := c.Diseases[s.Disease.ID]; !ok {
+			log.Printf("repair: unknown disease %q dropped", s.Disease.ID)
+			s.Disease = nil
+		}
+	}
 	if len(s.Log) > LogCap { // saves from before the cap
 		drop := len(s.Log) - LogCap
 		s.Log = append([]string(nil), s.Log[drop:]...)
@@ -56,6 +62,17 @@ func Repair(s *State, c *content.Content) {
 			appendLog(s, repairLog)
 		}
 	}
+	repairWear(s, c)
+	repairTraps(s, c)
+	// saves from before the dolphin and the book cells
+	discoverIsland(s, s.Start.Island)
+	for island := range s.Visited {
+		if _, ok := c.Islands[island]; ok {
+			discoverIsland(s, island)
+		}
+	}
+	assignBookCells(s, c)
+	ensureObjectives(s, c)
 	if _, ok := c.Items[NapItem]; ok && s.Camp != nil && s.Inventory[NapItem] <= 0 {
 		if s.Inventory == nil {
 			s.Inventory = map[string]int{}
@@ -75,4 +92,25 @@ func (s *State) fallbacks(c *content.Content) []Pos {
 		out = append(out, Pos{Island: island, Row: row, Col: col})
 	}
 	return out
+}
+
+// repairWear migrates wear saved per slot to the id equipped in that slot, keeps id-keyed
+// entries and drops the rest, then the wear of items no longer owned.
+func repairWear(s *State, c *content.Content) {
+	if len(s.Wear) == 0 {
+		pruneWear(s)
+		return
+	}
+	out := map[string]int{}
+	for k, v := range s.Wear {
+		if _, ok := c.Items[k]; ok {
+			out[k] = v
+		} else if id, ok := s.Equipped[k]; ok {
+			if _, known := c.Items[id]; known {
+				out[id] = v
+			}
+		}
+	}
+	s.Wear = out
+	pruneWear(s)
 }

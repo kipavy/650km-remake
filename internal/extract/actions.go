@@ -20,10 +20,9 @@ var (
 	fileLinkRe   = regexp.MustCompile(`\[\[(?:Image|Fichier|File):[^\]]*\]\]`)
 	templateRe   = regexp.MustCompile(`\{\{[^{}]*\}\}`)
 	vitalRangeRe = regexp.MustCompile(`\+(\d+)%\s*à\s*\+(\d+)%`)
-	quantities   = map[string]string{"normale": "normal", "haute": "high", "petite": "normal", "change": "normal"}
-	// fishing proper (tools, fish farm) is not modelled yet
+	quantities   = map[string]string{"normale": "normal", "haute": "high", "petite": "small", "change": "normal"}
+	// actions not modelled yet (fish farm, artefacts, Nowel)
 	skippedActions = map[string]string{
-		"pecher":                          "pêche (canne, lancé, harpon) non modélisée",
 		"pecher_des_poissons_d_elevage":   "pêche en bassin de pisciculture non modélisée",
 		"ramasser_du_bois_avec_un_castor": "nécessite un artefact (Castor aux longues dents), artefacts non modélisés",
 		"manger_de_la_neige":              "action de l'île Nowel, non générée",
@@ -31,7 +30,7 @@ var (
 )
 
 // Actions extracts the gathering and vital-care actions of Actions.wiki plus
-// moving, installing the camp and napping (Campement.wiki).
+// moving, installing the camp, napping (Campement.wiki) and hunting (Chasse.wiki).
 func Actions(dir string) ([]content.Action, error) {
 	return actions(dir, nil)
 }
@@ -53,12 +52,17 @@ func actions(dir string, log *Log) ([]content.Action, error) {
 		{ID: "se_deplacer", Name: "Se déplacer", Image: "SeDeplacer.jpg", Kind: "move", Energy: moveEnergy, Source: "wiki"},
 		{ID: "installer_son_campement", Name: "Installer son campement", Image: "Installer_son_campement.gif", Kind: "camp_install", Energy: 0, Source: "wiki"},
 		{ID: "faire_une_sieste", Name: "Faire une sieste", Image: "Faire_une_sieste.gif", Kind: "nap", Energy: 0, CampOnly: true, Requires: "hamac", Source: "wiki"},
+		// Chasse.wiki; the marine hunt needs a hast or throwing weapon (checked by the game).
+		{ID: "chasser", Name: "Chasser", Image: "Chasser.gif", Kind: "hunt", Energy: actionEnergy, Source: "wiki"},
+		{ID: "chasser_un_animal_marin", Name: "Chasser un animal marin", Image: "Chasser_un_animal_marin.gif", Kind: "hunt_marine", Energy: actionEnergy, Source: "wiki"},
 	}
 	for _, s := range sections(src) {
 		switch s.Title {
 		case "Ramassage", "Caractéristiques vitales":
 		case "Pièges":
-			log.Add("Non modélisé", "Actions.wiki « Pièges » : pièges (collets, filets, paniers, fosse) ignorés")
+			for _, table := range wikitext.Tables(s.Body) {
+				out = append(out, trapTable(table, isResource, log)...)
+			}
 			continue
 		default:
 			continue
@@ -105,18 +109,27 @@ func actionTable(table [][]string, isResource map[string]bool, log *Log) []conte
 			}
 			if m := vitalRangeRe.FindStringSubmatch(qty); m != nil {
 				a.Min, a.Max = atoi(m[1]), atoi(m[2])
+			} else if g, ok := drinkGuess[a.ID]; ok {
+				a.Min, a.Max, a.Source = g[0], g[1], "guess"
+				log.Add("Valeurs devinées", "%s : gain %s %d à %d (guess, recherche « Écarts »), absent du wiki", a.ID, a.Vital, g[0], g[1])
 			} else {
 				a.Min, a.Max, a.Source = guessMin, guessMax, "guess"
 				log.Add("Valeurs devinées", "%s : gain %s %d à %d (guess), absent du wiki", a.ID, a.Vital, guessMin, guessMax)
 			}
+		case a.ID == fishAction:
+			// Rod fishing: success and amount are drawn by the game (research §3, guess).
+			a.Kind, a.Yields, a.Source = "fish", subject, "guess"
+			log.Add("Valeurs devinées", "%s : réussite et quantité de pêche tirées par le jeu (guess, recherche §3)", a.ID)
+			for _, ref := range fileLinkRe.FindAllString(req, -1) {
+				a.Items = append(a.Items, ID(refNames(ref)[0]))
+			}
+			out = append(out, a)
+			continue
 		case isResource[subject]:
 			a.Kind, a.Yields = "gather", subject
 			q := ID(wikitext.PlainText(qty))
 			a.Quantity = quantities[q]
 			switch q {
-			case "petite":
-				a.Source = "guess"
-				log.Add("Valeurs devinées", "%s : quantité « Petite » notée normal (guess ; le modèle ne connaît que normal et high)", a.ID)
 			case "change":
 				a.Source = "guess"
 				log.Add("Valeurs devinées", "%s : quantité « Change » notée normal (guess)", a.ID)
@@ -138,13 +151,56 @@ func actionTable(table [][]string, isResource map[string]bool, log *Log) []conte
 			a.CampOnly, a.Source = true, "guess"
 			log.Add("Valeurs devinées", "recolter_son_champ : camp_only déduit du jardin requis (guess)")
 		}
-		if strings.Contains(notes, "Risque de maladie") {
-			log.Add("Non modélisé", "%s : « Risque de maladie » ignoré (maladies au plan 2)", a.ID)
+		if why, ok := noDisease[a.ID]; ok {
+			log.Add("Corrections", "%s : pas de risque de maladie malgré la note du wiki — %s", a.ID, why)
+		} else if strings.Contains(notes, "Risque de maladie") || extraDisease[a.ID] != "" {
+			a.Disease, a.Source = diseaseChance, "guess"
+			log.Add("Valeurs devinées", "%s : risque de maladie de base %v (guess, recherche §4)", a.ID, diseaseChance)
+		}
+		if campDaily[a.ID] {
+			// Camp actions are free (Actions.wiki, Campement.wiki, forum:46409).
+			a.OncePerDay, a.Energy = true, 0
+			if a.Vital != "" {
+				a.GainPerLevel = campGainPerLevel
+			}
 		}
 		out = append(out, a)
 	}
 	return out
 }
+
+// drinkGuess differentiates the terrain drinks the wiki gives no amount for:
+// the spring quenches "beaucoup plus que partout ailleurs" (forum:10888) and sea
+// water less (forum:46409). Amounts are a guess.
+var drinkGuess = map[string][2]int{
+	"boire_de_l_eau_salee":     {2, 8},
+	"boire_de_l_eau_fraiche":   {5, 15},
+	"boire_de_l_eau_de_source": {10, 30},
+}
+
+// diseaseChance is the base chance of catching a disease on a risky action
+// (guess, docs/research/2026-11-27-mecaniques.md §4).
+const diseaseChance = 0.05
+
+// fishAction is the rod fishing action (canne, lancé, harpon, lance étrange).
+const fishAction = "pecher"
+
+// campGainPerLevel: each level of a camp shower or water collector gives +5 %
+// (Équipement du campement.wiki, forum:41602).
+const campGainPerLevel = 5
+
+// extraDisease lists risky actions that Actions.wiki does not flag.
+var extraDisease = map[string]string{
+	"recolter_des_champignons": "Maladies.wiki : « Ramasser des champignons » est une des principales causes",
+}
+
+// noDisease lists actions flagged risky by Actions.wiki that the research keeps safe.
+var noDisease = map[string]string{
+	"boire_de_l_eau_salee": "le Grimoire (forum:46409) n'en signale pas, recherche §4 : eau salée 0",
+}
+
+// campDaily lists the camp actions usable once per day (forum:41602).
+var campDaily = map[string]bool{"boire_de_l_eau": true, "prendre_une_douche": true, "recolter_son_champ": true}
 
 func cellAt(row []string, i int) string {
 	if i < len(row) {

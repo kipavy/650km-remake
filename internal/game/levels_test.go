@@ -25,7 +25,10 @@ func levelContent() *content.Content {
 		},
 		Aptitudes: map[string]content.Aptitude{
 			"construction": {ID: "construction", Name: "Construction", Max: 30},
-			"architecture": {ID: "architecture", Max: 30, RequiresAptitude: "construction", RequiresPoints: 15},
+			"architecture": {ID: "architecture", Max: 30, Requires: map[string]int{"construction": 15}},
+			"bivouac":      {ID: "bivouac", Name: "Bivouac", Max: 30},
+			"scout":        {ID: "scout", Name: "Scout", Max: 30},
+			"logistique":   {ID: "logistique", Name: "Logistique", Max: 30, Requires: map[string]int{"bivouac": 30, "scout": 15}},
 		},
 	}
 }
@@ -60,14 +63,18 @@ func TestProgressEquippedAndNoData(t *testing.T) {
 	s := levelState()
 	s.Level = 2
 	s.Equipped["main"] = "hache"
+	s.Inventory["hache"] = 1
 	s.Inventory["ficelle"] = 1
 	ps := Progress(&s, c)
 	if !ps[0].Done || ps[0].Have != 1 || ps[1].Done || ps[1].Have != 1 {
 		t.Errorf("progress %v", ps)
 	}
 	s.Level = 9
-	if Progress(&s, c) != nil {
-		t.Error("expected nil for level without data")
+	if n := len(Progress(&s, c)); n < 2 || n > 6 {
+		t.Errorf("level beyond the data: %d generated objectives", n)
+	}
+	if Progress(&s, &content.Content{}) != nil {
+		t.Error("expected nil without level data")
 	}
 }
 
@@ -98,6 +105,7 @@ func TestLevelUpRefusedIncomplete(t *testing.T) {
 
 func TestLevelUpRefusedNoNextLevel(t *testing.T) {
 	c := levelContent()
+	c.Levels = c.Levels[:0:0]
 	s := levelState()
 	s.Level = 2
 	s.Equipped["main"] = "hache"
@@ -195,5 +203,26 @@ func TestLevelUpAndAllocateRefusedInComa(t *testing.T) {
 	}
 	if !reflect.DeepEqual(s, before) {
 		t.Error("state changed")
+	}
+}
+
+func TestAllocateEveryPrereqRequired(t *testing.T) {
+	c := levelContent()
+	s := levelState()
+	s.AptitudePoints = 5
+	s.Aptitudes["bivouac"] = 30
+	s.Aptitudes["scout"] = 14
+	err := Allocate(&s, c, config.Default(), "logistique", 1, noon)
+	if !errors.Is(err, ErrRefused) || !strings.Contains(err.Error(), "15 points en Scout") || strings.Contains(err.Error(), "Bivouac") {
+		t.Fatalf("err %v", err)
+	}
+	s.Aptitudes["bivouac"], s.Aptitudes["scout"] = 0, 0
+	err = Allocate(&s, c, config.Default(), "logistique", 1, noon)
+	if err == nil || !strings.Contains(err.Error(), "30 points en Bivouac, 15 points en Scout") {
+		t.Fatalf("err %v", err)
+	}
+	s.Aptitudes["bivouac"], s.Aptitudes["scout"] = 30, 15
+	if err := Allocate(&s, c, config.Default(), "logistique", 1, noon); err != nil || s.Aptitudes["logistique"] != 1 {
+		t.Fatalf("err %v aptitudes %v", err, s.Aptitudes)
 	}
 }
