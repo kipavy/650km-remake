@@ -126,6 +126,7 @@ func (s *server) postHandler(page string, parse func(form url.Values) (mutation,
 		uid, _ := currentUser(r)
 		var res game.Result
 		err := s.st.WithPlayer(uid, func(st *game.State) error {
+			game.Repair(st, s.content) // as loadState, so the mutation sees what a GET shows
 			var err error
 			res, err = fn(st)
 			return err

@@ -489,3 +489,14 @@ func TestDiseaseShownInMaladieArea(t *testing.T) {
 		t.Error("#maladie shown while healthy")
 	}
 }
+
+func TestPostRepairsBeforeMutation(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	tok := e.csrf(t, c) // the GET repairs, so break the state after it
+	e.setState(t, func(s *game.State) { s.Pos = game.Pos{Island: "disparue", Row: 3, Col: 3} })
+	e.post(t, c, url.Values{"_csrf": {tok}, "action": {"se_deplacer"}, "dir": {"se"}})
+	if p := e.state(t).Pos; p.Island == "disparue" || p.Row != 2 || p.Col != 2 {
+		t.Errorf("pos %+v, want the start then one move south-east", p)
+	}
+}
