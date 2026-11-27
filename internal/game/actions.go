@@ -205,6 +205,7 @@ func Do(s *State, c *content.Content, cfg config.Config, r RNG, in Input, now ti
 	if err != nil {
 		return Result{}, err
 	}
+	pruneWear(&w)
 	*s = w
 	return res, nil
 }
@@ -432,6 +433,7 @@ func commit(s *State, c *content.Content, cfg config.Config, now time.Time, fn f
 	if err := fn(&w); err != nil {
 		return err
 	}
+	pruneWear(&w)
 	*s = w
 	return nil
 }

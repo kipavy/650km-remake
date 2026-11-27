@@ -31,6 +31,7 @@ func Craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 	if err := craft(&w, c, cfg, item, n, &res); err != nil {
 		return Result{}, err
 	}
+	pruneWear(&w)
 	*s = w
 	return res, nil
 }
@@ -98,15 +99,7 @@ func equip(s *State, c *content.Content, item string) error {
 	if s.Equipped == nil {
 		s.Equipped = map[string]string{}
 	}
-	if s.Equipped[it.Slot] != item {
-		if s.Wear == nil {
-			s.Wear = map[string]int{}
-		}
-		s.Wear[it.Slot] = it.Durability
-		if it.Durability <= 0 {
-			delete(s.Wear, it.Slot)
-		}
-	}
+	startWear(s, c, item) // kept across unequip and re-equip
 	s.Equipped[it.Slot] = item
 	return nil
 }

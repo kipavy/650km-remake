@@ -18,6 +18,7 @@ func Use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 	if err := use(&w, c, cfg, item, n, now, &res); err != nil {
 		return Result{}, err
 	}
+	pruneWear(&w)
 	*s = w
 	return res, nil
 }

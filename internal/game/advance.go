@@ -25,6 +25,7 @@ func Advance(s *State, c *content.Content, cfg config.Config, now time.Time) {
 	advanceEnergy(s, cfg, mult, now)
 	advanceDays(s, c, cfg, now)
 	pruneBuffs(s, now)
+	pruneWear(s)
 	visit(s, s.Pos) // states saved before discovery existed
 }
 
@@ -62,9 +63,7 @@ func advanceHours(s *State, c *content.Content, cfg config.Config, mult float64,
 		}
 		addVital(s, content.Sante, -loss)
 		if s.Vitals[content.Sante] == 0 {
-			s.InComa = true
-			s.ComaUntil = t.Add(time.Duration(float64(cfg.ComaDuration) / mult))
-			appendLog(s, comaLog)
+			enterComa(s, cfg, t)
 		}
 	}
 	s.LastHour = hourFloor(now)

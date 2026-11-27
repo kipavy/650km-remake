@@ -214,7 +214,7 @@ func fight(s *State, c *content.Content, cfg config.Config, r RNG, a content.Ani
 			rd.PlayerHit = 1 + r.Intn(cb.PlayerAttack)
 		}
 		dealt += rd.PlayerHit
-		if useWeapon {
+		if useWeapon && s.Equipped[WeaponSlot] == weapon.ID { // not once destroyed
 			if len(weapon.Ammo) > 0 {
 				if rd.Ammo = ammoFor(s, weapon); rd.Ammo != "" {
 					removeOne(s, rd.Ammo)
@@ -250,14 +250,14 @@ func win(s *State, a content.Animal, cb *Combat) {
 	s.Kills[a.ID]++
 }
 
-// enterComa applies the Advance coma rule at now.
-func enterComa(s *State, cfg config.Config, now time.Time) {
+// enterComa is the coma rule shared with Advance: from at, for cfg.ComaDuration / multiplier.
+func enterComa(s *State, cfg config.Config, at time.Time) {
 	mult := cfg.TimeMultiplier
 	if mult <= 0 {
 		mult = 1
 	}
 	s.InComa = true
-	s.ComaUntil = now.Add(time.Duration(float64(cfg.ComaDuration) / mult))
+	s.ComaUntil = at.Add(time.Duration(float64(cfg.ComaDuration) / mult))
 	appendLog(s, comaLog)
 }
 
@@ -276,26 +276,34 @@ func wearClothes(s *State, c *content.Content, cfg config.Config, r RNG, rd *Com
 	}
 }
 
-// wearSlot removes loss durability from the item in slot; at 0 it is destroyed. Items
-// without a durability never wear.
+// startWear gives the worn exemplar of id its full durability unless it already has a wear.
+func startWear(s *State, c *content.Content, id string) {
+	it, ok := c.Items[id]
+	if !ok || it.Durability <= 0 {
+		return
+	}
+	if s.Wear == nil {
+		s.Wear = map[string]int{}
+	}
+	if _, ok := s.Wear[id]; !ok {
+		s.Wear[id] = it.Durability
+	}
+}
+
+// wearSlot removes loss durability from the worn exemplar of the item in slot; at 0 that
+// exemplar is destroyed and the next unit, if any, starts fresh. Items without a durability
+// never wear.
 func wearSlot(s *State, c *content.Content, slot string, loss int, rd *CombatRound) {
 	id := s.Equipped[slot]
 	it, ok := c.Items[id]
 	if !ok || it.Durability <= 0 || loss <= 0 {
 		return
 	}
-	if s.Wear == nil {
-		s.Wear = map[string]int{}
-	}
-	cur, ok := s.Wear[slot]
-	if !ok {
-		cur = it.Durability
-	}
-	if cur -= loss; cur > 0 {
-		s.Wear[slot] = cur
+	startWear(s, c, id)
+	if s.Wear[id] -= loss; s.Wear[id] > 0 {
 		return
 	}
-	delete(s.Wear, slot)
+	delete(s.Wear, id)
 	delete(s.Equipped, slot)
 	removeOne(s, id)
 	rd.Broken = append(rd.Broken, id)
@@ -304,6 +312,15 @@ func wearSlot(s *State, c *content.Content, slot string, loss int, rd *CombatRou
 func removeOne(s *State, id string) {
 	if s.Inventory[id]--; s.Inventory[id] <= 0 {
 		delete(s.Inventory, id)
+	}
+}
+
+// pruneWear drops the wear of items no longer owned.
+func pruneWear(s *State) {
+	for id := range s.Wear {
+		if s.Inventory[id] <= 0 {
+			delete(s.Wear, id)
+		}
 	}
 }
 
@@ -317,7 +334,7 @@ func CombatMessage(c *content.Content, cb *Combat) string {
 	case OutcomeWin:
 		return fmt.Sprintf("Vous avez abattu : %s.", name)
 	case OutcomeComa:
-		return "Vous sombrez dans le coma."
+		return comaLog
 	}
 	return "L'animal s'enfuit."
 }

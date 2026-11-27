@@ -1,6 +1,7 @@
 package game
 
 import (
+	"reflect"
 	"strings"
 	"testing"
 	"time"
@@ -131,7 +132,7 @@ func TestHuntRabbitTwoRounds(t *testing.T) {
 	if s.Inventory["viande"] != 5 || s.AP != 2 || s.Kills["lapin"] != 1 {
 		t.Errorf("viande %d AP %d kills %v", s.Inventory["viande"], s.AP, s.Kills)
 	}
-	if s.Wear["arme"] != 18 || s.Equipped["arme"] != "sagaie" {
+	if s.Wear["sagaie"] != 18 || s.Equipped["arme"] != "sagaie" {
 		t.Errorf("wear %v equipped %v", s.Wear, s.Equipped)
 	}
 	if s.Vitals[content.Energie] != 95 || s.Vitals[content.Sante] != 100 {
@@ -206,7 +207,7 @@ func TestWeaponBreaksRoundOneKeepsBonus(t *testing.T) {
 	if _, ok := s.Equipped["arme"]; ok || s.Inventory["sagaie"] != 0 {
 		t.Errorf("sagaie not destroyed: equipped %v inv %d", s.Equipped, s.Inventory["sagaie"])
 	}
-	if _, ok := s.Wear["arme"]; ok {
+	if _, ok := s.Wear["sagaie"]; ok {
 		t.Errorf("wear kept for a destroyed weapon: %v", s.Wear)
 	}
 }
@@ -215,7 +216,7 @@ func TestClothesWearOnHit(t *testing.T) {
 	c := huntMini(t)
 	s := newBeach(c)
 	equipped(t, c, &s, "tunique") // durability 2, defense 15 total
-	if s.Wear["corps"] != 2 {
+	if s.Wear["tunique"] != 2 {
 		t.Fatalf("wear on equip = %v", s.Wear)
 	}
 	// lapin attack 1, life 5; r1: hit 1 (wear 1), player 1; r2: hit 1 (wear 3 -> destroyed), player 10 -> 11 > 5
@@ -248,8 +249,8 @@ func TestAmmoConsumed(t *testing.T) {
 	if cb.Rounds[0].Ammo != "fleches" || s.Inventory["fleches"] != 1 || s.Inventory["ficelle"] != 4 {
 		t.Errorf("ammo: round %q fleches %d ficelle %d", cb.Rounds[0].Ammo, s.Inventory["fleches"], s.Inventory["ficelle"])
 	}
-	if s.Wear["arme"] != 48 {
-		t.Errorf("arc wear = %d", s.Wear["arme"])
+	if s.Wear["arc"] != 48 {
+		t.Errorf("arc wear = %d", s.Wear["arc"])
 	}
 }
 
@@ -269,7 +270,7 @@ func TestHuntRefusedWithoutEnergy(t *testing.T) {
 	before := clone(s)
 	_, err := Do(&s, c, config.Default(), &scriptRNG{}, Input{Action: "chasser"}, noon)
 	refused(t, err)
-	if s.Vitals[content.Energie] != 4 || s.Kills != nil || before.Vitals[content.Energie] != s.Vitals[content.Energie] {
+	if !reflect.DeepEqual(before, s) {
 		t.Errorf("state changed: %+v", s)
 	}
 }
@@ -361,5 +362,94 @@ func TestCloneCopiesHuntMaps(t *testing.T) {
 	w.Wear["arme"]--
 	if s.Kills["lapin"] != 1 || s.Wear["arme"] != 3 || w.AP != 4 {
 		t.Errorf("clone shares maps: %+v", s)
+	}
+}
+
+// Swapping items must not repair them: wear belongs to the item, not the slot.
+func TestSwapKeepsWear(t *testing.T) {
+	c := huntMini(t)
+	c.Items["pagne"] = content.Item{ID: "pagne", Name: "Pagne", Category: "clothing", Slot: "corps", Durability: 9, Defense: 1, Source: "wiki"}
+	s := newBeach(c)
+	equipped(t, c, &s, "sagaie", "tunique")
+	s.Wear["sagaie"], s.Wear["tunique"] = 3, 1
+	equipped(t, c, &s, "arc", "pagne")
+	if s.Wear["arc"] != 50 || s.Wear["pagne"] != 9 {
+		t.Errorf("new items not fresh: %v", s.Wear)
+	}
+	if err := equip(&s, c, "sagaie"); err != nil {
+		t.Fatal(err)
+	}
+	if err := equip(&s, c, "tunique"); err != nil {
+		t.Fatal(err)
+	}
+	if s.Wear["sagaie"] != 3 || s.Wear["tunique"] != 1 || s.Wear["arc"] != 50 {
+		t.Errorf("swap repaired: %v", s.Wear)
+	}
+}
+
+func TestDestroyedUnitNextOneFresh(t *testing.T) {
+	c := huntMini(t)
+	it := c.Items["sagaie"]
+	it.Durability = 1
+	c.Items["sagaie"] = it
+	s := newBeach(c)
+	s.Inventory["sagaie"] = 1
+	equipped(t, c, &s, "sagaie") // 2 units
+	hunt(t, c, &s, &scriptRNG{floats: []float64{0, 0}, ints: []int{0, 10, 0, 0, 0, 19}})
+	if s.Inventory["sagaie"] != 1 {
+		t.Fatalf("inventory = %d, want 1", s.Inventory["sagaie"])
+	}
+	if _, ok := s.Wear["sagaie"]; ok {
+		t.Errorf("destroyed exemplar's wear kept: %v", s.Wear)
+	}
+	if err := equip(&s, c, "sagaie"); err != nil {
+		t.Fatal(err)
+	}
+	if s.Wear["sagaie"] != 1 {
+		t.Errorf("second unit not fresh: %v", s.Wear)
+	}
+}
+
+func TestWearDroppedWhenItemGone(t *testing.T) {
+	c := huntMini(t)
+	s := newBeach(c)
+	s.Inventory["remede"] = 1
+	s.Wear = map[string]int{"remede": 4, "sagaie": 2}
+	if _, err := Use(&s, c, config.Default(), "remede", 1, noon); err != nil {
+		t.Fatal(err)
+	}
+	if len(s.Wear) != 0 {
+		t.Errorf("wear of items no longer owned kept: %v", s.Wear)
+	}
+}
+
+func TestRepairMigratesSlotWear(t *testing.T) {
+	c := huntMini(t)
+	s := newBeach(c)
+	s.Inventory["sagaie"], s.Inventory["tunique"], s.Inventory["arc"] = 1, 1, 1
+	s.Equipped = map[string]string{"arme": "sagaie", "corps": "tunique"}
+	s.Wear = map[string]int{"arme": 3, "corps": 1, "tete": 7, "arc": 40}
+	Repair(&s, c)
+	if !reflect.DeepEqual(s.Wear, map[string]int{"sagaie": 3, "tunique": 1, "arc": 40}) {
+		t.Errorf("wear = %v", s.Wear)
+	}
+}
+
+// Once the weapon is destroyed it neither uses ammo nor wears; the attack stays fixed.
+func TestDestroyedWeaponStopsAmmo(t *testing.T) {
+	c := huntMini(t)
+	it := c.Items["arc"]
+	it.Durability = 1
+	c.Items["arc"] = it
+	s := newBeach(c)
+	s.Inventory["fleches"] = 3
+	equipped(t, c, &s, "arc") // attack 25
+	res := hunt(t, c, &s, &scriptRNG{floats: []float64{0, 0}, ints: []int{0, 10, 0, 0, 0, 24}})
+	cb := res.Combat
+	if cb == nil || len(cb.Rounds) != 2 || cb.Rounds[1].PlayerHit != 25 {
+		t.Fatalf("combat = %+v", cb)
+	}
+	if cb.Rounds[1].Ammo != "" || s.Inventory["fleches"] != 2 {
+		t.Errorf("ammo used after the arc broke: round 2 %q, flèches %d", cb.Rounds[1].Ammo, s.Inventory["fleches"])
 	}
 }

@@ -40,7 +40,7 @@ type State struct {
 	Disease        *ActiveDisease      `json:",omitempty"` // current disease, nil when healthy
 	AP             int                 `json:",omitempty"` // adventure points
 	Kills          map[string]int      `json:",omitempty"` // animal id -> animals killed
-	Wear           map[string]int      `json:",omitempty"` // slot -> durability left of the equipped item
+	Wear           map[string]int      `json:",omitempty"` // item id -> durability left of its worn exemplar (other units are fresh)
 }
 
 // Buff is a temporary gathering bonus from a used item, active until Until.
