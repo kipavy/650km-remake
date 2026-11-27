@@ -45,6 +45,56 @@
 
 - moustique_tigre : aucun butin lisible dans « (aucune récompense) »
 
+## Animaux : lieux et appâts non modélisés
+
+- aigle : chasse clairiere, montagne ; appât "Appât de viande fine" clairiere, volcan, montagne
+- araignee_matoutou : chasse jungle, lisiere ; appât "Appât d'insectes" ruine, jungle, lisiere
+- belette : chasse lisiere, plaine ; appât "Appât de légumes" site_de_crash, lisiere, plaine
+- belier : chasse montagne, colline ; appât "Appât d'herbe" montagne, cratere, colline
+- belouga : chasse vieille_epave, epave_pirate ; appât "Appât de poissons" vieille_epave, epave_pirate
+- calamar_geant : chasse lagon, barriere_de_corail ; appât "Appât pour grands carnassiers" lagon, barriere_de_corail
+- castor : chasse lisiere, ilot ; appât "Appât de légumes" source, ilot, lisiere
+- cerf : chasse lisiere, clairiere ; appât "Appât d'herbe" lisiere, clairiere
+- chevre : chasse clairiere, colline ; appât "Appât d'herbe" site_de_crash, clairiere, colline
+- chien_sauvage : chasse lisiere, ilot ; appât "Appât bouilli" plage, ilot, lisiere
+- cochon_sauvage : chasse colline, montagne, lisiere ; appât "Appât bouilli" colline, montagne, lisiere
+- crabe : chasse vieille_epave, epave_pirate, ilot ; appât "Appât de crustacés" plage, ilot, vieille_epave, epave_pirate
+- crocodile : chasse jungle, lagon, marais, temple, grotte, ilot ; appât "Appât pour carnassiers" source, marais, ilot, jungle, lagon, grotte
+- epaulard : chasse lagon, barriere_de_corail ; appât "Appât pour grands carnassiers" lagon, barriere_de_corail
+- espadon : chasse lagon, vieille_epave, epave_pirate ; appât "Appât pour prédateurs" lagon, vieille_epave, epave_pirate
+- fourmilier : chasse plaine, jungle, marais, temple ; appât "Appât d'insectes" plaine, site_de_crash, jungle, marais
+- fugu : chasse barriere_de_corail, vieille_epave, epave_pirate ; appât "Appât de crustacés" barriere_de_corail, vieille_epave, epave_pirate
+- grizzly : chasse grotte, montagne ; appât "Appât pour grands carnassiers" grotte, montagne, ruine
+- lapin : chasse clairiere, plaine ; appât "Appât de légumes" clairiere, plaine
+- lievre : chasse clairiere, plaine ; appât "Appât de légumes" clairiere, plaine
+- lion : chasse desert, plaine, jungle ; appât "Appât de viandes puantes" desert, plaine, jungle
+- loup : chasse colline, montagne, plaine ; appât "Appât de viande fine" colline, montagne, plaine
+- lynx : chasse colline, montagne, plaine ; appât "Appât de viandes puantes" colline, montagne, volcan, plaine
+- moustique_tigre : chasse ilot, marais, temple, vieille_epave ; appât "Appât d'insectes" vieille_epave, source, ilot, marais
+- narval : chasse barriere_de_corail, lagon ; appât "Appât de crustacés" lagon, barriere_de_corail
+- nasique : chasse clairiere, jungle ; appât "Appât exotique" clairiere, jungle
+- oie : chasse colline, lisiere ; appât "Appât de graines" lisiere, colline, site_de_crash
+- ours_blanc : chasse temple, ruine ; appât "" temple, ruine
+- ours_brun : chasse grotte, montagne ; appât "Appât pour carnassiers" montagne, ruine, grotte
+- panthere_noire : chasse clairiere, jungle ; appât "Appât de viandes puantes" clairiere, cratere, jungle
+- pelican : chasse epave_pirate, ilot ; appât "Appât de poissons" ilot, plage, source, ruine
+- petite_araignee : chasse cimetiere, epave_pirate, ilot, lisiere ; appât "Appât d'insectes" cimetiere, epave_pirate, ilot, lisiere
+- pigeon : chasse colline, plaine ; appât "Appât de graines" plaine, colline, site_de_crash
+- poisson_torpille : chasse epave_pirate, vieille_epave ; appât "Appât de poissons" epave_pirate, vieille_epave
+- python : chasse clairiere, jungle ; appât "Appât pour carnassiers" clairiere, jungle, ruine
+- renard : chasse colline, lisiere, plaine ; appât "Appât de viande fine" lisiere, colline, plaine
+- renard_argente : chasse temple, ruine ; appât "Appât de viande fine" ruine, cratere
+- requin_bleu : chasse barriere_de_corail, lagon ; appât "Appât pour carnassiers" barriere_de_corail, lagon
+- requin_marteau : chasse barriere_de_corail, epave_pirate, lagon ; appât "Appât pour prédateurs" lagon, barriere_de_corail, epave_pirate
+- requin_scie : chasse barriere_de_corail, vieille_epave ; appât "Appât pour prédateurs" lagon, barriere_de_corail, vieille_epave
+- serpent_naja : chasse cratere, desert, grotte ; appât "Appât de viande fine" desert, cratere, grotte, ruine
+- tatou : chasse jungle ; appât "Appât exotique" site_de_crash, source, volcan, jungle
+- tatou_argente : chasse temple, ruine ; appât "Appât exotique" temple, ruine
+- termites_carnivores : chasse cimetiere, desert ; appât "Appât bouilli" cimetiere, desert, ruine
+- thon : chasse barriere_de_corail, epave_pirate ; appât "Appât de poissons" barriere_de_corail, epave_pirate
+- tigre : chasse grotte, jungle ; appât "Appât de viandes puantes" grotte, cratere, jungle
+- varan_venimeux : chasse grotte, jungle ; appât "Appât de viandes puantes" jungle, plage, grotte
+
 ## Aptitudes
 
 - medecine : 29 paliers illustrés au lieu de 30

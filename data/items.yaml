@@ -269,7 +269,11 @@
   defense: -5
   hunt: 15
   two_handed: true
-  ammo: fleches
+  ammo:
+    - fleches
+    - fleches_doum_doum
+    - fleches_des_anciens
+  weapon_type: distance
   source: wiki
 - id: arc_des_anciens
   name: Arc des anciens
@@ -280,7 +284,11 @@
   book_level: 0
   attack: 5
   two_handed: true
-  ammo: fleches
+  ammo:
+    - fleches
+    - fleches_doum_doum
+    - fleches_des_anciens
+  weapon_type: distance
   source: wiki
 - id: arc_rudimentaire
   name: Arc rudimentaire
@@ -293,7 +301,11 @@
   defense: -2
   hunt: 5
   two_handed: true
-  ammo: fleches
+  ammo:
+    - fleches
+    - fleches_doum_doum
+    - fleches_des_anciens
+  weapon_type: distance
   source: wiki
 - id: armure_de_conquistador
   name: Armure de conquistador
@@ -511,6 +523,7 @@
   durability: 100
   book_level: 0
   attack: 20
+  weapon_type: distance
   source: wiki
 - id: boomerang_en_os
   name: Boomerang en os
@@ -521,6 +534,7 @@
   book_level: 0
   attack: 50
   hunt: 2
+  weapon_type: distance
   source: wiki
 - id: bottes_a_talons_creux
   name: Bottes à talons creux
@@ -1005,6 +1019,7 @@
   book_level: 0
   attack: 15
   defense: 15
+  weapon_type: corps_a_corps
   source: wiki
 - id: couteau_empoisonne
   name: Couteau empoisonné
@@ -1015,6 +1030,7 @@
   book_level: 0
   attack: 20
   defense: 15
+  weapon_type: corps_a_corps
   source: wiki
 - id: coutelas_en_os
   name: Coutelas en os
@@ -1025,6 +1041,7 @@
   book_level: 0
   attack: 7
   hunt: 1
+  weapon_type: corps_a_corps
   source: wiki
 - id: crochet_de_rackham
   name: Crochet de Rackham
@@ -1164,6 +1181,7 @@
   attack: 40
   defense: 40
   hunt: 10
+  weapon_type: corps_a_corps
   source: wiki
 - id: epee_de_l_elu
   name: Epée de l'élu
@@ -1174,6 +1192,7 @@
   book_level: 0
   attack: 20
   defense: 25
+  weapon_type: corps_a_corps
   source: wiki
 - id: epee_equilibree
   name: Epée équilibrée
@@ -1185,6 +1204,7 @@
   attack: 30
   defense: 10
   hunt: 10
+  weapon_type: corps_a_corps
   source: wiki
 - id: epee_feu_et_or
   name: Epée feu et or
@@ -1196,6 +1216,7 @@
   attack: 50
   defense: 50
   hunt: 50
+  weapon_type: corps_a_corps
   source: wiki
 - id: epee_magnetique
   name: Epée magnétique
@@ -1207,6 +1228,7 @@
   attack: 30
   defense: 30
   hunt: 30
+  weapon_type: corps_a_corps
   source: wiki
 - id: epee_rudimentaire
   name: Epée rudimentaire
@@ -1217,6 +1239,7 @@
   book_level: 0
   attack: 25
   hunt: 5
+  weapon_type: corps_a_corps
   source: wiki
 - id: epuisette
   name: Épuisette
@@ -1360,6 +1383,7 @@
   durability: 70
   book_level: 0
   attack: 70
+  weapon_type: corps_a_corps
   source: wiki
 - id: fouet_en_os
   name: Fouet en os
@@ -1369,6 +1393,7 @@
   durability: 30
   book_level: 0
   attack: 50
+  weapon_type: corps_a_corps
   source: wiki
 - id: fourrure_d_ours_blanc
   name: Fourrure d'ours blanc
@@ -1388,7 +1413,9 @@
   attack: 5
   hunt: 1
   two_handed: true
-  ammo: silex
+  ammo:
+    - silex
+  weapon_type: distance
   source: wiki
 - id: fronde_de_chasse
   name: Fronde de chasse
@@ -1400,7 +1427,9 @@
   attack: 10
   hunt: 20
   two_handed: true
-  ammo: silex
+  ammo:
+    - silex
+  weapon_type: distance
   source: wiki
 - id: gant_de_rackham
   name: Gant de Rackham
@@ -1603,6 +1632,7 @@
   durability: 50
   book_level: 0
   attack: 60
+  weapon_type: corps_a_corps
   source: wiki
 - id: glaive_de_legionnaire
   name: Glaive de légionnaire
@@ -1728,6 +1758,7 @@
   defense: -25
   hunt: 10
   two_handed: true
+  weapon_type: corps_a_corps
   source: wiki
 - id: hache_double_rudimentaire
   name: Hache double rudimentaire
@@ -1740,6 +1771,7 @@
   defense: -10
   hunt: 20
   two_handed: true
+  weapon_type: corps_a_corps
   source: wiki
 - id: hache_rudimentaire
   name: Hache rudimentaire
@@ -1751,6 +1783,7 @@
   attack: 10
   defense: 10
   hunt: 5
+  weapon_type: corps_a_corps
   source: wiki
 - id: haka_burger
   name: Haka burger
@@ -1796,6 +1829,7 @@
   defense: 15
   hunt: 10
   two_handed: true
+  weapon_type: hast
   source: wiki
 - id: hamac
   name: Hamac
@@ -1904,6 +1938,7 @@
   attack: 20
   defense: -10
   hunt: 30
+  weapon_type: corps_a_corps
   source: wiki
 - id: journal_des_anciens
   name: Journal des Anciens
@@ -1932,6 +1967,7 @@
   defense: 10
   hunt: 5
   two_handed: true
+  weapon_type: hast
   source: wiki
 - id: lance_de_peche
   name: Lancé de pêche
@@ -1960,6 +1996,7 @@
   book_level: 0
   attack: 40
   two_handed: true
+  weapon_type: hast
   source: wiki
 - id: lapin_de_paques
   name: Lapin de Pâques
@@ -3188,7 +3225,9 @@
   defense: -20
   hunt: 30
   two_handed: true
-  ammo: munitions_pour_pistolet_a_silex
+  ammo:
+    - munitions_pour_pistolet_a_silex
+  weapon_type: distance
   source: wiki
 - id: planches_de_bois
   name: Planches de bois
@@ -3378,6 +3417,7 @@
   attack: 30
   defense: 20
   two_handed: true
+  weapon_type: hast
   source: wiki
 - id: rape_a_legumes
   name: Râpe à légumes
@@ -3475,6 +3515,7 @@
   book_level: 0
   attack: 30
   defense: 30
+  weapon_type: corps_a_corps
   source: wiki
 - id: sabre_pirate
   name: Sabre pirate
@@ -3485,6 +3526,7 @@
   book_level: 0
   attack: 20
   defense: 20
+  weapon_type: corps_a_corps
   source: wiki
 - id: sachet_de_riz
   name: Sachet de riz
@@ -3519,6 +3561,7 @@
   defense: 6
   hunt: 1
   two_handed: true
+  weapon_type: hast
   source: wiki
 - id: sagaie_lourde
   name: Sagaie lourde
@@ -3531,6 +3574,7 @@
   defense: 9
   hunt: 2
   two_handed: true
+  weapon_type: hast
   source: wiki
 - id: sandales_de_legionnaire
   name: Sandales de légionnaire
@@ -3551,7 +3595,9 @@
   attack: 10
   hunt: 50
   two_handed: true
-  ammo: flechette
+  ammo:
+    - flechette
+  weapon_type: distance
   source: wiki
 - id: scalpel
   name: Scalpel

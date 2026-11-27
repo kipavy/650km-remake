@@ -167,6 +167,10 @@ func reconcileAnimalsAndDiseases(b *Bundle, log *Log) {
 				log.Add(topicItems, "%s : soigne %s, maladie inconnue ; ignoré", it.ID, d)
 			}
 		}
+		if u.Vital == nil && u.Cures == nil && !u.LeaveComa && u.Gather == nil {
+			b.Items[i].Use = nil
+			continue
+		}
 		b.Items[i].Use = &u
 	}
 }

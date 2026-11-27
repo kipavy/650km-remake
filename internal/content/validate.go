@@ -12,6 +12,7 @@ var (
 	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true}
 	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true}
 	validQuantity   = map[string]bool{"": true, "normal": true, "high": true, "small": true}
+	validWeaponType = map[string]bool{"": true, "hast": true, "distance": true, "corps_a_corps": true}
 	validObjective  = map[string]bool{"own_camp": true, "own_item": true, "own_resource": true, "equipped": true}
 )
 
@@ -149,8 +150,13 @@ func (c *Content) Validate() error {
 		if !validCategory[i.Category] {
 			v.add("items.yaml", id, "invalid category %q", i.Category)
 		}
-		if i.Ammo != "" && !v.isResource(i.Ammo) && !v.isItem(i.Ammo) {
-			v.add("items.yaml", id, "ammo unknown item or resource %q", i.Ammo)
+		for _, a := range i.Ammo {
+			if !v.isResource(a) && !v.isItem(a) {
+				v.add("items.yaml", id, "ammo unknown item or resource %q", a)
+			}
+		}
+		if !validWeaponType[i.WeaponType] {
+			v.add("items.yaml", id, "invalid weapon_type %q (want hast, distance or corps_a_corps)", i.WeaponType)
 		}
 		if u := i.Use; u != nil {
 			for _, vital := range sortedKeys(u.Vital) {

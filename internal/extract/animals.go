@@ -3,6 +3,7 @@ package extract
 import (
 	"regexp"
 	"sort"
+	"strconv"
 	"strings"
 
 	"km650/internal/content"
@@ -53,6 +54,10 @@ func animals(dir string, log *Log) ([]content.Animal, error) {
 			if len(a.Loot) == 0 {
 				log.Add("Animaux", "%s : aucun butin lisible dans « %s »", a.ID, p["donne"])
 			}
+			if hunt, bait := animalPlaces(p, "chasselieu"), animalPlaces(p, "appatlieu"); len(hunt) > 0 || len(bait) > 0 {
+				log.Add("Animaux : lieux et appâts non modélisés", "%s : chasse %s ; appât %q %s", a.ID,
+					strings.Join(hunt, ", "), strings.TrimSpace(p["appat"]), strings.Join(bait, ", "))
+			}
 			if note := strings.TrimSpace(p["note"]); note != "" {
 				log.Add("Non modélisé", "animal %s : note « %s »", a.ID, wikitext.PlainText(objetRe.ReplaceAllString(note, "$1")))
 			}
@@ -61,4 +66,18 @@ func animals(dir string, log *Log) ([]content.Animal, error) {
 	}
 	sort.Slice(out, func(i, j int) bool { return out[i].ID < out[j].ID })
 	return out, nil
+}
+
+// animalPlaces returns the terrain ids of the numbered fields prefix1, prefix2…
+func animalPlaces(p map[string]string, prefix string) []string {
+	var out []string
+	for i := 1; ; i++ {
+		v, ok := p[prefix+strconv.Itoa(i)]
+		if !ok {
+			return out
+		}
+		if id := ID(v); id != "" {
+			out = append(out, id)
+		}
+	}
 }

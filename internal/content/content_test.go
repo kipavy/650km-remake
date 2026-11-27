@@ -4,6 +4,7 @@ import (
 	"io/fs"
 	"os"
 	"path/filepath"
+	"reflect"
 	"strings"
 	"testing"
 )
@@ -224,7 +225,7 @@ func TestLoadMiniPlan2(t *testing.T) {
 		t.Errorf("diarrhee = %+v", d)
 	}
 	f := c.Items["fronde"]
-	if f.Attack != 5 || f.Hunt != 1 || !f.TwoHanded || f.Ammo != "bois" || f.Use != nil {
+	if f.Attack != 5 || f.Hunt != 1 || !f.TwoHanded || !reflect.DeepEqual(f.Ammo, []string{"bois", "ficelle"}) || f.WeaponType != "distance" || f.Use != nil {
 		t.Errorf("fronde = %+v", f)
 	}
 	u := c.Items["remede"].Use
@@ -275,7 +276,8 @@ func TestValidatePlan2Rules(t *testing.T) {
 	d.Remedies = []string{"potion"}
 	c.Diseases["diarrhee"] = d
 	it := c.Items["fronde"]
-	it.Ammo = "caillou"
+	it.Ammo = []string{"bois", "caillou"}
+	it.WeaponType = "magie"
 	it.Use = &ItemUse{Vital: map[Vital]int{"moral": 5}, Gather: map[string]float64{"or": 0.1}}
 	c.Items["fronde"] = it
 	a := c.Actions["ramasser_des_feuilles"]
@@ -285,6 +287,6 @@ func TestValidatePlan2Rules(t *testing.T) {
 	mustContain(t, c.Validate(),
 		"animals.yaml: crabe: attack_min", "life_min", `loot unknown item or resource "licorne"`,
 		"diseases.yaml: diarrhee: severity 5", `unknown vital "moral"`, `remedy unknown item "potion"`,
-		`ammo unknown item or resource "caillou"`, `gather unknown resource "or"`,
+		`ammo unknown item or resource "caillou"`, `invalid weapon_type "magie"`, `gather unknown resource "or"`,
 		`invalid quantity "enorme"`, "disease chance 1.5")
 }

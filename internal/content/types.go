@@ -93,10 +93,13 @@ type Item struct {
 	Hunt       int    `yaml:"hunt,omitempty"`
 	Fish       int    `yaml:"fish,omitempty"`
 	TwoHanded  bool   `yaml:"two_handed,omitempty"`
-	// Ammo is the resource or item consumed by the weapon each round.
-	Ammo   string   `yaml:"ammo,omitempty"`
-	Use    *ItemUse `yaml:"use,omitempty"`
-	Source string   `yaml:"source"`
+	// Ammo lists the resources or items the weapon can consume each round,
+	// in wiki order (= order of preference).
+	Ammo []string `yaml:"ammo,omitempty"`
+	// WeaponType is hast, distance or corps_a_corps (weapons only).
+	WeaponType string   `yaml:"weapon_type,omitempty"`
+	Use        *ItemUse `yaml:"use,omitempty"`
+	Source     string   `yaml:"source"`
 }
 
 // ItemUse is the effect of using (consuming) one unit of an item.

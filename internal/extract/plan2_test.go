@@ -2,6 +2,7 @@ package extract
 
 import (
 	"reflect"
+	"strings"
 	"testing"
 
 	"km650/internal/content"
@@ -80,19 +81,22 @@ func TestItemStats(t *testing.T) {
 	type stats struct {
 		Attack, Defense, Hunt, Fish, Durability int
 		TwoHanded                               bool
-		Ammo                                    string
+		Ammo, WeaponType                        string // Ammo joined by ","
 	}
 	want := map[string]stats{
-		"coutelas_en_os":     {Attack: 7, Hunt: 1, Durability: 15},
-		"hache_rudimentaire": {Attack: 10, Hunt: 5, Defense: 10, Durability: 30},
-		"sagaie":             {Attack: 7, Hunt: 1, Defense: 6, Durability: 20, TwoHanded: true},
-		"hache_de_ceremonie": {Attack: 80, Hunt: 10, Defense: -25, Durability: 30, TwoHanded: true},
-		"fronde":             {Attack: 5, Hunt: 1, Durability: 20, TwoHanded: true, Ammo: "silex"},
-		"arc_rudimentaire":   {Attack: 2, Hunt: 5, Defense: -2, Durability: 60, TwoHanded: true, Ammo: "fleches"},
-		"fleches":            {Attack: 10},
-		"bouclier_en_os":     {Defense: 15, Attack: -1, Durability: 50},
-		"calot_en_tissu":     {Defense: 2, Durability: 10},
-		"canne_a_peche":      {Fish: 5, Durability: 15},
+		"coutelas_en_os":             {Attack: 7, Hunt: 1, Durability: 15, WeaponType: "corps_a_corps"},
+		"hache_rudimentaire":         {Attack: 10, Hunt: 5, Defense: 10, Durability: 30, WeaponType: "corps_a_corps"},
+		"sagaie":                     {Attack: 7, Hunt: 1, Defense: 6, Durability: 20, TwoHanded: true, WeaponType: "hast"},
+		"hache_de_ceremonie":         {Attack: 80, Hunt: 10, Defense: -25, Durability: 30, TwoHanded: true, WeaponType: "corps_a_corps"},
+		"boomerang_en_os":            {Attack: 50, Hunt: 2, Durability: 3, WeaponType: "distance"},
+		"fronde":                     {Attack: 5, Hunt: 1, Durability: 20, TwoHanded: true, Ammo: "silex", WeaponType: "distance"},
+		"arc_rudimentaire":           {Attack: 2, Hunt: 5, Defense: -2, Durability: 60, TwoHanded: true, Ammo: "fleches,fleches_doum_doum,fleches_des_anciens", WeaponType: "distance"},
+		"arc_des_anciens":            {Attack: 5, Durability: 80, TwoHanded: true, Ammo: "fleches,fleches_doum_doum,fleches_des_anciens", WeaponType: "distance"},
+		"griffe_droite_d_ours_blanc": {Attack: 25, Defense: 6, Durability: 100},
+		"fleches":                    {Attack: 10},
+		"bouclier_en_os":             {Defense: 15, Attack: -1, Durability: 50},
+		"calot_en_tissu":             {Defense: 2, Durability: 10},
+		"canne_a_peche":              {Fish: 5, Durability: 15},
 	}
 	for id, w := range want {
 		i, ok := byID[id]
@@ -100,7 +104,7 @@ func TestItemStats(t *testing.T) {
 			t.Errorf("missing item %s", id)
 			continue
 		}
-		got := stats{i.Attack, i.Defense, i.Hunt, i.Fish, i.Durability, i.TwoHanded, i.Ammo}
+		got := stats{i.Attack, i.Defense, i.Hunt, i.Fish, i.Durability, i.TwoHanded, strings.Join(i.Ammo, ","), i.WeaponType}
 		if got != w {
 			t.Errorf("%s = %+v, want %+v", id, got, w)
 		}
@@ -170,5 +174,19 @@ func TestExtractReconciles(t *testing.T) {
 	}
 	if len(b.Diseases) == 0 || len(b.Animals) == 0 {
 		t.Error("no diseases or animals in the bundle")
+	}
+}
+
+func TestReconcileDropsEmptyUse(t *testing.T) {
+	b := &Bundle{
+		Items:    []content.Item{{ID: "potion", Use: &content.ItemUse{Cures: []string{"peste"}}}, {ID: "the", Use: &content.ItemUse{Cures: []string{"peste"}, Vital: map[content.Vital]int{content.Energie: 30}}}},
+		Diseases: []content.Disease{{ID: "rhume"}},
+	}
+	reconcileAnimalsAndDiseases(b, &Log{})
+	if b.Items[0].Use != nil {
+		t.Errorf("potion use = %+v, want nil", *b.Items[0].Use)
+	}
+	if u := b.Items[1].Use; u == nil || u.Cures != nil || u.Vital[content.Energie] != 30 {
+		t.Errorf("the use = %+v", u)
 	}
 }

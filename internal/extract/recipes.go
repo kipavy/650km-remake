@@ -62,7 +62,7 @@ type rawItem struct {
 	BookRef  string // book name as written on the wiki
 	BookCell string // full unlock cell, for logging conditions we cannot model
 	Count    int
-	AmmoRef  []string // candidate names of the ammunition
+	AmmoRefs [][]string // candidate names of each ammunition, in wiki order
 	RawUse   *rawUse
 }
 
@@ -348,8 +348,8 @@ func rowItem(p itemPage, s section, row []string, needCol, bookCol, ammoCol int)
 			it.BookCell = c
 			it.BookRef = bookRef(c)
 		case ammoCol:
-			if refs := fileLinkRe.FindAllString(c, -1); len(refs) > 0 {
-				it.AmmoRef = refNames(refs[0])
+			for _, ref := range fileLinkRe.FindAllString(c, -1) {
+				it.AmmoRefs = append(it.AmmoRefs, refNames(ref))
 			}
 		default:
 			rest = append(rest, c)
@@ -360,6 +360,7 @@ func rowItem(p itemPage, s section, row []string, needCol, bookCol, ammoCol int)
 		it.Durability = atoi(d[1])
 	}
 	itemStats(&it.Item, effect)
+	it.WeaponType = weaponType(effect)
 	if p.Category == "bidouille" || p.Category == artefact {
 		it.RawUse = itemUse(effect)
 	}

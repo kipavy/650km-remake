@@ -120,11 +120,11 @@ func itemUse(text string) *rawUse {
 
 // resolveItemRefs sets the ammunition and use of it from the raw wiki references.
 func resolveItemRefs(r rawItem, it content.Item, resolve func(ingredient) string, isResource map[string]bool, log *Log) content.Item {
-	if len(r.AmmoRef) > 0 {
-		if id := resolve(ingredient{Names: r.AmmoRef}); id != "" {
-			it.Ammo = id
+	for _, names := range r.AmmoRefs {
+		if id := resolve(ingredient{Names: names}); id != "" {
+			it.Ammo = appendUnique(it.Ammo, id)
 		} else {
-			log.Add(topicItems, "%s : munition %q inconnue, ignorée", it.ID, strings.Join(r.AmmoRef, " / "))
+			log.Add(topicItems, "%s : munition %q inconnue, ignorée", it.ID, strings.Join(names, " / "))
 		}
 	}
 	if r.RawUse == nil {
@@ -154,4 +154,19 @@ func resolveItemRefs(r rawItem, it content.Item, resolve func(ingredient) string
 	}
 	it.Use = &u
 	return it
+}
+
+var weaponTypeRe = regexp.MustCompile(`Type\s*:\s*arme\s+(?:de\s+|d['’]\s*|à\s+)([^'\n<]+)`)
+
+// weaponTypes maps the wiki "Type: arme …" text to WeaponType. A thrown
+// weapon ("arme de jet", boomerang) counts as distance.
+var weaponTypes = map[string]string{
+	"hast": "hast", "distance": "distance", "jet": "distance", "corps_a_corps": "corps_a_corps",
+}
+
+func weaponType(text string) string {
+	if m := weaponTypeRe.FindStringSubmatch(text); m != nil {
+		return weaponTypes[ID(m[1])]
+	}
+	return ""
 }

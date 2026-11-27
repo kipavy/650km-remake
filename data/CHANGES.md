@@ -163,9 +163,12 @@ Scabieuse succise, Silex, Tissu. 78 icônes d'objets restent non archivées (jou
 - Statistiques (Armes, Boucliers, Vêtements, `source: wiki`) : `attack`, `defense`, `hunt` lus
   dans « Attaque : +7 / Défense : -2 / Chasse : +1 ». `two_handed` pour les sections « Armes à
   deux mains » et « Armes à munition » (le wiki : arme et munitions occupent arme + bouclier).
-  `ammo` = première munition de la colonne « Munitions » : la fronde et la fronde de chasse
-  utilisent le **silex** d'après Armes.wiki (le forum:10888 dit « pierres » pour la fronde) ;
-  les arcs, les flèches (premier choix des trois).
+  `ammo` = liste des munitions de la colonne « Munitions », dans l'ordre du wiki (ordre de
+  préférence) : la fronde et la fronde de chasse utilisent le **silex** d'après Armes.wiki (le
+  forum:10888 dit « pierres » pour la fronde) ; les arcs, flèches, flèches doum-doum et flèches
+  des anciens. `weapon_type` d'après « Type : arme … » : `hast`, `distance` (« arme à
+  distance » et « arme de jet », boomerangs) ou `corps_a_corps` ; vide pour les gants armés et
+  les pièces de costume (pas de type sur le wiki).
 - Outils de pêche (Bidouilles de pêche) : `fish` lu dans « +5 Pêche », et « Durée : 15 Actions
   Pêche » devient la solidité (`durability`).
 - Objets utilisables (`use`) :
@@ -212,7 +215,9 @@ la fiche est gardée). Attaque et vie min/max, butin fixe (`loot`, ressources ou
 « Point d'aventure » du butin vont dans `ap` (0 si la fiche n'en donne pas, comme l'Araignée
 Matoutou d'après Points d'aventure.wiki). L'image est `<Nom>.gif` (Modèle:Ficheanimal).
 Le Moustique tigre n'a aucun butin. Les bonus d'évènement des notes (« +1 Graisse animale
-durant des évènements ») ne sont pas modélisés. Les `animals` des terrains renvoient à ces ids
+durant des évènements ») ne sont pas modélisés, ni les lieux de chasse et d'appât ni l'appât
+de chaque fiche (`chasselieu*`, `appat`, `appatlieu*`) : ils sont recopiés dans
+`extract-log.md` (« Animaux : lieux et appâts non modélisés ») pour les appâts à venir. Les `animals` des terrains renvoient à ces ids
 (validé) ; aucun animal de terrain n'est sans fiche.
 
 ## Maladies
