@@ -219,7 +219,7 @@ func TestInventoryShowsSpoilage(t *testing.T) {
 	body := e.get(t, c, "/jeu/inventaire.html")
 	rs := e.h.(*server).content.Resources["fruits_et_legumes"]
 	for _, want := range []string{
-		rs.Name, "x3", "−" + strconv.Itoa(rs.SpoilPerDay) + " par jour", "/wiki-img/" + rs.Image, "Feuille", "x2",
+		rs.Name, "3 en stock", "Périssables : " + strconv.Itoa(rs.SpoilPerDay) + " unités perdues chaque jour.", "/wiki-img/" + rs.Image, "Feuille", "2 en stock", `class="inventaire-element-gauche"`, `class="inventaire-element-droit"`, `<h2 id="ressources">Ressources</h2>`,
 	} {
 		if !strings.Contains(body, want) {
 			t.Errorf("inventaire lacks %q", want)
@@ -228,8 +228,8 @@ func TestInventoryShowsSpoilage(t *testing.T) {
 	if rs.SpoilPerDay == 0 {
 		t.Fatal("test resource does not spoil")
 	}
-	if strings.Count(body, "par jour") != 1 {
-		t.Errorf("%d spoilage notes, want 1", strings.Count(body, "par jour"))
+	if strings.Count(body, "perdues chaque jour") != 1 {
+		t.Errorf("%d spoilage notes, want 1", strings.Count(body, "perdues chaque jour"))
 	}
 }
 

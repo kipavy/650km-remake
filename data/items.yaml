@@ -269,7 +269,7 @@
   source: wiki
 - id: arc_de_chasse
   name: Arc de chasse
-  image: 93666884.gif
+  image: Arc_de_chasse.gif
   category: weapon
   slot: arme
   durability: 100
@@ -286,7 +286,7 @@
   source: wiki
 - id: arc_des_anciens
   name: Arc des anciens
-  image: Arc_ancien.gif
+  image: Arc_des_anciens.gif
   category: weapon
   slot: arme
   durability: 80
@@ -301,7 +301,7 @@
   source: wiki
 - id: arc_rudimentaire
   name: Arc rudimentaire
-  image: 30270581.gif
+  image: Arc_rudimentaire.gif
   category: weapon
   slot: arme
   durability: 60
@@ -335,7 +335,7 @@
   source: wiki
 - id: balai_a_pelouse
   name: Balai à pelouse
-  image: 5886458.gif
+  image: Balai_à_pelouse.gif
   category: artefact
   slot: ""
   durability: 0
@@ -347,7 +347,7 @@
   source: wiki
 - id: balai_brosse
   name: Balai-brosse
-  image: 5791961.gif
+  image: Balai-brosse.gif
   category: artefact
   slot: ""
   durability: 0
@@ -534,7 +534,7 @@
   source: wiki
 - id: boomerang_en_ivoire
   name: Boomerang en ivoire
-  image: 85176814.gif
+  image: Boomerang_en_ivoire.gif
   category: weapon
   slot: arme
   durability: 100
@@ -544,7 +544,7 @@
   source: wiki
 - id: boomerang_en_os
   name: Boomerang en os
-  image: 86776261.gif
+  image: Boomerang_en_os.gif
   category: weapon
   slot: arme
   durability: 3
@@ -861,7 +861,7 @@
   source: wiki
 - id: casse_noisette
   name: Casse-noisette
-  image: 30652918.gif
+  image: Casse-noisette.gif
   category: artefact
   slot: ""
   durability: 0
@@ -924,7 +924,7 @@
   source: wiki
 - id: chaussettes_en_cuir
   name: Chaussettes en cuir
-  image: 1848173.gif
+  image: Chaussettes_en_cuir.gif
   category: clothing
   slot: pieds
   durability: 25
@@ -960,7 +960,7 @@
   source: wiki
 - id: ciseaux_a_tole
   name: Ciseaux à tôle
-  image: 77577809.gif
+  image: Ciseaux_à_tôle.gif
   category: artefact
   slot: ""
   durability: 0
@@ -1053,7 +1053,7 @@
   source: wiki
 - id: coutelas_en_os
   name: Coutelas en os
-  image: 66051936.gif
+  image: Coutelas_en_os.gif
   category: weapon
   slot: arme
   durability: 15
@@ -1208,7 +1208,7 @@
   source: wiki
 - id: epee_de_ceremonie
   name: Epée de cérémonie
-  image: Epee_de_ceremonie.gif
+  image: Epée_de_cérémonie.gif
   category: weapon
   slot: arme
   durability: 20
@@ -1267,7 +1267,7 @@
   source: wiki
 - id: epee_rudimentaire
   name: Epée rudimentaire
-  image: 30305631-1-.gif
+  image: Epée_rudimentaire.gif
   category: weapon
   slot: arme
   durability: 40
@@ -1340,7 +1340,7 @@
   source: wiki
 - id: fiole_d_anti_poison_leger
   name: Fiole d'anti poison léger
-  image: 23829053.gif
+  image: Fiole_d'anti_poison_léger.gif
   category: artefact
   slot: ""
   durability: 0
@@ -1352,7 +1352,7 @@
   source: wiki
 - id: fleches
   name: Flèches
-  image: 52679610.gif
+  image: Flèches.gif
   category: weapon
   slot: ""
   durability: 0
@@ -1361,7 +1361,7 @@
   source: wiki
 - id: fleches_des_anciens
   name: Flèches des anciens
-  image: 41634861.gif
+  image: Flèches_des_anciens.gif
   category: weapon
   slot: ""
   durability: 0
@@ -1370,7 +1370,7 @@
   source: wiki
 - id: fleches_doum_doum
   name: Flèches doum-doum
-  image: 33251295.gif
+  image: Flèches_doum-doum.gif
   category: weapon
   slot: ""
   durability: 0
@@ -1455,7 +1455,7 @@
   source: wiki
 - id: fronde_de_chasse
   name: Fronde de chasse
-  image: 25750960.gif
+  image: Fronde_de_chasse.gif
   category: weapon
   slot: arme
   durability: 30
@@ -1497,7 +1497,7 @@
   source: wiki
 - id: gant_droit_en_cuir
   name: Gant droit en cuir
-  image: 15161826.gif
+  image: Gant_droit_en_cuir.gif
   category: clothing
   slot: main_droite
   durability: 20
@@ -1515,7 +1515,7 @@
   source: wiki
 - id: gant_droit_en_maille
   name: Gant droit en maille
-  image: 54987958.gif
+  image: Gant_droit_en_maille.gif
   category: clothing
   slot: main_droite
   durability: 30
@@ -1561,7 +1561,7 @@
   source: wiki
 - id: gant_gauche_en_cuir
   name: Gant gauche en cuir
-  image: 30913000.gif
+  image: Gant_gauche_en_cuir.gif
   category: clothing
   slot: main_gauche
   durability: 20
@@ -1579,7 +1579,7 @@
   source: wiki
 - id: gant_gauche_en_maille
   name: Gant gauche en maille
-  image: 81278433.gif
+  image: Gant_gauche_en_maille_.gif
   category: clothing
   slot: main_gauche
   durability: 30
@@ -1588,7 +1588,7 @@
   source: wiki
 - id: gant_gauche_en_tissu
   name: Gant gauche en tissu
-  image: 38960753.gif
+  image: Gant_gauche_en_tissu.gif
   category: clothing
   slot: main_gauche
   durability: 5
@@ -1738,7 +1738,7 @@
   source: wiki
 - id: griffe_droite_d_ours_blanc
   name: Griffe droite d'ours blanc
-  image: Griffedroiteours.gif
+  image: Griffe_droite_d'ours_blanc.gif
   category: weapon
   slot: arme
   durability: 100
@@ -1748,7 +1748,7 @@
   source: wiki
 - id: griffe_gauche_d_ours_blanc
   name: Griffe gauche d'ours blanc
-  image: Griffegaucheours.gif
+  image: Griffe_gauche_d'ours_blanc.gif
   category: weapon
   slot: arme
   durability: 100
@@ -1788,7 +1788,7 @@
   source: wiki
 - id: hache_de_ceremonie
   name: Hache de cérémonie
-  image: 600299.gif
+  image: Hache_de_cérémonie.gif
   category: weapon
   slot: arme
   durability: 30
@@ -1801,7 +1801,7 @@
   source: wiki
 - id: hache_double_rudimentaire
   name: Hache double rudimentaire
-  image: 53103012.gif
+  image: Hache_double_rudimentaire.gif
   category: weapon
   slot: arme
   durability: 50
@@ -1814,7 +1814,7 @@
   source: wiki
 - id: hache_rudimentaire
   name: Hache rudimentaire
-  image: 97517575.gif
+  image: Hache_rudimentaire.gif
   category: weapon
   slot: arme
   durability: 30
@@ -1826,7 +1826,7 @@
   source: wiki
 - id: haka_burger
   name: Haka burger
-  image: 4821717.gif
+  image: Haka_burger.gif
   category: artefact
   slot: ""
   durability: 0
@@ -1837,7 +1837,7 @@
   source: wiki
 - id: haka_frites
   name: Haka frites
-  image: 15019436.gif
+  image: Haka_frites.gif
   category: artefact
   slot: ""
   durability: 0
@@ -1848,7 +1848,7 @@
   source: wiki
 - id: haka_soda
   name: Haka soda
-  image: 45464463.gif
+  image: Haka_soda.gif
   category: artefact
   slot: ""
   durability: 0
@@ -1859,7 +1859,7 @@
   source: wiki
 - id: hallebarde
   name: Hallebarde
-  image: 48620041.gif
+  image: Hallebarde.gif
   category: weapon
   slot: arme
   durability: 100
@@ -1906,7 +1906,7 @@
   source: wiki
 - id: haut_de_cuissarde_brigandin
   name: Haut de cuissarde brigandin
-  image: 7719009.gif
+  image: Haut_de_cuissarde_brigandin.gif
   category: clothing
   slot: jambes
   durability: 40
@@ -1974,7 +1974,7 @@
   source: wiki
 - id: javelot
   name: Javelot
-  image: 16138789.gif
+  image: Javelot.gif
   category: weapon
   slot: arme
   durability: 50
@@ -2068,7 +2068,7 @@
   source: wiki
 - id: livre_d_armes_1
   name: Livre d'armes 1
-  image: 6279546.gif
+  image: Livre_d'arme_1.gif
   category: book
   slot: ""
   durability: 0
@@ -2076,7 +2076,7 @@
   source: wiki
 - id: livre_d_armes_2
   name: Livre d'armes 2
-  image: 1687642.gif
+  image: Livre_d'arme_2.gif
   category: book
   slot: ""
   durability: 0
@@ -2084,7 +2084,7 @@
   source: wiki
 - id: livre_d_armes_3
   name: Livre d'armes 3
-  image: 67859372.gif
+  image: Livre_d'arme_3.gif
   category: book
   slot: ""
   durability: 0
@@ -2092,7 +2092,7 @@
   source: wiki
 - id: livre_d_armes_4
   name: Livre d'armes 4
-  image: 46768146.gif
+  image: Livre_d'arme_4.gif
   category: book
   slot: ""
   durability: 0
@@ -2100,7 +2100,7 @@
   source: wiki
 - id: livre_d_armes_5
   name: Livre d'armes 5
-  image: 50464838.gif
+  image: Livre_d'arme_5.gif
   category: book
   slot: ""
   durability: 0
@@ -2108,7 +2108,7 @@
   source: wiki
 - id: livre_d_herbologie_1
   name: Livre d'herbologie 1
-  image: 26785514.gif
+  image: Livre_d'herbologie_1.gif
   category: book
   slot: ""
   durability: 0
@@ -2116,7 +2116,7 @@
   source: wiki
 - id: livre_d_herbologie_2
   name: Livre d'herbologie 2
-  image: 15618783.gif
+  image: Livre_d'herbologie_2.gif
   category: book
   slot: ""
   durability: 0
@@ -2124,7 +2124,7 @@
   source: wiki
 - id: livre_d_herbologie_3
   name: Livre d'herbologie 3
-  image: 51123832.gif
+  image: Livre_d'herbologie_3.gif
   category: book
   slot: ""
   durability: 0
@@ -2132,7 +2132,7 @@
   source: wiki
 - id: livre_d_herbologie_4
   name: Livre d'herbologie 4
-  image: '''herbologie_4.gif'
+  image: Livre_d'herbologie_4.gif
   category: book
   slot: ""
   durability: 0
@@ -2140,7 +2140,7 @@
   source: wiki
 - id: livre_d_outillage_1
   name: Livre d'outillage 1
-  image: 41031713.gif
+  image: Livre_d'outillage_1.gif
   category: book
   slot: ""
   durability: 0
@@ -2148,7 +2148,7 @@
   source: wiki
 - id: livre_d_outillage_2
   name: Livre d'outillage 2
-  image: 43121834.gif
+  image: Livre_d'outillage_2.gif
   category: book
   slot: ""
   durability: 0
@@ -2156,7 +2156,7 @@
   source: wiki
 - id: livre_d_outillage_3
   name: Livre d'outillage 3
-  image: 58736433.gif
+  image: Livre_d'outillage_3.gif
   category: book
   slot: ""
   durability: 0
@@ -2172,7 +2172,7 @@
   source: wiki
 - id: livre_d_outillage_5
   name: Livre d'outillage 5
-  image: 99385746.gif
+  image: Livre_d'outillage_5.gif
   category: book
   slot: ""
   durability: 0
@@ -2180,7 +2180,7 @@
   source: wiki
 - id: livre_d_outillage_6
   name: Livre d'outillage 6
-  image: Outillage6.gif
+  image: Livre_d'outillage_6.gif
   category: book
   slot: ""
   durability: 0
@@ -2188,7 +2188,7 @@
   source: wiki
 - id: livre_de_chasse_1
   name: Livre de chasse 1
-  image: 81488669.gif
+  image: Livre_de_chasse_1.gif
   category: book
   slot: ""
   durability: 0
@@ -2196,7 +2196,7 @@
   source: wiki
 - id: livre_de_chasse_2
   name: Livre de chasse 2
-  image: 50814494.gif
+  image: Livre_de_chasse_2.gif
   category: book
   slot: ""
   durability: 0
@@ -2204,7 +2204,7 @@
   source: wiki
 - id: livre_de_chasse_3
   name: Livre de chasse 3
-  image: 32775542.gif
+  image: Livre_de_chasse_3.gif
   category: book
   slot: ""
   durability: 0
@@ -2244,7 +2244,7 @@
   source: wiki
 - id: livre_de_cuisine_1
   name: Livre de cuisine 1
-  image: 24490393.gif
+  image: Livre_de_cuisine_1.gif
   category: book
   slot: ""
   durability: 0
@@ -2252,7 +2252,7 @@
   source: wiki
 - id: livre_de_cuisine_2
   name: Livre de cuisine 2
-  image: 73911472.gif
+  image: Livre_de_cuisine_2.gif
   category: book
   slot: ""
   durability: 0
@@ -2268,7 +2268,7 @@
   source: wiki
 - id: livre_de_metallurgie_2
   name: Livre de métallurgie 2
-  image: Livre_métallurgie_2.gif
+  image: Livre_de_métallurgie_2.gif
   category: book
   slot: ""
   durability: 0
@@ -2300,7 +2300,7 @@
   source: wiki
 - id: livre_de_mineralogie_1
   name: Livre de minéralogie 1
-  image: Livre_minéralogie_1.gif
+  image: Livre_de_minéralogie_1.gif
   category: book
   slot: ""
   durability: 0
@@ -2308,7 +2308,7 @@
   source: wiki
 - id: livre_de_mineralogie_2
   name: Livre de minéralogie 2
-  image: Livre_minéralogie_2.gif
+  image: Livre_de_minéralogie_2.gif
   category: book
   slot: ""
   durability: 0
@@ -2340,7 +2340,7 @@
   source: wiki
 - id: livre_de_peche_1
   name: Livre de pêche 1
-  image: 28139186.gif
+  image: Livre_de_pêche_1.gif
   category: book
   slot: ""
   durability: 0
@@ -2348,7 +2348,7 @@
   source: wiki
 - id: livre_de_peche_2
   name: Livre de pêche 2
-  image: 47112683.gif
+  image: Livre_de_pêche_2.gif
   category: book
   slot: ""
   durability: 0
@@ -2356,7 +2356,7 @@
   source: wiki
 - id: livre_de_peche_3
   name: Livre de pêche 3
-  image: 34155537.gif
+  image: Livre_de_pêche_3.gif
   category: book
   slot: ""
   durability: 0
@@ -2364,7 +2364,7 @@
   source: wiki
 - id: livre_de_peche_4
   name: Livre de pêche 4
-  image: 16720511.gif
+  image: Livre_de_pêche_4.gif
   category: book
   slot: ""
   durability: 0
@@ -2372,7 +2372,7 @@
   source: wiki
 - id: livre_de_peche_5
   name: Livre de pêche 5
-  image: 90282627.gif
+  image: Livre_de_pêche_5.gif
   category: book
   slot: ""
   durability: 0
@@ -2380,7 +2380,7 @@
   source: wiki
 - id: livre_de_poterie
   name: Livre de poterie
-  image: 59544999.gif
+  image: Livre_de_poterie_1.gif
   category: book
   slot: ""
   durability: 0
@@ -2388,7 +2388,7 @@
   source: wiki
 - id: livre_de_zoologie_1
   name: Livre de zoologie 1
-  image: 27059195.gif
+  image: Livre_de_zoologie_1.gif
   category: book
   slot: ""
   durability: 0
@@ -2396,7 +2396,7 @@
   source: wiki
 - id: livre_de_zoologie_2
   name: Livre de zoologie 2
-  image: 26230387.gif
+  image: Livre_de_zoologie_2.gif
   category: book
   slot: ""
   durability: 0
@@ -2420,7 +2420,7 @@
   source: wiki
 - id: livre_de_zoologie_5
   name: Livre de zoologie 5
-  image: 90160262.gif
+  image: Livre_de_zoologie_5.gif
   category: book
   slot: ""
   durability: 0
@@ -2428,7 +2428,7 @@
   source: wiki
 - id: livre_de_zoologie_6
   name: Livre de zoologie 6
-  image: 20607516.gif
+  image: Livre_de_zoologie_6.gif
   category: book
   slot: ""
   durability: 0
@@ -2436,7 +2436,7 @@
   source: wiki
 - id: livre_de_zoologie_7
   name: Livre de zoologie 7
-  image: 31283112.gif
+  image: Livre_de_zoologie_7.gif
   category: book
   slot: ""
   durability: 0
@@ -2460,7 +2460,7 @@
   source: wiki
 - id: livre_du_forgeron_1
   name: Livre du forgeron 1
-  image: 2337402.gif
+  image: Livre_du_forgeron_1.gif
   category: book
   slot: ""
   durability: 0
@@ -2468,7 +2468,7 @@
   source: wiki
 - id: livre_du_forgeron_2
   name: Livre du forgeron 2
-  image: Livre_forgeron_2.gif
+  image: Livre_du_forgeron_2.gif
   category: book
   slot: ""
   durability: 0
@@ -2476,7 +2476,7 @@
   source: wiki
 - id: livre_du_forgeron_3
   name: Livre du forgeron 3
-  image: Livre_forgeron_3.gif
+  image: Livre_du_forgeron_3.gif
   category: book
   slot: ""
   durability: 0
@@ -2484,7 +2484,7 @@
   source: wiki
 - id: livre_du_forgeron_4
   name: Livre du forgeron 4
-  image: 61153051.gif
+  image: Livre_du_forgeron_4.gif
   category: book
   slot: ""
   durability: 0
@@ -2530,7 +2530,7 @@
   source: wiki
 - id: maillet_en_fonte
   name: Maillet en fonte
-  image: 18464623.gif
+  image: Maillet_en_fonte.gif
   category: artefact
   slot: ""
   durability: 0
@@ -2590,7 +2590,7 @@
   source: wiki
 - id: manuel_de_survie_1
   name: Manuel de survie 1
-  image: 10026539.gif
+  image: Manuel_de_survie_1.gif
   category: book
   slot: ""
   durability: 0
@@ -2598,7 +2598,7 @@
   source: wiki
 - id: manuel_de_survie_2
   name: Manuel de survie 2
-  image: 67220898.gif
+  image: Manuel_de_survie_2.gif
   category: book
   slot: ""
   durability: 0
@@ -2606,7 +2606,7 @@
   source: wiki
 - id: manuel_de_survie_3
   name: Manuel de survie 3
-  image: 68172886.gif
+  image: Manuel_de_survie_3.gif
   category: book
   slot: ""
   durability: 0
@@ -2614,7 +2614,7 @@
   source: wiki
 - id: manuel_de_survie_4
   name: Manuel de survie 4
-  image: 46617503.gif
+  image: Manuel_de_survie_4.gif
   category: book
   slot: ""
   durability: 0
@@ -2622,7 +2622,7 @@
   source: wiki
 - id: manuel_de_survie_5
   name: Manuel de survie 5
-  image: 18859664.gif
+  image: Manuel_de_survie_5.gif
   category: book
   slot: ""
   durability: 0
@@ -2630,7 +2630,7 @@
   source: wiki
 - id: manuel_de_survie_6
   name: Manuel de survie 6
-  image: 23387425.gif
+  image: Manuel_de_survie_6.gif
   category: book
   slot: ""
   durability: 0
@@ -2666,7 +2666,7 @@
   source: wiki
 - id: marteau_pointe
   name: Marteau-pointe
-  image: 81006986.gif
+  image: Marteau-pointe.gif
   category: artefact
   slot: ""
   durability: 0
@@ -3277,7 +3277,7 @@
   source: wiki
 - id: pistolet_a_silex
   name: Pistolet à silex
-  image: 8948755.gif
+  image: Pistolet_à_silex.gif
   category: weapon
   slot: arme
   durability: 200
@@ -3598,7 +3598,7 @@
   source: wiki
 - id: sabre_pirate
   name: Sabre pirate
-  image: 36338109.gif
+  image: Sabre_pirate.gif
   category: weapon
   slot: arme
   durability: 100
@@ -3631,7 +3631,7 @@
   source: wiki
 - id: sagaie
   name: Sagaie
-  image: 83583135.gif
+  image: Sagaie.gif
   category: weapon
   slot: arme
   durability: 20
@@ -3644,7 +3644,7 @@
   source: wiki
 - id: sagaie_lourde
   name: Sagaie lourde
-  image: 35352569.gif
+  image: Sagaie_lourde.gif
   category: weapon
   slot: arme
   durability: 40
@@ -3666,7 +3666,7 @@
   source: wiki
 - id: sarbacane_etrange
   name: Sarbacane étrange
-  image: 56696334.gif
+  image: Sarbacane_étrange.gif
   category: weapon
   slot: arme
   durability: 20
@@ -3715,7 +3715,7 @@
   source: wiki
 - id: slip_d_angelstar
   name: Slip d'Angelstar
-  image: 59929815.gif
+  image: Slip_d'Angelstar.gif
   category: clothing
   slot: jambes
   durability: 5
@@ -3861,7 +3861,7 @@
   source: wiki
 - id: tube_d_aspirine
   name: Tube d'aspirine
-  image: Tube_aspirine.gif
+  image: Tube_d'aspirine.gif
   category: artefact
   slot: ""
   durability: 0
@@ -3910,7 +3910,7 @@
   source: wiki
 - id: veste_brigandine
   name: Veste brigandine
-  image: 69369086.gif
+  image: Veste_brigandine.gif
   category: clothing
   slot: corps
   durability: 40
@@ -3965,7 +3965,7 @@
   source: wiki
 - id: veste_en_peau_d_ours_blanc
   name: Veste en peau d'ours blanc
-  image: Vesteours.gif
+  image: Veste_en_peau_d'ours_blanc.gif
   category: clothing
   slot: corps
   durability: 40

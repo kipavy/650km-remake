@@ -37,13 +37,20 @@
         #jouer-top #equipement-attaque, #jouer-top #equipement-defense { float: left; width: 52px; height: 51px; padding: 0; }
         #jouer-top #equipement-attaque p, #jouer-top #equipement-defense p { margin-left: 0; padding-top: 8px; }
         #jouer-top #equipement .equipement-case img { width: 48px; height: 48px; margin-top: 1px; }
+        /* wear gauge: style.css .equipement-jauge (frame cadre_equipement.gif, 50x6) holds a 4 px image that
+           was not archived; a plain bar stands for it, narrowed to the 52 px slots of this panel */
+        .equipement-jauge span { display: block; height: 4px; margin: 1px 0 0 6px; background: #9b856d; }
+        #jouer-top #equipement .equipement-jauge { width: 52px; }
+        #jouer-top #equipement .equipement-jauge span { margin-left: 2px; }
         /* « > Actualiser » after the objectives legend */
         #objectifs .actualiser { color: #505050; font-weight: normal; font-style: italic; }
         #resultat #maladie { margin: 8px 6px 0; font-weight: bold; }
         #resultat #journal { margin: 8px 6px 0; color: #9B856D; }
         /* combat sheet: the #combat-* rules of the original combat page, narrowed to the result box */
-        #resultat { overflow-y: auto; }
+        #resultat { overflow-y: auto; overflow-x: hidden; }
         #resultat #combat-gauche { width: auto; }
+        /* flash messages are 700 px wide in style.css (full-width page band); here they sit in the result box */
+        #resultat #message, #resultat #message-information, #resultat #message-erreur { width: auto; }
         #resultat .combat-round { padding-left: 0; }
         /* action icons are POST buttons */
         .action-icone button, #actions-disponibles button { border: 0; padding: 0; background: none; cursor: pointer; }
@@ -57,6 +64,13 @@
         #se-nourrir .submit { float: right; margin: 20px 5px 0 0; width: 60px; }
         /* big map: current cell outlined (style.css sizes #position-actuelle but its image is not archived) */
         #grande-carte #zecarte #position-actuelle { box-shadow: inset 0 0 0 3px #cd4f41; }
+        /* inventory: rows start on the left (elements may grow past 60 px with long descriptions); the Équiper /
+           Utiliser forms stand where the original floated its links (.inventaire-element-quantite a) */
+        .inventaire-bloc .inventaire-element-gauche { clear: left; }
+        .inventaire-bloc .inventaire-element-gauche, .inventaire-bloc .inventaire-element-droit, .inventaire-element-texte { height: auto; min-height: 60px; }
+        .inventaire-element-quantite form { float: right; display: inline; margin: 0 0 0 4px; }
+        .inventaire-element-quantite input { width: 3em; font-size: 8pt; }
+        .inventaire-element-quantite button { font-size: 8pt; }
     </style>
 </head>
 
@@ -102,12 +116,12 @@
                 <li><a id="acampement" href="/jeu/campement.html" title="Campement">Campement</a></li>
                 <li><a id="aaptitudes" href="/jeu/aptitudes.html" title="Aptitudes">Aptitudes</a></li>
                 <li><a id="aressources" href="/jeu/inventaire.html" title="Ressources">Ressources</a></li>
-                <li><a id="aartefacts">Artefacts</a></li>
-                <li><a id="alivres">Livres</a></li>
-                <li><a id="aequipment">Équipement</a></li>
-                <li><a id="abidouilles">Bidouilles</a></li>
-                <li><a id="aoutils">Outils</a></li>
-                <li><a id="aobjets_quete">Objets de quête</a></li>
+                <li><a id="aartefacts" href="/jeu/inventaire.html#artefacts" title="Artefacts">Artefacts</a></li>
+                <li><a id="alivres" href="/jeu/inventaire.html#livres" title="Livres">Livres</a></li>
+                <li><a id="aequipment" href="/jeu/inventaire.html#equipements" title="Équipement">Équipement</a></li>
+                <li><a id="abidouilles" href="/jeu/inventaire.html#bidouilles" title="Bidouilles">Bidouilles</a></li>
+                <li><a id="aoutils" href="/jeu/inventaire.html#outils" title="Outils">Outils</a></li>
+                <li><a id="aobjets_quete" href="/jeu/inventaire.html#objets-quete" title="Objets de quête">Objets de quête</a></li>
                 <li><a id="afabrication" href="/jeu/fabrication.html" title="Fabrication">Fabrication</a></li>
                 <li><a id="adevotion">Dévotion</a></li>
             </ul>

@@ -96,6 +96,102 @@
 - ilot : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — Melanah : 7 lagons + l'îlot = 8 maritimes
 - rocher_pourpre : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — Namoha : 18 lagons + le rocher pourpre = 19 maritimes ; « jumeau » du Lagon
 
+## Images
+
+- objet arc_de_chasse : "93666884.gif" absent des images archivées, remplacé par Arc_de_chasse.gif
+- objet arc_des_anciens : "Arc_ancien.gif" absent des images archivées, remplacé par Arc_des_anciens.gif
+- objet arc_rudimentaire : "30270581.gif" absent des images archivées, remplacé par Arc_rudimentaire.gif
+- objet balai_a_pelouse : "5886458.gif" absent des images archivées, remplacé par Balai_à_pelouse.gif
+- objet balai_brosse : "5791961.gif" absent des images archivées, remplacé par Balai-brosse.gif
+- objet boomerang_en_ivoire : "85176814.gif" absent des images archivées, remplacé par Boomerang_en_ivoire.gif
+- objet boomerang_en_os : "86776261.gif" absent des images archivées, remplacé par Boomerang_en_os.gif
+- objet casse_noisette : "30652918.gif" absent des images archivées, remplacé par Casse-noisette.gif
+- objet chaussettes_en_cuir : "1848173.gif" absent des images archivées, remplacé par Chaussettes_en_cuir.gif
+- objet ciseaux_a_tole : "77577809.gif" absent des images archivées, remplacé par Ciseaux_à_tôle.gif
+- objet coutelas_en_os : "66051936.gif" absent des images archivées, remplacé par Coutelas_en_os.gif
+- objet epee_de_ceremonie : "Epee_de_ceremonie.gif" absent des images archivées, remplacé par Epée_de_cérémonie.gif
+- objet epee_rudimentaire : "30305631-1-.gif" absent des images archivées, remplacé par Epée_rudimentaire.gif
+- objet fiole_d_anti_poison_leger : "23829053.gif" absent des images archivées, remplacé par Fiole_d'anti_poison_léger.gif
+- objet fleches : "52679610.gif" absent des images archivées, remplacé par Flèches.gif
+- objet fleches_des_anciens : "41634861.gif" absent des images archivées, remplacé par Flèches_des_anciens.gif
+- objet fleches_doum_doum : "33251295.gif" absent des images archivées, remplacé par Flèches_doum-doum.gif
+- objet fronde_de_chasse : "25750960.gif" absent des images archivées, remplacé par Fronde_de_chasse.gif
+- objet gant_droit_en_cuir : "15161826.gif" absent des images archivées, remplacé par Gant_droit_en_cuir.gif
+- objet gant_droit_en_maille : "54987958.gif" absent des images archivées, remplacé par Gant_droit_en_maille.gif
+- objet gant_gauche_en_cuir : "30913000.gif" absent des images archivées, remplacé par Gant_gauche_en_cuir.gif
+- objet gant_gauche_en_maille : "81278433.gif" absent des images archivées, remplacé par Gant_gauche_en_maille_.gif (nom de fichier proche)
+- objet gant_gauche_en_tissu : "38960753.gif" absent des images archivées, remplacé par Gant_gauche_en_tissu.gif
+- objet griffe_droite_d_ours_blanc : "Griffedroiteours.gif" absent des images archivées, remplacé par Griffe_droite_d'ours_blanc.gif
+- objet griffe_gauche_d_ours_blanc : "Griffegaucheours.gif" absent des images archivées, remplacé par Griffe_gauche_d'ours_blanc.gif
+- objet hache_de_ceremonie : "600299.gif" absent des images archivées, remplacé par Hache_de_cérémonie.gif
+- objet hache_double_rudimentaire : "53103012.gif" absent des images archivées, remplacé par Hache_double_rudimentaire.gif
+- objet hache_rudimentaire : "97517575.gif" absent des images archivées, remplacé par Hache_rudimentaire.gif
+- objet haka_burger : "4821717.gif" absent des images archivées, remplacé par Haka_burger.gif
+- objet haka_frites : "15019436.gif" absent des images archivées, remplacé par Haka_frites.gif
+- objet haka_soda : "45464463.gif" absent des images archivées, remplacé par Haka_soda.gif
+- objet hallebarde : "48620041.gif" absent des images archivées, remplacé par Hallebarde.gif
+- objet haut_de_cuissarde_brigandin : "7719009.gif" absent des images archivées, remplacé par Haut_de_cuissarde_brigandin.gif
+- objet javelot : "16138789.gif" absent des images archivées, remplacé par Javelot.gif
+- objet livre_d_armes_1 : "6279546.gif" absent des images archivées, remplacé par Livre_d'arme_1.gif (nom de fichier proche)
+- objet livre_d_armes_2 : "1687642.gif" absent des images archivées, remplacé par Livre_d'arme_2.gif (nom de fichier proche)
+- objet livre_d_armes_3 : "67859372.gif" absent des images archivées, remplacé par Livre_d'arme_3.gif (nom de fichier proche)
+- objet livre_d_armes_4 : "46768146.gif" absent des images archivées, remplacé par Livre_d'arme_4.gif (nom de fichier proche)
+- objet livre_d_armes_5 : "50464838.gif" absent des images archivées, remplacé par Livre_d'arme_5.gif (nom de fichier proche)
+- objet livre_d_herbologie_1 : "26785514.gif" absent des images archivées, remplacé par Livre_d'herbologie_1.gif
+- objet livre_d_herbologie_2 : "15618783.gif" absent des images archivées, remplacé par Livre_d'herbologie_2.gif
+- objet livre_d_herbologie_3 : "51123832.gif" absent des images archivées, remplacé par Livre_d'herbologie_3.gif
+- objet livre_d_herbologie_4 : "'herbologie_4.gif" absent des images archivées, remplacé par Livre_d'herbologie_4.gif
+- objet livre_d_outillage_1 : "41031713.gif" absent des images archivées, remplacé par Livre_d'outillage_1.gif
+- objet livre_d_outillage_2 : "43121834.gif" absent des images archivées, remplacé par Livre_d'outillage_2.gif
+- objet livre_d_outillage_3 : "58736433.gif" absent des images archivées, remplacé par Livre_d'outillage_3.gif
+- objet livre_d_outillage_5 : "99385746.gif" absent des images archivées, remplacé par Livre_d'outillage_5.gif
+- objet livre_d_outillage_6 : "Outillage6.gif" absent des images archivées, remplacé par Livre_d'outillage_6.gif
+- objet livre_de_chasse_1 : "81488669.gif" absent des images archivées, remplacé par Livre_de_chasse_1.gif
+- objet livre_de_chasse_2 : "50814494.gif" absent des images archivées, remplacé par Livre_de_chasse_2.gif
+- objet livre_de_chasse_3 : "32775542.gif" absent des images archivées, remplacé par Livre_de_chasse_3.gif
+- objet livre_de_cuisine_1 : "24490393.gif" absent des images archivées, remplacé par Livre_de_cuisine_1.gif
+- objet livre_de_cuisine_2 : "73911472.gif" absent des images archivées, remplacé par Livre_de_cuisine_2.gif
+- objet livre_de_metallurgie_2 : "Livre_métallurgie_2.gif" absent des images archivées, remplacé par Livre_de_métallurgie_2.gif
+- objet livre_de_mineralogie_1 : "Livre_minéralogie_1.gif" absent des images archivées, remplacé par Livre_de_minéralogie_1.gif
+- objet livre_de_mineralogie_2 : "Livre_minéralogie_2.gif" absent des images archivées, remplacé par Livre_de_minéralogie_2.gif
+- objet livre_de_peche_1 : "28139186.gif" absent des images archivées, remplacé par Livre_de_pêche_1.gif
+- objet livre_de_peche_2 : "47112683.gif" absent des images archivées, remplacé par Livre_de_pêche_2.gif
+- objet livre_de_peche_3 : "34155537.gif" absent des images archivées, remplacé par Livre_de_pêche_3.gif
+- objet livre_de_peche_4 : "16720511.gif" absent des images archivées, remplacé par Livre_de_pêche_4.gif
+- objet livre_de_peche_5 : "90282627.gif" absent des images archivées, remplacé par Livre_de_pêche_5.gif
+- objet livre_de_poterie : "59544999.gif" absent des images archivées, remplacé par Livre_de_poterie_1.gif (nom de fichier proche)
+- objet livre_de_zoologie_1 : "27059195.gif" absent des images archivées, remplacé par Livre_de_zoologie_1.gif
+- objet livre_de_zoologie_2 : "26230387.gif" absent des images archivées, remplacé par Livre_de_zoologie_2.gif
+- objet livre_de_zoologie_5 : "90160262.gif" absent des images archivées, remplacé par Livre_de_zoologie_5.gif
+- objet livre_de_zoologie_6 : "20607516.gif" absent des images archivées, remplacé par Livre_de_zoologie_6.gif
+- objet livre_de_zoologie_7 : "31283112.gif" absent des images archivées, remplacé par Livre_de_zoologie_7.gif
+- objet livre_du_forgeron_1 : "2337402.gif" absent des images archivées, remplacé par Livre_du_forgeron_1.gif
+- objet livre_du_forgeron_2 : "Livre_forgeron_2.gif" absent des images archivées, remplacé par Livre_du_forgeron_2.gif
+- objet livre_du_forgeron_3 : "Livre_forgeron_3.gif" absent des images archivées, remplacé par Livre_du_forgeron_3.gif
+- objet livre_du_forgeron_4 : "61153051.gif" absent des images archivées, remplacé par Livre_du_forgeron_4.gif
+- objet maillet_en_fonte : "18464623.gif" absent des images archivées, remplacé par Maillet_en_fonte.gif
+- objet manuel_de_survie_1 : "10026539.gif" absent des images archivées, remplacé par Manuel_de_survie_1.gif
+- objet manuel_de_survie_2 : "67220898.gif" absent des images archivées, remplacé par Manuel_de_survie_2.gif
+- objet manuel_de_survie_3 : "68172886.gif" absent des images archivées, remplacé par Manuel_de_survie_3.gif
+- objet manuel_de_survie_4 : "46617503.gif" absent des images archivées, remplacé par Manuel_de_survie_4.gif
+- objet manuel_de_survie_5 : "18859664.gif" absent des images archivées, remplacé par Manuel_de_survie_5.gif
+- objet manuel_de_survie_6 : "23387425.gif" absent des images archivées, remplacé par Manuel_de_survie_6.gif
+- objet marteau_pointe : "81006986.gif" absent des images archivées, remplacé par Marteau-pointe.gif
+- objet pistolet_a_silex : "8948755.gif" absent des images archivées, remplacé par Pistolet_à_silex.gif
+- objet sabre_pirate : "36338109.gif" absent des images archivées, remplacé par Sabre_pirate.gif
+- objet sagaie : "83583135.gif" absent des images archivées, remplacé par Sagaie.gif
+- objet sagaie_lourde : "35352569.gif" absent des images archivées, remplacé par Sagaie_lourde.gif
+- objet sarbacane_etrange : "56696334.gif" absent des images archivées, remplacé par Sarbacane_étrange.gif
+- objet slip_d_angelstar : "59929815.gif" absent des images archivées, remplacé par Slip_d'Angelstar.gif
+- objet tube_d_aspirine : "Tube_aspirine.gif" absent des images archivées, remplacé par Tube_d'aspirine.gif
+- objet veste_brigandine : "69369086.gif" absent des images archivées, remplacé par Veste_brigandine.gif
+- objet veste_en_peau_d_ours_blanc : "Vesteours.gif" absent des images archivées, remplacé par Veste_en_peau_d'ours_blanc.gif
+
+## Images manquantes
+
+- objet fouet_en_ivoire : "78178999.gif\u200e" absent des images archivées
+- objet petit_moulin_a_eau_rudimentaire : "" absent des images archivées
+
 ## Livres
 
 - Livre du forgeron : le volume 2 est numéroté 1 sur Livres.wiki (doublon) ; renuméroté 2

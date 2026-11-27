@@ -58,6 +58,7 @@ func Extract(dir string) (*Bundle, *Log, error) {
 		return nil, nil, err
 	}
 	reconcileAnimalsAndDiseases(b, log)
+	fixImages(b, dir, log)
 	resolveGrants(b, log)
 
 	for _, id := range sortedKeys(mapMarine) {

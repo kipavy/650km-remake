@@ -123,8 +123,8 @@ func TestRealDataPlan2(t *testing.T) {
 	}
 	e.setState(t, func(s *game.State) { s.Vitals[content.Energie] = 50 })
 	inv := e.get(t, ck, "/jeu/inventaire.html")
-	if !strings.Contains(inv, `name="use" value="sachet_de_the"`) || !strings.Contains(inv, "<legend>Objets de quête</legend>") {
-		t.Error("inventaire.html: no Utiliser for the tea or no quest objects")
+	if !strings.Contains(inv, `name="use" value="sachet_de_the"`) || !strings.Contains(inv, `<h2 id="artefacts">Artefacts</h2>`) {
+		t.Error("inventaire.html: no Utiliser for the tea or no Artefacts section")
 	}
 	post("/jeu/inventaire.html", "/jeu/inventaire.html", url.Values{"use": {"sachet_de_the"}, "n": {"1"}})
 	if s := e.state(t); s.Vitals[content.Energie] != 80 || s.Inventory["sachet_de_the"] != cfg.StartTea-1 {

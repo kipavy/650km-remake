@@ -284,3 +284,13 @@ deviné à −2 % de santé par heure. Les liens de remède du rhume pointent ve
 Maladies en jeu et objets utilisables (données prêtes, logique
 dans les tâches suivantes du plan 2), appâts, pêche en bassin, artefacts sans effet modélisé,
 artefacts de chasse, quêtes et objets de quête, ruines, amis, météo, l'île de Nowel.
+
+## Images d'objets
+
+- Beaucoup d'objets du wiki pointent vers un fichier numéroté (`93666884.gif` pour l'Arc de
+  chasse) qui n'a pas été archivé, alors que l'icône nommée d'après l'objet l'est
+  (`Arc_de_chasse.gif`). L'extracteur garde l'image si elle est archivée, sinon prend
+  `<Nom>.gif|.png|.jpg` (nom exact, espaces en `_`), sinon une table de noms proches
+  (`itemImageFix` de `internal/extract/images.go` : livres d'arme, gant gauche en maille,
+  livre de poterie). 88 objets corrigés ; restent sans image `fouet_en_ivoire` et
+  `petit_moulin_a_eau_rudimentaire` (section « Images manquantes » de `extract-log.md`).

@@ -20,14 +20,31 @@ func TestInventoryShowsWearAPAndBuffs(t *testing.T) {
 	})
 	body := e.get(t, c, "/jeu/inventaire.html")
 	for _, want := range []string{
-		"Arme : <img", "Solidité : 7 / 20", // equipped panel
-		"Fronde x2 (équipé) <span class=\"solidite\">(solidité 7 / 20)</span>",
-		"<legend>Objets de quête</legend>", "Points d'aventure : 12",
-		"<legend>Effets actifs</legend>", "Remède : &#43;10 % Bois jusqu'au 21/11 à 21h32",
+		`<div id="elements">`, `<h2 id="equipements">Équipement</h2>`, `<div class="inventaire-bloc">`,
+		`<div class="inventaire-element-quantite">`, "2 en stock", `<div class="inventaire-element-description">`,
+		"<b>Fronde</b><br />Attaque : &#43;5 | Chasse : &#43;1<br />Solidité : 7 / 20<br />Équipé : Arme",
+		`<h2 id="objets-quete">Objets de quête</h2>`, "12 en stock", "<b>Points d&#39;aventure</b>",
+		`<h2 id="effets">Effets actifs</h2>`, "Actif jusqu&#39;au 21/11 à 21h32", "<b>Remède</b><br />Récolte : &#43;10 % Bois",
 	} {
 		if !strings.Contains(body, want) {
 			t.Errorf("inventaire.html lacks %q", want)
 		}
+	}
+	if strings.Contains(body, `name="equip" value="fronde"`) {
+		t.Error("Équiper offered for an item already equipped")
+	}
+}
+
+func TestInventoryOffersEquipOnlyWhenNotEquipped(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	e.setState(t, func(s *game.State) { s.Inventory["fronde"] = 1 })
+	if !strings.Contains(e.get(t, c, "/jeu/inventaire.html"), `name="equip" value="fronde"`) {
+		t.Fatal("Équiper not offered for an unequipped weapon")
+	}
+	e.setState(t, func(s *game.State) { s.Equipped = map[string]string{"arme": "fronde"} })
+	if strings.Contains(e.get(t, c, "/jeu/inventaire.html"), `name="equip" value="fronde"`) {
+		t.Error("Équiper still offered once equipped")
 	}
 }
 
@@ -40,7 +57,7 @@ func TestEquipmentPanelShowsWearGauge(t *testing.T) {
 		s.Wear = map[string]int{"fronde": 5}
 	})
 	body := e.get(t, c, "/jeu/jouer.html")
-	if !strings.Contains(body, `<div class="equipement-jauge" title="Solidité : 5 / 20"><span class="jauge" style="width:12px`) {
+	if !strings.Contains(body, `<div class="equipement-jauge" title="Solidité : 5 / 20"><span style="width:12px"></span></div>`) {
 		t.Errorf("no wear gauge in #equipement:\n%s", body[strings.Index(body, `id="equipement"`):][:800])
 	}
 }
@@ -55,5 +72,20 @@ func TestJouerShowsTrapsOnTheCell(t *testing.T) {
 	body := e.get(t, c, "/jeu/jouer.html")
 	if !strings.Contains(body, "Piège posé ici : Collet (4 relève(s), prochaine relève à 19h32)") {
 		t.Error("placed trap not described on jouer.html")
+	}
+}
+
+func TestResultatFitsFlashAndCombat(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	body := e.get(t, c, "/jeu/jouer.html")
+	for _, want := range []string{
+		"#resultat { overflow-y: auto; overflow-x: hidden; }",
+		"#resultat #message, #resultat #message-information, #resultat #message-erreur { width: auto; }",
+		"#resultat #combat-gauche { width: auto; }",
+	} {
+		if !strings.Contains(body, want) {
+			t.Errorf("jouer.html glue lacks %q", want)
+		}
 	}
 }

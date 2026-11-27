@@ -33,7 +33,7 @@
             </div>
 
     <div id="equipement">
-        {{range $i, $row := .Equipment}}{{range $j, $c := $row}}{{if and (eq $i 0) (eq $j 0)}}<div id="equipement-attaque"><p>{{$.Attack}}</p></div>{{else if and (eq $i 0) (eq $j 2)}}<div id="equipement-defense"><p>{{$.Defense}}</p></div>{{else}}<div class="equipement-case">{{if $c.Image}}<img src="{{$c.Image}}" alt="{{$c.Name}}" title="{{$c.Name}}" />{{if $c.Solidity}}<div class="equipement-jauge" title="{{$c.Solidity}}"><span class="jauge" style="width:{{$c.WearWidth}}px;height:4px;margin-left:6px;background:#9b856d"></span></div>{{end}}{{else if $c.Silhouette}}<img src="{{$c.Silhouette}}" alt="" />{{end}}</div>{{end}}{{end}}{{end}}
+        {{range $i, $row := .Equipment}}{{range $j, $c := $row}}{{if and (eq $i 0) (eq $j 0)}}<div id="equipement-attaque"><p>{{$.Attack}}</p></div>{{else if and (eq $i 0) (eq $j 2)}}<div id="equipement-defense"><p>{{$.Defense}}</p></div>{{else}}<div class="equipement-case">{{if $c.Image}}<img src="{{$c.Image}}" alt="{{$c.Name}}" title="{{$c.Name}}" />{{if $c.Solidity}}<div class="equipement-jauge" title="{{$c.Solidity}}"><span style="width:{{$c.WearWidth}}px"></span></div>{{end}}{{else if $c.Silhouette}}<img src="{{$c.Silhouette}}" alt="" />{{end}}</div>{{end}}{{end}}{{end}}
     </div>
 </div>
 

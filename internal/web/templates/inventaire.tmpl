@@ -1,41 +1,25 @@
 {{define "content"}}
+{{/* #elements, .inventaire-bloc and the element markup follow style.css and the inventory source quoted on forum:22157.
+     Guesses: one <h2> per #menu-jeu category, the item name in bold at the head of the description, descriptions built
+     from the data (the wiki texts are not extracted), the Effets actifs section, and forms in place of the original links. */}}
+<div id="elements">
 {{template "flash" .Flash}}
-<div id="inventaire">
-    <fieldset>
-        <legend>Équipement porté</legend>
-        {{if .Equipped}}<ul>
-            {{range .Equipped}}<li>{{.Label}} : {{if .Image}}<img src="{{.Image}}" alt="" width="25" height="25" /> {{end}}{{.Name}}{{if .Solidity}} <span class="solidite">({{.Solidity}})</span>{{end}}</li>
-            {{end}}
-        </ul>{{else}}<p>Rien n'est équipé.</p>{{end}}
-    </fieldset>
-    {{with .Buffs}}<fieldset>
-        <legend>Effets actifs</legend>
-        <ul>
-            {{range .}}<li>{{.Name}} : {{.Effect}} jusqu'au {{.Until}}</li>
-            {{end}}
-        </ul>
-    </fieldset>{{end}}
-    {{if or .Resources .Items}}
-    <fieldset>
-        <legend>Ressources</legend>
-        {{if .Resources}}<ul>
-            {{range .Resources}}<li>{{if .Image}}<img src="{{.Image}}" alt="" width="25" height="25" /> {{end}}{{.Name}} x{{.Qty}}{{if .Spoil}} <span class="peremption">(−{{.Spoil}} par jour)</span>{{end}}</li>
-            {{end}}
-        </ul>{{else}}<p>Aucune ressource.</p>{{end}}
-    </fieldset>
-    <fieldset>
-        <legend>Objets</legend>
-        {{if .Items}}<ul>
-            {{range .Items}}<li>{{if .Image}}<img src="{{.Image}}" alt="" width="25" height="25" /> {{end}}{{.Name}} x{{.Qty}}{{if .Equipped}} (équipé){{end}}{{if .Solidity}} <span class="solidite">({{.Solidity}})</span>{{end}}
-                {{if .Equippable}}<form action="/jeu/inventaire.html" method="post" style="display:inline"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><button type="submit" name="equip" value="{{.ID}}">Équiper</button></form>{{end}}
-                {{if .Usable}}<form action="/jeu/inventaire.html" method="post" style="display:inline"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="use" value="{{.ID}}" /><input type="number" name="n" value="1" min="1" max="{{.Qty}}" style="width:4em" /> <button type="submit">Utiliser</button></form>{{end}}</li>
-            {{end}}
-        </ul>{{else}}<p>Aucun objet.</p>{{end}}
-    </fieldset>
-    {{else}}<p>Votre inventaire est vide.</p>{{end}}
-    <fieldset>
-        <legend>Objets de quête</legend>
-        <p>Points d'aventure : {{.AP}}</p>
-    </fieldset>
-</div>
+{{range .Sections}}<h2 id="{{.ID}}">{{.Title}}</h2>
+<div class="inventaire-bloc">
+{{range .Elements}}    <div class="inventaire-element-{{.Side}}">
+        {{if .Image}}<img onMouseOver="affiche('',{{.Name}})" onMouseOut="affiche('cache')" src="{{.Image}}" alt="{{.Name}}" title="" width="60" height="60" />{{end}}
+        <div class="inventaire-element-texte">
+            <div class="inventaire-element-quantite">
+                {{.Stock}}
+                {{if .Equippable}}<form action="/jeu/inventaire.html" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><button type="submit" name="equip" value="{{.ID}}">Équiper</button></form>{{end}}
+                {{if .Usable}}<form action="/jeu/inventaire.html" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="use" value="{{.ID}}" /><input type="number" name="n" value="1" min="1" max="{{.Qty}}" /> <button type="submit">Utiliser</button></form>{{end}}
+            </div>
+            <div class="inventaire-element-description">
+                <b>{{.Name}}</b>{{range .Desc}}<br />{{.}}{{end}}
+            </div>
+        </div>
+    </div>
+{{end}}</div>
+{{else}}<p>Votre inventaire est vide.</p>
+{{end}}</div>
 {{end}}

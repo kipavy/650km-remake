@@ -191,14 +191,121 @@ func (s *server) image(id string) string {
 
 // ---- inventaire ----
 
-type stockView struct {
+// invElement is one .inventaire-element-gauche/droit block (forum:22157 markup): icon,
+// « N en stock » line with the forms, description lines.
+type invElement struct {
 	ID, Name, Image string
-	Qty             int
-	Spoil           int
-	Equippable      bool
+	Side            string // gauche or droit
+	Stock           string
+	Desc            []string
+	Equippable      bool // and not equipped
 	Usable          bool
-	Equipped        bool
-	Solidity        string // of the worn exemplar, "" for items that never wear
+	Qty             int
+}
+
+// invSection is an <h2> of #elements and its .inventaire-bloc; ID is the anchor of the
+// matching #menu-jeu icon.
+type invSection struct {
+	ID, Title string
+	Elements  []invElement
+}
+
+// invSections follows the #menu-jeu icons (Ressources ... Objets de quête); the category of
+// each item section is a guess (no original inventory listing survives).
+var invSections = []struct{ id, title string }{
+	{"ressources", "Ressources"}, {"effets", "Effets actifs"}, {"artefacts", "Artefacts"}, {"livres", "Livres"},
+	{"equipements", "Équipement"}, {"bidouilles", "Bidouilles"}, {"outils", "Outils"}, {"objets-quete", "Objets de quête"},
+}
+
+var categorySection = map[string]string{
+	"artefact": "artefacts", "book": "livres", "weapon": "equipements", "clothing": "equipements", "shield": "equipements",
+	"bidouille": "bidouilles", "tool": "outils", "camp": "outils",
+}
+
+// vitalEffects formats vital changes as in the original descriptions: « Santé : +1% | Faim : +2% ».
+func vitalEffects[N int | float64](m map[content.Vital]N) string {
+	var parts []string
+	for _, vn := range diseaseVitals {
+		if x, ok := m[vn.v]; ok && x != 0 {
+			sign := "+"
+			if x < 0 {
+				sign = "-"
+			}
+			parts = append(parts, vn.name+" : "+sign+strings.Replace(strconv.FormatFloat(math.Abs(float64(x)), 'f', -1, 64), ".", ",", 1)+"%")
+		}
+	}
+	return strings.Join(parts, " | ")
+}
+
+// itemDesc describes an item: stats, solidity, slot, use effects (guess: the wiki
+// descriptions are not extracted).
+func (s *server) itemDesc(st *game.State, it content.Item, slot string) []string {
+	var out []string
+	var stats []string
+	for _, p := range []struct {
+		name string
+		v    int
+	}{{"Attaque", it.Attack}, {"Défense", it.Defense}, {"Chasse", it.Hunt}, {"Pêche", it.Fish}} {
+		if p.v != 0 {
+			stats = append(stats, fmt.Sprintf("%s : %+d", p.name, p.v))
+		}
+	}
+	if len(stats) > 0 {
+		out = append(out, strings.Join(stats, " | "))
+	}
+	if left, total, ok := s.solidity(st, it.ID); ok {
+		out = append(out, fmt.Sprintf("Solidité : %d / %d", left, total))
+	}
+	if slot != "" {
+		out = append(out, "Équipé : "+slotLabel(slot))
+	}
+	if it.TrapUses > 0 {
+		out = append(out, fmt.Sprintf("Relevable %d fois", it.TrapUses))
+	}
+	if u := it.Use; u != nil {
+		if v := vitalEffects(u.Vital); v != "" {
+			out = append(out, v)
+		}
+		if len(u.Cures) > 0 {
+			names := make([]string, len(u.Cures))
+			for i, id := range u.Cures {
+				names[i] = s.content.Diseases[id].Name
+			}
+			if u.ReduceDiseaseHours > 0 {
+				out = append(out, fmt.Sprintf("Raccourcit de %d h : %s", u.ReduceDiseaseHours, strings.Join(names, ", ")))
+			} else {
+				out = append(out, "Soigne : "+strings.Join(names, ", "))
+			}
+		}
+		if u.LeaveComa {
+			out = append(out, "Fait sortir du coma")
+		}
+		if g := s.gatherEffects(u.Gather); g != "" {
+			out = append(out, fmt.Sprintf("Récolte : %s pendant %d h", g, u.DurationHours))
+		}
+	}
+	return out
+}
+
+// gatherEffects formats gathering bonuses: « +10 % Os, +5 % Bois ».
+func (s *server) gatherEffects(g map[string]float64) string {
+	ids := make([]string, 0, len(g))
+	for id := range g {
+		ids = append(ids, id)
+	}
+	sort.Strings(ids)
+	parts := make([]string, len(ids))
+	for i, id := range ids {
+		parts[i] = "+" + percent(g[id]) + " % " + s.name(id)
+	}
+	return strings.Join(parts, ", ")
+}
+
+func slotLabel(slot string) string {
+	if l := slotLabels[slot]; l != "" {
+		return l
+	}
+	return slot
 }
 
 // percent formats a fraction as a French percentage number (0.1 -> "10", 0.125 -> "12,5").
@@ -207,7 +314,7 @@ func percent(x float64) string {
 }
 
 type slotView struct {
-	Slot, Label, Name, Image, Silhouette string
+	Slot, Name, Image, Silhouette string
 	Solidity                             string // "Solidité : 7 / 20", "" for items that never wear
 	WearWidth                            int    // px of the #equipement gauge
 }
@@ -236,10 +343,7 @@ func (s *server) solidity(st *game.State, id string) (left, total int, ok bool) 
 
 // equippedView describes the item id equipped in slot, with its solidity.
 func (s *server) equippedView(st *game.State, slot, id string) slotView {
-	v := slotView{Slot: slot, Label: slotLabels[slot], Name: s.name(id), Image: s.image(id)}
-	if v.Label == "" {
-		v.Label = slot
-	}
+	v := slotView{Slot: slot, Name: s.name(id), Image: s.image(id)}
 	if left, total, ok := s.solidity(st, id); ok {
 		v.Solidity = fmt.Sprintf("Solidité : %d / %d", left, total)
 		v.WearWidth = left * wearGaugeWidth / total
@@ -247,14 +351,12 @@ func (s *server) equippedView(st *game.State, slot, id string) slotView {
 	return v
 }
 
-type buffView struct{ Name, Effect, Until string }
+// apImage is the wiki icon of an adventure point.
+const apImage = "Point_d'aventure.gif"
 
 type inventaireData struct {
 	pageBase
-	Resources, Items []stockView
-	Equipped         []slotView
-	AP               int
-	Buffs            []buffView
+	Sections []invSection // non-empty sections only
 }
 
 func (s *server) inventaire(w http.ResponseWriter, r *http.Request) {
@@ -262,51 +364,61 @@ func (s *server) inventaire(w http.ResponseWriter, r *http.Request) {
 	if !ok {
 		return
 	}
-	d := inventaireData{pageBase: s.base(w, r, &st), AP: st.AP}
-	equipped := map[string]bool{}
+	d := inventaireData{pageBase: s.base(w, r, &st)}
+	bySection := map[string][]invElement{}
+	slotOf := map[string]string{}
 	for slot, id := range st.Equipped {
-		equipped[id] = true
-		d.Equipped = append(d.Equipped, s.equippedView(&st, slot, id))
+		slotOf[id] = slot
 	}
-	for _, b := range st.Buffs {
-		if !s.now().Before(b.Until) {
-			continue
-		}
-		ids := make([]string, 0, len(b.Gather))
-		for id := range b.Gather {
-			ids = append(ids, id)
-		}
-		sort.Strings(ids)
-		parts := make([]string, len(ids))
-		for i, id := range ids {
-			parts[i] = "+" + percent(b.Gather[id]) + " % " + s.name(id)
-		}
-		d.Buffs = append(d.Buffs, buffView{Name: s.name(b.Item), Effect: strings.Join(parts, ", "),
-			Until: b.Until.In(s.cfg.Location).Format("02/01 à 15h04")})
-	}
-	sort.Slice(d.Equipped, func(i, j int) bool { return d.Equipped[i].Slot < d.Equipped[j].Slot })
 	for id, q := range st.Inventory {
 		if q <= 0 {
 			continue
 		}
-		v := stockView{ID: id, Name: s.name(id), Image: s.image(id), Qty: q}
+		e := invElement{ID: id, Name: s.name(id), Image: s.image(id), Qty: q, Stock: fmt.Sprintf("%d en stock", q)}
 		if rs, ok := s.content.Resources[id]; ok {
-			if rs.Consumable {
-				v.Spoil = rs.SpoilPerDay
+			if rs.Consumable && rs.SpoilPerDay > 0 {
+				e.Desc = append(e.Desc, fmt.Sprintf("Périssables : %d unités perdues chaque jour.", rs.SpoilPerDay))
 			}
-			d.Resources = append(d.Resources, v)
+			if v := vitalEffects(rs.Eat); v != "" {
+				e.Desc = append(e.Desc, v)
+			}
+			bySection["ressources"] = append(bySection["ressources"], e)
 			continue
 		}
-		v.Equippable = s.content.Items[id].Slot != ""
-		v.Usable = s.content.Items[id].Use != nil
-		v.Equipped = equipped[id]
-		if left, total, ok := s.solidity(&st, id); ok {
-			v.Solidity = fmt.Sprintf("solidité %d / %d", left, total)
+		it := s.content.Items[id]
+		e.Equippable = it.Slot != "" && slotOf[id] == ""
+		e.Usable = it.Use != nil
+		e.Desc = s.itemDesc(&st, it, slotOf[id])
+		sec := categorySection[it.Category]
+		if sec == "" {
+			sec = "bidouilles"
 		}
-		d.Items = append(d.Items, v)
+		bySection[sec] = append(bySection[sec], e)
 	}
-	for _, l := range [][]stockView{d.Resources, d.Items} {
-		sort.Slice(l, func(i, j int) bool { return l[i].Name < l[j].Name })
+	for _, b := range st.Buffs {
+		if s.now().Before(b.Until) {
+			bySection["effets"] = append(bySection["effets"], invElement{ID: b.Item, Name: s.name(b.Item), Image: s.image(b.Item),
+				Stock: "Actif jusqu'au " + b.Until.In(s.cfg.Location).Format("02/01 à 15h04"),
+				Desc:  []string{"Récolte : " + s.gatherEffects(b.Gather)}})
+		}
+	}
+	if st.AP > 0 {
+		bySection["objets-quete"] = append(bySection["objets-quete"], invElement{ID: "points_d_aventure", Name: "Points d'aventure",
+			Image: imgURL(apImage), Stock: fmt.Sprintf("%d en stock", st.AP), Desc: []string{"Points d'aventure gagnés à la chasse."}})
+	}
+	for _, sec := range invSections {
+		els := bySection[sec.id]
+		if len(els) == 0 {
+			continue
+		}
+		sort.SliceStable(els, func(i, j int) bool { return els[i].Name < els[j].Name })
+		for i := range els {
+			els[i].Side = "gauche"
+			if i%2 == 1 {
+				els[i].Side = "droit"
+			}
+		}
+		d.Sections = append(d.Sections, invSection{ID: sec.id, Title: sec.title, Elements: els})
 	}
 	s.render(w, "inventaire", d)
 }
