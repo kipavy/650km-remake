@@ -264,17 +264,23 @@ func TestLevelUpGeneratedRefusedIncomplete(t *testing.T) {
 }
 
 func TestProgressGeneratedKinds(t *testing.T) {
-	c := levelContent()
-	c.Animals = map[string]content.Animal{"crabe": {ID: "crabe", Level: 1}}
-	s := levelState()
+	c := huntMini(t) // lapin (2 AP) on plage, requin on lagon
+	c.Levels = levelContent().Levels
+	pl := c.Terrains["plage"]
+	pl.Animals = append(pl.Animals, "tigre")
+	c.Terrains["plage"] = pl
+	rq := c.Animals["requin"]
+	rq.AP = 1
+	c.Animals["requin"] = rq
+	s := newBeach(c)
 	s.Level = 3
 	s.ObjectivesLevel = 3
 	s.Objectives = []content.Objective{
-		{Kind: "kill", Target: "crabe", Count: 3},
+		{Kind: "kill", Target: "lapin", Count: 3},
 		{Kind: "ap", Count: 100},
 		{Kind: "vital", Target: "faim", Count: 80},
 	}
-	s.Kills = map[string]int{"crabe": 3}
+	s.Kills = map[string]int{"lapin": 3}
 	s.AP = 40
 	s.Vitals[content.Faim] = 79
 	ps := Progress(&s, c)
@@ -307,5 +313,124 @@ func TestStaleGeneratedObjectivesRegenerated(t *testing.T) {
 	Repair(&s, c)
 	if s.Objectives[0].Target == "licorne" {
 		t.Error("objective with an unknown target kept")
+	}
+}
+
+// huntableOracle reports whether animal id can be hunted somewhere on island at level n.
+func huntableOracle(c *content.Content, island, id string, n int) bool {
+	a, ok := c.Animals[id]
+	if !ok || a.Level > n {
+		return false
+	}
+	for row := 0; row < 9; row++ {
+		for col := 0; col < 9; col++ {
+			t, ok := terrainAt(c, Pos{Island: island, Row: row, Col: col})
+			if !ok || !slices.Contains(t.Animals, id) {
+				continue
+			}
+			for _, act := range t.Actions {
+				if k := c.Actions[act].Kind; (k == "hunt" && !a.Marine) || (k == "hunt_marine" && a.Marine) {
+					return true
+				}
+			}
+		}
+	}
+	return false
+}
+
+// islandStart is a valid cell of island.
+func islandStart(t *testing.T, c *content.Content, island string) Pos {
+	t.Helper()
+	for row := 0; row < 9; row++ {
+		for col := 0; col < 9; col++ {
+			if _, ok := terrainAt(c, Pos{Island: island, Row: row, Col: col}); ok {
+				return Pos{Island: island, Row: row, Col: col}
+			}
+		}
+	}
+	t.Fatalf("island %s has no cell", island)
+	return Pos{}
+}
+
+func TestGeneratedKillTargetsHuntableRealData(t *testing.T) {
+	c := loadReal(t)
+	for island := range c.Islands {
+		for n := 9; n <= 30; n++ {
+			for _, id := range islandAnimals(c, island, n) {
+				if !huntableOracle(c, island, id, n) {
+					t.Errorf("%s level %d: candidate %s cannot be hunted there", island, n, id)
+				}
+			}
+			s := realAtLevel(t, c, n)
+			s.Pos = islandStart(t, c, island)
+			for seed := int64(1); seed <= 40; seed++ {
+				s.Seed = seed
+				for _, o := range generateObjectives(&s, c, n) {
+					if o.Kind == "kill" && !huntableOracle(c, island, o.Target, n) {
+						t.Errorf("%s level %d seed %d: kill objective %v cannot be hunted there", island, n, seed, o)
+					}
+				}
+			}
+		}
+	}
+}
+
+func TestNoAPObjectiveWithoutAPAnimals(t *testing.T) {
+	c := loadReal(t)
+	if n := len(apAnimals(c, "shaolan", 9)); n >= 3 {
+		t.Skipf("shaolan has %d AP animals at level 9 now", n)
+	}
+	s := realAtLevel(t, c, 9)
+	for seed := int64(1); seed <= 500; seed++ {
+		s.Seed = seed
+		objs := generateObjectives(&s, c, 9)
+		if len(objs) < minObjectives {
+			t.Fatalf("seed %d: %d objectives", seed, len(objs))
+		}
+		for _, o := range objs {
+			if o.Kind == "ap" {
+				t.Fatalf("seed %d: AP objective on shaolan level 9: %v", seed, objs)
+			}
+		}
+	}
+}
+
+func TestStoredUnhuntableKillRegenerated(t *testing.T) {
+	c := loadReal(t)
+	s := realAtLevel(t, c, 11)
+	s.ObjectivesLevel = 11
+	s.Objectives = []content.Objective{{Kind: "kill", Target: "pelican", Count: 1}, {Kind: "own_resource", Target: "bois", Count: 5}}
+	if huntableOracle(c, s.Pos.Island, "pelican", 11) {
+		t.Skip("pelican is huntable on the start island now")
+	}
+	Repair(&s, c)
+	if slices.ContainsFunc(s.Objectives, func(o content.Objective) bool { return o.Target == "pelican" }) {
+		t.Fatalf("unhuntable kill objective kept: %v", s.Objectives)
+	}
+	if s.ObjectivesIsland != s.Pos.Island {
+		t.Errorf("objectives island %q", s.ObjectivesIsland)
+	}
+	want := slices.Clone(s.Objectives)
+	Repair(&s, c)
+	if !reflect.DeepEqual(s.Objectives, want) {
+		t.Errorf("not idempotent:\n%v\n%v", s.Objectives, want)
+	}
+	// a huntable kill drawn on the start island is kept, even once the player stands elsewhere
+	var huntable string
+	for _, id := range islandAnimals(c, s.Pos.Island, 11) {
+		huntable = id
+		break
+	}
+	keep := []content.Objective{{Kind: "kill", Target: huntable, Count: 1}, {Kind: "own_resource", Target: "bois", Count: 5}}
+	s.Objectives = slices.Clone(keep)
+	for island := range c.Islands {
+		if island != s.Start.Island {
+			s.Pos = islandStart(t, c, island)
+			break
+		}
+	}
+	Repair(&s, c)
+	if !reflect.DeepEqual(s.Objectives, keep) {
+		t.Errorf("huntable kill objective regenerated: %v", s.Objectives)
 	}
 }

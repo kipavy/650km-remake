@@ -359,7 +359,21 @@ func TestInventoryUseForgedRefused(t *testing.T) {
 }
 
 func TestGeneratedObjectivesMarked(t *testing.T) {
-	e := newEnv(t, "../../assets")
+	// crabe must be huntable and AP objectives need three AP-giving animals on the island
+	e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, func(c *content.Content) {
+		c.Actions["chasser"] = content.Action{ID: "chasser", Name: "Chasser", Kind: "hunt", Source: "wiki"}
+		pl := c.Terrains["plage"]
+		pl.Actions = append(pl.Actions, "chasser")
+		for _, id := range []string{"crabe", "lapin", "renard"} {
+			a := c.Animals["crabe"]
+			a.ID, a.AP = id, 1
+			c.Animals[id] = a
+			if id != "crabe" {
+				pl.Animals = append(pl.Animals, id)
+			}
+		}
+		c.Terrains["plage"] = pl
+	})
 	c := e.player(t)
 	if body := e.get(t, c, "/jeu/aptitudes.html"); strings.Contains(body, "Objectifs générés") {
 		t.Error("data level marked as generated")

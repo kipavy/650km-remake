@@ -16,37 +16,38 @@ type Pos struct {
 }
 
 type State struct {
-	Vitals          map[content.Vital]int
-	Pos             Pos
-	Start           Pos
-	Camp            *Pos
-	Inventory       map[string]int
-	Equipped        map[string]string
-	Level           int
-	AptitudePoints  int
-	Aptitudes       map[string]int
-	ComaUntil       time.Time
-	InComa          bool
-	NapDay          string // YYYY-MM-DD, cfg.Location
-	LastHour        time.Time
-	LastEnergy      time.Time
-	LastDay         string // YYYY-MM-DD, cfg.Location
-	Log             []string
-	LogSeen         int                 `json:",omitempty"` // Log lines already shown
-	Created         time.Time           `json:",omitzero"`
-	Visited         map[string][]string `json:",omitempty"` // island id -> discovered cell labels
-	DailyDone       map[string]string   `json:",omitempty"` // once-per-day action id -> YYYY-MM-DD, cfg.Location
-	Buffs           []Buff              `json:",omitempty"` // active temporary gather bonuses
-	Disease         *ActiveDisease      `json:",omitempty"` // current disease, nil when healthy
-	AP              int                 `json:",omitempty"` // adventure points
-	Kills           map[string]int      `json:",omitempty"` // animal id -> animals killed
-	Wear            map[string]int      `json:",omitempty"` // item id -> durability left of its worn exemplar (other units are fresh)
-	Seed            int64               `json:",omitempty"` // per-player draw of the book cells (NewState: creation time and start cell)
-	BookCells       map[string]string   `json:",omitempty"` // book id -> fixed cell label on the start island
-	Islands         []string            `json:",omitempty"` // discovered island ids, sorted
-	Objectives      []content.Objective `json:",omitempty"` // generated objectives of ObjectivesLevel (levels beyond the data)
-	ObjectivesLevel int                 `json:",omitempty"`
-	Traps           []Trap              `json:",omitempty"` // placed traps
+	Vitals           map[content.Vital]int
+	Pos              Pos
+	Start            Pos
+	Camp             *Pos
+	Inventory        map[string]int
+	Equipped         map[string]string
+	Level            int
+	AptitudePoints   int
+	Aptitudes        map[string]int
+	ComaUntil        time.Time
+	InComa           bool
+	NapDay           string // YYYY-MM-DD, cfg.Location
+	LastHour         time.Time
+	LastEnergy       time.Time
+	LastDay          string // YYYY-MM-DD, cfg.Location
+	Log              []string
+	LogSeen          int                 `json:",omitempty"` // Log lines already shown
+	Created          time.Time           `json:",omitzero"`
+	Visited          map[string][]string `json:",omitempty"` // island id -> discovered cell labels
+	DailyDone        map[string]string   `json:",omitempty"` // once-per-day action id -> YYYY-MM-DD, cfg.Location
+	Buffs            []Buff              `json:",omitempty"` // active temporary gather bonuses
+	Disease          *ActiveDisease      `json:",omitempty"` // current disease, nil when healthy
+	AP               int                 `json:",omitempty"` // adventure points
+	Kills            map[string]int      `json:",omitempty"` // animal id -> animals killed
+	Wear             map[string]int      `json:",omitempty"` // item id -> durability left of its worn exemplar (other units are fresh)
+	Seed             int64               `json:",omitempty"` // per-player draw of the book cells (NewState: creation time and start cell)
+	BookCells        map[string]string   `json:",omitempty"` // book id -> fixed cell label on the start island
+	Islands          []string            `json:",omitempty"` // discovered island ids, sorted
+	Objectives       []content.Objective `json:",omitempty"` // generated objectives of ObjectivesLevel (levels beyond the data)
+	ObjectivesLevel  int                 `json:",omitempty"`
+	ObjectivesIsland string              `json:",omitempty"` // island the generated objectives were drawn for
+	Traps            []Trap              `json:",omitempty"` // placed traps
 }
 
 // Buff is a temporary gathering bonus from a used item, active until Until.

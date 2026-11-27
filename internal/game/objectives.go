@@ -22,6 +22,7 @@ const (
 	apPerLevel     = 15
 	minObjectives  = 2
 	maxObjectives  = 6
+	minAPAnimals   = 3 // AP objectives only where that many AP-giving animals are huntable
 	// VitalObjectivePercent is the value a vital objective asks for (guess).
 	VitalObjectivePercent = 80
 )
@@ -64,30 +65,37 @@ func HasLevel(c *content.Content, n int) bool { return HasLevelData(c, n) || Gen
 // data, keeping those already stored for it, and drops stored objectives otherwise.
 func ensureObjectives(s *State, c *content.Content) {
 	if !GeneratedLevel(c, s.Level) {
-		s.Objectives, s.ObjectivesLevel = nil, 0
+		s.Objectives, s.ObjectivesLevel, s.ObjectivesIsland = nil, 0, ""
 		return
 	}
 	if s.ObjectivesLevel == s.Level && len(s.Objectives) > 0 {
-		if !slices.ContainsFunc(s.Objectives, func(o content.Objective) bool { return !objectiveKnown(c, o) }) {
+		island := s.ObjectivesIsland
+		if island == "" { // saves from before the island was stored
+			island = s.Pos.Island
+		}
+		if !slices.ContainsFunc(s.Objectives, func(o content.Objective) bool { return !objectiveValid(c, island, s.Level, o) }) {
+			s.ObjectivesIsland = island
 			return
 		}
-		log.Printf("repair: generated objectives %v target unknown content, regenerated", s.Objectives)
+		log.Printf("repair: generated objectives %v cannot be met on %s, regenerated", s.Objectives, island)
 	}
 	s.Objectives = generateObjectives(s, c, s.Level)
 	s.ObjectivesLevel = s.Level
+	s.ObjectivesIsland = s.Pos.Island
 }
 
-func objectiveKnown(c *content.Content, o content.Objective) bool {
+// objectiveValid reports whether a generated objective of level n drawn for island can still be
+// met: known targets, kills huntable on island, AP only where enough AP-giving animals live.
+func objectiveValid(c *content.Content, island string, n int, o content.Objective) bool {
 	switch o.Kind {
 	case "own_resource", "own_item":
 		_, res := c.Resources[o.Target]
 		_, item := c.Items[o.Target]
 		return res || item
 	case "kill":
-		_, ok := c.Animals[o.Target]
-		return ok
+		return slices.Contains(islandAnimals(c, island, n), o.Target)
 	case "ap":
-		return true
+		return apAllowed(c, island, n)
 	case "vital":
 		return slices.Contains(objectiveVitals, content.Vital(o.Target))
 	}
@@ -122,7 +130,7 @@ func generateObjectives(s *State, c *content.Content, n int) []content.Objective
 			bases = append(bases, b)
 		}
 	}
-	animals := islandAnimals(s, c, n)
+	animals := islandAnimals(c, s.Pos.Island, n)
 	crafts := craftables(s, c)
 
 	var out []content.Objective
@@ -167,8 +175,17 @@ func generateObjectives(s *State, c *content.Content, n int) []content.Objective
 	if pickVital {
 		addVital()
 	}
-	if pickAP {
+	apOK := apAllowed(c, s.Pos.Island, n)
+	if pickAP && apOK {
 		addAP()
+	} else if pickAP {
+		// too few AP-giving animals here: a resource instead
+		for _, i := range order {
+			if !used[bases[i].id] {
+				addResource(bases[i])
+				break
+			}
+		}
 	}
 	// top up to the minimum with unused base resources, then AP and a vital
 	for _, i := range order {
@@ -179,11 +196,19 @@ func generateObjectives(s *State, c *content.Content, n int) []content.Objective
 			addResource(bases[i])
 		}
 	}
-	if len(out) < minObjectives && !pickAP {
+	if len(out) < minObjectives && !pickAP && apOK {
 		addAP()
 	}
 	if len(out) < minObjectives && !pickVital {
 		addVital()
+	}
+	for _, v := range objectiveVitals { // no AP and no resource to ask for
+		if len(out) >= minObjectives {
+			break
+		}
+		if !slices.ContainsFunc(out, func(o content.Objective) bool { return o.Kind == "vital" && o.Target == string(v) }) {
+			out = append(out, content.Objective{Kind: "vital", Target: string(v), Count: VitalObjectivePercent})
+		}
 	}
 	if len(out) > maxObjectives {
 		keep := r.Perm(len(out))[:maxObjectives]
@@ -197,17 +222,44 @@ func generateObjectives(s *State, c *content.Content, n int) []content.Objective
 	return out
 }
 
-// islandAnimals lists the animals of level <= n living on the player's island, sorted.
-func islandAnimals(s *State, c *content.Content, n int) []string {
+// apAnimals lists the AP-giving animals of level <= n huntable on island, sorted.
+func apAnimals(c *content.Content, island string, n int) []string {
+	var out []string
+	for _, id := range islandAnimals(c, island, n) {
+		if c.Animals[id].AP > 0 {
+			out = append(out, id)
+		}
+	}
+	return out
+}
+
+// apAllowed reports whether an AP objective can be drawn at level n on island.
+func apAllowed(c *content.Content, island string, n int) bool {
+	return len(apAnimals(c, island, n)) >= minAPAnimals
+}
+
+// huntableOn reports whether a can be hunted on t: land animals with « Chasser », marine ones
+// with its marine variant.
+func huntableOn(c *content.Content, t content.Terrain, a content.Animal) bool {
+	for _, id := range t.Actions {
+		if k := c.Actions[id].Kind; (k == "hunt" && !a.Marine) || (k == "hunt_marine" && a.Marine) {
+			return true
+		}
+	}
+	return false
+}
+
+// islandAnimals lists the animals of level <= n huntable on island, sorted.
+func islandAnimals(c *content.Content, island string, n int) []string {
 	set := map[string]bool{}
 	for row := 0; row < 9; row++ {
 		for col := 0; col < 9; col++ {
-			t, ok := terrainAt(c, Pos{Island: s.Pos.Island, Row: row, Col: col})
+			t, ok := terrainAt(c, Pos{Island: island, Row: row, Col: col})
 			if !ok {
 				continue
 			}
 			for _, id := range t.Animals {
-				if a, ok := c.Animals[id]; ok && a.Level <= n {
+				if a, ok := c.Animals[id]; ok && a.Level <= n && huntableOn(c, t, a) {
 					set[id] = true
 				}
 			}
