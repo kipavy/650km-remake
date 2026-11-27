@@ -70,7 +70,12 @@
     return new Blob([...parts, ...central, end.buffer], { type: 'application/zip' });
   }
 
-  const pathOf = (u) => { const x = new URL(u); return (x.pathname.replace(/^\//, '') || 'index.html') + (x.search ? '__' + x.search.slice(1).replace(/[^\w.=-]+/g, '_') : ''); };
+  const pathOf = (u) => {
+    const x = new URL(u);
+    let p = x.pathname.replace(/^\//, '');
+    if (p === '' || p.endsWith('/')) p += 'index.html';
+    return p + (x.search ? '__' + x.search.slice(1).replace(/[^\w.=-]+/g, '_') : '');
+  };
 
   // allow: extra page URLs (absolute or relative) explicitly approved; deny: extra regex.
   async function run({ allow = [], deny = null, maxPages = 200, delay = 600, name = 'capture-650km-retro' } = {}) {
@@ -110,9 +115,19 @@
     manifest.push(...state.skipped.map((s) => `skipped\t-\t-\t${s}`), ...state.errors.map((e) => `error\t-\t-\t${e}`));
     files.push({ name: '_manifest.tsv', data: new TextEncoder().encode(manifest.join('\n') + '\n') });
     window.capture650.blob = zip(files);
-    const a = document.createElement('a'); a.href = URL.createObjectURL(window.capture650.blob);
-    a.download = `${name}-${new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')}.zip`; document.body.appendChild(a); a.click();
+    showDownloadButton(window.capture650.blob, `${name}-${new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')}.zip`);
     state.done = true; return state;
+  }
+
+  // Browsers block script-initiated downloads; a real click on this button is a user gesture.
+  function showDownloadButton(blob, filename) {
+    document.getElementById('capture650-dl')?.remove();
+    const a = document.createElement('a');
+    a.id = 'capture650-dl'; a.href = URL.createObjectURL(blob); a.download = filename;
+    a.textContent = `Télécharger la capture (${(blob.size / 1e6).toFixed(1)} Mo)`;
+    a.style.cssText = 'position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:2147483647;padding:14px 22px;background:#c8912c;color:#fff;font:bold 16px sans-serif;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.4);text-decoration:none';
+    a.addEventListener('click', () => setTimeout(() => a.remove(), 500));
+    document.body.appendChild(a);
   }
 
   window.capture650 = { survey, run, DENY };
