@@ -102,7 +102,7 @@ func serve(ctx context.Context, srv *http.Server, ln net.Listener) error {
 	sctx, cancel := context.WithTimeout(context.Background(), shutdownTimeout)
 	defer cancel()
 	if err := srv.Shutdown(sctx); err != nil {
-		srv.Close() // no handler may outlive the caller's deferred store close
+		srv.Close() // drops connections and cancels request contexts; it does not wait for handlers
 		return fmt.Errorf("shutdown: %w", err)
 	}
 	return nil

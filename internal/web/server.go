@@ -7,7 +7,6 @@ import (
 	"net/http"
 	"os"
 	"path"
-	"slices"
 	"strings"
 	"time"
 
@@ -156,7 +155,13 @@ func randomKey() []byte {
 	return k
 }
 
-// hasDotDotSegment reports whether a decoded path has a ".." segment, with / or \ as separators.
+// hasDotDotSegment reports whether a decoded path has a ".." segment (or a Windows-equivalent), with / or  as separators.
 func hasDotDotSegment(p string) bool {
-	return slices.Contains(strings.FieldsFunc(p, func(r rune) bool { return r == '/' || r == '\\' }), "..")
+	for _, seg := range strings.FieldsFunc(p, func(r rune) bool { return r == '/' || r == '\\' }) {
+		// Windows ignores trailing dots and spaces, so ".. " and "..." also climb
+		if strings.Trim(seg, ". ") == "" && strings.Count(seg, ".") >= 2 {
+			return true
+		}
+	}
+	return false
 }

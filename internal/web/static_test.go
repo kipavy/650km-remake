@@ -149,3 +149,14 @@ func TestSecureCookiesBehindProxy(t *testing.T) {
 		t.Errorf("default cookie %+v", c)
 	}
 }
+
+func TestHasDotDotSegment(t *testing.T) {
+	for p, want := range map[string]bool{
+		"..": true, "/a/../b": true, `/..\x`: true, `/a\..`: true, "/.. ": true, "/...": true, "/.. ./x": true,
+		"/a..b": false, "/Parle....JPG": false, "/a/b.c": false, "/.hidden": false, "/": false,
+	} {
+		if got := hasDotDotSegment(p); got != want {
+			t.Errorf("%q: %v, want %v", p, got, want)
+		}
+	}
+}

@@ -7,6 +7,7 @@ import (
 	"time"
 
 	"km650/internal/config"
+	"km650/internal/content"
 )
 
 func TestLogIsCappedAndTaken(t *testing.T) {
@@ -105,5 +106,43 @@ func TestRepairBackfillsHammock(t *testing.T) {
 	Repair(&s, c)
 	if s.Inventory[NapItem] != 0 {
 		t.Error("hamac granted although undefined")
+	}
+}
+
+func TestRepairTrimsOldLog(t *testing.T) {
+	s := newBeach(richMini(t))
+	for i := 0; i < 30; i++ {
+		s.Log = append(s.Log, fmt.Sprint("m", i))
+	}
+	Repair(&s, richMini(t))
+	if len(s.Log) != LogCap || s.Log[0] != "m10" {
+		t.Errorf("log len %d first %q", len(s.Log), s.Log[0])
+	}
+}
+
+func TestRepairClearsInvalidCamp(t *testing.T) {
+	c := richMini(t)
+	s := newBeach(c)
+	s.Camp = &Pos{Island: "disparue", Row: 1, Col: 1}
+	Repair(&s, c)
+	if s.Camp != nil {
+		t.Errorf("camp %+v", s.Camp)
+	}
+	if got := TakeLog(&s); len(got) == 0 {
+		t.Error("no journal line")
+	}
+}
+
+func TestRepairNoLogWhenNotMoved(t *testing.T) {
+	c := richMini(t)
+	s := newBeach(c)
+	s.Pos = Pos{Island: "x", Row: 0, Col: 0}
+	s.Start = s.Pos
+	empty := &content.Content{Islands: nil, Terrains: c.Terrains, Items: c.Items}
+	Repair(&s, empty)
+	for _, l := range s.Log {
+		if l == repairLog {
+			t.Error("logged although position unchanged")
+		}
 	}
 }

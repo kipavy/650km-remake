@@ -1,6 +1,10 @@
 package game
 
-import "km650/internal/content"
+import (
+	"log"
+
+	"km650/internal/content"
+)
 
 // LogCap is the number of log lines kept.
 const LogCap = 20
@@ -27,14 +31,30 @@ func TakeLog(s *State) []string {
 // Repair fixes states the current content cannot play: a position outside any island goes back to
 // the camp or the start, and a camp installed before the hamac rule gets its hamac.
 func Repair(s *State, c *content.Content) {
+	if len(s.Log) > LogCap { // saves from before the cap
+		drop := len(s.Log) - LogCap
+		s.Log = append([]string(nil), s.Log[drop:]...)
+		s.LogSeen = max(s.LogSeen-drop, 0)
+	}
+	if s.Camp != nil {
+		if _, ok := terrainAt(c, *s.Camp); !ok {
+			log.Printf("repair: camp %+v is not a valid cell, cleared", *s.Camp)
+			s.Camp = nil
+			appendLog(s, "Votre campement a disparu.")
+		}
+	}
 	if _, ok := terrainAt(c, s.Pos); !ok {
+		old := s.Pos
 		for _, p := range s.fallbacks(c) {
 			if _, ok := terrainAt(c, p); ok {
 				s.Pos = p
 				break
 			}
 		}
-		appendLog(s, repairLog)
+		if s.Pos != old {
+			log.Printf("repair: position %+v is not a valid cell, moved to %+v", old, s.Pos)
+			appendLog(s, repairLog)
+		}
 	}
 	if _, ok := c.Items[NapItem]; ok && s.Camp != nil && s.Inventory[NapItem] <= 0 {
 		if s.Inventory == nil {
