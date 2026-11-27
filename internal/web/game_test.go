@@ -192,12 +192,18 @@ func TestActionMoveRedirects(t *testing.T) {
 	}
 }
 
+// maxRNG draws the top of every Intn range and never triggers a probability (disease, book, encounter).
+type maxRNG struct{}
+
+func (maxRNG) Intn(n int) int   { return n - 1 }
+func (maxRNG) Float64() float64 { return 0.999 }
+
 func TestActionGather(t *testing.T) {
-	e := newEnv(t, "../../assets")
+	e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, nil, WithRNG(maxRNG{}))
 	c := e.player(t)
 	f := e.post(t, c, url.Values{"_csrf": {e.csrf(t, c)}, "action": {"ramasser_des_feuilles"}})
 	s := e.state(t)
-	if s.Vitals[content.Energie] != 95 || s.Inventory["feuille"] < 2 {
+	if s.Vitals[content.Energie] != 95 || s.Inventory["feuille"] != 10 {
 		t.Errorf("energy %d, inventory %v", s.Vitals[content.Energie], s.Inventory)
 	}
 	body := e.do(t, "GET", "/jeu/jouer.html", nil, c, f).Body.String()
