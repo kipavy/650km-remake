@@ -23,6 +23,7 @@ type Config struct {
 	GatherHigh            [2]int
 	BookFindChance        float64
 	CraftEnergy           int
+	StartTea              int
 	ComaWakeVitals        int
 	Location              *time.Location
 	Listen                string
@@ -54,6 +55,7 @@ func Default() Config {
 		GatherHigh:            [2]int{1, 20},
 		BookFindChance:        0.03,
 		CraftEnergy:           0,
+		StartTea:              50,
 		ComaWakeVitals:        50,
 		Location:              loc,
 		Listen:                ":8650",

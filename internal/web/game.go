@@ -358,6 +358,10 @@ func (s *server) nouveau(w http.ResponseWriter, r *http.Request, uid int64) {
 	}
 	start := game.Pos{Island: island, Row: row, Col: col}
 	st := game.NewState(s.content, s.cfg, start, s.now())
+	if err := s.grantStartGifts(uid, &st); err != nil {
+		s.serverError(w, err)
+		return
+	}
 	if err := s.st.CreatePlayer(uid, st); err != nil {
 		// A concurrent first visit may have created it already.
 		if _, gerr := s.st.GetPlayer(uid); gerr != nil {
@@ -428,4 +432,27 @@ func (s *server) action() http.HandlerFunc {
 
 func refusalText(err error) string {
 	return strings.TrimPrefix(err.Error(), fmt.Sprintf("%s: ", game.ErrRefused))
+}
+
+// grantStartGifts adds the tea gift and the item chosen at registration; accounts without a choice get nothing.
+func (s *server) grantStartGifts(uid int64, st *game.State) error {
+	item, err := s.st.StartItem(uid)
+	if err != nil {
+		return err
+	}
+	if item == "" {
+		return nil
+	}
+	if st.Inventory == nil {
+		st.Inventory = map[string]int{}
+	}
+	if s.cfg.StartTea > 0 {
+		st.Inventory["sachet_de_the"] += s.cfg.StartTea
+	}
+	for _, c := range startChoices {
+		if c.item == item {
+			st.Inventory[item] += c.qty
+		}
+	}
+	return nil
 }

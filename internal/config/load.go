@@ -52,7 +52,10 @@ type rawConfig struct {
 	Books struct {
 		FindChance *float64 `yaml:"find_chance"`
 	} `yaml:"books"`
-	CraftEnergy   *int `yaml:"craft_energy"`
+	CraftEnergy *int `yaml:"craft_energy"`
+	Start       struct {
+		Tea *int `yaml:"tea"`
+	} `yaml:"start"`
 	SecureCookies bool `yaml:"secure_cookies"`
 }
 
@@ -125,6 +128,7 @@ func Load(path string) (Config, error) {
 	set(&c.GatherBonusCap, r.Gather.BonusCap)
 	set(&c.BookFindChance, r.Books.FindChance)
 	set(&c.CraftEnergy, r.CraftEnergy)
+	set(&c.StartTea, r.Start.Tea)
 	c.SecureCookies = r.SecureCookies
 
 	var errs []error
@@ -180,6 +184,9 @@ func Load(path string) (Config, error) {
 	}
 	if c.CraftEnergy < 0 {
 		bad("craft_energy: must be >= 0, got %d", c.CraftEnergy)
+	}
+	if c.StartTea < 0 {
+		bad("start.tea: must be >= 0, got %d", c.StartTea)
 	}
 	return c, errors.Join(errs...)
 }

@@ -29,7 +29,7 @@ func registerUser(t *testing.T, s *Store, login, pass string) int64 {
 	if err != nil {
 		t.Fatalf("CreateInvite: %v", err)
 	}
-	uid, err := s.Register(login, pass, code)
+	uid, err := s.Register(login, pass, code, "")
 	if err != nil {
 		t.Fatalf("Register: %v", err)
 	}
@@ -56,13 +56,13 @@ func TestRegisterConsumesInvite(t *testing.T) {
 	if len(code) != 12 {
 		t.Fatalf("invite code %q: want 12 chars", code)
 	}
-	if _, err := s.Register("robinson", "secret1", code); err != nil {
+	if _, err := s.Register("robinson", "secret1", code, ""); err != nil {
 		t.Fatalf("first Register: %v", err)
 	}
-	if _, err := s.Register("vendredi", "secret1", code); !errors.Is(err, ErrInviteInvalid) {
+	if _, err := s.Register("vendredi", "secret1", code, ""); !errors.Is(err, ErrInviteInvalid) {
 		t.Fatalf("second Register: got %v, want ErrInviteInvalid", err)
 	}
-	if _, err := s.Register("vendredi", "secret1", "UNKNOWNCODE2"); !errors.Is(err, ErrInviteInvalid) {
+	if _, err := s.Register("vendredi", "secret1", "UNKNOWNCODE2", ""); !errors.Is(err, ErrInviteInvalid) {
 		t.Fatalf("unknown invite: got %v, want ErrInviteInvalid", err)
 	}
 	if n, err := s.CountUsers(); err != nil || n != 1 {
@@ -91,11 +91,11 @@ func TestRegisterValidation(t *testing.T) {
 		if err != nil {
 			t.Fatal(err)
 		}
-		if _, err := s.Register(c.login, c.pass, code); !errors.Is(err, c.want) {
+		if _, err := s.Register(c.login, c.pass, code, ""); !errors.Is(err, c.want) {
 			t.Errorf("Register(%q,%q): got %v, want %v", c.login, c.pass, err, c.want)
 		}
 		// A refused registration must not consume the invite.
-		if _, err := s.Register("ok_user-"+string(rune('a'+i)), "secret1", code); err != nil {
+		if _, err := s.Register("ok_user-"+string(rune('a'+i)), "secret1", code, ""); err != nil {
 			t.Errorf("invite consumed by failed registration (%q): %v", c.login, err)
 		}
 	}
@@ -344,7 +344,7 @@ func TestListInvites(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	uid, err := s.Register("Vendredi", "secret1", used)
+	uid, err := s.Register("Vendredi", "secret1", used, "")
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -499,5 +499,38 @@ func TestLogin(t *testing.T) {
 	}
 	if _, err := s.Login(uid + 99); err == nil {
 		t.Error("Login of an unknown user succeeded")
+	}
+}
+
+func TestStartItemAndMigration(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "old.db")
+	db, err := sql.Open("sqlite", path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if _, err := db.Exec(`CREATE TABLE users (id INTEGER PRIMARY KEY, login TEXT NOT NULL UNIQUE COLLATE NOCASE, pass_hash TEXT NOT NULL, is_admin INTEGER NOT NULL DEFAULT 0, created_at INTEGER NOT NULL);
+INSERT INTO users(id, login, pass_hash, created_at) VALUES(1, 'old', 'x', 0)`); err != nil {
+		t.Fatal(err)
+	}
+	db.Close()
+	for i := 0; i < 2; i++ { // reopening must be idempotent
+		s, err := Open(path)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if v, err := s.StartItem(1); err != nil || v != "" {
+			t.Errorf("legacy StartItem = %q, %v", v, err)
+		}
+		code, _ := s.CreateInvite(0)
+		if i == 0 {
+			uid, err := s.Register("neuf", "secret1", code, "machette_a_bois")
+			if err != nil {
+				t.Fatal(err)
+			}
+			if v, _ := s.StartItem(uid); v != "machette_a_bois" {
+				t.Errorf("StartItem = %q", v)
+			}
+		}
+		s.Close()
 	}
 }

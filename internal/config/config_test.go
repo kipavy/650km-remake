@@ -117,7 +117,7 @@ func TestLoadExampleIsDefault(t *testing.T) {
 	if c.GatherBase != d.GatherBase || c.GatherHigh != d.GatherHigh || c.GatherSmall != d.GatherSmall ||
 		c.GatherScoutPerPoint != d.GatherScoutPerPoint || c.GatherHighPerPoint != d.GatherHighPerPoint ||
 		c.CraftEnergy != d.CraftEnergy || c.ComaWakeVitals != d.ComaWakeVitals || c.EnergyRegenEvery != d.EnergyRegenEvery || c.ComaDuration != d.ComaDuration ||
-		c.BookFindChance != d.BookFindChance || c.Listen != d.Listen || c.Decay[content.Faim] != 2 {
+		c.BookFindChance != d.BookFindChance || c.StartTea != d.StartTea || c.Listen != d.Listen || c.Decay[content.Faim] != 2 {
 		t.Errorf("example differs from defaults: %+v", c)
 	}
 }
@@ -141,5 +141,18 @@ func TestExampleDropsLegacyKeys(t *testing.T) {
 		if strings.Contains(string(b), k) {
 			t.Errorf("config.example.yaml still documents %q", k)
 		}
+	}
+}
+
+func TestLoadStartTea(t *testing.T) {
+	if Default().StartTea != 50 {
+		t.Errorf("default StartTea = %d", Default().StartTea)
+	}
+	c, err := Load(writeCfg(t, "start:\n  tea: 20\n"))
+	if err != nil || c.StartTea != 20 {
+		t.Errorf("tea = %d, %v", c.StartTea, err)
+	}
+	if _, err := Load(writeCfg(t, "start:\n  tea: -1\n")); err == nil || !strings.Contains(err.Error(), "start.tea") {
+		t.Errorf("err = %v", err)
 	}
 }

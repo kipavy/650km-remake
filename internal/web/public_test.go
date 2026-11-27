@@ -95,7 +95,7 @@ func (e *testEnv) register(t *testing.T, login, pass string) {
 	}
 	rec := e.do(t, "POST", "/public/inscription.html", url.Values{
 		"joueur.login": {login}, "joueur.password": {pass}, "password2": {pass},
-		"invitation": {" " + strings.ToLower(code) + " "}, "reglementChk": {"reglement"},
+		"invitation": {" " + strings.ToLower(code) + " "}, "reglementChk": {"reglement"}, "objet": {"19"},
 	})
 	if rec.Code != http.StatusFound {
 		t.Fatalf("register: status %d, body:\n%s", rec.Code, rec.Body.String())
@@ -285,7 +285,7 @@ func TestRegisterErrors(t *testing.T) {
 	for _, c := range cases {
 		rec := e.do(t, "POST", "/public/inscription.html", url.Values{
 			"joueur.login": {c.login}, "joueur.password": {c.pass}, "password2": {c.pass2},
-			"invitation": {c.invite}, "reglementChk": {"reglement"},
+			"invitation": {c.invite}, "reglementChk": {"reglement"}, "objet": {"19"},
 		})
 		if rec.Code != http.StatusOK {
 			t.Errorf("%s: status %d", c.want, rec.Code)
@@ -300,7 +300,7 @@ func TestRegisterErrors(t *testing.T) {
 		}
 	}
 	rec := e.do(t, "POST", "/public/inscription.html", url.Values{
-		"joueur.login": {"Crusoe"}, "joueur.password": {"vendredi"}, "password2": {"vendredi"}, "invitation": {code},
+		"joueur.login": {"Crusoe"}, "joueur.password": {"vendredi"}, "password2": {"vendredi"}, "invitation": {code}, "objet": {"19"},
 	})
 	if !strings.Contains(rec.Body.String(), html.EscapeString("Vous devez accepter les conditions d'utilisation.")) {
 		t.Error("unchecked reglement accepted")
@@ -388,5 +388,93 @@ func TestCSRF(t *testing.T) {
 	}
 	if csrfToken(httptest.NewRequest("GET", "/", nil)) != "" {
 		t.Error("csrf token without session")
+	}
+}
+
+func TestRegisterStartItemChoice(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	code, _ := e.st.CreateInvite(0)
+	post := func(objet string) *httptest.ResponseRecorder {
+		f := url.Values{"joueur.login": {"Crusoe"}, "joueur.password": {"vendredi"}, "password2": {"vendredi"},
+			"invitation": {code}, "reglementChk": {"reglement"}}
+		if objet != "" {
+			f.Set("objet", objet)
+		}
+		return e.do(t, "POST", "/public/inscription.html", f)
+	}
+	for _, objet := range []string{"", "99", "abc"} {
+		rec := post(objet)
+		if rec.Code != http.StatusOK || !strings.Contains(rec.Body.String(), "Choisissez un objet de départ.") {
+			t.Errorf("objet %q: status %d, message missing", objet, rec.Code)
+		}
+		if n, _ := e.st.CountUsers(); n != 0 {
+			t.Fatalf("objet %q: account created", objet)
+		}
+	}
+	if rec := post("99"); !strings.Contains(rec.Body.String(), "Choisissez un objet de départ.") {
+		t.Fatal("no message")
+	}
+	if rec := post("19"); rec.Code != http.StatusFound {
+		t.Fatalf("valid choice after refusals: status %d (invite must not be consumed)", rec.Code)
+	}
+}
+
+func TestStartGiftsAtFirstVisit(t *testing.T) {
+	for _, c := range []struct {
+		objet, item string
+		qty         int
+	}{{"18", "tube_d_aspirine", 3}, {"19", "machette_a_bois", 1}, {"20", "barre_de_cereales", 3}} {
+		e := newEnvData(t, "../../assets", "../../data")
+		code, _ := e.st.CreateInvite(0)
+		rec := e.do(t, "POST", "/public/inscription.html", url.Values{
+			"joueur.login": {"Crusoe"}, "joueur.password": {"vendredi"}, "password2": {"vendredi"},
+			"invitation": {code}, "reglementChk": {"reglement"}, "objet": {c.objet},
+		})
+		if rec.Code != http.StatusFound {
+			t.Fatalf("register: %d", rec.Code)
+		}
+		ck := sessionCookie(e.login(t, "Crusoe", "vendredi", false))
+		e.do(t, "GET", "/jeu/jouer.html", nil, ck)
+		uid, err := e.st.Authenticate("Crusoe", "vendredi")
+		if err != nil {
+			t.Fatal(err)
+		}
+		st, err := e.st.GetPlayer(uid)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if st.Inventory[c.item] != c.qty || st.Inventory["sachet_de_the"] != 50 || len(st.Inventory) != 2 {
+			t.Errorf("objet %s: inventory %v", c.objet, st.Inventory)
+		}
+	}
+}
+
+func TestExistingAccountWithoutChoiceGetsNothing(t *testing.T) {
+	e := newEnvData(t, "../../assets", "../../data")
+	code, _ := e.st.CreateInvite(0)
+	if _, err := e.st.Register("Vieux", "vendredi", code, ""); err != nil {
+		t.Fatal(err)
+	}
+	ck := sessionCookie(e.login(t, "Vieux", "vendredi", false))
+	e.do(t, "GET", "/jeu/jouer.html", nil, ck)
+	uid, _ := e.st.Authenticate("Vieux", "vendredi")
+	st, err := e.st.GetPlayer(uid)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(st.Inventory) != 0 {
+		t.Errorf("inventory %v, want empty", st.Inventory)
+	}
+}
+
+func TestStartTeaConfigurable(t *testing.T) {
+	e := newEnvCfg(t, "../../assets", "../../data", func(c *config.Config) { c.StartTea = 20 })
+	e.register(t, "Crusoe", "vendredi")
+	ck := sessionCookie(e.login(t, "Crusoe", "vendredi", false))
+	e.do(t, "GET", "/jeu/jouer.html", nil, ck)
+	uid, _ := e.st.Authenticate("Crusoe", "vendredi")
+	st, _ := e.st.GetPlayer(uid)
+	if st.Inventory["sachet_de_the"] != 20 || st.Inventory["machette_a_bois"] != 1 {
+		t.Errorf("inventory %v", st.Inventory)
 	}
 }

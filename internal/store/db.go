@@ -118,7 +118,16 @@ func migrate(db *sql.DB) error {
 		return err
 	}
 	if n == 0 {
-		_, err := db.Exec(`ALTER TABLE sessions ADD COLUMN ttl INTEGER NOT NULL DEFAULT 86400`)
+		if _, err := db.Exec(`ALTER TABLE sessions ADD COLUMN ttl INTEGER NOT NULL DEFAULT 86400`); err != nil {
+			return err
+		}
+	}
+	// users.start_item (registration choice) was added with the starting gifts.
+	if err := db.QueryRow(`SELECT COUNT(*) FROM pragma_table_info('users') WHERE name = 'start_item'`).Scan(&n); err != nil {
+		return err
+	}
+	if n == 0 {
+		_, err := db.Exec(`ALTER TABLE users ADD COLUMN start_item TEXT NULL`)
 		return err
 	}
 	return nil

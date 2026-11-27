@@ -27,6 +27,7 @@ func (e *testEnv) player(t *testing.T) *http.Cookie {
 	if rec := e.do(t, "GET", "/jeu/jouer.html", nil, c); rec.Code != http.StatusOK {
 		t.Fatalf("first visit: status %d", rec.Code)
 	}
+	e.setState(t, func(s *game.State) { s.Inventory = map[string]int{} }) // tests start without the starting gifts
 	return c
 }
 

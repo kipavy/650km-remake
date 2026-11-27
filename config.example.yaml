@@ -41,4 +41,7 @@ books:
 
 craft_energy: 0            # guess: no source gives a crafting cost
 
+start:
+  tea: 50                  # sachets de thé offerts à l'inscription (rétro : 50 ; V2 : 20)
+
 secure_cookies: false      # true behind a TLS reverse proxy: session and flash cookies get Secure
