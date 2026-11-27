@@ -26,6 +26,7 @@ type Config struct {
 	Data             string
 	AdminLogin       string
 	AdminPassword    string
+	SecureCookies    bool
 }
 
 func Default() Config {

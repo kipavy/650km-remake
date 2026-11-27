@@ -95,7 +95,7 @@ func allocate(s *State, c *content.Content, apt string, pts int) error {
 	case s.Aptitudes[apt]+pts > a.Max:
 		return refuse("Cette aptitude ne peut pas dépasser %d.", a.Max)
 	case a.RequiresAptitude != "" && s.Aptitudes[a.RequiresAptitude] < a.RequiresPoints:
-		return refuse("Prérequis manquant : %d points en %s.", a.RequiresPoints, a.RequiresAptitude)
+		return refuse("Prérequis manquant : %d points en %s.", a.RequiresPoints, aptitudeName(c, a.RequiresAptitude))
 	}
 	if s.Aptitudes == nil {
 		s.Aptitudes = map[string]int{}
@@ -103,4 +103,11 @@ func allocate(s *State, c *content.Content, apt string, pts int) error {
 	s.Aptitudes[apt] += pts
 	s.AptitudePoints -= pts
 	return nil
+}
+
+func aptitudeName(c *content.Content, id string) string {
+	if a, ok := c.Aptitudes[id]; ok && a.Name != "" {
+		return a.Name
+	}
+	return id
 }

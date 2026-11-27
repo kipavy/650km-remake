@@ -59,7 +59,7 @@ func advanceHours(s *State, cfg config.Config, mult float64, now time.Time) {
 		if s.Vitals[content.Sante] == 0 {
 			s.InComa = true
 			s.ComaUntil = t.Add(time.Duration(float64(cfg.ComaDuration) / mult))
-			s.Log = append(s.Log, comaLog)
+			appendLog(s, comaLog)
 		}
 	}
 	s.LastHour = hourFloor(now)

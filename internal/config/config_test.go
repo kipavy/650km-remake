@@ -95,3 +95,13 @@ func TestLoadExampleIsDefault(t *testing.T) {
 		t.Errorf("example differs from defaults: %+v", c)
 	}
 }
+
+func TestLoadSecureCookies(t *testing.T) {
+	if Default().SecureCookies {
+		t.Error("secure_cookies must default to false")
+	}
+	c, err := Load(writeCfg(t, "secure_cookies: true\n"))
+	if err != nil || !c.SecureCookies {
+		t.Errorf("%v %v", c.SecureCookies, err)
+	}
+}

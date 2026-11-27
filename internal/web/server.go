@@ -2,6 +2,7 @@
 package web
 
 import (
+	"context"
 	"crypto/rand"
 	"net/http"
 	"os"
@@ -31,10 +32,25 @@ func New(cfg config.Config, c *content.Content, st *store.Store, now func() time
 	return s
 }
 
-func (s *server) ServeHTTP(w http.ResponseWriter, r *http.Request) { s.mux.ServeHTTP(w, r) }
+type secureKey struct{}
+
+// secureRequest reports whether cookies set for r must be Secure: direct TLS, or secure_cookies behind a TLS proxy.
+func secureRequest(r *http.Request) bool {
+	return r.TLS != nil || r.Context().Value(secureKey{}) != nil
+}
+
+func (s *server) ServeHTTP(w http.ResponseWriter, r *http.Request) {
+	if s.cfg.SecureCookies {
+		r = r.WithContext(context.WithValue(r.Context(), secureKey{}, true))
+	}
+	h := w.Header()
+	h.Set("X-Frame-Options", "SAMEORIGIN")
+	h.Set("Content-Security-Policy", "frame-ancestors 'self'")
+	s.mux.ServeHTTP(w, r)
+}
 
 func (s *server) routes() {
-	static := noWriteDeadline(staticHandler(s.cfg.Assets))
+	static := longWriteDeadline(staticHandler(s.cfg.Assets))
 	for _, p := range []string{"/media/", "/ruffle/", "/javascript/", "/wiki-img/"} {
 		s.mux.Handle("GET "+p, static)
 	}
@@ -104,7 +120,7 @@ func staticHandler(root string) http.Handler {
 	fsrv := http.FileServer(noDirFS{http.Dir(root)})
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		p := path.Clean("/" + r.URL.Path)
-		if strings.HasSuffix(r.URL.Path, "/") || strings.Contains(r.URL.Path, "..") {
+		if strings.HasSuffix(r.URL.Path, "/") || hasDotDotSegment(r.URL.Path) {
 			http.NotFound(w, r)
 			return
 		}
@@ -120,11 +136,13 @@ func staticHandler(root string) http.Handler {
 
 const staticCacheControl = "public, max-age=604800"
 
-// noWriteDeadline lifts the server-wide WriteTimeout, which would cut large files
-// (the ~14 MB Ruffle wasm) on slow links; pages keep the timeout.
-func noWriteDeadline(h http.Handler) http.Handler {
+// staticWriteTimeout replaces the server-wide WriteTimeout for static files, which would cut large
+// ones (the ~14 MB Ruffle wasm) on slow links.
+var staticWriteTimeout = 10 * time.Minute
+
+func longWriteDeadline(h http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		_ = http.NewResponseController(w).SetWriteDeadline(time.Time{}) // unsupported writers keep their defaults
+		_ = http.NewResponseController(w).SetWriteDeadline(time.Now().Add(staticWriteTimeout)) // unsupported writers keep their defaults
 		h.ServeHTTP(w, r)
 	})
 }
@@ -135,4 +153,15 @@ func randomKey() []byte {
 		panic(err)
 	}
 	return k
+}
+
+// hasDotDotSegment reports whether a decoded path has a ".." segment (or a Windows-equivalent), with / or  as separators.
+func hasDotDotSegment(p string) bool {
+	for _, seg := range strings.FieldsFunc(p, func(r rune) bool { return r == '/' || r == '\\' }) {
+		// Windows ignores trailing dots and spaces, so ".. " and "..." also climb
+		if strings.Trim(seg, ". ") == "" && strings.Count(seg, ".") >= 2 {
+			return true
+		}
+	}
+	return false
 }

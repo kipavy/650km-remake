@@ -71,13 +71,14 @@ func run() error {
 		Handler:           web.New(cfg, c, st, time.Now),
 		ReadHeaderTimeout: 10 * time.Second,
 		ReadTimeout:       30 * time.Second,
-		WriteTimeout:      60 * time.Second, // lifted for static files, see web.noWriteDeadline
+		WriteTimeout:      60 * time.Second, // lifted for static files, see web.longWriteDeadline
 		IdleTimeout:       120 * time.Second,
 		MaxHeaderBytes:    1 << 20,
 	}
 
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
+	go func() { <-ctx.Done(); stop() }() // restore default handling: a second signal exits at once
 	ln, err := net.Listen("tcp", cfg.Listen)
 	if err != nil {
 		return err
@@ -86,7 +87,7 @@ func run() error {
 	return serve(ctx, srv, ln) // the deferred st.Close runs after the shutdown
 }
 
-const shutdownTimeout = 10 * time.Second
+var shutdownTimeout = 10 * time.Second
 
 // serve runs srv on ln until ctx is done, then shuts it down gracefully.
 func serve(ctx context.Context, srv *http.Server, ln net.Listener) error {
@@ -101,6 +102,7 @@ func serve(ctx context.Context, srv *http.Server, ln net.Listener) error {
 	sctx, cancel := context.WithTimeout(context.Background(), shutdownTimeout)
 	defer cancel()
 	if err := srv.Shutdown(sctx); err != nil {
+		srv.Close() // drops connections and cancels request contexts; it does not wait for handlers
 		return fmt.Errorf("shutdown: %w", err)
 	}
 	return nil

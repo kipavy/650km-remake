@@ -78,7 +78,7 @@ func newFlashCookie(r *http.Request, value string, maxAge int) *http.Cookie {
 	}
 	return &http.Cookie{
 		Name: flashCookieName, Value: value, Path: path, MaxAge: maxAge,
-		HttpOnly: true, SameSite: http.SameSiteLaxMode, Secure: r.TLS != nil,
+		HttpOnly: true, SameSite: http.SameSiteLaxMode, Secure: secureRequest(r),
 	}
 }
 
@@ -201,6 +201,7 @@ type jeuData struct {
 	Food            []foodView
 	Level           int
 	Objectives      []objectiveView
+	Journal         []string // log lines shown once
 }
 
 // moveDirs lists the 8 arrows of the move box (SeDeplacer.jpg) with their row/column deltas.
@@ -339,11 +340,12 @@ func (s *server) objectiveText(o content.Objective) string {
 // ---- handlers ----
 
 func (s *server) jouer(w http.ResponseWriter, r *http.Request) {
-	st, ok := s.loadState(w, r, func(uid int64) { s.nouveau(w, r, uid) })
+	st, lines, ok := s.load(w, r, func(uid int64) { s.nouveau(w, r, uid) }, true)
 	if !ok {
 		return
 	}
 	d := s.jeuData(r, &st)
+	d.Journal = lines
 	d.Flash = takeFlash(w, r)
 	s.render(w, "jouer", d)
 }

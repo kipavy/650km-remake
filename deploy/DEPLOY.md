@@ -97,6 +97,8 @@ La base SQLite (`/opt/650km/650km.db`) est dans le rootfs du CT, donc couverte p
 - Réseau local : `http://<IP_LXC>:8650/`.
 - À distance : Tailscale (installer le client dans le LXC ou utiliser le subnet router déjà en place), sans exposer le port sur Internet.
 - Reverse proxy (optionnel) : par exemple Caddy ou nginx devant `localhost:8650` pour du HTTPS ; à ne faire que si le jeu doit être public.
+  - Derrière un proxy HTTPS, mettre `secure_cookies: true` dans `config.yaml` : les cookies de session (`JSESSIONID`) et de message (`flash`) portent alors l'attribut `Secure`, même si le jeu reçoit du HTTP en clair du proxy. Laisser `false` (défaut) en HTTP direct, sinon le navigateur ne renvoie pas les cookies.
+  - Le jeu envoie `X-Frame-Options: SAMEORIGIN` et `Content-Security-Policy: frame-ancestors 'self'` sur ses pages ; le proxy ne doit pas les retirer.
 
 ## 9. Mise à jour
 
