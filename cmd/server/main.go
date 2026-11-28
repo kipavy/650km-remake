@@ -24,15 +24,19 @@ import (
 const examplePassword = "change-me"
 
 func main() {
-	if err := run(); err != nil {
+	if err := run(os.Args[1:]); err != nil {
 		fmt.Fprintln(os.Stderr, err)
 		os.Exit(1)
 	}
 }
 
-func run() error {
-	cfgPath := flag.String("config", "config.yaml", "path to the YAML configuration")
-	flag.Parse()
+func run(args []string) error {
+	fl := flag.NewFlagSet("650km", flag.ContinueOnError)
+	cfgPath := fl.String("config", "config.yaml", "path to the YAML configuration")
+	backupOnly := fl.Bool("backup", false, "write one backup of the database (ops.backup.dir) and exit")
+	if err := fl.Parse(args); err != nil {
+		return err
+	}
 
 	cfg, err := config.Load(*cfgPath)
 	if errors.Is(err, fs.ErrNotExist) {
@@ -41,6 +45,9 @@ func run() error {
 	}
 	if err != nil {
 		return fmt.Errorf("config: %w", err)
+	}
+	if *backupOnly {
+		return backupOnce(cfg, time.Now())
 	}
 
 	c, err := content.Load(cfg.Data)
@@ -82,6 +89,7 @@ func run() error {
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
 	go func() { <-ctx.Done(); stop() }() // restore default handling: a second signal exits at once
+	go backupLoop(ctx, st, cfg.Ops.Backup, time.Now)
 
 	// SIGHUP (systemctl reload 650km) reloads the data and the configuration, see reload.go.
 	hup := make(chan os.Signal, 1)

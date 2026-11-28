@@ -99,6 +99,10 @@ func keepStatic(old config.Config, next *config.Config) []string {
 			*k.new = *k.old
 		}
 	}
+	if old.Ops.Backup != next.Ops.Backup { // read once by backupLoop
+		changed = append(changed, "ops.backup")
+		next.Ops.Backup = old.Ops.Backup
+	}
 	return changed
 }
 

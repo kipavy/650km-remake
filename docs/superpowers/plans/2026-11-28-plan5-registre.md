@@ -45,3 +45,14 @@ Branche `plan5-admin`, partie de `main` à `2ffef43` (plan 3b + socle commun). G
 - Le bloc Monde est le fragment `bloc_admin_monde.tmpl` (et non `admin_monde.tmpl`, qui serait une page). Routes : `POST /admin/monde/evenement`, `POST /admin/monde/programmer` (route propre pour « Programmer », le plan ne la nommait pas), `POST /admin/monde/ruines`.
 - Audit : une ligne par appel du moteur, réussi ou non (`ok`, `erreur`). Les refus du formulaire (id absent de `Events()`, date passée ou mal formée) et le stub n'appellent pas le moteur et n'écrivent pas d'audit.
 - `gofmt` de `cmd/server/reload.go` et `admin_reload_test.go` (oubli de la Task 3) inclus dans ce commit.
+
+### Task 5 : sauvegarde VACUUM INTO, /healthz, journal d'accès
+
+- `store.Backup(dir, now)` : `VACUUM INTO ?` (chemin en **paramètre lié**, jamais interpolé), vers `<dir>/650km-<YYYYMMDD-HHMMSS>.db.tmp` (heure UTC), `fsync`, `PRAGMA integrity_check` sur la copie ouverte en lecture seule, puis `rename` et `fsync` du dossier. La base vive est trouvée par `PRAGMA database_list` (pas de champ ajouté à `Store`, `db.go` intact) ; une destination égale à la base vive ou à ses `-wal`/`-shm` est refusée ; une sauvegarde existante n'est jamais écrasée. Le contrôle d'intégrité se fait **avant** le `rename` (une copie abîmée ne prend jamais le nom final).
+- `store.Rotate(dir, keep)` et `store.ListBackups(dir, limit)` : ne voient que `^650km-\d{8}-\d{6}\.db$`, et la rotation saute la base vive.
+- Config : `internal/config/ops.go` (`OpsConfig`, `rawOps`, `applyOps`). En plus du champ `Ops rawOps` en dernier dans `rawConfig`, `Config` gagne un champ `Ops` (en dernier), `Default()` une ligne, et `Load` un appel `applyOps` avant le `return`. Bloc `ops:` en fin de `config.example.yaml`. `ops.backup` n'est pas rechargeable à chaud (ajouté aux avertissements « redémarrage nécessaire ») ; `ops.log.access` l'est.
+- Journal d'accès (`internal/web/accesslog.go`) : `access: MÉTHODE chemin-échappé statut durée uid=N`. Le chemin est `EscapedPath()` (pas de chaîne de requête, pas de retour à la ligne injectable). Pour connaître l'uid sans relire la session, `requireUser` (`auth.go`) gagne **une ligne** `noteUID(r, sess.UserID)`. `server.go` : `ServeHTTP` appelle `s.serveLogged` (une ligne).
+- Admin : « Sauvegarder maintenant » (`POST /admin/sauvegarde`), liste des 10 dernières (nom, taille, date ; le chemin du dossier n'est pas affiché), audit `backup`, aucun téléchargement.
+- `cmd/server` : `run(args)` prend désormais ses arguments (un `FlagSet`) pour être testable ; option `-backup` (sauvegarde + rotation puis sortie, sans charger le contenu ni ouvrir de port) ; `backupLoop` dans `cmd/server/backup.go`. Les sauvegardes de la boucle et de `-backup` ne sont pas auditées (seul le bouton l'est) : elles sont journalisées dans journald.
+- `TestBackupFlag` (prévu en Task 8) est livré ici, avec l'option.
+- `.gitignore` : `backups/`.

@@ -60,7 +60,7 @@ func (s *server) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	h := w.Header()
 	h.Set("X-Frame-Options", "SAMEORIGIN")
 	h.Set("Content-Security-Policy", "frame-ancestors 'self'")
-	s.mux.ServeHTTP(w, r)
+	s.serveLogged(w, r) // the mux, with the access log of plan 5
 }
 
 func (s *server) routes() {

@@ -104,7 +104,8 @@ type rawConfig struct {
 		Cap      *int `yaml:"cap"`
 		GrantMax *int `yaml:"grant_max"`
 	} `yaml:"shop"`
-	SecureCookies bool `yaml:"secure_cookies"`
+	SecureCookies bool   `yaml:"secure_cookies"`
+	Ops           rawOps `yaml:"ops"`
 }
 
 type duration time.Duration
@@ -370,5 +371,6 @@ func Load(path string) (Config, error) {
 	if c.StartTea < 0 {
 		bad("start.tea: must be >= 0, got %d", c.StartTea)
 	}
+	applyOps(&c.Ops, r.Ops, bad)
 	return c, errors.Join(errs...)
 }
