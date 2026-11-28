@@ -66,3 +66,16 @@ Branche `plan5-admin`, partie de `main` à `2ffef43` (plan 3b + socle commun). G
 - `game.QuantityRange(cfg, act)` (nouveau fichier `internal/game/ranges.go`) : plage à 0 aptitude, même règle que `gatherQuantity`.
 - `-log` : lit les lignes `{action, gain, energy_before, energy_after}` ; l'action est reconnue par id ou par nom. **Réserve** : `deploy/joueur/joueur.mjs` n'écrit pas encore ces champs (il journalise le texte de résultat) ; l'import est prêt, le joueur autonome devra les ajouter (hors périmètre : le plan 5 ne modifie pas `deploy/joueur/`).
 - `-strict` : code 1 si un relevé est ✗. `TestFidelityDocUpToDate` compare `docs/fidelity.md` à la sortie sur `data/` et `config.example.yaml`.
+
+### Task 7 : diff de structure des pages et relecture visuelle
+
+- Dépendance : `golang.org/x/net v0.62.0` (version **déjà sélectionnée** dans le graphe par `x/crypto v0.59.0` ; une version plus ancienne aurait rétrogradé `x/crypto`). Seul `cmd/pagediff` l'importe : `go list -deps ./cmd/server` ne montre que les paquets `vendor/golang.org/x/net/...` de la bibliothèque standard.
+- Décodage ISO-8859-15 écrit à la main (8 octets diffèrent de Latin-1) : pas de `golang.org/x/text`.
+- Exclusions §19 de `pages.yaml` : `li.patreon-badge`, `#npi-patreon-trouve`, `#cadre-droite` (le cadre NPI entier : `#cadre-haut`, `#cadre-contenu`, `#cadre-bas` sont dedans), `#ile-npi`, `#decor-npi`, `#footer` (pied Dekronia) et `#avert-wiki` (avertissement wiki signé Dekronia, §19 « Identité de l'éditeur »).
+- **Ajout au plan** : une liste `admis:` d'ids de la capture absents par décision sourcée hors §19, retirés du score et listés en tête du rapport : `mma1` (News, §21.13) et `banniereobj` (bannière SWF absente des assets, §21.14, remplacée par `img#banniereimg`). Sans eux, `jouer` vaut 105/107 et non 1.0.
+- Résultat : les 12 pages marquées `seuil: 1.0` (jouer, coma, objectifs, 7 inventaires, aptitudes, fabrication) valent 1.00 ; campement et boutique, informatives, aussi. Les écarts restants sont dans le détail (ids en plus chez nous, comptes d'éléments sans id : mini-carte, `#environnement > object`, `#npi-bq` de la boutique).
+- `TestPagediffNoPersonalData` lit le login du compte capturé **dans la capture, au moment du test** (rien n'est écrit dans le dépôt), cherche toute adresse e-mail, et lit `cmd/pagediff/testdata/forbidden.txt` s'il existe (ignoré par git). Il vérifie aussi que `docs/pagediff.md` est à jour.
+- Ids de `TestJouerMarkupMatchesCapture` recopiés dans `pagediff_test.go` (le test du paquet `web` n'est pas importable).
+- `-seed <db>` (`-state capture|coma|campement`) crée une base neuve avec le joueur de la fixture (`Relecture` / `relecture`), pour une instance locale.
+- `scripts/relecture.mjs` : sert les captures par un petit serveur HTTP local (et non en `file://` : les chemins absolus `/media/…` des captures ne se résolvent pas en `file://`), réécrit les URL absolues du rétro vers `assets/` et **bloque toute autre origine**. `node --check` passe.
+- **Réserve** : la première relecture `docs/screenshots/relecture-2026-11-28/` **n'a pas été générée** : aucun navigateur sur ce LXC hors du Chromium du joueur autonome (`km650-chromium`), qui porte la session du compte réel et ne doit pas servir à cela. À lancer par le propriétaire selon `docs/relecture-visuelle.md`.
