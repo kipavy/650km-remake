@@ -309,10 +309,14 @@ func (s *Store) ChangePassword(uid int64, old, pass, keepToken string) error {
 }
 
 // DeleteUser deletes an account. The foreign keys remove his player, sessions and social rows (friends, invitations,
-// blacklists, trades, options, received messages); the messages he sent stay, without sender. The administration
-// (plan 5) reuses it.
+// blacklists, trades, options, received messages); the messages he sent stay, without sender, unless their recipient
+// already deleted them. The administration (plan 5) reuses it.
 func (s *Store) DeleteUser(uid int64) error {
 	return s.immediate(func(ctx context.Context, c *sql.Conn) error {
+		// his sent messages already deleted by their recipient would stay forever without sender
+		if _, err := c.ExecContext(ctx, `DELETE FROM messages WHERE from_uid = ? AND gone_to = 1`, uid); err != nil {
+			return err
+		}
 		res, err := c.ExecContext(ctx, `DELETE FROM users WHERE id = ?`, uid)
 		if err != nil {
 			return err

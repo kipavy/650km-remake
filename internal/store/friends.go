@@ -295,6 +295,9 @@ func addBlacklist(ctx context.Context, q querier, owner, blocked int64, now time
 	if err := dropInvites(ctx, q, owner, blocked); err != nil {
 		return err
 	}
+	if err := cancelTradesBetween(ctx, q, owner, blocked, now); err != nil {
+		return err
+	}
 	_, err := q.ExecContext(ctx, `INSERT OR IGNORE INTO blacklist(owner, blocked, since) VALUES(?, ?, ?)`, owner, blocked, now.Unix())
 	return err
 }
@@ -334,14 +337,23 @@ func (s *Store) Blacklist(owner int64) ([]Blocked, error) {
 
 // RemoveFriend ends a friendship, on both sides.
 func (s *Store) RemoveFriend(uid, friend int64) error {
-	res, err := s.db.Exec(`DELETE FROM friends WHERE (owner = ? AND friend = ?) OR (owner = ? AND friend = ?)`, uid, friend, friend, uid)
-	if err != nil {
-		return err
-	}
-	if n, _ := res.RowsAffected(); n == 0 {
-		return ErrNotFriend
-	}
-	return nil
+	return s.immediate(func(ctx context.Context, c *sql.Conn) error {
+		res, err := c.ExecContext(ctx, `DELETE FROM friends WHERE (owner = ? AND friend = ?) OR (owner = ? AND friend = ?)`, uid, friend, friend, uid)
+		if err != nil {
+			return err
+		}
+		if n, _ := res.RowsAffected(); n == 0 {
+			return ErrNotFriend
+		}
+		return cancelTradesBetween(ctx, c, uid, friend, s.now())
+	})
+}
+
+// cancelTradesBetween cancels the pending trades between a and b, both ways: a trade needs a friendship.
+func cancelTradesBetween(ctx context.Context, q querier, a, b int64, now time.Time) error {
+	_, err := q.ExecContext(ctx, `UPDATE trades SET state = ?, decided_at = ? WHERE state = ?
+		AND ((from_uid = ? AND to_uid = ?) OR (from_uid = ? AND to_uid = ?))`, TradeCancelled, now.Unix(), TradePending, a, b, b, a)
+	return err
 }
 
 // SetStars ranks a friend of uid, from 0 (« Nouveau ») to game.MaxStars.
