@@ -36,6 +36,7 @@ type Result struct {
 	Messages []string
 	Found    map[string]int
 	Combat   *Combat // fight sheet, nil without a fight
+	Reload   bool    // the page changes mode (into or out of the ruins): the AJAX answer reloads jouer.html
 }
 
 var dirDelta = map[string][2]int{

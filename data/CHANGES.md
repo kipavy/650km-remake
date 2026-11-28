@@ -391,6 +391,15 @@ _(Section réservée au plan 4a.)_
 - **Temple des devs** (Namoha) : reporté, son plan (`Plan_du_temple_des_dévotions_complet.jpg`) n'a pas de coordonnées.
 - `retro_id` des actions de salle : `guess`, de 3000 à 3999, dans l'ordre de la page du wiki.
 
+### Moteur des ruines (Task 5)
+
+- **Ouverture** : chaque dimanche (`retro`, `ruins.weekday`), de 00:00 à 24:00 (`guess`), toutes les îles ensemble (`forum:67062`) ; les dérogations de l'admin ajoutent ou retirent des fenêtres.
+- **Entrée** : 60 % d'énergie (`ruins.entry_energy`, `guess` entre les sources : `forum:7114` et `forum:559` disent 60 %, le wiki 90 %, une FAQ 40 %) ; **à relever sur le rétro un dimanche** (le joueur autonome peut le faire). Action « Entrer dans les ruines » (`retro_id` 3998, `guess`) sur le terrain `ruine`.
+- **À l'intérieur** : déplacements et actions gratuits (`wiki`), sauf l'armoire aux lions (`ruins.lions_energy` = 15, `wiki`). Les flèches NO/N/NE (ids 36 à 38) valent gauche/centre/droite (`guess`). « Sortir des ruines » (`retro_id` 3999, `guess`) à tout moment.
+- **Tirage des salles** (`guess`) : pour chaque case de catégorie, une salle de la catégorie (et de l'île) tirée avec la graine `(île, session, case)` : le même tirage pour tous les joueurs pendant la session.
+- **Une action de salle par case et par partie** (`guess`, anti-farm : les actions sont gratuites). Les issues sont tirées au hasard, uniformément (`guess`).
+- **Sortie forcée** : fermeture des ruines, nouvelle session ou coma → le joueur est remis sur la case `ruine` de son île (sa position n'en a jamais bougé), une seule fois, avec une ligne au journal ; le réveil du coma suit la règle habituelle.
+
 ---
 
 ## Plan 4c — tickets, Nowel, Réveil des Anciens
