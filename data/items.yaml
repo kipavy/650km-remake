@@ -3103,6 +3103,15 @@
   book_level: 0
   defense: 13
   source: wiki
+- id: pantalon_en_peau_d_ours_blanc
+  name: Pantalon en peau d'ours blanc
+  image: Pantalonours.gif
+  category: clothing
+  slot: jambes
+  durability: 40
+  book_level: 0
+  defense: 15
+  source: wiki
 - id: pantalon_en_tissu
   name: Pantalon en tissu
   image: 19466425.gif

@@ -327,6 +327,7 @@
 - recette monocle_de_bijoutier (Bidouilles d'outillage) ignorée : ingrédient "Loupe / Loupe" inconnu (artefact ou objet non modélisé)
 - recette monument_de_karaho (Équipement du campement) ignorée : ingrédient "Boîte à pharmacie" inconnu (artefact ou objet non modélisé)
 - recette panier_de_crabes (Pièges) ignorée : ingrédient "Boîte d'asticots / Boîtes d'asticots" inconnu (artefact ou objet non modélisé)
+- recette pantalon_en_peau_d_ours_blanc (Vêtements) ignorée : ingrédient "Fil et aiguille" inconnu (artefact ou objet non modélisé)
 - recette veste_en_peau_d_ours_blanc (Vêtements) ignorée : ingrédient "Fil et aiguille" inconnu (artefact ou objet non modélisé)
 - sabre_de_rackham décrit aussi dans Vêtements ; fiche de Armes gardée
 - sabre_pirate décrit aussi dans Vêtements ; fiche de Armes gardée
@@ -361,6 +362,10 @@
 - se_baigner_en_eau_vive : risque de maladie de base 0.05 (guess, recherche §4)
 - se_laver : gain hygiene 5 à 20 (guess), absent du wiki
 - se_laver : risque de maladie de base 0.05 (guess, recherche §4)
+
+## Vêtements
+
+- colonne de pantalon intitulée "Veste en cuir" sur Vêtements.wiki (peau d'ours blanc) ; renommée Pantalon en peau d'ours blanc
 
 ## Îles
 

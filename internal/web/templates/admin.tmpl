@@ -14,10 +14,23 @@
         </table>{{else}}<p>Aucune invitation.</p>{{end}}
     </fieldset>
     <fieldset>
+        <legend>Donner des points boutique</legend>
+        <form action="/admin/points" method="post">
+            <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+            <select name="joueur">
+                <option value="tous">Tous les joueurs</option>
+                {{range .Players}}<option value="{{.UID}}">{{.Login}}</option>
+                {{end}}
+            </select>
+            <input type="number" name="points" value="100" min="1" max="{{.GrantMax}}" /> points
+            <input type="submit" class="submit" value="Donner" />
+        </form>
+    </fieldset>
+    <fieldset>
         <legend>Joueurs</legend>
         {{if .Players}}<table>
-            <tr><th>Login</th><th>Niveau</th><th>Île</th><th>Case</th></tr>
-            {{range .Players}}<tr><td>{{.Login}}</td>{{if .Corrupt}}<td colspan="3"><i>état illisible</i></td>{{else}}<td>{{.Level}}</td><td>{{.Island}}</td><td>{{.Coord}}</td>{{end}}</tr>
+            <tr><th>Login</th><th>Niveau</th><th>Île</th><th>Case</th><th>Points boutique</th></tr>
+            {{range .Players}}<tr><td>{{.Login}}</td>{{if .Corrupt}}<td colspan="4"><i>état illisible</i></td>{{else}}<td>{{.Level}}</td><td>{{.Island}}</td><td>{{.Coord}}</td><td>{{.ShopPoints}}</td>{{end}}</tr>
             {{end}}
         </table>{{else}}<p>Aucun joueur.</p>{{end}}
     </fieldset>

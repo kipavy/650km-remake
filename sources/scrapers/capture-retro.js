@@ -78,7 +78,9 @@
   };
 
   // allow: extra page URLs (absolute or relative) explicitly approved; deny: extra regex.
-  async function run({ allow = [], deny = null, maxPages = 200, delay = 600, name = 'capture-650km-retro' } = {}) {
+  // upload: base URL of capture-receiver.mjs (e.g. 'http://127.0.0.1:8765'); the zip is posted there
+  // instead of needing a manual download (Chrome asks once for local-network access).
+  async function run({ allow = [], deny = null, maxPages = 200, delay = 600, name = 'capture-650km-retro', upload = null } = {}) {
     const state = (window.capture650.state = { pages: 0, assets: 0, skipped: [], errors: [], done: false });
     const files = [], seenAssets = new Set(), manifest = [];
     const queue = [location.href, ...allow.map((u) => abs(u, location.href))].filter(Boolean);
@@ -115,7 +117,14 @@
     manifest.push(...state.skipped.map((s) => `skipped\t-\t-\t${s}`), ...state.errors.map((e) => `error\t-\t-\t${e}`));
     files.push({ name: '_manifest.tsv', data: new TextEncoder().encode(manifest.join('\n') + '\n') });
     window.capture650.blob = zip(files);
-    showDownloadButton(window.capture650.blob, `${name}-${new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')}.zip`);
+    const filename = `${name}-${new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')}.zip`;
+    if (upload) {
+      try {
+        const r = await fetch(`${upload}/upload?name=${encodeURIComponent(filename)}`, { method: 'POST', body: window.capture650.blob, headers: { 'Content-Type': 'application/zip' } });
+        state.uploaded = r.ok ? filename : `HTTP ${r.status}`;
+      } catch (e) { state.uploaded = `erreur: ${e.message}`; }
+    }
+    if (!upload || !String(state.uploaded).endsWith('.zip')) showDownloadButton(window.capture650.blob, filename);
     state.done = true; return state;
   }
 

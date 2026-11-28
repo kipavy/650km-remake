@@ -1,8 +1,14 @@
 package store
 
 import (
+	"errors"
+	"fmt"
 	"log"
 	"time"
+
+	"km650/internal/config"
+	"km650/internal/content"
+	"km650/internal/game"
 )
 
 type Invite struct {
@@ -14,12 +20,13 @@ type Invite struct {
 }
 
 type PlayerSummary struct {
-	UID      int64
-	Login    string
-	Level    int
-	Island   string
-	Row, Col int
-	Corrupt  bool // state_json could not be decoded
+	UID        int64
+	Login      string
+	Level      int
+	Island     string
+	Row, Col   int
+	ShopPoints int
+	Corrupt    bool // state_json could not be decoded
 }
 
 // ListInvites returns every invitation, newest first.
@@ -66,8 +73,42 @@ func (s *Store) ListPlayers() ([]PlayerSummary, error) {
 			out = append(out, p)
 			continue
 		}
-		p.Level, p.Island, p.Row, p.Col = st.Level, st.Pos.Island, st.Pos.Row, st.Pos.Col
+		p.Level, p.Island, p.Row, p.Col, p.ShopPoints = st.Level, st.Pos.Island, st.Pos.Row, st.Pos.Col, st.ShopPoints
 		out = append(out, p)
 	}
 	return out, rows.Err()
+}
+
+// GrantShopPoints adds shop points to one player. With content, the state is repaired and advanced to
+// now first, so an allowance already due is paid before the gift and not swallowed by it.
+func (s *Store) GrantShopPoints(uid int64, c *content.Content, cfg config.Config, points int, now time.Time) error {
+	return s.WithPlayer(uid, func(st *game.State) error {
+		if c != nil {
+			game.Repair(st, c)
+			game.Advance(st, c, cfg, now)
+		}
+		return game.Grant(st, cfg, points)
+	})
+}
+
+// GrantShopPointsAll grants points to every player, each under its own lock. One failure does not
+// stop the others; it returns how many were credited and the joined errors.
+func (s *Store) GrantShopPointsAll(c *content.Content, cfg config.Config, points int, now time.Time) (int, error) {
+	if points < 1 || points > cfg.Shop.GrantMax {
+		return 0, game.ErrRefused
+	}
+	players, err := s.ListPlayers()
+	if err != nil {
+		return 0, err
+	}
+	var errs []error
+	n := 0
+	for _, p := range players {
+		if err := s.GrantShopPoints(p.UID, c, cfg, points, now); err != nil {
+			errs = append(errs, fmt.Errorf("player %d (%s): %w", p.UID, p.Login, err))
+			continue
+		}
+		n++
+	}
+	return n, errors.Join(errs...)
 }

@@ -24,6 +24,7 @@ func Advance(s *State, c *content.Content, cfg config.Config, now time.Time) {
 	}
 	advanceEnergy(s, cfg, mult, now)
 	advanceDays(s, c, cfg, now)
+	advanceShop(s, cfg, now)
 	pruneBuffs(s, now)
 	pruneWear(s)
 	visit(s, s.Pos) // states saved before discovery existed

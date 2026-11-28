@@ -1,0 +1,64 @@
+{{define "content"}}
+{{/* #npi-bq, its classes and its rules come from the rétro shop captured on 2026-11-28 (pages/jeu/boutique.html,
+     built there by a script). Guesses: the balance and allowance lines, the contents line with item icons, the
+     quantity field, .b-carte.large and the .b-msg flash. No real-money text: points only. */}}
+<style type="text/css">
+#npi-bq{box-sizing:border-box;width:700px;max-width:100%;font-family:Georgia,serif;color:#3a2a1a;padding:6px 4px 14px;clear:both}
+#npi-bq .b-tete{background:#f5ede0;border:2px solid #96704a;border-radius:12px;padding:10px 14px;margin:4px 0 12px}
+#npi-bq .b-tete h2{margin:0 0 4px;font-size:22px;color:#5a3c1e}
+#npi-bq .b-tete p{margin:3px 0;font-size:13px}
+#npi-bq .b-msg{border-radius:8px;padding:8px 12px;margin:0 0 10px;font-size:14px;background:#e8f2dc;border:1px solid #8bb26a}
+#npi-bq .b-msg.err{background:#f8e1dc;border-color:#c46a55}
+#npi-bq .b-cartes{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+#npi-bq .b-carte{box-sizing:border-box;width:330px;background:#f5ede0;border:2px solid #96704a;border-radius:12px;padding:10px;display:flex;gap:10px}
+#npi-bq .b-carte img{width:110px;height:auto;align-self:flex-start;border-radius:6px}
+#npi-bq .b-carte h3{margin:0 0 4px;font-size:17px;color:#5a3c1e}
+#npi-bq .b-carte .eff{font-size:12px;margin:0 0 8px}
+#npi-bq .b-carte form{margin:0 0 6px}
+#npi-bq .b-carte button{width:100%;cursor:pointer;background:#6d8f3a;color:#fff;border:1px solid #4f6c25;border-radius:7px;padding:6px 8px;font-family:Georgia,serif;font-size:13px;text-align:left;display:flex;justify-content:space-between}
+#npi-bq .b-carte button:hover{background:#7ea445}
+#npi-bq .b-carte button b{white-space:nowrap;margin-left:8px}
+#npi-bq .b-pied{font-size:12px;color:#6b5a45;margin:12px 4px 0;text-align:center}
+#npi-bq a{color:#5a3c1e}
+/* guess: remake additions in the same palette */
+#npi-bq .b-tete .b-solde{font-size:15px;font-weight:bold;color:#5a3c1e}
+#npi-bq .b-carte.large{width:676px}
+#npi-bq .b-carte.large form{display:inline-block;box-sizing:border-box;width:49%;vertical-align:top}
+#npi-bq .b-carte .b-ligne{display:flex;gap:6px;align-items:center}
+#npi-bq .b-carte .b-ligne input{width:3.2em;font-size:12px}
+#npi-bq .b-carte .b-ligne button{flex:1}
+#npi-bq .b-carte button:disabled{background:#a9a08f;border-color:#8a8070;cursor:default}
+#npi-bq .b-contenu{font-size:11px;margin:2px 0 0;line-height:26px}
+#npi-bq .b-contenu img{width:24px;height:24px;vertical-align:middle;border-radius:0}
+</style>
+<div id="npi-bq">
+    <div class="b-tete">
+        <h2>Boutique</h2>
+        <p>Des petits coups de pouce pour ton aventure. Ils arrivent directement dans les artefacts de ton survivant.</p>
+        <p class="b-solde">Vous avez {{.Points}} points boutique.</p>
+    </div>
+{{with .Flash}}    <div class="b-msg{{if .Error}} err{{end}}">{{range .Messages}}{{.}} {{end}}</div>
+{{end}}    <div class="b-cartes">
+{{range .Cards}}        <div class="b-carte{{if .Wide}} large{{end}}">
+            {{if .Image}}<img src="{{.Image}}" alt="" />{{end}}
+            <div style="flex:1">
+                <h3>{{.Title}}</h3>
+                {{if .Effect}}<p class="eff">{{.Effect}}</p>{{end}}
+{{range .Lines}}                <form method="post" action="/jeu/boutique.html">
+                    <input type="hidden" name="_csrf" value="{{$.CSRF}}" />
+                    <input type="hidden" name="entree" value="{{.ID}}" />
+                    <p class="b-nom">{{.Name}}</p>
+                    <p class="b-contenu">{{range $i, $c := .Contents}}{{if $i}}, {{end}}{{if .Image}}<img onMouseOver="affiche('',{{.Name}})" onMouseOut="affiche('cache')" src="{{.Image}}" alt="{{.Name}}" /> {{end}}{{.Qty}} × {{.Name}}{{end}}</p>
+                    <div class="b-ligne">
+                        <input type="number" name="n" value="1" min="1" max="{{if .Max}}{{.Max}}{{else}}1{{end}}" title="Quantité" />
+                        <button type="submit"{{if not .Max}} disabled="disabled"{{end}}><span>Acheter</span><b>{{.Price}} points</b></button>
+                    </div>
+                </form>
+{{end}}            </div>
+        </div>
+{{else}}        <p>La boutique est vide.</p>
+{{end}}    </div>
+    {{if .Allowance}}<p class="b-pied">{{.Allowance}}</p>{{end}}
+</div>
+<div class="spacer2"></div>
+{{end}}

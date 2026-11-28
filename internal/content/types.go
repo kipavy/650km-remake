@@ -187,6 +187,7 @@ type Content struct {
 	Aptitudes map[string]Aptitude
 	Animals   map[string]Animal
 	Diseases  map[string]Disease
+	Shop      []ShopEntry
 }
 
 // CellLabel returns the label of a grid cell, e.g. (3,3) -> "D4".
@@ -201,4 +202,16 @@ func ParseCell(label string) (row, col int, err error) {
 		return 0, 0, fmt.Errorf("invalid cell label %q", label)
 	}
 	return int(label[0] - 'A'), int(label[1] - '1'), nil
+}
+
+// ShopEntry is one line of the shop, bought with the fictitious currency.
+type ShopEntry struct {
+	ID      string         `yaml:"id"`
+	Name    string         `yaml:"name"`
+	Section string         `yaml:"section"`
+	Price   int            `yaml:"price"`
+	Items   map[string]int `yaml:"items"` // item or resource id -> quantity per purchase
+	Retired bool           `yaml:"retired,omitempty"`
+	Source  string         `yaml:"source"`
+	Note    string         `yaml:"note,omitempty"`
 }

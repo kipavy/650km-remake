@@ -28,7 +28,8 @@ for (let k = 0; k < count; k++) {
   if (method !== 0) throw new Error('compressed entry not supported: ' + name);
   const lnlen = buf.readUInt16LE(local + 26), lxlen = buf.readUInt16LE(local + 28);
   const data = buf.subarray(local + 30 + lnlen + lxlen, local + 30 + lnlen + lxlen + size);
-  let safe = name.replace(/[<>:"/\\|?*\x00-\x1f]/g, '_').replace(/[. ]+$/, '_');
+  // Keep "/" as a directory separator; sanitise each segment for Windows.
+  let safe = name.split('/').map((seg) => seg.replace(/[<>:"\\|?*\x00-\x1f]/g, '_').replace(/[. ]+$/, '_')).join('/');
   const prev = seenLower.get(safe.toLowerCase());
   if (prev !== undefined && prev !== name) {
     const ext = path.extname(safe);
@@ -36,6 +37,7 @@ for (let k = 0; k < count; k++) {
   }
   seenLower.set(safe.toLowerCase(), name);
   if (safe !== name) { appendFileSync(path.join(outDir, '_renamed.tsv'), `${name}\t${safe}\n`); renamed++; }
+  mkdirSync(path.dirname(path.join(outDir, safe)), { recursive: true });
   writeFileSync(path.join(outDir, safe), data);
   written++;
 }

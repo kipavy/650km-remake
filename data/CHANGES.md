@@ -294,3 +294,34 @@ artefacts de chasse, quêtes et objets de quête, ruines, amis, météo, l'île 
   (`itemImageFix` de `internal/extract/images.go` : livres d'arme, gant gauche en maille,
   livre de poterie). 88 objets corrigés ; restent sans image `fouet_en_ivoire` et
   `petit_moulin_a_eau_rudimentaire` (section « Images manquantes » de `extract-log.md`).
+
+## Boutique (`shop.yaml`, écrit à la main)
+
+Ce fichier n'est pas généré par l'extracteur. Prix en points fictifs ; les prix `source: forum`
+sont attestés (recherche `docs/research/2026-11-27-boutique.md` §1), les `source: guess` sont
+déduits du barème 1 graine de guarana = 40 points avec un palier par niveau d'équipement :
+survivant 1000, os 1500, conquistador, légionnaire, ivoire, pirate 2000, Rackham et élu 3000.
+Les lots d'équipement sont vendus comme l'ensemble de leurs pièces (les objets-lots n'existent
+pas dans `items.yaml`).
+
+- **Journal des Anciens** : non vendu ici (offert à tous).
+- **Arbuste à guarana** : retiré du jeu en 02/2013 ; gardé en vente (`retired: false`), noté.
+- **Écartés faute d'objet dans `items.yaml`** : souvenir du printemps (300), cadeau de la
+  Saint-Valentin (150), trèfle à quatre feuilles, gratte-algues parfait, pioche des cristaux
+  verts, épée et armures collectors 2013, compteur kilométrique portatif, cube philosophal,
+  clé magique, chariot vide.
+- **Malle de rosiesite** : le pantalon en peau d'ours blanc manquait car l'en-tête de colonne
+  du tableau de `Vêtements.wiki` dit « Veste en cuir » (image `Pantalonours.gif`) ; l'extracteur
+  le renomme désormais (voir `extract-log.md`), la malle est en vente (2000 points, `guess`).
+- **Objets d'événements, non vendus** (contenu d'événement, plan 4) : crabes aux pinces d'or,
+  bouquets de roses, salades, filet et grand sac à papillons, outils très boooh, cageot de
+  citrouilles, boules de neige, bidons d'essence, moufles de luxe.
+
+## Add-on offert (plan 3a)
+
+Chaque joueur reçoit un `journal_des_anciens` (Réveil des Anciens) à la création de son état, et à
+la réparation de son état s'il n'en possède aucun. Ses effets relèvent du plan 4.
+
+Posséder le journal suffit déjà à débloquer ses 4 recettes de monuments (`monument_d_inaho`,
+`monument_de_melanah`, `monument_de_mokona`, `monument_de_shaolan`) dans la fabrication : ces monuments
+restent inertes (aucun effet) jusqu'au plan 4.

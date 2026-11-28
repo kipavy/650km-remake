@@ -10,7 +10,7 @@ But : récupérer le HTML exact de chaque écran du jeu connecté, avec ses imag
    - **Relire chaque lien avant d'aller plus loin.** Tout lien qui modifie l'état du jeu doit rester écarté. Ajouter un motif à `deny` si besoin.
 3. `await capture650.run({ allow: [/* pages avec paramètres jugées sûres */] })`
    - Il ne fait que des GET, sur la même origine, une requête à la fois, et s’arrête à 200 pages. À la fin, un bouton « Télécharger la capture » apparaît en haut de la page : cliquer dessus (Chrome bloque les téléchargements lancés par script).
-4. Extraire le zip avec `node sources/scrapers/unzip-store.mjs <zip> ../archive/retro/<date>/`, puis l'importer dans `sources/retro/<date>/`.
+4. (Option sans clic) lancer `node sources/scrapers/capture-receiver.mjs ../archive/retro/incoming` puis `run({ upload: "http://127.0.0.1:8765" })` : Chrome demande une seule fois l’accès au réseau local. Sinon, extraire le zip avec `node sources/scrapers/unzip-store.mjs <zip> ../archive/retro/<date>/`, puis l'importer dans `sources/retro/<date>/`.
 5. Recommencer à chaque nouvel écran que le propriétaire débloque en jouant (campement installé, nouveau niveau, livre trouvé, combat, maladie, ruines ouvertes…). Pour les écrans de résultat (combat, ramassage), sauvegarder la page affichée (Ctrl+S, page complète) plutôt que de la recharger.
 
 ## Ce qu'il faut capturer en priorité
