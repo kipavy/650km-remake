@@ -182,8 +182,12 @@ func (s *server) ajaxAction(w http.ResponseWriter, r *http.Request) {
 			s.rawr(w, "1", "true") // already in a coma: the page reloads and goes to coma.html
 			return
 		}
-	} else if st.InComa {
-		s.rawr(w, "1", "true") // the page reloads and shows the coma (jouer.html, then coma.html)
+	} else if st.InComa || res.Reload {
+		// the page reloads and shows the coma (jouer.html, then coma.html), or the ruins mode it enters or leaves (4b)
+		if res.Reload && !st.InComa {
+			setFlash(w, r, flash{Messages: res.Messages, Combat: res.Combat})
+		}
+		s.rawr(w, "1", "true")
 		return
 	}
 	d := s.jeuData(r, &st)

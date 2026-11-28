@@ -2,9 +2,199 @@ package content
 
 // Plan 4b owns this file.
 
+import (
+	"fmt"
+	"path/filepath"
+	"sort"
+)
+
 // Quests are the quests described as step machines, read from data/quests/*.yaml (one file per quest).
-type Quests struct{}
+type Quests struct {
+	List []Quest // sorted by id
+	ByID map[string]Quest
+	// Steps indexes the step actions: action id -> (quest, step); ByRetroID maps their retro ids to action ids.
+	Steps     map[string]QuestStepRef
+	ByRetroID map[int]string
+}
 
-func loadQuests(dir string, c *Content) error { return nil }
+// QuestStepRef locates a step action.
+type QuestStepRef struct {
+	Quest string
+	Step  int
+}
 
-func (v *validator) validateQuests() {}
+// Quest is a quest: its steps are done in order; Once quests cannot be done again.
+type Quest struct {
+	ID       string   `yaml:"id"`
+	Name     string   `yaml:"name"`
+	Page     string   `yaml:"page"` // wiki page of the quest
+	Once     bool     `yaml:"once,omitempty"`
+	Requires []string `yaml:"requires,omitempty"` // quests to finish first
+	MinLevel int      `yaml:"min_level,omitempty"`
+	// Window, when set, limits a temporary quest to an admin override of kind "quest:<id>" (none in this plan).
+	Window bool `yaml:"window,omitempty"`
+	// Unlocks names an effect of the end of the quest: "namoha" opens Namoha to the dolphin.
+	Unlocks string      `yaml:"unlocks,omitempty"`
+	Steps   []QuestStep `yaml:"steps"`
+	Source  string      `yaml:"source"`
+}
+
+// QuestStep is one step: an action offered at Where while it is the current step.
+type QuestStep struct {
+	ID     string      `yaml:"id"`
+	Where  QuestWhere  `yaml:"where"`
+	Action QuestAction `yaml:"action"`
+	// Needs are owned and kept, Equipped worn; Consumes are paid. PerLevel quantities are multiplied by the level.
+	Needs            map[string]int `yaml:"needs,omitempty"`
+	Equipped         []string       `yaml:"equipped,omitempty"`
+	Consumes         map[string]int `yaml:"consumes,omitempty"`
+	ConsumesPerLevel map[string]int `yaml:"consumes_per_level,omitempty"`
+	Energy           int            `yaml:"energy,omitempty"`
+	Gives            map[string]int `yaml:"gives,omitempty"`
+	AP               int            `yaml:"ap,omitempty"`
+	APPerLevel       int            `yaml:"ap_per_level,omitempty"`
+	// APCost is paid (refused without it); APLoss is taken down to 0, never below.
+	APCost int `yaml:"ap_cost,omitempty"`
+	APLoss int `yaml:"ap_loss,omitempty"`
+	// Vitals are added after the step (« Vous regagnez 100 % de santé »).
+	Vitals map[Vital]int `yaml:"vitals,omitempty"`
+	// Repeat: the step stays current until the player owns RepeatUntil (« couper des branches dix fois »).
+	RepeatUntil map[string]int `yaml:"repeat_until,omitempty"`
+	// Repeat: the step must be done Repeat times (« dix fois ») ; Daily: at most once a day (cfg.Location).
+	Repeat int  `yaml:"repeat,omitempty"`
+	Daily  bool `yaml:"daily,omitempty"`
+	// Find: the step has no action; its items are found at random while moving (carte au trésor).
+	Find   bool   `yaml:"find,omitempty"`
+	Text   string `yaml:"text,omitempty"` // dialogue shown in #resultat
+	Source string `yaml:"source"`
+}
+
+// QuestWhere is the place of a step: a terrain, a cell of an island, an invariable room of a ruin, the camp, or
+// anywhere when empty.
+type QuestWhere struct {
+	Island  string `yaml:"island,omitempty"`
+	Cell    string `yaml:"cell,omitempty"`
+	Terrain string `yaml:"terrain,omitempty"`
+	Ruin    string `yaml:"ruin,omitempty"` // a cell kind of the ruin plan (inside the ruins of Island)
+	Camp    bool   `yaml:"camp,omitempty"`
+	// Treasure: the cell shown by the treasure map, drawn per player on his start island (guess).
+	Treasure bool `yaml:"treasure,omitempty"`
+}
+
+// QuestAction is the action of a step, shown like the actions of the cell.
+type QuestAction struct {
+	Name          string `yaml:"name"`
+	Image         string `yaml:"image,omitempty"`
+	RetroID       int    `yaml:"retro_id"`
+	RetroIDSource string `yaml:"retro_id_source"`
+}
+
+// QuestActionID is the action id of a step.
+func QuestActionID(quest, step string) string { return "quete__" + quest + "__" + step }
+
+func loadQuests(dir string, c *Content) error {
+	files, err := filepath.Glob(filepath.Join(dir, "quests", "*.yaml"))
+	if err != nil {
+		return err
+	}
+	sort.Strings(files)
+	q := Quests{ByID: map[string]Quest{}, Steps: map[string]QuestStepRef{}, ByRetroID: map[int]string{}}
+	for _, f := range files {
+		var x Quest
+		if err := readYAML(dir, "quests/"+filepath.Base(f), &x); err != nil {
+			return err
+		}
+		if _, dup := q.ByID[x.ID]; dup || x.ID == "" {
+			return fmt.Errorf("quests/%s: empty or duplicate id %q", filepath.Base(f), x.ID)
+		}
+		q.ByID[x.ID] = x
+		q.List = append(q.List, x)
+		for i, st := range x.Steps {
+			id := QuestActionID(x.ID, st.ID)
+			if _, dup := q.Steps[id]; dup {
+				return fmt.Errorf("quests/%s: duplicate step %q", filepath.Base(f), st.ID)
+			}
+			q.Steps[id] = QuestStepRef{Quest: x.ID, Step: i}
+			if !st.Find {
+				q.ByRetroID[st.Action.RetroID] = id
+			}
+		}
+	}
+	sort.Slice(q.List, func(i, j int) bool { return q.List[i].ID < q.List[j].ID })
+	c.Quests = q
+	return nil
+}
+
+func (v *validator) validateQuests() {
+	seen := map[int]string{}
+	for _, q := range v.c.Quests.List {
+		file := "quests/" + q.ID + ".yaml"
+		v.source(file, q.ID, q.Source)
+		for _, r := range q.Requires {
+			if _, ok := v.c.Quests.ByID[r]; !ok {
+				v.add(file, q.ID, "requires unknown quest %q", r)
+			}
+		}
+		if q.Unlocks != "" && q.Unlocks != "namoha" {
+			v.add(file, q.ID, "unknown unlock %q", q.Unlocks)
+		}
+		if len(q.Steps) == 0 {
+			v.add(file, q.ID, "no step")
+		}
+		for _, st := range q.Steps {
+			id := q.ID + "/" + st.ID
+			v.source(file, id, st.Source)
+			if !st.Find {
+				a := st.Action
+				switch {
+				case a.Name == "":
+					v.add(file, id, "no action name")
+				case a.RetroID < 4000 || a.RetroID > 4999:
+					v.add(file, id, "retro_id %d outside 4000-4999", a.RetroID)
+				case seen[a.RetroID] != "":
+					v.add(file, id, "retro_id %d already used by %s", a.RetroID, seen[a.RetroID])
+				default:
+					seen[a.RetroID] = id
+				}
+				if a.RetroIDSource != "guess" && a.RetroIDSource != "retro" {
+					v.add(file, id, "invalid retro_id_source %q", a.RetroIDSource)
+				}
+			}
+			w := st.Where
+			if w.Island != "" {
+				if _, ok := v.c.Islands[w.Island]; !ok {
+					v.add(file, id, "unknown island %q", w.Island)
+				}
+			}
+			if w.Cell != "" {
+				if _, _, err := ParseCell(w.Cell); err != nil || w.Island == "" {
+					v.add(file, id, "bad cell %q (an island is needed)", w.Cell)
+				}
+			}
+			if w.Terrain != "" {
+				if _, ok := v.c.Terrains[w.Terrain]; !ok {
+					v.add(file, id, "unknown terrain %q", w.Terrain)
+				}
+			}
+			if w.Ruin != "" && (w.Island == "" || v.c.Ruins.FixedRoom(w.Ruin, w.Island) == "") {
+				v.add(file, id, "unknown ruin room %q on %q", w.Ruin, w.Island)
+			}
+			for _, m := range []map[string]int{st.Needs, st.Consumes, st.ConsumesPerLevel, st.Gives, st.RepeatUntil} {
+				for ref := range m {
+					v.thing(file, id, ref)
+				}
+			}
+			for _, ref := range st.Equipped {
+				v.thing(file, id, ref)
+			}
+			for vt := range st.Vitals {
+				if !validVitals[vt] {
+					v.add(file, id, "unknown vital %q", vt)
+				}
+			}
+			if st.Find && len(st.Gives) == 0 {
+				v.add(file, id, "a find step gives nothing")
+			}
+		}
+	}
+}

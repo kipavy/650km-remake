@@ -13,6 +13,7 @@
         {{/* [J]jouer.html:601-625. Les flèches sont toujours là (le rétro grise #deplacement-fleche-ruine hors jeu normal : non capturé). */}}
         <div id="deplacement">
             {{- template "bloc_monde_ruine_deplacement" .}}
+            {{- if not .Monde.B.InRuin}}{{/* plan 4b : dans les ruines, #deplacement-fleche-ruine le remplace */}}
             <div id="deplacement-fleche">
                 <a id="d36" href="#"><i>Nord-Ouest</i></a>
                 <a id="d37" href="#"><i>Nord</i></a>
@@ -24,7 +25,7 @@
                 <a id="d41" href="#"><i>Sud-Ouest</i></a>
                 <a id="d42" href="#"><i>Sud</i></a>
                 <a id="d43" href="#"><i>Sud-Est</i></a>
-            </div>
+            </div>{{end}}
             <div id="deplacement-texte">{{template "bloc_texte" .}}</div>
             {{/* guess : la météo n'est pas modélisée, le GIF capturé (data/meteo/1/69980579.gif) sert de météo fixe */}}
             <div id="meteo"><img src="/media/7/data/meteo/1/69980579.gif" alt="" /></div>
@@ -69,6 +70,7 @@
          POST avec jeton (la route change l'état). Le bouton est un <button> (un <input type="image"> enverrait x et y, refusés par le formulaire). */}}
     <div id="objectifs">{{template "bloc_objectifs" .}}</div>
     {{/* [J]jouer.html:914-969 ; jeton CSRF et bouton « Manger » dans <noscript> : guess. Les 4 champs sont toujours là. */}}
-    <div id="manger">{{template "bloc_manger" .}}</div>
+    {{/* plan 4b : #manger-ruine (nourrir.css) dans les ruines */}}
+    <div id="{{if .Monde.B.InRuin}}manger-ruine{{else}}manger{{end}}">{{template "bloc_manger" .}}</div>
 </div>
 {{end}}

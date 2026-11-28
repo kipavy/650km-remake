@@ -61,7 +61,7 @@ func islandLocked(cfg config.Config, island string) bool {
 
 // canReach reports whether the dolphin may take the player from its island to island.
 func canReach(s *State, c *content.Content, cfg config.Config, island string) bool {
-	if island == s.Pos.Island || islandLocked(cfg, island) {
+	if island == s.Pos.Island || (islandLocked(cfg, island) && !(island == namohaIsland && questUnlocked(s, c, "namoha"))) { // 4b: the quest opens Namoha
 		return false
 	}
 	if !slices.Contains(s.Islands, island) && !slices.Contains(cfg.Travel.KnownIslands, island) {

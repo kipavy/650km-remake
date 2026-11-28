@@ -3,6 +3,7 @@ package game
 // Plan 4b owns this file: quests as step machines described in data.
 
 import (
+	"fmt"
 	"time"
 
 	"km650/internal/config"
@@ -11,25 +12,341 @@ import (
 
 // QuestProgress is a player's progress in one quest (State.Quests, by quest id).
 type QuestProgress struct {
-	Step string `json:",omitempty"` // current step id, "" before the first
-	Done bool   `json:",omitempty"`
+	Step  string `json:",omitempty"` // current step id, "" before the first
+	Done  bool   `json:",omitempty"`
+	Count int    `json:",omitempty"` // times the current step was done (Repeat)
+	Day   string `json:",omitempty"` // day (cfg.Location) the current step was last done (Daily)
 }
 
 // cloneQuests deep-copies the quest progress; clone() of the state calls it.
 func cloneQuests(m map[string]QuestProgress) map[string]QuestProgress { return cloneMap(m) }
 
 // QuestAt reports the current step of quest id (for the Haka offers of 4a); false while the quest is not under way.
-func QuestAt(s *State, id string) (step string, ok bool) { return "", false }
+// A quest is under way as soon as it is open to the player (advanceQuests puts it on its first step: the avis de
+// recherche of « Au voleur ! » is offered at step « traces »), until it is finished.
+func QuestAt(s *State, id string) (step string, ok bool) {
+	p, started := s.Quests[id]
+	if !started || p.Done {
+		return "", false
+	}
+	return p.Step, true
+}
 
-// questActions are the actions of the current quest steps on the player's cell.
+// advanceQuests, in Advance (through advanceRuin): every quest open to the player and not started is put on its first
+// step; a repeatable quest done starts over.
+func advanceQuests(s *State, c *content.Content) {
+	for _, q := range c.Quests.List {
+		if p, started := s.Quests[q.ID]; started && (p.Step != "" || p.Done) {
+			continue
+		}
+		if _, ok := questStep(s, q); ok {
+			setQuest(s, q.ID, QuestProgress{Step: q.Steps[0].ID})
+		}
+	}
+}
+
+// QuestDone reports whether the player finished quest id.
+func QuestDone(s *State, id string) bool { return s.Quests[id].Done }
+
+// questUnlocked reports whether a finished quest unlocks effect ("namoha").
+func questUnlocked(s *State, c *content.Content, effect string) bool {
+	for _, q := range c.Quests.List {
+		if q.Unlocks == effect && s.Quests[q.ID].Done {
+			return true
+		}
+	}
+	return false
+}
+
+// questStep is the current step of q for the player, false when none is open (locked, finished once-quest).
+func questStep(s *State, q content.Quest) (int, bool) {
+	if q.Window || len(q.Steps) == 0 {
+		return 0, false // temporary quests wait for an admin window (none in this plan)
+	}
+	p, started := s.Quests[q.ID]
+	if !started || p.Done || p.Step == "" {
+		if p.Done && q.Once {
+			return 0, false
+		}
+		if s.Level < q.MinLevel {
+			return 0, false
+		}
+		for _, r := range q.Requires {
+			if !s.Quests[r].Done {
+				return 0, false
+			}
+		}
+		return 0, true
+	}
+	for i, st := range q.Steps {
+		if st.ID == p.Step {
+			return i, true
+		}
+	}
+	return 0, false // a step removed from the data: the quest waits (Repair could reset it)
+}
+
+// questProgress is the progress the current step starts from (a finished repeatable quest starts over).
+func questProgress(s *State, q content.Quest) QuestProgress {
+	p := s.Quests[q.ID]
+	if p.Done || p.Step == "" {
+		return QuestProgress{Step: q.Steps[0].ID}
+	}
+	return p
+}
+
+// questWhere reports whether the player stands where the step happens.
+func questWhere(s *State, c *content.Content, w content.QuestWhere) bool {
+	if s.Ruin != nil {
+		if w.Ruin == "" || w.Island != s.Ruin.Island {
+			return false
+		}
+		cell, _ := c.Ruins.Plans[s.Ruin.Island].Cell(s.Ruin.Cell)
+		return cell.Kind == w.Ruin
+	}
+	switch {
+	case w.Ruin != "":
+		return false
+	case w.Treasure:
+		p, ok := TreasureCell(s, c)
+		return ok && s.Pos == p
+	case w.Camp && !atCamp(s):
+		return false
+	case w.Island != "" && s.Pos.Island != w.Island:
+		return false
+	case w.Cell != "" && content.CellLabel(s.Pos.Row, s.Pos.Col) != w.Cell:
+		return false
+	}
+	if w.Terrain != "" {
+		t, ok := terrainAt(c, s.Pos)
+		return ok && t.ID == w.Terrain
+	}
+	return true
+}
+
+// questActions are the actions of the current quest steps on the player's cell (or in the ruin room).
 func questActions(s *State, c *content.Content, cfg config.Config, now time.Time) []content.Action {
-	return nil
+	today := dayIn(now, location(cfg))
+	var out []content.Action
+	for _, q := range c.Quests.List {
+		i, ok := questStep(s, q)
+		if !ok {
+			continue
+		}
+		st := q.Steps[i]
+		if st.Find || !questWhere(s, c, st.Where) {
+			continue
+		}
+		if st.Daily && questProgress(s, q).Day == today {
+			continue
+		}
+		out = append(out, content.Action{ID: content.QuestActionID(q.ID, st.ID), Name: st.Action.Name, Kind: "quest_step",
+			Image: st.Action.Image, Energy: st.Energy, RetroID: st.Action.RetroID, RetroIDSource: st.Action.RetroIDSource,
+			Source: st.Source})
+	}
+	return out
 }
 
 // questActionID maps a retro id to a quest action.
-func questActionID(c *content.Content, retroID int) (string, bool) { return "", false }
+func questActionID(c *content.Content, retroID int) (string, bool) {
+	id, ok := c.Quests.ByRetroID[retroID]
+	return id, ok
+}
 
-// doQuest performs an action of kind quest_*.
+// doQuest performs an action of kind quest_*: it checks everything, then pays, gives and advances the step, all on the
+// working copy of Do (a refusal leaves the state untouched).
 func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, in Input, now time.Time, res *Result) error {
-	return refuse("Action inconnue.")
+	ref, ok := c.Quests.Steps[act.ID]
+	if !ok {
+		return refuse("Action inconnue.")
+	}
+	q := c.Quests.ByID[ref.Quest]
+	i, open := questStep(s, q)
+	if !open || i != ref.Step || !questWhere(s, c, q.Steps[i].Where) || q.Steps[i].Find {
+		return refuse("Cette action n'est pas possible ici.")
+	}
+	st := q.Steps[i]
+	p := questProgress(s, q)
+	today := dayIn(now, location(cfg))
+	if st.Daily && p.Day == today {
+		return refuse("Vous avez déjà fait cela aujourd'hui.")
+	}
+	level := max(s.Level, 1)
+	cost := map[string]int{}
+	for id, n := range st.Consumes {
+		cost[id] += n
+	}
+	for id, n := range st.ConsumesPerLevel {
+		cost[id] += n * level
+	}
+	switch {
+	case s.Vitals[content.Energie] < act.Energy:
+		return refuse("Vous n'avez pas assez d'énergie.")
+	case s.AP < st.APCost:
+		return refuse("Il vous faut %d points d'aventure.", st.APCost)
+	}
+	for _, id := range st.Equipped {
+		if !questEquipped(s, id) {
+			return refuse("Vous devez être équipé : %s.", Name(c, id))
+		}
+	}
+	for _, id := range sortedIDs(st.Needs) {
+		if s.Inventory[id] < st.Needs[id] {
+			return refuse("Il vous manque %d %s.", st.Needs[id]-s.Inventory[id], Name(c, id))
+		}
+	}
+	for _, id := range sortedIDs(cost) {
+		if s.Inventory[id] < cost[id] {
+			return refuse("Il vous manque %d %s.", cost[id]-s.Inventory[id], Name(c, id))
+		}
+	}
+	// Everything is there: pay, then give.
+	s.Vitals[content.Energie] -= act.Energy // st.Energy after the event multipliers (4a)
+	for _, id := range sortedIDs(cost) {
+		if s.Inventory[id] -= cost[id]; s.Inventory[id] <= 0 {
+			delete(s.Inventory, id)
+		}
+	}
+	s.AP -= st.APCost
+	if st.APLoss > 0 {
+		lost := min(st.APLoss, s.AP) // never below 0
+		s.AP -= lost
+		res.Messages = append(res.Messages, fmt.Sprintf("Vous perdez %d points d'aventure.", lost))
+	}
+	res.Messages = append(res.Messages, st.Action.Name+".")
+	if st.Text != "" {
+		res.Messages = append(res.Messages, st.Text)
+	}
+	for _, id := range sortedIDs(st.Gives) {
+		giveFound(s, c, res, id, st.Gives[id])
+	}
+	if ap := st.AP + st.APPerLevel*level; ap > 0 {
+		s.AP += ap
+		res.Messages = append(res.Messages, fmt.Sprintf("Vous gagnez %d points d'aventure.", ap))
+	}
+	for v, d := range st.Vitals {
+		addVital(s, v, d)
+	}
+	if s.Vitals[content.Sante] == 0 && !s.InComa {
+		enterComa(s, cfg, now)
+	}
+	p.Count++
+	p.Day = today
+	if (st.Repeat == 0 || p.Count >= st.Repeat) && ownsAll(s, st.RepeatUntil) {
+		advanceQuest(s, c, q, i, &p, res)
+	} else if st.Repeat > 0 {
+		res.Messages = append(res.Messages, fmt.Sprintf("(%d / %d)", p.Count, st.Repeat))
+	}
+	setQuest(s, q.ID, p)
+	if p.Done && !q.Once {
+		delete(s.Quests, q.ID) // a repeatable quest starts over (QuestAt: "")
+	}
+	return nil
+}
+
+func ownsAll(s *State, m map[string]int) bool {
+	for id, n := range m {
+		if s.Inventory[id] < n {
+			return false
+		}
+	}
+	return true
+}
+
+func questEquipped(s *State, id string) bool {
+	for _, e := range s.Equipped {
+		if e == id && s.Inventory[id] > 0 {
+			return true
+		}
+	}
+	return false
+}
+
+func giveFound(s *State, c *content.Content, res *Result, id string, q int) {
+	if q <= 0 {
+		return
+	}
+	if s.Inventory == nil {
+		s.Inventory = map[string]int{}
+	}
+	s.Inventory[id] += q
+	if res.Found == nil {
+		res.Found = map[string]int{}
+	}
+	res.Found[id] += q
+	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, id)))
+}
+
+// advanceQuest moves p to the step after i, or finishes the quest.
+func advanceQuest(s *State, c *content.Content, q content.Quest, i int, p *QuestProgress, res *Result) {
+	p.Count, p.Day = 0, ""
+	if i+1 < len(q.Steps) {
+		p.Step = q.Steps[i+1].ID
+		return
+	}
+	p.Step, p.Done = "", true
+	res.Messages = append(res.Messages, "Quête terminée : "+q.Name+".")
+	if q.Unlocks == "namoha" {
+		discoverIsland(s, namohaIsland)
+	}
+}
+
+func setQuest(s *State, id string, p QuestProgress) {
+	if s.Quests == nil {
+		s.Quests = map[string]QuestProgress{}
+	}
+	s.Quests[id] = p
+}
+
+// questOnMove: the « find » steps (pieces of the treasure map) give a missing item at random after a move, with a
+// generator derived from the player and the instant (the request RNG is untouched).
+func questOnMove(s *State, c *content.Content, cfg config.Config, now time.Time, res *Result) {
+	chance := cfg.World.Ruins.TreasureFindChance
+	if chance <= 0 {
+		return
+	}
+	for _, q := range c.Quests.List {
+		i, ok := questStep(s, q)
+		if !ok || !q.Steps[i].Find {
+			continue
+		}
+		st := q.Steps[i]
+		r := NewRNG(WorldSeed(cfg, fmt.Sprintf("find:%s:%d:%d", q.ID, s.Seed, now.UnixNano())))
+		if r.Float64() >= chance {
+			continue
+		}
+		var missing []string
+		for _, id := range sortedIDs(st.Gives) {
+			if s.Inventory[id] < st.Gives[id] {
+				missing = append(missing, id)
+			}
+		}
+		p := questProgress(s, q)
+		if len(missing) > 0 {
+			id := missing[r.Intn(len(missing))]
+			giveFound(s, c, res, id, st.Gives[id]-s.Inventory[id])
+		}
+		if ownsAll(s, st.Gives) {
+			advanceQuest(s, c, q, i, &p, res)
+		}
+		setQuest(s, q.ID, p)
+	}
+}
+
+// TreasureCell is the cell shown by the treasure map: a land cell of the start island, drawn from the player's seed
+// (guess: the wiki only says « l'endroit indiqué par la carte »).
+func TreasureCell(s *State, c *content.Content) (Pos, bool) {
+	var cells []Pos
+	for row := 0; row < 9; row++ {
+		for col := 0; col < 9; col++ {
+			p := Pos{Island: s.Start.Island, Row: row, Col: col}
+			if t, ok := terrainAt(c, p); ok && !t.Marine && t.ID != CrashSiteTerrain {
+				cells = append(cells, p)
+			}
+		}
+	}
+	if len(cells) == 0 {
+		return Pos{}, false
+	}
+	return cells[NewRNG(s.Seed^0x7e5041).Intn(len(cells))], true
 }

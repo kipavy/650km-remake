@@ -1,0 +1,6314 @@
+categories:
+  - id: bisounours
+    name: Bisounours
+    source: wiki
+  - id: candy
+    name: Candy
+    source: wiki
+  - id: esteban
+    name: Esteban
+    source: wiki
+  - id: inspecteur_gadget
+    name: Inspecteur Gadget
+    source: wiki
+  - id: ulysse_31
+    name: Ulysse 31
+    source: wiki
+  - id: son_goku
+    name: Son Gokû
+    source: wiki
+  - id: ken_le_survivant
+    name: Ken le survivant
+    source: wiki
+fixed:
+  armoire_aux_lions:
+    "": salle_de_l_armoire_aux_lions
+  clef_cruciforme:
+    karaho: salle_de_la_boule_suspendue
+    shaolan: salle_de_la_sphere_enchainee
+  derriere_le_dino:
+    "": salle_derriere_la_porte_cachee_apres_le_dino_sauvage
+  des:
+    "": salle_des_des
+  dino_sauvage:
+    "": salle_du_dinosaure
+  elu:
+    "": salle_de_l_elu
+  graines:
+    "": salle_des_graines
+  homme_en_noir:
+    "": salle_derriere_la_porte_bleue_l_homme_en_noir
+  papillons_1:
+    "": salle_des_papillons_1
+  papillons_2:
+    "": salle_des_papillons_2
+  porte_bleue:
+    "": salle_de_la_porte_bleue
+  ressources:
+    "": salle_des_ressources
+  roger_et_ginette:
+    karaho: salle_de_l_alcove
+    melanah: salle_de_roger_et_ginette
+    shaolan: salle_aux_bougies_lilas
+rooms:
+  - id: salle_du_tas_de_debris
+    name: Salle du tas de débris
+    category: bisounours
+    actions:
+      - id: salle_du_tas_de_debris__chercher_un_objet
+        name: Chercher un objet
+        image: Débris_entassés.gif
+        retro_id: 3000
+        retro_id_source: guess
+        outcomes:
+          - give:
+              balai_brosse: 1
+            text: 1 Balai-brosse
+            source: wiki
+          - give:
+              casse_noisette: 1
+            text: 1 Casse-noisette
+            source: wiki
+          - give:
+              ciseaux_a_tole: 1
+            text: 1 Ciseaux à tôle
+            source: wiki
+          - give:
+              lingette_parfumee: 1
+            text: 1 Lingette parfumée
+            source: wiki
+          - give:
+              marteau: 1
+            text: 1 Marteau
+            source: wiki
+          - vitals:
+              sante: -5
+            text: -5% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_stalactite
+    name: Salle de la stalactite
+    category: bisounours
+    actions:
+      - id: salle_de_la_stalactite__boire_l_eau_de_la_stalactite
+        name: Boire l'eau de la stalactite
+        image: Stalagtite.gif
+        retro_id: 3001
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              hygiene: 50
+            text: +50% Hygiène
+            source: wiki
+          - vitals:
+              sante: 20
+            text: +20% Santé
+            source: wiki
+          - disease: diarrhee
+            text: 1 Diarrhée
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_tas_de_pierres
+    name: Salle du tas de pierres
+    category: bisounours
+    actions:
+      - id: salle_du_tas_de_pierres__ramasser_les_cailloux
+        name: Ramasser les cailloux
+        image: Tas_de_cailloux.gif
+        retro_id: 3002
+        retro_id_source: guess
+        outcomes:
+          - give:
+              pierre: 20
+            text: 20, 50 ou 100 Pierre
+            source: wiki
+          - give:
+              pierre: 50
+            text: 20, 50 ou 100 Pierre
+            source: wiki
+          - give:
+              pierre: 100
+            text: 20, 50 ou 100 Pierre
+            source: wiki
+          - give:
+              pierre_d_affutage: 1
+            text: 1 Pierre d'affûtage
+            source: wiki
+          - text: Rien ne se passe
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_l_objet_derriere_un_rocher
+    name: Salle de l'objet derrière un rocher
+    category: bisounours
+    actions:
+      - id: salle_de_l_objet_derriere_un_rocher__aller_voir_le_rocher
+        name: Aller voir le rocher
+        image: Objet_derriere_un_rocher.gif
+        retro_id: 3003
+        retro_id_source: guess
+        outcomes:
+          - give:
+              barre_de_cereales: 1
+            text: 1 barre de céréales
+            source: wiki
+          - give:
+              bouteille_de_the_glace: 1
+            text: 1 bouteille de thé glacé
+            source: wiki
+          - give:
+              gobelet_a_cafe: 1
+            text: 1 gobelet à café
+            source: wiki
+          - give:
+              machette_a_bois: 1
+            text: 1 machette à bois
+            source: wiki
+          - give:
+              machette_epaisse: 1
+            text: 1 machette épaisse
+            source: wiki
+          - give:
+              marteau: 1
+            text: 1 Marteau
+            source: wiki
+          - give:
+              masse: 1
+            text: 1 masse
+            source: wiki
+          - give:
+              pansement: 1
+            text: 1 pansement
+            source: wiki
+          - give:
+              poste_a_soudure: 1
+            text: 1 poste à soudure
+            source: wiki
+          - give:
+              scalpel: 1
+            text: 1 scalpel
+            source: wiki
+          - give:
+              tissu: 10
+            text: 10 tissus
+            source: wiki
+          - give:
+              touillette_a_cafe: 1
+            text: 1 touillette à café
+            source: wiki
+          - fight: '*'
+            text: Combat un animal
+            source: wiki
+          - vitals:
+              hygiene: -30
+            text: -30% Hygiène
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_sacoche
+    name: Salle de la sacoche
+    category: bisounours
+    actions:
+      - id: salle_de_la_sacoche__ouvrir_la_sacoche
+        name: Ouvrir la sacoche
+        image: Saccoche.gif
+        retro_id: 3004
+        retro_id_source: guess
+        outcomes:
+          - give:
+              barre_de_cereales: 5
+            text: 5 barres de céréales
+            source: wiki
+          - give:
+              sac_de_plantes: 1
+            text: 1 sac de plantes
+            source: wiki
+          - vitals:
+              sante: -15
+            text: -15% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_parchemin_dans_le_mur
+    name: Salle du parchemin dans le mur
+    category: bisounours
+    source: wiki
+  - id: salle_du_coffret_jauni
+    name: Salle du coffret jauni
+    category: bisounours
+    actions:
+      - id: salle_du_coffret_jauni__ouvrir_le_coffret_jauni
+        name: Ouvrir le coffret jauni
+        image: Coffret_jaune.gif
+        retro_id: 3005
+        retro_id_source: guess
+        outcomes:
+          - give:
+              anti_abces_leger: 1
+            give_max:
+              anti_abces_leger: 2
+            text: 1 ou 2 anti-abcès léger
+            source: wiki
+          - give:
+              anti_angine_leger: 1
+            give_max:
+              anti_angine_leger: 2
+            text: 1 ou 2 anti-angine léger
+            source: wiki
+          - give:
+              anti_asthme_leger: 1
+            text: 1 anti-asthme léger
+            source: wiki
+          - give:
+              anti_bronchite_leger: 1
+            give_max:
+              anti_bronchite_leger: 2
+            text: 1 ou 2 anti-bronchite léger
+            source: wiki
+          - give:
+              anti_diarrhee_fort: 1
+            give_max:
+              anti_diarrhee_fort: 2
+            text: 1 ou 2 anti-diarrhée fort
+            source: wiki
+          - give:
+              anti_diarrhee_leger: 1
+            give_max:
+              anti_diarrhee_leger: 2
+            text: 1 ou 2 anti-diarrhée léger
+            source: wiki
+          - give:
+              anti_diarrhee_moyen: 2
+            text: 2 anti-diarrhée moyen
+            source: wiki
+          - give:
+              anti_fievre_fort: 1
+            give_max:
+              anti_fievre_fort: 2
+            text: 1 ou 2 anti-fièvre fort
+            source: wiki
+          - give:
+              anti_fievre_leger: 1
+            give_max:
+              anti_fievre_leger: 2
+            text: 1 ou 2 anti-fièvre léger
+            source: wiki
+          - give:
+              anti_fievre_moyen: 1
+            give_max:
+              anti_fievre_moyen: 2
+            text: 1 ou 2 anti-fièvre moyen
+            source: wiki
+          - give:
+              anti_rhume_fort: 1
+            text: 1 anti-rhume fort
+            source: wiki
+          - give:
+              anti_rhume_leger: 1
+            give_max:
+              anti_rhume_leger: 2
+            text: 1 ou 2 anti-rhume léger
+            source: wiki
+          - give:
+              anti_rhume_moyen: 1
+            give_max:
+              anti_rhume_moyen: 2
+            text: 1 ou 2 anti-rhume moyen
+            source: wiki
+          - give:
+              baume_de_soins_leger: 1
+            give_max:
+              baume_de_soins_leger: 2
+            text: 1 ou 2 baumes de soins légers
+            source: wiki
+          - give:
+              baume_de_soins_moyen: 1
+            give_max:
+              baume_de_soins_moyen: 2
+            text: 1 ou 2 baumes de soins moyens
+            source: wiki
+          - give:
+              bois: 19
+            give_max:
+              bois: 48
+            text: 19 à 48 bois
+            source: wiki
+          - give:
+              bois: 17
+              fer: 8
+            text: 17 bois et 8 fers
+            source: wiki
+          - give:
+              bois: 20
+              opale: 20
+            text: 20 bois et 20 opales
+            source: wiki
+          - give:
+              bois: 10
+              sable_a_vert: 9
+            text: 10 bois et 9 sables à vert
+            source: wiki
+          - give:
+              citrine: 19
+            text: 19 citrines
+            source: wiki
+          - give:
+              coquillage: 11
+            give_max:
+              coquillage: 49
+            text: 11 à 49 coquillages
+            source: wiki
+          - give:
+              argile: 11
+              coquillage: 14
+            text: 14 coquillages et 11 argiles
+            source: wiki
+          - give:
+              coquillage: 49
+              houille: 19
+            text: 49 coquillages et 19 houilles
+            source: wiki
+          - give:
+              coquillage: 23
+              obsidienne: 16
+            text: 23 coquillages et 16 obsidiennes
+            source: wiki
+          - give:
+              cuivre: 13
+            text: 13 cuivres
+            source: wiki
+          - give:
+              feuille: 14
+            give_max:
+              feuille: 44
+            text: 14 à 44 feuilles
+            source: wiki
+          - give:
+              feuille: 28
+              quartz: 6
+            text: 28 feuilles et 6 quartz
+            source: wiki
+          - give:
+              feuille: 20
+              sable_a_vert: 4
+            text: 20 feuilles et 4 sables à vert
+            source: wiki
+          - give:
+              fruits_et_legumes: 27
+            give_max:
+              fruits_et_legumes: 40
+            text: 27 à 40 fruits et légumes
+            source: wiki
+          - give:
+              fruits_et_legumes: 34
+              houille: 10
+            text: 34 fruits et légumes et 10 houilles
+            source: wiki
+          - give:
+              fruits_et_legumes: 17
+              lapis_lazuli: 13
+            text: 17 fruits et légumes et 13 lapis-lazuli
+            source: wiki
+          - give:
+              lapis_lazuli: 6
+            give_max:
+              lapis_lazuli: 9
+            text: 6 ou 9 lapis-lazuli
+            source: wiki
+          - give:
+              os: 26
+            give_max:
+              os: 46
+            text: 26 à 46 os
+            source: wiki
+          - give:
+              fer: 18
+              os: 25
+            text: 25 os et 18 fer
+            source: wiki
+          - give:
+              opale: 3
+              os: 36
+            text: 36 os et 3 opales
+            source: wiki
+          - give:
+              pierre: 15
+            give_max:
+              pierre: 26
+            text: 15 à 26 Pierre
+            source: wiki
+          - give:
+              fer: 20
+              pierre: 12
+            text: 12 Pierre et 20 fer
+            source: wiki
+          - give:
+              magnetite: 5
+              pierre: 41
+            text: 41 Pierre et 5 magnétites
+            source: wiki
+          - give:
+              poisson: 23
+            give_max:
+              poisson: 42
+            text: 23 à 42 poissons
+            source: wiki
+          - give:
+              argile: 2
+              poisson: 16
+            text: 16 poissons et 2 argiles
+            source: wiki
+          - give:
+              corindon: 13
+              poisson: 42
+            text: 42 poissons et 13 corindons
+            source: wiki
+          - give:
+              opale: 14
+              poisson: 32
+            text: 32 poissons et 14 opales
+            source: wiki
+          - give:
+              poisson: 13
+              quartz: 2
+            text: 13 poissons et 2 quartz
+            source: wiki
+          - give:
+              silex: 16
+            give_max:
+              silex: 48
+            text: 16 à 48 silex
+            source: wiki
+          - give:
+              plomb: 2
+              silex: 42
+            text: 42 silex et 2 plombs
+            source: wiki
+          - give:
+              tissu: 19
+            give_max:
+              tissu: 38
+            text: 19 à 38 tissus
+            source: wiki
+          - give:
+              citrine: 20
+              tissu: 14
+            text: 14 tissus et 20 citrines
+            source: wiki
+          - give:
+              houille: 11
+              tissu: 35
+            text: 35 tissus et 11 houilles
+            source: wiki
+          - give:
+              tole: 31
+            give_max:
+              tole: 37
+            text: 31 ou 37 tôles
+            source: wiki
+          - give:
+              fer: 18
+              tole: 43
+            text: 43 tôles et 18 fers
+            source: wiki
+          - give:
+              houille: 13
+              tole: 41
+            text: 41 tôles et 13 houilles
+            source: wiki
+          - give:
+              viande: 12
+            give_max:
+              viande: 47
+            text: 12 à 47 viandes
+            source: wiki
+          - give:
+              quartz: 20
+              viande: 22
+            text: 22 viandes et 20 quartz
+            source: wiki
+          - vitals:
+              sante: -25
+            text: -25% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_l_engrenage
+    name: Salle de l'engrenage
+    category: bisounours
+    islands:
+      - melanah
+    actions:
+      - id: salle_de_l_engrenage__fabriquer_un_engrenage_simple_et_5_cordelettes
+        name: Fabriquer un engrenage simple et 5 cordelettes
+        image: Engrenage2.gif
+        retro_id: 3006
+        retro_id_source: guess
+        consumes:
+          cordelette: 5
+        outcomes:
+          - give:
+              acier: 18
+            text: 18 aciers
+            source: wiki
+          - give:
+              amidon: 8
+            text: 8 amidons
+            source: wiki
+          - give:
+              brique: 6
+            give_max:
+              brique: 16
+            text: 6 à 16 briques
+            source: wiki
+          - give:
+              cristaux_luminescents: 19
+            text: 19 cristaux luminescents
+            source: wiki
+          - give:
+              fourrure_d_ours_blanc: 12
+            give_max:
+              fourrure_d_ours_blanc: 17
+            text: 12 à 17 fourrures d'ours blancs
+            source: wiki
+          - give:
+              graines: 13
+            text: 13 graines
+            source: wiki
+          - give:
+              graisse_animale: 14
+            text: 14 graisses animales
+            source: wiki
+          - give:
+              insectes_gluants: 5
+            text: 5 insectes gluants
+            source: wiki
+          - give:
+              piece_de_cuir: 11
+            text: 11 pièces de cuir
+            source: wiki
+          - give:
+              plaque_de_fer: 5
+            give_max:
+              plaque_de_fer: 17
+            text: 5 à 17 plaques de fer
+            source: wiki
+          - give:
+              planches_de_bois: 12
+            give_max:
+              planches_de_bois: 19
+            text: 12 à 19 planches de bois
+            source: wiki
+          - give:
+              poudre_noire: 17
+            text: 17 poudres noires
+            source: wiki
+          - give:
+              tissu_epais: 12
+            give_max:
+              tissu_epais: 19
+            text: 12 à 19 tissus épais
+            source: wiki
+          - give:
+              toile_impermeable: 17
+            text: 17 toiles imperméables
+            source: wiki
+          - vitals:
+              sante: -5
+            text: -5% à -14% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_manger_de_la_viande
+    name: Salle Manger de la Viande
+    category: bisounours
+    islands:
+      - inaho
+    actions:
+      - id: salle_manger_de_la_viande__manger_de_la_viande
+        name: Manger de la viande
+        image: 91668082.gif
+        retro_id: 3007
+        retro_id_source: guess
+        outcomes:
+          - give:
+              insectes_gluants: 5
+            vitals:
+              hygiene: -10
+            text: 5 insectes gluants mais -10% Hygiène
+            source: wiki
+          - vitals:
+              faim: 30
+              sante: 15
+            text: +30% Faim et +15% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_trou_dans_le_plafond
+    name: Salle du trou dans le plafond
+    category: bisounours
+    source: wiki
+  - id: salle_du_filet_d_eau
+    name: Salle du filet d'eau
+    category: candy
+    actions:
+      - id: salle_du_filet_d_eau__boire_de_l_eau
+        name: Boire de l'eau
+        image: Filet_d'eau.gif
+        retro_id: 3008
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              sante: 10
+            text: +10% ou +20% Santé
+            source: wiki
+          - vitals:
+              sante: 20
+            text: +10% ou +20% Santé
+            source: wiki
+          - vitals:
+              soif: 50
+            text: +50% de soif
+            source: wiki
+          - disease: diarrhee
+            text: 1 diarrhée
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_cadavre_animal_avec_une_sacoche
+    name: Salle du cadavre animal avec une sacoche
+    category: candy
+    actions:
+      - id: salle_du_cadavre_animal_avec_une_sacoche__fouiller_la_sacoche_de_la_selle
+        name: Fouiller la sacoche de la selle
+        image: Animal_avec_saccoche.gif
+        retro_id: 3009
+        retro_id_source: guess
+        outcomes:
+          - give:
+              bouteille_d_huile: 1
+            text: 1 bouteille d'huile
+            source: wiki
+          - give:
+              piece_de_cuir: 3
+            give_max:
+              piece_de_cuir: 5
+            text: 3 à 5 pièces de cuir
+            source: wiki
+          - vitals:
+              sante: -10
+            text: -10% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_champignons
+    name: Salle des champignons
+    category: candy
+    actions:
+      - id: salle_des_champignons__gouter_les_champignons
+        name: Goûter les champignons
+        image: Champignons.gif
+        retro_id: 3010
+        retro_id_source: guess
+        outcomes:
+          - give:
+              fruits_et_legumes: 20
+            text: 20 fruits et légumes
+            source: wiki
+          - vitals:
+              sante: 50
+            text: +50% Santé
+            source: wiki
+          - vitals:
+              faim: -50
+            text: -50% Faim
+            source: wiki
+          - vitals:
+              sante: -30
+            text: -30% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_sculpture_recouverte_de_mousse
+    name: Salle de la sculpture recouverte de mousse
+    category: candy
+    actions:
+      - id: salle_de_la_sculpture_recouverte_de_mousse__mettre_le_doigt_dans_un_trou_au_hasard
+        name: Mettre le doigt dans un trou au hasard
+        image: Sculpture_recouverte_de_mousse.gif
+        retro_id: 3011
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              sante: -2
+            text: 1 fil et aiguille mais -2% Santé
+            source: wiki
+          - vitals:
+              energie: 20
+              sante: 20
+            text: +20% Santé et +20% d'énergie
+            source: wiki
+          - vitals:
+              sante: -10
+            text: -10% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_cadavre_de_pirate_tenant_un_objet_en_argile
+    name: Salle du cadavre de pirate tenant un objet en argile
+    category: candy
+    actions:
+      - id: salle_du_cadavre_de_pirate_tenant_un_objet_en_argile__tenter_de_recuperer_l_objet
+        name: Tenter de récupérer l'objet
+        image: Cadavre_de_pirate.gif
+        retro_id: 3012
+        retro_id_source: guess
+        outcomes:
+          - give:
+              argile: 20
+            text: 20 argiles
+            source: wiki
+          - vitals:
+              sante: -20
+            text: -20% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_tachee_de_sang
+    name: Salle tachée de sang
+    category: candy
+    actions:
+      - id: salle_tachee_de_sang__s_approcher_de_ce_qui_bouge
+        name: S'approcher de ce qui bouge
+        image: Salle_tachée_de_sang.gif
+        retro_id: 3013
+        retro_id_source: guess
+        outcomes:
+          - give:
+              escabeau: 1
+            text: 1 escabeau
+            source: wiki
+          - give:
+              houille: 5
+            text: 5 houilles
+            source: wiki
+          - vitals:
+              sante: -25
+            text: -25% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_aux_lames_acerees
+    name: Salle aux lames acérées
+    category: candy
+    islands:
+      - inaho
+    actions:
+      - id: salle_aux_lames_acerees__marcher_sur_les_plaques_gravees
+        name: Marcher sur les plaques gravées
+        image: Marcher_sur_les_plaques_gravées.gif
+        retro_id: 3014
+        retro_id_source: guess
+        outcomes:
+          - give:
+              lame_en_fer: 5
+            text: 5 lames en fer mais -5 points de solidité à la veste
+            source: wiki
+          - vitals:
+              sante: 30
+            text: +30 points de solidité à tout l'équipement et +30% Santé
+            source: wiki
+          - vitals:
+              sante: -30
+            text: -30% Santé
+            source: wiki
+        source: wiki
+      - id: salle_aux_lames_acerees__marcher_sur_les_plaques_lisses
+        name: Marcher sur les plaques lisses
+        image: Marcher_sur_les_plaques_lisses.gif
+        retro_id: 3015
+        retro_id_source: guess
+        outcomes:
+          - give:
+              hallebarde: 2
+            text: 2 hallebardes
+            source: wiki
+          - give:
+              lance_de_peche_etrange: 1
+              petit_filet_de_peche: 1
+            text: 1 lance de pêche étrange et 1 petit filet de pêche
+            source: wiki
+          - give:
+              lance: 2
+            text: 2 lances
+            source: wiki
+          - give:
+              sagaie: 2
+            text: 2 sagaies
+            source: wiki
+          - give:
+              sagaie_lourde: 2
+            text: 2 sagaies lourdes
+            source: wiki
+          - vitals:
+              sante: -40
+            text: -40% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_caisse
+    name: Salle de la caisse
+    category: candy
+    actions:
+      - id: salle_de_la_caisse__ouvrir_la_caisse
+        name: Ouvrir la caisse
+        image: Caisse_en_bois.gif
+        retro_id: 3016
+        retro_id_source: guess
+        outcomes:
+          - give:
+              barre_de_cereales: 1
+            text: 1 barre de céréales
+            source: wiki
+          - give:
+              bouteille_de_the_glace: 1
+            text: 1 bouteille de thé glacé
+            source: wiki
+          - give:
+              coutelas_en_os: 1
+            text: 1 coutelas en os
+            source: wiki
+          - give:
+              epee_de_l_elu: 1
+            text: 1 épée de l'élu
+            source: wiki
+          - give:
+              epee_magnetique: 1
+            text: 1 épée magnétique
+            source: wiki
+          - give:
+              epee_rudimentaire: 1
+            text: 1 épée rudimentaire
+            source: wiki
+          - give:
+              gobelet_a_cafe: 1
+            text: 1 gobelet à café
+            source: wiki
+          - give:
+              hache_double_rudimentaire: 1
+            text: 1 hache double rudimentaire
+            source: wiki
+          - give:
+              hache_rudimentaire: 1
+            text: 1 hache rudimentaire
+            source: wiki
+          - give:
+              machette_a_bois: 1
+            text: 1 machette à bois
+            source: wiki
+          - give:
+              machette_epaisse: 1
+            text: 1 machette épaisse
+            source: wiki
+          - give:
+              masse: 1
+            text: 1 masse
+            source: wiki
+          - give:
+              pansement: 1
+            text: 1 pansement
+            source: wiki
+          - give:
+              sabre_de_rackham: 1
+            text: 1 sabre de Rackham
+            source: wiki
+          - give:
+              sabre_pirate: 1
+            text: 1 sabre pirate
+            source: wiki
+          - give:
+              savon_de_marseille: 1
+            text: 1 savon de Marseille
+            source: wiki
+          - give:
+              touillette_a_cafe: 1
+            text: 1 touillette à café
+            source: wiki
+          - vitals:
+              sante: -15
+            text: -15% Santé et la destruction de l'arme équipée
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_fumees
+    name: Salle des fumées
+    category: candy
+    islands:
+      - shaolan
+    actions:
+      - id: salle_des_fumees__respirer_la_fumee_bleue
+        name: Respirer la fumée bleue
+        image: Fumée_bleue.gif
+        retro_id: 3017
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              energie: 30
+            text: +30% d'énergie
+            source: wiki
+          - vitals:
+              faim: -50
+              hygiene: -50
+            text: -50% Faim et -50% Hygiène
+            source: wiki
+        source: wiki
+      - id: salle_des_fumees__respirer_la_fumee_rouge
+        name: Respirer la fumée rouge
+        image: Fumée_rouge.gif
+        retro_id: 3018
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              faim: 100
+            text: +100% Faim
+            source: wiki
+          - vitals:
+              sante: -20
+              soif: -100
+            text: -20% Santé et -100% de soif
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_mannequin
+    name: Salle du mannequin
+    category: candy
+    islands:
+      - inaho
+      - karaho
+      - melanah
+      - shaolan
+    actions:
+      - id: salle_du_mannequin__donner_un_coup_de_boule
+        name: Donner un coup de boule
+        image: Coupdeboule.gif
+        retro_id: 3019
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              sante: -15
+            text: -15% Santé
+            source: wiki
+        source: wiki
+      - id: salle_du_mannequin__donner_un_crochet_du_droit
+        name: Donner un crochet du droit
+        image: Crochetdroit.gif
+        retro_id: 3020
+        retro_id_source: guess
+        outcomes:
+          - give:
+              fiole_d_anti_poison_leger: 1
+            text: 1 fiole d'anti poison léger
+            source: wiki
+          - give:
+              sachet_de_riz: 1
+            text: 1 sachet de riz
+            source: wiki
+          - give:
+              sirop: 1
+            text: 1 sirop
+            source: wiki
+          - give:
+              tube_d_aspirine: 1
+            text: 1 tube d'aspirine
+            source: wiki
+          - give:
+              vaccin: 1
+            text: 1 vaccin
+            source: wiki
+          - vitals:
+              sante: -20
+            text: -20% Santé
+            source: wiki
+        source: wiki
+      - id: salle_du_mannequin__donner_un_gros_coup_de_pompe
+        name: Donner un gros coup de pompe
+        image: Pompe.gif
+        retro_id: 3021
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              sante: -25
+            text: -25% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_statuettes
+    name: Salle des statuettes
+    category: candy
+    actions:
+      - id: salle_des_statuettes__examiner_les_statuettes
+        name: Examiner les statuettes
+        image: Examiner_les_statuettes.gif
+        retro_id: 3022
+        retro_id_source: guess
+        outcomes:
+          - give:
+              os: 31
+            give_max:
+              os: 79
+            text: 31 à 79 os
+            source: wiki
+          - give:
+              rasoir_jetable: 1
+            text: 1 rasoir jetable
+            source: wiki
+          - fight: serpent_naja
+            text: Combat contre un serpent naja
+            source: wiki
+          - disease: poison_leger
+            text: Un poison léger
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_obscure
+    name: Salle obscure
+    category: esteban
+    actions:
+      - id: salle_obscure__chercher_un_objet_a_terre
+        name: Chercher un objet à terre
+        image: Salle_obscure.gif
+        retro_id: 3023
+        retro_id_source: guess
+        outcomes:
+          - give:
+              baril_de_vin: 1
+            text: 1 baril de vin
+            source: wiki
+          - give:
+              fil_de_fer: 10
+            text: 10 fils de fer
+            source: wiki
+          - give:
+              fleches_doum_doum: 10
+            text: 10 flèches doum-doum
+            source: wiki
+          - give:
+              hache_de_bucheron: 1
+            text: 1 hache de bûcheron
+            source: wiki
+          - give:
+              houille: 5
+            text: 5 houilles
+            source: wiki
+          - give:
+              maillet_en_fonte: 1
+            text: 1 maillet en fonte
+            source: wiki
+          - give:
+              pioche_de_mineur: 1
+            text: 1 pioche de mineur
+            source: wiki
+          - give:
+              rateau_de_plage: 1
+            text: 1 râteau de plage
+            source: wiki
+          - give:
+              tube_en_acier: 1
+            text: 1 tube en acier
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_cadavre_de_pirate
+    name: Salle du cadavre de pirate
+    category: esteban
+    actions:
+      - id: salle_du_cadavre_de_pirate__fouiller_le_cadavre_du_pirate
+        name: Fouiller le cadavre du pirate
+        image: Cadavre_de_pirate_sans_poterie.gif
+        retro_id: 3024
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              sante: -20
+            text: -20% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_lichens
+    name: Salle des lichens
+    category: esteban
+    actions:
+      - id: salle_des_lichens__manger_des_lichens
+        name: Manger des lichens
+        image: Lichens.gif
+        retro_id: 3025
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              energie: 20
+            text: +20% ou +30% d'énergie
+            source: wiki
+          - vitals:
+              energie: 30
+            text: +20% ou +30% d'énergie
+            source: wiki
+          - vitals:
+              faim: 30
+            text: +30% Faim
+            source: wiki
+          - vitals:
+              sante: 10
+            text: +10% ou +100% Santé
+            source: wiki
+          - vitals:
+              sante: 100
+            text: +10% ou +100% Santé
+            source: wiki
+          - disease: diarrhee
+            text: 1 diarrhée
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_l_objet
+    name: Salle de l'objet
+    category: esteban
+    actions:
+      - id: salle_de_l_objet__tatonner_le_sol
+        name: Tâtonner le sol
+        image: Débris_inconnus.gif
+        retro_id: 3026
+        retro_id_source: guess
+        outcomes:
+          - give:
+              fronde: 1
+            text: 1 fronde
+            source: wiki
+          - give:
+              hache_double_rudimentaire: 1
+            text: 1 hache double rudimentaire
+            source: wiki
+          - give:
+              os: 50
+            text: 50 os
+            source: wiki
+          - give:
+              sagaie: 1
+            text: 1 sagaie
+            source: wiki
+          - vitals:
+              sante: -5
+            text: -5% ou -15% Santé
+            source: wiki
+          - vitals:
+              sante: -15
+            text: -5% ou -15% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_dessin_sur_le_mur
+    name: Salle du dessin sur le mur
+    category: esteban
+    actions:
+      - id: salle_du_dessin_sur_le_mur__se_diriger_vers_le_mur
+        name: Se diriger vers le mur
+        image: 29107674.gif
+        retro_id: 3027
+        retro_id_source: guess
+        outcomes:
+          - give:
+              fil_de_fer: 10
+            text: 10 fils de fer
+            source: wiki
+          - give:
+              rateau_de_plage: 1
+            vitals:
+              sante: -5
+            text: 1 râteau de plage mais -5% Santé
+            source: wiki
+          - vitals:
+              sante: -20
+            text: -20% Santé et une infection
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_fleches
+    name: Salle des flèches
+    category: esteban
+    islands:
+      - inaho
+    actions:
+      - id: salle_des_fleches__courir
+        name: Courir
+        image: Courir.gif
+        retro_id: 3028
+        retro_id_source: guess
+        outcomes:
+          - give:
+              balai_a_pelouse: 1
+            text: 1 balai à pelouse
+            source: wiki
+          - give:
+              baril_de_vin: 1
+            text: 1 baril de vin
+            source: wiki
+          - give:
+              boite_de_pansements: 1
+            text: 1 boîte de pansements
+            source: wiki
+          - give:
+              hache_de_bucheron: 1
+            text: 1 hache de bûcheron
+            source: wiki
+          - give:
+              kit_de_couture: 1
+            text: 1 kit de couture
+            source: wiki
+          - give:
+              maillet_en_fonte: 1
+            text: 1 maillet en fonte
+            source: wiki
+          - give:
+              marteau_pointe: 1
+            text: 1 Marteau-pointe
+            source: wiki
+          - give:
+              petite_scie_a_bois: 1
+            text: 1 petite scie à bois
+            source: wiki
+          - give:
+              pioche_de_mineur: 1
+            text: 1 pioche de mineur
+            source: wiki
+          - give:
+              rateau_de_plage: 1
+            text: 1 râteau de plage
+            source: wiki
+          - give:
+              sachet_de_riz: 1
+            text: 1 sachet de riz
+            source: wiki
+          - give:
+              tube_en_acier: 1
+            text: 1 tube en acier
+            source: wiki
+          - vitals:
+              sante: -10
+            text: -10% Santé et -5 points de solidité au pantalon
+            source: wiki
+        source: wiki
+      - id: salle_des_fleches__marcher
+        name: Marcher
+        image: Marcher.gif
+        retro_id: 3029
+        retro_id_source: guess
+        outcomes:
+          - give:
+              acier: 2
+            text: 2 aciers
+            source: wiki
+          - give:
+              amidon: 2
+            text: 2 amidons
+            source: wiki
+          - give:
+              brique: 2
+            text: 2 briques
+            source: wiki
+          - give:
+              charbon_de_bois: 2
+            text: 2 charbons de bois
+            source: wiki
+          - give:
+              cristaux_luminescents: 2
+            text: 2 cristaux luminescents
+            source: wiki
+          - give:
+              fourrure_d_ours_blanc: 2
+            text: 2 fourrures d'ours blanc
+            source: wiki
+          - give:
+              graines: 2
+            text: 2 graines
+            source: wiki
+          - give:
+              graisse_animale: 2
+            text: 2 graisses animales
+            source: wiki
+          - give:
+              insectes_gluants: 2
+            text: 2 insectes gluants
+            source: wiki
+          - give:
+              piece_de_cuir: 2
+            text: 2 pièces de cuir
+            source: wiki
+          - give:
+              planches_de_bois: 2
+            text: 2 planches de bois
+            source: wiki
+          - give:
+              plaque_de_fer: 2
+            text: 2 plaques de fer
+            source: wiki
+          - give:
+              poudre_noire: 2
+            text: 2 poudres noire
+            source: wiki
+          - give:
+              tissu_epais: 2
+            text: 2 tissus épais
+            source: wiki
+          - give:
+              toile_impermeable: 2
+            text: 2 toiles imperméables
+            source: wiki
+          - give:
+              fleches_des_anciens: 20
+              piece_de_cuir: 5
+              viande: 50
+            vitals:
+              hygiene: -25
+              sante: -25
+            text: 50 viandes, 20 flèches des anciens, 5 pièces de cuir mais -25% Hygiène, -25% Santé et -5 points de solidité à toutes vos protections
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_tumuli
+    name: Salle des tumuli
+    category: esteban
+    islands:
+      - karaho
+    actions:
+      - id: salle_des_tumuli__fouiller_le_tumulus_de_boue
+        name: Fouiller le tumulus de boue
+        image: Tumulusboue.jpg
+        retro_id: 3030
+        retro_id_source: guess
+        consumes:
+          pelle_rudimentaire: 2
+        outcomes:
+          - give:
+              acier: 2
+            give_max:
+              acier: 3
+            text: 2 ou 3 aciers
+            source: wiki
+          - give:
+              amidon: 1
+            give_max:
+              amidon: 3
+            text: 1 à 3 amidons
+            source: wiki
+          - give:
+              brique: 1
+            give_max:
+              brique: 2
+            text: 1 à 2 briques
+            source: wiki
+          - give:
+              charbon_de_bois: 1
+            give_max:
+              charbon_de_bois: 3
+            text: 1 à 3 charbons de bois
+            source: wiki
+          - give:
+              cristaux_luminescents: 1
+            give_max:
+              cristaux_luminescents: 3
+            text: 1 à 3 cristaux luminescents
+            source: wiki
+          - give:
+              fourrure_d_ours_blanc: 1
+            give_max:
+              fourrure_d_ours_blanc: 3
+            text: 1 à 3 fourrures d'ours blancs
+            source: wiki
+          - give:
+              graines: 2
+            give_max:
+              graines: 3
+            text: 2 ou 3 graines
+            source: wiki
+          - give:
+              graisse_animale: 2
+            text: 2 graisses animales
+            source: wiki
+          - give:
+              insectes_gluants: 1
+            give_max:
+              insectes_gluants: 2
+            text: 1 ou 2 insectes gluants
+            source: wiki
+          - give:
+              piece_de_cuir: 1
+            give_max:
+              piece_de_cuir: 3
+            text: 1 à 3 pièces de cuir
+            source: wiki
+          - give:
+              planches_de_bois: 1
+            give_max:
+              planches_de_bois: 3
+            text: 1 à 3 planches de bois
+            source: wiki
+          - give:
+              plaque_de_fer: 1
+            give_max:
+              plaque_de_fer: 3
+            text: 1 à 3 plaques de fer
+            source: wiki
+          - give:
+              poudre_noire: 1
+            give_max:
+              poudre_noire: 3
+            text: 1 à 3 poudres noires
+            source: wiki
+          - give:
+              tissu_epais: 1
+            give_max:
+              tissu_epais: 3
+            text: 1 à 3 tissus épais
+            source: wiki
+          - give:
+              toile_impermeable: 1
+            give_max:
+              toile_impermeable: 3
+            text: 1 à 3 toiles imperméables
+            source: wiki
+        source: wiki
+      - id: salle_des_tumuli__fouiller_le_tumulus_de_pierre
+        name: Fouiller le tumulus de pierre
+        image: Tumuluspierre.jpg
+        retro_id: 3031
+        retro_id_source: guess
+        consumes:
+          pioche_de_mineur: 1
+        outcomes:
+          - give:
+              colle_d_os: 1
+            give_max:
+              colle_d_os: 3
+            text: 1 à 3 colles d'os
+            source: wiki
+          - give:
+              cordelette: 1
+            give_max:
+              cordelette: 3
+            text: 1 à 3 cordelettes
+            source: wiki
+          - give:
+              elastique: 1
+            give_max:
+              elastique: 3
+            text: 1 à 3 élastiques
+            source: wiki
+          - give:
+              ficelle: 1
+            give_max:
+              ficelle: 2
+            text: 1 ou 2 ficelles
+            source: wiki
+          - give:
+              fil_de_fer: 1
+            give_max:
+              fil_de_fer: 3
+            text: 1 à 3 fils de fer
+            source: wiki
+          - give:
+              glu: 1
+            give_max:
+              glu: 2
+            text: 1 ou 2 glus
+            source: wiki
+        source: wiki
+      - id: salle_des_tumuli__fouiller_le_tumulus_etrange
+        name: Fouiller le tumulus étrange
+        image: Tumulusetrange.jpg
+        retro_id: 3032
+        retro_id_source: guess
+        consumes:
+          machette_epaisse: 3
+        outcomes:
+          - give:
+              amidon: 2
+              graisse_animale: 2
+              insectes_gluants: 2
+            give_max:
+              amidon: 9
+              graisse_animale: 9
+              insectes_gluants: 9
+            vitals:
+              faim: -100
+              hygiene: -100
+            text: 2 à 9 amidons, 2 à 9 graisses animales, 2 à 9 insectes gluants, 2 à 5 appâts quelconques mais -100% Hygiène et -100% Faim
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_peche
+    name: Salle de la pêche
+    category: esteban
+    islands:
+      - shaolan
+    actions:
+      - id: salle_de_la_peche__pecher_tranquillement
+        name: Pêcher tranquillement
+        retro_id: 3033
+        retro_id_source: guess
+        consumes:
+          canne_a_peche: 1
+        outcomes:
+          - give:
+              poisson: 54
+            give_max:
+              poisson: 189
+            text: 54 à 189 poissons
+            source: wiki
+        source: wiki
+      - id: salle_de_la_peche__pecher_avec_attention
+        name: Pêcher avec attention
+        retro_id: 3034
+        retro_id_source: guess
+        consumes:
+          lance_de_peche: 1
+        outcomes:
+          - give:
+              poisson: 63
+            give_max:
+              poisson: 390
+            text: 63 à 390 poissons
+            source: wiki
+        source: wiki
+      - id: salle_de_la_peche__pecher_comme_un_pro
+        name: Pêcher comme un pro
+        image: Pêcher_comme_un_pro_(-1_lance_de_pêche_étrange_-1_appât_de_poissons).gif
+        retro_id: 3035
+        retro_id_source: guess
+        consumes:
+          lance_de_peche_etrange: 1
+        outcomes:
+          - give:
+              poisson: 63
+            give_max:
+              poisson: 815
+            text: 63 à 815 poissons
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_toile_d_araignee
+    name: Salle de la toile d'araignée
+    category: esteban
+    islands:
+      - shaolan
+    actions:
+      - id: salle_de_la_toile_d_araignee__mettre_la_main_dans_le_trou_de_gauche
+        name: Mettre la main dans le trou de gauche
+        image: Araigneegauche.gif
+        retro_id: 3036
+        retro_id_source: guess
+        outcomes:
+          - give:
+              coquillage: 12
+              sac_de_plantes: 1
+            text: 1 sac de plantes, 12 coquillages, 1 appât pour prédateurs
+            source: wiki
+          - give:
+              pierre: 33
+              sac_de_plantes: 1
+            text: 1 sac de plantes, 33 Pierre, 1 appât de viandes fines
+            source: wiki
+          - give:
+              pierre: 12
+              sac_de_plantes: 1
+            text: 1 sac de plantes, 12 Pierre, 2 appâts d'herbe
+            source: wiki
+          - give:
+              sac_de_plantes: 1
+              silex: 20
+            text: 1 sac de plantes, 20 silex, 2 appâts pour carnassiers
+            source: wiki
+          - give:
+              sac_de_plantes: 1
+              tole: 18
+            give_max:
+              tole: 43
+            text: 1 sac de plantes, 18 ou 43 tôles, 1 ou 2 appâts de légumes
+            source: wiki
+          - give:
+              sac_de_plantes: 1
+              tole: 11
+            text: 1 sac de plantes, 11 tôles, 1 appât exotique
+            source: wiki
+          - give:
+              sac_de_plantes: 1
+              viande: 29
+            text: 1 sac de plantes, 29 viandes, 1 appât d'insectes
+            source: wiki
+          - give:
+              sac_de_plantes: 1
+              viande: 16
+            text: 1 sac de plantes, 16 viandes, 1 appât de poissons
+            source: wiki
+        source: wiki
+      - id: salle_de_la_toile_d_araignee__mettre_la_main_dans_le_trou_du_centre
+        name: Mettre la main dans le trou du centre
+        image: Araigneecentre.gif
+        retro_id: 3037
+        retro_id_source: guess
+        outcomes:
+          - disease: poison_leger
+            text: 1 poison léger
+            source: wiki
+        source: wiki
+      - id: salle_de_la_toile_d_araignee__mettre_la_main_dans_le_trou_de_droite
+        name: Mettre la main dans le trou de droite
+        image: Araigneedroite.gif
+        retro_id: 3038
+        retro_id_source: guess
+        outcomes:
+          - give:
+              piege_a_loup_acere: 1
+            text: 1 artefact de ressources et 1 piège à loup acéré
+            source: wiki
+          - vitals:
+              hygiene: -19
+            text: -19% à -58% Hygiène
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_cascade
+    name: Salle de la cascade
+    category: esteban
+    actions:
+      - id: salle_de_la_cascade__boire_l_eau_de_la_cascade
+        name: Boire l'eau de la cascade
+        image: Cascade.gif
+        retro_id: 3039
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              soif: 7
+            text: +7% à 19% de soif
+            source: wiki
+          - vitals:
+              sante: 17
+              soif: 31
+            text: +31% de soif et +17% Santé
+            source: wiki
+          - disease: abces
+            text: 1 abcès ou 1 infection, -11% à 17% Hygiène et -7% à -14% Faim
+            source: wiki
+          - vitals:
+              faim: -7
+              hygiene: -11
+            disease: infection
+            text: 1 abcès ou 1 infection, -11% à 17% Hygiène et -7% à -14% Faim
+            source: wiki
+          - disease: diarrhee
+            text: 1 diarrhée ou 1 rhume
+            source: wiki
+          - disease: rhume
+            text: 1 diarrhée ou 1 rhume
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_levier_en_bois
+    name: Salle du levier en bois
+    category: esteban
+    islands:
+      - shaolan
+    actions:
+      - id: salle_du_levier_en_bois__abaisser_le_levier
+        name: Abaisser le levier
+        image: Levierbois.gif
+        retro_id: 3040
+        retro_id_source: guess
+        outcomes:
+          - exit: true
+            text: sortie des ruines
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_sculptures
+    name: Salle des sculptures
+    category: esteban
+    islands:
+      - karaho
+    actions:
+      - id: salle_des_sculptures__faire_la_tour_de_pise
+        name: Faire la tour de Pise
+        retro_id: 3041
+        retro_id_source: guess
+        consumes:
+          argile: 200
+          bois: 20
+        outcomes:
+          - give:
+              baton_d_explosif_leger: 1
+            text: 1 bâton d'explosif léger
+            source: wiki
+          - give:
+              beche: 3
+            text: 3 bêches
+            source: wiki
+          - give:
+              cristaux_luminescents: 2
+            text: 2 cristaux luminescents
+            source: wiki
+          - give:
+              foret: 2
+            text: 2 forets
+            source: wiki
+          - give:
+              graisse_animale: 2
+            text: 2 graisses animales
+            source: wiki
+          - give:
+              lame_en_fer: 1
+            text: 1 lame en fer
+            source: wiki
+          - give:
+              maillon_en_acier: 2
+            give_max:
+              maillon_en_acier: 3
+            text: 2 à 3 maillons en acier
+            source: wiki
+          - give:
+              masque_a_charbon: 1
+            give_max:
+              masque_a_charbon: 2
+            text: 1 ou 2 masque à charbon
+            source: wiki
+          - give:
+              pelle_rudimentaire: 3
+            text: 3 pelles rudimentaires
+            source: wiki
+          - give:
+              petit_moulin_a_eau_rudimentaire: 1
+            text: 1 petit moulin à eau rudimentaire
+            source: wiki
+          - give:
+              plaque_de_cuivre: 2
+            text: 2 plaques de cuivre
+            source: wiki
+          - give:
+              planches_de_bois: 1
+            give_max:
+              planches_de_bois: 2
+            text: 1 ou 2 planches de bois
+            source: wiki
+          - give:
+              pointe_en_fer: 1
+            text: 1 pointe en fer
+            source: wiki
+          - give:
+              poudre_noire: 1
+            give_max:
+              poudre_noire: 3
+            text: 1 ou 3 poudres noires
+            source: wiki
+          - give:
+              tissu_de_polissage: 2
+            text: 2 tissus de polissage
+            source: wiki
+          - vitals:
+              hygiene: -9
+            text: -9% à -20% Hygiène
+            source: wiki
+        source: wiki
+      - id: salle_des_sculptures__faire_un_gros_truc_bizarre
+        name: Faire un gros truc bizarre
+        image: Hygiène.gif
+        retro_id: 3042
+        retro_id_source: guess
+        consumes:
+          argile: 300
+          lapis_lazuli: 50
+          opale: 50
+        outcomes:
+          - give:
+              balai_brosse: 2
+              collet_tranchant: 2
+              zinc: 5
+            text: 2 Balai-brosses, 5 zincs et 2 collets tranchants
+            source: wiki
+          - give:
+              balai_a_pelouse: 3
+              piege_a_loup: 3
+              sable_a_vert: 8
+            text: 3 balais à pelouse, 8 sables à vert et 3 pièges à loups
+            source: wiki
+          - give:
+              gres: 8
+              panier_de_crabes: 2
+            text: 2 grosses branches, 8 grès et 2 paniers de crabe
+            source: wiki
+          - give:
+              gres: 8
+              hache_de_bucheron: 1
+              panier_de_crabes: 1
+            text: 1 hache de bûcheron, 8 grès et 1 panier de crabe
+            source: wiki
+          - give:
+              fer: 9
+              machette_epaisse: 3
+              piege_a_loup_acere: 3
+            text: 3 machettes épaisses, 9 fers et 3 pièges à loups acérés
+            source: wiki
+          - give:
+              maillet_en_fonte: 2
+              panier_a_huitres: 2
+            text: 2 maillets en fonte, 8 zoncs et 2 paniers à huitres
+            source: wiki
+          - give:
+              collet: 3
+              cuivre: 10
+            text: 3 Marteaux-pointes, 10 cuivres et 3 collets
+            source: wiki
+          - give:
+              collet_tranchant: 1
+              cuivre: 5
+              masse: 1
+            text: 1 masse, 5 cuivres et 1 collet tranchant
+            source: wiki
+          - give:
+              gres: 5
+              petite_scie_a_bois: 1
+              piege_a_loup_acere: 1
+            text: 1 petite scie à bois, 5 grès et 1 piège à loup acéré
+            source: wiki
+          - give:
+              collet_tranchant: 2
+              lapis_lazuli: 5
+              pioche_de_mineur: 2
+            text: 2 pioches de mineur, 5 lapis-lazuli et 2 collets tranchants
+            source: wiki
+          - give:
+              magnetite: 9
+              piege_a_loup_acere: 1
+            text: 1 poisson d'avril, 9 magnétites et 1 piège à loup acéré
+            source: wiki
+          - give:
+              obsidienne: 10
+              piege_a_loup_acere: 2
+            text: 2 ramettes de papier, 10 obsidiennes et 2 pièges à loup acérés
+            source: wiki
+          - give:
+              collet: 1
+              cuivre: 9
+              rateau_de_plage: 1
+            text: 1 râteau de plage, 9 cuivres et 1 collet
+            source: wiki
+          - give:
+              panier_a_huitres: 1
+              quartz: 5
+              sac_de_plantes: 1
+            text: 1 sac de plantes, 5 quartz et 1 panier à huître
+            source: wiki
+          - give:
+              argile: 10
+              piege_a_loup: 2
+              squelette_d_animal: 2
+            text: 2 squelettes animals, 10 argiles et 2 pièges à loups
+            source: wiki
+          - give:
+              argile: 9
+              panier_de_crabes: 1
+            text: 1 statue grecque, 9 argiles et 1 panier de crabe
+            source: wiki
+          - give:
+              corindon: 10
+              panier_de_crabes: 3
+            text: 3 statues grecques, 10 corindons et 3 paniers de crabe
+            source: wiki
+          - give:
+              fosse_a_ours: 2
+              quartz: 8
+            text: 2 statues grecques, 8 quartz et 2 fosses à ours
+            source: wiki
+          - vitals:
+              hygiene: -10
+            text: -10% à -18% Hygiène
+            source: wiki
+        source: wiki
+      - id: salle_des_sculptures__faire_un_petit_lapin
+        name: Faire un petit lapin
+        image: Hygiène.gif
+        retro_id: 3043
+        retro_id_source: guess
+        consumes:
+          argile: 100
+        outcomes:
+          - give:
+              fleches: 16
+            text: 16 flèches
+            source: wiki
+          - give:
+              fleches_des_anciens: 30
+            give_max:
+              fleches_des_anciens: 40
+            text: 30 ou 40 flèches des anciens
+            source: wiki
+          - give:
+              munitions_pour_pistolet_a_silex: 11
+            give_max:
+              munitions_pour_pistolet_a_silex: 38
+            text: 11 ou 38 munitions pour pistolet à silex
+            source: wiki
+          - give:
+              sac_de_plantes: 1
+            give_max:
+              sac_de_plantes: 3
+            text: 1 à 3 sacs de plantes
+            source: wiki
+          - vitals:
+              hygiene: -5
+            text: -5% à -17% Hygiène
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_vide
+    name: Salle vide
+    category: esteban
+    islands:
+      - karaho
+    actions:
+      - id: salle_vide__fouiller_la_salle
+        name: Fouiller la salle
+        image: Fouiller_la_salle.gif
+        retro_id: 3044
+        retro_id_source: guess
+        outcomes:
+          - give:
+              charbon_de_bois: 5
+            text: 5 charbons de bois
+            source: wiki
+          - give:
+              engrenage_parfait: 1
+              fouet_en_os: 1
+            text: 1 fouet en os et 1 engrenage parfait
+            source: wiki
+          - give:
+              pierre_d_affutage: 1
+            text: 1 Pierre d'affûtage
+            source: wiki
+          - vitals:
+              sante: -15
+            text: -15% Santé et une infection
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_recouverte_d_eau
+    name: Salle recouverte d'eau
+    category: esteban
+    islands:
+      - karaho
+    actions:
+      - id: salle_recouverte_d_eau__traverser
+        name: Traverser
+        image: 24146593.gif
+        retro_id: 3045
+        retro_id_source: guess
+        outcomes:
+          - give:
+              balai_brosse: 1
+            text: 1 Balai-brosse
+            source: wiki
+          - vitals:
+              sante: -18
+            ap: 20
+            text: 20 points d'aventure mais -18% Santé
+            source: wiki
+          - give:
+              poisson: 70
+            give_max:
+              poisson: 140
+            text: 70 à 140 poissons
+            source: wiki
+          - give:
+              poste_a_soudure: 1
+            text: 1 poste à soudure
+            source: wiki
+          - disease: rhume
+            text: 1 rhume
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_l_etrange_fleur
+    name: Salle de l'étrange fleur
+    category: esteban
+    islands:
+      - karaho
+    actions:
+      - id: salle_de_l_etrange_fleur__inspecter_l_etrange_fleur
+        name: Inspecter l'étrange fleur
+        image: 63073715.gif
+        retro_id: 3046
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              hygiene: 15
+            text: +15% Hygiène
+            source: wiki
+          - vitals:
+              sante: -5
+            ap: 50
+            text: 50 points d'aventure mais -5% Santé
+            source: wiki
+          - vitals:
+              sante: -10
+            text: -10% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_halo_lumineux
+    name: Salle du halo lumineux
+    category: esteban
+    islands:
+      - shaolan
+    actions:
+      - id: salle_du_halo_lumineux__penetrer_dans_le_halo_lumineux
+        name: Pénétrer dans le halo lumineux
+        image: 18208108.gif
+        retro_id: 3047
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              sante: 10
+            text: +10% Santé et +10% d’énergie
+            source: wiki
+          - vitals:
+              hygiene: -15
+            text: -15% Hygiène
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_plantes
+    name: Salle des plantes
+    category: inspecteur_gadget
+    source: wiki
+  - id: salle_du_cadavre
+    name: Salle du cadavre
+    category: inspecteur_gadget
+    actions:
+      - id: salle_du_cadavre__fouiller_le_cadavre
+        name: Fouiller le cadavre
+        image: Cadavre.gif
+        retro_id: 3048
+        retro_id_source: guess
+        outcomes:
+          - give:
+              arc_de_chasse: 1
+            text: 1 arc de chasse
+            source: wiki
+          - give:
+              arc_rudimentaire: 1
+            text: 1 arc rudimentaire
+            source: wiki
+          - give:
+              fil_de_fer: 1
+            text: 1 fil de fer
+            source: wiki
+          - give:
+              hache_rudimentaire: 1
+            text: 1 hache rudimentaire
+            source: wiki
+          - give:
+              hamecon_grappin: 1
+            text: 1 hameçon-grappin
+            source: wiki
+          - give:
+              sagaie_lourde: 1
+            text: 1 sagaie lourde
+            source: wiki
+          - give:
+              toile_impermeable: 1
+            text: 1 toile imperméable
+            source: wiki
+          - vitals:
+              sante: -30
+            text: -30% Santé et -5 points de solidité aux gants
+            source: wiki
+          - vitals:
+              sante: -30
+            text: -30% Santé et une infection
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_cadavre_de_conquistador
+    name: Salle du cadavre de conquistador
+    category: inspecteur_gadget
+    actions:
+      - id: salle_du_cadavre_de_conquistador__fouiller_le_cadavre_du_conquistador
+        name: Fouiller le cadavre du conquistador
+        image: Cadavre_de_conquistador.gif
+        retro_id: 3049
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              sante: -30
+            text: -30% Santé et une infection
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_tas_de_pierres_cachant_un_objet
+    name: Salle du tas de pierres cachant un objet
+    category: inspecteur_gadget
+    actions:
+      - id: salle_du_tas_de_pierres_cachant_un_objet__retirer_les_pierres
+        name: Retirer les pierres
+        image: Tas_de_cailloux_inconnus.gif
+        retro_id: 3050
+        retro_id_source: guess
+        outcomes:
+          - give:
+              pansement: 1
+            text: 1 pansement
+            source: wiki
+          - give:
+              petite_scie_a_bois: 1
+            text: 1 petite scie à bois
+            source: wiki
+          - give:
+              pierre_d_affutage: 2
+            text: 2 Pierre d'affûtage
+            source: wiki
+          - fight: serpent_naja
+            text: Combat contre un serpent naja
+            source: wiki
+          - vitals:
+              sante: -40
+            text: -40% Santé et -20 points de solidité à la veste
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_coffre
+    name: Salle du coffre
+    category: inspecteur_gadget
+    actions:
+      - id: salle_du_coffre__tirer_le_loquet_et_ouvrir_le_coffre
+        name: Tirer le loquet et ouvrir le coffre
+        image: Coffre.gif
+        retro_id: 3051
+        retro_id_source: guess
+        outcomes:
+          - give:
+              godet_de_fortune: 1
+            text: 1 godet de fortune
+            source: wiki
+          - give:
+              loupe: 1
+            text: 1 loupe
+            source: wiki
+          - give:
+              panier_en_osier: 1
+            text: 1 panier en osier
+            source: wiki
+          - fight: serpent_naja
+            text: Combat contre un serpent naja
+            source: wiki
+          - vitals:
+              sante: -15
+            text: -15% Santé et -5 points de solidité à tout l'équipement
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_statue_qui_se_bouche_les_oreilles
+    name: Salle de la statue qui se bouche les oreilles
+    category: inspecteur_gadget
+    actions:
+      - id: salle_de_la_statue_qui_se_bouche_les_oreilles__extraire_le_parchemin
+        name: Extraire le parchemin
+        image: Extraire_le_parchemin.gif
+        retro_id: 3052
+        retro_id_source: guess
+        outcomes:
+          - text: rien (pas d'ongle pour attraper le parchemin)
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_boite
+    name: Salle de la boîte
+    category: inspecteur_gadget
+    islands:
+      - inaho
+      - karaho
+      - melanah
+    actions:
+      - id: salle_de_la_boite__placer_un_tas_de_briques_a_la_place_de_la_boite
+        name: Placer un tas de briques à la place de la boîte
+        image: Placer_un_tas_de_briques_à_la_place_de_la_boite.gif
+        retro_id: 3053
+        retro_id_source: guess
+        consumes:
+          brique: 5
+        outcomes:
+          - give:
+              brique: 10
+            text: 10 briques
+            source: wiki
+          - give:
+              colle_d_os: 5
+            text: 5 colles d'os
+            source: wiki
+          - give:
+              cordelette: 5
+            text: 5 cordelettes
+            source: wiki
+          - give:
+              ficelle: 5
+            text: 5 ficelles
+            source: wiki
+          - give:
+              fil_de_fer: 5
+            text: 5 fils de fer
+            source: wiki
+          - give:
+              glu: 5
+            text: 5 glus
+            source: wiki
+          - vitals:
+              sante: -10
+            text: -10% Santé
+            source: wiki
+        source: wiki
+      - id: salle_de_la_boite__prendre_la_boite_rapidement
+        name: Prendre la boîte rapidement
+        image: Prendre_la_boite_rapidement.gif
+        retro_id: 3054
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              hygiene: 20
+            text: +20% Hygiène
+            source: wiki
+          - give:
+              pantalon_argente: 1
+              veste_argentee: 1
+            vitals:
+              sante: -20
+            text: 1 veste argentée et 1 pantalon argenté mais -20% Santé
+            source: wiki
+          - vitals:
+              faim: -40
+              soif: -40
+            text: -40% Faim et -40% de soif
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_ressources
+    name: Salle des ressources
+    islands:
+      - mokona
+    actions:
+      - id: salle_des_ressources__vider_la_salle_d_ossement
+        name: Vider la salle d'ossement
+        image: Salle_os.gif
+        retro_id: 3055
+        retro_id_source: guess
+        consumes:
+          casse_noisette: 2
+        outcomes:
+          - give:
+              os: 134
+            give_max:
+              os: 289
+            text: 134 à 289 os, 15 à 45 salpêtres ou 36 soufres
+            source: wiki
+          - give:
+              salpetre: 15
+            give_max:
+              salpetre: 45
+            text: 134 à 289 os, 15 à 45 salpêtres ou 36 soufres
+            source: wiki
+        source: wiki
+      - id: salle_des_ressources__vider_la_salle_de_pierre
+        name: Vider la salle de pierre
+        image: Salle_pierre.gif
+        retro_id: 3056
+        retro_id_source: guess
+        outcomes:
+          - give:
+              pierre: 328
+              quartz: 32
+            text: 328 Pierre et 32 quartz
+            source: wiki
+          - give:
+              obsidienne: 34
+              pierre: 112
+            text: 112 Pierre et 34 obsidiennes
+            source: wiki
+        source: wiki
+      - id: salle_des_ressources__vider_la_salle_de_tole
+        name: Vider la salle de tôle
+        image: Salle_tole.gif
+        retro_id: 3057
+        retro_id_source: guess
+        consumes:
+          ciseaux_a_tole: 2
+        outcomes:
+          - give:
+              tole: 10
+            give_max:
+              tole: 235
+            ap: 25
+            text: 10 à 235 tôles et 25 à 50 points d'aventure
+            source: wiki
+        source: wiki
+      - id: salle_des_ressources__vider_la_salle_de_vegetaux
+        name: Vider la salle de végétaux
+        image: Salle_vege.gif
+        retro_id: 3058
+        retro_id_source: guess
+        consumes:
+          balai_brosse: 2
+        outcomes:
+          - give:
+              feuille: 10
+            give_max:
+              feuille: 99
+            text: 10 à 99 feuilles et X plantes végétales (à compléter)
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_combats_de_crabes
+    name: Salle des combats de crabes
+    category: inspecteur_gadget
+    actions:
+      - id: salle_des_combats_de_crabes__parier_sur_le_crabe_bleu_clair
+        name: Parier sur le crabe bleu clair
+        image: Parier_sur_le_crabe_bleu_clair.gif
+        retro_id: 3059
+        retro_id_source: guess
+        outcomes:
+          - give:
+              citrine: 43
+            text: 43 citrines
+            source: wiki
+          - give:
+              corindon: 26
+            give_max:
+              corindon: 34
+            text: 26 à 34 corindons
+            source: wiki
+          - give:
+              cuivre: 24
+            text: 24 cuivres
+            source: wiki
+          - give:
+              fer: 10
+            text: 10 fers
+            source: wiki
+          - give:
+              houille: 15
+            text: 15 houilles
+            source: wiki
+          - give:
+              lapis_lazuli: 29
+            text: 29 lapis-lazuli
+            source: wiki
+          - give:
+              opale: 10
+            text: 10 opales
+            source: wiki
+          - give:
+              plomb: 20
+            text: 20 plombs
+            source: wiki
+          - ap: 5
+            text: 5 à 17 points d'aventure
+            source: wiki
+          - give:
+              zinc: 32
+            text: 32 zincs
+            source: wiki
+        source: wiki
+      - id: salle_des_combats_de_crabes__parier_sur_le_crabe_bleu_fonce
+        name: Parier sur le crabe bleu foncé
+        image: Parier_sur_le_crabe_bleu_foncé.gif
+        retro_id: 3060
+        retro_id_source: guess
+        outcomes:
+          - give:
+              bouteille_en_argile_sechee: 2
+            give_max:
+              bouteille_en_argile_sechee: 3
+            text: 2 à 3 bouteilles en argile séchée
+            source: wiki
+          - give:
+              bouteille_en_terre_cuite: 2
+            give_max:
+              bouteille_en_terre_cuite: 3
+            text: 2 à 3 bouteilles en terre cuite
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_trou
+    name: Salle du trou
+    category: inspecteur_gadget
+    islands:
+      - melanah
+    actions:
+      - id: salle_du_trou__appeler_quelqu_un_dans_le_trou
+        name: Appeler quelqu'un dans le trou
+        image: Appeler_quelqu'un_dans_le_trou.gif
+        retro_id: 3061
+        retro_id_source: guess
+        outcomes:
+          - give:
+              pierre: 50
+              silex: 50
+            text: 50 Pierre et 50 silex mais une fièvre
+            source: wiki
+          - give:
+              bouteille_de_the_glace: 1
+              machette_epaisse: 1
+            text: 1 bouteille de thé glacé et 1 machette épaisse
+            source: wiki
+          - give:
+              bouteille_de_the_glace: 1
+              masse: 1
+            text: 1 bouteille de thé glacé et 1 masse
+            source: wiki
+          - give:
+              gobelet_a_cafe: 1
+            text: 1 gobelet à café et 1 bouteille d'alcool
+            source: wiki
+          - give:
+              livre_de_mineralogie_4: 1
+            vitals:
+              sante: -5
+            text: 1 livre de minéralogie 4 mais -5% Santé
+            source: wiki
+          - give:
+              machette_a_bois: 1
+              masse: 1
+            text: 1 machette à bois et 1 masse
+            source: wiki
+          - give:
+              marteau: 1
+              pansement: 1
+            text: 1 pansement et 1 Marteau
+            source: wiki
+          - give:
+              plomb: 30
+            vitals:
+              sante: -5
+            text: 30 plombs mais -5% Santé
+            source: wiki
+          - give:
+              poste_a_soudure: 1
+              scalpel: 1
+            text: 1 poste à soudure et 1 scalpel
+            source: wiki
+          - give:
+              machette_epaisse: 1
+              savon_de_marseille: 1
+            text: 1 savon de Marseille et 1 machette épaisse
+            source: wiki
+          - vitals:
+              sante: -15
+            text: -15% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_ruisseau
+    name: Salle du ruisseau
+    category: inspecteur_gadget
+    islands:
+      - inaho
+    actions:
+      - id: salle_du_ruisseau__boire_de_l_eau_du_ruisseau
+        name: Boire de l'eau du ruisseau
+        image: 4386194.gif
+        retro_id: 3062
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              sante: 30
+            text: +30% Santé
+            source: wiki
+          - vitals:
+              soif: 20
+            text: +20% de soif
+            source: wiki
+        source: wiki
+      - id: salle_du_ruisseau__remplir_une_bouteille_avec_l_eau_du_ruisseau
+        name: Remplir une bouteille avec l'eau du ruisseau
+        image: 87321499.gif
+        retro_id: 3063
+        retro_id_source: guess
+        consumes:
+          bouteille_en_argile_sechee: 1
+        outcomes:
+          - give:
+              bouteille_d_huile: 1
+            text: 1 bouteille d'huile
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_tas_de_neige
+    name: Salle du tas de neige
+    category: inspecteur_gadget
+    islands:
+      - karaho
+    actions:
+      - id: salle_du_tas_de_neige__fouiller_le_tas_de_neige
+        name: Fouiller le tas de neige
+        image: Fouiller_le_tas_de_neige.gif
+        retro_id: 3064
+        retro_id_source: guess
+        outcomes:
+          - give:
+              barre_de_cereales: 1
+            text: 1 barre de céréales
+            source: wiki
+          - give:
+              pansement: 1
+            text: 1 pansement
+            source: wiki
+          - give:
+              touillette_a_cafe: 1
+            text: 1 touillette à café
+            source: wiki
+          - give:
+              fruits_et_legumes: 45
+              poisson: 33
+              viande: 33
+            give_max:
+              fruits_et_legumes: 59
+              poisson: 51
+              viande: 56
+            text: 33 à 56 viandes, 33 à 51 poissons et 45 à 59 fruits et légumes
+            source: wiki
+          - vitals:
+              sante: -10
+            text: -10% Santé et -3 points de solidité à l'équipement
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_coffre_a_lueur_bleue
+    name: Salle du coffre à lueur bleue
+    category: ulysse_31
+    actions:
+      - id: salle_du_coffre_a_lueur_bleue__ouvrir_le_coffre
+        name: Ouvrir le coffre
+        image: Coffre_à_lueur_bleue.gif
+        retro_id: 3065
+        retro_id_source: guess
+        outcomes:
+          - give:
+              bouclier_en_os: 1
+            text: 1 bouclier en os
+            source: wiki
+          - give:
+              epee_de_ceremonie: 1
+            text: 1 épée de cérémonie
+            source: wiki
+          - give:
+              fouet_en_os: 1
+            text: 1 fouet en os
+            source: wiki
+          - give:
+              hache_de_ceremonie: 1
+            text: 1 hache de cérémonie
+            source: wiki
+          - give:
+              lance_de_peche_etrange: 1
+            text: 1 lance de pêche étrange
+            source: wiki
+          - give:
+              rateau_de_plage: 1
+            text: 1 râteau de plage
+            source: wiki
+          - give:
+              tole: 80
+            text: 80 tôles
+            source: wiki
+          - text: rien du tout (le coffre a été vidé depuis longtemps)
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_serpent_naja_aux_yeux_rouges
+    name: Salle du serpent naja aux yeux rouges
+    category: ulysse_31
+    actions:
+      - id: salle_du_serpent_naja_aux_yeux_rouges__essayer_de_retirer_les_joyaux
+        name: Essayer de retirer les joyaux
+        image: Cobra_aux_yeux_rouges.gif
+        retro_id: 3066
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              faim: -30
+              hygiene: 30
+              sante: 30
+              soif: -30
+            text: +30% Santé, +30% Hygiène, -30% de soif et -30% Faim
+            source: wiki
+          - vitals:
+              sante: -20
+            text: -20% Santé et une infection
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_commode
+    name: Salle de la commode
+    category: ulysse_31
+    actions:
+      - id: salle_de_la_commode__fouiller_le_tiroir
+        name: Fouiller le tiroir
+        image: Commode.gif
+        retro_id: 3067
+        retro_id_source: guess
+        outcomes:
+          - give:
+              bois: 50
+            text: 50 bois
+            source: wiki
+          - give:
+              fleches_doum_doum: 10
+            text: 10 flèches doum-doum
+            source: wiki
+          - give:
+              hamecon_grappin: 10
+            text: 10 hameçons-grappins
+            source: wiki
+          - give:
+              piece_de_cuir: 5
+            text: 5 pièces de cuir
+            source: wiki
+          - give:
+              verre_kaleidoscopique: 1
+            text: 1 verre kaléidoscopique
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_cadavre_animal
+    name: Salle du cadavre animal
+    category: ulysse_31
+    actions:
+      - id: salle_du_cadavre_animal__fouiller_dans_les_entrailles_de_l_animal
+        name: Fouiller dans les entrailles de l'animal
+        image: 50819249.gif
+        retro_id: 3068
+        retro_id_source: guess
+        outcomes:
+          - give:
+              billes_de_plomb: 1
+            text: 1 bille de plomb
+            source: wiki
+          - give:
+              fer_de_hache: 1
+            text: 1 fer de hache
+            source: wiki
+          - give:
+              fil_barbele: 1
+            text: 1 fil barbelé
+            source: wiki
+          - give:
+              foret: 1
+            text: 1 foret
+            source: wiki
+          - give:
+              gros_fer_de_masse: 1
+            text: 1 gros fer de masse
+            source: wiki
+          - give:
+              lance: 1
+            text: 1 lance
+            source: wiki
+          - give:
+              lunettes_de_vision_prismatique: 1
+            text: 1 lunette de vision prismatique
+            source: wiki
+          - give:
+              masque_a_charbon: 1
+            text: 1 masque à charbon
+            source: wiki
+          - give:
+              outils_de_poterie_en_os: 1
+            text: 1 outil de poterie en os
+            source: wiki
+          - give:
+              poignee_en_bois: 1
+            text: 1 poignée en bois
+            source: wiki
+          - give:
+              pointe_en_fer: 1
+            text: 1 pointe en fer
+            source: wiki
+          - give:
+              pointe_en_os: 1
+            text: 1 pointe en os
+            source: wiki
+          - give:
+              pointe_en_tole: 1
+            text: 1 pointe en tôle
+            source: wiki
+          - give:
+              sagaie: 1
+            text: 1 sagaie
+            source: wiki
+          - give:
+              sagaie_lourde: 1
+            text: 1 sagaie lourde
+            source: wiki
+          - give:
+              tissu_de_polissage: 1
+            text: 1 tissu de polissage
+            source: wiki
+          - vitals:
+              hygiene: -20
+            text: -20% ou -30% Hygiène
+            source: wiki
+          - vitals:
+              hygiene: -30
+            text: -20% ou -30% Hygiène
+            source: wiki
+          - vitals:
+              hygiene: -40
+              sante: -15
+            text: -40% Hygiène, -15% Santé et une infection
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_l_epee_dans_le_mur
+    name: Salle de l'épée dans le mur
+    category: ulysse_31
+    actions:
+      - id: salle_de_l_epee_dans_le_mur__tenter_de_desincruster_l_epee
+        name: Tenter de désincruster l'épée
+        image: Épée_dans_le_mur.gif
+        retro_id: 3069
+        retro_id_source: guess
+        outcomes:
+          - give:
+              epee_de_ceremonie: 1
+            text: 1 épée de cérémonie mais -5 points de solidité sur le pantalon
+            source: wiki
+          - give:
+              lame_en_fer: 1
+            text: 1 lame en fer
+            source: wiki
+          - vitals:
+              hygiene: -40
+              sante: -20
+            text: -40% Hygiène, -20% Santé et une infection
+            source: wiki
+          - vitals:
+              sante: -20
+            text: -20% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_cadavres_pourris
+    name: Salle des cadavres pourris
+    category: ulysse_31
+    islands:
+      - karaho
+    actions:
+      - id: salle_des_cadavres_pourris__bruler_les_cadavres
+        name: Brûler les cadavres
+        image: 90062805.gif
+        retro_id: 3070
+        retro_id_source: guess
+        consumes:
+          masque_a_charbon: 1
+        outcomes:
+          - give:
+              billes_de_plomb: 2
+              cristaux_luminescents: 20
+              pointe_en_fer: 2
+            give_max:
+              billes_de_plomb: 10
+              pointe_en_fer: 10
+            vitals:
+              faim: -100
+              hygiene: -100
+              soif: -100
+            text: 2 à 10 pointes en fer, 2 à 10 billes de plomb et 20 cristaux luminescents mais -100% Hygiène, -100% Faim et -100% de soif
+            source: wiki
+        source: wiki
+      - id: salle_des_cadavres_pourris__dissequer_les_cadavres
+        name: Disséquer les cadavres
+        image: 29070767.gif
+        retro_id: 3071
+        retro_id_source: guess
+        consumes:
+          masque_a_charbon: 1
+          petite_scie_a_bois: 1
+          scalpel: 3
+        outcomes:
+          - give:
+              fleches: 2
+              fleches_des_anciens: 2
+              fleches_doum_doum: 2
+              munitions_pour_pistolet_a_silex: 2
+            give_max:
+              fleches: 20
+              fleches_des_anciens: 20
+              fleches_doum_doum: 19
+              munitions_pour_pistolet_a_silex: 20
+            vitals:
+              hygiene: -100
+            text: 2 à 20 flèches, 2 à 19 flèches doum-doum, 2 à 20 flèches des anciens et 2 à 20 munitions pour pistolet à silex mais -100% Hygiène et une infection
+            source: wiki
+        source: wiki
+      - id: salle_des_cadavres_pourris__enterrer_les_cadavres
+        name: Enterrer les cadavres
+        image: 28957193.gif
+        retro_id: 3072
+        retro_id_source: guess
+        energy: 30
+        consumes:
+          masque_a_charbon: 1
+          pelle_rudimentaire: 1
+        outcomes:
+          - ap: 20
+            text: 20 à 99 points d'aventure
+            source: wiki
+        source: wiki
+      - id: salle_des_cadavres_pourris__fouiller_la_salle
+        name: Fouiller la salle
+        image: 27838248.gif
+        retro_id: 3073
+        retro_id_source: guess
+        consumes:
+          marteau_pointe: 1
+          masque_a_charbon: 1
+        outcomes:
+          - give:
+              salpetre: 12
+            give_max:
+              salpetre: 60
+            text: 12 à 60 salpêtres
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_plateau
+    name: Salle du plateau
+    category: ulysse_31
+    actions:
+      - id: salle_du_plateau__placer_des_pierres_sur_le_plateau
+        name: Placer des pierres sur le plateau
+        image: Plateaupierre.gif
+        retro_id: 3074
+        retro_id_source: guess
+        consumes:
+          pierre: 200
+        outcomes:
+          - vitals:
+              faim: 20
+              hygiene: -20
+              sante: 10
+            text: +20% Faim, +10% Santé mais -20% Hygiène
+            source: wiki
+          - vitals:
+              sante: -15
+            text: -15% Santé et une infection
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_torche
+    name: Salle de la torche
+    category: ulysse_31
+    actions:
+      - id: salle_de_la_torche__avancer_a_tatons
+        name: Avancer à tâtons
+        image: Avancer_a_tatons.gif
+        retro_id: 3075
+        retro_id_source: guess
+        outcomes:
+          - give:
+              coutelas_en_os: 1
+            vitals:
+              sante: -5
+            text: 1 coutelas en os mais -5% Santé et une infection
+            source: wiki
+          - give:
+              fer: 30
+            text: 30 fers
+            source: wiki
+          - vitals:
+              hygiene: -20
+              sante: -30
+            text: -30% Santé et -20% Hygiène
+            source: wiki
+        source: wiki
+      - id: salle_de_la_torche__utiliser_une_torche
+        name: Utiliser une torche
+        image: 98367008.gif
+        retro_id: 3076
+        retro_id_source: guess
+        outcomes:
+          - give:
+              armure_de_conquistador: 1
+            text: 1 armure de conquistador
+            source: wiki
+          - vitals:
+              sante: -10
+            text: -10% Santé, -15 points de solidité sur tout l'équipement mais +15 points d'aventure
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_machines
+    name: Salle des machines
+    category: ulysse_31
+    actions:
+      - id: salle_des_machines__inspecter_les_machines
+        name: Inspecter les machines
+        image: 60435862.gif
+        retro_id: 3077
+        retro_id_source: guess
+        outcomes:
+          - give:
+              engrenage_simple: 1
+            give_max:
+              engrenage_simple: 3
+            text: 1 à 3 engrenages simples
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_chaudrons
+    name: Salle des chaudrons
+    category: ulysse_31
+    islands:
+      - shaolan
+    actions:
+      - id: salle_des_chaudrons__faire_du_the_dans_le_chaudron
+        name: Faire du thé dans le chaudron
+        image: 21567673.gif
+        retro_id: 3078
+        retro_id_source: guess
+        consumes:
+          sachet_de_the: 5
+        outcomes:
+          - give:
+              argile: 100
+            text: 100 argiles
+            source: wiki
+          - give:
+              baril_de_vin: 1
+            text: 1 baril de vin
+            source: wiki
+          - give:
+              fer: 100
+            text: 100 fers
+            source: wiki
+          - give:
+              gres: 100
+            text: 100 grès
+            source: wiki
+          - give:
+              obsidienne: 100
+            text: 100 obsidiennes
+            source: wiki
+          - give:
+              plomb: 100
+            text: 100 plombs
+            source: wiki
+          - ap: 200
+            text: 200 points d'aventure
+            source: wiki
+          - give:
+              rateau_de_plage: 1
+            text: 1 râteau de plage
+            source: wiki
+          - give:
+              sachet_de_riz: 1
+            text: 1 sachet de riz
+            source: wiki
+          - give:
+              tube_en_acier: 1
+            text: 1 tube en acier
+            source: wiki
+          - give:
+              zinc: 100
+            text: 100 zincs
+            source: wiki
+        source: wiki
+      - id: salle_des_chaudrons__fouiller_les_lieux
+        name: Fouiller les lieux
+        image: 588154.gif
+        retro_id: 3079
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              hygiene: 15
+            text: +15% Hygiène
+            source: wiki
+          - give:
+              sac_de_plantes: 3
+            text: 3 sacs de plantes
+            source: wiki
+          - fight: '*'
+            text: Combat contre un animal
+            source: wiki
+          - vitals:
+              sante: -15
+            text: -15% Santé et -2 points de solidité sur tout l'équipement
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_l_echo
+    name: Salle de l'écho
+    category: ulysse_31
+    islands:
+      - shaolan
+    actions:
+      - id: salle_de_l_echo__crier_un_bon_coup
+        name: Crier un bon coup...
+        image: Crier_un_bon_coup.gif
+        retro_id: 3080
+        retro_id_source: guess
+        outcomes:
+          - give:
+              balai_a_pelouse: 1
+            text: 1 balai à pelouse
+            source: wiki
+          - give:
+              boite_de_pansements: 1
+            text: 1 boîte de pansements
+            source: wiki
+          - vitals:
+              energie: 10
+            text: +10% d'énergie
+            source: wiki
+          - give:
+              hache_de_bucheron: 1
+            text: 1 hache de bûcheron
+            source: wiki
+          - give:
+              maillet_en_fonte: 1
+            text: 1 maillet en fonte
+            source: wiki
+          - give:
+              petite_scie_a_bois: 1
+            text: 1 petite scie à bois
+            source: wiki
+          - give:
+              pierre: 55
+            give_max:
+              pierre: 149
+            vitals:
+              sante: -10
+            text: 55 à 149 Pierre mais -10% Santé et -10 points de solidité à votre protection de tête
+            source: wiki
+          - give:
+              rateau_de_plage: 1
+            text: 1 râteau de plage
+            source: wiki
+          - give:
+              tube_en_acier: 1
+            text: 1 tube en acier
+            source: wiki
+          - vitals:
+              sante: -30
+            disease: asthme
+            text: -30% Santé et un asthme
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_visage_dans_la_paroi
+    name: Salle du visage dans la paroi
+    category: son_goku
+    actions:
+      - id: salle_du_visage_dans_la_paroi__mettre_la_main_dans_la_bouche
+        name: Mettre la main dans la bouche
+        image: Visage_dans_le_mur.gif
+        retro_id: 3081
+        retro_id_source: guess
+        outcomes:
+          - give:
+              boite_de_pansements: 1
+            text: 1 boîte de pansements
+            source: wiki
+          - give:
+              collet_tranchant: 1
+            text: 1 collet tranchant
+            source: wiki
+          - give:
+              hamecon: 10
+            vitals:
+              sante: -1
+            text: 10 hameçons mais -1% Santé
+            source: wiki
+          - give:
+              machette_epaisse: 1
+            text: 1 machette épaisse
+            source: wiki
+          - give:
+              pointe_en_tole: 1
+            text: 1 pointe en tôle
+            source: wiki
+          - disease: bronchite
+            text: 1 bronchite
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_mare_bouillonnante
+    name: Salle de la mare bouillonnante
+    category: son_goku
+    actions:
+      - id: salle_de_la_mare_bouillonnante__gouter_le_liquide_bleu
+        name: Goûter le liquide bleu
+        image: Mare_bleue.gif
+        retro_id: 3082
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              energie: 20
+            text: +20% d'énergie
+            source: wiki
+          - vitals:
+              faim: 50
+            text: +50% Faim
+            source: wiki
+          - vitals:
+              soif: -1
+            text: -1% de soif
+            source: wiki
+          - vitals:
+              faim: -40
+              hygiene: -10
+              sante: -5
+            text: -5% Santé, -10% Hygiène et -40% Faim
+            source: wiki
+          - vitals:
+              sante: -30
+              soif: -60
+            text: -30% Santé et -60% de soif
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_squelette_avec_besace
+    name: Salle du squelette avec besace
+    category: son_goku
+    actions:
+      - id: salle_du_squelette_avec_besace__fouiller_la_besace
+        name: Fouiller la besace
+        image: Squelette_avec_besace.gif
+        retro_id: 3083
+        retro_id_source: guess
+        outcomes:
+          - give:
+              fouet_en_os: 1
+            text: 1 fouet en os
+            source: wiki
+          - give:
+              rasoir_jetable: 1
+            text: 1 rasoir jetable
+            source: wiki
+          - give:
+              savon_de_marseille: 1
+            text: 1 savon de Marseille
+            source: wiki
+          - give:
+              sucre: 5
+            text: 5 sucres
+            source: wiki
+          - vitals:
+              sante: -10
+            text: -10% Santé et une fièvre
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_balance_de_roberval
+    name: Salle de la balance de Roberval
+    category: son_goku
+    actions:
+      - id: salle_de_la_balance_de_roberval__poser_100_unites_de_silex_sur_la_colonne
+        name: Poser 100 unités de silex sur la colonne
+        image: Salle_des_colonnes.gif
+        retro_id: 3084
+        retro_id_source: guess
+        outcomes:
+          - give:
+              baril_de_vin: 2
+            text: 2 barils de vin
+            source: wiki
+          - give:
+              beche: 2
+            text: 2 bêches
+            source: wiki
+          - give:
+              bois: 20
+            text: 20 bois
+            source: wiki
+          - give:
+              baril_de_vin: 1
+              boite_de_pansements: 1
+              boite_de_the: 1
+              savon_de_marseille: 1
+            text: 1 boîte de pansements, 1 boîte de thé, 1 baril de vin, 1 savon de Marseille et +50 points de solidité à tout l'équipement
+            source: wiki
+          - give:
+              cerise: 20
+            text: 20 cerises
+            source: wiki
+          - give:
+              epuisette: 2
+            text: 2 épuisettes
+            source: wiki
+          - give:
+              feuille: 10
+            text: 10 feuilles
+            source: wiki
+          - give:
+              guimauve: 20
+            text: 20 guimauves
+            source: wiki
+          - give:
+              houx: 20
+            text: 20 houx
+            source: wiki
+          - give:
+              joubarbe: 20
+            text: 20 joubarbes
+            source: wiki
+          - give:
+              laiteron: 20
+            text: 20 laiterons
+            source: wiki
+          - give:
+              piece_de_cuir: 10
+            text: 10 pièces de cuir
+            source: wiki
+          - give:
+              pierre: 50
+            text: 50 Pierre
+            source: wiki
+          - give:
+              hache_de_bucheron: 1
+              pioche_de_mineur: 1
+            text: 1 pioche de mineur et 1 hache de bûcheron
+            source: wiki
+          - give:
+              tissu: 10
+            give_max:
+              tissu: 20
+            text: 10 ou 20 tissus
+            source: wiki
+          - give:
+              toile_impermeable: 5
+            text: 5 toiles imperméables
+            source: wiki
+          - fight: serpent_naja
+            text: Combat contre un serpent naja
+            source: wiki
+          - vitals:
+              sante: -20
+            text: -20% Santé
+            source: wiki
+          - vitals:
+              energie: -20
+              sante: -50
+            text: -50% Santé et -20% d'énergie
+            source: wiki
+          - vitals:
+              sante: -50
+            text: -50% Santé et -20 points de solidité à tout l'équipement
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_cages
+    name: Salle des cages
+    category: son_goku
+    islands:
+      - inaho
+      - karaho
+      - melanah
+      - shaolan
+    actions:
+      - id: salle_des_cages__ouvrir_la_cage_du_conquistador
+        name: Ouvrir la cage du conquistador
+        image: Cage_conquistador.gif
+        retro_id: 3085
+        retro_id_source: guess
+        outcomes:
+          - disease: angine
+            text: 1 angine, asthme ou bronchite
+            source: wiki
+          - disease: asthme
+            text: 1 angine, asthme ou bronchite
+            source: wiki
+          - disease: bronchite
+            text: 1 angine, asthme ou bronchite
+            source: wiki
+        source: wiki
+      - id: salle_des_cages__ouvrir_la_cage_du_pirate
+        name: Ouvrir la cage du pirate
+        image: Cage_pirate.gif
+        retro_id: 3086
+        retro_id_source: guess
+        outcomes:
+          - disease: abces
+            text: 1 abcès, angine, asthme, bronchite ou infection
+            source: wiki
+          - disease: angine
+            text: 1 abcès, angine, asthme, bronchite ou infection
+            source: wiki
+          - disease: asthme
+            text: 1 abcès, angine, asthme, bronchite ou infection
+            source: wiki
+          - disease: bronchite
+            text: 1 abcès, angine, asthme, bronchite ou infection
+            source: wiki
+          - disease: infection
+            text: 1 abcès, angine, asthme, bronchite ou infection
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_fourneau
+    name: Salle du fourneau
+    category: son_goku
+    islands:
+      - shaolan
+    actions:
+      - id: salle_du_fourneau__mettre_du_bois
+        name: Mettre du bois
+        image: Mettre_100_unités_de_bois_dans_le_fourneau.gif
+        retro_id: 3087
+        retro_id_source: guess
+        consumes:
+          bois: 100
+        outcomes:
+          - vitals:
+              energie: 3
+            text: +3% à +15% d'énergie
+            source: wiki
+          - vitals:
+              hygiene: -6
+            text: -6% à -29% Hygiène
+            source: wiki
+        source: wiki
+      - id: salle_du_fourneau__mettre_houilles_et_alcool
+        name: Mettre houilles et alcool
+        retro_id: 3088
+        retro_id_source: guess
+        consumes:
+          houille: 150
+        outcomes:
+          - give:
+              corindon: 21
+              kit_de_couture: 1
+              sac_de_plantes: 1
+            text: 21 corindons, 1 sac de plantes, 1 vieille couverture, 1 statue grecque et 1 kit de couture
+            source: wiki
+          - give:
+              corindon: 26
+              kit_de_couture: 1
+              sac_de_plantes: 1
+              scie_a_metaux: 1
+            text: 26 corindons, 1 sac de plantes, 1 vieille couverture, 1 scie à métaux et 1 kit de couture
+            source: wiki
+          - give:
+              cuivre: 10
+              kit_de_couture: 1
+              sac_de_plantes: 1
+            text: 10 cuivres, 1 sac de plantes, 1 vieille couverture, 1 sécateur et 1 kit de couture
+            source: wiki
+          - give:
+              ciseaux_a_tole: 1
+              fer: 13
+              kit_de_couture: 1
+              sac_de_plantes: 1
+            text: 13 fers, 1 sac de plantes, 1 vieille couverture, 1 Ciseaux à tôle et 1 kit de couture
+            source: wiki
+          - give:
+              gres: 26
+              kit_de_couture: 1
+              sac_de_plantes: 1
+            text: 26 grès, 1 sac de plantes, 1 vieille couverture, 1 armoire normande et 1 kit de couture
+            source: wiki
+          - give:
+              kit_de_couture: 1
+              magnetite: 11
+              sac_de_plantes: 1
+            text: 11 magnétites, 1 sac de plantes, 1 vieille couverture, 1 sécateur et 1 kit de couture
+            source: wiki
+          - give:
+              kit_de_couture: 1
+              opale: 18
+              poste_a_soudure: 1
+              sac_de_plantes: 1
+            text: 18 opales, 1 sac de plantes, 1 vieille couverture, 1 poste à soudure et 1 kit de couture
+            source: wiki
+          - give:
+              kit_de_couture: 1
+              plomb: 11
+              sac_de_plantes: 1
+            text: 11 plombs, 1 sac de plantes, 1 vieille couverture, 1 statue grecque et 1 kit de couture
+            source: wiki
+          - give:
+              kit_de_couture: 1
+              quartz: 12
+              sac_de_plantes: 1
+              scalpel: 1
+            text: 12 quartz, 1 sac de plantes, 1 vieille couverture, 1 scalpel et 1 kit de couture
+            source: wiki
+          - give:
+              casse_noisette: 1
+              kit_de_couture: 1
+              sac_de_plantes: 1
+              zinc: 22
+            text: 22 zincs, 1 sac de plantes, 1 vieille couverture, 1 Casse-noisette et 1 kit de couture
+            source: wiki
+        source: wiki
+      - id: salle_du_fourneau__mettre_houilles
+        name: Mettre houilles
+        image: Mettre_250_unités_de_houille_dans_le_fourneau.gif
+        retro_id: 3089
+        retro_id_source: guess
+        consumes:
+          houille: 250
+        outcomes:
+          - give:
+              bouteille_en_argile_sechee: 12
+            give_max:
+              bouteille_en_argile_sechee: 14
+            text: 12 à 14 bouteilles en argile séchée
+            source: wiki
+          - give:
+              bouteille_en_terre_cuite: 6
+            give_max:
+              bouteille_en_terre_cuite: 10
+            text: 6 à 10 bouteilles en terre cuite
+            source: wiki
+          - give:
+              masque_a_charbon: 2
+            give_max:
+              masque_a_charbon: 3
+            text: 2 ou 3 masques à charbon
+            source: wiki
+          - give:
+              tissu_de_polissage: 2
+            give_max:
+              tissu_de_polissage: 5
+            text: 2 à 5 tissus de polissage
+            source: wiki
+          - vitals:
+              hygiene: -6
+            text: -6% à -59% Hygiène
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_aux_murs_de_craie_blancs
+    name: Salle aux murs de craie blancs
+    category: son_goku
+    actions:
+      - id: salle_aux_murs_de_craie_blancs__dessiner_une_maison_et_un_grooos_soleil
+        name: Dessiner une maison et un grooos soleil
+        image: Dessiner_une_maisson_et_un_grooos_soleil_(-100_houille).gif
+        retro_id: 3090
+        retro_id_source: guess
+        consumes:
+          houille: 100
+        outcomes:
+          - give:
+              betoine: 124
+              pomme_bleue: 1
+              sirop: 1
+            vitals:
+              hygiene: -36
+              sante: -17
+            text: 1 armoire normande, 1 pomme bleue, 1 sirop, 124 bétoines mais -36 points Hygiène et -17 points Santé
+            source: wiki
+          - give:
+              eucalyptus: 85
+              pomme_bleue: 3
+              sachet_de_riz: 1
+            vitals:
+              hygiene: -34
+              sante: -16
+            text: 1 armoire normande, 3 pommes bleues, 1 sachet de riz, 85 eucalyptus mais -34 points Hygiène et -16 points Santé
+            source: wiki
+          - give:
+              noyer: 134
+              pomme_bleue: 2
+              sachet_de_riz: 1
+            vitals:
+              hygiene: -21
+              sante: -10
+            text: 1 armoire normande, 2 pommes bleues, 1 sachet de riz, 134 noyers mais -21 points Hygiène et -10 points Santé
+            source: wiki
+          - give:
+              pomme_bleue: 1
+              sirop: 1
+            vitals:
+              hygiene: -42
+              sante: -6
+            text: 1 boussole électronique, 1 pomme bleue, 1 sirop, 64 sureaux noirs mais -42 points Hygiène et -6 points Santé
+            source: wiki
+          - give:
+              pomme_bleue: 1
+              quintefeuille: 123
+              vaccin: 1
+            vitals:
+              hygiene: -28
+              sante: -8
+            text: 1 boussole électronique, 1 pomme bleue, 1 vaccin, 123 quintefeuilles mais -28 points Hygiène et -8 points Santé
+            source: wiki
+          - give:
+              lierre_terrestre: 109
+              pomme_bleue: 3
+              sirop: 1
+            vitals:
+              hygiene: -21
+              sante: -11
+            text: 1 boussole électronique, 3 pommes bleues, 1 sirop, 109 lierres terrestres mais -21 points Hygiène et -11 points Santé
+            source: wiki
+          - give:
+              houx: 94
+              kit_de_couture: 1
+              pomme_bleue: 3
+              sachet_de_riz: 1
+            vitals:
+              hygiene: -45
+              sante: -19
+            text: 1 kit de couture, 3 pommes bleues, 1 sachet de riz, 94 houx mais -45 points Hygiène et -19 points Santé
+            source: wiki
+          - give:
+              bourrache: 56
+              pierre_d_affutage: 1
+              pomme_bleue: 2
+              sirop: 1
+            vitals:
+              hygiene: -20
+              sante: -13
+            text: 1 Pierre d'affûtage, 2 pommes bleues, 1 sirop, 56 bourraches mais -20 points Hygiène et -13 points Santé
+            source: wiki
+          - give:
+              eucalyptus: 136
+              fiole_d_anti_poison_leger: 1
+              pomme_bleue: 1
+            vitals:
+              hygiene: -26
+              sante: -16
+            text: 1 ramette de papier, 1 pomme bleue, 1 fiole d'anti poison léger, 136 eucalyptus mais -26 points Hygiène et -16 points Santé
+            source: wiki
+          - give:
+              fiole_d_anti_poison_leger: 1
+              noyer: 50
+              pomme_bleue: 2
+            vitals:
+              hygiene: -31
+              sante: -19
+            text: 1 ramette de papier, 2 pommes bleues, 1 fiole d'anti poison léger, 50 noyers mais -31 points Hygiène et -19 points Santé
+            source: wiki
+          - give:
+              millepertuis: 96
+              pomme_bleue: 2
+              sachet_de_riz: 1
+              sirop: 1
+            vitals:
+              hygiene: -20
+              sante: -10
+            text: 1 sirop, 2 pommes bleues, 1 sachet de riz, 96 millepertuis mais -20 points Hygiène et -10 points Santé
+            source: wiki
+          - give:
+              pomme_bleue: 3
+              sachet_de_riz: 1
+              sirop: 1
+            vitals:
+              hygiene: -44
+              sante: -12
+            text: 1 sirop, 3 pommes bleues, 1 sachet de riz, 117 muguets mais -44 points Hygiène et -12 points Santé
+            source: wiki
+          - give:
+              cerise: 143
+              fiole_d_anti_poison_leger: 1
+              pomme_bleue: 1
+              squelette_d_animal: 1
+            vitals:
+              hygiene: -48
+              sante: -6
+            text: 1 squelette animal, 1 pomme bleue, 1 fiole d'anti poison léger, 143 cerises mais -48 points Hygiène et -6 points Santé
+            source: wiki
+          - give:
+              fiole_d_anti_poison_leger: 1
+              pomme_bleue: 2
+              squelette_d_animal: 1
+            vitals:
+              hygiene: -22
+              sante: -6
+            text: 1 squelette animal, 2 pommes bleues, 1 fiole d'anti poison léger, 93 cynorhodons mais -22 points Hygiène et -6 points Santé
+            source: wiki
+          - give:
+              pomme_bleue: 3
+              scabieuse_succise: 81
+              sirop: 1
+            vitals:
+              sante: -10
+            text: 1 statue grecque, 3 pommes bleues, 1 sirop, 81 scabieuses succises mais -21 points d’hygiène et -10 points Santé
+            source: wiki
+          - give:
+              pomme_bleue: 1
+              tube_d_aspirine: 1
+              vaccin: 1
+            vitals:
+              hygiene: -31
+              sante: -15
+            text: 1 tube d'aspirine, 1 pomme bleue, 1 vaccin, 125 sonchus oleraceaus mais -31 points Hygiène et -15 points Santé
+            source: wiki
+          - give:
+              pomme_bleue: 1
+              saponaire: 114
+              vaccin: 2
+            vitals:
+              hygiene: -42
+              sante: -14
+            text: 1 vaccin, 1 pomme bleue, 1 vaccin, 114 saponaires mais -42 points Hygiène et -14 points Santé
+            source: wiki
+        source: wiki
+      - id: salle_aux_murs_de_craie_blancs__faire_un_gros_kiki_en_relief
+        name: Faire un gros kiki en relief
+        image: Faire_un_gros_kiki_en_relief_(_-300_argile,_-100_algues_gluantes).gif
+        retro_id: 3091
+        retro_id_source: guess
+        consumes:
+          algues_gluantes: 100
+          argile: 300
+        outcomes:
+          - give:
+              arc_des_anciens: 1
+            text: 1 arc des anciens
+            source: wiki
+          - give:
+              epee_de_ceremonie: 1
+            text: 1 épée de cérémonie
+            source: wiki
+          - give:
+              fleches: 7
+            text: 7 flèches
+            source: wiki
+          - give:
+              gant_droit_de_l_elu: 1
+            text: 1 gant droit de l'élu
+            source: wiki
+          - give:
+              gant_gauche_de_l_elu: 1
+            text: 1 gant gauche de l'élu
+            source: wiki
+          - give:
+              pantalon_de_l_elu: 1
+            text: 1 pantalon de l'élu
+            source: wiki
+          - ap: 50
+            text: 50 à 99 points d'aventure
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_au_mur_de_flammes
+    name: Salle au mur de flammes
+    category: son_goku
+    actions:
+      - id: salle_au_mur_de_flammes__essayer_d_etouffer_le_feu
+        name: Essayer d'étouffer le feu
+        image: Etoufferfeu.gif
+        retro_id: 3092
+        retro_id_source: guess
+        consumes:
+          feuille: 300
+        outcomes:
+          - give:
+              boite_de_pansements: 1
+              pioche_de_mineur: 1
+            vitals:
+              hygiene: -50
+            text: 1 Boîte d'allumettes, 1 boîte de pansements et 1 pioche de mineur mais -50% Hygiène
+            source: wiki
+          - vitals:
+              sante: -10
+            text: -10% Santé
+            source: wiki
+        source: wiki
+      - id: salle_au_mur_de_flammes__faire_cuire_de_la_viande
+        name: Faire cuire de la viande
+        image: Cuireviande.gif
+        retro_id: 3093
+        retro_id_source: guess
+        consumes:
+          viande: 5
+        outcomes:
+          - give:
+              epee_de_ceremonie: 1
+              hache_de_ceremonie: 1
+            text: 1 épée de cérémonie et 1 hache de cérémonie
+            source: wiki
+          - vitals:
+              faim: 50
+              sante: 25
+            text: +25% Santé et +50% Faim
+            source: wiki
+          - vitals:
+              hygiene: -20
+              sante: -50
+            text: -50% Santé, -20% Hygiène et -20 points de solidité à tout l'équipement
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_dans_la_jungle
+    name: Salle dans la jungle
+    category: son_goku
+    islands:
+      - melanah
+    actions:
+      - id: salle_dans_la_jungle__s_enfoncer_dans_la_jungle
+        name: S'enfoncer dans la jungle
+        image: S'enfoncer_dans_la_jungle.gif
+        retro_id: 3094
+        retro_id_source: guess
+        outcomes:
+          - give:
+              balai_a_pelouse: 1
+            text: 1 balai à pelouse
+            source: wiki
+          - give:
+              baril_de_vin: 1
+            text: 1 baril de vin
+            source: wiki
+          - give:
+              hache_de_bucheron: 1
+            text: 1 hache de bûcheron
+            source: wiki
+          - give:
+              marteau_pointe: 1
+            text: 1 Marteau-pointe
+            source: wiki
+          - give:
+              piege_a_loup_acere: 1
+            vitals:
+              sante: -15
+            text: 1 piège à loup acéré mais -15% Santé
+            source: wiki
+          - give:
+              pioche_de_mineur: 1
+            text: 1 pioche de mineur
+            source: wiki
+          - give:
+              sachet_de_riz: 1
+            text: 1 sachet de riz
+            source: wiki
+          - give:
+              tube_en_acier: 1
+            text: 1 tube en acier
+            source: wiki
+          - fight: tigre
+            text: Combat contre un tigre
+            source: wiki
+          - disease: poison_virulent
+            text: 1 poison virulent
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_coffre_sous_les_fils
+    name: Salle du coffre sous les fils
+    category: son_goku
+    islands:
+      - melanah
+    actions:
+      - id: salle_du_coffre_sous_les_fils__se_faufiler_jusqu_au_coffre
+        name: Se faufiler jusqu'au coffre
+        image: Se_faufiler_jusqu'au_coffre.gif
+        retro_id: 3095
+        retro_id_source: guess
+        outcomes:
+          - give:
+              balai_a_pelouse: 1
+            vitals:
+              sante: -10
+            text: 1 balai à pelouse mais -10% Santé
+            source: wiki
+          - give:
+              barre_de_cereales: 1
+            text: 1 barre de céréales
+            source: wiki
+          - vitals:
+              sante: -10
+            text: 1 Boîte d'allumettes mais -10% Santé
+            source: wiki
+          - give:
+              bouteille_de_the_glace: 1
+            text: 1 bouteille de thé glacé
+            source: wiki
+          - give:
+              citrine: 53
+            give_max:
+              citrine: 93
+            text: 53 à 93 citrines
+            source: wiki
+          - vitals:
+              sante: -10
+            text: 1 fil et une aiguille mais -10% Santé
+            source: wiki
+          - give:
+              hache_de_bucheron: 1
+            vitals:
+              sante: -10
+            text: 1 hache de bûcheron mais -10% Santé
+            source: wiki
+          - give:
+              livre_de_mineralogie_5: 1
+            text: 1 livre de minéralogie 5
+            source: wiki
+          - give:
+              machette_a_bois: 1
+            text: 1 machette à bois
+            source: wiki
+          - give:
+              marteau_pointe: 1
+            vitals:
+              sante: -10
+            text: 1 Marteau-pointe mais -10% Santé
+            source: wiki
+          - give:
+              masse: 1
+            text: 1 masse
+            source: wiki
+          - give:
+              pansement: 1
+            text: 1 pansement
+            source: wiki
+          - give:
+              petite_scie_a_bois: 1
+            vitals:
+              sante: -10
+            text: 1 petite scie à bois mais -10% Santé
+            source: wiki
+          - give:
+              sachet_de_riz: 1
+            vitals:
+              sante: -10
+            text: 1 sachet de riz mais -10% Santé
+            source: wiki
+          - give:
+              scalpel: 1
+            text: 1 scalpel
+            source: wiki
+          - give:
+              touillette_a_cafe: 1
+            text: 1 touillette à café
+            source: wiki
+          - give:
+              tube_en_acier: 1
+            vitals:
+              sante: -10
+            text: 1 tube en acier mais -10% Santé
+            source: wiki
+          - vitals:
+              sante: -29
+            text: -29% à -66% Santé et -2 à -4 points de solidité à tous les vêtements
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_fosse_a_os
+    name: Salle de la fosse à os
+    category: ken_le_survivant
+    actions:
+      - id: salle_de_la_fosse_a_os__mettre_100_unites_d_os_dans_le_trou
+        name: Mettre 100 unités d'os dans le trou
+        image: Fosse_à_os.gif
+        retro_id: 3096
+        retro_id_source: guess
+        outcomes:
+          - give:
+              mortier_pilon: 2
+            text: 2 mortiers-pilons
+            source: wiki
+          - give:
+              pointe_en_tole: 10
+            text: 10 pointes en tôle
+            source: wiki
+          - vitals:
+              faim: 30
+              hygiene: 30
+              sante: 30
+              soif: 30
+            text: +30% Santé, +30% Hygiène, +30% Faim et +30% de soif
+            source: wiki
+          - vitals:
+              sante: -30
+            text: -30% Santé
+            source: wiki
+          - vitals:
+              faim: -60
+              sante: -30
+              soif: -60
+            text: -30% d’hygiène, -30% Santé, -60% Faim et -60% de soif
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_statues_d_ours
+    name: Salle des statues d'ours
+    category: ken_le_survivant
+    actions:
+      - id: salle_des_statues_d_ours__grimper_sur_un_ours_au_hasard
+        name: Grimper sur un ours au hasard
+        image: Statues_d'ours.gif
+        retro_id: 3097
+        retro_id_source: guess
+        outcomes:
+          - give:
+              collet_tranchant: 1
+            text: 1 collet tranchant
+            source: wiki
+          - give:
+              epee_de_ceremonie: 1
+            text: 1 épée de cérémonie
+            source: wiki
+          - give:
+              javelot: 1
+            text: 1 javelot
+            source: wiki
+          - give:
+              piege_a_loup_acere: 1
+            text: 1 piège à loup acéré
+            source: wiki
+          - fight: '*'
+            text: Combat contre un animal
+            source: wiki
+          - vitals:
+              sante: -10
+            text: -10% Santé et -5 points de solidité à tous les vêtements
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_fosse
+    name: Salle de la fosse
+    category: ken_le_survivant
+    actions:
+      - id: salle_de_la_fosse__descendre_dans_la_fosse
+        name: Descendre dans la fosse
+        image: Fosse.gif
+        retro_id: 3098
+        retro_id_source: guess
+        outcomes:
+          - give:
+              sachet_de_riz: 1
+            text: 1 vieille couverture et 1 sachet de riz
+            source: wiki
+          - give:
+              sirop: 1
+            text: 1 vieille couverture et 1 sirop
+            source: wiki
+          - give:
+              tube_d_aspirine: 1
+            text: 2 vieilles couvertures et 1 tube d'aspirine
+            source: wiki
+          - give:
+              vaccin: 1
+            text: 2 vieilles couvertures et 1 vaccin
+            source: wiki
+          - vitals:
+              sante: -7
+            text: -7% à -54% Santé, -4 à -10 points de solidité au pantalon
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_effondree_par_la_foret
+    name: Salle effondrée par la forêt
+    category: ken_le_survivant
+    actions:
+      - id: salle_effondree_par_la_foret__cramer_tout_ce_bois
+        name: Cramer tout ce bois
+        image: 12536062.gif
+        retro_id: 3099
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              hygiene: -62
+            text: +1 à +4 points de solidité à tout l'équipement mais -62% à -98% Hygiène
+            source: wiki
+          - give:
+              bouteille_d_huile: 1
+              marmite_en_fer: 2
+              marmite_en_tole: 1
+              mortier_pilon: 1
+            give_max:
+              mortier_pilon: 2
+            vitals:
+              hygiene: -20
+            text: 2 bouteilles d'alcool, 1 bouteille d'huile, 1 marmite en tôle, 2 marmites en fer, 1 ou 2 mortiers-pilons, 1 moût dans une marmite en tôle ou 1 sucre et 1 vêtement en cuir tanné mais -20% à -45% Hygiène et -1 à -5 points de solidité à tout l' équipement
+            source: wiki
+        source: wiki
+      - id: salle_effondree_par_la_foret__trancher_dans_le_tas
+        name: Trancher dans le tas
+        image: 54088059.gif
+        retro_id: 3100
+        retro_id_source: guess
+        consumes:
+          hache_de_bucheron: 1
+        outcomes:
+          - give:
+              bois: 134
+            give_max:
+              bois: 199
+            text: 134 à 199 bois
+            source: wiki
+          - give:
+              bois: 345
+            give_max:
+              bois: 472
+            vitals:
+              hygiene: -24
+            text: 345 à 472 bois mais -24% à -82% Hygiène
+            source: wiki
+          - vitals:
+              sante: -7
+            text: -7% à -12% Santé
+            source: wiki
+          - vitals:
+              hygiene: -60
+            text: -60% Hygiène
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_3_manettes
+    name: Salle des 3 manettes
+    category: ken_le_survivant
+    islands:
+      - inaho
+      - karaho
+      - melanah
+      - shaolan
+    actions:
+      - id: salle_des_3_manettes__tenter_une_combinaison_bas_bas_bas
+        name: 'Tenter une combinaison : Bas-Bas-Bas'
+        image: 3_manettes_1.gif
+        retro_id: 3101
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              sante: -10
+            text: -10% Santé
+            source: wiki
+        source: wiki
+      - id: salle_des_3_manettes__tenter_une_combinaison_bas_bas_haut
+        name: 'Tenter une combinaison : Bas-Bas-Haut'
+        image: 3_manettes_2.gif
+        retro_id: 3102
+        retro_id_source: guess
+        outcomes:
+          - give:
+              anti_angine_leger: 3
+            text: 3 anti-angine léger
+            source: wiki
+          - give:
+              baume_de_soins_moyen: 2
+            give_max:
+              baume_de_soins_moyen: 3
+            text: 2 ou 3 (?) baumes de soins moyens
+            source: wiki
+          - give:
+              anti_diarrhee_fort: 3
+            text: 3 anti-diarrhée fort
+            source: wiki
+          - vitals:
+              sante: -11
+            text: -11% ou -20% Santé et -3 ou -5 points de solidité à tout l'équipement
+            source: wiki
+          - vitals:
+              sante: -20
+            text: -11% ou -20% Santé et -3 ou -5 points de solidité à tout l'équipement
+            source: wiki
+        source: wiki
+      - id: salle_des_3_manettes__tenter_une_combinaison_bas_haut_bas
+        name: 'Tenter une combinaison : Bas-Haut-Bas'
+        image: 3_manettes_3.gif
+        retro_id: 3103
+        retro_id_source: guess
+        outcomes:
+          - give:
+              baton_d_explosif_leger: 4
+            text: 4 bâtons d'explosifs légers
+            source: wiki
+          - give:
+              beche: 4
+            text: 4 bêches
+            source: wiki
+          - give:
+              fer_de_hache: 4
+            text: 4 fers de hache
+            source: wiki
+          - give:
+              fer_de_pioche: 2
+            text: 2 fers de pioche
+            source: wiki
+          - give:
+              gros_aimant_rudimentaire: 4
+            text: 4 gros aimants rudimentaires
+            source: wiki
+          - give:
+              maillon_en_acier: 5
+            text: 5 maillons en acier
+            source: wiki
+          - give:
+              masque_a_charbon: 2
+            text: 2 masques à charbon
+            source: wiki
+          - give:
+              pelle_rudimentaire: 3
+            give_max:
+              pelle_rudimentaire: 5
+            text: 3 à 5 pelles rudimentaires
+            source: wiki
+          - give:
+              petit_fer_de_masse: 5
+            text: 5 petits fers de masse
+            source: wiki
+          - give:
+              pointe_en_fer: 5
+            text: 5 pointes en fer
+            source: wiki
+          - give:
+              pointe_en_os: 4
+            text: 4 pointes en os
+            source: wiki
+          - give:
+              tissu_de_polissage: 2
+            text: 2 tissus de polissage
+            source: wiki
+        source: wiki
+      - id: salle_des_3_manettes__tenter_une_combinaison_bas_haut_haut
+        name: 'Tenter une combinaison : Bas-Haut-Haut'
+        image: 3_manettes_4.gif
+        retro_id: 3104
+        retro_id_source: guess
+        outcomes:
+          - give:
+              cordelette: 2
+              fiole_d_anti_poison_leger: 1
+            text: 2 cordelettes et 1 fiole d'anti-poison léger
+            source: wiki
+          - give:
+              elastique: 3
+              fiole_d_anti_poison_leger: 1
+            give_max:
+              fiole_d_anti_poison_leger: 2
+            text: 3 élastiques et 1 ou 2 fioles d'anti-poison léger
+            source: wiki
+          - give:
+              fiole_d_anti_poison_leger: 3
+              glu: 1
+            text: 1 glu et 3 fioles d'anti-poison léger
+            source: wiki
+          - vitals:
+              sante: -10
+            text: -10% Santé et -29 feuilles
+            source: wiki
+          - vitals:
+              sante: -2
+            text: -2% Santé et -36 silexs
+            source: wiki
+        source: wiki
+      - id: salle_des_3_manettes__tenter_une_combinaison_haut_bas_bas
+        name: 'Tenter une combinaison : Haut-Bas-Bas'
+        image: 3_manettes_5.gif
+        retro_id: 3105
+        retro_id_source: guess
+        outcomes:
+          - give:
+              bois: 122
+            text: 122 bois
+            source: wiki
+          - give:
+              coquillage: 80
+            text: 80 coquillages
+            source: wiki
+          - give:
+              tole: 113
+            text: 113 tôle
+            source: wiki
+          - vitals:
+              sante: -2
+            text: -2% santé et -32 poissons
+            source: wiki
+          - vitals:
+              hygiene: -80
+            text: -80% Hygiène et une infection
+            source: wiki
+        source: wiki
+      - id: salle_des_3_manettes__tenter_une_combinaison_haut_bas_haut
+        name: 'Tenter une combinaison : Haut-Bas-Haut'
+        image: 3_manettes_6.gif
+        retro_id: 3106
+        retro_id_source: guess
+        outcomes:
+          - give:
+              millet: 106
+            text: 106 millets
+            source: wiki
+          - vitals:
+              sante: -25
+            text: -25% Santé et un venin
+            source: wiki
+        source: wiki
+      - id: salle_des_3_manettes__tenter_une_combinaison_haut_haut_bas
+        name: 'Tenter une combinaison : Haut-Haut-Bas'
+        image: 3_manettes_7.gif
+        retro_id: 3107
+        retro_id_source: guess
+        outcomes:
+          - give:
+              argile: 72
+            give_max:
+              argile: 108
+            text: 72 à 108 argiles
+            source: wiki
+          - give:
+              citrine: 60
+            give_max:
+              citrine: 114
+            text: 60 à 114 citrines
+            source: wiki
+          - give:
+              corindon: 56
+            give_max:
+              corindon: 113
+            text: 56 à 113 corindons
+            source: wiki
+          - give:
+              cuivre: 85
+            give_max:
+              cuivre: 140
+            text: 85 à 140 cuivres
+            source: wiki
+          - give:
+              fer: 55
+            give_max:
+              fer: 125
+            text: 55 à 125 fers
+            source: wiki
+          - give:
+              gres: 104
+            give_max:
+              gres: 110
+            text: 104 ou 110 grès
+            source: wiki
+          - give:
+              houille: 78
+            text: 78 houilles
+            source: wiki
+          - give:
+              lapis_lazuli: 81
+            give_max:
+              lapis_lazuli: 143
+            text: 81 à 143 lapis-lazuli
+            source: wiki
+          - give:
+              magnetite: 120
+            text: 120 magnétites
+            source: wiki
+          - give:
+              obsidienne: 93
+            give_max:
+              obsidienne: 128
+            text: 93 à 128 obsidiennes
+            source: wiki
+          - give:
+              opale: 91
+            give_max:
+              opale: 137
+            text: 91 ou 137 opales
+            source: wiki
+          - give:
+              ficelle: 1
+              pierre: 6
+              tissu: 5
+            give_max:
+              pierre: 13
+              tissu: 12
+            vitals:
+              sante: -25
+            disease: abces
+            text: 6 à 13 Pierre, 1 ficelle, 5 à 12 tissus mais -25% Santé et un abcès
+            source: wiki
+          - give:
+              quartz: 56
+            give_max:
+              quartz: 70
+            text: 56 ou 70 quartz
+            source: wiki
+          - give:
+              sable_a_vert: 68
+            give_max:
+              sable_a_vert: 91
+            text: 68 ou 91 sables à vert
+            source: wiki
+          - give:
+              zinc: 98
+            give_max:
+              zinc: 119
+            text: 98 ou 119 zinc
+            source: wiki
+          - vitals:
+              sante: -25
+            disease: abces
+            text: -25% Santé et un abcès
+            source: wiki
+        source: wiki
+      - id: salle_des_3_manettes__tenter_une_combinaison_haut_haut_haut
+        name: 'Tenter une combinaison : Haut-Haut-Haut'
+        image: 3_manettes_8.gif
+        retro_id: 3108
+        retro_id_source: guess
+        outcomes:
+          - give:
+              bois: 99
+              eucalyptus: 121
+              opale: 147
+              salpetre: 116
+            text: 116 salpêtres, 99 bois, 147 opales, 121 eucalyptus
+            source: wiki
+          - give:
+              argile: 68
+              fruits_et_legumes: 110
+              millet: 71
+              salpetre: 59
+            text: 59 salpêtres, 110 fruits et légumes, 68 argiles, 71 millets
+            source: wiki
+          - give:
+              gres: 99
+              pierre: 149
+              salpetre: 76
+              salsepareille: 101
+            text: 76 salpêtres, 149 Pierre, 99 grès, 101 salsepareilles
+            source: wiki
+          - give:
+              gres: 147
+              poisson: 102
+              salpetre: 135
+            text: 135 salpêtres, 102 poissons, 147 grès, 61 cynorhodons
+            source: wiki
+          - give:
+              millet: 76
+              poisson: 141
+              sable_a_vert: 89
+              salpetre: 146
+            text: 146 salpêtres, 141 poissons, 89 sables à vert, 76 millets
+            source: wiki
+          - give:
+              guimauve: 146
+              poisson: 64
+              sable_a_vert: 64
+              salpetre: 52
+            text: 52 salpêtres, 64 poissons, 64 sables à vert, 146 guimauves
+            source: wiki
+          - give:
+              poisson: 101
+              sable_a_vert: 141
+              salpetre: 86
+            text: 86 salpêtres, 101 poissons, 141 sables à vert, 74 sureaux noirs
+            source: wiki
+          - give:
+              joubarbe: 52
+              quartz: 63
+              salpetre: 75
+              tole: 93
+            text: 75 salpêtres, 93 tôles, 63 quartz, 52 joubarbes
+            source: wiki
+          - give:
+              bois: 146
+              corindon: 80
+            text: 147 soufres, 146 bois, 80 corindons, 114 cynorhodons
+            source: wiki
+          - give:
+              bois: 77
+              euphraise: 84
+              plomb: 64
+            text: 137 soufres, 77 bois, 64 plombs, 84 euphraises
+            source: wiki
+          - give:
+              coquillage: 110
+              gres: 99
+              houx: 106
+            text: 61 soufres, 110 coquillages, 99 grès, 106 houx
+            source: wiki
+          - give:
+              coquillage: 118
+              gres: 132
+              millet: 137
+            text: 116 soufres, 118 coquillages, 132 grès, 137 millets
+            source: wiki
+          - give:
+              feuille: 67
+              houx: 75
+              magnetite: 96
+            text: 100 soufres, 67 feuilles, 96 magnétites, 75 houx
+            source: wiki
+          - give:
+              myrte: 118
+              opale: 144
+            text: 53 soufres, 127 fruits, 144 opales, 118 myrtes
+            source: wiki
+          - give:
+              argile: 136
+              os: 149
+              scabieuse_succise: 105
+            text: 54 soufres, 149 os, 136 argiles, 105 scabieuses succises
+            source: wiki
+          - give:
+              coing: 126
+              corindon: 112
+              silex: 109
+            text: 143 soufres, 109 silex, 112 corindons, 126 coings
+            source: wiki
+          - give:
+              joubarbe: 86
+              magnetite: 118
+              silex: 88
+            text: 77 soufres, 88 silex, 118 magnétites, 86 joubarbes
+            source: wiki
+          - give:
+              citrine: 134
+              tole: 121
+            text: 132 soufres, 121 tôles, 134 citrines, 128 sureaux noirs
+            source: wiki
+          - give:
+              cuivre: 67
+              serpolet: 74
+              viande: 60
+            text: 98 soufres, 60 viandes, 67 cuivres, 74 serpolets
+            source: wiki
+          - vitals:
+              faim: -100
+              hygiene: -100
+              sante: -25
+              soif: -100
+            text: -100% Hygiène, -100% de soif, -100% Faim, -25% Santé et une bronchite
+            source: wiki
+          - text: rien du tout (sur shaolan le 13/03/2015)
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_laboratoire
+    name: Salle du laboratoire
+    category: ken_le_survivant
+    islands:
+      - shaolan
+    actions:
+      - id: salle_du_laboratoire__fouiller_le_laboratoire
+        name: Fouiller le laboratoire
+        image: Labo.gif
+        retro_id: 3109
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              faim: 15
+              soif: -40
+            text: +15% Faim mais -40% de soif
+            source: wiki
+          - give:
+              gros_aimant_rudimentaire: 1
+            vitals:
+              hygiene: -20
+            text: 1 gros aimant rudimentaire mais -20% Hygiène
+            source: wiki
+          - give:
+              hache_de_bucheron: 2
+            text: 2 haches de bûcheron
+            source: wiki
+          - give:
+              tube_en_acier: 2
+            text: 2 tubes en acier
+            source: wiki
+          - vitals:
+              hygiene: -50
+              sante: -80
+            text: -80% Santé et -50% Hygiène
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_statue_de_guerrier
+    name: Salle de la statue de guerrier
+    category: ken_le_survivant
+    islands:
+      - shaolan
+    actions:
+      - id: salle_de_la_statue_de_guerrier__combattre
+        name: Combattre
+        image: 85136204.gif
+        retro_id: 3110
+        retro_id_source: guess
+        outcomes:
+          - give:
+              bouclier_en_os: 1
+              fouet_en_os: 1
+            text: 1 fouet en os et 1 bouclier en os
+            source: wiki
+          - give:
+              bouclier_en_fer: 1
+              sabre_pirate: 1
+            text: 1 sabre pirate et 1 bouclier en fer
+            source: wiki
+          - vitals:
+              sante: -12
+            text: -12% à -50% Santé et -1 ou -4 points de solidité à tout l'équipement
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_yapa
+    name: Salle de Yapa
+    category: ken_le_survivant
+    islands:
+      - melanah
+    actions:
+      - id: salle_de_yapa__engager_la_conversation
+        name: Engager la conversation
+        image: 1871270.gif
+        retro_id: 3111
+        retro_id_source: guess
+        outcomes:
+          - give:
+              balai_brosse: 1
+              touillette_a_cafe: 1
+            text: 1 balai brosse et 1 touillette à café
+            source: wiki
+          - give:
+              poste_a_soudure: 1
+            text: 1 bouteille d'alcool et 1 poste à soudure
+            source: wiki
+          - give:
+              machette_a_bois: 1
+            text: 1 machette à bois et 1 petit appeau
+            source: wiki
+          - give:
+              balai_brosse: 1
+              marteau: 1
+            text: 1 Marteau et 1 Balai-brosse
+            source: wiki
+          - give:
+              bouteille_de_the_glace: 1
+              pansement: 1
+            text: 1 pansement et 1 bouteille de thé glacé
+            source: wiki
+          - give:
+              gobelet_a_cafe: 1
+              pansement: 1
+            text: 1 pansement et 1 gobelet à café
+            source: wiki
+          - give:
+              pansement: 1
+            text: 1 pansement et 1 petit appeau
+            source: wiki
+          - give:
+              balai_brosse: 1
+            text: 1 petit appeau et 1 Balai-brosse
+            source: wiki
+          - give:
+              sirop: 1
+            text: 1 sirop, mais -3 points de solidité sur tout l'équipement
+            source: wiki
+          - give:
+              vaccin: 1
+            text: 1 vaccin, mais -3 points de solidité sur tout l'équipement
+            source: wiki
+          - vitals:
+              hygiene: -25
+              sante: -25
+            text: -25 % Santé et -25 % Hygiène
+            source: wiki
+        source: wiki
+      - id: salle_de_yapa__essayer_de_contourner_l_individu_suspect
+        name: Essayer de contourner l'individu suspect
+        image: Yapa.gif
+        retro_id: 3112
+        retro_id_source: guess
+        outcomes:
+          - give:
+              hache_de_bucheron: 1
+            text: 1 hache de bûcheron
+            source: wiki
+          - give:
+              rateau_de_plage: 1
+            text: 1 râteau de plage
+            source: wiki
+          - vitals:
+              faim: -35
+              hygiene: -35
+              soif: -35
+            text: -35% Faim, -35% de soif et -35% Hygiène
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_long_couloir_en_pente
+    name: Salle du long couloir en pente
+    category: ken_le_survivant
+    islands:
+      - karaho
+    actions:
+      - id: salle_du_long_couloir_en_pente__courir
+        name: Courir !
+        image: 41985075.gif
+        retro_id: 3113
+        retro_id_source: guess
+        outcomes:
+          - give:
+              gobelet_a_cafe: 1
+            text: 1 gobelet à café
+            source: wiki
+          - give:
+              sable_a_vert: 150
+            vitals:
+              sante: -5
+              soif: -15
+            text: 150 sables à vert mais -15% de soif et -5% Santé
+            source: wiki
+          - give:
+              sirop: 1
+            text: 1 sirop
+            source: wiki
+          - vitals:
+              sante: -30
+            text: -10 points de solidité sur l'équipement et -30% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_sous_le_volcan_de_melanah
+    name: Salle sous le volcan de Melanah
+    category: ken_le_survivant
+    islands:
+      - melanah
+    actions:
+      - id: salle_sous_le_volcan_de_melanah__avancer_jusqu_au_bout_de_la_salle
+        name: Avancer jusqu'au bout de la salle
+        image: Avancer_jusqu'au_bout_de_la_salle_(-1_pioche).gif
+        retro_id: 3114
+        retro_id_source: guess
+        outcomes:
+          - give:
+              corindon: 80
+            give_max:
+              corindon: 120
+            text: 80 ou 120 corindons
+            source: wiki
+          - vitals:
+              hygiene: -50
+              soif: -50
+            text: 1 cristal de la tenue de l'élu mais -50% Hygiène et -50% de soif
+            source: wiki
+          - give:
+              cuivre: 98
+            give_max:
+              cuivre: 172
+            text: 98 ou 172 cuivres
+            source: wiki
+          - give:
+              fer: 135
+            text: 135 fers
+            source: wiki
+          - give:
+              obsidienne: 84
+            text: 84 obsidienne
+            source: wiki
+          - give:
+              pierre_d_affutage: 1
+            text: 1 Pierre d'affûtage
+            source: wiki
+          - give:
+              quartz: 150
+            text: 150 quartz
+            source: wiki
+          - give:
+              sirop: 1
+            text: 1 sirop
+            source: wiki
+          - vitals:
+              hygiene: -80
+              sante: -30
+              soif: -80
+            text: -30% Santé, -80% Hygiène, -80% de soif et -10 points de solidité à tout l'équipement
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_boule_suspendue
+    name: Salle de la boule suspendue
+    islands:
+      - karaho
+    actions:
+      - id: salle_de_la_boule_suspendue__donner_du_bois
+        name: Donner du bois
+        image: 22699837.gif
+        retro_id: 3115
+        retro_id_source: guess
+        consumes:
+          bois: 100
+        outcomes:
+          - give:
+              coutelas_en_os: 1
+            text: 1 coutelas en os
+            source: wiki
+          - give:
+              fiole_d_anti_poison_leger: 1
+            text: 1 fiole d'anti poison léger
+            source: wiki
+          - give:
+              hache_double_rudimentaire: 1
+            text: 1 hache double rudimentaire
+            source: wiki
+          - give:
+              lapis_lazuli: 10
+            text: 10 lapis-lazuli
+            source: wiki
+          - give:
+              sabre_de_rackham: 1
+            text: 1 sabre de Rackham
+            source: wiki
+          - vitals:
+              sante: -50
+            text: -50% Santé et -30 points de solidité à tout l'équipement
+            source: wiki
+        source: wiki
+      - id: salle_de_la_boule_suspendue__donner_des_coquillages
+        name: Donner des coquillages
+        image: 75362081.gif
+        retro_id: 3116
+        retro_id_source: guess
+        consumes:
+          coquillage: 100
+        outcomes:
+          - give:
+              cle_cruciforme: 1
+            text: 1 clé cruciforme
+            source: wiki
+          - vitals:
+              energie: -20
+              hygiene: -30
+              sante: -40
+            text: -40% Santé, -30% Hygiène et -20% d'énergie
+            source: wiki
+        source: wiki
+      - id: salle_de_la_boule_suspendue__donner_de_son_sang
+        name: Donner de son sang
+        image: 14486446.gif
+        retro_id: 3117
+        retro_id_source: guess
+        cost_vitals:
+          sante: -25
+        outcomes:
+          - vitals:
+              sante: -30
+            text: -30% Santé et -10 points de solidité au pantalon
+            source: wiki
+        source: wiki
+      - id: salle_de_la_boule_suspendue__attendre_et_regarder_ce_qu_il_se_passe
+        name: Attendre et regarder ce qu'il se passe
+        image: 30013160.gif
+        retro_id: 3118
+        retro_id_source: guess
+        outcomes:
+          - give:
+              beche: 1
+            text: 1 bêche
+            source: wiki
+          - give:
+              cristaux_luminescents: 4
+            text: 4 cristaux luminescents
+            source: wiki
+          - give:
+              fer_de_pioche: 1
+            text: 1 fer de pioche
+            source: wiki
+          - give:
+              fil_barbele: 1
+            text: 1 fil barbelé
+            source: wiki
+          - give:
+              foret: 1
+            text: 1 foret
+            source: wiki
+          - give:
+              kit_de_couture: 1
+            text: 1 kit de couture
+            source: wiki
+          - give:
+              lame_en_fer: 1
+            text: 1 lame en fer
+            source: wiki
+          - give:
+              lunettes_de_vision_prismatique: 1
+            text: 1 lunette de vision prismatique
+            source: wiki
+          - give:
+              maillon_en_acier: 1
+            text: 1 maillon en acier
+            source: wiki
+          - give:
+              poignee_en_bois: 1
+            text: 1 poignée en bois
+            source: wiki
+          - give:
+              pointe_en_fer: 1
+            text: 1 pointe en fer
+            source: wiki
+          - give:
+              tissu_de_polissage: 1
+            text: 1 tissu de polissage
+            source: wiki
+          - vitals:
+              sante: -20
+            text: -20% Santé
+            source: wiki
+        source: wiki
+      - id: salle_de_la_boule_suspendue__entrer_dans_la_petite_salle_sombre
+        name: Entrer dans la petite salle sombre
+        image: 79013605.gif
+        retro_id: 3119
+        retro_id_source: guess
+        outcomes:
+          - give:
+              cristaux_luminescents: 4
+            text: 4 cristaux luminescents
+            source: wiki
+          - give:
+              opale: 1
+            text: 1 opale et +10 points de solidité au pantalon
+            source: wiki
+          - vitals:
+              sante: -20
+            text: -20% Santé et -5 points de solidité au pantalon
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_sphere_enchainee
+    name: Salle de la sphère enchaînée
+    actions:
+      - id: salle_de_la_sphere_enchainee__enfoncer_la_sphere_enchainee
+        name: Enfoncer la sphère enchaînée
+        image: Sphere.gif
+        retro_id: 3120
+        retro_id_source: guess
+        outcomes:
+          - give:
+              citrine: 13
+            text: 10 cristaux bleus luminescents, 13 citrines
+            source: wiki
+          - give:
+              corindon: 13
+            give_max:
+              corindon: 24
+            text: 17 ou 18 cristaux bleus luminescents, 13 à 24 corindons
+            source: wiki
+          - give:
+              gres: 11
+            text: 11 cristaux bleus luminescents, 11 grès
+            source: wiki
+          - give:
+              houille: 20
+            give_max:
+              houille: 27
+            text: 9 à 12 cristaux bleus luminescents, 20 à 27 houilles
+            source: wiki
+          - give:
+              lapis_lazuli: 16
+            text: 22 cristaux bleus luminescents, 16 lapis-lazuli
+            source: wiki
+          - give:
+              obsidienne: 12
+            text: 21 cristaux bleus luminescents, 12 obsidiennes
+            source: wiki
+          - give:
+              opale: 21
+            text: 12 cristaux bleus luminescents, 21 opales
+            source: wiki
+          - give:
+              plomb: 22
+            text: 19 cristaux bleus luminescents, 22 plombs
+            source: wiki
+          - give:
+              quartz: 28
+            text: 18 cristaux bleus luminescents, 28 quartz
+            source: wiki
+          - give:
+              sable_a_vert: 16
+            give_max:
+              sable_a_vert: 25
+            text: 22 à 27 cristaux bleus luminescents, 16 à 25 sables à vert
+            source: wiki
+          - vitals:
+              sante: -20
+            text: -20% Santé et -5 points de solidité à tout l'équipement
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_du_dinosaure
+    name: Salle du dinosaure
+    islands:
+      - inaho
+    actions:
+      - id: salle_du_dinosaure__combattre_le_dinosaure
+        name: Combattre le dinosaure
+        image: Dinosaure.gif
+        retro_id: 3121
+        retro_id_source: guess
+        requires:
+          lanterne_eternelle: 1
+        outcomes:
+          - give:
+              cristaux_luminescents: 20
+              fleches_des_anciens: 20
+              os: 350
+              piece_de_cuir: 20
+              viande: 200
+            ap: 50
+            text: 200 viandes, 20 pièces de cuir, 350 os, 20 cristaux luminescents, 20 flèches des Anciens et 50 points d'aventure
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_derriere_la_porte_cachee_apres_le_dino_sauvage
+    name: Salle derrière la porte cachée, après le dino sauvage
+    actions:
+      - id: salle_derriere_la_porte_cachee_apres_le_dino_sauvage__donner_de_son_sang
+        name: Donner de son sang
+        image: Donner_son_sang.gif
+        retro_id: 3122
+        retro_id_source: guess
+        outcomes:
+          - give:
+              colle_d_os: 10
+            text: 10 colles d'os
+            source: wiki
+          - give:
+              cordelette: 2
+            text: 2 cordelettes
+            source: wiki
+          - give:
+              elastique: 2
+            text: 2 élastiques
+            source: wiki
+          - give:
+              ficelle: 2
+            text: 2 ficelles
+            source: wiki
+          - give:
+              fil_de_fer: 2
+            text: 2 fils de fer
+            source: wiki
+          - give:
+              glu: 2
+            text: 2 glus
+            source: wiki
+          - give:
+              fleches: 20
+            text: 20 flèches
+            source: wiki
+          - give:
+              fleches_des_anciens: 20
+            text: 20 flèches des anciens
+            source: wiki
+          - give:
+              fleches_doum_doum: 100
+            text: 100 flèches doum-doum
+            source: wiki
+          - give:
+              munitions_pour_pistolet_a_silex: 20
+            text: 20 munitions pour pistolet à silex
+            source: wiki
+          - give:
+              acier: 50
+            text: 50 aciers
+            source: wiki
+          - give:
+              amidon: 50
+            text: 50 amidons
+            source: wiki
+          - give:
+              brique: 50
+            text: 50 briques
+            source: wiki
+          - give:
+              charbon_de_bois: 50
+            text: 50 charbons de bois
+            source: wiki
+          - give:
+              cristaux_luminescents: 50
+            text: 50 cristaux luminescents
+            source: wiki
+          - give:
+              fourrure_d_ours_blanc: 20
+            text: 20 fourrures d'ours blancs
+            source: wiki
+          - give:
+              graines: 20
+            text: 20 graines
+            source: wiki
+          - give:
+              graisse_animale: 50
+            text: 50 graisses animales
+            source: wiki
+          - give:
+              insectes_gluants: 50
+            text: 50 insectes gluants
+            source: wiki
+          - give:
+              planches_de_bois: 20
+            text: 20 planches de bois
+            source: wiki
+          - give:
+              poudre_noire: 50
+            text: 50 poudres noires
+            source: wiki
+          - give:
+              tissu_epais: 20
+            text: 20 tissus épais
+            source: wiki
+          - give:
+              toile_impermeable: 20
+            text: 20 toiles imperméables
+            source: wiki
+          - give:
+              baton_d_explosif_leger: 20
+            text: 20 bâtons d'explosifs légers
+            source: wiki
+          - give:
+              beche: 20
+            text: 20 bêches
+            source: wiki
+          - give:
+              billes_de_plomb: 20
+            text: 20 billes de plomb
+            source: wiki
+          - give:
+              fer_de_hache: 20
+            text: 20 fers de haches
+            source: wiki
+          - give:
+              fer_de_pioche: 20
+            text: 20 fers de pioches
+            source: wiki
+          - give:
+              fil_barbele: 20
+            text: 20 fils barbelés
+            source: wiki
+          - give:
+              foret: 20
+            text: 20 forets
+            source: wiki
+          - give:
+              gros_aimant_rudimentaire: 20
+            text: 20 gros aimants rudimentaires
+            source: wiki
+          - give:
+              gros_fer_de_masse: 10
+            text: 10 gros fers de masse
+            source: wiki
+          - give:
+              lame_en_fer: 20
+            text: 20 lames en fer
+            source: wiki
+          - give:
+              lunettes_de_vision_prismatique: 20
+            text: 20 lunettes de vision prismatique
+            source: wiki
+          - give:
+              maillon_en_acier: 20
+            text: 20 maillons en acier
+            source: wiki
+          - give:
+              masque_a_charbon: 20
+            text: 20 masques à charbon
+            source: wiki
+          - give:
+              outils_de_poterie_en_os: 20
+            text: 20 outils de poterie en os
+            source: wiki
+          - give:
+              pelle_rudimentaire: 20
+            text: 20 pelles rudimentaires
+            source: wiki
+          - give:
+              petit_fer_de_masse: 10
+            text: 10 petits fers de masse
+            source: wiki
+          - give:
+              petit_moulin_a_eau_rudimentaire: 10
+            text: 10 petits moulins à eau rudimentaires
+            source: wiki
+          - give:
+              poignee_en_bois: 20
+            text: 20 poignées en bois
+            source: wiki
+          - give:
+              pointe_en_fer: 20
+            text: 20 pointes en fer
+            source: wiki
+          - give:
+              pointe_en_os: 20
+            text: 20 pointes en os
+            source: wiki
+          - give:
+              pointe_en_tole: 20
+            text: 20 pointes en tôle
+            source: wiki
+          - give:
+              tissu_de_polissage: 20
+            text: 20 tissus de polissage
+            source: wiki
+          - give:
+              arc_des_anciens: 1
+              cristaux_luminescents: 20
+              hache_de_ceremonie: 1
+            text: 20 cristaux luminescents, 1 arc des anciens, 1 épée des anciens et 1 hache de cérémonie
+            source: wiki
+          - give:
+              arc_des_anciens: 1
+              epee_de_ceremonie: 1
+              hache_de_ceremonie: 1
+            text: 1 épée de cérémonie, 1 hache de cérémonie et 1 arc des anciens
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_la_porte_bleue
+    name: Salle de la porte Bleue
+    gate: true
+    actions:
+      - id: salle_de_la_porte_bleue__placer_les_rubis
+        name: Placer les rubis
+        image: Porte_bleue.gif
+        retro_id: 3123
+        retro_id_source: guess
+        requires:
+          rubis: 2
+        outcomes:
+          - text: La porte s'ouvre.
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_derriere_la_porte_bleue_l_homme_en_noir
+    name: 'Salle derrière la porte bleue : l''homme en noir'
+    source: wiki
+  - id: salle_de_l_elu
+    name: Salle de l'élu
+    islands:
+      - inaho
+    actions:
+      - id: salle_de_l_elu__explorer_la_salle
+        name: Explorer la salle
+        image: Ocarina.gif
+        retro_id: 3124
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              hygiene: -100
+              sante: -10
+            text: -10% Santé et -100% Hygiène
+            source: wiki
+          - vitals:
+              hygiene: -50
+              sante: -20
+            disease: poison_leger
+            text: -20% Santé, -50% Hygiène et un poison léger
+            source: wiki
+          - vitals:
+              sante: -50
+            disease: poison_virulent
+            text: -50% Santé et un poison virulent
+            source: wiki
+        source: guess
+    source: wiki
+  - id: salle_de_l_armoire_aux_lions
+    name: Salle de l'armoire aux lions
+    actions:
+      - id: salle_de_l_armoire_aux_lions__fouiller_l_armoire
+        name: Fouiller l'armoire
+        image: Armoire_aux_Lions.gif
+        retro_id: 3125
+        retro_id_source: guess
+        energy: 15
+        outcomes:
+          - give:
+              acier: 18
+            give_max:
+              acier: 33
+            text: 18 à 33 aciers
+            source: wiki
+          - give:
+              agripaume: 18
+            give_max:
+              agripaume: 49
+            text: 18 à 49 agripaumes
+            source: wiki
+          - give:
+              amidon: 16
+            give_max:
+              amidon: 28
+            text: 16 à 28 amidons
+            source: wiki
+          - give:
+              argile: 35
+            text: 35 argiles
+            source: wiki
+          - give:
+              betoine: 30
+            text: 30 bétoines
+            source: wiki
+          - give:
+              bouteille_d_huile: 1
+            text: 1 bouteille d'huile
+            source: wiki
+          - give:
+              brique: 12
+            give_max:
+              brique: 28
+            text: 12 à 28 briques
+            source: wiki
+          - give:
+              casserole_en_tole: 1
+            text: 1 casserole en tôle
+            source: wiki
+          - give:
+              cerise: 19
+            give_max:
+              cerise: 27
+            text: 19 à 27 cerises
+            source: wiki
+          - give:
+              charbon_de_bois: 11
+            give_max:
+              charbon_de_bois: 36
+            text: 11 à 36 charbons de bois
+            source: wiki
+          - give:
+              citrine: 13
+            give_max:
+              citrine: 47
+            text: 13 à 47 citrines
+            source: wiki
+          - give:
+              corindon: 36
+            text: 36 corindons
+            source: wiki
+          - give:
+              cristaux_luminescents: 25
+            give_max:
+              cristaux_luminescents: 40
+            text: 25 à 40 cristaux luminescents
+            source: wiki
+          - give:
+              cuivre: 25
+            give_max:
+              cuivre: 44
+            text: 25 à 44 cuivres
+            source: wiki
+          - give:
+              cynorrhodon: 17
+            give_max:
+              cynorrhodon: 39
+            text: 17 à 39 cynorrhodons
+            source: wiki
+          - give:
+              eucalyptus: 12
+            give_max:
+              eucalyptus: 31
+            text: 12 à 31 eucalyptus
+            source: wiki
+          - give:
+              euphraise: 22
+            give_max:
+              euphraise: 42
+            text: 22 à 42 euphraises
+            source: wiki
+          - give:
+              fer: 18
+            text: 18 fers
+            source: wiki
+          - give:
+              fourrure_d_ours_blanc: 28
+            give_max:
+              fourrure_d_ours_blanc: 40
+            text: 28 à 40 fourrures d'ours blanc
+            source: wiki
+          - give:
+              graines: 31
+            give_max:
+              graines: 49
+            text: 31 à 49 graines
+            source: wiki
+          - give:
+              graisse_animale: 26
+            give_max:
+              graisse_animale: 45
+            text: 26 à 45 graisses animales
+            source: wiki
+          - give:
+              gres: 31
+            text: 31 grès
+            source: wiki
+          - give:
+              guimauve: 26
+            give_max:
+              guimauve: 49
+            text: 26 à 49 guimauves
+            source: wiki
+          - give:
+              houille: 11
+            give_max:
+              houille: 41
+            text: 11 à 41 houilles
+            source: wiki
+          - give:
+              houx: 21
+            give_max:
+              houx: 29
+            text: 21 à 29 houx
+            source: wiki
+          - give:
+              insectes_gluants: 30
+            give_max:
+              insectes_gluants: 37
+            text: 30 ou 37 insectes gluants
+            source: wiki
+          - give:
+              joubarbe: 19
+            give_max:
+              joubarbe: 44
+            text: 19 ou 44 joubarbes
+            source: wiki
+          - give:
+              laiteron: 13
+            give_max:
+              laiteron: 18
+            text: 13 à 18 laiterons
+            source: wiki
+          - give:
+              lapis_lazuli: 29
+            give_max:
+              lapis_lazuli: 32
+            text: 29 à 32 lapis-lazuli
+            source: wiki
+          - give:
+              magnetite: 10
+            give_max:
+              magnetite: 49
+            text: 10 à 49 magnétites
+            source: wiki
+          - give:
+              marmite_en_fer: 1
+            text: 1 marmite en fer
+            source: wiki
+          - give:
+              marmite_en_tole: 1
+            text: 1 marmite en tôle
+            source: wiki
+          - give:
+              marteau: 1
+            text: 1 Marteau
+            source: wiki
+          - give:
+              millepertuis: 12
+            give_max:
+              millepertuis: 47
+            text: 12 à 47 millepertuis
+            source: wiki
+          - give:
+              millet: 23
+            text: 23 millets
+            source: wiki
+          - give:
+              mortier_pilon: 1
+            text: 1 mortier-pilon
+            source: wiki
+          - give:
+              mout_dans_une_marmite_en_tole: 1
+            text: 1 moût dans une marmite en tôle
+            source: wiki
+          - give:
+              myrte: 11
+            give_max:
+              myrte: 18
+            text: 11 à 18 myrtes
+            source: wiki
+          - give:
+              noyer: 25
+            give_max:
+              noyer: 26
+            text: 25 à 26 noyers
+            source: wiki
+          - give:
+              obsidienne: 13
+            give_max:
+              obsidienne: 43
+            text: 13 à 43 obsidiennes
+            source: wiki
+          - give:
+              opale: 13
+            give_max:
+              opale: 46
+            text: 13 à 46 opales
+            source: wiki
+          - give:
+              piece_de_cuir: 41
+            text: 41 pièces de cuir
+            source: wiki
+          - give:
+              planches_de_bois: 16
+            give_max:
+              planches_de_bois: 40
+            text: 16 à 40 planches de bois
+            source: wiki
+          - give:
+              plaque_de_fer: 19
+            text: 19 plaques de fer
+            source: wiki
+          - give:
+              plaque_de_tole: 15
+            give_max:
+              plaque_de_tole: 22
+            text: 15 à 22 plaques de tôle
+            source: wiki
+          - give:
+              plomb: 28
+            give_max:
+              plomb: 32
+            text: 28 à 32 plombs
+            source: wiki
+          - give:
+              poudre_noire: 23
+            give_max:
+              poudre_noire: 40
+            text: 23 à 40 poudres noires
+            source: wiki
+          - give:
+              quartz: 37
+            text: 37 quartz
+            source: wiki
+          - give:
+              quintefeuille: 38
+            give_max:
+              quintefeuille: 46
+            text: 38 à 46 quintefeuilles
+            source: wiki
+          - give:
+              rape_a_legumes: 1
+            text: 1 râpe à légumes
+            source: wiki
+          - give:
+              sable_a_vert: 29
+            give_max:
+              sable_a_vert: 42
+            text: 29 à 42 sables à vert
+            source: wiki
+          - give:
+              salsepareille: 17
+            text: 17 salsepareilles
+            source: wiki
+          - give:
+              saponaire: 12
+            give_max:
+              saponaire: 43
+            text: 12 à 43 saponaires
+            source: wiki
+          - give:
+              scabieuse_succise: 19
+            text: 19 scabieuses succises
+            source: wiki
+          - give:
+              serpolet: 16
+            give_max:
+              serpolet: 47
+            text: 16 à 47 serpolets
+            source: wiki
+          - give:
+              sucre: 1
+            text: 1 sucre
+            source: wiki
+          - give:
+              tamis: 1
+            text: 1 tamis
+            source: wiki
+          - give:
+              tissu_epais: 24
+            give_max:
+              tissu_epais: 35
+            text: 24 à 35 tissus épais
+            source: wiki
+          - give:
+              toile_impermeable: 10
+            give_max:
+              toile_impermeable: 24
+            text: 10 à 24 toiles imperméables
+            source: wiki
+          - give:
+              zinc: 26
+            give_max:
+              zinc: 44
+            text: 26 à 44 zincs
+            source: wiki
+          - text: rien
+            source: wiki
+          - vitals:
+              sante: -50
+            text: -50% Santé
+            source: wiki
+        source: wiki
+      - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_autre_livre_rouge_livre_d_armes
+        name: Mettre la main sur un autre livre rouge (livre d'armes)
+        retro_id: 3126
+        retro_id_source: guess
+        energy: 15
+        outcomes:
+          - vitals:
+              sante: -50
+            text: -50% Santé à cause d'une flèche dans le dos (12/03/2015)
+            source: wiki
+        source: wiki
+      - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_gros_livre_gris_livre_de_metallurgie
+        name: Mettre la main sur un gros livre gris (livre de métallurgie)
+        image: Gris.gif
+        retro_id: 3127
+        retro_id_source: guess
+        energy: 15
+        outcomes:
+          - vitals:
+              faim: -40
+              hygiene: -40
+              sante: -40
+              soif: -40
+            text: -40% Santé, -40% Faim, -40% de soif et -40% Hygiène
+            source: wiki
+          - vitals:
+              sante: -50
+            text: -50% Santé
+            source: wiki
+        source: wiki
+      - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_gros_livre_blanc_livre_de_survie
+        name: Mettre la main sur un gros livre blanc (livre de survie)
+        image: Blanc.gif
+        retro_id: 3128
+        retro_id_source: guess
+        energy: 15
+        outcomes:
+          - vitals:
+              sante: -50
+            text: -50% Santé
+            source: wiki
+        source: wiki
+      - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_livre_jaune
+        name: Mettre la main sur un livre jaune
+        image: 71133253.gif
+        retro_id: 3129
+        retro_id_source: guess
+        energy: 15
+        outcomes:
+          - vitals:
+              sante: -50
+            text: -50% Santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_des
+    name: Salle des dés
+    islands:
+      - karaho
+    actions:
+      - id: salle_des_des__miser_veste_et_pantalon_en_cuir
+        name: Miser veste et pantalon en cuir
+        image: Miser_veste_et_pantalon_de_cuir.gif
+        retro_id: 3130
+        retro_id_source: guess
+        consumes:
+          pantalon_en_cuir: 1
+        outcomes:
+          - text: Rien
+            source: wiki
+        source: wiki
+      - id: salle_des_des__miser_des_frondes
+        name: Miser des frondes
+        image: Miser_des_frondes.gif
+        retro_id: 3131
+        retro_id_source: guess
+        consumes:
+          fronde: 10
+        outcomes:
+          - text: Rien
+            source: wiki
+          - give:
+              arc_de_chasse: 1
+              fleches: 50
+            text: 1 arc de chasse et 50 flèches
+            source: wiki
+          - give:
+              veste_en_cuir: 1
+            text: 1 pantalon et 1 veste en cuir
+            source: wiki
+          - give:
+              fil_barbele: 5
+            text: 5 fils barbelés
+            source: wiki
+          - give:
+              anti_rhume_leger: 3
+            text: 3 anti-rhume léger ou fort
+            source: wiki
+        source: wiki
+      - id: salle_des_des__miser_des_fleches
+        name: Miser des flèches
+        image: Miser_des_fleches.gif
+        retro_id: 3132
+        retro_id_source: guess
+        consumes:
+          fleches: 100
+        outcomes:
+          - text: Rien
+            source: wiki
+          - give:
+              pointe_en_tole: 5
+            text: 5 pointes en tôle
+            source: wiki
+          - give:
+              machette_epaisse: 2
+            text: 2 machettes épaisses
+            source: wiki
+          - give:
+              colle_d_os: 10
+              elastique: 10
+            text: 10 élastiques et 10 colles d'os
+            source: wiki
+          - give:
+              sac_de_plantes: 5
+            text: 5 sacs de plantes
+            source: wiki
+          - give:
+              munitions_pour_pistolet_a_silex: 200
+            text: 200 munitions pour pistolet à silex
+            source: wiki
+        source: wiki
+      - id: salle_des_des__miser_de_la_viande
+        name: Miser de la viande
+        image: Miser_de_la_viande.gif
+        retro_id: 3133
+        retro_id_source: guess
+        consumes:
+          viande: 100
+        outcomes:
+          - text: Rien
+            source: wiki
+          - give:
+              fronde: 1
+            text: 1 fronde
+            source: wiki
+          - give:
+              veste_en_tissu: 1
+            text: 1 pantalon et 1 veste en tissu
+            source: wiki
+          - give:
+              lance_de_peche: 2
+            text: 2 lances de pêche
+            source: wiki
+          - give:
+              piege_a_loup: 2
+            text: 2 pièges à loup
+            source: wiki
+          - give:
+              casserole_en_tole: 3
+            text: 3 casseroles en tôle
+            source: wiki
+        source: wiki
+      - id: salle_des_des__miser_des_boite_d_allumettes
+        name: Miser des Boîte d'allumettes
+        image: Miser_des_boites_d'allumettes.gif
+        retro_id: 3134
+        retro_id_source: guess
+        outcomes:
+          - text: Rien
+            source: wiki
+          - give:
+              lame_en_fer: 1
+            text: 1 lame en fer, 1 maillon en acier, 1 fer de hache ou 2 marmites en fer
+            source: wiki
+          - give:
+              maillon_en_acier: 1
+            text: 1 lame en fer, 1 maillon en acier, 1 fer de hache ou 2 marmites en fer
+            source: wiki
+          - give:
+              fer_de_hache: 1
+            text: 1 lame en fer, 1 maillon en acier, 1 fer de hache ou 2 marmites en fer
+            source: wiki
+          - give:
+              marmite_en_fer: 2
+            text: 1 lame en fer, 1 maillon en acier, 1 fer de hache ou 2 marmites en fer
+            source: wiki
+          - give:
+              bouteille_d_huile: 2
+              marmite_en_tole: 2
+              mortier_pilon: 2
+              mout_dans_une_marmite_en_tole: 2
+            text: 2 bouteilles d'huile, 2 mortiers-pilons, 2 marmites en tôle, 2 moûts dans une marmite en tôle
+            source: wiki
+          - give:
+              ficelle: 2
+              fil_de_fer: 2
+            text: 2 fils de fer, 2 ficelles
+            source: wiki
+          - give:
+              graines: 5
+            text: 5 graines
+            source: wiki
+        source: wiki
+      - id: salle_des_des__miser_des_bouteilles_de_the_glace
+        name: Miser des bouteilles de thé glacé
+        image: Miser_des_bouteilles_de_thé_glacé.gif
+        retro_id: 3135
+        retro_id_source: guess
+        consumes:
+          bouteille_de_the_glace: 20
+        outcomes:
+          - text: Rien
+            source: wiki
+          - give:
+              hache_rudimentaire: 1
+            text: 1 hache rudimentaire
+            source: wiki
+          - give:
+              petit_filet_de_peche: 1
+            text: 1 petit filet de pêche
+            source: wiki
+          - give:
+              fosse_a_ours: 1
+            text: 1 fosse à ours
+            source: wiki
+          - give:
+              sachet_de_the: 2
+            text: 2 sachets de thé
+            source: wiki
+        source: wiki
+      - id: salle_des_des__miser_des_pierres
+        name: Miser des pierres
+        image: Miser_des_pierres.gif
+        retro_id: 3136
+        retro_id_source: guess
+        consumes:
+          pierre: 500
+        outcomes:
+          - text: Rien
+            source: wiki
+          - give:
+              masse: 2
+            text: 2 masses
+            source: wiki
+          - give:
+              poste_a_soudure: 1
+            text: 1 poste à soudure
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_l_alcove
+    name: Salle de l'alcôve
+    islands:
+      - karaho
+    actions:
+      - id: salle_de_l_alcove__degager_l_alcove
+        name: Dégager l'alcôve
+        image: Alcôve.gif
+        retro_id: 3137
+        retro_id_source: guess
+        consumes:
+          casse_noisette: 1
+        outcomes:
+          - give:
+              tamis: 1
+            text: 1 Boîte d'asticots, 1 casserole ou 1 tamis
+            source: wiki
+          - give:
+              ficelle: 1
+            text: 1 bouteille d'alcool, 1 ficelle
+            source: wiki
+          - give:
+              colle_d_os: 1
+            text: 1 bidon d'essence, 1 colle d'os ou 1 ficelle
+            source: wiki
+          - give:
+              ficelle: 1
+            text: 1 bidon d'essence, 1 colle d'os ou 1 ficelle
+            source: wiki
+          - give:
+              casse_noisette: 1
+              marmite_en_tole: 1
+            text: 1 Casse-noisette, 1 marmite en tôle
+            source: wiki
+          - give:
+              lingette_parfumee: 1
+              mout_dans_une_marmite_en_tole: 1
+            text: 1 Lingette parfumée, 1 moût dans une marmite en tôle
+            source: wiki
+          - give:
+              lingette_parfumee: 1
+              rape_a_legumes: 1
+            text: 1 Lingette parfumée, 1 râpe à légumes
+            source: wiki
+          - give:
+              marmite_en_tole: 1
+              marteau: 1
+            text: 1 Marteau, 1 marmite en tôle
+            source: wiki
+          - give:
+              opinel_de_roger: 1
+            text: 1 opinel de Roger
+            source: wiki
+          - give:
+              cordelette: 1
+              pansement: 1
+            text: 1 pansement, 1 cordelette
+            source: wiki
+          - give:
+              cordelette: 1
+            text: 1 petit appeau, 1 cordelette
+            source: wiki
+          - give:
+              colle_d_os: 1
+              poste_a_soudure: 1
+            text: 1 poste à soudure, 1 colle d'os
+            source: wiki
+          - give:
+              ficelle: 1
+              savon_de_marseille: 1
+            text: 1 savon de Marseille, 1 ficelle
+            source: wiki
+          - give:
+              touillette_a_cafe: 1
+            text: 1 touillette à café, 1 cordelette ou 1 élastique
+            source: wiki
+          - give:
+              cordelette: 1
+            text: 1 touillette à café, 1 cordelette ou 1 élastique
+            source: wiki
+          - give:
+              elastique: 1
+            text: 1 touillette à café, 1 cordelette ou 1 élastique
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_aux_bougies_lilas
+    name: Salle aux bougies lilas
+    islands:
+      - shaolan
+    actions:
+      - id: salle_aux_bougies_lilas__faire_un_peu_d_aromatherapie
+        name: Faire un peu d'aromathérapie
+        image: Bougies.gif
+        retro_id: 3138
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              energie: 10
+            text: +10% d'énergie
+            source: wiki
+          - give:
+              miche_de_pain_dans_son_torchon: 1
+            text: 1 miche de pain dans son torchon (objet de quête)
+            source: wiki
+          - vitals:
+              hygiene: -100
+            text: -100% Hygiène
+            source: wiki
+          - vitals:
+              soif: -100
+            text: -100% de soif
+            source: wiki
+          - vitals:
+              faim: -100
+            text: -100% Faim
+            source: wiki
+        source: wiki
+      - id: salle_aux_bougies_lilas__faire_une_sieste
+        name: Faire une sieste
+        image: Lit.gif
+        retro_id: 3139
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              energie: 10
+              hygiene: -80
+            text: +10% d'énergie mais -80% Hygiène
+            source: wiki
+          - give:
+              argile: 5
+              fleches: 8
+            text: 8 flèches et 5 argiles
+            source: wiki
+          - give:
+              corindon: 13
+              fleches: 17
+            give_max:
+              corindon: 15
+              fleches: 18
+            text: 17 ou 18 flèches et 13 à 15 corindons
+            source: wiki
+          - give:
+              cuivre: 5
+              fleches: 15
+            give_max:
+              cuivre: 14
+              fleches: 18
+            text: 15 à 18 flèches et 5 à 14 cuivres
+            source: wiki
+          - give:
+              fleches: 15
+              houille: 10
+            text: 15 flèches et 10 houilles
+            source: wiki
+          - give:
+              fleches: 5
+              lapis_lazuli: 14
+            text: 5 flèches et 14 lapis-lazuli
+            source: wiki
+          - give:
+              fleches: 15
+              obsidienne: 13
+            text: 15 flèches et 13 obsidiennes
+            source: wiki
+          - give:
+              fleches: 19
+              opale: 6
+            text: 19 flèches et 6 opales
+            source: wiki
+          - give:
+              fleches: 13
+              plomb: 18
+            text: 13 flèches et 18 plombs
+            source: wiki
+          - give:
+              fleches: 13
+              sable_a_vert: 12
+            text: 13 flèches et 12 sables à vert
+            source: wiki
+          - give:
+              fleches: 9
+              zinc: 10
+            give_max:
+              fleches: 17
+              zinc: 11
+            text: 9 à 17 flèches et 10 ou 11 zincs
+            source: wiki
+          - give:
+              corindon: 7
+            text: 15 flèches de cupidon et 7 corindons
+            source: wiki
+          - give:
+              fer: 6
+            text: 15 flèches de cupidon et 6 fers
+            source: wiki
+          - give:
+              lapis_lazuli: 19
+            text: 11 flèches de cupidon et 19 lapis-lazuli
+            source: wiki
+          - give:
+              magnetite: 17
+            text: 13 flèches de cupidon et 17 magnétites
+            source: wiki
+          - give:
+              obsidienne: 10
+            text: 6 flèches de cupidon et 10 obsidiennes
+            source: wiki
+          - give:
+              opale: 7
+            text: 16 flèches de cupidon et 7 opales
+            source: wiki
+          - give:
+              plomb: 17
+            give_max:
+              plomb: 18
+            text: 12 flèches de cupidon et 17 ou 18 plombs
+            source: wiki
+          - give:
+              citrine: 13
+              fleches_des_anciens: 8
+            text: 8 flèches des anciens et 13 citrines
+            source: wiki
+          - give:
+              fer: 6
+              fleches_des_anciens: 8
+            give_max:
+              fer: 18
+              fleches_des_anciens: 10
+            text: 8 à 10 flèches des anciens et 6 à 18 fers
+            source: wiki
+          - give:
+              fleches_des_anciens: 7
+              gres: 6
+            give_max:
+              fleches_des_anciens: 19
+              gres: 17
+            text: 7 à 19 flèches des anciens et 6 à 17 grès
+            source: wiki
+          - give:
+              fleches_des_anciens: 11
+              houille: 11
+            text: 11 flèches des anciens et 11 houilles
+            source: wiki
+          - give:
+              fleches_des_anciens: 6
+              lapis_lazuli: 11
+            give_max:
+              fleches_des_anciens: 19
+              lapis_lazuli: 16
+            text: 6 à 19 flèches des anciens et 11 à 16 lapis-lazuli
+            source: wiki
+          - give:
+              fleches_des_anciens: 13
+              magnetite: 5
+            text: 13 flèches des anciens et 5 magnétites
+            source: wiki
+          - give:
+              fleches_des_anciens: 5
+              obsidienne: 15
+            give_max:
+              fleches_des_anciens: 19
+            text: 5 à 19 flèches des anciens et 15 obsidiennes
+            source: wiki
+          - give:
+              fleches_des_anciens: 11
+              opale: 6
+            text: 11 flèches des anciens et 6 opales
+            source: wiki
+          - give:
+              citrine: 6
+              fleches_doum_doum: 18
+            text: 18 flèches doum-doum et 6 citrines
+            source: wiki
+          - give:
+              cuivre: 5
+              fleches_doum_doum: 12
+            give_max:
+              cuivre: 16
+              fleches_doum_doum: 13
+            text: 12 ou 13 flèches doum-doum et 5 ou 16 cuivres
+            source: wiki
+          - give:
+              fleches_doum_doum: 7
+              gres: 11
+            text: 7 flèches doum-doum et 11 grès
+            source: wiki
+          - give:
+              fleches_doum_doum: 11
+              lapis_lazuli: 12
+            text: 11 flèches doum-doum et 12 lapis-lazuli
+            source: wiki
+          - give:
+              fleches_doum_doum: 9
+              magnetite: 13
+            text: 9 flèches doum-doum et 13 magnétites
+            source: wiki
+          - give:
+              fleches_doum_doum: 8
+              obsidienne: 19
+            text: 8 flèches doum-doum et 19 obsidiennes
+            source: wiki
+          - give:
+              fleches_doum_doum: 15
+              opale: 18
+            text: 15 flèches doum-doum et 18 opales
+            source: wiki
+          - give:
+              fleches_doum_doum: 9
+              sable_a_vert: 8
+            text: 9 flèches doum-doum et 8 sables à vert
+            source: wiki
+          - give:
+              fleches_doum_doum: 17
+              zinc: 5
+            text: 17 flèches doum-doum et 5 zincs
+            source: wiki
+          - give:
+              argile: 12
+              munitions_pour_pistolet_a_silex: 11
+            text: 11 munitions pour pistolet à silex et 12 argiles
+            source: wiki
+          - give:
+              corindon: 5
+              munitions_pour_pistolet_a_silex: 9
+            give_max:
+              corindon: 17
+              munitions_pour_pistolet_a_silex: 17
+            text: 9 à 17 munitions pour pistolet à silex et 5 à 17 corindons
+            source: wiki
+          - give:
+              citrine: 11
+              munitions_pour_pistolet_a_silex: 16
+            give_max:
+              citrine: 15
+              munitions_pour_pistolet_a_silex: 17
+            text: 16 ou 17 munitions pour pistolet à silex et 11 à 15 citrines
+            source: wiki
+          - give:
+              fer: 8
+              munitions_pour_pistolet_a_silex: 15
+            give_max:
+              fer: 16
+              munitions_pour_pistolet_a_silex: 16
+            text: 15 ou 16 munitions pour pistolet à silex et 8 à 16 fers
+            source: wiki
+          - give:
+              gres: 17
+              munitions_pour_pistolet_a_silex: 15
+            text: 15 munitions pour pistolet à silex et 17 grès
+            source: wiki
+          - give:
+              houille: 7
+              munitions_pour_pistolet_a_silex: 12
+            text: 12 munitions pour pistolet à silex et 7 houilles
+            source: wiki
+          - give:
+              lapis_lazuli: 8
+              munitions_pour_pistolet_a_silex: 10
+            text: 10 munitions pour pistolet à silex et 8 lapis-lazuli
+            source: wiki
+          - give:
+              magnetite: 14
+              munitions_pour_pistolet_a_silex: 6
+            text: 6 munitions pour pistolet à silex et 14 magnétites
+            source: wiki
+          - give:
+              munitions_pour_pistolet_a_silex: 11
+              sable_a_vert: 6
+            text: 11 munitions pour pistolet à silex et 6 sables à vert
+            source: wiki
+          - vitals:
+              hygiene: -80
+            text: -80% Hygiène
+            source: wiki
+          - disease: infection
+            text: 1 infection
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_de_roger_et_ginette
+    name: Salle de Roger et Ginette
+    islands:
+      - melanah
+    actions:
+      - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_a_la_fois_la_miche_de_pain_le_saucisson_et_l_opinel
+        name: (Action proposée si on possède à la fois la miche de pain, le saucisson et l'opinel)
+        retro_id: 3140
+        retro_id_source: guess
+        outcomes:
+          - give:
+              argile: 13
+              billes_de_plomb: 10
+              bouteille_d_huile: 1
+            give_max:
+              argile: 42
+              billes_de_plomb: 49
+              bouteille_d_huile: 3
+            vitals:
+              faim: 30
+            ap: 87
+            text: 1 à 3 bouteilles d'huile, 2 à 4 bouteilles d'alcool, 13 à 42 argiles, 16 à 33 houillse, 10 à 49 billes de plomb, 87 à 208 points d'aventure et +30% Faim
+            source: wiki
+          - give:
+              miche_de_pain_dans_son_torchon: 1
+              opinel_de_roger: 1
+            vitals:
+              faim: 9
+              soif: -10
+            text: +9% Faim mais vous perdez le saucisson Justin Boudou, la miche de pain dans son torchon, l'opinel de Roger et -10% de soif
+            source: wiki
+        source: wiki
+      - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_la_miche_de_pain
+        name: (Action proposée si on possède la miche de pain)
+        retro_id: 3141
+        retro_id_source: guess
+        outcomes:
+          - give:
+              cuivre: 14
+              fer: 28
+              gres: 13
+            ap: 24
+            text: 28 fers, 13 grès, 14 cuivres et 24 points d'aventure
+            source: wiki
+          - vitals:
+              sante: -58
+            text: Vous perdez la miche de pain dans son torchon, -58% Santé, -3 points de solidité à tout l'équipement
+            source: wiki
+        source: wiki
+      - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_le_saucisson
+        name: (Action proposée si on possède le saucisson)
+        retro_id: 3142
+        retro_id_source: guess
+        outcomes:
+          - give:
+              corindon: 9
+              magnetite: 21
+              obsidienne: 11
+            ap: 69
+            text: 21 magnétites, 11 obsidiennes, 9 corindons et 69 points d'aventure
+            source: wiki
+          - vitals:
+              hygiene: -50
+              sante: -13
+            text: Vous perdez le saucisson Justin Boudou, -50% Hygiène et -13% Santé
+            source: wiki
+        source: wiki
+      - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_l_opinel
+        name: (Action proposée si on possède l'opinel)
+        retro_id: 3143
+        retro_id_source: guess
+        outcomes:
+          - give:
+              acier: 8
+              baril_de_vin: 2
+              fleches_doum_doum: 13
+            ap: 28
+            text: 8 aciers, 2 barils de vin, 13 flèches doum-doum et 28 points d'aventure
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_graines
+    name: Salle des graines
+    islands:
+      - melanah
+    actions:
+      - id: salle_des_graines__jeter_2_graines_de_guarana_dans_une_flaque_de_boue_bleue
+        name: Jeter 2 graines de guarana dans une flaque de boue bleue
+        image: Jeter_2_graines_de_guarana_dans_une_flaque_de_boue_bleue.gif
+        retro_id: 3144
+        retro_id_source: guess
+        consumes:
+          graines_de_guarana: 2
+        outcomes:
+          - give:
+              graines_de_guarana: 1
+            give_max:
+              graines_de_guarana: 2
+            text: 1 ou 2 graines de guarana
+            source: wiki
+        source: wiki
+      - id: salle_des_graines__jeter_2_graines_de_guarana_dans_une_flaque_de_boue_rouge
+        name: Jeter 2 graines de guarana dans une flaque de boue rouge
+        image: Jeter_2_graines_de_guarana_dans_une_flaque_de_boue_rouge.gif
+        retro_id: 3145
+        retro_id_source: guess
+        consumes:
+          graines_de_guarana: 2
+        outcomes:
+          - give:
+              arc_des_anciens: 1
+            text: 1 arc des anciens
+            source: wiki
+          - give:
+              fouet_en_ivoire: 1
+            text: 1 fouet en ivoire
+            source: wiki
+        source: wiki
+      - id: salle_des_graines__jeter_3_graines_de_guarana_dans_une_flaque_de_boue_jaune
+        name: Jeter 3 graines de guarana dans une flaque de boue jaune
+        image: Jeter_3_graines_de_guarana_dans_une_flaque_de_boue_jaune.gif
+        retro_id: 3146
+        retro_id_source: guess
+        consumes:
+          graines_de_guarana: 3
+        outcomes:
+          - ap: 12
+            text: +50% à toutes les caractéristiques, durée de maladie divisée par 2, 12 points d'aventure
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: salle_des_papillons_1
+    name: Salle des papillons (1)
+    source: wiki
+  - id: salle_des_papillons_2
+    name: Salle des papillons (2)
+    gate: true
+    source: wiki

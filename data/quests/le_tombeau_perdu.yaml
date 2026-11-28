@@ -1,0 +1,73 @@
+id: le_tombeau_perdu
+name: Le tombeau perdu
+page: Le tombeau perdu
+once: true
+requires:
+  - le_chemin_du_pirate
+steps:
+  - id: tube_en_bois
+    where:
+      island: shaolan
+      cell: G7
+    action:
+      name: Récupérer le tube en bois dans l'arbre creux
+      retro_id: 4020
+      retro_id_source: guess
+    gives:
+      parchemin_verdatre_de_brigand: 1
+    source: wiki
+  - id: lieu_cache
+    where:
+      island: namoha
+      cell: A9
+    action:
+      name: Chercher un lieu caché dans le bateau
+      retro_id: 4021
+      retro_id_source: guess
+    source: wiki
+  - id: panneau_secret
+    where:
+      island: namoha
+      cell: A9
+    action:
+      name: Ouvrir le panneau secret
+      retro_id: 4022
+      retro_id_source: guess
+    consumes:
+      marteau_pointe: 1
+    energy: 30
+    gives:
+      panneau_en_bois_grave: 1
+    source: wiki
+  - id: barrage
+    where:
+      island: shaolan
+      cell: B7
+    action:
+      name: Faire un barrage
+      retro_id: 4023
+      retro_id_source: guess
+    consumes:
+      algues_gluantes: 2000
+      argile: 2000
+      pierre: 2000
+    energy: 30
+    source: wiki
+  - id: tombeau
+    where:
+      island: shaolan
+      cell: B7
+    action:
+      name: Entrer dans le tombeau perdu
+      retro_id: 4024
+      retro_id_source: guess
+    needs:
+      panneau_en_bois_grave: 1
+    gives:
+      piece_d_or: 1
+    ap: 1220
+    vitals:
+      sante: 100
+    text: Vous voici devant le tombeau de Rackham, le pirate à la barbe pourpre.
+    source: wiki
+source: wiki

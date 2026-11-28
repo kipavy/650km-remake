@@ -415,7 +415,36 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
 
 ## Plan 4b — ruines et quêtes
 
-_(Section réservée au plan 4b.)_
+### Plans et salles des ruines (Task 4)
+
+- **Plans** (`wiki`) : les 5 plans (`internal/extract/ruins/<île>.txt`) sont relevés dans le dessin vectoriel des PDF du wiki (`Plan_des_ruines_*.pdf`, même dessin que les PNG, « coordonnées exactes du flux XML ») : cases, catégories, salles invariables et sorties G/C/D (position de la flèche sur le bord haut de la case). Contrôle croisé : tous les chemins des pages `Ruines de <Île>.wiki` mènent à la salle annoncée (`TestRuinPathsMatchWiki`), sauf ceux qu'Inaho marque « n'est plus valable ».
+- **Raccourcis** : les cases grises (Shaolan F1, F7, G6, G9, H5…) se traversent sans compter de déplacement : les chemins du wiki ne les comptent pas.
+- **Karaho F3** (salle des dés) : seule case sans étiquette, déduite comme la seule coordonnée absente des 81 (`wiki`, déduction). **Inaho** : un raccourci sans coordonnée (« ?? ») est noté comme une sortie directe.
+- **Salles** (`wiki`) : extraites de `Salles des ruines.wiki` (actions, icônes, coûts, issues). Les issues qui nomment un objet absent de notre contenu (pierre d'affûtage, bouteille d'alcool, livres de l'armoire…), l'usure de l'équipement, la destruction d'une arme ou les objets « quelconques » ne sont pas modélisés : ils sont ignorés et listés dans `extract-log.md`. Une action dont aucune issue n'est lisible n'est pas reprise.
+- **Probabilités des issues** (`guess`) : uniformes ; le champ `weight` d'une issue permet de les régler. Le nom d'action « Explorer la salle » (`guess`) est donné aux salles dont le wiki ne nomme pas l'action.
+- **Salles invariables sans action** : l'homme en noir (catalogue d'échanges non modélisé) et les salles des papillons (quête temporaire, hors périmètre). La porte bleue (`wiki`) demande les deux rubis et ouvre alors les sorties de sa case ; sans eux, la case est un cul-de-sac.
+- **Temple des devs** (Namoha) : reporté, son plan (`Plan_du_temple_des_dévotions_complet.jpg`) n'a pas de coordonnées.
+- `retro_id` des actions de salle : `guess`, de 3000 à 3999, dans l'ordre de la page du wiki.
+
+### Moteur des ruines (Task 5)
+
+- **Ouverture** : chaque dimanche (`retro`, `ruins.weekday`), de 00:00 à 24:00 (`guess`), toutes les îles ensemble (`forum:67062`) ; les dérogations de l'admin ajoutent ou retirent des fenêtres.
+- **Entrée** : 60 % d'énergie (`ruins.entry_energy`, `guess` entre les sources : `forum:7114` et `forum:559` disent 60 %, le wiki 90 %, une FAQ 40 %) ; **à relever sur le rétro un dimanche** (le joueur autonome peut le faire). Action « Entrer dans les ruines » (`retro_id` 3998, `guess`) sur le terrain `ruine`.
+- **À l'intérieur** : déplacements et actions gratuits (`wiki`), sauf l'armoire aux lions (`ruins.lions_energy` = 15, `wiki`). Les flèches NO/N/NE (ids 36 à 38) valent gauche/centre/droite (`guess`). « Sortir des ruines » (`retro_id` 3999, `guess`) à tout moment.
+- **Tirage des salles** (`guess`) : pour chaque case de catégorie, une salle de la catégorie (et de l'île) tirée avec la graine `(île, session, case)` : le même tirage pour tous les joueurs pendant la session.
+- **Une action de salle par case et par partie** (`guess`, anti-farm : les actions sont gratuites). Les issues sont tirées au hasard, uniformément (`guess`).
+- **Interface** (Task 6) : en ruine, `jouer.html` remplace `#deplacement-fleche` par `#deplacement-fleche-ruine` (CSS et sprite gris du rétro, capturés) avec les seules flèches des sorties ouvertes sur a#d36/d37/d38 (`guess`), `#manger` par `#manger-ruine` (`nourrir.css`), et masque la mini-carte (« pas de cartes », `wiki`). La bannière est `BG_Ruine.jpg` (terrain `ruine`, `wiki`). Entrer ou sortir recharge la page (réponse AJAX `1`/`true`), le message passe par le flash (`guess`).
+- **Sortie forcée** : fermeture des ruines, nouvelle session ou coma → le joueur est remis sur la case `ruine` de son île (sa position n'en a jamais bougé), une seule fois, avec une ligne au journal ; le réveil du coma suit la règle habituelle.
+
+### Quêtes (Task 7)
+
+- **Modèle** : une quête est une suite d'étapes en données (`data/quests/<id>.yaml`), relues à la main dans la page du wiki de chaque quête (`internal/extract/quests/*.yaml`) ; l'extracteur vérifie la page, les objets, et donne les `retro_id` (`guess`, 4000 à 4999). L'action de l'étape courante apparaît sur sa case (ou son terrain, le campement, la case du trésor), comme dans l'original. Une étape ne se saute pas ; tout est vérifié avant d'être débité.
+- **Quêtes reprises** (`wiki`) : Mon rêve était trop beau (ouvre Namoha au dauphin ; `travel.namoha_open` reste une dérogation), Omelette, Préparer un café chaud, La carte au trésor, La chasse aux animaux dangereux, Juan Sebastian devient fou !, Au voleur !, Le chemin du pirate (chapitre 1), Le tombeau perdu (étapes condensées, 1 220 PA). Les quêtes temporaires sont hors périmètre.
+- **Écarts** (`guess`, détaillés en tête de chaque fichier source) : les ressources sans action de ramassage (pierre ponce, sève de cactus, algues gluantes…) sont récoltées par une étape à la case du wiki ; les objets sans recette (radeau creux, lanterne éternelle) sont assemblés par une étape ; les animaux absents du bestiaire (sanglier furieux, crocodile cornu, molosse) sont remplacés par une étape qui donne la récompense ; les coûts en énergie des actions de quête sont devinés ; les récompenses « au hasard dans une catégorie » ne sont pas données.
+- **Parchemin ensanglanté** : ramassé sur le terrain `ruine`, « et non à l'intérieur » (`wiki`).
+- **Carte au trésor** : le vieux parchemin pirate et les 4 morceaux (objets 280 à 283) se trouvent au hasard en se déplaçant (`wiki`), avec la chance `ruins.treasure_find_chance` (0,5 %, `guess`) ; la carte se fabrique (plan 3b) ; le coffre s'ouvre sur une case de l'île de départ tirée par joueur (`guess`).
+- **Juan Sebastian** : le miroir réfléchissant coûte 500 PA chez Haka (`wiki`), la perte est plafonnée au solde (`guess`) ; la lanterne éternelle ouvre la salle du dinosaure des ruines d'Inaho (`wiki`).
+- **Une quête s'ouvre** dès que le niveau et les quêtes préalables le permettent (`guess`) : elle est alors « en cours » à sa première étape (`QuestAt`, utilisé par les offres de quête de Haka, plan 4a). Une quête non unique recommence une fois finie.
 
 ---
 

@@ -67,7 +67,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | diseases | 10 | 12 | 83.3 % |
 | shop | 12 | 15 | 80.0 % |
 | **Total des données** | 42 | 1060 | 4.0 % |
-| config (clés `# guess`) | 51 | — | — |
+| config (clés `# guess`) | 54 | — | — |
 
 ## Valeurs devinées (guess)
 
@@ -168,6 +168,9 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 | hunt.move_per_hunt | 0.001 |
 | nowel.season.from | 12-15 |
 | nowel.season.until | 01-05 |
+| ruins.entry_energy | 60 |
+| ruins.treasure_find_chance | 0.005 |
+| ruins.weekday | sunday |
 | shop.cap | 500 |
 | shop.daily | 50 |
 | shop.grant_max | 10000 |

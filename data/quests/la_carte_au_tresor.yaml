@@ -1,0 +1,35 @@
+id: la_carte_au_tresor
+name: La carte au trésor
+page: La carte au trésor
+once: true
+steps:
+  - id: morceaux
+    where: {}
+    action:
+      name: ""
+      retro_id: 0
+      retro_id_source: ""
+    gives:
+      morceau_de_carte_1: 1
+      morceau_de_carte_2: 1
+      morceau_de_carte_3: 1
+      morceau_de_carte_4: 1
+      vieux_parchemin_pirate: 1
+    find: true
+    source: wiki
+  - id: coffre
+    where:
+      treasure: true
+    action:
+      name: Ouvrir le coffre du trésor
+      image: Chassetresor-petit.gif
+      retro_id: 4011
+      retro_id_source: guess
+    consumes:
+      carte_au_tresor: 1
+    gives:
+      boomerang_en_ivoire: 1
+      ciseaux_de_couturier_plaques_or: 1
+    text: Vous déterrez le coffre du trésor de Rackham !
+    source: wiki
+source: wiki
