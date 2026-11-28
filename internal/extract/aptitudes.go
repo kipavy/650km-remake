@@ -28,12 +28,13 @@ func aptitudes(dir string, log *Log) ([]content.Aptitude, error) {
 		if s.Level != 3 {
 			continue
 		}
-		if s.under("Aptitudes des Anciens") {
-			log.Add("Non modélisé", "aptitude %s (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens", ID(s.Title))
-			continue
-		}
 		a := content.Aptitude{ID: ID(s.Title), Name: s.Title, Max: aptitudeMax, Source: "wiki"}
-		if n := len(wikitext.FileLinks(strings.SplitN(s.Body, "*", 2)[0])); n != aptitudeMax {
+		if s.under("Aptitudes des Anciens") {
+			// Plan 4: name and effects from the wiki; only an idol raises them (the figures of the bonuses are guesses of 4c).
+			a.Ancient = true
+			log.Add("Aptitudes", "%s : aptitude des Anciens, montée seulement par son idole ; maximum %d (guess, comme les autres)", a.ID, aptitudeMax)
+		}
+		if n := len(wikitext.FileLinks(strings.SplitN(s.Body, "*", 2)[0])); n != aptitudeMax && !a.Ancient { // one icon each
 			log.Add("Aptitudes", "%s : %d paliers illustrés au lieu de %d", a.ID, n, aptitudeMax)
 		}
 		a.Description = aptitudeDescription(s.Body)

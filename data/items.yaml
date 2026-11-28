@@ -1,3 +1,51 @@
+- id: 1er_rouleau_de_rackham
+  name: 1er rouleau de Rackham
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: 2eme_rouleau_de_rackham
+  name: 2ème rouleau de Rackham
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: 3eme_rouleau_de_rackham
+  name: 3ème rouleau de Rackham
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: 4eme_rouleau_de_rackham
+  name: 4ème rouleau de Rackham
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: 5eme_rouleau_de_rackham
+  name: 5ème rouleau de Rackham
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: 6eme_rouleau_de_rackham
+  name: 6ème rouleau de Rackham
+  image: 6eme_rouleau_rackam.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: abri_de_fortune
   name: Abri de fortune
   image: Abri_de_fortune.gif
@@ -120,6 +168,94 @@
   image: Amidon.gif
   category: bidouille
   subcategory: matiere_premiere
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anneau_de_maintien
+  name: Anneau de maintien
+  image: 59053241-1-.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anno_1486_le_10_novembre
+  name: Anno 1486, Le 10 novembre
+  image: Anno_1486,_Le_10_novembre.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anno_1486_le_11_septembre
+  name: Anno 1486, Le 11 septembre
+  image: Anno_1486,_le_11_septembre.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anno_1486_le_12_aout
+  name: Anno 1486, Le 12 aout
+  image: Anno_1486,_le_12_aout.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anno_1486_le_7_juillet
+  name: Anno 1486, Le 7 Juillet
+  image: Anno_1486,_Le_7_Juillet.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anno_1487_le_1er_janvier
+  name: Anno 1487, Le 1er janvier
+  image: Anno_1487,_Le_1er_janvier.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anno_1487_le_22_avril
+  name: Anno 1487, Le 22 avril
+  image: Anno_1487,_Le_22_avril.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anno_1487_le_29_decembre
+  name: Anno 1487, Le 29 décembre
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anno_1501_le_2_avril
+  name: Anno 1501, Le 2 avril
+  image: Anno_1501,_le_2_avril.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: anno_1503_date_inconnue
+  name: Anno 1503, date inconnue
+  image: Anno_1503,_date_inconnue.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: annuaire
+  name: Annuaire
+  image: 38863669.gif
+  category: quete
   slot: ""
   durability: 0
   book_level: 0
@@ -399,6 +535,14 @@
   source: wiki
   build_id: 6008
   build_id_source: guess
+- id: avis_de_recherche
+  name: Avis de recherche
+  image: Avis_de_recherche.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: balai_a_pelouse
   name: Balai à pelouse
   image: Balai_à_pelouse.gif
@@ -619,6 +763,22 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: billes_de_plomb
+  name: Billes de plomb
+  image: 14622004.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: bloc_telephone
+  name: Bloc téléphone
+  image: 11833737.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: bonnet_de_l_elu
   name: Bonnet de l'élu
   image: 30635865.gif
@@ -816,6 +976,30 @@
   attack: -1
   defense: 15
   source: wiki
+- id: boule_de_fer
+  name: Boule de fer
+  image: Boule_de_fer.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: boule_de_neige
+  name: Boule de neige
+  image: Boule_de_neige.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: bouteille_avec_un_message_dedans
+  name: Bouteille avec un message dedans
+  image: 60397388.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: bouteille_d_huile
   name: Bouteille d'huile
   image: Bouteille_d'huile.gif
@@ -866,6 +1050,22 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: cable_telephonique
+  name: Câble téléphonique
+  image: 10620929.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: cadran_de_telephone
+  name: Cadran de téléphone
+  image: Cadran_de_téléphone.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: cafe_chaud
   name: Café chaud
   image: Café_chaud.gif
@@ -882,6 +1082,30 @@
       hygiene: 100
       sante: 100
       soif: 100
+  source: wiki
+- id: cage_de_lanterne
+  name: Cage de lanterne
+  image: Cage_de_lanterne.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: cage_thoracique
+  name: Cage thoracique
+  image: Cage_thoracique.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: cageot_de_citrouilles
+  name: Cageot de citrouilles
+  image: Cageot.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: calot_argente
   name: Calot argenté
@@ -942,6 +1166,14 @@
   durability: 35
   book_level: 0
   defense: 7
+  source: wiki
+- id: canine_pointue
+  name: Canine pointue
+  image: Canine_pointue.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: canne_a_peche
   name: Canne à pêche
@@ -1059,6 +1291,30 @@
   book_level: 0
   defense: 10
   source: wiki
+- id: certificat_en_argent
+  name: Certificat en argent
+  image: Certificat_en_argent.jpg
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: certificat_en_bronze
+  name: Certificat en bronze
+  image: Certificat_en_bronze.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: certificat_en_or
+  name: Certificat en or
+  image: 47001760.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: chaine
   name: Chaîne
   image: Chaîne.gif
@@ -1127,6 +1383,14 @@
   book_level: 0
   defense: 2
   source: wiki
+- id: chimere_en_os
+  name: Chimère en os
+  image: Chimère_en_os.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: ciseaux_a_tole
   name: Ciseaux à tôle
   image: Ciseaux_à_tôle.gif
@@ -1157,6 +1421,62 @@
       tissu: 0.1
     duration_hours: 720
   source: wiki
+- id: citrouille_brillante
+  name: Citrouille brillante
+  image: Citrouille_brillante.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: citrouille_normale
+  name: Citrouille normale
+  image: Citrouille_normale.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: citrouille_parfaite
+  name: Citrouille parfaite
+  image: Citrouille_brillante.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: cle_cruciforme
+  name: Clé cruciforme
+  image: Clecruciforme.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: cle_de_feu
+  name: Clé de feu
+  image: Clé_de_feu.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: cle_de_la_cale
+  name: Clé de la cale
+  image: Clé_de_la_cale.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: coffre_au_tresor
+  name: Coffre au trésor
+  image: No.png
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: colle_d_os
   name: Colle d'os
   image: Colle_d'os.gif
@@ -1184,11 +1504,27 @@
   book_level: 0
   trap_uses: 15
   source: guess
+- id: combine
+  name: Combiné
+  image: 29605967.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: cordelette
   name: Cordelette
   image: Cordelette.gif
   category: bidouille
   subcategory: fixation
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: corne_cassee
+  name: Corne cassée
+  image: Corne_cassée.gif
+  category: quete
   slot: ""
   durability: 0
   book_level: 0
@@ -1255,6 +1591,38 @@
   book_level: 0
   attack: 5
   source: wiki
+- id: defi_de_philouz
+  name: Défi de PhilouZ
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: dent_cariee
+  name: Dent cariée
+  image: 56028896.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: dent_de_loup_garou
+  name: Dent de loup-garou
+  image: Dentloupgarou.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: dentier_abime
+  name: Dentier abîmé
+  image: Dentier.png
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: detecteur_de_minerai_a_spectre_faible
   name: Détecteur de minerai à spectre faible
   image: Détecteur_de_minerai_à_spectre_faible.gif
@@ -1272,6 +1640,14 @@
       obsidienne: 1
       plomb: 1
     duration_hours: 120
+  source: wiki
+- id: diapos_de_vacances
+  name: Diapos de vacances
+  image: Diapo_de_vacances.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: digue_de_retenue
   name: Digue de retenue
@@ -1411,6 +1787,14 @@
   image: Engrenage_simple.gif
   category: bidouille
   subcategory: mecanique
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: enorme_femur_creux
+  name: Enorme fémur creux
+  image: 10.gif
+  category: quete
   slot: ""
   durability: 0
   book_level: 0
@@ -1562,6 +1946,14 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: filet_a_papillons
+  name: Filet à papillons
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: fiole_d_anti_poison_leger
   name: Fiole d'anti poison léger
   image: Fiole_d'anti_poison_léger.gif
@@ -1576,6 +1968,14 @@
     cures:
       - poison_leger
     reduce_disease_hours: 2
+  source: wiki
+- id: fiole_de_sang_maudit
+  name: Fiole de sang maudit
+  image: Fiole.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: fleches
   name: Flèches
@@ -1690,6 +2090,14 @@
   ammo:
     - silex
   weapon_type: distance
+  source: wiki
+- id: fronde_a_neige
+  name: Fronde à Neige
+  image: Fronde_à_Neige.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: fronde_de_chasse
   name: Fronde de chasse
@@ -1858,6 +2266,14 @@
   book_level: 0
   defense: 2
   source: wiki
+- id: gant_vert
+  name: Gant vert
+  image: 4682433.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: gantelet_droit_en_ivoire
   name: Gantelet droit en ivoire
   image: 97447081.gif
@@ -1901,6 +2317,14 @@
   book_level: 0
   attack: -1
   defense: 5
+  source: wiki
+- id: gants_a_citrouille
+  name: Gants à citrouille
+  image: 11324297.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: garde_manger
   name: Garde-manger
@@ -1949,6 +2373,14 @@
   image: Glu.gif
   category: bidouille
   subcategory: fixation
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: gobelet_a_cafe
+  name: Gobelet à café
+  image: Gobelet_à_café.gif
+  category: quete
   slot: ""
   durability: 0
   book_level: 0
@@ -2010,6 +2442,38 @@
   book_level: 0
   trap_uses: 50
   source: wiki
+- id: grand_sac_a_papillons
+  name: Grand sac à papillons
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: grand_sac_a_papillons_plein
+  name: Grand sac à papillons plein
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: gratte_algues
+  name: Gratte-algues
+  image: Gratte-algues.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: gratte_algues_parfait
+  name: Gratte-algues parfait
+  image: Gratte-algues_parfait.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: griffe_droite_d_ours_blanc
   name: Griffe droite d'ours blanc
   image: Griffe_droite_d'ours_blanc.gif
@@ -2049,11 +2513,35 @@
       zinc: 1
     duration_hours: 72
   source: wiki
+- id: gros_amadouvie
+  name: Gros amadouvie
+  image: Gros_amadouvier.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: gros_fer_de_masse
   name: Gros fer de masse
   image: Gros_fer_de_masse.gif
   category: bidouille
   subcategory: outillage
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: gros_os
+  name: Gros os
+  image: Gros_os.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: gros_os_epais
+  name: Gros os épais
+  image: Gros_os_épais.gif
+  category: quete
   slot: ""
   durability: 0
   book_level: 0
@@ -2226,6 +2714,84 @@
     vital:
       sante: 30
   source: wiki
+- id: idole_d_inaho
+  name: Idole d'Inaho
+  image: Idole_d'Inaho.gif
+  category: artefact
+  subcategory: speciaux
+  retro_id: 3061
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    aptitude:
+      genie_logistique: 1
+  source: wiki
+- id: idole_de_jade
+  name: Idole de jade
+  image: Idole_en_jade.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: idole_de_karaho
+  name: Idole de Karaho
+  image: Idole_de_Karaho.gif
+  category: artefact
+  subcategory: speciaux
+  retro_id: 3062
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    aptitude:
+      main_guerisseuse: 1
+  source: wiki
+- id: idole_de_melanah
+  name: Idole de Melanah
+  image: Idole_de_Melanah.gif
+  category: artefact
+  subcategory: speciaux
+  retro_id: 3063
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    aptitude:
+      colonisation: 1
+  source: wiki
+- id: idole_de_mokona
+  name: Idole de Mokona
+  image: Idole_de_Mokona.gif
+  category: artefact
+  subcategory: speciaux
+  retro_id: 3064
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    aptitude:
+      instinct_predateur: 1
+  source: wiki
+- id: idole_de_shaolan
+  name: Idole de Shaolan
+  image: Idole_de_Shaolan.gif
+  category: artefact
+  subcategory: speciaux
+  retro_id: 3065
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    aptitude:
+      symbiose: 1
+  source: wiki
 - id: insectes_gluants
   name: Insectes gluants
   image: Insectes_gluants.gif
@@ -2357,6 +2923,14 @@
   two_handed: true
   weapon_type: hast
   source: wiki
+- id: lanterne_eternelle
+  name: Lanterne éternelle
+  image: Lampe_éternelle.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: lapin_de_paques
   name: Lapin de Pâques
   image: Lapin_de_paques.gif
@@ -2372,6 +2946,46 @@
       faim: 30
       hygiene: -10
       sante: 30
+  source: wiki
+- id: lettre_a_sur_un_bout_de_tissu
+  name: Lettre A sur un bout de tissu
+  image: La_lettre_A_sur_un_bout_de_tissu.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: lettre_c_sur_un_bout_de_tissu
+  name: Lettre C sur un bout de tissu
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: lettre_e_sur_un_bout_de_tissu
+  name: Lettre E sur un bout de tissu
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: lettre_h_sur_un_bout_de_tissu
+  name: Lettre H sur un bout de tissu
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: lettre_r_sur_un_bout_de_tissu
+  name: Lettre R sur un bout de tissu
+  image: ""
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: lingette_parfumee
   name: Lingette parfumée
@@ -2811,6 +3425,14 @@
   durability: 0
   book_level: 30
   source: wiki
+- id: longue_vue
+  name: Longue vue
+  image: Longue_vue.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: lunettes_de_vision_prismatique
   name: Lunettes de vision prismatique
   image: Lunettes_de_vision_prismatique.gif
@@ -2827,6 +3449,14 @@
       opale: 1
       quartz: 1
     duration_hours: 72
+  source: wiki
+- id: lunettes_kaleidoscopiques
+  name: Lunettes kaléidoscopiques
+  image: Lunettes_kaléidoscopiques.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: machette_a_bois
   name: Machette à bois
@@ -3018,6 +3648,14 @@
       pierre: 0.3
     duration_hours: 120
   source: wiki
+- id: masque_a_charbon
+  name: Masque à charbon
+  image: 3780388.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: masse
   name: Masse
   image: Masse.gif
@@ -3032,6 +3670,46 @@
     gather:
       silex: 0.1
     duration_hours: 120
+  source: wiki
+- id: meche_blonde
+  name: Mèche blonde
+  image: Mèche_blonde.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: message_de_rackham
+  name: Message de Rackham
+  image: Message_de_Rackham.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: message_du_grimoire_de_rackham
+  name: Message du grimoire de Rackham
+  image: 11081290.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: miche_de_pain_dans_son_torchon
+  name: Miche de pain dans son torchon
+  image: 1_miche_de_pain_dans_son_torchon.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: miroir_reflechissant
+  name: Miroir réfléchissant
+  image: 2855719-1-.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: monocle_de_bijoutier
   name: Monocle de bijoutier
@@ -3134,6 +3812,22 @@
   category: quete
   retro_id: 283
   retro_id_source: retro
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: morceau_droit_du_parchemin
+  name: Morceau droit du parchemin
+  image: Parchemin_droite.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: morceau_gauche_du_parchemin
+  name: Morceau gauche du parchemin
+  image: Parchemin_gauche.gif
+  category: quete
   slot: ""
   durability: 0
   book_level: 0
@@ -3373,6 +4067,14 @@
   source: wiki
   build_id: 6041
   build_id_source: guess
+- id: ocarina_de_l_elu
+  name: Ocarina de l'élu
+  image: Ocarina_de_l'elu.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: oeuf_de_bebe_dino
   name: Oeuf de bébé dino
   image: Oeuf_de_bébé_dino.gif
@@ -3413,6 +4115,30 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: opinel_de_roger
+  name: Opinel de Roger
+  image: Opinel_roger.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: os_casse
+  name: Os cassé
+  image: Os_cassé.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: os_fin
+  name: Os fin
+  image: Os_fin.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: outils_de_jardinage
   name: Outils de jardinage
   image: Outils_de_jardinage.gif
@@ -3427,6 +4153,14 @@
   image: Outils_de_poterie_en_os.gif
   category: bidouille
   subcategory: outillage
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: outils_tres_boooh
+  name: Outils très boooh!
+  image: Canine.gif
+  category: quete
   slot: ""
   durability: 0
   book_level: 0
@@ -3472,6 +4206,30 @@
     gather:
       fruits_et_legumes: 0.1
     duration_hours: 48
+  source: wiki
+- id: panier_en_osier_fait_main
+  name: Panier en osier fait main
+  image: Panier_en_osier_fait_main.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: panneau_en_bois_grave
+  name: Panneau en bois gravé
+  image: Panneau_en_bois_gravé.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: panneton
+  name: Panneton
+  image: Panneton.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: pansement
   name: Pansement
@@ -3578,6 +4336,14 @@
   book_level: 0
   defense: 8
   source: wiki
+- id: papillons_blancs
+  name: Papillons blancs
+  image: Papillons_blancs.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: parapet_en_brique
   name: Parapet en brique
   image: Parapet_en_brique.gif
@@ -3633,11 +4399,91 @@
   source: wiki
   build_id: 6046
   build_id_source: guess
+- id: parchemin_brillant
+  name: Parchemin brillant
+  image: Parchemin_brillant.png
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: parchemin_crasseux_de_rackham
+  name: Parchemin crasseux de Rackham
+  image: 25977390.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: parchemin_dechire
+  name: Parchemin déchiré
+  image: Parchemin_déchiré.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: parchemin_du_masque
+  name: Parchemin du masque
+  image: Parchemin_du_masque.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: parchemin_ensanglante
+  name: Parchemin ensanglanté
+  image: 8475054.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: parchemin_tachete_de_rouge
+  name: Parchemin tacheté de rouge
+  image: 76669691.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: parchemin_use
+  name: Parchemin usé
+  image: 35732377.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: parchemin_verdatre_de_brigand
+  name: Parchemin verdâtre de Brigand
+  image: Parchemin_verdatre.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: pave
+  name: Pavé
+  image: Pavé.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: peau_argentee
   name: Peau argentée
   image: Peau_argentée.gif
   category: bidouille
   subcategory: matiere_premiere
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: pelle_a_citrouille
+  name: Pelle à citrouille
+  image: Pelle_a_citruille.gif
+  category: quete
   slot: ""
   durability: 0
   book_level: 0
@@ -3720,6 +4566,22 @@
       bois: 0.3
     duration_hours: 120
   source: wiki
+- id: photo_dedicacee
+  name: Photo dédicacée
+  image: Starlette.png
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: piece_d_or
+  name: Pièce d'or
+  image: Pièce_d'or.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: piece_de_cuir
   name: Pièce de cuir
   image: Pièce_de_cuir.gif
@@ -3746,6 +4608,14 @@
   durability: 0
   book_level: 0
   trap_uses: 50
+  source: wiki
+- id: pierre_ponce
+  name: Pierre ponce
+  image: Pierreponce.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: pioche_de_mineur
   name: Pioche de mineur
@@ -3839,6 +4709,14 @@
   attack: -2
   defense: 10
   source: wiki
+- id: poignee_de_poils
+  name: Poignée de poils
+  image: Poils.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: poignee_en_bois
   name: Poignée en bois
   image: Poignée_en_bois.gif
@@ -3879,6 +4757,14 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: pointe_en_os
+  name: Pointe en os
+  image: 61547904.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: pointe_en_tole
   name: Pointe en tôle
   image: Pointe_en_tôle.gif
@@ -3902,6 +4788,14 @@
     vital:
       faim: 100
       sante: 50
+  source: wiki
+- id: porte_flamme
+  name: Porte flamme
+  image: 63205663-1-.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: poste_a_soudure
   name: Poste à soudure
@@ -3981,6 +4875,22 @@
   source: wiki
   build_id: 6050
   build_id_source: guess
+- id: queue_en_os
+  name: Queue en os
+  image: Queue_en_os.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: radeau_creux
+  name: Radeau creux
+  image: 84086202.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: rame_du_maitre_des_marees
   name: Rame Du Maître Des Marées
   image: La_rame_Du_Maître_Des_Marées.gif
@@ -4016,6 +4926,14 @@
   use:
     vital:
       hygiene: 20
+  source: wiki
+- id: rateau_a_citrouille
+  name: Râteau à citrouille
+  image: 60342002-1-.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: rateau_de_plage
   name: Râteau de plage
@@ -4116,6 +5034,22 @@
   source: wiki
   build_id: 6056
   build_id_source: guess
+- id: rubis
+  name: Rubis
+  image: Rubis.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: rubis_inverse
+  name: Rubis inversé
+  image: Rubis_inversé.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: sabre_de_rackham
   name: Sabre de Rackham
   image: Sabre_de_Rackham.gif
@@ -4139,6 +5073,22 @@
   attack: 20
   defense: 20
   weapon_type: corps_a_corps
+  source: wiki
+- id: sac_a_papillons
+  name: Sac à papillons
+  image: Sac_à_papillons.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: sac_a_papillons_plein
+  name: Sac à papillons plein
+  image: Sac_à_papillons_plein.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: sachet_de_riz
   name: Sachet de riz
@@ -4221,6 +5171,14 @@
     - flechette
   weapon_type: distance
   source: wiki
+- id: saucisson_justin_boudou
+  name: Saucisson 'Justin Boudou'
+  image: Saucisson_'Justin_Boudou'.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: scalpel
   name: Scalpel
   image: Scalpel.gif
@@ -4250,6 +5208,22 @@
     gather:
       tole: 1
     duration_hours: 24
+  source: wiki
+- id: seche_cheveux_portatif
+  name: Sèche-cheveux portatif
+  image: 13634150.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: seve_de_cactus
+  name: Sève de cactus
+  image: Seve.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: sirop
   name: Sirop
@@ -4293,6 +5267,14 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: sucre_d_orge
+  name: Sucre d'orge
+  image: Sucre_d'orge.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: tamis
   name: Tamis
   image: Tamis.gif
@@ -4302,11 +5284,27 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: tas_de_graines_de_griffonia
+  name: Tas de graines de griffonia
+  image: Graines_de_griffonia.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: tenailles
   name: Tenailles
   image: Tenailles.gif
   category: bidouille
   subcategory: fonderie
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: tete_de_grinch
+  name: Tête de Grinch
+  image: Grinch.gif
+  category: quete
   slot: ""
   durability: 0
   book_level: 0
@@ -4415,6 +5413,22 @@
   source: wiki
   build_id: 6063
   build_id_source: guess
+- id: torche_d_amadou
+  name: Torche d'amadou
+  image: Torche_d'amadou.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: touillette_a_cafe
+  name: Touillette à café
+  image: Touillette_à_café.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: tricorne_de_pirate
   name: Tricorne de pirate
   image: 23263521.gif
@@ -4473,6 +5487,14 @@
     cures:
       - grippe
       - tuberculose
+  source: wiki
+- id: verre_kaleidoscopique
+  name: Verre kaléidoscopique
+  image: 74362282.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: verre_prismatique
   name: Verre prismatique
@@ -4583,4 +5605,28 @@
   durability: 20
   book_level: 0
   defense: 4
+  source: wiki
+- id: vieux_parchemin_pirate
+  name: Vieux parchemin pirate
+  image: 45944770.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: voile_fleur
+  name: Voile fleur
+  image: Voile_Fleur.png
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: voile_pirate
+  name: Voile pirate
+  image: Voile_Pirate.png
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki

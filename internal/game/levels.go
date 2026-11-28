@@ -108,6 +108,8 @@ func allocate(s *State, c *content.Content, apt string, pts int) error {
 	switch {
 	case !ok:
 		return refuse("Aptitude inconnue.")
+	case a.Ancient:
+		return refuse("Seule une idole des Anciens fait progresser cette aptitude.")
 	case pts < 1:
 		return refuse("Nombre de points invalide.")
 	case pts > s.AptitudePoints:

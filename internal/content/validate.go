@@ -156,7 +156,7 @@ func (c *Content) Validate() error {
 		a := c.Actions[id]
 		v.source("actions.yaml", id, a.Source)
 		v.retroID(id, a, retroIDs)
-		if !validActionKind[a.Kind] {
+		if !validActionKind[a.Kind] && !IsWorldKind(a.Kind) {
 			v.add("actions.yaml", id, "invalid kind %q", a.Kind)
 		}
 		if a.Energy < 0 || a.Energy > 100 {
@@ -267,6 +267,11 @@ func (c *Content) Validate() error {
 			}
 			if len(u.Gather) > 0 && u.DurationHours == 0 {
 				v.add("items.yaml", id, "gather bonus without duration_hours")
+			}
+			for _, a := range sortedKeys(u.Aptitude) {
+				if _, ok := c.Aptitudes[a]; !ok || u.Aptitude[a] < 1 {
+					v.add("items.yaml", id, "aptitude %q: unknown aptitude or gain %d < 1", a, u.Aptitude[a])
+				}
 			}
 		}
 	}
@@ -435,5 +440,6 @@ func (c *Content) Validate() error {
 		}
 	}
 
+	v.validateWorld()
 	return errors.Join(v.errs...)
 }

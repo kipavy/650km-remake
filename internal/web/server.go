@@ -41,6 +41,9 @@ func New(cfg config.Config, c *content.Content, st *store.Store, now func() time
 	for _, o := range opts {
 		o(s)
 	}
+	if st != nil && s.cfg.World.OverridesAt == nil {
+		s.cfg.World.OverridesAt = s.worldOverridesAt // plan 4: the admin overrides of the world, read at each request
+	}
 	s.routes()
 	return s
 }

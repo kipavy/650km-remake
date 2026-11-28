@@ -105,6 +105,14 @@ type rawConfig struct {
 		GrantMax *int `yaml:"grant_max"`
 	} `yaml:"shop"`
 	SecureCookies bool `yaml:"secure_cookies"`
+	// The living world (plan 4): world.go, then one section per sub-plan (world_4a.go, world_4b.go, world_4c.go).
+	World    rawWorld    `yaml:"world"`
+	Events   rawEvents   `yaml:"events"`
+	Haka     rawHaka     `yaml:"haka"`
+	Ruins    rawRuins    `yaml:"ruins"`
+	Tickets  rawTickets  `yaml:"tickets"`
+	Nowel    rawNowel    `yaml:"nowel"`
+	Ancients rawAncients `yaml:"ancients"`
 }
 
 type duration time.Duration
@@ -224,6 +232,7 @@ func Load(path string) (Config, error) {
 
 	var errs []error
 	bad := func(format string, args ...any) { errs = append(errs, fmt.Errorf(format, args...)) }
+	applyWorld(&c, &r, bad)
 
 	for vital, v := range map[content.Vital]*int{content.Faim: r.Decay.Faim, content.Soif: r.Decay.Soif, content.Hygiene: r.Decay.Hygiene} {
 		if v != nil {

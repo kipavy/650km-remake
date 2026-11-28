@@ -101,4 +101,16 @@ shop:                      # fictitious shop currency, research §5 (guesses)
   cap: 500                 # the allowance never tops the balance above this (grants can)
   grant_max: 10000         # largest admin grant at once
 
+world:                     # living world (plan 4); the admin overrides live in the database, never here
+  seed: 650                # guess: seed of every draw of the world (Haka stock, ruin rooms, events)
+
+# --- plan 4a: daily events (events:) and Pirogue de Haka (haka:) ---
+# (reserved for plan 4a)
+
+# --- plan 4b: ruins (ruins:) ---
+# (reserved for plan 4b)
+
+# --- plan 4c: scratch tickets (tickets:), Nowel (nowel:), Réveil des Anciens (ancients:) ---
+# (reserved for plan 4c)
+
 secure_cookies: false      # true behind a TLS reverse proxy: session and flash cookies get Secure

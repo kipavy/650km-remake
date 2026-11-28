@@ -50,6 +50,12 @@ type State struct {
 	Traps            []Trap              `json:",omitempty"` // placed traps
 	ShopPoints       int                 `json:",omitempty"` // fictitious shop currency
 	ShopDay          string              `json:",omitempty"` // date (cfg.Location) the daily allowance was last paid up to; empty on old saves
+	// The living world (plan 4); the scratch tickets use DailyDone (ticketKey).
+	Ruin      *RuinRun                 `json:",omitempty"` // game in the ruins, nil outside (4b)
+	Quests    map[string]QuestProgress `json:",omitempty"` // quest id -> progress (4b)
+	Devotion  map[string]int           `json:",omitempty"` // Ancient id -> devotion points, never negative (4c)
+	Offering  *Offering                `json:",omitempty"` // offering in progress, at most one (4c)
+	NowelFrom *Pos                     `json:",omitempty"` // cell the player flew to Nowel from, nil off Nowel (4c)
 }
 
 // Buff is a temporary gathering bonus from a used item, active until Until.

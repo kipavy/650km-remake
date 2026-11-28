@@ -27,6 +27,7 @@ type pageBase struct {
 	Active         string        // id of the current #menu-jeu icon, "" when none
 	Player         *playerChrome // nil outside a player's pages (admin)
 	ComaMap        bool          // coma.html: clic_carte.jpg instead of the mini-map
+	Monde          mondeView     // plan 4: data of the bloc_monde_* fragments (monde.go)
 }
 
 // menuIcons maps a page to its #menu-jeu icon; jouer.html has none (capture of the retro, jouer.html).
@@ -60,6 +61,7 @@ func (s *server) base(w http.ResponseWriter, r *http.Request, st *game.State) pa
 	if st != nil {
 		b.Player = s.playerChrome(st)
 	}
+	b.Monde = s.monde(r, st)
 	b.Flash = takeFlash(w, r)
 	return b
 }
@@ -490,9 +492,10 @@ func (s *server) aptitudes(w http.ResponseWriter, r *http.Request) {
 		for _, p := range game.Prerequisites(c, id) {
 			unlocked = unlocked && st.Aptitudes[p.ID] >= p.Points
 		}
-		if have := st.Aptitudes[id]; unlocked || have > 0 {
+		if have := st.Aptitudes[id]; (unlocked && !a.Ancient) || have > 0 { // the Ancients' ones come with an idol only
+
 			d.Aptitudes = append(d.Aptitudes, aptitudeView{ID: id, Name: a.Name, Description: a.Description, Have: have,
-				CanAllocate: unlocked && have < a.Max && st.AptitudePoints > 0 && !st.InComa})
+				CanAllocate: unlocked && !a.Ancient && have < a.Max && st.AptitudePoints > 0 && !st.InComa})
 		}
 	}
 	sort.Slice(d.Aptitudes, func(i, j int) bool { return d.Aptitudes[i].Name < d.Aptitudes[j].Name })
