@@ -1,0 +1,70 @@
+package extract
+
+import (
+	"testing"
+
+	"km650/internal/content"
+)
+
+func TestHakaCatalogExtracted(t *testing.T) {
+	b, _, err := Extract(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	h, ok := b.Files["haka.yaml"].(content.Haka)
+	if !ok {
+		t.Fatalf("haka.yaml: %T", b.Files["haka.yaml"])
+	}
+	byItem := map[string]content.HakaOffer{}
+	common, retro := 0, map[int]bool{}
+	for _, o := range h.Offers {
+		byItem[o.Item] = o
+		if o.Quest == "" {
+			common++
+		}
+		if o.RetroID < 2000 || o.RetroID > 2099 || o.RetroIDSource != "guess" || retro[o.RetroID] {
+			t.Errorf("%s: retro id %d (%s)", o.ID, o.RetroID, o.RetroIDSource)
+		}
+		retro[o.RetroID] = true
+		if o.Source != "wiki" || o.Image == "" || o.ID != "haka_"+o.Item || o.Qty < 1 {
+			t.Errorf("offer %+v", o)
+		}
+	}
+	// The table « Objets communs » of Pirogue de Haka.wiki has 24 rows (the plan counted 23).
+	if common != 24 {
+		t.Errorf("%d common offers, want 24", common)
+	}
+	for _, want := range []struct {
+		item       string
+		qty, price int
+		image      string
+	}{{"ficelle", 2, 20, "83968792.gif"}, {"boite_de_the", 4, 1500, ""}, {"scie_a_metaux", 1, 1000, "64844713.gif"}, {"obsidienne", 150, 150, ""},
+		{"sac_de_plantes", 1, 100, "3215322.gif"}} {
+		o := byItem[want.item]
+		if o.Qty != want.qty || o.Price != want.price || (want.image != "" && o.Image != want.image) {
+			t.Errorf("%s: %+v", want.item, o)
+		}
+	}
+	// The quest offers: only while the quest is under way.
+	if o := byItem["avis_de_recherche"]; o.Quest != "au_voleur" || o.PricePerLevel != 10 || o.Price != 0 {
+		t.Errorf("avis de recherche: %+v", o)
+	}
+	for _, id := range []string{"gant_vert", "parchemin_tachete_de_rouge"} {
+		if o := byItem[id]; o.Quest != "la_chasse_aux_animaux_dangereux" || o.Price != 100 {
+			t.Errorf("%s: %+v", id, o)
+		}
+	}
+	// Every object traded exists.
+	known := knownIDs(b)
+	for _, it := range h.Items {
+		known[it.ID] = true
+		if it.Category != "artefact" || it.Image == "" {
+			t.Errorf("haka item %+v", it)
+		}
+	}
+	for _, o := range h.Offers {
+		if !known[o.Item] {
+			t.Errorf("%s: unknown object %s", o.ID, o.Item)
+		}
+	}
+}

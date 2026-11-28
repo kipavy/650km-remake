@@ -352,8 +352,14 @@
 - sabre_pirate décrit aussi dans Vêtements ; fiche de Armes gardée
 - tube_en_acier : livres divergents (Coût de fabrication livre_de_metallurgie_4, fiche objet livre_de_metallurgie_2, Livres.wiki livre_de_metallurgie_2) ; livre_de_metallurgie_2 retenu (majorité)
 
+## Pirogue de Haka
+
+- 24 offres communes et 3 offres de quête ; retro_id d'action 2000 à 2026 (guess)
+- non repris : offres en boîtes d'asticots (Haka menu, Haka burger, haka soda, haka frites) et cageot de citrouilles (« N'est plus disponible »)
+
 ## Valeurs devinées
 
+- Pirogue de Haka : 12 offres tirées chaque lundi à 4:00 (haka.offers_per_week), troc à 0 % d'énergie (haka.energy)
 - abces : gravité 1 (guess, recherche §4)
 - angine : gravité 2 (guess, recherche §4)
 - asthme : gravité 3 (guess, recherche §4)

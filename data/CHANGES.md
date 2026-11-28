@@ -395,6 +395,21 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
 - **Bandeau** (`bloc_monde_bandeau`, `guess` : aucune capture n'en montre) : `div#evenement` au-dessus de l'environnement, aux couleurs
   de `#message-information`, sur toutes les pages de jeu. Il donne la phrase de l'événement ; la description du wiki n'est ajoutée
   que pour un mini-événement dont tous les effets sont modélisés (un micro-événement reste une devinette).
+- **Pirogue de Haka** (`haka.yaml`, `source: wiki`) : les **24** offres du tableau « Objets communs » de `Pirogue de Haka.wiki`
+  (le plan en comptait 23), quantité et prix en points d'aventure ; l'ancien prix noté par le wiki est gardé en `note`. Chaque offre
+  est une action de la case `pirogue_de_haka`, `retro_id` 2000 à 2023 (`guess`), avec l'icône d'action du wiki ; les 7 offres sans
+  icône d'action prennent celle de l'objet (`guess`). Libellé « Troquer N x Objet contre P points d'aventure » (`guess`).
+- **Offres de quête** (`retro_id` 2024 à 2026, `guess`) : avis de recherche à 10 points par niveau affiché (« Au voleur ! », niveau 0
+  → gratuit, `guess` sur le niveau compté), gant vert et parchemin tacheté de rouge à 100 points (« La chasse aux animaux
+  dangereux »). Elles ne sont proposées que pendant leur quête (`game.QuestAt`, plan 4b) : masquées tant que 4b n'est pas fusionné.
+  Non repris : offres en boîtes d'asticots (Haka menu, Haka burger, soda, frites) et cageot de citrouilles (« N'est plus disponible »).
+- **Objets troqués** absents des autres fichiers (sac de plantes, savon de Marseille, loupe, boîte de thé) : définis dans `haka.yaml`
+  (`items`, nom et icône `wiki`), sans usage modélisé (les effets de ces artefacts ne sont pas encore repris).
+- **Rotation** (`guess`, `config.yaml` `haka:`) : 12 offres communes distinctes (`offers_per_week`) tirées chaque lundi à 4:00
+  (Paris) par `game.WorldAt`, les mêmes sur toutes les îles et pour tous les joueurs ; une dérogation `haka_reroll` force un nouveau
+  tirage. Le wiki dit seulement « en constante rotation ».
+- **Troc** : 0 % d'énergie (`haka.energy`, `guess`) ; refusé si les points manquent (état inchangé) ou si l'offre n'est pas proposée
+  cette semaine sur cette case (id forgé). Réponse AJAX `###RAWR###` de 3b : « Vous récupérez N unités de X », puis les points pris.
 
 ---
 

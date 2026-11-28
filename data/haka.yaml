@@ -1,0 +1,260 @@
+offers:
+  - id: haka_ficelle
+    item: ficelle
+    qty: 2
+    price: 20
+    image: 83968792.gif
+    retro_id: 2000
+    retro_id_source: guess
+    source: wiki
+  - id: haka_peau_argentee
+    item: peau_argentee
+    qty: 2
+    price: 50
+    image: Peau_argentée.gif
+    retro_id: 2001
+    retro_id_source: guess
+    source: wiki
+  - id: haka_fil_de_fer
+    item: fil_de_fer
+    qty: 2
+    price: 70
+    image: 69725717.gif
+    retro_id: 2002
+    retro_id_source: guess
+    source: wiki
+  - id: haka_fer_de_hache
+    item: fer_de_hache
+    qty: 1
+    price: 100
+    image: 74048641.gif
+    retro_id: 2003
+    retro_id_source: guess
+    source: wiki
+  - id: haka_lame_en_fer
+    item: lame_en_fer
+    qty: 1
+    price: 100
+    image: 16687874.gif
+    retro_id: 2004
+    retro_id_source: guess
+    source: wiki
+  - id: haka_gros_fer_de_masse
+    item: gros_fer_de_masse
+    qty: 1
+    price: 100
+    image: 43700811.gif
+    retro_id: 2005
+    retro_id_source: guess
+    source: wiki
+  - id: haka_petit_fer_de_masse
+    item: petit_fer_de_masse
+    qty: 1
+    price: 100
+    image: 87937220.gif
+    retro_id: 2006
+    retro_id_source: guess
+    source: wiki
+  - id: haka_sac_de_plantes
+    item: sac_de_plantes
+    qty: 1
+    price: 100
+    image: 3215322.gif
+    retro_id: 2007
+    retro_id_source: guess
+    note: Coûté 20 Points d'aventure au début
+    source: wiki
+  - id: haka_baril_de_vin
+    item: baril_de_vin
+    qty: 1
+    price: 150
+    image: 64238710.gif
+    retro_id: 2008
+    retro_id_source: guess
+    source: wiki
+  - id: haka_obsidienne
+    item: obsidienne
+    qty: 150
+    price: 150
+    image: Obsidienne.gif
+    retro_id: 2009
+    retro_id_source: guess
+    source: wiki
+  - id: haka_fer_de_pioche
+    item: fer_de_pioche
+    qty: 1
+    price: 200
+    image: 15832422.gif
+    retro_id: 2010
+    retro_id_source: guess
+    source: wiki
+  - id: haka_savon_de_marseille
+    item: savon_de_marseille
+    qty: 1
+    price: 200
+    image: 080313062723210721822898.gif
+    retro_id: 2011
+    retro_id_source: guess
+    note: Coûté 150 Points d'aventure au début
+    source: wiki
+  - id: haka_poste_a_soudure
+    item: poste_a_soudure
+    qty: 1
+    price: 250
+    image: 37979572.gif
+    retro_id: 2012
+    retro_id_source: guess
+    source: wiki
+  - id: haka_epuisette
+    item: epuisette
+    qty: 1
+    price: 300
+    image: Épuisette.gif
+    retro_id: 2013
+    retro_id_source: guess
+    source: wiki
+  - id: haka_sachet_de_the
+    item: sachet_de_the
+    qty: 10
+    price: 300
+    image: Sachet_de_thé.gif
+    retro_id: 2014
+    retro_id_source: guess
+    source: wiki
+  - id: haka_grand_filet_de_peche
+    item: grand_filet_de_peche
+    qty: 1
+    price: 350
+    image: 4604980.gif
+    retro_id: 2015
+    retro_id_source: guess
+    source: wiki
+  - id: haka_pioche_de_mineur
+    item: pioche_de_mineur
+    qty: 1
+    price: 600
+    image: Pioche_de_mineur.gif
+    retro_id: 2016
+    retro_id_source: guess
+    source: wiki
+  - id: haka_hache_de_bucheron
+    item: hache_de_bucheron
+    qty: 1
+    price: 600
+    image: Hache_de_bûcheron.gif
+    retro_id: 2017
+    retro_id_source: guess
+    source: wiki
+  - id: haka_hache_de_ceremonie
+    item: hache_de_ceremonie
+    qty: 1
+    price: 800
+    image: 68820456.gif
+    retro_id: 2018
+    retro_id_source: guess
+    source: wiki
+  - id: haka_scie_a_metaux
+    item: scie_a_metaux
+    qty: 1
+    price: 1000
+    image: 64844713.gif
+    retro_id: 2019
+    retro_id_source: guess
+    source: wiki
+  - id: haka_loupe
+    item: loupe
+    qty: 1
+    price: 1000
+    image: Loupe.gif
+    retro_id: 2020
+    retro_id_source: guess
+    source: wiki
+  - id: haka_kit_de_couture
+    item: kit_de_couture
+    qty: 1
+    price: 1000
+    image: Kitcouture.gif
+    retro_id: 2021
+    retro_id_source: guess
+    source: wiki
+  - id: haka_hallebarde
+    item: hallebarde
+    qty: 1
+    price: 1000
+    image: 99917151.gif
+    retro_id: 2022
+    retro_id_source: guess
+    source: wiki
+  - id: haka_boite_de_the
+    item: boite_de_the
+    qty: 4
+    price: 1500
+    image: Boîte_de_thé.gif
+    retro_id: 2023
+    retro_id_source: guess
+    source: wiki
+  - id: haka_avis_de_recherche
+    item: avis_de_recherche
+    qty: 1
+    price: 0
+    price_per_level: 10
+    quest: au_voleur
+    image: (niveau___10)_PA_contre_1_avis_de_recherche.gif
+    retro_id: 2024
+    retro_id_source: guess
+    source: wiki
+  - id: haka_gant_vert
+    item: gant_vert
+    qty: 1
+    price: 100
+    quest: la_chasse_aux_animaux_dangereux
+    image: 97554642.gif
+    retro_id: 2025
+    retro_id_source: guess
+    source: wiki
+  - id: haka_parchemin_tachete_de_rouge
+    item: parchemin_tachete_de_rouge
+    qty: 1
+    price: 100
+    quest: la_chasse_aux_animaux_dangereux
+    image: 2340324.gif
+    retro_id: 2026
+    retro_id_source: guess
+    source: wiki
+items:
+  - id: sac_de_plantes
+    name: Sac de plantes
+    image: Sac_de_plantes.gif
+    category: artefact
+    subcategory: ressource
+    slot: ""
+    durability: 0
+    book_level: 0
+    source: wiki
+  - id: savon_de_marseille
+    name: Savon de Marseille
+    image: 36364245.gif
+    category: artefact
+    subcategory: caracteristique
+    slot: ""
+    durability: 0
+    book_level: 0
+    source: wiki
+  - id: loupe
+    name: Loupe
+    image: Loupe.gif
+    category: artefact
+    subcategory: ressource
+    slot: ""
+    durability: 0
+    book_level: 0
+    source: wiki
+  - id: boite_de_the
+    name: Boîte de thé
+    image: Boîte_de_thé.gif
+    category: artefact
+    subcategory: caracteristique
+    slot: ""
+    durability: 0
+    book_level: 0
+    source: wiki
