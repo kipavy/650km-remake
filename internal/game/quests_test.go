@@ -50,7 +50,11 @@ func TestQuestStepOrder(t *testing.T) {
 	if step, ok := QuestAt(&s, "le_tombeau_perdu"); !ok || step != "lieu_cache" {
 		t.Errorf("QuestAt: %q %v", step, ok)
 	}
-	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: step2}, now); err != nil || s.Quests["le_tombeau_perdu"].Step != "panneau_secret" {
+	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: step2}, now); !errors.Is(err, ErrRefused) {
+		t.Errorf("step 2 without the loupe: %v", err)
+	}
+	s.Inventory["loupe"] = 1 // lost at this step (wiki)
+	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: step2}, now); err != nil || s.Quests["le_tombeau_perdu"].Step != "panneau_secret" || s.Inventory["loupe"] != 0 {
 		t.Errorf("step 2: %v, %+v", err, s.Quests["le_tombeau_perdu"])
 	}
 }
@@ -200,7 +204,7 @@ func TestTreasureMapPieces(t *testing.T) {
 	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: content.QuestActionID("la_carte_au_tresor", "coffre")}, now); err != nil {
 		t.Fatal(err)
 	}
-	if !QuestDone(&s, "la_carte_au_tresor") || s.Inventory["boomerang_en_ivoire"] != 1 {
+	if !QuestDone(&s, "la_carte_au_tresor") || s.Inventory["boomerang_en_ivoire"] != 1 || s.Inventory["boite_de_the"] != 1 {
 		t.Errorf("chest: %+v %v", s.Quests, s.Inventory)
 	}
 }

@@ -74,17 +74,16 @@ func advanceWorld(s *State, c *content.Content, cfg config.Config, now time.Time
 }
 
 // worldKind is the handler of the actions whose Kind starts with prefix (content.WorldKindPrefixes, same order).
+// The events and the tickets have no cell action (the tickets are scratched from extras.html).
 type worldKind struct {
 	prefix string
 	do     func(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, in Input, now time.Time, res *Result) error
 }
 
 var worldKinds = []worldKind{
-	{"event_", doEvent},
 	{"haka_", doHaka},
 	{"ruin_", doRuin},
 	{"quest_", doQuest},
-	{"ticket_", doTicket},
 	{"nowel_", doNowel},
 	{"ancien_", doAncient},
 }

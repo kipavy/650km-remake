@@ -185,6 +185,53 @@ func TestNowelComaAtSeasonEnd(t *testing.T) {
 	}
 }
 
+// The animals of Nowel are animals of the bestiary, met on the snowy terrains: the loot of an event (4a) applies to
+// them like to any animal.
+func TestNowelAnimalsEventLoot(t *testing.T) {
+	c := loadData(t)
+	cfg := quietCfg()
+	met := map[string]bool{}
+	for _, row := range c.Islands["nowel"].Grid {
+		for _, id := range row {
+			for _, a := range c.Terrains[id].Animals {
+				met[a] = true
+			}
+		}
+	}
+	if !met["ours_de_nowel"] || !met["pingouin_de_nowel"] {
+		t.Fatalf("animals met on Nowel: %v", met)
+	}
+	at := paris(2026, 12, 20, 15, 0)
+	c.Events.Events = append(c.Events.Events, content.Event{ID: "test_nowel", Name: "Test", Kind: content.EventMicro, Source: "guess",
+		Effects: []content.EventEffect{{Type: content.EffectExtraLoot, Animal: "ours_de_nowel", Loot: map[string]int{"sucre_d_orge": 3}}}})
+	forceEvent(&cfg, "test_nowel", at.Add(-time.Hour), at.Add(time.Hour))
+	s := nowelPlayer(t, c, cfg, at)
+	if got := eventLoot(&s, c, cfg, at, c.Animals["ours_de_nowel"]); got["sucre_d_orge"] != 3 {
+		t.Errorf("event loot of the ours de Nowel: %v", got)
+	}
+	if got := eventLoot(&s, c, cfg, at.Add(2*time.Hour), c.Animals["ours_de_nowel"]); len(got) != 0 {
+		t.Errorf("after the event: %v", got)
+	}
+}
+
+// The gifts of the tree give the items defined by plan 4a (events.yaml, haka.yaml), without redefining them.
+func TestNowelGiftsWithItemsOf4a(t *testing.T) {
+	c := loadData(t)
+	prizes := map[string]bool{}
+	for _, g := range c.Nowel.Gifts {
+		for _, p := range g.Prizes {
+			for id := range p {
+				prizes[id] = true
+			}
+		}
+	}
+	for _, id := range []string{"savon_de_marseille", "kit_de_couture", "pierre_d_affutage", "fil_et_aiguille", "boite_de_pansements", "squelette_d_animal"} {
+		if _, ok := c.Items[id]; !ok || !prizes[id] {
+			t.Errorf("%s: item %v, prize %v", id, ok, prizes[id])
+		}
+	}
+}
+
 // One Grinch hunt per day (guess), and the sling must be equipped when it is an equippable item.
 func TestGrinchOncePerDayAndEquipped(t *testing.T) {
 	c := loadData(t)

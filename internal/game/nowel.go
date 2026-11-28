@@ -15,7 +15,8 @@ import (
 )
 
 // nowelModQuest is the State.Quests key of the moderators hunt: Step lists the cells already hit, Done once the bonnet
-// is given (Task 11 turns it into a data quest of plan 4b).
+// is given. It stays in Go (Task 11): the five moderators are hit in any order, which the sequential steps of the
+// data quests (plan 4b) do not express.
 const nowelModQuest = "nowel_moderateurs"
 
 // nowelCalendar opens Nowel every year from cfg.World.Nowel.From to Until (cfg.Location; guess: 15/12 to 05/01, the

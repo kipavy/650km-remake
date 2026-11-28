@@ -15,7 +15,6 @@ type WorldConfig struct {
 	Events   EventsConfig
 	Haka     HakaConfig
 	Ruins    RuinsConfig
-	Tickets  TicketsConfig
 	Nowel    NowelConfig
 	Ancients AncientsConfig
 }
@@ -29,7 +28,6 @@ func DefaultWorld() WorldConfig {
 		Events:   DefaultEvents(),
 		Haka:     DefaultHaka(),
 		Ruins:    DefaultRuins(),
-		Tickets:  DefaultTickets(),
 		Nowel:    DefaultNowel(),
 		Ancients: DefaultAncients(),
 	}
@@ -90,7 +88,6 @@ func applyWorld(c *Config, r *rawConfig, bad func(format string, args ...any)) {
 	applyEvents(&c.World.Events, r.Events, bad)
 	applyHaka(&c.World.Haka, r.Haka, bad)
 	applyRuins(&c.World.Ruins, r.Ruins, bad)
-	applyTickets(&c.World.Tickets, r.Tickets, bad)
 	applyNowel(&c.World.Nowel, r.Nowel, bad)
 	applyAncients(&c.World.Ancients, r.Ancients, bad)
 }

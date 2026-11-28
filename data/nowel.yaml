@@ -62,6 +62,7 @@ gifts:
       - machette_epaisse: 1
       - pansement: 1
       - poste_a_soudure: 1
+      - savon_de_marseille: 1
       - scalpel: 1
       - touillette_a_cafe: 1
     source: wiki
@@ -86,6 +87,7 @@ gifts:
     prizes:
       - balai_a_pelouse: 1
       - baril_de_vin: 1
+      - boite_de_pansements: 1
       - hache_de_bucheron: 1
       - marteau_pointe: 1
       - petite_scie_a_bois: 1
@@ -113,7 +115,11 @@ gifts:
     cost:
       sucre_d_orge: 150
     prizes:
+      - kit_de_couture: 1
+      - fil_et_aiguille: 1
+      - pierre_d_affutage: 1
       - sirop: 1
+      - squelette_d_animal: 1
       - tube_d_aspirine: 1
       - vaccin: 1
     source: wiki

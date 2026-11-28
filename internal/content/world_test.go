@@ -8,7 +8,7 @@ import (
 
 func TestIsWorldKind(t *testing.T) {
 	for kind, want := range map[string]bool{
-		"haka_trade": true, "ruin_move": true, "quest_step": true, "event_x": true, "ticket_x": true, "nowel_fly": true,
+		"haka_trade": true, "ruin_move": true, "quest_step": true, "event_x": false, "ticket_x": false, "nowel_fly": true,
 		"ancien_offer": true, "haka_": false, "move": false, "ruins_x": false, "": false,
 	} {
 		if got := IsWorldKind(kind); got != want {

@@ -32,6 +32,26 @@ func QuestAt(s *State, id string) (step string, ok bool) {
 	return p.Step, true
 }
 
+// questWants reports whether quest id is under way at a step that needs or consumes item, which the player lacks: the
+// quest offers of Haka (4a) are shown at that step only (avis de recherche at « traces », gant vert and parchemin
+// tacheté de rouge at « amanites »).
+func questWants(s *State, c *content.Content, id, item string) bool {
+	q, ok := c.Quests.ByID[id]
+	if !ok {
+		return false
+	}
+	if _, ok := QuestAt(s, id); !ok {
+		return false
+	}
+	i, ok := questStep(s, q)
+	if !ok {
+		return false
+	}
+	st := q.Steps[i]
+	need := st.Needs[item] + st.Consumes[item] + st.ConsumesPerLevel[item]*max(s.Level, 1)
+	return need > 0 && s.Inventory[item] < need
+}
+
 // advanceQuests, in Advance (through advanceRuin): every quest open to the player and not started is put on its first
 // step; a repeatable quest done starts over.
 func advanceQuests(s *State, c *content.Content) {

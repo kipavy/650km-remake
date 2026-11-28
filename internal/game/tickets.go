@@ -16,11 +16,6 @@ import (
 // ticketKey is the DailyDone key of a ticket game (minijeu=grattageRessource...): one ticket per game and per day.
 func ticketKey(minijeu string) string { return "ticket:" + minijeu }
 
-// doTicket performs an action of kind ticket_*: the tickets are scratched from extras.html (Scratch), never from a cell.
-func doTicket(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, in Input, now time.Time, res *Result) error {
-	return refuse("Action inconnue.")
-}
-
 // TicketsLeft is the number of tickets of game minijeu the player can still scratch today (cfg.Location): 1 or 0.
 func TicketsLeft(s *State, cfg config.Config, minijeu string, now time.Time) int {
 	if s.DailyDone[ticketKey(minijeu)] == dayIn(now, location(cfg)) {

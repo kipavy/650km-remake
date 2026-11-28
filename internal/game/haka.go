@@ -65,8 +65,8 @@ func hakaName(c *content.Content, o content.HakaOffer, price int) string {
 	return fmt.Sprintf("Troquer %d x %s contre %d points d'aventure", o.Qty, Name(c, o.Item), price)
 }
 
-// hakaOffers are the offers the player can see now: the stock of the week, then the quest offers of the quests under
-// way (QuestAt, plan 4b).
+// hakaOffers are the offers the player can see now: the stock of the week, then the quest offers of the quests whose
+// current step asks for the item (questWants, plan 4b).
 func hakaOffers(s *State, c *content.Content, cfg config.Config, now time.Time) []content.HakaOffer {
 	if len(c.Haka.Offers) == 0 {
 		return nil
@@ -84,7 +84,7 @@ func hakaOffers(s *State, c *content.Content, cfg config.Config, now time.Time) 
 		if o.Quest == "" {
 			continue
 		}
-		if _, ok := QuestAt(s, o.Quest); ok {
+		if questWants(s, c, o.Quest, o.Item) {
 			out = append(out, o)
 		}
 	}
