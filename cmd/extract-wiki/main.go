@@ -43,7 +43,16 @@ func run(wiki, out string) error {
 		"animals.yaml":   b.Animals,
 		"diseases.yaml":  b.Diseases,
 	}
+	for name, v := range b.Files { // the living world (plan 4): events.yaml, ruins/<île>.yaml...
+		if _, dup := files[name]; dup || filepath.IsAbs(name) || !filepath.IsLocal(name) {
+			return fmt.Errorf("extract: bad world file name %q", name)
+		}
+		files[name] = v
+	}
 	for name, v := range files {
+		if err := os.MkdirAll(filepath.Dir(filepath.Join(out, name)), 0o755); err != nil {
+			return err
+		}
 		if err := write(filepath.Join(out, name), v); err != nil {
 			return err
 		}

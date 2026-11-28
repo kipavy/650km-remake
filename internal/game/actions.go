@@ -67,6 +67,14 @@ func clone(s State) State {
 	out.Islands = slices.Clone(s.Islands)
 	out.Objectives = slices.Clone(s.Objectives)
 	out.Traps = slices.Clone(s.Traps)
+	out.Ruin = s.Ruin.clone()
+	out.Quests = cloneQuests(s.Quests)
+	out.Devotion = cloneMap(s.Devotion)
+	out.Offering = s.Offering.clone()
+	if s.NowelFrom != nil {
+		p := *s.NowelFrom
+		out.NowelFrom = &p
+	}
 	if s.Camp != nil {
 		p := *s.Camp
 		out.Camp = &p
@@ -168,6 +176,9 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 		}
 		return nil
 	}
+	if acts, ok := ruinAvailable(s, c, cfg, now); ok {
+		return acts
+	}
 	today := dayIn(now, location(cfg))
 	camp := atCamp(s)
 	var out []content.Action
@@ -191,6 +202,7 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 		}
 		out = append(out, a)
 	}
+	out = append(out, worldActions(s, c, cfg, now)...)
 	if onCrique(s, c) {
 		out = append(out, dolphinAction(cfg))
 	}
@@ -202,13 +214,14 @@ func Do(s *State, c *content.Content, cfg config.Config, r RNG, in Input, now ti
 	w := clone(*s)
 	Advance(&w, c, cfg, now)
 	res := Result{}
-	var err error
-	switch in.Action {
-	case ActionComaExit:
+	handled, err := ruinDo(&w, c, cfg, r, in, now, &res) // inside a ruin, 4b takes every input
+	switch {
+	case handled:
+	case in.Action == ActionComaExit:
 		err = leaveComa(&w, c, cfg, now, &res)
-	case ActionEat:
+	case in.Action == ActionEat:
 		err = eat(&w, c, in.Eat, &res)
-	case ActionDolphin:
+	case in.Action == ActionDolphin:
 		err = travel(&w, c, cfg, in.Island, &res)
 	default:
 		err = doCellAction(&w, c, cfg, r, in, now, &res)
@@ -312,7 +325,7 @@ func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Inp
 	}
 	var act content.Action
 	found := false
-	for _, a := range cellActions(s, c) {
+	for _, a := range append(cellActions(s, c), worldActions(s, c, cfg, now)...) {
 		if a.ID == in.Action {
 			act, found = a, true
 			break
@@ -321,6 +334,7 @@ func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Inp
 	if !found {
 		return refuse("Cette action n'est pas possible ici.")
 	}
+	act.Energy = actionEnergy(s, c, cfg, act, now) // events (4a); the branches below all read act.Energy
 	if !hasRequired(s, c, act) {
 		return refuse("Il vous manque un objet nécessaire.")
 	}
@@ -357,7 +371,7 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 	case "hunt", "hunt_marine":
 		return huntAction(s, c, cfg, r, act, now, res)
 	case "gather":
-		return gather(s, c, cfg, r, act, res)
+		return gather(s, c, cfg, r, act, now, res)
 	case "search":
 		// Crash-site searches that find nothing yet (retro: « Vous n'avez rien trouvé »); the gains are a guess.
 		s.Vitals[content.Energie] -= act.Energy
@@ -410,6 +424,9 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		addVital(s, content.Sante, napHealth)
 		res.Messages = append(res.Messages, fmt.Sprintf("Une bonne sieste enfin ! Vous récupérez 100%% d'énergie et %d%% de santé.", napHealth)) // retro text (joueur/pages, actionner.html)
 	default:
+		if k, ok := worldHandler(act.Kind); ok {
+			return k.do(s, c, cfg, r, act, in, now, res)
+		}
 		return refuse("Action inconnue.")
 	}
 	return nil

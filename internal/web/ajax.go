@@ -107,6 +107,9 @@ func (s *server) resolveAction(raw string) (in game.Input, msg string) {
 			return game.Input{Action: a.ID}, ""
 		}
 	}
+	if aid, ok := game.WorldActionID(s.content, id); ok { // plan 4: dynamic actions (Haka offers, quest steps...)
+		return game.Input{Action: aid}, ""
+	}
 	return in, "Action inconnue."
 }
 

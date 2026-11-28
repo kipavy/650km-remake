@@ -419,7 +419,7 @@ func TestValidateItemRetroIDs(t *testing.T) {
 
 // retroIDRanges are the ranges of the guessed retro_id of the ACTIONS (actions.yaml), reserved per plan so that the
 // plans can run in parallel without id collisions. Only actions are concerned: the guessed ids of the objects
-// (utiliser.html?id=3000..3060) and of the recipes (fabricable, 5000+) are other namespaces, in other URLs, and
+// (utiliser.html?id=3000..3065) and of the recipes (fabricable, 5000+) are other namespaces, in other URLs, and
 // may overlap these numbers without any conflict. 1990-1999 (built-in actions) is not here: Validate refuses it.
 var retroIDRanges = []struct {
 	plan     string

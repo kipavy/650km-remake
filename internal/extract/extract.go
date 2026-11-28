@@ -19,6 +19,15 @@ type Bundle struct {
 	Aptitudes []content.Aptitude
 	Animals   []content.Animal
 	Diseases  []content.Disease
+	// Files are the other files of data/, by path relative to it ("events.yaml", "ruins/shaolan.yaml"): the living world
+	// (plan 4), one extraction step per sub-plan (worldSteps).
+	Files map[string]any
+}
+
+// worldSteps are the extraction steps of the living world, each in the file of the sub-plan that owns it. They run
+// after the base content (they may add islands, terrains or animals, reconciled with the rest) and write in b.Files.
+var worldSteps = []func(dir string, b *Bundle, log *Log) error{
+	extractEvents, extractHaka, extractRuins, extractQuests, extractNowel, extractAncients,
 }
 
 const guessSlot = "outil"
@@ -57,6 +66,11 @@ func Extract(dir string) (*Bundle, *Log, error) {
 	}
 	if b.Diseases, err = diseases(dir, log); err != nil {
 		return nil, nil, err
+	}
+	for _, step := range worldSteps {
+		if err := step(dir, b, log); err != nil {
+			return nil, nil, err
+		}
 	}
 	reconcileAnimalsAndDiseases(b, log)
 	fixImages(b, dir, log)

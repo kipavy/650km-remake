@@ -28,6 +28,12 @@
   max: 30
   description: Chaque point de cette compétence augmente la probabilité de réussir à chasser un animal.
   source: retro
+- id: colonisation
+  name: Colonisation
+  max: 30
+  description: Augmente la quantité de ramassage de silex, de pierre, de fruits et légumes ainsi que d'os. Augmente les chances de trouver un artefact civilisé.
+  ancient: true
+  source: wiki
 - id: construction
   name: Construction
   max: 30
@@ -53,6 +59,18 @@
     maitrise_de_la_nature: 10
     scout: 20
   source: wiki
+- id: genie_logistique
+  name: Génie logistique
+  max: 30
+  description: Augmente la solidité des constructions du campement. Augmente la durée de conservation des denrées alimentaires.
+  ancient: true
+  source: wiki
+- id: instinct_predateur
+  name: Instinct prédateur
+  max: 30
+  description: Augmente la probabilité de réussir à chasser un animal. Donne un bonus à la valeur d'attaque. Augmente la probabilité de réussir à pêcher un poisson. Donne un bonus à la quantité de poisson ramassé.
+  ancient: true
+  source: wiki
 - id: logistique
   name: Logistique
   max: 30
@@ -60,6 +78,12 @@
   requires:
     bivouac: 30
     scout: 15
+  source: wiki
+- id: main_guerisseuse
+  name: Main guérisseuse
+  max: 30
+  description: Augmente la Résistance aux maladies. Réduit la durée des maladies. Augmente les points de Santé avec l'action Faire une sieste. Augmente vos chances de trouver d'autres joueurs avec l'action Chercher des survivants. Augmente la quantité de ramassage des coquillages.
+  ancient: true
   source: wiki
 - id: maitrise_de_l_eau
   name: Maîtrise de l'eau
@@ -139,4 +163,10 @@
     maitrise_de_l_eau: 10
     peche: 20
     scout: 10
+  source: wiki
+- id: symbiose
+  name: Symbiose
+  max: 30
+  description: Augmente la quantité de ramassage de bois, feuille et pierre. Augmente la durée du feu de camp. Augmente la Résistance aux maladies du feu de camp allumé. Apporte un bonus aux actions des compétences maîtrise du feu, de la terre et de l'eau.
+  ancient: true
   source: wiki

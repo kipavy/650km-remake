@@ -85,7 +85,12 @@
 
 ## Aptitudes
 
+- colonisation : aptitude des Anciens, montée seulement par son idole ; maximum 30 (guess, comme les autres)
+- genie_logistique : aptitude des Anciens, montée seulement par son idole ; maximum 30 (guess, comme les autres)
+- instinct_predateur : aptitude des Anciens, montée seulement par son idole ; maximum 30 (guess, comme les autres)
+- main_guerisseuse : aptitude des Anciens, montée seulement par son idole ; maximum 30 (guess, comme les autres)
 - medecine : 29 paliers illustrés au lieu de 30
+- symbiose : aptitude des Anciens, montée seulement par son idole ; maximum 30 (guess, comme les autres)
 
 ## Corrections
 
@@ -121,6 +126,7 @@
 - objet gant_gauche_en_cuir : "30913000.gif" absent des images archivées, remplacé par Gant_gauche_en_cuir.gif
 - objet gant_gauche_en_maille : "81278433.gif" absent des images archivées, remplacé par Gant_gauche_en_maille_.gif (nom de fichier proche)
 - objet gant_gauche_en_tissu : "38960753.gif" absent des images archivées, remplacé par Gant_gauche_en_tissu.gif
+- objet gobelet_a_cafe : "49820044.gif" absent des images archivées, remplacé par Gobelet_à_café.gif
 - objet griffe_droite_d_ours_blanc : "Griffedroiteours.gif" absent des images archivées, remplacé par Griffe_droite_d'ours_blanc.gif
 - objet griffe_gauche_d_ours_blanc : "Griffegaucheours.gif" absent des images archivées, remplacé par Griffe_gauche_d'ours_blanc.gif
 - objet hache_de_ceremonie : "600299.gif" absent des images archivées, remplacé par Hache_de_cérémonie.gif
@@ -169,6 +175,7 @@
 - objet livre_du_forgeron_2 : "Livre_forgeron_2.gif" absent des images archivées, remplacé par Livre_du_forgeron_2.gif
 - objet livre_du_forgeron_3 : "Livre_forgeron_3.gif" absent des images archivées, remplacé par Livre_du_forgeron_3.gif
 - objet livre_du_forgeron_4 : "61153051.gif" absent des images archivées, remplacé par Livre_du_forgeron_4.gif
+- objet lunettes_kaleidoscopiques : "71535233.gif" absent des images archivées, remplacé par Lunettes_kaléidoscopiques.gif
 - objet maillet_en_fonte : "18464623.gif" absent des images archivées, remplacé par Maillet_en_fonte.gif
 - objet manuel_de_survie_1 : "10026539.gif" absent des images archivées, remplacé par Manuel_de_survie_1.gif
 - objet manuel_de_survie_2 : "67220898.gif" absent des images archivées, remplacé par Manuel_de_survie_2.gif
@@ -183,13 +190,29 @@
 - objet sagaie_lourde : "35352569.gif" absent des images archivées, remplacé par Sagaie_lourde.gif
 - objet sarbacane_etrange : "56696334.gif" absent des images archivées, remplacé par Sarbacane_étrange.gif
 - objet slip_d_angelstar : "59929815.gif" absent des images archivées, remplacé par Slip_d'Angelstar.gif
+- objet touillette_a_cafe : "26568686.gif" absent des images archivées, remplacé par Touillette_à_café.gif
 - objet tube_d_aspirine : "Tube_aspirine.gif" absent des images archivées, remplacé par Tube_d'aspirine.gif
 - objet veste_brigandine : "69369086.gif" absent des images archivées, remplacé par Veste_brigandine.gif
 - objet veste_en_peau_d_ours_blanc : "Vesteours.gif" absent des images archivées, remplacé par Veste_en_peau_d'ours_blanc.gif
 
 ## Images manquantes
 
+- objet 1er_rouleau_de_rackham : "" absent des images archivées
+- objet 2eme_rouleau_de_rackham : "" absent des images archivées
+- objet 3eme_rouleau_de_rackham : "" absent des images archivées
+- objet 4eme_rouleau_de_rackham : "" absent des images archivées
+- objet 5eme_rouleau_de_rackham : "" absent des images archivées
+- objet anno_1487_le_29_decembre : "" absent des images archivées
+- objet defi_de_philouz : "" absent des images archivées
+- objet filet_a_papillons : "" absent des images archivées
+- objet grand_sac_a_papillons : "" absent des images archivées
+- objet grand_sac_a_papillons_plein : "" absent des images archivées
+- objet lettre_c_sur_un_bout_de_tissu : "" absent des images archivées
+- objet lettre_e_sur_un_bout_de_tissu : "" absent des images archivées
+- objet lettre_h_sur_un_bout_de_tissu : "" absent des images archivées
+- objet lettre_r_sur_un_bout_de_tissu : "" absent des images archivées
 - objet petit_moulin_a_eau_rudimentaire : "" absent des images archivées
+- objet saucisson_justin_boudou : "Saucisson_'Justin_Boudou'.gif" absent des images archivées
 
 ## Livres
 
@@ -233,11 +256,6 @@
 - animal renard : note « Donne +1 Graisse animale durant des évènements »
 - animal tatou : note « Donne +5 Graisse animale durant des évènements »
 - animal tigre : note « Donne +2 Graisse animale durant des évènements »
-- aptitude colonisation (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
-- aptitude genie_logistique (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
-- aptitude instinct_predateur (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
-- aptitude main_guerisseuse (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
-- aptitude symbiose (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
 - arbuste_a_guarana : action recolter_des_graines_de_guarana non modélisée, ignorée
 - artefact armoire_normande (Artefacts de ressource) ignoré : effet non modélisé
 - artefact baton_de_sourcier (Artefacts de caractéristiques) ignoré : effet non modélisé
@@ -293,6 +311,7 @@
 ## Objets et recettes
 
 - alambic_en_fer : livres divergents (fiche objet livre_de_chimie, Livres.wiki livre_de_metallurgie_4) ; livre_de_chimie retenu (majorité)
+- algues_gluantes (quete) est déjà une ressource ; pas d'objet créé
 - amidon : Coût de fabrication (map[casserole_en_tole:1 fruits_et_legumes:50], lot 2) l'emporte sur la fiche objet (map[casserole_en_tole:1 fruits_et_legumes:50], lot 5)
 - barque : catégorie tool (objet requis par une action ou barque)
 - bouclier_de_l_elu décrit aussi dans Vêtements ; fiche de Boucliers gardée
@@ -350,6 +369,7 @@
 - collet_tranchant : emplacement "outil" (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement
 - fievre : gravité 2 (guess, recherche §4)
 - grippe : gravité 4 (guess, recherche §4)
+- idoles des Anciens : retro_id d'objet 3061 à 3065 (guess) ; elles s'obtiennent par la prière (plan 4c), rien ne les donne encore
 - infection : gravité 2 (guess, recherche §4)
 - pecher : réussite et quantité de pêche tirées par le jeu (guess, recherche §3)
 - poison_leger : effet map[sante:-2] par heure (guess), le wiki indique « ??? »

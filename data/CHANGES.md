@@ -356,3 +356,34 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
   L'alignement « depuis le réveil » n'est pas implémenté ; ramassage 5 %, déplacement 2 %.
 - **Vérifié, inchangé** : fruits et légumes `spoil_per_day: 5` (déjà conforme au rétro) ; sieste du hamac : une fois par jour, +100 %
   d'énergie et +20 % de santé (déjà conforme). Le hamac se construit gratuitement depuis `campement.html` (comme le rétro), il n'est plus donné à l'installation.
+
+## Monde vivant (plan 4, socle)
+
+- **Objets de quête** (`items.yaml`, catégorie `quete`, `source: wiki`) : tous les objets de `Objets de quête.wiki` sont extraits une
+  fois pour toutes (lignes des tableaux à `<h3>` et sections qui sont un objet, comme « Gant vert »), sans `retro_id` ni recette. La
+  carte au trésor et ses morceaux gardent les ids de la capture (280-284). Un objet déjà connu ailleurs garde sa fiche (`algues_gluantes`
+  est une ressource). Rien ne les donne avant les sous-plans 4a, 4b et 4c. Le plan prévoyait la catégorie `quest` : le remake a déjà
+  `quete` (page `objets_quete.html`), gardée.
+- **Idoles des Anciens** (`Artefacts spéciaux.wiki`, catégorie `artefact`, sous-menu `speciaux`) : effet « +1 » à l'aptitude de
+  l'Ancien (`use.aptitude`, `wiki`), refusé au maximum de l'aptitude ; `retro_id` d'objet 3061 à 3065 (`guess`).
+- **Aptitudes des Anciens** (`aptitudes.yaml`, `ancient: true`) : Colonisation, Génie logistique, Instinct prédateur, Main
+  guérisseuse, Symbiose ; nom et sens `wiki`, maximum 30 comme les autres (`guess`). Aucun point d'aptitude ne s'y dépense ; elles
+  n'apparaissent dans `aptitudes.html` qu'une fois acquises. Leurs bonus chiffrés sont ceux du plan 4c (`guess`).
+
+Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit que dans la sienne (règle du plan 4).
+
+## Plan 4a — événements et Pirogue de Haka
+
+_(Section réservée au plan 4a.)_
+
+---
+
+## Plan 4b — ruines et quêtes
+
+_(Section réservée au plan 4b.)_
+
+---
+
+## Plan 4c — tickets, Nowel, Réveil des Anciens
+
+_(Section réservée au plan 4c.)_

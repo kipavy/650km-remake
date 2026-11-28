@@ -2,7 +2,7 @@ package extract
 
 // recipeRetroIDs are the fabricable= ids of fabriquer_objet.html, the retro object id of the product (284 is the carte au
 // trésor, read in the capture: objets/284/, see questRetro). The ids of the other recipes are a guess, frozen here (>= 5000,
-// clear of the usable objects 3000-3060): never renumber, a stale form would craft something else. A new recipe needs a
+// clear of the usable objects 3000-3065): never renumber, a stale form would craft something else. A new recipe needs a
 // line here, the extraction fails without it. The camp elements are built from campement.html and have none.
 var recipeRetroIDs = map[string]int{
 	"acier":                                 5007,

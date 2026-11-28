@@ -1,11 +1,13 @@
 package extract
 
 import (
+	"fmt"
 	"regexp"
 	"strconv"
 	"strings"
 
 	"km650/internal/content"
+	"km650/internal/wikitext"
 )
 
 const (
@@ -179,4 +181,47 @@ func weaponType(text string) string {
 		return weaponTypes[ID(m[1])]
 	}
 	return ""
+}
+
+const (
+	idolPage    = "Artefacts spéciaux"
+	idolSection = "Idoles des Anciens"
+	ancients    = 5 // Réveil des Anciens: one Ancient, idol and aptitude per starting island
+)
+
+// idolGainRe reads the « Effet » cell of an idol: "+1 [[Aptitudes#Génie_logistique|Génie logistique]]".
+var idolGainRe = regexp.MustCompile(`\+\s*(\d+)\s*\[\[Aptitudes#[^|\]]*\|([^\]]+)\]\]`)
+
+// idolItems extracts the idols of the Ancients (Artefacts spéciaux, « Idoles des Anciens »): single-use artefacts that
+// raise an aptitude of the Ancients for good. Their use is modelled (ItemUse.Aptitude); how they are obtained (the
+// prayer at a monument) is plan 4c.
+func idolItems(dir string, log *Log) ([]content.Item, error) {
+	src, err := readPage(dir, idolPage)
+	if err != nil {
+		return nil, err
+	}
+	var out []content.Item
+	for _, s := range sections(src) {
+		if s.Title != idolSection {
+			continue
+		}
+		for _, r := range wikitext.Table(s.Body) {
+			if len(r) < 3 {
+				continue
+			}
+			m := itemNameRe.FindStringSubmatch(r[1])
+			g := idolGainRe.FindStringSubmatch(r[2])
+			if m == nil || g == nil {
+				continue
+			}
+			name := strings.TrimSpace(wikitext.PlainText(m[1]))
+			out = append(out, content.Item{ID: ID(name), Name: name, Image: firstFile(r[0]), Category: artefact, Subcategory: "speciaux",
+				Use: &content.ItemUse{Aptitude: map[string]int{ID(g[2]): atoi(g[1])}}, Source: "wiki"})
+		}
+	}
+	if len(out) != ancients {
+		return nil, fmt.Errorf("extract: %d idols in %s, want %d", len(out), idolPage, ancients)
+	}
+	log.Add("Valeurs devinées", "idoles des Anciens : retro_id d'objet 3061 à 3065 (guess) ; elles s'obtiennent par la prière (plan 4c), rien ne les donne encore")
+	return out, nil
 }

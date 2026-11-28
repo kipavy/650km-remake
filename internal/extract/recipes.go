@@ -129,6 +129,12 @@ var itemRetroIDs = map[string]struct {
 	"sirop":                                 {3059, "guess"},
 	"tube_d_aspirine":                       {18, "retro"},
 	"vaccin":                                {3060, "guess"},
+	// idols of the Ancients (plan 4)
+	"idole_d_inaho":    {3061, "guess"},
+	"idole_de_karaho":  {3062, "guess"},
+	"idole_de_melanah": {3063, "guess"},
+	"idole_de_mokona":  {3064, "guess"},
+	"idole_de_shaolan": {3065, "guess"},
 }
 
 // artefact pages only contribute items that have a modelled use.
@@ -300,9 +306,17 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 	if err != nil {
 		return nil, nil, err
 	}
-	for _, it := range qItems {
-		if _, dup := items[it.ID]; dup {
-			log.Add(topicItems, "%s (objet de quête) existe déjà ; fiche de %s gardée", it.ID, items[it.ID].Source)
+	idols, err := idolItems(dir, log)
+	if err != nil {
+		return nil, nil, err
+	}
+	for _, it := range append(qItems, idols...) {
+		if isResource[it.ID] {
+			log.Add(topicItems, "%s (%s) est déjà une ressource ; pas d'objet créé", it.ID, it.Category)
+			continue
+		}
+		if prev, dup := items[it.ID]; dup {
+			log.Add(topicItems, "%s (objet de quête ou idole) existe déjà ; fiche %s (%s) gardée", it.ID, prev.Category, prev.Source)
 			continue
 		}
 		items[it.ID] = it

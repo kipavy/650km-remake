@@ -78,10 +78,12 @@
         <a id="mma6" href="/jeu/options.html"><i>Options</i></a>
         <a id="mma7" href="/jeu/profil.html"><i>Profil</i></a>
         <a id="mma8" href="/j_acegi_logout"><i>Déconnexion</i></a>
+        {{- template "bloc_monde_menu" .}}
     </div>
 
     <div id="maincol">
         <div id="content">
+            {{- template "bloc_monde_bandeau" .}}
             <div id="environnement">{{template "bloc_environnement" .}}</div>
 
             <div id="jeu">

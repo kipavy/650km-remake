@@ -4,6 +4,7 @@ import (
 	"fmt"
 	"math"
 	"strings"
+	"time"
 
 	"km650/internal/config"
 	"km650/internal/content"
@@ -28,6 +29,16 @@ var highAptitudes = map[string]string{"couper_": "bucheronnage", "excaver_": "ex
 // GatherBonus is the summed quantity bonus (0.6 = +60 %) for gathering resource,
 // capped at cfg.GatherBonusCap. Active artefact bonuses belong here too.
 func GatherBonus(s *State, c *content.Content, cfg config.Config, resource string) float64 {
+	return gatherBonus(s, c, cfg, resource, func(string) float64 { return 1 })
+}
+
+// gatherBonusAt is GatherBonus under the events at now (an event may multiply an aptitude's bonus, 4a).
+func gatherBonusAt(s *State, c *content.Content, cfg config.Config, resource string, now time.Time) float64 {
+	return gatherBonus(s, c, cfg, resource, func(apt string) float64 { return eventAptitudeMult(s, c, cfg, now, apt) })
+}
+
+// gatherBonus: aptMult scales the bonus of each aptitude.
+func gatherBonus(s *State, c *content.Content, cfg config.Config, resource string, aptMult func(aptitude string) float64) float64 {
 	bonus := 0.0
 	for _, g := range gatherAptitudes {
 		for _, r := range g.resources {
@@ -38,17 +49,19 @@ func GatherBonus(s *State, c *content.Content, cfg config.Config, resource strin
 			if g.scout {
 				per = cfg.GatherScoutPerPoint
 			}
-			bonus += per * float64(s.Aptitudes[g.aptitude])
+			bonus += per * float64(s.Aptitudes[g.aptitude]) * aptMult(g.aptitude)
 		}
 	}
 	for _, b := range s.Buffs {
 		bonus += b.Gather[resource]
 	}
+	bonus += ancientGatherBonus(s, c, cfg, resource)
 	return min(bonus, cfg.GatherBonusCap)
 }
 
 // gatherQuantity draws the amount found by act. An empty Quantity counts as normal.
-func gatherQuantity(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action) (int, bool) {
+// The events at now may multiply it (4a).
+func gatherQuantity(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, now time.Time) (int, bool) {
 	draw := func(rng [2]int) (float64, bool) {
 		if rng[1] < rng[0] {
 			return 0, false
@@ -70,15 +83,16 @@ func gatherQuantity(s *State, c *content.Content, cfg config.Config, r RNG, act 
 		q *= 1 + cfg.GatherHighPerPoint*float64(points)
 	case "small":
 		q, ok = draw(cfg.GatherSmall)
-		q *= 1 + GatherBonus(s, c, cfg, act.Yields)
+		q *= 1 + gatherBonusAt(s, c, cfg, act.Yields, now)
 	default:
 		base := cfg.GatherBase
 		if act.Min > 0 && act.Max >= act.Min {
 			base = [2]int{act.Min, act.Max} // range observed on the retro for this action
 		}
 		q, ok = draw(base)
-		q *= 1 + GatherBonus(s, c, cfg, act.Yields)
+		q *= 1 + gatherBonusAt(s, c, cfg, act.Yields, now)
 	}
+	q *= eventGatherMult(s, c, cfg, now, act)
 	n := int(math.Round(q))
 	if act.CampOnly && act.Requires != "" {
 		// Jardin ×1, jardin botanique ×2 (+100 %), potager ×3 (+200 %).
@@ -87,18 +101,19 @@ func gatherQuantity(s *State, c *content.Content, cfg config.Config, r RNG, act 
 	return n, ok
 }
 
-func gather(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, res *Result) error {
+func gather(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, now time.Time, res *Result) error {
 	if act.Yields == "" {
 		return refuse("Action indisponible.")
 	}
-	q, ok := gatherQuantity(s, c, cfg, r, act)
+	q, ok := gatherQuantity(s, c, cfg, r, act, now)
 	if !ok {
 		return refuse("Action indisponible.")
 	}
+	yields := eventGatherYield(s, c, cfg, now, act)
 	s.Vitals[content.Energie] -= act.Energy
-	s.Inventory[act.Yields] += q
-	res.Found = map[string]int{act.Yields: q}
-	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, act.Yields)))
+	s.Inventory[yields] += q
+	res.Found = map[string]int{yields: q}
+	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, yields)))
 	return nil
 }
 
