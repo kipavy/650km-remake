@@ -98,13 +98,9 @@ func mustExist(ctx context.Context, q querier, uid int64) error {
 	return nil
 }
 
-// blocksInvites reports whether uid refuses friend invitations (option of options.html; not blocked while the table
-// of the options does not exist).
+// blocksInvites reports whether uid refuses friend invitations (option of options.html).
 func blocksInvites(ctx context.Context, q querier, uid int64) (bool, error) {
 	var n int
-	if err := q.QueryRowContext(ctx, `SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'user_options'`).Scan(&n); err != nil || n == 0 {
-		return false, err
-	}
 	err := q.QueryRowContext(ctx, `SELECT COUNT(*) FROM user_options WHERE user_id = ? AND block_invites = 1`, uid).Scan(&n)
 	return n > 0, err
 }

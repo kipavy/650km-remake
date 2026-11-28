@@ -32,4 +32,12 @@ func (s *server) socialRoutes() {
 	s.handle("POST /jeu/troc.html", s.requireUser(http.HandlerFunc(s.trocPost)))
 	s.handle("GET /jeu/proposer_troc.html", s.jeuPage(http.HandlerFunc(s.proposerTroc)))
 	s.handle("POST /jeu/proposer_troc.html", s.requireUser(http.HandlerFunc(s.proposerTrocPost)))
+
+	// profil, correcteur de compte, options
+	s.handle("GET /jeu/profil.html", s.jeuPage(http.HandlerFunc(s.profil)))
+	s.handle("POST /jeu/profil.html", s.requireUser(http.HandlerFunc(s.profilPost)))
+	s.handle("GET /jeu/reparer_compte.html", s.requireUser(sameOriginOnly(http.HandlerFunc(s.reparerCompte))))
+	s.handle("GET /jeu/vider_cache.html", s.requireUser(sameOriginOnly(http.HandlerFunc(s.reparerCompte))))
+	s.handle("GET /jeu/options.html", s.requireUser(http.HandlerFunc(s.options)))
+	s.handle("POST /jeu/options.html", s.requireUser(http.HandlerFunc(s.optionsPost)))
 }

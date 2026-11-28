@@ -72,3 +72,16 @@ CREATE INDEX trades_to ON trades(to_uid, state);
 CREATE INDEX trades_from ON trades(from_uid, created_at);
 `)
 }
+
+func init() {
+	// options.html: no_flash (« désactiver les en-têtes flash »), no_bulles (« désactiver les infobulles »),
+	// block_invites (« bloquer les demandes d'amitié »)
+	register("3-004-options", `
+CREATE TABLE user_options (
+	user_id       INTEGER PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+	no_flash      INTEGER NOT NULL DEFAULT 0,
+	no_bulles     INTEGER NOT NULL DEFAULT 0,
+	block_invites INTEGER NOT NULL DEFAULT 0
+);
+`)
+}

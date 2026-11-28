@@ -1,0 +1,55 @@
+{{define "content"}}
+{{/* Source : [C]profil.html:268-345. Absents volontairement : le bloc « Soutien Patreon » (:328-334) et les
+     « Informations personnelles » (e-mail) : le remake n'envoie ni ne collecte d'e-mail. Le login et l'identifiant sont
+     ceux du joueur connecté. guess : les messages après validation (bloc flash). */}}
+{{template "flash" .Flash}}
+<div id="fond-inscription"><img src="/media/7/images/profil_vertical.jpg" alt="Modifier son profil"/></div>
+<div class="inscription">
+<style type="text/css">/* profil-cadre-20261114 : rester a gauche de l illustration (x=480) */ .inscription table{width:465px !important;table-layout:fixed;} .inscription table td{overflow:hidden;} .inscription input[type=password], .inscription input[type=text]{width:205px;max-width:205px;box-sizing:border-box;} .inscription p{max-width:465px;} .inscription table.validation{width:465px !important;}</style>
+    <form method="post">
+        <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+        <h2>Informations de connexion</h2>
+        <div class="souligne"></div>
+        <div class="spacer-10h"></div>
+        <table>
+            <tr>
+                <td>Login : </td>
+                <td><b>{{.Login}}</b> (ID: {{.ID}})</td>
+            </tr>
+            <tr>
+                <td>Mot de passe actuel :</td>
+                <td><input type="password" size="40" name="ancienPassword" autocomplete="current-password" /><br/><small>(obligatoire pour changer le mot de passe)</small></td>
+            </tr>
+            <tr>
+                    <td>Mot de passe :</td>
+                    <td><input type="password" size="40" name="password" autocomplete="new-password" /></td>
+            </tr>
+            <tr>
+                    <td>Mot de passe (confirmation) :</td>
+                    <td><input type="password" size="40" name="password2" autocomplete="new-password" /></td>
+            </tr>
+        </table>
+        <div class="spacer-10h"></div>
+        <table class="validation">
+            <tr>
+                <td></td>
+            </tr>
+            <tr>
+                <td>
+                    <div align="center">
+                        <input type="submit" value="Valider" class="submit" />
+                    </div>
+                </td>
+            </tr>
+        </table>
+    </form>
+    <div class="spacer-10h"></div>
+    <h2>Outil - Correcteur de compte</h2>
+    <div class="souligne"></div>
+    <div class="spacer-10h"></div>
+    <p>Si vous pensez avoir un problème avec votre compte (objectif de ressources en négatif,  <br/>stocks de ressources non valide etc...) vous pouvez essayer de le réparer en <a href="/jeu/reparer_compte.html">cliquant
+    ici</a>.</p><br/>
+    <p>Si vous avez un problème pour accéder à votre campement, vous pouvez essayer de le réparer en <a href="/jeu/vider_cache.html">cliquant ici</a>.</p>
+    <div class="spacer-10h"></div>
+</div>
+{{end}}

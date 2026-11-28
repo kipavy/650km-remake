@@ -42,7 +42,7 @@
                 <br/>({{.CoordDash}})
             {{end}}
 
-{{define "bloc_environnement"}}{{if and .Player .Player.Banner}}<img id="banniereimg" src="{{.Player.Banner}}" width="700" height="140" alt="{{.Player.Terrain}}" />{{else}}<object id="banniereobj" type="application/x-shockwave-flash" width="700" height="140" data="/media/7/images/header.swf">
+{{define "bloc_environnement"}}{{if and .Player .Player.Banner}}<img id="banniereimg" src="{{.Player.Banner}}" width="700" height="140" alt="{{.Player.Terrain}}" />{{else if not .Options.NoFlash}}<object id="banniereobj" type="application/x-shockwave-flash" width="700" height="140" data="/media/7/images/header.swf">
                 <param name="movie" value="/media/7/images/header.swf" />
             </object>{{end}}{{end}}
 
