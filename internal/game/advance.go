@@ -75,7 +75,7 @@ func advanceEnergy(s *State, cfg config.Config, mult float64, now time.Time) {
 	var step time.Duration
 	hourly := cfg.EnergyMode != config.EnergyContinuous // the retro mode is the default
 	if hourly {
-		n = localHourTicks(s.LastEnergy, now, location(cfg))
+		n = tickBoundaries(s.LastEnergy, now, location(cfg), energyTick(cfg), 100)
 	} else {
 		step = energyStep(cfg)
 		n = stepTicks(s.LastEnergy, now, step)

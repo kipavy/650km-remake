@@ -76,7 +76,7 @@ func NewState(c *content.Content, cfg config.Config, start Pos, now time.Time) S
 		Level:      1,
 		Aptitudes:  map[string]int{},
 		LastHour:   hourFloor(now),
-		LastEnergy: now.UTC().Truncate(energyStep(cfg)),
+		LastEnergy: newLastEnergy(cfg, now),
 		LastDay:    dayIn(now, location(cfg)),
 		ShopDay:    dayIn(now, location(cfg)), // no allowance on day 0
 		Created:    now.UTC(),
@@ -103,4 +103,13 @@ func visit(s *State, p Pos) {
 // IsVisited reports whether the player has discovered p.
 func IsVisited(s *State, p Pos) bool {
 	return slices.Contains(s.Visited[p.Island], content.CellLabel(p.Row, p.Col))
+}
+
+// newLastEnergy is the energy clock of a new state: the creation instant in the hourly mode (its steps follow the
+// local time, so a UTC truncation could count a step that was not crossed), the step boundary in the continuous mode.
+func newLastEnergy(cfg config.Config, now time.Time) time.Time {
+	if cfg.EnergyMode == config.EnergyContinuous {
+		return now.UTC().Truncate(energyStep(cfg))
+	}
+	return now.UTC()
 }

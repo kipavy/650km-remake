@@ -62,5 +62,11 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | books.other_chance | 0.25 |
 | travel.energy | 5 |
 | craft_energy | 0 |
-| energy.every (mode continu seulement ; le palier horaire est retro) | 1h0m0s |
+| energy.mode (retro : palier ; continu = V2) | hourly |
+| energy.tick (durée et alignement du palier, deviné) | 1h0m0s |
+| energy.every (mode continu seulement) | 1h0m0s |
+| gain « campement » de l'installation (sans image) | aucune |
+| se_deplacer hors jungle (2 %) | 2 |
+| vieille épave : renommage rechercher_du_tissu | deviné |
+| ceuillir_des_fruits : minimum 1 (observé 4) | 1 à 10 |
 | decay.faim / soif / hygiene (alignement heure / demi-heure) | 2 / 1 / 1 |

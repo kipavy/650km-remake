@@ -321,8 +321,7 @@ func TestAjaxComaRedirect(t *testing.T) {
 		s.Pos = game.Pos{Island: "test", Row: 4, Col: 4}
 		s.Vitals[content.Sante] = 1
 	})
-	// TODO Task 5: the retro goes to coma.html; ajax.js can only reload jouer.html ("true"), so jouer.html must redirect
-	// to coma.html while the player is in a coma, and this test must then follow that redirect.
+	// the retro goes to coma.html; ajax.js can only reload jouer.html ("true"), which redirects to coma.html during a coma
 	r := e.act(t, c, "chasser")
 	if len(r.Blocks) != 2 || strings.TrimSpace(r.Blocks[0]) != "1" || !strings.Contains(r.Blocks[1], "true") {
 		t.Fatalf("answer %q", r.Raw)
@@ -330,8 +329,11 @@ func TestAjaxComaRedirect(t *testing.T) {
 	if !e.state(t).InComa {
 		t.Fatal("not in a coma")
 	}
-	if body := e.get(t, c, "/jeu/jouer.html"); !strings.Contains(body, "dans le coma") {
-		t.Error("jouer.html does not show the coma")
+	if rec := e.do(t, "GET", "/jeu/jouer.html", nil, c); rec.Code != http.StatusFound || rec.Header().Get("Location") != "/jeu/coma.html" {
+		t.Errorf("jouer.html: status %d, Location %q, want 302 /jeu/coma.html", rec.Code, rec.Header().Get("Location"))
+	}
+	if body := e.get(t, c, "/jeu/coma.html"); !strings.Contains(body, "Vous êtes dans le coma") {
+		t.Error("coma.html does not show the coma")
 	}
 }
 
@@ -441,7 +443,7 @@ func TestJouerActionLinksAreBound(t *testing.T) {
 	// the result is shown on campement.html
 	rec = e.ajaxGet(t, c, "/jeu/actionner.html?id=4000", sameOrigin)
 	if f := flashCookie(rec); f != nil {
-		if body := e.do(t, "GET", "/jeu/campement.html", nil, c, f).Body.String(); !strings.Contains(body, `id="message`) {
+		if body := e.do(t, "GET", "/jeu/campement.html", nil, c, f).Body.String(); !strings.Contains(body, `id="information"`) || !strings.Contains(plain(body[strings.Index(body, `id="information"`):]), ".") {
 			t.Error("campement.html does not show the result")
 		}
 	}
@@ -522,5 +524,29 @@ func TestChoixRefusedFlash(t *testing.T) {
 	}
 	if strings.Contains(e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String(), `id="message-erreur"`) {
 		t.Error("flash shown twice")
+	}
+}
+
+// TestAjaxCrashSiteSearches plays the two searches of the crash site B3 through action.html, as the retro's page does:
+// the message is in block 2 and each costs 5 % of energy.
+func TestAjaxCrashSiteSearches(t *testing.T) {
+	e := newEnvWith(t, "../../assets", "../../data", nil, nil)
+	c := e.player(t)
+	e.setState(t, func(s *game.State) {
+		s.Pos = game.Pos{Island: "shaolan", Row: 1, Col: 2} // B3
+		s.Vitals[content.Energie] = 100
+	})
+	for _, tc := range []struct {
+		id     string
+		text   string
+		energy int
+	}{{"28", "Vous n'avez rien trouvé", 95}, {"19", "Vous n'avez trouvé aucun survivant", 90}} {
+		r := e.ajaxID(t, c, tc.id)
+		if r.Err() || !strings.Contains(html.UnescapeString(r.Text()), tc.text) {
+			t.Errorf("id %s: %q (error %v)", tc.id, r.Text(), r.Err())
+		}
+		if got := e.state(t).Vitals[content.Energie]; got != tc.energy {
+			t.Errorf("id %s: energy %d, want %d", tc.id, got, tc.energy)
+		}
 	}
 }

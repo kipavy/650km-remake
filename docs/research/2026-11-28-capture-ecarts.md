@@ -565,6 +565,8 @@ Constats :
 - Jungle sans outil : Chasser, Cueillir des fruits, Installer son campement, Ramasser des feuilles, Ramasser des ossements, Ramasser du bois (pas de « couper »).
 - Actions = `GET /jeu/action.html?id=<id>&t=<ms>` (AJAX), puis `GET /jeu/refresh_objectif.html?t=<ms>`.
 - Énergie : 100 % à 12:07 (réveil), aucune régénération visible entre 12:07 et 12:25. **Régénération par palier : +30 % d'un coup à chaque heure pleine** (heure de Paris ; 15 % → 45 % au passage de 14:00, aucune hausse entre deux heures pleines). Pas de régénération continue.
+- **Réserve sur le palier horaire (revue de la tâche 4)** : l'énergie est à 43 % à 12:27 et toujours à 43 % à 13:01 (heure de Paris), donc **pas de palier à 13:00** ; le seul palier vu (+30) se situe entre 13:43 et 14:19. L'« heure pleine » est donc contredite. Hypothèses ouvertes : palier toutes les 2 h aux heures paires, ou toutes les N heures depuis un instant de référence (réveil du coma à 12:07). Relevés de 15:00 et 16:00 en cours ; la valeur sera réglée après eux. Le remake les rend paramétrables (`energy.tick`, 1 h par défaut, `guess`, alignement sur les multiples du palier depuis minuit local ; `since_wake` non implémenté).
+- Feuilles : un 10 a été observé à 12:24:08Z, la plage est 1–10 (et non 1–9). Fruits : minimum observé 4, 1 est un `guess`.
 - Hamac : construction gratuite au niveau 1, sieste 1 fois par jour : +100 % d'énergie, +20 % de santé (texte « Une bonne sieste enfin ! Vous récupérez 100% d'énergie et 20% de santé. »).
 - Fruits et légumes : « Périssables : 5 unités perdues chaque jour ».
 - Niveau 1 : objectifs « Posséder » 50 feuille, 50 bois, 50 pierre, 1 abri de fortune, 1 récupérateur d'eau ; passer le niveau ne coûte pas d'énergie.

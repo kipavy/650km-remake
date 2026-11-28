@@ -257,8 +257,8 @@ var retroIDs = map[string]retroID{
 	"ramasser_du_bois":                              {6, "retro"},  // a#6
 	"rechercher_de_la_tole":                         {26, "retro"}, // [J]jouer.html:841 a#26 "Rechercher de la tôle" (ex ramasser_des_toles)
 	"rechercher_du_tissu":                           {27, "retro"}, // [J]jouer.html:841 a#27 "Rechercher du tissu" (ex ramasser_du_tissu)
-	"chercher_des_survivants":                       {19, "retro"}, // joueur/pages, site de crash "Chercher des survivants"
-	"rechercher_un_objet_civilise":                  {28, "retro"}, // joueur/pages, site de crash "Rechercher un objet civilisé"
+	"chercher_des_survivants":                       {19, "retro"}, // [J]jouer.html:841 a#19 "Chercher des survivants", site de crash
+	"rechercher_un_objet_civilise":                  {28, "retro"}, // [J]jouer.html:847 a#28 "Rechercher un objet civilisé", site de crash
 	"rechercher_du_vieux_tissu_pirate":              {1025, "guess"},
 	"recolter_des_champignons":                      {1026, "guess"},
 	"recolter_son_champ":                            {1027, "guess"},

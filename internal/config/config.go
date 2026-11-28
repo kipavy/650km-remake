@@ -10,8 +10,9 @@ import (
 
 type Config struct {
 	TimeMultiplier        float64
-	EnergyMode            string // EnergyHourly (retro, default) or EnergyContinuous (V2 2009)
-	EnergyRegen           int    // points per full hour (hourly) or per EnergyRegenEvery (continuous)
+	EnergyMode            string        // EnergyHourly (retro, default) or EnergyContinuous (V2 2009)
+	EnergyTick            time.Duration // hourly mode: length of a step, aligned on multiples of it from local midnight
+	EnergyRegen           int           // points per full hour (hourly) or per EnergyRegenEvery (continuous)
 	EnergyRegenEvery      time.Duration
 	Decay                 map[content.Vital]int
 	ComaDuration          time.Duration
@@ -57,6 +58,7 @@ func Default() Config {
 	return Config{
 		TimeMultiplier:        1,
 		EnergyMode:            EnergyHourly,
+		EnergyTick:            time.Hour,
 		EnergyRegen:           30,
 		EnergyRegenEvery:      time.Hour,
 		Decay:                 map[content.Vital]int{content.Faim: 2, content.Soif: 1, content.Hygiene: 1},

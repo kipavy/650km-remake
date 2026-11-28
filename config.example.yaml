@@ -15,9 +15,10 @@ time:
   timezone: "Europe/Paris"
 
 energy:
-  mode: "hourly"           # retro, observed in play 2026-11-28: +regen at once on every full hour (time.timezone), not continuous
-                           # V2 (2009): "continuous" with regen: 15 and every: "1h"
-  regen: 30                # retro: +30 % per full hour (V2: 15 %/h)
+  mode: "hourly"           # retro, observed 2026-11-28: +regen at once on each tick, not continuous (V2: "continuous", regen: 15, every: "1h")
+  tick: "1h"               # guess: length of a tick, aligned on multiples of it from the local midnight (time.timezone). The readings
+                           # show no tick at 13:00 and one between 13:43 and 14:19: 2h (even hours) is not ruled out
+  regen: 30                # retro: +30 % per tick (V2: 15 %/h)
   every: "1h"              # continuous mode only: points regained every `every`
 
 decay:                     # guess: ticks aligned on the hour / half hour

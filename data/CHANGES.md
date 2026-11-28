@@ -341,12 +341,16 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
   (id 28, « Vous n'avez rien trouvé »), kind `search`, 5 %, site de crash uniquement. Ids et messages `retro`, gains `guess`
   (aucun pour l'instant). Le wiki liste « Chercher des survivants » sur la ruine et la statue de l'Ancien : non repris, non observé.
   - `ceuillir_des_fruits` : nom « Cueillir des fruits » (l'id garde la faute du wiki), 1 à 10 (`retro`).
-  `ramasser_des_feuilles` 1 à 9 et `ramasser_du_bois` 1 à 10 (`retro`). `min`/`max` d'une action `gather` bornent désormais le tirage.
+  `ramasser_des_feuilles` 1 à 10 et `ramasser_du_bois` 1 à 10 (`retro`). Pour les fruits, le maximum 10 est observé mais le minimum 1 est un `guess` (minimum observé : 4). `min`/`max` d'une action `gather` bornent désormais le tirage.
   - `installer_son_campement` : 5 % d'énergie (le wiki disait 0), `retro`. Le message est « Vous récupérez 1 campement ».
-  - `se_deplacer` : 2 %, `retro` (observé en jungle, les autres terrains restent à 2 % par défaut, `guess`).
+  - `se_deplacer` : 2 %, `retro` (observé en jungle ; les autres terrains restent à 2 %, `guess`).
+  - Le renommage sur la vieille épave (`rechercher_du_tissu`) est un `guess` : observé sur le site de crash seulement.
+  - Le gain « campement » de l'installation n'a pas d'image (`guess`).
 - **`items.yaml`** : `graines_de_guarana` n'agit que si l'énergie est de 50 % ou moins (`use.max_energy: 50`, `retro`, boutique.html:300).
-- **Config** : `coma.duration` 1 h (V2 : 4 h) ; énergie par palier horaire (`energy.mode: hourly`, +30 % à chaque heure pleine de
-  Paris, V2 : continu 15 %/h) ; ramassage 5 %, déplacement 2 %.
+- **Config** : `coma.duration` 1 h (V2 : 4 h) ; énergie par palier (`energy.mode: hourly`, +30 % à chaque palier, V2 : continu 15 %/h) ;
+  la durée du palier (`energy.tick`, 1 h) et son alignement (multiples du palier depuis minuit local) sont des `guess` : les relevés
+  montrent 43 % à 12:27 comme à 13:01 (pas de palier à 13:00) et un seul palier entre 13:43 et 14:19 (2 h aux heures paires non exclu).
+  L'alignement « depuis le réveil » n'est pas implémenté ; ramassage 5 %, déplacement 2 %.
 - **Vérifié, inchangé** : fruits et légumes `spoil_per_day: 5` (déjà conforme au rétro) ; sieste du hamac : une fois par jour, +100 %
   d'énergie et +20 % de santé (déjà conforme). Le hamac est encore donné à l'installation du campement (gratuit, équivalent au rétro
   qui le fait construire gratuitement au niveau 1) : la construction elle-même relève de la fabrication (tâche 7).

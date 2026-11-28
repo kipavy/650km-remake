@@ -18,7 +18,7 @@ import (
 
 // shopSection holds what the capture gives for a section; other sections have neither image nor text.
 var shopSection = map[string]struct{ Image, Effect string }{
-	"Graines de guarana": {"guarana.jpg", "Chaque graine redonne 50 % d'énergie à ton survivant, chaque sachet de thé 30 %."},
+	"Graines de guarana": {"guarana.jpg", "Chaque graine redonne 50 % d'énergie à ton survivant (quand son énergie est à 50 % ou moins), chaque sachet de thé 30 %."},
 	"Pets de lapin":      {"lapin.jpg", "Le pet de lapin sort ton survivant du coma immédiatement."},
 }
 

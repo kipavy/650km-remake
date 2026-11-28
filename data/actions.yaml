@@ -412,7 +412,7 @@
   camp_only: false
   vital: ""
   min: 1
-  max: 9
+  max: 10
   source: retro
 - id: ramasser_des_galets
   name: Ramasser des galets

@@ -277,3 +277,20 @@ func TestLoadEnergyMode(t *testing.T) {
 		t.Error("default mode must be hourly")
 	}
 }
+
+func TestLoadEnergyTick(t *testing.T) {
+	p := filepath.Join(t.TempDir(), "c.yaml")
+	if err := os.WriteFile(p, []byte("energy:\n  tick: 2h\n"), 0o600); err != nil {
+		t.Fatal(err)
+	}
+	c, err := Load(p)
+	if err != nil || c.EnergyTick != 2*time.Hour || Default().EnergyTick != time.Hour {
+		t.Errorf("%v %v", err, c.EnergyTick)
+	}
+	if err := os.WriteFile(p, []byte("energy:\n  tick: 0s\n"), 0o600); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := Load(p); err == nil || !strings.Contains(err.Error(), "energy.tick") {
+		t.Errorf("zero tick accepted: %v", err)
+	}
+}

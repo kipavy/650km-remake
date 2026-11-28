@@ -27,6 +27,7 @@ type rawConfig struct {
 	} `yaml:"time"`
 	Energy struct {
 		Mode  string    `yaml:"mode"`
+		Tick  *duration `yaml:"tick"`
 		Regen *int      `yaml:"regen"`
 		Every *duration `yaml:"every"`
 	} `yaml:"energy"`
@@ -161,6 +162,7 @@ func Load(path string) (Config, error) {
 	set(&c.AdminPassword, r.Admin.Password)
 	set(&c.TimeMultiplier, r.Time.Multiplier)
 	setStr(&c.EnergyMode, r.Energy.Mode)
+	setDur(&c.EnergyTick, r.Energy.Tick)
 	set(&c.EnergyRegen, r.Energy.Regen)
 	setDur(&c.EnergyRegenEvery, r.Energy.Every)
 	setDur(&c.ComaDuration, r.Coma.Duration)
@@ -242,6 +244,9 @@ func Load(path string) (Config, error) {
 	}
 	if c.EnergyMode != EnergyHourly && c.EnergyMode != EnergyContinuous {
 		bad("energy.mode: must be %q or %q, got %q", EnergyHourly, EnergyContinuous, c.EnergyMode)
+	}
+	if c.EnergyTick < time.Minute {
+		bad("energy.tick: must be >= 1m, got %v", c.EnergyTick)
 	}
 	if c.EnergyRegen < 0 {
 		bad("energy.regen: must be >= 0, got %d", c.EnergyRegen)

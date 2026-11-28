@@ -8,7 +8,7 @@ import "km650/internal/content"
 // retroRanges are the quantities seen per gathering action: [min, max] of the amount found.
 var retroRanges = map[string][2]int{
 	"ceuillir_des_fruits":   {1, 10},
-	"ramasser_des_feuilles": {1, 9},
+	"ramasser_des_feuilles": {1, 10},
 	"ramasser_du_bois":      {1, 10},
 	"ramasser_des_toles":    {2, 10},
 	"ramasser_du_tissu":     {1, 6},
@@ -36,17 +36,22 @@ func applyRetro(out []content.Action, log *Log) []content.Action {
 		if r, ok := retroRanges[old]; ok {
 			a.Min, a.Max, a.Source = r[0], r[1], "retro"
 			log.Add("Valeurs observées (retro)", "%s : quantité %d à %d", old, r[0], r[1])
+			if old == "ceuillir_des_fruits" {
+				log.Add("Valeurs devinées", "ceuillir_des_fruits : minimum 1 deviné (guess), le minimum observé est 4 ; maximum 10 observé")
+			}
 		}
 		if r, ok := retroRenames[old]; ok {
 			a.ID, a.Name = r.ID, r.Name
 			log.Add("Valeurs observées (retro)", "%s renommée %s (« %s »)", old, r.ID, r.Name)
+			log.Add("Valeurs devinées", "%s : le renommage s'applique aussi à la vieille épave (guess), observé sur le site de crash seulement", r.ID)
 		}
 		switch a.ID {
 		case "ceuillir_des_fruits":
 			a.Name = "Cueillir des fruits" // the wiki misspells it; the id stays
 		case "se_deplacer":
 			a.Source = "retro" // 2 % (jungle); the other terrains are a guess at 2 %
-			log.Add("Valeurs observées (retro)", "se_deplacer : 2 %% d'énergie (jungle), les autres terrains devinés à 2 %%")
+			log.Add("Valeurs observées (retro)", "se_deplacer : 2 %% d'énergie observé en jungle")
+			log.Add("Valeurs devinées", "se_deplacer : 2 %% d'énergie hors jungle (guess)")
 		case "installer_son_campement":
 			a.Energy, a.Source = actionEnergy, "retro"
 			log.Add("Valeurs observées (retro)", "installer_son_campement : 5 %% d'énergie (le wiki disait 0)")

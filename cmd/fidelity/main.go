@@ -139,7 +139,13 @@ func Report(c *content.Content, cfg config.Config) string {
 		{"books.other_chance", fmt.Sprint(cfg.BookOtherChance)},
 		{"travel.energy", fmt.Sprint(cfg.Travel.Energy)},
 		{"craft_energy", fmt.Sprint(cfg.CraftEnergy)},
-		{"energy.every (mode continu seulement ; le palier horaire est retro)", cfg.EnergyRegenEvery.String()},
+		{"energy.mode (retro : palier ; continu = V2)", cfg.EnergyMode},
+		{"energy.tick (durée et alignement du palier, deviné)", cfg.EnergyTick.String()},
+		{"energy.every (mode continu seulement)", cfg.EnergyRegenEvery.String()},
+		{"gain « campement » de l'installation (sans image)", "aucune"},
+		{"se_deplacer hors jungle (2 %)", fmt.Sprint(c.Actions["se_deplacer"].Energy)},
+		{"vieille épave : renommage rechercher_du_tissu", "deviné"},
+		{"ceuillir_des_fruits : minimum 1 (observé 4)", fmt.Sprintf("%d à %d", c.Actions["ceuillir_des_fruits"].Min, c.Actions["ceuillir_des_fruits"].Max)},
 		{"decay.faim / soif / hygiene (alignement heure / demi-heure)", fmt.Sprintf("%d / %d / %d", cfg.Decay[content.Faim], cfg.Decay[content.Soif], cfg.Decay[content.Hygiene])},
 	}
 	for _, r := range rows {
