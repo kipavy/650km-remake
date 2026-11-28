@@ -80,17 +80,32 @@ func (s *server) routes() {
 	s.mux.HandleFunc("POST /j_security_check", s.login)
 	s.mux.HandleFunc("/j_acegi_logout", s.logout)
 
-	s.mux.Handle("GET /jeu/jouer.html", s.requireUser(http.HandlerFunc(s.jouer)))
-	s.mux.Handle("POST /jeu/action.html", s.requireUser(s.action()))
-	s.mux.Handle("GET /jeu/inventaire.html", s.requireUser(http.HandlerFunc(s.inventaire)))
-	s.mux.Handle("POST /jeu/inventaire.html", s.requireUser(s.equipPost()))
-	s.mux.Handle("GET /jeu/fabrication.html", s.requireUser(http.HandlerFunc(s.fabrication)))
-	s.mux.Handle("POST /jeu/fabrication.html", s.requireUser(s.craftPost()))
-	s.mux.Handle("GET /jeu/campement.html", s.requireUser(http.HandlerFunc(s.campement)))
-	s.mux.Handle("GET /jeu/aptitudes.html", s.requireUser(http.HandlerFunc(s.aptitudes)))
-	s.mux.Handle("GET /jeu/carte.html", s.requireUser(http.HandlerFunc(s.carte)))
+	s.mux.Handle("GET /jeu/jouer.html", s.jeuPage(http.HandlerFunc(s.jouer)))
+	// ajax.js sends "id=3&amp;t=…" (a literal &amp;): AllowQuerySemicolons, on this route only, keeps net/http from logging the ";" of every click.
+	s.mux.Handle("GET /jeu/action.html", http.AllowQuerySemicolons(s.requireUser(http.HandlerFunc(s.ajaxAction))))
+	s.mux.Handle("GET /jeu/actionner.html", s.requireUser(sameOriginOnly(s.comaGuard(http.HandlerFunc(s.actionner)))))
+	s.mux.Handle("GET /jeu/fabriquer_campement.html", s.requireUser(sameOriginOnly(s.comaGuard(http.HandlerFunc(s.fabriquerCampement)))))
+	s.mux.Handle("GET /jeu/objectifs.html", s.jeuPage(http.HandlerFunc(s.objectifs)))
+	s.mux.Handle("GET /jeu/coma.html", s.requireUser(http.HandlerFunc(s.coma)))
+	s.mux.Handle("GET /jeu/sortir_coma.html", s.requireUser(http.HandlerFunc(s.sortirComa)))
+	s.mux.Handle("GET /jeu/refresh_objectif.html", s.requireUser(http.HandlerFunc(s.refreshObjectif)))
+	s.mux.Handle("POST /jeu/action_choix.html", s.requireUser(s.choixPost()))
+	for _, def := range invPages {
+		s.mux.Handle("GET "+def.Path, s.jeuPage(s.inventairePage(def)))
+	}
+	s.mux.Handle("POST /jeu/equipement.html", s.requireUser(s.equipPost()))
+	s.mux.Handle("GET /jeu/utiliser.html", s.requireUser(http.HandlerFunc(s.utiliser)))
+	s.mux.Handle("GET /jeu/fabrication.html", s.jeuPage(http.HandlerFunc(s.fabrication)))
+	s.mux.Handle("POST /jeu/fabriquer_objet.html", s.requireUser(s.craftPost()))
+	s.mux.Handle("GET /jeu/campement.html", s.jeuPage(http.HandlerFunc(s.campement)))
+	s.mux.Handle("GET /jeu/aptitudes.html", s.jeuPage(http.HandlerFunc(s.aptitudes)))
+	s.mux.Handle("GET /jeu/carte.html", s.jeuPage(http.HandlerFunc(s.carte)))
 	s.mux.Handle("POST /jeu/aptitudes.html", s.requireUser(s.allocatePost()))
-	s.mux.Handle("POST /jeu/niveau.html", s.requireUser(s.levelUpPost()))
+	s.mux.Handle("POST /jeu/niveau_suivant.html", s.requireUser(s.levelUpPost("/jeu/objectifs.html")))
+	s.mux.Handle("POST /jeu/se_nourrir.html", s.requireUser(s.seNourrirPost()))
+	for _, p := range bientotPages {
+		s.mux.Handle("GET /jeu/"+p+".html", s.jeuPage(http.HandlerFunc(s.bientot)))
+	}
 	s.mux.Handle("GET /jeu/boutique.html", s.requireUser(http.HandlerFunc(s.boutique)))
 	s.mux.Handle("POST /jeu/boutique.html", s.requireUser(s.buyPost()))
 

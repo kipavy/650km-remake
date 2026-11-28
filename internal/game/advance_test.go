@@ -55,9 +55,11 @@ func TestAdvanceHourlyDecay(t *testing.T) {
 	}
 }
 
+// V2-style continuous regeneration (energy.mode: continuous): 30 points every 30 minutes here.
 func TestAdvanceEnergyHalfHours(t *testing.T) {
 	c := loadMini(t)
 	cfg := config.Default()
+	cfg.EnergyMode, cfg.EnergyRegenEvery = config.EnergyContinuous, 30*time.Minute
 	s := NewState(c, config.Default(), start, utc(2026, 11, 21, 10, 10))
 	s.Vitals[content.Energie] = 10
 	Advance(&s, c, cfg, utc(2026, 11, 21, 11, 40))
@@ -117,7 +119,7 @@ func TestAdvanceComaOnce(t *testing.T) {
 	if !s.InComa {
 		t.Fatal("expected coma")
 	}
-	if want := utc(2026, 11, 21, 12, 0).Add(4 * time.Hour); !s.ComaUntil.Equal(want) {
+	if want := utc(2026, 11, 21, 12, 0).Add(time.Hour); !s.ComaUntil.Equal(want) {
 		t.Errorf("ComaUntil = %v, want %v", s.ComaUntil, want)
 	}
 	if got := s.Vitals[content.Sante]; got != 0 {
@@ -223,7 +225,7 @@ func TestAdvanceMultiplier(t *testing.T) {
 	s.Vitals[content.Sante] = 1
 	s.Vitals[content.Soif] = 0
 	Advance(&s, c, cfg, utc(2026, 11, 21, 11, 5))
-	if want := utc(2026, 11, 21, 13, 0); !s.InComa || !s.ComaUntil.Equal(want) {
+	if want := utc(2026, 11, 21, 11, 30); !s.InComa || !s.ComaUntil.Equal(want) {
 		t.Errorf("coma = %v until %v, want until %v", s.InComa, s.ComaUntil, want)
 	}
 }

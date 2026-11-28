@@ -96,10 +96,19 @@ async function doStep(page, step) {
       const f = document.querySelector('form#seNourrir') || document.querySelector('form[action*="se_nourrir"]');
       if (!f) return false;
       for (const [k, v] of Object.entries(eat)) { const i = f.elements.namedItem(k); if (i) i.value = String(v); }
-      f.requestSubmit ? f.requestSubmit() : f.submit(); return true;
+      // Submit after evaluate returns: a navigation inside evaluate destroys its context.
+      setTimeout(() => f.submit(), 100); return true;
     }, step.eat);
     if (!ok) return { skipped: 'formulaire se nourrir absent' };
-    await page.waitForLoadState('domcontentloaded').catch(() => {});
+    await page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {});
+    if (!/\/jeu\/jouer\.html/.test(page.url())) return load(page);
+  } else if (step.goto) {
+    // Plain navigation to a game page (e.g. /jeu/niveau_suivant.html); the page is always saved.
+    await page.goto(new URL(step.goto, BASE).href, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await sleep(2500);
+    const name = `${now().replace(/[:.]/g, '-')}-goto-${step.goto.replace(/^\//, '').replace(/[^\w.-]+/g, '_')}`;
+    writeFileSync(`${D}/pages/${name}`, await page.content());
+    if (!/\/jeu\/jouer\.html/.test(page.url())) return load(page);
   } else return { skipped: 'étape inconnue' };
   await sleep(3500);
   return page.evaluate(READ);
@@ -125,9 +134,10 @@ async function crawl(page) {
 async function cycle(page) {
   const plan = { ...DEFAULT_PLAN, ...readJSON(`${D}/plan.json`, {}) };
   const prog = readJSON(`${D}/progress.json`, { index: 0, planId: null });
-  if (prog.planId !== plan.id) { prog.index = 0; prog.planId = plan.id; }
+  if (prog.planId !== plan.id) { prog.index = 0; prog.rep = 0; prog.planId = plan.id; }
   let st = await load(page);
   writeJSON(`${D}/status.json`, { t: now(), ...st, plan: { id: plan.id, enabled: plan.enabled, index: prog.index, steps: plan.steps.length } });
+  log({ releve: true, energie: st.energie, jauges: st.jauges.map((j) => j.txt + ' ' + j.w), position: st.position });
   await snapshot(page, st, 'cycle');
   await crawl(page);
   if (/coma/.test(st.url)) {
@@ -144,8 +154,11 @@ async function cycle(page) {
     const step = plan.steps[prog.index];
     const before = st.energie;
     const after = await doStep(page, step);
-    prog.index++; writeJSON(`${D}/progress.json`, prog);
-    if (after.skipped) { log({ step, skipped: after.skipped }); if (plan.stopOnSkip !== false) break; continue; }
+    // step.times: repeat this step N times before moving on; step.optional: a skip never stops the cycle.
+    prog.rep = (prog.rep || 0) + 1;
+    if (after.skipped || prog.rep >= (step.times || 1)) { prog.index++; prog.rep = 0; }
+    writeJSON(`${D}/progress.json`, prog);
+    if (after.skipped) { log({ step, skipped: after.skipped }); if (plan.stopOnSkip !== false && !step.optional) break; continue; }
     log({ step, resultat: after.resultat, energie: `${before} -> ${after.energie}`, position: after.position, objectifs: after.objectifs });
     st = after;
     await snapshot(page, st, 'apres');

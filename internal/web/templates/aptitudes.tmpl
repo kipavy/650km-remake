@@ -1,30 +1,42 @@
-{{define "content"}}
-{{template "flash" .Flash}}
-<div id="aptitudes">
-    <fieldset>
-        <legend>Niveau {{.Level}}{{if .Generated}} *{{end}}</legend>
-        {{if .Objectives}}<ul>
-            {{range .Objectives}}<li class="{{if .Done}}objectif-atteint{{else}}objectif-non-atteint{{end}}">{{if .Done}}&#10003; {{end}}{{.Text}} : {{.Have}} / {{.Need}}</li>
-            {{end}}
-        </ul>{{else}}<p>Aucun objectif.</p>{{end}}
-        {{if .Generated}}<p><small>* Objectifs générés (estimation) en attendant le relevé de ce niveau dans le jeu d&#39;origine.</small></p>{{end}}
-        <form action="/jeu/niveau.html" method="post">
-            <input type="hidden" name="_csrf" value="{{.CSRF}}" />
-            <input type="submit" id="niveau-suivant"{{if not .CanLevelUp}} disabled{{end}} class="submit" value="Passer au niveau suivant" />
-            {{if .NoNext}}<span>Niveau maximal atteint.</span>{{end}}
-        </form>
-    </fieldset>
-    <fieldset>
-        <legend>Aptitudes</legend>
-        <p>{{.Points}} point(s) d'aptitude disponible(s).</p>
-        {{range .Aptitudes}}<form action="/jeu/aptitudes.html" method="post">
-            <input type="hidden" name="_csrf" value="{{$.CSRF}}" />
-            <input type="hidden" name="apt" value="{{.ID}}" />
-            <b>{{.Name}}</b> : {{.Have}} / {{.Max}}{{if .Prereq}} <i>({{.Prereq}})</i>{{end}}
-            <input type="number" name="pts" min="1" value="1" />
-            <input type="submit" class="submit" value="Investir"{{if not .CanAllocate}} disabled{{end}} />
-        </form>
-        {{end}}
-    </fieldset>
-</div>
+{{/*
+  Page aptitudes. Source : sources/retro/2026-11-28-details/pages/jeu/aptitudes.html et joueur/pages/crawl-jeu_aptitudes.html :
+  #message (« Vous disposez actuellement de N point(s) d'ermitage … » quand il y a des points), puis un div.niveau-aptitude par
+  aptitude débloquée : span.bold_vert, .souligne, .niveau-aptitude-description, div.aptitude (vide dans les captures),
+  .aptitude-amelioration « Niveau N » et le lien « Améliorer ». Un seul #message-information : le flash, puis les points. guess : le lien GET augmente_aptitude.html est remplacé par un
+  bouton POST (avec CSRF) mis en forme comme le lien ; la mémoire de défilement du rétro vise ce lien, elle est reprise.
+*/}}{{define "content"}}
+<div id="message">
+{{with .Flash}}{{if .Error}}    <div id="message-erreur">{{range .Messages}}{{.}} {{end}}</div>
+{{end}}{{end}}{{if or .Points (and .Flash (not .Flash.Error))}}    <div id="message-information">{{with .Flash}}{{if not .Error}}{{range .Messages}}<b>{{.}}</b><br />{{end}}{{end}}{{end}}{{if .Points}}
+        Vous disposez actuellement de <b>{{.Points}} point(s) d'ermitage</b> pour améliorer vos capacités et aptitudes.
+{{end}}    </div>
+{{end}}</div>
+{{range .Aptitudes}}
+    <div class="niveau-aptitude">
+        <span class="bold_vert">{{.Name}}</span>
+        <div class="souligne"></div>
+        <div class="niveau-aptitude-description">{{.Description}}</div>
+        <div class="aptitude">
+        </div>
+        <div class="aptitude-amelioration">
+            Niveau {{.Have}} <br />
+            {{if .CanAllocate}}<form action="/jeu/aptitudes.html" method="post" style="margin:0"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="apt" value="{{.ID}}" /><input type="hidden" name="pts" value="1" /><button type="submit" class="ameliorer" style="border:0;padding:0;background:none;cursor:pointer;font:inherit;color:#ce4f3e">Améliorer</button></form>{{end}}
+        </div>
+    </div>
+{{end}}
+
+<script type="text/javascript">
+(function(){
+  var K='aptScroll';
+  function restaurer(){try{var v=sessionStorage.getItem(K);if(v!==null){window.scrollTo(0,parseInt(v,10));}}catch(e){}}
+  restaurer();
+  window.addEventListener('load',function(){restaurer();try{sessionStorage.removeItem(K);}catch(e){}});
+  var forms=document.getElementsByTagName('form');
+  for(var i=0;i<forms.length;i++){
+    if(forms[i].getAttribute('action')==='/jeu/aptitudes.html'){
+      forms[i].addEventListener('submit',function(){try{sessionStorage.setItem(K,String(window.pageYOffset||document.documentElement.scrollTop||0));}catch(e){}});
+    }
+  }
+})();
+</script>
 {{end}}

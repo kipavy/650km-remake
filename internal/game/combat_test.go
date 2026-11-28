@@ -156,7 +156,7 @@ func TestHuntStrongAnimalComaOnce(t *testing.T) {
 	if cb == nil || cb.Outcome != OutcomeComa || len(cb.Rounds) != 1 || cb.Rounds[0].Damage != 30 || cb.Rounds[0].PlayerHit != 0 { // 147 raw, 30 health actually lost
 		t.Fatalf("combat = %+v", cb)
 	}
-	if !s.InComa || s.Vitals[content.Sante] != 0 || !s.ComaUntil.Equal(noon.Add(4*time.Hour)) {
+	if !s.InComa || s.Vitals[content.Sante] != 0 || !s.ComaUntil.Equal(noon.Add(time.Hour)) {
 		t.Errorf("coma %v sante %d until %v", s.InComa, s.Vitals[content.Sante], s.ComaUntil)
 	}
 	if s.Kills["tigre"] != 0 || s.Inventory["viande"] != 0 {

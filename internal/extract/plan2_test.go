@@ -122,7 +122,7 @@ func TestUsableItems(t *testing.T) {
 	}
 	want := map[string]content.ItemUse{
 		"sachet_de_the":             {Vital: map[content.Vital]int{content.Energie: 30}},
-		"graines_de_guarana":        {Vital: map[content.Vital]int{content.Energie: 50}},
+		"graines_de_guarana":        {Vital: map[content.Vital]int{content.Energie: 50}, MaxEnergy: 50},
 		"barre_de_cereales":         {Vital: map[content.Vital]int{content.Faim: 30}},
 		"cafe_chaud":                {Vital: map[content.Vital]int{content.Sante: 100, content.Faim: 100, content.Soif: 100, content.Hygiene: 100}},
 		"baril_de_vin":              {Vital: map[content.Vital]int{content.Sante: 50, content.Soif: 50, content.Hygiene: -50}},
@@ -236,6 +236,7 @@ func TestHuntActions(t *testing.T) {
 	}
 	byID := map[string]content.Action{}
 	for _, a := range as {
+		a.RetroID, a.RetroIDSource = 0, "" // checked by TestRetroIDs
 		byID[a.ID] = a
 	}
 	want := map[string]content.Action{
@@ -272,6 +273,7 @@ func TestTrapAndFishActions(t *testing.T) {
 	}
 	acts := map[string]content.Action{}
 	for _, a := range b.Actions {
+		a.RetroID, a.RetroIDSource = 0, "" // checked by TestRetroIDs
 		acts[a.ID] = a
 	}
 	want := map[string]content.Action{
@@ -319,6 +321,142 @@ func TestTrapAndFishActions(t *testing.T) {
 			if !contains(terrains[id].Actions, a) {
 				t.Errorf("%s actions %v lack %s", id, terrains[id].Actions, a)
 			}
+		}
+	}
+}
+
+// TestSubcategories: the sub-menus of the retro inventory pages come from the wiki page of each item, the resources'
+// category from their wiki page, and the usable items get an object id (13 and 18 read in the captures, the rest guessed).
+func TestSubcategories(t *testing.T) {
+	b, _, err := Extract(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	items := map[string]content.Item{}
+	for _, i := range b.Items {
+		items[i.ID] = i
+	}
+	for id, want := range map[string]string{
+		"sachet_de_the": "caracteristique", "graines_de_guarana": "caracteristique", "tube_d_aspirine": "sante",
+		"fronde": "armes", "corde": "outillage", "abri_de_fortune": "",
+	} {
+		if got, ok := items[id]; ok && got.Subcategory != want {
+			t.Errorf("%s: subcategory %q, want %q", id, got.Subcategory, want)
+		}
+	}
+	for _, i := range b.Items {
+		switch i.Category {
+		case "weapon", "shield":
+			if i.Subcategory != "armes" {
+				t.Errorf("%s: %q", i.ID, i.Subcategory)
+			}
+		case "clothing":
+			if i.Subcategory != "vetements" {
+				t.Errorf("%s: %q", i.ID, i.Subcategory)
+			}
+		case "book", "camp", "tool":
+			if i.Subcategory != "" {
+				t.Errorf("%s (%s) has subcategory %q", i.ID, i.Category, i.Subcategory)
+			}
+		}
+		if (i.Use != nil) != (i.RetroID != 0) && i.Category != "quete" {
+			t.Errorf("%s: use %v, retro_id %d", i.ID, i.Use != nil, i.RetroID)
+		}
+	}
+	if items["sachet_de_the"].RetroID != 13 || items["sachet_de_the"].RetroIDSource != "retro" || items["tube_d_aspirine"].RetroID != 18 {
+		t.Errorf("retro ids: tea %d, aspirin %d", items["sachet_de_the"].RetroID, items["tube_d_aspirine"].RetroID)
+	}
+	cats := map[string]string{}
+	for _, r := range b.Resources {
+		cats[r.ID] = r.Category
+	}
+	for id, want := range map[string]string{"tissu": "base", "tole": "base", "fruits_et_legumes": "base"} {
+		if cats[id] != want {
+			t.Errorf("resource %s: category %q, want %q", id, cats[id], want)
+		}
+	}
+	seen := map[string]bool{}
+	for _, c := range cats {
+		seen[c] = true
+	}
+	for _, c := range []string{"base", "chimique", "minerale", "vegetale"} {
+		if !seen[c] {
+			t.Errorf("no %s resource", c)
+		}
+	}
+}
+
+// TestDataRetroIDs: every usable item has an id from the explicit table (none is numbered automatically), the table holds
+// no other item, the ids are unique, and the guesses are >= 3000.
+func TestDataRetroIDs(t *testing.T) {
+	b, _, err := Extract(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	usable := map[string]bool{}
+	seen := map[int]string{}
+	for _, i := range b.Items {
+		if i.Use == nil {
+			continue
+		}
+		usable[i.ID] = true
+		r, ok := itemRetroIDs[i.ID]
+		if !ok || i.RetroID != r.ID || i.RetroIDSource != r.Source {
+			t.Errorf("%s: retro id %d %q, table %v", i.ID, i.RetroID, i.RetroIDSource, r)
+		}
+		if r.Source == "guess" && r.ID < 3000 || r.Source != "guess" && r.Source != "retro" {
+			t.Errorf("%s: %v", i.ID, r)
+		}
+		if prev := seen[r.ID]; prev != "" {
+			t.Errorf("id %d used by %s and %s", r.ID, prev, i.ID)
+		}
+		seen[r.ID] = i.ID
+	}
+	for id := range itemRetroIDs {
+		if !usable[id] {
+			t.Errorf("itemRetroIDs has %s, which is not a usable item", id)
+		}
+	}
+	if len(usable) != len(itemRetroIDs) {
+		t.Errorf("%d usable items, %d ids", len(usable), len(itemRetroIDs))
+	}
+}
+
+// campBuildIDs covers every camp recipe and the hamac, with unique ids: 73, 75, 405 retro, the others guess >= 6000.
+func TestCampBuildIDsTable(t *testing.T) {
+	b, _, err := Extract(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := map[string]bool{"hamac": true}
+	for _, r := range b.Recipes {
+		for _, i := range b.Items {
+			if i.ID == r.Item && i.Category == "camp" {
+				want[i.ID] = true
+			}
+		}
+	}
+	seen := map[int]string{}
+	for id, e := range campBuildIDs {
+		if !want[id] {
+			t.Errorf("campBuildIDs has %s, which cannot be built", id)
+		}
+		if e.Source == "retro" != (e.ID == 73 || e.ID == 75 || e.ID == 405) || e.Source == "guess" && e.ID < 6000 {
+			t.Errorf("%s: %v", id, e)
+		}
+		if prev := seen[e.ID]; prev != "" {
+			t.Errorf("id %d used by %s and %s", e.ID, prev, id)
+		}
+		seen[e.ID] = id
+	}
+	for id := range want {
+		if _, ok := campBuildIDs[id]; !ok {
+			t.Errorf("%s has no construction id", id)
+		}
+	}
+	for _, i := range b.Items {
+		if e, ok := campBuildIDs[i.ID]; ok && (i.BuildID != e.ID || i.BuildIDSource != e.Source) {
+			t.Errorf("%s: build_id %d (%s), table %v", i.ID, i.BuildID, i.BuildIDSource, e)
 		}
 	}
 }

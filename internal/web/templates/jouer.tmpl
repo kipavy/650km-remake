@@ -1,81 +1,73 @@
-{{define "content"}}
+{{/*
+  Page jouer. Source : sources/retro/2026-11-28-jeu/pages/jeu/jouer.html (ISO-8859-15), blocs #jouer-top l. 598-832,
+  #jouer-bottom l. 835-866, #jouer-middle l. 870-969 ; pages plus récentes du joueur autonome (UTF-8) :
+  /srv/650km/joueur/pages/2026-11-28T12-08-20-138Z-apres-*.html (niveau 1, résultat) et 12-02-44-*-apres-*.html (bouton
+  de passage de niveau). Ce qui n'est pas dans une capture est marqué « guess ».
+  Les liens d'action a#<id> href="#" et les flèches a#d36..d43 sont ceux de ajax.js, qui appelle GET /jeu/action.html?id=
+  (route GET de internal/web/ajax.go). Les blocs que ajax.js remplace sont dans blocs_jeu.tmpl, communs à la page et aux
+  réponses AJAX. Les actions à choix (dauphin, pose de piège) ne passent pas par un a#id : petit formulaire POST dédié (guess), dans
+  #actions-objet (bloc_actions_obj).
+*/}}{{define "content"}}
 <div id="jouer-top">
     <div id="deplacer-stats-maladie">
-        <div id="position-div">
-            <div id="deplacer">
-                {{if .TerrainTile}}<img class="case-terrain" src="{{.TerrainTile}}" alt="{{.Terrain.Name}}" />{{end}}
-                {{if .MoveID}}{{range .Moves}}<form action="/jeu/action.html" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="action" value="{{$.MoveID}}" /><button type="submit" class="fleche-{{.Dir}}" name="dir" value="{{.Dir}}" title="{{.Title}}">{{.Title}}</button></form>{{end}}{{end}}
+        {{/* [J]jouer.html:601-625. Les flèches sont toujours là (le rétro grise #deplacement-fleche-ruine hors jeu normal : non capturé). */}}
+        <div id="deplacement">
+            <div id="deplacement-fleche">
+                <a id="d36" href="#"><i>Nord-Ouest</i></a>
+                <a id="d37" href="#"><i>Nord</i></a>
+                <a id="d38" href="#"><i>Nord-Est</i></a>
+                <a id="d40" href="#"><i>Ouest</i></a>
+                {{/* guess : la tuile du terrain (wiki) remplace l'image media/7/data/iles/<n>/ du rétro, dont on n'a qu'un exemplaire */}}
+                <div id="deplacement-case">{{template "bloc_case" .}}</div>
+                <a id="d39" href="#"><i>Est</i></a>
+                <a id="d41" href="#"><i>Sud-Ouest</i></a>
+                <a id="d42" href="#"><i>Sud</i></a>
+                <a id="d43" href="#"><i>Sud-Est</i></a>
             </div>
-            <p id="position-texte">{{if .AtCamp}}Campement{{else}}{{.Terrain.Name}}{{end}}<br />(<span class="coord">{{.CoordDash}}</span>)</p>
+            <div id="deplacement-texte">{{template "bloc_texte" .}}</div>
+            {{/* guess : la météo n'est pas modélisée, le GIF capturé (data/meteo/1/69980579.gif) sert de météo fixe */}}
+            <div id="meteo"><img src="/media/7/data/meteo/1/69980579.gif" alt="" /></div>
         </div>
-
+        {{/* [J]jouer.html:626-756 */}}
         <div id="stats-joueur">
             <fieldset>
                 <div id="info-joueur">
                     <div id="info-joueur-nom">{{.Login}}</div>
-                    <div id="info-joueur-ile">sur {{.Island}}{{if .HasDays}} depuis {{.Days}} jour(s){{end}}</div>
+                    <div id="info-joueur-ile">sur <span id="info-joueur-nom-ile">{{.Island}}</span>{{if .HasDays}} depuis {{.Days}} jour(s){{end}}</div>
                 </div>
-                <div id="stats-energie">
-                    <div id="energie-texte"><p>{{.Energy.Name}}</p></div>
-                    <div id="energie-barre">
-                        <div class="petite-barre-image-barre"><span class="jauge" style="width:{{.Energy.Width}}px;background:{{.Energy.Color}}"></span></div>
-                        <p>&nbsp;{{.Energy.Value}} %</p>
-                    </div>
-                </div>
+                <div id="stats-energie">{{template "bloc_energie" .}}</div>
                 <div id="etat-sante">
-                    {{range .Vitals}}<div class="petite-barre" title="{{.Name}} : {{.Value}} %">
-                        <div class="petite-barre-texte"><img src="{{.Icon}}" alt="{{.Name}}" width="12" height="12" />{{.Label}}</div>
-                        <div class="petite-barre-image"><div class="petite-barre-image-barre"><span class="jauge" style="width:{{.Width}}px;background:{{.Color}}"></span></div></div>
-                    </div>{{end}}
+                    {{range .Vitals}}<div id="survivant-{{.Key}}">{{template "bloc_vital" .}}</div>
+                    {{end}}
                 </div>
+                {{/* [J]jouer.html:752-754. guess : le coma, le texte et l'icône de la maladie (la capture n'en montre pas). */}}
+                <div id="maladie">{{template "bloc_maladie" .}}</div>
             </fieldset>
         </div>
-            </div>
-
-    <div id="equipement">
-        {{range $i, $row := .Equipment}}{{range $j, $c := $row}}{{if and (eq $i 0) (eq $j 0)}}<div id="equipement-attaque"><p>{{$.Attack}}</p></div>{{else if and (eq $i 0) (eq $j 2)}}<div id="equipement-defense"><p>{{$.Defense}}</p></div>{{else}}<div class="equipement-case">{{if $c.Image}}<img src="{{$c.Image}}" alt="{{$c.Name}}" title="{{$c.Name}}" />{{if $c.Solidity}}<div class="equipement-jauge" title="{{$c.Solidity}}"><span style="width:{{$c.WearWidth}}px"></span></div>{{end}}{{else if $c.Silhouette}}<img src="{{$c.Silhouette}}" alt="" />{{end}}</div>{{end}}{{end}}{{end}}
     </div>
+    {{/* [J]jouer.html:758-832. Objet équipé : l'image de l'objet remplace #icone-inventaire-* (guess, aucun objet équipé capturé). */}}
+    <div id="inventaire-joueur">{{template "bloc_inventaire" .}}</div>
 </div>
 
 <div id="jouer-bottom">
+    {{/* [J]jouer.html:835-851. #actions-objet : guess pour la répartition (la capture l'a vide). */}}
     <div id="actions">
         <fieldset>
             <legend>Actions disponibles</legend>
-            {{range .Actions}}<div class="action-icone"><form action="/jeu/action.html" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" />{{with .Islands}}<select name="ile" title="Île de destination">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}{{with .Items}}<select name="objet" title="Piège à poser">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}<button type="submit" name="action" value="{{.ID}}" title="{{.Name}}{{if .Energy}} ({{.Energy}} % d'énergie){{end}}">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="60" height="60" />{{else}}{{.Name}}{{end}}</button></form></div>
-            {{else}}<p>Aucune action possible ici.</p>{{end}}
-            {{range .Traps}}<p class="piege-pose" style="clear:both">{{.}}</p>{{end}}
+            <div id="actions-environnement">{{template "bloc_actions_env" .}}</div>
+            <div id="actions-objet">{{template "bloc_actions_obj" .}}</div>
         </fieldset>
     </div>
-    <div id="resultat">{{template "flash" .Flash}}{{template "combat" .Combat}}{{if or .InComa .Disease}}<div id="maladie" class="maladie-texte">{{if .InComa}}<p>Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</p>{{end}}{{with .Disease}}{{if $.InComa}}<br />{{end}}<p>Vous êtes malade : {{.Name}}{{if .Effect}} ({{.Effect}}){{end}} jusqu'au {{.Until}}.</p>{{end}}</div>{{end}}{{with .Journal}}<div id="journal">{{range .}}<i>{{.}}</i><br />{{end}}</div>{{end}}</div>
+    {{/* [J]jouer.html:852-866 ; texte du résultat : 12-08-20-*-apres (#resultat-texte). Erreurs, combat et journal : guess. */}}
+    <div id="resultat">{{template "bloc_resultat" .}}</div>
 </div>
 
 <div id="jouer-middle">
-    <div id="objectifs">
-        <fieldset>
-            <legend>Niveau {{.Level}} - Objectifs restants <span class="actualiser">&gt; <a href="/jeu/jouer.html">Actualiser</a></span></legend>
-            {{range .Objectives}}<div class="objectif" title="{{.Name}} : {{.Have}} / {{.Need}}">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="40" height="40" />{{else}}{{.Name}}{{end}}<br />{{if .Done}}<img src="/media/7/images/ok.png" alt="atteint" />{{else}}{{.Remaining}}{{end}}</div>
-            {{else}}<p>Aucun objectif.</p>{{end}}
-        </fieldset>
-    </div>
-    <div id="se-nourrir">
-        <fieldset>
-            <legend>Se nourrir</legend>
-            {{if .Food}}<form action="/jeu/action.html" method="post">
-                <input type="hidden" name="_csrf" value="{{.CSRF}}" />
-                <input type="hidden" name="action" value="manger" />
-                {{range .Food}}<div class="objectif" title="{{.Name}}">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="25" height="25" />{{else}}{{.Name}}{{end}}<br />{{.Qty}}<br /><input type="text" name="eat[{{.ID}}]" value="" /></div>
-                {{end}}
-                <input type="submit" class="submit" value="Manger" />
-            </form>{{else}}<p>Vous n'avez rien à manger.</p>{{end}}
-        </fieldset>
-    </div>
+    {{/* [J]jouer.html:870-913 : légende sans « Actualiser » ; seuls les objectifs restants sont listés. Tous atteints :
+         12-02-44-*-apres, l'image objectif_passeniveau.jpg seule. Le rétro y fait un lien GET /jeu/niveau_suivant.html ; ici un
+         POST avec jeton (la route change l'état). Le bouton est un <button> (un <input type="image"> enverrait x et y, refusés par le formulaire). */}}
+    <div id="objectifs">{{template "bloc_objectifs" .}}</div>
+    {{/* [J]jouer.html:914-969 ; jeton CSRF et bouton « Manger » dans <noscript> : guess. Les 4 champs sont toujours là. */}}
+    <div id="manger">{{template "bloc_manger" .}}</div>
 </div>
 {{end}}
-
-{{define "combat"}}{{with .}}<div id="combat-gauche">
-    <div id="combat-animal">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="60" height="60" />{{end}}<div id="combat-caracteristiques"><p class="caracteristique">{{.Name}}</p><p>Attaque : {{.Attack}} - Vie : {{.Life}}</p><p>Vous : Attaque {{.PlayerAttack}} - Défense {{.PlayerDefense}}</p></div></div>
-    <div class="combat-souligne"></div>
-    {{range .Rounds}}<div class="combat-round"><p class="caracteristique">Round {{.N}}</p>{{if .AnimalHit}}<p class="coup-recu">Coup reçu : L'animal attaque avec une puissance de {{.AnimalHit}}</p>{{if .Damage}}<p class="perte-vie">Dégât : Vous perdez {{.Damage}} point(s) de vie</p>{{else}}<p class="combat-info">Info : Vous ne subissez aucun dommage, vous avez paré l'attaque</p>{{end}}{{else}}<p class="combat-info">Info : L'animal a raté son coup</p>{{end}}{{if .Struck}}<p class="coup-porte">Attaque : Votre attaque a coûté {{.PlayerHit}} point(s) de vie à la bête</p>{{end}}{{if .Ammo}}<p class="combat-info">Info : 1 munition utilisée ({{.Ammo}})</p>{{end}}{{range .Broken}}<p class="combat-info">Info : Votre {{.}} a été détruit(e).</p>{{end}}</div>
-    {{end}}<div class="combat-souligne"></div>
-    <div id="combat-bilan"><p class="caracteristique">{{.Outcome}}</p>{{range .Loot}}<p>Vous récupérez {{.Qty}} unité(s) de {{.Name}}</p>{{end}}{{if .AP}}<p>Vous récupérez {{.AP}} point(s) d'aventure</p>{{end}}</div>
-</div>{{end}}{{end}}

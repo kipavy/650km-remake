@@ -29,7 +29,7 @@ func TakeLog(s *State) []string {
 }
 
 // Repair fixes states the current content cannot play: a position outside any island goes back to
-// the camp or the start, and a camp installed before the hamac rule gets its hamac.
+// the camp or the start.
 func Repair(s *State, c *content.Content) {
 	if s.Disease != nil {
 		if _, ok := c.Diseases[s.Disease.ID]; !ok {
@@ -75,13 +75,6 @@ func Repair(s *State, c *content.Content) {
 	ensureObjectives(s, c)
 	if giveAddon(s, c) {
 		appendLog(s, "Vous recevez : "+Name(c, AddonItem)+".")
-	}
-	if _, ok := c.Items[NapItem]; ok && s.Camp != nil && s.Inventory[NapItem] <= 0 {
-		if s.Inventory == nil {
-			s.Inventory = map[string]int{}
-		}
-		s.Inventory[NapItem] = 1
-		appendLog(s, "Vous recevez : "+Name(c, NapItem)+".")
 	}
 }
 

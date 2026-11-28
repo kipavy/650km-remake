@@ -29,11 +29,12 @@ func TestCSRFFailureWithSessionRedirects(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
 	for path, page := range map[string]string{
-		"/jeu/action.html":      "/jeu/jouer.html",
-		"/jeu/fabrication.html": "/jeu/fabrication.html",
-		"/jeu/inventaire.html":  "/jeu/inventaire.html",
-		"/jeu/aptitudes.html":   "/jeu/aptitudes.html",
-		"/jeu/niveau.html":      "/jeu/aptitudes.html",
+		"/jeu/action_choix.html":    "/jeu/jouer.html",
+		"/jeu/fabriquer_objet.html": "/jeu/fabrication.html",
+		"/jeu/equipement.html":      "/jeu/equipement.html",
+		"/jeu/aptitudes.html":       "/jeu/aptitudes.html",
+		"/jeu/niveau_suivant.html":  "/jeu/objectifs.html",
+		"/jeu/se_nourrir.html":      "/jeu/jouer.html",
 	} {
 		expectExpired(t, e.do(t, "POST", path, url.Values{"_csrf": {"stale"}, "action": {"ramasser_des_feuilles"}}, c), page)
 	}
@@ -43,7 +44,7 @@ func TestCSRFFailureWithSessionRedirects(t *testing.T) {
 
 func TestGuardPostNoSessionForbidden(t *testing.T) {
 	rec := httptest.NewRecorder()
-	req := httptest.NewRequest("POST", "/jeu/action.html", nil)
+	req := httptest.NewRequest("POST", "/jeu/action_choix.html", nil)
 	if guardPost(rec, req, "/jeu/jouer.html") || rec.Code != http.StatusForbidden {
 		t.Errorf("status %d", rec.Code)
 	}

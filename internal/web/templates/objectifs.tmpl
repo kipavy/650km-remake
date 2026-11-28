@@ -1,0 +1,39 @@
+{{/*
+  Page objectifs. Source : sources/retro/2026-11-28-details/pages/jeu/objectifs.html:268-372 (niveau 0) et
+  /srv/650km/joueur/pages/crawl-jeu_objectifs.html (niveau 1, texte des constructions). guess : les objectifs d'équipement,
+  de chasse, de points d'aventure et de jauge (aucune capture), le texte d'un objectif rempli, le bouton de passage de niveau
+  (le rétro y va par un lien GET /jeu/niveau_suivant.html ; ici un POST avec jeton, la route change l'état) et le message
+  quand il n'y a pas de niveau suivant. Le passage de niveau revient sur cette page, comme le rétro.
+*/}}{{define "content"}}
+<div id="message">
+    {{with .Flash}}{{if .Error}}<div id="message-erreur">{{range .Messages}}{{.}} {{end}}</div>{{end}}{{end}}
+    <div id="message-information">
+        {{with .Flash}}{{if not .Error}}{{range .Messages}}<b>{{.}}</b><br />{{end}}{{end}}{{end}}
+        {{if .LastLevel}}Vous êtes au <b>niveau {{.LevelShown}}</b>. Il n'y a pas de niveau suivant pour le moment.{{else}}Vous êtes au <b>niveau {{.LevelShown}}</b>. Pour passer au niveau suivant, vous devez :{{end}}
+    </div>
+</div>
+
+<div id="cadre-objectif">
+    {{range .Cards}}<div class="cadre-sous-objectif">
+        {{if .Image}}<img src="{{.Image}}" width="60" height="60" alt="{{.Name}}" class="{{.Class}}" />{{end}}
+        <p> {{.Verb}} <span class="bold_vert"> {{.Qty}}
+                {{if .Unit}}{{.Unit}}{{end}}
+                {{.Name}}.
+        </span> </p>
+        {{if .Hint}}<p> {{.Hint}} </p>{{end}}
+        {{if .Done}}<p> Vous avez rempli cet objectif. </p>{{else if .MissingQty}}<p> Il vous manque encore <span class="bold-orange"> {{.MissingQty}}</span>{{.MissingTail}}</p>{{else}}<p> Vous n'avez pas encore rempli cet objectif. </p>{{end}}
+    </div>
+    {{end}}
+</div>
+{{if .CanLevelUp}}<div align="center" style="margin-top: 6px;">
+    <form method="post" action="/jeu/niveau_suivant.html" style="margin:0">
+        <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+        <button type="submit" style="border:0;padding:0;background:none;cursor:pointer"><img src="/media/7/images/objectif_passeniveau.jpg" alt="Passer le niveau" title="Passer le niveau" /></button>
+    </form>
+</div>{{end}}
+
+<div style="height:10px; margin-top:-10px;"></div>
+
+<div class="spacer2"></div>
+<div style="height: 1px;"></div>
+{{end}}

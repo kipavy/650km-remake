@@ -71,8 +71,15 @@ func advanceHours(s *State, c *content.Content, cfg config.Config, mult float64,
 }
 
 func advanceEnergy(s *State, cfg config.Config, mult float64, now time.Time) {
-	step := energyStep(cfg)
-	n := stepTicks(s.LastEnergy, now, step)
+	var n int
+	var step time.Duration
+	hourly := cfg.EnergyMode != config.EnergyContinuous // the retro mode is the default
+	if hourly {
+		n = tickBoundaries(s.LastEnergy, now, location(cfg), energyTick(cfg), 100)
+	} else {
+		step = energyStep(cfg)
+		n = stepTicks(s.LastEnergy, now, step)
+	}
 	if n == 0 {
 		return
 	}
@@ -82,6 +89,10 @@ func advanceEnergy(s *State, cfg config.Config, mult float64, now time.Time) {
 		n = (100-cur)/gain + 1 // avoid overflow; result is capped anyway
 	}
 	addVital(s, content.Energie, n*gain)
+	if hourly {
+		s.LastEnergy = now.UTC()
+		return
+	}
 	s.LastEnergy = now.UTC().Truncate(step)
 }
 

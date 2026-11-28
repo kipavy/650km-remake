@@ -1,0 +1,34 @@
+{{/*
+  Blocs communs des pages d'inventaire. Sources : #menu-fabrication, #elements, h2 + .souligne + .inventaire-bloc des captures
+  details/pages/jeu/{inventaire,artefacts,bidouilles}.html(?id=) et joueur/pages crawl-jeu_inventaire.html (ressources de base).
+  guess : le lien « équiper » est un bouton POST (le rétro n'a pas de page équipement avec objets sous les yeux), mis en forme
+  comme le lien « utiliser » (flottant à droite, sans bordure) ; les lignes ne s'agrandissent pas, comme dans le rétro.
+*/}}
+{{/* #message est toujours là, vide, dans les captures artefacts, bidouilles, outils et equipement */}}
+{{define "inv_message"}}{{if .Flash}}{{template "flash" .Flash}}{{else}}<div id="message">
+</div>{{end}}{{end}}
+{{define "inv_menu"}}{{if .Menu}}<div id="menu-fabrication">
+    -{{range $i, $m := .Menu}}{{if $i}}
+    |{{end}} <a href="{{$.Path}}?id={{$m.ID}}">{{$m.Label}}</a> {{end}}
+    -
+</div>
+{{end}}{{end}}
+{{define "inv_ligne"}}<div class="inventaire-element-{{.Side}}">
+    <img onMouseOver="affiche('',{{.Name}})" onMouseOut="affiche('cache')" src="{{.Image}}" alt="{{.Name}}" title=""/>
+    <div class="inventaire-element-texte">
+        <div class="inventaire-element-quantite">
+            {{if .UseID}}<a href="/jeu/utiliser.html?id={{.UseID}}">utiliser</a>{{end}}
+            {{if .Equippable}}<form action="{{.EquipAction}}" method="post" style="float:right;margin:0 0 0 6px"><input type="hidden" name="_csrf" value="{{.CSRF}}" /><button type="submit" name="equip" value="{{.ID}}" style="float:right;border:0;padding:0;background:none;cursor:pointer;font:inherit;color:inherit">équiper</button></form>{{end}}
+            {{.Stock}}
+        </div>
+        <div class="inventaire-element-description">
+            {{range $i, $l := .Desc}}{{if $i}} <br> {{end}}{{$l}}{{end}}
+        </div>
+    </div>
+</div>
+{{end}}
+{{define "inv_bloc"}}{{if .Elements}}<h2>{{.Title}}</h2>
+<div class="souligne"></div>
+<div class="inventaire-bloc">
+{{range .Elements}}{{template "inv_ligne" .}}{{end}}</div>
+{{end}}{{end}}

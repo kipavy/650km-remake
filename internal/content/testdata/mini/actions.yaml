@@ -1,2 +1,2 @@
-- {id: ramasser_des_feuilles, name: Ramasser des feuilles, image: feuilles.png, kind: gather, energy: 5, yields: feuille, quantity: normal, disease: 0.05, source: retro}
-- {id: se_deplacer, name: Se déplacer, image: move.png, kind: move, energy: 2, source: retro}
+- {id: ramasser_des_feuilles, retro_id: 3, retro_id_source: retro, name: Ramasser des feuilles, image: feuilles.png, kind: gather, energy: 5, yields: feuille, quantity: normal, disease: 0.05, source: retro}
+- {id: se_deplacer, retro_id: 1001, retro_id_source: guess, name: Se déplacer, image: move.png, kind: move, energy: 2, source: retro}

@@ -19,7 +19,6 @@
 - chercher_des_amis (site_de_crash)
 - chercher_des_mineraux (colline, cratere, marais, montagne, pic_du_volcan, source, volcan)
 - chercher_des_objets_civilises (site_de_crash)
-- chercher_des_survivants (ruine, statue_de_l_ancien)
 - chercher_du_sable_vert (source)
 - claquer_du_talon (cratere, montagne, volcan)
 - cueillir_des_plantes (arbre_creux, clairiere, colline, desert, desert_aride, foret_dense, grotte, grotte_humide, jungle, lisiere, marais, montagne, pic_du_volcan, plage, plaine, source, volcan)
@@ -93,6 +92,7 @@
 - Coût de fabrication, ligne moule_en_sable_a_vert_pour_gros_fer_de_masse ignorée : lignes petit/gros fer de masse inversées (liens croisés ; les totaux de la même page, Bidouilles de fonderie et Livres.wiki donnent 100 argile + 100 sable à vert, Livre du forgeron 3)
 - Coût de fabrication, ligne moule_en_sable_a_vert_pour_petit_fer_de_masse ignorée : lignes petit/gros fer de masse inversées (liens croisés ; les totaux de la même page, Bidouilles de fonderie et Livres.wiki donnent 50 argile + 50 sable à vert, Livre du forgeron 2)
 - boire_de_l_eau_salee : pas de risque de maladie malgré la note du wiki — le Grimoire (forum:46409) n'en signale pas, recherche §4 : eau salée 0
+- graines_de_guarana : effet seulement si énergie ≤ 50 % (retro, boutique.html:300), le wiki n'en parle pas
 - ilot : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — Melanah : 7 lagons + l'îlot = 8 maritimes
 - rocher_pourpre : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — Namoha : 18 lagons + le rocher pourpre = 19 maritimes ; « jumeau » du Lagon
 
@@ -189,7 +189,6 @@
 
 ## Images manquantes
 
-- objet fouet_en_ivoire : "78178999.gif\u200e" absent des images archivées
 - objet petit_moulin_a_eau_rudimentaire : "" absent des images archivées
 
 ## Livres
@@ -268,6 +267,7 @@
 - monument_de_melanah : action faire_une_priere non modélisée, ignorée
 - monument_de_mokona : action faire_une_priere non modélisée, ignorée
 - monument_de_shaolan : action faire_une_priere non modélisée, ignorée
+- morceaux de carte 1 à 4 : selon le wiki (Objets de quête), ils tombent au hasard en se déplaçant, après le Vieux parchemin pirate ; ni le parchemin ni ce tirage ne sont modélisés, les morceaux sont introuvables en jeu (à suivre : plan 4)
 - oeuf_de_bebe_dino : action nourrir_le_bebe_dino_100_viandes non modélisée, ignorée
 - oeuf_geant : action rechauffer_votre_oeuf non modélisée, ignorée
 - oeuf_geant_colore : action rechauffer_votre_oeuf non modélisée, ignorée
@@ -346,6 +346,7 @@
 - boire_de_l_eau_salee : gain soif 2 à 8 (guess, recherche « Écarts »), absent du wiki
 - bronchite : gravité 3 (guess, recherche §4)
 - canne_a_peche : emplacement "outil" (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement
+- ceuillir_des_fruits : minimum 1 deviné (guess), le minimum observé est 4 ; maximum 10 observé
 - collet_tranchant : emplacement "outil" (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement
 - fievre : gravité 2 (guess, recherche §4)
 - grippe : gravité 4 (guess, recherche §4)
@@ -354,14 +355,37 @@
 - poison_leger : effet map[sante:-2] par heure (guess), le wiki indique « ??? »
 - poison_leger : gravité 1 (guess, recherche §4)
 - poison_virulent : gravité 3 (guess, recherche §4)
+- rechercher_de_la_tole : le renommage s'applique aussi à la vieille épave (guess), observé sur le site de crash seulement
+- rechercher_du_tissu : le renommage s'applique aussi à la vieille épave (guess), observé sur le site de crash seulement
 - recolter_des_champignons : risque de maladie de base 0.05 (guess, recherche §4)
 - recolter_son_champ : camp_only déduit du jardin requis (guess)
 - recolter_son_champ : quantité « Change » notée normal (guess)
 - rhume : gravité 1 (guess, recherche §4)
 - se_baigner_en_eau_vive : gain hygiene 5 à 20 (guess), absent du wiki
 - se_baigner_en_eau_vive : risque de maladie de base 0.05 (guess, recherche §4)
+- se_deplacer : 2 % d'énergie hors jungle (guess)
 - se_laver : gain hygiene 5 à 20 (guess), absent du wiki
 - se_laver : risque de maladie de base 0.05 (guess, recherche §4)
+
+## Valeurs observées (retro)
+
+- aptitude appel_a_l_aide : nom « Appel à l'aide » et description lus sur aptitudes.html
+- aptitude bivouac : nom « Bivouaque » et description lus sur aptitudes.html
+- aptitude chasse : nom « Chasse » et description lus sur aptitudes.html
+- aptitude maitrise_de_la_nature : nom « Maîtrise de la nature » et description lus sur aptitudes.html
+- aptitude peche : nom « Pêche » et description lus sur aptitudes.html
+- aptitude recherche : nom « Recherche » et description lus sur aptitudes.html
+- ceuillir_des_fruits : quantité 1 à 10
+- chercher_des_survivants : message observé, gains devinés (guess, aucun pour l'instant)
+- installer_son_campement : 5 % d'énergie (le wiki disait 0)
+- ramasser_des_feuilles : quantité 1 à 10
+- ramasser_des_toles : quantité 2 à 10
+- ramasser_des_toles renommée rechercher_de_la_tole (« Rechercher de la tôle »)
+- ramasser_du_bois : quantité 1 à 10
+- ramasser_du_tissu : quantité 1 à 6
+- ramasser_du_tissu renommée rechercher_du_tissu (« Rechercher du tissu »)
+- rechercher_un_objet_civilise : message observé, gains devinés (guess, aucun pour l'instant)
+- se_deplacer : 2 % d'énergie observé en jungle
 
 ## Vêtements
 

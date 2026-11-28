@@ -36,6 +36,101 @@ var itemPages = []itemPage{
 	{"Artefacts de ressource", artefact},
 }
 
+// pageSubcategories gives the retro sub-menu (artefacts.html, bidouilles.html) of the items of a wiki page. The equipment
+// sub-menus are set from the category (subcategoryOf).
+var pageSubcategories = map[string]string{
+	"Bidouilles de fixation": "fixation", "Bidouilles d'outillage": "outillage", "Bidouilles de cuisine": "cuisine",
+	"Bidouilles de fonderie": "fonderie", "Bidouilles de pêche": "peche", "Bidouilles de poterie": "poterie",
+	"Bidouilles de santé": "sante", "Bidouilles mécaniques": "mecanique", "Matières premières": "matiere_premiere",
+	"Artefacts de caractéristiques": "caracteristique", "Artefacts de santé": "sante", "Artefacts de ressource": "ressource",
+}
+
+// subcategoryOf is the sub-menu of an item: the one of its wiki page for artefacts and bidouilles; weapons and shields are
+// under « Armes » (the retro has only Armes and Vêtements; shields are a guess) and clothes under « Vêtements ».
+func subcategoryOf(it content.Item, page string) string {
+	switch it.Category {
+	case "artefact", "bidouille":
+		return pageSubcategories[page]
+	case "weapon", "shield":
+		return "armes"
+	case "clothing":
+		return "vetements"
+	}
+	return ""
+}
+
+// itemRetroIDs gives each usable item its object id (utiliser.html?id=). As for the actions there is no automatic
+// numbering: a usable item missing from the table fails the extraction, so that its id is chosen (and written here) on
+// purpose. 13 and 18 are read in the captures (artefacts.html); the others are guesses >= 3000, frozen.
+var itemRetroIDs = map[string]struct {
+	ID     int
+	Source string
+}{
+	"anti_abces_leger":                      {3000, "guess"},
+	"anti_angine_leger":                     {3001, "guess"},
+	"anti_asthme_leger":                     {3002, "guess"},
+	"anti_bronchite_leger":                  {3003, "guess"},
+	"anti_diarrhee_fort":                    {3004, "guess"},
+	"anti_diarrhee_leger":                   {3005, "guess"},
+	"anti_diarrhee_moyen":                   {3006, "guess"},
+	"anti_fievre_fort":                      {3007, "guess"},
+	"anti_fievre_leger":                     {3008, "guess"},
+	"anti_fievre_moyen":                     {3009, "guess"},
+	"anti_rhume_fort":                       {3010, "guess"},
+	"anti_rhume_leger":                      {3011, "guess"},
+	"anti_rhume_moyen":                      {3012, "guess"},
+	"balai_a_pelouse":                       {3013, "guess"},
+	"balai_brosse":                          {3014, "guess"},
+	"baril_de_vin":                          {3015, "guess"},
+	"barre_de_cereales":                     {3016, "guess"},
+	"baton_d_explosif_leger":                {3017, "guess"},
+	"baume_de_soins_leger":                  {3018, "guess"},
+	"baume_de_soins_moyen":                  {3019, "guess"},
+	"bouteille_de_the_glace":                {3020, "guess"},
+	"cafe_chaud":                            {3021, "guess"},
+	"casse_noisette":                        {3022, "guess"},
+	"ciseaux_a_tole":                        {3023, "guess"},
+	"ciseaux_de_couturier_plaques_or":       {3024, "guess"},
+	"couteau_belge":                         {3025, "guess"},
+	"detecteur_de_minerai_a_spectre_faible": {3026, "guess"},
+	"escabeau":                              {3027, "guess"},
+	"fiole_d_anti_poison_leger":             {3028, "guess"},
+	"godet_de_fortune":                      {3029, "guess"},
+	"graines_de_guarana":                    {3030, "guess"},
+	"gros_aimant_rudimentaire":              {3031, "guess"},
+	"haka_burger":                           {3032, "guess"},
+	"haka_frites":                           {3033, "guess"},
+	"haka_soda":                             {3034, "guess"},
+	"huile_de_soins_forte":                  {3035, "guess"},
+	"lapin_de_paques":                       {3036, "guess"},
+	"lingette_parfumee":                     {3037, "guess"},
+	"lunettes_de_vision_prismatique":        {3038, "guess"},
+	"machette_a_bois":                       {3039, "guess"},
+	"machette_epaisse":                      {3040, "guess"},
+	"maillet_en_fonte":                      {3041, "guess"},
+	"marteau":                               {3042, "guess"},
+	"marteau_pointe":                        {3043, "guess"},
+	"masse":                                 {3044, "guess"},
+	"monocle_de_bijoutier":                  {3045, "guess"},
+	"oeuf_de_paques":                        {3046, "guess"},
+	"panier_en_osier":                       {3047, "guess"},
+	"pansement":                             {3048, "guess"},
+	"pet_de_lapin":                          {3049, "guess"},
+	"petit_moulin_a_eau_rudimentaire":       {3050, "guess"},
+	"petite_scie_a_bois":                    {3051, "guess"},
+	"pomme_bleue":                           {3052, "guess"},
+	"poste_a_soudure":                       {3053, "guess"},
+	"rasoir_jetable":                        {3054, "guess"},
+	"rateau_de_plage":                       {3055, "guess"},
+	"sachet_de_riz":                         {3056, "guess"},
+	"sachet_de_the":                         {13, "retro"},
+	"scalpel":                               {3057, "guess"},
+	"scie_a_metaux":                         {3058, "guess"},
+	"sirop":                                 {3059, "guess"},
+	"tube_d_aspirine":                       {18, "retro"},
+	"vaccin":                                {3060, "guess"},
+}
+
 // artefact pages only contribute items that have a modelled use.
 const artefact = "artefact"
 
@@ -125,6 +220,7 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 				log.Add(topicItems, "%s décrit aussi dans %s ; fiche de %s gardée", r.ID, r.Page, recipeFrom[r.ID].Page)
 			}
 		} else {
+			r.Item.Subcategory = subcategoryOf(r.Item, r.Page)
 			items[r.ID] = r.Item
 			byImage[r.Image] = r.ID
 			kept[r.ID] = r
@@ -200,6 +296,21 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 		recipes[id] = rec
 	}
 
+	qItems, qRecipes, err := questItems(dir, log)
+	if err != nil {
+		return nil, nil, err
+	}
+	for _, it := range qItems {
+		if _, dup := items[it.ID]; dup {
+			log.Add(topicItems, "%s (objet de quête) existe déjà ; fiche de %s gardée", it.ID, items[it.ID].Source)
+			continue
+		}
+		items[it.ID] = it
+	}
+	for _, rec := range qRecipes {
+		recipes[rec.Item] = rec // no book: the quest recipes are free (fabrication.html?id=16 lists the map without any book)
+	}
+
 	acts, err := actions(dir, nil)
 	if err != nil {
 		return nil, nil, err
@@ -212,7 +323,7 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 	}
 	for id := range tools {
 		if it, ok := items[id]; ok && it.Category == "bidouille" {
-			it.Category = "tool"
+			it.Category, it.Subcategory = "tool", ""
 			items[id] = it
 			log.Add(topicItems, "%s : catégorie tool (objet requis par une action ou barque)", id)
 		}
@@ -226,11 +337,40 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 
 	outItems := make([]content.Item, 0, len(items))
 	for _, id := range sortedKeys(items) {
-		outItems = append(outItems, items[id])
+		it := items[id]
+		if it.Use != nil {
+			r, ok := itemRetroIDs[id]
+			if !ok {
+				return nil, nil, fmt.Errorf("extract: usable item %q has no retro id: add it to itemRetroIDs in internal/extract/recipes.go (read in a capture, or a guess >= 3000 not used yet)", id)
+			}
+			it.RetroID, it.RetroIDSource = r.ID, r.Source
+		}
+		if it.Category == "camp" {
+			_, hasRecipe := recipes[id]
+			if b, ok := campBuildIDs[id]; ok {
+				it.BuildID, it.BuildIDSource = b.ID, b.Source
+			} else if hasRecipe || id == hammockID {
+				return nil, nil, fmt.Errorf("extract: camp element %q has no construction id: add it to campBuildIDs in internal/extract/camp_ids.go (a guess >= %d not used yet)", id, content.BuildIDGuessMin)
+			}
+		}
+		outItems = append(outItems, it)
 	}
 	outRecipes := make([]content.Recipe, 0, len(recipes))
 	for _, id := range sortedKeys(recipes) {
-		outRecipes = append(outRecipes, recipes[id])
+		rec := recipes[id]
+		switch q, isQuest := questRetro[id]; {
+		case isQuest:
+			rec.RetroID, rec.RetroIDSource = q.ID, "retro"
+		case items[id].Category == "camp":
+			// built from campement.html (campBuildIDs, on the item), no fabricable id
+		default:
+			n, ok := recipeRetroIDs[id]
+			if !ok {
+				return nil, nil, fmt.Errorf("extract: recipe %q has no fabricable id: add it to recipeRetroIDs in internal/extract/recipe_ids.go (a guess >= 5000 not used yet)", id)
+			}
+			rec.RetroID, rec.RetroIDSource = n, "guess"
+		}
+		outRecipes = append(outRecipes, rec)
 	}
 	return outItems, outRecipes, nil
 }

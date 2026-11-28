@@ -63,3 +63,45 @@ func daysCrossed(lastDay, today string, loc *time.Location) int {
 	}
 	return n
 }
+
+func energyTick(cfg config.Config) time.Duration {
+	if cfg.EnergyTick < time.Minute {
+		return time.Hour
+	}
+	return cfg.EnergyTick
+}
+
+func localMidnight(t time.Time, loc *time.Location) time.Time {
+	y, m, d := t.In(loc).Date()
+	return time.Date(y, m, d, 0, 0, 0, 0, loc)
+}
+
+// tickFloor is the last boundary at or before t: multiples of tick from the local midnight of t.
+func tickFloor(t time.Time, loc *time.Location, tick time.Duration) time.Time {
+	m := localMidnight(t, loc)
+	return m.Add(t.Sub(m) / tick * tick)
+}
+
+// nextTick is the first boundary after b; a day ends with a boundary at the next local midnight, so that the
+// 23 h and 25 h days of the clock changes neither add nor drop a boundary.
+func nextTick(b time.Time, loc *time.Location, tick time.Duration) time.Time {
+	m := localMidnight(b, loc)
+	cand := m.Add((b.Sub(m)/tick + 1) * tick)
+	y, mo, d := m.Date()
+	if nm := time.Date(y, mo, d+1, 0, 0, 0, 0, loc); !cand.Before(nm) {
+		return nm
+	}
+	return cand
+}
+
+// tickBoundaries counts the tick boundaries (local time) in (last, now], at most limit.
+func tickBoundaries(last, now time.Time, loc *time.Location, tick time.Duration, limit int) int {
+	n := 0
+	for b := tickFloor(last, loc, tick); n < limit; n++ {
+		b = nextTick(b, loc, tick)
+		if b.After(now) {
+			break
+		}
+	}
+	return n
+}

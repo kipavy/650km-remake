@@ -150,7 +150,10 @@ Scabieuse succise, Silex, Tissu. 78 icônes d'objets restent non archivées (jou
   « Pied » normalisé en `pieds`). `canne_a_peche` et `collet_tranchant` reçoivent l'emplacement
   `outil` (`source: guess`) parce que les niveaux 6 et 7 demandent de s'en équiper.
 - `hamac` : catégorie `camp`, sans recette (« Vient avec le Campement une fois construit ») :
-  l'action `camp_install` en donne un à l'installation du campement (source wiki, `game.NapItem`).
+  ~~l'action `camp_install` en donne un à l'installation du campement~~ : **changé (plan 3b, tâche 5)** : comme le rétro
+  (`crawl-jeu_campement.html`, id 405), il se construit gratuitement depuis `campement.html` (`game.Build`,
+  `build_id` des éléments, table `campBuildIDs` de l'extracteur : 73, 75 et 405 `retro`, les autres `guess` à partir de 6000 ; une construction s'affiche si le livre est possédé et qu'aucun élément équivalent de niveau égal ou supérieur n'est possédé, `guess`) ; ni l'installation ni `Repair` ne le donnent plus, un joueur qui l'a déjà le garde.
+  Les éléments de catégorie `camp` ne sont plus fabricables par `fabrication.html` (le rétro n'a pas cette catégorie).
 - `barque` : catégorie `tool`, Livre de pêche 4, 350 bois, 200 tissu, 5 toiles imperméables.
 - Livres : nom = section au singulier + numéro (« Livres d'armes », ligne 1 → `livre_d_armes_1`).
   `book_level` = « Au niveau N ». Les livres de quête, des ruines ou tombés d'un monstre
@@ -325,3 +328,31 @@ la réparation de son état s'il n'en possède aucun. Ses effets relèvent du pl
 Posséder le journal suffit déjà à débloquer ses 4 recettes de monuments (`monument_d_inaho`,
 `monument_de_melanah`, `monument_de_mokona`, `monument_de_shaolan`) dans la fabrication : ces monuments
 restent inertes (aucun effet) jusqu'au plan 4.
+
+## Valeurs observées en jeu (plan 3b, tâche 4)
+
+Relevés en jeu du 28/11/2026 (`docs/research/2026-11-28-capture-ecarts.md`, « Relevés en jeu » et §20).
+Codés dans l'extracteur (`internal/extract/retro.go`, `items.go`) puis régénérés ; le détail est dans `extract-log.md`.
+Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `internal/config`.
+
+- **`actions.yaml`**
+  - `ramasser_des_toles` devient `rechercher_de_la_tole` (« Rechercher de la tôle », id rétro 26, 2 à 10, `retro`).
+  - `ramasser_du_tissu` devient `rechercher_du_tissu` (« Rechercher du tissu », id rétro 27, 1 à 6, `retro`).
+  Les terrains qui les listaient (site de crash, vieille épave) sont mis à jour. Aucun état stocké n'y fait référence (inventaire et
+  journal ne gardent que les ressources).
+  - Nouveau : `chercher_des_survivants` (id 19, « Vous n'avez trouvé aucun survivant ») et `rechercher_un_objet_civilise`
+  (id 28, « Vous n'avez rien trouvé »), kind `search`, 5 %, site de crash uniquement. Ids et messages `retro`, gains `guess`
+  (aucun pour l'instant). Le wiki liste « Chercher des survivants » sur la ruine et la statue de l'Ancien : non repris, non observé.
+  - `ceuillir_des_fruits` : nom « Cueillir des fruits » (l'id garde la faute du wiki), 1 à 10 (`retro`).
+  `ramasser_des_feuilles` 1 à 10 et `ramasser_du_bois` 1 à 10 (`retro`). Pour les fruits, le maximum 10 est observé mais le minimum 1 est un `guess` (minimum observé : 4). `min`/`max` d'une action `gather` bornent désormais le tirage.
+  - `installer_son_campement` : 5 % d'énergie (le wiki disait 0), `retro`. Le message est « Vous récupérez 1 campement ».
+  - `se_deplacer` : 2 %, `retro` (observé en jungle ; les autres terrains restent à 2 %, `guess`).
+  - Le renommage sur la vieille épave (`rechercher_du_tissu`) est un `guess` : observé sur le site de crash seulement.
+  - Le gain « campement » de l'installation n'a pas d'image (`guess`).
+- **`items.yaml`** : `graines_de_guarana` n'agit que si l'énergie est de 50 % ou moins (`use.max_energy: 50`, `retro`, boutique.html:300).
+- **Config** : `coma.duration` 1 h (V2 : 4 h) ; énergie par palier (`energy.mode: hourly`, +30 % à chaque palier, V2 : continu 15 %/h) ;
+  la durée du palier (`energy.tick`, 1 h) et son alignement (multiples du palier depuis minuit local) sont des `guess` : les relevés
+  montrent 43 % à 12:27 comme à 13:01 (pas de palier à 13:00) et un seul palier entre 13:43 et 14:19 (2 h aux heures paires non exclu).
+  L'alignement « depuis le réveil » n'est pas implémenté ; ramassage 5 %, déplacement 2 %.
+- **Vérifié, inchangé** : fruits et légumes `spoil_per_day: 5` (déjà conforme au rétro) ; sieste du hamac : une fois par jour, +100 %
+  d'énergie et +20 % de santé (déjà conforme). Le hamac se construit gratuitement depuis `campement.html` (comme le rétro), il n'est plus donné à l'installation.

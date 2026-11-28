@@ -10,5 +10,5 @@
   "actionDelaySec": [12, 30],
   "wakeFromComa": true,
   "stopOnSkip": true,
-  "_aide": "steps: {act: nom exact de l'action} | {move: \"d36\"..\"d43\" (d40 ouest, d39 est)} | {eat: {fruits: 2}}. Déposer un fichier /data/now pour lancer un cycle tout de suite ; /data/crawl.json {urls:[...]} pour capturer des pages en lecture seule."
+  "_aide": "steps: {act: nom exact de l'action} | {move: \"d36\"..\"d43\" (d40 ouest, d39 est)} | {eat: {fruits: 2}} | {goto: \"/jeu/niveau_suivant.html\"} (navigation, page sauvegardée). Options d'étape : times (répéter N fois), optional (une étape absente n'arrête pas le cycle). Déposer un fichier /data/now pour lancer un cycle tout de suite ; /data/crawl.json {urls:[...]} pour capturer des pages en lecture seule."
 }

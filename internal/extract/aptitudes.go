@@ -36,6 +36,11 @@ func aptitudes(dir string, log *Log) ([]content.Aptitude, error) {
 		if n := len(wikitext.FileLinks(strings.SplitN(s.Body, "*", 2)[0])); n != aptitudeMax {
 			log.Add("Aptitudes", "%s : %d paliers illustrés au lieu de %d", a.ID, n, aptitudeMax)
 		}
+		a.Description = aptitudeDescription(s.Body)
+		if r, ok := retroAptitudes[a.ID]; ok {
+			a.Name, a.Description, a.Source = r.Name, r.Description, "retro"
+			log.Add("Valeurs observées (retro)", "aptitude %s : nom « %s » et description lus sur aptitudes.html", a.ID, r.Name)
+		}
 		if i := strings.Index(s.Body, "Se débloque avec"); i >= 0 {
 			for _, m := range prereqRe.FindAllStringSubmatch(s.Body[i:], -1) {
 				if a.Requires == nil {
@@ -48,4 +53,34 @@ func aptitudes(dir string, log *Log) ([]content.Aptitude, error) {
 	}
 	sort.Slice(out, func(i, j int) bool { return out[i].ID < out[j].ID })
 	return out, nil
+}
+
+// retroAptitudes are the six first-rank aptitudes as aptitudes.html shows them (capture 2026-11-28): the name (« Bivouaque »,
+// the wiki says Bivouac) and the description. The id stays.
+var retroAptitudes = map[string]struct{ Name, Description string }{
+	"appel_a_l_aide":        {"Appel à l'aide", "Chaque point de cette compétence augmente les chances de trouver de nouveaux amis survivants."},
+	"bivouac":               {"Bivouaque", "Chaque point de cette compétence augmente la solidité des futures constructions mais n’influence pas la solidité de celles déjà construites."},
+	"chasse":                {"Chasse", "Chaque point de cette compétence augmente la probabilité de réussir à chasser un animal."},
+	"maitrise_de_la_nature": {"Maîtrise de la nature", "Chaque point de cette compétence donne des bonus aux actions des compétences maîtrise du feu, maîtrise de la terre et maîtrise de l’eau."},
+	"peche":                 {"Pêche", "Chaque point de cette compétence augmente la probabilité de réussir à pêcher un poisson."},
+	"recherche":             {"Recherche", "Chaque point de cette compétence augmente les chances de trouver un artefact civilisé."},
+}
+
+// aptitudeDescription joins the bullet lines of a wiki section that precede « Se débloque avec » (the effects).
+func aptitudeDescription(body string) string {
+	if i := strings.Index(body, "Se débloque avec"); i >= 0 {
+		body = body[:i]
+	}
+	var out []string
+	for _, l := range strings.Split(body, "\n") {
+		if l = strings.TrimSpace(l); strings.HasPrefix(l, "*") {
+			if t := strings.TrimSpace(wikitext.PlainText(templateRe.ReplaceAllString(strings.TrimLeft(l, "* "), ""))); t != "" {
+				out = append(out, strings.TrimRight(t, " ."))
+			}
+		}
+	}
+	if len(out) == 0 {
+		return ""
+	}
+	return strings.Join(out, ". ") + "."
 }

@@ -2,4 +2,6 @@
   book: manuel_de_survie_1
   needs: {feuille: 5}
   count: 1
+  retro_id: 5001
+  retro_id_source: guess
   source: retro

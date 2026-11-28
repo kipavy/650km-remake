@@ -9,11 +9,20 @@ import (
 var (
 	validSources    = map[string]bool{"retro": true, "wiki": true, "forum": true, "guess": true}
 	validVitals     = map[Vital]bool{Faim: true, Soif: true, Hygiene: true, Sante: true, Energie: true}
-	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true, "trap_place": true, "trap_collect": true, "fish": true}
-	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true}
-	validQuantity   = map[string]bool{"": true, "normal": true, "high": true, "small": true}
-	validWeaponType = map[string]bool{"": true, "hast": true, "distance": true, "corps_a_corps": true}
-	validObjective  = map[string]bool{"own_camp": true, "own_item": true, "own_resource": true, "equipped": true, "kill": true, "ap": true, "vital": true}
+	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true, "trap_place": true, "trap_collect": true, "fish": true, "search": true}
+	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true, "quete": true}
+	// validSubcategory lists the sub-menus of the retro inventory pages (artefacts.html, bidouilles.html, equipement.html)
+	// by item category; the other categories have none. Resources have a category of their own (validResourceCategory).
+	validSubcategory = map[string]map[string]bool{
+		"artefact": {"amelioration": true, "caracteristique": true, "chasse": true, "ressource": true, "recherche": true, "sante": true, "speciaux": true},
+		"bidouille": {"outillage": true, "chasse": true, "cuisine": true, "fixation": true, "fonderie": true, "matiere_premiere": true,
+			"mecanique": true, "peche": true, "poterie": true, "sante": true},
+		"weapon": {"armes": true}, "shield": {"armes": true}, "clothing": {"vetements": true},
+	}
+	validResourceCategory = map[string]bool{"base": true, "chimique": true, "minerale": true, "vegetale": true}
+	validQuantity         = map[string]bool{"": true, "normal": true, "high": true, "small": true}
+	validWeaponType       = map[string]bool{"": true, "hast": true, "distance": true, "corps_a_corps": true}
+	validObjective        = map[string]bool{"own_camp": true, "own_item": true, "own_resource": true, "equipped": true, "kill": true, "ap": true, "vital": true}
 )
 
 type validator struct {
@@ -28,6 +37,32 @@ func (v *validator) add(file, id, format string, args ...any) {
 func (v *validator) source(file, id, src string) {
 	if !validSources[src] {
 		v.add(file, id, "invalid source %q (want retro, wiki, forum or guess)", src)
+	}
+}
+
+// retroID checks the retro id of an action: positive, unique, outside the move ids, with a known provenance.
+func (v *validator) retroID(id string, a Action, seen map[int]string) {
+	const file = "actions.yaml"
+	switch {
+	case a.RetroID <= 0:
+		v.add(file, id, "retro_id %d must be positive", a.RetroID)
+	case a.RetroID >= 36 && a.RetroID <= 43:
+		v.add(file, id, "retro_id %d is reserved for the move arrows", a.RetroID)
+	case a.RetroID >= BuiltinRetroIDMin && a.RetroID <= BuiltinRetroIDMax:
+		v.add(file, id, "retro_id %d is reserved for the built-in actions", a.RetroID)
+	case seen[a.RetroID] != "":
+		v.add(file, id, "retro_id %d already used by %s", a.RetroID, seen[a.RetroID])
+	default:
+		seen[a.RetroID] = id
+	}
+	switch a.RetroIDSource {
+	case "retro":
+	case "guess":
+		if a.RetroID < 1000 {
+			v.add(file, id, "guessed retro_id %d must be >= 1000", a.RetroID)
+		}
+	default:
+		v.add(file, id, "invalid retro_id_source %q (want retro or guess)", a.RetroIDSource)
 	}
 }
 
@@ -52,6 +87,9 @@ func (c *Content) Validate() error {
 	for _, id := range sortedKeys(c.Resources) {
 		r := c.Resources[id]
 		v.source("resources.yaml", id, r.Source)
+		if !validResourceCategory[r.Category] {
+			v.add("resources.yaml", id, "invalid category %q (want base, chimique, minerale or vegetale)", r.Category)
+		}
 		for vital := range r.Eat {
 			if !validVitals[vital] {
 				v.add("resources.yaml", id, "unknown vital %q", vital)
@@ -113,9 +151,11 @@ func (c *Content) Validate() error {
 		v.add("islands/*.yaml", "start", "%v", err)
 	}
 
+	retroIDs := map[int]string{}
 	for _, id := range sortedKeys(c.Actions) {
 		a := c.Actions[id]
 		v.source("actions.yaml", id, a.Source)
+		v.retroID(id, a, retroIDs)
 		if !validActionKind[a.Kind] {
 			v.add("actions.yaml", id, "invalid kind %q", a.Kind)
 		}
@@ -151,6 +191,9 @@ func (c *Content) Validate() error {
 				v.add("actions.yaml", id, "items: %q is not a trap (no trap_uses)", it)
 			}
 		}
+		if a.Kind == "search" && a.Message == "" {
+			v.add("actions.yaml", id, "search action needs a message")
+		}
 		switch a.Kind {
 		case "trap_place", "trap_collect", "fish":
 			if len(a.Items) == 0 || a.Yields == "" {
@@ -159,11 +202,32 @@ func (c *Content) Validate() error {
 		}
 	}
 
+	usedRetro := map[int]string{}
 	for _, id := range sortedKeys(c.Items) {
 		i := c.Items[id]
 		v.source("items.yaml", id, i.Source)
+		switch {
+		case i.RetroID == 0 && i.Use == nil && i.RetroIDSource == "":
+		case i.Use == nil && i.Category != "quete":
+			v.add("items.yaml", id, "retro_id on an item that cannot be used")
+		case i.RetroID <= 0:
+			v.add("items.yaml", id, "usable item needs a positive retro_id, got %d", i.RetroID)
+		case usedRetro[i.RetroID] != "":
+			v.add("items.yaml", id, "retro_id %d already used by %s", i.RetroID, usedRetro[i.RetroID])
+		case i.RetroIDSource != "retro" && !(i.RetroIDSource == "guess" && i.RetroID >= 1000):
+			v.add("items.yaml", id, "invalid retro_id_source %q (want retro, or guess with an id >= 1000)", i.RetroIDSource)
+		default:
+			usedRetro[i.RetroID] = id
+		}
 		if !validCategory[i.Category] {
 			v.add("items.yaml", id, "invalid category %q", i.Category)
+		}
+		if subs := validSubcategory[i.Category]; subs != nil {
+			if !subs[i.Subcategory] {
+				v.add("items.yaml", id, "invalid subcategory %q for category %s", i.Subcategory, i.Category)
+			}
+		} else if i.Subcategory != "" {
+			v.add("items.yaml", id, "subcategory %q on category %s, which has no sub-menu", i.Subcategory, i.Category)
 		}
 		for _, a := range i.Ammo {
 			if !v.isResource(a) && !v.isItem(a) {
@@ -207,8 +271,48 @@ func (c *Content) Validate() error {
 		}
 	}
 
+	usedBuild := map[int]string{}
+	hasRecipe := map[string]bool{}
+	for _, r := range c.Recipes {
+		hasRecipe[r.Item] = true
+	}
+	for _, id := range sortedKeys(c.Items) {
+		i := c.Items[id]
+		buildable := i.Category == "camp" && (hasRecipe[id] || id == "hamac")
+		switch {
+		case !buildable && (i.BuildID != 0 || i.BuildIDSource != ""):
+			v.add("items.yaml", id, "build_id on an item that cannot be built from the camp page")
+		case !buildable:
+		case i.BuildID <= 0:
+			v.add("items.yaml", id, "camp element without a positive build_id, got %d", i.BuildID)
+		case usedBuild[i.BuildID] != "":
+			v.add("items.yaml", id, "build_id %d already used by %s", i.BuildID, usedBuild[i.BuildID])
+		case i.BuildIDSource != "retro" && !(i.BuildIDSource == "guess" && i.BuildID >= BuildIDGuessMin):
+			v.add("items.yaml", id, "invalid build_id_source %q (want retro, or guess with an id >= %d)", i.BuildIDSource, BuildIDGuessMin)
+		default:
+			usedBuild[i.BuildID] = id
+		}
+	}
+
+	usedRecipe := map[int]string{}
 	for _, r := range c.Recipes {
 		v.source("recipes.yaml", r.Item, r.Source)
+		switch {
+		case c.Items[r.Item].Category == "camp":
+			if r.RetroID != 0 {
+				v.add("recipes.yaml", r.Item, "camp element with a retro_id (it is built from campement.html)")
+			}
+		case r.RetroID <= 0:
+			v.add("recipes.yaml", r.Item, "recipe without a positive retro_id (fabricable=), got %d", r.RetroID)
+		case usedRecipe[r.RetroID] != "":
+			v.add("recipes.yaml", r.Item, "retro_id %d already used by %s", r.RetroID, usedRecipe[r.RetroID])
+		case usedRetro[r.RetroID] != "" && usedRetro[r.RetroID] != r.Item:
+			v.add("recipes.yaml", r.Item, "retro_id %d already used by the object %s", r.RetroID, usedRetro[r.RetroID])
+		case r.RetroIDSource != "retro" && !(r.RetroIDSource == "guess" && r.RetroID >= 1000):
+			v.add("recipes.yaml", r.Item, "invalid retro_id_source %q (want retro, or guess with an id >= 1000)", r.RetroIDSource)
+		default:
+			usedRecipe[r.RetroID] = r.Item
+		}
 		if !v.isItem(r.Item) {
 			v.add("recipes.yaml", r.Item, "unknown item %q", r.Item)
 		}

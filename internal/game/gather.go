@@ -72,7 +72,11 @@ func gatherQuantity(s *State, c *content.Content, cfg config.Config, r RNG, act 
 		q, ok = draw(cfg.GatherSmall)
 		q *= 1 + GatherBonus(s, c, cfg, act.Yields)
 	default:
-		q, ok = draw(cfg.GatherBase)
+		base := cfg.GatherBase
+		if act.Min > 0 && act.Max >= act.Min {
+			base = [2]int{act.Min, act.Max} // range observed on the retro for this action
+		}
+		q, ok = draw(base)
 		q *= 1 + GatherBonus(s, c, cfg, act.Yields)
 	}
 	n := int(math.Round(q))

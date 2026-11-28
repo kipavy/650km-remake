@@ -44,10 +44,10 @@ var dirDelta = map[string][2]int{
 }
 
 // builtinMove is used when the content defines no se_deplacer action.
-var builtinMove = content.Action{ID: "se_deplacer", Name: "Se déplacer", Kind: "move", Energy: 2}
+var builtinMove = content.Action{ID: "se_deplacer", Name: "Se déplacer", Kind: "move", Energy: 2, RetroID: content.BuiltinRetroIDMin + 2, RetroIDSource: "guess"}
 
 // comaExit is a built-in action: Kind is "" because content validation does not allow a coma kind.
-var comaExit = content.Action{ID: ActionComaExit, Name: "Sortir du coma"}
+var comaExit = content.Action{ID: ActionComaExit, Name: "Sortir du coma", RetroID: content.BuiltinRetroIDMin + 1, RetroIDSource: "guess"}
 
 func refuse(format string, args ...any) error {
 	return fmt.Errorf("%w: %s", ErrRefused, fmt.Sprintf(format, args...))
@@ -358,6 +358,10 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		return huntAction(s, c, cfg, r, act, now, res)
 	case "gather":
 		return gather(s, c, cfg, r, act, res)
+	case "search":
+		// Crash-site searches that find nothing yet (retro: « Vous n'avez rien trouvé »); the gains are a guess.
+		s.Vitals[content.Energie] -= act.Energy
+		res.Messages = append(res.Messages, act.Message)
 	case "trap_place":
 		return placeTrap(s, c, cfg, act, in.Item, now, res)
 	case "trap_collect":
@@ -384,14 +388,13 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 			return refuse("Impossible d'installer un campement ici.")
 		}
 		p := s.Pos
+		s.Vitals[content.Energie] -= act.Energy
 		s.Camp = &p
 		visit(s, p)
-		res.Messages = append(res.Messages, "Vous installez votre campement.")
-		// Wiki (Hamac): « Vient avec le Campement une fois construit ».
-		if _, ok := c.Items[NapItem]; ok {
-			s.Inventory[NapItem]++
-			res.Messages = append(res.Messages, "Vous recevez : "+Name(c, NapItem)+".")
-		}
+		// Retro: « Vous récupérez 1 campement ». The camp itself is s.Camp, not an inventory item.
+		res.Found = map[string]int{"campement": 1}
+		res.Messages = append(res.Messages, "Vous trouvez 1 x campement.")
+		// The hamac is no longer given here: the retro builds it for free from campement.html (Build).
 	case "nap":
 		today := dayIn(now, location(cfg))
 		switch {
@@ -405,7 +408,7 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		s.NapDay = today
 		s.Vitals[content.Energie] = 100
 		addVital(s, content.Sante, napHealth)
-		res.Messages = append(res.Messages, "Vous faites une sieste réparatrice.")
+		res.Messages = append(res.Messages, fmt.Sprintf("Une bonne sieste enfin ! Vous récupérez 100%% d'énergie et %d%% de santé.", napHealth)) // retro text (joueur/pages, actionner.html)
 	default:
 		return refuse("Action inconnue.")
 	}

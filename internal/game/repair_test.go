@@ -82,30 +82,20 @@ func TestRepairLeavesValidStateAlone(t *testing.T) {
 	}
 }
 
-func TestRepairBackfillsHammock(t *testing.T) {
+// The hamac is built from the camp page (retro): Repair neither gives it nor takes it.
+func TestRepairDoesNotGrantHammock(t *testing.T) {
 	c := richMini(t)
 	s := newBeach(c)
 	p := s.Pos
 	s.Camp = &p
 	Repair(&s, c)
-	if s.Inventory[NapItem] != 1 {
+	if s.Inventory[NapItem] != 0 {
 		t.Fatalf("hamac = %d", s.Inventory[NapItem])
 	}
+	s.Inventory[NapItem] = 1 // a player who already has it keeps it
 	Repair(&s, c)
 	if s.Inventory[NapItem] != 1 {
-		t.Errorf("granted twice: %d", s.Inventory[NapItem])
-	}
-	s = newBeach(c) // no camp: nothing
-	Repair(&s, c)
-	if s.Inventory[NapItem] != 0 {
-		t.Error("hamac without camp")
-	}
-	delete(c.Items, NapItem) // content without hamac: nothing
-	s = newBeach(c)
-	s.Camp = &p
-	Repair(&s, c)
-	if s.Inventory[NapItem] != 0 {
-		t.Error("hamac granted although undefined")
+		t.Errorf("hamac = %d, want 1", s.Inventory[NapItem])
 	}
 }
 

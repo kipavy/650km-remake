@@ -22,7 +22,7 @@ const (
 
 // dolphinAction is listed on a crique; Kind is "" like the coma exit since it is not a data action.
 func dolphinAction(cfg config.Config) content.Action {
-	return content.Action{ID: ActionDolphin, Name: "Partir en dauphin", Energy: cfg.Travel.Energy}
+	return content.Action{ID: ActionDolphin, Name: "Partir en dauphin", Energy: cfg.Travel.Energy, RetroID: content.BuiltinRetroIDMin, RetroIDSource: "guess"}
 }
 
 // discoverIsland records island as discovered, keeping s.Islands sorted.

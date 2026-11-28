@@ -21,6 +21,11 @@ var (
 // resourcePages are read in order; the first page defining an id wins.
 var resourcePages = []string{"Ressources de base", "Ressources minérales", "Ressources végétales", "Ressources chimiques"}
 
+// resourceCategories gives the retro inventory category (inventaire.html?id=2|58|30|74) of each resource page.
+var resourceCategories = map[string]string{
+	"Ressources de base": "base", "Ressources minérales": "minerale", "Ressources végétales": "vegetale", "Ressources chimiques": "chimique",
+}
+
 // Resources extracts base, mineral, plant and chemical resources.
 func Resources(dir string) ([]content.Resource, error) {
 	return resources(dir, nil)
@@ -41,6 +46,7 @@ func resources(dir string, log *Log) ([]content.Resource, error) {
 					if !ok {
 						continue
 					}
+					r.Category = resourceCategories[title]
 					if seen[r.ID] {
 						log.Add("Ressources", "%s présente deux fois (%s) ; première occurrence gardée", r.ID, title)
 						continue

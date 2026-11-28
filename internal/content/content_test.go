@@ -299,7 +299,7 @@ func TestValidateKillObjective(t *testing.T) {
 	}
 	c.Levels[0].Objectives = []Objective{{Kind: "kill", Target: "dragon", Count: 1}}
 	mustContain(t, c.Validate(), "levels.yaml", "dragon")
-	c.Actions["chasser"] = Action{ID: "chasser", Name: "Chasser", Kind: "hunt", Energy: 5, Source: "wiki"}
+	c.Actions["chasser"] = Action{ID: "chasser", Name: "Chasser", Kind: "hunt", Energy: 5, RetroID: 2001, RetroIDSource: "guess", Source: "wiki"}
 	c.Levels[0].Objectives = nil
 	if err := c.Validate(); err != nil {
 		t.Fatalf("hunt action refused: %v", err)
@@ -319,16 +319,100 @@ func TestValidateGeneratedObjectiveKinds(t *testing.T) {
 func TestValidateTrapActions(t *testing.T) {
 	c := loadMini(t)
 	c.Items["collet"] = Item{ID: "collet", Name: "Collet", Category: "tool", TrapUses: 10, Source: "wiki"}
-	c.Items["corde"] = Item{ID: "corde", Name: "Corde", Category: "bidouille", Source: "wiki"}
-	c.Actions["poser_un_piege"] = Action{ID: "poser_un_piege", Name: "Poser un collet", Kind: "trap_place", Yields: "bois", Items: []string{"collet"}, Source: "wiki"}
-	c.Actions["pecher"] = Action{ID: "pecher", Name: "Pêcher", Kind: "fish", Energy: 5, Yields: "bois", Items: []string{"corde"}, Source: "guess"}
+	c.Items["corde"] = Item{ID: "corde", Name: "Corde", Category: "bidouille", Subcategory: "cuisine", Source: "wiki"}
+	c.Actions["poser_un_piege"] = Action{ID: "poser_un_piege", Name: "Poser un collet", Kind: "trap_place", Yields: "bois", Items: []string{"collet"}, RetroID: 2002, RetroIDSource: "guess", Source: "wiki"}
+	c.Actions["pecher"] = Action{ID: "pecher", Name: "Pêcher", Kind: "fish", Energy: 5, Yields: "bois", Items: []string{"corde"}, RetroID: 2003, RetroIDSource: "guess", Source: "guess"}
 	if err := c.Validate(); err != nil {
 		t.Fatalf("trap and fish actions refused: %v", err)
 	}
-	c.Actions["relever_un_piege"] = Action{ID: "relever_un_piege", Name: "Relever", Kind: "trap_collect", Yields: "bois", Items: []string{"corde", "licorne"}, Source: "wiki"}
-	c.Actions["pecher"] = Action{ID: "pecher", Name: "Pêcher", Kind: "fish", Source: "guess"}
+	c.Actions["relever_un_piege"] = Action{ID: "relever_un_piege", Name: "Relever", Kind: "trap_collect", Yields: "bois", Items: []string{"corde", "licorne"}, RetroID: 2004, RetroIDSource: "guess", Source: "wiki"}
+	c.Actions["pecher"] = Action{ID: "pecher", Name: "Pêcher", Kind: "fish", RetroID: 2005, RetroIDSource: "guess", Source: "guess"}
 	it := c.Items["collet"]
 	it.TrapUses = -1
 	c.Items["collet"] = it
 	mustContain(t, c.Validate(), `"corde" is not a trap`, `unknown item "licorne"`, "fish action needs items and yields", "negative trap_uses -1")
+}
+
+func TestValidateRetroID(t *testing.T) {
+	for name, tc := range map[string]struct {
+		edit func(a *Action)
+		want string
+	}{
+		"missing":   {func(a *Action) { a.RetroID = 0 }, "must be positive"},
+		"duplicate": {func(a *Action) { a.RetroID = 1001 }, "retro_id 1001 already used by"},
+		"move":      {func(a *Action) { a.RetroID = 38 }, "reserved for the move arrows"},
+		"builtin":   {func(a *Action) { a.RetroID = 1995 }, "reserved for the built-in actions"},
+		"low guess": {func(a *Action) { a.RetroID, a.RetroIDSource = 500, "guess" }, "must be >= 1000"},
+		"source":    {func(a *Action) { a.RetroIDSource = "" }, "invalid retro_id_source"},
+	} {
+		t.Run(name, func(t *testing.T) {
+			c := loadMini(t)
+			a := c.Actions["ramasser_des_feuilles"]
+			tc.edit(&a)
+			c.Actions["ramasser_des_feuilles"] = a
+			mustContain(t, c.Validate(), "actions.yaml:", tc.want)
+		})
+	}
+}
+
+// TestDataRetroIDs pins the ids read in the retro captures: they are part of the retro URLs.
+func TestDataRetroIDs(t *testing.T) {
+	c, err := Load("../../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	for id, want := range map[string]int{
+		"chasser": 18, "ceuillir_des_fruits": 8, "ramasser_des_feuilles": 3, "ramasser_des_ossements": 25, "ramasser_du_bois": 6,
+		// 169 is the icon actions/169 « Faire une sieste dans le hamac » (the retro starts the nap with actionner.html?id=<élément>);
+		// 26 and 27 are the crash site's « Rechercher de la tôle / du tissu » (jouer.html:841).
+		"faire_une_sieste": 169, "rechercher_de_la_tole": 26, "rechercher_du_tissu": 27, "chercher_des_survivants": 19, "rechercher_un_objet_civilise": 28,
+	} {
+		if a := c.Actions[id]; a.RetroID != want || a.RetroIDSource != "retro" {
+			t.Errorf("%s: retro_id %d (%s), want %d (retro)", id, a.RetroID, a.RetroIDSource, want)
+		}
+	}
+	seen := map[int]string{}
+	for id, a := range c.Actions {
+		if other, dup := seen[a.RetroID]; dup {
+			t.Errorf("retro_id %d used by %s and %s", a.RetroID, other, id)
+		}
+		seen[a.RetroID] = id
+	}
+}
+
+func TestValidateSubcategories(t *testing.T) {
+	c := loadMini(t)
+	it := c.Items["ficelle"]
+	it.Subcategory = "licorne"
+	c.Items["ficelle"] = it
+	mustContain(t, c.Validate(), `invalid subcategory "licorne" for category bidouille`)
+	it.Subcategory = "outillage"
+	c.Items["ficelle"] = it
+	b := c.Items["manuel_de_survie_1"]
+	b.Subcategory = "outillage"
+	c.Items["manuel_de_survie_1"] = b
+	mustContain(t, c.Validate(), "which has no sub-menu")
+	b.Subcategory = ""
+	c.Items["manuel_de_survie_1"] = b
+	r := c.Resources["bois"]
+	r.Category = ""
+	c.Resources["bois"] = r
+	mustContain(t, c.Validate(), `resources.yaml: bois: invalid category ""`)
+}
+
+func TestValidateItemRetroIDs(t *testing.T) {
+	c := loadMini(t)
+	a := c.Items["remede"]
+	a.RetroID = 0
+	c.Items["remede"] = a
+	mustContain(t, c.Validate(), "usable item needs a positive retro_id")
+	a.RetroID, a.RetroIDSource = 13, "guess"
+	c.Items["remede"] = a
+	mustContain(t, c.Validate(), "invalid retro_id_source")
+	a.RetroIDSource = "retro"
+	c.Items["remede"] = a
+	f := c.Items["ficelle"]
+	f.RetroID = 13
+	c.Items["ficelle"] = f
+	mustContain(t, c.Validate(), "retro_id on an item that cannot be used")
 }

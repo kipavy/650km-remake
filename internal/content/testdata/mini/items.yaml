@@ -1,9 +1,12 @@
 - {id: manuel_de_survie_1, name: Manuel de survie 1, image: manuel.png, category: book, book_level: 1, source: retro}
-- {id: ficelle, name: Ficelle, image: ficelle.png, category: bidouille, source: retro}
-- {id: fronde, name: Fronde, image: fronde.png, category: weapon, slot: arme, durability: 20, attack: 5, hunt: 1, two_handed: true, ammo: [bois, ficelle], weapon_type: distance, source: wiki}
+- {id: ficelle, name: Ficelle, image: ficelle.png, category: bidouille, subcategory: outillage, source: retro}
+- {id: fronde, name: Fronde, image: fronde.png, category: weapon, subcategory: armes, slot: arme, durability: 20, attack: 5, hunt: 1, two_handed: true, ammo: [bois, ficelle], weapon_type: distance, source: wiki}
 - id: remede
   name: Remède
   image: remede.png
   category: artefact
+  subcategory: sante
+  retro_id: 1100
+  retro_id_source: guess
   use: {vital: {sante: 5}, cures: [diarrhee], reduce_disease_hours: 10, gather: {bois: 0.1}, duration_hours: 120}
   source: wiki

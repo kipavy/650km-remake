@@ -481,7 +481,9 @@ JS à ajouter dans `assets/javascript/` : `mootools.js` (7101 lignes, licence MI
 | Thé de départ | 50 sachets | `start.tea: 50` | Concorde |
 | Graine de guarana | +50 % énergie **si énergie ≤ 50 %** (`boutique.html:300`) | +50 sans condition | **Écart** |
 | Fabrication | fabrique automatiquement les intermédiaires manquants (`fabrication.html__id=16:271`) | à vérifier (`craft.go`) | À vérifier |
-| Carte au trésor | recette 4 morceaux → carte (`fabrication.html__id=16:318-374`) | absente | **Manque** |
+| Carte au trésor | recette 4 morceaux → carte (`fabrication.html__id=16:318-374`) ; objets 280-283 (morceaux) et 284 (carte), `fabricable=284` | recette extraite du wiki, ids et icônes de la capture (`quest.go`) | Concorde |
+| Morceaux de carte : obtention | selon le wiki, tirés au hasard en se déplaçant, après le Vieux parchemin pirate | non modélisée : les morceaux sont introuvables en jeu (`extract-log.md`) | **À suivre (plan 4)** |
+| Recettes visibles au niveau 0 | fabrication.html n'affiche que la carte (Objets) ; Armes, Bidouilles, etc. vides | `Craftable` montre ce qui n'a pas de livre : la brique et la lance empoisonnée (le wiki ne leur donne aucun livre) | **Écart `guess`** : données laissées telles quelles, faute de source |
 | Actions du site de crash | Chercher des survivants, Rechercher de la tôle, Rechercher du tissu, Rechercher un objet civilisé | Ramasser des tôles, Ramasser du tissu | **Écart** (noms + 2 actions manquantes) |
 | Aptitudes visibles au niveau 0 | 6 (Appel à l'aide, Bivouaque, Chasse, Maîtrise de la nature, Pêche, Recherche) | 20 | **Écart** d'affichage |
 | Amis | 3 maximum (« 1/3 », niveau 0) | — | Info |
@@ -540,6 +542,22 @@ JS à ajouter dans `assets/javascript/` : `mootools.js` (7101 lignes, licence MI
 | 12:27 | Déplacement ouest → Jungle (B-2) | — | 53 % (**coût 2 %**) |
 | 12:27 | Installer son campement | « Vous récupérez 1 campement » | 48 % (**coût 5 %**, le wiki disait 0) |
 | 12:27 | Cueillir des fruits | 7 fruits et légumes | 43 % |
+| 13:02–13:04 | Cueillir des fruits ×6 (B-2) | 10, 8, 4, 4, 4, 8 | 43 → 13 % |
+| 13:08 | Passer le niveau (`/jeu/niveau_suivant.html`, lien image `objectif_passeniveau.jpg` dans `#objectifs`) | « Bravo, vous avez passé un niveau ! » | 13 % (gratuit) |
+| 13:09 | Inventaire | tissu 12, tôle 25, fruits 69 ; fruits « Périssables : 5 unités perdues chaque jour » | — |
+| 13:09 | Objectifs niveau 1 | Posséder 50 feuille, 50 bois, 50 pierre, 1 abri de fortune, 1 récupérateur d'eau | — |
+| 13:09 | Campement niveau 1 | abri de fortune (10 feuille, 10 pierre, 10 bois, « Sécurité du campement : +5 points ») ; hamac sans coût affiché (« récupérer 100% d'énergie une fois par jour ») ; `GET /jeu/fabriquer_campement.html?id=73` (abri), `?id=405` (hamac) | — |
+| 13:09 | Campement | « Résistance aux maladies : 0% », « Durée du feu de camp : éteint », « Sécurité du campement : 0 » ; 6 points d'aptitude à dépenser | — |
+| 13:04–13:11 | Énergie | 13 % stable pendant 7 min | — |
+| 13:13 | Se nourrir 20 fruits | « Vos caractéristiques ont été modifiées : Faim : 20 Soif : 20 » | 13 % |
+| 13:10 | Construire hamac (`fabriquer_campement.html?id=405`) | « Vous avez fabriqué 1 hamac », gratuit ; action « Faire une sieste dans le hamac (1 fois par jour) » sur la page campement, `GET /jeu/actionner.html?id=6644` (id de l'élément) | 13 % |
+| 13:13 | Ramasser des feuilles | 9 | 8 % |
+| 13:20 | Sieste dans le hamac (`actionner.html?id=6644`) | « Une bonne sieste enfin ! Vous récupérez 100% d'énergie et 20% de santé. » | 8 → 100 % |
+| 13:14–13:20 | Énergie | 8 % stable pendant 6 min | — |
+| 13:28–13:43 | Énergie | 15 % stable | — |
+| 14:19 | Énergie au cycle suivant | 45 % : **+30 % d'un coup au passage de 14:00** (aucune hausse entre 13:04–13:11, 13:14–13:20, 13:28–13:43) → régénération par palier horaire de +30 %, pas continue | 45 % |
+| 14:19–14:21 | Ramasser du bois ×5 | 8, 9, 4, 5, 10 | 45 → 20 % |
+| 14:21 | Ramasser des feuilles | 6 | 15 % |
 
 Constats :
 - Chaque action de ramassage coûte 5 % d'énergie, déplacement 2 % (jungle).
@@ -548,4 +566,10 @@ Constats :
 - Niveau 0 = objectifs « campement » + « 50 fruits et légumes » ; le compteur affiche le reste (50 → 43).
 - Jungle sans outil : Chasser, Cueillir des fruits, Installer son campement, Ramasser des feuilles, Ramasser des ossements, Ramasser du bois (pas de « couper »).
 - Actions = `GET /jeu/action.html?id=<id>&t=<ms>` (AJAX), puis `GET /jeu/refresh_objectif.html?t=<ms>`.
-- Énergie : 100 % à 12:07 (réveil), aucune régénération visible entre 12:07 et 12:25 (à suivre).
+- Énergie : 100 % à 12:07 (réveil), aucune régénération visible entre 12:07 et 12:25. **Régénération par palier : +30 % d'un coup à chaque heure pleine** (heure de Paris ; 15 % → 45 % au passage de 14:00, aucune hausse entre deux heures pleines). Pas de régénération continue.
+- **Réserve sur le palier horaire (revue de la tâche 4)** : l'énergie est à 43 % à 12:27 et toujours à 43 % à 13:01 (heure de Paris), donc **pas de palier à 13:00** ; le seul palier vu (+30) se situe entre 13:43 et 14:19. L'« heure pleine » est donc contredite. Hypothèses ouvertes : palier toutes les 2 h aux heures paires, ou toutes les N heures depuis un instant de référence (réveil du coma à 12:07). Relevés de 15:00 et 16:00 en cours ; la valeur sera réglée après eux. Le remake les rend paramétrables (`energy.tick`, 1 h par défaut, `guess`, alignement sur les multiples du palier depuis minuit local ; `since_wake` non implémenté).
+- Feuilles : un 10 a été observé à 12:24:08Z, la plage est 1–10 (et non 1–9). Fruits : minimum observé 4, 1 est un `guess`.
+- Hamac : construction gratuite au niveau 1, sieste 1 fois par jour : +100 % d'énergie, +20 % de santé (texte « Une bonne sieste enfin ! Vous récupérez 100% d'énergie et 20% de santé. »).
+- Fruits et légumes : « Périssables : 5 unités perdues chaque jour ».
+- Niveau 1 : objectifs « Posséder » 50 feuille, 50 bois, 50 pierre, 1 abri de fortune, 1 récupérateur d'eau ; passer le niveau ne coûte pas d'énergie.
+- Plages : fruits 4–10, feuilles 1–9, bois 1–10 (« 1 bois », « 1 feuille » au singulier).

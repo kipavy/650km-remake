@@ -1,6 +1,7 @@
 package extract
 
 import (
+	"fmt"
 	"regexp"
 	"sort"
 	"strings"
@@ -71,7 +72,11 @@ func actions(dir string, log *Log) ([]content.Action, error) {
 			out = append(out, actionTable(table, isResource, log)...)
 		}
 	}
+	out = applyRetro(out, log)
 	sort.Slice(out, func(i, j int) bool { return out[i].ID < out[j].ID })
+	if err := setRetroIDs(out); err != nil {
+		return nil, err
+	}
 	return out, nil
 }
 
@@ -207,4 +212,78 @@ func cellAt(row []string, i int) string {
 		return row[i]
 	}
 	return ""
+}
+
+// retroID is the id of an action on the retro game and where it comes from. "retro" ids are read in a capture
+// (the a#<id> links of #actions-environnement in jouer.html, the icons data/actions/<id>/ of the pages of the
+// autonomous player); "guess" ids are ours, stable and >= 1000 (content.Validate checks they are unique).
+// New actions take the next free number: never renumber, the ids are part of the URLs (action.html?id=).
+type retroID struct {
+	ID     int
+	Source string
+}
+
+var retroIDs = map[string]retroID{
+	"attraper_des_poissons":                         {1000, "guess"},
+	"boire_de_l_eau":                                {1001, "guess"},
+	"boire_de_l_eau_d_un_cactus":                    {1002, "guess"},
+	"boire_de_l_eau_de_source":                      {1003, "guess"},
+	"boire_de_l_eau_fraiche":                        {1004, "guess"},
+	"boire_de_l_eau_salee":                          {1005, "guess"},
+	"ceuillir_des_fruits":                           {8, "retro"},  // a#8 "Cueillir des fruits"
+	"chasser":                                       {18, "retro"}, // [J]jouer.html a#18 / joueur/pages apres-0ac088b87d
+	"chasser_un_animal_marin":                       {1006, "guess"},
+	"couper_des_feuilles":                           {1007, "guess"},
+	"couper_du_bois":                                {1008, "guess"},
+	"creuser_votre_fosse_a_ours":                    {1009, "guess"},
+	"excaver_des_pierres":                           {1010, "guess"},
+	"excaver_des_silex":                             {1011, "guess"},
+	"faire_une_sieste":                              {169, "retro"}, // actions/169 "Faire une sieste dans le hamac", joueur/pages goto-jeu_fabriquer_campement
+	"installer_son_campement":                       {1012, "guess"},
+	"pecher":                                        {1013, "guess"},
+	"poser_un_filet":                                {1014, "guess"},
+	"poser_un_piege":                                {1015, "guess"},
+	"poser_un_piege_a_loup":                         {1016, "guess"},
+	"poser_votre_panier_de_crabes":                  {1017, "guess"},
+	"prendre_une_douche":                            {1018, "guess"},
+	"ramasser_des_coquillages":                      {1019, "guess"},
+	"ramasser_des_crustaces":                        {1020, "guess"},
+	"ramasser_des_feuilles":                         {3, "retro"}, // a#3
+	"ramasser_des_galets":                           {1021, "guess"},
+	"ramasser_des_oeufs":                            {1022, "guess"},
+	"ramasser_des_ossements":                        {25, "retro"}, // a#25
+	"ramasser_des_pierres":                          {1023, "guess"},
+	"ramasser_des_silex":                            {1024, "guess"},
+	"ramasser_du_bois":                              {6, "retro"},  // a#6
+	"rechercher_de_la_tole":                         {26, "retro"}, // [J]jouer.html:841 a#26 "Rechercher de la tôle" (ex ramasser_des_toles)
+	"rechercher_du_tissu":                           {27, "retro"}, // [J]jouer.html:841 a#27 "Rechercher du tissu" (ex ramasser_du_tissu)
+	"chercher_des_survivants":                       {19, "retro"}, // [J]jouer.html:841 a#19 "Chercher des survivants", site de crash
+	"rechercher_un_objet_civilise":                  {28, "retro"}, // [J]jouer.html:847 a#28 "Rechercher un objet civilisé", site de crash
+	"rechercher_du_vieux_tissu_pirate":              {1025, "guess"},
+	"recolter_des_champignons":                      {1026, "guess"},
+	"recolter_son_champ":                            {1027, "guess"},
+	"recueillir_des_racines":                        {1028, "guess"},
+	"recuperer_des_bouts_de_bateau":                 {1029, "guess"},
+	"recuperer_des_pierres_des_fondations":          {1030, "guess"},
+	"relever_un_filet":                              {1031, "guess"},
+	"relever_un_piege":                              {1032, "guess"},
+	"relever_un_piege_a_loup":                       {1033, "guess"},
+	"se_baigner_en_eau_vive":                        {1034, "guess"},
+	"se_deplacer":                                   {1035, "guess"},
+	"se_laver":                                      {1036, "guess"},
+	"verifier_le_contenu_de_votre_fosse_a_ours":     {1037, "guess"},
+	"verifier_le_contenu_de_votre_panier_de_crabes": {1038, "guess"},
+}
+
+// setRetroIDs gives each action its id from retroIDs. There is no automatic numbering: an action missing from the
+// table fails the extraction, so that its id is chosen (and written there) on purpose.
+func setRetroIDs(out []content.Action) error {
+	for i, a := range out {
+		r, ok := retroIDs[a.ID]
+		if !ok {
+			return fmt.Errorf("extract: action %q has no retro id: add it to retroIDs in internal/extract/actions.go (read in a capture, or a guess >= 1000 not used yet)", a.ID)
+		}
+		out[i].RetroID, out[i].RetroIDSource = r.ID, r.Source
+	}
+	return nil
 }

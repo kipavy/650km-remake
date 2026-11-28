@@ -17,9 +17,11 @@ const (
 )
 
 type Resource struct {
-	ID          string        `yaml:"id"`
-	Name        string        `yaml:"name"`
-	Image       string        `yaml:"image"`
+	ID    string `yaml:"id"`
+	Name  string `yaml:"name"`
+	Image string `yaml:"image"`
+	// Category is the retro inventory category: base, chimique, minerale or vegetale (the wiki page it comes from).
+	Category    string        `yaml:"category"`
 	Consumable  bool          `yaml:"consumable"`
 	SpoilPerDay int           `yaml:"spoil_per_day"`
 	Eat         map[Vital]int `yaml:"eat"`
@@ -60,42 +62,62 @@ type MapGrid struct {
 }
 
 type Action struct {
-	ID       string `yaml:"id"`
-	Name     string `yaml:"name"`
-	Image    string `yaml:"image"`
-	Kind     string `yaml:"kind"`
-	Energy   int    `yaml:"energy"`
-	Yields   string `yaml:"yields"`
-	Quantity string `yaml:"quantity"` // "", normal, high or small
-	Requires string `yaml:"requires"`
-	CampOnly bool   `yaml:"camp_only"`
-	Vital    Vital  `yaml:"vital"`
-	Min      int    `yaml:"min"`
-	Max      int    `yaml:"max"`
+	ID   string `yaml:"id"`
+	Name string `yaml:"name"`
+	// RetroID is the numeric id of the action on the retro game (a#<id> of jouer.html, action.html?id=<id>).
+	// RetroIDSource is "retro" when a capture shows it and "guess" for the stable ids we gave (>= 1000).
+	// The moves use their own ids, MoveRetroIDs.
+	RetroID       int    `yaml:"retro_id"`
+	RetroIDSource string `yaml:"retro_id_source"`
+	Image         string `yaml:"image"`
+	Kind          string `yaml:"kind"`
+	Energy        int    `yaml:"energy"`
+	Yields        string `yaml:"yields"`
+	Quantity      string `yaml:"quantity"` // "", normal, high or small
+	Requires      string `yaml:"requires"`
+	CampOnly      bool   `yaml:"camp_only"`
+	Vital         Vital  `yaml:"vital"`
+	Min           int    `yaml:"min"`
+	Max           int    `yaml:"max"`
 	// Disease is the base probability of catching a disease (0..1).
 	Disease    float64 `yaml:"disease,omitempty"`
 	OncePerDay bool    `yaml:"once_per_day,omitempty"`
 	// GainPerLevel is the vital gain per level of the camp equipment used.
 	GainPerLevel int `yaml:"gain_per_level,omitempty"`
+	// Message is the text of a "search" action, which finds nothing yet (crash site).
+	Message string `yaml:"message,omitempty"`
 	// Items lists the accepted items, any one of them (traps for trap_place and
 	// trap_collect, fishing tools for fish).
 	Items  []string `yaml:"items,omitempty"`
 	Source string   `yaml:"source"`
 }
 
+// MoveRetroIDs are the retro ids of the 8 move arrows (a#d36..a#d43 of jouer.html, [J]jouer.html:603-613), by direction.
+var MoveRetroIDs = map[string]int{"no": 36, "n": 37, "ne": 38, "e": 39, "o": 40, "so": 41, "s": 42, "se": 43}
+
+// The built-in actions (dolphin trip, coma exit) are not in the data files; their guessed retro ids come from this range.
+const BuiltinRetroIDMin, BuiltinRetroIDMax = 1990, 1999
+
 type Item struct {
-	ID         string `yaml:"id"`
-	Name       string `yaml:"name"`
-	Image      string `yaml:"image"`
-	Category   string `yaml:"category"`
-	Slot       string `yaml:"slot"`
-	Durability int    `yaml:"durability"`
-	BookLevel  int    `yaml:"book_level"`
-	Attack     int    `yaml:"attack,omitempty"`
-	Defense    int    `yaml:"defense,omitempty"`
-	Hunt       int    `yaml:"hunt,omitempty"`
-	Fish       int    `yaml:"fish,omitempty"`
-	TwoHanded  bool   `yaml:"two_handed,omitempty"`
+	ID       string `yaml:"id"`
+	Name     string `yaml:"name"`
+	Image    string `yaml:"image"`
+	Category string `yaml:"category"`
+	// Subcategory is the sub-menu of the retro inventory page of the category (artefacts, bidouilles, equipment):
+	// the wiki page the item comes from, "" for the categories without sub-menu.
+	Subcategory string `yaml:"subcategory,omitempty"`
+	// RetroID is the numeric object id of a usable item (utiliser.html?id=<RetroID>); RetroIDSource is "retro" when a
+	// capture shows it (13 sachet de thé, 18 tube d'aspirine) and "guess" for the ids >= 3000 we gave.
+	RetroID       int    `yaml:"retro_id,omitempty"`
+	RetroIDSource string `yaml:"retro_id_source,omitempty"`
+	Slot          string `yaml:"slot"`
+	Durability    int    `yaml:"durability"`
+	BookLevel     int    `yaml:"book_level"`
+	Attack        int    `yaml:"attack,omitempty"`
+	Defense       int    `yaml:"defense,omitempty"`
+	Hunt          int    `yaml:"hunt,omitempty"`
+	Fish          int    `yaml:"fish,omitempty"`
+	TwoHanded     bool   `yaml:"two_handed,omitempty"`
 	// Ammo lists the resources or items the weapon can consume each round,
 	// in wiki order (= order of preference).
 	Ammo []string `yaml:"ammo,omitempty"`
@@ -108,7 +130,15 @@ type Item struct {
 	// TrapUses is the number of collections of a placed trap.
 	TrapUses int    `yaml:"trap_uses,omitempty"`
 	Source   string `yaml:"source"`
+	// BuildID is the id of a camp element in GET /jeu/fabriquer_campement.html?id=<BuildID> (the construction link of
+	// campement.html); BuildIDSource is "retro" (73 abri de fortune, 75 récupérateur d'eau, 405 hamac: captures) or "guess"
+	// (>= BuildIDGuessMin). Only the camp elements that can be built have one.
+	BuildID       int    `yaml:"build_id,omitempty"`
+	BuildIDSource string `yaml:"build_id_source,omitempty"`
 }
+
+// BuildIDGuessMin is the first guessed construction id.
+const BuildIDGuessMin = 6000
 
 // ItemUse is the effect of using (consuming) one unit of an item.
 type ItemUse struct {
@@ -117,6 +147,8 @@ type ItemUse struct {
 	Cures              []string `yaml:"cures,omitempty"`
 	ReduceDiseaseHours int      `yaml:"reduce_disease_hours,omitempty"`
 	LeaveComa          bool     `yaml:"leave_coma,omitempty"`
+	// MaxEnergy, when > 0, makes the item usable only while the energy is at most that (guarana: 50, retro).
+	MaxEnergy int `yaml:"max_energy,omitempty"`
 	// Gather maps resource ids to a gathering bonus (0.1 = +10 %) lasting DurationHours.
 	Gather        map[string]float64 `yaml:"gather,omitempty"`
 	DurationHours int                `yaml:"duration_hours,omitempty"`
@@ -148,11 +180,15 @@ type Disease struct {
 }
 
 type Recipe struct {
-	Item   string         `yaml:"item"`
-	Book   string         `yaml:"book"`
-	Needs  map[string]int `yaml:"needs"`
-	Count  int            `yaml:"count"`
-	Source string         `yaml:"source"`
+	Item  string         `yaml:"item"`
+	Book  string         `yaml:"book"`
+	Needs map[string]int `yaml:"needs"`
+	Count int            `yaml:"count"`
+	// RetroID is the hidden fabricable= of fabriquer_objet.html (284 for the treasure map, read in the capture);
+	// RetroIDSource is "retro" for it and "guess" for the ids >= 5000 we gave.
+	RetroID       int    `yaml:"retro_id,omitempty"`
+	RetroIDSource string `yaml:"retro_id_source,omitempty"`
+	Source        string `yaml:"source"`
 }
 
 type Objective struct {
@@ -171,6 +207,8 @@ type Aptitude struct {
 	ID   string `yaml:"id"`
 	Name string `yaml:"name"`
 	Max  int    `yaml:"max"`
+	// Description is the line under the name on aptitudes.html (the retro's, « Chaque point de cette compétence … »).
+	Description string `yaml:"description,omitempty"`
 	// Requires maps every prerequisite aptitude to the points needed in it.
 	Requires map[string]int `yaml:"requires,omitempty"`
 	Source   string         `yaml:"source"`

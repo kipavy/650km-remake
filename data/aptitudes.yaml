@@ -1,20 +1,24 @@
 - id: appel_a_l_aide
   name: Appel à l'aide
   max: 30
-  source: wiki
+  description: Chaque point de cette compétence augmente les chances de trouver de nouveaux amis survivants.
+  source: retro
 - id: architecture
   name: Architecture
   max: 30
+  description: Augmente la solidité des futures constructions renforcées mais n’influence pas la solidité de celles déjà construites.
   requires:
     construction: 15
   source: wiki
 - id: bivouac
-  name: Bivouac
+  name: Bivouaque
   max: 30
-  source: wiki
+  description: Chaque point de cette compétence augmente la solidité des futures constructions mais n’influence pas la solidité de celles déjà construites.
+  source: retro
 - id: bucheronnage
   name: Bûcheronnage
   max: 30
+  description: Débloque l'action Couper du bois. Débloque l'action Couper des feuilles. Augmente la quantité de ramassage de bois et de feuille avec les actions Couper du bois et Couper des feuilles.
   requires:
     maitrise_de_la_nature: 10
     scout: 20
@@ -22,16 +26,19 @@
 - id: chasse
   name: Chasse
   max: 30
-  source: wiki
+  description: Chaque point de cette compétence augmente la probabilité de réussir à chasser un animal.
+  source: retro
 - id: construction
   name: Construction
   max: 30
+  description: Augmente la solidité des futures constructions évoluées mais n’influence pas la solidité de celles déjà construites.
   requires:
     bivouac: 15
   source: wiki
 - id: culture
   name: Culture
   max: 30
+  description: Augmente la quantité de fruits et légumes récoltée avec l'action Récolter son champ.
   requires:
     maitrise_de_l_eau: 10
     maitrise_de_la_nature: 20
@@ -41,6 +48,7 @@
 - id: excavation
   name: Excavation
   max: 30
+  description: Débloque l'action Excaver des pierres. Débloque l'action Excaver des silex. Augmente la quantité de ramassage de silex et de pierre avec les actions Excaver des pierres et Excaver des silex.
   requires:
     maitrise_de_la_nature: 10
     scout: 20
@@ -48,6 +56,7 @@
 - id: logistique
   name: Logistique
   max: 30
+  description: Augmente la durée de conservation des denrées alimentaires.
   requires:
     bivouac: 30
     scout: 15
@@ -55,28 +64,33 @@
 - id: maitrise_de_l_eau
   name: Maîtrise de l'eau
   max: 30
+  description: Augmente la quantité de ramassage de coquillage. Diminue les chances de tomber malade en cas de mauvais temps. Réduit la durée des maladies.
   requires:
     maitrise_de_la_nature: 15
   source: wiki
 - id: maitrise_de_la_nature
   name: Maîtrise de la nature
   max: 30
-  source: wiki
+  description: Chaque point de cette compétence donne des bonus aux actions des compétences maîtrise du feu, maîtrise de la terre et maîtrise de l’eau.
+  source: retro
 - id: maitrise_de_la_terre
   name: Maîtrise de la terre
   max: 30
+  description: Augmente la quantité de récolte de fruits et légumes ainsi que le ramassage d’os.
   requires:
     maitrise_de_la_nature: 20
   source: wiki
 - id: maitrise_du_feu
   name: Maîtrise du feu
   max: 30
+  description: Augmente la durée d’un feu fabriqué dans son campement. Augmente la résistance aux maladies.
   requires:
     maitrise_de_la_nature: 5
   source: wiki
 - id: medecine
   name: Médecine
   max: 30
+  description: Augmente la Résistance aux maladies.
   requires:
     maitrise_de_l_eau: 30
     maitrise_de_la_nature: 20
@@ -85,26 +99,31 @@
 - id: peche
   name: Pêche
   max: 30
-  source: wiki
+  description: Chaque point de cette compétence augmente la probabilité de réussir à pêcher un poisson.
+  source: retro
 - id: premiers_soins
   name: Premiers soins
   max: 30
+  description: Augmente de +1 point de santé avec l'action Faire une sieste.
   requires:
     bivouac: 10
   source: wiki
 - id: recherche
   name: Recherche
   max: 30
-  source: wiki
+  description: Chaque point de cette compétence augmente les chances de trouver un artefact civilisé.
+  source: retro
 - id: scout
   name: Scout
   max: 30
+  description: Augmente la quantité de ramassage de bois, feuille et pierre.
   requires:
     bivouac: 20
   source: wiki
 - id: secret_du_chasseur
   name: Secret du chasseur
   max: 30
+  description: Augmente la probabilité de réussir à chasser des animaux. Donne un bonus à la valeur d’attaque du chasseur.
   requires:
     bivouac: 20
     chasse: 20
@@ -114,6 +133,7 @@
 - id: secret_du_pecheur
   name: Secret du pêcheur
   max: 30
+  description: Augmente la probabilité de réussir à pêcher des poissons. Donne un bonus à la quantité de poissons ramassée avec l'action pêche.
   requires:
     bivouac: 20
     maitrise_de_l_eau: 10

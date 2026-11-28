@@ -1,6 +1,7 @@
 - id: agripaume
   name: Agripaume
   image: Agripaume.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -8,6 +9,7 @@
 - id: algues_gluantes
   name: Algues gluantes
   image: Algues_gluantes.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -15,6 +17,7 @@
 - id: amanite_phalloide
   name: Amanite phalloïde
   image: Amanite_phalloïde.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -22,6 +25,7 @@
 - id: argile
   name: Argile
   image: Argile.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -29,6 +33,7 @@
 - id: betoine
   name: Bétoine
   image: Bétoine.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -36,6 +41,7 @@
 - id: bois
   name: Bois
   image: Bois.gif
+  category: base
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -43,6 +49,7 @@
 - id: bourrache
   name: Bourrache
   image: Bourrache.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -50,6 +57,7 @@
 - id: cerise
   name: Cerise
   image: Cerise.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -57,6 +65,7 @@
 - id: citrine
   name: Citrine
   image: Citrine.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -64,6 +73,7 @@
 - id: coing
   name: Coing
   image: Coing.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -71,6 +81,7 @@
 - id: coquillage
   name: Coquillage
   image: Coquillage.gif
+  category: base
   consumable: true
   spoil_per_day: 10
   eat:
@@ -80,6 +91,7 @@
 - id: corindon
   name: Corindon
   image: Corindon.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -87,6 +99,7 @@
 - id: cristaux_luminescents
   name: Cristaux luminescents
   image: Cristaux_luminescents.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -94,6 +107,7 @@
 - id: cuivre
   name: Cuivre
   image: Cuivre.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -101,6 +115,7 @@
 - id: cynorrhodon
   name: Cynorrhodon
   image: Cynorrhodon.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -108,6 +123,7 @@
 - id: eucalyptus
   name: Eucalyptus
   image: Eucalyptus.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -115,6 +131,7 @@
 - id: euphraise
   name: Euphraise
   image: Euphraise.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -122,6 +139,7 @@
 - id: fer
   name: Fer
   image: Fer.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -129,6 +147,7 @@
 - id: feuille
   name: Feuille
   image: Feuille.gif
+  category: base
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -136,6 +155,7 @@
 - id: fruits_et_legumes
   name: Fruits et légumes
   image: Fruits_et_légumes.gif
+  category: base
   consumable: true
   spoil_per_day: 5
   eat:
@@ -145,6 +165,7 @@
 - id: gres
   name: Grès
   image: Grès.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -152,6 +173,7 @@
 - id: guimauve
   name: Guimauve
   image: Guimauve.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -159,6 +181,7 @@
 - id: houille
   name: Houille
   image: Houille.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -166,6 +189,7 @@
 - id: houx
   name: Houx
   image: Houx.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -173,6 +197,7 @@
 - id: joubarbe
   name: Joubarbe
   image: Joubarbe.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -180,6 +205,7 @@
 - id: laiteron
   name: Laiteron
   image: Laiteron.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -187,6 +213,7 @@
 - id: lapis_lazuli
   name: Lapis-lazuli
   image: Lapis-lazuli.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -194,6 +221,7 @@
 - id: lierre_terrestre
   name: Lierre terrestre
   image: Lierre_terrestre.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -201,6 +229,7 @@
 - id: magnetite
   name: Magnétite
   image: Magnétite.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -208,6 +237,7 @@
 - id: millepertuis
   name: Millepertuis
   image: Millepertuis.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -215,6 +245,7 @@
 - id: millet
   name: Millet
   image: Millet.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -222,6 +253,7 @@
 - id: muget
   name: Muget
   image: Muget.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -229,6 +261,7 @@
 - id: myrte
   name: Myrte
   image: Myrte.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -236,6 +269,7 @@
 - id: noyer
   name: Noyer
   image: Noyer.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -243,6 +277,7 @@
 - id: obsidienne
   name: Obsidienne
   image: Obsidienne.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -250,6 +285,7 @@
 - id: opale
   name: Opale
   image: Opale.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -257,6 +293,7 @@
 - id: os
   name: Os
   image: 30395615.gif
+  category: base
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -264,6 +301,7 @@
 - id: pierre
   name: Pierre
   image: Pierre.gif
+  category: base
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -271,6 +309,7 @@
 - id: plomb
   name: Plomb
   image: Plomb.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -278,6 +317,7 @@
 - id: poisson
   name: Poisson
   image: Poisson.gif
+  category: base
   consumable: true
   spoil_per_day: 2
   eat:
@@ -288,6 +328,7 @@
 - id: quartz
   name: Quartz
   image: Quartz.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -295,6 +336,7 @@
 - id: quintefeuille
   name: Quintefeuille
   image: Quintefeuille.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -302,6 +344,7 @@
 - id: sable_a_vert
   name: Sable à vert
   image: Sable_à_vert.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -309,6 +352,7 @@
 - id: salpetre
   name: Salpêtre
   image: Salpêtre.gif
+  category: chimique
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -316,6 +360,7 @@
 - id: salsepareille
   name: Salsepareille
   image: Salsepareille.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -323,6 +368,7 @@
 - id: saponaire
   name: Saponaire
   image: Saponaire.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -330,6 +376,7 @@
 - id: scabieuse_succise
   name: Scabieuse succise
   image: Scabieuse_Succise.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -337,6 +384,7 @@
 - id: serpolet
   name: Serpolet
   image: Serpolet.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -344,6 +392,7 @@
 - id: silex
   name: Silex
   image: Silex.gif
+  category: base
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -351,6 +400,7 @@
 - id: souffre
   name: Souffre
   image: Souffre.gif
+  category: chimique
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -358,6 +408,7 @@
 - id: sureau_noir
   name: Sureau noir
   image: Sureau_noir.gif
+  category: vegetale
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -365,6 +416,7 @@
 - id: tissu
   name: Tissu
   image: Tissu.gif
+  category: base
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -372,6 +424,7 @@
 - id: tole
   name: Tôle
   image: Tôle.gif
+  category: base
   consumable: false
   spoil_per_day: 0
   eat: {}
@@ -379,6 +432,7 @@
 - id: viande
   name: Viande
   image: Viande.gif
+  category: base
   consumable: true
   spoil_per_day: 2
   eat:
@@ -389,6 +443,7 @@
 - id: zinc
   name: Zinc
   image: Zinc.gif
+  category: minerale
   consumable: false
   spoil_per_day: 0
   eat: {}

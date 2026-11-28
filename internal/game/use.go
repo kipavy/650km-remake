@@ -46,6 +46,15 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 	if u.LeaveComa && !s.InComa {
 		return refuse("Vous n'êtes pas dans le coma.")
 	}
+	if u.MaxEnergy > 0 {
+		// The condition is checked seed by seed: after the first one the energy may be above the limit.
+		if s.Vitals[content.Energie] > u.MaxEnergy {
+			return refuse("%s n'a d'effet que si votre énergie est de %d %% ou moins.", it.Name, u.MaxEnergy)
+		}
+		if n > 1 {
+			return refuse("Une seule graine à la fois : %s n'a d'effet que si votre énergie est de %d %% ou moins.", it.Name, u.MaxEnergy)
+		}
+	}
 	hasBuff := len(u.Gather) > 0 && u.DurationHours > 0
 	if hasBuff {
 		if n > 1 {

@@ -19,7 +19,7 @@ type pageTemplate = template.Template
 
 var (
 	publicPages = []string{"accueil", "inscription", "reglement", "confidentialite"}
-	jeuPages    = []string{"jouer", "nouveau", "inventaire", "fabrication", "campement", "aptitudes", "carte", "admin", "boutique"}
+	jeuPages    = []string{"jouer", "nouveau", "inventaire", "artefacts", "bidouilles", "livres", "outils", "objets_quete", "equipement", "fabrication", "campement", "aptitudes", "carte", "admin", "boutique", "bientot", "coma", "objectifs"}
 )
 
 func loadTemplates() map[string]*pageTemplate {
@@ -28,8 +28,10 @@ func loadTemplates() map[string]*pageTemplate {
 		pages[p] = template.Must(template.ParseFS(templateFS, "templates/layout_public.tmpl", "templates/"+p+".tmpl"))
 	}
 	for _, p := range jeuPages {
-		pages[p] = template.Must(template.ParseFS(templateFS, "templates/layout_jeu.tmpl", "templates/"+p+".tmpl"))
+		pages[p] = template.Must(template.ParseFS(templateFS, "templates/layout_jeu.tmpl", "templates/blocs_jeu.tmpl", "templates/inventaire_commun.tmpl", "templates/"+p+".tmpl"))
 	}
+	// the blocks alone, for the answers of ajax.go
+	pages["blocs"] = template.Must(template.ParseFS(templateFS, "templates/blocs_jeu.tmpl"))
 	return pages
 }
 

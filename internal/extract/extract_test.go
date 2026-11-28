@@ -280,13 +280,14 @@ func TestActions(t *testing.T) {
 			return
 		}
 		want.ID, want.Name, want.Image = got.ID, got.Name, got.Image
+		want.RetroID, want.RetroIDSource = got.RetroID, got.RetroIDSource // checked by TestRetroIDs
 		if !reflect.DeepEqual(got, want) {
 			t.Errorf("%s = %+v\nwant %+v", id, got, want)
 		}
 	}
-	check("se_deplacer", content.Action{Kind: "move", Energy: 2, Source: "wiki"})
-	check("installer_son_campement", content.Action{Kind: "camp_install", Energy: 0, Source: "wiki"})
-	check("ramasser_des_feuilles", content.Action{Kind: "gather", Energy: 5, Yields: "feuille", Quantity: "normal", Source: "wiki"})
+	check("se_deplacer", content.Action{Kind: "move", Energy: 2, Source: "retro"})
+	check("installer_son_campement", content.Action{Kind: "camp_install", Energy: 5, Source: "retro"})
+	check("ramasser_des_feuilles", content.Action{Kind: "gather", Energy: 5, Yields: "feuille", Quantity: "normal", Min: 1, Max: 10, Source: "retro"})
 	check("couper_du_bois", content.Action{Kind: "gather", Energy: 5, Yields: "bois", Quantity: "high", Requires: "hache_de_bucheron", Source: "wiki"})
 	check("ramasser_des_galets", content.Action{Kind: "gather", Energy: 5, Yields: "pierre", Quantity: "small", Source: "wiki"})
 	check("prendre_une_douche", content.Action{Kind: "wash", Energy: 0, Vital: "hygiene", Min: 5, Max: 35, CampOnly: true, Requires: "douche", OncePerDay: true, GainPerLevel: 5, Source: "wiki"})
@@ -611,5 +612,34 @@ func TestDataBearPants(t *testing.T) {
 	}
 	if c.Items["veste_en_cuir"].Slot != "corps" {
 		t.Fatalf("veste en cuir clobbered: %+v", c.Items["veste_en_cuir"])
+	}
+}
+
+func TestRetroIDs(t *testing.T) {
+	as, err := Actions(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	seen := map[int]string{}
+	for _, a := range as {
+		if a.RetroID <= 0 || a.RetroIDSource != "retro" && a.RetroIDSource != "guess" {
+			t.Errorf("%s: retro_id %d (%q)", a.ID, a.RetroID, a.RetroIDSource)
+		}
+		if a.RetroIDSource == "guess" && a.RetroID < 1000 {
+			t.Errorf("%s: guessed retro_id %d below 1000", a.ID, a.RetroID)
+		}
+		if o, dup := seen[a.RetroID]; dup {
+			t.Errorf("retro_id %d for %s and %s", a.RetroID, o, a.ID)
+		}
+		seen[a.RetroID] = a.ID
+	}
+	for id := range retroIDs {
+		found := false
+		for _, a := range as {
+			found = found || a.ID == id
+		}
+		if !found {
+			t.Errorf("retroIDs lists %s, which is not extracted", id)
+		}
 	}
 }

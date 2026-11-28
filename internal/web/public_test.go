@@ -247,7 +247,7 @@ func TestRegisterWithInvite(t *testing.T) {
 	if c == nil {
 		t.Fatal("no JSESSIONID cookie")
 	}
-	if !c.HttpOnly || c.SameSite != http.SameSiteLaxMode || c.Path != "/" || c.Secure {
+	if !c.HttpOnly || c.SameSite != http.SameSiteStrictMode || c.Path != "/" || c.Secure {
 		t.Errorf("cookie attributes: %+v", c)
 	}
 	if !c.Expires.IsZero() || c.MaxAge != 0 {

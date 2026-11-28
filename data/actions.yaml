@@ -1,5 +1,7 @@
 - id: attraper_des_poissons
   name: Attraper des poissons
+  retro_id: 1000
+  retro_id_source: guess
   image: Attraper_des_poissons.gif
   kind: gather
   energy: 5
@@ -13,6 +15,8 @@
   source: wiki
 - id: boire_de_l_eau
   name: Boire de l'eau
+  retro_id: 1001
+  retro_id_source: guess
   image: Boir_de_l'eau.gif
   kind: drink
   energy: 0
@@ -28,6 +32,8 @@
   source: wiki
 - id: boire_de_l_eau_d_un_cactus
   name: Boire de l'eau d'un cactus
+  retro_id: 1002
+  retro_id_source: guess
   image: ""
   kind: drink
   energy: 5
@@ -41,6 +47,8 @@
   source: guess
 - id: boire_de_l_eau_de_source
   name: Boire de l'eau de source
+  retro_id: 1003
+  retro_id_source: guess
   image: Boire_de_l'eau_de_source.gif
   kind: drink
   energy: 5
@@ -55,6 +63,8 @@
   source: guess
 - id: boire_de_l_eau_fraiche
   name: Boire de l'eau fraîche
+  retro_id: 1004
+  retro_id_source: guess
   image: Boire_de_l'eau_fraîche.gif
   kind: drink
   energy: 5
@@ -69,6 +79,8 @@
   source: guess
 - id: boire_de_l_eau_salee
   name: Boire de l'eau salée
+  retro_id: 1005
+  retro_id_source: guess
   image: Boire_de_l'eau_salée.gif
   kind: drink
   energy: 5
@@ -81,7 +93,9 @@
   max: 8
   source: guess
 - id: ceuillir_des_fruits
-  name: Ceuillir des fruits
+  name: Cueillir des fruits
+  retro_id: 8
+  retro_id_source: retro
   image: Ceuillir_des_fruits.gif
   kind: gather
   energy: 5
@@ -90,11 +104,13 @@
   requires: ""
   camp_only: false
   vital: ""
-  min: 0
-  max: 0
-  source: wiki
+  min: 1
+  max: 10
+  source: retro
 - id: chasser
   name: Chasser
+  retro_id: 18
+  retro_id_source: retro
   image: Chasser.gif
   kind: hunt
   energy: 5
@@ -108,6 +124,8 @@
   source: wiki
 - id: chasser_un_animal_marin
   name: Chasser un animal marin
+  retro_id: 1006
+  retro_id_source: guess
   image: Chasser_un_animal_marin.gif
   kind: hunt_marine
   energy: 5
@@ -119,8 +137,26 @@
   min: 0
   max: 0
   source: wiki
+- id: chercher_des_survivants
+  name: Chercher des survivants
+  retro_id: 19
+  retro_id_source: retro
+  image: Chercher_des_survivants.gif
+  kind: search
+  energy: 5
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  message: Vous n'avez trouvé aucun survivant
+  source: guess
 - id: couper_des_feuilles
   name: Couper des feuilles
+  retro_id: 1007
+  retro_id_source: guess
   image: Couper_des_feuilles.gif
   kind: gather
   energy: 5
@@ -134,6 +170,8 @@
   source: wiki
 - id: couper_du_bois
   name: Couper du bois
+  retro_id: 1008
+  retro_id_source: guess
   image: Couper_du_bois.gif
   kind: gather
   energy: 5
@@ -147,6 +185,8 @@
   source: wiki
 - id: creuser_votre_fosse_a_ours
   name: Creuser votre fosse à ours
+  retro_id: 1009
+  retro_id_source: guess
   image: ""
   kind: trap_place
   energy: 0
@@ -162,6 +202,8 @@
   source: wiki
 - id: excaver_des_pierres
   name: Excaver des pierres
+  retro_id: 1010
+  retro_id_source: guess
   image: Excaver_des_pierres.gif
   kind: gather
   energy: 5
@@ -175,6 +217,8 @@
   source: wiki
 - id: excaver_des_silex
   name: Excaver des silex
+  retro_id: 1011
+  retro_id_source: guess
   image: Excaver_des_silex.gif
   kind: gather
   energy: 5
@@ -188,6 +232,8 @@
   source: wiki
 - id: faire_une_sieste
   name: Faire une sieste
+  retro_id: 169
+  retro_id_source: retro
   image: Faire_une_sieste.gif
   kind: nap
   energy: 0
@@ -201,9 +247,11 @@
   source: wiki
 - id: installer_son_campement
   name: Installer son campement
+  retro_id: 1012
+  retro_id_source: guess
   image: Installer_son_campement.gif
   kind: camp_install
-  energy: 0
+  energy: 5
   yields: ""
   quantity: ""
   requires: ""
@@ -211,9 +259,11 @@
   vital: ""
   min: 0
   max: 0
-  source: wiki
+  source: retro
 - id: pecher
   name: Pêcher
+  retro_id: 1013
+  retro_id_source: guess
   image: Pêcher.gif
   kind: fish
   energy: 5
@@ -232,6 +282,8 @@
   source: guess
 - id: poser_un_filet
   name: Poser un filet
+  retro_id: 1014
+  retro_id_source: guess
   image: Poser_un_filet.gif
   kind: trap_place
   energy: 0
@@ -248,6 +300,8 @@
   source: wiki
 - id: poser_un_piege
   name: Poser un collet
+  retro_id: 1015
+  retro_id_source: guess
   image: Poser_un_collet.gif
   kind: trap_place
   energy: 0
@@ -264,6 +318,8 @@
   source: wiki
 - id: poser_un_piege_a_loup
   name: Poser un piège à loup
+  retro_id: 1016
+  retro_id_source: guess
   image: Poser_un_piège_à_loup.gif
   kind: trap_place
   energy: 0
@@ -280,6 +336,8 @@
   source: wiki
 - id: poser_votre_panier_de_crabes
   name: Poser votre panier de crabes
+  retro_id: 1017
+  retro_id_source: guess
   image: Poser_votre_panier_de_crabes.gif
   kind: trap_place
   energy: 0
@@ -296,6 +354,8 @@
   source: wiki
 - id: prendre_une_douche
   name: Prendre une douche
+  retro_id: 1018
+  retro_id_source: guess
   image: Prendre_une_douche.gif
   kind: wash
   energy: 0
@@ -311,6 +371,8 @@
   source: wiki
 - id: ramasser_des_coquillages
   name: Ramasser des coquillages
+  retro_id: 1019
+  retro_id_source: guess
   image: Ramasser_des_coquillages.gif
   kind: gather
   energy: 5
@@ -324,6 +386,8 @@
   source: wiki
 - id: ramasser_des_crustaces
   name: Ramasser des crustacés
+  retro_id: 1020
+  retro_id_source: guess
   image: Ramasser_des_crustacés.gif
   kind: gather
   energy: 5
@@ -337,6 +401,8 @@
   source: wiki
 - id: ramasser_des_feuilles
   name: Ramasser des feuilles
+  retro_id: 3
+  retro_id_source: retro
   image: Ramasser_des_feuilles.gif
   kind: gather
   energy: 5
@@ -345,11 +411,13 @@
   requires: ""
   camp_only: false
   vital: ""
-  min: 0
-  max: 0
-  source: wiki
+  min: 1
+  max: 10
+  source: retro
 - id: ramasser_des_galets
   name: Ramasser des galets
+  retro_id: 1021
+  retro_id_source: guess
   image: Ramasser_des_galets.gif
   kind: gather
   energy: 5
@@ -363,6 +431,8 @@
   source: wiki
 - id: ramasser_des_oeufs
   name: Ramasser des oeufs
+  retro_id: 1022
+  retro_id_source: guess
   image: Ramasser_des_oeufs.gif
   kind: gather
   energy: 5
@@ -376,6 +446,8 @@
   source: wiki
 - id: ramasser_des_ossements
   name: Ramasser des ossements
+  retro_id: 25
+  retro_id_source: retro
   image: Ramasser_des_ossements.gif
   kind: gather
   energy: 5
@@ -389,6 +461,8 @@
   source: wiki
 - id: ramasser_des_pierres
   name: Ramasser des pierres
+  retro_id: 1023
+  retro_id_source: guess
   image: Ramasser_des_pierres.gif
   kind: gather
   energy: 5
@@ -402,6 +476,8 @@
   source: wiki
 - id: ramasser_des_silex
   name: Ramasser des silex
+  retro_id: 1024
+  retro_id_source: guess
   image: Ramasser_des_silex.gif
   kind: gather
   energy: 5
@@ -413,21 +489,10 @@
   min: 0
   max: 0
   source: wiki
-- id: ramasser_des_toles
-  name: Ramasser des tôles
-  image: Ramasser_des_tôles.gif
-  kind: gather
-  energy: 5
-  yields: tole
-  quantity: normal
-  requires: ""
-  camp_only: false
-  vital: ""
-  min: 0
-  max: 0
-  source: wiki
 - id: ramasser_du_bois
   name: Ramasser du bois
+  retro_id: 6
+  retro_id_source: retro
   image: Ramasser_du_bois.gif
   kind: gather
   energy: 5
@@ -436,11 +501,28 @@
   requires: ""
   camp_only: false
   vital: ""
-  min: 0
-  max: 0
-  source: wiki
-- id: ramasser_du_tissu
-  name: Ramasser du tissu
+  min: 1
+  max: 10
+  source: retro
+- id: rechercher_de_la_tole
+  name: Rechercher de la tôle
+  retro_id: 26
+  retro_id_source: retro
+  image: Ramasser_des_tôles.gif
+  kind: gather
+  energy: 5
+  yields: tole
+  quantity: normal
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 2
+  max: 10
+  source: retro
+- id: rechercher_du_tissu
+  name: Rechercher du tissu
+  retro_id: 27
+  retro_id_source: retro
   image: Ramasser_du_tissu.gif
   kind: gather
   energy: 5
@@ -449,11 +531,13 @@
   requires: ""
   camp_only: false
   vital: ""
-  min: 0
-  max: 0
-  source: wiki
+  min: 1
+  max: 6
+  source: retro
 - id: rechercher_du_vieux_tissu_pirate
   name: Rechercher du vieux tissu pirate
+  retro_id: 1025
+  retro_id_source: guess
   image: ""
   kind: gather
   energy: 5
@@ -465,8 +549,26 @@
   min: 0
   max: 0
   source: wiki
+- id: rechercher_un_objet_civilise
+  name: Rechercher un objet civilisé
+  retro_id: 28
+  retro_id_source: retro
+  image: Chercher_des_objets_civilisés.gif
+  kind: search
+  energy: 5
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  message: Vous n'avez rien trouvé
+  source: guess
 - id: recolter_des_champignons
   name: Récolter des champignons
+  retro_id: 1026
+  retro_id_source: guess
   image: Récolter_des_champignons.gif
   kind: gather
   energy: 5
@@ -481,6 +583,8 @@
   source: guess
 - id: recolter_son_champ
   name: Récolter son champ
+  retro_id: 1027
+  retro_id_source: guess
   image: ""
   kind: gather
   energy: 0
@@ -495,6 +599,8 @@
   source: guess
 - id: recueillir_des_racines
   name: Recueillir des racines
+  retro_id: 1028
+  retro_id_source: guess
   image: Recueillir_des_racines.gif
   kind: gather
   energy: 5
@@ -508,6 +614,8 @@
   source: wiki
 - id: recuperer_des_bouts_de_bateau
   name: Récupérer des bouts de bateau
+  retro_id: 1029
+  retro_id_source: guess
   image: Récupérer_des_bouts_de_bateau.gif
   kind: gather
   energy: 5
@@ -521,6 +629,8 @@
   source: wiki
 - id: recuperer_des_pierres_des_fondations
   name: Récupérer des pierres des fondations
+  retro_id: 1030
+  retro_id_source: guess
   image: Récupérer_des_pierres_des_fondations.gif
   kind: gather
   energy: 5
@@ -534,6 +644,8 @@
   source: wiki
 - id: relever_un_filet
   name: Relever un filet
+  retro_id: 1031
+  retro_id_source: guess
   image: Relever_un_filet.gif
   kind: trap_collect
   energy: 0
@@ -550,6 +662,8 @@
   source: wiki
 - id: relever_un_piege
   name: Relever un collet
+  retro_id: 1032
+  retro_id_source: guess
   image: Relever_un_collet.gif
   kind: trap_collect
   energy: 0
@@ -566,6 +680,8 @@
   source: wiki
 - id: relever_un_piege_a_loup
   name: Relever un piège à loup
+  retro_id: 1033
+  retro_id_source: guess
   image: Relever_un_piège_à_loup.gif
   kind: trap_collect
   energy: 0
@@ -582,6 +698,8 @@
   source: wiki
 - id: se_baigner_en_eau_vive
   name: Se baigner en eau vive
+  retro_id: 1034
+  retro_id_source: guess
   image: Se_baigner_en_eau_vive.gif
   kind: wash
   energy: 5
@@ -596,6 +714,8 @@
   source: guess
 - id: se_deplacer
   name: Se déplacer
+  retro_id: 1035
+  retro_id_source: guess
   image: SeDeplacer.jpg
   kind: move
   energy: 2
@@ -606,9 +726,11 @@
   vital: ""
   min: 0
   max: 0
-  source: wiki
+  source: retro
 - id: se_laver
   name: Se laver
+  retro_id: 1036
+  retro_id_source: guess
   image: Se_laver.gif
   kind: wash
   energy: 5
@@ -623,6 +745,8 @@
   source: guess
 - id: verifier_le_contenu_de_votre_fosse_a_ours
   name: Vérifier le contenu de votre fosse à ours
+  retro_id: 1037
+  retro_id_source: guess
   image: ""
   kind: trap_collect
   energy: 0
@@ -638,6 +762,8 @@
   source: wiki
 - id: verifier_le_contenu_de_votre_panier_de_crabes
   name: Vérifier le contenu de votre panier de crabes
+  retro_id: 1038
+  retro_id_source: guess
   image: Vérifier_le_contenu_de_votre_panier_de_crabes.gif
   kind: trap_collect
   energy: 0
