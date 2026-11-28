@@ -399,8 +399,8 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
   (le plan en comptait 23), quantité et prix en points d'aventure ; l'ancien prix noté par le wiki est gardé en `note`. Chaque offre
   est une action de la case `pirogue_de_haka`, `retro_id` 2000 à 2023 (`guess`), avec l'icône d'action du wiki ; les 7 offres sans
   icône d'action prennent celle de l'objet (`guess`). Libellé « Troquer N x Objet contre P points d'aventure » (`guess`).
-- **Offres de quête** (`retro_id` 2024 à 2026, `guess`) : avis de recherche à 10 points par niveau affiché (« Au voleur ! », niveau 0
-  → gratuit, `guess` sur le niveau compté), gant vert et parchemin tacheté de rouge à 100 points (« La chasse aux animaux
+- **Offres de quête** (`retro_id` 2024 à 2026, `guess`) : avis de recherche à 10 points par niveau affiché (« Au voleur ! »), et
+  **au moins 10 points** (`guess` : au « Niveau 0 » le calcul du wiki donnerait un avis gratuit), gant vert et parchemin tacheté de rouge à 100 points (« La chasse aux animaux
   dangereux »). Elles ne sont proposées que pendant leur quête (`game.QuestAt`, plan 4b) : masquées tant que 4b n'est pas fusionné.
   Non repris : offres en boîtes d'asticots (Haka menu, Haka burger, soda, frites) et cageot de citrouilles (« N'est plus disponible »).
 - **Objets troqués** absents des autres fichiers (sac de plantes, savon de Marseille, loupe, boîte de thé) : définis dans `haka.yaml`
@@ -409,7 +409,7 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
   (Paris) par `game.WorldAt`, les mêmes sur toutes les îles et pour tous les joueurs ; une dérogation `haka_reroll` force un nouveau
   tirage. Le wiki dit seulement « en constante rotation ».
 - **Troc** : 0 % d'énergie (`haka.energy`, `guess`) ; refusé si les points manquent (état inchangé) ou si l'offre n'est pas proposée
-  cette semaine sur cette case (id forgé). Réponse AJAX `###RAWR###` de 3b : « Vous récupérez N unités de X », puis les points pris.
+  cette semaine sur cette case (id forgé). Réponse AJAX `###RAWR###` de 3b : « Vous récupérez N <objet>. », puis les points pris.
 
 ---
 
@@ -455,7 +455,7 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
 - **Page `extras.html`** (« Mini-jeux ») : les trois tickets du rétro (`[J]extras.html:269-332`, ids, classes et textes `retro`),
   gratuits, un par jeu et par jour, remis à zéro à minuit (heure de Paris, `forum:37205`). Le tir aux lapins, son tableau et le
   classement des joueurs ne sont pas repris (SWF non capturé, noms de vrais joueurs). La page reste ouverte pendant le coma, comme
-  dans la capture du rétro ; on peut y gratter.
+  dans la capture du rétro ; on peut y gratter. Pendant la pause, la page affiche la pause et le grattage est refusé, comme les actions.
 - **Lots** : thé 0, 1, 2 ou 3 sachets et stèle 0, 10, 50 ou 100 PA (`wiki`) ; coffre d'abondance : une ressource de base tirée au
   hasard, 10 à 50 unités (`guess`). **Probabilités `guess`** (réglables dans `tickets.yaml`) : stèle 50/35/12/3 %, thé 40/40/15/5 %,
   coffre gagnant 40 %.
@@ -483,7 +483,9 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
   dans la liste du wiki (uniforme, `guess`). Les lots qui ne sont pas des objets extraits sont retirés (liste dans `extract-log.md`) :
   le cadeau vert ne donne donc que 150 sucres d'orge (paquetage du légionnaire et malle de rosiesite non modélisés).
 - **Grinch** : case selon l'heure (`wiki`) ; il faut une fronde à neige et 5 boules de neige (`wiki`), la chasse les dépense et coûte
-  5 % (`guess`), sans combat (75 000 points de vie) ; elle donne une tête de Grinch. La fronde à neige est donnée à l'arrivée si le
+  5 % (`guess`), sans combat (75 000 points de vie) ; elle donne une tête de Grinch. **Une chasse par jour** (`DailyDone["grinch"]`,
+  minuit à Paris, `guess` : sans limite, la tête de Grinch se farmerait). Une fronde qui s'équipe (objet à emplacement) doit être
+  équipée ; la fronde à neige des données est un objet de quête sans emplacement : la posséder suffit. La fronde à neige est donnée à l'arrivée si le
   joueur n'en a pas (`guess`, aucune source).
 - **Modérateurs** (B2, B7, E5, F8, G5, pseudos de l'équipe de 2008, `wiki`) : une boule de neige par modérateur (`guess`), le bonnet
   de Nowel après les cinq, une seule fois. L'avancement est rangé dans `State.Quests["nowel_moderateurs"]` en attendant les quêtes

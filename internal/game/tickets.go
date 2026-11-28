@@ -31,7 +31,8 @@ func TicketsLeft(s *State, cfg config.Config, minijeu string, now time.Time) int
 
 // Scratch advances the clocks and scratches today's ticket of game minijeu (retro: gratter_ticket.html?minijeu=). One
 // ticket per game and per day, reset at midnight (cfg.Location, forum:37205); the three games are independent. Tickets
-// are free and allowed in a coma, as the extras page is outside the island. A refusal leaves s untouched.
+// are free and allowed in a coma, as the extras page is outside the island, but refused during a pause, like every
+// action (Do). A refusal leaves s untouched.
 func Scratch(s *State, c *content.Content, cfg config.Config, r RNG, minijeu string, now time.Time) (Result, error) {
 	g, ok := c.Tickets.Game(minijeu)
 	if !ok {
@@ -39,6 +40,9 @@ func Scratch(s *State, c *content.Content, cfg config.Config, r RNG, minijeu str
 	}
 	w := clone(*s)
 	Advance(&w, c, cfg, now)
+	if Paused(&w) {
+		return Result{}, refuse(PausedMessage)
+	}
 	key, today := ticketKey(minijeu), dayIn(now, location(cfg))
 	if w.DailyDone[key] == today {
 		return Result{}, refuse("Vous avez déjà gratté ce ticket aujourd'hui. Revenez demain !")

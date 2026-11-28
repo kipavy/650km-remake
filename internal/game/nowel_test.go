@@ -157,6 +157,66 @@ func TestGrinchByHour(t *testing.T) {
 	}
 }
 
+// A coma on Nowel that lasts past the end of the season: the player wakes up off Nowel, on its own island.
+func TestNowelComaAtSeasonEnd(t *testing.T) {
+	c := loadData(t)
+	cfg := config.Default()
+	dec20 := paris(2026, 12, 20, 10, 0)
+	s := nowelPlayer(t, c, cfg, dec20)
+	from := s.Pos
+	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: c.Nowel.Flight.ID}, dec20); err != nil {
+		t.Fatal(err)
+	}
+	jan5 := paris(2027, 1, 5, 23, 30)
+	Advance(&s, c, cfg, jan5)
+	if s.Pos.Island != "nowel" {
+		t.Fatalf("not on Nowel on 05/01: %+v", s.Pos)
+	}
+	enterComa(&s, cfg, jan5)
+	jan6 := paris(2027, 1, 6, 12, 0)
+	if !jan6.After(s.ComaUntil) {
+		t.Fatalf("the coma lasts until %v", s.ComaUntil)
+	}
+	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: ActionComaExit}, jan6); err != nil {
+		t.Fatal(err)
+	}
+	if s.InComa || s.Pos.Island == "nowel" || s.Pos.Island != from.Island || s.NowelFrom != nil {
+		t.Errorf("woke up at %+v (coma %v, from %v)", s.Pos, s.InComa, s.NowelFrom)
+	}
+}
+
+// One Grinch hunt per day (guess), and the sling must be equipped when it is an equippable item.
+func TestGrinchOncePerDayAndEquipped(t *testing.T) {
+	c := loadData(t)
+	cfg := config.Default()
+	grinch := c.Nowel.Grinch.Action.ID
+	s := nowelPlayer(t, c, cfg, paris(2026, 12, 20, 0, 0))
+	at(&s, "A9")
+	s.Vitals[content.Energie] = 100
+	s.Inventory = map[string]int{"boule_de_neige": 20, "fronde_a_neige": 1}
+	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: grinch}, paris(2026, 12, 20, 19, 0)); err != nil {
+		t.Fatal(err)
+	}
+	before := clone(s)
+	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: grinch}, paris(2026, 12, 20, 20, 0)); !errors.Is(err, ErrRefused) || s.Inventory["boule_de_neige"] != before.Inventory["boule_de_neige"] {
+		t.Errorf("second hunt the same day: %v", err)
+	}
+	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: grinch}, paris(2026, 12, 21, 19, 0)); err != nil || s.Inventory["tete_de_grinch"] != 2 {
+		t.Errorf("next day: %v %v", err, s.Inventory)
+	}
+	// An equippable sling must be equipped.
+	it := c.Items["fronde_a_neige"]
+	it.Slot = WeaponSlot
+	c.Items["fronde_a_neige"] = it
+	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: grinch}, paris(2026, 12, 22, 19, 0)); !errors.Is(err, ErrRefused) {
+		t.Errorf("sling not equipped: %v", err)
+	}
+	s.Equipped[WeaponSlot] = "fronde_a_neige"
+	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: grinch}, paris(2026, 12, 22, 19, 0)); err != nil {
+		t.Errorf("sling equipped: %v", err)
+	}
+}
+
 func TestCadeauVert(t *testing.T) {
 	c := loadData(t)
 	cfg := config.Default()

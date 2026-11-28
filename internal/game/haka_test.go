@@ -124,6 +124,9 @@ func TestHakaTradeAtomic(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
+	if want := fmt.Sprintf("Vous récupérez 2 %s.", Name(c, o.Item)); len(res.Messages) == 0 || res.Messages[0] != want {
+		t.Errorf("messages %q, want %q first (plan 4, Task 3)", res.Messages, want)
+	}
 	if s.AP != 0 || s.Inventory[o.Item] != 2 || res.Found[o.Item] != 2 || s.Vitals[content.Energie] != 100 {
 		t.Errorf("AP %d, inventory %v, found %v, energy %d", s.AP, s.Inventory, res.Found, s.Vitals[content.Energie])
 	}
@@ -179,7 +182,7 @@ func TestHakaPricePerLevel(t *testing.T) {
 	c := hakaMini(t)
 	o, _ := c.Haka.Offer("haka_avis_de_recherche")
 	s := newBeach(c)
-	for level, want := range map[int]int{1: 0, 2: 10, 6: 50} { // « Niveau 0 » is level 1
+	for level, want := range map[int]int{0: 10, 1: 10, 2: 10, 3: 20, 6: 50} { // « Niveau 0 » is level 1; at least 10 PA (guess)
 		s.Level = level
 		if got := hakaPrice(&s, o); got != want {
 			t.Errorf("level %d: price %d, want %d", level, got, want)
