@@ -7,6 +7,7 @@ User=km650
 Group=km650
 WorkingDirectory=/opt/650km
 ExecStart=/opt/650km/650km-linux-amd64 -config /opt/650km/config.yaml
+ExecReload=/bin/kill -HUP $MAINPID
 Restart=on-failure
 RestartSec=5
 NoNewPrivileges=true

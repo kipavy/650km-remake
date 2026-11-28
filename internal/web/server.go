@@ -25,6 +25,7 @@ type server struct {
 	pages   map[string]*pageTemplate
 	rng     *lockedRNG
 	served  map[string]bool // "METHOD path" ("ANY path" without method) of every route registered through handle
+	adm     adminOptions    // plan 5: hooks of the admin (WithReloader, WithWorld)
 }
 
 // Option adjusts the server built by New.

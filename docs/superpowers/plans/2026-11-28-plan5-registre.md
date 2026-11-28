@@ -25,3 +25,15 @@ Branche `plan5-admin`, partie de `main` à `2ffef43` (plan 3b + socle commun). G
 - « `LastUpdate = now` » du plan : `State` n'a pas de champ `LastUpdate` ; le test vérifie `LastHour` (horloge des jauges) et `updated_at`.
 - Pages `admin_joueur.tmpl` et `admin_journal.tmpl` (pages) ; le tableau d'audit est le fragment partagé `bloc_admin_audit.tmpl`.
 - `adminPoints` écrit `shop.grant` (hors transaction du don : une ligne d'audit ajoutée, comme prévu).
+
+### Task 3 : rechargement à chaud validé, avec retour arrière
+
+- `/healthz` (`internal/web/health.go`) est écrit **dès cette tâche** : le rechargement en a besoin pour sa requête de contrôle. `TestHealthz` est donc livré ici ; la Task 5 ne fait que le compléter.
+- `server.go` : un seul champ ajouté à `server` (`adm adminOptions`), qui porte le `Reloader` et, en Task 4, le `World`. Les options `WithReloader`/`WithWorld` sont dans les fichiers `admin_*.go`. Le champ ne s'appelle pas `admin` : la méthode `(*server).admin` existe déjà.
+- `store.CheckStates(next, cur)` prend aussi le contenu **en service** : seul un id que le contenu actuel connaît et que le nouveau retire bloque le rechargement. Sans cela, un id déjà orphelin en production (inventaire ancien) bloquerait tout rechargement pour toujours. Les états illisibles sont ignorés. Liste des 10 premiers ids avec le nombre de joueurs.
+- `game.ReferencedIDs` (`internal/game/refs.go`) : objets (inventaire, équipement, usure, pièges, bonus), îles (position, départ, campement, pièges), aptitudes, maladie, animaux tués. **À compléter au rebase** pour les champs d'id ajoutés à `State` par les plans 3 et 4.
+- Avertissements « redémarrage nécessaire » : `Reload()` réussit, les clés `listen`, `db`, `assets`, `admin.login`, `admin.password` gardent leur ancienne valeur, et `Info().Warnings` les nomme (affichées dans l'admin et journalisées).
+- L'erreur complète d'un rechargement refusé est affichée sur la page d'admin (`Info().LastError`) et dans le journal d'audit ; le message flash est tronqué à 300 octets (un cookie ne peut pas porter une longue erreur).
+- `ExecReload=/bin/kill -HUP $MAINPID` ajouté à `deploy/650km.service`. SIGHUP → `reloadAudited` (ligne d'audit `reload`, `admin_id = 0`).
+- Planificateur du plan 4 : pas encore fusionné, pas de `Reconfigure` à appeler ; noté dans `DEPLOY.md` (Task 8).
+- **Réserve** : `TestReloadConcurrentRequests` n'a pas pu tourner avec `-race` (pas de compilateur C sur ce LXC, `-race` exige cgo). Il tourne sans `-race` dans la suite normale.

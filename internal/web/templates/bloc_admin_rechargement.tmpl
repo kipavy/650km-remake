@@ -1,0 +1,18 @@
+{{define "bloc_admin_rechargement"}}
+    <fieldset>
+        <legend>Données et configuration</legend>
+        {{with .Reload}}<p>Version en service depuis le {{.Loaded}} : données <code>{{.Data}}</code>, config <code>{{.Config}}</code>.</p>
+        {{if .Warnings}}<p>Redémarrage nécessaire pour : {{range $i, $k := .Warnings}}{{if $i}}, {{end}}<code>{{$k}}</code>{{end}} (anciennes valeurs gardées).</p>{{end}}
+        {{if .LastError}}<p>Dernière tentative, le {{.LastAttempt}}, refusée :</p>
+        <pre>{{.LastError}}</pre>{{end}}
+        <form action="/admin/recharger" method="post">
+            <input type="hidden" name="_csrf" value="{{$.CSRF}}" />
+            <input type="submit" class="submit" value="Recharger données et config" />
+        </form>
+        {{if .CanRevert}}<form action="/admin/recharger?revenir=1" method="post">
+            <input type="hidden" name="_csrf" value="{{$.CSRF}}" />
+            <input type="submit" class="submit" value="Revenir à la version précédente" />
+        </form>{{end}}
+        {{else}}<p>Rechargement à chaud indisponible sur ce serveur.</p>{{end}}
+    </fieldset>
+{{end}}

@@ -18,7 +18,6 @@ import (
 	"km650/internal/config"
 	"km650/internal/content"
 	"km650/internal/store"
-	"km650/internal/web"
 )
 
 // examplePassword is the admin password shipped in config.example.yaml.
@@ -66,9 +65,13 @@ func run() error {
 		}
 	}
 
+	h, err := newLiveHandler(*cfgPath, cfg, c, st, time.Now)
+	if err != nil {
+		return err
+	}
 	srv := &http.Server{
 		Addr:              cfg.Listen,
-		Handler:           web.New(cfg, c, st, time.Now),
+		Handler:           h,
 		ReadHeaderTimeout: 10 * time.Second,
 		ReadTimeout:       30 * time.Second,
 		WriteTimeout:      60 * time.Second, // lifted for static files, see web.longWriteDeadline
@@ -79,6 +82,21 @@ func run() error {
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
 	go func() { <-ctx.Done(); stop() }() // restore default handling: a second signal exits at once
+
+	// SIGHUP (systemctl reload 650km) reloads the data and the configuration, see reload.go.
+	hup := make(chan os.Signal, 1)
+	signal.Notify(hup, syscall.SIGHUP)
+	defer signal.Stop(hup)
+	go func() {
+		for {
+			select {
+			case <-hup:
+				h.reloadAudited()
+			case <-ctx.Done():
+				return
+			}
+		}
+	}()
 	ln, err := net.Listen("tcp", cfg.Listen)
 	if err != nil {
 		return err
