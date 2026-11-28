@@ -18,4 +18,9 @@ CREATE TABLE admin_audit (
 );
 CREATE INDEX admin_audit_target ON admin_audit(target_id, id);
 `)
+	// the journal is append-only, in the database too: a line can be neither changed nor removed
+	register("5-003-admin_audit_append_only", `
+CREATE TRIGGER admin_audit_no_update BEFORE UPDATE ON admin_audit BEGIN SELECT RAISE(ABORT, 'append-only'); END;
+CREATE TRIGGER admin_audit_no_delete BEFORE DELETE ON admin_audit BEGIN SELECT RAISE(ABORT, 'append-only'); END;
+`)
 }

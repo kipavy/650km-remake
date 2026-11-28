@@ -114,3 +114,16 @@ Branche `plan5-admin`, partie de `main` à `2ffef43` (plan 3b + socle commun). G
 3. Relecture visuelle : script et procédure livrés, première relecture non générée (pas de navigateur utilisable).
 4. `-log` de `cmd/fidelity` prêt, mais le joueur autonome n'écrit pas encore `gain`/`energy_before`/`energy_after`.
 5. Vérification manuelle du déploiement réel à faire par le propriétaire.
+
+## Retours de revue (commit `fix: retours de revue du plan 5`)
+
+1. `Revert()` vérifie `CheckStates(prev.c, cur.c)` avant l'échange (`TestReloadRevertRefusesOrphanIDs`).
+2. `install.sh` sauvegarde la base avec le binaire **en service** (`as_user <bin> -config … -backup`, en `km650` par `runuser`/`sudo -u`) avant tout changement ; un échec arrête tout ; le nom est rappelé en cas d'échec et de retour arrière.
+3. Mode ssh : dossier de transit `mktemp -d` sur la cible, supprimé à la fin ; commandes distantes citées par `printf %q`.
+4. `.prev` n'est remplacé que si le binaire diffère (`cmp -s`) ; le retour arrière ne remet `.prev` que si le binaire a changé ; `/healthz` est recontrôlé après le retour arrière.
+5. Sauvegardes en 0600 (`os.Chmod` avant `rename`), `UMask=0027` dans les deux unités, vérification de `DEPLOY.md` par `install -m 600` dans `backups/`.
+6. URI du contrôle d'intégrité construite par `url.URL` (test avec `?` et `#` dans le chemin).
+7. Migration `5-003-admin_audit_append_only` : triggers `BEFORE UPDATE`/`BEFORE DELETE` → `RAISE(ABORT, 'append-only')` (`TestAuditAppendOnly`).
+8. `game.MaxCorrectQty = 9999`.
+9. `store.GrantShopPointsAudited` : don et ligne `shop.grant` dans la même transaction (helper `withPlayerAudited`, partagé avec `CorrectPlayer`) ; le don à tous garde une ligne d'audit globale.
+10. `ContentHash` ne garde que le hash courant et le précédent ; `signal.Notify(SIGHUP)` en tête de `run` ; `/healthz` garde la révision.

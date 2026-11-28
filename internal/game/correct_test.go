@@ -21,6 +21,7 @@ func TestCorrectionApplyBounds(t *testing.T) {
 		"faim -1":      {Faim: ptr(-1)},
 		"unknown item": {Item: ptr("licorne"), Qty: ptr(1)},
 		"qty -1":       {Item: ptr("bois"), Qty: ptr(-1)},
+		"qty 10000":    {Item: ptr("bois"), Qty: ptr(10000)},
 		"item no qty":  {Item: ptr("bois")},
 		"empty":        {},
 		"not in coma":  {WakeComa: true},

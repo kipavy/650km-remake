@@ -12,6 +12,7 @@ ExecReload=/bin/kill -HUP $MAINPID
 Restart=on-failure
 RestartSec=5
 TimeoutStopSec=20
+UMask=0027
 NoNewPrivileges=true
 ProtectSystem=strict
 ReadWritePaths=/opt/650km

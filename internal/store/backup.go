@@ -4,6 +4,7 @@ import (
 	"database/sql"
 	"errors"
 	"fmt"
+	"net/url"
 	"os"
 	"path/filepath"
 	"regexp"
@@ -83,6 +84,11 @@ func (s *Store) Backup(dir string, now time.Time) (string, error) {
 		os.Remove(tmp)
 		return "", fmt.Errorf("store: backup: %w", err)
 	}
+	// the copy holds the password hashes: readable by its owner only, whatever the umask
+	if err := os.Chmod(tmp, 0o600); err != nil {
+		os.Remove(tmp)
+		return "", err
+	}
 	if err := syncFile(tmp); err != nil {
 		os.Remove(tmp)
 		return "", err
@@ -116,7 +122,8 @@ func syncFile(path string) error {
 
 // checkIntegrity runs PRAGMA integrity_check on a database file opened read-only.
 func checkIntegrity(path string) error {
-	db, err := sql.Open("sqlite", "file:"+path+"?mode=ro")
+	u := url.URL{Scheme: "file", Path: path, RawQuery: "mode=ro"} // a path with ? or # stays a path
+	db, err := sql.Open("sqlite", u.String())
 	if err != nil {
 		return err
 	}

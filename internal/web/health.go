@@ -10,26 +10,39 @@ import (
 	"runtime/debug"
 	"sync"
 	"time"
-	"weak"
 
 	"km650/internal/content"
 )
 
-var contentHashes sync.Map // weak.Pointer[content.Content] -> string; weak, so a replaced content can be freed
+type hashEntry struct {
+	c *content.Content
+	h string
+}
+
+// contentHashes keeps the hash of the current content and of the previous one (a reload, then a revert): it never
+// grows with the reloads.
+var contentHashes struct {
+	sync.Mutex
+	cur, prev hashEntry
+}
 
 // ContentHash is a short, stable hash of the loaded content (12 hex digits), computed once per content.
 func ContentHash(c *content.Content) string {
-	key := weak.Make(c)
-	if v, ok := contentHashes.Load(key); ok {
-		return v.(string)
+	contentHashes.Lock()
+	defer contentHashes.Unlock()
+	switch c {
+	case contentHashes.cur.c:
+		return contentHashes.cur.h
+	case contentHashes.prev.c:
+		contentHashes.cur, contentHashes.prev = contentHashes.prev, contentHashes.cur
+		return contentHashes.cur.h
 	}
-	b, err := json.Marshal(c) // map keys are sorted: stable
-	if err != nil {
-		return "inconnu"
+	h := "inconnu"
+	if b, err := json.Marshal(c); err == nil { // map keys are sorted: stable
+		sum := sha256.Sum256(b)
+		h = hex.EncodeToString(sum[:])[:12]
 	}
-	sum := sha256.Sum256(b)
-	h := hex.EncodeToString(sum[:])[:12]
-	contentHashes.Store(key, h)
+	contentHashes.prev, contentHashes.cur = contentHashes.cur, hashEntry{c, h}
 	return h
 }
 

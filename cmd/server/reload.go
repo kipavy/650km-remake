@@ -155,6 +155,10 @@ func (l *liveHandler) Revert() error {
 		return errors.New("aucune version précédente en mémoire")
 	}
 	cur := l.cur.Load()
+	// players may have picked up ids of the current content meanwhile: the previous one must still define them
+	if err := l.st.CheckStates(l.prev.c, cur.c); err != nil {
+		return fmt.Errorf("retour arrière refusé, états des joueurs : %w", err)
+	}
 	l.cur.Store(l.prev)
 	l.prev = cur
 	l.warnings = nil

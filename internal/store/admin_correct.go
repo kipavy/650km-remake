@@ -26,6 +26,33 @@ func (s *Store) CorrectPlayer(uid, adminID int64, motif string, c *content.Conte
 	if n := utf8.RuneCountInString(motif); n < 3 || n > 200 {
 		return ErrMotif
 	}
+	return s.withPlayerAudited(uid, adminID, AuditPlayerFix, func(st *game.State) (any, error) {
+		game.Repair(st, c)
+		game.Advance(st, c, cfg, now)
+		diff, err := fn(st)
+		if err != nil {
+			return nil, err
+		}
+		return map[string]any{"motif": motif, "diff": diff}, nil
+	})
+}
+
+// GrantShopPointsAudited is GrantShopPoints for the admin adminID: the gift and its shop.grant line are written in
+// the same transaction.
+func (s *Store) GrantShopPointsAudited(uid, adminID int64, c *content.Content, cfg config.Config, points int, now time.Time) error {
+	return s.withPlayerAudited(uid, adminID, AuditShopGrant, func(st *game.State) (any, error) {
+		game.Repair(st, c)
+		game.Advance(st, c, cfg, now)
+		if err := game.Grant(st, cfg, points); err != nil {
+			return nil, err
+		}
+		return map[string]any{"points": points}, nil
+	})
+}
+
+// withPlayerAudited is WithPlayer with an audit line about the player, written in the same immediate transaction
+// as the state: fn returns the detail of the line. A refusal of fn, or a failed insert, changes nothing.
+func (s *Store) withPlayerAudited(uid, adminID int64, kind string, fn func(*game.State) (any, error)) error {
 	m := s.userLock(uid)
 	m.Lock()
 	defer m.Unlock()
@@ -42,9 +69,7 @@ func (s *Store) CorrectPlayer(uid, adminID int64, motif string, c *content.Conte
 		if err != nil {
 			return err
 		}
-		game.Repair(st, c)
-		game.Advance(st, c, cfg, now)
-		diff, err := fn(st)
+		detail, err := fn(st)
 		if err != nil {
 			return err
 		}
@@ -57,7 +82,7 @@ func (s *Store) CorrectPlayer(uid, adminID int64, motif string, c *content.Conte
 			string(out), at.Unix(), uid); err != nil {
 			return err
 		}
-		return insertAudit(ctx, conn, at, adminID, uid, AuditPlayerFix, map[string]any{"motif": motif, "diff": diff})
+		return insertAudit(ctx, conn, at, adminID, uid, kind, detail)
 	})
 }
 

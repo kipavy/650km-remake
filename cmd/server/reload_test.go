@@ -290,3 +290,23 @@ func TestReloadConcurrentRequests(t *testing.T) {
 		t.Error(e)
 	}
 }
+
+func TestReloadRevertRefusesOrphanIDs(t *testing.T) {
+	e := newReloadEnv(t)
+	e.editData(t, "resources.yaml", func(s string) string {
+		return renameBois(s) + "- {id: galet_neuf, name: Galet neuf, image: galet.png, category: base, source: guess}\n"
+	})
+	if err := e.l.Reload(); err != nil {
+		t.Fatal(err)
+	}
+	if err := e.st.WithPlayer(e.uid, func(st *game.State) error { st.Inventory["galet_neuf"] = 2; return nil }); err != nil {
+		t.Fatal(err)
+	}
+	err := e.l.Revert()
+	if err == nil || !strings.Contains(err.Error(), `"galet_neuf"`) {
+		t.Fatalf("revert with an orphan id: %v", err)
+	}
+	if !strings.Contains(e.playerPage(t), "Bois flotté") {
+		t.Error("the refused revert changed the version in service")
+	}
+}

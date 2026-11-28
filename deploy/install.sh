@@ -5,15 +5,16 @@
 #   bash deploy/install.sh [--dry-run] [user@]192.168.1.165   # from the dev machine, over ssh (sudo on the target)
 #   bash deploy/install.sh [--dry-run] --local                # on the LXC itself (sudo)
 #
-# Steps on the target: user km650 and $PREFIX/{,backups} (750), rsync --delete of assets/ and data/, new binary as
-# 650km-linux-amd64.new (the running one kept as .prev, data/ kept as data.prev), config.yaml from the example with
-# a random admin password only when it is missing, systemd units, restart, then /healthz for up to 15 s: on failure,
-# the previous binary and data are put back, the service restarted, the last 50 journal lines shown, and exit 1.
+# Steps on the target: user km650 and $PREFIX/{,backups} (750), a backup of the base by the binary in service,
+# rsync --delete of assets/ and data/ (data/ kept as data.prev), new binary as 650km-linux-amd64.new (the running one
+# kept as .prev when they differ), config.yaml from the example with a random admin password only when it is
+# missing, systemd units, restart, then /healthz for up to 15 s: on failure, the previous binary and data are put
+# back, the service restarted and checked again, the last 50 journal lines and the backup name shown, and exit 1.
 #
 # Settings (environment; the defaults are the instance of DEPLOY.md):
 #   PREFIX=/opt/650km  SYSTEMD_DIR=/etc/systemd/system  RUN_USER=km650  PORT=8650  SERVICE=650km
 #   HEALTH_TIMEOUT=15  SKIP_BUILD=1 (use bin/650km-linux-amd64 as is)  SUDO=sudo (empty: run as the current user)
-#   SYSTEMCTL=systemctl  JOURNALCTL=journalctl  CURL=curl  STAGE_REMOTE=/tmp/650km-stage
+#   SYSTEMCTL=systemctl  JOURNALCTL=journalctl  CURL=curl
 set -euo pipefail
 
 PREFIX="${PREFIX:-/opt/650km}"
@@ -26,7 +27,6 @@ SYSTEMCTL="${SYSTEMCTL:-systemctl}"
 JOURNALCTL="${JOURNALCTL:-journalctl}"
 CURL="${CURL:-curl}"
 SUDO="${SUDO-sudo}"
-STAGE_REMOTE="${STAGE_REMOTE:-/tmp/650km-stage}"
 BIN_NAME=650km-linux-amd64
 DRY=0
 
@@ -67,6 +67,20 @@ apply() {
 	fi
 	run install -d -o "$RUN_USER" -g "$RUN_USER" -m 750 "$PREFIX" "$PREFIX/backups"
 
+	# a consistent copy of the base by the binary in service, before anything changes; its name is given on failure
+	local backup="aucune (installation neuve)"
+	if [ "$DRY" = 1 ]; then
+		say "sauvegarde de la base par le binaire actuel, avant tout changement (s'il existe)"
+		run as_user "$bin" -config "$PREFIX/config.yaml" -backup
+	elif [ -x "$bin" ] && [ -e "$PREFIX/config.yaml" ] && [ -e "$PREFIX/650km.db" ]; then
+		say "sauvegarde de la base par le binaire actuel"
+		if ! backup="$(as_user "$bin" -config "$PREFIX/config.yaml" -backup)"; then
+			say "ÉCHEC de la sauvegarde préalable : rien n'a été changé"
+			exit 1
+		fi
+		say "sauvegarde avant mise à jour : $backup"
+	fi
+
 	say "données et assets (config.yaml, 650km.db* et backups/ exclus)"
 	if [ -d "$PREFIX/data" ] || [ "$DRY" = 1 ]; then
 		run rsync -a --checksum --delete "$PREFIX/data/" "$PREFIX/data.prev/"
@@ -77,12 +91,19 @@ apply() {
 	run rsync -a --checksum --delete --exclude '650km.db*' --exclude 'config.yaml' --exclude 'backups/' \
 		--chown "$RUN_USER:$RUN_USER" "$stage/data/" "$PREFIX/data/"
 
-	say "binaire : nouveau en $BIN_NAME.new, l'actuel gardé en $BIN_NAME.prev"
-	run install -m 755 -o "$RUN_USER" -g "$RUN_USER" "$stage/bin/$BIN_NAME" "$bin.new"
-	if [ -e "$bin" ] || [ "$DRY" = 1 ]; then
-		run cp -p "$bin" "$bin.prev"
+	# the running binary becomes .prev only when the new one differs: an identical reinstall keeps the true previous one
+	local changed=1
+	if [ "$DRY" = 0 ] && [ -e "$bin" ] && cmp -s "$stage/bin/$BIN_NAME" "$bin"; then
+		changed=0
+		say "binaire inchangé : $BIN_NAME.prev gardé"
+	else
+		say "binaire : nouveau en $BIN_NAME.new, l'actuel gardé en $BIN_NAME.prev (s'il diffère)"
+		run install -m 755 -o "$RUN_USER" -g "$RUN_USER" "$stage/bin/$BIN_NAME" "$bin.new"
+		if [ -e "$bin" ] || [ "$DRY" = 1 ]; then
+			run cp -p "$bin" "$bin.prev"
+		fi
+		run mv -f "$bin.new" "$bin"
 	fi
-	run mv -f "$bin.new" "$bin"
 
 	if [ "$DRY" = 1 ]; then
 		say "config.yaml jamais écrasé : gardé s'il est présent, sinon (absent) créé depuis config.example.yaml avec un mot de passe admin aléatoire"
@@ -114,26 +135,49 @@ apply() {
 	say "contrôle de http://127.0.0.1:$PORT/healthz pendant $HEALTH_TIMEOUT s"
 	if [ "$DRY" = 1 ]; then
 		run "$CURL" -fsS "http://127.0.0.1:$PORT/healthz"
-		say "en cas d'échec : retour à $BIN_NAME.prev et data.prev, redémarrage, 50 lignes du journal, sortie 1"
+		say "en cas d'échec : retour à $BIN_NAME.prev et data.prev, redémarrage, nouveau contrôle /healthz, 50 lignes du journal, nom de la sauvegarde préalable, sortie 1"
 		return 0
 	fi
+	if healthy; then
+		say "ok : $("$CURL" -fsS --max-time 2 "http://127.0.0.1:$PORT/healthz")"
+		return 0
+	fi
+	say "ÉCHEC : /healthz ne répond pas 200 ; retour à la version précédente (sauvegarde préalable : $backup)"
+	if [ "$changed" = 1 ] && [ -e "$bin.prev" ]; then
+		cp -p "$bin.prev" "$bin.new" && mv -f "$bin.new" "$bin"
+	fi
+	if [ -d "$PREFIX/data.prev" ]; then
+		rsync -a --checksum --delete "$PREFIX/data.prev/" "$PREFIX/data/"
+	fi
+	"$SYSTEMCTL" restart "$SERVICE" || true
+	if healthy; then
+		say "retour arrière : /healthz répond de nouveau"
+	else
+		say "retour arrière : /healthz ne répond TOUJOURS PAS ; restaurer la base depuis $backup (DEPLOY.md §5)"
+	fi
+	"$JOURNALCTL" -u "$SERVICE" -n 50 --no-pager || true
+	say "sauvegarde prise avant la mise à jour : $backup"
+	exit 1
+}
+
+# healthy waits up to HEALTH_TIMEOUT seconds for /healthz to answer 200.
+healthy() {
 	local deadline=$((SECONDS + HEALTH_TIMEOUT))
 	until "$CURL" -fsS --max-time 2 "http://127.0.0.1:$PORT/healthz" >/dev/null 2>&1; do
-		if [ "$SECONDS" -ge "$deadline" ]; then
-			say "ÉCHEC : /healthz ne répond pas 200 ; retour à la version précédente"
-			if [ -e "$bin.prev" ]; then
-				cp -p "$bin.prev" "$bin.new" && mv -f "$bin.new" "$bin"
-			fi
-			if [ -d "$PREFIX/data.prev" ]; then
-				rsync -a --checksum --delete "$PREFIX/data.prev/" "$PREFIX/data/"
-			fi
-			"$SYSTEMCTL" restart "$SERVICE" || true
-			"$JOURNALCTL" -u "$SERVICE" -n 50 --no-pager || true
-			exit 1
-		fi
+		[ "$SECONDS" -ge "$deadline" ] && return 1
 		sleep 1
 	done
-	say "ok : $("$CURL" -fsS --max-time 2 "http://127.0.0.1:$PORT/healthz")"
+}
+
+# as_user runs a command as RUN_USER, from PREFIX (the relative paths of config.yaml resolve there).
+as_user() {
+	if [ "$(id -un)" = "$RUN_USER" ]; then
+		(cd "$PREFIX" && "$@")
+	elif [ "$(id -u)" = 0 ] && command -v runuser >/dev/null 2>&1; then
+		(cd "$PREFIX" && runuser -u "$RUN_USER" -- "$@")
+	else
+		(cd "$PREFIX" && sudo -u "$RUN_USER" -- "$@")
+	fi
 }
 
 main() {
@@ -176,20 +220,39 @@ main() {
 	# root@host needs no sudo (a minimal Debian CT may not have it)
 	local rsudo=(sudo)
 	case "$target" in root@*) rsudo=() ;; esac
-	say "copie vers $target:$STAGE_REMOTE"
-	run ssh "$target" mkdir -p "$STAGE_REMOTE/bin" "$STAGE_REMOTE/deploy"
-	run rsync -a --delete "$repo/assets/" "$target:$STAGE_REMOTE/assets/"
-	run rsync -a --checksum --delete "$repo/data/" "$target:$STAGE_REMOTE/data/"
-	run rsync -a "$repo/bin/$BIN_NAME" "$target:$STAGE_REMOTE/bin/"
-	run rsync -a "$repo/config.example.yaml" "$target:$STAGE_REMOTE/"
+	# a private staging directory on the target (mktemp -d), never a fixed /tmp path
+	local stage="/tmp/tmp.XXXXXXXXXX" # dry run: what mktemp -d would give
+	if [ "$DRY" = 1 ]; then
+		run ssh "$target" mktemp -d
+	else
+		stage="$(ssh "$target" mktemp -d)"
+		[ -n "$stage" ] || { echo "install: mktemp -d failed on $target" >&2; exit 1; }
+	fi
+	say "copie vers $target:$stage"
+	run ssh "$target" "$(quote mkdir -p -- "$stage/bin" "$stage/deploy")"
+	run rsync -a --delete "$repo/assets/" "$target:$stage/assets/"
+	run rsync -a --checksum --delete "$repo/data/" "$target:$stage/data/"
+	run rsync -a "$repo/bin/$BIN_NAME" "$target:$stage/bin/"
+	run rsync -a "$repo/config.example.yaml" "$target:$stage/"
 	run rsync -a "$repo/deploy/install.sh" "$repo/deploy/650km.service" "$repo/deploy/650km-backup.service" \
-		"$repo/deploy/650km-backup.timer" "$target:$STAGE_REMOTE/deploy/"
+		"$repo/deploy/650km-backup.timer" "$target:$stage/deploy/"
 	say "installation sur $target"
-	run ssh -t "$target" "${rsudo[@]}" env "${envs[@]}" bash "$STAGE_REMOTE/deploy/install.sh" --apply "$STAGE_REMOTE"
+	# ssh joins its arguments into one shell command: every argument is quoted with printf %q
+	local rc=0
+	run ssh -t "$target" "$(quote "${rsudo[@]}" env "${envs[@]}" bash "$stage/deploy/install.sh" --apply "$stage")" || rc=$?
+	run ssh "$target" "$(quote rm -rf -- "$stage")" || true
 	if [ "$DRY" = 1 ]; then
 		say "étapes sur la cible :"
-		apply "$STAGE_REMOTE"
+		apply "$stage"
 	fi
+	return "$rc"
+}
+
+# quote prints its arguments as one shell command line, each quoted with printf %q.
+quote() {
+	local out=() a
+	for a in "$@"; do out+=("$(printf '%q' "$a")"); done
+	printf '%s' "${out[*]}"
 }
 
 main "$@"

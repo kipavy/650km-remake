@@ -169,14 +169,13 @@ func (s *server) adminPoints(w http.ResponseWriter, r *http.Request) {
 		fail("Joueur inconnu.")
 		return
 	}
-	err = s.st.GrantShopPoints(uid, s.content, s.cfg, points, s.now())
+	err = s.st.GrantShopPointsAudited(uid, adminID, s.content, s.cfg, points, s.now())
 	switch {
 	case errors.Is(err, game.ErrRefused):
 		fail(refusalText(err))
 	case err != nil:
 		s.serverError(w, err)
 	default:
-		s.audit(adminID, uid, store.AuditShopGrant, map[string]any{"points": points})
 		redirectFlash(w, r, "/admin/", flash{Messages: []string{fmt.Sprintf("%d points donnés à %s.", points, login)}})
 	}
 }

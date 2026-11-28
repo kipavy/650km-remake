@@ -31,6 +31,12 @@ func main() {
 }
 
 func run(args []string) error {
+	// SIGHUP (systemctl reload 650km) is caught from the start: one received while the content loads must not kill
+	// the process (default action); it is handled once the server runs, see reload.go.
+	hup := make(chan os.Signal, 1)
+	signal.Notify(hup, syscall.SIGHUP)
+	defer signal.Stop(hup)
+
 	fl := flag.NewFlagSet("650km", flag.ContinueOnError)
 	cfgPath := fl.String("config", "config.yaml", "path to the YAML configuration")
 	backupOnly := fl.Bool("backup", false, "write one backup of the database (ops.backup.dir) and exit")
@@ -92,9 +98,6 @@ func run(args []string) error {
 	go backupLoop(ctx, st, cfg.Ops.Backup, time.Now)
 
 	// SIGHUP (systemctl reload 650km) reloads the data and the configuration, see reload.go.
-	hup := make(chan os.Signal, 1)
-	signal.Notify(hup, syscall.SIGHUP)
-	defer signal.Stop(hup)
 	go func() {
 		for {
 			select {

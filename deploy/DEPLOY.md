@@ -33,13 +33,14 @@ Le script (`set -euo pipefail`, idempotent) :
 
 1. construit le binaire (`deploy/build.sh`, statique, sans CGO, avec la révision git que `/healthz` affiche) ;
 2. crée au besoin l'utilisateur `km650` et `/opt/650km/{,backups}` en mode 750 ;
-3. copie `assets/` et `data/` par `rsync --delete`, en excluant `650km.db*`, `config.yaml` et `backups/` ; l'ancien `data/` est gardé dans `data.prev/` ;
-4. installe le nouveau binaire en `650km-linux-amd64.new`, garde l'actuel en `650km-linux-amd64.prev`, puis met le nouveau en place par `mv` ;
-5. **ne touche jamais** à un `config.yaml` existant ni à `650km.db` ; si `config.yaml` est absent (installation neuve), il le crée depuis `config.example.yaml` avec un mot de passe admin aléatoire, **affiché une seule fois** ;
-6. installe `650km.service`, `650km-backup.service` et `650km-backup.timer`, puis `daemon-reload`, `enable --now 650km 650km-backup.timer` et `restart 650km` ;
-7. attend que `curl -fsS localhost:8650/healthz` réponde 200, pendant 15 s au plus. Sinon, il remet `650km-linux-amd64.prev` et `data.prev/`, redémarre le service, affiche les 50 dernières lignes de `journalctl -u 650km` et sort avec le code 1.
+3. **sauvegarde la base avec le binaire en service** (`650km-linux-amd64 -config /opt/650km/config.yaml -backup`, en `km650`), avant tout changement ; si cette sauvegarde échoue, rien n'est modifié ; son nom est rappelé en cas d'échec ;
+4. copie `assets/` et `data/` par `rsync --delete`, en excluant `650km.db*`, `config.yaml` et `backups/` ; l'ancien `data/` est gardé dans `data.prev/` ;
+5. installe le nouveau binaire en `650km-linux-amd64.new`, garde l'actuel en `650km-linux-amd64.prev` **s'il diffère** (`cmp -s` : une réinstallation à l'identique garde le vrai précédent), puis met le nouveau en place par `mv` ;
+6. **ne touche jamais** à un `config.yaml` existant ni à `650km.db` ; si `config.yaml` est absent (installation neuve), il le crée depuis `config.example.yaml` avec un mot de passe admin aléatoire, **affiché une seule fois** ;
+7. installe `650km.service`, `650km-backup.service` et `650km-backup.timer`, puis `daemon-reload`, `enable --now 650km 650km-backup.timer` et `restart 650km` ;
+8. attend que `curl -fsS localhost:8650/healthz` réponde 200, pendant 15 s au plus. Sinon, il remet `650km-linux-amd64.prev` et `data.prev/`, redémarre le service, **refait le contrôle `/healthz`** et dit s'il répond de nouveau, affiche les 50 dernières lignes de `journalctl -u 650km` et le nom de la sauvegarde prise à l'étape 3, et sort avec le code 1.
 
-Réglages par variables d'environnement (valeurs par défaut = cette instance) : `PREFIX=/opt/650km`, `SYSTEMD_DIR`, `RUN_USER=km650`, `PORT=8650`, `SERVICE=650km`, `HEALTH_TIMEOUT=15`, `SKIP_BUILD=1` (garder `bin/650km-linux-amd64`), `STAGE_REMOTE=/tmp/650km-stage`.
+Réglages par variables d'environnement (valeurs par défaut = cette instance) : `PREFIX=/opt/650km`, `SYSTEMD_DIR`, `RUN_USER=km650`, `PORT=8650`, `SERVICE=650km`, `HEALTH_TIMEOUT=15`, `SKIP_BUILD=1` (garder `bin/650km-linux-amd64`). En mode ssh, les fichiers transitent par un dossier `mktemp -d` de la cible, supprimé à la fin.
 
 Vérification à blanc, sans rien toucher hors d'un dossier temporaire : `bash deploy/install_test.sh` (syntaxe des scripts, séquence du `--dry-run`, puis trois installations réelles dans `mktemp -d` avec de faux `systemctl`, `journalctl` et `curl` : installation neuve, mise à jour qui garde `config.yaml` et `650km.db`, échec de `/healthz` et retour arrière).
 
@@ -77,14 +78,17 @@ Deux niveaux, tous deux dans le CT, donc embarqués par PBS :
      echo 'script: /usr/local/bin/vzdump-650km.sh' >> /etc/vzdump.conf
      ```
 
-Vérifier une sauvegarde, **toujours sur une copie** :
+Vérifier une sauvegarde, **toujours sur une copie**, gardée dans `backups/` (mode 600 : elle contient les empreintes des mots de passe ; jamais dans `/tmp`) :
 
 ```bash
-cp /opt/650km/backups/650km-20261128-043000.db /tmp/verif.db
-sqlite3 /tmp/verif.db 'PRAGMA integrity_check'    # doit afficher ok
-sqlite3 /tmp/verif.db 'SELECT COUNT(*) FROM users'
-rm /tmp/verif.db
+cd /opt/650km/backups
+sudo install -m 600 -o km650 -g km650 650km-20261128-043000.db verif.db
+sudo -u km650 sqlite3 verif.db 'PRAGMA integrity_check'    # doit afficher ok
+sudo -u km650 sqlite3 verif.db 'SELECT COUNT(*) FROM users'
+sudo rm verif.db
 ```
+
+Les sauvegardes sont écrites en mode 600, et les deux unités ont `UMask=0027`.
 
 ## 5. Restauration
 
@@ -96,7 +100,7 @@ cd /opt/650km
 sudo mv 650km.db 650km.db.avant-restauration        # garder la base actuelle de côté
 sudo rm -f 650km.db-wal 650km.db-shm
 sudo cp backups/650km-20261128-043000.db 650km.db
-sudo chown km650:km650 650km.db && sudo chmod 640 650km.db
+sudo chown km650:km650 650km.db && sudo chmod 600 650km.db
 sudo systemctl start 650km
 curl -fsS localhost:8650/healthz
 ```
@@ -156,4 +160,4 @@ Création d'un CT neuf sur `pve` : `pct create <CTID> <stockage>:vztmpl/<modèle
 3. Créer une invitation dans `/admin/`, puis la révoquer.
 4. `sudo systemctl reload 650km`, puis vérifier dans `/admin/journal` une ligne `reload` avec `"ok":true`.
 5. `systemctl list-timers | grep 650km` montre la prochaine sauvegarde.
-6. Restauration à blanc : copier la dernière sauvegarde dans `/tmp`, `sqlite3 /tmp/x.db 'PRAGMA integrity_check'`, puis la supprimer.
+6. Restauration à blanc : vérifier la dernière sauvegarde selon §4 (copie `install -m 600` dans `backups/`, `PRAGMA integrity_check`, suppression).

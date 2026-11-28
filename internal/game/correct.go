@@ -7,6 +7,9 @@ import (
 	"km650/internal/content"
 )
 
+// MaxCorrectQty caps the quantity an admin correction can set.
+const MaxCorrectQty = 9999
+
 // Correction is an admin fix of a player's state; a nil field means "no change". The level and the aptitudes are
 // not part of it: they follow the objectives.
 type Correction struct {
@@ -83,8 +86,8 @@ func Apply(s *State, c *content.Content, cfg config.Config, corr Correction) (ma
 		if !isItem && !isRes {
 			return nil, refuse("Objet inconnu : %q.", id)
 		}
-		if *corr.Qty < 0 {
-			return nil, refuse("Quantité négative : %d.", *corr.Qty)
+		if *corr.Qty < 0 || *corr.Qty > MaxCorrectQty {
+			return nil, refuse("Quantité entre 0 et %d, pas %d.", MaxCorrectQty, *corr.Qty)
 		}
 		diff["objet "+id] = [2]any{w.Inventory[id], *corr.Qty}
 		if *corr.Qty == 0 {
