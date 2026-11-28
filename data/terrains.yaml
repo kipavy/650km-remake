@@ -733,3 +733,78 @@
     - lynx
     - tatou
   source: wiki
+- id: banquise
+  name: Banquise
+  color: '#f4fdfe'
+  banner: ""
+  image: Banquise.png
+  marine: false
+  camp_allowed: false
+  actions:
+    - chasser
+    - manger_de_la_neige
+    - faire_des_boules_de_neige
+  animals:
+    - pingouin_de_nowel
+  source: guess
+- id: plaine_enneigee
+  name: Plaine enneigée
+  color: '#d3ffff'
+  banner: ""
+  image: Plaine_enneigée.png
+  marine: false
+  camp_allowed: false
+  actions:
+    - chasser
+    - manger_de_la_neige
+    - faire_des_boules_de_neige
+  animals:
+    - cerf_de_nowel
+    - lapin_de_nowel
+    - moustique_de_nowel
+    - pingouin_de_nowel
+    - renard_de_nowel
+  source: guess
+- id: colline_enneigee
+  name: Colline enneigée
+  color: '#cdffcd'
+  banner: ""
+  image: Colline_enneigée.png
+  marine: false
+  camp_allowed: false
+  actions:
+    - chasser
+    - manger_de_la_neige
+    - faire_des_boules_de_neige
+  animals:
+    - cerf_de_nowel
+    - lapin_de_nowel
+    - moustique_de_nowel
+    - python_de_nowel
+    - renard_de_nowel
+  source: guess
+- id: montagne_enneigee
+  name: Montagne enneigée
+  color: '#b19c86'
+  banner: ""
+  image: Montagne_enneigée.png
+  marine: false
+  camp_allowed: false
+  actions:
+    - chasser
+    - manger_de_la_neige
+  animals:
+    - aigle_de_nowel
+    - ours_de_nowel
+    - panthere_de_nowel
+  source: guess
+- id: arbre_de_nowel
+  name: Arbre de Nowel
+  color: '#28a37e'
+  banner: ""
+  image: ArbreNowel.png
+  marine: false
+  camp_allowed: false
+  actions: []
+  animals: []
+  source: guess

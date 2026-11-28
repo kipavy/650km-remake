@@ -1,0 +1,220 @@
+island: nowel
+return_cell: I9
+tree: E5
+flight:
+  id: s_envoler_pour_l_ile_de_nowel
+  name: S'envoler pour l'île de Nowel
+  retro_id: 5010
+  retro_id_source: guess
+  image: S'envoler_pour_l'île_de_Nowel.png
+  kind: nowel_vol
+  energy: 0
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  source: wiki
+return:
+  id: rentrer_de_l_ile_de_nowel
+  name: Rentrer de l'île de Nowel
+  retro_id: 5011
+  retro_id_source: guess
+  image: Ile_Nowel.png
+  kind: nowel_retour
+  energy: 0
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  source: guess
+gear:
+  fronde_a_neige: 1
+gifts:
+  - action:
+      id: prendre_un_cadeau_bleu
+      name: Prendre un cadeau bleu
+      retro_id: 5020
+      retro_id_source: guess
+      image: Cadeau_Bleu.gif
+      kind: nowel_cadeau
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    cost:
+      sucre_d_orge: 20
+    prizes:
+      - barre_de_cereales: 1
+      - bouteille_de_the_glace: 1
+      - gobelet_a_cafe: 1
+      - machette_a_bois: 1
+      - machette_epaisse: 1
+      - pansement: 1
+      - poste_a_soudure: 1
+      - scalpel: 1
+      - touillette_a_cafe: 1
+    source: wiki
+  - action:
+      id: prendre_un_cadeau_jaune
+      name: Prendre un cadeau jaune
+      retro_id: 5021
+      retro_id_source: guess
+      image: Cadeau_Jaune.gif
+      kind: nowel_cadeau
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    cost:
+      sucre_d_orge: 80
+    prizes:
+      - balai_a_pelouse: 1
+      - baril_de_vin: 1
+      - hache_de_bucheron: 1
+      - marteau_pointe: 1
+      - petite_scie_a_bois: 1
+      - pioche_de_mineur: 1
+      - rateau_de_plage: 1
+      - sachet_de_riz: 1
+      - tube_en_acier: 1
+    source: wiki
+  - action:
+      id: prendre_un_cadeau_rouge
+      name: Prendre un cadeau rouge
+      retro_id: 5022
+      retro_id_source: guess
+      image: Cadeau_Rouge.gif
+      kind: nowel_cadeau
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    cost:
+      sucre_d_orge: 150
+    prizes:
+      - sirop: 1
+      - tube_d_aspirine: 1
+      - vaccin: 1
+    source: wiki
+  - action:
+      id: prendre_un_cadeau_vert
+      name: Prendre un cadeau vert
+      retro_id: 5023
+      retro_id_source: guess
+      image: Cadeau_Vert.gif
+      kind: nowel_cadeau
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    cost:
+      tete_de_grinch: 1
+    prizes:
+      - sucre_d_orge: 150
+    source: wiki
+grinch:
+  action:
+    id: chasser_le_grinch
+    name: Chasser le Grinch
+    retro_id: 5030
+    retro_id_source: guess
+    image: Chasser_le_grinch.gif
+    kind: nowel_grinch
+    energy: 5
+    yields: ""
+    quantity: ""
+    requires: ""
+    camp_only: false
+    vital: ""
+    min: 0
+    max: 0
+    source: wiki
+  schedule:
+    - from: 0
+      until: 8
+      cell: I5
+    - from: 8
+      until: 12
+      cell: F3
+    - from: 12
+      until: 16
+      cell: B5
+    - from: 16
+      until: 18
+      cell: ""
+    - from: 18
+      until: 24
+      cell: A9
+  needs:
+    boule_de_neige: 5
+    fronde_a_neige: 1
+  consumes:
+    boule_de_neige: 5
+  gives:
+    tete_de_grinch: 1
+  source: wiki
+moderators:
+  action:
+    id: lancer_une_boule_de_neige
+    name: Lancer une boule de neige à %s
+    retro_id: 0
+    retro_id_source: guess
+    image: Boule_de_neige.gif
+    kind: nowel_moderateur
+    energy: 0
+    yields: ""
+    quantity: ""
+    requires: ""
+    camp_only: false
+    vital: ""
+    min: 0
+    max: 0
+    source: guess
+  list:
+    - name: Angelstar
+      cell: B2
+      retro_id: 5040
+    - name: Philouz
+      cell: B7
+      retro_id: 5041
+    - name: Revolver
+      cell: E5
+      retro_id: 5042
+    - name: YaPaDeSouci
+      cell: F8
+      retro_id: 5043
+    - name: El Pompistador
+      cell: G5
+      retro_id: 5044
+  consumes:
+    boule_de_neige: 1
+  reward:
+    bonnet_de_nowel: 1
+  source: wiki
+source: wiki

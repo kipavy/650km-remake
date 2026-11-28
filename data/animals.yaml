@@ -633,3 +633,122 @@
   ap: 2
   marine: false
   source: wiki
+- id: pingouin_de_nowel
+  name: Pingouin de Nowel
+  image: Pingouin_de_Nowel.gif
+  level: 0
+  attack_min: 1
+  attack_max: 2
+  life_min: 8
+  life_max: 10
+  loot:
+    sucre_d_orge: 1
+  ap: 0
+  marine: false
+  source: wiki
+- id: aigle_de_nowel
+  name: Aigle de Nowel
+  image: Aigle_de_Nowel.gif
+  level: 0
+  attack_min: 15
+  attack_max: 19
+  life_min: 25
+  life_max: 30
+  loot:
+    sucre_d_orge: 1
+  ap: 0
+  marine: false
+  source: wiki
+- id: cerf_de_nowel
+  name: Cerf de Nowel
+  image: Cerf_de_Nowel.gif
+  level: 0
+  attack_min: 15
+  attack_max: 15
+  life_min: 80
+  life_max: 80
+  loot:
+    sucre_d_orge: 1
+    viande: 20
+  ap: 0
+  marine: false
+  source: wiki
+- id: lapin_de_nowel
+  name: Lapin de Nowel
+  image: Lapin_de_Nowel.gif
+  level: 0
+  attack_min: 0
+  attack_max: 1
+  life_min: 5
+  life_max: 10
+  loot:
+    viande: 5
+  ap: 0
+  marine: false
+  source: wiki
+- id: moustique_de_nowel
+  name: Moustique de Nowel
+  image: Moustique_de_Nowel.gif
+  level: 0
+  attack_min: 4
+  attack_max: 5
+  life_min: 40
+  life_max: 50
+  loot: {}
+  ap: 0
+  marine: false
+  source: wiki
+- id: ours_de_nowel
+  name: Ours de Nowel
+  image: Ours_de_Nowel.gif
+  level: 0
+  attack_min: 53
+  attack_max: 53
+  life_min: 150
+  life_max: 166
+  loot:
+    sucre_d_orge: 2
+  ap: 0
+  marine: false
+  source: wiki
+- id: panthere_de_nowel
+  name: Panthère de Nowel
+  image: Panthère_de_Nowel.gif
+  level: 0
+  attack_min: 50
+  attack_max: 50
+  life_min: 84
+  life_max: 119
+  loot:
+    sucre_d_orge: 2
+    viande: 2
+  ap: 0
+  marine: false
+  source: wiki
+- id: python_de_nowel
+  name: Python de Nowel
+  image: Python_de_Nowel.gif
+  level: 0
+  attack_min: 50
+  attack_max: 50
+  life_min: 67
+  life_max: 69
+  loot:
+    sucre_d_orge: 1
+    viande: 5
+  ap: 0
+  marine: false
+  source: wiki
+- id: renard_de_nowel
+  name: Renard de Nowel
+  image: Renard_de_Nowel.gif
+  level: 0
+  attack_min: 18
+  attack_max: 26
+  life_min: 20
+  life_max: 22
+  loot:
+    sucre_d_orge: 1
+  ap: 0
+  marine: false
+  source: wiki

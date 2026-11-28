@@ -74,7 +74,11 @@ func TestWorldStepsEmpty(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if len(b.Files) != 0 {
-		t.Errorf("files %v", b.Files)
+	for name := range b.Files {
+		switch name {
+		case "nowel.yaml", "ancients.yaml": // plan 4c
+		default:
+			t.Errorf("file %s", name)
+		}
 	}
 }
