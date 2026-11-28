@@ -208,8 +208,3 @@ func eventLoot(s *State, c *content.Content, cfg config.Config, now time.Time, a
 	}
 	return out
 }
-
-// doEvent performs an action of kind event_*: the events have no action of their own.
-func doEvent(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, in Input, now time.Time, res *Result) error {
-	return refuse("Action inconnue.")
-}

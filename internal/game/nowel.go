@@ -15,7 +15,8 @@ import (
 )
 
 // nowelModQuest is the State.Quests key of the moderators hunt: Step lists the cells already hit, Done once the bonnet
-// is given (Task 11 turns it into a data quest of plan 4b).
+// is given. It stays in Go (Task 11): the five moderators are hit in any order, which the sequential steps of the
+// data quests (plan 4b) do not express.
 const nowelModQuest = "nowel_moderateurs"
 
 // nowelCalendar opens Nowel every year from cfg.World.Nowel.From to Until (cfg.Location; guess: 15/12 to 05/01, the
@@ -116,6 +117,20 @@ func give(s *State, c *content.Content, gain map[string]int, res *Result) error 
 	return nil
 }
 
+// grinchKey is the DailyDone key of the Grinch hunt: one hunt per day (guess, cfg.Location; the wiki does not say).
+const grinchKey = "grinch"
+
+// unequipped returns an item of need that can be equipped (it has a slot) but is not, "" when there is none. An item
+// without a slot (the fronde à neige of the data is a quest item) only needs to be in the inventory.
+func unequipped(s *State, c *content.Content, need map[string]int) string {
+	for _, id := range slices.Sorted(maps.Keys(need)) {
+		if it, ok := c.Items[id]; ok && it.Slot != "" && s.Equipped[it.Slot] != id {
+			return id
+		}
+	}
+	return ""
+}
+
 func missing(c *content.Content, need map[string]int) string {
 	var parts []string
 	for _, id := range slices.Sorted(maps.Keys(need)) {
@@ -172,9 +187,20 @@ func doNowel(s *State, c *content.Content, cfg config.Config, r RNG, act content
 		}
 		return refuse("Action inconnue.")
 	case "nowel_grinch":
+		today := dayIn(now, location(cfg))
+		if s.DailyDone[grinchKey] == today {
+			return refuse("Le Grinch s'est déjà enfui pour aujourd'hui. Revenez demain !")
+		}
 		if !hasAll(s, n.Grinch.Needs) {
 			return refuse("Pour chasser le Grinch, il vous faut %s.", missing(c, n.Grinch.Needs))
 		}
+		if id := unequipped(s, c, n.Grinch.Needs); id != "" {
+			return refuse("Vous devez d'abord équiper votre %s.", Name(c, id))
+		}
+		if s.DailyDone == nil {
+			s.DailyDone = map[string]string{}
+		}
+		s.DailyDone[grinchKey] = today
 		s.Vitals[content.Energie] -= act.Energy
 		take(s, n.Grinch.Consumes)
 		res.Messages = append(res.Messages, "Vous bombardez le Grinch de boules de neige : il est vaincu !")

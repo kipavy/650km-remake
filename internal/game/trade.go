@@ -81,6 +81,10 @@ func ApplyTrade(from, to *State, c *content.Content, cfg config.Config, give, wa
 		return Result{}, Result{}, refuse(PausedMessage)
 	case Paused(&fw):
 		return Result{}, Result{}, refuse("Ce survivant est en pause.")
+	case tw.Ruin != nil || fw.Ruin != nil:
+		return Result{}, Result{}, refuse("On ne troque pas dans les ruines.") // guess
+	case tw.NowelFrom != nil || fw.NowelFrom != nil:
+		return Result{}, Result{}, refuse("On ne troque pas sur Nowel.") // guess
 	case tw.InComa:
 		return Result{}, Result{}, refuse("Vous êtes dans le coma.")
 	case fw.InComa:

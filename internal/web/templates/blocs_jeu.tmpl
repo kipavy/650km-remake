@@ -66,7 +66,7 @@
             {{end}}
 
 {{/* [J]jouer.html:914-969 ; jeton CSRF et bouton « Manger » dans <noscript> : guess. Les 4 champs sont toujours là. */}}
-{{define "bloc_manger"}}
+{{define "bloc_manger"}}{{/* plan 4b : dans les ruines, le contenu de #manger est #manger-ruine (nourrir.css) */}}{{if .Monde.B.InRuin}}<div id="manger-ruine">{{end}}
         <fieldset>
             <legend>Se nourrir</legend>
             <form method="post" id="seNourrir" action="/jeu/se_nourrir.html">
@@ -103,7 +103,7 @@
                 </div>
                 <noscript><input type="submit" value="Manger" /></noscript>
             </form>
-        </fieldset>
+        </fieldset>{{if .Monde.B.InRuin}}</div>{{end}}
     {{end}}
 
 {{/* [J]jouer.html:758-832. Objet équipé : l'image de l'objet remplace #icone-inventaire-* (guess, aucun objet équipé capturé). */}}

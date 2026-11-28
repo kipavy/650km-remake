@@ -357,7 +357,9 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
 - **Vérifié, inchangé** : fruits et légumes `spoil_per_day: 5` (déjà conforme au rétro) ; sieste du hamac : une fois par jour, +100 %
   d'énergie et +20 % de santé (déjà conforme). Le hamac se construit gratuitement depuis `campement.html` (comme le rétro), il n'est plus donné à l'installation.
 
-## Monde vivant (plan 4, socle)
+## Monde vivant (plan 4)
+
+### Socle
 
 - **Objets de quête** (`items.yaml`, catégorie `quete`, `source: wiki`) : tous les objets de `Objets de quête.wiki` sont extraits une
   fois pour toutes (lignes des tableaux à `<h3>` et sections qui sont un objet, comme « Gant vert »), sans `retro_id` ni recette. La
@@ -370,9 +372,7 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
   guérisseuse, Symbiose ; nom et sens `wiki`, maximum 30 comme les autres (`guess`). Aucun point d'aptitude ne s'y dépense ; elles
   n'apparaissent dans `aptitudes.html` qu'une fois acquises. Leurs bonus chiffrés sont ceux du plan 4c (`guess`).
 
-Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit que dans la sienne (règle du plan 4).
-
-## Plan 4a — événements et Pirogue de Haka
+### Événements et Pirogue de Haka (plan 4a)
 
 - **Catalogue des événements** (`events.yaml`, `source: wiki`) : 15 mini-événements du week-end et 18 micro-événements de
   `Mini-évènements.wiki`. Les effets sont transcrits à la main depuis le texte du wiki (`internal/extract/events.go`) ; l'extracteur
@@ -399,9 +399,9 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
   (le plan en comptait 23), quantité et prix en points d'aventure ; l'ancien prix noté par le wiki est gardé en `note`. Chaque offre
   est une action de la case `pirogue_de_haka`, `retro_id` 2000 à 2023 (`guess`), avec l'icône d'action du wiki ; les 7 offres sans
   icône d'action prennent celle de l'objet (`guess`). Libellé « Troquer N x Objet contre P points d'aventure » (`guess`).
-- **Offres de quête** (`retro_id` 2024 à 2026, `guess`) : avis de recherche à 10 points par niveau affiché (« Au voleur ! », niveau 0
-  → gratuit, `guess` sur le niveau compté), gant vert et parchemin tacheté de rouge à 100 points (« La chasse aux animaux
-  dangereux »). Elles ne sont proposées que pendant leur quête (`game.QuestAt`, plan 4b) : masquées tant que 4b n'est pas fusionné.
+- **Offres de quête** (`retro_id` 2024 à 2026, `guess`) : avis de recherche à 10 points par niveau affiché (« Au voleur ! »), et
+  **au moins 10 points** (`guess` : au « Niveau 0 » le calcul du wiki donnerait un avis gratuit), gant vert et parchemin tacheté de rouge à 100 points (« La chasse aux animaux
+  dangereux »). Elles ne sont proposées qu'à l'étape de leur quête qui demande l'objet (voir « Intégration »).
   Non repris : offres en boîtes d'asticots (Haka menu, Haka burger, soda, frites) et cageot de citrouilles (« N'est plus disponible »).
 - **Objets troqués** absents des autres fichiers (sac de plantes, savon de Marseille, loupe, boîte de thé) : définis dans `haka.yaml`
   (`items`, nom et icône `wiki`), sans usage modélisé (les effets de ces artefacts ne sont pas encore repris).
@@ -409,13 +409,11 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
   (Paris) par `game.WorldAt`, les mêmes sur toutes les îles et pour tous les joueurs ; une dérogation `haka_reroll` force un nouveau
   tirage. Le wiki dit seulement « en constante rotation ».
 - **Troc** : 0 % d'énergie (`haka.energy`, `guess`) ; refusé si les points manquent (état inchangé) ou si l'offre n'est pas proposée
-  cette semaine sur cette case (id forgé). Réponse AJAX `###RAWR###` de 3b : « Vous récupérez N unités de X », puis les points pris.
+  cette semaine sur cette case (id forgé). Réponse AJAX `###RAWR###` de 3b : « Vous récupérez N <objet>. », puis les points pris.
 
----
+### Ruines et quêtes (plan 4b)
 
-## Plan 4b — ruines et quêtes
-
-### Plans et salles des ruines (Task 4)
+#### Plans et salles des ruines (Task 4)
 
 - **Plans** (`wiki`) : les 5 plans (`internal/extract/ruins/<île>.txt`) sont relevés dans le dessin vectoriel des PDF du wiki (`Plan_des_ruines_*.pdf`, même dessin que les PNG, « coordonnées exactes du flux XML ») : cases, catégories, salles invariables et sorties G/C/D (position de la flèche sur le bord haut de la case). Contrôle croisé : tous les chemins des pages `Ruines de <Île>.wiki` mènent à la salle annoncée (`TestRuinPathsMatchWiki`), sauf ceux qu'Inaho marque « n'est plus valable ».
 - **Raccourcis** : les cases grises (Shaolan F1, F7, G6, G9, H5…) se traversent sans compter de déplacement : les chemins du wiki ne les comptent pas.
@@ -426,17 +424,20 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
 - **Temple des devs** (Namoha) : reporté, son plan (`Plan_du_temple_des_dévotions_complet.jpg`) n'a pas de coordonnées.
 - `retro_id` des actions de salle : `guess`, de 3000 à 3999, dans l'ordre de la page du wiki.
 
-### Moteur des ruines (Task 5)
+#### Moteur des ruines (Task 5)
 
 - **Ouverture** : chaque dimanche (`retro`, `ruins.weekday`), de 00:00 à 24:00 (`guess`), toutes les îles ensemble (`forum:67062`) ; les dérogations de l'admin ajoutent ou retirent des fenêtres.
 - **Entrée** : 60 % d'énergie (`ruins.entry_energy`, `guess` entre les sources : `forum:7114` et `forum:559` disent 60 %, le wiki 90 %, une FAQ 40 %) ; **à relever sur le rétro un dimanche** (le joueur autonome peut le faire). Action « Entrer dans les ruines » (`retro_id` 3998, `guess`) sur le terrain `ruine`.
 - **À l'intérieur** : déplacements et actions gratuits (`wiki`), sauf l'armoire aux lions (`ruins.lions_energy` = 15, `wiki`). Les flèches NO/N/NE (ids 36 à 38) valent gauche/centre/droite (`guess`). « Sortir des ruines » (`retro_id` 3999, `guess`) à tout moment.
 - **Tirage des salles** (`guess`) : pour chaque case de catégorie, une salle de la catégorie (et de l'île) tirée avec la graine `(île, session, case)` : le même tirage pour tous les joueurs pendant la session.
 - **Une action de salle par case et par partie** (`guess`, anti-farm : les actions sont gratuites). Les issues sont tirées au hasard, uniformément (`guess`).
-- **Interface** (Task 6) : en ruine, `jouer.html` remplace `#deplacement-fleche` par `#deplacement-fleche-ruine` (CSS et sprite gris du rétro, capturés) avec les seules flèches des sorties ouvertes sur a#d36/d37/d38 (`guess`), `#manger` par `#manger-ruine` (`nourrir.css`), et masque la mini-carte (« pas de cartes », `wiki`). La bannière est `BG_Ruine.jpg` (terrain `ruine`, `wiki`). Entrer ou sortir recharge la page (réponse AJAX `1`/`true`), le message passe par le flash (`guess`).
-- **Sortie forcée** : fermeture des ruines, nouvelle session ou coma → le joueur est remis sur la case `ruine` de son île (sa position n'en a jamais bougé), une seule fois, avec une ligne au journal ; le réveil du coma suit la règle habituelle.
+- **Interface** (Task 6) : en ruine, `jouer.html` remplace `#deplacement-fleche` par `#deplacement-fleche-ruine` (CSS et sprite gris du rétro, capturés) avec les seules flèches des sorties ouvertes sur a#d36/d37/d38 (`guess`), et masque la mini-carte (« pas de cartes », `wiki`). `ajax.js` (gardé à l'octet près) ne lie que `#deplacement-fleche a` : en ruine, la page charge `javascript/ruines.js`, petit script du remake (`guess`) qui lie `#deplacement-fleche-ruine a` après lui. `#deplacement-case` reste sous les flèches et `#manger` reste en place, avec `#manger-ruine` (`nourrir.css`) à l'intérieur : chaque id que remplit `ajax.js` existe dans les deux modes. La bannière est `BG_Ruine.jpg` (terrain `ruine`, `wiki`). Entrer, sortir et **se déplacer** rechargent la page (réponse AJAX `1`/`true`, flèches de la nouvelle case), le message passe par le flash (`guess`).
+- **Sortie forcée** : fermeture des ruines, nouvelle session ou coma → le joueur est remis sur la case `ruine` de son île (sa position n'en a jamais bougé), une seule fois, avec une ligne au journal ; le réveil du coma suit la règle habituelle. Une action envoyée pour une partie que la fermeture vient de clore (dimanche 23:50 → lundi 00:05) n'est pas jouée dehors : l'état avancé est enregistré et la page se recharge avec la raison. Une étape de quête en ruine qui mène au coma fait aussi sortir des ruines.
+- **Énergie** : l'entrée, les actions de salle et les étapes de quête en ruine passent par les multiplicateurs d'événements du plan 4a (`actionEnergy`).
+- **Pause et troc** : refusés pendant une partie en ruine (plan 3 social).
+- **Morceaux de la carte au trésor** : un déplacement en ruine est un déplacement, on peut aussi les y trouver (`guess`).
 
-### Quêtes (Task 7)
+#### Quêtes (Task 7)
 
 - **Modèle** : une quête est une suite d'étapes en données (`data/quests/<id>.yaml`), relues à la main dans la page du wiki de chaque quête (`internal/extract/quests/*.yaml`) ; l'extracteur vérifie la page, les objets, et donne les `retro_id` (`guess`, 4000 à 4999). L'action de l'étape courante apparaît sur sa case (ou son terrain, le campement, la case du trésor), comme dans l'original. Une étape ne se saute pas ; tout est vérifié avant d'être débité.
 - **Quêtes reprises** (`wiki`) : Mon rêve était trop beau (ouvre Namoha au dauphin ; `travel.namoha_open` reste une dérogation), Omelette, Préparer un café chaud, La carte au trésor, La chasse aux animaux dangereux, Juan Sebastian devient fou !, Au voleur !, Le chemin du pirate (chapitre 1), Le tombeau perdu (étapes condensées, 1 220 PA). Les quêtes temporaires sont hors périmètre.
@@ -444,18 +445,17 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
 - **Parchemin ensanglanté** : ramassé sur le terrain `ruine`, « et non à l'intérieur » (`wiki`).
 - **Carte au trésor** : le vieux parchemin pirate et les 4 morceaux (objets 280 à 283) se trouvent au hasard en se déplaçant (`wiki`), avec la chance `ruins.treasure_find_chance` (0,5 %, `guess`) ; la carte se fabrique (plan 3b) ; le coffre s'ouvre sur une case de l'île de départ tirée par joueur (`guess`).
 - **Juan Sebastian** : le miroir réfléchissant coûte 500 PA chez Haka (`wiki`), la perte est plafonnée au solde (`guess`) ; la lanterne éternelle ouvre la salle du dinosaure des ruines d'Inaho (`wiki`).
+- **Au voleur !** : l'avis de recherche est consommé par l'étape « traces » (`guess` : sinon un seul avis servirait à toutes les reprises de la quête) ; il faut le racheter chez Haka.
 - **Une quête s'ouvre** dès que le niveau et les quêtes préalables le permettent (`guess`) : elle est alors « en cours » à sa première étape (`QuestAt`, utilisé par les offres de quête de Haka, plan 4a). Une quête non unique recommence une fois finie.
 
----
+### Tickets, Nowel et Réveil des Anciens (plan 4c)
 
-## Plan 4c — tickets, Nowel, Réveil des Anciens
-
-### Tickets à gratter (`tickets.yaml`, écrit à la main)
+#### Tickets à gratter (`tickets.yaml`, écrit à la main)
 
 - **Page `extras.html`** (« Mini-jeux ») : les trois tickets du rétro (`[J]extras.html:269-332`, ids, classes et textes `retro`),
   gratuits, un par jeu et par jour, remis à zéro à minuit (heure de Paris, `forum:37205`). Le tir aux lapins, son tableau et le
   classement des joueurs ne sont pas repris (SWF non capturé, noms de vrais joueurs). La page reste ouverte pendant le coma, comme
-  dans la capture du rétro ; on peut y gratter.
+  dans la capture du rétro ; on peut y gratter. Pendant la pause, la page affiche la pause et le grattage est refusé, comme les actions.
 - **Lots** : thé 0, 1, 2 ou 3 sachets et stèle 0, 10, 50 ou 100 PA (`wiki`) ; coffre d'abondance : une ressource de base tirée au
   hasard, 10 à 50 unités (`guess`). **Probabilités `guess`** (réglables dans `tickets.yaml`) : stèle 50/35/12/3 %, thé 40/40/15/5 %,
   coffre gagnant 40 %.
@@ -463,7 +463,7 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
   refusé. La page de résultat d'origine n'est pas capturée : le message s'affiche en tête de `extras.html` (`guess`), et un ticket
   déjà gratté n'est plus un lien, avec « Parties Restantes » en rouge (`.caution`, règle de `style.css`).
 
-### Nowel (`islands/nowel.yaml`, `nowel.yaml`, générés)
+#### Nowel (`islands/nowel.yaml`, `nowel.yaml`, générés)
 
 - **Île** : grille transcrite de `Carte_nowel.jpg` (`internal/extract/grids/nowel.txt`) aux comptes du wiki (42 banquises, 20 plaines,
   14 collines, 3 montagnes enneigées, Arbre de Nowel E5, crique sauvage I9). La carte n'a pas de légende : les cases de bord
@@ -483,13 +483,15 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
   dans la liste du wiki (uniforme, `guess`). Les lots qui ne sont pas des objets extraits sont retirés (liste dans `extract-log.md`) :
   le cadeau vert ne donne donc que 150 sucres d'orge (paquetage du légionnaire et malle de rosiesite non modélisés).
 - **Grinch** : case selon l'heure (`wiki`) ; il faut une fronde à neige et 5 boules de neige (`wiki`), la chasse les dépense et coûte
-  5 % (`guess`), sans combat (75 000 points de vie) ; elle donne une tête de Grinch. La fronde à neige est donnée à l'arrivée si le
+  5 % (`guess`), sans combat (75 000 points de vie) ; elle donne une tête de Grinch. **Une chasse par jour** (`DailyDone["grinch"]`,
+  minuit à Paris, `guess` : sans limite, la tête de Grinch se farmerait). Une fronde qui s'équipe (objet à emplacement) doit être
+  équipée ; la fronde à neige des données est un objet de quête sans emplacement : la posséder suffit. La fronde à neige est donnée à l'arrivée si le
   joueur n'en a pas (`guess`, aucune source).
 - **Modérateurs** (B2, B7, E5, F8, G5, pseudos de l'équipe de 2008, `wiki`) : une boule de neige par modérateur (`guess`), le bonnet
-  de Nowel après les cinq, une seule fois. L'avancement est rangé dans `State.Quests["nowel_moderateurs"]` en attendant les quêtes
-  en données du plan 4b (Task 11).
+  de Nowel après les cinq, une seule fois. L'avancement est rangé dans `State.Quests["nowel_moderateurs"]` (code Go, pas une quête
+  en données : voir « Intégration »).
 
-### Réveil des Anciens (`ancients.yaml`, généré)
+#### Réveil des Anciens (`ancients.yaml`, généré)
 
 - **Journal des Anciens** : à partir du niveau 11, les objectifs de ressources, de PA et de chasse sont divisés par 2, arrondis au
   supérieur (`wiki`), pour un joueur qui possède le Journal. La réduction est appliquée à la lecture, jamais stockée : une seule fois.
@@ -511,3 +513,21 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
 - **Page `devotions.html`** et lien « Dévotions » dans `#main-menu-div` : balisage `guess` d'après les règles « DEVOTION » de
   `style.css` (`#imageAncien`, `#cadre<Ancien>`, `#dev<Ancien>`, `#detailBas`), aucune capture de la page.
 - `retro_id` des actions des Anciens : 5100-5124 (`guess`, plage 4c).
+
+### Intégration (plan 4, Task 11)
+
+- **Offres de quête de Haka** : proposées seulement quand l'étape en cours de la quête demande l'objet et que le joueur ne l'a
+  pas (`questWants`) : l'avis de recherche à l'étape « traces » d'« Au voleur ! », le gant vert et le parchemin tacheté de rouge à
+  l'étape « amanites » de « La chasse aux animaux dangereux ».
+- **Objets du plan 4a rebranchés**, sans redéfinition (`events.yaml`, `haka.yaml`) : les lots de l'Arbre de Nowel (savon de
+  Marseille, boîte de pansements, fil et aiguille, kit de couture, pierre d'affûtage, squelette d'animal) ; la loupe, perdue à
+  l'étape « Chercher un lieu caché dans le bateau » du « Tombeau perdu » (`wiki`) ; la boîte de thé du coffre de « La carte au
+  trésor » (`wiki`). Restent ignorés les lots qui ne sont des objets nulle part (bidon d'essence, hache, statue grecque…).
+- **Grinch et modérateurs** : gardés en Go (`nowel.go`), pas en quêtes de données. Le Grinch change de case selon l'heure et se
+  chasse une fois par jour ; les cinq modérateurs se touchent dans n'importe quel ordre. Les étapes des quêtes du plan 4b sont
+  une suite ordonnée à une case fixe : les y plier demanderait un modèle à part, pour deux actions.
+- **Butin d'événement sur les animaux de Nowel** : les animaux de Nowel sont des animaux du bestiaire, rencontrés sur les
+  terrains enneigés ; le butin d'un événement (`extra_loot`) s'y applique comme ailleurs. Aucun événement du catalogue ne les
+  vise.
+- **Points d'accroche vides du socle retirés** : routes de 4a et 4b, vue de 4c, actions `event_` et `ticket_` (aucune action de
+  case), section `tickets:` de la configuration (les lots sont dans `tickets.yaml`).

@@ -251,6 +251,15 @@ func (s *Store) CancelTrade(uid, id int64, now time.Time) error {
 // ExpireTrades moves the pending trades whose expiry has passed to expired and sends the proposer a refusal message
 // (forum:46409; nothing to a full box). It is called lazily by trocs.html and messagerie.html.
 func (s *Store) ExpireTrades(now time.Time) error {
+	// most page views have nothing to expire: no write transaction then
+	var one int
+	err := s.db.QueryRow(`SELECT 1 FROM trades WHERE state = ? AND expires_at <= ? LIMIT 1`, TradePending, now.Unix()).Scan(&one)
+	if errors.Is(err, sql.ErrNoRows) {
+		return nil
+	}
+	if err != nil {
+		return err
+	}
 	return s.immediate(func(ctx context.Context, c *sql.Conn) error {
 		rows, err := c.QueryContext(ctx, `SELECT id, from_uid, expires_at FROM trades WHERE state = ? AND expires_at <= ?`, TradePending, now.Unix())
 		if err != nil {

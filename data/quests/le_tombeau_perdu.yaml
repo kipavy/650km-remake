@@ -24,6 +24,8 @@ steps:
       name: Chercher un lieu caché dans le bateau
       retro_id: 4021
       retro_id_source: guess
+    consumes:
+      loupe: 1
     source: wiki
   - id: panneau_secret
     where:

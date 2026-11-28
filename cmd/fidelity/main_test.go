@@ -54,3 +54,18 @@ func TestFidelityPointsToLogs(t *testing.T) {
 		}
 	}
 }
+
+// The report covers the files of plan 4 (living world) and its config guesses, on the real data.
+func TestFidelityWorldFiles(t *testing.T) {
+	c, err := content.Load("../../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	out := Report(c, config.Default())
+	for _, want := range []string{"| events |", "| haka |", "| ruins |", "| quests |", "| tickets |", "| nowel |", "| ancients |",
+		"ruins.entry_energy", "haka.offers_per_week", "nowel.season", "events.weekend_chance"} {
+		if !strings.Contains(out, want) {
+			t.Errorf("report lacks %q", want)
+		}
+	}
+}

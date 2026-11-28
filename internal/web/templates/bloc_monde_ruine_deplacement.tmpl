@@ -1,8 +1,11 @@
 {{/* Plan 4b : flèches des ruines, en tête de #deplacement de jouer.tmpl, qui masque alors #deplacement-fleche.
      #deplacement-fleche-ruine et son sprite gris (fleches_deplacement_grises.gif) sont ceux du rétro (deplacement.css,
      sprites capturés le 28/11) ; les sorties gauche, centre et droite posées sur a#d36 (NO), a#d37 (N) et a#d38 (NE) :
-     guess. Une sortie absente (ou fermée) n'a pas de lien. */}}{{define "bloc_monde_ruine_deplacement"}}{{with .Monde.B}}{{if .InRuin}}
+     guess. Une sortie absente (ou fermée) n'a pas de lien. Les flèches sont liées par ruines.js (script du remake, chargé
+     après ajax.js, qui ne lie que #deplacement-fleche a). #deplacement-case est gardé sous les flèches (guess) : ajax.js
+     le remplit après chaque action de salle. */}}{{define "bloc_monde_ruine_deplacement"}}{{with .Monde.B}}{{if .InRuin}}
             <div id="deplacement-fleche-ruine">
                 {{range .Arrows}}{{if .Active}}<a id="d{{.ID}}" href="#" title="{{.Name}}"><i>{{.Name}}</i></a>
                 {{end}}{{end}}
+                <div id="deplacement-case">{{template "bloc_case" $}}</div>
             </div>{{end}}{{end}}{{end}}

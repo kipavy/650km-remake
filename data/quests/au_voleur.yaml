@@ -12,7 +12,7 @@ steps:
       image: Suivre_les_traces_de_pas.gif
       retro_id: 4000
       retro_id_source: guess
-    needs:
+    consumes:
       avis_de_recherche: 1
     energy: 10
     text: 'Vous suivez les traces de pas et entrez dans les ruines. Vous voyez un homme armé d''un sabre qui tient un gros molosse au bout d''une corde : « Halte ! Qui t''es toi ? T''as rien à faire ici ! »'

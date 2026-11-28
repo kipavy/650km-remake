@@ -1,5 +1,5 @@
 # Relu à la main dans « Le tombeau perdu.wiki » (après « Le chemin du pirate »), étapes condensées : la loupe (objet du
-# plan 4a) n'est pas exigée tant qu'elle n'est pas dans le contenu ; la grotte humide (barrage, torche, corniche, ours
+# plan 4a, troquée chez Haka) est perdue en cherchant le lieu caché (wiki) ; la grotte humide (barrage, torche, corniche, ours
 # polaire, flux de lave...) est réduite au barrage et au mal de tête ; la dernière étape donne les 1 220 points
 # d'aventure de la quête (Points d'aventure.wiki).
 id: le_tombeau_perdu
@@ -17,6 +17,7 @@ steps:
   - id: lieu_cache
     where: {island: namoha, cell: A9}
     action: {name: Chercher un lieu caché dans le bateau}
+    consumes: {loupe: 1}
     source: wiki
   - id: panneau_secret
     where: {island: namoha, cell: A9}

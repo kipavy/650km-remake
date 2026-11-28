@@ -119,6 +119,20 @@ func TestTicketUnknownGameHTTP(t *testing.T) {
 	}
 }
 
+// During a pause, extras.html shows the pause page and a ticket is refused.
+func TestExtrasDuringPause(t *testing.T) {
+	e := ticketsEnv(t)
+	c := e.player(t)
+	e.setState(t, func(s *game.State) { s.PausedAt, s.PausedUntil = e.clock, e.clock.Add(72*time.Hour) })
+	if body := e.get(t, c, "/jeu/extras.html"); !strings.Contains(body, `value="Reprendre le jeu"`) || strings.Contains(body, "Parties Restantes") {
+		t.Error("extras.html shown during a pause")
+	}
+	e.scratch(t, c, "grattageAventure", sameOrigin)
+	if s := e.state(t); s.AP != 0 || len(s.DailyDone) != 0 {
+		t.Errorf("ticket scratched during a pause: AP %d, %v", s.AP, s.DailyDone)
+	}
+}
+
 // The extras page and its tickets stay reachable in a coma, as in the retro capture.
 func TestExtrasInComa(t *testing.T) {
 	e := ticketsEnv(t)

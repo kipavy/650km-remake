@@ -28,6 +28,7 @@ steps:
     consumes:
       carte_au_tresor: 1
     gives:
+      boite_de_the: 1
       boomerang_en_ivoire: 1
       ciseaux_de_couturier_plaques_or: 1
     text: Vous déterrez le coffre du trésor de Rackham !

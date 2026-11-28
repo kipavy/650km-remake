@@ -10,7 +10,12 @@ Remake fidèle de **650km : perdu dans l'océan** (Omegames, 2006-2019), jeu de 
 - **Serveur léger** : un binaire Go sans dépendances + un fichier SQLite. Le temps de jeu est calculé à la demande (jauges, énergie, coma, péremption), en temps réel comme l'original.
 - **Contenu en données** : îles, terrains, objets, recettes, niveaux… dans `data/*.yaml`, extraits du wiki. Chaque valeur indique sa source (`retro`, `wiki`, `forum` ou `guess`) ; les estimations sont listées dans `docs/fidelity.md`.
 
-**État** : boucle de base jouable (inscription sur invitation, îles de la V2, ramassage, survie, campement, fabrication, niveaux 1-8, aptitudes, admin). À venir : capture du rétro, chasse et maladies, social, ruines, quêtes et événements.
+**État** (plan 4 intégré) :
+
+- **Jouable** : inscription sur invitation, îles de la V2, ramassage, survie, campement, fabrication, niveaux, aptitudes ; chasse, pièges, pêche et maladies ; boutique à monnaie fictive ; social (messagerie, amis, survivants, trocs, profil, options, pause) ; pages recalées sur la capture du rétro de novembre 2026.
+- **Monde vivant** (plan 4), sans état propre (calculé à la demande depuis la date, une graine fixe et les dérogations de l'admin) : mini-événements et micro-événements, Pirogue de Haka et points d'aventure, ruines du dimanche et leurs labyrinthes, quêtes permanentes, tickets à gratter et stèle des aventuriers, île de Nowel (Grinch, Arbre de Nowel), Réveil des Anciens et Journal des Anciens.
+- **À venir** : écrans d'admin du monde (plan 5 : événements, ruines, Haka, Nowel), quêtes temporaires des événements datés, temple des devs de Namoha.
+- **Hors périmètre** : tir aux lapins et son classement, ruines du mercredi de l'île partenaire, météo.
 
 ## Démarrer
 

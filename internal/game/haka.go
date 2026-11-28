@@ -54,9 +54,10 @@ func hakaStock(c *content.Content, cfg config.Config, seed int64) []string {
 }
 
 // hakaPrice is the price of o for the player: Price plus PricePerLevel per shown level (« Niveau 0 » is level 1:
-// « 10 fois votre niveau dans le jeu », Au voleur !.wiki).
+// « 10 fois votre niveau dans le jeu », Au voleur !.wiki), counting at least one level (guess: the avis de recherche
+// costs at least 10 PA, never 0 at « Niveau 0 »).
 func hakaPrice(s *State, o content.HakaOffer) int {
-	return o.Price + o.PricePerLevel*max(s.Level-1, 0)
+	return o.Price + o.PricePerLevel*max(s.Level-1, 1)
 }
 
 // hakaName is the label of an offer: « Troquer 2 x Ficelle contre 20 points d'aventure » (guess, no capture).
@@ -64,8 +65,8 @@ func hakaName(c *content.Content, o content.HakaOffer, price int) string {
 	return fmt.Sprintf("Troquer %d x %s contre %d points d'aventure", o.Qty, Name(c, o.Item), price)
 }
 
-// hakaOffers are the offers the player can see now: the stock of the week, then the quest offers of the quests under
-// way (QuestAt, plan 4b).
+// hakaOffers are the offers the player can see now: the stock of the week, then the quest offers of the quests whose
+// current step asks for the item (questWants, plan 4b).
 func hakaOffers(s *State, c *content.Content, cfg config.Config, now time.Time) []content.HakaOffer {
 	if len(c.Haka.Offers) == 0 {
 		return nil
@@ -83,7 +84,7 @@ func hakaOffers(s *State, c *content.Content, cfg config.Config, now time.Time) 
 		if o.Quest == "" {
 			continue
 		}
-		if _, ok := QuestAt(s, o.Quest); ok {
+		if questWants(s, c, o.Quest, o.Item) {
 			out = append(out, o)
 		}
 	}
@@ -128,7 +129,7 @@ func doHaka(s *State, c *content.Content, cfg config.Config, r RNG, act content.
 	}
 	s.Inventory[o.Item] += o.Qty
 	res.Found = map[string]int{o.Item: o.Qty}
-	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", o.Qty, Name(c, o.Item)),
+	res.Messages = append(res.Messages, fmt.Sprintf("Vous récupérez %d %s.", o.Qty, Name(c, o.Item)),
 		fmt.Sprintf("Haka vous prend %d points d'aventure.", price))
 	return nil
 }

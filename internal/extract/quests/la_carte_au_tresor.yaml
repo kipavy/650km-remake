@@ -1,7 +1,7 @@
 # Relu à la main dans « La carte au trésor.wiki » : le vieux parchemin et les 4 morceaux « se retrouvent au hasard en
 # se déplaçant » (chance : quests.find_chance, guess), la carte se fabrique (recette du plan 3b), puis on ouvre le coffre
-# « à l'endroit indiqué par la carte » : une case tirée par joueur sur son île de départ (guess). La boîte de thé du
-# coffre n'est pas un objet de ce plan (non donnée).
+# « à l'endroit indiqué par la carte » : une case tirée par joueur sur son île de départ (guess). Le coffre donne aussi la
+# boîte de thé (objet du plan 4a, défini dans haka.yaml).
 id: la_carte_au_tresor
 name: La carte au trésor
 page: La carte au trésor
@@ -16,6 +16,6 @@ steps:
     where: {treasure: true}
     action: {name: Ouvrir le coffre du trésor, image: Chassetresor-petit.gif}
     consumes: {carte_au_tresor: 1}
-    gives: {boomerang_en_ivoire: 1, ciseaux_de_couturier_plaques_or: 1}
+    gives: {boite_de_the: 1, boomerang_en_ivoire: 1, ciseaux_de_couturier_plaques_or: 1}
     text: "Vous déterrez le coffre du trésor de Rackham !"
     source: wiki

@@ -10,7 +10,7 @@ import (
 	"km650/internal/content"
 )
 
-// travelMini adds a crique (B2) to the test island and copies it as mokona, namoha, nowel and inconnue
+// travelMini adds a crique (B2) to the test island and copies it as mokona, namoha, nowel (the island of Nowel) and inconnue
 // with their crique at C3; the player stands on the test island's crique with 200 poissons.
 func travelMini(t *testing.T) (*content.Content, State) {
 	t.Helper()
@@ -23,6 +23,7 @@ func travelMini(t *testing.T) (*content.Content, State) {
 		is.Special = map[string]string{"C3": CriqueTerrain}
 		c.Islands[id] = is
 	}
+	c.Nowel.Island = "nowel" // the island of Nowel is read from the data (nowel.yaml)
 	home.Special = map[string]string{"B2": CriqueTerrain, "D4": "lagon"}
 	c.Islands["test"] = home
 	s := newBeach(c)

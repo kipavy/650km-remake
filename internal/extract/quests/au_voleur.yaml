@@ -1,5 +1,7 @@
-# Relu à la main dans « Au voleur !.wiki ». L'avis de recherche s'achète chez Haka (plan 4a : niveau × 10 PA ; QuestAt
-# rend l'étape « traces » tant qu'il manque). Les salles du repaire (salle de garde, cuisine, salle du chef) sont jouées
+# Relu à la main dans « Au voleur !.wiki ». L'avis de recherche s'achète chez Haka (plan 4a : niveau × 10 PA, au moins
+# 10 ; offert tant que l'étape « traces » le demande) et il est consommé par cette étape (guess : sinon un seul avis
+# servirait à toutes les reprises de la quête).
+# Les salles du repaire (salle de garde, cuisine, salle du chef) sont jouées
 # sur la case ruine de Melanah (G8) plutôt que dans un labyrinthe, et le combat contre le molosse (absent du bestiaire)
 # donne la canine pointue (guess). Les récompenses « Bidouilles de cuisine », « Artefact » et « éléments de vêtement »
 # au hasard ne sont pas modélisées ; restent les quantités fixes du wiki (barils de vin, PA, silex).
@@ -13,7 +15,7 @@ steps:
   - id: traces
     where: {island: melanah, cell: G8}
     action: {name: Suivre les traces de pas, image: Suivre les traces de pas.gif}
-    needs: {avis_de_recherche: 1}
+    consumes: {avis_de_recherche: 1}
     energy: 10
     text: "Vous suivez les traces de pas et entrez dans les ruines. Vous voyez un homme armé d'un sabre qui tient un gros molosse au bout d'une corde : « Halte ! Qui t'es toi ? T'as rien à faire ici ! »"
     source: wiki

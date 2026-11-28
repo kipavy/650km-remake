@@ -77,6 +77,77 @@ func files(c *content.Content) []file {
 		es = append(es, entry{id, v.Source})
 	}
 	add("diseases", es)
+	return append(fs, worldFiles(c)...)
+}
+
+// worldFiles are the files of plan 4 (living world): events, haka, ruins/*, quests/*, tickets, nowel, ancients. A
+// file absent from the data directory has no row.
+func worldFiles(c *content.Content) []file {
+	var fs []file
+	add := func(name string, es []entry) {
+		if len(es) == 0 {
+			return
+		}
+		sort.Slice(es, func(i, j int) bool { return es[i].id < es[j].id })
+		fs = append(fs, file{name, es})
+	}
+	var es []entry
+	for _, v := range c.Events.Events {
+		es = append(es, entry{v.ID, v.Source})
+	}
+	add("events", es)
+	es = nil
+	for _, v := range c.Haka.Offers {
+		es = append(es, entry{v.ID, v.Source})
+	}
+	add("haka", es)
+	es = nil
+	for id, v := range c.Ruins.Plans {
+		es = append(es, entry{"plan " + id, v.Source})
+	}
+	for _, v := range c.Ruins.Categories {
+		es = append(es, entry{"catégorie " + v.ID, v.Source})
+	}
+	for id, v := range c.Ruins.Rooms {
+		es = append(es, entry{"salle " + id, v.Source})
+	}
+	for id, v := range c.Ruins.Actions {
+		es = append(es, entry{"action " + id, v.Source})
+	}
+	add("ruins", es)
+	es = nil
+	for _, q := range c.Quests.List {
+		es = append(es, entry{q.ID, q.Source})
+		for _, st := range q.Steps {
+			es = append(es, entry{q.ID + " / " + st.ID, st.Source})
+		}
+	}
+	add("quests", es)
+	es = nil
+	for _, g := range c.Tickets.Games {
+		es = append(es, entry{g.ID, g.Source})
+		for i, p := range g.Prizes {
+			es = append(es, entry{fmt.Sprintf("%s / lot %d", g.ID, i+1), p.Source})
+		}
+	}
+	add("tickets", es)
+	es = nil
+	if n := c.Nowel; n.Island != "" {
+		es = append(es, entry{"nowel", n.Source}, entry{"grinch", n.Grinch.Source}, entry{"moderators", n.Moderators.Source})
+		for _, g := range n.Gifts {
+			es = append(es, entry{g.Action.ID, g.Source})
+		}
+		for _, a := range n.Actions() {
+			es = append(es, entry{"action " + a.ID, a.Source})
+		}
+	}
+	add("nowel", es)
+	es = nil
+	for _, a := range c.Ancients.List {
+		es = append(es, entry{a.ID, a.Source}, entry{a.ID + " / alliés et ennemis", a.RelationsSource},
+			entry{a.ID + " / offrande", a.OfferingSource})
+	}
+	add("ancients", es)
 	return fs
 }
 
@@ -147,6 +218,21 @@ func Report(c *content.Content, cfg config.Config) string {
 		{"vieille épave : renommage rechercher_du_tissu", "deviné"},
 		{"ceuillir_des_fruits : minimum 1 (observé 4)", fmt.Sprintf("%d à %d", c.Actions["ceuillir_des_fruits"].Min, c.Actions["ceuillir_des_fruits"].Max)},
 		{"decay.faim / soif / hygiene (alignement heure / demi-heure)", fmt.Sprintf("%d / %d / %d", cfg.Decay[content.Faim], cfg.Decay[content.Soif], cfg.Decay[content.Hygiene])},
+		// plan 4 (living world): the guess rows of « Sources des valeurs »
+		{"world.seed (tirages du monde)", fmt.Sprint(cfg.World.Seed)},
+		{"events.weekend_chance / micro_per_day (calendrier)", fmt.Sprintf("%v / %d", cfg.World.Events.WeekendChance, cfg.World.Events.MicroPerDay)},
+		{"haka.offers_per_week (rotation du lundi 4:00)", fmt.Sprint(cfg.World.Haka.OffersPerWeek)},
+		{"haka.energy (troc)", fmt.Sprint(cfg.World.Haka.Energy)},
+		{"avis de recherche : minimum (niveau × 10 PA)", "10 PA"},
+		{"ruins.entry_energy (forum 60, wiki 90, FAQ 40 : à relever)", fmt.Sprint(cfg.World.Ruins.EntryEnergy)},
+		{"ruins : horaires du dimanche", "00:00 à 24:00"},
+		{"ruins : probabilités des issues, tirage des salles par session", "uniformes, graine (île, session, case)"},
+		{"ruins : une action de salle par case et par partie", "oui"},
+		{"ruins.treasure_find_chance", fmt.Sprint(cfg.World.Ruins.TreasureFindChance)},
+		{"tickets : probabilités (tickets.yaml)", "stèle 50/35/12/3 %, thé 40/40/15/5 %, coffre 40 %"},
+		{"nowel.season", fmt.Sprintf("%02d/%02d au %02d/%02d", cfg.World.Nowel.From.Day, cfg.World.Nowel.From.Month, cfg.World.Nowel.Until.Day, cfg.World.Nowel.Until.Month)},
+		{"nowel : chasse au Grinch", "une par jour"},
+		{"ancients.offering_share / bonus_per_point", fmt.Sprintf("%v / %v", cfg.World.Ancients.OfferingShare, cfg.World.Ancients.BonusPerPoint)},
 	}
 	for _, r := range rows {
 		fmt.Fprintf(&b, "| %s | %s |\n", r[0], r[1])

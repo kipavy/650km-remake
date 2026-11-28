@@ -110,7 +110,6 @@ type rawConfig struct {
 	Events   rawEvents   `yaml:"events"`
 	Haka     rawHaka     `yaml:"haka"`
 	Ruins    rawRuins    `yaml:"ruins"`
-	Tickets  rawTickets  `yaml:"tickets"`
 	Nowel    rawNowel    `yaml:"nowel"`
 	Ancients rawAncients `yaml:"ancients"`
 }

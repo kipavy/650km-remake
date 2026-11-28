@@ -7,15 +7,7 @@ import (
 
 // Plan 4c (tickets, Nowel, Réveil des Anciens) owns this file.
 
-// TicketsConfig holds the scratch tickets (tickets: section of config.yaml). Their prizes and weights live in
-// data/tickets.yaml, written by hand.
-type TicketsConfig struct{}
-
-func DefaultTickets() TicketsConfig { return TicketsConfig{} }
-
-type rawTickets struct{}
-
-func applyTickets(dst *TicketsConfig, r rawTickets, bad func(format string, args ...any)) {}
+// The scratch tickets have no config section: their prizes and weights live in data/tickets.yaml, written by hand.
 
 // MonthDay is a day of the year, "12-15".
 type MonthDay struct {

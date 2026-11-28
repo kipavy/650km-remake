@@ -151,22 +151,31 @@ func ruinDo(s *State, c *content.Content, cfg config.Config, r RNG, in Input, no
 	case ActionEat:
 		return false, nil
 	case "se_deplacer":
-		return true, moveInRuin(s, c, cfg, in.Dir, res)
+		return true, moveInRuin(s, c, cfg, in.Dir, now, res)
 	case ActionRuinExit:
 		leaveRuin(s, res, "Vous sortez des ruines.")
 		return true, nil
 	}
 	for _, a := range ruinRoomActions(s, c, cfg) {
 		if a.ID == in.Action {
+			a.Energy = actionEnergy(s, c, cfg, a, now) // events (4a)
 			return true, doRuinRoom(s, c, cfg, r, a, now, res)
 		}
 	}
 	for _, a := range questActions(s, c, cfg, now) {
 		if a.ID == in.Action {
+			a.Energy = actionEnergy(s, c, cfg, a, now) // events (4a)
 			if s.Vitals[content.Energie] < a.Energy {
 				return true, refuse("Vous n'avez pas assez d'énergie.")
 			}
-			return true, doQuest(s, c, cfg, r, a, in, now, res)
+			if err := doQuest(s, c, cfg, r, a, in, now, res); err != nil {
+				return true, err
+			}
+			if s.InComa { // a quest step can make the player fall: the coma takes him out of the ruins
+				s.Ruin = nil
+				res.Reload = true
+			}
+			return true, nil
 		}
 	}
 	if _, ok := c.Ruins.Actions[in.Action]; ok {
@@ -221,7 +230,7 @@ func enterRuin(s *State, c *content.Content, cfg config.Config, now time.Time, r
 	if !w.RuinsOpen {
 		return refuse("Les ruines sont fermées.")
 	}
-	cost := cfg.World.Ruins.EntryEnergy
+	cost := actionEnergy(s, c, cfg, ruinEnterAction(cfg), now) // events (4a)
 	if s.Vitals[content.Energie] < cost {
 		return refuse("Vous n'avez pas assez d'énergie.")
 	}
@@ -243,7 +252,9 @@ func leaveRuin(s *State, res *Result, msg string) {
 	}
 }
 
-func moveInRuin(s *State, c *content.Content, cfg config.Config, dir string, res *Result) error {
+// moveInRuin follows exit dir. The page reloads (res.Reload) so that the arrows of #deplacement-fleche-ruine are those
+// of the new cell. A move in a ruin is a move: the pieces of the treasure map can be found there too (questOnMove).
+func moveInRuin(s *State, c *content.Content, cfg config.Config, dir string, now time.Time, res *Result) error {
 	exit, ok := RuinDirs[dir]
 	if !ok {
 		return refuse("Direction invalide.")
@@ -267,6 +278,8 @@ func moveInRuin(s *State, c *content.Content, cfg config.Config, dir string, res
 	}
 	run.Cell = next
 	res.Messages = append(res.Messages, "Vous avancez dans les ruines.")
+	res.Reload = true
+	questOnMove(s, c, cfg, now, res)
 	return nil
 }
 

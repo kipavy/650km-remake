@@ -43,6 +43,10 @@ func Pause(s *State, c *content.Content, cfg config.Config, now time.Time) error
 		return refuse("Votre compte est déjà en pause.")
 	case w.InComa:
 		return refuse("Vous êtes dans le coma.")
+	case w.Ruin != nil:
+		return refuse("Vous ne pouvez pas vous mettre en pause dans les ruines.") // guess
+	case w.NowelFrom != nil:
+		return refuse("Vous ne pouvez pas vous mettre en pause sur Nowel.") // guess
 	}
 	w.Pos = w.Start
 	if w.Camp != nil {
@@ -50,11 +54,13 @@ func Pause(s *State, c *content.Content, cfg config.Config, now time.Time) error
 	}
 	visit(&w, w.Pos)
 	w.PausedUntil = now.Add(PauseDuration).UTC()
+	w.PausedAt = now.UTC()
 	*s = w
 	return nil
 }
 
-// Unpause ends the pause, not before PausedUntil. The clocks start again from now: nothing of the pause is caught up.
+// Unpause ends the pause, not before PausedUntil. The clocks start again from now: nothing of the pause is caught up,
+// and the timers (disease, buffs, traps) are pushed back by the real length of the pause, as if it had not happened.
 func Unpause(s *State, cfg config.Config, now time.Time) error {
 	if !Paused(s) {
 		return refuse("Votre compte n'est pas en pause.")
@@ -63,6 +69,20 @@ func Unpause(s *State, cfg config.Config, now time.Time) error {
 		return refuse("Vous pourrez reprendre le jeu le %s.", s.PausedUntil.In(location(cfg)).Format("02/01/2006 à 15:04"))
 	}
 	advancePaused(s, cfg, now)
-	s.PausedUntil = time.Time{}
+	if !s.PausedAt.IsZero() && now.After(s.PausedAt) {
+		d := now.Sub(s.PausedAt)
+		if s.Disease != nil {
+			s.Disease.Until = s.Disease.Until.Add(d)
+		}
+		for i := range s.Buffs {
+			s.Buffs[i].Until = s.Buffs[i].Until.Add(d)
+		}
+		for i := range s.Traps {
+			if !s.Traps[i].NextAt.IsZero() {
+				s.Traps[i].NextAt = s.Traps[i].NextAt.Add(d)
+			}
+		}
+	}
+	s.PausedUntil, s.PausedAt = time.Time{}, time.Time{}
 	return nil
 }

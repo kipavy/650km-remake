@@ -18,7 +18,8 @@ import (
 //go:embed ruins/*.txt
 var ruinFiles embed.FS
 
-// RuinIslands are the islands whose ruins have a plan (the Wednesday ruins of Nemo Point Island are not taken).
+// RuinIslands are the islands whose ruins have a plan: the five islands of the game (the Wednesday ruins of the
+// partner island are out of scope).
 var RuinIslands = []string{"shaolan", "inaho", "mokona", "karaho", "melanah"}
 
 // ruinCategories are the 7 room categories of Ruines.wiki, in difficulty order.

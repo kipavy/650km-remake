@@ -17,7 +17,6 @@ const (
 	FishResource = "poisson"
 
 	namohaIsland = "namoha"
-	nowelIsland  = "nowel" // event island, reached by its own flight, never by dolphin (wiki:Nowel)
 )
 
 // dolphinAction is listed on a crique; Kind is "" like the coma exit since it is not a data action.
@@ -51,17 +50,18 @@ func criquePos(c *content.Content, island string) (Pos, bool) {
 // its own flight (plan 4c).
 func onCrique(s *State, c *content.Content) bool {
 	id, ok := c.CellTerrain(s.Pos.Island, s.Pos.Row, s.Pos.Col)
-	return ok && id == CriqueTerrain && s.Pos.Island != nowelIsland
+	return ok && id == CriqueTerrain && !onNowel(s, c)
 }
 
-// islandLocked: Namoha waits for its quest (travel.namoha_open), Nowel is never reached by dolphin.
-func islandLocked(cfg config.Config, island string) bool {
-	return island == nowelIsland || (island == namohaIsland && !cfg.Travel.NamohaOpen)
+// islandLocked: Namoha waits for its quest (travel.namoha_open), Nowel (c.Nowel.Island) is never reached by dolphin
+// (wiki:Nowel).
+func islandLocked(c *content.Content, cfg config.Config, island string) bool {
+	return (c.Nowel.Island != "" && island == c.Nowel.Island) || (island == namohaIsland && !cfg.Travel.NamohaOpen)
 }
 
 // canReach reports whether the dolphin may take the player from its island to island.
 func canReach(s *State, c *content.Content, cfg config.Config, island string) bool {
-	if island == s.Pos.Island || (islandLocked(cfg, island) && !(island == namohaIsland && questUnlocked(s, c, "namoha"))) { // 4b: the quest opens Namoha
+	if island == s.Pos.Island || (islandLocked(c, cfg, island) && !(island == namohaIsland && questUnlocked(s, c, "namoha"))) { // 4b: the quest opens Namoha
 		return false
 	}
 	if !slices.Contains(s.Islands, island) && !slices.Contains(cfg.Travel.KnownIslands, island) {

@@ -197,6 +197,11 @@ func nowelData(page string, b *Bundle, log *Log) (content.Nowel, error) {
 	for _, r := range b.Resources {
 		have[r.ID] = true
 	}
+	for _, name := range sortedKeys(b.Files) { // items of plan 4a (events.yaml, haka.yaml): savon, kit de couture...
+		for _, it := range worldFileItems(b.Files[name]) {
+			have[it.ID] = true
+		}
+	}
 	act := func(id, name, image, kind string, retro, energy int, src string) content.Action {
 		return content.Action{ID: id, Name: name, RetroID: retro, RetroIDSource: "guess", Image: image, Kind: kind, Energy: energy, Source: src}
 	}

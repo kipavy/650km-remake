@@ -178,8 +178,13 @@ func (s *server) ecrireMessage(w http.ResponseWriter, r *http.Request) {
 }
 
 func (s *server) renderEcrire(w http.ResponseWriter, uid, to int64, d ecrireData) {
-	if to != 0 && to != uid {
-		if login, err := s.st.Login(to); err == nil {
+	if to != 0 && to != uid { // only a friend: ?a= must not reveal the login of any account
+		friend, err := s.st.AreFriends(uid, to)
+		if err != nil {
+			s.serverError(w, err)
+			return
+		}
+		if login, err := s.st.Login(to); err == nil && friend {
 			d.To = &recipient{to, login}
 		}
 	}

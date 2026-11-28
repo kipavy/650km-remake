@@ -242,8 +242,16 @@ func (s *server) listeNoirePost(w http.ResponseWriter, r *http.Request) {
 	}
 	uid, _ := currentUser(r)
 	who := parseID(f["ami"])
-	login, _ := s.st.Login(who)
-	err := s.st.AddBlacklist(uid, who, s.now())
+	name := "Ce survivant" // the login only of a friend: the form must not reveal the login of any account
+	friend, err := s.st.AreFriends(uid, who)
+	if err != nil {
+		s.serverError(w, err)
+		return
+	}
+	if login, err := s.st.Login(who); err == nil && friend {
+		name = login
+	}
+	err = s.st.AddBlacklist(uid, who, s.now())
 	if msg, ok := socialError(err); ok {
 		back(w, r, blacklistPage, true, msg)
 		return
@@ -252,7 +260,7 @@ func (s *server) listeNoirePost(w http.ResponseWriter, r *http.Request) {
 		s.serverError(w, err)
 		return
 	}
-	back(w, r, blacklistPage, false, login+" a été ajouté à votre liste noire.")
+	back(w, r, blacklistPage, false, name+" a été ajouté à votre liste noire.")
 }
 
 // supprimerListeNoire is GET /jeu/supprimer_liste_noire.html?ami=, the link of SupprimerListeNoire()
