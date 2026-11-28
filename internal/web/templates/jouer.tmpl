@@ -5,7 +5,8 @@
   de passage de niveau). Ce qui n'est pas dans une capture est marqué « guess ».
   Les liens d'action a#<id> href="#" et les flèches a#d36..d43 sont ceux de ajax.js, qui appelle GET /jeu/action.html?id=
   (route GET de internal/web/ajax.go). Les blocs que ajax.js remplace sont dans blocs_jeu.tmpl, communs à la page et aux
-  réponses AJAX. Les actions à choix (dauphin, pose de piège) ne passent pas par un a#id : petit formulaire POST dédié (guess).
+  réponses AJAX. Les actions à choix (dauphin, pose de piège) ne passent pas par un a#id : petit formulaire POST dédié (guess), dans
+  #actions-objet (bloc_actions_obj).
 */}}{{define "content"}}
 <div id="jouer-top">
     <div id="deplacer-stats-maladie">
@@ -55,7 +56,6 @@
             <legend>Actions disponibles</legend>
             <div id="actions-environnement">{{template "bloc_actions_env" .}}</div>
             <div id="actions-objet">{{template "bloc_actions_obj" .}}</div>
-            {{/* guess : pièges posés sur la case, absents de la capture */}}{{range .Traps}}<p class="piege-pose" style="clear:both">{{.}}</p>{{end}}
         </fieldset>
     </div>
     {{/* [J]jouer.html:852-866 ; texte du résultat : 12-08-20-*-apres (#resultat-texte). Erreurs, combat et journal : guess. */}}
@@ -70,14 +70,4 @@
     {{/* [J]jouer.html:914-969 ; jeton CSRF et bouton « Manger » dans <noscript> : guess. Les 4 champs sont toujours là. */}}
     <div id="manger">{{template "bloc_manger" .}}</div>
 </div>
-
-{{/* guess : les actions à choix. ajax.js n'envoie que l'id : l'île du dauphin et le piège à poser se choisissent ici, par un
-     petit formulaire POST (jeton CSRF) vers /jeu/action_choix.html. Le rétro n'a aucune capture de ces choix. */}}
-{{if .Choices}}<div id="actions-choix" style="clear:both;padding-top:10px">
-    <fieldset>
-        <legend>Actions à choix</legend>
-        {{range .Choices}}<form action="/jeu/action_choix.html" method="post" style="display:inline"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="action" value="{{.ID}}" />{{with .Islands}}<select name="ile" title="Île de destination">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}{{with .Items}}<select name="objet" title="Piège à poser">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}<button type="submit">{{.Name}}</button></form>
-        {{end}}
-    </fieldset>
-</div>{{end}}
 {{end}}

@@ -4,6 +4,7 @@ import (
 	"bytes"
 	"errors"
 	"fmt"
+	"html/template"
 	"net/http"
 	"strconv"
 	"strings"
@@ -29,14 +30,11 @@ var moveDirByID = func() map[int]string {
 }()
 
 // crossSite refuses the requests a cross-site page could trigger: a GET that changes the state is exposed to CSRF
-// (an <img src> would do), so the browser's Sec-Fetch-Site must say same-origin. A request without the header is
-// accepted: browsers older than 2020 do not send it, and neither do the tests nor curl; the session cookie being
-// SameSite=Strict keeps those from carrying the session of a cross-site request anyway. "none" (typed URL, bookmark)
-// and "same-site" (a sibling subdomain) are refused: the page itself only ever fetches from its own origin.
-func crossSite(r *http.Request) bool {
-	v := r.Header.Get("Sec-Fetch-Site")
-	return v != "" && v != "same-origin"
-}
+// (an <img src> would do), so the browser's Sec-Fetch-Site must say same-origin (Review Focus 1 of the plan). A request
+// without the header is refused too: every current browser sends it, and the session cookie is SameSite=Strict as a
+// second guard. "none" (typed URL, bookmark) and "same-site" (a sibling subdomain) are refused as well: the page itself
+// only ever fetches from its own origin.
+func crossSite(r *http.Request) bool { return r.Header.Get("Sec-Fetch-Site") != "same-origin" }
 
 // resolveAction turns a retro id into a game input. msg is the error shown in #resultat when it cannot.
 func (s *server) resolveAction(raw string) (in game.Input, msg string) {
@@ -126,6 +124,8 @@ func (s *server) ajaxAction(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	d := s.jeuData(r, &st)
+	// guess: the retro answers 11 (then combat.html) when an animal is met; the remake settles the fight in the same
+	// request and shows the fight sheet in #resultat (block 2) with a first block of 1, since it has no combat.html page.
 	if refused != "" {
 		d.Flash = &flash{Error: true, Messages: []string{refused}}
 	} else {
@@ -168,7 +168,7 @@ func (s *server) ajaxAction(w http.ResponseWriter, r *http.Request) {
 	render("bloc_manger", d)
 	render("bloc_inventaire", d)
 	render("bloc_carte", d)
-	blocks = append(blocks, d.Island)
+	blocks = append(blocks, template.HTMLEscapeString(d.Island))
 	s.rawr(w, blocks...)
 }
 
@@ -204,4 +204,45 @@ func (s *server) refreshObjectif(w http.ResponseWriter, r *http.Request) {
 	w.Header().Set("Content-Type", "text/html; charset=utf-8")
 	w.Header().Set("Cache-Control", "no-store")
 	w.Write(buf.Bytes())
+}
+
+// actionner is the camp action link of campement.html (GET /jeu/actionner.html?id=<n>, as the retro,
+// joueur/pages/…actionner.html_id_6644). It acts like action.html, then goes back to campement.html with the result in
+// the flash. guess: <n> is our retro_id of the action (the retro uses the id of the camp element, e.g. 6644), and the
+// result text is shown in the flash block above the page (the retro prints it in a #information block).
+func (s *server) actionner(w http.ResponseWriter, r *http.Request) {
+	if crossSite(r) {
+		http.Error(w, "Requête refusée.", http.StatusForbidden)
+		return
+	}
+	done := func(f flash) { redirectFlash(w, r, "/jeu/campement.html", f) }
+	in, bad := s.resolveAction(r.URL.Query().Get("id"))
+	if bad != "" {
+		done(flash{Error: true, Messages: []string{bad}})
+		return
+	}
+	uid, _ := currentUser(r)
+	var res game.Result
+	err := s.st.WithPlayer(uid, func(p *game.State) error {
+		game.Repair(p, s.content)
+		var err error
+		res, err = game.Do(p, s.content, s.cfg, s.rng, in, s.now())
+		return err
+	})
+	switch {
+	case errors.Is(err, game.ErrRefused):
+		done(flash{Error: true, Messages: []string{refusalText(err)}})
+	case errors.Is(err, store.ErrNoPlayer):
+		http.Redirect(w, r, "/jeu/jouer.html", http.StatusSeeOther)
+	case err != nil:
+		s.serverError(w, err)
+	default:
+		if g, msgs := s.gain(res); g != nil {
+			res.Messages = append([]string{fmt.Sprintf("Vous récupérez %d %s", g.Qty, g.Name)}, msgs...)
+		}
+		if len(res.Messages) == 0 {
+			res.Messages = []string{"C'est fait."}
+		}
+		done(flash{Messages: res.Messages})
+	}
 }

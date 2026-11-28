@@ -13,9 +13,14 @@
             {{end}}
         </ul>{{else}}<p>Aucun équipement de campement.</p>{{end}}
     </fieldset>
-    {{if .AtCamp}}<fieldset>
-        <legend>Actions du campement</legend>
-        <p>Les actions du campement sont sur la page <a href="/jeu/jouer.html">Jouer</a>.</p>
-    </fieldset>{{end}}
+    {{/* joueur/pages/…goto-jeu_fabriquer_campement.html_id_405 : h2 + .souligne + #actions-disponibles, un a[href=/jeu/actionner.html?id=<n>]
+         par action (img 60x60, padding 5px). guess : <n> est notre retro_id ; le résultat est dans le bloc flash ci-dessus. */}}
+    {{if .AtCamp}}<h2>Actions disponibles</h2>
+    <div class="souligne"></div>
+    <div id="actions-disponibles">
+        {{range .Actions}}<a href="/jeu/actionner.html?id={{.RetroID}}">{{if .Image}}<img title="" onmouseover="affiche('','{{.Name}}')" onmouseout="affiche('cache')" src="{{.Image}}" width="60" height="60" alt="{{.Name}}" style="padding: 5px;">{{else}}{{.Name}}{{end}}</a>
+        {{end}}
+    </div>
+    <div style="clear: both;"></div>{{end}}
 </div>
 {{end}}

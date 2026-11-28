@@ -147,7 +147,7 @@ func TestJouerActionLinks(t *testing.T) {
 	}
 	var wantIDs []int
 	for _, a := range game.Available(st, data, config.Default(), fixedNow) {
-		if a.Kind != "move" {
+		if a.Kind != "move" && !a.CampOnly && a.Kind != "nap" && a.Kind != "trap_place" && a.ID != game.ActionDolphin { // camp actions: campement.html; choices: forms
 			wantIDs = append(wantIDs, a.RetroID)
 		}
 	}
@@ -173,15 +173,21 @@ func TestJouerActionLinks(t *testing.T) {
 func TestEnergyBarWidths(t *testing.T) {
 	e := newEnvData(t, "../../assets", "../../data")
 	c := e.player(t)
+	// the energy bar and the small ones share the thresholds of vitalLevel: > 75 verte, > 50 jaune, > 25 orange, else rouge
 	for _, tc := range []struct {
-		energy, vital int
-		w240, w160    string
-		colour        string
+		energy, vital   int
+		w240, w160      string
+		eColour, colour string
 	}{
-		{100, 100, "240.0", "160.0", "verte"},
-		{50, 50, "120.0", "80.0", "orange"},
-		{10, 20, "24.0", "32.0", "rouge"},
-		{50, 60, "120.0", "96.0", "jaune"},
+		{100, 100, "240.0", "160.0", "verte", "verte"},
+		{76, 76, "182.4", "121.6", "verte", "verte"},
+		{75, 75, "180.0", "120.0", "jaune", "jaune"},
+		{51, 51, "122.4", "81.6", "jaune", "jaune"},
+		{50, 50, "120.0", "80.0", "orange", "orange"},
+		{26, 26, "62.4", "41.6", "orange", "orange"},
+		{25, 25, "60.0", "40.0", "rouge", "rouge"},
+		{10, 20, "24.0", "32.0", "rouge", "rouge"},
+		{50, 60, "120.0", "96.0", "orange", "jaune"},
 	} {
 		e.setState(t, func(s *game.State) {
 			for _, v := range []content.Vital{content.Sante, content.Faim, content.Hygiene, content.Soif} {
@@ -190,7 +196,7 @@ func TestEnergyBarWidths(t *testing.T) {
 			s.Vitals[content.Energie] = tc.energy
 		})
 		body := e.get(t, c, "/jeu/jouer.html")
-		if want := `barre_etat_verte_02.gif" height="14" width="` + tc.w240 + `"`; !strings.Contains(body, want) {
+		if want := `barre_etat_` + tc.eColour + `_02.gif" height="14" width="` + tc.w240 + `"`; !strings.Contains(body, want) {
 			t.Errorf("energy %d: lacks %s", tc.energy, want)
 		}
 		want := `barre_etat_` + tc.colour + `_02.gif" width="` + tc.w160 + `" height="14"`
@@ -203,6 +209,9 @@ func TestEnergyBarWidths(t *testing.T) {
 		for _, f := range []string{"01", "03"} {
 			if !strings.Contains(body, `barre_etat_`+tc.colour+`_`+f+`.gif" width="5" height="14"`) {
 				t.Errorf("vitals %d: lacks the %s end of the %s bar", tc.vital, f, tc.colour)
+			}
+			if !strings.Contains(body, `barre_etat_`+tc.eColour+`_`+f+`.gif" width="5" height="14"`) {
+				t.Errorf("energy %d: lacks the %s end of the %s bar", tc.energy, f, tc.eColour)
 			}
 		}
 	}

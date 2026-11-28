@@ -170,8 +170,7 @@ type moveView struct{ Dir, Name string }
 
 type actionView struct {
 	ID, Name, Image string
-	RetroID         int  // a#<RetroID>, action.html?id=<RetroID>
-	Object          bool // goes to #actions-objet (camp object) rather than #actions-environnement
+	RetroID         int // a#<RetroID>, action.html?id=<RetroID>
 	Energy          int
 	Islands         []islandOption // dolphin destinations
 	Items           []islandOption // owned traps the action can place
@@ -218,6 +217,7 @@ type jeuData struct {
 	Attack, Defense int
 	Slots           map[string]*slotView // by retro name: tete, arme, torse, bouclier, main-droite, jambes, main-gauche, bottes
 	Actions         []actionView
+	CampActions     []actionView // the camp actions, listed on campement.html
 	Choices         []actionView // actions with a choice, posted to /jeu/action_choix.html (guess)
 	Gain            *gainView    // the single resource of a gathering, shown like the retro ("Vous récupérez N unités de X")
 	Traps           []string     // traps placed on the player's cell
@@ -348,7 +348,8 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 			Alert: fmt.Sprintf(vitalAlerts[vn.v], n), Value: n, Width: barWidth(n, 16)})
 	}
 	en := min(max(st.Vitals[content.Energie], 0), 100)
-	d.Energy = vitalView{Key: "energie", Name: "Energie", Value: en, Colour: "verte", Width: barWidth(en, 24)}
+	_, enLevel := vitalLevel(content.Energie, en) // same thresholds as the small bars
+	d.Energy = vitalView{Key: "energie", Name: "Energie", Value: en, Colour: barColours[enLevel], Width: barWidth(en, 24)}
 
 	for _, tr := range game.TrapsAt(st, st.Pos) {
 		next := "prêt à relever"
@@ -363,16 +364,26 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 			continue
 		}
 		// guess : the retro lists camp objects (hammock...) apart, in #actions-objet
-		av := actionView{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy, RetroID: a.RetroID, Object: a.CampOnly || a.Kind == "nap"}
+		av := actionView{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy, RetroID: a.RetroID}
 		if a.ID == game.ActionDolphin {
 			for _, id := range game.DolphinDestinations(st, c, s.cfg) {
 				av.Islands = append(av.Islands, islandOption{ID: id, Name: c.Islands[id].Name})
+			}
+			if len(av.Islands) == 0 {
+				continue // no known island to go to: not shown
 			}
 		}
 		if a.Kind == "trap_place" {
 			for _, id := range game.TrapChoices(st, a) {
 				av.Items = append(av.Items, islandOption{ID: id, Name: s.name(id)})
 			}
+			if len(av.Items) == 0 {
+				continue // no trap owned: not shown
+			}
+		}
+		if a.CampOnly || a.Kind == "nap" {
+			d.CampActions = append(d.CampActions, av) // listed on campement.html (actionner.html), not on jouer.html
+			continue
 		}
 		av.Choice = len(av.Islands) > 0 || len(av.Items) > 0
 		if av.Choice {

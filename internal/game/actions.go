@@ -405,7 +405,7 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		s.NapDay = today
 		s.Vitals[content.Energie] = 100
 		addVital(s, content.Sante, napHealth)
-		res.Messages = append(res.Messages, "Vous faites une sieste réparatrice.")
+		res.Messages = append(res.Messages, fmt.Sprintf("Une bonne sieste enfin ! Vous récupérez 100%% d'énergie et %d%% de santé.", napHealth)) // retro text (joueur/pages, actionner.html)
 	default:
 		return refuse("Action inconnue.")
 	}

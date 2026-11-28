@@ -572,6 +572,7 @@ type campementData struct {
 	HasCamp, AtCamp bool
 	CampCoord       string
 	Gear            []campGear
+	Actions         []actionView
 }
 
 func (s *server) campement(w http.ResponseWriter, r *http.Request) {
@@ -600,6 +601,13 @@ func (s *server) campement(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 	sort.Slice(d.Gear, func(i, j int) bool { return d.Gear[i].Name < d.Gear[j].Name })
+	if d.AtCamp {
+		for _, a := range game.Available(&st, c, s.cfg, s.now()) {
+			if a.CampOnly || a.Kind == "nap" {
+				d.Actions = append(d.Actions, actionView{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy, RetroID: a.RetroID})
+			}
+		}
+	}
 	s.render(w, "campement", d)
 }
 

@@ -21,6 +21,8 @@ type minRNG struct{}
 func (minRNG) Intn(int) int     { return 0 }
 func (minRNG) Float64() float64 { return 0.999 }
 
+var sameOrigin = map[string]string{"Sec-Fetch-Site": "same-origin"}
+
 // ajaxResp is the answer of GET /jeu/action.html split on ###RAWR###, as ajax.js does.
 type ajaxResp struct {
 	Code   int
@@ -64,7 +66,7 @@ func (e *testEnv) ajaxGet(t *testing.T, c *http.Cookie, target string, hdr map[s
 // ajaxID runs GET /jeu/action.html?id=<id>&amp;t=… exactly like ajax.js (literal &amp;).
 func (e *testEnv) ajaxID(t *testing.T, c *http.Cookie, id string) ajaxResp {
 	t.Helper()
-	rec := e.ajaxGet(t, c, "/jeu/action.html?id="+id+"&amp;t=1795867314275", map[string]string{"Sec-Fetch-Site": "same-origin"})
+	rec := e.ajaxGet(t, c, "/jeu/action.html?id="+id+"&amp;t=1795867314275", sameOrigin)
 	if rec.Code != http.StatusOK {
 		t.Fatalf("action id=%s: status %d", id, rec.Code)
 	}
@@ -116,36 +118,43 @@ func blockIDs(b string) map[string]bool {
 	return m
 }
 
+// addFruits gives the test island the retro action « Cueillir des fruits » (id 8, yields fruits et légumes).
+func addFruits(c *content.Content) {
+	c.Actions["ceuillir_des_fruits"] = content.Action{ID: "ceuillir_des_fruits", RetroID: 8, RetroIDSource: "retro", Name: "Cueillir des fruits",
+		Kind: "gather", Energy: 5, Yields: "fruits_et_legumes", Quantity: "normal", Source: "retro"}
+	pl := c.Terrains["plage"]
+	pl.Actions = append(pl.Actions, "ceuillir_des_fruits")
+	c.Terrains["plage"] = pl
+}
+
 // TestAjaxActionBlocks compares our answers with the raw answers of the retro: same number of blocks, same first block,
-// same shape of the result text, and in each block the ids of the fixture (the markup that ajax.js and the CSS rely on).
+// same shape of the result text, in each block the ids of the fixture (the markup that ajax.js and the CSS rely on),
+// and the played action among the links of block 12.
 func TestAjaxActionBlocks(t *testing.T) {
 	cases := []struct {
 		fixture string
-		act     func(e *testEnv, c *http.Cookie) ajaxResp
+		slug    string // played
+		dir     string
+		rng     game.RNG
 		text    *regexp.Regexp
 		guess   bool
 	}{
-		{"ramassage_pluriel.txt", func(e *testEnv, c *http.Cookie) ajaxResp { return e.act(t, c, "ramasser_des_feuilles") },
-			regexp.MustCompile(`^Vous récupérez \d+ unités de feuille$`), false},
-		{"ramassage_singulier.txt", func(e *testEnv, c *http.Cookie) ajaxResp { return e.act(t, c, "ramasser_des_feuilles") },
-			regexp.MustCompile(`^Vous récupérez 1 feuille$`), false},
-		{"deplacement.guess.txt", func(e *testEnv, c *http.Cookie) ajaxResp { return e.act(t, c, "se_deplacer", "se") },
-			regexp.MustCompile(`^Vous vous déplacez`), true},
+		{"ramassage_pluriel.txt", "ceuillir_des_fruits", "", maxRNG{}, regexp.MustCompile(`^Vous récupérez \d+ unités de fruits et légumes$`), false},
+		{"ramassage_singulier.txt", "ramasser_des_feuilles", "", minRNG{}, regexp.MustCompile(`^Vous récupérez 1 feuille$`), false},
+		{"deplacement.guess.txt", "se_deplacer", "se", maxRNG{}, regexp.MustCompile(`^Vous vous déplacez`), true},
 	}
 	for _, tc := range cases {
 		t.Run(tc.fixture, func(t *testing.T) {
-			var rng game.RNG = maxRNG{}
-			if strings.Contains(tc.fixture, "singulier") {
-				rng = minRNG{}
-			}
-			e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, nil, WithRNG(rng))
+			e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, addFruits, WithRNG(tc.rng))
 			c := e.player(t)
 			want := readFixture(t, tc.fixture)
-			got := tc.act(e, c)
-			if len(want) != 18 {
-				t.Fatalf("fixture has %d blocks", len(want))
+			var got ajaxResp
+			if tc.dir != "" {
+				got = e.act(t, c, tc.slug, tc.dir)
+			} else {
+				got = e.act(t, c, tc.slug)
 			}
-			if len(got.Blocks) != len(want) {
+			if len(want) != 18 || len(got.Blocks) != 18 {
 				t.Fatalf("%d blocks, the retro sends %d", len(got.Blocks), len(want))
 			}
 			if strings.TrimSpace(got.Blocks[0]) != strings.TrimSpace(want[0]) || strings.TrimSpace(got.Blocks[1]) != "false" {
@@ -154,11 +163,19 @@ func TestAjaxActionBlocks(t *testing.T) {
 			if !tc.text.MatchString(got.Text()) {
 				t.Errorf("result text %q does not match %s", got.Text(), tc.text)
 			}
-			if !tc.guess {
-				// the text of the fixture itself has the same shape
-				if !tc.text.MatchString(plain(want[2])) && !strings.Contains(tc.fixture, "pluriel") {
-					t.Errorf("fixture text %q", plain(want[2]))
-				}
+			if !tc.guess && !tc.text.MatchString(plain(want[2])) && tc.slug != "ceuillir_des_fruits" {
+				t.Errorf("fixture text %q", plain(want[2]))
+			}
+			if tc.slug == "ceuillir_des_fruits" && got.Text() != plain(want[2]) {
+				t.Errorf("text %q, the retro says %q", got.Text(), plain(want[2])) // same 10 units, same words
+			}
+			// block 12 links the played action (the move: another action of the cell)
+			slug := tc.slug
+			if slug == "se_deplacer" {
+				slug = "ramasser_des_feuilles"
+			}
+			if link := `<a id="` + strconv.Itoa(e.h.(*server).content.Actions[slug].RetroID) + `"`; !strings.Contains(got.Blocks[12], link) {
+				t.Errorf("block 12 lacks %s", link)
 			}
 			// ids the retro has in each block (the remake adds none to the blocks it replaces, bar its own error and journal ids)
 			ours := map[string]bool{"message": true, "message-erreur": true}
@@ -168,8 +185,8 @@ func TestAjaxActionBlocks(t *testing.T) {
 				}
 				have := blockIDs(got.Blocks[i])
 				for id := range blockIDs(want[i]) {
-					if _, err := strconv.Atoi(id); err == nil || id == "image-campement" || id == "banniereobj" || id == "resultat-image" || id == "resultat-quantite" && strings.Contains(tc.fixture, "deplacement") {
-						continue
+					if _, err := strconv.Atoi(id); err == nil || id == "image-campement" || id == "banniereobj" || id == "resultat-image" || id == "resultat-quantite" && tc.guess {
+						continue // action links of other actions, camp marker, flash banner of the retro
 					}
 					if !have[id] && !ours[id] {
 						t.Errorf("block %d lacks id %q of the retro", i, id)
@@ -245,14 +262,18 @@ func TestAjaxCrossSiteRefused(t *testing.T) {
 	if s := e.state(t); s.Vitals[content.Energie] != 100 || len(s.Inventory) != 0 {
 		t.Errorf("state changed: energy %d, inventory %v", s.Vitals[content.Energie], s.Inventory)
 	}
-	// same-origin passes; so does a request without the header (old browsers, curl, these tests)
-	for _, hdr := range []map[string]string{{"Sec-Fetch-Site": "same-origin"}, nil} {
-		if rec := e.ajaxGet(t, c, "/jeu/action.html?id="+id, hdr); rec.Code != http.StatusOK {
-			t.Errorf("hdr %v: status %d", hdr, rec.Code)
-		}
+	// a request without the header is refused too (the plan: absent or not same-origin gives 403)
+	if rec := e.ajaxGet(t, c, "/jeu/action.html?id="+id, nil); rec.Code != http.StatusForbidden {
+		t.Errorf("no header: status %d", rec.Code)
+	}
+	if s := e.state(t); len(s.Inventory) != 0 {
+		t.Errorf("refused requests acted: %v", s.Inventory)
+	}
+	if rec := e.ajaxGet(t, c, "/jeu/action.html?id="+id, sameOrigin); rec.Code != http.StatusOK {
+		t.Errorf("same-origin: status %d", rec.Code)
 	}
 	if s := e.state(t); s.Inventory["feuille"] == 0 {
-		t.Error("allowed requests did not act")
+		t.Error("the same-origin request did not act")
 	}
 	// without a session there is no action at all
 	if rec := e.do(t, "GET", "/jeu/action.html?id="+id, nil); rec.Code != http.StatusFound {
@@ -300,6 +321,8 @@ func TestAjaxComaRedirect(t *testing.T) {
 		s.Pos = game.Pos{Island: "test", Row: 4, Col: 4}
 		s.Vitals[content.Sante] = 1
 	})
+	// TODO Task 5: the retro goes to coma.html; ajax.js can only reload jouer.html ("true"), so jouer.html must redirect
+	// to coma.html while the player is in a coma, and this test must then follow that redirect.
 	r := e.act(t, c, "chasser")
 	if len(r.Blocks) != 2 || strings.TrimSpace(r.Blocks[0]) != "1" || !strings.Contains(r.Blocks[1], "true") {
 		t.Fatalf("answer %q", r.Raw)
@@ -315,7 +338,7 @@ func TestAjaxComaRedirect(t *testing.T) {
 func TestRefreshObjectif(t *testing.T) {
 	e := newEnvData(t, "../../assets", "../../data")
 	c := e.player(t)
-	rec := e.ajaxGet(t, c, "/jeu/refresh_objectif.html?t=1", map[string]string{"Sec-Fetch-Site": "same-origin"})
+	rec := e.ajaxGet(t, c, "/jeu/refresh_objectif.html?t=1", sameOrigin)
 	body := rec.Body.String()
 	if rec.Code != 200 || !strings.Contains(body, "Objectifs restants") || strings.Contains(body, `id="objectifs"`) || strings.Contains(body, "###RAWR###") {
 		t.Fatalf("status %d: %s", rec.Code, body)
@@ -348,5 +371,156 @@ func TestAjaxRefusesChoiceActions(t *testing.T) {
 	r := e.ajaxID(t, c, strconv.Itoa(content.BuiltinRetroIDMin))
 	if !r.Err() || !strings.Contains(r.Text(), "Choisissez") {
 		t.Errorf("dolphin by id: %q", r.Text())
+	}
+}
+
+// TestJouerActionLinksAreBound: ajax.js only binds '#deplacement-fleche a' and '#actions-environnement a', so every a#<id>
+// of an action on jouer.html must be inside one of them; the camp actions are on campement.html, reached by actionner.html.
+func TestJouerActionLinksAreBound(t *testing.T) {
+	e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, func(c *content.Content) {
+		c.Actions["se_laver"] = content.Action{ID: "se_laver", RetroID: 4000, RetroIDSource: "guess", Name: "Se laver", Kind: "wash", CampOnly: true, Vital: content.Hygiene, Min: 5, Max: 5}
+	})
+	c := e.player(t)
+	e.setState(t, func(s *game.State) { p := s.Pos; s.Camp = &p })
+	body := e.get(t, c, "/jeu/jouer.html")
+	cut := func(open, next string) string {
+		i := strings.Index(body, open)
+		j := i + strings.Index(body[i:], next)
+		if i < 0 || j < i {
+			t.Fatalf("no %s", open)
+		}
+		return body[i:j]
+	}
+	bound := cut(`<div id="deplacement-fleche">`, `<div id="deplacement-texte">`) + cut(`<div id="actions-environnement">`, `<div id="actions-objet">`)
+	linkRe := regexp.MustCompile(`<a id="(d?\d+)" href="#">`)
+	all := linkRe.FindAllStringSubmatch(body, -1)
+	if len(all) < 9 {
+		t.Fatalf("%d action links", len(all))
+	}
+	for _, m := range all {
+		if !strings.Contains(bound, m[0]) {
+			t.Errorf("%s is not inside #deplacement-fleche or #actions-environnement: ajax.js would not bind it", m[0])
+		}
+	}
+	if strings.Contains(body, `<a id="4000"`) {
+		t.Error("a camp action is on jouer.html")
+	}
+	// every camp action is reachable from campement.html by actionner.html
+	camp := e.get(t, c, "/jeu/campement.html")
+	if !strings.Contains(camp, `<div id="actions-disponibles">`) || !strings.Contains(camp, `<h2>Actions disponibles</h2>`) {
+		t.Fatal("campement.html lacks the action block of the retro")
+	}
+	link := `<a href="/jeu/actionner.html?id=4000">`
+	if !strings.Contains(camp, link) {
+		t.Fatalf("campement.html lacks %s", link)
+	}
+	rec := e.ajaxGet(t, c, "/jeu/actionner.html?id=4000", sameOrigin)
+	if rec.Code != http.StatusSeeOther || rec.Header().Get("Location") != "/jeu/campement.html" {
+		t.Fatalf("actionner: %d %q", rec.Code, rec.Header().Get("Location"))
+	}
+	// same guard as the AJAX: cross-site, no header, unknown id
+	for _, hdr := range []map[string]string{nil, {"Sec-Fetch-Site": "cross-site"}} {
+		if rec := e.ajaxGet(t, c, "/jeu/actionner.html?id=4000", hdr); rec.Code != http.StatusForbidden {
+			t.Errorf("hdr %v: status %d", hdr, rec.Code)
+		}
+	}
+	before := e.state(t)
+	for _, id := range []string{"", "abc", "99999"} {
+		rec := e.ajaxGet(t, c, "/jeu/actionner.html?id="+id, sameOrigin)
+		f := flashCookie(rec)
+		if rec.Code != http.StatusSeeOther || f == nil {
+			t.Fatalf("id %q: %d", id, rec.Code)
+		}
+		if fl, _ := decodeFlash(f.Value); !fl.Error {
+			t.Errorf("id %q accepted", id)
+		}
+	}
+	if after := e.state(t); after.Vitals[content.Energie] != before.Vitals[content.Energie] {
+		t.Error("state changed by a bad id")
+	}
+	// the result is shown on campement.html
+	rec = e.ajaxGet(t, c, "/jeu/actionner.html?id=4000", sameOrigin)
+	if f := flashCookie(rec); f != nil {
+		if body := e.do(t, "GET", "/jeu/campement.html", nil, c, f).Body.String(); !strings.Contains(body, `id="message`) {
+			t.Error("campement.html does not show the result")
+		}
+	}
+}
+
+// TestNapMessage: the retro text of the nap (joueur/pages, actionner.html).
+func TestNapMessage(t *testing.T) {
+	e := newEnvData(t, "../../assets", "../../data")
+	c := e.player(t)
+	e.setState(t, func(s *game.State) {
+		p := s.Pos
+		s.Camp = &p
+		s.Inventory[game.NapItem] = 1
+		s.Vitals[content.Energie] = 30
+	})
+	ct := e.h.(*server).content
+	var id string
+	for _, a := range ct.Actions {
+		if a.Kind == "nap" {
+			id = strconv.Itoa(a.RetroID)
+		}
+	}
+	rec := e.ajaxGet(t, c, "/jeu/actionner.html?id="+id, sameOrigin)
+	fl, _ := decodeFlash(flashCookie(rec).Value)
+	if fl.Error || len(fl.Messages) != 1 || fl.Messages[0] != "Une bonne sieste enfin ! Vous récupérez 100% d'énergie et 20% de santé." {
+		t.Errorf("nap: %+v", fl)
+	}
+}
+
+// TestAjaxRefreshesChoices: #actions-choix is in block 13, so it follows the player: after a move onto a crique the
+// answer has the dolphin form, and it disappears when the player leaves.
+func TestAjaxRefreshesChoices(t *testing.T) {
+	e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, addCriques, WithRNG(maxRNG{}))
+	c := e.player(t)
+	e.setState(t, func(s *game.State) {
+		s.Pos = game.Pos{Island: "test", Row: 0, Col: 0}
+		s.Inventory[game.FishResource] = 200
+	})
+	r := e.act(t, c, "se_deplacer", "se") // B2 is the crique
+	if !strings.Contains(r.Blocks[13], `action="/jeu/action_choix.html"`) || !strings.Contains(r.Blocks[13], `<option value="mokona">`) {
+		t.Errorf("block 13 lacks the dolphin form: %q", r.Blocks[13])
+	}
+	if strings.Contains(r.Blocks[12], "1990") {
+		t.Error("the dolphin is an a#id")
+	}
+	r = e.act(t, c, "se_deplacer", "se")
+	if strings.Contains(r.Blocks[13], "action_choix") {
+		t.Error("the dolphin form stays after leaving the crique")
+	}
+	// no known island to go to: the dolphin is not shown at all
+	e.setState(t, func(s *game.State) { s.Pos = game.Pos{Island: "test", Row: 1, Col: 1}; s.Islands = nil })
+	e.h.(*server).cfg.Travel.KnownIslands = nil
+	if body := e.get(t, c, "/jeu/jouer.html"); strings.Contains(body, "action_choix") || strings.Contains(body, "1990") {
+		t.Error("dolphin shown without a destination")
+	}
+}
+
+// TestChoixRefusedFlash: a refused POST action_choix shows its error once, then the flash cookie is cleared.
+func TestChoixRefusedFlash(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	f := e.post(t, c, url.Values{"_csrf": {e.csrf(t, c)}, "action": {game.ActionDolphin}, "ile": {"nulle_part"}})
+	rec := e.do(t, "GET", "/jeu/jouer.html", nil, c, f)
+	if !strings.Contains(rec.Body.String(), `id="message-erreur"`) {
+		t.Error("refusal not shown")
+	}
+	if strings.Contains(rec.Body.String(), "refused") {
+		t.Error("refusal prefix leaked")
+	}
+	var cleared bool
+	for _, k := range rec.Result().Cookies() {
+		if k.Name == flashCookieName && k.MaxAge < 0 && k.Path == "/jeu/" {
+			cleared = true
+		}
+	}
+	if !cleared {
+		t.Error("flash cookie not cleared after display")
+	}
+	if strings.Contains(e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String(), `id="message-erreur"`) {
+		t.Error("flash shown twice")
 	}
 }

@@ -293,7 +293,7 @@ func TestConcurrentActions(t *testing.T) {
 		wg.Add(1)
 		go func() {
 			defer wg.Done()
-			rec := e.ajaxGet(t, c, "/jeu/action.html?id="+id, nil)
+			rec := e.ajaxGet(t, c, "/jeu/action.html?id="+id, sameOrigin)
 			if rec.Code != http.StatusOK {
 				t.Errorf("status %d", rec.Code)
 			}

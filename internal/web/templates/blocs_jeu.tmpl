@@ -51,12 +51,19 @@
 {{define "action"}}<div class="action-icone"><a id="{{.RetroID}}" href="#">{{if .Image}}<img title="" onMouseOver="affiche('','{{.Name}}')" onMouseOut="affiche('cache')" src="{{.Image}}" width="60" height="60" alt="{{.Name}}" />{{else}}{{.Name}}{{end}}</a></div>{{end}}
 
 {{define "bloc_actions_env"}}
-                {{range .Actions}}{{if and (not .Object) (not .Choice)}}{{template "action" .}}{{end}}{{end}}
+                {{range .Actions}}{{if not .Choice}}{{template "action" .}}{{end}}{{end}}
             {{end}}
 
-{{/* #actions-objet : guess pour la répartition (la capture l'a vide). */}}
+{{/* #actions-objet : vide dans la capture. guess : il porte ce qui n'est pas un simple a#id, donc rafraîchi par l'AJAX
+     (bloc 13) : pièges posés sur la case, et les actions à choix (île du dauphin, piège à poser) en petit formulaire POST
+     vers /jeu/action_choix.html (ajax.js n'envoie que l'id ; aucune capture de ces choix). Les actions de campement ne
+     sont pas ici : le rétro les liste sur campement.html (actionner.html). */}}
 {{define "bloc_actions_obj"}}
-                {{range .Actions}}{{if and .Object (not .Choice)}}{{template "action" .}}{{end}}{{end}}
+                {{range .Traps}}<p class="piege-pose" style="clear:both">{{.}}</p>{{end}}
+                {{if .Choices}}<div id="actions-choix" style="clear:both">
+                    {{range .Choices}}<form action="/jeu/action_choix.html" method="post" style="display:inline"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="action" value="{{.ID}}" />{{with .Islands}}<select name="ile" title="Île de destination">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}{{with .Items}}<select name="objet" title="Piège à poser">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}<button type="submit">{{.Name}}</button></form>
+                    {{end}}
+                </div>{{end}}
             {{end}}
 
 {{/* [J]jouer.html:914-969 ; jeton CSRF et bouton « Manger » dans <noscript> : guess. Les 4 champs sont toujours là. */}}
@@ -133,6 +140,8 @@
 {{/* [J]jouer.html:852-866 ; texte du résultat : 12-08-20-*-apres (#resultat-texte, #resultat-image, #resultat-quantite).
      Erreurs, combat et journal : guess. Le gain (ramassage) a la forme du rétro : « Vous récupérez N unités de X »,
      « Vous récupérez 1 X ». */}}
+{{/* guess : le <fieldset> garde son style blanc ; la réponse brute du rétro est un <fieldset > sans style (le fond vient de
+     la page chargée). Écart voulu : le fond reste le même après une action AJAX. */}}
 {{define "bloc_resultat"}}
         <fieldset style="background-color: #FFFFFF;">
             <div id="loading"></div>
