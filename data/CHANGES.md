@@ -150,7 +150,10 @@ Scabieuse succise, Silex, Tissu. 78 icônes d'objets restent non archivées (jou
   « Pied » normalisé en `pieds`). `canne_a_peche` et `collet_tranchant` reçoivent l'emplacement
   `outil` (`source: guess`) parce que les niveaux 6 et 7 demandent de s'en équiper.
 - `hamac` : catégorie `camp`, sans recette (« Vient avec le Campement une fois construit ») :
-  l'action `camp_install` en donne un à l'installation du campement (source wiki, `game.NapItem`).
+  ~~l'action `camp_install` en donne un à l'installation du campement~~ : **changé (plan 3b, tâche 5)** : comme le rétro
+  (`crawl-jeu_campement.html`, id 405), il se construit gratuitement depuis `campement.html` (`game.Build`,
+  `content.CampBuildRetroIDs`) ; ni l'installation ni `Repair` ne le donnent plus, un joueur qui l'a déjà le garde.
+  Les éléments de catégorie `camp` ne sont plus fabricables par `fabrication.html` (le rétro n'a pas cette catégorie).
 - `barque` : catégorie `tool`, Livre de pêche 4, 350 bois, 200 tissu, 5 toiles imperméables.
 - Livres : nom = section au singulier + numéro (« Livres d'armes », ligne 1 → `livre_d_armes_1`).
   `book_level` = « Au niveau N ». Les livres de quête, des ruines ou tombés d'un monstre

@@ -21,6 +21,17 @@ func (s *server) jeuPage(next http.Handler) http.Handler {
 	return s.requireUser(s.comaGuard(next))
 }
 
+// sameOriginOnly refuses cross-site requests before anything else (a redirect to coma.html would hide the refusal).
+func sameOriginOnly(next http.Handler) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if crossSite(r) {
+			http.Error(w, "Requête refusée.", http.StatusForbidden)
+			return
+		}
+		next.ServeHTTP(w, r)
+	})
+}
+
 func (s *server) comaGuard(next http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		uid, _ := currentUser(r)
@@ -74,12 +85,18 @@ func frenchDuration(d time.Duration) string {
 }
 
 func (s *server) comaView(w http.ResponseWriter, r *http.Request, st *game.State, f *flash) comaData {
-	d := comaData{pageBase: s.base(w, r, st), Duration: "d'" + frenchDuration(s.cfg.ComaDuration)}
+	// the real length of a coma: ComaDuration / TimeMultiplier, as enterComa
+	mult := s.cfg.TimeMultiplier
+	if mult <= 0 {
+		mult = 1
+	}
+	dur := time.Duration(float64(s.cfg.ComaDuration) / mult)
+	d := comaData{pageBase: s.base(w, r, st), Duration: "de " + frenchDuration(dur)}
+	if dur == time.Hour {
+		d.Duration = "d'une heure"
+	}
 	if f != nil {
 		d.Flash = f
-	}
-	if s.cfg.ComaDuration != time.Hour {
-		d.Duration = "de " + frenchDuration(s.cfg.ComaDuration)
 	}
 	wake := max(s.cfg.ComaWakeVitals, 1)
 	d.Wake = []comaWake{{"Energie", 100}, {"Santé", wake}, {"Faim", wake}, {"Soif", wake}, {"Hygiène", wake}}
@@ -139,6 +156,7 @@ func (s *server) sortirComa(w http.ResponseWriter, r *http.Request) {
 	case err != nil:
 		s.serverError(w, err)
 	default:
+		// guess: the retro has no text for the wake-up (the capture is of an already awake account)
 		redirectFlash(w, r, "/jeu/jouer.html", flash{Messages: res.Messages})
 	}
 }

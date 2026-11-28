@@ -3,6 +3,7 @@ package web
 import (
 	"html"
 	"net/http"
+	"net/url"
 	"os"
 	"regexp"
 	"strings"
@@ -40,6 +41,9 @@ func TestObjectifsPage(t *testing.T) {
 		if !strings.Contains(text, want) {
 			t.Errorf("objectifs.html lacks %q", want)
 		}
+	}
+	if strings.Count(body, `id="message-information"`) != 1 || !strings.Contains(body, `src="/media/7/data/objets/14/65745265.gif"`) {
+		t.Error("message block or camp image wrong")
 	}
 	if strings.Count(body, `class="objectif-non-atteint"`) != 2 || !strings.Contains(body, `id="aobjectifs" class="active"`) || strings.Contains(body, "objectif_passeniveau") {
 		t.Error("cards, active icon or level-up button wrong")
@@ -120,8 +124,17 @@ func TestCampementConstructions(t *testing.T) {
 	for _, m := range re.FindAllStringSubmatch(body[strings.Index(body, "Constructions disponibles"):], -1) {
 		order = append(order, m[1])
 	}
-	if strings.Join(order, ",") != "feuille,pierre,bois" {
+	// abri de fortune (73), récupérateur d'eau (75: guess, always listed), then the free hamac (405): no cost
+	if strings.Join(order, ",") != "feuille,pierre,bois,feuille,pierre,bois" {
 		t.Errorf("cost order %v", order)
+	}
+	for _, id := range []string{"73", "75", "405"} {
+		if !strings.Contains(body, `fabriquer_campement.html?id=`+id+`">Construire`) {
+			t.Errorf("no link for %s", id)
+		}
+	}
+	if !strings.Contains(flat(body), "50 5") {
+		t.Error("costs of the water collector missing")
 	}
 }
 
@@ -160,7 +173,7 @@ func TestFabriquerCampement(t *testing.T) {
 	if after.Inventory["feuille"] != 10 || after.Inventory["pierre"] != 10 || after.Inventory["bois"] != 9 || after.Inventory["abri_de_fortune"] != 0 || after.Vitals[content.Energie] != before.Vitals[content.Energie] {
 		t.Errorf("refusal changed the state: %v", after.Inventory)
 	}
-	for _, id := range []string{"", "abc", "999", "405", "-1"} {
+	for _, id := range []string{"", "abc", "999", "-1"} {
 		rec := e.ajaxGet(t, c, "/jeu/fabriquer_campement.html?id="+id, sameOrigin)
 		if fl, _ := decodeFlash(flashCookie(rec).Value); !fl.Error {
 			t.Errorf("id %q accepted", id)
@@ -200,4 +213,47 @@ func readBytes(t *testing.T, p string) []byte {
 		t.Fatal(err)
 	}
 	return b
+}
+
+// TestHammockAndCollectorConstructions: the hamac is free (retro), the collector costs its recipe; the built hamac is listed
+// with a bold tooltip and unlocks the nap.
+func TestHammockAndCollectorConstructions(t *testing.T) {
+	e := newEnvData(t, "../../assets", "../../data")
+	c := e.player(t)
+	e.setState(t, func(s *game.State) {
+		p := s.Pos
+		s.Camp = &p
+		s.Inventory["bois"], s.Inventory["feuille"], s.Inventory["pierre"] = 10, 50, 5
+	})
+	f := flashCookie(e.ajaxGet(t, c, "/jeu/fabriquer_campement.html?id=405", sameOrigin))
+	body := e.get(t, c, "/jeu/campement.html", f)
+	if s := e.state(t); s.Inventory["hamac"] != 1 || s.Inventory["feuille"] != 50 {
+		t.Fatalf("hamac not free: %v", s.Inventory)
+	}
+	if !strings.Contains(flat(body), "Vous avez fabriqué 1 hamac") || !strings.Contains(body, `affiche('','<b>hamac</b>')`) || strings.Contains(body, "fabriquer_campement.html?id=405") {
+		t.Error("built hamac not shown as an element")
+	}
+	if !strings.Contains(body, `href="/jeu/actionner.html?id=169"`) {
+		t.Error("nap action missing")
+	}
+	e.ajaxGet(t, c, "/jeu/fabriquer_campement.html?id=75", sameOrigin)
+	if s := e.state(t); s.Inventory["recuperateur_d_eau"] != 1 || s.Inventory["bois"] != 0 || s.Inventory["feuille"] != 0 || s.Inventory["pierre"] != 0 {
+		t.Errorf("collector: %v", s.Inventory)
+	}
+}
+
+// TestCampElementsNotInFabrication: the retro fabrication menu has no camp category; the POST is refused.
+func TestCampElementsNotInFabrication(t *testing.T) {
+	e := newEnvData(t, "../../assets", "../../data")
+	c := e.player(t)
+	e.setState(t, func(s *game.State) {
+		s.Inventory["manuel_de_survie_1"], s.Inventory["bois"], s.Inventory["feuille"], s.Inventory["pierre"] = 1, 20, 20, 20
+	})
+	if body := e.get(t, c, "/jeu/fabrication.html"); strings.Contains(body, "Abri de fortune") || strings.Contains(body, "Toit de feuilles") {
+		t.Error("camp element in the fabrication page")
+	}
+	f := e.postTo(t, c, "/jeu/fabrication.html", "/jeu/fabrication.html", url.Values{"item": {"abri_de_fortune"}, "n": {"1"}})
+	if fl, _ := decodeFlash(f.Value); !fl.Error || e.state(t).Inventory["abri_de_fortune"] != 0 || e.state(t).Inventory["bois"] != 20 {
+		t.Errorf("crafted a camp element: %v", fl)
+	}
 }

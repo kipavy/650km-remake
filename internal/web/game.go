@@ -208,7 +208,6 @@ type jeuData struct {
 	TerrainTile     string
 	AtCamp          bool
 	InComa          bool
-	ComaUntil       string
 	Disease         *diseaseView
 	Vitals          []vitalView
 	Energy          vitalView
@@ -306,8 +305,9 @@ var eatFields = [4]struct{ field, resource string }{
 	{"coquillages", "coquillage"}, {"fruits", "fruits_et_legumes"}, {"poissons", "poisson"}, {"viandes", "viande"},
 }
 
-// campObjectiveImage illustrates the own_camp objective (icon of the action).
-const campObjectiveImage = "Installer_son_campement.gif"
+// campObjectiveImage illustrates the own_camp objective: the image of the object 14 « campement » of the retro
+// (details/objectifs.html:283, copied from sources/).
+const campObjectiveImage = "/media/7/data/objets/14/65745265.gif"
 
 func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	now := s.now()
@@ -333,9 +333,6 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	if !st.Created.IsZero() {
 		d.HasDays = true
 		d.Days = max(int(now.Sub(st.Created).Hours()/24), 0)
-	}
-	if st.InComa {
-		d.ComaUntil = st.ComaUntil.In(s.cfg.Location).Format("02/01 à 15h04")
 	}
 	d.Disease = s.diseaseView(st)
 	d.Terrain, _ = game.TerrainAt(c, st.Pos)
@@ -423,7 +420,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 		allDone = allDone && p.Done
 		switch o.Kind {
 		case "own_camp":
-			v.Name, v.Image = "Campement", imgURL(campObjectiveImage)
+			v.Name, v.Image = "Campement", campObjectiveImage
 		case "ap":
 			v.Name = "Points d'aventure"
 		case "vital":

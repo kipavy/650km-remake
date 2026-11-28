@@ -83,8 +83,8 @@ func (s *server) routes() {
 	s.mux.Handle("GET /jeu/jouer.html", s.jeuPage(http.HandlerFunc(s.jouer)))
 	// ajax.js sends "id=3&amp;t=…" (a literal &amp;): AllowQuerySemicolons, on this route only, keeps net/http from logging the ";" of every click.
 	s.mux.Handle("GET /jeu/action.html", http.AllowQuerySemicolons(s.requireUser(http.HandlerFunc(s.ajaxAction))))
-	s.mux.Handle("GET /jeu/actionner.html", s.jeuPage(http.HandlerFunc(s.actionner)))
-	s.mux.Handle("GET /jeu/fabriquer_campement.html", s.jeuPage(http.HandlerFunc(s.fabriquerCampement)))
+	s.mux.Handle("GET /jeu/actionner.html", s.requireUser(sameOriginOnly(s.comaGuard(http.HandlerFunc(s.actionner)))))
+	s.mux.Handle("GET /jeu/fabriquer_campement.html", s.requireUser(sameOriginOnly(s.comaGuard(http.HandlerFunc(s.fabriquerCampement)))))
 	s.mux.Handle("GET /jeu/objectifs.html", s.jeuPage(http.HandlerFunc(s.objectifs)))
 	s.mux.Handle("GET /jeu/coma.html", s.requireUser(http.HandlerFunc(s.coma)))
 	s.mux.Handle("GET /jeu/sortir_coma.html", s.requireUser(http.HandlerFunc(s.sortirComa)))

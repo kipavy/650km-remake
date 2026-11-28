@@ -2,10 +2,12 @@ package web
 
 import (
 	"net/http"
+	"net/url"
 	"strings"
 	"testing"
 	"time"
 
+	"km650/internal/config"
 	"km650/internal/content"
 	"km650/internal/game"
 )
@@ -27,7 +29,7 @@ func TestComaRedirectsEverywhere(t *testing.T) {
 	pages := []string{"jouer", "inventaire", "fabrication", "campement", "aptitudes", "carte", "objectifs", "artefacts", "livres", "equipement", "bidouilles", "outils", "objets_quete", "actionner", "fabriquer_campement"}
 	pages = append(pages, bientotPages...)
 	for _, p := range pages {
-		rec := e.do(t, "GET", "/jeu/"+p+".html", nil, c)
+		rec := e.ajaxGet(t, c, "/jeu/"+p+".html", sameOrigin) // same-origin: the two state-changing GETs check it first
 		if rec.Code != http.StatusFound || rec.Header().Get("Location") != "/jeu/coma.html" {
 			t.Errorf("%s: status %d, Location %q, want 302 /jeu/coma.html", p, rec.Code, rec.Header().Get("Location"))
 		}
@@ -110,5 +112,63 @@ func TestSortirComaTooEarly(t *testing.T) {
 	}
 	if rec := e.ajaxGet(t, c, "/jeu/sortir_coma.html", sameOrigin); rec.Code != http.StatusFound || rec.Header().Get("Location") != "/jeu/jouer.html" {
 		t.Errorf("exit outside a coma: %d", rec.Code)
+	}
+}
+
+// TestComaPostsRefused: passing the level and the aptitude POSTs refuse during a coma and change nothing.
+func TestComaPostsRefused(t *testing.T) {
+	e := newEnvData(t, "../../assets", "../../data")
+	c := e.player(t)
+	tok := e.csrf(t, c)
+	e.setState(t, func(s *game.State) {
+		s.Inventory["fruits_et_legumes"] = 50
+		p := s.Pos
+		s.Camp = &p
+		s.AptitudePoints = 3
+	})
+	e.inComa(t, time.Hour)
+	for path, form := range map[string]url.Values{
+		"/jeu/niveau_suivant.html": {},
+		"/jeu/niveau.html":         {},
+		"/jeu/aptitudes.html":      {"apt": {"bivouac"}, "pts": {"1"}},
+	} {
+		form.Set("_csrf", tok)
+		rec := e.do(t, "POST", path, form, c)
+		f := flashCookie(rec)
+		if rec.Code != http.StatusSeeOther || f == nil {
+			t.Errorf("%s: %d", path, rec.Code)
+			continue
+		}
+		if fl, _ := decodeFlash(f.Value); !fl.Error || !strings.Contains(fl.Messages[0], "coma") {
+			t.Errorf("%s accepted in a coma: %v", path, fl)
+		}
+	}
+	if s := e.state(t); s.Level != 1 || s.AptitudePoints != 3 {
+		t.Errorf("state changed: level %d, points %d", s.Level, s.AptitudePoints)
+	}
+}
+
+// TestComaCrossSiteBeforeRedirect: the guard of a state-changing GET answers 403 before the coma redirect.
+func TestComaCrossSiteBeforeRedirect(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	e.inComa(t, time.Hour)
+	for _, p := range []string{"/jeu/actionner.html?id=1", "/jeu/fabriquer_campement.html?id=73"} {
+		if rec := e.ajaxGet(t, c, p, map[string]string{"Sec-Fetch-Site": "cross-site"}); rec.Code != http.StatusForbidden {
+			t.Errorf("%s cross-site: %d", p, rec.Code)
+		}
+		if rec := e.ajaxGet(t, c, p, sameOrigin); rec.Code != http.StatusFound || rec.Header().Get("Location") != "/jeu/coma.html" {
+			t.Errorf("%s same-origin: %d", p, rec.Code)
+		}
+	}
+}
+
+// TestComaDurationShown: the page says the real length, ComaDuration / TimeMultiplier.
+func TestComaDurationShown(t *testing.T) {
+	e := newEnvCfg(t, "../../assets", "../content/testdata/mini", func(c *config.Config) { c.TimeMultiplier = 2 })
+	c := e.player(t)
+	e.inComa(t, time.Hour)
+	if txt := flat(e.get(t, c, "/jeu/coma.html")); !strings.Contains(txt, "La durée du coma est de 30 minutes.") {
+		t.Errorf("duration: %s", txt)
 	}
 }

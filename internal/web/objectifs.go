@@ -45,7 +45,7 @@ func (s *server) objectifCard(p game.ObjectiveProgress) objectifCard {
 	missing := max(need-p.Have, 0)
 	switch o.Kind {
 	case "own_camp":
-		c.Name, c.Image = "campement", imgURL(campObjectiveImage)
+		c.Name, c.Image = "campement", campObjectiveImage
 		c.Hint = "Vous pouvez installer votre campement où cela vous semble judicieux."
 	case "own_resource":
 		c.Unit = "unités de"

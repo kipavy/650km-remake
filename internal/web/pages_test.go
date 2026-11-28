@@ -167,7 +167,7 @@ func TestLevelUpButton(t *testing.T) {
 	if s.Level != 2 || s.AptitudePoints != game.AptitudePointsPerLevel {
 		t.Errorf("level %d, points %d", s.Level, s.AptitudePoints)
 	}
-	if !strings.Contains(e.get(t, c, "/jeu/aptitudes.html", f), "Vous passez au niveau 2") {
+	if !strings.Contains(e.get(t, c, "/jeu/aptitudes.html", f), "Bravo, vous avez passé un niveau !") {
 		t.Error("level-up message not shown")
 	}
 }

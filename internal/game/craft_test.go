@@ -165,3 +165,62 @@ func TestEquipRefusedInComa(t *testing.T) {
 		t.Error("state changed")
 	}
 }
+
+// The camp elements are built from campement.html: not craftable, and Build debits atomically.
+func TestCampElementsAreBuiltNotCrafted(t *testing.T) {
+	c := dataContent(t)
+	cfg := config.Default()
+	s := NewState(c, cfg, Pos{Island: "shaolan", Row: 1, Col: 1}, noon)
+	s.Inventory["bois"], s.Inventory["feuille"], s.Inventory["pierre"] = 10, 10, 10
+	for _, r := range Craftable(&s, c) {
+		if c.Items[r.Item].Category == "camp" {
+			t.Errorf("%s is craftable", r.Item)
+		}
+	}
+	if _, err := Craft(&s, c, cfg, "abri_de_fortune", 1, noon); err == nil || s.Inventory["abri_de_fortune"] != 0 || s.Inventory["bois"] != 10 {
+		t.Errorf("crafted a camp element: %v", err)
+	}
+	if _, err := Build(&s, c, cfg, "abri_de_fortune", noon); err == nil {
+		t.Error("built without a camp")
+	}
+	p := s.Pos
+	s.Camp = &p
+	if _, err := Build(&s, c, cfg, "abri_de_fortune", noon); err != nil || s.Inventory["abri_de_fortune"] != 1 || s.Inventory["bois"] != 0 {
+		t.Errorf("build: %v %v", err, s.Inventory)
+	}
+	if _, err := Build(&s, c, cfg, "recuperateur_d_eau", noon); err == nil || s.Inventory["recuperateur_d_eau"] != 0 {
+		t.Error("built the water collector without resources")
+	}
+}
+
+// LevelUp, Allocate and Equip refuse during a coma.
+func TestLevelAptitudesEquipRefusedInComa(t *testing.T) {
+	c := dataContent(t)
+	cfg := config.Default()
+	s := NewState(c, cfg, Pos{Island: "shaolan", Row: 1, Col: 1}, noon)
+	s.InComa, s.ComaUntil = true, noon.Add(time.Hour)
+	s.AptitudePoints = 3
+	s.Inventory["fruits_et_legumes"] = 50
+	s.Inventory["fronde"] = 1
+	p := s.Pos
+	s.Camp = &p
+	if err := LevelUp(&s, c, cfg, noon); err == nil {
+		t.Error("level up in a coma")
+	}
+	var apt string
+	for id := range c.Aptitudes {
+		if len(Prerequisites(c, id)) == 0 {
+			apt = id
+			break
+		}
+	}
+	if err := Allocate(&s, c, cfg, apt, 1, noon); err == nil {
+		t.Error("allocation in a coma")
+	}
+	if err := Equip(&s, c, cfg, "fronde", noon); err == nil {
+		t.Error("equip in a coma")
+	}
+	if s.Level != 1 || s.AptitudePoints != 3 || len(s.Equipped) != 0 {
+		t.Errorf("state changed: level %d points %d", s.Level, s.AptitudePoints)
+	}
+}

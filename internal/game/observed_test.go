@@ -262,6 +262,9 @@ func TestNapGivesFullEnergyAndTwentyHealth(t *testing.T) {
 	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: "installer_son_campement"}, noon); err != nil {
 		t.Fatal(err)
 	}
+	if _, err := Build(&s, c, cfg, NapItem, noon); err != nil {
+		t.Fatal(err)
+	}
 	s.Vitals[content.Energie], s.Vitals[content.Sante] = 8, 50
 	res, err := Do(&s, c, cfg, NewRNG(1), Input{Action: "faire_une_sieste"}, noon)
 	if err != nil || s.Vitals[content.Energie] != 100 || s.Vitals[content.Sante] != 70 {

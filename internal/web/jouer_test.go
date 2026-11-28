@@ -331,7 +331,7 @@ func TestJouerLevelUpButton(t *testing.T) {
 	if fl, _ := decodeFlash(f.Value); fl.Error || e.state(t).Level != 2 {
 		t.Errorf("level-up refused or not done (level %d)", e.state(t).Level)
 	}
-	if page := e.get(t, c, "/jeu/objectifs.html", f); !strings.Contains(page, "Vous passez au niveau 2") || !strings.Contains(page, "<b>niveau 1</b>") {
+	if page := e.get(t, c, "/jeu/objectifs.html", f); !strings.Contains(page, "Bravo, vous avez passé un niveau !") || !strings.Contains(page, "<b>niveau 1</b>") {
 		t.Error("the objectives page does not show the new level after the passage")
 	}
 	if !strings.Contains(e.get(t, c, "/jeu/jouer.html"), "Niveau 1 - Objectifs restants") {

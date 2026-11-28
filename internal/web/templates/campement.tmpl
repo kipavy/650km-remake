@@ -39,7 +39,7 @@
 <div class="souligne"></div>
 <div class="habitat">
     {{range .Elements}}<div class="campement-element-{{.Side}}">
-        <img title="" style="display: block; margin-right:5px; float: left;" onmouseover="affiche('','{{.Name}}')" onmouseout="affiche('cache')" src="{{.Image}}" alt="{{.Name}}">
+        <img title="" style="display: block; margin-right:5px; float: left;" onmouseover="affiche('','<b>{{.Name}}</b>')" onmouseout="affiche('cache')" src="{{.Image}}" alt="{{.Name}}">
         <div class="campement-element-description">{{range $i, $l := .Desc}}{{if $i}} <br> {{end}}{{$l}}{{end}}</div>
         <div class="campement-element-unite">
         </div>

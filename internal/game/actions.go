@@ -394,11 +394,7 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		// Retro: « Vous récupérez 1 campement ». The camp itself is s.Camp, not an inventory item.
 		res.Found = map[string]int{"campement": 1}
 		res.Messages = append(res.Messages, "Vous trouvez 1 x campement.")
-		// Wiki (Hamac): « Vient avec le Campement une fois construit ».
-		if _, ok := c.Items[NapItem]; ok {
-			s.Inventory[NapItem]++
-			res.Messages = append(res.Messages, "Vous recevez : "+Name(c, NapItem)+".")
-		}
+		// The hamac is no longer given here: the retro builds it for free from campement.html (Build).
 	case "nap":
 		today := dayIn(now, location(cfg))
 		switch {

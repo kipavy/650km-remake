@@ -12,10 +12,14 @@ import (
 // MaxCraft caps the units crafted in one call.
 const MaxCraft = 1000
 
-// Craftable lists the recipes whose book is owned, or that need no book.
+// Craftable lists the recipes whose book is owned, or that need no book. The camp elements are not in it: the retro
+// builds them from campement.html (Build), its fabrication menu has no camp category.
 func Craftable(s *State, c *content.Content) []content.Recipe {
 	var out []content.Recipe
 	for _, r := range c.Recipes {
+		if c.Items[r.Item].Category == "camp" {
+			continue
+		}
 		if owns(s, r.Book) {
 			out = append(out, r)
 		}
@@ -56,6 +60,9 @@ func craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 	}
 	if !found {
 		return refuse("Cette fabrication n'existe pas.")
+	}
+	if c.Items[item].Category == "camp" {
+		return refuse("Cet élément se construit dans votre campement.")
 	}
 	if !owns(s, rec.Book) {
 		return refuse("Il vous manque le livre nécessaire.")
@@ -136,7 +143,7 @@ func build(s *State, c *content.Content, item string, res *Result) error {
 			break
 		}
 	}
-	if !found {
+	if !found && item != NapItem { // the hamac is free (retro campement.html: no cost listed); the wiki has no recipe for it
 		return refuse("Cette construction n'existe pas.")
 	}
 	if s.Inventory[item] > 0 {

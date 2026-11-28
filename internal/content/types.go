@@ -95,8 +95,9 @@ var MoveRetroIDs = map[string]int{"no": 36, "n": 37, "ne": 38, "e": 39, "o": 40,
 
 // CampBuildRetroIDs are the retro ids of the camp elements the player builds from campement.html
 // (GET /jeu/fabriquer_campement.html?id=<id>), by item: the id is the one of the object in the retro
-// (joueur/pages crawl-jeu_campement.html: abri de fortune 73). The hamac (405) is not listed: the remake still gives it with the camp.
-var CampBuildRetroIDs = map[string]int{"abri_de_fortune": 73}
+// (joueur/pages crawl-jeu_campement.html: abri de fortune 73, hamac 405 ; crawl-jeu_objectifs.html: image objets/75 of the
+// récupérateur d'eau). guess: the condition that makes a construction appear (here: always, as long as it is not built).
+var CampBuildRetroIDs = map[string]int{"abri_de_fortune": 73, "recuperateur_d_eau": 75, "hamac": 405}
 
 // The built-in actions (dolphin trip, coma exit) are not in the data files; their guessed retro ids come from this range.
 const BuiltinRetroIDMin, BuiltinRetroIDMax = 1990, 1999

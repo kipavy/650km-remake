@@ -29,10 +29,9 @@
                         </div>
 {{end}}
 
-{{/* [J]jouer.html:752-754. guess : le coma, le texte et l'icône de la maladie (la capture n'en montre pas). */}}
+{{/* [J]jouer.html:752-754. guess : le texte et l'icône de la maladie (la capture n'en montre pas). */}}
 {{define "bloc_maladie"}}
-                    {{if .InComa}}<p class="maladie-texte">Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</p>{{end}}
-                    {{with .Disease}}{{if $.InComa}}<br />{{end}}<div id="icone-maladie"></div><p class="maladie-texte">Vous êtes malade : {{.Name}}{{if .Effect}} ({{.Effect}}){{end}} jusqu'au {{.Until}}.</p>{{end}}
+                    {{with .Disease}}<div id="icone-maladie"></div><p class="maladie-texte">Vous êtes malade : {{.Name}}{{if .Effect}} ({{.Effect}}){{end}} jusqu'au {{.Until}}.</p>{{end}}
 {{end}}
 
 {{/* guess : la tuile du terrain (wiki) remplace l'image media/7/data/iles/<n>/ du rétro, dont on n'a qu'un exemplaire */}}

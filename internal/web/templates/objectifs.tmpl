@@ -6,8 +6,9 @@
   quand il n'y a pas de niveau suivant. Le passage de niveau revient sur cette page, comme le rétro.
 */}}{{define "content"}}
 <div id="message">
-    {{with .Flash}}{{if .Error}}<div id="message-erreur">{{range .Messages}}{{.}} {{end}}</div>{{else}}<div id="message-information">{{range .Messages}}<b>{{.}}</b><br />{{end}}</div>{{end}}{{end}}
+    {{with .Flash}}{{if .Error}}<div id="message-erreur">{{range .Messages}}{{.}} {{end}}</div>{{end}}{{end}}
     <div id="message-information">
+        {{with .Flash}}{{if not .Error}}{{range .Messages}}<b>{{.}}</b><br />{{end}}{{end}}{{end}}
         {{if .LastLevel}}Vous êtes au <b>niveau {{.LevelShown}}</b>. Il n'y a pas de niveau suivant pour le moment.{{else}}Vous êtes au <b>niveau {{.LevelShown}}</b>. Pour passer au niveau suivant, vous devez :{{end}}
     </div>
 </div>

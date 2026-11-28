@@ -82,11 +82,14 @@ func TestRealDataLevel1(t *testing.T) {
 	}
 
 	f := act("installer_son_campement")
-	if s := e.state(t); s.Camp == nil || s.Inventory[game.NapItem] != 1 {
-		t.Fatalf("after camp: camp %v, hamac %d", s.Camp, s.Inventory[game.NapItem])
+	if s := e.state(t); s.Camp == nil || s.Inventory[game.NapItem] != 0 {
+		t.Fatalf("after camp: camp %v, hamac %d (it is built from campement.html)", s.Camp, s.Inventory[game.NapItem])
 	}
-	if !strings.Contains(f.Text(), "Hamac") {
+	if !strings.Contains(f.Text(), "campement") {
 		t.Errorf("camp messages %q", f.Text())
+	}
+	if rec := e.ajaxGet(t, ck, "/jeu/fabriquer_campement.html?id=405", sameOrigin); rec.Code != http.StatusSeeOther || e.state(t).Inventory[game.NapItem] != 1 {
+		t.Fatalf("free hamac: %d, %d", rec.Code, e.state(t).Inventory[game.NapItem])
 	}
 
 	moves, gather := pathTo(c, e.state(t).Pos, "ceuillir_des_fruits", "recueillir_des_racines", "recolter_des_champignons")
@@ -124,5 +127,24 @@ func TestRealDataLevel1(t *testing.T) {
 	}
 	if s := e.state(t); s.Level != 2 || s.AptitudePoints != game.AptitudePointsPerLevel {
 		t.Errorf("level %d, points %d", s.Level, s.AptitudePoints)
+	}
+
+	// level 1 of the retro (data level 2): the objectives are met end to end, the abri and the water collector
+	// being built from campement.html (fabriquer_campement.html), then the level is passed from objectifs.html
+	e.setState(t, func(s *game.State) { s.Inventory["bois"], s.Inventory["feuille"], s.Inventory["pierre"] = 70, 110, 70 })
+	for _, id := range []string{"73", "75"} {
+		if rec := e.ajaxGet(t, ck, "/jeu/fabriquer_campement.html?id="+id, sameOrigin); rec.Code != http.StatusSeeOther {
+			t.Fatalf("build %s: %d", id, rec.Code)
+		}
+	}
+	if s := e.state(t); s.Inventory["abri_de_fortune"] != 1 || s.Inventory["recuperateur_d_eau"] != 1 || s.Inventory["bois"] != 50 || s.Inventory["feuille"] != 50 || s.Inventory["pierre"] != 55 {
+		t.Fatalf("after the builds: %v", s.Inventory)
+	}
+	if !strings.Contains(e.get(t, ck, "/jeu/objectifs.html"), `action="/jeu/niveau_suivant.html"`) {
+		t.Fatal("level 1 objectives met but no level-up button")
+	}
+	lf, _ = decodeFlash(e.postTo(t, ck, "/jeu/niveau_suivant.html", "/jeu/objectifs.html", url.Values{}).Value)
+	if lf.Error || e.state(t).Level != 3 {
+		t.Errorf("level-up to 3 refused: %v (level %d)", lf.Messages, e.state(t).Level)
 	}
 }

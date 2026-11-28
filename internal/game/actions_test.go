@@ -399,21 +399,28 @@ func TestAvailableListsMove(t *testing.T) {
 	}
 }
 
-func TestInstallCampGrantsHammock(t *testing.T) {
+func TestInstallCampDoesNotGrantHammock(t *testing.T) {
 	c := richMini(t)
 	s := newBeach(c)
 	res, err := Do(&s, c, config.Default(), NewRNG(1), Input{Action: "installer_son_campement"}, noon)
 	if err != nil {
 		t.Fatal(err)
 	}
-	if s.Inventory[NapItem] != 1 {
-		t.Errorf("hamac = %d, want 1", s.Inventory[NapItem])
+	// the retro builds the hamac from campement.html (Build), the camp does not bring it
+	if s.Inventory[NapItem] != 0 {
+		t.Errorf("hamac = %d, want 0", s.Inventory[NapItem])
 	}
-	if !reflect.DeepEqual(res.Messages, []string{"Vous trouvez 1 x campement.", "Vous recevez : Hamac."}) {
+	if !reflect.DeepEqual(res.Messages, []string{"Vous trouvez 1 x campement."}) {
 		t.Errorf("messages %q", res.Messages)
 	}
+	if hasAction(Available(&s, c, config.Default(), noon), "faire_une_sieste") {
+		t.Error("nap listed without a hamac")
+	}
+	if _, err := Build(&s, c, config.Default(), NapItem, noon); err != nil || s.Inventory[NapItem] != 1 {
+		t.Fatalf("free hamac: %v, %d", err, s.Inventory[NapItem])
+	}
 	if !hasAction(Available(&s, c, config.Default(), noon), "faire_une_sieste") {
-		t.Error("nap not listed after installing the camp")
+		t.Error("nap not listed once the hamac is built")
 	}
 }
 

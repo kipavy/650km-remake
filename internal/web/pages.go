@@ -613,6 +613,9 @@ func campCostRank(id string) int {
 	return len(campCostOrder)
 }
 
+// levelUpMessage is the retro text (#information of joueur/pages crawl-jeu_campement.html).
+const levelUpMessage = "Bravo, vous avez passé un niveau !"
+
 // campSecurity is the security of the camp. guess: only the abri de fortune (+5 points, retro text) counts.
 func campSecurity(st *game.State) int {
 	if st.Inventory["abri_de_fortune"] > 0 {
@@ -666,10 +669,15 @@ func (s *server) campement(w http.ResponseWriter, r *http.Request) {
 		if st.Inventory[id] > 0 {
 			continue
 		}
-		for _, rec := range c.Recipes {
-			if rec.Item != id {
-				continue
+		var found bool
+		var rec content.Recipe
+		for _, r := range c.Recipes {
+			if r.Item == id {
+				rec, found = r, true
+				break
 			}
+		}
+		if found || id == game.NapItem { // the hamac is free
 			e := campElement{ID: content.CampBuildRetroIDs[id], Name: strings.ToLower(s.name(id)), Image: s.image(id), Desc: campDescriptions[id]}
 			var needs []string
 			for need := range rec.Needs {
@@ -686,7 +694,6 @@ func (s *server) campement(w http.ResponseWriter, r *http.Request) {
 				e.Costs = append(e.Costs, campCost{Name: strings.ToLower(s.name(need)), Image: s.image(need), Qty: rec.Needs[need], Stock: st.Inventory[need]})
 			}
 			d.Builds = append(d.Builds, e)
-			break
 		}
 	}
 	for _, list := range [][]campElement{d.Elements, d.Builds} {
@@ -817,7 +824,7 @@ func (s *server) levelUpPost(page string) http.HandlerFunc {
 			if err := game.LevelUp(st, s.content, s.cfg, s.now()); err != nil {
 				return game.Result{}, err
 			}
-			return game.Result{Messages: []string{"Vous passez au niveau " + strconv.Itoa(st.Level) + " !"}}, nil
+			return game.Result{Messages: []string{levelUpMessage}}, nil
 		}, ""
 	})
 }
