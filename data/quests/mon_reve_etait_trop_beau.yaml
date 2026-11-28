@@ -1,0 +1,88 @@
+id: mon_reve_etait_trop_beau
+name: Mon rêve était trop beau
+page: Mon rêve était trop beau
+once: true
+unlocks: namoha
+steps:
+  - id: fouiller_le_sable
+    where:
+      terrain: plage
+    action:
+      name: Fouiller le sable
+      image: Fouiller_dans_le_sable.gif
+      retro_id: 4025
+      retro_id_source: guess
+    gives:
+      parchemin_use: 1
+    text: 'Vous trouvez un parchemin usé : il explique comment fabriquer un radeau creux.'
+    source: wiki
+  - id: pierre_ponce
+    where:
+      island: mokona
+      cell: B8
+    action:
+      name: Récolter une pierre ponce
+      image: Pierreponce.gif
+      retro_id: 4026
+      retro_id_source: guess
+    gives:
+      pierre_ponce: 1
+    source: wiki
+  - id: seve_de_cactus
+    where:
+      island: karaho
+      cell: C8
+    action:
+      name: Récolter de la sève de cactus
+      image: Seve.gif
+      retro_id: 4027
+      retro_id_source: guess
+    gives:
+      seve_de_cactus: 1
+    source: wiki
+  - id: algues_gluantes
+    where:
+      island: karaho
+      cell: B7
+    action:
+      name: Récolter des algues gluantes
+      image: Algues_gluantes.gif
+      retro_id: 4028
+      retro_id_source: guess
+    energy: 2
+    gives:
+      algues_gluantes: 15
+    repeat_until:
+      algues_gluantes: 150
+    source: guess
+  - id: radeau_creux
+    where:
+      camp: true
+    action:
+      name: Fabriquer le radeau creux
+      image: 84086202.gif
+      retro_id: 4029
+      retro_id_source: guess
+    needs:
+      parchemin_use: 1
+    consumes:
+      algues_gluantes: 150
+      pierre_ponce: 1
+      seve_de_cactus: 1
+    gives:
+      radeau_creux: 1
+    source: guess
+  - id: ile_mysterieuse
+    where:
+      island: melanah
+      cell: I5
+    action:
+      name: Aller sur l'île mystérieuse
+      image: Aller_sur_l'île_mystérieuse.gif
+      retro_id: 4030
+      retro_id_source: guess
+    consumes:
+      radeau_creux: 1
+    text: 'Votre radeau se brise sur les récifs, mais vous avez aperçu une île inconnue : Namoha. Le dauphin pourra désormais vous y conduire.'
+    source: wiki
+source: wiki

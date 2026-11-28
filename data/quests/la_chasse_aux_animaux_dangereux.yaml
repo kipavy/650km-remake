@@ -1,0 +1,58 @@
+id: la_chasse_aux_animaux_dangereux
+name: La chasse aux animaux dangereux
+page: La chasse aux animaux dangereux
+once: true
+steps:
+  - id: ramasser
+    where:
+      terrain: ruine
+    action:
+      name: Ramasser ce qui traine
+      image: Ramasser_ce_qui_traine.gif
+      retro_id: 4012
+      retro_id_source: guess
+    gives:
+      parchemin_ensanglante: 1
+    text: Mais pourquoi tout le monde se dirige vers les ruines ? Forcément quand il y a du monde ça attire les bêtes...
+    source: wiki
+  - id: amanites
+    where:
+      terrain: colline
+    action:
+      name: Ramasser des amanites phalloïdes
+      image: Ramasser_des_amanites_phalloïdes.gif
+      retro_id: 4013
+      retro_id_source: guess
+    needs:
+      gant_vert: 1
+      parchemin_tachete_de_rouge: 1
+    energy: 2
+    gives:
+      amanite_phalloide: 10
+    repeat_until:
+      amanite_phalloide: 50
+    source: wiki
+  - id: chasser
+    where:
+      terrain: jungle
+    action:
+      name: Chasser des animaux puissants
+      image: Chasser_des_animaux_puissants.gif
+      retro_id: 4014
+      retro_id_source: guess
+    equipped:
+      - lance_empoisonnee
+    consumes:
+      parchemin_ensanglante: 1
+      parchemin_tachete_de_rouge: 1
+    energy: 5
+    gives:
+      fleches: 20
+      fleches_des_anciens: 20
+      lame_en_fer: 2
+      manuel_de_survie_5: 1
+      viande: 500
+    ap: 200
+    text: Vous abattez le sanglier furieux !
+    source: wiki
+source: wiki

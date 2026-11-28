@@ -30,7 +30,7 @@ func (s *server) playerChrome(st *game.State) *playerChrome {
 	t, _ := game.TerrainAt(s.content, st.Pos)
 	is := s.content.Islands[st.Pos.Island]
 	pc := &playerChrome{Banner: imgURL(t.Banner), Terrain: t.Name, Island: is.Name}
-	for row := 0; row < 9; row++ {
+	for row := 0; row < 9 && st.Ruin == nil; row++ { // no map in the ruins (wiki: Ruines, plan 4b)
 		for col := 0; col < 9; col++ {
 			p := game.Pos{Island: st.Pos.Island, Row: row, Col: col}
 			cell := miniCell{Class: "element", Here: p == st.Pos, Camp: st.Camp != nil && *st.Camp == p}

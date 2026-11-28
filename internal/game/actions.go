@@ -36,6 +36,7 @@ type Result struct {
 	Messages []string
 	Found    map[string]int
 	Combat   *Combat // fight sheet, nil without a fight
+	Reload   bool    // the page changes mode (into or out of the ruins): the AJAX answer reloads jouer.html
 }
 
 var dirDelta = map[string][2]int{
@@ -369,6 +370,7 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 			return err
 		}
 		findBookOnCell(s, c, cfg, r, res)
+		questOnMove(s, c, cfg, now, res) // 4b: pieces of the treasure map (own RNG, the request one is untouched)
 		moveEncounter(s, c, cfg, r, now, res)
 		return nil
 	case "hunt", "hunt_marine":

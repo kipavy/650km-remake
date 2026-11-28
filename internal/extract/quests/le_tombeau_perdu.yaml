@@ -1,0 +1,42 @@
+# Relu à la main dans « Le tombeau perdu.wiki » (après « Le chemin du pirate »), étapes condensées : la loupe (objet du
+# plan 4a) n'est pas exigée tant qu'elle n'est pas dans le contenu ; la grotte humide (barrage, torche, corniche, ours
+# polaire, flux de lave...) est réduite au barrage et au mal de tête ; la dernière étape donne les 1 220 points
+# d'aventure de la quête (Points d'aventure.wiki).
+id: le_tombeau_perdu
+name: Le tombeau perdu
+page: Le tombeau perdu
+once: true
+requires: [le_chemin_du_pirate]
+source: wiki
+steps:
+  - id: tube_en_bois
+    where: {island: shaolan, cell: G7}
+    action: {name: Récupérer le tube en bois dans l'arbre creux}
+    gives: {parchemin_verdatre_de_brigand: 1}
+    source: wiki
+  - id: lieu_cache
+    where: {island: namoha, cell: A9}
+    action: {name: Chercher un lieu caché dans le bateau}
+    source: wiki
+  - id: panneau_secret
+    where: {island: namoha, cell: A9}
+    action: {name: Ouvrir le panneau secret}
+    energy: 30
+    consumes: {marteau_pointe: 1}
+    gives: {panneau_en_bois_grave: 1}
+    source: wiki
+  - id: barrage
+    where: {island: shaolan, cell: B7}
+    action: {name: Faire un barrage}
+    energy: 30
+    consumes: {argile: 2000, algues_gluantes: 2000, pierre: 2000}
+    source: wiki
+  - id: tombeau
+    where: {island: shaolan, cell: B7}
+    action: {name: Entrer dans le tombeau perdu}
+    needs: {panneau_en_bois_grave: 1}
+    gives: {piece_d_or: 1}
+    vitals: {sante: 100}
+    ap: 1220
+    text: "Vous voici devant le tombeau de Rackham, le pirate à la barbe pourpre."
+    source: wiki

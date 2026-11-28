@@ -1,7 +1,7 @@
 package extract
 
 import (
-	"strings"
+	"regexp"
 	"testing"
 
 	"km650/internal/content"
@@ -69,16 +69,16 @@ func TestQuestItemsExtracted(t *testing.T) {
 	}
 }
 
-// The world steps of the sub-plans write only the files they own (plan 4, distribution table).
+// The world steps of the sub-plans write only the files they own (plan 4, « Exécution parallèle »).
 func TestWorldStepsEmpty(t *testing.T) {
 	b, _, err := Extract(wikiDir)
 	if err != nil {
 		t.Fatal(err)
 	}
-	owned := map[string]bool{"events.yaml": true, "haka.yaml": true, "tickets.yaml": true, "nowel.yaml": true, "ancients.yaml": true}
+	owned := regexp.MustCompile(`^(events|haka|tickets|nowel|ancients)\.yaml$|^islands/nowel\.yaml$|^(ruins|quests)/[a-z0-9_]+\.yaml$`)
 	for name := range b.Files {
-		if !owned[name] && !strings.HasPrefix(name, "ruins/") && !strings.HasPrefix(name, "quests/") {
-			t.Errorf("file %s is owned by no sub-plan", name)
+		if !owned.MatchString(name) {
+			t.Errorf("file %s is not owned by a sub-plan", name)
 		}
 	}
 }

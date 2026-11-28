@@ -1,0 +1,22 @@
+id: preparer_un_cafe_chaud
+name: Préparer un café chaud
+page: Préparer un café chaud
+steps:
+  - id: cafe_chaud
+    where:
+      terrain: temple_des_devs
+    action:
+      name: Préparer un café chaud
+      image: Cafe_chaud.gif
+      retro_id: 4035
+      retro_id_source: guess
+    consumes:
+      gobelet_a_cafe: 1
+      graines_de_guarana: 1
+      sucre: 5
+      touillette_a_cafe: 1
+    gives:
+      cafe_chaud: 1
+    text: 'Quand c''est froid, c''est pas bon... Le vôtre est brûlant : ça remet bien d''aplomb !'
+    source: wiki
+source: wiki

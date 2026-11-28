@@ -1,0 +1,59 @@
+id: omelette
+name: Omelette
+page: Omelette
+steps:
+  - id: oeuf_geant
+    where:
+      island: mokona
+      cell: B7
+    action:
+      name: Ramasser un œuf géant
+      image: Ramasser_un_oeuf_géant.gif
+      retro_id: 4031
+      retro_id_source: guess
+    gives:
+      oeuf_geant: 1
+    text: Imaginez un peu la taille de l'omelette que l'on pourrait faire avec ça !
+    source: wiki
+  - id: rechauffer
+    where:
+      camp: true
+    action:
+      name: Réchauffer votre oeuf
+      image: Oeuf_géant_coloré.gif
+      retro_id: 4032
+      retro_id_source: guess
+    needs:
+      oeuf_geant: 1
+    repeat: 5
+    daily: true
+    text: Il faut juste faire en sorte que ça ne refroidisse pas...
+    source: wiki
+  - id: nourrir
+    where:
+      camp: true
+    action:
+      name: Nourrir le bébé dino (100 viandes)
+      image: Nourrir_le_bébé_dino_(100_viandes).gif
+      retro_id: 4033
+      retro_id_source: guess
+    consumes:
+      viande: 100
+    repeat: 3
+    daily: true
+    source: wiki
+  - id: petit_dino
+    where:
+      camp: true
+    action:
+      name: Accueillir le petit dino
+      image: Petit_dino.gif
+      retro_id: 4034
+      retro_id_source: guess
+    consumes:
+      oeuf_geant: 1
+    gives:
+      petit_dino: 1
+    text: 'Le bébé dino a grandi : voici votre petit dino.'
+    source: guess
+source: wiki
