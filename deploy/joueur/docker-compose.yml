@@ -1,5 +1,5 @@
 # Autonomous 650km rétro player + capture, for the owner's account (archiving/preservation).
-# chromium: browser with a web GUI (KasmVNC) where the owner logs in once; CDP stays inside the pod.
+# chromium: browser with a web GUI where the owner logs in once; CDP stays inside the pod.
 # joueur: connects to that browser over CDP, plays spaced sessions from plan.json, saves captures.
 services:
   chromium:
@@ -26,11 +26,13 @@ services:
     image: node:24-bookworm-slim
     container_name: km650-joueur
     restart: unless-stopped
+    user: "1000:1000"
     network_mode: service:chromium   # reaches CDP on 127.0.0.1:9222
     depends_on: [chromium]
     working_dir: /app
     environment:
       TZ: Europe/Paris
+      HOME: /tmp
     volumes:
       - ./:/app
       - /srv/650km/joueur:/data

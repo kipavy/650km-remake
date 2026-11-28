@@ -5,3 +5,4 @@
 *.db-shm
 config.yaml
 /bin/
+deploy/joueur/.env
