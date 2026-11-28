@@ -137,6 +137,7 @@ async function cycle(page) {
   if (prog.planId !== plan.id) { prog.index = 0; prog.rep = 0; prog.planId = plan.id; }
   let st = await load(page);
   writeJSON(`${D}/status.json`, { t: now(), ...st, plan: { id: plan.id, enabled: plan.enabled, index: prog.index, steps: plan.steps.length } });
+  log({ releve: true, energie: st.energie, jauges: st.jauges.map((j) => j.txt + ' ' + j.w), position: st.position });
   await snapshot(page, st, 'cycle');
   await crawl(page);
   if (/coma/.test(st.url)) {
