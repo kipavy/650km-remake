@@ -140,7 +140,7 @@ func Report(c *content.Content, cfg config.Config) string {
 		{"travel.energy", fmt.Sprint(cfg.Travel.Energy)},
 		{"craft_energy", fmt.Sprint(cfg.CraftEnergy)},
 		{"energy.mode (retro : palier ; continu = V2)", cfg.EnergyMode},
-		{"energy.tick (durée et alignement du palier, deviné)", cfg.EnergyTick.String()},
+		{"energy.tick (palier à chaque heure pleine, relevé)", cfg.EnergyTick.String()},
 		{"energy.every (mode continu seulement)", cfg.EnergyRegenEvery.String()},
 		{"gain « campement » de l'installation (sans image)", "aucune"},
 		{"se_deplacer hors jungle (2 %)", fmt.Sprint(c.Actions["se_deplacer"].Energy)},

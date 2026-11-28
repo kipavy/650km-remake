@@ -63,7 +63,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | travel.energy | 5 |
 | craft_energy | 0 |
 | energy.mode (retro : palier ; continu = V2) | hourly |
-| energy.tick (durée et alignement du palier, deviné) | 1h0m0s |
+| energy.tick (palier à chaque heure pleine, relevé) | 1h0m0s |
 | energy.every (mode continu seulement) | 1h0m0s |
 | gain « campement » de l'installation (sans image) | aucune |
 | se_deplacer hors jungle (2 %) | 2 |

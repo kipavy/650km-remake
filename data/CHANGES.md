@@ -351,8 +351,8 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
   - Le gain « campement » de l'installation n'a pas d'image (`guess`).
 - **`items.yaml`** : `graines_de_guarana` n'agit que si l'énergie est de 50 % ou moins (`use.max_energy: 50`, `retro`, boutique.html:300).
 - **Config** : `coma.duration` 1 h (V2 : 4 h) ; énergie par palier (`energy.mode: hourly`, +30 % à chaque palier, V2 : continu 15 %/h) ;
-  la durée du palier (`energy.tick`, 1 h) et son alignement (multiples du palier depuis minuit local) sont des `guess` : les relevés
-  montrent 43 % à 12:27 comme à 13:01 (pas de palier à 13:00) et un seul palier entre 13:43 et 14:19 (2 h aux heures paires non exclu).
+  la durée du palier (`energy.tick`, 1 h, `retro` : paliers vus à 14:00, 15:00 et 16:00) et son alignement (heures pleines) ;
+  exception inexpliquée : pas de palier à 13:00, 53 min après un réveil de coma.
   L'alignement « depuis le réveil » n'est pas implémenté ; ramassage 5 %, déplacement 2 %.
 - **Vérifié, inchangé** : fruits et légumes `spoil_per_day: 5` (déjà conforme au rétro) ; sieste du hamac : une fois par jour, +100 %
   d'énergie et +20 % de santé (déjà conforme). Le hamac se construit gratuitement depuis `campement.html` (comme le rétro), il n'est plus donné à l'installation.

@@ -16,8 +16,8 @@ time:
 
 energy:
   mode: "hourly"           # retro, observed 2026-11-28: +regen at once on each tick, not continuous (V2: "continuous", regen: 15, every: "1h")
-  tick: "1h"               # guess: length of a tick, aligned on multiples of it from the local midnight (time.timezone). The readings
-                           # show no tick at 13:00 and one between 13:43 and 14:19: 2h (even hours) is not ruled out
+  tick: "1h"               # retro: one tick on each full hour (14:00, 15:00, 16:00 observed on 2026-11-28), aligned on
+                           # multiples of it from the local midnight. Unexplained: no tick at 13:00, 53 min after a coma wake-up
   regen: 30                # retro: +30 % per tick (V2: 15 %/h)
   every: "1h"              # continuous mode only: points regained every `every`
 
