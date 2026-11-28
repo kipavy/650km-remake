@@ -1,0 +1,462 @@
+events:
+  - id: operation_tempete_de_feuilles
+    name: Opération tempête de feuilles
+    kind: weekend
+    text: Le nombre de Feuilles que les joueurs obtiennent est doublé.
+    date: 07/09/2007 - 10/09/2007
+    effects:
+      - type: gather_mult
+        resources:
+          - feuille
+        mult: 2
+    source: wiki
+  - id: des_artefacts_comme_a_la_brocante
+    name: Des artefacts comme à la brocante
+    kind: weekend
+    text: L'action Chercher des objets civilisés ne coûte que la moitié du pourcentage d'énergie habituel.
+    date: 14/09/2007 - 17/09/2007
+    effects:
+      - type: energy_mult
+        actions:
+          - rechercher_un_objet_civilise
+        mult: 0.5
+    source: wiki
+  - id: week_end_bidouille
+    name: Week-end bidouille
+    kind: weekend
+    text: 'Le fer de hache, le fer de pioche, le gros fer de masse, la lame en fer, le petit fer de masse et la pointe en tôle sont trouvables avec l''action Chercher des objets civilisés. Il est possible de récupérer des objets spéciaux en plus des gains habituels en vainquant certains animaux : grizzly : bottes de conquistador panthère : kit de couture ours brun : boîte de pansements tigre : 5 sachets de thé calamar géant : poste à soudure'
+    date: 28/09/2007 - 01/10/2007
+    effects:
+      - type: extra_loot
+        animal: grizzly
+        loot:
+          bottes_de_conquistador: 1
+      - type: extra_loot
+        animal: panthere_noire
+        loot:
+          kit_de_couture: 1
+      - type: extra_loot
+        animal: ours_brun
+        loot:
+          boite_de_pansements: 1
+      - type: extra_loot
+        animal: tigre
+        loot:
+          sachet_de_the: 5
+      - type: extra_loot
+        animal: calamar_geant
+        loot:
+          poste_a_soudure: 1
+    ignored:
+      - fers d'outils trouvables avec « Chercher des objets civilisés » (fouille non modélisée)
+    source: wiki
+  - id: rahan
+    name: Rahan
+    kind: weekend
+    text: La construction des douches coûte deux fois moins de ressources. Il est possible de gagner un Squelette d'animal en vainquant un Lynx
+    date: 19/10/2007 - 22/10/2007
+    effects:
+      - type: extra_loot
+        animal: lynx
+        loot:
+          squelette_d_animal: 1
+    ignored:
+      - construction des douches à moitié prix (coûts de fabrication non modulés)
+    source: wiki
+  - id: tabernacle
+    name: Tabernacle !
+    kind: weekend
+    text: Les ressources sont doublées lors du ramassage du bois ou coupage du bois.
+    date: 09/11/2007 - 12/11/2007
+    effects:
+      - type: gather_mult
+        actions:
+          - ramasser_du_bois
+          - couper_du_bois
+        mult: 2
+    source: wiki
+  - id: intolerable_vie_de_poisson
+    name: Intolérable vie de poisson
+    kind: weekend
+    text: La quantité de tôle récupérée est multipliée par 3 et l'action de pêche double le nombre de Poissons trouvés.
+    date: 23/11/2007 - 26/11/2007
+    effects:
+      - type: gather_mult
+        resources:
+          - tole
+        mult: 3
+    ignored:
+      - pêche x2 (« Pêcher » n'est pas un ramassage dans le remake)
+    source: wiki
+  - id: scout_toujours_prets
+    name: SCOUT TOUJOURS PRÊTS !!
+    kind: weekend
+    text: L'aptitude Scout augmente de 5 fois son bonus de ramassage de bois, feuille et pierre.
+    date: 30/11/2007 - 03/12/2007
+    effects:
+      - type: aptitude_mult
+        aptitude: scout
+        mult: 5
+    source: wiki
+  - id: de_l_huile_de_coude_dans_les_semelles
+    name: De l'huile de coude dans les semelles !
+    kind: weekend
+    text: Chaque déplacement et action vous fatigue de moitié que le pourcentage d'énergie habituel.
+    date: 19/12/2007 - 02/01/2008
+    effects:
+      - type: energy_mult
+        mult: 0.5
+    source: wiki
+  - id: vive_2008
+    name: 2007 se termine... VIVE 2008 !
+    kind: weekend
+    text: Toutes les actions de ramassage (y compris sur les bateaux et les ruines) donnent 5 fois plus de ressources. Un animal fournit un objet spécial si on le chasse avec succès. L'animal était le lapin sauvage et l'objet spécial le pet de lapin. Une arme des anciens peut se trouver comme n'importe quel artefact. C'était l'épée de cérémonie. Un animal marin a avalé quelque chose de lourd. C'était l'armure complète de conquistador (casque + armure + bottes). Enfin, des objets voient leur coût de construction revu à la baisse de manière définitive (bêche, petit filet de pêche, mortier-pilon, râpe à légume) ou sont désormais, pour le même taux, constructibles par lot de 2 (colle d'os, pointe en tôle, sucre) ou de 3 (élastique).
+    date: 27/12/2007 - 02/01/2008
+    effects:
+      - type: gather_mult
+        mult: 5
+      - type: extra_loot
+        animal: lapin
+        loot:
+          pet_de_lapin: 1
+    ignored:
+      - épée de cérémonie trouvable comme artefact (fouille non modélisée)
+      - armure de conquistador avalée par un animal marin (animal non précisé)
+      - baisse définitive de coûts de fabrication
+    source: wiki
+  - id: mon_doux_logis
+    name: Mon doux logis !
+    kind: weekend
+    text: Toutes les actions de récolte du campement donnent 10 fois plus de ressources.
+    date: 25/01/2008 - 28/01/2008
+    effects:
+      - type: camp_mult
+        mult: 10
+    source: wiki
+  - id: quand_on_veut_tisser_faut_pas_s_priver
+    name: Quand on veut tisser faut pas s'priver !
+    kind: weekend
+    text: Le ramassage de Tissu et de feuilles est multiplié par 5.
+    date: 08/02/2008 - 11/02/2008
+    effects:
+      - type: gather_mult
+        resources:
+          - tissu
+          - feuille
+        mult: 5
+    source: wiki
+  - id: alors_bonne_prise
+    name: Alors? bonne prise?
+    kind: weekend
+    text: Ramasser les pièges offre 10 fois plus de Viande Et l'action Ramasser des ossements offre 5 fois plus d'Os
+    date: 15/02/2008 - 18/02/2008
+    effects:
+      - type: gather_mult
+        actions:
+          - ramasser_des_ossements
+        mult: 5
+    ignored:
+      - viande x10 au relevé des pièges (les pièges ne passent pas par le ramassage)
+    source: wiki
+  - id: des_trucs_et_des_bidules
+    name: Des trucs et des bidules...
+    kind: weekend
+    text: L'action ramasser des pierres et excaver des pierres rapportent 5 fois plus de pierre.
+    date: 22/02/2008 - 26/02/2008
+    effects:
+      - type: gather_mult
+        actions:
+          - ramasser_des_pierres
+          - excaver_des_pierres
+        mult: 5
+    source: wiki
+  - id: c_est_bien_de_les_avoir
+    name: C'est bien de les avoir !
+    kind: weekend
+    text: L'action ramasser du bois et couper du bois rapporte 5 fois plus de Bois.
+    date: 29/02/2008 - 03/03/2008
+    effects:
+      - type: gather_mult
+        actions:
+          - ramasser_du_bois
+          - couper_du_bois
+        mult: 5
+    source: wiki
+  - id: tous_a_la_plage
+    name: Tous à la plage
+    kind: weekend
+    text: Sur les Plages, les actions Ramasser des galets, Ramasser des coquillages et Pêcher doublent leur récompense de Pierres, Coquillages et de Poissons.
+    date: 05/02/2010 - 08/02/2010
+    effects:
+      - type: gather_mult
+        actions:
+          - ramasser_des_galets
+          - ramasser_des_coquillages
+        mult: 2
+    ignored:
+      - limité aux plages (appliqué partout)
+      - pêche x2 (« Pêcher » n'est pas un ramassage dans le remake)
+    source: wiki
+  - id: aie_ouille_ouille
+    name: Aïe ouille ouille, ça pique...
+    kind: micro
+    text: Les fugus mis KO offrent 2 fils et aiguilles.
+    date: 29/01/2008, 11 h 15 - 13 h 15
+    effects:
+      - type: extra_loot
+        animal: fugu
+        loot:
+          fil_et_aiguille: 2
+    source: wiki
+  - id: ou_sont_donc_passes_tous_ces_drapeaux
+    name: Où sont donc passés tous ces drapeaux ?
+    kind: micro
+    text: L'action ramasser du tissu pirate rapporte 3 fois plus de Tissu.
+    date: 02/03/2008, 17 h 00 - 19 h 35
+    effects:
+      - type: gather_mult
+        actions:
+          - rechercher_du_vieux_tissu_pirate
+        mult: 3
+    source: wiki
+  - id: miel_carre_et_blanc
+    name: Le jour où les abeilles produiront du miel carré et blanc... Je ferai bien attention à ne pas tomber dans le coma...
+    kind: micro
+    text: Les ours bruns mis KO laissaient tomber 2 morceaux de sucre. Les moustiques tigres mis KO laissaient tomber 1 touillette à café.
+    date: 28/01/2008, 00 h 01 - 08 h 00
+    effects:
+      - type: extra_loot
+        animal: ours_brun
+        loot:
+          sucre: 2
+      - type: extra_loot
+        animal: moustique_tigre
+        loot:
+          touillette_a_cafe: 1
+    source: wiki
+  - id: plante_precieuse
+    name: Sous une pierre taillée, j'ai trouvé une plante précieuse...
+    kind: micro
+    text: L'action ramasser des pierres des fondations rapportait du houx à la place des pierres.
+    date: 28/01/2008, 23 h 00 - 23 h 15
+    effects:
+      - type: gather_replace
+        actions:
+          - recuperer_des_pierres_des_fondations
+        replace: houx
+    source: wiki
+  - id: petit_dejeuner
+    name: C'est l'heure du petit déjeuner...
+    kind: micro
+    text: L'action ramasser des oeufs rapportait 6 fois plus de viande.
+    date: 27/01/2008, 08 h 30 - 10 h 30
+    effects:
+      - type: gather_mult
+        actions:
+          - ramasser_des_oeufs
+        mult: 6
+    source: wiki
+  - id: ciel_argente
+    name: J'ai vu le ciel briller d'un puissant éclat argenté...
+    kind: micro
+    text: Les cerfs mis KO laissaient tomber 40 tôles.
+    date: 27/01/2008, 01 h 35 - 03 h 50
+    effects:
+      - type: extra_loot
+        animal: cerf
+        loot:
+          tole: 40
+    source: wiki
+  - id: passes_dans_le_pre
+    name: Pourquoi sont-ils passés dans le pré manger tout le...
+    kind: micro
+    text: Les loups mis KO laissaient tomber 1 sucre. Les renards mis KO laissaient tomber 1 piège à loup. Les belettes mises KO laissaient tomber 1 calot en toile.
+    date: 26/01/2008, 02 h 35 - 04 h 00
+    effects:
+      - type: extra_loot
+        animal: loup
+        loot:
+          sucre: 1
+      - type: extra_loot
+        animal: renard
+        loot:
+          piege_a_loup: 1
+      - type: extra_loot
+        animal: belette
+        loot:
+          calot_en_toile: 1
+    source: wiki
+  - id: par_milliers
+    name: Et c'est par milliers qu'ils dévorèrent le bois de la forêt...
+    kind: micro
+    text: Les termites carnivores mis KO laissaient tomber 40 bois.
+    date: 26/01/2008, 13 h 05 - 13 h 55
+    effects:
+      - type: extra_loot
+        animal: termites_carnivores
+        loot:
+          bois: 40
+    source: wiki
+  - id: soleil_de_plomb
+    name: Le frère de Denver sèche sous ce soleil de plomb...
+    kind: micro
+    text: L'action ramasser des os rapportait 3 fois plus d'os.
+    date: 26/01/2008, 15 h 15 - 16 h 15
+    effects:
+      - type: gather_mult
+        actions:
+          - ramasser_des_ossements
+        mult: 3
+    source: wiki
+  - id: toile_en_ficelle
+    name: J'ai vu un moustique pris dans une toile en ficelle, pas vous ?
+    kind: micro
+    text: Les moustiques tigres mis KO laissaient tomber 2 unités de ficelle.
+    date: 25/01/2008, 10 h 00 - 11 h 00
+    effects:
+      - type: extra_loot
+        animal: moustique_tigre
+        loot:
+          ficelle: 2
+    source: wiki
+  - id: slip_qui_sent_la_rose
+    name: C'est marrant un singe avec un slip qui sent la rose, même quand c'est pas un singe...
+    kind: micro
+    text: Les nasiques mis KO laissaient tomber 1 slip d'Angelstar et une lingette parfumée.
+    date: 25/01/2008, 12 h 00 - 14 h 00
+    effects:
+      - type: extra_loot
+        animal: nasique
+        loot:
+          lingette_parfumee: 1
+          slip_d_angelstar: 1
+    source: wiki
+  - id: pauvre_capitaine
+    name: Décidément ce grizzly est hargneux et méchant. Pauvre capitaine...
+    kind: micro
+    text: Les grizzlys mis KO laissaient tomber 1 tricorne, 1 veste pirate, un pantalon pirate, 1 paire de bottes pirate et un sabre pirate.
+    date: 25/01/2008, 14 h 30 - 15 h 30
+    effects:
+      - type: extra_loot
+        animal: grizzly
+        loot:
+          bottes_de_pirate: 1
+          pantalon_de_pirate: 1
+          sabre_pirate: 1
+          tricorne_de_pirate: 1
+          veste_de_pirate: 1
+    source: wiki
+  - id: caniche
+    name: J'ai vu un caniche courir très vite en traînant une hache dans sa gueule...
+    kind: micro
+    text: Les chiens sauvages mis KO laissaient tomber une hache de cérémonie.
+    date: 25/01/2008, 16 h 05 - 16 h 15
+    effects:
+      - type: extra_loot
+        animal: chien_sauvage
+        loot:
+          hache_de_ceremonie: 1
+    source: wiki
+  - id: crocs_de_loulou
+    name: Ca pique les crocs de Loulou depuis qu'ils sont affutés
+    kind: micro
+    text: Les loups mis KO laissaient tomber 1 pierre d'affutage.
+    date: 25/01/2008, 17 h 20 - 18 h 10
+    effects:
+      - type: extra_loot
+        animal: loup
+        loot:
+          pierre_d_affutage: 1
+    source: wiki
+  - id: petit_lapin
+    name: Etrange ce petit lapin...
+    kind: micro
+    text: Les lapins mis KO laissaient tomber le slip d'Angelstar.
+    date: 24/01/2008, 17 h 15 - 18 h 15
+    effects:
+      - type: extra_loot
+        animal: lapin
+        loot:
+          slip_d_angelstar: 1
+    source: wiki
+  - id: crustace
+    name: Hé hé, j'ai cru voir un crustacé tenant une peau entre ses pinces
+    kind: micro
+    text: Les crabes mis KO laissaient tomber 2 pièces de cuir.
+    date: 24/01/2008, 20 h 55 - 21 h 55
+    effects:
+      - type: extra_loot
+        animal: crabe
+        loot:
+          piece_de_cuir: 2
+    source: wiki
+  - id: homme_en_armure
+    name: Il paraît qu'un ursidé géant aurait mangé un homme en armure...
+    kind: micro
+    text: Les grizzlys mis KO laissaient tomber 1 casque de conquistador, 1 armure de conquistador et une paire de bottes de conquistador.
+    date: 24/01/2008, 22 h 45 - 23 h 30
+    effects:
+      - type: extra_loot
+        animal: grizzly
+        loot:
+          armure_de_conquistador: 1
+          bottes_de_conquistador: 1
+          casque_de_conquistador: 1
+    source: wiki
+  - id: le_souci_de_mieux_faire
+    name: Le souci de mieux faire...
+    kind: micro
+    text: 'de 13 h 00 à 19 h 00 : On ramassait 5 fois plus de bois.'
+    date: 15/01/2008, 13 h 00 - 19 h 00
+    effects:
+      - type: gather_mult
+        resources:
+          - bois
+        mult: 5
+    source: wiki
+items:
+  - id: kit_de_couture
+    name: Kit de couture
+    image: Kit_de_couture.gif
+    category: artefact
+    subcategory: amelioration
+    slot: ""
+    durability: 0
+    book_level: 0
+    source: wiki
+  - id: pierre_d_affutage
+    name: Pierre d'affûtage
+    image: Pierre_d'affûtage.gif
+    category: artefact
+    subcategory: amelioration
+    slot: ""
+    durability: 0
+    book_level: 0
+    source: wiki
+  - id: fil_et_aiguille
+    name: Fil et aiguille
+    image: Fil_et_aiguille.gif
+    category: artefact
+    subcategory: amelioration
+    slot: ""
+    durability: 0
+    book_level: 0
+    source: wiki
+  - id: boite_de_pansements
+    name: Boîte de pansements
+    image: Boîte_de_pansements.gif
+    category: artefact
+    subcategory: caracteristique
+    slot: ""
+    durability: 0
+    book_level: 0
+    source: wiki
+  - id: squelette_d_animal
+    name: Squelette d'animal
+    image: Squelette_d'animal.gif
+    category: artefact
+    subcategory: ressource
+    slot: ""
+    durability: 0
+    book_level: 0
+    source: wiki

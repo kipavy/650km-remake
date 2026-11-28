@@ -323,6 +323,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 		LevelShown: max(st.Level-1, 0),
 	}
 	d.Player = s.playerChrome(st)
+	d.Monde = s.monde(r, st) // plan 4: jouer.html is built here, not by s.base
 	d.AtCamp = st.Camp != nil && *st.Camp == st.Pos
 	if uid, ok := currentUser(r); ok {
 		var err error

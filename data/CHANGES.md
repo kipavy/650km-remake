@@ -374,7 +374,27 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
 
 ## Plan 4a — événements et Pirogue de Haka
 
-_(Section réservée au plan 4a.)_
+- **Catalogue des événements** (`events.yaml`, `source: wiki`) : 15 mini-événements du week-end et 18 micro-événements de
+  `Mini-évènements.wiki`. Les effets sont transcrits à la main depuis le texte du wiki (`internal/extract/events.go`) ; l'extracteur
+  vérifie que chaque titre figure sur la page et en reprend la description. Types d'effet : `gather_mult` (action ou ressource),
+  `energy_mult`, `aptitude_mult` (Scout ×5), `extra_loot`, `gather_replace` (pierres des fondations → houx), `camp_mult` (×10).
+- **Effets non modélisés**, listés dans `extract-log.md` (rubrique « Événements ») et ignorés : coûts de fabrication réduits, objets
+  trouvables par la fouille, appel à l'aide, bains, pièges et filets (ils ne passent pas par le ramassage), « Pêcher » (pêche à la
+  canne, hors ramassage). Les événements sans aucun effet modélisable ne sont pas au catalogue (Week-end de folie, Week-end criage,
+  La pêche miraculeuse…), ni ceux d'autres sous-plans (ouverture de Nowel, des ruines). « Tous à la plage » s'applique partout, pas
+  seulement sur les plages. Le micro-événement du castor (« bouteille d'alcool ») n'est pas repris.
+- **Objets donnés par un événement** absents des autres fichiers (kit de couture, pierre d'affûtage, fil et aiguille, boîte de
+  pansements, squelette d'animal) : définis dans `events.yaml` (`items`, nom et icône `wiki`), sans usage modélisé. Correspondances
+  `guess` : « panthère » → panthère noire, « lapin sauvage » → lapin, « tricorne/veste/pantalon/bottes pirate » → objets « de pirate ».
+- **Calendrier** (`guess`, `config.yaml` `events:`) : un week-end sur deux en moyenne (`weekend_chance: 0.5`) a un mini-événement,
+  du vendredi 12:00 au lundi 12:00 (`wiki`, heure de Paris) ; 0 à 2 micro-événements par jour (`micro_per_day`), qui commencent
+  entre 8 h et 23 h et durent 15 à 120 min (`wiki`). Les tirages viennent de `world.seed` et de la date : tous les joueurs voient les
+  mêmes événements. Une dérogation `event` (plan 5, `game.EventByID`) force un événement du catalogue sur sa fenêtre, ou l'annule.
+- **Effets cumulés** : les multiplicateurs de plusieurs événements se multiplient ; le coût d'énergie est arrondi au supérieur
+  (2 % × 0,5 = 1 %, 5 % × 0,5 = 3 %), jamais négatif.
+- **Bandeau** (`bloc_monde_bandeau`, `guess` : aucune capture n'en montre) : `div#evenement` au-dessus de l'environnement, aux couleurs
+  de `#message-information`, sur toutes les pages de jeu. Il donne la phrase de l'événement ; la description du wiki n'est ajoutée
+  que pour un mini-événement dont tous les effets sont modélisés (un micro-événement reste une devinette).
 
 ---
 
