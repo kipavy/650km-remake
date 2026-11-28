@@ -1,5 +1,7 @@
 package game
 
+import "time"
+
 // Values of the social pages, each with its source (docs/research/2026-11-27-mecaniques.md §11, forum:46409, refonte of
 // the friends of 01/10/2008, and the capture of the retro of 2026-11-28).
 
@@ -25,3 +27,14 @@ func MaxFriends(s *State) int {
 	n := max(s.Level-1, 0) * s.Aptitudes[AppelALAide] / 10
 	return min(max(n, MinFriends), MaxFriendsCap)
 }
+
+// SurvivorWindow is how recently a player passing by must have played to be found (guess: « présent dans les dernières
+// 24 h » of mécaniques §11, approximated by the last change of his state).
+const SurvivorWindow = 24 * time.Hour
+
+// SurvivorTerrains are the cells where a player passing by can be found: crash sites and ruins (mécaniques §11).
+var SurvivorTerrains = map[string]bool{"site_de_crash": true, "ruine": true}
+
+// SurvivorChance is the probability that « Chercher des survivants » finds a player passing by on the island
+// (guess: 0,05 + 0,01 × Appel à l'aide, mécaniques §11).
+func SurvivorChance(appel int) float64 { return 0.05 + 0.01*float64(appel) }

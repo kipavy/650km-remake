@@ -122,7 +122,8 @@ func TestFriendsFlow(t *testing.T) {
 		t.Fatalf("Nouveau of A: %s", textOf(body))
 	}
 	if !strings.Contains(body, `SupprimerAmi( `+strconv.FormatInt(b, 10)+` , &#34;Vendredi&#34;,  0 )`) {
-		i := strings.LastIndex(body, "SupprimerAmi("); t.Errorf("SupprimerAmi link: %s", body[i:i+80])
+		i := strings.LastIndex(body, "SupprimerAmi(")
+		t.Errorf("SupprimerAmi link: %s", body[i:i+80])
 	}
 	resp = e.form(t, ca, "/jeu/amis.html", url.Values{"ami": {strconv.FormatInt(b, 10)}, "etoiles": {"4"}})
 	if resp.Header.Get("Location") != "/jeu/amis.html?nb=4" {
