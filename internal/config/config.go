@@ -30,6 +30,7 @@ type Config struct {
 	Travel                TravelConfig
 	Traps                 TrapsConfig
 	Fishing               FishingConfig
+	Shop                  ShopConfig
 	Location              *time.Location
 	Listen                string
 	DB                    string
@@ -67,6 +68,7 @@ func Default() Config {
 		Travel:                DefaultTravel(),
 		Traps:                 DefaultTraps(),
 		Fishing:               DefaultFishing(),
+		Shop:                  DefaultShop(),
 		Location:              loc,
 		Listen:                ":8650",
 		DB:                    "650km.db",
@@ -197,3 +199,12 @@ type FishingConfig struct {
 func DefaultFishing() FishingConfig {
 	return FishingConfig{Base: 0.2, PerPoint: 0.01, Max: 0.9, Quantity: [2]int{1, 5}, SecretPerPoint: 0.02}
 }
+
+// ShopConfig holds the fictitious shop currency (research §5, guesses): Daily points are paid for
+// each Paris date, topping the balance up to Cap; an admin grant is bounded by GrantMax and may
+// exceed Cap.
+type ShopConfig struct {
+	Daily, Cap, GrantMax int
+}
+
+func DefaultShop() ShopConfig { return ShopConfig{Daily: 50, Cap: 500, GrantMax: 10000} }

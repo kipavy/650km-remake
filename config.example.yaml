@@ -93,4 +93,9 @@ fishing:                   # rod fishing, research §3 (guesses)
   quantity: [1, 5]         # x (1 + secret_per_point x secret du pêcheur)
   secret_per_point: 0.02
 
+shop:                      # fictitious shop currency, research §5 (guesses)
+  daily: 50                # points paid for each Paris date crossed
+  cap: 500                 # the allowance never tops the balance above this (grants can)
+  grant_max: 10000         # largest admin grant at once
+
 secure_cookies: false      # true behind a TLS reverse proxy: session and flash cookies get Secure

@@ -97,6 +97,11 @@ type rawConfig struct {
 		Quantity       *[2]int  `yaml:"quantity"`
 		SecretPerPoint *float64 `yaml:"secret_per_point"`
 	} `yaml:"fishing"`
+	Shop struct {
+		Daily    *int `yaml:"daily"`
+		Cap      *int `yaml:"cap"`
+		GrantMax *int `yaml:"grant_max"`
+	} `yaml:"shop"`
 	SecureCookies bool `yaml:"secure_cookies"`
 }
 
@@ -208,6 +213,10 @@ func Load(path string) (Config, error) {
 	set(&fi.Max, r.Fishing.Max)
 	set(&fi.Quantity, r.Fishing.Quantity)
 	set(&fi.SecretPerPoint, r.Fishing.SecretPerPoint)
+	sh := &c.Shop
+	set(&sh.Daily, r.Shop.Daily)
+	set(&sh.Cap, r.Shop.Cap)
+	set(&sh.GrantMax, r.Shop.GrantMax)
 
 	var errs []error
 	bad := func(format string, args ...any) { errs = append(errs, fmt.Errorf(format, args...)) }
@@ -338,6 +347,15 @@ func Load(path string) (Config, error) {
 	}
 	if fi.SecretPerPoint < 0 {
 		bad("fishing.secret_per_point: must be >= 0, got %v", fi.SecretPerPoint)
+	}
+	if sh.Daily < 0 {
+		bad("shop.daily: must be >= 0, got %d", sh.Daily)
+	}
+	if sh.Cap < 0 {
+		bad("shop.cap: must be >= 0, got %d", sh.Cap)
+	}
+	if sh.GrantMax < 1 {
+		bad("shop.grant_max: must be >= 1, got %d", sh.GrantMax)
 	}
 	if c.StartTea < 0 {
 		bad("start.tea: must be >= 0, got %d", c.StartTea)

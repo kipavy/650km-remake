@@ -13,6 +13,7 @@ import (
 
 	"km650/internal/config"
 	"km650/internal/content"
+	"km650/internal/game"
 	"km650/internal/store"
 )
 
@@ -452,13 +453,13 @@ func TestStartGiftsAtFirstVisit(t *testing.T) {
 		if err != nil {
 			t.Fatal(err)
 		}
-		if st.Inventory[c.item] != c.qty || st.Inventory["sachet_de_the"] != 50 || len(st.Inventory) != 2 {
+		if st.Inventory[c.item] != c.qty || st.Inventory["sachet_de_the"] != 50 || st.Inventory[game.AddonItem] != 1 || len(st.Inventory) != 3 {
 			t.Errorf("objet %s: inventory %v", c.objet, st.Inventory)
 		}
 	}
 }
 
-func TestExistingAccountWithoutChoiceGetsNothing(t *testing.T) {
+func TestExistingAccountWithoutChoiceGetsOnlyTheAddon(t *testing.T) {
 	e := newEnvData(t, "../../assets", "../../data")
 	code, _ := e.st.CreateInvite(0)
 	if _, err := e.st.Register("Vieux", "vendredi", code, ""); err != nil {
@@ -471,8 +472,8 @@ func TestExistingAccountWithoutChoiceGetsNothing(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if len(st.Inventory) != 0 {
-		t.Errorf("inventory %v, want empty", st.Inventory)
+	if len(st.Inventory) != 1 || st.Inventory[game.AddonItem] != 1 {
+		t.Errorf("inventory %v, want only the add-on", st.Inventory)
 	}
 }
 

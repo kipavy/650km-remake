@@ -316,3 +316,8 @@ pas dans `items.yaml`).
 - **Objets d'événements, non vendus** (contenu d'événement, plan 4) : crabes aux pinces d'or,
   bouquets de roses, salades, filet et grand sac à papillons, outils très boooh, cageot de
   citrouilles, boules de neige, bidons d'essence, moufles de luxe.
+
+## Add-on offert (plan 3a)
+
+Chaque joueur reçoit un `journal_des_anciens` (Réveil des Anciens) à la création de son état, et à
+la réparation de son état s'il n'en possède aucun. Ses effets relèvent du plan 4.

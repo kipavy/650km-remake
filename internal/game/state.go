@@ -48,6 +48,8 @@ type State struct {
 	ObjectivesLevel  int                 `json:",omitempty"`
 	ObjectivesIsland string              `json:",omitempty"` // island the generated objectives were drawn for
 	Traps            []Trap              `json:",omitempty"` // placed traps
+	ShopPoints       int                 `json:",omitempty"` // fictitious shop currency
+	ShopDay          string              `json:",omitempty"` // date (cfg.Location) the daily allowance was last paid up to; empty on old saves
 }
 
 // Buff is a temporary gathering bonus from a used item, active until Until.
@@ -76,12 +78,14 @@ func NewState(c *content.Content, cfg config.Config, start Pos, now time.Time) S
 		LastHour:   hourFloor(now),
 		LastEnergy: now.UTC().Truncate(energyStep(cfg)),
 		LastDay:    dayIn(now, location(cfg)),
+		ShopDay:    dayIn(now, location(cfg)), // no allowance on day 0
 		Created:    now.UTC(),
 	}
 	visit(&s, start)
 	discoverIsland(&s, start.Island)
 	s.Seed = playerSeed(&s)
 	assignBookCells(&s, c)
+	giveAddon(&s, c)
 	return s
 }
 

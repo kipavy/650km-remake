@@ -122,7 +122,7 @@ func TestLoadExampleIsDefault(t *testing.T) {
 		c.CraftEnergy != d.CraftEnergy || c.ComaWakeVitals != d.ComaWakeVitals || c.EnergyRegenEvery != d.EnergyRegenEvery || c.ComaDuration != d.ComaDuration ||
 		c.BookOtherChance != d.BookOtherChance || c.StartTea != d.StartTea || c.Listen != d.Listen || c.Decay[content.Faim] != 2 ||
 		!reflect.DeepEqual(c.Disease, d.Disease) || c.Hunt != d.Hunt || !reflect.DeepEqual(c.Travel, d.Travel) ||
-		!reflect.DeepEqual(c.Traps, d.Traps) || c.Fishing != d.Fishing {
+		!reflect.DeepEqual(c.Traps, d.Traps) || c.Fishing != d.Fishing || c.Shop != d.Shop {
 		t.Errorf("example differs from defaults: %+v", c)
 	}
 }
