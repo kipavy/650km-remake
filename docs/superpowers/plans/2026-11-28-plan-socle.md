@@ -13,6 +13,7 @@
 - un plan qui sert une URL de la page « Bientôt » la remplace sans toucher `bientotPages` ;
 - les effets après une action passent par `actionHooks` ;
 - plages de `retro_id` devinés réservées : 3 social 1500–1999, sauf 1990–1999 pour les actions intégrées ; 4a 2000–2499 ; 4b 3000–4999 ; 4c 5000–5999 ; 5 aucune ;
+- les plages de `retro_id` ne concernent que les **actions** (`data/actions.yaml`, URL `action.html?id=`). Les ids devinés des objets (`utiliser.html`, 3000–3060) et des recettes (`fabricable`, 5000+) sont d'**autres espaces de noms**, sans conflit avec ces plages. `TestDataRetroIDRanges` (`internal/content/content_test.go`, table `retroIDRanges`) échoue si un id deviné d'action sort des plages : base 1000–1038, 3 social 1500–1989, 4a 2000–2499, 4b 3000–4999, 4c 5000–5999 (1990–1999 : actions intégrées). Un plan qui ajoute des actions étend la table seulement si sa plage n'y figure pas déjà ;
 - répartition des pages « Bientôt » : `extras.html` (tickets à gratter, stèle) → plan 4c ; `goodies.html` et les fonds d'écran → plan 3 social.
 
 ### Task 1 : socle de parallélisation (migrations nommées, groupes de routes, gabarits découverts, hooks d'action)
@@ -26,7 +27,7 @@ Aucune fonctionnalité visible. **Fusionner sur `main` avant de lancer les plans
   - applique dans l'ordre lexicographique les noms absents, chacune dans une transaction avec son insertion dans `schema_migrations` ;
   - une migration en échec est annulée, et `Open` renvoie l'erreur.
 - `routeGroups []func(*server)`. `s.handle(pattern string, h http.Handler)` enregistre dans `mux` et note le chemin dans `s.served`. `routes()` enregistre les routes existantes, puis appelle chaque groupe, puis « Bientôt » pour les `bientotPages` **non servis**.
-- `loadTemplates` : glob de `templates/*.tmpl` ; gabarits publics = `publicPages` ; partagés = `layout_*`, `blocs_*`, `bloc_*` (fragments inclus dans chaque page de jeu).
+- `loadTemplates` : glob de `templates/*.tmpl` ; gabarits publics = `publicPages` ; partagés = `layout_*`, `blocs_*`, `bloc_*` et `inventaire_commun` (fragments inclus dans chaque page de jeu).
 - `type actionHook func(s *server, r *http.Request, uid int64, st *game.State, res *game.Result) []string` (blocs HTML supplémentaires pour le bloc résultat) ; `var actionHooks = map[string]actionHook{}`. `ajaxAction` appelle `actionHooks[actionID]` après un `Apply` réussi, **hors** du verrou du joueur.
 
 - [ ] Test `TestMigrationsAppliedOnce` : deux `Open` successifs sur le même fichier n'appliquent une migration de test qu'une fois ; `schema_migrations` contient son nom.
@@ -36,5 +37,6 @@ Aucune fonctionnalité visible. **Fusionner sur `main` avant de lancer les plans
 - [ ] Test `TestRouteGroupServedSkipsBientot` : un groupe de test qui sert `/jeu/amis.html` remplace la page « Bientôt » sans panique de `ServeMux`.
 - [ ] Test `TestTemplatesDiscovered` : toutes les pages de `jeuPages` d'avant se chargent toujours, et un gabarit ajouté au dossier est servi sans modifier `public.go`.
 - [ ] Test `TestActionHookCalled` : un hook enregistré pour une action reçoit le résultat, et son bloc apparaît dans la réponse `###RAWR###` sans changer le nombre de blocs.
+- [ ] Test `TestDataRetroIDRanges` (package `content`) : voir les règles.
 - [ ] Commit `refactor: migrations nommées, groupes de routes et hooks d'action pour les plans parallèles`.
 

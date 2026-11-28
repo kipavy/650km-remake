@@ -416,3 +416,39 @@ func TestValidateItemRetroIDs(t *testing.T) {
 	c.Items["ficelle"] = f
 	mustContain(t, c.Validate(), "retro_id on an item that cannot be used")
 }
+
+// retroIDRanges are the ranges of the guessed retro_id of the ACTIONS (actions.yaml), reserved per plan so that the
+// plans can run in parallel without id collisions. Only actions are concerned: the guessed ids of the objects
+// (utiliser.html?id=3000..3060) and of the recipes (fabricable, 5000+) are other namespaces, in other URLs, and
+// may overlap these numbers without any conflict.
+var retroIDRanges = []struct {
+	plan     string
+	min, max int
+}{
+	{"base", 1000, 1038},
+	{"3 social", 1500, 1989},
+	{"builtin", BuiltinRetroIDMin, BuiltinRetroIDMax}, // not for actions.yaml: checked by Validate
+	{"4a", 2000, 2499},
+	{"4b", 3000, 4999},
+	{"4c", 5000, 5999},
+}
+
+// TestDataRetroIDRanges fails when a guessed action id of data/actions.yaml leaves every reserved range.
+func TestDataRetroIDRanges(t *testing.T) {
+	c, err := Load("../../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	for id, a := range c.Actions {
+		if a.RetroIDSource != "guess" {
+			continue
+		}
+		ok := false
+		for _, r := range retroIDRanges {
+			ok = ok || r.plan != "builtin" && a.RetroID >= r.min && a.RetroID <= r.max
+		}
+		if !ok {
+			t.Errorf("%s: guessed retro_id %d is outside the reserved ranges %v", id, a.RetroID, retroIDRanges)
+		}
+	}
+}

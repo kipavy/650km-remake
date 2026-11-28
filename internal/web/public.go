@@ -5,7 +5,9 @@ import (
 	"embed"
 	"errors"
 	"html/template"
+	"io/fs"
 	"net/http"
+	"path"
 	"slices"
 	"strings"
 
@@ -19,19 +21,51 @@ type pageTemplate = template.Template
 
 var (
 	publicPages = []string{"accueil", "inscription", "reglement", "confidentialite"}
-	jeuPages    = []string{"jouer", "nouveau", "inventaire", "artefacts", "bidouilles", "livres", "outils", "objets_quete", "equipement", "fabrication", "campement", "aptitudes", "carte", "admin", "boutique", "bientot", "coma", "objectifs"}
+	// jeuPages are the game pages of the base; the other game pages are discovered (loadTemplatesFS).
+	jeuPages = []string{"jouer", "nouveau", "inventaire", "artefacts", "bidouilles", "livres", "outils", "objets_quete", "equipement", "fabrication", "campement", "aptitudes", "carte", "admin", "boutique", "bientot", "coma", "objectifs"}
 )
 
-func loadTemplates() map[string]*pageTemplate {
-	pages := map[string]*pageTemplate{}
-	for _, p := range publicPages {
-		pages[p] = template.Must(template.ParseFS(templateFS, "templates/layout_public.tmpl", "templates/"+p+".tmpl"))
+// loadTemplates parses the embedded templates; see loadTemplatesFS.
+func loadTemplates() map[string]*pageTemplate { return loadTemplatesFS(templateFS) }
+
+// sharedTemplate reports whether a template file is a fragment included in every game page (and in "blocs").
+func sharedTemplate(base string) bool {
+	return strings.HasPrefix(base, "layout_") || strings.HasPrefix(base, "blocs_") || strings.HasPrefix(base, "bloc_") || base == "inventaire_commun.tmpl"
+}
+
+// loadTemplatesFS discovers templates/*.tmpl in fsys: the publicPages use layout_public, the shared fragments
+// (layout_*, blocs_*, bloc_*, inventaire_commun) are included in every game page, and any other template is a game
+// page named after its file. A plan adds a page by adding a file, without touching this one.
+func loadTemplatesFS(fsys fs.FS) map[string]*pageTemplate {
+	files, err := fs.Glob(fsys, "templates/*.tmpl")
+	if err != nil || len(files) == 0 {
+		panic("web: no templates found")
 	}
-	for _, p := range jeuPages {
-		pages[p] = template.Must(template.ParseFS(templateFS, "templates/layout_jeu.tmpl", "templates/blocs_jeu.tmpl", "templates/inventaire_commun.tmpl", "templates/"+p+".tmpl"))
+	var shared, blocs []string
+	var pagesFound []string
+	for _, f := range files {
+		base := path.Base(f)
+		switch {
+		case base == "layout_public.tmpl":
+		case sharedTemplate(base):
+			shared = append(shared, f)
+			if strings.HasPrefix(base, "blocs_") || strings.HasPrefix(base, "bloc_") {
+				blocs = append(blocs, f)
+			}
+		default:
+			pagesFound = append(pagesFound, strings.TrimSuffix(base, ".tmpl"))
+		}
+	}
+	pages := map[string]*pageTemplate{}
+	for _, p := range pagesFound {
+		if slices.Contains(publicPages, p) {
+			pages[p] = template.Must(template.ParseFS(fsys, "templates/layout_public.tmpl", "templates/"+p+".tmpl"))
+			continue
+		}
+		pages[p] = template.Must(template.ParseFS(fsys, append(slices.Clone(shared), "templates/"+p+".tmpl")...))
 	}
 	// the blocks alone, for the answers of ajax.go
-	pages["blocs"] = template.Must(template.ParseFS(templateFS, "templates/blocs_jeu.tmpl"))
+	pages["blocs"] = template.Must(template.ParseFS(fsys, blocs...))
 	return pages
 }
 
@@ -66,10 +100,10 @@ func (s *server) render(w http.ResponseWriter, name string, data any) {
 }
 
 func templateRoot(name string) string {
-	if slices.Contains(jeuPages, name) {
-		return "layout_jeu.tmpl"
+	if slices.Contains(publicPages, name) {
+		return "layout_public.tmpl"
 	}
-	return "layout_public.tmpl"
+	return "layout_jeu.tmpl"
 }
 
 func (s *server) renderPublic(w http.ResponseWriter, name string, edit func(*publicData)) {

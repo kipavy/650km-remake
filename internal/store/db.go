@@ -127,8 +127,9 @@ func migrate(db *sql.DB) error {
 		return err
 	}
 	if n == 0 {
-		_, err := db.Exec(`ALTER TABLE users ADD COLUMN start_item TEXT NULL`)
-		return err
+		if _, err := db.Exec(`ALTER TABLE users ADD COLUMN start_item TEXT NULL`); err != nil {
+			return err
+		}
 	}
-	return nil
+	return applyMigrations(db)
 }

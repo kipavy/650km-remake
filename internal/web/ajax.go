@@ -19,6 +19,13 @@ import (
 // (sources/retro/2026-11-28-jeu/assets/javascript/ajax.js__v=3, docs/research/2026-11-28-capture-ecarts.md §1.6).
 // The raw answers of the retro are the fixtures of testdata/rawr/.
 
+// actionHook adds HTML blocks to the result block (#resultat) after a successful action; the plans register theirs
+// in actionHooks, keyed by the action id (game.Input.Action), from an init function. A hook runs outside the
+// player's lock, on a copy of the state, and never changes the number of blocks of the answer.
+type actionHook func(s *server, r *http.Request, uid int64, st *game.State, res *game.Result) []string
+
+var actionHooks = map[string]actionHook{}
+
 const rawrSep = "###RAWR###"
 
 // moveDirByID maps the ids of the arrows a#d36..a#d43 to the directions of game.Input.
@@ -171,6 +178,11 @@ func (s *server) ajaxAction(w http.ResponseWriter, r *http.Request) {
 	}()
 	// The order and the number of the blocks are those of showSuccessAction (ajax.js): [2] to [17].
 	render("bloc_resultat", d)
+	if hook := actionHooks[in.Action]; hook != nil && bad == "" && refused == "" {
+		if extra := hook(s, r, uid, &st, &res); len(extra) > 0 {
+			blocks[len(blocks)-1] += "\n" + strings.Join(extra, "\n") // inside the same block
+		}
+	}
 	render("bloc_energie", d)
 	for _, v := range d.Vitals { // sante, faim, hygiene, soif
 		render("bloc_vital", v)
