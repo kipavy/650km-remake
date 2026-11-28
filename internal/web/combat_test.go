@@ -1,7 +1,6 @@
 package web
 
 import (
-	"net/url"
 	"strings"
 	"testing"
 
@@ -47,13 +46,7 @@ func TestHuntShowsCombatSheetInResultat(t *testing.T) {
 	if !strings.Contains(body, `<div id="inventaire-attaque"><p>20</p>`) {
 		t.Error("equipment panel attack is not game.Attack (10 + sagaie 10)")
 	}
-	f := e.post(t, c, url.Values{"_csrf": {e.csrf(t, c)}, "action": {"chasser"}})
-	body = e.do(t, "GET", "/jeu/jouer.html", nil, c, f).Body.String()
-	i := strings.Index(body, `<div id="resultat">`)
-	if i < 0 {
-		t.Fatal("no #resultat")
-	}
-	res := body[i:]
+	res := e.act(t, c, "chasser").Blocks[2] // the fight sheet is in #resultat of the AJAX answer
 	for _, want := range []string{
 		`id="combat-animal"`, `/wiki-img/Lapin.gif`, `id="combat-caracteristiques"`, "Lapin", "Attaque : 1 - Vie : 5",
 		`class="combat-round"`, "Round 2", "L'animal attaque avec une puissance de 1", "vous avez paré l'attaque",

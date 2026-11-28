@@ -1,0 +1,188 @@
+{{/*
+  Blocs de la page jouer, partagés entre jouer.tmpl et les réponses de GET /jeu/action.html (internal/web/ajax.go).
+  Chaque bloc est le contenu intérieur d'un élément que ajax.js remplace par innerHTML ; sources : voir jouer.tmpl.
+  Le point est un jeuData (sauf bloc_vital : un vitalView, bloc_action : un actionView).
+*/}}
+{{define "bloc_energie"}}
+                    <div id="energie-texte">
+                        <div id="icone-energie"></div><p>{{.Energy.Name}}</p>
+                    </div>
+                    <div id="energie-barre"><img src="/media/7/images/barre_etat_{{.Energy.Colour}}_01.gif" width="5" height="14" /><img src="/media/7/images/barre_etat_{{.Energy.Colour}}_02.gif" height="14" width="{{.Energy.Width}}" /><img src="/media/7/images/barre_etat_{{.Energy.Colour}}_03.gif" width="5" height="14" />
+                        <p id="energie">{{.Energy.Value}} %</p>
+                    </div>
+{{end}}
+
+{{define "bloc_vital"}}
+                        <div class="petite-barre">
+                            <div class="petite-barre-texte">
+                                <div id="icone-{{.Key}}"></div>
+                                {{.Label}}
+                            </div>
+                            <div class="petite-barre-image">
+                                <div class="petite-barre-image-barre">
+                                    <img src="/media/7/images/barre_etat_{{.Colour}}_01.gif" width="5" height="14" /><img src="/media/7/images/barre_etat_{{.Colour}}_02.gif" width="{{.Width}}" height="14" /><img src="/media/7/images/barre_etat_{{.Colour}}_03.gif" width="5" height="14" />
+                                </div>
+                                <div class="petite-barre-image-interrogation">
+                                    <a href="#" onclick="alert('{{.Alert}}')"><div class="icone-interrogation"></div></a>
+                                </div>
+                            </div>
+                        </div>
+{{end}}
+
+{{/* [J]jouer.html:752-754. guess : le coma, le texte et l'icône de la maladie (la capture n'en montre pas). */}}
+{{define "bloc_maladie"}}
+                    {{if .InComa}}<p class="maladie-texte">Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</p>{{end}}
+                    {{with .Disease}}{{if $.InComa}}<br />{{end}}<div id="icone-maladie"></div><p class="maladie-texte">Vous êtes malade : {{.Name}}{{if .Effect}} ({{.Effect}}){{end}} jusqu'au {{.Until}}.</p>{{end}}
+{{end}}
+
+{{/* guess : la tuile du terrain (wiki) remplace l'image media/7/data/iles/<n>/ du rétro, dont on n'a qu'un exemplaire */}}
+{{define "bloc_case"}}{{if .TerrainTile}}<img src="{{.TerrainTile}}" alt="case" width="70" height="70" />{{end}}{{end}}
+
+{{define "bloc_texte"}}
+                {{if .AtCamp}}Campement{{else}}{{.Terrain.Name}}{{end}}
+                <br/>({{.CoordDash}})
+            {{end}}
+
+{{define "bloc_environnement"}}{{if and .Player .Player.Banner}}<img id="banniereimg" src="{{.Player.Banner}}" width="700" height="140" alt="{{.Player.Terrain}}" />{{else}}<object id="banniereobj" type="application/x-shockwave-flash" width="700" height="140" data="/media/7/images/header.swf">
+                <param name="movie" value="/media/7/images/header.swf" />
+            </object>{{end}}{{end}}
+
+{{/* [J]jouer.html:841-847 */}}
+{{define "action"}}<div class="action-icone"><a id="{{.RetroID}}" href="#">{{if .Image}}<img title="" onMouseOver="affiche('','{{.Name}}')" onMouseOut="affiche('cache')" src="{{.Image}}" width="60" height="60" alt="{{.Name}}" />{{else}}{{.Name}}{{end}}</a></div>{{end}}
+
+{{define "bloc_actions_env"}}
+                {{range .Actions}}{{if and (not .Object) (not .Choice)}}{{template "action" .}}{{end}}{{end}}
+            {{end}}
+
+{{/* #actions-objet : guess pour la répartition (la capture l'a vide). */}}
+{{define "bloc_actions_obj"}}
+                {{range .Actions}}{{if and .Object (not .Choice)}}{{template "action" .}}{{end}}{{end}}
+            {{end}}
+
+{{/* [J]jouer.html:914-969 ; jeton CSRF et bouton « Manger » dans <noscript> : guess. Les 4 champs sont toujours là. */}}
+{{define "bloc_manger"}}
+        <fieldset>
+            <legend>Se nourrir</legend>
+            <form method="post" id="seNourrir" action="/jeu/se_nourrir.html">
+                <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+                <a href="javascript:document.getElementById('seNourrir').submit()"><div id="manger-icone"></div></a>
+                <div id="manger-champs">
+                    <div class="manger-champ">
+                        <div id="icone-coquillage" onMouseOver="affiche('','<b>Coquillages</b><br/>Faim +1% | Hygiène -1%')" onMouseOut="affiche('cache')"></div>
+                        {{(index .Food 0).Stock}}
+                        <br />
+                        <input name="coquillages" type="text"/>
+                    </div>
+                    <div class="manger-plus">+</div>
+                    <div class="manger-champ">
+                        <div id="icone-fruit" onMouseOver="affiche('','<b>Fruits et légumes</b><br/>Faim +1% | Soif +1%')" onMouseOut="affiche('cache')"></div>
+                        {{(index .Food 1).Stock}}
+                        <br />
+                        <input name="fruits" type="text"/>
+                    </div>
+                    <div class="manger-plus">+</div>
+                    <div class="manger-champ">
+                        <div id="icone-poisson" onMouseOver="affiche('','<b>Poissons</b><br/>Santé +1% | Faim +2% | Hygiène -1%')" onMouseOut="affiche('cache')"></div>
+                        {{(index .Food 2).Stock}}
+                        <br />
+                        <input name="poissons" type="text"/>
+                    </div>
+                    <div class="manger-plus">+</div>
+                    <div class="manger-champ">
+                        <div id="icone-viande" onMouseOver="affiche('','<b>Viande</b><br/>Santé +2% | Faim +5% | Hygiène -2%')" onMouseOut="affiche('cache')"></div>
+                        {{(index .Food 3).Stock}}
+                        <br />
+                        <input name="viandes" type="text"/>
+                    </div>
+                </div>
+                <noscript><input type="submit" value="Manger" /></noscript>
+            </form>
+        </fieldset>
+    {{end}}
+
+{{/* [J]jouer.html:758-832. Objet équipé : l'image de l'objet remplace #icone-inventaire-* (guess, aucun objet équipé capturé). */}}
+{{define "bloc_inventaire"}}
+        <fieldset>
+            <div id="inventaire-attaque"><p>{{.Attack}}</p></div>
+            <div id="inventaire-tete">{{with index .Slots "tete"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-tete"></div>{{end}}</div>
+            <div id="inventaire-defense"><p>{{.Defense}}</p></div>
+            <div id="inventaire-arme">{{with index .Slots "arme"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-arme"></div>{{end}}</div>
+            <div id="inventaire-torse">{{with index .Slots "torse"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-torse"></div>{{end}}</div>
+            <div id="inventaire-bouclier">{{with index .Slots "bouclier"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-bouclier"></div>{{end}}</div>
+            <div id="inventaire-main-droite">{{with index .Slots "main-droite"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-main-droite"></div>{{end}}</div>
+            <div id="inventaire-jambes">{{with index .Slots "jambes"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-jambes"></div>{{end}}</div>
+            <div id="inventaire-main-gauche">{{with index .Slots "main-gauche"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-main-gauche"></div>{{end}}</div>
+            <div id="inventaire-bottes">{{with index .Slots "bottes"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-bottes"></div>{{end}}</div>
+        </fieldset>
+    {{end}}
+
+{{define "equipe"}}<img src="{{.Image}}" alt="{{.Name}}" title="{{.Name}}" width="45" height="45" />{{if .Solidity}}<div class="equipement-jauge" title="{{.Solidity}}"><span style="width:{{.WearWidth}}px"></span></div>{{end}}{{end}}
+
+{{/* #bloc-carte : [J]jouer.html:63-405. oc() ouvre la grande carte en popup (divers.js) ; le href garde la page sans JS (guess). */}}
+{{define "bloc_carte"}}{{with .Player}}
+                <li id="carteli">
+                    <a href="/jeu/carte.html" onclick="oc();return false;">
+                        <div id="carte">
+                            {{range .Cells}}<div class="{{.Class}}"></div>{{if .Here}}<div id="position-actuelle"><img src="/media/7/images/ici.gif" alt="Vous êtes ici" /></div>{{end}}{{if .Camp}}<div id="image-campement"><img src="/wiki-img/Installer_son_campement.gif" width="10" height="10" alt="Campement" /></div>{{end}}
+                            {{end}}
+                        </div>
+                    </a>
+                </li>
+            {{end}}{{end}}
+
+{{/* [J]jouer.html:852-866 ; texte du résultat : 12-08-20-*-apres (#resultat-texte, #resultat-image, #resultat-quantite).
+     Erreurs, combat et journal : guess. Le gain (ramassage) a la forme du rétro : « Vous récupérez N unités de X »,
+     « Vous récupérez 1 X ». */}}
+{{define "bloc_resultat"}}
+        <fieldset style="background-color: #FFFFFF;">
+            <div id="loading"></div>
+            <div id="bloc-resultat-message">
+                {{with .Gain}}<div id="resultat-image">{{if .Image}}<img src="{{.Image}}" height="220" width="220" />{{end}}</div>
+                <div id="resultat-texte">Vous récupérez</div>
+                <div id="resultat-quantite">{{.Qty}}</div>
+                <div id="resultat-texte" style="margin-top: 30px;" >
+                    {{if gt .Qty 1}}unités de {{end}}
+                    {{.Name}}
+                </div>
+                {{end}}
+                {{with .Flash}}{{if .Error}}<div id="message"><div id="message-erreur">{{range .Messages}}{{.}} {{end}}</div></div>{{else}}{{range .Messages}}<div id="resultat-texte">{{.}}</div>
+                {{end}}{{end}}{{end}}
+                {{template "combat" .Combat}}
+                {{range .Journal}}<div id="resultat-texte"><i>{{.}}</i></div>
+                {{end}}
+            </div>
+        </fieldset>
+    {{end}}
+
+{{define "combat"}}{{with .}}<div id="combat-gauche">
+    <div id="combat-animal">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="60" height="60" />{{end}}<div id="combat-caracteristiques"><p class="caracteristique">{{.Name}}</p><p>Attaque : {{.Attack}} - Vie : {{.Life}}</p><p>Vous : Attaque {{.PlayerAttack}} - Défense {{.PlayerDefense}}</p></div></div>
+    <div class="combat-souligne"></div>
+    {{range .Rounds}}<div class="combat-round"><p class="caracteristique">Round {{.N}}</p>{{if .AnimalHit}}<p class="coup-recu">Coup reçu : L'animal attaque avec une puissance de {{.AnimalHit}}</p>{{if .Damage}}<p class="perte-vie">Dégât : Vous perdez {{.Damage}} point(s) de vie</p>{{else}}<p class="combat-info">Info : Vous ne subissez aucun dommage, vous avez paré l'attaque</p>{{end}}{{else}}<p class="combat-info">Info : L'animal a raté son coup</p>{{end}}{{if .Struck}}<p class="coup-porte">Attaque : Votre attaque a coûté {{.PlayerHit}} point(s) de vie à la bête</p>{{end}}{{if .Ammo}}<p class="combat-info">Info : 1 munition utilisée ({{.Ammo}})</p>{{end}}{{range .Broken}}<p class="combat-info">Info : Votre {{.}} a été détruit(e).</p>{{end}}</div>
+    {{end}}<div class="combat-souligne"></div>
+    <div id="combat-bilan"><p class="caracteristique">{{.Outcome}}</p>{{range .Loot}}<p>Vous récupérez {{.Qty}} unité(s) de {{.Name}}</p>{{end}}{{if .AP}}<p>Vous récupérez {{.AP}} point(s) d'aventure</p>{{end}}</div>
+</div>{{end}}{{end}}
+
+{{/* [J]jouer.html:870-913 : légende sans « Actualiser » ; seuls les objectifs restants sont listés. Tous atteints :
+     12-02-44-*-apres, l'image objectif_passeniveau.jpg seule. Le rétro y fait un lien GET /jeu/niveau_suivant.html ; ici un
+     POST avec jeton (la route change l'état). Le bouton est un <button> (un <input type="image"> enverrait x et y, refusés par le formulaire).
+     Même fragment pour GET /jeu/refresh_objectif.html. */}}
+{{define "bloc_objectifs"}}
+        {{if .CanLevelUp}}<div align="center" style="margin-top: 6px;">
+            <form method="post" action="/jeu/niveau_suivant.html" style="margin:0">
+                <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+                <button type="submit" style="border:0;padding:0;background:none;cursor:pointer"><img src="/media/7/images/objectif_passeniveau.jpg" alt="Passer le niveau" title="Passer le niveau" /></button>
+            </form>
+        </div>{{else}}<fieldset>
+            <legend>Niveau {{.LevelShown}} - Objectifs restants</legend>
+            {{range .Objectives}}{{if not .Done}}{{if .Possession}}<!-- Les objectif possession et equipement-->
+            <div class="objectif">
+                {{if .Image}}<img title="" onMouseOver="affiche('','{{.Tip}}')" onMouseOut="affiche('cache')" src="{{.Image}}" width="60" height="60" alt="{{.Tip}}" />{{else}}{{.Tip}}{{end}}<br />
+            </div>
+            {{else}}<!-- Les objectif ressource -->
+            <div class="objectif">
+                {{if .Image}}<img title="" onMouseOver="affiche('','{{.Tip}}')" onMouseOut="affiche('cache')" src="{{.Image}}" width="45" height="45" alt="{{.Tip}}" />{{else}}{{.Tip}}{{end}}<br />
+                {{.Remaining}}
+            </div>
+            {{end}}{{end}}{{end}}
+        </fieldset>{{end}}
+    {{end}}

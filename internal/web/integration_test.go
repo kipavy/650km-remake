@@ -3,6 +3,7 @@ package web
 import (
 	"net/http"
 	"net/url"
+	"strconv"
 	"strings"
 	"testing"
 	"time"
@@ -59,7 +60,7 @@ func TestRealDataLevel1(t *testing.T) {
 	if rec := e.do(t, "GET", "/jeu/jouer.html", nil, ck); rec.Code != http.StatusOK {
 		t.Fatalf("first visit: status %d", rec.Code)
 	}
-	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), `value="installer_son_campement"`) {
+	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), `<a id="`+strconv.Itoa(c.Actions["installer_son_campement"].RetroID)+`" href="#">`) {
 		t.Error("camp install not offered on the start cell")
 	}
 	if want := "Nécessite 20 points en Bivouac, 20 points en Chasse, 10 points en Maîtrise de la terre, 10 points en Scout"; !strings.Contains(e.get(t, ck, "/jeu/aptitudes.html"), want) {
@@ -71,23 +72,21 @@ func TestRealDataLevel1(t *testing.T) {
 		t.Fatalf("start cell %+v is %q (camp_allowed=%v)", s.Pos, tr.ID, tr.CampAllowed)
 	}
 
-	tok := e.csrf(t, ck)
-	act := func(form url.Values) flash {
+	act := func(slug string, dir ...string) ajaxResp {
 		t.Helper()
-		form.Set("_csrf", tok)
-		f, _ := decodeFlash(e.post(t, ck, form).Value)
-		if f.Error {
-			t.Fatalf("%v refused: %v", form, f.Messages)
+		r := e.act(t, ck, slug, dir...)
+		if r.Err() || len(r.Blocks) != 18 {
+			t.Fatalf("%s %v refused: %q", slug, dir, r.Text())
 		}
-		return f
+		return r
 	}
 
-	f := act(url.Values{"action": {"installer_son_campement"}})
+	f := act("installer_son_campement")
 	if s := e.state(t); s.Camp == nil || s.Inventory[game.NapItem] != 1 {
 		t.Fatalf("after camp: camp %v, hamac %d", s.Camp, s.Inventory[game.NapItem])
 	}
-	if !strings.Contains(strings.Join(f.Messages, " "), "Hamac") {
-		t.Errorf("camp messages %q", f.Messages)
+	if !strings.Contains(f.Text(), "Hamac") {
+		t.Errorf("camp messages %q", f.Text())
 	}
 
 	moves, gather := pathTo(c, e.state(t).Pos, "ceuillir_des_fruits", "recueillir_des_racines", "recolter_des_champignons")
@@ -103,25 +102,25 @@ func TestRealDataLevel1(t *testing.T) {
 	}
 	for _, d := range moves {
 		rest(c.Actions["se_deplacer"].Energy)
-		act(url.Values{"action": {"se_deplacer"}, "dir": {d}})
+		act("se_deplacer", d)
 	}
 	for i := 0; e.state(t).Inventory["fruits_et_legumes"] < 50; i++ {
 		if i > 100 {
 			t.Fatal("too many gathers")
 		}
 		rest(c.Actions[gather].Energy)
-		f := act(url.Values{"action": {gather}})
-		if !strings.Contains(f.Messages[0], "x Fruits et légumes") {
-			t.Fatalf("gather message %q", f.Messages)
+		f := act(gather)
+		if !strings.Contains(f.Text(), "unités de fruits et légumes") && !strings.Contains(f.Text(), "1 fruits et légumes") {
+			t.Fatalf("gather message %q", f.Text())
 		}
 	}
 	if paris := e.clock.In(time.FixedZone("CET", 3600)); paris.Day() != fixedNow.Day() {
 		t.Fatalf("clock crossed midnight (%v): spoilage would skew the test", paris)
 	}
 
-	f, _ = decodeFlash(e.postTo(t, ck, "/jeu/niveau.html", "/jeu/aptitudes.html", url.Values{}).Value)
-	if f.Error {
-		t.Fatalf("level up refused: %v", f.Messages)
+	lf, _ := decodeFlash(e.postTo(t, ck, "/jeu/niveau.html", "/jeu/aptitudes.html", url.Values{}).Value)
+	if lf.Error {
+		t.Fatalf("level up refused: %v", lf.Messages)
 	}
 	if s := e.state(t); s.Level != 2 || s.AptitudePoints != game.AptitudePointsPerLevel {
 		t.Errorf("level %d, points %d", s.Level, s.AptitudePoints)

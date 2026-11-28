@@ -58,7 +58,8 @@ func (s *server) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	h := w.Header()
 	h.Set("X-Frame-Options", "SAMEORIGIN")
 	h.Set("Content-Security-Policy", "frame-ancestors 'self'")
-	s.mux.ServeHTTP(w, r)
+	// ajax.js sends "id=3&amp;t=…" (a literal &amp;): AllowQuerySemicolons keeps net/http from logging the ";" of every click.
+	http.AllowQuerySemicolons(s.mux).ServeHTTP(w, r)
 }
 
 func (s *server) routes() {
@@ -81,7 +82,9 @@ func (s *server) routes() {
 	s.mux.HandleFunc("/j_acegi_logout", s.logout)
 
 	s.mux.Handle("GET /jeu/jouer.html", s.requireUser(http.HandlerFunc(s.jouer)))
-	s.mux.Handle("POST /jeu/action.html", s.requireUser(s.action()))
+	s.mux.Handle("GET /jeu/action.html", s.requireUser(http.HandlerFunc(s.ajaxAction)))
+	s.mux.Handle("GET /jeu/refresh_objectif.html", s.requireUser(http.HandlerFunc(s.refreshObjectif)))
+	s.mux.Handle("POST /jeu/action_choix.html", s.requireUser(s.choixPost()))
 	s.mux.Handle("GET /jeu/inventaire.html", s.requireUser(http.HandlerFunc(s.inventaire)))
 	s.mux.Handle("POST /jeu/inventaire.html", s.requireUser(s.equipPost()))
 	s.mux.Handle("GET /jeu/fabrication.html", s.requireUser(http.HandlerFunc(s.fabrication)))

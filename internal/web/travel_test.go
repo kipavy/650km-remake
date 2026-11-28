@@ -33,6 +33,9 @@ func TestDolphinFromTheCrique(t *testing.T) {
 		!strings.Contains(body, `value="partir_en_dauphin"`) {
 		t.Fatalf("dolphin action missing:\n%s", body)
 	}
+	if strings.Contains(body, `<a id="1990" href="#">`) || !strings.Contains(body, `action="/jeu/action_choix.html"`) {
+		t.Error("the dolphin must go through the choice form, not an a#id")
+	}
 	tok := e.csrf(t, c)
 
 	// ile is only accepted with the dolphin

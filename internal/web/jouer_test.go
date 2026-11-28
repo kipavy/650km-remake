@@ -164,9 +164,9 @@ func TestJouerActionLinks(t *testing.T) {
 	if !strings.Contains(body, `onMouseOver="affiche('','`) || !strings.Contains(body, `width="60" height="60"`) {
 		t.Error("action icons lack the infobulle or the 60x60 size")
 	}
-	// without JavaScript the old POST forms stay available
-	if !regexp.MustCompile(`(?s)<noscript>.*name="action" value="[a-z_]+".*</noscript>`).MatchString(body) {
-		t.Error("no <noscript> fallback form")
+	// the POST action route is gone: no form posts to it, and no fallback for players without JavaScript
+	if strings.Contains(body, `action="/jeu/action.html"`) || strings.Contains(body, "repli-sans-js") {
+		t.Error("jouer.html still has the POST action forms")
 	}
 }
 

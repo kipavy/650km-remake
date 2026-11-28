@@ -1,0 +1,660 @@
+
+
+
+
+
+
+1
+###RAWR###
+false
+###RAWR###
+<fieldset >
+    <div id="loading"></div>
+    <div id="bloc-resultat-message">
+    
+        <div id="resultat-image"><img src="/media/7/data/objets/4/90166288.gif" height="220" width="220" /></div>
+        <div id="resultat-texte">Vous récupérez</div>
+        <div id="resultat-quantite">1</div>
+        <div id="resultat-texte" style="margin-top: 30px;" >
+            
+            feuille
+        </div>
+    
+    
+    
+    
+    
+    </div>
+</fieldset>
+###RAWR###
+<div id="energie-texte">
+    <div id="icone-energie"></div><p>Energie</p>
+</div>
+
+    <div id="energie-barre"><img src="/media/7/images/barre_etat_verte_01.gif" width="5" height="14" /><img src="/media/7/images/barre_etat_verte_02.gif" height="14" width="192.0"/><img src="/media/7/images/barre_etat_verte_03.gif" width="5" height="14" /> 
+
+
+
+   
+
+    
+    
+        <p id="energie">80 %</p>
+    
+
+###RAWR###
+<div class="petite-barre">
+    <div class="petite-barre-texte">
+        <div id="icone-sante"></div>
+        
+        
+        
+        Légèrement blessé
+        
+    </div>
+    <div class="petite-barre-image">
+        <div class="petite-barre-image-barre">
+        
+        
+            <img src="/media/7/images/barre_etat_jaune_01.gif" width="5" height="14" /><img src="/media/7/images/barre_etat_jaune_02.gif" width="112.0" height="14" /><img src="/media/7/images/barre_etat_jaune_03.gif" width="5" height="14" />
+        
+        
+        
+        </div>
+        <div class="petite-barre-image-interrogation">
+            <a href="#" onclick="alert('Vous avez 70% de santé. Pour vous soigner manger de la viande, utilisez des artefacts ou passez la nuit dans votre campement.')"><div class="icone-interrogation"></div></a>
+        </div>
+    </div>
+</div>
+###RAWR###
+<div class="petite-barre">
+    <div class="petite-barre-texte">
+        <div id="icone-faim"></div>
+        
+        
+        
+        
+        Ventre plein
+    </div>
+    <div class="petite-barre-image">
+        <div class="petite-barre-image-barre">
+        
+            <img src="/media/7/images/barre_etat_verte_01.gif" width="5" height="14" /><img src="/media/7/images/barre_etat_verte_02.gif" width="142.4" height="14" /><img src="/media/7/images/barre_etat_verte_03.gif" width="5" height="14" />
+        
+        
+        
+        
+        </div>
+        <div class="petite-barre-image-interrogation">
+            <a href="#" onclick="alert('Votre niveau de faim est de 89%. Il faut manger pour augmenter ce pourcentage. A 0% vous perdez 1 point de santé par heure.')"><div class="icone-interrogation"></div></a>
+        </div>
+    </div>
+</div>
+###RAWR###
+<div class="petite-barre">
+    <div class="petite-barre-texte">
+        <div id="icone-hygiene"></div>
+        
+        
+        Attire les mouches
+        
+        							
+    </div>
+    <div class="petite-barre-image">
+        <div class="petite-barre-image-barre">
+        
+        
+        
+            <img src="/media/7/images/barre_etat_orange_01.gif" width="5" height="14" /><img src="/media/7/images/barre_etat_orange_02.gif" width="76.8" height="14" /><img src="/media/7/images/barre_etat_orange_03.gif" width="5" height="14" />
+        
+        
+        </div>
+        <div class="petite-barre-image-interrogation">
+            <a href="#" onclick="alert('Votre hygiène est de 48%. Lavez-vous pour être proche de 100%. A 0% vous perdez 1% de santé toutes les 2 heures.')"><div class="icone-interrogation"></div></a>
+        </div>
+    </div>
+</div>
+###RAWR###
+<div class="petite-barre">
+    <div class="petite-barre-texte">
+        <div id="icone-soif"></div>
+        
+        
+        
+        
+        Bien hydraté
+    </div>
+    <div class="petite-barre-image">
+        <div class="petite-barre-image-barre">
+        
+            <img src="/media/7/images/barre_etat_verte_01.gif" width="5" height="14" /><img src="/media/7/images/barre_etat_verte_02.gif" width="142.4" height="14" /><img src="/media/7/images/barre_etat_verte_03.gif" width="5" height="14" />
+        
+        
+        
+        
+        </div>
+        <div class="petite-barre-image-interrogation">
+            <a href="#" onclick="alert('Votre niveau de soif est de 89%. Augmentez votre niveau en buvant dans une source ou utilisez des artefacts. A 0%, vous perdez 2 points de santé par heure.')"><div class="icone-interrogation"></div></a>
+        </div>
+    </div>
+</div>
+###RAWR###
+
+###RAWR###
+<img src="/media/7/data/iles/1/74962315.png" alt="case" width="70" height="70"/>
+###RAWR###
+
+    
+        Campement
+    
+
+    
+
+    
+
+<br/>(B-2)
+###RAWR###
+
+    
+    
+        
+            
+                
+                    
+                    
+                    
+                
+                <object id="banniereobj" type="application/x-shockwave-flash" width="700" height="140" data="/media/7/data/environnements/1/69115186.swf">
+                    <param name="movie" value="/media/7/data/environnements/1/69115186.swf" />
+                    <param name="allowScriptAccess" value="sameDomain" />
+                    <param name="quality" value="high" />
+                    <param name="bgcolor" value="#000000" />
+                    <param name="wmode" value="transparent" />
+                </object>
+            
+            
+        
+    
+
+###RAWR###
+
+    <div class="action-icone"><a id="18" href="#"><img title="" onMouseOver="affiche('','Chasser')" onMouseOut="affiche('cache')" src="/media/7/data/actions/18/96419451.gif" width="60" height="60" title="" alt="Chasser" /></a></div>
+
+    <div class="action-icone"><a id="8" href="#"><img title="" onMouseOver="affiche('','Cueillir des fruits')" onMouseOut="affiche('cache')" src="/media/7/data/actions/8/42608717.gif" width="60" height="60" title="" alt="Cueillir des fruits" /></a></div>
+
+    <div class="action-icone"><a id="3" href="#"><img title="" onMouseOver="affiche('','Ramasser des feuilles')" onMouseOut="affiche('cache')" src="/media/7/data/actions/3/6894892.gif" width="60" height="60" title="" alt="Ramasser des feuilles" /></a></div>
+
+    <div class="action-icone"><a id="25" href="#"><img title="" onMouseOver="affiche('','Ramasser des ossements')" onMouseOut="affiche('cache')" src="/media/7/data/actions/25/27487480.gif" width="60" height="60" title="" alt="Ramasser des ossements" /></a></div>
+
+    <div class="action-icone"><a id="6" href="#"><img title="" onMouseOver="affiche('','Ramasser du bois')" onMouseOut="affiche('cache')" src="/media/7/data/actions/6/97893558.gif" width="60" height="60" title="" alt="Ramasser du bois" /></a></div>
+
+###RAWR###
+
+###RAWR###
+<fieldset>
+    <legend>Se nourrir</legend>
+    <form method="post" id="seNourrir" action="/jeu/se_nourrir.html">
+        <a href="javascript:document.getElementById('seNourrir').submit()"><div id="manger-icone"></div></a> 
+        <div id="manger-champs">
+            <div class="manger-champ">
+                <div id="icone-coquillage" onMouseOver="affiche('','<b>Coquillages</b><br/>Faim +1% | Hygiène -1%')" onMouseOut="affiche('cache')"></div>
+                
+                    
+                    
+                        0
+                    
+                
+                <br />
+                <input name="coquillages" type="text"/>
+            </div>
+            <div class="manger-plus">+</div>
+            <div class="manger-champ">
+                <div id="icone-fruit" onMouseOver="affiche('','<b>Fruits et légumes</b><br/>Faim +1% | Soif +1%')" onMouseOut="affiche('cache')"></div>
+                
+                    
+                        29
+                    
+                    
+                
+                <br />
+                <input name="fruits" type="text"/>
+            </div>
+            <div class="manger-plus">+</div>
+            <div class="manger-champ">
+                <div id="icone-poisson" onMouseOver="affiche('','<b>Poissons</b><br/>Santé +1% | Faim +2% | Hygiène -1%')" onMouseOut="affiche('cache')"></div>
+                
+                    
+                    
+                        0
+                    
+                
+                <br />
+            <input name="poissons" type="text"/></div>
+            <div class="manger-plus">+</div>
+            <div class="manger-champ">
+                <div id="icone-viande" onMouseOver="affiche('','<b>Viande</b><br/>Santé +2% | Faim +5% | Hygiène -2%')" onMouseOut="affiche('cache')"></div>
+                
+                    
+                    
+                        0
+                    
+                
+                <br />
+                <input name="viandes" type="text"/>
+            </div>
+        </div>
+    </form>
+</fieldset>
+###RAWR###
+<fieldset>
+    <div id="inventaire-attaque"><p>7</p></div>
+    <div id="inventaire-tete">
+        
+            
+            
+                <div id="icone-inventaire-tete"></div>
+            
+        
+    </div>
+    <div id="inventaire-defense"><p>7</p></div>
+    <div id="inventaire-arme">
+        
+            
+            
+                <div id="icone-inventaire-arme"></div>
+            
+        
+    </div>
+    <div id="inventaire-torse">
+        
+            
+            
+                <div id="icone-inventaire-torse"></div>
+            
+        
+    </div>
+    <div id="inventaire-bouclier">
+        
+            
+            
+                
+                    
+                    
+                        <div id="icone-inventaire-bouclier"></div>
+                    
+                
+            
+        
+    </div>
+    <div id="inventaire-main-droite">
+        
+            
+            
+                <div id="icone-inventaire-main-droite"></div>
+            
+        
+    </div>
+    <div id="inventaire-jambes">
+        
+            
+            
+                <div id="icone-inventaire-jambes"></div>
+            
+        
+    </div>
+    <div id="inventaire-main-gauche">
+        
+            
+            
+                <div id="icone-inventaire-main-gauche"></div>
+            
+        
+    </div>
+    <div id="inventaire-bottes">
+        
+            
+            
+                <div id="icone-inventaire-bottes"></div>
+            
+        
+    </div>
+</fieldset>
+###RAWR###
+<li id="carteli">
+    
+        
+        
+            <a href="#" onclick="oc();">
+                <div id="carte">
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element Ile-B2"></div>
+                    <div id="position-actuelle"><img src="/media/7/images/ici.gif"/></div>
+                    <div id="image-campement"><img src="/media/7/images/campement.gif"/></div>
+                
+                    <div class="element Ile-B3"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element Ile-H6"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                    <div class="element"></div>
+                    
+                    
+                
+                </div>
+            </a>
+        
+    
+</li>
+###RAWR###
+Ile

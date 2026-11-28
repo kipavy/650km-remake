@@ -175,6 +175,7 @@ type actionView struct {
 	Energy          int
 	Islands         []islandOption // dolphin destinations
 	Items           []islandOption // owned traps the action can place
+	Choice          bool           // needs a choice (island, trap): listed in #actions-choix, not as an a#id
 }
 
 // islandOption is an option of a select (dolphin island, trap item).
@@ -217,7 +218,9 @@ type jeuData struct {
 	Attack, Defense int
 	Slots           map[string]*slotView // by retro name: tete, arme, torse, bouclier, main-droite, jambes, main-gauche, bottes
 	Actions         []actionView
-	Traps           []string // traps placed on the player's cell
+	Choices         []actionView // actions with a choice, posted to /jeu/action_choix.html (guess)
+	Gain            *gainView    // the single resource of a gathering, shown like the retro ("Vous récupérez N unités de X")
+	Traps           []string     // traps placed on the player's cell
 	Food            [4]foodField
 	Level           int
 	LevelShown      int // the first level is « Niveau 0 »
@@ -225,6 +228,11 @@ type jeuData struct {
 	CanLevelUp      bool
 	Journal         []string // log lines shown once
 	Combat          *combatView
+}
+
+type gainView struct {
+	Image, Name string
+	Qty         int
 }
 
 type combatView struct {
@@ -365,6 +373,10 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 			for _, id := range game.TrapChoices(st, a) {
 				av.Items = append(av.Items, islandOption{ID: id, Name: s.name(id)})
 			}
+		}
+		av.Choice = len(av.Islands) > 0 || len(av.Items) > 0
+		if av.Choice {
+			d.Choices = append(d.Choices, av)
 		}
 		d.Actions = append(d.Actions, av)
 	}
@@ -530,11 +542,16 @@ func parseInput(form url.Values) (game.Input, string) {
 	return in, ""
 }
 
-func (s *server) action() http.HandlerFunc {
+// choixPost is the small POST form of the actions that need a choice (island of the dolphin, trap to place), which
+// ajax.js cannot send (it only knows the id). guess: the retro captures show no such choice.
+func (s *server) choixPost() http.HandlerFunc {
 	return s.postHandler("/jeu/jouer.html", func(form url.Values) (mutation, string) {
 		in, bad := parseInput(form)
 		if bad != "" {
 			return nil, bad
+		}
+		if a, ok := s.content.Actions[in.Action]; in.Action != game.ActionDolphin && (!ok || a.Kind != "trap_place") {
+			return nil, badRequest
 		}
 		return func(st *game.State) (game.Result, error) {
 			return game.Do(st, s.content, s.cfg, s.rng, in, s.now())

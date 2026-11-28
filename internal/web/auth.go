@@ -115,7 +115,7 @@ func (s *server) logout(w http.ResponseWriter, r *http.Request) {
 	}
 	http.SetCookie(w, &http.Cookie{
 		Name: sessionCookieName, Value: "", Path: "/", MaxAge: -1,
-		HttpOnly: true, SameSite: http.SameSiteLaxMode, Secure: secureRequest(r),
+		HttpOnly: true, SameSite: http.SameSiteStrictMode, Secure: secureRequest(r),
 	})
 	http.Redirect(w, r, "/public/accueil.html", http.StatusFound)
 }
@@ -129,6 +129,6 @@ func (s *server) serverError(w http.ResponseWriter, err error) {
 func sessionCookieFor(r *http.Request, token string, exp time.Time) *http.Cookie {
 	return &http.Cookie{
 		Name: sessionCookieName, Value: token, Path: "/", Expires: exp,
-		HttpOnly: true, SameSite: http.SameSiteLaxMode, Secure: secureRequest(r),
+		HttpOnly: true, SameSite: http.SameSiteStrictMode, Secure: secureRequest(r),
 	}
 }

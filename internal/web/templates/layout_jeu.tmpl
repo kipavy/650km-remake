@@ -66,16 +66,7 @@
         </div>
         <ul id="menu-extras">
             {{/* Source : [J]jouer.html:63-405. oc() ouvre la grande carte en popup (divers.js) ; le href garde la page sans JS (guess). */}}
-            {{with .Player}}<div id="bloc-carte">
-                <li id="carteli">
-                    <a href="/jeu/carte.html" onclick="oc();return false;">
-                        <div id="carte">
-                            {{range .Cells}}<div class="{{.Class}}"></div>{{if .Here}}<div id="position-actuelle"><img src="/media/7/images/ici.gif" alt="Vous êtes ici" /></div>{{end}}{{if .Camp}}<div id="image-campement"><img src="/wiki-img/Installer_son_campement.gif" width="10" height="10" alt="Campement" /></div>{{end}}
-                            {{end}}
-                        </div>
-                    </a>
-                </li>
-            </div>{{end}}
+            {{with .Player}}<div id="bloc-carte">{{template "bloc_carte" $}}</div>{{end}}
             {{/* guess : les pages sociales (Amis, Messagerie, Trocs, Mini-jeux, Fond d'écran) renvoient vers « Bientôt » */}}
             <li><a href="/jeu/jouer.html">Jouer</a></li>
             <li><a href="/jeu/amis.html">Amis</a></li>
@@ -99,11 +90,7 @@
 
     <div id="maincol">
         <div id="content">
-            <div id="environnement">
-            {{if and .Player .Player.Banner}}<img id="banniereimg" src="{{.Player.Banner}}" width="700" height="140" alt="{{.Player.Terrain}}" />{{else}}<object id="banniereobj" type="application/x-shockwave-flash" width="700" height="140" data="/media/7/images/header.swf">
-                <param name="movie" value="/media/7/images/header.swf" />
-            </object>{{end}}
-            </div>
+            <div id="environnement">{{template "bloc_environnement" .}}</div>
 
             <div id="jeu">
                 <ul id="menu-jeu">

@@ -5,6 +5,7 @@ import (
 	"net/url"
 	"slices"
 	"sort"
+	"strconv"
 	"strings"
 	"testing"
 	"time"
@@ -112,9 +113,25 @@ func TestRealDataPlan2(t *testing.T) {
 		}
 		return f, fc
 	}
-	act := func(form url.Values) (flash, *http.Cookie) {
+	// act runs an action through GET /jeu/action.html (ajax.js); choice holds the island or trap, which only the small
+	// POST form /jeu/action_choix.html can send.
+	act := func(slug string, choice ...string) ajaxResp {
 		t.Helper()
-		return post("/jeu/action.html", "/jeu/jouer.html", form)
+		if len(choice) == 0 {
+			r := e.act(t, ck, slug)
+			if r.Err() || len(r.Blocks) < 2 {
+				t.Fatalf("%s refused: %q", slug, r.Text())
+			}
+			return r
+		}
+		form := url.Values{"action": {slug}}
+		if slug == game.ActionDolphin {
+			form.Set("ile", choice[0])
+		} else {
+			form.Set("objet", choice[0])
+		}
+		post("/jeu/action_choix.html", "/jeu/jouer.html", form)
+		return ajaxResp{}
 	}
 
 	// 1. Sachet de thé (starting gift): +30 % énergie.
@@ -159,14 +176,13 @@ func TestRealDataPlan2(t *testing.T) {
 		s.Vitals[content.Energie] = 100
 	})
 	body := e.get(t, ck, "/jeu/jouer.html")
-	if !strings.Contains(body, `value="chasser"`) || strings.Contains(body, `value="chasser_un_animal_marin"`) {
+	if !strings.Contains(body, `<a id="`+strconv.Itoa(c.Actions["chasser"].RetroID)+`" href="#">`) || strings.Contains(body, `<a id="`+strconv.Itoa(c.Actions["chasser_un_animal_marin"].RetroID)+`" href="#">`) {
 		t.Error("land hunt not offered alone on a land hunting cell")
 	}
 	// encounter, then lapin (uniform weights); attack 0, life 5, no hit, player hits for its full attack
 	rng.floats = []float64{0, (float64(i) + 0.5) / float64(len(cands))}
 	rng.ints = []int{0, 0, 0, 1000}
-	_, fc := act(url.Values{"action": {"chasser"}})
-	res := resultat(t, e.do(t, "GET", "/jeu/jouer.html", nil, ck, fc).Body.String())
+	res := act("chasser").Blocks[2]
 	for _, want := range []string{`id="combat-animal"`, "/wiki-img/Lapin.gif", "Attaque : 0 - Vie : 5", `class="combat-round"`,
 		"L'animal a raté son coup", `id="combat-bilan"`, "Vous avez abattu : Lapin.", "5 unité(s) de Viande"} {
 		if !strings.Contains(res, want) {
@@ -182,7 +198,7 @@ func TestRealDataPlan2(t *testing.T) {
 	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), `<option value="collet">Collet</option>`) {
 		t.Error("collet not offered in the trap select")
 	}
-	act(url.Values{"action": {"poser_un_piege"}, "objet": {"collet"}})
+	act("poser_un_piege", "collet")
 	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), "Piège posé ici : Collet (10 relève(s), prochaine relève à") {
 		t.Error("placed collet not described on jouer.html")
 	}
@@ -190,9 +206,9 @@ func TestRealDataPlan2(t *testing.T) {
 		t.Error("placed collet not on the big map")
 	}
 	e.clock = e.clock.Add(time.Hour)
-	f, _ := act(url.Values{"action": {"relever_un_piege"}})
+	f := act("relever_un_piege")
 	if s := e.state(t); s.Inventory["viande"] <= 5 || len(s.Traps) != 1 || s.Traps[0].Uses != 9 {
-		t.Errorf("after the collection: viande %d, traps %+v (%v)", s.Inventory["viande"], s.Traps, f.Messages)
+		t.Errorf("after the collection: viande %d, traps %+v (%v)", s.Inventory["viande"], s.Traps, f.Text())
 	}
 
 	// 4. Dolphin from the start island's crique to another known island, paid in poissons.
@@ -219,7 +235,7 @@ func TestRealDataPlan2(t *testing.T) {
 	if dest == "" || !strings.Contains(body, `value="partir_en_dauphin"`) {
 		t.Fatal("no dolphin to a known island on the crique")
 	}
-	act(url.Values{"action": {game.ActionDolphin}, "ile": {dest}})
+	act(game.ActionDolphin, dest)
 	if s := e.state(t); s.Pos.Island != dest || s.Inventory[game.FishResource] != 150-cfg.Travel.Fish || !slices.Contains(s.Islands, dest) {
 		t.Fatalf("after the dolphin: %+v, poissons %d, islands %v", s.Pos, s.Inventory[game.FishResource], s.Islands)
 	}
@@ -252,14 +268,14 @@ func TestRealDataPlan2(t *testing.T) {
 	// the disease roll (0 < risk) and the severity (0: severity 1); Intn picks the quantity and the first disease
 	rng.floats = []float64{0, 0}
 	rng.ints = nil
-	f, fc = act(url.Values{"action": {riskyAct}})
+	f = act(riskyAct)
 	s := e.state(t)
 	if s.Disease == nil {
-		t.Fatalf("no disease after %s (%v)", riskyAct, f.Messages)
+		t.Fatalf("no disease after %s (%v)", riskyAct, f.Text())
 	}
 	dis := c.Diseases[s.Disease.ID]
-	if body := e.do(t, "GET", "/jeu/jouer.html", nil, ck, fc).Body.String(); !strings.Contains(body, `id="maladie"`) || !strings.Contains(body, "Vous êtes malade : "+dis.Name) {
-		t.Errorf("disease %s not shown in #maladie", dis.Name)
+	if !strings.Contains(plain(f.Blocks[8]), "Vous êtes malade : "+dis.Name) {
+		t.Errorf("disease %s not shown in block 8 (#maladie): %q", dis.Name, f.Blocks[8])
 	}
 	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), "Vous êtes malade : "+dis.Name) {
 		t.Error("disease not shown on a later visit")

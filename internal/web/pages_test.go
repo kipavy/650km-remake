@@ -272,16 +272,24 @@ func TestCampementPage(t *testing.T) {
 	if !strings.Contains(body, "Vous n'avez pas encore de campement") {
 		t.Error("no-camp notice missing")
 	}
-	e.h.(*server).content.Actions["se_laver"] = content.Action{ID: "se_laver", Name: "Se laver", Kind: "wash", CampOnly: true, Vital: content.Hygiene, Min: 5, Max: 5}
+	e.h.(*server).content.Actions["se_laver"] = content.Action{ID: "se_laver", RetroID: 4000, RetroIDSource: "guess", Name: "Se laver", Kind: "wash", CampOnly: true, Vital: content.Hygiene, Min: 5, Max: 5}
 	e.setState(t, func(s *game.State) { p := s.Pos; s.Camp = &p })
 	body = e.get(t, c, "/jeu/campement.html")
-	for _, want := range []string{"B2", "Se laver", `name="action" value="se_laver"`, `action="/jeu/action.html"`} {
+	for _, want := range []string{"B2", "sont sur la page", `href="/jeu/jouer.html"`} {
 		if !strings.Contains(body, want) {
 			t.Errorf("campement lacks %q", want)
 		}
 	}
+	if strings.Contains(body, `action="/jeu/action.html"`) {
+		t.Error("campement still posts actions")
+	}
+	// the camp action is an a#id of jouer.html (#actions-objet) at the camp, run by GET /jeu/action.html
+	link := `<a id="` + strconv.Itoa(e.h.(*server).content.Actions["se_laver"].RetroID) + `" href="#">`
+	if page := e.get(t, c, "/jeu/jouer.html"); !strings.Contains(page, link) {
+		t.Errorf("camp action %s missing from jouer.html", link)
+	}
 	e.setState(t, func(s *game.State) { s.Pos = game.Pos{Island: "test", Row: 3, Col: 3} })
-	if strings.Contains(e.get(t, c, "/jeu/campement.html"), `value="se_laver"`) {
+	if strings.Contains(e.get(t, c, "/jeu/jouer.html"), link) {
 		t.Error("camp action offered away from the camp")
 	}
 }

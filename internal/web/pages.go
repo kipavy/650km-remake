@@ -16,7 +16,7 @@ import (
 	"km650/internal/store"
 )
 
-// Camp actions on campement.html post to /jeu/action.html, which redirects to jouer.html;
+// Camp actions are listed on jouer.html (#actions-objet), run by GET /jeu/action.html (ajax.go);
 // no redirect target is ever taken from the request.
 
 const sansLivre = "Sans livre"
@@ -562,11 +562,6 @@ func (s *server) craftPost() http.HandlerFunc {
 
 // ---- campement ----
 
-type campAction struct {
-	ID, Name, Image string
-	Energy          int
-}
-
 type campGear struct {
 	Name, Image string
 	Owned       bool
@@ -577,7 +572,6 @@ type campementData struct {
 	HasCamp, AtCamp bool
 	CampCoord       string
 	Gear            []campGear
-	Actions         []campAction
 }
 
 func (s *server) campement(w http.ResponseWriter, r *http.Request) {
@@ -606,13 +600,6 @@ func (s *server) campement(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 	sort.Slice(d.Gear, func(i, j int) bool { return d.Gear[i].Name < d.Gear[j].Name })
-	if d.AtCamp {
-		for _, a := range game.Available(&st, c, s.cfg, s.now()) {
-			if a.CampOnly || a.Kind == "nap" {
-				d.Actions = append(d.Actions, campAction{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy})
-			}
-		}
-	}
 	s.render(w, "campement", d)
 }
 

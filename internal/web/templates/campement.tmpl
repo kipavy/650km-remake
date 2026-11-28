@@ -15,10 +15,7 @@
     </fieldset>
     {{if .AtCamp}}<fieldset>
         <legend>Actions du campement</legend>
-        {{if .Actions}}<div id="actions-disponibles">
-            {{range .Actions}}<form action="/jeu/action.html" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><button type="submit" name="action" value="{{.ID}}" title="{{.Name}}{{if .Energy}} ({{.Energy}} % d'énergie){{end}}">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="60" height="60" />{{else}}{{.Name}}{{end}}</button></form>
-            {{end}}
-        </div>{{else}}<p>Aucune action disponible.</p>{{end}}
+        <p>Les actions du campement sont sur la page <a href="/jeu/jouer.html">Jouer</a>.</p>
     </fieldset>{{end}}
 </div>
 {{end}}
