@@ -1,6 +1,36 @@
 # Rapport de fidélité
 
-Ce rapport compte les sources par entrée. Le détail des estimations au niveau des champs, les rapprochements carte/wiki des îles et les données ignorées sont dans `data/extract-log.md` (journal de l'extraction) et `data/CHANGES.md` (relecture et corrections).
+Rapport généré par `go run ./cmd/fidelity -config config.example.yaml > docs/fidelity.md` : ne pas l'éditer à la main.
+
+Ce rapport compte les sources par entrée. Le détail des estimations au niveau des champs, les rapprochements carte/wiki des îles et les données ignorées sont dans `data/extract-log.md` (journal de l'extraction) et `data/CHANGES.md` (relecture et corrections). Les relevés faits sur le rétro sont dans `sources/retro/releves.yaml`.
+
+## Écarts avec le rétro
+
+21 relevés, 0 écarts.
+
+| id | attendu | remake | statut |
+|---|---|---|---|
+| bois_energy | 5 % | 5 % | ✓ |
+| bois_range | observé 8, 9, 4, 5, 10 | 1–10 | ✓ |
+| campement_energy | 5 % | 5 % | ✓ |
+| coma_duration | coma.duration = 1h | coma.duration = 1h | ✓ |
+| coma_wake_vitals | coma.wake_vitals = 50 | coma.wake_vitals = 50 | ✓ |
+| energy_mode | energy.mode = hourly | energy.mode = hourly | ✓ |
+| energy_regen | energy.regen = 30 | energy.regen = 30 | ✓ |
+| feuilles_energy | 5 % | 5 % | ✓ |
+| feuilles_range | observé 10, 9, 6 | 1–10 | ✓ |
+| fruits_energy | 5 % | 5 % | ✓ |
+| fruits_range | observé 7, 10, 8, 4, 4, 4, 8 | 1–10 | ✓ |
+| move_jungle_energy | 2 % | 2 % | ✓ |
+| objet_civilise_energy | 5 % | 5 % | ✓ |
+| start_tea | start.tea = 50 | start.tea = 50 | ✓ |
+| survivants_energy | 5 % | 5 % | ✓ |
+| tissu_energy | 5 % | 5 % | ✓ |
+| tissu_pluriel | « 5 unités de tissu » | « Vous récupérez 5 unités de tissu » | ✓ |
+| tissu_range | observé 5, 1, 6 | 1–6 | ✓ |
+| tissu_singulier | « 1 tissu » | « Vous récupérez 1 tissu » | ✓ |
+| tole_energy | 5 % | 5 % | ✓ |
+| tole_range | observé 10, 4, 2, 9 | 2–10 | ✓ |
 
 ## Provenance par fichier
 
@@ -16,7 +46,28 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | aptitudes | 6 | 14 | 0 | 0 | 20 |
 | animals | 0 | 47 | 0 | 0 | 47 |
 | diseases | 0 | 2 | 0 | 10 | 12 |
-| **Total** | 14 | 850 | 0 | 23 | 887 |
+| shop | 1 | 0 | 2 | 12 | 15 |
+| **Total** | 15 | 850 | 2 | 35 | 902 |
+
+## Part des estimations
+
+Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
+
+| Fichier | guess | Total | Part |
+|---|---:|---:|---:|
+| resources | 0 | 55 | 0.0 % |
+| terrains | 0 | 33 | 0.0 % |
+| islands | 0 | 6 | 0.0 % |
+| actions | 11 | 49 | 22.4 % |
+| items | 2 | 429 | 0.5 % |
+| recipes | 0 | 228 | 0.0 % |
+| levels | 0 | 8 | 0.0 % |
+| aptitudes | 0 | 20 | 0.0 % |
+| animals | 0 | 47 | 0.0 % |
+| diseases | 10 | 12 | 83.3 % |
+| shop | 12 | 15 | 80.0 % |
+| **Total des données** | 35 | 902 | 3.9 % |
+| config (clés `# guess`) | 42 | — | — |
 
 ## Valeurs devinées (guess)
 
@@ -52,21 +103,66 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 - poison_virulent
 - rhume
 
+### shop (12)
+
+- coffre_de_vetements_du_conquistador
+- coffret_de_l_armure_en_ivoire
+- coffret_de_l_armure_en_os
+- cristal_de_la_tenue_de_l_elu
+- graines_de_guarana_15
+- malle_de_rosiesite
+- paquetage_du_legionnaire
+- pet_de_lapin_15
+- sachet_de_the
+- tonneau_des_vetements_pirate
+- tonneau_du_costume_de_rackham
+- valise_d_habits_du_survivant
+
 ## Config (guess)
+
+Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), avec leur valeur effective.
 
 | Clé | Valeur effective |
 |---|---|
-| gather.mastery_per_point | 0.02 |
-| gather.high / high_per_point | [1 20] / 0.0667 |
-| gather.small | [1 5] |
 | books.other_chance | 0.25 |
-| travel.energy | 5 |
 | craft_energy | 0 |
-| energy.mode (retro : palier ; continu = V2) | hourly |
-| energy.tick (durée et alignement du palier, deviné) | 1h0m0s |
-| energy.every (mode continu seulement) | 1h0m0s |
-| gain « campement » de l'installation (sans image) | aucune |
-| se_deplacer hors jungle (2 %) | 2 |
-| vieille épave : renommage rechercher_du_tissu | deviné |
-| ceuillir_des_fruits : minimum 1 (observé 4) | 1 à 10 |
-| decay.faim / soif / hygiene (alignement heure / demi-heure) | 2 / 1 / 1 |
+| decay.faim | 2 |
+| decay.hygiene | 1 |
+| decay.soif | 1 |
+| disease.full_health_factor | 0.2 |
+| disease.hygiene_low | 2 |
+| disease.hygiene_mid | 1.5 |
+| disease.medicine_divisor | 60 |
+| disease.severity_weights | [60, 25, 12, 3] |
+| disease.water_mastery_per_point | 0.01 |
+| energy.tick | 1h |
+| fishing.base | 0.2 |
+| fishing.max | 0.9 |
+| fishing.per_point | 0.01 |
+| fishing.quantity | [1, 5] |
+| fishing.secret_per_point | 0.02 |
+| gather.high | [1, 20] |
+| gather.high_per_point | 0.0667 |
+| gather.mastery_per_point | 0.02 |
+| gather.small | [1, 5] |
+| hunt.encounter_base | 0.05 |
+| hunt.encounter_max | 0.9 |
+| hunt.encounter_per_hunt | 0.004 |
+| hunt.move_base | 0.02 |
+| hunt.move_per_hunt | 0.001 |
+| shop.cap | 500 |
+| shop.daily | 50 |
+| shop.grant_max | 10000 |
+| traps.bonus_per_point | 0.02 |
+| traps.first_collect | next_hour |
+| traps.place_energy | 0 |
+| traps.yield_max.collet | 3 |
+| traps.yield_max.collet_tranchant | 6 |
+| traps.yield_max.fosse_a_ours | 30 |
+| traps.yield_max.grand_filet_de_peche | 30 |
+| traps.yield_max.panier_a_huitres | 40 |
+| traps.yield_max.panier_de_crabes | 20 |
+| traps.yield_max.petit_filet_de_peche | 10 |
+| traps.yield_max.piege_a_loup | 10 |
+| traps.yield_max.piege_a_loup_acere | 15 |
+| travel.energy | 5 |

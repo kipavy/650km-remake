@@ -1,10 +1,12 @@
-// Command fidelity prints a Markdown report of data and config provenance.
+// Command fidelity prints a Markdown report of data and config provenance, and of the gaps with the readings made
+// on the retro (sources/retro/releves.yaml).
 package main
 
 import (
 	"flag"
 	"fmt"
 	"os"
+	"reflect"
 	"sort"
 	"strings"
 
@@ -21,74 +23,115 @@ type file struct {
 	entries []entry
 }
 
+// entryID names an element of a content slice: its ID, else its Item, else "level N".
+func entryID(v reflect.Value) string {
+	for _, f := range []string{"ID", "Item"} {
+		if fv := v.FieldByName(f); fv.IsValid() && fv.Kind() == reflect.String {
+			return fv.String()
+		}
+	}
+	if fv := v.FieldByName("N"); fv.IsValid() && fv.Kind() == reflect.Int {
+		return fmt.Sprintf("level %d", fv.Int())
+	}
+	return "?"
+}
+
+// files walks, by reflection and in field order, every map and slice of content.Content whose elements have a
+// Source string field: a content type added by a plan appears without changing this function.
 func files(c *content.Content) []file {
 	var fs []file
-	add := func(name string, es []entry) {
+	cv := reflect.ValueOf(c).Elem()
+	ct := cv.Type()
+	for i := 0; i < ct.NumField(); i++ {
+		f := ct.Field(i)
+		elem := f.Type
+		if elem.Kind() != reflect.Map && elem.Kind() != reflect.Slice {
+			continue
+		}
+		elem = elem.Elem()
+		if elem.Kind() != reflect.Struct {
+			continue
+		}
+		if sf, ok := elem.FieldByName("Source"); !ok || sf.Type.Kind() != reflect.String {
+			continue
+		}
+		var es []entry
+		v := cv.Field(i)
+		if v.Kind() == reflect.Map {
+			iter := v.MapRange()
+			for iter.Next() {
+				es = append(es, entry{fmt.Sprint(iter.Key().Interface()), iter.Value().FieldByName("Source").String()})
+			}
+		} else {
+			for j := 0; j < v.Len(); j++ {
+				es = append(es, entry{entryID(v.Index(j)), v.Index(j).FieldByName("Source").String()})
+			}
+		}
 		sort.Slice(es, func(i, j int) bool { return es[i].id < es[j].id })
-		fs = append(fs, file{name, es})
+		fs = append(fs, file{strings.ToLower(f.Name), es})
 	}
-	var es []entry
-	for id, v := range c.Resources {
-		es = append(es, entry{id, v.Source})
-	}
-	add("resources", es)
-	es = nil
-	for id, v := range c.Terrains {
-		es = append(es, entry{id, v.Source})
-	}
-	add("terrains", es)
-	es = nil
-	for id, v := range c.Islands {
-		es = append(es, entry{id, v.Source})
-	}
-	add("islands", es)
-	es = nil
-	for id, v := range c.Actions {
-		es = append(es, entry{id, v.Source})
-	}
-	add("actions", es)
-	es = nil
-	for id, v := range c.Items {
-		es = append(es, entry{id, v.Source})
-	}
-	add("items", es)
-	es = nil
-	for _, v := range c.Recipes {
-		es = append(es, entry{v.Item, v.Source})
-	}
-	add("recipes", es)
-	es = nil
-	for _, v := range c.Levels {
-		es = append(es, entry{fmt.Sprintf("level %d", v.N), v.Source})
-	}
-	add("levels", es)
-	es = nil
-	for id, v := range c.Aptitudes {
-		es = append(es, entry{id, v.Source})
-	}
-	add("aptitudes", es)
-	es = nil
-	for id, v := range c.Animals {
-		es = append(es, entry{id, v.Source})
-	}
-	add("animals", es)
-	es = nil
-	for id, v := range c.Diseases {
-		es = append(es, entry{id, v.Source})
-	}
-	add("diseases", es)
 	return fs
 }
 
-// Report renders the provenance report for the content and configuration.
-func Report(c *content.Content, cfg config.Config) string {
+// Options are the inputs of the report besides the content.
+type Options struct {
+	Example []byte     // config.example.yaml: where "# guess" marks the estimated keys
+	Config  configView // effective configuration values
+	Releves []Releve
+	Log     *LogStats // optional: the autonomous player's log
+}
+
+// Report renders the provenance report and the gaps with the retro.
+func Report(c *content.Content, cfg config.Config, opt Options) string {
 	var b strings.Builder
 	fs := files(c)
 
 	b.WriteString("# Rapport de fidélité\n\n")
+	b.WriteString("Rapport généré par `go run ./cmd/fidelity -config config.example.yaml > docs/fidelity.md` : ne pas l'éditer à la main.\n\n")
 	b.WriteString("Ce rapport compte les sources par entrée. Le détail des estimations au niveau des champs, " +
 		"les rapprochements carte/wiki des îles et les données ignorées sont dans " +
-		"`data/extract-log.md` (journal de l'extraction) et `data/CHANGES.md` (relecture et corrections).\n\n")
+		"`data/extract-log.md` (journal de l'extraction) et `data/CHANGES.md` (relecture et corrections). " +
+		"Les relevés faits sur le rétro sont dans `sources/retro/releves.yaml`.\n\n")
+
+	gaps := CheckReleves(opt.Releves, c, cfg, opt.Config)
+	b.WriteString("## Écarts avec le rétro\n\n")
+	if len(gaps) == 0 {
+		b.WriteString("Aucun relevé.\n\n")
+	} else {
+		bad := 0
+		for _, g := range gaps {
+			if !g.OK {
+				bad++
+			}
+		}
+		fmt.Fprintf(&b, "%d relevés, %d écarts.\n\n| id | attendu | remake | statut |\n|---|---|---|---|\n", len(gaps), bad)
+		for _, g := range gaps {
+			status := "✓"
+			if !g.OK {
+				status = "✗"
+			}
+			fmt.Fprintf(&b, "| %s | %s | %s | %s |\n", g.ID, cell(g.Expected), cell(g.Remake), status)
+		}
+		b.WriteString("\n")
+	}
+	if opt.Log != nil {
+		b.WriteString("### Journal du joueur autonome\n\n")
+		fmt.Fprintf(&b, "%d observations, %d hors plage ou hors coût.\n\n", opt.Log.Observations, opt.Log.OutOfRange)
+		var ids []string
+		for id := range opt.Log.PerAction {
+			ids = append(ids, id)
+		}
+		sort.Strings(ids)
+		if len(ids) > 0 {
+			b.WriteString("| action | observations | hors plage |\n|---|---:|---:|\n")
+			for _, id := range ids {
+				p := opt.Log.PerAction[id]
+				fmt.Fprintf(&b, "| %s | %d | %d |\n", id, p[0], p[1])
+			}
+			b.WriteString("\n")
+		}
+	}
+
 	b.WriteString("## Provenance par fichier\n\n")
 	b.WriteString("| Fichier | " + strings.Join(sources, " | ") + " | Total |\n")
 	b.WriteString("|---|" + strings.Repeat("---:|", len(sources)+1) + "\n")
@@ -113,6 +156,20 @@ func Report(c *content.Content, cfg config.Config) string {
 	}
 	fmt.Fprintf(&b, " %d |\n", all)
 
+	guessKeys := GuessKeys(opt.Example)
+	b.WriteString("\n## Part des estimations\n\nObjectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.\n\n| Fichier | guess | Total | Part |\n|---|---:|---:|---:|\n")
+	for _, f := range fs {
+		n := 0
+		for _, e := range f.entries {
+			if e.source == "guess" {
+				n++
+			}
+		}
+		fmt.Fprintf(&b, "| %s | %d | %d | %s |\n", f.name, n, len(f.entries), percent(n, len(f.entries)))
+	}
+	fmt.Fprintf(&b, "| **Total des données** | %d | %d | %s |\n", totals["guess"], all, percent(totals["guess"], all))
+	fmt.Fprintf(&b, "| config (clés `# guess`) | %d | — | — |\n", len(guessKeys))
+
 	b.WriteString("\n## Valeurs devinées (guess)\n\n")
 	for _, f := range fs {
 		var ids []string
@@ -131,45 +188,88 @@ func Report(c *content.Content, cfg config.Config) string {
 		b.WriteString("\n")
 	}
 
-	b.WriteString("## Config (guess)\n\n| Clé | Valeur effective |\n|---|---|\n")
-	rows := [][2]string{
-		{"gather.mastery_per_point", fmt.Sprint(cfg.GatherMasteryPerPoint)},
-		{"gather.high / high_per_point", fmt.Sprintf("%v / %v", cfg.GatherHigh, cfg.GatherHighPerPoint)},
-		{"gather.small", fmt.Sprint(cfg.GatherSmall)},
-		{"books.other_chance", fmt.Sprint(cfg.BookOtherChance)},
-		{"travel.energy", fmt.Sprint(cfg.Travel.Energy)},
-		{"craft_energy", fmt.Sprint(cfg.CraftEnergy)},
-		{"energy.mode (retro : palier ; continu = V2)", cfg.EnergyMode},
-		{"energy.tick (durée et alignement du palier, deviné)", cfg.EnergyTick.String()},
-		{"energy.every (mode continu seulement)", cfg.EnergyRegenEvery.String()},
-		{"gain « campement » de l'installation (sans image)", "aucune"},
-		{"se_deplacer hors jungle (2 %)", fmt.Sprint(c.Actions["se_deplacer"].Energy)},
-		{"vieille épave : renommage rechercher_du_tissu", "deviné"},
-		{"ceuillir_des_fruits : minimum 1 (observé 4)", fmt.Sprintf("%d à %d", c.Actions["ceuillir_des_fruits"].Min, c.Actions["ceuillir_des_fruits"].Max)},
-		{"decay.faim / soif / hygiene (alignement heure / demi-heure)", fmt.Sprintf("%d / %d / %d", cfg.Decay[content.Faim], cfg.Decay[content.Soif], cfg.Decay[content.Hygiene])},
-	}
-	for _, r := range rows {
-		fmt.Fprintf(&b, "| %s | %s |\n", r[0], r[1])
+	b.WriteString("## Config (guess)\n\nClés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), avec leur valeur effective.\n\n| Clé | Valeur effective |\n|---|---|\n")
+	for _, k := range guessKeys {
+		v, _ := opt.Config.value(k)
+		fmt.Fprintf(&b, "| %s | %s |\n", k, cell(v))
 	}
 	return b.String()
 }
 
-func main() {
-	dir := flag.String("data", "data", "data directory")
-	cfgPath := flag.String("config", "", "optional config file")
-	flag.Parse()
+func percent(n, total int) string {
+	if total == 0 {
+		return "—"
+	}
+	return fmt.Sprintf("%.1f %%", 100*float64(n)/float64(total))
+}
 
+// cell escapes a value for a Markdown table cell.
+func cell(s string) string { return strings.ReplaceAll(s, "|", `\|`) }
+
+func main() {
+	if err := run(os.Args[1:]); err != nil {
+		fmt.Fprintln(os.Stderr, err)
+		os.Exit(2)
+	}
+}
+
+func run(args []string) error {
+	fl := flag.NewFlagSet("fidelity", flag.ContinueOnError)
+	dir := fl.String("data", "data", "data directory")
+	cfgPath := fl.String("config", "", "optional config file")
+	example := fl.String("example", "config.example.yaml", "example config, where # guess marks the estimated keys")
+	releves := fl.String("releves", "sources/retro/releves.yaml", "readings made on the retro")
+	logPath := fl.String("log", "", "optional log.jsonl of the autonomous player (deploy/joueur)")
+	strict := fl.Bool("strict", false, "exit with status 1 when a reading differs from the remake")
+	if err := fl.Parse(args); err != nil {
+		return err
+	}
 	c, err := content.Load(*dir)
 	if err == nil {
 		err = c.Validate()
 	}
-	cfg := config.Default()
-	if err == nil && *cfgPath != "" {
-		cfg, err = config.Load(*cfgPath)
-	}
 	if err != nil {
-		fmt.Fprintln(os.Stderr, err)
-		os.Exit(1)
+		return err
 	}
-	fmt.Print(Report(c, cfg))
+	cfg := config.Default()
+	var opt Options
+	if *cfgPath != "" {
+		if cfg, err = config.Load(*cfgPath); err != nil {
+			return err
+		}
+		if opt.Config.file, err = parseYAMLFile(*cfgPath); err != nil {
+			return err
+		}
+	}
+	if opt.Example, err = os.ReadFile(*example); err != nil {
+		return err
+	}
+	if opt.Config.example, err = parseYAMLFile(*example); err != nil {
+		return err
+	}
+	if opt.Releves, err = LoadReleves(*releves); err != nil {
+		return err
+	}
+	if *logPath != "" {
+		f, err := os.Open(*logPath)
+		if err != nil {
+			return err
+		}
+		st, err := ReadJoueurLog(f, c, cfg)
+		f.Close()
+		if err != nil {
+			return err
+		}
+		opt.Log = &st
+	}
+	fmt.Print(Report(c, cfg, opt))
+	if *strict {
+		for _, g := range CheckReleves(opt.Releves, c, cfg, opt.Config) {
+			if !g.OK {
+				fmt.Fprintf(os.Stderr, "écart : %s\n", g.ID)
+				os.Exit(1)
+			}
+		}
+	}
+	return nil
 }
