@@ -212,10 +212,22 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 
 // Do advances the clocks and executes one action. A refusal leaves s untouched.
 func Do(s *State, c *content.Content, cfg config.Config, r RNG, in Input, now time.Time) (Result, error) {
+	inRuin := s.Ruin != nil
 	w := clone(*s)
 	Advance(&w, c, cfg, now)
 	if Paused(&w) {
 		return Result{}, refuse(PausedMessage)
+	}
+	if inRuin && w.Ruin == nil {
+		// The ruins closed (midnight), or the session changed, during Advance: the input was meant for the ruin, it is
+		// not played outside. The advanced state is kept and the page reloads with the reason.
+		msg := "Vous êtes sorti des ruines."
+		if n := len(w.Log); n > 0 {
+			msg = w.Log[n-1]
+		}
+		pruneWear(&w)
+		*s = w
+		return Result{Reload: true, Messages: []string{msg}}, nil
 	}
 	res := Result{}
 	handled, err := ruinDo(&w, c, cfg, r, in, now, &res) // inside a ruin, 4b takes every input

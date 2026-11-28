@@ -42,7 +42,7 @@ func TestJouerRuinMode(t *testing.T) {
 		}
 	}
 	// A1 has only the centre exit: d36 and d38 are not links; the island arrows and the mini-map are gone.
-	for _, bad := range []string{`id="d36"`, `id="d38"`, `id="d42"`, `id="deplacement-fleche"`, `id="position-actuelle"`, `id="manger"`} {
+	for _, bad := range []string{`id="d36"`, `id="d38"`, `id="d42"`, `id="deplacement-fleche"`, `id="position-actuelle"`} {
 		if strings.Contains(page, bad) {
 			t.Errorf("ruin mode: %s present", bad)
 		}

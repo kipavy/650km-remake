@@ -433,8 +433,11 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
 - **À l'intérieur** : déplacements et actions gratuits (`wiki`), sauf l'armoire aux lions (`ruins.lions_energy` = 15, `wiki`). Les flèches NO/N/NE (ids 36 à 38) valent gauche/centre/droite (`guess`). « Sortir des ruines » (`retro_id` 3999, `guess`) à tout moment.
 - **Tirage des salles** (`guess`) : pour chaque case de catégorie, une salle de la catégorie (et de l'île) tirée avec la graine `(île, session, case)` : le même tirage pour tous les joueurs pendant la session.
 - **Une action de salle par case et par partie** (`guess`, anti-farm : les actions sont gratuites). Les issues sont tirées au hasard, uniformément (`guess`).
-- **Interface** (Task 6) : en ruine, `jouer.html` remplace `#deplacement-fleche` par `#deplacement-fleche-ruine` (CSS et sprite gris du rétro, capturés) avec les seules flèches des sorties ouvertes sur a#d36/d37/d38 (`guess`), `#manger` par `#manger-ruine` (`nourrir.css`), et masque la mini-carte (« pas de cartes », `wiki`). La bannière est `BG_Ruine.jpg` (terrain `ruine`, `wiki`). Entrer ou sortir recharge la page (réponse AJAX `1`/`true`), le message passe par le flash (`guess`).
-- **Sortie forcée** : fermeture des ruines, nouvelle session ou coma → le joueur est remis sur la case `ruine` de son île (sa position n'en a jamais bougé), une seule fois, avec une ligne au journal ; le réveil du coma suit la règle habituelle.
+- **Interface** (Task 6) : en ruine, `jouer.html` remplace `#deplacement-fleche` par `#deplacement-fleche-ruine` (CSS et sprite gris du rétro, capturés) avec les seules flèches des sorties ouvertes sur a#d36/d37/d38 (`guess`), et masque la mini-carte (« pas de cartes », `wiki`). `ajax.js` (gardé à l'octet près) ne lie que `#deplacement-fleche a` : en ruine, la page charge `javascript/ruines.js`, petit script du remake (`guess`) qui lie `#deplacement-fleche-ruine a` après lui. `#deplacement-case` reste sous les flèches et `#manger` reste en place, avec `#manger-ruine` (`nourrir.css`) à l'intérieur : chaque id que remplit `ajax.js` existe dans les deux modes. La bannière est `BG_Ruine.jpg` (terrain `ruine`, `wiki`). Entrer, sortir et **se déplacer** rechargent la page (réponse AJAX `1`/`true`, flèches de la nouvelle case), le message passe par le flash (`guess`).
+- **Sortie forcée** : fermeture des ruines, nouvelle session ou coma → le joueur est remis sur la case `ruine` de son île (sa position n'en a jamais bougé), une seule fois, avec une ligne au journal ; le réveil du coma suit la règle habituelle. Une action envoyée pour une partie que la fermeture vient de clore (dimanche 23:50 → lundi 00:05) n'est pas jouée dehors : l'état avancé est enregistré et la page se recharge avec la raison. Une étape de quête en ruine qui mène au coma fait aussi sortir des ruines.
+- **Énergie** : l'entrée, les actions de salle et les étapes de quête en ruine passent par les multiplicateurs d'événements du plan 4a (`actionEnergy`).
+- **Pause et troc** : refusés pendant une partie en ruine (plan 3 social).
+- **Morceaux de la carte au trésor** : un déplacement en ruine est un déplacement, on peut aussi les y trouver (`guess`).
 
 ### Quêtes (Task 7)
 
@@ -444,6 +447,7 @@ Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit
 - **Parchemin ensanglanté** : ramassé sur le terrain `ruine`, « et non à l'intérieur » (`wiki`).
 - **Carte au trésor** : le vieux parchemin pirate et les 4 morceaux (objets 280 à 283) se trouvent au hasard en se déplaçant (`wiki`), avec la chance `ruins.treasure_find_chance` (0,5 %, `guess`) ; la carte se fabrique (plan 3b) ; le coffre s'ouvre sur une case de l'île de départ tirée par joueur (`guess`).
 - **Juan Sebastian** : le miroir réfléchissant coûte 500 PA chez Haka (`wiki`), la perte est plafonnée au solde (`guess`) ; la lanterne éternelle ouvre la salle du dinosaure des ruines d'Inaho (`wiki`).
+- **Au voleur !** : l'avis de recherche est consommé par l'étape « traces » (`guess` : sinon un seul avis servirait à toutes les reprises de la quête) ; il faut le racheter chez Haka.
 - **Une quête s'ouvre** dès que le niveau et les quêtes préalables le permettent (`guess`) : elle est alors « en cours » à sa première étape (`QuestAt`, utilisé par les offres de quête de Haka, plan 4a). Une quête non unique recommence une fois finie.
 
 ---

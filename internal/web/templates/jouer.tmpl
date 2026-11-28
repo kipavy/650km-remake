@@ -70,7 +70,8 @@
          POST avec jeton (la route change l'état). Le bouton est un <button> (un <input type="image"> enverrait x et y, refusés par le formulaire). */}}
     <div id="objectifs">{{template "bloc_objectifs" .}}</div>
     {{/* [J]jouer.html:914-969 ; jeton CSRF et bouton « Manger » dans <noscript> : guess. Les 4 champs sont toujours là. */}}
-    {{/* plan 4b : #manger-ruine (nourrir.css) dans les ruines */}}
-    <div id="{{if .Monde.B.InRuin}}manger-ruine{{else}}manger{{end}}">{{template "bloc_manger" .}}</div>
+    {{/* plan 4b : ajax.js remplit toujours #manger ; dans les ruines, #manger-ruine (nourrir.css) est à l'intérieur
+         (bloc_manger) et #manger perd ses dimensions (guess : style en ligne, nourrir.css n'est pas modifié). */}}
+    <div id="manger"{{if .Monde.B.InRuin}} style="width:auto;height:auto;padding-left:0"{{end}}>{{template "bloc_manger" .}}</div>
 </div>
 {{end}}
