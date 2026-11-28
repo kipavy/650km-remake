@@ -558,6 +558,11 @@ JS à ajouter dans `assets/javascript/` : `mootools.js` (7101 lignes, licence MI
 | 14:19 | Énergie au cycle suivant | 45 % : **+30 % d'un coup au passage de 14:00** (aucune hausse entre 13:04–13:11, 13:14–13:20, 13:28–13:43) → régénération par palier horaire de +30 %, pas continue | 45 % |
 | 14:19–14:21 | Ramasser du bois ×5 | 8, 9, 4, 5, 10 | 45 → 20 % |
 | 14:21 | Ramasser des feuilles | 6 | 15 % |
+| 19:22 | Construire abri de fortune (`fabriquer_campement.html?id=73`) | « Vous avez fabriqué 1 abri de fortune » ; campement : « Sécurité du campement : 5 », abri « Solidité: 50 » ; lien « Evoluer » vers l'abri en bois (100 feuille, 100 pierre, 100 bois) | 34 % (gratuit) |
+| 19:22 | Constructions disponibles (niveau 1) | barrière en bois `id=76` (5 feuille, 10 pierre, 50 bois), digue de retenue `211` (10, 10, 50), douche `74` (5, 5, 20), muret de pierre `218` (50 pierre, 25 silex, 10 bois), protège feu `224` (5 tissu, 30 pierre, 5 bois), récupérateur d'eau `75` (50 feuille, 5 pierre, 10 bois), toit de feuilles `77` (50, 5, 20) ; ordre alphabétique | — |
+| 21:44 | Construire récupérateur d'eau (`?id=75`) | objectif restant « pierre 3 » → « pierre 8 » : l'objectif « Posséder 50 pierre » compte le stock, que la construction a consommé | 94 % (gratuit) |
+| 21:46 | `GET /jeu/niveau_suivant.html` objectifs non remplis | bloc résultat « joueurManager.nonPassageObjectif inconnue ! » (clé de traduction manquante du rétro) | 94 % |
+| 21:54 | Passer le niveau 1 | « Bravo, vous avez passé un niveau ! » ; niveau 2 : manuel de couture 1, pantalon en tissu, veste en tissu | 48 % |
 
 Constats :
 - Chaque action de ramassage coûte 5 % d'énergie, déplacement 2 % (jungle).
@@ -572,6 +577,6 @@ Constats :
 - Hamac : construction gratuite au niveau 1, sieste 1 fois par jour : +100 % d'énergie, +20 % de santé (texte « Une bonne sieste enfin ! Vous récupérez 100% d'énergie et 20% de santé. »).
 - Fruits et légumes : « Périssables : 5 unités perdues chaque jour ».
 - Niveau 1 : objectifs « Posséder » 50 feuille, 50 bois, 50 pierre, 1 abri de fortune, 1 récupérateur d'eau ; passer le niveau ne coûte pas d'énergie.
-- Plages : fruits 4–10, feuilles 1–10, bois 1–10, pierres (colline) 1–6 vus (« 1 bois », « 1 feuille », « 1 pierre » au singulier).
+- Plages : fruits 4–10, feuilles 1–10, bois 1–10, pierres (colline) 1–10 vus (10, 8, 6, 9, 8, 3 à 20:49–20:51) (« 1 bois », « 1 feuille », « 1 pierre » au singulier).
 - Déplacement : 2 % aussi vers et dans la plaine (B-3 → B-4 → B-5) et vers la colline (B-6).
 - Jauges : faim et soif −1 point (sur 100) par heure environ, hygiène −2 (relevés de 14:40 à 16:06, `w` des petites barres sur 160 px).

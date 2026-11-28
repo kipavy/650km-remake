@@ -243,7 +243,8 @@ func buildable(s *State, c *content.Content, item string) bool {
 	return true
 }
 
-// Buildable lists the camp elements to offer on campement.html (see buildable), by construction id.
+// Buildable lists the camp elements to offer on campement.html (see buildable), in alphabetical order as on the retro
+// (barrière en bois, digue de retenue, douche, muret de pierre, protège feu, récupérateur d'eau, toit de feuilles).
 func Buildable(s *State, c *content.Content) []string {
 	var out []string
 	for id := range c.Items {
@@ -251,7 +252,7 @@ func Buildable(s *State, c *content.Content) []string {
 			out = append(out, id)
 		}
 	}
-	sort.Slice(out, func(i, j int) bool { return c.Items[out[i]].BuildID < c.Items[out[j]].BuildID })
+	sort.Strings(out) // the ids are the names without accents: same order
 	return out
 }
 

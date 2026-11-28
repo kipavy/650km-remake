@@ -531,3 +531,8 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
   vise.
 - **Points d'accroche vides du socle retirés** : routes de 4a et 4b, vue de 4c, actions `event_` et `ticket_` (aucune action de
   case), section `tickets:` de la configuration (les lots sont dans `tickets.yaml`).
+- **Ids de construction du campement relevés sur le rétro** (`campement.html` du compte du propriétaire, niveau 1, 2026-11-28) :
+  74 douche, 76 barrière en bois, 77 toit de feuilles, 211 digue de retenue, 218 muret de pierre, 224 protège feu passent de
+  `guess` à `retro` (`internal/extract/camp_ids.go`). Les coûts de ces sept constructions et de l'abri en bois (100 feuille,
+  100 pierre, 100 bois) correspondent aux recettes. La liste « Constructions disponibles » suit l'ordre alphabétique des
+  noms, et non l'ordre des ids : `game.Buildable` trie désormais par nom.

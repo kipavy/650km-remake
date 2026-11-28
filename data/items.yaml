@@ -620,8 +620,8 @@
   book_level: 0
   level: 1
   source: wiki
-  build_id: 6009
-  build_id_source: guess
+  build_id: 76
+  build_id_source: retro
 - id: barriere_en_bois_renforcee
   name: Barrière en bois renforcée
   image: Barrière_en_bois_renforcée.gif
@@ -1658,8 +1658,8 @@
   book_level: 0
   level: 1
   source: wiki
-  build_id: 6017
-  build_id_source: guess
+  build_id: 211
+  build_id_source: retro
 - id: digue_de_retenue_renforcee
   name: Digue de retenue renforcée
   image: Digue_de_retenue_renforcée.gif
@@ -1681,8 +1681,8 @@
   level: 1
   grants: prendre_une_douche
   source: wiki
-  build_id: 6019
-  build_id_source: guess
+  build_id: 74
+  build_id_source: retro
 - id: douche_en_brique
   name: Douche en brique
   image: Douche_en_brique.gif
@@ -4054,8 +4054,8 @@
   book_level: 0
   level: 1
   source: wiki
-  build_id: 6040
-  build_id_source: guess
+  build_id: 218
+  build_id_source: retro
 - id: muret_de_pierre_renforce
   name: Muret de pierre renforcé
   image: Muret_de_pierre_renforcé.gif
@@ -4862,8 +4862,8 @@
   book_level: 0
   level: 1
   source: wiki
-  build_id: 6049
-  build_id_source: guess
+  build_id: 224
+  build_id_source: retro
 - id: protege_feu_renforce
   name: Protège feu renforcé
   image: Protège_feu_renforcé.gif
@@ -5367,8 +5367,8 @@
   book_level: 0
   level: 1
   source: wiki
-  build_id: 6059
-  build_id_source: guess
+  build_id: 77
+  build_id_source: retro
 - id: toit_en_tole
   name: Toit en tôle
   image: Toit_en_tôle.gif

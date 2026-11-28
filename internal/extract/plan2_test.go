@@ -441,7 +441,7 @@ func TestCampBuildIDsTable(t *testing.T) {
 		if !want[id] {
 			t.Errorf("campBuildIDs has %s, which cannot be built", id)
 		}
-		if e.Source == "retro" != (e.ID == 73 || e.ID == 75 || e.ID == 405) || e.Source == "guess" && e.ID < 6000 {
+		if e.Source == "retro" == (e.ID >= 6000) || e.Source != "retro" && e.Source != "guess" {
 			t.Errorf("%s: %v", id, e)
 		}
 		if prev := seen[e.ID]; prev != "" {

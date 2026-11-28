@@ -1,7 +1,8 @@
 package extract
 
 // campBuildIDs are the ids of GET /jeu/fabriquer_campement.html?id=<n>, the construction link of campement.html, by camp
-// element (every recipe of category camp, plus the hamac which has none). 73 abri de fortune, 75 récupérateur d'eau and 405
+// element (every recipe of category camp, plus the hamac which has none). 73 abri de fortune, 74 douche, 75 récupérateur
+// d'eau, 76 barrière en bois, 77 toit de feuilles, 211 digue de retenue, 218 muret de pierre, 224 protège feu and 405
 // hamac are read in the captures of the retro (retro); the others are a guess, frozen here (>= 6000, clear of the usable
 // objects 3000-3065 and the recipes 5000-5999): never renumber, a stale link would build something else. A new camp
 // recipe needs a line here, the extraction fails without it.
@@ -16,7 +17,7 @@ var campBuildIDs = map[string]retroID{
 	"alambic_en_fer":                      {6006, "guess"},
 	"alambic_en_tole":                     {6007, "guess"},
 	"atelier_de_poterie":                  {6008, "guess"},
-	"barriere_en_bois":                    {6009, "guess"},
+	"barriere_en_bois":                    {76, "retro"},
 	"barriere_en_bois_renforcee":          {6010, "guess"},
 	"barriere_en_tole":                    {6011, "guess"},
 	"barriere_en_tole_barbelee":           {6012, "guess"},
@@ -24,9 +25,9 @@ var campBuildIDs = map[string]retroID{
 	"barriere_en_tole_renforcee_barbelee": {6014, "guess"},
 	"bassin_de_pisciculture":              {6015, "guess"},
 	"bassin_de_pisciculture_a_bac":        {6016, "guess"},
-	"digue_de_retenue":                    {6017, "guess"},
+	"digue_de_retenue":                    {211, "retro"},
 	"digue_de_retenue_renforcee":          {6018, "guess"},
-	"douche":                              {6019, "guess"},
+	"douche":                              {74, "retro"},
 	"douche_en_brique":                    {6020, "guess"},
 	"douche_en_pierre":                    {6021, "guess"},
 	"douche_en_pierre_fermee":             {6022, "guess"},
@@ -48,7 +49,7 @@ var campBuildIDs = map[string]retroID{
 	"mur_de_tole":                         {6037, "guess"},
 	"mur_de_tole_renforce":                {6038, "guess"},
 	"mur_en_brique":                       {6039, "guess"},
-	"muret_de_pierre":                     {6040, "guess"},
+	"muret_de_pierre":                     {218, "retro"},
 	"muret_de_pierre_renforce":            {6041, "guess"},
 	"parapet_en_brique":                   {6042, "guess"},
 	"parapet_en_pierre":                   {6043, "guess"},
@@ -57,7 +58,7 @@ var campBuildIDs = map[string]retroID{
 	"parapet_en_tole_renforce":            {6046, "guess"},
 	"potager":                             {6047, "guess"},
 	"presse_a_huile":                      {6048, "guess"},
-	"protege_feu":                         {6049, "guess"},
+	"protege_feu":                         {224, "retro"},
 	"protege_feu_renforce":                {6050, "guess"},
 	"recuperateur_d_eau":                  {75, "retro"},
 	"recuperateur_d_eau_en_brique":        {6051, "guess"},
@@ -68,7 +69,7 @@ var campBuildIDs = map[string]retroID{
 	"recuperateur_d_eau_propre":           {6056, "guess"},
 	"toit_de_bois":                        {6057, "guess"},
 	"toit_de_bois_renforce":               {6058, "guess"},
-	"toit_de_feuilles":                    {6059, "guess"},
+	"toit_de_feuilles":                    {77, "retro"},
 	"toit_en_tole":                        {6060, "guess"},
 	"toit_en_tole_blinde":                 {6061, "guess"},
 	"toit_en_tole_renforce":               {6062, "guess"},

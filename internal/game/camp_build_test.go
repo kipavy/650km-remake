@@ -108,8 +108,8 @@ func TestBuildableRules(t *testing.T) {
 	if _, err := Build(&s, c, config.Default(), "douche", noon); err == nil {
 		t.Error("a lower douche was built")
 	}
-	if !sort.SliceIsSorted(got, func(i, j int) bool { return c.Items[got[i]].BuildID < c.Items[got[j]].BuildID }) {
-		t.Error("Buildable is not sorted by construction id")
+	if !sort.StringsAreSorted(got) {
+		t.Error("Buildable is not in alphabetical order (retro campement.html)")
 	}
 }
 
