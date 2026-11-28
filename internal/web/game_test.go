@@ -125,7 +125,7 @@ func TestJouerShowsVitalsAndActions(t *testing.T) {
 		"Se nourrir", `action="/jeu/action.html"`,
 		`id="main-menu-div"`, `id="menu-jeu"`, "/j_acegi_logout",
 		`id="icone-inventaire-bottes"`, `id="icone-inventaire-arme"`, `barre_etat_verte_02.gif" height="14" width="240.0"`,
-		`id="objectifs"`, "Niveau 0 - Objectifs restants", `src="/wiki-img/feuille.png"`, `affiche('','Feuille')`,
+		`id="objectifs"`, "Niveau 0 - Objectifs restants", `src="/wiki-img/feuille.png"`, `affiche('','feuille')`,
 	} {
 		if !strings.Contains(body, want) {
 			t.Errorf("jouer lacks %q", want)

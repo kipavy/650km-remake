@@ -312,6 +312,12 @@ func TestJouerLevelUpButton(t *testing.T) {
 	if !strings.Contains(body, `action="/jeu/niveau_suivant.html"`) || !strings.Contains(body, `src="/media/7/images/objectif_passeniveau.jpg"`) || strings.Contains(body, "Objectifs restants") {
 		t.Error("level-up button missing once the objectives are done")
 	}
+	// the real form: a <button> sends nothing but the token (an <input type="image"> would add x and y, which are refused)
+	form := body[strings.Index(body, `action="/jeu/niveau_suivant.html"`):]
+	form = form[:strings.Index(form, "</form>")]
+	if strings.Contains(form, `type="image"`) || !strings.Contains(form, `<button type="submit"`) || !strings.Contains(form, "objectif_passeniveau.jpg") {
+		t.Errorf("level-up form is not a <button> around the image:\n%s", form)
+	}
 	f := e.postTo(t, c, "/jeu/niveau_suivant.html", "/jeu/jouer.html", url.Values{})
 	if fl, _ := decodeFlash(f.Value); fl.Error || e.state(t).Level != 2 {
 		t.Errorf("level-up refused or not done (level %d)", e.state(t).Level)

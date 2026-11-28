@@ -258,8 +258,6 @@ func TestRealDataPlan2(t *testing.T) {
 		t.Fatalf("no disease after %s (%v)", riskyAct, f.Messages)
 	}
 	dis := c.Diseases[s.Disease.ID]
-	res = resultat(t, e.do(t, "GET", "/jeu/jouer.html", nil, ck, fc).Body.String())
-	_ = res
 	if body := e.do(t, "GET", "/jeu/jouer.html", nil, ck, fc).Body.String(); !strings.Contains(body, `id="maladie"`) || !strings.Contains(body, "Vous êtes malade : "+dis.Name) {
 		t.Errorf("disease %s not shown in #maladie", dis.Name)
 	}

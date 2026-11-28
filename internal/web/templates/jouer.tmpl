@@ -15,6 +15,7 @@
                 <a id="d37" href="#"><i>Nord</i></a>
                 <a id="d38" href="#"><i>Nord-Est</i></a>
                 <a id="d40" href="#"><i>Ouest</i></a>
+                {{/* guess : la tuile du terrain (wiki) remplace l'image media/7/data/iles/<n>/ du rétro, dont on n'a qu'un exemplaire */}}
                 <div id="deplacement-case">{{if .TerrainTile}}<img src="{{.TerrainTile}}" alt="case" width="70" height="70" />{{end}}</div>
                 <a id="d39" href="#"><i>Est</i></a>
                 <a id="d41" href="#"><i>Sud-Ouest</i></a>
@@ -25,8 +26,8 @@
                 {{if .AtCamp}}Campement{{else}}{{.Terrain.Name}}{{end}}
                 <br/>({{.CoordDash}})
             </div>
-            {{/* guess : la météo n'est pas modélisée et le GIF capturé (data/meteo/1/) n'est pas archivé */}}
-            <div id="meteo"></div>
+            {{/* guess : la météo n'est pas modélisée, le GIF capturé (data/meteo/1/69980579.gif) sert de météo fixe */}}
+            <div id="meteo"><img src="/media/7/data/meteo/1/69980579.gif" alt="" /></div>
         </div>
         {{/* [J]jouer.html:626-756 */}}
         <div id="stats-joueur">
@@ -98,7 +99,7 @@
             <div id="actions-objet">
                 {{range .Actions}}{{if .Object}}{{template "action" .}}{{end}}{{end}}
             </div>
-            {{range .Traps}}<p class="piege-pose" style="clear:both">{{.}}</p>{{end}}
+            {{/* guess : pièges posés sur la case, absents de la capture */}}{{range .Traps}}<p class="piege-pose" style="clear:both">{{.}}</p>{{end}}
         </fieldset>
     </div>
     {{/* [J]jouer.html:852-866 ; texte du résultat : 12-08-20-*-apres (#resultat-texte). Erreurs, combat et journal : guess. */}}
@@ -119,12 +120,12 @@
 <div id="jouer-middle">
     {{/* [J]jouer.html:870-913 : légende sans « Actualiser » ; seuls les objectifs restants sont listés. Tous atteints :
          12-02-44-*-apres, l'image objectif_passeniveau.jpg seule. Le rétro y fait un lien GET /jeu/niveau_suivant.html ; ici un
-         POST avec jeton (la route change l'état). L'image n'est pas archivée : le texte alternatif la remplace (guess). */}}
+         POST avec jeton (la route change l'état). Le bouton est un <button> (un <input type="image"> enverrait x et y, refusés par le formulaire). */}}
     <div id="objectifs">
         {{if .CanLevelUp}}<div align="center" style="margin-top: 6px;">
             <form method="post" action="/jeu/niveau_suivant.html" style="margin:0">
                 <input type="hidden" name="_csrf" value="{{.CSRF}}" />
-                <input type="image" src="/media/7/images/objectif_passeniveau.jpg" alt="Passer le niveau" title="Passer le niveau" />
+                <button type="submit" style="border:0;padding:0;background:none;cursor:pointer"><img src="/media/7/images/objectif_passeniveau.jpg" alt="Passer le niveau" title="Passer le niveau" /></button>
             </form>
         </div>{{else}}<fieldset>
             <legend>Niveau {{.LevelShown}} - Objectifs restants</legend>

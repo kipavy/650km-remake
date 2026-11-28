@@ -363,6 +363,9 @@ func TestDataRetroIDs(t *testing.T) {
 	}
 	for id, want := range map[string]int{
 		"chasser": 18, "ceuillir_des_fruits": 8, "ramasser_des_feuilles": 3, "ramasser_des_ossements": 25, "ramasser_du_bois": 6,
+		// 169 is the icon actions/169 « Faire une sieste dans le hamac » (the retro starts the nap with actionner.html?id=<élément>);
+		// 26 and 27 are the crash site's « Rechercher de la tôle / du tissu » (jouer.html:841).
+		"faire_une_sieste": 169, "ramasser_des_toles": 26, "ramasser_du_tissu": 27,
 	} {
 		if a := c.Actions[id]; a.RetroID != want || a.RetroIDSource != "retro" {
 			t.Errorf("%s: retro_id %d (%s), want %d (retro)", id, a.RetroID, a.RetroIDSource, want)

@@ -1,6 +1,7 @@
 package extract
 
 import (
+	"fmt"
 	"regexp"
 	"sort"
 	"strings"
@@ -72,7 +73,9 @@ func actions(dir string, log *Log) ([]content.Action, error) {
 		}
 	}
 	sort.Slice(out, func(i, j int) bool { return out[i].ID < out[j].ID })
-	setRetroIDs(out, log)
+	if err := setRetroIDs(out); err != nil {
+		return nil, err
+	}
 	return out, nil
 }
 
@@ -269,19 +272,15 @@ var retroIDs = map[string]retroID{
 	"verifier_le_contenu_de_votre_panier_de_crabes": {1038, "guess"},
 }
 
-// setRetroIDs numbers an action the table does not know yet, above every guessed id, and logs it.
-func setRetroIDs(out []content.Action, log *Log) {
-	next := 1000
-	for _, r := range retroIDs {
-		next = max(next, r.ID+1)
-	}
+// setRetroIDs gives each action its id from retroIDs. There is no automatic numbering: an action missing from the
+// table fails the extraction, so that its id is chosen (and written there) on purpose.
+func setRetroIDs(out []content.Action) error {
 	for i, a := range out {
-		if r, ok := retroIDs[a.ID]; ok {
-			out[i].RetroID, out[i].RetroIDSource = r.ID, r.Source
-			continue
+		r, ok := retroIDs[a.ID]
+		if !ok {
+			return fmt.Errorf("extract: action %q has no retro id: add it to retroIDs in internal/extract/actions.go (read in a capture, or a guess >= 1000 not used yet)", a.ID)
 		}
-		out[i].RetroID, out[i].RetroIDSource = next, "guess"
-		log.Add("Valeurs devinées", "%s : retro_id %d (guess), absent de la table retroIDs de internal/extract/actions.go", a.ID, next)
-		next++
+		out[i].RetroID, out[i].RetroIDSource = r.ID, r.Source
 	}
+	return nil
 }

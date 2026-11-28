@@ -132,8 +132,7 @@ var vitalLabels = map[content.Vital][4]string{
 
 var levelNames = [4]string{"vert", "jaune", "orange", "rouge"}
 
-// barColours maps a level to the name of its barre_etat_<couleur>_0[1-3].gif. The capture shows verte and orange
-// only: jaune and rouge are our own recolouring of the orange GIFs (guess).
+// barColours maps a level to the name of its barre_etat_<couleur>_0[1-3].gif (the four colours are captured).
 var barColours = map[string]string{"vert": "verte", "jaune": "jaune", "orange": "orange", "rouge": "rouge"}
 
 // vitalLevel maps a gauge value to its label and level: 76-100, 51-75, 26-50, 0-25.
@@ -407,9 +406,9 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 		case "vital":
 			v.Name, v.Image = vitalName(content.Vital(o.Target))
 		}
-		v.Tip = v.Name
+		v.Tip = strings.ToLower(v.Name) // the capture names objectives in lower case ("fruits et légumes")
 		if v.Detail {
-			v.Tip = fmt.Sprintf("%s : %d / %d", v.Name, v.Have, v.Need)
+			v.Tip = fmt.Sprintf("%s : %d / %d", v.Tip, v.Have, v.Need)
 		}
 		d.Objectives = append(d.Objectives, v)
 	}
