@@ -40,4 +40,7 @@ func (s *server) socialRoutes() {
 	s.handle("GET /jeu/vider_cache.html", s.requireUser(sameOriginOnly(http.HandlerFunc(s.reparerCompte))))
 	s.handle("GET /jeu/options.html", s.requireUser(http.HandlerFunc(s.options)))
 	s.handle("POST /jeu/options.html", s.requireUser(http.HandlerFunc(s.optionsPost)))
+
+	// fonds d'écran
+	s.handle("GET /jeu/goodies.html", s.jeuPage(http.HandlerFunc(s.goodies)))
 }
