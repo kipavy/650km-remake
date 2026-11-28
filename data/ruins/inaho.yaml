@@ -1,0 +1,251 @@
+island: inaho
+cells:
+  - cell: A1
+    kind: bisounours
+    g: A2
+    d: A3
+  - cell: A2
+    kind: bisounours
+    c: A4
+  - cell: A3
+    kind: bisounours
+    g: A5
+    d: A6
+  - cell: A4
+    kind: bisounours
+    g: A7
+    d: A8
+  - cell: A5
+    kind: bisounours
+    c: A9
+  - cell: A6
+    kind: bisounours
+    g: B1
+    c: B2
+    d: B3
+  - cell: A7
+    kind: candy
+    g: B4
+    d: B5
+  - cell: A8
+    kind: candy
+    g: B6
+    c: B7
+    d: B8
+  - cell: A9
+    kind: candy
+    c: B9
+  - cell: B1
+    kind: candy
+  - cell: B2
+    kind: candy
+    c: C1
+  - cell: B3
+    kind: candy
+    c: C2
+  - cell: B4
+    kind: candy
+    c: C3
+  - cell: B5
+    kind: candy
+    c: C4
+  - cell: B6
+    kind: candy
+  - cell: B7
+    kind: candy
+    c: C5
+  - cell: B8
+    kind: candy
+    c: C6
+  - cell: B9
+    kind: candy
+    c: C7
+  - cell: C1
+    kind: candy
+    g: C8
+    c: C9
+    d: D1
+  - cell: C2
+    kind: candy
+    c: D2
+  - cell: C3
+    kind: esteban
+    g: D1
+    d: D4
+  - cell: C4
+    kind: esteban
+  - cell: C5
+    kind: esteban
+    g: D5
+    d: D6
+  - cell: C6
+    kind: esteban
+  - cell: C7
+    kind: esteban
+    c: D7
+  - cell: C8
+    kind: raccourci
+    c: A8
+  - cell: C9
+    kind: esteban
+  - cell: D1
+    kind: esteban
+    c: D8
+  - cell: D2
+    kind: esteban
+  - cell: D3
+    kind: derriere_le_dino
+  - cell: D4
+    kind: esteban
+    c: D9
+  - cell: D5
+    kind: esteban
+    g: E1
+    d: E2
+  - cell: D6
+    kind: esteban
+    c: E3
+  - cell: D7
+    kind: esteban
+    g: E4
+    d: E5
+  - cell: D8
+    kind: esteban
+    g: E6
+    d: E7
+  - cell: D9
+    kind: inspecteur_gadget
+    c: E8
+  - cell: E1
+    kind: raccourci
+    c: H9
+  - cell: E2
+    kind: porte_bleue
+  - cell: E3
+    kind: inspecteur_gadget
+    g: E9
+    c: F1
+    d: F2
+  - cell: E4
+    kind: inspecteur_gadget
+    c: F3
+  - cell: E5
+    kind: elu
+  - cell: E6
+    kind: inspecteur_gadget
+    c: F4
+  - cell: E7
+    kind: inspecteur_gadget
+    c: F5
+  - cell: E8
+    kind: inspecteur_gadget
+    c: F6
+  - cell: E9
+    kind: raccourci
+    c: B4
+  - cell: F1
+    kind: inspecteur_gadget
+    c: F7
+  - cell: F2
+    kind: inspecteur_gadget
+  - cell: F3
+    kind: inspecteur_gadget
+    c: F8
+  - cell: F4
+    kind: inspecteur_gadget
+    g: F9
+    d: G1
+  - cell: F5
+    kind: inspecteur_gadget
+  - cell: F6
+    kind: ulysse_31
+    g: G2
+    d: G3
+  - cell: F7
+    kind: ulysse_31
+    c: G4
+  - cell: F8
+    kind: ulysse_31
+    c: G5
+  - cell: F9
+    kind: ulysse_31
+    g: G6
+    d: G7
+  - cell: G1
+    kind: ulysse_31
+    c: G8
+  - cell: G2
+    kind: ulysse_31
+    c: G9
+  - cell: G3
+    kind: ulysse_31
+    c: H1
+  - cell: G4
+    kind: ulysse_31
+    c: H2
+  - cell: G5
+    kind: son_goku
+    c: H3
+  - cell: G6
+    kind: armoire_aux_lions
+    c: H4
+  - cell: G7
+    kind: raccourci
+    c: A5
+  - cell: G8
+    kind: son_goku
+    g: H5
+    d: H6
+  - cell: G9
+    kind: son_goku
+    g: H7
+    d: H8
+  - cell: H1
+    kind: son_goku
+    c: H9
+  - cell: H2
+    kind: son_goku
+    c: I1
+  - cell: H3
+    kind: son_goku
+    c: I2
+  - cell: H4
+    kind: son_goku
+    g: I3
+    d: I4
+  - cell: H5
+    kind: ken_le_survivant
+  - cell: H6
+    kind: ken_le_survivant
+    c: I5
+  - cell: H7
+    kind: son_goku
+    c: I6
+  - cell: H8
+    kind: son_goku
+  - cell: H9
+    kind: son_goku
+    g: I7
+    d: I8
+  - cell: I1
+    kind: son_goku
+  - cell: I2
+    kind: ken_le_survivant
+  - cell: I3
+    kind: ken_le_survivant
+  - cell: I4
+    kind: ken_le_survivant
+    c: I9
+  - cell: I5
+    kind: ken_le_survivant
+  - cell: I6
+    kind: son_goku
+  - cell: I7
+    kind: raccourci
+    c: E6
+  - cell: I8
+    kind: son_goku
+  - cell: I9
+    kind: dino_sauvage
+    c: D3
+source: wiki

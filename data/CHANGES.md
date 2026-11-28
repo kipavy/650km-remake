@@ -380,7 +380,16 @@ _(Section réservée au plan 4a.)_
 
 ## Plan 4b — ruines et quêtes
 
-_(Section réservée au plan 4b.)_
+### Plans et salles des ruines (Task 4)
+
+- **Plans** (`wiki`) : les 5 plans (`internal/extract/ruins/<île>.txt`) sont relevés dans le dessin vectoriel des PDF du wiki (`Plan_des_ruines_*.pdf`, même dessin que les PNG, « coordonnées exactes du flux XML ») : cases, catégories, salles invariables et sorties G/C/D (position de la flèche sur le bord haut de la case). Contrôle croisé : tous les chemins des pages `Ruines de <Île>.wiki` mènent à la salle annoncée (`TestRuinPathsMatchWiki`), sauf ceux qu'Inaho marque « n'est plus valable ».
+- **Raccourcis** : les cases grises (Shaolan F1, F7, G6, G9, H5…) se traversent sans compter de déplacement : les chemins du wiki ne les comptent pas.
+- **Karaho F3** (salle des dés) : seule case sans étiquette, déduite comme la seule coordonnée absente des 81 (`wiki`, déduction). **Inaho** : un raccourci sans coordonnée (« ?? ») est noté comme une sortie directe.
+- **Salles** (`wiki`) : extraites de `Salles des ruines.wiki` (actions, icônes, coûts, issues). Les issues qui nomment un objet absent de notre contenu (pierre d'affûtage, bouteille d'alcool, livres de l'armoire…), l'usure de l'équipement, la destruction d'une arme ou les objets « quelconques » ne sont pas modélisés : ils sont ignorés et listés dans `extract-log.md`. Une action dont aucune issue n'est lisible n'est pas reprise.
+- **Probabilités des issues** (`guess`) : uniformes ; le champ `weight` d'une issue permet de les régler. Le nom d'action « Explorer la salle » (`guess`) est donné aux salles dont le wiki ne nomme pas l'action.
+- **Salles invariables sans action** : l'homme en noir (catalogue d'échanges non modélisé) et les salles des papillons (quête temporaire, hors périmètre). La porte bleue (`wiki`) demande les deux rubis et ouvre alors les sorties de sa case ; sans eux, la case est un cul-de-sac.
+- **Temple des devs** (Namoha) : reporté, son plan (`Plan_du_temple_des_dévotions_complet.jpg`) n'a pas de coordonnées.
+- `retro_id` des actions de salle : `guess`, de 3000 à 3999, dans l'ordre de la page du wiki.
 
 ---
 
