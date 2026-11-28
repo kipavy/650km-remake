@@ -2,7 +2,8 @@
 # Prix en points fictifs, sans lien avec de l'argent réel. Sections reprises du Grimoire
 # (texte d'accueil : artefacts, packs d'équipements, pets de lapin, graines de guarana) ;
 # ordre des sections : celui de la boutique rétro capturée le 28/11/2026 (guarana, puis pets de lapin).
-# source forum = prix attesté dans les annonces du jeu ; guess = prix déduit, voir note.
+# source forum = prix attesté dans les annonces du jeu ; retro = rapport de prix de la boutique rétro
+# capturée (prix convertis en points) ; guess = prix déduit, voir note.
 # Barème des déductions : 1 graine de guarana = 40 points (200 points les 5).
 - id: graines_de_guarana
   name: Lot de 5 graines de guarana
@@ -18,13 +19,27 @@
   items: {sachet_de_the: 3}
   source: guess
   note: "Jamais vendu seul à un prix connu (offert avec 5 graines pour 200 points pendant les ruines). Le thé (+30 % d'énergie) vaut moins que la graine (+50 %, 40 points) : environ 33 points le sachet, soit 100 points les 3."
-- id: pet_de_lapin
-  name: Pet de lapin
-  section: Pets de lapin
-  price: 300
-  items: {pet_de_lapin: 1}
+- id: graines_de_guarana_15
+  name: Lot de 15 graines de guarana
+  section: Graines de guarana
+  price: 500
+  items: {graines_de_guarana: 15}
   source: guess
-  note: "Prix inconnu. Il sort du coma, un service pratique mais ponctuel : même prix que le souvenir du printemps (300 points), sous le premier équipement."
+  note: "La boutique rétro (capture du 28/11/2026) vend 15 graines au prix de 2,5 lots de 5 ; même rapport ici : 500 points pour 2,5 fois 200."
+- id: pet_de_lapin
+  name: Lot de 5 pets de lapin
+  section: Pets de lapin
+  price: 200
+  items: {pet_de_lapin: 5}
+  source: retro
+  note: "La boutique rétro (capture du 28/11/2026, pages/jeu/boutique.html) vend 5 pets de lapin au même prix que 5 graines de guarana : même prix ici, 200 points."
+- id: pet_de_lapin_15
+  name: Lot de 15 pets de lapin
+  section: Pets de lapin
+  price: 500
+  items: {pet_de_lapin: 15}
+  source: guess
+  note: "La boutique rétro (capture du 28/11/2026) vend 15 pets au même prix que 15 graines : 500 points, comme le lot de 15 graines."
 - id: arbuste_a_guarana
   name: Arbuste à guarana
   section: Artefacts
@@ -94,4 +109,4 @@
   price: 3000
   items: {bonnet_de_l_elu: 1, veste_de_l_elu: 1, pantalon_de_l_elu: 1, gant_droit_de_l_elu: 1, gant_gauche_de_l_elu: 1, bottes_de_l_elu: 1, epee_de_l_elu: 1, bouclier_de_l_elu: 1}
   source: guess
-  note: "Prix inconnu (25 euros en 2008 avant la monnaie unique). Palier le plus haut : 3000 points, la moitié de l'arbuste."
+  note: "Prix inconnu (payant avant la monnaie unique, 2008). Palier le plus haut : 3000 points, la moitié de l'arbuste."

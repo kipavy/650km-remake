@@ -175,3 +175,18 @@ func TestAddonGivenOnce(t *testing.T) {
 		t.Fatalf("absent item given: %v", s2.Inventory)
 	}
 }
+
+func TestBuyItemOverflowRefused(t *testing.T) {
+	cfg := config.Default()
+	c := shopMini(t)
+	c.Shop = append(c.Shop, content.ShopEntry{ID: "enorme", Name: "Lot énorme", Price: 1, Items: map[string]int{"poisson": math.MaxInt/2 + 2}, Source: "guess"})
+	now := parisAt(2026, 11, 21, 12)
+	s := NewState(c, cfg, beach, now)
+	s.ShopPoints = 10
+	before := clone(s)
+	_, err := Buy(&s, c, cfg, "enorme", 4, now) // q*4 wraps to a small positive number
+	refused(t, err)
+	if !reflect.DeepEqual(before, s) {
+		t.Fatal("overflowing purchase changed the state")
+	}
+}

@@ -89,7 +89,7 @@ func (s *server) boutique(w http.ResponseWriter, r *http.Request) {
 // allowanceText describes the next daily allowance, paid at the next midnight in Paris.
 func (s *server) allowanceText(points int) string {
 	daily, limit := s.cfg.Shop.Daily, s.cfg.Shop.Cap
-	if daily <= 0 {
+	if daily <= 0 || limit <= 0 {
 		return ""
 	}
 	if points >= limit {
@@ -97,8 +97,8 @@ func (s *server) allowanceText(points int) string {
 	}
 	now := s.now().In(s.cfg.Location)
 	next := time.Date(now.Year(), now.Month(), now.Day()+1, 0, 0, 0, 0, s.cfg.Location)
-	return fmt.Sprintf("Prochaine allocation : %d points le %s (heure de Paris), dans la limite de %d points.",
-		min(daily, limit-points), strings.Replace(next.Format("02/01/2006 15:04"), " ", " à ", 1), limit)
+	return fmt.Sprintf("Prochaine allocation : %d points le %s (%s), dans la limite de %d points.",
+		min(daily, limit-points), strings.Replace(next.Format("02/01/2006 15:04"), " ", " à ", 1), zoneLabel(s.cfg.Location), limit)
 }
 
 func (s *server) buyPost() http.HandlerFunc {
@@ -115,4 +115,12 @@ func (s *server) buyPost() http.HandlerFunc {
 			return game.Buy(st, s.content, s.cfg, f["entree"], n, s.now())
 		}, ""
 	})
+}
+
+// zoneLabel names the configured time zone for players.
+func zoneLabel(loc *time.Location) string {
+	if loc.String() == "Europe/Paris" {
+		return "heure de Paris"
+	}
+	return "fuseau " + loc.String()
 }

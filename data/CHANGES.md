@@ -321,3 +321,7 @@ pas dans `items.yaml`).
 
 Chaque joueur reçoit un `journal_des_anciens` (Réveil des Anciens) à la création de son état, et à
 la réparation de son état s'il n'en possède aucun. Ses effets relèvent du plan 4.
+
+Posséder le journal suffit déjà à débloquer ses 4 recettes de monuments (`monument_d_inaho`,
+`monument_de_melanah`, `monument_de_mokona`, `monument_de_shaolan`) dans la fabrication : ces monuments
+restent inertes (aucun effet) jusqu'au plan 4.

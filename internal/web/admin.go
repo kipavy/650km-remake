@@ -73,7 +73,7 @@ func (s *server) admin(w http.ResponseWriter, r *http.Request) {
 			d.Players = append(d.Players, playerView{UID: p.UID, Login: p.Login, Corrupt: true})
 			continue
 		}
-		d.Players = append(d.Players, playerView{UID: p.UID, Login: p.Login, Island: island, Coord: content.CellLabel(p.Row, p.Col), Level: p.Level, ShopPoints: p.ShopPoints})
+		d.Players = append(d.Players, playerView{UID: p.UID, Login: p.Login, Island: island, Coord: content.CellLabel(p.Row, p.Col), Level: p.Level, ShopPoints: s.balanceNow(p.UID, p.ShopPoints)})
 	}
 	s.render(w, "admin", d)
 }
@@ -108,7 +108,7 @@ func (s *server) adminPoints(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	if f["joueur"] == "tous" {
-		n, err := s.st.GrantShopPointsAll(s.cfg, points)
+		n, err := s.st.GrantShopPointsAll(s.content, s.cfg, points, s.now())
 		if err != nil {
 			log.Printf("admin: grant to all: %v", err)
 			fail(fmt.Sprintf("%d points donnés à %d joueurs ; certains n'ont rien reçu (voir le journal du serveur).", points, n))
@@ -137,7 +137,7 @@ func (s *server) adminPoints(w http.ResponseWriter, r *http.Request) {
 		fail("Joueur inconnu.")
 		return
 	}
-	err = s.st.GrantShopPoints(uid, s.cfg, points)
+	err = s.st.GrantShopPoints(uid, s.content, s.cfg, points, s.now())
 	switch {
 	case errors.Is(err, game.ErrRefused):
 		fail(refusalText(err))
@@ -146,4 +146,16 @@ func (s *server) adminPoints(w http.ResponseWriter, r *http.Request) {
 	default:
 		redirectFlash(w, r, "/admin/", flash{Messages: []string{fmt.Sprintf("%d points donnés à %s.", points, login)}})
 	}
+}
+
+// balanceNow is a player's shop balance as of now, the allowance due included; the stored state is not
+// changed. It falls back to stored when the state cannot be read.
+func (s *server) balanceNow(uid int64, stored int) int {
+	st, err := s.st.GetPlayer(uid)
+	if err != nil {
+		return stored
+	}
+	game.Repair(st, s.content)
+	game.Advance(st, s.content, s.cfg, s.now())
+	return st.ShopPoints
 }

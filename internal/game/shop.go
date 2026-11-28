@@ -79,8 +79,11 @@ func Buy(s *State, c *content.Content, cfg config.Config, entryID string, n int,
 	}
 	found := map[string]int{}
 	for id, q := range entry.Items {
+		if q < 0 || q > math.MaxInt/n {
+			return Result{}, refuse("Quantité trop grande.")
+		}
 		add := q * n
-		if add < 0 || w.Inventory[id] > math.MaxInt-add {
+		if w.Inventory[id] > math.MaxInt-add {
 			return Result{}, refuse("Quantité trop grande.")
 		}
 		w.Inventory[id] += add

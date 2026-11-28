@@ -82,8 +82,14 @@ func TestRealShop(t *testing.T) {
 	if _, ok := byID["journal_des_anciens"]; ok {
 		t.Fatal("journal des anciens must not be sold")
 	}
-	if len(c.Shop) != 13 {
-		t.Fatalf("want 13 entries, got %d", len(c.Shop))
+	if len(c.Shop) != 15 {
+		t.Fatalf("want 15 entries, got %d", len(c.Shop))
+	}
+	if p := byID["pet_de_lapin"]; p.Price != 200 || p.Items["pet_de_lapin"] != 5 || p.Section != "Pets de lapin" {
+		t.Fatalf("pets: %+v", p)
+	}
+	if byID["graines_de_guarana_15"].Price != 500 || byID["pet_de_lapin_15"].Items["pet_de_lapin"] != 15 {
+		t.Fatal("15-unit packs missing")
 	}
 	if m := byID["malle_de_rosiesite"]; len(m.Items) != 6 || m.Price != 2000 {
 		t.Fatalf("malle: %+v", m)

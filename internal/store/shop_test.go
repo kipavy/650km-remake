@@ -2,8 +2,10 @@ package store
 
 import (
 	"testing"
+	"time"
 
 	"km650/internal/config"
+	"km650/internal/content"
 	"km650/internal/game"
 )
 
@@ -25,7 +27,7 @@ func TestGrantShopPointsAll(t *testing.T) {
 	go func() {
 		done <- s.WithPlayer(uids[1], func(st *game.State) error { st.ShopPoints++; return nil })
 	}()
-	n, err := s.GrantShopPointsAll(cfg, 100)
+	n, err := s.GrantShopPointsAll(nil, cfg, 100, time.Time{})
 	if err != nil || n != 3 {
 		t.Fatalf("grant all: %d %v", n, err)
 	}
@@ -39,13 +41,13 @@ func TestGrantShopPointsAll(t *testing.T) {
 			t.Fatalf("player %d: %v %+v", i, err, st)
 		}
 	}
-	if _, err := s.GrantShopPointsAll(cfg, 0); err == nil {
+	if _, err := s.GrantShopPointsAll(nil, cfg, 0, time.Time{}); err == nil {
 		t.Error("0 points accepted")
 	}
-	if err := s.GrantShopPoints(uids[0], cfg, cfg.Shop.GrantMax+1); err == nil {
+	if err := s.GrantShopPoints(uids[0], nil, cfg, cfg.Shop.GrantMax+1, time.Time{}); err == nil {
 		t.Error("over-max grant accepted")
 	}
-	if err := s.GrantShopPoints(uids[0], cfg, 5); err != nil {
+	if err := s.GrantShopPoints(uids[0], nil, cfg, 5, time.Time{}); err != nil {
 		t.Fatal(err)
 	}
 	// a corrupt player does not stop the others
@@ -56,8 +58,31 @@ func TestGrantShopPointsAll(t *testing.T) {
 	if _, err := s.db.Exec(`UPDATE players SET state_json = 'garbage' WHERE user_id = ?`, uid); err != nil {
 		t.Fatal(err)
 	}
-	n, err = s.GrantShopPointsAll(cfg, 1)
+	n, err = s.GrantShopPointsAll(nil, cfg, 1, time.Time{})
 	if n != 3 || err == nil {
 		t.Fatalf("with a corrupt player: %d %v", n, err)
+	}
+}
+
+func TestGrantAppliesDueAllowanceFirst(t *testing.T) {
+	s := openTest(t)
+	cfg := config.Default()
+	c, err := content.Load("../content/testdata/mini")
+	if err != nil {
+		t.Fatal(err)
+	}
+	uid := registerUser(t, s, "alice", "secret1")
+	st := newState()
+	st.ShopPoints, st.ShopDay = 480, "2026-11-18"
+	if err := s.CreatePlayer(uid, st); err != nil {
+		t.Fatal(err)
+	}
+	now := time.Date(2026, 11, 21, 12, 0, 0, 0, cfg.Location)
+	if err := s.GrantShopPoints(uid, c, cfg, 100, now); err != nil {
+		t.Fatal(err)
+	}
+	got, _ := s.GetPlayer(uid)
+	if got.ShopPoints != 600 || got.ShopDay != "2026-11-21" {
+		t.Fatalf("points %d day %s, want 600 on 2026-11-21", got.ShopPoints, got.ShopDay)
 	}
 }

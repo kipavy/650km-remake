@@ -7,6 +7,7 @@ import (
 	"time"
 
 	"km650/internal/config"
+	"km650/internal/content"
 	"km650/internal/game"
 )
 
@@ -78,14 +79,21 @@ func (s *Store) ListPlayers() ([]PlayerSummary, error) {
 	return out, rows.Err()
 }
 
-// GrantShopPoints adds shop points to one player.
-func (s *Store) GrantShopPoints(uid int64, cfg config.Config, points int) error {
-	return s.WithPlayer(uid, func(st *game.State) error { return game.Grant(st, cfg, points) })
+// GrantShopPoints adds shop points to one player. With content, the state is repaired and advanced to
+// now first, so an allowance already due is paid before the gift and not swallowed by it.
+func (s *Store) GrantShopPoints(uid int64, c *content.Content, cfg config.Config, points int, now time.Time) error {
+	return s.WithPlayer(uid, func(st *game.State) error {
+		if c != nil {
+			game.Repair(st, c)
+			game.Advance(st, c, cfg, now)
+		}
+		return game.Grant(st, cfg, points)
+	})
 }
 
 // GrantShopPointsAll grants points to every player, each under its own lock. One failure does not
 // stop the others; it returns how many were credited and the joined errors.
-func (s *Store) GrantShopPointsAll(cfg config.Config, points int) (int, error) {
+func (s *Store) GrantShopPointsAll(c *content.Content, cfg config.Config, points int, now time.Time) (int, error) {
 	if points < 1 || points > cfg.Shop.GrantMax {
 		return 0, game.ErrRefused
 	}
@@ -96,7 +104,7 @@ func (s *Store) GrantShopPointsAll(cfg config.Config, points int) (int, error) {
 	var errs []error
 	n := 0
 	for _, p := range players {
-		if err := s.GrantShopPoints(p.UID, cfg, points); err != nil {
+		if err := s.GrantShopPoints(p.UID, c, cfg, points, now); err != nil {
 			errs = append(errs, fmt.Errorf("player %d (%s): %w", p.UID, p.Login, err))
 			continue
 		}

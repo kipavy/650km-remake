@@ -7,7 +7,9 @@ import (
 	"strconv"
 	"strings"
 	"testing"
+	"time"
 
+	"km650/internal/config"
 	"km650/internal/content"
 	"km650/internal/game"
 )
@@ -185,5 +187,43 @@ func TestAdminGrantForbiddenForPlayers(t *testing.T) {
 	}
 	if s := e.state(t); s.ShopPoints != 0 {
 		t.Errorf("player granted himself %d points", s.ShopPoints)
+	}
+}
+
+func TestAdminBalancesAsOfNow(t *testing.T) {
+	e := shopEnv(t)
+	e.player(t)
+	e.setState(t, func(s *game.State) { s.ShopPoints, s.ShopDay = 100, "2026-11-19" })
+	a := e.admin(t)
+	if !strings.Contains(e.get(t, a, "/admin/"), "<td>200</td>") {
+		t.Error("admin list does not include the allowance due")
+	}
+	if s := e.state(t); s.ShopPoints != 100 {
+		t.Errorf("listing changed the stored balance: %d", s.ShopPoints)
+	}
+	uid, _ := e.st.Authenticate("Robinson", "vendredi")
+	csrf := adminCSRF.FindStringSubmatch(e.get(t, a, "/admin/"))[1]
+	e.do(t, "POST", "/admin/points", url.Values{"_csrf": {csrf}, "joueur": {strconv.FormatInt(uid, 10)}, "points": {"10"}}, a)
+	if s := e.state(t); s.ShopPoints != 210 {
+		t.Errorf("grant did not apply the allowance first: %d", s.ShopPoints)
+	}
+}
+
+func TestAllowanceTextZoneAndNoCap(t *testing.T) {
+	berlin, err := time.LoadLocation("Europe/Berlin")
+	if err != nil {
+		t.Skip(err)
+	}
+	s := &server{cfg: config.Default(), now: func() time.Time { return fixedNow }}
+	if got := s.allowanceText(0); !strings.Contains(got, "heure de Paris") {
+		t.Errorf("paris: %q", got)
+	}
+	s.cfg.Location = berlin
+	if got := s.allowanceText(0); strings.Contains(got, "Paris") || !strings.Contains(got, "Europe/Berlin") {
+		t.Errorf("berlin: %q", got)
+	}
+	s.cfg.Shop.Cap = 0
+	if got := s.allowanceText(0); got != "" {
+		t.Errorf("cap 0: %q", got)
 	}
 }
