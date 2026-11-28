@@ -1,0 +1,51 @@
+# Relu à la main dans « Juan Sebastian devient fou !.wiki » (quête d'événement devenue permanente ici). Le crocodile
+# cornu n'est pas dans notre bestiaire : « Chasser un animal bizarre » donne l'anneau de maintien (guess). Le miroir
+# réfléchissant s'obtient chez Haka contre 500 points d'aventure (wiki) : la perte est plafonnée au solde (jamais
+# négatif, guess). La lanterne éternelle n'a pas de recette : son assemblage est une étape (guess) ; elle ouvre la salle
+# du dinosaure des ruines d'Inaho (Salles des ruines.wiki : « requiert la lanterne »).
+# Les coûts en énergie des actions de quête sont des guess (le wiki ne les donne pas).
+id: juan_sebastian_devient_fou
+name: Juan Sebastian devient fou !
+page: Juan Sebastian devient fou !
+once: true
+min_level: 20
+source: wiki
+steps:
+  - id: bras_squelettique
+    where: {terrain: rocher_pourpre}
+    action: {name: Ramasser le bras squelettique, image: Ramasser_le_bras_squelettique.gif}
+    gives: {parchemin_brillant: 1}
+    text: "Tous les vieux aventuriers vont sur Namoha ? Pourquoi faire ?"
+    source: wiki
+  - id: marais
+    where: {terrain: marais}
+    action: {name: Fouiller dans le marais, image: Fouiller_dans_le_marais.gif}
+    energy: 5
+    gives: {cage_de_lanterne: 1}
+    text: "J'ai vu des blessés graves dans les marais..."
+    source: wiki
+  - id: animal_bizarre
+    where: {terrain: marais}
+    action: {name: Chasser un animal bizarre, image: Chasser_un_animal_bizarre.gif}
+    energy: 10
+    gives: {anneau_de_maintien: 1}
+    text: "Vous terrassez un crocodile cornu, qui portait un anneau."
+    source: guess
+  - id: miroir
+    where: {terrain: pirogue_de_haka}
+    action: {name: Échanger le miroir réfléchissant (500 points d'aventure), image: 2855719-1-.gif}
+    ap_loss: 500
+    gives: {miroir_reflechissant: 1}
+    source: wiki
+  - id: porte_flamme
+    where: {terrain: rocher_pourpre}
+    action: {name: Fouiller, image: 63205663-1-.gif}
+    gives: {porte_flamme: 1}
+    source: wiki
+  - id: lanterne
+    where: {camp: true}
+    action: {name: Assembler la lanterne éternelle, image: Lampe_éternelle.gif}
+    consumes: {cage_de_lanterne: 1, anneau_de_maintien: 1, miroir_reflechissant: 1, porte_flamme: 1}
+    gives: {lanterne_eternelle: 1}
+    text: "La lanterne n'éclaire que dans un ancien temple... et dans les ruines d'Inaho."
+    source: guess

@@ -213,6 +213,9 @@ func ruinCatalogue(rooms []ruinRoom, log *Log) (map[string]any, error) {
 			if r.heading == "Salle de l'armoire aux lions" {
 				a.Energy = ruinLionsEnergy
 			}
+			if r.heading == "Salle du dinosaure" { // « (Inaho) (requiert la lanterne) »: Juan Sebastian devient fou !
+				a.Requires = map[string]int{"lanterne_eternelle": 1}
+			}
 			acts = append(acts, a)
 		}
 		r.Actions = acts

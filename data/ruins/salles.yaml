@@ -4843,6 +4843,8 @@ rooms:
         image: Dinosaure.gif
         retro_id: 3121
         retro_id_source: guess
+        requires:
+          lanterne_eternelle: 1
         outcomes:
           - give:
               cristaux_luminescents: 20

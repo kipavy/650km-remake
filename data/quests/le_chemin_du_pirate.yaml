@@ -1,0 +1,89 @@
+id: le_chemin_du_pirate
+name: Le chemin du pirate
+page: Le chemin du pirate
+once: true
+steps:
+  - id: pierre_brillante
+    where:
+      island: namoha
+      cell: F5
+    action:
+      name: Approcher votre cristal de la pierre brillante
+      retro_id: 4015
+      retro_id_source: guess
+    equipped:
+      - sabre_pirate
+    consumes:
+      cristaux_luminescents: 1
+      tissu: 1
+    gives:
+      message_de_rackham: 1
+    vitals:
+      sante: -1
+    source: wiki
+  - id: branches
+    where:
+      island: namoha
+      cell: G4
+    action:
+      name: Couper des branches épaisses
+      retro_id: 4016
+      retro_id_source: guess
+    needs:
+      machette_epaisse: 1
+    equipped:
+      - sabre_pirate
+    energy: 10
+    repeat: 10
+    source: wiki
+  - id: ouvrir_la_pierre
+    where:
+      island: namoha
+      cell: G4
+    action:
+      name: Ouvrir la pierre
+      retro_id: 4017
+      retro_id_source: guess
+    equipped:
+      - sabre_pirate
+    consumes:
+      cristaux_luminescents: 5
+      masse: 1
+    gives:
+      fer: 50
+      javelot: 1
+      message_du_grimoire_de_rackham: 1
+    ap: 20
+    source: wiki
+  - id: terre_bleue
+    where:
+      island: mokona
+      cell: B7
+    action:
+      name: Creuser la terre bleue
+      retro_id: 4018
+      retro_id_source: guess
+    equipped:
+      - sabre_pirate
+    consumes:
+      pelle_rudimentaire: 1
+    energy: 10
+    repeat: 10
+    source: wiki
+  - id: coffre
+    where:
+      island: mokona
+      cell: B7
+    action:
+      name: Ramasser le coffre
+      retro_id: 4019
+      retro_id_source: guess
+    equipped:
+      - sabre_pirate
+    gives:
+      bouclier_en_fer: 1
+      gres: 50
+      parchemin_crasseux_de_rackham: 1
+    text: Le coffre de Rackham ! Un parchemin crasseux y raconte la suite de son histoire...
+    source: wiki
+source: wiki

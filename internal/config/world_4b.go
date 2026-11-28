@@ -16,16 +16,20 @@ type RuinsConfig struct {
 	LionsEnergy int
 	// Weekday is the opening day of the ruins (retro: Sunday, [J]accueil.html:299), from 00:00 to 24:00 (guess).
 	Weekday time.Weekday
+	// TreasureFindChance is the chance, at each move, to find a missing piece of the treasure map (quest « La carte au
+	// trésor » : « au hasard en se déplaçant », wiki ; « très lente », the chance is a guess).
+	TreasureFindChance float64
 }
 
 func DefaultRuins() RuinsConfig {
-	return RuinsConfig{EntryEnergy: 60, LionsEnergy: 15, Weekday: time.Sunday}
+	return RuinsConfig{EntryEnergy: 60, LionsEnergy: 15, Weekday: time.Sunday, TreasureFindChance: 0.005}
 }
 
 type rawRuins struct {
-	EntryEnergy *int    `yaml:"entry_energy"`
-	LionsEnergy *int    `yaml:"lions_energy"`
-	Weekday     *string `yaml:"weekday"`
+	EntryEnergy *int     `yaml:"entry_energy"`
+	LionsEnergy *int     `yaml:"lions_energy"`
+	Weekday     *string  `yaml:"weekday"`
+	Treasure    *float64 `yaml:"treasure_find_chance"`
 }
 
 var weekdays = map[string]time.Weekday{"sunday": time.Sunday, "monday": time.Monday, "tuesday": time.Tuesday,
@@ -34,6 +38,10 @@ var weekdays = map[string]time.Weekday{"sunday": time.Sunday, "monday": time.Mon
 func applyRuins(dst *RuinsConfig, r rawRuins, bad func(format string, args ...any)) {
 	set(&dst.EntryEnergy, r.EntryEnergy)
 	set(&dst.LionsEnergy, r.LionsEnergy)
+	set(&dst.TreasureFindChance, r.Treasure)
+	if dst.TreasureFindChance < 0 || dst.TreasureFindChance > 1 {
+		bad("ruins.treasure_find_chance: must be in [0, 1], got %v", dst.TreasureFindChance)
+	}
 	if r.Weekday != nil {
 		d, ok := weekdays[strings.ToLower(*r.Weekday)]
 		if !ok {

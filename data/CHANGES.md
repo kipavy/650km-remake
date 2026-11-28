@@ -401,6 +401,16 @@ _(Section réservée au plan 4a.)_
 - **Interface** (Task 6) : en ruine, `jouer.html` remplace `#deplacement-fleche` par `#deplacement-fleche-ruine` (CSS et sprite gris du rétro, capturés) avec les seules flèches des sorties ouvertes sur a#d36/d37/d38 (`guess`), `#manger` par `#manger-ruine` (`nourrir.css`), et masque la mini-carte (« pas de cartes », `wiki`). La bannière est `BG_Ruine.jpg` (terrain `ruine`, `wiki`). Entrer ou sortir recharge la page (réponse AJAX `1`/`true`), le message passe par le flash (`guess`).
 - **Sortie forcée** : fermeture des ruines, nouvelle session ou coma → le joueur est remis sur la case `ruine` de son île (sa position n'en a jamais bougé), une seule fois, avec une ligne au journal ; le réveil du coma suit la règle habituelle.
 
+### Quêtes (Task 7)
+
+- **Modèle** : une quête est une suite d'étapes en données (`data/quests/<id>.yaml`), relues à la main dans la page du wiki de chaque quête (`internal/extract/quests/*.yaml`) ; l'extracteur vérifie la page, les objets, et donne les `retro_id` (`guess`, 4000 à 4999). L'action de l'étape courante apparaît sur sa case (ou son terrain, le campement, la case du trésor), comme dans l'original. Une étape ne se saute pas ; tout est vérifié avant d'être débité.
+- **Quêtes reprises** (`wiki`) : Mon rêve était trop beau (ouvre Namoha au dauphin ; `travel.namoha_open` reste une dérogation), Omelette, Préparer un café chaud, La carte au trésor, La chasse aux animaux dangereux, Juan Sebastian devient fou !, Au voleur !, Le chemin du pirate (chapitre 1), Le tombeau perdu (étapes condensées, 1 220 PA). Les quêtes temporaires sont hors périmètre.
+- **Écarts** (`guess`, détaillés en tête de chaque fichier source) : les ressources sans action de ramassage (pierre ponce, sève de cactus, algues gluantes…) sont récoltées par une étape à la case du wiki ; les objets sans recette (radeau creux, lanterne éternelle) sont assemblés par une étape ; les animaux absents du bestiaire (sanglier furieux, crocodile cornu, molosse) sont remplacés par une étape qui donne la récompense ; les coûts en énergie des actions de quête sont devinés ; les récompenses « au hasard dans une catégorie » ne sont pas données.
+- **Parchemin ensanglanté** : ramassé sur le terrain `ruine`, « et non à l'intérieur » (`wiki`).
+- **Carte au trésor** : le vieux parchemin pirate et les 4 morceaux (objets 280 à 283) se trouvent au hasard en se déplaçant (`wiki`), avec la chance `ruins.treasure_find_chance` (0,5 %, `guess`) ; la carte se fabrique (plan 3b) ; le coffre s'ouvre sur une case de l'île de départ tirée par joueur (`guess`).
+- **Juan Sebastian** : le miroir réfléchissant coûte 500 PA chez Haka (`wiki`), la perte est plafonnée au solde (`guess`) ; la lanterne éternelle ouvre la salle du dinosaure des ruines d'Inaho (`wiki`).
+- **Une quête s'ouvre** dès que le niveau et les quêtes préalables le permettent (`guess`) : elle est alors « en cours » à sa première étape (`QuestAt`, utilisé par les offres de quête de Haka, plan 4a). Une quête non unique recommence une fois finie.
+
 ---
 
 ## Plan 4c — tickets, Nowel, Réveil des Anciens

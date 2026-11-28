@@ -1,0 +1,14 @@
+# Relu à la main dans « Préparer un café chaud.wiki ». La salle Café chaud du temple des devs (Namoha E3, salle C4)
+# n'est pas modélisée (temple reporté) : l'action est proposée sur le terrain du temple des devs (guess).
+id: preparer_un_cafe_chaud
+name: Préparer un café chaud
+page: Préparer un café chaud
+source: wiki
+steps:
+  - id: cafe_chaud
+    where: {terrain: temple_des_devs}
+    action: {name: Préparer un café chaud, image: Cafe_chaud.gif}
+    consumes: {gobelet_a_cafe: 1, touillette_a_cafe: 1, sucre: 5, graines_de_guarana: 1}
+    gives: {cafe_chaud: 1}
+    text: "Quand c'est froid, c'est pas bon... Le vôtre est brûlant : ça remet bien d'aplomb !"
+    source: wiki

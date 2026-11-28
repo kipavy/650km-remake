@@ -1,0 +1,79 @@
+id: au_voleur
+name: Au voleur !
+page: Au voleur !
+min_level: 10
+steps:
+  - id: traces
+    where:
+      island: melanah
+      cell: G8
+    action:
+      name: Suivre les traces de pas
+      image: Suivre_les_traces_de_pas.gif
+      retro_id: 4000
+      retro_id_source: guess
+    needs:
+      avis_de_recherche: 1
+    energy: 10
+    text: 'Vous suivez les traces de pas et entrez dans les ruines. Vous voyez un homme armé d''un sabre qui tient un gros molosse au bout d''une corde : « Halte ! Qui t''es toi ? T''as rien à faire ici ! »'
+    source: wiki
+  - id: molosse
+    where:
+      island: melanah
+      cell: G8
+    action:
+      name: Mater le molosse
+      image: Mater_le_molosse.gif
+      retro_id: 4001
+      retro_id_source: guess
+    energy: 10
+    gives:
+      canine_pointue: 1
+    text: 'Le molosse est couché devant vous. Le voleur lâche son sabre et s''enfuit des ruines en criant : « C''est pas ma faute !! »'
+    source: wiki
+  - id: sabre
+    where:
+      island: melanah
+      cell: G8
+    action:
+      name: Récupérer ce qu'a laissé le voleur
+      image: Récupérer_ce_qu'a_laissé_le_voleur.gif
+      retro_id: 4002
+      retro_id_source: guess
+    gives:
+      sabre_pirate: 1
+    ap: 5
+    source: wiki
+  - id: diversion
+    where:
+      island: melanah
+      cell: G8
+    action:
+      name: Tenter une diversion
+      image: Tenter_une_diversion.gif
+      retro_id: 4003
+      retro_id_source: guess
+    consumes_per_level:
+      coquillage: 200
+      poisson: 50
+    gives:
+      baril_de_vin: 1
+    text: Le cuistot est tellement concentré sur les coquillages que vous passez tranquillement dans son dos.
+    source: wiki
+  - id: chef
+    where:
+      island: melanah
+      cell: G8
+    action:
+      name: Défendre sa vie
+      image: Défendre_sa_vie.gif
+      retro_id: 4004
+      retro_id_source: guess
+    consumes_per_level:
+      tissu: 200
+    gives:
+      silex: 10
+    ap_per_level: 12
+    text: 'L''homme est à vos pieds. Vous prenez la clé dorée à son cou et ouvrez l''armoire : c''est la caverne d''Ali-baba !'
+    source: wiki
+source: wiki

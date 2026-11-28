@@ -1,0 +1,35 @@
+# Relu à la main dans « Omelette.wiki ». Non modélisé : le feu allumé exigé pour réchauffer l'œuf, et l'omelette qui
+# remplace le petit dino quand un jour est manqué (guess : les jours n'ont pas à se suivre).
+id: omelette
+name: Omelette
+page: Omelette
+source: wiki
+steps:
+  - id: oeuf_geant
+    where: {island: mokona, cell: B7}
+    action: {name: Ramasser un œuf géant, image: Ramasser_un_oeuf_géant.gif}
+    gives: {oeuf_geant: 1}
+    text: "Imaginez un peu la taille de l'omelette que l'on pourrait faire avec ça !"
+    source: wiki
+  - id: rechauffer
+    where: {camp: true}
+    action: {name: Réchauffer votre oeuf, image: Oeuf_géant_coloré.gif}
+    needs: {oeuf_geant: 1}
+    repeat: 5
+    daily: true
+    text: "Il faut juste faire en sorte que ça ne refroidisse pas..."
+    source: wiki
+  - id: nourrir
+    where: {camp: true}
+    action: {name: Nourrir le bébé dino (100 viandes), image: Nourrir_le_bébé_dino_(100_viandes).gif}
+    consumes: {viande: 100}
+    repeat: 3
+    daily: true
+    source: wiki
+  - id: petit_dino
+    where: {camp: true}
+    action: {name: Accueillir le petit dino, image: Petit_dino.gif}
+    consumes: {oeuf_geant: 1}
+    gives: {petit_dino: 1}
+    text: "Le bébé dino a grandi : voici votre petit dino."
+    source: guess

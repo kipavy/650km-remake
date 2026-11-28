@@ -367,6 +367,7 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 			return err
 		}
 		findBookOnCell(s, c, cfg, r, res)
+		questOnMove(s, c, cfg, now, res) // 4b: pieces of the treasure map (own RNG, the request one is untouched)
 		moveEncounter(s, c, cfg, r, now, res)
 		return nil
 	case "hunt", "hunt_marine":

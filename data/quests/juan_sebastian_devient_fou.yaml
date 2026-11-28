@@ -1,0 +1,85 @@
+id: juan_sebastian_devient_fou
+name: Juan Sebastian devient fou !
+page: Juan Sebastian devient fou !
+once: true
+min_level: 20
+steps:
+  - id: bras_squelettique
+    where:
+      terrain: rocher_pourpre
+    action:
+      name: Ramasser le bras squelettique
+      image: Ramasser_le_bras_squelettique.gif
+      retro_id: 4005
+      retro_id_source: guess
+    gives:
+      parchemin_brillant: 1
+    text: Tous les vieux aventuriers vont sur Namoha ? Pourquoi faire ?
+    source: wiki
+  - id: marais
+    where:
+      terrain: marais
+    action:
+      name: Fouiller dans le marais
+      image: Fouiller_dans_le_marais.gif
+      retro_id: 4006
+      retro_id_source: guess
+    energy: 5
+    gives:
+      cage_de_lanterne: 1
+    text: J'ai vu des blessés graves dans les marais...
+    source: wiki
+  - id: animal_bizarre
+    where:
+      terrain: marais
+    action:
+      name: Chasser un animal bizarre
+      image: Chasser_un_animal_bizarre.gif
+      retro_id: 4007
+      retro_id_source: guess
+    energy: 10
+    gives:
+      anneau_de_maintien: 1
+    text: Vous terrassez un crocodile cornu, qui portait un anneau.
+    source: guess
+  - id: miroir
+    where:
+      terrain: pirogue_de_haka
+    action:
+      name: Échanger le miroir réfléchissant (500 points d'aventure)
+      image: 2855719-1-.gif
+      retro_id: 4008
+      retro_id_source: guess
+    gives:
+      miroir_reflechissant: 1
+    ap_loss: 500
+    source: wiki
+  - id: porte_flamme
+    where:
+      terrain: rocher_pourpre
+    action:
+      name: Fouiller
+      image: 63205663-1-.gif
+      retro_id: 4009
+      retro_id_source: guess
+    gives:
+      porte_flamme: 1
+    source: wiki
+  - id: lanterne
+    where:
+      camp: true
+    action:
+      name: Assembler la lanterne éternelle
+      image: Lampe_éternelle.gif
+      retro_id: 4010
+      retro_id_source: guess
+    consumes:
+      anneau_de_maintien: 1
+      cage_de_lanterne: 1
+      miroir_reflechissant: 1
+      porte_flamme: 1
+    gives:
+      lanterne_eternelle: 1
+    text: La lanterne n'éclaire que dans un ancien temple... et dans les ruines d'Inaho.
+    source: guess
+source: wiki

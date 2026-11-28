@@ -1,0 +1,46 @@
+# Relu à la main dans « Mon rêve était trop beau.wiki ». Les ressources de la quête (pierre ponce, sève de cactus,
+# algues gluantes) n'ont pas d'action de ramassage dans notre contenu : chaque récolte est une étape, à la case du wiki.
+# Le radeau creux n'a pas de recette : sa fabrication est une étape (coût : les ressources récoltées, guess).
+id: mon_reve_etait_trop_beau
+name: Mon rêve était trop beau
+page: Mon rêve était trop beau
+once: true
+unlocks: namoha
+source: wiki
+steps:
+  - id: fouiller_le_sable
+    where: {terrain: plage}
+    action: {name: Fouiller le sable, image: Fouiller dans le sable.gif}
+    gives: {parchemin_use: 1}
+    text: "Vous trouvez un parchemin usé : il explique comment fabriquer un radeau creux."
+    source: wiki
+  - id: pierre_ponce
+    where: {island: mokona, cell: B8}
+    action: {name: Récolter une pierre ponce, image: Pierreponce.gif}
+    gives: {pierre_ponce: 1}
+    source: wiki
+  - id: seve_de_cactus
+    where: {island: karaho, cell: C8}
+    action: {name: Récolter de la sève de cactus, image: Seve.gif}
+    gives: {seve_de_cactus: 1}
+    source: wiki
+  - id: algues_gluantes
+    where: {island: karaho, cell: B7}
+    action: {name: Récolter des algues gluantes, image: Algues gluantes.gif}
+    energy: 2
+    gives: {algues_gluantes: 15}
+    repeat_until: {algues_gluantes: 150}
+    source: guess
+  - id: radeau_creux
+    where: {camp: true}
+    action: {name: Fabriquer le radeau creux, image: 84086202.gif}
+    needs: {parchemin_use: 1}
+    consumes: {pierre_ponce: 1, seve_de_cactus: 1, algues_gluantes: 150}
+    gives: {radeau_creux: 1}
+    source: guess
+  - id: ile_mysterieuse
+    where: {island: melanah, cell: I5}
+    action: {name: Aller sur l'île mystérieuse, image: Aller sur l'île mystérieuse.gif}
+    consumes: {radeau_creux: 1}
+    text: "Votre radeau se brise sur les récifs, mais vous avez aperçu une île inconnue : Namoha. Le dauphin pourra désormais vous y conduire."
+    source: wiki

@@ -112,6 +112,7 @@ ruins:
   entry_energy: 60          # guess: forum:7114 and forum:559 say 60 %, the wiki 90 %, a FAQ 40 % (to read on a Sunday)
   lions_energy: 15          # wiki: the lions' cupboard, the only action paid inside the ruins
   weekday: sunday           # retro: open every Sunday ([J]accueil.html:299), 00:00 to 24:00 (guess)
+  treasure_find_chance: 0.005 # guess: chance per move to find a piece of the treasure map (quest, wiki: « au hasard »)
 
 # --- plan 4c: scratch tickets (tickets:), Nowel (nowel:), Réveil des Anciens (ancients:) ---
 # (reserved for plan 4c)
