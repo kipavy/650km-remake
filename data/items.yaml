@@ -929,8 +929,10 @@
   source: wiki
 - id: carte_au_tresor
   name: Carte au trésor
-  image: 80812319.gif
+  image: media/7/data/objets/284/80812319.gif
   category: quete
+  retro_id: 284
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
@@ -3024,32 +3026,40 @@
   source: wiki
 - id: morceau_de_carte_1
   name: Morceau de carte 1
-  image: 70174809.gif
+  image: media/7/data/objets/280/2816365.gif
   category: quete
+  retro_id: 280
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
   source: wiki
 - id: morceau_de_carte_2
   name: Morceau de carte 2
-  image: 46201555.gif
+  image: media/7/data/objets/281/79719309.gif
   category: quete
+  retro_id: 281
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
   source: wiki
 - id: morceau_de_carte_3
   name: Morceau de carte 3
-  image: 12843821.gif
+  image: media/7/data/objets/282/14325004.gif
   category: quete
+  retro_id: 282
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
   source: wiki
 - id: morceau_de_carte_4
   name: Morceau de carte 4
-  image: 42062518.gif
+  image: media/7/data/objets/283/95725900.gif
   category: quete
+  retro_id: 283
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0

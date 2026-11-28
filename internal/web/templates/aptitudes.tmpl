@@ -2,15 +2,14 @@
   Page aptitudes. Source : sources/retro/2026-11-28-details/pages/jeu/aptitudes.html et joueur/pages/crawl-jeu_aptitudes.html :
   #message (« Vous disposez actuellement de N point(s) d'ermitage … » quand il y a des points), puis un div.niveau-aptitude par
   aptitude débloquée : span.bold_vert, .souligne, .niveau-aptitude-description, div.aptitude (vide dans les captures),
-  .aptitude-amelioration « Niveau N » et le lien « Améliorer ». guess : le lien GET augmente_aptitude.html est remplacé par un
+  .aptitude-amelioration « Niveau N » et le lien « Améliorer ». Un seul #message-information : le flash, puis les points. guess : le lien GET augmente_aptitude.html est remplacé par un
   bouton POST (avec CSRF) mis en forme comme le lien ; la mémoire de défilement du rétro vise ce lien, elle est reprise.
 */}}{{define "content"}}
 <div id="message">
 {{with .Flash}}{{if .Error}}    <div id="message-erreur">{{range .Messages}}{{.}} {{end}}</div>
-{{else}}    <div id="message-information">{{range .Messages}}<b>{{.}}</b><br />{{end}}</div>
-{{end}}{{end}}{{if .Points}}    <div id="message-information">
+{{end}}{{end}}{{if or .Points (and .Flash (not .Flash.Error))}}    <div id="message-information">{{with .Flash}}{{if not .Error}}{{range .Messages}}<b>{{.}}</b><br />{{end}}{{end}}{{end}}{{if .Points}}
         Vous disposez actuellement de <b>{{.Points}} point(s) d'ermitage</b> pour améliorer vos capacités et aptitudes.
-    </div>
+{{end}}    </div>
 {{end}}</div>
 {{range .Aptitudes}}
     <div class="niveau-aptitude">

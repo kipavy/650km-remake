@@ -1,6 +1,7 @@
 package extract
 
 import (
+	"fmt"
 	"strings"
 
 	"km650/internal/content"
@@ -14,13 +15,19 @@ const (
 	questCategory = "quete"
 )
 
-// treasureMapID is the item whose fabricable id is read in the capture (fabrication.html?id=16: hidden fabricable=284).
-const (
-	treasureMapID      = "carte_au_tresor"
-	treasureMapRetroID = 284
-	// guessRecipeRetroIDMin is where the ids we gave to the other recipes start (guess: they change when a recipe is added).
-	guessRecipeRetroIDMin = 5000
-)
+// questRetro are the object ids and icons of the quest objects as the capture shows them (fabrication.html?id=16:
+// objets/280..284/<icon>.gif, copied byte for byte under assets/media/7/data/objets/). 284, the carte au trésor, is also the
+// fabricable= of its recipe. The pieces take part in no other recipe.
+var questRetro = map[string]struct {
+	ID    int
+	Image string
+}{
+	"morceau_de_carte_1": {280, "media/7/data/objets/280/2816365.gif"},
+	"morceau_de_carte_2": {281, "media/7/data/objets/281/79719309.gif"},
+	"morceau_de_carte_3": {282, "media/7/data/objets/282/14325004.gif"},
+	"morceau_de_carte_4": {283, "media/7/data/objets/283/95725900.gif"},
+	"carte_au_tresor":    {284, "media/7/data/objets/284/80812319.gif"},
+}
 
 // questItems extracts the treasure map and its four pieces from « Objets de quête » (section « La carte au trésor »):
 // each row is an object (image, <h3> name); the « Se Fabrique » cell of the map lists the pieces. Only the objects that
@@ -54,6 +61,7 @@ func questItems(dir string, log *Log) ([]content.Item, []content.Recipe, error) 
 			known[it.Image], known[it.ID] = it.ID, it.ID
 		}
 	}
+	log.Add("Non modélisé", "morceaux de carte 1 à 4 : selon le wiki (Objets de quête), ils tombent au hasard en se déplaçant, après le Vieux parchemin pirate ; ni le parchemin ni ce tirage ne sont modélisés, les morceaux sont introuvables en jeu (à suivre : plan 4)")
 	var items []content.Item
 	var recipes []content.Recipe
 	keep := map[string]bool{}
@@ -89,6 +97,11 @@ func questItems(dir string, log *Log) ([]content.Item, []content.Recipe, error) 
 	}
 	for _, r := range rows {
 		if keep[r.item.ID] {
+			if q, ok := questRetro[r.item.ID]; ok {
+				r.item.Image, r.item.RetroID, r.item.RetroIDSource = q.Image, q.ID, "retro"
+			} else {
+				return nil, nil, fmt.Errorf("extract: quest object %q has no capture id: add it to questRetro", r.item.ID)
+			}
 			items = append(items, r.item)
 		}
 	}

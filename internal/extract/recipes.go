@@ -348,14 +348,19 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 		outItems = append(outItems, it)
 	}
 	outRecipes := make([]content.Recipe, 0, len(recipes))
-	nextRecipe := guessRecipeRetroIDMin
 	for _, id := range sortedKeys(recipes) {
 		rec := recipes[id]
-		if id == treasureMapID {
-			rec.RetroID, rec.RetroIDSource = treasureMapRetroID, "retro"
-		} else {
-			rec.RetroID, rec.RetroIDSource = nextRecipe, "guess"
-			nextRecipe++
+		switch q, isQuest := questRetro[id]; {
+		case isQuest:
+			rec.RetroID, rec.RetroIDSource = q.ID, "retro"
+		case items[id].Category == "camp":
+			// built from campement.html (content.CampBuildRetroIDs), no fabricable id
+		default:
+			n, ok := recipeRetroIDs[id]
+			if !ok {
+				return nil, nil, fmt.Errorf("extract: recipe %q has no fabricable id: add it to recipeRetroIDs in internal/extract/recipe_ids.go (a guess >= 5000 not used yet)", id)
+			}
+			rec.RetroID, rec.RetroIDSource = n, "guess"
 		}
 		outRecipes = append(outRecipes, rec)
 	}

@@ -141,7 +141,7 @@ func TestCraftPostNegativeRefused(t *testing.T) {
 func TestPagesCSRFAndBadFields(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
-	for _, p := range []string{"/jeu/fabriquer_objet.html", "/jeu/equipement.html", "/jeu/aptitudes.html", "/jeu/niveau.html"} {
+	for _, p := range []string{"/jeu/fabriquer_objet.html", "/jeu/equipement.html", "/jeu/aptitudes.html", "/jeu/niveau_suivant.html"} {
 		rec := e.do(t, "POST", p, url.Values{"item": {"ficelle"}, "n": {"1"}}, c)
 		if rec.Code != http.StatusSeeOther || flashCookie(rec) == nil {
 			t.Errorf("%s without csrf: %d", p, rec.Code)

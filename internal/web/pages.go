@@ -200,6 +200,9 @@ func imgURL(file string) string {
 	if file == "" {
 		return ""
 	}
+	if strings.HasPrefix(file, "media/7/") {
+		return "/" + file // an icon of the capture, served as the retro (assets/media/7/data/objets/…)
+	}
 	return "/wiki-img/" + url.PathEscape(file)
 }
 
@@ -518,8 +521,8 @@ func (s *server) aptitudes(w http.ResponseWriter, r *http.Request) {
 	s.render(w, "aptitudes", d)
 }
 
-// levelUpPost passes the level from the aptitudes page (/jeu/niveau.html) or from the objectives of jouer.html, which
-// has the retro name /jeu/niveau_suivant.html; page is where the player goes back to.
+// levelUpPost passes the level from the objectives (objectifs.html, jouer.html) with the retro name
+// /jeu/niveau_suivant.html; page is where the player goes back to.
 func (s *server) levelUpPost(page string) http.HandlerFunc {
 	return s.postHandler(page, func(form url.Values) (mutation, string) {
 		if _, bad := formFields(form); bad != "" {

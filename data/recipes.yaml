@@ -5,8 +5,6 @@
     feuille: 10
     pierre: 10
   count: 1
-  retro_id: 5000
-  retro_id_source: guess
   source: wiki
 - item: abri_en_bois
   book: ""
@@ -15,16 +13,12 @@
     feuille: 100
     pierre: 100
   count: 1
-  retro_id: 5001
-  retro_id_source: guess
   source: wiki
 - item: abri_en_brique
   book: ""
   needs:
     brique: 100
   count: 1
-  retro_id: 5002
-  retro_id_source: guess
   source: wiki
 - item: abri_en_pierre
   book: ""
@@ -33,8 +27,6 @@
     feuille: 150
     pierre: 500
   count: 1
-  retro_id: 5003
-  retro_id_source: guess
   source: wiki
 - item: abri_en_tole
   book: ""
@@ -44,8 +36,6 @@
     silex: 500
     tole: 2000
   count: 1
-  retro_id: 5004
-  retro_id_source: guess
   source: wiki
 - item: abri_en_tole_renforce
   book: ""
@@ -55,8 +45,6 @@
     poste_a_soudure: 2
     tole: 2500
   count: 1
-  retro_id: 5005
-  retro_id_source: guess
   source: wiki
 - item: abri_renforce_en_pierre_et_en_tole
   book: ""
@@ -65,8 +53,6 @@
     silex: 500
     tole: 200
   count: 1
-  retro_id: 5006
-  retro_id_source: guess
   source: wiki
 - item: acier
   book: livre_du_forgeron_2
@@ -85,8 +71,6 @@
     pointe_en_tole: 25
     poste_a_soudure: 1
   count: 1
-  retro_id: 5008
-  retro_id_source: guess
   source: wiki
 - item: alambic_en_tole
   book: livre_de_chimie
@@ -96,8 +80,6 @@
     poste_a_soudure: 1
     tole: 50
   count: 1
-  retro_id: 5009
-  retro_id_source: guess
   source: wiki
 - item: alcool
   book: livre_de_chimie
@@ -281,8 +263,6 @@
     outils_de_poterie_en_os: 5
     pierre: 500
   count: 1
-  retro_id: 5027
-  retro_id_source: guess
   source: wiki
 - item: barque
   book: livre_de_peche_4
@@ -301,8 +281,6 @@
     feuille: 5
     pierre: 10
   count: 1
-  retro_id: 5029
-  retro_id_source: guess
   source: wiki
 - item: barriere_en_bois_renforcee
   book: ""
@@ -311,8 +289,6 @@
     os: 100
     tole: 100
   count: 1
-  retro_id: 5030
-  retro_id_source: guess
   source: wiki
 - item: barriere_en_tole
   book: ""
@@ -321,8 +297,6 @@
     feuille: 150
     pierre: 500
   count: 1
-  retro_id: 5031
-  retro_id_source: guess
   source: wiki
 - item: barriere_en_tole_barbelee
   book: ""
@@ -331,8 +305,6 @@
     fil_barbele: 4
     tole: 200
   count: 1
-  retro_id: 5032
-  retro_id_source: guess
   source: wiki
 - item: barriere_en_tole_renforcee
   book: ""
@@ -342,8 +314,6 @@
     poste_a_soudure: 1
     tole: 500
   count: 1
-  retro_id: 5033
-  retro_id_source: guess
   source: wiki
 - item: barriere_en_tole_renforcee_barbelee
   book: ""
@@ -353,8 +323,6 @@
     poste_a_soudure: 1
     tole: 1000
   count: 1
-  retro_id: 5034
-  retro_id_source: guess
   source: wiki
 - item: bas_de_cuissarde_brigandin
   book: manuel_de_couture_5
@@ -373,8 +341,6 @@
     poisson: 500
     tole: 200
   count: 1
-  retro_id: 5036
-  retro_id_source: guess
   source: wiki
 - item: bassin_de_pisciculture_a_bac
   book: livre_de_peche_4
@@ -384,8 +350,6 @@
     poisson: 1000
     tole: 200
   count: 1
-  retro_id: 5037
-  retro_id_source: guess
   source: wiki
 - item: baume_de_soins_leger
   book: livre_d_herbologie_1
@@ -678,8 +642,6 @@
     feuille: 10
     pierre: 10
   count: 1
-  retro_id: 5067
-  retro_id_source: guess
   source: wiki
 - item: digue_de_retenue_renforcee
   book: ""
@@ -688,8 +650,6 @@
     feuille: 50
     pierre: 50
   count: 1
-  retro_id: 5068
-  retro_id_source: guess
   source: wiki
 - item: douche
   book: ""
@@ -698,16 +658,12 @@
     feuille: 5
     pierre: 5
   count: 1
-  retro_id: 5069
-  retro_id_source: guess
   source: wiki
 - item: douche_en_brique
   book: ""
   needs:
     brique: 100
   count: 1
-  retro_id: 5070
-  retro_id_source: guess
   source: wiki
 - item: douche_en_pierre
   book: ""
@@ -716,8 +672,6 @@
     tissu: 20
     tole: 20
   count: 1
-  retro_id: 5071
-  retro_id_source: guess
   source: wiki
 - item: douche_en_pierre_fermee
   book: ""
@@ -727,8 +681,6 @@
     tissu: 50
     tole: 50
   count: 1
-  retro_id: 5072
-  retro_id_source: guess
   source: wiki
 - item: douche_en_tole
   book: ""
@@ -738,8 +690,6 @@
     silex: 200
     tole: 300
   count: 1
-  retro_id: 5073
-  retro_id_source: guess
   source: wiki
 - item: douche_en_tole_renforcee
   book: ""
@@ -749,8 +699,6 @@
     poste_a_soudure: 1
     tole: 800
   count: 1
-  retro_id: 5074
-  retro_id_source: guess
   source: wiki
 - item: douche_fermee
   book: ""
@@ -759,8 +707,6 @@
     feuille: 20
     pierre: 10
   count: 1
-  retro_id: 5075
-  retro_id_source: guess
   source: wiki
 - item: elastique
   book: manuel_de_survie_4
@@ -905,8 +851,6 @@
     soufflet: 1
     tenailles: 10
   count: 1
-  retro_id: 5090
-  retro_id_source: guess
   source: wiki
 - item: fosse_a_ours
   book: livre_de_chasse_4
@@ -1055,8 +999,6 @@
     bois: 500
     pierre: 200
   count: 1
-  retro_id: 5106
-  retro_id_source: guess
   source: wiki
 - item: garde_manger_hermetique
   book: ""
@@ -1065,8 +1007,6 @@
     piece_de_cuir: 50
     pierre: 300
   count: 1
-  retro_id: 5107
-  retro_id_source: guess
   source: wiki
 - item: glu
   book: manuel_de_survie_4
@@ -1238,8 +1178,6 @@
     beche: 1
     graines: 20
   count: 1
-  retro_id: 5124
-  retro_id_source: guess
   source: wiki
 - item: jardin_botanique
   book: ""
@@ -1248,8 +1186,6 @@
     fil_barbele: 2
     graines: 50
   count: 1
-  retro_id: 5125
-  retro_id_source: guess
   source: wiki
 - item: javelot
   book: livre_d_armes_5
@@ -1382,8 +1318,6 @@
     plaque_de_fer: 10
     tole: 500
   count: 1
-  retro_id: 5138
-  retro_id_source: guess
   source: wiki
 - item: monument_de_melanah
   book: journal_des_anciens
@@ -1392,8 +1326,6 @@
     pioche_de_mineur: 1
     silex: 500
   count: 1
-  retro_id: 5139
-  retro_id_source: guess
   source: wiki
 - item: monument_de_mokona
   book: journal_des_anciens
@@ -1402,8 +1334,6 @@
     poisson: 500
     viande: 500
   count: 1
-  retro_id: 5140
-  retro_id_source: guess
   source: wiki
 - item: monument_de_shaolan
   book: journal_des_anciens
@@ -1412,8 +1342,6 @@
     feuille: 500
     fruits_et_legumes: 500
   count: 1
-  retro_id: 5141
-  retro_id_source: guess
   source: wiki
 - item: mortier_pilon
   book: livre_de_cuisine_1
@@ -1534,8 +1462,6 @@
     silex: 200
     tole: 600
   count: 1
-  retro_id: 5154
-  retro_id_source: guess
   source: wiki
 - item: mur_blinde_renforce
   book: ""
@@ -1545,8 +1471,6 @@
     silex: 200
     tole: 1500
   count: 1
-  retro_id: 5155
-  retro_id_source: guess
   source: wiki
 - item: mur_de_tole
   book: ""
@@ -1555,8 +1479,6 @@
     silex: 50
     tole: 200
   count: 1
-  retro_id: 5156
-  retro_id_source: guess
   source: wiki
 - item: mur_de_tole_renforce
   book: ""
@@ -1565,16 +1487,12 @@
     silex: 80
     tole: 400
   count: 1
-  retro_id: 5157
-  retro_id_source: guess
   source: wiki
 - item: mur_en_brique
   book: ""
   needs:
     brique: 100
   count: 1
-  retro_id: 5158
-  retro_id_source: guess
   source: wiki
 - item: muret_de_pierre
   book: ""
@@ -1583,8 +1501,6 @@
     pierre: 50
     silex: 25
   count: 1
-  retro_id: 5159
-  retro_id_source: guess
   source: wiki
 - item: muret_de_pierre_renforce
   book: ""
@@ -1593,8 +1509,6 @@
     pierre: 200
     silex: 50
   count: 1
-  retro_id: 5160
-  retro_id_source: guess
   source: wiki
 - item: outils_de_jardinage
   book: manuel_de_survie_6
@@ -1675,8 +1589,6 @@
   needs:
     brique: 100
   count: 1
-  retro_id: 5169
-  retro_id_source: guess
   source: wiki
 - item: parapet_en_pierre
   book: ""
@@ -1685,8 +1597,6 @@
     pierre: 300
     silex: 100
   count: 1
-  retro_id: 5170
-  retro_id_source: guess
   source: wiki
 - item: parapet_en_tole
   book: ""
@@ -1695,8 +1605,6 @@
     silex: 200
     tole: 500
   count: 1
-  retro_id: 5171
-  retro_id_source: guess
   source: wiki
 - item: parapet_en_tole_blinde
   book: ""
@@ -1706,8 +1614,6 @@
     poste_a_soudure: 1
     tole: 1000
   count: 1
-  retro_id: 5172
-  retro_id_source: guess
   source: wiki
 - item: parapet_en_tole_renforce
   book: ""
@@ -1716,8 +1622,6 @@
     silex: 500
     tole: 800
   count: 1
-  retro_id: 5173
-  retro_id_source: guess
   source: wiki
 - item: pelle_rudimentaire
   book: livre_d_outillage_3
@@ -1875,8 +1779,6 @@
     fil_barbele: 8
     graines: 500
   count: 1
-  retro_id: 5189
-  retro_id_source: guess
   source: wiki
 - item: presse_a_huile
   book: manuel_de_survie_6
@@ -1886,8 +1788,6 @@
     petite_scie_a_bois: 2
     pierre: 1000
   count: 1
-  retro_id: 5190
-  retro_id_source: guess
   source: wiki
 - item: protection_en_bois
   book: livre_d_armes_4
@@ -1906,8 +1806,6 @@
     pierre: 30
     tissu: 5
   count: 1
-  retro_id: 5192
-  retro_id_source: guess
   source: wiki
 - item: protege_feu_renforce
   book: ""
@@ -1916,8 +1814,6 @@
     pierre: 50
     tissu: 30
   count: 1
-  retro_id: 5193
-  retro_id_source: guess
   source: wiki
 - item: rape_a_legumes
   book: livre_de_cuisine_2
@@ -1947,16 +1843,12 @@
     feuille: 50
     pierre: 5
   count: 1
-  retro_id: 5196
-  retro_id_source: guess
   source: wiki
 - item: recuperateur_d_eau_en_brique
   book: ""
   needs:
     brique: 100
   count: 1
-  retro_id: 5197
-  retro_id_source: guess
   source: wiki
 - item: recuperateur_d_eau_filtree
   book: ""
@@ -1965,8 +1857,6 @@
     petit_filet_de_peche: 2
     tissu: 100
   count: 1
-  retro_id: 5198
-  retro_id_source: guess
   source: wiki
 - item: recuperateur_d_eau_filtree_pure
   book: ""
@@ -1976,8 +1866,6 @@
     silex: 200
     tissu: 200
   count: 1
-  retro_id: 5199
-  retro_id_source: guess
   source: wiki
 - item: recuperateur_d_eau_limpide
   book: ""
@@ -1987,8 +1875,6 @@
     silex: 500
     tissu: 500
   count: 1
-  retro_id: 5200
-  retro_id_source: guess
   source: wiki
 - item: recuperateur_d_eau_limpide_filtree
   book: ""
@@ -1998,8 +1884,6 @@
     silex: 500
     tissu: 1000
   count: 1
-  retro_id: 5201
-  retro_id_source: guess
   source: wiki
 - item: recuperateur_d_eau_propre
   book: ""
@@ -2008,8 +1892,6 @@
     pierre: 20
     tissu: 50
   count: 1
-  retro_id: 5202
-  retro_id_source: guess
   source: wiki
 - item: sagaie
   book: livre_d_armes_1
@@ -2110,8 +1992,6 @@
     feuille: 100
     pierre: 20
   count: 1
-  retro_id: 5212
-  retro_id_source: guess
   source: wiki
 - item: toit_de_bois_renforce
   book: ""
@@ -2120,8 +2000,6 @@
     feuille: 100
     pierre: 20
   count: 1
-  retro_id: 5213
-  retro_id_source: guess
   source: wiki
 - item: toit_de_feuilles
   book: ""
@@ -2130,8 +2008,6 @@
     feuille: 50
     pierre: 5
   count: 1
-  retro_id: 5214
-  retro_id_source: guess
   source: wiki
 - item: toit_en_tole
   book: ""
@@ -2140,8 +2016,6 @@
     silex: 20
     tole: 100
   count: 1
-  retro_id: 5215
-  retro_id_source: guess
   source: wiki
 - item: toit_en_tole_blinde
   book: ""
@@ -2150,8 +2024,6 @@
     toile_impermeable: 10
     tole: 1000
   count: 1
-  retro_id: 5216
-  retro_id_source: guess
   source: wiki
 - item: toit_en_tole_renforce
   book: ""
@@ -2161,16 +2033,12 @@
     tissu: 25
     tole: 450
   count: 1
-  retro_id: 5217
-  retro_id_source: guess
   source: wiki
 - item: toit_en_tuile
   book: ""
   needs:
     brique: 100
   count: 1
-  retro_id: 5218
-  retro_id_source: guess
   source: wiki
 - item: tube_en_acier
   book: livre_de_metallurgie_2

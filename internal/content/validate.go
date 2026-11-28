@@ -208,7 +208,7 @@ func (c *Content) Validate() error {
 		v.source("items.yaml", id, i.Source)
 		switch {
 		case i.RetroID == 0 && i.Use == nil && i.RetroIDSource == "":
-		case i.Use == nil:
+		case i.Use == nil && i.Category != "quete":
 			v.add("items.yaml", id, "retro_id on an item that cannot be used")
 		case i.RetroID <= 0:
 			v.add("items.yaml", id, "usable item needs a positive retro_id, got %d", i.RetroID)
@@ -274,17 +274,21 @@ func (c *Content) Validate() error {
 	usedRecipe := map[int]string{}
 	for _, r := range c.Recipes {
 		v.source("recipes.yaml", r.Item, r.Source)
-		if r.RetroID != 0 || r.RetroIDSource != "" {
-			switch {
-			case r.RetroID <= 0:
-				v.add("recipes.yaml", r.Item, "retro_id %d must be positive", r.RetroID)
-			case usedRecipe[r.RetroID] != "":
-				v.add("recipes.yaml", r.Item, "retro_id %d already used by %s", r.RetroID, usedRecipe[r.RetroID])
-			case r.RetroIDSource != "retro" && !(r.RetroIDSource == "guess" && r.RetroID >= 1000):
-				v.add("recipes.yaml", r.Item, "invalid retro_id_source %q (want retro, or guess with an id >= 1000)", r.RetroIDSource)
-			default:
-				usedRecipe[r.RetroID] = r.Item
+		switch {
+		case c.Items[r.Item].Category == "camp":
+			if r.RetroID != 0 {
+				v.add("recipes.yaml", r.Item, "camp element with a retro_id (it is built from campement.html)")
 			}
+		case r.RetroID <= 0:
+			v.add("recipes.yaml", r.Item, "recipe without a positive retro_id (fabricable=), got %d", r.RetroID)
+		case usedRecipe[r.RetroID] != "":
+			v.add("recipes.yaml", r.Item, "retro_id %d already used by %s", r.RetroID, usedRecipe[r.RetroID])
+		case usedRetro[r.RetroID] != "" && usedRetro[r.RetroID] != r.Item:
+			v.add("recipes.yaml", r.Item, "retro_id %d already used by the object %s", r.RetroID, usedRetro[r.RetroID])
+		case r.RetroIDSource != "retro" && !(r.RetroIDSource == "guess" && r.RetroID >= 1000):
+			v.add("recipes.yaml", r.Item, "invalid retro_id_source %q (want retro, or guess with an id >= 1000)", r.RetroIDSource)
+		default:
+			usedRecipe[r.RetroID] = r.Item
 		}
 		if !v.isItem(r.Item) {
 			v.add("recipes.yaml", r.Item, "unknown item %q", r.Item)

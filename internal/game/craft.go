@@ -67,12 +67,18 @@ func craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 	if s.Inventory == nil {
 		s.Inventory = map[string]int{}
 	}
-	built := map[string]int{}
-	if err := makeUnits(s, c, item, n*max(rec.Count, 1), 0, built); err != nil {
+	p := &craftPlan{built: map[string]int{}}
+	if err := makeUnits(s, c, item, n*max(rec.Count, 1), 0, p); err != nil {
 		return err
 	}
-	// the energy is for the units asked for; the intermediates built on the way cost none (guess: the retro does not say)
-	s.Vitals[content.Energie] -= n * cfg.CraftEnergy
+	// guess (the retro does not say): every batch costs the energy of a craft, the intermediates built on the way too. The
+	// total is checked before the debit; a refusal leaves the caller's state alone (it works on a clone).
+	total := p.lots * cfg.CraftEnergy
+	if total > s.Vitals[content.Energie] {
+		return refuse("Vous n'avez pas assez d'énergie.")
+	}
+	s.Vitals[content.Energie] -= total
+	built := p.built
 	count := max(rec.Count, 1)
 	res.Found = map[string]int{item: n * count}
 	ids := make([]string, 0, len(built))
@@ -101,12 +107,18 @@ func recipeOf(c *content.Content, item string) (content.Recipe, bool) {
 // maxIntermediateDepth bounds the chain of intermediates built automatically (a recipe cycle in the data would loop).
 const maxIntermediateDepth = 8
 
+// craftPlan is what a craft built: the units made per intermediate and the number of batches at every level.
+type craftPlan struct {
+	built map[string]int
+	lots  int
+}
+
 // makeUnits crafts at least units of item into s.Inventory: it rounds up to whole batches, takes each ingredient from
 // the stock and builds first what is missing of an ingredient that has a recipe of its own (the retro does it
 // automatically, fabrication.html confirmation()). An ingredient already in stock is debited once, whatever the number
 // of recipes that need it; built counts the units made per intermediate. It changes s even when it fails: callers work
 // on a clone.
-func makeUnits(s *State, c *content.Content, item string, units, depth int, built map[string]int) error {
+func makeUnits(s *State, c *content.Content, item string, units, depth int, p *craftPlan) error {
 	rec, _ := recipeOf(c, item)
 	batches := (units + max(rec.Count, 1) - 1) / max(rec.Count, 1)
 	ids := make([]string, 0, len(rec.Needs))
@@ -114,9 +126,15 @@ func makeUnits(s *State, c *content.Content, item string, units, depth int, buil
 		ids = append(ids, id)
 	}
 	sort.Strings(ids) // a fixed order, so that two ingredients drawing on the same resource always give the same outcome
-	for _, id := range ids {
-		need := rec.Needs[id] * batches
-		if short := need - s.Inventory[id]; short > 0 {
+	// An intermediate built for one ingredient may use up the stock of another (or of the first, if it needs it too): go
+	// over the ingredients again until all are in stock, within the depth limit, then check.
+	for pass := 0; pass <= maxIntermediateDepth; pass++ {
+		again := false
+		for _, id := range ids {
+			short := rec.Needs[id]*batches - s.Inventory[id]
+			if short <= 0 {
+				continue
+			}
 			sub, ok := recipeOf(c, id)
 			if !ok || c.Items[id].Category == "camp" || depth >= maxIntermediateDepth {
 				return refuse("Il vous manque des ingrédients.")
@@ -124,12 +142,13 @@ func makeUnits(s *State, c *content.Content, item string, units, depth int, buil
 			if !owns(s, sub.Book) {
 				return refuse("Il vous manque le livre nécessaire.")
 			}
-			if err := makeUnits(s, c, id, short, depth+1, built); err != nil {
+			if err := makeUnits(s, c, id, short, depth+1, p); err != nil {
 				return err
 			}
-			if s.Inventory[id] < need {
-				return refuse("Il vous manque des ingrédients.")
-			}
+			again = true
+		}
+		if !again {
+			break
 		}
 	}
 	for _, id := range ids { // what an intermediate used up may be needed here too
@@ -144,8 +163,9 @@ func makeUnits(s *State, c *content.Content, item string, units, depth int, buil
 	}
 	made := batches * max(rec.Count, 1)
 	s.Inventory[item] += made
+	p.lots += batches
 	if depth > 0 {
-		built[item] += made
+		p.built[item] += made
 	}
 	return nil
 }

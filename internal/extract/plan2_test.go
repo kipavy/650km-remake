@@ -359,7 +359,7 @@ func TestSubcategories(t *testing.T) {
 				t.Errorf("%s (%s) has subcategory %q", i.ID, i.Category, i.Subcategory)
 			}
 		}
-		if (i.Use != nil) != (i.RetroID != 0) {
+		if (i.Use != nil) != (i.RetroID != 0) && i.Category != "quete" {
 			t.Errorf("%s: use %v, retro_id %d", i.ID, i.Use != nil, i.RetroID)
 		}
 	}

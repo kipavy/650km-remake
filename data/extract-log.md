@@ -268,6 +268,7 @@
 - monument_de_melanah : action faire_une_priere non modélisée, ignorée
 - monument_de_mokona : action faire_une_priere non modélisée, ignorée
 - monument_de_shaolan : action faire_une_priere non modélisée, ignorée
+- morceaux de carte 1 à 4 : selon le wiki (Objets de quête), ils tombent au hasard en se déplaçant, après le Vieux parchemin pirate ; ni le parchemin ni ce tirage ne sont modélisés, les morceaux sont introuvables en jeu (à suivre : plan 4)
 - oeuf_de_bebe_dino : action nourrir_le_bebe_dino_100_viandes non modélisée, ignorée
 - oeuf_geant : action rechauffer_votre_oeuf non modélisée, ignorée
 - oeuf_geant_colore : action rechauffer_votre_oeuf non modélisée, ignorée

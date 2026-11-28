@@ -36,7 +36,7 @@ func TestCraftBuildsIntermediates(t *testing.T) {
 		if s.Inventory["cadre"] != 1 || s.Inventory["planche"] != 0 || s.Inventory["bois"] != 2 {
 			t.Errorf("inventory %v", s.Inventory)
 		}
-		if s.Vitals[content.Energie] != 98 { // 2 for the cadre only
+		if s.Vitals[content.Energie] != 96 { // 2 lots: the cadre and the planche built
 			t.Errorf("energy %d", s.Vitals[content.Energie])
 		}
 		if len(res.Messages) != 2 || res.Found["cadre"] != 1 {

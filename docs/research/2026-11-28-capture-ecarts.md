@@ -481,7 +481,9 @@ JS à ajouter dans `assets/javascript/` : `mootools.js` (7101 lignes, licence MI
 | Thé de départ | 50 sachets | `start.tea: 50` | Concorde |
 | Graine de guarana | +50 % énergie **si énergie ≤ 50 %** (`boutique.html:300`) | +50 sans condition | **Écart** |
 | Fabrication | fabrique automatiquement les intermédiaires manquants (`fabrication.html__id=16:271`) | à vérifier (`craft.go`) | À vérifier |
-| Carte au trésor | recette 4 morceaux → carte (`fabrication.html__id=16:318-374`) | absente | **Manque** |
+| Carte au trésor | recette 4 morceaux → carte (`fabrication.html__id=16:318-374`) ; objets 280-283 (morceaux) et 284 (carte), `fabricable=284` | recette extraite du wiki, ids et icônes de la capture (`quest.go`) | Concorde |
+| Morceaux de carte : obtention | selon le wiki, tirés au hasard en se déplaçant, après le Vieux parchemin pirate | non modélisée : les morceaux sont introuvables en jeu (`extract-log.md`) | **À suivre (plan 4)** |
+| Recettes visibles au niveau 0 | fabrication.html n'affiche que la carte (Objets) ; Armes, Bidouilles, etc. vides | `Craftable` montre ce qui n'a pas de livre : la brique et la lance empoisonnée (le wiki ne leur donne aucun livre) | **Écart `guess`** : données laissées telles quelles, faute de source |
 | Actions du site de crash | Chercher des survivants, Rechercher de la tôle, Rechercher du tissu, Rechercher un objet civilisé | Ramasser des tôles, Ramasser du tissu | **Écart** (noms + 2 actions manquantes) |
 | Aptitudes visibles au niveau 0 | 6 (Appel à l'aide, Bivouaque, Chasse, Maîtrise de la nature, Pêche, Recherche) | 20 | **Écart** d'affichage |
 | Amis | 3 maximum (« 1/3 », niveau 0) | — | Info |

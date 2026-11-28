@@ -184,8 +184,8 @@ type Recipe struct {
 	Count int            `yaml:"count"`
 	// RetroID is the hidden fabricable= of fabriquer_objet.html (284 for the treasure map, read in the capture);
 	// RetroIDSource is "retro" for it and "guess" for the ids >= 5000 we gave.
-	RetroID       int    `yaml:"retro_id"`
-	RetroIDSource string `yaml:"retro_id_source"`
+	RetroID       int    `yaml:"retro_id,omitempty"`
+	RetroIDSource string `yaml:"retro_id_source,omitempty"`
 	Source        string `yaml:"source"`
 }
 

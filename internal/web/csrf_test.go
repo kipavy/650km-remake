@@ -33,7 +33,6 @@ func TestCSRFFailureWithSessionRedirects(t *testing.T) {
 		"/jeu/fabriquer_objet.html": "/jeu/fabrication.html",
 		"/jeu/equipement.html":      "/jeu/equipement.html",
 		"/jeu/aptitudes.html":       "/jeu/aptitudes.html",
-		"/jeu/niveau.html":          "/jeu/aptitudes.html",
 		"/jeu/niveau_suivant.html":  "/jeu/objectifs.html",
 		"/jeu/se_nourrir.html":      "/jeu/jouer.html",
 	} {

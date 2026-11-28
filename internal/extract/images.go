@@ -3,6 +3,7 @@ package extract
 import (
 	"os"
 	"path/filepath"
+	"strings"
 )
 
 var imageExts = []string{".gif", ".png", ".jpg"}
@@ -56,6 +57,9 @@ func fixImages(b *Bundle, dir string, log *Log) {
 		return
 	}
 	fix := func(kind, id, name string, image *string) {
+		if strings.HasPrefix(*image, "media/7/") {
+			return // an icon of the capture, copied under assets/media/7/ (questRetro)
+		}
 		f, ok := resolveImage(have, *image, name)
 		switch {
 		case !ok:

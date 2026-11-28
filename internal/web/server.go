@@ -101,7 +101,6 @@ func (s *server) routes() {
 	s.mux.Handle("GET /jeu/aptitudes.html", s.jeuPage(http.HandlerFunc(s.aptitudes)))
 	s.mux.Handle("GET /jeu/carte.html", s.jeuPage(http.HandlerFunc(s.carte)))
 	s.mux.Handle("POST /jeu/aptitudes.html", s.requireUser(s.allocatePost()))
-	s.mux.Handle("POST /jeu/niveau.html", s.requireUser(s.levelUpPost("/jeu/aptitudes.html")))
 	s.mux.Handle("POST /jeu/niveau_suivant.html", s.requireUser(s.levelUpPost("/jeu/objectifs.html")))
 	s.mux.Handle("POST /jeu/se_nourrir.html", s.requireUser(s.seNourrirPost()))
 	for _, p := range bientotPages {

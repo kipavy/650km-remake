@@ -121,7 +121,7 @@ func TestRealDataLevel1(t *testing.T) {
 		t.Fatalf("clock crossed midnight (%v): spoilage would skew the test", paris)
 	}
 
-	lf, _ := decodeFlash(e.postTo(t, ck, "/jeu/niveau.html", "/jeu/aptitudes.html", url.Values{}).Value)
+	lf, _ := decodeFlash(e.postTo(t, ck, "/jeu/niveau_suivant.html", "/jeu/objectifs.html", url.Values{}).Value)
 	if lf.Error {
 		t.Fatalf("level up refused: %v", lf.Messages)
 	}
