@@ -22,3 +22,32 @@ CREATE INDEX messages_to ON messages(to_uid, gone_to, sent_at);
 CREATE INDEX messages_from ON messages(from_uid, gone_from, sent_at);
 `)
 }
+
+func init() {
+	// two rows per friendship, so that each one ranks the other (0 star = « Nouveau »)
+	register("3-002-amis", `
+CREATE TABLE friends (
+	owner  INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+	friend INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+	stars  INTEGER NOT NULL DEFAULT 0 CHECK (stars BETWEEN 0 AND 5),
+	since  INTEGER NOT NULL,
+	PRIMARY KEY (owner, friend)
+);
+CREATE INDEX friends_friend ON friends(friend);
+CREATE TABLE friend_invites (
+	id         INTEGER PRIMARY KEY,
+	from_uid   INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+	to_uid     INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+	created_at INTEGER NOT NULL,
+	UNIQUE (from_uid, to_uid)
+);
+CREATE INDEX friend_invites_to ON friend_invites(to_uid);
+CREATE TABLE blacklist (
+	owner   INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+	blocked INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+	since   INTEGER NOT NULL,
+	PRIMARY KEY (owner, blocked)
+);
+CREATE INDEX blacklist_blocked ON blacklist(blocked);
+`)
+}

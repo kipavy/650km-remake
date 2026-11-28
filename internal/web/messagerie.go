@@ -128,7 +128,14 @@ func (s *server) lireMessage(w http.ResponseWriter, r *http.Request) {
 }
 
 // messageActions fills the actions of an automatic message received by uid (invitation, trade).
-func (s *server) messageActions(uid int64, d *messageData) {}
+func (s *server) messageActions(uid int64, d *messageData) {
+	switch d.Msg.Kind {
+	case store.KindInvite:
+		if inv, err := s.st.Invitation(uid, d.Msg.RefID); err == nil {
+			d.Invite = inv.ID
+		}
+	}
+}
 
 type recipient struct {
 	ID    int64
@@ -182,7 +189,14 @@ func (s *server) renderEcrire(w http.ResponseWriter, uid, to int64, d ecrireData
 }
 
 // writableFriends lists the players uid may write to, for the recipient list of ecrire_message.html.
-func (s *server) writableFriends(uid int64) ([]recipient, error) { return nil, nil }
+func (s *server) writableFriends(uid int64) ([]recipient, error) {
+	fs, err := s.st.Friends(uid, -1)
+	var out []recipient
+	for _, f := range fs {
+		out = append(out, recipient{f.ID, f.Login})
+	}
+	return out, err
+}
 
 func truncateRunes(v string, n int) string {
 	if utf8.RuneCountInString(v) <= n {

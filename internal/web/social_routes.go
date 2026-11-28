@@ -13,4 +13,16 @@ func (s *server) socialRoutes() {
 	s.handle("GET /jeu/ecrire_message.html", s.jeuPage(http.HandlerFunc(s.ecrireMessage)))
 	s.handle("POST /jeu/ecrire_message.html", s.requireUser(http.HandlerFunc(s.ecrireMessagePost)))
 	s.handle("POST /jeu/supprimer_message.html", s.requireUser(http.HandlerFunc(s.supprimerMessage)))
+
+	// amis, liste noire, trouver un ami, invitations
+	s.handle("GET /jeu/amis.html", s.jeuPage(http.HandlerFunc(s.amis)))
+	s.handle("POST /jeu/amis.html", s.requireUser(http.HandlerFunc(s.amisPost)))
+	s.handle("GET /jeu/supprimer_ami.html", s.requireUser(sameOriginOnly(http.HandlerFunc(s.supprimerAmi))))
+	s.handle("GET /jeu/liste_noire.html", s.jeuPage(http.HandlerFunc(s.listeNoire)))
+	s.handle("POST /jeu/liste_noire.html", s.requireUser(http.HandlerFunc(s.listeNoirePost)))
+	s.handle("GET /jeu/supprimer_liste_noire.html", s.requireUser(sameOriginOnly(http.HandlerFunc(s.supprimerListeNoire))))
+	s.handle("GET /jeu/trouver_ami.html", s.jeuPage(http.HandlerFunc(s.trouverAmi)))
+	s.handle("POST /jeu/trouver_ami.html", s.jeuPage(http.HandlerFunc(s.trouverAmi)))
+	s.handle("POST /jeu/inviter_ami.html", s.requireUser(http.HandlerFunc(s.inviterAmi)))
+	s.handle("POST /jeu/invitation.html", s.requireUser(http.HandlerFunc(s.invitation)))
 }

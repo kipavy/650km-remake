@@ -171,9 +171,15 @@ func (s *Store) SendMessage(from, to int64, subject, body string, now time.Time)
 	return id, err
 }
 
-// canWrite applies the rules of the social pages to a message from a player to another.
+// canWrite applies the rules of the social pages to a message from a player to another: only between friends
+// (650km.wiki:59), never to someone who put the sender in his blacklist.
 func canWrite(ctx context.Context, q querier, from, to int64) (bool, error) {
-	return true, nil
+	ok, err := areFriends(ctx, q, from, to)
+	if err != nil || !ok {
+		return false, err
+	}
+	bl, err := blacklisted(ctx, q, to, from)
+	return !bl, err
 }
 
 // Notify sends an automatic message (no sender). Nothing is sent, without error, to a box of MessageBoxCap messages or

@@ -1,0 +1,29 @@
+{{define "content"}}
+{{/* Source : [J]trouver_ami.html:269-306 (#message-information, #menu-fabrication, form#form-recherche-ami, second
+     #message vide). guess : le résultat de la recherche dans le second #message (#message-ami-information et
+     #message-ami-erreur de style.css) et le bouton « Lui proposer d'être votre ami ». */}}
+{{template "flash" .Flash}}
+{{template "bloc_social_amis" .}}
+
+<form id="form-recherche-ami" method="post">
+    <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+    <div id="pseudo-ami">Entrez ici le pseudo de votre ami :</div>
+    <div id="input-ami">
+        <input type="text" value="{{.Login}}" name="login" size="50">
+        <input class="submit" type="submit" name="submit" value="Rechercher">
+    </div>
+</form>
+
+<div id="message">
+    {{if .Error}}<div id="message-ami-erreur">{{.Error}}</div>
+    {{else if .Found}}<div id="message-ami-information">
+        <b>{{.Found.Login}}</b>
+        {{if .Self}}: c'est vous !
+        {{else if .Friend}}est déjà votre ami.
+        {{else}}<form method="post" action="/jeu/inviter_ami.html" style="display: inline;">
+            <input type="hidden" name="_csrf" value="{{.CSRF}}" /><input type="hidden" name="ami" value="{{.Found.ID}}" />
+            <input class="submit" type="submit" value="Lui proposer d'être votre ami" />
+        </form>{{end}}
+    </div>{{end}}
+</div>
+{{end}}

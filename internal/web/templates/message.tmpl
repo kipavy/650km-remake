@@ -19,6 +19,14 @@
     </div>
     <div id="courrier-sujet">{{.Msg.Subject}}</div>
     <div id="courrier-contenu" style="white-space: pre-wrap;">{{.Msg.Body}}</div>
+    {{if .Invite}}{{/* guess : boutons d'une invitation (Accepter, Refuser, Liste noire), non capturés */}}
+    <form id="contenu-message-amitie" method="post" action="/jeu/invitation.html" style="clear: both; text-align: center; padding-top: 15px;">
+        <input type="hidden" name="_csrf" value="{{.CSRF}}" /><input type="hidden" name="id" value="{{.Invite}}" />
+        <button type="submit" name="choix" value="accepter" class="submit">Accepter</button>
+        <button type="submit" name="choix" value="refuser" class="submit">Refuser</button>
+        <button type="submit" name="choix" value="liste_noire" class="submit">Liste noire</button>
+    </form>
+    {{end}}
     <div id="courrier-expediteur">{{if .Received}}{{.From}}{{end}}</div>
     <div style="clear: both;"></div>
 </div>

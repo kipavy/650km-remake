@@ -1,6 +1,7 @@
 package web
 
 import (
+	"html"
 	"net/http"
 	"net/url"
 	"strings"
@@ -49,6 +50,13 @@ func (e *testEnv) stateOf(t *testing.T, uid int64, fn func(s *game.State)) {
 // friends makes a and b friends.
 func (e *testEnv) friends(t *testing.T, a, b int64) {
 	t.Helper()
+	id, err := e.st.Invite(a, b, 300, e.clock)
+	if err != nil {
+		t.Fatalf("Invite: %v", err)
+	}
+	if err := e.st.AcceptInvite(b, id, 300, 300, e.clock); err != nil {
+		t.Fatalf("AcceptInvite: %v", err)
+	}
 }
 
 // sameSite sends a GET like a link of the game (Sec-Fetch-Site: same-origin).
@@ -77,4 +85,4 @@ func flashText(resp *http.Response) string {
 }
 
 // textOf is the text of a page without its tags, spaces folded.
-func textOf(body string) string { return plain(body) }
+func textOf(body string) string { return html.UnescapeString(plain(body)) }
