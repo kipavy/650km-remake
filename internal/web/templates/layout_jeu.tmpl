@@ -30,7 +30,11 @@
         #carte span { position: absolute; width: 6px; height: 6px; margin: -4px 0 0 -4px; border: 1px solid #fff; font-size: 0; }
         #carte .marqueur-position { background: #cd4f41; border-radius: 4px; }
         #carte .marqueur-campement { background: #000; }
-        /* guess : transitoire, pour le balisage actuel de jouer, inventaire et combat ; retiré aux tâches 2 et 6 */
+        /* guess : règles transitoires du balisage actuel. Retirées par la tâche 2 (page jouer) : jauges, #deplacer, #position-*,
+           #jouer-top #equipement*, .equipement-jauge, #objectifs .actualiser, #resultat #maladie/#journal, boutons d'action,
+           #jouer-bottom/#jouer-middle, #se-nourrir. Retirées par la tâche 6 (inventaire) : .inventaire-*.
+           Restent après le plan, car la capture n'en montre pas l'équivalent : les règles de combat (#resultat, #resultat #combat-*,
+           #resultat #message*, .combat-round) et de grande carte (#grande-carte #zecarte #position-actuelle). */
         /* gauges are drawn over bg-barre_etat.gif */
         .jauge { display: block; height: 14px; }
         .niveau-rouge { color: #cd4f41; }
@@ -59,7 +63,7 @@
         #objectifs .actualiser { color: #505050; font-weight: normal; font-style: italic; }
         #resultat #maladie { margin: 8px 6px 0; font-weight: bold; }
         #resultat #journal { margin: 8px 6px 0; color: #9B856D; }
-        /* combat sheet: the #combat-* rules of the original combat page, narrowed to the result box */
+        /* combat sheet (reste) : the #combat-* rules of the original combat page, narrowed to the result box */
         #resultat { overflow-y: auto; overflow-x: hidden; }
         #resultat #combat-gauche { width: auto; }
         /* flash messages are 700 px wide in style.css (full-width page band); here they sit in the result box */
@@ -75,7 +79,7 @@
         #se-nourrir .objectif { width: 50px; }
         #se-nourrir .objectif input { width: 40px; }
         #se-nourrir .submit { float: right; margin: 20px 5px 0 0; width: 60px; }
-        /* big map: current cell outlined (style.css sizes #position-actuelle but its image is not archived) */
+        /* big map (reste) : current cell outlined (style.css sizes #position-actuelle but its image is not archived) */
         #grande-carte #zecarte #position-actuelle { box-shadow: inset 0 0 0 3px #cd4f41; }
         /* inventory: rows start on the left (elements may grow past 60 px with long descriptions); the Équiper /
            Utiliser forms stand where the original floated its links (.inventaire-element-quantite a) */

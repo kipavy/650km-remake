@@ -707,8 +707,19 @@ func (s *server) allocatePost() http.HandlerFunc {
 }
 
 // bientotPages are the pages of the retro menus that the remake does not have yet; they show a placeholder (guess).
-var bientotPages = []string{"objectifs", "artefacts", "livres", "equipement", "bidouilles", "outils", "objets_quete",
-	"amis", "messagerie", "trocs", "extras", "goodies", "options", "profil"}
+var bientotPages = []string{"amis", "messagerie", "trocs", "extras", "goodies", "options", "profil"}
+
+// pageRedirects sends the retro pages whose content already exists elsewhere to its section, until tasks 5 and 6
+// give them their own page (302, fixed targets).
+var pageRedirects = map[string]string{
+	"/jeu/objectifs.html":    "/jeu/jouer.html#objectifs",
+	"/jeu/artefacts.html":    "/jeu/inventaire.html#artefacts",
+	"/jeu/livres.html":       "/jeu/inventaire.html#livres",
+	"/jeu/equipement.html":   "/jeu/inventaire.html#equipements",
+	"/jeu/bidouilles.html":   "/jeu/inventaire.html#bidouilles",
+	"/jeu/outils.html":       "/jeu/inventaire.html#outils",
+	"/jeu/objets_quete.html": "/jeu/inventaire.html#objets-quete",
+}
 
 func (s *server) bientot(w http.ResponseWriter, r *http.Request) {
 	st, ok := s.loadState(w, r, nil)

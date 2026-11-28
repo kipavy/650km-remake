@@ -2,6 +2,7 @@ package web
 
 import (
 	"bytes"
+	"net/http"
 	"os"
 	"regexp"
 	"strings"
@@ -95,7 +96,8 @@ func TestLayoutLoadsOriginalAssets(t *testing.T) {
 var (
 	extrasRe = regexp.MustCompile(`<li><a href="([^"]+)"[^>]*>(.*?)</a></li>`)
 	tagRe    = regexp.MustCompile(`<[^>]*>`)
-	iconRe   = regexp.MustCompile(`<a id="(a[a-z_]+)"\s+(?:class="[^"]*"\s+)?href="([^"]+)"`)
+	// id, href, second argument of affiche() (the tooltip) and content of the <a>
+	iconRe = regexp.MustCompile(`<li><a id="(a[a-z_]+)"[^>]*?href="([^"]+)"[^>]*onMouseOver="affiche\('',\s*'((?:[^'\\]|\\.)*)'\)"[^>]*>(.*?)</a></li>`)
 )
 
 type menuLink struct{ href, label string }
@@ -127,7 +129,7 @@ func extras(t *testing.T, page string) []menuLink {
 func icons(t *testing.T, page string) []menuLink {
 	var out []menuLink
 	for _, m := range iconRe.FindAllStringSubmatch(section(t, page, `<ul id="menu-jeu">`, `</ul>`), -1) {
-		out = append(out, menuLink{m[2], m[1]})
+		out = append(out, menuLink{m[2], m[1] + " | " + m[3] + " | " + m[4]})
 	}
 	return out
 }
@@ -159,11 +161,15 @@ func TestMenusMatchCapture(t *testing.T) {
 	if strings.Contains(section(t, page, `<ul id="menu-jeu">`, `</ul>`), `class="active"`) {
 		t.Error("jouer.html: an icon is active")
 	}
-	if p := e.get(t, c, "/jeu/campement.html"); !strings.Contains(p, `id="acampement" class="active"`) {
-		t.Error("campement.html: acampement is not active")
-	}
-	if p := e.get(t, c, "/jeu/inventaire.html"); !strings.Contains(p, `id="aressources" class="active"`) {
-		t.Error("inventaire.html: aressources is not active")
+	// every page of menuIcons marks its icon; those still redirected (tasks 5 and 6) are covered by TestPageRedirects
+	for path, id := range menuIcons {
+		rec := e.do(t, "GET", path, nil, c)
+		if rec.Code == http.StatusFound {
+			continue
+		}
+		if rec.Code != 200 || !strings.Contains(rec.Body.String(), `id="`+id+`" class="active"`) {
+			t.Errorf("%s: status %d, %s is not active", path, rec.Code, id)
+		}
 	}
 	// admins get one more link
 	adm := e.get(t, e.admin(t), "/jeu/jouer.html")
@@ -184,17 +190,56 @@ func equalLinks(a, b []menuLink) bool {
 	return true
 }
 
+// The original ajax.js carries a comment signed by the publisher. Assets are kept byte for byte, as served by the
+// retro (TestLayoutLoadsOriginalAssets), so only the pages the remake renders are checked here, not the assets.
 func TestNoForbiddenRetroContent(t *testing.T) {
 	forbidden := regexp.MustCompile(`(?i)patreon|stripe|€|nemopointisland|nemo point|dekronia|discord`)
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
-	for _, p := range []string{
-		"/jeu/jouer.html", "/jeu/inventaire.html", "/jeu/fabrication.html", "/jeu/campement.html",
-		"/jeu/aptitudes.html", "/jeu/carte.html", "/jeu/boutique.html",
-		"/jeu/objectifs.html", "/jeu/artefacts.html", "/jeu/amis.html", "/jeu/profil.html",
-	} {
+	var pages []string
+	for _, p := range jeuPages {
+		if p == "admin" || p == "nouveau" || p == "bientot" {
+			continue // /admin/ is checked below; the others are templates, not URLs
+		}
+		pages = append(pages, "/jeu/"+p+".html")
+	}
+	for _, p := range bientotPages {
+		pages = append(pages, "/jeu/"+p+".html")
+	}
+	for _, p := range pages {
 		if m := forbidden.FindString(e.get(t, c, p)); m != "" {
 			t.Errorf("%s contains %q", p, m)
 		}
+	}
+	if m := forbidden.FindString(e.get(t, e.admin(t), "/admin/")); m != "" {
+		t.Errorf("/admin/ contains %q", m)
+	}
+}
+
+func TestPageRedirects(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.player(t)
+	want := map[string]string{
+		"/jeu/objectifs.html":    "/jeu/jouer.html#objectifs",
+		"/jeu/artefacts.html":    "/jeu/inventaire.html#artefacts",
+		"/jeu/livres.html":       "/jeu/inventaire.html#livres",
+		"/jeu/equipement.html":   "/jeu/inventaire.html#equipements",
+		"/jeu/bidouilles.html":   "/jeu/inventaire.html#bidouilles",
+		"/jeu/outils.html":       "/jeu/inventaire.html#outils",
+		"/jeu/objets_quete.html": "/jeu/inventaire.html#objets-quete",
+	}
+	for path, to := range want {
+		rec := e.do(t, "GET", path, nil, c)
+		if rec.Code != http.StatusFound || rec.Header().Get("Location") != to {
+			t.Errorf("%s: status %d, Location %q, want 302 %q", path, rec.Code, rec.Header().Get("Location"), to)
+		}
+	}
+	for _, p := range bientotPages {
+		if rec := e.do(t, "GET", "/jeu/"+p+".html", nil, c); rec.Code != 200 || !strings.Contains(rec.Body.String(), "Bientôt") {
+			t.Errorf("%s: status %d, no placeholder", p, rec.Code)
+		}
+	}
+	if rec := e.do(t, "GET", "/jeu/artefacts.html", nil); rec.Code != http.StatusFound || rec.Header().Get("Location") == want["/jeu/artefacts.html"] {
+		t.Errorf("anonymous: status %d, Location %q", rec.Code, rec.Header().Get("Location"))
 	}
 }

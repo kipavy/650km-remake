@@ -94,6 +94,9 @@ func (s *server) routes() {
 	for _, p := range bientotPages {
 		s.mux.Handle("GET /jeu/"+p+".html", s.requireUser(http.HandlerFunc(s.bientot)))
 	}
+	for p, to := range pageRedirects {
+		s.mux.Handle("GET "+p, s.requireUser(http.RedirectHandler(to, http.StatusFound)))
+	}
 	s.mux.Handle("GET /jeu/boutique.html", s.requireUser(http.HandlerFunc(s.boutique)))
 	s.mux.Handle("POST /jeu/boutique.html", s.requireUser(s.buyPost()))
 
