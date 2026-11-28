@@ -386,4 +386,15 @@ _(Section réservée au plan 4b.)_
 
 ## Plan 4c — tickets, Nowel, Réveil des Anciens
 
-_(Section réservée au plan 4c.)_
+### Tickets à gratter (`tickets.yaml`, écrit à la main)
+
+- **Page `extras.html`** (« Mini-jeux ») : les trois tickets du rétro (`[J]extras.html:269-332`, ids, classes et textes `retro`),
+  gratuits, un par jeu et par jour, remis à zéro à minuit (heure de Paris, `forum:37205`). Le tir aux lapins, son tableau et le
+  classement des joueurs ne sont pas repris (SWF non capturé, noms de vrais joueurs). La page reste ouverte pendant le coma, comme
+  dans la capture du rétro ; on peut y gratter.
+- **Lots** : thé 0, 1, 2 ou 3 sachets et stèle 0, 10, 50 ou 100 PA (`wiki`) ; coffre d'abondance : une ressource de base tirée au
+  hasard, 10 à 50 unités (`guess`). **Probabilités `guess`** (réglables dans `tickets.yaml`) : stèle 50/35/12/3 %, thé 40/40/15/5 %,
+  coffre gagnant 40 %.
+- **`gratter_ticket.html?minijeu=`** : même protection que les GET d'action (`Sec-Fetch-Site`, `Referer`), un `minijeu` inconnu est
+  refusé. La page de résultat d'origine n'est pas capturée : le message s'affiche en tête de `extras.html` (`guess`), et un ticket
+  déjà gratté n'est plus un lien, avec « Parties Restantes » en rouge (`.caution`, règle de `style.css`).
