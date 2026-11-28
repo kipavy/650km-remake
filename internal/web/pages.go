@@ -26,13 +26,29 @@ type pageBase struct {
 	CSRF           string
 	Flash          *flash
 	IsAdmin        bool
+	Active         string        // id of the current #menu-jeu icon, "" when none
 	Player         *playerChrome // nil outside a player's pages (admin)
+}
+
+// menuIcons maps a page to its #menu-jeu icon; jouer.html has none (capture of the retro, jouer.html).
+var menuIcons = map[string]string{
+	"/jeu/objectifs.html":    "aobjectifs",
+	"/jeu/campement.html":    "acampement",
+	"/jeu/aptitudes.html":    "aaptitudes",
+	"/jeu/inventaire.html":   "aressources",
+	"/jeu/artefacts.html":    "aartefacts",
+	"/jeu/livres.html":       "alivres",
+	"/jeu/equipement.html":   "aequipment",
+	"/jeu/bidouilles.html":   "abidouilles",
+	"/jeu/outils.html":       "aoutils",
+	"/jeu/objets_quete.html": "aobjets_quete",
+	"/jeu/fabrication.html":  "afabrication",
 }
 
 // chrome fills the clock and CSRF token shared by every game page.
 func (s *server) chrome(r *http.Request) pageBase {
 	paris := s.now().In(s.cfg.Location)
-	b := pageBase{Heure: paris.Hour(), Mn: paris.Minute(), Sec: paris.Second(), CSRF: csrfToken(r)}
+	b := pageBase{Heure: paris.Hour(), Mn: paris.Minute(), Sec: paris.Second(), CSRF: csrfToken(r), Active: menuIcons[r.URL.Path]}
 	if uid, ok := currentUser(r); ok {
 		b.IsAdmin, _ = s.st.IsAdmin(uid)
 	}
@@ -688,4 +704,16 @@ func (s *server) allocatePost() http.HandlerFunc {
 			return game.Result{Messages: []string{strconv.Itoa(pts) + " point(s) investi(s) en " + s.content.Aptitudes[f["apt"]].Name + "."}}, nil
 		}, ""
 	})
+}
+
+// bientotPages are the pages of the retro menus that the remake does not have yet; they show a placeholder (guess).
+var bientotPages = []string{"objectifs", "artefacts", "livres", "equipement", "bidouilles", "outils", "objets_quete",
+	"amis", "messagerie", "trocs", "extras", "goodies", "options", "profil"}
+
+func (s *server) bientot(w http.ResponseWriter, r *http.Request) {
+	st, ok := s.loadState(w, r, nil)
+	if !ok {
+		return
+	}
+	s.render(w, "bientot", struct{ pageBase }{s.base(w, r, &st)})
 }

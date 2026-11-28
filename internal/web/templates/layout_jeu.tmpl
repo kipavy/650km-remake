@@ -1,23 +1,36 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+{{/*
+  Gabarit commun des pages /jeu/. Source : capture du rétro du 2026-11-28, pages/jeu/jouer.html
+  (head l. 1-50, #menu l. 51-415, #main-menu-div l. 436-442, #environnement l. 446-469, #menu-jeu l. 471-486).
+  Les CSS et JS d'origine sont copiés tels quels sous assets/ ; ce qui n'est pas dans la capture est marqué « guess ».
+  Absent volontairement : Patreon, Nemo Point Island (#cadre-droite, #decor-npi), Stripe, pied légal de l'éditeur, Discord,
+  onglet Dévotion (masqué par le #menu-jeu à 560 px), pastille « Nouveau » sur News.
+*/}}<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
+    <script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={publicPath:"/ruffle/",autoplay:"on",unmuteOverlay:"hidden",splashScreen:false,contextMenu:"off",letterbox:"on",warnOnUnsupportedContent:false,showSwfDownload:false};</script><script src="/ruffle/ruffle.js?v=3"></script>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
     <meta http-equiv="Content-Language" content="fr" />
     <title>650km :: Perdu dans l'océan, le jeu des aventuriers en slip!</title>
     <link rel="shortcut icon" href="/favicon.ico" />
-    <link rel="stylesheet" href="/media/7/css/style.css" type="text/css" />
-    <script language="JavaScript" type="text/javascript" src="/javascript/infobulle.js"></script>
-    <script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={publicPath:"/ruffle/",autoplay:"on",unmuteOverlay:"hidden",splashScreen:false,contextMenu:"off",letterbox:"on",warnOnUnsupportedContent:false,showSwfDownload:false};</script><script src="/ruffle/ruffle.js?v=3"></script>
+    <link rel="stylesheet" href="/media/7/css/style.css?v=2" type="text/css" />
+    <link href="/media/7/css/carac/carac.css?v=1" rel="stylesheet" type="text/css" />
+    <link href="/media/7/css/nourrir/nourrir.css?v=1" rel="stylesheet" type="text/css" />
+    <link href="/media/7/css/deplacement/deplacement.css?v=1" rel="stylesheet" type="text/css" />
+    <link href="/media/7/css/carte/carte.css?v=2" rel="stylesheet" type="text/css" />
+    <link href="/media/7/css/equipement/equipement.css?v=1" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="/javascript/infobulle.js"></script>
+    <script type="text/javascript" src="/javascript/mootools.js"></script>
+    <script type="text/javascript" src="/javascript/ajax.js?v=3"></script>
+    <script type="text/javascript" src="/javascript/divers.js?v=1"></script>
+    <style type="text/css">#menu-jeu{width:560px !important}#menu-jeu:after{content:"";position:absolute;left:550px;top:0;width:10px;height:42px;background:url(/media/7/images/menujeu.png) -590px 0 no-repeat}</style>
     <style type="text/css">
-        /* Glue for parts of the V2 page whose rules are missing from the archived style.css
-           (geometry measured on sources/wiki/images/Screenshot_V2.jpg and SeDeplacer.jpg). */
-        /* mini-map: the commented-out #carte rule of style.css, plus the markers */
-        #menu-extras li#mini-carte { height: auto; padding-bottom: 10px; }
-        #carte { display: block; position: relative; overflow: hidden; height: 90px; width: 90px; border: solid #9b856d 1px; }
-        #carte img { position: absolute; } /* scaled and shifted so that only the 9x9 grid shows */
+        /* guess : mini-carte rognée sur l'image de l'île, en attendant les 81 div.element de la tâche 2 */
+        #carte { position: relative; overflow: hidden; }
+        #carte img { position: absolute; }
         #carte span { position: absolute; width: 6px; height: 6px; margin: -4px 0 0 -4px; border: 1px solid #fff; font-size: 0; }
         #carte .marqueur-position { background: #cd4f41; border-radius: 4px; }
         #carte .marqueur-campement { background: #000; }
+        /* guess : transitoire, pour le balisage actuel de jouer, inventaire et combat ; retiré aux tâches 2 et 6 */
         /* gauges are drawn over bg-barre_etat.gif */
         .jauge { display: block; height: 14px; }
         .niveau-rouge { color: #cd4f41; }
@@ -75,9 +88,9 @@
 </head>
 
 <body>
+<div id="bulle"></div>
+<div id="bulle-image"></div>
 <div id="page">
-    <div id="bulle"></div>
-    <div id="bulle-image"></div>
     <div id="menu">
         <div id="horloge-container">
             <object type="application/x-shockwave-flash" data="/media/7/images/heure.swf" width="100" height="85">
@@ -85,58 +98,64 @@
                 <param name="flashvars" value="heure={{.Heure}}&amp;mn={{.Mn}}&amp;sec={{.Sec}}" />
             </object>
         </div>
-
         <ul id="menu-extras">
-            {{with .Player}}{{if .Map}}<li id="mini-carte"><a href="/jeu/carte.html" title="Carte de {{.Island}}"><span id="carte"><img src="{{.MapImage}}" alt="Carte de {{.Island}}" style="width:{{.Map.W}}px;height:{{.Map.H}}px;left:{{.Map.X}}px;top:{{.Map.Y}}px" />{{with .Camp}}<span class="marqueur-campement" style="left:{{.Left}}%;top:{{.Top}}%"></span>{{end}}{{with .Here}}<span class="marqueur-position" style="left:{{.Left}}%;top:{{.Top}}%"></span>{{end}}</span></a></li>{{end}}{{end}}
+            {{with .Player}}{{if .Map}}<div id="bloc-carte">
+                <li id="carteli"><a href="/jeu/carte.html" title="Carte de {{.Island}}"><div id="carte"><img src="{{.MapImage}}" alt="Carte de {{.Island}}" style="width:{{.Map.W}}px;height:{{.Map.H}}px;left:{{.Map.X}}px;top:{{.Map.Y}}px" />{{with .Camp}}<span class="marqueur-campement" style="left:{{.Left}}%;top:{{.Top}}%"></span>{{end}}{{with .Here}}<span class="marqueur-position" style="left:{{.Left}}%;top:{{.Top}}%"></span>{{end}}</div></a></li>
+            </div>{{end}}{{end}}
+            {{/* guess : les pages sociales (Amis, Messagerie, Trocs, Mini-jeux, Fond d'écran) renvoient vers « Bientôt » */}}
             <li><a href="/jeu/jouer.html">Jouer</a></li>
-            <li><a href="/jeu/inventaire.html">Inventaire</a></li>
-            <li><a href="/jeu/fabrication.html">Fabrication</a></li>
-            <li><a href="/jeu/campement.html">Campement</a></li>
-            <li><a href="/jeu/aptitudes.html">Aptitudes</a></li>
-            <li><a href="/jeu/carte.html">Carte</a></li>
+            <li><a href="/jeu/amis.html">Amis</a></li>
+            <li><a href="/jeu/messagerie.html">Messagerie</a></li>
+            <li><a href="/jeu/trocs.html">Trocs</a></li>
             <li><a href="/jeu/boutique.html" style="color:#FF8C00;">Boutique</a></li>
+            <li><a href="/jeu/extras.html">Mini-jeux</a></li>
+            <li><a href="/jeu/goodies.html">Fond d'écran</a></li>
             {{if .IsAdmin}}<li><a href="/admin/">Admin</a></li>{{end}}
-            <li><a href="/j_acegi_logout">Déconnexion</a></li>
             <li id="last"></li>
         </ul>
     </div>
 
+    {{/* #mma1 (News) est absent : pas de news en jeu. #mma2 garde le lien du wiki, sans fenêtre d'avertissement. */}}
     <div id="main-menu-div">
-        <a id="mma2" href="https://650km.fandom.com/wiki/Accueil" target="_blank" title="Aide"><i>Aide</i></a>
-        <a id="mma8" href="/j_acegi_logout" title="Déconnexion"><i>Déconnexion</i></a>
+        <a id="mma2" href="https://650km.fandom.com/wiki/Accueil" target="_blank" rel="noopener"><i>Aide</i></a>
+        <a id="mma6" href="/jeu/options.html"><i>Options</i></a>
+        <a id="mma7" href="/jeu/profil.html"><i>Profil</i></a>
+        <a id="mma8" href="/j_acegi_logout"><i>Déconnexion</i></a>
     </div>
 
     <div id="maincol">
         <div id="content">
-            {{if and .Player .Player.Banner}}<img id="banniereimg" src="{{.Player.Banner}}" width="700" height="140" alt="{{.Player.Terrain}}" />{{else}}<object type="application/x-shockwave-flash" width="700" height="140" data="/media/7/images/header.swf">
-                <param id="banniereobj" name="movie" value="/media/7/images/header.swf" />
+            <div id="environnement">
+            {{if and .Player .Player.Banner}}<img id="banniereimg" src="{{.Player.Banner}}" width="700" height="140" alt="{{.Player.Terrain}}" />{{else}}<object id="banniereobj" type="application/x-shockwave-flash" width="700" height="140" data="/media/7/images/header.swf">
+                <param name="movie" value="/media/7/images/header.swf" />
             </object>{{end}}
-
-            <ul id="menu-jeu">
-                <li><a id="aobjectifs" class="active" href="/jeu/jouer.html" title="Jouer">Jouer</a></li>
-                <li><a id="acampement" href="/jeu/campement.html" title="Campement">Campement</a></li>
-                <li><a id="aaptitudes" href="/jeu/aptitudes.html" title="Aptitudes">Aptitudes</a></li>
-                <li><a id="aressources" href="/jeu/inventaire.html" title="Ressources">Ressources</a></li>
-                <li><a id="aartefacts" href="/jeu/inventaire.html#artefacts" title="Artefacts">Artefacts</a></li>
-                <li><a id="alivres" href="/jeu/inventaire.html#livres" title="Livres">Livres</a></li>
-                <li><a id="aequipment" href="/jeu/inventaire.html#equipements" title="Équipement">Équipement</a></li>
-                <li><a id="abidouilles" href="/jeu/inventaire.html#bidouilles" title="Bidouilles">Bidouilles</a></li>
-                <li><a id="aoutils" href="/jeu/inventaire.html#outils" title="Outils">Outils</a></li>
-                <li><a id="aobjets_quete" href="/jeu/inventaire.html#objets-quete" title="Objets de quête">Objets de quête</a></li>
-                <li><a id="afabrication" href="/jeu/fabrication.html" title="Fabrication">Fabrication</a></li>
-                <li><a id="adevotion">Dévotion</a></li>
-            </ul>
+            </div>
 
             <div id="jeu">
+                <ul id="menu-jeu">
+                <li><a id="aobjectifs"{{if eq .Active "aobjectifs"}} class="active"{{end}} href="/jeu/objectifs.html" onMouseOver="affiche('','Objectifs')" onMouseOut="affiche('cache')"><i>objectifs</i></a></li>
+                <li><a id="acampement"{{if eq .Active "acampement"}} class="active"{{end}} href="/jeu/campement.html" onMouseOver="affiche('','Campement')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="aaptitudes"{{if eq .Active "aaptitudes"}} class="active"{{end}} href="/jeu/aptitudes.html" onMouseOver="affiche('','Aptitudes ')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="aressources"{{if eq .Active "aressources"}} class="active"{{end}} href="/jeu/inventaire.html" onMouseOver="affiche('','Ressources')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="aartefacts"{{if eq .Active "aartefacts"}} class="active"{{end}} href="/jeu/artefacts.html" onMouseOver="affiche('','Artefacts')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="alivres"{{if eq .Active "alivres"}} class="active"{{end}} href="/jeu/livres.html" onMouseOver="affiche('','Livres')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="aequipment"{{if eq .Active "aequipment"}} class="active"{{end}} href="/jeu/equipement.html" onMouseOver="affiche('','Equipement')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="abidouilles"{{if eq .Active "abidouilles"}} class="active"{{end}} href="/jeu/bidouilles.html" onMouseOver="affiche('','Bidouilles')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="aoutils"{{if eq .Active "aoutils"}} class="active"{{end}} href="/jeu/outils.html" onMouseOver="affiche('','Chasse et pêche')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="aobjets_quete"{{if eq .Active "aobjets_quete"}} class="active"{{end}} href="/jeu/objets_quete.html" onMouseOver="affiche('','Objets de quêtes')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="afabrication"{{if eq .Active "afabrication"}} class="active"{{end}} href="/jeu/fabrication.html" onMouseOver="affiche('','Fabrication d\'objets')" onMouseOut="affiche('cache')"></a></li>
+                </ul>
+
 {{template "content" .}}
             </div>
+            {{/* guess : pied de page du remake (le rétro renvoie vers l'éditeur et la vente) */}}
             <div id="footer">
                 <ul>
                     <li><a href="/public/reglement.html">Conditions d'utilisation</a></li>
                     <li>-</li>
                     <li><a href="/public/confidentialite.html">Confidentialité</a></li>
                     <li>-</li>
-                    <li>650km © Omegames / Dekronia — archive privée</li>
+                    <li>650km — archive privée</li>
                 </ul>
             </div>
         </div>

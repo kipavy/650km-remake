@@ -1,0 +1,17 @@
+#deplacement {float:left;height:205px;width:130px;margin-top:7px;}
+#deplacement-fleche {width:102px;height:102px;margin:0 0 0 13px;background:url(../../images/fleches_deplacement_vertes.gif) 0 0 no-repeat;}
+#deplacement-fleche-ruine {width:102px;height:102px;margin:0 0 0 13px;background:url(../../images/fleches_deplacement_grises.gif) 0 0 no-repeat;}
+#deplacement-case {width:70px;height:70px;_margin:15px 0 0 15px;}
+#deplacement-case  img{width:70px;height:70px;margin:15px 0 0 15px;_margin:0;}
+#deplacement-texte {text-align:center;font-weight:bold;margin-top:5px;font-size:9pt;height:25px;}
+#deplacement #meteo {text-align:center;margin-top:10px;}
+
+a#d36 {position:absolute;width:20px;height:20px;top:201px;left:38px;display:block;}
+a#d37 {position:absolute;width:15px;height:15px;top:201px;left:81px;display:block;}
+a#d38 {position:absolute;width:15px;height:15px;top:201px;left:123px;display:block;}
+a#d40 {position:absolute;width:15px;height:15px;top:243px;left:38px;display:block;}
+a#d39 {position:absolute;width:15px;height:15px;top:243px;left:123px;display:block;}
+a#d41 {position:absolute;width:15px;height:15px;top:284px;left:38px;display:block;}
+a#d42 {position:absolute;width:15px;height:15px;top:284px;left:82px;display:block;}
+a#d43 {position:absolute;width:15px;height:15px;top:284px;left:123px;display:block;}
+
