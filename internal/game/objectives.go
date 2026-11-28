@@ -273,16 +273,26 @@ func islandAnimals(c *content.Content, island string, n int) []string {
 	return out
 }
 
-// craftables lists the non-book products of the recipes whose book the player owns, sorted; book-less (camp) recipes are left out.
+// craftables lists the non-book products of the recipes whose book the player owns, sorted, that the player can really
+// get: a camp element must be offered by Build (buildable), anything else must be made by Craft (canMake: every
+// ingredient a resource or an item with a recipe whose book is owned). Book-less recipes are left out.
 func craftables(s *State, c *content.Content) []string {
 	set := map[string]bool{}
 	for _, rc := range c.Recipes {
-		if rc.Book != "" && s.Inventory[rc.Book] > 0 && !isBook(c, rc.Item) {
-			_, res := c.Resources[rc.Item]
-			_, item := c.Items[rc.Item]
-			if res || item {
+		if rc.Book == "" || s.Inventory[rc.Book] <= 0 || isBook(c, rc.Item) {
+			continue
+		}
+		_, res := c.Resources[rc.Item]
+		_, item := c.Items[rc.Item]
+		if !res && !item {
+			continue
+		}
+		if c.Items[rc.Item].Category == "camp" {
+			if buildable(s, c, rc.Item) && canMakeNeeds(s, c, rc, 0) {
 				set[rc.Item] = true
 			}
+		} else if canMake(s, c, rc.Item, 0) {
+			set[rc.Item] = true
 		}
 	}
 	out := make([]string, 0, len(set))
@@ -291,4 +301,22 @@ func craftables(s *State, c *content.Content) []string {
 	}
 	sort.Strings(out)
 	return out
+}
+
+// canMake reports whether Craft can make item from raw resources alone, building the intermediates on the way.
+func canMake(s *State, c *content.Content, item string, depth int) bool {
+	rec, ok := recipeOf(c, item)
+	if !ok || c.Items[item].Category == "camp" || !owns(s, rec.Book) || depth > maxIntermediateDepth {
+		return false
+	}
+	return canMakeNeeds(s, c, rec, depth)
+}
+
+func canMakeNeeds(s *State, c *content.Content, rec content.Recipe, depth int) bool {
+	for id := range rec.Needs {
+		if _, res := c.Resources[id]; !res && !canMake(s, c, id, depth+1) {
+			return false
+		}
+	}
+	return true
 }

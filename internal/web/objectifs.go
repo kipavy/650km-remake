@@ -54,6 +54,8 @@ func (s *server) objectifCard(p game.ObjectiveProgress) objectifCard {
 	case "own_item":
 		if s.content.Items[o.Target].Category == "camp" {
 			c.Hint = "Vous pouvez construire cet élément dans votre campement."
+		} else if s.content.Items[o.Target].Category == "book" {
+			c.Hint, c.Guess = "Les livres se trouvent sur l'île.", true // guess: the retro does not say where
 		} else {
 			c.Hint, c.Guess = "Vous pouvez fabriquer cet objet.", true
 		}

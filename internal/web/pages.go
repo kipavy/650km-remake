@@ -16,7 +16,7 @@ import (
 	"km650/internal/store"
 )
 
-// Camp actions are listed on jouer.html (#actions-objet), run by GET /jeu/action.html (ajax.go);
+// Camp actions are listed on campement.html (via actionner, ajax.go), run by GET /jeu/action.html;
 // no redirect target is ever taken from the request.
 
 type pageBase struct {
@@ -384,43 +384,24 @@ func (s *server) campement(w http.ResponseWriter, r *http.Request) {
 	for _, id := range ids {
 		d.Elements = append(d.Elements, campElement{Name: strings.ToLower(s.name(id)), Image: s.image(id), Desc: campDescriptions[id]})
 	}
-	var builds []string
-	for id := range content.CampBuildRetroIDs {
-		builds = append(builds, id)
-	}
-	sort.Slice(builds, func(i, j int) bool {
-		return content.CampBuildRetroIDs[builds[i]] < content.CampBuildRetroIDs[builds[j]]
-	})
-	for _, id := range builds {
-		if st.Inventory[id] > 0 {
-			continue
+	for _, id := range game.Buildable(&st, c) { // guess: shown while the book is owned and no equal or better element is
+		rec, _ := recipeOf(c, id) // the hamac is free: no recipe
+		e := campElement{ID: c.Items[id].BuildID, Name: strings.ToLower(s.name(id)), Image: s.image(id), Desc: campDescriptions[id]}
+		var needs []string
+		for need := range rec.Needs {
+			needs = append(needs, need)
 		}
-		var found bool
-		var rec content.Recipe
-		for _, r := range c.Recipes {
-			if r.Item == id {
-				rec, found = r, true
-				break
+		slices.SortFunc(needs, func(a, b string) int { // the retro lists feuille, pierre, bois
+			ra, rb := campCostRank(a), campCostRank(b)
+			if ra != rb {
+				return ra - rb
 			}
+			return strings.Compare(a, b)
+		})
+		for _, need := range needs {
+			e.Costs = append(e.Costs, campCost{Name: strings.ToLower(s.name(need)), Image: s.image(need), Qty: rec.Needs[need], Stock: st.Inventory[need]})
 		}
-		if found || id == game.NapItem { // the hamac is free
-			e := campElement{ID: content.CampBuildRetroIDs[id], Name: strings.ToLower(s.name(id)), Image: s.image(id), Desc: campDescriptions[id]}
-			var needs []string
-			for need := range rec.Needs {
-				needs = append(needs, need)
-			}
-			slices.SortFunc(needs, func(a, b string) int { // the retro lists feuille, pierre, bois
-				ra, rb := campCostRank(a), campCostRank(b)
-				if ra != rb {
-					return ra - rb
-				}
-				return strings.Compare(a, b)
-			})
-			for _, need := range needs {
-				e.Costs = append(e.Costs, campCost{Name: strings.ToLower(s.name(need)), Image: s.image(need), Qty: rec.Needs[need], Stock: st.Inventory[need]})
-			}
-			d.Builds = append(d.Builds, e)
-		}
+		d.Builds = append(d.Builds, e)
 	}
 	for _, list := range [][]campElement{d.Elements, d.Builds} {
 		for i := range list {
@@ -449,15 +430,12 @@ func (s *server) fabriquerCampement(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	done := func(f flash) { redirectFlash(w, r, "/jeu/campement.html", f) }
-	item, id := "", 0
+	var item string
+	id := 0
 	if n, err := strconv.Atoi(r.URL.Query().Get("id")); err == nil {
 		id = n
 	}
-	for it, rid := range content.CampBuildRetroIDs {
-		if rid == id {
-			item = it
-		}
-	}
+	item, _ = game.BuildItem(s.content, id)
 	if item == "" {
 		done(flash{Error: true, Messages: []string{"Construction inconnue."}})
 		return
@@ -565,4 +543,13 @@ func (s *server) bientot(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	s.render(w, "bientot", struct{ pageBase }{s.base(w, r, &st)})
+}
+
+func recipeOf(c *content.Content, item string) (content.Recipe, bool) {
+	for _, r := range c.Recipes {
+		if r.Item == item {
+			return r, true
+		}
+	}
+	return content.Recipe{}, false
 }

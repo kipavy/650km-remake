@@ -4,6 +4,7 @@ import (
 	"os"
 	"path/filepath"
 	"strings"
+	"unicode"
 )
 
 var imageExts = []string{".gif", ".png", ".jpg"}
@@ -49,9 +50,29 @@ func resolveImage(have map[string]bool, image, name string) (string, bool) {
 	return image, false
 }
 
+// stripFormat removes the invisible Unicode formatting characters (category Cf: U+200E left-to-right mark, U+200B zero-width
+// space, U+FEFF byte order mark...) that the wiki leaves in some file names and that make the image URL a 404.
+func stripFormat(s string) string {
+	return strings.Map(func(r rune) rune {
+		if unicode.Is(unicode.Cf, r) {
+			return -1
+		}
+		return r
+	}, s)
+}
+
 // fixImages applies resolveImage to items, resources and animals and logs the changes
 // and the images still missing.
 func fixImages(b *Bundle, dir string, log *Log) {
+	for i := range b.Items {
+		b.Items[i].Image = stripFormat(b.Items[i].Image)
+	}
+	for i := range b.Resources {
+		b.Resources[i].Image = stripFormat(b.Resources[i].Image)
+	}
+	for i := range b.Animals {
+		b.Animals[i].Image = stripFormat(b.Animals[i].Image)
+	}
 	have := archivedImages(dir)
 	if have == nil {
 		return

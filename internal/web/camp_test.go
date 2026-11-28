@@ -125,8 +125,8 @@ func TestCampementConstructions(t *testing.T) {
 	for _, m := range re.FindAllStringSubmatch(body[strings.Index(body, "Constructions disponibles"):], -1) {
 		order = append(order, m[1])
 	}
-	// abri de fortune (73), récupérateur d'eau (75: guess, always listed), then the free hamac (405): no cost
-	if strings.Join(order, ",") != "feuille,pierre,bois,feuille,pierre,bois" {
+	// abri de fortune (73), récupérateur d'eau (75), then the free hamac (405): no cost; the others (guess ids) follow
+	if !strings.HasPrefix(strings.Join(order, ","), "feuille,pierre,bois,feuille,pierre,bois,") {
 		t.Errorf("cost order %v", order)
 	}
 	for _, id := range []string{"73", "75", "405"} {
@@ -266,5 +266,85 @@ func TestCampElementsNotInFabrication(t *testing.T) {
 	f := e.postTo(t, c, "/jeu/fabriquer_objet.html", "/jeu/fabrication.html", url.Values{"fabricable": {fabricable}, "quantite": {"1"}})
 	if fl, _ := decodeFlash(f.Value); !fl.Error || e.state(t).Inventory["abri_de_fortune"] != 0 || e.state(t).Inventory["bois"] != 20 {
 		t.Errorf("crafted a camp element: %v", fl)
+	}
+}
+
+// TestEveryCampRecipeReachableFromCampement: every recipe of category camp is built by fabriquer_campement.html with its
+// id, listed on campement.html, and the douche then gives prendre_une_douche through actionner/action.
+func TestEveryCampRecipeReachableFromCampement(t *testing.T) {
+	data, err := content.Load("../../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	e := newEnvData(t, "../../assets", "../../data")
+	c := e.player(t)
+	rich := func(s *game.State) {
+		p := s.Pos
+		s.Camp = &p
+		s.Inventory = map[string]int{}
+		for id := range data.Resources {
+			s.Inventory[id] = 100000
+		}
+		for id, it := range data.Items {
+			switch it.Category {
+			case "book":
+				s.Inventory[id] = 1
+			case "camp":
+			default:
+				s.Inventory[id] = 1000
+			}
+		}
+	}
+	n := 0
+	for _, r := range data.Recipes {
+		it := data.Items[r.Item]
+		if it.Category != "camp" {
+			continue
+		}
+		n++
+		e.setState(t, rich)
+		link := "/jeu/fabriquer_campement.html?id=" + strconv.Itoa(it.BuildID)
+		if body := e.get(t, c, "/jeu/campement.html"); !strings.Contains(body, `href="`+link+`"`) {
+			t.Errorf("%s: no link %s on campement.html", r.Item, link)
+		}
+		rec := e.ajaxGet(t, c, link, sameOrigin)
+		if fl, _ := decodeFlash(flashCookie(rec).Value); fl.Error {
+			t.Errorf("%s: refused: %v", r.Item, fl.Messages)
+		}
+		if e.state(t).Inventory[r.Item] != 1 {
+			t.Errorf("%s: not built", r.Item)
+		}
+	}
+	if n < 60 {
+		t.Fatalf("%d camp recipes", n)
+	}
+
+	// douche, then prendre_une_douche
+	act := data.Actions["prendre_une_douche"]
+	e.setState(t, func(s *game.State) { rich(s); s.Vitals[content.Hygiene] = 10 })
+	if body := e.get(t, c, "/jeu/campement.html"); strings.Contains(body, "actionner.html?id="+strconv.Itoa(act.RetroID)) {
+		t.Fatal("shower action listed before the douche is built")
+	}
+	e.ajaxGet(t, c, "/jeu/fabriquer_campement.html?id="+strconv.Itoa(data.Items["douche"].BuildID), sameOrigin)
+	if body := e.get(t, c, "/jeu/campement.html"); !strings.Contains(body, "actionner.html?id="+strconv.Itoa(act.RetroID)) {
+		t.Fatal("shower action missing once the douche is built")
+	}
+	if rec := e.ajaxGet(t, c, "/jeu/action.html?id="+strconv.Itoa(act.RetroID), sameOrigin); rec.Code != http.StatusOK {
+		t.Fatalf("shower action: %d", rec.Code)
+	}
+	if h := e.state(t).Vitals[content.Hygiene]; h <= 10 {
+		t.Errorf("hygiene %d after the shower", h)
+	}
+}
+
+// A book objective says where books are found (guess), not that it can be crafted.
+func TestObjectifCardBook(t *testing.T) {
+	c, err := content.Load("../../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	card := (&server{content: c}).objectifCard(game.ObjectiveProgress{Objective: content.Objective{Kind: "own_item", Target: "manuel_de_survie_1", Count: 1}})
+	if card.Hint != "Les livres se trouvent sur l'île." || !card.Guess {
+		t.Errorf("book card: %q guess=%v", card.Hint, card.Guess)
 	}
 }

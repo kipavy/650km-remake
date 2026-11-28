@@ -421,3 +421,42 @@ func TestDataRetroIDs(t *testing.T) {
 		t.Errorf("%d usable items, %d ids", len(usable), len(itemRetroIDs))
 	}
 }
+
+// campBuildIDs covers every camp recipe and the hamac, with unique ids: 73, 75, 405 retro, the others guess >= 6000.
+func TestCampBuildIDsTable(t *testing.T) {
+	b, _, err := Extract(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := map[string]bool{"hamac": true}
+	for _, r := range b.Recipes {
+		for _, i := range b.Items {
+			if i.ID == r.Item && i.Category == "camp" {
+				want[i.ID] = true
+			}
+		}
+	}
+	seen := map[int]string{}
+	for id, e := range campBuildIDs {
+		if !want[id] {
+			t.Errorf("campBuildIDs has %s, which cannot be built", id)
+		}
+		if e.Source == "retro" != (e.ID == 73 || e.ID == 75 || e.ID == 405) || e.Source == "guess" && e.ID < 6000 {
+			t.Errorf("%s: %v", id, e)
+		}
+		if prev := seen[e.ID]; prev != "" {
+			t.Errorf("id %d used by %s and %s", e.ID, prev, id)
+		}
+		seen[e.ID] = id
+	}
+	for id := range want {
+		if _, ok := campBuildIDs[id]; !ok {
+			t.Errorf("%s has no construction id", id)
+		}
+	}
+	for _, i := range b.Items {
+		if e, ok := campBuildIDs[i.ID]; ok && (i.BuildID != e.ID || i.BuildIDSource != e.Source) {
+			t.Errorf("%s: build_id %d (%s), table %v", i.ID, i.BuildID, i.BuildIDSource, e)
+		}
+	}
+}

@@ -10,13 +10,13 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | terrains | 0 | 33 | 0 | 0 | 33 |
 | islands | 0 | 6 | 0 | 0 | 6 |
 | actions | 7 | 31 | 0 | 11 | 49 |
-| items | 1 | 421 | 0 | 2 | 424 |
-| recipes | 0 | 227 | 0 | 0 | 227 |
+| items | 1 | 426 | 0 | 2 | 429 |
+| recipes | 0 | 228 | 0 | 0 | 228 |
 | levels | 0 | 8 | 0 | 0 | 8 |
-| aptitudes | 0 | 20 | 0 | 0 | 20 |
+| aptitudes | 6 | 14 | 0 | 0 | 20 |
 | animals | 0 | 47 | 0 | 0 | 47 |
 | diseases | 0 | 2 | 0 | 10 | 12 |
-| **Total** | 8 | 850 | 0 | 23 | 881 |
+| **Total** | 14 | 850 | 0 | 23 | 887 |
 
 ## Valeurs devinées (guess)
 

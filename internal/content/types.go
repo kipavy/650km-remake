@@ -95,12 +95,6 @@ type Action struct {
 // MoveRetroIDs are the retro ids of the 8 move arrows (a#d36..a#d43 of jouer.html, [J]jouer.html:603-613), by direction.
 var MoveRetroIDs = map[string]int{"no": 36, "n": 37, "ne": 38, "e": 39, "o": 40, "so": 41, "s": 42, "se": 43}
 
-// CampBuildRetroIDs are the retro ids of the camp elements the player builds from campement.html
-// (GET /jeu/fabriquer_campement.html?id=<id>), by item: the id is the one of the object in the retro
-// (joueur/pages crawl-jeu_campement.html: abri de fortune 73, hamac 405 ; crawl-jeu_objectifs.html: image objets/75 of the
-// récupérateur d'eau). guess: the condition that makes a construction appear (here: always, as long as it is not built).
-var CampBuildRetroIDs = map[string]int{"abri_de_fortune": 73, "recuperateur_d_eau": 75, "hamac": 405}
-
 // The built-in actions (dolphin trip, coma exit) are not in the data files; their guessed retro ids come from this range.
 const BuiltinRetroIDMin, BuiltinRetroIDMax = 1990, 1999
 
@@ -136,7 +130,15 @@ type Item struct {
 	// TrapUses is the number of collections of a placed trap.
 	TrapUses int    `yaml:"trap_uses,omitempty"`
 	Source   string `yaml:"source"`
+	// BuildID is the id of a camp element in GET /jeu/fabriquer_campement.html?id=<BuildID> (the construction link of
+	// campement.html); BuildIDSource is "retro" (73 abri de fortune, 75 récupérateur d'eau, 405 hamac: captures) or "guess"
+	// (>= BuildIDGuessMin). Only the camp elements that can be built have one.
+	BuildID       int    `yaml:"build_id,omitempty"`
+	BuildIDSource string `yaml:"build_id_source,omitempty"`
 }
+
+// BuildIDGuessMin is the first guessed construction id.
+const BuildIDGuessMin = 6000
 
 // ItemUse is the effect of using (consuming) one unit of an item.
 type ItemUse struct {

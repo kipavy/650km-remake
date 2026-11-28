@@ -7,6 +7,8 @@
   book_level: 0
   level: 1
   source: wiki
+  build_id: 73
+  build_id_source: retro
 - id: abri_en_bois
   name: Abri en bois
   image: Abri_en_bois.gif
@@ -16,6 +18,8 @@
   book_level: 0
   level: 2
   source: wiki
+  build_id: 6000
+  build_id_source: guess
 - id: abri_en_brique
   name: Abri en brique
   image: Abri_en_brique.gif
@@ -25,6 +29,8 @@
   book_level: 0
   level: 7
   source: wiki
+  build_id: 6001
+  build_id_source: guess
 - id: abri_en_pierre
   name: Abri en pierre
   image: Abri_en_pierre.gif
@@ -34,6 +40,8 @@
   book_level: 0
   level: 3
   source: wiki
+  build_id: 6002
+  build_id_source: guess
 - id: abri_en_tole
   name: Abri en tôle
   image: Abri_en_tôle.gif
@@ -43,6 +51,8 @@
   book_level: 0
   level: 5
   source: wiki
+  build_id: 6003
+  build_id_source: guess
 - id: abri_en_tole_renforce
   name: Abri en tôle renforcé
   image: Abri_en_tôle_renforcé.gif
@@ -52,6 +62,8 @@
   book_level: 0
   level: 6
   source: wiki
+  build_id: 6004
+  build_id_source: guess
 - id: abri_renforce_en_pierre_et_en_tole
   name: Abri renforcé en pierre et en tôle
   image: Abri_renforcé_en_pierre_et_en_tôle.gif
@@ -61,6 +73,8 @@
   book_level: 0
   level: 4
   source: wiki
+  build_id: 6005
+  build_id_source: guess
 - id: acier
   name: Acier
   image: Acier.gif
@@ -79,6 +93,8 @@
   book_level: 0
   level: 2
   source: wiki
+  build_id: 6006
+  build_id_source: guess
 - id: alambic_en_tole
   name: Alambic en tôle
   image: Alambic_en_tôle.gif
@@ -88,6 +104,8 @@
   book_level: 0
   level: 1
   source: wiki
+  build_id: 6007
+  build_id_source: guess
 - id: alcool
   name: Alcool
   image: Alcool.gif
@@ -379,6 +397,8 @@
   durability: 300
   book_level: 0
   source: wiki
+  build_id: 6008
+  build_id_source: guess
 - id: balai_a_pelouse
   name: Balai à pelouse
   image: Balai_à_pelouse.gif
@@ -456,6 +476,8 @@
   book_level: 0
   level: 1
   source: wiki
+  build_id: 6009
+  build_id_source: guess
 - id: barriere_en_bois_renforcee
   name: Barrière en bois renforcée
   image: Barrière_en_bois_renforcée.gif
@@ -465,6 +487,8 @@
   book_level: 0
   level: 2
   source: wiki
+  build_id: 6010
+  build_id_source: guess
 - id: barriere_en_tole
   name: Barrière en tôle
   image: Barrière_en_tôle.gif
@@ -474,6 +498,8 @@
   book_level: 0
   level: 3
   source: wiki
+  build_id: 6011
+  build_id_source: guess
 - id: barriere_en_tole_barbelee
   name: Barrière en tôle barbelée
   image: Barrière_en_tôle_barbelée.gif
@@ -483,6 +509,8 @@
   book_level: 0
   level: 4
   source: wiki
+  build_id: 6012
+  build_id_source: guess
 - id: barriere_en_tole_renforcee
   name: Barrière en tôle renforcée
   image: Barrière_en_tôle_renforcée.gif
@@ -492,6 +520,8 @@
   book_level: 0
   level: 5
   source: wiki
+  build_id: 6013
+  build_id_source: guess
 - id: barriere_en_tole_renforcee_barbelee
   name: Barrière en tôle renforcée barbelée
   image: Barrière_en_tôle_renforcée_barbelée.gif
@@ -501,6 +531,8 @@
   book_level: 0
   level: 6
   source: wiki
+  build_id: 6014
+  build_id_source: guess
 - id: bas_de_cuissarde_brigandin
   name: Bas de cuissarde brigandin
   image: 93244572.gif
@@ -520,6 +552,8 @@
   book_level: 0
   level: 1
   source: wiki
+  build_id: 6015
+  build_id_source: guess
 - id: bassin_de_pisciculture_a_bac
   name: Bassin de pisciculture à bac
   image: Bassin_de_pisciculture_à_bac.gif
@@ -529,6 +563,8 @@
   book_level: 0
   level: 2
   source: wiki
+  build_id: 6016
+  build_id_source: guess
 - id: baton_d_explosif_leger
   name: Bâton d'explosif léger
   image: No.png
@@ -1246,6 +1282,8 @@
   book_level: 0
   level: 1
   source: wiki
+  build_id: 6017
+  build_id_source: guess
 - id: digue_de_retenue_renforcee
   name: Digue de retenue renforcée
   image: Digue_de_retenue_renforcée.gif
@@ -1255,6 +1293,8 @@
   book_level: 0
   level: 2
   source: wiki
+  build_id: 6018
+  build_id_source: guess
 - id: douche
   name: Douche
   image: Douche.gif
@@ -1265,6 +1305,8 @@
   level: 1
   grants: prendre_une_douche
   source: wiki
+  build_id: 6019
+  build_id_source: guess
 - id: douche_en_brique
   name: Douche en brique
   image: Douche_en_brique.gif
@@ -1275,6 +1317,8 @@
   level: 7
   grants: prendre_une_douche
   source: wiki
+  build_id: 6020
+  build_id_source: guess
 - id: douche_en_pierre
   name: Douche en pierre
   image: Douche_en_pierre.gif
@@ -1285,6 +1329,8 @@
   level: 3
   grants: prendre_une_douche
   source: wiki
+  build_id: 6021
+  build_id_source: guess
 - id: douche_en_pierre_fermee
   name: Douche en pierre fermée
   image: Douche_en_pierre_fermée.gif
@@ -1295,6 +1341,8 @@
   level: 4
   grants: prendre_une_douche
   source: wiki
+  build_id: 6022
+  build_id_source: guess
 - id: douche_en_tole
   name: Douche en tôle
   image: Douche_en_tôle.gif
@@ -1305,6 +1353,8 @@
   level: 5
   grants: prendre_une_douche
   source: wiki
+  build_id: 6023
+  build_id_source: guess
 - id: douche_en_tole_renforcee
   name: Douche en tôle renforcée
   image: Douche_en_tôle_renforcée.gif
@@ -1315,6 +1365,8 @@
   level: 6
   grants: prendre_une_douche
   source: wiki
+  build_id: 6024
+  build_id_source: guess
 - id: douche_fermee
   name: Douche fermée
   image: Douche_fermée.gif
@@ -1325,6 +1377,8 @@
   level: 2
   grants: prendre_une_douche
   source: wiki
+  build_id: 6025
+  build_id_source: guess
 - id: elastique
   name: Élastique
   image: Élastique.gif
@@ -1580,6 +1634,8 @@
   durability: 2000
   book_level: 0
   source: wiki
+  build_id: 6026
+  build_id_source: guess
 - id: fosse_a_ours
   name: Fosse à ours
   image: Fosse_à_ours.gif
@@ -1591,7 +1647,7 @@
   source: wiki
 - id: fouet_en_ivoire
   name: Fouet en ivoire
-  image: 78178999.gif‎
+  image: 78178999.gif
   category: weapon
   subcategory: armes
   slot: arme
@@ -1855,6 +1911,8 @@
   book_level: 0
   level: 1
   source: wiki
+  build_id: 6027
+  build_id_source: guess
 - id: garde_manger_hermetique
   name: Garde-manger hermétique
   image: Garde-manger_hermétique.gif
@@ -1864,6 +1922,8 @@
   book_level: 0
   level: 2
   source: wiki
+  build_id: 6028
+  build_id_source: guess
 - id: glaive_de_legionaire
   name: Glaive de légionaire
   image: 26646645.gif
@@ -2112,6 +2172,8 @@
   book_level: 0
   grants: faire_une_sieste
   source: wiki
+  build_id: 405
+  build_id_source: retro
 - id: hamecon
   name: Hameçon
   image: Hameçon.gif
@@ -2205,6 +2267,8 @@
   level: 1
   grants: recolter_son_champ
   source: wiki
+  build_id: 6029
+  build_id_source: guess
 - id: jardin_botanique
   name: Jardin botanique
   image: Jardin_botanique.gif
@@ -2215,6 +2279,8 @@
   level: 2
   grants: recolter_son_champ
   source: wiki
+  build_id: 6030
+  build_id_source: guess
 - id: javelot
   name: Javelot
   image: Javelot.gif
@@ -2992,6 +3058,8 @@
   durability: 0
   book_level: 0
   source: wiki
+  build_id: 6031
+  build_id_source: guess
 - id: monument_de_karaho
   name: Monument de Karaho
   image: Statue_de_l'ancien_de_Karaho.gif
@@ -3008,6 +3076,8 @@
   durability: 0
   book_level: 0
   source: wiki
+  build_id: 6032
+  build_id_source: guess
 - id: monument_de_mokona
   name: Monument de Mokona
   image: Statue_de_l'ancien_de_Mokona.gif
@@ -3016,6 +3086,8 @@
   durability: 0
   book_level: 0
   source: wiki
+  build_id: 6033
+  build_id_source: guess
 - id: monument_de_shaolan
   name: Monument de Shaolan
   image: Statue_de_l'ancien_de_Shaolan.gif
@@ -3024,6 +3096,8 @@
   durability: 0
   book_level: 0
   source: wiki
+  build_id: 6034
+  build_id_source: guess
 - id: morceau_de_carte_1
   name: Morceau de carte 1
   image: media/7/data/objets/280/2816365.gif
@@ -3231,6 +3305,8 @@
   book_level: 0
   level: 5
   source: wiki
+  build_id: 6035
+  build_id_source: guess
 - id: mur_blinde_renforce
   name: Mur blindé renforcé
   image: Mur_blindé_renforcé.gif
@@ -3240,6 +3316,8 @@
   book_level: 0
   level: 6
   source: wiki
+  build_id: 6036
+  build_id_source: guess
 - id: mur_de_tole
   name: Mur de tôle
   image: Mur_de_tôle.gif
@@ -3249,6 +3327,8 @@
   book_level: 0
   level: 3
   source: wiki
+  build_id: 6037
+  build_id_source: guess
 - id: mur_de_tole_renforce
   name: Mur de tôle renforcé
   image: Mur_de_tôle_renforcé.gif
@@ -3258,6 +3338,8 @@
   book_level: 0
   level: 4
   source: wiki
+  build_id: 6038
+  build_id_source: guess
 - id: mur_en_brique
   name: Mur en brique
   image: Mur_en_brique.gif
@@ -3267,6 +3349,8 @@
   book_level: 0
   level: 7
   source: wiki
+  build_id: 6039
+  build_id_source: guess
 - id: muret_de_pierre
   name: Muret de pierre
   image: Muret_de_pierre.gif
@@ -3276,6 +3360,8 @@
   book_level: 0
   level: 1
   source: wiki
+  build_id: 6040
+  build_id_source: guess
 - id: muret_de_pierre_renforce
   name: Muret de pierre renforcé
   image: Muret_de_pierre_renforcé.gif
@@ -3285,6 +3371,8 @@
   book_level: 0
   level: 2
   source: wiki
+  build_id: 6041
+  build_id_source: guess
 - id: oeuf_de_bebe_dino
   name: Oeuf de bébé dino
   image: Oeuf_de_bébé_dino.gif
@@ -3499,6 +3587,8 @@
   book_level: 0
   level: 7
   source: wiki
+  build_id: 6042
+  build_id_source: guess
 - id: parapet_en_pierre
   name: Parapet en pierre
   image: Parapet_en_pierre.gif
@@ -3508,6 +3598,8 @@
   book_level: 0
   level: 3
   source: wiki
+  build_id: 6043
+  build_id_source: guess
 - id: parapet_en_tole
   name: Parapet en tôle
   image: Parapet_en_tôle.gif
@@ -3517,6 +3609,8 @@
   book_level: 0
   level: 4
   source: wiki
+  build_id: 6044
+  build_id_source: guess
 - id: parapet_en_tole_blinde
   name: Parapet en tôle blindé
   image: Parapet_en_tôle_blindé.gif
@@ -3526,6 +3620,8 @@
   book_level: 0
   level: 6
   source: wiki
+  build_id: 6045
+  build_id_source: guess
 - id: parapet_en_tole_renforce
   name: Parapet en tôle renforcé
   image: Parapet_en_tôle_renforcé.gif
@@ -3535,6 +3631,8 @@
   book_level: 0
   level: 5
   source: wiki
+  build_id: 6046
+  build_id_source: guess
 - id: peau_argentee
   name: Peau argentée
   image: Peau_argentée.gif
@@ -3830,6 +3928,8 @@
   level: 3
   grants: recolter_son_champ
   source: wiki
+  build_id: 6047
+  build_id_source: guess
 - id: poudre_noire
   name: Poudre noire
   image: Poudre_noire.gif
@@ -3847,6 +3947,8 @@
   durability: 1440
   book_level: 0
   source: wiki
+  build_id: 6048
+  build_id_source: guess
 - id: protection_en_bois
   name: Protection en bois
   image: Protection_en_bois.gif
@@ -3866,6 +3968,8 @@
   book_level: 0
   level: 1
   source: wiki
+  build_id: 6049
+  build_id_source: guess
 - id: protege_feu_renforce
   name: Protège feu renforcé
   image: Protège_feu_renforcé.gif
@@ -3875,6 +3979,8 @@
   book_level: 0
   level: 2
   source: wiki
+  build_id: 6050
+  build_id_source: guess
 - id: rame_du_maitre_des_marees
   name: Rame Du Maître Des Marées
   image: La_rame_Du_Maître_Des_Marées.gif
@@ -3936,6 +4042,8 @@
   level: 1
   grants: boire_de_l_eau
   source: wiki
+  build_id: 75
+  build_id_source: retro
 - id: recuperateur_d_eau_en_brique
   name: Récupérateur d'eau en brique
   image: Récupérateur_d'eau_en_brique.gif
@@ -3946,6 +4054,8 @@
   level: 7
   grants: boire_de_l_eau
   source: wiki
+  build_id: 6051
+  build_id_source: guess
 - id: recuperateur_d_eau_filtree
   name: Récupérateur d'eau filtrée
   image: Récupérateur_d'eau_filtrée.gif
@@ -3956,6 +4066,8 @@
   level: 3
   grants: boire_de_l_eau
   source: wiki
+  build_id: 6052
+  build_id_source: guess
 - id: recuperateur_d_eau_filtree_pure
   name: Récupérateur d'eau filtrée pure
   image: Récupérateur_d'eau_filtrée_pure.gif
@@ -3966,6 +4078,8 @@
   level: 4
   grants: boire_de_l_eau
   source: wiki
+  build_id: 6053
+  build_id_source: guess
 - id: recuperateur_d_eau_limpide
   name: Récupérateur d'eau limpide
   image: Récupérateur_d'eau_limpide.gif
@@ -3976,6 +4090,8 @@
   level: 5
   grants: boire_de_l_eau
   source: wiki
+  build_id: 6054
+  build_id_source: guess
 - id: recuperateur_d_eau_limpide_filtree
   name: Récupérateur d'eau limpide filtrée
   image: Récupérateur_d'eau_limpide_filtrée.gif
@@ -3986,6 +4102,8 @@
   level: 6
   grants: boire_de_l_eau
   source: wiki
+  build_id: 6055
+  build_id_source: guess
 - id: recuperateur_d_eau_propre
   name: Récupérateur d'eau propre
   image: Récupérateur_d'eau_propre.gif
@@ -3996,6 +4114,8 @@
   level: 2
   grants: boire_de_l_eau
   source: wiki
+  build_id: 6056
+  build_id_source: guess
 - id: sabre_de_rackham
   name: Sabre de Rackham
   image: Sabre_de_Rackham.gif
@@ -4227,6 +4347,8 @@
   book_level: 0
   level: 2
   source: wiki
+  build_id: 6057
+  build_id_source: guess
 - id: toit_de_bois_renforce
   name: Toit de bois renforcé
   image: Toit_de_bois_renforcé.gif
@@ -4236,6 +4358,8 @@
   book_level: 0
   level: 3
   source: wiki
+  build_id: 6058
+  build_id_source: guess
 - id: toit_de_feuilles
   name: Toit de feuilles
   image: Toit_de_feuilles.gif
@@ -4245,6 +4369,8 @@
   book_level: 0
   level: 1
   source: wiki
+  build_id: 6059
+  build_id_source: guess
 - id: toit_en_tole
   name: Toit en tôle
   image: Toit_en_tôle.gif
@@ -4254,6 +4380,8 @@
   book_level: 0
   level: 4
   source: wiki
+  build_id: 6060
+  build_id_source: guess
 - id: toit_en_tole_blinde
   name: Toit en tôle blindé
   image: Toit_en_tôle_blindé.gif
@@ -4263,6 +4391,8 @@
   book_level: 0
   level: 6
   source: wiki
+  build_id: 6061
+  build_id_source: guess
 - id: toit_en_tole_renforce
   name: Toit en tôle renforcé
   image: Toit_en_tôle_renforcé.gif
@@ -4272,6 +4402,8 @@
   book_level: 0
   level: 5
   source: wiki
+  build_id: 6062
+  build_id_source: guess
 - id: toit_en_tuile
   name: Toit en tuile
   image: Toit_en_tuile.gif
@@ -4281,6 +4413,8 @@
   book_level: 0
   level: 7
   source: wiki
+  build_id: 6063
+  build_id_source: guess
 - id: tricorne_de_pirate
   name: Tricorne de pirate
   image: 23263521.gif

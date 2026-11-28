@@ -152,7 +152,7 @@ Scabieuse succise, Silex, Tissu. 78 icônes d'objets restent non archivées (jou
 - `hamac` : catégorie `camp`, sans recette (« Vient avec le Campement une fois construit ») :
   ~~l'action `camp_install` en donne un à l'installation du campement~~ : **changé (plan 3b, tâche 5)** : comme le rétro
   (`crawl-jeu_campement.html`, id 405), il se construit gratuitement depuis `campement.html` (`game.Build`,
-  `content.CampBuildRetroIDs`) ; ni l'installation ni `Repair` ne le donnent plus, un joueur qui l'a déjà le garde.
+  `build_id` des éléments, table `campBuildIDs` de l'extracteur : 73, 75 et 405 `retro`, les autres `guess` à partir de 6000 ; une construction s'affiche si le livre est possédé et qu'aucun élément équivalent de niveau égal ou supérieur n'est possédé, `guess`) ; ni l'installation ni `Repair` ne le donnent plus, un joueur qui l'a déjà le garde.
   Les éléments de catégorie `camp` ne sont plus fabricables par `fabrication.html` (le rétro n'a pas cette catégorie).
 - `barque` : catégorie `tool`, Livre de pêche 4, 350 bois, 200 tissu, 5 toiles imperméables.
 - Livres : nom = section au singulier + numéro (« Livres d'armes », ligne 1 → `livre_d_armes_1`).
@@ -355,5 +355,4 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
   montrent 43 % à 12:27 comme à 13:01 (pas de palier à 13:00) et un seul palier entre 13:43 et 14:19 (2 h aux heures paires non exclu).
   L'alignement « depuis le réveil » n'est pas implémenté ; ramassage 5 %, déplacement 2 %.
 - **Vérifié, inchangé** : fruits et légumes `spoil_per_day: 5` (déjà conforme au rétro) ; sieste du hamac : une fois par jour, +100 %
-  d'énergie et +20 % de santé (déjà conforme). Le hamac est encore donné à l'installation du campement (gratuit, équivalent au rétro
-  qui le fait construire gratuitement au niveau 1) : la construction elle-même relève de la fabrication (tâche 7).
+  d'énergie et +20 % de santé (déjà conforme). Le hamac se construit gratuitement depuis `campement.html` (comme le rétro), il n'est plus donné à l'installation.

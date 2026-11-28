@@ -271,6 +271,29 @@ func (c *Content) Validate() error {
 		}
 	}
 
+	usedBuild := map[int]string{}
+	hasRecipe := map[string]bool{}
+	for _, r := range c.Recipes {
+		hasRecipe[r.Item] = true
+	}
+	for _, id := range sortedKeys(c.Items) {
+		i := c.Items[id]
+		buildable := i.Category == "camp" && (hasRecipe[id] || id == "hamac")
+		switch {
+		case !buildable && (i.BuildID != 0 || i.BuildIDSource != ""):
+			v.add("items.yaml", id, "build_id on an item that cannot be built from the camp page")
+		case !buildable:
+		case i.BuildID <= 0:
+			v.add("items.yaml", id, "camp element without a positive build_id, got %d", i.BuildID)
+		case usedBuild[i.BuildID] != "":
+			v.add("items.yaml", id, "build_id %d already used by %s", i.BuildID, usedBuild[i.BuildID])
+		case i.BuildIDSource != "retro" && !(i.BuildIDSource == "guess" && i.BuildID >= BuildIDGuessMin):
+			v.add("items.yaml", id, "invalid build_id_source %q (want retro, or guess with an id >= %d)", i.BuildIDSource, BuildIDGuessMin)
+		default:
+			usedBuild[i.BuildID] = id
+		}
+	}
+
 	usedRecipe := map[int]string{}
 	for _, r := range c.Recipes {
 		v.source("recipes.yaml", r.Item, r.Source)

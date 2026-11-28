@@ -194,7 +194,8 @@ func equip(s *State, c *content.Content, item string) error {
 }
 
 // Build advances the clocks and builds one camp element (an item of category camp with a recipe) from the camp page.
-// The retro takes no energy for it (campement.html, « Vous avez fabriqué 1 hamac »). A refusal leaves s untouched.
+// The retro takes no energy for it (campement.html, « Vous avez fabriqué 1 hamac »), nor does the construction of the other
+// elements (guess). A refusal leaves s untouched.
 func Build(s *State, c *content.Content, cfg config.Config, item string, now time.Time) (Result, error) {
 	w := clone(*s)
 	Advance(&w, c, cfg, now)
@@ -207,6 +208,54 @@ func Build(s *State, c *content.Content, cfg config.Config, item string, now tim
 	return res, nil
 }
 
+// buildable reports whether item is a camp element the player may be offered on campement.html: it has a recipe
+// (a recipe, or the free hamac), the player owns its book (if any), does not own it yet and owns no equivalent element of
+// the same or a higher level (guess: the same camp action granted, as a douche fermée makes the douche useless). The
+// ingredients and the camp are not looked at: the page shows what is missing.
+func buildable(s *State, c *content.Content, item string) bool {
+	it, ok := c.Items[item]
+	if !ok || it.Category != "camp" || s.Inventory[item] > 0 {
+		return false
+	}
+	if rec, found := recipeOf(c, item); found {
+		if !owns(s, rec.Book) {
+			return false
+		}
+	} else if item != NapItem {
+		return false
+	}
+	if it.Grants != "" {
+		for id, n := range s.Inventory {
+			if o := c.Items[id]; n > 0 && o.Grants == it.Grants && o.Level >= it.Level {
+				return false
+			}
+		}
+	}
+	return true
+}
+
+// Buildable lists the camp elements to offer on campement.html (see buildable), by construction id.
+func Buildable(s *State, c *content.Content) []string {
+	var out []string
+	for id := range c.Items {
+		if buildable(s, c, id) {
+			out = append(out, id)
+		}
+	}
+	sort.Slice(out, func(i, j int) bool { return c.Items[out[i]].BuildID < c.Items[out[j]].BuildID })
+	return out
+}
+
+// BuildItem returns the camp element of a construction id.
+func BuildItem(c *content.Content, id int) (string, bool) {
+	for item, it := range c.Items {
+		if it.Category == "camp" && it.BuildID > 0 && it.BuildID == id {
+			return item, true
+		}
+	}
+	return "", false
+}
+
 func build(s *State, c *content.Content, item string, res *Result) error {
 	if s.InComa {
 		return refuse("Vous êtes dans le coma.")
@@ -217,14 +266,7 @@ func build(s *State, c *content.Content, item string, res *Result) error {
 	if c.Items[item].Category != "camp" {
 		return refuse("Cette construction n'existe pas.")
 	}
-	var rec content.Recipe
-	found := false
-	for _, r := range c.Recipes {
-		if r.Item == item {
-			rec, found = r, true
-			break
-		}
-	}
+	rec, found := recipeOf(c, item)
 	if !found && item != NapItem { // the hamac is free (retro campement.html: no cost listed); the wiki has no recipe for it
 		return refuse("Cette construction n'existe pas.")
 	}
@@ -233,6 +275,9 @@ func build(s *State, c *content.Content, item string, res *Result) error {
 	}
 	if !owns(s, rec.Book) {
 		return refuse("Il vous manque le livre nécessaire.")
+	}
+	if !buildable(s, c, item) {
+		return refuse("Vous possédez déjà un équipement équivalent ou meilleur.")
 	}
 	for id, q := range rec.Needs {
 		if s.Inventory[id] < q {

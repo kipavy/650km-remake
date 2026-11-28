@@ -345,6 +345,14 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 			}
 			it.RetroID, it.RetroIDSource = r.ID, r.Source
 		}
+		if it.Category == "camp" {
+			_, hasRecipe := recipes[id]
+			if b, ok := campBuildIDs[id]; ok {
+				it.BuildID, it.BuildIDSource = b.ID, b.Source
+			} else if hasRecipe || id == hammockID {
+				return nil, nil, fmt.Errorf("extract: camp element %q has no construction id: add it to campBuildIDs in internal/extract/camp_ids.go (a guess >= %d not used yet)", id, content.BuildIDGuessMin)
+			}
+		}
 		outItems = append(outItems, it)
 	}
 	outRecipes := make([]content.Recipe, 0, len(recipes))
@@ -354,7 +362,7 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 		case isQuest:
 			rec.RetroID, rec.RetroIDSource = q.ID, "retro"
 		case items[id].Category == "camp":
-			// built from campement.html (content.CampBuildRetroIDs), no fabricable id
+			// built from campement.html (campBuildIDs, on the item), no fabricable id
 		default:
 			n, ok := recipeRetroIDs[id]
 			if !ok {

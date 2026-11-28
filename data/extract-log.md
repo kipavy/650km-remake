@@ -189,7 +189,6 @@
 
 ## Images manquantes
 
-- objet fouet_en_ivoire : "78178999.gif\u200e" absent des images archivées
 - objet petit_moulin_a_eau_rudimentaire : "" absent des images archivées
 
 ## Livres
