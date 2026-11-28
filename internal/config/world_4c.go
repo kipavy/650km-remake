@@ -84,12 +84,11 @@ type AncientsConfig struct {
 	Prayer           int     // points spent by a prayer for an idol (forum:46409, wiki)
 	OfferingShare    float64 // offering = this share of the objectives of the current level (guess)
 	BonusPerPoint    float64 // gather or combat bonus per point of an Ancient aptitude (guess, like Scout)
-	JournalLevel     int     // the Journal halves the objectives from this level on (wiki)
 }
 
 func DefaultAncients() AncientsConfig {
 	return AncientsConfig{Offering: 2, OfferingMonument: 5, Ally: 1, Enemy: 2, MonumentNeeds: 40, Prayer: 25,
-		OfferingShare: 0.5, BonusPerPoint: 0.02, JournalLevel: 11}
+		OfferingShare: 0.5, BonusPerPoint: 0.02}
 }
 
 type rawAncients struct {
@@ -101,7 +100,6 @@ type rawAncients struct {
 	Prayer           *int     `yaml:"prayer"`
 	OfferingShare    *float64 `yaml:"offering_share"`
 	BonusPerPoint    *float64 `yaml:"bonus_per_point"`
-	JournalLevel     *int     `yaml:"journal_level"`
 }
 
 func applyAncients(dst *AncientsConfig, r rawAncients, bad func(format string, args ...any)) {
@@ -113,11 +111,10 @@ func applyAncients(dst *AncientsConfig, r rawAncients, bad func(format string, a
 	set(&dst.Prayer, r.Prayer)
 	set(&dst.OfferingShare, r.OfferingShare)
 	set(&dst.BonusPerPoint, r.BonusPerPoint)
-	set(&dst.JournalLevel, r.JournalLevel)
 	if dst.Offering < 0 || dst.OfferingMonument < 0 || dst.Ally < 0 || dst.Enemy < 0 || dst.MonumentNeeds < 0 || dst.Prayer < 1 {
 		bad("ancients: points must be >= 0 (prayer >= 1)")
 	}
-	if dst.OfferingShare <= 0 || dst.BonusPerPoint < 0 || dst.JournalLevel < 1 {
-		bad("ancients: offering_share > 0, bonus_per_point >= 0 and journal_level >= 1")
+	if dst.OfferingShare <= 0 || dst.BonusPerPoint < 0 {
+		bad("ancients: offering_share > 0 and bonus_per_point >= 0")
 	}
 }

@@ -1,0 +1,355 @@
+ancients:
+  - id: shaolan
+    name: Shaolan
+    island: shaolan
+    speciality: Forêt
+    aptitude: symbiose
+    idol: idole_de_shaolan
+    monument: monument_de_shaolan
+    image: Statue_de_l'ancien_de_Shaolan.gif
+    allies:
+      - mokona
+      - karaho
+    enemies:
+      - inaho
+      - melanah
+    relations_source: retro
+    gather:
+      - bois
+      - feuille
+      - pierre
+    offering:
+      - bois
+      - feuille
+      - fruits_et_legumes
+    offering_source: guess
+    help:
+      id: proposer_son_aide_shaolan
+      name: Proposer son aide
+      retro_id: 5100
+      retro_id_source: guess
+      image: Statue_de_l'ancien_de_Shaolan.gif
+      kind: ancien_aide
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    offer:
+      id: faire_une_offrande_shaolan
+      name: Faire une offrande
+      retro_id: 5110
+      retro_id_source: guess
+      image: Donner_les_offrandes.gif
+      kind: ancien_offrande
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    prayer:
+      id: faire_une_priere_shaolan
+      name: Faire une prière à l'Ancien de Shaolan
+      retro_id: 5120
+      retro_id_source: guess
+      image: Idole_de_Shaolan.gif
+      kind: ancien_priere
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: true
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    source: wiki
+  - id: karaho
+    name: Karaho
+    island: karaho
+    speciality: Médecine
+    aptitude: main_guerisseuse
+    idol: idole_de_karaho
+    monument: monument_de_karaho
+    image: Statue_de_l'ancien_de_Karaho.gif
+    allies:
+      - inaho
+      - shaolan
+    enemies:
+      - mokona
+      - melanah
+    relations_source: retro
+    gather:
+      - coquillage
+    offering:
+      - coquillage
+    offering_source: guess
+    help:
+      id: proposer_son_aide_karaho
+      name: Proposer son aide
+      retro_id: 5101
+      retro_id_source: guess
+      image: Statue_de_l'ancien_de_Karaho.gif
+      kind: ancien_aide
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    offer:
+      id: faire_une_offrande_karaho
+      name: Faire une offrande
+      retro_id: 5111
+      retro_id_source: guess
+      image: Donner_les_offrandes.gif
+      kind: ancien_offrande
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    prayer:
+      id: faire_une_priere_karaho
+      name: Faire une prière à l'Ancien de Karaho
+      retro_id: 5121
+      retro_id_source: guess
+      image: Idole_de_Karaho.gif
+      kind: ancien_priere
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: true
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    source: wiki
+  - id: inaho
+    name: Inaho
+    island: inaho
+    speciality: Architecture
+    aptitude: genie_logistique
+    idol: idole_d_inaho
+    monument: monument_d_inaho
+    image: Statue_de_l'ancien_d'Inaho.gif
+    allies:
+      - karaho
+      - melanah
+    enemies:
+      - mokona
+      - shaolan
+    relations_source: retro
+    gather: []
+    offering:
+      - tole
+    offering_source: guess
+    help:
+      id: proposer_son_aide_inaho
+      name: Proposer son aide
+      retro_id: 5102
+      retro_id_source: guess
+      image: Statue_de_l'ancien_d'Inaho.gif
+      kind: ancien_aide
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    offer:
+      id: faire_une_offrande_inaho
+      name: Faire une offrande
+      retro_id: 5112
+      retro_id_source: guess
+      image: Donner_les_offrandes.gif
+      kind: ancien_offrande
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    prayer:
+      id: faire_une_priere_inaho
+      name: Faire une prière à l'Ancien d'Inaho
+      retro_id: 5122
+      retro_id_source: guess
+      image: Idole_d'Inaho.gif
+      kind: ancien_priere
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: true
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    source: wiki
+  - id: melanah
+    name: Melanah
+    island: melanah
+    speciality: Prospection
+    aptitude: colonisation
+    idol: idole_de_melanah
+    monument: monument_de_melanah
+    image: Statue_de_l'ancien_de_Melanah.gif
+    allies:
+      - mokona
+      - inaho
+    enemies:
+      - karaho
+      - shaolan
+    relations_source: retro
+    gather:
+      - silex
+      - pierre
+      - fruits_et_legumes
+      - os
+    offering:
+      - pierre
+      - silex
+    offering_source: guess
+    help:
+      id: proposer_son_aide_melanah
+      name: Proposer son aide
+      retro_id: 5103
+      retro_id_source: guess
+      image: Statue_de_l'ancien_de_Melanah.gif
+      kind: ancien_aide
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    offer:
+      id: faire_une_offrande_melanah
+      name: Faire une offrande
+      retro_id: 5113
+      retro_id_source: guess
+      image: Donner_les_offrandes.gif
+      kind: ancien_offrande
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    prayer:
+      id: faire_une_priere_melanah
+      name: Faire une prière à l'Ancien de Melanah
+      retro_id: 5123
+      retro_id_source: guess
+      image: Idole_de_Melanah.gif
+      kind: ancien_priere
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: true
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    source: wiki
+  - id: mokona
+    name: Mokona
+    island: mokona
+    speciality: Chasse
+    aptitude: instinct_predateur
+    idol: idole_de_mokona
+    monument: monument_de_mokona
+    image: Statue_de_l'ancien_de_Mokona.gif
+    allies:
+      - shaolan
+      - melanah
+    enemies:
+      - karaho
+      - inaho
+    relations_source: retro
+    gather:
+      - poisson
+    combat: true
+    offering:
+      - viande
+      - poisson
+    offering_source: guess
+    help:
+      id: proposer_son_aide_mokona
+      name: Proposer son aide
+      retro_id: 5104
+      retro_id_source: guess
+      image: Statue_de_l'ancien_de_Mokona.gif
+      kind: ancien_aide
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    offer:
+      id: faire_une_offrande_mokona
+      name: Faire une offrande
+      retro_id: 5114
+      retro_id_source: guess
+      image: Donner_les_offrandes.gif
+      kind: ancien_offrande
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    prayer:
+      id: faire_une_priere_mokona
+      name: Faire une prière à l'Ancien de Mokona
+      retro_id: 5124
+      retro_id_source: guess
+      image: Idole_de_Mokona.gif
+      kind: ancien_priere
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: true
+      vital: ""
+      min: 0
+      max: 0
+      source: wiki
+    source: wiki

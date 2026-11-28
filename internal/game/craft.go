@@ -200,6 +200,9 @@ func Build(s *State, c *content.Content, cfg config.Config, item string, now tim
 	w := clone(*s)
 	Advance(&w, c, cfg, now)
 	res := Result{}
+	if err := monumentCheck(&w, c, cfg, item); err != nil { // monuments of the Ancients (4c)
+		return Result{}, err
+	}
 	if err := build(&w, c, item, &res); err != nil {
 		return Result{}, err
 	}

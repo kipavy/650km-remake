@@ -125,6 +125,5 @@ ancients:
   prayer: 25               # forum:46409: points spent by a prayer (one idol)
   offering_share: 0.5      # guess: an offering asks this share of the resource objectives of the current level
   bonus_per_point: 0.02    # guess: bonus of an Ancient aptitude per point (like Scout)
-  journal_level: 11        # wiki: the Journal des Anciens halves the objectives from this level on
 
 secure_cookies: false      # true behind a TLS reverse proxy: session and flash cookies get Secure

@@ -424,3 +424,26 @@ _(Section réservée au plan 4b.)_
 - **Modérateurs** (B2, B7, E5, F8, G5, pseudos de l'équipe de 2008, `wiki`) : une boule de neige par modérateur (`guess`), le bonnet
   de Nowel après les cinq, une seule fois. L'avancement est rangé dans `State.Quests["nowel_moderateurs"]` en attendant les quêtes
   en données du plan 4b (Task 11).
+
+### Réveil des Anciens (`ancients.yaml`, généré)
+
+- **Journal des Anciens** : à partir du niveau 11, les objectifs de ressources, de PA et de chasse sont divisés par 2, arrondis au
+  supérieur (`wiki`), pour un joueur qui possède le Journal. La réduction est appliquée à la lecture, jamais stockée : une seule fois.
+- **Statues** : « Proposer son aide » sur la statue de chaque île (Journal requis, `wiki`) tire une offrande ; une seule en cours
+  (`wiki`), un autre Ancien refuse tant qu'elle n'est pas faite. **Contenu de l'offrande `guess`** : les ressources du monument de
+  l'Ancien (coquillages pour Karaho, sans recette de monument), chacune à `ancients.offering_share` (0,5) de l'objectif de cette
+  ressource au niveau courant, ou 20 par niveau si le niveau n'en demande pas.
+- **Points** : +2 à l'Ancien (+5 avec son monument), +1 à ses alliés, −2 à ses ennemis, jamais négatifs (`wiki`). Alliés et ennemis
+  lus sur `Cercle_des_Devotions.gif` (image du jeu, `retro`) : les voisins sur l'anneau sont alliés, les pointes de l'étoile ennemies
+  (Shaolan : Mokona, Karaho ; Mokona : Shaolan, Melanah ; Inaho : Karaho, Melanah ; Karaho : Inaho, Shaolan ; Melanah : Mokona,
+  Inaho). L'image dit Mokona « médecin » et Karaho « chasseur », le wiki l'inverse : le wiki (aptitudes, idoles) est gardé.
+- **Monuments** : leur construction exige 40 points chez l'Ancien (`forum:46409`). Ils ne sont plus tirés comme objectifs de niveau
+  générés (`guess`, pour ne pas bloquer un niveau sur des offrandes). « Faire une prière » au campement avec le monument : −25 points,
+  une idole (`wiki`), qui donne +1 à l'aptitude de l'Ancien.
+- **Aptitudes des Anciens** (`guess` pour les chiffres) : +0,02 par point sur le ramassage des ressources nommées par le wiki
+  (Symbiose : bois, feuille, pierre ; Colonisation : silex, pierre, fruits et légumes, os ; Main guérisseuse : coquillages ; Instinct
+  prédateur : poisson) ; Instinct prédateur : +1 d'attaque et +1 de chasse par point. **Non modélisés** : Génie logistique
+  (solidité, conservation), et pour Main guérisseuse les maladies, la sieste et les survivants ; Symbiose : feu et maîtrises.
+- **Page `devotions.html`** et lien « Dévotions » dans `#main-menu-div` : balisage `guess` d'après les règles « DEVOTION » de
+  `style.css` (`#imageAncien`, `#cadre<Ancien>`, `#dev<Ancien>`, `#detailBas`), aucune capture de la page.
+- `retro_id` des actions des Anciens : 5100-5124 (`guess`, plage 4c).

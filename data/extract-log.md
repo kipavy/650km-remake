@@ -378,6 +378,11 @@
 - sabre_pirate décrit aussi dans Vêtements ; fiche de Armes gardée
 - tube_en_acier : livres divergents (Coût de fabrication livre_de_metallurgie_4, fiche objet livre_de_metallurgie_2, Livres.wiki livre_de_metallurgie_2) ; livre_de_metallurgie_2 retenu (majorité)
 
+## Réveil des Anciens (plan 4c)
+
+- alliés et ennemis lus sur Cercle_des_Devotions.gif (retro) ; l'image donne « médecin » à Mokona et « chasseur » à Karaho, le wiki l'inverse : le wiki (aptitudes, idoles) est gardé
+- contenu des offrandes guess (ressources du monument de l'Ancien) ; bonus chiffrés des aptitudes dans config.yaml (ancients.bonus_per_point)
+
 ## Valeurs devinées
 
 - abces : gravité 1 (guess, recherche §4)

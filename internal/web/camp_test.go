@@ -294,6 +294,10 @@ func TestEveryCampRecipeReachableFromCampement(t *testing.T) {
 				s.Inventory[id] = 1000
 			}
 		}
+		s.Devotion = map[string]int{} // the monuments of the Ancients need 40 devotion points (4c)
+		for _, a := range data.Ancients.List {
+			s.Devotion[a.ID] = 40
+		}
 	}
 	n := 0
 	for _, r := range data.Recipes {
