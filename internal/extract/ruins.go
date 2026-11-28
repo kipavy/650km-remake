@@ -6,6 +6,7 @@ import (
 	"bufio"
 	"embed"
 	"fmt"
+	"reflect"
 	"regexp"
 	"sort"
 	"strconv"
@@ -87,6 +88,21 @@ func extractRuins(dir string, b *Bundle, log *Log) error {
 	out, err := ruinCatalogue(rooms, log)
 	if err != nil {
 		return err
+	}
+	if have := archivedImages(dir); have != nil {
+		for _, room := range out["rooms"].([]content.RuinRoom) {
+			for i, a := range room.Actions {
+				if a.Image == "" {
+					continue
+				}
+				img, ok := resolveImage(have, stripFormat(strings.ReplaceAll(a.Image, `\'`, "'")), a.Name)
+				if !ok {
+					log.Add("Ruines : icônes absentes", "%s / %s : %s", room.Name, a.Name, a.Image)
+					img = ""
+				}
+				room.Actions[i].Image = img
+			}
+		}
 	}
 	b.Files["ruins/salles.yaml"] = out
 	return nil
@@ -401,6 +417,31 @@ type ruinResolver struct {
 	etNames  []string // lower-case names containing « et »
 }
 
+// worldFileItems finds the []content.Item of a world file: a struct field named Items or a map key "items".
+func worldFileItems(v any) []content.Item {
+	rv := reflect.ValueOf(v)
+	for rv.Kind() == reflect.Pointer || rv.Kind() == reflect.Interface {
+		if rv.IsNil() {
+			return nil
+		}
+		rv = rv.Elem()
+	}
+	var f reflect.Value
+	switch rv.Kind() {
+	case reflect.Struct:
+		f = rv.FieldByName("Items")
+	case reflect.Map:
+		if rv.Type().Key().Kind() == reflect.String {
+			f = rv.MapIndex(reflect.ValueOf("items"))
+		}
+	}
+	if !f.IsValid() {
+		return nil
+	}
+	items, _ := f.Interface().([]content.Item)
+	return items
+}
+
 func namesOf[T content.Item | content.Resource](list []T) []string {
 	var out []string
 	for _, x := range list {
@@ -423,6 +464,16 @@ func newRuinResolver(b *Bundle) *ruinResolver {
 	for _, rs := range b.Resources {
 		r.things[nameKey(rs.Name)] = rs.ID
 		r.things[nameKey(rs.ID)] = rs.ID
+	}
+	// The items declared by the world files of the other sub-plans (4a: pierre d'affûtage, kit de couture... under
+	// an "items" key), which run before this step: referenced, never redefined.
+	for _, name := range sortedKeys(b.Files) {
+		for _, it := range worldFileItems(b.Files[name]) {
+			if _, dup := r.things[nameKey(it.Name)]; !dup {
+				r.things[nameKey(it.Name)] = it.ID
+				r.things[nameKey(it.ID)] = it.ID
+			}
+		}
 	}
 	for _, n := range append(namesOf(b.Items), namesOf(b.Resources)...) {
 		if n = strings.ToLower(n); strings.Contains(n, " et ") {

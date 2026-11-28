@@ -398,6 +398,7 @@ _(Section réservée au plan 4a.)_
 - **À l'intérieur** : déplacements et actions gratuits (`wiki`), sauf l'armoire aux lions (`ruins.lions_energy` = 15, `wiki`). Les flèches NO/N/NE (ids 36 à 38) valent gauche/centre/droite (`guess`). « Sortir des ruines » (`retro_id` 3999, `guess`) à tout moment.
 - **Tirage des salles** (`guess`) : pour chaque case de catégorie, une salle de la catégorie (et de l'île) tirée avec la graine `(île, session, case)` : le même tirage pour tous les joueurs pendant la session.
 - **Une action de salle par case et par partie** (`guess`, anti-farm : les actions sont gratuites). Les issues sont tirées au hasard, uniformément (`guess`).
+- **Interface** (Task 6) : en ruine, `jouer.html` remplace `#deplacement-fleche` par `#deplacement-fleche-ruine` (CSS et sprite gris du rétro, capturés) avec les seules flèches des sorties ouvertes sur a#d36/d37/d38 (`guess`), `#manger` par `#manger-ruine` (`nourrir.css`), et masque la mini-carte (« pas de cartes », `wiki`). La bannière est `BG_Ruine.jpg` (terrain `ruine`, `wiki`). Entrer ou sortir recharge la page (réponse AJAX `1`/`true`), le message passe par le flash (`guess`).
 - **Sortie forcée** : fermeture des ruines, nouvelle session ou coma → le joueur est remis sur la case `ruine` de son île (sa position n'en a jamais bougé), une seule fois, avec une ligne au journal ; le réveil du coma suit la règle habituelle.
 
 ---

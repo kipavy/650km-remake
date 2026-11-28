@@ -95,7 +95,7 @@ func TestRuinPathsMatchWiki(t *testing.T) {
 var obsoleteRuinPaths = map[string]bool{"inaho GCDCCDCGCGCGDCCCCD(élu)": true}
 
 // TestRoomsExtracted: the rooms of Salles des ruines.wiki, with their issues. The pierre d'affûtage of the heap of
-// stones is not an item of ours (Artefacts d'amélioration are not extracted): it is dropped and logged.
+// stones is an item of plan 4a (events.yaml): referenced once 4a is there, dropped and logged before.
 func TestRoomsExtracted(t *testing.T) {
 	b, log, err := Extract(wikiDir)
 	if err != nil {
@@ -113,10 +113,13 @@ func TestRoomsExtracted(t *testing.T) {
 		t.Fatalf("tas de pierres: %+v", tas)
 	}
 	var got []string
+	affutage := false
 	for _, o := range tas.Actions[0].Outcomes {
 		switch {
 		case o.Give["pierre"] > 0:
 			got = append(got, "p"+strconv.Itoa(o.Give["pierre"]))
+		case o.Give["pierre_d_affutage"] == 1:
+			affutage = true
 		case o.Give == nil && o.Vitals == nil && o.Disease == "":
 			got = append(got, "rien")
 		}
@@ -124,7 +127,7 @@ func TestRoomsExtracted(t *testing.T) {
 	if strings.Join(got, ",") != "p20,p50,p100,rien" {
 		t.Errorf("tas de pierres: %v", got)
 	}
-	if !strings.Contains(log.Markdown(), "Pierre d'affûtage") {
+	if !affutage && !strings.Contains(log.Markdown(), "Pierre d'affûtage") {
 		t.Error("the dropped pierre d'affûtage is not logged")
 	}
 	st := rooms["salle_de_la_stalactite"].Actions[0]

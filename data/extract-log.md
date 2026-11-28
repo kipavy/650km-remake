@@ -383,6 +383,12 @@
 - Salle effondrée par la forêt / Cramer tout ce bois : "1 Boîte d'allumettes"
 - Salle sous le volcan de Melanah / Avancer jusqu'au bout de la salle : "1 pioche"
 
+## Ruines : icônes absentes
+
+- Salle de la pêche / Pêcher avec attention : Pêcher_avec_attention_(-1_lancé_de_pêche_-1_boîte_d\'asticots).gif
+- Salle de la pêche / Pêcher tranquillement : Pêcher_tranquillement_(-1_canne_à_pêche_-1_boîte_d\'asticots).gif
+- Salle du fourneau / Mettre houilles et alcool : Mettre_150_unités_de_houille_et_1_bouteille_d\'alcool_dans_le_fourneau.gif
+
 ## Ruines : issues non modélisées
 
 - Salle au mur de flammes : "-20 points de solidité à tout l'équipement"

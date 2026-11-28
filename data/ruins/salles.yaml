@@ -1534,7 +1534,6 @@ rooms:
     actions:
       - id: salle_de_la_peche__pecher_tranquillement
         name: Pêcher tranquillement
-        image: Pêcher_tranquillement_(-1_canne_à_pêche_-1_boîte_d\'asticots).gif
         retro_id: 3033
         retro_id_source: guess
         consumes:
@@ -1549,7 +1548,6 @@ rooms:
         source: wiki
       - id: salle_de_la_peche__pecher_avec_attention
         name: Pêcher avec attention
-        image: Pêcher_avec_attention_(-1_lancé_de_pêche_-1_boîte_d\'asticots).gif
         retro_id: 3034
         retro_id_source: guess
         consumes:
@@ -3158,7 +3156,7 @@ rooms:
     actions:
       - id: salle_de_la_balance_de_roberval__poser_100_unites_de_silex_sur_la_colonne
         name: Poser 100 unités de silex sur la colonne
-        image: Salle_des_colonnes.gif‎
+        image: Salle_des_colonnes.gif
         retro_id: 3084
         retro_id_source: guess
         outcomes:
@@ -3320,7 +3318,6 @@ rooms:
         source: wiki
       - id: salle_du_fourneau__mettre_houilles_et_alcool
         name: Mettre houilles et alcool
-        image: Mettre_150_unités_de_houille_et_1_bouteille_d\'alcool_dans_le_fourneau.gif
         retro_id: 3088
         retro_id_source: guess
         consumes:
@@ -5087,7 +5084,7 @@ rooms:
     actions:
       - id: salle_de_l_elu__explorer_la_salle
         name: Explorer la salle
-        image: Ocarina.gif‎
+        image: Ocarina.gif
         retro_id: 3124
         retro_id_source: guess
         outcomes:
@@ -5114,7 +5111,7 @@ rooms:
     actions:
       - id: salle_de_l_armoire_aux_lions__fouiller_l_armoire
         name: Fouiller l'armoire
-        image: Armoire_aux_Lions.gif‎
+        image: Armoire_aux_Lions.gif
         retro_id: 3125
         retro_id_source: guess
         energy: 15
