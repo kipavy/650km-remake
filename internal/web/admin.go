@@ -6,10 +6,12 @@ import (
 	"log"
 	"net/http"
 	"strconv"
+	"strings"
 	"time"
 
 	"km650/internal/content"
 	"km650/internal/game"
+	"km650/internal/store"
 )
 
 func (s *server) requireAdmin(next http.Handler) http.Handler {
@@ -29,7 +31,7 @@ func (s *server) requireAdmin(next http.Handler) http.Handler {
 }
 
 type inviteView struct {
-	Code, UsedBy, Created string
+	Code, Note, UsedBy, Created, Revoked string
 }
 
 type playerView struct {
@@ -60,9 +62,11 @@ func (s *server) admin(w http.ResponseWriter, r *http.Request) {
 	}
 	d := adminData{pageBase: s.base(w, r, nil), GrantMax: s.cfg.Shop.GrantMax}
 	for _, i := range invites {
-		d.Invites = append(d.Invites, inviteView{
-			Code: i.Code, UsedBy: i.UsedByLogin, Created: i.CreatedAt.In(s.cfg.Location).Format(time.DateTime),
-		})
+		v := inviteView{Code: i.Code, Note: i.Note, UsedBy: i.UsedByLogin, Created: i.CreatedAt.In(s.cfg.Location).Format(time.DateTime)}
+		if !i.RevokedAt.IsZero() {
+			v.Revoked = i.RevokedAt.In(s.cfg.Location).Format(time.DateTime)
+		}
+		d.Invites = append(d.Invites, v)
 	}
 	for _, p := range players {
 		island := s.content.Islands[p.Island].Name
@@ -83,12 +87,35 @@ func (s *server) adminInvite(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	uid, _ := currentUser(r)
-	code, err := s.st.CreateInvite(uid)
+	note := strings.TrimSpace(r.PostFormValue("note"))
+	code, err := s.st.CreateInviteNote(uid, note)
+	if errors.Is(err, store.ErrNoteTooLong) {
+		redirectFlash(w, r, "/admin/", flash{Error: true, Messages: []string{fmt.Sprintf("La note fait au plus %d caractères.", store.MaxInviteNote)}})
+		return
+	}
 	if err != nil {
 		s.serverError(w, err)
 		return
 	}
 	redirectFlash(w, r, "/admin/", flash{Messages: []string{"Invitation créée : " + code}})
+}
+
+// adminRevoke revokes a free invitation (field code).
+func (s *server) adminRevoke(w http.ResponseWriter, r *http.Request) {
+	if !guardPost(w, r, "/admin/") {
+		return
+	}
+	uid, _ := currentUser(r)
+	code := strings.ToUpper(strings.TrimSpace(r.PostFormValue("code")))
+	err := s.st.RevokeInvite(code, uid)
+	switch {
+	case errors.Is(err, store.ErrInviteInvalid):
+		redirectFlash(w, r, "/admin/", flash{Error: true, Messages: []string{"Invitation inconnue, déjà utilisée ou déjà révoquée."}})
+	case err != nil:
+		s.serverError(w, err)
+	default:
+		redirectFlash(w, r, "/admin/", flash{Messages: []string{"Invitation " + code + " révoquée."}})
+	}
 }
 
 // adminPoints grants shop points to one player (joueur = user id) or to every player (joueur = tous).

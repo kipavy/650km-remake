@@ -1,0 +1,16 @@
+package web
+
+import "net/http"
+
+// The admin routes (plan 5). Every one is behind requireUser and requireAdmin; every POST handler starts with guardPost.
+func init() {
+	routeGroups = append(routeGroups, func(s *server) { s.adminRoutes() })
+}
+
+func (s *server) adminRoutes() {
+	admin := func(h http.HandlerFunc) http.Handler { return s.requireUser(s.requireAdmin(h)) }
+	s.handle("GET /admin/{$}", admin(s.admin))
+	s.handle("POST /admin/invitation", admin(s.adminInvite))
+	s.handle("POST /admin/invitation/revoquer", admin(s.adminRevoke))
+	s.handle("POST /admin/points", admin(s.adminPoints))
+}

@@ -107,10 +107,6 @@ func (s *server) routes() {
 	s.handle("GET /jeu/boutique.html", s.requireUser(http.HandlerFunc(s.boutique)))
 	s.handle("POST /jeu/boutique.html", s.requireUser(s.buyPost()))
 
-	s.handle("GET /admin/{$}", s.requireUser(s.requireAdmin(http.HandlerFunc(s.admin))))
-	s.handle("POST /admin/invitation", s.requireUser(s.requireAdmin(http.HandlerFunc(s.adminInvite))))
-	s.handle("POST /admin/points", s.requireUser(s.requireAdmin(http.HandlerFunc(s.adminPoints))))
-
 	for _, g := range routeGroups {
 		g(s)
 	}

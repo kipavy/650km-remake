@@ -17,6 +17,8 @@ type Invite struct {
 	UsedBy      int64 // 0 while unused
 	UsedByLogin string
 	CreatedAt   time.Time
+	Note        string    // free text of the admin ("pour Paul")
+	RevokedAt   time.Time // zero while not revoked
 }
 
 type PlayerSummary struct {
@@ -31,7 +33,8 @@ type PlayerSummary struct {
 
 // ListInvites returns every invitation, newest first.
 func (s *Store) ListInvites() ([]Invite, error) {
-	rows, err := s.db.Query(`SELECT i.code, i.created_by, COALESCE(i.used_by, 0), COALESCE(u.login, ''), i.created_at
+	rows, err := s.db.Query(`SELECT i.code, i.created_by, COALESCE(i.used_by, 0), COALESCE(u.login, ''), i.created_at,
+		COALESCE(i.note, ''), COALESCE(i.revoked_at, 0)
 		FROM invites i LEFT JOIN users u ON u.id = i.used_by
 		ORDER BY i.created_at DESC, i.rowid DESC`)
 	if err != nil {
@@ -41,11 +44,14 @@ func (s *Store) ListInvites() ([]Invite, error) {
 	var out []Invite
 	for rows.Next() {
 		var v Invite
-		var at int64
-		if err := rows.Scan(&v.Code, &v.CreatedBy, &v.UsedBy, &v.UsedByLogin, &at); err != nil {
+		var at, revoked int64
+		if err := rows.Scan(&v.Code, &v.CreatedBy, &v.UsedBy, &v.UsedByLogin, &at, &v.Note, &revoked); err != nil {
 			return nil, err
 		}
 		v.CreatedAt = time.Unix(at, 0)
+		if revoked != 0 {
+			v.RevokedAt = time.Unix(revoked, 0)
+		}
 		out = append(out, v)
 	}
 	return out, rows.Err()

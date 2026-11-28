@@ -1,0 +1,10 @@
+{{define "bloc_admin_joueurs"}}
+    <fieldset>
+        <legend>Joueurs</legend>
+        {{if .Players}}<table>
+            <tr><th>Login</th><th>Niveau</th><th>Île</th><th>Case</th><th>Points boutique</th></tr>
+            {{range .Players}}<tr><td>{{.Login}}</td>{{if .Corrupt}}<td colspan="4"><i>état illisible</i></td>{{else}}<td>{{.Level}}</td><td>{{.Island}}</td><td>{{.Coord}}</td><td>{{.ShopPoints}}</td>{{end}}</tr>
+            {{end}}
+        </table>{{else}}<p>Aucun joueur.</p>{{end}}
+    </fieldset>
+{{end}}
