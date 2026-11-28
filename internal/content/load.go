@@ -105,6 +105,7 @@ func Load(dir string) (*Content, error) {
 	c.Aptitudes = indexBy("aptitudes.yaml", aptitudes, func(a Aptitude) string { return a.ID }, &errs)
 	c.Animals = indexBy("animals.yaml", animals, func(a Animal) string { return a.ID }, &errs)
 	c.Diseases = indexBy("diseases.yaml", diseases, func(d Disease) string { return d.ID }, &errs)
+	errs = append(errs, loadWorld(dir, c)...)
 	if len(errs) > 0 {
 		return nil, errors.Join(errs...)
 	}

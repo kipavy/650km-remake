@@ -1,0 +1,9 @@
+{{/* guess : résultat de « Chercher des survivants » (id 19), non capturé. Joueurs présents sur la case (650km.wiki:57)
+     et, par chance, un joueur de passage sur un site de crash ou des ruines de l'île dans les dernières 24 h (approximation
+     par la dernière modification de son état, mécaniques §11). Inséré dans le bloc résultat de la réponse ###RAWR###. */}}
+{{define "bloc_social_survivants"}}<div id="survivants-trouves">
+{{range .Survivors}}<div class="survivant">
+    <b>{{.Login}}</b>{{if .Passing}} (de passage sur l'île){{end}}
+    {{if .Friend}}: déjà votre ami{{else}}<form method="post" action="/jeu/inviter_ami.html" style="display: inline;"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="ami" value="{{.ID}}" /><input type="hidden" name="depuis" value="jouer" /><input type="submit" value="Lui proposer d'être votre ami" class="submit" /></form>{{end}}
+</div>
+{{end}}</div>{{end}}

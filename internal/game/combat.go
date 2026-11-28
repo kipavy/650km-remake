@@ -63,7 +63,8 @@ func ammoFor(s *State, weapon content.Item) string {
 // Attack = floor(santé/10) + secret du chasseur + equipment attack; an ammo weapon counts
 // only with ammo, which adds its own attack (wiki:Chasse).
 func Attack(s *State, c *content.Content) int {
-	a := s.Vitals[content.Sante]/10 + s.Aptitudes["secret_du_chasseur"]
+	bonus, _, _ := ancientCombatBonus(s, c)
+	a := s.Vitals[content.Sante]/10 + s.Aptitudes["secret_du_chasseur"] + bonus
 	for slot, it := range owned(s, c) {
 		if slot == WeaponSlot && len(it.Ammo) > 0 {
 			ammo := ammoFor(s, it)
@@ -80,7 +81,8 @@ func Attack(s *State, c *content.Content) int {
 // Defense = floor(santé/10) + equipment defense; a two-handed weapon's malus is its negative
 // defense from the wiki (no extra malus otherwise).
 func Defense(s *State, c *content.Content) int {
-	d := s.Vitals[content.Sante] / 10
+	_, bonus, _ := ancientCombatBonus(s, c)
+	d := s.Vitals[content.Sante]/10 + bonus
 	for _, it := range owned(s, c) {
 		d += it.Defense
 	}
@@ -90,7 +92,8 @@ func Defense(s *State, c *content.Content) int {
 // Hunt = aptitudes chasse and secret du chasseur + equipment hunt bonus. No active bonus gives
 // hunting yet (artefacts de chasse are not modelled).
 func Hunt(s *State, c *content.Content) int {
-	h := s.Aptitudes["chasse"] + s.Aptitudes["secret_du_chasseur"]
+	_, _, bonus := ancientCombatBonus(s, c)
+	h := s.Aptitudes["chasse"] + s.Aptitudes["secret_du_chasseur"] + bonus
 	for _, it := range owned(s, c) {
 		h += it.Hunt
 	}
@@ -227,6 +230,7 @@ func fight(s *State, c *content.Content, cfg config.Config, r RNG, a content.Ani
 		if dealt > cb.Life {
 			cb.Outcome = OutcomeWin
 			win(s, a, cb)
+			addLoot(s, cb, eventLoot(s, c, cfg, now, a))
 			return
 		}
 	}
@@ -249,6 +253,23 @@ func win(s *State, a content.Animal, cb *Combat) {
 		s.Kills = map[string]int{}
 	}
 	s.Kills[a.ID]++
+}
+
+// addLoot adds extra loot (events) to the inventory and to the fight sheet.
+func addLoot(s *State, cb *Combat, loot map[string]int) {
+	for id, q := range loot {
+		if q <= 0 {
+			continue
+		}
+		if cb.Loot == nil {
+			cb.Loot = map[string]int{}
+		}
+		if s.Inventory == nil {
+			s.Inventory = map[string]int{}
+		}
+		cb.Loot[id] += q
+		s.Inventory[id] += q
+	}
 }
 
 // enterComa is the coma rule shared with Advance: from at, for cfg.ComaDuration / multiplier.

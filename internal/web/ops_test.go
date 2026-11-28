@@ -77,8 +77,8 @@ func TestAdminBackupRoute(t *testing.T) {
 		t.Fatal("backup taken without a valid admin request")
 	}
 	f := e.adminPost(t, c, "/admin/sauvegarde", "/admin/", url.Values{})
-	if !strings.Contains(flashText(t, f), "650km-20261121-173256.db") {
-		t.Errorf("flash %q", flashText(t, f))
+	if !strings.Contains(adminFlashText(t, f), "650km-20261121-173256.db") {
+		t.Errorf("flash %q", adminFlashText(t, f))
 	}
 	body := e.get(t, c, "/admin/")
 	if !strings.Contains(body, "650km-20261121-173256.db") || strings.Contains(body, dir) {

@@ -778,3 +778,35 @@
     - panier_de_crabes
     - panier_a_huitres
   source: wiki
+- id: manger_de_la_neige
+  name: Manger de la neige
+  retro_id: 5001
+  retro_id_source: guess
+  image: Manger_de_la_neige.gif
+  kind: drink
+  energy: 5
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: soif
+  min: 5
+  max: 20
+  source: guess
+- id: faire_des_boules_de_neige
+  name: Faire des boules de neige
+  retro_id: 5002
+  retro_id_source: guess
+  image: Boule_de_neige.gif
+  kind: nowel_boules
+  energy: 2
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 1
+  max: 3
+  items:
+    - boule_de_neige
+  source: guess

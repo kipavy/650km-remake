@@ -1,0 +1,126 @@
+{{define "content"}}
+{{/* Source : [J]options.html:266-395. Absents volontairement : le paragraphe Patreon de la désinscription (:384) et
+     l'identifiant du compte dans Desinscrire(). guess : la mention « (désactivé) » ou « (activé) » sous l'image d'une
+     option en cours (la capture ne montre que les images « désactiver ») ; la désinscription confirmée par le mot de
+     passe dans un formulaire au lieu d'un lien envoyé par e-mail. */}}
+<script type="text/javascript">
+function Desinscrire() {
+    if (confirm('La désinscription est définitive et supprimera le compte joueur. Continuer ?')) {
+        document.getElementById('form-desinscription').style.display = 'block';
+    } else  {
+    };
+};
+
+function Pause() {
+    if (confirm('Vous ne pourrez reprendre le jeu qu\'au bout de 3 jours complets, êtes-vous sûr de vouloir continuer?')) {
+        window.location.replace("/jeu/options.html?action=pause");
+    } else  {
+    };
+};
+</script>
+{{template "flash" .Flash}}
+
+<h2> Options graphiques </h2>
+<div class="souligne"></div>
+<div class="options">
+
+    <div class="texte-options">
+        Si vous disposez d'une connexion Internet limitée ou si votre ordinateur est d'ancienne génération, il est possible que
+        les en-têtes de page en flash nuisent à la jouabilité.
+    </div>
+    <div class="img-option">
+        <div class="sous-img-option">
+            <a href="/jeu/options.html?action=flash">
+                        <img src="/media/7/images/desactiver-header_flash.jpg" width="344" height="74" />
+            </a>
+            {{if .Options.NoFlash}}<div class="option-etat"><b>(désactivé)</b> cliquez pour réactiver</div>{{end}}
+        </div>
+    </div>
+</div>
+
+<div id="separation">
+</div>
+
+<div class="options">
+    <div class="texte-options">
+        Les infobulles servent à vous délivrer des informations complémentaires et des descriptions détaillées concernant
+        les différents éléments du jeu.
+    </div>
+    <div class="img-option">
+        <div class="sous-img-option">
+            <a href="/jeu/options.html?action=bulles">
+                        <img src="/media/7/images/desactiver-infos-bulles.jpg" width="344" height="74" />
+            </a>
+            {{if .Options.NoBulles}}<div class="option-etat"><b>(désactivé)</b> cliquez pour réactiver</div>{{end}}
+        </div>
+    </div>
+</div>
+
+<div class="titre">
+    <h2>Option de jeu</h2>
+    <div class="souligne"></div>
+</div>
+
+<div class="options">
+    <div class="texte-options">
+        Cette option permet d'empêcher aux autres joueurs de vous envoyer des demandes d'amitié.
+        Par contre, cela ne vous empêchera pas d'en envoyer même si vous l'avez activé.
+    </div>
+    <div class="img-option">
+        <div class="sous-img-option">
+            <a href="/jeu/options.html?action=amitie">
+                        <img src="/media/7/images/bloquer_demande_amities.jpg" width="344" height="74" />
+            </a>
+            {{if .Options.BlockInvites}}<div class="option-etat"><b>(activé)</b> cliquez pour désactiver</div>{{end}}
+        </div>
+    </div>
+</div>
+
+<div class="titre">
+    <h2> Mode pause </h2>
+    <div class="souligne"></div>
+</div>
+
+<div class="options">
+    <div class="texte-options">
+        Si vous mettez votre compte en pause, vous ne pourrez plus en sortir avant 3 jours.
+        Pendant cette période, vous retournez à votre campement, ne perdez plus de ressources, ne tombez pas malade et ne pouvez pas être attaqué.
+    </div>
+    <div class="img-option">
+        <div class="sous-img-option">
+            <a href="#" onclick="Pause()">
+                <img src="/media/7/images/se-mettre-en-pause.jpg" width="344" height="74" />
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="titre">
+    <h2> Désinscription </h2>
+    <div class="souligne"></div>
+</div>
+<div class="options" style="height:auto;min-height:90px;">
+
+
+    <div class="texte-options" style="height:auto;">
+        <div align="center"><b>Attention !!! </b></div>
+        La désinscription est définitive et supprimera le compte joueur.
+        Aucun recours n'est possible pour récupérer ensuite les données supprimées.
+    </div>
+    <div class="img-option">
+        <div class="sous-img-option">
+            <a href="#" onclick="Desinscrire(); return false;">
+                <img id="desinscription" src="/media/7/images/se-desinscrire.jpg" width="344" height="74" />
+            </a>
+        </div>
+    </div>
+    {{if .Admin}}<div style="clear: both;"><i>Un compte administrateur ne peut pas se désinscrire.</i></div>
+    {{else}}<form id="form-desinscription" method="post" action="/jeu/options.html" style="display: none; clear: both; text-align: center;">
+        <input type="hidden" name="_csrf" value="{{.CSRF}}" /><input type="hidden" name="action" value="desinscription" />
+        Confirmez avec votre mot de passe : <input type="password" name="password" autocomplete="current-password" />
+        <input type="submit" value="Supprimer mon compte" class="submit" />
+    </form>{{end}}
+</div>
+<div class="spacer2" ></div>
+<div style="height: 1px;"></div>
+{{end}}

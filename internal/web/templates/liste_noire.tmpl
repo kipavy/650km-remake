@@ -1,0 +1,21 @@
+{{define "content"}}
+{{/* Source : [J]liste_noire.html:269-306 (SupprimerListeNoire, #message-information, #menu-fabrication). guess : les
+     entrées de la liste (classes .listeNoire et .lienListeNoire de style.css ; la capture n'en montre aucune). */}}
+<script type="text/javascript">
+function SupprimerListeNoire(id, nom) {
+    if (confirm('Voulez-vous vraiment retirer '+nom+' de votre liste noire?')) {
+        window.location.replace("/jeu/supprimer_liste_noire.html?ami="+id);
+    } else  {
+    };
+};
+</script>
+{{template "flash" .Flash}}
+{{template "bloc_social_amis" .}}
+
+{{range .Blocked}}
+<div class="listeNoire"><a href="#" class="lienListeNoire" title="Retirer de la liste noire" onclick="SupprimerListeNoire({{.ID}}, {{.Login}}); return false;">×</a> {{.Login}}</div>
+{{end}}
+
+<div class="spacer2" ></div>
+<div style="height: 1px;"></div>
+{{end}}

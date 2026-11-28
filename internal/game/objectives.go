@@ -287,6 +287,9 @@ func craftables(s *State, c *content.Content) []string {
 		if !res && !item {
 			continue
 		}
+		if isMonument(c, rc.Item) { // needs devotion points, never a level objective (guess, plan 4c)
+			continue
+		}
 		if c.Items[rc.Item].Category == "camp" {
 			if buildable(s, c, rc.Item) && canMakeNeeds(s, c, rc, 0) {
 				set[rc.Item] = true

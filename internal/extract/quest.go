@@ -2,6 +2,7 @@ package extract
 
 import (
 	"fmt"
+	"regexp"
 	"strings"
 
 	"km650/internal/content"
@@ -30,8 +31,8 @@ var questRetro = map[string]struct {
 }
 
 // questItems extracts the treasure map and its four pieces from « Objets de quête » (section « La carte au trésor »):
-// each row is an object (image, <h3> name); the « Se Fabrique » cell of the map lists the pieces. Only the objects that
-// take part in that recipe are kept (the parchment and the chest cannot be held in the remake yet).
+// each row is an object (image, <h3> name); the « Se Fabrique » cell of the map lists the pieces, which carry the ids of
+// the capture. The other objects of the page follow, without id nor recipe (questObjects): nothing gives them before plan 4.
 func questItems(dir string, log *Log) ([]content.Item, []content.Recipe, error) {
 	src, err := readPage(dir, questPage)
 	if err != nil {
@@ -105,5 +106,58 @@ func questItems(dir string, log *Log) ([]content.Item, []content.Recipe, error) 
 			items = append(items, r.item)
 		}
 	}
+	// Plan 4: every other object of the page, once and for all, so that the sub-plans (quests, Nowel, Haka) find them.
+	for _, it := range questObjects(src) {
+		if !keep[it.ID] {
+			items = append(items, it)
+		}
+	}
 	return items, recipes, nil
+}
+
+// level1Re is a level-1 heading (=Les diapos de vacances=), which sections() keeps in the body of the previous section.
+var level1Re = regexp.MustCompile(`(?m)^=[^=].*[^=]=\s*$`)
+
+// questObjects lists every object of « Objets de quête », in page order, first occurrence of an id kept: the rows of
+// the tables of a quest section (image, <h3> name) and the sections that are an object themselves (title = name, the
+// body an image and a description, as « Gant vert »). The sections that only group objects are skipped.
+func questObjects(src string) []content.Item {
+	var out []content.Item
+	seen := map[string]bool{}
+	add := func(name, image string) {
+		image = strings.ReplaceAll(image, `\'`, "'") // [[Image:Saucisson_\'Justin_Boudou\'.gif]]
+		it := content.Item{ID: ID(name), Name: name, Image: image, Category: questCategory, Source: "wiki"}
+		if it.ID != "" && !seen[it.ID] {
+			seen[it.ID] = true
+			out = append(out, it)
+		}
+	}
+	for _, s := range sections(src) {
+		if s.Level < 2 {
+			continue
+		}
+		body := strings.TrimSpace(level1Re.ReplaceAllString(s.Body, ""))
+		if itemNameRe.MatchString(body) {
+			for _, t := range wikitext.Tables(body) {
+				for _, r := range t {
+					if len(r) < 2 {
+						continue
+					}
+					if m := itemNameRe.FindStringSubmatch(r[1]); m != nil {
+						add(strings.TrimSpace(wikitext.PlainText(m[1])), firstFile(r[0]))
+					}
+				}
+			}
+			continue
+		}
+		if body == "" || strings.HasPrefix(body, "Les objets qui apparaissent") {
+			continue
+		}
+		name := strings.TrimSpace(wikitext.PlainText(s.Title))
+		if r := []rune(name); len(r) > 0 {
+			name = strings.ToUpper(string(r[0])) + string(r[1:]) // « clé de feu », « saucisson 'Justin Boudou' »
+		}
+		add(name, firstFile(body))
+	}
+	return out
 }

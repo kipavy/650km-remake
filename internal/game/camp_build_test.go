@@ -26,6 +26,9 @@ func campPlayer(t *testing.T, c *content.Content) State {
 			s.Inventory[id] = 1000
 		}
 	}
+	for _, a := range c.Ancients.List { // the monuments of the Ancients need 40 devotion points (4c)
+		addDevotion(&s, a.ID, 40)
+	}
 	return s
 }
 

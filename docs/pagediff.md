@@ -33,12 +33,11 @@ ids du remake absents de la capture (2) :
 - `banniereimg`
 - `resultat-texte`
 
-Éléments sans id sous un id commun (comptes différents) (7) :
+Éléments sans id sous un id commun (comptes différents) (6) :
 
 - `carte > div.Shaolan-H6.element : capture 1 / remake 0`
 - `carte > div.element : capture 79 / remake 80`
 - `environnement > object : capture 1 / remake 0`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 - `seNourrir > input : capture 0 / remake 1`
@@ -50,14 +49,13 @@ ids du remake absents de la capture (1) :
 
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (8) :
+Éléments sans id sous un id commun (comptes différents) (7) :
 
 - `coma-bas > a : capture 1 / remake 0`
 - `coma-bas > div.img-option : capture 1 / remake 0`
 - `coma-bas > div.sous-img-option : capture 1 / remake 0`
 - `coma-bas > img : capture 1 / remake 0`
 - `environnement > object : capture 1 / remake 0`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 
@@ -69,13 +67,12 @@ ids du remake absents de la capture (2) :
 - `position-actuelle`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (7) :
+Éléments sans id sous un id commun (comptes différents) (6) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
 - `carte > img : capture 1 / remake 0`
 - `environnement > object : capture 1 / remake 0`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 
@@ -87,13 +84,12 @@ ids du remake absents de la capture (2) :
 - `position-actuelle`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (7) :
+Éléments sans id sous un id commun (comptes différents) (6) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
 - `carte > img : capture 1 / remake 0`
 - `environnement > object : capture 1 / remake 0`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 
@@ -105,13 +101,12 @@ ids du remake absents de la capture (2) :
 - `position-actuelle`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (7) :
+Éléments sans id sous un id commun (comptes différents) (6) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
 - `carte > img : capture 1 / remake 0`
 - `environnement > object : capture 1 / remake 0`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 
@@ -123,13 +118,12 @@ ids du remake absents de la capture (2) :
 - `position-actuelle`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (7) :
+Éléments sans id sous un id commun (comptes différents) (6) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
 - `carte > img : capture 1 / remake 0`
 - `environnement > object : capture 1 / remake 0`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 
@@ -142,7 +136,7 @@ ids du remake absents de la capture (3) :
 - `banniereimg`
 - `elements`
 
-Éléments sans id sous un id commun (comptes différents) (9) :
+Éléments sans id sous un id commun (comptes différents) (8) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
@@ -150,7 +144,6 @@ ids du remake absents de la capture (3) :
 - `environnement > object : capture 1 / remake 0`
 - `jeu > div : capture 0 / remake 1`
 - `jeu > div.spacer2 : capture 0 / remake 1`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 
@@ -162,13 +155,12 @@ ids du remake absents de la capture (2) :
 - `position-actuelle`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (7) :
+Éléments sans id sous un id commun (comptes différents) (6) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
 - `carte > img : capture 1 / remake 0`
 - `environnement > object : capture 1 / remake 0`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 
@@ -180,13 +172,12 @@ ids du remake absents de la capture (2) :
 - `position-actuelle`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (7) :
+Éléments sans id sous un id commun (comptes différents) (6) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
 - `carte > img : capture 1 / remake 0`
 - `environnement > object : capture 1 / remake 0`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 
@@ -198,13 +189,12 @@ ids du remake absents de la capture (2) :
 - `position-actuelle`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (7) :
+Éléments sans id sous un id commun (comptes différents) (6) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
 - `carte > img : capture 1 / remake 0`
 - `environnement > object : capture 1 / remake 0`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 
@@ -216,13 +206,12 @@ ids du remake absents de la capture (2) :
 - `position-actuelle`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (7) :
+Éléments sans id sous un id commun (comptes différents) (6) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
 - `carte > img : capture 1 / remake 0`
 - `environnement > object : capture 1 / remake 0`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 
@@ -234,13 +223,12 @@ ids du remake absents de la capture (2) :
 - `position-actuelle`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (7) :
+Éléments sans id sous un id commun (comptes différents) (6) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
 - `carte > img : capture 1 / remake 0`
 - `environnement > object : capture 1 / remake 0`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 
@@ -252,13 +240,12 @@ ids du remake absents de la capture (2) :
 - `position-actuelle`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (7) :
+Éléments sans id sous un id commun (comptes différents) (6) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
 - `carte > img : capture 1 / remake 0`
 - `environnement > object : capture 1 / remake 0`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 
@@ -270,13 +257,12 @@ ids du remake absents de la capture (2) :
 - `position-actuelle`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (27) :
+Éléments sans id sous un id commun (comptes différents) (26) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
 - `carte > img : capture 1 / remake 0`
 - `environnement > object : capture 1 / remake 0`
-- `main-menu-div > a : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
 - `npi-bq > b : capture 0 / remake 15`

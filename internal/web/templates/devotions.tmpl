@@ -1,0 +1,26 @@
+{{/*
+  Page « Dévotions » (Réveil des Anciens). guess : aucune capture ne montre la page ; le balisage suit les règles de
+  style.css (« DEVOTION » : #imageAncien sur Cercle_des_Devotions.gif, #cadre<Ancien>, #dev<Ancien>, #detailBas avec
+  .colorAmi et .colorEnnemi). Le wiki : survoler un Ancien montre ses points, ceux de ses alliés et de ses ennemis.
+*/}}{{define "content"}}
+{{template "flash" .Flash}}
+<h2>Dévotions</h2>
+<div class="souligne"></div>
+<div id="imageAncien">
+{{- range .Ancients}}
+    <div id="cadre{{.Name}}" title="Ancien de {{.Name}} : {{.Points}} points de dévotion"></div>
+    <div id="dev{{.Name}}"><b>{{.Points}}</b> pts</div>
+{{- end}}
+</div>
+<div id="detailBas">
+{{- with .Offering}}
+    <p>Offrande en cours : {{.}}</p>
+{{- end}}
+{{- range .Ancients}}
+    <p><b>Ancien de {{.Name}}</b> ({{.Speciality}}, {{.Aptitude}}) : {{.Points}} points de dévotion.
+    Alliés : {{range $i, $o := .Allies}}{{if $i}}, {{end}}<span class="colorAmi">{{$o.Name}} ({{$o.Points}})</span>{{end}}.
+    Ennemis : {{range $i, $o := .Enemies}}{{if $i}}, {{end}}<span class="colorEnnemi">{{$o.Name}} ({{$o.Points}})</span>{{end}}.</p>
+{{- end}}
+</div>
+<div class="spacer2"></div>
+{{end}}

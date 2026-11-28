@@ -37,17 +37,17 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | Fichier | retro | wiki | forum | guess | Total |
 |---|---:|---:|---:|---:|---:|
 | resources | 0 | 55 | 0 | 0 | 55 |
-| terrains | 0 | 33 | 0 | 0 | 33 |
-| islands | 0 | 6 | 0 | 0 | 6 |
-| actions | 7 | 31 | 0 | 11 | 49 |
-| items | 1 | 426 | 0 | 2 | 429 |
+| terrains | 0 | 33 | 0 | 5 | 38 |
+| islands | 0 | 7 | 0 | 0 | 7 |
+| actions | 7 | 31 | 0 | 13 | 51 |
+| items | 1 | 562 | 0 | 2 | 565 |
 | recipes | 0 | 228 | 0 | 0 | 228 |
 | levels | 0 | 8 | 0 | 0 | 8 |
-| aptitudes | 6 | 14 | 0 | 0 | 20 |
-| animals | 0 | 47 | 0 | 0 | 47 |
+| aptitudes | 6 | 19 | 0 | 0 | 25 |
+| animals | 0 | 56 | 0 | 0 | 56 |
 | diseases | 0 | 2 | 0 | 10 | 12 |
 | shop | 1 | 0 | 2 | 12 | 15 |
-| **Total** | 15 | 850 | 2 | 35 | 902 |
+| **Total** | 15 | 1001 | 2 | 42 | 1060 |
 
 ## Part des estimations
 
@@ -56,28 +56,38 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | Fichier | guess | Total | Part |
 |---|---:|---:|---:|
 | resources | 0 | 55 | 0.0 % |
-| terrains | 0 | 33 | 0.0 % |
-| islands | 0 | 6 | 0.0 % |
-| actions | 11 | 49 | 22.4 % |
-| items | 2 | 429 | 0.5 % |
+| terrains | 5 | 38 | 13.2 % |
+| islands | 0 | 7 | 0.0 % |
+| actions | 13 | 51 | 25.5 % |
+| items | 2 | 565 | 0.4 % |
 | recipes | 0 | 228 | 0.0 % |
 | levels | 0 | 8 | 0.0 % |
-| aptitudes | 0 | 20 | 0.0 % |
-| animals | 0 | 47 | 0.0 % |
+| aptitudes | 0 | 25 | 0.0 % |
+| animals | 0 | 56 | 0.0 % |
 | diseases | 10 | 12 | 83.3 % |
 | shop | 12 | 15 | 80.0 % |
-| **Total des données** | 35 | 902 | 3.9 % |
-| config (clés `# guess`) | 42 | — | — |
+| **Total des données** | 42 | 1060 | 4.0 % |
+| config (clés `# guess`) | 51 | — | — |
 
 ## Valeurs devinées (guess)
 
-### actions (11)
+### terrains (5)
+
+- arbre_de_nowel
+- banquise
+- colline_enneigee
+- montagne_enneigee
+- plaine_enneigee
+
+### actions (13)
 
 - boire_de_l_eau_d_un_cactus
 - boire_de_l_eau_de_source
 - boire_de_l_eau_fraiche
 - boire_de_l_eau_salee
 - chercher_des_survivants
+- faire_des_boules_de_neige
+- manger_de_la_neige
 - pecher
 - rechercher_un_objet_civilise
 - recolter_des_champignons
@@ -124,6 +134,8 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 
 | Clé | Valeur effective |
 |---|---|
+| ancients.bonus_per_point | 0.02 |
+| ancients.offering_share | 0.5 |
 | books.other_chance | 0.25 |
 | craft_energy | 0 |
 | decay.faim | 2 |
@@ -135,7 +147,9 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 | disease.medicine_divisor | 60 |
 | disease.severity_weights | [60, 25, 12, 3] |
 | disease.water_mastery_per_point | 0.01 |
-| energy.tick | 1h |
+| events.micro_from | 8 |
+| events.micro_per_day | 2 |
+| events.weekend_chance | 0.5 |
 | fishing.base | 0.2 |
 | fishing.max | 0.9 |
 | fishing.per_point | 0.01 |
@@ -145,11 +159,15 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 | gather.high_per_point | 0.0667 |
 | gather.mastery_per_point | 0.02 |
 | gather.small | [1, 5] |
+| haka.energy | 0 |
+| haka.offers_per_week | 12 |
 | hunt.encounter_base | 0.05 |
 | hunt.encounter_max | 0.9 |
 | hunt.encounter_per_hunt | 0.004 |
 | hunt.move_base | 0.02 |
 | hunt.move_per_hunt | 0.001 |
+| nowel.season.from | 12-15 |
+| nowel.season.until | 01-05 |
 | shop.cap | 500 |
 | shop.daily | 50 |
 | shop.grant_max | 10000 |
@@ -166,3 +184,4 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 | traps.yield_max.piege_a_loup | 10 |
 | traps.yield_max.piege_a_loup_acere | 15 |
 | travel.energy | 5 |
+| world.seed | 650 |

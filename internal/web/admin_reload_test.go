@@ -45,8 +45,8 @@ func TestAdminReloadRoute(t *testing.T) {
 		}
 	}
 	f := e.adminPost(t, c, "/admin/recharger", "/admin/", url.Values{})
-	if fr.reloads != 1 || !strings.Contains(flashText(t, f), "rechargées") {
-		t.Errorf("reloads %d, flash %q", fr.reloads, flashText(t, f))
+	if fr.reloads != 1 || !strings.Contains(adminFlashText(t, f), "rechargées") {
+		t.Errorf("reloads %d, flash %q", fr.reloads, adminFlashText(t, f))
 	}
 	// failure: an error flash, and the whole error on the page
 	long := "data/items.yaml: ligne 12 : champ inconnu « prix »" + strings.Repeat(" détail", 200)

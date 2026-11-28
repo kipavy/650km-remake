@@ -14,6 +14,9 @@ import (
 func Use(s *State, c *content.Content, cfg config.Config, item string, n int, now time.Time) (Result, error) {
 	w := clone(*s)
 	Advance(&w, c, cfg, now)
+	if Paused(&w) {
+		return Result{}, refuse(PausedMessage)
+	}
 	res := Result{}
 	if err := use(&w, c, cfg, item, n, now, &res); err != nil {
 		return Result{}, err
@@ -66,6 +69,11 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 			}
 		}
 	}
+	for apt, d := range u.Aptitude { // idols of the Ancients: refused rather than wasted at the maximum
+		if a, ok := c.Aptitudes[apt]; !ok || s.Aptitudes[apt]+d*n > a.Max {
+			return refuse("Cette aptitude ne peut pas dépasser %d.", a.Max)
+		}
+	}
 	if len(u.Cures) > 0 && u.ReduceDiseaseHours <= 0 {
 		n = 1 // a full cure needs a single unit, the others stay
 	}
@@ -80,6 +88,12 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 		if d, ok := u.Vital[v]; ok {
 			addVital(s, v, d*n)
 		}
+	}
+	for apt, d := range u.Aptitude {
+		if s.Aptitudes == nil {
+			s.Aptitudes = map[string]int{}
+		}
+		s.Aptitudes[apt] += d * n
 	}
 	if len(u.Cures) > 0 || u.ReduceDiseaseHours > 0 {
 		res.Messages = append(res.Messages, applyCure(s, c, cfg, u, n, now))

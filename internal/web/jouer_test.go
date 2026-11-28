@@ -61,7 +61,8 @@ var jouerIDs = []string{
 
 // ourIDs are the ids of jouer.html that the capture of jouer.html does not have: the layout's banner image, the result
 // markup of the newer pages (resultat-texte), the error box and the no-JS fallback (guess).
-var ourIDs = map[string]bool{"banniereimg": true, "resultat-texte": true, "message": true, "message-erreur": true, "repli-sans-js": true, "icone-maladie": true}
+var ourIDs = map[string]bool{"banniereimg": true, "resultat-texte": true, "message": true, "message-erreur": true, "repli-sans-js": true, "icone-maladie": true,
+	"evenement": true} // evenement: banner of the events (plan 4a, guess)
 
 func TestJouerMarkupMatchesCapture(t *testing.T) {
 	e := newEnvData(t, "../../assets", "../../data")

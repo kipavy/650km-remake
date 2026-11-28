@@ -152,6 +152,8 @@ type ItemUse struct {
 	// Gather maps resource ids to a gathering bonus (0.1 = +10 %) lasting DurationHours.
 	Gather        map[string]float64 `yaml:"gather,omitempty"`
 	DurationHours int                `yaml:"duration_hours,omitempty"`
+	// Aptitude maps aptitude ids to the points one unit adds for good (idols of the Ancients: +1).
+	Aptitude map[string]int `yaml:"aptitude,omitempty"`
 }
 
 type Animal struct {
@@ -211,7 +213,10 @@ type Aptitude struct {
 	Description string `yaml:"description,omitempty"`
 	// Requires maps every prerequisite aptitude to the points needed in it.
 	Requires map[string]int `yaml:"requires,omitempty"`
-	Source   string         `yaml:"source"`
+	// Ancient marks the aptitudes of the Ancients (Réveil des Anciens): no point can be spent on them, only an idol
+	// raises them, and aptitudes.html lists them once the player has some.
+	Ancient bool   `yaml:"ancient,omitempty"`
+	Source  string `yaml:"source"`
 }
 
 type Content struct {
@@ -226,6 +231,14 @@ type Content struct {
 	Animals   map[string]Animal
 	Diseases  map[string]Disease
 	Shop      []ShopEntry
+	// The living world (plan 4): optional files, each type in the file of the sub-plan that owns it.
+	Events   Events
+	Haka     Haka
+	Ruins    Ruins
+	Quests   Quests
+	Tickets  Tickets
+	Nowel    Nowel
+	Ancients Ancients
 }
 
 // CellLabel returns the label of a grid cell, e.g. (3,3) -> "D4".

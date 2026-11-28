@@ -1,0 +1,66 @@
+{{define "content"}}
+{{/* Source : [J]amis.html:269-306 (SupprimerAmi, #message-information, #menu-fabrication). guess : la liste des amis
+     d'un rang et la fiche d'ami (pseudo, case, île, dernière connexion ; Écrire, Proposer un troc, Supprimer, Liste
+     noire, classement), les invitations reçues sous « Nouveau » ; classes .infos-amis et .sous-infos-amis de style.css. */}}
+<script type="text/javascript">
+function SupprimerAmi(id, nom, courante) {
+    if (confirm('Voulez-vous vraiment retirer '+nom+' de vos amis?')) {
+        window.location.replace("/jeu/supprimer_ami.html?ami="+id+"&nb="+courante);
+    } else  {
+    };
+};
+</script>
+{{template "flash" .Flash}}
+{{template "bloc_social_amis" .}}
+{{if .Invitations}}
+<div id="invitations-amis" style="width: 700px; margin-top: 10px;">
+    <h2>Invitations reçues</h2>
+    <div class="souligne"></div>
+    {{range .Invitations}}
+    <div class="sous-infos-amis" style="width: 700px; height: auto; margin: 5px 0;">
+        <form method="post" action="/jeu/invitation.html" style="display: inline;">
+            <input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="id" value="{{.ID}}" />
+            <b>{{.Login}}</b> souhaite devenir votre ami ({{.Date}}).
+            <button type="submit" name="choix" value="accepter" class="submit">Accepter</button>
+            <button type="submit" name="choix" value="refuser" class="submit">Refuser</button>
+            <button type="submit" name="choix" value="liste_noire" class="submit">Liste noire</button>
+        </form>
+    </div>
+    {{end}}
+</div>
+{{end}}
+{{if ge .Nb 0}}
+<div id="liste-amis" style="width: 700px;">
+    {{range .Friends}}
+    <div class="fiche-ami" style="width: 700px; overflow: hidden; padding: 8px 0; border-bottom: solid 1px #ddeab2;">
+        <div class="infos-amis">
+            <div class="sous-infos-amis"><b>{{.Login}}</b></div>
+            <div class="sous-infos-amis">{{if .Island}}En <b>{{.Cell}}</b> sur <b>{{.Island}}</b>{{end}}</div>
+            <div class="sous-infos-amis" style="font-size: 10px; font-style: italic;">Dernière connexion : {{.LastSeen}}</div>
+        </div>
+        <div class="infos-amis" style="width: 390px;">
+            <div class="sous-infos-amis" style="width: 390px;">
+                <a href="/jeu/ecrire_message.html?a={{.ID}}">Écrire</a>
+                | <a href="/jeu/proposer_troc.html?ami={{.ID}}">Proposer un troc</a>
+                | <a href="#" onclick="SupprimerAmi({{.ID}}, {{.Login}}, {{$.Nb}}); return false;">Supprimer</a>
+            </div>
+            <form method="post" action="/jeu/amis.html" style="display: inline;">
+                <input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="ami" value="{{.ID}}" />
+                <select name="etoiles">{{$cur := .Stars}}{{range $.StarChoices}}<option value="{{.}}"{{if eq . $cur}} selected="selected"{{end}}>{{if eq . 0}}Nouveau{{else if eq . 1}}1 étoile{{else}}{{.}} étoiles{{end}}</option>{{end}}</select>
+                <input type="submit" value="Classer" class="submit" />
+            </form>
+            <form method="post" action="/jeu/liste_noire.html" style="display: inline;">
+                <input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="ami" value="{{.ID}}" />
+                <input type="submit" value="Liste noire" class="submit" />
+            </form>
+        </div>
+    </div>
+    {{else}}
+    <div id="message"><div id="message-information">Aucun ami dans cette catégorie.</div></div>
+    {{end}}
+</div>
+{{end}}
+
+<div class="spacer2" ></div>
+<div style="height: 1px;"></div>
+{{end}}

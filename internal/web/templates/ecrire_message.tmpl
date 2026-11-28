@@ -1,0 +1,28 @@
+{{define "content"}}
+{{/* guess : l'écriture d'un message n'est pas capturée. Sous-menu de [J]messagerie.html:271-275 ; #contenu-message
+     (zone de texte 460 px) de style.css. Destinataires : les amis (650km.wiki:59). Sujet ≤ 60 et message ≤ 2000
+     caractères (guess). */}}
+{{template "flash" .Flash}}
+{{with .Error}}<div id="message"><div id="message-erreur">{{.}}</div></div>{{end}}
+<div style="height: 15px;"></div>
+
+<div id="menu-fabrication">
+    - <a href="/jeu/messagerie.html?id=0">Reçus</a>
+    | <a href="/jeu/messagerie.html?id=1">Envoyés</a>
+    -
+</div>
+
+<form id="ecrire-message" method="post" action="/jeu/ecrire_message.html" style="width: 700px; margin-top: 10px;">
+    <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+    <p>Destinataire :
+    {{if .To}}<b>{{.To.Login}}</b><input type="hidden" name="destinataire" value="{{.To.ID}}" />
+    {{else if .Friends}}<select name="destinataire">{{range .Friends}}<option value="{{.ID}}">{{.Login}}</option>{{end}}</select>
+    {{else}}<input type="hidden" name="destinataire" value="0" /><i>vous n'avez aucun ami à qui écrire.</i>{{end}}
+    </p>
+    <p>Sujet : <input type="text" name="sujet" size="50" maxlength="60" value="{{.Subject}}" /></p>
+    <div id="contenu-message"><textarea name="corps" rows="15" cols="50" maxlength="2000">{{.Body}}</textarea></div>
+    <div style="clear: both; text-align: center; width: 460px;"><input type="submit" value="Envoyer" class="submit" /></div>
+</form>
+<div class="spacer2" ></div>
+<div style="height: 1px;"></div>
+{{end}}

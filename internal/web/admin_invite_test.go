@@ -33,7 +33,7 @@ func (e *testEnv) adminPost(t *testing.T, c *http.Cookie, path, want string, for
 	return f
 }
 
-func flashText(t *testing.T, f *http.Cookie) string {
+func adminFlashText(t *testing.T, f *http.Cookie) string {
 	t.Helper()
 	fl, ok := decodeFlash(f.Value)
 	if !ok {
@@ -67,7 +67,7 @@ func TestAdminRevokeRoute(t *testing.T) {
 		}
 	}
 	f := e.adminPost(t, c, "/admin/invitation/revoquer", "/admin/", url.Values{"code": {code}})
-	if msg := flashText(t, f); !strings.Contains(msg, code) || !strings.Contains(msg, "révoquée") {
+	if msg := adminFlashText(t, f); !strings.Contains(msg, code) || !strings.Contains(msg, "révoquée") {
 		t.Errorf("flash %q", msg)
 	}
 	body = html.UnescapeString(e.get(t, c, "/admin/", f))
@@ -90,7 +90,7 @@ func TestAdminCreateInviteNote(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.admin(t)
 	f := e.adminPost(t, c, "/admin/invitation", "/admin/", url.Values{"note": {"pour Paul"}})
-	if msg := flashText(t, f); !strings.Contains(msg, "Invitation créée") {
+	if msg := adminFlashText(t, f); !strings.Contains(msg, "Invitation créée") {
 		t.Errorf("flash %q", msg)
 	}
 	invs, _ := e.st.ListInvites()

@@ -351,8 +351,134 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
   - Le gain « campement » de l'installation n'a pas d'image (`guess`).
 - **`items.yaml`** : `graines_de_guarana` n'agit que si l'énergie est de 50 % ou moins (`use.max_energy: 50`, `retro`, boutique.html:300).
 - **Config** : `coma.duration` 1 h (V2 : 4 h) ; énergie par palier (`energy.mode: hourly`, +30 % à chaque palier, V2 : continu 15 %/h) ;
-  la durée du palier (`energy.tick`, 1 h) et son alignement (multiples du palier depuis minuit local) sont des `guess` : les relevés
-  montrent 43 % à 12:27 comme à 13:01 (pas de palier à 13:00) et un seul palier entre 13:43 et 14:19 (2 h aux heures paires non exclu).
+  la durée du palier (`energy.tick`, 1 h, `retro` : paliers vus à 14:00, 15:00 et 16:00) et son alignement (heures pleines) ;
+  exception inexpliquée : pas de palier à 13:00, 53 min après un réveil de coma.
   L'alignement « depuis le réveil » n'est pas implémenté ; ramassage 5 %, déplacement 2 %.
 - **Vérifié, inchangé** : fruits et légumes `spoil_per_day: 5` (déjà conforme au rétro) ; sieste du hamac : une fois par jour, +100 %
   d'énergie et +20 % de santé (déjà conforme). Le hamac se construit gratuitement depuis `campement.html` (comme le rétro), il n'est plus donné à l'installation.
+
+## Monde vivant (plan 4, socle)
+
+- **Objets de quête** (`items.yaml`, catégorie `quete`, `source: wiki`) : tous les objets de `Objets de quête.wiki` sont extraits une
+  fois pour toutes (lignes des tableaux à `<h3>` et sections qui sont un objet, comme « Gant vert »), sans `retro_id` ni recette. La
+  carte au trésor et ses morceaux gardent les ids de la capture (280-284). Un objet déjà connu ailleurs garde sa fiche (`algues_gluantes`
+  est une ressource). Rien ne les donne avant les sous-plans 4a, 4b et 4c. Le plan prévoyait la catégorie `quest` : le remake a déjà
+  `quete` (page `objets_quete.html`), gardée.
+- **Idoles des Anciens** (`Artefacts spéciaux.wiki`, catégorie `artefact`, sous-menu `speciaux`) : effet « +1 » à l'aptitude de
+  l'Ancien (`use.aptitude`, `wiki`), refusé au maximum de l'aptitude ; `retro_id` d'objet 3061 à 3065 (`guess`).
+- **Aptitudes des Anciens** (`aptitudes.yaml`, `ancient: true`) : Colonisation, Génie logistique, Instinct prédateur, Main
+  guérisseuse, Symbiose ; nom et sens `wiki`, maximum 30 comme les autres (`guess`). Aucun point d'aptitude ne s'y dépense ; elles
+  n'apparaissent dans `aptitudes.html` qu'une fois acquises. Leurs bonus chiffrés sont ceux du plan 4c (`guess`).
+
+Les trois sections suivantes appartiennent chacune à un sous-plan, qui n'écrit que dans la sienne (règle du plan 4).
+
+## Plan 4a — événements et Pirogue de Haka
+
+- **Catalogue des événements** (`events.yaml`, `source: wiki`) : 15 mini-événements du week-end et 18 micro-événements de
+  `Mini-évènements.wiki`. Les effets sont transcrits à la main depuis le texte du wiki (`internal/extract/events.go`) ; l'extracteur
+  vérifie que chaque titre figure sur la page et en reprend la description. Types d'effet : `gather_mult` (action ou ressource),
+  `energy_mult`, `aptitude_mult` (Scout ×5), `extra_loot`, `gather_replace` (pierres des fondations → houx), `camp_mult` (×10).
+- **Effets non modélisés**, listés dans `extract-log.md` (rubrique « Événements ») et ignorés : coûts de fabrication réduits, objets
+  trouvables par la fouille, appel à l'aide, bains, pièges et filets (ils ne passent pas par le ramassage), « Pêcher » (pêche à la
+  canne, hors ramassage). Les événements sans aucun effet modélisable ne sont pas au catalogue (Week-end de folie, Week-end criage,
+  La pêche miraculeuse…), ni ceux d'autres sous-plans (ouverture de Nowel, des ruines). « Tous à la plage » s'applique partout, pas
+  seulement sur les plages. Le micro-événement du castor (« bouteille d'alcool ») n'est pas repris.
+- **Objets donnés par un événement** absents des autres fichiers (kit de couture, pierre d'affûtage, fil et aiguille, boîte de
+  pansements, squelette d'animal) : définis dans `events.yaml` (`items`, nom et icône `wiki`), sans usage modélisé. Correspondances
+  `guess` : « panthère » → panthère noire, « lapin sauvage » → lapin, « tricorne/veste/pantalon/bottes pirate » → objets « de pirate ».
+- **Calendrier** (`guess`, `config.yaml` `events:`) : un week-end sur deux en moyenne (`weekend_chance: 0.5`) a un mini-événement,
+  du vendredi 12:00 au lundi 12:00 (`wiki`, heure de Paris) ; 0 à 2 micro-événements par jour (`micro_per_day`), qui commencent
+  entre 8 h et 23 h et durent 15 à 120 min (`wiki`). Les tirages viennent de `world.seed` et de la date : tous les joueurs voient les
+  mêmes événements. Une dérogation `event` (plan 5, `game.EventByID`) force un événement du catalogue sur sa fenêtre, ou l'annule.
+- **Effets cumulés** : les multiplicateurs de plusieurs événements se multiplient ; le coût d'énergie est arrondi au supérieur
+  (2 % × 0,5 = 1 %, 5 % × 0,5 = 3 %), jamais négatif.
+- **Bandeau** (`bloc_monde_bandeau`, `guess` : aucune capture n'en montre) : `div#evenement` au-dessus de l'environnement, aux couleurs
+  de `#message-information`, sur toutes les pages de jeu. Il donne la phrase de l'événement ; la description du wiki n'est ajoutée
+  que pour un mini-événement dont tous les effets sont modélisés (un micro-événement reste une devinette).
+- **Pirogue de Haka** (`haka.yaml`, `source: wiki`) : les **24** offres du tableau « Objets communs » de `Pirogue de Haka.wiki`
+  (le plan en comptait 23), quantité et prix en points d'aventure ; l'ancien prix noté par le wiki est gardé en `note`. Chaque offre
+  est une action de la case `pirogue_de_haka`, `retro_id` 2000 à 2023 (`guess`), avec l'icône d'action du wiki ; les 7 offres sans
+  icône d'action prennent celle de l'objet (`guess`). Libellé « Troquer N x Objet contre P points d'aventure » (`guess`).
+- **Offres de quête** (`retro_id` 2024 à 2026, `guess`) : avis de recherche à 10 points par niveau affiché (« Au voleur ! », niveau 0
+  → gratuit, `guess` sur le niveau compté), gant vert et parchemin tacheté de rouge à 100 points (« La chasse aux animaux
+  dangereux »). Elles ne sont proposées que pendant leur quête (`game.QuestAt`, plan 4b) : masquées tant que 4b n'est pas fusionné.
+  Non repris : offres en boîtes d'asticots (Haka menu, Haka burger, soda, frites) et cageot de citrouilles (« N'est plus disponible »).
+- **Objets troqués** absents des autres fichiers (sac de plantes, savon de Marseille, loupe, boîte de thé) : définis dans `haka.yaml`
+  (`items`, nom et icône `wiki`), sans usage modélisé (les effets de ces artefacts ne sont pas encore repris).
+- **Rotation** (`guess`, `config.yaml` `haka:`) : 12 offres communes distinctes (`offers_per_week`) tirées chaque lundi à 4:00
+  (Paris) par `game.WorldAt`, les mêmes sur toutes les îles et pour tous les joueurs ; une dérogation `haka_reroll` force un nouveau
+  tirage. Le wiki dit seulement « en constante rotation ».
+- **Troc** : 0 % d'énergie (`haka.energy`, `guess`) ; refusé si les points manquent (état inchangé) ou si l'offre n'est pas proposée
+  cette semaine sur cette case (id forgé). Réponse AJAX `###RAWR###` de 3b : « Vous récupérez N unités de X », puis les points pris.
+
+---
+
+## Plan 4b — ruines et quêtes
+
+_(Section réservée au plan 4b.)_
+
+---
+
+## Plan 4c — tickets, Nowel, Réveil des Anciens
+
+### Tickets à gratter (`tickets.yaml`, écrit à la main)
+
+- **Page `extras.html`** (« Mini-jeux ») : les trois tickets du rétro (`[J]extras.html:269-332`, ids, classes et textes `retro`),
+  gratuits, un par jeu et par jour, remis à zéro à minuit (heure de Paris, `forum:37205`). Le tir aux lapins, son tableau et le
+  classement des joueurs ne sont pas repris (SWF non capturé, noms de vrais joueurs). La page reste ouverte pendant le coma, comme
+  dans la capture du rétro ; on peut y gratter.
+- **Lots** : thé 0, 1, 2 ou 3 sachets et stèle 0, 10, 50 ou 100 PA (`wiki`) ; coffre d'abondance : une ressource de base tirée au
+  hasard, 10 à 50 unités (`guess`). **Probabilités `guess`** (réglables dans `tickets.yaml`) : stèle 50/35/12/3 %, thé 40/40/15/5 %,
+  coffre gagnant 40 %.
+- **`gratter_ticket.html?minijeu=`** : même protection que les GET d'action (`Sec-Fetch-Site`, `Referer`), un `minijeu` inconnu est
+  refusé. La page de résultat d'origine n'est pas capturée : le message s'affiche en tête de `extras.html` (`guess`), et un ticket
+  déjà gratté n'est plus un lien, avec « Parties Restantes » en rouge (`.caution`, règle de `style.css`).
+
+### Nowel (`islands/nowel.yaml`, `nowel.yaml`, générés)
+
+- **Île** : grille transcrite de `Carte_nowel.jpg` (`internal/extract/grids/nowel.txt`) aux comptes du wiki (42 banquises, 20 plaines,
+  14 collines, 3 montagnes enneigées, Arbre de Nowel E5, crique sauvage I9). La carte n'a pas de légende : les cases de bord
+  (C3, F2, G2, H4, H7 en banquise, G8 en plaine) sont tranchées pour tenir les comptes (`guess`).
+- **Terrains enneigés** (`terrains.yaml`, ajoutés par l'étape Nowel de l'extracteur) : nom et icône `wiki` ; couleur, actions
+  (chasser, manger de la neige, faire des boules de neige) et répartition des animaux `guess` (montagne : aigle, ours, panthère ;
+  colline : python, d'après `Animaux évènement.wiki`). Banquise praticable à pied, campement interdit (`guess`).
+- **Animaux de Nowel** (`animals.yaml`) : les 9 fiches de `Animaux évènement.wiki` (`wiki`), niveau 0. Le Grinch n'est pas un animal
+  de rencontre : c'est la chasse de `nowel.yaml`.
+- **Actions** : « Manger de la neige » (Soif, `Actions.wiki` sans quantité : 5 à 20 %, 5 % d'énergie, `guess`) ; « Faire des boules de
+  neige » (1 à 3 boules, 2 %, `guess` : aucune source ne dit comment on les obtenait, les moufles étant hors d'atteinte). `retro_id`
+  5001-5044 (`guess`, plage 4c).
+- **Saison** : du 15/12 au 05/01 (`nowel.season`, `guess`), plus les dérogations de l'admin. « S'envoler pour l'île de Nowel » (0 %,
+  `wiki`) sur la crique sauvage de chaque île ; arrivée sur la crique I9 (`guess`) ; retour par « Rentrer de l'île de Nowel » sur I9
+  (nom `guess`) ou automatiquement à la fin de la saison, vers la case de départ. Le dauphin n'est pas proposé sur la crique de Nowel.
+- **Arbre de Nowel** : cadeaux bleu 20, jaune 80, rouge 150 sucres d'orge, vert 1 tête de Grinch (`wiki`) ; le lot est tiré au hasard
+  dans la liste du wiki (uniforme, `guess`). Les lots qui ne sont pas des objets extraits sont retirés (liste dans `extract-log.md`) :
+  le cadeau vert ne donne donc que 150 sucres d'orge (paquetage du légionnaire et malle de rosiesite non modélisés).
+- **Grinch** : case selon l'heure (`wiki`) ; il faut une fronde à neige et 5 boules de neige (`wiki`), la chasse les dépense et coûte
+  5 % (`guess`), sans combat (75 000 points de vie) ; elle donne une tête de Grinch. La fronde à neige est donnée à l'arrivée si le
+  joueur n'en a pas (`guess`, aucune source).
+- **Modérateurs** (B2, B7, E5, F8, G5, pseudos de l'équipe de 2008, `wiki`) : une boule de neige par modérateur (`guess`), le bonnet
+  de Nowel après les cinq, une seule fois. L'avancement est rangé dans `State.Quests["nowel_moderateurs"]` en attendant les quêtes
+  en données du plan 4b (Task 11).
+
+### Réveil des Anciens (`ancients.yaml`, généré)
+
+- **Journal des Anciens** : à partir du niveau 11, les objectifs de ressources, de PA et de chasse sont divisés par 2, arrondis au
+  supérieur (`wiki`), pour un joueur qui possède le Journal. La réduction est appliquée à la lecture, jamais stockée : une seule fois.
+- **Statues** : « Proposer son aide » sur la statue de chaque île (Journal requis, `wiki`) tire une offrande ; une seule en cours
+  (`wiki`), un autre Ancien refuse tant qu'elle n'est pas faite. **Contenu de l'offrande `guess`** : les ressources du monument de
+  l'Ancien (coquillages pour Karaho, sans recette de monument), chacune à `ancients.offering_share` (0,5) de l'objectif de cette
+  ressource au niveau courant, ou 20 par niveau si le niveau n'en demande pas.
+- **Points** : +2 à l'Ancien (+5 avec son monument), +1 à ses alliés, −2 à ses ennemis, jamais négatifs (`wiki`). Alliés et ennemis
+  lus sur `Cercle_des_Devotions.gif` (image du jeu, `retro`) : les voisins sur l'anneau sont alliés, les pointes de l'étoile ennemies
+  (Shaolan : Mokona, Karaho ; Mokona : Shaolan, Melanah ; Inaho : Karaho, Melanah ; Karaho : Inaho, Shaolan ; Melanah : Mokona,
+  Inaho). L'image dit Mokona « médecin » et Karaho « chasseur », le wiki l'inverse : le wiki (aptitudes, idoles) est gardé.
+- **Monuments** : leur construction exige 40 points chez l'Ancien (`forum:46409`). Ils ne sont plus tirés comme objectifs de niveau
+  générés (`guess`, pour ne pas bloquer un niveau sur des offrandes). « Faire une prière » au campement avec le monument : −25 points,
+  une idole (`wiki`), qui donne +1 à l'aptitude de l'Ancien.
+- **Aptitudes des Anciens** (`guess` pour les chiffres) : +0,02 par point sur le ramassage des ressources nommées par le wiki
+  (Symbiose : bois, feuille, pierre ; Colonisation : silex, pierre, fruits et légumes, os ; Main guérisseuse : coquillages ; Instinct
+  prédateur : poisson) ; Instinct prédateur : +1 d'attaque et +1 de chasse par point. **Non modélisés** : Génie logistique
+  (solidité, conservation), et pour Main guérisseuse les maladies, la sieste et les survivants ; Symbiose : feu et maîtrises.
+- **Page `devotions.html`** et lien « Dévotions » dans `#main-menu-div` : balisage `guess` d'après les règles « DEVOTION » de
+  `style.css` (`#imageAncien`, `#cadre<Ancien>`, `#dev<Ancien>`, `#detailBas`), aucune capture de la page.
+- `retro_id` des actions des Anciens : 5100-5124 (`guess`, plage 4c).

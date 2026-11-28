@@ -85,7 +85,12 @@
 
 ## Aptitudes
 
+- colonisation : aptitude des Anciens, montée seulement par son idole ; maximum 30 (guess, comme les autres)
+- genie_logistique : aptitude des Anciens, montée seulement par son idole ; maximum 30 (guess, comme les autres)
+- instinct_predateur : aptitude des Anciens, montée seulement par son idole ; maximum 30 (guess, comme les autres)
+- main_guerisseuse : aptitude des Anciens, montée seulement par son idole ; maximum 30 (guess, comme les autres)
 - medecine : 29 paliers illustrés au lieu de 30
+- symbiose : aptitude des Anciens, montée seulement par son idole ; maximum 30 (guess, comme les autres)
 
 ## Corrections
 
@@ -121,6 +126,7 @@
 - objet gant_gauche_en_cuir : "30913000.gif" absent des images archivées, remplacé par Gant_gauche_en_cuir.gif
 - objet gant_gauche_en_maille : "81278433.gif" absent des images archivées, remplacé par Gant_gauche_en_maille_.gif (nom de fichier proche)
 - objet gant_gauche_en_tissu : "38960753.gif" absent des images archivées, remplacé par Gant_gauche_en_tissu.gif
+- objet gobelet_a_cafe : "49820044.gif" absent des images archivées, remplacé par Gobelet_à_café.gif
 - objet griffe_droite_d_ours_blanc : "Griffedroiteours.gif" absent des images archivées, remplacé par Griffe_droite_d'ours_blanc.gif
 - objet griffe_gauche_d_ours_blanc : "Griffegaucheours.gif" absent des images archivées, remplacé par Griffe_gauche_d'ours_blanc.gif
 - objet hache_de_ceremonie : "600299.gif" absent des images archivées, remplacé par Hache_de_cérémonie.gif
@@ -169,6 +175,7 @@
 - objet livre_du_forgeron_2 : "Livre_forgeron_2.gif" absent des images archivées, remplacé par Livre_du_forgeron_2.gif
 - objet livre_du_forgeron_3 : "Livre_forgeron_3.gif" absent des images archivées, remplacé par Livre_du_forgeron_3.gif
 - objet livre_du_forgeron_4 : "61153051.gif" absent des images archivées, remplacé par Livre_du_forgeron_4.gif
+- objet lunettes_kaleidoscopiques : "71535233.gif" absent des images archivées, remplacé par Lunettes_kaléidoscopiques.gif
 - objet maillet_en_fonte : "18464623.gif" absent des images archivées, remplacé par Maillet_en_fonte.gif
 - objet manuel_de_survie_1 : "10026539.gif" absent des images archivées, remplacé par Manuel_de_survie_1.gif
 - objet manuel_de_survie_2 : "67220898.gif" absent des images archivées, remplacé par Manuel_de_survie_2.gif
@@ -183,13 +190,29 @@
 - objet sagaie_lourde : "35352569.gif" absent des images archivées, remplacé par Sagaie_lourde.gif
 - objet sarbacane_etrange : "56696334.gif" absent des images archivées, remplacé par Sarbacane_étrange.gif
 - objet slip_d_angelstar : "59929815.gif" absent des images archivées, remplacé par Slip_d'Angelstar.gif
+- objet touillette_a_cafe : "26568686.gif" absent des images archivées, remplacé par Touillette_à_café.gif
 - objet tube_d_aspirine : "Tube_aspirine.gif" absent des images archivées, remplacé par Tube_d'aspirine.gif
 - objet veste_brigandine : "69369086.gif" absent des images archivées, remplacé par Veste_brigandine.gif
 - objet veste_en_peau_d_ours_blanc : "Vesteours.gif" absent des images archivées, remplacé par Veste_en_peau_d'ours_blanc.gif
 
 ## Images manquantes
 
+- objet 1er_rouleau_de_rackham : "" absent des images archivées
+- objet 2eme_rouleau_de_rackham : "" absent des images archivées
+- objet 3eme_rouleau_de_rackham : "" absent des images archivées
+- objet 4eme_rouleau_de_rackham : "" absent des images archivées
+- objet 5eme_rouleau_de_rackham : "" absent des images archivées
+- objet anno_1487_le_29_decembre : "" absent des images archivées
+- objet defi_de_philouz : "" absent des images archivées
+- objet filet_a_papillons : "" absent des images archivées
+- objet grand_sac_a_papillons : "" absent des images archivées
+- objet grand_sac_a_papillons_plein : "" absent des images archivées
+- objet lettre_c_sur_un_bout_de_tissu : "" absent des images archivées
+- objet lettre_e_sur_un_bout_de_tissu : "" absent des images archivées
+- objet lettre_h_sur_un_bout_de_tissu : "" absent des images archivées
+- objet lettre_r_sur_un_bout_de_tissu : "" absent des images archivées
 - objet petit_moulin_a_eau_rudimentaire : "" absent des images archivées
+- objet saucisson_justin_boudou : "Saucisson_'Justin_Boudou'.gif" absent des images archivées
 
 ## Livres
 
@@ -233,11 +256,6 @@
 - animal renard : note « Donne +1 Graisse animale durant des évènements »
 - animal tatou : note « Donne +5 Graisse animale durant des évènements »
 - animal tigre : note « Donne +2 Graisse animale durant des évènements »
-- aptitude colonisation (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
-- aptitude genie_logistique (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
-- aptitude instinct_predateur (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
-- aptitude main_guerisseuse (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
-- aptitude symbiose (des Anciens) ignorée : se débloque au niveau 100 avec le Journal des Anciens
 - arbuste_a_guarana : action recolter_des_graines_de_guarana non modélisée, ignorée
 - artefact armoire_normande (Artefacts de ressource) ignoré : effet non modélisé
 - artefact baton_de_sourcier (Artefacts de caractéristiques) ignoré : effet non modélisé
@@ -290,9 +308,36 @@
 - recette pioche_de_mineur : condition « Aptitude Excavation: niveau 1 » non modélisée
 - recette potager : condition « Maîtrise de la Terre : 20 Maîtrise de l'Eau : 20 Culture : 1 » non modélisée
 
+## Nowel (plan 4c)
+
+- 9 animaux de Nowel (Animaux évènement.wiki), niveau 0
+- manger_de_la_neige (Actions.wiki) et faire_des_boules_de_neige (guess) ajoutées par l'étape Nowel
+- prendre_un_cadeau_bleu : lot "Bidon d'essence" ignoré (objet non extrait)
+- prendre_un_cadeau_bleu : lot "Bouteille d'alcool" ignoré (objet non extrait)
+- prendre_un_cadeau_bleu : lot "Fusée de détresse" ignoré (objet non extrait)
+- prendre_un_cadeau_bleu : lot "Hache" ignoré (objet non extrait)
+- prendre_un_cadeau_bleu : lot "Petit appeau" ignoré (objet non extrait)
+- prendre_un_cadeau_bleu : lot "Savon de Marseille" ignoré (objet non extrait)
+- prendre_un_cadeau_jaune : lot "Boîte de pansements" ignoré (objet non extrait)
+- prendre_un_cadeau_jaune : lot "Boîte à pharmacie" ignoré (objet non extrait)
+- prendre_un_cadeau_jaune : lot "Croquettes pour chien" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Armoire normande" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Boussole électronique" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Fil et aiguille" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Kit de couture" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Pierre d'affûtage" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Ramette de papier" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Squelette d'animal" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Statue grecque" ignoré (objet non extrait)
+- prendre_un_cadeau_vert : lot "Malle de rosiesite" ignoré (objet non extrait)
+- prendre_un_cadeau_vert : lot "Paquetage du légionnaire" ignoré (objet non extrait)
+- terrains enneigés (sans fiche dans Terrains.wiki) : nom et icône wiki ; couleur, actions et animaux guess
+- île générée depuis grids/nowel.txt (transcription de Carte_nowel.jpg, cases de bord guess)
+
 ## Objets et recettes
 
 - alambic_en_fer : livres divergents (fiche objet livre_de_chimie, Livres.wiki livre_de_metallurgie_4) ; livre_de_chimie retenu (majorité)
+- algues_gluantes (quete) est déjà une ressource ; pas d'objet créé
 - amidon : Coût de fabrication (map[casserole_en_tole:1 fruits_et_legumes:50], lot 2) l'emporte sur la fiche objet (map[casserole_en_tole:1 fruits_et_legumes:50], lot 5)
 - barque : catégorie tool (objet requis par une action ou barque)
 - bouclier_de_l_elu décrit aussi dans Vêtements ; fiche de Boucliers gardée
@@ -333,8 +378,19 @@
 - sabre_pirate décrit aussi dans Vêtements ; fiche de Armes gardée
 - tube_en_acier : livres divergents (Coût de fabrication livre_de_metallurgie_4, fiche objet livre_de_metallurgie_2, Livres.wiki livre_de_metallurgie_2) ; livre_de_metallurgie_2 retenu (majorité)
 
+## Pirogue de Haka
+
+- 24 offres communes et 3 offres de quête ; retro_id d'action 2000 à 2026 (guess)
+- non repris : offres en boîtes d'asticots (Haka menu, Haka burger, haka soda, haka frites) et cageot de citrouilles (« N'est plus disponible »)
+
+## Réveil des Anciens (plan 4c)
+
+- alliés et ennemis lus sur Cercle_des_Devotions.gif (retro) ; l'image donne « médecin » à Mokona et « chasseur » à Karaho, le wiki l'inverse : le wiki (aptitudes, idoles) est gardé
+- contenu des offrandes guess (ressources du monument de l'Ancien) ; bonus chiffrés des aptitudes dans config.yaml (ancients.bonus_per_point)
+
 ## Valeurs devinées
 
+- Pirogue de Haka : 12 offres tirées chaque lundi à 4:00 (haka.offers_per_week), troc à 0 % d'énergie (haka.energy)
 - abces : gravité 1 (guess, recherche §4)
 - angine : gravité 2 (guess, recherche §4)
 - asthme : gravité 3 (guess, recherche §4)
@@ -350,6 +406,7 @@
 - collet_tranchant : emplacement "outil" (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement
 - fievre : gravité 2 (guess, recherche §4)
 - grippe : gravité 4 (guess, recherche §4)
+- idoles des Anciens : retro_id d'objet 3061 à 3065 (guess) ; elles s'obtiennent par la prière (plan 4c), rien ne les donne encore
 - infection : gravité 2 (guess, recherche §4)
 - pecher : réussite et quantité de pêche tirées par le jeu (guess, recherche §3)
 - poison_leger : effet map[sante:-2] par heure (guess), le wiki indique « ??? »
@@ -366,6 +423,7 @@
 - se_deplacer : 2 % d'énergie hors jungle (guess)
 - se_laver : gain hygiene 5 à 20 (guess), absent du wiki
 - se_laver : risque de maladie de base 0.05 (guess, recherche §4)
+- événements : calendrier (week-end tiré avec events.weekend_chance, 0 à events.micro_per_day micro-événements par jour), 15 mini-événements et 18 micro-événements au catalogue
 
 ## Valeurs observées (retro)
 
@@ -390,6 +448,33 @@
 ## Vêtements
 
 - colonne de pantalon intitulée "Veste en cuir" sur Vêtements.wiki (peau d'ours blanc) ; renommée Pantalon en peau d'ours blanc
+
+## Événements
+
+- 2007 se termine... VIVE 2008 ! : effet non modélisé : armure de conquistador avalée par un animal marin (animal non précisé)
+- 2007 se termine... VIVE 2008 ! : effet non modélisé : baisse définitive de coûts de fabrication
+- 2007 se termine... VIVE 2008 ! : effet non modélisé : épée de cérémonie trouvable comme artefact (fouille non modélisée)
+- A la recherche du fruit autorisé : non repris (objets trouvables par la fouille (non modélisée))
+- Alors? bonne prise? : effet non modélisé : viande x10 au relevé des pièges (les pièges ne passent pas par le ramassage)
+- Challenge communautaire : non repris (récompenses communautaires hors jeu)
+- Challenges communautaire : non repris (récompenses communautaires hors jeu)
+- Intolérable vie de poisson : effet non modélisé : pêche x2 (« Pêcher » n'est pas un ramassage dans le remake)
+- J'ai vu le père K complètement rond derrière : non repris (bouteille d'alcool non modélisée)
+- L'AVENTURE C'EST ENCORE L'AVENTURE ! : non repris (points d'aventure sur tous les animaux (pas un butin d'objet))
+- L'or est présent sur l'île... : non repris (hygiène des bains (pas un ramassage))
+- La marée est drôlement haute... : non repris (plafond de coquillages, pas un multiplicateur)
+- La pêche miraculeuse ! : non repris (filets de pêche x10 (les pièges ne passent pas par le ramassage))
+- Ouverture annuelle de l'île de Nowel : non repris (Nowel (plan 4c))
+- Ouverture des ruines sur 650km! : non repris (ruines (plan 4b))
+- Rahan : effet non modélisé : construction des douches à moitié prix (coûts de fabrication non modulés)
+- Tous à la plage : effet non modélisé : limité aux plages (appliqué partout)
+- Tous à la plage : effet non modélisé : pêche x2 (« Pêcher » n'est pas un ramassage dans le remake)
+- Un service pas comme les autres ! : non repris (pêche x3 (« Pêcher » n'est pas un ramassage dans le remake))
+- Un week-end qui s'annonce important ! : non repris (offre de la Pirogue de Haka (sac de plantes, déjà au catalogue))
+- Week-end bidouille : effet non modélisé : fers d'outils trouvables avec « Chercher des objets civilisés » (fouille non modélisée)
+- Week-end criage : non repris (appel à l'aide et fusées de détresse (non modélisés))
+- Week-end de folie : non repris (chances de trouver certains objets (fouille non modélisée))
+- Week-end pour les petits niveaux : non repris (coûts de fabrication réduits (non modulés))
 
 ## Îles
 

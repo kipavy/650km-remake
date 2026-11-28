@@ -3,7 +3,7 @@ package extract
 // campBuildIDs are the ids of GET /jeu/fabriquer_campement.html?id=<n>, the construction link of campement.html, by camp
 // element (every recipe of category camp, plus the hamac which has none). 73 abri de fortune, 75 récupérateur d'eau and 405
 // hamac are read in the captures of the retro (retro); the others are a guess, frozen here (>= 6000, clear of the usable
-// objects 3000-3060 and the recipes 5000-5999): never renumber, a stale link would build something else. A new camp
+// objects 3000-3065 and the recipes 5000-5999): never renumber, a stale link would build something else. A new camp
 // recipe needs a line here, the extraction fails without it.
 var campBuildIDs = map[string]retroID{
 	"abri_de_fortune":                     {73, "retro"},

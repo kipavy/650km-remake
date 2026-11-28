@@ -439,8 +439,14 @@ func TestAptitudes(t *testing.T) {
 	if a := byID["medecine"]; !reflect.DeepEqual(a.Requires, map[string]int{"premiers_soins": 20, "maitrise_de_l_eau": 30, "maitrise_de_la_nature": 20}) {
 		t.Errorf("medecine = %+v", a)
 	}
-	if _, ok := byID["colonisation"]; ok {
-		t.Error("aptitudes des Anciens are not modeled")
+	// Plan 4: the aptitudes of the Ancients are extracted, marked ancient (raised only by their idol).
+	if a, ok := byID["colonisation"]; !ok || !a.Ancient || len(a.Requires) != 0 {
+		t.Errorf("colonisation = %+v", a)
+	}
+	for id, a := range byID {
+		if a.Ancient && !map[string]bool{"colonisation": true, "genie_logistique": true, "instinct_predateur": true, "main_guerisseuse": true, "symbiose": true}[id] {
+			t.Errorf("%s marked ancient", id)
+		}
 	}
 }
 
@@ -457,7 +463,7 @@ func TestDataLoads(t *testing.T) {
 		ids = append(ids, id)
 	}
 	sort.Strings(ids)
-	if !reflect.DeepEqual(ids, []string{"inaho", "karaho", "melanah", "mokona", "namoha", "shaolan"}) {
+	if !reflect.DeepEqual(ids, []string{"inaho", "karaho", "melanah", "mokona", "namoha", "nowel", "shaolan"}) {
 		t.Errorf("islands = %v", ids)
 	}
 }

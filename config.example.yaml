@@ -16,8 +16,8 @@ time:
 
 energy:
   mode: "hourly"           # retro, observed 2026-11-28: +regen at once on each tick, not continuous (V2: "continuous", regen: 15, every: "1h")
-  tick: "1h"               # guess: length of a tick, aligned on multiples of it from the local midnight (time.timezone). The readings
-                           # show no tick at 13:00 and one between 13:43 and 14:19: 2h (even hours) is not ruled out
+  tick: "1h"               # retro: one tick on each full hour (14:00, 15:00, 16:00 observed on 2026-11-28), aligned on
+                           # multiples of it from the local midnight. Unexplained: no tick at 13:00, 53 min after a coma wake-up
   regen: 30                # retro: +30 % per tick (V2: 15 %/h)
   every: "1h"              # continuous mode only: points regained every `every`
 
@@ -100,6 +100,40 @@ shop:                      # fictitious shop currency, research §5 (guesses)
   daily: 50                # points paid for each Paris date crossed
   cap: 500                 # the allowance never tops the balance above this (grants can)
   grant_max: 10000         # largest admin grant at once
+
+world:                     # living world (plan 4); the admin overrides live in the database, never here
+  seed: 650                # guess: seed of every draw of the world (Haka stock, ruin rooms, events)
+
+# --- plan 4a: daily events (events:) and Pirogue de Haka (haka:) ---
+events:                    # mini-événements (Friday 12:00 to Monday 12:00, wiki) and micro-événements; calendar guessed
+  weekend_chance: 0.5      # guess: chance that a week-end has a mini-événement
+  micro_per_day: 2         # guess: 0 to this many micro-événements a day
+  micro_from: 8            # guess: they start between micro_from:00 and micro_until:00 (Paris)
+  micro_until: 23
+  micro_min_minutes: 15    # wiki: they lasted from 15 min to about 2 h
+  micro_max_minutes: 120
+haka:                      # Pirogue de Haka
+  offers_per_week: 12      # guess: common offers drawn each Monday at 4:00 (Paris), the same on every island
+  energy: 0                # guess: energy cost of a trade
+
+# --- plan 4b: ruins (ruins:) ---
+# (reserved for plan 4b)
+
+# --- plan 4c: scratch tickets (tickets:), Nowel (nowel:), Réveil des Anciens (ancients:) ---
+# The ticket prizes and their weights (guess) are in data/tickets.yaml.
+nowel:
+  season:                  # guess: the wiki gives a first opening on 17/12/2008 « pour une quinzaine de jours »
+    from: 12-15            # MM-DD, first day (Europe/Paris)
+    until: 01-05           # MM-DD, last day included
+ancients:
+  offering: 2              # wiki: points to the Ancient of an offering
+  offering_monument: 5     # wiki: with its monument
+  ally: 1                  # wiki: +1 to its allies
+  enemy: 2                 # wiki: -2 to its enemies, never below 0
+  monument_needs: 40       # forum:46409: points to build a monument
+  prayer: 25               # forum:46409: points spent by a prayer (one idol)
+  offering_share: 0.5      # guess: an offering asks this share of the resource objectives of the current level
+  bonus_per_point: 0.02    # guess: bonus of an Ancient aptitude per point (like Scout)
 
 secure_cookies: false      # true behind a TLS reverse proxy: session and flash cookies get Secure
 

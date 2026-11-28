@@ -1,0 +1,52 @@
+{{define "content"}}
+{{/* Source : [J]messagerie.html:269-309 (sous-menu, #etat-boite, #liste-messages avec les en-têtes Sujet, De, Reçu le,
+     Actions ; .viewport vide). guess : les lignes de .viewport (mêmes classes .courrier-*, message-lu ou message-non-lu),
+     l'en-tête « À » et « Envoyé le » des Envoyés, le bouton Supprimer et le lien « Écrire un message ». */}}
+{{template "flash" .Flash}}
+<div style="height: 15px;"></div>
+
+<div id="menu-fabrication">
+    - <a href="/jeu/messagerie.html?id=0">Reçus</a>
+    | <a href="/jeu/messagerie.html?id=1">Envoyés</a>
+    -
+</div>
+
+        <div id="etat-boite">
+            Messages stockés : {{.Count}}/{{.Cap}}
+        </div>
+
+<div id="liste-messages">
+    <div class="menu-messages">
+        <div class="message-non-lu">
+            <div class="courrier-table">
+                <div class="courrier-enveloppe"></div>
+                <div class="courrier-sujet">Sujet</div>
+                {{if .Sent}}
+                        <div class="courrier-expediteur">À</div>
+                        <div class="courrier-date">Envoyé le</div>
+                {{else}}
+                        <div class="courrier-expediteur">De</div>
+                        <div class="courrier-date">Reçu le</div>
+                {{end}}
+                        <div class="courrier-action">Actions</div>
+            </div>
+        </div>
+    </div>
+    <div class="viewport">
+        {{range .Rows}}
+        <div class="{{if .Read}}message-lu{{else}}message-non-lu{{end}}">
+            <div class="courrier-table">
+                <div class="courrier-enveloppe"></div>
+                <div class="courrier-sujet"><a href="/jeu/lire_message.html?id={{.ID}}">{{.Subject}}</a></div>
+                <div class="courrier-expediteur">{{.Who}}</div>
+                <div class="courrier-date">{{.Date}}</div>
+                <div class="courrier-action"><form method="post" action="/jeu/supprimer_message.html" style="display:inline"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="id" value="{{.ID}}" /><input type="submit" value="Supprimer" class="submit" /></form></div>
+            </div>
+        </div>
+        {{end}}
+    </div>
+</div>
+<div style="width: 700px; text-align: center; margin-top: 10px;"><a href="/jeu/ecrire_message.html">Écrire un message</a></div>
+<div class="spacer2" ></div>
+<div style="height: 1px;"></div>
+{{end}}

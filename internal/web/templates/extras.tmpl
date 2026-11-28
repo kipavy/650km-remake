@@ -1,0 +1,31 @@
+{{/*
+  Page « Mini-jeux ». Source : sources/retro/2026-11-28-details/pages/jeu/extras.html:269-332 (trois tickets à gratter,
+  ids et classes d'origine, y compris les id répétés). Absents volontairement (§19) : le tir aux lapins, son tableau
+  #scorePersonnel et le classement .classement (SWF non capturé, noms de vrais joueurs).
+  guess : le message du ticket gratté en tête de page (la page de résultat d'origine n'est pas capturée) et la classe
+  « caution » de « Parties Restantes » à 0 (règle .infos_minijeu_droite .caution de style.css). À 0, le ticket n'est
+  plus un lien (guess).
+*/}}{{define "content"}}
+{{template "flash" .Flash}}
+<h2>Tickets à gratter</h2>
+<div class="souligne"></div>
+{{range .Tickets}}
+<div id="extras-texte-jeux">{{if .First}}
+    Chaque ticket de grattage est un mini-jeu qui vous permet de gagner <b>une fois par jour</b> des objets bonus!
+{{end}}</div>
+<div class="infos_minijeu_gauche">
+    <p>{{.Name}}</p>
+    <p class="soustitre">{{.Subtitle}}</p>
+</div>
+<div id="minijeu">
+    {{if gt .Left 0}}<a href="/jeu/gratter_ticket.html?minijeu={{.ID}}">
+        <img src="/media/7/images/ticket/sachets/extra_grattertticket.jpg" alt="{{.Alt}}" />
+    </a>{{else}}<img src="/media/7/images/ticket/sachets/extra_grattertticket.jpg" alt="{{.Alt}}" />{{end}}
+</div>
+<div class="infos_minijeu_droite">
+    <p class="titre">Parties Restantes:</p>
+    <p class="{{if gt .Left 0}}normal{{else}}caution{{end}}">{{.Left}}</p>
+</div>
+{{end}}
+<div class="spacer2" ></div>
+{{end}}

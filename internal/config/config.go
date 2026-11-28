@@ -33,6 +33,7 @@ type Config struct {
 	Traps                 TrapsConfig
 	Fishing               FishingConfig
 	Shop                  ShopConfig
+	World                 WorldConfig
 	Location              *time.Location
 	Listen                string
 	DB                    string
@@ -81,6 +82,7 @@ func Default() Config {
 		Traps:                 DefaultTraps(),
 		Fishing:               DefaultFishing(),
 		Shop:                  DefaultShop(),
+		World:                 DefaultWorld(),
 		Location:              loc,
 		Listen:                ":8650",
 		DB:                    "650km.db",

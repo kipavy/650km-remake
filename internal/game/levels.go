@@ -31,10 +31,10 @@ func findLevel(c *content.Content, n int) (content.Level, bool) {
 // levelObjectives returns the objectives of the current level: from the data, or generated and stored in s.
 func levelObjectives(s *State, c *content.Content) ([]content.Objective, bool) {
 	if lvl, ok := findLevel(c, s.Level); ok {
-		return lvl.Objectives, true
+		return journalObjectives(s, lvl.Objectives), true // Journal des Anciens (4c)
 	}
 	ensureObjectives(s, c)
-	return s.Objectives, s.ObjectivesLevel == s.Level && len(s.Objectives) > 0
+	return journalObjectives(s, s.Objectives), s.ObjectivesLevel == s.Level && len(s.Objectives) > 0
 }
 
 // Progress reports the objectives of the current level, in data (or generation) order. Beyond the
@@ -108,6 +108,8 @@ func allocate(s *State, c *content.Content, apt string, pts int) error {
 	switch {
 	case !ok:
 		return refuse("Aptitude inconnue.")
+	case a.Ancient:
+		return refuse("Seule une idole des Anciens fait progresser cette aptitude.")
 	case pts < 1:
 		return refuse("Nombre de points invalide.")
 	case pts > s.AptitudePoints:

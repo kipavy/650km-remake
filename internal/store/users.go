@@ -265,3 +265,61 @@ func (s *Store) StartItem(uid int64) (string, error) {
 	}
 	return v.String, nil
 }
+
+// CheckPassword is nil when pass is the password of uid, ErrBadCredentials otherwise.
+func (s *Store) CheckPassword(uid int64, pass string) error {
+	var hash string
+	err := s.db.QueryRow(`SELECT pass_hash FROM users WHERE id = ?`, uid).Scan(&hash)
+	if errors.Is(err, sql.ErrNoRows) {
+		bcrypt.CompareHashAndPassword(dummyHash, []byte(pass))
+		return ErrBadCredentials
+	}
+	if err != nil {
+		return err
+	}
+	if bcrypt.CompareHashAndPassword([]byte(hash), []byte(pass)) != nil {
+		return ErrBadCredentials
+	}
+	return nil
+}
+
+// ChangePassword replaces the password of uid after checking the old one (the rules of Register apply to the new one),
+// and ends his other sessions: only the session keepToken stays (guess).
+func (s *Store) ChangePassword(uid int64, old, pass, keepToken string) error {
+	if utf8.RuneCountInString(pass) < minPassLen {
+		return ErrPasswordTooShort
+	}
+	if len(pass) > maxPassBytes {
+		return ErrPasswordTooLong
+	}
+	if err := s.CheckPassword(uid, old); err != nil {
+		return err
+	}
+	hash, err := bcrypt.GenerateFromPassword([]byte(pass), bcrypt.DefaultCost)
+	if err != nil {
+		return err
+	}
+	return s.immediate(func(ctx context.Context, c *sql.Conn) error {
+		if _, err := c.ExecContext(ctx, `UPDATE users SET pass_hash = ? WHERE id = ?`, string(hash), uid); err != nil {
+			return err
+		}
+		_, err := c.ExecContext(ctx, `DELETE FROM sessions WHERE user_id = ? AND token <> ?`, uid, keepToken)
+		return err
+	})
+}
+
+// DeleteUser deletes an account. The foreign keys remove his player, sessions and social rows (friends, invitations,
+// blacklists, trades, options, received messages); the messages he sent stay, without sender. The administration
+// (plan 5) reuses it.
+func (s *Store) DeleteUser(uid int64) error {
+	return s.immediate(func(ctx context.Context, c *sql.Conn) error {
+		res, err := c.ExecContext(ctx, `DELETE FROM users WHERE id = ?`, uid)
+		if err != nil {
+			return err
+		}
+		if n, _ := res.RowsAffected(); n != 1 {
+			return ErrNoUser
+		}
+		return nil
+	})
+}

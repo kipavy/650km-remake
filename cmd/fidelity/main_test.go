@@ -107,12 +107,12 @@ func TestConfigGuessKeysParsed(t *testing.T) {
 	for _, k := range keys {
 		has[k] = true
 	}
-	for _, want := range []string{"gather.small", "traps.yield_max.collet", "hunt.encounter_base", "decay.faim", "energy.tick"} {
+	for _, want := range []string{"gather.small", "traps.yield_max.collet", "hunt.encounter_base", "decay.faim"} {
 		if !has[want] {
 			t.Errorf("%s not listed: %v", want, keys)
 		}
 	}
-	for _, not := range []string{"coma.duration", "decay", "traps.yield_max", "listen", "hunt.rounds"} {
+	for _, not := range []string{"coma.duration", "decay", "traps.yield_max", "listen", "hunt.rounds", "energy.tick"} {
 		if has[not] {
 			t.Errorf("%s listed", not)
 		}
