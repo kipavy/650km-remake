@@ -421,4 +421,64 @@ _(Section réservée au plan 4b.)_
 
 ## Plan 4c — tickets, Nowel, Réveil des Anciens
 
-_(Section réservée au plan 4c.)_
+### Tickets à gratter (`tickets.yaml`, écrit à la main)
+
+- **Page `extras.html`** (« Mini-jeux ») : les trois tickets du rétro (`[J]extras.html:269-332`, ids, classes et textes `retro`),
+  gratuits, un par jeu et par jour, remis à zéro à minuit (heure de Paris, `forum:37205`). Le tir aux lapins, son tableau et le
+  classement des joueurs ne sont pas repris (SWF non capturé, noms de vrais joueurs). La page reste ouverte pendant le coma, comme
+  dans la capture du rétro ; on peut y gratter.
+- **Lots** : thé 0, 1, 2 ou 3 sachets et stèle 0, 10, 50 ou 100 PA (`wiki`) ; coffre d'abondance : une ressource de base tirée au
+  hasard, 10 à 50 unités (`guess`). **Probabilités `guess`** (réglables dans `tickets.yaml`) : stèle 50/35/12/3 %, thé 40/40/15/5 %,
+  coffre gagnant 40 %.
+- **`gratter_ticket.html?minijeu=`** : même protection que les GET d'action (`Sec-Fetch-Site`, `Referer`), un `minijeu` inconnu est
+  refusé. La page de résultat d'origine n'est pas capturée : le message s'affiche en tête de `extras.html` (`guess`), et un ticket
+  déjà gratté n'est plus un lien, avec « Parties Restantes » en rouge (`.caution`, règle de `style.css`).
+
+### Nowel (`islands/nowel.yaml`, `nowel.yaml`, générés)
+
+- **Île** : grille transcrite de `Carte_nowel.jpg` (`internal/extract/grids/nowel.txt`) aux comptes du wiki (42 banquises, 20 plaines,
+  14 collines, 3 montagnes enneigées, Arbre de Nowel E5, crique sauvage I9). La carte n'a pas de légende : les cases de bord
+  (C3, F2, G2, H4, H7 en banquise, G8 en plaine) sont tranchées pour tenir les comptes (`guess`).
+- **Terrains enneigés** (`terrains.yaml`, ajoutés par l'étape Nowel de l'extracteur) : nom et icône `wiki` ; couleur, actions
+  (chasser, manger de la neige, faire des boules de neige) et répartition des animaux `guess` (montagne : aigle, ours, panthère ;
+  colline : python, d'après `Animaux évènement.wiki`). Banquise praticable à pied, campement interdit (`guess`).
+- **Animaux de Nowel** (`animals.yaml`) : les 9 fiches de `Animaux évènement.wiki` (`wiki`), niveau 0. Le Grinch n'est pas un animal
+  de rencontre : c'est la chasse de `nowel.yaml`.
+- **Actions** : « Manger de la neige » (Soif, `Actions.wiki` sans quantité : 5 à 20 %, 5 % d'énergie, `guess`) ; « Faire des boules de
+  neige » (1 à 3 boules, 2 %, `guess` : aucune source ne dit comment on les obtenait, les moufles étant hors d'atteinte). `retro_id`
+  5001-5044 (`guess`, plage 4c).
+- **Saison** : du 15/12 au 05/01 (`nowel.season`, `guess`), plus les dérogations de l'admin. « S'envoler pour l'île de Nowel » (0 %,
+  `wiki`) sur la crique sauvage de chaque île ; arrivée sur la crique I9 (`guess`) ; retour par « Rentrer de l'île de Nowel » sur I9
+  (nom `guess`) ou automatiquement à la fin de la saison, vers la case de départ. Le dauphin n'est pas proposé sur la crique de Nowel.
+- **Arbre de Nowel** : cadeaux bleu 20, jaune 80, rouge 150 sucres d'orge, vert 1 tête de Grinch (`wiki`) ; le lot est tiré au hasard
+  dans la liste du wiki (uniforme, `guess`). Les lots qui ne sont pas des objets extraits sont retirés (liste dans `extract-log.md`) :
+  le cadeau vert ne donne donc que 150 sucres d'orge (paquetage du légionnaire et malle de rosiesite non modélisés).
+- **Grinch** : case selon l'heure (`wiki`) ; il faut une fronde à neige et 5 boules de neige (`wiki`), la chasse les dépense et coûte
+  5 % (`guess`), sans combat (75 000 points de vie) ; elle donne une tête de Grinch. La fronde à neige est donnée à l'arrivée si le
+  joueur n'en a pas (`guess`, aucune source).
+- **Modérateurs** (B2, B7, E5, F8, G5, pseudos de l'équipe de 2008, `wiki`) : une boule de neige par modérateur (`guess`), le bonnet
+  de Nowel après les cinq, une seule fois. L'avancement est rangé dans `State.Quests["nowel_moderateurs"]` en attendant les quêtes
+  en données du plan 4b (Task 11).
+
+### Réveil des Anciens (`ancients.yaml`, généré)
+
+- **Journal des Anciens** : à partir du niveau 11, les objectifs de ressources, de PA et de chasse sont divisés par 2, arrondis au
+  supérieur (`wiki`), pour un joueur qui possède le Journal. La réduction est appliquée à la lecture, jamais stockée : une seule fois.
+- **Statues** : « Proposer son aide » sur la statue de chaque île (Journal requis, `wiki`) tire une offrande ; une seule en cours
+  (`wiki`), un autre Ancien refuse tant qu'elle n'est pas faite. **Contenu de l'offrande `guess`** : les ressources du monument de
+  l'Ancien (coquillages pour Karaho, sans recette de monument), chacune à `ancients.offering_share` (0,5) de l'objectif de cette
+  ressource au niveau courant, ou 20 par niveau si le niveau n'en demande pas.
+- **Points** : +2 à l'Ancien (+5 avec son monument), +1 à ses alliés, −2 à ses ennemis, jamais négatifs (`wiki`). Alliés et ennemis
+  lus sur `Cercle_des_Devotions.gif` (image du jeu, `retro`) : les voisins sur l'anneau sont alliés, les pointes de l'étoile ennemies
+  (Shaolan : Mokona, Karaho ; Mokona : Shaolan, Melanah ; Inaho : Karaho, Melanah ; Karaho : Inaho, Shaolan ; Melanah : Mokona,
+  Inaho). L'image dit Mokona « médecin » et Karaho « chasseur », le wiki l'inverse : le wiki (aptitudes, idoles) est gardé.
+- **Monuments** : leur construction exige 40 points chez l'Ancien (`forum:46409`). Ils ne sont plus tirés comme objectifs de niveau
+  générés (`guess`, pour ne pas bloquer un niveau sur des offrandes). « Faire une prière » au campement avec le monument : −25 points,
+  une idole (`wiki`), qui donne +1 à l'aptitude de l'Ancien.
+- **Aptitudes des Anciens** (`guess` pour les chiffres) : +0,02 par point sur le ramassage des ressources nommées par le wiki
+  (Symbiose : bois, feuille, pierre ; Colonisation : silex, pierre, fruits et légumes, os ; Main guérisseuse : coquillages ; Instinct
+  prédateur : poisson) ; Instinct prédateur : +1 d'attaque et +1 de chasse par point. **Non modélisés** : Génie logistique
+  (solidité, conservation), et pour Main guérisseuse les maladies, la sieste et les survivants ; Symbiose : feu et maîtrises.
+- **Page `devotions.html`** et lien « Dévotions » dans `#main-menu-div` : balisage `guess` d'après les règles « DEVOTION » de
+  `style.css` (`#imageAncien`, `#cadre<Ancien>`, `#dev<Ancien>`, `#detailBas`), aucune capture de la page.
+- `retro_id` des actions des Anciens : 5100-5124 (`guess`, plage 4c).

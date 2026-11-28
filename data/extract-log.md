@@ -308,6 +308,32 @@
 - recette pioche_de_mineur : condition « Aptitude Excavation: niveau 1 » non modélisée
 - recette potager : condition « Maîtrise de la Terre : 20 Maîtrise de l'Eau : 20 Culture : 1 » non modélisée
 
+## Nowel (plan 4c)
+
+- 9 animaux de Nowel (Animaux évènement.wiki), niveau 0
+- manger_de_la_neige (Actions.wiki) et faire_des_boules_de_neige (guess) ajoutées par l'étape Nowel
+- prendre_un_cadeau_bleu : lot "Bidon d'essence" ignoré (objet non extrait)
+- prendre_un_cadeau_bleu : lot "Bouteille d'alcool" ignoré (objet non extrait)
+- prendre_un_cadeau_bleu : lot "Fusée de détresse" ignoré (objet non extrait)
+- prendre_un_cadeau_bleu : lot "Hache" ignoré (objet non extrait)
+- prendre_un_cadeau_bleu : lot "Petit appeau" ignoré (objet non extrait)
+- prendre_un_cadeau_bleu : lot "Savon de Marseille" ignoré (objet non extrait)
+- prendre_un_cadeau_jaune : lot "Boîte de pansements" ignoré (objet non extrait)
+- prendre_un_cadeau_jaune : lot "Boîte à pharmacie" ignoré (objet non extrait)
+- prendre_un_cadeau_jaune : lot "Croquettes pour chien" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Armoire normande" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Boussole électronique" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Fil et aiguille" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Kit de couture" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Pierre d'affûtage" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Ramette de papier" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Squelette d'animal" ignoré (objet non extrait)
+- prendre_un_cadeau_rouge : lot "Statue grecque" ignoré (objet non extrait)
+- prendre_un_cadeau_vert : lot "Malle de rosiesite" ignoré (objet non extrait)
+- prendre_un_cadeau_vert : lot "Paquetage du légionnaire" ignoré (objet non extrait)
+- terrains enneigés (sans fiche dans Terrains.wiki) : nom et icône wiki ; couleur, actions et animaux guess
+- île générée depuis grids/nowel.txt (transcription de Carte_nowel.jpg, cases de bord guess)
+
 ## Objets et recettes
 
 - alambic_en_fer : livres divergents (fiche objet livre_de_chimie, Livres.wiki livre_de_metallurgie_4) ; livre_de_chimie retenu (majorité)
@@ -356,6 +382,11 @@
 
 - 24 offres communes et 3 offres de quête ; retro_id d'action 2000 à 2026 (guess)
 - non repris : offres en boîtes d'asticots (Haka menu, Haka burger, haka soda, haka frites) et cageot de citrouilles (« N'est plus disponible »)
+
+## Réveil des Anciens (plan 4c)
+
+- alliés et ennemis lus sur Cercle_des_Devotions.gif (retro) ; l'image donne « médecin » à Mokona et « chasseur » à Karaho, le wiki l'inverse : le wiki (aptitudes, idoles) est gardé
+- contenu des offrandes guess (ressources du monument de l'Ancien) ; bonus chiffrés des aptitudes dans config.yaml (ancients.bonus_per_point)
 
 ## Valeurs devinées
 

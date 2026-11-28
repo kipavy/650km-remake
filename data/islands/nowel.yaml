@@ -1,0 +1,24 @@
+id: nowel
+name: Nowel
+start: false
+grid:
+  - [banquise, banquise, banquise, banquise, plaine_enneigee, banquise, banquise, banquise, banquise]
+  - [banquise, banquise, banquise, plaine_enneigee, colline_enneigee, colline_enneigee, plaine_enneigee, banquise, banquise]
+  - [banquise, banquise, banquise, colline_enneigee, plaine_enneigee, plaine_enneigee, plaine_enneigee, banquise, banquise]
+  - [banquise, banquise, colline_enneigee, colline_enneigee, plaine_enneigee, plaine_enneigee, colline_enneigee, colline_enneigee, banquise]
+  - [banquise, banquise, plaine_enneigee, plaine_enneigee, arbre_de_nowel, plaine_enneigee, plaine_enneigee, banquise, banquise]
+  - [banquise, banquise, plaine_enneigee, plaine_enneigee, plaine_enneigee, colline_enneigee, colline_enneigee, colline_enneigee, banquise]
+  - [banquise, banquise, colline_enneigee, plaine_enneigee, plaine_enneigee, plaine_enneigee, plaine_enneigee, plaine_enneigee, banquise]
+  - [banquise, colline_enneigee, colline_enneigee, banquise, montagne_enneigee, montagne_enneigee, banquise, colline_enneigee, banquise]
+  - [banquise, banquise, banquise, banquise, montagne_enneigee, banquise, banquise, banquise, crique_sauvage]
+special:
+  E5: arbre_de_nowel
+  I9: crique_sauvage
+map_image: Carte_nowel.jpg
+map_grid:
+  x: 50
+  "y": 47
+  cell: 69.9
+  width: 700
+  height: 700
+source: wiki

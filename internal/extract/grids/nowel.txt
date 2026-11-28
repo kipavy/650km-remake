@@ -1,0 +1,16 @@
+# Nowel — transcrit de sources/wiki/images/Carte_nowel.jpg (700x700, quadrillage de 70 px à partir de (50, 47)) ;
+# la carte n'a pas de légende. Contraintes du wiki (Nowel.wiki) : 42 banquises, 20 plaines enneigées, 14 collines
+# enneigées, 3 montagnes enneigées, Arbre de Nowel en E5, crique sauvage en I9.
+# Lecture : banquise = glace blanche autour du sapin ; plaine = glace bleutée du sapin ; colline = taches vertes ;
+# montagne = rochers bruns. Cases de bord tranchées pour tenir les comptes du wiki (guess) : C3, F2, G2, H4 et H7,
+# à moitié sur le sapin, sont lues banquise ; G8 (vert et glace) est lue plaine, H8 colline. Le sprite rétro
+# media/7/images/carte/nowel.gif (cases réduites de la même carte) confirme les montagnes H5, H6 et I5.
+banquise banquise banquise banquise plaine_enneigee banquise banquise banquise banquise
+banquise banquise banquise plaine_enneigee colline_enneigee colline_enneigee plaine_enneigee banquise banquise
+banquise banquise banquise colline_enneigee plaine_enneigee plaine_enneigee plaine_enneigee banquise banquise
+banquise banquise colline_enneigee colline_enneigee plaine_enneigee plaine_enneigee colline_enneigee colline_enneigee banquise
+banquise banquise plaine_enneigee plaine_enneigee arbre_de_nowel plaine_enneigee plaine_enneigee banquise banquise
+banquise banquise plaine_enneigee plaine_enneigee plaine_enneigee colline_enneigee colline_enneigee colline_enneigee banquise
+banquise banquise colline_enneigee plaine_enneigee plaine_enneigee plaine_enneigee plaine_enneigee plaine_enneigee banquise
+banquise colline_enneigee colline_enneigee banquise montagne_enneigee montagne_enneigee banquise colline_enneigee banquise
+banquise banquise banquise banquise montagne_enneigee banquise banquise banquise crique_sauvage

@@ -463,7 +463,7 @@ func TestDataLoads(t *testing.T) {
 		ids = append(ids, id)
 	}
 	sort.Strings(ids)
-	if !reflect.DeepEqual(ids, []string{"inaho", "karaho", "melanah", "mokona", "namoha", "shaolan"}) {
+	if !reflect.DeepEqual(ids, []string{"inaho", "karaho", "melanah", "mokona", "namoha", "nowel", "shaolan"}) {
 		t.Errorf("islands = %v", ids)
 	}
 }

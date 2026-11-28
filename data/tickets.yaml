@@ -1,0 +1,56 @@
+# Tickets à gratter (plan 4c) : fichier écrit à la main (non généré par l'extracteur), comme shop.yaml.
+# Page extras.html du rétro capturée le 28/11/2026 ([J]extras.html:269-332) : trois tickets, un par jeu et par jour,
+# gratuits (aucune monnaie, ni réelle ni fictive). Lots : wiki « Tickets à gratter ». Les poids des lots sont tous
+# guess (aucune source ne donne de probabilité ; barème de docs/research/2026-11-27-mecaniques.md §9) : un lot est tiré
+# avec la probabilité poids / somme des poids du jeu. Un lot sans objet, ni PA, ni ressource est un ticket perdant.
+games:
+  - id: grattageRessource
+    name: Le coffre d'abondance.
+    subtitle: (ressources)
+    alt: Gratter pour Ressources
+    source: retro
+    note: "Le wiki dit seulement « des ressources ajoutées dans l'inventaire » : une ressource de base tirée au hasard, de 10 à 50 unités (guess)."
+    prizes:
+      - weight: 60
+        source: guess
+      - weight: 40
+        pool: [bois, coquillage, feuille, fruits_et_legumes, os, pierre, poisson, silex, tissu, tole, viande]
+        min: 10
+        max: 50
+        source: guess
+  - id: grattageSachet
+    name: Le thé ça gratte !
+    subtitle: (sachets de thé)
+    alt: Gratter pour Sachets de Thé
+    source: retro
+    note: "Lots du wiki : rien, 1, 2 ou 3 sachets de thé (le Grimoire, forum:46409, ne cite que 0, 1 ou 3)."
+    prizes:
+      - weight: 40
+        source: wiki
+      - weight: 40
+        items: {sachet_de_the: 1}
+        source: wiki
+      - weight: 15
+        items: {sachet_de_the: 2}
+        source: wiki
+      - weight: 5
+        items: {sachet_de_the: 3}
+        source: wiki
+  - id: grattageAventure
+    name: La stèle des aventuriers !
+    subtitle: (points d'aventure)
+    alt: Gratter pour Points d'Aventure
+    source: retro
+    note: "Lots du wiki : rien, 10, 50 ou 100 points d'aventure, ajoutés aux objets de quête."
+    prizes:
+      - weight: 50
+        source: wiki
+      - weight: 35
+        ap: 10
+        source: wiki
+      - weight: 12
+        ap: 50
+        source: wiki
+      - weight: 3
+        ap: 100
+        source: wiki

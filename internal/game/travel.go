@@ -47,9 +47,11 @@ func criquePos(c *content.Content, island string) (Pos, bool) {
 	return Pos{}, false
 }
 
+// onCrique reports whether the player stands on a crique sauvage the dolphin serves: not the one of Nowel, left by
+// its own flight (plan 4c).
 func onCrique(s *State, c *content.Content) bool {
 	id, ok := c.CellTerrain(s.Pos.Island, s.Pos.Row, s.Pos.Col)
-	return ok && id == CriqueTerrain
+	return ok && id == CriqueTerrain && s.Pos.Island != nowelIsland
 }
 
 // islandLocked: Namoha waits for its quest (travel.namoha_open), Nowel is never reached by dolphin.
