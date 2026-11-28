@@ -15,8 +15,10 @@ time:
   timezone: "Europe/Paris"
 
 energy:
-  regen: 30                # points regained every `every`
-  every: "30m"             # guess: aligned on the hour / half hour
+  mode: "hourly"           # retro, observed in play 2026-11-28: +regen at once on every full hour (time.timezone), not continuous
+                           # V2 (2009): "continuous" with regen: 15 and every: "1h"
+  regen: 30                # retro: +30 % per full hour (V2: 15 %/h)
+  every: "1h"              # continuous mode only: points regained every `every`
 
 decay:                     # guess: ticks aligned on the hour / half hour
   faim: 2
@@ -24,7 +26,7 @@ decay:                     # guess: ticks aligned on the hour / half hour
   hygiene: 1
 
 coma:
-  duration: "4h"
+  duration: "1h"           # retro (coma.html:272); V2: 4h
   wake_vitals: 50          # santé, faim, soif, hygiène at wake-up; énergie goes to 100 (forum:46409)
 
 gather:                    # normal = round(randint(base) x (1 + bonus)), bonus capped at bonus_cap

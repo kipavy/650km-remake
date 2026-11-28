@@ -63,3 +63,20 @@ func daysCrossed(lastDay, today string, loc *time.Location) int {
 	}
 	return n
 }
+
+// localHourFloor is the start of the full hour of t in loc (zones with a half-hour offset have their own full hours).
+func localHourFloor(t time.Time, loc *time.Location) time.Time {
+	_, off := t.In(loc).Zone()
+	shift := time.Duration(off%3600) * time.Second
+	return t.Add(shift).Truncate(time.Hour).Add(-shift)
+}
+
+// localHourTicks counts the full hours of loc crossed between last and now. Hours are absolute durations, so a
+// daylight-saving change (23 or 25 hour days) neither adds nor drops a tick.
+func localHourTicks(last, now time.Time, loc *time.Location) int {
+	n := localHourFloor(now, loc).Sub(localHourFloor(last, loc)) / time.Hour
+	if n < 0 {
+		return 0
+	}
+	return int(n)
+}

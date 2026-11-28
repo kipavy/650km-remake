@@ -122,7 +122,7 @@ func TestUsableItems(t *testing.T) {
 	}
 	want := map[string]content.ItemUse{
 		"sachet_de_the":             {Vital: map[content.Vital]int{content.Energie: 30}},
-		"graines_de_guarana":        {Vital: map[content.Vital]int{content.Energie: 50}},
+		"graines_de_guarana":        {Vital: map[content.Vital]int{content.Energie: 50}, MaxEnergy: 50},
 		"barre_de_cereales":         {Vital: map[content.Vital]int{content.Faim: 30}},
 		"cafe_chaud":                {Vital: map[content.Vital]int{content.Sante: 100, content.Faim: 100, content.Soif: 100, content.Hygiene: 100}},
 		"baril_de_vin":              {Vital: map[content.Vital]int{content.Sante: 50, content.Soif: 50, content.Hygiene: -50}},

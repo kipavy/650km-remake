@@ -631,8 +631,10 @@
   marine: false
   camp_allowed: false
   actions:
-    - ramasser_des_toles
-    - ramasser_du_tissu
+    - rechercher_de_la_tole
+    - rechercher_du_tissu
+    - chercher_des_survivants
+    - rechercher_un_objet_civilise
   animals:
     - belette
     - chevre
@@ -698,7 +700,7 @@
   actions:
     - pecher
     - chasser_un_animal_marin
-    - ramasser_du_tissu
+    - rechercher_du_tissu
     - recuperer_des_bouts_de_bateau
   animals:
     - crabe

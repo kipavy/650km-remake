@@ -9,7 +9,7 @@ import (
 var (
 	validSources    = map[string]bool{"retro": true, "wiki": true, "forum": true, "guess": true}
 	validVitals     = map[Vital]bool{Faim: true, Soif: true, Hygiene: true, Sante: true, Energie: true}
-	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true, "trap_place": true, "trap_collect": true, "fish": true}
+	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true, "trap_place": true, "trap_collect": true, "fish": true, "search": true}
 	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true}
 	validQuantity   = map[string]bool{"": true, "normal": true, "high": true, "small": true}
 	validWeaponType = map[string]bool{"": true, "hast": true, "distance": true, "corps_a_corps": true}
@@ -178,6 +178,9 @@ func (c *Content) Validate() error {
 			case (a.Kind == "trap_place" || a.Kind == "trap_collect") && item.TrapUses <= 0:
 				v.add("actions.yaml", id, "items: %q is not a trap (no trap_uses)", it)
 			}
+		}
+		if a.Kind == "search" && a.Message == "" {
+			v.add("actions.yaml", id, "search action needs a message")
 		}
 		switch a.Kind {
 		case "trap_place", "trap_collect", "fish":

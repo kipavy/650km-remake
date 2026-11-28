@@ -82,6 +82,8 @@ type Action struct {
 	OncePerDay bool    `yaml:"once_per_day,omitempty"`
 	// GainPerLevel is the vital gain per level of the camp equipment used.
 	GainPerLevel int `yaml:"gain_per_level,omitempty"`
+	// Message is the text of a "search" action, which finds nothing yet (crash site).
+	Message string `yaml:"message,omitempty"`
 	// Items lists the accepted items, any one of them (traps for trap_place and
 	// trap_collect, fishing tools for fish).
 	Items  []string `yaml:"items,omitempty"`
@@ -128,6 +130,8 @@ type ItemUse struct {
 	Cures              []string `yaml:"cures,omitempty"`
 	ReduceDiseaseHours int      `yaml:"reduce_disease_hours,omitempty"`
 	LeaveComa          bool     `yaml:"leave_coma,omitempty"`
+	// MaxEnergy, when > 0, makes the item usable only while the energy is at most that (guarana: 50, retro).
+	MaxEnergy int `yaml:"max_energy,omitempty"`
 	// Gather maps resource ids to a gathering bonus (0.1 = +10 %) lasting DurationHours.
 	Gather        map[string]float64 `yaml:"gather,omitempty"`
 	DurationHours int                `yaml:"duration_hours,omitempty"`

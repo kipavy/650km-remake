@@ -358,6 +358,10 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		return huntAction(s, c, cfg, r, act, now, res)
 	case "gather":
 		return gather(s, c, cfg, r, act, res)
+	case "search":
+		// Crash-site searches that find nothing yet (retro: « Vous n'avez rien trouvé »); the gains are a guess.
+		s.Vitals[content.Energie] -= act.Energy
+		res.Messages = append(res.Messages, act.Message)
 	case "trap_place":
 		return placeTrap(s, c, cfg, act, in.Item, now, res)
 	case "trap_collect":
@@ -384,9 +388,12 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 			return refuse("Impossible d'installer un campement ici.")
 		}
 		p := s.Pos
+		s.Vitals[content.Energie] -= act.Energy
 		s.Camp = &p
 		visit(s, p)
-		res.Messages = append(res.Messages, "Vous installez votre campement.")
+		// Retro: « Vous récupérez 1 campement ». The camp itself is s.Camp, not an inventory item.
+		res.Found = map[string]int{"campement": 1}
+		res.Messages = append(res.Messages, "Vous trouvez 1 x campement.")
 		// Wiki (Hamac): « Vient avec le Campement une fois construit ».
 		if _, ok := c.Items[NapItem]; ok {
 			s.Inventory[NapItem]++

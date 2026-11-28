@@ -139,7 +139,7 @@ func Report(c *content.Content, cfg config.Config) string {
 		{"books.other_chance", fmt.Sprint(cfg.BookOtherChance)},
 		{"travel.energy", fmt.Sprint(cfg.Travel.Energy)},
 		{"craft_energy", fmt.Sprint(cfg.CraftEnergy)},
-		{"energy.every (alignement heure / demi-heure)", cfg.EnergyRegenEvery.String()},
+		{"energy.every (mode continu seulement ; le palier horaire est retro)", cfg.EnergyRegenEvery.String()},
 		{"decay.faim / soif / hygiene (alignement heure / demi-heure)", fmt.Sprintf("%d / %d / %d", cfg.Decay[content.Faim], cfg.Decay[content.Soif], cfg.Decay[content.Hygiene])},
 	}
 	for _, r := range rows {

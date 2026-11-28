@@ -19,7 +19,6 @@
 - chercher_des_amis (site_de_crash)
 - chercher_des_mineraux (colline, cratere, marais, montagne, pic_du_volcan, source, volcan)
 - chercher_des_objets_civilises (site_de_crash)
-- chercher_des_survivants (ruine, statue_de_l_ancien)
 - chercher_du_sable_vert (source)
 - claquer_du_talon (cratere, montagne, volcan)
 - cueillir_des_plantes (arbre_creux, clairiere, colline, desert, desert_aride, foret_dense, grotte, grotte_humide, jungle, lisiere, marais, montagne, pic_du_volcan, plage, plaine, source, volcan)
@@ -93,6 +92,7 @@
 - Coût de fabrication, ligne moule_en_sable_a_vert_pour_gros_fer_de_masse ignorée : lignes petit/gros fer de masse inversées (liens croisés ; les totaux de la même page, Bidouilles de fonderie et Livres.wiki donnent 100 argile + 100 sable à vert, Livre du forgeron 3)
 - Coût de fabrication, ligne moule_en_sable_a_vert_pour_petit_fer_de_masse ignorée : lignes petit/gros fer de masse inversées (liens croisés ; les totaux de la même page, Bidouilles de fonderie et Livres.wiki donnent 50 argile + 50 sable à vert, Livre du forgeron 2)
 - boire_de_l_eau_salee : pas de risque de maladie malgré la note du wiki — le Grimoire (forum:46409) n'en signale pas, recherche §4 : eau salée 0
+- graines_de_guarana : effet seulement si énergie ≤ 50 % (retro, boutique.html:300), le wiki n'en parle pas
 - ilot : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — Melanah : 7 lagons + l'îlot = 8 maritimes
 - rocher_pourpre : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — Namoha : 18 lagons + le rocher pourpre = 19 maritimes ; « jumeau » du Lagon
 
@@ -362,6 +362,20 @@
 - se_baigner_en_eau_vive : risque de maladie de base 0.05 (guess, recherche §4)
 - se_laver : gain hygiene 5 à 20 (guess), absent du wiki
 - se_laver : risque de maladie de base 0.05 (guess, recherche §4)
+
+## Valeurs observées (retro)
+
+- ceuillir_des_fruits : quantité 1 à 10
+- chercher_des_survivants : message observé, gains devinés (guess, aucun pour l'instant)
+- installer_son_campement : 5 % d'énergie (le wiki disait 0)
+- ramasser_des_feuilles : quantité 1 à 9
+- ramasser_des_toles : quantité 2 à 10
+- ramasser_des_toles renommée rechercher_de_la_tole (« Rechercher de la tôle »)
+- ramasser_du_bois : quantité 1 à 10
+- ramasser_du_tissu : quantité 1 à 6
+- ramasser_du_tissu renommée rechercher_du_tissu (« Rechercher du tissu »)
+- rechercher_un_objet_civilise : message observé, gains devinés (guess, aucun pour l'instant)
+- se_deplacer : 2 % d'énergie (jungle), les autres terrains devinés à 2 %
 
 ## Vêtements
 

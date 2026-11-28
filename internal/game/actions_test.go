@@ -409,7 +409,7 @@ func TestInstallCampGrantsHammock(t *testing.T) {
 	if s.Inventory[NapItem] != 1 {
 		t.Errorf("hamac = %d, want 1", s.Inventory[NapItem])
 	}
-	if !reflect.DeepEqual(res.Messages, []string{"Vous installez votre campement.", "Vous recevez : Hamac."}) {
+	if !reflect.DeepEqual(res.Messages, []string{"Vous trouvez 1 x campement.", "Vous recevez : Hamac."}) {
 		t.Errorf("messages %q", res.Messages)
 	}
 	if !hasAction(Available(&s, c, config.Default(), noon), "faire_une_sieste") {

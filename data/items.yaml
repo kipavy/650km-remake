@@ -1718,7 +1718,8 @@
   use:
     vital:
       energie: 50
-  source: wiki
+    max_energy: 50
+  source: retro
 - id: graisse_animale
   name: Graisse animale
   image: Graisse_animale.gif

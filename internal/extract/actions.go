@@ -72,6 +72,7 @@ func actions(dir string, log *Log) ([]content.Action, error) {
 			out = append(out, actionTable(table, isResource, log)...)
 		}
 	}
+	out = applyRetro(out, log)
 	sort.Slice(out, func(i, j int) bool { return out[i].ID < out[j].ID })
 	if err := setRetroIDs(out); err != nil {
 		return nil, err
@@ -253,9 +254,11 @@ var retroIDs = map[string]retroID{
 	"ramasser_des_ossements":                        {25, "retro"}, // a#25
 	"ramasser_des_pierres":                          {1023, "guess"},
 	"ramasser_des_silex":                            {1024, "guess"},
-	"ramasser_des_toles":                            {26, "retro"}, // [J]jouer.html:841 a#26 "Rechercher de la tôle" (renommée par la tâche 4)
 	"ramasser_du_bois":                              {6, "retro"},  // a#6
-	"ramasser_du_tissu":                             {27, "retro"}, // [J]jouer.html:841 a#27 "Rechercher du tissu"
+	"rechercher_de_la_tole":                         {26, "retro"}, // [J]jouer.html:841 a#26 "Rechercher de la tôle" (ex ramasser_des_toles)
+	"rechercher_du_tissu":                           {27, "retro"}, // [J]jouer.html:841 a#27 "Rechercher du tissu" (ex ramasser_du_tissu)
+	"chercher_des_survivants":                       {19, "retro"}, // joueur/pages, site de crash "Chercher des survivants"
+	"rechercher_un_objet_civilise":                  {28, "retro"}, // joueur/pages, site de crash "Rechercher un objet civilisé"
 	"rechercher_du_vieux_tissu_pirate":              {1025, "guess"},
 	"recolter_des_champignons":                      {1026, "guess"},
 	"recolter_son_champ":                            {1027, "guess"},

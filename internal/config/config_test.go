@@ -16,13 +16,13 @@ func TestConfigDefaults(t *testing.T) {
 	if c.EnergyRegen != 30 {
 		t.Errorf("EnergyRegen = %d, want 30", c.EnergyRegen)
 	}
-	if c.ComaDuration != 4*time.Hour {
-		t.Errorf("ComaDuration = %v, want 4h", c.ComaDuration)
+	if c.ComaDuration != time.Hour {
+		t.Errorf("ComaDuration = %v, want 1h", c.ComaDuration)
 	}
 	if c.Location == nil || c.Location.String() != "Europe/Paris" {
 		t.Errorf("Location = %v, want Europe/Paris", c.Location)
 	}
-	if c.TimeMultiplier != 1 || c.EnergyRegenEvery != 30*time.Minute {
+	if c.TimeMultiplier != 1 || c.EnergyRegenEvery != time.Hour || c.EnergyMode != EnergyHourly {
 		t.Errorf("TimeMultiplier/EnergyRegenEvery = %v/%v", c.TimeMultiplier, c.EnergyRegenEvery)
 	}
 	if c.Decay[content.Faim] != 2 || c.Decay[content.Soif] != 1 || c.Decay[content.Hygiene] != 1 {
@@ -254,5 +254,26 @@ func TestTrapsAndFishingLoad(t *testing.T) {
 		if _, err := Load(writeCfg(t, body)); err == nil {
 			t.Errorf("Load(%q) = nil error", body)
 		}
+	}
+}
+
+func TestLoadEnergyMode(t *testing.T) {
+	dir := t.TempDir()
+	write := func(body string) string {
+		p := filepath.Join(dir, "c.yaml")
+		if err := os.WriteFile(p, []byte(body), 0o600); err != nil {
+			t.Fatal(err)
+		}
+		return p
+	}
+	c, err := Load(write("energy:\n  mode: continuous\n  regen: 15\n  every: 1h\n"))
+	if err != nil || c.EnergyMode != EnergyContinuous || c.EnergyRegen != 15 || c.EnergyRegenEvery != time.Hour {
+		t.Errorf("continuous: %v %+v", err, c)
+	}
+	if _, err := Load(write("energy:\n  mode: sometimes\n")); err == nil || !strings.Contains(err.Error(), "energy.mode") {
+		t.Errorf("bad mode accepted: %v", err)
+	}
+	if Default().EnergyMode != EnergyHourly {
+		t.Error("default mode must be hourly")
 	}
 }

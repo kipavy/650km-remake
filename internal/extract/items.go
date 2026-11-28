@@ -118,6 +118,11 @@ func itemUse(text string) *rawUse {
 	return u
 }
 
+const (
+	guaranaItem      = "graines_de_guarana"
+	guaranaMaxEnergy = 50
+)
+
 // resolveItemRefs sets the ammunition and use of it from the raw wiki references.
 func resolveItemRefs(r rawItem, it content.Item, resolve func(ingredient) string, isResource map[string]bool, log *Log) content.Item {
 	for _, names := range r.AmmoRefs {
@@ -145,6 +150,11 @@ func resolveItemRefs(r rawItem, it content.Item, resolve func(ingredient) string
 	if u.Gather != nil && u.DurationHours == 0 {
 		log.Add(topicItems, "%s : bonus de ramassage sans durée lisible, ignoré", it.ID)
 		u.Gather = nil
+	}
+	if it.ID == guaranaItem && u.Vital[content.Energie] > 0 {
+		// boutique.html:300 (retro): « +50 % énergie si énergie ≤ 50 % ».
+		u.MaxEnergy, it.Source = guaranaMaxEnergy, "retro"
+		log.Add("Corrections", "%s : effet seulement si énergie ≤ %d %% (retro, boutique.html:300), le wiki n'en parle pas", it.ID, guaranaMaxEnergy)
 	}
 	if u.Vital == nil && u.Cures == nil && !u.LeaveComa && u.Gather == nil {
 		return it

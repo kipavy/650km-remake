@@ -10,7 +10,8 @@ import (
 
 type Config struct {
 	TimeMultiplier        float64
-	EnergyRegen           int
+	EnergyMode            string // EnergyHourly (retro, default) or EnergyContinuous (V2 2009)
+	EnergyRegen           int    // points per full hour (hourly) or per EnergyRegenEvery (continuous)
 	EnergyRegenEvery      time.Duration
 	Decay                 map[content.Vital]int
 	ComaDuration          time.Duration
@@ -41,6 +42,13 @@ type Config struct {
 	SecureCookies         bool
 }
 
+// Energy regeneration modes. The retro gives +30 % at once on every full hour (Paris time), observed in play on
+// 2026-11-28 (docs/research/2026-11-28-capture-ecarts.md); V2 (2009) regained 15 % per hour continuously.
+const (
+	EnergyHourly     = "hourly"
+	EnergyContinuous = "continuous"
+)
+
 func Default() Config {
 	loc, err := time.LoadLocation("Europe/Paris")
 	if err != nil {
@@ -48,10 +56,11 @@ func Default() Config {
 	}
 	return Config{
 		TimeMultiplier:        1,
+		EnergyMode:            EnergyHourly,
 		EnergyRegen:           30,
-		EnergyRegenEvery:      30 * time.Minute,
+		EnergyRegenEvery:      time.Hour,
 		Decay:                 map[content.Vital]int{content.Faim: 2, content.Soif: 1, content.Hygiene: 1},
-		ComaDuration:          4 * time.Hour,
+		ComaDuration:          time.Hour,
 		GatherBase:            [2]int{1, 10},
 		GatherSmall:           [2]int{1, 5},
 		GatherScoutPerPoint:   0.02,

@@ -325,3 +325,28 @@ la réparation de son état s'il n'en possède aucun. Ses effets relèvent du pl
 Posséder le journal suffit déjà à débloquer ses 4 recettes de monuments (`monument_d_inaho`,
 `monument_de_melanah`, `monument_de_mokona`, `monument_de_shaolan`) dans la fabrication : ces monuments
 restent inertes (aucun effet) jusqu'au plan 4.
+
+## Valeurs observées en jeu (plan 3b, tâche 4)
+
+Relevés en jeu du 28/11/2026 (`docs/research/2026-11-28-capture-ecarts.md`, « Relevés en jeu » et §20).
+Codés dans l'extracteur (`internal/extract/retro.go`, `items.go`) puis régénérés ; le détail est dans `extract-log.md`.
+Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `internal/config`.
+
+- **`actions.yaml`**
+  - `ramasser_des_toles` devient `rechercher_de_la_tole` (« Rechercher de la tôle », id rétro 26, 2 à 10, `retro`).
+  - `ramasser_du_tissu` devient `rechercher_du_tissu` (« Rechercher du tissu », id rétro 27, 1 à 6, `retro`).
+  Les terrains qui les listaient (site de crash, vieille épave) sont mis à jour. Aucun état stocké n'y fait référence (inventaire et
+  journal ne gardent que les ressources).
+  - Nouveau : `chercher_des_survivants` (id 19, « Vous n'avez trouvé aucun survivant ») et `rechercher_un_objet_civilise`
+  (id 28, « Vous n'avez rien trouvé »), kind `search`, 5 %, site de crash uniquement. Ids et messages `retro`, gains `guess`
+  (aucun pour l'instant). Le wiki liste « Chercher des survivants » sur la ruine et la statue de l'Ancien : non repris, non observé.
+  - `ceuillir_des_fruits` : nom « Cueillir des fruits » (l'id garde la faute du wiki), 1 à 10 (`retro`).
+  `ramasser_des_feuilles` 1 à 9 et `ramasser_du_bois` 1 à 10 (`retro`). `min`/`max` d'une action `gather` bornent désormais le tirage.
+  - `installer_son_campement` : 5 % d'énergie (le wiki disait 0), `retro`. Le message est « Vous récupérez 1 campement ».
+  - `se_deplacer` : 2 %, `retro` (observé en jungle, les autres terrains restent à 2 % par défaut, `guess`).
+- **`items.yaml`** : `graines_de_guarana` n'agit que si l'énergie est de 50 % ou moins (`use.max_energy: 50`, `retro`, boutique.html:300).
+- **Config** : `coma.duration` 1 h (V2 : 4 h) ; énergie par palier horaire (`energy.mode: hourly`, +30 % à chaque heure pleine de
+  Paris, V2 : continu 15 %/h) ; ramassage 5 %, déplacement 2 %.
+- **Vérifié, inchangé** : fruits et légumes `spoil_per_day: 5` (déjà conforme au rétro) ; sieste du hamac : une fois par jour, +100 %
+  d'énergie et +20 % de santé (déjà conforme). Le hamac est encore donné à l'installation du campement (gratuit, équivalent au rétro
+  qui le fait construire gratuitement au niveau 1) : la construction elle-même relève de la fabrication (tâche 7).

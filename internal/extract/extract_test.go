@@ -285,9 +285,9 @@ func TestActions(t *testing.T) {
 			t.Errorf("%s = %+v\nwant %+v", id, got, want)
 		}
 	}
-	check("se_deplacer", content.Action{Kind: "move", Energy: 2, Source: "wiki"})
-	check("installer_son_campement", content.Action{Kind: "camp_install", Energy: 0, Source: "wiki"})
-	check("ramasser_des_feuilles", content.Action{Kind: "gather", Energy: 5, Yields: "feuille", Quantity: "normal", Source: "wiki"})
+	check("se_deplacer", content.Action{Kind: "move", Energy: 2, Source: "retro"})
+	check("installer_son_campement", content.Action{Kind: "camp_install", Energy: 5, Source: "retro"})
+	check("ramasser_des_feuilles", content.Action{Kind: "gather", Energy: 5, Yields: "feuille", Quantity: "normal", Min: 1, Max: 9, Source: "retro"})
 	check("couper_du_bois", content.Action{Kind: "gather", Energy: 5, Yields: "bois", Quantity: "high", Requires: "hache_de_bucheron", Source: "wiki"})
 	check("ramasser_des_galets", content.Action{Kind: "gather", Energy: 5, Yields: "pierre", Quantity: "small", Source: "wiki"})
 	check("prendre_une_douche", content.Action{Kind: "wash", Energy: 0, Vital: "hygiene", Min: 5, Max: 35, CampOnly: true, Requires: "douche", OncePerDay: true, GainPerLevel: 5, Source: "wiki"})
