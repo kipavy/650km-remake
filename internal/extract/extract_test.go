@@ -280,6 +280,7 @@ func TestActions(t *testing.T) {
 			return
 		}
 		want.ID, want.Name, want.Image = got.ID, got.Name, got.Image
+		want.RetroID, want.RetroIDSource = got.RetroID, got.RetroIDSource // checked by TestRetroIDs
 		if !reflect.DeepEqual(got, want) {
 			t.Errorf("%s = %+v\nwant %+v", id, got, want)
 		}
@@ -611,5 +612,34 @@ func TestDataBearPants(t *testing.T) {
 	}
 	if c.Items["veste_en_cuir"].Slot != "corps" {
 		t.Fatalf("veste en cuir clobbered: %+v", c.Items["veste_en_cuir"])
+	}
+}
+
+func TestRetroIDs(t *testing.T) {
+	as, err := Actions(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	seen := map[int]string{}
+	for _, a := range as {
+		if a.RetroID <= 0 || a.RetroIDSource != "retro" && a.RetroIDSource != "guess" {
+			t.Errorf("%s: retro_id %d (%q)", a.ID, a.RetroID, a.RetroIDSource)
+		}
+		if a.RetroIDSource == "guess" && a.RetroID < 1000 {
+			t.Errorf("%s: guessed retro_id %d below 1000", a.ID, a.RetroID)
+		}
+		if o, dup := seen[a.RetroID]; dup {
+			t.Errorf("retro_id %d for %s and %s", a.RetroID, o, a.ID)
+		}
+		seen[a.RetroID] = a.ID
+	}
+	for id := range retroIDs {
+		found := false
+		for _, a := range as {
+			found = found || a.ID == id
+		}
+		if !found {
+			t.Errorf("retroIDs lists %s, which is not extracted", id)
+		}
 	}
 }

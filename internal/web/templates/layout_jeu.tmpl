@@ -24,62 +24,24 @@
     <script type="text/javascript" src="/javascript/divers.js?v=1"></script>
     <style type="text/css">#menu-jeu{width:560px !important}#menu-jeu:after{content:"";position:absolute;left:550px;top:0;width:10px;height:42px;background:url(/media/7/images/menujeu.png) -590px 0 no-repeat}</style>
     <style type="text/css">
-        /* guess : mini-carte rognée sur l'image de l'île, en attendant les 81 div.element de la tâche 2 */
-        #carte { position: relative; overflow: hidden; }
-        #carte img { position: absolute; }
-        #carte span { position: absolute; width: 6px; height: 6px; margin: -4px 0 0 -4px; border: 1px solid #fff; font-size: 0; }
-        #carte .marqueur-position { background: #cd4f41; border-radius: 4px; }
-        #carte .marqueur-campement { background: #000; }
-        /* guess : règles transitoires du balisage actuel. Retirées par la tâche 2 (page jouer) : jauges, #deplacer, #position-*,
-           #jouer-top #equipement*, .equipement-jauge, #objectifs .actualiser, #resultat #maladie/#journal, boutons d'action,
-           #jouer-bottom/#jouer-middle, #se-nourrir. Retirées par la tâche 6 (inventaire) : .inventaire-*.
-           Restent après le plan, car la capture n'en montre pas l'équivalent : les règles de combat (#resultat, #resultat #combat-*,
-           #resultat #message*, .combat-round) et de grande carte (#grande-carte #zecarte #position-actuelle). */
-        /* gauges are drawn over bg-barre_etat.gif */
-        .jauge { display: block; height: 14px; }
+        /* guess : règles transitoires, sans équivalent dans la capture. Retirées par la tâche 6 (pages d'inventaire) :
+           .inventaire-*. Restent après le plan : les règles de combat (#resultat, #resultat #combat-*, #resultat #message*,
+           .combat-round), la jauge d'usure d'un objet équipé et celle de la grande carte (#grande-carte #zecarte #position-actuelle). */
         .niveau-rouge { color: #cd4f41; }
-        /* move box: SeDeplacer.jpg (arrows) under the current terrain tile, 8 invisible buttons on the arrows */
-        #position-div { width: 120px; }
-        #deplacer { position: relative; width: 115px; height: 111px; margin: 7px 0 0 0; background: url(/wiki-img/SeDeplacer.jpg) -1px -1px no-repeat; }
-        #deplacer .case-terrain { position: absolute; left: 21px; top: 22px; width: 70px; height: 70px; background: #fff; }
-        #deplacer form { display: inline; }
-        #deplacer button { position: absolute; width: 14px; height: 14px; border: 0; padding: 0; background: transparent; cursor: pointer; font-size: 0; }
-        #deplacer .fleche-no { left: 11px; top: 11px; } #deplacer .fleche-n { left: 51px; top: 8px; } #deplacer .fleche-ne { left: 92px; top: 11px; }
-        #deplacer .fleche-o { left: 8px; top: 53px; } #deplacer .fleche-e { left: 96px; top: 53px; }
-        #deplacer .fleche-so { left: 11px; top: 94px; } #deplacer .fleche-s { left: 52px; top: 97px; } #deplacer .fleche-se { left: 92px; top: 94px; }
-        #position-texte { width: 115px; text-align: center; font-weight: bold; }
-        /* equipment panel: style.css sizes it 180x264 (combat page); the screenshot's is about 157x205 */
-        #jouer-top #equipement { float: left; width: 156px; height: 204px; margin: 7px 0 0 10px; }
-        #jouer-top #equipement .equipement-case { width: 52px; height: 51px; }
-        #jouer-top #equipement-attaque, #jouer-top #equipement-defense { float: left; width: 52px; height: 51px; padding: 0; }
-        #jouer-top #equipement-attaque p, #jouer-top #equipement-defense p { margin-left: 0; padding-top: 8px; }
-        #jouer-top #equipement .equipement-case img { width: 48px; height: 48px; margin-top: 1px; }
-        /* wear gauge: style.css .equipement-jauge (frame cadre_equipement.gif, 50x6) holds a 4 px image that
-           was not archived; a plain bar stands for it, narrowed to the 52 px slots of this panel */
-        .equipement-jauge span { display: block; height: 4px; margin: 1px 0 0 6px; background: #9b856d; }
-        #jouer-top #equipement .equipement-jauge { width: 52px; }
-        #jouer-top #equipement .equipement-jauge span { margin-left: 2px; }
-        /* « > Actualiser » after the objectives legend */
-        #objectifs .actualiser { color: #505050; font-weight: normal; font-style: italic; }
-        #resultat #maladie { margin: 8px 6px 0; font-weight: bold; }
-        #resultat #journal { margin: 8px 6px 0; color: #9B856D; }
-        /* combat sheet (reste) : the #combat-* rules of the original combat page, narrowed to the result box */
+        /* wear gauge under an equipped item of #inventaire-joueur (no equipped item in the capture): style.css .equipement-jauge
+           (frame cadre_equipement.gif, 50x6) holds a 4 px image that was not archived; a plain bar stands for it */
+        .equipement-jauge span { display: block; height: 4px; margin: 1px 0 0 2px; background: #9b856d; }
+        #inventaire-joueur .equipement-jauge { width: 45px; margin-top: -8px; }
+        /* combat sheet : the #combat-* rules of the original combat page, narrowed to the result box */
         #resultat { overflow-y: auto; overflow-x: hidden; }
         #resultat #combat-gauche { width: auto; }
         /* flash messages are 700 px wide in style.css (full-width page band); here they sit in the result box */
         #resultat #message, #resultat #message-information, #resultat #message-erreur { width: auto; }
         #resultat .combat-round { padding-left: 0; }
-        /* action icons are POST buttons */
-        .action-icone button, #actions-disponibles button { border: 0; padding: 0; background: none; cursor: pointer; }
+        /* camp page (tâche 5): its actions are still POST buttons */
+        #actions-disponibles button { border: 0; padding: 0; background: none; cursor: pointer; }
         #actions-disponibles form { display: inline; }
-        /* bottom band of the screenshot: result box beside the actions, then objectives and food */
-        #jouer-bottom #resultat { float: left; width: 248px; margin-left: 10px; border: 1px solid #9b856d; padding: 5px; }
-        #content #jouer-middle { clear: both; padding-top: 10px; height: auto; overflow: hidden; }
-        #jouer-middle #se-nourrir { float: left; width: 322px; margin-left: 10px; font-weight: bold; }
-        #se-nourrir .objectif { width: 50px; }
-        #se-nourrir .objectif input { width: 40px; }
-        #se-nourrir .submit { float: right; margin: 20px 5px 0 0; width: 60px; }
-        /* big map (reste) : current cell outlined (style.css sizes #position-actuelle but its image is not archived) */
+        /* big map : current cell outlined (style.css sizes #position-actuelle but its image is not archived) */
         #grande-carte #zecarte #position-actuelle { box-shadow: inset 0 0 0 3px #cd4f41; }
         /* inventory: rows start on the left (elements may grow past 60 px with long descriptions); the Équiper /
            Utiliser forms stand where the original floated its links (.inventaire-element-quantite a) */
@@ -103,9 +65,17 @@
             </object>
         </div>
         <ul id="menu-extras">
-            {{with .Player}}{{if .Map}}<div id="bloc-carte">
-                <li id="carteli"><a href="/jeu/carte.html" title="Carte de {{.Island}}"><div id="carte"><img src="{{.MapImage}}" alt="Carte de {{.Island}}" style="width:{{.Map.W}}px;height:{{.Map.H}}px;left:{{.Map.X}}px;top:{{.Map.Y}}px" />{{with .Camp}}<span class="marqueur-campement" style="left:{{.Left}}%;top:{{.Top}}%"></span>{{end}}{{with .Here}}<span class="marqueur-position" style="left:{{.Left}}%;top:{{.Top}}%"></span>{{end}}</div></a></li>
-            </div>{{end}}{{end}}
+            {{/* Source : [J]jouer.html:63-405. oc() ouvre la grande carte en popup (divers.js) ; le href garde la page sans JS (guess). */}}
+            {{with .Player}}<div id="bloc-carte">
+                <li id="carteli">
+                    <a href="/jeu/carte.html" onclick="oc();return false;">
+                        <div id="carte">
+                            {{range .Cells}}<div class="{{.Class}}"></div>{{if .Here}}<div id="position-actuelle"><img src="/media/7/images/ici.gif" alt="Vous êtes ici" /></div>{{end}}{{if .Camp}}<div id="image-campement"><img src="/wiki-img/Installer_son_campement.gif" width="10" height="10" alt="Campement" /></div>{{end}}
+                            {{end}}
+                        </div>
+                    </a>
+                </li>
+            </div>{{end}}
             {{/* guess : les pages sociales (Amis, Messagerie, Trocs, Mini-jeux, Fond d'écran) renvoient vers « Bientôt » */}}
             <li><a href="/jeu/jouer.html">Jouer</a></li>
             <li><a href="/jeu/amis.html">Amis</a></li>

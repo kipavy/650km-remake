@@ -1,76 +1,205 @@
-{{define "content"}}
+{{/*
+  Page jouer. Source : sources/retro/2026-11-28-jeu/pages/jeu/jouer.html (ISO-8859-15), blocs #jouer-top l. 598-832,
+  #jouer-bottom l. 835-866, #jouer-middle l. 870-969 ; pages plus récentes du joueur autonome (UTF-8) :
+  /srv/650km/joueur/pages/2026-11-28T12-08-20-138Z-apres-*.html (niveau 1, résultat) et 12-02-44-*-apres-*.html (bouton
+  de passage de niveau). Ce qui n'est pas dans une capture est marqué « guess ».
+  Les liens d'action a#<id> href="#" et les flèches a#d36..d43 sont ceux de ajax.js, qui appelle GET /jeu/action.html?id=
+  (route de la tâche 3). Jusque-là, le <noscript> en bas de page porte les formulaires POST d'origine (repli, guess).
+*/}}{{define "content"}}
 <div id="jouer-top">
     <div id="deplacer-stats-maladie">
-        <div id="position-div">
-            <div id="deplacer">
-                {{if .TerrainTile}}<img class="case-terrain" src="{{.TerrainTile}}" alt="{{.Terrain.Name}}" />{{end}}
-                {{if .MoveID}}{{range .Moves}}<form action="/jeu/action.html" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="action" value="{{$.MoveID}}" /><button type="submit" class="fleche-{{.Dir}}" name="dir" value="{{.Dir}}" title="{{.Title}}">{{.Title}}</button></form>{{end}}{{end}}
+        {{/* [J]jouer.html:601-625. Les flèches sont toujours là (le rétro grise #deplacement-fleche-ruine hors jeu normal : non capturé). */}}
+        <div id="deplacement">
+            <div id="deplacement-fleche">
+                <a id="d36" href="#"><i>Nord-Ouest</i></a>
+                <a id="d37" href="#"><i>Nord</i></a>
+                <a id="d38" href="#"><i>Nord-Est</i></a>
+                <a id="d40" href="#"><i>Ouest</i></a>
+                <div id="deplacement-case">{{if .TerrainTile}}<img src="{{.TerrainTile}}" alt="case" width="70" height="70" />{{end}}</div>
+                <a id="d39" href="#"><i>Est</i></a>
+                <a id="d41" href="#"><i>Sud-Ouest</i></a>
+                <a id="d42" href="#"><i>Sud</i></a>
+                <a id="d43" href="#"><i>Sud-Est</i></a>
             </div>
-            <p id="position-texte">{{if .AtCamp}}Campement{{else}}{{.Terrain.Name}}{{end}}<br />(<span class="coord">{{.CoordDash}}</span>)</p>
+            <div id="deplacement-texte">
+                {{if .AtCamp}}Campement{{else}}{{.Terrain.Name}}{{end}}
+                <br/>({{.CoordDash}})
+            </div>
+            {{/* guess : la météo n'est pas modélisée et le GIF capturé (data/meteo/1/) n'est pas archivé */}}
+            <div id="meteo"></div>
         </div>
-
+        {{/* [J]jouer.html:626-756 */}}
         <div id="stats-joueur">
             <fieldset>
                 <div id="info-joueur">
                     <div id="info-joueur-nom">{{.Login}}</div>
-                    <div id="info-joueur-ile">sur {{.Island}}{{if .HasDays}} depuis {{.Days}} jour(s){{end}}</div>
+                    <div id="info-joueur-ile">sur <span id="info-joueur-nom-ile">{{.Island}}</span>{{if .HasDays}} depuis {{.Days}} jour(s){{end}}</div>
                 </div>
                 <div id="stats-energie">
-                    <div id="energie-texte"><p>{{.Energy.Name}}</p></div>
-                    <div id="energie-barre">
-                        <div class="petite-barre-image-barre"><span class="jauge" style="width:{{.Energy.Width}}px;background:{{.Energy.Color}}"></span></div>
-                        <p>&nbsp;{{.Energy.Value}} %</p>
+                    <div id="energie-texte">
+                        <div id="icone-energie"></div><p>{{.Energy.Name}}</p>
+                    </div>
+                    <div id="energie-barre"><img src="/media/7/images/barre_etat_verte_01.gif" width="5" height="14" /><img src="/media/7/images/barre_etat_verte_02.gif" height="14" width="{{.Energy.Width}}" /><img src="/media/7/images/barre_etat_verte_03.gif" width="5" height="14" />
+                        <p id="energie">{{.Energy.Value}} %</p>
                     </div>
                 </div>
                 <div id="etat-sante">
-                    {{range .Vitals}}<div class="petite-barre" title="{{.Name}} : {{.Value}} %">
-                        <div class="petite-barre-texte"><img src="{{.Icon}}" alt="{{.Name}}" width="12" height="12" />{{.Label}}</div>
-                        <div class="petite-barre-image"><div class="petite-barre-image-barre"><span class="jauge" style="width:{{.Width}}px;background:{{.Color}}"></span></div></div>
-                    </div>{{end}}
+                    {{range .Vitals}}<div id="survivant-{{.Key}}">
+                        <div class="petite-barre">
+                            <div class="petite-barre-texte">
+                                <div id="icone-{{.Key}}"></div>
+                                {{.Label}}
+                            </div>
+                            <div class="petite-barre-image">
+                                <div class="petite-barre-image-barre">
+                                    <img src="/media/7/images/barre_etat_{{.Colour}}_01.gif" width="5" height="14" /><img src="/media/7/images/barre_etat_{{.Colour}}_02.gif" width="{{.Width}}" height="14" /><img src="/media/7/images/barre_etat_{{.Colour}}_03.gif" width="5" height="14" />
+                                </div>
+                                <div class="petite-barre-image-interrogation">
+                                    <a href="#" onclick="alert('{{.Alert}}')"><div class="icone-interrogation"></div></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    {{end}}
+                </div>
+                {{/* [J]jouer.html:752-754. guess : le coma, le texte et l'icône de la maladie (la capture n'en montre pas). */}}
+                <div id="maladie">
+                    {{if .InComa}}<p class="maladie-texte">Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</p>{{end}}
+                    {{with .Disease}}{{if $.InComa}}<br />{{end}}<div id="icone-maladie"></div><p class="maladie-texte">Vous êtes malade : {{.Name}}{{if .Effect}} ({{.Effect}}){{end}} jusqu'au {{.Until}}.</p>{{end}}
                 </div>
             </fieldset>
         </div>
-            </div>
-
-    <div id="equipement">
-        {{range $i, $row := .Equipment}}{{range $j, $c := $row}}{{if and (eq $i 0) (eq $j 0)}}<div id="equipement-attaque"><p>{{$.Attack}}</p></div>{{else if and (eq $i 0) (eq $j 2)}}<div id="equipement-defense"><p>{{$.Defense}}</p></div>{{else}}<div class="equipement-case">{{if $c.Image}}<img src="{{$c.Image}}" alt="{{$c.Name}}" title="{{$c.Name}}" />{{if $c.Solidity}}<div class="equipement-jauge" title="{{$c.Solidity}}"><span style="width:{{$c.WearWidth}}px"></span></div>{{end}}{{else if $c.Silhouette}}<img src="{{$c.Silhouette}}" alt="" />{{end}}</div>{{end}}{{end}}{{end}}
+    </div>
+    {{/* [J]jouer.html:758-832. Objet équipé : l'image de l'objet remplace #icone-inventaire-* (guess, aucun objet équipé capturé). */}}
+    <div id="inventaire-joueur">
+        <fieldset>
+            <div id="inventaire-attaque"><p>{{.Attack}}</p></div>
+            <div id="inventaire-tete">{{with index .Slots "tete"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-tete"></div>{{end}}</div>
+            <div id="inventaire-defense"><p>{{.Defense}}</p></div>
+            <div id="inventaire-arme">{{with index .Slots "arme"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-arme"></div>{{end}}</div>
+            <div id="inventaire-torse">{{with index .Slots "torse"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-torse"></div>{{end}}</div>
+            <div id="inventaire-bouclier">{{with index .Slots "bouclier"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-bouclier"></div>{{end}}</div>
+            <div id="inventaire-main-droite">{{with index .Slots "main-droite"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-main-droite"></div>{{end}}</div>
+            <div id="inventaire-jambes">{{with index .Slots "jambes"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-jambes"></div>{{end}}</div>
+            <div id="inventaire-main-gauche">{{with index .Slots "main-gauche"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-main-gauche"></div>{{end}}</div>
+            <div id="inventaire-bottes">{{with index .Slots "bottes"}}{{template "equipe" .}}{{else}}<div id="icone-inventaire-bottes"></div>{{end}}</div>
+        </fieldset>
     </div>
 </div>
 
 <div id="jouer-bottom">
+    {{/* [J]jouer.html:835-851. #actions-objet : guess pour la répartition (la capture l'a vide). */}}
     <div id="actions">
         <fieldset>
             <legend>Actions disponibles</legend>
-            {{range .Actions}}<div class="action-icone"><form action="/jeu/action.html" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" />{{with .Islands}}<select name="ile" title="Île de destination">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}{{with .Items}}<select name="objet" title="Piège à poser">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}<button type="submit" name="action" value="{{.ID}}" title="{{.Name}}{{if .Energy}} ({{.Energy}} % d'énergie){{end}}">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="60" height="60" />{{else}}{{.Name}}{{end}}</button></form></div>
-            {{else}}<p>Aucune action possible ici.</p>{{end}}
+            <div id="actions-environnement">
+                {{range .Actions}}{{if not .Object}}{{template "action" .}}{{end}}{{end}}
+            </div>
+            <div id="actions-objet">
+                {{range .Actions}}{{if .Object}}{{template "action" .}}{{end}}{{end}}
+            </div>
             {{range .Traps}}<p class="piege-pose" style="clear:both">{{.}}</p>{{end}}
         </fieldset>
     </div>
-    <div id="resultat">{{template "flash" .Flash}}{{template "combat" .Combat}}{{if or .InComa .Disease}}<div id="maladie" class="maladie-texte">{{if .InComa}}<p>Vous êtes dans le coma jusqu'au {{.ComaUntil}}.</p>{{end}}{{with .Disease}}{{if $.InComa}}<br />{{end}}<p>Vous êtes malade : {{.Name}}{{if .Effect}} ({{.Effect}}){{end}} jusqu'au {{.Until}}.</p>{{end}}</div>{{end}}{{with .Journal}}<div id="journal">{{range .}}<i>{{.}}</i><br />{{end}}</div>{{end}}</div>
+    {{/* [J]jouer.html:852-866 ; texte du résultat : 12-08-20-*-apres (#resultat-texte). Erreurs, combat et journal : guess. */}}
+    <div id="resultat">
+        <fieldset style="background-color: #FFFFFF;">
+            <div id="loading"></div>
+            <div id="bloc-resultat-message">
+                {{with .Flash}}{{if .Error}}<div id="message"><div id="message-erreur">{{range .Messages}}{{.}} {{end}}</div></div>{{else}}{{range .Messages}}<div id="resultat-texte">{{.}}</div>
+                {{end}}{{end}}{{end}}
+                {{template "combat" .Combat}}
+                {{range .Journal}}<div id="resultat-texte"><i>{{.}}</i></div>
+                {{end}}
+            </div>
+        </fieldset>
+    </div>
 </div>
 
 <div id="jouer-middle">
+    {{/* [J]jouer.html:870-913 : légende sans « Actualiser » ; seuls les objectifs restants sont listés. Tous atteints :
+         12-02-44-*-apres, l'image objectif_passeniveau.jpg seule. Le rétro y fait un lien GET /jeu/niveau_suivant.html ; ici un
+         POST avec jeton (la route change l'état). L'image n'est pas archivée : le texte alternatif la remplace (guess). */}}
     <div id="objectifs">
-        <fieldset>
-            <legend>Niveau {{.Level}} - Objectifs restants <span class="actualiser">&gt; <a href="/jeu/jouer.html">Actualiser</a></span></legend>
-            {{range .Objectives}}<div class="objectif" title="{{.Name}} : {{.Have}} / {{.Need}}">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="40" height="40" />{{else}}{{.Name}}{{end}}<br />{{if .Done}}<img src="/media/7/images/ok.png" alt="atteint" />{{else}}{{.Remaining}}{{end}}</div>
-            {{else}}<p>Aucun objectif.</p>{{end}}
-        </fieldset>
+        {{if .CanLevelUp}}<div align="center" style="margin-top: 6px;">
+            <form method="post" action="/jeu/niveau_suivant.html" style="margin:0">
+                <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+                <input type="image" src="/media/7/images/objectif_passeniveau.jpg" alt="Passer le niveau" title="Passer le niveau" />
+            </form>
+        </div>{{else}}<fieldset>
+            <legend>Niveau {{.LevelShown}} - Objectifs restants</legend>
+            {{range .Objectives}}{{if not .Done}}{{if .Possession}}<!-- Les objectif possession et equipement-->
+            <div class="objectif">
+                {{if .Image}}<img title="" onMouseOver="affiche('','{{.Tip}}')" onMouseOut="affiche('cache')" src="{{.Image}}" width="60" height="60" alt="{{.Tip}}" />{{else}}{{.Tip}}{{end}}<br />
+            </div>
+            {{else}}<!-- Les objectif ressource -->
+            <div class="objectif">
+                {{if .Image}}<img title="" onMouseOver="affiche('','{{.Tip}}')" onMouseOut="affiche('cache')" src="{{.Image}}" width="45" height="45" alt="{{.Tip}}" />{{else}}{{.Tip}}{{end}}<br />
+                {{.Remaining}}
+            </div>
+            {{end}}{{end}}{{end}}
+        </fieldset>{{end}}
     </div>
-    <div id="se-nourrir">
+    {{/* [J]jouer.html:914-969 ; jeton CSRF et bouton « Manger » dans <noscript> : guess. Les 4 champs sont toujours là. */}}
+    <div id="manger">
         <fieldset>
             <legend>Se nourrir</legend>
-            {{if .Food}}<form action="/jeu/action.html" method="post">
+            <form method="post" id="seNourrir" action="/jeu/se_nourrir.html">
                 <input type="hidden" name="_csrf" value="{{.CSRF}}" />
-                <input type="hidden" name="action" value="manger" />
-                {{range .Food}}<div class="objectif" title="{{.Name}}">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="25" height="25" />{{else}}{{.Name}}{{end}}<br />{{.Qty}}<br /><input type="text" name="eat[{{.ID}}]" value="" /></div>
-                {{end}}
-                <input type="submit" class="submit" value="Manger" />
-            </form>{{else}}<p>Vous n'avez rien à manger.</p>{{end}}
+                <a href="javascript:document.getElementById('seNourrir').submit()"><div id="manger-icone"></div></a>
+                <div id="manger-champs">
+                    <div class="manger-champ">
+                        <div id="icone-coquillage" onMouseOver="affiche('','<b>Coquillages</b><br/>Faim +1% | Hygiène -1%')" onMouseOut="affiche('cache')"></div>
+                        {{(index .Food 0).Stock}}
+                        <br />
+                        <input name="coquillages" type="text"/>
+                    </div>
+                    <div class="manger-plus">+</div>
+                    <div class="manger-champ">
+                        <div id="icone-fruit" onMouseOver="affiche('','<b>Fruits et légumes</b><br/>Faim +1% | Soif +1%')" onMouseOut="affiche('cache')"></div>
+                        {{(index .Food 1).Stock}}
+                        <br />
+                        <input name="fruits" type="text"/>
+                    </div>
+                    <div class="manger-plus">+</div>
+                    <div class="manger-champ">
+                        <div id="icone-poisson" onMouseOver="affiche('','<b>Poissons</b><br/>Santé +1% | Faim +2% | Hygiène -1%')" onMouseOut="affiche('cache')"></div>
+                        {{(index .Food 2).Stock}}
+                        <br />
+                        <input name="poissons" type="text"/>
+                    </div>
+                    <div class="manger-plus">+</div>
+                    <div class="manger-champ">
+                        <div id="icone-viande" onMouseOver="affiche('','<b>Viande</b><br/>Santé +2% | Faim +5% | Hygiène -2%')" onMouseOut="affiche('cache')"></div>
+                        {{(index .Food 3).Stock}}
+                        <br />
+                        <input name="viandes" type="text"/>
+                    </div>
+                </div>
+                <noscript><input type="submit" value="Manger" /></noscript>
+            </form>
         </fieldset>
     </div>
 </div>
+
+{{/* guess : repli sans JavaScript. ajax.js (GET /jeu/action.html?id=) arrive avec la tâche 3 ; en attendant, et pour les
+     joueurs sans JS, l'ancien POST /jeu/action.html reste la voie d'action. */}}
+<noscript>
+<div id="repli-sans-js" style="clear:both;padding-top:10px">
+    <fieldset>
+        <legend>Sans JavaScript</legend>
+        {{if .MoveID}}<div>{{range .Moves}}<form action="/jeu/action.html" method="post" style="display:inline"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="action" value="{{$.MoveID}}" /><button type="submit" name="dir" value="{{.Dir}}">{{.Name}}</button></form> {{end}}</div>{{end}}
+        {{range .Actions}}<form action="/jeu/action.html" method="post" style="display:inline"><input type="hidden" name="_csrf" value="{{$.CSRF}}" />{{with .Islands}}<select name="ile" title="Île de destination">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}{{with .Items}}<select name="objet" title="Piège à poser">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}<button type="submit" name="action" value="{{.ID}}">{{.Name}}</button></form>
+        {{end}}
+    </fieldset>
+</div>
+</noscript>
 {{end}}
+
+{{/* [J]jouer.html:841-847 */}}
+{{define "action"}}<div class="action-icone"><a id="{{.RetroID}}" href="#">{{if .Image}}<img title="" onMouseOver="affiche('','{{.Name}}')" onMouseOut="affiche('cache')" src="{{.Image}}" width="60" height="60" alt="{{.Name}}" />{{else}}{{.Name}}{{end}}</a></div>{{end}}
+
+{{define "equipe"}}<img src="{{.Image}}" alt="{{.Name}}" title="{{.Name}}" width="45" height="45" />{{if .Solidity}}<div class="equipement-jauge" title="{{.Solidity}}"><span style="width:{{.WearWidth}}px"></span></div>{{end}}{{end}}
 
 {{define "combat"}}{{with .}}<div id="combat-gauche">
     <div id="combat-animal">{{if .Image}}<img src="{{.Image}}" alt="{{.Name}}" width="60" height="60" />{{end}}<div id="combat-caracteristiques"><p class="caracteristique">{{.Name}}</p><p>Attaque : {{.Attack}} - Vie : {{.Life}}</p><p>Vous : Attaque {{.PlayerAttack}} - Défense {{.PlayerDefense}}</p></div></div>

@@ -673,8 +673,10 @@ func (s *server) aptitudes(w http.ResponseWriter, r *http.Request) {
 	s.render(w, "aptitudes", d)
 }
 
-func (s *server) levelUpPost() http.HandlerFunc {
-	return s.postHandler("/jeu/aptitudes.html", func(form url.Values) (mutation, string) {
+// levelUpPost passes the level from the aptitudes page (/jeu/niveau.html) or from the objectives of jouer.html, which
+// has the retro name /jeu/niveau_suivant.html; page is where the player goes back to.
+func (s *server) levelUpPost(page string) http.HandlerFunc {
+	return s.postHandler(page, func(form url.Values) (mutation, string) {
 		if _, bad := formFields(form); bad != "" {
 			return nil, bad
 		}

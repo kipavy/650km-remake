@@ -236,6 +236,7 @@ func TestHuntActions(t *testing.T) {
 	}
 	byID := map[string]content.Action{}
 	for _, a := range as {
+		a.RetroID, a.RetroIDSource = 0, "" // checked by TestRetroIDs
 		byID[a.ID] = a
 	}
 	want := map[string]content.Action{
@@ -272,6 +273,7 @@ func TestTrapAndFishActions(t *testing.T) {
 	}
 	acts := map[string]content.Action{}
 	for _, a := range b.Actions {
+		a.RetroID, a.RetroIDSource = 0, "" // checked by TestRetroIDs
 		acts[a.ID] = a
 	}
 	want := map[string]content.Action{

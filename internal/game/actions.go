@@ -44,10 +44,10 @@ var dirDelta = map[string][2]int{
 }
 
 // builtinMove is used when the content defines no se_deplacer action.
-var builtinMove = content.Action{ID: "se_deplacer", Name: "Se déplacer", Kind: "move", Energy: 2}
+var builtinMove = content.Action{ID: "se_deplacer", Name: "Se déplacer", Kind: "move", Energy: 2, RetroID: content.BuiltinRetroIDMin + 2, RetroIDSource: "guess"}
 
 // comaExit is a built-in action: Kind is "" because content validation does not allow a coma kind.
-var comaExit = content.Action{ID: ActionComaExit, Name: "Sortir du coma"}
+var comaExit = content.Action{ID: ActionComaExit, Name: "Sortir du coma", RetroID: content.BuiltinRetroIDMin + 1, RetroIDSource: "guess"}
 
 func refuse(format string, args ...any) error {
 	return fmt.Errorf("%w: %s", ErrRefused, fmt.Sprintf(format, args...))

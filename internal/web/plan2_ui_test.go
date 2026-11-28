@@ -58,7 +58,7 @@ func TestEquipmentPanelShowsWearGauge(t *testing.T) {
 	})
 	body := e.get(t, c, "/jeu/jouer.html")
 	if !strings.Contains(body, `<div class="equipement-jauge" title="Solidité : 5 / 20"><span style="width:12px"></span></div>`) {
-		t.Errorf("no wear gauge in #equipement:\n%s", body[strings.Index(body, `id="equipement"`):][:800])
+		t.Errorf("no wear gauge in #equipement:\n%s", body[strings.Index(body, `id="inventaire-joueur"`):][:800])
 	}
 }
 

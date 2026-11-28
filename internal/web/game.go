@@ -22,7 +22,6 @@ import (
 const (
 	flashCookieName = "flash"
 	maxActionBody   = 64 << 10
-	barWidth        = 170 // px, width of bg-barre_etat.gif
 )
 
 // lockedRNG shares one generator between concurrent requests of different players.
@@ -104,13 +103,22 @@ func takeFlash(w http.ResponseWriter, r *http.Request) *flash {
 
 // ---- vitals ----
 
-// vitalNames is in the order of the V2 screenshot (Santé, Faim / Hygiène, Soif), with the wiki icons.
+// vitalNames is in the order of the capture ([J]jouer.html:665-750: Santé, Faim, Hygiène, Soif). key builds the ids
+// survivant-<key> and icone-<key>; icon is the wiki icon used by the objectives.
 var vitalNames = []struct {
-	v          content.Vital
-	name, icon string
+	v               content.Vital
+	key, name, icon string
 }{
-	{content.Sante, "Santé", "Santé.gif"}, {content.Faim, "Faim", "Faim.gif"},
-	{content.Hygiene, "Hygiène", "Hygiène.gif"}, {content.Soif, "Soif", "Soif.gif"},
+	{content.Sante, "sante", "Santé", "Santé.gif"}, {content.Faim, "faim", "Faim", "Faim.gif"},
+	{content.Hygiene, "hygiene", "Hygiène", "Hygiène.gif"}, {content.Soif, "soif", "Soif", "Soif.gif"},
+}
+
+// vitalAlerts are the texts of the « ? » buttons ([J]jouer.html:671, 696, 721, 746), with the gauge value.
+var vitalAlerts = map[content.Vital]string{
+	content.Sante:   "Vous avez %d%% de santé. Pour vous soigner manger de la viande, utilisez des artefacts ou passez la nuit dans votre campement.",
+	content.Faim:    "Votre niveau de faim est de %d%%. Il faut manger pour augmenter ce pourcentage. A 0%% vous perdez 1 point de santé par heure.",
+	content.Hygiene: "Votre hygiène est de %d%%. Lavez-vous pour être proche de 100%%. A 0%% vous perdez 1%% de santé toutes les 2 heures.",
+	content.Soif:    "Votre niveau de soif est de %d%%. Augmentez votre niveau en buvant dans une source ou utilisez des artefacts. A 0%%, vous perdez 2 points de santé par heure.",
 }
 
 // Labels from the wiki, from the best level (vert) to the worst (rouge); "Affamé", "Légère soif"
@@ -124,16 +132,9 @@ var vitalLabels = map[content.Vital][4]string{
 
 var levelNames = [4]string{"vert", "jaune", "orange", "rouge"}
 
-// Bar fills sampled from Screenshot_V2.jpg (orange gauges, energy bar). The screenshot shows no
-// green, yellow or red gauge: those three are guesses in the same light palette.
-var levelColors = map[string]string{
-	"vert":   "#b6e67c", // guess
-	"jaune":  "#f6dc6a", // guess
-	"orange": "#f8b76a",
-	"rouge":  "#f2897a", // guess
-}
-
-const energyColor = "#8cec7b"
+// barColours maps a level to the name of its barre_etat_<couleur>_0[1-3].gif. The capture shows verte and orange
+// only: jaune and rouge are our own recolouring of the orange GIFs (guess).
+var barColours = map[string]string{"vert": "verte", "jaune": "jaune", "orange": "orange", "rouge": "rouge"}
 
 // vitalLevel maps a gauge value to its label and level: 76-100, 51-75, 26-50, 0-25.
 func vitalLevel(v content.Vital, n int) (label, level string) {
@@ -149,22 +150,29 @@ func vitalLevel(v content.Vital, n int) (label, level string) {
 	return vitalLabels[v][i], levelNames[i]
 }
 
+// vitalView is a gauge of #stats-joueur: the middle GIF of the bar is Width px wide.
 type vitalView struct {
-	Name, Label, Level, Color, Icon string
-	Value, Width                    int
+	Key, Name, Label, Level, Colour, Alert string
+	Value                                  int
+	Width                                  string
 }
 
-func barView(n int) (int, int) {
+// barWidth is the width of the middle GIF in tenths of a pixel per percent: 24 for the energy bar (240 px at 100 %),
+// 16 for the small ones (80 px at 50 %), printed like the capture ("240.0", "80.0").
+func barWidth(n, tenths int) string {
 	n = min(max(n, 0), 100)
-	return n, n * barWidth / 100
+	return fmt.Sprintf("%.1f", float64(n*tenths)/10)
 }
 
 // ---- page data ----
 
-type moveView struct{ Dir, Title string }
+// moveView is one move arrow: Dir is the Input direction, Name the label of the link.
+type moveView struct{ Dir, Name string }
 
 type actionView struct {
 	ID, Name, Image string
+	RetroID         int  // a#<RetroID>, action.html?id=<RetroID>
+	Object          bool // goes to #actions-objet (camp object) rather than #actions-environnement
 	Energy          int
 	Islands         []islandOption // dolphin destinations
 	Items           []islandOption // owned traps the action can place
@@ -173,16 +181,20 @@ type actionView struct {
 // islandOption is an option of a select (dolphin island, trap item).
 type islandOption struct{ ID, Name string }
 
-type foodView struct {
-	ID, Name, Image string
-	Qty             int
+// foodField is one of the 4 fields of form#seNourrir, with the stock above it.
+type foodField struct {
+	Field string
+	Stock int
 }
 
 type objectiveView struct {
 	Text, Name, Image string
+	Tip               string // infobulle and alt: the name, plus "have / need" for the kinds the retro does not have
 	Have, Need        int
 	Remaining         int
 	Done              bool
+	Possession        bool // image 60x60 without number (possession and equipment); else image 45x45 and the remainder
+	Detail            bool // the tooltip adds "have / need" (guess: kinds the retro does not have)
 }
 
 type jeuData struct {
@@ -204,12 +216,14 @@ type jeuData struct {
 	MoveID          string
 	Moves           []moveView
 	Attack, Defense int
-	Equipment       [4][3]slotView
+	Slots           map[string]*slotView // by retro name: tete, arme, torse, bouclier, main-droite, jambes, main-gauche, bottes
 	Actions         []actionView
 	Traps           []string // traps placed on the player's cell
-	Food            []foodView
+	Food            [4]foodField
 	Level           int
+	LevelShown      int // the first level is « Niveau 0 »
 	Objectives      []objectiveView
+	CanLevelUp      bool
 	Journal         []string // log lines shown once
 	Combat          *combatView
 }
@@ -264,27 +278,25 @@ func (s *server) combatView(cb *game.Combat) *combatView {
 	return v
 }
 
-// moveDirs lists the 8 arrows of the move box (SeDeplacer.jpg) with their row/column deltas.
+// moveDirs lists the 8 arrows with their row/column deltas and the label of the link ([J]jouer.html:603-613).
 var moveDirs = []struct {
-	dir    string
-	dr, dc int
+	dir, name string
+	dr, dc    int
 }{
-	{"no", -1, -1}, {"n", -1, 0}, {"ne", -1, 1}, {"o", 0, -1}, {"e", 0, 1}, {"so", 1, -1}, {"s", 1, 0}, {"se", 1, 1},
+	{"no", "Nord-Ouest", -1, -1}, {"n", "Nord", -1, 0}, {"ne", "Nord-Est", -1, 1}, {"o", "Ouest", 0, -1},
+	{"e", "Est", 0, 1}, {"so", "Sud-Ouest", 1, -1}, {"s", "Sud", 1, 0}, {"se", "Sud-Est", 1, 1},
 }
 
-// equipmentSlots places the item slots on the 3x4 #equipement grid; the top corners hold
-// attack and defense.
-var equipmentSlots = [4][3]string{
-	{"", "tete", ""},
-	{"arme", "corps", "bouclier"},
-	{"main_droite", "jambes", "main_gauche"},
-	{"outil", "pieds", ""},
+// retroSlots maps our equipment slots to the boxes of #inventaire-joueur. The retro has no « outil » box: the
+// tool stays equipped (inventory page) but is not drawn here.
+var retroSlots = map[string]string{
+	"tete": "tete", "arme": "arme", "corps": "torse", "bouclier": "bouclier", "main_droite": "main-droite",
+	"jambes": "jambes", "main_gauche": "main-gauche", "pieds": "bottes",
 }
 
-// slotSilhouettes are the faded outlines the original drew in empty slots (none for tete and outil).
-var slotSilhouettes = map[string]string{
-	"arme": "Arme_grand.gif", "bouclier": "Bouclier_grand.gif", "corps": "Veste_grand.gif", "jambes": "Pantalon_grand.gif",
-	"main_droite": "Maind_grand.gif", "main_gauche": "Maing_grand.gif", "pieds": "Pieds_grand.gif",
+// eatFields maps the fields of form#seNourrir to the consumable resources, in the order of the capture.
+var eatFields = [4]struct{ field, resource string }{
+	{"coquillages", "coquillage"}, {"fruits", "fruits_et_legumes"}, {"poissons", "poisson"}, {"viandes", "viande"},
 }
 
 // campObjectiveImage illustrates the own_camp objective (icon of the action).
@@ -295,12 +307,13 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	c := s.content
 	coord := content.CellLabel(st.Pos.Row, st.Pos.Col)
 	d := jeuData{
-		pageBase:  s.chrome(r),
-		Island:    c.Islands[st.Pos.Island].Name,
-		Coord:     coord,
-		CoordDash: coord[:1] + "-" + coord[1:],
-		InComa:    st.InComa,
-		Level:     st.Level,
+		pageBase:   s.chrome(r),
+		Island:     c.Islands[st.Pos.Island].Name,
+		Coord:      coord,
+		CoordDash:  coord[:1] + "-" + coord[1:],
+		InComa:     st.InComa,
+		Level:      st.Level,
+		LevelShown: max(st.Level-1, 0),
 	}
 	d.Player = s.playerChrome(st)
 	d.AtCamp = st.Camp != nil && *st.Camp == st.Pos
@@ -322,12 +335,13 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	d.TerrainTile = imgURL(d.Terrain.Image)
 
 	for _, vn := range vitalNames {
-		label, level := vitalLevel(vn.v, st.Vitals[vn.v])
-		val, w := barView(st.Vitals[vn.v])
-		d.Vitals = append(d.Vitals, vitalView{Name: vn.name, Label: label, Level: level, Color: levelColors[level], Icon: imgURL(vn.icon), Value: val, Width: w})
+		n := min(max(st.Vitals[vn.v], 0), 100)
+		label, level := vitalLevel(vn.v, n)
+		d.Vitals = append(d.Vitals, vitalView{Key: vn.key, Name: vn.name, Label: label, Level: level, Colour: barColours[level],
+			Alert: fmt.Sprintf(vitalAlerts[vn.v], n), Value: n, Width: barWidth(n, 16)})
 	}
-	val, w := barView(st.Vitals[content.Energie])
-	d.Energy = vitalView{Name: "Énergie", Value: val, Width: w, Color: energyColor}
+	en := min(max(st.Vitals[content.Energie], 0), 100)
+	d.Energy = vitalView{Key: "energie", Name: "Energie", Value: en, Colour: "verte", Width: barWidth(en, 24)}
 
 	for _, tr := range game.TrapsAt(st, st.Pos) {
 		next := "prêt à relever"
@@ -341,7 +355,8 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 			d.MoveID = a.ID
 			continue
 		}
-		av := actionView{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy}
+		// guess : the retro lists camp objects (hammock...) apart, in #actions-objet
+		av := actionView{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy, RetroID: a.RetroID, Object: a.CampOnly || a.Kind == "nap"}
 		if a.ID == game.ActionDolphin {
 			for _, id := range game.DolphinDestinations(st, c, s.cfg) {
 				av.Islands = append(av.Islands, islandOption{ID: id, Name: c.Islands[id].Name})
@@ -356,38 +371,34 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	}
 
 	for _, m := range moveDirs {
-		title := "Hors de l'île"
-		dest := game.Pos{Island: st.Pos.Island, Row: st.Pos.Row + m.dr, Col: st.Pos.Col + m.dc}
-		if t, ok := game.TerrainAt(c, dest); ok {
-			title = content.CellLabel(dest.Row, dest.Col) + " : " + t.Name
-		}
-		d.Moves = append(d.Moves, moveView{Dir: m.dir, Title: title})
+		d.Moves = append(d.Moves, moveView{Dir: m.dir, Name: m.name})
 	}
 
 	d.Attack, d.Defense = game.Attack(st, c), game.Defense(st, c)
-	for i, row := range equipmentSlots {
-		for j, slot := range row {
-			d.Equipment[i][j] = slotView{Slot: slot, Silhouette: imgURL(slotSilhouettes[slot])}
-			if id := st.Equipped[slot]; slot != "" && id != "" {
-				d.Equipment[i][j] = s.equippedView(st, slot, id)
-			}
+	d.Slots = map[string]*slotView{}
+	for slot, id := range st.Equipped {
+		if name, ok := retroSlots[slot]; ok && id != "" {
+			v := s.equippedView(st, slot, id)
+			d.Slots[name] = &v
 		}
 	}
 
-	for id, q := range st.Inventory {
-		if rs, ok := c.Resources[id]; ok && rs.Consumable && q > 0 {
-			d.Food = append(d.Food, foodView{ID: id, Name: rs.Name, Image: imgURL(rs.Image), Qty: q})
-		}
+	for i, f := range eatFields {
+		d.Food[i] = foodField{Field: f.field, Stock: max(st.Inventory[f.resource], 0)}
 	}
-	sort.Slice(d.Food, func(i, j int) bool { return d.Food[i].Name < d.Food[j].Name })
 
-	for _, p := range game.Progress(st, c) {
+	progress := game.Progress(st, c)
+	allDone := len(progress) > 0
+	for _, p := range progress {
 		o := p.Objective
 		need := max(o.Count, 1)
 		v := objectiveView{
 			Text: s.objectiveText(o), Name: s.name(o.Target), Image: s.image(o.Target),
 			Have: p.Have, Need: need, Remaining: max(need-p.Have, 0), Done: p.Done,
+			Possession: o.Kind == "own_camp" || o.Kind == "own_item" || o.Kind == "equipped",
+			Detail:     o.Kind == "kill" || o.Kind == "ap" || o.Kind == "vital",
 		}
+		allDone = allDone && p.Done
 		switch o.Kind {
 		case "own_camp":
 			v.Name, v.Image = "Campement", imgURL(campObjectiveImage)
@@ -396,8 +407,13 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 		case "vital":
 			v.Name, v.Image = vitalName(content.Vital(o.Target))
 		}
+		v.Tip = v.Name
+		if v.Detail {
+			v.Tip = fmt.Sprintf("%s : %d / %d", v.Name, v.Have, v.Need)
+		}
 		d.Objectives = append(d.Objectives, v)
 	}
+	d.CanLevelUp = allDone && game.HasLevel(c, st.Level+1)
 	return d
 }
 
@@ -525,6 +541,55 @@ func (s *server) action() http.HandlerFunc {
 			return game.Do(st, s.content, s.cfg, s.rng, in, s.now())
 		}, ""
 	})
+}
+
+// seNourrirPost is form#seNourrir of jouer.html ([J]jouer.html:914-969): the 4 fields coquillages, fruits, poissons
+// and viandes are always sent, empty for 0. The result reads like the retro one (joueur/log.jsonl: « Vos
+// caractéristiques ont été modifiées : Faim : 20 Soif : 20 »).
+func (s *server) seNourrirPost() http.HandlerFunc {
+	return s.postHandler("/jeu/jouer.html", func(form url.Values) (mutation, string) {
+		f, bad := formFields(form, eatFields[0].field, eatFields[1].field, eatFields[2].field, eatFields[3].field)
+		if bad != "" {
+			return nil, bad
+		}
+		eat := map[string]int{}
+		for _, ef := range eatFields {
+			if f[ef.field] == "" {
+				continue
+			}
+			q, err := strconv.Atoi(f[ef.field])
+			if err != nil || q < 0 {
+				return nil, "Quantité invalide."
+			}
+			if q > 0 {
+				eat[ef.resource] = q
+			}
+		}
+		return func(st *game.State) (game.Result, error) {
+			res, err := game.Do(st, s.content, s.cfg, s.rng, game.Input{Action: game.ActionEat, Eat: eat}, s.now())
+			if err != nil {
+				return game.Result{}, err
+			}
+			res.Messages = []string{s.eatMessage(eat)}
+			return res, nil
+		}, ""
+	})
+}
+
+// eatMessage lists the change of each gauge (the sum of the effects of what is eaten, in the order of the gauges;
+// the order, the sign of a loss and the gauges left out when unchanged are guesses: the capture only has gains).
+func (s *server) eatMessage(eat map[string]int) string {
+	msg := "Vos caractéristiques ont été modifiées :"
+	for _, vn := range vitalNames {
+		d := 0
+		for id, q := range eat {
+			d += s.content.Resources[id].Eat[vn.v] * q
+		}
+		if d != 0 {
+			msg += fmt.Sprintf(" %s : %d", vn.name, d)
+		}
+	}
+	return msg
 }
 
 func refusalText(err error) string {

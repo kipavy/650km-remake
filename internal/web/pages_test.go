@@ -397,7 +397,10 @@ func TestGeneratedObjectivesMarked(t *testing.T) {
 	if strings.Contains(body, "Niveau maximal atteint") {
 		t.Error("generated levels have no maximum")
 	}
-	if body := e.get(t, c, "/jeu/jouer.html"); !strings.Contains(body, "Crabe : 0 / 2") || !strings.Contains(body, "Faim : 100 / 80") {
+	// jouer lists the remaining objectives only: Faim 100 / 80 is reached
+	// (an objective without an image shows its text instead)
+	body = e.get(t, c, "/jeu/jouer.html")
+	if !strings.Contains(body, `alt="Crabe : 0 / 2"`) || !strings.Contains(body, "Points d&#39;aventure : 40 / 150") || strings.Contains(body, "Faim : 100 / 80") {
 		t.Error("jouer objectives lack the generated kinds")
 	}
 }

@@ -44,7 +44,7 @@ func TestHuntShowsCombatSheetInResultat(t *testing.T) {
 		s.Equipped = map[string]string{"arme": "sagaie"}
 	})
 	body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String()
-	if !strings.Contains(body, `<div id="equipement-attaque"><p>20</p>`) {
+	if !strings.Contains(body, `<div id="inventaire-attaque"><p>20</p>`) {
 		t.Error("equipment panel attack is not game.Attack (10 + sagaie 10)")
 	}
 	f := e.post(t, c, url.Values{"_csrf": {e.csrf(t, c)}, "action": {"chasser"}})

@@ -60,18 +60,23 @@ type MapGrid struct {
 }
 
 type Action struct {
-	ID       string `yaml:"id"`
-	Name     string `yaml:"name"`
-	Image    string `yaml:"image"`
-	Kind     string `yaml:"kind"`
-	Energy   int    `yaml:"energy"`
-	Yields   string `yaml:"yields"`
-	Quantity string `yaml:"quantity"` // "", normal, high or small
-	Requires string `yaml:"requires"`
-	CampOnly bool   `yaml:"camp_only"`
-	Vital    Vital  `yaml:"vital"`
-	Min      int    `yaml:"min"`
-	Max      int    `yaml:"max"`
+	ID   string `yaml:"id"`
+	Name string `yaml:"name"`
+	// RetroID is the numeric id of the action on the retro game (a#<id> of jouer.html, action.html?id=<id>).
+	// RetroIDSource is "retro" when a capture shows it and "guess" for the stable ids we gave (>= 1000).
+	// The moves use their own ids, MoveRetroIDs.
+	RetroID       int    `yaml:"retro_id"`
+	RetroIDSource string `yaml:"retro_id_source"`
+	Image         string `yaml:"image"`
+	Kind          string `yaml:"kind"`
+	Energy        int    `yaml:"energy"`
+	Yields        string `yaml:"yields"`
+	Quantity      string `yaml:"quantity"` // "", normal, high or small
+	Requires      string `yaml:"requires"`
+	CampOnly      bool   `yaml:"camp_only"`
+	Vital         Vital  `yaml:"vital"`
+	Min           int    `yaml:"min"`
+	Max           int    `yaml:"max"`
 	// Disease is the base probability of catching a disease (0..1).
 	Disease    float64 `yaml:"disease,omitempty"`
 	OncePerDay bool    `yaml:"once_per_day,omitempty"`
@@ -82,6 +87,12 @@ type Action struct {
 	Items  []string `yaml:"items,omitempty"`
 	Source string   `yaml:"source"`
 }
+
+// MoveRetroIDs are the retro ids of the 8 move arrows (a#d36..a#d43 of jouer.html, [J]jouer.html:603-613), by direction.
+var MoveRetroIDs = map[string]int{"no": 36, "n": 37, "ne": 38, "e": 39, "o": 40, "so": 41, "s": 42, "se": 43}
+
+// The built-in actions (dolphin trip, coma exit) are not in the data files; their guessed retro ids come from this range.
+const BuiltinRetroIDMin, BuiltinRetroIDMax = 1990, 1999
 
 type Item struct {
 	ID         string `yaml:"id"`

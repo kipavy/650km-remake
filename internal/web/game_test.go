@@ -117,16 +117,15 @@ func TestJouerShowsVitalsAndActions(t *testing.T) {
 	}
 	body := rec.Body.String()
 	for _, want := range []string{
-		"Énergie", "Faim", "Soif", "Hygiène", "Santé",
+		"Energie", `id="survivant-faim"`, `id="survivant-soif"`, `id="survivant-hygiene"`, `id="survivant-sante"`,
 		"Ventre plein", "Bien hydraté", "Sent la rose", "En pleine forme",
 		`value="ramasser_des_feuilles"`, "Ramasser des feuilles",
-		`class="coord">B-2<`, "Plage", "Île de test", "Robinson", "sur Île de test depuis 0 jour(s)",
-		`src="/wiki-img/Plage.png"`, `src="/wiki-img/Sant%C3%A9.gif"`, `id="equipement-attaque"><p>10<`, `id="equipement-defense"><p>10<`,
+		`<br/>(B-2)`, "Plage", "Robinson", `sur <span id="info-joueur-nom-ile">Île de test</span> depuis 0 jour(s)`,
+		`src="/wiki-img/Plage.png"`, `id="inventaire-attaque"><p>10<`, `id="inventaire-defense"><p>10<`,
 		"Se nourrir", `action="/jeu/action.html"`,
 		`id="main-menu-div"`, `id="menu-jeu"`, "/j_acegi_logout",
-		`src="/wiki-img/Pieds_grand.gif"`, `src="/wiki-img/Arme_grand.gif"`, `href="/jeu/jouer.html">Actualiser<`,
-		`background:#8cec7b`, `background:#b6e67c`,
-		`id="objectifs"`, "Niveau 1 - Objectifs restants", `src="/wiki-img/feuille.png"`, "Feuille : 0 / 5",
+		`id="icone-inventaire-bottes"`, `id="icone-inventaire-arme"`, `barre_etat_verte_02.gif" height="14" width="240.0"`,
+		`id="objectifs"`, "Niveau 0 - Objectifs restants", `src="/wiki-img/feuille.png"`, `affiche('','Feuille')`,
 	} {
 		if !strings.Contains(body, want) {
 			t.Errorf("jouer lacks %q", want)
@@ -184,10 +183,10 @@ func TestActionMoveRedirects(t *testing.T) {
 		t.Errorf("after move: Pos %+v, energy %d", s.Pos, s.Vitals[content.Energie])
 	}
 	body := e.do(t, "GET", "/jeu/jouer.html", nil, c, f).Body.String()
-	if !strings.Contains(body, `class="coord">C-3<`) {
+	if !strings.Contains(body, `<br/>(C-3)`) {
 		t.Error("new coordinate C3 not shown")
 	}
-	if !strings.Contains(body, "Vous vous déplacez : Plage.") || !strings.Contains(body, `id="message-information"`) {
+	if !strings.Contains(body, `<div id="resultat-texte">Vous vous déplacez : Plage.</div>`) {
 		t.Error("move message not shown")
 	}
 }
@@ -285,8 +284,8 @@ func TestEatForm(t *testing.T) {
 		t.Fatal(err)
 	}
 	body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String()
-	if !strings.Contains(body, `name="eat[fruits_et_legumes]"`) {
-		t.Fatal("eat form lacks the consumable")
+	if !regexp.MustCompile(`(?s)id="icone-fruit".*?3\s*<br />\s*<input name="fruits"`).MatchString(body) {
+		t.Fatal("eat form lacks the consumable stock")
 	}
 	f := e.post(t, c, url.Values{"_csrf": {e.csrf(t, c)}, "action": {"manger"}, "eat[fruits_et_legumes]": {"2"}})
 	s := e.state(t)
@@ -349,18 +348,23 @@ func TestJouerMiniMap(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
 	body := e.get(t, c, "/jeu/jouer.html")
-	for _, want := range []string{
-		`<a href="/jeu/carte.html"`, `id="carte"`, `src="/wiki-img/Carte_shaolan.jpg"`,
-		// The 500x525 map is scaled by 90/(9*53.33) and shifted by its (20, 20) grid origin.
-		`style="width:93.8px;height:98.4px;left:-3.8px;top:-3.8px"`,
-		// markers are placed over the grid only: B2 is the centre of row 1, column 1.
-		`class="marqueur-position" style="left:16.67%;top:16.67%"`,
-	} {
-		if !strings.Contains(body, want) {
-			t.Errorf("jouer lacks %q", want)
-		}
+	// 81 div.element, the discovered cells carrying <Île>-<Case>; #position-actuelle follows the current cell (B2, index 10)
+	i := strings.Index(body, `<div id="carte">`)
+	j := i + strings.Index(body[i:], `</a>`)
+	minimap := body[i:j]
+	if n := strings.Count(minimap, `<div class="element`); n != 81 {
+		t.Errorf("%d div.element, want 81", n)
 	}
-	if strings.Contains(body, `class="marqueur-campement"`) {
+	if want := `<div class="element Îledetest-B2"></div><div id="position-actuelle"><img src="/media/7/images/ici.gif"`; !strings.Contains(minimap, want) {
+		t.Errorf("mini-map lacks the current cell followed by #position-actuelle:\n%s", minimap[:600])
+	}
+	if n := strings.Count(minimap, `Îledetest-`); n != 1 {
+		t.Errorf("%d discovered cells, want 1 (start cell only)", n)
+	}
+	if !strings.Contains(body, `onclick="oc();`) {
+		t.Error("the mini-map does not open the popup")
+	}
+	if strings.Contains(minimap, `id="image-campement"`) {
 		t.Error("camp marker without a camp")
 	}
 	uid, _ := e.st.Authenticate("Robinson", "vendredi")
@@ -370,8 +374,12 @@ func TestJouerMiniMap(t *testing.T) {
 	}); err != nil {
 		t.Fatal(err)
 	}
-	if body := e.get(t, c, "/jeu/jouer.html"); !strings.Contains(body, `class="marqueur-campement" style="left:94.44%;top:94.44%"`) {
-		t.Error("camp marker missing or misplaced")
+	body = e.get(t, c, "/jeu/jouer.html")
+	i = strings.Index(body, `<div id="carte">`)
+	minimap = body[i : i+strings.Index(body[i:], `</a>`)]
+	cells := strings.Split(minimap, `<div class="element`)
+	if len(cells) != 82 || !strings.Contains(cells[81], `id="image-campement"`) {
+		t.Error("camp marker missing or not after the last cell (I9)")
 	}
 }
 
@@ -382,6 +390,7 @@ func TestCarteShowsDiscoveredCells(t *testing.T) {
 	if !strings.Contains(body, `id="grande-carte"`) || !strings.Contains(body, `id="zecarte"`) {
 		t.Fatal("no big map")
 	}
+	body = body[strings.Index(body, `id="grande-carte"`):]
 	if n := strings.Count(body, `class="element"`); n != 81 {
 		t.Errorf("%d cells, want 81", n)
 	}
@@ -422,11 +431,11 @@ func TestEquippedItemReplacesSilhouette(t *testing.T) {
 		t.Fatal(err)
 	}
 	body := e.get(t, c, "/jeu/jouer.html")
-	if strings.Contains(body, "Pieds_grand.gif") || !strings.Contains(body, `src="/wiki-img/ficelle.png" alt="Ficelle"`) {
-		t.Error("equipped item does not replace the feet silhouette")
+	if strings.Contains(body, `id="icone-inventaire-bottes"`) || !strings.Contains(body, `<div id="inventaire-bottes"><img src="/wiki-img/ficelle.png" alt="Ficelle"`) {
+		t.Error("equipped item does not replace the feet icon")
 	}
-	if !strings.Contains(body, "Arme_grand.gif") {
-		t.Error("empty weapon slot lost its silhouette")
+	if !strings.Contains(body, `id="icone-inventaire-arme"`) {
+		t.Error("empty weapon slot lost its icon")
 	}
 }
 
@@ -439,12 +448,13 @@ func TestComaMessageInResultAreaAndLogShownOnce(t *testing.T) {
 		s.Log = []string{"Vous sombrez dans le coma."}
 	})
 	body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String()
-	i := strings.Index(body, `<div id="resultat">`)
-	if i < 0 || !strings.Contains(body[i:], "Vous êtes dans le coma jusqu'au") || !strings.Contains(body[i:], "Vous sombrez dans le coma.") {
-		t.Fatalf("coma message or log line not in #resultat")
+	i := strings.Index(body, `<div id="maladie">`)
+	j := strings.Index(body, `<div id="resultat">`)
+	if i < 0 || j < i || !strings.Contains(body[i:j], "Vous êtes dans le coma jusqu'au") {
+		t.Fatalf("coma message not in #maladie")
 	}
-	if strings.Contains(body[:i], "jusqu'au") {
-		t.Error("coma message still outside #resultat")
+	if !strings.Contains(body[j:], "Vous sombrez dans le coma.") {
+		t.Error("log line not in #resultat")
 	}
 	again := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String()
 	if strings.Contains(again, "Vous sombrez dans le coma.") {
@@ -477,7 +487,7 @@ func TestDiseaseShownInMaladieArea(t *testing.T) {
 		s.LastHour = e.clock.UTC().Truncate(time.Hour)
 	})
 	body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String()
-	i := strings.Index(body, `<div id="maladie"`)
+	i := strings.Index(body, `<div id="maladie">`)
 	if i < 0 {
 		t.Fatal("no #maladie area")
 	}
@@ -486,8 +496,8 @@ func TestDiseaseShownInMaladieArea(t *testing.T) {
 		t.Errorf("disease text missing: %s", body[i:min(len(body), i+400)])
 	}
 	e.setState(t, func(s *game.State) { s.Disease = nil })
-	if body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String(); strings.Contains(body, `id="maladie"`) {
-		t.Error("#maladie shown while healthy")
+	if body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String(); strings.Contains(body, "Vous êtes malade") {
+		t.Error("disease shown while healthy")
 	}
 }
 

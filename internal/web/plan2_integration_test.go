@@ -223,7 +223,7 @@ func TestRealDataPlan2(t *testing.T) {
 	if s := e.state(t); s.Pos.Island != dest || s.Inventory[game.FishResource] != 150-cfg.Travel.Fish || !slices.Contains(s.Islands, dest) {
 		t.Fatalf("after the dolphin: %+v, poissons %d, islands %v", s.Pos, s.Inventory[game.FishResource], s.Islands)
 	}
-	if body := e.get(t, ck, "/jeu/jouer.html"); !strings.Contains(body, "sur "+c.Islands[dest].Name) {
+	if body := e.get(t, ck, "/jeu/jouer.html"); !strings.Contains(body, `<span id="info-joueur-nom-ile">`+c.Islands[dest].Name+`</span>`) {
 		t.Errorf("jouer.html does not show the island %s", c.Islands[dest].Name)
 	}
 
@@ -259,7 +259,8 @@ func TestRealDataPlan2(t *testing.T) {
 	}
 	dis := c.Diseases[s.Disease.ID]
 	res = resultat(t, e.do(t, "GET", "/jeu/jouer.html", nil, ck, fc).Body.String())
-	if !strings.Contains(res, `id="maladie"`) || !strings.Contains(res, "Vous êtes malade : "+dis.Name) {
+	_ = res
+	if body := e.do(t, "GET", "/jeu/jouer.html", nil, ck, fc).Body.String(); !strings.Contains(body, `id="maladie"`) || !strings.Contains(body, "Vous êtes malade : "+dis.Name) {
 		t.Errorf("disease %s not shown in #maladie", dis.Name)
 	}
 	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), "Vous êtes malade : "+dis.Name) {

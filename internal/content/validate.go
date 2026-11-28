@@ -31,6 +31,32 @@ func (v *validator) source(file, id, src string) {
 	}
 }
 
+// retroID checks the retro id of an action: positive, unique, outside the move ids, with a known provenance.
+func (v *validator) retroID(id string, a Action, seen map[int]string) {
+	const file = "actions.yaml"
+	switch {
+	case a.RetroID <= 0:
+		v.add(file, id, "retro_id %d must be positive", a.RetroID)
+	case a.RetroID >= 36 && a.RetroID <= 43:
+		v.add(file, id, "retro_id %d is reserved for the move arrows", a.RetroID)
+	case a.RetroID >= BuiltinRetroIDMin && a.RetroID <= BuiltinRetroIDMax:
+		v.add(file, id, "retro_id %d is reserved for the built-in actions", a.RetroID)
+	case seen[a.RetroID] != "":
+		v.add(file, id, "retro_id %d already used by %s", a.RetroID, seen[a.RetroID])
+	default:
+		seen[a.RetroID] = id
+	}
+	switch a.RetroIDSource {
+	case "retro":
+	case "guess":
+		if a.RetroID < 1000 {
+			v.add(file, id, "guessed retro_id %d must be >= 1000", a.RetroID)
+		}
+	default:
+		v.add(file, id, "invalid retro_id_source %q (want retro or guess)", a.RetroIDSource)
+	}
+}
+
 func (v *validator) isResource(id string) bool { _, ok := v.c.Resources[id]; return ok }
 func (v *validator) isItem(id string) bool     { _, ok := v.c.Items[id]; return ok }
 func (v *validator) isAnimal(id string) bool   { _, ok := v.c.Animals[id]; return ok }
@@ -113,9 +139,11 @@ func (c *Content) Validate() error {
 		v.add("islands/*.yaml", "start", "%v", err)
 	}
 
+	retroIDs := map[int]string{}
 	for _, id := range sortedKeys(c.Actions) {
 		a := c.Actions[id]
 		v.source("actions.yaml", id, a.Source)
+		v.retroID(id, a, retroIDs)
 		if !validActionKind[a.Kind] {
 			v.add("actions.yaml", id, "invalid kind %q", a.Kind)
 		}
