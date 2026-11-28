@@ -58,6 +58,7 @@ type State struct {
 	NowelFrom *Pos                     `json:",omitempty"` // cell the player flew to Nowel from, nil off Nowel (4c)
 
 	PausedUntil time.Time `json:",omitzero"` // pause (options.html): the earliest exit; zero when the player is not in pause
+	PausedAt    time.Time `json:",omitzero"` // start of the pause: Unpause shifts the timers by its real length
 }
 
 // Buff is a temporary gathering bonus from a used item, active until Until.

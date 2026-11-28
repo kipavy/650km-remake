@@ -139,7 +139,7 @@ func TestTradeRefusedLeavesBothUntouched(t *testing.T) {
 		t.Error("the proposer was notified")
 	}
 	// no longer friends: refused, nothing written
-	s.RemoveFriend(a, b)
+	s.db.Exec(`DELETE FROM friends`) // below RemoveFriend, which also cancels the trade: the check of AcceptTrade itself
 	if err := s.AcceptTrade(b, id, socialNow, func(Trade, *game.State, *game.State) error { return nil }); !errors.Is(err, ErrNotFriend) {
 		t.Errorf("not friends: %v", err)
 	}
