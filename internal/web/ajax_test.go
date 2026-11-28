@@ -266,8 +266,17 @@ func TestAjaxCrossSiteRefused(t *testing.T) {
 	if rec := e.ajaxGet(t, c, "/jeu/action.html?id="+id, nil); rec.Code != http.StatusForbidden {
 		t.Errorf("no header: status %d", rec.Code)
 	}
+	// plain HTTP on the LAN: no Sec-Fetch-Site, so the Referer must be a page of this host
+	for _, ref := range []string{"http://evil.example/jeu/jouer.html", "http://example.com.evil/x", "not a url\x7f"} {
+		if rec := e.ajaxGet(t, c, "/jeu/action.html?id="+id, map[string]string{"Referer": ref}); rec.Code != http.StatusForbidden {
+			t.Errorf("no header, Referer %q: status %d", ref, rec.Code)
+		}
+	}
 	if s := e.state(t); len(s.Inventory) != 0 {
 		t.Errorf("refused requests acted: %v", s.Inventory)
+	}
+	if rec := e.ajaxGet(t, c, "/jeu/action.html?id="+id, map[string]string{"Referer": "http://example.com/jeu/jouer.html"}); rec.Code != http.StatusOK {
+		t.Errorf("no header, same-host Referer: status %d", rec.Code)
 	}
 	if rec := e.ajaxGet(t, c, "/jeu/action.html?id="+id, sameOrigin); rec.Code != http.StatusOK {
 		t.Errorf("same-origin: status %d", rec.Code)

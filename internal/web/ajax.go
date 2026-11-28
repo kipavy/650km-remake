@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"html/template"
 	"net/http"
+	"net/url"
 	"strconv"
 	"strings"
 
@@ -30,11 +31,22 @@ var moveDirByID = func() map[int]string {
 }()
 
 // crossSite refuses the requests a cross-site page could trigger: a GET that changes the state is exposed to CSRF
-// (an <img src> would do), so the browser's Sec-Fetch-Site must say same-origin (Review Focus 1 of the plan). A request
-// without the header is refused too: every current browser sends it, and the session cookie is SameSite=Strict as a
-// second guard. "none" (typed URL, bookmark) and "same-site" (a sibling subdomain) are refused as well: the page itself
-// only ever fetches from its own origin.
-func crossSite(r *http.Request) bool { return r.Header.Get("Sec-Fetch-Site") != "same-origin" }
+// (an <img src> would do), so the browser's Sec-Fetch-Site must say same-origin (Review Focus 1 of the plan). "none"
+// (typed URL, bookmark) and "same-site" (a sibling subdomain) are refused as well: the page itself only ever fetches
+// from its own origin. Browsers send Sec-Fetch-* only to secure origins (HTTPS, localhost): over plain HTTP on the LAN
+// the header is absent, so a request without it is accepted only when its Referer is a page of this same host (the
+// game's own links and ajax.js send one). The session cookie is SameSite=Strict as a second guard.
+func crossSite(r *http.Request) bool {
+	switch r.Header.Get("Sec-Fetch-Site") {
+	case "same-origin":
+		return false
+	case "":
+		ref, err := url.Parse(r.Referer())
+		return err != nil || r.Referer() == "" || ref.Host != r.Host
+	default:
+		return true
+	}
+}
 
 // resolveAction turns a retro id into a game input. msg is the error shown in #resultat when it cannot.
 func (s *server) resolveAction(raw string) (in game.Input, msg string) {
