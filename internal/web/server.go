@@ -90,8 +90,11 @@ func (s *server) routes() {
 	s.mux.Handle("GET /jeu/sortir_coma.html", s.requireUser(http.HandlerFunc(s.sortirComa)))
 	s.mux.Handle("GET /jeu/refresh_objectif.html", s.requireUser(http.HandlerFunc(s.refreshObjectif)))
 	s.mux.Handle("POST /jeu/action_choix.html", s.requireUser(s.choixPost()))
-	s.mux.Handle("GET /jeu/inventaire.html", s.jeuPage(http.HandlerFunc(s.inventaire)))
-	s.mux.Handle("POST /jeu/inventaire.html", s.requireUser(s.equipPost()))
+	for _, def := range invPages {
+		s.mux.Handle("GET "+def.Path, s.jeuPage(s.inventairePage(def)))
+	}
+	s.mux.Handle("POST /jeu/equipement.html", s.requireUser(s.equipPost()))
+	s.mux.Handle("GET /jeu/utiliser.html", s.requireUser(http.HandlerFunc(s.utiliser)))
 	s.mux.Handle("GET /jeu/fabrication.html", s.jeuPage(http.HandlerFunc(s.fabrication)))
 	s.mux.Handle("POST /jeu/fabrication.html", s.requireUser(s.craftPost()))
 	s.mux.Handle("GET /jeu/campement.html", s.jeuPage(http.HandlerFunc(s.campement)))
@@ -103,9 +106,6 @@ func (s *server) routes() {
 	s.mux.Handle("POST /jeu/se_nourrir.html", s.requireUser(s.seNourrirPost()))
 	for _, p := range bientotPages {
 		s.mux.Handle("GET /jeu/"+p+".html", s.jeuPage(http.HandlerFunc(s.bientot)))
-	}
-	for p, to := range pageRedirects {
-		s.mux.Handle("GET "+p, s.jeuPage(http.RedirectHandler(to, http.StatusFound)))
 	}
 	s.mux.Handle("GET /jeu/boutique.html", s.requireUser(http.HandlerFunc(s.boutique)))
 	s.mux.Handle("POST /jeu/boutique.html", s.requireUser(s.buyPost()))

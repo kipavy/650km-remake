@@ -324,3 +324,64 @@ func TestTrapAndFishActions(t *testing.T) {
 		}
 	}
 }
+
+// TestSubcategories: the sub-menus of the retro inventory pages come from the wiki page of each item, the resources'
+// category from their wiki page, and the usable items get an object id (13 and 18 read in the captures, the rest guessed).
+func TestSubcategories(t *testing.T) {
+	b, _, err := Extract(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	items := map[string]content.Item{}
+	for _, i := range b.Items {
+		items[i.ID] = i
+	}
+	for id, want := range map[string]string{
+		"sachet_de_the": "caracteristique", "graines_de_guarana": "caracteristique", "tube_d_aspirine": "sante",
+		"fronde": "armes", "corde": "outillage", "abri_de_fortune": "",
+	} {
+		if got, ok := items[id]; ok && got.Subcategory != want {
+			t.Errorf("%s: subcategory %q, want %q", id, got.Subcategory, want)
+		}
+	}
+	for _, i := range b.Items {
+		switch i.Category {
+		case "weapon", "shield":
+			if i.Subcategory != "armes" {
+				t.Errorf("%s: %q", i.ID, i.Subcategory)
+			}
+		case "clothing":
+			if i.Subcategory != "vetements" {
+				t.Errorf("%s: %q", i.ID, i.Subcategory)
+			}
+		case "book", "camp", "tool":
+			if i.Subcategory != "" {
+				t.Errorf("%s (%s) has subcategory %q", i.ID, i.Category, i.Subcategory)
+			}
+		}
+		if (i.Use != nil) != (i.RetroID != 0) {
+			t.Errorf("%s: use %v, retro_id %d", i.ID, i.Use != nil, i.RetroID)
+		}
+	}
+	if items["sachet_de_the"].RetroID != 13 || items["sachet_de_the"].RetroIDSource != "retro" || items["tube_d_aspirine"].RetroID != 18 {
+		t.Errorf("retro ids: tea %d, aspirin %d", items["sachet_de_the"].RetroID, items["tube_d_aspirine"].RetroID)
+	}
+	cats := map[string]string{}
+	for _, r := range b.Resources {
+		cats[r.ID] = r.Category
+	}
+	for id, want := range map[string]string{"tissu": "base", "tole": "base", "fruits_et_legumes": "base"} {
+		if cats[id] != want {
+			t.Errorf("resource %s: category %q, want %q", id, cats[id], want)
+		}
+	}
+	seen := map[string]bool{}
+	for _, c := range cats {
+		seen[c] = true
+	}
+	for _, c := range []string{"base", "chimique", "minerale", "vegetale"} {
+		if !seen[c] {
+			t.Errorf("no %s resource", c)
+		}
+	}
+}

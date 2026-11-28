@@ -17,9 +17,11 @@ const (
 )
 
 type Resource struct {
-	ID          string        `yaml:"id"`
-	Name        string        `yaml:"name"`
-	Image       string        `yaml:"image"`
+	ID    string `yaml:"id"`
+	Name  string `yaml:"name"`
+	Image string `yaml:"image"`
+	// Category is the retro inventory category: base, chimique, minerale or vegetale (the wiki page it comes from).
+	Category    string        `yaml:"category"`
 	Consumable  bool          `yaml:"consumable"`
 	SpoilPerDay int           `yaml:"spoil_per_day"`
 	Eat         map[Vital]int `yaml:"eat"`
@@ -103,18 +105,25 @@ var CampBuildRetroIDs = map[string]int{"abri_de_fortune": 73, "recuperateur_d_ea
 const BuiltinRetroIDMin, BuiltinRetroIDMax = 1990, 1999
 
 type Item struct {
-	ID         string `yaml:"id"`
-	Name       string `yaml:"name"`
-	Image      string `yaml:"image"`
-	Category   string `yaml:"category"`
-	Slot       string `yaml:"slot"`
-	Durability int    `yaml:"durability"`
-	BookLevel  int    `yaml:"book_level"`
-	Attack     int    `yaml:"attack,omitempty"`
-	Defense    int    `yaml:"defense,omitempty"`
-	Hunt       int    `yaml:"hunt,omitempty"`
-	Fish       int    `yaml:"fish,omitempty"`
-	TwoHanded  bool   `yaml:"two_handed,omitempty"`
+	ID       string `yaml:"id"`
+	Name     string `yaml:"name"`
+	Image    string `yaml:"image"`
+	Category string `yaml:"category"`
+	// Subcategory is the sub-menu of the retro inventory page of the category (artefacts, bidouilles, equipment):
+	// the wiki page the item comes from, "" for the categories without sub-menu.
+	Subcategory string `yaml:"subcategory,omitempty"`
+	// RetroID is the numeric object id of a usable item (utiliser.html?id=<RetroID>); RetroIDSource is "retro" when a
+	// capture shows it (13 sachet de thé, 18 tube d'aspirine) and "guess" for the ids >= 3000 we gave.
+	RetroID       int    `yaml:"retro_id,omitempty"`
+	RetroIDSource string `yaml:"retro_id_source,omitempty"`
+	Slot          string `yaml:"slot"`
+	Durability    int    `yaml:"durability"`
+	BookLevel     int    `yaml:"book_level"`
+	Attack        int    `yaml:"attack,omitempty"`
+	Defense       int    `yaml:"defense,omitempty"`
+	Hunt          int    `yaml:"hunt,omitempty"`
+	Fish          int    `yaml:"fish,omitempty"`
+	TwoHanded     bool   `yaml:"two_handed,omitempty"`
 	// Ammo lists the resources or items the weapon can consume each round,
 	// in wiki order (= order of preference).
 	Ammo []string `yaml:"ammo,omitempty"`

@@ -1,0 +1,51 @@
+{{/*
+  Page équipement. Source : sources/retro/2026-11-28-jeu/pages/jeu/equipement.html:271-409 : #message, #menu-fabrication
+  « Armes (?id=11) | Vêtements (?id=15) », #elements > div 339 px > #equipement-perso (#attaque-equipement, #defense-equipement,
+  8 .element-equipe : tête, arme, veste, bouclier, main droite, pantalon, main gauche, vide, pieds, vide), puis la colonne droite.
+  guess : la colonne droite (vide dans la capture) liste les objets possédés de la section, avec « équiper » ; une case
+  occupée montre l'objet au lieu de la silhouette, son pourcentage de solidité (100 % s'il ne s'use pas) et sa jauge.
+*/}}{{define "slot"}}{{with .View}}<div class="element-equipe">
+                <div style="width: 60px; text-align: center;">
+                            <img src="{{.Image}}" width="60" height="60" alt="{{.Name}}" title="{{.Name}}" />
+                            <div class="equipement-jauge"{{if .Solidity}} title="{{.Solidity}}"{{end}}>{{if .Solidity}}<span style="width:{{.WearWidth}}px"></span>{{end}}</div>
+                            {{.Percent}} %
+                </div>
+            </div>{{else}}<div class="element-equipe">
+                <div style="width: 60px; text-align: center;">
+                            <img src="/media/7/images/equipement/{{$.Name}}_grand.gif" />
+                            <div class="equipement-jauge"></div>
+                            0 %
+                </div>
+            </div>{{end}}{{end}}
+{{define "content"}}
+{{template "flash" .Flash}}
+{{template "inv_menu" .}}
+<div id="elements">
+    <div style="width: 339px; margin-top: 10px; margin-bottom: 20px; float:left;">
+        <div id="equipement-perso">
+            <div id="attaque-equipement">
+                <div class="texte">Attaque</div>
+                <div class="nombre">{{.Attack}}</div>
+            </div>
+            {{template "slot" (.Slot "tete")}}
+            <div id="defense-equipement">
+                <div class="texte">Défense</div>
+                <div class="nombre">{{.Defense}}</div>
+            </div>
+            {{template "slot" (.Slot "arme")}}
+            {{template "slot" (.Slot "veste")}}
+            {{template "slot" (.Slot "bouclier")}}
+            {{template "slot" (.Slot "maind")}}
+            {{template "slot" (.Slot "pantalon")}}
+            {{template "slot" (.Slot "maing")}}
+            <div class="element-equipe"></div>
+            {{template "slot" (.Slot "pieds")}}
+            <div class="element-equipe"></div>
+        </div>
+    </div>
+    <div>
+{{template "inv_bloc" .}}</div>
+</div>
+<div class="spacer2"></div>
+<div style="height: 1px;"></div>
+{{end}}

@@ -24,8 +24,7 @@
     <script type="text/javascript" src="/javascript/divers.js?v=1"></script>
     <style type="text/css">#menu-jeu{width:560px !important}#menu-jeu:after{content:"";position:absolute;left:550px;top:0;width:10px;height:42px;background:url(/media/7/images/menujeu.png) -590px 0 no-repeat}</style>
     <style type="text/css">
-        /* guess : règles transitoires, sans équivalent dans la capture. Retirées par la tâche 6 (pages d'inventaire) :
-           .inventaire-*. Restent après le plan : les règles de combat (#resultat, #resultat #combat-*, #resultat #message*,
+        /* guess : règles sans équivalent dans la capture. Restent après le plan : les règles de combat (#resultat, #resultat #combat-*, #resultat #message*,
            .combat-round), la jauge d'usure d'un objet équipé et celle de la grande carte (#grande-carte #zecarte #position-actuelle). */
         .niveau-rouge { color: #cd4f41; }
         /* wear gauge under an equipped item of #inventaire-joueur (no equipped item in the capture): style.css .equipement-jauge
@@ -43,13 +42,6 @@
         #actions-disponibles form { display: inline; }
         /* big map : current cell outlined (style.css sizes #position-actuelle but its image is not archived) */
         #grande-carte #zecarte #position-actuelle { box-shadow: inset 0 0 0 3px #cd4f41; }
-        /* inventory: rows start on the left (elements may grow past 60 px with long descriptions); the Équiper /
-           Utiliser forms stand where the original floated its links (.inventaire-element-quantite a) */
-        .inventaire-bloc .inventaire-element-gauche { clear: left; }
-        .inventaire-bloc .inventaire-element-gauche, .inventaire-bloc .inventaire-element-droit, .inventaire-element-texte { height: auto; min-height: 60px; }
-        .inventaire-element-quantite form { float: right; display: inline; margin: 0 0 0 4px; }
-        .inventaire-element-quantite input { width: 3em; font-size: 8pt; }
-        .inventaire-element-quantite button { font-size: 8pt; }
     </style>
 </head>
 

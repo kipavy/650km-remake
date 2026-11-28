@@ -36,6 +36,35 @@ var itemPages = []itemPage{
 	{"Artefacts de ressource", artefact},
 }
 
+// pageSubcategories gives the retro sub-menu (artefacts.html, bidouilles.html) of the items of a wiki page. The equipment
+// sub-menus are set from the category (subcategoryOf).
+var pageSubcategories = map[string]string{
+	"Bidouilles de fixation": "fixation", "Bidouilles d'outillage": "outillage", "Bidouilles de cuisine": "cuisine",
+	"Bidouilles de fonderie": "fonderie", "Bidouilles de pêche": "peche", "Bidouilles de poterie": "poterie",
+	"Bidouilles de santé": "sante", "Bidouilles mécaniques": "mecanique", "Matières premières": "matiere_premiere",
+	"Artefacts de caractéristiques": "caracteristique", "Artefacts de santé": "sante", "Artefacts de ressource": "ressource",
+}
+
+// subcategoryOf is the sub-menu of an item: the one of its wiki page for artefacts and bidouilles; weapons and shields are
+// under « Armes » (the retro has only Armes and Vêtements; shields are a guess) and clothes under « Vêtements ».
+func subcategoryOf(it content.Item, page string) string {
+	switch it.Category {
+	case "artefact", "bidouille":
+		return pageSubcategories[page]
+	case "weapon", "shield":
+		return "armes"
+	case "clothing":
+		return "vetements"
+	}
+	return ""
+}
+
+// itemRetroIDs are the object ids read in the captures (utiliser.html?id=…, artefacts.html: 13 and 18); the other usable
+// items are numbered from guessItemRetroIDMin in id order (guess, they change when an item is added).
+var itemRetroIDs = map[string]int{"sachet_de_the": 13, "tube_d_aspirine": 18}
+
+const guessItemRetroIDMin = 3000
+
 // artefact pages only contribute items that have a modelled use.
 const artefact = "artefact"
 
@@ -125,6 +154,7 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 				log.Add(topicItems, "%s décrit aussi dans %s ; fiche de %s gardée", r.ID, r.Page, recipeFrom[r.ID].Page)
 			}
 		} else {
+			r.Item.Subcategory = subcategoryOf(r.Item, r.Page)
 			items[r.ID] = r.Item
 			byImage[r.Image] = r.ID
 			kept[r.ID] = r
@@ -212,7 +242,7 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 	}
 	for id := range tools {
 		if it, ok := items[id]; ok && it.Category == "bidouille" {
-			it.Category = "tool"
+			it.Category, it.Subcategory = "tool", ""
 			items[id] = it
 			log.Add(topicItems, "%s : catégorie tool (objet requis par une action ou barque)", id)
 		}
@@ -225,8 +255,18 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 	}
 
 	outItems := make([]content.Item, 0, len(items))
+	next := guessItemRetroIDMin
 	for _, id := range sortedKeys(items) {
-		outItems = append(outItems, items[id])
+		it := items[id]
+		if it.Use != nil {
+			if rid, ok := itemRetroIDs[id]; ok {
+				it.RetroID, it.RetroIDSource = rid, "retro"
+			} else {
+				it.RetroID, it.RetroIDSource = next, "guess"
+				next++
+			}
+		}
+		outItems = append(outItems, it)
 	}
 	outRecipes := make([]content.Recipe, 0, len(recipes))
 	for _, id := range sortedKeys(recipes) {

@@ -164,7 +164,7 @@ func TestMenusMatchCapture(t *testing.T) {
 	if strings.Contains(section(t, page, `<ul id="menu-jeu">`, `</ul>`), `class="active"`) {
 		t.Error("jouer.html: an icon is active")
 	}
-	// every page of menuIcons marks its icon; those still redirected (tasks 5 and 6) are covered by TestPageRedirects
+	// every page of menuIcons marks its icon; the pages that still redirect are skipped
 	for path, id := range menuIcons {
 		rec := e.do(t, "GET", path, nil, c)
 		if rec.Code == http.StatusFound {
@@ -223,29 +223,15 @@ func TestNoForbiddenRetroContent(t *testing.T) {
 	}
 }
 
-func TestPageRedirects(t *testing.T) {
+func TestBientotPages(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
-	want := map[string]string{
-		"/jeu/artefacts.html":    "/jeu/inventaire.html#artefacts",
-		"/jeu/livres.html":       "/jeu/inventaire.html#livres",
-		"/jeu/equipement.html":   "/jeu/inventaire.html#equipements",
-		"/jeu/bidouilles.html":   "/jeu/inventaire.html#bidouilles",
-		"/jeu/outils.html":       "/jeu/inventaire.html#outils",
-		"/jeu/objets_quete.html": "/jeu/inventaire.html#objets-quete",
-	}
-	for path, to := range want {
-		rec := e.do(t, "GET", path, nil, c)
-		if rec.Code != http.StatusFound || rec.Header().Get("Location") != to {
-			t.Errorf("%s: status %d, Location %q, want 302 %q", path, rec.Code, rec.Header().Get("Location"), to)
-		}
-	}
 	for _, p := range bientotPages {
 		if rec := e.do(t, "GET", "/jeu/"+p+".html", nil, c); rec.Code != 200 || !strings.Contains(rec.Body.String(), "Bientôt") {
 			t.Errorf("%s: status %d, no placeholder", p, rec.Code)
 		}
 	}
-	if rec := e.do(t, "GET", "/jeu/artefacts.html", nil); rec.Code != http.StatusFound || rec.Header().Get("Location") == want["/jeu/artefacts.html"] {
+	if rec := e.do(t, "GET", "/jeu/artefacts.html", nil); rec.Code != http.StatusFound {
 		t.Errorf("anonymous: status %d, Location %q", rec.Code, rec.Header().Get("Location"))
 	}
 }

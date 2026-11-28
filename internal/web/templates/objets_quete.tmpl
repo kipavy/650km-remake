@@ -1,0 +1,19 @@
+{{/*
+  Page objets de quête. Source : sources/retro/2026-11-28-details/pages/jeu/objets_quete.html : script poponclick(url) (popup
+  450x700) puis #elements vide, .spacer2. guess : le h2 et la ligne des points d'aventure (le rétro ne montre aucun objet).
+*/}}{{define "content"}}
+<script language="JavaScript1.2">
+    <!--
+    function poponclick(url) {
+        testwindow = window.open(url,'', 'height=700, width=450, toolbar=no, menubar=no, location=no, resizable=no, scrollbars=yes, status=no');
+        testwindow.moveTo(0,0);
+    }
+    //-->
+</script>
+{{template "flash" .Flash}}
+<div id="elements">
+{{template "inv_bloc" .}}</div>
+
+<div class="spacer2"></div>
+<div style="height: 1px;"></div>
+{{end}}

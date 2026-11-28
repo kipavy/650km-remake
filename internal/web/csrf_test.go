@@ -31,7 +31,7 @@ func TestCSRFFailureWithSessionRedirects(t *testing.T) {
 	for path, page := range map[string]string{
 		"/jeu/action_choix.html":   "/jeu/jouer.html",
 		"/jeu/fabrication.html":    "/jeu/fabrication.html",
-		"/jeu/inventaire.html":     "/jeu/inventaire.html",
+		"/jeu/equipement.html":     "/jeu/equipement.html",
 		"/jeu/aptitudes.html":      "/jeu/aptitudes.html",
 		"/jeu/niveau.html":         "/jeu/aptitudes.html",
 		"/jeu/niveau_suivant.html": "/jeu/objectifs.html",

@@ -11,9 +11,18 @@ var (
 	validVitals     = map[Vital]bool{Faim: true, Soif: true, Hygiene: true, Sante: true, Energie: true}
 	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true, "trap_place": true, "trap_collect": true, "fish": true, "search": true}
 	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true}
-	validQuantity   = map[string]bool{"": true, "normal": true, "high": true, "small": true}
-	validWeaponType = map[string]bool{"": true, "hast": true, "distance": true, "corps_a_corps": true}
-	validObjective  = map[string]bool{"own_camp": true, "own_item": true, "own_resource": true, "equipped": true, "kill": true, "ap": true, "vital": true}
+	// validSubcategory lists the sub-menus of the retro inventory pages (artefacts.html, bidouilles.html, equipement.html)
+	// by item category; the other categories have none. Resources have a category of their own (validResourceCategory).
+	validSubcategory = map[string]map[string]bool{
+		"artefact": {"amelioration": true, "caracteristique": true, "chasse": true, "ressource": true, "recherche": true, "sante": true, "speciaux": true},
+		"bidouille": {"outillage": true, "chasse": true, "cuisine": true, "fixation": true, "fonderie": true, "matiere_premiere": true,
+			"mecanique": true, "peche": true, "poterie": true, "sante": true},
+		"weapon": {"armes": true}, "shield": {"armes": true}, "clothing": {"vetements": true},
+	}
+	validResourceCategory = map[string]bool{"base": true, "chimique": true, "minerale": true, "vegetale": true}
+	validQuantity         = map[string]bool{"": true, "normal": true, "high": true, "small": true}
+	validWeaponType       = map[string]bool{"": true, "hast": true, "distance": true, "corps_a_corps": true}
+	validObjective        = map[string]bool{"own_camp": true, "own_item": true, "own_resource": true, "equipped": true, "kill": true, "ap": true, "vital": true}
 )
 
 type validator struct {
@@ -78,6 +87,9 @@ func (c *Content) Validate() error {
 	for _, id := range sortedKeys(c.Resources) {
 		r := c.Resources[id]
 		v.source("resources.yaml", id, r.Source)
+		if !validResourceCategory[r.Category] {
+			v.add("resources.yaml", id, "invalid category %q (want base, chimique, minerale or vegetale)", r.Category)
+		}
 		for vital := range r.Eat {
 			if !validVitals[vital] {
 				v.add("resources.yaml", id, "unknown vital %q", vital)
@@ -190,11 +202,32 @@ func (c *Content) Validate() error {
 		}
 	}
 
+	usedRetro := map[int]string{}
 	for _, id := range sortedKeys(c.Items) {
 		i := c.Items[id]
 		v.source("items.yaml", id, i.Source)
+		switch {
+		case i.RetroID == 0 && i.Use == nil && i.RetroIDSource == "":
+		case i.Use == nil:
+			v.add("items.yaml", id, "retro_id on an item that cannot be used")
+		case i.RetroID <= 0:
+			v.add("items.yaml", id, "usable item needs a positive retro_id, got %d", i.RetroID)
+		case usedRetro[i.RetroID] != "":
+			v.add("items.yaml", id, "retro_id %d already used by %s", i.RetroID, usedRetro[i.RetroID])
+		case i.RetroIDSource != "retro" && !(i.RetroIDSource == "guess" && i.RetroID >= 1000):
+			v.add("items.yaml", id, "invalid retro_id_source %q (want retro, or guess with an id >= 1000)", i.RetroIDSource)
+		default:
+			usedRetro[i.RetroID] = id
+		}
 		if !validCategory[i.Category] {
 			v.add("items.yaml", id, "invalid category %q", i.Category)
+		}
+		if subs := validSubcategory[i.Category]; subs != nil {
+			if !subs[i.Subcategory] {
+				v.add("items.yaml", id, "invalid subcategory %q for category %s", i.Subcategory, i.Category)
+			}
+		} else if i.Subcategory != "" {
+			v.add("items.yaml", id, "subcategory %q on category %s, which has no sub-menu", i.Subcategory, i.Category)
 		}
 		for _, a := range i.Ammo {
 			if !v.isResource(a) && !v.isItem(a) {

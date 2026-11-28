@@ -65,6 +65,7 @@
   name: Acier
   image: Acier.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -91,6 +92,7 @@
   name: Alcool
   image: Alcool.gif
   category: bidouille
+  subcategory: cuisine
   slot: ""
   durability: 0
   book_level: 0
@@ -99,6 +101,7 @@
   name: Amidon
   image: Amidon.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -107,6 +110,9 @@
   name: Anti abcès léger
   image: Anti_abcès_léger.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3000
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -119,6 +125,9 @@
   name: Anti angine léger
   image: Anti_angine_léger.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3001
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -131,6 +140,9 @@
   name: Anti asthme léger
   image: Anti_asthme_léger.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3002
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -143,6 +155,9 @@
   name: Anti bronchite léger
   image: Anti_bronchite_léger.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3003
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -155,6 +170,9 @@
   name: Anti diarrhée fort
   image: Anti_diarrhée_fort.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3004
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -167,6 +185,9 @@
   name: Anti diarrhée léger
   image: Anti_diarrhée_léger.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3005
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -179,6 +200,9 @@
   name: Anti diarrhée moyen
   image: Anti_diarrhée_moyen.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3006
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -191,6 +215,9 @@
   name: Anti fièvre fort
   image: Anti_fièvre_fort.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3007
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -203,6 +230,9 @@
   name: Anti fièvre léger
   image: Anti_fièvre_léger.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3008
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -215,6 +245,9 @@
   name: Anti fièvre moyen
   image: Anti_fièvre_moyen.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3009
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -227,6 +260,9 @@
   name: Anti rhume fort
   image: Anti_rhume_fort.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3010
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -239,6 +275,9 @@
   name: Anti rhume léger
   image: Anti_rhume_léger.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3011
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -251,6 +290,9 @@
   name: Anti rhume moyen
   image: Anti_rhume_moyen.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3012
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -271,6 +313,7 @@
   name: Arc de chasse
   image: Arc_de_chasse.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 100
   book_level: 0
@@ -288,6 +331,7 @@
   name: Arc des anciens
   image: Arc_des_anciens.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 80
   book_level: 0
@@ -303,6 +347,7 @@
   name: Arc rudimentaire
   image: Arc_rudimentaire.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 60
   book_level: 0
@@ -320,6 +365,7 @@
   name: Armure de conquistador
   image: Armure_conquistador.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 40
   book_level: 0
@@ -337,6 +383,9 @@
   name: Balai à pelouse
   image: Balai_à_pelouse.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3013
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -349,6 +398,9 @@
   name: Balai-brosse
   image: Balai-brosse.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3014
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -361,6 +413,9 @@
   name: Baril de vin
   image: 53668309.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3015
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -382,6 +437,9 @@
   name: Barre de céréales
   image: Barre_de_céréales.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3016
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -447,6 +505,7 @@
   name: Bas de cuissarde brigandin
   image: 93244572.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 35
   book_level: 0
@@ -474,6 +533,9 @@
   name: Bâton d'explosif léger
   image: No.png
   category: bidouille
+  subcategory: outillage
+  retro_id: 3017
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -488,6 +550,9 @@
   name: Baume de soins léger
   image: Baume_de_soins_léger.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3018
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -499,6 +564,9 @@
   name: Baume de soins moyen
   image: Baume_de_soins_moyen.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3019
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -510,6 +578,7 @@
   name: Bêche
   image: Bêche.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -518,6 +587,7 @@
   name: Bonnet de l'élu
   image: 30635865.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 20
   book_level: 0
@@ -528,6 +598,7 @@
   name: Bonnet de Nowel
   image: 42754871.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 40
   book_level: 0
@@ -536,6 +607,7 @@
   name: Boomerang en ivoire
   image: Boomerang_en_ivoire.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 100
   book_level: 0
@@ -546,6 +618,7 @@
   name: Boomerang en os
   image: Boomerang_en_os.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 3
   book_level: 0
@@ -557,6 +630,7 @@
   name: Bottes à talons creux
   image: Bottes_à_talons_creux.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -565,6 +639,7 @@
   name: Bottes de conquistador
   image: Bottes_de_conquistador.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 15
   book_level: 0
@@ -574,6 +649,7 @@
   name: Bottes de l'élu
   image: 61891634.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 20
   book_level: 0
@@ -584,6 +660,7 @@
   name: Bottes de pirate
   image: 98526215.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 20
   book_level: 0
@@ -593,6 +670,7 @@
   name: Bottes de Rackham
   image: Bottes_de_Rackham.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 40
   book_level: 0
@@ -602,6 +680,7 @@
   name: Bottes en ivoire
   image: 6526514.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 70
   book_level: 0
@@ -612,6 +691,7 @@
   name: Bottes en os
   image: Bottes_en_os.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 50
   book_level: 0
@@ -622,6 +702,7 @@
   name: Bottes en peau d'ours blanc
   image: Bottesours.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 35
   book_level: 0
@@ -631,6 +712,7 @@
   name: Bouclier de l'élu
   image: 94347561.gif
   category: shield
+  subcategory: armes
   slot: bouclier
   durability: 30
   book_level: 0
@@ -640,6 +722,7 @@
   name: Bouclier de légionnaire
   image: Bouclier_de_légionnaire.gif
   category: shield
+  subcategory: armes
   slot: bouclier
   durability: 50
   book_level: 0
@@ -649,6 +732,7 @@
   name: Bouclier des anciens
   image: Bouclier_des_anciens.gif
   category: shield
+  subcategory: armes
   slot: bouclier
   durability: 150
   book_level: 0
@@ -658,6 +742,7 @@
   name: Bouclier en bois
   image: Bouclier_en_bois.gif
   category: shield
+  subcategory: armes
   slot: bouclier
   durability: 25
   book_level: 0
@@ -667,6 +752,7 @@
   name: Bouclier en fer
   image: 32227288.gif
   category: shield
+  subcategory: armes
   slot: bouclier
   durability: 40
   book_level: 0
@@ -676,6 +762,7 @@
   name: Bouclier en ivoire
   image: Bouclier_en_ivoire.gif
   category: shield
+  subcategory: armes
   slot: bouclier
   durability: 100
   book_level: 0
@@ -686,6 +773,7 @@
   name: Bouclier en os
   image: Bouclier_en_os.gif
   category: shield
+  subcategory: armes
   slot: bouclier
   durability: 50
   book_level: 0
@@ -696,6 +784,7 @@
   name: Bouteille d'huile
   image: Bouteille_d'huile.gif
   category: bidouille
+  subcategory: cuisine
   slot: ""
   durability: 0
   book_level: 0
@@ -704,6 +793,9 @@
   name: Bouteille de thé glacé
   image: 23782486.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3020
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -715,6 +807,7 @@
   name: Bouteille en argile séchée
   image: Bouteille_en_argile_séchée.gif
   category: bidouille
+  subcategory: poterie
   slot: ""
   durability: 0
   book_level: 0
@@ -723,6 +816,7 @@
   name: Bouteille en terre cuite
   image: Bouteille_en_terre_cuite.gif
   category: bidouille
+  subcategory: poterie
   slot: ""
   durability: 0
   book_level: 0
@@ -731,6 +825,7 @@
   name: Brique
   image: Brique.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -739,6 +834,9 @@
   name: Café chaud
   image: Café_chaud.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3021
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -753,6 +851,7 @@
   name: Calot argenté
   image: 12652451.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 20
   book_level: 0
@@ -762,6 +861,7 @@
   name: Calot en cuir
   image: 27505473.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 25
   book_level: 0
@@ -771,6 +871,7 @@
   name: Calot en cuir tanné
   image: 15194962.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 30
   book_level: 0
@@ -780,6 +881,7 @@
   name: Calot en tissu
   image: 9598175.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 10
   book_level: 0
@@ -789,6 +891,7 @@
   name: Calot en toile
   image: 41354936.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 15
   book_level: 0
@@ -798,6 +901,7 @@
   name: Camail
   image: 39606239.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 35
   book_level: 0
@@ -807,6 +911,7 @@
   name: Canne à pêche
   image: Canne_à_pêche.gif
   category: bidouille
+  subcategory: peche
   slot: outil
   durability: 15
   book_level: 0
@@ -816,6 +921,7 @@
   name: Capuche en peau d'ours blanc
   image: Capucheours.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 35
   book_level: 0
@@ -825,6 +931,7 @@
   name: Casque de conquistador
   image: Casque_conquistador.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 30
   book_level: 0
@@ -834,6 +941,7 @@
   name: Casque de légionnaire
   image: Casque_de_légionnaire.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 40
   book_level: 0
@@ -843,6 +951,7 @@
   name: Casque en ivoire
   image: 60171532.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 80
   book_level: 0
@@ -853,6 +962,7 @@
   name: Casque en os
   image: Casque_en_os.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 50
   book_level: 0
@@ -863,6 +973,9 @@
   name: Casse-noisette
   image: Casse-noisette.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3022
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -875,6 +988,7 @@
   name: Casserole en tôle
   image: Casserole_en_tôle.gif
   category: bidouille
+  subcategory: cuisine
   slot: ""
   durability: 0
   book_level: 0
@@ -883,6 +997,7 @@
   name: Ceinturon de conquistador
   image: Ceinturon_conquistador.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 40
   book_level: 0
@@ -892,6 +1007,7 @@
   name: Ceinturon de légionnaire
   image: Ceinturon_de_légionnaire.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 40
   book_level: 0
@@ -901,6 +1017,7 @@
   name: Chaîne
   image: Chaîne.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -909,6 +1026,7 @@
   name: Charbon de bois
   image: Charbon_de_bois.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -917,6 +1035,7 @@
   name: Chaussettes argentées
   image: 45107625.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 20
   book_level: 0
@@ -926,6 +1045,7 @@
   name: Chaussettes en cuir
   image: Chaussettes_en_cuir.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 25
   book_level: 0
@@ -935,6 +1055,7 @@
   name: Chaussettes en cuir tanné
   image: 99385383.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 30
   book_level: 0
@@ -944,6 +1065,7 @@
   name: Chaussettes en tissu
   image: 47380238.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 10
   book_level: 0
@@ -953,6 +1075,7 @@
   name: Chaussettes en toile
   image: 59417620.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 15
   book_level: 0
@@ -962,6 +1085,9 @@
   name: Ciseaux à tôle
   image: Ciseaux_à_tôle.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3023
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -974,6 +1100,9 @@
   name: Ciseaux de couturier plaqués or
   image: Ciseaux_de_couturier_plaqués_or.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3024
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -986,6 +1115,7 @@
   name: Colle d'os
   image: Colle_d'os.gif
   category: bidouille
+  subcategory: fixation
   slot: ""
   durability: 0
   book_level: 0
@@ -1012,6 +1142,7 @@
   name: Cordelette
   image: Cordelette.gif
   category: bidouille
+  subcategory: fixation
   slot: ""
   durability: 0
   book_level: 0
@@ -1020,6 +1151,9 @@
   name: Couteau belge
   image: Couteau_belge.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3025
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -1033,6 +1167,7 @@
   name: Couteau de chasse
   image: Couteauchasse.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 30
   book_level: 0
@@ -1044,6 +1179,7 @@
   name: Couteau empoisonné
   image: Couteauempoisonne.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 30
   book_level: 0
@@ -1055,6 +1191,7 @@
   name: Coutelas en os
   image: Coutelas_en_os.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 15
   book_level: 0
@@ -1066,6 +1203,7 @@
   name: Crochet de Rackham
   image: Crochet_de_Rackham.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 40
   book_level: 0
@@ -1075,6 +1213,9 @@
   name: Détecteur de minerai à spectre faible
   image: Détecteur_de_minerai_à_spectre_faible.gif
   category: bidouille
+  subcategory: outillage
+  retro_id: 3026
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -1178,6 +1319,7 @@
   name: Élastique
   image: Élastique.gif
   category: bidouille
+  subcategory: fixation
   slot: ""
   durability: 0
   book_level: 0
@@ -1186,6 +1328,7 @@
   name: Enclume
   image: Enclume.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -1194,6 +1337,7 @@
   name: Engrenage parfait
   image: Engrenage_parfait.gif
   category: bidouille
+  subcategory: mecanique
   slot: ""
   durability: 0
   book_level: 0
@@ -1202,6 +1346,7 @@
   name: Engrenage simple
   image: Engrenage_simple.gif
   category: bidouille
+  subcategory: mecanique
   slot: ""
   durability: 0
   book_level: 0
@@ -1210,6 +1355,7 @@
   name: Epée de cérémonie
   image: Epée_de_cérémonie.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 20
   book_level: 0
@@ -1222,6 +1368,7 @@
   name: Epée de l'élu
   image: 59381099-1-.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 50
   book_level: 0
@@ -1233,6 +1380,7 @@
   name: Epée équilibrée
   image: Epée_équilibrée.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 50
   book_level: 0
@@ -1245,6 +1393,7 @@
   name: Epée feu et or
   image: 65929829-1-.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 50
   book_level: 0
@@ -1257,6 +1406,7 @@
   name: Epée magnétique
   image: Epee_magnetique.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 30
   book_level: 0
@@ -1269,6 +1419,7 @@
   name: Epée rudimentaire
   image: Epée_rudimentaire.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 40
   book_level: 0
@@ -1280,6 +1431,7 @@
   name: Épuisette
   image: Épuisette.gif
   category: bidouille
+  subcategory: peche
   slot: ""
   durability: 50
   book_level: 0
@@ -1288,6 +1440,9 @@
   name: Escabeau
   image: Escabeau.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3027
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -1302,6 +1457,7 @@
   name: Fer de hache
   image: Fer_de_hache.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -1310,6 +1466,7 @@
   name: Fer de pioche
   image: Fer_de_pioche.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -1318,6 +1475,7 @@
   name: Ficelle
   image: Ficelle.gif
   category: bidouille
+  subcategory: fixation
   slot: ""
   durability: 0
   book_level: 0
@@ -1326,6 +1484,7 @@
   name: Fil barbelé
   image: Fil_barbelé.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -1334,6 +1493,7 @@
   name: Fil de fer
   image: Fil_de_fer.gif
   category: bidouille
+  subcategory: fixation
   slot: ""
   durability: 0
   book_level: 0
@@ -1342,6 +1502,9 @@
   name: Fiole d'anti poison léger
   image: Fiole_d'anti_poison_léger.gif
   category: artefact
+  subcategory: sante
+  retro_id: 3028
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -1354,6 +1517,7 @@
   name: Flèches
   image: Flèches.gif
   category: weapon
+  subcategory: armes
   slot: ""
   durability: 0
   book_level: 0
@@ -1363,6 +1527,7 @@
   name: Flèches des anciens
   image: Flèches_des_anciens.gif
   category: weapon
+  subcategory: armes
   slot: ""
   durability: 0
   book_level: 0
@@ -1372,6 +1537,7 @@
   name: Flèches doum-doum
   image: Flèches_doum-doum.gif
   category: weapon
+  subcategory: armes
   slot: ""
   durability: 0
   book_level: 0
@@ -1381,6 +1547,7 @@
   name: Fléchette
   image: Fléchette.png
   category: weapon
+  subcategory: armes
   slot: ""
   durability: 0
   book_level: 0
@@ -1390,6 +1557,7 @@
   name: Foret
   image: Foret.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -1415,6 +1583,7 @@
   name: Fouet en ivoire
   image: 78178999.gif‎
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 70
   book_level: 0
@@ -1425,6 +1594,7 @@
   name: Fouet en os
   image: Fouet_en_os.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 30
   book_level: 0
@@ -1435,6 +1605,7 @@
   name: Fourrure d'ours blanc
   image: Fourrure_d'ours_blanc.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -1443,6 +1614,7 @@
   name: Fronde
   image: 6434798.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 20
   book_level: 0
@@ -1457,6 +1629,7 @@
   name: Fronde de chasse
   image: Fronde_de_chasse.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 30
   book_level: 0
@@ -1471,6 +1644,7 @@
   name: Gant de Rackham
   image: Gant_de_Rackham.gif
   category: clothing
+  subcategory: vetements
   slot: main_gauche
   durability: 20
   book_level: 0
@@ -1480,6 +1654,7 @@
   name: Gant droit argenté
   image: 35262280.gif
   category: clothing
+  subcategory: vetements
   slot: main_droite
   durability: 15
   book_level: 0
@@ -1489,6 +1664,7 @@
   name: Gant droit de l'élu
   image: Élu1.gif
   category: clothing
+  subcategory: vetements
   slot: main_droite
   durability: 20
   book_level: 0
@@ -1499,6 +1675,7 @@
   name: Gant droit en cuir
   image: Gant_droit_en_cuir.gif
   category: clothing
+  subcategory: vetements
   slot: main_droite
   durability: 20
   book_level: 0
@@ -1508,6 +1685,7 @@
   name: Gant droit en cuir tanné
   image: 86767572.gif
   category: clothing
+  subcategory: vetements
   slot: main_droite
   durability: 25
   book_level: 0
@@ -1517,6 +1695,7 @@
   name: Gant droit en maille
   image: Gant_droit_en_maille.gif
   category: clothing
+  subcategory: vetements
   slot: main_droite
   durability: 30
   book_level: 0
@@ -1526,6 +1705,7 @@
   name: Gant droit en tissu
   image: 48569536.gif
   category: clothing
+  subcategory: vetements
   slot: main_droite
   durability: 5
   book_level: 0
@@ -1535,6 +1715,7 @@
   name: Gant droit en toile
   image: 29869092.gif
   category: clothing
+  subcategory: vetements
   slot: main_droite
   durability: 10
   book_level: 0
@@ -1544,6 +1725,7 @@
   name: Gant gauche argenté
   image: 3659021.gif
   category: clothing
+  subcategory: vetements
   slot: main_gauche
   durability: 15
   book_level: 0
@@ -1553,6 +1735,7 @@
   name: Gant gauche de l'élu
   image: 34508842.gif
   category: clothing
+  subcategory: vetements
   slot: main_gauche
   durability: 20
   book_level: 0
@@ -1563,6 +1746,7 @@
   name: Gant gauche en cuir
   image: Gant_gauche_en_cuir.gif
   category: clothing
+  subcategory: vetements
   slot: main_gauche
   durability: 20
   book_level: 0
@@ -1572,6 +1756,7 @@
   name: Gant gauche en cuir tanné
   image: 26856790.gif
   category: clothing
+  subcategory: vetements
   slot: main_gauche
   durability: 25
   book_level: 0
@@ -1581,6 +1766,7 @@
   name: Gant gauche en maille
   image: Gant_gauche_en_maille_.gif
   category: clothing
+  subcategory: vetements
   slot: main_gauche
   durability: 30
   book_level: 0
@@ -1590,6 +1776,7 @@
   name: Gant gauche en tissu
   image: Gant_gauche_en_tissu.gif
   category: clothing
+  subcategory: vetements
   slot: main_gauche
   durability: 5
   book_level: 0
@@ -1599,6 +1786,7 @@
   name: Gant gauche en toile
   image: 90592120.gif
   category: clothing
+  subcategory: vetements
   slot: main_gauche
   durability: 10
   book_level: 0
@@ -1608,6 +1796,7 @@
   name: Gantelet droit en ivoire
   image: 97447081.gif
   category: clothing
+  subcategory: vetements
   slot: main_droite
   durability: 80
   book_level: 0
@@ -1618,6 +1807,7 @@
   name: Gantelet droit en os
   image: Gantelet_droit_en_os.gif
   category: clothing
+  subcategory: vetements
   slot: main_droite
   durability: 50
   book_level: 0
@@ -1628,6 +1818,7 @@
   name: Gantelet gauche en ivoire
   image: 30423204.gif
   category: clothing
+  subcategory: vetements
   slot: main_gauche
   durability: 80
   book_level: 0
@@ -1638,6 +1829,7 @@
   name: Gantelet gauche en os
   image: Gantelet_gauche_en_os.gif
   category: clothing
+  subcategory: vetements
   slot: main_gauche
   durability: 50
   book_level: 0
@@ -1666,6 +1858,7 @@
   name: Glaive de légionaire
   image: 26646645.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 50
   book_level: 0
@@ -1676,6 +1869,7 @@
   name: Glaive de légionnaire
   image: Glaive_de_légionnaire.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 0
   book_level: 0
@@ -1684,6 +1878,7 @@
   name: Glu
   image: Glu.gif
   category: bidouille
+  subcategory: fixation
   slot: ""
   durability: 0
   book_level: 0
@@ -1692,6 +1887,9 @@
   name: Godet de fortune
   image: Godet_de_fortune.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3029
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -1704,6 +1902,7 @@
   name: Graines
   image: Graines.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -1712,6 +1911,9 @@
   name: Graines de guarana
   image: Graines_de_guarana.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3030
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -1724,6 +1926,7 @@
   name: Graisse animale
   image: Graisse_animale.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -1741,6 +1944,7 @@
   name: Griffe droite d'ours blanc
   image: Griffe_droite_d'ours_blanc.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 100
   book_level: 0
@@ -1751,6 +1955,7 @@
   name: Griffe gauche d'ours blanc
   image: Griffe_gauche_d'ours_blanc.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 100
   book_level: 0
@@ -1761,6 +1966,9 @@
   name: Gros aimant rudimentaire
   image: Gros_aimant_rudimentaire.gif
   category: bidouille
+  subcategory: outillage
+  retro_id: 3031
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -1775,6 +1983,7 @@
   name: Gros fer de masse
   image: Gros_fer_de_masse.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -1791,6 +2000,7 @@
   name: Hache de cérémonie
   image: Hache_de_cérémonie.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 30
   book_level: 0
@@ -1804,6 +2014,7 @@
   name: Hache double rudimentaire
   image: Hache_double_rudimentaire.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 50
   book_level: 0
@@ -1817,6 +2028,7 @@
   name: Hache rudimentaire
   image: Hache_rudimentaire.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 30
   book_level: 0
@@ -1829,6 +2041,9 @@
   name: Haka burger
   image: Haka_burger.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3032
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -1840,6 +2055,9 @@
   name: Haka frites
   image: Haka_frites.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3033
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -1851,6 +2069,9 @@
   name: Haka soda
   image: Haka_soda.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3034
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -1862,6 +2083,7 @@
   name: Hallebarde
   image: Hallebarde.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 100
   book_level: 0
@@ -1884,6 +2106,7 @@
   name: Hameçon
   image: Hameçon.gif
   category: bidouille
+  subcategory: peche
   slot: ""
   durability: 0
   book_level: 0
@@ -1892,6 +2115,7 @@
   name: Hameçon-grappin
   image: Hameçon-grappin.gif
   category: bidouille
+  subcategory: peche
   slot: ""
   durability: 0
   book_level: 0
@@ -1900,6 +2124,7 @@
   name: Harpon
   image: Harpon.gif
   category: bidouille
+  subcategory: peche
   slot: ""
   durability: 50
   book_level: 0
@@ -1909,6 +2134,7 @@
   name: Haut de cuissarde brigandin
   image: Haut_de_cuissarde_brigandin.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 40
   book_level: 0
@@ -1918,6 +2144,9 @@
   name: Huile de soins forte
   image: Huile_de_soins_forte.gif
   category: bidouille
+  subcategory: sante
+  retro_id: 3035
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -1929,6 +2158,7 @@
   name: Insectes gluants
   image: Insectes_gluants.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -1937,6 +2167,7 @@
   name: Jambière en ivoire
   image: 67958963.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 70
   book_level: 0
@@ -1947,6 +2178,7 @@
   name: Jambière en os
   image: Jambières_en_os.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 50
   book_level: 0
@@ -1977,6 +2209,7 @@
   name: Javelot
   image: Javelot.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 50
   book_level: 0
@@ -1997,6 +2230,7 @@
   name: Lame en fer
   image: Lame_en_fer.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -2005,6 +2239,7 @@
   name: Lance
   image: 43017404.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 80
   book_level: 0
@@ -2018,6 +2253,7 @@
   name: Lancé de pêche
   image: Lancé_de_pêche.gif
   category: bidouille
+  subcategory: peche
   slot: ""
   durability: 25
   book_level: 0
@@ -2027,6 +2263,7 @@
   name: Lance de pêche étrange
   image: Lance_de_pêche_étrange.gif
   category: bidouille
+  subcategory: peche
   slot: ""
   durability: 50
   book_level: 0
@@ -2036,6 +2273,7 @@
   name: Lance empoisonnée
   image: 22669162.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 10
   book_level: 0
@@ -2047,6 +2285,9 @@
   name: Lapin de Pâques
   image: Lapin_de_paques.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3036
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -2060,6 +2301,9 @@
   name: Lingette parfumée
   image: Lingette_parfumée.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3037
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -2495,6 +2739,9 @@
   name: Lunettes de vision prismatique
   image: Lunettes_de_vision_prismatique.gif
   category: bidouille
+  subcategory: outillage
+  retro_id: 3038
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -2509,6 +2756,9 @@
   name: Machette à bois
   image: Machette_à_bois.gif
   category: bidouille
+  subcategory: outillage
+  retro_id: 3039
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -2521,6 +2771,9 @@
   name: Machette épaisse
   image: Machette_épaisse.gif
   category: bidouille
+  subcategory: outillage
+  retro_id: 3040
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -2533,6 +2786,9 @@
   name: Maillet en fonte
   image: Maillet_en_fonte.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3041
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -2545,6 +2801,7 @@
   name: Maillon en acier
   image: Maillon_en_acier.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -2641,6 +2898,7 @@
   name: Marmite en fer
   image: Marmite_en_fer.gif
   category: bidouille
+  subcategory: cuisine
   slot: ""
   durability: 0
   book_level: 0
@@ -2649,6 +2907,7 @@
   name: Marmite en tôle
   image: Marmite_en_tôle.gif
   category: bidouille
+  subcategory: cuisine
   slot: ""
   durability: 0
   book_level: 0
@@ -2657,6 +2916,9 @@
   name: Marteau
   image: Marteau.gif
   category: bidouille
+  subcategory: outillage
+  retro_id: 3042
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -2669,6 +2931,9 @@
   name: Marteau-pointe
   image: Marteau-pointe.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3043
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -2681,6 +2946,9 @@
   name: Masse
   image: Masse.gif
   category: bidouille
+  subcategory: outillage
+  retro_id: 3044
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -2693,6 +2961,9 @@
   name: Monocle de bijoutier
   image: Monocle_de_bijoutier.gif
   category: bidouille
+  subcategory: outillage
+  retro_id: 3045
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -2747,6 +3018,7 @@
   name: Mortier-pilon
   image: Mortier-pilon.gif
   category: bidouille
+  subcategory: cuisine
   slot: ""
   durability: 0
   book_level: 0
@@ -2755,6 +3027,7 @@
   name: Moufle droit
   image: Moufle_bleue.gif
   category: clothing
+  subcategory: vetements
   slot: main_droite
   durability: 20
   book_level: 0
@@ -2763,6 +3036,7 @@
   name: Moufle droit de luxe
   image: Moufle_bleue.gif
   category: clothing
+  subcategory: vetements
   slot: main_droite
   durability: 30
   book_level: 0
@@ -2773,6 +3047,7 @@
   name: Moufle gauche
   image: Moufle_rose.gif
   category: clothing
+  subcategory: vetements
   slot: main_gauche
   durability: 20
   book_level: 0
@@ -2781,6 +3056,7 @@
   name: Moufle gauche de luxe
   image: Moufle_rose.gif
   category: clothing
+  subcategory: vetements
   slot: main_gauche
   durability: 30
   book_level: 0
@@ -2791,6 +3067,7 @@
   name: Moule en sable à vert pour enclume
   image: Moule_en_sable_à_vert_pour_enclume.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -2799,6 +3076,7 @@
   name: Moule en sable à vert pour engrenage parfait
   image: Moule_en_sable_à_vert_pour_engrenage_parfait.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -2807,6 +3085,7 @@
   name: Moule en sable à vert pour fer de hache
   image: Moule_en_sable_à_vert_pour_fer_de_hache.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -2815,6 +3094,7 @@
   name: Moule en sable à vert pour fer de pioche
   image: Moule_en_sable_à_vert_pour_fer_de_pioche.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -2823,6 +3103,7 @@
   name: Moule en sable à vert pour foret
   image: Moule_en_sable_à_vert_pour_foret.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -2831,6 +3112,7 @@
   name: Moule en sable à vert pour gros fer de masse
   image: Moule_en_sable_à_vert_pour_gros_fer_de_masse.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -2839,6 +3121,7 @@
   name: Moule en sable à vert pour lame en fer
   image: Moule_en_sable_à_vert_pour_lame_en_fer.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -2847,6 +3130,7 @@
   name: Moule en sable à vert pour maillon en acier
   image: Moule_en_sable_à_vert_pour_maillon_en_acier.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -2855,6 +3139,7 @@
   name: Moule en sable à vert pour petit fer de masse
   image: Moule_en_sable_à_vert_pour_petit_fer_de_masse.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -2863,6 +3148,7 @@
   name: Moule en sable à vert pour tube en acier
   image: Moule_en_sable_à_vert_pour_tube_en_acier.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -2871,6 +3157,7 @@
   name: Moût dans une marmite en tôle
   image: Moût_dans_une_marmite_en_tôle.gif
   category: bidouille
+  subcategory: cuisine
   slot: ""
   durability: 0
   book_level: 0
@@ -2879,6 +3166,7 @@
   name: Munitions pour pistolet à silex
   image: Munitions_pistolet_silex.gif
   category: weapon
+  subcategory: armes
   slot: ""
   durability: 0
   book_level: 0
@@ -2959,6 +3247,9 @@
   name: Œuf de Pâques
   image: Oeuf_de_paques.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3046
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -2988,6 +3279,7 @@
   name: Outils de jardinage
   image: Outils_de_jardinage.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -2996,6 +3288,7 @@
   name: Outils de poterie en os
   image: Outils_de_poterie_en_os.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -3004,6 +3297,7 @@
   name: Pain pita
   image: Pain_pita.gif
   category: bidouille
+  subcategory: cuisine
   slot: ""
   durability: 0
   book_level: 0
@@ -3030,6 +3324,9 @@
   name: Panier en osier
   image: 54039303.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3047
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3042,6 +3339,9 @@
   name: Pansement
   image: Pansement.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3048
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3053,6 +3353,7 @@
   name: Pantalon argenté
   image: 59328217.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 25
   book_level: 0
@@ -3062,6 +3363,7 @@
   name: Pantalon de l'élu
   image: 41649324.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 20
   book_level: 0
@@ -3072,6 +3374,7 @@
   name: Pantalon de pirate
   image: 13028141.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 30
   book_level: 0
@@ -3081,6 +3384,7 @@
   name: Pantalon de Rackham
   image: Pantalon_de_Rackham.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 60
   book_level: 0
@@ -3090,6 +3394,7 @@
   name: Pantalon en cuir
   image: 42478478.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 30
   book_level: 0
@@ -3099,6 +3404,7 @@
   name: Pantalon en cuir tanné
   image: 73502644.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 35
   book_level: 0
@@ -3108,6 +3414,7 @@
   name: Pantalon en peau d'ours blanc
   image: Pantalonours.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 40
   book_level: 0
@@ -3117,6 +3424,7 @@
   name: Pantalon en tissu
   image: 19466425.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 15
   book_level: 0
@@ -3126,6 +3434,7 @@
   name: Pantalon en toile
   image: 58628646.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 20
   book_level: 0
@@ -3180,6 +3489,7 @@
   name: Peau argentée
   image: Peau_argentée.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -3188,6 +3498,7 @@
   name: Pelle rudimentaire
   image: Pelle_rudimentaire.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -3196,6 +3507,9 @@
   name: Pet de lapin
   image: Pet_de_lapin.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3049
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3214,6 +3528,7 @@
   name: Petit fer de masse
   image: Petit_fer_de_masse.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -3231,6 +3546,9 @@
   name: Petit moulin à eau rudimentaire
   image: ""
   category: bidouille
+  subcategory: outillage
+  retro_id: 3050
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3243,6 +3561,9 @@
   name: Petite scie à bois
   image: Petite_scie_à_bois.gif
   category: bidouille
+  subcategory: outillage
+  retro_id: 3051
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3255,6 +3576,7 @@
   name: Pièce de cuir
   image: Pièce_de_cuir.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -3289,6 +3611,7 @@
   name: Pistolet à silex
   image: Pistolet_à_silex.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 200
   book_level: 0
@@ -3304,6 +3627,7 @@
   name: Planches de bois
   image: Planches_de_bois.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -3312,6 +3636,7 @@
   name: Plaque de cuivre
   image: Plaque_de_cuivre.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -3320,6 +3645,7 @@
   name: Plaque de fer
   image: Plaque_de_fer.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -3328,6 +3654,7 @@
   name: Plaque de tôle
   image: Plaque_de_tôle.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -3336,6 +3663,7 @@
   name: Plastron de légionnaire
   image: Plastron_de_légionnaire.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 45
   book_level: 0
@@ -3345,6 +3673,7 @@
   name: Plastron en ivoire
   image: 49803103.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 150
   book_level: 0
@@ -3355,6 +3684,7 @@
   name: Plastron en os
   image: Plastron_en_os.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 100
   book_level: 0
@@ -3365,6 +3695,7 @@
   name: Poignée en bois
   image: Poignée_en_bois.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -3373,6 +3704,7 @@
   name: Poignet de force droit de légionnaire
   image: Poignet_de_force_droit_de_légionnaire.gif
   category: clothing
+  subcategory: vetements
   slot: main_droite
   durability: 20
   book_level: 0
@@ -3383,6 +3715,7 @@
   name: Poignet de force gauche de légionnaire
   image: Poignet_de_force_gauche_de_légionnaire.gif
   category: clothing
+  subcategory: vetements
   slot: main_gauche
   durability: 20
   book_level: 0
@@ -3393,6 +3726,7 @@
   name: Pointe en fer
   image: Pointe_en_fer.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -3401,6 +3735,7 @@
   name: Pointe en tôle
   image: Pointe_en_tôle.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -3409,6 +3744,9 @@
   name: Pomme bleue
   image: 42597669.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3052
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3421,6 +3759,9 @@
   name: Poste à soudure
   image: Poste_à_soudure.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3053
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3443,6 +3784,7 @@
   name: Poudre noire
   image: Poudre_noire.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -3459,6 +3801,7 @@
   name: Protection en bois
   image: Protection_en_bois.gif
   category: shield
+  subcategory: armes
   slot: bouclier
   durability: 20
   book_level: 0
@@ -3486,6 +3829,7 @@
   name: Rame Du Maître Des Marées
   image: La_rame_Du_Maître_Des_Marées.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 150
   book_level: 0
@@ -3498,6 +3842,7 @@
   name: Râpe à légumes
   image: Râpe_à_légumes.gif
   category: bidouille
+  subcategory: cuisine
   slot: ""
   durability: 0
   book_level: 0
@@ -3506,6 +3851,9 @@
   name: Rasoir jetable
   image: 69563713.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 3054
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3517,6 +3865,9 @@
   name: Râteau de plage
   image: Râteau_de_plage.gif
   category: bidouille
+  subcategory: outillage
+  retro_id: 3055
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3599,6 +3950,7 @@
   name: Sabre de Rackham
   image: Sabre_de_Rackham.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 150
   book_level: 0
@@ -3610,6 +3962,7 @@
   name: Sabre pirate
   image: Sabre_pirate.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 100
   book_level: 0
@@ -3621,6 +3974,9 @@
   name: Sachet de riz
   image: Sachet_de_riz.gif
   category: artefact
+  subcategory: sante
+  retro_id: 3056
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3632,6 +3988,9 @@
   name: Sachet de thé
   image: Sachet_de_thé.gif
   category: artefact
+  subcategory: caracteristique
+  retro_id: 13
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
@@ -3643,6 +4002,7 @@
   name: Sagaie
   image: Sagaie.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 20
   book_level: 0
@@ -3656,6 +4016,7 @@
   name: Sagaie lourde
   image: Sagaie_lourde.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 40
   book_level: 0
@@ -3669,6 +4030,7 @@
   name: Sandales de légionnaire
   image: Sandales_de_légionnaire.gif
   category: clothing
+  subcategory: vetements
   slot: pieds
   durability: 20
   book_level: 0
@@ -3678,6 +4040,7 @@
   name: Sarbacane étrange
   image: Sarbacane_étrange.gif
   category: weapon
+  subcategory: armes
   slot: arme
   durability: 20
   book_level: 0
@@ -3692,6 +4055,9 @@
   name: Scalpel
   image: Scalpel.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3057
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3704,6 +4070,9 @@
   name: Scie à métaux
   image: 48763841.gif
   category: artefact
+  subcategory: ressource
+  retro_id: 3058
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3716,6 +4085,9 @@
   name: Sirop
   image: Sirop.gif
   category: artefact
+  subcategory: sante
+  retro_id: 3059
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3727,6 +4099,7 @@
   name: Slip d'Angelstar
   image: Slip_d'Angelstar.gif
   category: clothing
+  subcategory: vetements
   slot: jambes
   durability: 5
   book_level: 0
@@ -3736,6 +4109,7 @@
   name: Soufflet
   image: Soufflet.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -3744,6 +4118,7 @@
   name: Sucre
   image: Sucre.gif
   category: bidouille
+  subcategory: cuisine
   slot: ""
   durability: 0
   book_level: 0
@@ -3752,6 +4127,7 @@
   name: Tamis
   image: Tamis.gif
   category: bidouille
+  subcategory: cuisine
   slot: ""
   durability: 0
   book_level: 0
@@ -3760,6 +4136,7 @@
   name: Tenailles
   image: Tenailles.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -3768,6 +4145,7 @@
   name: Tissu de polissage
   image: Tissu_de_polissage.gif
   category: bidouille
+  subcategory: outillage
   slot: ""
   durability: 0
   book_level: 0
@@ -3776,6 +4154,7 @@
   name: Tissu épais
   image: Tissu_épais.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -3784,6 +4163,7 @@
   name: Toile imperméable
   image: Toile_imperméable.gif
   category: bidouille
+  subcategory: matiere_premiere
   slot: ""
   durability: 0
   book_level: 0
@@ -3855,6 +4235,7 @@
   name: Tricorne de pirate
   image: 23263521.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 25
   book_level: 0
@@ -3864,6 +4245,7 @@
   name: Tricorne de Rackham
   image: Tricorne_de_Rackham.gif
   category: clothing
+  subcategory: vetements
   slot: tete
   durability: 50
   book_level: 0
@@ -3873,6 +4255,9 @@
   name: Tube d'aspirine
   image: Tube_d'aspirine.gif
   category: artefact
+  subcategory: sante
+  retro_id: 18
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
@@ -3885,6 +4270,7 @@
   name: Tube en acier
   image: Tube_en_acier.gif
   category: bidouille
+  subcategory: fonderie
   slot: ""
   durability: 0
   book_level: 0
@@ -3893,6 +4279,9 @@
   name: Vaccin
   image: Vaccin.gif
   category: artefact
+  subcategory: sante
+  retro_id: 3060
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
@@ -3905,6 +4294,7 @@
   name: Verre prismatique
   image: Verre_prismatique.gif
   category: bidouille
+  subcategory: mecanique
   slot: ""
   durability: 0
   book_level: 0
@@ -3913,6 +4303,7 @@
   name: Veste argentée
   image: Veste_en_peau_argentée.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 25
   book_level: 0
@@ -3922,6 +4313,7 @@
   name: Veste brigandine
   image: Veste_brigandine.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 40
   book_level: 0
@@ -3931,6 +4323,7 @@
   name: Veste de l'élu
   image: Veste_de_l'élu.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 20
   book_level: 0
@@ -3941,6 +4334,7 @@
   name: Veste de pirate
   image: 46429599.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 30
   book_level: 0
@@ -3950,6 +4344,7 @@
   name: Veste de Rackham
   image: Veste_de_Rackham.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 60
   book_level: 0
@@ -3959,6 +4354,7 @@
   name: Veste en cuir
   image: Veste_en_cuir.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 30
   book_level: 0
@@ -3968,6 +4364,7 @@
   name: Veste en cuir tanné
   image: Veste_en_cuir_tanné.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 35
   book_level: 0
@@ -3977,6 +4374,7 @@
   name: Veste en peau d'ours blanc
   image: Veste_en_peau_d'ours_blanc.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 40
   book_level: 0
@@ -3986,6 +4384,7 @@
   name: Veste en tissu
   image: Veste_en_tissu.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 10
   book_level: 0
@@ -3995,6 +4394,7 @@
   name: Veste en toile
   image: Veste_en_toile.gif
   category: clothing
+  subcategory: vetements
   slot: corps
   durability: 20
   book_level: 0

@@ -1,0 +1,10 @@
+{{/*
+  Page bidouilles. Source : sources/retro/2026-11-28-details/pages/jeu/bidouilles.html (+ ?id=23|32|45|47|48|49|56|68|71|72, vides) :
+  #menu-fabrication Outillage 47, Chasse 56, Cuisine 48, Fixation 45, Fonderie 68, Matière première 49, Mécanique 72, Pêche 23,
+  Poterie 71, Santé 32 ; #message ; #elements. guess : la section affichée sans ?id= (Outillage) et les h2.
+*/}}{{define "content"}}
+{{template "inv_menu" .}}
+{{template "flash" .Flash}}
+<div id="elements">
+{{template "inv_bloc" .}}</div>
+{{end}}

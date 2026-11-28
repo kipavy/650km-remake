@@ -75,7 +75,7 @@ func TestBoutiqueBuy(t *testing.T) {
 	if !strings.Contains(body, "Vous achetez 2 x Lot de 2 remèdes pour 200 points.") || !strings.Contains(body, "Vous avez 50 points boutique") {
 		t.Error("purchase message or new balance not shown")
 	}
-	if !strings.Contains(e.get(t, c, "/jeu/inventaire.html"), "4 en stock") {
+	if !strings.Contains(e.get(t, c, "/jeu/artefacts.html?id=1"), "4 en stock") {
 		t.Error("inventory not updated")
 	}
 }

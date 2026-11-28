@@ -1,6 +1,7 @@
 package web
 
 import (
+	"html"
 	"strings"
 	"testing"
 	"time"
@@ -18,20 +19,23 @@ func TestInventoryShowsWearAPAndBuffs(t *testing.T) {
 		s.AP = 12
 		s.Buffs = []game.Buff{{Item: "remede", Gather: map[string]float64{"bois": 0.1}, Until: fixedNow.Add(3 * time.Hour)}}
 	})
-	body := e.get(t, c, "/jeu/inventaire.html")
-	for _, want := range []string{
-		`<div id="elements">`, `<h2 id="equipements">Équipement</h2>`, `<div class="inventaire-bloc">`,
-		`<div class="inventaire-element-quantite">`, "2 en stock", `<div class="inventaire-element-description">`,
-		"<b>Fronde</b><br />Attaque : &#43;5 | Chasse : &#43;1<br />Solidité : 7 / 20<br />Équipé : Arme",
-		`<h2 id="objets-quete">Objets de quête</h2>`, "12 en stock", "<b>Points d&#39;aventure</b>",
-		`<h2 id="effets">Effets actifs</h2>`, "Actif jusqu&#39;au 21/11 à 21h32", "<b>Remède</b><br />Récolte : &#43;10 % Bois",
+	for page, wants := range map[string][]string{
+		"/jeu/equipement.html": {
+			`<div id="elements">`, "<h2>Armes</h2>", `<div class="inventaire-bloc">`, `<div class="inventaire-element-quantite">`, "2 en stock",
+			`<div class="inventaire-element-description">`, "Attaque : +5 | Chasse : +1 <br> Solidité : 7 / 20 <br> Équipé : Arme",
+		},
+		"/jeu/objets_quete.html": {"<h2>Objets de quête</h2>", "12 en stock", "Points d'aventure"},
+		"/jeu/artefacts.html":    {"<h2>Effets actifs</h2>", "Actif jusqu'au 21/11 à 21h32", "Récolte : +10 % Bois"},
 	} {
-		if !strings.Contains(body, want) {
-			t.Errorf("inventaire.html lacks %q", want)
+		body := html.UnescapeString(e.get(t, c, page))
+		for _, want := range wants {
+			if !strings.Contains(body, want) {
+				t.Errorf("%s lacks %q", page, want)
+			}
 		}
 	}
-	if strings.Contains(body, `name="equip" value="fronde"`) {
-		t.Error("Équiper offered for an item already equipped")
+	if strings.Contains(e.get(t, c, "/jeu/equipement.html"), `name="equip" value="fronde"`) {
+		t.Error("équiper offered for an item already equipped")
 	}
 }
 
@@ -39,12 +43,12 @@ func TestInventoryOffersEquipOnlyWhenNotEquipped(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
 	e.setState(t, func(s *game.State) { s.Inventory["fronde"] = 1 })
-	if !strings.Contains(e.get(t, c, "/jeu/inventaire.html"), `name="equip" value="fronde"`) {
-		t.Fatal("Équiper not offered for an unequipped weapon")
+	if !strings.Contains(e.get(t, c, "/jeu/equipement.html"), `name="equip" value="fronde"`) {
+		t.Fatal("équiper not offered for an unequipped weapon")
 	}
 	e.setState(t, func(s *game.State) { s.Equipped = map[string]string{"arme": "fronde"} })
-	if strings.Contains(e.get(t, c, "/jeu/inventaire.html"), `name="equip" value="fronde"`) {
-		t.Error("Équiper still offered once equipped")
+	if strings.Contains(e.get(t, c, "/jeu/equipement.html"), `name="equip" value="fronde"`) {
+		t.Error("équiper still offered once equipped")
 	}
 }
 

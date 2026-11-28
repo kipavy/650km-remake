@@ -319,7 +319,7 @@ func TestValidateGeneratedObjectiveKinds(t *testing.T) {
 func TestValidateTrapActions(t *testing.T) {
 	c := loadMini(t)
 	c.Items["collet"] = Item{ID: "collet", Name: "Collet", Category: "tool", TrapUses: 10, Source: "wiki"}
-	c.Items["corde"] = Item{ID: "corde", Name: "Corde", Category: "bidouille", Source: "wiki"}
+	c.Items["corde"] = Item{ID: "corde", Name: "Corde", Category: "bidouille", Subcategory: "cuisine", Source: "wiki"}
 	c.Actions["poser_un_piege"] = Action{ID: "poser_un_piege", Name: "Poser un collet", Kind: "trap_place", Yields: "bois", Items: []string{"collet"}, RetroID: 2002, RetroIDSource: "guess", Source: "wiki"}
 	c.Actions["pecher"] = Action{ID: "pecher", Name: "Pêcher", Kind: "fish", Energy: 5, Yields: "bois", Items: []string{"corde"}, RetroID: 2003, RetroIDSource: "guess", Source: "guess"}
 	if err := c.Validate(); err != nil {
@@ -378,4 +378,41 @@ func TestDataRetroIDs(t *testing.T) {
 		}
 		seen[a.RetroID] = id
 	}
+}
+
+func TestValidateSubcategories(t *testing.T) {
+	c := loadMini(t)
+	it := c.Items["ficelle"]
+	it.Subcategory = "licorne"
+	c.Items["ficelle"] = it
+	mustContain(t, c.Validate(), `invalid subcategory "licorne" for category bidouille`)
+	it.Subcategory = "outillage"
+	c.Items["ficelle"] = it
+	b := c.Items["manuel_de_survie_1"]
+	b.Subcategory = "outillage"
+	c.Items["manuel_de_survie_1"] = b
+	mustContain(t, c.Validate(), "which has no sub-menu")
+	b.Subcategory = ""
+	c.Items["manuel_de_survie_1"] = b
+	r := c.Resources["bois"]
+	r.Category = ""
+	c.Resources["bois"] = r
+	mustContain(t, c.Validate(), `resources.yaml: bois: invalid category ""`)
+}
+
+func TestValidateItemRetroIDs(t *testing.T) {
+	c := loadMini(t)
+	a := c.Items["remede"]
+	a.RetroID = 0
+	c.Items["remede"] = a
+	mustContain(t, c.Validate(), "usable item needs a positive retro_id")
+	a.RetroID, a.RetroIDSource = 13, "guess"
+	c.Items["remede"] = a
+	mustContain(t, c.Validate(), "invalid retro_id_source")
+	a.RetroIDSource = "retro"
+	c.Items["remede"] = a
+	f := c.Items["ficelle"]
+	f.RetroID = 13
+	c.Items["ficelle"] = f
+	mustContain(t, c.Validate(), "retro_id on an item that cannot be used")
 }

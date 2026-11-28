@@ -1,0 +1,17 @@
+{{/*
+  Page artefacts. Source : sources/retro/2026-11-28-details/pages/jeu/artefacts.html (+ ?id=1|5|6|8|35|36|37) :
+  #menu-fabrication (Amélioration 35, Caractéristique 8, Chasse 37, Ressource 6, Recherche 36, Santé 1, Spéciaux 5), #message,
+  #elements > h2 « Artefacts de caractéristiques » > .souligne > .inventaire-bloc. Sans ?id=, les artefacts de caractéristiques.
+  guess : les h2 des sections sans contenu capturé ; « Effets actifs » (les bonus de ramassage en cours) sous les artefacts.
+*/}}{{define "content"}}
+{{template "inv_menu" .}}
+{{template "flash" .Flash}}
+<div id="elements">
+{{template "inv_bloc" .}}{{if .Effects}}<h2>Effets actifs</h2>
+<div class="souligne"></div>
+<div class="inventaire-bloc">
+{{range .Effects}}{{template "inv_ligne" .}}{{end}}</div>
+{{end}}</div>
+
+<div style="height: 1px;"></div>
+{{end}}

@@ -139,11 +139,16 @@ func TestRealDataPlan2(t *testing.T) {
 		t.Fatalf("%d sachets de thé at start, want %d", n, cfg.StartTea)
 	}
 	e.setState(t, func(s *game.State) { s.Vitals[content.Energie] = 50 })
-	inv := e.get(t, ck, "/jeu/inventaire.html")
-	if !strings.Contains(inv, `name="use" value="sachet_de_the"`) || !strings.Contains(inv, `<h2 id="artefacts">Artefacts</h2>`) {
-		t.Error("inventaire.html: no Utiliser for the tea or no Artefacts section")
+	inv := e.get(t, ck, "/jeu/artefacts.html")
+	if !strings.Contains(inv, `href="/jeu/utiliser.html?id=13">utiliser</a>`) || !strings.Contains(inv, `<h2>Artefacts de caractéristiques</h2>`) {
+		t.Error("artefacts.html: no « utiliser » for the tea or no characteristic section")
 	}
-	post("/jeu/inventaire.html", "/jeu/inventaire.html", url.Values{"use": {"sachet_de_the"}, "n": {"1"}})
+	if rec := e.ajaxGet(t, ck, "/jeu/utiliser.html?id=13", nil); rec.Code != http.StatusForbidden {
+		t.Fatalf("utiliser without Sec-Fetch-Site: %d", rec.Code)
+	}
+	if rec := e.ajaxGet(t, ck, "/jeu/utiliser.html?id=13", sameOrigin); rec.Code != http.StatusSeeOther {
+		t.Fatalf("utiliser: %d", rec.Code)
+	}
 	if s := e.state(t); s.Vitals[content.Energie] != 80 || s.Inventory["sachet_de_the"] != cfg.StartTea-1 {
 		t.Fatalf("after the tea: energy %d, sachets %d", s.Vitals[content.Energie], s.Inventory["sachet_de_the"])
 	}
