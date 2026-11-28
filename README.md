@@ -30,11 +30,13 @@ Tests : `.tools/go/bin/go test ./...`
 
 `bash deploy/build.sh` produit le binaire Linux statique ; le guide pour un conteneur LXC Proxmox est dans [`deploy/DEPLOY.md`](deploy/DEPLOY.md).
 
+`bash deploy/install.sh --local` (ou `[user@]192.168.1.165`) installe ou met à jour l'instance du CT 109 sans toucher `config.yaml` ni `650km.db`, avec retour arrière si `/healthz` ne répond pas ; sauvegardes et restauration dans [`deploy/DEPLOY.md`](deploy/DEPLOY.md).
+
 ## Organisation
 
 | Dossier | Contenu |
 |---|---|
-| `cmd/` | `server`, `extract-wiki` (wiki → `data/`), `fidelity` (rapport des estimations) |
+| `cmd/` | `server`, `extract-wiki` (wiki → `data/`), `fidelity` (rapport des estimations et écarts avec le rétro), `pagediff` (structure des pages contre les captures) |
 | `internal/` | `game` (règles), `content` (modèle + validation), `store` (SQLite), `web` (HTTP), `extract`, `wikitext`, `config` |
 | `data/` | contenu du jeu en YAML (+ `CHANGES.md`, `extract-log.md`) |
 | `assets/` | fichiers servis tels quels (media, Ruffle, images du wiki) |

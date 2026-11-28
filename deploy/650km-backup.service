@@ -1,0 +1,15 @@
+[Unit]
+Description=650km remake: consistent SQLite backup (VACUUM INTO) into /opt/650km/backups
+After=650km.service
+
+[Service]
+Type=oneshot
+User=km650
+Group=km650
+WorkingDirectory=/opt/650km
+ExecStart=/opt/650km/650km-linux-amd64 -config /opt/650km/config.yaml -backup
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/650km
+ProtectHome=true
+PrivateTmp=true

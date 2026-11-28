@@ -78,4 +78,39 @@ Branche `plan5-admin`, partie de `main` à `2ffef43` (plan 3b + socle commun). G
 - Ids de `TestJouerMarkupMatchesCapture` recopiés dans `pagediff_test.go` (le test du paquet `web` n'est pas importable).
 - `-seed <db>` (`-state capture|coma|campement`) crée une base neuve avec le joueur de la fixture (`Relecture` / `relecture`), pour une instance locale.
 - `scripts/relecture.mjs` : sert les captures par un petit serveur HTTP local (et non en `file://` : les chemins absolus `/media/…` des captures ne se résolvent pas en `file://`), réécrit les URL absolues du rétro vers `assets/` et **bloque toute autre origine**. `node --check` passe.
-- **Réserve** : la première relecture `docs/screenshots/relecture-2026-11-28/` **n'a pas été générée** : aucun navigateur sur ce LXC hors du Chromium du joueur autonome (`km650-chromium`), qui porte la session du compte réel et ne doit pas servir à cela. À lancer par le propriétaire selon `docs/relecture-visuelle.md`.
+- **Réserve (Task 7)** : la première relecture `docs/screenshots/relecture-2026-11-28/` **n'a pas été générée** : aucun navigateur sur ce LXC hors du Chromium du joueur autonome (`km650-chromium`), qui porte la session du compte réel et ne doit pas servir à cela. À lancer par le propriétaire selon `docs/relecture-visuelle.md`.
+
+### Task 8 : installation sur le LXC, sauvegarde PBS, guide à jour
+
+- L'instance réelle (CT 109, `192.168.1.165`, `/opt/650km`, utilisateur `km650`, port 8650, unité `650km` installée à la main selon l'ancien `DEPLOY.md`) n'a **pas été touchée** : ni `/opt/650km`, ni systemd. `install.sh` correspond à cette installation (mêmes chemins, même unité, même `-config /opt/650km/config.yaml`).
+- `deploy/install.sh` : deux modes, `[user@]hôte` (ssh + `sudo`, sans `sudo` pour `root@`) et `--local` (le CT sert aussi de poste de dev). Les fichiers passent par un dossier de transit (`STAGE_REMOTE`), puis `install.sh --apply <transit>` fait les étapes système. Chemins et commandes paramétrables par l'environnement (`PREFIX`, `SYSTEMD_DIR`, `RUN_USER`, `PORT`, `SYSTEMCTL`, `JOURNALCTL`, `CURL`, `SUDO`, `HEALTH_TIMEOUT`, `SKIP_BUILD`).
+- Écarts au plan : le retour arrière remet aussi `data/` (copie `data.prev/` prise avant la mise à jour), pas seulement le binaire ; `data/` est copié avec `--checksum` (un fichier modifié dans la même seconde avec la même taille serait sinon ignoré, vu dans le test). `config.yaml` est créé par lien dur depuis un `.tmp` (jamais d'écrasement, même en cas de course).
+- `deploy/install_test.sh` : `bash -n` des scripts ; `--dry-run 192.168.1.165` avec des gardes `ssh`/`rsync`/`systemctl`/`curl`/`useradd` qui font échouer le test si une commande est réellement lancée ; séquence attendue ; aucune ligne qui écrase `config.yaml` ou `650km.db` ; puis trois installations réelles dans `mktemp -d` (faux `systemctl`, `journalctl`, `curl`) : neuve (mot de passe aléatoire affiché, `config.yaml` en 640), mise à jour (garde `config.yaml`, `650km.db`, `-wal`, `backups/`, garde v1 en `.prev`), échec de `/healthz` (retour à v2 et à ses données, journal, code 1). Résultat : `install_test: ok`.
+- `deploy/build.sh` : trouve Go dans `.tools/go/bin`, sinon dans le `PATH`, sinon `/usr/local/go/bin` (le CT n'a pas `.tools`).
+- Unités : `650km.service` (`ExecReload`, `TimeoutStopSec=20`, `ReadWritePaths=/opt/650km` inchangé), `650km-backup.service` (oneshot, `-backup`, même confinement), `650km-backup.timer` (04:30, `Persistent=true`). `deploy/vzdump-hook.sh` lance `pct exec 109 -- systemctl start 650km-backup.service` (l'unité donne le bon utilisateur et le bon dossier de travail ; un `pct exec` direct du binaire aurait résolu `650km.db` depuis `/`).
+- `TestServiceUnitHasReload` dans `cmd/server/deploy_test.go` (vérifie aussi l'unité de sauvegarde et le minuteur) ; `TestBackupFlag` est livré en Task 5.
+- Essai du binaire construit (`deploy/build.sh`) dans un dossier temporaire, port 18650 : `/healthz` 200 avec la révision, page d'accueil 200, `SIGHUP` → `reload ok`, sauvegarde au démarrage, `-backup` → un second fichier.
+- `README.md` : une ligne dans « Déployer » et `pagediff` ajouté à la ligne `cmd/` du tableau « Organisation ».
+- Vérification manuelle sur 192.168.1.165 (Annexe B de `DEPLOY.md`) : **à faire par le propriétaire**.
+
+## Fichiers partagés modifiés hors des fichiers neufs du plan
+
+- `internal/web/server.go` : les 3 routes `/admin/*` retirées de `routes()` (déplacées dans `admin_routes.go`), un champ `adm adminOptions` dans `server`, `ServeHTTP` appelle `s.serveLogged`.
+- `internal/web/auth.go` : une ligne `noteUID(r, sess.UserID)` dans `requireUser` (uid du journal d'accès). Non annoncé par le plan.
+- `internal/web/admin.go`, `templates/admin.tmpl` : possédés par le plan 5.
+- `internal/store/users.go` : `AND revoked_at IS NULL` dans `Register` ; `internal/store/admin.go` : `Note`, `RevokedAt` dans `Invite` et `ListInvites`.
+- `internal/config/config.go` (champ `Ops` et une ligne de `Default()`), `internal/config/load.go` (champ `Ops rawOps` et un appel `applyOps`), `config.example.yaml` (bloc `ops:` en fin).
+- `cmd/server/main.go` : `run(args)` avec un `FlagSet`, option `-backup`, montage par `newLiveHandler`, `SIGHUP`, `go backupLoop`.
+- `cmd/fidelity/main.go` réécrit, `docs/fidelity.md` régénéré.
+- `go.mod`/`go.sum` : `golang.org/x/net v0.62.0`.
+- `.gitignore` : `backups/`, `cmd/pagediff/testdata/forbidden.txt`.
+- `README.md` : deux lignes.
+- `deploy/` (hors `deploy/joueur/`, non modifié).
+
+## Réserves
+
+1. Plan 4 non fusionné : `cmd/server/world.go` (adaptateur) et `TestWorldAdapter` restent à écrire ; `game.ReferencedIDs` et `cmd/pagediff/pages.yaml` à compléter au rebase sur les plans 3 et 4.
+2. `-race` impossible sur ce LXC (pas de cgo) : `TestReloadConcurrentRequests` tourne sans le détecteur.
+3. Relecture visuelle : script et procédure livrés, première relecture non générée (pas de navigateur utilisable).
+4. `-log` de `cmd/fidelity` prêt, mais le joueur autonome n'écrit pas encore `gain`/`energy_before`/`energy_after`.
+5. Vérification manuelle du déploiement réel à faire par le propriétaire.

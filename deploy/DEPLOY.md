@@ -1,124 +1,159 @@
-# Déploiement du remake 650km sur Proxmox (LXC Debian)
+# Déploiement du remake 650km entre amis
 
-Ce guide décrit un déploiement dans un conteneur LXC non privilégié sur `pve` (192.168.1.75).
-Rien ici n'est exécuté automatiquement : chaque commande est à lancer par le propriétaire.
-Les valeurs entre chevrons (`<CTID>`, `<STORAGE>`, `<TEMPLATE>`) sont à adapter.
+L'instance tourne dans le conteneur LXC **CT 109** du Proxmox `pve` (192.168.1.75) :
 
-## 1. Construire le binaire (poste de dev)
+| | |
+|---|---|
+| Adresse | `192.168.1.165`, port **8650** (`http://192.168.1.165:8650/`) |
+| Système | Debian, service systemd `650km` |
+| Dossier | `/opt/650km` (utilisateur et groupe `km650`, mode 750) |
+| Fichiers de l'instance | `config.yaml` (mot de passe admin), `650km.db` (+ `-wal`, `-shm`), `backups/` |
+| Fichiers du déploiement | `650km-linux-amd64` (+ `.prev`), `assets/`, `data/` (+ `data.prev/`) |
+| Accès | réseau local ou Tailscale ; **jamais** exposé sur Internet (anti-objectif de la spec §2) |
 
-```bash
-bash deploy/build.sh        # produit bin/650km-linux-amd64 (statique, sans CGO)
-```
+Rien ici n'est lancé automatiquement : chaque commande est lancée à la main par le propriétaire. Les tests et la CI ne lancent jamais `install.sh`.
 
-## 2. Créer le LXC sur pve
+## 1. Installer ou mettre à jour : `deploy/install.sh`
 
-Depuis un shell sur pve (ou l'interface web) :
-
-```bash
-pveam update && pveam available --section system | grep debian
-pveam download <TEMPLATE_STORAGE> <TEMPLATE>      # ex. debian-12-standard_..._amd64.tar.zst
-
-pct create <CTID> <TEMPLATE_STORAGE>:vztmpl/<TEMPLATE> \
-  --hostname km650 \
-  --unprivileged 1 \
-  --cores 1 --memory 512 --swap 256 \
-  --rootfs <STORAGE>:4 \
-  --net0 name=eth0,bridge=vmbr0,ip=dhcp \
-  --features nesting=0 \
-  --onboot 1
-pct start <CTID>
-pct enter <CTID>
-```
-
-Le jeu n'a besoin que d'un seul port TCP (8650 par défaut) et d'environ 100 Mo de disque pour les fichiers (binaire ~15 Mo, `assets/` ~55 Mo, `data/` < 1 Mo), plus la base SQLite.
-
-## 3. Préparer l'utilisateur et le répertoire (dans le LXC)
+Depuis le dépôt, sur le CT lui-même (cas habituel : on développe sur le CT) :
 
 ```bash
-apt update && apt install -y curl rsync
-useradd --system --home-dir /opt/650km --shell /usr/sbin/nologin km650
-install -d -o km650 -g km650 -m 750 /opt/650km
+bash deploy/install.sh --dry-run --local   # affiche les étapes, n'exécute rien
+bash deploy/install.sh --local             # sudo demandé pour les étapes système
 ```
 
-## 4. Copier les fichiers (depuis le poste de dev)
-
-Partir de `config.example.yaml`, copié en `config.yaml` puis édité : changer **impérativement** `admin.login` et `admin.password`. Le serveur refuse de démarrer si `admin.login` est déjà le nom d'un compte joueur, et signale au démarrage un mot de passe resté à `change-me`.
+Depuis un autre poste, par ssh (le compte distant a `sudo`, ou utiliser `root@`) :
 
 ```bash
-cp config.example.yaml config.yaml    # éditer admin.login / admin.password
-
-scp bin/650km-linux-amd64 config.yaml root@<IP_LXC>:/opt/650km/
-rsync -av assets/ root@<IP_LXC>:/opt/650km/assets/
-rsync -av data/   root@<IP_LXC>:/opt/650km/data/
-scp deploy/650km.service root@<IP_LXC>:/etc/systemd/system/650km.service
+bash deploy/install.sh --dry-run killian@192.168.1.165
+bash deploy/install.sh killian@192.168.1.165
 ```
 
-(Sans accès SSH root dans le LXC : `pct push <CTID> <fichier> <chemin>` depuis pve, ou copier vers un utilisateur puis déplacer.)
+Le script (`set -euo pipefail`, idempotent) :
 
-Dans le LXC, régler les permissions :
+1. construit le binaire (`deploy/build.sh`, statique, sans CGO, avec la révision git que `/healthz` affiche) ;
+2. crée au besoin l'utilisateur `km650` et `/opt/650km/{,backups}` en mode 750 ;
+3. copie `assets/` et `data/` par `rsync --delete`, en excluant `650km.db*`, `config.yaml` et `backups/` ; l'ancien `data/` est gardé dans `data.prev/` ;
+4. installe le nouveau binaire en `650km-linux-amd64.new`, garde l'actuel en `650km-linux-amd64.prev`, puis met le nouveau en place par `mv` ;
+5. **ne touche jamais** à un `config.yaml` existant ni à `650km.db` ; si `config.yaml` est absent (installation neuve), il le crée depuis `config.example.yaml` avec un mot de passe admin aléatoire, **affiché une seule fois** ;
+6. installe `650km.service`, `650km-backup.service` et `650km-backup.timer`, puis `daemon-reload`, `enable --now 650km 650km-backup.timer` et `restart 650km` ;
+7. attend que `curl -fsS localhost:8650/healthz` réponde 200, pendant 15 s au plus. Sinon, il remet `650km-linux-amd64.prev` et `data.prev/`, redémarre le service, affiche les 50 dernières lignes de `journalctl -u 650km` et sort avec le code 1.
+
+Réglages par variables d'environnement (valeurs par défaut = cette instance) : `PREFIX=/opt/650km`, `SYSTEMD_DIR`, `RUN_USER=km650`, `PORT=8650`, `SERVICE=650km`, `HEALTH_TIMEOUT=15`, `SKIP_BUILD=1` (garder `bin/650km-linux-amd64`), `STAGE_REMOTE=/tmp/650km-stage`.
+
+Vérification à blanc, sans rien toucher hors d'un dossier temporaire : `bash deploy/install_test.sh` (syntaxe des scripts, séquence du `--dry-run`, puis trois installations réelles dans `mktemp -d` avec de faux `systemctl`, `journalctl` et `curl` : installation neuve, mise à jour qui garde `config.yaml` et `650km.db`, échec de `/healthz` et retour arrière).
+
+## 2. Premier démarrage
+
+- Installation neuve : se connecter sur `http://192.168.1.165:8650/` avec le login `admin` et le mot de passe affiché par `install.sh`, puis le changer dans `/opt/650km/config.yaml` (`admin.password`) et redémarrer (`systemctl restart 650km` : `admin.*` ne se recharge pas à chaud).
+- Instance existante : `config.yaml` est gardé tel quel, avec son mot de passe.
+- Créer la première invitation dans `/admin/` (voir §7).
+
+## 3. Mise à jour
+
+- **Code ou données** : relancer `install.sh` (§1). Le retour arrière est automatique si `/healthz` ne répond pas.
+- **Données ou config seules**, sans redémarrage :
+  - modifier `/opt/650km/data/` ou `/opt/650km/config.yaml`, puis `systemctl reload 650km` **ou** le bouton « Recharger données et config » de `/admin/` ;
+  - le rechargement valide tout avant d'échanger : config, contenu (`Validate`), compatibilité avec les états des joueurs (un id retiré du contenu mais encore utilisé est refusé), construction du serveur, contrôle `/healthz`. Au moindre échec, l'ancienne version reste en service et l'erreur complète s'affiche dans l'admin et dans le journal d'audit ;
+  - `listen`, `db`, `assets`, `admin.*` et `ops.backup` ne se rechargent pas : l'admin affiche « redémarrage nécessaire pour : … » et garde l'ancienne valeur ;
+  - le bouton « Revenir à la version précédente » remet la version d'avant le dernier rechargement, sans relire les fichiers.
+- Le calendrier du monde vivant (plan 4) suit la config au prochain **redémarrage** tant que son planificateur n'expose pas de rechargement.
+
+## 4. Sauvegardes
+
+Deux niveaux, tous deux dans le CT, donc embarqués par PBS :
+
+1. **Copies cohérentes de la base** dans `/opt/650km/backups/650km-<AAAAMMJJ-HHMMSS>.db` (heure UTC), par `VACUUM INTO` vers un `.tmp`, contrôle `PRAGMA integrity_check`, puis `rename`. On ne copie jamais `650km.db` à chaud.
+   - le serveur en prend une au démarrage si la dernière date de plus de 6 h, puis toutes les 6 h (`ops.backup.every`) ;
+   - `650km-backup.timer` en prend une chaque jour à 04:30 (`Persistent=true`), avant le snapshot PBS de la nuit ;
+   - bouton « Sauvegarder maintenant » dans `/admin/` (liste des 10 dernières ; aucun téléchargement par le web) ;
+   - à la main : `sudo systemctl start 650km-backup.service` ;
+   - rotation : les 28 plus récentes sont gardées (`ops.backup.keep`), seuls les fichiers `650km-*.db` du dossier sont supprimés.
+2. **Snapshot PBS du CT 109** (job de sauvegarde existant, mode `snapshot`). Grâce au niveau 1, une restauration n'a jamais à faire confiance à une base copiée en plein WAL.
+   - Facultatif : `deploy/vzdump-hook.sh` sur `pve` lance `pct exec 109 -- systemctl start 650km-backup.service` à la phase `backup-start` :
+
+     ```bash
+     install -m 755 deploy/vzdump-hook.sh /usr/local/bin/vzdump-650km.sh   # sur pve
+     echo 'script: /usr/local/bin/vzdump-650km.sh' >> /etc/vzdump.conf
+     ```
+
+Vérifier une sauvegarde, **toujours sur une copie** :
 
 ```bash
-chown -R km650:km650 /opt/650km
-chmod 755 /opt/650km/650km-linux-amd64
-chmod 640 /opt/650km/config.yaml     # contient le mot de passe admin
+cp /opt/650km/backups/650km-20261128-043000.db /tmp/verif.db
+sqlite3 /tmp/verif.db 'PRAGMA integrity_check'    # doit afficher ok
+sqlite3 /tmp/verif.db 'SELECT COUNT(*) FROM users'
+rm /tmp/verif.db
 ```
 
-Le répertoire `/opt/650km` doit être inscriptible par `km650` : c'est là que SQLite crée `650km.db` (plus ses fichiers `-wal` / `-shm`). L'unité systemd autorise l'écriture uniquement dans `/opt/650km` (`ProtectSystem=strict`, `ReadWritePaths=/opt/650km`).
+## 5. Restauration
 
-## 5. Installer et activer le service
+Depuis `backups/` :
 
 ```bash
-systemctl daemon-reload
-systemctl enable --now 650km
-systemctl status 650km
-journalctl -u 650km -e
-curl -s localhost:8650/public/accueil.html | head
+sudo systemctl stop 650km
+cd /opt/650km
+sudo mv 650km.db 650km.db.avant-restauration        # garder la base actuelle de côté
+sudo rm -f 650km.db-wal 650km.db-shm
+sudo cp backups/650km-20261128-043000.db 650km.db
+sudo chown km650:km650 650km.db && sudo chmod 640 650km.db
+sudo systemctl start 650km
+curl -fsS localhost:8650/healthz
 ```
 
-La page d'accueil doit contenir le formulaire de connexion (`j_username`).
+Depuis PBS : restaurer le CT 109 entier (interface de `pve`, Restore), ou seulement un fichier (File Restore du snapshot : prendre `/opt/650km/backups/650km-….db`, puis suivre la procédure ci-dessus). Préférer une copie de `backups/` au `650km.db` du snapshot.
 
-## 6. Premier démarrage
-
-1. Ouvrir `http://<IP_LXC>:8650/` et se connecter avec le login/mot de passe admin du `config.yaml`.
-2. Aller sur `/admin/` pour créer des invitations ; les envoyer aux joueurs.
-
-## 7. Sauvegardes (PBS)
-
-Ajouter le CT au job de sauvegarde Proxmox Backup Server : Datacenter > Backup > job existant > cocher le CT `<CTID>`, ou :
+## 6. Surveillance
 
 ```bash
-vzdump <CTID> --storage <PBS_STORAGE> --mode snapshot
+curl -fsS localhost:8650/healthz        # {"ok":true,"db":"ok","content":"…","version":"…"} ; 503 si la base ne répond pas
+journalctl -u 650km -f                  # une ligne « access: MÉTHODE chemin statut durée uid=N » par requête
+systemctl list-timers | grep 650km      # prochaine sauvegarde quotidienne
+ls -lt /opt/650km/backups | head
 ```
 
-La base SQLite (`/opt/650km/650km.db`) est dans le rootfs du CT, donc couverte par la sauvegarde. Un snapshot à chaud est cohérent grâce au mode WAL ; en cas de doute, prendre la sauvegarde pendant une période creuse.
+`/healthz` ne demande pas de session et ne donne aucune donnée personnelle (ni login, ni nombre de joueurs, ni chemin). Le journal d'accès ne contient ni chaîne de requête, ni corps, ni jeton ; les fichiers statiques n'y apparaissent qu'en erreur.
+
+## 7. Inviter des amis
+
+- `/admin/` → « Créer une invitation », avec une note facultative (« pour Paul ») ; envoyer le code à l'ami, qui s'inscrit sur `http://192.168.1.165:8650/public/inscription.html`.
+- Une invitation libre peut être **révoquée** ; une invitation révoquée est refusée comme un code inconnu. Une invitation déjà utilisée ne se révoque pas.
+- Toutes les actions de l'admin (invitations, points, corrections de joueur, rechargements, sauvegardes, monde vivant) sont dans `/admin/journal`, en ajout seul.
+- Ne jamais publier l'instance : ni redirection de port, ni lien public. Les amis passent par le réseau local ou Tailscale.
 
 ## 8. Accès
 
-- Réseau local : `http://<IP_LXC>:8650/`.
-- À distance : Tailscale (installer le client dans le LXC ou utiliser le subnet router déjà en place), sans exposer le port sur Internet.
-- Reverse proxy (optionnel) : par exemple Caddy ou nginx devant `localhost:8650` pour du HTTPS ; à ne faire que si le jeu doit être public.
-  - Derrière un proxy HTTPS, mettre `secure_cookies: true` dans `config.yaml` : les cookies de session (`JSESSIONID`) et de message (`flash`) portent alors l'attribut `Secure`, même si le jeu reçoit du HTTP en clair du proxy. Laisser `false` (défaut) en HTTP direct, sinon le navigateur ne renvoie pas les cookies.
-  - Le jeu envoie `X-Frame-Options: SAMEORIGIN` et `Content-Security-Policy: frame-ancestors 'self'` sur ses pages ; le proxy ne doit pas les retirer.
+- Réseau local : `http://192.168.1.165:8650/`.
+- À distance : Tailscale (client dans le CT ou subnet router), sans exposer le port.
+- Reverse proxy HTTPS (facultatif) : mettre `secure_cookies: true` dans `config.yaml`. Le jeu envoie `X-Frame-Options: SAMEORIGIN` et `Content-Security-Policy: frame-ancestors 'self'` ; le proxy ne doit pas les retirer.
 
-## 9. Mise à jour
+## Annexe A : installation manuelle (méthode d'origine)
+
+C'est la méthode suivie pour la première installation du CT 109 ; `install.sh` fait la même chose. Elle reste utile pour une machine neuve sans le dépôt.
 
 ```bash
 # poste de dev
-git pull && bash deploy/build.sh
-scp bin/650km-linux-amd64 root@<IP_LXC>:/opt/650km/650km-linux-amd64.new
-rsync -av assets/ root@<IP_LXC>:/opt/650km/assets/   # seulement si assets/ a changé
-rsync -av data/   root@<IP_LXC>:/opt/650km/data/     # seulement si data/ a changé
-
-# dans le LXC
-mv /opt/650km/650km-linux-amd64.new /opt/650km/650km-linux-amd64
-chown km650:km650 /opt/650km/650km-linux-amd64 && chmod 755 /opt/650km/650km-linux-amd64
-systemctl restart 650km
+bash deploy/build.sh
+# dans le CT
+apt update && apt install -y curl rsync sqlite3
+useradd --system --home-dir /opt/650km --shell /usr/sbin/nologin km650
+install -d -o km650 -g km650 -m 750 /opt/650km /opt/650km/backups
+# copier bin/650km-linux-amd64, assets/, data/ et config.yaml (depuis config.example.yaml, admin.login et
+# admin.password changés) dans /opt/650km, deploy/650km*.service et deploy/650km-backup.timer dans /etc/systemd/system
+chown -R km650:km650 /opt/650km
+chmod 755 /opt/650km/650km-linux-amd64
+chmod 640 /opt/650km/config.yaml
+systemctl daemon-reload
+systemctl enable --now 650km 650km-backup.timer
 ```
 
-Ne jamais écraser `config.yaml` ni `650km.db` lors d'une mise à jour.
+Création d'un CT neuf sur `pve` : `pct create <CTID> <stockage>:vztmpl/<modèle Debian> --hostname km650 --unprivileged 1 --cores 1 --memory 512 --swap 256 --rootfs <stockage>:4 --net0 name=eth0,bridge=vmbr0,ip=dhcp --onboot 1`. Le jeu n'a besoin que d'un port TCP et d'environ 100 Mo plus la base.
 
-## 10. Où sont les données
+## Annexe B : vérification par le propriétaire après un déploiement
 
-- La base SQLite est `/opt/650km/650km.db` (clé `db` du `config.yaml`, relative au `WorkingDirectory`).
-- Elle contient les comptes et les parties des joueurs : elle ne doit **jamais** être commitée dans git (ni le `config.yaml` réel).
-- Pour une copie manuelle : `systemctl stop 650km`, copier `650km.db*`, `systemctl start 650km`.
+1. `bash deploy/install.sh --local` (ou par ssh) se termine par `ok : {"ok":true,…}`.
+2. `curl -fsS localhost:8650/healthz` répond 200.
+3. Créer une invitation dans `/admin/`, puis la révoquer.
+4. `sudo systemctl reload 650km`, puis vérifier dans `/admin/journal` une ligne `reload` avec `"ok":true`.
+5. `systemctl list-timers | grep 650km` montre la prochaine sauvegarde.
+6. Restauration à blanc : copier la dernière sauvegarde dans `/tmp`, `sqlite3 /tmp/x.db 'PRAGMA integrity_check'`, puis la supprimer.

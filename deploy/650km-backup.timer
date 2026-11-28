@@ -1,0 +1,10 @@
+[Unit]
+Description=650km remake: daily backup before the night's PBS snapshot
+
+[Timer]
+OnCalendar=*-*-* 04:30:00
+Persistent=true
+Unit=650km-backup.service
+
+[Install]
+WantedBy=timers.target
