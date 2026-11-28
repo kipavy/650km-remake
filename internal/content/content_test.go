@@ -420,14 +420,13 @@ func TestValidateItemRetroIDs(t *testing.T) {
 // retroIDRanges are the ranges of the guessed retro_id of the ACTIONS (actions.yaml), reserved per plan so that the
 // plans can run in parallel without id collisions. Only actions are concerned: the guessed ids of the objects
 // (utiliser.html?id=3000..3060) and of the recipes (fabricable, 5000+) are other namespaces, in other URLs, and
-// may overlap these numbers without any conflict.
+// may overlap these numbers without any conflict. 1990-1999 (built-in actions) is not here: Validate refuses it.
 var retroIDRanges = []struct {
 	plan     string
 	min, max int
 }{
 	{"base", 1000, 1038},
 	{"3 social", 1500, 1989},
-	{"builtin", BuiltinRetroIDMin, BuiltinRetroIDMax}, // not for actions.yaml: checked by Validate
 	{"4a", 2000, 2499},
 	{"4b", 3000, 4999},
 	{"4c", 5000, 5999},
@@ -445,7 +444,7 @@ func TestDataRetroIDRanges(t *testing.T) {
 		}
 		ok := false
 		for _, r := range retroIDRanges {
-			ok = ok || r.plan != "builtin" && a.RetroID >= r.min && a.RetroID <= r.max
+			ok = ok || a.RetroID >= r.min && a.RetroID <= r.max
 		}
 		if !ok {
 			t.Errorf("%s: guessed retro_id %d is outside the reserved ranges %v", id, a.RetroID, retroIDRanges)

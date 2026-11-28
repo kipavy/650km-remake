@@ -3,6 +3,7 @@ package store
 import (
 	"database/sql"
 	"path/filepath"
+	"sync"
 	"testing"
 )
 
@@ -24,7 +25,7 @@ func tableExists(t *testing.T, s *Store, name string) bool {
 }
 
 func TestMigrationsAppliedOnce(t *testing.T) {
-	withMigrations(t, migration{"t-001-x", `CREATE TABLE t_x (id INTEGER)`})
+	withMigrations(t, migration{"3-001-x", `CREATE TABLE t_x (id INTEGER)`})
 	path := filepath.Join(t.TempDir(), "m.db")
 	for i := 0; i < 2; i++ { // a second application would fail: CREATE TABLE without IF NOT EXISTS
 		s, err := Open(path)
@@ -32,7 +33,7 @@ func TestMigrationsAppliedOnce(t *testing.T) {
 			t.Fatalf("open %d: %v", i, err)
 		}
 		var n int
-		if err := s.db.QueryRow(`SELECT COUNT(*) FROM schema_migrations WHERE name='t-001-x'`).Scan(&n); err != nil || n != 1 {
+		if err := s.db.QueryRow(`SELECT COUNT(*) FROM schema_migrations WHERE name='3-001-x'`).Scan(&n); err != nil || n != 1 {
 			t.Fatalf("open %d: schema_migrations rows %d, err %v", i, n, err)
 		}
 		s.Close()
@@ -40,7 +41,7 @@ func TestMigrationsAppliedOnce(t *testing.T) {
 }
 
 func TestMigrationFailureRollsBack(t *testing.T) {
-	withMigrations(t, migration{"t-001-bad", `CREATE TABLE t_partial (id INTEGER); THIS IS NOT SQL`})
+	withMigrations(t, migration{"3-001-bad", `CREATE TABLE t_partial (id INTEGER); THIS IS NOT SQL`})
 	path := filepath.Join(t.TempDir(), "m.db")
 	if _, err := Open(path); err == nil {
 		t.Fatal("Open succeeded with a broken migration")
@@ -61,10 +62,10 @@ func TestMigrationFailureRollsBack(t *testing.T) {
 }
 
 func TestMigrationOrderByName(t *testing.T) {
-	// b-x is registered first but must run after a-y, which it reads.
+	// 3-002-x is registered first but must run after 3-001-y, which it reads.
 	withMigrations(t,
-		migration{"b-x", `INSERT INTO t_order SELECT id + 1 FROM t_order`},
-		migration{"a-y", `CREATE TABLE t_order (id INTEGER); INSERT INTO t_order VALUES (1)`},
+		migration{"3-002-x", `INSERT INTO t_order SELECT id + 1 FROM t_order`},
+		migration{"3-001-y", `CREATE TABLE t_order (id INTEGER); INSERT INTO t_order VALUES (1)`},
 	)
 	s, err := Open(filepath.Join(t.TempDir(), "m.db"))
 	if err != nil {
@@ -78,13 +79,13 @@ func TestMigrationOrderByName(t *testing.T) {
 }
 
 func TestRegisterDuplicatePanics(t *testing.T) {
-	withMigrations(t, migration{"dup", `SELECT 1`})
+	withMigrations(t, migration{"3-002-dup", `SELECT 1`})
 	defer func() {
 		if recover() == nil {
 			t.Error("no panic")
 		}
 	}()
-	register("dup", `SELECT 2`)
+	register("3-002-dup", `SELECT 2`)
 }
 
 // oldSchema is the schema of main before the named migrations (plan 3b): no schema_migrations, no sessions.ttl,
@@ -124,5 +125,91 @@ func TestOldDatabaseOpens(t *testing.T) {
 	}
 	if !tableExists(t, s, "schema_migrations") {
 		t.Error("schema_migrations missing")
+	}
+}
+
+func TestRegisterNameFormat(t *testing.T) {
+	withMigrations(t)
+	for _, ok := range []string{"3-001-messages", "4a-001-events", "4b-012-x_y", "5-001-audit"} {
+		register(ok, `SELECT 1`)
+	}
+	for _, bad := range []string{"", "social-001-messages", "3-1-x", "3-001-Messages", "3-001-", "6-001-x", "3-001-a-b", "x3-001-a"} {
+		func() {
+			defer func() {
+				if recover() == nil {
+					t.Errorf("%q accepted", bad)
+				}
+			}()
+			register(bad, `SELECT 1`)
+		}()
+	}
+}
+
+// Several servers (or tests) opening the same existing database while a migration is pending: all succeed, once.
+func TestConcurrentOpenAppliesOnce(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "c.db")
+	withMigrations(t)
+	s, err := Open(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	s.Close()
+	withMigrations(t, migration{"3-001-conc", `CREATE TABLE t_conc (id INTEGER); INSERT INTO t_conc VALUES (1)`})
+	const n = 8
+	var wg sync.WaitGroup
+	errs := make([]error, n)
+	stores := make([]*Store, n)
+	for i := 0; i < n; i++ {
+		wg.Add(1)
+		go func() {
+			defer wg.Done()
+			stores[i], errs[i] = Open(path)
+		}()
+	}
+	wg.Wait()
+	for i := range errs {
+		if errs[i] != nil {
+			t.Errorf("open %d: %v", i, errs[i])
+			continue
+		}
+		defer stores[i].Close()
+	}
+	s, err = Open(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer s.Close()
+	var rows, applied int
+	if err := s.db.QueryRow(`SELECT COUNT(*) FROM t_conc`).Scan(&rows); err != nil || rows != 1 {
+		t.Errorf("t_conc rows %d, err %v", rows, err)
+	}
+	if err := s.db.QueryRow(`SELECT COUNT(*) FROM schema_migrations WHERE name='3-001-conc'`).Scan(&applied); err != nil || applied != 1 {
+		t.Errorf("applied %d, err %v", applied, err)
+	}
+}
+
+// Concurrent Open on a brand new file: the switch to WAL must wait for the lock instead of failing with SQLITE_BUSY.
+func TestConcurrentOpenNewDatabase(t *testing.T) {
+	path := filepath.Join(t.TempDir(), "new.db")
+	withMigrations(t, migration{"3-001-new", `CREATE TABLE t_new (id INTEGER)`})
+	const n = 8
+	var wg sync.WaitGroup
+	errs := make([]error, n)
+	for i := 0; i < n; i++ {
+		wg.Add(1)
+		go func() {
+			defer wg.Done()
+			s, err := Open(path)
+			if err == nil {
+				s.Close()
+			}
+			errs[i] = err
+		}()
+	}
+	wg.Wait()
+	for i, err := range errs {
+		if err != nil {
+			t.Errorf("open %d: %v", i, err)
+		}
 	}
 }

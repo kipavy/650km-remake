@@ -56,17 +56,54 @@ func loadTemplatesFS(fsys fs.FS) map[string]*pageTemplate {
 			pagesFound = append(pagesFound, strings.TrimSuffix(base, ".tmpl"))
 		}
 	}
+	// the names defined by each file: a name defined twice among the files of one page would silently override
+	// (html/template keeps the last), so it panics; only "content", defined once by each page, repeats across pages.
+	defs := map[string][]string{}
+	for _, f := range files {
+		defs[f] = definedNames(fsys, f)
+	}
+	check := func(page string, fs ...string) {
+		owner := map[string]string{}
+		for _, f := range fs {
+			for _, n := range defs[f] {
+				if o, dup := owner[n]; dup {
+					panic("web: template " + n + " defined by " + o + " and " + f + " (page " + page + ")")
+				}
+				owner[n] = f
+			}
+		}
+	}
 	pages := map[string]*pageTemplate{}
 	for _, p := range pagesFound {
 		if slices.Contains(publicPages, p) {
+			check(p, "templates/layout_public.tmpl", "templates/"+p+".tmpl")
 			pages[p] = template.Must(template.ParseFS(fsys, "templates/layout_public.tmpl", "templates/"+p+".tmpl"))
 			continue
 		}
+		check(p, append(slices.Clone(shared), "templates/"+p+".tmpl")...)
 		pages[p] = template.Must(template.ParseFS(fsys, append(slices.Clone(shared), "templates/"+p+".tmpl")...))
 	}
+	check("blocs", blocs...)
 	// the blocks alone, for the answers of ajax.go
 	pages["blocs"] = template.Must(template.ParseFS(fsys, blocs...))
 	return pages
+}
+
+// definedNames lists the {{define}} names of a template file (not the file's own template).
+func definedNames(fsys fs.FS, file string) []string {
+	b, err := fs.ReadFile(fsys, file)
+	if err != nil {
+		panic(err)
+	}
+	root := path.Base(file)
+	t := template.Must(template.New(root).Parse(string(b)))
+	var names []string
+	for _, d := range t.Templates() {
+		if d.Name() != root {
+			names = append(names, d.Name())
+		}
+	}
+	return names
 }
 
 type publicData struct {

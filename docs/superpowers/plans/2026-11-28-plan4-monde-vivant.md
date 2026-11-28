@@ -133,7 +133,7 @@ Le plan est découpé en un **socle séquentiel** (Task 1), puis **trois sous-pl
 | Sous-plan | Branche / worktree | Tâches | Possède (seul à modifier) |
 |---|---|---|---|
 | Socle | `plan4-socle` | 1 | tout ce qui est partagé (voir Task 1) |
-| **4a** Événements et Haka | `plan4a-evenements-haka` | 2, 3 | `internal/game/{events,haka}.go`, `internal/content/{events,haka}.go`, `internal/extract/{events,haka}.go`, `internal/store/world_events.go`, `internal/web/{monde_4a,haka}.go`, `templates/{monde_bandeau,haka}.tmpl`, `data/{events,haka}.yaml` |
+| **4a** Événements et Haka | `plan4a-evenements-haka` | 2, 3 | `internal/game/{events,haka}.go`, `internal/content/{events,haka}.go`, `internal/extract/{events,haka}.go`, `internal/store/world_events.go`, `internal/web/{monde_4a,haka}.go`, `templates/{bloc_monde_bandeau,haka}.tmpl`, `data/{events,haka}.yaml` |
 | **4b** Ruines et quêtes | `plan4b-ruines-quetes` | 4, 5, 6, 7 | `internal/game/{ruins,quests}.go`, `internal/content/{ruins,quests}.go`, `internal/extract/{ruins,quests}.go`, `internal/extract/ruins/*.txt`, `internal/web/{monde_4b,ruines}.go`, `templates/{ruine,quete}*.tmpl`, `data/ruins/*.yaml`, `data/quests/*.yaml` |
 | **4c** Tickets, Nowel, Anciens | `plan4c-tickets-nowel-anciens` | 8, 9, 10 | `internal/game/{tickets,nowel,ancients}.go`, `internal/content/{tickets,nowel,ancients}.go`, `internal/extract/{nowel,ancients}.go`, `internal/extract/grids/nowel.txt`, `internal/web/{monde_4c,extras,devotions}.go`, `templates/{extras,devotions}.tmpl`, `data/{tickets,nowel,ancients}.yaml`, `data/islands/nowel.yaml` |
 | Intégration | `plan4-integration` | 11 | `cmd/fidelity`, `docs/fidelity.md`, `README.md`, tests de bout en bout |
@@ -149,11 +149,11 @@ Le plan est découpé en un **socle séquentiel** (Task 1), puis **trois sous-pl
 | `content.Content` + `load.go` | 3 sous-plans ajoutent des champs et des `add(...)` | Les champs `Events`, `Haka`, `Ruins`, `Quests`, `Tickets`, `Nowel`, `Ancients` sont ajoutés d'un coup, avec des fichiers optionnels (`fs.ErrNotExist` toléré) et des types vides dans les fichiers des sous-plans. |
 | Extracteur (`internal/extract/extract.go`, `cmd/extract-wiki`) | 3 sous-plans ajoutent des étapes | Les étapes `extractEvents`, `extractHaka`, `extractRuins`, `extractQuests`, `extractNowel`, `extractAncients` sont appelées par le socle et vides. La grille de Nowel est lue **si** `grids/nowel.txt` existe. |
 | `items.yaml` / `aptitudes.yaml` (générés) | chaque sous-plan ajoute des objets | Le socle extrait **une fois pour toutes** les objets de quête (`Objets de quête.wiki`, nouvelle catégorie `quest`), les idoles (`Artefacts spéciaux`) et les 5 aptitudes des Anciens. Après le socle, aucun sous-plan ne modifie `items.go` ni `aptitudes.go` de l'extracteur. |
-| Store (`db.go`, `migrate`) | 3 migrations dans la même fonction | Le socle ajoute un registre `migrations []migration{name, fn}` parcouru par `migrate`, puis la table `world_overrides`. Un sous-plan ajoute au plus **une** migration, dans son propre fichier, enregistrée par `init()`. Le nom de la migration est préfixé par le sous-plan (`4a_…`). |
+| Store (`db.go`, `migrate`) | 3 migrations dans la même fonction | Le registre `store.register` est fourni par le plan socle ; la Task 1 y ajoute la table `world_overrides` (`4a-001-world_overrides`). Format imposé `^(3|4a|4b|4c|5)-\d{3}-[a-z0-9_]+$`. Un sous-plan enregistre ses migrations dans son propre fichier, par `init()`, avec son préfixe (`4a-…`, `4b-…`, `4c-…`), sans `BEGIN`/`COMMIT` ni `PRAGMA foreign_keys`. |
 | Routes (`server.go`) | 3 sous-plans ajoutent des `Handle` | `server.go` appelle `s.routes4a()`, `s.routes4b()` et `s.routes4c()`, définies (vides) dans `monde_4a.go`, `monde_4b.go` et `monde_4c.go`. |
-| Gabarit `layout_jeu.tmpl`, `blocs_jeu.tmpl`, `jouer.tmpl` | bandeau (4a), mode ruine (4b), onglet Dévotions (4c) | Le socle ajoute les emplacements `{{template "monde_bandeau" .}}`, `{{template "ruine_deplacement" .}}` et le lien Dévotions dans `#main-menu-div`. Ils sont définis vides dans des fichiers `.tmpl` séparés. |
+| Gabarit `layout_jeu.tmpl`, `blocs_jeu.tmpl`, `jouer.tmpl` | bandeau (4a), mode ruine (4b), onglet Dévotions (4c) | Le socle ajoute les emplacements `{{template "bloc_monde_bandeau" .}}`, `{{template "bloc_monde_ruine_deplacement" .}}` et le lien Dévotions dans `#main-menu-div`. Ils sont définis vides dans des fichiers `.tmpl` séparés. |
 | `data/CHANGES.md` | ajouts en fin de fichier | Le socle crée trois sections « Plan 4a / 4b / 4c », séparées par au moins 3 lignes fixes. Chaque sous-plan n'écrit que dans la sienne. `docs/fidelity.md` n'est régénéré qu'en Task 11. |
-| `retro_id` | collisions d'id `guess` | Plages réservées (voir Global Constraints). Un test du socle vérifie l'unicité de tous les `retro_id`. |
+| `retro_id` | collisions d'id `guess` | Plages réservées (voir Global Constraints). Le plan socle fournit `TestDataRetroIDRanges` (plages) et `TestDataRetroIDs` existe déjà pour l'unicité : ce plan ne les réécrit pas. Les plages ne valent que pour les actions, pas pour les ids d'objets ni de recettes. |
 
 **Ordre de fusion :** socle → (4a, 4b, 4c dans n'importe quel ordre, chacun rebasé sur `main`) → Task 11.
 
@@ -198,9 +198,9 @@ Le plan est découpé en un **socle séquentiel** (Task 1), puis **trois sous-pl
 - `internal/config` (`WorldConfig`, `WorldOverrides`) ;
 - `internal/content/types.go`, `load.go` + fichiers de types vides ;
 - `internal/extract/extract.go`, `items.go`, `aptitudes.go` + fichiers d'étapes vides ;
-- `internal/store/db.go` (registre de migrations) et `internal/store/world.go` (nouveau) ;
+- `internal/store/world.go` (nouveau, avec la migration `4a-001-world_overrides` ; le registre vient du plan socle) ;
 - `internal/web/server.go`, `monde_4{a,b,c}.go` ;
-- `templates/{layout_jeu,blocs_jeu}.tmpl` + `templates/monde_*.tmpl` vides ;
+- `templates/{layout_jeu,blocs_jeu}.tmpl` + `templates/bloc_monde_*.tmpl` vides ;
 - `data/items.yaml`, `data/aptitudes.yaml` (régénérés) ;
 - `data/CHANGES.md` ;
 - tests.
@@ -227,8 +227,7 @@ Le plan est découpé en un **socle séquentiel** (Task 1), puis **trois sous-pl
 - [ ] Test `TestWorldAtDeterministic` : deux appels, et deux `cfg` avec la même graine → `World` égaux. Une graine différente → stock de Haka différent.
 - [ ] Test `TestWorldOverrideWins` : une dérogation « ruines ouvertes » un mardi ouvre les ruines dans sa fenêtre seulement.
 - [ ] Test `TestOldStateLoadsWithWorldFields` : un état JSON du plan 3b se charge, et `clone` copie en profondeur les nouveaux champs (modifier le clone ne touche pas l'original).
-- [ ] Test `TestRetroIDsUnique` : tous les `retro_id` de `data/` sont uniques et restent dans leur plage.
-- [ ] Test `TestMigrationsRegistry` : une base du plan 3b migre, et deux ouvertures successives sont idempotentes.
+- [ ] Test `TestWorldOverridesMigration` : la migration `4a-001-world_overrides` s'applique sur une base du plan 3b, une seule fois (le registre et son test sont dans le plan socle).
 - [ ] Test d'extraction `TestQuestItemsExtracted` : sucre d'orge, tête de Grinch et morceau de parchemin existent avec `category: quest`. Les 5 aptitudes des Anciens existent.
 - [ ] `$GO test ./...` vert : aucun comportement de jeu ne change. Commit `feat(world): socle du monde vivant et points d'accroche du plan 4`.
 
@@ -238,7 +237,7 @@ Le plan est découpé en un **socle séquentiel** (Task 1), puis **trois sous-pl
 
 ### Task 2 : événements quotidiens (mini-événements et micro-événements)
 
-**Files :** `internal/content/events.go`, `internal/extract/events.go`, `data/events.yaml` ; `internal/game/events.go` ; `internal/web/monde_4a.go`, `templates/monde_bandeau.tmpl` ; `config.example.yaml` (`events.*`) ; tests.
+**Files :** `internal/content/events.go`, `internal/extract/events.go`, `data/events.yaml` ; `internal/game/events.go` ; `internal/web/monde_4a.go`, `templates/bloc_monde_bandeau.tmpl` ; `config.example.yaml` (`events.*`) ; tests.
 
 - **Catalogue :** extrait de `Mini-évènements.wiki`, avec `source: wiki` pour chaque effet. Types d'effet :
   - `gather_mult` (action ou ressource) ;
@@ -254,7 +253,7 @@ Le plan est découpé en un **socle séquentiel** (Task 1), puis **trois sous-pl
   - de 0 à `events.micro_per_day: 2` micro-événements par jour, qui commencent entre 8 h et 23 h et durent de 15 à 120 min (`wiki`) ;
   - les tirages dépendent de la date ; les dérogations de l'admin s'ajoutent.
 - **Effets :** `eventGatherMult`, `eventEnergyMult`, `eventLoot` et `eventAptitudeMult` remplissent les crochets du socle. Les multiplicateurs se cumulent par produit, et le coût d'énergie arrondi reste ≥ 0.
-- **Bandeau :** la phrase de chaque événement actif s'affiche dans `monde_bandeau`, au-dessus de la bannière. Le balisage est `guess`, car aucune capture ne le montre : `div#evenement` sur le modèle des styles `style.css` existants.
+- **Bandeau :** la phrase de chaque événement actif s'affiche dans `bloc_monde_bandeau`, au-dessus de la bannière. Le balisage est `guess`, car aucune capture ne le montre : `div#evenement` sur le modèle des styles `style.css` existants.
 - Point d'entrée pour le plan 5 : `game.EventByID`. Une dérogation `kind=event` avec un `id` du catalogue force l'événement.
 
 - [ ] Test `TestWeekendWindow` : un événement tiré pour le week-end est actif le vendredi à 12:00 et le dimanche à 23:00, inactif le vendredi à 11:59 et le lundi à 12:00 (Europe/Paris, y compris au passage à l'heure d'hiver).
@@ -324,7 +323,7 @@ Le plan est découpé en un **socle séquentiel** (Task 1), puis **trois sous-pl
 
 ### Task 6 : ruines dans l'interface
 
-**Files :** `internal/web/ruines.go`, `monde_4b.go` ; `templates/ruine_deplacement.tmpl` ; `assets/media/7/images/fleches_deplacement_grises.gif` (`guess` : sprite reconstruit, puisqu'il n'est pas capturé) ; tests.
+**Files :** `internal/web/ruines.go`, `monde_4b.go` ; `templates/bloc_monde_ruine_deplacement.tmpl` ; `assets/media/7/images/fleches_deplacement_grises.gif` (`guess` : sprite reconstruit, puisqu'il n'est pas capturé) ; tests.
 
 - `jouer.html` en mode ruine :
   - bloc `#deplacement-fleche-ruine` (CSS d'origine `deplacement.css`) avec 3 flèches G/C/D, posées sur `a#d36` (NO), `a#d37` (N) et `a#d38` (NE) (`guess`) ;

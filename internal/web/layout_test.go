@@ -227,6 +227,9 @@ func TestBientotPages(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
 	for _, p := range bientotPages {
+		if e.h.(*server).servedGET("/jeu/" + p + ".html") {
+			continue // served by a plan: its own tests apply
+		}
 		if rec := e.do(t, "GET", "/jeu/"+p+".html", nil, c); rec.Code != 200 || !strings.Contains(rec.Body.String(), "Bientôt") {
 			t.Errorf("%s: status %d, no placeholder", p, rec.Code)
 		}
