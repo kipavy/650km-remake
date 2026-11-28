@@ -1,0 +1,10 @@
+{{define "content"}}
+{{template "flash" .Flash}}
+<div id="admin">
+    <p><a href="/admin/">Retour à l'admin</a></p>
+    <fieldset>
+        <legend>Journal d'audit (200 dernières lignes)</legend>
+        {{template "bloc_admin_audit" .Audit}}
+    </fieldset>
+</div>
+{{end}}

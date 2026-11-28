@@ -1,0 +1,85 @@
+# Correspondance page du remake -> capture du rétro -> état de la fixture (cmd/pagediff, plan 5 Task 7).
+# seuil: 1.0 = page recalée par le plan 3b, tous les ids de la capture doivent être chez nous (-strict) ; sans seuil,
+# la page est informative. Les pages sociales du plan 3 s'ajoutent ici quand il est fusionné, une ligne par page.
+
+# Sous-arbres que le remake ne copie jamais (docs/research/2026-11-28-capture-ecarts.md §19) : leur absence n'est pas
+# un écart.
+exclude:
+  - selector: "li.patreon-badge"
+    ref: "§19 Patreon : badge de #menu-jeu ([J]jouer.html:474)"
+  - selector: "#npi-patreon-trouve"
+    ref: "§19 Patreon : popup et lien /patreon/lier.html ([J]jouer.html:490-510)"
+  - selector: "#cadre-droite"
+    ref: "§19 Nemo Point Island : encart #cadre-droite > #ile-npi ([J]jouer.html:420-433), cadre compris"
+  - selector: "#ile-npi"
+    ref: "§19 Nemo Point Island : encart #ile-npi (au cas où il sortirait de #cadre-droite)"
+  - selector: "#decor-npi"
+    ref: "§19 Nemo Point Island : bandeau #decor-npi ([J]jouer.html:995-1005)"
+  - selector: "#footer"
+    ref: "§19 Identité de l'éditeur : pied légal Studio Dekronia ([J]jouer.html:1007)"
+  - selector: "#avert-wiki"
+    ref: "§19 Identité de l'éditeur : avertissement wiki « Studio Dekronia n'est pas responsable… » ([J]jouer.html:568-591)"
+
+# Ids de la capture absents du remake par décision sourcée (hors §19) : retirés du score, listés à part dans le rapport.
+admis:
+  - id: mma1
+    ref: "§21.13 et §19 : News (/jeu/accueil.html, pastille « Nouveau », news 2026) ; pas de page de news dans le remake"
+  - id: banniereobj
+    ref: "§21.14 : bannière SWF d'environnement absente des assets (une seule capturée) ; remplacée par img#banniereimg"
+
+pages:
+  - name: jouer
+    path: /jeu/jouer.html
+    capture: sources/retro/2026-11-28-jeu/pages/jeu/jouer.html
+    seuil: 1.0
+  - name: coma
+    path: /jeu/coma.html
+    capture: sources/retro/2026-11-28-coma/pages/jeu/coma.html
+    state: coma
+    seuil: 1.0
+  - name: objectifs
+    path: /jeu/objectifs.html
+    capture: sources/retro/2026-11-28-jeu/pages/jeu/objectifs.html
+    seuil: 1.0
+  - name: inventaire
+    path: /jeu/inventaire.html
+    capture: sources/retro/2026-11-28-jeu/pages/jeu/inventaire.html
+    seuil: 1.0
+  - name: artefacts
+    path: /jeu/artefacts.html
+    capture: sources/retro/2026-11-28-jeu/pages/jeu/artefacts.html
+    seuil: 1.0
+  - name: bidouilles
+    path: /jeu/bidouilles.html
+    capture: sources/retro/2026-11-28-jeu/pages/jeu/bidouilles.html
+    seuil: 1.0
+  - name: livres
+    path: /jeu/livres.html
+    capture: sources/retro/2026-11-28-jeu/pages/jeu/livres.html
+    seuil: 1.0
+  - name: outils
+    path: /jeu/outils.html
+    capture: sources/retro/2026-11-28-jeu/pages/jeu/outils.html
+    seuil: 1.0
+  - name: objets_quete
+    path: /jeu/objets_quete.html
+    capture: sources/retro/2026-11-28-jeu/pages/jeu/objets_quete.html
+    seuil: 1.0
+  - name: equipement
+    path: /jeu/equipement.html
+    capture: sources/retro/2026-11-28-jeu/pages/jeu/equipement.html
+    seuil: 1.0
+  - name: aptitudes
+    path: /jeu/aptitudes.html
+    capture: sources/retro/2026-11-28-jeu/pages/jeu/aptitudes.html
+    seuil: 1.0
+  - name: fabrication
+    path: /jeu/fabrication.html
+    capture: sources/retro/2026-11-28-jeu/pages/jeu/fabrication.html
+    seuil: 1.0
+  - name: campement
+    path: /jeu/campement.html
+    capture: sources/retro/2026-11-28-jeu/pages/jeu/campement.html
+  - name: boutique
+    path: /jeu/boutique.html
+    capture: sources/retro/2026-11-28-jeu/pages/jeu/boutique.html

@@ -25,6 +25,7 @@ type server struct {
 	pages   map[string]*pageTemplate
 	rng     *lockedRNG
 	served  map[string]bool // "METHOD path" ("ANY path" without method) of every route registered through handle
+	adm     adminOptions    // plan 5: hooks of the admin (WithReloader, WithWorld)
 }
 
 // Option adjusts the server built by New.
@@ -62,7 +63,7 @@ func (s *server) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 	h := w.Header()
 	h.Set("X-Frame-Options", "SAMEORIGIN")
 	h.Set("Content-Security-Policy", "frame-ancestors 'self'")
-	s.mux.ServeHTTP(w, r)
+	s.serveLogged(w, r) // the mux, with the access log of plan 5
 }
 
 func (s *server) routes() {
@@ -109,10 +110,6 @@ func (s *server) routes() {
 	s.handle("POST /jeu/se_nourrir.html", s.requireUser(s.seNourrirPost()))
 	s.handle("GET /jeu/boutique.html", s.requireUser(http.HandlerFunc(s.boutique)))
 	s.handle("POST /jeu/boutique.html", s.requireUser(s.buyPost()))
-
-	s.handle("GET /admin/{$}", s.requireUser(s.requireAdmin(http.HandlerFunc(s.admin))))
-	s.handle("POST /admin/invitation", s.requireUser(s.requireAdmin(http.HandlerFunc(s.adminInvite))))
-	s.handle("POST /admin/points", s.requireUser(s.requireAdmin(http.HandlerFunc(s.adminPoints))))
 
 	for _, g := range routeGroups {
 		g(s)

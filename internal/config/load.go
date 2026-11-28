@@ -112,6 +112,7 @@ type rawConfig struct {
 	Ruins    rawRuins    `yaml:"ruins"`
 	Nowel    rawNowel    `yaml:"nowel"`
 	Ancients rawAncients `yaml:"ancients"`
+	Ops      rawOps      `yaml:"ops"` // plan 5
 }
 
 type duration time.Duration
@@ -378,5 +379,6 @@ func Load(path string) (Config, error) {
 	if c.StartTea < 0 {
 		bad("start.tea: must be >= 0, got %d", c.StartTea)
 	}
+	applyOps(&c.Ops, r.Ops, bad)
 	return c, errors.Join(errs...)
 }

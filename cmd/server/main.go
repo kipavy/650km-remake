@@ -18,22 +18,31 @@ import (
 	"km650/internal/config"
 	"km650/internal/content"
 	"km650/internal/store"
-	"km650/internal/web"
 )
 
 // examplePassword is the admin password shipped in config.example.yaml.
 const examplePassword = "change-me"
 
 func main() {
-	if err := run(); err != nil {
+	if err := run(os.Args[1:]); err != nil {
 		fmt.Fprintln(os.Stderr, err)
 		os.Exit(1)
 	}
 }
 
-func run() error {
-	cfgPath := flag.String("config", "config.yaml", "path to the YAML configuration")
-	flag.Parse()
+func run(args []string) error {
+	// SIGHUP (systemctl reload 650km) is caught from the start: one received while the content loads must not kill
+	// the process (default action); it is handled once the server runs, see reload.go.
+	hup := make(chan os.Signal, 1)
+	signal.Notify(hup, syscall.SIGHUP)
+	defer signal.Stop(hup)
+
+	fl := flag.NewFlagSet("650km", flag.ContinueOnError)
+	cfgPath := fl.String("config", "config.yaml", "path to the YAML configuration")
+	backupOnly := fl.Bool("backup", false, "write one backup of the database (ops.backup.dir) and exit")
+	if err := fl.Parse(args); err != nil {
+		return err
+	}
 
 	cfg, err := config.Load(*cfgPath)
 	if errors.Is(err, fs.ErrNotExist) {
@@ -42,6 +51,9 @@ func run() error {
 	}
 	if err != nil {
 		return fmt.Errorf("config: %w", err)
+	}
+	if *backupOnly {
+		return backupOnce(cfg, time.Now())
 	}
 
 	c, err := content.Load(cfg.Data)
@@ -66,9 +78,13 @@ func run() error {
 		}
 	}
 
+	h, err := newLiveHandler(*cfgPath, cfg, c, st, time.Now)
+	if err != nil {
+		return err
+	}
 	srv := &http.Server{
 		Addr:              cfg.Listen,
-		Handler:           web.New(cfg, c, st, time.Now),
+		Handler:           h,
 		ReadHeaderTimeout: 10 * time.Second,
 		ReadTimeout:       30 * time.Second,
 		WriteTimeout:      60 * time.Second, // lifted for static files, see web.longWriteDeadline
@@ -79,6 +95,19 @@ func run() error {
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
 	go func() { <-ctx.Done(); stop() }() // restore default handling: a second signal exits at once
+	go backupLoop(ctx, st, cfg.Ops.Backup, time.Now)
+
+	// SIGHUP (systemctl reload 650km) reloads the data and the configuration, see reload.go.
+	go func() {
+		for {
+			select {
+			case <-hup:
+				h.reloadAudited()
+			case <-ctx.Done():
+				return
+			}
+		}
+	}()
 	ln, err := net.Listen("tcp", cfg.Listen)
 	if err != nil {
 		return err

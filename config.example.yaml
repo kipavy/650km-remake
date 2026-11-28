@@ -140,3 +140,11 @@ ancients:
   bonus_per_point: 0.02    # guess: bonus of an Ancient aptitude per point (like Scout)
 
 secure_cookies: false      # true behind a TLS reverse proxy: session and flash cookies get Secure
+
+ops:                       # operations (plan 5); not reloaded by systemctl reload except log.access
+  backup:
+    dir: "backups"         # relative to WorkingDirectory (/opt/650km)
+    every: "6h"            # VACUUM INTO backup at start-up when the last one is older, then every 6h; 0 disables
+    keep: 28               # newest backups kept (7 days at 6 h)
+  log:
+    access: true           # one line per request on stderr (journald), without query string nor body

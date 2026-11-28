@@ -42,6 +42,7 @@ type Config struct {
 	AdminLogin            string
 	AdminPassword         string
 	SecureCookies         bool
+	Ops                   OpsConfig
 }
 
 // Energy regeneration modes. The retro gives +30 % at once on every full hour (Paris time), observed in play on
@@ -87,6 +88,7 @@ func Default() Config {
 		DB:                    "650km.db",
 		Assets:                "assets",
 		Data:                  "data",
+		Ops:                   DefaultOps(),
 	}
 }
 

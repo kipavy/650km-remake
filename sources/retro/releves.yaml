@@ -1,0 +1,116 @@
+# Relevés en jeu sur le rétro, une observation par entrée (plan 5, Task 6). Lus par cmd/fidelity, qui les compare au
+# remake (section « Écarts avec le rétro » de docs/fidelity.md). Aucune donnée personnelle : ni login, ni e-mail.
+#
+# kind :
+#   action_quantity  chaque valeur de observed tombe dans la plage de l'action à 0 aptitude
+#   action_energy    le coût d'énergie de l'action vaut expected
+#   move_energy      le coût d'un déplacement (se_deplacer) vaut expected
+#   config           la valeur effective de la clé key vaut expected
+#   message          le texte du gain pour qty unités de resource contient text
+
+- id: tole_range
+  ref: "capture-ecarts.md, Relevés en jeu, 12:20-12:23"
+  kind: action_quantity
+  action: rechercher_de_la_tole
+  observed: [10, 4, 2, 9]
+- id: tissu_range
+  ref: "capture-ecarts.md, Relevés en jeu, 12:21-12:23"
+  kind: action_quantity
+  action: rechercher_du_tissu
+  observed: [5, 1, 6]
+- id: fruits_range
+  ref: "capture-ecarts.md, Relevés en jeu, 12:27 et 13:02-13:04"
+  kind: action_quantity
+  action: ceuillir_des_fruits
+  observed: [7, 10, 8, 4, 4, 4, 8]
+- id: feuilles_range
+  ref: "capture-ecarts.md, Relevés en jeu, 12:24, 13:13 et 14:21"
+  kind: action_quantity
+  action: ramasser_des_feuilles
+  observed: [10, 9, 6]
+- id: bois_range
+  ref: "capture-ecarts.md, Relevés en jeu, 14:19-14:21"
+  kind: action_quantity
+  action: ramasser_du_bois
+  observed: [8, 9, 4, 5, 10]
+- id: tole_energy
+  ref: "capture-ecarts.md, Relevés en jeu, 12:20 (100 → 95 %)"
+  kind: action_energy
+  action: rechercher_de_la_tole
+  expected: "5"
+- id: tissu_energy
+  ref: "capture-ecarts.md, Relevés en jeu, 12:21"
+  kind: action_energy
+  action: rechercher_du_tissu
+  expected: "5"
+- id: objet_civilise_energy
+  ref: "capture-ecarts.md, Relevés en jeu, 12:22"
+  kind: action_energy
+  action: rechercher_un_objet_civilise
+  expected: "5"
+- id: survivants_energy
+  ref: "capture-ecarts.md, Relevés en jeu, 12:22"
+  kind: action_energy
+  action: chercher_des_survivants
+  expected: "5"
+- id: campement_energy
+  ref: "capture-ecarts.md, Relevés en jeu, 12:27 (53 → 48 %, le wiki disait 0)"
+  kind: action_energy
+  action: installer_son_campement
+  expected: "5"
+- id: fruits_energy
+  ref: "capture-ecarts.md, Relevés en jeu, 12:27"
+  kind: action_energy
+  action: ceuillir_des_fruits
+  expected: "5"
+- id: feuilles_energy
+  ref: "capture-ecarts.md, Relevés en jeu, 13:13"
+  kind: action_energy
+  action: ramasser_des_feuilles
+  expected: "5"
+- id: bois_energy
+  ref: "capture-ecarts.md, Relevés en jeu, 14:19-14:21"
+  kind: action_energy
+  action: ramasser_du_bois
+  expected: "5"
+- id: move_jungle_energy
+  ref: "capture-ecarts.md, Relevés en jeu, 12:27 (55 → 53 %)"
+  kind: move_energy
+  expected: "2"
+- id: coma_duration
+  ref: "[C]coma.html:272"
+  kind: config
+  key: coma.duration
+  expected: "1h"
+- id: coma_wake_vitals
+  ref: "[C]coma.html:272-280"
+  kind: config
+  key: coma.wake_vitals
+  expected: "50"
+- id: energy_mode
+  ref: "capture-ecarts.md, Relevés en jeu, 14:19 (+30 % d'un coup)"
+  kind: config
+  key: energy.mode
+  expected: "hourly"
+- id: energy_regen
+  ref: "capture-ecarts.md, Relevés en jeu, 14:19 ; [J]accueil.html:299"
+  kind: config
+  key: energy.regen
+  expected: "30"
+- id: start_tea
+  ref: "capture-ecarts.md §20, thé de départ"
+  kind: config
+  key: start.tea
+  expected: "50"
+- id: tissu_singulier
+  ref: "capture-ecarts.md, Relevés en jeu, 12:22 (« 1 tissu »)"
+  kind: message
+  resource: tissu
+  qty: 1
+  text: "1 tissu"
+- id: tissu_pluriel
+  ref: "capture-ecarts.md, Relevés en jeu, constats (« N unités de tissu »)"
+  kind: message
+  resource: tissu
+  qty: 5
+  text: "5 unités de tissu"

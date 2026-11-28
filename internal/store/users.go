@@ -86,7 +86,7 @@ func (s *Store) Register(login, pass, invite, startItem string) (int64, error) {
 	var uid int64
 	err = s.immediate(func(ctx context.Context, c *sql.Conn) error {
 		var used sql.NullInt64
-		err := c.QueryRowContext(ctx, `SELECT used_by FROM invites WHERE code = ?`, invite).Scan(&used)
+		err := c.QueryRowContext(ctx, `SELECT used_by FROM invites WHERE code = ? AND revoked_at IS NULL`, invite).Scan(&used)
 		if errors.Is(err, sql.ErrNoRows) || (err == nil && used.Valid) {
 			return ErrInviteInvalid
 		}

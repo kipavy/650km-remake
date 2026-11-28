@@ -78,6 +78,7 @@ func (s *server) requireUser(next http.Handler) http.Handler {
 		if sess.Extended && sess.Remember {
 			http.SetCookie(w, sessionCookieFor(r, c.Value, sess.ExpiresAt))
 		}
+		noteUID(r, sess.UserID)
 		ctx := context.WithValue(r.Context(), sessionKey, session{uid: sess.UserID, token: c.Value})
 		next.ServeHTTP(w, r.WithContext(ctx))
 	})

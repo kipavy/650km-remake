@@ -1,0 +1,7 @@
+{"t":"2026-11-28T12:20:00Z","action":"ramasser_des_feuilles","gain":8,"energy_before":50,"energy_after":45}
+{"t":"2026-11-28T12:21:00Z","action":"Ramasser des feuilles","gain":25,"energy_before":45,"energy_after":40}
+{"t":"2026-11-28T12:22:00Z","action":"ramasser_des_feuilles","gain":3,"energy_before":40,"energy_after":33}
+{"t":"2026-11-28T14:00:00Z","action":"ramasser_des_feuilles","energy_before":33,"energy_after":58}
+{"t":"2026-11-28T14:01:00Z","action":"action_inconnue","gain":3,"energy_before":58,"energy_after":53}
+{"t":"2026-11-28T14:02:00Z","note":"page sans action"}
+pas du json

@@ -1,0 +1,15 @@
+{{define "bloc_admin_invitations"}}
+    <fieldset>
+        <legend>Invitations</legend>
+        <form action="/admin/invitation" method="post">
+            <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+            <input type="text" name="note" maxlength="60" placeholder="note facultative (pour Paul)" />
+            <input type="submit" class="submit" value="Créer une invitation" />
+        </form>
+        {{if .Invites}}<table>
+            <tr><th>Code</th><th>Note</th><th>Créée le</th><th>État</th><th></th></tr>
+            {{range .Invites}}<tr><td><code>{{.Code}}</code></td><td>{{.Note}}</td><td>{{.Created}}</td><td>{{if .UsedBy}}utilisée par {{.UsedBy}}{{else if .Revoked}}révoquée le {{.Revoked}}{{else}}libre{{end}}</td><td>{{if and (not .UsedBy) (not .Revoked)}}<form action="/admin/invitation/revoquer" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="code" value="{{.Code}}" /><input type="submit" class="submit" value="Révoquer" /></form>{{end}}</td></tr>
+            {{end}}
+        </table>{{else}}<p>Aucune invitation.</p>{{end}}
+    </fieldset>
+{{end}}

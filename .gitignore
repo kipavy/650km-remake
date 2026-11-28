@@ -7,3 +7,5 @@ config.yaml
 /bin/
 deploy/joueur/.env
 deploy/joueur/node_modules/
+backups/
+cmd/pagediff/testdata/forbidden.txt

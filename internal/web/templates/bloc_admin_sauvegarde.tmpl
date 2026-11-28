@@ -1,0 +1,14 @@
+{{define "bloc_admin_sauvegarde"}}
+    <fieldset>
+        <legend>Sauvegardes</legend>
+        <form action="/admin/sauvegarde" method="post">
+            <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+            <input type="submit" class="submit" value="Sauvegarder maintenant" />
+        </form>
+        {{if .Backups}}<table>
+            <tr><th>Fichier</th><th>Taille</th><th>Écrit le</th></tr>
+            {{range .Backups}}<tr><td><code>{{.Name}}</code></td><td>{{.Size}}</td><td>{{.When}}</td></tr>
+            {{end}}
+        </table>{{else}}<p>Aucune sauvegarde.</p>{{end}}
+    </fieldset>
+{{end}}

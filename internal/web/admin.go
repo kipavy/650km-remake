@@ -6,10 +6,12 @@ import (
 	"log"
 	"net/http"
 	"strconv"
+	"strings"
 	"time"
 
 	"km650/internal/content"
 	"km650/internal/game"
+	"km650/internal/store"
 )
 
 func (s *server) requireAdmin(next http.Handler) http.Handler {
@@ -29,7 +31,7 @@ func (s *server) requireAdmin(next http.Handler) http.Handler {
 }
 
 type inviteView struct {
-	Code, UsedBy, Created string
+	Code, Note, UsedBy, Created, Revoked string
 }
 
 type playerView struct {
@@ -45,6 +47,9 @@ type adminData struct {
 	Invites  []inviteView
 	Players  []playerView
 	GrantMax int
+	Reload   *reloadView // nil without a Reloader
+	World    worldView
+	Backups  []backupView
 }
 
 func (s *server) admin(w http.ResponseWriter, r *http.Request) {
@@ -58,11 +63,13 @@ func (s *server) admin(w http.ResponseWriter, r *http.Request) {
 		s.serverError(w, err)
 		return
 	}
-	d := adminData{pageBase: s.base(w, r, nil), GrantMax: s.cfg.Shop.GrantMax}
+	d := adminData{pageBase: s.base(w, r, nil), GrantMax: s.cfg.Shop.GrantMax, Reload: s.reloadView(), World: s.worldView(), Backups: s.backupList()}
 	for _, i := range invites {
-		d.Invites = append(d.Invites, inviteView{
-			Code: i.Code, UsedBy: i.UsedByLogin, Created: i.CreatedAt.In(s.cfg.Location).Format(time.DateTime),
-		})
+		v := inviteView{Code: i.Code, Note: i.Note, UsedBy: i.UsedByLogin, Created: i.CreatedAt.In(s.cfg.Location).Format(time.DateTime)}
+		if !i.RevokedAt.IsZero() {
+			v.Revoked = i.RevokedAt.In(s.cfg.Location).Format(time.DateTime)
+		}
+		d.Invites = append(d.Invites, v)
 	}
 	for _, p := range players {
 		island := s.content.Islands[p.Island].Name
@@ -83,7 +90,12 @@ func (s *server) adminInvite(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	uid, _ := currentUser(r)
-	code, err := s.st.CreateInvite(uid)
+	note := strings.TrimSpace(r.PostFormValue("note"))
+	code, err := s.st.CreateInviteNote(uid, note)
+	if errors.Is(err, store.ErrNoteTooLong) {
+		redirectFlash(w, r, "/admin/", flash{Error: true, Messages: []string{fmt.Sprintf("La note fait au plus %d caractères.", store.MaxInviteNote)}})
+		return
+	}
 	if err != nil {
 		s.serverError(w, err)
 		return
@@ -91,11 +103,30 @@ func (s *server) adminInvite(w http.ResponseWriter, r *http.Request) {
 	redirectFlash(w, r, "/admin/", flash{Messages: []string{"Invitation créée : " + code}})
 }
 
+// adminRevoke revokes a free invitation (field code).
+func (s *server) adminRevoke(w http.ResponseWriter, r *http.Request) {
+	if !guardPost(w, r, "/admin/") {
+		return
+	}
+	uid, _ := currentUser(r)
+	code := strings.ToUpper(strings.TrimSpace(r.PostFormValue("code")))
+	err := s.st.RevokeInvite(code, uid)
+	switch {
+	case errors.Is(err, store.ErrInviteInvalid):
+		redirectFlash(w, r, "/admin/", flash{Error: true, Messages: []string{"Invitation inconnue, déjà utilisée ou déjà révoquée."}})
+	case err != nil:
+		s.serverError(w, err)
+	default:
+		redirectFlash(w, r, "/admin/", flash{Messages: []string{"Invitation " + code + " révoquée."}})
+	}
+}
+
 // adminPoints grants shop points to one player (joueur = user id) or to every player (joueur = tous).
 func (s *server) adminPoints(w http.ResponseWriter, r *http.Request) {
 	if !guardPost(w, r, "/admin/") {
 		return
 	}
+	adminID, _ := currentUser(r)
 	fail := func(msg string) { redirectFlash(w, r, "/admin/", flash{Error: true, Messages: []string{msg}}) }
 	f, bad := formFields(r.PostForm, "joueur", "points")
 	if bad != "" {
@@ -109,6 +140,7 @@ func (s *server) adminPoints(w http.ResponseWriter, r *http.Request) {
 	}
 	if f["joueur"] == "tous" {
 		n, err := s.st.GrantShopPointsAll(s.content, s.cfg, points, s.now())
+		s.audit(adminID, 0, store.AuditShopGrant, map[string]any{"points": points, "joueurs": n})
 		if err != nil {
 			log.Printf("admin: grant to all: %v", err)
 			fail(fmt.Sprintf("%d points donnés à %d joueurs ; certains n'ont rien reçu (voir le journal du serveur).", points, n))
@@ -137,7 +169,7 @@ func (s *server) adminPoints(w http.ResponseWriter, r *http.Request) {
 		fail("Joueur inconnu.")
 		return
 	}
-	err = s.st.GrantShopPoints(uid, s.content, s.cfg, points, s.now())
+	err = s.st.GrantShopPointsAudited(uid, adminID, s.content, s.cfg, points, s.now())
 	switch {
 	case errors.Is(err, game.ErrRefused):
 		fail(refusalText(err))
@@ -158,4 +190,11 @@ func (s *server) balanceNow(uid int64, stored int) int {
 	game.Repair(st, s.content)
 	game.Advance(st, s.content, s.cfg, s.now())
 	return st.ShopPoints
+}
+
+// audit appends a line to the admin journal; a failure is logged, the action it records is already done.
+func (s *server) audit(adminID, targetID int64, kind string, detail any) {
+	if err := s.st.Audit(adminID, targetID, kind, detail); err != nil {
+		log.Printf("admin: audit %s: %v", kind, err)
+	}
 }

@@ -1,0 +1,15 @@
+{{define "bloc_admin_points"}}
+    <fieldset>
+        <legend>Donner des points boutique</legend>
+        <form action="/admin/points" method="post">
+            <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+            <select name="joueur">
+                <option value="tous">Tous les joueurs</option>
+                {{range .Players}}<option value="{{.UID}}">{{.Login}}</option>
+                {{end}}
+            </select>
+            <input type="number" name="points" value="100" min="1" max="{{.GrantMax}}" /> points
+            <input type="submit" class="submit" value="Donner" />
+        </form>
+    </fieldset>
+{{end}}

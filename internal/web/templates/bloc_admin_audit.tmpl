@@ -1,0 +1,5 @@
+{{define "bloc_admin_audit"}}{{if .}}<table>
+            <tr><th>Date</th><th>Admin</th><th>Joueur</th><th>Type</th><th>Détail</th></tr>
+            {{range .}}<tr><td>{{.At}}</td><td>{{.Admin}}</td><td>{{.Target}}</td><td><code>{{.Kind}}</code></td><td><code>{{.Detail}}</code></td></tr>
+            {{end}}
+        </table>{{else}}<p>Aucune ligne.</p>{{end}}{{end}}
