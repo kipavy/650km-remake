@@ -38,3 +38,6 @@ Task 7: fix round 1 (2a29b27, ff from plan3b-t7-fix) 10/10; full tests green, ex
 Task 7: complete (e534640..2a29b27, 1 fix round)
 Final branch review dispatched (incl. end-to-end new player run, migration from main DB)
 Final review: CHANGES_REQUESTED — ~70 camp elements unobtainable (only 73/75/405 buildable), generated objectives may target them; fidelity.md stale, CHANGES contradiction, U+200E image 404, book objective text; e2e run otherwise clean (no 500), migration from main DB OK. Fix dispatched. Point 7 (Dekronia credit on public pages, pre-existing) → plan 5 audit.
+Final review fix (cf8e6a9): 64 camp recipes buildable (build_id 6000+ guess, 73/75/405 retro), obtainable objectives, fidelity regen, U+200E strip
+Controller fix (9981245): Sec-Fetch-Site absent over LAN HTTP → same-host Referer required (browsers send Fetch Metadata only to secure origins)
+Plan 3b complete — merged into main.
