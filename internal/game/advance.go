@@ -14,6 +14,9 @@ var decayVitals = []content.Vital{content.Faim, content.Soif, content.Hygiene}
 
 // Advance lazily applies everything that happened between the state's clocks and now.
 func Advance(s *State, c *content.Content, cfg config.Config, now time.Time) {
+	if advancePaused(s, cfg, now) {
+		return
+	}
 	mult := cfg.TimeMultiplier
 	if mult <= 0 {
 		mult = 1

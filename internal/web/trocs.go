@@ -333,6 +333,10 @@ func (s *server) proposerTrocPost(w http.ResponseWriter, r *http.Request) {
 		back(w, r, page, true, "Vous êtes dans le coma.")
 		return
 	}
+	if game.Paused(st) {
+		back(w, r, page, true, game.PausedMessage)
+		return
+	}
 	for id, q := range give {
 		if st.Inventory[id] < q {
 			back(w, r, page, true, "Vous n'avez pas assez de "+s.name(id)+".")

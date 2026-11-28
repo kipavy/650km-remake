@@ -16,9 +16,10 @@ import (
 
 const comaPage = "/jeu/coma.html"
 
-// jeuPage is a /jeu/ page for a logged-in player: a player in a coma goes to coma.html instead (302).
+// jeuPage is a /jeu/ page for a logged-in player: a player in a coma goes to coma.html instead (302), a paused one
+// sees the pause page (pause.go).
 func (s *server) jeuPage(next http.Handler) http.Handler {
-	return s.requireUser(s.comaGuard(next))
+	return s.requireUser(s.comaGuard(s.pauseGuard(next)))
 }
 
 // sameOriginOnly refuses cross-site requests before anything else (a redirect to coma.html would hide the refusal).

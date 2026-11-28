@@ -77,6 +77,10 @@ func ApplyTrade(from, to *State, c *content.Content, cfg config.Config, give, wa
 	Advance(&fw, c, cfg, now)
 	Advance(&tw, c, cfg, now)
 	switch {
+	case Paused(&tw):
+		return Result{}, Result{}, refuse(PausedMessage)
+	case Paused(&fw):
+		return Result{}, Result{}, refuse("Ce survivant est en pause.")
 	case tw.InComa:
 		return Result{}, Result{}, refuse("Vous êtes dans le coma.")
 	case fw.InComa:

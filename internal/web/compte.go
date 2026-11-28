@@ -150,11 +150,6 @@ func (s *server) options(w http.ResponseWriter, r *http.Request) {
 	back(w, r, optionsPage, false, msg)
 }
 
-// pauseAction is ?action=pause: not available before the pause task (guess).
-func (s *server) pauseAction(w http.ResponseWriter, r *http.Request, uid int64) {
-	back(w, r, optionsPage, true, "Bientôt disponible.")
-}
-
 func (s *server) optionsPage(w http.ResponseWriter, r *http.Request) {
 	_, _, b, ok := s.socialPage(w, r)
 	if !ok {
@@ -202,7 +197,11 @@ func (s *server) optionsPost(w http.ResponseWriter, r *http.Request) {
 	}
 }
 
-// optionsPostMore handles the other POST actions of options.html.
+// optionsPostMore handles the other POST actions of options.html: the exit of the pause (pause.go).
 func (s *server) optionsPostMore(w http.ResponseWriter, r *http.Request, uid int64) {
+	if r.PostForm.Get("action") == "reprendre" {
+		s.resume(w, r, uid)
+		return
+	}
 	back(w, r, optionsPage, true, badRequest)
 }

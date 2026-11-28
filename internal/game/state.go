@@ -50,6 +50,8 @@ type State struct {
 	Traps            []Trap              `json:",omitempty"` // placed traps
 	ShopPoints       int                 `json:",omitempty"` // fictitious shop currency
 	ShopDay          string              `json:",omitempty"` // date (cfg.Location) the daily allowance was last paid up to; empty on old saves
+
+	PausedUntil time.Time `json:",omitzero"` // pause (options.html): the earliest exit; zero when the player is not in pause
 }
 
 // Buff is a temporary gathering bonus from a used item, active until Until.
