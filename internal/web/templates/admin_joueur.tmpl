@@ -1,0 +1,53 @@
+{{define "content"}}
+{{template "flash" .Flash}}
+<div id="admin">
+    <p><a href="/admin/">Retour à l'admin</a> · <a href="/admin/journal">Journal d'audit</a></p>
+    <fieldset>
+        <legend>Joueur {{.Login}}</legend>
+        {{if .Corrupt}}<p><i>État illisible : JSON brut ci-dessous, aucune correction possible.</i></p>
+        <pre>{{.Raw}}</pre>
+        {{else}}<table>
+            <tr><th>Niveau</th><td>{{.Level}}</td></tr>
+            <tr><th>Île</th><td>{{.Island}}</td></tr>
+            <tr><th>Case</th><td>{{.Coord}}</td></tr>
+            {{range .Vitals}}<tr><th>{{.Name}}</th><td>{{.Value}}</td></tr>
+            {{end}}<tr><th>Coma</th><td>{{if .InComa}}oui, jusqu'au {{.ComaUntil}}{{else}}non{{end}}</td></tr>
+            <tr><th>Maladie</th><td>{{if .Disease}}{{.Disease}} (<code>{{.DiseaseID}}</code>){{else}}aucune{{end}}</td></tr>
+            <tr><th>Points boutique</th><td>{{.ShopPoints}}</td></tr>
+        </table>
+        <h3>Inventaire</h3>
+        {{if .Inventory}}<table>
+            <tr><th>Id</th><th>Nom</th><th>Quantité</th></tr>
+            {{range .Inventory}}<tr><td><code>{{.ID}}</code></td><td>{{.Name}}</td><td>{{.Qty}}</td></tr>
+            {{end}}
+        </table>{{else}}<p>Inventaire vide.</p>{{end}}
+        <details><summary>État complet (JSON, lecture seule)</summary>
+        <pre>{{.JSON}}</pre>
+        </details>{{end}}
+    </fieldset>
+    {{if not .Corrupt}}<fieldset>
+        <legend>Corriger</legend>
+        <p>Seuls les champs remplis sont appliqués, après la mise à jour de l'état jusqu'à maintenant. Le niveau et les aptitudes ne se corrigent pas.</p>
+        <form action="/admin/joueur" method="post">
+            <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+            <input type="hidden" name="id" value="{{.UID}}" />
+            <p>Motif (obligatoire) : <input type="text" name="motif" minlength="3" maxlength="200" size="60" required /></p>
+            <p>Santé <input type="number" name="sante" min="0" max="100" />
+               Faim <input type="number" name="faim" min="0" max="100" />
+               Soif <input type="number" name="soif" min="0" max="100" />
+               Hygiène <input type="number" name="hygiene" min="0" max="100" />
+               Énergie <input type="number" name="energie" min="0" max="100" /></p>
+            <p>Déplacer sur <select name="ile"><option value="">(île)</option>{{range .Islands}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>
+               case <input type="text" name="case" size="4" placeholder="B-3" /> (le campement ne bouge pas)</p>
+            <p>Objet <input type="text" name="objet" placeholder="id, ex. bois" /> quantité <input type="number" name="quantite" min="0" /> (0 retire l'objet)</p>
+            <p>{{if .InComa}}<label><input type="checkbox" name="sortir_coma" value="1" /> sortir du coma</label>{{end}}
+               {{if .DiseaseID}}<label><input type="checkbox" name="guerir" value="{{.DiseaseID}}" /> guérir de {{.Disease}}</label>{{end}}</p>
+            <input type="submit" class="submit" value="Appliquer" />
+        </form>
+    </fieldset>{{end}}
+    <fieldset>
+        <legend>Journal ({{.AuditLimitPlayer}} dernières lignes)</legend>
+        {{template "bloc_admin_audit" .Audit}}
+    </fieldset>
+</div>
+{{end}}

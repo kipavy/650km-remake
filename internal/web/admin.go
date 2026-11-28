@@ -123,6 +123,7 @@ func (s *server) adminPoints(w http.ResponseWriter, r *http.Request) {
 	if !guardPost(w, r, "/admin/") {
 		return
 	}
+	adminID, _ := currentUser(r)
 	fail := func(msg string) { redirectFlash(w, r, "/admin/", flash{Error: true, Messages: []string{msg}}) }
 	f, bad := formFields(r.PostForm, "joueur", "points")
 	if bad != "" {
@@ -136,6 +137,7 @@ func (s *server) adminPoints(w http.ResponseWriter, r *http.Request) {
 	}
 	if f["joueur"] == "tous" {
 		n, err := s.st.GrantShopPointsAll(s.content, s.cfg, points, s.now())
+		s.audit(adminID, 0, store.AuditShopGrant, map[string]any{"points": points, "joueurs": n})
 		if err != nil {
 			log.Printf("admin: grant to all: %v", err)
 			fail(fmt.Sprintf("%d points donnés à %d joueurs ; certains n'ont rien reçu (voir le journal du serveur).", points, n))
@@ -171,6 +173,7 @@ func (s *server) adminPoints(w http.ResponseWriter, r *http.Request) {
 	case err != nil:
 		s.serverError(w, err)
 	default:
+		s.audit(adminID, uid, store.AuditShopGrant, map[string]any{"points": points})
 		redirectFlash(w, r, "/admin/", flash{Messages: []string{fmt.Sprintf("%d points donnés à %s.", points, login)}})
 	}
 }
@@ -185,4 +188,11 @@ func (s *server) balanceNow(uid int64, stored int) int {
 	game.Repair(st, s.content)
 	game.Advance(st, s.content, s.cfg, s.now())
 	return st.ShopPoints
+}
+
+// audit appends a line to the admin journal; a failure is logged, the action it records is already done.
+func (s *server) audit(adminID, targetID int64, kind string, detail any) {
+	if err := s.st.Audit(adminID, targetID, kind, detail); err != nil {
+		log.Printf("admin: audit %s: %v", kind, err)
+	}
 }

@@ -17,3 +17,11 @@ Branche `plan5-admin`, partie de `main` à `2ffef43` (plan 3b + socle commun). G
 - `store.RevokeInvite(code, by)` : `UPDATE … WHERE used_by IS NULL AND revoked_at IS NULL`, 0 ligne → `ErrInviteInvalid`, audit `invite.revoke` dans la même transaction.
 - `Register` : seul changement, `AND revoked_at IS NULL` dans la requête ; le message d'inscription est celui d'un code inconnu (testé : réponses identiques).
 - `store.Audit`, `store.ListAudit(target, limit)` dans `internal/store/admin_audit.go` (ajout seul : aucune fonction de mise à jour ou de suppression).
+
+### Task 2 : consultation et correction d'un joueur
+
+- `game.Correction` / `game.Apply` (`internal/game/correct.go`) : travaille sur un clone, refus `ErrRefused` en français, état intact. Une correction sans aucun changement est refusée (« Aucune correction demandée. »), ce qui évite des lignes d'audit vides. La case accepte `B3` ou `B-3`. Mettre un objet à 0 le retire aussi des emplacements d'équipement.
+- `store.CorrectPlayer(uid, adminID, motif, c, cfg, now, fn)` est dans `internal/store/admin_correct.go` (et non `admin_audit.go`) ; il prend en plus le contenu et la config, nécessaires à `Repair` et `Advance`. Il reprend la lecture/écriture de `WithPlayer` dans sa propre transaction pour y joindre l'audit : `players.go` n'est pas modifié.
+- « `LastUpdate = now` » du plan : `State` n'a pas de champ `LastUpdate` ; le test vérifie `LastHour` (horloge des jauges) et `updated_at`.
+- Pages `admin_joueur.tmpl` et `admin_journal.tmpl` (pages) ; le tableau d'audit est le fragment partagé `bloc_admin_audit.tmpl`.
+- `adminPoints` écrit `shop.grant` (hors transaction du don : une ligne d'audit ajoutée, comme prévu).

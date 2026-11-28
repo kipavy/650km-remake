@@ -13,4 +13,7 @@ func (s *server) adminRoutes() {
 	s.handle("POST /admin/invitation", admin(s.adminInvite))
 	s.handle("POST /admin/invitation/revoquer", admin(s.adminRevoke))
 	s.handle("POST /admin/points", admin(s.adminPoints))
+	s.handle("GET /admin/joueur", admin(s.adminJoueur))
+	s.handle("POST /admin/joueur", admin(s.adminJoueurPost))
+	s.handle("GET /admin/journal", admin(s.adminJournal))
 }
