@@ -62,7 +62,7 @@ func (l *liveHandler) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 
 // build makes a version and checks it answers /healthz with 200.
 func (l *liveHandler) build(cfg config.Config, c *content.Content, cfgHash string) (*liveVersion, error) {
-	h := web.New(cfg, c, l.st, l.now, append(append([]web.Option{}, l.opts...), web.WithReloader(l))...)
+	h := web.New(cfg, c, l.st, l.now, append(append([]web.Option{}, l.opts...), web.WithReloader(l), web.WithWorld(newWorldAdapter(l.st, c, cfg)))...) // the world of this version
 	rec := httptest.NewRecorder()
 	h.ServeHTTP(rec, httptest.NewRequest("GET", "/healthz", nil))
 	if rec.Code != http.StatusOK {

@@ -109,7 +109,7 @@ Branche `plan5-admin`, partie de `main` à `2ffef43` (plan 3b + socle commun). G
 
 ## Réserves
 
-1. Plan 4 non fusionné : `cmd/server/world.go` (adaptateur) et `TestWorldAdapter` restent à écrire ; `game.ReferencedIDs` et `cmd/pagediff/pages.yaml` à compléter au rebase sur les plans 3 et 4.
+1. ~~Plan 4 non fusionné~~ : réglé après l'intégration de `main` (voir plus bas). Les pages sociales du plan 3 ne sont pas encore dans `cmd/pagediff/pages.yaml`.
 2. `-race` impossible sur ce LXC (pas de cgo) : `TestReloadConcurrentRequests` tourne sans le détecteur.
 3. Relecture visuelle : script et procédure livrés, première relecture non générée (pas de navigateur utilisable).
 4. `-log` de `cmd/fidelity` prêt, mais le joueur autonome n'écrit pas encore `gain`/`energy_before`/`energy_after`.
@@ -127,3 +127,16 @@ Branche `plan5-admin`, partie de `main` à `2ffef43` (plan 3b + socle commun). G
 8. `game.MaxCorrectQty = 9999`.
 9. `store.GrantShopPointsAudited` : don et ligne `shop.grant` dans la même transaction (helper `withPlayerAudited`, partagé avec `CorrectPlayer`) ; le don à tous garde une ligne d'audit globale.
 10. `ContentHash` ne garde que le hash courant et le précédent ; `signal.Notify(SIGHUP)` en tête de `run` ; `/healthz` garde la révision.
+
+## Intégration de `main` (0b8f7b8) et monde vivant
+
+- Deux fusions : `28b17e8` (main en `00a06f0` : 3 social, 4a, 4c ; conflits réglés), puis `957c1cb` (main en `0b8f7b8` : 4b, sans conflit).
+  - `internal/config/load.go` : les champs du monde (`World`, `Events`, `Haka`, `Ruins`, `Tickets`, `Nowel`, `Ancients`) et `Ops rawOps`, avec `applyWorld` et `applyOps`.
+  - `cmd/fidelity/main.go` : version générée depuis les marqueurs `guess` gardée ; `energy.tick` (désormais `retro`) n'est plus attendu par `TestConfigGuessKeysParsed`, et le test vérifie qu'il n'est plus listé.
+  - `docs/fidelity.md` et `docs/pagediff.md` régénérés.
+  - Collision de nom en test : le `flashText` de `social_helpers_test.go` (plan 3) ; le mien devient `adminFlashText`.
+- `cmd/server/world.go` : `worldAdapter` implémente `web.World` sur le moteur de `main`. Les commandes écrivent des overrides (`store.PutWorldOverride`), et `game.WorldAt` les lit par `cfg.World.OverridesAt` (branché sur `store.WorldOverrides`). Un adaptateur par version du handler : `liveHandler.build` passe `web.WithWorld(newWorldAdapter(st, c, cfg))`.
+  - Durées choisies pour l'admin (guess) : événement de week-end 72 h (vendredi 12:00 → lundi 12:00), micro-événement `events.micro_max_minutes`, ruines 24 h ; `OpenRuins` refuse si elles sont déjà ouvertes.
+  - `Events()` : actif d'après `WorldAt` ; « prochaine date » = le plus proche override programmé par l'admin (le calendrier tiré au hasard n'est pas projeté dans le futur).
+  - `TestWorldAdapter` (déclenchement, programmation, ruines, sur `data/`) et `TestLiveHandlerHasWorld`.
+- `game.ReferencedIDs` complété : `Ruin` (île et case du plan de ruine), `Quests` (quête et étape courante), `Devotion` et `Offering` (Anciens, ressources demandées), `NowelFrom` (île) ; `PausedUntil` ne porte pas d'id. `TestCheckStatesFullState` vérifie `CheckStates` sur un état complet construit sur `data/`, et que chaque sorte d'id retirée est signalée.

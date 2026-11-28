@@ -2,6 +2,7 @@ package game
 
 import (
 	"slices"
+	"strings"
 
 	"km650/internal/content"
 )
@@ -13,6 +14,10 @@ const (
 	RefAptitude = "aptitude"
 	RefDisease  = "maladie"
 	RefAnimal   = "animal"
+	RefRuinCell = "case de ruine" // "<island> <cell>" of a ruin plan (4b)
+	RefQuest    = "quête"         // quest id (4b)
+	RefStep     = "étape"         // "<quest>/<step>" (4b)
+	RefAncient  = "Ancien"        // Ancient id (4c)
 )
 
 // Ref is a content id a stored state refers to.
@@ -57,6 +62,29 @@ func ReferencedIDs(s *State) []Ref {
 	for id := range s.Kills {
 		add(RefAnimal, id)
 	}
+	// the living world (plan 4); PausedUntil (plan 3) holds no id
+	if s.Ruin != nil {
+		add(RefIsland, s.Ruin.Island)
+		add(RefRuinCell, s.Ruin.Island+" "+s.Ruin.Cell)
+	}
+	for id, q := range s.Quests {
+		add(RefQuest, id)
+		if q.Step != "" {
+			add(RefStep, id+"/"+q.Step)
+		}
+	}
+	for id := range s.Devotion {
+		add(RefAncient, id)
+	}
+	if s.Offering != nil {
+		add(RefAncient, s.Offering.Ancient)
+		for id := range s.Offering.Needs {
+			add(RefObject, id)
+		}
+	}
+	if s.NowelFrom != nil {
+		add(RefIsland, s.NowelFrom.Island)
+	}
 	out := make([]Ref, 0, len(seen))
 	for r := range seen {
 		out = append(out, r)
@@ -96,6 +124,20 @@ func RefExists(c *content.Content, r Ref) bool {
 		_, ok = c.Diseases[r.ID]
 	case RefAnimal:
 		_, ok = c.Animals[r.ID]
+	case RefRuinCell:
+		island, cell, _ := strings.Cut(r.ID, " ")
+		if p, found := c.Ruins.Plans[island]; found {
+			_, ok = p.Cell(cell)
+		}
+	case RefQuest:
+		_, ok = c.Quests.ByID[r.ID]
+	case RefStep:
+		quest, step, _ := strings.Cut(r.ID, "/")
+		if q, found := c.Quests.ByID[quest]; found {
+			ok = slices.ContainsFunc(q.Steps, func(st content.QuestStep) bool { return st.ID == step })
+		}
+	case RefAncient:
+		_, ok = c.Ancients.Ancient(r.ID)
 	}
 	return ok
 }
