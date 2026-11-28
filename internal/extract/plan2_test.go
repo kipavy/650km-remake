@@ -385,3 +385,39 @@ func TestSubcategories(t *testing.T) {
 		}
 	}
 }
+
+// TestDataRetroIDs: every usable item has an id from the explicit table (none is numbered automatically), the table holds
+// no other item, the ids are unique, and the guesses are >= 3000.
+func TestDataRetroIDs(t *testing.T) {
+	b, _, err := Extract(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	usable := map[string]bool{}
+	seen := map[int]string{}
+	for _, i := range b.Items {
+		if i.Use == nil {
+			continue
+		}
+		usable[i.ID] = true
+		r, ok := itemRetroIDs[i.ID]
+		if !ok || i.RetroID != r.ID || i.RetroIDSource != r.Source {
+			t.Errorf("%s: retro id %d %q, table %v", i.ID, i.RetroID, i.RetroIDSource, r)
+		}
+		if r.Source == "guess" && r.ID < 3000 || r.Source != "guess" && r.Source != "retro" {
+			t.Errorf("%s: %v", i.ID, r)
+		}
+		if prev := seen[r.ID]; prev != "" {
+			t.Errorf("id %d used by %s and %s", r.ID, prev, i.ID)
+		}
+		seen[r.ID] = i.ID
+	}
+	for id := range itemRetroIDs {
+		if !usable[id] {
+			t.Errorf("itemRetroIDs has %s, which is not a usable item", id)
+		}
+	}
+	if len(usable) != len(itemRetroIDs) {
+		t.Errorf("%d usable items, %d ids", len(usable), len(itemRetroIDs))
+	}
+}

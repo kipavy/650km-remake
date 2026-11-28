@@ -4,6 +4,9 @@
   guess : le lien « équiper » est un bouton POST (le rétro n'a pas de page équipement avec objets sous les yeux), mis en forme
   comme le lien « utiliser » (flottant à droite, sans bordure) ; les lignes ne s'agrandissent pas, comme dans le rétro.
 */}}
+{{/* #message est toujours là, vide, dans les captures artefacts, bidouilles, outils et equipement */}}
+{{define "inv_message"}}{{if .Flash}}{{template "flash" .Flash}}{{else}}<div id="message">
+</div>{{end}}{{end}}
 {{define "inv_menu"}}{{if .Menu}}<div id="menu-fabrication">
     -{{range $i, $m := .Menu}}{{if $i}}
     |{{end}} <a href="{{$.Path}}?id={{$m.ID}}">{{$m.Label}}</a> {{end}}

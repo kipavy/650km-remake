@@ -10,6 +10,7 @@ import (
 	"strconv"
 	"strings"
 	"testing"
+	"time"
 
 	"km650/internal/content"
 	"km650/internal/game"
@@ -42,16 +43,16 @@ func captureMenu(t *testing.T, dir, file string) (ids []int, labels []string) {
 	return ids, labels
 }
 
+// latin9 are the code points of ISO-8859-15 that differ from ISO-8859-1.
+var latin9 = map[byte]rune{0xA4: '€', 0xA6: 'Š', 0xA8: 'š', 0xB4: 'Ž', 0xB8: 'ž', 0xBC: 'Œ', 0xBD: 'œ', 0xBE: 'Ÿ'}
+
 func decodeLatin9(s string) string {
 	var b strings.Builder
 	for _, c := range []byte(s) {
-		switch {
-		case c < 0x80:
-			b.WriteByte(c)
-		case c == 0xA4:
-			b.WriteString("€")
-		default:
-			b.WriteRune(rune(c)) // ISO-8859-15 = ISO-8859-1 but for 8 code points, none of which is a letter we use
+		if r, ok := latin9[c]; ok {
+			b.WriteRune(r)
+		} else {
+			b.WriteRune(rune(c))
 		}
 	}
 	return b.String()
@@ -334,5 +335,85 @@ func TestInventoryPagesNoForbiddenContent(t *testing.T) {
 				t.Errorf("%s contains %q", target, m)
 			}
 		}
+	}
+}
+
+// TestInventoryCoversContent: every object and resource of the real data has a page, and a section when the page has a sub-menu.
+func TestInventoryCoversContent(t *testing.T) {
+	e := newEnvData(t, "../../assets", "../../data")
+	s := e.h.(*server)
+	for id, it := range s.content.Items {
+		if def, sub := s.invPageOf(id); def == nil || (len(def.Subs) > 0 && sub == nil) {
+			t.Errorf("item %s (%s/%s) has no page or section", id, it.Category, it.Subcategory)
+		}
+	}
+	for id := range s.content.Resources {
+		if def, sub := s.invPageOf(id); def == nil || sub == nil {
+			t.Errorf("resource %s has no page or section", id)
+		}
+	}
+}
+
+// TestEquipFromEveryPage: an item with slot « outil » (canne à pêche, collet tranchant: objectives of levels.yaml) is
+// equipped from the page that lists it, whichever it is, through a form whose target and token are filled.
+func TestEquipFromEveryPage(t *testing.T) {
+	e := newEnvData(t, "../../assets", "../../data")
+	c := e.player(t)
+	s := e.h.(*server)
+	formRe := regexp.MustCompile(`<form action="([^"]*)" method="post"[^>]*><input type="hidden" name="_csrf" value="([^"]*)" /><button type="submit" name="equip" value="(\w+)"`)
+	for _, item := range []string{"canne_a_peche", "collet_tranchant"} {
+		def, sub := s.invPageOf(item)
+		if def == nil {
+			t.Fatalf("%s has no page", item)
+		}
+		page := def.Path
+		if sub != nil {
+			page += "?id=" + itoa(sub.ID)
+		}
+		e.setState(t, func(st *game.State) { st.Inventory[item] = 1; st.Equipped = nil })
+		var action, token string
+		for _, m := range formRe.FindAllStringSubmatch(e.get(t, c, page), -1) {
+			if m[3] == item {
+				action, token = html.UnescapeString(m[1]), m[2]
+			}
+		}
+		if action == "" || token == "" {
+			t.Fatalf("%s: no équiper form with target and token on %s", item, page)
+		}
+		rec := e.do(t, "POST", action, url.Values{"_csrf": {token}, "equip": {item}}, c)
+		if rec.Code != http.StatusSeeOther || rec.Header().Get("Location") != page {
+			t.Errorf("%s: POST %s -> %d %q, want 303 %q", item, action, rec.Code, rec.Header().Get("Location"), page)
+		}
+		if got := e.state(t).Equipped[s.content.Items[item].Slot]; got != item {
+			t.Errorf("%s not equipped (%q)", item, got)
+		}
+	}
+	// a forged page name goes to the default return page
+	if rec := e.do(t, "POST", "/jeu/equipement.html?p=%22evil&id=1", url.Values{"_csrf": {e.csrf(t, c)}, "equip": {"canne_a_peche"}}, c); rec.Header().Get("Location") != "/jeu/equipement.html" {
+		t.Errorf("forged p: Location %q", rec.Header().Get("Location"))
+	}
+}
+
+// TestUtiliserInComa: in a coma the tea is refused and nothing changes; the pet de lapin leaves the coma.
+func TestUtiliserInComa(t *testing.T) {
+	e := newEnvData(t, "../../assets", "../../data")
+	c := e.player(t)
+	ct := e.h.(*server).content
+	e.setState(t, func(s *game.State) { s.Inventory["pet_de_lapin"], s.Inventory["sachet_de_the"] = 1, 2 })
+	e.inComa(t, time.Hour)
+	before := e.state(t)
+	rec := e.ajaxGet(t, c, "/jeu/utiliser.html?id="+itoa(ct.Items["sachet_de_the"].RetroID), sameOrigin)
+	if fl, _ := decodeFlash(flashCookie(rec).Value); !fl.Error {
+		t.Errorf("tea in a coma accepted: %+v", fl)
+	}
+	if after := e.state(t); after.Inventory["sachet_de_the"] != 2 || !after.InComa || after.Vitals[content.Energie] != before.Vitals[content.Energie] {
+		t.Errorf("tea in a coma changed the state: %v coma %v", after.Inventory, after.InComa)
+	}
+	rec = e.ajaxGet(t, c, "/jeu/utiliser.html?id="+itoa(ct.Items["pet_de_lapin"].RetroID), sameOrigin)
+	if fl, _ := decodeFlash(flashCookie(rec).Value); fl.Error {
+		t.Errorf("pet de lapin refused: %+v", fl)
+	}
+	if after := e.state(t); after.InComa || after.Inventory["pet_de_lapin"] != 0 {
+		t.Errorf("pet de lapin: coma %v, %d left", after.InComa, after.Inventory["pet_de_lapin"])
 	}
 }

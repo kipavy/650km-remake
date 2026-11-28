@@ -338,10 +338,10 @@ func (s *server) inventairePage(def *invPageDef) http.HandlerFunc {
 				Stock: fmt.Sprintf("%d en stock", st.AP), Desc: []string{"Points d'aventure gagnés à la chasse."}})
 		}
 		sideBySide(d.Elements)
+		for i := range d.Elements {
+			d.Elements[i].EquipAction, d.Elements[i].CSRF = equipTarget(def, d.SubID), d.CSRF
+		}
 		if def.Tmpl == "equipement" {
-			for i := range d.Elements {
-				d.Elements[i].EquipAction, d.Elements[i].CSRF = def.Path+"?id="+strconv.Itoa(d.SubID), d.CSRF
-			}
 			d.Attack, d.Defense = game.Attack(&st, s.content), game.Defense(&st, s.content)
 			d.Slots = map[string]*slotView{}
 			for slot, id := range st.Equipped {
@@ -408,6 +408,25 @@ func (s *server) utiliser(w http.ResponseWriter, r *http.Request) {
 	}
 }
 
+// equipTarget is the action of an « équiper » form shown on page def, section sub: the POST handler is always
+// equipement.html, p names the page to go back to (equipPost only accepts the pages and sections of invPages).
+func equipTarget(def *invPageDef, sub int) string {
+	if sub == 0 {
+		return "/jeu/equipement.html?p=" + def.Tmpl
+	}
+	return "/jeu/equipement.html?p=" + def.Tmpl + "&id=" + strconv.Itoa(sub)
+}
+
+// equipBack is the fixed page to go back to after equipping from page p, section id.
+func equipBack(def *invPageDef, id string) string {
+	for _, sub := range def.Subs {
+		if strconv.Itoa(sub.ID) == id {
+			return def.Path + "?id=" + id
+		}
+	}
+	return def.Path
+}
+
 // equipPost is POST /jeu/equipement.html[?id=]: it equips the item, replacing the one worn in its slot, and goes back to
 // the section it came from (only the ids of invPages, each a fixed redirect target).
 func (s *server) equipPost() http.HandlerFunc {
@@ -423,15 +442,25 @@ func (s *server) equipPost() http.HandlerFunc {
 			return game.Result{Messages: []string{"Vous équipez : " + s.name(f["equip"]) + "."}}, nil
 		}, ""
 	}
-	const page = "/jeu/equipement.html"
-	byID := map[string]http.HandlerFunc{"": s.postHandler(page, parse)}
-	for _, sub := range invPageByPath(page).Subs {
-		byID[strconv.Itoa(sub.ID)] = s.postHandler(page+"?id="+strconv.Itoa(sub.ID), parse)
+	handlers := map[string]http.HandlerFunc{}
+	for _, def := range invPages {
+		ids := []string{""}
+		for _, sub := range def.Subs {
+			ids = append(ids, strconv.Itoa(sub.ID))
+		}
+		for _, id := range ids {
+			handlers[def.Tmpl+":"+id] = s.postHandler(equipBack(def, id), parse)
+		}
 	}
 	return func(w http.ResponseWriter, r *http.Request) {
-		h, ok := byID[r.URL.Query().Get("id")]
+		q := r.URL.Query()
+		p := q.Get("p")
+		if p == "" {
+			p = "equipement"
+		}
+		h, ok := handlers[p+":"+q.Get("id")]
 		if !ok {
-			h = byID[""]
+			h = handlers["equipement:"]
 		}
 		h(w, r)
 	}

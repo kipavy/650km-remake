@@ -59,11 +59,77 @@ func subcategoryOf(it content.Item, page string) string {
 	return ""
 }
 
-// itemRetroIDs are the object ids read in the captures (utiliser.html?id=…, artefacts.html: 13 and 18); the other usable
-// items are numbered from guessItemRetroIDMin in id order (guess, they change when an item is added).
-var itemRetroIDs = map[string]int{"sachet_de_the": 13, "tube_d_aspirine": 18}
-
-const guessItemRetroIDMin = 3000
+// itemRetroIDs gives each usable item its object id (utiliser.html?id=). As for the actions there is no automatic
+// numbering: a usable item missing from the table fails the extraction, so that its id is chosen (and written here) on
+// purpose. 13 and 18 are read in the captures (artefacts.html); the others are guesses >= 3000, frozen.
+var itemRetroIDs = map[string]struct {
+	ID     int
+	Source string
+}{
+	"anti_abces_leger":                      {3000, "guess"},
+	"anti_angine_leger":                     {3001, "guess"},
+	"anti_asthme_leger":                     {3002, "guess"},
+	"anti_bronchite_leger":                  {3003, "guess"},
+	"anti_diarrhee_fort":                    {3004, "guess"},
+	"anti_diarrhee_leger":                   {3005, "guess"},
+	"anti_diarrhee_moyen":                   {3006, "guess"},
+	"anti_fievre_fort":                      {3007, "guess"},
+	"anti_fievre_leger":                     {3008, "guess"},
+	"anti_fievre_moyen":                     {3009, "guess"},
+	"anti_rhume_fort":                       {3010, "guess"},
+	"anti_rhume_leger":                      {3011, "guess"},
+	"anti_rhume_moyen":                      {3012, "guess"},
+	"balai_a_pelouse":                       {3013, "guess"},
+	"balai_brosse":                          {3014, "guess"},
+	"baril_de_vin":                          {3015, "guess"},
+	"barre_de_cereales":                     {3016, "guess"},
+	"baton_d_explosif_leger":                {3017, "guess"},
+	"baume_de_soins_leger":                  {3018, "guess"},
+	"baume_de_soins_moyen":                  {3019, "guess"},
+	"bouteille_de_the_glace":                {3020, "guess"},
+	"cafe_chaud":                            {3021, "guess"},
+	"casse_noisette":                        {3022, "guess"},
+	"ciseaux_a_tole":                        {3023, "guess"},
+	"ciseaux_de_couturier_plaques_or":       {3024, "guess"},
+	"couteau_belge":                         {3025, "guess"},
+	"detecteur_de_minerai_a_spectre_faible": {3026, "guess"},
+	"escabeau":                              {3027, "guess"},
+	"fiole_d_anti_poison_leger":             {3028, "guess"},
+	"godet_de_fortune":                      {3029, "guess"},
+	"graines_de_guarana":                    {3030, "guess"},
+	"gros_aimant_rudimentaire":              {3031, "guess"},
+	"haka_burger":                           {3032, "guess"},
+	"haka_frites":                           {3033, "guess"},
+	"haka_soda":                             {3034, "guess"},
+	"huile_de_soins_forte":                  {3035, "guess"},
+	"lapin_de_paques":                       {3036, "guess"},
+	"lingette_parfumee":                     {3037, "guess"},
+	"lunettes_de_vision_prismatique":        {3038, "guess"},
+	"machette_a_bois":                       {3039, "guess"},
+	"machette_epaisse":                      {3040, "guess"},
+	"maillet_en_fonte":                      {3041, "guess"},
+	"marteau":                               {3042, "guess"},
+	"marteau_pointe":                        {3043, "guess"},
+	"masse":                                 {3044, "guess"},
+	"monocle_de_bijoutier":                  {3045, "guess"},
+	"oeuf_de_paques":                        {3046, "guess"},
+	"panier_en_osier":                       {3047, "guess"},
+	"pansement":                             {3048, "guess"},
+	"pet_de_lapin":                          {3049, "guess"},
+	"petit_moulin_a_eau_rudimentaire":       {3050, "guess"},
+	"petite_scie_a_bois":                    {3051, "guess"},
+	"pomme_bleue":                           {3052, "guess"},
+	"poste_a_soudure":                       {3053, "guess"},
+	"rasoir_jetable":                        {3054, "guess"},
+	"rateau_de_plage":                       {3055, "guess"},
+	"sachet_de_riz":                         {3056, "guess"},
+	"sachet_de_the":                         {13, "retro"},
+	"scalpel":                               {3057, "guess"},
+	"scie_a_metaux":                         {3058, "guess"},
+	"sirop":                                 {3059, "guess"},
+	"tube_d_aspirine":                       {18, "retro"},
+	"vaccin":                                {3060, "guess"},
+}
 
 // artefact pages only contribute items that have a modelled use.
 const artefact = "artefact"
@@ -255,16 +321,14 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 	}
 
 	outItems := make([]content.Item, 0, len(items))
-	next := guessItemRetroIDMin
 	for _, id := range sortedKeys(items) {
 		it := items[id]
 		if it.Use != nil {
-			if rid, ok := itemRetroIDs[id]; ok {
-				it.RetroID, it.RetroIDSource = rid, "retro"
-			} else {
-				it.RetroID, it.RetroIDSource = next, "guess"
-				next++
+			r, ok := itemRetroIDs[id]
+			if !ok {
+				return nil, nil, fmt.Errorf("extract: usable item %q has no retro id: add it to itemRetroIDs in internal/extract/recipes.go (read in a capture, or a guess >= 3000 not used yet)", id)
 			}
+			it.RetroID, it.RetroIDSource = r.ID, r.Source
 		}
 		outItems = append(outItems, it)
 	}
