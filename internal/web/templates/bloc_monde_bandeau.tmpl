@@ -1,1 +1,6 @@
-{{/* Plan 4a : bandeau des événements actifs, au-dessus de la bannière (layout_jeu.tmpl, toutes les pages de jeu). Vide tant que 4a n'est pas fusionné. */}}{{define "bloc_monde_bandeau"}}{{end}}
+{{/* Plan 4a : bandeau des événements actifs, au-dessus de la bannière (layout_jeu.tmpl, toutes les pages de jeu).
+     guess : aucune capture ne montre de bandeau ; couleurs de #message-information (style.css), sans réutiliser ses ids. */}}{{define "bloc_monde_bandeau"}}{{with .Monde.A.Events}}
+            <div id="evenement" style="text-align:center;width:700px;border:solid 1px #557707;background-color:#e7f0d1;padding:0.5em 0;font-size:10pt;margin:8px 0">
+                {{range .}}<p class="evenement"><b style="color:#5c8204">{{.Name}}</b>{{with .Text}}<br />{{.}}{{end}}</p>
+                {{end}}
+            </div>{{end}}{{end}}

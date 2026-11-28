@@ -105,7 +105,16 @@ world:                     # living world (plan 4); the admin overrides live in 
   seed: 650                # guess: seed of every draw of the world (Haka stock, ruin rooms, events)
 
 # --- plan 4a: daily events (events:) and Pirogue de Haka (haka:) ---
-# (reserved for plan 4a)
+events:                    # mini-événements (Friday 12:00 to Monday 12:00, wiki) and micro-événements; calendar guessed
+  weekend_chance: 0.5      # guess: chance that a week-end has a mini-événement
+  micro_per_day: 2         # guess: 0 to this many micro-événements a day
+  micro_from: 8            # guess: they start between micro_from:00 and micro_until:00 (Paris)
+  micro_until: 23
+  micro_min_minutes: 15    # wiki: they lasted from 15 min to about 2 h
+  micro_max_minutes: 120
+haka:                      # Pirogue de Haka
+  offers_per_week: 12      # guess: common offers drawn each Monday at 4:00 (Paris), the same on every island
+  energy: 0                # guess: energy cost of a trade
 
 # --- plan 4b: ruins (ruins:) ---
 # (reserved for plan 4b)

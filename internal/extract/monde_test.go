@@ -1,6 +1,7 @@
 package extract
 
 import (
+	"strings"
 	"testing"
 
 	"km650/internal/content"
@@ -68,13 +69,16 @@ func TestQuestItemsExtracted(t *testing.T) {
 	}
 }
 
-// The world steps of the sub-plans write their own files; until they do, the bundle has none.
+// The world steps of the sub-plans write only the files they own (plan 4, distribution table).
 func TestWorldStepsEmpty(t *testing.T) {
 	b, _, err := Extract(wikiDir)
 	if err != nil {
 		t.Fatal(err)
 	}
-	if len(b.Files) != 0 {
-		t.Errorf("files %v", b.Files)
+	owned := map[string]bool{"events.yaml": true, "haka.yaml": true, "tickets.yaml": true, "nowel.yaml": true, "ancients.yaml": true}
+	for name := range b.Files {
+		if !owned[name] && !strings.HasPrefix(name, "ruins/") && !strings.HasPrefix(name, "quests/") {
+			t.Errorf("file %s is owned by no sub-plan", name)
+		}
 	}
 }

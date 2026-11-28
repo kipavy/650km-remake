@@ -352,8 +352,14 @@
 - sabre_pirate décrit aussi dans Vêtements ; fiche de Armes gardée
 - tube_en_acier : livres divergents (Coût de fabrication livre_de_metallurgie_4, fiche objet livre_de_metallurgie_2, Livres.wiki livre_de_metallurgie_2) ; livre_de_metallurgie_2 retenu (majorité)
 
+## Pirogue de Haka
+
+- 24 offres communes et 3 offres de quête ; retro_id d'action 2000 à 2026 (guess)
+- non repris : offres en boîtes d'asticots (Haka menu, Haka burger, haka soda, haka frites) et cageot de citrouilles (« N'est plus disponible »)
+
 ## Valeurs devinées
 
+- Pirogue de Haka : 12 offres tirées chaque lundi à 4:00 (haka.offers_per_week), troc à 0 % d'énergie (haka.energy)
 - abces : gravité 1 (guess, recherche §4)
 - angine : gravité 2 (guess, recherche §4)
 - asthme : gravité 3 (guess, recherche §4)
@@ -386,6 +392,7 @@
 - se_deplacer : 2 % d'énergie hors jungle (guess)
 - se_laver : gain hygiene 5 à 20 (guess), absent du wiki
 - se_laver : risque de maladie de base 0.05 (guess, recherche §4)
+- événements : calendrier (week-end tiré avec events.weekend_chance, 0 à events.micro_per_day micro-événements par jour), 15 mini-événements et 18 micro-événements au catalogue
 
 ## Valeurs observées (retro)
 
@@ -410,6 +417,33 @@
 ## Vêtements
 
 - colonne de pantalon intitulée "Veste en cuir" sur Vêtements.wiki (peau d'ours blanc) ; renommée Pantalon en peau d'ours blanc
+
+## Événements
+
+- 2007 se termine... VIVE 2008 ! : effet non modélisé : armure de conquistador avalée par un animal marin (animal non précisé)
+- 2007 se termine... VIVE 2008 ! : effet non modélisé : baisse définitive de coûts de fabrication
+- 2007 se termine... VIVE 2008 ! : effet non modélisé : épée de cérémonie trouvable comme artefact (fouille non modélisée)
+- A la recherche du fruit autorisé : non repris (objets trouvables par la fouille (non modélisée))
+- Alors? bonne prise? : effet non modélisé : viande x10 au relevé des pièges (les pièges ne passent pas par le ramassage)
+- Challenge communautaire : non repris (récompenses communautaires hors jeu)
+- Challenges communautaire : non repris (récompenses communautaires hors jeu)
+- Intolérable vie de poisson : effet non modélisé : pêche x2 (« Pêcher » n'est pas un ramassage dans le remake)
+- J'ai vu le père K complètement rond derrière : non repris (bouteille d'alcool non modélisée)
+- L'AVENTURE C'EST ENCORE L'AVENTURE ! : non repris (points d'aventure sur tous les animaux (pas un butin d'objet))
+- L'or est présent sur l'île... : non repris (hygiène des bains (pas un ramassage))
+- La marée est drôlement haute... : non repris (plafond de coquillages, pas un multiplicateur)
+- La pêche miraculeuse ! : non repris (filets de pêche x10 (les pièges ne passent pas par le ramassage))
+- Ouverture annuelle de l'île de Nowel : non repris (Nowel (plan 4c))
+- Ouverture des ruines sur 650km! : non repris (ruines (plan 4b))
+- Rahan : effet non modélisé : construction des douches à moitié prix (coûts de fabrication non modulés)
+- Tous à la plage : effet non modélisé : limité aux plages (appliqué partout)
+- Tous à la plage : effet non modélisé : pêche x2 (« Pêcher » n'est pas un ramassage dans le remake)
+- Un service pas comme les autres ! : non repris (pêche x3 (« Pêcher » n'est pas un ramassage dans le remake))
+- Un week-end qui s'annonce important ! : non repris (offre de la Pirogue de Haka (sac de plantes, déjà au catalogue))
+- Week-end bidouille : effet non modélisé : fers d'outils trouvables avec « Chercher des objets civilisés » (fouille non modélisée)
+- Week-end criage : non repris (appel à l'aide et fusées de détresse (non modélisés))
+- Week-end de folie : non repris (chances de trouver certains objets (fouille non modélisée))
+- Week-end pour les petits niveaux : non repris (coûts de fabrication réduits (non modulés))
 
 ## Îles
 
