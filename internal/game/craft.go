@@ -2,6 +2,7 @@ package game
 
 import (
 	"fmt"
+	"sort"
 	"strings"
 	"time"
 
@@ -50,14 +51,7 @@ func craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 	if n > MaxCraft {
 		return refuse("Quantité trop grande.")
 	}
-	var rec content.Recipe
-	found := false
-	for _, r := range c.Recipes {
-		if r.Item == item {
-			rec, found = r, true
-			break
-		}
-	}
+	rec, found := recipeOf(c, item)
 	if !found {
 		return refuse("Cette fabrication n'existe pas.")
 	}
@@ -70,21 +64,89 @@ func craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 	if cfg.CraftEnergy > 0 && n > s.Vitals[content.Energie]/cfg.CraftEnergy {
 		return refuse("Vous n'avez pas assez d'énergie.")
 	}
-	for id, q := range rec.Needs {
-		if q > 0 && n > s.Inventory[id]/q {
+	if s.Inventory == nil {
+		s.Inventory = map[string]int{}
+	}
+	built := map[string]int{}
+	if err := makeUnits(s, c, item, n*max(rec.Count, 1), 0, built); err != nil {
+		return err
+	}
+	// the energy is for the units asked for; the intermediates built on the way cost none (guess: the retro does not say)
+	s.Vitals[content.Energie] -= n * cfg.CraftEnergy
+	count := max(rec.Count, 1)
+	res.Found = map[string]int{item: n * count}
+	ids := make([]string, 0, len(built))
+	for id := range built {
+		if id != item {
+			ids = append(ids, id)
+		}
+	}
+	sort.Strings(ids)
+	for _, id := range ids {
+		res.Messages = append(res.Messages, fmt.Sprintf("Vous fabriquez %d x %s (intermédiaire).", built[id], Name(c, id)))
+	}
+	res.Messages = append(res.Messages, fmt.Sprintf("Vous fabriquez %d x %s.", n*count, Name(c, item)))
+	return nil
+}
+
+func recipeOf(c *content.Content, item string) (content.Recipe, bool) {
+	for _, r := range c.Recipes {
+		if r.Item == item {
+			return r, true
+		}
+	}
+	return content.Recipe{}, false
+}
+
+// maxIntermediateDepth bounds the chain of intermediates built automatically (a recipe cycle in the data would loop).
+const maxIntermediateDepth = 8
+
+// makeUnits crafts at least units of item into s.Inventory: it rounds up to whole batches, takes each ingredient from
+// the stock and builds first what is missing of an ingredient that has a recipe of its own (the retro does it
+// automatically, fabrication.html confirmation()). An ingredient already in stock is debited once, whatever the number
+// of recipes that need it; built counts the units made per intermediate. It changes s even when it fails: callers work
+// on a clone.
+func makeUnits(s *State, c *content.Content, item string, units, depth int, built map[string]int) error {
+	rec, _ := recipeOf(c, item)
+	batches := (units + max(rec.Count, 1) - 1) / max(rec.Count, 1)
+	ids := make([]string, 0, len(rec.Needs))
+	for id := range rec.Needs {
+		ids = append(ids, id)
+	}
+	sort.Strings(ids) // a fixed order, so that two ingredients drawing on the same resource always give the same outcome
+	for _, id := range ids {
+		need := rec.Needs[id] * batches
+		if short := need - s.Inventory[id]; short > 0 {
+			sub, ok := recipeOf(c, id)
+			if !ok || c.Items[id].Category == "camp" || depth >= maxIntermediateDepth {
+				return refuse("Il vous manque des ingrédients.")
+			}
+			if !owns(s, sub.Book) {
+				return refuse("Il vous manque le livre nécessaire.")
+			}
+			if err := makeUnits(s, c, id, short, depth+1, built); err != nil {
+				return err
+			}
+			if s.Inventory[id] < need {
+				return refuse("Il vous manque des ingrédients.")
+			}
+		}
+	}
+	for _, id := range ids { // what an intermediate used up may be needed here too
+		if s.Inventory[id] < rec.Needs[id]*batches {
 			return refuse("Il vous manque des ingrédients.")
 		}
 	}
-	for id, q := range rec.Needs {
-		if s.Inventory[id] -= q * n; s.Inventory[id] <= 0 {
+	for _, id := range ids {
+		if s.Inventory[id] -= rec.Needs[id] * batches; s.Inventory[id] <= 0 {
 			delete(s.Inventory, id)
 		}
 	}
-	s.Vitals[content.Energie] -= n * cfg.CraftEnergy
-	count := max(rec.Count, 1)
-	s.Inventory[item] += n * count
-	res.Found = map[string]int{item: n * count}
-	res.Messages = append(res.Messages, fmt.Sprintf("Vous fabriquez %d x %s.", n*count, Name(c, item)))
+	made := batches * max(rec.Count, 1)
+	s.Inventory[item] += made
+	if depth > 0 {
+		built[item] += made
+	}
 	return nil
 }
 

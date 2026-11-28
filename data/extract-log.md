@@ -369,6 +369,12 @@
 
 ## Valeurs observées (retro)
 
+- aptitude appel_a_l_aide : nom « Appel à l'aide » et description lus sur aptitudes.html
+- aptitude bivouac : nom « Bivouaque » et description lus sur aptitudes.html
+- aptitude chasse : nom « Chasse » et description lus sur aptitudes.html
+- aptitude maitrise_de_la_nature : nom « Maîtrise de la nature » et description lus sur aptitudes.html
+- aptitude peche : nom « Pêche » et description lus sur aptitudes.html
+- aptitude recherche : nom « Recherche » et description lus sur aptitudes.html
 - ceuillir_des_fruits : quantité 1 à 10
 - chercher_des_survivants : message observé, gains devinés (guess, aucun pour l'instant)
 - installer_son_campement : 5 % d'énergie (le wiki disait 0)

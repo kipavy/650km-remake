@@ -178,11 +178,15 @@ type Disease struct {
 }
 
 type Recipe struct {
-	Item   string         `yaml:"item"`
-	Book   string         `yaml:"book"`
-	Needs  map[string]int `yaml:"needs"`
-	Count  int            `yaml:"count"`
-	Source string         `yaml:"source"`
+	Item  string         `yaml:"item"`
+	Book  string         `yaml:"book"`
+	Needs map[string]int `yaml:"needs"`
+	Count int            `yaml:"count"`
+	// RetroID is the hidden fabricable= of fabriquer_objet.html (284 for the treasure map, read in the capture);
+	// RetroIDSource is "retro" for it and "guess" for the ids >= 5000 we gave.
+	RetroID       int    `yaml:"retro_id"`
+	RetroIDSource string `yaml:"retro_id_source"`
+	Source        string `yaml:"source"`
 }
 
 type Objective struct {
@@ -201,6 +205,8 @@ type Aptitude struct {
 	ID   string `yaml:"id"`
 	Name string `yaml:"name"`
 	Max  int    `yaml:"max"`
+	// Description is the line under the name on aptitudes.html (the retro's, « Chaque point de cette compétence … »).
+	Description string `yaml:"description,omitempty"`
 	// Requires maps every prerequisite aptitude to the points needed in it.
 	Requires map[string]int `yaml:"requires,omitempty"`
 	Source   string         `yaml:"source"`

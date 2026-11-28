@@ -230,6 +230,21 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 		recipes[id] = rec
 	}
 
+	qItems, qRecipes, err := questItems(dir, log)
+	if err != nil {
+		return nil, nil, err
+	}
+	for _, it := range qItems {
+		if _, dup := items[it.ID]; dup {
+			log.Add(topicItems, "%s (objet de quête) existe déjà ; fiche de %s gardée", it.ID, items[it.ID].Source)
+			continue
+		}
+		items[it.ID] = it
+	}
+	for _, rec := range qRecipes {
+		recipes[rec.Item] = rec // no book: the quest recipes are free (fabrication.html?id=16 lists the map without any book)
+	}
+
 	acts, err := actions(dir, nil)
 	if err != nil {
 		return nil, nil, err
@@ -269,8 +284,16 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 		outItems = append(outItems, it)
 	}
 	outRecipes := make([]content.Recipe, 0, len(recipes))
+	nextRecipe := guessRecipeRetroIDMin
 	for _, id := range sortedKeys(recipes) {
-		outRecipes = append(outRecipes, recipes[id])
+		rec := recipes[id]
+		if id == treasureMapID {
+			rec.RetroID, rec.RetroIDSource = treasureMapRetroID, "retro"
+		} else {
+			rec.RetroID, rec.RetroIDSource = nextRecipe, "guess"
+			nextRecipe++
+		}
+		outRecipes = append(outRecipes, rec)
 	}
 	return outItems, outRecipes, nil
 }

@@ -128,9 +128,10 @@ func TestComaPostsRefused(t *testing.T) {
 	})
 	e.inComa(t, time.Hour)
 	for path, form := range map[string]url.Values{
-		"/jeu/niveau_suivant.html": {},
-		"/jeu/niveau.html":         {},
-		"/jeu/aptitudes.html":      {"apt": {"bivouac"}, "pts": {"1"}},
+		"/jeu/niveau_suivant.html":  {},
+		"/jeu/niveau.html":          {},
+		"/jeu/fabriquer_objet.html": {"fabricable": {"284"}, "quantite": {"1"}},
+		"/jeu/aptitudes.html":       {"apt": {"bivouac"}, "pts": {"1"}},
 	} {
 		form.Set("_csrf", tok)
 		rec := e.do(t, "POST", path, form, c)
