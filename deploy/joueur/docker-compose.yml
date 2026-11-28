@@ -1,0 +1,37 @@
+# Autonomous 650km rétro player + capture, for the owner's account (archiving/preservation).
+# chromium: browser with a web GUI (KasmVNC) where the owner logs in once; CDP stays inside the pod.
+# joueur: connects to that browser over CDP, plays spaced sessions from plan.json, saves captures.
+services:
+  chromium:
+    image: lscr.io/linuxserver/chromium:latest
+    container_name: km650-chromium
+    restart: unless-stopped
+    shm_size: 1gb
+    security_opt: [seccomp=unconfined]
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: Europe/Paris
+      LC_ALL: fr_FR.UTF-8
+      CUSTOM_USER: ${GUI_USER}
+      PASSWORD: ${GUI_PASSWORD}
+      # Chrome >= 136 only allows CDP on a non-default profile directory.
+      CHROME_CLI: --remote-debugging-port=9222 --user-data-dir=/config/profile650 https://650km.nemopointisland.com/jeu/jouer.html
+    volumes:
+      - /srv/650km/chromium:/config
+    ports:
+      - "3001:3001"   # HTTPS web GUI (self-signed), LAN only
+
+  joueur:
+    image: node:24-bookworm-slim
+    container_name: km650-joueur
+    restart: unless-stopped
+    network_mode: service:chromium   # reaches CDP on 127.0.0.1:9222
+    depends_on: [chromium]
+    working_dir: /app
+    environment:
+      TZ: Europe/Paris
+    volumes:
+      - ./:/app
+      - /srv/650km/joueur:/data
+    command: sh -c "npm install --omit=dev --no-audit --no-fund >/dev/null && node joueur.mjs"

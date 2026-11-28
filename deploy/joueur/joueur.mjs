@@ -1,0 +1,167 @@
+// 650km rétro: spaced, human-paced play sessions on the owner's account + capture of everything seen.
+// Driven by /data/plan.json (hot-reloaded each cycle). Writes:
+//   /data/status.json   last state read (energy, gauges, position, actions, objectives)
+//   /data/log.jsonl     one line per action with the game's result text
+//   /data/raw/*.jsonl   raw responses of action/objective endpoints
+//   /data/pages/        page snapshots whenever the jouer page signature changes, and crawl results
+// Plan format: see plan.example.json.
+import { chromium } from 'playwright-core';
+import { appendFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync, rmSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+
+const BASE = 'https://650km.nemopointisland.com';
+const D = '/data';
+for (const d of ['raw', 'pages']) mkdirSync(`${D}/${d}`, { recursive: true });
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const rnd = ([a, b]) => a + Math.random() * (b - a);
+const now = () => new Date().toISOString();
+const log = (o) => { const l = JSON.stringify({ t: now(), ...o }); console.log(l); appendFileSync(`${D}/log.jsonl`, l + '\n'); };
+const readJSON = (f, def) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return def; } };
+const writeJSON = (f, o) => { writeFileSync(f + '.tmp', JSON.stringify(o, null, 2)); renameSync(f + '.tmp', f); };
+
+const DEFAULT_PLAN = { enabled: false, minEnergy: 15, repeat: false, steps: [], cycleMinutes: [25, 40], actionDelaySec: [12, 30], wakeFromComa: true };
+
+async function connect() {
+  for (;;) {
+    try { return await chromium.connectOverCDP('http://127.0.0.1:9222'); }
+    catch (e) { console.log('CDP pas prêt:', e.message); await sleep(15000); }
+  }
+}
+
+async function gamePage(browser) {
+  const ctx = browser.contexts()[0];
+  let page = ctx.pages().find((p) => p.url().startsWith(BASE));
+  if (!page) page = await ctx.newPage();
+  if (!page.__hooked) {
+    page.__hooked = true;
+    page.on('response', async (r) => {
+      const u = r.url();
+      if (!u.startsWith(BASE) || !/\/jeu\/(action|refresh_objectif|se_nourrir|utiliser|sortir_coma|fabriquer_objet|augmente_aptitude|combat)/.test(u)) return;
+      try {
+        const body = await r.text();
+        appendFileSync(`${D}/raw/${now().slice(0, 10)}.jsonl`, JSON.stringify({ t: now(), m: r.request().method(), u: u.replace(/([?&])t=\d+/, '$1'), post: r.request().postData() || '', status: r.status(), body }) + '\n');
+      } catch {}
+    });
+  }
+  return page;
+}
+
+// Everything the page shows that matters, read in the page.
+const READ = () => {
+  const txt = (s) => (document.querySelector(s)?.innerText || '').replace(/\s+/g, ' ').trim();
+  return {
+    url: location.pathname,
+    energie: txt('#energie'),
+    position: txt('#deplacement-texte'),
+    joueur: txt('#info-joueur'),
+    jauges: [...document.querySelectorAll('.petite-barre')].map((b) => ({ id: b.querySelector('[id^=icone-]')?.id, txt: b.innerText.trim(), w: [...b.querySelectorAll('img')].map((i) => i.getAttribute('width')).join('/') })),
+    actions: [...document.querySelectorAll('#actions-disponibles a[id], #actions a[id]')].map((a) => ({ id: a.id, nom: a.querySelector('img')?.alt || a.title })),
+    deplacements: [...document.querySelectorAll('#deplacement-fleche a[id]')].map((a) => a.id),
+    objectifs: { titre: [...document.querySelectorAll('legend')].map((l) => l.textContent.trim()).find((t) => /Niveau/.test(t)) || '', items: [...document.querySelectorAll('.objectif')].map((o) => ((o.querySelector('img')?.alt || '') + ' ' + o.innerText).trim()) },
+    resultat: txt('#resultat'),
+    maladie: txt('#maladie'),
+  };
+};
+
+async function load(page) {
+  await page.goto(`${BASE}/jeu/jouer.html`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await sleep(2500);
+  return page.evaluate(READ);
+}
+
+const pct = (s) => parseInt(String(s).replace(/\D+/g, ''), 10);
+
+async function snapshot(page, st, tag) {
+  const sig = createHash('sha1').update(JSON.stringify([st.url, st.position, st.actions.map((a) => a.nom), st.objectifs.titre])).digest('hex').slice(0, 10);
+  const seen = readJSON(`${D}/signatures.json`, {});
+  if (seen[sig]) return;
+  const html = await page.content();
+  const name = `${now().replace(/[:.]/g, '-')}-${tag}-${sig}.html`;
+  writeFileSync(`${D}/pages/${name}`, html);
+  seen[sig] = name; writeJSON(`${D}/signatures.json`, seen);
+}
+
+async function doStep(page, step) {
+  if (step.act) {
+    const ok = await page.evaluate((nom) => {
+      const a = [...document.querySelectorAll('#actions-disponibles a[id], #actions a[id]')].find((x) => (x.querySelector('img')?.alt || x.title) === nom);
+      if (!a) return false; (a.querySelector('img') || a).click(); return true;
+    }, step.act);
+    if (!ok) return { skipped: `action absente: ${step.act}` };
+  } else if (step.move) {
+    const ok = await page.evaluate((id) => { const a = document.getElementById(id); if (!a) return false; a.click(); return true; }, step.move);
+    if (!ok) return { skipped: `déplacement absent: ${step.move}` };
+  } else if (step.eat) {
+    const ok = await page.evaluate((eat) => {
+      const f = document.querySelector('form#seNourrir') || document.querySelector('form[action*="se_nourrir"]');
+      if (!f) return false;
+      for (const [k, v] of Object.entries(eat)) { const i = f.elements.namedItem(k); if (i) i.value = String(v); }
+      f.requestSubmit ? f.requestSubmit() : f.submit(); return true;
+    }, step.eat);
+    if (!ok) return { skipped: 'formulaire se nourrir absent' };
+    await page.waitForLoadState('domcontentloaded').catch(() => {});
+  } else return { skipped: 'étape inconnue' };
+  await sleep(3500);
+  return page.evaluate(READ);
+}
+
+async function crawl(page) {
+  const req = readJSON(`${D}/crawl.json`, null);
+  if (!req?.urls?.length) return;
+  rmSync(`${D}/crawl.json`, { force: true });
+  for (const u of req.urls) {
+    const r = await page.evaluate(async (url) => {
+      const res = await fetch(url, { credentials: 'include', redirect: 'manual' });
+      const b = new Uint8Array(await res.arrayBuffer());
+      return { status: res.status, type: res.headers.get('content-type'), b64: btoa(Array.from(b, (c) => String.fromCharCode(c)).join('')) };
+    }, new URL(u, BASE).href).catch((e) => ({ status: 0, err: e.message }));
+    const safe = new URL(u, BASE).pathname.replace(/^\//, '').replace(/[^\w.-]+/g, '_') + (new URL(u, BASE).search ? '__' + new URL(u, BASE).search.slice(1).replace(/[^\w.=-]+/g, '_') : '');
+    if (r.b64 !== undefined) writeFileSync(`${D}/pages/crawl-${safe}`, Buffer.from(r.b64, 'base64'));
+    log({ crawl: u, status: r.status, err: r.err });
+    await sleep(rnd([2000, 5000]));
+  }
+}
+
+async function cycle(page) {
+  const plan = { ...DEFAULT_PLAN, ...readJSON(`${D}/plan.json`, {}) };
+  const prog = readJSON(`${D}/progress.json`, { index: 0, planId: null });
+  if (prog.planId !== plan.id) { prog.index = 0; prog.planId = plan.id; }
+  let st = await load(page);
+  writeJSON(`${D}/status.json`, { t: now(), ...st, plan: { id: plan.id, enabled: plan.enabled, index: prog.index, steps: plan.steps.length } });
+  await snapshot(page, st, 'cycle');
+  await crawl(page);
+  if (/coma/.test(st.url)) {
+    log({ coma: true, url: st.url });
+    if (plan.wakeFromComa) {
+      const woke = await page.evaluate(() => { const a = document.querySelector('a[href*="sortir_coma"]'); if (!a) return false; a.click(); return true; });
+      if (woke) { await sleep(4000); log({ action: 'sortir du coma', after: await page.evaluate(READ) }); }
+    }
+    return plan;
+  }
+  if (!plan.enabled || !plan.steps.length) return plan;
+  while (pct(st.energie) > plan.minEnergy) {
+    if (prog.index >= plan.steps.length) { if (plan.repeat) prog.index = 0; else break; }
+    const step = plan.steps[prog.index];
+    const before = st.energie;
+    const after = await doStep(page, step);
+    prog.index++; writeJSON(`${D}/progress.json`, prog);
+    if (after.skipped) { log({ step, skipped: after.skipped }); if (plan.stopOnSkip !== false) break; continue; }
+    log({ step, resultat: after.resultat, energie: `${before} -> ${after.energie}`, position: after.position, objectifs: after.objectifs });
+    st = after;
+    await snapshot(page, st, 'apres');
+    if (/coma/.test(page.url())) break;
+    await sleep(rnd(plan.actionDelaySec) * 1000);
+  }
+  writeJSON(`${D}/status.json`, { t: now(), ...(await page.evaluate(READ)), plan: { id: plan.id, enabled: plan.enabled, index: prog.index, steps: plan.steps.length } });
+  return plan;
+}
+
+const browser = await connect();
+for (;;) {
+  let plan = DEFAULT_PLAN;
+  try { plan = await cycle(await gamePage(browser)); }
+  catch (e) { log({ erreur: e.message }); }
+  if (existsSync(`${D}/now`)) { rmSync(`${D}/now`); continue; }
+  const wait = rnd(plan.cycleMinutes) * 60000;
+  for (let t = 0; t < wait && !existsSync(`${D}/now`); t += 10000) await sleep(10000);
+}

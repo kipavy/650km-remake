@@ -523,3 +523,29 @@ JS à ajouter dans `assets/javascript/` : `mootools.js` (7101 lignes, licence MI
 26. **profil et options** : profil (mot de passe, e-mail, réparer le compte) et options (infobulles, en-têtes flash, amitié, pause 3 jours, désinscription), sans Patreon. Source : `[C]profil.html:268-345`, `[J]options.html:266-395`.
 27. **goodies** : page des fonds d'écran (images capturées). **extras** : tickets à gratter et tir aux lapins, plus tard (contenus non capturés). Source : `[J]goodies.html:287-339`, `[J]extras.html:269-393`.
 28. **Captures complémentaires** à prévoir : sprites (point 2), `carte.html`, `combat.html`, coma en cours, réponse brute de `action.html` et `refresh_objectif.html`, une page d'inventaire non vide (balisage des listes de ressources, livres, outils, objets de quête), un objet équipé, un campement installé, l'augmentation d'une aptitude, les objectifs atteints.
+
+## Relevés en jeu (2026-11-28, compte du propriétaire, Shaolan)
+
+| Heure | Action | Résultat | Énergie après |
+|---|---|---|---|
+| 12:20 | Rechercher de la tôle (site de crash B-3) | 10 tôles | 95 % |
+| 12:20 | Rechercher de la tôle | 4 | 90 % |
+| 12:21 | Rechercher du tissu | 5 | 85 % |
+| 12:21 | Rechercher de la tôle | 2 | 80 % |
+| 12:22 | Rechercher un objet civilisé | « Vous n'avez rien trouvé » | 75 % |
+| 12:22 | Rechercher du tissu | 1 (« 1 tissu ») | 70 % |
+| 12:22 | Chercher des survivants | « Vous n'avez trouvé aucun survivant » | 65 % |
+| 12:23 | Rechercher de la tôle | 9 | 60 % |
+| 12:23 | Rechercher du tissu | 6 | 55 % |
+| 12:27 | Déplacement ouest → Jungle (B-2) | — | 53 % (**coût 2 %**) |
+| 12:27 | Installer son campement | « Vous récupérez 1 campement » | 48 % (**coût 5 %**, le wiki disait 0) |
+| 12:27 | Cueillir des fruits | 7 fruits et légumes | 43 % |
+
+Constats :
+- Chaque action de ramassage coûte 5 % d'énergie, déplacement 2 % (jungle).
+- Plages observées : tôle 2–10, tissu 1–6, fruits 7.
+- Message singulier « 1 tissu » vs pluriel « N unités de tissu ».
+- Niveau 0 = objectifs « campement » + « 50 fruits et légumes » ; le compteur affiche le reste (50 → 43).
+- Jungle sans outil : Chasser, Cueillir des fruits, Installer son campement, Ramasser des feuilles, Ramasser des ossements, Ramasser du bois (pas de « couper »).
+- Actions = `GET /jeu/action.html?id=<id>&t=<ms>` (AJAX), puis `GET /jeu/refresh_objectif.html?t=<ms>`.
+- Énergie : 100 % à 12:07 (réveil), aucune régénération visible entre 12:07 et 12:25 (à suivre).
