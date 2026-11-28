@@ -140,10 +140,9 @@
 {{/* [J]jouer.html:852-866 ; texte du résultat : 12-08-20-*-apres (#resultat-texte, #resultat-image, #resultat-quantite).
      Erreurs, combat et journal : guess. Le gain (ramassage) a la forme du rétro : « Vous récupérez N unités de X »,
      « Vous récupérez 1 X ». */}}
-{{/* guess : le <fieldset> garde son style blanc ; la réponse brute du rétro est un <fieldset > sans style (le fond vient de
-     la page chargée). Écart voulu : le fond reste le même après une action AJAX. */}}
+{{/* <fieldset> sans style, comme la page et la réponse brute du rétro : le fond #F5EDE1 vient de style.css. */}}
 {{define "bloc_resultat"}}
-        <fieldset style="background-color: #FFFFFF;">
+        <fieldset>
             <div id="loading"></div>
             <div id="bloc-resultat-message">
                 {{with .Gain}}<div id="resultat-image">{{if .Image}}<img src="{{.Image}}" height="220" width="220" />{{end}}</div>
