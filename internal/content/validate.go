@@ -304,5 +304,31 @@ func (c *Content) Validate() error {
 		}
 	}
 
+	seen := map[string]bool{}
+	for i, e := range c.Shop {
+		id := e.ID
+		if id == "" {
+			v.add("shop.yaml", fmt.Sprintf("#%d", i), "empty id")
+		} else if seen[id] {
+			v.add("shop.yaml", id, "duplicate id")
+		}
+		seen[id] = true
+		v.source("shop.yaml", id, e.Source)
+		if e.Price < 1 {
+			v.add("shop.yaml", id, "price %d must be at least 1", e.Price)
+		}
+		if len(e.Items) == 0 {
+			v.add("shop.yaml", id, "items must not be empty")
+		}
+		for _, k := range sortedKeys(e.Items) {
+			if !v.isResource(k) && !v.isItem(k) {
+				v.add("shop.yaml", id, "unknown item or resource %q", k)
+			}
+			if e.Items[k] < 1 {
+				v.add("shop.yaml", id, "quantity %d of %q must be at least 1", e.Items[k], k)
+			}
+		}
+	}
+
 	return errors.Join(v.errs...)
 }

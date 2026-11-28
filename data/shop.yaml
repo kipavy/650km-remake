@@ -1,0 +1,89 @@
+# Boutique du remake : fichier écrit à la main (non généré par l'extracteur).
+# Prix en points fictifs, sans lien avec de l'argent réel. Sections reprises du Grimoire
+# (texte d'accueil : artefacts, packs d'équipements, pets de lapin, graines de guarana).
+# source forum = prix attesté dans les annonces du jeu ; guess = prix déduit, voir note.
+# Barème des déductions : 1 graine de guarana = 40 points (200 points les 5).
+- id: graines_de_guarana
+  name: Lot de 5 graines de guarana
+  section: Graines de guarana
+  price: 200
+  items: {graines_de_guarana: 5}
+  source: forum
+  note: "200 points le lot de 5 graines depuis le 06/01/2010 (3 graines avant), soit 40 points la graine."
+- id: sachet_de_the
+  name: Lot de 3 sachets de thé
+  section: Graines de guarana
+  price: 100
+  items: {sachet_de_the: 3}
+  source: guess
+  note: "Jamais vendu seul à un prix connu (offert avec 5 graines pour 200 points pendant les ruines). Le thé (+30 % d'énergie) vaut moins que la graine (+50 %, 40 points) : environ 33 points le sachet, soit 100 points les 3."
+- id: arbuste_a_guarana
+  name: Arbuste à guarana
+  section: Artefacts
+  price: 6000
+  items: {arbuste_a_guarana: 1}
+  source: forum
+  note: "6000 points depuis le 10/03/2010 (3000 pendant l'été 2011). Retiré de la vente en février 2013 ; gardé en vente ici car le remake vise la fin de la V2 et le propriétaire veut la boutique complète."
+- id: pet_de_lapin
+  name: Pet de lapin
+  section: Artefacts
+  price: 300
+  items: {pet_de_lapin: 1}
+  source: guess
+  note: "Prix inconnu. Il sort du coma, un service pratique mais ponctuel : même prix que le souvenir du printemps (300 points), sous le premier équipement."
+- id: valise_d_habits_du_survivant
+  name: Valise d'habits du survivant
+  section: Packs d'équipements
+  price: 1000
+  items: {calot_en_cuir: 1, veste_en_cuir: 1, pantalon_en_cuir: 1, chaussettes_en_cuir: 1, gant_droit_en_cuir: 1, gant_gauche_en_cuir: 1, hache_rudimentaire: 1}
+  source: guess
+  note: "Prix inconnu. Premier palier (équipement de cuir et hache rudimentaire, accessibles par la couture) : 1000 points, environ 25 graines."
+- id: coffret_de_l_armure_en_os
+  name: Coffret de l'armure en os
+  section: Packs d'équipements
+  price: 1500
+  items: {casque_en_os: 1, plastron_en_os: 1, jambiere_en_os: 1, gantelet_droit_en_os: 1, gantelet_gauche_en_os: 1, bottes_en_os: 1, fouet_en_os: 1, bouclier_en_os: 1}
+  source: guess
+  note: "Prix inconnu. Deuxième palier (armure en os et son arme exclusive) : 1500 points, au-dessus du survivant et sous les armures de conquête."
+- id: coffre_de_vetements_du_conquistador
+  name: Coffre de vêtements du conquistador
+  section: Packs d'équipements
+  price: 2000
+  items: {casque_de_conquistador: 1, armure_de_conquistador: 1, ceinturon_de_conquistador: 1, bottes_de_conquistador: 1, hallebarde: 1}
+  source: guess
+  note: "Prix inconnu. Troisième palier (panoplie et hallebarde) : 2000 points, soit un tiers de l'arbuste à guarana."
+- id: paquetage_du_legionnaire
+  name: Paquetage du légionnaire
+  section: Packs d'équipements
+  price: 2000
+  items: {casque_de_legionnaire: 1, plastron_de_legionnaire: 1, ceinturon_de_legionnaire: 1, poignet_de_force_droit_de_legionnaire: 1, poignet_de_force_gauche_de_legionnaire: 1, sandales_de_legionnaire: 1, glaive_de_legionnaire: 1, bouclier_de_legionnaire: 1}
+  source: guess
+  note: "Prix inconnu. Troisième palier (8 pièces, armes et bouclier compris) : 2000 points."
+- id: coffret_de_l_armure_en_ivoire
+  name: Coffret de l'armure en ivoire
+  section: Packs d'équipements
+  price: 2000
+  items: {casque_en_ivoire: 1, plastron_en_ivoire: 1, jambiere_en_ivoire: 1, gantelet_droit_en_ivoire: 1, gantelet_gauche_en_ivoire: 1, bottes_en_ivoire: 1, fouet_en_ivoire: 1, bouclier_en_ivoire: 1}
+  source: guess
+  note: "Prix inconnu. Troisième palier : l'ivoire est la version supérieure de l'armure en os, 2000 points contre 1500."
+- id: tonneau_des_vetements_pirate
+  name: Tonneau des vêtements pirate
+  section: Packs d'équipements
+  price: 2000
+  items: {tricorne_de_pirate: 1, veste_de_pirate: 1, pantalon_de_pirate: 1, bottes_de_pirate: 1, sabre_pirate: 1, protection_en_bois: 1}
+  source: guess
+  note: "Prix inconnu. Troisième palier (panoplie, sabre et protection en bois) : 2000 points."
+- id: tonneau_du_costume_de_rackham
+  name: Tonneau du costume de Rackham
+  section: Packs d'équipements
+  price: 3000
+  items: {tricorne_de_rackham: 1, veste_de_rackham: 1, pantalon_de_rackham: 1, gant_de_rackham: 1, bottes_de_rackham: 1, crochet_de_rackham: 1, sabre_de_rackham: 1}
+  source: guess
+  note: "Prix inconnu. Palier le plus haut (costume de personnage, 7 pièces avec deux armes) : 3000 points, la moitié de l'arbuste."
+- id: cristal_de_la_tenue_de_l_elu
+  name: Cristal de la tenue de l'élu
+  section: Packs d'équipements
+  price: 3000
+  items: {bonnet_de_l_elu: 1, veste_de_l_elu: 1, pantalon_de_l_elu: 1, gant_droit_de_l_elu: 1, gant_gauche_de_l_elu: 1, bottes_de_l_elu: 1, epee_de_l_elu: 1, bouclier_de_l_elu: 1}
+  source: guess
+  note: "Prix inconnu (25 euros en 2008 avant la monnaie unique). Palier le plus haut : 3000 points, la moitié de l'arbuste."

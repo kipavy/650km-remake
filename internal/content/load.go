@@ -5,6 +5,7 @@ import (
 	"errors"
 	"fmt"
 	"io"
+	"io/fs"
 	"os"
 	"path/filepath"
 	"sort"
@@ -68,6 +69,9 @@ func Load(dir string) (*Content, error) {
 	add("aptitudes.yaml", &aptitudes)
 	add("animals.yaml", &animals)
 	add("diseases.yaml", &diseases)
+	if err := readYAML(dir, "shop.yaml", &c.Shop); err != nil && !errors.Is(err, fs.ErrNotExist) {
+		errs = append(errs, err)
+	}
 
 	files, err := filepath.Glob(filepath.Join(dir, "islands", "*.yaml"))
 	if err != nil {
