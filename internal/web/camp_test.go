@@ -6,6 +6,7 @@ import (
 	"net/url"
 	"os"
 	"regexp"
+	"strconv"
 	"strings"
 	"testing"
 
@@ -252,7 +253,17 @@ func TestCampElementsNotInFabrication(t *testing.T) {
 	if body := e.get(t, c, "/jeu/fabrication.html"); strings.Contains(body, "Abri de fortune") || strings.Contains(body, "Toit de feuilles") {
 		t.Error("camp element in the fabrication page")
 	}
-	f := e.postTo(t, c, "/jeu/fabrication.html", "/jeu/fabrication.html", url.Values{"item": {"abri_de_fortune"}, "n": {"1"}})
+	data, err := content.Load("../../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	fabricable := ""
+	for _, r := range data.Recipes {
+		if r.Item == "abri_de_fortune" {
+			fabricable = strconv.Itoa(r.RetroID)
+		}
+	}
+	f := e.postTo(t, c, "/jeu/fabriquer_objet.html", "/jeu/fabrication.html", url.Values{"fabricable": {fabricable}, "quantite": {"1"}})
 	if fl, _ := decodeFlash(f.Value); !fl.Error || e.state(t).Inventory["abri_de_fortune"] != 0 || e.state(t).Inventory["bois"] != 20 {
 		t.Errorf("crafted a camp element: %v", fl)
 	}

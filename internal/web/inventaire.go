@@ -68,7 +68,7 @@ var invPages = []*invPageDef{
 		{71, "poterie", "Poterie", "Bidouilles de poterie"}, {32, "sante", "Santé", "Bidouilles de santé"},
 	}},
 	{Path: "/jeu/outils.html", Tmpl: "outils", Title: "Chasse et pêche", Categories: []string{"tool", "camp"}},
-	{Path: "/jeu/objets_quete.html", Tmpl: "objets_quete", Title: "Objets de quête"},
+	{Path: "/jeu/objets_quete.html", Tmpl: "objets_quete", Title: "Objets de quête", Categories: []string{"quete"}},
 }
 
 // invPageOf is the page and sub-menu entry that show the item or resource id; sub is nil for the pages without sub-menu.

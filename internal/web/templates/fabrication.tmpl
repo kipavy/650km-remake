@@ -1,19 +1,59 @@
-{{define "content"}}
-{{template "flash" .Flash}}
-<div id="fabrication">
-    {{range .Groups}}<fieldset>
-        <legend>{{.Name}}</legend>
-        {{range .Recipes}}<form action="/jeu/fabrication.html" method="post" class="recette">
-            <input type="hidden" name="_csrf" value="{{$.CSRF}}" />
-            <input type="hidden" name="item" value="{{.Item}}" />
-            {{if .Image}}<img src="{{.Image}}" alt="" width="40" height="40" />{{end}}
-            <b>{{.Name}}</b>{{if gt .Count 1}} (x{{.Count}} par fabrication){{end}} :
-            {{range .Ingredients}}{{.Name}} {{.Have}} / {{.Need}}{{if not (ge .Have .Need)}} <span class="niveau-rouge">(manque)</span>{{end}}; {{end}}
-            <input type="number" name="n" min="1" max="{{if .Max}}{{.Max}}{{else}}1{{end}}" value="1" />
-            <input type="submit" class="submit" value="Fabriquer"{{if not .Max}} disabled{{end}} />
-        </form>
-        {{end}}
-    </fieldset>
-    {{else}}<p>Vous ne pouvez rien fabriquer pour le moment.</p>{{end}}
+{{/*
+  Page fabrication. Source : sources/retro/2026-11-28-details/pages/jeu/fabrication.html (+ ?id=16) : script confirmation(),
+  #message, #menu-fabrication (Armes | Artefacts | Bidouilles | Objets | Outils | Vêtements), puis div.fabrication > h2 +
+  .souligne + .spacer-10h et, par recette, .fabrication-element-gauche (img, .nbr_fabrication > form, .nbr_ingredients,
+  .presentation-element). Sans ?id=, le rétro n'affiche que le sous-menu. guess : les h2 des autres sections ; la
+  confirmation n'est demandée que si un ingrédient manque (la capture la met sur un bouton dont les 4 ingrédients manquent) ;
+  les noms d'objet en minuscules comme la capture.
+*/}}{{define "content"}}
+<script type="text/javascript">
+function confirmation() {
+    return confirm("Cette construction nécessite des objets intermédiaires que vous ne possédez pas. La fabrication va directement essayer de les construire. Si vous avez les ressources nécessaires elles seront déduites automatiquement. Etes-vous sûr de vouloir continuer?");
+}
+</script>
+
+{{if .Flash}}{{template "flash" .Flash}}{{else}}<div id="message">
 </div>
+{{end}}
+
+<div id="menu-fabrication">
+    -{{range $i, $m := .Menu}}{{if $i}}
+    |{{end}} <a href="/jeu/fabrication.html?id={{$m.ID}}">{{$m.Label}}</a> {{end}}
+    -
+</div>
+
+{{if .Title}}<div class="fabrication">
+<h2>{{.Title}}</h2>
+<div class="souligne"></div>
+<div class="spacer-10h"></div>
+{{range .Recipes}}
+<div class="fabrication-element-{{.Side}}">
+    <img class="fabrication-img" onMouseOver="affiche('',{{.Tip}})" onMouseOut="affiche('cache')" src="{{.Image}}" alt="{{.Name}}" title=""/>
+
+    <div class="nbr_fabrication">
+        <form method="post" action="/jeu/fabriquer_objet.html">
+            <input type="hidden" name="_csrf" value="{{$.CSRF}}" />
+            <input type="submit" class="submit" value="fabriquer"{{if .Confirm}} onClick="return confirmation();"{{end}}/>
+            <input style="height: 16px;text-align:center;margin-left:5px;margin-right:5px;" type="text" size="6" value="1" name="quantite" />
+            unité(s)
+            <input type="hidden" name="fabricable" value="{{.ID}}"/>
+        </form>
+    </div>
+
+    <div class="nbr_ingredients">
+{{range .Ingredients}}        <div class="element-unite">
+            <img class="fabrication-img" onMouseOver="affiche('',{{.Tip}})" onMouseOut="affiche('cache')" src="{{.Image}}" alt="{{.Name}}" title=""/>{{.Need}}
+        </div>
+{{end}}    </div>
+
+    <div class="presentation-element">
+        {{.Stock}} en stock
+    </div>
+</div>
+{{end}}
+</div>
+{{end}}
+
+<div class="spacer2"></div>
+<div style="height: 1px;"></div>
 {{end}}

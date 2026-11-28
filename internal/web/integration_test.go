@@ -63,8 +63,8 @@ func TestRealDataLevel1(t *testing.T) {
 	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), `<a id="`+strconv.Itoa(c.Actions["installer_son_campement"].RetroID)+`" href="#">`) {
 		t.Error("camp install not offered on the start cell")
 	}
-	if want := "Nécessite 20 points en Bivouac, 20 points en Chasse, 10 points en Maîtrise de la terre, 10 points en Scout"; !strings.Contains(e.get(t, ck, "/jeu/aptitudes.html"), want) {
-		t.Errorf("aptitudes page lacks %q", want)
+	if body := e.get(t, ck, "/jeu/aptitudes.html"); !strings.Contains(body, ">Bivouaque<") || strings.Contains(body, "Architecture") {
+		t.Error("aptitudes page: Bivouaque missing, or a locked aptitude listed")
 	}
 	s := e.state(t)
 	tr, _ := game.TerrainAt(c, s.Pos)

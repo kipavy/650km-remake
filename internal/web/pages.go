@@ -19,8 +19,6 @@ import (
 // Camp actions are listed on jouer.html (#actions-objet), run by GET /jeu/action.html (ajax.go);
 // no redirect target is ever taken from the request.
 
-const sansLivre = "Sans livre"
-
 type pageBase struct {
 	Heure, Mn, Sec int
 	CSRF           string
@@ -132,12 +130,21 @@ func redirectFlash(w http.ResponseWriter, r *http.Request, page string, f flash)
 
 // postHandler runs the common POST pipeline; parse validates the form before the player lock is taken.
 func (s *server) postHandler(page string, parse func(form url.Values) (mutation, string)) http.HandlerFunc {
+	return s.postHandlerTo(page, func(form url.Values) (mutation, string, string) {
+		fn, bad := parse(form)
+		return fn, bad, page
+	})
+}
+
+// postHandlerTo is postHandler where parse also names the page to go back to (a fixed handler constant, as page): the
+// sections of fabrication.html have their own ?id=. page is where a bad CSRF token goes.
+func (s *server) postHandlerTo(page string, parse func(form url.Values) (mutation, string, string)) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
 		if !guardPost(w, r, page) {
 			return
 		}
-		done := func(f flash) { redirectFlash(w, r, page, f) }
-		fn, bad := parse(r.PostForm)
+		fn, bad, back := parse(r.PostForm)
+		done := func(f flash) { redirectFlash(w, r, back, f) }
 		if bad != "" {
 			done(flash{Error: true, Messages: []string{bad}})
 			return
@@ -276,99 +283,6 @@ func (s *server) equippedView(st *game.State, slot, id string) slotView {
 
 // apImage is the wiki icon of an adventure point.
 const apImage = "Point_d'aventure.gif"
-
-// ---- fabrication ----
-
-type ingredientView struct {
-	Name       string
-	Have, Need int
-}
-
-type recipeView struct {
-	Item, Name, Image string
-	Count             int
-	Ingredients       []ingredientView
-	Max               int
-}
-
-type bookGroup struct {
-	Name    string
-	Recipes []recipeView
-}
-
-type fabricationData struct {
-	pageBase
-	Groups []bookGroup
-}
-
-func (s *server) fabrication(w http.ResponseWriter, r *http.Request) {
-	st, ok := s.loadState(w, r, nil)
-	if !ok {
-		return
-	}
-	d := fabricationData{pageBase: s.base(w, r, &st)}
-	groups := map[string]*bookGroup{}
-	for _, rec := range game.Craftable(&st, s.content) {
-		rv := recipeView{Item: rec.Item, Name: s.name(rec.Item), Image: s.image(rec.Item), Count: max(rec.Count, 1), Max: -1}
-		ids := make([]string, 0, len(rec.Needs))
-		for id := range rec.Needs {
-			ids = append(ids, id)
-		}
-		sort.Strings(ids)
-		for _, id := range ids {
-			need, have := rec.Needs[id], st.Inventory[id]
-			rv.Ingredients = append(rv.Ingredients, ingredientView{Name: s.name(id), Have: have, Need: need})
-			if need > 0 && (rv.Max < 0 || have/need < rv.Max) {
-				rv.Max = have / need
-			}
-		}
-		if e := s.cfg.CraftEnergy; e > 0 && (rv.Max < 0 || st.Vitals[content.Energie]/e < rv.Max) {
-			rv.Max = st.Vitals[content.Energie] / e
-		}
-		rv.Max = max(rv.Max, 0)
-		if st.InComa {
-			rv.Max = 0
-		}
-		gname := sansLivre
-		if rec.Book != "" {
-			gname = s.name(rec.Book)
-		}
-		g := groups[gname]
-		if g == nil {
-			g = &bookGroup{Name: gname}
-			groups[gname] = g
-		}
-		g.Recipes = append(g.Recipes, rv)
-	}
-	for _, g := range groups {
-		sort.Slice(g.Recipes, func(i, j int) bool { return g.Recipes[i].Name < g.Recipes[j].Name })
-		d.Groups = append(d.Groups, *g)
-	}
-	sort.Slice(d.Groups, func(i, j int) bool {
-		a, b := d.Groups[i].Name, d.Groups[j].Name
-		if (a == sansLivre) != (b == sansLivre) {
-			return a == sansLivre
-		}
-		return a < b
-	})
-	s.render(w, "fabrication", d)
-}
-
-func (s *server) craftPost() http.HandlerFunc {
-	return s.postHandler("/jeu/fabrication.html", func(form url.Values) (mutation, string) {
-		f, bad := formFields(form, "item", "n")
-		if bad != "" {
-			return nil, bad
-		}
-		n, err := strconv.Atoi(f["n"])
-		if err != nil {
-			return nil, "Quantité invalide."
-		}
-		return func(st *game.State) (game.Result, error) {
-			return game.Craft(st, s.content, s.cfg, f["item"], n, s.now())
-		}, ""
-	})
-}
 
 // ---- campement ----
 
@@ -568,55 +482,37 @@ func (s *server) fabriquerCampement(w http.ResponseWriter, r *http.Request) {
 // ---- aptitudes ----
 
 type aptitudeView struct {
-	ID, Name    string
-	Have, Max   int
-	Prereq      string
-	PrereqMet   bool
-	CanAllocate bool
+	ID, Name, Description string
+	Have                  int // « Niveau N »
+	CanAllocate           bool
 }
 
 type aptitudesData struct {
 	pageBase
-	Level      int
-	Objectives []objectiveView
-	CanLevelUp bool
-	NoNext     bool
-	Generated  bool // objectives drawn by the generator (guess)
-	Points     int
-	Aptitudes  []aptitudeView
+	Points    int
+	Aptitudes []aptitudeView
 }
 
+// aptitudes is aptitudes.html, after sources/retro/2026-11-28-details/pages/jeu/aptitudes.html and
+// joueur/pages/crawl-jeu_aptitudes.html: only the unlocked aptitudes (the ones without prerequisite at the start, or whose
+// prerequisites are reached), each with its description and « Niveau N ». The objectives and the level-up are on
+// objectifs.html, not here (§6).
 func (s *server) aptitudes(w http.ResponseWriter, r *http.Request) {
 	st, ok := s.loadState(w, r, nil)
 	if !ok {
 		return
 	}
 	c := s.content
-	d := aptitudesData{pageBase: s.base(w, r, &st), Level: st.Level, Points: st.AptitudePoints}
-	allDone := false
-	for _, p := range game.Progress(&st, c) {
-		allDone = true
-		d.Objectives = append(d.Objectives, objectiveView{Text: s.objectiveText(p.Objective), Have: p.Have, Need: max(p.Objective.Count, 1), Done: p.Done})
-	}
-	for _, o := range d.Objectives {
-		allDone = allDone && o.Done
-	}
-	hasNext := game.HasLevel(c, st.Level+1)
-	d.Generated = game.GeneratedLevel(c, st.Level)
-	d.NoNext = !hasNext
-	d.CanLevelUp = allDone && hasNext
+	d := aptitudesData{pageBase: s.base(w, r, &st), Points: st.AptitudePoints}
 	for id, a := range c.Aptitudes {
-		v := aptitudeView{ID: id, Name: a.Name, Have: st.Aptitudes[id], Max: a.Max, PrereqMet: true}
-		if ps := game.Prerequisites(c, id); len(ps) > 0 {
-			texts := make([]string, len(ps))
-			for i, p := range ps {
-				texts[i] = p.String()
-				v.PrereqMet = v.PrereqMet && st.Aptitudes[p.ID] >= p.Points
-			}
-			v.Prereq = "Nécessite " + strings.Join(texts, ", ")
+		unlocked := true
+		for _, p := range game.Prerequisites(c, id) {
+			unlocked = unlocked && st.Aptitudes[p.ID] >= p.Points
 		}
-		v.CanAllocate = v.PrereqMet && v.Have < v.Max && st.AptitudePoints > 0
-		d.Aptitudes = append(d.Aptitudes, v)
+		if have := st.Aptitudes[id]; unlocked || have > 0 {
+			d.Aptitudes = append(d.Aptitudes, aptitudeView{ID: id, Name: a.Name, Description: a.Description, Have: have,
+				CanAllocate: unlocked && have < a.Max && st.AptitudePoints > 0 && !st.InComa})
+		}
 	}
 	sort.Slice(d.Aptitudes, func(i, j int) bool { return d.Aptitudes[i].Name < d.Aptitudes[j].Name })
 	s.render(w, "aptitudes", d)

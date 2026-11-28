@@ -10,7 +10,7 @@ var (
 	validSources    = map[string]bool{"retro": true, "wiki": true, "forum": true, "guess": true}
 	validVitals     = map[Vital]bool{Faim: true, Soif: true, Hygiene: true, Sante: true, Energie: true}
 	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true, "trap_place": true, "trap_collect": true, "fish": true, "search": true}
-	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true}
+	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true, "quete": true}
 	// validSubcategory lists the sub-menus of the retro inventory pages (artefacts.html, bidouilles.html, equipement.html)
 	// by item category; the other categories have none. Resources have a category of their own (validResourceCategory).
 	validSubcategory = map[string]map[string]bool{
@@ -271,8 +271,21 @@ func (c *Content) Validate() error {
 		}
 	}
 
+	usedRecipe := map[int]string{}
 	for _, r := range c.Recipes {
 		v.source("recipes.yaml", r.Item, r.Source)
+		if r.RetroID != 0 || r.RetroIDSource != "" {
+			switch {
+			case r.RetroID <= 0:
+				v.add("recipes.yaml", r.Item, "retro_id %d must be positive", r.RetroID)
+			case usedRecipe[r.RetroID] != "":
+				v.add("recipes.yaml", r.Item, "retro_id %d already used by %s", r.RetroID, usedRecipe[r.RetroID])
+			case r.RetroIDSource != "retro" && !(r.RetroIDSource == "guess" && r.RetroID >= 1000):
+				v.add("recipes.yaml", r.Item, "invalid retro_id_source %q (want retro, or guess with an id >= 1000)", r.RetroIDSource)
+			default:
+				usedRecipe[r.RetroID] = r.Item
+			}
+		}
 		if !v.isItem(r.Item) {
 			v.add("recipes.yaml", r.Item, "unknown item %q", r.Item)
 		}

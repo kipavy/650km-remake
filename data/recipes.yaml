@@ -5,6 +5,8 @@
     feuille: 10
     pierre: 10
   count: 1
+  retro_id: 5000
+  retro_id_source: guess
   source: wiki
 - item: abri_en_bois
   book: ""
@@ -13,12 +15,16 @@
     feuille: 100
     pierre: 100
   count: 1
+  retro_id: 5001
+  retro_id_source: guess
   source: wiki
 - item: abri_en_brique
   book: ""
   needs:
     brique: 100
   count: 1
+  retro_id: 5002
+  retro_id_source: guess
   source: wiki
 - item: abri_en_pierre
   book: ""
@@ -27,6 +33,8 @@
     feuille: 150
     pierre: 500
   count: 1
+  retro_id: 5003
+  retro_id_source: guess
   source: wiki
 - item: abri_en_tole
   book: ""
@@ -36,6 +44,8 @@
     silex: 500
     tole: 2000
   count: 1
+  retro_id: 5004
+  retro_id_source: guess
   source: wiki
 - item: abri_en_tole_renforce
   book: ""
@@ -45,6 +55,8 @@
     poste_a_soudure: 2
     tole: 2500
   count: 1
+  retro_id: 5005
+  retro_id_source: guess
   source: wiki
 - item: abri_renforce_en_pierre_et_en_tole
   book: ""
@@ -53,6 +65,8 @@
     silex: 500
     tole: 200
   count: 1
+  retro_id: 5006
+  retro_id_source: guess
   source: wiki
 - item: acier
   book: livre_du_forgeron_2
@@ -60,6 +74,8 @@
     fer: 10
     houille: 2
   count: 1
+  retro_id: 5007
+  retro_id_source: guess
   source: wiki
 - item: alambic_en_fer
   book: livre_de_chimie
@@ -69,6 +85,8 @@
     pointe_en_tole: 25
     poste_a_soudure: 1
   count: 1
+  retro_id: 5008
+  retro_id_source: guess
   source: wiki
 - item: alambic_en_tole
   book: livre_de_chimie
@@ -78,6 +96,8 @@
     poste_a_soudure: 1
     tole: 50
   count: 1
+  retro_id: 5009
+  retro_id_source: guess
   source: wiki
 - item: alcool
   book: livre_de_chimie
@@ -85,6 +105,8 @@
     bouteille_en_terre_cuite: 1
     mout_dans_une_marmite_en_tole: 1
   count: 1
+  retro_id: 5010
+  retro_id_source: guess
   source: wiki
 - item: amidon
   book: manuel_de_survie_5
@@ -92,6 +114,8 @@
     casserole_en_tole: 1
     fruits_et_legumes: 50
   count: 2
+  retro_id: 5011
+  retro_id_source: guess
   source: wiki
 - item: anti_abces_leger
   book: livre_d_herbologie_4
@@ -100,6 +124,8 @@
     guimauve: 20
     viande: 10
   count: 1
+  retro_id: 5012
+  retro_id_source: guess
   source: wiki
 - item: anti_angine_leger
   book: livre_d_herbologie_4
@@ -108,6 +134,8 @@
     casserole_en_tole: 1
     noyer: 40
   count: 1
+  retro_id: 5013
+  retro_id_source: guess
   source: wiki
 - item: anti_asthme_leger
   book: livre_d_herbologie_4
@@ -116,6 +144,8 @@
     casserole_en_tole: 1
     salsepareille: 20
   count: 1
+  retro_id: 5014
+  retro_id_source: guess
   source: wiki
 - item: anti_bronchite_leger
   book: livre_d_herbologie_4
@@ -125,6 +155,8 @@
     myrte: 20
     sucre: 5
   count: 1
+  retro_id: 5015
+  retro_id_source: guess
   source: wiki
 - item: anti_diarrhee_fort
   book: livre_d_herbologie_3
@@ -134,6 +166,8 @@
     mortier_pilon: 2
     sucre: 10
   count: 1
+  retro_id: 5016
+  retro_id_source: guess
   source: wiki
 - item: anti_diarrhee_leger
   book: livre_d_herbologie_1
@@ -142,6 +176,8 @@
     bois: 20
     mortier_pilon: 1
   count: 1
+  retro_id: 5017
+  retro_id_source: guess
   source: wiki
 - item: anti_diarrhee_moyen
   book: livre_d_herbologie_2
@@ -150,6 +186,8 @@
     casserole_en_tole: 1
     joubarbe: 10
   count: 1
+  retro_id: 5018
+  retro_id_source: guess
   source: wiki
 - item: anti_fievre_fort
   book: livre_d_herbologie_3
@@ -159,6 +197,8 @@
     quintefeuille: 50
     rape_a_legumes: 1
   count: 1
+  retro_id: 5019
+  retro_id_source: guess
   source: wiki
 - item: anti_fievre_leger
   book: livre_d_herbologie_1
@@ -167,6 +207,8 @@
     bourrache: 60
     mortier_pilon: 1
   count: 1
+  retro_id: 5020
+  retro_id_source: guess
   source: wiki
 - item: anti_fievre_moyen
   book: livre_d_herbologie_2
@@ -175,6 +217,8 @@
     casserole_en_tole: 1
     eucalyptus: 50
   count: 1
+  retro_id: 5021
+  retro_id_source: guess
   source: wiki
 - item: anti_rhume_fort
   book: livre_d_herbologie_3
@@ -184,6 +228,8 @@
     lierre_terrestre: 50
     rape_a_legumes: 1
   count: 1
+  retro_id: 5022
+  retro_id_source: guess
   source: wiki
 - item: anti_rhume_leger
   book: livre_d_herbologie_1
@@ -193,6 +239,8 @@
     myrte: 75
     sucre: 10
   count: 1
+  retro_id: 5023
+  retro_id_source: guess
   source: wiki
 - item: anti_rhume_moyen
   book: livre_d_herbologie_2
@@ -201,6 +249,8 @@
     casserole_en_tole: 1
     euphraise: 25
   count: 1
+  retro_id: 5024
+  retro_id_source: guess
   source: wiki
 - item: arc_de_chasse
   book: livre_d_armes_3
@@ -209,6 +259,8 @@
     fil_de_fer: 5
     silex: 5
   count: 1
+  retro_id: 5025
+  retro_id_source: guess
   source: wiki
 - item: arc_rudimentaire
   book: livre_d_armes_2
@@ -217,6 +269,8 @@
     ficelle: 2
     pierre: 5
   count: 1
+  retro_id: 5026
+  retro_id_source: guess
   source: wiki
 - item: atelier_de_poterie
   book: livre_d_outillage_4
@@ -227,6 +281,8 @@
     outils_de_poterie_en_os: 5
     pierre: 500
   count: 1
+  retro_id: 5027
+  retro_id_source: guess
   source: wiki
 - item: barque
   book: livre_de_peche_4
@@ -235,6 +291,8 @@
     tissu: 200
     toile_impermeable: 5
   count: 1
+  retro_id: 5028
+  retro_id_source: guess
   source: wiki
 - item: barriere_en_bois
   book: ""
@@ -243,6 +301,8 @@
     feuille: 5
     pierre: 10
   count: 1
+  retro_id: 5029
+  retro_id_source: guess
   source: wiki
 - item: barriere_en_bois_renforcee
   book: ""
@@ -251,6 +311,8 @@
     os: 100
     tole: 100
   count: 1
+  retro_id: 5030
+  retro_id_source: guess
   source: wiki
 - item: barriere_en_tole
   book: ""
@@ -259,6 +321,8 @@
     feuille: 150
     pierre: 500
   count: 1
+  retro_id: 5031
+  retro_id_source: guess
   source: wiki
 - item: barriere_en_tole_barbelee
   book: ""
@@ -267,6 +331,8 @@
     fil_barbele: 4
     tole: 200
   count: 1
+  retro_id: 5032
+  retro_id_source: guess
   source: wiki
 - item: barriere_en_tole_renforcee
   book: ""
@@ -276,6 +342,8 @@
     poste_a_soudure: 1
     tole: 500
   count: 1
+  retro_id: 5033
+  retro_id_source: guess
   source: wiki
 - item: barriere_en_tole_renforcee_barbelee
   book: ""
@@ -285,6 +353,8 @@
     poste_a_soudure: 1
     tole: 1000
   count: 1
+  retro_id: 5034
+  retro_id_source: guess
   source: wiki
 - item: bas_de_cuissarde_brigandin
   book: manuel_de_couture_5
@@ -293,6 +363,8 @@
     chaussettes_en_cuir_tanne: 1
     tole: 50
   count: 1
+  retro_id: 5035
+  retro_id_source: guess
   source: wiki
 - item: bassin_de_pisciculture
   book: livre_de_peche_3
@@ -301,6 +373,8 @@
     poisson: 500
     tole: 200
   count: 1
+  retro_id: 5036
+  retro_id_source: guess
   source: wiki
 - item: bassin_de_pisciculture_a_bac
   book: livre_de_peche_4
@@ -310,6 +384,8 @@
     poisson: 1000
     tole: 200
   count: 1
+  retro_id: 5037
+  retro_id_source: guess
   source: wiki
 - item: baume_de_soins_leger
   book: livre_d_herbologie_1
@@ -318,6 +394,8 @@
     bois: 10
     mortier_pilon: 1
   count: 1
+  retro_id: 5038
+  retro_id_source: guess
   source: wiki
 - item: baume_de_soins_moyen
   book: livre_d_herbologie_2
@@ -326,6 +404,8 @@
     joubarbe: 100
     mortier_pilon: 1
   count: 1
+  retro_id: 5039
+  retro_id_source: guess
   source: wiki
 - item: beche
   book: manuel_de_survie_3
@@ -334,6 +414,8 @@
     ficelle: 5
     pierre: 5
   count: 1
+  retro_id: 5040
+  retro_id_source: guess
   source: wiki
 - item: boomerang_en_os
   book: livre_d_armes_3
@@ -341,6 +423,8 @@
     os: 50
     pierre: 10
   count: 1
+  retro_id: 5041
+  retro_id_source: guess
   source: wiki
 - item: bouclier_en_bois
   book: livre_d_armes_5
@@ -350,6 +434,8 @@
     protection_en_bois: 1
     tissu_de_polissage: 10
   count: 1
+  retro_id: 5042
+  retro_id_source: guess
   source: wiki
 - item: bouteille_d_huile
   book: manuel_de_survie_6
@@ -357,12 +443,16 @@
     bouteille_en_argile_sechee: 1
     noyer: 500
   count: 1
+  retro_id: 5043
+  retro_id_source: guess
   source: wiki
 - item: bouteille_en_argile_sechee
   book: livre_de_poterie
   needs:
     argile: 50
   count: 1
+  retro_id: 5044
+  retro_id_source: guess
   source: wiki
 - item: bouteille_en_terre_cuite
   book: livre_de_poterie
@@ -370,6 +460,8 @@
     argile: 50
     outils_de_poterie_en_os: 1
   count: 1
+  retro_id: 5045
+  retro_id_source: guess
   source: wiki
 - item: brique
   book: ""
@@ -377,6 +469,8 @@
     argile: 50
     feuille: 10
   count: 5
+  retro_id: 5046
+  retro_id_source: guess
   source: wiki
 - item: calot_argente
   book: manuel_de_couture_3
@@ -384,6 +478,8 @@
     ficelle: 15
     peau_argentee: 15
   count: 1
+  retro_id: 5047
+  retro_id_source: guess
   source: wiki
 - item: calot_en_cuir
   book: manuel_de_couture_3
@@ -391,6 +487,8 @@
     ficelle: 15
     piece_de_cuir: 10
   count: 1
+  retro_id: 5048
+  retro_id_source: guess
   source: wiki
 - item: calot_en_cuir_tanne
   book: manuel_de_couture_4
@@ -399,12 +497,16 @@
     piece_de_cuir: 30
     silex: 20
   count: 1
+  retro_id: 5049
+  retro_id_source: guess
   source: wiki
 - item: calot_en_tissu
   book: manuel_de_couture_1
   needs:
     tissu: 20
   count: 1
+  retro_id: 5050
+  retro_id_source: guess
   source: wiki
 - item: calot_en_toile
   book: manuel_de_couture_2
@@ -412,6 +514,8 @@
     ficelle: 5
     toile_impermeable: 2
   count: 1
+  retro_id: 5051
+  retro_id_source: guess
   source: wiki
 - item: camail
   book: manuel_de_couture_5
@@ -419,6 +523,8 @@
     calot_en_cuir_tanne: 1
     chaine: 1
   count: 1
+  retro_id: 5052
+  retro_id_source: guess
   source: wiki
 - item: canne_a_peche
   book: livre_de_peche_1
@@ -427,6 +533,19 @@
     ficelle: 5
     hamecon: 1
   count: 1
+  retro_id: 5053
+  retro_id_source: guess
+  source: wiki
+- item: carte_au_tresor
+  book: ""
+  needs:
+    morceau_de_carte_1: 1
+    morceau_de_carte_2: 1
+    morceau_de_carte_3: 1
+    morceau_de_carte_4: 1
+  count: 1
+  retro_id: 284
+  retro_id_source: retro
   source: wiki
 - item: casserole_en_tole
   book: livre_de_metallurgie_1
@@ -435,6 +554,8 @@
     silex: 5
     tole: 5
   count: 1
+  retro_id: 5054
+  retro_id_source: guess
   source: wiki
 - item: chaine
   book: livre_de_metallurgie_4
@@ -442,6 +563,8 @@
     maillon_en_acier: 15
     poste_a_soudure: 1
   count: 1
+  retro_id: 5055
+  retro_id_source: guess
   source: wiki
 - item: chaussettes_argentees
   book: manuel_de_couture_3
@@ -449,6 +572,8 @@
     ficelle: 10
     peau_argentee: 10
   count: 1
+  retro_id: 5056
+  retro_id_source: guess
   source: wiki
 - item: chaussettes_en_cuir
   book: manuel_de_couture_3
@@ -456,6 +581,8 @@
     ficelle: 20
     piece_de_cuir: 8
   count: 1
+  retro_id: 5057
+  retro_id_source: guess
   source: wiki
 - item: chaussettes_en_cuir_tanne
   book: manuel_de_couture_4
@@ -464,12 +591,16 @@
     piece_de_cuir: 20
     silex: 10
   count: 1
+  retro_id: 5058
+  retro_id_source: guess
   source: wiki
 - item: chaussettes_en_tissu
   book: manuel_de_couture_1
   needs:
     tissu: 30
   count: 1
+  retro_id: 5059
+  retro_id_source: guess
   source: wiki
 - item: chaussettes_en_toile
   book: manuel_de_couture_2
@@ -477,6 +608,8 @@
     ficelle: 2
     toile_impermeable: 2
   count: 1
+  retro_id: 5060
+  retro_id_source: guess
   source: wiki
 - item: colle_d_os
   book: manuel_de_survie_4
@@ -486,6 +619,8 @@
     os: 15
     poisson: 15
   count: 2
+  retro_id: 5061
+  retro_id_source: guess
   source: wiki
 - item: collet
   book: livre_de_chasse_1
@@ -494,6 +629,8 @@
     ficelle: 2
     pierre: 5
   count: 1
+  retro_id: 5062
+  retro_id_source: guess
   source: wiki
 - item: collet_tranchant
   book: livre_de_chasse_1
@@ -502,6 +639,8 @@
     ficelle: 2
     tole: 5
   count: 1
+  retro_id: 5063
+  retro_id_source: guess
   source: wiki
 - item: cordelette
   book: manuel_de_survie_5
@@ -509,6 +648,8 @@
     amidon: 1
     ficelle: 3
   count: 1
+  retro_id: 5064
+  retro_id_source: guess
   source: wiki
 - item: coutelas_en_os
   book: livre_d_armes_2
@@ -516,6 +657,8 @@
     os: 20
     pierre: 5
   count: 1
+  retro_id: 5065
+  retro_id_source: guess
   source: wiki
 - item: detecteur_de_minerai_a_spectre_faible
   book: livre_d_outillage_6
@@ -525,6 +668,8 @@
     gant_gauche_en_tissu: 1
     quartz: 100
   count: 1
+  retro_id: 5066
+  retro_id_source: guess
   source: wiki
 - item: digue_de_retenue
   book: ""
@@ -533,6 +678,8 @@
     feuille: 10
     pierre: 10
   count: 1
+  retro_id: 5067
+  retro_id_source: guess
   source: wiki
 - item: digue_de_retenue_renforcee
   book: ""
@@ -541,6 +688,8 @@
     feuille: 50
     pierre: 50
   count: 1
+  retro_id: 5068
+  retro_id_source: guess
   source: wiki
 - item: douche
   book: ""
@@ -549,12 +698,16 @@
     feuille: 5
     pierre: 5
   count: 1
+  retro_id: 5069
+  retro_id_source: guess
   source: wiki
 - item: douche_en_brique
   book: ""
   needs:
     brique: 100
   count: 1
+  retro_id: 5070
+  retro_id_source: guess
   source: wiki
 - item: douche_en_pierre
   book: ""
@@ -563,6 +716,8 @@
     tissu: 20
     tole: 20
   count: 1
+  retro_id: 5071
+  retro_id_source: guess
   source: wiki
 - item: douche_en_pierre_fermee
   book: ""
@@ -572,6 +727,8 @@
     tissu: 50
     tole: 50
   count: 1
+  retro_id: 5072
+  retro_id_source: guess
   source: wiki
 - item: douche_en_tole
   book: ""
@@ -581,6 +738,8 @@
     silex: 200
     tole: 300
   count: 1
+  retro_id: 5073
+  retro_id_source: guess
   source: wiki
 - item: douche_en_tole_renforcee
   book: ""
@@ -590,6 +749,8 @@
     poste_a_soudure: 1
     tole: 800
   count: 1
+  retro_id: 5074
+  retro_id_source: guess
   source: wiki
 - item: douche_fermee
   book: ""
@@ -598,6 +759,8 @@
     feuille: 20
     pierre: 10
   count: 1
+  retro_id: 5075
+  retro_id_source: guess
   source: wiki
 - item: elastique
   book: manuel_de_survie_4
@@ -607,6 +770,8 @@
     laiteron: 5
     mortier_pilon: 1
   count: 3
+  retro_id: 5076
+  retro_id_source: guess
   source: wiki
 - item: enclume
   book: livre_de_metallurgie_2
@@ -614,6 +779,8 @@
     acier: 100
     moule_en_sable_a_vert_pour_enclume: 1
   count: 1
+  retro_id: 5077
+  retro_id_source: guess
   source: wiki
 - item: engrenage_parfait
   book: livre_de_metallurgie_4
@@ -621,6 +788,8 @@
     acier: 30
     moule_en_sable_a_vert_pour_engrenage_parfait: 1
   count: 1
+  retro_id: 5078
+  retro_id_source: guess
   source: wiki
 - item: engrenage_simple
   book: livre_de_metallurgie_3
@@ -629,6 +798,8 @@
     pierre: 25
     tole: 25
   count: 1
+  retro_id: 5079
+  retro_id_source: guess
   source: wiki
 - item: epee_rudimentaire
   book: livre_d_armes_4
@@ -638,6 +809,8 @@
     lame_en_fer: 2
     poignee_en_bois: 1
   count: 1
+  retro_id: 5080
+  retro_id_source: guess
   source: wiki
 - item: epuisette
   book: livre_de_peche_3
@@ -646,6 +819,8 @@
     ficelle: 10
     petit_filet_de_peche: 1
   count: 1
+  retro_id: 5081
+  retro_id_source: guess
   source: wiki
 - item: fer_de_hache
   book: livre_de_metallurgie_4
@@ -654,6 +829,8 @@
     moule_en_sable_a_vert_pour_fer_de_hache: 1
     tissu_de_polissage: 20
   count: 2
+  retro_id: 5082
+  retro_id_source: guess
   source: wiki
 - item: fer_de_pioche
   book: livre_de_metallurgie_5
@@ -662,12 +839,16 @@
     moule_en_sable_a_vert_pour_fer_de_pioche: 1
     tissu_de_polissage: 20
   count: 2
+  retro_id: 5083
+  retro_id_source: guess
   source: wiki
 - item: ficelle
   book: manuel_de_survie_1
   needs:
     feuille: 5
   count: 1
+  retro_id: 5084
+  retro_id_source: guess
   source: wiki
 - item: fil_barbele
   book: manuel_de_survie_3
@@ -676,12 +857,16 @@
     fil_de_fer: 50
     os: 200
   count: 1
+  retro_id: 5085
+  retro_id_source: guess
   source: wiki
 - item: fil_de_fer
   book: manuel_de_survie_2
   needs:
     tole: 5
   count: 1
+  retro_id: 5086
+  retro_id_source: guess
   source: wiki
 - item: fleches
   book: livre_d_armes_2
@@ -690,6 +875,8 @@
     feuille: 100
     pierre: 25
   count: 5
+  retro_id: 5087
+  retro_id_source: guess
   source: wiki
 - item: fleches_doum_doum
   book: livre_d_armes_3
@@ -698,6 +885,8 @@
     fil_de_fer: 50
     silex: 50
   count: 50
+  retro_id: 5088
+  retro_id_source: guess
   source: wiki
 - item: foret
   book: livre_de_metallurgie_4
@@ -705,6 +894,8 @@
     fer: 60
     moule_en_sable_a_vert_pour_foret: 1
   count: 2
+  retro_id: 5089
+  retro_id_source: guess
   source: wiki
 - item: forge_personnelle
   book: livre_du_forgeron_1
@@ -714,6 +905,8 @@
     soufflet: 1
     tenailles: 10
   count: 1
+  retro_id: 5090
+  retro_id_source: guess
   source: wiki
 - item: fosse_a_ours
   book: livre_de_chasse_4
@@ -722,6 +915,8 @@
     fruits_et_legumes: 100
     pelle_rudimentaire: 1
   count: 1
+  retro_id: 5091
+  retro_id_source: guess
   source: wiki
 - item: fronde
   book: livre_d_armes_1
@@ -730,6 +925,8 @@
     feuille: 5
     pierre: 5
   count: 1
+  retro_id: 5092
+  retro_id_source: guess
   source: wiki
 - item: fronde_de_chasse
   book: livre_d_armes_3
@@ -739,6 +936,8 @@
     os: 5
     tissu: 10
   count: 1
+  retro_id: 5093
+  retro_id_source: guess
   source: wiki
 - item: gant_droit_argente
   book: manuel_de_couture_3
@@ -746,6 +945,8 @@
     ficelle: 5
     peau_argentee: 5
   count: 1
+  retro_id: 5094
+  retro_id_source: guess
   source: wiki
 - item: gant_droit_en_cuir
   book: manuel_de_couture_3
@@ -753,6 +954,8 @@
     ficelle: 10
     piece_de_cuir: 2
   count: 1
+  retro_id: 5095
+  retro_id_source: guess
   source: wiki
 - item: gant_droit_en_cuir_tanne
   book: manuel_de_couture_4
@@ -761,6 +964,8 @@
     piece_de_cuir: 10
     silex: 5
   count: 1
+  retro_id: 5096
+  retro_id_source: guess
   source: wiki
 - item: gant_droit_en_maille
   book: manuel_de_couture_5
@@ -769,12 +974,16 @@
     gant_droit_en_cuir_tanne: 1
     pointe_en_tole: 5
   count: 1
+  retro_id: 5097
+  retro_id_source: guess
   source: wiki
 - item: gant_droit_en_tissu
   book: manuel_de_couture_1
   needs:
     tissu: 10
   count: 1
+  retro_id: 5098
+  retro_id_source: guess
   source: wiki
 - item: gant_droit_en_toile
   book: manuel_de_couture_2
@@ -782,6 +991,8 @@
     ficelle: 1
     toile_impermeable: 1
   count: 1
+  retro_id: 5099
+  retro_id_source: guess
   source: wiki
 - item: gant_gauche_argente
   book: manuel_de_couture_3
@@ -789,6 +1000,8 @@
     ficelle: 5
     peau_argentee: 5
   count: 1
+  retro_id: 5100
+  retro_id_source: guess
   source: wiki
 - item: gant_gauche_en_cuir
   book: manuel_de_couture_3
@@ -796,6 +1009,8 @@
     ficelle: 10
     piece_de_cuir: 2
   count: 1
+  retro_id: 5101
+  retro_id_source: guess
   source: wiki
 - item: gant_gauche_en_cuir_tanne
   book: manuel_de_couture_4
@@ -804,6 +1019,8 @@
     piece_de_cuir: 10
     silex: 5
   count: 1
+  retro_id: 5102
+  retro_id_source: guess
   source: wiki
 - item: gant_gauche_en_maille
   book: manuel_de_couture_5
@@ -812,12 +1029,16 @@
     gant_gauche_en_cuir_tanne: 1
     pointe_en_tole: 5
   count: 1
+  retro_id: 5103
+  retro_id_source: guess
   source: wiki
 - item: gant_gauche_en_tissu
   book: manuel_de_couture_1
   needs:
     tissu: 10
   count: 1
+  retro_id: 5104
+  retro_id_source: guess
   source: wiki
 - item: gant_gauche_en_toile
   book: manuel_de_couture_2
@@ -825,6 +1046,8 @@
     ficelle: 1
     toile_impermeable: 1
   count: 1
+  retro_id: 5105
+  retro_id_source: guess
   source: wiki
 - item: garde_manger
   book: ""
@@ -832,6 +1055,8 @@
     bois: 500
     pierre: 200
   count: 1
+  retro_id: 5106
+  retro_id_source: guess
   source: wiki
 - item: garde_manger_hermetique
   book: ""
@@ -840,6 +1065,8 @@
     piece_de_cuir: 50
     pierre: 300
   count: 1
+  retro_id: 5107
+  retro_id_source: guess
   source: wiki
 - item: glu
   book: manuel_de_survie_4
@@ -849,6 +1076,8 @@
     mortier_pilon: 2
     rape_a_legumes: 1
   count: 1
+  retro_id: 5108
+  retro_id_source: guess
   source: wiki
 - item: graines
   book: manuel_de_survie_3
@@ -856,6 +1085,8 @@
     feuille: 10
     fruits_et_legumes: 10
   count: 1
+  retro_id: 5109
+  retro_id_source: guess
   source: wiki
 - item: graisse_animale
   book: livre_de_chasse_4
@@ -864,6 +1095,8 @@
     coutelas_en_os: 1
     viande: 5
   count: 5
+  retro_id: 5110
+  retro_id_source: guess
   source: wiki
 - item: grand_filet_de_peche
   book: livre_de_peche_2
@@ -872,6 +1105,8 @@
     ficelle: 50
     hamecon_grappin: 25
   count: 1
+  retro_id: 5111
+  retro_id_source: guess
   source: wiki
 - item: gros_aimant_rudimentaire
   book: livre_d_outillage_5
@@ -881,6 +1116,8 @@
     planches_de_bois: 1
     tissu: 100
   count: 1
+  retro_id: 5112
+  retro_id_source: guess
   source: wiki
 - item: gros_fer_de_masse
   book: livre_de_metallurgie_3
@@ -889,6 +1126,8 @@
     moule_en_sable_a_vert_pour_gros_fer_de_masse: 1
     tissu_de_polissage: 10
   count: 2
+  retro_id: 5113
+  retro_id_source: guess
   source: wiki
 - item: hache_de_bucheron
   book: livre_d_outillage_2
@@ -898,6 +1137,8 @@
     glu: 10
     masse: 1
   count: 1
+  retro_id: 5114
+  retro_id_source: guess
   source: wiki
 - item: hache_double_rudimentaire
   book: livre_d_armes_3
@@ -907,6 +1148,8 @@
     silex: 50
     tole: 10
   count: 1
+  retro_id: 5115
+  retro_id_source: guess
   source: wiki
 - item: hache_rudimentaire
   book: livre_d_armes_2
@@ -916,6 +1159,8 @@
     silex: 10
     tole: 5
   count: 1
+  retro_id: 5116
+  retro_id_source: guess
   source: wiki
 - item: hallebarde
   book: livre_d_armes_4
@@ -925,6 +1170,8 @@
     glu: 5
     lame_en_fer: 2
   count: 1
+  retro_id: 5117
+  retro_id_source: guess
   source: wiki
 - item: hamecon
   book: manuel_de_survie_1
@@ -932,6 +1179,8 @@
     ficelle: 1
     os: 5
   count: 1
+  retro_id: 5118
+  retro_id_source: guess
   source: wiki
 - item: hamecon_grappin
   book: manuel_de_survie_2
@@ -939,6 +1188,8 @@
     fil_de_fer: 1
     hamecon: 3
   count: 1
+  retro_id: 5119
+  retro_id_source: guess
   source: wiki
 - item: harpon
   book: livre_de_peche_5
@@ -947,6 +1198,8 @@
     fil_de_fer: 10
     lame_en_fer: 1
   count: 1
+  retro_id: 5120
+  retro_id_source: guess
   source: wiki
 - item: haut_de_cuissarde_brigandin
   book: manuel_de_couture_5
@@ -955,6 +1208,8 @@
     pantalon_en_cuir_tanne: 1
     pointe_en_tole: 10
   count: 1
+  retro_id: 5121
+  retro_id_source: guess
   source: wiki
 - item: huile_de_soins_forte
   book: livre_d_herbologie_3
@@ -964,6 +1219,8 @@
     millepertuis: 50
     mortier_pilon: 2
   count: 1
+  retro_id: 5122
+  retro_id_source: guess
   source: wiki
 - item: insectes_gluants
   book: livre_de_peche_2
@@ -972,6 +1229,8 @@
     lingette_parfumee: 1
     poisson: 10
   count: 1
+  retro_id: 5123
+  retro_id_source: guess
   source: wiki
 - item: jardin
   book: ""
@@ -979,6 +1238,8 @@
     beche: 1
     graines: 20
   count: 1
+  retro_id: 5124
+  retro_id_source: guess
   source: wiki
 - item: jardin_botanique
   book: ""
@@ -987,6 +1248,8 @@
     fil_barbele: 2
     graines: 50
   count: 1
+  retro_id: 5125
+  retro_id_source: guess
   source: wiki
 - item: javelot
   book: livre_d_armes_5
@@ -996,6 +1259,8 @@
     glu: 10
     lame_en_fer: 1
   count: 1
+  retro_id: 5126
+  retro_id_source: guess
   source: wiki
 - item: lame_en_fer
   book: livre_de_metallurgie_3
@@ -1004,6 +1269,8 @@
     moule_en_sable_a_vert_pour_lame_en_fer: 1
     tissu_de_polissage: 2
   count: 2
+  retro_id: 5127
+  retro_id_source: guess
   source: wiki
 - item: lance
   book: livre_d_armes_3
@@ -1012,6 +1279,8 @@
     ficelle: 20
     silex: 20
   count: 1
+  retro_id: 5128
+  retro_id_source: guess
   source: wiki
 - item: lance_de_peche
   book: livre_de_peche_2
@@ -1020,6 +1289,8 @@
     ficelle: 20
     hamecon_grappin: 1
   count: 1
+  retro_id: 5129
+  retro_id_source: guess
   source: wiki
 - item: lance_empoisonnee
   book: ""
@@ -1028,6 +1299,8 @@
     bois: 50
     ficelle: 2
   count: 1
+  retro_id: 5130
+  retro_id_source: guess
   source: wiki
 - item: machette_a_bois
   book: livre_d_outillage_1
@@ -1037,6 +1310,8 @@
     fil_de_fer: 2
     lame_en_fer: 1
   count: 1
+  retro_id: 5131
+  retro_id_source: guess
   source: wiki
 - item: machette_epaisse
   book: livre_d_outillage_1
@@ -1046,6 +1321,8 @@
     fil_de_fer: 5
     lame_en_fer: 1
   count: 1
+  retro_id: 5132
+  retro_id_source: guess
   source: wiki
 - item: maillon_en_acier
   book: livre_de_metallurgie_4
@@ -1053,6 +1330,8 @@
     acier: 5
     moule_en_sable_a_vert_pour_maillon_en_acier: 1
   count: 2
+  retro_id: 5133
+  retro_id_source: guess
   source: wiki
 - item: marmite_en_fer
   book: livre_de_metallurgie_3
@@ -1061,6 +1340,8 @@
     plaque_de_fer: 20
     pointe_en_fer: 10
   count: 1
+  retro_id: 5134
+  retro_id_source: guess
   source: wiki
 - item: marmite_en_tole
   book: livre_de_metallurgie_2
@@ -1069,6 +1350,8 @@
     pointe_en_tole: 10
     tole: 20
   count: 1
+  retro_id: 5135
+  retro_id_source: guess
   source: wiki
 - item: marteau
   book: livre_d_outillage_1
@@ -1078,6 +1361,8 @@
     petit_fer_de_masse: 1
     pointe_en_tole: 1
   count: 1
+  retro_id: 5136
+  retro_id_source: guess
   source: wiki
 - item: masse
   book: livre_d_outillage_2
@@ -1087,6 +1372,8 @@
     gros_fer_de_masse: 1
     marteau: 1
   count: 1
+  retro_id: 5137
+  retro_id_source: guess
   source: wiki
 - item: monument_d_inaho
   book: journal_des_anciens
@@ -1095,6 +1382,8 @@
     plaque_de_fer: 10
     tole: 500
   count: 1
+  retro_id: 5138
+  retro_id_source: guess
   source: wiki
 - item: monument_de_melanah
   book: journal_des_anciens
@@ -1103,6 +1392,8 @@
     pioche_de_mineur: 1
     silex: 500
   count: 1
+  retro_id: 5139
+  retro_id_source: guess
   source: wiki
 - item: monument_de_mokona
   book: journal_des_anciens
@@ -1111,6 +1402,8 @@
     poisson: 500
     viande: 500
   count: 1
+  retro_id: 5140
+  retro_id_source: guess
   source: wiki
 - item: monument_de_shaolan
   book: journal_des_anciens
@@ -1119,6 +1412,8 @@
     feuille: 500
     fruits_et_legumes: 500
   count: 1
+  retro_id: 5141
+  retro_id_source: guess
   source: wiki
 - item: mortier_pilon
   book: livre_de_cuisine_1
@@ -1126,6 +1421,8 @@
     pierre: 5
     silex: 5
   count: 1
+  retro_id: 5142
+  retro_id_source: guess
   source: wiki
 - item: moule_en_sable_a_vert_pour_enclume
   book: livre_du_forgeron_1
@@ -1133,6 +1430,8 @@
     argile: 1000
     sable_a_vert: 1000
   count: 1
+  retro_id: 5143
+  retro_id_source: guess
   source: wiki
 - item: moule_en_sable_a_vert_pour_engrenage_parfait
   book: livre_du_forgeron_4
@@ -1141,6 +1440,8 @@
     engrenage_simple: 5
     sable_a_vert: 200
   count: 1
+  retro_id: 5144
+  retro_id_source: guess
   source: wiki
 - item: moule_en_sable_a_vert_pour_fer_de_hache
   book: livre_du_forgeron_3
@@ -1148,6 +1449,8 @@
     argile: 100
     sable_a_vert: 100
   count: 1
+  retro_id: 5145
+  retro_id_source: guess
   source: wiki
 - item: moule_en_sable_a_vert_pour_fer_de_pioche
   book: livre_du_forgeron_3
@@ -1155,6 +1458,8 @@
     argile: 100
     sable_a_vert: 100
   count: 1
+  retro_id: 5146
+  retro_id_source: guess
   source: wiki
 - item: moule_en_sable_a_vert_pour_foret
   book: livre_du_forgeron_4
@@ -1162,6 +1467,8 @@
     argile: 50
     sable_a_vert: 50
   count: 1
+  retro_id: 5147
+  retro_id_source: guess
   source: wiki
 - item: moule_en_sable_a_vert_pour_gros_fer_de_masse
   book: livre_du_forgeron_3
@@ -1169,6 +1476,8 @@
     argile: 100
     sable_a_vert: 100
   count: 1
+  retro_id: 5148
+  retro_id_source: guess
   source: wiki
 - item: moule_en_sable_a_vert_pour_lame_en_fer
   book: livre_du_forgeron_2
@@ -1176,6 +1485,8 @@
     argile: 50
     sable_a_vert: 50
   count: 1
+  retro_id: 5149
+  retro_id_source: guess
   source: wiki
 - item: moule_en_sable_a_vert_pour_maillon_en_acier
   book: livre_du_forgeron_4
@@ -1183,6 +1494,8 @@
     argile: 50
     sable_a_vert: 50
   count: 1
+  retro_id: 5150
+  retro_id_source: guess
   source: wiki
 - item: moule_en_sable_a_vert_pour_petit_fer_de_masse
   book: livre_du_forgeron_2
@@ -1190,6 +1503,8 @@
     argile: 50
     sable_a_vert: 50
   count: 1
+  retro_id: 5151
+  retro_id_source: guess
   source: wiki
 - item: moule_en_sable_a_vert_pour_tube_en_acier
   book: livre_du_forgeron_2
@@ -1197,6 +1512,8 @@
     argile: 100
     sable_a_vert: 100
   count: 1
+  retro_id: 5152
+  retro_id_source: guess
   source: wiki
 - item: mout_dans_une_marmite_en_tole
   book: livre_de_chimie
@@ -1206,6 +1523,8 @@
     marmite_en_tole: 1
     sucre: 100
   count: 10
+  retro_id: 5153
+  retro_id_source: guess
   source: wiki
 - item: mur_blinde
   book: ""
@@ -1215,6 +1534,8 @@
     silex: 200
     tole: 600
   count: 1
+  retro_id: 5154
+  retro_id_source: guess
   source: wiki
 - item: mur_blinde_renforce
   book: ""
@@ -1224,6 +1545,8 @@
     silex: 200
     tole: 1500
   count: 1
+  retro_id: 5155
+  retro_id_source: guess
   source: wiki
 - item: mur_de_tole
   book: ""
@@ -1232,6 +1555,8 @@
     silex: 50
     tole: 200
   count: 1
+  retro_id: 5156
+  retro_id_source: guess
   source: wiki
 - item: mur_de_tole_renforce
   book: ""
@@ -1240,12 +1565,16 @@
     silex: 80
     tole: 400
   count: 1
+  retro_id: 5157
+  retro_id_source: guess
   source: wiki
 - item: mur_en_brique
   book: ""
   needs:
     brique: 100
   count: 1
+  retro_id: 5158
+  retro_id_source: guess
   source: wiki
 - item: muret_de_pierre
   book: ""
@@ -1254,6 +1583,8 @@
     pierre: 50
     silex: 25
   count: 1
+  retro_id: 5159
+  retro_id_source: guess
   source: wiki
 - item: muret_de_pierre_renforce
   book: ""
@@ -1262,6 +1593,8 @@
     pierre: 200
     silex: 50
   count: 1
+  retro_id: 5160
+  retro_id_source: guess
   source: wiki
 - item: outils_de_jardinage
   book: manuel_de_survie_6
@@ -1271,6 +1604,8 @@
     pointe_en_fer: 5
     tissu_de_polissage: 1
   count: 1
+  retro_id: 5161
+  retro_id_source: guess
   source: wiki
 - item: outils_de_poterie_en_os
   book: livre_d_outillage_4
@@ -1278,6 +1613,8 @@
     os: 100
     scalpel: 1
   count: 1
+  retro_id: 5162
+  retro_id_source: guess
   source: wiki
 - item: pain_pita
   book: livre_de_cuisine_1
@@ -1285,6 +1622,8 @@
     fruits_et_legumes: 10
     millet: 50
   count: 1
+  retro_id: 5163
+  retro_id_source: guess
   source: wiki
 - item: pantalon_argente
   book: manuel_de_couture_3
@@ -1292,6 +1631,8 @@
     ficelle: 20
     peau_argentee: 10
   count: 1
+  retro_id: 5164
+  retro_id_source: guess
   source: wiki
 - item: pantalon_en_cuir
   book: manuel_de_couture_3
@@ -1299,6 +1640,8 @@
     ficelle: 10
     piece_de_cuir: 30
   count: 1
+  retro_id: 5165
+  retro_id_source: guess
   source: wiki
 - item: pantalon_en_cuir_tanne
   book: manuel_de_couture_4
@@ -1307,12 +1650,16 @@
     piece_de_cuir: 50
     silex: 10
   count: 1
+  retro_id: 5166
+  retro_id_source: guess
   source: wiki
 - item: pantalon_en_tissu
   book: manuel_de_couture_1
   needs:
     tissu: 50
   count: 1
+  retro_id: 5167
+  retro_id_source: guess
   source: wiki
 - item: pantalon_en_toile
   book: manuel_de_couture_2
@@ -1320,12 +1667,16 @@
     ficelle: 10
     toile_impermeable: 4
   count: 1
+  retro_id: 5168
+  retro_id_source: guess
   source: wiki
 - item: parapet_en_brique
   book: ""
   needs:
     brique: 100
   count: 1
+  retro_id: 5169
+  retro_id_source: guess
   source: wiki
 - item: parapet_en_pierre
   book: ""
@@ -1334,6 +1685,8 @@
     pierre: 300
     silex: 100
   count: 1
+  retro_id: 5170
+  retro_id_source: guess
   source: wiki
 - item: parapet_en_tole
   book: ""
@@ -1342,6 +1695,8 @@
     silex: 200
     tole: 500
   count: 1
+  retro_id: 5171
+  retro_id_source: guess
   source: wiki
 - item: parapet_en_tole_blinde
   book: ""
@@ -1351,6 +1706,8 @@
     poste_a_soudure: 1
     tole: 1000
   count: 1
+  retro_id: 5172
+  retro_id_source: guess
   source: wiki
 - item: parapet_en_tole_renforce
   book: ""
@@ -1359,6 +1716,8 @@
     silex: 500
     tole: 800
   count: 1
+  retro_id: 5173
+  retro_id_source: guess
   source: wiki
 - item: pelle_rudimentaire
   book: livre_d_outillage_3
@@ -1367,6 +1726,8 @@
     colle_d_os: 1
     tole: 20
   count: 1
+  retro_id: 5174
+  retro_id_source: guess
   source: wiki
 - item: petit_fer_de_masse
   book: livre_de_metallurgie_3
@@ -1375,6 +1736,8 @@
     moule_en_sable_a_vert_pour_petit_fer_de_masse: 1
     tissu_de_polissage: 5
   count: 1
+  retro_id: 5175
+  retro_id_source: guess
   source: wiki
 - item: petit_filet_de_peche
   book: livre_de_peche_1
@@ -1382,6 +1745,8 @@
     bois: 5
     ficelle: 10
   count: 1
+  retro_id: 5176
+  retro_id_source: guess
   source: wiki
 - item: petit_moulin_a_eau_rudimentaire
   book: livre_d_outillage_6
@@ -1391,6 +1756,8 @@
     foret: 1
     poignee_en_bois: 1
   count: 1
+  retro_id: 5177
+  retro_id_source: guess
   source: wiki
 - item: petite_scie_a_bois
   book: livre_d_outillage_3
@@ -1400,6 +1767,8 @@
     pierre: 50
     tole: 50
   count: 1
+  retro_id: 5178
+  retro_id_source: guess
   source: wiki
 - item: piece_de_cuir
   book: manuel_de_survie_3
@@ -1408,6 +1777,8 @@
     silex: 10
     viande: 10
   count: 1
+  retro_id: 5179
+  retro_id_source: guess
   source: wiki
 - item: piege_a_loup
   book: livre_de_chasse_2
@@ -1416,6 +1787,8 @@
     silex: 10
     tole: 10
   count: 1
+  retro_id: 5180
+  retro_id_source: guess
   source: wiki
 - item: piege_a_loup_acere
   book: livre_de_chasse_3
@@ -1424,6 +1797,8 @@
     silex: 10
     tole: 10
   count: 1
+  retro_id: 5181
+  retro_id_source: guess
   source: wiki
 - item: pioche_de_mineur
   book: livre_d_outillage_2
@@ -1433,6 +1808,8 @@
     glu: 10
     masse: 1
   count: 1
+  retro_id: 5182
+  retro_id_source: guess
   source: wiki
 - item: planches_de_bois
   book: manuel_de_survie_3
@@ -1440,6 +1817,8 @@
     bois: 20
     colle_d_os: 5
   count: 1
+  retro_id: 5183
+  retro_id_source: guess
   source: wiki
 - item: plaque_de_fer
   book: livre_de_metallurgie_3
@@ -1448,6 +1827,8 @@
     marteau: 1
     plaque_de_tole: 4
   count: 1
+  retro_id: 5184
+  retro_id_source: guess
   source: wiki
 - item: plaque_de_tole
   book: livre_de_metallurgie_1
@@ -1456,6 +1837,8 @@
     pointe_en_tole: 10
     tole: 50
   count: 1
+  retro_id: 5185
+  retro_id_source: guess
   source: wiki
 - item: poignee_en_bois
   book: manuel_de_survie_4
@@ -1464,6 +1847,8 @@
     ficelle: 2
     tissu: 20
   count: 1
+  retro_id: 5186
+  retro_id_source: guess
   source: wiki
 - item: pointe_en_fer
   book: livre_de_metallurgie_2
@@ -1471,6 +1856,8 @@
     fer: 20
     pierre: 20
   count: 1
+  retro_id: 5187
+  retro_id_source: guess
   source: wiki
 - item: pointe_en_tole
   book: livre_de_metallurgie_1
@@ -1478,6 +1865,8 @@
     silex: 20
     tole: 20
   count: 3
+  retro_id: 5188
+  retro_id_source: guess
   source: wiki
 - item: potager
   book: ""
@@ -1486,6 +1875,8 @@
     fil_barbele: 8
     graines: 500
   count: 1
+  retro_id: 5189
+  retro_id_source: guess
   source: wiki
 - item: presse_a_huile
   book: manuel_de_survie_6
@@ -1495,6 +1886,8 @@
     petite_scie_a_bois: 2
     pierre: 1000
   count: 1
+  retro_id: 5190
+  retro_id_source: guess
   source: wiki
 - item: protection_en_bois
   book: livre_d_armes_4
@@ -1503,6 +1896,8 @@
     planches_de_bois: 1
     poignee_en_bois: 1
   count: 1
+  retro_id: 5191
+  retro_id_source: guess
   source: wiki
 - item: protege_feu
   book: ""
@@ -1511,6 +1906,8 @@
     pierre: 30
     tissu: 5
   count: 1
+  retro_id: 5192
+  retro_id_source: guess
   source: wiki
 - item: protege_feu_renforce
   book: ""
@@ -1519,6 +1916,8 @@
     pierre: 50
     tissu: 30
   count: 1
+  retro_id: 5193
+  retro_id_source: guess
   source: wiki
 - item: rape_a_legumes
   book: livre_de_cuisine_2
@@ -1527,6 +1926,8 @@
     silex: 5
     tole: 1
   count: 1
+  retro_id: 5194
+  retro_id_source: guess
   source: wiki
 - item: rateau_de_plage
   book: livre_d_outillage_3
@@ -1536,6 +1937,8 @@
     fil_de_fer: 2
     os: 50
   count: 1
+  retro_id: 5195
+  retro_id_source: guess
   source: wiki
 - item: recuperateur_d_eau
   book: ""
@@ -1544,12 +1947,16 @@
     feuille: 50
     pierre: 5
   count: 1
+  retro_id: 5196
+  retro_id_source: guess
   source: wiki
 - item: recuperateur_d_eau_en_brique
   book: ""
   needs:
     brique: 100
   count: 1
+  retro_id: 5197
+  retro_id_source: guess
   source: wiki
 - item: recuperateur_d_eau_filtree
   book: ""
@@ -1558,6 +1965,8 @@
     petit_filet_de_peche: 2
     tissu: 100
   count: 1
+  retro_id: 5198
+  retro_id_source: guess
   source: wiki
 - item: recuperateur_d_eau_filtree_pure
   book: ""
@@ -1567,6 +1976,8 @@
     silex: 200
     tissu: 200
   count: 1
+  retro_id: 5199
+  retro_id_source: guess
   source: wiki
 - item: recuperateur_d_eau_limpide
   book: ""
@@ -1576,6 +1987,8 @@
     silex: 500
     tissu: 500
   count: 1
+  retro_id: 5200
+  retro_id_source: guess
   source: wiki
 - item: recuperateur_d_eau_limpide_filtree
   book: ""
@@ -1585,6 +1998,8 @@
     silex: 500
     tissu: 1000
   count: 1
+  retro_id: 5201
+  retro_id_source: guess
   source: wiki
 - item: recuperateur_d_eau_propre
   book: ""
@@ -1593,6 +2008,8 @@
     pierre: 20
     tissu: 50
   count: 1
+  retro_id: 5202
+  retro_id_source: guess
   source: wiki
 - item: sagaie
   book: livre_d_armes_1
@@ -1601,6 +2018,8 @@
     ficelle: 10
     silex: 10
   count: 1
+  retro_id: 5203
+  retro_id_source: guess
   source: wiki
 - item: sagaie_lourde
   book: livre_d_armes_2
@@ -1609,6 +2028,8 @@
     ficelle: 20
     silex: 10
   count: 1
+  retro_id: 5204
+  retro_id_source: guess
   source: wiki
 - item: soufflet
   book: livre_de_metallurgie_2
@@ -1618,6 +2039,8 @@
     poignee_en_bois: 2
     tube_en_acier: 1
   count: 1
+  retro_id: 5205
+  retro_id_source: guess
   source: wiki
 - item: sucre
   book: livre_de_cuisine_1
@@ -1626,6 +2049,8 @@
     fruits_et_legumes: 20
     tissu: 1
   count: 2
+  retro_id: 5206
+  retro_id_source: guess
   source: wiki
 - item: tamis
   book: livre_de_cuisine_2
@@ -1634,6 +2059,8 @@
     os: 30
     tole: 2
   count: 1
+  retro_id: 5207
+  retro_id_source: guess
   source: wiki
 - item: tenailles
   book: livre_du_forgeron_1
@@ -1643,6 +2070,8 @@
     tissu_epais: 10
     tube_en_acier: 2
   count: 1
+  retro_id: 5208
+  retro_id_source: guess
   source: wiki
 - item: tissu_de_polissage
   book: livre_de_mineralogie_2
@@ -1651,6 +2080,8 @@
     gres: 50
     tissu_epais: 5
   count: 5
+  retro_id: 5209
+  retro_id_source: guess
   source: wiki
 - item: tissu_epais
   book: manuel_de_survie_5
@@ -1659,6 +2090,8 @@
     ficelle: 1
     tissu: 4
   count: 1
+  retro_id: 5210
+  retro_id_source: guess
   source: wiki
 - item: toile_impermeable
   book: manuel_de_survie_2
@@ -1667,6 +2100,8 @@
     fil_de_fer: 5
     tissu: 5
   count: 1
+  retro_id: 5211
+  retro_id_source: guess
   source: wiki
 - item: toit_de_bois
   book: ""
@@ -1675,6 +2110,8 @@
     feuille: 100
     pierre: 20
   count: 1
+  retro_id: 5212
+  retro_id_source: guess
   source: wiki
 - item: toit_de_bois_renforce
   book: ""
@@ -1683,6 +2120,8 @@
     feuille: 100
     pierre: 20
   count: 1
+  retro_id: 5213
+  retro_id_source: guess
   source: wiki
 - item: toit_de_feuilles
   book: ""
@@ -1691,6 +2130,8 @@
     feuille: 50
     pierre: 5
   count: 1
+  retro_id: 5214
+  retro_id_source: guess
   source: wiki
 - item: toit_en_tole
   book: ""
@@ -1699,6 +2140,8 @@
     silex: 20
     tole: 100
   count: 1
+  retro_id: 5215
+  retro_id_source: guess
   source: wiki
 - item: toit_en_tole_blinde
   book: ""
@@ -1707,6 +2150,8 @@
     toile_impermeable: 10
     tole: 1000
   count: 1
+  retro_id: 5216
+  retro_id_source: guess
   source: wiki
 - item: toit_en_tole_renforce
   book: ""
@@ -1716,12 +2161,16 @@
     tissu: 25
     tole: 450
   count: 1
+  retro_id: 5217
+  retro_id_source: guess
   source: wiki
 - item: toit_en_tuile
   book: ""
   needs:
     brique: 100
   count: 1
+  retro_id: 5218
+  retro_id_source: guess
   source: wiki
 - item: tube_en_acier
   book: livre_de_metallurgie_2
@@ -1729,6 +2178,8 @@
     acier: 60
     moule_en_sable_a_vert_pour_tube_en_acier: 1
   count: 2
+  retro_id: 5219
+  retro_id_source: guess
   source: wiki
 - item: verre_prismatique
   book: livre_d_outillage_4
@@ -1737,6 +2188,8 @@
     opale: 100
     quartz: 100
   count: 1
+  retro_id: 5220
+  retro_id_source: guess
   source: wiki
 - item: veste_argentee
   book: manuel_de_couture_3
@@ -1744,6 +2197,8 @@
     ficelle: 30
     peau_argentee: 15
   count: 1
+  retro_id: 5221
+  retro_id_source: guess
   source: wiki
 - item: veste_brigandine
   book: manuel_de_couture_5
@@ -1752,6 +2207,8 @@
     pointe_en_tole: 20
     veste_en_cuir_tanne: 1
   count: 1
+  retro_id: 5222
+  retro_id_source: guess
   source: wiki
 - item: veste_en_cuir
   book: manuel_de_couture_3
@@ -1759,6 +2216,8 @@
     ficelle: 30
     piece_de_cuir: 50
   count: 1
+  retro_id: 5223
+  retro_id_source: guess
   source: wiki
 - item: veste_en_cuir_tanne
   book: manuel_de_couture_4
@@ -1767,12 +2226,16 @@
     piece_de_cuir: 70
     silex: 20
   count: 1
+  retro_id: 5224
+  retro_id_source: guess
   source: wiki
 - item: veste_en_tissu
   book: manuel_de_couture_1
   needs:
     tissu: 100
   count: 1
+  retro_id: 5225
+  retro_id_source: guess
   source: wiki
 - item: veste_en_toile
   book: manuel_de_couture_2
@@ -1780,4 +2243,6 @@
     ficelle: 20
     toile_impermeable: 5
   count: 1
+  retro_id: 5226
+  retro_id_source: guess
   source: wiki
