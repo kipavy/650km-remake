@@ -310,9 +310,9 @@ pas dans `items.yaml`).
   Saint-Valentin (150), trèfle à quatre feuilles, gratte-algues parfait, pioche des cristaux
   verts, épée et armures collectors 2013, compteur kilométrique portatif, cube philosophal,
   clé magique, chariot vide.
-- **Malle de rosiesite écartée** : le pantalon en peau d'ours blanc manque dans `items.yaml`
-  (l'en-tête de colonne du tableau du wiki est une faute de frappe, « Veste en cuir », que
-  l'extracteur ne sait pas lire). À rétablir en corrigeant l'extracteur.
+- **Malle de rosiesite** : le pantalon en peau d'ours blanc manquait car l'en-tête de colonne
+  du tableau de `Vêtements.wiki` dit « Veste en cuir » (image `Pantalonours.gif`) ; l'extracteur
+  le renomme désormais (voir `extract-log.md`), la malle est en vente (2000 points, `guess`).
 - **Objets d'événements, non vendus** (contenu d'événement, plan 4) : crabes aux pinces d'or,
   bouquets de roses, salades, filet et grand sac à papillons, outils très boooh, cageot de
   citrouilles, boules de neige, bidons d'essence, moufles de luxe.

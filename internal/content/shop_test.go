@@ -82,7 +82,10 @@ func TestRealShop(t *testing.T) {
 	if _, ok := byID["journal_des_anciens"]; ok {
 		t.Fatal("journal des anciens must not be sold")
 	}
-	if len(c.Shop) < 10 {
-		t.Fatalf("catalog too small: %d", len(c.Shop))
+	if len(c.Shop) != 13 {
+		t.Fatalf("want 13 entries, got %d", len(c.Shop))
+	}
+	if m := byID["malle_de_rosiesite"]; len(m.Items) != 6 || m.Price != 2000 {
+		t.Fatalf("malle: %+v", m)
 	}
 }

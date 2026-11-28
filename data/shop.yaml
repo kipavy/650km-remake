@@ -38,6 +38,13 @@
   items: {calot_en_cuir: 1, veste_en_cuir: 1, pantalon_en_cuir: 1, chaussettes_en_cuir: 1, gant_droit_en_cuir: 1, gant_gauche_en_cuir: 1, hache_rudimentaire: 1}
   source: guess
   note: "Prix inconnu. Premier palier (équipement de cuir et hache rudimentaire, accessibles par la couture) : 1000 points, environ 25 graines."
+- id: malle_de_rosiesite
+  name: Malle de rosiesite
+  section: Packs d'équipements
+  price: 2000
+  items: {capuche_en_peau_d_ours_blanc: 1, veste_en_peau_d_ours_blanc: 1, pantalon_en_peau_d_ours_blanc: 1, bottes_en_peau_d_ours_blanc: 1, griffe_gauche_d_ours_blanc: 1, griffe_droite_d_ours_blanc: 1}
+  source: guess
+  note: "Prix inconnu. Kit de combat en peau d'ours blanc (6 pièces dont deux griffes) créé par le joueur Rosiesite : 2000 points, entre l'armure en os et la panoplie de Rackham, comme les autres kits de 3e palier."
 - id: coffret_de_l_armure_en_os
   name: Coffret de l'armure en os
   section: Packs d'équipements

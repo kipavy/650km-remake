@@ -105,7 +105,7 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 	if err != nil {
 		return nil, nil, err
 	}
-	raws = append(raws, clothes(src)...)
+	raws = append(raws, clothes(src, log)...)
 
 	recipeFrom := map[string]rawItem{}
 	kept := map[string]rawItem{}
@@ -430,7 +430,7 @@ func bookRef(cell string) string {
 }
 
 // clothes parses Vêtements.wiki, whose tables have one column per item.
-func clothes(src string) []rawItem {
+func clothes(src string, log *Log) []rawItem {
 	var out []rawItem
 	for _, s := range sections(src) {
 		ref := bookRef(strings.SplitN(s.Body, "{|", 2)[0])
@@ -448,6 +448,10 @@ func clothes(src string) []rawItem {
 				name := wikitext.PlainText(table[0][j])
 				if name == "" {
 					continue
+				}
+				if name == "Veste en cuir" && strings.Contains(cellAt(rows[""], j), "Pantalonours.gif") {
+					log.Add("Vêtements", "colonne de pantalon intitulée \"Veste en cuir\" sur Vêtements.wiki (peau d'ours blanc) ; renommée Pantalon en peau d'ours blanc")
+					name = "Pantalon en peau d'ours blanc"
 				}
 				it := rawItem{Page: "Vêtements", BookRef: ref}
 				it.ID, it.Name, it.Category, it.Source = ID(name), name, "clothing", "wiki"

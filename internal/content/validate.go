@@ -309,6 +309,7 @@ func (c *Content) Validate() error {
 		id := e.ID
 		if id == "" {
 			v.add("shop.yaml", fmt.Sprintf("#%d", i), "empty id")
+			continue
 		} else if seen[id] {
 			v.add("shop.yaml", id, "duplicate id")
 		}

@@ -599,3 +599,17 @@ func TestDiseaseConfigMatchesData(t *testing.T) {
 		t.Error("eau salée must be safe")
 	}
 }
+
+func TestDataBearPants(t *testing.T) {
+	c, err := content.Load("../../data")
+	if err != nil {
+		t.Fatal(err)
+	}
+	p := c.Items["pantalon_en_peau_d_ours_blanc"]
+	if p.Slot != "jambes" || p.Defense != 15 || p.Durability != 40 || p.Image != "Pantalonours.gif" {
+		t.Fatalf("pantalon en peau d'ours blanc: %+v", p)
+	}
+	if c.Items["veste_en_cuir"].Slot != "corps" {
+		t.Fatalf("veste en cuir clobbered: %+v", c.Items["veste_en_cuir"])
+	}
+}
