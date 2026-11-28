@@ -1,26 +1,72 @@
-{{define "content"}}
-{{template "flash" .Flash}}
-<div id="campement">
-    <fieldset>
-        <legend>Campement</legend>
-        {{if .HasCamp}}<p>Votre campement est en <b>{{.CampCoord}}</b>.{{if not .AtCamp}} Rendez-vous sur place pour utiliser ses équipements.{{end}}</p>
-        {{else}}<p>Vous n'avez pas encore de campement.</p>{{end}}
-    </fieldset>
-    <fieldset>
-        <legend>Équipements</legend>
-        {{if .Gear}}<ul>
-            {{range .Gear}}<li>{{if .Image}}<img src="{{.Image}}" alt="" width="25" height="25" /> {{end}}{{.Name}} : {{if .Owned}}possédé{{else}}non possédé{{end}}</li>
-            {{end}}
-        </ul>{{else}}<p>Aucun équipement de campement.</p>{{end}}
-    </fieldset>
-    {{/* joueur/pages/…goto-jeu_fabriquer_campement.html_id_405 : h2 + .souligne + #actions-disponibles, un a[href=/jeu/actionner.html?id=<n>]
-         par action (img 60x60, padding 5px). guess : <n> est notre retro_id ; le résultat est dans le bloc flash ci-dessus. */}}
-    {{if .AtCamp}}<h2>Actions disponibles</h2>
-    <div class="souligne"></div>
-    <div id="actions-disponibles">
-        {{range .Actions}}<a href="/jeu/actionner.html?id={{.RetroID}}">{{if .Image}}<img title="" onmouseover="affiche('','{{.Name}}')" onmouseout="affiche('cache')" src="{{.Image}}" width="60" height="60" alt="{{.Name}}" style="padding: 5px;">{{else}}{{.Name}}{{end}}</a>
+{{/*
+  Page campement. Sources : sources/retro/2026-11-28-jeu/pages/jeu/campement.html (sans campement : l'image pasdecampement.jpg seule) ;
+  joueur/pages crawl-jeu_campement.html (avec campement, « Constructions disponibles ») et …goto-jeu_fabriquer_campement.html_id_405
+  (#information « Vous avez fabriqué 1 hamac », « Actions disponibles », « Elements de votre campement »).
+  guess : le résultat d'une action est écrit dans #information (le rétro n'a que celui d'une fabrication sous les yeux), sans image ;
+  les actions n'y sont offertes qu'au campement ; la sécurité ne compte que l'abri de fortune ; le lien actionner.html?id=<n> porte
+  notre retro_id (le rétro y met l'id de l'élément, ex. 6644).
+*/}}{{define "content"}}
+{{if not .HasCamp}}<img src="/media/7/images/pasdecampement.jpg" alt="" />{{else}}
+<div id="campement-informations">
+    <div id="maladie">
+        <div class="text">Résistance aux maladies :</div>
+        <div class="nombre">0%</div>
+    </div>
+    <div id="feu">
+        <div class="text">Durée du feu de camp :</div>
+        <div class="nombre">éteint</div>
+    </div>
+    <div id="securite">
+        <div class="text">Sécurité du campement :</div>
+        <div class="nombre">{{.Security}}</div>
+    </div>
+    <div id="information" style=" overflow-y: auto; overflow-x: hidden;">
+        {{range .Info}}<div class="text"{{if .Error}} style="color: #cd4f41;"{{end}}>
+            {{.Text}}{{if .Bold}}<br><b>{{.Bold}}</b>{{end}}
+        </div>
         {{end}}
     </div>
-    <div style="clear: both;"></div>{{end}}
 </div>
-{{end}}
+<div style="clear: both;"></div>
+{{if .Actions}}<h2>Actions disponibles</h2>
+<div class="souligne"></div>
+<div id="actions-disponibles">
+    {{range .Actions}}<a href="/jeu/actionner.html?id={{.RetroID}}">{{if .Image}}<img title="" onmouseover="affiche('','{{.Name}}')" onmouseout="affiche('cache')" src="{{.Image}}" width="60" height="60" alt="{{.Name}}" style="padding: 5px;">{{else}}{{.Name}}{{end}}</a>
+    {{end}}
+</div>
+<div style="clear: both;"></div>{{end}}
+{{if .Elements}}<h2>Elements de votre campement</h2>
+<div class="souligne"></div>
+<div class="habitat">
+    {{range .Elements}}<div class="campement-element-{{.Side}}">
+        <img title="" style="display: block; margin-right:5px; float: left;" onmouseover="affiche('','{{.Name}}')" onmouseout="affiche('cache')" src="{{.Image}}" alt="{{.Name}}">
+        <div class="campement-element-description">{{range $i, $l := .Desc}}{{if $i}} <br> {{end}}{{$l}}{{end}}</div>
+        <div class="campement-element-unite">
+        </div>
+    </div>
+    {{end}}
+</div>
+<div style="clear: both;"></div>{{end}}
+{{if .Builds}}<h2>Constructions disponibles</h2>
+<div class="souligne"></div>
+<div class="habitat">
+    {{range .Builds}}<div class="campement-element-{{.Side}}">
+        <img title="" style="display: block; margin-right:5px; float: left;" onmouseover="affiche('','{{.Name}}')" onmouseout="affiche('cache')" src="{{.Image}}" alt="{{.Name}}">
+        <div class="campement-element-description">{{range $i, $l := .Desc}}{{if $i}} <br> {{end}}{{$l}}{{end}}</div>
+        <div class="campement-element-unite">
+            {{range .Costs}}<div class="campement-element-sous-unite">
+                <img title="" style="display: block; margin-right:5px; float: left;" onmouseover="affiche('','<b>{{.Name}}</b><br/>{{.Stock}} en stock')" onmouseout="affiche('cache')" src="{{.Image}}" alt="{{.Name}}">{{.Qty}}
+            </div>
+            {{end}}<br>
+            <div class="campement-element-evolution">
+                <div class="lien-construire">
+                    <a href="/jeu/fabriquer_campement.html?id={{.ID}}">Construire</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    {{end}}
+</div>
+<div style="clear: both;"></div>{{end}}
+<div style="height: 1px;"></div>
+{{end}}{{end}}

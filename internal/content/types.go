@@ -93,6 +93,11 @@ type Action struct {
 // MoveRetroIDs are the retro ids of the 8 move arrows (a#d36..a#d43 of jouer.html, [J]jouer.html:603-613), by direction.
 var MoveRetroIDs = map[string]int{"no": 36, "n": 37, "ne": 38, "e": 39, "o": 40, "so": 41, "s": 42, "se": 43}
 
+// CampBuildRetroIDs are the retro ids of the camp elements the player builds from campement.html
+// (GET /jeu/fabriquer_campement.html?id=<id>), by item: the id is the one of the object in the retro
+// (joueur/pages crawl-jeu_campement.html: abri de fortune 73). The hamac (405) is not listed: the remake still gives it with the camp.
+var CampBuildRetroIDs = map[string]int{"abri_de_fortune": 73}
+
 // The built-in actions (dolphin trip, coma exit) are not in the data files; their guessed retro ids come from this range.
 const BuiltinRetroIDMin, BuiltinRetroIDMax = 1990, 1999
 

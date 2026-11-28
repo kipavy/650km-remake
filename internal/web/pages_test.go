@@ -268,20 +268,16 @@ func TestEquipForm(t *testing.T) {
 func TestCampementPage(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
-	body := e.get(t, c, "/jeu/campement.html")
-	if !strings.Contains(body, "Vous n'avez pas encore de campement") {
-		t.Error("no-camp notice missing")
-	}
 	e.h.(*server).content.Actions["se_laver"] = content.Action{ID: "se_laver", RetroID: 4000, RetroIDSource: "guess", Name: "Se laver", Kind: "wash", CampOnly: true, Vital: content.Hygiene, Min: 5, Max: 5}
 	e.setState(t, func(s *game.State) { p := s.Pos; s.Camp = &p })
-	body = e.get(t, c, "/jeu/campement.html")
-	for _, want := range []string{"B2", `<div id="actions-disponibles">`, `<a href="/jeu/actionner.html?id=4000">`} {
+	body := e.get(t, c, "/jeu/campement.html")
+	for _, want := range []string{`<div id="campement-informations">`, "Résistance aux maladies :", "Durée du feu de camp :", "Sécurité du campement :", `<div id="actions-disponibles">`, `<a href="/jeu/actionner.html?id=4000">`} {
 		if !strings.Contains(body, want) {
 			t.Errorf("campement lacks %q", want)
 		}
 	}
-	if strings.Contains(body, `action="/jeu/action.html"`) {
-		t.Error("campement still posts actions")
+	if strings.Contains(body, `action="/jeu/action.html"`) || strings.Contains(body, "pasdecampement.jpg") {
+		t.Error("campement still posts actions, or shows the no-camp image")
 	}
 	e.setState(t, func(s *game.State) { s.Pos = game.Pos{Island: "test", Row: 3, Col: 3} })
 	if strings.Contains(e.get(t, c, "/jeu/campement.html"), `actionner.html`) {

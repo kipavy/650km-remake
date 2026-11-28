@@ -2,6 +2,7 @@ package game
 
 import (
 	"fmt"
+	"strings"
 	"time"
 
 	"km650/internal/config"
@@ -100,5 +101,65 @@ func equip(s *State, c *content.Content, item string) error {
 	}
 	startWear(s, c, item) // kept across unequip and re-equip
 	s.Equipped[it.Slot] = item
+	return nil
+}
+
+// Build advances the clocks and builds one camp element (an item of category camp with a recipe) from the camp page.
+// The retro takes no energy for it (campement.html, « Vous avez fabriqué 1 hamac »). A refusal leaves s untouched.
+func Build(s *State, c *content.Content, cfg config.Config, item string, now time.Time) (Result, error) {
+	w := clone(*s)
+	Advance(&w, c, cfg, now)
+	res := Result{}
+	if err := build(&w, c, item, &res); err != nil {
+		return Result{}, err
+	}
+	pruneWear(&w)
+	*s = w
+	return res, nil
+}
+
+func build(s *State, c *content.Content, item string, res *Result) error {
+	if s.InComa {
+		return refuse("Vous êtes dans le coma.")
+	}
+	if s.Camp == nil {
+		return refuse("Vous n'avez pas de campement.")
+	}
+	if c.Items[item].Category != "camp" {
+		return refuse("Cette construction n'existe pas.")
+	}
+	var rec content.Recipe
+	found := false
+	for _, r := range c.Recipes {
+		if r.Item == item {
+			rec, found = r, true
+			break
+		}
+	}
+	if !found {
+		return refuse("Cette construction n'existe pas.")
+	}
+	if s.Inventory[item] > 0 {
+		return refuse("Vous possédez déjà cet élément.")
+	}
+	if !owns(s, rec.Book) {
+		return refuse("Il vous manque le livre nécessaire.")
+	}
+	for id, q := range rec.Needs {
+		if s.Inventory[id] < q {
+			return refuse("Il vous manque des ingrédients.")
+		}
+	}
+	for id, q := range rec.Needs {
+		if s.Inventory[id] -= q; s.Inventory[id] <= 0 {
+			delete(s.Inventory, id)
+		}
+	}
+	if s.Inventory == nil {
+		s.Inventory = map[string]int{}
+	}
+	s.Inventory[item] = 1
+	res.Found = map[string]int{item: 1}
+	res.Messages = append(res.Messages, "Vous avez fabriqué 1 "+strings.ToLower(Name(c, item)))
 	return nil
 }

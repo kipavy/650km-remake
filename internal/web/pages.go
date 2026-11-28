@@ -28,6 +28,7 @@ type pageBase struct {
 	IsAdmin        bool
 	Active         string        // id of the current #menu-jeu icon, "" when none
 	Player         *playerChrome // nil outside a player's pages (admin)
+	ComaMap        bool          // coma.html: clic_carte.jpg instead of the mini-map
 }
 
 // menuIcons maps a page to its #menu-jeu icon; jouer.html has none (capture of the retro, jouer.html).
@@ -562,17 +563,62 @@ func (s *server) craftPost() http.HandlerFunc {
 
 // ---- campement ----
 
-type campGear struct {
+// campement.html, after sources/retro/2026-11-28-jeu/pages/jeu/campement.html (no camp: pasdecampement.jpg alone) and the
+// pages of the autonomous player (joueur/pages crawl-jeu_campement.html, …goto-jeu_fabriquer_campement.html_id_405).
+
+type campElement struct {
+	ID          int // retro id of the construction (fabriquer_campement.html?id=)
 	Name, Image string
-	Owned       bool
+	Desc        []string
+	Side        string // gauche or droit
+	Costs       []campCost
+}
+
+type campCost struct {
+	Name, Image string
+	Qty         int
+	Stock       int
+}
+
+// campInfoLine is a line of #information: the fabrication result (« Vous avez fabriqué <b>1 abri de fortune</b> »).
+type campInfoLine struct {
+	Text, Bold string
+	Error      bool
 }
 
 type campementData struct {
 	pageBase
 	HasCamp, AtCamp bool
-	CampCoord       string
-	Gear            []campGear
+	Security        int
+	Info            []campInfoLine
 	Actions         []actionView
+	Elements        []campElement
+	Builds          []campElement
+}
+
+const builtPrefix = "Vous avez fabriqué "
+
+// campDescriptions are the retro texts of the camp elements seen in a capture; the others have none (guess).
+var campDescriptions = map[string][]string{
+	"hamac":           {"Cet élément de campement débloque une action qui vous permet de récupérer 100% d'énergie une fois par jour."},
+	"abri_de_fortune": {"Un abri rudimentaire.", "Sécurité du campement : +5 points."},
+}
+
+var campCostOrder = []string{"feuille", "pierre", "bois"}
+
+func campCostRank(id string) int {
+	if i := slices.Index(campCostOrder, id); i >= 0 {
+		return i
+	}
+	return len(campCostOrder)
+}
+
+// campSecurity is the security of the camp. guess: only the abri de fortune (+5 points, retro text) counts.
+func campSecurity(st *game.State) int {
+	if st.Inventory["abri_de_fortune"] > 0 {
+		return 5
+	}
+	return 0
 }
 
 func (s *server) campement(w http.ResponseWriter, r *http.Request) {
@@ -582,25 +628,75 @@ func (s *server) campement(w http.ResponseWriter, r *http.Request) {
 	}
 	c := s.content
 	d := campementData{pageBase: s.base(w, r, &st)}
-	if st.Camp != nil {
-		d.HasCamp = true
-		d.CampCoord = content.CellLabel(st.Camp.Row, st.Camp.Col)
-		d.AtCamp = *st.Camp == st.Pos
-	}
-	seen := map[string]bool{}
-	addGear := func(id string) {
-		if id != "" && !seen[id] {
-			seen[id] = true
-			d.Gear = append(d.Gear, campGear{Name: s.name(id), Image: s.image(id), Owned: st.Inventory[id] > 0})
+	if f := d.Flash; f != nil {
+		d.Flash = nil
+		for _, m := range f.Messages {
+			l := campInfoLine{Text: m, Error: f.Error}
+			if rest, ok := strings.CutPrefix(m, builtPrefix); ok {
+				l.Text, l.Bold = builtPrefix, rest
+			}
+			d.Info = append(d.Info, l)
 		}
 	}
-	addGear(game.NapItem)
-	for _, a := range c.Actions {
-		if a.CampOnly {
-			addGear(a.Requires)
+	if st.Camp == nil {
+		s.render(w, "campement", d)
+		return
+	}
+	d.HasCamp = true
+	d.AtCamp = *st.Camp == st.Pos
+	d.Security = campSecurity(&st)
+	var ids []string
+	for id, it := range c.Items {
+		if it.Category == "camp" && st.Inventory[id] > 0 {
+			ids = append(ids, id)
 		}
 	}
-	sort.Slice(d.Gear, func(i, j int) bool { return d.Gear[i].Name < d.Gear[j].Name })
+	sort.Strings(ids)
+	for _, id := range ids {
+		d.Elements = append(d.Elements, campElement{Name: strings.ToLower(s.name(id)), Image: s.image(id), Desc: campDescriptions[id]})
+	}
+	var builds []string
+	for id := range content.CampBuildRetroIDs {
+		builds = append(builds, id)
+	}
+	sort.Slice(builds, func(i, j int) bool {
+		return content.CampBuildRetroIDs[builds[i]] < content.CampBuildRetroIDs[builds[j]]
+	})
+	for _, id := range builds {
+		if st.Inventory[id] > 0 {
+			continue
+		}
+		for _, rec := range c.Recipes {
+			if rec.Item != id {
+				continue
+			}
+			e := campElement{ID: content.CampBuildRetroIDs[id], Name: strings.ToLower(s.name(id)), Image: s.image(id), Desc: campDescriptions[id]}
+			var needs []string
+			for need := range rec.Needs {
+				needs = append(needs, need)
+			}
+			slices.SortFunc(needs, func(a, b string) int { // the retro lists feuille, pierre, bois
+				ra, rb := campCostRank(a), campCostRank(b)
+				if ra != rb {
+					return ra - rb
+				}
+				return strings.Compare(a, b)
+			})
+			for _, need := range needs {
+				e.Costs = append(e.Costs, campCost{Name: strings.ToLower(s.name(need)), Image: s.image(need), Qty: rec.Needs[need], Stock: st.Inventory[need]})
+			}
+			d.Builds = append(d.Builds, e)
+			break
+		}
+	}
+	for _, list := range [][]campElement{d.Elements, d.Builds} {
+		for i := range list {
+			list[i].Side = "gauche"
+			if i%2 == 1 {
+				list[i].Side = "droit"
+			}
+		}
+	}
 	if d.AtCamp {
 		for _, a := range game.Available(&st, c, s.cfg, s.now()) {
 			if a.CampOnly || a.Kind == "nap" {
@@ -609,6 +705,48 @@ func (s *server) campement(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 	s.render(w, "campement", d)
+}
+
+// fabriquerCampement is GET /jeu/fabriquer_campement.html?id=<n>, the « Construire » link of campement.html (as the retro).
+// A GET that changes the state: refused cross-site like action.html. It builds the element and goes back to the camp page,
+// which shows the result (the retro prints it on the answer itself; a redirect keeps a reload from replaying the link).
+func (s *server) fabriquerCampement(w http.ResponseWriter, r *http.Request) {
+	if crossSite(r) {
+		http.Error(w, "Requête refusée.", http.StatusForbidden)
+		return
+	}
+	done := func(f flash) { redirectFlash(w, r, "/jeu/campement.html", f) }
+	item, id := "", 0
+	if n, err := strconv.Atoi(r.URL.Query().Get("id")); err == nil {
+		id = n
+	}
+	for it, rid := range content.CampBuildRetroIDs {
+		if rid == id {
+			item = it
+		}
+	}
+	if item == "" {
+		done(flash{Error: true, Messages: []string{"Construction inconnue."}})
+		return
+	}
+	uid, _ := currentUser(r)
+	var res game.Result
+	err := s.st.WithPlayer(uid, func(p *game.State) error {
+		game.Repair(p, s.content)
+		var err error
+		res, err = game.Build(p, s.content, s.cfg, item, s.now())
+		return err
+	})
+	switch {
+	case errors.Is(err, game.ErrRefused):
+		done(flash{Error: true, Messages: []string{refusalText(err)}})
+	case errors.Is(err, store.ErrNoPlayer):
+		http.Redirect(w, r, "/jeu/jouer.html", http.StatusSeeOther)
+	case err != nil:
+		s.serverError(w, err)
+	default:
+		done(flash{Messages: res.Messages})
+	}
 }
 
 // ---- aptitudes ----
@@ -709,7 +847,6 @@ var bientotPages = []string{"amis", "messagerie", "trocs", "extras", "goodies", 
 // pageRedirects sends the retro pages whose content already exists elsewhere to its section, until tasks 5 and 6
 // give them their own page (302, fixed targets).
 var pageRedirects = map[string]string{
-	"/jeu/objectifs.html":    "/jeu/jouer.html#objectifs",
 	"/jeu/artefacts.html":    "/jeu/inventaire.html#artefacts",
 	"/jeu/livres.html":       "/jeu/inventaire.html#livres",
 	"/jeu/equipement.html":   "/jeu/inventaire.html#equipements",

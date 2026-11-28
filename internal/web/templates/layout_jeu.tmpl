@@ -66,7 +66,7 @@
         </div>
         <ul id="menu-extras">
             {{/* Source : [J]jouer.html:63-405. oc() ouvre la grande carte en popup (divers.js) ; le href garde la page sans JS (guess). */}}
-            {{with .Player}}<div id="bloc-carte">{{template "bloc_carte" $}}</div>{{end}}
+            {{if .ComaMap}}{{/* [C]coma.html:60-76 : pendant le coma, l'image clic_carte.jpg remplace la mini-carte */}}<div id="bloc-carte"><li id="carteli"><a href="#" onclick="oc();"><div id="carte"><img src="/media/7/images/clic_carte.jpg" width="90" height="90" alt="" /></div></a></li></div>{{else}}{{with .Player}}<div id="bloc-carte">{{template "bloc_carte" $}}</div>{{end}}{{end}}
             {{/* guess : les pages sociales (Amis, Messagerie, Trocs, Mini-jeux, Fond d'écran) renvoient vers « Bientôt » */}}
             <li><a href="/jeu/jouer.html">Jouer</a></li>
             <li><a href="/jeu/amis.html">Amis</a></li>

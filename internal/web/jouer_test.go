@@ -327,11 +327,14 @@ func TestJouerLevelUpButton(t *testing.T) {
 	if strings.Contains(form, `type="image"`) || !strings.Contains(form, `<button type="submit"`) || !strings.Contains(form, "objectif_passeniveau.jpg") {
 		t.Errorf("level-up form is not a <button> around the image:\n%s", form)
 	}
-	f := e.postTo(t, c, "/jeu/niveau_suivant.html", "/jeu/jouer.html", url.Values{})
+	f := e.postTo(t, c, "/jeu/niveau_suivant.html", "/jeu/objectifs.html", url.Values{})
 	if fl, _ := decodeFlash(f.Value); fl.Error || e.state(t).Level != 2 {
 		t.Errorf("level-up refused or not done (level %d)", e.state(t).Level)
 	}
-	if !strings.Contains(e.get(t, c, "/jeu/jouer.html", f), "Niveau 1 - Objectifs restants") {
+	if page := e.get(t, c, "/jeu/objectifs.html", f); !strings.Contains(page, "Vous passez au niveau 2") || !strings.Contains(page, "<b>niveau 1</b>") {
+		t.Error("the objectives page does not show the new level after the passage")
+	}
+	if !strings.Contains(e.get(t, c, "/jeu/jouer.html"), "Niveau 1 - Objectifs restants") {
 		t.Error("the second level is not shown as « Niveau 1 »")
 	}
 }

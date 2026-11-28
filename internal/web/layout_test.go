@@ -7,6 +7,9 @@ import (
 	"regexp"
 	"strings"
 	"testing"
+	"time"
+
+	"km650/internal/game"
 )
 
 const captureDir = "../../sources/retro/2026-11-28-jeu/"
@@ -198,7 +201,7 @@ func TestNoForbiddenRetroContent(t *testing.T) {
 	c := e.player(t)
 	var pages []string
 	for _, p := range jeuPages {
-		if p == "admin" || p == "nouveau" || p == "bientot" {
+		if p == "admin" || p == "nouveau" || p == "bientot" || p == "coma" {
 			continue // /admin/ is checked below; the others are templates, not URLs
 		}
 		pages = append(pages, "/jeu/"+p+".html")
@@ -211,6 +214,10 @@ func TestNoForbiddenRetroContent(t *testing.T) {
 			t.Errorf("%s contains %q", p, m)
 		}
 	}
+	e.setState(t, func(s *game.State) { s.InComa, s.ComaUntil = true, e.clock.Add(time.Hour) })
+	if m := forbidden.FindString(e.get(t, c, "/jeu/coma.html")); m != "" {
+		t.Errorf("coma.html contains %q", m)
+	}
 	if m := forbidden.FindString(e.get(t, e.admin(t), "/admin/")); m != "" {
 		t.Errorf("/admin/ contains %q", m)
 	}
@@ -220,7 +227,6 @@ func TestPageRedirects(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
 	want := map[string]string{
-		"/jeu/objectifs.html":    "/jeu/jouer.html#objectifs",
 		"/jeu/artefacts.html":    "/jeu/inventaire.html#artefacts",
 		"/jeu/livres.html":       "/jeu/inventaire.html#livres",
 		"/jeu/equipement.html":   "/jeu/inventaire.html#equipements",

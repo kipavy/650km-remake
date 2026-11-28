@@ -119,6 +119,10 @@ func (s *server) ajaxAction(w http.ResponseWriter, r *http.Request) {
 		if st, ok = s.stateForAjax(w, r); !ok {
 			return
 		}
+		if st.InComa {
+			s.rawr(w, "1", "true") // already in a coma: the page reloads and goes to coma.html
+			return
+		}
 	} else if st.InComa {
 		s.rawr(w, "1", "true") // the page reloads and shows the coma (jouer.html, then coma.html)
 		return

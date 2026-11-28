@@ -1,0 +1,36 @@
+{{/*
+  Page coma. Source : sources/retro/2026-11-28-coma/pages/jeu/coma.html:268-309 (ISO-8859-15). La durée et les statistiques au réveil
+  viennent de la configuration (le texte du rétro : une heure, 100/50/50/50/50). guess : le texte avant la fin du coma
+  (la capture est celle d'un compte déjà réveillable) et le message d'erreur d'une sortie trop tôt.
+*/}}{{define "content"}}
+{{template "flash" .Flash}}
+<div id="coma-gauche">
+    <h2>Coma</h2>
+    <div class="souligne5"></div>
+    <p style="text-align:justify"><br />
+    Vous êtes dans le coma suite à une attaque puissante ou à une maladie. La durée du coma est {{.Duration}}. Une fois ce laps de temps écoulé, vous pourrez vous réveiller pour vous retrouver immédiatement dans votre campement.	</p>
+    <p><br />Quand vous vous réveillerez, vous aurez les statistiques suivantes: </p><br />
+    {{range $i, $w := .Wake}}<span class="bold_vert">{{$w.Name}}: {{$w.Value}}% </span>{{if lt $i 4}}|
+    {{end}}{{end}}
+    <br/><br/>
+    <p>De plus, votre coma ne vous aura fait perdre aucune ressource</p>
+</div>
+<div id="coma-droit">
+    <img src="/media/7/images/combat_mort_joueur.gif" alt="" />
+</div>
+<div id="coma-bas">
+    <h2>Avancement de la phase de réveil</h2>
+    <div class="souligne5"></div>
+    <div style="margin-top: 10px; margin-bottom: 10px;">
+        {{if .Ready}}<b>Vous pouvez à présent sortir du coma</b>{{else}}<b>Vous pourrez sortir du coma dans {{.Left}}</b>{{end}}
+    </div>
+    {{if .Ready}}<div class="img-option">
+        <div class="sous-img-option" style="padding: 0; margin: 0;">
+            <a href="/jeu/sortir_coma.html">
+                <img style="padding: 0; margin: 0;" src="/media/7/images/sortir_coma.jpg" alt="Sortir du coma" />
+            </a>
+        </div>
+    </div>{{end}}
+</div>
+<div class="spacer2"></div>
+{{end}}

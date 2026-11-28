@@ -417,20 +417,14 @@ func TestEquippedItemReplacesSilhouette(t *testing.T) {
 	}
 }
 
-func TestComaMessageInResultAreaAndLogShownOnce(t *testing.T) {
+func TestLogShownOnceInResultArea(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
 	e.setState(t, func(s *game.State) {
-		s.InComa = true
-		s.ComaUntil = e.clock.Add(3 * time.Hour)
 		s.Log = []string{"Vous sombrez dans le coma."}
 	})
 	body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String()
-	i := strings.Index(body, `<div id="maladie">`)
 	j := strings.Index(body, `<div id="resultat">`)
-	if i < 0 || j < i || !strings.Contains(body[i:j], "Vous êtes dans le coma jusqu'au") {
-		t.Fatalf("coma message not in #maladie")
-	}
 	if !strings.Contains(body[j:], "Vous sombrez dans le coma.") {
 		t.Error("log line not in #resultat")
 	}

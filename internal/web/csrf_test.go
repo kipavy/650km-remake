@@ -34,7 +34,7 @@ func TestCSRFFailureWithSessionRedirects(t *testing.T) {
 		"/jeu/inventaire.html":     "/jeu/inventaire.html",
 		"/jeu/aptitudes.html":      "/jeu/aptitudes.html",
 		"/jeu/niveau.html":         "/jeu/aptitudes.html",
-		"/jeu/niveau_suivant.html": "/jeu/jouer.html",
+		"/jeu/niveau_suivant.html": "/jeu/objectifs.html",
 		"/jeu/se_nourrir.html":     "/jeu/jouer.html",
 	} {
 		expectExpired(t, e.do(t, "POST", path, url.Values{"_csrf": {"stale"}, "action": {"ramasser_des_feuilles"}}, c), page)
