@@ -1,0 +1,32 @@
+{{define "content"}}
+{{/* guess : la lecture d'un message n'est pas capturée. Sous-menu de [J]messagerie.html:271-275 ; cadre #lire-message,
+     .courrier-lire, #courrier-sujet, #courrier-contenu et #courrier-expediteur de style.css. */}}
+{{template "flash" .Flash}}
+<div style="height: 15px;"></div>
+
+<div id="menu-fabrication">
+    - <a href="/jeu/messagerie.html?id=0">Reçus</a>
+    | <a href="/jeu/messagerie.html?id=1">Envoyés</a>
+    -
+</div>
+
+<div id="lire-message" style="height: auto; min-height: 255px;">
+    <div class="menu-messages">
+        <div class="courrier-table">
+            <div class="courrier-enveloppe"></div>
+            <div class="courrier-lire">{{if .Received}}De : {{.From}}{{else}}À : {{.Msg.To}}{{end}} — {{.Date}}</div>
+        </div>
+    </div>
+    <div id="courrier-sujet">{{.Msg.Subject}}</div>
+    <div id="courrier-contenu" style="white-space: pre-wrap;">{{.Msg.Body}}</div>
+    <div id="courrier-expediteur">{{if .Received}}{{.From}}{{end}}</div>
+    <div style="clear: both;"></div>
+</div>
+<div style="width: 700px; text-align: center; margin-top: 10px;">
+    {{if .CanReply}}<a href="/jeu/ecrire_message.html?re={{.Msg.ID}}">Répondre</a> | {{end}}
+    <form method="post" action="/jeu/supprimer_message.html" style="display:inline"><input type="hidden" name="_csrf" value="{{.CSRF}}" /><input type="hidden" name="id" value="{{.Msg.ID}}" /><input type="submit" value="Supprimer" class="submit" /></form>
+    | <a href="/jeu/messagerie.html">Retour à la messagerie</a>
+</div>
+<div class="spacer2" ></div>
+<div style="height: 1px;"></div>
+{{end}}
