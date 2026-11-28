@@ -1,10 +1,15 @@
 package web
 
 import (
+	"errors"
+	"fmt"
+	"log"
 	"net/http"
+	"strconv"
 	"time"
 
 	"km650/internal/content"
+	"km650/internal/game"
 )
 
 func (s *server) requireAdmin(next http.Handler) http.Handler {
@@ -28,15 +33,18 @@ type inviteView struct {
 }
 
 type playerView struct {
+	UID                  int64
 	Login, Island, Coord string
+	ShopPoints           int
 	Level                int
 	Corrupt              bool
 }
 
 type adminData struct {
 	pageBase
-	Invites []inviteView
-	Players []playerView
+	Invites  []inviteView
+	Players  []playerView
+	GrantMax int
 }
 
 func (s *server) admin(w http.ResponseWriter, r *http.Request) {
@@ -50,7 +58,7 @@ func (s *server) admin(w http.ResponseWriter, r *http.Request) {
 		s.serverError(w, err)
 		return
 	}
-	d := adminData{pageBase: s.base(w, r, nil)}
+	d := adminData{pageBase: s.base(w, r, nil), GrantMax: s.cfg.Shop.GrantMax}
 	for _, i := range invites {
 		d.Invites = append(d.Invites, inviteView{
 			Code: i.Code, UsedBy: i.UsedByLogin, Created: i.CreatedAt.In(s.cfg.Location).Format(time.DateTime),
@@ -62,10 +70,10 @@ func (s *server) admin(w http.ResponseWriter, r *http.Request) {
 			island = p.Island
 		}
 		if p.Corrupt {
-			d.Players = append(d.Players, playerView{Login: p.Login, Corrupt: true})
+			d.Players = append(d.Players, playerView{UID: p.UID, Login: p.Login, Corrupt: true})
 			continue
 		}
-		d.Players = append(d.Players, playerView{Login: p.Login, Island: island, Coord: content.CellLabel(p.Row, p.Col), Level: p.Level})
+		d.Players = append(d.Players, playerView{UID: p.UID, Login: p.Login, Island: island, Coord: content.CellLabel(p.Row, p.Col), Level: p.Level, ShopPoints: p.ShopPoints})
 	}
 	s.render(w, "admin", d)
 }
@@ -81,4 +89,61 @@ func (s *server) adminInvite(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	redirectFlash(w, r, "/admin/", flash{Messages: []string{"Invitation créée : " + code}})
+}
+
+// adminPoints grants shop points to one player (joueur = user id) or to every player (joueur = tous).
+func (s *server) adminPoints(w http.ResponseWriter, r *http.Request) {
+	if !guardPost(w, r, "/admin/") {
+		return
+	}
+	fail := func(msg string) { redirectFlash(w, r, "/admin/", flash{Error: true, Messages: []string{msg}}) }
+	f, bad := formFields(r.PostForm, "joueur", "points")
+	if bad != "" {
+		fail(bad)
+		return
+	}
+	points, err := strconv.Atoi(f["points"])
+	if err != nil || points < 1 || points > s.cfg.Shop.GrantMax {
+		fail(fmt.Sprintf("Montant invalide : entre 1 et %d points.", s.cfg.Shop.GrantMax))
+		return
+	}
+	if f["joueur"] == "tous" {
+		n, err := s.st.GrantShopPointsAll(s.cfg, points)
+		if err != nil {
+			log.Printf("admin: grant to all: %v", err)
+			fail(fmt.Sprintf("%d points donnés à %d joueurs ; certains n'ont rien reçu (voir le journal du serveur).", points, n))
+			return
+		}
+		redirectFlash(w, r, "/admin/", flash{Messages: []string{fmt.Sprintf("%d points donnés à %d joueurs.", points, n)}})
+		return
+	}
+	uid, err := strconv.ParseInt(f["joueur"], 10, 64)
+	if err != nil {
+		fail("Joueur inconnu.")
+		return
+	}
+	players, err := s.st.ListPlayers()
+	if err != nil {
+		s.serverError(w, err)
+		return
+	}
+	login := ""
+	for _, p := range players {
+		if p.UID == uid {
+			login = p.Login
+		}
+	}
+	if login == "" {
+		fail("Joueur inconnu.")
+		return
+	}
+	err = s.st.GrantShopPoints(uid, s.cfg, points)
+	switch {
+	case errors.Is(err, game.ErrRefused):
+		fail(refusalText(err))
+	case err != nil:
+		s.serverError(w, err)
+	default:
+		redirectFlash(w, r, "/admin/", flash{Messages: []string{fmt.Sprintf("%d points donnés à %s.", points, login)}})
+	}
 }

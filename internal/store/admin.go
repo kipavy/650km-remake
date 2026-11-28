@@ -19,12 +19,13 @@ type Invite struct {
 }
 
 type PlayerSummary struct {
-	UID      int64
-	Login    string
-	Level    int
-	Island   string
-	Row, Col int
-	Corrupt  bool // state_json could not be decoded
+	UID        int64
+	Login      string
+	Level      int
+	Island     string
+	Row, Col   int
+	ShopPoints int
+	Corrupt    bool // state_json could not be decoded
 }
 
 // ListInvites returns every invitation, newest first.
@@ -71,7 +72,7 @@ func (s *Store) ListPlayers() ([]PlayerSummary, error) {
 			out = append(out, p)
 			continue
 		}
-		p.Level, p.Island, p.Row, p.Col = st.Level, st.Pos.Island, st.Pos.Row, st.Pos.Col
+		p.Level, p.Island, p.Row, p.Col, p.ShopPoints = st.Level, st.Pos.Island, st.Pos.Row, st.Pos.Col, st.ShopPoints
 		out = append(out, p)
 	}
 	return out, rows.Err()

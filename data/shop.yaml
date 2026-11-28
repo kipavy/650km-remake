@@ -1,6 +1,7 @@
 # Boutique du remake : fichier écrit à la main (non généré par l'extracteur).
 # Prix en points fictifs, sans lien avec de l'argent réel. Sections reprises du Grimoire
-# (texte d'accueil : artefacts, packs d'équipements, pets de lapin, graines de guarana).
+# (texte d'accueil : artefacts, packs d'équipements, pets de lapin, graines de guarana) ;
+# ordre des sections : celui de la boutique rétro capturée le 28/11/2026 (guarana, puis pets de lapin).
 # source forum = prix attesté dans les annonces du jeu ; guess = prix déduit, voir note.
 # Barème des déductions : 1 graine de guarana = 40 points (200 points les 5).
 - id: graines_de_guarana
@@ -17,6 +18,13 @@
   items: {sachet_de_the: 3}
   source: guess
   note: "Jamais vendu seul à un prix connu (offert avec 5 graines pour 200 points pendant les ruines). Le thé (+30 % d'énergie) vaut moins que la graine (+50 %, 40 points) : environ 33 points le sachet, soit 100 points les 3."
+- id: pet_de_lapin
+  name: Pet de lapin
+  section: Pets de lapin
+  price: 300
+  items: {pet_de_lapin: 1}
+  source: guess
+  note: "Prix inconnu. Il sort du coma, un service pratique mais ponctuel : même prix que le souvenir du printemps (300 points), sous le premier équipement."
 - id: arbuste_a_guarana
   name: Arbuste à guarana
   section: Artefacts
@@ -24,13 +32,6 @@
   items: {arbuste_a_guarana: 1}
   source: forum
   note: "6000 points depuis le 10/03/2010 (3000 pendant l'été 2011). Retiré de la vente en février 2013 ; gardé en vente ici car le remake vise la fin de la V2 et le propriétaire veut la boutique complète."
-- id: pet_de_lapin
-  name: Pet de lapin
-  section: Artefacts
-  price: 300
-  items: {pet_de_lapin: 1}
-  source: guess
-  note: "Prix inconnu. Il sort du coma, un service pratique mais ponctuel : même prix que le souvenir du printemps (300 points), sous le premier équipement."
 - id: valise_d_habits_du_survivant
   name: Valise d'habits du survivant
   section: Packs d'équipements

@@ -19,7 +19,7 @@ type pageTemplate = template.Template
 
 var (
 	publicPages = []string{"accueil", "inscription", "reglement", "confidentialite"}
-	jeuPages    = []string{"jouer", "nouveau", "inventaire", "fabrication", "campement", "aptitudes", "carte", "admin"}
+	jeuPages    = []string{"jouer", "nouveau", "inventaire", "fabrication", "campement", "aptitudes", "carte", "admin", "boutique"}
 )
 
 func loadTemplates() map[string]*pageTemplate {
