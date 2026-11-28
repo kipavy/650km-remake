@@ -56,7 +56,9 @@ func newLiveHandler(path string, cfg config.Config, c *content.Content, st *stor
 	return l, nil
 }
 
-func (l *liveHandler) ServeHTTP(w http.ResponseWriter, r *http.Request) { l.cur.Load().h.ServeHTTP(w, r) }
+func (l *liveHandler) ServeHTTP(w http.ResponseWriter, r *http.Request) {
+	l.cur.Load().h.ServeHTTP(w, r)
+}
 
 // build makes a version and checks it answers /healthz with 200.
 func (l *liveHandler) build(cfg config.Config, c *content.Content, cfgHash string) (*liveVersion, error) {

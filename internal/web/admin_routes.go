@@ -17,5 +17,8 @@ func (s *server) adminRoutes() {
 	s.handle("POST /admin/joueur", admin(s.adminJoueurPost))
 	s.handle("GET /admin/journal", admin(s.adminJournal))
 	s.handle("POST /admin/recharger", admin(s.adminReload))
+	s.handle("POST /admin/monde/evenement", admin(s.adminWorldTrigger()))
+	s.handle("POST /admin/monde/programmer", admin(s.adminWorldSchedule()))
+	s.handle("POST /admin/monde/ruines", admin(s.adminWorldRuins()))
 	s.handle("GET /healthz", http.HandlerFunc(s.healthz)) // no session: answers ok and the versions only
 }

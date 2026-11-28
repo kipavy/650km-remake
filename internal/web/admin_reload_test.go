@@ -23,7 +23,7 @@ func (f *fakeReloader) Reload() error {
 	return f.err
 }
 
-func (f *fakeReloader) Revert() error { f.reverts++; return nil }
+func (f *fakeReloader) Revert() error    { f.reverts++; return nil }
 func (f *fakeReloader) Info() ReloadInfo { return f.info }
 
 func TestAdminReloadRoute(t *testing.T) {

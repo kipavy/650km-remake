@@ -1,0 +1,27 @@
+{{define "bloc_admin_monde"}}
+    <fieldset>
+        <legend>Monde vivant</legend>
+        {{with .World}}{{if .Available}}
+        <p>Événement en cours : {{if .CurrentEvent}}{{.CurrentEvent}}{{else}}aucun{{end}}. Ruines : {{if .RuinsOpenUntil}}ouvertes jusqu'au {{.RuinsOpenUntil}}{{else}}fermées{{end}}.</p>
+        {{if .Events}}<table>
+            <tr><th>Événement</th><th>Prochaine date (Paris)</th><th>État</th><th></th></tr>
+            {{range .Events}}<tr><td>{{.Name}} (<code>{{.ID}}</code>)</td><td>{{if .Next}}{{.Next}}{{else}}—{{end}}</td><td>{{if .Active}}en cours{{end}}</td>
+                <td><form action="/admin/monde/evenement" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="id" value="{{.ID}}" /><input type="submit" class="submit" value="Déclencher maintenant" /></form></td></tr>
+            {{end}}
+        </table>
+        <form action="/admin/monde/programmer" method="post">
+            <input type="hidden" name="_csrf" value="{{$.CSRF}}" />
+            Programmer <select name="id">{{range .Events}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>
+            le <input type="datetime-local" name="quand" min="{{.MinSchedule}}" /> (heure de Paris)
+            <input type="submit" class="submit" value="Programmer" />
+        </form>{{else}}<p>Aucun événement.</p>{{end}}
+        <form action="/admin/monde/ruines" method="post">
+            <input type="hidden" name="_csrf" value="{{$.CSRF}}" />
+            <input type="submit" class="submit" value="Ouvrir les ruines" />
+        </form>
+        {{else}}<p>Monde vivant non disponible (plan 4 non fusionné).</p>
+        <input type="submit" class="submit" value="Déclencher un événement" disabled="disabled" />
+        <input type="submit" class="submit" value="Ouvrir les ruines" disabled="disabled" />
+        {{end}}{{end}}
+    </fieldset>
+{{end}}

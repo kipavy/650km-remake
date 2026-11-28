@@ -37,3 +37,11 @@ Branche `plan5-admin`, partie de `main` à `2ffef43` (plan 3b + socle commun). G
 - `ExecReload=/bin/kill -HUP $MAINPID` ajouté à `deploy/650km.service`. SIGHUP → `reloadAudited` (ligne d'audit `reload`, `admin_id = 0`).
 - Planificateur du plan 4 : pas encore fusionné, pas de `Reconfigure` à appeler ; noté dans `DEPLOY.md` (Task 8).
 - **Réserve** : `TestReloadConcurrentRequests` n'a pas pu tourner avec `-race` (pas de compilateur C sur ce LXC, `-race` exige cgo). Il tourne sans `-race` dans la suite normale.
+
+### Task 4 : commandes du monde vivant (événements, ruines)
+
+- Vérification au début de la tâche : `git log main -- internal/world internal/game` ne montre aucun commit du plan 4. Le plan 4 **n'est pas fusionné** : seuls l'interface `web.World` et le stub `noWorld` sont livrés (`internal/web/world.go`).
+- **Reste à faire au merge du plan 4** : écrire `cmd/server/world.go`, adaptateur fin du moteur vers `web.World`, le passer par `web.WithWorld(...)` dans `newLiveHandler(..., opts)` de `cmd/server/main.go`, et ajouter `TestWorldAdapter`. La programmation d'un événement passera par `store.PutWorldOverride` (table `world_overrides`, migration `4a-001-world_overrides`), que le plan 5 **ne crée pas**.
+- Le bloc Monde est le fragment `bloc_admin_monde.tmpl` (et non `admin_monde.tmpl`, qui serait une page). Routes : `POST /admin/monde/evenement`, `POST /admin/monde/programmer` (route propre pour « Programmer », le plan ne la nommait pas), `POST /admin/monde/ruines`.
+- Audit : une ligne par appel du moteur, réussi ou non (`ok`, `erreur`). Les refus du formulaire (id absent de `Events()`, date passée ou mal formée) et le stub n'appellent pas le moteur et n'écrivent pas d'audit.
+- `gofmt` de `cmd/server/reload.go` et `admin_reload_test.go` (oubli de la Task 3) inclus dans ce commit.

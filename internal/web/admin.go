@@ -48,6 +48,7 @@ type adminData struct {
 	Players  []playerView
 	GrantMax int
 	Reload   *reloadView // nil without a Reloader
+	World    worldView
 }
 
 func (s *server) admin(w http.ResponseWriter, r *http.Request) {
@@ -61,7 +62,7 @@ func (s *server) admin(w http.ResponseWriter, r *http.Request) {
 		s.serverError(w, err)
 		return
 	}
-	d := adminData{pageBase: s.base(w, r, nil), GrantMax: s.cfg.Shop.GrantMax, Reload: s.reloadView()}
+	d := adminData{pageBase: s.base(w, r, nil), GrantMax: s.cfg.Shop.GrantMax, Reload: s.reloadView(), World: s.worldView()}
 	for _, i := range invites {
 		v := inviteView{Code: i.Code, Note: i.Note, UsedBy: i.UsedByLogin, Created: i.CreatedAt.In(s.cfg.Location).Format(time.DateTime)}
 		if !i.RevokedAt.IsZero() {

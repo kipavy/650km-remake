@@ -12,6 +12,7 @@ import (
 // adminOptions are the hooks the admin receives from cmd/server.
 type adminOptions struct {
 	reloader Reloader
+	world    World // nil: noWorld
 }
 
 // ReloadInfo describes the version in service and the last reload attempt.
