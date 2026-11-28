@@ -1,0 +1,661 @@
+#carte {width:90px;height:90px;border:solid #9b856d 1px;}
+#carte .element {float:left;display:block;width:10px;height:10px;margin:0;padding:0;font-size:0;}
+#carte #position-actuelle {margin:0;padding:0;width:10px;height:10px;margin-left:-10px;float:left;}
+#carte #image-campement {margin:0;padding:0;width:10px;height:10px;margin-left:-10px;float:left;}
+#menu-extras li#carteli {padding-bottom:10px;height:95px;#margin-bottom:-3px;}
+
+.Inaho-A4 {background:url(../../images/carte/inaho.gif) 0 -10px no-repeat;} 
+.Inaho-I6 {background:url(../../images/carte/inaho.gif) 0 -30px no-repeat;} 
+.Inaho-D5 {background:url(../../images/carte/inaho.gif) 0 -50px no-repeat;} 
+.Inaho-H8 {background:url(../../images/carte/inaho.gif) 0 -70px no-repeat;} 
+.Inaho-A2 {background:url(../../images/carte/inaho.gif) 0 -90px no-repeat;} 
+.Inaho-C9 {background:url(../../images/carte/inaho.gif) 0 -110px no-repeat;} 
+.Inaho-C2 {background:url(../../images/carte/inaho.gif) 0 -130px no-repeat;} 
+.Inaho-D1 {background:url(../../images/carte/inaho.gif) 0 -150px no-repeat;} 
+.Inaho-H6 {background:url(../../images/carte/inaho.gif) 0 -170px no-repeat;} 
+.Inaho-G8 {background:url(../../images/carte/inaho.gif) 0 -190px no-repeat;} 
+.Inaho-D3 {background:url(../../images/carte/inaho.gif) 0 -210px no-repeat;} 
+.Inaho-B3 {background:url(../../images/carte/inaho.gif) 0 -230px no-repeat;} 
+.Inaho-D7 {background:url(../../images/carte/inaho.gif) 0 -250px no-repeat;} 
+.Inaho-G3 {background:url(../../images/carte/inaho.gif) 0 -270px no-repeat;} 
+.Inaho-E1 {background:url(../../images/carte/inaho.gif) 0 -290px no-repeat;} 
+.Inaho-A6 {background:url(../../images/carte/inaho.gif) 0 -310px no-repeat;} 
+.Inaho-I4 {background:url(../../images/carte/inaho.gif) 0 -330px no-repeat;} 
+.Inaho-E5 {background:url(../../images/carte/inaho.gif) 0 -350px no-repeat;} 
+.Inaho-E3 {background:url(../../images/carte/inaho.gif) 0 -370px no-repeat;} 
+.Inaho-B5 {background:url(../../images/carte/inaho.gif) 0 -390px no-repeat;} 
+.Inaho-F2 {background:url(../../images/carte/inaho.gif) 0 -410px no-repeat;} 
+.Inaho-A9 {background:url(../../images/carte/inaho.gif) 0 -430px no-repeat;} 
+.Inaho-I3 {background:url(../../images/carte/inaho.gif) 0 -450px no-repeat;} 
+.Inaho-C1 {background:url(../../images/carte/inaho.gif) 0 -470px no-repeat;} 
+.Inaho-G7 {background:url(../../images/carte/inaho.gif) 0 -490px no-repeat;} 
+.Inaho-G6 {background:url(../../images/carte/inaho.gif) 0 -510px no-repeat;} 
+.Inaho-E4 {background:url(../../images/carte/inaho.gif) 0 -530px no-repeat;} 
+.Inaho-D4 {background:url(../../images/carte/inaho.gif) 0 -550px no-repeat;} 
+.Inaho-E9 {background:url(../../images/carte/inaho.gif) 0 -570px no-repeat;} 
+.Inaho-A7 {background:url(../../images/carte/inaho.gif) 0 -590px no-repeat;} 
+.Inaho-D2 {background:url(../../images/carte/inaho.gif) 0 -610px no-repeat;} 
+.Inaho-G2 {background:url(../../images/carte/inaho.gif) 0 -630px no-repeat;} 
+.Inaho-I2 {background:url(../../images/carte/inaho.gif) 0 -650px no-repeat;} 
+.Inaho-A5 {background:url(../../images/carte/inaho.gif) 0 -670px no-repeat;} 
+.Inaho-C3 {background:url(../../images/carte/inaho.gif) 0 -690px no-repeat;} 
+.Inaho-B8 {background:url(../../images/carte/inaho.gif) 0 -710px no-repeat;} 
+.Inaho-H3 {background:url(../../images/carte/inaho.gif) 0 -730px no-repeat;} 
+.Inaho-H1 {background:url(../../images/carte/inaho.gif) 0 -750px no-repeat;} 
+.Inaho-F9 {background:url(../../images/carte/inaho.gif) 0 -770px no-repeat;} 
+.Inaho-F4 {background:url(../../images/carte/inaho.gif) 0 -790px no-repeat;} 
+.Inaho-G9 {background:url(../../images/carte/inaho.gif) 0 -810px no-repeat;} 
+.Inaho-C7 {background:url(../../images/carte/inaho.gif) 0 -830px no-repeat;} 
+.Inaho-G5 {background:url(../../images/carte/inaho.gif) 0 -850px no-repeat;} 
+.Inaho-F3 {background:url(../../images/carte/inaho.gif) 0 -870px no-repeat;} 
+.Inaho-E6 {background:url(../../images/carte/inaho.gif) 0 -890px no-repeat;} 
+.Inaho-E8 {background:url(../../images/carte/inaho.gif) 0 -910px no-repeat;} 
+.Inaho-I9 {background:url(../../images/carte/inaho.gif) 0 -930px no-repeat;} 
+.Inaho-C4 {background:url(../../images/carte/inaho.gif) 0 -950px no-repeat;} 
+.Inaho-E7 {background:url(../../images/carte/inaho.gif) 0 -970px no-repeat;} 
+.Inaho-A8 {background:url(../../images/carte/inaho.gif) 0 -990px no-repeat;} 
+.Inaho-B9 {background:url(../../images/carte/inaho.gif) 0 -1010px no-repeat;} 
+.Inaho-I8 {background:url(../../images/carte/inaho.gif) 0 -1030px no-repeat;} 
+.Inaho-G1 {background:url(../../images/carte/inaho.gif) 0 -1050px no-repeat;} 
+.Inaho-C6 {background:url(../../images/carte/inaho.gif) 0 -1070px no-repeat;} 
+.Inaho-B2 {background:url(../../images/carte/inaho.gif) 0 -1090px no-repeat;} 
+.Inaho-G4 {background:url(../../images/carte/inaho.gif) 0 -1110px no-repeat;} 
+.Inaho-H5 {background:url(../../images/carte/inaho.gif) 0 -1130px no-repeat;} 
+.Inaho-F7 {background:url(../../images/carte/inaho.gif) 0 -1150px no-repeat;} 
+.Inaho-B4 {background:url(../../images/carte/inaho.gif) 0 -1170px no-repeat;} 
+.Inaho-C8 {background:url(../../images/carte/inaho.gif) 0 -1190px no-repeat;} 
+.Inaho-D6 {background:url(../../images/carte/inaho.gif) 0 -1210px no-repeat;} 
+.Inaho-I1 {background:url(../../images/carte/inaho.gif) 0 -1230px no-repeat;} 
+.Inaho-H4 {background:url(../../images/carte/inaho.gif) 0 -1250px no-repeat;} 
+.Inaho-F1 {background:url(../../images/carte/inaho.gif) 0 -1270px no-repeat;} 
+.Inaho-D9 {background:url(../../images/carte/inaho.gif) 0 -1290px no-repeat;} 
+.Inaho-F8 {background:url(../../images/carte/inaho.gif) 0 -1310px no-repeat;} 
+.Inaho-D8 {background:url(../../images/carte/inaho.gif) 0 -1330px no-repeat;} 
+.Inaho-B7 {background:url(../../images/carte/inaho.gif) 0 -1350px no-repeat;} 
+.Inaho-I7 {background:url(../../images/carte/inaho.gif) 0 -1370px no-repeat;} 
+.Inaho-B1 {background:url(../../images/carte/inaho.gif) 0 -1390px no-repeat;} 
+.Inaho-F5 {background:url(../../images/carte/inaho.gif) 0 -1410px no-repeat;} 
+.Inaho-A3 {background:url(../../images/carte/inaho.gif) 0 -1430px no-repeat;} 
+.Inaho-B6 {background:url(../../images/carte/inaho.gif) 0 -1450px no-repeat;} 
+.Inaho-A1 {background:url(../../images/carte/inaho.gif) 0 -1470px no-repeat;} 
+.Inaho-C5 {background:url(../../images/carte/inaho.gif) 0 -1490px no-repeat;} 
+.Inaho-H9 {background:url(../../images/carte/inaho.gif) 0 -1510px no-repeat;} 
+.Inaho-H7 {background:url(../../images/carte/inaho.gif) 0 -1530px no-repeat;} 
+.Inaho-E2 {background:url(../../images/carte/inaho.gif) 0 -1550px no-repeat;} 
+.Inaho-F6 {background:url(../../images/carte/inaho.gif) 0 -1570px no-repeat;} 
+.Inaho-H2 {background:url(../../images/carte/inaho.gif) 0 -1590px no-repeat;} 
+.Inaho-I5 {background:url(../../images/carte/inaho.gif) 0 -1610px no-repeat;} 
+
+.Karaho-A4 {background:url(../../images/carte/karaho.gif) 0 -10px no-repeat;} 
+.Karaho-I6 {background:url(../../images/carte/karaho.gif) 0 -30px no-repeat;} 
+.Karaho-D5 {background:url(../../images/carte/karaho.gif) 0 -50px no-repeat;} 
+.Karaho-H8 {background:url(../../images/carte/karaho.gif) 0 -70px no-repeat;} 
+.Karaho-A2 {background:url(../../images/carte/karaho.gif) 0 -90px no-repeat;} 
+.Karaho-C9 {background:url(../../images/carte/karaho.gif) 0 -110px no-repeat;} 
+.Karaho-C2 {background:url(../../images/carte/karaho.gif) 0 -130px no-repeat;} 
+.Karaho-D1 {background:url(../../images/carte/karaho.gif) 0 -150px no-repeat;} 
+.Karaho-H6 {background:url(../../images/carte/karaho.gif) 0 -170px no-repeat;} 
+.Karaho-G8 {background:url(../../images/carte/karaho.gif) 0 -190px no-repeat;} 
+.Karaho-D3 {background:url(../../images/carte/karaho.gif) 0 -210px no-repeat;} 
+.Karaho-B3 {background:url(../../images/carte/karaho.gif) 0 -230px no-repeat;} 
+.Karaho-D7 {background:url(../../images/carte/karaho.gif) 0 -250px no-repeat;} 
+.Karaho-G3 {background:url(../../images/carte/karaho.gif) 0 -270px no-repeat;} 
+.Karaho-E1 {background:url(../../images/carte/karaho.gif) 0 -290px no-repeat;} 
+.Karaho-A6 {background:url(../../images/carte/karaho.gif) 0 -310px no-repeat;} 
+.Karaho-I4 {background:url(../../images/carte/karaho.gif) 0 -330px no-repeat;} 
+.Karaho-E5 {background:url(../../images/carte/karaho.gif) 0 -350px no-repeat;} 
+.Karaho-E3 {background:url(../../images/carte/karaho.gif) 0 -370px no-repeat;} 
+.Karaho-B5 {background:url(../../images/carte/karaho.gif) 0 -390px no-repeat;} 
+.Karaho-F2 {background:url(../../images/carte/karaho.gif) 0 -410px no-repeat;} 
+.Karaho-A9 {background:url(../../images/carte/karaho.gif) 0 -430px no-repeat;} 
+.Karaho-I3 {background:url(../../images/carte/karaho.gif) 0 -450px no-repeat;} 
+.Karaho-C1 {background:url(../../images/carte/karaho.gif) 0 -470px no-repeat;} 
+.Karaho-G7 {background:url(../../images/carte/karaho.gif) 0 -490px no-repeat;} 
+.Karaho-G6 {background:url(../../images/carte/karaho.gif) 0 -510px no-repeat;} 
+.Karaho-E4 {background:url(../../images/carte/karaho.gif) 0 -530px no-repeat;} 
+.Karaho-D4 {background:url(../../images/carte/karaho.gif) 0 -550px no-repeat;} 
+.Karaho-E9 {background:url(../../images/carte/karaho.gif) 0 -570px no-repeat;} 
+.Karaho-A7 {background:url(../../images/carte/karaho.gif) 0 -590px no-repeat;} 
+.Karaho-D2 {background:url(../../images/carte/karaho.gif) 0 -610px no-repeat;} 
+.Karaho-G2 {background:url(../../images/carte/karaho.gif) 0 -630px no-repeat;} 
+.Karaho-I2 {background:url(../../images/carte/karaho.gif) 0 -650px no-repeat;} 
+.Karaho-A5 {background:url(../../images/carte/karaho.gif) 0 -670px no-repeat;} 
+.Karaho-C3 {background:url(../../images/carte/karaho.gif) 0 -690px no-repeat;} 
+.Karaho-B8 {background:url(../../images/carte/karaho.gif) 0 -710px no-repeat;} 
+.Karaho-H3 {background:url(../../images/carte/karaho.gif) 0 -730px no-repeat;} 
+.Karaho-H1 {background:url(../../images/carte/karaho.gif) 0 -750px no-repeat;} 
+.Karaho-F9 {background:url(../../images/carte/karaho.gif) 0 -770px no-repeat;} 
+.Karaho-F4 {background:url(../../images/carte/karaho.gif) 0 -790px no-repeat;} 
+.Karaho-G9 {background:url(../../images/carte/karaho.gif) 0 -810px no-repeat;} 
+.Karaho-C7 {background:url(../../images/carte/karaho.gif) 0 -830px no-repeat;} 
+.Karaho-G5 {background:url(../../images/carte/karaho.gif) 0 -850px no-repeat;} 
+.Karaho-F3 {background:url(../../images/carte/karaho.gif) 0 -870px no-repeat;} 
+.Karaho-E6 {background:url(../../images/carte/karaho.gif) 0 -890px no-repeat;} 
+.Karaho-E8 {background:url(../../images/carte/karaho.gif) 0 -910px no-repeat;} 
+.Karaho-I9 {background:url(../../images/carte/karaho.gif) 0 -930px no-repeat;} 
+.Karaho-C4 {background:url(../../images/carte/karaho.gif) 0 -950px no-repeat;} 
+.Karaho-E7 {background:url(../../images/carte/karaho.gif) 0 -970px no-repeat;} 
+.Karaho-A8 {background:url(../../images/carte/karaho.gif) 0 -990px no-repeat;} 
+.Karaho-B9 {background:url(../../images/carte/karaho.gif) 0 -1010px no-repeat;} 
+.Karaho-I8 {background:url(../../images/carte/karaho.gif) 0 -1030px no-repeat;} 
+.Karaho-G1 {background:url(../../images/carte/karaho.gif) 0 -1050px no-repeat;} 
+.Karaho-C6 {background:url(../../images/carte/karaho.gif) 0 -1070px no-repeat;} 
+.Karaho-B2 {background:url(../../images/carte/karaho.gif) 0 -1090px no-repeat;} 
+.Karaho-G4 {background:url(../../images/carte/karaho.gif) 0 -1110px no-repeat;} 
+.Karaho-H5 {background:url(../../images/carte/karaho.gif) 0 -1130px no-repeat;} 
+.Karaho-F7 {background:url(../../images/carte/karaho.gif) 0 -1150px no-repeat;} 
+.Karaho-B4 {background:url(../../images/carte/karaho.gif) 0 -1170px no-repeat;} 
+.Karaho-C8 {background:url(../../images/carte/karaho.gif) 0 -1190px no-repeat;} 
+.Karaho-D6 {background:url(../../images/carte/karaho.gif) 0 -1210px no-repeat;} 
+.Karaho-I1 {background:url(../../images/carte/karaho.gif) 0 -1230px no-repeat;} 
+.Karaho-H4 {background:url(../../images/carte/karaho.gif) 0 -1250px no-repeat;} 
+.Karaho-F1 {background:url(../../images/carte/karaho.gif) 0 -1270px no-repeat;} 
+.Karaho-D9 {background:url(../../images/carte/karaho.gif) 0 -1290px no-repeat;} 
+.Karaho-F8 {background:url(../../images/carte/karaho.gif) 0 -1310px no-repeat;} 
+.Karaho-D8 {background:url(../../images/carte/karaho.gif) 0 -1330px no-repeat;} 
+.Karaho-B7 {background:url(../../images/carte/karaho.gif) 0 -1350px no-repeat;} 
+.Karaho-I7 {background:url(../../images/carte/karaho.gif) 0 -1370px no-repeat;} 
+.Karaho-B1 {background:url(../../images/carte/karaho.gif) 0 -1390px no-repeat;} 
+.Karaho-F5 {background:url(../../images/carte/karaho.gif) 0 -1410px no-repeat;} 
+.Karaho-A3 {background:url(../../images/carte/karaho.gif) 0 -1430px no-repeat;} 
+.Karaho-B6 {background:url(../../images/carte/karaho.gif) 0 -1450px no-repeat;} 
+.Karaho-A1 {background:url(../../images/carte/karaho.gif) 0 -1470px no-repeat;} 
+.Karaho-C5 {background:url(../../images/carte/karaho.gif) 0 -1490px no-repeat;} 
+.Karaho-H9 {background:url(../../images/carte/karaho.gif) 0 -1510px no-repeat;} 
+.Karaho-H7 {background:url(../../images/carte/karaho.gif) 0 -1530px no-repeat;} 
+.Karaho-E2 {background:url(../../images/carte/karaho.gif) 0 -1550px no-repeat;} 
+.Karaho-F6 {background:url(../../images/carte/karaho.gif) 0 -1570px no-repeat;} 
+.Karaho-H2 {background:url(../../images/carte/karaho.gif) 0 -1590px no-repeat;} 
+.Karaho-I5 {background:url(../../images/carte/karaho.gif) 0 -1610px no-repeat;} 
+
+.Melanah-A4 {background:url(../../images/carte/melanah.gif) 0 -10px no-repeat;} 
+.Melanah-I6 {background:url(../../images/carte/melanah.gif) 0 -30px no-repeat;} 
+.Melanah-D5 {background:url(../../images/carte/melanah.gif) 0 -50px no-repeat;} 
+.Melanah-H8 {background:url(../../images/carte/melanah.gif) 0 -70px no-repeat;} 
+.Melanah-A2 {background:url(../../images/carte/melanah.gif) 0 -90px no-repeat;} 
+.Melanah-C9 {background:url(../../images/carte/melanah.gif) 0 -110px no-repeat;} 
+.Melanah-C2 {background:url(../../images/carte/melanah.gif) 0 -130px no-repeat;} 
+.Melanah-D1 {background:url(../../images/carte/melanah.gif) 0 -150px no-repeat;} 
+.Melanah-H6 {background:url(../../images/carte/melanah.gif) 0 -170px no-repeat;} 
+.Melanah-G8 {background:url(../../images/carte/melanah.gif) 0 -190px no-repeat;} 
+.Melanah-D3 {background:url(../../images/carte/melanah.gif) 0 -210px no-repeat;} 
+.Melanah-B3 {background:url(../../images/carte/melanah.gif) 0 -230px no-repeat;} 
+.Melanah-D7 {background:url(../../images/carte/melanah.gif) 0 -250px no-repeat;} 
+.Melanah-G3 {background:url(../../images/carte/melanah.gif) 0 -270px no-repeat;} 
+.Melanah-E1 {background:url(../../images/carte/melanah.gif) 0 -290px no-repeat;} 
+.Melanah-A6 {background:url(../../images/carte/melanah.gif) 0 -310px no-repeat;} 
+.Melanah-I4 {background:url(../../images/carte/melanah.gif) 0 -330px no-repeat;} 
+.Melanah-E5 {background:url(../../images/carte/melanah.gif) 0 -350px no-repeat;} 
+.Melanah-E3 {background:url(../../images/carte/melanah.gif) 0 -370px no-repeat;} 
+.Melanah-B5 {background:url(../../images/carte/melanah.gif) 0 -390px no-repeat;} 
+.Melanah-F2 {background:url(../../images/carte/melanah.gif) 0 -410px no-repeat;} 
+.Melanah-A9 {background:url(../../images/carte/melanah.gif) 0 -430px no-repeat;} 
+.Melanah-I3 {background:url(../../images/carte/melanah.gif) 0 -450px no-repeat;} 
+.Melanah-C1 {background:url(../../images/carte/melanah.gif) 0 -470px no-repeat;} 
+.Melanah-G7 {background:url(../../images/carte/melanah.gif) 0 -490px no-repeat;} 
+.Melanah-G6 {background:url(../../images/carte/melanah.gif) 0 -510px no-repeat;} 
+.Melanah-E4 {background:url(../../images/carte/melanah.gif) 0 -530px no-repeat;} 
+.Melanah-D4 {background:url(../../images/carte/melanah.gif) 0 -550px no-repeat;} 
+.Melanah-E9 {background:url(../../images/carte/melanah.gif) 0 -570px no-repeat;} 
+.Melanah-A7 {background:url(../../images/carte/melanah.gif) 0 -590px no-repeat;} 
+.Melanah-D2 {background:url(../../images/carte/melanah.gif) 0 -610px no-repeat;} 
+.Melanah-G2 {background:url(../../images/carte/melanah.gif) 0 -630px no-repeat;} 
+.Melanah-I2 {background:url(../../images/carte/melanah.gif) 0 -650px no-repeat;} 
+.Melanah-A5 {background:url(../../images/carte/melanah.gif) 0 -670px no-repeat;} 
+.Melanah-C3 {background:url(../../images/carte/melanah.gif) 0 -690px no-repeat;} 
+.Melanah-B8 {background:url(../../images/carte/melanah.gif) 0 -710px no-repeat;} 
+.Melanah-H3 {background:url(../../images/carte/melanah.gif) 0 -730px no-repeat;} 
+.Melanah-H1 {background:url(../../images/carte/melanah.gif) 0 -750px no-repeat;} 
+.Melanah-F9 {background:url(../../images/carte/melanah.gif) 0 -770px no-repeat;} 
+.Melanah-F4 {background:url(../../images/carte/melanah.gif) 0 -790px no-repeat;} 
+.Melanah-G9 {background:url(../../images/carte/melanah.gif) 0 -810px no-repeat;} 
+.Melanah-C7 {background:url(../../images/carte/melanah.gif) 0 -830px no-repeat;} 
+.Melanah-G5 {background:url(../../images/carte/melanah.gif) 0 -850px no-repeat;} 
+.Melanah-F3 {background:url(../../images/carte/melanah.gif) 0 -870px no-repeat;} 
+.Melanah-E6 {background:url(../../images/carte/melanah.gif) 0 -890px no-repeat;} 
+.Melanah-E8 {background:url(../../images/carte/melanah.gif) 0 -910px no-repeat;} 
+.Melanah-I9 {background:url(../../images/carte/melanah.gif) 0 -930px no-repeat;} 
+.Melanah-C4 {background:url(../../images/carte/melanah.gif) 0 -950px no-repeat;} 
+.Melanah-E7 {background:url(../../images/carte/melanah.gif) 0 -970px no-repeat;} 
+.Melanah-A8 {background:url(../../images/carte/melanah.gif) 0 -990px no-repeat;} 
+.Melanah-B9 {background:url(../../images/carte/melanah.gif) 0 -1010px no-repeat;} 
+.Melanah-I8 {background:url(../../images/carte/melanah.gif) 0 -1030px no-repeat;} 
+.Melanah-G1 {background:url(../../images/carte/melanah.gif) 0 -1050px no-repeat;} 
+.Melanah-C6 {background:url(../../images/carte/melanah.gif) 0 -1070px no-repeat;} 
+.Melanah-B2 {background:url(../../images/carte/melanah.gif) 0 -1090px no-repeat;} 
+.Melanah-G4 {background:url(../../images/carte/melanah.gif) 0 -1110px no-repeat;} 
+.Melanah-H5 {background:url(../../images/carte/melanah.gif) 0 -1130px no-repeat;} 
+.Melanah-F7 {background:url(../../images/carte/melanah.gif) 0 -1150px no-repeat;} 
+.Melanah-B4 {background:url(../../images/carte/melanah.gif) 0 -1170px no-repeat;} 
+.Melanah-C8 {background:url(../../images/carte/melanah.gif) 0 -1190px no-repeat;} 
+.Melanah-D6 {background:url(../../images/carte/melanah.gif) 0 -1210px no-repeat;} 
+.Melanah-I1 {background:url(../../images/carte/melanah.gif) 0 -1230px no-repeat;} 
+.Melanah-H4 {background:url(../../images/carte/melanah.gif) 0 -1250px no-repeat;} 
+.Melanah-F1 {background:url(../../images/carte/melanah.gif) 0 -1270px no-repeat;} 
+.Melanah-D9 {background:url(../../images/carte/melanah.gif) 0 -1290px no-repeat;} 
+.Melanah-F8 {background:url(../../images/carte/melanah.gif) 0 -1310px no-repeat;} 
+.Melanah-D8 {background:url(../../images/carte/melanah.gif) 0 -1330px no-repeat;} 
+.Melanah-B7 {background:url(../../images/carte/melanah.gif) 0 -1350px no-repeat;} 
+.Melanah-I7 {background:url(../../images/carte/melanah.gif) 0 -1370px no-repeat;} 
+.Melanah-B1 {background:url(../../images/carte/melanah.gif) 0 -1390px no-repeat;} 
+.Melanah-F5 {background:url(../../images/carte/melanah.gif) 0 -1410px no-repeat;} 
+.Melanah-A3 {background:url(../../images/carte/melanah.gif) 0 -1430px no-repeat;} 
+.Melanah-B6 {background:url(../../images/carte/melanah.gif) 0 -1450px no-repeat;} 
+.Melanah-A1 {background:url(../../images/carte/melanah.gif) 0 -1470px no-repeat;} 
+.Melanah-C5 {background:url(../../images/carte/melanah.gif) 0 -1490px no-repeat;} 
+.Melanah-H9 {background:url(../../images/carte/melanah.gif) 0 -1510px no-repeat;} 
+.Melanah-H7 {background:url(../../images/carte/melanah.gif) 0 -1530px no-repeat;} 
+.Melanah-E2 {background:url(../../images/carte/melanah.gif) 0 -1550px no-repeat;} 
+.Melanah-F6 {background:url(../../images/carte/melanah.gif) 0 -1570px no-repeat;} 
+.Melanah-H2 {background:url(../../images/carte/melanah.gif) 0 -1590px no-repeat;} 
+.Melanah-I5 {background:url(../../images/carte/melanah.gif) 0 -1610px no-repeat;}
+
+.Mokona-A4 {background:url(../../images/carte/mokona.gif) 0 -10px no-repeat;} 
+.Mokona-I6 {background:url(../../images/carte/mokona.gif) 0 -30px no-repeat;} 
+.Mokona-D5 {background:url(../../images/carte/mokona.gif) 0 -50px no-repeat;} 
+.Mokona-H8 {background:url(../../images/carte/mokona.gif) 0 -70px no-repeat;} 
+.Mokona-A2 {background:url(../../images/carte/mokona.gif) 0 -90px no-repeat;} 
+.Mokona-C9 {background:url(../../images/carte/mokona.gif) 0 -110px no-repeat;} 
+.Mokona-C2 {background:url(../../images/carte/mokona.gif) 0 -130px no-repeat;} 
+.Mokona-D1 {background:url(../../images/carte/mokona.gif) 0 -150px no-repeat;} 
+.Mokona-H6 {background:url(../../images/carte/mokona.gif) 0 -170px no-repeat;} 
+.Mokona-G8 {background:url(../../images/carte/mokona.gif) 0 -190px no-repeat;} 
+.Mokona-D3 {background:url(../../images/carte/mokona.gif) 0 -210px no-repeat;} 
+.Mokona-B3 {background:url(../../images/carte/mokona.gif) 0 -230px no-repeat;} 
+.Mokona-D7 {background:url(../../images/carte/mokona.gif) 0 -250px no-repeat;} 
+.Mokona-G3 {background:url(../../images/carte/mokona.gif) 0 -270px no-repeat;} 
+.Mokona-E1 {background:url(../../images/carte/mokona.gif) 0 -290px no-repeat;} 
+.Mokona-A6 {background:url(../../images/carte/mokona.gif) 0 -310px no-repeat;} 
+.Mokona-I4 {background:url(../../images/carte/mokona.gif) 0 -330px no-repeat;} 
+.Mokona-E5 {background:url(../../images/carte/mokona.gif) 0 -350px no-repeat;} 
+.Mokona-E3 {background:url(../../images/carte/mokona.gif) 0 -370px no-repeat;} 
+.Mokona-B5 {background:url(../../images/carte/mokona.gif) 0 -390px no-repeat;} 
+.Mokona-F2 {background:url(../../images/carte/mokona.gif) 0 -410px no-repeat;} 
+.Mokona-A9 {background:url(../../images/carte/mokona.gif) 0 -430px no-repeat;} 
+.Mokona-I3 {background:url(../../images/carte/mokona.gif) 0 -450px no-repeat;} 
+.Mokona-C1 {background:url(../../images/carte/mokona.gif) 0 -470px no-repeat;} 
+.Mokona-G7 {background:url(../../images/carte/mokona.gif) 0 -490px no-repeat;} 
+.Mokona-G6 {background:url(../../images/carte/mokona.gif) 0 -510px no-repeat;} 
+.Mokona-E4 {background:url(../../images/carte/mokona.gif) 0 -530px no-repeat;} 
+.Mokona-D4 {background:url(../../images/carte/mokona.gif) 0 -550px no-repeat;} 
+.Mokona-E9 {background:url(../../images/carte/mokona.gif) 0 -570px no-repeat;} 
+.Mokona-A7 {background:url(../../images/carte/mokona.gif) 0 -590px no-repeat;} 
+.Mokona-D2 {background:url(../../images/carte/mokona.gif) 0 -610px no-repeat;} 
+.Mokona-G2 {background:url(../../images/carte/mokona.gif) 0 -630px no-repeat;} 
+.Mokona-I2 {background:url(../../images/carte/mokona.gif) 0 -650px no-repeat;} 
+.Mokona-A5 {background:url(../../images/carte/mokona.gif) 0 -670px no-repeat;} 
+.Mokona-C3 {background:url(../../images/carte/mokona.gif) 0 -690px no-repeat;} 
+.Mokona-B8 {background:url(../../images/carte/mokona.gif) 0 -710px no-repeat;} 
+.Mokona-H3 {background:url(../../images/carte/mokona.gif) 0 -730px no-repeat;} 
+.Mokona-H1 {background:url(../../images/carte/mokona.gif) 0 -750px no-repeat;} 
+.Mokona-F9 {background:url(../../images/carte/mokona.gif) 0 -770px no-repeat;} 
+.Mokona-F4 {background:url(../../images/carte/mokona.gif) 0 -790px no-repeat;} 
+.Mokona-G9 {background:url(../../images/carte/mokona.gif) 0 -810px no-repeat;} 
+.Mokona-C7 {background:url(../../images/carte/mokona.gif) 0 -830px no-repeat;} 
+.Mokona-G5 {background:url(../../images/carte/mokona.gif) 0 -850px no-repeat;} 
+.Mokona-F3 {background:url(../../images/carte/mokona.gif) 0 -870px no-repeat;} 
+.Mokona-E6 {background:url(../../images/carte/mokona.gif) 0 -890px no-repeat;} 
+.Mokona-E8 {background:url(../../images/carte/mokona.gif) 0 -910px no-repeat;} 
+.Mokona-I9 {background:url(../../images/carte/mokona.gif) 0 -930px no-repeat;} 
+.Mokona-C4 {background:url(../../images/carte/mokona.gif) 0 -950px no-repeat;} 
+.Mokona-E7 {background:url(../../images/carte/mokona.gif) 0 -970px no-repeat;} 
+.Mokona-A8 {background:url(../../images/carte/mokona.gif) 0 -990px no-repeat;} 
+.Mokona-B9 {background:url(../../images/carte/mokona.gif) 0 -1010px no-repeat;} 
+.Mokona-I8 {background:url(../../images/carte/mokona.gif) 0 -1030px no-repeat;} 
+.Mokona-G1 {background:url(../../images/carte/mokona.gif) 0 -1050px no-repeat;} 
+.Mokona-C6 {background:url(../../images/carte/mokona.gif) 0 -1070px no-repeat;} 
+.Mokona-B2 {background:url(../../images/carte/mokona.gif) 0 -1090px no-repeat;} 
+.Mokona-G4 {background:url(../../images/carte/mokona.gif) 0 -1110px no-repeat;} 
+.Mokona-H5 {background:url(../../images/carte/mokona.gif) 0 -1130px no-repeat;} 
+.Mokona-F7 {background:url(../../images/carte/mokona.gif) 0 -1150px no-repeat;} 
+.Mokona-B4 {background:url(../../images/carte/mokona.gif) 0 -1170px no-repeat;} 
+.Mokona-C8 {background:url(../../images/carte/mokona.gif) 0 -1190px no-repeat;} 
+.Mokona-D6 {background:url(../../images/carte/mokona.gif) 0 -1210px no-repeat;} 
+.Mokona-I1 {background:url(../../images/carte/mokona.gif) 0 -1230px no-repeat;} 
+.Mokona-H4 {background:url(../../images/carte/mokona.gif) 0 -1250px no-repeat;} 
+.Mokona-F1 {background:url(../../images/carte/mokona.gif) 0 -1270px no-repeat;} 
+.Mokona-D9 {background:url(../../images/carte/mokona.gif) 0 -1290px no-repeat;} 
+.Mokona-F8 {background:url(../../images/carte/mokona.gif) 0 -1310px no-repeat;} 
+.Mokona-D8 {background:url(../../images/carte/mokona.gif) 0 -1330px no-repeat;} 
+.Mokona-B7 {background:url(../../images/carte/mokona.gif) 0 -1350px no-repeat;} 
+.Mokona-I7 {background:url(../../images/carte/mokona.gif) 0 -1370px no-repeat;} 
+.Mokona-B1 {background:url(../../images/carte/mokona.gif) 0 -1390px no-repeat;} 
+.Mokona-F5 {background:url(../../images/carte/mokona.gif) 0 -1410px no-repeat;} 
+.Mokona-A3 {background:url(../../images/carte/mokona.gif) 0 -1430px no-repeat;} 
+.Mokona-B6 {background:url(../../images/carte/mokona.gif) 0 -1450px no-repeat;} 
+.Mokona-A1 {background:url(../../images/carte/mokona.gif) 0 -1470px no-repeat;} 
+.Mokona-C5 {background:url(../../images/carte/mokona.gif) 0 -1490px no-repeat;} 
+.Mokona-H9 {background:url(../../images/carte/mokona.gif) 0 -1510px no-repeat;} 
+.Mokona-H7 {background:url(../../images/carte/mokona.gif) 0 -1530px no-repeat;} 
+.Mokona-E2 {background:url(../../images/carte/mokona.gif) 0 -1550px no-repeat;} 
+.Mokona-F6 {background:url(../../images/carte/mokona.gif) 0 -1570px no-repeat;} 
+.Mokona-H2 {background:url(../../images/carte/mokona.gif) 0 -1590px no-repeat;} 
+.Mokona-I5 {background:url(../../images/carte/mokona.gif) 0 -1610px no-repeat;}
+
+.Namoha-A4 {background:url(../../images/carte/namoha.gif) 0 -10px no-repeat;} 
+.Namoha-I6 {background:url(../../images/carte/namoha.gif) 0 -30px no-repeat;} 
+.Namoha-D5 {background:url(../../images/carte/namoha.gif) 0 -50px no-repeat;} 
+.Namoha-H8 {background:url(../../images/carte/namoha.gif) 0 -70px no-repeat;} 
+.Namoha-A2 {background:url(../../images/carte/namoha.gif) 0 -90px no-repeat;} 
+.Namoha-C9 {background:url(../../images/carte/namoha.gif) 0 -110px no-repeat;} 
+.Namoha-C2 {background:url(../../images/carte/namoha.gif) 0 -130px no-repeat;} 
+.Namoha-D1 {background:url(../../images/carte/namoha.gif) 0 -150px no-repeat;} 
+.Namoha-H6 {background:url(../../images/carte/namoha.gif) 0 -170px no-repeat;} 
+.Namoha-G8 {background:url(../../images/carte/namoha.gif) 0 -190px no-repeat;} 
+.Namoha-D3 {background:url(../../images/carte/namoha.gif) 0 -210px no-repeat;} 
+.Namoha-B3 {background:url(../../images/carte/namoha.gif) 0 -230px no-repeat;} 
+.Namoha-D7 {background:url(../../images/carte/namoha.gif) 0 -250px no-repeat;} 
+.Namoha-G3 {background:url(../../images/carte/namoha.gif) 0 -270px no-repeat;} 
+.Namoha-E1 {background:url(../../images/carte/namoha.gif) 0 -290px no-repeat;} 
+.Namoha-A6 {background:url(../../images/carte/namoha.gif) 0 -310px no-repeat;} 
+.Namoha-I4 {background:url(../../images/carte/namoha.gif) 0 -330px no-repeat;} 
+.Namoha-E5 {background:url(../../images/carte/namoha.gif) 0 -350px no-repeat;} 
+.Namoha-E3 {background:url(../../images/carte/namoha.gif) 0 -370px no-repeat;} 
+.Namoha-B5 {background:url(../../images/carte/namoha.gif) 0 -390px no-repeat;} 
+.Namoha-F2 {background:url(../../images/carte/namoha.gif) 0 -410px no-repeat;} 
+.Namoha-A9 {background:url(../../images/carte/namoha.gif) 0 -430px no-repeat;} 
+.Namoha-I3 {background:url(../../images/carte/namoha.gif) 0 -450px no-repeat;} 
+.Namoha-C1 {background:url(../../images/carte/namoha.gif) 0 -470px no-repeat;} 
+.Namoha-G7 {background:url(../../images/carte/namoha.gif) 0 -490px no-repeat;} 
+.Namoha-G6 {background:url(../../images/carte/namoha.gif) 0 -510px no-repeat;} 
+.Namoha-E4 {background:url(../../images/carte/namoha.gif) 0 -530px no-repeat;} 
+.Namoha-D4 {background:url(../../images/carte/namoha.gif) 0 -550px no-repeat;} 
+.Namoha-E9 {background:url(../../images/carte/namoha.gif) 0 -570px no-repeat;} 
+.Namoha-A7 {background:url(../../images/carte/namoha.gif) 0 -590px no-repeat;} 
+.Namoha-D2 {background:url(../../images/carte/namoha.gif) 0 -610px no-repeat;} 
+.Namoha-G2 {background:url(../../images/carte/namoha.gif) 0 -630px no-repeat;} 
+.Namoha-I2 {background:url(../../images/carte/namoha.gif) 0 -650px no-repeat;} 
+.Namoha-A5 {background:url(../../images/carte/namoha.gif) 0 -670px no-repeat;} 
+.Namoha-C3 {background:url(../../images/carte/namoha.gif) 0 -690px no-repeat;} 
+.Namoha-B8 {background:url(../../images/carte/namoha.gif) 0 -710px no-repeat;} 
+.Namoha-H3 {background:url(../../images/carte/namoha.gif) 0 -730px no-repeat;} 
+.Namoha-H1 {background:url(../../images/carte/namoha.gif) 0 -750px no-repeat;} 
+.Namoha-F9 {background:url(../../images/carte/namoha.gif) 0 -770px no-repeat;} 
+.Namoha-F4 {background:url(../../images/carte/namoha.gif) 0 -790px no-repeat;} 
+.Namoha-G9 {background:url(../../images/carte/namoha.gif) 0 -810px no-repeat;} 
+.Namoha-C7 {background:url(../../images/carte/namoha.gif) 0 -830px no-repeat;} 
+.Namoha-G5 {background:url(../../images/carte/namoha.gif) 0 -850px no-repeat;} 
+.Namoha-F3 {background:url(../../images/carte/namoha.gif) 0 -870px no-repeat;} 
+.Namoha-E6 {background:url(../../images/carte/namoha.gif) 0 -890px no-repeat;} 
+.Namoha-E8 {background:url(../../images/carte/namoha.gif) 0 -910px no-repeat;} 
+.Namoha-I9 {background:url(../../images/carte/namoha.gif) 0 -930px no-repeat;} 
+.Namoha-C4 {background:url(../../images/carte/namoha.gif) 0 -950px no-repeat;} 
+.Namoha-E7 {background:url(../../images/carte/namoha.gif) 0 -970px no-repeat;} 
+.Namoha-A8 {background:url(../../images/carte/namoha.gif) 0 -990px no-repeat;} 
+.Namoha-B9 {background:url(../../images/carte/namoha.gif) 0 -1010px no-repeat;} 
+.Namoha-I8 {background:url(../../images/carte/namoha.gif) 0 -1030px no-repeat;} 
+.Namoha-G1 {background:url(../../images/carte/namoha.gif) 0 -1050px no-repeat;} 
+.Namoha-C6 {background:url(../../images/carte/namoha.gif) 0 -1070px no-repeat;} 
+.Namoha-B2 {background:url(../../images/carte/namoha.gif) 0 -1090px no-repeat;} 
+.Namoha-G4 {background:url(../../images/carte/namoha.gif) 0 -1110px no-repeat;} 
+.Namoha-H5 {background:url(../../images/carte/namoha.gif) 0 -1130px no-repeat;} 
+.Namoha-F7 {background:url(../../images/carte/namoha.gif) 0 -1150px no-repeat;} 
+.Namoha-B4 {background:url(../../images/carte/namoha.gif) 0 -1170px no-repeat;} 
+.Namoha-C8 {background:url(../../images/carte/namoha.gif) 0 -1190px no-repeat;} 
+.Namoha-D6 {background:url(../../images/carte/namoha.gif) 0 -1210px no-repeat;} 
+.Namoha-I1 {background:url(../../images/carte/namoha.gif) 0 -1230px no-repeat;} 
+.Namoha-H4 {background:url(../../images/carte/namoha.gif) 0 -1250px no-repeat;} 
+.Namoha-F1 {background:url(../../images/carte/namoha.gif) 0 -1270px no-repeat;} 
+.Namoha-D9 {background:url(../../images/carte/namoha.gif) 0 -1290px no-repeat;} 
+.Namoha-F8 {background:url(../../images/carte/namoha.gif) 0 -1310px no-repeat;} 
+.Namoha-D8 {background:url(../../images/carte/namoha.gif) 0 -1330px no-repeat;} 
+.Namoha-B7 {background:url(../../images/carte/namoha.gif) 0 -1350px no-repeat;} 
+.Namoha-I7 {background:url(../../images/carte/namoha.gif) 0 -1370px no-repeat;} 
+.Namoha-B1 {background:url(../../images/carte/namoha.gif) 0 -1390px no-repeat;} 
+.Namoha-F5 {background:url(../../images/carte/namoha.gif) 0 -1410px no-repeat;} 
+.Namoha-A3 {background:url(../../images/carte/namoha.gif) 0 -1430px no-repeat;} 
+.Namoha-B6 {background:url(../../images/carte/namoha.gif) 0 -1450px no-repeat;} 
+.Namoha-A1 {background:url(../../images/carte/namoha.gif) 0 -1470px no-repeat;} 
+.Namoha-C5 {background:url(../../images/carte/namoha.gif) 0 -1490px no-repeat;} 
+.Namoha-H9 {background:url(../../images/carte/namoha.gif) 0 -1510px no-repeat;} 
+.Namoha-H7 {background:url(../../images/carte/namoha.gif) 0 -1530px no-repeat;} 
+.Namoha-E2 {background:url(../../images/carte/namoha.gif) 0 -1550px no-repeat;} 
+.Namoha-F6 {background:url(../../images/carte/namoha.gif) 0 -1570px no-repeat;} 
+.Namoha-H2 {background:url(../../images/carte/namoha.gif) 0 -1590px no-repeat;} 
+.Namoha-I5 {background:url(../../images/carte/namoha.gif) 0 -1610px no-repeat;}
+
+.Shaolan-A4 {background:url(../../images/carte/shaolan.gif) 0 -10px no-repeat;} 
+.Shaolan-I6 {background:url(../../images/carte/shaolan.gif) 0 -30px no-repeat;} 
+.Shaolan-D5 {background:url(../../images/carte/shaolan.gif) 0 -50px no-repeat;} 
+.Shaolan-H8 {background:url(../../images/carte/shaolan.gif) 0 -70px no-repeat;} 
+.Shaolan-A2 {background:url(../../images/carte/shaolan.gif) 0 -90px no-repeat;} 
+.Shaolan-C9 {background:url(../../images/carte/shaolan.gif) 0 -110px no-repeat;} 
+.Shaolan-C2 {background:url(../../images/carte/shaolan.gif) 0 -130px no-repeat;} 
+.Shaolan-D1 {background:url(../../images/carte/shaolan.gif) 0 -150px no-repeat;} 
+.Shaolan-H6 {background:url(../../images/carte/shaolan.gif) 0 -170px no-repeat;} 
+.Shaolan-G8 {background:url(../../images/carte/shaolan.gif) 0 -190px no-repeat;} 
+.Shaolan-D3 {background:url(../../images/carte/shaolan.gif) 0 -210px no-repeat;} 
+.Shaolan-B3 {background:url(../../images/carte/shaolan.gif) 0 -230px no-repeat;} 
+.Shaolan-D7 {background:url(../../images/carte/shaolan.gif) 0 -250px no-repeat;} 
+.Shaolan-G3 {background:url(../../images/carte/shaolan.gif) 0 -270px no-repeat;} 
+.Shaolan-E1 {background:url(../../images/carte/shaolan.gif) 0 -290px no-repeat;} 
+.Shaolan-A6 {background:url(../../images/carte/shaolan.gif) 0 -310px no-repeat;} 
+.Shaolan-I4 {background:url(../../images/carte/shaolan.gif) 0 -330px no-repeat;} 
+.Shaolan-E5 {background:url(../../images/carte/shaolan.gif) 0 -350px no-repeat;} 
+.Shaolan-E3 {background:url(../../images/carte/shaolan.gif) 0 -370px no-repeat;} 
+.Shaolan-B5 {background:url(../../images/carte/shaolan.gif) 0 -390px no-repeat;} 
+.Shaolan-F2 {background:url(../../images/carte/shaolan.gif) 0 -410px no-repeat;} 
+.Shaolan-A9 {background:url(../../images/carte/shaolan.gif) 0 -430px no-repeat;} 
+.Shaolan-I3 {background:url(../../images/carte/shaolan.gif) 0 -450px no-repeat;} 
+.Shaolan-C1 {background:url(../../images/carte/shaolan.gif) 0 -470px no-repeat;} 
+.Shaolan-G7 {background:url(../../images/carte/shaolan.gif) 0 -490px no-repeat;} 
+.Shaolan-G6 {background:url(../../images/carte/shaolan.gif) 0 -510px no-repeat;} 
+.Shaolan-E4 {background:url(../../images/carte/shaolan.gif) 0 -530px no-repeat;} 
+.Shaolan-D4 {background:url(../../images/carte/shaolan.gif) 0 -550px no-repeat;} 
+.Shaolan-E9 {background:url(../../images/carte/shaolan.gif) 0 -570px no-repeat;} 
+.Shaolan-A7 {background:url(../../images/carte/shaolan.gif) 0 -590px no-repeat;} 
+.Shaolan-D2 {background:url(../../images/carte/shaolan.gif) 0 -610px no-repeat;} 
+.Shaolan-G2 {background:url(../../images/carte/shaolan.gif) 0 -630px no-repeat;} 
+.Shaolan-I2 {background:url(../../images/carte/shaolan.gif) 0 -650px no-repeat;} 
+.Shaolan-A5 {background:url(../../images/carte/shaolan.gif) 0 -670px no-repeat;} 
+.Shaolan-C3 {background:url(../../images/carte/shaolan.gif) 0 -690px no-repeat;} 
+.Shaolan-B8 {background:url(../../images/carte/shaolan.gif) 0 -710px no-repeat;} 
+.Shaolan-H3 {background:url(../../images/carte/shaolan.gif) 0 -730px no-repeat;} 
+.Shaolan-H1 {background:url(../../images/carte/shaolan.gif) 0 -750px no-repeat;} 
+.Shaolan-F9 {background:url(../../images/carte/shaolan.gif) 0 -770px no-repeat;} 
+.Shaolan-F4 {background:url(../../images/carte/shaolan.gif) 0 -790px no-repeat;} 
+.Shaolan-G9 {background:url(../../images/carte/shaolan.gif) 0 -810px no-repeat;} 
+.Shaolan-C7 {background:url(../../images/carte/shaolan.gif) 0 -830px no-repeat;} 
+.Shaolan-G5 {background:url(../../images/carte/shaolan.gif) 0 -850px no-repeat;} 
+.Shaolan-F3 {background:url(../../images/carte/shaolan.gif) 0 -870px no-repeat;} 
+.Shaolan-E6 {background:url(../../images/carte/shaolan.gif) 0 -890px no-repeat;} 
+.Shaolan-E8 {background:url(../../images/carte/shaolan.gif) 0 -910px no-repeat;} 
+.Shaolan-I9 {background:url(../../images/carte/shaolan.gif) 0 -930px no-repeat;} 
+.Shaolan-C4 {background:url(../../images/carte/shaolan.gif) 0 -950px no-repeat;} 
+.Shaolan-E7 {background:url(../../images/carte/shaolan.gif) 0 -970px no-repeat;} 
+.Shaolan-A8 {background:url(../../images/carte/shaolan.gif) 0 -990px no-repeat;} 
+.Shaolan-B9 {background:url(../../images/carte/shaolan.gif) 0 -1010px no-repeat;} 
+.Shaolan-I8 {background:url(../../images/carte/shaolan.gif) 0 -1030px no-repeat;} 
+.Shaolan-G1 {background:url(../../images/carte/shaolan.gif) 0 -1050px no-repeat;} 
+.Shaolan-C6 {background:url(../../images/carte/shaolan.gif) 0 -1070px no-repeat;} 
+.Shaolan-B2 {background:url(../../images/carte/shaolan.gif) 0 -1090px no-repeat;} 
+.Shaolan-G4 {background:url(../../images/carte/shaolan.gif) 0 -1110px no-repeat;} 
+.Shaolan-H5 {background:url(../../images/carte/shaolan.gif) 0 -1130px no-repeat;} 
+.Shaolan-F7 {background:url(../../images/carte/shaolan.gif) 0 -1150px no-repeat;} 
+.Shaolan-B4 {background:url(../../images/carte/shaolan.gif) 0 -1170px no-repeat;} 
+.Shaolan-C8 {background:url(../../images/carte/shaolan.gif) 0 -1190px no-repeat;} 
+.Shaolan-D6 {background:url(../../images/carte/shaolan.gif) 0 -1210px no-repeat;} 
+.Shaolan-I1 {background:url(../../images/carte/shaolan.gif) 0 -1230px no-repeat;} 
+.Shaolan-H4 {background:url(../../images/carte/shaolan.gif) 0 -1250px no-repeat;} 
+.Shaolan-F1 {background:url(../../images/carte/shaolan.gif) 0 -1270px no-repeat;} 
+.Shaolan-D9 {background:url(../../images/carte/shaolan.gif) 0 -1290px no-repeat;} 
+.Shaolan-F8 {background:url(../../images/carte/shaolan.gif) 0 -1310px no-repeat;} 
+.Shaolan-D8 {background:url(../../images/carte/shaolan.gif) 0 -1330px no-repeat;} 
+.Shaolan-B7 {background:url(../../images/carte/shaolan.gif) 0 -1350px no-repeat;} 
+.Shaolan-I7 {background:url(../../images/carte/shaolan.gif) 0 -1370px no-repeat;} 
+.Shaolan-B1 {background:url(../../images/carte/shaolan.gif) 0 -1390px no-repeat;} 
+.Shaolan-F5 {background:url(../../images/carte/shaolan.gif) 0 -1410px no-repeat;} 
+.Shaolan-A3 {background:url(../../images/carte/shaolan.gif) 0 -1430px no-repeat;} 
+.Shaolan-B6 {background:url(../../images/carte/shaolan.gif) 0 -1450px no-repeat;} 
+.Shaolan-A1 {background:url(../../images/carte/shaolan.gif) 0 -1470px no-repeat;} 
+.Shaolan-C5 {background:url(../../images/carte/shaolan.gif) 0 -1490px no-repeat;} 
+.Shaolan-H9 {background:url(../../images/carte/shaolan.gif) 0 -1510px no-repeat;} 
+.Shaolan-H7 {background:url(../../images/carte/shaolan.gif) 0 -1530px no-repeat;} 
+.Shaolan-E2 {background:url(../../images/carte/shaolan.gif) 0 -1550px no-repeat;} 
+.Shaolan-F6 {background:url(../../images/carte/shaolan.gif) 0 -1570px no-repeat;} 
+.Shaolan-H2 {background:url(../../images/carte/shaolan.gif) 0 -1590px no-repeat;} 
+.Shaolan-I5 {background:url(../../images/carte/shaolan.gif) 0 -1610px no-repeat;}
+
+.Nowel-I8 {background:url(../../images/carte/nowel.gif) 0 -10px no-repeat;} 
+.Nowel-I1 {background:url(../../images/carte/nowel.gif) 0 -30px no-repeat;} 
+.Nowel-C1 {background:url(../../images/carte/nowel.gif) 0 -50px no-repeat;} 
+.Nowel-I2 {background:url(../../images/carte/nowel.gif) 0 -70px no-repeat; } 
+.Nowel-A9 {background:url(../../images/carte/nowel.gif) 0 -90px no-repeat;} 
+.Nowel-E2 {background:url(../../images/carte/nowel.gif) 0 -110px no-repeat;} 
+.Nowel-D4 {background:url(../../images/carte/nowel.gif) 0 -130px no-repeat;} 
+.Nowel-E6 {background:url(../../images/carte/nowel.gif) 0 -150px no-repeat; } 
+.Nowel-C9 {background:url(../../images/carte/nowel.gif) 0 -170px no-repeat; } 
+.Nowel-A2 {background:url(../../images/carte/nowel.gif) 0 -190px no-repeat; } 
+.Nowel-F3 {background:url(../../images/carte/nowel.gif) 0 -210px no-repeat; } 
+.Nowel-I6 {background:url(../../images/carte/nowel.gif) 0 -230px no-repeat; } 
+.Nowel-G2 {background:url(../../images/carte/nowel.gif) 0 -250px no-repeat; } 
+.Nowel-H8 {background:url(../../images/carte/nowel.gif) 0 -270px no-repeat; } 
+.Nowel-G3 {background:url(../../images/carte/nowel.gif) 0 -290px no-repeat; } 
+.Nowel-E9 {background:url(../../images/carte/nowel.gif) 0 -310px no-repeat; } 
+.Nowel-A7 {background:url(../../images/carte/nowel.gif) 0 -330px no-repeat; } 
+.Nowel-F1 {background:url(../../images/carte/nowel.gif) 0 -350px no-repeat; } 
+.Nowel-A5 {background:url(../../images/carte/nowel.gif) 0 -370px no-repeat; } 
+.Nowel-C7 {background:url(../../images/carte/nowel.gif) 0 -390px no-repeat; } 
+.Nowel-D2 {background:url(../../images/carte/nowel.gif) 0 -410px no-repeat; } 
+.Nowel-C6 {background:url(../../images/carte/nowel.gif) 0 -430px no-repeat; } 
+.Nowel-B4 {background:url(../../images/carte/nowel.gif) 0 -450px no-repeat; } 
+.Nowel-H3 {background:url(../../images/carte/nowel.gif) 0 -470px no-repeat; } 
+.Nowel-F4 {background:url(../../images/carte/nowel.gif) 0 -490px no-repeat; } 
+.Nowel-H5 {background:url(../../images/carte/nowel.gif) 0 -510px no-repeat; } 
+.Nowel-B6 {background:url(../../images/carte/nowel.gif) 0 -530px no-repeat; } 
+.Nowel-G6 {background:url(../../images/carte/nowel.gif) 0 -550px no-repeat; } 
+.Nowel-H6 {background:url(../../images/carte/nowel.gif) 0 -570px no-repeat; } 
+.Nowel-C8 {background:url(../../images/carte/nowel.gif) 0 -590px no-repeat; } 
+.Nowel-B9 {background:url(../../images/carte/nowel.gif) 0 -610px no-repeat; } 
+.Nowel-D6 {background:url(../../images/carte/nowel.gif) 0 -630px no-repeat; } 
+.Nowel-A6 {background:url(../../images/carte/nowel.gif) 0 -650px no-repeat; } 
+.Nowel-F7 {background:url(../../images/carte/nowel.gif) 0 -670px no-repeat; } 
+.Nowel-B1 {background:url(../../images/carte/nowel.gif) 0 -690px no-repeat; } 
+.Nowel-E7 {background:url(../../images/carte/nowel.gif) 0 -710px no-repeat; } 
+.Nowel-I4 {background:url(../../images/carte/nowel.gif) 0 -730px no-repeat; } 
+.Nowel-B5 {background:url(../../images/carte/nowel.gif) 0 -750px no-repeat; } 
+.Nowel-E4 {background:url(../../images/carte/nowel.gif) 0 -770px no-repeat; } 
+.Nowel-G1 {background:url(../../images/carte/nowel.gif) 0 -790px no-repeat; } 
+.Nowel-A1 {background:url(../../images/carte/nowel.gif) 0 -810px no-repeat; } 
+.Nowel-G7 {background:url(../../images/carte/nowel.gif) 0 -830px no-repeat; } 
+.Nowel-B7 {background:url(../../images/carte/nowel.gif) 0 -850px no-repeat; } 
+.Nowel-I7 {background:url(../../images/carte/nowel.gif) 0 -870px no-repeat; } 
+.Nowel-D7 {background:url(../../images/carte/nowel.gif) 0 -890px no-repeat; } 
+.Nowel-H4 {background:url(../../images/carte/nowel.gif) 0 -910px no-repeat; } 
+.Nowel-E8 {background:url(../../images/carte/nowel.gif) 0 -930px no-repeat; } 
+.Nowel-B8 {background:url(../../images/carte/nowel.gif) 0 -950px no-repeat; } 
+.Nowel-F6 {background:url(../../images/carte/nowel.gif) 0 -970px no-repeat; } 
+.Nowel-H9 {background:url(../../images/carte/nowel.gif) 0 -990px no-repeat; } 
+.Nowel-A3 {background:url(../../images/carte/nowel.gif) 0 -1010px no-repeat; } 
+.Nowel-H7 {background:url(../../images/carte/nowel.gif) 0 -1030px no-repeat; } 
+.Nowel-I3 {background:url(../../images/carte/nowel.gif) 0 -1050px no-repeat; } 
+.Nowel-D1 {background:url(../../images/carte/nowel.gif) 0 -1070px no-repeat; } 
+.Nowel-G5 {background:url(../../images/carte/nowel.gif) 0 -1090px no-repeat; } 
+.Nowel-H1 {background:url(../../images/carte/nowel.gif) 0 -1110px no-repeat; } 
+.Nowel-D8 {background:url(../../images/carte/nowel.gif) 0 -1130px no-repeat; } 
+.Nowel-E3 {background:url(../../images/carte/nowel.gif) 0 -1150px no-repeat; } 
+.Nowel-E5 {background:url(../../images/carte/nowel.gif) 0 -1170px no-repeat; } 
+.Nowel-B3 {background:url(../../images/carte/nowel.gif) 0 -1190px no-repeat; } 
+.Nowel-C5 {background:url(../../images/carte/nowel.gif) 0 -1210px no-repeat; } 
+.Nowel-H2 {background:url(../../images/carte/nowel.gif) 0 -1230px no-repeat; } 
+.Nowel-F2 {background:url(../../images/carte/nowel.gif) 0 -1250px no-repeat; } 
+.Nowel-C3 {background:url(../../images/carte/nowel.gif) 0 -1270px no-repeat; } 
+.Nowel-F5 {background:url(../../images/carte/nowel.gif) 0 -1290px no-repeat; } 
+.Nowel-D3 {background:url(../../images/carte/nowel.gif) 0 -1310px no-repeat; } 
+.Nowel-F8 {background:url(../../images/carte/nowel.gif) 0 -1330px no-repeat; } 
+.Nowel-G4 {background:url(../../images/carte/nowel.gif) 0 -1350px no-repeat; } 
+.Nowel-A4 {background:url(../../images/carte/nowel.gif) 0 -1370px no-repeat; } 
+.Nowel-G8 {background:url(../../images/carte/nowel.gif) 0 -1390px no-repeat; } 
+.Nowel-E1 {background:url(../../images/carte/nowel.gif) 0 -1410px no-repeat; } 
+.Nowel-I5 {background:url(../../images/carte/nowel.gif) 0 -1430px no-repeat; } 
+.Nowel-D5 {background:url(../../images/carte/nowel.gif) 0 -1450px no-repeat; } 
+.Nowel-G9 {background:url(../../images/carte/nowel.gif) 0 -1470px no-repeat; } 
+.Nowel-C4 {background:url(../../images/carte/nowel.gif) 0 -1490px no-repeat; } 
+.Nowel-F9 {background:url(../../images/carte/nowel.gif) 0 -1510px no-repeat; } 
+.Nowel-I9 {background:url(../../images/carte/nowel.gif) 0 -1530px no-repeat; } 
+.Nowel-D9 {background:url(../../images/carte/nowel.gif) 0 -1550px no-repeat; } 
+.Nowel-A8 {background:url(../../images/carte/nowel.gif) 0 -1570px no-repeat; } 
+.Nowel-C2 {background:url(../../images/carte/nowel.gif) 0 -1590px no-repeat; } 
+.Nowel-B2 {background:url(../../images/carte/nowel.gif) 0 -1610px no-repeat; }
+
+.Pasquanea-A4 {background:url(../../images/carte/Pasquanea.gif) 0 -10px no-repeat;} 
+.Pasquanea-I6 {background:url(../../images/carte/Pasquanea.gif) 0 -30px no-repeat;} 
+.Pasquanea-D5 {background:url(../../images/carte/Pasquanea.gif) 0 -50px no-repeat;} 
+.Pasquanea-H8 {background:url(../../images/carte/Pasquanea.gif) 0 -70px no-repeat;} 
+.Pasquanea-A2 {background:url(../../images/carte/Pasquanea.gif) 0 -90px no-repeat;} 
+.Pasquanea-C9 {background:url(../../images/carte/Pasquanea.gif) 0 -110px no-repeat;} 
+.Pasquanea-C2 {background:url(../../images/carte/Pasquanea.gif) 0 -130px no-repeat;} 
+.Pasquanea-D1 {background:url(../../images/carte/Pasquanea.gif) 0 -150px no-repeat;} 
+.Pasquanea-H6 {background:url(../../images/carte/Pasquanea.gif) 0 -170px no-repeat;} 
+.Pasquanea-G8 {background:url(../../images/carte/Pasquanea.gif) 0 -190px no-repeat;} 
+.Pasquanea-D3 {background:url(../../images/carte/Pasquanea.gif) 0 -210px no-repeat;} 
+.Pasquanea-B3 {background:url(../../images/carte/Pasquanea.gif) 0 -230px no-repeat;} 
+.Pasquanea-D7 {background:url(../../images/carte/Pasquanea.gif) 0 -250px no-repeat;} 
+.Pasquanea-G3 {background:url(../../images/carte/Pasquanea.gif) 0 -270px no-repeat;} 
+.Pasquanea-E1 {background:url(../../images/carte/Pasquanea.gif) 0 -290px no-repeat;} 
+.Pasquanea-A6 {background:url(../../images/carte/Pasquanea.gif) 0 -310px no-repeat;} 
+.Pasquanea-I4 {background:url(../../images/carte/Pasquanea.gif) 0 -330px no-repeat;} 
+.Pasquanea-E5 {background:url(../../images/carte/Pasquanea.gif) 0 -350px no-repeat;} 
+.Pasquanea-E3 {background:url(../../images/carte/Pasquanea.gif) 0 -370px no-repeat;} 
+.Pasquanea-B5 {background:url(../../images/carte/Pasquanea.gif) 0 -390px no-repeat;} 
+.Pasquanea-F2 {background:url(../../images/carte/Pasquanea.gif) 0 -410px no-repeat;} 
+.Pasquanea-A9 {background:url(../../images/carte/Pasquanea.gif) 0 -430px no-repeat;} 
+.Pasquanea-I3 {background:url(../../images/carte/Pasquanea.gif) 0 -450px no-repeat;} 
+.Pasquanea-C1 {background:url(../../images/carte/Pasquanea.gif) 0 -470px no-repeat;} 
+.Pasquanea-G7 {background:url(../../images/carte/Pasquanea.gif) 0 -490px no-repeat;} 
+.Pasquanea-G6 {background:url(../../images/carte/Pasquanea.gif) 0 -510px no-repeat;} 
+.Pasquanea-E4 {background:url(../../images/carte/Pasquanea.gif) 0 -530px no-repeat;} 
+.Pasquanea-D4 {background:url(../../images/carte/Pasquanea.gif) 0 -550px no-repeat;} 
+.Pasquanea-E9 {background:url(../../images/carte/Pasquanea.gif) 0 -570px no-repeat;} 
+.Pasquanea-A7 {background:url(../../images/carte/Pasquanea.gif) 0 -590px no-repeat;} 
+.Pasquanea-D2 {background:url(../../images/carte/Pasquanea.gif) 0 -610px no-repeat;} 
+.Pasquanea-G2 {background:url(../../images/carte/Pasquanea.gif) 0 -630px no-repeat;} 
+.Pasquanea-I2 {background:url(../../images/carte/Pasquanea.gif) 0 -650px no-repeat;} 
+.Pasquanea-A5 {background:url(../../images/carte/Pasquanea.gif) 0 -670px no-repeat;} 
+.Pasquanea-C3 {background:url(../../images/carte/Pasquanea.gif) 0 -690px no-repeat;} 
+.Pasquanea-B8 {background:url(../../images/carte/Pasquanea.gif) 0 -710px no-repeat;} 
+.Pasquanea-H3 {background:url(../../images/carte/Pasquanea.gif) 0 -730px no-repeat;} 
+.Pasquanea-H1 {background:url(../../images/carte/Pasquanea.gif) 0 -750px no-repeat;} 
+.Pasquanea-F9 {background:url(../../images/carte/Pasquanea.gif) 0 -770px no-repeat;} 
+.Pasquanea-F4 {background:url(../../images/carte/Pasquanea.gif) 0 -790px no-repeat;} 
+.Pasquanea-G9 {background:url(../../images/carte/Pasquanea.gif) 0 -810px no-repeat;} 
+.Pasquanea-C7 {background:url(../../images/carte/Pasquanea.gif) 0 -830px no-repeat;} 
+.Pasquanea-G5 {background:url(../../images/carte/Pasquanea.gif) 0 -850px no-repeat;} 
+.Pasquanea-F3 {background:url(../../images/carte/Pasquanea.gif) 0 -1130px no-repeat;} 
+.Pasquanea-E6 {background:url(../../images/carte/Pasquanea.gif) 0 -910px no-repeat;} 
+.Pasquanea-E8 {background:url(../../images/carte/Pasquanea.gif) 0 -930px no-repeat;} 
+.Pasquanea-I9 {background:url(../../images/carte/Pasquanea.gif) 0 -950px no-repeat;} 
+.Pasquanea-C4 {background:url(../../images/carte/Pasquanea.gif) 0 -970px no-repeat;} 
+.Pasquanea-E7 {background:url(../../images/carte/Pasquanea.gif) 0 -990px no-repeat;} 
+.Pasquanea-A8 {background:url(../../images/carte/Pasquanea.gif) 0 -1010px no-repeat;} 
+.Pasquanea-B9 {background:url(../../images/carte/Pasquanea.gif) 0 -1030px no-repeat;} 
+.Pasquanea-I8 {background:url(../../images/carte/Pasquanea.gif) 0 -1050px no-repeat;} 
+.Pasquanea-G1 {background:url(../../images/carte/Pasquanea.gif) 0 -1070px no-repeat;} 
+.Pasquanea-C6 {background:url(../../images/carte/Pasquanea.gif) 0 -1090px no-repeat;} 
+.Pasquanea-B2 {background:url(../../images/carte/Pasquanea.gif) 0 -1110px no-repeat;} 
+.Pasquanea-G4 {background:url(../../images/carte/Pasquanea.gif) 0 -870px no-repeat;} 
+.Pasquanea-H5 {background:url(../../images/carte/Pasquanea.gif) 0 -890px no-repeat;} 
+.Pasquanea-F7 {background:url(../../images/carte/Pasquanea.gif) 0 -1150px no-repeat;} 
+.Pasquanea-B4 {background:url(../../images/carte/Pasquanea.gif) 0 -1170px no-repeat;} 
+.Pasquanea-C8 {background:url(../../images/carte/Pasquanea.gif) 0 -1190px no-repeat;} 
+.Pasquanea-D6 {background:url(../../images/carte/Pasquanea.gif) 0 -1210px no-repeat;} 
+.Pasquanea-I1 {background:url(../../images/carte/Pasquanea.gif) 0 -1230px no-repeat;} 
+.Pasquanea-H4 {background:url(../../images/carte/Pasquanea.gif) 0 -1250px no-repeat;} 
+.Pasquanea-F1 {background:url(../../images/carte/Pasquanea.gif) 0 -1270px no-repeat;} 
+.Pasquanea-D9 {background:url(../../images/carte/Pasquanea.gif) 0 -1290px no-repeat;} 
+.Pasquanea-F8 {background:url(../../images/carte/Pasquanea.gif) 0 -1310px no-repeat;} 
+.Pasquanea-D8 {background:url(../../images/carte/Pasquanea.gif) 0 -1330px no-repeat;} 
+.Pasquanea-B7 {background:url(../../images/carte/Pasquanea.gif) 0 -1350px no-repeat;} 
+.Pasquanea-I7 {background:url(../../images/carte/Pasquanea.gif) 0 -1370px no-repeat;} 
+.Pasquanea-B1 {background:url(../../images/carte/Pasquanea.gif) 0 -1390px no-repeat;} 
+.Pasquanea-F5 {background:url(../../images/carte/Pasquanea.gif) 0 -1410px no-repeat;} 
+.Pasquanea-A3 {background:url(../../images/carte/Pasquanea.gif) 0 -1430px no-repeat;} 
+.Pasquanea-B6 {background:url(../../images/carte/Pasquanea.gif) 0 -1450px no-repeat;} 
+.Pasquanea-A1 {background:url(../../images/carte/Pasquanea.gif) 0 -1470px no-repeat;} 
+.Pasquanea-C5 {background:url(../../images/carte/Pasquanea.gif) 0 -1490px no-repeat;} 
+.Pasquanea-H9 {background:url(../../images/carte/Pasquanea.gif) 0 -1510px no-repeat;} 
+.Pasquanea-H7 {background:url(../../images/carte/Pasquanea.gif) 0 -1530px no-repeat;} 
+.Pasquanea-E2 {background:url(../../images/carte/Pasquanea.gif) 0 -1550px no-repeat;} 
+.Pasquanea-F6 {background:url(../../images/carte/Pasquanea.gif) 0 -1570px no-repeat;} 
+.Pasquanea-H2 {background:url(../../images/carte/Pasquanea.gif) 0 -1590px no-repeat;} 
+.Pasquanea-I5 {background:url(../../images/carte/Pasquanea.gif) 0 -1610px no-repeat;}

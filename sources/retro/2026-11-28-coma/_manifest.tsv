@@ -1,0 +1,108 @@
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/coma.html
+asset	200	application/javascript	https://650km.nemopointisland.com/ruffle/ruffle.js?v=3
+asset	200	image/x-icon	https://650km.nemopointisland.com/favicon.ico
+asset	200	text/css	https://650km.nemopointisland.com/media/7/css/style.css?v=2
+asset	200	application/rss+xml;charset=ISO-8859-15	https://650km.nemopointisland.com/rss/news.rss
+asset	200	text/css	https://650km.nemopointisland.com/media/7/css/carac/carac.css?v=1
+asset	200	text/css	https://650km.nemopointisland.com/media/7/css/nourrir/nourrir.css?v=1
+asset	200	text/css	https://650km.nemopointisland.com/media/7/css/deplacement/deplacement.css?v=1
+asset	200	text/css	https://650km.nemopointisland.com/media/7/css/carte/carte.css?v=2
+asset	200	text/css	https://650km.nemopointisland.com/media/7/css/equipement/equipement.css?v=1
+asset	200	text/javascript	https://650km.nemopointisland.com/javascript/infobulle.js
+asset	200	text/javascript	https://650km.nemopointisland.com/javascript/mootools.js
+asset	200	text/javascript	https://650km.nemopointisland.com/javascript/ajax.js?v=3
+asset	200	text/javascript	https://650km.nemopointisland.com/javascript/divers.js?v=1
+asset	200	application/x-shockwave-flash	https://650km.nemopointisland.com/media/7/images/heure.swf
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/clic_carte.jpg
+asset	200	application/x-shockwave-flash	https://650km.nemopointisland.com/media/7/data/environnements/17/4982376.swf
+asset	200	image/png	https://650km.nemopointisland.com/media/7/images/badge-soutenir.png
+asset	200	image/gif	https://650km.nemopointisland.com/media/7/images/combat_mort_joueur.gif
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/sortir_coma.jpg
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/amis.html
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/messagerie.html
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/boutique.html
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/extras.html
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/ticket/sachets/extra_grattertticket.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/chasser_lapins.jpg
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/goodies.html
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/1/w01_vignette.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/2/blanc/w02_blanc_vignette.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/3/w03_vignette.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/4/w04_vignette.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/1/w01_800x600.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/1/w01_1024x768.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/1/w01_1280x960.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/1/w01_1280x1024.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/1/w01_1600x1200.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/2/blanc/w02_blanc_800x600.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/2/blanc/w02_blanc_1024x768.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/2/blanc/w02_blanc_1280x960.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/2/blanc/w02_blanc_1280x1024.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/2/blanc/w02_blanc_1600x1200.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/3/w03_800x600.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/3/w03_1024x768.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/3/w03_1280x960.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/3/w03_1280x1024.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/3/w03_1600x1200.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/4/w04_800x600.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/4/w04_1024x768.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/4/w04_1280x960.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/4/w04_1280x1024.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/wallpapers/4/w04_1600x1200.jpg
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/accueil.html
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/options.html
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/desactiver-header_flash.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/desactiver-infos-bulles.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/bloquer_demande_amities.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/se-mettre-en-pause.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/se-desinscrire.jpg
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/profil.html
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/images/profil_vertical.jpg
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/objectifs.html
+asset	200	image/gif	https://650km.nemopointisland.com/media/7/data/objets/14/65745265.gif
+asset	200	image/gif	https://650km.nemopointisland.com/media/7/data/objets/5/71125274.gif
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/public/reglement.html
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/public/confidentialite.html
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/public/conditions_vente.html
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/trouver_ami.html
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/liste_noire.html
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/classement_semaine_lapin.html
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/historique_lapin.html
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/jeu/reparer_compte.html
+page	200	text/html;charset=ISO-8859-15	https://650km.nemopointisland.com/public/boutique.html
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/data/boutique/guarana.jpg
+asset	200	image/jpeg	https://650km.nemopointisland.com/media/7/data/boutique/lapin.jpg
+skipped	-	-	https://650km.nemopointisland.com/jeu/equipement.html
+skipped	-	-	https://650km.nemopointisland.com/jeu/trocs.html
+skipped	-	-	https://650km.nemopointisland.com/j_acegi_logout
+skipped	-	-	https://650km.nemopointisland.com/patreon/lier.html
+skipped	-	-	https://650km.nemopointisland.com/jeu/sortir_coma.html
+skipped	-	-	https://650km.nemopointisland.com/jeu/amis.html?nb=5
+skipped	-	-	https://650km.nemopointisland.com/jeu/amis.html?nb=4
+skipped	-	-	https://650km.nemopointisland.com/jeu/amis.html?nb=3
+skipped	-	-	https://650km.nemopointisland.com/jeu/amis.html?nb=2
+skipped	-	-	https://650km.nemopointisland.com/jeu/amis.html?nb=1
+skipped	-	-	https://650km.nemopointisland.com/jeu/amis.html?nb=0
+skipped	-	-	https://650km.nemopointisland.com/jeu/messagerie.html?id=0
+skipped	-	-	https://650km.nemopointisland.com/jeu/messagerie.html?id=1
+skipped	-	-	https://650km.nemopointisland.com/jeu/gratter_ticket.html?minijeu=grattageRessource
+skipped	-	-	https://650km.nemopointisland.com/jeu/gratter_ticket.html?minijeu=grattageSachet
+skipped	-	-	https://650km.nemopointisland.com/jeu/gratter_ticket.html?minijeu=grattageAventure
+skipped	-	-	https://650km.nemopointisland.com/jeu/jouer_tir_lapin.html?d=1795863674655
+skipped	-	-	https://650km.nemopointisland.com/jeu/news-lue.jsp?id=68
+skipped	-	-	https://650km.nemopointisland.com/jeu/options.html?action=flash
+skipped	-	-	https://650km.nemopointisland.com/jeu/options.html?action=bulles
+skipped	-	-	https://650km.nemopointisland.com/jeu/options.html?action=amitie
+skipped	-	-	https://650km.nemopointisland.com/jeu/historique_lapin.html?date=09-11-2026
+error	-	-	0 https://650km.nemopointisland.com/jeu/jouer.html
+error	-	-	0 https://650km.nemopointisland.com/jeu/campement.html
+error	-	-	0 https://650km.nemopointisland.com/jeu/aptitudes.html
+error	-	-	0 https://650km.nemopointisland.com/jeu/inventaire.html
+error	-	-	0 https://650km.nemopointisland.com/jeu/artefacts.html
+error	-	-	0 https://650km.nemopointisland.com/jeu/livres.html
+error	-	-	0 https://650km.nemopointisland.com/jeu/bidouilles.html
+error	-	-	0 https://650km.nemopointisland.com/jeu/outils.html
+error	-	-	0 https://650km.nemopointisland.com/jeu/objets_quete.html
+error	-	-	0 https://650km.nemopointisland.com/jeu/fabrication.html
+error	-	-	0 https://650km.nemopointisland.com/jeu/vider_cache.html
+error	-	-	0 https://650km.nemopointisland.com/

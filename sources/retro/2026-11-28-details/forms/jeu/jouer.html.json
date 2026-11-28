@@ -1,0 +1,12 @@
+[
+  {
+    "method": "POST",
+    "action": "https://650km.nemopointisland.com/jeu/se_nourrir.html",
+    "fields": [
+      "coquillages=text",
+      "fruits=text",
+      "poissons=text",
+      "viandes=text"
+    ]
+  }
+]

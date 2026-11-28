@@ -1,0 +1,12 @@
+[
+  {
+    "method": "POST",
+    "action": "https://650km.nemopointisland.com/jeu/profil.html",
+    "fields": [
+      "ancienPassword=password",
+      "password=password",
+      "password2=password",
+      "joueur.email=text"
+    ]
+  }
+]

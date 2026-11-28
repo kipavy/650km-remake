@@ -1,0 +1,10 @@
+[
+  {
+    "method": "POST",
+    "action": "https://650km.nemopointisland.com/jeu/trouver_ami.html",
+    "fields": [
+      "login=text",
+      "submit=submit"
+    ]
+  }
+]

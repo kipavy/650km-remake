@@ -1,0 +1,25 @@
+#inventaire-joueur {position:relative;float:left;width:167px;height:210px;padding-left:5px;padding-top:7px;}
+#inventaire-joueur fieldset {position:relative;width:155px;height:205px;background-color:#f5ede1;font-size:0px;padding:0;margin:0;}
+
+#inventaire-attaque {position:absolute;top:0px;left:0px;width:45px;height:45px;background:url(../../images/equipement.gif) 0 -330px no-repeat;}
+#inventaire-attaque p {position:absolute;top:8px;left:0px;width:35px;font-weight:bold;text-align:center;font-size:10pt;}
+#inventaire-defense {position:absolute;top:0px;left:110px;width:45px;height:45px;background:url(../../images/equipement.gif) 0 -255px no-repeat;}
+#inventaire-defense p {position:absolute;top:8px;left:9px;width:36px;font-weight:bold;text-align:center;font-size:10pt;}
+
+#inventaire-tete {position:absolute;width:45px;height:45px;top:5px;left:55px;}
+#icone-inventaire-tete {width:45px;height:45px;background:url(../../images/equipement.gif) 0 -705px no-repeat;}
+#inventaire-arme {position:absolute;width:45px;height:45px;top:55px;left:5px;}
+#icone-inventaire-arme {width:45px;height:45px;background:url(../../images/equipement.gif) 0 -555px no-repeat;}
+#inventaire-torse {position:absolute;width:45px;height:45px;top:55px;left:55px;}
+#icone-inventaire-torse {width:45px;height:45px;background:url(../../images/equipement.gif) 0 -480px no-repeat;}
+#inventaire-bouclier {position:absolute;width:45px;height:45px;top:55px;left:105px;}
+#icone-inventaire-bouclier {width:45px;height:45px;background:url(../../images/equipement.gif) 0 -180px no-repeat;}
+#inventaire-bouclier #munition {margin:-32px 0 0 0;font-size:12pt;text-align:center;font-weight:bold;font-family:"Bookman Old Style",Georgia,Arial;color: #9b856d;}
+#inventaire-main-droite {position:absolute;width:45px;height:45px;top:105px;left:5px;}
+#icone-inventaire-main-droite {width:45px;height:45px;background:url(../../images/equipement.gif) 0 -630px no-repeat;}
+#inventaire-jambes {position:absolute;width:45px;height:45px;top:105px;left:55px;}
+#icone-inventaire-jambes {width:45px;height:45px;background:url(../../images/equipement.gif) 0 -30px no-repeat;}
+#inventaire-main-gauche {position:absolute;width:45px;height:45px;top:105px;left:105px;}
+#icone-inventaire-main-gauche {width:45px;height:45px;background:url(../../images/equipement.gif) 0 -105px no-repeat;}
+#inventaire-bottes {position:absolute;width:45px;height:45px;top:155px;left:55px;}
+#icone-inventaire-bottes {width:45px;height:45px;background:url(../../images/equipement.gif) 0 -405px no-repeat;}

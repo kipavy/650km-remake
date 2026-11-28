@@ -1,0 +1,979 @@
+<!doctype html><html xmlns="http://www.w3.org/1999/xhtml"><head>
+    <script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={publicPath:"/ruffle/",autoplay:"on",unmuteOverlay:"hidden",splashScreen:false,contextMenu:"off",letterbox:"on",warnOnUnsupportedContent:false,showSwfDownload:false};</script><script src="/ruffle/ruffle.js?v=3"></script>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-15">
+    <meta http-equiv="Content-Language" content="fr">
+    <title>650km :: Perdu dans l'océan, le jeu des aventuriers en slip!</title>
+    <meta name="Description" content="Jeu d'aventure gratuit sur le thème de la survie, jouable à partir d'un navigateur web. Faire évoluer son campement, fabriquer ses propres vêtements et explorer les îles sauvages.">
+    <meta name="Keywords" content="jeu d'aventure, jeu online, jeu en ligne, jeux flash en ligne, jouer sur internet, jeu gratuit, lost, koh lanta, gratuit, jeux, élevage, mmorpg, forum, jeu de gestion, jeu de stratégie, jeu de rôle, jeu online, jeu en ligne, avatar, smiley, rôle, personnage, crash, quête, élevage, jeu,
+    jeu web, jeu online, communauté, île, îles, voyage, tamagoshi, ligne, dom-tom, chat, multijoueur, réaliste, recette, contemporain, animaux, sauvage, quête, haka, chasse, amis, trop, boutique, rencontres, aide, guide, fille, manga, tissu, cuir, hache, piège, campement, feu de camp, maladie, pirate, chasse au trésor, robinson, crusoé, plage, soleil, volcan, haka">
+    <link rel="shortcut icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20transform%3D%22translate(-.5%20-.5)%22%20fill%3D%22%23C6613F%22%20d%3D%22M2%201.5%2014.2%206.6a.7.7%200%200%201-.06%201.32L9.2%209.4a.7.7%200%200%200-.46.46l-1.5%204.9a.7.7%200%200%201-1.32.05z%22%2F%3E%3C%2Fsvg%3E">
+    <link rel="stylesheet" href="https://650km.nemopointisland.com/media/7/css/style.css?v=2" type="text/css">
+    <link rel="alternate" href="/rss/news.rss" title="650km :: Les news" type="application/rss+xml">
+    
+    <link href="https://650km.nemopointisland.com/media/7/css/carac/carac.css?v=1" rel="stylesheet" type="text/css">
+    <link href="https://650km.nemopointisland.com/media/7/css/nourrir/nourrir.css?v=1" rel="stylesheet" type="text/css">
+    <link href="https://650km.nemopointisland.com/media/7/css/deplacement/deplacement.css?v=1" rel="stylesheet" type="text/css">
+    <link href="https://650km.nemopointisland.com/media/7/css/carte/carte.css?v=2" rel="stylesheet" type="text/css">
+    <link href="https://650km.nemopointisland.com/media/7/css/equipement/equipement.css?v=1" rel="stylesheet" type="text/css">
+    
+    <script type="text/javascript" src="/javascript/infobulle.js"></script>
+    <script type="text/javascript" src="/javascript/mootools.js"></script>
+    <script type="text/javascript" src="/javascript/ajax.js?v=3"></script>
+    <script type="text/javascript" src="/javascript/divers.js?v=1"></script>
+    <style type="text/css">#menu-jeu{width:560px !important}#menu-jeu:after{content:"";position:absolute;left:550px;top:0;width:10px;height:42px;background:url(https://650km.nemopointisland.com/media/7/images/menujeu.png) -590px 0 no-repeat}</style>
+    <style type="text/css">#main-menu-div{left:341px !important;width:377px !important;background:url(https://650km.nemopointisland.com/media/7/images/Menu_Haut_Connecte_2026.png) 0 0 no-repeat !important}a#mma6{left:138px}a#mma7{left:202px}a#mma8{left:258px}</style>
+    <style type="text/css">#cadre-droite{position:absolute;top:1px;left:898px;width:350px}#cadre-haut{height:30px;background:url(https://650km.nemopointisland.com/media/7/images/cadre/cadre-haut.png) 0 0 no-repeat}#cadre-contenu{background:url(https://650km.nemopointisland.com/media/7/images/cadre/cadre-milieu.png) 0 0 repeat-y;padding:0 25px 0 25px;text-align:center}#cadre-bas{height:30px;background:url(https://650km.nemopointisland.com/media/7/images/cadre/cadre-bas.png) 0 0 no-repeat}</style>
+<link rel="stylesheet" href="chrome-extension://emnoomldgleagdjapdeckpmebokijail/font/roboto-fonts.css" class="wtd-font"><link rel="stylesheet" href="chrome-extension://emnoomldgleagdjapdeckpmebokijail/font/fonts.css" class="wtd-font"><link rel="stylesheet" href="chrome-extension://emnoomldgleagdjapdeckpmebokijail/font/design-system/document.css" class="wtd-font"><link rel="stylesheet" href="chrome-extension://emnoomldgleagdjapdeckpmebokijail/font/unbounded-fonts.css" class="wtd-font"></head>
+<body>
+<div id="bulle"></div>
+<div id="bulle-image"></div>
+<div id="page">
+    
+    <div id="menu">
+        <div id="horloge-container">
+            <ruffle-object type="application/x-shockwave-flash" data="https://650km.nemopointisland.com/media/7/images/heure.swf" width="100" height="85"><param name="movie" value="https://650km.nemopointisland.com/media/7/images/heure.swf"><param name="flashvars" value="heure=11&amp;mn=03&amp;sec=52"></ruffle-object>
+        </div>
+        <ul id="menu-extras">
+            <div id="bloc-carte">
+                <li id="carteli">
+                    
+                        
+                        
+                            <a href="#" onclick="oc();">
+                                <div id="carte">
+                                
+                                    
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element Shaolan-B3"></div>
+                                            <div id="position-actuelle"><img src="https://650km.nemopointisland.com/media/7/images/ici.gif"></div>
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element Shaolan-H6"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                            <div class="element"></div>
+                                            
+                                            
+                                        
+                                    
+                                    
+                                
+                                </div>
+                            </a>
+                        
+                    
+                </li>
+            </div>                   
+            <li><a href="/jeu/jouer.html">Jouer</a></li>
+            <li><a href="/jeu/amis.html">Amis <font size="1" color="#ce4f3e">(1)</font></a></li>
+            <li><a href="/jeu/messagerie.html">Messagerie</a></li>
+            <li><a href="/jeu/trocs.html">Trocs</a></li>
+            <li><a href="/jeu/boutique.html" style="color:#FF8C00;">Boutique</a></li>
+            <li><a href="/jeu/extras.html">Mini-jeux</a></li>
+            <li><a href="/jeu/goodies.html">Fond d'écran</a></li>
+            
+            
+			<li id="last">
+        </li></ul>
+</div>
+
+   
+<div id="cadre-droite">
+    <div id="cadre-haut"></div>
+
+    <div id="cadre-contenu">
+            <div id="ile-npi" style="padding:6px 0 10px 0;font-family:Georgia,serif;color:#4a5a12;">
+                <a href="https://nemopointisland.com/" target="_blank"><img src="https://nemopointisland.com/img/art/plage-naufrage-720.webp" alt="Nemo Point Island" style="width:300px;border-radius:6px;display:block;border:0;"></a>
+                <div style="font-weight:bold;font-size:16px;margin:10px 0 4px 0;">Nemo Point Island</div>
+                <div style="font-size:12px;line-height:1.4;">Le nouveau jeu des créateurs de 650km. Survie, exploration et aventure sur une île perdue, sur PC.</div>
+                <a href="https://nemopointisland.com/nostalgie/#infolettre" target="_blank" style="display:inline-block;margin-top:10px;padding:7px 14px;background:#7c9a2d;color:#ffffff;border-radius:4px;font-weight:bold;font-size:12px;text-decoration:none;">S'inscrire à l'infolettre</a>
+            </div>
+        </div>
+    
+    <div id="cadre-bas"></div>
+</div>
+    
+
+<div id="main-menu-div">
+    <a id="mma1" href="/jeu/accueil.html"><i>News</i><span style="position:absolute;top:15px;right:-12px;background:#d63a2f;color:#fff;font:bold 9px Arial,sans-serif;font-style:normal;text-indent:0;padding:1px 4px;border-radius:7px;line-height:12px;white-space:nowrap;z-index:50">Nouveau</span></a>
+    <a id="mma2" href="https://650km.fandom.com/wiki/Accueil" target="_blank" rel="noopener" onclick="return avertirWiki(this.href);"><i>Aide</i></a>
+    <a id="mma6" href="/jeu/options.html"><i>Options</i></a>
+    <a id="mma7" href="/jeu/profil.html"><i>Profil</i></a>
+    <a id="mma8" href="/j_acegi_logout"><i>Déconnexion</i></a>
+</div>
+<div id="maincol">
+    <div id="content">
+        
+        <div id="environnement">
+            
+                
+                
+                    
+                        
+                            
+                                
+                                
+                                
+                            
+                            <ruffle-object id="banniereobj" type="application/x-shockwave-flash" width="700" height="140" data="https://650km.nemopointisland.com/media/7/data/environnements/17/4982376.swf"><param name="movie" value="https://650km.nemopointisland.com/media/7/data/environnements/17/4982376.swf"><param name="allowScriptAccess" value="sameDomain"><param name="quality" value="high"><param name="bgcolor" value="#000000"><param name="wmode" value="transparent"></ruffle-object>
+                        
+                        
+                    
+                
+            
+        </div>
+        
+        <div id="jeu">
+            
+                <ul id="menu-jeu">
+                <li class="patreon-badge" style="position:absolute; left:-62px; top:2px; width:38px; height:38px; margin:0; padding:0; list-style:none; z-index:10;"><a href="https://www.patreon.com/16266318/join" target="_blank" rel="noopener" style="display:inline-block;cursor:pointer;"><img src="https://650km.nemopointisland.com/media/7/images/badge-soutenir.png" alt="Soutenir" title="Soutenez 650km sur Patreon!" style="width:38px;height:38px;border:0;display:block;"></a></li>
+                <li><a id="aobjectifs" href="/jeu/objectifs.html" onmouseover="affiche('','Objectifs')" onmouseout="affiche('cache')"><i>objectifs</i></a></li>
+                <li><a id="acampement" href="/jeu/campement.html" onmouseover="affiche('','Campement')" onmouseout="affiche('cache')"></a></li>
+                <li><a id="aaptitudes" href="/jeu/aptitudes.html" onmouseover="affiche('','Aptitudes ')" onmouseout="affiche('cache')"></a></li>
+                <li><a id="aressources" href="/jeu/inventaire.html" onmouseover="affiche('','Ressources')" onmouseout="affiche('cache')"></a></li>
+                <li><a id="aartefacts" href="/jeu/artefacts.html" onmouseover="affiche('','Artefacts')" onmouseout="affiche('cache')"></a></li>
+                <li><a id="alivres" href="/jeu/livres.html" onmouseover="affiche('','Livres')" onmouseout="affiche('cache')"></a></li>
+                <li><a id="aequipment" href="/jeu/equipement.html" onmouseover="affiche('','Equipement')" onmouseout="affiche('cache')"></a></li>
+                <li><a id="abidouilles" href="/jeu/bidouilles.html" onmouseover="affiche('','Bidouilles')" onmouseout="affiche('cache')"></a></li>
+                <li><a id="aoutils" href="/jeu/outils.html" onmouseover="affiche('','Chasse et pêche')" onmouseout="affiche('cache')"></a></li>
+                <li><a id="aobjets_quete" href="/jeu/objets_quete.html" onmouseover="affiche('','Objets de quêtes')" onmouseout="affiche('cache')"></a></li>
+                <li><a id="afabrication" href="/jeu/fabrication.html" onmouseover="affiche('','Fabrication d\'objets')" onmouseout="affiche('cache')"></a></li>
+            </ul>
+
+
+
+<div id="npi-patreon-trouve" style="display:none; position:fixed; left:50%; bottom:18px; transform:translateX(-50%); z-index:9999; width:520px; max-width:92%; box-sizing:border-box; background:#FBF6EA; border:2px solid #E07A2E; border-radius:10px; box-shadow:0 6px 22px rgba(0,0,0,.35); padding:14px 18px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; color:#1F2622; text-align:left;">
+  <strong style="color:#A84A14;">Nous avons trouvé un abonnement Patreon à votre adresse.</strong><br>
+  Liez votre compte en un clic pour recevoir vos avantages dans le jeu.
+  <div style="margin-top:10px;">
+    <a href="/patreon/lier.html" style="display:inline-block; background:#E07A2E; color:#1B1206; font-weight:bold; text-decoration:none; padding:7px 14px; border-radius:6px;">Lier mon compte Patreon</a>
+    <a href="#" onclick="return npiPatreonPlusTard();" style="margin-left:12px; color:#4F5A54;">Plus tard</a>
+  </div>
+</div>
+<script type="text/javascript">
+function npiPatreonPlusTard() { document.getElementById('npi-patreon-trouve').style.display = 'none'; try { sessionStorage.setItem('npiPatreonTrouve', 'non'); } catch (e) {} return false; }
+(function () {
+  try { if (sessionStorage.getItem('npiPatreonTrouve') === 'non') return; } catch (e) {}
+  var x = new XMLHttpRequest();
+  x.open('GET', '/patreon/rappel.html', true);
+  x.onload = function () {
+    if (x.status == 200 && x.responseText.replace(/\s/g, '') === '1') { document.getElementById('npi-patreon-trouve').style.display = 'block'; }
+    else { try { sessionStorage.setItem('npiPatreonTrouve', 'non'); } catch (e) {} }
+  };
+  x.send();
+})();
+</script>
+
+
+
+<script type="text/javascript">
+(function () {
+  if (!document.addEventListener || window.npiGardeEnvoi) return; window.npiGardeEnvoi = 1;
+  document.addEventListener('submit', function (e) {
+    var f = e.target; if (!f || f.tagName !== 'FORM') return;
+    if (f.getAttribute('data-envoye')) { e.preventDefault(); return; }
+    if (e.defaultPrevented) return;
+    f.setAttribute('data-envoye', '1');
+    setTimeout(function () { f.removeAttribute('data-envoye'); }, 8000);
+  }, false);
+})();
+</script>
+
+
+<script type="text/javascript">
+(function(){
+var K='npiDefil';
+/* message du jeu (fabrication, action...) hors de vue : on le montre en bulle en haut de la fenetre */
+function bulle(){
+var m=document.querySelector('#message-information, #message-erreur, #npi-hall .h-msg, .npi-s .resultat');
+if(!m||!m.getBoundingClientRect){return;}
+var q=m.getBoundingClientRect();if(q.bottom>40&&q.top<(window.innerHeight||600)){return;}
+var e=(m.id==='message-erreur'||/(^| )(err|mauvais)( |$)/.test(m.className));
+var d=document.createElement('div');d.innerHTML=m.innerHTML;d.title='Fermer';
+d.style.cssText='position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:100001;width:560px;max-width:92%;box-sizing:border-box;padding:12px 18px;border-radius:10px;font:14px Georgia,serif;text-align:center;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.3);transition:opacity .6s;'+(e?'background:#fbedec;border:2px solid #b61a1d;color:#cd4f41;':'background:#e7f0d1;border:2px solid #557707;color:#333;');
+d.onclick=function(){if(d.parentNode){d.parentNode.removeChild(d);}};
+document.body.appendChild(d);
+if(/(^| )resultat( |$)/.test(m.className)){d.style.display='flex';d.style.alignItems='center';d.style.justifyContent='center';d.style.gap='12px';d.style.textAlign='left';var im=d.querySelector('img');if(im){im.style.width='60px';im.style.height='58px';im.style.objectFit='contain';}}
+setTimeout(function(){d.style.opacity='0';setTimeout(d.onclick,700);},e?6000:4000);
+}
+function url(h){var a=document.createElement('a');a.href=h;return {p:a.pathname.replace(/^([^\/])/,'/$1'),s:a.search};}
+try{
+var v=JSON.parse(sessionStorage.getItem(K)||'null');sessionStorage.removeItem(K);
+if(v&&(new Date().getTime()-v.t)<20000){
+var c={p:location.pathname,s:location.search},ok;
+if(v.f){ok=(c.p===v.o.p||c.p===v.c.p);}else{ok=(c.p===v.o.p&&(c.s===v.o.s||v.c.p!==v.o.p));}
+if(ok){var y=v.y,r=function(){window.scrollTo(0,y);};
+if(document.readyState!=='loading'){r();}else{document.addEventListener('DOMContentLoaded',r);}
+window.addEventListener('load',function(){r();setTimeout(r,60);setTimeout(bulle,150);});}
+}
+}catch(e){}
+function memo(cible,f){try{sessionStorage.setItem(K,JSON.stringify({o:{p:location.pathname,s:location.search},c:url(cible),f:f,y:window.pageYOffset||document.documentElement.scrollTop||0,t:new Date().getTime()}));}catch(e){}}
+document.addEventListener('submit',function(e){var f=e.target;if(f&&f.tagName==='FORM'&&!f.target){memo(f.getAttribute('action')||location.href,1);}},false);
+document.addEventListener('click',function(e){
+var a=e.target;while(a&&a.tagName!=='A'){a=a.parentNode;}
+if(!a||!a.getAttribute){return;}
+var h=a.getAttribute('href');
+if(!h||h.charAt(0)==='#'||/^(javascript|mailto):/i.test(h)||a.target==='_blank'||e.ctrlKey||e.metaKey||e.shiftKey){return;}
+if(a.hostname&&a.hostname!==location.hostname){return;}
+memo(a.href,0);
+},false);
+})();
+</script>
+
+<div id="avert-wiki" style="display:none;position:fixed;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,0.55);z-index:10000;">
+  <div style="position:relative;width:440px;margin:140px auto 0;background:#fdf8e6;border:3px solid #7a9a3a;border-radius:10px;padding:18px 22px;font-family:Georgia,serif;color:#333;box-shadow:0 6px 24px rgba(0,0,0,0.4);">
+    <div style="font-size:17px;font-weight:bold;color:#4b6b1a;margin-bottom:10px;">Aide : le wiki de 650km</div>
+    <p style="margin:0 0 10px 0;line-height:1.4;">Le wiki est un site <b>communautaire</b>, indépendant de 650km rétro. Son contenu est rédigé par des joueurs et n'est pas contrôlé par l'équipe du jeu.</p>
+    <p style="margin:0 0 14px 0;line-height:1.4;">Studio Dekronia n'est pas responsable de ce qui y est publié, ni des publicités affichées par son hébergeur (Fandom).</p>
+    <div style="text-align:center;">
+      <a href="#" id="avert-wiki-ok" style="display:inline-block;margin:0 6px;padding:7px 14px;background:#7a9a3a;color:#fff;border-radius:6px;text-decoration:none;font-weight:bold;">Continuer vers le wiki</a>
+      <a href="#" id="avert-wiki-non" style="display:inline-block;margin:0 6px;padding:7px 14px;background:#ddd;color:#333;border-radius:6px;text-decoration:none;">Rester dans le jeu</a>
+    </div>
+  </div>
+</div>
+<script type="text/javascript">
+(function(){
+  function el(id){return document.getElementById(id);}
+  window.avertirWiki=function(url){
+    var b=el('avert-wiki'); if(!b){return true;}
+    b.style.display='block';
+    el('avert-wiki-ok').onclick=function(){b.style.display='none';var w=window.open(url,'_blank');if(w){w.opener=null;}return false;};
+    el('avert-wiki-non').onclick=function(){b.style.display='none';return false;};
+    b.onclick=function(e){e=e||window.event;if((e.target||e.srcElement)===b){b.style.display='none';}};
+    return false;
+  };
+})();
+</script>
+
+
+
+
+
+
+<div id="jouer-top">
+    <div id="deplacer-stats-maladie">
+        <div id="deplacement">
+            <div id="deplacement-fleche">
+                <a id="d36" href="#"><i>Nord-Ouest</i></a>
+                <a id="d37" href="#"><i>Nord</i></a>
+                <a id="d38" href="#"><i>Nord-Est</i></a>
+                <a id="d40" href="#"><i>Ouest</i></a>
+                <div id="deplacement-case"><img src="https://650km.nemopointisland.com/media/7/data/iles/1/55569790.png" alt="case" width="70" height="70"></div>
+                <a id="d39" href="#"><i>Est</i></a>
+                <a id="d41" href="#"><i>Sud-Ouest</i></a>
+                <a id="d42" href="#"><i>Sud</i></a>
+                <a id="d43" href="#"><i>Sud-Est</i></a>
+            </div>
+            <div id="deplacement-texte">
+                
+                    
+                    
+                    
+                    
+                                               
+                        Site de crash 
+                    
+                
+                <br>(B-3) 
+            </div>
+            <div id="meteo"><img src="https://650km.nemopointisland.com/media/7/data/meteo/1/69980579.gif"></div>
+        </div>
+        <div id="stats-joueur">
+            <fieldset>
+                <div id="info-joueur">
+                    <div id="info-joueur-nom">Crackvignoule</div>
+                    <div id="info-joueur-ile">sur <span id="info-joueur-nom-ile">Shaolan</span> depuis 7 jour(s)</div>
+                </div>
+                <div id="stats-energie">
+                    <div id="energie-texte">
+                        <div id="icone-energie"></div><p>Energie</p>
+                    </div>
+                
+                    <div id="energie-barre"><img src="https://650km.nemopointisland.com/media/7/images/barre_etat_verte_01.gif" width="5" height="14"><img src="https://650km.nemopointisland.com/media/7/images/barre_etat_verte_02.gif" height="14" width="240.0"><img src="https://650km.nemopointisland.com/media/7/images/barre_etat_verte_03.gif" width="5" height="14"> 
+                
+                
+                
+                   
+                    
+                        
+                        
+                            <p id="energie">100 %</p>
+                        
+                    
+                        </div>
+                </div>
+                <div id="etat-sante">
+                    <div id="survivant-sante">
+                        <div class="petite-barre">
+                            <div class="petite-barre-texte">
+                                <div id="icone-sante"></div>
+                                
+                                
+                                Amoché
+                                
+                                
+                            </div>
+                            <div class="petite-barre-image">
+                                <div class="petite-barre-image-barre">
+                                
+                                
+                                
+                                    <img src="https://650km.nemopointisland.com/media/7/images/barre_etat_orange_01.gif" width="5" height="14"><img src="https://650km.nemopointisland.com/media/7/images/barre_etat_orange_02.gif" width="80.0" height="14"><img src="https://650km.nemopointisland.com/media/7/images/barre_etat_orange_03.gif" width="5" height="14">
+                                
+                                
+                                </div>
+                                <div class="petite-barre-image-interrogation">
+                                    <a href="#" onclick="alert('Vous avez 50% de santé. Pour vous soigner manger de la viande, utilisez des artefacts ou passez la nuit dans votre campement.')"><div class="icone-interrogation"></div></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="survivant-faim">
+                        <div class="petite-barre">
+                            <div class="petite-barre-texte">
+                                <div id="icone-faim"></div>
+                                
+                                
+                                Fringale
+                                
+                                
+                            </div>
+                            <div class="petite-barre-image">
+                                <div class="petite-barre-image-barre">
+                                
+                                
+                                
+                                    <img src="https://650km.nemopointisland.com/media/7/images/barre_etat_orange_01.gif" width="5" height="14"><img src="https://650km.nemopointisland.com/media/7/images/barre_etat_orange_02.gif" width="80.0" height="14"><img src="https://650km.nemopointisland.com/media/7/images/barre_etat_orange_03.gif" width="5" height="14">
+                                
+                                
+                                </div>
+                                <div class="petite-barre-image-interrogation">
+                                    <a href="#" onclick="alert('Votre niveau de faim est de 50%. Il faut manger pour augmenter ce pourcentage. A 0% vous perdez 1 point de santé par heure.')"><div class="icone-interrogation"></div></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="survivant-hygiene">
+                        <div class="petite-barre">
+                            <div class="petite-barre-texte">
+                                <div id="icone-hygiene"></div>
+                                
+                                
+                                Attire les mouches
+                                
+                                							
+                            </div>
+                            <div class="petite-barre-image">
+                                <div class="petite-barre-image-barre">
+                                
+                                
+                                
+                                    <img src="https://650km.nemopointisland.com/media/7/images/barre_etat_orange_01.gif" width="5" height="14"><img src="https://650km.nemopointisland.com/media/7/images/barre_etat_orange_02.gif" width="80.0" height="14"><img src="https://650km.nemopointisland.com/media/7/images/barre_etat_orange_03.gif" width="5" height="14">
+                                
+                                
+                                </div>
+                                <div class="petite-barre-image-interrogation">
+                                    <a href="#" onclick="alert('Votre hygiène est de 50%. Lavez-vous pour être proche de 100%. A 0% vous perdez 1% de santé toutes les 2 heures.')"><div class="icone-interrogation"></div></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="survivant-soif">
+                        <div class="petite-barre">
+                            <div class="petite-barre-texte">
+                                <div id="icone-soif"></div>
+                                
+                                
+                                Gorge sèche
+                                
+                                
+                            </div>
+                        <div class="petite-barre-image">
+                            <div class="petite-barre-image-barre">
+                            
+                            
+                            
+                                <img src="https://650km.nemopointisland.com/media/7/images/barre_etat_orange_01.gif" width="5" height="14"><img src="https://650km.nemopointisland.com/media/7/images/barre_etat_orange_02.gif" width="80.0" height="14"><img src="https://650km.nemopointisland.com/media/7/images/barre_etat_orange_03.gif" width="5" height="14">
+                            
+                            
+                            </div>
+                            <div class="petite-barre-image-interrogation">
+                                <a href="#" onclick="alert('Votre niveau de soif est de 50%. Augmentez votre niveau en buvant dans une source ou utilisez des artefacts. A 0%, vous perdez 2 points de santé par heure.')"><div class="icone-interrogation"></div></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="maladie">
+                
+            </div>
+        </fieldset>
+    </div>
+</div>
+<div id="inventaire-joueur">
+    <fieldset>
+        <div id="inventaire-attaque"><p>5</p></div>
+        <div id="inventaire-tete">
+            
+                
+                
+                    <div id="icone-inventaire-tete"></div>
+                
+            
+        </div>
+        <div id="inventaire-defense"><p>5</p></div>
+        <div id="inventaire-arme">
+            
+                
+                
+                    <div id="icone-inventaire-arme"></div>
+                
+            
+        </div>
+        <div id="inventaire-torse">
+            
+                
+                
+                    <div id="icone-inventaire-torse"></div>
+                
+            
+        </div>
+        <div id="inventaire-bouclier">
+            
+                
+                
+                    
+                        
+                        
+                            <div id="icone-inventaire-bouclier"></div>
+                        
+                    
+                
+            
+        </div>
+        <div id="inventaire-main-droite">
+            
+                
+                
+                    <div id="icone-inventaire-main-droite"></div>
+                
+            
+        </div>
+        <div id="inventaire-jambes">
+            
+                
+                
+                    <div id="icone-inventaire-jambes"></div>
+                
+            
+        </div>
+        <div id="inventaire-main-gauche">
+            
+                
+                
+                    <div id="icone-inventaire-main-gauche"></div>
+                
+            
+        </div>
+        <div id="inventaire-bottes">
+            
+                
+                
+                    <div id="icone-inventaire-bottes"></div>
+                
+            
+        </div>
+    </fieldset>
+</div>
+</div>
+
+<div id="jouer-bottom">
+    <div id="actions">
+        <fieldset>
+            <legend>Actions disponibles</legend>
+            <div id="actions-environnement">
+                
+                    <div class="action-icone"><a id="19" href="#"><img title="" onmouseover="affiche('','Chercher des survivants')" onmouseout="affiche('cache')" src="https://650km.nemopointisland.com/media/7/data/actions/19/92049369.gif" width="60" height="60" alt="Chercher des survivants"></a></div>
+                
+                    <div class="action-icone"><a id="26" href="#"><img title="" onmouseover="affiche('','Rechercher de la tôle')" onmouseout="affiche('cache')" src="https://650km.nemopointisland.com/media/7/data/actions/26/84442844.gif" width="60" height="60" alt="Rechercher de la tôle"></a></div>
+                
+                    <div class="action-icone"><a id="27" href="#"><img title="" onmouseover="affiche('','Rechercher du tissu')" onmouseout="affiche('cache')" src="https://650km.nemopointisland.com/media/7/data/actions/27/18103322.gif" width="60" height="60" alt="Rechercher du tissu"></a></div>
+                
+                    <div class="action-icone"><a id="28" href="#"><img title="" onmouseover="affiche('','Rechercher un objet civilisé')" onmouseout="affiche('cache')" src="https://650km.nemopointisland.com/media/7/data/actions/28/55173637.gif" width="60" height="60" alt="Rechercher un objet civilisé"></a></div>
+                
+            </div>
+            <div id="actions-objet">
+                
+            </div>
+        </fieldset>
+    </div>
+    <div id="resultat">
+        <fieldset style="background-color: #FFFFFF;">
+            <div id="loading"></div>
+            <div id="bloc-resultat-message">
+            
+            
+            
+            
+            
+            </div>
+        </fieldset>
+    </div>
+</div>
+
+<div id="jouer-middle">
+    <div id="objectifs">
+        
+            
+            
+                <fieldset>
+                    <legend>Niveau 0 - Objectifs restants</legend>
+                    
+                        
+                            
+                            
+                                
+                                
+                                
+                                
+                                    <!-- Les objectif possession et equipement-->
+                                    <div class="objectif">
+                                        <img title="" onmouseover="affiche('','campement')" onmouseout="affiche('cache')" src="https://650km.nemopointisland.com/media/7/data/objets/14/65745265.gif" width="60" height="60" alt="campement"><br>
+                                    </div>
+                                
+                                
+                                            
+                        
+                    
+                        
+                            
+                            
+                                
+                                
+                                
+                                
+                                
+                                    <!-- Les objectif ressource -->
+                                    <div class="objectif">
+                                        <img title="" onmouseover="affiche('','fruits et légumes')" onmouseout="affiche('cache')" src="https://650km.nemopointisland.com/media/7/data/objets/5/67282134.gif" width="45" height="45" alt="fruits et légumes"><br>
+                                        50
+                                    </div>
+                                
+                                            
+                        
+                    
+                </fieldset>
+            
+        
+    </div>
+    <div id="manger">
+        <fieldset>
+            <legend>Se nourrir</legend>
+            <form method="post" id="seNourrir" action="/jeu/se_nourrir.html">
+                <a href="javascript:document.getElementById('seNourrir').submit()"><div id="manger-icone"></div></a> 
+                <div id="manger-champs">
+                    <div class="manger-champ">
+                        <div id="icone-coquillage" onmouseover="affiche('','&lt;b&gt;Coquillages&lt;/b&gt;&lt;br/&gt;Faim +1% | Hygiène -1%')" onmouseout="affiche('cache')"></div>
+                        
+                            
+                            
+                                0
+                            
+                        
+                        <br>
+                        <input name="coquillages" type="text">
+                    </div>
+                    <div class="manger-plus">+</div>
+                    <div class="manger-champ">
+                        <div id="icone-fruit" onmouseover="affiche('','&lt;b&gt;Fruits et légumes&lt;/b&gt;&lt;br/&gt;Faim +1% | Soif +1%')" onmouseout="affiche('cache')"></div>
+                        
+                            
+                            
+                                0
+                            
+                        
+                        <br>
+                        <input name="fruits" type="text">
+                    </div>
+                    <div class="manger-plus">+</div>
+                    <div class="manger-champ">
+                        <div id="icone-poisson" onmouseover="affiche('','&lt;b&gt;Poissons&lt;/b&gt;&lt;br/&gt;Santé +1% | Faim +2% | Hygiène -1%')" onmouseout="affiche('cache')"></div>
+                        
+                            
+                            
+                                0
+                            
+                        
+                        <br>
+                    <input name="poissons" type="text"></div>
+                    <div class="manger-plus">+</div>
+                    <div class="manger-champ">
+                        <div id="icone-viande" onmouseover="affiche('','&lt;b&gt;Viande&lt;/b&gt;&lt;br/&gt;Santé +2% | Faim +5% | Hygiène -2%')" onmouseout="affiche('cache')"></div>
+                        
+                            
+                            
+                                0
+                            
+                        
+                        <br>
+                        <input name="viandes" type="text">
+                    </div>
+                </div>
+            </form>
+        </fieldset>
+    </div>
+</div>
+
+
+
+
+
+            </div>
+            <div id="footer" style="height:40px;">
+                <ul style="margin-top:10px;">
+                    <li><a href="https://dekronia.com/" target="_blank">Crédits</a></li>
+                    <li>-</li>
+                    <li><a href="https://dekronia.com/contact/" target="_blank">Contact</a></li>
+                    <li>-</li>
+                    <li><a href="/public/reglement.html">Conditions d'utilisation</a></li>
+                    <li>-</li>
+                    <li><a href="/public/confidentialite.html">Confidentialité</a></li>
+                    <li>-</li>
+                    <li><a href="/public/conditions_vente.html">Conditions de vente</a></li>
+                </ul>
+            </div>
+        </div>
+        <div id="main-bottom">
+        </div>
+
+<div>
+		<div id="decor-npi" style="position:relative;left:10px;width:728px;margin-top:15px;display:flex;align-items:center;background:#fbf8e8;border:2px solid #b7c77a;border-radius:10px;overflow:hidden;font-family:Georgia,serif;color:#4a5a12;text-align:left;">
+            <a href="https://nemopointisland.com/" target="_blank" style="flex:0 0 190px;display:block;"><img src="https://nemopointisland.com/img/og-jungle.jpg" alt="Nemo Point Island" style="width:190px;height:110px;object-fit:cover;display:block;border:0;"></a>
+            <div style="flex:1;padding:0 16px;">
+                <div style="font-weight:bold;font-size:18px;margin-bottom:4px;">Nemo Point Island</div>
+                <div style="font-size:12px;line-height:1.4;">Le nouveau jeu des créateurs de 650km : survie, exploration et aventure sur une île perdue, sur PC.</div>
+            </div>
+            <div style="flex:0 0 190px;padding-right:14px;text-align:center;">
+                <a href="https://nemopointisland.com/" target="_blank" style="display:block;margin-bottom:8px;padding:7px 10px;background:#4a5a12;color:#ffffff;border-radius:4px;font-weight:bold;font-size:12px;text-decoration:none;">Découvrir le jeu</a>
+                <a href="https://nemopointisland.com/nostalgie/#infolettre" target="_blank" style="display:block;padding:7px 10px;background:#7c9a2d;color:#ffffff;border-radius:4px;font-weight:bold;font-size:12px;text-decoration:none;">S'inscrire à l'infolettre</a>
+            </div>
+        </div>
+		<div style="clear:both"></div>
+		<div id="footer" style="margin-top:30px;font-size:11px;line-height:1.5;">650km est un jeu de Studio Dekronia inc., société par actions du Québec (NEQ 1181039166)<br>630, boul. René-Lévesque Ouest, bureau 2800, Montréal (Québec) H3B 1S6, Canada · <a href="mailto:direction@dekronia.com">direction@dekronia.com</a><br>© 2026 Studio Dekronia inc. Tous droits réservés.</div>
+    </div>
+
+
+</div></div><script id="define-custom-element-wtd-root" src="chrome-extension://emnoomldgleagdjapdeckpmebokijail/src/scripts/injected/defineCustomElementsInjected.js" data-params="{&quot;elementName&quot;:&quot;wtd-root&quot;,&quot;eventName&quot;:&quot;customElements.defined&quot;,&quot;isShadowRoot&quot;:true,&quot;enableEs5ShimmedHandling&quot;:true}"></script><script id="define-custom-element-wtd-div" src="chrome-extension://emnoomldgleagdjapdeckpmebokijail/src/scripts/injected/defineCustomElementsInjected.js" data-params="{&quot;elementName&quot;:&quot;wtd-div&quot;,&quot;eventName&quot;:&quot;customElements.defined&quot;,&quot;isShadowRoot&quot;:true,&quot;enableEs5ShimmedHandling&quot;:true}"></script><wtd-div id="wanteeedContainer" style="position: fixed; display: block; top: 0px; right: 0px; z-index: 2147483647;"></wtd-div><wtd-root id="wtd-update-screen"></wtd-root><div></div></body></html>

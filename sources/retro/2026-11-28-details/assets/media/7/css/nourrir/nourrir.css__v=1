@@ -1,0 +1,19 @@
+#manger {width:332px;height:82px;float:left;padding-left:5px;}
+#manger fieldset {width:320px;}
+#manger #manger-icone {float:right;width:60px;height:60px;margin:-2px 5px 0 5px;background:url(../../images/nourrir.gif) 0 -210px no-repeat;}
+#manger #manger-champs {float:right;margin-top:-3px;height:60px;width:245px;}
+#manger .manger-plus {float:left;width:15px;text-align:center;color:#993906;padding-top:42px;}
+
+#manger-ruine {width:400px;height:80px;float:left;margin-top:25px;}
+#manger-ruine fieldset {width:400px;height:80px;}
+#manger-ruine #manger-icone {float:right;width:60px;height:60px;margin:-60px 5px 0 5px;background:url(../../images/nourrir.gif) 0 -210px no-repeat;}
+#manger-ruine #manger-champs {float:right;margin-top:-3px;height:60px;width:380px;}
+#manger-ruine .manger-plus {float:left;width:30px;text-align:center;color:#993906;padding-top:42px;}
+
+.manger-champ {width:50px;height:60px;float:left;text-align:center;padding:0;margin:0;font-weight:bold;font-size:9pt;font-style:normal;}
+.manger-champ input {width:48px;height:15px;padding:0;margin:0;margin-top:2px;font-size:8pt;border-color:#9b856d;}
+
+#icone-coquillage {margin:0 0 -4px 10px;width:30px;height:30px;background:url(../../images/nourrir.gif) 0 -150px no-repeat;}
+#icone-fruit {margin:0 0 -4px 10px;width:30px;height:30px;background:url(../../images/nourrir.gif) 0 -30px no-repeat;}
+#icone-poisson {margin:0 0 -4px 10px;width:30px;height:30px;background:url(../../images/nourrir.gif) 0 -300px no-repeat;}
+#icone-viande {margin:0 0 -4px 10px;width:30px;height:30px;background:url(../../images/nourrir.gif) 0 -90px no-repeat;}

@@ -1,0 +1,320 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={publicPath:"/ruffle/",autoplay:"on",unmuteOverlay:"hidden",splashScreen:false,contextMenu:"off",letterbox:"on",warnOnUnsupportedContent:false,showSwfDownload:false};</script><script src="/ruffle/ruffle.js?v=3"></script>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-15" />
+    <meta http-equiv="Content-Language" content="fr" />
+    <title>650km :: Perdu dans l'océan, le jeu des aventuriers en slip!</title>
+    <meta name="Description" content="Jeu d'aventure gratuit sur le thème de la survie, jouable à partir d'un navigateur web. Faire évoluer son campement, fabriquer ses propres vêtements et explorer les îles sauvages."/>
+    <meta name="Keywords" content="jeu d'aventure, jeu online, jeu en ligne, jeux flash en ligne, jouer sur internet, jeu gratuit, lost, koh lanta, gratuit, jeux, élevage, mmorpg, forum, jeu de gestion, jeu de stratégie, jeu de rôle, jeu online, jeu en ligne, avatar, smiley, rôle, personnage, crash, quête, élevage, jeu,
+    jeu web, jeu online, communauté, île, îles, voyage, tamagoshi, ligne, dom-tom, chat, multijoueur, réaliste, recette, contemporain, animaux, sauvage, quête, haka, chasse, amis, trop, boutique, rencontres, aide, guide, fille, manga, tissu, cuir, hache, piège, campement, feu de camp, maladie, pirate, chasse au trésor, robinson, crusoé, plage, soleil, volcan, haka" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="https://650km.nemopointisland.com/media/7/css/style.css?v=2" type="text/css" />
+    <link rel="alternate" href="/rss/news.rss" title="650km :: Les news" type="application/rss+xml" />
+    
+    <link href="https://650km.nemopointisland.com/media/7/css/carac/carac.css?v=1" rel="stylesheet" type="text/css" />
+    <link href="https://650km.nemopointisland.com/media/7/css/nourrir/nourrir.css?v=1" rel="stylesheet" type="text/css" />
+    <link href="https://650km.nemopointisland.com/media/7/css/deplacement/deplacement.css?v=1" rel="stylesheet" type="text/css" />
+    <link href="https://650km.nemopointisland.com/media/7/css/carte/carte.css?v=2" rel="stylesheet" type="text/css" />
+    <link href="https://650km.nemopointisland.com/media/7/css/equipement/equipement.css?v=1" rel="stylesheet" type="text/css" />
+    
+    <script type="text/javascript" src="/javascript/infobulle.js"></script>
+    <script type="text/javascript" src="/javascript/mootools.js"></script>
+    <script type="text/javascript" src="/javascript/ajax.js?v=3"></script>
+    <script type="text/javascript" src="/javascript/divers.js?v=1"></script>
+    <style type="text/css">#menu-jeu{width:560px !important}#menu-jeu:after{content:"";position:absolute;left:550px;top:0;width:10px;height:42px;background:url(https://650km.nemopointisland.com/media/7/images/menujeu.png) -590px 0 no-repeat}</style>
+    <style type="text/css">#main-menu-div{left:341px !important;width:377px !important;background:url(https://650km.nemopointisland.com/media/7/images/Menu_Haut_Connecte_2026.png) 0 0 no-repeat !important}a#mma6{left:138px}a#mma7{left:202px}a#mma8{left:258px}</style>
+    <style type="text/css">#cadre-droite{position:absolute;top:1px;left:898px;width:350px}#cadre-haut{height:30px;background:url(https://650km.nemopointisland.com/media/7/images/cadre/cadre-haut.png) 0 0 no-repeat}#cadre-contenu{background:url(https://650km.nemopointisland.com/media/7/images/cadre/cadre-milieu.png) 0 0 repeat-y;padding:0 25px 0 25px;text-align:center}#cadre-bas{height:30px;background:url(https://650km.nemopointisland.com/media/7/images/cadre/cadre-bas.png) 0 0 no-repeat}</style>
+</head>
+<body>
+<div id="bulle"></div>
+<div id="bulle-image"></div>
+<div id="page">
+    
+    <div id="menu">
+        <div id="horloge-container">
+            <object type="application/x-shockwave-flash" data="https://650km.nemopointisland.com/media/7/images/heure.swf" width="100" height="85">
+                <param name="movie" value="https://650km.nemopointisland.com/media/7/images/heure.swf" />
+                <param name="flashvars" value="heure=11&amp;mn=04&amp;sec=52" />
+            </object>
+        </div>
+        <ul id="menu-extras">
+            <div id="bloc-carte">
+                <li id="carteli">
+                    
+                        
+                        
+                            <a href="#" onclick="oc();">
+                                <div id="carte">
+                                
+                                    
+                                    
+                                    <img src="https://650km.nemopointisland.com/media/7/images/clic_carte.jpg" width="90px" height="90px" />
+                                    
+                                
+                                </div>
+                            </a>
+                        
+                    
+                </li>
+            </div>                   
+            <li><a href="/jeu/jouer.html">Jouer</a></li>
+            <li><a href="/jeu/amis.html">Amis <font size="1" color="#ce4f3e">(1)</font></a></li>
+            <li><a href="/jeu/messagerie.html">Messagerie</a></li>
+            <li><a href="/jeu/trocs.html">Trocs</a></li>
+            <li><a href="/jeu/boutique.html" style="color:#FF8C00;">Boutique</a></li>
+            <li><a href="/jeu/extras.html">Mini-jeux</a></li>
+            <li><a href="/jeu/goodies.html">Fond d'écran</a></li>
+            
+            
+			<li id="last"/>
+        </ul>
+</div>
+
+   
+<div id="cadre-droite">
+    <div id="cadre-haut"></div>
+
+    <div id="cadre-contenu">
+            <div id="ile-npi" style="padding:6px 0 10px 0;font-family:Georgia,serif;color:#4a5a12;">
+                <a href="https://nemopointisland.com/" target="_blank"><img src="https://nemopointisland.com/img/art/plage-naufrage-720.webp" alt="Nemo Point Island" style="width:300px;border-radius:6px;display:block;border:0;" /></a>
+                <div style="font-weight:bold;font-size:16px;margin:10px 0 4px 0;">Nemo Point Island</div>
+                <div style="font-size:12px;line-height:1.4;">Le nouveau jeu des créateurs de 650km. Survie, exploration et aventure sur une île perdue, sur PC.</div>
+                <a href="https://nemopointisland.com/nostalgie/#infolettre" target="_blank" style="display:inline-block;margin-top:10px;padding:7px 14px;background:#7c9a2d;color:#ffffff;border-radius:4px;font-weight:bold;font-size:12px;text-decoration:none;">S'inscrire à l'infolettre</a>
+            </div>
+        </div>
+    
+    <div id="cadre-bas"></div>
+</div>
+    
+
+<div id="main-menu-div">
+    <a id="mma1" href="/jeu/accueil.html"><i>News</i><span style="position:absolute;top:15px;right:-12px;background:#d63a2f;color:#fff;font:bold 9px Arial,sans-serif;font-style:normal;text-indent:0;padding:1px 4px;border-radius:7px;line-height:12px;white-space:nowrap;z-index:50">Nouveau</span></a>
+    <a id="mma2" href="https://650km.fandom.com/wiki/Accueil" target="_blank" rel="noopener" onclick="return avertirWiki(this.href);"><i>Aide</i></a>
+    <a id="mma6" href="/jeu/options.html"><i>Options</i></a>
+    <a id="mma7" href="/jeu/profil.html"><i>Profil</i></a>
+    <a id="mma8" href="/j_acegi_logout"><i>D&eacute;connexion</i></a>
+</div>
+<div id="maincol">
+    <div id="content">
+        
+        <div id="environnement">
+            
+                
+                
+                    
+                        
+                            
+                                
+                                
+                                
+                            
+                            <object id="banniereobj" type="application/x-shockwave-flash" width="700" height="140" data="https://650km.nemopointisland.com/media/7/data/environnements/17/4982376.swf">
+                                <param name="movie" value="https://650km.nemopointisland.com/media/7/data/environnements/17/4982376.swf" />
+                                <param name="allowScriptAccess" value="sameDomain" />
+                                <param name="quality" value="high" />
+                                <param name="bgcolor" value="#000000" />
+                                <param name="wmode" value="transparent" />
+                            </object>
+                        
+                        
+                    
+                
+            
+        </div>
+        
+        <div id="jeu">
+            
+                <ul id="menu-jeu">
+                <li class="patreon-badge" style="position:absolute; left:-62px; top:2px; width:38px; height:38px; margin:0; padding:0; list-style:none; z-index:10;"><a href="https://www.patreon.com/16266318/join" target="_blank" rel="noopener" style="display:inline-block;cursor:pointer;"><img src="https://650km.nemopointisland.com/media/7/images/badge-soutenir.png" alt="Soutenir" title="Soutenez 650km sur Patreon!" style="width:38px;height:38px;border:0;display:block;"/></a></li>
+                <li><a id="aobjectifs"  href="/jeu/objectifs.html" onMouseOver="affiche('','Objectifs')" onMouseOut="affiche('cache')"><i>objectifs</i></a></li>
+                <li><a id="acampement"   href="/jeu/campement.html" onMouseOver="affiche('','Campement')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="aaptitudes"    href="/jeu/aptitudes.html" onMouseOver="affiche('','Aptitudes ')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="aressources" class="active" href="/jeu/inventaire.html" onMouseOver="affiche('','Ressources')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="aartefacts"  href="/jeu/artefacts.html" onMouseOver="affiche('','Artefacts')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="alivres"   href="/jeu/livres.html" onMouseOver="affiche('','Livres')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="aequipment"  href="/jeu/equipement.html" onMouseOver="affiche('','Equipement')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="abidouilles"  href="/jeu/bidouilles.html" onMouseOver="affiche('','Bidouilles')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="aoutils"   href="/jeu/outils.html" onMouseOver="affiche('','Chasse et pêche')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="aobjets_quete"  href="/jeu/objets_quete.html" onMouseOver="affiche('','Objets de quêtes')" onMouseOut="affiche('cache')"></a></li>
+                <li><a id="afabrication"  href="/jeu/fabrication.html" onMouseOver="affiche('','Fabrication d\'objets')" onMouseOut="affiche('cache')"></a></li>
+            </ul>
+
+
+
+<div id="npi-patreon-trouve" style="display:none; position:fixed; left:50%; bottom:18px; transform:translateX(-50%); z-index:9999; width:520px; max-width:92%; box-sizing:border-box; background:#FBF6EA; border:2px solid #E07A2E; border-radius:10px; box-shadow:0 6px 22px rgba(0,0,0,.35); padding:14px 18px; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:20px; color:#1F2622; text-align:left;">
+  <strong style="color:#A84A14;">Nous avons trouv&eacute; un abonnement Patreon &agrave; votre adresse.</strong><br>
+  Liez votre compte en un clic pour recevoir vos avantages dans le jeu.
+  <div style="margin-top:10px;">
+    <a href="/patreon/lier.html" style="display:inline-block; background:#E07A2E; color:#1B1206; font-weight:bold; text-decoration:none; padding:7px 14px; border-radius:6px;">Lier mon compte Patreon</a>
+    <a href="#" onclick="return npiPatreonPlusTard();" style="margin-left:12px; color:#4F5A54;">Plus tard</a>
+  </div>
+</div>
+<script type="text/javascript">
+function npiPatreonPlusTard() { document.getElementById('npi-patreon-trouve').style.display = 'none'; try { sessionStorage.setItem('npiPatreonTrouve', 'non'); } catch (e) {} return false; }
+(function () {
+  try { if (sessionStorage.getItem('npiPatreonTrouve') === 'non') return; } catch (e) {}
+  var x = new XMLHttpRequest();
+  x.open('GET', '/patreon/rappel.html', true);
+  x.onload = function () {
+    if (x.status == 200 && x.responseText.replace(/\s/g, '') === '1') { document.getElementById('npi-patreon-trouve').style.display = 'block'; }
+    else { try { sessionStorage.setItem('npiPatreonTrouve', 'non'); } catch (e) {} }
+  };
+  x.send();
+})();
+</script>
+
+
+
+<script type="text/javascript">
+(function () {
+  if (!document.addEventListener || window.npiGardeEnvoi) return; window.npiGardeEnvoi = 1;
+  document.addEventListener('submit', function (e) {
+    var f = e.target; if (!f || f.tagName !== 'FORM') return;
+    if (f.getAttribute('data-envoye')) { e.preventDefault(); return; }
+    if (e.defaultPrevented) return;
+    f.setAttribute('data-envoye', '1');
+    setTimeout(function () { f.removeAttribute('data-envoye'); }, 8000);
+  }, false);
+})();
+</script>
+
+
+<script type="text/javascript">
+(function(){
+var K='npiDefil';
+/* message du jeu (fabrication, action...) hors de vue : on le montre en bulle en haut de la fenetre */
+function bulle(){
+var m=document.querySelector('#message-information, #message-erreur, #npi-hall .h-msg, .npi-s .resultat');
+if(!m||!m.getBoundingClientRect){return;}
+var q=m.getBoundingClientRect();if(q.bottom>40&&q.top<(window.innerHeight||600)){return;}
+var e=(m.id==='message-erreur'||/(^| )(err|mauvais)( |$)/.test(m.className));
+var d=document.createElement('div');d.innerHTML=m.innerHTML;d.title='Fermer';
+d.style.cssText='position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:100001;width:560px;max-width:92%;box-sizing:border-box;padding:12px 18px;border-radius:10px;font:14px Georgia,serif;text-align:center;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.3);transition:opacity .6s;'+(e?'background:#fbedec;border:2px solid #b61a1d;color:#cd4f41;':'background:#e7f0d1;border:2px solid #557707;color:#333;');
+d.onclick=function(){if(d.parentNode){d.parentNode.removeChild(d);}};
+document.body.appendChild(d);
+if(/(^| )resultat( |$)/.test(m.className)){d.style.display='flex';d.style.alignItems='center';d.style.justifyContent='center';d.style.gap='12px';d.style.textAlign='left';var im=d.querySelector('img');if(im){im.style.width='60px';im.style.height='58px';im.style.objectFit='contain';}}
+setTimeout(function(){d.style.opacity='0';setTimeout(d.onclick,700);},e?6000:4000);
+}
+function url(h){var a=document.createElement('a');a.href=h;return {p:a.pathname.replace(/^([^\/])/,'/$1'),s:a.search};}
+try{
+var v=JSON.parse(sessionStorage.getItem(K)||'null');sessionStorage.removeItem(K);
+if(v&&(new Date().getTime()-v.t)<20000){
+var c={p:location.pathname,s:location.search},ok;
+if(v.f){ok=(c.p===v.o.p||c.p===v.c.p);}else{ok=(c.p===v.o.p&&(c.s===v.o.s||v.c.p!==v.o.p));}
+if(ok){var y=v.y,r=function(){window.scrollTo(0,y);};
+if(document.readyState!=='loading'){r();}else{document.addEventListener('DOMContentLoaded',r);}
+window.addEventListener('load',function(){r();setTimeout(r,60);setTimeout(bulle,150);});}
+}
+}catch(e){}
+function memo(cible,f){try{sessionStorage.setItem(K,JSON.stringify({o:{p:location.pathname,s:location.search},c:url(cible),f:f,y:window.pageYOffset||document.documentElement.scrollTop||0,t:new Date().getTime()}));}catch(e){}}
+document.addEventListener('submit',function(e){var f=e.target;if(f&&f.tagName==='FORM'&&!f.target){memo(f.getAttribute('action')||location.href,1);}},false);
+document.addEventListener('click',function(e){
+var a=e.target;while(a&&a.tagName!=='A'){a=a.parentNode;}
+if(!a||!a.getAttribute){return;}
+var h=a.getAttribute('href');
+if(!h||h.charAt(0)==='#'||/^(javascript|mailto):/i.test(h)||a.target==='_blank'||e.ctrlKey||e.metaKey||e.shiftKey){return;}
+if(a.hostname&&a.hostname!==location.hostname){return;}
+memo(a.href,0);
+},false);
+})();
+</script>
+
+<div id="avert-wiki" style="display:none;position:fixed;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,0.55);z-index:10000;">
+  <div style="position:relative;width:440px;margin:140px auto 0;background:#fdf8e6;border:3px solid #7a9a3a;border-radius:10px;padding:18px 22px;font-family:Georgia,serif;color:#333;box-shadow:0 6px 24px rgba(0,0,0,0.4);">
+    <div style="font-size:17px;font-weight:bold;color:#4b6b1a;margin-bottom:10px;">Aide : le wiki de 650km</div>
+    <p style="margin:0 0 10px 0;line-height:1.4;">Le wiki est un site <b>communautaire</b>, ind&eacute;pendant de 650km r&eacute;tro. Son contenu est r&eacute;dig&eacute; par des joueurs et n'est pas contr&ocirc;l&eacute; par l'&eacute;quipe du jeu.</p>
+    <p style="margin:0 0 14px 0;line-height:1.4;">Studio Dekronia n'est pas responsable de ce qui y est publi&eacute;, ni des publicit&eacute;s affich&eacute;es par son h&eacute;bergeur (Fandom).</p>
+    <div style="text-align:center;">
+      <a href="#" id="avert-wiki-ok" style="display:inline-block;margin:0 6px;padding:7px 14px;background:#7a9a3a;color:#fff;border-radius:6px;text-decoration:none;font-weight:bold;">Continuer vers le wiki</a>
+      <a href="#" id="avert-wiki-non" style="display:inline-block;margin:0 6px;padding:7px 14px;background:#ddd;color:#333;border-radius:6px;text-decoration:none;">Rester dans le jeu</a>
+    </div>
+  </div>
+</div>
+<script type="text/javascript">
+(function(){
+  function el(id){return document.getElementById(id);}
+  window.avertirWiki=function(url){
+    var b=el('avert-wiki'); if(!b){return true;}
+    b.style.display='block';
+    el('avert-wiki-ok').onclick=function(){b.style.display='none';var w=window.open(url,'_blank');if(w){w.opener=null;}return false;};
+    el('avert-wiki-non').onclick=function(){b.style.display='none';return false;};
+    b.onclick=function(e){e=e||window.event;if((e.target||e.srcElement)===b){b.style.display='none';}};
+    return false;
+  };
+})();
+</script>
+
+
+<div id="menu-fabrication">
+    - <a href="/jeu/inventaire.html?id=2">De base</a> 
+    | <a href="/jeu/inventaire.html?id=74">Chimiques</a> 
+    | <a href="/jeu/inventaire.html?id=58">Minérales</a> 
+    | <a href="/jeu/inventaire.html?id=30">Végétales</a> 
+    -
+</div>
+
+<div id="elements">
+    
+</div>
+
+<div class="spacer2"></div>
+<div style="height: 1px;"></div>
+
+
+
+
+            </div>
+            <div id="footer" style="height:40px;">
+                <ul style="margin-top:10px;">
+                    <li><a href="https://dekronia.com/" target="_blank">Crédits</a></li>
+                    <li>-</li>
+                    <li><a href="https://dekronia.com/contact/" target="_blank">Contact</a></li>
+                    <li>-</li>
+                    <li><a href="/public/reglement.html">Conditions d'utilisation</a></li>
+                    <li>-</li>
+                    <li><a href="/public/confidentialite.html">Confidentialit&eacute;</a></li>
+                    <li>-</li>
+                    <li><a href="/public/conditions_vente.html">Conditions de vente</a></li>
+                </ul>
+            </div>
+        </div>
+        <div id="main-bottom">
+        </div>
+
+<div>
+		<div id="decor-npi" style="position:relative;left:10px;width:728px;margin-top:15px;display:flex;align-items:center;background:#fbf8e8;border:2px solid #b7c77a;border-radius:10px;overflow:hidden;font-family:Georgia,serif;color:#4a5a12;text-align:left;">
+            <a href="https://nemopointisland.com/" target="_blank" style="flex:0 0 190px;display:block;"><img src="https://nemopointisland.com/img/og-jungle.jpg" alt="Nemo Point Island" style="width:190px;height:110px;object-fit:cover;display:block;border:0;" /></a>
+            <div style="flex:1;padding:0 16px;">
+                <div style="font-weight:bold;font-size:18px;margin-bottom:4px;">Nemo Point Island</div>
+                <div style="font-size:12px;line-height:1.4;">Le nouveau jeu des créateurs de 650km : survie, exploration et aventure sur une île perdue, sur PC.</div>
+            </div>
+            <div style="flex:0 0 190px;padding-right:14px;text-align:center;">
+                <a href="https://nemopointisland.com/" target="_blank" style="display:block;margin-bottom:8px;padding:7px 10px;background:#4a5a12;color:#ffffff;border-radius:4px;font-weight:bold;font-size:12px;text-decoration:none;">Découvrir le jeu</a>
+                <a href="https://nemopointisland.com/nostalgie/#infolettre" target="_blank" style="display:block;padding:7px 10px;background:#7c9a2d;color:#ffffff;border-radius:4px;font-weight:bold;font-size:12px;text-decoration:none;">S'inscrire à l'infolettre</a>
+            </div>
+        </div>
+		<div style="clear:both"></div>
+		<div id="footer" style="margin-top:30px;font-size:11px;line-height:1.5;">650km est un jeu de Studio Dekronia inc., soci&#233;t&#233; par actions du Qu&#233;bec (NEQ 1181039166)<br/>630, boul. Ren&#233;-L&#233;vesque Ouest, bureau 2800, Montr&#233;al (Qu&#233;bec) H3B 1S6, Canada &#183; <a href="mailto:direction@dekronia.com">direction@dekronia.com</a><br/>&#169; 2026 Studio Dekronia inc. Tous droits r&#233;serv&#233;s.</div>
+    </div>
+</body>
+</html>

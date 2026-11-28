@@ -1,0 +1,7 @@
+#icone-energie {float:left;width:15px;height:15px;background:url(../../images/carac.gif) 0 -281px no-repeat;}
+#icone-sante {float:left;width:15px;height:15px;background:url(../../images/carac.gif) 0 -155px no-repeat;}
+#icone-faim {float:left;width:15px;height:15px;background:url(../../images/carac.gif) 0 -30px no-repeat;}
+#icone-hygiene {float:left;width:15px;height:15px;background:url(../../images/carac.gif) 0 -197px no-repeat;}
+#icone-soif {float:left;width:15px;height:15px;background:url(../../images/carac.gif) 0 -239px no-repeat;}
+#icone-maladie {float:left;width:15px;height:15px;background:url(../../images/carac.gif) 0 -113px no-repeat;}
+.icone-interrogation {float:left;width:12px;height:15px;background:url(../../images/carac.gif) 0 -72px no-repeat;}
