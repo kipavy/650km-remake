@@ -75,8 +75,13 @@ apply() {
 	elif [ -x "$bin" ] && [ -e "$PREFIX/config.yaml" ] && [ -e "$PREFIX/650km.db" ]; then
 		say "sauvegarde de la base par le binaire actuel"
 		if ! backup="$(as_user "$bin" -config "$PREFIX/config.yaml" -backup)"; then
-			say "ÉCHEC de la sauvegarde préalable : rien n'a été changé"
-			exit 1
+			# a binary older than plan 5 has no -backup: fall back on sqlite3's online backup when it is installed
+			backup="$PREFIX/backups/650km-$(date +%Y%m%d-%H%M%S)-sqlite3.db"
+			if ! command -v sqlite3 >/dev/null || ! as_user sqlite3 "$PREFIX/650km.db" ".backup '$backup'" ||
+				! as_user chmod 600 "$backup"; then
+				say "ÉCHEC de la sauvegarde préalable : rien n'a été changé"
+				exit 1
+			fi
 		fi
 		say "sauvegarde avant mise à jour : $backup"
 	fi
