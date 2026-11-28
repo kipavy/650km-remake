@@ -1,0 +1,26 @@
+{{define "content"}}
+{{/* guess : le formulaire de proposition de troc n'est pas capturé. #proposer-troc, .troc-ressource-nbr et .type-troc
+     de style.css (le rétro y avait des listes déroulantes, ici des champs). Seules les ressources s'échangent : de 1 à
+     100 unités d'une même ressource, 200 au plus de chaque côté (forum:46409). */}}
+{{template "flash" .Flash}}
+<div id="message">
+    <div id="message-information">
+        Proposer un troc à <b>{{.Friend.Login}}</b>. Vous pouvez encore effectuer <b>{{.Left}}</b> proposition(s) de troc aujourd'hui.
+    </div>
+</div>
+<form id="proposer-troc" method="post" action="/jeu/proposer_troc.html" style="overflow: hidden;">
+    <input type="hidden" name="_csrf" value="{{.CSRF}}" /><input type="hidden" name="ami" value="{{.Friend.ID}}" />
+    <h2>Vous donnez</h2>
+    <div class="souligne"></div>
+    {{range .Give}}<div class="troc-ressource-nbr"><img src="{{.Image}}" alt="" width="24" height="24" /><span class="type-troc">{{.Name}} ({{.Have}})</span> <input type="text" name="donne_{{.ID}}" value="" size="3" maxlength="3" style="float: right; margin: 3px 7px 0 0; width: 35px;" /></div>
+    {{else}}<p><i>Vous n'avez aucune ressource à échanger.</i></p>{{end}}
+    <div style="clear: both;"></div>
+    <h2>Vous demandez</h2>
+    <div class="souligne"></div>
+    {{range .Want}}<div class="troc-ressource-nbr"><img src="{{.Image}}" alt="" width="24" height="24" /><span class="type-troc">{{.Name}}</span> <input type="text" name="demande_{{.ID}}" value="" size="3" maxlength="3" style="float: right; margin: 3px 7px 0 0; width: 35px;" /></div>
+    {{end}}
+    <div style="clear: both; text-align: center;"><input type="submit" value="Proposer" class="submit" /></div>
+</form>
+<div class="spacer2" ></div>
+<div style="height: 1px;"></div>
+{{end}}

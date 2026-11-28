@@ -25,4 +25,11 @@ func (s *server) socialRoutes() {
 	s.handle("POST /jeu/trouver_ami.html", s.jeuPage(http.HandlerFunc(s.trouverAmi)))
 	s.handle("POST /jeu/inviter_ami.html", s.requireUser(http.HandlerFunc(s.inviterAmi)))
 	s.handle("POST /jeu/invitation.html", s.requireUser(http.HandlerFunc(s.invitation)))
+
+	// trocs
+	s.handle("GET /jeu/trocs.html", s.jeuPage(http.HandlerFunc(s.trocs)))
+	s.handle("GET /jeu/troc.html", s.jeuPage(http.HandlerFunc(s.troc)))
+	s.handle("POST /jeu/troc.html", s.requireUser(http.HandlerFunc(s.trocPost)))
+	s.handle("GET /jeu/proposer_troc.html", s.jeuPage(http.HandlerFunc(s.proposerTroc)))
+	s.handle("POST /jeu/proposer_troc.html", s.requireUser(http.HandlerFunc(s.proposerTrocPost)))
 }

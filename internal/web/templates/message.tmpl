@@ -27,6 +27,7 @@
         <button type="submit" name="choix" value="liste_noire" class="submit">Liste noire</button>
     </form>
     {{end}}
+    {{if .Trade}}<div style="clear: both; text-align: center; padding-top: 15px;"><a href="/jeu/troc.html?id={{.Trade}}">Voir la proposition de troc</a></div>{{end}}
     <div id="courrier-expediteur">{{if .Received}}{{.From}}{{end}}</div>
     <div style="clear: both;"></div>
 </div>

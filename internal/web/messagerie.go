@@ -58,6 +58,7 @@ func (s *server) messagerie(w http.ResponseWriter, r *http.Request) {
 	if !ok {
 		return
 	}
+	s.expireTrades()
 	d := messagerieData{pageBase: b, Sent: r.URL.Query().Get("id") == "1", Cap: game.MessageBoxCap}
 	var err error
 	if d.Count, err = s.st.BoxCount(uid); err != nil {
@@ -133,6 +134,10 @@ func (s *server) messageActions(uid int64, d *messageData) {
 	case store.KindInvite:
 		if inv, err := s.st.Invitation(uid, d.Msg.RefID); err == nil {
 			d.Invite = inv.ID
+		}
+	case store.KindTrade:
+		if t, err := s.st.Trade(uid, d.Msg.RefID); err == nil {
+			d.Trade = t.ID
 		}
 	}
 }

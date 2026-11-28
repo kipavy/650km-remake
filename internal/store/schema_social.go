@@ -51,3 +51,24 @@ CREATE TABLE blacklist (
 CREATE INDEX blacklist_blocked ON blacklist(blocked);
 `)
 }
+
+func init() {
+	// cell: the proposer's cell at creation, the « Position » column of trocs.html
+	register("3-003-trocs", `
+CREATE TABLE trades (
+	id         INTEGER PRIMARY KEY,
+	from_uid   INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+	to_uid     INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+	give_json  TEXT NOT NULL,
+	want_json  TEXT NOT NULL,
+	island     TEXT NOT NULL,
+	cell       TEXT NOT NULL,
+	created_at INTEGER NOT NULL,
+	expires_at INTEGER NOT NULL,
+	state      TEXT NOT NULL DEFAULT 'en_attente' CHECK (state IN ('en_attente', 'acceptee', 'refusee', 'annulee', 'expiree')),
+	decided_at INTEGER NULL
+);
+CREATE INDEX trades_to ON trades(to_uid, state);
+CREATE INDEX trades_from ON trades(from_uid, created_at);
+`)
+}

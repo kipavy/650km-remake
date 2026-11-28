@@ -1,0 +1,32 @@
+{{define "content"}}
+{{/* guess : le détail d'un troc n'est pas capturé. Cadres .troc-proposition de style.css ; boutons Accepter et Refuser
+     (destinataire) ou Annuler (proposant). L'acceptation demande d'être sur la même case que le proposant. */}}
+{{template "flash" .Flash}}
+<div id="message">
+    <div id="message-information">
+        Proposition de <b>{{.Trade.FromLogin}}</b> à <b>{{.Trade.ToLogin}}</b>, faite le {{.Date}} en <b>{{.Position}}</b> : <b>{{.State}}</b>.
+        {{if .CanAnswer}}<br />Elle expire le {{.Expires}}. Vous devez être sur la même case que ce survivant pour accepter.{{end}}
+    </div>
+</div>
+<div id="proposer-troc" style="overflow: hidden;">
+    <div class="troc-proposition" style="height: auto; min-height: 140px;">
+        <b>{{.Trade.FromLogin}} donne :</b>
+        {{range .Give}}<div><img src="{{.Image}}" alt="" width="20" height="20" /> {{.Qty}} {{.Name}}</div>{{end}}
+    </div>
+    <div class="troc-proposition" style="height: auto; min-height: 140px;">
+        <b>{{.Trade.ToLogin}} donne :</b>
+        {{range .Want}}<div><img src="{{.Image}}" alt="" width="20" height="20" /> {{.Qty}} {{.Name}}</div>{{else}}<div><i>rien</i></div>{{end}}
+    </div>
+</div>
+{{if or .CanAnswer .CanCancel}}
+<form method="post" action="/jeu/troc.html" style="width: 700px; text-align: center; margin-top: 15px;">
+    <input type="hidden" name="_csrf" value="{{.CSRF}}" /><input type="hidden" name="id" value="{{.Trade.ID}}" />
+    {{if .CanAnswer}}<button type="submit" name="choix" value="accepter" class="submit">Accepter</button>
+    <button type="submit" name="choix" value="refuser" class="submit">Refuser</button>{{end}}
+    {{if .CanCancel}}<button type="submit" name="choix" value="annuler" class="submit">Annuler</button>{{end}}
+</form>
+{{end}}
+<div style="width: 700px; text-align: center; margin-top: 10px;"><a href="/jeu/trocs.html">Retour aux trocs</a></div>
+<div class="spacer2" ></div>
+<div style="height: 1px;"></div>
+{{end}}
