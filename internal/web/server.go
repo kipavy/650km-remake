@@ -24,6 +24,7 @@ type server struct {
 	mux     *http.ServeMux
 	pages   map[string]*pageTemplate
 	rng     *lockedRNG
+	served  map[string]bool // "METHOD path" ("ANY path" without method) of every route registered through handle
 }
 
 // Option adjusts the server built by New.
@@ -36,7 +37,7 @@ func WithRNG(r game.RNG) Option {
 
 // New builds the HTTP handler. now drives every time-dependent output.
 func New(cfg config.Config, c *content.Content, st *store.Store, now func() time.Time, opts ...Option) http.Handler {
-	s := &server{cfg: cfg, content: c, st: st, now: now, mux: http.NewServeMux(), pages: loadTemplates(), rng: newLockedRNG()}
+	s := &server{cfg: cfg, content: c, st: st, now: now, mux: http.NewServeMux(), pages: loadTemplates(), rng: newLockedRNG(), served: map[string]bool{}}
 	for _, o := range opts {
 		o(s)
 	}
@@ -64,55 +65,81 @@ func (s *server) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 func (s *server) routes() {
 	static := longWriteDeadline(staticHandler(s.cfg.Assets))
 	for _, p := range []string{"/media/", "/ruffle/", "/javascript/", "/wiki-img/"} {
-		s.mux.Handle("GET "+p, static)
+		s.handle("GET "+p, static)
 	}
-	s.mux.Handle("GET /favicon.ico", static)
+	s.handle("GET /favicon.ico", static)
 
-	s.mux.HandleFunc("GET /{$}", func(w http.ResponseWriter, r *http.Request) {
+	s.handleFunc("GET /{$}", func(w http.ResponseWriter, r *http.Request) {
 		http.Redirect(w, r, "/public/accueil.html", http.StatusFound)
 	})
-	s.mux.HandleFunc("GET /public/accueil.html", s.accueil)
-	s.mux.HandleFunc("GET /public/inscription.html", s.inscriptionForm)
-	s.mux.HandleFunc("POST /public/inscription.html", s.inscriptionSubmit)
-	s.mux.HandleFunc("GET /public/reglement.html", s.staticPage("reglement"))
-	s.mux.HandleFunc("GET /public/confidentialite.html", s.staticPage("confidentialite"))
+	s.handleFunc("GET /public/accueil.html", s.accueil)
+	s.handleFunc("GET /public/inscription.html", s.inscriptionForm)
+	s.handleFunc("POST /public/inscription.html", s.inscriptionSubmit)
+	s.handleFunc("GET /public/reglement.html", s.staticPage("reglement"))
+	s.handleFunc("GET /public/confidentialite.html", s.staticPage("confidentialite"))
 
-	s.mux.HandleFunc("POST /j_security_check", s.login)
-	s.mux.HandleFunc("/j_acegi_logout", s.logout)
+	s.handleFunc("POST /j_security_check", s.login)
+	s.handleFunc("/j_acegi_logout", s.logout)
 
-	s.mux.Handle("GET /jeu/jouer.html", s.jeuPage(http.HandlerFunc(s.jouer)))
+	s.handle("GET /jeu/jouer.html", s.jeuPage(http.HandlerFunc(s.jouer)))
 	// ajax.js sends "id=3&amp;t=…" (a literal &amp;): AllowQuerySemicolons, on this route only, keeps net/http from logging the ";" of every click.
-	s.mux.Handle("GET /jeu/action.html", http.AllowQuerySemicolons(s.requireUser(http.HandlerFunc(s.ajaxAction))))
-	s.mux.Handle("GET /jeu/actionner.html", s.requireUser(sameOriginOnly(s.comaGuard(http.HandlerFunc(s.actionner)))))
-	s.mux.Handle("GET /jeu/fabriquer_campement.html", s.requireUser(sameOriginOnly(s.comaGuard(http.HandlerFunc(s.fabriquerCampement)))))
-	s.mux.Handle("GET /jeu/objectifs.html", s.jeuPage(http.HandlerFunc(s.objectifs)))
-	s.mux.Handle("GET /jeu/coma.html", s.requireUser(http.HandlerFunc(s.coma)))
-	s.mux.Handle("GET /jeu/sortir_coma.html", s.requireUser(http.HandlerFunc(s.sortirComa)))
-	s.mux.Handle("GET /jeu/refresh_objectif.html", s.requireUser(http.HandlerFunc(s.refreshObjectif)))
-	s.mux.Handle("POST /jeu/action_choix.html", s.requireUser(s.choixPost()))
+	s.handle("GET /jeu/action.html", http.AllowQuerySemicolons(s.requireUser(http.HandlerFunc(s.ajaxAction))))
+	s.handle("GET /jeu/actionner.html", s.requireUser(sameOriginOnly(s.comaGuard(http.HandlerFunc(s.actionner)))))
+	s.handle("GET /jeu/fabriquer_campement.html", s.requireUser(sameOriginOnly(s.comaGuard(http.HandlerFunc(s.fabriquerCampement)))))
+	s.handle("GET /jeu/objectifs.html", s.jeuPage(http.HandlerFunc(s.objectifs)))
+	s.handle("GET /jeu/coma.html", s.requireUser(http.HandlerFunc(s.coma)))
+	s.handle("GET /jeu/sortir_coma.html", s.requireUser(http.HandlerFunc(s.sortirComa)))
+	s.handle("GET /jeu/refresh_objectif.html", s.requireUser(http.HandlerFunc(s.refreshObjectif)))
+	s.handle("POST /jeu/action_choix.html", s.requireUser(s.choixPost()))
 	for _, def := range invPages {
-		s.mux.Handle("GET "+def.Path, s.jeuPage(s.inventairePage(def)))
+		s.handle("GET "+def.Path, s.jeuPage(s.inventairePage(def)))
 	}
-	s.mux.Handle("POST /jeu/equipement.html", s.requireUser(s.equipPost()))
-	s.mux.Handle("GET /jeu/utiliser.html", s.requireUser(http.HandlerFunc(s.utiliser)))
-	s.mux.Handle("GET /jeu/fabrication.html", s.jeuPage(http.HandlerFunc(s.fabrication)))
-	s.mux.Handle("POST /jeu/fabriquer_objet.html", s.requireUser(s.craftPost()))
-	s.mux.Handle("GET /jeu/campement.html", s.jeuPage(http.HandlerFunc(s.campement)))
-	s.mux.Handle("GET /jeu/aptitudes.html", s.jeuPage(http.HandlerFunc(s.aptitudes)))
-	s.mux.Handle("GET /jeu/carte.html", s.jeuPage(http.HandlerFunc(s.carte)))
-	s.mux.Handle("POST /jeu/aptitudes.html", s.requireUser(s.allocatePost()))
-	s.mux.Handle("POST /jeu/niveau_suivant.html", s.requireUser(s.levelUpPost("/jeu/objectifs.html")))
-	s.mux.Handle("POST /jeu/se_nourrir.html", s.requireUser(s.seNourrirPost()))
-	for _, p := range bientotPages {
-		s.mux.Handle("GET /jeu/"+p+".html", s.jeuPage(http.HandlerFunc(s.bientot)))
-	}
-	s.mux.Handle("GET /jeu/boutique.html", s.requireUser(http.HandlerFunc(s.boutique)))
-	s.mux.Handle("POST /jeu/boutique.html", s.requireUser(s.buyPost()))
+	s.handle("POST /jeu/equipement.html", s.requireUser(s.equipPost()))
+	s.handle("GET /jeu/utiliser.html", s.requireUser(http.HandlerFunc(s.utiliser)))
+	s.handle("GET /jeu/fabrication.html", s.jeuPage(http.HandlerFunc(s.fabrication)))
+	s.handle("POST /jeu/fabriquer_objet.html", s.requireUser(s.craftPost()))
+	s.handle("GET /jeu/campement.html", s.jeuPage(http.HandlerFunc(s.campement)))
+	s.handle("GET /jeu/aptitudes.html", s.jeuPage(http.HandlerFunc(s.aptitudes)))
+	s.handle("GET /jeu/carte.html", s.jeuPage(http.HandlerFunc(s.carte)))
+	s.handle("POST /jeu/aptitudes.html", s.requireUser(s.allocatePost()))
+	s.handle("POST /jeu/niveau_suivant.html", s.requireUser(s.levelUpPost("/jeu/objectifs.html")))
+	s.handle("POST /jeu/se_nourrir.html", s.requireUser(s.seNourrirPost()))
+	s.handle("GET /jeu/boutique.html", s.requireUser(http.HandlerFunc(s.boutique)))
+	s.handle("POST /jeu/boutique.html", s.requireUser(s.buyPost()))
 
-	s.mux.Handle("GET /admin/{$}", s.requireUser(s.requireAdmin(http.HandlerFunc(s.admin))))
-	s.mux.Handle("POST /admin/invitation", s.requireUser(s.requireAdmin(http.HandlerFunc(s.adminInvite))))
-	s.mux.Handle("POST /admin/points", s.requireUser(s.requireAdmin(http.HandlerFunc(s.adminPoints))))
+	s.handle("GET /admin/{$}", s.requireUser(s.requireAdmin(http.HandlerFunc(s.admin))))
+	s.handle("POST /admin/invitation", s.requireUser(s.requireAdmin(http.HandlerFunc(s.adminInvite))))
+	s.handle("POST /admin/points", s.requireUser(s.requireAdmin(http.HandlerFunc(s.adminPoints))))
+
+	for _, g := range routeGroups {
+		g(s)
+	}
+	// the placeholder only for the pages that no plan serves
+	for _, p := range bientotPages {
+		if !s.servedGET("/jeu/" + p + ".html") {
+			s.handle("GET /jeu/"+p+".html", s.jeuPage(http.HandlerFunc(s.bientot)))
+		}
+	}
 }
+
+// routeGroups are the route registrations of the plans: each plan appends its own in an init function of its
+// <plan>_routes.go file. They run after the base routes and before the "Bientôt" placeholders.
+var routeGroups []func(*server)
+
+// handle registers a route and notes the path it serves.
+func (s *server) handle(pattern string, h http.Handler) {
+	method, p := "ANY", pattern
+	if m, rest, ok := strings.Cut(pattern, " "); ok {
+		method, p = m, strings.TrimSpace(rest)
+	}
+	s.served[method+" "+p] = true
+	s.mux.Handle(pattern, h)
+}
+
+func (s *server) handleFunc(pattern string, h http.HandlerFunc) { s.handle(pattern, h) }
+
+// servedGET reports whether a GET on path is already served by a registered route.
+func (s *server) servedGET(path string) bool { return s.served["GET "+path] || s.served["ANY "+path] }
 
 var contentTypes = map[string]string{
 	".css":  "text/css; charset=utf-8",

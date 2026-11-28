@@ -72,26 +72,26 @@ Ce plan peut tourner **en parallèle** des plans 4 et 5 dans des worktrees sépa
 | Tâche | Fichiers | Partagés avec 4 / 5 ? |
 |---|---|---|
 | 1 Socle | M `internal/store/db.go` ; N `internal/store/migrations.go` ; M `internal/web/server.go` ; M `internal/web/public.go` ; M `internal/web/pages.go` (`bientotPages`) ; M `internal/web/ajax.go` (hook) ; N tests | **Oui** : fusionner d'abord sur `main` |
-| 2 Messagerie | N `internal/store/migrate_social.go`, `internal/store/messages.go` ; N `internal/web/social.go`, `messagerie.go` ; N `templates/messagerie.tmpl`, `message.tmpl`, `ecrire_message.tmpl` | Non |
-| 3 Amis | M `internal/store/migrate_social.go` ; N `internal/store/friends.go` ; N `internal/game/social.go` ; N `internal/web/amis.go` ; N `templates/amis.tmpl`, `liste_noire.tmpl`, `trouver_ami.tmpl`, `bloc_amis.tmpl` | Non |
-| 4 Appel à l'aide | N `internal/store/presence.go` ; N `internal/web/survivants.go` ; N `templates/bloc_survivants.tmpl` | Non (hook de la tâche 1) |
-| 5 Trocs | M `internal/store/migrate_social.go`, `internal/store/players.go` (`WithPlayers`) ; N `internal/store/trades.go` ; N `internal/game/trade.go` ; N `internal/web/trocs.go` ; N `templates/trocs.tmpl`, `troc.tmpl`, `proposer_troc.tmpl` | `players.go` : **faible** (ajout en fin de fichier) |
-| 6 Profil et options | M `internal/store/users.go` (`ChangePassword`, `DeleteUser`) ; M `internal/store/migrate_social.go` (`user_options`) ; N `internal/store/options.go` ; N `internal/web/compte.go` ; N `templates/profil.tmpl`, `reparer_compte.tmpl`, `options.tmpl` ; M `internal/web/pages.go` (`pageBase.Options`, `chrome`) ; M `templates/layout_jeu.tmpl` (2 `{{if}}`) | **Oui** : `users.go` (plan 5), `pages.go` et `layout_jeu.tmpl` (4 et 5) |
+| 2 Messagerie | N `internal/store/schema_social.go`, `internal/store/messages.go` ; N `internal/web/social.go`, `messagerie.go` ; N `templates/messagerie.tmpl`, `message.tmpl`, `ecrire_message.tmpl` | Non |
+| 3 Amis | M `internal/store/schema_social.go` ; N `internal/store/friends.go` ; N `internal/game/social.go` ; N `internal/web/amis.go` ; N `templates/amis.tmpl`, `liste_noire.tmpl`, `trouver_ami.tmpl`, `bloc_social_amis.tmpl` | Non |
+| 4 Appel à l'aide | N `internal/store/presence.go` ; N `internal/web/survivants.go` ; N `templates/bloc_social_survivants.tmpl` | Non (hook de la tâche 1) |
+| 5 Trocs | M `internal/store/schema_social.go`, `internal/store/players.go` (`WithPlayers`) ; N `internal/store/trades.go` ; N `internal/game/trade.go` ; N `internal/web/trocs.go` ; N `templates/trocs.tmpl`, `troc.tmpl`, `proposer_troc.tmpl` | `players.go` : **faible** (ajout en fin de fichier) |
+| 6 Profil et options | M `internal/store/users.go` (`ChangePassword`, `DeleteUser`) ; M `internal/store/schema_social.go` (`user_options`) ; N `internal/store/options.go` ; N `internal/web/compte.go` ; N `templates/profil.tmpl`, `reparer_compte.tmpl`, `options.tmpl` ; M `internal/web/pages.go` (`pageBase.Options`, `chrome`) ; M `templates/layout_jeu.tmpl` (2 `{{if}}`) | **Oui** : `users.go` (plan 5), `pages.go` et `layout_jeu.tmpl` (4 et 5) |
 | 7 Pause | M `internal/game/state.go` (1 champ) ; M `internal/game/advance.go` (1 ligne d'appel) ; N `internal/game/pause.go` ; M `internal/web/compte.go` ; M `internal/web/pages.go` (garde pause à côté de la garde coma) | **Oui** : `state.go`, `advance.go` (plan 4) |
 | 8 Goodies et audit | N `internal/web/goodies.go`, `templates/goodies.tmpl` ; N `assets/media/7/images/wallpapers/**` ; N `internal/web/social_privacy_test.go` | Non |
 
 **Points de conflit probables et parades :**
 
 1. **`internal/web/server.go` (`routes()`)** : chaque plan y ajoutait ses routes. Parade (tâche 1) : `routes()` appelle une liste de groupes `routeGroups []func(*server)`. Chaque plan ajoute son groupe depuis **son propre fichier** (`func init() { routeGroups = append(routeGroups, (*server).socialRoutes) }`) et ne touche plus `server.go`.
-2. **`internal/web/public.go` (`jeuPages`)** : liste des gabarits. Parade (tâche 1) : les gabarits de jeu sont découverts par `fs.Glob(templateFS, "templates/*.tmpl")`, moins les gabarits publics, les gabarits partagés (`layout_*`, `blocs_*`, `bloc_*`) et ceux qui sont listés comme fragments.
+2. **`internal/web/public.go` (`jeuPages`)** : liste des gabarits. Parade (tâche 1) : les gabarits de jeu sont découverts par `fs.Glob(templateFS, "templates/*.tmpl")`, moins les gabarits publics, les gabarits partagés (`layout_*`, `blocs_*`, `bloc_*`) et `inventaire_commun`. Convention : un fragment partagé de ce plan s'appelle `bloc_social_*.tmpl` et ses `define` portent le même préfixe (`bloc_social_*`) ; un nom défini par deux fichiers fait paniquer le chargement.
 3. **`internal/web/pages.go` (`bientotPages`)** : le plan 3 retire amis, messagerie, trocs, options, profil et goodies, et le plan 4 retire extras. Toutes ces lignes sont adjacentes. Parade (tâche 1) : `s.handle(pattern, h)` note chaque chemin servi, et la boucle « Bientôt » saute les chemins déjà servis. Aucun plan n'édite plus la liste.
 4. **Schéma du store (`db.go`, `migrate`)** : parade (tâche 1) :
    - table `schema_migrations(name TEXT PRIMARY KEY, applied_at INTEGER)` ;
    - migrations **nommées** et non numérotées, appliquées une fois dans l'ordre des noms, chacune dans sa transaction ;
-   - chaque plan les déclare dans **son propre fichier** (`migrate_social.go` : `social-001-messages`, `social-002-amis`… ; le plan 4 : `monde-…` ; le plan 5 : `admin-…`).
+   - chaque plan les déclare dans **son propre fichier** (`schema_social.go` : `3-001-messages`, `3-002-amis`… ; le plan 4 : `4a-001-…`, `4b-…`, `4c-…` ; le plan 5 : `5-001-…`) ; format imposé `^(3|4a|4b|4c|5)-\d{3}-[a-z0-9_]+$`, sans `BEGIN`/`COMMIT` ni `PRAGMA foreign_keys` dans le SQL.
    
    Les tables des trois plans sont disjointes. Le schéma de base et les `ALTER` historiques restent dans `migrate()` sans changement.
-5. **Hook d'action AJAX (`ajax.go`)** : l'appel à l'aide doit enrichir le résultat d'une action, comme le feront les ruines et les événements du plan 4. Parade (tâche 1) : `actionHooks map[string]actionHook`, rempli par `init()` dans le fichier de chaque plan. `ajaxAction` l'appelle après un `Apply` réussi.
+5. **Hook d'action AJAX (`ajax.go`)** : l'appel à l'aide doit enrichir le résultat d'une action, comme le feront les ruines et les événements du plan 4. Parade (tâche 1) : `registerActionHook(id, h)` (table `actionHooks map[string][]actionHook`), appelée par `init()` dans le fichier de chaque plan ; `"*"` vaut pour toutes les actions. `ajaxAction` appelle les hooks juste après le `WithPlayer` d'un `Apply` réussi, avant la construction de la réponse ; ils renvoient des `[]template.HTML` produits par `ExecuteTemplate`.
 6. **`game.State` et `clone()`** : ce plan n'ajoute que `PausedUntil` (une valeur, sans changement dans `clone`). Le conflit avec le plan 4 reste trivial : une ligne ajoutée en fin de struct de chaque côté. Recommandation au plan 4 : regrouper ses champs dans un sous-struct (`World *WorldState`) pour n'ajouter qu'une ligne.
 7. **`game/advance.go`** : la pause ajoute **une** ligne au début d'`Advance` (`if advancePaused(s, cfg, now) { return }`) ; la logique est dans `pause.go`. Le plan 4 ajoutera ses événements plus bas. La tâche 7 est la dernière, pour fusionner après le plan 4 si besoin. Elle peut aussi être reportée sans bloquer le reste.
 8. **`layout_jeu.tmpl` et `pageBase`** : la tâche 6 ajoute `Options` à `pageBase` et deux `{{if}}` (bannière flash et infobulles). Le plan 5 touchera peut-être `#menu-extras` (Admin) et le plan 4 la bannière d'événement. Parade : les deux `{{if}}` entourent des lignes existantes sans les déplacer, et `Options` est ajouté sur sa propre ligne en fin de struct.
@@ -104,11 +104,11 @@ Ce plan peut tourner **en parallèle** des plans 4 et 5 dans des worktrees sépa
 
 ### Task 1 : (déplacée)
 
-Le socle de parallélisation fait l'objet du plan `2026-11-28-plan-socle.md`, fusionné sur `main` avant ce plan. Ce plan utilise ses règles : migrations nommées `3-…`, `social_routes.go`, gabarits découverts, `actionHooks`. `extras.html` revient au plan 4c, `goodies.html` reste ici.
+Le socle de parallélisation fait l'objet du plan `2026-11-28-plan-socle.md`, fusionné sur `main` avant ce plan. Ce plan utilise ses règles : migrations nommées `3-…`, `social_routes.go`, gabarits découverts, `registerActionHook`, fragments `bloc_social_*`. `extras.html` revient au plan 4c, `goodies.html` reste ici.
 
 ### Task 2 : messagerie (reçus, envoyés, messages automatiques, boîte de 50)
 
-**Files :** N `internal/store/migrate_social.go` (`social-001-messages`) ; N `internal/store/messages.go` ; N `internal/web/social.go` (`socialRoutes`, enregistré par `init()`) ; N `internal/web/messagerie.go` ; N `templates/messagerie.tmpl`, `message.tmpl`, `ecrire_message.tmpl` ; tests `internal/store/messages_test.go`, `internal/web/messagerie_test.go`.
+**Files :** N `internal/store/schema_social.go` (`3-001-messages`) ; N `internal/store/messages.go` ; N `internal/web/social.go` (`socialRoutes`, enregistré par `init()`) ; N `internal/web/messagerie.go` ; N `templates/messagerie.tmpl`, `message.tmpl`, `ecrire_message.tmpl` ; tests `internal/store/messages_test.go`, `internal/web/messagerie_test.go`.
 
 **Schéma :** `messages(id INTEGER PK, to_uid INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, from_uid INTEGER NULL REFERENCES users ON DELETE SET NULL, kind TEXT NOT NULL /* joueur|systeme|invitation|troc */, ref_id INTEGER NULL, subject TEXT NOT NULL, body TEXT NOT NULL, sent_at INTEGER NOT NULL, read_at INTEGER NULL, gone_to INTEGER NOT NULL DEFAULT 0, gone_from INTEGER NOT NULL DEFAULT 0)`, avec un index `(to_uid, gone_to, sent_at)` et un index `(from_uid, gone_from, sent_at)`.
 
@@ -140,7 +140,7 @@ Le socle de parallélisation fait l'objet du plan `2026-11-28-plan-socle.md`, fu
 
 ### Task 3 : amis, invitations, liste noire, trouver un ami
 
-**Files :** M `internal/store/migrate_social.go` (`social-002-amis`) ; N `internal/store/friends.go` ; N `internal/game/social.go` ; N `internal/web/amis.go` ; N `templates/amis.tmpl`, `liste_noire.tmpl`, `trouver_ami.tmpl`, `bloc_amis.tmpl` (`#message-information` et `#menu-fabrication` communs aux trois pages) ; tests `internal/store/friends_test.go`, `internal/game/social_test.go`, `internal/web/amis_test.go`.
+**Files :** M `internal/store/schema_social.go` (`3-002-amis`) ; N `internal/store/friends.go` ; N `internal/game/social.go` ; N `internal/web/amis.go` ; N `templates/amis.tmpl`, `liste_noire.tmpl`, `trouver_ami.tmpl`, `bloc_social_amis.tmpl` (`#message-information` et `#menu-fabrication` communs aux trois pages) ; tests `internal/store/friends_test.go`, `internal/game/social_test.go`, `internal/web/amis_test.go`.
 
 **Règles (`game/social.go`) :**
 - `MaxFriends(s *State) int` = `clamp(niveau affiché × Appel à l'aide / 10, 3, 300)`. Le niveau affiché est `Level-1` (plan 3b). Sources : `Aptitudes.wiki:30`, mécaniques §10 (`forum:46409`) ; « 1/3 amis » au niveau 0 dans `[J]amis.html:286`.
@@ -185,7 +185,7 @@ Le socle de parallélisation fait l'objet du plan `2026-11-28-plan-socle.md`, fu
 
 ### Task 4 : appel à l'aide sur la case (« Chercher des survivants »)
 
-**Files :** N `internal/store/presence.go` ; N `internal/game/social.go` (fonction `SurvivorChance`, ajoutée au fichier de la tâche 3) ; N `internal/web/survivants.go` (hook `actionHooks["chercher_des_survivants"]`) ; N `templates/bloc_survivants.tmpl` ; tests `internal/store/presence_test.go`, `internal/web/survivants_test.go`.
+**Files :** N `internal/store/presence.go` ; N `internal/game/social.go` (fonction `SurvivorChance`, ajoutée au fichier de la tâche 3) ; N `internal/web/survivants.go` (hook `registerActionHook("chercher_des_survivants", …)`) ; N `templates/bloc_social_survivants.tmpl` ; tests `internal/store/presence_test.go`, `internal/web/survivants_test.go`.
 
 L'action existe depuis le plan 3b (`retro_id: 19`, son coût en énergie et le message « Vous n'avez trouvé aucun survivant »). Ce plan lui donne son effet, sans toucher `data/actions.yaml` ni `ajax.go`.
 
@@ -203,7 +203,7 @@ L'action existe depuis le plan 3b (`retro_id: 19`, son coût en énergie et le m
 
 ### Task 5 : trocs entre amis sur la même case (atomiques)
 
-**Files :** M `internal/store/migrate_social.go` (`social-003-trocs`) ; M `internal/store/players.go` (`WithPlayers`, ajout en fin de fichier) ; N `internal/store/trades.go` ; N `internal/game/trade.go` ; N `internal/web/trocs.go` ; N `templates/trocs.tmpl`, `troc.tmpl`, `proposer_troc.tmpl` ; tests `internal/store/trades_test.go`, `internal/game/trade_test.go`, `internal/web/trocs_test.go`.
+**Files :** M `internal/store/schema_social.go` (`3-003-trocs`) ; M `internal/store/players.go` (`WithPlayers`, ajout en fin de fichier) ; N `internal/store/trades.go` ; N `internal/game/trade.go` ; N `internal/web/trocs.go` ; N `templates/trocs.tmpl`, `troc.tmpl`, `proposer_troc.tmpl` ; tests `internal/store/trades_test.go`, `internal/game/trade_test.go`, `internal/web/trocs_test.go`.
 
 **Règles (`game/trade.go`) :**
 - Constantes sourcées (mécaniques §11, `forum:46409`) :
@@ -250,7 +250,7 @@ L'action existe depuis le plan 3b (`retro_id: 19`, son coût en énergie et le m
 
 ### Task 6 : profil, correcteur de compte, options (sans la pause)
 
-**Files :** M `internal/store/users.go` (`ChangePassword`, `DeleteUser`, en fin de fichier) ; M `internal/store/migrate_social.go` (`social-004-options`) ; N `internal/store/options.go` ; N `internal/web/compte.go` ; N `templates/profil.tmpl`, `reparer_compte.tmpl`, `options.tmpl` ; M `internal/web/pages.go` (`pageBase.Options`, lu dans `chrome`) ; M `templates/layout_jeu.tmpl` (deux `{{if}}`) ; copie octet pour octet de `profil_vertical.jpg`, `desactiver-header_flash.jpg`, `desactiver-infos-bulles.jpg`, `bloquer_demande_amities.jpg`, `se-mettre-en-pause.jpg`, `se-desinscrire.jpg` depuis `sources/retro/…/assets/media/7/images/` ; tests `internal/store/options_test.go`, `internal/web/compte_test.go`.
+**Files :** M `internal/store/users.go` (`ChangePassword`, `DeleteUser`, en fin de fichier) ; M `internal/store/schema_social.go` (`3-004-options`) ; N `internal/store/options.go` ; N `internal/web/compte.go` ; N `templates/profil.tmpl`, `reparer_compte.tmpl`, `options.tmpl` ; M `internal/web/pages.go` (`pageBase.Options`, lu dans `chrome`) ; M `templates/layout_jeu.tmpl` (deux `{{if}}`) ; copie octet pour octet de `profil_vertical.jpg`, `desactiver-header_flash.jpg`, `desactiver-infos-bulles.jpg`, `bloquer_demande_amities.jpg`, `se-mettre-en-pause.jpg`, `se-desinscrire.jpg` depuis `sources/retro/…/assets/media/7/images/` ; tests `internal/store/options_test.go`, `internal/web/compte_test.go`.
 
 **Profil** (`[C]profil.html:268-345`, sans Patreon) :
 - `#fond-inscription > img profil_vertical.jpg`, `.inscription` et le `<style>` correctif de la capture ;

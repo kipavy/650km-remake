@@ -5,6 +5,7 @@ import (
 	"errors"
 	"fmt"
 	"html/template"
+	"log"
 	"net/http"
 	"net/url"
 	"strconv"
@@ -18,6 +19,44 @@ import (
 // GET /jeu/action.html?id=<n>&t=<ms> and GET /jeu/refresh_objectif.html are the XHR routes of the original ajax.js
 // (sources/retro/2026-11-28-jeu/assets/javascript/ajax.js__v=3, docs/research/2026-11-28-capture-ecarts.md §1.6).
 // The raw answers of the retro are the fixtures of testdata/rawr/.
+
+// actionHook runs after a successful action, right after the state was saved. It may rewrite res (res.Messages, res.Found,
+// ...: the answer is built from it afterwards) and returns HTML blocks that are inserted after bloc_resultat, inside the
+// same block of the answer, so the number of blocks never changes.
+//
+// Rules:
+//   - the blocks are produced with ExecuteTemplate (s.pages[...]), never by concatenating strings: html/template does
+//     the escaping, and the type template.HTML only marks what it produced;
+//   - it runs outside the player's lock, on a copy of the state (st): it can call WithPlayer on ANOTHER player, but
+//     it cannot change the acting player atomically with the action (a WithPlayer on him is a second, separate write);
+//   - a hook that panics is recovered and logged: the answer goes on without its blocks (no 500);
+//   - the arrows of the map are the action "se_deplacer", whatever the direction; "*" registers for every action.
+type actionHook func(s *server, r *http.Request, uid int64, st *game.State, res *game.Result) []template.HTML
+
+// actionHooks maps an action id (game.Input.Action) or "*" to its hooks, in registration order.
+var actionHooks = map[string][]actionHook{}
+
+// registerActionHook adds a hook for the action id, or for all of them with "*". The "*" hooks run first, then those of
+// the action, each in registration order (the init order of the files, i.e. by file name).
+func registerActionHook(id string, h actionHook) { actionHooks[id] = append(actionHooks[id], h) }
+
+// runActionHooks calls the hooks of action; a panic is logged and the hook is skipped.
+func (s *server) runActionHooks(action string, r *http.Request, uid int64, st *game.State, res *game.Result) []template.HTML {
+	var out []template.HTML
+	for _, hooks := range [][]actionHook{actionHooks["*"], actionHooks[action]} {
+		for _, h := range hooks {
+			func() {
+				defer func() {
+					if e := recover(); e != nil {
+						log.Printf("web: action hook of %s: %v", action, e)
+					}
+				}()
+				out = append(out, h(s, r, uid, st, res)...)
+			}()
+		}
+	}
+	return out
+}
 
 const rawrSep = "###RAWR###"
 
@@ -126,6 +165,11 @@ func (s *server) ajaxAction(w http.ResponseWriter, r *http.Request) {
 			return
 		}
 	}
+	var extra []template.HTML
+	if bad == "" && refused == "" {
+		st2 := st
+		extra = s.runActionHooks(in.Action, r, uid, &st2, &res)
+	}
 	if refused != "" { // nothing changed: show the current state next to the message
 		var ok bool
 		if st, ok = s.stateForAjax(w, r); !ok {
@@ -171,6 +215,9 @@ func (s *server) ajaxAction(w http.ResponseWriter, r *http.Request) {
 	}()
 	// The order and the number of the blocks are those of showSuccessAction (ajax.js): [2] to [17].
 	render("bloc_resultat", d)
+	for _, h := range extra { // inside the same block
+		blocks[len(blocks)-1] += "\n" + string(h)
+	}
 	render("bloc_energie", d)
 	for _, v := range d.Vitals { // sante, faim, hygiene, soif
 		render("bloc_vital", v)

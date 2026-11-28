@@ -27,7 +27,11 @@ func TestComaRedirectsEverywhere(t *testing.T) {
 	c := e.player(t)
 	e.inComa(t, time.Hour)
 	pages := []string{"jouer", "inventaire", "fabrication", "campement", "aptitudes", "carte", "objectifs", "artefacts", "livres", "equipement", "bidouilles", "outils", "objets_quete", "actionner", "fabriquer_campement"}
-	pages = append(pages, bientotPages...)
+	for _, p := range bientotPages {
+		if !e.h.(*server).servedGET("/jeu/" + p + ".html") { // a page served by a plan has its own coma test
+			pages = append(pages, p)
+		}
+	}
 	for _, p := range pages {
 		rec := e.ajaxGet(t, c, "/jeu/"+p+".html", sameOrigin) // same-origin: the two state-changing GETs check it first
 		if rec.Code != http.StatusFound || rec.Header().Get("Location") != "/jeu/coma.html" {
