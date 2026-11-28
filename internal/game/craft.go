@@ -32,6 +32,9 @@ func Craftable(s *State, c *content.Content) []content.Recipe {
 func Craft(s *State, c *content.Content, cfg config.Config, item string, n int, now time.Time) (Result, error) {
 	w := clone(*s)
 	Advance(&w, c, cfg, now)
+	if Paused(&w) {
+		return Result{}, refuse(PausedMessage)
+	}
 	res := Result{}
 	if err := craft(&w, c, cfg, item, n, &res); err != nil {
 		return Result{}, err
@@ -199,6 +202,9 @@ func equip(s *State, c *content.Content, item string) error {
 func Build(s *State, c *content.Content, cfg config.Config, item string, now time.Time) (Result, error) {
 	w := clone(*s)
 	Advance(&w, c, cfg, now)
+	if Paused(&w) {
+		return Result{}, refuse(PausedMessage)
+	}
 	res := Result{}
 	if err := build(&w, c, item, &res); err != nil {
 		return Result{}, err

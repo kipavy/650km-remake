@@ -1,0 +1,18 @@
+{{define "content"}}
+{{/* guess : la page affichée pendant la pause n'est pas capturée. Texte de [J]options.html:362-363 ; bouton
+     « Reprendre le jeu », possible après 3 jours complets. */}}
+{{template "flash" .Flash}}
+<div id="message">
+    <div id="message-information">
+        <b>Votre compte est en pause.</b><br />
+        Vous êtes à votre campement, ne perdez plus de ressources, ne tombez pas malade et ne pouvez pas être attaqué.<br />
+        Vous pourrez reprendre le jeu le <b>{{.Until}}</b>.
+    </div>
+</div>
+<form method="post" action="/jeu/options.html" style="width: 700px; text-align: center;">
+    <input type="hidden" name="_csrf" value="{{.CSRF}}" /><input type="hidden" name="action" value="reprendre" />
+    <input type="submit" value="Reprendre le jeu" class="submit" />
+</form>
+<div class="spacer2" ></div>
+<div style="height: 1px;"></div>
+{{end}}

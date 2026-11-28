@@ -14,6 +14,9 @@ import (
 func Use(s *State, c *content.Content, cfg config.Config, item string, n int, now time.Time) (Result, error) {
 	w := clone(*s)
 	Advance(&w, c, cfg, now)
+	if Paused(&w) {
+		return Result{}, refuse(PausedMessage)
+	}
 	res := Result{}
 	if err := use(&w, c, cfg, item, n, now, &res); err != nil {
 		return Result{}, err

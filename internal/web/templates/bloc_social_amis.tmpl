@@ -1,0 +1,19 @@
+{{/* Bloc commun de amis.html, liste_noire.html et trouver_ami.html : #message-information et #menu-fabrication de
+     [J]amis.html:280-299 (même balisage dans liste_noire.html:280-299 et trouver_ami.html:270-288). */}}
+{{define "bloc_social_amis"}}<div id="message">
+    <div id="message-information">
+            Vous avez <b> {{.Count}}/{{.Max}} amis </b> et vous vous trouvez en <b> {{.Cell}} </b> sur <b> {{.Island}} </b>. (<span id="rechercheAmi"><a href="/jeu/trouver_ami.html">Vous voulez chercher un ami?</a></span>)
+    </div>
+</div>
+
+<div id="menu-fabrication">
+    - <a href="/jeu/amis.html?nb=5">5 étoiles</a>
+    | <a href="/jeu/amis.html?nb=4">4 étoiles</a>
+    | <a href="/jeu/amis.html?nb=3">3 étoiles</a>
+    | <a href="/jeu/amis.html?nb=2">2 étoiles</a>
+    | <a href="/jeu/amis.html?nb=1">1 étoile</a>
+    | <a href="/jeu/amis.html?nb=0">Nouveau</a>
+    | <a href="/jeu/liste_noire.html">Liste noire</a>
+    -
+</div>
+{{end}}

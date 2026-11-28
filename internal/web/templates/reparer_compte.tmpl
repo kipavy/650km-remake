@@ -1,0 +1,31 @@
+{{define "content"}}
+{{/* Source : [C]reparer_compte.html:266-277. guess : le texte quand le compte a été réparé (non capturé) ;
+     « l'administrateur » à la place du forum ; « Retour au jeu » mène à /jeu/jouer.html. */}}
+{{if .Repaired}}
+<div id="message">
+    <div id="message-information">
+        <b>Votre compte a été réparé</b>
+    </div>
+</div>
+<div style="width: 700px;">
+    Les erreurs de votre compte ont été corrigées. Toutefois, si un problème persistait malgré tout, n'hésitez pas à contacter l'administrateur afin qu'il puisse vous aider.<br/>
+    <br/>
+    Veuillez nous excuser pour la gêne occasionnée.
+    <br/><br/>
+    <a href="/jeu/jouer.html">Retour au jeu</a>
+</div>
+{{else}}
+<div id="message">
+    <div id="message-information">
+        <b>Votre compte ne comportait pas d'erreur</b>
+    </div>
+</div>
+<div style="width: 700px;">
+    Votre compte ne semblait pas comporter d'erreur. Toutefois, si un problème persistait malgré tout, n'hésitez pas à contacter l'administrateur afin qu'il puisse vous aider.<br/>
+    <br/>
+    Veuillez nous excuser pour la gêne occasionnée.
+    <br/><br/>
+    <a href="/jeu/jouer.html">Retour au jeu</a>
+</div>
+{{end}}
+{{end}}

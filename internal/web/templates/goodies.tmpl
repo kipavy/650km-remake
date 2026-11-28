@@ -1,0 +1,74 @@
+{{define "content"}}
+{{/* Source : [J]goodies.html:267-339, repris tel quel ; les URL https://650km.nemopointisland.com/media/7/… deviennent
+     /media/7/…. Seules les couleurs du fond n° 2 dont les fichiers sont dans assets/ ont leur lien (la capture n'a que
+     le blanc). */}}
+<script type="text/javascript">
+    function $(id)
+    {
+        return document.getElementById(id);
+    }
+    function image(couleur)
+    {
+        return "/media/7/images/wallpapers/2/" + couleur + "/w02_" + couleur;
+    }
+    function changeWallpaper(couleur)
+    {
+        $('imgwp').src="/media/7/images/wallpapers/2/" + couleur + "/w02_" + couleur + "_vignette.jpg";
+        $('lien800').href= image(couleur) + "_800x600.jpg";
+        $('lien1024').href= image(couleur) + "_1024x768.jpg";
+        $('lien1280').href= image(couleur) +"_1280x960.jpg";
+        $('lien1280w').href= image(couleur) + "_1280x1024.jpg";
+        $('lien1600').href= image(couleur) + "_1600x1200.jpg";
+        return false;
+    }
+</script>
+<h2>Fonds d'écran</h2>
+<div class="souligne"></div>
+
+<div id="wallpapers">
+    <div class="wallpaper">
+        <img src="/media/7/images/wallpapers/1/w01_vignette.jpg" alt="Fond d'écran 1"/>
+        <a href="/media/7/images/wallpapers/1/w01_800x600.jpg" target="_blank">800 x 600</a> |
+        <a href="/media/7/images/wallpapers/1/w01_1024x768.jpg" target="_blank">1024 x 768</a> |
+        <a href="/media/7/images/wallpapers/1/w01_1280x960.jpg" target="_blank">1280 x 960</a>
+        <a href="/media/7/images/wallpapers/1/w01_1280x1024.jpg" target="_blank">1280 x 1024</a> |
+        <a href="/media/7/images/wallpapers/1/w01_1600x1200.jpg" target="_blank">1600 x 1200</a>
+    </div>
+    <div class="wallpaper">
+        <img id="imgwp" src="/media/7/images/wallpapers/2/blanc/w02_blanc_vignette.jpg" alt="Fond d'écran 2"/>
+
+        <a id="lien800" href="/media/7/images/wallpapers/2/blanc/w02_blanc_800x600.jpg" target="_blank">800 x 600</a> |
+        <a  id="lien1024" href="/media/7/images/wallpapers/2/blanc/w02_blanc_1024x768.jpg" target="_blank">1024 x 768</a> |
+        <a  id="lien1280" href="/media/7/images/wallpapers/2/blanc/w02_blanc_1280x960.jpg" target="_blank">1280 x 960</a>
+        <a  id="lien1280w" href="/media/7/images/wallpapers/2/blanc/w02_blanc_1280x1024.jpg" target="_blank">1280 x 1024</a> |
+        <a  id="lien1600" href="/media/7/images/wallpapers/2/blanc/w02_blanc_1600x1200.jpg" target="_blank">1600 x 1200</a>
+
+       <ul>
+            {{range .Colours}}<li><a href="#" id="{{.ID}}" onclick="changeWallpaper({{.Value}}); return false;"><i>fond d'écran {{.Label}}</i></a></li>
+            {{end}}
+        </ul>
+    </div>
+    <div class="wallpaper">
+        <img src="/media/7/images/wallpapers/3/w03_vignette.jpg" alt="Fond d'écran 3"/>
+
+        <a href="/media/7/images/wallpapers/3/w03_800x600.jpg" target="_blank">800 x 600</a> |
+        <a href="/media/7/images/wallpapers/3/w03_1024x768.jpg" target="_blank">1024 x 768</a> |
+        <a href="/media/7/images/wallpapers/3/w03_1280x960.jpg" target="_blank">1280 x 960</a>
+        <a href="/media/7/images/wallpapers/3/w03_1280x1024.jpg" target="_blank">1280 x 1024</a> |
+        <a href="/media/7/images/wallpapers/3/w03_1600x1200.jpg" target="_blank">1600 x 1200</a>
+
+    </div>
+    <div class="wallpaper">
+        <img src="/media/7/images/wallpapers/4/w04_vignette.jpg" alt="Fond d'écran 4"/>
+        <a href="/media/7/images/wallpapers/4/w04_800x600.jpg" target="_blank">800 x 600</a> |
+        <a href="/media/7/images/wallpapers/4/w04_1024x768.jpg" target="_blank">1024 x 768</a> |
+        <a href="/media/7/images/wallpapers/4/w04_1280x960.jpg" target="_blank">1280 x 960</a>
+        <a href="/media/7/images/wallpapers/4/w04_1280x1024.jpg" target="_blank">1280 x 1024</a> |
+        <a href="/media/7/images/wallpapers/4/w04_1600x1200.jpg" target="_blank">1600 x 1200</a>
+    </div>
+</div>
+
+
+
+<div class="spacer2" ></div>
+{{end}}

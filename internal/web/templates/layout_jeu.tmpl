@@ -22,6 +22,7 @@
     <script type="text/javascript" src="/javascript/mootools.js"></script>
     <script type="text/javascript" src="/javascript/ajax.js?v=3"></script>
     <script type="text/javascript" src="/javascript/divers.js?v=1"></script>
+    {{if .Options.NoBulles}}<script type="text/javascript">function affiche(){return false;}</script>{{end}}{{/* options.html : infobulles désactivées (guess) */}}
     <style type="text/css">#menu-jeu{width:560px !important}#menu-jeu:after{content:"";position:absolute;left:550px;top:0;width:10px;height:42px;background:url(/media/7/images/menujeu.png) -590px 0 no-repeat}</style>
     <style type="text/css">
         /* guess : règles sans équivalent dans la capture. Restent après le plan : les règles de combat (#resultat, #resultat #combat-*, #resultat #message*,

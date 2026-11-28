@@ -213,6 +213,9 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 func Do(s *State, c *content.Content, cfg config.Config, r RNG, in Input, now time.Time) (Result, error) {
 	w := clone(*s)
 	Advance(&w, c, cfg, now)
+	if Paused(&w) {
+		return Result{}, refuse(PausedMessage)
+	}
 	res := Result{}
 	handled, err := ruinDo(&w, c, cfg, r, in, now, &res) // inside a ruin, 4b takes every input
 	switch {
@@ -470,6 +473,9 @@ func Name(c *content.Content, id string) string {
 func commit(s *State, c *content.Content, cfg config.Config, now time.Time, fn func(w *State) error) error {
 	w := clone(*s)
 	Advance(&w, c, cfg, now)
+	if Paused(&w) {
+		return refuse(PausedMessage)
+	}
 	if w.InComa {
 		return refuse("Vous êtes dans le coma.")
 	}

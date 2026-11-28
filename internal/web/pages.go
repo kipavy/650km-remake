@@ -28,6 +28,8 @@ type pageBase struct {
 	Player         *playerChrome // nil outside a player's pages (admin)
 	ComaMap        bool          // coma.html: clic_carte.jpg instead of the mini-map
 	Monde          mondeView     // plan 4: data of the bloc_monde_* fragments (monde.go)
+
+	Options store.UserOptions // options.html of the player (flash headers, tooltips)
 }
 
 // menuIcons maps a page to its #menu-jeu icon; jouer.html has none (capture of the retro, jouer.html).
@@ -51,6 +53,7 @@ func (s *server) chrome(r *http.Request) pageBase {
 	b := pageBase{Heure: paris.Hour(), Mn: paris.Minute(), Sec: paris.Second(), CSRF: csrfToken(r), Active: menuIcons[r.URL.Path]}
 	if uid, ok := currentUser(r); ok {
 		b.IsAdmin, _ = s.st.IsAdmin(uid)
+		b.Options, _ = s.st.Options(uid)
 	}
 	return b
 }

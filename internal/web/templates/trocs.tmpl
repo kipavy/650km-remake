@@ -1,0 +1,42 @@
+{{define "content"}}
+{{/* Source : [J]trocs.html:269-303 (#message-information, #liste-messages avec les en-têtes De, Position, Reçu le,
+     Etat de la proposition ; .viewport vide). guess : les lignes de .viewport (propositions reçues et envoyées
+     ensemble, le sens dans la colonne De), le lien vers le détail, la note sur la proposition depuis la fiche d'ami. */}}
+{{template "flash" .Flash}}
+<div id="message">
+            <div id="message-information">
+                    Vous êtes en <b>{{.Cell}}</b> sur <b>{{.Island}}</b>. Vous pouvez encore effectuer <b>{{.Left}}</b> proposition(s) de troc.
+            </div>
+</div>
+
+<div id="liste-messages">
+<div class="menu-messages">
+    <div class="message-non-lu">
+        <div class="courrier-table">
+            <div class="courrier-enveloppe"></div>
+            <div class="courrier-expediteur">De</div>
+            <div class="courrier-position">Position</div>
+            <div class="courrier-date">Reçu le</div>
+            <div class="courrier-action">Etat de la proposition</div>
+        </div>
+
+    </div>
+</div>
+<div class="viewport">
+{{range .Rows}}
+    <div class="{{if and .Pending .Received}}message-non-lu{{else}}message-lu{{end}}">
+        <div class="courrier-table">
+            <div class="courrier-enveloppe"></div>
+            <div class="courrier-expediteur"><a href="/jeu/troc.html?id={{.ID}}">{{.Who}}</a></div>
+            <div class="courrier-position">{{.Position}}</div>
+            <div class="courrier-date">{{.Date}}</div>
+            <div class="courrier-action"><a href="/jeu/troc.html?id={{.ID}}">{{.State}}</a></div>
+        </div>
+    </div>
+{{end}}
+</div>
+</div>
+<div style="width: 700px; text-align: center; margin-top: 10px;"><i>Pour proposer un troc, choisissez un ami dans la page <a href="/jeu/amis.html?nb=0">Amis</a>.</i></div>
+<div class="spacer2" ></div>
+<div style="height: 1px;"></div>
+{{end}}
