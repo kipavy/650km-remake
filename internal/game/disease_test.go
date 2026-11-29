@@ -150,8 +150,9 @@ func TestWaterMasteryShortensDisease(t *testing.T) {
 
 func TestDiseaseRisk(t *testing.T) {
 	cfg := config.Default()
-	base := content.Action{ID: champignons, Disease: 0.05}
-	water := content.Action{ID: "boire_de_l_eau_fraiche", Disease: 0.05}
+	base := content.Action{ID: "action_risquee", Disease: 0.05}
+	water := content.Action{ID: "boire_de_l_eau_fraiche", Disease: 0.05} // health sensitive: no risk at full health
+	shrooms := content.Action{ID: champignons, Disease: 0.05}
 	cases := []struct {
 		name            string
 		act             content.Action
@@ -164,7 +165,9 @@ func TestDiseaseRisk(t *testing.T) {
 		{"hygiene 25", base, 100, 25, 0, 0.075},
 		{"hygiene 24", base, 100, 24, 0, 0.1},
 		{"medecine 30", base, 100, 100, 30, 0.025},
-		{"water full health", water, 100, 100, 0, 0.01},
+		{"water full health", water, 100, 100, 0, 0},
+		{"champignons full health", shrooms, 100, 100, 0, 0},
+		{"champignons hurt", shrooms, 99, 100, 0, 0.05},
 		{"water hurt", water, 99, 100, 0, 0.05},
 		{"safe action", content.Action{ID: "boire_de_l_eau_salee"}, 50, 0, 0, 0},
 	}
@@ -180,6 +183,7 @@ func TestRiskyActionCatchesDisease(t *testing.T) {
 	c := diseaseMini(t)
 	cfg := calmCfg()
 	s := newBeach(c)
+	s.Vitals[content.Sante] = 90 // champignons are only risky below full health (forum:46409.17)
 	res, err := Do(&s, c, cfg, fixedRNG{f: 0, n: 0}, Input{Action: champignons}, noon)
 	if err != nil {
 		t.Fatal(err)
@@ -203,6 +207,7 @@ func TestDiseaseDrawBySeverityExcludesPoisons(t *testing.T) {
 	cfg := calmCfg()
 	cfg.Disease.SeverityWeights = [4]float64{0, 0, 0, 1}
 	s := newBeach(c)
+	s.Vitals[content.Sante] = 90
 	if _, err := Do(&s, c, cfg, fixedRNG{f: 0, n: 1}, Input{Action: champignons}, noon); err != nil {
 		t.Fatal(err)
 	}

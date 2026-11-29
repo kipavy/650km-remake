@@ -536,3 +536,10 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
   `guess` à `retro` (`internal/extract/camp_ids.go`). Les coûts de ces sept constructions et de l'abri en bois (100 feuille,
   100 pierre, 100 bois) correspondent aux recettes. La liste « Constructions disponibles » suit l'ordre alphabétique des
   noms, et non l'ordre des ids : `game.Buildable` trie désormais par nom.
+- **Gravités des maladies sourcées** par l'aide officielle « Les Maladies » (Le Vieux Sage, 03/09/2008, `forum:42189.1`) : abcès 2,
+  angine 2, asthme 3, bronchite 3, diarrhée 1, fièvre 1, grippe 4, infection 2, poison léger 2, poison virulent 4, rhume 1,
+  tuberculose 4 (quatre changent : abcès 1→2, fièvre 2→1, poison léger 1→2, poison virulent 3→4). Le poison léger prend la ligne
+  de l'aide (−2 % Santé par heure, 48 h), le wiki n'ayant qu'un effet « ??? » et la durée de la ligne suivante. Écarts gardés
+  côté wiki, plus récent : angine (wiki 25 h et −1 % Faim, aide 24 h), asthme (wiki −3 % Santé en plus), fièvre (wiki −5 %
+  Hygiène, aide −1 %), rhume (wiki −1 % Santé et −1 % Faim, aide −2 % Santé). Le « Venin » de l'aide (niveau 3, 10 h, −5 % Santé,
+  −10 % Soif, −20 % Hygiène, sans soin) n'est pas ajouté : aucune source ne dit ce qui le donne.

@@ -15,23 +15,22 @@ var (
 	diseaseDurationRe = regexp.MustCompile(`(\d+)\s*heures?`)
 )
 
-// diseaseSeverity gives the severity level (1..4) of each disease. Only
-// diarrhée (1) and tuberculose (4) are sourced (forum:46409); the rest follows
-// the research recommendation (docs/research/2026-11-27-mecaniques.md §4).
+// diseaseSeverity gives the severity level (1..4) of each disease, from the official help « Les Maladies » (Le Vieux Sage,
+// 03/09/2008, forum:42189.1); the wiki gives none.
 var diseaseSeverity = map[string]int{
-	"diarrhee": 1, "tuberculose": 4,
-	"rhume": 1, "abces": 1,
-	"fievre": 2, "angine": 2, "infection": 2,
-	"bronchite": 3, "asthme": 3,
-	"grippe":       4,
-	"poison_leger": 1, "poison_virulent": 3,
+	"abces": 2, "angine": 2, "asthme": 3, "bronchite": 3, "diarrhee": 1, "fievre": 1,
+	"grippe": 4, "infection": 2, "poison_leger": 2, "poison_virulent": 4, "rhume": 1, "tuberculose": 4,
 }
 
-var sourcedSeverity = map[string]bool{"diarrhee": true, "tuberculose": true}
-
-// diseaseEffectGuess fills effects the wiki leaves as "???".
-var diseaseEffectGuess = map[string]map[content.Vital]float64{
-	"poison_leger": {content.Sante: -2},
+// diseaseForum replaces a wiki row that is incomplete: the wiki gives « ??? » for the effect of poison léger and
+// 8 heures, the duration of poison virulent on the next row; the official help gives -2 % Santé per hour for 48h
+// (forum:42189.1). The other gaps between the wiki and that help (angine, asthme, fièvre, rhume) keep the wiki, more
+// recent, and are listed in data/CHANGES.md.
+var diseaseForum = map[string]struct {
+	perHour  map[content.Vital]float64
+	duration int
+}{
+	"poison_leger": {map[content.Vital]float64{content.Sante: -2}, 48},
 }
 
 // Diseases extracts the disease table of Maladies.wiki. Remedies are item ids
@@ -74,24 +73,21 @@ func diseaseRow(name string, row []string, log *Log) content.Disease {
 		f, _ := strconv.ParseFloat(n, 64)
 		d.PerHour[vitals[ID(em[2])]] = f
 	}
-	if len(d.PerHour) == 0 {
-		if g, ok := diseaseEffectGuess[d.ID]; ok {
-			d.PerHour, d.Source = g, "guess"
-			log.Add("Valeurs devinées", "%s : effet %v par heure (guess), le wiki indique « %s »", d.ID, g, strings.TrimSpace(row[1]))
-		} else {
-			log.Add("Maladies", "%s : effet illisible « %s »", d.ID, strings.TrimSpace(row[1]))
-		}
-	}
 	if m := diseaseDurationRe.FindStringSubmatch(row[2]); m != nil {
 		d.DurationHours = atoi(m[1])
+	}
+	if f, ok := diseaseForum[d.ID]; ok {
+		d.PerHour, d.DurationHours, d.Source = f.perHour, f.duration, "forum"
+	} else if len(d.PerHour) == 0 {
+		log.Add("Maladies", "%s : effet illisible « %s »", d.ID, strings.TrimSpace(row[1]))
 	}
 	for _, ref := range fileLinkRe.FindAllString(row[3], -1) {
 		d.Remedies = appendUnique(d.Remedies, ID(refNames(ref)[0]))
 	}
 	d.Severity = diseaseSeverity[d.ID]
-	if !sourcedSeverity[d.ID] {
+	if d.Severity == 0 {
 		d.Source = "guess"
-		log.Add("Valeurs devinées", "%s : gravité %d (guess, recherche §4)", d.ID, d.Severity)
+		log.Add("Valeurs devinées", "%s : gravité inconnue (absente de forum:42189.1)", d.ID)
 	}
 	return d
 }

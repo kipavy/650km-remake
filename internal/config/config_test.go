@@ -25,7 +25,7 @@ func TestConfigDefaults(t *testing.T) {
 	if c.TimeMultiplier != 1 || c.EnergyRegenEvery != time.Hour || c.EnergyMode != EnergyHourly {
 		t.Errorf("TimeMultiplier/EnergyRegenEvery = %v/%v", c.TimeMultiplier, c.EnergyRegenEvery)
 	}
-	if c.Decay[content.Faim] != 2 || c.Decay[content.Soif] != 1 || c.Decay[content.Hygiene] != 1 {
+	if c.Decay[content.Faim] != 1 || c.Decay[content.Soif] != 1 || c.Decay[content.Hygiene] != 2 {
 		t.Errorf("Decay = %v", c.Decay)
 	}
 	if c.GatherBase != [2]int{1, 10} || c.GatherHigh != [2]int{1, 20} || c.GatherSmall != [2]int{1, 5} {
@@ -120,7 +120,7 @@ func TestLoadExampleIsDefault(t *testing.T) {
 	if c.GatherBase != d.GatherBase || c.GatherHigh != d.GatherHigh || c.GatherSmall != d.GatherSmall ||
 		c.GatherScoutPerPoint != d.GatherScoutPerPoint || c.GatherHighPerPoint != d.GatherHighPerPoint ||
 		c.CraftEnergy != d.CraftEnergy || c.ComaWakeVitals != d.ComaWakeVitals || c.EnergyRegenEvery != d.EnergyRegenEvery || c.ComaDuration != d.ComaDuration ||
-		c.BookOtherChance != d.BookOtherChance || c.StartTea != d.StartTea || c.Listen != d.Listen || c.Decay[content.Faim] != 2 ||
+		c.BookOtherChance != d.BookOtherChance || c.StartTea != d.StartTea || c.Listen != d.Listen || !reflect.DeepEqual(c.Decay, d.Decay) ||
 		!reflect.DeepEqual(c.Disease, d.Disease) || c.Hunt != d.Hunt || !reflect.DeepEqual(c.Travel, d.Travel) ||
 		!reflect.DeepEqual(c.Traps, d.Traps) || c.Fishing != d.Fishing || c.Shop != d.Shop {
 		t.Errorf("example differs from defaults: %+v", c)
@@ -164,11 +164,11 @@ func TestLoadStartTea(t *testing.T) {
 
 func TestDiseaseDefaultsAndLoad(t *testing.T) {
 	d := Default().Disease
-	if d.FullHealthFactor != 0.2 || d.HygieneMid != 1.5 || d.HygieneLow != 2 || d.MedicineDivisor != 60 ||
+	if d.FullHealthFactor != 0 || d.HygieneMid != 1.5 || d.HygieneLow != 2 || d.MedicineDivisor != 60 ||
 		d.SeverityWeights != [4]float64{60, 25, 12, 3} || d.WaterMasteryPerPoint != 0.01 {
 		t.Errorf("disease defaults = %+v", d)
 	}
-	if len(d.HealthSensitive) != 2 || d.HealthSensitive[0] != "boire_de_l_eau_fraiche" || d.HealthSensitive[1] != "boire_de_l_eau_de_source" {
+	if len(d.HealthSensitive) != 4 || d.HealthSensitive[0] != "boire_de_l_eau_fraiche" || d.HealthSensitive[3] != "recolter_des_champignons" {
 		t.Errorf("health sensitive = %v", d.HealthSensitive)
 	}
 	if len(d.NotRandom) != 2 || d.NotRandom[0] != "poison_leger" || d.NotRandom[1] != "poison_virulent" {
@@ -236,7 +236,7 @@ func TestTravelAndBooksDefaults(t *testing.T) {
 
 func TestTrapsAndFishingLoad(t *testing.T) {
 	d := Default()
-	if d.Traps.PlaceEnergy != 0 || d.Traps.CollectMinEnergy != 10 || d.Traps.FirstCollect != FirstCollectNextHour || d.Traps.YieldMax["fosse_a_ours"] != 30 || len(d.Traps.YieldMax) != 9 {
+	if d.Traps.PlaceEnergy != 5 || d.Traps.CollectMinEnergy != 10 || d.Traps.FirstCollect != FirstCollectNextHour || d.Traps.YieldMax["fosse_a_ours"] != 30 || len(d.Traps.YieldMax) != 9 {
 		t.Errorf("traps defaults = %+v", d.Traps)
 	}
 	if d.Fishing != (FishingConfig{Base: 0.2, PerPoint: 0.01, Max: 0.9, Quantity: [2]int{1, 5}, SecretPerPoint: 0.02}) {

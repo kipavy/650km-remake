@@ -47,8 +47,8 @@ func TestAdvanceHourlyDecay(t *testing.T) {
 	cfg := config.Default()
 	s := NewState(c, config.Default(), start, utc(2026, 11, 21, 10, 10))
 	Advance(&s, c, cfg, utc(2026, 11, 21, 13, 5))
-	if s.Vitals[content.Faim] != 94 || s.Vitals[content.Soif] != 97 || s.Vitals[content.Hygiene] != 97 {
-		t.Errorf("vitals = %v, want faim 94 soif 97 hygiene 97", s.Vitals)
+	if s.Vitals[content.Faim] != 97 || s.Vitals[content.Soif] != 97 || s.Vitals[content.Hygiene] != 94 {
+		t.Errorf("vitals = %v, want faim 97 soif 97 hygiene 94", s.Vitals)
 	}
 	if s.Vitals[content.Sante] != 100 {
 		t.Errorf("sante = %d", s.Vitals[content.Sante])
@@ -217,8 +217,8 @@ func TestAdvanceMultiplier(t *testing.T) {
 	cfg.TimeMultiplier = 2
 	s := NewState(c, config.Default(), start, utc(2026, 11, 21, 10, 10))
 	Advance(&s, c, cfg, utc(2026, 11, 21, 11, 5))
-	if got := s.Vitals[content.Faim]; got != 96 {
-		t.Errorf("faim = %d, want 96", got)
+	if got := s.Vitals[content.Faim]; got != 98 {
+		t.Errorf("faim = %d, want 98", got)
 	}
 
 	s = NewState(c, config.Default(), start, utc(2026, 11, 21, 10, 10))

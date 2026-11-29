@@ -61,8 +61,18 @@ func TestDiseases(t *testing.T) {
 	if d := byID["tuberculose"]; d.Severity != 4 || d.Source != "wiki" || d.DurationHours != 48 {
 		t.Errorf("tuberculose = %+v", d)
 	}
-	if d := byID["rhume"]; d.Severity != 1 || d.Source != "guess" || d.Remedies[0] != "anti_rhume_leger" {
+	if d := byID["rhume"]; d.Severity != 1 || d.Source != "wiki" || d.Remedies[0] != "anti_rhume_leger" {
 		t.Errorf("rhume = %+v", d)
+	}
+	// severities and the poison léger row of the official help (forum:42189.1)
+	if d := byID["abces"]; d.Severity != 2 || d.Source != "wiki" {
+		t.Errorf("abces = %+v", d)
+	}
+	if d := byID["poison_leger"]; d.Severity != 2 || d.Source != "forum" || d.DurationHours != 48 || d.PerHour[content.Sante] != -2 {
+		t.Errorf("poison_leger = %+v", d)
+	}
+	if d := byID["poison_virulent"]; d.Severity != 4 {
+		t.Errorf("poison_virulent severity = %d", d.Severity)
 	}
 	if d := byID["poison_virulent"]; len(d.Remedies) != 0 || d.PerHour[content.Energie] != -5 {
 		t.Errorf("poison_virulent = %+v", d)

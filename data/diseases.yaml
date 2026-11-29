@@ -1,12 +1,12 @@
 - id: abces
   name: Abcès
-  severity: 1
+  severity: 2
   per_hour:
     faim: -10
   duration_hours: 12
   remedies:
     - anti_abces_leger
-  source: guess
+  source: wiki
 - id: angine
   name: Angine
   severity: 2
@@ -17,7 +17,7 @@
   duration_hours: 25
   remedies:
     - anti_angine_leger
-  source: guess
+  source: wiki
 - id: asthme
   name: Asthme
   severity: 3
@@ -27,7 +27,7 @@
   duration_hours: 12
   remedies:
     - anti_asthme_leger
-  source: guess
+  source: wiki
 - id: bronchite
   name: Bronchite
   severity: 3
@@ -38,7 +38,7 @@
   duration_hours: 24
   remedies:
     - anti_bronchite_leger
-  source: guess
+  source: wiki
 - id: diarrhee
   name: Diarrhée
   severity: 1
@@ -54,7 +54,7 @@
   source: wiki
 - id: fievre
   name: Fièvre
-  severity: 2
+  severity: 1
   per_hour:
     hygiene: -5
     sante: -1
@@ -64,7 +64,7 @@
     - anti_fievre_moyen
     - anti_fievre_fort
     - tube_d_aspirine
-  source: guess
+  source: wiki
 - id: grippe
   name: Grippe
   severity: 4
@@ -74,7 +74,7 @@
   duration_hours: 48
   remedies:
     - vaccin
-  source: guess
+  source: wiki
 - id: infection
   name: Infection
   severity: 2
@@ -83,25 +83,25 @@
   duration_hours: 30
   remedies:
     - tube_d_aspirine
-  source: guess
+  source: wiki
 - id: poison_leger
   name: Poison léger
-  severity: 1
+  severity: 2
   per_hour:
     sante: -2
-  duration_hours: 8
+  duration_hours: 48
   remedies:
     - fiole_d_anti_poison_leger
-  source: guess
+  source: forum
 - id: poison_virulent
   name: Poison virulent
-  severity: 3
+  severity: 4
   per_hour:
     energie: -5
     sante: -10
   duration_hours: 8
   remedies: []
-  source: guess
+  source: wiki
 - id: rhume
   name: Rhume
   severity: 1
@@ -115,7 +115,7 @@
     - anti_rhume_moyen
     - anti_rhume_fort
     - sirop
-  source: guess
+  source: wiki
 - id: tuberculose
   name: Tuberculose
   severity: 4

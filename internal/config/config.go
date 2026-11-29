@@ -63,7 +63,7 @@ func Default() Config {
 		EnergyTick:            time.Hour,
 		EnergyRegen:           30,
 		EnergyRegenEvery:      time.Hour,
-		Decay:                 map[content.Vital]int{content.Faim: 2, content.Soif: 1, content.Hygiene: 1},
+		Decay:                 map[content.Vital]int{content.Faim: 1, content.Soif: 1, content.Hygiene: 2},
 		ComaDuration:          time.Hour,
 		GatherBase:            [2]int{1, 10},
 		GatherSmall:           [2]int{1, 5},
@@ -112,8 +112,8 @@ type DiseaseConfig struct {
 
 func DefaultDisease() DiseaseConfig {
 	return DiseaseConfig{
-		HealthSensitive:      []string{"boire_de_l_eau_fraiche", "boire_de_l_eau_de_source"},
-		FullHealthFactor:     0.2,
+		HealthSensitive:      []string{"boire_de_l_eau_fraiche", "boire_de_l_eau_de_source", "se_baigner_en_eau_vive", "recolter_des_champignons"},
+		FullHealthFactor:     0,
 		HygieneMid:           1.5,
 		HygieneLow:           2,
 		MedicineDivisor:      60,
@@ -179,7 +179,7 @@ const (
 
 // TrapsConfig holds the traps (research §3); yields are guesses.
 type TrapsConfig struct {
-	// PlaceEnergy: 0 per wiki:Actions, 5 per the Grimoire (forum:41550).
+	// PlaceEnergy: 5 per the Grimoire (forum:41550, forum:18034), 0 per wiki:Actions.
 	PlaceEnergy int
 	// CollectMinEnergy: collecting is free but needs this much energy (forum:654).
 	CollectMinEnergy int
@@ -191,7 +191,7 @@ type TrapsConfig struct {
 
 func DefaultTraps() TrapsConfig {
 	return TrapsConfig{
-		PlaceEnergy:      0,
+		PlaceEnergy:      5,
 		CollectMinEnergy: 10,
 		FirstCollect:     FirstCollectNextHour,
 		YieldMax: map[string]int{

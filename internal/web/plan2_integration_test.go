@@ -266,6 +266,7 @@ func TestRealDataPlan2(t *testing.T) {
 	e.setState(t, func(s *game.State) {
 		s.Pos = risky
 		s.Vitals[content.Energie] = 100
+		s.Vitals[content.Sante] = 90 // some risky actions are safe at full health (forum:46409.6)
 		if r := c.Actions[riskyAct].Requires; r != "" {
 			s.Inventory[r] = 1
 		}

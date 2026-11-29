@@ -44,7 +44,7 @@ func TestTrapPlaceThenHourlyCollect(t *testing.T) {
 		t.Fatal(err)
 	}
 	want := []Trap{{Item: "collet", Island: "test", Cell: "E5", Uses: 10, NextAt: utc(2026, 11, 21, 13, 0)}}
-	if !reflect.DeepEqual(s.Traps, want) || s.Inventory["collet"] != 0 || s.Vitals[content.Energie] != 100 {
+	if !reflect.DeepEqual(s.Traps, want) || s.Inventory["collet"] != 0 || s.Vitals[content.Energie] != 95 {
 		t.Fatalf("after placing: traps %+v, inventory %v, energy %d", s.Traps, s.Inventory, s.Vitals[content.Energie])
 	}
 	before := clone(s)

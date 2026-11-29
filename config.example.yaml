@@ -21,10 +21,10 @@ energy:
   regen: 30                # retro: +30 % per tick (V2: 15 %/h)
   every: "1h"              # continuous mode only: points regained every `every`
 
-decay:                     # guess: ticks aligned on the hour / half hour
-  faim: 2
+decay:                     # points lost per hour: Grimoire 2008 (forum:46409.5) and retro readings (2026-11-28)
+  faim: 1
   soif: 1
-  hygiene: 1
+  hygiene: 2
 
 coma:
   duration: "1h"           # retro (coma.html:272); V2: 4h
@@ -48,8 +48,9 @@ start:
   tea: 50                  # sachets de thé offerts à l'inscription (rétro : 50 ; V2 : 20)
 
 disease:                   # risk = action base x health x hygiene x (1 - médecine / medicine_divisor)
-  health_sensitive_actions: [boire_de_l_eau_fraiche, boire_de_l_eau_de_source]
-  full_health_factor: 0.2  # guess: those actions at 100 % santé (0.05 -> 0.01)
+  # forum:46409.6 (eau de source, eau vive) and .17 (« ramasser des champignons sans être en pleine forme »)
+  health_sensitive_actions: [boire_de_l_eau_fraiche, boire_de_l_eau_de_source, se_baigner_en_eau_vive, recolter_des_champignons]
+  full_health_factor: 0    # forum:46409.6 « si vous n'êtes pas en pleine santé, vous risquez de tomber malade »
   hygiene_mid: 1.5         # guess: hygiène 25..49
   hygiene_low: 2           # guess: hygiène < 25
   medicine_divisor: 60     # guess
@@ -74,7 +75,7 @@ travel:                    # dolphin from the crique sauvage (research §8)
   energy: 5                # guess
 
 traps:                     # research §3
-  place_energy: 0          # guess: wiki:Actions says free, the Grimoire 5 % (forum:41550)
+  place_energy: 5          # forum:41550 and forum:18034 (Grimoire 2007, 2008), seen at 5 % (forum:21077.66); wiki:Actions says free
   collect_min_energy: 10   # collecting is free but needs 10 % energy (forum:654)
   first_collect: next_hour # guess: next_hour (next full hour) or one_hour (placing time + 1 h); then hourly
   yield_max:               # guess: k of round(randint(1, k) x (1 + bonus_per_point x aptitude))
@@ -118,7 +119,7 @@ haka:                      # Pirogue de Haka
 
 # --- plan 4b: ruins (ruins:) ---
 ruins:
-  entry_energy: 60          # guess: forum:7114 and forum:559 say 60 %, the wiki 90 %, a FAQ 40 % (to read on a Sunday)
+  entry_energy: 60          # forum:7114, forum:559 and every official news 2007-2013; the FAQ 40 % was fixed (forum:22700.26)
   lions_energy: 15          # wiki: the lions' cupboard, the only action paid inside the ruins
   weekday: sunday           # retro: open every Sunday ([J]accueil.html:299), 00:00 to 24:00 (guess)
   treasure_find_chance: 0.005 # guess: chance per move to find a piece of the treasure map (quest, wiki: « au hasard »)

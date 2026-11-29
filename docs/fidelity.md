@@ -45,7 +45,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | levels | 0 | 8 | 0 | 0 | 8 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
 | animals | 0 | 56 | 0 | 0 | 56 |
-| diseases | 0 | 2 | 0 | 10 | 12 |
+| diseases | 0 | 11 | 1 | 0 | 12 |
 | shop | 1 | 0 | 2 | 12 | 15 |
 | events | 0 | 33 | 0 | 0 | 33 |
 | haka | 0 | 27 | 0 | 0 | 27 |
@@ -54,7 +54,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
-| **Total** | 23 | 1381 | 2 | 61 | 1467 |
+| **Total** | 23 | 1390 | 3 | 51 | 1467 |
 
 ## Part des estimations
 
@@ -71,7 +71,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | levels | 0 | 8 | 0.0 % |
 | aptitudes | 0 | 25 | 0.0 % |
 | animals | 0 | 56 | 0.0 % |
-| diseases | 10 | 12 | 83.3 % |
+| diseases | 0 | 12 | 0.0 % |
 | shop | 12 | 15 | 80.0 % |
 | events | 0 | 33 | 0.0 % |
 | haka | 0 | 27 | 0.0 % |
@@ -80,8 +80,8 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | tickets | 2 | 13 | 15.4 % |
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
-| **Total des données** | 61 | 1467 | 4.2 % |
-| config (clés `# guess`) | 54 | — | — |
+| **Total des données** | 51 | 1467 | 3.5 % |
+| config (clés `# guess`) | 48 | — | — |
 
 ## Valeurs devinées (guess)
 
@@ -113,19 +113,6 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 
 - canne_a_peche
 - collet_tranchant
-
-### diseases (10)
-
-- abces
-- angine
-- asthme
-- bronchite
-- fievre
-- grippe
-- infection
-- poison_leger
-- poison_virulent
-- rhume
 
 ### shop (12)
 
@@ -186,10 +173,6 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 | ancients.offering_share | 0.5 |
 | books.other_chance | 0.25 |
 | craft_energy | 0 |
-| decay.faim | 2 |
-| decay.hygiene | 1 |
-| decay.soif | 1 |
-| disease.full_health_factor | 0.2 |
 | disease.hygiene_low | 2 |
 | disease.hygiene_mid | 1.5 |
 | disease.medicine_divisor | 60 |
@@ -216,7 +199,6 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 | hunt.move_per_hunt | 0.001 |
 | nowel.season.from | 12-15 |
 | nowel.season.until | 01-05 |
-| ruins.entry_energy | 60 |
 | ruins.treasure_find_chance | 0.005 |
 | ruins.weekday | sunday |
 | shop.cap | 500 |
@@ -224,7 +206,6 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 | shop.grant_max | 10000 |
 | traps.bonus_per_point | 0.02 |
 | traps.first_collect | next_hour |
-| traps.place_energy | 0 |
 | traps.yield_max.collet | 3 |
 | traps.yield_max.collet_tranchant | 6 |
 | traps.yield_max.fosse_a_ours | 30 |
