@@ -127,6 +127,18 @@ async function doStep(page, step) {
     if (!/\/jeu\/jouer\.html/.test(page.url())) return load(page);
   } else return { skipped: 'étape inconnue' };
   await sleep(3500);
+  if (/\/jeu\/combat\.html/.test(page.url())) {
+    // A hunt lands on combat.html: keep the page, log the end of the fight, then back to jouer.html.
+    writeFileSync(`${D}/pages/${now().replace(/[:.]/g, '-')}-combat`, await page.content());
+    const fin = await page.evaluate(() => {
+      const t = document.body.innerText.replace(/\s+/g, ' ');
+      const m = t.match(/Vous combattez un\(e\) (.+?) Caractéristiques de l'animal (.+?) Vos caractéristiques/);
+      const end = t.match(/(Vous (?:n'avez pu|avez)[^.]*?(?:Votre santé est de \d+% à l'issue du combat))/);
+      return [m && `${m[1]} (${m[2]})`, end && end[1]].filter(Boolean).join(' : ') || t.slice(0, 300);
+    });
+    const st = await load(page);
+    return { ...st, resultat: fin };
+  }
   return page.evaluate(READ);
 }
 

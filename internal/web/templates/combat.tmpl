@@ -1,0 +1,79 @@
+{{/*
+  Page combat (GET /jeu/combat.html, après « Chasser » : ajax.js va sur cette page quand le premier bloc vaut 11).
+  Source : joueur/pages 2026-11-29T23-26-02-004Z-combat (victoire), 2026-11-29T23-27-06-228Z-combat (fuite),
+  2026-11-29T23-29-04-624Z-combat (perte de vie, objet détruit). #combat-droit : l'équipement après le combat, puis le gain
+  (#combat-resultat-gain, la première ressource) ou la fuite (#combat-resultat-perte) ; #combat-gauche : la feuille.
+  guess : la ligne de munition (aucune arme à munitions capturée) et le bilan d'un coma (le rétro va sur coma.html).
+*/}}{{define "combat_case"}}{{with .View}}<div class="equipement-case">
+                    <img title="" alt="{{.Name}}" src="{{.Image}}">
+                    <div class="equipement-jauge">{{if .Solidity}}<img src="/media/7/images/barre_etat_equipement.gif" width="{{.WearWidth}}px">{{end}}</div>
+        </div>{{else}}<div class="equipement-case">
+                    <img src="/media/7/images/equipement/{{$.Name}}.gif" alt="{{$.Name}}">
+                    <div class="equipement-jauge"></div>
+        </div>{{end}}{{end}}
+{{define "content"}}
+<div id="combat-droit">
+    <div id="equipement">
+        <div class="equipement-case">
+            <div id="equipement-attaque"><p>{{.Attack}}</p></div>
+        </div>
+        {{template "combat_case" (.Slot "tete")}}
+        <div class="equipement-case">
+            <div id="equipement-defense"><p>{{.Defense}}</p></div>
+        </div>
+        {{template "combat_case" (.Slot "arme")}}
+        {{template "combat_case" (.Slot "veste")}}
+        {{template "combat_case" (.Slot "bouclier")}}
+        {{template "combat_case" (.Slot "maind")}}
+        {{template "combat_case" (.Slot "pantalon")}}
+        {{template "combat_case" (.Slot "maing")}}
+        <div class="equipement-case"></div>
+        {{template "combat_case" (.Slot "pieds")}}
+    </div>
+{{with .Combat}}{{if .Win}}{{with .Loot}}{{with index . 0}}
+                    <div id="combat-resultat-gain">
+                        <img src="{{.Image}}" alt="{{.Name}}">
+                        <div id="combat-resultat-gain-texte">Vous récupérez</div>
+                        <div id="combat-resultat-gain-quantite">{{.Qty}}</div>
+                        <div id="combat-resultat-gain-texte">unités de {{.Lower}}</div>
+                    </div>{{end}}{{end}}{{else if .Flee}}
+            <div id="combat-resultat-perte">
+                        <img src="/media/7/images/combat_animal_fuite.gif" alt="fuite">
+            </div>{{end}}{{end}}
+</div>
+{{with .Combat}}
+<div id="combat-gauche">
+    <h2>Vous combattez un(e) {{.Lower}}</h2>
+    <div class="combat-souligne"></div>
+    <div id="combat-animal">
+        {{if .Image}}<img src="{{.Image}}" alt="{{.Lower}}">{{end}}
+        <div id="combat-caracteristiques">
+            <p>Caractéristiques de l'animal</p>
+            <p><span class="caracteristique">Attaque : </span>{{.Attack}} <span class="caracteristique">- Vie : </span>{{.Life}}</p>
+            <p>Vos caractéristiques avant le combat</p>
+            <p><span class="caracteristique">Attaque : </span>{{.PlayerAttack}} <span class="caracteristique">- Défense : </span>{{.PlayerDefense}}</p>
+        </div>
+    </div>
+    <div class="combat-souligne"></div>
+    {{range .Rounds}}<div class="combat-round">
+                    {{if .PlayerHit}}<p><img src="/media/7/images/combat_coup_porte.gif" alt="attaque">Votre attaque a coûté <span class="coup-porte">{{.PlayerHit}} point(s) de vie à la bête</span></p>{{else}}<p><img src="/media/7/images/combat_coup_porte.gif" alt="degat">Vous frappez mais <span class="combat-info"> ratez lamentablement votre coup</span></p>{{end}}
+                    {{if .Ammo}}<p><img src="/media/7/images/combat_info.gif" alt="info">1 munition utilisée ({{.Ammo}})</p>{{end}}
+                    {{if .AnimalStruck}}{{if .AnimalHit}}<p><img src="/media/7/images/combat_coup_recu.gif" alt="coup reçu">L'animal attaque avec <span class="coup-recu"> une puissance de {{.AnimalHit}}</span></p>
+                    {{if .Damage}}<p><img src="/media/7/images/combat_degat.gif" alt="degat">Vous perdez <span class="perte-vie"> {{.Damage}} point(s) de vie</span></p>{{else}}<p><img src="/media/7/images/combat_info.gif" alt="info">Vous ne subissez aucun dommage, <span class="combat-info"> vous avez paré l'attaque</span></p>{{end}}{{else}}<p><img src="/media/7/images/combat_coup_recu.gif" alt="degat">L'animal frappe mais <span class="combat-info"> rate son coup</span></p>{{end}}{{end}}
+                    {{range .Broken}}<p><img src="/media/7/images/combat_info.gif" alt="info">{{.}} a été détruit(e).</p>{{end}}
+        </div>
+    {{end}}<div id="combat-bilan">
+        <div class="combat-souligne"></div>
+        <div id="bilan-spacer"></div>
+                {{if .Win}}<p><img src="/media/7/images/combat_tete_mort.gif"><b>L'animal est mort, vous gagnez l'affrontement</b></p>{{else if .Flee}}<p><img src="/media/7/images/combat_animal_fuite_petit.gif"><b>Vous n'avez pu abattre votre adversaire</b>, l'animal fuit avec <span class="coup-porte">{{.Left}} points de vie</span></p>{{else}}<p><b>{{.Outcome}}</b></p>{{end}}
+                <p><img src="/media/7/images/etat_sante.gif">Votre santé est de <span class="coup-porte">{{$.Sante}}%</span> à l'issue du combat</p>
+                {{range .Loot}}<p><img src="{{.Image}}" width="12">Belle chasse, vous récupérez <b>{{.Qty}}</b> unité(s) de {{.Lower}}</p>
+                {{end}}{{if .AP}}<p><img src="{{.APImage}}" width="12">Belle chasse, vous récupérez <b>{{.AP}}</b> unité(s) de point d'aventure</p>{{end}}
+    </div>
+    <div style="margin-top:20px;">
+        <input type="button" class="submit" value="retour au jeu" onclick="window.location='/jeu/jouer.html'">
+    </div>
+</div>
+{{end}}
+<div style="height:1px;"></div>
+{{end}}

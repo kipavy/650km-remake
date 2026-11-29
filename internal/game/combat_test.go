@@ -112,8 +112,8 @@ func TestHuntRabbitTwoRounds(t *testing.T) {
 	s := newBeach(c)
 	equipped(t, c, &s, "sagaie") // attack 20, defense 10
 	r := &scriptRNG{
-		floats: []float64{0, 0},         // encounter, animal pick (lapin: weight 1, ours above level)
-		ints:   []int{1, 5, 1, 4, 0, 5}, // animal attack 1, life 5+5; r1: hit 1, player 5; r2: hit 0, player 6
+		floats: []float64{0, 0},      // encounter, animal pick (lapin: weight 1, ours above level)
+		ints:   []int{1, 5, 5, 1, 5}, // animal attack 1, life 5+5; r1: player 5, animal 1; r2: player 5, 10 >= 10 kills
 	}
 	res := hunt(t, c, &s, r)
 	cb := res.Combat
@@ -149,8 +149,8 @@ func TestHuntStrongAnimalComaOnce(t *testing.T) {
 	pl.Animals = []string{"tigre"}
 	c.Terrains["plage"] = pl
 	s := newBeach(c)
-	s.Vitals[content.Sante] = 30                               // defense 3
-	r := &scriptRNG{floats: []float64{0, 0}, ints: []int{150}} // fixed stats are not drawn
+	s.Vitals[content.Sante] = 30                                  // defense 3
+	r := &scriptRNG{floats: []float64{0, 0}, ints: []int{0, 150}} // fixed stats are not drawn; the player misses, the tigre hits 150
 	res := hunt(t, c, &s, r)
 	cb := res.Combat
 	if cb == nil || cb.Outcome != OutcomeComa || len(cb.Rounds) != 1 || cb.Rounds[0].Damage != 30 || cb.Rounds[0].PlayerHit != 0 { // 147 raw, 30 health actually lost
@@ -175,7 +175,7 @@ func TestHuntAnimalFleesAfterFiveRounds(t *testing.T) {
 	pl.Animals = []string{"tigre"}
 	c.Terrains["plage"] = pl
 	s := newBeach(c)
-	res := hunt(t, c, &s, &scriptRNG{}) // every draw 0: the tigre never hits, the player hits 1
+	res := hunt(t, c, &s, &scriptRNG{}) // every draw 0: both miss every round
 	cb := res.Combat
 	if cb == nil || cb.Outcome != OutcomeFlee || len(cb.Rounds) != 5 {
 		t.Fatalf("combat = %+v", cb)
@@ -191,8 +191,8 @@ func TestWeaponBreaksRoundOneKeepsBonus(t *testing.T) {
 	it.Durability = 1
 	c.Items["sagaie"] = it
 	s := newBeach(c)
-	equipped(t, c, &s, "sagaie") // attack 20
-	r := &scriptRNG{floats: []float64{0, 0}, ints: []int{0, 10, 0, 0, 0, 19}}
+	equipped(t, c, &s, "sagaie")                                           // attack 20
+	r := &scriptRNG{floats: []float64{0, 0}, ints: []int{0, 10, 0, 0, 20}} // attack 0, life 15; r1: miss (sagaie breaks), animal 0; r2: 20
 	res := hunt(t, c, &s, r)
 	cb := res.Combat
 	if cb == nil || len(cb.Rounds) != 2 || cb.Outcome != OutcomeWin {
@@ -219,11 +219,11 @@ func TestClothesWearOnHit(t *testing.T) {
 	if s.Wear["tunique"] != 2 {
 		t.Fatalf("wear on equip = %v", s.Wear)
 	}
-	// lapin attack 1, life 5; r1: hit 1 (wear 1), player 1; r2: hit 1 (wear 3 -> destroyed), player 10 -> 11 > 5
-	r := &scriptRNG{floats: []float64{0, 0}, ints: []int{1, 0, 1, 1, 0, 1, 3, 9}}
+	// lapin attack 1, life 5; r1: player 1, hit 1 (wear 1); r2: player 1, hit 1 (wear 3 -> destroyed); r3: player 3 -> 5 kills
+	r := &scriptRNG{floats: []float64{0, 0}, ints: []int{1, 0, 1, 1, 1, 1, 1, 3, 3}}
 	res := hunt(t, c, &s, r)
 	cb := res.Combat
-	if cb == nil || cb.Outcome != OutcomeWin || len(cb.Rounds) != 2 {
+	if cb == nil || cb.Outcome != OutcomeWin || len(cb.Rounds) != 3 || cb.Rounds[2].AnimalStruck {
 		t.Fatalf("combat = %+v", cb)
 	}
 	if len(cb.Rounds[1].Broken) != 1 || cb.Rounds[1].Broken[0] != "tunique" || s.Inventory["tunique"] != 0 {
@@ -239,8 +239,8 @@ func TestAmmoConsumed(t *testing.T) {
 	s := newBeach(c)
 	s.Inventory["fleches"] = 3
 	s.Inventory["ficelle"] = 4
-	equipped(t, c, &s, "arc") // attack 10 + 5 + 10
-	r := &scriptRNG{floats: []float64{0, 0}, ints: []int{0, 10, 0, 0, 0, 24}}
+	equipped(t, c, &s, "arc")                                              // attack 10 + 5 + 10
+	r := &scriptRNG{floats: []float64{0, 0}, ints: []int{0, 10, 0, 0, 24}} // r1: miss, animal 0; r2: 24 > 15
 	res := hunt(t, c, &s, r)
 	cb := res.Combat
 	if cb == nil || cb.PlayerAttack != 25 || len(cb.Rounds) != 2 {
@@ -285,7 +285,7 @@ func TestMarineHuntNeedsHastOrThrowingWeapon(t *testing.T) {
 		t.Errorf("energy spent on refusal: %d", s.Vitals[content.Energie])
 	}
 	equipped(t, c, &s, "sagaie")
-	res, err := Do(&s, c, config.Default(), &scriptRNG{}, in, noon)
+	res, err := Do(&s, c, config.Default(), &scriptRNG{ints: []int{1}}, in, noon) // the player hits 1: the requin (life 1) dies
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -444,12 +444,39 @@ func TestDestroyedWeaponStopsAmmo(t *testing.T) {
 	s := newBeach(c)
 	s.Inventory["fleches"] = 3
 	equipped(t, c, &s, "arc") // attack 25
-	res := hunt(t, c, &s, &scriptRNG{floats: []float64{0, 0}, ints: []int{0, 10, 0, 0, 0, 24}})
+	res := hunt(t, c, &s, &scriptRNG{floats: []float64{0, 0}, ints: []int{0, 10, 0, 0, 25}})
 	cb := res.Combat
 	if cb == nil || len(cb.Rounds) != 2 || cb.Rounds[1].PlayerHit != 25 {
 		t.Fatalf("combat = %+v", cb)
 	}
 	if cb.Rounds[1].Ammo != "" || s.Inventory["fleches"] != 2 {
 		t.Errorf("ammo used after the arc broke: round 2 %q, flèches %d", cb.Rounds[1].Ammo, s.Inventory["fleches"])
+	}
+}
+
+// The retro fight of 2026-11-29 23:15 (joueur/pages): araignée matoutou attack 10, life 19, player attack 6, defense 11;
+// the player hits 3, 2, 1, 0, 1, the spider 5, 4, 9, 3, 0, all parried: it flees with 12 life, health unchanged.
+func TestRetroSpiderFlees(t *testing.T) {
+	c := huntMini(t)
+	c.Animals["araignee"] = content.Animal{ID: "araignee", Name: "Araignée", Level: 1, AttackMin: 5, AttackMax: 14, LifeMin: 10, LifeMax: 30,
+		Loot: map[string]int{"viande": 1}, AP: 2, Source: "retro"}
+	c.Items["armure"] = content.Item{ID: "armure", Name: "Armure", Category: "clothing", Slot: "corps", Durability: 100, Defense: 1, Source: "wiki"}
+	pl := c.Terrains["plage"]
+	pl.Animals = []string{"araignee"}
+	c.Terrains["plage"] = pl
+	s := newBeach(c)
+	equipped(t, c, &s, "armure")
+	a, d := Attack(&s, c), Defense(&s, c)
+	ints := []int{10 - 5, 19 - 10}
+	for i, p := range []int{3, 2, 1, 0, 1} {
+		ints = append(ints, p, []int{5, 4, 9, 3, 0}[i])
+		if []int{5, 4, 9, 3, 0}[i] > 0 {
+			ints = append(ints, 0) // armure wear
+		}
+	}
+	res := hunt(t, c, &s, &scriptRNG{floats: []float64{0, 0}, ints: ints})
+	cb := res.Combat
+	if a < 3 || d < 9 || cb == nil || cb.Outcome != OutcomeFlee || cb.Left != 12 || len(cb.Rounds) != 5 || s.Vitals[content.Sante] != 100 {
+		t.Fatalf("attack %d defense %d combat %+v sante %d", a, d, cb, s.Vitals[content.Sante])
 	}
 }

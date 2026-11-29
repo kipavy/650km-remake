@@ -22,7 +22,7 @@ type pageTemplate = template.Template
 var (
 	publicPages = []string{"accueil", "inscription", "reglement", "confidentialite"}
 	// jeuPages are the game pages of the base; the other game pages are discovered (loadTemplatesFS).
-	jeuPages = []string{"jouer", "nouveau", "inventaire", "artefacts", "bidouilles", "livres", "outils", "objets_quete", "equipement", "fabrication", "campement", "aptitudes", "carte", "admin", "boutique", "bientot", "coma", "objectifs"}
+	jeuPages = []string{"jouer", "nouveau", "inventaire", "artefacts", "bidouilles", "livres", "outils", "objets_quete", "equipement", "fabrication", "campement", "aptitudes", "carte", "admin", "boutique", "bientot", "coma", "objectifs", "combat"}
 )
 
 // loadTemplates parses the embedded templates; see loadTemplatesFS.

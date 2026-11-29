@@ -235,25 +235,28 @@ type gainView struct {
 }
 
 type combatView struct {
-	Name, Image                 string
+	Name, Lower, Image          string // Lower: combat.html writes « Vous combattez un(e) araignée matoutou »
 	Attack, Life                int
 	PlayerAttack, PlayerDefense int
 	Rounds                      []roundView
-	Outcome                     string
+	Outcome                     string // the outcome line (game.CombatMessage)
+	Win, Flee                   bool
+	Left                        int // life the animal flees with
 	Loot                        []lootView
 	AP                          int
+	APImage                     string
 }
 
 type roundView struct {
 	N, AnimalHit, Damage, PlayerHit int
-	Struck                          bool
+	AnimalStruck                    bool
 	Ammo                            string
 	Broken                          []string
 }
 
 type lootView struct {
-	Name string
-	Qty  int
+	Name, Lower, Image string // Lower: the retro writes the names in lower case
+	Qty                int
 }
 
 // combatView names the animal, items and loot of a fight sheet (wording of wiki:Chasse).
@@ -262,23 +265,24 @@ func (s *server) combatView(cb *game.Combat) *combatView {
 		return nil
 	}
 	v := &combatView{Name: cb.Animal, Attack: cb.Attack, Life: cb.Life, PlayerAttack: cb.PlayerAttack,
-		PlayerDefense: cb.PlayerDefense, Outcome: game.CombatMessage(s.content, cb), AP: cb.AP}
+		PlayerDefense: cb.PlayerDefense, Outcome: game.CombatMessage(s.content, cb), AP: cb.AP, APImage: imgURL(apRetroImage),
+		Win: cb.Outcome == game.OutcomeWin, Flee: cb.Outcome == game.OutcomeFlee, Left: cb.Left}
 	if a, ok := s.content.Animals[cb.Animal]; ok {
 		v.Name, v.Image = a.Name, imgURL(a.Image)
 	}
+	v.Lower = strings.ToLower(v.Name)
 	for i, r := range cb.Rounds {
-		rv := roundView{N: i + 1, AnimalHit: r.AnimalHit, Damage: r.Damage, PlayerHit: r.PlayerHit,
-			Struck: cb.Outcome != game.OutcomeComa || i < len(cb.Rounds)-1}
+		rv := roundView{N: i + 1, AnimalHit: r.AnimalHit, Damage: r.Damage, PlayerHit: r.PlayerHit, AnimalStruck: r.AnimalStruck}
 		if r.Ammo != "" {
 			rv.Ammo = s.name(r.Ammo)
 		}
 		for _, id := range r.Broken {
-			rv.Broken = append(rv.Broken, s.name(id))
+			rv.Broken = append(rv.Broken, strings.ToLower(s.name(id))) // « pantalon en tissu a été détruit(e). »
 		}
 		v.Rounds = append(v.Rounds, rv)
 	}
 	for id, q := range cb.Loot {
-		v.Loot = append(v.Loot, lootView{Name: s.name(id), Qty: q})
+		v.Loot = append(v.Loot, lootView{Name: s.name(id), Lower: strings.ToLower(s.name(id)), Image: imgURL(s.content.Items[id].Image), Qty: q})
 	}
 	sort.Slice(v.Loot, func(i, j int) bool { return v.Loot[i].Name < v.Loot[j].Name })
 	return v

@@ -1,6 +1,8 @@
 package web
 
 import (
+	"net/http"
+	"strconv"
 	"strings"
 	"testing"
 
@@ -33,9 +35,10 @@ func addHunt(c *content.Content) {
 	c.Terrains["plage"] = pl
 }
 
-func TestHuntShowsCombatSheetInResultat(t *testing.T) {
-	// lapin attack 1, life 5; r1: hit 1 (parried), player 1; r2: missed, player 20 -> 21 > 5
-	e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, addHunt, WithRNG(&seqRNG{ints: []int{1, 0, 1, 0, 0, 19}}))
+// As the retro: « Chasser » answers 11, ajax.js goes to combat.html, which shows the sheet once.
+func TestHuntGoesToCombatPage(t *testing.T) {
+	// lapin attack 1, life 5; r1: player 1, animal 1 (parried; the sagaie breaks); r2: both miss; r3: player 20 -> 21 >= 5
+	e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, addHunt, WithRNG(&seqRNG{ints: []int{1, 0, 1, 1, 0, 0, 20}}))
 	c := e.player(t)
 	e.setState(t, func(s *game.State) {
 		s.Pos = game.Pos{Island: "test", Row: 4, Col: 4}
@@ -46,24 +49,38 @@ func TestHuntShowsCombatSheetInResultat(t *testing.T) {
 	if !strings.Contains(body, `<div id="inventaire-attaque"><p>20</p>`) {
 		t.Error("equipment panel attack is not game.Attack (10 + sagaie 10)")
 	}
-	res := e.act(t, c, "chasser").Blocks[2] // the fight sheet is in #resultat of the AJAX answer
+	rec := e.ajaxGet(t, c, "/jeu/action.html?id="+strconv.Itoa(e.actionID(t, "chasser"))+"&amp;t=1", sameOrigin)
+	if got := parseRawr(rec).Blocks; len(got) != 1 || strings.TrimSpace(got[0]) != "11" {
+		t.Fatalf("answer = %q, want 11", got)
+	}
+	var fl *http.Cookie
+	for _, k := range rec.Result().Cookies() {
+		if k.Name == flashCookieName {
+			fl = k
+		}
+	}
+	if fl == nil {
+		t.Fatal("no flash cookie")
+	}
+	page := e.do(t, "GET", "/jeu/combat.html", nil, c, fl).Body.String()
 	for _, want := range []string{
-		`id="combat-animal"`, `/wiki-img/Lapin.gif`, `id="combat-caracteristiques"`, "Lapin", "Attaque : 1 - Vie : 5",
-		`class="combat-round"`, "Round 2", "L'animal attaque avec une puissance de 1", "vous avez paré l'attaque",
-		"L'animal a raté son coup", "Votre attaque a coûté 20 point(s) de vie à la bête",
-		"Votre Sagaie a été détruit(e).", `id="combat-bilan"`, "Vous avez abattu : Lapin.",
-		"5 unité(s) de Feuille", "2 point(s) d'aventure",
+		"Vous combattez un(e) lapin", `/wiki-img/Lapin.gif`, `id="combat-caracteristiques"`,
+		`Attaque : </span>1 <span class="caracteristique">- Vie : </span>5`, `- Défense : </span>`,
+		`class="combat-round"`, `une puissance de 1</span>`, "vous avez paré l'attaque", "ratez lamentablement votre coup",
+		`L'animal frappe mais <span class="combat-info"> rate son coup`, `Votre attaque a coûté <span class="coup-porte">20 point(s) de vie à la bête`,
+		"sagaie a été détruit(e).", "L'animal est mort, vous gagnez l'affrontement", "Votre santé est de",
+		"Belle chasse, vous récupérez <b>5</b> unité(s) de feuille", "Belle chasse, vous récupérez <b>2</b> unité(s) de point d'aventure",
+		`id="combat-resultat-gain"`, `value="retour au jeu"`,
 	} {
-		if !strings.Contains(res, want) {
-			t.Errorf("#resultat lacks %q", want)
+		if !strings.Contains(page, want) {
+			t.Errorf("combat.html lacks %q", want)
 		}
 	}
 	st := e.state(t)
 	if st.Kills["lapin"] != 1 || st.AP != 2 || st.Inventory["sagaie"] != 0 {
 		t.Errorf("state kills %v AP %d inv %v", st.Kills, st.AP, st.Inventory)
 	}
-	again := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String()
-	if strings.Contains(again, "combat-bilan") {
-		t.Error("combat sheet shown twice")
+	if again := e.do(t, "GET", "/jeu/combat.html", nil, c); again.Code != http.StatusFound {
+		t.Errorf("combat.html without a fight: %d, want a redirect", again.Code)
 	}
 }

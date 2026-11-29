@@ -292,6 +292,9 @@ func (s *server) equippedView(st *game.State, slot, id string) slotView {
 // apImage is the wiki icon of an adventure point.
 const apImage = "Point_d'aventure.gif"
 
+// apRetroImage is the icon of the adventure points on the retro combat.html (objets/309, 12 px in the bilan).
+const apRetroImage = "media/7/data/objets/309/31114649.gif"
+
 // ---- campement ----
 
 // campement.html, after sources/retro/2026-11-28-jeu/pages/jeu/campement.html (no camp: pasdecampement.jpg alone) and the

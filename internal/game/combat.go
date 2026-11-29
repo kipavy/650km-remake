@@ -29,14 +29,16 @@ type Combat struct {
 	Outcome       string         `json:"o"`
 	Loot          map[string]int `json:"l,omitempty"`
 	AP            int            `json:"ap,omitempty"`
+	Left          int            `json:"lf,omitempty"` // life the animal flees with
 }
 
 type CombatRound struct {
-	AnimalHit int      `json:"h"` // power of the animal's blow, 0 = missed
-	Damage    int      `json:"d,omitempty"`
-	PlayerHit int      `json:"p,omitempty"` // 0 when the player fell before striking
-	Ammo      string   `json:"u,omitempty"`
-	Broken    []string `json:"b,omitempty"` // items destroyed this round
+	PlayerHit    int      `json:"p,omitempty"` // the player's blow, struck first, 0 = missed
+	AnimalStruck bool     `json:"s,omitempty"` // false on the round the animal dies
+	AnimalHit    int      `json:"h"`           // power of the animal's blow, 0 = missed
+	Damage       int      `json:"d,omitempty"`
+	Ammo         string   `json:"u,omitempty"`
+	Broken       []string `json:"b,omitempty"` // items destroyed this round
 }
 
 // owned returns the equipped items still in the inventory, by slot.
@@ -187,9 +189,11 @@ func drawRange(r RNG, lo, hi int) int {
 	return lo + r.Intn(hi-lo+1)
 }
 
-// fight plays at most cfg.Hunt.Rounds rounds: the animal strikes first with randint(0, attack),
-// then the player with randint(1, Attack). Attack and defense are fixed at the start, so an
-// item destroyed during the fight keeps its bonus until the end (wiki:Chasse).
+// fight plays at most cfg.Hunt.Rounds rounds. As on the retro (combat.html, joueur/pages *-combat, 2026-11-29), the
+// player strikes first with randint(0, Attack), 0 being a miss; the animal dies once the blows add up to its life (20
+// dealt kills a 20-life spider) and then does not strike back; otherwise it strikes with randint(0, attack), 0 being a
+// miss, parried up to the defense. Attack and defense are fixed at the start, so an item destroyed during the fight keeps
+// its bonus until the end (wiki:Chasse).
 func fight(s *State, c *content.Content, cfg config.Config, r RNG, a content.Animal, now time.Time, res *Result) {
 	cb := &Combat{Animal: a.ID, PlayerAttack: Attack(s, c), PlayerDefense: Defense(s, c)}
 	res.Combat = cb
@@ -201,22 +205,7 @@ func fight(s *State, c *content.Content, cfg config.Config, r RNG, a content.Ani
 	dealt := 0
 	for n := 0; n < max(cfg.Hunt.Rounds, 1); n++ {
 		var rd CombatRound
-		rd.AnimalHit = r.Intn(max(cb.Attack, 0) + 1)
-		if rd.AnimalHit > 0 {
-			before := s.Vitals[content.Sante]
-			addVital(s, content.Sante, -max(0, rd.AnimalHit-cb.PlayerDefense))
-			rd.Damage = before - s.Vitals[content.Sante] // health actually lost
-			wearClothes(s, c, cfg, r, &rd)
-		}
-		if s.Vitals[content.Sante] == 0 {
-			cb.Rounds = append(cb.Rounds, rd)
-			cb.Outcome = OutcomeComa
-			enterComa(s, cfg, now)
-			return
-		}
-		if cb.PlayerAttack > 0 {
-			rd.PlayerHit = 1 + r.Intn(cb.PlayerAttack)
-		}
+		rd.PlayerHit = r.Intn(max(cb.PlayerAttack, 0) + 1)
 		dealt += rd.PlayerHit
 		if useWeapon && s.Equipped[WeaponSlot] == weapon.ID { // not once destroyed
 			if len(weapon.Ammo) > 0 {
@@ -226,14 +215,30 @@ func fight(s *State, c *content.Content, cfg config.Config, r RNG, a content.Ani
 			}
 			wearSlot(s, c, WeaponSlot, 1, &rd)
 		}
-		cb.Rounds = append(cb.Rounds, rd)
-		if dealt > cb.Life {
+		if dealt >= cb.Life {
+			cb.Rounds = append(cb.Rounds, rd)
+			cb.Left = 0
 			cb.Outcome = OutcomeWin
 			win(s, a, cb)
 			addLoot(s, cb, eventLoot(s, c, cfg, now, a))
 			return
 		}
+		rd.AnimalStruck = true
+		rd.AnimalHit = r.Intn(max(cb.Attack, 0) + 1)
+		if rd.AnimalHit > 0 {
+			before := s.Vitals[content.Sante]
+			addVital(s, content.Sante, -max(0, rd.AnimalHit-cb.PlayerDefense))
+			rd.Damage = before - s.Vitals[content.Sante] // health actually lost
+			wearClothes(s, c, cfg, r, &rd)
+		}
+		cb.Rounds = append(cb.Rounds, rd)
+		if s.Vitals[content.Sante] == 0 {
+			cb.Outcome = OutcomeComa
+			enterComa(s, cfg, now)
+			return
+		}
 	}
+	cb.Left = cb.Life - dealt
 	cb.Outcome = OutcomeFlee
 }
 

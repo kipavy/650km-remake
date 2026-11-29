@@ -18,6 +18,12 @@ var (
 	objetRe = regexp.MustCompile(`\{\{[Oo]bjet\|([^|}]*)[^}]*\}\}`)
 )
 
+// animalRetroAP are the adventure points read on the retro combat.html (« Belle chasse, vous récupérez 2 unité(s) de point
+// d'aventure », joueur/pages 2026-11-29T23-26-02-004Z-combat), where the wiki loot gives none.
+var animalRetroAP = map[string]int{
+	"araignee_matoutou": 2,
+}
+
 // Animals extracts the animal sheets of Animaux.wiki (Modèle:Ficheanimal and
 // Modèle:Ficheanimal marin). Adventure points found in the loot go to AP.
 func Animals(dir string) ([]content.Animal, error) {
@@ -50,6 +56,9 @@ func animals(dir string, log *Log) ([]content.Animal, error) {
 					continue
 				}
 				a.Loot[id] += atoi(m[1])
+			}
+			if ap, ok := animalRetroAP[a.ID]; ok {
+				a.AP = ap
 			}
 			if len(a.Loot) == 0 {
 				log.Add("Animaux", "%s : aucun butin lisible dans « %s »", a.ID, p["donne"])

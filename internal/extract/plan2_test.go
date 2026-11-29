@@ -28,7 +28,8 @@ func TestAnimals(t *testing.T) {
 	if !reflect.DeepEqual(ours, want) {
 		t.Errorf("ours_blanc = %+v\nwant %+v", ours, want)
 	}
-	if a := byID["araignee_matoutou"]; a.AP != 0 || a.Loot["viande"] != 1 || a.Marine {
+	// AP: 2 read on the retro combat.html (animalRetroAP), none in the wiki loot
+	if a := byID["araignee_matoutou"]; a.AP != 2 || a.Loot["viande"] != 1 || a.Marine {
 		t.Errorf("araignee_matoutou = %+v", a)
 	}
 	if a := byID["calamar_geant"]; !a.Marine || a.AP != 50 {

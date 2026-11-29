@@ -21,7 +21,7 @@
   life_max: 30
   loot:
     viande: 1
-  ap: 0
+  ap: 2
   marine: false
   source: wiki
 - id: belette

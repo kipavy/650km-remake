@@ -291,7 +291,7 @@ func TestMicroEventLoot(t *testing.T) {
 	huntAt := func(at time.Time) (State, Result) {
 		s := NewState(c, cfg, beach, at)
 		equipped(t, c, &s, "sagaie")
-		r := &scriptRNG{floats: []float64{0, 0}, ints: []int{1, 5, 1, 4, 0, 5}} // as TestHuntRabbitTwoRounds: a win
+		r := &scriptRNG{floats: []float64{0, 0}, ints: []int{1, 5, 5, 1, 5}} // as TestHuntRabbitTwoRounds: a win
 		res, err := Do(&s, c, cfg, r, Input{Action: "chasser"}, at)
 		if err != nil {
 			t.Fatal(err)

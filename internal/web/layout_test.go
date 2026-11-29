@@ -201,7 +201,7 @@ func TestNoForbiddenRetroContent(t *testing.T) {
 	c := e.player(t)
 	var pages []string
 	for _, p := range jeuPages {
-		if p == "admin" || p == "nouveau" || p == "bientot" || p == "coma" {
+		if p == "admin" || p == "nouveau" || p == "bientot" || p == "coma" || p == "combat" {
 			continue // /admin/ is checked below; the others are templates, not URLs
 		}
 		pages = append(pages, "/jeu/"+p+".html")

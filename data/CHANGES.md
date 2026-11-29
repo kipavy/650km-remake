@@ -549,3 +549,7 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
   fabrication repris du rétro : « Vous avez fabriqué N unité(s) de <objet> ».
 - **Niveau 3 : être équipé** du pantalon et de la veste en tissu (rétro `objectifs.html`), et non les posséder comme le dit le
   wiki (`retroObjectiveKind` dans `internal/extract/levels.go`).
+- **Combat relevé sur le rétro** (`combat.html`, 2026-11-29, 8 chasses) : le joueur frappe en premier, de 0 (coup raté) à son
+  attaque, et l'animal meurt dès que le total atteint sa vie, sans riposter ce round-là (`game.fight`). La feuille passe sur
+  une page à part, `GET /jeu/combat.html` (réponse 11 d'`action.html`, comme `ajax.js` le prévoyait), avec les textes et les
+  images du rétro. L'araignée matoutou donne 2 points d'aventure (`animalRetroAP`).

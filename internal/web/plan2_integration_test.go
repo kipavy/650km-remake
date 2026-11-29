@@ -184,15 +184,12 @@ func TestRealDataPlan2(t *testing.T) {
 	if !strings.Contains(body, `<a id="`+strconv.Itoa(c.Actions["chasser"].RetroID)+`" href="#">`) || strings.Contains(body, `<a id="`+strconv.Itoa(c.Actions["chasser_un_animal_marin"].RetroID)+`" href="#">`) {
 		t.Error("land hunt not offered alone on a land hunting cell")
 	}
-	// encounter, then lapin (uniform weights); attack 0, life 5, no hit, player hits for its full attack
+	// encounter, then lapin (uniform weights); attack and life drawn at their minimum, the player hits for its full
+	// attack first: the answer is 11, ajax.js goes to combat.html (TestHuntGoesToCombatPage)
 	rng.floats = []float64{0, (float64(i) + 0.5) / float64(len(cands))}
-	rng.ints = []int{0, 0, 0, 1000}
-	res := act("chasser").Blocks[2]
-	for _, want := range []string{`id="combat-animal"`, "/wiki-img/Lapin.gif", "Attaque : 0 - Vie : 5", `class="combat-round"`,
-		"L'animal a raté son coup", `id="combat-bilan"`, "Vous avez abattu : Lapin.", "5 unité(s) de Viande"} {
-		if !strings.Contains(res, want) {
-			t.Errorf("combat sheet lacks %q", want)
-		}
+	rng.ints = []int{0, 0, 1000}
+	if res := e.act(t, ck, "chasser").Blocks; len(res) != 1 || strings.TrimSpace(res[0]) != "11" {
+		t.Errorf("hunt answer = %q, want 11", res)
 	}
 	if s := e.state(t); s.Kills["lapin"] != 1 || s.Inventory["viande"] != 5 {
 		t.Errorf("after the hunt: kills %v, viande %d", s.Kills, s.Inventory["viande"])

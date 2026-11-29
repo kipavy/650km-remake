@@ -190,9 +190,13 @@ func (s *server) ajaxAction(w http.ResponseWriter, r *http.Request) {
 		s.rawr(w, "1", "true")
 		return
 	}
+	if refused == "" && res.Combat != nil {
+		// As the retro: a fight answers 11 and ajax.js goes to combat.html, which shows the sheet kept in the flash.
+		setFlash(w, r, flash{Messages: res.Messages, Combat: res.Combat})
+		s.rawr(w, "11")
+		return
+	}
 	d := s.jeuData(r, &st)
-	// guess: the retro answers 11 (then combat.html) when an animal is met; the remake settles the fight in the same
-	// request and shows the fight sheet in #resultat (block 2) with a first block of 1, since it has no combat.html page.
 	if refused != "" {
 		d.Flash = &flash{Error: true, Messages: []string{refused}}
 	} else {

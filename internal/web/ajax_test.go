@@ -98,6 +98,21 @@ func (e *testEnv) act(t *testing.T, c *http.Cookie, slug string, dir ...string) 
 	return e.ajaxID(t, c, strconv.Itoa(id))
 }
 
+// actionID is the retro id of an action of the test content (see act).
+func (e *testEnv) actionID(t *testing.T, slug string) int {
+	t.Helper()
+	ct := e.h.(*server).content
+	a, ok := ct.Actions[slug]
+	if !ok {
+		t.Fatalf("unknown action %q", slug)
+	}
+	if a.RetroID == 0 {
+		a.RetroID = 5000 + len(ct.Actions)
+		ct.Actions[slug] = a
+	}
+	return a.RetroID
+}
+
 // readFixture reads a raw answer of the retro (testdata/rawr).
 func readFixture(t *testing.T, name string) []string {
 	t.Helper()
@@ -324,7 +339,7 @@ func TestAjaxBadID(t *testing.T) {
 // TestAjaxComaRedirect: an action that ends in a coma answers "true" in block 1, which makes ajax.js reload the page
 // (jouer.html, which shows the coma) instead of repainting the blocks.
 func TestAjaxComaRedirect(t *testing.T) {
-	e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, addHunt, WithRNG(&seqRNG{ints: []int{1, 0, 20, 0, 20, 0}}))
+	e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, addHunt, WithRNG(&seqRNG{ints: []int{1, 0, 0, 1}})) // lapin attack 1, life 5; r1: the player misses, the lapin hits 1
 	c := e.player(t)
 	e.setState(t, func(s *game.State) {
 		s.Pos = game.Pos{Island: "test", Row: 4, Col: 4}
