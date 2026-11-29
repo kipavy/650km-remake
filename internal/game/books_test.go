@@ -31,7 +31,7 @@ func TestBookFoundOnItsCellWhenAskedByObjective(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if s.Inventory[survie1] != 1 || !slicesContain(res.Messages, "Vous avez trouvé : Manuel de survie 1") {
+	if s.Inventory[survie1] != 1 || !slicesContain(res.Messages, "Vous récupérez 1 manuel de survie 1") {
 		t.Fatalf("book not found: %v %q", s.Inventory, res.Messages)
 	}
 	// owned: never found twice

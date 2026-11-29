@@ -91,7 +91,7 @@ func TestIslandShaolan(t *testing.T) {
 	}
 	want := map[string]int{
 		// classic terrains (map image)
-		"plage": 19, "jungle": 12, "lisiere": 11, "lagon": 9, "colline": 4, "montagne": 5,
+		"plage": 19, "jungle": 13, "lisiere": 10, "lagon": 10, "colline": 4, "montagne": 4, // A9 and H7 read on the retro
 		"plaine": 4, "barriere_de_corail": 3, "clairiere": 1, "ilot": 1,
 		// rare terrains (Shaolan.wiki "Terrains rares" table, same cells on the map)
 		"arbre_creux": 1, "crique_sauvage": 1, "epave_pirate": 1, "grotte_humide": 1,
@@ -168,7 +168,7 @@ func TestIslandMapCaptions(t *testing.T) {
 		marine[tr.ID] = tr.Marine
 	}
 	want := map[string][2]int{
-		"shaolan": {68, 13}, "mokona": {71, 10}, "inaho": {64, 17},
+		"shaolan": {67, 14}, "mokona": {71, 10}, "inaho": {64, 17},
 		"karaho": {75, 6}, "melanah": {73, 8}, "namoha": {62, 19},
 	}
 	got := map[string][2]int{}

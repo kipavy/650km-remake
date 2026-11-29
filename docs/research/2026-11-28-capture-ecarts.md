@@ -563,6 +563,8 @@ JS à ajouter dans `assets/javascript/` : `mootools.js` (7101 lignes, licence MI
 | 21:44 | Construire récupérateur d'eau (`?id=75`) | objectif restant « pierre 3 » → « pierre 8 » : l'objectif « Posséder 50 pierre » compte le stock, que la construction a consommé | 94 % (gratuit) |
 | 21:46 | `GET /jeu/niveau_suivant.html` objectifs non remplis | bloc résultat « joueurManager.nonPassageObjectif inconnue ! » (clé de traduction manquante du rétro) | 94 % |
 | 21:54 | Passer le niveau 1 | « Bravo, vous avez passé un niveau ! » ; niveau 2 : manuel de couture 1, pantalon en tissu, veste en tissu | 48 % |
+| 29/11 00:21 | Déplacement sur la case du manuel (tour de Shaolan) | « Vous récupérez 1 manuel de couture 1 » ; d'autres trouvailles en marchant : « Vous récupérez 1 barre de céréales » (01:08), « 1 vieux parchemin pirate » (02:26) | 2 % |
+| 29/11 nuit | Déplacement vers l'eau | « Vous ne pouvez pas vous déplacer sur l'eau sans barque. » ; hors carte : « Impossible de se déplacer dans cette direction. » ; un déplacement réussi n'affiche aucun résultat | — |
 
 Constats :
 - Chaque action de ramassage coûte 5 % d'énergie, déplacement 2 % (jungle).
@@ -580,3 +582,9 @@ Constats :
 - Plages : fruits 4–10, feuilles 1–10, bois 1–10, pierres (colline) 1–10 vus (10, 8, 6, 9, 8, 3 à 20:49–20:51) (« 1 bois », « 1 feuille », « 1 pierre » au singulier).
 - Déplacement : 2 % aussi vers et dans la plaine (B-3 → B-4 → B-5) et vers la colline (B-6).
 - Jauges : faim et soif −1 point (sur 100) par heure environ, hygiène −2 (relevés de 14:40 à 16:06, `w` des petites barres sur 160 px).
+- Carte de Shaolan, 50 cases vues sur le rétro (nom affiché dans « position ») :
+  - A9 est de l'eau (refus depuis A8 et B8) et H7 s'affiche « Jungle » : corrigé dans `internal/extract/grids/shaolan.txt`. La carte compte alors 67 cases terrestres et 14 maritimes, comme la légende de l'image d'origine.
+  - D4 (pirogue du Haka) est refusée « sur l'eau sans barque » depuis C3 et C4, alors que le forum dit la case devenue terrestre à l'arrivée du Haka (`forum:19035.8`, 11/2007). Non corrigé : peut-être que le Haka n'est pas présent sur le rétro en ce moment.
+  - Noms affichés différents du terrain : B7 « Grotte » (grotte humide chez nous), C2 « Jungle » (statue de l'Ancien), D8 « Marae huna » (ruine : nom de la ruine de Shaolan, `wiki:Ruines`), G7 « Clairière » (arbre creux). Non corrigé : les lieux spéciaux sont peut-être masqués hors événement ou quête.
+  - Trouvailles aléatoires en marchant (barre de céréales, vieux parchemin pirate) : à comparer avec le remake.
+

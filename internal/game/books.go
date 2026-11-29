@@ -7,6 +7,7 @@ import (
 	"math/rand"
 	"slices"
 	"sort"
+	"strings"
 
 	"km650/internal/config"
 	"km650/internal/content"
@@ -137,6 +138,6 @@ func findBookOnCell(s *State, c *content.Content, cfg config.Config, r RNG, res 
 			s.Inventory = map[string]int{}
 		}
 		s.Inventory[id]++
-		res.Messages = append(res.Messages, "Vous avez trouvé : "+Name(c, id))
+		res.Messages = append(res.Messages, "Vous récupérez 1 "+strings.ToLower(Name(c, id))) // retro text (joueur, 2026-11-29)
 	}
 }

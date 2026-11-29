@@ -885,6 +885,8 @@
 - Mokona B9 : plage sur la carte, volcan dans Terrains.wiki ; la carte l'emporte
 - Namoha E3 : marais sur la carte, temple_des_devs dans Terrains.wiki ; la carte l'emporte
 - Namoha E3 : temple_des_devs absent de la carte (qui montre marais) ; gardé dans special seulement
+- Shaolan A9 : lagon sur la carte, montagne dans Terrains.wiki ; la carte l'emporte
+- Shaolan H7 : jungle sur la carte, lisiere dans Terrains.wiki ; la carte l'emporte
 
 ## Îles : contrôle croisé avec les pages d'île
 
@@ -893,7 +895,5 @@
 - Karaho : plaine compte 5 sur Karaho.wiki, 6 sur la carte
 - Mokona : montagne compte 4 sur Mokona.wiki, 3 sur la carte
 - Namoha : marais compte 18 sur Namoha.wiki, 19 sur la carte
-- Shaolan : jungle compte 13 sur Shaolan.wiki, 12 sur la carte
-- Shaolan : lagon compte 10 sur Shaolan.wiki, 9 sur la carte
-- Shaolan : montagne compte 4 sur Shaolan.wiki, 5 sur la carte
+- Shaolan : lisiere compte 11 sur Shaolan.wiki, 10 sur la carte
 - Shaolan : plage compte 18 sur Shaolan.wiki, 19 sur la carte

@@ -457,10 +457,10 @@ func move(s *State, c *content.Content, act content.Action, dir string, res *Res
 	dest := Pos{Island: s.Pos.Island, Row: s.Pos.Row + d[0], Col: s.Pos.Col + d[1]}
 	t, ok := terrainAt(c, dest)
 	if !ok {
-		return refuse("Vous ne pouvez pas aller dans cette direction.")
+		return refuse("Impossible de se déplacer dans cette direction.") // retro text (joueur, 2026-11-29)
 	}
 	if t.Marine && s.Inventory[BoatItem] <= 0 {
-		return refuse("Il vous faut une barque pour aller sur l'eau.")
+		return refuse("Vous ne pouvez pas vous déplacer sur l'eau sans barque.") // retro text (joueur, 2026-11-29)
 	}
 	s.Vitals[content.Energie] -= act.Energy
 	s.Pos = dest
