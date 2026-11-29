@@ -1,0 +1,66 @@
+# [Suggestion] Campement (élevage de poules) [complexité : élevé]
+
+forum: Suggestions et Améliorations
+source: http://forum.650km.com/index.php?topic=39716.0
+messages: 6 (captures lues : 1)
+
+--- #0 · msg528890 · Jeu 24 Jui 2008, 14:43 · laguite (Mu-Karaho)
+Bonjour,
+
+Voici une idée qui m'ai passé par la tête bêtement mais finalement je l'aime bien.
+Imaginons nous naufragé sur une île déserte.
+Nous bâtissons un campement de fortune que nous essayons d'améliorer. Nous construisons un récupérateur d'eau, une petite douche, un bassin à poisson et même un petit potagé.
+
+Pourquoi s'arrête la dans notre confort
+Pourquoi ne pas construire un élevage de poules (bon je dis poule, poule, ça pourrais bien être des oies sauvages ou même des lapins).
+
+Concret :
+
+Nouvelle objet construisible dans le campement : enclos d'élevage (différent niveau : barrière de bois, puis fils barbelet ; chaque niveau permet de contenir un nombre finis d'animal)
+Action :
+Une nouvelle action de capture se trouve sur les plaines (ou alors la création d'un nouveau piège qui capture).
+Une nouvelle action de zigouillage de poule (doit être équiper d'une machette) dans le campement (si l'on zigouille trop de poules et qu'il nous en reste moins de deux, elle ne peut plus se reproduire, normal quoi) nous permet de transformer si je puis dire, une poule en viande.
+
+Régles :
+Il faut capturer au moins un male et une femelle (minimum 2 dans l'enclos pour qu'il se reproduise).
+Il faut les nourrir une fois par jour avec des graines (que l'on a deja, voir même que l'on pourrait faire pousser dans notre campement).
+Chaque jour, y'a une probabilité qu'une / des poules meurt
+Chaque jour, y'a une probabilité qu'une poule se reproduise (donne naissance à 1 ou plusieurs poules ba oui directement, on va pas géré le faite que le poussin existe et qu'il doit grossir, non mais)
+
+On pourrait rajouter des évenements, comme l'apparition de maladie qui décime tout l'élevage.
+Enfin j'ai encore plein d'idée à broder autour de ça et j'imagine que d'autre en auront aussi.
+
+Merci d'améliorer l'idée et de me dire ce qui cloche ou ce que vous pensez.
+
+--- #1 · msg528947 · Jeu 24 Jui 2008, 15:40 · valinor (Mu-Karaho)
+Déjà proposé (élevage). La réponse était (de mémoire) : "650km n'est pas un jeu d'élevage".
+
+Sinon, félicitations, tu t'es pris la tête sur une bonne explication.
+
+--- #2 · msg528958 · Jeu 24 Jui 2008, 15:48 · laguite (Mu-Karaho)
+[Citation de: valinor le Jeu 24 Jui 2008, 15:40]
+
+> Déjà proposé (élevage). La réponse était (de mémoire) : "650km n'est pas un jeu d'élevage".
+
+> Sinon, félicitations, tu t'es pris la tête sur une bonne explication.
+
+Dommage, cependant, je tiens a souligner que l'on fait de l'élevage de poisson.
+Mon idée est de faire pareil avec de la viande.
+
+On peut surement zigouiller la partie male/femelle et simplifier quelques parties.
+
+--- #3 · msg528971 · Jeu 24 Jui 2008, 15:55 · Triton (Prince de la Jungle au service de sa Soliante)
+proposé ici: http://forum.650km.com/index.php?topic=24096.msg369841#msg369841
+
+--- #4 · msg529342 · Ven 25 Jui 2008, 01:04 · Orq64 (Inahoori)
+[Citation de: laguite le Jeu 24 Jui 2008, 14:43]
+
+> Nouvelle objet construisible dans le campement
+
+Oh ! Constructible eut été mieux.
+Je ne dis rien pour l'orthographe, mais pour ça...
+
+--- #5 · msg530172 · Sam 26 Jui 2008, 17:01 · fchichkel
+Bonjour,
+
+C'est une excellente idée, et surtout si les poules seront sauvages.

@@ -1,0 +1,29 @@
+# Bug compteur de jours
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=63979.0
+messages: 4 (captures lues : 2)
+
+--- #0 · msg815911 · Sam 24 Avr 2010, 10:51 · Kel-ly (Inahoderi)
+Bonjour tous le monde !
+
+Voilà j'ai remarqué que mon compteur de jour étaient bloqué à 997 depuis un bout de temps déjà :
+
+[]
+
+> Kel-Ly sur Inaho depuis 997 jour(s)
+
+Donc je souhaitais savoir si le compteur est incapabl d'aller au delà de 1000 ou si c'est réellement un bug. Car je trouve dommage que cela se bloque ainsi
+
+Bonne journée !
+
+--- #1 · msg815924 · Sam 24 Avr 2010, 11:46 · Triton (Modérateur)
+ah...heu bonne observation si c'est vrai
+le compteur tourne depuis le début de la V2 donc beaucoup de monde est à 997 (moi compris)...à voir avec Angel si ça s'arrête là ou pas ^^"
+
+--- #2 · msg816503 · Dim 25 Avr 2010, 13:21 · Kel-ly (Inahoderi)
+Coucou, alors je sais pas si c'était un bug ou non mais aujourd'hui mon compteur est passé à 998 jours après avoir bloqué un long temps sur 997
+
+--- #3 · msg816605 · Dim 25 Avr 2010, 19:01 · Triton (Modérateur)
+ah ben moi itou je suis à 998 ^^"
+on verra bien si ça se reproduit

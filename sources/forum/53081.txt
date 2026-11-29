@@ -1,0 +1,20 @@
+# Probleme avec le tresor (help)
+
+forum: Aide et foire aux questions (FAQ)
+source: http://forum.650km.com/index.php?topic=53081.0
+messages: 3 (captures lues : 1)
+
+--- #0 · msg675823 · Mar 14 Avr 2009, 22:07 · Ashka971
+Slt tout le monde,
+
+Je voudrais savoir si c'est normal que lorsque je vais sur la case où se trouve le tresor la fenêtre de droite qui nous montre les actions reste à charger indéfiniment ?
+J'arrive pas à prendre le tresor même en laissant durant des heures
+
+Merci d'avance pour vos réponse
+
+--- #1 · msg675825 · Mar 14 Avr 2009, 22:11 · Triton (Naufragé esseulé)
+il y a un bug en cours avec la case du trésor. Désormais la trésor s'ajoute automatique à l'inventaire une fois la carte fabriquée. Mais si tu as construit la carte avant cette mise à jour il peut y avoir des soucis...
+
+--- #2 · msg675826 · Mar 14 Avr 2009, 22:14 · Ashka971
+ah daccord merci pour ta répose, je pense que je l'ai fait avant puisque j'ai jamais rien eu en artefacts (speciaux) .
+Merci encore pour la réponse tout est clair maintenant.

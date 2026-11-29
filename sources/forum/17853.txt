@@ -1,0 +1,1385 @@
+# [649km] - Le jeu / partie 7
+
+forum: 649km
+source: http://forum.650km.com/index.php?topic=17853.0
+messages: 168 (captures lues : 5)
+
+--- #0 · msg309010 · Mer 07 Nov 2007, 03:55 · rapadonf (Major Geek)
+649 - Partie 7
+
+[Citer]
+
+> Calendrier des journées (il sera mis à jour au fur et à mesure):
+
+> Jour 1 : Jeudi 08/11/2007 - dé = 3
+> Jour 2 : Vendredi 09/11/2007 à 11h42 - dé = 4
+> Jour 3 : Samedi 10/11/2007 - dé = 1
+> Jour 4 : Dimanche 11/11/2007 à 15h37 - dé = 2
+> Jour 5 : Lundi 12/11/2007 - dé = 6
+> Jour 6 : Mardi 13/11/2007 à 7h12 - dé = 5
+> Jour 7 : Mercredi 14/11/2007 - dé = 4
+> Jour 8 : Mercredi 14/11/2007 à 22h22 - dé = 1
+> Jour 9 : Jeudi 15/11/2007 - dé = 6
+> Jour 10 : Vendredi 16/11/2007 à 16h30 - dé = 3
+> Jour 11 : Samedi 17/11/2007 - dé = 1
+> Jour 12 : Dimanche 18/11/2007 à 19h27 - dé = 5
+> Jour 13 : Lundi 19/11/2007 - dé = 2
+> Jour 14 : Mardi 20/11/2007 à 10h16 - dé = 3
+> Jour 15 : Mercredi 21/11/2007 - dé = 4
+> Jour 16 : Samedi 24/11/2007 à 8h53 - dé = 5
+> Jour 17 : Lundi 26/11/2007 - dé =
+
+[Citer]
+
+> Liste des participants:
+
+> joueur 1 : Bing
+> joueur 2 : piratesdescaraibes
+> joueur 3 : Hilt
+> joueur 4 : Culass était Vendeur en téléphonie mobile
+> joueur 5 : Romeya gagne la partie en temps qu'Apiculteur de chez Bouton-Floral
+> joueur 6 : mikki6
+> joueur 7 : fomalhaut
+> joueur 8 : lesurvivant
+> joueur 9 : zazaboum était peintre en batiments vitrés
+> joueur10 : caCtus anciennement ozils
+
+[image http://img300.imageshack.us/img300/6831/sanstitreku7gs5.jpg]
+
+[Citer]
+
+> Voiçi la liste des tâches disponibles:
+
+> -"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+> -"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+> -"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+> -"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+> -"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+> -"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+> -"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+> -"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+> -"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+> -"3.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+> -"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+> -"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+> -"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+> -"4.0.0" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+> -"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+> -"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+> -"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+> -"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+> -"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+> Légende
+> En rouge : Vous sortez du campement pour chercher de quoi manger
+> En orange : Vous sortez du campement pour trouver un moyen de fuir cette île
+
+--- #1 · msg310246 · Jeu 08 Nov 2007, 13:48 · rapadonf (Major Geek)
+Pas le temps (ni le gout) de faire une petite intro alors je lance le jeu comme ça désolé
+
+Jour 1 : dé= 3
+C'est parti mes amis, bon jeu à tous.
+
+--- #2 · msg310253 · Jeu 08 Nov 2007, 13:57 · caCtus (Miss Shaolan et MJ des Autres)
+L'avion était descendu en piqué, ils s'étaient retrouvés en plein mer. ozils, qui n'avait pas froid aux yeux, avait réussi à sortir de l'engin et nager de toutes ses forces pour rejoindre la terre la plus proche.
+Une poignée de rescapés avaient suivi, certains pleuraient et espéraient qu'on vienne rapidement les chercher, d'autres pensaient déjà à préparer leur première nuit sur l'île.
+ozils, qui s'intéressait à tout, décida dans un premier temps de visiter l'endroit où ils se trouvaient. Rien de mieux que de partir à l'aventure en attendant les secours pour se détendre et oublier l'accident.
+
+[Jour 1]
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #3 · msg310260 · Jeu 08 Nov 2007, 14:06 · fomalhaut (Mokonahiné)
+jour1
+
+emerge de la carcasse de l'avion qui flotte......mais franchement....ya vraiment un manque de pot evident...pour une fois qu'on pouvait partir tous ensemble....elle regarde la bande habituelle de ses joyeux petits camarades..depuis le temps qu'on s'est pas vu tous ensemble...on connait meme pas nos metiers....elle regarde autour d'elle....ouf ils ont l'air tous vivants et en parfaite santé...bien sur certains comme d'habitude ralent....et d'autres ont l'air plus ammochés que d'autres...M'enfin !!pis ozils fait sa fiere elle nous connait déja plus elle etait comme ca avant!!
+
+enfin les copains on en a vu d'autres heu...visiblement on est tombé sur une ile...ptet que c'est Ibiza comme l'année où on s'est tant marré.....sort de son sac ses lunettes de soleil[image http://www.yelims.com/IPB/Smiley-IPB-380.gif]
+
+je vous avais bien dit qu'on volait trop bas.....fomalhaut s'extirpe de la carcasse et pleine d'energie...se jette à l'eau...une fois à terre...bon moi ca va...alors!!!
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #4 · msg310302 · Jeu 08 Nov 2007, 16:13 · Bing (Inahoori et MJ RP)
+Jour 1:
+
+Oh une pelle !
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #5 · msg310359 · Jeu 08 Nov 2007, 17:19 · Romeya (Shaolanana)
+JOUR 1 :
+
+Bon dur dur ce premier jour ! J'ai faimmmmmmmm..........
+
+On va tenter la pêche aujourd'hui, j'espère être assez chanceuse pour nous ramener un petit quelque chose à nous mettre sous la dent !!!!
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #6 · msg310874 · Ven 09 Nov 2007, 11:45 · mikki6 (Mokonaka)
+Jour 1
+
+Argggg ils nous encerclent, plus qu'une cartouche lieutenant Dan, on la joue à pile ou face?
+
+Se réveille en sursaut.
+
+Arf qu'un mauvais rêve...zut alors on s'est crashés.
+C'est pas tout ça, les besoins primaires d'abord et c'est pas avec cette bande là que je vais bouffer si je m'en occupe pas moi-même.
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #7 · msg310875 · Ven 09 Nov 2007, 11:46 · Romeya (Shaolanana)
+JOUR 2 :
+
+Petit petit petit....... Aller sale bestiole vient parler avec moi..... Non t'en va pas, revienssssss......
+
+Bon ca y'est c'est officiel, je deviens complètement dingue sur cette île, je me surprends à :
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #8 · msg310909 · Ven 09 Nov 2007, 12:36 · piratesdescaraibes (Shaolanana)
+jour 1
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+jour 2
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #9 · msg311057 · Ven 09 Nov 2007, 16:23 · Bing (Inahoori et MJ RP)
+Jour 2:
+Oh, on m'a volé ma pelle !
+J'vais scruptationner l'horizon voir si je vois quelque chose ...
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #10 · msg311140 · Ven 09 Nov 2007, 17:34 · fomalhaut (Mokonahiné)
+jour 2
+
+Planquée dans les herbes hautes...."bah wu'est ce qui fout le survivant avec la pelle de bing....je pige plus rien de ce qu'il fait moi on dirait qu'il va dans tous les sens à la fois......zut y creuse une tombe....a moins que ce soit une piscine pasque visiblement on est pas sur Ibiza"
+
+s'accroupit davantage...pour pas etre reperée....oh une framboise....j'aime ca les framboises...bah je vais les manger sur place pas question de les partager avec les copains...visiblement chacun joue perso...tu parles de vieux potes...
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #11 · msg311244 · Ven 09 Nov 2007, 18:36 · caCtus (Miss Shaolan et MJ des Autres)
+Lesurvivant a piqué sa pelle à ozils... Elle se met à chouiner sur la plage.
+
+[Jour 2]
+"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #12 · msg311380 · Ven 09 Nov 2007, 21:04 · Hilt (Shaolanom)
+Jour 1
+
+Bon je sais pas si on vais rester longtemps mais pas question que j'habite un taudis où y'a même pas l'eau courant, l'électricité et pas réseau de téléphone.
+
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #13 · msg311384 · Ven 09 Nov 2007, 21:11 · Hilt (Shaolanom)
+Jour 2
+
+Ah toujours pas d'électricité. je vais remédier à ça. Alors ça comme ça, ça ici, BING, Aïe ma tête, pas grave, ....
+
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #14 · msg311406 · Ven 09 Nov 2007, 21:36 · Culass (Shaolanom)
+[JOUR 1]
+
+-"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #15 · msg311407 · Ven 09 Nov 2007, 21:39 · Culass (Shaolanom)
+[JOUR 2]
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #16 · msg311632 · Sam 10 Nov 2007, 10:31 · mikki6 (Mokonaka)
+Jour 2
+
+C'est bien beau de bouffer des fruits, mais du poisson c'est pas mauvais non plus.
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #17 · msg311639 · Sam 10 Nov 2007, 10:45 · rapadonf (Major Geek)
+Jour 3 : dé= 1
+
+--- #18 · msg311644 · Sam 10 Nov 2007, 11:01 · mikki6 (Mokonaka)
+Jour 3
+
+À force de pêcher et ceuillir des fruits, on en devient maboule.
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+Arf ces insomnies vont m'épuiser à la longue.
+
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #19 · msg311645 · Sam 10 Nov 2007, 11:03 · fomalhaut (Mokonahiné)
+jour3
+
+mais y fait quoi le survivant... ...ouvre les yeux ronds....un traffic de pelle ...vaudrait peut etre mieux.....s'approche du survivant et profite qu'il soit endormi pour lui piquer la pelle d'ozils
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+bah faut agrandir la piscine. ..on sait jamais si on reste longtemps...faut prevoir le long terme.....dans un an dans 649
+
+--- #20 · msg311647 · Sam 10 Nov 2007, 11:07 · piratesdescaraibes (Shaolanana)
+jour 3
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #21 · msg311649 · Sam 10 Nov 2007, 11:16 · caCtus (Miss Shaolan et MJ des Autres)
+[Jour 3]
+
+"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+
+--- #22 · msg311657 · Sam 10 Nov 2007, 11:30 · Romeya (Shaolanana)
+JOUR 3 :
+
+J'ai vu qu'il y avait quelques petits fruits sympas, ce serait sympa d'en avoir en guise de dessert......
+
+Et ça fera certainement plaisir à tout le monde.
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #23 · msg311767 · Sam 10 Nov 2007, 14:05 · Culass (Shaolanom)
+[JOUR 3]
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #24 · msg311815 · Sam 10 Nov 2007, 14:55 · lesurvivant (Shaolanom)
+jour 3:
+hé fom ma volé ma pelle,mais comme je suis fatigué d'avoir fait a manger je vais me reposer aujourd'hui
+
+--- #25 · msg312010 · Sam 10 Nov 2007, 18:09 · Bing (Inahoori et MJ RP)
+Jour 3:
+
+C'était MA pelle ! Fais attention à toi, je réserve quelques surprises aux voleurs. Je pourrais laisser ressurgir mon dark passenger ... ¬¬
+En attendant je vais dormir, pour méditer tout ça
+
+--- #26 · msg312513 · Dim 11 Nov 2007, 08:56 · Hilt (Shaolanom)
+Jour 3
+
+Ayant recherché toute la nuit un moyen de créer de l'électricité pour le campement, j'ai décidé de me prendre une pitite journée sabatique. Mais comme je m'ennuyais, j'ai décidé d'aller chercher à manger sans trop me fatiguer.
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+Et j'ai réussi à ramener deux bons gros poissons. Si quelqu'un si connais en poisson il pourrait les cuires s'il vous plait ^^.
+Et en ce dimanche, grace mat' jusqu'à 12H. ZZZZZZZZzzzzzzzzzzZZZZZZZZzzzzzzzZZZZz
+
+--- #27 · msg312813 · Dim 11 Nov 2007, 16:30 · Romeya (Shaolanana)
+JOUR 4 :
+
+Bon ben j'ai bien aimé les petits fruits de la foret.....
+
+J'y retourne !
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+Et par la même occaz, on va :
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+Peut être qu'il y a des gens qui vivent sur cette île.......
+
+--- #28 · msg312815 · Dim 11 Nov 2007, 16:32 · lesurvivant (Shaolanom)
+jour 4:
+hé fom espece de voleuse
+s'approche en silence de fom et lui vole sa pelle
+et maitenant je peux continuer la tombe de ces pauvre ours
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #29 · msg312843 · Dim 11 Nov 2007, 16:57 · Culass (Shaolanom)
+[JOUR 4]
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #30 · msg312999 · Dim 11 Nov 2007, 19:35 · caCtus (Miss Shaolan et MJ des Autres)
+Peut-être que quelqu'un viendra nous apporter une ou deux pelles, histoire qu'on arrête de se battre.
+
+[Jour 4]
+"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #31 · msg313121 · Dim 11 Nov 2007, 21:22 · Bing (Inahoori et MJ RP)
+Jour 4:
+
+Pff yen a qui perdent rien pour attendre
+Mais pour le moment ...
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #32 · msg313183 · Dim 11 Nov 2007, 22:00 · piratesdescaraibes (Shaolanana)
+jour 4
+
+"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #33 · msg313212 · Dim 11 Nov 2007, 22:19 · fomalhaut (Mokonahiné)
+jour4
+
+j'ai pas volé la pelle..le survivant.d'abord c'etait pas la tienne pis pourquoi tu creuses des milliers de trous....on se croirait sur l'ile aux 10 cercueils...
+bah finalement je m'amuse pas du tout avec ces maniacos de la pelle.....soi disant on est potes ....
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+puis la priere ca n'a jamais ramené personne alors
+-"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+--- #34 · msg313370 · Dim 11 Nov 2007, 23:46 · Hilt (Shaolanom)
+JOUR 4
+
+LE RECIT D'UN SURVIVANT par Hilt IIII, 4 jours sur cette île. En me baladant sur les lieux du crash, j'ai trouvé du papier, et des stylo. J'ai donc décide d'écrire ce journal. C'est l'enfer, il a plut presque toutes la journée. J'ai dit adieu à ma grasse mat'. Plus personne ne fait confiance à personne. Il se batte pour un simple pelle. Posséder cette pelle signifie surement que celui qui la possède est le chef. Je n'est pas trop confiance en eux mais il faut faire avec alors je me suis baladé toute la journée. Un bruit, j'ai soufflé la bougie que j'ai trouvée sur les lieux du crash et fait semblant de dormir. Mais ce n'était rien, un bête surement, j'ai vu ses yeux jaunes luires dans le noir. Là je n'ai plus grand chose à raconter. Je vais voir la carcasse d'ours de Culass. Plutôt grosse. Bien assez pour nourrir tout le monde. Je m'ennuie et je vais me mettre au fourneau en pleine nuit.
+
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+J'en ai préparé pour tout le monde, mais ils sont tous si suspicieux quand y repensant j'ai peut-être gâché mon énergie et cette carcasse pour rien. Je finit ces ligne car j'ai sommeil. Espérons que ma nuit sera moi agité que la dernière. Espérons que le bonne humeur reviendra au plus. J'ai encore entendu se même bruit, et vue ses même yeux, il nous observait j'en suis sur. Suis-je en train devenir fou? J'arrête d'écrire pour se soir. Écrit une heure plus tard. Je n'arrive pas à trouvé le sommeil. La nuit est pleine de bruit et est sombre et effrayante. Le feu projette des ombres sur les murets du campement. Je viens d'y penser à l'instant, on n'a trouvé des médicaments, il y avait quelques somnifères. J'en ai pris deux, ils commence à faire effet. J'arrête définitivement ces lignes pour ce soir. Demain est un autre jour, espérons simplement qu'il ne soit pas pire qu'aujourd'hui.
+
+--- #35 · msg313462 · Lun 12 Nov 2007, 07:38 · mikki6 (Mokonaka)
+Jour 4
+
+Non mais ils sont bizarres ceux-là. Je me méfie alors je vais rester éveiller à monter la garde cette nuit. Garder contre les bêtes extérieures mais aussi contre les autres. Ils me donnent des frissons avec leurs creusages de tombes.
+
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #36 · msg313574 · Lun 12 Nov 2007, 11:52 · rapadonf (Major Geek)
+Jour 5 : dé= 6
+
+--- #37 · msg313586 · Lun 12 Nov 2007, 12:02 · Romeya (Shaolanana)
+JOUR 5 :
+
+Ras le bol de trainer sur cette île.......
+
+En plus ils deviennent tous cinglés ici..... Surtout lesurvivant il arrete pas de creuser des tombes..... Il espère nous tuer un par un ou quoi...
+
+Bon ben moi je sais quoi faire pour essayer de m'en sortir vivante.....
+
+Je vais :
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+Sait-on jamais !!!!
+
+--- #38 · msg313590 · Lun 12 Nov 2007, 12:09 · Culass (Shaolanom)
+[JOUR 5]
+
+Aller à mon tour d'utiliser cette pelle magique tant convoitée !!!
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #39 · msg313604 · Lun 12 Nov 2007, 12:26 · piratesdescaraibes (Shaolanana)
+jour 5
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #40 · msg313705 · Lun 12 Nov 2007, 15:45 · caCtus (Miss Shaolan et MJ des Autres)
+*arrive sur la pointe des pieds derrière Culass*
+*prend son élan*
+*pousse Culass au fond de son trou*
+*s'empare de la pelle*
+
+J'm'en vais dégommer du grizzly!
+
+[Jour 5]
+"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #41 · msg313774 · Lun 12 Nov 2007, 17:17 · lesurvivant (Shaolanom)
+jour5:
+hé mais qu'est que vous avez contre moi?je suis pas méchant et puis j'ai creusé ces tombes pour les pauvres ours que vous tuez chaque jour. et puis d'ailleur je vais nettoyer ce campement,avec toutes ces carcasaces d'ours qui y traine
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #42 · msg313882 · Lun 12 Nov 2007, 18:59 · Hilt (Shaolanom)
+Jour 5
+
+LE RECIT D'UN SURVIVANT par Hilt IIII 5 Jours, je le sais je suis fou, la pelle a obséder mes rêves une bonne partie de la nuit, mais en étais-je bien sur, était ce vraiment une pelle? Mais les deux somnifères de cette nuit font encore leur effet, j'ai froid et j'ai envie de dormir. Mais il ne faut pas dormir, ça non, c'est trop dangereux. Je viens de voir à l'instant même de voir ozils pousser Culass dans son trou. Espérons qu'il n'a rien. J'ai trop sommeil, il faut que je dorme. Je m'éloigne, je part vers l'autre bout de l'île. J'ai rencontré quelques bestioles mais rien de méchant. J'ai trouvé un livre aussi, surement tombé de la soute de l'avion. Je l'ai lu, il parle d'une bande de jeune anglais qu'il s'écrase sur une île, une île étrange et mystérieuse où les deux chefs finissent par s'affronter. Quelle coïncidence!! Je ne peut m'empêcher de penser que le pelle représente la conque du livre. Allons nous tous devenir fou et nous entretuer? Je ne l'espère pas. J'écris en marchant, écrire me rend une part de lucidité. Je suis assez loin du campement. J'ai fait une petite pause. J'ai trouvé des mûres mures, j'en ai manger quelque une, vraiment délicieuses. J'aurai put en amener pour le autre, mais je suis trop fatigué et il n'y en avait pas assez. J'arrive sur la plage Sud de l'île, l'autre bout de l'île. Je vais pouvoir me reposé. Mais il pleut encore un peu. Je récupère quelque, branche et des grandes feuilles de palmier et une écorce pour me faire un petit abri. Sur une feuille de papier récurer hier, j'écris PROPRIETE DE HILT, NE PAS DERANGER. J'ai creuser dans le sable pour agrandir l'abri. Mais se soir je retournerai dormir au camp principal, il est plus sécurisé et ce même si l'ambiance est paranoïaque. J'arrête d'écrire pour la journée et je vais dormir un petit peu. Je retournerai au camp plus tard.
+
+-"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+
+--- #43 · msg313934 · Lun 12 Nov 2007, 20:00 · Bing (Inahoori et MJ RP)
+Jour 5:
+
+Je vais dresser des termites carnivores toute la nuit. Il va voir ce qu'il va voir ce voleur de pelle
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #44 · msg314068 · Lun 12 Nov 2007, 21:58 · fomalhaut (Mokonahiné)
+jour5
+
+quartier libre pour fom.....un peu ennervé elle part se calmer les nerfs sur la plage....
+
+Elle a raison Romeya de paniquer...dire que je croyais qu'ils creusaient une piscine pour nos vacances....le Bing il a recuperé des bestioles et il est à 4 pattes...en train de leur parler dans l'oreille....enfin je suppose pasque je vois pas les oreilles de ces bestioles...elles sont trop petites.....s'approche de Hilt qui roupille à même le sol..sous un tas de branchages.....bon allez c'est pas mon genre mais...je vais lire ce foutu papier.....commence à lire la feuille de choux....wouahhh il s'est avalé des mures....Le rat.....y nous en a pas filé......arrive au passage d'ozils.....mwaihhhhh moi aussi je l'ai vu pousser culass....!!
+
+--- #45 · msg314326 · Mar 13 Nov 2007, 09:15 · Romeya (Shaolanana)
+JOUR 6 :
+
+Bon moi je suis complètement HS.............
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #46 · msg314334 · Mar 13 Nov 2007, 09:32 · caCtus (Miss Shaolan et MJ des Autres)
+*oeil au beurre noir* *saigne du nez* *boite* *vêtements déchirés*
+
+La pelle ne m'aura pas aidée à faire son affaire au grizzly des montagnes.
+
+Peut-être devrais-je essayer la manière douce...
+
+Ouuursooon! Ourson revieeens! C'est un jeu!
+
+[Jour 6]
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #47 · msg314357 · Mar 13 Nov 2007, 10:35 · fomalhaut (Mokonahiné)
+jour6
+
+prepare un tas de bois pour le retour d'ozils....ben oui quoi je pense que avec sa methode bonne nuit les petits elle a toute ses chances de lui faire un gros calinou d'ici ce soir...
+
+il lui faudra du repos [image http://www.yelims.com/IPB/Invision-Board-France-599.gif]
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #48 · msg314364 · Mar 13 Nov 2007, 10:44 · mikki6 (Mokonaka)
+Jour 5
+
+Arf rien à faire aujourd'hui.
+
+Jour 6
+
+S'approche sur la pointe des pieds sans bruits.
+
+Héhéhéhéhé c'est à mon tour de faire des trous dans la plage.
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #49 · msg314473 · Mar 13 Nov 2007, 12:49 · lesurvivant (Shaolanom)
+jour6:
+ah j'ai faim et il reste plus d'ours bon ben je vais
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+miam avec un ours ca fera un bon repas
+
+--- #50 · msg314603 · Mar 13 Nov 2007, 14:58 · Culass (Shaolanom)
+[JOUR 6]
+
+Attention à ton trou mikkie... Ozils est une traitresse !
+J'en ai fait les frais et elle paye rien pour attendre... la vengeance est un plat qui se mange froid
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #51 · msg314759 · Mar 13 Nov 2007, 17:17 · Hilt (Shaolanom)
+Jour 6
+
+LE RECIT D'UN SURVIVANT par Hilt IIII I 6 Jours, les gens deviennent fous et parano. Hier j'ai péter un cable quand j'ai remarquer qu'on avait touché à mon journal. J'ai réussi à me calmer au prix d'un grand effort. Pour éviter tous risque, j'ai jeté le colt du capitaine de bord que j'avais récupérer. J'ai réussi à savoir qui avais lu mes notes. J'en remercie lesurvivant et je lui demande de me pardonné. J'ai désider de pardonner à fomalhaut même si je ne lui fait plus confiance. Son feu, va il servir à bruler mon journal ?? Culass en veut encore à Ozils et à l'air de vouloir se venger. Pourvus qu'il m'ailles pas cherche le colt. De toutes façon lancé de la falaise et après avoir fait un petit sejours dans l'eau il va beaucoup moins bien fonctionner. Je suis fatigué je vais prier le reste de la jounée pour que ceci s'arrète
+
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC/b]
+
+--- #52 · msg314775 · Mar 13 Nov 2007, 17:31 · Bing (Inahoori et MJ RP)
+Jour 6:
+Mon plan machiavélique est en marche ...
+
+-"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #53 · msg315248 · Mer 14 Nov 2007, 00:54 · piratesdescaraibes (Shaolanana)
+jour 6
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #54 · msg315269 · Mer 14 Nov 2007, 01:21 · rapadonf (Major Geek)
+Jour 7 : dé= 4
+
+--- #55 · msg315271 · Mer 14 Nov 2007, 01:24 · piratesdescaraibes (Shaolanana)
+jour 7
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #56 · msg315363 · Mer 14 Nov 2007, 10:17 · fomalhaut (Mokonahiné)
+jour7
+
+regarde les yeux fous de bing........mais mais......il a bu de l'eau de mer c'est pas possible....
+
+regarde le trou.....ferme les yeux prise de vertige....se rapelle les potins du journal de hilt.....
+
+ne se laisse pas abattre... débouche son flacon qu'elle emporte toujours en voyage et s'enfile une rasade...
+
+mais court quand meme sur la plage grimpe sur un cocotier et
+"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #57 · msg315652 · Mer 14 Nov 2007, 14:39 · caCtus (Miss Shaolan et MJ des Autres)
+*cherche toujours cet ours...*
+
+[Jour 7]
+"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #58 · msg315677 · Mer 14 Nov 2007, 14:58 · Romeya (Shaolanana)
+JOUR 7 :
+
+Ah ah ah...... C'est moi qui l'ai cette pelle maintenant !!!!!!
+
+A moi de :
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Et après je la jette à la mer, comme ca plus d'histoire à cause ce cette saleté de pelle..... Et entre temps, si y'en a un qui cherche à la récupérer, je le balance dans le trou ! Ni vu ni connu.....
+
+--- #59 · msg315686 · Mer 14 Nov 2007, 15:21 · lesurvivant (Shaolanom)
+jour1:
+bon comme tout le monde est allé chercher a manger je vais préparer le souper
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+Houlla qu'il est sale ce campement
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+jour2:
+héhé heureusement que bing n'a pas vue que j'ai volé sa pelle bon allez maitenant enterrez cette ours
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+jour7:
+je vais essayer de prendre le papier a Hilt,si il veux pas je le prendrai par la force
+s'approche avec un air sournois par derriere hilt,un arc avec des fléches a la main-"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+raté,mais il perd rien pour attendre,je t'aurai un jour
+bon,je vais me venger sur quelqun d'autre
+[PAF = bing]
+
+--- #60 · msg315711 · Mer 14 Nov 2007, 15:55 · rapadonf (Major Geek)
+PAF validé
+lesurvivant tu n'as plus de PA.
+Bing est parti à paf-land pour les journées 7 et 8.
+
+--- #61 · msg316174 · Mer 14 Nov 2007, 22:26 · Romeya (Shaolanana)
+JOUR 8 :
+
+Aller les amis, reposez vous...... Moi j'ai la patate et en plus de ça je suis quelque peu insomniaque en ce moment avec toutes ces histoires de pelle, de trous, de journal.......Et Lesurvivant... ... ...
+
+Ben oui quoi ! Lesurvivant.... Je vous l'avais bien dis qu'il petait les plombs !!!! Il a essayé de tuer Hilt, et comme pas réussi, du coup il a paffer Bing...... Qu'est-ce-qu'il nous fait lui, il est complètement barré là !!!
+
+Du coup moi j'suis pas rassurée, je vais donc :
+
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+
+Et au moins, je serais AWARE à tout ce qui ce passera autour de moi !
+
+--- #62 · msg316256 · Mer 14 Nov 2007, 23:01 · caCtus (Miss Shaolan et MJ des Autres)
+[Jour 8]
+"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+
+--- #63 · msg316310 · Mer 14 Nov 2007, 23:48 · Culass (Shaolanom)
+[JOUR 7]
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #64 · msg316311 · Mer 14 Nov 2007, 23:48 · Culass (Shaolanom)
+[JOUR 8]
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #65 · msg316495 · Jeu 15 Nov 2007, 10:40 · piratesdescaraibes (Shaolanana)
+JOUR 8
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #66 · msg316525 · Jeu 15 Nov 2007, 11:15 · rapadonf (Major Geek)
+Jour 9 : dé= 6
+
+--- #67 · msg316527 · Jeu 15 Nov 2007, 11:19 · piratesdescaraibes (Shaolanana)
+jour 9
+
+"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #68 · msg316560 · Jeu 15 Nov 2007, 11:50 · Romeya (Shaolanana)
+JOUR 9 :
+
+Bon c'est bien gentil l'ours mais moi j'suis au régime !!! Je préfère me gaver de fruits......
+
+Donc je vais :
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #69 · msg316620 · Jeu 15 Nov 2007, 12:44 · Culass (Shaolanom)
+[JOUR 9]
+
+Je préfère faire la causette avec les animaux... ils sont peut être moins cinglés et plus intéressants que les survivants de cette île !
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #70 · msg316668 · Jeu 15 Nov 2007, 13:26 · caCtus (Miss Shaolan et MJ des Autres)
+Bon ben voilà... avec tous ces troucs creusés... on va ptèt pouvoir commencer à amménager la piscine...
+
+[Jour 9]
+"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #71 · msg316849 · Jeu 15 Nov 2007, 15:53 · Hilt (Shaolanom)
+Jour 7
+
+LE RECIT D'UN SURVIVANT par Hilt IIII II Romeya à lancé la pelle à la mer. Peut être que les gens serons moins taré aprés ça. Moins j'ai désidé d'arreter cette violence et cette suspicion. Je voudrais que le calme règne. Pour que ce calme commence à venir j'ai modifié un peu l'habitat. J'ai trouvé tout un stock de bougie. Je les ai répartit un peu partout dans la maison. Esperont que cela sufirra à calmer les gens. Bon j'ai encore du traivaille je m'y remets.
+
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #72 · msg316874 · Jeu 15 Nov 2007, 16:24 · lesurvivant (Shaolanom)
+jour:9
+hé venez voir ma pelle,je l'ai fabriqué quand j'avais rien d'autre a faire,grâce a c je vais pouvoir
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+et elle servira de garde-manger
+
+--- #73 · msg316877 · Jeu 15 Nov 2007, 16:28 · Bing (Inahoori et MJ RP)
+Jour 9:
+
+Bing venait de se réveiller. Il ne se souvenait de pas grand chose si ce n'est un grand paf. Il savait qui lui avait fait ça et se dit que la vengeance est un plat qui se mange froid.
+
+Pour le moment, il s'attaquerait au plan B, les termites c'est vraiment trop petit et ça comprend rien à ce qu'on leur dit ...
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #74 · msg317173 · Jeu 15 Nov 2007, 20:56 · Hilt (Shaolanom)
+Jour 8
+
+LE RECIT D'UN SURVIVANT par Hilt IIII III Les gens sont aussi taré avec où sans pelle. Pour preuve, Bing c'est fait paffer hier. J'ai faim, je vais aller pêcher, pour protéger ma peau. En allant, à la rivière je suis passé récupérer un sac, des feuilles et des stylos dans la carcasse de l'avion. Je les poserais à l'entrée si quelqu'un en veut. J'ai même récupéré un bouquin pour passer cette journée et une lampe avec des piles. Quelques heures plus tard. Je suis rentrée dans le noir, j'étais trop absorbée par ce livre et quand la nuit à commencé à tombé, je suis rentrée le plus vite possible. Dans le noir, même avec une lampe, c'était pas facile. Et en plus j'ai faillis me perdre dans cette forêt, heureusement que j'ai entendus les deux/trois éclats de voix habituels pour me mettre sur le chemin. Je vais aller me couché maintenant, j'ai trop gambader dans la foret. Bon j'éteins la lampe pour économiser les piles et par conséquent j'arrête d'écrire. Espérons que les gens se calme, et j'espère que Bing s'en remettra vite.
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #75 · msg317195 · Jeu 15 Nov 2007, 21:26 · Hilt (Shaolanom)
+Jour 9
+
+LE RECIT D'UN SURVIVANT par Hilt IIII IIII Youhou, j'adore caCtus, si j'étais pas aussi malade, je l'aiderai. Mais c'est pas trop la forme alors je vais rester allonger là à ne rien faire. Merdouille, j'avais oublier de poser les feuilles et tous le bazar dans la salle commune. Et lesurvivant m'a encore enguirlander. Je lui est tous donner, mais il ai pas malin, il pourrait aller le cherche lui même le papier. Mais en même temps je le comprends, moi aussi ça me fout le cafard à chaque fois que je retourne sur le lieu du crash. Mais on s'y habitue au fur et à mesure, c'est vraiment bizarre et plutôt inquiétant. A croire que l'on peut s'habituer à tout et même à la mort. ça m'inquiète. Je vais me couché, parce que je suis fatigué et malade. Espérons qu'avec tout ce papier lesurvivant ne vient plus m'enguirlander.
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #76 · msg317466 · Ven 16 Nov 2007, 01:40 · fomalhaut (Mokonahiné)
+jour 8
+
+les termites de bing viennent voir fom pour se plaindre des mauvais traiteements subis...c'est pas reglementaire de leur attcher les pattes ....m'est d'avis que bing va bientot abandonner l'elevage si ce n'est déjà fait...
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+jour9
+
+ahhhhh buller buller...... rompschhhhhhhhhhh!!!!!!!!!!
+
+"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+
+--- #77 · msg317840 · Ven 16 Nov 2007, 16:54 · Romeya (Shaolanana)
+JOUR 10 :
+
+Bon c'est pas le tout mais il doit bien y avoir quelqu'un qui a vécu ou qui vit encore sur cette île......
+Donc, c'est décidé aujourd'hui je pars à l'aventure pour :
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #78 · msg317881 · Ven 16 Nov 2007, 17:38 · Culass (Shaolanom)
+[JOUR 10]
+
+Je postule au poste de chef de village... pour faire régner l'ordre ici car ça va plus du tout !!!
+Mais non je déconne mais méfiez vous
+
+En attendant il commence à faire très froid et j'ai un peu faim moi
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #79 · msg317892 · Ven 16 Nov 2007, 17:44 · Bing (Inahoori et MJ RP)
+Jour 10:
+
+*Regarde Lesurvivant creuser une tombe*
+
+Il dit qu'il en creusera deux mais je doute qu'il aie la force d'en creuser une deuxième après avoir terminé la première ...
+Culass m'a fait peur, j'ai bien cru ne pas pouvoir faire griller du poisson pour ce soir ... ¬¬
+
+*Se fabrique un lancé de pêche*
+
+A nous deux, poisson !
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #80 · msg317930 · Ven 16 Nov 2007, 18:20 · caCtus (Miss Shaolan et MJ des Autres)
+Pfiou c'est crevant d'aménager tout ça... Pis j'ai foutu de la terre partout moi...
+
+[Jour 10]
+"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #81 · msg317949 · Ven 16 Nov 2007, 18:36 · piratesdescaraibes (Shaolanana)
+jour 10
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #82 · msg318047 · Ven 16 Nov 2007, 21:06 · zazaboum (Inahoderi)
+ARRETEZ DE CRIER ! Pourquoi tant de bruit, pourquoi tant de haine ?"
+
+Taiaut, taiaut, FOMALHAUT, répondit l'écho !
+
+"Voici le sot, voilà le saut, ah non, le sceau, mais que dis-je le seau ! OU EST MA PELLE ?" Que se passe-t'il ? Où suis-je ? Où sommes nous ? Vous croyez que je n'ai rien entendu ? Pourquoi ne m'avez-vous pas tirer de ce songe, que dis-je de ce cauchemar où me voici plongée depuis des jours ? Egoïstes êtes-vous ? Je dois donc accomplir toutes ces tâches que je ne vois point faites ?
+
+Et sans reprendre son souffle, Zaza s'attela à ce labeur :
+
+JOUR 1
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+Ceci est du grand art pour faire croire que je travaille !
+
+JOUR 2
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+Misère de misère, quelle bande feignasses !!!
+
+JOUR 3
+Vous pouvez vous accrocher aux berniques, je ne ferais rien, de rien, que dalle, de nada, bata !
+
+JOUR 4
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+Mais que font les agents chargés de l'entretien des lignes électriques ? Nous voici revenus au temps des caverne !
+
+JOUR 5
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+Ouah ! Joli coin en fait ! Mais toutes ces cueillettes les rendront-ils plus accueillants ?
+
+JOUR 6
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+Vraiment, tout ceci ne vous gêne pas ? A part vous piquer une pelle, qui, de toute manière m'appartient, vous pourriez quand même faire un effort !
+
+JOUR 7
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+Ceci, messieurs-dames s'appelle de l'autarcie !!!
+
+JOUR 8
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+Ni vu, ni connu je me la coule douce ! Ouaip !
+
+JOUR 9
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+Mais que j'en ai marre d'être ici ! Pendant que je dormais, ensorcelée, ils faisaient tous un boucan d'enfer et maintenant PLUS RIEN !! Vais essayer de ME sortir d'ici !
+
+JOUR 10
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+Pfffftt ! A quelles extrémités en suis-je réduite ?
+
+Oh ! Bingounet ! Que j'apprécie ta nouvelle apparence ! Mon héros, mon sire, mon sieur, Arthur, quelle belle allure !
+
+Sur ces mots et après tant de maux, Zaza s'affala, bien à plat (ah, ah, ah !) et..... et..... RONFLA !!!
+
+--- #83 · msg318058 · Ven 16 Nov 2007, 21:27 · Hilt (Shaolanom)
+Jour 10
+
+LE RECIT D'UN SURVIVANT par Hilt IIII IIII Les pigeons de lesurvivant commence a sérieusement me taper sur les nerfs. Je suis sorti et il n'ont par arrêté de m'attaquer en piquer. Je me suis protéger dans la carlingue de l'avion. Je l'ai explorer de fond en comble et j'ai trouver une perseuse/viseuse. Je suis remonter discrètement mais ça n'a pas suffit c'est abruti de pigeon mon entendu. J'ai dévissé un siège, puis j'ai change l'outil pour qui perse, j'ai fait deux trou aux endroits où je voulais casser le tube en fer de siège. après avoir casser le tube, j'ai eu une belle barre en fer d'1m50. Et là je me suis amuser avec les pigeons. Après les avoir tous démolit et égorger, je me suis dit que j'irais bien poutrer leur maître. Celui-ci était partit démolir un ours. Ca va me faciliter la tache que je me suis dit. J'avait tord. L'ours m'a repérer moi et pas lesurvivant, faut dire que je sentais je sang de pigeon à plein nez. L'ours m'a poursuivit un moment mais à brusquement changer de cible. Bizarre mais bon je vais pas m'en plaindre. Quand je suis rentré un cadeau m'attendait, je me suis dit que c'était lesurvivant qui voulait faire la paix, mais il m'avait seulement envoyé des aigles, et que j'avais déjà massacré auparravant. Et on dirais qu'ils s'en souviennaient, pour preuve ils sont partit en courant. Je vais en salle commue après avoir vérifier que tous les accès était bien fermé et sécurisé. Ils le sont bien je vais lire un livre et je dodote après.
+
+-"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #84 · msg318661 · Sam 17 Nov 2007, 21:29 · rapadonf (Major Geek)
+Jour 11 : dé= 1
+
+--- #85 · msg318762 · Sam 17 Nov 2007, 22:39 · Culass (Shaolanom)
+[JOUR 11]
+
+Je soupçonne lesurvivant de vouloir encore paffer quelqu'un...
+En attendant moi je vais aller cueillir des baies comestibles histoire qu'il me voit pas et qu'il m'oublie !
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #86 · msg318763 · Sam 17 Nov 2007, 22:40 · lesurvivant (Shaolanom)
+jour11:
+bon j'ai encore de la force,et j'ai peur que quelqun me vole ma pelle,donc je vais
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+et ce sera aussi mon entrepot de vivre personnel
+
+--- #87 · msg318789 · Sam 17 Nov 2007, 22:58 · piratesdescaraibes (Shaolanana)
+jour 11
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #88 · msg318836 · Sam 17 Nov 2007, 23:29 · caCtus (Miss Shaolan et MJ des Autres)
+[Jour 11]
+"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+
+--- #89 · msg318851 · Sam 17 Nov 2007, 23:41 · Bing (Inahoori et MJ RP)
+Jour 11:
+
+Y'en a qui à force de creuser qui vont se retrouver 20 000 lieues sous la terre
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #90 · msg318965 · Dim 18 Nov 2007, 01:29 · mikki6 (Mokonaka)
+Se réveillant d'un long coma végétatif, hé oui elles ont le venin fort les mouches tsé tsé du coin , Mikki se mit en mode vitesse rattrapage rapide.
+
+Jour 7
+
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+Jour 8
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+-"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+Jour 9
+
+Ouf un peu de repos à rien faire de la journée.
+
+Jour 10
+
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+Jour 11
+
+CT5
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+Ouf, après tout ça un bon bain chaud et une sieste.
+
+--- #91 · msg319007 · Dim 18 Nov 2007, 01:56 · Romeya (Shaolanana)
+JOUR 11 :
+
+Je suis en super forme, pour preuve, j'arrive pas à dormir !!!!
+Donc reposez vous les amis, je vais :
+
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+
+BONNE NUIT...............
+
+--- #92 · msg319129 · Dim 18 Nov 2007, 10:43 · zazaboum (Inahoderi)
+Zaza entrouvrit les yeux juste pour pouvoir sussurer :
+
+JOUR 11
+
+"Comptez pas sur moi aujourd'hui, je me rendors !"
+
+--- #93 · msg319445 · Dim 18 Nov 2007, 19:39 · Romeya (Shaolanana)
+JOUR 12 :
+
+Aller après avoir veiller toute la nuit, vous comprendrez que j'ai besoin de sommeil......
+
+Je vais donc :
+
+-"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+
+Vous ne m'en voudrez pas que j'aille faire la larve au soleil j'espère......
+
+[/quote]
+
+--- #94 · msg319446 · Dim 18 Nov 2007, 19:41 · Culass (Shaolanom)
+[JOUR 12]
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #95 · msg319476 · Dim 18 Nov 2007, 20:00 · lesurvivant (Shaolanom)
+jour12:
+hum j'ai faim
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #96 · msg319484 · Dim 18 Nov 2007, 20:03 · caCtus (Miss Shaolan et MJ des Autres)
+[Jour 12]
+"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+--- #97 · msg319488 · Dim 18 Nov 2007, 20:06 · zazaboum (Inahoderi)
+Avec un sursaut d'énergie qu'elle ne se soupçonnait même pas, Zaza parvint enfin à se réveiller et à se remettre d'aplomb.
+
+Elle s'adressa à ses "petits camarades de jeu" et leur dit : "Pour vous prouver ma bonne volonté (et parce qu'elle avait très faim !) je vais de ce pas en forêt."
+
+JOUR 12
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC [/b]
+Quelle idée, mais quelle idée ! Allez ma grande, maintenant que tu l'as dit, tu le fais ! Où est passé Fomal ? Pas vue depuis un moment !
+
+--- #98 · msg319548 · Dim 18 Nov 2007, 21:15 · Bing (Inahoori et MJ RP)
+Jour 12:
+
+-"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #99 · msg319687 · Dim 18 Nov 2007, 23:21 · piratesdescaraibes (Shaolanana)
+jour 12
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #100 · msg319842 · Lun 19 Nov 2007, 09:57 · rapadonf (Major Geek)
+Jour 13 : dé= 2
+
+--- #101 · msg319855 · Lun 19 Nov 2007, 10:27 · piratesdescaraibes (Shaolanana)
+jour 13
+
+2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #102 · msg319886 · Lun 19 Nov 2007, 11:39 · zazaboum (Inahoderi)
+Aujourd'hui je n'ai pas trop envie d'en faire et de plus la culture, non je n'ai pas dit l'agriculture, me manque ! Alors je vais tenter d'enrichir mes découvertes sur cette terre inconnue. Quelqu'un d'autre a bien dû nous précéder quand même ! Ne me cherchez pas de la journée les "collègues", je suis partie faire un peut d'ethnologie.
+
+JOUR 13
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+A ce soir donc et souhaitez moi bonne chance afin que je ne tombe pas sur des cannibales ou des réducteurs de têtes !!!
+
+--- #103 · msg319966 · Lun 19 Nov 2007, 13:22 · Romeya (Shaolanana)
+JOUR 13 :
+
+Ras le bol, j'ai froid la nuit, trop de bestioles qui me rampe sur les guibolles et en plus j'ai du sable plein mes fringues !!!!
+
+Donc aujourd'hui, je vais tenter d' :
+
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+Et en prime , je vais aussi :
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Une de plus, aller........... Ca fera un beau cimetière après !!!
+
+--- #104 · msg319984 · Lun 19 Nov 2007, 13:40 · caCtus (Miss Shaolan et MJ des Autres)
+[Jour 13]
+"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+--- #105 · msg320001 · Lun 19 Nov 2007, 13:50 · Culass (Shaolanom)
+[JOUR 13]
+
+Tiens de l'ours ça faisait longtemps qu'on en avait pas mangé vous ne trouvez pas ?
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #106 · msg320005 · Lun 19 Nov 2007, 13:52 · fomalhaut (Mokonahiné)
+jour bientot...
+
+encore sous le choc d'avoir appercu zaza l'ayant pris pour un fantome....fom' s'est enfui...
+
+elle sent qu'elle a perdu son temps à errer dans la foret en se demandant ce qu'il fallait faire alors que les autres ont travaillé...
+
+se dit qu'elle va finir par revenir au camp mais se perd en chemin....heureusement elle ne desespere pas monte sur une coline appercoit un feu fumant...mmmmhhh reste de ragout ou incineration d'un des notres....enfin au moins je suis dans la bonne direction...ce soir j'espere j'arrive à demeler le vrai du faux...appercoit culass deja au 13 poteau...pfouhhhh...j'y arriverais jamais
+
+--- #107 · msg320179 · Lun 19 Nov 2007, 17:26 · lesurvivant (Shaolanom)
+jour13:
+je suis trop fatigué aujourd'hui
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #108 · msg320352 · Lun 19 Nov 2007, 19:24 · lesurvivant (Shaolanom)
+jour10:
+bon ben,c'est pas tout de creuser des tombes,mais faut bien se nourrir
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+et pour enterrer cette ours je vais
+"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #109 · msg320354 · Lun 19 Nov 2007, 19:29 · Bing (Inahoori et MJ RP)
+Jour 13:
+
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+Ô instances divines apportez moi votre aide !
+
+--- #110 · msg320749 · Mar 20 Nov 2007, 10:21 · Culass (Shaolanom)
+[JOUR 14]
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+-"3.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+
+--- #111 · msg320752 · Mar 20 Nov 2007, 10:31 · Culass (Shaolanom)
+Je postule au poste de chef de village
+
+-"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+-"3.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+
+Alors qui suis-je
+
+--- #112 · msg320781 · Mar 20 Nov 2007, 11:15 · Romeya (Shaolanana)
+Ahhhh, encore toi Culass.......
+
+Bon je crois que pendant le crash j'ai perdu mon téléphone portable !!!! C'est pas toi qui me l'aurais pris pour le revendre par hasard ?
+
+Vu que tu dois être notre : Vendeur en téléphonie mobile................... Je ne te fais plus très confiance du coup !!!
+
+Voleur !!!! Rends moi mon portable.......
+
+--- #113 · msg320785 · Mar 20 Nov 2007, 11:20 · fomalhaut (Mokonahiné)
+se fiche de moi le culass.....juste quand j'allais afficher mon retard...bon pis faut choisir quoi y peut etre tout à la fois....pis
+
+tu es pas encore assis......pose une poignée de petit clous rouillés
+
+pique nique douille c'est moi toi l'andouille informatichien
+
+--- #114 · msg320787 · Mar 20 Nov 2007, 11:25 · rapadonf (Major Geek)
+C'est tout bon pour toi Culass, tes actions sont valables, tu as respecté tes CT et bien rempli les conditions pour postuler.
+
+Chers joueurs, vous pouvez dès à présent voter et tacher de retrouver sa profession !
+
+Bonne chance et bon vote
+
+--- #115 · msg320791 · Mar 20 Nov 2007, 11:29 · piratesdescaraibes (Shaolanana)
+je dirais qu'il es vendeur en téléphonie mobile
+
+--- #116 · msg320826 · Mar 20 Nov 2007, 12:28 · lesurvivant (Shaolanom)
+je pense qu'il est informaticien
+
+--- #117 · msg321248 · Mer 21 Nov 2007, 17:16 · zazaboum (Inahoderi)
+Coucou, le retour !
+
+Après un survol rapide je dirais : INFORMATICIEN
+
+--- #118 · msg321340 · Mer 21 Nov 2007, 18:43 · rapadonf (Major Geek)
+il manque encore 4 bulletins de vote, aller aller on se bouge...
+
+--- #119 · msg321403 · Mer 21 Nov 2007, 19:39 · Bing (Inahoori et MJ RP)
+Je penche pour Vendeur en téléphonie mobile moi aussi
+
+--- #120 · msg321532 · Mer 21 Nov 2007, 21:07 · rapadonf (Major Geek)
+Nous attendons encore les voix de hilt, mikki6 et caCtus.
+
+--- #121 · msg321917 · Jeu 22 Nov 2007, 11:25 · mikki6 (Mokonaka)
+Bon ben on va y aller à la méthode scientifique...
+
+Sort une pièce et tire à pile ou face.
+
+Pile c'est vendeur de téléphone et face c'est l'autre...
+
+La pièce tombe dans le sable.
+
+Arf j'avais dis quoi pour pile déjà?
+
+Bon allons disons programmeur de bugs (ah non il travaille pas che MS) je dis donc informaticien.
+
+--- #122 · msg321988 · Jeu 22 Nov 2007, 13:31 · caCtus (Miss Shaolan et MJ des Autres)
+Merci zaza d'être venue me sortir de mon sommeil.
+
+Je pense que Culass est vendeur en téléphonie mobile.
+
+--- #123 · msg322699 · Jeu 22 Nov 2007, 23:54 · Hilt (Shaolanom)
+Ah enfin plus malade (Enfin mentalement c'est pas encore ça XD) ça fait du bien. mais j'ai pas envie de réfléchir alors une pièce et pile c'est Vendeur, face c'est Informaticien. Alors attention lancement .. "Face", ah mince non j'ai pas fait comme il faillait, Je relance .. "Face", j'ai éternuer au moment de lancé ça compte pas ... Youhou enfin Pile. Je dit donc mais complètement pas hasard qu'il est vendeur de phone.
+Mikki6 faudrait que tu change ta pièce parce qu'elle ment enfin moi j'dit ça j'dit rien.
+
+--- #124 · msg322700 · Jeu 22 Nov 2007, 23:59 · Culass (Shaolanom)
+Je vous déteste tous... tous autant que vous êtes Surtout toi hilt !!!
+Quand tu fais 2 fois face ... et ben tu fais ce que te dis la pièce !
+Pffffffffff
+
+Surtout que je m'étais fait chier à valider 5 métiers
+
+--- #125 · msg322750 · Ven 23 Nov 2007, 02:19 · rapadonf (Major Geek)
+Hilt est enfin revenu, et il fait pencher la balance du bon côté.
+
+Avec 5 voix pour vendeur en téléphonie mobile et 4 pour informaticien multi-usage, Culass est démasqué et se fait exclure du village.
+
+C'était bien tenté surtout après avoir validé 5 métiers, mais tu n'emportera pas une deuxième partie d'affilée
+
+Pour les 9 autres survivant la partie peut reprendre et vous avez le droit de rattraper les journées manquées.
+
+Qui sera le prochain
+
+--- #126 · msg322779 · Ven 23 Nov 2007, 07:14 · Hilt (Shaolanom)
+Jour 11
+
+LE RECIT D'UN SURVIVANT par Hilt IIII IIII I[/b] Merdouille je sais pas ce que j'ai mais je suis salement malade, je soupsonne lesurvivant de m'avoir empoisonné. Je crois que je vais rester près du feu toute la journée. Et par la même occation je vais m'en occupé. Et aucune engueulade à venir pour la journée ça c'est chouette.
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #127 · msg322810 · Ven 23 Nov 2007, 09:37 · Romeya (Shaolanana)
+JOUR 14 :
+
+Et voilà, Cullass a voulu faire le malin...... C raté....
+
+Bon un point positif c'est qu'il y a au moins une tombe qui va servir a quelque chose !!!!! Courage ma fille, il en reste encore 8.........
+
+Bon en attendant, je vais faire du vide dans le camp, cool un peu plus de place, tout le monde va apprécier.
+
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #128 · msg322813 · Ven 23 Nov 2007, 09:44 · Romeya (Shaolanana)
+JOUR 15 :
+
+Alors.... 1 - 2 - 3 - 4 - 5 - 6 - 7 + celle de Culass...........
+
+Ah ah !!!! Il en manque une........
+
+Ben voilà, je sais ce qu'il me reste à faire aujourd'hui :
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Comme ça pas de jaloux........
+
+--- #129 · msg323044 · Ven 23 Nov 2007, 14:04 · piratesdescaraibes (Shaolanana)
+jour 14
+
+"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+jour 15
+
+"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #130 · msg323154 · Ven 23 Nov 2007, 16:18 · caCtus (Miss Shaolan et MJ des Autres)
+Culass a détourné l'attention : le feu s'est éteint. On va devoir manger froid ce soir!
+
+[Jour 14]
+"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+[Jour 15]
+"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #131 · msg323169 · Ven 23 Nov 2007, 16:33 · Bing (Inahoori et MJ RP)
+Jour 14:
+
+*Prend sa canne à pêche maison et s'en va par là bas*
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+Mais avant ...
+
+[PAF = lesurvivant]
+
+Jour 15:
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #132 · msg323268 · Ven 23 Nov 2007, 17:38 · rapadonf (Major Geek)
+Ok le PAF est valide
+
+@ Bing: il te reste 1 pA
+@ lesurvivant: tu ne peux pas faire d'actions les jours 14 et 15
+
+--- #133 · msg323300 · Ven 23 Nov 2007, 17:57 · zazaboum (Inahoderi)
+J'arrive, j'ai perdu ma feuille dans mes bagages !!!
+
+--- #134 · msg323765 · Sam 24 Nov 2007, 10:29 · fomalhaut (Mokonahiné)
+jour 16
+
+tout étourdie fom' se décida à
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+ca va me détendre pis je vais faire jour par jour ma période amnésique un retour en arriere
+
+--- #135 · msg323768 · Sam 24 Nov 2007, 10:39 · piratesdescaraibes (Shaolanana)
+jour 16
+
+"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #136 · msg323773 · Sam 24 Nov 2007, 10:56 · caCtus (Miss Shaolan et MJ des Autres)
+[Jour 16]
+"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+--- #137 · msg323800 · Sam 24 Nov 2007, 11:55 · Romeya (Shaolanana)
+JOUR 16 :
+
+Je suis complètement HS...............
+
+Aujourd'hui, c'est décidé, je vais :
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+Une fois n'est pas coutume !!!
+
+--- #138 · msg323928 · Sam 24 Nov 2007, 15:30 · zazaboum (Inahoderi)
+Aujourd'hui je vais faire sobre dans mes commentaires à l'instar de certains autres !
+
+JOUR 14
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+Et une de plus, une !
+
+--- #139 · msg323930 · Sam 24 Nov 2007, 15:33 · zazaboum (Inahoderi)
+JOUR 15
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #140 · msg323931 · Sam 24 Nov 2007, 15:35 · zazaboum (Inahoderi)
+JOUR 16
+
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #141 · msg323932 · Sam 24 Nov 2007, 15:36 · zazaboum (Inahoderi)
+[Citer]
+
+> Oyé ! Oyé ! Braves gens
+
+Je postule au poste de CHEF DE VILLAGE. Mes actions vont suivre dans quelques instants !
+
+JOUR 1
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+JOUR 2
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+JOUR 3
+RIEN
+JOUR 4
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC[/b
+JOUR 5
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+JOUR 6
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+JOUR 7
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+JOUR 8
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+JOUR 9
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+JOUR 10
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+JOUR 11
+RIEN
+JOUR 12
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+JOUR 13
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+JOUR 14
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+JOUR 15
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+JOUR 16
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+Alors ? QUI SUIS-JE ? Est-ce OK Rapad ?
+
+--- #142 · msg324443 · Dim 25 Nov 2007, 13:49 · rapadonf (Major Geek)
+@ zazaboum : ta candidature est enregistrée est valide.
+
+Donc nous attendons vos votes avant de décider de son sort.
+
+Je vous écoute...
+
+--- #143 · msg324470 · Dim 25 Nov 2007, 14:22 · Hilt (Shaolanom)
+Alors voila j'ai trouvé. Selon mes contacts de la CIA et aux FBI, Zaza est Peintre en batiment vitré. Ce qui d'ailleurs expliquerais son attirance pour les vitres et les pinceaux.
+
+--- #144 · msg324478 · Dim 25 Nov 2007, 14:27 · zazaboum (Inahoderi)
+@Hilt je t'ai connu plus inspiré dans tes écrits !
+
+--- #145 · msg324481 · Dim 25 Nov 2007, 14:28 · Romeya (Shaolanana)
+Alors ma ptite Zaza........ Tu aime les carreaux hein !!!! Et la peinture dans les cheveux te va à ravir !!!!
+
+Donc je ne vois qu'une seule possibilité, tu es Peintre en bâtiment vitré.........
+
+--- #146 · msg324566 · Dim 25 Nov 2007, 15:38 · lesurvivant (Shaolanom)
+j'ai eu un ami qui a eu recours a ses services donc je dirais aussi peintre en bâtiment vitré
+
+--- #147 · msg324613 · Dim 25 Nov 2007, 16:33 · piratesdescaraibes (Shaolanana)
+Je dirais comme tout le monde peintre en bâtiment vitré.
+
+--- #148 · msg324780 · Dim 25 Nov 2007, 19:34 · Bing (Inahoori et MJ RP)
+Je pense aussi à peintre en bâtiment vitré.
+
+--- #149 · msg324816 · Dim 25 Nov 2007, 20:34 · rapadonf (Major Geek)
+5 voix sur 9, la majorité est déjà atteinte donc les 4 votes restants n'y changerons rien
+zazaboum est bien peintre en battiments vitrés, byeee
+
+Je vous laisse un peu rattraper vos journées de travail, le jour 17 commencera lundi.
+
+Bonne soirée
+
+--- #150 · msg324827 · Dim 25 Nov 2007, 20:42 · zazaboum (Inahoderi)
+Sniff ! Puisque je suis démasquée, je retourne à ce dur labeur qu'est celui de PEINTRE EN BATIMENTS VITRES !
+
+Bonne chance à tous RdV à la prochaine partie.
+
+--- #151 · msg324836 · Dim 25 Nov 2007, 20:46 · Bing (Inahoori et MJ RP)
+Jour 16:
+
+Dure journée pour l'immobilier ... ça donne faim, j'ai les crocs
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #152 · msg324838 · Dim 25 Nov 2007, 20:47 · Romeya (Shaolanana)
+Bon aller chacun son tour......
+
+Oyé ! Oyé ! Braves gens........
+A moi de postuler à cette place tant convoitée de Chef du Village !
+
+Voilà la liste de mes actions :
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+-"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+Aurais-je l'honneur et le privilège de pouvoir accéder à ce poste ? ? ?
+
+Alors qui suis-je ? ? ?
+
+--- #153 · msg324922 · Dim 25 Nov 2007, 21:56 · Hilt (Shaolanom)
+Bon y'a trois choix de métier {'fin je crois}, alors Pile c'est Apiculteur, Face c'est Etudiant et la tranche c'est Voyante. Lancement de pièce dans 5.....4........3............2.......................1.......................................0 Tourne pitite pièce. Oh non d'y diou d'un calmar fumé avec MariJane la pièce est retombé sur la tranche.
+Bon ben là y'a aucun doute c'est Voyante, médium, para-psychologue.
+
+--- #154 · msg325134 · Lun 26 Nov 2007, 11:04 · rapadonf (Major Geek)
+Oui Romeya, tu es éligible, nous attendons les votes
+
+--- #155 · msg325156 · Lun 26 Nov 2007, 11:52 · piratesdescaraibes (Shaolanana)
+je dirais qu'il es étudiant en 6eme année de doctorat
+
+--- #156 · msg325232 · Lun 26 Nov 2007, 13:42 · caCtus (Miss Shaolan et MJ des Autres)
+Post annulé.
+
+--- #157 · msg325235 · Lun 26 Nov 2007, 13:43 · caCtus (Miss Shaolan et MJ des Autres)
+Romeya est voyante, je pense. Oui, oui, avec ses vêtements flashy, elle est très voyante.
+
+--- #158 · msg325240 · Lun 26 Nov 2007, 13:50 · fomalhaut (Mokonahiné)
+pique nique douille c'est la voyante l'andouille
+
+etudiante....en 1année...cause que ca fait six fois qu'elle repasse sans a voir le post de chef
+
+--- #159 · msg325275 · Lun 26 Nov 2007, 14:53 · Bing (Inahoori et MJ RP)
+Je dis étudiante aussi
+
+--- #160 · msg325647 · Lun 26 Nov 2007, 19:57 · lesurvivant (Shaolanom)
+ca m'énerve suffit d'avoirle dos tourné un paf et tout le monde poste
+bon je dis étudiante
+
+--- #161 · msg325746 · Lun 26 Nov 2007, 21:15 · Culass (Shaolanom)
+Pfff !!!
+
+Je le sens gros comme un camion une maison (plutôt ) qu'elle est ni l'un ni l'autre... mais tout simplement apicultrice !!
+J'avais utilisé cette technique aussi lorsque j'ai gagné la dernière partie
+
+--- #162 · msg325751 · Lun 26 Nov 2007, 21:17 · Romeya (Shaolanana)
+Ah ah.......
+
+Je laisse à la charge de Rapadonf de devoiler mon métier !
+
+Et de vous dire qui a tort et qui a raison........
+
+--- #163 · msg325829 · Lun 26 Nov 2007, 22:03 · rapadonf (Major Geek)
+Oh le vilain Culass, il me semblait bien que tu avais été mis à la porte du campement
+
+Romeya à très bien joué sa partie, si bien que vous êtes tous passé à côté de sa profession. Elle était apicultrice et devient donc chef du village, il va falloir la servire comme une reine maintenant !
+
+Prochaine partie... bientôt, en attendant vous pouvez essayer de trouver des actions et professiosn nouvelles à soumettre dans le topic adapté.
+
+Merci à tous et RDV prochainement sur la partie 8.
+
+--- #164 · msg325897 · Lun 26 Nov 2007, 22:50 · zazaboum (Inahoderi)
+BRAVO Romeya !
+
+--- #165 · msg325899 · Lun 26 Nov 2007, 22:51 · Romeya (Shaolanana)
+Et voilààààà...... C'était moi l'Apicultrice !
+
+Bon ben c pas le tout mais vous êtes sous mes ordres maintenant !!!
+
+Donc ma première requète sera.........
+
+Que vous me laissiez gagner la prochaine partie !!!
+
+Suis pas trop exigente...Oui ? ? ?
+
+Aller..... Et je vous gaverais de miel et de gelée royale en provenance directe de ma ruche perso.....
+
+--- #166 · msg325981 · Mar 27 Nov 2007, 00:06 · Hilt (Shaolanom)
+GGGGGGGRRRRRRRRRRRR salete de pièce qui ment je vais de démolir. Bah na moi je vous laisse là j'avais préparer un radeau et de stock de bouffe. J'me tire. Tchao les nouille pas cuite. Argggggg un requin Non pas pas jambes AIIIEEE OUUIIINNNNN il me manque une jambe. M'en fout j'me tire quand même je continue.
+1Mois plus tard OUIN je suis perdu, a non terre en vue, aller rameramerame, gloups je suis revenu d'où je viens OUIIN je suis maudit.
+
+--- #167 · msg325990 · Mar 27 Nov 2007, 00:38 · Bing (Inahoori et MJ RP)
+Félicitudes Ô grande cheftaine

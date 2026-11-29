@@ -5,7 +5,7 @@ Date : 2026-11-27. Cible : fin de V2 (ce que reproduit 650km rétro, ouverture l
 ## Méthode et conventions
 
 - **Sources lues** : wiki Fandom (`sources/wiki/pages/Main/*.wiki`), forum SMF archivé (`archive/forum/`, converti en texte, ~6 400 fichiers dont ~150 `printpage`), page d'inscription rétro (`sources/site/public/inscription.html`), données actuelles (`data/*.yaml`, `config.example.yaml`).
-- **Citations** : `forum:<topic>` = fichier `archive/forum/*topic=<topic>*.html` (le préfixe `PHPSESSID=…` est omis) ; `wiki:<Page>` = `sources/wiki/pages/Main/<Page>.wiki`. La date entre parenthèses est celle du message, pas de la capture.
+- **Citations** : `forum:<topic>` = fichier `archive/forum/*topic=<topic>*.html` (le préfixe `PHPSESSID=…` est omis), désormais converti en texte dans `sources/forum/<topic>.txt` (`forum:<topic>.<N>` = message `#N`) ; `wiki:<Page>` = `sources/wiki/pages/Main/<Page>.wiki`. La date entre parenthèses est celle du message, pas de la capture.
 - **Confiance** : **sûr** = règle écrite par un dev/admin ou par l'aide officielle, sans contradiction ; **probable** = aide communautaire (Vieux Sage, wiki) ou plusieurs joueurs concordants ; **hypothèse** = déduit ou indice isolé.
 - **Recommandations** : toute valeur non sourcée est marquée `guess`.
 - **Chronologie utile** : V1 2006 → V2 le 01/08/2007 → points d'aventure (PA) 11/2007 → ruines V2 07/2008 → amis refaits 01/10/2008 → Réveil des Anciens 28/09/2009 → peu d'évolutions après 2013 → fermeture 01/08/2019. Le forum archivé couvre surtout 2007-2009 (≈ 7 000 pages datées), très peu 2013-2019. Les aides « Grimoire » ont été rédigées en 2008 mais étaient encore en ligne telles quelles en 2016-2017 (captures du 11/09/2016 et du 02/07/2017).

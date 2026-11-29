@@ -1,0 +1,299 @@
+# objectifs: petage de cable en cours !
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=19024.0
+messages: 43 (captures lues : 3)
+
+--- #0 · msg323378 · Ven 23 Nov 2007, 18:51 · Aerith Gainsborough (Phi-Karaho)
+Je viens de me sortir d'une serie d'objectifs looooong comme pas possible et la je suis siderée par le nouveau:
+
+Posséder 8 unités de machette épaisse.
+Posséder 2 unités de bêche.
+Posséder 2 unités de fil barbelé.
+Tuez 14 loup(s).
+
+y'a pas un poil d'abus la quand meme ?
+
+*** Merci de ne pas détailler tout ce qui est nécessaire pour fabriquer la machette ***
+
+pour info voila ce qu'il va me falloir pour ma mission:
+
+1800 toles, 400 poissons, 4400 os, 1610 silexs, 940 bois et 1000 feuilles
+plus les loups .......
+
+Voici donc mes questions:
+les developpeurs du jeu ont ils mis les valeurs au pif ou y a t il une vraie reflexion sur les ingredients necessaires a la fabrication d'un objet ?
+Puis y a t il une routine valable pour les objectifs, car au vu du calcul, pour un niveau encore modeste (nv 41) je me retrouves avec des semaines de recuperation de tole, ce qui deviens tres vite lassant a la longue vu que je viens de finir la barriere du campement.
+
+merci au modo de ne pas supprimer le topic sans prevenir
+
+--- #1 · msg323393 · Ven 23 Nov 2007, 19:19 · lc5 (Phi-Karaho)
+ya un event tôle ce week-end qui devrait te simplifier la tâche!!!
+
+--- #2 · msg323423 · Ven 23 Nov 2007, 20:19 · Vend dredi
+Je vois pas ce que ça a d'excessif... a vrai dire j'ai en stock bien plus que ça sauf pour la tole... et je suis niveau 41.
+
+Bon bien sur le détail qui tue c'est que sur inaho on ne peut pas fabriquer de machette epaisse vu que l'on a pas (encore) les livres, donc si j'avais un tel objectif je serais un peu embeté.
+
+J'ai déjà eu un objectif au niveau 30 et quelques ou il me fallait 4500 toles donc bon...
+
+--- #3 · msg323598 · Ven 23 Nov 2007, 23:11 · X_Polux_X (Inahoori)
+Moi je suis sur Inaho et je peux faire des machettes épaisses...
+
+Sinon juste pour la petite histoire, mes objectifs pour passer niveau 59 sont :
+
+3 gants gauche en cuir
+3 hameçons ()
+3 machettes épaissettes
+3000 tôles (merci pour l'event les copains )
+3000 fruits et légumes
+3000 coquillages
+
+Voilà... @ bon entendeur...
+Bonne chance
+
+--- #4 · msg325431 · Lun 26 Nov 2007, 17:25 · Vend dredi
+Tu as obtenu le livre pour faire les machettes dans les ruines ? Ou alors le bug est résolu ?
+
+Je ne cherche plus trop les livres depuis que j'ai su que c'était bugué, d'autant qu'avant j'avais fait une centaine de tours complet de l'île
+
+--- #5 · msg326809 · Mer 28 Nov 2007, 09:15 · Aerith Gainsborough (Phi-Karaho)
+j'ai le livre, ce que je reproche en premier lieu c'est le nombre impressionnant de ressources demandees pour une simple machette (pas un petit commentaire des devs ou autres ? )
+
+--- #6 · msg326813 · Mer 28 Nov 2007, 09:18 · Lline (Bibliothécaire)
+Bah... c'est une machette épaisse
+Et c'est vrai que pour un niveau 41, la quantité de ressources nécessaires ne me semble pas si excessive, d'autant que tu aurais très bien pu en avoir en réserve...
+
+--- #7 · msg326836 · Mer 28 Nov 2007, 10:01 · olSon (Mokonaka)
+Se plaindre pour ci peu
+Let me laught my friend
+
+En une semaine avec des trocs l'affaire est dans le sac!
+
+Et puis si c'est vraiement si pénible que ça, consacre ton temps à faire autre chose que tes objectifs: Dev du campement, récup des points d'aventure
+
+Bon courage tout de même
+
+--- #8 · msg338000 · Lun 10 Déc 2007, 23:43 · thythy
+Mouai moi ça fait plus d'1 mois que je suis sur mon objectif et il me reste encore une barrière en fil de fer(800os 200bois 200bobine de fil de fer) et 2300 de pierres une formalité !
+Chiotte !!!!!
+Ah oui dans le même obj j'avais récolter 2500 de tissus de plus + 2500 de feuilles enfin bref c'est passionnant
+Jvais ptetre arreter moi !
+
+--- #9 · msg338011 · Lun 10 Déc 2007, 23:49 · Touki (Inahoderi)
+j'en suis à 5000 ressources à chaques fois... et si tu mets des points dans les bonnes aptitudes normalement tu dois y arriver assez rapidement.
+
+--- #10 · msg338037 · Mar 11 Déc 2007, 00:19 · Angelstar (Grand stratéguerre de l'archipel)
+pas d'inquiètude, nous avons pris en compte la tros grande quantité de ressource demandée lors de vos objectifs, ceux-ci seront réduit de manière très importantes d'ici peu de temps.
+Par contre cela fonctionnera pour la génération de nouveaux objectifs, ce qui signifie qu'il faudra tout de même terminer ceux que vous avez.
+
+Par contre je ne connais pas cette barrière, es-tu sûr du nom?
+
+--- #11 · msg338121 · Mar 11 Déc 2007, 08:20 · bern1515 (Shaolanom)
+Moi j'estime qu'il ne faut pas tout le temps écouter les joueurs qui disent vouloir des objectifs plus faciles tout le temps! Je sais que je jette un pavé dans la marre mais je crois sincèrement que 650km n'est pas si difficile que ça... Bien sur, pour le moment, il y a eu des cas d'objectifs bloquant à cause des ruines ou des plantes et je comprends bien les remarques de ces joueurs-là!
+
+Pour les autres, vous voulez quoi? Un jeu qui se termine après deux mois parce déjà arrivé au niveau 100? Perso, oui je râle un peu quand j'ai un objectifs plus long et que je dois ramasser un max de ressources mais je me dit que c'est la vie, que ces ressources me serviront par après pour me fabriquer plein d'objets divers!
+
+En plus, depuis la v2, il n'y a plus d'escalade dans la demande de ressources entre objectifs et encore mieux, il y a une rotation dans la difficulté des objectifs, après un très long vous pouvez avoir un objectif d'une après-midi. Le problème c'est que si on a plus que des objectifs d'une journée, on ne risque pas de s'amuser des masses... La vie d'un survivant est ponctuée de moments d'attente, d'euphorie, de calme, d'excitation... Toutes ces choses qui n'arrive que dans la durée! Il y a donc moyen de s'amuser en mordant un petit peu sur sa chique quand son objectif parait plus long ou plus ennuyant car le grand stratéguerre a bien fait son boulot et la suite sera plus excitante encore!
+
+Sur ce, bonne journée à vous tous et plein de courage aux devs pour leurs longues journées de maintenance!
+
+--- #12 · msg338137 · Mar 11 Déc 2007, 09:39 · sebllorente (Melanahnis)
+D'accord avec toi bern. Je trouve que depuis le passage à la V2, les objectifs, et le jau en général, est devenu plus facile.
+Certes, certains objectifs, tel la chasse de certains animaux, se révèle plus ardu que d'autres mais, je me répète, le jau est plus facile que sous la V1. Pour preuve, les objectifs de rammasage de ressources ne prenne plus en compte les stocks des joueurs, ce qui est un sacré avantage.
+
+Pour finir, un de mes persos cherche depuis des mois à fabriquer des machettes épaisses et donc tour d'île après tour d'île j'ai enfin trouver le livre. Et contrairement à ce qui est dit plus haut, je ne trouve pas que les ressources demandées pour la machette soit trop élevée.
+
+Seb....
+
+--- #13 · msg338161 · Mar 11 Déc 2007, 10:12 · Triton (The famous Shaol' Naturaliste)
+[Citation de: sebllorente le Mar 11 Déc 2007, 09:39]
+
+> Certes, certains objectifs, tel la chasse de certains animaux, se révèle plus ardu que d'autres mais, je me répète, le jau est plus facile que sous la V1. Pour preuve, les objectifs de rammasage de ressources ne prenne plus en compte les stocks des joueurs, ce qui est un sacré avantage.
+
+oui et non....
+perso je faisais attention à mes stock et je n'ai jamais eu d'objectif monstre....maintenant je vois que ça grimpe doucement par contre (je me plains pas hein c'est pas mon style )
+
+--- #14 · msg338212 · Mar 11 Déc 2007, 11:35 · Touki (Inahoderi)
+Si je disais que j'avais des 5000 ressources c'était pour montrer à la personne au dessus que c'était rien son objectif. Depuis la V2, c'est beaucoup plus simple. Je me souviens sur la V1 j'avais eu 3 fois de suite un objectif pierre.Je devais en ramasser 12 000 à la fin...j'adore la V2
+
+--- #15 · msg338279 · Mar 11 Déc 2007, 13:07 · bern1515 (Shaolanom)
+Mon allocution n'étais bien sur aucunement dirigée contre toi tooki, mais contre les râleurs en tout genre qui pense toujours que le jeu est trop compliqué, trop lent, qu'il y a trop de bug, qu'on ne reçoit pas assez de cadeau, que c'est mal pensé... Et j'en passe d'autres, plus trash, que j'ai lu sur le forum!
+
+En fait, je crois que c'était un GROS coup de gueule contre tous les mécontents de 650km qui remplissent le forum de 1000 posts semblable du style: [mode petite petasse on] "Je peux pas jouer, ça bugge tout le temps, les devs sont trop nuls!" ¨[mode petite petasse off].
+
+Je sais que je hurle dans le vide en postant mon désarroi par rapport à ces gens mais ça m'a fait du bien!
+
+Sur ce, bonne journée à tous!
+
+--- #16 · msg338287 · Mar 11 Déc 2007, 13:14 · Touki (Inahoderi)
+ben oui tu hurles dans le vide parceque ceux qui gueulent quand ça marche pas ne viendront jamais s'excuser ou féliciter les dévs parceque ça marche nickel. sur ce je sors car ça n'est pas de sujet en fait y'a pas de sujet dans ce topic...
+
+--- #17 · msg338421 · Mar 11 Déc 2007, 15:43 · leboa
+si, le sujet 'est que si t'es pas un troqueur compulsif, certains objectifs sont looooooooooong
+le passage à la V2 a amélioré le sort des trocqueurs et des hauts niveaux, mais a enfoncé celui des bas niveaux.
+Actuellement, j'ai un gros objectif niv 32 et un gros niv 43, la différence de ressources demandées n'est pas énorme. La progressivité de la difficulté n'est pas énorme.
+Enfin, l'équipe des devs a l'air de s'être penchée sur le problème, attendons...
+
+--- #18 · msg338561 · Mar 11 Déc 2007, 19:31 · daisy21 (Shaolanana)
+Moi je suis plutôt d'accord avec bern, et je dirais même que ça m'inquiète un peu:
+
+"la tros grande quantité de ressource demandée lors de vos objectifs, ceux-ci seront réduit de manière très importantes d'ici peu de temps."
+
+Les objectifs de tout ceux que j'ai vu se plaindre d'avoir trop de ressources à ramasser ne m'ont jamais semblés trop gros, bien sûr, à mesure qu'on avance on a de plus en plus de ressource à ramasser mais c'est normal. Avoir un objectif remplie en 1 ou 2 jour c'est bien mais si tous les objectifs étaient aussi facile alors je me serais déjà lassée du jeu. Au niveau 30 je dois faire 2 chaussettes et 2 pantalons en cuir + ramasser un peu plus de 1000 bois, viandes et poissons, je croyais en avoir jusqu'a Noël mais après 2 semaines j'ai presque terminé! Oui c'était un gros objectif car j'avais besoin de bois et de viande pour faire le cuir en plus de ceux de l'objectif mais c'était tout de même un objectif accepable pour un niveau 30 surtout que j'avais eu 2 objectifs faciles juste avant.
+
+--- #19 · msg338606 · Mar 11 Déc 2007, 20:02 · FC EL DIABLO (Mu-Karaho)
+[Citation de: Aerith Gainsborough le Ven 23 Nov 2007, 18:51]
+
+> Je viens de me sortir d'une serie d'objectifs looooong comme pas possible et la je suis siderée par le nouveau:
+
+> Posséder 8 unités de machette épaisse.
+> Posséder 2 unités de bêche.
+> Posséder 2 unités de fil barbelé.
+> Tuez 14 loup(s).
+
+> y'a pas un poil d'abus la quand meme ?
+
+J'ai plein de choses à dire donc je vais essayer d'être méthodique.
+
+Je crois que tu ne nous dis pas tout !!!
+Tu parles d'un niveau 41 et t'espères nous faire croire que l'on te demande 8 machettes et 14 loups !!! Je suis plutôt sceptique. Je crois plutôt que c'est le TOTAL et que l'on te demande tout au plus 1 à 2 machettes et 3 à 4 loups. Je suis à une niveau bien plus élevé que le tien et lorsque cela m'arrive...je dois tuer 9 animaux et non 14 !!!
+
+Maintenant...je suis d'accord avec certains d'entre nous et je pense que depuis la V2...le jeu est devenu plus facile.
+Il n'y a plus les soucis du stock à gérer car que l'on ai 4000 feuilles ou 0...on nous demandera la même chose lors d'un nouvel objectif. Cela nous permet donc de troquer à GOGO
+Avant...il fallait gérer les stocks.
+
+De plus avec tout les events du W.E....il y a quand même moyen de se faire des stocks et de troquer par la suite. On n'avait pas tout cela sur la V1 !!!
+
+Alors maintenant...arrêtez de râler et mettez-vous au travail !!!
+
+--- #20 · msg339153 · Mer 12 Déc 2007, 12:37 · leboa
+on en reviens toujours au même point : sur le jeu, si tu troc pas, t'es mort
+le coté gestion n'existe plus.
+
+donc quand on n'est pas bête mais pas geek non plus, on est perdant.
+
+--- #21 · msg339154 · Mer 12 Déc 2007, 12:39 · Zeery (Inahoderi)
+Il y a pas besoin d'être geek pour faire des trocs me semble-t-il.
+Ou alors j'ai mal compris.
+
+--- #22 · msg339171 · Mer 12 Déc 2007, 12:56 · lacapelette (Shaolanana)
+c'est quoi, au fait, être "geek"" merci de m'éclairer, je manque sûrement de culture
+
+--- #23 · msg339173 · Mer 12 Déc 2007, 12:58 · Touki (Inahoderi)
+on va simplifier en disant que c'est une personne qui passe beaucoup de temps derrière l'ordi mais le geek a d'autres aspects pour plus d'informations google est ton ami et wikipédia aussi
+
+--- #24 · msg339175 · Mer 12 Déc 2007, 13:00 · lacapelette (Shaolanana)
+....merci, Touki, je cours m'informer sur google...
+
+--- #25 · msg339204 · Mer 12 Déc 2007, 13:25 · Seven (Melanahbrico)
+clairement on s'égare...mais je pense aussi qu' ya débat concernant le troc...
+
+--- #26 · msg339215 · Mer 12 Déc 2007, 13:31 · Touki (Inahoderi)
+Moi je pense pas. Sous la V1 je troquais pas et je devais récupérer plus de 12 000 unités d'une ressources (et encore je parle j'étais à un niveau moyen) j'ai pris mo mal en patience et j'y suis arivée. Si tu veux aller plus vite et que tu peux troquer tu le fais. Si tu ne peux pas pour cause de perte de temps pas assez d'amis ou ce genre de choses ben on peut rien pour vous.Charcehz des amis vous trouverez peut être des troqueurs actifs . Y'a la cabane des troqueurs (http://cjabet.free.fr/trocs/) ça peut vous permettre de gagner beaucoup de temps voire que quelqu'un vous propose des trocs et que vous ayez juste à les accepter.
+
+--- #27 · msg339217 · Mer 12 Déc 2007, 13:32 · Jack Sparrow (ComMODOre grillé d'Inaho)
+[Citation de: leboa le Mer 12 Déc 2007, 12:37]
+
+> on en reviens toujours au même point : sur le jeu, si tu troc pas, t'es mort
+> le coté gestion n'existe plus.
+
+> donc quand on n'est pas bête mais pas geek non plus, on est perdant.
+
+La finalité du jeu est justement de ne pas avancer chacun dans son coin mais effectivement de fonctionner avec ses amis et de troquer. Il est bien sur possible d'avancer seul sans troc et de passer les niveaux successif mais le troc faisant partie du jeu c'est délicat de dire, à mon avis, ceux qui ne font pas de troc sont désavantagés, ne pas troquer est un choix.
+
+Par la suite la collaboration entre survivants risque d'ailleurs d'être encore plus étroite
+
+--- #28 · msg339234 · Mer 12 Déc 2007, 13:40 · Seven (Melanahbrico)
+[Citation de: Jack Sparrow le Mer 12 Déc 2007, 13:32]
+
+> La finalité du jeu est justement de ne pas avancer chacun dans son coin mais effectivement de fonctionner avec ses amis et de troquer. Il est bien sur possible d'avancer seul sans troc et de passer les niveaux successif mais le troc faisant partie du jeu c'est délicat de dire, à mon avis, ceux qui ne font pas de troc sont désavantagés, ne pas troquer est un choix.
+
+heu, ça contredit un peu le post "les modo disent ce qu'ils pensent" et le fait qu'il ne faut pas communiquer et laisser la surprise de la découverte et la joie d'apprendre par soi meme...
+
+Je veux pas abuser du topic, donc c'est mon dernier post sur ce topic.
+Mais je suis prete a débattre sur un topic dédié ou en mp. (et je ne cèderai pas a la tentation de répondre au post qui suit de Looping )
+bises à tout le monde.
+
+--- #29 · msg339238 · Mer 12 Déc 2007, 13:42 · Looping (Dark Moderator)
+Moi je trouve pas. Vous dire que vous avez le choix de troquer ou non, ça n'enlève pas de plaisir de la découverte...
+
+--- #30 · msg339249 · Mer 12 Déc 2007, 13:52 · Maddi (Phi-Karaho)
+La collaboration entre survivant dont parle Jack n'a (a mon avis) pas de lien avec le plaisir de la decouverte
+
+En fait le troc consiste juste a echanger des ressources et pas a dire t'as 75% de chance de trouver ce truc ici et 20% de le trouver la bas
+Il ne dis pas quoi sert a quoi, on te dis pas coment faire si ou ca
+Et meme pour le troc tu peux faire preuve de strategie
+
+(Bon c'est vrai qu'on s'eloigne totalment du sujet... Peut etre cree un topic de debat sur les trocs et y deplacer les messages ?)
+
+--- #31 · msg339259 · Mer 12 Déc 2007, 13:56 · Jack Sparrow (ComMODOre grillé d'Inaho)
+[Citation de: Seven le Mer 12 Déc 2007, 13:40]
+
+> heu, ça contredit un peu le post "les modo disent ce qu'ils pensent" et le fait qu'il ne faut pas communiquer et laisser la surprise de la découverte et la joie d'apprendre par soi meme...
+
+Pas compris le rapport là
+
+J'ai parlé du troc in-game ça n'a rien à voir avec le fait d'avoir des aides formatés sur tout et pour tout sur le forum. Avancer à plusieurs ça ne veux pas dire décrire tout de tout, juste que là ou le jeu est prévu pour être aider par les autres (troc) c'est votre choix de ne pas vouloir en profiter mais du coup effectivement les objectifs en deviennent plus long. Mais a partir du moment ou c'est un choix de votre part c'est pas très logique de venir dire que les objectifs sont trop long
+
+--- #32 · msg339295 · Mer 12 Déc 2007, 14:21 · Camisole (Melanahnis)
+MDR
+
+Je vous plain avec vos objectifs infinissables, moi il me fallait 2 unités de gant gauches en cuirs, 2 unités de gant gauches en cuirs t****, 5 sucres et 2 chèvres, j'avais déjà tout sauf les 2 chèvres et après 2 mois de chasse et de parcours d'île je n'ai trouvé qu'une seule chèvres
+
+J'en peux plus !!!!
+
+--- #33 · msg339330 · Mer 12 Déc 2007, 14:33 · Jack Sparrow (ComMODOre grillé d'Inaho)
+Oui y'a des objectifs qui cachent bien leur jeu aussi
+
+--- #34 · msg339512 · Mer 12 Déc 2007, 17:24 · bern1515 (Shaolanom)
+[Citation de: Jack Sparrow le Mer 12 Déc 2007, 13:56]
+
+> Pas compris le rapport là
+
+Je crois qu'il devait parler de ce passage-là de ton message et pas du reste...
+
+[Citation de: Jack Sparrow le Mer 12 Déc 2007, 13:32]
+
+> Par la suite la collaboration entre survivants risque d'ailleurs d'être encore plus étroite
+
+On a toujours l'impression que les modos ont une longueur d'avance sur nous par rapport aux nouveautés qui arrive dans le jeu!
+
+--- #35 · msg339514 · Mer 12 Déc 2007, 17:25 · Looping (Dark Moderator)
+[Citation de: bern1515 le Mer 12 Déc 2007, 17:24]
+
+> On a toujours l'impression que les modos ont une longueur d'avance sur nous par rapport aux nouveautés qui arrive dans le jeu!
+
+C'est pas une impression, c'est la réalité.
+
+--- #36 · msg339590 · Mer 12 Déc 2007, 18:44 · rapadonf (Major Geek)
+Logique, il faut bien des testeurs
+
+--- #37 · msg339726 · Mer 12 Déc 2007, 20:14 · Berendal (Inahoori)
+Un objectif difficile mais pas impossible.
+
+--- #38 · msg339732 · Mer 12 Déc 2007, 20:16 · Angelstar (Grand stratéguerre de l'archipel)
+[Citation de: Camisole le Mer 12 Déc 2007, 14:21]
+
+> MDR
+
+> Je vous plain avec vos objectifs infinissables, moi il me fallait 2 unités de gant gauches en cuirs, 2 unités de gant gauches en cuirs t****, 5 sucres et 2 chèvres, j'avais déjà tout sauf les 2 chèvres et après 2 mois de chasse et de parcours d'île je n'ai trouvé qu'une seule chèvres
+
+> J'en peux plus !!!!
+
+ça devrais s'arranger
+
+--- #39 · msg339756 · Mer 12 Déc 2007, 20:25 · Berendal (Inahoori)
+Les chèvres se cachent car elles savent que tu les cherches
+
+--- #40 · msg339831 · Mer 12 Déc 2007, 21:04 · acl (Inahoderi)
+Elles doivent se cacher aussi sur Shaolan, parce que moi non plus, j'arrive pas à en trouve!
+Enfin, je finirai bien par y arriver un jour, surement au moment où je m'y attendrai le moins d'ailleurs!
+
+--- #41 · msg339909 · Mer 12 Déc 2007, 22:10 · atomx35 (Shaolanom)
+moi c'est une oie que je cherche
+et ça fait 2 tour de l'île que je fait
+chasser tjrs chasser et rien faire d'autre
+
+--- #42 · msg340070 · Mer 12 Déc 2007, 23:50 · rapadonf (Major Geek)
+ça a du bon maintenant la chasse avec les PA

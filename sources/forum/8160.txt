@@ -1,0 +1,326 @@
+# [ruines] Vos techniques pour les plans!
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=8160.0
+messages: 50 (captures lues : 1)
+
+--- #0 · msg266057 · 02 Avr 2007 à 21:55:51 · dimi90 (Melanahnis)
+Bonsoir à tous,
+Avec les ruines ont se mets tous a faire des petits plans pour bien retrouver son chemin, mais quelles sont vos techniques? quelle est la meilleure ?
+Moi perso j'ai commencé a faire des plans sur une feuilles, avec des cases et des directions, mais les cases se superposent vite et ça devient vite illisible!
+
+--- #1 · msg266064 · 02 Avr 2007 à 21:58:36 · maya97 (Inahoderi)
+Moi je fais un plan en arbre, c'est très facile et aussi très lisible, mais sur une feuille A4 il faut être précis et écrire petit.
+Je fais une feuille pour chaque entrée, 3 si gcd et 2 si gd.
+
+--- #2 · msg266066 · 02 Avr 2007 à 21:59:17 · Maddi (Phi-Karaho)
+Je fais pareil (que dimi) et quand ca se chevauche je decalle un peut...
+Apres pour les croisement je joue sur l'epaisseur des trait ou alors je les "coupent"
+
+Enfin rien d'exptionnel quoi
+
+--- #3 · msg266072 · 02 Avr 2007 à 22:01:16 · dimi90 (Melanahnis)
+[Citation de: maya97 le 02 Avr 2007 à 21:58:36]
+
+> Moi je fais un plan en arbre, c'est très facile et aussi très lisible, mais sur une feuille A4 il faut être précis et écrire petit.
+> Je fais une feuille pour chaque entrée, 3 si gcd et 2 si gd.
+
+Mais c'est clair pour lire et te reperer? A la fin d'une page tu dois avoir beaucoup de lettres non?
+
+--- #4 · msg266074 · 02 Avr 2007 à 22:02:15 · ozils (Inahoderi)
+J'ai un plan qui ressemble à un plan... ('fin vec les salles dessinées itou quoi) ... mais effectivement ça ressemble vite plus à grand chose, avec des ptits numéros qui m'amènent sur une autre feuille parce que plus de place etc...
+Et aussi un arbre, comme Maya je suppose. Je pense que c'est le meilleur moyen si on veut rester propre (étant maniaque sur les bords...).
+
+Mais faut pô m'écouter... Je me suis retrouvée à un cul de sac là où il ne devait pas y en avoir, j'ai du me planter dans mon plan, tout à refaire...
+
+--- #5 · msg266083 · 02 Avr 2007 à 22:06:13 · CeriseJoyeuse (Phi-Karaho)
+Au début je dessinais les flèches des directions que je prenais, mais après 10 excursions, ca devient mêlant!
+
+Alors je fait un joli dessin excel, avec les bordures, comme un labyrinte. C'est beaucoup plus facile à voir ou je ne suis pas allée
+
+--- #6 · msg266085 · 02 Avr 2007 à 22:08:09 · lePougne (Shaolanom)
+Un arbre comme Maya. Une case avec autant de fleches vers d'autre cases que de directions.
+
+Edit : heuuuuuuu bas non pas comme Maya, au vu de son exemple plus bas...
+
+--- #7 · msg266089 · 02 Avr 2007 à 22:09:14 · maya97 (Inahoderi)
+Exemple:
+g
+I
+c
+/\
+g d
+/\ \
+g d c
+
+--- #8 · msg266095 · 02 Avr 2007 à 22:11:38 · Lline (Lil's padawan)
+Pour moi, une succession de chemins (type G C D D C G D C C culdesac) sous excel (parce que c'est plus simple à trimballer dans mon ordinateur portable et pour intercaller des lignes) avec une couleur pour les cases à 3 sorties et une autre pour les cases à 2 sorties
+
+--- #9 · msg266098 · 02 Avr 2007 à 22:14:13 · fomalhaut (Mokonahiné)
+moi double plan un comme lline + un comme maya...mais avec mon ecriture excell...ente...si bien que j'arrive à me planter...enfin ca me fait visiter...
+
+--- #10 · msg266105 · 02 Avr 2007 à 22:16:42 · Flashe85 (Mokonahiné)
+pour ma part, une page par partie (g | d | c ou g | c) selon l'entrée des ruines donc 2 ou 3
+
+et après, je pars en bas à gauche de ma feuille et j'avance horizontalement pour un même chemin et verticalement aux intersections
+dans chaque case, j'indique la direction que j'ai prise et aussi par des petites flèches, les autres possibilités rencontrées à cette intersection
+
+exemple:
+|d
+|c
+| d | g
+| | d X
+d | g c c | g c X
+
+les X correspondent aux culs de sacs
+
+--- #11 · msg266106 · 02 Avr 2007 à 22:17:00 · maya97 (Inahoderi)
+Moi c'est un arbre renversé et ça fonctionne puisque j'ai terminé.
+En plus Lline je me balade plus facilement avec 2 feuilles de papier A4 qu'avec mon PC, qui lui n'est pas portable.
+
+--- #12 · msg266108 · 02 Avr 2007 à 22:17:26 · dimi90 (Melanahnis)
+Sur Excel? Ca fait un truc clair? vous n'avez pas des "screenshots" pour qu'on se rendent compte?
+
+--- #13 · msg266114 · 02 Avr 2007 à 22:20:32 · maya97 (Inahoderi)
+Je ferai bien un screenshot comme tu dis mais cela dévoilerait la moitié du plan d'inaho et ça c'est pas réglementaire.
+
+--- #14 · msg266121 · 02 Avr 2007 à 22:23:20 · dimi90 (Melanahnis)
+bah moi je suis pas d'Ihano!
+
+--- #15 · msg266125 · 02 Avr 2007 à 22:26:03 · maya97 (Inahoderi)
+[Citation de: dimi90 le 02 Avr 2007 à 22:23:20]
+
+> bah moi je suis pas d'Ihano!
+
+Oui mais quand même c'est interdit sur le forum.
+
+--- #16 · msg266139 · 02 Avr 2007 à 22:38:08 · Athor (Melanahnis)
+Moi un arbre à branches, et quand j'ai trouvé les salles intéressantes, ben...
+je garde que la combinaison style ggddccc
+
+--- #17 · msg266145 · 02 Avr 2007 à 22:43:04 · PhilouZ (Team Omegames)
+Je signale pour ceux qui ne le savent pas que la divulgations de plans ou itiniéraires sur le forum et par MP est interdit.
+
+Même ce genre de plan intégral du plus grand labyrinthe de l'archipel.
+
+[image http://www.chez.com/tourisma/images/labyrinthe.jpg]
+
+A bon entendeur
+
+--- #18 · msg266189 · 02 Avr 2007 à 23:04:14 · Looping (Ex ex)
+Moi je fais mes plans sous excel et voilà ce que ça donne. Les 2 cases rouges sont LA case de départ. La partie haute du plan est celle si on fait le premier mouvement vers la droite. La partie basse, premier mouvement à gauche. Une case verte correspond à un salle, et la bordure noire indique les directions possibles (logique). Les "chemins" jaunes quant à deux sont des artifices graphiques qui permettent d'éviter les chevauchements. Par exemple, si vous êtes en "a" et que vous prenez la direction 'droite', vous vous retrouvez en "b". Bien sur, il faut vous imaginer comme étant "dans" le plan, comme si vous 'tourniez' le plan lors de vos déplacements. Par exemple, si vous êtes en case "c", pour allez à la case "d", vous devez prendre la direction 'gauche'.
+
+Bien sur, inutile de vous préciser (mais je le fais quand même) que ce plan est totalement fictif...
+
+[image http://img133.imageshack.us/img133/5640/planlf3.png]
+
+--- #19 · msg266197 · 02 Avr 2007 à 23:08:39 · Touki (Inahoderi)
+C'est un peu le bordel tonplan je préfère ma technique certe rudimentaire mais que moi ej comprends...on est pas tous bac +10 nous
+
+--- #20 · msg266204 · 02 Avr 2007 à 23:14:50 · angelstar (Grand stratéguerre de l'archipel)
+de toute manière il est impossible que vous arriviez à faire le plan exact (même si maya est persuadé du contraire), tous les plans qui m'ont été envoyé (et croyez moi ils sont nombreux) ne correspondent souvent en rien au plan ou même au tracé du donjon, pourquoi?
+
+simplement parceque j'ai l'habitude de perdre des joueurs dans des donjons depuis plus de 15 ans et que je sais faire des plans avec des "racourcis"
+
+--- #21 · msg266212 · 02 Avr 2007 à 23:19:22 · lilidémon (Inahoderi)
+Moi c'est plutôt sous forme de bulles, un peu comme un arbre généalogique.
+
+HA bon il y a des raccourcis... ba voilà qui complique les choses !
+
+Ba, chacun sa méthode après tout.
+Alors bonne chasse... aux trésors !
+
+--- #22 · msg266215 · 02 Avr 2007 à 23:21:08 · maya97 (Inahoderi)
+Si toi "Angie" tu as réussi à les faire, pourquoi quelques joueurs sur 150 000 n'arriveraient-ils pas à les décrypter.
+Je suis hyper méthodique et ce sont déjà mes 5ème ou 6ème ruines, donc ma technique est rodée.
+Je veux bien te croire, mais j'ai du mal.
+A la fin des ruines je t'enverrai mes screenshots et tu me diras où j'ai fautée.
+
+--- #23 · msg266227 · 02 Avr 2007 à 23:28:33 · angelstar (Grand stratéguerre de l'archipel)
+ne rêve pas Maya je te dirai si tu as fauté (ce qui sera forcement le cas) mais je te dirai pas où par contre si ton plan est bon, je te le dirai volontier.
+
+Pour te donner un idée, tu as environ 1 chance sur 1125899906842624 de trouver le bon plan à condition que le plan possède 50 salles avec 1 chance sur 2 d'avoir 2 chemin different et 1 chance sur 50 d'avoir un raccourci vers une autre salle.
+Il faudra donc beaucoup plus de 150 000 joueurs pour trouver le plan exact (à moins que mes calculs sois faux, ce qui est possible, mais je ne doit pas tomber très loin... )
+
+--- #24 · msg266240 · 02 Avr 2007 à 23:34:46 · Fashtor (Shaolanom)
+personnellement moi j'utilise une feuille de papier et fait des simple traits de couleur (vert=droite bleu=gauche rouge=centre) un trait ne prend pas beaucoup de place et si il manque de place et bien j'allonge le trait jusqu'en haut de la feuille. Pour le moment ça fonctionne malgré que je n'ai jamais terminé un plan .(Je suis pas un vendeur de thé.) J'espère bien en finir un un jour
+
+--- #25 · msg266292 · 03 Avr 2007 à 00:16:56 · rapadonf (Major Geek)
+maméthode est simple, je fais un plan arbre sous excel
+
+je mets un G, C ou D sur la salle dans laquelle je viens d'arriver et j'encadre la ou les possibilité (de 1 à 3 directions sur la même ligne)
+ensuite, je passe en rouge les cul de sac et en vert les directions pas encore empruntées
+bien sur je ne fais aucuns recoupements, mon plan ne peut en aucuns cas être semblable à celui de notre grand stratéguerre mais ça me suffit pour représenter TOUTES les séquences possibles de façon claires !
+
+un micro exemple:
+[image http://img471.imageshack.us/img471/6194/exempleplanxlsrq7.png]
+
+--- #26 · msg266637 · 03 Avr 2007 à 11:00:52 · tetack (Mokonaka)
+Ma methode ressemble aussi mais a l'horizontal :
+j'ecris simplement les chemins les uns en dessous des autres dans l'ordre,
+? = Non visité,
+X = Cul de Sac
+D,C,G = les directions ...
+en gris les directions identiques (même chemin principal que la ligne supérieure)
+
+[image http://img407.imageshack.us/img407/5374/clipboard1rl4.jpg]
+(rendu partiel d'un ancien plan)
+
+--- #27 · msg266638 · 03 Avr 2007 à 11:01:14 · Aarian (Déesse gomorrhéenne)
+[Citation de: angelstar le 02 Avr 2007 à 23:28:33]
+
+> 1 chance sur 1125899906842624
+
+Houla ca sent l'enervement sur le pavé numérique ^^
+
+Je plussoie Angel, car comme salles sont liés aux probabilités, il n'est donc pas possible (ou alors à moins d'avoir quelques ramettes de feuilles A1) de faire un plan définitif exact des ruines.
+
+--- #28 · msg266645 · 03 Avr 2007 à 11:04:45 · tetack (Mokonaka)
+Comment ca y a des raccourcis entre les salles ? !
+ah ben non comment on s'en sort alors !
+
+--- #29 · msg266651 · 03 Avr 2007 à 11:07:56 · PhilouZ (Team Omegames)
+Je confirme ce que dit Angelstar, vous pouvez plus ou moins avoir un plan complet des ruines, mais absolument pas un plan exact.
+
+En partant du principe que vous faites toutes les directions possibles et imaginables, vous aurez un plan gigantesque mais qui ne reflètera en rien la réalité du plan.
+
+Je le sais, j'ai moi même essayé, j'ai gaché des dizaines de feuilles pour trouver ma méthode et au final, c'était loin de ressembler à ce qu'ils doivent être...
+
+Faites confiance à Angelstar, s'il vous dit que vous ne le pouvez pas, c'est pas pour rien ^^
+
+--- #30 · msg266656 · 03 Avr 2007 à 11:10:28 · Lline (Lil's padawan)
+Moi personnellement, du moment que je m'y retrouve, ça m'est bien égal d'avoir un plan reflétant l'exacte vérité ou pas
+
+(et j'applique la même technique que tetack, à l'horizontale)
+
+(à ne pas relever, merci ;-)
+
+--- #31 · msg266657 · 03 Avr 2007 à 11:11:22 · Aarian (Déesse gomorrhéenne)
+Vous avez déjà jouer à Labyrinth [http://images.google.fr/imgres?imgurl=http://www.jeprogresse.com/images/JP-2078-94.jpg&imgrefurl=http://www.jeprogresse.com/product_info.php%3Fproducts_id%3D94&h=220&w=265&sz=46&hl=fr&sig2=DtFSx55H_Qi18kNdEidhsg&start=1&um=1&tbnid=9L1KcxaqhjotXM:&tbnh=93&tbnw=112&ei=SygSRs7KH5zk-QLmi5iWAw&prev=/images%3Fq%3DLabyrinthe%2Bjeu%26svnum%3D10%26um%3D1%26hl%3Dfr%26sa%3DN]?
+Et ben 650km, c'est pareil, mais en plus complexe.
+
+--- #32 · msg266662 · 03 Avr 2007 à 11:14:33 · tetack (Mokonaka)
+[Citation de: Lline le 03 Avr 2007 à 11:10:28]
+
+> (et j'applique la même technique que tetack, à l'horizontale)
+
+Chouette j'ai une adepte !
+Salut Lline
+
+Aarian : Sauf que dans le jeux ca bouge, mais sur 650 c'est plus statique !
+
+--- #33 · msg266667 · 03 Avr 2007 à 11:17:53 · Aarian (Déesse gomorrhéenne)
+Ah bon ?!
+
+--- #34 · msg266670 · 03 Avr 2007 à 11:19:31 · PhilouZ (Team Omegames)
+Oh ben non Aarian, faut pas le leur dire...
+
+--- #35 · msg266674 · 03 Avr 2007 à 11:22:12 · Gwena (Melanahbrico)
+[image http://img260.imageshack.us/img260/3136/planni5.jpg]
+
+moi je fais un espèce de truc comme ça avec des numéros dans les cases pour mieux m'y retrouver quand je remonte dans mon plan et en indiquant les cases où je trouve l'armoire, la porte ou des choses qui reviennent
+
+--- #36 · msg266676 · 03 Avr 2007 à 11:23:40 · Aarian (Déesse gomorrhéenne)
+Ah au fait je ne vous pas dit ma technique.
+
+Les admins comme certains modos sommes privilégiés.
+Tourix ne nous met que les 2/3 salles intéressantes dans nos ruines. Du coup pas besoin de map.
+
+--- #37 · msg266679 · 03 Avr 2007 à 11:27:53 · Gwena (Melanahbrico)
+[Citation de: Aarian le 03 Avr 2007 à 11:23:40]
+
+> Ah au fait je ne vous pas dit ma technique.
+
+> Les admins comme certains modos sommes privilégiés.
+> Tourix ne nous met que les 2/3 salles intéressantes dans nos ruines. Du coup pas besoin de map.
+
+C'EST DE LA TRICHE !!!!
+
+--- #38 · msg266682 · 03 Avr 2007 à 11:29:32 · Touki (Inahoderi)
+T'y crois vraiment gwena?
+Moi je représente mon plan comme des flèches de direction , c'est le plus simple ^^
+
+--- #39 · msg266684 · 03 Avr 2007 à 11:30:07 · Aarian (Déesse gomorrhéenne)
+Il nous faut bien des avantages vis a vis du travail que l'on fait ici.
+C'est normal.
+
+--- #40 · msg266687 · 03 Avr 2007 à 11:31:31 · Gwena (Melanahbrico)
+ben nous aussi on fourni du travail !!
+on remplit les salons (non pas que par du fllood) et puis sans nous vous auriez pas de boulot !!
+
+C DE LA TRICHE !!
+TOURIX TU AS PAS LE DROIT !!
+
+--- #41 · msg266696 · 03 Avr 2007 à 11:36:37 · Lline (Lil's padawan)
+[Citation de: gwena59126 le 03 Avr 2007 à 11:31:31]
+
+> TOURIX TU AS PAS LE DROIT !!
+
+Il a tous les droits...
+(ou presque)
+
+--- #42 · msg266697 · 03 Avr 2007 à 11:36:50 · Aarian (Déesse gomorrhéenne)
+On organise des events, modère, gère, range, classe...
+C'était évident que nous avions DES avantageS par rapport à vous.
+Mais comme il n'y a pas de classement dans 650km en définitive ca ne change rien pour vous.
+
+Ca ne vous a jamais choqué pourtant ... http://forum.650km.com/index.php/topic,7348.0.html
+
+--- #43 · msg266721 · 03 Avr 2007 à 12:22:35 · rapadonf (Major Geek)
+lors des deux premières sessions des ruines, je procédait comme Tetack, ça m'a servi de départ pour mon plan
+le problème avec la méthode linéaire c'est pour se rendre compte si on à oublié une direction possible
+
+--- #44 · msg266724 · 03 Avr 2007 à 12:26:26 · Hedoras (Mu-Karaho)
+[Citation de: Aarian le 03 Avr 2007 à 11:36:50]
+
+> On organise des events, modère, gère, range, classe...
+> C'était évident que nous avions DES avantageS par rapport à vous.
+> Mais comme il n'y a pas de classement dans 650km en définitive ca ne change rien pour vous.
+
+> Ca ne vous a jamais choqué pourtant ... http://forum.650km.com/index.php/topic,7348.0.html
+
+Mais arrêtes d'essayer de nous embrouiller la tete, ca va finir par prendre sur certaines personnes,
+
+--- #45 · msg266729 · 03 Avr 2007 à 12:29:32 · tetack (Mokonaka)
+Rap :
+j'ai effectivement un soucis là dessus car il y a un moment ou je ne sais plus si j'ai (ou non) noté une salle !
+mais cela reste valable pour les autres methodes ? !!!
+
+ce qui me gène avec ta methode, c'est qu'en 4 visites, j'ai deja appercus 24 debuts de chemins et avec ton Schema ca deviens d'une tres large, et surtout pas evident pour ajouter les chemins au milieu du diagramme !
+
+--- #46 · msg266736 · 03 Avr 2007 à 12:36:55 · rapadonf (Major Geek)
+bah l'avantage de cette méthode sous excel, c'est un jeu d'enfant si j'ai besoin d'élargir le plan
+et puis je distingue clairement les culs de sac, et chemins à explorer !
+
+en tout cas c'est la méthode de représentation la plus employée par les joueurs, que ce soit sur PC ou sur papier !
+
+--- #47 · msg266789 · 03 Avr 2007 à 14:20:34 · Codexxx2 (shaolanana)
+C'est sympa de voir la créativité de chacun pour trouver la meilleur technique
+mais c'est marrant de voir comme on s'habitue à sa propre technique, développée au fur et à mesure, et comme les autres semblent compliquées
+Je suis plutôt d'accord avec Rapadonf, excel est le plus imple à utiliser, avec bordures et couleurs quand ça se complique...
+C'est ce que j'utilise (et archive précieusement) depuis le début, et il m'est déjà arrivé de réutiliser l'intégralité d'un plan
+Je me ferai un plaisir d'envoyer mon plan de Shaholan à Angelstar après la fermeture
+En tout cas, je dois avouer que les ruines, je ne m'en lasse pas... toujours de bonnes idées, des trucs drôles, bref bravo les équipes !
+
+--- #48 · msg266822 · 03 Avr 2007 à 15:10:59 · Snipercrazy37 (Shaolanom)
+[Citer]
+
+> Je confirme ce que dit Angelstar, vous pouvez plus ou moins avoir un plan complet des ruines, mais absolument pas un plan exact.
+
+> En partant du principe que vous faites toutes les directions possibles et imaginables, vous aurez un plan gigantesque mais qui ne reflètera en rien la réalité du plan.
+
+> Je le sais, j'ai moi même essayé, j'ai gaché des dizaines de feuilles pour trouver ma méthode et au final, c'était loin de ressembler à ce qu'ils doivent être... undecided
+
+> Faites confiance à Angelstar, s'il vous dit que vous ne le pouvez pas, c'est pas pour rien ^^
+
+-> Huuum... Angelstar a parlé de probabilité, Aarian dit que c'est plus compliqué que Labyrinthe...
+J'ai l'impression que le hasard intervient beaucoup ? Au vue de ce qui a été dit, certaines flèches renvoient sur des pièces différentes selon le bon vouloir du serveur non ? (enfin j'ai dans l'idée que le fait de clicher sur la flèche gauche par exemple déclenche une fonction aléatoire qui désigne une pièce). Ajouter à cela les raccourcies c'est vrai que ca devient galère de faire un bon plan. Un organigramme genre ceux de programmation ne serait pas la meilleure solution ?
+
+--- #49 · msg266831 · 03 Avr 2007 à 15:21:03 · tetack (Mokonaka)
+perco je trouve pas ca honète 'la fonction Ramdom' dans chaque deplacement car il deviens alors impossible de faire un chemin pour revenir sur une salle deja visitée !
+
+je pense qu'avec disons 3 possibilités de directions sur 20 niveuax on arrive à 3^20 = 3 486 784 401 possibilités. auquel on retire des chois à 1 ou à 2 ... bref ca fait largement assez de choix ! et de trajets !
+
+alors perso comme je veux faire ca sans graines de guana - ca va devenir lourd!
+20 etapes à 1,5 choix en moyennes ca fait deja 1000 chemins possible !
+largement assez pour s'occuper une semaine !

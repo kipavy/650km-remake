@@ -1,0 +1,110 @@
+# [Outil - Au voleur] Ressources nécessaires
+
+forum: Robinson aide Vendredi
+source: http://forum.650km.com/index.php?topic=48548.0
+messages: 25 (captures lues : 6)
+
+--- #0 · msg622000 · Mar 30 Déc 2008, 19:28 · valinor (Mu-Karaho)
+Bonjour à tous, notre ami Symbiont ne pouvant plus fournir son serveur pour héberger son outil, j'ai développé un petit outil faisant en gros la même chose : calculer les ressources nécessaires pour effectuer cette quête.
+
+En fait, il y a un peu moins de fonctionnalités : pas de logs, pas de statistiques, pas de bdd. C'est histoire de moins pomper les ressources serveurs même si cela semble futile.
+
+Par contre, j'ai rajouté un test pour bien vérifier que le joueur a un niveau entre 10 et 100.
+
+http://valinor.marchegay.org/voleur/
+Si quelqu'un a des idées, trouve que le code de Symbiont était meilleur, etc, qu'il le fasse savoir.
+
+--- #1 · msg622013 · Mar 30 Déc 2008, 19:52 · nathgyver (Inahoderi)
+Ca marche bien, c'est l'essentiel
+Merci Valinor
+
+--- #2 · msg622043 · Mar 30 Déc 2008, 20:22 · Orq64 (Disciple de Whakapapa)
+Il est très bien ton outil, Vali.
+
+--- #3 · msg622048 · Mar 30 Déc 2008, 20:25 · lyon973 (Shaolanom)
+c'est vrai
+
+--- #4 · msg622051 · Mar 30 Déc 2008, 20:26 · valinor (Mu-Karaho)
+Merci à vous. Demain, je rajouterais une pincée d'Ajax pour accélérer encore plus le calcul et l'affichage.
+
+--- #5 · msg622812 · Ven 02 Jan 2009, 10:46 · tametame (Mokonaka)
+il est trés bien ton calculateur mais si c'est un joueur qui n'est pas niveau 10 mais 8 qu'est ce qu'on fait ???
+
+--- #6 · msg622818 · Ven 02 Jan 2009, 10:54 · valinor (Mu-Karaho)
+Un joueur de niveau 8 ne peut pas faire la quête. Elle est réservée aux joueurs de niveau 10 ou plus.
+
+C'est ce qu'il y a marqué dans l'intitulé de la quête donc voilà.
+
+--- #7 · msg622820 · Ven 02 Jan 2009, 10:57 · Orq64 (Disciple de Whakapapa)
+Donc, la réponse à ta question est : "tu te dépêches d'arriver niveau 10 !"
+
+--- #8 · msg622827 · Ven 02 Jan 2009, 11:13 · tametame (Mokonaka)
+oh ne t'inquiète pas pour sa, je suis au dessus de sa moi...
+je voulais juste savoir si je pouvais me refaire un perso pour la quéte
+
+--- #9 · msg622830 · Ven 02 Jan 2009, 11:16 · valinor (Mu-Karaho)
+De toute manière, un joueur de niveau 8 me parait sous-équipé pour se battre.
+
+--- #10 · msg622831 · Ven 02 Jan 2009, 11:18 · tametame (Mokonaka)
+j'ai un joueur niveau 5 qui a le bouclier en os et d'autre truc bien
+
+--- #11 · msg623428 · Sam 03 Jan 2009, 15:00 · Mac Gyver 9 (Shaolanom)
+oui mais niveau 5 n'a pas beaucoup de points (et même 0) en secret chasseur...alors les belles armes et uniforme, il risque de vite partir alors qu'avec la compétence etdes truc de base, on est déja suffisament fort pour la plupart des animaux rencontré sur l'ile...
+
+--- #12 · msg693202 · Sam 06 Jun 2009, 23:49 · femmededoudou (Shaolanana)
+Je ne comprends pas trop comment ça marche, ni qu'est-ce que cela calcul?
+Et à quoi cela sert-il?
+
+--- #13 · msg693208 · Sam 06 Jun 2009, 23:57 · valinor (Mu-Karaho)
+Il s'agit d'un outil pour calculer le nombre de ressources nécessaires pour finir la quête "Au Voleur".
+
+--- #14 · msg693230 · Dim 07 Jun 2009, 06:58 · femmededoudou (Shaolanana)
+Merci de ta réponse.
+
+Cela signifie que selon le niveau auquel tu fais cette quête, les ressources demandées sont plus ou moins nombreuses?
+
+--- #15 · msg693246 · Dim 07 Jun 2009, 10:35 · julien13 (Shaolanom)
+oui c'est ca.
+
+il est très bien ton outil valinor.
+
+--- #16 · msg693271 · Dim 07 Jun 2009, 11:14 · valinor (Mu-Karaho)
+[Citation de: femmededoudou le Dim 07 Jun 2009, 06:58]
+
+> Merci de ta réponse.
+
+> Cela signifie que selon le niveau auquel tu fais cette quête, les ressources demandées sont plus ou moins nombreuses?
+
+C'est exactement ça. Il faut donc éviter de faire la quête au niveau 100. Mais le niveau 10 est assez limite tout de même.
+
+--- #17 · msg696529 · Sam 13 Jun 2009, 23:07 · Mac Gyver 9 (Shaolanom)
+Ben pas forcement car les récompense sont aussi proportionel au niveau, donc haut niveau, grosse offrande et gros bénéfice...
+
+--- #18 · msg698310 · Mer 17 Jun 2009, 15:56 · julien13 (Shaolanom)
+l'etape 1 les pa on les gagne.
+
+--- #19 · msg698381 · Mer 17 Jun 2009, 17:55 · valinor (Mu-Karaho)
+Tu es bien sûr de ce que tu dis ? Quelqu'un pourrait confirmer ?
+
+--- #20 · msg698658 · Jeu 18 Jun 2009, 15:16 · Mac Gyver 9 (Shaolanom)
+[Citation de: valinor le Mer 17 Jun 2009, 17:55]
+
+> Tu es bien sûr de ce que tu dis ? Quelqu'un pourrait confirmer ?
+
+Tu parles de moi ou de julien13 ?
+
+--- #21 · msg698681 · Jeu 18 Jun 2009, 15:58 · valinor (Mu-Karaho)
+Je parlais de julien13.
+
+--- #22 · msg699009 · Ven 19 Jun 2009, 14:24 · julien13 (Shaolanom)
+a l'etape 1 les pa sont a gagner ou il faut lui donner pour la quete au voleur avec le truc de valinor.
+
+--- #23 · msg699529 · Dim 21 Jun 2009, 11:55 · valinor (Mu-Karaho)
+Ah, c'était une question ? La quête demande 100 PA à l'étape, c'est ce que cela signifie.
+
+--- #24 · msg926333 · Sam 12 Mar 2011, 20:43 · Mnl
+C'est toujours d'actualité ça ?
+
+Parce que quand je regarde la solution complète de la quête dans le journal des Zéros, et bein il n'y a pas l'air d'avoir besoin d'autant de ressource pour un niveau 42 .
+
+A moins que niveau étant marquer a coté de l'action dans le journal veut dire que cela dépends du niveau ? fin bref

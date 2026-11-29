@@ -1,0 +1,126 @@
+# [649km] - Les règles v1.1
+
+forum: 649km
+source: http://forum.650km.com/index.php?topic=12296.0
+messages: 2 (captures lues : 2)
+
+--- #0 · msg243282 · Mar 14 Aoû 2007, 11:22 · rapadonf (Major Geek)
+O pauvres occidentaux industrialisés entassés dans la carlingue de cet avion… Comment pouvaient-ils imaginer que celui-ci se crasherait inopinément dans un archipel situé à 649km du continent le plus proche.
+Sur la petite dizaine de survivants, dont vous faites partie, il faudra montrer que vous êtes le plus apte à survivre en milieu hostile. Sans jamais rien laisser transparaître votre ancienne profession, saurez-vous gagner la confiance du groupe et surpasser vos rivaux.
+________________________________________
+Gain de la partie
+Lorsqu’un joueur a remplis ses objectifs, et que la majorité de ses adversaires n'a pas deviné sa profession, il remporte la partie.
+________________________________________
+Profession et Objectifs
+En début de partie, le MJ affecte aléatoirement à chaque joueur une profession et ses objectifs associés.
+Chaque joueur, pour remporter la partie, devra remplir tous ses objectifs imposés par sa profession.
+La liste des professions représentées dans la partie est connue de tous dès le début de la partie. Cette liste est ici [http://forum.650km.com/index.php?topic=7757.0]
+Exemple de profession : Le pompier
+Objectifs : Obtenir 20PC et « S’occuper du feu » pendant au moins 3 jours
+________________________________________
+Statut
+Il existe 6 statuts différents qui sont déterminés en début de journée par un lancé de dé effectué par le MJ.
+A chaque statut correspond une Compétence au Travail (CT), qui plus elle est élevée, plus elle offre de possibilité sur les tâches à faire durant la journée
+* J’ai la patate, CT5 (divisable en CT4/CT1 ou CT3/CT2)
+* En forme, CT4
+* Fatigué, CT3
+* Usé, CT2
+* Exténué, CT1
+* Malade ne travaille pas (CT0)
+
+En début de partie, le MJ attribue une colonne dans le tableau des statuts à chaque joueur.
+Tableau des statuts :
+[image http://img257.imageshack.us/img257/5905/sanstitreku7.jpg]
+nb: pour le joueur 11 il faut regarder la colonne 1, pour le 12 c'est la 2,...
+________________________________________
+Tâches
+Chaque jour en fonction de leur statut, les joueurs reçoivent une CT. Plus elle est élevée plus les joueurs auront le choix parmi les tâches disponibles.
+Un joueur ayant une CT4 aura la possibilité de choisir parmi les tâches nécessitant une CT4, mais également toutes les actions nécessitant des CT inférieures. Ainsi un joueur ayant une CT2 aura le choix entre les tâches nécessitant une CT2, une CT1 ou une CT0.
+Seule la CT5 peut être divisée en CT4+CT1 et CT3+CT2 pour pouvoir effectuer 2 tâches.
+
+Chaque jour, chaque tâche ne peut être effectuée que par un seul joueur.
+Si deux joueurs ont choisi une même tâche, celui ayant posté le premier effectue cette tâche et le second ne fait rien de la journée (heure de vos posts faisant foi).
+Si un joueur ne peut choisir une tâche en rapport avec sa CT, il ne fait rien de la journée.
+Comme chaque tâche effectuée apporte un bénéfice à la communauté, les actions apportent des Points de Compétence (PC) aux joueurs. Les PC sont relatifs à l’apport des actions à la communauté.
+Les PC sont nécessaires pour remplir les objectifs des joueurs.
+
+Certaines tâches apportent également des Points d'Actions (PA). Avec un certain nombre de PA, il est possible d'effecteur des actions spéciales.
+
+Voici la liste des tâches disponibles:
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+-"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore :s (CT1) > Apporte 0 PC
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+-"3.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"4.0.0" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+-"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+-"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+Légende
+En rouge : Vous sortez du campement pour chercher de quoi manger
+En orange : Vous sortez du campement pour trouver un moyen de fuir cette île
+
+Lorsqu'un joueur se décide pour une tâche, il indique le numéro de la journée, il nomme le nom de la tâche qu'il a choisi ainsi que le numéro de la tâche choisie.
+
+[Citer]
+
+> Exemple :
+> jour n°x
+> Mes amis, aujourd'hui je m'en vais aller chasser l'ours. Réjouissez vous car vous pourrez vous remplir le ventre ce soir grâce à moi.
+> -"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+nb: Il est interdit de modifier vos posts, si votre action à déjà été postée par un autre joueur, vous devrez refaire un post et supprimer le contenu du mauvais. Toutes les actions contenues dans des posts modifiés ne seront pas prisent en compte donc soyez vigilents
+
+Voici la liste des actions disponibles via l'utilisation de PA :
+- 5 PA : Elimination du joueur choisi
+- 4 PA : Le "paf" assomme un autre survivant et l'empèche de jouer pour deux journées (complément d'information ICI [http://forum.650km.com/index.php?topic=12296.msg287939#msg287939])
+- 4 PA : Annule un échange de profession.
+- 3 PA : Echange de profession avec un joueur choisi.
+Le changement se fait via l'intervention du MJ, par MP. L'échange peut se faire a TOUT moment de la partie, tant qu'un joueur n'est pas déclaré vainqueur (c-a-d, mais durant le vote du chef).
+Exemple :
+Le joueur 1, pompier, veux changer de profession avec le joueur 3.
+Il envoie un MP au MJ, et le MJ donne échange les professions en envoyant respectivement un MP aux joueurs 1 et 3.
+Le joueur 1 et 3 apprennent leur nouvelle profession.
+Le joueur 3 ne connaît le nom du joueur qui a échangé avec lui.
+nb: Pour l'élimination d'un joueur, cela se passera en m'envoyant un Mp contenant le nom du joueur que vous voulez supprimer ainsi que la mise en scène de sa mort
+________________________________________
+Fin de Partie
+Lorsqu'un joueur a rempli ses objectifs, il annonce aux autres joueurs qu'il postule au poste de chef du village.
+Il poste un message récapitulant toutes les tâches (avec leur numéro) qu'il a pu faire au cours de la partie, afin de se faire juger par ses pairs.
+Chacun peut alors exprimer son opinion vis à vis de la profession du postulant.
+Si la majorité des autres joueurs devine la profession du postulant, il est éliminé, et la partie continue.
+Si la majorité des autres joueurs ne devine pas la profession du postulant, il est déclaré vainqueur de la partie.
+En cas d'égalité entre deux professions proposées, cela signifie que la majorité n'est pas atteinte et dans ce cas le postulant l'emporte.
+
+--- #1 · msg287939 · Dim 07 Oct 2007, 14:50 · rapadonf (Major Geek)
+Règles v1.2
+
+A partir de la partie 6, l'élimination d'un joueur n'est plus possible.
+
+Cette action est remplacée par un "paf" équivalent à un coup de massue qui empèche votre victime de poster son (ses) action pour la journée en cour et la suivante.
+Cependant si la victime à déjà posté pour cette journée, alors le "paf" ne sera actif que pour une seule jounée, donc la suivante. Vérifiez donc bien avant d'utiliser cette action qui demandera 4 PA que vous pouvez cumuler en effectuant les actions 1.1 et 4.0.1.
+
+Il sera impératif que la journée en cour figure dans le même post que votre paf
+
+[Citation de: EXEMPLE :]
+
+> [jour 9]
+> -"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+> -"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+> [PAF = rapadonf]
+
+N'oubliez pas non plus que toute journée ne comportant pas d'indication du type [jour x] ne sera pas valide.
+Tous posts ayant été modifié ne sera pas valide non plus. Si vous vous êtes trompé il vous faudra donc refaire un nouveau message sans oublier de prendre en compte les actions éventuellement effectuées par vos compagnons.
+Les messages invalides seront déplacés dans un autre topic.
+
+Merci de bien suivre ces règles et s'il vous plait ne floodez pas sur le topic de la partie, il esiste un topic flood spécialement dédier ICI [http://forum.650km.com/index.php?topic=7760.0]

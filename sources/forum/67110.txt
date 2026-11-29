@@ -1,0 +1,66 @@
+# [Bug-1] Déplacements et campement
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=67110.0
+messages: 7 (captures lues : 1)
+
+--- #0 · msg866638 · Mar 20 Jui 2010, 14:52 · supracid
+bonjour,
+
+voila mon souci ou devrai-je dire mes soucis...
+
+quand je me deplace sur la carte je suis toujours a mon campement quand je veux aller a mon campement je n'y suis pas donc inaccessible!!!
+quand je veux faire une action n'importe laquelle rien ne bouge sa fait comme si rien ne c'était passé!
+et j'en passe donc gros problème je peux plus jouer!
+
+merci de m'aider et j'ai déjà essayer les outils correcteur de compte et de campement sa me dit votre compte ne semble pas comporter d'erreur!!!
+
+voila merci de votre réponse car c'est très ennuyant.
+
+Pseudo IG : supracid
+
+Sur n'importe quelle case, à chaque action, la page de jeu apparait comme s'il était à son campement mais s'il effectue un déplacement, il se déplace bien de sa case réelle.
+
+--- #1 · msg866669 · Mar 20 Jui 2010, 16:31 · Krisx (Miss Shaolan)
+Bonjour Supracid,
+
+As-tu vidé le cache de ton navigateur ?
+Si tu ne sais pas comment procéder, regarde là [http://forum.650km.com/index.php?topic=46409.msg593095#msg593095].
+
+--- #2 · msg866698 · Mar 20 Jui 2010, 18:58 · Marsue (Modo)
+Bonjour,
+
+Si vider le cache ne change rien et que demain tu as toujours le même problème, indique nous ton pseudo dans le jeu.
+
+Par ailleurs sous quel navigateur internet es-tu ? Si tu en as la possibilité, essaie de te connecter à ton compte d'un autre navigateur voir d'un autre ordinateur pour voir si c'est pareil.
+
+--- #3 · msg867102 · Jeu 22 Jui 2010, 07:13 · Marsue (Modo)
+supracid ? Des nouvelles ?
+
+--- #4 · msg867795 · Dim 25 Jui 2010, 14:30 · alyrianna
+bonjour moi j'ai un peu le meme probleme lorsque je vais sur mon campement cela m'indique qu'il y a une erreur et j'ai le bouton pour retourner au jeu mais rien d'autre je n'est plus de campement sniff
+
+--- #5 · msg867796 · Dim 25 Jui 2010, 14:41 · supracid
+bonjour,
+
+desolé mais je n'est pas toujour le temp de me mettre sur le pc en ce moment.
+
+j'ai deja supprimé la memoire cache du navigateur et d'ailleur mon navigateur est reglé pour ne rien enregistré si bien que lors de la fermeture d'une page tout est effacé automatiquement.
+j'ai """ ie8 et mozilla firefox"""" et sur les deux j'ai le meme probleme par contre pas l'occasion de me connecter d'un autre pc..desolé
+
+merci pour vos reponse
+
+mon pseudo dans le jeu c'est: supracid
+
+--- #6 · msg867798 · Dim 25 Jui 2010, 14:54 · Psikopat (Shaolanom)
+[Citation de: alyrianna le Dim 25 Jui 2010, 14:30]
+
+> bonjour moi j'ai un peu le meme probleme lorsque je vais sur mon campement cela m'indique qu'il y a une erreur et j'ai le bouton pour retourner au jeu mais rien d'autre je n'est plus de campement sniff
+
+Bonjour alyrianna,
+
+Ton problème n'est pas semblable à celui décrit plus haut.
+
+Pour le corriger, passe par le correcteur de campement disponible sur ta page de profil [http://www.650km.com/jeu/profil.html] (2e correcteur). Ton problème devrait être résolu.
+
+Marsue a crée un sondage concernant les correcteurs de compte [http://forum.650km.com/index.php?topic=66722.0], pourrais-tu y passer ?

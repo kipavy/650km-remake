@@ -1,0 +1,454 @@
+# [Forum] Migrations de l'été
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=71652.0
+messages: 81 (captures lues : 5)
+
+--- #0 · msg946633 · Ven 08 Juil 2011, 08:06 · Marsue (Miss Mokona)
+[Citation de: Bing le Lun 04 Juil 2011, 19:21]
+Migration de l'été (04/07/2011)
+[image http://www.650km.com/images/border-inscription.jpg]
+
+Migration en cours
+Bonjour à tous,
+Nous profitons des vacances pour faire un peu de maintenance sur 650km et Druidik.
+Ainsi les jeux et les forums seront migré vers un nouveau serveur et les forums seront mis à jours.
+
+Les forums devraient être inaccessibles à partir de ce mardi et jusqu'à jeudi puis ce sera au tour des jeux qui seront coupés durant la migration avec un retour à la normale souhaité avant lundi prochain.
+
+Merci à vous tous, bonnes vacances et bon jeu!
+
+--- #1 · msg946673 · Ven 08 Juil 2011, 12:19 · Nad (Shaolanana)
+A-t-on le droit de vous faire part des choses que nous avons remarqué qui ne vont pas bien pour que se soit soumis et éventuellement corrigé ?
+
+Si oui, je me permets de vous informer de plusieurs points (qui ne gênent pas pour le fonctionnement du fofo).
+
+Heure pas correcte
+Le cadre quand on cite qui est absent et je trouve que c'est plus difficile à visualiser
+Le double trait avant la signature (très laid)
+
+--- #2 · msg946685 · Ven 08 Juil 2011, 13:26 · Bigbentem (Mister Renard)
+quand on envoi un MP la boite de recherche des destinataire n'a plus de style et le bouton envoi des MP n'a pas de libellé
+
+--- #3 · msg946692 · Ven 08 Juil 2011, 13:37 · john doe (Mister Shaolan 09)
+[Citation de: Nad le Ven 08 Juil 2011, 12:19]
+A-t-on le droit de vous faire part des choses que nous avons remarqué qui ne vont pas bien pour que se soit soumis et éventuellement corrigé ?
+
+Si oui, je me permets de vous informer de plusieurs points (qui ne gênent pas pour le fonctionnement du fofo).
+
+Heure pas correcte
+
+pour ça j'ai trouvé :
+
+dans "profil", puis "MODIFIER LE PROFIL", cliquez sur "affichage et disposition".
+il a un item "Décalage horaire:" qui est à 0/zéro par défaut, cliquez sur "(auto-détecter)"
+
+--- #4 · msg946697 · Ven 08 Juil 2011, 14:25 · Marsue (Miss Mokona)
+[Citation de: Nad le Ven 08 Juil 2011, 12:19]
+A-t-on le droit de vous faire part des choses que nous avons remarqué qui ne vont pas bien pour que se soit soumis et éventuellement corrigé ?
+J'ai ouvert ce sujet pour ça afin qu'ils jètent au moins un oeil, ça peut toujours aider.
+
+Et pis j'me sens moins seule, les 3 points que tu énonces faisant partie de la liste (comment ça longuuuee liste ?) que j'ai déjà commencé en privé !
+
+@JD : en effet j'ai changé l'heure aussi dans le profil mais je trouve quand même plus simple de régler les préférences de base en gmt+1 pour tout le monde.
+
+--- #5 · msg946704 · Ven 08 Juil 2011, 14:46 · Orq64 (Disciple de Whakapapa)
+D'accord avec les points "négatifs" relevés pas Nad.
+
+J'en ajoute un que je viens de constater : on ne peut pas citer un post tiré d'une discussion fermée.
+
+--- #6 · msg946705 · Ven 08 Juil 2011, 14:47 · Bigbentem (Mister Renard)
+Dans les trucs balots!!
+quand tu envoi un mp a quelqu'un bah il n'est pas automatiquement en destinataire...
+J'ai un doute tout à l'heure en t'envoyant mon MP Marsue mais là même chose avec un autre alors que j'ai cliqué sur le lien envoyer un MP depuis la fiche personne!!
+
+Autre phénomène étrange dans les MP, on a bien tout les lien des message mais quand on clic pour lire le message bah rien :
+
+--- #7 · msg946706 · Ven 08 Juil 2011, 14:52 · Marsue (Miss Mokona)
+Ouhla oui ça bug sévère dans l'envoi d'un MP, y'a même pas le titre des champs de saisie, manque le titre du bouton envoyer et en prime le texte est avant les données d'envoi ^^'
+
+D'ailleurs à ce sujet, je n'ai pas pu lire ton MP, ça bug aussi.
+
+--- #8 · msg946707 · Ven 08 Juil 2011, 14:53 · john doe (Mister Shaolan 09)
+[Citation de: Orq64 le Ven 08 Juil 2011, 14:46]
+D'accord avec les points "négatifs" relevés pas Nad.
+
+J'en ajoute un que je viens de constater : on ne peut pas citer un post tiré d'une discussion fermée.
+
+c'était déjà la cas avant
+
+--- #9 · msg946721 · Ven 08 Juil 2011, 15:49 · Orq64 (Disciple de Whakapapa)
+Ouais, bah, ça manque alors.
+
+--- #10 · msg946759 · Ven 08 Juil 2011, 20:27 · Nad (Shaolanana)
+Pour en revenir au MP :
+
+Plus de barre de smileys (et ça c'est horrible pour exprimer tant de choses )
+Pas de touche "envoi" et c'est un peu dommage car elle puet s'avérer pratique.
+Quand on prévisualise le MP, ça efface le nom du destinataire que l'on avait mis dans la bonne case"
+
+--- #11 · msg946777 · Ven 08 Juil 2011, 21:58 · caCtus (Modo à la retraite)
+Si besoin, j'ai une copie du "design" du fofo avant migration. (Seulement lorsqu'on lit un topic, mais c'est déjà ça, si y'a besoin de récupérer les styles des quotes par exemple, ou autre chose que j'aurais pas vu. ^^)
+
+Vive les sauvegardes JdA.
+
+--- #12 · msg946793 · Ven 08 Juil 2011, 23:04 · Syl (Sylfureuse et Héroïne de l'Archipel)
+La fonction "taille du texte" manque.
+Elle peut être utile cette fonction, non ?
+
+(j'ai essayé en mettant [size=gnagnapt] mais nop, ça marche pô )
+
+--- #13 · msg946797 · Ven 08 Juil 2011, 23:42 · caCtus (Modo à la retraite)
+Bah si ça peut nous éviter les textes en taille 2 ça me dérange pô!
+
+--- #14 · msg946848 · Sam 09 Juil 2011, 09:58 · Syl (Sylfureuse et Héroïne de l'Archipel)
+taille 2....rhôooo....tout de suite Non mais reconnais que pour certaines choses, c'est utile
+
+Et je viens de teste le [ u] (souligné), ça ne fonctionne pas non plus ! (Gras, italique et barré, oui)
+
+Sinon, petit souci d'affichage/décalage LA [http://www.hostingpics.net/viewer.php?id=700494Sanstitre.jpg] Ce n'est pas gênant, juste pô joli
+
+--- #15 · msg946872 · Sam 09 Juil 2011, 12:07 · Nad (Shaolanana)
+J'veux pas jouer les chieuses mais je suis plutôt d'accord avec Syl pour la taille du texte, ça peut avoir son importance selon ce que nous voulons présenter ou mettre en valeur.
+
+--- #16 · msg946877 · Sam 09 Juil 2011, 12:15 · Bing (Mister Archipel)
+Va pas falloir abuser alors, parce que si on remet l'option je ferais comme Marsue: bien mettre en évidence tout texte dont la taille sera inférieure à 7pt!
+
+--- #17 · msg946879 · Sam 09 Juil 2011, 12:17 · Nad (Shaolanana)
+[image http://i43.servimg.com/u/f43/13/83/37/17/ange110.jpg] Promis
+
+--- #18 · msg946889 · Sam 09 Juil 2011, 13:04 · Syl (Sylfureuse et Héroïne de l'Archipel)
+Pareil que Nad : promis
+
+Et si certains venaient à oublier et mettent en tout pitit, vous pourrez toujours mettre en tout gros et en surbrillance
+
+--- #19 · msg946898 · Sam 09 Juil 2011, 13:30 · Orq64 (Disciple de Whakapapa)
+C'est vrai que la matérialisation des citations est catastrophique maintenant. Qui a eu la somptueuse idée de ce changement ?
+Je me demande comment personne n'a pu voir cette "horreur" avant. Il n'y a pas eu de tests ?
+
+--- #20 · msg946901 · Sam 09 Juil 2011, 13:38 · caCtus (Modo à la retraite)
+[Citation de: Orq64 le Sam 09 Juil 2011, 13:30]
+Qui a eu la somptueuse idée de ce changement ?
+M'étonnerait qu'à la base quelqu'un ait dit "tiens, et si on mettait plus rien pour différencier une quote du texte?"...
+
+--- #21 · msg946904 · Sam 09 Juil 2011, 13:48 · Bing (Mister Archipel)
+Orq tu as certainement du oublier les précédents petits "crash" et autres absences du forum. Sans compter le ménage qu'on a du faire dans les messages par manque de place. Donc cette "somptueuse idée" c'est justement pour éviter tout ça à l'avenir
+
+Alors effectivement y'a des petits changements, et non on a pas trop eu le temps de tester tout ça, justement pour pas priver trop longtemps les forumeurs de leur forum. Par contre on a justement quelqu'un qui va regarder tout ce qui va pas et essayer de tout remettre en ordre, c'est juste une question de quelques jours
+
+En quelques sortes c'est vous qui testez le nouveau forum et nous aidez à trouver ce qui ne marche pas ou ce qui est moche
+
+--- #22 · msg946905 · Sam 09 Juil 2011, 13:56 · Orq64 (Disciple de Whakapapa)
+Okay, okay. Désolé pour le petit coup de gueule.
+J'ai des petits soucis de connexion en ce moment. Ça n'excuse pas, mais ça peut expliquer mon agacement.
+Je suis aussi bien convaincu que vous que ça ne va pas rester en l'état bien longtemps.
+
+Edit : Un petit truc qui a changé aussi. Le lien pour marquer les messages comme lus est passé de droite à gauche en haut de la page. Pas hyper gênant, juste qu'il faut s'y habituer, quand on a pris l'habitude d'aller cliquer quelque part presque instinctivement.
+
+--- #50 · msg947416 · Mer 13 Juil 2011, 12:19 · Syl (Sylfureuse et Héroïne de l'Archipel)
+Pour le calendrier --> http://hpics.li/a84afd7 chez moi, c'est comme ça
+
+--- #51 · msg947419 · Mer 13 Juil 2011, 12:20 · sud (Miss Shaolan)
+Wala c'est ce que je disais mici Syl pour la nimage.
+
+--- #52 · msg947421 · Mer 13 Juil 2011, 12:27 · caCtus (Modo à la retraite)
+T'es sous quel navigateur Marsue? 'aske ici c'est tous comme l'image de Syl.
+
+Enfin c'est loin d'être le plus important le calendrier mais je m'en servais souvent, tôpis j'irais en utiliser un autre.
+
+--- #53 · msg947422 · Mer 13 Juil 2011, 12:35 · Syl (Sylfureuse et Héroïne de l'Archipel)
+[Citation de: Marsue le Ven 08 Juil 2011, 09:06]
+
+♦ Affichage :
+* Dans "réponses à vos messages" remettre l'auteur, le nombre de messages et le nombre de vues en colonnes
+
+C'est vrai que ma définition de "trop space et pô joli du tout" n'est pas la mieux adapté
+Par contre, je ne sais pas si c'est une histoire de vues en colonnes mais j'ai remarqué que sous le sujet (ex : 100% pur flood...) Démarré par Bing dans Le feu de camp « 1 2 ... 22 23 » et dans la colonne "Dernier message" - Aujourd'hui à.... par XXX- a changé soit de police soit de taille de police par rapport à l'ancien forum. C'est peut-être ça qui le rend si moche et pas si lisible qu'avant
+
+--- #54 · msg947443 · Mer 13 Juil 2011, 15:18 · sud (Miss Shaolan)
+Ajout du problème de l'adresse mail qui était cachée et qui ne l'est plus depuis la migration.
+
+--- #55 · msg947445 · Mer 13 Juil 2011, 15:31 · Marsue (Miss Mokona)
+[Citation de: caCtus le Mer 13 Juil 2011, 12:27]
+T'es sous quel navigateur Marsue? 'aske ici c'est tous comme l'image de Syl.
+
+Ben tu sais moi c'est le navigateur alakon que personne ne connait : Maxthon, il fonctionne sur la base d'IE mais fait des trucs à sa sauce je pense...
+
+@Syl : voilà comment c'était [http://img4.imageshack.us/img4/5597/screenzmn.jpg] juste avant la dernière mise à jour, je ne sais pas si c'est une histoire de police/taille ou de colonnes...
+
+@sud : tu parles de l'email du profil ? Aske si tu vois le tien c'est normal !
+
+--- #56 · msg947446 · Mer 13 Juil 2011, 15:34 · Parangon (Shaolanana)
+[Citation de: Marsue le Mer 13 Juil 2011, 15:31]
+
+@sud : tu parles de l'email du profil ? Aske si tu vois le tien c'est normal ! [/color]
+
+______________________________________________________________________
+
+Marsue, j'ai créé un toupic dans les bugs ! Me suis encore trompée de lieu. désolée
+
+on voit toutes les adresses mails, je vois le tien aussi, suffit de cliquer sur l'enveloppe, sous l'avatar.
+
+--- #57 · msg947448 · Mer 13 Juil 2011, 15:34 · sud (Miss Shaolan)
+Nan Marsue tout le monde peut la voir cf topic bug de Parangon à ce sujet.
+
+--- #58 · msg947449 · Mer 13 Juil 2011, 15:38 · Marsue (Miss Mokona)
+Oh nonnnnnnnnn !!!! C'est pas vrai !!!
+
+--- #59 · msg947450 · Mer 13 Juil 2011, 15:39 · Parangon (Shaolanana)
+Ben si !
+
+Edit : faut faire quelque chose, hein, et vite siouplait !
+
+--- #60 · msg947452 · Mer 13 Juil 2011, 15:45 · Marsue (Miss Mokona)
+Oui j'ai prévenu le dev par MP tout de suite, j'espère qu'il pourra nous enlever ça rapidos...
+
+--- #61 · msg947454 · Mer 13 Juil 2011, 15:46 · Parangon (Shaolanana)
+Marci
+
+--- #62 · msg947460 · Mer 13 Juil 2011, 16:31 · Syl (Sylfureuse et Héroïne de l'Archipel)
+@ Marsue
+
+Tu l'avais peut-être déjà fait mais je me suis amusée à mettre les 2 présentations ensemble.....
+La différence est flagrante quant à la police et/ou taille police ! Il manque une colonne et la couleur verte du fond et je crois bien que c'est cela qui le rend si peu lisible en fait
+
+http://hpics.li/42b7882
+
+--- #63 · msg947462 · Mer 13 Juil 2011, 16:42 · Marsue (Miss Mokona)
+Oui j'avais comparé mais vite fait, moi je ne pense pas que ce soit la police qui me dérange mais plutôt comme je le disais le fait que l'auteur du sujet au lieu d'être dans une colonne séparée soit dans la 1ère colonne avec "démarré par" et le fait que nombre de réponses et nombre de vues soit dans une même colonne alors qu'avant c'était 2 colonnes et juste les nombres je crois que c'est tout ça qui alourdit… Enfin bref ça me plait pas trop non plus en tout cas
+
+Les quote !!!
+
+--- #64 · msg947479 · Mer 13 Juil 2011, 17:32 · sud (Miss Shaolan)
+Ah ben voilatipa que l'affichage est tout... bizarre ya tout qui est décalé et qui dépasse sur les côtés.
+Ah ben c'est reviendu normal.... sauf que il y a de nouveau 2 barres avant la signature.
+
+--- #65 · msg947507 · Mer 13 Juil 2011, 18:58 · caCtus (Modo à la retraite)
+On n'a plus l'alerte quand on a un nouveau MP, même si l'option "Afficher une pop-up lorsqu'on a un nouveau message" est cochée (depuis la migration hein, ça date pas des derniers changements).
+
+--- #66 · msg947511 · Mer 13 Juil 2011, 19:00 · sud (Miss Shaolan)
+Merci Yudo d'avoir arrangé le soucis des adresses mail !
+
+--- #67 · msg947512 · Mer 13 Juil 2011, 19:02 · Nad (Shaolanana)
+[Citation de: Parangon le Mer 13 Juil 2011, 15:34]
+
+[Citation de: Marsue le Mer 13 Juil 2011, 15:31]
+
+@sud : tu parles de l'email du profil ? Aske si tu vois le tien c'est normal ! [/color]
+
+______________________________________________________________________
+
+Marsue, j'ai créé un toupic dans les bugs ! Me suis encore trompée de lieu. désolée
+
+on voit toutes les adresses mails, je vois le tien aussi, suffit de cliquer sur l'enveloppe, sous l'avatar.
+
+On voit toujours les adresses mail en allant dans "membres" en cliquant sur l'enveloppe tu as une fenêtre de message qui s'ouvre en affichant l'adresse mail de la personne !!!!!
+
+--- #68 · msg947515 · Mer 13 Juil 2011, 19:03 · Orq64 (Disciple de Whakapapa)
+Voui, mais y a plus l'enveloppe maintenant !
+
+J'ai rien dit, tu parlais de l'onglet Membres.
+
+--- #69 · msg947537 · Mer 13 Juil 2011, 20:47 · Nad (Shaolanana)
+Pour en revenir aux MP
+
+Lorsque l'on veut regarder les messages envoyés on clique sur "messages" et une tite fenêtre bleue s'ouvre en-dessous.
+Seulement, quand on veut descendre sur "messages envoyés" avec la souris, cette tite fenêtre disparaît et l'action est impossible.
+
+Ça peut être gênant pour consulter nos archives de messages pour une raison ou une autre.
+
+--- #70 · msg947538 · Mer 13 Juil 2011, 21:03 · Bing (Mister Archipel)
+Il ne faut pas cliquer directement sur "messages" mais juste passer la souris dessus, là tu cliques sur l'und es trois choix qui apparait
+
+--- #71 · msg947539 · Mer 13 Juil 2011, 21:08 · Nad (Shaolanana)
+Ouais mais dès que je glisse ma souris (sans avoir cliqué sur messages comme tu me l'as indiqué) la fenêtre disparaît quand même sans que je puisse rien faire. Et idem pour les deux autres options à côté.
+
+--- #72 · msg947546 · Mer 13 Juil 2011, 21:27 · Bing (Mister Archipel)
+Faut glisser le curseur jusqu'à l'endroit voulu en descendant directement, si tu passes à côté ça disparait forcément ^^
+
+--- #73 · msg947550 · Mer 13 Juil 2011, 21:39 · Nad (Shaolanana)
+J'te promets que je fais tout bien et que ça marche pas.
+
+--- #74 · msg947552 · Mer 13 Juil 2011, 21:48 · caCtus (Modo à la retraite)
+Prouve-le! ¬¬
+
+--- #75 · msg947553 · Mer 13 Juil 2011, 21:50 · Nad (Shaolanana)
+Tu veux que je te le prouve comment ?
+
+Ben ça y est, ça marche enfin.....merci Yudao Merci Maître
+
+--- #76 · msg947556 · Mer 13 Juil 2011, 22:10 · Bing (Mister Archipel)
+C'est Yudo, pas Yuda.
+Dans quelques jours tout le monde va l'appeler Maître Yoda si ça continue comme ça
+
+--- #77 · msg947577 · Jeu 14 Juil 2011, 06:19 · john doe (Mister Shaolan 09)
+[Citation de: caCtus le Mer 13 Juil 2011, 21:48]
+Prouve-le! ¬¬
+
+--- #78 · msg947601 · Jeu 14 Juil 2011, 08:31 · Nad (Shaolanana)
+Un truc qui n'est pas franchement important mais que je tiens à signaler quand même.....
+
+Dans forum au bas de la page "membres en ligne".
+Avant la migration, les gens qui comme moi avaient pris la peine de "rajouter une personne dans la liste d'amis" et dont le nom apparaissait en gras ne voient plus aucune différence avec les amis et membres pas amis. Tous les noms sont écrits de la même couleur (sauf modo et admin bien sûr).
+
+On ne sait plus (à moins de connaître le nom de nos amis par coeur) qui de nos amis est en ligne si on veut effectuer un troc ou lui envoyer un MP en attente d'une réponse quasi immédiate.
+
+Ca vaut peut-être le coup d'être rajouté dans la liste de Marsue ci-dessus.
+
+--- #79 · msg947620 · Jeu 14 Juil 2011, 11:03 · Parangon (Shaolanana)
+Je ne reçois plus de notification de message dans ma boite mail ! C'est normal ou j'ai oublié de cocher quelque chose ?
+
+Ah ! y'a toujours les tites enveloppes dans la liste des membres pas cool !
+
+--- #80 · msg947649 · Jeu 14 Juil 2011, 15:57 · Bing (Mister Archipel)
+[Citation de: Nad le Jeu 14 Juil 2011, 08:31]
+Dans forum au bas de la page "membres en ligne".
+Avant la migration, les gens qui comme moi avaient pris la peine de "rajouter une personne dans la liste d'amis" et dont le nom apparaissait en gras ne voient plus aucune différence avec les amis et membres pas amis. Tous les noms sont écrits de la même couleur (sauf modo et admin bien sûr).
+
+J'ai plein d'amis qui apparaissent en gras en bas du forum. Pour certains il faut les rajouter dans la liste d'amis en allant sur leur profil, parce que certains ont été enlevés avec la migration c'est tout
+
+--- #81 · msg947651 · Jeu 14 Juil 2011, 16:03 · caCtus (Modo à la retraite)
+[Citation de: Parangon le Jeu 14 Juil 2011, 11:03]
+Ah ! y'a toujours les tites enveloppes dans la liste des membres pas cool !
+Change ton adresse e-mail en attendant. ^^
+
+--- #82 · msg949154 · Sam 23 Juil 2011, 19:35 · Syl (Sylfureuse et Héroïne de l'Archipel)
+Y'a ce petit truc qui cloche :
+
+Bienvenue, %1$s. Merci de vous connecter ou de vous inscrire. que l'on a juste avant de se connecter.
+Cela n'empêche en rien la connexion au forum mais bon, c'est pô heureux
+
+--- #83 · msg949644 · Mar 26 Juil 2011, 07:44 · Mimie (Shaolanana)
+tout pareil pour moi
+
+--- #84 · msg949835 · Mer 27 Juil 2011, 07:53 · Marsue (Miss Mokona)
+Les messages concernant la migration du jeu ont été déplacés dans la bonne discussion à savoir celle-ci :
+
+http://forum.650km.com/index.php?topic=71693.0
+
+Merci pour votre compréhension.
+
+--- #85 · msg949850 · Mer 27 Juil 2011, 09:49 · Syl (Sylfureuse et Héroïne de l'Archipel)
+Les MP re-arrivent dans notre boite mail perso donc ce petit souci est réglé (Merci aux "réparateurs" !)
+
+Par contre, ils sont toujours coupés sur le côté droit Suffit de faire "citer" pour les lire entièrement mais pô bien pratique
+
+--- #86 · msg949854 · Mer 27 Juil 2011, 09:54 · john doe (Mister Shaolan 09)
+c'était déjà le cas depuis le retour du forum ...
+
+--- #87 · msg949865 · Mer 27 Juil 2011, 10:09 · Syl (Sylfureuse et Héroïne de l'Archipel)
+Quoi qui était déjà le cas ? qu'ils soient coupés ? ben oui, je sais , c'est bien pour ça que j'ai mis "toujours"
+
+--- #88 · msg949868 · Mer 27 Juil 2011, 10:18 · john doe (Mister Shaolan 09)
+ça et que les mp arrivent
+
+--- #89 · msg949874 · Mer 27 Juil 2011, 10:40 · Syl (Sylfureuse et Héroïne de l'Archipel)
+Désolée mais pour moi, ça ne fonctionnait pas correctement
+
+--- #90 · msg949883 · Mer 27 Juil 2011, 12:10 · Marsue (Miss Mokona)
+[Citation de: Syl le Mer 27 Juil 2011, 09:49]
+Les MP re-arrivent dans notre boite mail perso donc ce petit souci est réglé (Merci aux "réparateurs" !)
+Super ! Mine de rien ça me manquait cette fonction !
+
+Du coup vais plus être obligée (comme toi) de faire citer/répondre pour lire le message ^^'
+
+[Citation de: john doe le Mer 27 Juil 2011, 10:18]
+et que les mp arrivent
+
+Elle parle du fait qu'on peut être notifié par email des MP et jusque là les emails ben on les recevait plus.
+
+--- #91 · msg949889 · Mer 27 Juil 2011, 14:18 · john doe (Mister Shaolan 09)
+ah
+
+--- #92 · msg949895 · Mer 27 Juil 2011, 15:02 · Orq64 (Disciple de Whakapapa)
+[Citation de: Marsue le Mer 27 Juil 2011, 12:10]
+Du coup vais plus être obligée (comme toi) de faire citer/répondre pour lire le message ^^'
+Tu fais comment pour lire les messages ? Tu les as en entier direct ?
+
+--- #93 · msg949908 · Mer 27 Juil 2011, 15:38 · Marsue (Miss Mokona)
+Pas compris ta question, mais quand tu choisis la notification par email tu reçois le message du MP dans l'email. Et sur le forum quand tu fais "répondre", le message apparait (bien cadré) en dessous du champ de saisie de réponse.
+
+--- #94 · msg949923 · Mer 27 Juil 2011, 16:25 · Orq64 (Disciple de Whakapapa)
+Moi, j'ai compris ta réponse en tout cas. C'est très clair.
+J'étais resté pour ma part sur la seule messagerie privée, d'où ma question.
+Merci.
+
+--- #95 · msg950931 · Jeu 04 Août 2011, 08:47 · Nad (Shaolanana)
+Je n'ai toujours pas accès au forum en passant par le lien du jeu....(dans le bandeau du haut). Je tombe systématiquement sur Druidick.
+Est-ce normal ?
+
+--- #96 · msg950937 · Jeu 04 Août 2011, 09:22 · john doe (Mister Shaolan 09)
+non, moi c'est ok
+as-tu vidé ton cache ?
+
+--- #97 · msg950954 · Jeu 04 Août 2011, 13:14 · Nad (Shaolanana)
+Après "vidange" des caches et cookies, tout est ok.
+
+Merci JD
+
+--- #98 · msg950998 · Jeu 04 Août 2011, 19:43 · Psikopat (Shaolanom)
+Dans le profil du forum, à propos des pop-ups lors de nouveaux MP :
+
+[Citer]
+Afficher une fenêtre pop-up lorsque je reçois de nouveaux messages Ça fonctionne pour vous ?
+
+--- #99 · msg951025 · Jeu 04 Août 2011, 23:20 · john doe (Mister Shaolan 09)
+non
+
+--- #100 · msg951508 · Mar 09 Août 2011, 10:45 · Bigbentem (Mister Renard)
+dans les MP, je ne vois pas l'intégralité des message j'ai fouiné un peu et une modif qui fonction est
+
+.post, .personalmessage {
+color: #525252;
+line-height: 1.3em;
+overflow: auto;
+padding: 10px;
+text-align: justify;
+}
+style.css?fin11 (ligne 320)
+
+--- #101 · msg951736 · Jeu 11 Août 2011, 22:36 · caCtus (Modo à la retraite)
+Pas sur .post, ça va casser les topics.
+
+--- #102 · msg952358 · Mer 17 Août 2011, 12:35 · Bigbentem (Mister Renard)
+Arf!!!
+
+Mais dans ce cas c'est dans les MP qu'il faut changer la classe d'encapsulation du DIV des messages parce qu'elle n'a que le post comme class
+
+Sinon y'a le postarea qu'on peut modifier... :
+
+.postarea {
+margin-left: 8em;
+}
+
+--- #103 · msg954302 · Lun 05 Sep 2011, 19:21 · Nad (Shaolanana)
+Bonjour,
+
+Est-il prévu que les gens de 650 corrigent ce petit désagrément dans les MP ou cela va-t-il rester ainsi ?
+
+P.S. : Tout le monde ne sait pas bidouiller avec un ordi et perso je comprends rien à l'explication de BBT au-dessus.
+
+--- #104 · msg954305 · Lun 05 Sep 2011, 19:26 · Bing (Mister Archipel)
+Je relance très régulièrement Angel à ce propos, malheureusement pour le moment il y a un manque d'effectifs.
+
+Et il n'y a rien qu'un simple forumeur, ou même un modo, ne puisse faire sans avoir accès à la base de données du forum. Donc rassures-toi tout le monde est dans le même bateau. Nous même nous avons des outils de modération dont nous n'avons plus accès. Il va falloir prendre patience
+
+--- #105 · msg954307 · Lun 05 Sep 2011, 19:35 · Nad (Shaolanana)
+Ok mais c'était juste que je venais aux nouvelles.
+
+--- #106 · msg955604 · Lun 12 Sep 2011, 23:31 · Bing (Mister Archipel)
+Quelques soucis techniques du forum on été réglés dans la soirée:
+
+[Citer]
+- Ajout du mot page sur la page de choix d'un post
+- MP tronqué dans la page de messagerie principale
+- Suppression des caractères bugués sur le message de bienvenue des invités
+- Un fil d'ariane en haut de page lors de l'écriture d'un post
+- La fonction "recherche" sur le forum est, sauf erreur, de nouveau disponible
+N'hésitez pas reporter ici même tout autre souci qui subsisterait
+
+--- #107 · msg955605 · Lun 12 Sep 2011, 23:55 · john doe (Mister Shaolan 09)
+[Citer]
+- Un fil d'ariane en haut de page lors de l'écriture d'un post kézako ?
+
+et je confirme la recherche fonctionne

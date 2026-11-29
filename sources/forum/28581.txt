@@ -1,0 +1,489 @@
+# [débat] Les outils ne servent à rien !
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=28581.0
+messages: 60 (captures lues : 5)
+
+--- #0 · msg410176 · Mar 04 Mar 2008, 10:09 · kibus
+Bonjour à tous.
+Franchement, les outils dans les artéfacts pour collecter des matières premières ne servent à rien vu que les quantités sont les mêmes que quand on n'en utilise pas.
+Cher(e)s naufragé(e)s, le mieux c'est de les collectionner et de les ranger dans une belle vitrine.
+Peut être que les concepteurs du jeu devraient se pencher serieusement sur ce problème et changer de calculette car les pourcentages donnés pour chaques objets ne correspondent pas du tout avec le chiffre obtenu.
+
+--- #1 · msg410194 · Mar 04 Mar 2008, 10:33 · zazaboum (Inahoderi - 1 averto pour vulgarité/aggressivité)
+N'importe quoi ! Tout dépend de tes points que tu as réparti. Il y a des outils plus ou moins efficaces mais nuls non !
+
+--- #2 · msg410211 · Mar 04 Mar 2008, 11:02 · Crusader (Grand Ancêtre Mu-Karaho)
+Franchement, prend par exemple une hache de bucheron ... et va couper du bois, tu verras la différence ...
+
+En plus, si par exemple, un objet te donne 30% de bonus :
+cas "Padbol" : 1* 30% = 1,3 arrondi à 1
+cas "chance de base" : 10* 30% = 13,3 arrondi à 13
+cas "où j'ai réfléchi pour mes points d'aptitudes, que j'ai les bons outils, et que je ne critique pas juste pour le plaisir" : peux monter jusque 25, voire 30 ... et parfois plus !!!
+
+--- #3 · msg410213 · Mar 04 Mar 2008, 11:03 · zazaboum (Inahoderi - 1 averto pour vulgarité/aggressivité)
+C'est là qu'on remarque la sagesse de l'Ancien !
+
+--- #4 · msg411492 · Jeu 06 Mar 2008, 10:48 · Spiffou (Shaolanom)
+[Citation de: Crusader]
+
+> En plus, si par exemple, un objet te donne 30% de bonus :
+> cas "Padbol" : 1* 30% = 1,3 arrondi à 1
+> cas "chance de base" : 10* 30% = 13,3 arrondi à 13
+
+tu es sur de toi Crusader?
+
+il me semblait plutôt que les artefact modifiaient le maximum atteignable:
+en temps normal: ramassage compris entre ]0-10]
+avec un objet +30%: ramassage compris entre ]0-13]
+
+PhilouZ pourrait-il confirmer?
+
+--- #5 · msg411509 · Jeu 06 Mar 2008, 11:30 · PhilouZ (Agent d'Omegames fatigué)
+Comme j'aime voir des gens s'inscrire sur le forum et laisser comme entrée en matière en guise de premier post des phrases sans fondements.
+
+Et nous dire qu'on sait pas faire notre boulot, c'est très gentil de ta part. Mais c'est tout simplement que tu ne connais pas les formule de calcul pour la récupération de ressource tout simplement.
+
+Exemple.
+
+Tu veux du bois et clique sur ramasser sans artefacts. Tu aura donc entre 1 et 10 bois et ce de façon totalement aléatoire. (je ne compte pas ici les aptitudes qui améliorent les récupération).
+
+Equipe toi d'un artefact à +10 et un autre à +30 pour ce même bois.
+Tu auras donc entre 1 et 10 aléatoirement + ton bonus, donc :
+
+1 + (30% de 1) = 1,3 donc 1.
+
+10 + (30% de 10) = 13,3 donc 13.
+
+Tu vois un peu mieux la formule de calcul ?
+
+--- #6 · msg413087 · Sam 08 Mar 2008, 10:35 · curedent
+Beaucoup plus simple:
+
+la semaine dernière j'avais besoin de tôle
+jai 0 en energie, je prends 3 sachets de thé, je me retrouve donc avec 90% en energie
+en utilisant ttes cette energie et sans outils je me retrouvait avec une moyenne + 100 en tôle (ca allait de 90 a 105)
+
+puis j'ai tésté c't'histoire d'outils:
+en utilisant ttes mon energie (90% des 3 sachets de thé) avec +30% ciseau à tôle je me retrouvais avec avec 120-125 morceaux de tôle
+
+voili voulou
+bon c'est clair que ca fait pas excatement 30% mais jai pas du avoir beaucoup de bol
+
+--- #7 · msg413239 · Sam 08 Mar 2008, 13:25 · R C (Inahoori)
+[Citation de: kibus le Mar 04 Mar 2008, 10:09]
+
+> Bonjour à tous.
+> Franchement, les outils dans les artéfacts pour collecter des matières premières ne servent à rien vu que les quantités sont les mêmes que quand on n'en utilise pas.
+
+Le probleme est peut etre ailleurs...
+
+Les artefacts / Outils sont la pour d'aider a ramasser plus sans pour autant tripler ton nombre de rammassage.
+
+Un petit test : tu disposes d'un rateau que tu as trouver dans une caissse "Jardinage" echouer sur la plage. parmi ces 4 choix, comment procedes tu ?
+
+- tu le tiens par le peigne et tu pique le sol.
+- tu le tiens pas le manche et tu grattes le sol.
+- tu tapes sur le tronc
+- tu le lances dans les branches
+
+Les livres ne servent pas uniquement a creer ces outils, ils decrivent aussi comment les utiliser.
+
+PS : de toute facon, on ne peux pas construire de vitrine
+
+--- #8 · msg414668 · Lun 10 Mar 2008, 11:47 · mrbacardi
+Les outils n'ont pas toujours l'efficacité qu'on voudrait. Ca aussi dépend de la ressources et de l'endroit où l'on se trouve.
+
+Je suppose que le calcul des ressources ramassées et un chiffre aléatoire entre 1 et 10 auquel on rajoute le bonus de l'artefacts.
+
+Un artefact +100%; ne veut pas dire qu'on aura 20 ressources garanties. On peut très bien n'en avoir que 2.
+
+--- #9 · msg414684 · Lun 10 Mar 2008, 12:04 · reiyel
+Bein écoute moi je vois très bien la différence quand j'ai utilisé un artefact.
+
+--- #10 · msg414697 · Lun 10 Mar 2008, 12:19 · Orq64 (Inahoori)
+[Citation de: PhilouZ le Jeu 06 Mar 2008, 11:30]
+
+> Equipe toi d'un artefact à +10 et un autre à +30 pour ce même bois.
+> Tu auras donc entre 1 et 10 aléatoirement + ton bonus, donc :
+
+> 1 + (30% 40% de 1) = 1,3 1,4 donc 1.
+
+> 10 + (30% 40% de 10) = 13,3 14.
+
+> Tu vois un peu mieux la formule de calcul ?
+
+En fait, Spiffou avait bien répondu en disant que les artefacts modifient seulement le maximum atteignable.
+Ainsi, pour le tissu par exemple, on peut même ramasser 0, y compris avec un artefact qui donnerait 100% en plus.
+Eh oui : 0 + un bonus de 0 x 100% = 0
+
+--- #11 · msg414722 · Lun 10 Mar 2008, 12:55 · antek (Mu-Karaho)
+je confirme.... il m'est arrivé récemment de ramasser du tissu avec un artefact qui donne +80% à la récolte de tissu... et de voir 3 fois d'affilés "0 tissu ramassé"
+Comment dire.... ça enerve "un peu" quand ça arrive :\
+
+--- #12 · msg414903 · Lun 10 Mar 2008, 15:36 · PhilouZ (Agent d'Omegames fatigué)
+Ah ben oui, c'est le jeu ma pauvre Lucette.
+
+Mais pensez bien au l'histoire du jeu, je vous rappelle que nous sommes tous des survivants sur une île déserte et qu'on se débrouille avec ce que l'on a.
+
+En gros faire un 0 en tissu signifierais que l'on a complètement déchiré la largeur de tissu dont on avais besoin et que les lambeaux ne sont plus utilisables. Enfin quelque chose dans le genre.
+
+On peut facilement imaginer qu'étant des gens sous alimentés et super adroits de nos mains, il est fort possible que 50% des actions que nous réalisons ne soient pas efficace.
+
+N'êtes vous pas d'accord ? C'est pourtant logique et cohérent.
+
+--- #13 · msg414914 · Lun 10 Mar 2008, 15:42 · harry (Inahoori)
+Tout a fait
+
+Déja sur cette île nous trouvons des artefacts qui facilite grandement les choses alors on va pas trop se plaindre
+
+--- #14 · msg414918 · Lun 10 Mar 2008, 15:43 · Gzu27 (Inahoori)
+Ben on peut aussi se dire qu'on se nourris plus ou moins correctement (5 fruits et 5 légumes par jour kidiz) et avec tout le temps qu'on a déjà passé sur l'île on devient un peu plus adroit... disons apte à la survie
+
+Le besoin crée la fonction
+
+Edit : hou la vilaine faute.
+
+--- #15 · msg414919 · Lun 10 Mar 2008, 15:43 · rapadonf (Major Geek)
+moi ça me va, il y a longtemps que je sais que les outils ne marchent pas.
+Par contre ils fonctionnent comme dans leur description et c'est vérifiable sur quelques séries d'actions
+
+--- #16 · msg419979 · Sam 15 Mar 2008, 23:12 · kibus
+Petite note pour PhilouZ.
+Tout d'abord mon petit, je n'ai jamais dit que tes collègues ne savent pas faire leur boulot( ne les met pas dans le même bain que toi merci).
+Ensuite je te le redis une deuxième fois car comme le dit ton descriptif sous ton pseudo tu es un agent d'onegames fatigué, pourquoi je ramasse moins de feuilles (en exemple) quand j'utilise l'outil??? je suis au niveau 20 en bucheronnage !
+L'arrogance de ta réponse vaut bien cette petite réponse et j'espère de tout coeur que je n'ai pas titillé ton EGO et si c'est le cas, j'accepte volontier un averto.
+bisous
+
+--- #17 · msg419985 · Sam 15 Mar 2008, 23:23 · caCtus (Miss Shaolan)
+Tu as fait tes calculs sur combien de ramassages? Et tu ramasses des feuilles, ou bien tu les coupes? (Car ta compétence est inutile dans le premier cas...)
+
+De plus, il n'est nulle part indiqué que ton outil donne un bonus de ramassage (et si c'est le cas, ben faudra me montrer où c'est écrit svp ^^). Ce n'est pas l'artefact, c'est l'aptitude. Effectivement j'ai cru comprendre qu'elle commence à être utile qu'à partir d'un certain niveau.
+
+Mais concernant les artefacts : fais donc une longue série de ramassages sans artefacts, puis retente l'expérience avec artefact. La différence se fera sentir.
+
+(Quant au boulot de PhilouZ, je trouve les graphismes de 650 toujours aussi attrayants et sympatoches.)
+
+--- #18 · msg419991 · Sam 15 Mar 2008, 23:34 · Lline (Bibliothécaire)
+Personnellement quand j'utilise l'action bûcheronnage, il n'y a pas photo, c'est nettement plus efficace... Donc dire que ça ne change rien me semble légèrement excessif
+Peut-être n'as-tu pas fait suffisamment d'essais et que tu joues de malchance...
+(Je ne vais pas te demander si tu utilises bien l'action couper et non ramasser, sinon tu risques de croire que je me moque ^^)
+
+Par contre les petites remarques sur la qualité du boulot, quand on ne sait même pas quel est le boulot de son interlocuteur, c'est mieux de les éviter.
+
+--- #19 · msg419993 · Sam 15 Mar 2008, 23:38 · DianeNet (Mokonahiné)
+ben c'est vrai que ramasser 10 ou 6 en bucheronnage ça arrive souvent avec 30 en scout et 30 en maîtrise de la nature puis les 60 arrivent, mais pas souvent
+
+--- #20 · msg420000 · Sam 15 Mar 2008, 23:41 · caCtus (Miss Shaolan)
+Mais tu as essayé une moyenne sur le long terme Diane?
+
+Parce que si on ramassait 60 à chaque coup, je trouve que ça fait trop... (Je sais, c'est pas ce que vous avez dit, j'exagère la chose.)
+Vous savez, une moyenne de ramassage qui monte même de juste 2 unités, ça fait déjà pas mal en fait.
+
+--- #21 · msg420008 · Sam 15 Mar 2008, 23:52 · DianeNet (Mokonahiné)
+Si on compte une moyenne de 200% on est perdant, sur Mais si tu calcule sur une moyenne de 500% tu gagnes + le long terme. Donc, faut mettre des pts là
+
+--- #22 · msg420013 · Sam 15 Mar 2008, 23:56 · aristhotel (Inahoori)
+je m'excuse pour mon francais (je parle italien)
+
+Si j'ai bien compris, avec les arrondissements un outils qui donne un bonus 30%, statistiquement donne un bonus de 15%
+
+--- #23 · msg420015 · Sam 15 Mar 2008, 23:58 · Lline (Bibliothécaire)
+Non, ils donnent bien statistiquement +30%... Mais si on parle de moyenne statistique, ça fera +30% par rapport à la moyenne de ramassage
+
+Donc si la moyenne de ramassage est de 5 en temps normal, avec un artefact à +30%, la moyenne de ramassage sera de 6,5 (et sûrement pas 13 qui ne reste que le maximum atteignable )
+
+--- #24 · msg420016 · Dim 16 Mar 2008, 00:00 · caCtus (Miss Shaolan)
+[Citation de: DianeNet le Sam 15 Mar 2008, 23:52]
+
+> Si on compte une moyenne de 200% on est perdant, sur Mais si tu calcule sur une moyenne de 500% tu gagnes + le long terme.
+
+Marrant que sur 200 ça donne moins, mais que sur 500 ça fonctionne bien. Peut-être un coup de pas de bol. M'enfin l'important est qu'à la longue, ben l'aptitude utilisées comme il faut vaut le coup.
+Je conçois que ça puisse frustrer de ne pas s'en rendre compte au premier coup d'oeil.
+
+Aristhotel, j'ai pas bien compris ta conclusion, ni comment tu l'as tirée, mais un artefact qui donne un bonus de 30% donne un bonus de 30%. Selon le ramassage, le nombre final pourra être arrondi à l'unité inférieure ou supérieure, selon les règles des maths, quoi.
+
+@Lline (et ceux qui me liront, en fait): je fais encore la confusion bonus de ramassage et maximum moi... Je reste persuadée que c'est pas la même chose.
+Je me suis mis en tête (j'ai du lire ça une fois sur le forum et ça m'a suffit pour garder cette idée) que les points d'aptitude augmentent le maximum ramassable. Comme les artefacts qui donnent "+X points dans telle aptitude".
+Et que les artefacts qui donnent "+ X% sur le ramassage de telle ressource" augmentent, quant à eux, directement le nombre ramassé.
+
+Bon, je suppose que dans les deux cas, le gain sur la moyenne doit se valoir, enfin j'ai pas fait de calculs pour vérifier ça, pis je m'en fous, c'est juste pour savoir si ce que j'ai en tête est juste ou pas (et pouvoir répondre correctement la prochaine fois qu'on me posera la question).
+
+*Edit : je viens de relire le topic, je n'avais pas fait attention à la réponse de RC. J'adore.
+
+--- #25 · msg420020 · Dim 16 Mar 2008, 00:08 · aristhotel (Inahoori)
+[Citation de: caCtus le Dim 16 Mar 2008, 00:00]
+
+> [Citation de: DianeNet le Sam 15 Mar 2008, 23:52]
+
+> > Si on compte une moyenne de 200% on est perdant, sur Mais si tu calcule sur une moyenne de 500% tu gagnes + le long terme.
+
+> Marrant que sur 200 ça donne moins, mais que sur 500 ça fonctionne bien. Peut-être un coup de pas de bol. M'enfin l'important est qu'à la longue, ben l'aptitude utilisées comme il faut vaut le coup.
+> Je conçois que ça puisse frustrer de ne pas s'en rendre compte au premier coup d'oeil.
+
+> Aristhotel, j'ai pas bien compris ta conclusion, ni comment tu l'as tirée, mais un artefact qui donne un bonus de 30% donne un bonus de 30%. Selon le ramassage, le nombre final pourra être arrondi à l'unité inférieure ou supérieure, selon les règles des maths, quoi.
+
+> @Lline : je fais encore la confusion bonus de ramassage et maximum moi... Je reste persuadée que c'est pas la même chose.
+> Je me suis mis en tête (j'ai du lire ça une fois sur le forum et ça m'a suffit pour garder cette idée) que les points d'aptitude augmentent le maximum ramassable. Comme les artefacts qui donnent "+X points dans telle aptitude".
+> Et que les artefacts qui donnent "+ X% sur le ramassage de telle ressource" augmentent, quant à eux, directement le nombre ramassé.
+
+> Bon, je suppose que dans les deux cas, le gain sur la moyenne doit se valoir, enfin j'ai pas fait de calculs pour vérifier ça, pis je m'en fous, c'est juste pour savoir si ce que j'ai en tête est juste ou pas (et pouvoir répondre correctement la prochaine fois qu'on me posera la question).
+
+> j'ai dit un betise
+
+--- #26 · msg420023 · Dim 16 Mar 2008, 00:17 · Looping (Evil Moderator)
+[Citation de: kibus le Sam 15 Mar 2008, 23:12]
+
+> Petite note pour PhilouZ.
+> Tout d'abord mon petit, je n'ai jamais dit que tes collègues ne savent pas faire leur boulot( ne les met pas dans le même bain que toi merci).
+> Ensuite je te le redis une deuxième fois car comme le dit ton descriptif sous ton pseudo tu es un agent d'onegames fatigué, pourquoi je ramasse moins de feuilles (en exemple) quand j'utilise l'outil??? je suis au niveau 20 en bucheronnage !
+> L'arrogance de ta réponse vaut bien cette petite réponse et j'espère de tout coeur que je n'ai pas titillé ton EGO et si c'est le cas, j'accepte volontier un averto.
+> bisous
+
+Connaissant bien PhilouZ, je peux te dire que son message ne contient pas une once d'arrogance. Donc je trouve ta réaction largement disproportionnée, je dirais même que l'arrogance vient de toi-même.
+
+Ensuite, tu viens crier à la mauvaise conception du jeu, alors que c'est tout simplement que tu n'en as visiblement pas encore saisis toutes les subtilités. Je peux t'assurer que chaque artefact fonctionne comme il le devrait un fois que l'on connait son mode de fonctionnement (et le calcul qui est derrière).
+
+Et vu que tu n'es pas franchement précis dans la description de ton problème et du soucis que ça semble te poser, il ne nous est pas franchement évident de te répondre. Cela dit, au cas où ton problème viendrait de là, sache qu'augmenter la compétence bucheronnage n'a aucune influence sur les actions ramasser des feuilles et du bois. Pour profiter de cette compétence, il faut déclencher une hache de bucheron, et utiliser l'action couper, et s'assurant d'avoir mis suffisamment de points dans la compétence. En effet, l'efficacité de la coupe est directement proportionnelle au nombre de points. Donc n'espérez pas couper 45 feuilles avec 10 dans la compétence.
+
+--- #27 · msg420025 · Dim 16 Mar 2008, 00:21 · DianeNet (Mokonahiné)
+Voilà, c'est ce que je voulais dire ! Merci Mais une moyenne, on peut pas sur les artefacts
+
+--- #28 · msg420029 · Dim 16 Mar 2008, 00:26 · Lline (Bibliothécaire)
+@CaCtus : honnêtement je ne sais pas exactement pour les aptitudes, mais en effet le résultat revient quasiment au même entre un tirage au sort entre 0 et 10 + 100% de bonus, ou un tirage au sort entre 0 et 20...
+
+--- #29 · msg420038 · Dim 16 Mar 2008, 00:41 · Cyberpatou (Inahoori)
+[Citation de: Lline le Dim 16 Mar 2008, 00:26]
+
+> @CaCtus : honnêtement je ne sais pas exactement pour les aptitudes, mais en effet le résultat revient quasiment au même entre un tirage au sort entre 0 et 10 + 100% de bonus, ou un tirage au sort entre 0 et 20...
+
+Je suis pas d'accord du tout avec ta réponse...
+
+x+100%x
+Donne :
+x+x
+ce qui fait 2x
+
+(ou x est compris entre 0 et 10)
+
+Donc ton résultat sera toujours un chiffre paire (dans ce cas : 0,2,4,6,8,...18,20) et non un nombre aléatoire entre 0 et 20 !!
+
+La nuance est là !!!
+
+(la problématique est la meme avec 30%,40%,...)
+
+J'espère que ma démonstration mathématique tardive n'aura pas endormi ceux qui sont encore la !!
+
+--- #30 · msg420043 · Dim 16 Mar 2008, 00:50 · Lline (Bibliothécaire)
+Sauf si en fait c'est pas un chiffre entre 0 et 10... mais un nombre décimal qui est ensuite arrondi... et que l'arrondi s'applique non pas avant mais après application de l'éventuel bonus
+
+--- #31 · msg420047 · Dim 16 Mar 2008, 00:54 · micfred (Inahoori)
+[Citation de: Lline le Dim 16 Mar 2008, 00:50]
+
+> Sauf si en fait c'est pas un chiffre entre 0 et 10... mais un nombre décimal qui est ensuite arrondi... et que l'arrondi s'applique non pas avant mais après application de l'éventuel bonus
+
+Oui mais vous oubliez tous qu'il faut ajouter la racine carré de l'age de la grand mère de la bécane à jules et là on voit que çà change du tout au tout
+
+--- #32 · msg420050 · Dim 16 Mar 2008, 01:00 · Lline (Bibliothécaire)
+Non, je dis ça parce que c'est ce qui a déjà été remarqué lors de certains events WE : on avait 5 fois plus au ramassage... mais pas toujours que des unités multiple de 5
+
+--- #33 · msg420127 · Dim 16 Mar 2008, 10:17 · zazaboum (Inahoderi - 1 averto pour vulgarité/aggressivité)
+[Citation de: micfred le Dim 16 Mar 2008, 00:54]
+
+> [Citation de: Lline le Dim 16 Mar 2008, 00:50]
+
+> > Sauf si en fait c'est pas un chiffre entre 0 et 10... mais un nombre décimal qui est ensuite arrondi... et que l'arrondi s'applique non pas avant mais après application de l'éventuel bonus
+
+> Oui mais vous oubliez tous qu'il faut ajouter la racine carré de l'age de la grand mère de la bécane à jules et là on voit que çà change du tout au tout
+
+Voilà un calcul que je comprends !
+
+Sinon les outils c'est super. Certains moins que d'autres mais c'est toujours mieux que sans rien ! Surtout de puis la V2 où tout est plus facile.
+
+--- #34 · msg420180 · Dim 16 Mar 2008, 11:50 · cat17 (Shaolanana)
+si j'ai bien compris on peut utiliser 2 outils exemple un poste +30 et une cisaille +10 pour la tôle
+mais les résultats ne sont pas toujours a la hauteur des espérances
+surtout quand le nombre de ressource a ramasser est énorme
+
+--- #35 · msg420521 · Dim 16 Mar 2008, 18:58 · DianeNet (Mokonahiné)
+C'est exact
+
+--- #36 · msg420741 · Dim 16 Mar 2008, 23:40 · Ayana (Phi-Karaho)
+Un bonus de 40% te permettra d'augmenter ta moyenne de ramassage de tôle de 2.24 autrement dit peanuts même ramené sur la quantité. Conclusion, les artéfacts basiques ne servent à rien mais évidemment ça ne reste que mon avis.
+
+--- #37 · msg420778 · Lun 17 Mar 2008, 07:30 · zazaboum (Inahoderi - 1 averto pour vulgarité/aggressivité)
+Quand tu es à un petit niveau tu es bien content de les trouver et de t'en servir ! Quand tu ramasses 2 au lieu d'1 c'est quand même tout bénef !
+
+--- #38 · msg420793 · Lun 17 Mar 2008, 08:44 · caCtus (Miss Shaolan)
+Si ma moyenne de ramassage augmente de 2, je suis bien contente moi. Ca fait 40 sur 100% d'énergie. Donc sur la journée ça me fait environ 120. Ben c'est vraiment pas négligeable à mon avis. Ca me fait gagner quelques jours sur un objectif, c'est certain...
+
+--- #39 · msg420893 · Lun 17 Mar 2008, 12:28 · loulou2110 (Inahoderi)
+En fait c'est surtout intéressant quand tu as un très gros objectif, parce que là, moi je dois ramasser 6000 tôles et je peux te dire que je ne crache pas sur le poste à soudure et les ciseaux à tôles....
+Et je suis certaines qu'au final, ils m'auront fait gagner un bon paquet de jours !!
+
+--- #40 · msg422001 · Mar 18 Mar 2008, 13:00 · PhilouZ (Agent d'Omegames fatigué)
+Ben oui, écoutez loulou elle a raison.
+
+1) C'est la plus jolie Inahoderi de tout l'archipel pour ne pas dire la plus belle nymphe de l'archipel.
+
+2) En plus elle a toujours raison.
+
+3) Je sors de ce topic après tant de compliments gratuits.
+
+--- #41 · msg422902 · Mar 18 Mar 2008, 23:05 · DianeNet (Mokonahiné)
+On t'aime bien aussi, Philouz
+
+--- #50 · msg473462 · Jeu 15 Mai 2008, 22:26 · Looping (Evil)
+La réponse est dans le grimoire
+
+--- #51 · msg473464 · Jeu 15 Mai 2008, 22:28 · niggi (Mokonaka)
+merci pour la réponse
+
+ça aurait été plus facile avec un lien mais je vais chercher ça; je l'ai déjà lu en plus
+
+--- #52 · msg473465 · Jeu 15 Mai 2008, 22:28 · Soliante (Angel Modotte)
+[Citation de: Grimoire de l'Archipel]
+
+> ► Artefacts de ramassage :
+> ► Afin de facilliter le ramassage, vous pourrez utiliser des artefacts que vous aurez trouvé sur l'île ou que vous aurez fabriqué vous-même.
+> ► Les artefacts peuvent se cumuler s'ils sont différents : par exemple, pour le ramassage de silex, vous pourrez vous équiper à la fois d'une masse et d'un maillet en fonte, mais vous ne pourrez pas vous équiper de deux masses.
+
+N'hésitez pas à lire et relire les aides qui sont à votre disposition et en particulier le Grimoire de l'Archipel.
+Et merci de poser les questions de préférence dans la section Aide et Foire Aux Questions
+
+--- #53 · msg473470 · Jeu 15 Mai 2008, 22:31 · Looping (Evil)
+[Citation de: niggi le Jeu 15 Mai 2008, 22:28]
+
+> merci pour la réponse
+
+> ça aurait été plus facile avec un lien mais je vais chercher ça; je l'ai déjà lu en plus
+
+Je sais
+
+Comme l'a dit un sage chinois du XIIème siècle avant Angelstar: "Donne un poisson à un ours, il le mangera (et te foutras une mandale), apprends-lui à pêcher et tu passeras à la TV"
+
+En gros, je préfère vous apprendre un réflex
+
+--- #54 · msg473475 · Jeu 15 Mai 2008, 22:36 · niggi (Mokonaka)
+Merci beaucoup à tous les deux...
+
+A vrai dire, je venais de relire le grimoire et j'avais même pas trouvé la réponse !!!
+
+Un vieux sage tibétain a dit aussi :
+
+demande à un homme de chercher quelque chose et il reviendra toujours les mains vides.
+Indique lui précisément où se trouve ce que tu veux qu'il te ramène et tu as quelques chances de le récupérer...
+Demande à sa femme et à tous les coups tu gagneras
+
+(pour info, je comprends bien votre philosophie, je suis un de vos "confrères" dans un autre jeu)
+
+--- #55 · msg473478 · Jeu 15 Mai 2008, 22:36 · zazaboum (Inahoderi)
+Mais dans la pratique (je peux pas aller tester en directe) est-il possible d'équiper plusieurs artefacts identiques ?
+
+--- #56 · msg473535 · Jeu 15 Mai 2008, 23:35 · irma (Melanahbrico)
+[Citation de: zazaboum le Jeu 15 Mai 2008, 22:36]
+
+> Mais dans la pratique (je peux pas aller tester en directe) est-il possible d'équiper plusieurs artefacts identiques ?
+
+Non. Il faut déjà imaginer qu'on active le poste à soudure avec un pied, vu qu'on tient une scie à métaux d'une main, et un ciseau à tôle de l'autre .
+C'est sûr qu'on pourrait bidouiller pour attacher plusieurs artefacts ensemble et les manier tous à la fois.
+En ce moment, par exemple, fabriquer un super-casse-noisette en en utilisant 10 à la fois me serait fort utile, et comme on en trouve à la pelle depuis que les lingettes/barre de céréales/thé glacé ont quitté le top des trouvailles, ce serait parfait
+
+Ceci étant dit - pour rire - je trouve pour ma part que les artefacts remplissent tout-à-fait l'usage prévu, et que sur de longues séries de ramassage, on voit nettement la différence même avec ceux qui n'octroient que 10% de bonus.
+
+--- #57 · msg473576 · Ven 16 Mai 2008, 01:02 · Lota (Shaolanom)
+Hum hum...
+J'aimerais amener ma petite pierre dans ce débat "mathématique" passionnant. En gros, pour moi il est clair que les artefacts sont bien efficaces (surtout combinés avec les compétences adéquates), mais certains éléments du débat m'ont fait légèrement tiquer.
+
+Ainsi, PhilouZ nous précise bien aimablement :
+
+[Citation de: PhilouZ le Jeu 15 Mai 2008, 13:16]
+
+> Les valeurs de récupération sont donc tronquées au ramassage à l'entier inférieur le plus proche.
+
+Qu'on ne vienne pas me dire que statistiquement, la moyenne de nos ramassages se trouve augmentée de la valeur du bonus !
+
+D'après ce que je lis, le tirage aléatoire se fait sur de nombres entiers de 1 à 10. La moyenne statistique de ce tirage est donc de 5,5 ( (1+2+3+4+5+6+7+8+9+10)/10 pour ceux qui veulent s'en convaincre).
+Si on applique les 30% (hypothétiques) de bonus à ces tirages de valeurs entières, puis qu'on arrondit systématiquement à l'entier inférieur, les tirages accessibles deviennent :
+
+1*0.3 = 1.3 -> 1
+2*0.3 = 2.6 -> 2
+3*0.3 = 3.9 -> 3
+4*0.3 = 5.2 -> 5
+5*0.3 = 6.5 -> 6
+6*0.3 = 7.8 -> 7
+7*0.3 = 9.1 -> 9
+8*0.3 = 10.4 -> 10
+9*0.3 = 11.7 -> 11
+10*0.3 = 13 -> 13
+Bon, tout ça nous donne donc une moyenne de (1+2+3+5+6+7+9+10+11+13)/10 = 6,7.
+C'est en effet bien supérieur à la valeur de départ, mais quand même bien différent de cette même moyenne + 30% (5.5*1.3 = 7.15).
+Donc je pense bien que les artefacts ne sont pas aussi efficaces qu'ils semblent le dire, et moi, comme tout le monde, j'aime pas qu'on me mente sur les étiquettes !
+
+Conclusion (et oui, j'ai fait long et pas intéressant en plus... ) : Ce serait quand même plus sympa d'augmenter le maximum possible de la valeur indiquée (30%) et de faire le tirage sur tous les entiers inférieurs non ? (enfin statistiquement parlant quoi...)
+
+--- #58 · msg473794 · Ven 16 Mai 2008, 10:36 · PhilouZ (Graphiste de 650km)
+Tiens un nouveau game designer en herbe.
+Ben tu diras à notre game designer en interne qu'il sait pas bosser alors.
+
+Je suis sur que ça lui fera plaisir.
+
+--- #59 · msg473984 · Ven 16 Mai 2008, 12:59 · jef91 (Shaolanom)
+Moi je peux vous assurer que les artefacts, bien utilisés, sont extremement efficaces! Grâce à Haka, j'ai pu avoir la combinaison des 3 artéfacts tôles (donc sur la ressource où aucune capacité n'intervient). Ca marche du feu de Dieu! : j'ai terminé mon objectif de 2500 tôles en une journée et demie.
+
+Après, j'avoue que le +10% bois au niveau 1, c'est un peu bidon... Quoique, en allant sur l'épave, ca donne du résultat.
+
+--- #60 · msg474137 · Ven 16 Mai 2008, 15:53 · Lota (Shaolanom)
+[Citation de: PhilouZ le Ven 16 Mai 2008, 10:36]
+
+> Ben tu diras à notre game designer en interne qu'il sait pas bosser alors.
+
+Certainement pas, puisque je ne le pense pas le moins du monde. Je tenais juste à faire une remarque constructive, c'est tout (même si ce n'est pas le but avoué de la section, je suis d'accord).
+
+--- #61 · msg474142 · Ven 16 Mai 2008, 15:59 · DragoonWise (Inahoori)
+*met son grain de sable*
+
+Rien d'agressif dans mon message (je préviens avant ), tu pars du principe que le nombre de départ est un entier, hors cela peut être un réel qui une fois tous les modificateurs appliqués est tronqué.
+
+--- #62 · msg474146 · Ven 16 Mai 2008, 16:02 · caCtus (Miss Shaolan)
+Ben d'après le post explicatif de PhilouZ, on peut facilement comprendre que le nombre de départ est un entier.
+
+Après, il a peut-être simplement pris uniquement les exemples sur des entiers, vu que rien n'indique clairement que ça ne peut pas être un réel. ^^
+
+--- #63 · msg474188 · Ven 16 Mai 2008, 16:30 · Lota (Shaolanom)
+Je suis d'accord... Le seul indice qui permettrait de démonter ma théorie serait quelqu'un qui aurait déjà fait 10 sur une ressource ne dépendant pas de compétences (type métal) avec un objet +10% équipé.
+
+Personnellement, ça ne m'est jamais arrivé je crois.
+
+--- #64 · msg474236 · Ven 16 Mai 2008, 17:40 · tefeiri86 (Inahoori)
+pas possible (essaie par toi meme tu le constatera) mais tu peux utiliser un poste a soudure avec une scie a metaux et des ciseaux a tole
+
+--- #65 · msg474245 · Ven 16 Mai 2008, 17:45 · zazaboum (Inahoderi)
+[Citation de: Lota le Ven 16 Mai 2008, 16:30]
+
+> Je suis d'accord... Le seul indice qui permettrait de démonter ma théorie serait quelqu'un qui aurait déjà fait 10 sur une ressource ne dépendant pas de compétences (type métal) avec un objet +10% équipé.
+
+> Personnellement, ça ne m'est jamais arrivé je crois.
+
+Moi, enfin l'un des miens. Je t'assure que les artefacts fonctionnent super bien mais c'est pas sur un ou deux clics que tu le vois. Je peux t'assurer que quand j'ai juste besoin d'un peu de tôle j'équipe des ciseaux et c'est déjà beaucoup mieux.
+
+--- #66 · msg479124 · Ven 23 Mai 2008, 08:27 · salmacis (Inahoori)
+Bonjour,
+
+Je me joins à cette discussion, vu qu'en ce moment j'ai un objectif de tôle assez démoniaque..
+Ma remarque sur les outils et artefacts concerne le poste à soudure que l'on peut trouver en se déplaçant ou troquer à la pirogue de Haka pour 350 points d'aventure (c'est donné ).
+Voila déja deux jours que je l'utilise régulièrement et il apparait que très souvent les quantités récupérées sont vraiment faibles: 1, 1, 1, 1, 4 sur 5 clics de suite.
+Même en équipant en plus avec des ciseaux, c'est à peine mieux...
+
+J'ai pas l"habitude de me plaindre, mais là je trouve que c'est un peu mou du genou!!!
+
+Bon, enfin, bon jeu à tous, et bonne journée,
+
+Salmacis.
+
+--- #67 · msg479293 · Ven 23 Mai 2008, 12:24 · PhilouZ (Graphiste de 650km)
+Ah tiens, un malchanceux et accoutumé du fameux "1 maudit".
+
+Je te rassure, j'étais pareil aussi quand je jouais en suivant les règles du jeu, maintenant, quand j'ai besoin de tôle, je prie le ciel de m'en envoyer et là un nouvel avion s'écrase devant moi en lâchant une cargaison de tôle prête à l'emploi.
+
+pratique non ?

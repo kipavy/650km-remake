@@ -1,0 +1,59 @@
+# Je suis toujours bloqué sur la case du trésor B4
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=70523.0
+messages: 5 (captures lues : 1)
+
+--- #0 · msg924733 · Sam 05 Mar 2011, 11:55 · thalassa
+Bonjour,
+
+Je suis toujours bloqué sur la case du trésor B4 (mon pseudo thalassa) et je n'arrive pas à en sortir, j'ai pourtant fait tout ce qui était proposé pour réparer ce problème (réparation du campement, etc.), j'ai aussi mis en vacances (pause) en espérant à la sortie me retrouver sur mon campement (donc plus en B4) pour essayé de sortir de cette case, mais rien... je suis resté sur cette satanée B4.
+
+Pour info:
+la case B4 comporte un petit coffre mais ce coffre n'est pas accessible il s'agit d'un coffre fantôme qui reste d'un précédent concours ou autre, mais le fait de ce déplacer sur cette case bloque le joueur qui y parvient, a éviter donc pour ceux qui serait tenté...
+
+Quelqu'un aurai t-il une solution technique ou autre, j'ai vu que la nouvelle version du jeu résouderait sans doute ce problème, mais j'ai cherché des infos sur la date de sortie de cette V3 sans rien trouver, donc il ne me reste plus qu'a attendre mais combien de temps ?
+
+C'est quand même bizarre pour un jeu aussi parfait sur le plan jeu, qu'il ni y ai pas un meilleurs suivi sur les plantages des joueurs, attention ce n'est pas de la critique à proprement parler, il s'agit de comprendre pourquoi il n'y ai pas de dépannage sur ce type de problème qui me semble simple puisque il suffirait de donner une adresse de localisation différente dans la base de données, en fait remplacer la position B4 pour mon pseudo "Thalassa", par la case B3 ou autre...
+
+En espérant avoir été dépanné rapidement je vous souhaite un bon week-end à tous, merci .
+
+Thierry
+
+--- #1 · msg924797 · Sam 05 Mar 2011, 17:48 · floflo76 (Inahoori)
+essaie de combattre avec un perso tout nu
+tu vas mourir, laisse 4 heures et peut être que tout remarchera
+bon courage en tout cas
+
+--- #2 · msg924805 · Sam 05 Mar 2011, 19:26 · thalassa
+Bonjour,
+Le problème c'est que j'ai accès à tout les onglets du site mais pas a l'option "jouer" donc je ne peux pas combattre sinon j'avais pensé (sur le même principe) le mettre en "coma", mais encore une fois sans possibilité de "jouer", je n'ai pas d'autre possibilité que d'attendre ou de me faire dépanner...
+
+Merci quand même a+
+
+TG
+
+--- #3 · msg924881 · Dim 06 Mar 2011, 07:43 · ennoid (Cuistot de la Team)
+Salut Thierry
+
+Si tu ne joues pas pendant quelques jours ton perso tombera dans le coma (de faim ou autre) et tu devrais te réveiller dans ton campement...
+
+Sinon Angelstar passera surement dans la semaine et regardera ton problème
+
+Au fait tu es sur quelle île ?
+
+--- #4 · msg924906 · Dim 06 Mar 2011, 11:23 · thalassa
+Bonjour voici mes infos :
+Je suis en B-4 sur Melanah
+
+Je précise pour ceux qui lisent ce message et sa suite, que le coffre en question n'apparait pas systématiquement pour tous les joueurs, certains le verront, d'autres pas...(il se trouve dans le bas à droite de la case B4).
+
+[image http://www.brico-jardin-cesu.fr/photo%20carte%20650km.JPG]
+Ceux qui le voit, ne doivent absolument pas tenter de visiter la case où il se trouve au risque d'être bloqué comme moi, pour les autres aucun soucis de visite!
+
+Il serait bon d'ailleurs, qu'une version future reprenne la possibilité de se téléporter sur son campement, moyennant une taxe peut-être, mais cela permettrait de se sortir de ce type d'ennui, ou alors que la sortie du mode pause se fasse comme pour le coma, au campement...
+
+Quelqu'un aurait-il des infos sur les dates de sorties de la V3 ?
+
+A+
+TG

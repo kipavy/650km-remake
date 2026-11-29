@@ -1,0 +1,61 @@
+# [Bug-V2] Bloqué sur une case
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=70876.0
+messages: 12 (captures lues : 2)
+
+--- #0 · msg935041 · Sam 16 Avr 2011, 22:46 · frakas
+Bonjour,
+je suis bloqué quand je vais sur la case marquée avec un trésor sur la carte en G4 sur Shaolan,
+Quand je veux aller sur cette case ca rame vachement, puis ca me bloque.
+Il faut que j'attende le coma, j'ai essayé de réparer le profil sans résultat.
+D'autre part pour la quête de la carte au trésor, j'ai la carte finale (alors que j'ai que trois morceaux), je croyais que c'était ce trésor marqué sur la carte.
+J'ai mis l'image en lien ci-dessous
+
+[image http://img219.imageshack.us/img219/7942/cartebugtresor1.jpg]
+
+--- #1 · msg935273 · Mar 19 Avr 2011, 13:21 · frakas
+ah, ca y est je suis dans le coma, dans 4 heurs c'est bon !
+
+--- #2 · msg935580 · Jeu 21 Avr 2011, 12:06 · Marsue (Miss Mokona)
+Comment ça tu as la carte finale, tu l'as fabriquée c'est ça ?
+
+--- #3 · msg935714 · Ven 22 Avr 2011, 10:04 · frakas
+Il ne me semble pas l'avoir fabriquée, d'autant plus que je n'ai que trois morceaux, je vous joint l'image, et je n'ai pas eu les récompenses
+
+http://img571.imageshack.us/img571/9540/carteautresor.jpg
+
+--- #4 · msg935717 · Ven 22 Avr 2011, 10:22 · Marsue (Miss Mokona)
+Je pense que tu l'as fabriquée et que les morceaux que tu as sont des morceaux que tu as en double.
+
+As-tu cliqué sur "lire" de la carte ?
+
+Une fois la carte fabriquée normalement le contenu du trésor est directement ajouté à ton inventaire, regarde dans artefacts / ressources et caractéristiques pour voir si tu n'aurais pas de nouveaux objets.
+
+--- #5 · msg935727 · Ven 22 Avr 2011, 11:36 · frakas
+Oui, j'ai fait lire la carte; mais je n'ai ni les *censuré*, ni la *censuré*, *censuré*....
+Et il y a toujours ce trésor sur une case de ma carte ou je ne peux aller ...
+
+Edit Marsue : le contenu du coffre est gardé secret sur le forum pour laisser le plaisir de la découverte à ceux qui ne l'auraient pas encore ouvert.
+
+--- #6 · msg935728 · Ven 22 Avr 2011, 11:40 · Marsue (Miss Mokona)
+Est-ce que la fabrication de la carte est toujours disponible dans ta page fabrication d'objets ou pas ?
+
+--- #7 · msg935731 · Ven 22 Avr 2011, 12:18 · frakas
+non, oups désolé pour le contenu
+
+--- #8 · msg935741 · Ven 22 Avr 2011, 14:31 · micfred (Inahoori)
+On n'a pas directement le contenu, on a d'abord un coffre qui se trouve dans les artéfacts spéciaux et c'est quand on utilise ce coffre que les objets se mettent dans l'inventaire.
+
+--- #9 · msg936090 · Lun 25 Avr 2011, 13:39 · frakas
+Je n'ai rien dans les artéfacts spéciaux. Mais à quoi correspond ce trésor qui apparait sur ma carte et qui me bloque ?
+
+--- #10 · msg936454 · Jeu 28 Avr 2011, 15:42 · Marsue (Miss Mokona)
+C'est un bug connu mais qui ne peut être résolu sous la version actuelle du jeu. Par contre normalement tu es censé pouvoir récupérer le contenu du coffre quand même...
+
+Quoiqu'il en soit ça ne bloque pas l'évolution de ton personnage donc les devs n'intervenant dorénavant que pour des bugs bloquants le jeu je vais être obligée de fermer ton sujet.
+
+Aurais-tu des questions avant que je ferme ?
+
+--- #11 · msg937007 · Dim 01 Mai 2011, 18:24 · frakas
+Ok, je ferai attention de ne pas me déplacer sur cette case maudite ! merci

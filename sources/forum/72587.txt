@@ -1,0 +1,54 @@
+# JAC L'actualité des jeux en ligne
+
+forum: Bugs traités
+source: http://forum.650km.com/index.php?topic=72587.0
+messages: 9 (captures lues : 1)
+
+--- #0 · msg983828 · Sam 04 Fév 2012, 09:15 · Nad (Shaolanana)
+Bonjour,
+
+Je voulais signaler que le JAC rencontre un souci depuis deux jours.
+
+La page s'ouvre d'abord avec des codes et ensuite il n'y a pas le petit carré "vote".
+C'est dommage que nous ne puissions pas faire notre devoir de citoyen îlien.
+
+--- #1 · msg983895 · Sam 04 Fév 2012, 16:33 · Psikopat (Shaolanom)
+Bonjour Nad,
+
+Euh, moi je n'ai pas eu de soucis à voter hier, et aussi c'est la même chose. Bizarre ... Essaie par hasard de vider ton cache et de vider tes cookies, ça peut peut-être aider.
+
+Tiens-nous au courant si ça ne se résout pas
+
+--- #2 · msg983896 · Sam 04 Fév 2012, 16:45 · John D'oh (Disciple de Whakapapa)
+je viens de vérifier, R.A.S !
+
+--- #3 · msg983923 · Sam 04 Fév 2012, 20:25 · Nad (Shaolanana)
+Je le ferai avec plaisir dès qu'une âme charitable m'aura expliqué (je sais pas faire) ; j'ai chrome.
+
+--- #4 · msg983958 · Dim 05 Fév 2012, 08:59 · John D'oh (Disciple de Whakapapa)
+[Citation de: John D'oh le Sam 04 Fév 2012, 16:45]
+je viens de vérifier, R.A.S !
+c'était au taf ..
+à la maison ça bug aussi
+
+--- #5 · msg983970 · Dim 05 Fév 2012, 12:01 · Psikopat (Shaolanom)
+Bonjour,
+
+Je viens de réussi à voter il y a 5 minutes sans aucun soucis (Firefox).
+John D'oh, y a-t-il une différence de navigateur entre celui que tu utilises au boulot et celui à ton domicile ?
+
+--- #6 · msg983971 · Dim 05 Fév 2012, 12:14 · Parangon (Shaolanana)
+Si ça peut aider, je n'ai aucun problème pour voter. Je suis sous I.E !
+
+--- #7 · msg983980 · Dim 05 Fév 2012, 14:13 · John D'oh (Disciple de Whakapapa)
+[Citation de: Psikopat le Dim 05 Fév 2012, 12:01]
+Bonjour,
+
+Je viens de réussi à voter il y a 5 minutes sans aucun soucis (Firefox).
+John D'oh, y a-t-il une différence de navigateur entre celui que tu utilises au boulot et celui à ton domicile ?
+non c'est du FF8 ... mais chez moi je garde un historique et les cookies, alors qu'au boulot pas
+
+--- #8 · msg984046 · Dim 05 Fév 2012, 21:07 · Nad (Shaolanana)
+Après vidage des caches et cookies, ça remarche.
+
+Merci mon éternel sauveur.

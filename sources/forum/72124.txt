@@ -1,0 +1,2117 @@
+# [649km] - Le jeu - partie 19
+
+forum: 649km
+source: http://forum.650km.com/index.php?topic=72124.0
+messages: 131 (captures lues : 3)
+
+--- #0 · msg961658 · Sam 22 Oct 2011, 14:15 · Mrpolins (Mister Archipel)
+Partie 19
+
+Calendrier des journées
+[Citer]
+- jour 1: samedi 22/10 - dé=3
+- jour 2: dimanche 23/10 à 13h13 - dé=4
+- jour 3: lundi 24/10 - dé=2
+- jour 4: mardi 25/10 à 8h45 - dé=6
+- jour 5: mercredi 26/10 - dé=1
+- jour 6: jeudi 27/10 à 16h - dé=5
+- jour 7: vendredi 28/10 - dé=3
+- jour 8: samedi 29/10 à 11h19 - dé=4
+- jour 9: dimanche 30/10 - dé=1
+- lundi 31/10 spécial Halloween: jour 10 à 10h - dé=6
+jour 11 à 16h - dé=2
+- jour 12: mardi 1/11 - dé=5
+- jour 13: mercredi 2/11 à 7h30 - dé=3
+- jour 14: jeudi 3/11 - dé=6
+- jour 15: vendredi 4/11 à 12h - dé=1
+...
+
+Tableau des statuts
+[image http://img257.imageshack.us/img257/5905/sanstitreku7.jpg]
+
+Liste des joueurs
+[Citer]
+1- Beru007 - joueur 1
+2- John Doe - joueur 2
+3- Ennoid - joueur 3
+4- Nad - joueur 4
+5- Parangon - joueur 5
+6- Kris14 - joueur 6
+7- Superfraise - joueur 7
+8- Zeery - joueur 8
+9- Gaelfe - joueur 9
+10- Dine72 - joueur 10
+
+Liste des Tâches
+[Citer]
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+-"0.0.0.3" S'extasier devant un oiseau blessé (CT0) > Apporte 0 PC
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"2.0.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+-"2.1.0" S’occuper du feu (CT2) > Apporte 1 PC
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+-"3.0.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+-"3.1.0.1" Préparer la pitance (CT3) > Apporte 1 PC
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"4.0.1" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+-"4.1.0" Veiller la nuit (CT4) > Apporte 1 PC
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+[Citer]
+Légende
+En rouge: Vous sortez du campement pour chercher de quoi manger.
+En orange: Vous sortez du campement pour trouver un moyen de fuir cette île.
+En rose (hotpink): Vous sortez du campement pour améliorer votre quotidien.
+CT: Compétence de Travail.
+PC: Point de Compétence.
+PA: Point d'Action.
+Liste des Tâches Prestigieuses
+[Citer]
+-"8.2.1.1" Construire un radeau pour les survivants (8 actions oranges) > Apporte 2 PC + 1 PA
+-"8.2.1.2" Combattre la bête des ruines (8 actions rouges) > Apporte 2 PC + 1 PA
+-"8.2.1.3" Fabriquer un jacuzzi près de la source (8 actions roses) > Apporte 2 PC + 1 PA
+Liste des actions PA
+[Citer]
+- 3 PA: Échange de profession avec un joueur choisi.
+- 4 PA: Annule un échange de profession.
+- 4 PA: Le "paf" assomme un autre survivant et l'empêche de jouer pour deux journées
+
+--- #1 · msg961686 · Sam 22 Oct 2011, 16:31 · Mrpolins (Mister Archipel)
+- Les propositions indécentes -
+
+[Citation de: Jour 6]
+Proposition indécente n°1
+Pour John Doe
+Tu as le choix entre:
+♦ ne pas jouer les jours 6 et 7
+♦ accepter qu'un indice sur ton métier soit révélé
+[Citer]
+Le choix: John Doe préfère ne pas jouer les jours 6 et 7.
+
+[Citation de: Jour 6]
+Proposition indécente n°2
+Pour Gaelfe
+Tu as le choix entre:
+♦ ne pas jouer les jours 6 et 7
+♦ donner tes actions du jour 6 à Dine72 et jouer le jour 7
+[Citer]
+Le choix: Gaelfe fait don d'une journée à Dine pour pouvoir jouer le lendemain.
+
+[Citation de: Jour 7]
+Proposition indécente n°3
+Pour Nad
+Tu as le choix entre:
+♦ devoir faire une action PA pour pouvoir se présenter
+♦ devoir faire la tâche "combattre la bête des ruines"
+[Citer]
+Le choix: Nad choisi d'avoir recours aux PA pour pouvoir se présenter.
+
+[Citation de: Jour 7]
+Proposition indécente n°4
+Pour Parangon
+Tu as le choix entre:
+♦ gagner 2PA et perdre 2PC
+♦ gagner 1PC et ne jamais utiliser tes PA
+[Citer]
+Le choix: Parangon choisit de ne jamais utiliser de PA et de gagner 1PC.
+
+[Citation de: Jour 8]
+Proposition indécente n°5
+Pour Ennoid
+Tu as le choix entre:
+♦ obtenir un indice sur le métier de la personne de ton choix et ne pas jouer le jour 8
+♦ jouer un double-dé le jour 8 et donner un indice sur ton métier à tous.
+[Citer]
+Le choix: Ennoid gagne un double-dé le jour 8 et dévoile un indice sur son métier.
+
+[Citation de: Jour 8]
+Proposition indécente n°6
+Pour Beru007
+Tu as le choix entre:
+♦ obtenir un indice sur le métier de deux personnes de ton choix et donner 2PC à ces deux même personnes (tu perds 4PC)
+♦ donner un indice sur ton métier à tous et prendre 1PC à quatre personnes de ton choix (tu gagnes 4PC)
+[Citer]
+Le choix: Beru choisit de gagner deux indices et de donner 2PC à Gaelfe et John D'oh.
+
+[Citation de: Jour 9]
+Proposition indécente n°7
+Pour Zeery
+Tu as le choix entre:
+♦ pactiser avec le diable et gagner 1PA
+♦ gagner 3PA
+[Citer]
+Le choix: Zeery décide de pactiser avec le diable...
+
+[Citation de: Jour 9]
+Proposition indécente n°8
+Pour Superfraise
+Tu as le choix entre:
+♦ pactiser avec le diable et gagner 1PC
+♦ gagner 3PC
+[Citer]
+Le choix: Superfraise décide de pactiser avec le diable...
+
+[Citation de: Jours 10 & 11]
+Proposition indécente n°9
+Pour Tous
+Le meilleur texte écris pour les jours 10 et 11 (et uniquement ces jours-là) sera récompensé par 2PC et 2PA. Les critères de notation sont:
+♦ la langue française
+♦ le ton (humour, etc...)
+♦ l'originalité
+♦ mais pas sur la longueur!
+[Citer]
+Le résultat: Gaelfe, John D'oh et Parangon gagnent 1PC et 1PA.
+
+[Citation de: Jour 10]
+Proposition indécente n°10
+Pour Kris14
+Tu as le choix entre:
+♦ pactiser avec le diable
+♦ voler 2PC à Dine72
+[Citer]
+Le choix: Kris14 décide de pactiser avec le diable...
+
+[Citation de: Jour 10]
+Proposition indécente n°11
+Pour Dine72
+Tu as le choix entre:
+♦ pactiser avec le diable
+♦ voler 2PC à Kris14
+[Citer]
+Le choix: Dine72 décide de pactiser avec le diable...
+
+Conséquences:
+- John D'oh: ne joue pas les jours 6 et 7
+gagne 1PC & 1PA
+gagne 1PC
+gagne 2PC
+indice sur son métier donné à Beru007
+- Gaelfe: ne joue pas le jour 6
+gagne 1PC & 1PA
+gagne 1PC
+gagne 2PC
+indice sur son métier donné à Beru007
+- Dine72: joue à la place de Gaelfe le jour 6
+gagne 1PC
+- Nad: doit faire une action de PA pour pouvoir être chef
+- Parangon: ne peut pas utiliser ses PA
+gagne 1PC
+gagne 1PC & 1PA
+perd 2PC
+- Ennoid: doublé-dé le jour 8
+indice sur son secret: "elle a besoin de nombreuses compétences pour être chef"
+- Kris14: gagne 1PC
+- Zeery: perd 2PC
+- Beru007: gagne 1PC
+perd 4PC
+gagne un indice sur les secrets de John D'oh et de Gaelfe
+- Superfraise: gagne 1PC
+- Les métiers exercés par les survivants sont dévoilés: une danseuse, un informaticien, un étudiant, un maniaque, une caissière, un chanteur, un peintre, un sapeur-pompier, un père et un boucher.
+
+Pour le détail des résultats des propositions 5 à 11, c'est ici [http://forum.650km.com/index.php?topic=72124.msg963660#msg963660]!
+
+--- #2 · msg961687 · Sam 22 Oct 2011, 16:32 · Mrpolins (Mister Archipel)
+Les passagers de la compagnie 649-hotline survolaient l'océan depuis bientôt deux heures lorsque les premiers signes d'agitations apparurent. La carlingue était secouée de toutes parts.
+
+Autant le dire tout de suite: ce n'était par dû aux conditions climatiques. Une île se trouvait dans les environs de l'avion, et comme les quelques survivants de ce qui allait se produire allaient bientôt l'apprendre, cette île était tout ce qu'il y a de moins naturel sur Terre.
+
+Tout à coup, l'atmosphère devint lourde et chargée d'électricité. Les bourrasques s'arrêtèrent subitement, en même temps que tous les appareils de l'avion. Celui-ci tomba quasiment à pic, et ce n'était pas un hasard si quelques survivants réussirent à s'extirper de sa carcasse, bien plus tard...
+
+[image http://i362.photobucket.com/albums/oo68/mrpolins/650km%20-%20Bazar/Tropical_Island_by_cheery_macaroon.jpg]
+
+Ils sont neuf à se réveiller sur cette île. Ils sont sur une plage au sable fin sur lequel l'avion calciné s'est échoué, les faisant débarquer sur cette île.
+
+Les neuf survivants sont déboussolés par ce que le sort leur a fait, mais ils se rendent vite compte qu'il faut aller de l'avant: trouver de quoi se nourrir, découvrir l'île, savoir comment repartir...
+
+Bien qu'il fasse chaud, le ciel est toujours gris, et une brume reste une bonne partie de la journée. Cette île est étrange. Elle semble comme hostile aux hommes.
+
+--- #3 · msg961698 · Sam 22 Oct 2011, 17:53 · Mrpolins (Mister Archipel)
+Jour 1
+Dé=3
+
+--- #4 · msg961702 · Sam 22 Oct 2011, 18:06 · Superfraise (Invité)
+[Jour 1]
+
+Mon Dieu, quelle horreur !!!
+Les autorités sont sûrement déjà au courant de l'accident ! Il faut vite qu'ils puissent nous repérer sur cette île de malheur !!
+
+"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+C'est comme ça qu'ils font à la télé... normalement...
+
+--- #5 · msg961703 · Sam 22 Oct 2011, 18:16 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 1]
+
+Beru007 se rendit vite compte que les turbulences et la descente à pic de l’avion n’était pas un mauvais rêve et bien une réalité. Elle était déboussolée. Un sentiment d’horreur l’atteignit quand elle vit que son avion – qui était sensé l’envoyer en vacances dans une île paradisiaque – avait fait un sinistre total. Autour d’elle, une jungle hostile se dressait sous une brume qui masquait les rayons du soleil. Heureusement qu’elle n’était pas la seule vivante de ce crash aérien. Mais qui étaient les autres survivants ? Malgré qu’ils viennent de vivre le même cauchemar qu’elle, ça ne restait que des inconnus.
+
+Elle voulait d’ores et déjà mettre les points sur les « i » avec eux. Pour pouvoir attendre les secours dans une ambiance sereine, il faut les mettre au parfum sur les bonnes manières à suivre.
+
+-"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+
+--- #6 · msg961707 · Sam 22 Oct 2011, 18:40 · Parangon (Invité)
+Jour 1
+
+Badaboum ! Crack ! Bang !
+
+Après ces bruits énormes et ces terribles secousses qui l'ont réveillé, Parangon, se retrouve étendu sur un sable doux, mais dans une athmosphère des plus inquiétantes. Tout autour, c'est le chaos. Le brouillard est partout. La visibilité presque nulle. L'avion n'est plus qu'une épave en feu. Deux individus ressemblant à des ombres ou des fantômes s'approchent. Une femme veut lui donner des conseils....mais qu'est-ce qu'elle croit...comme si je ne savais pas me prendre en main, un autre individu, indistinct dans le brouillard semble pris de panique.
+
+Bon ! laissons-les à leurs réflexions, la nuit va tomber, il va falloir faire un bon feu. Parangon se relève, s'époussète, ramasse quelques journaux qui trainent et du bois flotté et se met à allumer un bon feu. C'est déjà ça, ça réchauffe et ça met en confiance.
+
+Maintenant, pensons à la nourriture. En fouillant dans mes affaires, je trouverais bien une épingle à nourrice et je m'en ferai un hameçon. Ca y est, je l'ai. Je l'accroche à une ficelle, j'y fixe un morceau de saucisson qui traine par là et je le lance à la mer
+
+-"Paniquez pas les gens, approchez-vous du feu, je vais vous concocter une petite recette de poissons à la broche dont j'ai le secret"
+
+Voyant que le saucisson n'était pas idéal pour attrapper des poissons, Parangon arracha quelques plumes sur un chapeau de tyrolien qui trainait, et fabriqua une grosse mouche pour pêcher
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #7 · msg961719 · Sam 22 Oct 2011, 19:07 · Nad (Shaolanana)
+[Jour 1]
+
+Après un tel atterrissage, Nad était toute désorientée. Elle réussit à s'extirper des restes de l'avion et de toucher le sable fin.
+A mon avis, nous sommes là pour un moment avant que l'on nous trouve.......Faudrait peut-être trouver de quoi se fabriquer un campement.
+Elle partit fouiller les abords de la jungle et ramasser les débris utilisables de l'avion.
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+Lui restait plus ensuite qu'à adresser une prière au ciel pour qu'on les retrouve rapidement.
+
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #8 · msg961736 · Sam 22 Oct 2011, 19:41 · Kris14 (Shaolanom)
+[Jour 1]
+
+Kris sortit lentement de son évanouissement. Le premier bruit dont il fut réellement conscient fut un étrange crépitement. Il ne compris pas de suite d'où il provenait.
+
+Mmmmm mais éteins donc cette télé, et puis baisse le chauffage
+parvint-il à marmonner.
+
+Puis il ouvrit lentement les yeux, qui étrangement lui piquai et il le vit. L'avion, ou du moins ce qu'il en restait. Un gigantesque amas métallique en train de se consumer et une fumée à l'odeur âcre qui expliquait l'état de ses yeux.
+Il toussa et se releva lentement vérifiant que tout fonctionnait encore correctement en lui. La peur de ce lieu inconnu et le soulagement d'être encore en vie se livraient une véritable bataille en lui. Mais ses pensées furent interrompu par le gargouillement familier du ventre en manque de nourriture.
+
+Il aperçut alors les autres survivants et commença à les détailler sans trop savoir s'il devait s'en méfier ou non. Il entendit distinctement l'un d'eux donner des cours de savoir vivre et s'éloigna le plus possible de l'endroit où elle se trouvait.
+Il trouva aisément ce qu'il cherchait, de la nourriture et commença sa cueillette pour nourrir ses bouches qui allaient vites devenir affamées.
+
+"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #9 · msg961751 · Sam 22 Oct 2011, 21:09 · Gaelfe
+[Jour 1]
+
+Surmontant le mal de crâne qui lui vrillait les tempes, Gaelfe se redressa lentement. Elle ouvrit péniblement une paupière puis l'autre. Tout était terriblement flou autour d'elle. Elle aperçut des gens qui semblaient flotter dans une brume irréelle.
+Avisant un inconnu allongé près d'elle, elle l'apostropha :
+
+S'cuchez moiche meuchieur...
+
+Elle cracha l'équivalent d'une bonne poignée de sable et
+
+*Du..du sable?*
+
+poursuivit :
+
+- Pourriez-vous avoir l'amabilité de m'indiquer où nous sommes? J'ai pris l'avion pour aller rendre visite à ma grand-mère. J'avais même emporté avec moi de la galette et un petit pot de beurre. Elle aime tant ça! Mais il me semble que nous ne sommes pas à l'aéroport, n'est-ce pas, monsieur?
+
+-...
+
+-Pardonnez-moi, monsieur, mais comme vous avez de grands...yeux globuleux!
+
+-...
+
+-Et puis, comme vous avez de grandes...pinces!
+
+-...
+
+-Oh, et comme vous avez une grosse...carapace!!!
+
+"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #10 · msg961764 · Dim 23 Oct 2011, 02:53 · Zeery (Inahoderi - Team CII)
+[Jour 1]
+
+Le voilà dans de beaux draps, avec ces huit clampins il s'était échoué sur une île déserte...
+
+Certains semblaient plus sensés que d'autres et s'était mis à faire un bucher de signalement, à pêcher ou bien encore à cueillir quelques baies pour nous sustenter. Alors que d'autres totalement à coté de la plaque était étalé sur le sable et parlait aux crabes ou se permettaient de donner des conseils de savoir vivre dans un moment pareil ...
+
+Une jeune femme s'occupait d'améliorer le campement alors je décidai qu'outre les fruits et les poissons nous aurions besoin de viande ! Je passais à coté du jeune homme qui avait fait le bucher de signalement et lui dit en passant que je ramènerais du bois en plus de ce que j'espérais être du gibier, tout en lui faisant un clin d’œil.
+
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+Je revins plus tard avec un peu de viande même si je n'avais pas réussi à trouver un ours polaire comme dans la fameuse série Lost, j'avais au moins attraper dans mes pièges quelques petits animaux sauvages.
+
+"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #11 · msg961783 · Dim 23 Oct 2011, 10:27 · john doe (Invité)
+JOUR 1
+Ça faisait quasiment 1 an que JD avait son précieux sésame en poche : un billet pour la finale de coupe du monde de rugby ... Et en plus, cerise sur le gâteau, les bleus étaient en finale contre les légendaires All Blacks dans le mythique stade d'Eden Park à Auckland, le rêve quoi.
+JD avait embarqué 24 heures plus tôt sur un vol charter qui devait survoler le Pacifique vers l'Australie, puis une correspondance le mènerait à destination.
+Au début tout allait bien, mais rapidement l'avion fut pris de violentes secousses. JD se cramponnait à son siège, puis la chute libre vertigineuse lui fit perdre conscience ...
+
+JD ouvrit les yeux sur un spectacle de désolation : autour de lui rien que des corps inertes, des valises éventrées, et des débris de ce qui avaient été un avion. Il fut pourtant surpris de se voir toujours assis et ceinturé dans son siège 13B. Les mains tremblantes, il défit la boucle de ceinture et se leva. Après une rapide auscultation (aucune blessures à signaler), il fit un rapide tour d'horizon à la recherche de survivants.
+
+Ça et là quelques personnes erraient ou vaquaient à certaines occupations. JD se demandait pendant combien de temps il avait été inconscient. Surement un bon moment car, il y avait déjà ce qui semblait être un feu de détresse, et là une ébauche de campement.
+A sa droite, il avisa une rescapée visiblement choquée car elle discutait avec ... un crabe ?
+S'approchant d'un petit groupe où une jeune femme tentait d'expliquer l'art et la manière de tenir correctement une cuiller à entremet, il se racla la gorge :
+
+Heum, heum ! Excusez-moi, mais vous n'auriez pas vu mon sèche-cheveux ?
+
+-"3.0.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+
+--- #12 · msg961816 · Dim 23 Oct 2011, 15:06 · Zeery (Inahoderi - Team CII)
+[Jour 2]
+voila deja deux jours et deja plus rien a bouffer ! C'est reparti pour un tour de chasse !
+
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #13 · msg961819 · Dim 23 Oct 2011, 16:48 · Superfraise (Invité)
+[Jour 2]
+
+Bon, je crois que le bucher n'a servi à rien, les autorités n'ont pas donné de signe de vie, je ressaierai plus tard ! Et maintenant j'ai faim ! Dire que c'était une compagnie low cost sans nourriture à bord !!!
+Hum, bon, je vais laisser les autres s'exténuer à la tâche à chasser l'ours pendant que je vais de mon côté trouver de quoi me sustenter rapidement et efficacement !
+
+"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #14 · msg961820 · Dim 23 Oct 2011, 17:33 · Parangon (Invité)
+[Jour 2]
+
+La chaleur et l'humidité régnantes, ajoutées aux feux de bois et de détresse, avaient rendu l'air irréspirable. S'y ajoutait une odeur pestilentielle provenant de la carlingue de l'avion. Décidemment, ce n'était pas un rêve et on n'était pas sur une île paradisiaque.
+
+Parangon avait passé une très mauvaise nuit. Il fallait prendre les choses en main.
+
+Une jeune femme avait sorti des bouts de ferraille et des tôles de l'avion pour construire un abri.
+
+Parangon s'approche :
+
+- Bonjour Mademoiselle ! Puis-je vous emprunter ce bout de ferraille dont vous semblez ne pas avoir l'usage ?
+
+La jeune femme est trop occupée à prier pour lui répondre. Sans remords, Parangon s'empare de cette barre et entreprend de creuser une tombe pour les dépouilles des pauvres passagers qui ne s'en sont pas sortis.
+
+- J'espère que quelqu'un va se joindre à moi ! Je ne sais pas si j'aurai la force de creuser pour tous ces gens.
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #15 · msg961826 · Dim 23 Oct 2011, 18:15 · Kris14 (Shaolanom)
+[Jour 2]
+
+Son sommeil avait été léger, voire complètement absent. C'est le visage enfariné que Kris se dirigea vers l'océan et y plongea la tête afin de se rafraîchir.
+Les yeux un peu plus en face des trous il aperçu des poissons, beaucoup de poissons, trop de poissons pour que la scène paraisse réelle. Mais loin de s'inquiéter à leur vue il se dirigea lentement vers les branches ramassées en guise de petit bois et en récupéra une. Précautionneusement il se fabriqua une canne à pêche et revint vers l'eau où il lança sa ligne et attendit en sifflotant que ça morde.
+Il espérait avoir de la chance, il lui en faudrait, la nourriture de la veille avait été engloutie à une vitesse phénoménale et il n'en restait que deux ou trois baies.
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #16 · msg961827 · Dim 23 Oct 2011, 18:44 · Gaelfe
+Gaelfe avait passé une bonne partie de la nuit à discuter avec son sympathique compagnon chitineux. Il n'avait pas énormément de répartie mais il faisait preuve d'un sens de l'écoute assez extraordinaire. Il avait mis fin à la conversation en claquant joyeusement des mandibules et s'était éloigné vers l'océan. Apaisée et sereine, Gaelfe s'était alors endormie sur la plage, espérant revoir très vite son nouvel ami.
+En se réveillant, elle vit que plusieurs personnes s'étaient déjà mises au travail. Elle se leva donc rapidement et décida que l'endroit manquait un peu de charme et de poésie. Elle partit donc en sautillant dans la forêt, bien décidée à ramener tout plein de très jolis bouquets de fleurs sauvages, qui, elle l'espérait, donnerait au campement un petit air de fête et adoucirait le coeur de ses compagnons d'infortune.
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+Comme c'était beau, cette forêt! Ces arbres aux troncs noueux et noirâtres, cette brume épaisse, ces buissons épineux... tout cela était si mystérieux, si romantique...
+
+-♫ Dans la forêt lointaine, on entend le hibou...♫
+
+Il y avait tant de choses merveilleuses à voir! Là, un amusant petit serpent à sonnette! Et ici, une énorme araignée velue! La nature est fantastique!
+
+-♫ Promenons-nous dans les bois, pendant que le loup n'y est paa...aaaïïïeuuhh!!! Mais qui est le ☠@%☁ qui a laissé traîner ces trucs?!!!!
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #17 · msg961845 · Dim 23 Oct 2011, 20:22 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 2]
+
+Après une nuit qui lui a porté conseil, Beru007 se rendu compte que d’essayer d’inculquer les bonnes manières aux autres survivants du crash étaient mal venus. D’autant plus que tous se mettaient déjà à l’ouvrage pour rendre l’attente des secours plus agréables. Ils allaient chasser, cueillir des baies sauvages ou encore ils élaboraient un campement de plus en plus attractif et confortable.
+
+Elle se décida alors de mettre aussi la main à la pâte. Elle n’était pas très énergique après cette nuit de réflexion et d’agitation pour trouver une position plus agréable pour dormir. Elle ne sortit donc pas du campement, mais s’enquit de concocter à ses compagnons de fortune un repas bien nourrissant. Elle mit la viande d’ours chassé par Zeery et les poissons pêchés par Kris14 sur le feu et leur prépara un dessert à base de baies sauvages ramenées par Superfraise.
+
+"3.1.0.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+--- #18 · msg961853 · Dim 23 Oct 2011, 20:44 · john doe (Invité)
+jour 2
+Finalement JD avait remis la main sur son sèche-cheveux. Après une bonne douche, il passa 2 heures à se pomponner, puis une fois près il ameuta ses compagnons d'infortune :
+
+Oyez, Oyez ! amis naufragés, histoire de nous changer les idées, je vous invite à une soirée dansante !
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #19 · msg961865 · Dim 23 Oct 2011, 22:37 · Nad (Shaolanana)
+Jour 2
+
+Après avoir bien travaillé pour élaborer un campement assez confortable pour ses compagnons d'infortune et elle-même, Nad regarda un instant autour d'elle.
+Chacun avait l'air d'être affairé, la pêche pour certain, la cueillette pour d'autres.......On entendait même chanter dans les abords de la jungle.
+
+Nad se sentit soudain lasse et désespérée. Des idées noires vinrent lui envahir l'esprit.
+Une journée de repos s'imposait.......Elle décida donc de se retirer sous un palmier à l'ombre du soleil brûlant et de réfléchir à leurs destins......
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #20 · msg961936 · Lun 24 Oct 2011, 12:56 · Mrpolins (Mister Archipel)
+Jour 3
+Dé=2
+
+--- #21 · msg961948 · Lun 24 Oct 2011, 13:34 · Parangon (Invité)
+[Jour 3]
+
+Ce matin, Parangon se réveille de mauvaise humeur. La fête organisée la veille par John s'est pourtant bien déroulée, mais...c'est le lendemain de fête.
+
+- Non, mais ! C'est pas possible ! On s'est bien amusés hier, mais, je crains qu'on passe plusieurs jours ici. Vous avez vu l'état du camp. Je ne peux pas tolérer ça. Je n'ai pas l'habitude d'un tel capharnaüm. Ce camp ressemble à une décharge. Y'a des déchets partout, même sur les banquettes installées par Nad. Je vais devoir astiquer
+
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+- Va falloir que je range aussi. Vous êtes pires que des gosses, vous vous amusez, mais, vous ne savez pas ranger et remettre de l'ordre. Grrr
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #22 · msg961966 · Lun 24 Oct 2011, 16:42 · john doe (Invité)
+Jour 3
+La petite "sautery" organisée par JD avait été une belle réussite. Malgré leur condition de survie misérable, les rescapés avaient eu besoin de se défouler. Des liens s'étaient liés et les rescapés avaient appris à se connaitre un peu mieux puisqu'ils allaient probablement passer un bon bout de temps ensemble.
+Voyant Parangon commencer à ranger les restes de la veille et astiquer le camp, JD alla vers elle :
+
+Je suis désolé je te donnerai bien un coup de main, mais je n'ai pas été éduqué comme ça, le ménage c'est pour les femmes, moi je préfère faire la teuf ... D'ailleurs je pense remettre ça ce soir et je manque de garniture pour mes cocktails, je vais aller en forêt chercher de quoi les décorer.
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #23 · msg961987 · Lun 24 Oct 2011, 17:06 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 3]
+
+Avec le vent qui balayait la plage, Beru007 était toute barbouillée de sable et elle trouvait que son hygiène était loin d’être excellente. Le fait de dormir à même le sol, de manger sans couverts, elle se sentait très sale. Il était temps de se refaire une beauté avec les moyens du bord !
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC[/b]
+
+--- #24 · msg962030 · Lun 24 Oct 2011, 19:11 · Nad (Shaolanana)
+Jour 3
+
+Nad s'étira, ce petit roupillon à l'ombre d'un palmier lui avait fait du bien.
+Quel lieu de désolation que ce campement......on aurait juré que des ours avaient dévasté l'endroit tant c'était sale et en désordre. Que c'était-il passé ? Elle n'avait rien entendu.
+Elle se dit qu'il serait peut-être plus prudent de monter la garde autour de leur lieu de vie durant la nuit pour surveiller ce qui s'y passait.
+
+-"4.1.0" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #25 · msg962045 · Lun 24 Oct 2011, 20:08 · Zeery (Inahoderi - Team CII)
+[Jour 3]
+
+C'est décidé, je me spécialise comme étant celui qui ramène la barbaque !
+
+"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #26 · msg962048 · Lun 24 Oct 2011, 20:12 · Superfraise (Invité)
+[Jour 3]
+
+Bon, c'est notre 3ème jour ici et pas de nouvelles des secours !
+Ils ont peut-être raté mon premier bûcher alors je vais en refaire un en espérant qu'ils viennent nous sauver !!!
+
+"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+Par pitié venez nous sauver !!!
+Si ça continue comme ça, nous ne nous en sortirons pas et je suis sûr qu'à la moindre maladie, l'un de nous y passera !
+
+"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Ca permettra de gagner du temps pour quand ça arriva, tiens !
+
+--- #27 · msg962068 · Lun 24 Oct 2011, 20:43 · Gaelfe
+[Jour 3]
+
+Ah, cette fête... Gaelfe avait les yeux qui brillaient en y pensant. Comme on avait rigolé!
+Le repas était délicieux, les conversations joyeuses et quand quelqu'un s'était mis a improviser des rythmes cubains en tapant sur des noix de coco, ce fut l'apothéose! Gaelfe adorait danser. D'ailleurs, à ce sujet, elle estima qu'il était temps de se dégotter un gentil jeune homme : c'était quand même plus agréable de se trémousser à deux! Heureusement, sa marraine lui avait donné de bon conseils sur l'amour qu'elle décida d'exécuter sur le champ.
+Elle s'accroupit donc près d'un morceau de viande qui avait échappé au balai de Parangon et attendit. Bientôt, grâce à l'action du soleil, un jus noirâtre commença à suinter et une odeur âcre et piquante se propagea. Alors, vive comme l'éclair, Gaelfe attrapa dans ses mains une mouche bleue bien grasse qui venait se mettre à table.
+
+*Oh, ces jolis yeux verts! Et ce bleu tout brillant! Comme elle est mignonne!*
+
+Elle lui arracha méticuleusement pattes et ailes, l'embrocha sur l'hameçon d'une canne à pèche qui trainaît et se dirigea vers la lisière du bois. Il y avait là, elle l'avait vu la veille, une mare où s'ébattaient de séduisants crapauds. Ce serait bien le diable si elle ne revenait pas ce soir avec son prince charmant!
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #28 · msg962069 · Lun 24 Oct 2011, 20:46 · Kris14 (Shaolanom)
+[Jour 3]
+
+Ouaaaaaaaaaaaaahhh
+La journée était déjà très avancée et Kris en était encore au stade des bâillements intempestifs. Il avait passé une très mauvaise nuit après cette soirée.
+Soit dit en passant, la soirée avait été très amusante, et lui avait permis de mieux connaître certains naufragés.
+Mais ensuite, la nuit avait été une véritable torture, le sol était dur, tellement dur. Il s'était réveillé avec des courbatures à peu près partout.
+Maintenant, bien décidé mais complètement à plat physiquement, il faisait des allers-retours entre la forêt et le campement les mains chargées de mousse et de feuilles, histoire de fabriquer des couches plus agréables que le sol. En espérant qu'il y en aurait assez d'ici la nuit.
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #29 · msg962098 · Lun 24 Oct 2011, 22:58 · Ennoid (Répertorieuse Shaol')
+[Jour 1]
+
+Durement secouée par le crash, Ennoid avait été la dernière survivante à se réveiller. Assommée et déboussolée, elle n'avait plus aucun souvenir de qui elle était ni de ce qui l'avait menée à monter dans cet avion. Conséquence probable d'une sévère commotion cérébrale, elle remarqua au loin des p'tits bonhommes hauts comme 3 pommes qui observaient la scène de la plage depuis la lisière des bois.
+
+Curieuse, elle se leva et décida de suivre ses hallucinations dans la forêt. Elle déboucha dans une petite clairière et vit, au milieu de celle-ci, un minuscule village ou grouillaient tout plein de minis hommes au teint basané. Celui qui semblait être le chef s'approcha d'elle et déclara:
+
+- Moi Haka ! Moi grand chasseur de trésor !
+
+Ennoid, complètement déconnectée de la réalité, et ne sachant absolument pas ce qu'elle aurait pu faire de mieux dans les circonstances, décida de rester auprès de ces nouveaux copains. Pour lui souhaiter la bienvenue, les minis Hakas organisèrent une petite fête en son honneur, et désireuse d'aider ses hôtes, elle leur donna un coup de main pour tout préparer.
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC+2 PA
+
+Ils firent la fête toute la nuit, jusqu'à l'aurore...
+
+[Jour 2]
+
+Lorsqu'elle se réveilla le lendemain matin, seule au milieu de la forêt, tout son passé lui revint d'un coup: Le voyage d'affaire tout frais payés par la compagnie, le gros client qu'elle devait aller rencontrer, sa promotion qui dépendait entièrement de la signature de ce contrat... Prise de panique elle se leva d'un bond et courut dans tous les sens pour retrouver la plage, l'avion et les survivants.
+
+- Oh non meeeerde !!! Et s'ils ont tous étés rescapés pendant la nuit ! J'vais rester prise sur cette île ! Au secours ! Ne me laissez pas toute seule ici !!!
+
+Elle arriva enfin sur la plage, et se calma en voyant que tout le monde était encore là. Terriblement gênée, elle décida de ne parler à personne de sa précédente soirée et de ses minis compagnons imaginaires. Lasse, songeant à sa promotion perdue, elle alla s'asseoir sur la plage afin de guetter les secours qui n'allaient surement plus tarder...
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+Mais rien. Aucun navire à l'horizon, aucun signe de sauvetage imminent. Comme elle culpabilisait d'avoir effrontément abandonné ses compagnons d'infortune qui s'affairaient tous à diverses tâches utiles à leur survie depuis la veille, elle décida de se joindre au groupe et de se rattraper un peu en nettoyant le campement, qui serait dorénavant aussi le sien.
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+[Jour 3]
+
+Ennoid se remettait difficilement de cette deuxième fête d'affilée, mais au moins cette fois elle avait festoyé en compagnie de vrais gens !
+
+En prise avec un solide mal de crâne, elle retourna une fois de plus s'asseoir sur la plage pour guetter les secours.
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #30 · msg962117 · Mar 25 Oct 2011, 09:09 · Zeery (Inahoderi - Team CII)
+[Jour 4]
+
+Et si je me mettais à pêcher pour changer un peu !
+
+"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #31 · msg962121 · Mar 25 Oct 2011, 10:08 · Parangon (Invité)
+[Jour 4]
+
+Parangon avait bien dormi. Le camp avait été nettoyé correctement et cela l'avait soulagé. Sa nuit avait été peuplée de rêves étranges : dans ses rêves, les buissons qui se trouvaient au centre du campement, et que Nad et Gaelfe avaient décorés, s'étaient couverts de fruits.
+
+- Ahh ! quel beau rêve en ces temps de pénurie. Si seulement c'était vrai. Il faut que je vérifie.
+
+Parangon se dirige vers ces dits buissons, ôte les fanfreluches, fleurs et autres décorations et voit les buissons couverts de baies rouges gorgées de sucre.
+
+- Je vais finir par croire en mes rêves. Même pas besoin de sortir du camp
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #32 · msg962132 · Mar 25 Oct 2011, 12:05 · Superfraise (Invité)
+[Jour 4]
+
+Les secours ne sont toujours pas là, nous sommes foutus !
+Pourtant j'ai fait tout ce qu'il fallait pour qu'on nous voit !
+
+Du coup aujourd'hui, repos ! Hep toi là-bas ! Comment tu t'appelles ? On n'a pas vraiment pris le temps de se connaître depuis la catastrophe ! Tu fais quoi dans la vie ?
+
+"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+Tu allais où avec ce vol ? Moi je venais d'obtenir un contrat de 2 ans super bien rémunéré, tu penses bien que j'allais pas laisser passer ça ! En plus les conditions climatiques sont idylliques et puis c'est une expérience à ne pas laisser passer. Je suis jeune, faut en profiter tant que j'ai pas d'attaches et que je suis mobile tu comprends ? J'ai des amis qui ont vécu ici 2 ans ils m'ont dit de pas hésiter et puis comme ça je pourrai en profiter pour visiter un peu les payx alentours! ...........
+
+--- #33 · msg962137 · Mar 25 Oct 2011, 12:53 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 4]
+
+Cette nuit, Beru007 a bien dormi. Et, ce matin, en touchant son visage du dos de la main, elle sentit comme il était doux et soyeux. En manque de produit cosmétiques, puisqu’elle n’avait pas réussi à retrouver ses bagages dans ce qui restait de l’avion, elle voulu remettre son soin visage de la veille.
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+Elle était d’excellente humeur. Elle commençait même à se sentir bien malgré sa hâte que les secours puissent la réinsérer dans sa vie normale. Sa famille, son appartement, son chat, son café au lait avec deux sucres, son linge propre, ses amis et les fiestas lui manquaient de plus en plus.
+
+Tiens une fiesta ! J’ai bien aimée celle que John d’Oh a organisée !
+Dites les p’tits potes, on remet ça ??
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #34 · msg962141 · Mar 25 Oct 2011, 13:16 · Nad (Shaolanana)
+Jour 4
+
+Elle n'était pourtant pas d'un genre pessimiste mais on entamait maintenant le 4e jour de cette catastrophe et aucun secours n'était encore en vue.
+Fallait se rendre à l'évidence, si cela durait, il y aurait certainement des corps à enterrer.....c'est pourquoi, Nad se dirigea à l'opposé du campement pour un creuser un énorme trou à l'aide d'une tôle qu'elle avait recourbée.
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #35 · msg962163 · Mar 25 Oct 2011, 13:44 · john doe (Invité)
+Jour 4
+JD avait beau être habitué à faire la fête (il n'y a pas si longtemps encore, tous les soir c'était la teuf au château), la fatigue commençait à se faire sentir de plus en plus.
+
+Bon, les nazes, ch'suis trop pas crevé today, me cherchez pas, je vais allez glander un peu du coté de la playa ... Me réveillez pas aussi quand la bouffe sera prête, gardez moi juste un truc au chaud avec du coca ! Ouaich @ + dans l'bus !
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #36 · msg962263 · Mar 25 Oct 2011, 23:02 · Kris14 (Shaolanom)
+[Jour 4]
+
+Difficilement Kris s'était levé, la nuit avait été courte le temps de finir le maximum de paillasses possible. Il avait la désagréable impression que le soleil avait attendu qu'il soit juste endormi pour le réveiller aussitôt.
+
+Ayant entendu vaguement que Superfraise parlait d'elle à qui voulait bien l'écouter, il s'était dirigé dans la direction opposé, non sans remarque John D'oh endormi sur le sable.
+
+Ou alors il est mort??
+
+Kris ne prit pas la peine de vérifier. Il entra dans les sous bois pas top loin du campement, mais assez pour y être tranquille et se faire oublier. Il s'adossa à un tronc et laissa son esprit vagabonder dans ses souvenirs jusqu'à l'heure du repas.
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #37 · msg962270 · Mer 26 Oct 2011, 01:01 · Gaelfe
+[Jour 4]
+
+La veille, Gaelfe avait ramené un superbe spécimen de batracien. Des pattes ultra-musclées, des yeux langoureux, une peau grumeleuse à souhait... le compagnon idéal! Elle avait passé la nuit et une bonne partie de la matinée à tenter d'en faire un amoureux transi. Elle avait tout essayé : des petits bisous tous doux, des baisers passionnés, des papouilles et des léchouilles mais rien à faire...il resta crapaud. Elle finit donc par le glisser dans sa poche et alla voir ce que faisait ses compagnons.
+Elle passa sans faire de bruit près de Kris qui rêvassait, sifflota dans les oreilles de John D'oh pour voir s'il allait stopper ses ronflements tonitruants, observa les techniques de pêche au lancer de Zeery, accompagna un peu Parangon dans la forêt, écouta avec attention les anecdotes de Superfraise, failli s'assoupir parce que les anecdotes de Superfraise, elles étaient drôlement longues, gratouilla un peu le sable aux côtés de Nad, chercha Ennoid mais ne la trouva pas, admira le teint de rose de Beru, puis elle finit par s'ennuyer.
+Elle entendit alors Beru s'exclamer :
+
+[Citer]
+Tiens une fiesta ! J’ai bien aimée celle que John d’Oh a organisée !
+Dites les p’tits potes, on remet ça ??
+*Oh oui! Une fête!*
+
+Joyeusement, elle s'approcha du feu de camp, ramassa les longues tiges de bois qui servaient à faire griller la viande :
+
+"Eh, ça vous dit, des cuisses de grenouilles?"
+
+-"3.1.0.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+--- #38 · msg962274 · Mer 26 Oct 2011, 04:15 · Ennoid (Répertorieuse Shaol')
+[Jour 4]
+
+Puisque l'attente des secours, au fil des jours, devenait d'un ennui mortel, Ennoid avait passé la journée à se balader dans les bois autour du campement, raison pour laquelle Gaelfe l'avait cherchée en vain en début de soirée. La faune et la flore de cette île recelait de nouveaux spécimens qu'elle n'avait jamais vu, et c'était d'autant plus divertissant d'explorer que d'attendre inutilement sur la plage la venue d'un bateau qui de toute évidence n'était pas pressé de les retrouver. Elle était en train de...
+
+-"0.0.0.3" S'extasier devant un oiseau blessé (CT0) > Apporte 0 PC
+
+... au moment où elle entendit au loin Beru et Gaelfe parler de fête. Décidément, on faisait la fête tous les soirs sur cette île !!! Elle abandonna à son triste sort le pauvre oiseau agonisant et accourut au campement pour aider aux préparatifs et surtout ne rien rater de la soirée.
+
+--- #39 · msg962288 · Mer 26 Oct 2011, 11:18 · Mrpolins (Mister Archipel)
+Jour 5
+Dé=1
+
+--- #40 · msg962291 · Mer 26 Oct 2011, 11:33 · Nad (Shaolanana)
+Jour 5
+
+La vie au campement s'était peu à peu organisée. Chacun utilisait tout son temps libre (et ils n'en manquaient pas) à améliorer leur abri de fortune et trouver de la nourriture.
+Parfois certains avaient un coup de vague à l'âme en repensant à leurs existences si bien remplies ailleurs......L'agitation, le stress, ses amis lui manquaient cruellement.
+Mais Nad avait décidé de rester positive en toute circonstance.......ce n'était pas ce crash qui allait lui briser ses rêves d'avenir.
+
+Une fois sortie de sa rêverie, elle entendit ses nouveaux amis d'infortune parler d'une fête. Cette fois-ci il ne fallait pas qu'elle la rate.
+Elle jeta vite fait un oeil aux réserves de nourriture et s'aperçut qu'ils allaient bientôt être à court.
+Elle prit une noix de coco coupée en deux pour lui servir de bol et se dirigea vers la jungle pour cueillir des baies.
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #41 · msg962294 · Mer 26 Oct 2011, 12:54 · Superfraise (Invité)
+[Jour 5]
+
+Hum cette jeune femme qui part cueillir des baies ne m'a pas l'air très au courant !
+Pourtant je leur avais dit de se méfier, nous sommes dans un environnement hostile, inconnu et... tropical ! Chaque plante peut révéler son potentiel dangereux !
+
+Naaaad reviens vite ! Il y a un technique pour savoir si une baie est comestible ou pas !
+
+"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+Voilà tu comprends mieux ?
+Maintenant tu peux y aller ! Non ne me remercie pas.
+
+--- #42 · msg962298 · Mer 26 Oct 2011, 13:48 · Gaelfe
+[Jour 5]
+
+Nad, excellente idée d'aller cueillir des baies. Choisis-les bien mûres! Et fais attention de ne pas les écraser en les transportant, c'est fragile. Ce serait pas mal si tu pouvais en ramener suffisamment pour qu'on puisse faire de la confiture. Prends pas les machins violets, ceux là, je les digère pas.
+
+Oui, Superfraise, vas-donc lui expliquer comment on fait pour les choisir. C'est important de ne pas s'empoisonner. Articule bien surtout! Faut qu'elle comprenne bien! T'as qu'a lui faire une démonstration, ce sera plus simple. C'est pas trop mal comme ça, Superfraise, mais mets-y davantage de passion et de conviction et ce sera parfait.
+
+Zeery, tu as raison de te reposer, tu as l'air exténué. Allonge-toi là. Voilà, c'est bien. Ferme les paupières. Ne respire pas trop vite. Détends- toi! Oui, c'est bien! Tu vas y arriver! Allez Zeery, allez Zeery, allez!!!
+
+*Surtout avoir l'air occupé quand on a décidé de...
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #43 · msg962299 · Mer 26 Oct 2011, 13:50 · Parangon (Invité)
+[Jour 5]
+
+Parangon avait rêvé de sa famille. Elle lui manquait. Un terrible mal de crâne lui vrillait les tempes. Il fallait se ressaisir ou périr. Les secours ne semblaient pas montrer le bout de leur nez.
+
+Une fête (encore une) était en prépartion.
+
+-Décidemment, ils passent leur temps à faire la fête ! C'est sans doute le seul moyen qu'ils aient trouvé pour ne pas penser. Où alors, ils sont heureux d'avoir quitté un peu leur monde et ils en profitent pour se lâcher une peu. Encore heureux qu'il n'y ait pas d'alcool. Mais qui sait, je les crois capables de tout. Quoi qu'il en soit, si je ne veux pas sombrer dans la déprime, il va falloir que je m'occupe. Je vais décorer un peu pour la fête de ce soir et installer quelques torches pour éclairer. Déplacer quelques banquettes...enfin...je verrai au fur et à mesure
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #44 · msg962308 · Mer 26 Oct 2011, 14:22 · john doe (Invité)
+[Jour 5]
+Pinaise ! JD se sentait à nouveau en forme après cette journée de récupération, il vieillissait, il le sentait bien .... Son corps mettait plus de temps à éliminer les excès que par le passé ...
+Ah le passé ... Pourquoi remontait-il à la surface ainsi ? Pourquoi ses souvenirs le torturaient-ils ... Si seulement il s'était montré sous un meilleur jour lors de la f..... Non, basta ! ça suffit !
+Les bavardages et les conseils incessant de la Patate commençaient à lui taper sur le système ...
+
+Oh dis la grosse ! Tu vas la boucler un peu avec tes conseils à la noix, t'es trop pas relou ...
+"Si vous voulez virer Gaelfe, envoyez 1 par sms au 36 777 !" Continue à me souler comme ça et tu va voir ....
+
+Comme une tornade, JD alla ramasser une pelle qui trainait et fit mine d'assommer la jeune femme. Puis il s'éloigna vers une clairière où il commença à
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #45 · msg962321 · Mer 26 Oct 2011, 16:46 · Zeery (Inahoderi - Team CII)
+[Jour 5]
+
+Pfff, j'en peux plus de me taper des aller-retours dans la jungle ! Aujourd'hui c'est farniente !
+
+"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #46 · msg962325 · Mer 26 Oct 2011, 17:06 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 5]
+
+Après cette nuit de la danse des indiens autour du feu, et de ces mets nourrissants préparés par ses compagnons, Beru007 s’endormit profondément et se réveilla le lendemain que bien plus tard lorsque le soleil était déjà au zénith. Elle s’aperçut que tous étaient déjà occupés à effectuer des tâches.
+
+Nad cueillait des fruits des bois avec beaucoup de précautions, pendant que Superfraise parlait dans le vide. A moins qu’elle essayait de communiquer avec les baies sans penser qu’elle risquait d’avoir une communication bien pauvre, à sens unique. Deux autres s’étaient retirés dans leur coin. John d’Oh creusait un trou énorme avec acharnement. Parangon était la seule qui était restée sur le campement mais elle était bien affairée à rendre leur campement encore plus beau.
+
+Beru007 rodait ça et là sans savoir ce à quoi elle pourrait bien s’occuper. Elle aperçut alors, au creux du pied d’un arbre, un pigeon qui ne s’envolait pas à son approche. Elle plissa des yeux et remarqua alors que ses tripes pendaient au sol et suivaient chacun de ses mouvements. Un sentiment de pitié envahit alors Beru007 qui s’agenouillait auprès de la bête blessée. Elle confectionna à l’aide de feuilles et de fines lianes qu’elle avait rapidement ramassées un bandage. Elle le plaça sur l’oiseau en repoussant ce qui trainait dans les entrailles ouvertes du volatile. Elle prit soin de lui en le forçant un peu à manger et à boire, en lui parlant doucement et en lui caressant ses longues plumes souillées par le sable et le sang.
+
+-"0.0.0.3" S'extasier devant un oiseau blessé (CT0) > Apporte 0 PC
+
+--- #47 · msg962353 · Mer 26 Oct 2011, 19:40 · Mrpolins (Mister Archipel)
+Alors que les neuf survivants tentent depuis déjà cinq jours de s'en sortir, il y a du remue-ménage dans les débris de l'avion.
+
+Sous les yeux éberlués des naufragés, une femme sort des décombres, vivante.
+
+Dine72 intègre la partie.
+
+Les habitants sont apeurés par cette femme qui semble mi-morte, mi-vivante. Elle semble toujours "dans les nuages", à part...
+
+De plus, les survivants s'inquiètent car le ciel a pris dès ce matin une drôle de teinte rouge, alors que le ciel était d'un gris uniforme. Quelque chose de mauvais s'apprête à venir embêter les dix survivants.
+
+--- #48 · msg962383 · Mer 26 Oct 2011, 20:41 · Kris14 (Shaolanom)
+[Jour 5]
+
+La veille, durant la soirée, Kris s'était gavé baies aux couleurs vraiment étranges. C'est alors qu'il avait remarqué Gaelfe, il avait tenté de l'approcher sans grand succès et au final il avait continué à se gaver de ces baies au goût aussi "tropical" que leur couleur.
+
+Sa nuit avait été bizarre, il avait rêvé d'elle, il n'avait rien fait pour ça. Il ne la trouvait pas vraiment belle mais il était persuadé qu'elle était faite pour lui.
+Il s'était réveillé joyeux ce matin là, la regardant à la dérobée. Toujours avec cet étrange sentiment que c'était Elle, pas une autre. Elle, son âme sœur.
+
+Il en était toujours à chercher comment l'aborder, sa tête lui tournait un peu et il avait l'impression de ne plus être vraiment lui même. C'est à ce moment là que la voix de John D'oh était venu lui vriller les tympans, il l'insultait à Elle. Son sang ne fit qu'un tour, et il ramassa une des bûches près du feu. John creusait ce qui ressemblait à une tombe, ça tombait à merveille, un sourire béat aux lèvres il s'approcha de lui et lui asséna un premier coup. Il rata le crâne et ne parvint qu'à le toucher au bras. Sa deuxième tentative se solda par un dérapage incontrôlé et il s'affala de tout son long par terre, se cognant la tête sur un rocher.
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+Lorsqu'il reprit enfin connaissance, en fin de journée, plusieurs personnes l'observaient et il se sentait complètement vidé. C'est alors qu'il comprit, les baies ne devaient pas vraiment être comestible. L'expérience avait été incroyable, mais il valait mieux éviter de réitérer l'exploit. Il regarda en direction de John D'oh, qui semblait lui en vouloir à mort de sa tentative de meurtre et s'éloigna, chancelant, aussi loin qu'il le pu du campement pour trouver un peu de viande.
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #49 · msg962423 · Jeu 27 Oct 2011, 02:37 · dine72 (Phi-Karaho)
+[Jour 1]
+
+C'était l'horreur! L'avion était en train de s'écraser! Des cris! Des pleurs! Mais qu'étais je venue faire dans cet avion?
+
+Neuf personnes étaient sorties de l'avion.
+Trop choquée, je n'avais su me manifester et personne ne m'avait vue. Quand je fus attirée à la nuit par la lueur du bucher, je n'osais me montrer mais pris quand même le temps de
+
+-"2.1.0" S’occuper du feu (CT2) > Apporte 1 PC
+
+[Jour 2]
+J'étais perdue dans un monde à part n'osant croire au cauchemar dans lequel je me trouvais et cachée dans l'avion, je passais la journée à
+
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+[Jour 3]
+Il y avait eu du bruit la nuit précédente.... Je n'étais toujours pas d'humeur à me mêler aux autres et les avait regardé s'amuser de loin.
+Mais ce matin, un nouvel élément me faisait revenir à la vie... Mon estomac me rappelait que lui était toujours vivant et qu'il allait falloir prendre des mesures. Je me mis à
+
+-"3.1.0.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+[Jour 4]
+Je ne voulais pas rester ici. Une seule solution, participer à l'effort collectif! En attendant de trouver le courage de me montrer, je décidais de
+
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+[Jour 5]
+Je ne pouvais plus reculer. Le bucher d'hier avait du en intriguer certains.
+Je pris mon courage à deux mains et sortis enfin de l'avion. Évidemment, les autres eurent du mal à m'accepter. Quelle impression pouvais-je leur donner?
+Au bout de quelques heures, j'essayais de me rapprocher d'eux et entrepris de
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+Cela suffirait-il?
+
+--- #50 · msg962427 · Jeu 27 Oct 2011, 07:42 · Ennoid (Répertorieuse Shaol')
+[Jour 5]
+
+Décidément l'endroit devenait de plus en plus étrange, une atmosphère lugubre régnait dans le campement malgré tous les efforts des rescapés pour organiser des repas et des fêtes afin de se changer les idées. Le comportement psychopathe de John D'oh était des plus troublants, et la mystérieuse apparition d'une nouvelle survivante semait le doute et la méfiance dans l'esprit d'Ennoid qui préféra s'éloigner des autres quelques heures, le temps d'une partie de pêche.
+
+- Salut Gaelfe ! Ooooh mais tu sembles drôlement occupée aujourd'hui toi ! Attention au surmenage quand même hein ! Dis tu me prêtes ta super canne à pêche ? Je sais pas si ce sont les effets du grand air mais moi aussi j'ai une soudaine rage de cuisses de grenouilles...
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #51 · msg962483 · Jeu 27 Oct 2011, 14:56 · Mrpolins (Mister Archipel)
+Alors que le sixième jour n'est pas encore commencé et quelques candidats tentent de dormir, des voix commencent à résonner dans leurs têtes.
+
+Ils se réveillent tous d'un coup et voient au milieu de leur campement ce qui ressemble à la silhouette d'un être humain. Le personnage est entièrement vêtu de rouge, jusqu'à la capuche qui englobe totalement son visage. Il tient dans sa main une sorte lumière qui émane puissamment dans l'obscurité de cette fin de nuit.
+
+C'est alors que vous comprenez que l'île est hantée...
+
+Voici les propositions indécentes du Diable.
+Le moyen est simple. Dès maintenant, je posterai à n'importe quel moment de la partie une proposition à un ou plusieurs joueur(s) en particulier. Le joueur aura le choix entre plusieurs options, et devra rapidement y répondre dans un post différent que ceux dans lesquels il joue.
+De plus, vous pouvez voir au début du topic qu'il y a un récapitulatif des propositions [http://forum.650km.com/index.php?topic=72124.msg961686#msg961686].
+
+--- #52 · msg962485 · Jeu 27 Oct 2011, 15:06 · Mrpolins (Mister Archipel)
+[Citer]
+Proposition indécente n°1
+Pour John Doe
+Tu as le choix entre:
+♦ ne pas jouer les jours 6 et 7
+♦ accepter qu'un indice sur ton métier soit révélé
+
+[Citer]
+Proposition indécente n°2
+Pour Gaelfe
+Tu as le choix entre:
+♦ ne pas jouer les jours 6 et 7
+♦ donner tes actions du jour 6 à Dine72 et jouer le jour 7
+
+--- #53 · msg962498 · Jeu 27 Oct 2011, 16:49 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 6]
+
+Beru007 restait perplexe devant l’apparition de cette femme sortant des débris de l’avion. Cette dernière était restée durant ses cinq derniers jours cachée. Comment avait elle bien pu vivre si proche d’eux sans qu’ils ne s’en aperçoivent ? Pourquoi était-elle si méfiante et si distante ?
+
+La couleur du ciel avait passé du gris au rouge. Cela épouvantait Beru007 qui se demandait bien ce qui se tramait. Était-ce des fumées volcaniques ? Cette île perdue était bien mystérieuse et les secours qui ne se manifestait toujours pas. Était-on à leur recherche ? L’avion avait bien du être déclarer comme disparu !
+
+Toutes ces interrogations changeaient leurs harmonies relatives des jours précédents en tensions qui s’accentuaient. Beru007 voulaient que les choses redeviennent comme auparavant et voulant que l’atmosphère soit supportable, elle proposa a ses compagnons de faire la fête.
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+Cela va-t-il permettre à Dine72 de se sentir plus à l’aise parmi les autres survivants ? Vont-ils oublié ce ciel si menaçant ?
+
+--- #54 · msg962508 · Jeu 27 Oct 2011, 17:19 · john doe (Invité)
+JD se sentit bizarre ...Il entendait des voix dans sa tête .. Encore son passé qui revenait le hanter dans ses rêves ...
+Non, ces voix étaient bien réelles, elles émanaient d'une silouhette diabolique ... L'émotion fut si forte que le pauvre JD s'évanouit pour 2 jours ...
+
+[Citer]
+Proposition indécente n°1
+Pour John Doe
+Tu as le choix entre:
+♦ ne pas jouer les jours 6 et 7
+
+--- #55 · msg962509 · Jeu 27 Oct 2011, 17:29 · Superfraise (Invité)
+[Jour 6]
+
+Franchement ça le fait pas ! Certains se démènent toute la journée pour aller chercher de la nourriture ou pour améliorer le campement. Et des taches vraiment ingrates !
+Et pendant ce temps, d'autre profitent du groupe, se nourrissent aux frais de la princesse et le pire c'est qu'au final ils comptent sur nous mais quand on fait pas comme ils veulent, ils nous engueulent !!
+
+"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+
+Ca ne va pas se passer comme ça ! On n'est pas là en camp de vacances !
+
+--- #56 · msg962511 · Jeu 27 Oct 2011, 17:34 · Zeery (Inahoderi - Team CII)
+[Jour 6]
+
+Après un peu de repos, me voilà reparti pour trouver la pitance de tous les jours. Cette fois-ci ce sera des fruits !
+
+"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #57 · msg962514 · Jeu 27 Oct 2011, 17:44 · Parangon (Invité)
+[Jour 6]
+
+Parangon se reveilla en sursaut, croyant entendre des voix aux intonnations lugubres.
+
+- Je ne suis quand même pas une bonne femme froussarde et supersticieuse. Les voix d'outre-tombe, ça n'existe pas.
+
+Et pourtant ! Les évènements et les gens devenaient de plus en plus bizarre.
+
+John avait pêté les plombs et tenté d'assommer Gaelfe avant d'aller creuser une tombe. Chris, lui, n'avait pas hésité à secourir sa princesse en tentant carrément de tuer John. Finalement, John était tombé dans les pommes, comme une donzelle. Zeery semblait vivre dans son monde, presque indifférent à tout. Il s'isolait souvent pour chasser ou ceuillir des fruits. Retournait-il à l'âge des cavernes ? Superfraise était toujours aussi maniaque et désespéré. Béru avait l'air d'avoir vu un fantôme ! Enno était l'une des rares personnes qui semblait garder la tête sur les épaules.
+
+Pour couronner le tout, une survivante était sortie des décombres au bout de 5 jours. Personne ne l'avait vue dans l'avion. Elle était maigre et en loques, les yeux hagards...elle ressemblait à un zombie.
+
+Le ciel était lugubre, et des ombres planaient sur le camp.
+
+Parangon s'adressa à la "foule".
+
+- Je sais qu'on approche d'Halloween, cette fête païenne, mais, je trouve que vous en faites un peu trop les gens.
+
+Parangon voulu savoir ce qu'il se passait exactement et décida qu'aujourd'hui, serait jour de farniente !
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #58 · msg962531 · Jeu 27 Oct 2011, 19:42 · Kris14 (Shaolanom)
+Jour 6
+
+Kris s'était à peu près remis de son dérapage psychologique de la veille. Bien qu'il incriminait les baies auprès de qui voulait bien l'entendre, il savait que sa crainte de ne jamais revoir ses amis et sa famille allait en grandissant. Et il n'était pas étonné d'avoir craqué et tenté de tuer JD.
+
+Il ne comprit pas tout de suite ce qui venait de se passer, mais en entendant une exclamation il tourna la tête et vit JD étendu. Il semblait dans une sorte de coma.
+
+Etait_il malade? Allait-il y passer. Il n'en savait rien, mais il valait mieux prévoir. Il prit la pelle que JD avait utilisé la veille et commença à creuser en surveillant ses arrières au cas où quelqu'un aurait une envie subite de l'assommer définitivement.
+Il sifflotait en travaillant et fit un petit geste et un sourire à la femme qui avait été assise dans la rangée de l'autre côté du couloir de l'avion, et qui venait de reparaitre seulement cinq jours après le crash.
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #59 · msg962539 · Jeu 27 Oct 2011, 20:43 · Nad (Shaolanana)
+Jour 6
+
+Que de bouleversements au campement en quelques heures, JD était devenu fou et agressif (certainement le fait d'être bloqué ici), Zeery n'était pas très sociable, Kris14 semblait comme drogué (où avait-il trouvé des substances illicites ?....ce n'était pas mes baies au moins....) et cerise sur le gâteau, un zombie était sorti de la carcasse de l'avion.
+Qui était ce dixième survivant ?
+
+Nad avait vraiment besoin de se retrouver au calme et de réfléchir à cette situation.
+Quelque chose d'étrange se passait ici.......des voix dans le lointain et des lueurs rougeâtres....était-ce son esprit qui lui jouait des tours ?
+Elle décida donc de s'éloigner du camp et de rejoindre Ennoid et Gaelfe. Toutes trois se lancèrent dans une partie de pêche assez amusante.
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #60 · msg962569 · Ven 28 Oct 2011, 02:18 · Ennoid (Répertorieuse Shaol')
+[Jour 6]
+
+La partie de pêche avec les filles avait été bien agréable, quoique peu fructueuse, mais le soleil se couchait, et l'heure était venue de rentrer. Aucune n'avait envie de rester seule loin du campement en pleine nuit... avec les angoissants évènements des derniers jours...
+
+Sur le chemin du retour vers le campement, Ennoid vérifia quelques collets...
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+... afin de trouver un peu de viande pour accompagner les quelques poissons pêchés durant la journée. Un bon surf & turf devrait détendre l'ambiance générale et redonner de précieuses forces à tous les naufragés.
+
+--- #61 · msg962570 · Ven 28 Oct 2011, 04:39 · Gaelfe
+[Jour 6]
+
+Gaelfe avait passé une étrange nuit : elle avait vu au beau milieu du camp apparaître le Père Noël! Oui, le père Noël avec son costume tout rouge!...mais sans sa jolie barbe... Et même qu'il lui avait parlé!
+
+* Cette île est magique!*
+
+C'est pourquoi, en se levant ce matin là, Gaelfe était heureuse. De plus, elle commençait à lier des amitiés avec certains survivants. Hier, John D'oh avait même essayé de l'amuser! Il s'était écrié :
+
+Oh dis belle gosse ! Tu vas bouger tes deux tes oreilles à la fois, t'es trop près du loup ...
+"Si vous voulez chavirer Gaelfe, envoyez 1 m&m's au 36 777 !"Diminue le poulet comme ça et tu vas à la foire ...
+
+Comment savait-il qu'elle adorait les énigmes? Et puis ce n'était pas tout! Il s'était dandiné comme une oie avec sa pelle et avait commencé à creuser un trou. C'est là que Kris avait bondit tel un bébé kangourou, et avec un bâton, il s'était mis à faire tout un tas d'acrobaties désopilantes. Gaelfe n'avait pas vraiment compris les règles de ce jeu mais il était très drôle et elle s'était promis d'y rejouer dès que l'occasion se présenterait.
+
+Aujourd'hui toutefois, elle avait envie de papoter entre filles. C'est avec joie qu'elle accompagna Nad et Enno à la pêche. Il fallait la voir, Nad, enfiler les appâts sur l'hameçon avec ses petits orteils musclés, tandis que ses mains étaient occupées à vider et nettoyer le poisson qu'elle venait de sortir de l'eau. Et tout ça en chantant gaiement "La balade du hanneton névrosé"... Quelle femme incroyable!
+
+Au bout d'un moment, Gaelfe eut une idée extraordinaire, une idée qui pourrait tous les sauver, une idée qui leur permettrait de rentrer très vite chez eux et de retrouver leur famille. Elle se hâta vers le campement quand les paroles du Père Noël lui revinrent en mémoire. Il fallait toujours écouter le Père Noël si l'on ne voulait pas que quand il descendrait du ciel avec ses jouets par milliers, qu'il oublie notre petit soulier.
+
+*J'espère qu'avant de partir, il va bien se couvrir : dehors il va avoir si froid...c'est un peu à cause de moi...*
+
+Elle renonça donc à mettre en œuvre son idée extraordinaire, tant pis, personne ne saurait jamais quel éclair de génie avait traversé son cerveau ce jour là...
+
+Avisant Dine, sous un arbre allongée, tenant en son bec un coquillage, Gaelfe lui tint à peu près ce langage :
+
+Oh Madamoiselle Dine,
+Que vous êtes jolie, que vous êtes divine,
+Sans mentir si votre bronzage,
+N'est pas un photomontage,
+Vous êtes le suffixe des notes de ce roi!
+
+A ces mots, Dine ne sentit plus ses doigts.
+Elle émit un sage "Gnèèèk????..." et en perdit la voix.
+Gaelfe fut ravie et dit:
+
+Vous bronziez, j'en suis forte aise,
+Et bien, bossez maintenant!
+
+[Citer]
+Proposition indécente n°2
+Pour Gaelfe♦donner tes actions du jour 6 à Dine72 et jouer le jour 7
+
+--- #62 · msg962616 · Ven 28 Oct 2011, 11:29 · Mrpolins (Mister Archipel)
+Jour 7
+Dé=3
+
+[Citer]
+Proposition indécente n°3
+Pour Nad
+Tu as le choix entre:
+♦ devoir faire une action PA pour pouvoir se présenter
+♦ devoir faire la tâche "combattre la bête des ruines"
+
+[Citer]
+Proposition indécente n°4
+Pour Parangon
+Tu as le choix entre:
+♦ gagner 2PA et perdre 2PC
+♦ gagner 1PC et ne jamais utiliser tes PA
+
+--- #63 · msg962643 · Ven 28 Oct 2011, 12:17 · Parangon (Invité)
+[Jour 7]
+
+Que se passait-il donc dans le campement ?
+
+Certains disaient qu'il était hanté. Parangon avait l'esprit trop logique pour croire aux fantômes. Et pourtant... Il se passait vraiment des choses bizarres. Gaelfe semblait possédée...elle racontait un peu n'importe quoi, elle semblait déconnectée de la réalité.
+
+Les autres cherchaient à fuir le campement et trouvaient pour prétexte de devoir faire des provisions pour s'éloigner.
+
+Mais, si le campement était hanté, était-ce bien prudent ? Qui pouvait savoir ce qui se cachait dans les bois alentours ?
+
+Une évidence s'imposait pourtant : une silhouette diabolique s'amusait non seulement à terroriser ses amis, mais elle se plaisait aussi tout déplacer.
+
+-Allons, reviens à toi, Parangon ! Ne te laisse pas abuser par ces hallucinations. C'est la chaleur, la faim, l'ambiance qui créent tout cela. Ranges et tu verras que tout rentrera dans l'ordre.
+
+Tiens ! voilà que je me parle à moi-même. Est-ce que je perds la tête, moi aussi ?
+
+Parangon se mit donc à la tâche pour éviter de trop penser.
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+[Citer]
+Proposition indécente n°4
+Pour Parangon
+Tu as le choix entre:
+♦ gagner 1PC et ne jamais utiliser tes PA
+
+--- #64 · msg962648 · Ven 28 Oct 2011, 12:26 · john doe (Invité)
+[HORS - RP]
+JD se sentait bizarre ...
+Il comatait, mais son esprit flottait au-dessus de son corps inerte et il voyait et entandait les rescapés vaquer à diverses occupations .
+Et cette couleur de ciel ... Tout ça n'était pas naturel mais très surnaturel ... Et qui était donc cet étrange bonhomme rouge ... Surement pas le Père-Noël comme l'avait supposé Gaelfe.
+
+--- #65 · msg962660 · Ven 28 Oct 2011, 13:17 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 7]
+
+Ca y est ! c’était la fin ! Tout les survivants étaient devenus fous! L’un creusait une tombe pour l’autre qui s’était évanouit et qui, dans un élan de rage incontrôlable avait essayé d’assommer le premier. Superfraise avait accusé tout ceux qui s’amusait et profitait des autres et Béru se sentait touchée avec les nombreuses fêtes organisées par ses soins. Parangon passait de l’état de sommeil paisible en extravertie ultra agitée annonçant la veille qu’on allait pas fêter Halloween.
+
+- "Je comptais pas fêter Halloween ici en tout cas"
+
+dit Béru dans un murmure inaudible ne comprenant pas les raisons des dires de Parangon. Celle-ci paraissait aujourd’hui bien inquiète à l’idée de devoir sortir du camp. Gaelfe, quant à elle, racontait clairement n’importe quoi. Tout d’abord, elle avait fait du charme à la pauvre Dine qui, tout doucement, s’habituait aux autres survivants, et ensuite elle lui botta l’arrière train pour qu’elle se plie aux tâches. D’autres avaient d’ailleurs besoin de justement se retrouver seuls, à pécher, à relever les pièges ou à réfléchir tranquillement.
+
+Toutes ces situations épouvantaient et énervaient Béru qui aurait voulu attendre les secours sans ennuis. Elle s’enquit alors, dans un moment choisi, de rassurer tout d’abord ses congénères et ensuite de leur demander de cesser toutes activités bizarres, tout conflits inutiles et toutes réactions irrationnelles.
+
+-"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+
+--- #66 · msg962762 · Ven 28 Oct 2011, 16:13 · Zeery (Inahoderi - Team CII)
+[Jour 7]
+
+L'apparition qu'ils avaient vu hier se mettaient à proposer de drôles de pactes à tout le monde. J'avais bien peur que mon tour arrive plus vite que prévu. Cette créature me faisant penser aux diable, je n'en menais pas large.
+
+Aussi, pour me dégourdir les jambes et occuper mon esprit, je repartais dans la jungle afin de chasser à nouveau et de relever les pièges que j'avais déposé ça et là.
+
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #67 · msg962814 · Ven 28 Oct 2011, 19:34 · Nad (Shaolanana)
+Jour 7
+
+Fini de rigoler, cette île était de plus en plus angoissante. Et les secours qui tardaient à arriver.
+Morte de trouille, Nad se mit à faire le tour du campement pour surveiller de quelconques attaques.
+A force de passer et repasser au même endroit, elle creusa un trou de la taille d'un homme.
+
+-"4.1.0" Veiller la nuit (CT4) > Apporte 1 PC
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+[Citer]
+Proposition indécente n°3
+Pour Nad
+Tu as le choix entre:
+♦ devoir faire une action PA pour pouvoir se présenter
+
+--- #68 · msg962819 · Ven 28 Oct 2011, 19:41 · Kris14 (Shaolanom)
+[Jour 7]
+
+Creuser une tombe, tenter d'assommer JD, mais qu'est ce qu'il lui était arrivé ces deux derniers jours. Fatigue, folie, surmenage, ou simplement une drogue quelconque, le mystère restait entier.
+
+Et maintenant voilà que le docteur Poche faisait son apparition dans le campement.
+Il semblait quand même moins gentil que dans ses souvenirs, mais bon après tout, le gens changeaient en vieillissant et pas forcément en bien. La preuve, la tante Adèle , qui était morte, la pauvre dans d'atroce souffrance, il y avait seulement deux mois. Elle avait toujours été le Bien incarné et puis elle avait pris sa retraite, et hop, voilà qu'était née une véritable mégère à qui rien ne plaisait.
+
+Kris se sentit en quelque sorte se poser délicatement sur le sol, il venait d'avoir une absence et de nombreux souvenirs qu'il pensait oubliés venaient de refaire surface.
+Il regarda autour de lui, a priori personne n'avait rien vu, chacun vaquait à ses occupations.
+
+Il s'approcha de Parangon qui rangeait et nettoyait le campement. Il la regarda faire un instant se rappelant d'autres souvenirs, bien plus bizarres que la tante Adèle. Des souvenirs de lui ou plutôt d'un autre lui. Quelqu'un qui ne supportait rien, qui avait fait vivre un véritable calvaire à son ex à cause de sa maniaquerie maladive. Il avait essayé de lui expliquer qu'il n'était plus lui même en cette période, c'était à cause de sa chute. La seule explication à sa chute qu'il avait trouvé à l'époque était un mouton de poussière, qui ressemblait à un visage avec un sourire perversement moqueur.
+S'en était suivi une véritable frénésie ménagère, ils devaient tous payer pour cet horrible mouton qui avait tenté de le tuer. Le moindre grain de poussière devait subir un juste châtiment.
+
+Et voilà que maintenant, perdu au milieu de nulle part il sentait son alter ego se réveiller et entrer en scène. Il avisa Parangon
+
+Mais c'est quoi cette manière de nettoyer, il en reste partout!! Là! Là et Là aussi et puis Là encore!!
+Bon laisse moi faire, je vais te montrer!
+
+Il se saisit d'une brosse à dent complètement usée et entama le Vrai nettoyage. Frottant énergiquement le moindre recoin, la moindre tache. La sueur perlant sur son front.
+
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+--- #69 · msg962834 · Ven 28 Oct 2011, 20:29 · Superfraise (Invité)
+[Jour 7]
+
+Les jours passent et personne ne semble venir nous sauver ! Et puis tout le monde devient fou sur cette île !!!
+
+"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+Par pitié, faites qu'un hélicoptère ou un avion passe par là et nous voit ! Une semaine seulement qu'on est là et je n'en peux plus !
+
+--- #70 · msg962897 · Sam 29 Oct 2011, 00:34 · Gaelfe
+[Jour 7]
+
+Le campement était en effervescence aujourd'hui! Une vraie fourmilière! Enfin presque car les fourmis criaient beaucoup moins fort quand même.
+Oui, quelque chose se préparait, Gaelfe en était sûre. Sûrement encore un coup du Père Noël...Pour en avoir le cœur net, elle décida de mener son enquête.
+Elle se mit à arpenter le campement à la recherche d'indices.
+
+* Hum, hum... du sable, beaucoup de sable, des tonnes de sable...Bizarre, bizarre...*
+
+Elle finit par heurter John D'oh. Comme il ne bougeait pas, elle pu l'examiner à son aise. Il avait de petites touffes de poils qui s'échappaient de ses narines et de ses oreilles mais même si elle trouvait ça plutôt joli, il lui sembla que ça n'avait que peu de rapport avec l'affaire qui la préoccupait.
+Elle poursuivit donc son investigation. Hélas, elle se rendit vite compte qu'elle arrivait trop tard : Parangon et Kris étaient déjà passés par là.
+
+*Ah, ah, on essaie de maquiller la scène du crime?...*
+
+En tous cas, ils avaient balayé tout espoir de dénicher une preuve digne de ce nom. Il fallait donc aller ailleurs.
+En chemin, elle croisa Beru qui avait l'air d'en savoir pas mal sur la question. Elle nota donc avec attention tout ce que la jeune femme lui disait. "Activités bizarres", "conflits inutiles", "réactions irrationnelles"... Cela venait confirmer ses soupçons. Avant de partir, elle lui glissa à l'oreille :
+
+Vous êtes un témoin capital, Beru. Vous courez un grave danger mais ne vous en faites pas, demain, je vous envoie mon équipe d'intervention pour une surveillance rapprochée vingt-quatre heures sur vingt-quatre. En attendant, tenez-vous sur vos gardes et pas un mot. Tout ce que vous direz pourra être retenu contre vous. Vous pouvez faire appel à un avocat. Croix de bois, croix de fer, si je mens, je vais en enfer.
+
+Il était grand temps de changer de technique. Un peu d'action, que diable! Elle allait infiltrer la base ennemie. Mais il lui fallait être prudente. Le moindre faux pas et sa couverture serait grillée. La subtilité, c'était la clef d'un interrogatoire réussi.
+
+Le suspect lui tournait le dos. Elle s'approcha et lui lança d'un ton nonchalant :
+
+Yo, Superfraise, ça boum? C'est top méga cool de faire cramer des trucs, pas vrai, man? On est là, quoi, tous les deux , tranquille, et on papote, quoi. Ça l'fait grave, t'as vu. C'trop d'la balle, truc de ouf, mec, comment je kiffe!
+
+*Voilà c'est bien ça, chuis en train de gagner sa confiance, là...Mais qu'est-ce que...? Bon sang mais c'est bien sûr!*
+
+Elle détala à toute allure vers l'orée du bois. Ce qu'elle venait de voir la bouleversait. Elle avait fait fausse route depuis le début. Mais comment avait-elle pu être aussi aveugle?
+
+Elle reprit son souffle. La coupable se tenait devant elle, immobile, la toisant avec un petit air méprisant. La tension était palpable. Le moment était crucial. Ce soir, peut-être, justice serait rendue et un criminel dormirait derrière les barreaux. L’avenir de l'île reposait sur ses épaules. Elle n'avait plus droit à l'erreur...
+
+La voix tranchante comme un couperet, Gaelfe abattit sa dernière carte :
+
+Alors, que faisiez-vous hier soir entre 22h16 et 23h37, Madame la fougère?
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #71 · msg962898 · Sam 29 Oct 2011, 03:17 · dine72 (Phi-Karaho)
+[Jour 6]
+
+Tous avaient plutôt été sympas avec moi, même si... et je les comprenais... mon arrivée, enfin plutôt ma sortie de l'avion, 5 jours après le crash était plus que surprenante!
+
+On avait même organisé une fête le soir de ma venue. Ça m'avait bien plu mais l'apparition surprise d'un homme en rouge tout illuminé en pleine nuit avait réveillé mes angoisses. Au petit matin, ma mélancolie m'avait repris et je m'étais un peu mise à l'écart.
+
+J'avais quand même remarqué le sourire et le petit geste d'un des passagers! En pleine introspection devant un coquillage, je fus brusquement ramenée à la réalité ...
+
+Oh Madamoiselle Dine,
+Que vous êtes jolie, que vous êtes divine,
+Sans mentir si votre bronzage,
+N'est pas un photomontage,
+Vous êtes le suffixe des notes de ce roi!
+
+A ces mots, je ne sentis plus mes doigts et émit un sage "Gnèèèk????..."
+La suite fut claire :
+
+Vous bronziez, j'en suis forte aise,
+Et bien, bossez maintenant!
+
+Je ne sais si l'homme à la capuche rouge de la nuit avait pris possession de mon corps mais je ne pus m'empêcher de m'activer brusquement et entrepris de
+
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+Fallait-il remercier la chanteuse?
+Mais prise de frénésie et comme télécommandée, je n’eus le temps de lui adresser la parole. Je ne cessais de m'agiter et toute la journée, je courus après du petit bois, je ventilais, j'aérais, je remettais du bois... Pour le dire en un mot, je passai la journée à
+
+-"2.1.0" S’occuper du feu (CT2) > Apporte 1 PC
+
+Puis brusquement en fin d'après midi, d'un coup d'un seul, tout s'arrêta! Je m'écroulais sur un rocher et et me mis à
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #72 · msg962899 · Sam 29 Oct 2011, 03:28 · dine72 (Phi-Karaho)
+[Jour 7]
+
+Mais que se passait-il aujourd'hui? Cris, ménage de printemps, errements divers.... Une seule semblait plus calme mais était ce vraiment bon signe? C'était celle qui m'avait chanté une comptine hier... et aujourd'hui, elle semblait vouloir prendre à partie une fougère!!!
+
+J'étais trop fragile émotionnellement pour supporter tout ça! Une seule solution pour moi, trouver une activité apaisante.... Je décidais de partir
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+En plus, je ramènerai de quoi manger... Cela aiderait peut-être à ramener le calme?
+
+--- #73 · msg962929 · Sam 29 Oct 2011, 11:36 · Zeery (Inahoderi - Team CII)
+[Jour 8]
+
+Les jours se suivent et se ressemblent, encore et toujours ramener de la viande pour tout le monde !
+A ce rythme là allait-il rester assez d'animaux pour les nourrir tous ? Surtout que certains avaient un appétit un peu trop développé...
+
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #74 · msg962934 · Sam 29 Oct 2011, 11:47 · john doe (Invité)
+[Jour 8]
+Ce matin là ,JD se réveilla avec une sensation bizarre ... Plus d'odorat... Plus de bruits ... Et ses narines qui le démangeaient ... Il se regarda dans les restes d'un hublot en guise de miroir : mon dieu ! Quelqu'un lui avait fourré du persil dans le nez et les oreilles !
+
+Son intuition lui soufflait que Gaelfe était la responsable de ce crime de lèse-JD. Sans réfléchir, il saisi un bout de verre et se rua vers la coupable en hurlant comme un sauvage .
+
+GAEEEEEEEEEEEELFE ! Je vais te réduire en purée!
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #75 · msg962940 · Sam 29 Oct 2011, 12:00 · Parangon (Invité)
+[Jour 8]
+
+Parangon n'avait pas apprécié que Kris vienne critiquer sa manière de nettoyer le campement.
+
+- Dis-donc toi, tu crois pas que tu aurais mieux fait de me donner un coup de main plus tôt, au lieu de venir repasser derrière moi .... Puisque tu le prends comme ça, je te laisse terminer, j'ai besoin de faire autre chose
+
+Après les critiques de Kris, voilà tit pas que Gaelfe, qui maintenant se prenait pour un enquêteur, l'accusait de vouloir dissimuler des preuves ?!
+
+- Des preuves de quoi ? J'arrête pas d'astiquer et de nettoyer et c'est comme cela qu'on me remercie. Dommage qu'il n'y ait pas un prêtre, je lui demanderai de t'exorciser. Tu perds complètement la tête ma pauvre. C'est quoi cette manie de parler aux plantes ? C'est ce mauvais esprit qui a pris possession de toi ?
+
+Aujourd'hui, n'était pas un bon jour pour Parangon. Est-ce que tous allaient lui faire des reproches ? Est-ce que ce fantôme avait décidé de l'éliminer ? John était en pleine crise de démence, ce qui n'augurait rien de bon.
+
+Parangon devait absolument s'éloigner du camp et décida donc, pour une fois de sortir faire un tour en forêt.
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #76 · msg962946 · Sam 29 Oct 2011, 12:06 · Superfraise (Invité)
+[Jour 8]
+
+Plus d'une semaine que nous sommes là et les secours ne sont toujours pas là !
+Je crois que nous resterons ici pour toujours alors il faut s'y faire et s'arranger pour que notre campement devienne notre maison.
+
+On va commencer par tout nettoyer, oui voilà, comme ça ! Hop j'attrape cette petit brosse et c'est parti !
+
+"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+Surtout qu'avec les porcs avec lesquels je vis, il y en a de partout, regardez moi ça, des morceaux de viande et des restes de fruits qui trainent partout par terre.
+
+Houlà, ça sent la fouine là ! Ah mais c'est normal, j'approche du coin de JD ! Quelle porcherie ici alors ! Ah si seulement j'avais mon Fait-Braise, il me manque, au moins ça sentirait meilleur !
+
+Bon, et avec tout ce bois que j'ai brûlé, il y a des cendres de partout et bien sûr, c'est qui qui doit les enlever alors qu'il s'est tué à la tâche pour le faire ? C'est kiki !
+
+Si ça continue, je vais partir me faire mon propre campement ailleurs ! Je vais demander à Zeery de venir avec moi, il pourrait m'être utile à la chasse. Bon ok, il ramène pas souvent des trucs, mais il a la technique ! Ah et parangon aussi, elle m'a l'air assez soigneuse par rapport aux autres !
+
+--- #77 · msg962947 · Sam 29 Oct 2011, 12:21 · Nad (Shaolanana)
+Jour 8
+
+Aujourd'hui, Nad avait décider de se reposer et de regarder les autres s'agiter.
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #78 · msg962951 · Sam 29 Oct 2011, 13:59 · dine72 (Phi-Karaho)
+[Jour 8]
+
+C'était à se demander s'il n'y avait pas un mauvais esprit sur ce campement?
+D'un autre côté, le simple fait de s'être crashé dans un lieu perdu au milieu de nulle part, pouvait suffire à expliquer les lubies des uns et des autres. Cela risquait de mal se terminer...
+Je ne souhaitais de mal à personne mais je trouvais qu'il fallait être prêt à tout et je me mis à
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #79 · msg963039 · Sam 29 Oct 2011, 16:20 · Kris14 (Shaolanom)
+Jour 8
+
+Ma brosse à dent!! Pourquoi tu m'as pris ma brosse à dent??
+
+Kris s'était approché de Superfraise alors qu'elle nettoyait des restes de nourriture de la veille.
+Son envie de tout récurer ne l'avait pas quitté, il s'était couché la veille en planifiant déjà où il devait nettoyer aujourd'hui. Tout devait être nickel à ses yeux, il fallait que la moindre feuille brille de mille feux.
+Mais voilà qu'on lui avait pris l'unique brosse à dent qui restait.
+
+Je veux ma brosse à dent!!!
+
+Il éclata en sanglot.
+
+Il resta un long moment à geindre comme un mioche, puis il se leva et commença à faire les cent pas. Il fallait qu'il nettoie, ou qu'il range, il devait le faire, c'était plus fort que lui.
+Qu'il range voilà, c'est ça qu'il allait faire, mettre de l'ordre. Chaque chose à sa place et chaque place a sa chose.
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #80 · msg963041 · Sam 29 Oct 2011, 16:48 · Mrpolins (Mister Archipel)
+[Citer]
+Proposition indécente n°5
+Pour Ennoid
+Tu as le choix entre:
+♦ obtenir un indice sur le métier de la personne de ton choix et ne pas jouer le jour 8
+♦ jouer un double-dé le jour 8 et donner un indice sur ton métier à tous.
+Précision: cela signifie que si tu choisis de faire l'action "chasser un pigeon", tu auras cette action comptabilisée en double. Pour les indices de métiers, c'est bien entendu moi qui décide quel indice sera dévoilé sur ton métier si tu choisis la seconde option.
+
+[Citer]
+Proposition indécente n°6
+Pour Beru007
+Tu as le choix entre:
+♦ obtenir un indice sur le métier de deux personnes de ton choix et donner 2PC à ces deux même personnes (tu perds 4PC)
+♦ donner un indice sur ton métier à tous et prendre 1PC à quatre personnes de ton choix (tu gagnes 4PC)
+Précision: cela signifie que si tu choisis la solution 2, tu prendras 1PC à quatre personnes différentes (tu ne peux pas en prendre 2 à Gaelfe, par exemple) et je déciderai quel indice sera dévoilé sur ton secret.
+
+--- #81 · msg963139 · Sam 29 Oct 2011, 23:37 · Gaelfe
+[Jour 8]
+
+GAEEEEEEEEEEEELFE ! Je vais te réduire en purée!
+
+*Hihihi, une partie de trape-trape!*
+
+Gaelfe entama une course folle. Elle courait à toute allure, bondissait au dessus des obstacles, virait brusquement à droite puis à gauche.
+
+* Allez, galope, petit poney, galope! Va aussi vite que le vent!*
+
+Ivre de vitesse et de liberté, elle aurait pu continuer longtemps. Mais elle eut un peu pitié pour John d'oh. Le pauvre devait s'arrêter fréquemment pour reprendre son souffle. En le voyant peiner de la sorte, écarlate et trempé de sueur, elle décida d'arrêter. Il n'était pas de la première jeunesse et elle avait peur qu'il fasse un malaise cardiaque ou qu'il se casse le col du fémur en tombant. Elle le laissa donc se reposer là et repartit vers le campement.
+
+C'est là qu'elle vit Kris qui avait l'air d'avoir un gros chagrin. Trés triste pour lui, elle réfléchit au moyen de lui remonter le moral. Elle se souvint alors de quelque chose :
+
+Tu sais Kris, quand j'étais petite, j'avais une copine. Ben c'était pas rigolo, parce qu'elle pouvait jamais venir jouer. Fallait tout le temps qu'elle fasse des trucs tout nuls comme balayer, astiquer les cuivres, laver les chaussettes sales... On racontait dans le village que c'était à cause de sa méchante belle mère mais moi, j'voyais bien que ça lui plaisait en fait. D'ailleurs la seule fois où elle est venue chez moi, elle a même pas voulu jouer à mettre des chaussettes au chat - moi j'adorais mettre des chaussettes au chat: il marchait tout bizarre et il s'cognait dans les murs. Elle m'a forcé à ranger ma chambre en chantant "Juste un morceau de sucre qui aide la mèd'cine à couler, la mèd'cine à couler". C'était sa nounou qui lui avait appris ça, une femme qui me faisait peur avec son parapluie.
+Après je l'ai plus invité, je préférais jouer avec mon autre copine à celle qui ferait semblant de dormir le plus longtemps possible. Elle me gagnait toujours d'ailleurs... Ou alors, j'allais ramasser des haricots avec mon copain Jack. Et quand j'étais toute seule, je construisais des cabanes avec de la paille ou des bouts de bois ou des cailloux pour mes trois petits cochons.
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+Bon enfin, pour ma copine, tu sais, celle du début, qui adorait son plumeau à poussière ben il y a 5 ans, il y a eu un bal et elle a fait le mur pour y aller. Et puis chais pas trop, y a eu une histoire de citrouille et de chaussure et elle a épousé un prince. Bon, elle est toujours un peu névrosée côté ménage mais au moins plus personne ne se moque d'elle. Du moins, pas devant elle en tous cas. C'est ça qu'est chouette quand t'es une princesse.
+
+Alors, tu vois, c'est pas grave, Kris, ça arrive à d'autre gens de faire des choses étranges,faut pas pleurer.
+Hé, mais j'ai une idée! On pourrait organiser un bal ce soir!
+
+Et p'têtre même que si on trouve une citrouille et une chaussure, toi aussi, tu deviendras une princesse!
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #82 · msg963206 · Dim 30 Oct 2011, 12:06 · Mrpolins (Mister Archipel)
+Jour 9
+Dé=1
+
+[Citer]
+Proposition indécente n°7
+Pour Zeery
+Tu as le choix entre:
+♦ pactiser avec le diable et gagner 1PA
+♦ gagner 3PA
+
+[Citer]
+Proposition indécente n°8
+Pour Superfraise
+Tu as le choix entre:
+♦ pactiser avec le diable et gagner 1PC
+♦ gagner 3PC
+Précision: si vous choisissez "pactiser avec le diable", vous verrez après quel est le résultat!
+
+--- #83 · msg963209 · Dim 30 Oct 2011, 12:15 · Parangon (Invité)
+[Jour 9]
+
+Parangon avait beaucoup apprécié sa première sortie dans les bois ! Au camp, les choses ne semblaient pas s'arranger. La folie semblait gagner tout le monde.
+
+Dine, la miraculée sombrait dans la morosité et s'était mise à creuser une tombe. Allait-elle se suicider ? Allait-elle trucider l'un d'entre nous ?
+
+Gaelfe délirait de plus en plus et la rage de John s'amplifiait.
+
+Nad avait les yeux dans le vague et restait immobile.
+
+Kris était obsédé par son besoin de propreté et s'acharnait à vouloir que tout brille. Comment pouvait-il espérer faire briller des objets alors qu'on ne voyait même pas le soleil. La seule chose qui brillait ici, c'était cet espèce de diable rouge.
+
+Vraiment, c'était de moins en moins rassurant. Qu'allait-il nous tomber dessus ?
+
+Parangon décida que le mieux était encore de retourner en forêt et affronter des êtres qui existaient vraiment et qui, eux, au moins ne déliraient pas.
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #84 · msg963210 · Dim 30 Oct 2011, 12:16 · john doe (Invité)
+[Jour 9]
+Après sa course effrénée pour essayé de trucider Gaelfe, il s'était écroulé ivre de fatigue et de hargne et s'endormit ...
+Peu après midi, il ouvrit enfin les yeux. Il avait très faim et ne vit aucun reste de repas.
+Il ramassa une besace et suivi Parangon dans la forêt pour
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #85 · msg963231 · Dim 30 Oct 2011, 14:12 · dine72 (Phi-Karaho)
+[Jour 9]
+
+Une fête? Une fête!!!
+
+Quelle bonne idée! Ne plus penser à rien... Danser à en perdre la tête... Voilà ce que j'avais fait toute la nuit.
+Le résultat ne s'était pas fait attendre. Le lendemain plus raplapla que moi... On pouvait pas trouver!
+
+Je passais la journée à
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #86 · msg963273 · Dim 30 Oct 2011, 17:47 · Kris14 (Shaolanom)
+[Jour 9]
+
+Kris avait frotté, nettoyé, balayé, astiqué et au final il n'y avait plus rien à laver, plus rien à arranger. A ses yeux, il n'y avait plus rien à faire. Il fallait salir, il fallait trouver des taches, et c'est là qu'il l'avisa, le petit buisson rempli de baies "rouges qui tache". Juste ce qu'il fallait, s'ils prenaient leur repas avec ça ils se saliraient, il ne pouvait en être autrement.
+Il se précipita vers l'endroit et commença à
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+Une fois ceci fait il les laissa bien en vue, il fallait que les autres les voit, il fallait qu'ils en mettent partout comme on fait en général lorsque l'on mange des mûres. Après il pourrait reprendre son nettoyage.
+
+Mais son esprit vint le perturber, nettoyer ces taches à l'eau risquait d'être impossible. Si seulement il avait son flacon de nettoie-tout de la Mère Frott-Frott, alors là il serait aux anges.
+Un supermarché, il lui fallait un supermarché. Il se dirigea prudemment vers la forêt à la recherche d'une supérette tropicale.
+
+-"2.0.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+Trop absorbé par sa folie ménagère pour réfléchir au fait que le petit bonhomme rouge, qui devrait d'ailleurs porter au pressing cet étrange manteau tout défraichi, avait proposé des choses étranges à chacun de ses co-naufragés et qu'il ne restait plus que Dine et lui qui n'avaient pas eu affaire à l'étrange créature.
+
+--- #87 · msg963368 · Dim 30 Oct 2011, 21:11 · Gaelfe
+[Jour 9]
+
+Quelle nuit de folie! Gaelfe avait dansé la gigolette fiévreuse et le mambatou acrobatique sans jamais prendre de pause et pourtant, elle se sentait en pleine forme.
+
+Bon, les copains, j'vais nous construire un petit palais d'été en écorce de cocotier. Ensuite, je déblaierais un bout de la forêt pour notre futur terrain de golf. Puis je vous tricoterais à tous des bonnets en feuilles de bananier car les nuits sont de plus en plus fraiches. Et si j'ai le temps, je...Zzzzz
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #88 · msg963369 · Dim 30 Oct 2011, 21:13 · Zeery (Inahoderi - Team CII)
+[Jour 9]
+
+Voilà l'être maléfique qui s'avance vers moi, je blanchis peu à peu et sans son souffle sur moi, il me propose un pacte.
+J'hésite puis finalement j'accepte.
+Puis je pars me justifier auprès des autres, tu sais si j'ai accepté c'est car...
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+[Citer]
+Proposition indécente n°7
+Pour Zeery
+Je choisis:
+♦ pactiser avec le diable et gagner 1PA
+
+--- #89 · msg963370 · Dim 30 Oct 2011, 21:22 · Nad (Shaolanana)
+Jour 9
+
+A chaque fois c'était la même chose, dès qu'elle prenait le temps pour se reposer, elle se sentait coupable par la suite.
+C'est donc d'un pas décidé qu'elle se dirigea vers la mer pour guetter un navire.
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #90 · msg963378 · Dim 30 Oct 2011, 22:05 · Superfraise (Invité)
+[Jour 9]
+
+Horreur ! Voilà que le diable vient faire un tour sur l'île maintenant ! Horreur ! Il s'approche de moi ! Il se penche au dessus de ma tête et me sussure à l'oreille quelques phrases. Il veut que l'on pactise ensemble ! Je me mets à transpirer à grosses gouttes puis finalement
+
+[Citer]
+Proposition indécente n°8
+Pour Superfraise
+
+♦ pactiser avec le diable et gagner 1PC
+
+Ce pacte pourrait bien me permettre la survie comme me mener à ma perte !
+Tout cela pourrait bien mal finir :
+
+"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+On n'est jamais trop prudent !
+
+--- #91 · msg963397 · Lun 31 Oct 2011, 00:52 · Mrpolins (Mister Archipel)
+[Citer]
+Proposition indécente n°9
+Pour Tous
+Le meilleur texte écris pour les jours 10 et 11 (et uniquement ces jours-là) sera récompensé par 2PC et 2PA. Les critères de notation sont:
+♦ la langue française
+♦ le ton (humour, etc...)
+♦ l'originalité
+♦ mais pas sur la longueur!
+
+[Citer]
+Proposition indécente n°10
+Pour Kris14
+Tu as le choix entre:
+♦ pactiser avec le diable
+♦ voler 2PC à Dine72
+
+[Citer]
+Proposition indécente n°11
+Pour Dine72
+Tu as le choix entre:
+♦ pactiser avec le diable
+♦ voler 2PC à Kris14
+Pour les propositions concernant Dine et Kris, vous devez me donner la réponse en MP et ne pas vous concerter, sinon c'est pas marrant!
+
+--- #92 · msg963417 · Lun 31 Oct 2011, 10:37 · Parangon (Invité)
+[Jour 10]
+
+Parangon se souviendra toute sa vie de cette chasse à l'ours.
+L'ours était là ! Belle bête ! Il ne restait plus, à Parangon, qu'à l'attirer dans la fosse hérissée de pieux.
+
+Soudain, des éclairs zébrèrent le ciel dans un grand fracas, et l'ours prit la parole.
+
+- Salut p'tite tête ! Alors on chasse ? Mouhahaha ! Je te propose un échange : tu me donnes tes fringues et je te laisse repartir. Je veux faire un farce à Maman Ourse, tu comprends !
+
+- Euh ! Mais...vous ne rentrerez jamais dans mes vêtements.
+
+Voilà que Parangon dialoguait avec un ours....
+
+- Ahahahah ! c'est ce que tu crois, petite chose. Tu sais quel jour nous sommes ? Le jour où tout est possible. GRAOUUHH !!!
+
+- Ok ! ok ! Mais, je ne peux pas me promener à poil. Vous me donnez votre fourrure en échange ?
+
+- On fait de l'humour. Presses-toi, je n'ai pas que ça à faire.
+
+Tremblant jusque dans les tréfonds de son âme, Parangon céda et se retrouva complètement à poil. Ses vêtements s'adaptèrent parfaitement à la taille de l'ours.
+
+John était dans les parages et il fallait rentrer au camp. Parangon se couvrit donc de feuilles de bananier.
+
+Au camp, les gens étaient pris de panique, courraient dans tous les sens et hurlaient
+
+- Ils ont passé un pacte avec le diable, ils ont passé un pacte avec le diable......
+
+L'ours serait-il le diable ? La folie me guette, je ne veux pas devenir aussi cinglés que les autres. Nous avons besoin d'aide, vite, avant que le ciel nous tombe sur la tête.
+Parangon monta sur la plus haute dune et se mit à surveiller l'horizon
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #93 · msg963420 · Lun 31 Oct 2011, 10:54 · john doe (Invité)
+Jour 10
+La veille, JD n'avait rien pris dans ses pièges. Il était retourné au camp et avait écouté poliment Zeery raconter ses bobards, mais finalement il avait sombré dans un sommeil agité ...Toujours ses vieux démons qui revenaient le hanter (NDR : j'dis pô ça pour le diable hein ... si tu me lis ... ) . Dans ses rêves, il se revoyait devant la foule en délire qui l'acclamait et puis le chaos, l’horreur, le cauchemar ...
+Le réveil fut douloureux, embrumé. D'ailleurs ne rêvait-il pas encore ?
+Parangon courait nue couverte de feuilles de bananier, vers la dune...
+JD se frottait les yeux. Non il ne rêvait plus . Encore une fois, il la suivi, bien décidé à avoir une conversation avec elle (en plus elle lui plaisait bien).
+Il s'approcha doucement de la dame en se raclant la gorge ...
+
+S'cuse-moi Parangon, je peux te parler ? Tu fais quoi dans cette tout nu ... euh .. tenue ? Enfin t'es pas obligée de répondre, ça ne me regarde pas ...
+Sinon je ne t'ai pas dis ce que je faisais avant ...
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #94 · msg963423 · Lun 31 Oct 2011, 11:35 · Superfraise (Invité)
+[Jour 10]
+
+Je ne veux pas travailler, je ne veux pas déjeuner, je veux juste rentrer chez moi et puis je
+
+"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #95 · msg963430 · Lun 31 Oct 2011, 11:59 · Kris14 (Shaolanom)
+Jour 10
+
+Kris fut réveiller par une voix suave chuchotant dans ses deux oreilles à la fois, ou alors était-ce directement dans sa tête. Il ne comprenait pas ce qu'on lui disait, son cerveau était fixé sur autre chose, son comportement des derniers jours.
+
+Quelque chose n'allait pas en lui depuis quelques jours, il se rappelait vaguement avoir eu envie de tout nettoyer, et surtout qu'il avait tout nettoyé, frotté, récuré dans les moindres recoins. Il ne sentait plus ses bras et ses jambes tellement il s'était activé.
+
+Comment cela s'était-il terminé la dernière fois?
+Il tenta de se souvenir, en vain. La seule image qui lui venait en cet instant en tête était ce petit chaperon rouge version film d'horreur qui était apparu il y a quelques temps.
+Était-ce lui la cause de de cet étrange comportement? L'un des naufragés l'avait dit clairement, il allait pactiser avec cette étrange cousin de Méphistophélès.
+Mais voilà, il semblait qu'aujourd'hui c'était le tour de Kris de faire un choix.
+
+Il ouvrit lentement les yeux. Et poussa un hurlement apeuré. Le petit chaperon rouge se tenait devant lui, un sourire sadique et des flammes au fond des yeux. Il le regardais fixement.
+
+Ne me mangez pas, s'il vous plait, j'ai très mauvais goût. Ce n'est pas moi qui ai mangé votre Mère-Grand. sa voix tremblait, il sentait sa dernière heure venue.
+
+La créature réitéra alors une nouvelle fois les propositions qu'il lui faisait.
+Kris allait de plus en plus mal, il devait choisir, il le savait, il n'avait pas le temps de réfléchir aux conséquences de son acte, il se sentait sombrer.
+Dans un souffle il donna son choix à la créature et tomba dans un sommeil comateux pour une bonne partie de la journée.
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #96 · msg963470 · Lun 31 Oct 2011, 14:22 · Ennoid (Répertorieuse Shaol')
+[Jour 7]
+
+Mais où était donc passée Ennoid ? Craignant la folie passagère de certains survivants, cette dernière avait préféré passer ses journées bien planquée dans les profondeurs de la forêt. Errante et affamée, elle avait marché pendant des heures, traversant clairières, ruisseaux, collines et marais, avant de finalement trouver un buisson plein de petits fruits aussi rouges qu'appétissants...
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+Repue, elle se coucha en boule sous le buisson et fit la sieste.
+
+[Jour 8]
+
+[Citer]
+Proposition indécente n°5
+Pour Ennoid
+♦ jouer un double-dé le jour 8 et donner un indice sur ton métier à tous.
+Elle se réveilla le lendemain matin, consciente qu'elle devait retourner au campement au cas où les secours arriveraient enfin. Mais avant de partir, elle fit à nouveau le plein de fruits.
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+Mais comme elle commençait à se sentir un peu faible, elle décida d'arrêter quelques heures au bord du ruisseau pour pêcher. Un bon repas protéiné lui permettrait de retrouver les forces nécessaires pour rejoindre le campement.
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+[Jour 9]
+
+Décidément, elle avait le chic pour s'endormir n'importe où ! Après un copieux repas de poissons elle s'était assoupie et avait une fois de plus passé la nuit hors du campement. Craignant que les autres commencent à s'inquiéter de son absence, elle pêcha un poisson pour la route...
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+... puis reprit sa marche vers le campement. Désorientée, elle eut bien du mal à trouver la direction qu'elle devait suivre pour retrouver ses compagnons.
+
+[Jour 10]
+
+Elle marcha jour et nuit pour retrouver la plage, et ne s'arrêta que quelques minutes à peine pour venir en aide à un pauvre oiseau qui, blessé à l'aile, n'arrivait plus à rejoindre son nid.
+
+-"0.0.0.3" S'extasier devant un oiseau blessé (CT0) > Apporte 0 PC
+
+Et elle déboucha enfin sur la plage. Heureuse, elle rejoignit d'un pas rapide les autres rescapés pour savoir ce qui c'était passé ces derniers jours dans le campement.
+
+--- #97 · msg963483 · Lun 31 Oct 2011, 15:30 · Gaelfe
+[Jour 10]
+
+Ce matin là, en ouvrant ses paupières, Gaelfe eut la peur de sa vie : une créature échevelée, à la peau glabre, traversait le campement. D'étranges excroissances végétales poussaient de manière aléatoire sur ce qu'il semblait être un corps féminin.
+Quelle horreur! Paniquée, Gaelfe se leva d'un bond et se mit à hurler en agitant ses bras grêles :
+
+Alerte rouge! Code 342! Danger, danger! Les démons sont parmi nous! La fin du monde est proche, repentez-vous mes frères! Au secours! A l'aide! Allo Papa Tango charly : procédure d'urgence enclenchée! Hissez la grand-voile! Les femmes et les enfants d'abord! Tous aux abris!
+
+Las, personne ne sembla prendre conscience de l'imminence du danger qui les guettaient tous. Personne? Non, aussi surprenant que cela puisse paraître, John D'oh partit sur les traces du monstre. Quelle bravoure, quelle abnégation! Gaelfe l'imagina, gonflant ses biceps, serrant les mâchoires, puisant dans ses muscles l'énergie du désespoir pour se dresser fièrement face au succube verdâtre, tel David face à Goliath...
+
+* Oh bon sang, il va se faire laminer!*
+
+Combien de temps encore avant que la femme du Géant Vert ne massacre le pauvre homme? Gaelfe avait vu les prouesses sportives du courageux survivant : deux minutes, trois maximum... Il fallait agir vite! Mais que faire? Comment s'y prendre? Par où commencer? Et le temps qui pendant ce temps, filait, filait...
+Gaelfe devait s'y résoudre : elle n'avait pas réagit assez vite. C'était trop tard... Ils avaient probablement déjà perdu John D'oh. Le coeur gros, elle se dirigea vers la forêt. Et c'est sans enthousiasme qu'elle se mit à ramasser quelques petits fruits.
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+*Good bye, John D'oh. Tu étais un héros. Jamais je ne t'oublierais. Sois sans crainte, tu ne t'es pas sacrifié pour rien. Surtout, si en te dévorant, la diablesse nous laisse quelques restes. Avec une sauce aux airelles, ça ne doit pas être mauvais...*
+
+--- #98 · msg963497 · Lun 31 Oct 2011, 16:32 · Superfraise (Invité)
+[Jour 11]
+
+A la chasse !
+Il se fait faim, la viande se fait rare et tout le monde râle au campement !!!
+
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+Ah ah te voilà l'ours ! Tu ne t'es pas caché, tu vas le regretter ! Superfraise est là et tu vas regretter d'avoir croisé mon chemin ! Mwahahahaha mes papilles salivent d'avance !
+
+HEIN QUOI ? Mais qu'est-ce que tu fais ?? Arrête c'est dégueu !!!!
+
+[image http://img580.imageshack.us/img580/4563/beart.jpg]
+
+Ah non beurk j'ai plus envie de te chasser ! Je comprends maintenant pourquoi tout le monde rentre bredouille chaque fois qu'ils allaient te chasser !
+
+Tant pis, il ne me reste plus qu'à
+
+"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #99 · msg963503 · Lun 31 Oct 2011, 17:00 · Parangon (Invité)
+[Jour 11]
+
+John s'était approché en douce de Parangon. Il lui sussurait des mots doux à l'oreille tout en lui racontant sa vie. Parangon n'en revenait pas, son sang ne fit qu'un tour.
+
+- Dis-donc, toi ! Tu serais pas en train de me faire du gringue ? Qu'est-ce qui te prend ? Tu es si désespéré ? Tu veux pas t'occuper de Enno, plutôt ? Je vois qu'elle fait enfin sa réapparition, elle a dû se perdre, tu devrais la réconforter. Sinon, il y a Dine qui a subit un sacré traumatisme. C'est pas les filles qui manquent sur l'île. Je suis fidèle moi, et je ne cède pas à la première tentation. Je sais bien que mon corps ne laisse personne indifférent, mais, tu devrais te plonger dans l'océan pour te refroidir.
+
+John essaya de se justifier, mais Parangon le laissa sur place et décida qu'il fallait absolument couvrir ce corps superbe pour éviter de tenter d'autres survivants.
+
+Parangon décida de
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+Dire que j'avais confiance en eux et que je les prenais pour des amis. Quel diable les a piqués... Tiens ! une valise ! Je vais bien y trouver de quoi me fringuer.
+
+Parangon trouva des vêtements un peu larges, et même beaucoup, vêtements qui dissimuleraient à tous son corps superbe, objet de toutes les convoitises.
+
+Ces émotions inhabituelles et cette nouvelle corvée de nettoyage provoquèrent, chez Parangon, une crise d'hypoglycémie.
+
+Je vais tomber dans les pommes, je le sens... Et, le John serait bien capable d'en profiter.
+
+Pour éviter cela, Parangon parti donc à la recherche de sucre
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #100 · msg963508 · Lun 31 Oct 2011, 17:30 · Ennoid (Répertorieuse Shaol')
+[Jour 11]
+
+- Mais tout le monde est rendu cinglé ici !!!
+
+Ennoid regrettait presque d'être rentrée au campement. Après tout elle était bien, perdue toute seule en pleine forêt, sans cette bande de névrosés psychotiques... Et ces apparitions démoniaques qui n'arrangeaient rien et qui rendaient encore plus fous (si cela était possible) tous les rescapés. Elle était constamment sur ses gardes, guettant chacun de ses compagnons d'un oeil peu rassuré, ne sachant pas lequel serait le prochain à avoir une bulle d'air au cerveau et tenterait peut-être de lui faire la peau.
+
+Elle s'écarta un peu de la cohue générale qui régnait dans le campement et regarda au large, espérant encore (mais beaucoup plus faiblement maintenant) qu'on vienne les chercher. Elle rêvait d'un luxueux yacht avec jacuzzi, bar, resto 5 étoiles, masseurs certifiés...
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #101 · msg963512 · Lun 31 Oct 2011, 17:50 · Kris14 (Shaolanom)
+[Jour 11]
+
+Tout sembla différent à Kris lorsqu'il émergea de sa léthargie due au monstre rouge.
+Il bailla une bonne dizaine de fois avant de retrouver toutes ses facultés ou plutôt ce qu'il en restait.
+Il se sentait rasséréné, l'idée du grand nettoyage d'automne semblait s'être un peu dissipée avec la frousse qu'il avait eu. A moins que ce ne fut le pacte... Bien sûr ça devait être ça, les premiers effets du pacte avec la créature.
+
+C'est donc un étrange sourire aux lèvres qu'il se releva, s'épousseta, s'étira, bailla, sautilla et fit bien d'autres actions en "a". Une fois ce qui ressemblait à un rituel terminé il se dirigea vers le campement.
+Bien décidé cette fois à faire profiter tout le monde de son action. Il allait fabriquer un aspirateur, ainsi ils pourraient tous nettoyer sans se fatiguer, et un lave-vaisselle, et une gazinière.
+
+Le résultat ne fut pas vraiment à la mesure de ses espérance : il fabriqua une sorte de balai rotatif mécanique qui s'enlisa dans le sable à la première occasion.
+Il retourna le campement pour trouver une prise électrique et l'arrivée de gaz sans grand succès...
+Au moins il aurait tenté se dit-il.
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #102 · msg963519 · Lun 31 Oct 2011, 18:31 · Nad (Shaolanana)
+Jour 10
+
+Vivre en milieu hostile (la jungle et les autres survivants) était quand même plus facile qu'elle ne l'avait imaginé.
+Il faut dire qu'ils avaient déployé des moyens ingénieux pour faire face à leurs besoins.
+Elle se sentit donc toute légère à l'idée d'aller faire de nouvelles connaissances et c'est ainsi qu'elle se dirigea vers la jungle pour discuter avec la faune de l'île.
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+Jour 11
+
+Pas très causante cette faune........elle se rendit compte qu'elle avait perdu son temps.
+Elle était sur ses gardes car elle trouvait ses compagnons d'infortune de plus en plus bizarres.
+Comme si quelqu'un ou quelque chose s'était emparé de leurs âmes et de leurs esprits.
+Elle fit un grand feu en se convainquant que ça chasserait les mauvais esprits et les bêtes fauves assoiffés de sang humain.
+
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+--- #103 · msg963542 · Lun 31 Oct 2011, 20:10 · Zeery (Inahoderi - Team CII)
+[Jour 10]
+
+Je n'en pouvais plus, avais-je fait le bon choix en pactisant ainsi avec le diable ? Ce qui me rassurait c'est que je n'avais pas été le seul. Et moi au moins je ne m'étais pas retrouvé à poil !
+
+D'ailleurs il fallait que j'aille dire deux mots à John d'oh qui avait bavé sur Parangon comme je n'avais jamais vu baver quelqu'un, encore pire qu'Omer devant un donut ! C'est pour dire !
+
+"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+
+--- #104 · msg963543 · Lun 31 Oct 2011, 20:18 · Zeery (Inahoderi - Team CII)
+[Jour 11]
+
+J'avais finalement trouvé John d'Oh pour lui donner quelque leçons de savoir vivre mais je ne m'attendais pas à le trouver dans une telle posture et je ne le croyais pas si poilu non plus.
+
+Il se mit à me hurler dessus disant qu'il n'y avait pas moyen d'être tranquille et que SuperFraise était déjà venu le déranger. Si encore c'était Parangon qui se pointait ! Mais non fallait que ce soit les mecs du campement !
+
+Je décidai de le laisser vaquer à ses "occupations" et partit plus loin. Ce pacte avec le diable me turlupinait, qu'allait-il pouvoir m'arriver ? Et si jamais les habitants de l'île le savaient ? Je m'adressais à eux, me mis à parler à la moindre brindille et au moindre moustique mais aucun ne pipait mots ! C'était désespérant !
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #105 · msg963587 · Lun 31 Oct 2011, 23:26 · john doe (Invité)
+[Jour 11]
+Elle l'avait repoussé, lui ! Elle n'avait même pas tenu compte de son passé presque glorieux ... Il était presque une star mince ! JD était resté là planté dans son froc, les yeux dans le vague, le bave aux lèvres tel un Homer Simpson devant un donuts géant. (Zeery, si tu me lis ..)
+Quelqu'un était venu lui parler, JD l'envoya balader, il n'avait que faire des conseils, il était le meilleur en tout, né pour gagné . Les autres rescapés devaient se fourrer ça dans le crane ! Il allait leur montrer sa supériorité , il rentra rapidement au camp, pris une canne à pèche et fonça vers la rivière :
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+Hélas, le destin s'acharnait contre lui ... Bilan : un hameçon planté dans le doigt, la ligne emmélée dans les roseaux, les appats bouffés par un tamanoir (ou blanc) qui passait par là, une ruche et ses abeilles attrapées, ainsi que les piqûres qui vont avec ...
+nature 1 - JD 0
+
+--- #106 · msg963593 · Lun 31 Oct 2011, 23:48 · Gaelfe
+[Jour 11]
+
+John D'oh n'était pas mort. Et s'ils avaient du renoncer à une part de protéines supplémentaire, c'était tout de même une bonne nouvelle. Il avait réussi à vaincre l'affreuse créature feuillue! Gaelfe avait alors réalisé que jamais plus elle ne regarderait ce petit homme ventripotent comme avant. Ce physique peu avenant cachait un héros, un surhomme, quasiment un demi-dieu!
+
+C'est pourquoi elle ne comprenait pas que les autres survivants n'aient pas acclamé le retour de leur sauveur à son retour au campement. Pire, certains ne lui adressaient même plus la parole. Cela la rendit folle de rage. Elle se plaça au centre du campement, grimpa sur un des drôles de bidules que Kris avait enfoui dans le sable et interpella ses compagnons avec fureur :
+
+Vous n'êtes qu'une bande de bons à rien! Vous devriez vous prosterner sur le passage de notre Grand Libérateur au lieu de vous livrer à ces activités futiles! Où sont les offrandes, les statues érigées à Sa Gloire? Pourquoi l'air ne résonne-t-il pas de chants louant les faits d'armes de ce preux chevalier? Un jour, vous paierez le prix de votre ingratitude! Enfin moi je dis ça, je dis rien...
+
+Et c'est d'un pas décidé qu'elle se dirigea vers le feu de camp. Au moins, cette nuit, John D'oh Le Valeureux dormirait au chaud...
+
+-"2.1.0" S’occuper du feu (CT2) > Apporte 1 PC
+
+Alors qu'elle remuait les braises avec une brindille, elle se mit à regretter ses dernières paroles.
+
+*Je n'aurais pas du dire ça. En effet, si je dis "ça", je ne dis pas "rien". Et si je ne dis rien, je ne peux pas dire "ça" ou "rien". Je ne peux pas non plus dire "je dis" puisque je ne dis rien. Finalement, dire "je dis ça, je dis rien", ça ne sert à rien, c'est ça, non?... Alors pourquoi j'ai dit ça? *
+
+--- #107 · msg963634 · Mar 01 Nov 2011, 13:42 · dine72 (Phi-Karaho)
+[Jour 10]
+
+Toutes ces personnes étaient vraiment très particulières. Entre ceux qui criaient au loup en permanence, les malades du ménage... comment pouvait on nettoyer un campement sableux?... les supposés superhéros.... je commençais à perdre le peu de ce qui me restait de tête!
+J'avais du de plus, moi aussi pactiser avec le diable, mettant ainsi une épée de Damoclès au dessus de ma pauvre tête!
+Il était temps que je m'éloigne un peu et je partis
+
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+[Jour 11]
+
+Ma chasse fut difficile et je revins bredouille au camp. Échevelée, les vêtements déchirés, j'étais limite bonne pour la brigade des mœurs! Je me précipitais le plus furtivement possible vers l'avion à la recherche de tout tissu qui pourrait me couvrir!
+Quelle honte pour moi et surtout quelle horreur! Etait-ce l'épreuve du diable? Je dus déshabiller ma voisine de siège déjà en voie de décomposition et récupérer t-shirt et short...
+Je fis ma lessive dans les toilettes de l'avion et pus enfin retrouver une tenue plus décente.
+
+Prête à réapparaître, la vision dans le reflet du miroir d'une folle à la Yvette Turner me fit hurler. Me retournant à la recherche de cette "Yvette", je percutais que c'était moi, cette vision d'horreur!
+
+Forcée par la situation, je me mis à fouiller les affaires des passagers. Impossible d'y couper, la remise en état de mon brushing m'imposait de
+
+-"3.0.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+
+--- #108 · msg963660 · Mar 01 Nov 2011, 14:38 · Mrpolins (Mister Archipel)
+Jour 12
+Dé=5
+
+Résultats des propositions:
+
+♦ N°5: Ennoid a décidé de pouvoir jouer deux fois le jour 8 en cédant un indice sur son métier qui est qu'elle a besoin de nombreuses compétences pour être chef.
+
+♦ N°7: Zeery a décidé de passer un pacte avec le diable. Le diable lui a donc dit tous les métiers qu'exerce les survivants. Mais par manque de discrétion, tout le monde a entendu:
+- une danseuse
+- un informaticien
+- un étudiant
+- un maniaque
+- une caissière
+- un chanteur
+- un peintre
+- un sapeur-pompier
+- un père
+- un boucher
+NB: quand j'écris "une caissière", c'est que dans l'intitulé exact du rôle, c'est au féminin, mais rien n'exclut que la caissière ne puisse être un homme.
+
+♦ N°8: Superfraise doit prendre 2PC à deux personnes et redistribuer ces PC à quatre personnes (pas plus de 1PC par personne; il peut prendre 1PC pour lui). A répondre sur le topic.
+
+♦ N°9: Les RP de Halloween ayant été tous très bien écris, le diable a décidé de donner 1PC et 1PA à Gaelfe, Parangon et John D'oh. (Néanmoins, bravo aux autres!)
+
+♦ N°10 & 11: Kris14 vole 5PC à Dine72... qui en retour vole 5PC à Kris14! Ils ont donc eu raison de jouer tous les deux, et gagnent donc chacun en supplément 1PC.
+
+--- #109 · msg963671 · Mar 01 Nov 2011, 15:02 · Parangon (Invité)
+[Jour 12]
+
+Parangon n'était pas une poule mouillée, mais, toutes ces émotions de la veille lui avaient coupé les jambes. Un cri retentit soudain.
+
+-Que se passe-t-il encore ?
+
+Dine accourait presque nue, les cheveux ébouriffés ! Elle se faufila dans la carlingue et des bruits indistincts se firent entendre.
+
+John aurait-il fait des siennes ? Je vais le surveiller !
+
+Parangon s'installa tranquillement sur une banquette, bien à l'abri de tous et décida de
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #110 · msg963688 · Mar 01 Nov 2011, 15:27 · Superfraise (Invité)
+[Jour 12]
+
+Après avoir bien bossé hier, je vais me reposer un peu pour économiser mes forces !
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+On s'y fait vite à la vie ici quand même, ça me fait peur ! Et si on ne retournait jamais à la civilisation ?
+
+Du coup, je vais profiter de mon pacte avec le diable !
+Je vais prendre 2 PC à Parangon et à Zeery et les distribuer comme suit : un chacun à Superfraise, beru007, John D'Oh et Gaelfe
+
+[Citation de: Mrpolins]
+► Pacte validé!
+
+--- #111 · msg963698 · Mar 01 Nov 2011, 16:33 · Gaelfe
+[Jour 12]
+
+Gaelfe s'ennuyait ferme. Chacun travaillait ou se reposait. En déambulant dans le campement, elle fit de bien étranges constatations :
+
+Mais... on a mangé dans mon bol de gruau!
+
+Oh! On s'est assis sur ma petite chaise en bois de cocotier!
+
+Eh! Sapristi! Quelqu'un a dormi dans mon lit!
+
+Gaelfe s'empara de son couteau suisse et se précipita vers la forêt :
+
+Ça c'est un coup des Trois Ours! Boucle D'or, je vais te venger! A l'attaque!!!!
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #112 · msg963699 · Mar 01 Nov 2011, 16:44 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 8]
+
+Ca y est… Beru l’avait entendu aussi. Elle qui avait déjà classé les autres survivants de fous qui entendent des voix, qui ont des visions. Elle aimerait tout de même en savoir plus sur tout ces agissements bizarres au sein du camp, d’autant plus que Gaelfe avait l’air de la prendre pour une coupable.
+
+- Je n’en suis pas une ! Et je vais le prouver !
+
+Une ombre rouge tenant une faible lueur dans sa main était apparue en face d’elle. Beru sentit son cœur tamponner en elle, l’air était devenu si glacial et le temps s’était arrêté. Mais cette ombre allait peut être l’aider à y voir plus claire sur les agissements de Gaelfe qui l’a mettait en garde et ceux de John d’Oh qui avait été tellement agressif et qui était, maintenant, étendu là depuis si longtemps.
+
+[Citer]
+Proposition indécente n°6
+Pour Beru007
+Tu as le choix entre:
+♦ obtenir un indice sur le métier de deux personnes de ton choix et donner 2PC à ces deux même personnes (tu perds 4PC)
+Beru était las de vivre dans cette atmosphère si pesante. Elle espérais à présent tellement que les secours se manifestent.
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+[Jour 9]
+
+Après la fête de la veille organisée par Gaelfe, Beru se senti mieux dans le groupe. Elle voulait se sentir utile. Grace à ce moral positif, elle voulait apporter à quelqu’un un soutien mais elle ne trouvait pas à qui. Elle décida alors de s’occuper de son petit protégé, son pigeon, qui se portait déjà beaucoup mieux. Elle le prit délicatement sur ses genoux et enleva doucement le bandage de fortune. L'animal était guérit ! Elle le souleva à quelques centimètres du sol , lui murmura quelques mots et le lâcha après un balancement des bras vers le haut.
+
+-"0.0.0.3" S'extasier devant un oiseau blessé (CT0) > Apporte 0 PC
+
+Mais l’oiseau retomba durement sur le sol, ce n’était pas encore le moment de prendre son envol.
+
+[Jour 10]
+
+Beru se ressassait ce qu’avait dit Superfraise, elle qui avait dit haut et fort que les fainéants n’avaient pas leur place sur le camp. Beru ne restait pas insensible. En effet, elle n’avait pas vraiment beaucoup mis la main à la pâte.
+Elle inventoria les vivres du campement et su ce qui leur manquait. De la viande ! Beaucoup de viande pour permettre à tous de reprendre des forces, du moral et de la motivation.
+
+Elle décida de marcher sur les traces de Zeery qui chassait souvent et parti
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+Elle rentra malheureusement bredouille par manque de pratique. Mais il fallait qu’elle apporte de quoi se sustenter ! Elle demanda les localisations des pièges aux autres survivants. Elle en fit le tour et les releva un à un.
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+[Jour 11]
+
+Parangon qui était revenue de la forêt toute nue la veille. John d’Oh, le fou dangereux qui tentait de charmer cette dernière. Gaelfe qui prenait le fou pour un Dieu et l’acclamait bien fort. Kris qui avait, d’après les rumeurs, fait un pacte avec le diable. Ennoid qui ne faisait plus confiance à personne. Zeery qui ne chassait plus et préférait parler aux brindilles et aux moustiques. Dine qui cherchait un sèche-cheveux alors qu’aucune alimentation d’électricité n’était présente sur le camp. Tout les survivants ou presque continuaient à être complètement à l’ouest ! Sans parler de ce diable, cette ombre rouge qui terrorisait un survivant après l’autre.
+
+C’en était assez pour Béru ! Un jour, ici, si les secours n’arrivent pas rapidement, il y aurait un mort ! Pour éviter de marcher, de sentir, de voir un cadavre en décomposition, il faut creuser un énorme trou ! S’armant d’une pelle laissée là, Beru se mit à
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #113 · msg963703 · Mar 01 Nov 2011, 17:06 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 12]
+
+L’espoir de la venue des secours s’amenuisait pour Béru. Cela faisait bientôt deux semaines qu’ils étaient là. Les conforts de la vie moderne qu’on ne se rend même pas compte lorsqu’on les vit au quotidien manquaient cruellement à Béru. Elle se souvient de sa cuisinière alors qu’ici on cuit les vivres accroupis à côté du feu. Elle eut alors une idée de génie ! Et si elle mettait le feu à hauteur des mains ? Elle construisit alors une table avec de solides morceaux de bois sur laquelle elle apposa de la boue sur toute la surface. Elle plaça tout autour de grosses pierres pour un bon contrôle du feu.
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+C'est ainsi qu'ils pouvaient enfin cuire leurs aliments sans devoir se courber ! Béru était fière de sa trouvaille et sa construction ! Pourvu que cela fonctionne !
+
+--- #114 · msg963704 · Mar 01 Nov 2011, 17:08 · Nad (Shaolanana)
+Jour 12
+
+Demi-dieu, demi-dieu......faut peut-être pas exagéré non plus.
+
+Nad n'était pas vraiment d'accord avec les propos de Gaelfe, y'a pas que John D'oh qui faisait de bonnes actions ici !!!!
+Plus énervée que d'habitude, Nad se mit à remettre de l'ordre dans le campement afin de faire voir qu'elle était tout aussi valable que d'autre.......
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #115 · msg963718 · Mar 01 Nov 2011, 18:04 · Kris14 (Shaolanom)
+[Jour 12]
+
+Après ses déboires de bricoleur du dimanche, ou lundi ou mardi, il était incapable de savoir quel jour c'était, Kris se réveilla heureux et différent. Il semblait que sa crise ménagère été passée, bien qu'il était possible qu'elle repointe le bout de son nez au moment le plus inattendu. Il s'étira et eut juste le temps de se jeter par terre pour éviter Gaelfe qui, se prenant soudain pour Edward au mains d'argent, courait partout un couteau à la main.
+
+Kris entendit alors clairement la voix de sa mère qui autrefois l'exhortait à ne pas courir avec des objets pointus à la main.
+
+Mais elle est folle, elle va se tuer là. Peut-être que l'on devrait tenter de la raisonner.
+
+Mais comme Gaelfe lançait déjà l’Hallali, il se dit qu'il valait mieux prévenir que guérir. Si elle se blessait mortellement, il faudrait pouvoir l'enterrer. Ainsi il prit la pelle et se mit à creuser un trou, essayant de soulever le moins de poussière possible pour ne rien salir.
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #116 · msg963736 · Mar 01 Nov 2011, 21:18 · Zeery (Inahoderi - Team CII)
+[Jour 12]
+
+C'est trop le bordel !
+
+"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+--- #117 · msg963751 · Mar 01 Nov 2011, 23:00 · dine72 (Phi-Karaho)
+[Jour 12]
+
+J'avais espéré ne pas être vue mais il semblait que ça n'avait pas été le cas. Souhaitant me faire un peu discrète aujourd'hui, je partis
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+Fière comme Artaban... j'avais eu beaucoup plus de succès que dans la chasse à l'ours... je rentrais en fin de journée, toute honte oubliée et décidais de
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #118 · msg963755 · Mer 02 Nov 2011, 06:22 · Ennoid (Répertorieuse Shaol')
+[Jour 12]
+
+* Cette bande de névrosés me fait de plus en plus peur, autant voir même plus que les terrifiantes apparitions démoniaques des dernières nuits... J'ai l'air trop normale, c'est pas bon, ils vont finir par se retourner contre moi ! Ces aliénés ont déjà creusé plusieurs tombes... c'est pas rassurant du tout ! Faudrait que j'aie l'air aussi cinglée qu'eux, histoire de me fondre dans le groupe et me faire oublier. *
+
+Déterminée à sauver sa peau, Ennoid se mit à courir autour du campement en hurlant et en gesticulant, se roula en riant dans une marre de boue, avala près d'un kilo de feuilles d'arbre, clamant haut et fort qu'elle était l'orignal le plus affamé de cette jungle, discuta un moment avec une chenille qui passait par là, mangea la chenille, puis se couvrit le visage d'une substance gluante et visqueuse d'origine indéterminée qu'elle trouva sur une feuille de bananier...
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+* Ça devrait suffire je pense, avec tout ça ils me croiront aussi atteinte qu'eux, et peut-être me laisseront-ils vivre... Me reste plus qu'à aller m'asseoir pénarde près du feu tout en entonnant des chants de gorge amérindiens, ça devrait les inquiéter suffisamment pour qu'ils m'évitent dorénavant. Il me suffit de rester dans le rôle et tout ira bien ! *
+
+--- #119 · msg963756 · Mer 02 Nov 2011, 07:32 · Zeery (Inahoderi - Team CII)
+[Jour 13]
+
+De la viande, encore de la viande ! Un vrai carnivore depuis qu'il avait commencé ce régime.
+
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #120 · msg963758 · Mer 02 Nov 2011, 08:28 · Zeery (Inahoderi - Team CII)
+Puisque c'est comme ça et que personne ne vient je vais prendre les choses en main. Après tout ce que j'ai accompli je mérite d'etre leur chef !
+
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+-"8.2.1.2" Combattre la bête des ruines (8 actions rouges) > Apporte 2 PC + 1 PA
+
+--- #121 · msg963768 · Mer 02 Nov 2011, 11:00 · Mrpolins (Mister Archipel)
+Je déclare Zeery éligible! Vous pouvez voter, et n'avez pas le droit de modifier votre post.
+
+--- #122 · msg963784 · Mer 02 Nov 2011, 12:08 · Parangon (Invité)
+J'ai été surprise de voir que tu partais souvent à la chasse et que tu ne nous parlais pratiquement jamais. Ton métier t'a rendu bourru et, tu ne penses qu'à nous apporter de quoi manger. Je crois que tu pouvais te déclarer chef depuis un moment, mais que tu as préféré nous faire languir
+
+Pour moi, je dirais que tu es :
+
+Jack & Co., le boucher des halles :
+- Chasser l'ours des forêts (au moins 1 fois)
+- Relever des pièges (au moins 2 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+--- #123 · msg963787 · Mer 02 Nov 2011, 12:14 · Nad (Shaolanana)
+Ça fait un sacré moment que je pense avoir découvert ton métier......je déclare donc que tu es :
+
+Jack & Co., le boucher des halles :
+- Chasser l'ours des forêts (au moins 1 fois)
+- Relever des pièges (au moins 2 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+--- #124 · msg963800 · Mer 02 Nov 2011, 12:37 · Gaelfe
+La veille, Gaelfe était rentrée bredouille de sa chasse à l'ours. Tout ça c'était de la faute à Zeery! C'est lui qui avait décimé tous les ursidés de l'île en faisant preuve d'un acharnement malsain. Et elle comptait bien lui dire ce qu'elle en pensait.
+Aussi, lorsqu'il annonça son désir de devenir chef, elle sauta sur l'occasion :
+
+Mes amis, peut-être que dans un instant de faiblesse, vous pourriez vous laisser aller à élire Zeery comme chef de notre campement. N'est-il pas en effet, un de ceux qui nous a nourri plusieurs jours durant, de viandes tendres et juteuses? Quel bonheur ce serait, n'est-ce pas, de savoir que grâce à lui, nous pourrons bénéficier d'un festin quotidien!
+
+Survivants, ne vous laissez pas abuser! Cet homme vous a dupé! Il n'est pas ce chasseur émérite qui dégomme avec une impressionnante régularité tout ce qui possède poils, plumes bec ou dent. Je l'ai bien observé, et je suis certaine que Zeery est le genre de personnage qui aime à se faire passer pour ce qu'il n'est pas!...
+
+Car, chers compagnons, j'ai vu briller dans ses petits yeux sournois, l'envie et la haine, lorsque Kris s'attelait à ses occupations ménagères quotidiennes. Tu as trouvé ton maître, hein, Zeery? Quelqu'un qui maîtrise la serpillère et le balai-brosse aussi bien, voire mieux que toi!
+
+Je ne veux pas d'un chef qui nous obligerait à récurer chaque galet de cette plage, à faire reluire chaque feuille de bananier ou à nettoyer tous les jours les slips sales de John D'oh! Kris fait déjà ça très bien tout seul!
+
+Alors, faites comme moi et dites non à la dictature de :
+
+La maniaque de la propreté, version Bree van de Kamp :
+- Récurer le campement avec une brosse à dent (au moins 1 fois)
+- Donner des leçons de savoir-vivre (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+--- #125 · msg963805 · Mer 02 Nov 2011, 12:54 · Superfraise (Invité)
+Je vais voter aussi
+
+La maniaque de la propreté, version Bree van de Kamp :
+- Récurer le campement avec une brosse à dent (au moins 1 fois)
+- Donner des leçons de savoir-vivre (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+Pour moi, le coup de l'ours et des pièges, c'était qu'une diversion pour accumuler de quoi faire sa tâche prestigieuse et se faire passer pour le boucher pendant qu'il glissait discrètement ses actions de maniaque.
+Au départ, j'ai pensé à la working-girl mais il lui manque les 2 PC que je lui ai enlevés hier ou alors à l'informaticien mais je le sens moins.
+
+--- #126 · msg963823 · Mer 02 Nov 2011, 14:23 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Je vote :
+
+La working-girl le jour, gogo-danseuse la nuit :
+- Avoir une majorité de tâches faites hors campement
+- Avoir au moins 30 PC
+
+Superfraise, avec sa tache prestigieuse, Zeery a 32 PC , on enlève les deux que tu lui as retirée et ça lui en reste donc exactement 30.
+
+Il pourrait être le maniaque de la propreté mais je pense alors qu'il se serait proposer chef avant puisqu'il avait assez d'actions rouges pour faire sa tache prestigieuse. Il lui manquait ensuite plus qu'à donner des cours de savoir vivre et récurer le campement en sachant qu'il avait déjà assez de PC aussi.
+
+Et je ne pense pas qu'il soit le boucher des halles puisque pareil que pour le maniaque, ses objectifs étaient déjà bien remplis plus tot.
+
+A moins que Zeery soit un grand bluffer et qu'il ait attendu en prenant des risques pour se présenter
+
+--- #127 · msg964029 · Mer 02 Nov 2011, 19:36 · Kris14 (Shaolanom)
+Kris sursauta à l'annonce de Zeery. Il écouta Gaelfe un sourire en coin,
+
+Puis après un long silence il prit la parole, il était dans les derniers à voter
+Je pense que Zeery essaie de nous abuser en nous faisant croire qu'il est boucher. Les arguments de Gaelfe se tiennent et je suis assez d'accord avec elle. Il n'a plus put se faire plaisir à récurer partout, étant donné, qu'une frénésie ménagère m'a saisit il y a quelques jours.
+
+La maniaque de la propreté, version Bree van de Kamp :
+- Récurer le campement avec une brosse à dent (au moins 1 fois)
+- Donner des leçons de savoir-vivre (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+--- #128 · msg964109 · Jeu 03 Nov 2011, 02:43 · dine72 (Phi-Karaho)
+Je me réveillais de la soirée difficilement... Pour être honnête, je fis un rêve ou Zeery, celui qui partait en forêt tout le temps, se présentait comme chef...
+
+Mais j'avais trop profité de la soirée et ce n'est que beaucoup plus tard que je compris que c'était la réalité. Chahutée par le brouhaha environnant, j'émergeais enfin! Il fallait se prononcer sur le métier de Zeery avec le risque de le voir devenir notre chef!
+
+Prenant à peine le temps de réfléchir, vu mon réveil tardif, je me décidais pour
+
+La maniaque de la propreté, version Bree van de Kamp :
+- Récurer le campement avec une brosse à dent (au moins 1 fois)
+- Donner des leçons de savoir-vivre (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+--- #129 · msg964110 · Jeu 03 Nov 2011, 05:39 · Ennoid (Répertorieuse Shaol')
+Je suis d'accord avec vous pour une fois, car je suis moi aussi persuadée que Zeery cache bien son jeu depuis le début et est en réalité :
+
+La maniaque de la propreté, version Bree van de Kamp :
+- Récurer le campement avec une brosse à dent (au moins 1 fois)
+- Donner des leçons de savoir-vivre (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+Voulons-nous élire un maniaque comme chef de clan ? Nan pas question !
+
+--- #130 · msg964111 · Jeu 03 Nov 2011, 06:38 · Mrpolins (Mister Archipel)
+Hélas, vous vous êtes trompé! Zeery était boucher! Il est donc élu chef et prendra les décisions du groupe tant que vous serez sur l'île (c'est à dire le restant de vos vies )!
+
+J'espère que cette partie vous a plu autant qu'à moi! N'hésitez pas à faire des commentaires et suggestions!
+
+[image http://lline650.free.fr/ArbreSinges/659km.png]
+
+[Citation de: Les Métiers]
+1- Beru007 - La maniaque de la propreté, version Bree van de Kamp
+2- John Doe - candidat déchu de la star académy
+3- Ennoid - Working-girl le jour, gogo-danseuse la nuit
+4- Nad - Etudiant en 6ème année de Doctorat
+5- Parangon - Père au foyer, et fier de l'être
+6- Kris14 - Peintre en bâtiment vitré
+7- Superfraise - caissière dépressive jusqu'à ce jour
+8- Zeery - Jack & Co., le boucher des halles
+9- Gaelfe - Informaticien multi-usage
+10- Dine72 - Sapeur pompier sexy

@@ -1,0 +1,53 @@
+# troc impossible avec l'un de mes amis
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=29203.0
+messages: 11 (captures lues : 2)
+
+--- #0 · msg415569 · Mar 11 Mar 2008, 11:10 · evelyne (Phi-Karaho)
+Hier , l'un de mes amis m'envoie 2 propos. Impossible d'accepter, car il n'a pas les ressources nécessaires. Je vérifie en cliquant sur le rond jaune qui permet d'effectuer un troc. Le curseur descend bien jusqu'à 100 pourtant.
+Il m'envoie encore une propo aujourd'hui, et même problème.
+Je n'ai aucun souci avec mes autres amis.
+Est-ce un bug ?
+
+--- #1 · msg415583 · Mar 11 Mar 2008, 11:23 · caCtus (Miss Shaolan)
+Ca concerne toutes ses ressources ou bien pour une en particulier?
+
+--- #2 · msg415590 · Mar 11 Mar 2008, 11:29 · evelyne (Phi-Karaho)
+Il me propose 100 viandes
+
+--- #3 · msg415775 · Mar 11 Mar 2008, 15:37 · metall (Mu-Karaho)
+Je confirme puisque c'est moi qui est prosé le troc j'ai plus de 17000 viandes en stock .
+Pour les autres ressources je ne sais pas pas effectué de troc avec d'autres ressources.
+Metall
+
+--- #4 · msg415784 · Mar 11 Mar 2008, 15:51 · evelyne (Phi-Karaho)
+Je viens encore d'accepter des trocs sans problème. Il n'y a que les tiens qui ne passent pas Metall. Bizarre, comme tu me l'as écrit. Je viens de réessayer, mais ça ne marche toujours pas.
+Quelqu'un peut-il nous expliquer ce qui se passe.
+
+--- #5 · msg416016 · Mar 11 Mar 2008, 18:18 · evelyne (Phi-Karaho)
+Je viens de contrôler mes trocs en attente. Ce qui se produit avec Metall, s'est également passé le 4 mars avec Ticha et le 5 mars avec Adraf. Je n'ai pas (encore) pu accepter ces propositions, car il m'était indiqué qu'ils n'avaient pas les ressources nécessaires.
+Ca fait donc 5 trocs (3 avec Metall) que je ne peux pas conclure.
+Pourtant tous les autres fonctionnent.
+Petite précision, de la tôle est soit proposée par mes amis, soit demandé par eux dans les 5 cas.
+A ce moment là, c'est peut-petre lié au bug des accents.
+Que faire ?
+
+--- #6 · msg416063 · Mar 11 Mar 2008, 19:08 · Lline (Bibliothécaire)
+Celles d'avant vendredi c'est peut-être / sans doute lié au troc des ressources bugguées, qui n'a été résolu que vendredi... Même si le bug a été résolu depuis, peut-être que les propositions envoyées avant restent impossibles à accepter.
+
+Par contre, les nouvelles, c'est moins "normal"
+Peut-être qu'il y a un souci au niveau des accents en effet... de quand date la dernière proposition qui t'a été faite et que tu ne peux pas accepter?
+
+--- #7 · msg416112 · Mar 11 Mar 2008, 20:08 · evelyne (Phi-Karaho)
+le 4, le 5, le 10 et la dernière aujourd'hui le 11 mars.
+
+--- #8 · msg416318 · Mer 12 Mar 2008, 00:58 · Rhanan (Inahoori)
+Dans le même genre, quand j'essaye de faire des trocs avec certains de mes amis (pas tous, c'est çà qui est particulièrement bizarre), j'ai le premier tableau en entier pour les ressources que je souhaite céder, mais le deuxième, pour les ressources que je souhaite obtenir, s'arrête au bois, soit à peu près à la moitié.
+
+--- #9 · msg416417 · Mer 12 Mar 2008, 10:29 · evelyne (Phi-Karaho)
+Aujourd'hui, j'ai eu des trocs avec de la tôle qui ont fonctionné. J'ai réessayé avec un troc de Metall, toujours le meme message disant qu'il n'a pas assez de viande !
+
+--- #10 · msg416425 · Mer 12 Mar 2008, 10:36 · caCtus (Miss Shaolan)
+Est-ce que Metall a essayé de fabriquer des objets demandant de la viande? (pièce en cuir...)
+J'ai l'impression que le bug des ressources est de retour, vu certains messages.

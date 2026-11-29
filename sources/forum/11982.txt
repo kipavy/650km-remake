@@ -1,0 +1,168 @@
+# £ [En cours de résolution] Plus de deconnexion possible???
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=11982.0
+messages: 35 (captures lues : 17)
+
+--- #0 · msg240898 · Ven 10 Aoû 2007, 11:40 · jojo12332 (Shaolanom)
+La "touche" deconnexion n'existe plus sur ma page d'acceuil.
+Habituellement à côté de "chat" elle n'y est plus.
+J'ai vider et re-vider les cookies, fichiers temporaires...
+C'est embetant je ne peux plus me connecter ailleurs que chez moi.
+
+Sous vista et Internet explorer 7
+
+--- #0 · msg298486 · Mar 23 Oct 2007, 10:27 · dedela14
+Je ne peux plus modifier mon équipement.
+J'ai des armes dispo, des vêtements, une épuisette. Impossible de m'équiper !
+Merci de votre aide !
+
+-> bug sous IE6, fonctionne sous IE7
+
+--- #0 · msg300081 · Ven 26 Oct 2007, 10:24 · titiaa
+Bonjour
+
+Après trois tentatives, j'abandonne...
+Impoossible de me connecter sur le chat...ça marque " connexion..." Puis " impossible de connecter.Java.net..."
+
+C'st un problème venant de chez moi ?? ou est-ce de votre côté ??
+
+Merci !
+
+--- #1 · msg240929 · Ven 10 Aoû 2007, 12:13 · Emirix (Mu-Karaho)
+Bizarre.. Je pense que ca serait bien pour les developpeurs la version de ton IE ou FF ..
+
+http://www.650km.com/j_acegi_logout pour te dépanner
+
+--- #1 · msg298491 · Mar 23 Oct 2007, 10:50 · Bigbentem (Inahoori)
+Quel system et quel navigateur utilises-tu??
+
+--- #1 · msg300085 · Ven 26 Oct 2007, 10:43 · Gzu27 (Inahoori)
+J'y connais pas grand chose en tchat ni en java mais ce post pourra peut-être t'aider
+http://forum.650km.com/index.php?topic=16689.0
+
+--- #2 · msg243080 · Lun 13 Aoû 2007, 21:51 · linolin
+Hello,
+
+Pour moi aussi, je ne peux plus me déconnecter normalement car à côté des menus Accueil - Aide - Forum - Chat - il n'y a pas le X (pour sortir) ou le menu Déconnection....
+
+J'utilise IE 7.0.5730.11
+
+En attente de solution !
+
+Merci
+
+--- #2 · msg298496 · Mar 23 Oct 2007, 11:01 · dedela14
+Je suis sur Windows 2000 et j'utilise Internet Explorer
+
+--- #2 · msg300271 · Ven 26 Oct 2007, 16:57 · Almikki (Modo Bleu Ciel)
+Si ce post [http://forum.650km.com/index.php?topic=16689.msg295703#msg295703] ne t'aide pas, envoie un mp à Ozils
+
+Edit : résolu, je ferme.
+
+--- #3 · msg243257 · Mar 14 Aoû 2007, 11:02 · linolin
+[Citation de: Dark Irina le Mar 14 Aoû 2007, 10:53]
+
+> tu fais ton impr ecran, tu ouvres paint, puis nouveau fichier, puis ctrl+c
+
+> ensuite tu enregistres le doc, et tu peux aller héberger avec imageshack
+
+Merci pour les infos... voila mon lien :
+
+http://i22.servimg.com/u/f22/11/13/90/27/65010.jpg
+
+--- #3 · msg298497 · Mar 23 Oct 2007, 11:03 · Lline (Bibliothécaire)
+Et tu n'as aucun vêtement ou arme équipés actuellement?
+
+--- #4 · msg243369 · Mar 14 Aoû 2007, 12:55 · jojo12332 (Shaolanom)
+Idem
+
+http://img378.imageshack.us/img378/6240/650wm9.jpg
+
+--- #4 · msg298499 · Mar 23 Oct 2007, 11:05 · Bigbentem (Inahoori)
+Tu me l'enlève de la bouche Lline, pour mettre un nouvel équipement il faut ne pas avoir un équipement déjà présent, pour se déséquiper il faut cliquer sur l'arme ou le vêtements à retirer
+
+--- #5 · msg243434 · Mar 14 Aoû 2007, 14:45 · Triton (The famous Shaol' Naturaliste)
+Vista n'est en tout pas en cause, je suis dessus aussi...
+
+mais donc l'image n'apparait vraiment pas du tout, pas de croix rouge ni de blanc...
+ah ben non je suis bête...c'est même pas une image c'est du simple texte à voir le code...bizarre bizarre.
+Et vous utilisez quelle version d'Internet explorer (à priori la dernière sous vista mais on sait jamais)
+
+--- #5 · msg298501 · Mar 23 Oct 2007, 11:06 · dedela14
+Il me reste quelques vêtements déjà équipés mais au fur et à mesure qu'ils s'usent les emplacements redeviennent disponibles et je ne peux pas mettre les nouveaux équipements que j'ai fabriqués.
+
+--- #6 · msg243445 · Mar 14 Aoû 2007, 15:00 · jojo12332 (Shaolanom)
+oui la derniere d'ie.
+Je n'ai pas le probleme au boulot sous xp et ie 7.
+
+--- #6 · msg298504 · Mar 23 Oct 2007, 11:10 · Bigbentem (Inahoori)
+Dans ton inventaire le lien équiper apparait bien?
+
+Je sais je pose des questions idiote mais j'essaie de t'aider
+
+--- #7 · msg243633 · Mar 14 Aoû 2007, 20:28 · linolin
+j'utilise IE, la dernière version et j'ai testé avec Firefox... même résultat. Pas de déconnection !!!
+
+--- #7 · msg298505 · Mar 23 Oct 2007, 11:12 · dedela14
+Non c'est justement ça mon problème, j'aurais dû te le préciser, le lien "équiper" n'apparaît plus.
+
+--- #8 · msg243659 · Mar 14 Aoû 2007, 21:08 · Triton (The famous Shaol' Naturaliste)
+mhhh ben l'info sera transmise aux dev et ils verront cela dès que possible. En même temps je ne pense que ce soit particulièrement grave si?
+
+--- #8 · msg298508 · Mar 23 Oct 2007, 11:14 · Bigbentem (Inahoori)
+Et sous Fire Fox tu as le lien???
+
+Et tu as quel version de IE?
+
+--- #9 · printpage · Jeu 27 Sep 2007, 20:51 · Black Looping
+Est-ce que c'est toujours d'actualité ?
+
+--- #9 · msg281793 · Jeu 27 Sep 2007, 20:51 · Looping ([Mokona ModerA-Team])
+Est-ce que c'est toujours d'actualité ?
+
+--- #9 · msg298512 · Mar 23 Oct 2007, 11:18 · dedela14
+C'est la version 6.0 de IE.
+Je suis au boulot, je ne peux pas utiliser Firefox (j'essaierai depuis chez moi ce soir)
+
+--- #10 · msg282830 · Sam 29 Sep 2007, 00:07 · jojo12332 (Shaolanom)
+toujours et encore
+mais bon je m'y fais...
+
+--- #10 · msg298513 · Mar 23 Oct 2007, 11:20 · Bigbentem (Inahoori)
+Arf, donc peut-être un petit loup avec IE 6 mais je ne sais pas!!!
+Tiens nous au courant avec FF ce soir et en attendant, bah évite de trop bouger parce que sinon c'est la roulette russe pour le Coma
+
+--- #11 · msg298514 · Mar 23 Oct 2007, 11:22 · dedela14
+Merci je vous tiens au courant
+A plus tard
+
+--- #11 · msg300195 · Ven 26 Oct 2007, 14:29 · Black Looping (Dark Moderator)
+En fait, je crois que j'ai repéré le problème. Ce n'est pas la case qui a disparu, c'est la taille des caractères que vous utilisez qui est trop grande. Essayez un peu de modifier ça ?
+
+Edit: pas de réponse à ma proposition, je considère comme résolu.
+
+--- #12 · msg298718 · Mar 23 Oct 2007, 21:16 · dedela14
+Je suis sur la version IE 7.0 et je n'ai plus de problème. Ca doit être lié à IE 6.
+Merci encore de votre aide et bonne soirée !
+
+--- #13 · msg298744 · Mar 23 Oct 2007, 22:25 · Lline (Bibliothécaire)
+Merci de nous avoir tenus au courant et bon jeu
+
+--- #14 · msg298865 · Mer 24 Oct 2007, 10:15 · Bigbentem (Inahoori)
+Merci et bon jeux a toi
+
+--- #15 · msg299031 · Mer 24 Oct 2007, 15:27 · dedela14
+Pour info, si ça peut aider d'autres personnes, sous IE6 je ne peux plus utiliser non plus mes artefacts.
+
+--- #16 · msg299035 · Mer 24 Oct 2007, 15:31 · Bigbentem (Inahoori)
+dedela14, à ce train là, je pense que tu vas avoir plus vite fais de changer de boite!!!
+
+Et avant de signer le contrat vérifié les versions Logiciel!!!
+
+--- #17 · msg299040 · Mer 24 Oct 2007, 15:46 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+C'est bizarre : je viens de tester le jeu sur IE6 (plus précisèment la version 6.0.2900.2180.xpsp_sp2_rtm.040803-2158) et je n'ai pas de problème pour équiper et déséquiper des armes... J'ai pas testé les artefacts par contre...
+Ton problème vient peut-être d'ailleurs...
+
+--- #18 · msg299054 · Mer 24 Oct 2007, 16:40 · Joyce (Shaolanana)
+je n'ai également pas ce probleme sous IE 6 si ça peut aider...

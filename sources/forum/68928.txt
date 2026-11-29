@@ -1,0 +1,108 @@
+# [Bug-3] Scores Tir au lapin
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=68928.0
+messages: 21 (captures lues : 3)
+
+--- #0 · msg890991 · Lun 25 Oct 2010, 15:27 · guigui63210 (Phi-Karaho)
+Encore le même bug : j'ai fini 1er et ça me marque undefined
+
+Est-ce que ça le fait à quelqu'un d'autres ?
+
+Les scores de certains joueurs ne sont plus enregistrés, même s'il sont inférieurs au score du 1er. Au moment d'enregistrer le score, quand on clique sur "enregistrer ton score" apparait juste en dessous le message "undefined" et rien ne se passe d'autres.
+
+Exemple (enregistrement d'un score de 6ème place) :
+
+[image http://img156.imageshack.us/img156/1695/undefinedp.jpg]
+
+--- #1 · msg891048 · Lun 25 Oct 2010, 17:23 · Marsue [Abs]☼ (Miss Mokona)
+Merci d'éviter d'écrire en majuscules ainsi que de multiplier les smileys inutilement (ou les points d'interrogation).
+
+--- #2 · msg891157 · Mar 26 Oct 2010, 00:29 · martineh
+j'ai exactement le même problème je suis première au tir au lapin
+merci de revoir ce bug
+
+--- #3 · msg891211 · Mar 26 Oct 2010, 09:48 · guigui63210 (Phi-Karaho)
+A l'instant je viens d'arriver 2ème et ca me marque toujours undefined !
+
+PS : Pardon pour les majuscules, je ne pensais pas que c'était important !
+
+--- #4 · msg891230 · Mar 26 Oct 2010, 11:23 · Marsue [Abs]☼ (Miss Mokona)
+J'ai remonté l'info donc plus besoin de signaler par contre je ne peux pas vous dire quand ce sera résolu.
+
+--- #5 · msg891280 · Mar 26 Oct 2010, 15:49 · guigui63210 (Phi-Karaho)
+Merci.
+
+--- #6 · msg892010 · Ven 29 Oct 2010, 10:35 · Marsue [Abs]☼ (Miss Mokona)
+Comme déjà dit ce bug a été signalé aux devs. La résolution de celui-ci pouvant mettre plusieurs jours voir plusieurs semaines en fonction du planning de tâches chargé qu'ils ont en ce moment, il n'est donc pas nécessaire de nous préciser qu'il est toujours présent, ils le savent et s'en occuperont dès que possible.
+
+Par ailleurs, comme la dernière fois en effet certains scores sont enregistrés et d'autres non, ça fait malheureusement parti du bug.
+
+Merci d'avance pour votre compréhension et patience.
+
+--- #7 · msg894637 · Dim 07 Nov 2010, 11:48 · guigui63210 (Phi-Karaho)
+où en est la résolution de ce bug ?
+
+--- #8 · msg894756 · Dim 07 Nov 2010, 18:41 · Marsue [Abs]☼ (Miss Mokona)
+A ton avis ? :rolleyes:
+
+--- #9 · msg894888 · Lun 08 Nov 2010, 09:25 · guigui63210 (Phi-Karaho)
+cool ! ma question n'est pas agressive! c juste pour savoir qd ce sera résolu ! j'ai bien vu que j'en étais au même point ... et que je ne peux toujours pas enregistrer mes scores. je voulais me tenir informer c tout !
+
+--- #10 · msg894953 · Lun 08 Nov 2010, 16:55 · Marsue [Abs]☼ (Miss Mokona)
+Non en effet ta question n'était pas agressive mais inutile d'où ma réponse.
+
+Désolée d'être si dure mais je pense avoir été suffisamment claire dans mes messages ci-dessus : ça peut prendre beaucoup de temps et je ne sais pas quand ce sera résolu (les devs non plus).
+
+Je suis consciente que je vous empêche d'exprimer votre mécontentement sur le bug et/ou l'attente trop longue de sa résolution mais la section bugs n'est pas faite pour ça, elle est là pour identifier les bugs, donc malheureusement ça n'avance en rien que vous veniez signaler que c'est toujours d'actualité ou demander quand ce sera résolu, etc...
+
+Par ailleurs si je laisse faire, le jour où un dev se penchera sur les bugs, le temps qu'il passera à lire les nombreuses relances et commentaires des uns et des autres sur chaque sujet c'est du temps qu'il ne passera pas sur la résolution des bugs et vu le nombre de topics dans cette section je considère qu'il n'y a pas de temps à perdre inutilement, même si, je le répète, par consèquent je vous empêche de vous exprimer sur le sujet et j'en suis bien désolée mais c'est un choix que j'assume.
+
+C'était le pourquoi du comment, je vous remercie à nouveau pour votre compréhension et votre patience.
+
+--- #11 · msg902524 · Sam 11 Déc 2010, 11:05 · christelr
+Nous y revoilà avec le bug. Désolé, je sais que vous n'aimez pas qu'on vous le rappel mais cela dure depuis des mois!!!!
+Vous pouvez remettre à zéro!!!!!
+En attendant, bravo à ceux qui ont la chance de pouvoir inscrire leur score.
+
+--- #12 · msg902651 · Sam 11 Déc 2010, 18:11 · guigui63210 (Phi-Karaho)
+et bien oui ! ça recommence. tout à fait d'accord avec christelr. c bien dommage
+
+--- #13 · msg903050 · Lun 13 Déc 2010, 08:54 · christelr
+Et bien, je propose que chacun d'entre nous place une image de son score ici. En attendant que le bug soit rétabli, si il l'est un jour!!!
+
+--- #14 · msg903074 · Lun 13 Déc 2010, 09:57 · Marsue [Abs]☼ (Miss Mokona)
+Ah non non pas de liste de scores ici. Si vous voulez mettre des images de vos scores je vous suggère plutôt ce topic :
+
+http://forum.650km.com/index.php?topic=66299.0
+
+--- #15 · msg918075 · Ven 04 Fév 2011, 12:24 · guigui63210 (Phi-Karaho)
+ça recommence
+
+score éclaté 1300000000000 et des poussières et le même message UNDEFINED ????
+
+--- #16 · msg919067 · Mar 08 Fév 2011, 17:03 · guigui63210 (Phi-Karaho)
+ça ne le fais qu'à moi ? UNDEFINED !!!!
+
+--- #17 · msg919073 · Mar 08 Fév 2011, 18:34 · micfred (Inahoori)
+[Citation de: guigui63210 le Mar 08 Fév 2011, 17:03]
+
+> ça ne le fais qu'à moi ? UNDEFINED !!!!
+
+non ,je l'ai eu aussi! Comme par hasard quand j'étais premier!
+
+--- #18 · msg919374 · Jeu 10 Fév 2011, 20:01 · guigui63210 (Phi-Karaho)
+score le 10 février à 19h59
+19 878 427 877 090 1ER
+
+et UNDEFINED ... Pas trop marrant !!!
+
+--- #19 · msg919381 · Jeu 10 Fév 2011, 21:02 · christelr
+Oooh, c'est balo!!!! lol
+
+Signé christelr, 16508 ou bien "" ou encore plein d'autre en tout cas suis marquée 1, 2 et 3ième place.
+Je sens qu'on me détesteeeeeeeee!!!
+Bonne soirée
+
+--- #20 · msg919491 · Ven 11 Fév 2011, 14:45 · moi_1006 (Shaolanana)
+pourquoi mes silex se bloquent dans le nouveau tir au lapin ? impossible de jouer après et pourtant le compteur défile ...

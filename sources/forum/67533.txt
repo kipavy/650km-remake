@@ -1,0 +1,125 @@
+# [NoBug] Quête animaux dangereux
+
+forum: Bugs traités
+source: http://forum.650km.com/index.php?topic=67533.0
+messages: 14 (captures lues : 2)
+
+--- #0 · msg873164 · Lun 23 Aoû 2010, 17:32 · marvelgoug (Shaolanom)
+hello
+
+j'ai un souci sur l'un de mes persos; la quête des animaux dangereux est commencée mais je ne peux plus faire de lance empoisonnée alors que je n'ai pas tué le sanglier, que j'ai encore le gant, que j'ai les amanites et que je vois encore sur les cases forêt que je peux les chasser...
+
+voici mon inventaire armes : http://img841.imageshack.us/img841/6080/armesl.jpg
+
+il n'y a aucune lance en "cours" d'utilisation et dans la "fabrication d'objets-->armes" je n'ai plus la possibilité d'en fabriquer
+
+http://img801.imageshack.us/img801/5268/armesj.jpg
+
+et le correcteur de compte ne me rapporte aucune erreur.
+
+le pseudo du compte: the-douder
+
+merci
+
+++
+
+--- #0 · msg874039 · Ven 27 Aoû 2010, 10:09 · Marlouse35
+Bonjour tout le monde!
+
+je suis sur Shaolan depuis quelques temps... et j'ai déjà un problème!!
+
+Pour passer au niveau 12, je dois tuer deux cochons sauvages... on m'annonçait que j'en avait déjà tué un, donc il ne m'en restait plus qu'un (oui, je suis douée en maths^^)
+Le problème c'est que quand je l'ai tuer, le deuxième, il est pas comptabilisé et donc je dois toujours le tuer...
+en plus de ca, les champignons nécessaires, la lance empoisonnée, le parchemin et le bouton de chasse des animaux dangereux ont disparus...
+
+Comment faire?
+Merci, Marlouse35 sur Shaolan
+
+--- #1 · msg873178 · Lun 23 Aoû 2010, 18:47 · Elliotte (Modo.es)
+salut
+
+ne te manquerait-il pas le parchemin qui permet de les fabriquer ?
+
+bon jeu
+
+--- #1 · msg874044 · Ven 27 Aoû 2010, 11:00 · mimi-25 (Shaolanana)
+Salut,
+
+as tu fait un correcteur de compte ?
+
+onglet profil, tout en bas de la page.
+
+--- #2 · msg873198 · Lun 23 Aoû 2010, 20:20 · marvelgoug (Shaolanom)
+hello
+
+il ne manque rien sinon je n'aurai pas pu commencer la quête ^^
+
+++
+
+edit: tu avais raison Elliotte...il manquait un parchemin... (mais comment la quête a-t-elle pu être commencé sans??? 26 animaux dangereux tués...)
+
+--- #2 · msg874045 · Ven 27 Aoû 2010, 11:01 · Marlouse35
+Oui, et on me dit qu'il n'y a pas de problèmes... mais la situation ne bouge pas
+
+--- #3 · msg873778 · Jeu 26 Aoû 2010, 09:04 · Marsue (Modo)
+Certains parchemins débloquent la quête entière et d'autres comme celui-ci ne débloquent "que" une fabrication ou autre chose. Ils ne suivent pas tous la même règle.
+
+Merci pour la précision avec laquelle tu nous as énoncé ton bug (ça méritait de le souligner) qui nous évite x questions derrière et merci à Sherlock Elliotte qui a résolu l'énigme et a donc gagné... euh... le droit de revenir en 2ème semaine !
+
+► Pas de bugs
+► Je ferme
+
+--- #3 · msg874046 · Ven 27 Aoû 2010, 11:03 · mimi-25 (Shaolanana)
+as tu réessayer depuis de tuer un cochon ?
+
+c'est bien le correcteur de compte et pas celui du campement ?
+
+--- #4 · msg874055 · Ven 27 Aoû 2010, 12:45 · Marsue (Modo)
+Bonjour,
+
+Il faut tout d'abord faire bien attention au résultat du combat, il ne faut pas qu'il s'enfuit le cochon il faut le tuer. Le correcteur corrige mais ne rétablit pas, donc comme l'indique mimi il faut retuer l'animal pour que cela refonctionne.
+
+Concernant la lance empoisonnée, elle n'est plus fabricable si tu as terminé la quête c'est à dire quand tu as tué le sanglier.
+
+Si le problème persiste indique nous ton pseudo dans le jeu.
+
+--- #5 · msg874075 · Ven 27 Aoû 2010, 15:17 · Elliotte (Modo.es)
+salut
+
+j'ai l'impression Marlouse35 que tu confonds le cochon sauvage (animal habituel sur l'île) et le sanglier furieux (animal de quête).
+pour ton objectif, tu dois tuer un animal commun. alors qu'avec la lance empoisonée, tu as tué un animal de quête que tu as ainsi terminée.
+
+je te conseille de regarder le bestiaire pour voir où trouver un cochon sauvage.
+
+bon jeu
+
+--- #6 · msg874108 · Ven 27 Aoû 2010, 18:19 · Marlouse35
+Ah, oui, c'est ça, je confonds... oups!!
+Bon, bah, je repars à la chasse, et merci
+
+PS : elle apporte quoi alors la quête? et il est où le bestiaire? (promis après je retourne chasser^^)
+
+--- #7 · msg874135 · Ven 27 Aoû 2010, 20:57 · Marsue (Modo)
+Sherlock Elliotte a encore frappé !
+
+Le bestiaire est ici : http://forum.650km.com/index.php?topic=45548.0
+
+La quête rapporte les gains des animaux et surtout du sanglier furieux qui pour mémoire sont :
+
+http://forum.650km.com/index.php?topic=45548.msg586008#msg586008
+
+--- #8 · msg874180 · Sam 28 Aoû 2010, 00:31 · Marlouse35
+Merci!!! grâce au bestiaire -en partie-, j'ai pu tuer le fameux cochon en question
+
+Me voila au niveau suivant...
+
+en espérant ne pas revenir sur le forum pour les mêmes raisons!
+En tout cas, merci
+
+--- #9 · msg874189 · Sam 28 Aoû 2010, 08:26 · Marsue (Modo)
+Parfait, repère bien dans quelle section est le bestiaire (les Aides du Vieux Sage) tu devras certainement y retourner.
+
+Merci à tous pour votre aide, surtout à Sherlock Elliotte et bon jeu Marlouse35.
+
+► Pas de bugs
+► Je ferme

@@ -1,0 +1,838 @@
+# [649km] - Le jeu - partie 12
+
+forum: 649km
+source: http://forum.650km.com/index.php?topic=33609.0
+messages: 124 (captures lues : 4)
+
+--- #0 · msg463496 · Jeu 01 Mai 2008, 04:22 · rapadonf (Major Geek)
+Partie 12
+
+[Citer]
+Calendrier des journées:
+
+jour 1 : vendredi 02/04 - dé=6
+jour 2 : samedi 03/04 à 9h14 - dé=1
+jour 3 : dimanche 04/04 - dé=3
+jour 4 : dimanche 04/04 à 22h43 - dé=2
+jour 5 : lundi 05/04 - dé=4
+jour 6 : mardi 06/04 à 7h21 - dé=5
+jour 7 : mercredi 07/04 - dé=1
+jour 8 : jeudi 08/05 à 13h56 - dé=5
+jour 9 : vendredi 09/05 - dé=2
+jour10 : samedi 10/05 à 11h11 - dé=6
+jour11 : dimanche 11/05 - dé=3
+jour12 : lundi 12/05 à 8h54 - dé=4
+jour13 : mardi 13/05 - dé=3
+jour14 : mercredi 14/05 à 17h18 - dé=2
+
+...
+[image http://img257.imageshack.us/img257/5905/sanstitreku7.jpg]
+
+[Citer]
+Liste des participants:
+
+joueur 1 : Alexis034
+joueur 2 : lesurvivant
+joueur 3 : Bing
+joueur 4 : Krisx
+joueur 5 : Romeya
+joueur 6 : CrazyO
+joueur 7 : piratesdescaraibes
+joueur 8 : Slin10
+joueur 9 : mat.duf
+joueur 10: virkway
+joueur 11: le_canard_wc
+
+[Citer]
+Voici la liste des tâches disponibles:
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+-"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore :s (CT1) > Apporte 0 PC
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+-"3.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"4.0.0" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+-"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+-"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+Légende
+En noir : Vous restez dans le campement.
+En rouge : Vous sortez du campement pour chercher de quoi manger.
+En orange : Vous sortez du campement pour vous divertir, tenter de fuir ou améliorer votre survie.
+
+--- #1 · msg464432 · Ven 02 Mai 2008, 16:33 · rapadonf (Major Geek)
+Le second moteur à fini par rendre l'âme.
+
+Les avions n'étant pas conçus pour planer, il a immédiatement piqué du nez.
+
+L'océan approchait à grande vitesse dans un sifflement qui s'amplifiait en même temps que les cris des passagers, l'impact était proche, mais c'était sans compter sur les talents du pilote qui parvint à redresser l'angle et se crasha sur une plage déserte au milieu de nul part.
+
+Il ne survécu pas au choc tout comme les passagers de la classe affaire, seul un petit groupe de la classe économique à hauteur des ailes survécu. Dix rescapés seulement, mais pour combien de temps ?
+
+--- #2 · msg464434 · Ven 02 Mai 2008, 16:33 · rapadonf (Major Geek)
+Jour 1 - dé = 6
+
+--- #3 · msg464566 · Ven 02 Mai 2008, 20:15 · lesurvivant (Shaolanom)
+jour1
+et mince pourquoi il a fallu que le moteur s'arrete, je savais que j'aurais mieux fait de prendre le train moi, bon ce voyage m'a fatigué, je vais
+-"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+
+--- #4 · msg464569 · Ven 02 Mai 2008, 20:23 · wirkway
+Jour 1
+mat.duf a eu la bonne idee de guetter un navire! Je vais l'aider en :
+"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+Au pire on fera un barbecue!
+
+--- #5 · msg464570 · Ven 02 Mai 2008, 20:25 · Bing (Modo à la retraite)
+[Jour 1]
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #6 · msg464582 · Ven 02 Mai 2008, 21:02 · Alexis034 (Inahoori)
+Jour 1
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #7 · msg464623 · Ven 02 Mai 2008, 22:13 · krisx (Invité)
+[Jour 1]
+
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #8 · msg464675 · Sam 03 Mai 2008, 00:00 · le_canard_wc (Shaolanom)
+[jour 1]
+
+Aïe Aïe Aïe ça fait mal une chute de cette hauteur!
+Mais on ne se laisse pas abattre. Il faut survivre alors je vais
+
+"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #9 · msg464792 · Sam 03 Mai 2008, 10:18 · lesurvivant (Shaolanom)
+jour 2
+j'ai bien dormi, je sens que je vais
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+a tous ceux qui sont morts, même si ca risque d'être dur a mains nue
+*se met a creuser*
+
+--- #10 · msg464837 · Sam 03 Mai 2008, 11:36 · piratesdescaraibes (Invité)
+jour 1
+
+rien
+
+jour 2
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore :s (CT1) > Apporte 0 PC
+
+--- #11 · msg464844 · Sam 03 Mai 2008, 11:55 · krisx (Invité)
+[jour 2]
+
+"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #12 · msg464883 · Sam 03 Mai 2008, 13:15 · slin10 (Shaolanom)
+[jour 1] :rien
+[jour 2] :tout ce bruit ça donne envie d'aider en fait non
+"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+
+--- #13 · msg465018 · Sam 03 Mai 2008, 19:00 · Bing (Modo à la retraite)
+[Jour 2]
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #14 · msg465040 · Sam 03 Mai 2008, 19:23 · mat.duf (Inahoori)
+jour 2
+ne sachant que faire je faire rien
+
+--- #15 · msg465088 · Sam 03 Mai 2008, 20:51 · wirkway
+Jour 2
+
+-"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+
+--- #16 · msg465206 · Dim 04 Mai 2008, 10:01 · Alexis034 (Inahoori)
+jour 2
+
+-"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+
+--- #17 · msg465330 · Dim 04 Mai 2008, 12:50 · rapadonf (Major Geek)
+Jour 3 - dé = 3
+
+--- #18 · msg465333 · Dim 04 Mai 2008, 12:54 · lesurvivant (Shaolanom)
+jour 3
+j'ai faim moi
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+qui se décarcasse d'aller chercher de la nourriture?
+
+--- #19 · msg465341 · Dim 04 Mai 2008, 12:59 · piratesdescaraibes (Invité)
+jour 3
+
+"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #20 · msg465359 · Dim 04 Mai 2008, 13:44 · mat.duf (Inahoori)
+jour 3
+si il y a une guerre atomique sur l'ile il faut un abri donc :
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #21 · msg465364 · Dim 04 Mai 2008, 13:54 · le_canard_wc (Shaolanom)
+jour 3
+
+C'est bien beau d'avoir un peu de viande mais je préfère le poisson je vais donc
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #22 · msg465370 · Dim 04 Mai 2008, 14:03 · le_canard_wc (Shaolanom)
+[jour 2]
+pfiou je suis fatiguer! Je crois que j'en ai trop fait hier je vais donc
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #23 · msg465418 · Dim 04 Mai 2008, 15:08 · wirkway
+Jour 3
+
+"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #24 · msg465440 · Dim 04 Mai 2008, 15:44 · Alexis034 (Inahoori)
+jour 3
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #25 · msg465587 · Dim 04 Mai 2008, 19:51 · Romeya (Shaolanana)
+Oupssssss, mais qu's qu'on fabrique ici nous..........
+
+Ah bah ça c ballot, on est mal barrés pour rentrer chez nous.........
+
+Jour 1 :
+
+Aujourd'hui je vais essayer de mettre mes talents de cuisinière a rudes épreuves pour essayer de remonter le moral des troupes !!!! Je vais :
+
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC, je vais bien trouver quelque chose à préparer........
+
+Jour 2 :
+
+Alors, qu's que je vais faire de beau....... Suis pas trop fatiguée donc c moi qui vais :
+
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+
+Jour 3 :
+
+3jours....pffffff, ras le bol !!!! J'en peux plus !!!!
+
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #26 · msg465625 · Dim 04 Mai 2008, 20:51 · Bing (Modo à la retraite)
+[Jour 3]
+
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #27 · msg465655 · Dim 04 Mai 2008, 21:45 · mat.duf (Inahoori)
+jour 1
+en me réveillant je vit que je n'était pas le seul survivant donc même si moi je n'ai pas de chance d'autres en ont et il ont envoyer des secours donc je
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #28 · msg465778 · Lun 05 Mai 2008, 09:16 · piratesdescaraibes (Invité)
+jour 4
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #29 · msg465877 · Lun 05 Mai 2008, 12:38 · lesurvivant (Shaolanom)
+jour 4
+je vais m'occuper du bucher que quelqun avait fait l'autre jour, les braises doivent être presque éteinte
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #30 · msg465965 · Lun 05 Mai 2008, 16:07 · mat.duf (Inahoori)
+jour 4
+c'est grave crade ici je vais nettoyer un peu :
+
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #31 · msg465973 · Lun 05 Mai 2008, 16:22 · rapadonf (Major Geek)
+Jour 5 - dé = 4
+
+--- #32 · msg465981 · Lun 05 Mai 2008, 16:27 · piratesdescaraibes (Invité)
+jour 5
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #33 · msg465986 · Lun 05 Mai 2008, 16:32 · mat.duf (Inahoori)
+jour 5
+maintenant que le campement est propre je vais :
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+et faire une petite prière :
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #34 · msg465987 · Lun 05 Mai 2008, 16:34 · krisx (Invité)
+[jour 5]
+
+-"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+
+--- #35 · msg466013 · Lun 05 Mai 2008, 17:04 · le_canard_wc (Shaolanom)
+jour 4
+
+"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+jour 5
+
+"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #36 · msg466023 · Lun 05 Mai 2008, 17:22 · Romeya (Shaolanana)
+Jour 4 :
+
+Alors............ Aujourd'hui j'ai décidé d' :
+
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+Ca peut pas faire de mal !
+
+Et ensuite, j'irais............... Ben non, rien...... Y'a déjà qq'un qui est parti prier !
+
+Jour 5 :
+
+Bon ben c pas le tout mais va y avoir des carcasses à enterrer..... Donc au boulot !!!
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #37 · msg466028 · Lun 05 Mai 2008, 17:25 · lesurvivant (Shaolanom)
+jour 5
+je commence a déspérer, l'oxigéne manque, je ar.... j'étouffe*tousse*
+-"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+ca nous fera un peu moins de nourriture a partager
+*prend une pelle*
+
+--- #38 · msg466242 · Lun 05 Mai 2008, 20:52 · Alexis034 (Inahoori)
+jour 5
+
+c'est pas tout mais il commence a faire faim
+
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+--- #39 · msg466290 · Lun 05 Mai 2008, 21:26 · wirkway
+Jour 4
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+Jour 5
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore :s (CT1) > Apporte 0 PC
+
+--- #40 · msg466621 · Mar 06 Mai 2008, 07:56 · slin10 (Shaolanom)
+[jour 5]
+brrrr il fait froid je vais
+-"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+--- #41 · msg466633 · Mar 06 Mai 2008, 08:43 · piratesdescaraibes (Invité)
+jour 6
+
+"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #42 · msg466639 · Mar 06 Mai 2008, 09:19 · Romeya (Shaolanana)
+Jour 6 :
+
+Je suis trop fatiguée pour tenter de faire quoi que ce soit !!!! Donc...... Aujourd'hui, repos......
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #43 · msg466641 · Mar 06 Mai 2008, 09:22 · Alexis034 (Inahoori)
+JOUR 6
+
+"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #44 · msg466701 · Mar 06 Mai 2008, 11:45 · wirkway
+Jour 6
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #45 · msg466721 · Mar 06 Mai 2008, 12:26 · krisx (Invité)
+[jour 6]
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore :s (CT1) > Apporte 0 PC
+
+--- #46 · msg466729 · Mar 06 Mai 2008, 12:34 · lesurvivant (Shaolanom)
+jour 6
+j'ai envie de viande
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+*un peu plus tard*
+et mince, pas d'ours, je vais
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #47 · msg466801 · Mar 06 Mai 2008, 14:51 · Bing (Modo à la retraite)
+Jour 4:
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+Jour 5:
+
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+Jour 6:
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore :s (CT1) > Apporte 0 PC
+
+--- #48 · msg466803 · Mar 06 Mai 2008, 14:53 · krisx (Invité)
+[jour 3]
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+[jour 4]
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #49 · msg466848 · Mar 06 Mai 2008, 16:31 · mat.duf (Inahoori)
+jour 6
+pas fatigué je vais assuré la sécurité des autres :
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #50 · msg467445 · Mer 07 Mai 2008, 15:20 · rapadonf (Major Geek)
+Jour 7 - dé = 1
+
+--- #51 · msg467447 · Mer 07 Mai 2008, 15:23 · lesurvivant (Shaolanom)
+jour 7
+j'ai bien dormi, comme j'ai trouvé une pelle, je sens que je vais
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+et sans doute partir a la chasse aprés
+*se met a creuser*
+
+--- #52 · msg467449 · Mer 07 Mai 2008, 15:26 · krisx (Invité)
+[jour 7]
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #53 · msg467466 · Mer 07 Mai 2008, 16:08 · mat.duf (Inahoori)
+jour 7
+fatigué de ma nuit blanche je vais :
+"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #54 · msg467477 · Mer 07 Mai 2008, 16:46 · Romeya (Shaolanana)
+Jour 7 :
+
+A mon tour d'assurer la sécurité des autres....... Je vais donc........
+
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #55 · msg467478 · Mer 07 Mai 2008, 16:51 · Bing (Modo à la retraite)
+Jour 7:
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #56 · msg467619 · Mer 07 Mai 2008, 19:48 · piratesdescaraibes (Invité)
+jour 7
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore :s (CT1) > Apporte 0 PC
+
+--- #57 · msg467631 · Mer 07 Mai 2008, 19:55 · wirkway
+Jour 7
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore :s (CT1) > Apporte 0 PC
+
+--- #58 · msg467737 · Mer 07 Mai 2008, 22:02 · Alexis034 (Inahoori)
+Jour 7
+
+fait beau, je vais aller faire bronzette
+
+-"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+
+--- #59 · msg467878 · Mer 07 Mai 2008, 23:36 · le_canard_wc (Shaolanom)
+jour 6
+
+Bon je n'est pas fait grand chose pour les naufragés ces temps-ci. Je vais au moins leur remonter le moral en essayant d'attirer des bateux
+Je vais donc
+-"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+jour 7
+
+Puisqu'aucune action n'est possible aujourd'hui jai donc décidé de ne rien faire
+
+--- #60 · msg468137 · Jeu 08 Mai 2008, 14:10 · mat.duf (Inahoori)
+jour 8
+un ours nous attaque tout le temps là il va mourir :
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #61 · msg468140 · Jeu 08 Mai 2008, 14:13 · lesurvivant (Shaolanom)
+jour 8
+je vais
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+quelques branches et un peu de feuillage devraient suffire
+et je vais parler un peu aux plantes
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore :s (CT1) > Apporte 0 PC
+
+--- #62 · msg468154 · Jeu 08 Mai 2008, 14:26 · piratesdescaraibes (Invité)
+jour 8
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #63 · msg468194 · Jeu 08 Mai 2008, 17:01 · krisx (Invité)
+[jour 8]
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #64 · msg468311 · Jeu 08 Mai 2008, 20:05 · Romeya (Shaolanana)
+Jour 8 :
+
+Aujourd'hui, rien............. Farniente et je pense que je vais un peu :
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+Ben quoi, j'ai le droit, non.................
+
+--- #65 · msg468356 · Jeu 08 Mai 2008, 21:32 · wirkway
+Jour 8
+
+-"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #66 · msg468395 · Jeu 08 Mai 2008, 22:20 · Alexis034 (Inahoori)
+une petite faim
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #67 · msg468564 · Ven 09 Mai 2008, 03:01 · le_canard_wc (Shaolanom)
+jour 8
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #68 · msg468567 · Ven 09 Mai 2008, 05:45 · rapadonf (Major Geek)
+Jour 9 - dé = 2
+
+--- #69 · msg468572 · Ven 09 Mai 2008, 07:11 · slin10 (Shaolanom)
+[jour 9]
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #70 · msg468591 · Ven 09 Mai 2008, 09:00 · piratesdescaraibes (Invité)
+jour 9
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #71 · msg468593 · Ven 09 Mai 2008, 09:02 · Alexis034 (Inahoori)
+jour 9
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore :s (CT1) > Apporte 0 PC
+
+--- #72 · msg468666 · Ven 09 Mai 2008, 12:40 · krisx (Invité)
+[jour 9]
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #73 · msg468669 · Ven 09 Mai 2008, 12:42 · lesurvivant (Shaolanom)
+jour 9
+"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #74 · msg468676 · Ven 09 Mai 2008, 12:53 · le_canard_wc (Shaolanom)
+jour 9
+
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+ça sert pas à grand chose mais bon vu que j'ai déjà fait un bûcher de signalement ça peut quand même servir.
+i hope
+
+--- #75 · msg468709 · Ven 09 Mai 2008, 13:45 · wirkway
+Jour 9
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #76 · msg468782 · Ven 09 Mai 2008, 16:07 · mat.duf (Inahoori)
+jour 9
+il fait froid je vais
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #77 · msg468860 · Ven 09 Mai 2008, 18:54 · Romeya (Shaolanana)
+Jour 9 :
+
+Aie aie aie....Mes cheveux !!!!
+
+-"3.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+
+Et pis aussi :
+
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+Ce sera pas du luxe !!!!!
+
+--- #78 · msg469228 · Sam 10 Mai 2008, 12:06 · mat.duf (Inahoori)
+jour 10
+c'est pas bon que de la viande je vais
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #79 · msg469334 · Sam 10 Mai 2008, 15:13 · slin10 (Shaolanom)
+jour10
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #80 · msg469420 · Sam 10 Mai 2008, 17:56 · wirkway
+Jour 10
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #81 · msg469541 · Sam 10 Mai 2008, 23:17 · piratesdescaraibes (Invité)
+jour 10
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #82 · msg469585 · Dim 11 Mai 2008, 00:32 · Bing (Modo à la retraite)
+Jour 8:
+
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+Jour 9:
+
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+Jour 10:
+
+-"0.0.2" Piquer un roupillon à la plage (CTO) > Apporte 0 PC
+
+--- #83 · msg469586 · Dim 11 Mai 2008, 00:43 · le_canard_wc (Shaolanom)
+jour 10
+
+Bon aujourd'hui est une journée de construction donc je vais
+
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #84 · msg469596 · Dim 11 Mai 2008, 01:35 · Romeya (Shaolanana)
+Jour 10 :
+
+Bon ben moi fo que jme tire de là !!!!! Eh oh... du bateau.......
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #85 · msg469732 · Dim 11 Mai 2008, 12:09 · Alexis034 (Inahoori)
+jour 10
+
+3.1" Préparer la pitance (CT3) > Apporte 1 PC
+"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #86 · msg469864 · Dim 11 Mai 2008, 16:23 · rapadonf (Major Geek)
+Jour 11 - dé = 3
+
+--- #87 · msg469867 · Dim 11 Mai 2008, 16:29 · Alexis034 (Inahoori)
+jour 11
+
+j'avais pas fini
+
+"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #88 · msg469870 · Dim 11 Mai 2008, 16:33 · piratesdescaraibes (Invité)
+jour 11
+
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #89 · msg469889 · Dim 11 Mai 2008, 17:00 · mat.duf (Inahoori)
+jour 11
+je vais aller me ressourcer
+"1.0.0" Tenter de communiquer avec la faune et/ou la flore :s (CT1) > Apporte 0 PC
+
+--- #90 · msg469933 · Dim 11 Mai 2008, 18:26 · wirkway
+Jour 11
+allez je vais:
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+jai que ca a faire!
+
+--- #91 · msg469968 · Dim 11 Mai 2008, 19:44 · Bing (Modo à la retraite)
+Jour 11:
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #92 · msg470131 · Lun 12 Mai 2008, 03:49 · Romeya (Shaolanana)
+Jour 11 :
+
+Bon aller aujourd'hui excursion......... Allons :
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+On sait jamais hein !!!!
+
+--- #93 · msg470183 · Lun 12 Mai 2008, 10:22 · mat.duf (Inahoori)
+jour 12
+je vais :
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore :s (CT1) > Apporte 0 PC
+mais en communiquant avec la faune j'ai vu un ours donc :
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #94 · msg470187 · Lun 12 Mai 2008, 10:25 · Alexis034 (Inahoori)
+jour 12
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #95 · msg470199 · Lun 12 Mai 2008, 10:44 · wirkway
+Jour 12
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #96 · msg470328 · Lun 12 Mai 2008, 11:57 · krisx (Invité)
+[Jour 10]
+
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+[Jour 11]
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+[Jour 12]
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #97 · msg470429 · Lun 12 Mai 2008, 12:45 · Romeya (Shaolanana)
+Jour 12 :
+
+RIEN à faire aujourd'hui..................... REPOS !!!!!!
+
+--- #98 · msg470490 · Lun 12 Mai 2008, 13:42 · piratesdescaraibes (Invité)
+jour 12
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #99 · msg470782 · Lun 12 Mai 2008, 21:02 · Bing (Modo à la retraite)
+Jour 12:
+
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #100 · msg471089 · Mar 13 Mai 2008, 12:17 · rapadonf (Major Geek)
+Jour 13 - dé = 3
+
+--- #101 · msg471091 · Mar 13 Mai 2008, 12:22 · krisx (Invité)
+[Jour 13]
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #102 · msg471094 · Mar 13 Mai 2008, 12:29 · Alexis034 (Inahoori)
+jour 13
+
+"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #103 · msg471139 · Mar 13 Mai 2008, 13:40 · piratesdescaraibes (Invité)
+jour 13
+
+"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #104 · msg471159 · Mar 13 Mai 2008, 14:00 · Bing (Modo à la retraite)
+Jour 13:
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #105 · msg471217 · Mar 13 Mai 2008, 16:05 · mat.duf (Inahoori)
+jour 13
+aller une petite prière et c'est reparti :
+"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #106 · msg471410 · Mar 13 Mai 2008, 20:08 · wirkway
+Jour 13
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #107 · msg471870 · Mer 14 Mai 2008, 13:22 · Romeya (Shaolanana)
+Jour 13 :
+
+Fais froid ici.......
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #108 · msg472083 · Mer 14 Mai 2008, 17:35 · piratesdescaraibes (Invité)
+jour 14
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #109 · msg472090 · Mer 14 Mai 2008, 17:42 · krisx (Invité)
+[Jour 14]
+
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #110 · msg472121 · Mer 14 Mai 2008, 17:59 · wirkway
+Jour 14
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #111 · msg472128 · Mer 14 Mai 2008, 18:04 · Alexis034 (Inahoori)
+jour 14
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #112 · msg472135 · Mer 14 Mai 2008, 18:07 · wirkway
+Je postule pour etre chef du village!!!
+
+Mes actions :
+
+Jour 1 : "4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+Jour 2 :rien
+Jour 3 :"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+Jour 4 :"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+Jour 5 :"1.0.0" Tenter de communiquer avec la faune et/ou la flore :s (CT1) > Apporte 0 PC
+Jour 6 :-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+Jour 7 :rien
+Jour 8 :-"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+Jour 9 :-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+Jour 10 :-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+Jour 11 :-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+Jour 12 :-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+Jour 13 :-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+Jour 14 :-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+Suis-je éligible chef ?
+
+--- #113 · msg472156 · Mer 14 Mai 2008, 18:19 · rapadonf (Major Geek)
+Après vérification, je confirme que wirkway est bien éligible au poste de chef du village.
+
+Je vous demande à tous de bien vouloir voter pour le métier que vous pensez être le sien !
+
+Petit rappel: il faut une majorité de bonnes réponses pour l'éliminer !
+
+--- #114 · msg472599 · Jeu 15 Mai 2008, 03:06 · Bing (Modo à la retraite)
+Je pense que tu es L'opticien qui aime le rock et les loups
+
+--- #115 · msg472600 · Jeu 15 Mai 2008, 03:16 · krisx (Invité)
+Je dirais l'opticien qui aime le rock et les loups aussi
+
+--- #116 · msg472615 · Jeu 15 Mai 2008, 07:07 · Alexis034 (Inahoori)
+Je dirais l'opticien qui aime le rock et les loups aussi
+
+--- #117 · msg472714 · Jeu 15 Mai 2008, 10:34 · piratesdescaraibes (Invité)
+Je dirais qu'il es saltimbanque
+
+--- #118 · msg473157 · Jeu 15 Mai 2008, 18:00 · Romeya (Shaolanana)
+Alors pour moi ce sera.............. L'opticien qui aime le rock et les loups.
+
+--- #119 · msg473443 · Jeu 15 Mai 2008, 22:00 · mat.duf (Inahoori)
+tu as très bien joué 3 métiers possible.
+je pense que tu es le : Sapeur-pompier sexy
+
+--- #120 · msg474485 · Ven 16 Mai 2008, 20:40 · slin10 (Shaolanom)
+saltimbanque
+
+--- #121 · msg474933 · Sam 17 Mai 2008, 11:42 · rapadonf (Major Geek)
+7 survivants sur 9 se sont exprimés (mais où sont donc passés lesurvivant et le_canard_wc ?)
+
+Résultat des suffrages:
+
+- Opticien 4 voix
+- Saltimbanque 2 voix
+- sapeur-pompier 1 voix
+
+étant donné qu'il faut une majorité absolue pour éliminer un joueur et qu'il ne reste que 2 opinions non exprimées, il est donc impossible d'inverser la tendance et monsieur wirkway le saltimbanque du cirque d'hiver emporte cette partie !
+
+RDV à tout ceux qui le souhaitent sur la prochaine partie (n°13).
+
+--- #122 · msg474964 · Sam 17 Mai 2008, 11:57 · krisx (Invité)
+Bien joué Wirkway
+
+--- #123 · msg475118 · Sam 17 Mai 2008, 14:18 · wirkway
+OUAI!!!!!!!!!!!!!!!!!!!!!!!VICTOIRE!!!!!!!!!!!!!!!!!!!!!!!!

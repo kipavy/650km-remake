@@ -1,0 +1,54 @@
+# [Ponctuel] toujours le même bug
+
+forum: Bugs Résolus
+source: http://forum.650km.com/index.php?topic=39084.0
+messages: 13 (captures lues : 1)
+
+--- #0 · msg523396 · Mar 15 Jui 2008, 16:11 · kessia
+Voilà je viens de recréer mon compte! Mais j'ai toujours un problème : mes déplacements ne sont pris en compte que si je me deconnecte et reconnecte. De plus, j'ai réussi par le même stratagème à établir mon campement, mais quand je vais dans la rubrique campement, il est inscrit que je n'ai toujours pas de campement alors qu'il s'est enlevé de mes objectifs, que je n'ai plus l'action "faire son campement"... Le sort s'acharne sur moi...
+
+--- #1 · msg523403 · Mar 15 Jui 2008, 16:15 · Triton (Prince de la Jungle au service de sa Soliante)
+je pense que c'est plutot une question de sécurité de ton navigateur internet... as tu, dans tes options, une sécurité élevé qui empêche l'installation de cookies?
+
+--- #2 · msg523406 · Mar 15 Jui 2008, 16:19 · kessia
+je viens de verifier mais non la sécurité et sur moyen. mais c'est vrai que je pense aussi que ça vient plutôt de ma machine.
+
+--- #3 · msg523467 · Mar 15 Jui 2008, 18:19 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Bonjour,
+
+As tu essayé avec Firefox ?
+
+Merci de ta réponse.
+
+--- #4 · msg523798 · Mer 16 Jui 2008, 09:22 · kessia
+non je n'ai pas essayé, je joue du boulot donc ce n'est pas évident.
+
+--- #5 · msg523820 · Mer 16 Jui 2008, 10:26 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Dans ce cas descend le niveau de sécurité sur bas et reviens me dire si cela a arrangé les choses.
+
+--- #6 · msg523821 · Mer 16 Jui 2008, 10:26 · Triton (Prince de la Jungle au service de sa Soliante)
+c'est peut être simplement une protection mise en place par ton boulot justement pour éviter les dérives
+
+--- #7 · msg523838 · Mer 16 Jui 2008, 11:03 · kessia
+non non c'est pas une protection, je bosse dans une petite PME. Par contre j'ai baissé le niveau à "bas" mais ça n'a rien changé.
+
+--- #8 · msg523848 · Mer 16 Jui 2008, 11:23 · lePougne (Shaolanom)
+Peut être le cach du proxy qui ne réactualise pas... du coup tu es limité à une action par jours ou heure... car au lieux d'aller chercher l'info sur le web, tu ne va pas plus loin que le cach du proxy ?
+
+--- #9 · msg525320 · Ven 18 Jui 2008, 09:24 · kessia
+ma culture informatique ne va pas jusque là... peux-tu m'éclairer?
+
+--- #10 · msg525416 · Ven 18 Jui 2008, 11:55 · Triton (Prince de la Jungle au service de sa Soliante)
+je crois qu'il veut dire que tu utilise les infos enregistrée sur le serveur (?) qui sert de relais entre ton ordi et internet...
+il enregistre les pages quand tu passe dessus pour aller plus vite la prochaine fois...et si j'ai bien compris lepougne tu réutilise simplement ces infos enregistrées sans vraiment aller sur le site...
+
+en tout cas je vois pas trop ce que ça pourrait être....
+si tu sais essaye quand même firefox sur l'heure de pause...c'est vite installé et puis de manière générale c'est plus rapide que IE
+
+--- #11 · msg525525 · Ven 18 Jui 2008, 14:25 · lePougne (Shaolanom)
+Oui c'est cela Triton, le serveur qui vous permet d'aller sur internet, utilise peut être un proxy (non que l'on donne au serveur internet pour la gestion et l'administration des accès, style comme un contrôle parentale mais pour les grand) et là ce proxy a des fichiers temporaires et un historique, comme ton internet Explorer sur ta machine, et des fois le proxy est programmé pour utiliser les fichier temporaires au lieux d'aller chercher les info sur le net, donc une fois que tu as chargé la page de 650km elle est dans le cash du proxy, et quand tu tente une action, le proxy te propose toujours la même page qui est dans son cash. cash qu'il doit vider ou réactualiser toutes les heure ou journées...
+
+--- #12 · msg526732 · Lun 21 Jui 2008, 09:07 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Je ne pense pas que l'on puisse aller plus loin. Je ferme donc le sujet.
+
+Bon courage !

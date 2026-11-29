@@ -1,0 +1,94 @@
+# probleme de carte aux trésor
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=61537.0
+messages: 24 (captures lues : 1)
+
+--- #0 · msg771370 · Sam 20 Fév 2010, 00:06 · bob80
+Bonsoir, mon probleme c'est que :
+J'ai trouver le dernier morceau de carte aux trésor qu'il me fallait, donc je veux la construire et la sa me marque erreur, et comme quoi il me manque un morceau de carte. J'ai cliqué sur le "lien", qui se trouve dans profil, pour réparer les erreurs et sa m'a mis que mon comtpe comportait plusieurs erreurs, Une nouvelle fois je regarde pour la carte et la c'est 2 morceaux qu'il me manque.je suis trop dégouté, donc si quelqu'un aurait une solution.merci d'avance
+
+--- #1 · msg771373 · Sam 20 Fév 2010, 00:13 · caCtus (Modératrice)
+Bonsoir,
+
+N'avais-tu pas des morceaux en double?
+
+--- #2 · msg771376 · Sam 20 Fév 2010, 00:24 · bob80
+non que 1 de chaque
+
+--- #3 · msg771518 · Sam 20 Fév 2010, 21:36 · gwendoline28
+moi j'ai un morceaux en double et du coup j'ai bien 4 bouts de carte mais impossible de construire la carte car seulement 3 bouts différents!! comment faire
+
+--- #4 · msg771519 · Sam 20 Fév 2010, 21:45 · caCtus (Modératrice)
+Avoir des doubles ne t'empêchera pas de trouver le morceau manquant.
+
+--- #5 · msg771527 · Sam 20 Fév 2010, 22:50 · Triton (Modérateur)
+et pour faire une carte complète il faut évidemment 4 morceaux différents
+
+--- #6 · msg771632 · Dim 21 Fév 2010, 13:35 · pagrette
+Pour la 3em je reexplique mon probleme
+
+Cela fait longtemps que j'ai la carte aux trésors mais je n'ai pas le tresor dans artefacts spéciaux. Je pense que cela est dûe que j'ai construite la carte aux trésors avant la modification
+
+--- #7 · msg771637 · Dim 21 Fév 2010, 13:48 · Triton (Modérateur)
+Merci de ne pas upper les sujets et revenir poster ton problème dans d'autres topics. Ton sujet existe toujours et sera résolu dès que possible, quand Angelstar sera de retour. Alors un peu de patience, ce problème ne change rien à ton jeu et tu peux très bien t'en passer pour l'instant. Merci.
+
+--- #8 · msg772552 · Mer 24 Fév 2010, 18:24 · pagrette
+Pas de problème mais mes topics était oubliés depuis longtemps ( à moins que vous les aviez pas oublié ) donc j'ai préféré en reparler
+
+--- #9 · msg775695 · Jeu 04 Mar 2010, 16:47 · morpheis1
+Bonjour,
+je me permet de poster un message à la suite de cette erreur qui est survenu à pagrette. J'ai eu il y a longtemps de ça le même problème que pagrette sauf qu'il me reste 3 au lieu de 2 morceaux. Et depuis je n'ai jamais retrouver le 4eme morceau. Bref cela fait maintenant 750 jours (+ de 2 ans) que je joue à 650km et je n'ai jamais pu finir cette quête. Et je me pose la question est ce normal J'ai cliquer sur le lien et j'ai bien des bugs mais cela ne résoud pas le problème
+
+--- #10 · msg775698 · Jeu 04 Mar 2010, 16:48 · Triton (Modérateur)
+pagrette avait les 4 morceaux...était-ce aussi ton cas?
+
+--- #11 · msg775701 · Jeu 04 Mar 2010, 16:52 · morpheis1
+oui j'avais les morceaux mais en cliquant sur fabriquer la carte j'ai perdu 1 morceau
+
+--- #12 · msg776085 · Ven 05 Mar 2010, 15:11 · morpheis1
+Mon personnage se nomme morpheis sur ile de Inhoa
+
+--- #13 · msg777822 · Mer 10 Mar 2010, 00:45 · Angelstar (Grand stratéguerre de l'archipel)
+morpheis1 ok pour toi
+
+--- #14 · msg777824 · Mer 10 Mar 2010, 00:46 · Angelstar (Grand stratéguerre de l'archipel)
+bob80 ok pour toi
+
+--- #15 · msg777826 · Mer 10 Mar 2010, 00:48 · Angelstar (Grand stratéguerre de l'archipel)
+pagrette ok pour toi
+
+--- #16 · msg777962 · Mer 10 Mar 2010, 09:56 · pagrette
+Ben non pas ok pour moi j'ai toujours pas le trésor dans artefacts spéciaux :s
+
+--- #17 · msg778977 · Mer 10 Mar 2010, 19:19 · Angelstar (Grand stratéguerre de l'archipel)
+tu as les 4 morceaux de cartes pagrette et je t'ai supprimé le carte au trésor.
+Tu as juste à la reconstruire
+
+--- #18 · msg779032 · Mer 10 Mar 2010, 20:11 · g-morpheus
+bonjour il viens de m'arriver la même chose
+je trouve le dernier morceau de parchemin (j'ai vérifié ce n'était pas un doublon)
+je fabrique la carte et voila ''erreur''
+au final pas de carte et plus aucun morceau de carte
+si quelqu'un a un solution je suis preneur
+
+mon login est ''g-morpheus''
+j'utilise firefox et windows vista
+
+--- #19 · msg779037 · Mer 10 Mar 2010, 20:16 · Angelstar (Grand stratéguerre de l'archipel)
+lire les règles de la section permet d'avancer proprement
+
+--- #20 · msg779056 · Mer 10 Mar 2010, 20:42 · phepDycle
+je nai pas essayé javoue. En fait, derrière il y a un code classique de localisation Google Map qui se charge de trouver les coordonnées de lat / long. Quand il trouve.
+Sil ne trouve pas, les coordonnées sont laissées à zéro dans la base et la carte ne saffiche pas dans le Profil.
+
+--- #21 · msg779100 · Mer 10 Mar 2010, 21:00 · Triton (Modérateur)
+je n'ai pas compris ce que tu voulais dire personnellement phepDycle
+
+--- #22 · msg782790 · Ven 12 Mar 2010, 13:38 · morpheis1
+Juste pour dire un grand merci à Angelstar !!! qu'est ce qu'il est fort !!!
+
+--- #23 · msg783248 · Ven 12 Mar 2010, 17:37 · pagrette
+Oui, merci Angelstar mais seulement voila un nouveau problème ( et oui je suis saoulant ^^ ) Tu m'as bien détruite ma carte, ce qui fait que je peux la reconstruire mais il me manque un bout Comme t'as pu le voir, j'avais la carte aux trésors donc il ne manquait aucun bout, peut-être as-tu supprimer ce bout avec la carte sans faire exprès ...
+
+Pagrette

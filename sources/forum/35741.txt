@@ -1,0 +1,70 @@
+# * [Amélioration] Tri des vêtements ?
+
+forum: Suggestions et Améliorations
+source: http://forum.650km.com/index.php?topic=35741.0
+messages: 9 (captures lues : 1)
+
+--- #0 · msg485454 · Ven 30 Mai 2008, 14:02 · sourine (Inahoderi)
+Bonjour,
+
+Suite à la nouvelle mise à jour de Mai, j'ai été super contente de la séparation des vêtements et armes dans l'équipement mais je me demandais s'il ne serait pas également possible que ces vêtements soient classés par type ?
+Je m'explique : sur certains de mes comptes j'ai un tel lot de vêtement que j'ai parfois du mal à m'y retrouver. Entre les 6 habits différents sur le personnage X 5 types de vêtements (cuir, toile, etc.) + les vêtements spéciaux : élu, pirate... cela commence à faire beaucoup.
+Je pensais à un tri dans le genre tous les calots ensemble, tous les pantalons, etc. ou alors dans le style de la page fabrication, classement par type...
+
+Qu'en pensez vous ? et surtout est ce réalisable ?
+
+--- #1 · msg485465 · Ven 30 Mai 2008, 14:08 · valinor (Mu-Karaho)
+Bien sûr que c'est réalisable mais perso, j'aimerais pas trop avoir tout séparé...
+
+En plus, les newbies mettraient 10 minutes à s'équiper en changeant d'onglet, etc...
+
+--- #2 · msg485897 · Ven 30 Mai 2008, 21:09 · Erebos (Inahoori)
+Je viens de me reconnecter et j'étais justement en train de me poser la même question au sujet des vêtements bien que j'ai pas autant de tuniques différentes que sourine apparemment
+
+Ceci dit, le point soulevé par valinor n'est pas faux non plus donc que faire...
+
+Peut-être un juste milieu pourrait être trouver...
+
+Pour ma part avoir les fringues usés séparés des fringues neufs c'est déjà hyper cool car pas besoin de chercher dans une liste a rallonge le vêtement en fin de vie.
+Je trouve le site quand même bien réalisé alors modifier, pas modifier,..
+
+++
+
+--- #3 · msg485903 · Ven 30 Mai 2008, 21:13 · caCtus (Miss Shaolan)
+Les trier pour quoi pas, mais pas dans des onglets en tous cas, ça serait quand même un peu lourd. ^^
+
+--- #4 · msg485907 · Ven 30 Mai 2008, 21:16 · Erebos (Inahoori)
+Oui je pensais aussi a ca en te lisant caCtus
+
+Pouvoir ranger les vêtement dans l'ordre désiré dans la page (un genre d'image classable)
+
+Ca pourrait permettre à chaque joueur de faire son tri... ou pas
+
+--- #5 · msg485922 · Ven 30 Mai 2008, 21:38 · li.li45 (Phi-Karako)
+Je me suis fait la même réflexion cette semaine. Un tri par type de vêtement (pantalon, veste, etc) ou par matériaux serait plus simple. Mais comme le dit caCtus pas sous forme d'onglet juste sous forme de rubriques comme par exemple dans les onglets de fabrication (bidouilles de chasse, bidouilles de pêche etc).
+
+--- #6 · msg485983 · Ven 30 Mai 2008, 22:25 · koke (Inahoori)
+pourquoi ne pas faire des onglets (je sais qu'on peut le faire en javascript) " +/- " où lorsqu'on cliquerais sur le + le menu se déroulerais et inverssement avec le -
+
+J'lance mon idée, à vous de voir !!
+
+Edit * Cette méthode peut être utiliser dans d'autres menus (Artéfacts, bidouille, fabrication) ce qui éviterais d'avoir des sous menus (bien que je pense que les sous-menus sont là pour soulager le serveur avec l'envois des requêtes !)
+
+--- #7 · msg486570 · Sam 31 Mai 2008, 15:47 · Mac Gyver 9 (Shaolanom)
+on peut les trier comme dans l'onglet facrication par type de vetement : matiere (tissus, toile,...) ou type (pantalon, veste,...) mais tout sur une seule page
+
+Des onglet serai trop lourd, si on veut un pantalon puissant, il faudrai alors tester tout les onglets en commencant pas le plus fort jusqu'au moment ou on en trouve un
+
+--- #8 · msg487550 · Dim 01 Jun 2008, 22:16 · christophec
+[Citation de: valinor le Ven 30 Mai 2008, 14:08]
+
+> Bien sûr que c'est réalisable mais perso, j'aimerais pas trop avoir tout séparé...
+
+> En plus, les newbies mettraient 10 minutes à s'équiper en changeant d'onglet, etc...
+
+oui
+en plus les gens ki on des pc qui rame(moi)sa les aides pas
+sert je sui pas tout seul mai bon
+j'ai peut de vetement donc je sais pas c'est koi etre plein
+sa peu deranger d'ou ton topic
+bref contre

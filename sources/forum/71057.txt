@@ -1,0 +1,1492 @@
+# [Projet] 650km.com V3 ? Qu'est-ce que c'est ?
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=71057.0
+messages: 200 (captures lues : 6)
+
+--- #0 · msg939808 · Mar 17 Mai 2011, 23:01 · Angelstar (Grand stratéguerre de l'archipel)
+Bonjour à tous,
+
+650km.com a fait ses débuts en 2006, il y a plus de 5 ans maintenant (et oui, ça fait un moment déjà!), la V2 date de 2007 et il est maintenant temps de penser à son futur!
+
+Grâce à l'association d'Omegames et de Talented Frogs Studio, nous entrevoyons une 3e mouture de 650km.com, sous une forme actuel et évoluée.
+
+Le projet actuellement repose encore sur 3 décisions non finalisées :
+
+- 3D iso (genre Dofus), ou Full 3D en vue Isométrique?
+Dans la conception je mets un point d'importance à avoir cette vue en 3D iso qui me permettrait de vous offrir un jeu plus immersif où vous contrôleriez VOTRE personnage dans l'environnement.
+
+-Flash / Pas flash ?
+Actuellement il est possible d’utiliser différentes techniques Web entre le très prometteur Unity 3D le puissant Flash 11 ou l’universel HTML5. La décision n’est, sur ce point, toujours pas décidé.
+
+- Facebook connect ou Full facebook?
+Il faut être très clair, aujourd'hui faire un jeu et passer à côté de Facebook c'est un suicide commercial, et c'est pourquoi la V3 pourrait être un jeu purement facebook (permettant l'intégration de toute les fonctions facebook mais obligeant les non initiés à créer un compte FB).
+Sinon faire un système comme Megalomafia [http://www.megalomafia.com] en passant par un facebook connect (ne permet pas d'inclure toutes les fonctions de facebook ni sa gigantesque communauté, mais permet à tout surfeur du web de créer un compte jeu classique). Sur ce point ce seront les directions commerciales qui décideront du choix.
+
+Ces 3 points seront déterminés dans les mois prochains, mais en attendant le game-design avance et je peux déjà vous annoncer les éléments de bases que vous aurez dans cette V3 :
+
+- Personnalisation complète d'avatar,
+
+- Votre campement évolutif avec tout ce que ça comporte aujourd'hui PLUS la possibilité de profiter de décorations et actions de jardinage, pêche, poterie etc...
+
+- Votre propre île personnelle! Là où vous pourrez trouver la paix et faire évoluer votre campement, admirer vos trophées et inviter vos amis à jouer aux cartes
+
+- Des chasses et pêches dynamiques, vous pourrez bénéficier d'actions d'événements qui vous permettront de jouer à des mini-jeux ou des combats contre les animaux sauvages,
+
+- Du craft évolutif à découvrir! Les livres et les recettes seront bien sûr là, mais sous une nouvelle forme : Les livres devraient vous permettre d'enregistrer les "recettes" que vous découvrirez dans le jeu. Vous découvrirez également l'artifact-box!
+
+- Des quêtes et des aventures qui ont commencées sur la V2 (comme le tombeau perdu par exemple) avec des mises en scènes graphiques et dynamiques.
+
+- Des ruines à découvrir! Dans la V3 vous ne ferez pas que parcourir les ruines, vous en découvrirez une multitude! Chaque fois qu'un joueur trouvera l'entrée cachée d'une ruine, c'est tout le monde qui peux en profiter, à moins qu'il ne tente de la garder pour lui ! La dissimuler, la camoufler ou la piéger!
+
+- Un archipel hors des frontières : Vous découvrirez les nombreuses îles qui feront parties du scénario de base mais également les milliers d'îles vierges ou habités par d'autres joueurs que vous découvrirez grâce à vos talents de dresseurs de dauphins ou à vos talents sportifs (nage, pirogue, planche à voile etc...)
+
+- Un vrai jeu MMO (Multi joueur dans un monde persistent), dans certaines zones du jeu vous pourrez tenter de découvrir des secrets cachés et des artefacts Anciens, mais il ne faudra pas être seul dans ces lieux dangereux. Vous pourrez donc créer des groupes d'explorations dans les villages de fortunes, avec d'autres joueurs en lignes.
+
+Voilà pour le moment ce qui a été validé en terme de design, cela veux dire que les équipes de développement auront ces features comme objectifs, bien entendu ce n'est pas tout et vous aurez des nouvelles le mois prochain sur la validation d'autres éléments du jeu.
+
+Je suis sûr que 2 questions d'importances vous brûlent les lèvres, alors voici déjà les réponses que je peux vous donner :
+
+1° la V3 devrait entrer en phase de production en Septembre et l'on s'attend à une production de 6 à 8 mois, comptez donc Avril 2012 pour une release, d'ici là bien sûr vous aurez accès à une alpha version, puis beta fermée puis enfin une beta ouverte!
+
+2° Oui oui, le jeu restera gratuit avec options payantes. Il existera un mode premium qui offrira des avantages d'ergonomies ou des facilités d'accès à certaines zones mais la philosophie du jeu restera la même :
+
+Jeu non violent
+jeu d'exploration
+jeu de rôle/aventure
+jeu gratuit!
+
+A très bientôt!
+
+--- #1 · msg939815 · Mar 17 Mai 2011, 23:17 · Goliat (Shaolanom)
+Oh...ça promet
+
+--- #2 · msg939816 · Mar 17 Mai 2011, 23:22 · Tantar (Shaolanom)
+Bonjour.
+
+Personnellement je dis attention au jeu "full facebook".
+
+En tant que Geek, j'ai un compte FB, et j'ai même arrété de jouer à 650 km pour me mettre au jeux de FB....
+
+Mais voila, après un an me revoila ici.... Parce que les jeux flash de FB.... c'est consommateur de ressource et mon PC avait de plus en plus de mal à suivre....
+
+Sinon, j'ai hate d'être à la V3 !
+
+--- #3 · msg939817 · Mar 17 Mai 2011, 23:24 · floflo76 (Inahoori)
+Tout cela me semble parfait et vraiment alléchant...à part peut être le jeu "purement facebook" !
+
+Bon courage à toute l'équipe et rendez vous dans 1 an.
+
+Au fait, en attendant, rien ne va bouger dans la version V.2 actuelle ? ou bien y aura de l'activité comme les concours du début d'année par exemple ?
+
+--- #4 · msg939821 · Mar 17 Mai 2011, 23:31 · Maddi (Team CII)
+Comme mes deux camarades du dessus. Le "purement facrbook" me fait l'effet d'une douche froide...
+
+--- #5 · msg939822 · Mar 17 Mai 2011, 23:31 · Caaz
+Et pour une fois je poste: NON à Facebook Connect. Il y a des gens qui ne sont pas intéressés par la création d'un compte facebook (oui, on peut contrôler les informations, etc... mais je n'ai toujours pas créé de compte, et je n'ai pas l'intention d'en créer un de sitôt... et ce même pour 650km). Je sais ne pas être seul dans ce cas et ce serait dommage de rejoindre la meute des jeux exclusivement facebook, vous valez mieux que ça. Une intégration de Facebook pour ceux disposant d'un compte, à la limite, mais le rendre obligatoire...
+La V2 sera remplacée, ou coexistera un moment? Les comptes seront transférés, comme lors du passage à la V2? Ah, l'angoisse d'un nouveau déménagement!
+
+Dans l'intervalle... je vais continuer à m'amuser sur la V2. Bravo pour tout le boulot que vous faites, 650km est de très loin mon jeu sur navigateur préféré
+
+--- #6 · msg939845 · Mer 18 Mai 2011, 06:35 · orangevg (Mu-Karaho)
+pas trop chaud pour facebook non plus.
+
+y aura t'il de nouveaux environnements (c'est à dire autres que plage, lisière, ... comme par exemple falaise, mangrove,...) et de nouveaux animaux, équipements, livres, objets, ...?
+
+en tout cas, bon courage car vous avez du pain sur la planche!
+
+--- #7 · msg939860 · Mer 18 Mai 2011, 07:38 · Nad (Shaolanana)
+Vraiment hâte de découvrir et profiter de la V3.
+Comme tout le monde avant moi, je ne suis pas pour FB non plus.
+
+Bon courage à l'équipe et bon taf.
+
+--- #8 · msg939863 · Mer 18 Mai 2011, 07:42 · Angelstar (Grand stratéguerre de l'archipel)
+Ne vous méprenez pas, il y aura de toute façon une possibilité pour faciliter l'accès aux comptes Facebook sur les nouveaux jeux qu'on va sortir.
+Facebook connecte est une application qui facilite uniquement l'accès du jeu aux facebookeurs
+Oui de nouveaux objets et environnements vont faire leur apparitinos comme les grottes sous marines ou l'interieur des épaves.
+De nouveaux animaux en plus de ceux qui existent déjà également
+
+--- #9 · msg939867 · Mer 18 Mai 2011, 08:52 · sud (Miss Shaolan)
+Vraiment curieuse de découvrir tout ça.
+
+--- #10 · msg939873 · Mer 18 Mai 2011, 10:04 · ABP (Melanahnis)
+Ça s’annonce pas mal mais comme la plus part au dessus j’espère que facebook sera optionnel, j'ai pas trop envie d'être obligé de passer par eux. Et vous parlez aussi d'utiliser autre chose que Flash, perso je ne suis pas développeur et je ne savais pas qu'on pouvait faire des trucs pareils juste avec le HTML5 mais ce serai pas mal car c'est un format ouvert par contre si vous passer sous Unity3D ça me fait peur vis à vis de la compatibilité Linux(la seule distrib sur laquelle ça tourne correctement doit être Androïde) mieux vaut encore le bon vieux Flash d'Adobe qui s'il est propriétaire est au moins cross-plateforme.
+
+--- #11 · msg939874 · Mer 18 Mai 2011, 10:14 · amadeo (Shaolanom)
+- Trop cool tout ça mais je rejoins ce qui a été dit au dessus : Non au full facebook
+
+actuellement je me bat avec une société pour supprimer les infos que j'ai donné par mégarde (un clic malencontreux), ça risque de finir avec l'intervention de la cnil car même si j'ai désactivé mon compte et bloqué l'accès à mes infos, reste que tout ce qu'ils ont eu est tjs entre leur mains ...
+
+donc non, facebook est une atteinte à nos liberté, accepter le full facebook c'est accepter big brother !
+
+- 2ème point, une interrogation : quid de nos comptes actuel ?
+les évolutions sont tel que je vois mal comment intégrer les anciens comptent à la nouvelle version, pas mal de lvl 100 donc pas mal sont avancé dans les quêtes des anciens perdront tout ?
+j'avoue que je serais un peu vénère même si le jeu tel qu'il existe me donne de nouveau envi d’arrêter de jouer pendant un moment (3 objectifs de suite de + de 1400 pts d'aventure, comme j'ai autre chose à faire que de passer mon temps à me faire des armes et des vêtements, je me bats à poils alors je me tape 5 combats/ jours ^^).
+
+PS : un jeu full facebook verrait probablement l'apparition de comptes bidons sur facebook ou il n'y aurait aucune info et qui servirait uniquement à se connecter au jeu, dans ce cas je ne vois pas l'intérêt commercial ...
+
+--- #12 · msg939876 · Mer 18 Mai 2011, 10:25 · john doe (Mister Shaolan 09)
+sympa ces news ... sauf FB, je ne suis pas client.
+
+--- #13 · msg939877 · Mer 18 Mai 2011, 10:26 · Orq64 (Disciple de Whakapapa)
+Rien à ajouter concernant FesseBouc, je suis également réticent à intégrer ce genre de réseau social.
+On est déjà bien assez fiché comme ça.
+
+Pour tout le reste en revanche, je bave devant ce programme alléchant.
+
+--- #14 · msg939884 · Mer 18 Mai 2011, 10:39 · Parangon (Shaolanana)
+Moi non plus, je ne veux pas m'inscrire sur FB
+
+Edit : pour le reste, pareil que les autres, j'ai hâte même si j'ai pas tout compris aux termes informatiques
+
+--- #15 · msg939893 · Mer 18 Mai 2011, 11:10 · Ayana (Phi-Karaho)
+- Facebook, jamais.
+- 3D iso. Adieu les vieux PC sauf à jouer à un truc tout moche en baissant la résolution. Mais bon, là on va dire qu'il faut vivre avec son temps. Bien que je n'ai encore jamais vu d'adaptation de jeux 2D qui aient gagnées à passer en 3D (Baphomet, Golden Sun...). A voir.
+- MMO : ce n'est pas ce que je recherche dans 650km (tout le contraire en fait). Mais c'est une ligne de choix. A voir si le joueur solitaire peut espérer profiter quasi aussi pleinement du jeu.
+- Pour le reste, ça peut être sympa.
+
+En gros, on se rapproche plus d'un "jeu PC" que d'un "jeu web" avec cette nouvelle version.
+
+--- #16 · msg939899 · Mer 18 Mai 2011, 12:34 · micfred (Inahoori)
+Et une V2 bis plutot qu'une V3 c'est pas mieux?
+Une prolongation du jeu avec la suite des quetes existantes, de nouvelles quetes, le nettoyage des objets, plantes actions qui servent à rien sauf à enerver les joueurs, des évents du week end, des ouvertures de ruines moins aléatoires avec une révision des actions, et voilà tout! et hop c'est reparti pour un tour.
+Je trouve qu'il y en a qui aime faire compliqué quand les joueurs demandent du simple.
+
+--- #17 · msg939921 · Mer 18 Mai 2011, 14:42 · vlin
+bonjour,
+
+comme beaucoup d'autres,non également concernant facebook
+
+je ne m'y suis jamais inscrite d'ailleurs pour les tas de raisons qu'on évoque de + en + aujourd'hui
+
+sinon pour le reste merci et bon courage à l'équipe
+
+--- #18 · msg939922 · Mer 18 Mai 2011, 14:48 · Yoshiyune (Shaolanana)
+Coucou,
+
+De même pour facebook =>
+
+Et pour le reste, ca promet
+*excited*
+
+--- #19 · msg939924 · Mer 18 Mai 2011, 15:09 · Psikopat (Shaolanom)
+Wow, beaucoup de choses qui vont être bouleversées ...
+
+Je vais essayer de décrire mon avis / sentiment à propos de ces infos :
+
+- L'utilisation de Facebook : Pour moi, ça ne me pose pas de problèmes, ayant déjà un compte FB. Mais ... Je pense à ceux qui n'en ont pas, et qui ne souhaiteront pas se créer un compte juste pour pouvoir profiter de 650km. Impact de la perte de joueur sur là-dessus ? Ok, le désir de l'utilisation de FB pour vous je comprends ... un gros potentiel de nouveaux joueurs.
+
+- 3D iso / Full 3D iso / Flash : Un jeu super beau graphiquement, de la 3D je sais pas quoi (jamais essayé les jeux genre Dofus ...). N'y-a-il pas un risque de défaillance pour les anciens ordinateurs ? Déjà que le mien n'est pas si ancien, quand j'entends le bruit qui fait quand mon petit frère l'utilise (cf. City... sur FB, je ne sais pas si c'est gourmand en ressource ce jeu ^^).
+
+Que de nouveautés ! Oui pour un ancien comme moi, ça va faire du changement ... J'espère quand même qu'on ne se perdra pas dans ces nouveautés ... J'espère que la facilité qui persiste dans la V2 sera la même pour la V3 ... Sinon j'ai quand même hâte de voir ce que ça donne ! Ça fait baver !
+
+Bon développement, en espérant que nous aurons quelques infos / screen pendant la dev ?
+
+--- #20 · msg939926 · Mer 18 Mai 2011, 15:18 · Marsue (Miss Mokona)
+[Citation de: Caaz le Mar 17 Mai 2011, 23:31]
+
+> La V2 sera remplacée, ou coexistera un moment? Les comptes seront transférés, comme lors du passage à la V2? Ah, l'angoisse d'un nouveau déménagement!
+
+[Citation de: amadeo le Mer 18 Mai 2011, 10:14]
+
+> - 2ème point, une interrogation : quid de nos comptes actuel ?
+
+Pour répondre à vos questions, voici ce qu'angel nous avait dit il y a une paire de mois en supposant que ça n'ait pas changé entre temps :
+
+[Citation de: Angelstar le Sam 20 Nov 2010, 06:41]
+
+> Autre chose également, la version actuelle de 650km existera toujours même lorsque la V3 sera sortie (elle aura un autre nom)... vous aurez 2 jeux 650km.com rien que pour vous
+
+Je suppose donc qu'il n'y aura pas de migration de comptes.
+
+[Citation de: micfred le Mer 18 Mai 2011, 12:34]
+
+> Et une V2 bis plutot qu'une V3 c'est pas mieux?
+> Une prolongation du jeu avec la suite des quetes existantes, de nouvelles quetes, le nettoyage des objets, plantes actions qui servent à rien sauf à enerver les joueurs, des évents du week end, des ouvertures de ruines moins aléatoires avec une révision des actions, et voilà tout! et hop c'est reparti pour un tour.
+> Je trouve qu'il y en a qui aime faire compliqué quand les joueurs demandent du simple.
+
+C'est marrant ça c'est à peu près mot pour mot mon avis de l'époque quand le projet nous a été présenté. Même si je suis curieuse de voir cette nouvelle version et que je pense qu'elle va nous apporter plein de nouvelles choses et de bonnes surprises je ne peux m'empêcher de penser qu'il y avait beaucoup plus simple pour vous faire plaisir. Ah ben tiens j'ai retrouvé ! Après tout y'a rien de secret ce n'est que mon avis (et ça m'évitera de le réécrire ) alors voilà :
+
+[Citation de: Marsue le Ven 13 Nov 2009, 12:57]
+
+> Ma 1ère impression a été : ce ne serait pas un peu trop compliqué tout ça ?
+
+> Je me permettrais juste d'approfondir ton histoire d'évolutions techniques et d'animations (avec entre autres l'avatar), est-ce vraiment nécessaire ? Est-ce que cela va vraiment apporter un plus ? Je pense que des ajouts comme ça vont demander un temps incroyable alors que personnellement je ne pense pas que ce soit ce qu'attendent le plus les joueurs (je peux évidemment me tromper). Je dirais qu'ils sont beaucoup plus simples dans leurs besoins…
+
+> Au niveau évolution permanente ce qu'ils demandent ce sont :
+
+> 1) Des nouveautés : par exple un nouveau livre mais qui sert à fabriquer un truc utile (nouveau ou pas) et non un livre qui va potentiellement servir dans le futur à peut-être fabriquer un super équipement du campement qui ensuite permettra si on a tel objet qui lui aussi nécessite un livre mais qui n'est pas encore dans le jeu et si on a telles ressources, de fabriquer … un bidon d'essence ! Bon OK j'exagère mais honnêtement on en est pas loin...
+
+> 2) Quelques améliorations "pratiques" de temps en temps. Elles sont principalement recensées dans la section suggestions du forum. Ne valait-il pas mieux aussi avant toutes grandes nouveautés, "terminer" ce qui est déjà commencé ou implanté comme la météo par exple, ou pire le campement qui devrait être quand même un élément essentiel du jeu et qui aujourd'hui ne sert strictement à rien (je parle des toits, parapets et autres constructions), je trouve ça dommage.
+
+> Au niveau évolution ponctuelle, c'est vraiment les quêtes qui les bottent, c'est d'ailleurs ce qui m'a beaucoup plus aussi quand je suis arrivée, et pas forcément des méga quêtes comme le tombeau, mais une quête style la chimère d'os tous les 2 mois ce serait déjà pas mal, après je peux me tromper mais est-ce ça demanderait pas moins de développement qu'un avatar ou autres évolutions du genre ? Il y a aussi le Temple des Devs qu'ils réclament, est-ce qu'il est voué à disparaître ? Parce qu'il y aurait des choses intéressantes à creuser aussi de ce côté-là… Par exple pour remettre au gout du jour le forum, tu pourrais mêler tes énigmes forumesques au Temple, en faisant gagner au 1er la rédaction d'une salle du Temple qui fera son apparition à la prochaine session.
+
+> Enfin bref, je suis sans doute trop simpliste et pas assez ambitieuse mais tous ces projets me dépassent un peu et je n'ai pas l'impression qu'ils répondent à la fameuse attente des joueurs.
+
+--- #21 · msg939940 · Mer 18 Mai 2011, 16:47 · orangevg (Mu-Karaho)
+ça serait bien d'avoir une réponse précise à la question de la migration du compte.
+pourra t'on continuer notre compte actuel en v3, ou alors le continuer en v2 et ouvrir un nouveau compte en v3?
+
+--- #22 · msg939945 · Mer 18 Mai 2011, 17:28 · micfred (Inahoori)
+A mon avis si il n'y a pas migration des comptes, c'est l'émeute assurée
+
+--- #23 · msg939957 · Mer 18 Mai 2011, 18:00 · amadeo (Shaolanom)
+[]
+
+> Citation de: Angelstar le Sam 20 Nov 2010, 06:41
+> Autre chose également, la version actuelle de 650km existera toujours même lorsque la V3 sera sortie (elle aura un autre nom)... vous aurez 2 jeux 650km.com rien que pour vous Clin d'oeil
+
+ça nous fait une belle jambe, un compte niveau 100 et un niveau 1 sur le nouveau ? mais lol
+
+--- #24 · msg939958 · Mer 18 Mai 2011, 18:07 · Angelstar (Grand stratéguerre de l'archipel)
+lol, alors plein de question, bien entendu
+
+en vrac :
+La V2 restera en ligne mais bien entendu plus aucun support, évolution, event, concours etc ne se fera dessus...
+
+Pour la migration des comptes, ce ne sera pas possible pour la simple raison que le gameplay est complètement différent, CEPENDANT ! (non parce que je vois déjà la masse descendre dans la rue de shaolan ), les comptes identifiés comme premium sur la V2 (arbuste à guarana) et les comptes fans "joueurs toujours actifs depuis ...pfiou longtemps!) auront des avantages au démarrage de la V3, cela pourrait être une quantité de "crédit" offert pour vous remercier de votre fidélité.
+Les comptes tous neufs seront quant à eux... bah tous neuf!
+
+Pour ce qui est de la technique, comme je vous l'ai dis ce n'est pas encore un point arrêté mais sachez que des progrès titanesques ont été fait dans le domaine web 3D depuis plusieurs mois, vous serrez surpris de savoir que l'on peux faire tourner un jeu avec une qualité 3D excellente sur un PC portable moyen voir bas de gamme.
+
+Concernant le FB ou le pas FB là aussi, ça ne dépendra pas de moi mais sachez que je doute qu'on puisse se permettre de passer à côté de plusieurs millions de joueurs potentiel.
+
+Bien sûr il faut contenter les fans et les joueurs actuels, ne pas les décevoir et même les épater mais il faut aussi penser à tous ceux (et ils sont nombreux) qui ne connaissent pas 650km et qui pourraient être intéressé par contrôler un avatar dans l'univers de 650km.com, rien que cela devrait permettre de favoriser la compréhension du jeu.
+Il y a déjà eu, plusieurs fois, des nouveaux joueurs qui demandait "mais on est où dans le jeu?" là par exemple il n'y aura aucun doute
+En plus c'est pour moi une volonté de mettre cet aspect de personnalisation.
+
+Pour répondre à micfred les joueurs se font de plus en plus rare sur 650km pour des raisons évidente d'animation, mise à jour et vétusté, remplir la V2 alors qu'il est nécessaire aujourd'hui de mettre 650km au niveau du marché (voir au dessus), ne se fera pas.
+
+--- #25 · msg939960 · Mer 18 Mai 2011, 18:15 · orangevg (Mu-Karaho)
+y aura t'il une monnaie dans le jeu et un marché, afin de faciliter et développer les échanges de ressources et artéfacts entre joueurs?
+parce qu'actuellement, le système de troc est plutot limité.
+
+--- #26 · msg939964 · Mer 18 Mai 2011, 18:22 · Marsue (Miss Mokona)
+C'est vrai que je peux comprendre que les attentes de vieux joueurs habitués à la V2 et les attentes de nouveaux joueurs ne connaissant pas du tout le jeu ne soient pas du tout les mêmes ; et malheureusement on ne peut pas faire le poids face aux milliers (millions ? ) de potentiels nouveaux joueurs via FB !
+
+Disons par contre que ça me fait un peu l'effet de préférer ma petite épicerie de quartier où je salue les clients et la caissière que le méga supermarché impersonnel et bondé.
+
+Sinon j'adore l'idée du système de compte premium ou fans !
+
+--- #27 · msg939965 · Mer 18 Mai 2011, 18:24 · Angelstar (Grand stratéguerre de l'archipel)
+ha bah oui ! je pense que ce sera des coquillages ou des perles de différentes natures qui donneront les unités, dizaine et centaine (un peu comme l'or, l'argent, le bronze).
+Des mini-village de fortune seront à découvrir, et dans certains il y a aura des marchands (vous retrouverez Haka sur sa pirogue par exemple, qui échangera toujours des objets contre des points d'aventures )
+
+--- #28 · msg939967 · Mer 18 Mai 2011, 18:29 · orangevg (Mu-Karaho)
+mais pourra t'on mettre des objets en vente sur un marché, achetable par les autres joueurs?
+pourra t'on créer son propre village?
+si oui, y aura t'il des fonctionnalités internes comme un chat, un marché interne, des constructions à faire en commun, un chef avec éventuellement des adjoints?
+
+--- #29 · msg939969 · Mer 18 Mai 2011, 18:35 · Maddi (Team CII)
+Petite question vu que pas de migration des comptes V2 sur la V3
+Si on a des 650km points sur notre compte qu'on a jamais utiliser ils seront "perdu" ? (ou ils pourront eut être transféré sur les nouveaux comptes ?)
+(Ouai j'ai des 650km points qui traine sur mon compte mais pas assez pour acheter un arbre... Donc ils trainent pour le jour ou il y aurait un truc qui me botte ^^)
+
+Et les vieux compte c'est des comptes qui date de quand ? (plus ou moins pas besoin d'une donnée précise et fixe, un ordre d'idée se sera déjà ca )
+
+--- #30 · msg939970 · Mer 18 Mai 2011, 18:38 · orangevg (Mu-Karaho)
+les avantages seront ils les mêmes pour tous ou proportionnels à la "fidélité" des joueurs?
+
+--- #31 · msg940024 · Mer 18 Mai 2011, 21:42 · Parangon (Shaolanana)
+Ce dont je me rends compte, moi, c'est qu'il va falloir un sacré serveur pour que toutes ces fonctions ne buguent pas. Et puis, je me demande comment vous allez faire, pour que ce soit rentable pour la société.
+J'étais sur un jeu du même style, il y a 2 ou 3 ans, et, il a été fermé parce qu'au dire du concepteur : "il coûtait plus cher qu'il ne rapportait".
+
+J'espère de tout mon coeur que ce ne sera pas le cas ici !
+
+--- #32 · msg940050 · Mer 18 Mai 2011, 22:11 · dine72 (Phi-Karaho)
+Bon ben moi aussi je mets mon avis
+
+Pour Fezbouk (c'était d'ailleurs le roi du dernier carnaval en Martinique... qu'on a brulé en plus ), moi, c'est NON! Je serai désolée mais j'arrêterai le jeu
+
+Pour le reste, coté technique j'y comprends rien donc j'attendrais de voir mais c'est dommage pour nos comptes V2, il nous a fallu quand même pas mal d'efforts pour arriver là ou on en est!
+Je suis interessée par l'ancienneté car j'ai 3 comptes V2 mais je n'ai pas connue la V1. Est ce que ca va suffir pour être compte fan?
+
+En tout cas, bravo car c'est beaucoup de travail!
+
+--- #33 · msg940077 · Jeu 19 Mai 2011, 00:15 · Angelstar (Grand stratéguerre de l'archipel)
+[Citation de: orangevg le Mer 18 Mai 2011, 18:38]
+
+> les avantages seront ils les mêmes pour tous ou proportionnels à la "fidélité" des joueurs?
+
+disons que j'espère que ça pourra être proportionnel, maintenant j'ai peu de moyen de quantifier cela mis à part le nombre d'arbuste à guarana que vous avez dans vos campements.
+C'est clair que si vous en avez 1 ou 10, il y aura une différence oui
+Je pense que les km-points ne pourront pas être transférer ni utilisé pour avoir des avantage sur la V3, ils servent à en avoir sur la V2 déjà
+
+un tchat oui, pour le reste je n'ai pas encore abordé cette partie là.
+Côté bug il y en aura toujours... sinon ce serait pas un programme informatique! maintenant côté serveur, il y a 2 aspects, le coût machine et le logiciel serveur utilisé, on a de bonne pistes pour que ça soit à la hauteur de ce qu'il se fait sur le marché.
+
+--- #34 · msg940078 · Jeu 19 Mai 2011, 00:45 · Orq64 (Disciple de Whakapapa)
+J'espère seulement que l'estimation de la fidélité ne se résumera pas à la possession d'arbuste à guarana, sinon je suis mal !
+
+--- #35 · msg940082 · Jeu 19 Mai 2011, 03:14 · markal (Inahoori)
+pareil, pas d'arbre mais même si je suis sur le jeu depuis la v1 je ne le suivrai pas si il faut passer obligatoirement par fesse de bouc
+
+--- #36 · msg940091 · Jeu 19 Mai 2011, 05:41 · Angelstar (Grand stratéguerre de l'archipel)
+je vous en dirais plus quand j'en saurai plus
+
+--- #37 · msg940100 · Jeu 19 Mai 2011, 06:44 · ennoid (Cuistot de la Team)
+Moi qui suit toute jeune (bah janvier ou février 2010, donc environ 1 ans 3 mois) je ne pourrai pas compter sur aucun avantage en démarant la V3 ?
+
+--- #38 · msg940119 · Jeu 19 Mai 2011, 08:06 · amadeo (Shaolanom)
+[]
+
+> disons que j'espère que ça pourra être proportionnel, maintenant j'ai peu de moyen de quantifier cela mis à part le nombre d'arbuste à guarana que vous avez dans vos campements.
+> C'est clair que si vous en avez 1 ou 10, il y aura une différence oui grin
+
+et les pauvres qui n'ont pas les moyens d'acheter des arbres et qui sont présent depuis (quasi) le début ? (même en râlant )
+
+--- #39 · msg940125 · Jeu 19 Mai 2011, 09:15 · micfred (Inahoori)
+Si les comptes ne sont pas repris, je ne vois pas comment on peut prétendre que les quetes commencées trouveront une fin. Ou alors çà veut dire qu'il faudra se retaper la quete complete du téléphone par exemple.
+
+Ce n'est pas une V3 qu'on nous annonce mais un nouveau jeu sur face book ,
+sans aucun lien avec le jeu existant. donc inutiles les compétences des anciens, inutiles les ressources et artéfacts acumulés, inutiles les quetes commencées etc... etc...
+Un nouveau jeu qui ressemblera à 650 et qui s'appelera 650 V3, c'est tout.
+
+--- #40 · msg940128 · Jeu 19 Mai 2011, 09:42 · kwelte
+Bonjour à tous,
+Le mécontentement se ressent auprès de mes amis et non amis de la communauté de l'archipel 650km.
+J'avoue que je suis pareil, je ne suis pas inscrit sur faceplook et je ne compte pas m'inscrire sur ce truc.
+Je ne sais pas de ce fait, si je vais continuer ce jeu par la suite, l'avenir nous le dira.
+Pourquoi est-il impossible de passer autrement que par ce site pour jouer a ce jeu a part pour moi, une histoire d'argent pour récupérer beaucoup plus de monde et de ce fait amasser un plus gros tas ?
+Pour le 3D, pas vraiment preneur quand je vois que tu paies 2 euros de plus au cinéma pour très peu de différence, c'est du commercial tout ça et rien d'autre et un mal de crane par moment.
+Perdu tout mes artéfacts et autres que j'ai eu peine a gagner ou trouver, mince alors ça c'est pas cool du tout.
+Heureusement que cela ne fonctionne pas pour autre chose, car je serais obligé de changer souvent de télévision de téléphone et tout le reste qui évolue au fil du temps.
+Attendons et voila, pas glop le futur du jeu.
+
+--- #41 · msg940135 · Jeu 19 Mai 2011, 09:52 · Bigbentem (Mister Renard)
+Bon je viens de tout lire et je dois un peu digérer... il y a à mon sens du bon et du moins bon. Je passe sur le coté FB qui commercialement je le comprends est nécessaire et beaucoup d'avis ont été donné déjà... donc suivant!!!!
+
+Pour ce qui est de l'environnement, je suis plus perplexe. je rebondis pour ma part sur la dernière phrase de micfred la V3 c'est du Canada Dry quoi en fait!!
+Pour les nostalgiques "Ça a la couleur de l’alcool, le goût de l’alcool… mais ce n’est pas de l’alcool" je vous laisse adapter. Je suis assez d'accord avec caCtus sur le fait que les joueurs qui connaissent et vive 650km depuis plusieurs années vont perdre l'âme du jeux.
+Nous avons je le crois toujours été parti prenante dans l'évolution du jeu, il est aussi un peu le notre et bien que ce ne soit pas toujours facile je pense Angel que tu as toujours pris notre avis en considération.
+
+Questions : La communauté FB est international donc le jeux devra être en VO (Merci Maddi pour la précision de lecture, j'entends VO version non française donc Anglaise pour couvrir le plus grand panel de joueur) pour être accessible au plus grand nombre donc fini la VF ou il sera bilingue?
+
+Le Forum va devenir une FAQ et plus être un lieux de vie avec ses jeux et ses hauts et ses bas?
+
+Je me trompe peut-être me direz vous, sincèrement je le souhaite. Mais je trouve que ce sera un autre jeu. Personnellement je joue surtout en journée depuis le boulot pour me libérer l'esprit et travailler joyeusement. Les deux dernier jeux de l'équipe (Druidik et MoM) je n'ai malheureusement pue y gouter que dans les Béta puisque après c'est plié les fireWall d'entreprise les classent comme non accessible. Donc ça en sera fini de moi dans les monde 650km D'une autre coté est-ce que ce sera toujours 650???
+
+--- #42 · msg940165 · Jeu 19 Mai 2011, 12:56 · caCtus (Modératrice)
+[Citation de: Bigbentem le Jeu 19 Mai 2011, 09:52]
+
+> Je suis assez d'accord avec caCtus
+
+Tu dois parler de Marsue, moi j'ai pris le parti de garder le silence. ^^
+Tout ce que je dirai étant susceptible d'être retenu contre moi.
+
+--- #43 · msg940181 · Jeu 19 Mai 2011, 14:06 · orangevg (Mu-Karaho)
+même si facebook ne me plait pas, je comprend l'argument commercial que cela représente. le jeu doit avant tout être rentable pour persister.
+et après tout, s'y créer un compte pour accéder au nouveau jeu n'est pas la mer à boire.
+d'ailleurs, le jeu pourra y être en français, avec une version anglaise, voire espagnole comme c'est le cas actuellement.
+
+pour les nostalgiques de jeu actuel qui ont peur d'y perdre son ame, ben il restera toujours le jeu actuel.
+pour le forum, il y aura bien sur une zone FAQ, mais aussi une zone de divertissement qui restera un lieu de vie, même si à mon avis c'est ici ce qui a en partie tué ce forum qui n'est plus qu'une zone pour quelques initiés. au contraire, une grande communauté permettra une ambiance sans cesse renouvelée. de plus, si il y a organisation de villages ou de groupes pour mener des actions en commun, il y aura obligatoirement création de petits forums indépendants.
+
+je rejoins angelstar sur le fait que le jeu perd de son intérêt et donc de ses joueurs par son coté vétuste, et qu'il ne suffirait pas de quelques rajouts ou bricolages pour le relancer afin qu'il reste viable. ce serait investir de fortes sommes d'argent pour peu de gains en retour. une refonte totale s'impose, et une nouvelle version revue et corrigée parrait être la meilleure des options, même s'il est à déplorer de devoir repartir du début. cela sera frustrant pour bon nombre de joueurs, même si dans mon cas ça sera atténué par le fait que d'ici un an, j'aurai terminé les objectifs des anciens et donc le jeu. je regrette juste de ne pas pouvoir migrer avec tous mes stocks. j'espère toutefois que l'avantage accordé aux comptes premium ou fidélisés sera à la hauteur de l'investissement passé ici, et non symbolique.
+
+voila mes impressions pour le moment.
+
+--- #44 · msg940182 · Jeu 19 Mai 2011, 14:13 · Maddi (Team CII)
+Dites pourquoi parlez vous forum ?
+
+Moi j'ai rien lut de la part d'angelstar qui semblerai indiquer la fin du forum en même temps que la v2. Ou alors j'ai louper quelque chose...
+
+Mais si une refonte du jeu me semble pourvoir se justifier. (Meme si l'esprit v2 me manquera p'tre) Je vois pas en quoi le forum pourrait être considérer comme out.
+Au contraire pour moi il est plus comme une vitrine de la bonne entente qu'un "simple jeu" peut générer entre les gens ^^
+
+--- #45 · msg940184 · Jeu 19 Mai 2011, 14:24 · luc555 (Shaolanom)
+Bon , j'vais apporter mon grain de sel .
+
+Je joue depuis le début de la V1 , j'ai connu toutes les phases par lesquelles est passée 650km , depuis les bases (les ruines étaient en fait une bergerie en ruine !) , toute son évolution , la résolution de l'énigme des ruines , l'évolution vers la V2 , l'ajout des quêtes ect ect .
+
+Et cette annonce en fait , ça ne me surprend pas du tout . Car le jeu à de plus en plus évolué dans le même sens , le sens de l'ajout permanent sans fignoler ce qui était déjà présent . Je vais prendre l'exemple évident des concours , et avant eux des events des devs , qui n'ont été qu'un moyen de donner du contenu aux joueurs tout en ne continuant pas à développer ce qui était déjà présent .
+
+Les ruines sont un très bon exemple : au départ , 650km devait avoir une fin , on devait pouvoir s'en sortir en résolvant les mystères des ruines , aujourd'hui les ruines ne sont plus qu'une source de ressources , de crafts ect . complètement dénaturées ...
+
+650km a beaucoup évolué , et pour moi cela fait des années qu'il évolue dans le mauvais sens . Et cette annonce de la v3 n'est que la continuité de cette évolution . Au moins , cette direction est maintenant totalement assumée .
+
+Je passerais surement y faire un tour , voir si je peux y perdre plus d'heures de travail qu'actuellement .
+
+--- #46 · msg940186 · Jeu 19 Mai 2011, 15:03 · vlin
+[Citation de: orangevg le Jeu 19 Mai 2011, 14:06]
+
+> même si facebook ne me plait pas, je comprend l'argument commercial que cela représente. le jeu doit avant tout être rentable pour persister.
+> et après tout, s'y créer un compte pour accéder au nouveau jeu n'est pas la mer à boire.
+> d'ailleurs, le jeu pourra y être en français, avec une version anglaise, voire espagnole comme c'est le cas actuellement.
+
+ce n'est pas une question de facilité de se créer un compte,tout le monde sait faire ça,c'est une question de choix
+pour ma part,je ne désire pas un compte sur facebook pour raisons objectives
+donc si le jeu n'avait un accès que par là,j'arrête ce jeu
+
+par contre,j'ai une question
+pourquoi garder la V2 si plus rien n'évoluera dessus,objectifs et tout ça
+?
+c'est de la place perdue pour rien alors
+?
+
+--- #47 · msg940187 · Jeu 19 Mai 2011, 15:06 · Bigbentem (Mister Renard)
+[Citation de: caCtus le Jeu 19 Mai 2011, 12:56]
+
+> [Citation de: Bigbentem le Jeu 19 Mai 2011, 09:52]
+
+> > Je suis assez d'accord avec caCtus
+
+> Tu dois parler de Marsue, moi j'ai pris le parti de garder le silence. ^^
+> Tout ce que je dirai étant susceptible d'être retenu contre moi.
+
+Arf oui pardon excuse moi
+Pareil pour Marsue
+
+:-*les filles
+
+--- #48 · msg940197 · Jeu 19 Mai 2011, 18:22 · Angelstar (Grand stratéguerre de l'archipel)
+La v2 restera pour ceux qui veulent continuer a jouer leurs parties voilà tout.
+Je ressens beaucoup de crainte, c'est étrange car justement cette v3 me permettra enfin de revenir aux sources du jeu scenarisé.
+De toute façon je sais que tant que vous ne verrez pas les avancées en questions, vous y verrez pas assez clair.
+Faites moi juste confiance après vois pourrez choisir
+
+--- #49 · msg940199 · Jeu 19 Mai 2011, 18:45 · orangevg (Mu-Karaho)
+sinon, sur la v2, la quête du tombeau perdu aura t'elle une fin?
+
+--- #50 · msg940200 · Jeu 19 Mai 2011, 18:56 · Maddi (Team CII)
+Je peux me planter mais j'aurai tendance a dire non.
+
+Sinon je pense que la peur vient du fait que ce qui va nous etre propser avec la V3 est vraiment différent de la V2 (et par extension de la V1)
+Lors du passage de V2 a V1 il y avait des petits trucs rassurant comme le fait qu'on garde nos comptes. (oai je sais justilise le pluriel et je donne qu'1 exemple mais c'est pour le moment le seul qui me viennent en tete)
+Là la v3 ressemble plus a un nouveau jeu qu'a une nouvelle version/amélioration. Donc comme on tien beaucoup a 650km, ba on s’inquiète ^^ (C'est un bon signe ca veux dire qu'on apprécie vraiment le jeu ^^)
+
+Moi honnêtement c'est cette histoire de livre nouveau système de fabrication qui m’inquiète... Car j'ai rien compris ^^'
+
+Sinon petite question qui me viens en tête vis a vis du système village.
+A - Ce sera comme Drudik/MegaloMafia les villages seront limiter en personnes en fonction d'un truc ? (Monnaie ou je ne sais quoi)
+B - Ou on pourras directement faire une Mégalopole avec tout les forumeurs ?
+C - Ou vous en savez encore rien et on vous saoule avec toute nos question vu que vous n'avez pas encore finit de réfléchir a toute les options de cette v3 ?
+D - La réponse D
+
+--- #51 · msg940217 · Jeu 19 Mai 2011, 21:14 · Parangon (Shaolanana)
+Moi, j'ai confiance ! De toutes les manières, nous ne sommes pas "irremplaçables" ! Si ça ne marche plus pour nous, d'autres trouveront leur bonheur.
+
+--- #52 · msg940248 · Jeu 19 Mai 2011, 23:01 · Angelstar (Grand stratéguerre de l'archipel)
+En fait demandez-vous ce que vous aimez dans le concept de 650km.
+
+Pour ma part je dirai :
+Exploration, découverte, progression, fabrication en système D, l'apprentissage de "bidouille", les quêtes, les ruines, les scénarios... J'en oublie certainement mais j'ai gardé ces éléments essentiels pour préparer la v3.
+
+Pour répondre, non il n'y aura pas de suite sur la v2 car je veux finaliser mes quêtes comme j'en ai envie, et là je pourrais pas, vous découvrirez la fin sur la v3.
+
+Il n'y aura rien de bien différent sur le fond, c'est surtout la forme qui vas subir une vrai mutation!
+
+--- #53 · msg940253 · Ven 20 Mai 2011, 03:01 · floflo76 (Inahoori)
+Pour l'histoire des comptes fidèles, QUID des graines, boites de thés, sachets de thé etc... ?
+
+--- #54 · msg940254 · Ven 20 Mai 2011, 05:33 · Goliat (Shaolanom)
+Moi c'est l'idée de devoir recommencer au début avec rien qui ne me plait pas...
+
+--- #55 · msg940283 · Ven 20 Mai 2011, 09:01 · Angelstar (Grand stratéguerre de l'archipel)
+lol, très franchement ne vous inquiétez pas, je ne suis pas du genre à oublier ceux qui ont fait que la V2 a vécue aussi longtemps et que c'est grâce à eux que je peux me donner les moyens de faire une V3
+
+--- #56 · msg940284 · Ven 20 Mai 2011, 09:04 · Nad (Shaolanana)
+L'idée d'abandonner mes persos ici pour aller recommencer ailleurs (avec nouvelle adresse mail et tout ce qui va avec) ne m'emballe pas non plus.
+C'est vraiment dommage de ne pas pouvoir intégrer la V3 ici afin que nos survivants continuent leur évolution au fil de la nouvelle version.
+A partir de quel niveau et quelle ancienneté pouvons-nous espérer faire partie de ceux qui auront des avantages ?
+
+--- #57 · msg940290 · Ven 20 Mai 2011, 09:13 · micfred (Inahoori)
+[Citation de: Nad le Ven 20 Mai 2011, 09:04]
+
+> A partir de quel niveau et quelle ancienneté pouvons-nous espérer faire partie de ceux qui auront des avantages ?
+
+D'après monsieur DESOURCESURE, tu as un sucre d'orge par année d'ancienneté et une machette épaisse gravée à tes initiales pour chaque arbre à guarana.
+C'est somptueux, non?
+
+--- #58 · msg940292 · Ven 20 Mai 2011, 09:15 · Nad (Shaolanana)
+Ben avec ça !!! Autant dire que grand nombre d'entre nous allons redémarrer de zéro.
+A savoir si ça en vaut la peine ?
+
+--- #59 · msg940295 · Ven 20 Mai 2011, 09:48 · vonotar (Inahoori)
+Pour ma part je partage le même sentiment que plusieurs d'entre nous, cette V3 me parait être plutôt la V1 d'un nouveau jeu... C'est vraiment dommage que l'on ne puisse pas y intégrer nos perso. J'espere comme le dit Nad que ca en vaut la chandelle. Enfin si cette V3 nous interesse pas, la V2 sera toujours en ligne pour les rétissants!
+
+--- #60 · msg940298 · Ven 20 Mai 2011, 10:23 · Marsue (Miss Mokona)
+[Citation de: Angelstar le Jeu 19 Mai 2011, 18:22]
+
+> Je ressens beaucoup de crainte, c'est étrange car justement cette v3 me permettra enfin de revenir aux sources du jeu scenarisé.
+
+Disons que moi ce qui me fait peur c'est que ça aille trop loin, un jeu "simple" ça a l'avantage d'être vite compris, un jeu complet ça a l'inconvénient d'être compliqué. Quand on voit qu'actuellement tel livre est trouvable dans une quête, tel autre en se promenant mais aussi dans l'armoire des ruines sauf tel ou tel livre qui sont trouvables à tel endroit, une fois qu'on a enfin le livre on se rend compte qu'on en a besoin d'un autre pour fabriquer ce qu'on voulait et qu'au final c'est nettement plus simple et economique d'aller chercher directement notre objet que d'essayer de le fabriquer... Voilà en gros de quoi j'ai peur moi je suis un peu fatiguée de tout ce mic mac et aujourd'hui tu es bloqué techniquement avec la V2 mais si tu es libre de faire ce que tu veux avec la V3 je crains qu'il n'y ait beaucoup trop de choses (trop d'îles, trop d'objets, trop de possibilités de … ). J'aimerais vraiment un jeu où on a pas besoin de réfléchir, calculer, noter et se référer aux aides à chaque fois qu'on cherche une allumette ou qu'on veut ramasser une plante.
+
+Mais bon tant qu'on ne voit pas de quoi il s'agit évidemment on ne sait pas trop à quoi s'attendre mais ce qui est certain c'est que lâcher notre compte ne va pas être une partie de plaisir mais je conçois que c'est un passage obligatoire ne serait-ce que pour le tuto et se familiariser avec une nouvelle interface et un nouveau système de jeu.
+
+--- #61 · msg940306 · Ven 20 Mai 2011, 11:22 · amadeo (Shaolanom)
+Tout à fait d'accord avec toi Marsue, c'est le coté qui me lasse de devoir se "prendre" la tête pour faire des trucs simple qu'on peut trouver avec un peu de chance ailleurs.
+
+Un exemple tout bête : la forge, j'ai assemblé l'enclume (qui n'est simple a fabriquée), le soufflet, les masses et impossible d'avoir les 10 tenailles ... pour les fabriquer il faut des fer de pioches et ça ne se trouve pas comme ça ... les fabriquer ? vu tout ce qu'il faut amasser comme ressources (10 tubes, 20 moules de pioches) je trouve ça abusé surtout que je ne suis pas certain que l'effort en vailles le coup ...
+
+--- #62 · msg940312 · Ven 20 Mai 2011, 12:37 · vlin
+[Citation de: Angelstar le Jeu 19 Mai 2011, 18:22]
+
+> La v2 restera pour ceux qui veulent continuer a jouer leurs parties voilà tout.
+> Je ressens beaucoup de crainte, c'est étrange car justement cette v3 me permettra enfin de revenir aux sources du jeu scenarisé.
+> De toute façon je sais que tant que vous ne verrez pas les avancées en questions, vous y verrez pas assez clair.
+> Faites moi juste confiance après vois pourrez choisir
+
+ah d'accord donc le jeu pourra se poursuivre sur la V2
+beh alors pas d'inquiètude même si on avait du mal avec la V3
+oui,on se demande ce qu'on découvrira
+j'espère que le jeu sera toujours aussi clair,pratique et accueillant du point de vue graphisme et utilisation
+pour le reste,oui,des objectifs réalisables dans une certaine mesure et qui ne deviennent pas trop lassants car trop difficiles (choses trop difficilement trouvables) ou objectifs vraiment trop longs à effectuer
+et que le jeu puisse se jouer gratuitement dans toutes ses phases sans devoir passer par la boutique
+de toute façon,il y a toujours des gens qui utilisent la boutique
+donc,le jeu accessible gratuitement c'est un + pour attirer des joueurs qui utiliseront peut-être la boutique
+mais on a confiance,j'aime la V2 donc j'espère dans la V3 retrouver ce qui nous plaît à la base dans la V2 - sinon,un peu de changement,ça peut-être sympa -
+on verra
+bon courage
+
+--- #63 · msg940322 · Ven 20 Mai 2011, 13:05 · skippy (Shaolanom)
+[Citation de: Angelstar le Jeu 19 Mai 2011, 23:01]
+
+> En fait demandez-vous ce que vous aimez dans le concept de 650km.
+
+> Pour ma part je dirai :
+> Exploration, découverte, progression, fabrication en système D, l'apprentissage de "bidouille", les quêtes, les ruines, les scénarios... J'en oublie certainement mais j'ai gardé ces éléments essentiels pour préparer la v3.
+
+> Pour répondre, non il n'y aura pas de suite sur la v2 car je veux finaliser mes quêtes comme j'en ai envie, et là je pourrais pas, vous découvrirez la fin sur la v3.
+
+> Il n'y aura rien de bien différent sur le fond, c'est surtout la forme qui vas subir une vrai mutation!
+
+bien au contraire, la forme a toute son importance dans l’âme de 650...surtout sur ce type de jeux par navigateur. la clarté et la simplicité, c'est la force de ce jeu, si on perd ca, vous perdez la majorité de la population actuelle de la V2.
+donc perso, si FB, c'est sans moi
+si 3D, sans moi non plus (si je veux jouer en 3D pour une vrai immersion, je me tourne pas vers un jeu par navigateur mais un vrai jeu video)
+
+si la v2 se vide comme tu le dis, c'est a mon sens surtout a cause de toutes les promesses d’évolution(news officielles) qui n'ont jamais été tenu. faut pas prendre les joueurs pour des jambons!!!
+alors quand j'entends que la v2 ne va plus évoluer et que les choses que l'on attends depuis un bail ne verront jamais le jour, je commence sérieusement a regretter d'avoir investi et d'avoir commencé les anciens...
+
+si il n'y a pas de migration de compte, ce n'est pas un 650km v3 mais un 650km II. dans ce cas, pourquoi laisser complétement a l'abandon la v2 ?
+
+--- #64 · msg940325 · Ven 20 Mai 2011, 13:33 · willbx (Mokonaka)
+Pour ma part, je suis un vétérand du jeu, je ne sais pas si je vais pouvoir abandonner mon campement et mon livres des anciens que j'ai acheté... J'espère avoir des credits ^^ ça serait gentil ^^
+
+--- #65 · msg940348 · Ven 20 Mai 2011, 15:01 · floflo76 (Inahoori)
+[Citation de: Angelstar le Jeu 19 Mai 2011, 23:01]
+
+> Pour répondre, non il n'y aura pas de suite sur la v2 car je veux finaliser mes quêtes comme j'en ai envie, et là je pourrais pas, vous découvrirez la fin sur la v3.
+
+1 an minimum sans rien, cela va être très long !
+
+En résumé pour la plupart :
+
+- peur de facebook (à cause des données perso)
+- peur de tout recommencer à zéro (et dire qu'il y en a qui clique comme moi depuis 2005-2006)
+- peur de la sélection des comptes prémiums (à partir de quelles bases, y a pas que les arbres j'espère!)
+- peur de ne pas retrouver l'essence de la v.1 v.2 (ce jeu simple mais addictif avec bonne ambiance)
+- peur de se lasser de la v.2 en attendant, et jouer pour quel but d'ailleurs (à part finir les anciens dans peu de temps)
+
+NB : et Druidik dans tout cà ?
+
+--- #66 · msg940349 · Ven 20 Mai 2011, 15:16 · micfred (Inahoori)
+[Citation de: floflo76 le Ven 20 Mai 2011, 15:01]
+
+> NB : et Druidik dans tout cà ?
+
+Evites les questions qui fachent!
+
+--- #67 · msg940359 · Ven 20 Mai 2011, 17:14 · Maddi (Team CII)
+Druidik est a l'abandon il me semble, non ? Comme le sera la v2
+
+--- #68 · msg940377 · Ven 20 Mai 2011, 19:50 · Parangon (Shaolanana)
+Moi, j'm'en fiche de tout recommencer à zéro
+
+--- #69 · msg940382 · Ven 20 Mai 2011, 20:17 · vlin
+idem Parangon
+je sais que ça fait presqu'un an que je joue et qu'il y a des beaucoup + anciens mais je pense que même si j'avais joué depuis plus longtemps,ça ne me dérangerait pas de reprendre à zéro
+
+et la V2 ne me lasse pas,je ne suis pas encore arrivée au 100ème niveau et il y a d'autres choses à effectuer aussi que les objectifs sur ce jeu
+
+quant aux avantages,de garder ceci cela,d'avoir des compensations,pas important pour moi non plus même si j'avais joué depuis bien + d'années je pense
+
+pourvu que vous nous concoctiez quelque chose de chouette
+en attendant,je joue sur cette V2 et ça me plaît
+
+--- #70 · msg940389 · Ven 20 Mai 2011, 20:47 · markal (Inahoori)
+moi recommencer à zéro ne me dérange pas mais fb obligatoire c'est non
+
+--- #71 · msg940397 · Ven 20 Mai 2011, 21:48 · Angelstar (Grand stratéguerre de l'archipel)
+on vas essayé pour septembre de vous faire une petite présentation teaser de la V3, histoire de voir où je vous emmène
+
+--- #72 · msg940399 · Ven 20 Mai 2011, 22:01 · orangevg (Mu-Karaho)
+en septembre?
+évite le 11 pour le crash de l'avion ...
+
+--- #73 · msg940401 · Ven 20 Mai 2011, 22:22 · Orq64 (Disciple de Whakapapa)
+surtout que ça fera 10 ans tout pile...
+
+--- #74 · msg940402 · Ven 20 Mai 2011, 22:37 · pascaloco (Shaolanom)
+Bonjour à tous
+je me pose une question. Sur la version que nous sommes vous n´avez pas encore reglé tous les bugs je n´ose imaginer avec tous ces changements le nombre de problèmes que cela va générer. Je suis d´accord avec un commentaire qui disait vous aimez compliquer alors que les joueurs cherchent la simplicité. nous sommes très bien avec cette version, si vous voulez améliorer là faites une remodelation mais pas un déménagement complet
+
+--- #75 · msg940435 · Sam 21 Mai 2011, 08:30 · Angelstar (Grand stratéguerre de l'archipel)
+et bien vois tu, il y a plusieurs chemin à prendre lorsqu'on s'occupe d'un jeu en constante évolution, l'un d'eux est de retaper une 4L avec des pièces d'occasion ou neuve pour essayer de rivaliser avec les ferraris ...ou alors on peux tenter de fabriquer une ferrari...
+J'ai choisi la 2e solution parce qu'actuellement la 4L en question comporte plus de rustines et de pièces détachées qu'un patch-work d'Andy warhol...
+La V2 est techniquement obsolète et figée, là tous les concepts et idées que j'aimerai faire pour 650km ne sont techniquement plus possible de toute façon.
+
+Un proverbe portugais qui dit "on ne rend pas droit une barre de fer tordue", là c'est pareil, je vais de l'avant et j'emmène 650km avec
+
+--- #76 · msg940467 · Sam 21 Mai 2011, 11:29 · Mrpolins (Melanah'nimateur & Mister 2009)
+Je comprends Angel, et c'est sûrement bien, mais la V2 sera donc "morte"? Comme druidik aujourd'hui?
+
+Ça m'embête, vu le temps et les ressources plus ou moins rares que j'ai amassées...
+
+Et petit avis personnel: ce que j'aime dans 650km, c'est que c'est pas trop un jeu flash, et pour le couip, le fait de créer un avatar personnalisé, ça me fait ni chaud ni froid. M'enfin bon!
+
+Sinon, il faudra penser à nous refaire une météo digne de ce nom!
+
+Bonne chance pour tout ce boulot. ^^
+
+--- #77 · msg940470 · Sam 21 Mai 2011, 11:52 · Mox45 (Shaolanom)
+Alors pour ma part je ne vais pas revenir sur l'aspect Full Facebook... quand je lis que ca tient à des financiers bien évidemment que cela se fera. On va déjà perdre le coté petite communauté...
+
+Ensuite Facebook n'oublions pas qu'il se servent 30% sur les recettes... Les "financiers" en questions ne donneront pas ca de leur poche donc y'a pas de secret, jouer en voulant se faire de petits plaisir coutera plus cher.
+
+Le principal atout à mon sens de 650 c'est le peu de temps que cela demande... je n'aurai pas le temps de jouer à un jeu pour se balader et voir un mec pécher en direct comme dans Farmville.
+
+Et nos évolutions qui vont disparaître...
+
+Bon bref je ne suis pas fan, encore une fois le but est de faire plus de fric, attirer plus de monde etc... Moi je comprend qu'une société vive mais bon oublier ceux qui l'ont aider à grandir (pour moi c'est le cas même s'il y a des "compensations") provoque forcément toutes ces réactions que l'on voit.
+
+Si je veux un jeu en 3D avec des actions plus réalistes ca ne manque pas sur internet je n'attend pas une révolution du jeu 650kms pour ca...
+
+--- #78 · msg940677 · Lun 23 Mai 2011, 02:08 · Angelstar (Grand stratéguerre de l'archipel)
+Je pourrais envisager de faire une version 2.5 du jeu mais pour l'instant je fais face a une réalité économique sur la rentabilité du jeu pour financer cette version.
+
+--- #79 · msg940732 · Lun 23 Mai 2011, 11:19 · willbx (Mokonaka)
+Je comprends ton point de vue Angelstar...
+Mais je dois dire aussi que je clique sur le jeu de puis 2005 ( 6 ans dejà) et je me vois très très très mal recommencer tout depuis le début.
+sachant qu'il y avait une V3 dans les cartons, je n'ai pas acheté l'arbre à guarana pour justement me dire "pff... il va servir a quoi apres si on écrase tout???" et j'ai eu raison...
+J'ai acheté le livres des anciens pour continuer a jouer.
+Mais ma grande crainte c'est de tout perdre...
+
+--- #80 · msg940794 · Lun 23 Mai 2011, 17:49 · floflo76 (Inahoori)
+[Citation de: willbx le Lun 23 Mai 2011, 11:19]
+Mais je dois dire aussi que je clique sur le jeu de puis 2005 ( 6 ans dejà) et je me vois très très très mal recommencer tout depuis le début.
+Mais ma grande crainte c'est de tout perdre...
+
+...idem, j'avoue que cela donne un grand coup au moral et un bisous de yapa n'y changera rien
+
+--- #81 · msg940975 · Mar 24 Mai 2011, 01:11 · Angelstar (Grand stratéguerre de l'archipel)
+Bah tu vois l'arbre a guarana va servir a quelque chose en plus de son utilité dans cette version
+
+--- #82 · msg940978 · Mar 24 Mai 2011, 01:32 · Anubis2100 (Shaolanom)
+Chic.Enfin une nouvelle version un peu moins solo
+
+--- #83 · msg940981 · Mar 24 Mai 2011, 02:33 · Angelstar (Grand stratéguerre de l'archipel)
+Le multi joueur sera l'une de mes taches de game design oú je passerais le plus de temps. Il est essentiel que vous puissiez jouer ensemble et un peu plus loin que le troc.
+
+--- #84 · msg941127 · Mar 24 Mai 2011, 18:58 · maya97 (Inahoderi)
+Présente depuis mars 2006, dans les 5000 premiers inscrits (niveau 100 en octobre 2007), je ne passerai pas par facebook pour éventuellement continuer à jouer.
+Quoique depuis plus d'un an, vu qu'il n'y a plus d'évolution, je fais parfois, rarement un passage sur le jeu, le reste je suis en pause. Pause qui va s'éterniser pendant encore au moins 1 an.
+Je n'ai pas d'arbuste, mais j'avais acheté le livre des anciens, sans compter les nombreuses fois où j'avais investi dans des graines pour les ruines voire le temple qui s'ouvre si peu souvent que je ne vois pas trop son utilité. Sans compter le nombre anormalement élevé de points de devs qu'il faut avoir pour être "pote" avec eux et avoir quelque chose en retour. Quelqu'un a t'il réussi d'ailleurs? Je n'en suis pas sur.
+Quid des quêtes en place depuis la V1 : le téléphone rouge, le tombeau perdu, le dentier de vampire.....
+Quid des ressources pas ou peu utiles ou utilisées?
+Quid des centaines de milliers de ressources et d'artéfacts, vêtements, armes ... accumulés depuis plus de 5 ans?
+
+Angelstar, il y a plus de 5 ans tu avais indiqué que le jeu était scénarisé pour durer 16 mois (voire plus à cause des lenteurs de la progression des ajouts et des évolutions), qu'en est-il de cette nouvelle version?
+Repartir de zéro ne m'intéresse pas. Pour la V2, je verrais à ce moment là, mais il est probable qu'après avoir donné toutes mes ressources, car hélas on ne peut rien donner d'autre, je supprime mon compte.
+Ce fut une belle aventure, mais c'est clair que 650 kms V2 est arrivé en bout de course et est à bout de souffle. Le nombre de posts quotidiens sur le forum en atteste clairement depuis un long moment déjà.
+
+Voila quel est mon avis et mon sentiment aujourd'hui.
+
+--- #85 · msg941185 · Mar 24 Mai 2011, 22:36 · moxfulder69 (Shaolanom)
+Si la V2 s’essouffle, c'est, je pense, dû au manque de nouveautés. Au fait que, par exemple, le campement possède des installations que l'on commence a construire avant de découvrir leur inutilité (genre un parapet pour protéger des inondations qui n'existent pas). [voir les très justes remarques de Marsue].
+Dans l'ensemble, le jeu est plaisant mais dans le détail, de nombreuses petites choses sont à améliorer ou modifier.
+Ce manque de "vie" sur le jeu a fini par avoir raison de beaucoup de gens.
+Cette V3 a un léger goût de sims naufragés. La gratuité en plus.... (ce qui n'est pas négligeable !). Mais je ne suis pas contre. Sauf s'il faut un compte FB. Je squatterai celui de ma femme....
+
+[Citation de: micfred le Jeu 19 Mai 2011, 09:15]
+Si les comptes ne sont pas repris, je ne vois pas comment on peut prétendre que les quetes commencées trouveront une fin. Ou alors çà veut dire qu'il faudra se retaper la quete complete du téléphone par exemple.
+
+Ce n'est pas une V3 qu'on nous annonce mais un nouveau jeu sur face book ,
+sans aucun lien avec le jeu existant. donc inutiles les compétences des anciens, inutiles les ressources et artéfacts acumulés, inutiles les quetes commencées etc... etc...
+Un nouveau jeu qui ressemblera à 650 et qui s'appelera 650 V3, c'est tout.
+Suis bien d'accord avec micfred : si les 2 jeux cohabitent, cela n'est pas une évolution mais une nouvelle version "à côté".
+Je n'ai pas non plus de compte FB (et pas l'intention d'en créer un sauf peut-être un "bidon") mais je vois ma femme passer des heures sur sa ville ou sa ferme et je confirme que ces jeux sont très gourmands en ressources... Mais c'est sans doute une question de technologie (flash ou machin chose...)
+Les évolutions proposées (comme le crafting) me font beaucoup penser à ce qui est en train de s'implanter sur un autre jeu auquel je joue (the-west pour ne pas le nommer) et c'est plutôt une bonne chose. Mais pourquoi ne pas les ajouter à la v2 qui deviendrait ainsi vraiment une v3 avec accès possible par FB ?
+
+--- #86 · msg941221 · Mer 25 Mai 2011, 09:15 · myriamd (Shaolanana)
+Je voulais citer des messages qui correspondent à mon ressenti, mais il y en aurait trop, même/et, contradictoires. Ancienne, mais bien moins que la V1, j'ai vécu accro 1 an et demi, puis, comme un certain nombre d'entre nous, je m'essouffle un peu en fin de 2ème année. Les commentaires sur le coté monotone des offrandes aux anciens me parlent, parfois.
+Au fil des découvertes, j'ai passé de plus en plus de temps sur le site: jeu, aide forum, et les "à coté" comme la cabane. J'ai apprécié la proximité des dev et respons, le joueur se sent reconnu.
+Je n'étais pas attirée par les concours, ne voulant pas perdre mon objectif principal, c'est un choix, c'est bien de l'avoir. Les quiz m'ont semblé favoriser une élite ( je me trompe peut-être, c'est une impression )
+Ce jeu est gratuit! Petit coût pour évoluer un peu plus, sans excès, dispo à tout moment ( sauf lors des gros bug...qui ont ensuite été réglés définitivement)
+Nous devons faire le deuil de nos perso, bon, on s'y prépare, c'est toujours douloureux, mais en fin de vie, c'est normal, non?
+Merci, Angel, d'essayer de nous réincarner avec des acquis au prorata de nos dévotions,et, en attendant de fermer les yeux, je poursuivrais mes quêtes, sachant, désormais, qu'il y aura un point final.
+
+--- #87 · msg941310 · Mer 25 Mai 2011, 23:33 · Angelstar (Grand stratéguerre de l'archipel)
+merci myriamd je me suis attelé durant tant d'année à faire une chose aussi légère qu'un jeu vidéo mais là c'est clair que la technique atteint les limites de ma créativités et comme je suis partisans de la technique qui doit se mettre au service du jeu et pas l'inverse, on va changer pour que je puisse enfin faire ce que j'ai envie.
+
+La V3 sera plus interactive et plus actuel comme jeu et la V2 ou 2.5 en fonction, sera toujours là pour tous.
+
+De notre côté la recherche et développement porte ses fruits, nous avons fait des tests sur l'aspect "argh!! un animal m'a senti parceque je pue! il m'attaque!", et ça ça marche
+on continue la suite.
+
+--- #88 · msg941314 · Jeu 26 Mai 2011, 06:23 · myriamd (Shaolanana)
+Aïe! faudra s'laver, parce que là....
+
+--- #89 · msg941315 · Jeu 26 Mai 2011, 06:29 · orangevg (Mu-Karaho)
+oui, faudra!
+sinon on risque de se faire agresser par un lapin ou un pigeon!
+
+au fait angel, tu dis que tu testais tes bidouilles dans la vie réelle, non?
+donc tu ne t'es pas lavé pendant combien de temps pour tester cette application?
+
+--- #90 · msg941319 · Jeu 26 Mai 2011, 07:53 · Angelstar (Grand stratéguerre de l'archipel)
+lol en fait à l'adolescence j'ai pu tester la résistance des narines de mes parents (fans de heavy metal, coca, chips, pizza froides, sandwitch merguez et chaussettes collantes)...
+
+Haaaaa l'adolescence qui rime avec insouciance
+
+sinon oui, il y aura plusieurs facteurs qui "attirera" les animaux en tout genre, et heureusement les aptitudes pourront faire baisser ces facteurs.
+
+--- #91 · msg941415 · Jeu 26 Mai 2011, 16:18 · folkoch (Inahoori)
+Toutes les réponses apportées sont quand même très "politiquement correctes" et surtout axées sur du marketing.
+Je veux bien entendre les couplets sur les contraintes économiques, techniques et le besoin de se moderniser un peu mais pourquoi avoir implanté quelques nouveautés comme les anciens, de nouveaux artéfacts, de nouveaux objets le tout à grand renfort d'offres promotionnelles sur les 650km points tout en sachant très bien que cette version n'était plus viable ?
+N'aurait-il pas été plus judicieux ( voir correct eu égard envers ceux ayant participé financièrement ) de les proposer en les incluant dans les fins tant attendues des quêtes inachevées et dans la fin du jeu ?
+Je pensais, visiblement de manière utopique, que ce jeu qui m'avait tenu en haleine depuis 1400 jours, ne finirait pas comme les Ogame, Sushib, Druidik et consorts, or il n'en est rien. Il faut suivre ou rester sur sa faim.
+
+Et bien soit ! Au risque de passer pour un vieux schnock, je suis anti FB, je n'ai pas l'intention d'investir dans un nouvel ordi pour pouvoir commencer un nouveau jeu, je n'aime pas le principe des MMO, je n'aime pas que l'on tente de me faire prendre des vessies pour des lanternes. Aussi, je resterai sur ma faim, terminerai le livre des anciens, me garderai un screen en souvenir et je me contenterai d'avoir la satisfaction d'être allé au bout de ce jeu...
+
+Mode rancoeur off
+
+--- #92 · msg941419 · Jeu 26 Mai 2011, 16:38 · floflo76 (Inahoori)
+oui c'est pas faux, rien qu'en début d'année :
+
+- arrivée de Benny
+- arrivée de Kelly
+- arrivée de nouveaux concours
+- arrivée de nouveaux objets ou artefacts collectors
+- arrivée de nouvelle promo dans la boutique
+
+puis c'est la douche froide...on repart à zéro
+
+--- #93 · msg941474 · Ven 27 Mai 2011, 03:15 · Angelstar (Grand stratéguerre de l'archipel)
+Ce n'est pas parceque la v2 ne peux plus évoluer comme je le veux qu'elle est vide...
+Les fonds que la communauté donne a omegames permet de financer le maintien du serveur et de préparer la suite.
+Il était de la décision de prendre un chemin, donc la v3 est pour moi la meilleure issue pour mettre ce que je veux en place.
+Je pourrais discuter avec TFS pour étudier une v2.5 basée sur le moteur de red-conquest et megalomafia.
+Mais a un moment il faudra juste me laisser vous montrer vers quoi je veux aller, pour Facebook la décision commence a se sceller sur une option Facebook connect, donc ce ne sera pas un jeu pur FB.
+La v3 sera vraisemblablement portée sur iPhone/iPad pour les utilisateurs de ces outils
+Si j'étais un pro du marketing ça se saurait !!
+
+--- #94 · msg941641 · Sam 28 Mai 2011, 12:59 · amadeo (Shaolanom)
+[Citer]
+Je pourrais discuter avec TFS pour étudier une v2.5 basée sur le moteur de red-conquest et megalomafia.
+ça, ça serait vraiment cool
+
+--- #95 · msg942056 · Lun 30 Mai 2011, 21:31 · prune999 (Mokonahiné)
+Jeu full Facebook?
+
+Ce sera sans moi.
+Mais je ne fais pas le poids par rapports aux "millions de joueurs potentiels".
+
+Dommage.
+
+--- #96 · msg942064 · Lun 30 Mai 2011, 21:41 · sud (Miss Shaolan)
+Ben non il a dit :
+
+[Citation de: Angelstar le Ven 27 Mai 2011, 03:15]
+pour Facebook la décision commence a se sceller sur une option Facebook connect, donc ce ne sera pas un jeu pur FB.
+
+--- #97 · msg942112 · Mar 31 Mai 2011, 01:31 · Angelstar (Grand stratéguerre de l'archipel)
+La décision de faire une version 2.5 ne sera approuvée par TFS que lorsque la v3 sera conceptuellement et techniquement terminée.
+Ça veux dire que je pourrais leur soumettre a nouveau ce projet d'ici juillet, quand j'aurai fini d'ecrire la v3.
+
+Pour le moment TFS a validé mon concept et scénario (sur 4 propositions), donc j'ai terminé 1 chapitre scenaristique sur les 10 que contiendra la version du jeu
+
+C'est du boulot mais j'avance bien
+
+--- #98 · msg942228 · Mar 31 Mai 2011, 19:46 · loic39
+Si le jeu n'est pas pur Facebook, là sa va Moi-même n'ayant de compte facebook et ne souhaitant pas en créer un, j'aurais été déçu de ne plus pouvoir jouer à 650km. Merci
+
+--- #99 · msg942250 · Mar 31 Mai 2011, 21:24 · prune999 (Mokonahiné)
+[Citation de: sud le Lun 30 Mai 2011, 21:41]
+Ben non il a dit :
+
+[Citation de: Angelstar le Ven 27 Mai 2011, 03:15]
+pour Facebook la décision commence a se sceller sur une option Facebook connect, donc ce ne sera pas un jeu pur FB.
+Oups, j'avais pas vu.
+OUF merci angelstar !!
+
+--- #100 · msg942313 · Mer 01 Juin 2011, 02:33 · Angelstar (Grand stratéguerre de l'archipel)
+En fait la technologie qu'on étudie et développe pour 650km permettra finalement de simplement indiqué d'où provient le joueur (Facebook, web, iPhone, iPad etc...) donc déjà j'ai plus cette "contrainte".
+On devrait débuter le développement en aout pour une alpha en décembre.
+
+--- #101 · msg942501 · Jeu 02 Juin 2011, 11:46 · Mox45 (Shaolanom)
+Bon je me permets une nouvelle intervention, puisque ma dernière était à chaud et donc pas très gentille ^^
+
+Après mure réflexion ce qui me gene c'est surtout ces 3 arbustes achetés, ba oui on en revient toujours aux sous... mais bon je lis qu'il seront utiles la bas aussi donc je suis un brin rassuré...
+
+Après en effet quand je réfléchis un peu, le jeu est moins intéressant depuis peu et depuis mon niveau 100 j'avoue que c'est un peu rengaine ("bon il veux quoi mon copain le dieu? haaaa 5000 algues, 5000 os et 10 vestes en cuire tanné... bon ok je reviens dans 3 semaines...) Reste l'ouverture des ruines ou j'utilise mes graines accumulées entre temps pour me faire plaisir :-)
+
+Donc bon je reviens sur mes dires, et je ne vois pas pourquoi je ne te laisserai pas ta chance. Tu me semble intelligent et raisonné, avec l'envie de ne pas contrarier ceux qui ont contribué au succès du jeu.
+
+Pïs concernant Facebook, je suis borné sur son coté trés rouleau compresseur... Mais j'ai mon compte, très peu d'info sur moi, et je m'en sers pour suivre des sites d'actualité ou de groupes de musique que j'aime. Facebook est le reflet d'internet : si on s'en sert bien c'est un bon outil...
+
+J'ai juste une question, relative à une grande qualité que je trouve a ce jeu... Aujourd'hui j'apprécie le fait de pouvoir me connecter 3-4 fois par jour, quelques minutes si je ne peut pas plus mais qui sont suffisantes. Garderas tu cet esprit de "j'ai envie de jouer mais pas 3 fois une heure dans la journée"? Perso j'ai joué a farmville, j'ai bien aimé et au bout d'un moment ca me demandait trop de temps et j'ai laché l'affaire...
+
+Allé bon courage pour tes scénarios et je compte sur toi ;-)
+
+--- #102 · msg942510 · Jeu 02 Juin 2011, 14:12 · orangevg (Mu-Karaho)
+je pense qu'en effet il faut prendre le temps de réfléchir et d'analyser la situation avant de réagir.
+il est vrai que ne pas continuer sur un compte qu'on a mis des années à construire est dur à encaisser, espérons que la v3 sera à la hauteur du sacrifice qu'on consentira.
+une bonne communication et des infos constantes sur l'évolution de la v3 sont nécessaires pour effectuer la transition.
+donc bon courage à vous pour mettre tout cela au point afin que les dév et les joueurs y trouvent tous les deux leur compte.
+
+--- #103 · msg942557 · Jeu 02 Juin 2011, 20:32 · Angelstar (Grand stratéguerre de l'archipel)
+et bien dites vous que si vous comptez jouer de manière occasionnelle et pour un court laps de temps (3 à 20 minutes par jours), la 2.5, la version Facebook ou la version mobile sera plus faite pour vous.
+La V3 permettra aux joueurs de jouer plus longtemps car c'est son fondement principal, je le vois bien... les graines/sachets/arbres sont utilisés pour rallonger le temps de jeu immédiat.
+
+Dès que j'ai des nouvelles croustillantes je vous en ferais part, sachez que je suis revenu aux créneaux chez TFS pour tenter de faire valider le démarrage de la conception d'une V 2.5 plus tôt mais ce qui leurs fait "peur" ce sont les ruines... il y a plus d'actions et d'objets contenus dans ces ruines que dans WoW... donc ils se demandent à quel point ça va prendre du temps de le faire.
+
+Autre chose également, je reviendrai vers vous dans plusieurs semaines pour la V3 car nous avons statué la future version s'appellera 650km V3D car elle sera basé sur la 3D
+Je vous proposerai un piti concours forum pour les modeleurs ou animateurs 3D de la communauté qui serait intéressé par qu'on intègre leurs créations dans le jeu
+
+--- #104 · msg942606 · Ven 03 Juin 2011, 11:10 · joluju
+J'ai hâte de voir cette nouvelle version, mais pourquoi cet engouement pour Facebook ? Si j'exclue le phénomène de mode, je me dis que les commerciaux ont estimé que Facebook pourrait ramener plus de joueurs. Mais cette estimation, c'est juste une simple opinion, ou elle est fondée sur des faits ? Et même en supposant que ce soit vrai que Facebook rapporte des joueurs - ce qui n'est pas démontré - a-t-on tenu compte des joueurs perdus à cause de Facebook ? Je veux parler de tous ceux qui auraient bien voulu jouer mais que l'idée d'avoir à créer un compte Facebook fera fuir. Ces gens existent !
+
+--- #105 · msg942607 · Ven 03 Juin 2011, 11:21 · valinor (Mu-Karaho)
+Facebook = 700 millions de clients potentiels, c'est pas plus compliqué que ça.
+
+--- #106 · msg942633 · Ven 03 Juin 2011, 15:25 · Alarina (Invité)
+...
+
+--- #107 · msg942638 · Ven 03 Juin 2011, 16:06 · Angelstar (Grand stratéguerre de l'archipel)
+[Citation de: valinor le Ven 03 Juin 2011, 11:21]
+Facebook = 700 millions de clients potentiels, c'est pas plus compliqué que ça.
+
+Rien de plus a ajouter votre honneur
+
+--- #108 · msg942644 · Ven 03 Juin 2011, 16:35 · orangevg (Mu-Karaho)
+on dit "monsieur le président"!
+"votre honneur", c'est aux états unis ...
+
+--- #109 · msg942646 · Ven 03 Juin 2011, 16:38 · valinor (Mu-Karaho)
+Moi perso ça me parait une évolution logique de passer le jeu en partie sur facebook (ou facebook connect).
+
+Je ne suis pas fan de facebook, très loin de là mais force est de constater que 650km est le genre qui peut faire un énorme carton. Tous les ingrédients sont là (exploration, collaboration, etc...).
+
+Au niveau commercial, on peut imaginer plein de choses (on s'offre des sachets entre joueurs, etc...).
+
+Evidemment, pour les "anciens" de 650km c'est un peu la loose. Ca va changer beaucoup de choses mais pour moi garder la version actuelle serait suffisant.
+
+Si je peux juste faire une suggestion, il faut absolument faire une version mobile (ou application c'est vous qui voyez). Le site actuel sur un navigateur mobile, c'est vraiment pas cool.
+
+--- #110 · msg942659 · Ven 03 Juin 2011, 17:08 · Angelstar (Grand stratéguerre de l'archipel)
+pour la version mobile ce sera en route en même temps que la V3
+
+--- #111 · msg942687 · Ven 03 Juin 2011, 20:48 · moxfulder69 (Shaolanom)
+[Citation de: Angelstar le Ven 03 Juin 2011, 16:06]
+
+[Citation de: valinor le Ven 03 Juin 2011, 11:21]
+Facebook = 700 millions de clients potentiels, c'est pas plus compliqué que ça.
+
+Rien de plus a ajouter votre honneur
+Si je puis me permettre, les 700 millions de clients potentiels ne causent pas la noble langue de Molière !
+Et sans vouloir être méchant, déjà que l'orthographe franco-française n'est pas le point fort dans 650km...
+Va falloir travailler dur les traductions en langues étrangères, même si on peut se limiter à l'anglais, allemand, espagnol (déjà fait je crois), portugais (= brésilien, mucho mondo) et russe (italien ?) et prévoir un support pour tous !
+Arf ! Bon courage !
+Ceci étant, Angelstar, tu commences sérieusement à aiguiser mon appétit !!!! C'est ce que l'on appelle "faire le buzz", non ????
+
+--- #112 · msg942703 · Ven 03 Juin 2011, 22:43 · Angelstar (Grand stratéguerre de l'archipel)
+ha bon? faire du buzz je sais pas ce que c'est, je donne juste des infos que j'ai de sûr ou en cours de certitude
+En parlant de ça on m'a assuré que j'aurai une réponse du projet 650km 2.5 la semaine prochaine de la part des canadiens (TFS est une société canadienne).
+
+La forme de la question était du genre : Est-ce que vous envisageriez une 2.5 basé sur le contexte de la version actuelle mais ergonomiquement remaniée et ouverte aux add-ons?
+
+Si la réponse est oui, je vais passer un peu de temps sur la récolte des quêtes et scénario de ruine, des add-on en suspend tout en gardant le game-design actuel.
+
+Si la réponse est non, je me concentrerai d'abord sur la V3 puis je pourrais soumettre la 2.5 par la suite, mais je lâche pas le morceau
+
+Pour ce qui est des langues étrangères, le plus compliqué est la "gestion" de la communauté en question... mais là je préfère laisser ceux qui savent faire! la V3 sera traduite directement en Français, anglais, allemand, portugais et espagnol... Pour le chinois on verra plus tard
+
+--- #113 · msg942722 · Ven 03 Juin 2011, 23:17 · ennoid (Cuistot de la Team)
+[Citation de: Angelstar le Ven 03 Juin 2011, 22:43]
+En parlant de ça on m'a assuré que j'aurai une réponse du projet 650km 2.5 la semaine prochaine de la part des canadiens (TFS est une société canadienne).
+
+De la part des Québécois Angel Les grenouilles sont au Québec et on aime pas trop se faire appeler "les canadiens" nous ! Désolée j'suis d'humeur séparatiste en ce moment !
+
+--- #114 · msg942726 · Ven 03 Juin 2011, 23:19 · Angelstar (Grand stratéguerre de l'archipel)
+oups pardon madame (ou mademoiselle... je sais plus quoi dire )
+
+Sinon oui oui, ce sont des québécois
+
+--- #115 · msg942729 · Ven 03 Juin 2011, 23:24 · ennoid (Cuistot de la Team)
+Nan j'te taquine, tu dis comme tu veux... (et aussi oui j'vais arrêter de flooder ce topic )
+
+--- #116 · msg942731 · Ven 03 Juin 2011, 23:28 · floflo76 (Inahoori)
+[Citation de: Angelstar le Ven 03 Juin 2011, 22:43]
+La forme de la question était du genre : Est-ce que vous envisageriez une 2.5 basé sur le contexte de la version actuelle mais ergonomiquement remaniée et ouverte aux add-ons?
+
+OUI pour moi
+
+--- #117 · msg942742 · Sam 04 Juin 2011, 02:12 · Angelstar (Grand stratéguerre de l'archipel)
+J'attend aussi un oui, mais c'est pas moi qui décide au final
+
+--- #118 · msg942879 · Dim 05 Juin 2011, 21:25 · willbx (Mokonaka)
+Apres si effectivement sur la version 2.5 on peut rajouter des add-on pourquoi pas.
+Apres il ne faut pas non plus que ça fasse redondance avec la V3D
+
+--- #119 · msg942972 · Lun 06 Juin 2011, 16:08 · kawa3 (Inahoderi)
+j'arrive un peu tard sur le sujet mais bon !
+Même si je suis curieuse de voir arriver la V3, une chose qui me rassure c'est qu'on pourra garder notre compte sur la V2, ben vi je ne suis pas encore arrivée au bout même si ça fait 1206 que je me suis crashée
+
+Par contre une chose qui ne me ravit pas, comme beaucoup, c'est le problème facebook.
+Je vais peut être dire une bêtise, mais bon moi j'y connais pas grand chose dans tout ça, il n'y aurait pas moyen de faire 2 entrées au jeu ? ceux qui veulent venir via facebook le font et ceux qui ne le veulent pas viennent par heu..... ben comme maintenant par google lol.
+
+En ce qui me concerne même si il faut recommencer à zéro, j'ai vraiment envie d'essayer la V3 mais même si facebook peut apporter beaucoup de joueurs, question jeu c'est pas le pied ! je m'explique : j'ai un compte facebook et j'ai déjà joué à quelques jeux.
+Le problème c'est que souvent ça rame, ça bug, ça coupe et je t'en passe.
+Mon ordi est vieux et sûrement dépassé je l'admet mais j'en connais qui ont des bêtes de combats qui rencontrent les mêmes problèmes. Du coup, au bout d'un temps ben tu te lasses de devoir retourner une dizaine de fois sur le jeu parce que ça coupe.
+L'idée d'envoyer des sachets de thé en cadeaux n'était mauvaise à condition que ça marche......
+parce que parfois t'attend 10 min pour te voir dire que le réseau est occupé et qu'il faut recommencer.
+Après quelques fois tu commences à réfléchir si ça vaut vraiment coup d'aller te prendre la tête au lieu de te relaxer......
+
+Tu parles de facebook connect (de nouveau bête question mais bon y a pas longtemps que j'ai quitté l'ère des dinosaures moi) ça consiste en quoi exactement ?
+Je suppose que de toute façon c'est via facebook ?
+
+je faisais des bonds de joie à l'idée de la nouvelle version, ne laisse pas facebook gâcher tout
+
+--- #120 · msg942985 · Lun 06 Juin 2011, 18:53 · caCtus (Modo à la retraite)
+Je ne pense pas que Facebook soit synonyme de jeu lourd, mais tout simplement jeu lourd est synonyme de jeu lourd. ^^ C'est pas parce que 650km va sur Facebook qu'il risque de devenir lourd, si c'est le cas ce sera la faute au jeu c'est tout.
+A mon avis.
+
+--- #121 · msg942994 · Lun 06 Juin 2011, 19:33 · Syl (Sylfureuse et Héroïne de l'Archipel)
+Mon petit grain de sel
+
+Je lis tout....et je ne m'emballe pas !
+Il n'est pas difficile de comprendre les enjeux financiers et on ne peut qu'acquiescer. Mais nous avons peur de perdre un jeu auquel nous tenons
+
+Une V3 ? Oui pourquoi pas ! Attendons de voir ce qu'il en est avant d'applaudir....ou râler J'espère avoir la chance d'être bêta testeuse Sait-on jamais
+
+Recommencer à zéro ? Ouais là je ne crie pas de joie Mais je me dis que l'expérience faisant, je ne referais sans doute pas les fameuses erreurs du débutant
+Et on ne perdra pas tout ce que nous avons amassé d'objets collectors puisque notre bonne vieille V2 sera toujours en cours On pourra toujours venir regarder et admirer nos stocks
+Il est vrai qu'une V 2,5 serait une bonne alternative
+
+Passant par FB ? FB ne me pose aucun souci, je suis dessus très (trop ?) souvent et je joue à tous plein de jeux...
+Bémol : ça rame pas mal aux heures d'affluence et encore plus dès qu'il y a de nouvelles missions ou quêtes dans ces fameux jeux. Et les vieux ordis (comme le mien) ne suivent pas toujours, donc jeux abandonnés...
+Et il y a déjà plein plein de jeux sur FB, 650 Km y fera t-il sa place ? Un peu tôt pour le dire, juste l'espérer...
+
+Et quel sort est réservé à notre forum ? Personne n'en a parlé jusqu'à présent ? Existera t-il toujours tout pareil ? Ou est-il appeler à disparaître pour donner lieu à un forum plus axé sur le jeu lui-même ? Et ne me dites pas que le forum est indépendant du jeu Ils sont bien liés tous les 2 quand même !!
+
+J'ai retrouvé dans un de tes posts :
+
+[Citation de: Angelstar le Jeu 19 Mai 2011, 00:15]
+un tchat oui, pour le reste je n'ai pas encore abordé cette partie là.Que voulais-tu dire ??
+
+La seule vraie chose qui me gêne, c'est le côté convivial du jeu tel qu'il est et qu'on risque de perdre. Là, quand nous avons un bug ou un problème, on s'adresse à toi Angel (et avant, à ton ancienne équipe) et nous ne sommes pas qu'un joueur anonyme. Avec 650, j'ai l'impression de faire partie d'une grande famille, ce que j'ai peur de perdre en jouant à plus grand niveau comme FB.
+J'veux pas devenir Syl sans-famille
+
+--- #122 · msg943028 · Lun 06 Juin 2011, 21:56 · Angelstar (Grand stratéguerre de l'archipel)
+Et bien le facebook connect est exactement ce qu'il y a sur megalomafia [http://www.megalomafia.com], tu verras de quoi il en retourne.
+
+Ce que je voulais dire Syl c'est qu'il y aura un tchat intégré, ça me semble nécessaire quand on change de dimension et si on veux axer le jeu un peu plus communautaire.
+Pour la 2.5 (j'ai toujours pas la réponse...), je ne prévois pas de vous faire redémarrer de Zéro, cependant il y aura un remaniement côté objets et actions... Beaucoup de choses sont aujourd'hui obsolète.
+J'espère enfin mettre le système météo que je cherche à implanter ainsi qu'un vrai campement digne de ce nom!
+Vous saviez peut-être pas, mais le campement existe déjà depuis la V1 (juin 2006) sous la forme intégrée mais les équipes que j'ai eu n'ont jamais pu l'intégrer... Regardez par vous même
+
+http://media.650km.com/communication/cmpt-colline.swf
+
+La V2.5 et la V3 seront différentes dans le sens où, si tout se passe pour le mieux, la V3 sera placé dans la lignée des MMO, la V2.5 sera dans la lignée des web-games, donc 2 aspects différents et 2 manières de jouer.
+
+Pour ce qui est de la convivialité, elle existe toujours grâce aux travaux de l'équipe de modération et d'animation, les règles sont suivies par les joueurs et surtout nous avons une moyenne d'age plus élevée que sur la plupart des autres web-game (moyenne de 27 ans sur l'ensemble des joueurs alors que la plupart des web-game sont plutôt autours de 15-16 ans).
+
+--- #123 · msg943040 · Lun 06 Juin 2011, 23:32 · vincentph (Shaolanom)
+Salut !
+Cela fait plaisir de voir qu'autant de gens sympas sont anti-FaceBook.
+Je me sens beaucoup moins isolé que je ne le croyais
+Et tant pis pour la V3 ! Je ne la testerai ni ne l'adopterai s'il faut passer par FB.
+Résistons au diktat !
+
+--- #124 · msg943102 · Mar 07 Juin 2011, 13:18 · choupt (Shaolanana)
+Bonjour,
+pour ceux qui rame sur FB, il est préférable d'utiliser google chrome,
+
+--- #125 · msg943121 · Mar 07 Juin 2011, 17:18 · Angelstar (Grand stratéguerre de l'archipel)
+Merci de rester dans le sujet svp
+
+--- #126 · msg943258 · Jeu 09 Juin 2011, 00:44 · Angelstar (Grand stratéguerre de l'archipel)
+Des nouvelles de TFS, je dois me rendre a montreal pour présenter le dossier 2.5, a priori ils seraient pas contre le faire dans le même temps mais je vais devoir "vendre" le projet.
+Je reviens vers vous d'ici la semaine prochaine pour une certitude
+
+--- #127 · msg943259 · Jeu 09 Juin 2011, 07:18 · Nad (Shaolanana)
+On croise les doigts et nous sommes tous avec toi Angel.
+
+--- #128 · msg943269 · Jeu 09 Juin 2011, 09:54 · sud (Miss Shaolan)
+Il va avoir un sacré supplément bagages !
+
+--- #129 · msg943280 · Jeu 09 Juin 2011, 13:41 · orangevg (Mu-Karaho)
+bah! il mettra une remorque au pédalo!
+
+--- #130 · msg943322 · Jeu 09 Juin 2011, 22:08 · kawa3 (Inahoderi)
+on viendra l'aider à pédaler
+
+on est avec toi Angel
+
+--- #131 · msg943338 · Jeu 09 Juin 2011, 22:43 · Angelstar (Grand stratéguerre de l'archipel)
+Merci
+Je pars demain il partait qu'il fait beau au pays des caribous, je vous dirai ça
+
+--- #132 · msg943348 · Ven 10 Juin 2011, 01:11 · ennoid (Cuistot de la Team)
+Il fait très beau et chaud ! Bienvenue à Montréal Angel !
+
+--- #133 · msg943472 · Sam 11 Juin 2011, 00:09 · Goliat (Shaolanom)
+Yeah, j'veux rendre visite à Angel Bon décalage horaire
+
+--- #134 · msg943474 · Sam 11 Juin 2011, 00:14 · vonotar (Inahoori)
+Oh la chance il part à Montréal!!!
+
+[Citation de: Angelstar le Jeu 02 Juin 2011, 20:32]
+et bien dites vous que si vous comptez jouer de manière occasionnelle et pour un court laps de temps (3 à 20 minutes par jours), la 2.5, la version Facebook ou la version mobile sera plus faite pour vous.
+La V3 permettra aux joueurs de jouer plus longtemps car c'est son fondement principal, je le vois bien... les graines/sachets/arbres sont utilisés pour rallonger le temps de jeu immédiat.
+
+Genre pendant que mon chef à le dos tournée (pendant 1 ou 2 minutes) j'aurais pas le temps de dépenser l'energie de mon survivant?
+
+--- #135 · msg944100 · Jeu 16 Juin 2011, 01:36 · kyramath (Shaolanana)
+Pas trop motivé par le "full facebook" non plus, pour moi ça dévalorise le jeu .
+Sinon j'espére ke le jeux restera entièrement gratuit, je veux dire o niveau de la carte. Pas comme certain jeux ou l'on doit payer pour jouer sur la map en intégralité.
+De plus j'espére que ce ne sera pas trop complex genre Dofus ou WoW, toujours ds l'esprit de ne pas passer des heures devant le PC. Car c'est aussi ce qui m'a séduite dans 650km, Je n'ai rarement plus de temps et pas de plages horaires précises pour jouer.
+Pour le reste ça a l'air alléchant, une des rares choses qui motive pour 2012!!! lol!!!
+
+--- #136 · msg944265 · Ven 17 Juin 2011, 10:30 · Aerith Gainsborough (Phi-Karaho)
+[Citation de: Angelstar le Mer 18 Mai 2011, 18:07]
+Pour la migration des comptes, ce ne sera pas possible pour la simple raison que le gameplay est complètement différent, CEPENDANT ! (non parce que je vois déjà la masse descendre dans la rue de shaolan ), les comptes identifiés comme premium sur la V2 (arbuste à guarana) et les comptes fans "joueurs toujours actifs depuis ...pfiou longtemps!) auront des avantages au démarrage de la V3, cela pourrait être une quantité de "crédit" offert pour vous remercier de votre fidélité.
+Les comptes tous neufs seront quant à eux... bah tous neuf!
+
+** passe par la **
+
+Voici bien longtemps que je n'étais pas venue sur le forum ...
+Après avoir lu les premières réactions des différents joueurs et les réponses du staff, une seule phrase me viens a l'esprit: C'EST UNE BLAGUE OU QUOI ????
+
+Je joues depuis la V1, temps béni ou il n'y avait pas toutes ces aides de jeux ou les ruines étaient un évènement rare et prisé, ou tout n'était pas axé sur la boutique et les évents, dépensez plus pour ne rien gagner d'intéressant. Même si je conçois que le jeu représente un cout et des salaires, trop de gadgets tuent le gadget ... bref !
+
+Par contre pour ces 'piliers' qui ont franchis doucement les niveaux, suer sang et eau sur leurs iles respectives, atteint enfin le sommet en franchissant le Nv 100 et soutenu ce jeu, leur annoncer, bah vous voyez, tous les mois /années passées sur le jeu a évoluer, mettre de coté vos bonus en vue de les troquer / utiliser, bah tout ca c'est fini, on passe en V3, vous recommencez tout a zéro avec pour les plus gentils deux trois crédits histoire de dire ou vous continuez a jouer sur la V2 mais sans innovation jusqu'à ce que le serveur coute trop cher...
+en tout cas votre V3 cela sera sans moi si c'est patit comme ca !!!
+
+--- #137 · msg944347 · Ven 17 Juin 2011, 20:56 · Moustiquette (Shaolanana)
+Par pitié pas face book !!!
+
+--- #138 · msg944609 · Lun 20 Juin 2011, 09:20 · ruchomk (Mu-Karaho)
+[Citation de: Aerith Gainsborough le Ven 17 Juin 2011, 10:30]
+
+[Citation de: Angelstar le Mer 18 Mai 2011, 18:07]
+Pour la migration des comptes, ce ne sera pas possible pour la simple raison que le gameplay est complètement différent, CEPENDANT ! (non parce que je vois déjà la masse descendre dans la rue de shaolan ), les comptes identifiés comme premium sur la V2 (arbuste à guarana) et les comptes fans "joueurs toujours actifs depuis ...pfiou longtemps!) auront des avantages au démarrage de la V3, cela pourrait être une quantité de "crédit" offert pour vous remercier de votre fidélité.
+Les comptes tous neufs seront quant à eux... bah tous neuf!
+
+** passe par la **
+
+Voici bien longtemps que je n'étais pas venue sur le forum ...
+Après avoir lu les premières réactions des différents joueurs et les réponses du staff, une seule phrase me viens a l'esprit: C'EST UNE BLAGUE OU QUOI ????
+
+Je joues depuis la V1, temps béni ou il n'y avait pas toutes ces aides de jeux ou les ruines étaient un évènement rare et prisé, ou tout n'était pas axé sur la boutique et les évents, dépensez plus pour ne rien gagner d'intéressant. Même si je conçois que le jeu représente un cout et des salaires, trop de gadgets tuent le gadget ... bref !
+
+Par contre pour ces 'piliers' qui ont franchis doucement les niveaux, suer sang et eau sur leurs iles respectives, atteint enfin le sommet en franchissant le Nv 100 et soutenu ce jeu, leur annoncer, bah vous voyez, tous les mois /années passées sur le jeu a évoluer, mettre de coté vos bonus en vue de les troquer / utiliser, bah tout ca c'est fini, on passe en V3, vous recommencez tout a zéro avec pour les plus gentils deux trois crédits histoire de dire ou vous continuez a jouer sur la V2 mais sans innovation jusqu'à ce que le serveur coute trop cher...
+en tout cas votre V3 cela sera sans moi si c'est patit comme ca !!!
+
++1
+
+--- #139 · msg944938 · Mer 22 Juin 2011, 23:28 · amadeo (Shaolanom)
++1 j'adore aussi, c'est exactement ce que je pense ... la V3 ne s'adressera en aucun cas aux anciens tant pis pour eux d'avoir soutenu le jeu si longtemps (ce sera pareil pour la V6 probablement, les anciens de la V3 se feront entuber pareil)
+
+--- #140 · msg944940 · Jeu 23 Juin 2011, 01:19 · Vandaos (Shaolanom)
+Je ne joue pas depuis longtemps à 650km mais je vais malgré tout y aller de mon avis. J'ai déjà eu un compte que j'ai clôturé il y a plus d'un an pour faute de temps. J'en étais aux prémices de mon personnage et il valait mieux que je le laisse à ce moment là plutôt qu'une fois arrivé au niveau 30. Pourquoi je vous raconte ça ? Tout simplement pour soutenir les plus "vieux" d'entre nous qui vont se voir reset leurs perso.
+
+Que le jeu évolue et tend à une amélioration constante, je pense que personne ici n'ira jeter la pierre aux administrateurs, au contraire ! Cependant, mettez vous à la place de vos touts premiers joueurs qui ont sans doute -à un moment donné du jeu- porté le site à bout de bras en l'animant et en faisant vivre le forum. Ceux là même qui ont investi un nombre d'heures incalculables dans leur personnage qui va, finalement, finir aux oubliettes. Certes il aura des "trophées", mais quand on a monté un personnage pendant un temps relativement long, on y tient, ce serait ce que pour son RP. Je pense d'ailleurs qu'une majorité de concernés s'en iront voir si l'herbe est plus verte ailleurs et que ça porterait préjudice au site. Après, ce ne sont pas les joueurs qui choisissent, c'est sûr. Mais je voudrais juste rappeler que ce sont ceux là même qui font tourner le jeu...
+
+Je ne sais pas, ça ne vous est jamais arrivé de jouer pendant des heures sur votre console de salon sans pouvoir sauvegarder et qu'une coupure de courant tue tout ce que vous veniez de faire ? Quelle a été votre réaction ? Jeter la manette, comme la majorité des gens (je n'incite pas à la violence ^^) et laisser votre jeu de côté pendant un temps.
+
+Dans le cas présent, on ne parle pas d'une ou deux heures volées par une coupure intempestive, on parle d'années d'implication. Et quand bien même je suis ce qu'on peut appeler un jeune joueur, je les comprends et ferai sans doute pareil qu'eux. Le pire dans cette histoire c'est que je ne prêche même pas pour ma paroisse, ayant un perso de niveau 15 seulement, je le remonterai très rapidement en évitant quelques bourdes, pas plus mal quoi...
+
+Bref, pour résumer, de bonnes idées, sans doute, mais ce sont les joueurs les plus impliqués qui vont pâtir de ce nouveau système. Pensez juste que la majorité des gens qui jouent ne viennent même pas sur le forum, sauf peut être lorsqu'ils rencontrent un problème... Et ce ne sont pas ceux là qui rendent 650km attrayant. Les tamagoshi sont là pour ça. Enfin, j'dis ça, j'dis rien
+
+Je me permets une autre remarque, rapide cette fois, promis. Si le site devient un full FB, il ne faudra pas compter sur moi non plus. Non seulement la langue de Molière risque d'en prendre un très gros coup, très peu pour moi. Mais en plus, obliger les joueurs à avoir un compte FB risque plus de desservir le site qu'autre chose. Moi qui suis contre ce genre de lubie, vous ne m'y verrez jamais.
+Je rajoute juste une chose sur le sujet, la majorité des jeux en ligne ont un lien avec FB sans pour autant obligé ses membres à avoir un compte... Et devinez quoi ? Ils s'en sortent très bien
+
+Donc entre ceux qui partirons pour cause de full FB et les seconds qui feront leurs valises, blasés de voir un, deux ou trois ans de jeu détruit, je ne donne pas cher de la V3.
+
+EDIT : Un petit oublie de ma part. Inutile d'être agressif, méchant ou insultant dans vos messages, ça n'avance à rien et surtout pas à avoir ce que vous souhaitez obtenir...
+Et désolée pour le pavé ^^
+
+--- #141 · msg944941 · Jeu 23 Juin 2011, 01:50 · Orq64 (Disciple de Whakapapa)
+Hé, les Québecois, vous avez pris Angelstar en otage ou bien ?
+
+--- #142 · msg944945 · Jeu 23 Juin 2011, 05:08 · Angelstar (Grand stratéguerre de l'archipel)
+lol, non mais mon séjour se prolonge (que pour du bon je vous rassure ), d'ici lundi j'aurai des informations sur plusieurs points importants de 650km.com V 2.5 et V3.
+
+Juste pour eviter de reprendre les sujets divers et variés sur le sujet du facebook, j'invite finalement aux forumeurs à me relire et à s'informer car :
+
+1 - Les jeux (2.5 et 3) ne seront pas full facebook, je l'ai déjà dit (je crois) mais auront l'option Facebook connect afin de facilité la connexion et inscriptions aux possesseurs de compte facebook.
+
+2 - j'ai lancé la V3 en conception pour faire évoluer le jeu sous une forme améliorée et surtout plus actuelle. Elle sera donc sous la forme d'un free to play dans la lignée des MMORPG.
+
+3 - La V2.5 sera le remplaçant de la version actuelle du jeu (quelques minutes par jours, les ruines, evolutions possibles etc...), bref pour les fans de la V2, ce sera vraissemblablement la V2.5 qui leur plaira sous une forme "casual" et la V3 sous une forme un peu plus "hardcore gamer".
+
+A très vite
+
+--- #143 · msg945058 · Ven 24 Juin 2011, 15:32 · Goliat (Shaolanom)
+Ouais, ben on a gardé Angel, pour qu'il puisse vivre la Saint-Jean avec nous
+
+Moi Angel, je te fait confiance, je sais que tu va réussir à plaire à tout le monde
+
+--- #144 · msg945070 · Ven 24 Juin 2011, 17:45 · Akessa (Shaolanana)
+Non au passage du jeu via facebook ; je n'ai pas de compte et ne souhaite pas en créer pour le jeu.
+j'estime tout le travail que vous faites pour nous mais j'espère que vous entendrez aussi tous les propos de chacun
+En attendant la V3 je vous souhaite à tous un excellent Week End
+
+--- #145 · msg945076 · Ven 24 Juin 2011, 19:18 · compositreuse (Shaolanana)
+Bon, je poste très peu c'est vrai mais l'air de rien, ce sujet portant quand même sur une nouvelle colossale, pour une fois je vais donner mon avis...
+Je suis sur la V2 depuis semble-t-il 1452 jours ( )...bref quasiment le début de la V2...je ne sais pas trop ce qu'était la V1 donc je ne peux pas comparer...mais pour ce qui est de cette V3, j'y vois du très bon et du nettement moins bon.
+
+Je commence par le bon:
+
+- D'abord, la possibilité d'être moins isolée dans ce jeu ne sera pas du luxe. Si certains joueurs s'essouflent (comme ce fut mon cas) au bout d'un an ou deux, c'est surtout à cause des actions, qui à la longue admettons le, deviennent un petit peu répétitives à réaliser quand les interactions avec les autres joueurs sont aussi peu nombreuses. Cela implique évidemment de laisser un peu tomber l'ame du jeu basé sur le naufragé seul sur un archipel d'îles. Mais bon, je serais bien contente que mon naufragé arrête de ne parler qu'aux dauphins et à un gars dans une pirogue...ou de faire le kéké dans la forêt pour désespérément essayer de s'occuper...
+
+- Je ne serais pas non plus contre le fait que l'on aille au bout des choses en trouvant un sens réel aux différentes quêtes, aux constructions du campement (idem pour les inondations...j'aurais rêvé d'en avoir une juste pour voir)... , les ruines ont été construites par qui? dans quel but? etc....bref, les quêtes sont toujours supers et les ruines un bon moment...mais une vision d'ensemble des mystères de l'archipel et de comment les résoudre sont quasi-obligatoires pour cette V3. si vous ne savez pas ou tout cela est censé aller...les nouveaux joueurs s'essoufleront de la même façon que les anciens...V3 ou pas...
+
+Du moins bon maintenant:
+
+-Facebook: une application ou un jeu facebook demande automatiquement l'accès aux informations de votre profil, vos photos, etc...Evidemment, pour un publicitaire, c'est une mine de renseignements visant à cibler les joueurs en tant que consommateurs potentiels de tel ou tel produit...et il achète ces informations aux responsables de l'application ou du jeu qui les détiennent... Si les commerciaux dont il est question ici sont "honnêtes" et qu'ils souhaitent simplement développer le jeu et l'activité économique générée par les ventes de la boutique, je suis sûre qu'ils feront en sorte de ne pas demander l'accès à ces informations personnelles. Dans le cas contraire, nous saurons tous très vite quelle était leur réelle motivation et nul doute que le nombre de joueurs perdus se fera en conséquence...en ce qui me concerne ça sera vite vu...
+
+-Et pour finir la question de la fidélité: repartir de zéro après avoir cliqué sur les mêmes actions, parfois à la limite du somnambulisme pour avancer ne m'enchante pas trop...beaucoup de monde va également vous attendre au tournant la dessus....je suis au niveau 57 mais suis là depuis 3 ans, d'autres sont arrivés au niveau 100 en un rien de temps, etc...votre système de récompenses aux joueurs fidèles a intérêt à être en béton armé sinon...re perte de joueurs assurée...
+
+Bref, je vous souhaite bien du courage pour tout ça ...d'accord ou pas avec toutes ces nouveautés, ce jeu aura quand même été le seul qui m'ait fait maintenir un compte aussi longtemps...et je sais le casse tête de programmation que toutes ces évolutions demandent
+
+--- #146 · msg945096 · Ven 24 Juin 2011, 21:59 · Filoudor (Shaolanana)
+Bonsoir !
+
+Je ne participerai pas au débat simplement parce que je ne suis pas sur facebook et je n'y connais rien en informatique.
+
+Si V2.5 ou V3 amènent des changements importants en "fonctionnement" ou "connexion", je suggère la mise en place d'un système de parrainage pour les "débutants". Si le transfert d'une version à l'autre se fait seul sans mon aide, waouh, bin j'en serai ravie !
+
+Pour le moment, tout ça ne m'inquiète pas trop car je me dis que je ne dois pas être un cas isolé et que le but c'est de faire de nouveaux clients et pas d'en perdre en cours de chemin. Je vous fais donc confiance. Je serai une naufragée repêchée sans doute.
+
+Bon courage pour ceux qui programment derrière la machine alors que nous, nous passons des heures à nous amuser.
+
+En tout cas, je tenais tout de même à dire que c'est l'un des rares jeux que je fais sur internet. L'idée est originale et me plaît. Alors merci à vous !
+
+--- #147 · msg945124 · Sam 25 Juin 2011, 06:22 · ennoid (Cuistot de la Team)
+[Citation de: Goliat le Ven 24 Juin 2011, 15:32]
+Ouais, ben on a gardé Angel, pour qu'il puisse vivre la Saint-Jean avec nous
+
+Moi Angel, je te fait confiance, je sais que tu va réussir à plaire à tout le monde
+
+Moi je dis qu'il a rencontré une belle québécoise pour ça qu'il prolonge son séjour chez nous !
+
+Sinon moi aussi +1 avec Goliat, je te fais confiance Angel, et j'ai hâte de voir la V3.
+
+--- #148 · msg945125 · Sam 25 Juin 2011, 06:31 · orangevg (Mu-Karaho)
+le pauvre ... il a plutot été retenu contre son gré!
+il y a des cannibales au Quebec?
+
+--- #149 · msg945142 · Sam 25 Juin 2011, 08:34 · Mimie (Shaolanana)
+[Citation de: Caaz le Mar 17 Mai 2011, 23:31]
+tout à fait d'accord avec toi
+Et pour une fois je poste: NON à Facebook Connect. Il y a des gens qui ne sont pas intéressés par la création d'un compte facebook (oui, on peut contrôler les informations, etc... mais je n'ai toujours pas créé de compte, et je n'ai pas l'intention d'en créer un de sitôt... et ce même pour 650km). Je sais ne pas être seul dans ce cas et ce serait dommage de rejoindre la meute des jeux exclusivement facebook, vous valez mieux que ça. Une intégration de Facebook pour ceux disposant d'un compte, à la limite, mais le rendre obligatoire...
+La V2 sera remplacée, ou coexistera un moment? Les comptes seront transférés, comme lors du passage à la V2? Ah, l'angoisse d'un nouveau déménagement!
+
+Dans l'intervalle... je vais continuer à m'amuser sur la V2. Bravo pour tout le boulot que vous faites, 650km est de très loin mon jeu sur navigateur préféré
+
+--- #150 · msg945245 · Dim 26 Juin 2011, 15:10 · prairie (Shaolanana)
+Salut Au début de ce topic, j'ai lu un peu mais je dois avouer que j'ai arrêté alors c'est un peu en nunuche que j'interviens! Voilà, j'ai réfléchi dans ma petite tête: d'accord pour la V3 et tout et tout, allons de l'avant! MAIS je trouverais dommage de laisser pourrir cette version (V2), ce jeu est tellement bien fait qu'il pourrait avec le temps devenir un classique du web, genre Monopoly . Je ne sais pas trop ce que rapporte financièrement un site comme 650 km à ses concepteurs ou exploitants mais ça vaut le coup de continuer à l'entretenir et de finir ce qu'il y a à faire: (genre fabrication des trucs dont on a le moule et pas l'option fabrication: fer de hache et compagnie) .En faire un truc nickel, virer les grands n'importe quoi, genre protection du campement et autres prises de tête pour débutants non avertis corriger les fautes d'orthographes , mettre à jour le grimoire et les aides du Vieux et rendez-vous dans 10 ans, vous remercierez Prairie, la Bernard Tapie du jeu pépère quand toute la planète jouera à 650 km. Peut être aussi que je n'ai rien compris mais bon, c'est mon ressenti.
+
+--- #151 · msg945247 · Dim 26 Juin 2011, 15:23 · Goliat (Shaolanom)
+C'est important de tout lire
+
+[Citation de: Angelstar le Jeu 23 Juin 2011, 05:08]
+lol, non mais mon séjour se prolonge (que pour du bon je vous rassure ), d'ici lundi j'aurai des informations sur plusieurs points importants de 650km.com V 2.5 et V3.
+
+Juste pour eviter de reprendre les sujets divers et variés sur le sujet du facebook, j'invite finalement aux forumeurs à me relire et à s'informer car :
+
+1 - Les jeux (2.5 et 3) ne seront pas full facebook, je l'ai déjà dit (je crois) mais auront l'option Facebook connect afin de facilité la connexion et inscriptions aux possesseurs de compte facebook.
+
+2 - j'ai lancé la V3 en conception pour faire évoluer le jeu sous une forme améliorée et surtout plus actuelle. Elle sera donc sous la forme d'un free to play dans la lignée des MMORPG.
+
+3 - La V2.5 sera le remplaçant de la version actuelle du jeu (quelques minutes par jours, les ruines, evolutions possibles etc...), bref pour les fans de la V2, ce sera vraissemblablement la V2.5 qui leur plaira sous une forme "casual" et la V3 sous une forme un peu plus "hardcore gamer".
+
+A très vite
+
+--- #152 · msg945249 · Dim 26 Juin 2011, 15:36 · prairie (Shaolanana)
+Ah, merci Goliat, je savais que j'aurais dû la mettre en veilleuse ( et merci Angel)
+
+--- #153 · msg945282 · Lun 27 Juin 2011, 00:43 · baddark
+Bonjour,
+
+Je suis inscrit sur 650km.com depuis son passage au festival du jeu vidéo, je trouve ce jeu vraiment prenant et très bien réalisé.
+
+Une V3 ne serait effectivement pas de refus mais en gardant l'esprit 650km actuel et habituel car c'est ce qui nous plait le plus à tous.
+
+De trop grosse modification du gameplay ferait je pense perdre beaucoup de joueurs (après cela dépend des modifications à venir)
+
+Le facebook connect est effectivement tres important dans un site web actuel et très facile à développer.
+
+Le système des quêtes est effectivement à développer pour rendre l’épopée encore plus attractive.
+
+Je pense que la technologie HTML 5 couplé avec du Jquery est la meilleure car ceux-ci sont compatibles avec toutes les plateformes existantes à ce jour (précisement pour iphone, certains blackberry et les tablette archos ne le sont pas) et ont exactement les mêmes capacités que le flash et unity3D (meme si c'est un peu plus compliquer à développer).
+
+--- #154 · msg945387 · Lun 27 Juin 2011, 20:29 · Youpey (Shaolanana)
+Bonsoir à tous,
+Après lecture de tous les post, ma réaction fut la même que bon nombre d'entre vous : non je ne veux pas perdre tout ce temps que j'ai mis dans ce jeu. Certes, je ne participe pas au concours ni ne cause beaucoup sur le forum mais j'y tiens à mon aventurier en mode "Lost".
+Je suis d'accord avec Amadéo comme quoi il n'est pas toujours simple de fabriquer les objets ou avancer dans les quêtes mais n'est pas (peut être) çà la durée de vie de 650km? Il est certain qu'il serait sympa d'être moins long pour avancer.
+
+Perso je suis pour la version 2.5 car comme dit Marsu, il y a encore sûrement des choses possibles à faire dans notre version actuelle, exemple donné par un joueur pour les ruines.
+Pour moi je ne me fais pas d'idée, si je dois jouer à la V3, ça sera comme une nouvelle vu que je n'ai pas investi dans un arbuste de Guarana. Je ne pense pas que mes 659 jours pèsent sur la balance même si je suis au niveau 100.
+
+Mais bon, si nous n'avons pas besoin de passer par Facebook et nous ne perdons pas la V2, je veux bien me laisser tenter pour voir ce que tu es en train de nous mijoter Angelstar car tu as l'air tout motivé . Par contre tu n'as pas clairement dit ce que tu entendais par "ancienneté", il n'y a que les arbustes qui comptent ou y aura t'il d'autres paramètres qui rentreront en jeux?
+
+--- #155 · msg945490 · Mar 28 Juin 2011, 20:35 · gess
+ben pour ma part si FB obligatoire: arrêt du jeu (deg quand même) juste me détendre tranquille tout seul pas envie de dépendre d'autres je suis quand même censé être un naufragé perdu tout seul sur une île voila merci quand même pour ces deux ans c t sympa.
+
+--- #156 · msg945501 · Mar 28 Juin 2011, 21:09 · ennoid (Cuistot de la Team)
+Mais vous décrochez pas !
+
+Pour la centième fois ce ne sera pas FB obligatoire !
+
+[Citation de: Angelstar le Jeu 23 Juin 2011, 05:08]
+1 - Les jeux (2.5 et 3) ne seront pas full facebook, je l'ai déjà dit (je crois) mais auront l'option Facebook connect afin de facilité la connexion et inscriptions aux possesseurs de compte facebook.
+
+--- #157 · msg945526 · Mar 28 Juin 2011, 23:07 · Youpey (Shaolanana)
+Si le "vous" m'inclue, je tiens à dire que j'avais bien compris mais merci de le rappeler.
+
+--- #158 · msg945555 · Mer 29 Juin 2011, 12:02 · youkounkoun (Shaolanana)
+Bonjour!
+
+Moi j'aimais bien 650km V1, le coté simple et sympathique. Et la V2 aussi pour les quêtes, les ruines... mais sur la fin, je trouvais le jeu plutôt fatiguant, trop de complications pour des choses pas très utiles. J'attendais la suite.
+Mais dans l'attente on oublie et on passe à autre chose. Et puis Youkounkoun, elle est vieille maintenant, depuis le premier crash sur Shaolan, ça use de survivre quand même!
+Donc pour elle pas de renaissance en V3, même si le jeu a l'air très prometteur, c'est trop de temps et d'énergie pour tout recommencer.
+
+Par contre, la grande question c'est:
+
+est-ce qu'on aura une chance de voir les fins de quêtes sur la V2,5?
+Ou même une possibilité de fin de jeu?
+
+Puisqu'apparemment le jeu va vivoter plutôt qu'évoluer, est-ce qu'on aura des chances/une possibilité de tendre vers une sortie?
+
+En fait, j'ai un peu peur de l'effet série TV: un début prenant, des saisons de plus en plus invraisemblables qui s'enchaînent, et pas de fin, juste un arrêt brutal ou un enlisement complet "juste pour continuer". Et à coté, d'autres séries commencent, s'arrêtent, il faut zapper.
+
+Et je trouve que ce serait super dommage de devoir zapper d'un coup ici aussi. J'imagine et j'espère qu'il y a d'autres possibilités.
+
+Voilou, tout ça pour une question!
+bonne journée à tous!
+
+--- #159 · msg945696 · Jeu 30 Juin 2011, 10:40 · baddark
+Je suis d'accord avec toi youkounkoun, si le jeu stagne, bonjour les dégats ainsi que la perte des joueurs
+
+--- #160 · msg945885 · Ven 01 Juil 2011, 05:25 · Angelstar (Grand stratéguerre de l'archipel)
+Bonjour a tous,
+Mon voyage dans la belle province s'achève avec de bonnes nouvelles
+
+Tfs a validé le développement de 650km v2.5!
+La version actuelle sera donc remplacée par un 650km encore plus passionnant et plus immersif, j'ai eu l'assurance d'un soutient de leur part.
+Le développement débutera le 18 juillet, et de nombreux recrutements seront fait ce mois ci pour assurer entre autre de produire le meilleur de 650km et plus!
+
+Je vais donc me rapprocher des modérateurs a compté du 11 juillet pour combiner vos idées les plus pertinentes aux miennes.
+
+Cela étant dit la v3 est bien entendu maintenu pour un développement qui débutera dans quelques mois.
+
+J'ai également la charge d'autres projets dont une v3 du jeu de stratégie militaire, red-conquest ainsi que quelques autres tout au long des 4 prochaines années
+
+Je reviendrai vers vous très vite avec les modos pour préparer cette v2.5.
+
+Bon week end et bonne vacances pour les chanceux
+
+--- #161 · msg945889 · Ven 01 Juil 2011, 07:33 · Nad (Shaolanana)
+Merci pour toutes ces nouvelles Angelstar.
+Ca va faire beaucoup d'heureux que la V2.5 soit confirmée.
+
+Bon courage pour les mois à venir.
+
+--- #162 · msg945931 · Ven 01 Juil 2011, 13:21 · floflo76 (Inahoori)
+Super bonne news !
+
+et druidik dans tout cà ?
+
+--- #163 · msg945933 · Ven 01 Juil 2011, 13:31 · orangevg (Mu-Karaho)
+youpi pour la v2.5, au moins un bon espoir de finir les quêtes!
+
+--- #164 · msg945949 · Ven 01 Juil 2011, 17:48 · Angelstar (Grand stratéguerre de l'archipel)
+Druidik en 2012,après la v3 probablement.
+
+--- #165 · msg946091 · Sam 02 Juil 2011, 15:20 · kawa3 (Inahoderi)
+merci pour les nouvelles Angelstar
+et tu as réussi à contenter tout le monde c'est magnifique
+
+pour Angelstar hip hip hourra
+
+--- #166 · msg946114 · Sam 02 Juil 2011, 19:36 · Otakumad (Shaolanom)
+Bonjour, j'ai une question :
+Vous parlez d'un "Facebook connect". Cela veut dire que nous n'aurons pas besoin de facebook pour s'inscrire et jouer?
+
+Merci d'avance pour la réponse.
+
+--- #167 · msg946151 · Dim 03 Juil 2011, 00:28 · Angelstar (Grand stratéguerre de l'archipel)
+Oui c'est ça.
+Le Facebook connect est un système qui permet aux détenteurs d'un compte Facebook de s'inscrire plus facilement et de profiter d'avantage lié au réseau social, a coté de ça la connexion et inscription normale (comme maintenant) sera toujours présent.
+
+--- #168 · msg946179 · Dim 03 Juil 2011, 11:11 · Otakumad (Shaolanom)
+D'accord, et lorsque vous parlez d'un système orienté "hardcore gamer", cela veut dire que plus on joue, plus on est bon ou ça veut juste dire que le temps de jeu quotidien sera plus important que sur la version actuelle?
+
+--- #169 · msg946184 · Dim 03 Juil 2011, 11:59 · sud (Miss Shaolan)
+Je pense que c'est une histoire de temps passé sur le jeu qui sera beaucoup plus importante que dans la version actuelle où quelques minutes suffisent.
+
+--- #170 · msg946224 · Dim 03 Juil 2011, 19:47 · Angelstar (Grand stratéguerre de l'archipel)
+Pour répondre a toutes ces questions je crois que je vais organiser une interview.
+
+--- #171 · msg946348 · Lun 04 Juil 2011, 15:01 · Alain Papomet (Mu-Karaho)
+Il y a bien longtemps que je n'avais pas posté, mais pour de bonnes nouvelles c'est toujours mieux.
+
+Très content d'apprendre qu'il y aura une suite (et fin ?) aux aventures de 650km, j'ai hâte de connaitre le fin mot du mystère de Juan Sebastian et consorts.
+Je ne vois pas encore bien ce que sera 650km V3, ça à l'air très différent du 650km actuel...
+
+Super pour Druidik ! Il y a longtemps que j'attends sa résurrection, j'aimais beaucoup cet univers
+Mais 2012, c'est loiiin en fait
+
+EDIT : Rooo, la vieille signature
+
+--- #172 · msg946617 · Ven 08 Juil 2011, 06:30 · orangevg (Mu-Karaho)
+dans la dernière news, il est écrit:
+
+[Citer]
+Vous devez savoir que les possesseurs d'arbuste à Guarana se verront offrir des bonus non négligeable dans la V2.5, en plus de garder les avantages qu'il offre aujourd'hui!c'est pas pluitot dans la V3 les avantages?
+
+si on peut jouer pendant des heures à la V3, cela veut dire qu'il n'y aura pas de barre d'énergie qui limiterait nos actions? dans ce cas un no-life qui jouerait 8 à 10 heures par jour avancerait très rapidement dans les niveaux!
+
+--- #173 · msg946624 · Ven 08 Juil 2011, 08:04 · Angelstar (Grand stratéguerre de l'archipel)
+Le système de jeu de la v3 sera complètement différent, on n'aborde pas un MMO comme on aborde un web-game, mais réservez vos questions
+
+--- #174 · msg946679 · Ven 08 Juil 2011, 13:41 · orangevg (Mu-Karaho)
+ok pour les questions.
+mais pour la news, il s'agit bien d'une erreur n'est ce pas?
+les avantages seront bien dans la V3 et non dans la V2.5?
+
+--- #175 · msg947005 · Dim 10 Juil 2011, 18:35 · blandinette
+Bonjour,
+
+Je voulais juste dire que je serai extrêmement déçu si je devais de perdre mon compte sous prétexte que je n'ai pas d'arbuste a guarana.
+
+Je me connecte plusieurs fois par jour depuis plus de 2 ans maintenant, je pense être tout aussi fidèle que ceux qui possèdent un arbuste.
+
+Voilà c'est dit !
+
+--- #176 · msg947303 · Mer 13 Juil 2011, 01:00 · bkhmanis (Shaolanom)
+[Citation de: Maddi le Mar 17 Mai 2011, 23:31]
+Comme mes deux camarades du dessus. Le "purement facrbook" me fait l'effet d'une douche froide...
+
+moi aussi
+
+--- #177 · msg947306 · Mer 13 Juil 2011, 04:25 · micfred (Inahoori)
+[Citation de: Angelstar le Dim 03 Juil 2011, 00:28]
+Oui c'est ça.
+et de profiter d'avantage lié au réseau social,
+Genre plus de PUB?
+
+--- #178 · msg947381 · Mer 13 Juil 2011, 11:28 · Psikopat (Shaolanom)
+Plus de joueurs, plus d'achat à la boutique donc plus de chiffre d'affaire.
+
+--- #179 · msg947413 · Mer 13 Juil 2011, 12:16 · Marsue (Miss Mokona)
+Et ... plus de cadeaux ?
+
+--- #180 · msg947414 · Mer 13 Juil 2011, 12:16 · Psikopat (Shaolanom)
+Oh wi ! <3
+
+Sinon, moi j'ai une question pour Angelstar : Si j'ai bien tout suivi, tu es allé voir l'entreprise TFS pour leur parler du projet 650 V2.5. Si j'ai compris (là aussi xD), ils ont accepté.
+
+Maintenant, qu'est-ce que ça implique ? Je vois que le forum et le jeu migrent sur de nouveaux serveurs, ceux de TFS ? Cette version leur appartient maintenant ?
+Risquons-nous d'en constater les conséquences (nouveau graphisme, nouvelles directives de développement), ou bien le développement (quêtes, etc...) est déjà écrit "noir sur blanc" de ta part ?
+
+--- #181 · msg949178 · Sam 23 Juil 2011, 21:31 · AVENTURIER
+[Message d'un AVENTURIER comme les autres, venant de se réveiller après un coma de cinq longues années]
+
+WoW ! Bravo ...
+
+Je tiens à féliciter l'équipe de 650km pour l'évolution qu'elle a apporté au jeu en 5 ans. Cependant, si je suis là aujourd'hui c'est pour vos encourager dans vos projets et particulièrement celui de la v3.
+Pour tous vous dire, depuis 2006 j'en rêvais plus ou moins. Mais j'ai très vite appris ou plutôt j'avais cru comprendre, que si les rêves étaient si merveilleux c’était que leur inaccessibilité était en cause. Comprenez donc ma longue absence vers l'au delà.
+Aujourd'hui vous me faîtes dire le contraire, j'en suis heureux. Il est donc temps que je me réveille.
+
+Ma première crainte concernant cette v3 était de voir un full facebook, d'après ce que j'ai pu lire vous l'avez chassée. Merci.
+
+Le risque de cette v3 était de prendre la full 3D plutôt que la 3D isométrique, vous l'avez pris. Je me doutes qu'il faille prendre des risques pour monter des projets ambitieux, cependant je ne peux m'empêcher de vous mettre en garde. A ce jour je ne connais aucuns jeux en ligne (MMO) full 3D avec des graphisme "kawai".
+Je demandes à voir le rendu ... au mieux pour effacer mes peurs, au pire pour les accentuer.
+
+Je ne ferai pas de longs discours quant à l'utilité et les avantages qu'offrent une version MMO de 650km perdu dans l'océan. Nombreux d'entres eux ont déjà été cités, c'est pour moi une évidence, il n'y a pas à en débattre.
+
+J'ose plus qu'espérer que la v3 du jeu conserve le même type de communauté. Une communauté de qualité, qui est agréable, conviviale, mature et rarissime.
+Bien qu'il semble obligatoire que cette nouvelle version contienne sa vague de "kikoolisme".
+
+Au plaisir de vous revoir, je suivrai maintenant avec attention l'actualité de ce projet prometteur et attendu.
+
+Merci.
+
+--- #182 · msg949261 · Dim 24 Juil 2011, 11:39 · amadeo (Shaolanom)
+un truc qui aurait été cool et qui aurait été la consécration ultime de 650km c'est une sortie version boite avec un mode multi online
+
+on est dans le rêve, alors pourquoi pas y aller de sa petite touche perso
+
+Je ne sais pas combien cela couterait, mais un jeu installable sur pc avec contenu téléchargeable sur le thème de 650km je prend tout de suite (à conditions que les nouvelles quêtes ne soient pas payantes, pas toutes du moins). On se retrouverait avec un "simlike" mode survivor
+
+--- #183 · msg949881 · Mer 27 Juil 2011, 11:14 · ledusa (Inahoori)
+les ancien perdront-ils leurs comptes ?
+
+--- #184 · msg949909 · Mer 27 Juil 2011, 15:40 · Marsue (Miss Mokona)
+Non, c'est tout l'intérêt de la V2.5 c'est qu'on pourra continuer avec nos vieux comptes sur le jeu habituel.
+
+--- #185 · msg949947 · Mer 27 Juil 2011, 20:25 · ledusa (Inahoori)
+merci Marsue
+
+--- #186 · msg950903 · Jeu 04 Août 2011, 04:40 · Angelstar (Grand stratéguerre de l'archipel)
+Pour ceux que ça intéresse http://www.jeux-alternatifs.com/650km-v2-5-actu272.html
+
+--- #187 · msg950907 · Jeu 04 Août 2011, 06:43 · orangevg (Mu-Karaho)
+cela semble intéressant à première vue, ça donne envie.
+
+--- #188 · msg950914 · Jeu 04 Août 2011, 07:37 · Marsue (Miss Mokona)
+C'est ça la v2.5 ? Je m'attendais à de tels changements pour la V3 mais pas pour la v2.5, j'ai encore rien compris moi... Ça a l'air sympa de ce qu'on en voit, dis donc ça va tout nous changer !
+
+--- #189 · msg950918 · Jeu 04 Août 2011, 07:46 · john doe (Mister Shaolan 09)
+bonne impression pour ce 1er aperçu.
+faudra surement un temps d'adaptation ... OMG organisera des stages ?
+
+--- #190 · msg950966 · Jeu 04 Août 2011, 13:56 · V-MaMa
+Cet aperçu me donne envie. J'ai hâte d'y être!
+
+--- #191 · msg951019 · Jeu 04 Août 2011, 22:28 · Angelstar (Grand stratéguerre de l'archipel)
+Normalement TFS devrait mettre des infos complémentaires sur son site dans quelques jours.
+Vous en saurez plus mais sachez que je suis très heureux de travailler sur cette version et qu'elle promet d'être vraiment bien faite (j'ai vu les cartes sur lesquelles ils travaillent pour 650km, c'est bluffant!)
+
+--- #192 · msg951022 · Jeu 04 Août 2011, 22:51 · Orq64 (Disciple de Whakapapa)
+Difficile de se rendre compte sur des captures d'écran comme on les voit, d'autant qu'il est écrit
+[Citer]
+Celles-ci devraient en effet être plus travaillées et moins illustratives. Mais on sent du travail derrière et je suis impatient, comme tant d'autres...
+
+--- #193 · msg951186 · Dim 07 Août 2011, 10:50 · Angelstar (Grand stratéguerre de l'archipel)
+Pour répondre a des messages en MP je vais organiser a la rentrée une intervie oú vous pourrez participer, il y a tellement de choses a dire sur les 2 versions que ça me semble essentiel.
+
+A très vite
+
+--- #194 · msg951189 · Dim 07 Août 2011, 11:16 · amadeo (Shaolanom)
+j'avoue que c'est alléchant cette v2.5 , vivement que ça sorte
+
+--- #195 · msg951356 · Lun 08 Août 2011, 11:51 · vonotar (Inahoori)
+bon ca y est vous avez réussi... J'AI HATEEEEEEEE
+
+--- #196 · msg951509 · Mar 09 Août 2011, 10:50 · vlin
+sympa ce petit aperçu
+
+j'attends tout ça avec impatience
+
+bon courage à l'équipe
+
+--- #197 · msg953588 · Ven 26 Août 2011, 17:14 · hahiho
+apres avoir tout lu la v2.5 me fait peur car tout semble se diriger au tout debut donc
+est-ce que ce sera
+ressoursses pérrisables
+maladies a cause de la metéo bof pas grave
+inodation quest-ce que ca implique perte de ressourses ou perte de solidité de construction
+telles que bassin ou forges car au nivaue 43 je n'ai ni digue ni toit ni lit nit feu je n'ai que ce qui est actuellement utile alors est-ce que j'ai de bonnes raison de construire le reste
+
+--- #198 · msg953903 · Mer 31 Août 2011, 08:28 · Angelstar (Grand stratéguerre de l'archipel)
+Vous en saurez plus bientôt, j'ai vu les premiers essais et c'est plutôt très encourageant
+
+--- #199 · msg953949 · Mer 31 Août 2011, 19:01 · Maddi (Team CII)
+Question stupide : Et nous on pourra espérer voir les premiers essais (ou screen des premiers essais) quand ?

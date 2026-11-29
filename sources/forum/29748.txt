@@ -1,0 +1,52 @@
+# Usure des vêtements lors d'un combat
+
+forum: Aide et foire aux questions (FAQ)
+source: http://forum.650km.com/index.php?topic=29748.0
+messages: 6 (captures lues : 2)
+
+--- #0 · msg420986 · Lun 17 Mar 2008, 14:47 · Orq64 (Inahoori)
+Quelqu'un sait-il comment ça fonctionne ?
+Est-ce qu'on perd nécessairement plusieurs points (je parle des points de solidité pas des points de santé) lors de chaque round, que l'on soit touché ou que l'on ait paré le coup ?
+Ces points affectent-ils de manière totalement aléatoire les différents accessoires portés ou y a-t-il un ordre prédéterminé ?
+
+Je pose ces questions, car j'ai constaté que le bonnet que je porte a perdu 5 points lors de mon dernier combat, alors même que l'animal n'a atteint sa cible qu'à 4 reprises. Quand je dis atteint sa cible, je veux dire que j'ai paré 4 attaques. La cinquième a été de 0 et l'animal a raté son coup.
+Je n'ai pas noté la perte de solidité des autres accessoires.
+
+J'aurais préféré perdre des points davantage sur mes autres vêtements que celui-ci, car il est plus rare et ne se fabrique pas (encore^^). Il ne se trouve pas non plus chez Haka.
+
+Laissez vos remarques sur ce sujet.
+
+--- #1 · msg420988 · Lun 17 Mar 2008, 14:49 · clo (Inahoderi)
+Mon petit bonnet vert a aussi disparu en 3 ou 4 combats alors que ma santé était toujours de 100 %. J'ai été un peu étonnée.
+
+--- #2 · msg420990 · Lun 17 Mar 2008, 14:52 · micfred (Inahoori)
+sans en etre vraiment certain je crois que c'est en rapport avec la force d'attaque de l'animal et non pas le nombre de coups portés
+
+Dans ton exemple, je crois que tu aurais perdu 2 points avec l'araignée, 3/4 avec le chien et 5 avec croco, jag et lion.
+
+Mais , je n'ai jamais vraiment calculé
+
+--- #3 · msg420995 · Lun 17 Mar 2008, 14:59 · Orq64 (Inahoori)
+Alors, je précise : c'était bien un chien.
+
+--- #4 · msg421004 · Lun 17 Mar 2008, 15:15 · Gzu27 (Inahoori)
+Je me posais justement la question hier vu que j'affrontais quelques méchants crocos, araignées teigneuses et autres tigres furax (et qu'habituellement je me trimballe plutôt en habit d'Adam, bref).
+
+J'ai remarqué que mon gant droit s'usait plus vite que le gauche. Que la perte de solidité n'était pas la même partout alors je me suis fait l'idée suivante :
+
+L'animal attaque à n points. Les vêtements encaissent cette attaque les uns après les autres dans un ordre défini (que j'ignore pour le moment). Si au dernier vêtement il reste encore des points d'attaques ça nous les retires de nos points de vie. Sinon, l'attaque est parée. Si bien que lorsque l'attaque est parée elle peut très l'être en milieu de cet ordre, genre le gant gauche.
+
+Bon, ça paraît un peu bête dit comme ça. D'autant que j'oublie légèrement la défense de base.
+
+--- #5 · msg421275 · Lun 17 Mar 2008, 18:48 · mrbacardi (Shaolanom)
+[Citation de: Gzu27 le Lun 17 Mar 2008, 15:15]
+
+> J'ai remarqué que mon gant droit s'usait plus vite que le gauche. Que la perte de solidité n'était pas la même partout alors je me suis fait l'idée suivante :
+
+> L'animal attaque à n points. Les vêtements encaissent cette attaque les uns après les autres dans un ordre défini (que j'ignore pour le moment). Si au dernier vêtement il reste encore des points d'attaques ça nous les retires de nos points de vie. Sinon, l'attaque est parée. Si bien que lorsque l'attaque est parée elle peut très l'être en milieu de cet ordre, genre le gant gauche.
+
+> Bon, ça paraît un peu bête dit comme ça. D'autant que j'oublie légèrement la défense de base.
+
+Je pense que si l'attaque de l'animal est plus grande que ta défense, tu perds la différence en points de vie tout simplement.
+
+Pour l'usure des gants, je me demande si l'arme (un arc par exemple) influence quelques chose.

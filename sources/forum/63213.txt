@@ -1,0 +1,242 @@
+# Alambic en tôle : le gouffre !
+
+forum: Aide et foire aux questions (FAQ)
+source: http://forum.650km.com/index.php?topic=63213.0
+messages: 10 (captures lues : 2)
+
+--- #0 · msg796042 · Mar 23 Mar 2010, 21:33 · Orchis (Shaolanana)
+Je cherche à construire un Alambic en tôle dans mon campement.
+J'ai donc regardé ce qu'il fallait comme artefacts et ressources et là... c'est le drame !
+Pour un Alambic en tôle il faut :
+
++25 pointes en fer
++100 plaques en fer
+
+Pour fabriquer 1 pointe en fer il faut :
+- 20 fers
+- 20 pierres
+└►Pour fabriquer nos 25 pointes en fer il nous faudra donc :
+- 500 fers
+- 500 pierres
+
+Mais le pire reste à venir...
+
+Pour fabriquer 1 plaque en fer il faut :
+- 100 fers
+- 1 marteau
+- 4 plaques en tôle
+└►Pour fabriquer nos 100 plaques en fer il nous faudra donc :
+- 10 000 fers
+- 100 marteaux
+- 400 plaques en tôle
+
+Alors là ça dégénère totalement...
+
+Pour fabriquer 1 plaque en tôle il faut :
+- 1 marteau
+- 50 tôles
+- 4 pointes en tôle
+└►Pour fabriquer nos 400 plaques en tôle il nous faudra donc :
+- 400 marteaux
+- 20 000 tôles
+- 1 600 pointes en tôle
+
+Pour fabriquer 1 marteau il faut :
+- 1 petit fer de masse
+- 5 glus
+- 1 pointe en tôle
+- 10 bois
+└►Pour fabriquer nos 400 marteaux il nous faudra donc :
+- 400 petits fers de masse
+- 2000 glus
+- 400 pointes en tôle
+- 4 000 bois
+
+Et vient le pire : les petits fers de masses donc. Je vous mets tout ce qu'il faut pour les fabriquer, mais il est vrai que l'on peut les avoir chez Haka : 1 petit fer de masse = 100 points d'aventure
+Donc soit on sacrifie 4 000 points d'aventure pour avoir nos 400 petits fers de masse, soit on doit faire tout ça :
+
+Pour fabriquer 1 petit fer de masse il faut :
+- 5 tissus de polissage
+- 50 fers
+- 1 moule en sable à vert pour petit fer de masse
+└►Pour fabriquer nos 400 petits fers de masse il nous faudra donc :
+- 20 000 fers
+- 2000 tissus de polissage
+- 400 moules en sable à vert pour petit fer de masse
+
+Pour fabriquer 1 tissu de polissage il faut :
+- 50 grès
+- 50 colles d'os
+- 5 tissus épais
+└►Pour fabriquer nos 2000 tissus de polissage il nous faudra donc :
+- 100 000 grès
+- 100 000 colles d'os
+- 10 000 tissus épais
+
+Pour fabriquer 1 colle d'os il faut :
+- 15 os
+- 15 poissons
+- 1 casserole
+- 1 mortier-pilon
+└►Pour fabriquer nos 100 000 colles d'os il nous faudra donc :
+- 150 000 os
+- 150 000 poissons
+- 100 000 casserole
+Soit pour les fabriquer :
+- 500 000 tôles
+- 500 000 silex
+- 500 000 bois
+- 100 000 mortier-pilon
+└►Soit pour les fabriquer :
+- 500 000 pierres
+- 500 000 silex
+
+Pour fabriquer 1 tissu épais il faut :
+- 1 ficelle
+- 4 amidons
+- 4 tissus
+└►Pour fabriquer nos 10 000 tissus épais il nous faudra donc :
+- 40 000 tissus
+- 10 000 ficelle
+└►Soit pour les fabriquer:
+- 50 000 feuilles
+- 40 000 amidons
+
+Pour fabriquer 1 amidon il faut :
+- 1 casserole
+- 50 fruits
+└►Pour fabriquer nos 40 000 amidons il nous faudra donc :
+- 2 000 000 fruits
+- 40 000 casseroles
+└►Soit pour les fabriquer:
+- 200 000 tôles
+- 200 000 silex
+- 200 000 bois
+
+Pour fabriquer 1 moule en sable à vert pour petit fer de masse il faut :
+- 50 argiles
+- 50 sables à vert
+└►Pour fabriquer nos 400 moules en sable à vert pour petit fer de masse il nous faudra donc :
+- 20 000 argiles
+- 20 000 sables à vert
+
+Pour fabriquer 1 glu il faut :
+- 1 casserole
+- 1 râpe à légume
+- 1 mortier-pilon
+- 10 houx
+└►Pour fabriquer nos 2000 glus il nous faudra donc :
+- 2 000 casseroles
+- 2 000 râpes à légumes
+- 2 000 mortier-pilons
+- 20 000 houx
+
+Pour fabriquer 1 casserole il faut :
+- 5 tôles
+- 5 silex
+- 5 bois
+└►Pour fabriquer nos 2000 casseroles il nous faudra donc :
+- 10 000 tôles
+- 10 000 silex
+- 10 000 bois
+
+Pour fabriquer 1 râpe à légumes il faut :
+- 1 tôle
+- 5 silex
+- 2 bois
+└►Pour fabriquer nos 2000 râpes à légumes il nous faudra donc :
+- 2000 tôle
+- 10 000 silex
+- 4 000 bois
+
+Pour fabriquer 1 mortier-pilon il faut :
+- 5 pierres
+- 5 silex
+└►Pour fabriquer nos 2000 mortier-pilons il nous faudra donc :
+- 4 000 pierres
+- 10 000 silex
+
+Ce qui nous fait un total de :
+
+2 000 000 fruits
+1 230 000 silex
+732 000 tôles
+718 000 bois
+504 000 pierres
+150 000 os
+150 000 poissons
+100 000 grès
+50 000 feuilles
+40 000 tissus
+30 500 fers
+20 000 argiles
+20 000 houx
+
+Alors voilà ma question : Est-ce que certains ont déjà réussi à construire ce fameux Alambic en tôle dans leur campement ? Et si oui, combien de jours mois années siècles il leur a fallu ?
+
+Enfin j'imagine qu'en filant les 4 000 points d'aventure à Haka pour avoir les 400 petits fers de masse, on s'en sort plus ou moins...
+Si on utilise cette méthode, il faut quand-même :
+10 000 fers
+32 000 tôles
+18 000 bois
+20 000 houx
+30 000 silex
+... et 4 000 points d'aventure !
+
+Quel truc de fou !
+
+--- #1 · msg796048 · Mar 23 Mar 2010, 21:40 · Triton (Modérateur)
+oh oui plusieurs personne ont déjà construit l'alambic
+disons que c'est le genre d'objectif qu'on se fixe sur le long terme. Genre tu fabrique quelques fer de masse un mois, puis le suivant tu fais l'enclume, etc
+
+--- #2 · msg796083 · Mar 23 Mar 2010, 22:00 · dine72 (Phi-Karaho)
+J'ai trois persos
+J'ai construit pour le premier mais j'attend encore pour les deux autres car effectivement c'est couteux en ressources et ca ne gene pas pour la suite
+Je l'avait fait pensant faire mes bouteilles d'alcool mais ca aussi c'est couteux en ressource donc j'ai remis à plus tard la fin de cette quete d'autant plus que la suite n'existe pas encore
+
+--- #3 · msg796109 · Mar 23 Mar 2010, 22:21 · Orq64 (Inahoori)
+Merci pour le détail des ressources en tout cas.
+J'avais commencé le calcul et je me suis arrêté avant la fin. Je voulais surtout savoir combien il fallait de marteaux. Depuis, j'essaie régulièrement d'en avoir, notamment dans les ruines. Cela fait plusieurs mois. J'en suis à 230.
+Et je n'ai que 2 malheureuses plaques de fer et aucune pointe du même métal.
+On n'est pas rendu...
+
+Juste que c'est bien de l'alambic en fer dont tu parles, pas celui en tôle, bien moins gourmand tout de même, surtout pour un haut niveau.
+
+En plus, il faut aussi un poste à soudure et je ne sais pas si tu as compté les 500 pierres nécessaires à la fin.
+
+--- #4 · msg801306 · Mar 30 Mar 2010, 05:19 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+Il faut penser qu'un certain nombre des fabrications intermédiaires peuvent se trouver toutes faites (ruines, sites de crash), ce qui diminue donc pas mal le nombre de ressources a recolter...
+
+Orchis ?
+Besoin d'autres précisions ?
+
+--- #5 · msg804067 · Sam 03 Avr 2010, 12:29 · stephenokia
+Bravo Orchis, pour ces calculs qui révélent quelques HICS voire de GROSSES ENORMITES Je suis au niveau 93 en moins d'un an de présence et je note que de plus en plus de personnes se plaignent des objectifs.Qu'ils soient sur le minéral ou végétal qu'importe..Beaucoup d'entre eux et moi-même se demandent si nous allons continuer le jeu.
+Des objectifs à atteindre en plusieurs mois voire un an c'est du grand n'importe quoi....
+
+JE COMPTE SUR LES MODOS pour prendre des dispositions.
+Vous allez perdre beaucoup de joueur si vous ne révisez pas votre programme c'est dommage car le jeu est VRAIMENT FORMIDABLE et vous aussi Messieurs qui mettez au point TRES SOUVENT de nouveau TRUCS
+
+Merci encore pour tout ça
+
+Richard une de vos fans
+
+--- #6 · msg804077 · Sam 03 Avr 2010, 12:51 · skippy (Shaolanom)
+je ne suis pas vraiment d'accord, je suis crashé depuis 310 jours, et je suis déja niveau 100, il me reste la dernière étape du tombeau perdu et 3 éléments du campements pour avoir tout fini alors je ne comprend pas ceux qui râlent parceque c'est trop long...c'est justement quand il n'y a plus rien a faire que les joueurs partent et pas l'inverse a mon sens.
+pour ce qui est de l'alambic en tole, il ne m'a rien couté avec toutes les plaques en tole ramassées dans les ruines...et je vais faire pareil pour l'alambic en fer, sachant qu'en se concentrant sur certaines salles ca peut aller tres vite
+
+--- #7 · msg804078 · Sam 03 Avr 2010, 12:51 · dine72 (Phi-Karaho)
+@stephenokia:
+
+En meme temps si tout était faisable en un an, tu t'ennuierais et tu quitterais le jeu aussi....
+
+L'intérêt est quand meme d'avoir toujours quelquechose à faire même si des fois ca parait long, non?
+
+--- #8 · msg804079 · Sam 03 Avr 2010, 13:01 · skippy (Shaolanom)
+1 an, ca m'a l'air d'être le tarif pour finir objectifs/campement/quetes
+
+--- #9 · msg804088 · Sam 03 Avr 2010, 13:40 · joluju
+Tout d'abord ce sujet est très intéressant parce-que quelqu'un s'est donné la peine de faire des calculs complets. L'info brute "il faut plusieurs millions d'une ressource" (par ex. 2 000 000 fruits) est un fait qu'on peut commenter. Les commentaires peuvent exprimer l'opinion "c'est trop" ou "ça va prendre des années" ou "il faudrait réviser ça". Mais au final je voudrais souligner que construire l'alambic en fer n'est pas une obligation (il me semble ?).
+Et ça ça change tout.
+
+C'est un objectif qu'on peut se donner si on n'a rien d'autre à faire, mais en aucun cas ça ne bloque l'évolution. Donc objectif exagéré ou pas, je ne pense que ce soit si important que ça, puisque de toute façon ça n'empêche pas de s'amuser. Peut-être bien que dans un an je penserai différemment, peut-être aussi que je serai passé à un autre jeu, que l'objectif ait été réduit ou pas. A mon avis "très long mais pas bloquant" n'est pas une caractéristique absurde. Par contre qu'il y ait une super-récompense à la fin, genre ça ouvre la porte gratuitement à une suite de l'aventure, ça ce serait pas mal et justifié. Logique, donnant-donnant, super-objectif, super-avantages !

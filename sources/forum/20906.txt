@@ -1,0 +1,1314 @@
+# [649km] - Le jeu / partie 9
+
+forum: 649km
+source: http://forum.650km.com/index.php?topic=20906.0
+messages: 142 (captures lues : 5)
+
+--- #0 · msg344366 · Mar 18 Déc 2007, 03:22 · rapadonf (Major Geek)
+649 KM - Partie 9
+
+[Citer]
+
+> Calendrier des journées (il sera mis à jour au fur et à mesure):
+
+> Jour 1 mardi 18 décembre à 11h26 - dé = 2
+> Jour 2 mercredi 19 décembre - dé = 4
+> Jour 3 mercredi 19 décembre à 22h43 - dé = 1
+> Jour 4 jeudi 20 décembre - dé = 6
+> Jour 5 vendredi 21 décembre à 5h37 - dé = 3
+> Jour 6 samedi 22 décembre - dé = 5
+> Jour 7 dimanche 23 décembre à 10h10 - dé = 2
+> Jour 8 dimanche 23 décembre - dé = 1
+> Jour 9 lundi 24 décembre à 18h03 - dé = 4
+> jour 10 mardi 25 décembre - dé = 3
+> jour 11 mercredi 26 décembre à 10h24 - dé = 1
+> jour 12 mercredi 26 décembre - dé = 6
+> jour 13 jeudi 27 décembre à 19h16 - dé = 5
+> jour 14 vendredi 28 décembre - dé = 5
+> jour 15 samedi 29 décembre - dé = 3
+
+[image http://img257.imageshack.us/img257/5905/sanstitreku7.jpg]
+
+[Citer]
+
+> Voici la liste des tâches disponibles:
+
+> -"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+> -"0.0.2" Faire un bonhomme de neige (CTO) > Apporte 0 PC
+> -"1.0.0" Etudier le mode de vie des phoques (CT1) > Apporte 0 PC
+> -"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+> -"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+> -"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+> -"2.1" Taner des peaux de bêtes (CT2) > Apporte 1 PC
+> -"2.2.1" Construire des briques de glace (CT2) > Apporte 2 PC
+> -"2.2.2" Pêcher sous la banquise (CT2) > Apporte 2 PC
+> -"3.0" Chercher des objets coupants sur le crash (CT3) > Apporte 0 PC
+> -"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+> -"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+> -"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+> -"4.0.0" Partir à la recherche d'un abri naturel (CT4) > Apporte 0 PC
+> -"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+> -"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+> -"4.2" Fabriquer un cerf-volant multicolore (CT4) > Apporte 2 PC
+> -"4.3" Construire un igloo (CT4) > Apporte 3 PC
+> -"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+> Légende
+> En rouge : Vous sortez du campement pour chercher de quoi manger
+> En orange : Vous sortez du campement pour vous divertir, tenter de fuir ou améliorer votre survie
+
+[Citer]
+
+> Voici la liste des professions disponibles:
+
+> L'handicapé mental en rémission :
+> - Guetter un navire au loin (au moins 3 fois)
+> - Avoir au moins 21 PC
+
+> Arbitre internationnal de lutte gréco-romaine :
+> - Construire un cerf-volant multicolor (au moins 2 fois)
+> - Taner des peaux de bêtes (au moins 2 fois)
+> - Avoir au moins 18 PC
+
+> Journaliste de presse people pour "Matuvu" :
+> - Etudier le mode de vie des phoques (au moins 1 fois)
+> - Chercher des traces de civilisation indigène (au moins 2 fois)
+> - Guetter un navire au loin (au moins 1 fois)
+> - Avoir au moins 24 PC
+
+> Infirmière scolaire :
+> - Chercher des végétaux sous la neige (au moins 3 fois)
+> - Avoir au moins 21 PC
+
+> Cuistot de chez Rapid-Burger :
+> - Taner des peaux de bêtes (au moins 2 fois)
+> - Chercher des objets coupants sur le site du crash (au moins 1 fois)
+> - Creuser une tombe dans la neige (au moins 1 fois)
+> - Avoir au moins 21 PC
+
+> Musicien multi-instrumentaliste mais uni-jambiste :
+> - Etudier le mode de vie des phoques (au moins 2 fois)
+> - Chasser l'ours polaire (au moins 2 fois)
+> - Avoir au moins 20 PC
+
+> Officier de police judiciaire :
+> - Tirer au flanc (au moins 1 fois)
+> - Pêcher sous la banquise (au moins 1 fois)
+> - Veiller la nuit (au moins 2 fois)
+> - Avoir au moins 20 PC
+
+> Fossoyeur au cimetière du Père Lachaise :
+> - Chercher des traces de civilisation indigène (au moins 1 fois)
+> - Creuser une tombe sous la neige (au moins 1 fois)
+> - Construire un igloo (au moins 1 fois)
+> - Avoir au moins 24 PC
+
+> Nounou d'enfer :
+> - Avoir une majorité de tâches dans le campement
+> - Avoir au moins 30 PC
+
+> Coureur cycliste dans l'équipe 'La seringue" :
+> - Avoir une majorité de tâches faites hors campement
+> - Avoir au moins 30 PC
+
+> Syndicaliste dans le transport routier :
+> - Guetter un navire au loin (au moins 1 fois)
+> - Construire un cerf-volant multicolore (au moins 1 fois)
+> - Taner des peaux de bêtes (au moins 2 fois)
+> - Avoir au moins 19 PC
+
+> Animateur jeunesse dans une maison de quartier :
+> - Chasser l'ours polaire (au moins 1 fois)
+> - Préparer la pitance (au moins 2 fois)
+> - Avoir au moins 20 PC
+
+> Coiffeuse à la retraite :
+> - Tirer au flanc (au moins 1 fois)
+> - Veiller la nuit (au moins 2 fois)
+> - Avoir au moins 22 PC
+
+[Citer]
+
+> Liste des participants:
+
+> joueur 1 : zazaboum / erratum
+> joueur 2 : Bing
+> joueur 3 : Zeery
+> joueur 4 : Hilt
+> joueur 5 : piratesdescaraibes
+> joueur 6 : pisokel
+> joueur 7 : Romeya
+> joueur 8 : lesurvivant
+> joueur 9 : Marsue51
+> joueur 10: ageofempires
+
+--- #1 · msg344367 · Mar 18 Déc 2007, 03:51 · rapadonf (Major Geek)
+Vous êtes sur un vol long courier à destination de la Polynésie Française.
+
+Un pirate de l'air surgit et s'enferme dans la cabine de pilotage, il menace de faire sauté l'appareil s'il n'est pas conduit sur un aérodrome dans le désert africain.
+Le pilote modifie son plan de vol et le pirate pense alors que tout se passe comme prévu.
+Mais le pilote est une tête brulé, il vole très haut et à la vitesse maximale, si bien que le pirate ne voit pas où il se trouve.
+Se sentant un peu perdu, il sort une grenade et menace de plus belle le pilote s'il ne descend pas sous la couche nuageuse pour voler à basse altitude.
+Le pilote fini par céder sous les coups, et lorsque le terroriste aperçoit le continent blanc, il entre dans une rage folle et tabasse le pilote, malheureusement celui-ci tombe inconscient.
+
+L'homme se sent perdu, il ne sait pas piloter, il perd la raison et dégoupille sa grenade....
+
+La cabine et les outils de bord sont détruits, l'avion qui n'était plus qu'à 1000 pieds du sol se met à piqué et fini par se crasher.
+
+Vous n'êtes que 10 survivants et vous vous organisez pour survivre dans ce milieu hostile, sur la terre Marie Byrd.
+
+--- #2 · msg344460 · Mar 18 Déc 2007, 11:26 · piratesdescaraibes (Shaolanana)
+jour 1
+
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+
+-"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+
+--- #3 · msg344465 · Mar 18 Déc 2007, 11:33 · Zeery (Inahoderi)
+[Jour 1]
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #4 · msg344468 · Mar 18 Déc 2007, 11:43 · pisokel (Shaolanana)
+Bonjour tout le monde,
+
+... (pas de réponse) heuh je vois, tout le monnde est encore sous le choc. Heureusement pour moi, peut être le miracle de l'île, je me sens en plein forme ... plutôt presque.
+
+he M'sieur (piratesdescaraibes), c'est pas un peu pessimiste ce que vous faites là?!! bon peu importe, au moins le diner ce soir c'est assuré
+
+Moi en attendant,
+
+[Jour 1]
+
+-"4.3" Construire un igloo (CT4) > Apporte 3 PC
+
+bonne journée les gars ...
+
+--- #5 · msg344487 · Mar 18 Déc 2007, 12:02 · erratum (Shaolanom)
+Hello tout le monde !
+
+Pas trop de bobos ? On est mal barré quand même ! Pas cool la neige, le froid et la banquise c'est dangereux.
+
+Je ne suis pas en état de chasser, alors à défaut je vais voir un peu comment se comportent nos voisins !
+
+JOUR 1
+-"1.0.0" Etudier le mode de vie des phoques (CT1) > Apporte 0 PC
+
+Je crois que c'est une espèce protégée mais ils attirent les ours ce qui pourra nous servir pour la suite.
+
+Au fait je m'appelle Erraboum et vous ?
+
+--- #6 · msg344524 · Mar 18 Déc 2007, 12:45 · lesurvivant (Shaolanom)
+bonjour tout le monde
+je suis content de voir qu'il y a du monde
+oh une lance par terre, peut etre des inuits qui peuple cette terre
+jour1:
+je vais
+-"0.0.2" Faire un bonhomme de neige (CTO) > Apporte 0 PC
+pour nous entrainer au maniement de la lance
+
+--- #7 · msg344543 · Mar 18 Déc 2007, 13:12 · Marsue51 (Moko Miss Archipel)
+nooooonnnn mais où je suis ?
+
+Ça c'était obligé, avec la poisse que j'ai depuis plusieurs semaines, fallait que ça me tombe dessus ! Cette idée aussi de vouloir aller en Polynésie Française... ! Enfin, heureusement je vais bien, je n'ai rien de cassé, et vu l'état de l'appareil c'est un vrai miracle !
+
+Brrrrr quel froid glacial ici !!!
+
+Tiens ce serait pas des survivants là bas ?
+
+* se dirige vers un petit groupe de personnes légèrement abasourdis et complètement désorientés*
+
+Bonjour, appelez moi Marsue, je n'aime pas beaucoup mon vrai nom et puis Marsue c'est plus sympa.
+
+Enchanté piratedescaraibes : te vlà déjà prêt à partir en chasse, t'es pas trop pertubé toi....
+Enchanté zeery (tiens on ne se serait pas déjà croisé quelque part ?) : t'as raison, ne perdons pas espoir d'être sauvés !
+Enchanté pisokel : oui encore sous le choc, j'ai un peu de mal à réaliser...
+Enchanté erraboum (tiens toi aussi tu me fais penser à quelqu'un !) : non ça va, mais je crois que je boite un peu quand même, et toi ça va ?
+Enchanté lesurvivant (décidément ce nom ne m'est pas inconnu non plus) : Oh le joli bonhomme de neige...
+
+Bon, tout le monde a l'air de chercher et de trouver une occupation, je ne vais peut-être pas rester là à me tourner les pouces (qui sont gelés d'ailleurs)....
+
+Mais moi non plus je ne suis pas trop en état de chasser avec ma patte folle... oh bah tiens je crois que je vais plutôt aller pêcher ! C'est plus calme et moins risqué...
+
+[jour 1]
+
+-"2.2.2" Pêcher sous la banquise (CT2) > Apporte 2 PC
+
+--- #8 · msg344593 · Mar 18 Déc 2007, 14:24 · Romeya (Shaolanana)
+Jour 1 :
+
+Mais qu'est-ce-que je fous là........
+
+Je devrais être au soleil !!! Au chaud quoi !
+
+Là il gèle, non mais c'est pas possible ça, j'ai vraiment pas de chance... Bon je suis rassurée je suis pas la seule......
+
+Alors un ptit comptage rapide : 1 - 2 - 3 -------- etc, 8 - 9 et moi, ce qui nous fait 10.
+
+10, et ben une bonne poignée de chanceux alors, sur 32, ca fait pas des masses !
+
+Alors c'est pas l'tout mais c'est qu'ça caille pas mal dans ce bled paumé...
+
+Je vais m'occuper histoire de pas finir comme un glacon. Donc je vais commencer par :
+
+-"3.0" Chercher des objets coupants sur le crash (CT3) > Apporte 0 PC
+
+Pour pouvoir ensuite :
+
+-"2.1" Tanner des peaux de bêtes (CT2) > Apporte 1 PC
+
+Enfin si Pirate arrive à nous ramener un ours comme ça non seulement on pourra manger mais en plus on aura de quoi se réchauffer avec la peau..... Beurkkkkkk, mais c'est quoi ce plan de dingue......
+
+Mamannnnnnnnnnnnnnnnn, j'veux rentrer chez moi !!!!!
+
+--- #9 · msg344996 · Mar 18 Déc 2007, 21:48 · ageofempires (Shaolanom)
+Salut a tous !
+
+Un petit repas pour tous
+
+"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+--- #10 · msg345112 · Mer 19 Déc 2007, 02:50 · rapadonf (Major Geek)
+jour 2 : dé = 4
+
+--- #11 · msg345121 · Mer 19 Déc 2007, 06:18 · pisokel (Shaolanana)
+Salut!
+
+Matinale comme tout.
+
+[Jour 2]
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #12 · msg345123 · Mer 19 Déc 2007, 06:35 · Hilt (Shaolanom)
+Jour I
+
+Youhou enfin en Antartique. On va tous courrir à poil sur la banquise. Ouais trop cool, trop froid aussi. *Prend une ficelle et mon pantalon que j'ai colorier pendant le voyage pour faire un jolie cerf volant*
+Ouais un ours. Comment ça va le nounours au vient la mon gros. GROOOOOOOOOAAAAAAAAAAAAAGGGGGGGGGGGGGG, non pas GROOOOOOOOOAAAAAAAAAAAAAGGGGGGGGGGGGGG, c'est GROS pôv nouille d'ours, quoi pourquoi tu me regardes avec tes yeux là le nounours, tu veux te batttre c'est ça? Ben allez viens moi j'tattends j'rigole pas moi. Tss lopette c'est sa part, t'avais aucune chance de toutes façon.
+
+-"4.2" Fabriquer un cerf-volant multicolore (CT4) > Apporte 2 PC
+
+Voila modifé et dans les règle. Ben ouais j'me suis fait taper sur les doigts pas le grand chef. Et faut pas dire parce que c'est un secret mais il est encore plus méchant que le chef des hommes en blancs. XD. Pas le fouet. J'plaisantais, non pas le fouet AïeOuïeAïe ok j'retire j'que j'ai dit, vous êtes beau, grand, fort, musclé.... _-_,
+
+--- #13 · msg345125 · Mer 19 Déc 2007, 06:39 · Hilt (Shaolanom)
+Jour II
+
+Je viens de me construire un ami, il s'appelle Mickeal. Il ressemble aux hommes en blanc mais faut pas s'inquiéter, c'est pas un vrai homme en blanc. Mickeal c'est mon meuilleur pote, même si on se connait que d'aujoud'hui. On a couru dans la neige tout les deux enfin surtout moi, lui il tient pas la distance. Quand je suis arrivé pour le voir, je lui est fait une tape dans le dos et ça tête est tombé. Oh NON, j'ai tué mon meuilleur pote, je suis un assassin OUIN, mais ils ne m'auront les homme en bleu, on ne m'enfermera pas encore. Les hommes en bleu c'est les copains des hommes en blanc. C'est eu qui nous retrouvent quand on s'échappe de la maison. Mais là, il nous retrouverons pas ça non, j'ai enneigé le corps dans le trou de pirates, personne le retrouvera. Personne ne doit savoir que je suis un meutrier, si quelqu'un le sais il doit mourir.
+
+-"0.0.2" Faire un bonhomme de neige (CTO) > Apporte 0 PC, puis le détruire, puis psykopather, mais y'a pas dans les actions .
+
+Encore modifié. Encore pour respecter les règles. (Et puis de toutes façon mon survivant il sort de l'asile donc c'est normal qu'il connais pas les règles XD. Et en plus il est trop beaucoup en état de choc, ben oui, il vient de tué son ami le Bonhomme de neige.)
+
+--- #14 · msg345126 · Mer 19 Déc 2007, 06:44 · Zeery (Inahoderi)
+[Jour2]
+
+-"2.1" Taner des peaux de bêtes (CT2) > Apporte 1 PC
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #15 · msg345135 · Mer 19 Déc 2007, 07:58 · Marsue51 (Moko Miss Archipel)
+Ouh lala quelle nuit je viens de passer ! Les loups qui hurlaient, des bruits bizarres, et les survivants qui cauchemardaient ! Et puis ce froid qui glace le sang.... Une horreur !
+
+Bon, la pêche c'est ennuyant au possible, du coup aujourd'hui j'vais aller chasser ! Ah oui et puis faut pas que j'oublie d'aider hilt à creuser son trou.... J'ai pas bien compris à quoi il servait ce trou d'ailleurs...
+
+[Jour 2 ]
+
+-"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+
+--- #16 · msg345160 · Mer 19 Déc 2007, 09:28 · erratum (Shaolanom)
+*Paralysée par le froid*
+
+JOUR 2 :
+
+-"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+
+--- #17 · msg345188 · Mer 19 Déc 2007, 10:43 · piratesdescaraibes (Shaolanana)
+jour 2
+
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #18 · msg345259 · Mer 19 Déc 2007, 11:51 · Romeya (Shaolanana)
+Jour 2 :
+
+Bon aller aujourd'hui c'est moi qui me charge de :
+
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+Enfin, si on trouve quelque chose à se mettre sous la dent !!!!
+
+--- #19 · msg345344 · Mer 19 Déc 2007, 13:15 · lesurvivant (Shaolanom)
+jour2:
+se sent de bonne humeur, malgré la fait qu'il ait froid
+il nous faut un abri pour nous abriter en attendant les secours
+c'est pourquoi je vais essayer de construire un abri
+1ére étape: chercher des gros bloc de glace
+part sur la banquise et voit un bloc de glace assez gros
+parfait
+Il essaya de le retirer mais un phoque vint
+salut toi
+Le phoque se mit a crier et deux ours se mirent devant lesurvivant
+Tien, euh salut vous. Gloupss
+Les ours attaquérent lesurvivant, mais un ours tomba a terre, Marsue l'avait tué et l'autre ours fuya
+Content de te voir, ca nous fera de la nourriture a ramener.
+Ils ramenerent l'ours mort au campement
+Tiens romeya, je vois que tu prépare la nourriture,tu peux nous préparer cette ours? il faut que je finisse de
+-"4.3" Construire un igloo (CT4) > Apporte 3 PC
+
+petit probléme, les paroles étaient attaché au pensée, donc je recommence
+
+--- #20 · msg345865 · Mer 19 Déc 2007, 21:13 · Bing (Inahoori et MJ RP)
+Jour 1:
+
+Gné ?
+
+Jour 2:
+
+-"4.0.0" Partir à la recherche d'un abri naturel (CT4) > Apporte 0 PC
+
+--- #21 · msg345892 · Mer 19 Déc 2007, 21:39 · ageofempires (Shaolanom)
+Jour 2:
+
+1.0.0" Etudier le mode de vie des phoques (CT1) > Apporte 0 PC
+
+--- #22 · msg345988 · Mer 19 Déc 2007, 22:46 · Zeery (Inahoderi)
+[Jour 3]
+
+Il fait trop froid ici !
+-"2.1" Taner des peaux de bêtes (CT2) > Apporte 1 PC
+
+--- #23 · msg345998 · Mer 19 Déc 2007, 22:52 · Romeya (Shaolanana)
+Jour 3 :
+
+Bon si j'ai bien compté l'autre jour, on est 10.........
+
+Ce qui veut dire que sur 32 personnes, y'en a 22 qui sont..... Et ben oui ils sont.......
+
+Lesurvivant passant par là et m'entendant chercher ce mot que je n'osais pas dire, balanca d'un coup :
+
+- MORTS..... ET OUI ILS SONT MORTS !!!! Mais pas toi.......
+
+Sniffffffff, les pauvres, je repris le dessus et décida qu'aujourd'hui j'allais :
+
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+
+Histoire de leur offrir une dernière demeure décente.....
+
+--- #24 · msg346012 · Mer 19 Déc 2007, 23:01 · Bing (Inahoori et MJ RP)
+Jour 3:
+
+Mmhh interessant ... alors ils font ça comme ça ... quand je dirais ça à ma femme ...
+
+-"1.0.0" Etudier le mode de vie des phoques (CT1) > Apporte 0 PC
+
+--- #25 · msg346021 · Mer 19 Déc 2007, 23:08 · zazaboum (Inahoderi)
+Le premier qui y touche pour en faire des boules de neige, je le "bouffe" ! *air méchant"
+
+JOUR 3 :
+
+-"0.0.2" Faire un bonhomme de neige (CTO) > Apporte 0 PC
+
+*garde un oeil, enfin deux, sur Lesurvivant et Hilt*
+
+--- #26 · msg346079 · Jeu 20 Déc 2007, 00:17 · piratesdescaraibes (Shaolanana)
+jour 3
+
+-"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+
+--- #27 · msg346147 · Jeu 20 Déc 2007, 06:27 · pisokel (Shaolanana)
+jour 3
+
+-"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+
+-"2.2.1" Construire des briques de glace (CT2) > Apporte 2 PC
+
+--- #28 · msg346161 · Jeu 20 Déc 2007, 07:50 · Marsue51 (Moko Miss Archipel)
+Aïe ! Aïe ! Aïe !
+Me suis foulée la cheville à courir derrière cet ours ! Heureusement que lesurv' était là pour m'aider à le ramener au campement....
+Bon aujourd'hui repos ! Après tout j'étais partie en vacances moi à la base !
+
+[Jour 3]
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #29 · msg346300 · Jeu 20 Déc 2007, 11:34 · rapadonf (Major Geek)
+jour 4 : dé = 6
+
+--- #30 · msg346307 · Jeu 20 Déc 2007, 11:44 · piratesdescaraibes (Shaolanana)
+jour 4
+
+-"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+
+--- #31 · msg346333 · Jeu 20 Déc 2007, 12:09 · zazaboum (Inahoderi)
+JOUR 4
+
+-"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+
+*pas envie de parler*
+
+--- #32 · msg346360 · Jeu 20 Déc 2007, 12:54 · Romeya (Shaolanana)
+Jour 4 :
+
+Bon ben moi aujourd'hui, je fais rien, que dal, niet, zéro.....
+
+Ah non, je sais ce que je peux quand même faire :
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #33 · msg346391 · Jeu 20 Déc 2007, 13:37 · Marsue51 (Moko Miss Archipel)
+Mince j'aurais bien été me promener en ramassant quelques végétaux mais y'a déjà quelqu'un qui y est parti !
+
+Bon ben du coup je vais remplacer un peu flashounette parce que j'ai l'impression qu'elle commence à fatiguer sur son rocher là haut.
+
+[Jour 4]
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #34 · msg346394 · Jeu 20 Déc 2007, 13:41 · Bing (Inahoori et MJ RP)
+Jour 4:
+
+Je me sens seul ... je vais me faire un ami.
+
+-"0.0.2" Faire un bonhomme de neige (CTO) > Apporte 0 PC
+
+--- #35 · msg346556 · Jeu 20 Déc 2007, 16:50 · lesurvivant (Shaolanom)
+jour3:
+Je ne fais rien
+
+jour4:
+bon j'ai pu récupérer 2 bloc de glace et un couteau je vais
+-"2.2.1" Construire des briques de glace (CT2) > Apporte 2 PC
+commence à tailler un bloc, mais le froid fait rester son couteau dans le bloc de glace
+et mince
+Personne n'a d'objets coupants?
+Tans pis, je taillerai la glace avec mes mains
+Finalement, il ne le fit pas et en se promenant, il vit un silex par terre
+Voyons voir, bien taillé pas trop givré parfait
+Il recommença a tailler le bloc de glace, mais le bloc ressemblait plus à....ben rien a vrai dire et le balança dans le vide, alias l'ours teigneux ce qui provoqua sa fureur et qu'il dut s'en aller .
+Note à moi même:Ne jamais recommencer
+Il rentra au campement, fatigué et blessé
+
+--- #36 · msg346578 · Jeu 20 Déc 2007, 17:01 · ageofempires (Shaolanom)
+Jour 4
+Construire un igloo (CT4) > Apporte 3 PC
+
+--- #37 · msg346868 · Jeu 20 Déc 2007, 19:55 · Hilt (Shaolanom)
+Jour III
+
+Je me suis réveillé difficilement vers 12H après un nuit à pleurer son ami le bonhomme de neige. J'ai mangé quelques petites racines rester sur une tableau fabriqué avec une tole et de la neige pour les pieds. Puis je me suis dirigé vers le bord de la banquise, pensant en finir, mais je me suis assis, pour réflechir. Puis euh je me souviens plus trop, j'ai du rester comme ça un heure ou deux. Et je me suis mis à chanter une chanson qu'un ami à moi chantait quand j'habitais dans cette immense manoir, qui avait, à l'intérieur, été repeind pour en faire un endroit pour les gens comme moi, un endroit où on enferme les gens qui ne sont pas comme les autres, les "FOUS". La chanson c'était 'Mamans les P'tits bateaux', puis j'ai écouté la musique sur un MP3 récupéré dans l'avion, jusqu'à se que je m'endorme. Je me suis réveillé en sursaut, j'ai fais un cauchemar, ce cauchemar que je fais à chaque fois que je ne tarde pas à explosé. J'était affollé, même si je ne connaissais personne ici je les aimais je ne ... Je .. je ... Je vais les tuer, les pendre un par un, les éventrer et leur bouffer le coeur.
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC puis dodo, puis PSYKOPATATE
+
+--- #38 · msg346880 · Jeu 20 Déc 2007, 20:08 · Hilt (Shaolanom)
+Jour IV
+
+Je n'ai pas dormi de la nuit, trop occuper à concocter un plan machiabélique pour exerminer mes compagnons. Je me suis assoupis cinq minutes près d'une butte à moins d'un kilomètre du camp. Je fut réveiller par un bruit, un bruit de phoques, de phoques qui s'entretuaient. C'est fou ce qu'elles sont cruelles ces petites bêtes. J'ai passé ma journée à les observer. Elles sont cruelles, malignes et vicieuses. En les obervant j'ai trouvé bien des manières des pouvoirs détruires mes compagnons. Mais cette étude m'a fatigué, je me repose et au réveille, je mettrai mon plan maquiabélique.
+
+-"1.0.0" Etudier le mode de vie des phoques (CT1) > Apporte 0 PC
+
+--- #39 · msg347434 · Ven 21 Déc 2007, 06:12 · pisokel (Shaolanana)
+[Jour 4]
+
+Rien faire
+
+[Jour 5]
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #40 · msg347439 · Ven 21 Déc 2007, 06:36 · Zeery (Inahoderi)
+[Jour 5]
+
+"4.2" Fabriquer un cerf-volant multicolore (CT4) > Apporte 2 PC
+
+--- #41 · msg347452 · Ven 21 Déc 2007, 07:15 · Hilt (Shaolanom)
+Jour V
+
+Je me suis réveillé tôt ce matin. Je pourrais mettre mon plan à execution mais j'ai encore besoin d'entrainement. Je ne doit pas raté un seul millimètre de mon plan, sinon il risque d'échouer. J'ai commencé par manger une barre céréale récuperée sur les lieux du crash. Ensuite j'ai creuser un tombe pour mes futurs victimes je ne sais pas trop combien de temps ça m'a pris. Puis j'ai vu un ours, un gros Ours. J'ai décidé de m'entrainer sur lui. Je me suis approché de lui discrètement, avec un lance-pierre, 4 pointes de tôle et une hache de fortune. J'ai pris un peu de neige et l'ai mis dans mon lance-pierre et l'ai lancé sur l'ours. Il s'est retourné, maintenant mon plan pouvait commencer. 1) L'immobiliser et faisant en sorte qu'il souffre. Pour ça j'ai armé mon lance-pierre avec une pointe, j'ai visé l'oeil. La pointe est passée juste à côté de l'ours. Il s'est précipité vers moi en chargeant. J'ai pris ma hache et je l'ai diriger vers l'ours. J'ai essayé de lui mettre un coup mais je l'ai raté. Il m'a envoyé volé à quelques mètres d'un seul coup de patte. Il m'a en même temps griffé une bonne partie du torse. J'étais en sang, entretenu par je ne sais quel désir de survie. J'ai dirigé une fois encore ma hache vers l'ous et je lui lancé. Je ne sais pas où elle s'est planté mais je l'ai entendu s'affaler sur la neige en pousant un cri d'agonie. Pendant que je sombrais dans l'inconcsience. La neige commençais à tomber. S'était le primtemps, il y avait une fille, juste en facce de moi, mais je ne voyais pas son visage. Et des explosions aussi, je lui criais de faire attention, qu'elle aurait dût rester chez elle que s'était moins dangeureux. Puis encore e toujours quand une explosion la atteint, je me réveille. Je pleurs, j'ai mal, que s'est t'il passé. Un ours est mort à mes pied. Je prend la hache qui lui à lacéré la gorge et le ramene au camp. Je rentre et certain on l'air étonné que je soit ici. Une question me hanta alors : Combien de temps n'étais-je pas resté moi même. ? Avais-je fais quelque chose de grave au moins qu'il m'en veuille ? J'ai trop mal je sombre vers l'inconcient.
+
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+-"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+
+--- #42 · msg347484 · Ven 21 Déc 2007, 08:28 · piratesdescaraibes (Shaolanana)
+jour 5
+
+-"2.2.2" Pêcher sous la banquise (CT2) > Apporte 2 PC
+
+--- #43 · msg347496 · Ven 21 Déc 2007, 08:49 · zazaboum (Inahoderi)
+L'igloo ne ve pas tenir ! Vous n'avez pas vu ? C'est la cata si il s'éffondre. Je vais le retaper un peu, mais J'AI FROID AUX MAINS !
+
+JOUR 5
+
+-"2.2.1" Construire des briques de glace (CT2) > Apporte 2 PC
+
+--- #44 · msg347590 · Ven 21 Déc 2007, 10:48 · Romeya (Shaolanana)
+Jour 5 :
+
+Bon j'suis en pleine forme, je vais tenter de :
+
+-"4.3" Construire un igloo (CT4) > Apporte 3 PC
+
+Aller j'me lance !!!!
+
+--- #45 · msg347700 · Ven 21 Déc 2007, 12:57 · lesurvivant (Shaolanom)
+jour 5
+l'igloo avance pas assez vite, je vais
+-"4.0.0" Partir à la recherche d'un abri naturel (CT4) > Apporte 0 PC
+oh, une caverne, il y a des peaux de bête dedans.
+Lesurvivant marcha et vit deux petits hommes en face de lui(les inuits)
+Salut, J E M'A P P E L E L E Survivant
+pas de réponse, ah si tiens, une lance qui atterit dans son épaule
+Aie.
+Il se battit contre les inuits, quand un ours arriva et les fit fuir, Lesurvivant arriva blessé et dit
+je vais
+-"0.0.2" Faire un bonhomme de neige (CTO) > Apporte 0 PC
+c'est moins dangereux
+Il le fit et commenca a passer sa rage dessus en lui donnant de grand coup de crosse(qu'il avait trouvé dans la caverne)
+
+--- #46 · msg347798 · Ven 21 Déc 2007, 15:44 · ageofempires (Shaolanom)
+Jour 5
+
+"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+"1.0.0" Etudier le mode de vie des phoques (CT1) > Apporte 0 PC
+
+--- #47 · msg347822 · Ven 21 Déc 2007, 16:11 · Bing (Inahoori et MJ RP)
+Jour 5:
+
+-"3.0" Chercher des objets coupants sur le crash (CT3) > Apporte 0 PC
+
+--- #48 · msg347964 · Ven 21 Déc 2007, 19:23 · Marsue51 (Moko Miss Archipel)
+[Jour 5]
+
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #49 · msg348311 · Sam 22 Déc 2007, 07:59 · rapadonf (Major Geek)
+jour 6 : dé = 5
+
+--- #50 · msg348335 · Sam 22 Déc 2007, 09:55 · Zeery (Inahoderi)
+[Jour 6]
+
+-"1.0.0" Etudier le mode de vie des phoques (CT1) > Apporte 0 PC
+
+--- #51 · msg348371 · Sam 22 Déc 2007, 10:57 · Marsue51 (Moko Miss Archipel)
+Bon d'après le calendrier que j'ai réussi à récupérer dans mon sac à main, aujourd'hui..... c'est le week-end !
+
+Et en plus week-end de Noel .... J'ai envie de m'amuser moi...
+
+Oh bah tiens et si je fabriquais un cerf volant ? Ce serait cool ! :cool:
+
+[jour 6]
+
+-"4.2" Fabriquer un cerf-volant multicolore (CT4) > Apporte 2 PC
+
+Vous venez jouer avec moi ?
+
+Attention ça glisse !!!!!!
+
+--- #52 · msg348450 · Sam 22 Déc 2007, 12:53 · Romeya (Shaolanana)
+Jour 6 :
+
+Bon ben pas grand chose à faire aujourd'hui, et vu que c'est pas la super forme, je vais rester ici et :
+
+-"2.1" Tanner des peaux de bêtes (CT2) > Apporte 1 PC
+
+--- #53 · msg348512 · Sam 22 Déc 2007, 13:56 · piratesdescaraibes (Shaolanana)
+jour 6
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #54 · msg348515 · Sam 22 Déc 2007, 14:04 · zazaboum (Inahoderi)
+J'ai trop froid, trop faim ! Il faut que je bouge et que je mange. Je pense que tout le monde appréciera, si je rentre avec ma proie.
+
+JOUR 6
+
+-"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+
+A tout à l'heure !
+
+Marsue je viendrais jouer quand nous aurons de quoi reprendre des forces. Romeya je vais te rapporter du travail.
+
+--- #55 · msg348587 · Sam 22 Déc 2007, 15:59 · Hilt (Shaolanom)
+Jour VI
+
+Oh ma tête. Qu'es ce qui s'est passé? Et puis pourquoi c'est si grand ici, ma cellule est plus petite normalement et mon lit, où qu'il est. Oh merdouille c'est vrai, j'me suis enfuie et l'avion s'est écrasé. 'Tin de nouille pourquoi je me suis évadé déjà. J'me rapelle même plus. Quelle horreur cette pièce est trop grande pour moi, elle me donne le tournis. Mais avant je vais aller voir Zeery voir si il peut me soigner. Oh il étudie les phoques, je vais pas le déranger. Et de toutes façon j'lui aurais dit quoi, j'aime pas parler au gens. Je vais laisser un petit mot devant son abri : "Zeery, c'est Hilt. T'as pas quelque chose contre les infections d'ours ou la douleur, parce que j'ai super mal à la où l'ours il m'a griffé? Si t'a quelque chose tu pourras me le donner merci." Oh je me souviens j'avais des bagages pour venir enfin un bagage. Je vais voir si je peux le récupérer. Après quelque minutes de marche. Merdouille il y a des gens, des Esquimaux on dirait. Qu-es ce que je vais faire? Je vais approcher discrètement. MON bagage, il est tout près. Allez 3...2..1.0, Ouf je l'ai, allez cours, plus vite, Ouf c'est bon il me retrouveront plus. Allez au camp. Re-après quelque minutes de marche. C'est bon je suis arrivé. Je vais regardé ce que j'ai dans mon bagage, je sais vraiment plus ce qu'il y a dedans. Des photos, des dizaines de photo. Des photos de moi et une fille, mais je sais plus qui c'est. Si j'ai revé d'elle, oh non, elle mourrait, emporté par une explosion. Non c'est mon imagination, c'est obligé, parce que la fille que j'ai revé je voyais pas son visage. Mais quand même, je suis sur, non, c'est pas possible. Bon je vais réfléchir dans mon igloo, parce que là j'ai la tête qui tourne, trop d'espace partout, je suis pas habitué. Mais ma pièce à moi, elle est trop grande, je vais la rapetisser. Je vais rajouter un tour de brique de glaces à l'intérieur. Quelques heures et découpages de briques plus tard. Finis. PPPPfffffiiioouuu, c'est toutes suite moins grand, j'ai laissé un entrée assez grande, c'est parfait. Non les photos dans mon sac, je vais les accrocher. Je sais pas pourquoi, mais j'en ressens le besoin, l'envie. Oh il commence à faire nuit et Zeery est toujours pas passé, j'espère qu'il est pas passé quand j'étais allé rechercher mon bagage sinon il va croire que je me suis moqué de lui. Bon allez dodo. Quand il s'endormit il crut entendre une voie, une toute petite voie qui me disait : "Hilt, rassure toi tout va bien. J'arrive." A ces mots et cette voie qui lui sembla familière, étais-ce celle de la fille de la photo, il ne le savait pas, mais il esquissa un sourire, et s'endormis paisiblement et sans médicaments pour la première fois depuis une période qui lui sembla être des siècles.
+
+-"2.2.1" Construire des briques de glace (CT2) > Apporte 2 PC
+
+[HS = Je vais bientôt écrire l'épisode 4 de Bermudes 747 (Mon 2nd journal.)]
+
+--- #56 · msg348626 · Sam 22 Déc 2007, 17:31 · Bing (Inahoori et MJ RP)
+Jour 6:
+
+Let's go to fouille (fouille, fouillen, verbe irrégulier) /o/
+
+-"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+-"2.2.2" Pêcher sous la banquise (CT2) > Apporte 2 PC
+
+--- #57 · msg349035 · Dim 23 Déc 2007, 10:38 · Romeya (Shaolanana)
+Jour 7 :
+
+C'est la pleine forme..... Aujourd'hui je vais faire un tour sur la banquise pour :
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+Et en meme temps, j'en profiterais pour :
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #58 · msg349042 · Dim 23 Déc 2007, 10:49 · Zeery (Inahoderi)
+[Jour 7]
+
+-"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+
+--- #59 · msg349076 · Dim 23 Déc 2007, 11:44 · lesurvivant (Shaolanom)
+jour7:
+je pete la forme
+Si j’allais
+-"3.0" Chercher des objets coupants sur le crash (CT3) > Apporte 0 PC
+pour préparer l’igloo
+Lesurvivant y alla et vit deux esquimaux
+Oh non
+Il s'avança discrètement et put récupérer un ciseau, un bout de tôle tranchant et un couteau assez long pour pouvoir tailler des blocs de glace. Alors qu'il s'en allait, il fit tomber le ciseau
+Gloups
+Les esquimaux chargèrent dans sa direction, lesurvivant s’en alla et se prit une lance dans l’épaule.
+Ca va pas la tête? cria-t-il
+IL se mit en colére et les esquimaux s'en allérent
+ne jamais m'embêter
+MAis quand il se retourna, il vit un ours
+Nonnnnnnnnnnnnnnnnnnnnnn
+il rentra en boitant au camp
+personne peut m'aider?
+
+--- #60 · msg349091 · Dim 23 Déc 2007, 11:59 · zazaboum (Inahoderi)
+Comme hier j'ai réussi à chasser, il faut enterrer la carcasse sous peine de voir arriver des charognards.
+
+JOUR 7
+
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+
+--- #61 · msg349093 · Dim 23 Déc 2007, 11:59 · Hilt (Shaolanom)
+Jour VII
+
+Froid, c'est le premier mot qui m'est venu à l'esprit en me réveillant. Il faisait plus froid que d'habitude aujourd'hui. Ou alors mon esprit me jouait encore un de ses sales tours. Mais bon, ainsi va la vie qui plus est celle d'un aliéné. Mais il faisait quand même froid. Avec quelques morceaux de tôles de l'appareil et des peaux de diverses bêtes, chassées par mes soins ou celle de mes camarades, j'ai décider de relooké l'intérieur de mon igloo. J'ai commencé par enlever les bout de chairs qui dépassaient avec un morceau de tôle. Mais se n'était pas suffisant j'ai tendu la peau du mieux que je pouvais et ai commencé à raclé la peau des animaux. Quand j'eus fini je les ai accroché sur la glace de l'igloo, tant de couleur, je n'étais pas habitué après ces années d'internement. Mais c'était jolie. J'aimais bien, son premier chez soi depuis des années, on ne pouvait que l'aimer. J'ai raccrocher de la fille, je ne savais toujours pas son nom, mais son visage m'était vraiment familier. Enfin pas son visage mais ses vêtements m'était courant, enfin il me semble je sais plus. Je dois avoir le cerveau en bouilli pour être aussi bête et fou. Je vais me reposer ça me fera du bien. S'était le primtemps, il y avait une fille, juste en face de moi, mais je ne voyais pas son visage, il était flou, mais moins que l'autre fois. On pouvait appercevoir les traits de son visages. Elle était plutôt belle, c'était la fille de la photo, j'en suis sûr maintenant. Il y a encore des explosions , mais plus violente, je lui criais de faire attention, qu'elle aurait dût rester chez elle que s'était moins dangeureux. Elle répondit qu'elle chose mais je n'ai pas compris quoi. Puis encore et toujours des explosions quand une explosion l'a atteint, je me réveille et cria ALINE. Encore ce rêve, d'où venai t'il qui était cette fille. C'était Aline, mais je ne connaissait aucune Aline. Qui était ce, une amie, ma petite amie, ma fiancé, ma femme ?? Je ne le savais pas. Avais-je un autre bagage, peu être, j'irais vérifier demain.
+
+-"2.1" Taner des peaux de bêtes (CT2) > Apporte 1 PC
+
+--- #62 · msg349108 · Dim 23 Déc 2007, 12:20 · piratesdescaraibes (Shaolanana)
+jour 7
+
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+-"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+
+--- #63 · msg349309 · Dim 23 Déc 2007, 16:43 · Bing (Inahoori et MJ RP)
+Jour 7:
+
+Berk O_o
+
+-"1.0.0" Etudier le mode de vie des phoques (CT1) > Apporte 0 PC
+
+--- #64 · msg349378 · Dim 23 Déc 2007, 19:09 · rapadonf (Major Geek)
+jour 8 : dé = 1
+
+--- #65 · msg349384 · Dim 23 Déc 2007, 19:23 · Marsue51 (Moko Miss Archipel)
+[Jour 7]
+
+-"2.2.2" Pêcher sous la banquise (CT2) > Apporte 2 PC
+
+[jour 8]
+
+-"0.0.2" Faire un bonhomme de neige (CTO) > Apporte 0 PC
+
+--- #66 · msg349434 · Dim 23 Déc 2007, 20:04 · Bing (Inahoori et MJ RP)
+Jour 8:
+
+Oh, une pelleteuse !
+
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+
+¬¬
+
+--- #67 · msg349435 · Dim 23 Déc 2007, 20:05 · lesurvivant (Shaolanom)
+jour8:
+je pars me détendre pres de l'avion
+Se rend a l'avion.
+Il ne reste plus rien, quelle dommage
+Quand un rrrrrrrr retentit dérierre lui
+Serait-ce mon ami l'ours?
+lesurvivant se retourna et se fit griffer le visage
+c'est bien lui,dit-il en s'enfuyant
+Il se met dans une caverne, l'ours passe mais dérriere lui, il entendit des paroles inconnus
+Pas les inuits
+En se retournant, il vit une tribu d'inuits, ce qui déclencha une baggare,au bout d'un moment le chef en eut marre et les inuits prirent une lance et la jetternet sur l'épaule de lesurvivant qui essaye de fuir, mais qui se fit ratrapper, ce qui lui valut de prendre des coups dans le nez, ils le laisserent rentrer
+Enfin
+Mais alors qu'il allait rentrer, un ours arriva le poursuivit et il rentra au camp, les habits déchirés
+J'ai froid, personne ne peut me donner quelque chose pour me réchauffer?
+Il vit alors des peaux de bête et en pris une pour se réchauffer, il commenca a confectionner des vêtements, mais il ne finissa pas et alla se coucher
+
+--- #68 · msg349473 · Dim 23 Déc 2007, 20:52 · Romeya (Shaolanana)
+Jour 8 :
+
+Bon aller je vais m'instruire quelque peu :
+
+-"1.0.0" Etudier le mode de vie des phoques (CT1) > Apporte 0 PC
+
+On sait jamais ça pourrait peut m'être bénéfique un jour......
+
+--- #69 · msg349486 · Dim 23 Déc 2007, 21:14 · piratesdescaraibes (Shaolanana)
+jour 8
+
+-"4.2" Fabriquer un cerf-volant multicolore (CT4) > Apporte 2 PC
+
+--- #70 · msg349505 · Dim 23 Déc 2007, 21:46 · Hilt (Shaolanom)
+Jour VIII
+
+S'était le primtemps, Aline est juste en face de moi, mais je voyais son visag pour le première fois en rêve. Elle avait des cheveux roux, pas un roux flachant, mais le roux qui virais au brun. C'est trait était fine et précis. Le plus beau visage qu'il m'a été permis de voir en ce monde. En voyant ce visage, on oubliait tout ces malheurs quelques instants. C'était la fille de la photo. Il y a encore des explosions je lui criais La même chose que d'habitude. Elle répondit qu'elle chose mais je n'ai pas encore compris. Puis encore et toujours des explosions quand une explosion l'a atteint. Je cours vers elle, ALINE NON, ne meurs pas. Elle respirais faiblement mais elle respirait. Je me réveilla brusquement. Elle était en vie et je sais pourquoi j'ai pris cet avion, enfin je pense. Je voulais la rejoindre où qu'elle soit. Mais il fallait que je me souvienne d'autre chose avant. Pourquoi avais-je été enfermé ? Comment avais-je atteris dans cet avion ? Qui étais-je avant d'être enfermé ? ... Pour ça j'ai décidé d'aller voir si dans l'avion il y avait quelque part des choses m'appartenant, des choses qui me ferai me souvenir d'autres choses. Dans l'avoin, il ne restait pas grand chose, comme si des pilleurs étaient passés. Les inuits que j'ai vu l'autre fois ? Probablement. Il ne me restait plus qu'une chose à faire, les retrouver. Mais j'avais faim et je m'étais réveillé tard. Et j'était quand même fatigué. Mais je devais trouver à manger. Tiens une plante, devrais y avoir des racines alors et une fois bouillis je pourrais manger. Bon retournons au camp maintenant. Oh lesurvivant est encore blessé, le pauvre, tiens en parlant de blessures, les miennes ne me font plus mal, vraiment efficace la piqure. Allez dodo maintenant.
+
+-"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+
+--- #71 · msg349506 · Dim 23 Déc 2007, 21:47 · Zeery (Inahoderi)
+[Jour 8]
+
+-"2.2.2" Pêcher sous la banquise (CT2) > Apporte 2 PC
+
+--- #72 · msg350023 · Lun 24 Déc 2007, 18:04 · Romeya (Shaolanana)
+Jour 9 :
+
+Ras le bol de trainer sur cette banquise, aujourd'hui je retourne :
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+Peut être qu'on me verra enfin et que je pourrais rentrer chez moi !!!
+
+Aller siouplé........ Y'a quelqu'un........? ? ? Vous êtes où mes sauveurs ....? ? ?
+
+--- #73 · msg350025 · Lun 24 Déc 2007, 18:05 · lesurvivant (Shaolanom)
+Jour9:
+Lesurvivant avait fini ses peaux de bête pendant la nuit, mais il se sentait en forme malgré cela .
+Enfin fini.
+Il regarda le campement.
+L’igloo est trop petit, je vais en construire un autre
+Va chercher des blocs de glace, les tailles et essaye de faire un igloo.
+Ca avance drôlement vite, je vais préparer la déco quand même, je vais chercher quelques objets sur le site de crash
+Lesurvivant alla sur le site de crash, il ne vit rien ni Inuits ni ours, il put prendre quelques objets et rentra .
+Hum, bizarre, personne ne m’a attaqué aujourd’hui pensa-t-il
+Jusqu'à ce que (hélas, ça devait arriver) des Inuits arrivent et l’assène de coup, l’un d’eux s’approcha et lui donna un grand coup sur la nuque, ce qui le fit tomber a terre il se réveilla dans une grotte avec un horrible mal de tête, mais alors qu’il se remettait de ses émotions, un ours se dressa devant lui
+Tu veux m’attaquer hein ? Tu vas voir
+Il prit son couteau et se battit contre l’ours, il rentra au camp en sang et se reposa un peu, puis il reprit ses occupations
+Pourquoi ai-je voulu
+-"4.3" Construire un igloo (CT4) > Apporte 3 PC
+
+--- #74 · msg350032 · Lun 24 Déc 2007, 18:16 · Marsue51 (Moko Miss Archipel)
+[jour 9]
+
+-"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+
+-"2.1" Taner des peaux de bêtes (CT2) > Apporte 1 PC
+
+--- #75 · msg350069 · Lun 24 Déc 2007, 19:29 · Zeery (Inahoderi)
+[Jour 9]
+
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+-"4.2" Fabriquer un cerf-volant multicolore (CT4) > Apporte 2 PC
+
+--- #76 · msg350078 · Lun 24 Déc 2007, 20:04 · Bing (Inahoori et MJ RP)
+Jour 9:
+
+J'ai une faim de loup ... polaire
+
+-"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+
+--- #77 · msg350253 · Mar 25 Déc 2007, 13:28 · rapadonf (Major Geek)
+jour 10 : dé = 3
+
+--- #78 · msg350254 · Mar 25 Déc 2007, 13:31 · zazaboum (Inahoderi)
+JOUR 9
+
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+JOUR 10
+
+-"2.2.1" Construire des briques de glace (CT2) > Apporte 2 PC
+
+ps : j'ai oublié de noter le jour pour le jour 8 !!
+
+--- #79 · msg350270 · Mar 25 Déc 2007, 14:32 · zazaboum (Inahoderi)
+Je suis épuisééééééééééééeee !!! par tout ce que j'ai fait ces jours derniers !
+Alors aujourd'hui RIEN !
+
+JOUR 8
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+A votre tour m'sieurs-dames !
+
+--- #80 · msg350304 · Mar 25 Déc 2007, 16:22 · Romeya (Shaolanana)
+Jour 10 :
+
+Bon étant donné qu'aucun navire est passé dans le coin pour nous sauver, aujourd'hui je pars :
+
+-"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+
+Ben oui, faut bien mangé quand même....... Reste a savoir si je vais réussir à en chopper un, avant que lui me choppe !
+
+--- #81 · msg350385 · Mar 25 Déc 2007, 19:06 · Zeery (Inahoderi)
+[Jour 10]
+
+-"4.2" Fabriquer un cerf-volant multicolore (CT4) > Apporte 2 PC
+
+--- #82 · msg350441 · Mar 25 Déc 2007, 20:30 · piratesdescaraibes (Shaolanana)
+jour 9
+
+-"1.0.0" Etudier le mode de vie des phoques (CT1) > Apporte 0 PC
+
+jour 10
+
+-"2.2.2" Pêcher sous la banquise (CT2) > Apporte 2 PC
+
+--- #83 · msg350454 · Mar 25 Déc 2007, 21:00 · Bing (Inahoori et MJ RP)
+Jour 10:
+
+Moi qui suis jamais malade d'habitude ... une petite infusion arrangera ça .... atcha !
+
+-"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+
+--- #84 · msg350658 · Mer 26 Déc 2007, 11:35 · Zeery (Inahoderi)
+[Jour 11]
+
+-"2.2.2" Pêcher sous la banquise (CT2) > Apporte 2 PC
+
+--- #85 · msg350661 · Mer 26 Déc 2007, 11:55 · lesurvivant (Shaolanom)
+jour10:
+Lesurvivant se reveilla lentement, il vit une lance a côté de lui et une idée lui vint a l'esprit
+je vais
+-"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+Il prit sa lance et s'approcha de Bing, mais il la rata et s'enfuit.
+Raté, je vais essayer de dresser un ours pour le tuer.
+Il partit et vit un ours.
+petit,petit, regarde le poisson que je t'améne, je vais le mettre dans l'igloo de bing et tu iras l'attaquer, d'accord?
+L'ours se jeta sur lesurvivant, mais des inuits, surement attiré par le bruit, vinrent, ce qui mit lesurvivant en colére, ce dernier prit sa lance et tira, elle atterit sur un inuit, l'ours et les inuits attaquérent lesurvivant, qui s'enfuit de justessse, pour retourner dans son igloo préparer un autre coup fourré
+
+--- #86 · msg350667 · Mer 26 Déc 2007, 12:09 · piratesdescaraibes (Shaolanana)
+jour 11
+
+-"4.2" Fabriquer un cerf-volant multicolore (CT4) > Apporte 2 PC
+
+--- #87 · msg350670 · Mer 26 Déc 2007, 12:15 · lesurvivant (Shaolanom)
+jour11:
+lesurvivant avait passé une nuit blanche a réfléchir a la manière de s'emparer du camp ou de tuer quelqu’un, il s'était décidé a tuer bing, mais il avait besoin de matériel, il a cassé sa lance hier en s'entraînant contre le bonhomme de neige, et ce n'est pas avec un couteau qu'il tuera quelqu’un, il se souvint avoir vu une grotte avec du matériel de chasse dedans.
+Oh non, tout cela est aux Inuits, mais je n'ai pas envie d'y retourner
+(Réfléchis)
+Bon ben tans pis.
+Il y alla, et vit des lances
+(Long silence)
+J'y vais? Je n’y vais pas?
+bon j'y vais,
+Il s'enfuit avec deux lances, mais tomba nez à nez avec un ours.
+(Court silence)
+mais lesurvivant attaqua l'ours, il se battit contre lui, et rentra au camp, les habits déchirés (ben comme d'habitude en fait) et se dit
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+c’est mieux, et je pourrai réfléchir plus facilement
+[hrp] aussi fou que hilt, j'espére que c'est qu'une crise et que je tuerai personne[hrp]
+
+--- #88 · msg350737 · Mer 26 Déc 2007, 13:55 · zazaboum (Inahoderi)
+Aujourd'hui je vais faire mumuse un peu ! *ne pas oublier les moufles*
+
+JOUR 11
+
+-"0.0.2" Faire un bonhomme de neige (CTO) > Apporte 0 PC
+
+--- #89 · msg350749 · Mer 26 Déc 2007, 14:23 · Romeya (Shaolanana)
+Jour 11 :
+
+Bon aujourd'hui, je retourne :
+
+-"1.0.0" Etudier le mode de vie des phoques (CT1) > Apporte 0 PC
+
+J'ai pas eu le temps de tout voir l'autre jour.......... Et en plus j'avais trop froid !!!!
+
+--- #90 · msg351014 · Mer 26 Déc 2007, 20:17 · Bing (Inahoori et MJ RP)
+Jour 11:
+
+Alors comme ça Lesurvivant ... Heureusement qu'il vise comme un pied, mais on en sait jamais ... il pourrait se tuer ... accidentellement
+
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+
+--- #91 · msg351194 · Mer 26 Déc 2007, 23:58 · rapadonf (Major Geek)
+jour 12 : dé = 6
+
+--- #92 · msg351197 · Jeu 27 Déc 2007, 00:02 · Bing (Inahoori et MJ RP)
+Jour 12:
+
+Vais faire une bonhomette de neige pour tromper ma solitude ¬¬
+
+-"0.0.2" Faire un bonhomme(tte) de neige (CTO) > Apporte 0 PC
+
+--- #93 · msg351199 · Jeu 27 Déc 2007, 00:03 · zazaboum (Inahoderi)
+JOUR 12 : flemme aigüe sur le RP
+
+-"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+
+--- #94 · msg351213 · Jeu 27 Déc 2007, 00:20 · lesurvivant (Shaolanom)
+jour12:
+se reveille et sent qu'il fait froid
+Ah!!!!,mon igloo s'est effondré, je vais
+-"2.2.1" Construire des briques de glace (CT2) > Apporte 2 PC pour le refaire
+Commence a tailler un bloc de glace et a une idée
+niakniak
+Prend un bloc de glace, et se dirige vers l'igloo de bing, le lance, mais il n' y a aucun bruit
+Il n'est pas la? grrrrrr
+Repars tailler les bloc de glace, et voit bing faire un bonhome de neige
+humhum, je peut peut etre le tuer maitenant, mais comment faire
+(réflechis)
+mais oui, je vais lui proposer de m'aider et je le tuerai a coup de brique de glace dans la g***
+Va proposer a bing de l'aider
+
+Reviens
+Bon il a refusé, je fini mes blocs et je vais le tuer
+
+Quand il a fini ses blocs
+alors je prend ma lance et je le tue en la lui lancant dans le dos.
+s'approche de bing, attend qu'il soit immobile et tire, mais bing, qui trouvait qu'il manquait une chose a son bonhome de neige partit réfléchir plus loin, la lance se retrouva coincé sur le nez du bonhome de neige, Lesurvivant commenca a construire son igloo pour s'occuper et quand bing revint, prit son couteau et le lanca, mais celui-ci passa a ras du nez de bing, lesurvivant retourna a l'avion et trouva un couteau suisse
+oh comment ca marche?
+essaye de débloquer le couteau
+ca marche pas
+met son oeil dedans, et entend un cling
+Aie, mon oeil, mon oeil, monnnnnnnn oeilllllllllllllllllllllllllllll
+Lesurvivant, dans un mouvement de folie coura, il se fit vite remarquer et rattraper par un ours, mais il coura encore plus vite, si bien que l'ours ne le suivait plus, il tomba nez a nez avec un inuits, mais ne s'arreta pas, il rentra au campement avec un bandage en tissu(trouvé dans l'avion) sur l'oeil et alla se coucher.
+
+--- #95 · msg351218 · Jeu 27 Déc 2007, 00:25 · Romeya (Shaolanana)
+Jour 12 :
+
+Bon c décidé, aujourd'hui je vais :
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+J'ai bien le droit..... Non !
+
+--- #96 · msg351320 · Jeu 27 Déc 2007, 08:09 · Marsue51 (Moko Miss Archipel)
+[jour 10]
+
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+
+[jour 11]
+
+*rien*
+
+[jour 12]
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #97 · msg351520 · Jeu 27 Déc 2007, 15:02 · piratesdescaraibes (Shaolanana)
+jour 12
+
+-"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+
+--- #98 · msg351743 · Jeu 27 Déc 2007, 19:17 · Romeya (Shaolanana)
+Jour 13 :
+
+Aujourd'hui, c'est excursion.....
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+Et j'ai bien l'impression que certains pètes les plombs....... Donc aller voir ailleurs ce qui s'y passe me fera le plus grand bien !
+
+--- #99 · msg351753 · Jeu 27 Déc 2007, 19:24 · zazaboum (Inahoderi)
+J'y retourne, nous avons presque fini de manger la grosse bestiole pleine de poils !
+
+JOUR 13
+
+-"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+
+--- #100 · msg351764 · Jeu 27 Déc 2007, 19:30 · lesurvivant (Shaolanom)
+jour13:
+lesurvivant se reveilla avec un atroce mal de tête, il mit du temps avant de se souvenir que l'avion s'est crashé et qu'il a essayé de tuer quelqun
+oh non, j'espére que personne n'a rien
+se regarde dans un bloc de glace qui fait miroir et s'apercoit qu'il a un bandeau sur l'oeil et les vetements déchirés
+oh non, je croyais que c'était un reve.
+se retourne
+ah, mon igloo ne tient pas et mes objets pour tailler la glace y sont passé, je vais
+-"3.0" Chercher des objets coupants sur le crash (CT3) > Apporte 0 PC
+Part sur le site de crash et voit un couteau
+ca devrait aller
+Se rend au camp et recommence a tailler les blocs de glace
+
+(un peu plus tard)
+
+Fini, je vais me dégourdir les jambes, j'ai encore les blocs a placer sur l'igloo
+part et tombe sur un ours, l'ours se jeta sur lesurvivant mais tomba par terre, zazaboum l'avait tué pendant qu'il s'attaquait a lesurvivant
+merci zaza, je t'aide a le ramener au camp?
+aide zaza a le ramener au camp et va finir son igloo.
+fini, je pourrai dormir au chaud dans mes peaux de bêtes moi[./color]
+édit: grrrrr stupide faute qui me force a recommencer
+
+--- #101 · msg351767 · Jeu 27 Déc 2007, 19:37 · piratesdescaraibes (Shaolanana)
+jour 13
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #102 · msg351770 · Jeu 27 Déc 2007, 19:38 · lesurvivant (Shaolanom)
+jour13:
+lesurvivant se reveilla avec un atroce mal de tête, il mit du temps avant de se souvenir que l'avion s'est crashé et qu'il a essayé de tuer quelqun
+oh non, j'espére que personne n'a rien
+se regarde dans un bloc de glace qui fait miroir et s'apercoit qu'il a un bandeau sur l'oeil et les vetements déchirés
+oh non, je croyais que c'était un reve.
+se retourne
+ah, mon igloo ne tient pas et mes objets pour tailler la glace y sont passé, je vais
+-"3.0" Chercher des objets coupants sur le crash (CT3) > Apporte 0 PC
+Part sur le site de crash et voit un couteau
+ca devrait aller
+Se rend au camp et recommence a tailler les blocs de glace
+
+(un peu plus tard)
+
+Fini, je vais me dégourdir les jambes, j'ai encore les blocs a placer sur l'igloo
+part et tombe sur un ours, l'ours se jeta sur lesurvivant mais tomba par terre, zazaboum l'avait tué pendant qu'il s'attaquait a lesurvivant
+merci zaza, je t'aide a le ramener au camp?
+aide zaza a le ramener au camp et va finir son igloo.
+fini, je pourrai dormir au chaud dans mes peaux de bêtes moi
+
+--- #103 · msg351781 · Jeu 27 Déc 2007, 19:51 · Bing (Inahoori et MJ RP)
+Jour 13:
+
+-"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+-"2.1" Taner des peaux de bêtes (CT2) > Apporte 1 PC
+
+--- #104 · msg351821 · Jeu 27 Déc 2007, 20:55 · Marsue51 (Moko Miss Archipel)
+Moi j'ai la flemme, j'ai la flemme, j'ai la flemme et euh..... j'ai la flemme !
+
+Alors je joue !
+
+[jour 13]
+
+-"4.2" Fabriquer un cerf-volant multicolore (CT4) > Apporte 2 PC
+
+--- #105 · msg352060 · Ven 28 Déc 2007, 01:25 · Zeery (Inahoderi)
+[Jour 13]
+
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+
+--- #106 · msg352195 · Ven 28 Déc 2007, 10:28 · rapadonf (Major Geek)
+jour 14 : dé = 5
+
+--- #107 · msg352203 · Ven 28 Déc 2007, 10:45 · Zeery (Inahoderi)
+[Jour 14]
+
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+
+--- #108 · msg352268 · Ven 28 Déc 2007, 12:25 · Romeya (Shaolanana)
+Jour 14 :
+
+Aujourd'hui je m'occupe d'aller :
+
+-"2.2.2" Pêcher sous la banquise (CT2) > Apporte 2 PC
+
+Ca changera de l'ours......... !
+
+--- #109 · msg352270 · Ven 28 Déc 2007, 12:34 · Marsue51 (Moko Miss Archipel)
+Me sents aventurière moi aujourd'hui....
+
+[jour 14]
+
+-"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+
+--- #110 · msg352379 · Ven 28 Déc 2007, 14:47 · lesurvivant (Shaolanom)
+jour14:
+comme je sens que j'ai de la chance, je vais
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+aujourd'hui
+part et regarde au loin
+
+(Plus tard)
+rien, je me demande ce que je vais faire maitenant
+réfléchis
+ah j'ai peut etre une idée, je vais améliorer mon igloo
+part sur la banquise
+oh un phoque.
+suit le phoque jusqu'a dans l'eau, mais entend un grognement derriere lui.
+Un ours, l'ours qui me veut du mal.
+prend sa lance, se retourne et vise l'ours, mais rate
+aie, je devrais apprendre a viser.
+l'ours se jeta sur lesurvivant, il rentra au camp en boitant et s'installa dans son igloo pour l'achever
+
+--- #111 · msg352473 · Ven 28 Déc 2007, 16:39 · Bing (Inahoori et MJ RP)
+Jour 14:
+
+-"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+-"2.1" Tanner des peaux de bêtes (CT2) > Apporte 1 PC
+
+--- #112 · msg352526 · Ven 28 Déc 2007, 18:18 · piratesdescaraibes (Shaolanana)
+jour 14
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #113 · msg352934 · Sam 29 Déc 2007, 01:05 · rapadonf (Major Geek)
+jour 15 : dé = 3
+
+--- #114 · msg352937 · Sam 29 Déc 2007, 01:11 · Bing (Inahoori et MJ RP)
+Jour 15:
+
+-"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+
+--- #115 · msg352953 · Sam 29 Déc 2007, 01:43 · Romeya (Shaolanana)
+Jour 15 :
+
+Aller courage ma fille, on y retourne !!!!
+
+Je vais bien finir par y arriver......
+
+-"4.4" Chasser l'ours polaire (CT4) > Apporte 4 PC
+
+--- #116 · msg352962 · Sam 29 Déc 2007, 01:52 · Zeery (Inahoderi)
+[Jour 15]
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #117 · msg353049 · Sam 29 Déc 2007, 10:14 · Zeery (Inahoderi)
+Je me présente au poste de chef du village...
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"2.1" Taner des peaux de bêtes (CT2) > Apporte 1 PC
+-"2.1" Taner des peaux de bêtes (CT2) > Apporte 1 PC
+-"4.2" Fabriquer un cerf-volant multicolore (CT4) > Apporte 2 PC
+-"1.0.0" Etudier le mode de vie des phoques (CT1) > Apporte 0 PC
+-"3.3" Chercher des végétaux sous la neige (CT3) > Apporte 3 PC
+-"2.2.2" Pêcher sous la banquise (CT2) > Apporte 2 PC
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+-"4.2" Fabriquer un cerf-volant multicolore (CT4) > Apporte 2 PC
+-"4.2" Fabriquer un cerf-volant multicolore (CT4) > Apporte 2 PC
+-"2.2.2" Pêcher sous la banquise (CT2) > Apporte 2 PC
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+-"1.1" Creuser une tombe dans la neige (CT1) > Apporte 1 PC + 1 PA
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #118 · msg353107 · Sam 29 Déc 2007, 11:52 · lesurvivant (Shaolanom)
+oh non
+j'avais envie de continuer(pour les rp, pas pour me présenter) bon je regarde et je viendrai éditer
+édit: j'ai fait ca sur word, enlevé ce qui ne collait pas aux actions et il te reste:
+L'handicapé mental en rémission ou l'Arbitre international de lutte gréco-romaine
+j'attend l'avis des autres et je posterai ma réponse
+
+--- #119 · msg353356 · Sam 29 Déc 2007, 16:25 · lesurvivant (Shaolanom)
+houhou, quelqun est la?
+il faut deviner la profession de zeery
+allez, on se motive
+
+--- #120 · msg353363 · Sam 29 Déc 2007, 16:39 · rapadonf (Major Geek)
+Oui oui, j'ai été un peu lent mais assez occupé aujourd'hui
+
+Zeery est éligible, tous à vos votes.
+
+Bonne chance.
+
+--- #121 · msg353436 · Sam 29 Déc 2007, 17:59 · Bing (Inahoori et MJ RP)
+Moi je dirais plutôt Syndicaliste dans le transport routier
+
+--- #122 · msg353441 · Sam 29 Déc 2007, 18:04 · lesurvivant (Shaolanom)
+oups, j'ai oublié cette proposition
+j'ai copié coller sur word, mais ta propostion était tout en bas et j'ai rien vu
+bon alors je te suis
+en espérant que tu te trompe pas
+Syndicaliste dans le transport routier
+
+--- #123 · msg353742 · Sam 29 Déc 2007, 23:19 · Marsue51 (Moko Miss Archipel)
+Pour l'arbitre international de lutte : elle aurait fait 4 actions en plus, c'est beaucoup !
+
+Pour le syndicaliste du transport routier : 3 actions en plus, ce qui est pas mal aussi.
+
+Donc je dirais plutot : l'handicapé mental en rémission qui colle parfaitement ! (pas à ton caractère Zeery hein )
+
+--- #124 · msg353958 · Dim 30 Déc 2007, 11:42 · piratesdescaraibes (Shaolanana)
+je dirais qu'il es Syndicaliste dans le transport routier
+
+--- #125 · msg354468 · Dim 30 Déc 2007, 20:57 · zazaboum (Inahoderi)
+Ce qui colle le mieux :
+
+Syndicaliste dans le transport routier
+
+Sinon bravo pour toutes ces tâches effectuées.
+
+--- #126 · msg354477 · Dim 30 Déc 2007, 21:10 · Romeya (Shaolanana)
+Alors pour moi ce sera...............
+
+L'handicapé mental en rémission
+
+C ce qui colle le plus par rapport aux PC obtenus.....
+
+--- #127 · msg354498 · Dim 30 Déc 2007, 21:50 · rapadonf (Major Geek)
+Il manque encore Hilt, pisokel & ageofempires qui ne se sont pas exprimés !
+
+Pour le moment ça nous fait 4 voix pour syndicaliste et 2 pour handicapé.
+
+--- #128 · msg355098 · Lun 31 Déc 2007, 18:45 · Hilt (Shaolanom)
+DSl fete de nowel.
+
+Je dirai l'handicapé mental en rémission
+
+--- #129 · msg359059 · Sam 05 Jan 2008, 00:52 · rapadonf (Major Geek)
+Excusez moi pour le retard
+
+Les votes sont clos malgré l'absence des bulletins de pisokel et angeofempires.
+
+Nous avons donc 4 voix pour Syndicaliste dans le transport routier contre 3 voix pour Handicapé mental en rémission.
+
+Zeery emporte donc sa première partie car elle était bien l'handicapé mental en rémission.
+
+Félicitation Zeery pour avoir retrouvé aussi rapidement tes esprits.
+
+RDV à tous pour la prochaine partie.
+
+--- #130 · msg359090 · Sam 05 Jan 2008, 01:10 · Zeery (Inahoderi)
+Youpi j'ai gagné !
+
+--- #131 · msg359100 · Sam 05 Jan 2008, 01:18 · Bing (Inahoori et MJ RP)
+Bravissimo Zeery !
+Tu caches bien ton jeu
+
+Par contre avec un individu pareil comme chef je sais pas trop si on va s'en sortir
+
+--- #132 · msg359103 · Sam 05 Jan 2008, 01:19 · Zeery (Inahoderi)
+gné !
+
+--- #133 · msg359110 · Sam 05 Jan 2008, 01:25 · Bing (Inahoori et MJ RP)
+Huhu c'est bien ce que je disais on est pas sortis ... Aubergiste ! Une pinte siouplé !
+
+--- #134 · msg359176 · Sam 05 Jan 2008, 02:31 · Romeya (Shaolanana)
+Je l'savais, je l'savais, je l'savais !!!!!
+
+En tout cas Bienvenue au nouveau Chef....
+
+Mais on est pas barrés !
+
+Qu'est-ce qu'elle va vouloir qu'on fabrique.... ? Des camisoles en peau d'ours.......
+
+--- #135 · msg359184 · Sam 05 Jan 2008, 02:52 · Zeery (Inahoderi)
+Et pis d'abord je suis en rémission !!
+
+--- #136 · msg359199 · Sam 05 Jan 2008, 04:44 · rapadonf (Major Geek)
+va falloir attendre laprochaine partie pour être en re-mission
+
+--- #137 · msg359224 · Sam 05 Jan 2008, 08:43 · Zeery (Inahoderi)
+^^
+J'attends, j'attends
+
+--- #138 · msg359329 · Sam 05 Jan 2008, 12:35 · pisokel (Shaolanana)
+Bonne Année à tous et Félicitations au nouveau Chef.
+
+Excusez
+
+J'étais allé faire du plongé et je m'étais garé quelque part au fond de la mer que j'ai passé la fin d'année dans le royaume des sirènes et des baleines (c'était fantastique )
+
+Ok, je crois que j'aurais plus beaucoup de temps pour les prochains jeux mais en tout cas ça fait plaisir et surtout bon jeu à tous pour les prochaines parties.
+
+--- #139 · msg359399 · Sam 05 Jan 2008, 13:59 · Marsue51 (Moko Miss Archipel)
+Alors.... vous auriez dû me faire confiance piratesdescaraibes et zaza.... d'autant que c'était moi le syndicaliste du transport routier !
+
+Bravo Zeery, chouette métier !
+
+--- #140 · msg359427 · Sam 05 Jan 2008, 14:42 · lesurvivant (Shaolanom)
+je me demande pourquoi j'ai suivi l'avis de bing
+félication, et vivement la prochaine partie
+
+--- #141 · msg359538 · Sam 05 Jan 2008, 17:56 · Bing (Inahoori et MJ RP)
+Personne t'a obligé

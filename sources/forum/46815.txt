@@ -1,0 +1,470 @@
+# [Solution Quête] Au voleur !
+
+forum: Le journal du zéro
+source: http://forum.650km.com/index.php?topic=46815.0
+messages: 6 (captures lues : 7)
+
+--- #0 · msg571027 · Sam 04 Oct 2008, 08:23 · Le Vieux Sage (Modérateur)
+[image http://i220.photobucket.com/albums/dd57/Soliante/650/lanterne-1.gif]
+
+[Citation de: Important]
+
+> [image http://media.650km.com/media/7/data/actions/161/15932414.gif]
+
+> Cette quête se déroule intégralement sur Namoha.
+> Le joueur doit donc avoir achever la quête Mon rêve était trop beau pour la réaliser.
+
+► Le joueur ira sur la case D7 de Namoha (rocher pourpre).
+
+► Une action sera alors visible : Ramasser le bras squelettique.
+
+[image http://media.650km.com/media/7/data/actions/289/2986905.gif]
+► Il gagnera 1 « Parchemin brillant ».
+[image http://media.650km.com/media/7/data/objets/479/34711438.gif]
+
+[]
+
+> J'ai suivi le capitaine dans toutes ses aventures mais là je m'y refuse.
+> Agdjindan m'a confié que même le second commence à avoir peur de ses réactions, depuis qu'il a trouvé cette lanterne qui ne s'éclaire que dans certaines salles lointaines du vieux temple, il s'enfonce de plus en plus dans un délire malsain.
+> La semaine dernière personne n'a voulu le suivre dans cette salle d'où provenait ce terrible grognement, lui, bien sûr est entré puis est réapparu quelques heures plus tard un sac plein de trésor!
+> Il n'a pas voulu nous montrer ses trouvailles! Il a juste dit « Si vous voulez vous enrichir il vous faudra passer la bête! Celui qui a ce courage peut emprunter la lanterne éternelle ».
+> Personne n'a voulu lui prendre la lanterne, mais moi je l'ai fais à son insu! Pas pour trouver ces trésors inconnus, mais pour éviter qu'il nous force à retourner dans ce lieu maudit de Dieu.
+
+> J'ai démonté la lanterne en 4 morceaux que j'ai dispersés sur cette île. J'ai jeté un morceau dans les marais, un autre a été dévoré par un animal bizarre, je me suis débarrassé du troisième mais je ne me souviens plus où, et le dernier je l'ai mis en lieu sûr.
+
+> Le rocher pourpre me sert de lieu de refuge le temps de trouver mieux.
+> Celui qui lira ces mots doit savoir que retrouver cette lanterne vous apportera la richesse et la folie !
+
+> Je suis damné et j'accepte mon sort...
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+[]
+
+> [...] J'ai jeté un morceau dans les marais [...]
+
+► En se rendant sur une case de marais, le joueur verra l'action Fouiller dans le marais.
+
+[image http://media.650km.com/media/7/data/actions/287/4073742.gif]
+► Il gagnera 1 « Cage de la lanterne ».
+[image http://media.650km.com/media/7/data/objets/474/8487101.gif]
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+[]
+
+> [...] un autre a été dévoré par un animal bizarre [...]
+
+► En se rendant sur une case de marais, le joueur verra l'action Chasser un animal bizarre.
+
+[image http://media.650km.com/media/7/data/actions/288/91153480.gif]
+► Il devra alors tuer un crocodile cornu.
+
+► Au cours de ses chasses, il pourra rencontrer :
+
+[]
+
+> [image http://media.650km.com/media/7/data/animaux/73/65732182.gif]Crocodile cornu
+> Gains :
+> • 100 viandes
+> • 50 pièces de cuir
+> • 100 os
+> • 50 amidons
+> • 50 opales
+> • 1 anneau de maintien [objet de quête]
+> • 200 points d'aventure
+
+> __________
+
+> [image http://media.650km.com/media/7/data/animaux/74/53918278.gif]Araignée à 20 pattes
+> Gains :
+> • 1 viande
+> • 2 points d'aventure
+
+> __________
+
+> [image http://media.650km.com/media/7/data/animaux/75/64831357.gif]Renard cyclope
+> Gains :
+> • 25 viandes
+> • 10 points d'aventure
+> • 5 flèches
+
+> __________
+
+> [image http://media.650km.com/media/7/data/animaux/76/63433037.gif]Oie avec des dents
+> Gains :
+> • 5 viandes
+> • 5 os
+> • 1 point d'aventure
+
+> __________
+
+> [image http://media.650km.com/media/7/data/animaux/77/89389087.gif]Nasique bleu
+> Gains :
+> • 30 viandes
+> • 5 flèches doum-doum
+> • 15 points d'aventure
+
+► Il gagnera 1 « Anneau de maintien ».
+[image http://media.650km.com/media/7/data/objets/475/59053241.gif]
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+[]
+
+> [...] je me suis débarrassé du troisième mais je ne me souviens plus où [...]
+
+► Sur la pirogue de Haka (en F9 sur Namoha), le joueur pourra échanger 500 points contre 1 miroir réfléchissant.
+
+[image http://media.650km.com/media/7/data/actions/286/93606187.gif]
+► Il gagnera 1 « Miroir réfléchissant ».
+[image http://media.650km.com/media/7/data/objets/477/2855719.gif]
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+[]
+
+> [...] et le dernier je l'ai mis en lieu sûr [...]
+
+► Une fois les 3 éléments précédents rassemblés, le joueur pourra retourner au rocher pourpre effectuer l'action Fouiller le rocher pourpre.
+
+[image http://media.650km.com/media/7/data/actions/292/29193237.gif]
+► Il gagnera 1 « Porte flamme ».
+[image http://media.650km.com/media/7/data/objets/476/63205663.gif]
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+► Le joueur pourra alors assembler sa « Lanterne éternelle », dans l'onglet Objets de la page Fabrication, achevant ainsi cette quête.
+
+[image http://media.650km.com/media/7/data/objets/478/31851124.gif]
+
+--- #0 · msg597894 · Mar 18 Nov 2008, 18:44 · Le Vieux Sage (Modérateur)
+[image http://img412.imageshack.us/img412/3356/auvoleurdk7.jpg]
+
+[Citation de: Important]
+
+> Niveau minimum requis : 10
+
+[]
+
+> ETAPE 1
+
+► Le joueur ira sur la pirogue d’Haka qui lui vendra pour (niveau * 10) PA un avis de recherche.
+
+[image http://media.650km.com/media/7/data/actions/538/79694751.gif]
+
+[Citation de: Message]
+
+> [image http://media.650km.com/media/7/data/objets/671/103355.gif]
+
+> - Avis de recherche -
+
+> «Ce matin avec des amis survivants nous nous sommes réunis pour nous lier contre une bande de voleurs qui n’hésite pas à nous attaquer pendant qu’on essaye de sauver notre peau.
+> Il s’agit certainement de hors la loi qui se trouvaient dans l’avion et qui continuent leurs délits ici.
+> De nombreuses ressources et objets ont été volés par ce groupe de voleurs et nous prions pour trouver un aventurier courageux qui saura nous débarrasser de ces vautours !
+> Attention, ils sont dangereux et armés…
+> Nous autorisons ce courageux aventurier à garder tous les objets qu’il trouvera lors de sa traque.
+
+> Vous devez trouver les 3 voleurs qui terrorisent les survivants de cette île.»
+
+--- #0 · msg602036 · Lun 24 Nov 2008, 19:15 · Le Vieux Sage (Modérateur)
+[image http://i220.photobucket.com/albums/dd57/Soliante/650/reve.gif]
+
+[]
+
+> ETAPE 1 : "Seul sur le sable, les yeux dans l'eau..."
+
+[image http://media.650km.com/media/7/data/iles/2/42125970.png]
+Sur la plage
+► Sur n'importe quelle case plage se trouve une action spéciale : "Fouiller le sable"
+
+[image http://media.650km.com/media/7/data/actions/157/55019973.gif]
+
+► Elle permet de récupérer 1 « Parchemin usé».
+
+[Citation de: Message]
+
+> [image http://media.650km.com/media/7/data/objets/373/91371924.gif]« Moi Rackham, le pirate à la barbe pourpre, ai trouvé MA terre promise.
+> Mon cousin, Brigand le bon Jean, a décidé de devenir le seul héritier de tous mes trésors.
+
+> Jamais il ne les trouvera !
+
+> Parti de cette île creusée par les cieux, j'ai trouvé le moyen de lui échapper.
+> Diable merci, le radeau de fortune que j'ai pu fabriquer grâce aux trésors que j'ai trouvé dans les lieux singuliers de cet archipel, m'a permis de sauver ma carcasse de vieux renard des océans.
+
+> Jamais il ne me trouvera !
+
+> Peut-être finirais-je mes jours là où ces dauphins m'ont débarqué...
+> Peut-être trouverais-je la force de bâtir un fortin pour protéger mes biens les plus précieux...
+
+> Brigand le bon Jean et ses sbires trembleront d'avoir voulu me trancher la tête !
+
+> Jamais ils ne m'auront ! »
+
+--- #1 · msg597896 · Mar 18 Nov 2008, 18:45 · Le Vieux Sage (Modérateur)
+[]
+
+> ETAPE 2
+
+[image http://media.650km.com/media/7/data/actions/145/14651835.gif]
+
+Sur Melanah
+► Sur les ruines, en G8, une action spéciale y est présente : "Suivre les traces de pas".
+
+[image http://media.650km.com/media/7/data/actions/539/92380487.gif]
+
+[Citation de: Important]
+
+> Chaque déplacement entre les salles coute 10 points d’énergie.
+
+[image http://philouzping.free.fr/650km/Images_Forum/environnements/ruines.jpg] Case D8
+
+- Salle de garde -
+► Vous suivez les traces de pas et entrez dans les ruines.
+Il fait sombre ici, mais étrangement, les traces semblent être fluorescentes... un joli bleu fluo.
+Vous entendez des aboiements devant vous.
+Vous voyez un homme armé d'un sabre qui tient un gros molosse au bout d'une corde.
+
+"Halte ! Qui t'es toi ? T'as rien à faire ici ! Dégage ou je lâche le monstre... Du calme Pikachu ! Du calme !"
+
+L'homme est assez petit et fébrile, si vous arrivez à mater son... Pikachu, il se sentira moins en sécurité.
+
+► Mater le molosse.
+
+[image http://img119.imageshack.us/img119/6691/71143936vd4.gif]
+
+► Ce molosse possède sur lui les objets suivants :
+
+[]
+
+> 50 viandes * (niveau/10)
+> 50 os * (niveau/10)
+> 5 pièces de cuir * (niveau/10)
+> 1 canine pointue [Objet de quête] 50 * (N/10)
+> [image http://media.650km.com/media/7/data/objets/10/25312874.gif]50 * (N/10)
+> [image http://media.650km.com/media/7/data/objets/12/30395615.gif]5 * (N/10)
+> [image http://media.650km.com/media/7/data/objets/133/8372058.gif] 1 canine
+> pointue
+> [image http://media.650km.com/media/7/data/objets/687/99916356.gif]
+
+► Le molosse n'est à présent plus une menace, vous fixez d'un regard sombre le voleur qui tremble comme une feuille. Il tend son sabre vers vous, le lâche à terre et s'enfuit des ruines en criant :
+"C'est pas ma faute !! C'est pas ma faute..."
+
+► Récupérer ce qu'a laissé le voleur.
+
+[image http://media.650km.com/media/7/data/actions/542/48941826.gif]
+► Vous récupérez les objets suivants :
+
+[]
+
+> 50 points d'aventure * (niveau/10)
+> Sabre pirate 50 * (N/10)
+> [image http://media.650km.com/media/7/data/objets/309/99540924.gif]
+> [image http://media.650km.com/media/7/data/objets/105/36338109.gif]
+
+► Pénétrer dans le repaire des voleurs
+
+[image http://media.650km.com/media/7/data/actions/543/56333935.gif]
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+- Cuisine -
+► Vous passez la porte que gardaient Pikachu et son maître, puis suivez encore les traces jusqu'à une salle assez bien éclairée.
+On dirait une cuisine : vous voyez des fourneaux à bois, des bouteilles cassées, des fûts etc...
+Et au milieu de toutes ces denrées, vous voyez un homme immense, de près de deux mètres de haut, en tablier de cuisine. Il est là, avec une grosse machette, en train de découper de la viande.
+Vous remarquez tout de suite qu'il a une "coquetterie" aux yeux (en clair, il louche méchamment !) et vous parle :
+
+'Ghaaaa... Alphonse t'as récupéré les ingrédients que j'attends ? Comment veux-tu que je fasse la bonne soupe de poisson pour le chef si tu fais pas ce que j'te dis?!'
+
+Manifestement il faudra lui donner ce qu'il attend pour passer à côté de lui sans se faire massacrer...
+
+► Tenter une diversion.
+(-[200*Niveau] coquillages, -[50*Niveau] poissons, -[5*(Niveau/10)] Graisses animales)
+
+[image http://media.650km.com/media/7/data/actions/544/70607616.gif]
+► Vous voyez un plan de travail à côté du cuistot, rapidement vous mettez les fruits de mer dessus et faites quelques pas en arrière pour qu’il ne s’aperçoive pas que vous n’êtes pas Alphonse.
+
+Le cuistot s’approche du plan de travail et commence à ouvrir les coquillages.
+Il est tellement concentré sur ce qu’il fait que vous passez tranquillement dans son dos et vous dirigez vers la porte du fond.
+Au passage vous récupérez quelques bricoles dans la cuisine.
+
+► Vous récupérez les objets suivants :
+
+[]
+
+> Jusqu’au niveau 20 [entre 1 et 2] [Bidouille de cuisine]
+> jusqu’au niveau 20 [entre 1 et 2] [artefact rare]
+> jusqu’au niveau 20 [entre 1 et 2] [baril de vin]
+> +
+> Entre le niveau 21 et 60 [entre 50 et 200][munitions]
+> +
+> Au dessus du niveau 60 [entre 2 et 10] [plaque en tôle]
+> [3 * niveau] [point d’aventure]
+
+► Sortir discrètement de la cuisine.
+
+[image http://media.650km.com/media/7/data/actions/545/84910660.gif]
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+- Salle du Chef -
+► Vous passez doucement la porte et regardez à l’intérieur.
+Vous voyez un homme de dos, assis à son bureau en train d’écrire.
+Assez loin dans la pièce vous remarquez une grosse armoire, elle doit contenir tout ce que ces voleurs ont dérobé aux survivants.
+
+Vous entendez derrière vous, assez loin, le cuistot éternuer ! Ça vous fait sursauter, et l’homme aussi.
+Il se lève se retourne et crie :
+
+« SILENCE !!! Comment voulez vous que…. !! »
+
+Il vous a vu !
+Il attrape une hache sur le mur et s’approche de vous à grand pas.
+
+Vous pouvez encore fuir à temps et revenir plus tard, mais faites vite !!
+
+► Défendre sa vie.
+(-[200*Niveau] Tissus)
+
+[image http://media.650km.com/media/7/data/actions/546/34077327.gif]
+►L'homme est à vos pieds, agonisant. Vous n'êtes pas comme eux, alors vous commencez à bander ses blessures avec des morceaux de tissu. Et pour être sûr qu'il ne se rebelle pas en se réveillant, vous le saucissonnez solidement avec le reste des bandages.
+Il reprend connaissance et vous lui dites d'un regard sombre :
+
+'J'entends encore une fois parler de toi, et t'es de la viande froide...'
+
+L'homme acquiesce quand vous remarquez une clé dorée attachée autour de son cou.
+Vous prenez la clé et vous vous dirigez vers l'armoire.
+Vous l'ouvrez et là, c'est la caverne d'Ali-baba !
+
+► Vous récupérez les objets suivants :
+
+[]
+
+> [1 ou 2] unité(s) de rasoir jetable
+> [1 ou 2] unité(s) de savon de Marseille
+> [1 ou 2] unité(s) de boussole électronique
+> [1 ou 2] unité(s) de tube d'aspirine
+> [1 ou 2] unité(s) de balai à pelouse
+> [entre 10 et 210] unité(s) de feuille
+> [1 ou 2]unité(s) de petite scie à bois
+> [entre 1 et 10]unité(s) de fil de fer
+> +
+> Entre le niveau 30 et 60 [entre 1 et 2] [vêtement de conquistador]
+> +
+> Au dessus du niveau 60 1 [épée de l’élu]
+> +
+> Au dessus du niveau 60 1 [bouclier en os]
+
+> Votre bravoure vous rapporte [12 * niveau] [points d'aventure]
+
+--- #1 · msg602037 · Lun 24 Nov 2008, 19:16 · Le Vieux Sage (Modérateur)
+[]
+
+> ETAPE 2 : le tour de l'Archipel
+
+► Le joueur a désormais la possibilité de fabriquer Un radeau creux dans l'onglet "Fabrication d'objets / Objets".
+
+[image http://media.650km.com/media/7/data/objets/376/38745513.gif]
+Plusieurs objets sont nécessaires à la fabrication de ce radeau, ils sont récupérables sur différentes iles de l'archipel et dans n'importe quel ordre.
+
+1 [image http://media.650km.com/media/7/data/objets/375/1657004.gif] 150 [image http://media.650km.com/media/7/data/objets/371/40937622.gif] 1 [image http://media.650km.com/media/7/data/objets/374/18252925.gif] 1 [image http://media.650km.com/media/7/data/objets/372/56980401.gif]
+
+[image http://img228.imageshack.us/img228/4799/barrehm4.jpg]
+[image http://media.650km.com/media/7/data/actions/143/43613240.gif]
+Sur Inaho
+► Le joueur se rend en I9 sur Inaho, où il pourra découvrir l'action spéciale "Chercher des os creux"
+
+[image http://img135.imageshack.us/img135/4053/cimetiereww7.png]
+Cimetière
+(I9) [image http://media.650km.com/media/7/data/actions/155/59203070.gif]
+
+► Gain :
+
+[]
+
+> [image http://media.650km.com/media/7/data/objets/372/15394984.gif]
+> 1 unité de «Enormes Fémur Creux»
+
+L'action disparait une fois l'objet récupéré.
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+[image http://media.650km.com/media/7/data/actions/146/28571061.gif]
+Sur Karaho
+► Le joueur se rend en C8 sur Karaho, où il pourra découvrir l'action spéciale "Récupérer de la sève de cactus "
+
+[image http://img171.imageshack.us/img171/8223/desertkh5.png]
+Désert
+(C8) [image http://media.650km.com/media/7/data/actions/158/91036772.gif]
+
+► Gain :
+
+[]
+
+> [image http://media.650km.com/media/7/data/objets/375/234654.gif]
+> 1 unité de «Sève de cactus»
+
+L'action disparait une fois l'objet récupéré.
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+[image http://media.650km.com/media/7/data/actions/144/88511186.gif]
+Sur Mokona
+► Le joueur se rend en B7 sur Mokona, où il pourra découvrir l'action spéciale "Chercher des pierres spéciales"
+
+[image http://img529.imageshack.us/img529/2728/picvolcankm0.png]
+Pic du Volcan
+(B7) [image http://media.650km.com/media/7/data/actions/156/46858325.gif]
+
+► Gain : Au milieu des pierres classiques, le joueur récupère
+
+[]
+
+> [image http://media.650km.com/media/7/data/objets/374/71625638.gif]
+> 1 unité de «Pierres Ponces»
+
+L'action disparait une fois l'objet récupéré.
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+[image http://media.650km.com/media/7/data/actions/141/22126095.gif]
+Sur Shaolan
+► Le joueur se rend en B7 sur Shaolan, où il découvrira l'action "Ramasser des Algues Gluantes"
+
+[image http://lline650.free.fr/Quetes/GrotteShaolan.png]
+Grotte
+(B7) [image http://media.650km.com/media/7/data/actions/154/61865714.gif]
+
+► Il devra ramasser :
+
+[]
+
+> [image http://media.650km.com/media/7/data/objets/371/94372967.gif]
+> 150 unités de «Algues gluantes»
+
+--- #2 · msg602039 · Lun 24 Nov 2008, 19:16 · Le Vieux Sage (Modérateur)
+[]
+
+> ETAPE 3 : Larguez les amarres
+
+[image http://media.650km.com/media/7/data/actions/145/14651835.gif]
+Sur Melanah
+Une fois le radeau fabriqué, le joueur se rend au repère des dauphins sur l'ile de Melanah en I5.
+
+[image http://media.650km.com/media/7/data/iles/3/24587523.png]
+Crique sauvage
+(I5)
+
+► Il découvre l'action spéciale "Aller sur l'ile mystérieuse".
+
+[image http://media.650km.com/media/7/data/actions/159/66180857.gif]
+
+► Le joueur arrive sur l'île de Namoha.
+Malheureusement pendant ce voyage, le radeau est fracassé sur les roches.
+
+[]
+
+> Quête Terminée
+
+> [image http://media.650km.com/media/7/data/actions/161/15932414.gif]
+> Une fois Namoha quittée, elle est de nouveau accesssible
+> via les dauphins comme n'importe quelle ile.
+> C'est une île classique, mais dont une bonne partie est recouvert par
+> une nouvelle case marais qui permet de trouver de l'argile,
+> il n'y a pas de montagnes (et donc pas de silex).

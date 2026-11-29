@@ -1,0 +1,1072 @@
+# [Aide] Le nouveau bestiaire V2
+
+forum: Melanah
+source: http://forum.650km.com/index.php?topic=35204.0
+messages: 19 (captures lues : 3)
+
+--- #0 · msg478802 · Jeu 22 Mai 2008, 18:28 · sebllorente (Melanahnis)
+Vous êtes sur le bestiaire de Melanah dont je prends la relève !!!
+Pour le moment, je reprends le travail fait par Chepo, mais j'essayerais de mettre ma touche personnelle au fur et à mesure
+
+Afin de le compléter au maximum, faites moi parvenir vos informations via ce topic ou par Mp
+
+Merci de ne pas copier/coller tout votre rapport de chasse, les seules infos qui m’intéressent sont :
+* nom de l'animal
+* lieu
+* action en cours (chasse, déplacement,...)
+* attaque de l'animal
+* vie de l'animal
+* butin
+* bonus (s'il y en a)
+* nombre de points d'aventure
+
+Si vous voulez appâter efficacement , vous pouvez utiliser le bestiaire :
+1) fabriquez l’appât qui attire l’animal que vous désirez tuer
+2) regardez pour quels animaux il marche
+3) Cherchez l’endroit où l’animal que vous cherchez peut être trouvé et où le plus d’autres animaux
+ne peuvent pas être trouvés.
+Exemple : Vous voulez attraper un castor (trouvable à la lisière ou à la source)
+Son appât attire les lapins, les lièvres, les castors et les belette.
+La lisière contient castor et belette.
+La source contient juste le castor.
+A coup sûr, si vous appâter à la source, vous trouverez un castor !!
+
+Si vous cherchez un animal , vous pouvez utiliser « l’ordre alphabétique » [http://forum.650km.com/index.php?topic=35204.msg478804#msg478804]
+
+Sinon, vous pouvez chercher par type de terrains :
+
+[image http://philouzping.free.fr/650km/Images_Forum/environnements/colline.jpg] [http://forum.650km.com/index.php?topic=35204.msg478809#msg478809] [image http://philouzping.free.fr/650km/Images_Forum/environnements/plaine.jpg] [http://forum.650km.com/index.php?topic=35204.msg478814#msg478814] [image http://philouzping.free.fr/650km/Images_Forum/environnements/jungle.jpg] [http://forum.650km.com/index.php?topic=35204.msg478974#msg478974] [image http://philouzping.free.fr/650km/Images_Forum/environnements/lisiere.jpg] [http://forum.650km.com/index.php?topic=35204.msg478978#msg478978] [image http://philouzping.free.fr/650km/Images_Forum/environnements/source.jpg] [http://forum.650km.com/index.php?topic=35204.msg478979#msg478979] [image http://philouzping.free.fr/650km/Images_Forum/environnements/lagon.jpg] [http://forum.650km.com/index.php?topic=35204.msg478982#msg478982] [image http://philouzping.free.fr/650km/Images_Forum/environnements/plage.jpg] [http://forum.650km.com/index.php?topic=35204.msg478984#msg478984] [image http://philouzping.free.fr/650km/Images_Forum/environnements/montagne.jpg] [http://forum.650km.com/index.php?topic=35204.msg478985#msg478985] [image http://philouzping.free.fr/650km/Images_Forum/environnements/grotte.jpg] [http://forum.650km.com/index.php?topic=35204.msg574127#msg574127] [image http://philouzping.free.fr/650km/Images_Forum/environnements/vieilleepave.jpg] [image http://philouzping.free.fr/650km/Images_Forum/environnements/epavepirate.jpg] [http://forum.650km.com/index.php?topic=35204.msg478988#msg478988] [image http://philouzping.free.fr/650km/Images_Forum/environnements/sitecrash.jpg] [http://forum.650km.com/index.php?topic=35204.msg478990#msg478990] [image http://philouzping.free.fr/650km/Images_Forum/environnements/ruines.jpg] [http://forum.650km.com/index.php?topic=35204.msg478992#msg478992] [image http://philouzping.free.fr/650km/Images_Forum/environnements/cratere.jpg] [http://forum.650km.com/index.php?topic=35204.msg478993#msg478993] [image http://philouzping.free.fr/650km/Images_Forum/environnements/dauphin.jpg] [http://forum.650km.com/index.php?topic=35204.msg479035#msg479035] [image http://philouzping.free.fr/650km/Images_Forum/environnements/ilot.jpg] [http://forum.650km.com/index.php?topic=35204.msg480133#msg480133] [image http://philouzping.free.fr/650km/Images_Forum/environnements/haka.jpg] [http://forum.650km.com/index.php?topic=35204.msg480137#msg480137]
+
+--- #1 · msg478804 · Jeu 22 Mai 2008, 18:33 · sebllorente (Melanahnis)
+L’ordre alphabétique
+
+[Citer]
+
+> Aigle
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_aigle.gif]
+> Montagnes : en se déplaçant, en chassant ou en cherchant des oeufsCratère : ?Appât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 10-15 / Vie : 8-11Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Araignée matoutou
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_araignee_matoutou.gif]
+> Jungle : en chassant ou en se déplaçantRuines : en ramassant des pierresLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/325/46949210.gif]Attaque : 5-15 / Vie : 16-23Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Belette
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_belette.gif]
+> Plaine : en chassant ou en se déplaçantCrash : ?Lisière : en chassant Appât : [image http://media.650km.com/media/7/data/objets/322/42789021.gif]Attaque : 0-1 / Vie : 12-17Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Bélier
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_belier.gif]
+> Montagnes : en chassantCratère : en se déplaçantColines : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/327/77785452.gif]Attaque : 9-20 / Vie : 13-17Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Belouga
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_belouga.gif]
+> Vieille épave : en chassant un animal marin ou en ramassant du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissu Appât : [image http://media.650km.com/media/7/data/objets/331/9920491.gif]Attaque : 7-13 / Vie : 40-57Gain : 10 [image http://media.650km.com/media/7/data/objets/6/54267865.gif]
+
+[Citer]
+
+> Calamar géant
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_calamar_geant.gif]
+> Lagon : en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/337/28045010.gif]Attaque : 70-101 / Vie : 112-120Gain : 50 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 100 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 20 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Castor
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_castor.gif]
+> Lisière : en se déplaçant ou en chassantSource : en se déplaçantL'îlot : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/322/42789021.gif]Attaque : 1-2 / Vie : 14-15Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Cerf
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_cerf.gif]
+> Lisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/327/77785452.gif]Attaque : 20 / Vie : 80-95Gain : 50 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Chèvre
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_chevre.gif]
+> Colline : en chassant ou en se déplaçantPlaine : en chassant Crash sud : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/327/77785452.gif]Attaque : 7-19 / Vie : 8-11Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Chien sauvage
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_chien_sauvage.gif]
+> Plaine : ?Plage : en se déplaçantLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/328/8397766.gif]Attaque : 11-28 / Vie : 15-17Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Cochon sauvage
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_cochon_sauvage.gif]
+> Montagnes : en chassantColline : en chassantLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/328/8397766.gif]Attaque : 9-22 / Vie : 16-23Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Crabe
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_crabe.gif]
+> Vieille épave : en chassant un animal marin ou en ramassant du tissuPlage : en se déplaçantBateau pirate : en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/330/54519089.gif]Attaque : 1-2 / Vie : 4-5Gain : 5 [image http://media.650km.com/media/7/images/coquillage.gif]
+
+[Citer]
+
+> Crocodile
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_crocodile.gif]
+> Lagon : en chassant un animal marinJungle : en chassant un animalAppât : [image http://media.650km.com/media/7/data/objets/333/56840103.gif]Attaque : 27-83 / Vie : 64-95Gain : 20 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Epaulard
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_epaulard.gif]
+> Lagon : en se déplaçantVieille épave : en chassant un animal marin, en ramassant du bois ou du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissuAppât : [image http://media.650km.com/media/7/data/objets/337/28045010.gif]Attaque : 20-40 / Vie : 49-60Gain : 15 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Espadon
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_espadon.gif]
+> Lagon : en chassant un animal marinVieille épave : en chassant un animal marin ou en ramassant du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissuAppât : [image http://media.650km.com/media/7/data/objets/335/39125020.gif]Attaque : 17-39 / Vie : 27-36Gain : 15 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Fourmilier
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_fourmilier.gif]
+> Plaine : en chassantJungle : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/325/46949210.gif]Attaque : 0-1 / Vie : 40-59Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Fugu
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_fugu.gif]
+> Vieille épave : en chassant un animal marin, en ramassant du bois ou du tissuBateau pirate : en ramassant du boisAppât : [image http://media.650km.com/media/7/data/objets/330/54519089.gif]Attaque : 8-21 / Vie : 24-28Gain : 5 [image http://media.650km.com/media/7/data/objets/6/54267865.gif]
+
+[Citer]
+
+> Grizzly
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_grizzly.gif]
+> Montagnes : en chassantGrotte : en chassantRuines : en ramassant des pierres ou en fouillant les lieuxAppât : [image http://media.650km.com/media/7/data/objets/337/28045010.gif]Attaque : 45-119 / Vie : 74-98Gain : 40 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 20 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif] 2 [image http://media.650km.com/media/7/data/objets/133/62336030.gif]
+
+[Citer]
+
+> Lapin
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_lapin.gif]
+> Plaine : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/322/42789021.gif]Attaque : 0-1 / Vie : 8-10Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Lièvre
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_lievre.gif]
+> Plaine : en chassantColline : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/322/42789021.gif]Attaque : 0-1 / Vie : 8-11Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Lion
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_lion.gif]
+> Jungle : en chassant ou en se déplaçantPlaine : en chassantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 25-64 / Vie : 41-59Gain : 25 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 7 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Loup
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_loup.gif]
+> Montagnes : en chassantColline : en chassantPlaine : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 20-51 / Vie : 40-57Gain : 15 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 3 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Lynx
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_lynx.gif]
+> Montagnes : en chassantColline : en chassant ou en se déplaçantPlaine : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 15-43 / Vie : 24-35Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 6 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Moustique tigre
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_moustique_tigre.gif]
+> Source : en se déplaçantVieille épave : en ramassant du bois ou du tissu, en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/325/46949210.gif]Attaque : 2-7 / Vie : 8-11Gain : Rien
+
+[Citer]
+
+> Naja
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_naja.gif]
+> Grotte : en chassant ou en se déplaçantCratère : en se déplaçantRuines : en ramassant des pierres ou en fouillant les lieuxAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 13-39 / Vie : 16-23Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Narval
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_narval.gif]
+> Lagon : en chassant un animal marin ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/330/54519089.gif]Attaque : 11-20 / Vie : 21-26Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/6/54267865.gif]
+
+[Citer]
+
+> Nasique
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_nasique.gif]
+> Jungle : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/326/50973831.gif]Attaque : 5-14 / Vie : 16-23Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Oie
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_oie.gif]
+> Lisière : en chassant ou en se déplaçantColline : en chassant ou en se déplaçantCrash : ?Appât : [image http://media.650km.com/media/7/data/objets/324/93562302.gif]Attaque : 2-4 / Vie : 8-11Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Ours brun
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_ours_brun.gif]
+> Montagnes : ?Grotte : en chassantRuines : en ramassant des pierres ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/333/56840103.gif]Attaque : 58-96 / Vie : 77-94Gain : 50 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Panthère noire
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_panthere_noire.gif]
+> Cratère : ?Jungle : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 27-74 / Vie : 80-115Gain : 30 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Pélican
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_pelican.gif]
+> Source : en se déplaçantPlage : en se déplaçantBateau pirate : en ramassant du bois, du tissu ou en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/331/9920491.gif]Attaque : 5-11 / Vie : 8-11Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Petite araignée
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_petite_araignee.gif]
+> Lisière : en chassant ou en se déplaçantBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissuAppât : [image http://media.650km.com/media/7/data/objets/325/46949210.gif]Attaque : 13-35 / Vie : 4-5Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 1 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Pigeon
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_pigeon.gif]
+> Colline : en chassant ou en se déplaçantPlaine : en chassant ou en se déplaçantCrash nord : ?Appât : [image http://media.650km.com/media/7/data/objets/324/93562302.gif]Attaque : 0-1 / Vie : 8-11Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Poisson torpille
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_poisson_torpille.gif]
+> Vieille épave : en chassant un animal marin ou en ramassant du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/331/9920491.gif]Attaque : 37-72 / Vie : 16-23Gain : 8 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Python
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_python.gif]
+> Jungle : en chassant ou en se déplaçantRuine : en ramassant des pierresAppât : [image http://media.650km.com/media/7/data/objets/333/56840103.gif]Attaque : 19-57 / Vie : 32-47Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Renard
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_renard.gif]
+> Plaine : en chassantColline : en chassant ou en se déplaçantLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 11-27 / Vie : 16-23Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 1 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Renard argenté
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_renard_argente.gif]
+> Cratère : en se déplaçantRuines : en ramassant des pierresAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 13-28 / Vie : 37-44Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif] 1 [image http://media.650km.com/media/7/data/objets/130/45263542.gif]
+
+[Citer]
+
+> Requin bleu
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_requin_bleu.gif]
+> Lagon : en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/333/56840103.gif]Attaque : 70-99 / Vie : 70-94Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 50 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]Bonus : 1[image http://media.650km.com/media/7/data/objets/258/51477953.gif]
+
+[Citer]
+
+> Requin marteau
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_requin_marteau.gif]
+> Lagon : en chassant un animal marin ou en se déplaçantBateau pirate : en chassant un animal marin ou en ramassant du boisAppât : [image http://media.650km.com/media/7/data/objets/335/39125020.gif]Attaque : 37-74 / Vie : 57-81Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 30 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]Bonus : 1[image http://media.650km.com/media/7/data/objets/267/27348348.gif]
+
+[Citer]
+
+> Requin scie
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_requin_scie.gif]
+> Vieille épave : en chassant un animal marin, en ramassant du bois ou du tissuAppât : [image http://media.650km.com/media/7/data/objets/335/39125020.gif]Attaque : 33-86 / Vie : 53-68Gain : 20 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]Bonus : 1[image http://media.650km.com/media/7/data/objets/266/88301832.gif]
+
+[Citer]
+
+> Tatou
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_tatou.gif]
+> Jungle : en chassant ou en se déplaçantLisière : ?Crash Sud : en se déplaçantSource : ?Appât : [image http://media.650km.com/media/7/data/objets/326/50973831.gif]Attaque : 3-7 / Vie : 111-141Gain : 40 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Tatou argenté
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_tatou_argente.gif]
+> Ruine : ?Appât : [image http://media.650km.com/media/7/data/objets/326/50973831.gif]Attaque : 5 / Vie : 152-197Gain : 60 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 15 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 30 [image http://media.650km.com/media/7/data/objets/309/10709520.gif] 3 [image http://media.650km.com/media/7/data/objets/130/45263542.gif]Bonus : 1 [image http://media.650km.com/media/7/data/objets/232/89734620.gif]
+
+[Citer]
+
+> Termite carnivore
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/des_termites_carnivores.gif]
+> Ruine : en ramassant des pierres, en fouillant les lieux ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/328/8397766.gif]Attaque : 22-57 / Vie : 8-11Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Thon
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_thon.gif]
+> Vieille épave : en chassant un animal marin ou en se déplaçantBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissu ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/331/9920491.gif]Attaque : 3-6 / Vie : 15-23Gain : 5 [image http://media.650km.com/media/7/data/objets/6/54267865.gif]
+
+[Citer]
+
+> Tigre
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_tigre.gif]
+> Jungle : en chassant ou en se déplaçantGrotte : en chassantCratère : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 40-117 / Vie : 87-118Gain : 40 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Varan venimeux
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_varan_venimeux.gif]
+> Jungle : en chassant ou en se déplaçantGrotte : en chassant ou en se déplaçantPlage : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 15-43 / Vie : 20-29Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 4 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #2 · msg478809 · Jeu 22 Mai 2008, 18:41 · sebllorente (Melanahnis)
+Les collines
+
+[image http://img507.imageshack.us/img507/6178/collinesvx3.png]
+
+[Citer]
+
+> Bélier
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_belier.gif]
+> Montagnes : en chassantCratère : en se déplaçantColines : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/327/77785452.gif]Attaque : 9-20 / Vie : 13-17Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Chèvre
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_chevre.gif]
+> Colline : en chassant ou en se déplaçantPlaine : en chassant Crash sud : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/327/77785452.gif]Attaque : 7-19 / Vie : 8-11Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Cochon sauvage
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_cochon_sauvage.gif]
+> Montagnes : en chassantColline : en chassantLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/328/8397766.gif]Attaque : 9-22 / Vie : 16-23Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Lièvre
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_lievre.gif]
+> Plaine : en chassantColline : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/322/42789021.gif]Attaque : 0-1 / Vie : 8-11Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Loup
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_loup.gif]
+> Montagnes : en chassantColline : en chassantPlaine : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 20-51 / Vie : 40-57Gain : 15 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 3 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Lynx
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_lynx.gif]
+> Montagnes : en chassantColline : en chassant ou en se déplaçantPlaine : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 15-43 / Vie : 24-35Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 6 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Oie
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_oie.gif]
+> Lisière : en chassant ou en se déplaçantColline : en chassant ou en se déplaçantCrash : ?Appât : [image http://media.650km.com/media/7/data/objets/324/93562302.gif]Attaque : 2-4 / Vie : 8-11Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Pigeon
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_pigeon.gif]
+> Colline : en chassant ou en se déplaçantPlaine : en chassant ou en se déplaçantCrash nord : ?Appât : [image http://media.650km.com/media/7/data/objets/324/93562302.gif]Attaque : 0-1 / Vie : 8-11Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Renard
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_renard.gif]
+> Plaine : en chassantColline : en chassant ou en se déplaçantLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 11-27 / Vie : 16-23Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 1 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #3 · msg478814 · Jeu 22 Mai 2008, 18:46 · sebllorente (Melanahnis)
+La plaine
+
+[image http://img184.imageshack.us/img184/5021/plainelq4.png]
+
+[Citer]
+
+> Belette
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_belette.gif]
+> Plaine : en chassant ou en se déplaçantCrash : ?Lisière : en chassant Appât : [image http://media.650km.com/media/7/data/objets/322/42789021.gif]Attaque : 0-1 / Vie : 12-17Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Chien sauvage
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_chien_sauvage.gif]
+> Plaine : ?Plage : en se déplaçantLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/328/8397766.gif]Attaque : 11-28 / Vie : 15-17Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Fourmilier
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_fourmilier.gif]
+> Plaine : en chassantJungle : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/325/46949210.gif]Attaque : 0-1 / Vie : 40-59Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Lapin
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_lapin.gif]
+> Plaine : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/322/42789021.gif]Attaque : 0-1 / Vie : 8-10Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Lièvre
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_lievre.gif]
+> Plaine : en chassantColline : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/322/42789021.gif]Attaque : 0-1 / Vie : 8-11Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Lion
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_lion.gif]
+> Jungle : en chassant ou en se déplaçantPlaine : en chassantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 25-64 / Vie : 41-59Gain : 25 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 7 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Loup
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_loup.gif]
+> Montagnes : en chassantColline : en chassantPlaine : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 20-51 / Vie : 40-57Gain : 15 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 3 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Lynx
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_lynx.gif]
+> Montagnes : en chassantColline : en chassant ou en se déplaçantPlaine : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 15-43 / Vie : 24-35Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 6 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Pigeon
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_pigeon.gif]
+> Colline : en chassant ou en se déplaçantPlaine : en chassant ou en se déplaçantCrash nord : ?Appât : [image http://media.650km.com/media/7/data/objets/324/93562302.gif]Attaque : 0-1 / Vie : 8-11Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Renard
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_renard.gif]
+> Plaine : en chassantColline : en chassant ou en se déplaçantLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 11-27 / Vie : 16-23Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 1 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #4 · msg478974 · Jeu 22 Mai 2008, 21:51 · sebllorente (Melanahnis)
+La jungle
+
+[image http://img507.imageshack.us/img507/3592/junglebg9.png]
+
+[Citer]
+
+> Araignée matoutou
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_araignee_matoutou.gif]
+> Jungle : en chassant ou en se déplaçantRuines : en ramassant des pierresLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/325/46949210.gif]Attaque : 5-15 / Vie : 16-23Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Crocodile
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_crocodile.gif]
+> Lagon : en chassant un animal marinJungle : en chassant un animalAppât : [image http://media.650km.com/media/7/data/objets/333/56840103.gif]Attaque : 27-83 / Vie : 64-95Gain : 20 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Fourmilier
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_fourmilier.gif]
+> Plaine : en chassantJungle : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/325/46949210.gif]Attaque : 0-1 / Vie : 40-59Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Lion
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_lion.gif]
+> Jungle : en chassant ou en se déplaçantPlaine : en chassantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 25-64 / Vie : 41-59Gain : 25 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 7 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Nasique
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_nasique.gif]
+> Jungle : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/326/50973831.gif]Attaque : 5-14 / Vie : 16-23Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Panthère noire
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_panthere_noire.gif]
+> Cratère : ?Jungle : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 27-74 / Vie : 80-115Gain : 30 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Python
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_python.gif]
+> Jungle : en chassant ou en se déplaçantRuine : en ramassant des pierresAppât : [image http://media.650km.com/media/7/data/objets/333/56840103.gif]Attaque : 19-57 / Vie : 32-47Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Tatou
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_tatou.gif]
+> Jungle : en chassant ou en se déplaçantLisière : ?Crash Sud : en se déplaçantSource : ?Appât : [image http://media.650km.com/media/7/data/objets/326/50973831.gif]Attaque : 3-7 / Vie : 111-141Gain : 40 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Tigre
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_tigre.gif]
+> Jungle : en chassant ou en se déplaçantGrotte : en chassantCratère : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 40-117 / Vie : 87-118Gain : 40 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Varan venimeux
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_varan_venimeux.gif]
+> Jungle : en chassant ou en se déplaçantGrotte : en chassant ou en se déplaçantPlage : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 15-43 / Vie : 20-29Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 4 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #5 · msg478978 · Jeu 22 Mai 2008, 21:53 · sebllorente (Melanahnis)
+La lisière
+
+[image http://img406.imageshack.us/img406/782/lisieregd4.png]
+
+[Citer]
+
+> Araignée matoutou
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_araignee_matoutou.gif]
+> Jungle : en chassant ou en se déplaçantRuines : en ramassant des pierresLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/325/46949210.gif]Attaque : 5-15 / Vie : 16-23Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Belette
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_belette.gif]
+> Plaine : en chassant ou en se déplaçantCrash : ?Lisière : en chassant Appât : [image http://media.650km.com/media/7/data/objets/322/42789021.gif]Attaque : 0-1 / Vie : 12-17Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Castor
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_castor.gif]
+> Lisière : en se déplaçant ou en chassantSource : en se déplaçantL'îlot : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/322/42789021.gif]Attaque : 1-2 / Vie : 14-15Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Cerf
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_cerf.gif]
+> Lisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/327/77785452.gif]Attaque : 20 / Vie : 80-95Gain : 50 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Chien sauvage
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_chien_sauvage.gif]
+> Plaine : ?Plage : en se déplaçantLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/328/8397766.gif]Attaque : 11-28 / Vie : 15-17Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Cochon sauvage
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_cochon_sauvage.gif]
+> Montagnes : en chassantColline : en chassantLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/328/8397766.gif]Attaque : 9-22 / Vie : 16-23Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Oie
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_oie.gif]
+> Lisière : en chassant ou en se déplaçantColline : en chassant ou en se déplaçantCrash : ?Appât : [image http://media.650km.com/media/7/data/objets/324/93562302.gif]Attaque : 2-4 / Vie : 8-11Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Petite araignée
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_petite_araignee.gif]
+> Lisière : en chassant ou en se déplaçantBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissuAppât : [image http://media.650km.com/media/7/data/objets/325/46949210.gif]Attaque : 13-35 / Vie : 4-5Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 1 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Renard
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_renard.gif]
+> Plaine : en chassantColline : en chassant ou en se déplaçantLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 11-27 / Vie : 16-23Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 1 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Tatou
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_tatou.gif]
+> Jungle : en chassant ou en se déplaçantLisière : ?Crash Sud : en se déplaçantSource : ?Appât : [image http://media.650km.com/media/7/data/objets/326/50973831.gif]Attaque : 3-7 / Vie : 111-141Gain : 40 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #6 · msg478979 · Jeu 22 Mai 2008, 21:53 · sebllorente (Melanahnis)
+La source
+
+[image http://img441.imageshack.us/img441/1381/sourcetm4.png]
+
+[Citer]
+
+> Castor
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_castor.gif]
+> Lisière : en se déplaçant ou en chassantSource : en se déplaçantL'îlot : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/322/42789021.gif]Attaque : 1-2 / Vie : 14-15Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Moustique tigre
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_moustique_tigre.gif]
+> Source : en se déplaçantVieille épave : en ramassant du bois ou en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/325/46949210.gif]Attaque : 2-7 / Vie : 8-11Gain : Rien
+
+[Citer]
+
+> Pélican
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_pelican.gif]
+> Source : en se déplaçantPlage : en se déplaçantBateau pirate : en ramassant du bois, du tissu ou en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/331/9920491.gif]Attaque : 5-11 / Vie : 8-11Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Tatou
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_tatou.gif]
+> Jungle : en chassant ou en se déplaçantLisière : ?Crash Sud : en se déplaçantSource : ?Appât : [image http://media.650km.com/media/7/data/objets/326/50973831.gif]Attaque : 3-7 / Vie : 111-141Gain : 40 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #7 · msg478982 · Jeu 22 Mai 2008, 21:55 · sebllorente (Melanahnis)
+Le lagon
+
+[image http://img507.imageshack.us/img507/7100/lagonko5.png]
+
+[Citer]
+
+> Calamar géant
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_calamar_geant.gif]
+> Lagon : en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/337/28045010.gif]Attaque : 70-101 / Vie : 112-120Gain : 50 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 100 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 20 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Crocodile
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_crocodile.gif]
+> Lagon : en chassant un animal marinJungle : en chassant un animalAppât : [image http://media.650km.com/media/7/data/objets/333/56840103.gif]Attaque : 27-83 / Vie : 64-95Gain : 20 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Epaulard
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_epaulard.gif]
+> Lagon : en se déplaçantVieille épave : en chassant un animal marin, en ramassant du bois ou du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissuAppât : [image http://media.650km.com/media/7/data/objets/337/28045010.gif]Attaque : 20-40 / Vie : 49-60Gain : 15 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Espadon
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_espadon.gif]
+> Lagon : en chassant un animal marinVieille épave : en chassant un animal marin ou en ramassant du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissuAppât : [image http://media.650km.com/media/7/data/objets/335/39125020.gif]Attaque : 17-39 / Vie : 27-36Gain : 15 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Narval
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_narval.gif]
+> Lagon : en chassant un animal marin ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/330/54519089.gif]Attaque : 11-20 / Vie : 21-26Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/6/54267865.gif]
+
+[Citer]
+
+> Requin bleu
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_requin_bleu.gif]
+> Lagon : en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/333/56840103.gif]Attaque : 70-99 / Vie : 70-94Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 50 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]Bonus : 1[image http://media.650km.com/media/7/data/objets/258/51477953.gif]
+
+[Citer]
+
+> Requin marteau
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_requin_marteau.gif]
+> Lagon : en chassant un animal marin ou en se déplaçantBateau pirate : en chassant un animal marin ou en ramassant du boisAppât : [image http://media.650km.com/media/7/data/objets/335/39125020.gif]Attaque : 37-74 / Vie : 57-81Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 30 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]Bonus : 1[image http://media.650km.com/media/7/data/objets/267/27348348.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #8 · msg478984 · Jeu 22 Mai 2008, 21:57 · sebllorente (Melanahnis)
+La plage
+
+[image http://img441.imageshack.us/img441/892/plageok3.png]
+
+[Citer]
+
+> Chien sauvage
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_chien_sauvage.gif]
+> Plaine : ?Plage : en se déplaçantLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/328/8397766.gif]Attaque : 11-28 / Vie : 15-17Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Crabe
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_crabe.gif]
+> Vieille épave : en chassant un animal marin ou en ramassant du tissuPlage : en se déplaçantBateau pirate : en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/330/54519089.gif]Attaque : 1-2 / Vie : 4-5Gain : 5 [image http://media.650km.com/media/7/images/coquillage.gif]
+
+[Citer]
+
+> Pélican
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_pelican.gif]
+> Source : en se déplaçantPlage : en se déplaçantBateau pirate : en ramassant du bois, du tissu ou en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/331/9920491.gif]Attaque : 5-11 / Vie : 8-11Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Varan venimeux
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_varan_venimeux.gif]
+> Jungle : en chassant ou en se déplaçantGrotte : en chassant ou en se déplaçantPlage : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 15-43 / Vie : 20-29Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 4 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #9 · msg478985 · Jeu 22 Mai 2008, 21:58 · sebllorente (Melanahnis)
+Les montagnes
+
+[image http://philouzping.free.fr/650km/Images_Forum/environnements/montagne.jpg]
+
+[Citer]
+
+> Aigle
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_aigle.gif]
+> Montagnes : en se déplaçant, en chassant ou en cherchant des oeufsCratère : ?Appât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 10-15 / Vie : 8-11Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Bélier
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_belier.gif]
+> Montagnes : en chassantCratère : en se déplaçantColines : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/327/77785452.gif]Attaque : 9-20 / Vie : 13-17Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Cochon sauvage
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_cochon_sauvage.gif]
+> Montagnes : en chassantColline : en chassantLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/328/8397766.gif]Attaque : 9-22 / Vie : 16-23Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Grizzly
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_grizzly.gif]
+> Montagnes : en chassantGrotte : en chassantRuines : en ramassant des pierres ou en fouillant les lieuxAppât : [image http://media.650km.com/media/7/data/objets/337/28045010.gif]Attaque : 45-119 / Vie : 74-98Gain : 40 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 20 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif] 2 [image http://media.650km.com/media/7/data/objets/133/62336030.gif]
+
+[Citer]
+
+> Loup
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_loup.gif]
+> Montagnes : en chassantColline : en chassantPlaine : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 20-51 / Vie : 40-57Gain : 15 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 3 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Lynx
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_lynx.gif]
+> Montagnes : en chassantColline : en chassant ou en se déplaçantPlaine : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 15-43 / Vie : 24-35Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 6 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Ours brun
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_ours_brun.gif]
+> Montagnes : ?Grotte : en chassantRuines : en ramassant des pierres ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/333/56840103.gif]Attaque : 58-96 / Vie : 77-94Gain : 50 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #10 · msg478988 · Jeu 22 Mai 2008, 21:59 · sebllorente (Melanahnis)
+[image http://img401.imageshack.us/img401/4687/vielleepaveay2.png] Les épaves [image http://img441.imageshack.us/img441/2900/epavepiratefj9.png]
+
+VIEILLE EPAVE
+
+[image http://img401.imageshack.us/img401/4687/vielleepaveay2.png]
+
+[Citer]
+
+> Belouga
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_belouga.gif]
+> Vieille épave : en chassant un animal marin ou en ramassant du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissu Appât : [image http://media.650km.com/media/7/data/objets/331/9920491.gif]Attaque : 7-13 / Vie : 40-57Gain : 10 [image http://media.650km.com/media/7/data/objets/6/54267865.gif]
+
+[Citer]
+
+> Crabe
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_crabe.gif]
+> Vieille épave : en chassant un animal marin ou en ramassant du tissuPlage : en se déplaçantBateau pirate : en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/330/54519089.gif]Attaque : 1-2 / Vie : 4-5Gain : 5 [image http://media.650km.com/media/7/images/coquillage.gif]
+
+[Citer]
+
+> Epaulard
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_epaulard.gif]
+> Lagon : en se déplaçantVieille épave : en chassant un animal marin, en ramassant du bois ou du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissuAppât : [image http://media.650km.com/media/7/data/objets/337/28045010.gif]Attaque : 20-40 / Vie : 49-60Gain : 15 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Espadon
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_espadon.gif]
+> Lagon : en chassant un animal marinVieille épave : en chassant un animal marin ou en ramassant du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissuAppât : [image http://media.650km.com/media/7/data/objets/335/39125020.gif]Attaque : 17-39 / Vie : 27-36Gain : 15 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Fugu
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_fugu.gif]
+> Vieille épave : en chassant un animal marin, en ramassant du bois ou du tissuBateau pirate : en ramassant du boisAppât : [image http://media.650km.com/media/7/data/objets/330/54519089.gif]Attaque : 8-21 / Vie : 24-28Gain : 5 [image http://media.650km.com/media/7/data/objets/6/54267865.gif]
+
+[Citer]
+
+> Moustique tigre
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_moustique_tigre.gif]
+> Source : en se déplaçantVieille épave : en ramassant du bois ou du tissu, en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/325/46949210.gif]Attaque : 2-7 / Vie : 8-11Gain : Rien
+
+[Citer]
+
+> Poisson torpille
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_poisson_torpille.gif]
+> Vieille épave : en chassant un animal marin ou en ramassant du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/331/9920491.gif]Attaque : 37-72 / Vie : 16-23Gain : 8 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Requin scie
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_requin_scie.gif]
+> Vieille épave : en chassant un animal marin, en ramassant du bois ou du tissuAppât : [image http://media.650km.com/media/7/data/objets/335/39125020.gif]Attaque : 33-86 / Vie : 53-68Gain : 20 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]Bonus : 1[image http://media.650km.com/media/7/data/objets/266/88301832.gif]
+
+[Citer]
+
+> Thon
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_thon.gif]
+> Vieille épave : en chassant un animal marin ou en se déplaçantBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissu ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/331/9920491.gif]Attaque : 3-6 / Vie : 15-23Gain : 5 [image http://media.650km.com/media/7/data/objets/6/54267865.gif]
+
+BATEAU PIRATE
+
+[image http://img441.imageshack.us/img441/2900/epavepiratefj9.png]
+
+[Citer]
+
+> Belouga
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_belouga.gif]
+> Vieille épave : en chassant un animal marin ou en ramassant du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissu Appât : [image http://media.650km.com/media/7/data/objets/331/9920491.gif]Attaque : 7-13 / Vie : 40-57Gain : 10 [image http://media.650km.com/media/7/data/objets/6/54267865.gif]
+
+[Citer]
+
+> Crabe
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_crabe.gif]
+> Vieille épave : en chassant un animal marin ou en ramassant du tissuPlage : en se déplaçantBateau pirate : en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/330/54519089.gif]Attaque : 1-2 / Vie : 4-5Gain : 5 [image http://media.650km.com/media/7/images/coquillage.gif]
+
+[Citer]
+
+> Epaulard
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_epaulard.gif]
+> Lagon : en se déplaçantVieille épave : en chassant un animal marin, en ramassant du bois ou du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissuAppât : [image http://media.650km.com/media/7/data/objets/337/28045010.gif]Attaque : 20-40 / Vie : 49-60Gain : 15 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Espadon
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_espadon.gif]
+> Lagon : en chassant un animal marinVieille épave : en chassant un animal marin ou en ramassant du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissuAppât : [image http://media.650km.com/media/7/data/objets/335/39125020.gif]Attaque : 17-39 / Vie : 27-36Gain : 15 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Fugu
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_fugu.gif]
+> Vieille épave : en chassant un animal marin, en ramassant du bois ou du tissuBateau pirate : en ramassant du boisAppât : [image http://media.650km.com/media/7/data/objets/330/54519089.gif]Attaque : 8-21 / Vie : 24-28Gain : 5 [image http://media.650km.com/media/7/data/objets/6/54267865.gif]
+
+[Citer]
+
+> Pélican
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_pelican.gif]
+> Source : en se déplaçantPlage : en se déplaçantBateau pirate : en ramassant du bois, du tissu ou en chassant un animal marinAppât : [image http://media.650km.com/media/7/data/objets/331/9920491.gif]Attaque : 5-11 / Vie : 8-11Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Petite araignée
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_petite_araignee.gif]
+> Lisière : en chassant ou en se déplaçantBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissuAppât : [image http://media.650km.com/media/7/data/objets/325/46949210.gif]Attaque : 13-35 / Vie : 4-5Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 1 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Poisson torpille
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_poisson_torpille.gif]
+> Vieille épave : en chassant un animal marin ou en ramassant du tissuBateau pirate : en chassant un animal marin, en ramassant du bois ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/331/9920491.gif]Attaque : 37-72 / Vie : 16-23Gain : 8 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Requin marteau
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_requin_marteau.gif]
+> Lagon : en chassant un animal marin ou en se déplaçantBateau pirate : en chassant un animal marin ou en ramassant du boisAppât : [image http://media.650km.com/media/7/data/objets/335/39125020.gif]Attaque : 37-74 / Vie : 57-81Gain : 5 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 30 [image http://media.650km.com/media/7/data/objets/6/54267865.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]Bonus : 1[image http://media.650km.com/media/7/data/objets/267/27348348.gif]
+
+[Citer]
+
+> Thon
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_thon.gif]
+> Vieille épave : en chassant un animal marin ou en se déplaçantBateau pirate : en chassant un animal marin, en ramassant du bois ou du tissu ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/331/9920491.gif]Attaque : 3-6 / Vie : 15-23Gain : 5 [image http://media.650km.com/media/7/data/objets/6/54267865.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #11 · msg478990 · Jeu 22 Mai 2008, 22:00 · sebllorente (Melanahnis)
+[image http://img509.imageshack.us/img509/3802/crashsnordvg2.png] Les sites du crash [image http://img509.imageshack.us/img509/3802/crashsnordvg2.png]
+
+[Citer]
+
+> Belette
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_belette.gif]
+> Plaine : en chassant ou en se déplaçantCrash : ?Lisière : en chassant Appât : [image http://media.650km.com/media/7/data/objets/322/42789021.gif]Attaque : 0-1 / Vie : 12-17Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Chèvre
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_chevre.gif]
+> Colline : en chassant ou en se déplaçantPlaine : en chassant Crash sud : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/327/77785452.gif]Attaque : 7-19 / Vie : 8-11Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Oie
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_oie.gif]
+> Lisière : en chassant ou en se déplaçantColline : en chassant ou en se déplaçantCrash : ?Appât : [image http://media.650km.com/media/7/data/objets/324/93562302.gif]Attaque : 2-4 / Vie : 8-11Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Pigeon
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_pigeon.gif]
+> Colline : en chassant ou en se déplaçantPlaine : en chassant ou en se déplaçantCrash nord : ?Appât : [image http://media.650km.com/media/7/data/objets/324/93562302.gif]Attaque : 0-1 / Vie : 8-11Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Tatou
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_tatou.gif]
+> Jungle : en chassant ou en se déplaçantLisière : ?Crash Sud : en se déplaçantSource : ?Appât : [image http://media.650km.com/media/7/data/objets/326/50973831.gif]Attaque : 3-7 / Vie : 111-141Gain : 40 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #12 · msg478992 · Jeu 22 Mai 2008, 22:01 · sebllorente (Melanahnis)
+Les ruines
+
+[image http://img508.imageshack.us/img508/7940/ruinesuc0.png]
+
+[Citer]
+
+> Araignée matoutou
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_araignee_matoutou.gif]
+> Jungle : en chassant ou en se déplaçantRuines : en ramassant des pierresLisière : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/325/46949210.gif]Attaque : 5-15 / Vie : 16-23Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Grizzly
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_grizzly.gif]
+> Montagnes : en chassantGrotte : en chassantRuines : en ramassant des pierres ou en fouillant les lieuxAppât : [image http://media.650km.com/media/7/data/objets/337/28045010.gif]Attaque : 45-119 / Vie : 74-98Gain : 40 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 20 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif] 2 [image http://media.650km.com/media/7/data/objets/133/62336030.gif]
+
+[Citer]
+
+> Naja
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_naja.gif]
+> Grotte : en chassant ou en se déplaçantCratère : en se déplaçantRuines : en ramassant des pierres ou en fouillant les lieuxAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 13-39 / Vie : 16-23Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Ours brun
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_ours_brun.gif]
+> Montagnes : ?Grotte : en chassantRuines : en ramassant des pierres ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/333/56840103.gif]Attaque : 58-96 / Vie : 77-94Gain : 50 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Python
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_python.gif]
+> Jungle : en chassant ou en se déplaçantRuine : en ramassant des pierresAppât : [image http://media.650km.com/media/7/data/objets/333/56840103.gif]Attaque : 19-57 / Vie : 32-47Gain : 10 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Renard argenté
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_renard_argente.gif]
+> Cratère : en se déplaçantRuines : en ramassant des pierresAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 13-28 / Vie : 37-44Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif] 1 [image http://media.650km.com/media/7/data/objets/130/45263542.gif]
+
+[Citer]
+
+> Tatou argenté
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_tatou_argente.gif]
+> Ruine : ?Appât : [image http://media.650km.com/media/7/data/objets/326/50973831.gif]Attaque : 5 / Vie : 152-197Gain : 60 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 15 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 30 [image http://media.650km.com/media/7/data/objets/309/10709520.gif] 3 [image http://media.650km.com/media/7/data/objets/130/45263542.gif]Bonus : 1 [image http://media.650km.com/media/7/data/objets/232/89734620.gif]
+
+[Citer]
+
+> Termite carnivore
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/des_termites_carnivores.gif]
+> Ruine : en ramassant des pierres, en fouillant les lieux ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/328/8397766.gif]Attaque : 22-57 / Vie : 8-11Gain : 1 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #13 · msg478993 · Jeu 22 Mai 2008, 22:01 · sebllorente (Melanahnis)
+Le cratère
+
+[image http://img522.imageshack.us/img522/9011/craterenh9.png]
+
+[Citer]
+
+> Aigle
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_aigle.gif]
+> Montagnes : en se déplaçant, en chassant ou en cherchant des oeufsCratère : ?Appât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 10-15 / Vie : 8-11Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+[Citer]
+
+> Bélier
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_belier.gif]
+> Montagnes : en chassantCratère : en se déplaçantColines : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/327/77785452.gif]Attaque : 9-20 / Vie : 13-17Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/12/82192559.gif]
+
+[Citer]
+
+> Naja
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_naja.gif]
+> Grotte : en chassant ou en se déplaçantCratère : en se déplaçantRuines : en ramassant des pierres ou en fouillant les lieuxAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 13-39 / Vie : 16-23Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Panthère noire
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/une_panthere_noire.gif]
+> Cratère : ?Jungle : en chassant ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 27-74 / Vie : 80-115Gain : 30 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Renard argenté
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_renard_argente.gif]
+> Cratère : en se déplaçantRuines : en ramassant des pierresAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 13-28 / Vie : 37-44Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif] 1 [image http://media.650km.com/media/7/data/objets/130/45263542.gif]
+
+[Citer]
+
+> Tigre
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_tigre.gif]
+> Jungle : en chassant ou en se déplaçantGrotte : en chassantCratère : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 40-117 / Vie : 87-118Gain : 40 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #14 · msg479035 · Jeu 22 Mai 2008, 22:54 · sebllorente (Melanahnis)
+La crique des dauphins
+
+[image http://philouzping.free.fr/650km/Images_Forum/environnements/dauphin.jpg]
+
+J'attends vos rapport de chasse pour ce terrain
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #15 · msg480133 · Sam 24 Mai 2008, 18:18 · sebllorente (Melanahnis)
+L'îlot
+
+[image http://philouzping.free.fr/650km/Images_Forum/environnements/ilot.jpg]
+
+[Citer]
+
+> Castor
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_castor.gif]
+> Lisière : en se déplaçant ou en chassantSource : en se déplaçantL'îlot : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/322/42789021.gif]Attaque : 1-2 / Vie : 14-15Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #16 · msg480137 · Sam 24 Mai 2008, 18:22 · sebllorente (Melanahnis)
+La pirogue d'Haka
+
+[image http://philouzping.free.fr/650km/Images_Forum/environnements/haka.jpg]
+
+Comme pour la crique et l'îlot, envoyez moi vos rencontres pour cet environnement
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #17 · msg574127 · Mer 08 Oct 2008, 17:05 · sebllorente (Melanahnis)
+La grotte
+[image http://philouzping.free.fr/650km/Images_Forum/environnements/grotte.jpg]
+
+[Citer]
+
+> Grizzly
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_grizzly.gif]
+> Montagnes : en chassantGrotte : en chassantRuines : en ramassant des pierres ou en fouillant les lieuxAppât : [image http://media.650km.com/media/7/data/objets/337/28045010.gif]Attaque : 45-119 / Vie : 74-98Gain : 40 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 20 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif] 2 [image http://media.650km.com/media/7/data/objets/133/62336030.gif]
+
+[Citer]
+
+> Naja
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_naja.gif]
+> Grotte : en chassant ou en se déplaçantCratère : en se déplaçantRuines : en ramassant des pierres ou en fouillant les lieuxAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 13-39 / Vie : 16-23Gain : 2 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Ours brun
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_ours_brun.gif]
+> Montagnes : ?Grotte : en chassantRuines : en ramassant des pierres ou en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/333/56840103.gif]Attaque : 58-96 / Vie : 77-94Gain : 50 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 10 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Tigre
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_tigre.gif]
+> Jungle : en chassant ou en se déplaçantGrotte : en chassantCratère : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/332/67914014.gif]Attaque : 40-117 / Vie : 87-118Gain : 40 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 10 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 5 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+[Citer]
+
+> Varan venimeux
+> [image http://philouzping.free.fr/650km/Images_Forum/bestiaire/un_varan_venimeux.gif]
+> Jungle : en chassant ou en se déplaçantGrotte : en chassant ou en se déplaçantPlage : en se déplaçantAppât : [image http://media.650km.com/media/7/data/objets/329/65509818.gif]Attaque : 15-43 / Vie : 20-29Gain : 7 [image http://media.650km.com/media/7/data/objets/10/3285703.gif] 4 [image http://media.650km.com/media/7/data/objets/12/82192559.gif] 2 [image http://media.650km.com/media/7/data/objets/309/10709520.gif]
+
+retour au sommaire [http://forum.650km.com/index.php?topic=35204.msg478802#msg478802]
+
+--- #18 · msg577824 · Mer 15 Oct 2008, 16:27 · sebllorente (Melanahnis)
+MAJ effectuée (certains diront enfin, moi le premier !!!!) J'attends de vous que vous me rapportiez toutes les erreurs remarquées ou compléments d'infos à rajouter, notamment avec la modification des PA de certains animaux.
+Merci à vous de votre contribution à ce bestiaire

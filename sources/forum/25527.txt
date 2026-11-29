@@ -1,0 +1,507 @@
+# [Communautaire] Gérer vos objectifs facilement...
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=25527.0
+messages: 69 (captures lues : 9)
+
+--- #0 · msg384197 · Lun 28 Jan 2008, 19:13 · Bab83 (Shaolanom)
+Salut à tous !
+
+Est-ce que comme moi vous avez aussi de la peine à savoir quelle ressource et combien ramasser pour remplir vos objectifs lorsque vous devez contruire 3 fil barbelé, 4 calot en cuir tanné, 2 marteaux et 1 canne à pêche ?
+
+Objectifs 650km est né pour vous aider !
+
+Cette petite application vous calculera automatiquement les ressources à ramasser pour remplir vos objectifs.
+
+Rendez-vous donc sur http://650km.dyn-o-saur.com pour la découvrir !
+
+Et n'hésitez pas à laisser vos remarques, suggestions, etc. sur ce forum.
+
+Comme je ne suis encore qu'au niveau 60 et que je n'ai pas encore tous les livres et donc tous les objets constructibles, je compte sur vous pour m'aider à remplir la base de données de Objectifs 650km avec des objets supplémentaires.
+
+A bientôt
+
+Mathieu
+
+--- #1 · msg384200 · Lun 28 Jan 2008, 19:19 · Zeery (Inahoderi)
+Il y a déjà le generateur de ressources de tigroo de disponible mais c'est bien d'y avoir pensé.
+Et voilà le topic [http://forum.650km.com/index.php?topic=22157.0] !
+
+--- #2 · msg384226 · Lun 28 Jan 2008, 19:53 · Bab83 (Shaolanom)
+Oups........... Le petit bug lors de l'inscription est corrigé
+
+--- #3 · msg384361 · Lun 28 Jan 2008, 22:42 · Bab83 (Shaolanom)
+Un bug lors de l'ajout d'un objet à un objectif sous IE a été aussi corrigé...
+
+--- #4 · msg385088 · Mar 29 Jan 2008, 17:54 · j-fi (Melanahnis)
+Je préfère celui de Tigroo... pas besoin de s'inscrire pour l'utiliser... désolé
+
+--- #5 · msg385090 · Mar 29 Jan 2008, 18:01 · rapadonf (Major Geek)
+même avis que j-fi mais il faut quand même encourager ceux qui crée donc je me suis inscrit tout de même cette nuit
+par contre j'ai pas tout bien saisi l'intéret
+
+--- #6 · msg385570 · Mer 30 Jan 2008, 07:47 · lapine_maligne (Shaolanana)
+pas super.... je me suis inscrite, mais j'ai ete decue. il faut avoir ses ressources et tout le tralalala. donc en gros c'est pour dire qu'est-ce qu'il te restera apres la construction de quelque chose, sauf que ca c'est facile a faire a la main. ce qui est dur, c'est de savoir combien de ressources ca prend quand ya plus qu'1 objet a construire....
+
+--- #7 · msg385590 · Mer 30 Jan 2008, 08:50 · Bab83 (Shaolanom)
+En fait il faut avoir tes ressources afin que le système puisse t'indiquer combien de ressources il reste à ramasser pour construire les différents objets de l'objectifs.
+
+Si tu ne rempli pas les ressources, le système t'indiquera la quantité totale de ressources nécessaires, qui est ce que tu souhaite savoir.
+
+A la différence du fichier Excel de tigroo, ce système permet de gérer tous tes objectifs à la suite, sans avoir à repartir de 0 à chaque fois.
+
+@+
+
+--- #8 · msg385621 · Mer 30 Jan 2008, 09:43 · Bigbentem (Mister Inaho)
+Oui mais tu ne tiens pas compte des construction et des stock générique... pour le moment, que ce soit tigroo ou toi le travail est de qualité mais manque encore les turc un peu casse pieds!!! mais on avance grace à vous et vos idées
+
+--- #9 · msg385630 · Mer 30 Jan 2008, 10:08 · Bab83 (Shaolanom)
+Hello !!
+
+Pour les constructions du campement j'ai prévu de les ajouter tout bientôt
+
+Qu'appelles-tu "stock génériques" ?
+
+@+
+
+--- #10 · msg385639 · Mer 30 Jan 2008, 10:21 · Bigbentem (Mister Inaho)
+bha tout simplement les pièce de cuire déjà présente ou tout les bidouille déjà en stoque
+
+Edit : autant pour moi je viens de trouver!!!
+Donc c'est juste que l'interface n'est aps très intuitive a mon gout mais faut juste s'y faire je pense
+
+bon je viens de recommencer en me disant mon pauvre garçon tu es une buse!!!
+
+Donc commentaires :
+Je pense que tu devrais laissé les regroupements par catégorie comme ils sont, je m'explique, quand on défini les stock de ressource ce serrai bien que les plantes soient d'un coté et les ressource d'un autre, et pourquoi pas séparer les ressources de l'alimentaire!!
+faire aussi un catégorie avec les artéfacts (lingette, verres, barre de céréale...)
+de même dans les objects laissé les éléments dans leurs classification du jeux on cherche un peu moins.Je n'ai pas non plus bien saisi (petite manque de commentaires peut-être) quand tu défini tes stocks et fabriquer, je n'avais pas compris que ça prenais dans tes stocks de ressource et fabriquais et les ajoutait!!! mais belle fonctionnalité, je pense que un petit lien en plus pour dire ajouter à l'objectif, c'est plus visuel que depuis les liste découlantes de la section objectif!
+Oui aussi prévoir annuler une action typiquement, je me suis tromper je pensais ajouter à mon objectif la construction de clou et bah non je les fabriquais donc ressource a remette à jour
+
+Je sais je dis ça de ma fenêtre mais je suis tout près à t'aider et te donner mes commentaires.
+
+--- #11 · msg385647 · Mer 30 Jan 2008, 10:37 · Bab83 (Shaolanom)
+Ah alors je vais tenter d'améliorer tout ça... Mais ce soir, parce que là au boulot j'ai d'autres trucs à développer
+
+@+
+
+--- #12 · msg385657 · Mer 30 Jan 2008, 10:53 · Bigbentem (Mister Inaho)
+Je t'ai mis mes différent commentaires mais je peux continuer de fouiner!!
+On peux continuer en MP au besoin
+
+--- #13 · msg387317 · Jeu 31 Jan 2008, 18:58 · jef91 (Shaolanom)
+juste un passage pour feliciter tous ceux qui se donnent tant de mal, et qui mettent leur talent à profit pour nous simplifier la vie!
+
+--- #14 · msg387532 · Jeu 31 Jan 2008, 22:25 · Bab83 (Shaolanom)
+[Citation de: jef91 le Jeu 31 Jan 2008, 18:58]
+
+> juste un passage pour feliciter tous ceux qui se donnent tant de mal, et qui mettent leur talent à profit pour nous simplifier la vie!
+
+Merci
+
+Des nombreuses mises à jour sur l'outil aujourd'hui. Allez y faire un tour !!
+
+@+
+
+--- #15 · msg387732 · Ven 01 Fév 2008, 10:30 · Bigbentem (Mister Inaho)
+Je suis contant de voire(Merci Angie ) la mise a jour
+
+Je vais chercher mais je crois que j'ai une idée pour toi encore je t'envoi un mp
+
+edit : correction et pour dire le MP est parti
+
+Le Bestière des iles alors ça c'est une top idée!!!! manquerais plus que l'on puisse cliquer sur les appat pour les ajouter à l'inventaire de fabrication
+
+Franchement très bon boulot!!! J'étais fan de la feuille excel de Tigroo mais là, je vois tout l'avantage que ce soit en ligne, plus besoin de réfléchir on l'a de n'importe ou
+
+--- #16 · msg388545 · Sam 02 Fév 2008, 09:36 · djembakine
+Bonjour,
+
+je trouve ton site très pratique, j'utilisais le tableau de Tigroo mais j'ai des problèmes avec ses macros dans OpenOffice et installer excel pour ça, bof !
+
+Donc avec ton site c'est nickel, félicitations !
+
+juste en remarque : toutes les améliorations de campement ne sont pas visibles, c'est moi ou tout n'est pas implémenté ?
+
+Merci a+
+
+--- #17 · msg388594 · Sam 02 Fév 2008, 11:22 · koulou (Shaolanana)
+bonjour,
+
+merci beaucoup pour ton site
+
+Le Bestiaire, c'est une superbe idée.
+Très simple et tres rapide.
+Le grimoire est tres bien fait sur le forum, mais tres lourd a charger, quand on veux juste connaitre l'emplacement de chasse d'un animal.
+
+merci à toi et à tous ceux qui, même perdu sur une ile , nous font profiter de leur idées et de leur talent.
+
+--- #18 · msg388935 · Sam 02 Fév 2008, 18:55 · Bigbentem (Mister Inaho)
+djembakine, non effectivment toute les constructions ne sont pas encore implémentées mais c'est encours je pense
+
+--- #19 · msg393456 · Sam 09 Fév 2008, 09:54 · sofiou (Phi-Karaho)
+BRAVOOO Bab83 pour ce site et ton fabuleux travail ! j'adore
+
+Très utile surtout pour les flemmes de calcul comme moi ! j'étais déjà très fane de la feuille de calcul de Tigroo mais çà semble beaucoup plus pratique, c'est surtout que c'est en ligne et que pour le générateur c'est à télécharger !
+
+Les + :
+
+- le bestiaire selon notre île
+- les livres qui inscrivent automatiquement les objets que l'on peut fabriquer
+- la facilité pour inscrire les ressources et objets possédés rangés par catégories
+- le calcul automatique, bien évidemment
+- la facilité d'utilisation
+- c'est accessible pour tous le monde
+
+A améliorer (si je peux me permettre) :
+
+- la déco : un peu plus de dessins serait bien venue et égaillerait le site. La couleur est un peu flashi mais çà ne me gène pas
+- les objectifs : j'ai pas compris tout de suite ce que je devais mettre en objectif et comment je mettais mes objets à construire (mais c'est peut être moi qui ne suis pas très maline)
+- sur la première page des objectifs, je rajouterais à côté de "Nom" et "Objets désirés" une autre colonne avec ce qu'il y a à ramasser et à construire pour que ce soit lisible tout de suite et laisser quand même la possibilité d'aller voir le détail (mais au moins on y est pas obligé)
+- le cumul de ressources nécessaires : si je mets plusieurs objectifs je dois aller voir pour chacun se que je dois fabriquer et ramasser, çà serais plus pratique d'avoir le cumul pour les objectifs.
+- le campement où toutes les constructions ne sont pas encore implémentées, mais tu y travailles d'après ce que j'ai lu
+
+C'est bien ce que tu as fait ... bon aller ! ... courage pour le travail qui t'attends
+Je ne sais pas trop comment je pourrais t'aider mais n'hésite pas à me demander
+
+--- #20 · msg393532 · Sam 09 Fév 2008, 11:21 · Bab83 (Shaolanom)
+[Citation de: sofiou le Sam 09 Fév 2008, 09:54]
+
+> BRAVOOO Bab83 pour ce site et ton fabuleux travail ! j'adore
+
+Merci !!!
+
+[Citation de: sofiou le Sam 09 Fév 2008, 09:54]
+
+> - la déco : un peu plus de dessins serait bien venue et égaillerait le site. La couleur est un peu flashi mais çà ne me gène pas
+
+En effet le graphisme n'est pas forcément mon point fort ;-) Mais si quelqu'un a des idées, elles sont les bienvenues...
+
+[Citation de: sofiou le Sam 09 Fév 2008, 09:54]
+
+> - les objectifs : j'ai pas compris tout de suite ce que je devais mettre en objectif et comment je mettais mes objets à construire (mais c'est peut être moi qui ne suis pas très maline)
+
+Euh... je ne comprends pas très bien... Arrive-tu a être plus clair ?
+
+[Citation de: sofiou le Sam 09 Fév 2008, 09:54]
+
+> - sur la première page des objectifs, je rajouterais à côté de "Nom" et "Objets désirés" une autre colonne avec ce qu'il y a à ramasser et à construire pour que ce soit lisible tout de suite et laisser quand même la possibilité d'aller voir le détail (mais au moins on y est pas obligé)
+
+Bonne idée, je vais voir pour mettre ça en place.
+
+[Citation de: sofiou le Sam 09 Fév 2008, 09:54]
+
+> - le cumul de ressources nécessaires : si je mets plusieurs objectifs je dois aller voir pour chacun se que je dois fabriquer et ramasser, çà serais plus pratique d'avoir le cumul pour les objectifs.
+
+En fait tout l'intérêt de l'application est là... Si tu dois faire 3 pelles, 2 barbelés et ramasser 3429 bois, tu ne fais qu'un seul objectif, et tu mets tous ces éléments dedans. Du coup les ressources indiquées à ramasser seront celles nécessaires pour construire tous les objets.
+
+[Citation de: sofiou le Sam 09 Fév 2008, 09:54]
+
+> - le campement où toutes les constructions ne sont pas encore implémentées, mais tu y travailles d'après ce que j'ai lu
+
+Oui ça va arriver tout bientôt !
+
+@+
+
+--- #21 · msg393580 · Sam 09 Fév 2008, 12:28 · Orq64 (Inahoori)
+Je viens de m'inscrire et de découvrir ton site. Ca m'a l'air assez réussi.
+C'est vrai que c'est sensiblement la même chose que le générateur de ressources de Tigroo.
+Je ne sais pas si le fait que ce soit en ligne est essentiel, car on dépend donc de la connexion, tands que sous Excel...
+
+Je te fais parvenir davantage de remarques sous peu.
+
+--- #22 · msg393635 · Sam 09 Fév 2008, 13:40 · sofiou (Phi-Karaho)
+[Citation de: Bab83 le Sam 09 Fév 2008, 11:21]
+
+> En effet le graphisme n'est pas forcément mon point fort ;-) Mais si quelqu'un a des idées, elles sont les bienvenues...
+
+j'ai quelques images en stock et du coup quelques idées, mais je n'y connais rien en site internet ni le format dont tu as besoin !
+
+[Citation de: Bab83 le Sam 09 Fév 2008, 11:21]
+
+> [Citation de: sofiou le Sam 09 Fév 2008, 09:54]
+
+> > - les objectifs : j'ai pas compris tout de suite ce que je devais mettre en objectif et comment je mettais mes objets à construire (mais c'est peut être moi qui ne suis pas très maline)
+
+> Euh... je ne comprends pas très bien... Arrive-tu a être plus clair ?
+
+[Citation de: Bab83 le Sam 09 Fév 2008, 11:21]
+
+> [Citation de: sofiou le Sam 09 Fév 2008, 09:54]
+
+> > - le cumul de ressources nécessaires : si je mets plusieurs objectifs je dois aller voir pour chacun se que je dois fabriquer et ramasser, çà serais plus pratique d'avoir le cumul pour les objectifs.
+
+> En fait tout l'intérêt de l'application est là... Si tu dois faire 3 pelles, 2 barbelés et ramasser 3429 bois, tu ne fais qu'un seul objectif, et tu mets tous ces éléments dedans. Du coup les ressources indiquées à ramasser seront celles nécessaires pour construire tous les objets.
+
+euh... c'est là que pour moi ce n'étais pas très clair, mais maintenant je comprend mieux
+
+disons que j'ai eu du mal à saisir l'arborescence (si on dit comme çà). Dans ce cas là, je mettrais "nom de votre objectif" (ou niveau) et sur la même page (ou une page qui suit) "mes objectifs" ou "mes objets à fabriquer/ramasser"
+car si je comprend mieux, après avoir écrit le nom de notre objectif, on est obligé d'aller dans "modifier les objets désirés" puis "ajouter un objet", pour inscrire ce qu'on doit construire/ramasser, si non y a une astuce que je n'ai pas saisie ! Pour ma part il me manque une certaine lisibilité (mais c'est très perso), à voir avec les autres utilisateurs...
+
+bon je ne sais pas si je suis très claire on s'contacte par MP !
+
+--- #23 · msg393656 · Sam 09 Fév 2008, 13:57 · Bab83 (Shaolanom)
+[Citation de: sofiou le Sam 09 Fév 2008, 13:40]
+
+> [Citation de: Bab83 le Sam 09 Fév 2008, 11:21]
+
+> > En effet le graphisme n'est pas forcément mon point fort ;-) Mais si quelqu'un a des idées, elles sont les bienvenues...
+
+> j'ai quelques images en stock et du coup quelques idées, mais je n'y connais rien en site internet ni le format dont tu as besoin !
+
+Le format JPG pourra faire l'affaire...
+
+--- #24 · msg394621 · Dim 10 Fév 2008, 22:16 · Orq64 (Inahoori)
+Comme promis, mes remarques :
+
+1) J'ai entré mes stocks, ajouté 2 objectifs : les objets désirés n'apparaissent pas, c'est comme si l'icône [image http://650km.dyn-o-saur.com/images/details.gif] n'était pas opérationnelle, je n'arrive pas à voir les ressources qu'il me manque.
+Comme l'a fait remarquer sofiou, il manque des explications à ce niveau me semble-t-il, car ça fonctionne certainement et c'est moi qui ne sait pas faire.
+
+2) Pourquoi ne puis-je pas remplacer les *** par les bonnes lettres dans la rubrique ... des objets ?
+
+3) 2 petites corrections orhographiques à apporter : casserolle et cynorrhodons.
+
+4) Enfin, concernant le bestiaire, même si celui-ci est très bien fait, il est incomplet, mais ce n'est pas ta faute, car les bestiaires de 650km ne le sont pas.
+
+Bravo pour ton boulot en tout cas.
+
+--- #50 · msg415619 · Mar 11 Mar 2008, 12:10 · BABETTE94550 (Inahoderi)
+Félicitation Bab
+je voulais juste te signaler une petite erreur : pour la chasse aux cochons sauvages sur shaolan avec appâts on ne le trouve pas en jungle mais en lisière
+
+j'ai fait l'expérience ce matin , voila j'espère que cela te servira
+et encore bravo pour tout exam+site
+d'une mamie
+
+--- #51 · msg415681 · Mar 11 Mar 2008, 13:41 · j-fi (Melanahnis)
+J'ai finalement fini par m'inscrire (je n'ai pas pu résister bien longtemps) et je dois saluer le travail accompli.
+Le système de calcul d'objectif (une fois qu'on l'a compris) et tout simplement fantastique !!! Un grand BRAVO à toi Bab pour ce fabuleux travail et au passage pour la réussite de tes exams.
+
+Un petit bug au passage : il n'y a pas de lieu sûr pour chasser la petite araignée...
+
+--- #52 · msg416691 · Mer 12 Mar 2008, 15:41 · prissou01 (Shaolanana)
+felicitation aussi bab ( pour tes exam's et pour ton site ) et sofiou aussi j'espere que ton "truc" sera sur objectifs 650
+
+--- #53 · msg440267 · Lun 07 Avr 2008, 10:25 · Bigbentem (Mister Inaho)
+Quelqu'un a des nouvelles de Bab83
+
+--- #54 · msg440341 · Lun 07 Avr 2008, 12:01 · DianeNet (Mokonahiné)
+J'ai essayé de troquer avec elle hier et il y avait écrit : vous devez être ds la même position pour accepter ce troc, hors, j'en envoyais un
+
+--- #55 · msg445326 · Sam 12 Avr 2008, 17:08 · nathgyver (Inahoderi)
+allez un p'tit n'up !
+ca serait dommage que ce topic soit enterré parce que cet outil est vraiment génial
+
+Quelqu'un a des nouvelles de Bab83 ?
+
+--- #56 · msg445799 · Dim 13 Avr 2008, 13:58 · prissou01 (Shaolanana)
+surement en train de reviser
+
+--- #57 · msg446108 · Dim 13 Avr 2008, 21:50 · Triton (The famous Shaol' Naturaliste)
+faut éviter de upper les sujets, en cas de besoin envoyez un mp à la personne concernée
+
+[image http://anouslesamies.a.n.pic.centerblog.net/pd3snznh.gif]
+
+--- #58 · msg447389 · Lun 14 Avr 2008, 23:00 · krisx (Répertorieuse Shaol')
+Poisson effacé ^^
+
+--- #59 · msg466673 · Mar 06 Mai 2008, 10:20 · Bab83 (Shaolanom)
+Salut à tous !!
+
+Voilà enfin des nouvelles !! J'ai ajouté des éléments de campement ainsi que les derniers livres et objets.
+
+Il me manque encore des images, notamment pour les éléments de campement, ainsi que les ressources nécessaires pour les éléments de campement. N'hésitez pas à m'envoyer tout ça par MP ou email.
+
+Je suis en train de travailler sur le module permettant d'importer directement les stocks avec un copier-coller de la page Inventaire, mais ce n'est pas tout simple.
+
+Je regarde aussi pour le nouveau design grâce aux images que vous m'avez fait parvenir.
+
+@+
+
+Bab83
+
+--- #60 · msg466683 · Mar 06 Mai 2008, 10:56 · Bigbentem (Mister Inaho)
+Yes des super nouvelles!!!!!
+
+Pour le images de campement je pense que le fichier excel de tigroo devrait t'aider et les ressources necessaire sont dedans
+
+--- #61 · msg480312 · Sam 24 Mai 2008, 22:02 · Cmoi
+merci beaucoup pour la mise en place de ce site, je n'ai pas Excel ^^
+
+petite amélioration peut-être à envisager au début, pour l'étape où il faut entrer tout ses livres que j'ai trouvée fastidieuse (un système de "à cocher", avec un seul bouton de validation au bout ?)
+
+--- #62 · msg491435 · Ven 06 Jun 2008, 12:39 · Psikopat (Shaolanom)
+Yep je viens de m'inscrire, et je trouve que c'est très bien réalisé, félicitation pour ton travail.
+Continue comme ça.
+Si je peux apporter de mon aide, contacte-moi, j'essaierais de t'aider comme je peux.
+
+A++
+
+--- #63 · msg523324 · Mar 15 Jui 2008, 15:12 · Bab83 (Shaolanom)
+Bonne nouvelle, je suis en train d'ajouter les nouveaux objets du campement !!
+
+Mais j'aurais besoin de votre aide. J'ai deux sources pour trouver les ressources nécessaires à la construction des éléments du campement, à savoir le générateur Excel de Tigroo et ***censuré***. Toutefois, pour certains éléments, ces deux sources ne concordent pas. j'ai donc besoin de vous.
+
+La liste des éléments posant problème est affichée sur la page d'accueil de mon site.
+
+Merci d'avance !
+
+--- #64 · msg523463 · Mar 15 Jui 2008, 18:08 · Bab83 (Shaolanom)
+Grande nouveauté : un formulaire, disponible dans le menu "Objets", vous permet de mettre à jour automatiquement vos stocks de ressources simplement en collant la source de la page dans un formulaire.
+
+Pour l'instant seules les ressources de base, minérales et végétales sont disponibles mais les objets vont suivre tout bientôt.
+
+N'hésitez pas à laisser vos impressions ici et à signaler tout bug.
+
+@+
+
+--- #65 · msg523471 · Mar 15 Jui 2008, 18:22 · Orq64 (Inahoori)
+Je te conseille vivement d'éditer ton premier post d'aujourd'hui.
+La pub est interdite (surtout pour ce site ).
+
+--- #66 · msg523609 · Mar 15 Jui 2008, 21:49 · Bab83 (Shaolanom)
+Oups... désolé... je savais pas pour le site
+
+--- #67 · msg524874 · Jeu 17 Jui 2008, 15:35 · Bab83 (Shaolanom)
+Et voilà, la version 2.0 est terminée !
+
+Tous les stocks sont désormais importables automatiquement.
+
+De plus j'ai rajouté des objets, des images ainsi que réorganiser les catégories d'objets.
+
+Un nouveau livre est aussi apparu.
+
+Il me manque toujours quelques ressources nécessaires ainsi que quelques images. Merci d'avance de votre aide !!
+
+@+
+
+--- #68 · msg524923 · Jeu 17 Jui 2008, 17:26 · j-fi (Melanahnis)
+Mathieu, je t'ai envoyé un mail avec quelques infos
+
+--- #69 · msg525216 · Jeu 17 Jui 2008, 23:25 · Orq64 (Inahoori)
+Et moi, un mp.
+
+--- #70 · msg525220 · Jeu 17 Jui 2008, 23:33 · Triton (Prince de la Jungle au service de sa Soliante)
+je sais que c'est pas sur le forum...mais (comme tu semble respecter la censure) les images des nouvelles ressources végétales sont encore normalement top secrètes
+
+--- #71 · msg525239 · Jeu 17 Jui 2008, 23:54 · Orq64 (Inahoori)
+Je suis en train de mettre toutes mes installations de campement.
+Comme on ne peut en avoir qu'une de chaque quelle qu'elle soit par perso, tu aurais pu mettre un bouton à clic unique pour construire.
+
+Sinon, beau boulot.
+
+--- #72 · msg531886 · Mer 30 Jui 2008, 01:53 · StoiK
+Application intéressante, mais la mise à jour des stocks est fastidieuse...
+
+--- #73 · msg532376 · Mer 30 Jui 2008, 21:22 · Bab83 (Shaolanom)
+Hello !
+
+Depuis peu de temps, il est possible de mettre à jour tous les stocks d'une page en collant simplement la source d'une page de 650km.com dans un formulaire de l'application. Ceci est accessible dans le menu "Objets" -> "Mettre à jour le stock"
+
+@+
+
+--- #74 · msg532781 · Jeu 31 Jui 2008, 15:55 · Bigbentem (Mister Inaho)
+et je confirme que ça marche super bien!!!!
+
+--- #75 · msg538883 · Mer 13 Aoû 2008, 00:49 · Orq64 (Inahoori)
+En effet, Bbt.
+
+En revanche, il y a une erreur sur la dernière installation du campement.
+J'ai envoyé un mp à bab83 pour la lui signaler.
+
+--- #76 · msg543249 · Jeu 21 Aoû 2008, 21:16 · magube (Inahoderi)
+Bonjour,
+
+Je n'arrive pas à mettre mes stocks automatiquement à jour. Malgré moult tentatives de toutes sortes, j'ai toujours "La source ne correspond pas à la page choisie".
+
+Même, normalement, pas trop bêbête j'y arrive pas "en collant simplement la source d'une page de 650 km.com dans un formulaire de l'application" ne serait-ce qu'avec les ressources de bases.
+
+J'ai donc 2 questions : En guise de formulaire j'ai une page vide, c'est normal ? En fait, c'est quoi la source ?
+
+Allez une 3e : dans l'aide ce ne serait pas bien qu'il y ait un mode opératoire très simple pour les newbees ? Parce que c'est un peu longuet manuellement.
+
+--- #77 · msg543255 · Jeu 21 Aoû 2008, 21:27 · nathgyver (Inahoderi)
+sous quel navigateur es-tu ?
+sous firefox, afficher la page ressources de bases (par exemple), clic droit sur la page puis selectionne code source de la page. Ca t'ouvre une page avec le code, clic droit copie, puis clic droit dans objectif 650km coller, valider la liste et voilà, ta liste de ressources de base est chargée.
+sous IE, je ne sais plus la désignation exacte mais le principe est le même
+
+--- #78 · msg543288 · Jeu 21 Aoû 2008, 22:28 · magube (Inahoderi)
+Il fallait donc tout sélectionner et copier.
+
+Un grand merci Nathgyver
+
+--- #79 · msg564491 · Mar 23 Sep 2008, 16:57 · Bab83 (Shaolanom)
+Salut à tous !
+
+Quelques nouveaux objets et livres ont été ajoutés sur le site.
+
+Si vous trouvez des erreurs, n'hésitez pas à me les signaler au plus vite.
+
+@+
+
+--- #80 · msg610147 · Sam 06 Déc 2008, 14:13 · Cmoi
+il faudrait la même chose pour quand on se met dans l'objectif d'entamer une quête
+j'n'en peux plus de faire des allers-retours dans les différents onglets pour savoir si j'aurai assez de ceci ou cela, ou assez de matières pour fabriquer encore cela, etc... la quête du tombeau perdu est assez horrible pour ça
+
+--- #81 · msg610614 · Dim 07 Déc 2008, 18:18 · pinky3022 (Shaolanom)
+c'est en préparation... Mais ça demande du temps, désolé.
+
+--- #82 · msg610931 · Lun 08 Déc 2008, 09:28 · Delphine
+Bonjour,
+
+je me suis inscrite sur ce site il n'y a pas très longtemps, mais j'ai un problème, j'ai envoyé un mail à Mathieu, il n'a pas du avoir le temps de me répondre, je n'arrive pas à mettre à jour mes stocks via le code source. je suis sur Mozilla et rien n'y fait, j'ai cette phrase pour toute réponse : "La source ne correspond pas à la page choisie."
+merci de votre aide.
+
+Dedel77
+
+--- #83 · msg611095 · Lun 08 Déc 2008, 13:47 · Cmoi
+[Citation de: pinky3022 le Dim 07 Déc 2008, 18:18]
+
+> c'est en préparation... Mais ça demande du temps, désolé.
+
+oh excellent ^^ (puis après étant donné que ça n'a rien d'une obligation, peu importe le temps que ça prend ;p)
+
+--- #84 · msg611407 · Lun 08 Déc 2008, 20:06 · elolo17 (Phi-Karaho)
+bonjour,
+J'ai le même problème, toujours la phrase "La source ne correspond pas à la page choisie." J'ai essayé plusieurs fois mais je n'y arrive pas . Je suis sous internet explorer. J'ai aussi essayé sous Mozilla mais pareil. si quelqu'un peut nous aider ce serait vraiment sympa parce que c'est vrai que manuellement c'est long
+merci
+elolo17
+
+--- #85 · msg611472 · Lun 08 Déc 2008, 21:17 · nathgyver (Inahoderi)
+sous firefox, afficher la page ressources de bases (par exemple), clic droit sur la page puis sélectionner code source de la page. Ca ouvre une page avec le code, clic droit copier
+Dans objectifs 650km, sélectionner dans page "ressources de bases"
+clic droit dans la grande fenêtre objectif 650km coller, valider la liste et voilà, la liste de ressources de base est chargée. il faut juste faire attention de bien sélectionner la bonne page au début (si vous n'avez pas sélectionné la page, ou pas sélectionné la bonne page (par exemple vous chargez la page ressource de base alors que vous avez sélectionné les ressources minérales dans objectifs 650km, l'erreur que vous avez apparait)
+
+j'espère avoir été claire
+
+--- #86 · msg611484 · Lun 08 Déc 2008, 21:53 · Delphine
+merci pour cette réponse rapide,
+C'est tout a fait clair, c'est exactement ce que je fais et ça ne marche pas...
+je vais réessayez plus tard.
+
+Malgré tout merci.
+
+--- #87 · msg611513 · Lun 08 Déc 2008, 22:24 · nathgyver (Inahoderi)
+Dans le doute, je viens de réessayer et ça ne fonctionne plus (alors qu'avant oui)
+même erreur que vous deux, donc il doit y avoir un petit souci sur le site
+
+--- #88 · msg611596 · Mar 09 Déc 2008, 09:42 · Delphine
+merci d'avoir essayé. ça me rassure de savoir que le problème ne vient pas de chez moi
+sans doute une mise à jour je vais patienter.
+
+--- #89 · msg611724 · Mar 09 Déc 2008, 14:35 · pinky3022 (Shaolanom)
+je crois surtout que ce site a été abandonné. Il n'est plus mis a jour depuis bien longtemps...
+
+--- #90 · msg611982 · Mar 09 Déc 2008, 19:01 · nathgyver (Inahoderi)
+Bab83 est étudiant, il a peut-être des examens...
+
+--- #91 · msg611987 · Mar 09 Déc 2008, 19:06 · elolo17 (Phi-Karaho)
+c'est pas grave on va patienter après tout on a le temps, ce jeu n'est pas une course. On va continuer de mettre à jour nos stocks " à la main ". c'est un peu plus long mais ca marche.
+
+--- #92 · msg612016 · Mar 09 Déc 2008, 19:32 · pinky3022 (Shaolanom)
+des examens depuis avril dernier ?
+
+--- #93 · msg616639 · Jeu 18 Déc 2008, 12:13 · Cmoi
+j'ai le même souci de "La source ne correspond pas à la page choisie." quand je veux mettre à jour le stock alors que ça fonctionnait (et que je savais donc le faire fonctionner :p) il y a encore quelques semaines
+
+(et puis le site n'est pas à l'abandon o_O encore moins depuis Avril, rien qu'en Septembre y'avait l'ajout de nouveaux contenus)

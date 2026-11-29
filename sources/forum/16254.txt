@@ -1,0 +1,104 @@
+# [Redondant] bug construction jardin
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=16254.0
+messages: 19 (captures lues : 9)
+
+--- #0 · msg290604 · Jeu 11 Oct 2007, 15:58 · Madcaptain
+Bonjour à Tous,
+
+Je suis sur l'île Mokona. J'ai cherché un peu partout dans le forum mais je n'ai pas trouvé de réponse. Donc je poste.
+
+J'ai un jardin potager. Je peux le cultiver avec l'aide d'une bêche.
+Avant la V2, la bêche ne s'usait jamais. J'ai cru que le passage à la V2 ne changerait rien.
+Je construit ma bêche, l'équipe. Je vois donc un niveau de solidité. Mais il ne diminue pas en fonction des utilisation.
+Il apparaît pourtant que la bêche s'use car elle a disparu au bout d'un certain temps d'utilisation journalière.
+
+Est ce un vrai bug?
+
+Désolé si cette histoire vous est familière.
+
+--- #0 · msg290605 · Jeu 11 Oct 2007, 16:01 · mimissicu (Shaolanana)
+j'ai un probleme depuis quelques jours je ne voit plus le temps qu'il fait sur l'île cela m'embète beaucoup parce que quand il fait mauvais j'ai pour habitude de rester au campement pour éviter les maladies!
+
+--- #0 · msg290653 · Jeu 11 Oct 2007, 16:52 · bougabouga
+Bonjour dans mes objectifs je dois construire un champ de culture de type evolué..
+je le fais et la pb c'est pas pris en compte dans la realisation de mes objectifs... mais je ne peux evoluer que vers qqch d'encore plus cher en ressource!!!
+
+merci de regarder ce qui se passe
+
+Sinon ce matin à 10 je n'avais que 40% d'energie alors que ma derniere connection remontait à hier soir 18h!!!
+
+--- #1 · msg290608 · Jeu 11 Oct 2007, 16:04 · Lline (Bibliothécaire)
+Bonjour
+Bug déjà recensé là [http://forum.650km.com/index.php?topic=15386.0], nous ne pouvons pas plus t'aider en attendant la résolution
+
+--- #1 · msg290611 · Jeu 11 Oct 2007, 16:09 · rapadonf (Major Geek)
+Il me semble que sa solidité est de 20 utilisations !
+
+--- #1 · msg290663 · Jeu 11 Oct 2007, 17:01 · Angie (Shibari d'Enfer)
+tu as peut etre une autre évolution a faire non ?
+
+--- #2 · msg290612 · Jeu 11 Oct 2007, 16:11 · rapadonf (Major Geek)
+Pour éviter les maladies, il suffit juste d'être DANS ton campement au moment de la mise à jour de minuit et d'avoir de la chance pour ne pas tomber malade.
+
+Ensuite tu peux ressortir, cela ne changera rien
+
+--- #2 · msg290613 · Jeu 11 Oct 2007, 16:11 · Gzu27 (Inahoori)
+Oui, le problème est recensé :
+
+[Citation de: looping]
+
+> • Le bêche :
+> - disparait : http://forum.650km.com/index.php?topic=13449.0
+> - impossible à équiper: http://forum.650km.com/index.php?topic=15775.0
+
+--- #2 · msg290666 · Jeu 11 Oct 2007, 17:03 · lody_kun (Mu-Karaho)
+pour l'énergie, cf bug déjà mentionné, réglé entre temps...
+
+http://forum.650km.com/index.php?topic=16221.0
+
+--- #3 · msg290616 · Jeu 11 Oct 2007, 16:14 · mimissicu (Shaolanana)
+[Citation de: rapadonf le Jeu 11 Oct 2007, 16:11]
+
+> Pour éviter les maladies, il suffit juste d'être DANS ton campement au moment de la mise à jour de minuit et d'avoir de la chance pour ne pas tomber malade.
+
+> Ensuite tu peux ressortir, cela ne changera rien
+
+il n'y a pas que au moment de la mise à jour qu'on attrape des maladies, parfois j'en attrape en plein milieu de la journée, surtout quand il pleut ou des trucs comme ça!
+
+--- #3 · msg290617 · Jeu 11 Oct 2007, 16:16 · Lline (Bibliothécaire)
+Ce qui est un bug c'est, je crois, le fait que l'usure ne diminue pas à l'affichage
+Parce qu'en effet il est plutôt logique qu'elle finisse par casser un jour, même si ce n'était pas le cas dans la V1
+
+--- #3 · msg290677 · Jeu 11 Oct 2007, 17:17 · Lline (Bibliothécaire)
+Et pour le jardin il se peut que tu aies été en effet victime du bug de la "double évolution"
+Il fait partie des bugs que les modos ont mis en avant tout en haut de la liste des priorités à traiter, mais notre chasseur de bugs professionnel n'a malheureusement pas plus de 24h par journée...
+
+--- #4 · msg290622 · Jeu 11 Oct 2007, 16:20 · Gzu27 (Inahoori)
+D'un autre côté il n'y avait pas de besoin de bêche dans la v1
+
+--- #4 · msg290630 · Jeu 11 Oct 2007, 16:26 · Lline (Bibliothécaire)
+Oui mais ça n'est pas à cause du temps, mais à cause des actions que tu fais, qui peuvent être risquées, comme ramasser des champignons, se baigner dans un lac froid ou dans une source glacée, etc
+
+--- #5 · msg290629 · Jeu 11 Oct 2007, 16:25 · Lline (Bibliothécaire)
+C'est d'ailleurs peut-être pour ça qu'elle ne s'usait pas
+
+--- #5 · msg290642 · Jeu 11 Oct 2007, 16:35 · mimissicu (Shaolanana)
+ha d'accord, je passe encore pour une boulette lol, au courant de rien! bonne fin de journée
+merci pour l'info
+
+--- #6 · msg290645 · Jeu 11 Oct 2007, 16:40 · Lline (Bibliothécaire)
+De rien, bon jeu à toi
+
+(et pour info si tu es à 100% de santé, tu auras moins de risques de tomber malade en réalisant ces actions )
+
+--- #6 · msg290721 · Jeu 11 Oct 2007, 18:05 · Madcaptain
+Oui, c'est bien le fait que l'usure n'apparaisse pas qui est un bug.
+
+Déjà signalé apparemment. Sorry.
+
+Merci.
+
+--- #7 · msg290672 · Jeu 11 Oct 2007, 17:07 · rapadonf (Major Geek)
+Merci Lline, je ne savais pas que la santé entrait en compte lors de ces actions

@@ -1,0 +1,1945 @@
+# [649km] - Le jeu - partie 20
+
+forum: 649km
+source: http://forum.650km.com/index.php?topic=72296.0
+messages: 148 (captures lues : 3)
+
+--- #0 · msg973525 · Dim 11 Déc 2011, 19:45 · Mrpolins (Mister Archipel)
+Partie 20
+
+Calendrier des journées
+[Citer]
+- jour 1: mardi 13/12 - dé=2
+- jour 2: mercredi 14/12 - dé=5
+- jour 3: jeudi 15/12 à 16h - dé=3
+- jour 4: vendredi 16/12 à 11h11 - dé=1
+- jour 5: samedi 17/12 - dé=6
+- jour 6: dimanche 18/12 à 9h45 - dé=4
+- jour 7: lundi 19/12 - dé=1
+- jour 8: mardi 20/12 à 12h - dé=6
+- jour 9: mercredi 21/12 - dé=2
+- jour 10: jeudi 22/12 à 10h15 - dé=4
+- jour 11: vendredi 23/12 - dé=5
+- jour 12: samedi 24/12 à 12h - dé=2
+- jour 13: dimanche 25/12: tempête de neige
+- jour 14: lundi 26/12 à 11h11 - dé=3
+- jour 15: mercredi 28/12 - dé=6
+- jour 16: jeudi 29/12 à 11h23 - dé=1
+- jour 17: vendredi 30/12 - dé=4
+...
+
+Tableau des statuts
+[image http://i362.photobucket.com/albums/oo68/mrpolins/650km%20-%20Bazar/sanstitreku7.jpg]
+
+Liste des joueurs
+[Citer]
+1- Lesurvivant - joueur 1
+2- John D'oh - joueur 2
+3- Superfraise - joueur 3
+4- Beru007 - joueur 4
+5- Nad - joueur 5 (éliminée au jour 14)
+6- Gaelfe - joueur 6
+7- Kris14 - joueur 7
+8- Dine72 - joueur 8
+9- Bing - joueur 9
+10- Lauriiine74 - joueur 10
+
+Liste des Tâches
+[Citer]
+-"0.0.0.1" Regarder le paysage (CTO) > Apporte 0 PC
+-"0.0.0.2" S'extasier devant un pingouin blessé (CT0) > Apporte 0 PC
+-"0.0.0.3" Discuter avec un phoque (CT0) > Apporte 0 PC
+-"0.0.0.4" Manger de la neige (CT0) > Apporte 0 PC
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"1.0.0.2" Prier pour être élu chef (CT1) > Apporte 0 PC
+-"1.0.0" Se coller des touffes de poil d'élan sur la peau (CT1) > Apporte 0 PC
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+-"2.0.0" Chercher des traces de civilisation eskimo (CT2) > Apporte 0 PC
+-"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+-"2.1.0" Raviver le feu (CT2) > Apporte 1 PC
+-"2.2.0.1" Tenter de faire un igloo (CT2) > Apporte 2 PC
+-"2.2.0.2" Chercher des poissons dans l'eau (CT2) > Apporte 2 PC
+-"3.0.0" Chercher un cadeau sur le site du crash (CT3) > Apporte 0 PC
+-"3.1.0.1" Préparer le repas (CT3) > Apporte 1 PC
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+-"3.2.0" Guetter le Père Nowel (CT3) > Apporte 2 PC
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+-"4.0.1" Partir nu(e) à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+-"4.1.0" Lire des histoires avant de dormir (CT4) > Apporte 1 PC
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+-"4.2.2" Décorer le sapin géant (CT4) > Apporte 2 PC + 2 PA
+-"4.3.0" Améliorer l?habitat (CT4) > Apporte 3 PC
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+
+[Citer]
+Légende
+En rouge: Vous sortez du campement pour chercher de quoi manger.
+En turquoise (#085): Vous sortez du campement pour trouver un moyen de vous faire aimer par le Père Nowel.
+En rose (hotpink): Vous sortez du campement pour améliorer votre quotidien.
+CT: Compétence de Travail.
+PC: Point de Compétence.
+PA: Point d'Action.
+Liste des Tâches Prestigieuses
+[Citer]
+-"8.2.1.1" Construire un traîneau pour le Père Nowel (8 actions turquoises) > Apporte 2 PC + 1 PA
+-"8.2.1.2" Combattre le Grinch (8 actions rouges) > Apporte 2 PC + 1 PA
+-"8.2.1.3" Chercher une source chaude pour prendre son bain (8 actions roses) > Apporte 2 PC + 1 PA
+Liste des actions PA
+[Citer]
+- 2 PA: Obtenir un indice sur le métier d'un autre joueur (ne peut se faire après le jour 11)
+- 3 PA: Doubler sa tâche pour la journée
+- 3 PA: Échange de profession avec un joueur choisi
+- 4 PA: Annule un échange de profession
+- 4 PA: Voler la journée de quelqu'un
+- 4 PA: Le "paf" assomme un autre survivant et l'empêche de jouer pour deux journées
+
+[Citer]
+Evènements particuliers
+- Jour 6: Dine double sa journée (décorer le sapin géant)
+- Jour 6: Bing vole la journée de Dine (décorer le sapin)
+- Jour 6: Gaelfe gagne le concours RP (+2PC & 1PA)
+- Jour 8: Bing double sa journée (raviver le feu)
+- Jour 9: Gaelfe double sa journée (chasser l'ours polaire)
+- Jour 9: Dine vole la journée de Gaelfe (chasser l'ours polaire)
+- Jour 14: John D'oh double sa journée (chercher des racines gelées)
+- Jour 14: Nad postule comme chef: elle est découverte (Valérie Domidat) et éliminée
+- Jour 14: Beru vole la journée de Gaelfe (guetter le Père Nowel)
+- Jour 14: Beru postule comme chef mais n'est pas éligible
+- Jour 16: Beru postule comme chef et est élue
+
+--- #1 · msg973554 · Dim 11 Déc 2011, 23:57 · Mrpolins (Mister Archipel)
+Les métiers pouvant être utilisés
+[Citer]
+L'apiculteur de chez Bouton Floral - parce qu'ils le valent bien :
+- Cueillir des racines gelées (au moins 3 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 21 PC
+
+La caissière dépressive jusqu'à ce jour :
+- Discuter avec un phoque (au moins 1 fois)
+- Partir nu(e) à la nage vers la terre la plus proche (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+Valérie Domidat, décoratrice professionnelle :
+- Tenter de faire un igloo (au moins 2 fois)
+- Décorer le sapin géant (au moins 1 fois)
+- Avoir au moins 20 PC
+
+Le cascadeur qui tombe à pic (de glace) :
+- Raviver le feu (au moins 2 fois)
+- Chercher un cadeau sur le site du crash (au moins 1 fois)
+- Creuser une tombe dans la glace (au moins 1 fois)
+- Avoir au moins 21 PC
+
+L’échappé de l'asile psychiatrique :
+- Se coller des touffes de poil d'élan sur la peau (au moins 1 fois)
+- Discuter avec un phoque (au moins 2 fois)
+- Avoir fait au moins deux actions PA
+- Avoir au moins 22 PC
+
+L'amateur d'Art avec un grand A :
+- Regarder le paysage (au moins 1 fois)
+- Chercher des poissons dans l'eau (au moins 1 fois)
+- Lire des histoires avant de dormir (au moins 2 fois)
+- Avoir au moins 20 PC
+
+L'informaticien multi-usage au chômage :
+- Chercher à communiquer avec la faune et/ou la flore (au moins 2 fois)
+- Chasser l'ours polaire (au moins 2 fois)
+- Avoir au moins 20 PC
+
+Jack & Co., le boucher habitué des chambres froides :
+- Chasser l'ours polaire (au moins 1 fois)
+- Faire un trou dans la banquise pour pêcher (au moins 2 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+Le journaliste reporter pour Enquête Exclusive sur le Père Nowel :
+- Guetter le Père Nowel (au moins 1 fois)
+- Construire un bûcher de signalement (au moins 1 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 25 PC
+
+Le peintre en bâtiment givré :
+- Chercher des traces de civilisation eskimo (au moins 1 fois)
+- Creuser une tombe dans la glace (au moins 1 fois)
+- Améliorer l'habitat (au moins 1 fois)
+- Avoir au moins 24 PC
+
+Le sapeur-pompier sexy :
+- Guetter le Père Nowel (au moins 1 fois)
+- Construire un bûcher de signalement (au moins 1 fois)
+- Raviver feu (au moins 2 fois)
+- Avoir au moins 19 PC
+
+Le vendeur en téléphonie mobile :
+- Chercher à communiquer avec la faune et/ou la flore (au moins 1 fois)
+- Chercher des traces de civilisation eskimo (au moins 2 fois)
+- Guetter le Père Nowel (au moins 1 fois)
+- Avoir au moins 24 PC
+
+--- #2 · msg973946 · Mar 13 Déc 2011, 16:09 · Mrpolins (Mister Archipel)
+Votre vol pour Moscou est douloureusement intercepté par un violent orage.
+Quand vous vou réveillés, vous vous rendez compte que vous êtes sur une île.
+Pas une île classique. Elle est déserte, pleine de neige, et il doit faire au moins -8000... Il fait frisquette!
+L'île n'est pas très grande et elle est entourée par un océan d'un bleu foncé; devant vous: un champs de blocs de glace émergeant des profondeurs de l'eau.
+Au centre de l'île se trouve un sapin géant, habillé pour Nowel.
+En ce froid mois de décembre, vous trouvez un petit mot accroché au tronc du sapin.
+Ce serait le Père Nowel (il existerait donc vraiment?!) qui vous a vu.
+Il veut que vous élisiez un chef; celui-ci sera le seul à pouvoir quitter l'île, via le traîneau, le 24 décembre.
+A ce moment-là, la situation parait déjà si folle que vous n'hésitez pas: vous vous mettez au boulot, trouvez un campement.
+Le plus méritant pourra partir.
+
+--- #3 · msg973947 · Mar 13 Déc 2011, 16:11 · Mrpolins (Mister Archipel)
+Jour 1
+Dé=2
+
+--- #4 · msg973948 · Mar 13 Déc 2011, 16:17 · dine72 (Phi-Karaho)
+Mais quelle idée de prendre l'avion par un froid pareil? et pour Moscou en plus? Comme si je ne savais pas que maintenant que j'étais rentrée au soleil de mon île, je ne pouvais plus supporter le froid!
+
+Oh Seigneur! Il me fallait préparer ma tombe car je ne tarderais pas à en avoir besoin si ce froid diabolique continuait. Je me mis pendant que j'en avais encore la force à
+
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+Et puis si ce n'était pour moi, cela servirait bien!
+
+--- #5 · msg973952 · Mar 13 Déc 2011, 16:31 · Bing (Modo à la retraite)
+Jour 1
+- Quelle plaisanterie sinistre! Le Père Noël est passé du côté obscur de la force!
+Ou alors... si c'est ce que je pense, nous somme tous ici sur sa liste rouge parce que nous avons été méchants!
+
+Je sais pas vous, mais moi je suis blanc comme le talus de neige à mes pieds!
+Par contre, celle-là qui creuse une tombe j'en suis pas si sûr...
+
+*prend de la neige dans ses moufles*
+
+-"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+
+La boule de neige atterrit directement sur le nez de dine. Lorsqu'elle regarde dans sa direction, Bing montre Nad du doigt:
+- C'est de sa faute! Je l'ai vue!
+
+--- #6 · msg973970 · Mar 13 Déc 2011, 17:36 · Nad (Shaolanana)
+A peine remise de mes esprits après cette catastrophe aérienne dont je fus victime (avec tout un tas d'autres personnes étrangères pour moi), je me voyais déjà accusée à tort par un grand escogriffe qui venait de lancer une boule de neige sur le nez d'une rescapée bizarre qui creusait dans la glace.
+
+- Eh ça va pas la tête ! c'est pas moi !!!
+
+Vexée de s'être fait accuser à tort, Nad décida de s'éloigner de ces deux énergumènes en direction du sapin afin de réfléchir à un plan pour se sauver d'ici et engagea la conversation avec ce dernier.
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+Elle sortit un ruban de sa poche qui servait habituellement à attacher ses beaux cheveux noirs et le déposa dans le sapin.
+
+-"4.2.2" Décorer le sapin géant (CT4) > Apporte 2 PC + 2 PA
+
+--- #7 · msg973973 · Mar 13 Déc 2011, 17:40 · john doe (Invité)
+JOUR 1
+Et voila ... Ça recommençait ... Un nouveau voyage - à destination de Moscou cette fois - et un nouveau crash ... Décidément JD avait la poisse ....
+A peine remis de ses émotions, JD vit un groupe de rescapés se balançant allègrement des boules de neige.
+
+Y en a qui n'ont vraiment rien d'autre à foutre maintenant ! pensa-t'il tout en réprimant une irrésistible envie de les rejoindre.
+Non ce n'était pas raisonnable ! Voyons, que nous faut-il en priorité ? Du feu ? Un abri ? A manger ?
+
+Rien sous la main pour faire un feu, pas de quoi manger (les plateaux-repas avaient été désintégrés dans le crash ) et la carcasse du 747 ne fournirait qu'un refuge temporaire...
+Se rappelant ses camps de scout en Laponie Australe, JD pris n bout d'épave et se mit à pelleter la neige.
+
+-"2.2.0.1" Tenter de faire un igloo (CT2) > Apporte 2 PC
+
+Après un long moment, trempé de sueur malgré le froid polaire, JD s'arrèta pour regarder son édifice.
+
+[image http://www.alaska-in-pictures.com/data/media/12/modern-igloo_4278.jpg]
+Assurément, il y avait là de quoi loger tous les rescapé dans un minimum de confort. JD héla ses compagnons d'infortune et les invita à une visite des lieux.
+
+- Voici le coin repas :
+[image http://i.imm.io/cU4j.png]
+- Et ici une des 77 chambres :
+[image http://i.imm.io/cU4G.png]
+- Et pour les moments d'ennuis, le bar et la cheminée :
+[image http://i.imm.io/cU56.png]
+[image http://i.imm.io/cU5h.png]
+- Ça vous plait ?
+
+--- #8 · msg973979 · Mar 13 Déc 2011, 17:58 · Gaelfe
+Eh, moi aussi, j'veux jouer! Les copains, à moi la passe! Eh oh, chuis là! La passe, la passe! Youhou! Chuis démarquée! a moi, à moi!
+Hep, toi le gros en blanc là-bas! Oui toi avec la grosse doudoune en fourrure! BATAILLE DE BOULES DE NEIGE!!! Tu peux courir, hein, j'finirais bien par t'avoir! Héhéhé!
+
+JOUR 1-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+
+--- #9 · msg974003 · Mar 13 Déc 2011, 20:10 · Kris14 (Shaolanom)
+[Jour 1]
+Quand te reverrais-je, Pays vert et bleu...
+Aller ressaisis-toi, tente la méthode Coué.
+A trois : un, deux, trois....
+
+Il fait chaud, Oh ce qu'il fait chaud, la plage, les cocotiers, le sable fin, le bruit des vague... les boules de neige.
+Non pas les boules de neige, oublie, oublie vite....
+
+Trop tard, il allait finir congelé, il le savait.
+
+Non mais ça va pas la tête avec la neige non... Comme si je me caillais pas assez!!
+
+Il tenta de s'enfuir et après une ou deux pirouettes il se retrouva allongé sur le dos. Position inconfortable, mais au combien pratique pour observer le ciel et chercher à le voir, lui le vrai Papa Nowel
+
+-"3.2.0" Guetter le Père Nowel (CT3) > Apporte 2 PC
+
+N'ayant même pas réussi à apercevoir ne serait-ce que le bout du museau d'un renne, et sentant que ses doigts de pied commençait à se rigidifier, il partit à la recherche d'aide.
+
+-"2.0.0" Chercher des traces de civilisation eskimo (CT2) > Apporte 0 PC
+
+--- #10 · msg974004 · Mar 13 Déc 2011, 20:12 · lesurvivant (Shaolanom)
+Lesurvivant se releva et regarda autour de lui.
+J'ai bien dormi, pratique ces petits cachets pour passer le temps.
+Il regarda une nouvelle fois autour de lui, quand il vit la carcasse d'avion il se dit que quelque chose s'était passé. Sa crainte fut confirmée quand il trouva le mot du père noël
+Alors il existe vraiment? Mais alors....On va tous mourir!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Il se mit à courir autour de Bing en criant "on va tous mourir" pendant cinq minutes avant de se diriger vers l'avion et de prendre une pelle
+On se calme, on se calme, d'abord je vais
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+comme ça on aura à manger. On se calme, on va survivre, le père noël va bien venir nous sauver...J'espère
+Il fit son trou à côté du sapin géant et prit dans la carcasse d'avion un baton auquel il mit un fil de fer, et pendant qu'il péchait il discuta avec Nad
+Non mais tu te rends compte? Quand je pense qu'au début j'avais pas le billet et que le type a annulé son vol au dernier moment, si j'avais su....En plus j'avais reçu un message bizarre, je savais que j'aurais pas du partir, j'ai failli ne pas retrouver ma carte d'identité et ne pas partir à temps, et puis le taxi qui est venu il est arrivé en retard, je savais que c'était un signe et que j'aurais du me méfier. Et puis je sais même plus pourquoi je voulais aller à Moscou, en plus je déteste le froid je suis hyper-frileux, et j'aime pas le froid moi, je préfère le soleil, je t'ai dis que j'aurais pas du partir et qu'un type a annulé au dernier moment et que j'ai récupéré son billet? En plus je retrouvais plus ma carte d'identité, je savais que c'était des signes...et puis je suis vachement frileux, j'ai très froid, et ici il fait froid ,et moi je suis frileux donc je déteste le froid, j'aime pas quand il fait froid car je préfère quand il fait chaud, et ici il fait froid et pas chaud, et quand il fait froid moi vu comme je suis frileux j'ai froid, alors que quand il fait chaud j'ai chaud, et surtout que j'ai rien amené comme vêtement contre le froid, or je suis hyper-frileux et j'ai tout le temps froid donc....(blabla)
+
+--- #11 · msg974133 · Mer 14 Déc 2011, 12:41 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 1]
+
+Ayant tellement souhaiter passer un réveillon de Noël dans la belle ville de Moscou, Béru se réveillait pourtant parmi les décombres de l’avion enfoncés à moitié dans une épaisse neige. Autour d’eux, l’océan, glacial et hostile reflétant la lumière des guirlandes lumineuses d’un sapin.
+
+-Mais comment se fait-il qu’il soit décoré lui ?
+
+Béru s’en approcha et lut l’écriteau…
+
+-Comment ça un mot du Père Noël ?! Il veut non seulement que l’on se dispute la place d’un chef mais en plus il ne laisserait qu’une seule personne sauvée de ce crash ! Il suffirait qu’il fasse quelques allers et retours et tout le monde serait sauvés ! NON ! Ce n’est pas le Père Noël ! Le Père Noël est bon ! Celui qui nous observe est quelqu’un de mauvais !
+
+Béru sentait que sa tête allait exploser avec tout ses pensées qui se succédaient les unes aux autres. Elle observait les agissements de celui qui a lancé la boule de neige à l’un et qui accusait l’autre de son fait.
+
+-Ca y est, ils ont déjà décidé que ce serait la guerre ! Pfff ! Mal élevé celui là à déjà balancé la fille alors qu’il ne la connait même pas !
+
+Béru vu plus loin qu’un homme courageux prenait, là bas, les choses en main. Il avait construit un immense igloo. Elle décida de lui apporter son aide en fignolant sa création.
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #12 · msg974151 · Mer 14 Déc 2011, 13:34 · Mrpolins (Mister Archipel)
+Jour 2
+Dé=5
+
+--- #13 · msg974154 · Mer 14 Déc 2011, 13:41 · Bing (Modo à la retraite)
+Jour 2
+Il est bizarre ce sapin tout de même, -pensa Bing- Il ne ressemble à aucun sapin que j'ai pu voir jusqu'à présent! Il manque de décoration tout de même. Si on veut garder le moral dans ce moment difficile, même si beaucoup me semblent couver une petite dépression hivernale, il nous faut un joli décor!
+
+-"4.2.2" Décorer le sapin géant (CT4) > Apporte 2 PC + 2 PA
+
+♫ Jungle's balls, jungle's balls, jungle's balls today ♪
+
+- Quelques guirlandes autour de la taille bien portante de ce drôle de sapin, quelques boules de Naël sur les oreilles, des petits angelots dans le nez et les oreilles, une guirlande clignotante sur les épaules et une étoile sur la tête et le sapin est prêt!
+
+*attends une minute, quelque chose ne va pas dans ce que je viens de dire*
+Des oreilles... un nez... des épaules...
+
+*prend un peu de recul*
+
+Oh non, c'est pas un sapin... C'est le constructeur d'Igloo!
+
+*vite, une diversion!*
+
+- C'est pas moi, c'est... encore elle! *montre Nad du doigt*
+
+--- #14 · msg974160 · Mer 14 Déc 2011, 14:26 · Gaelfe
+Eh, debout, mon gros! Allez, j'veux jouer encore, moi! Remue-toi un peu! Hop, hop, hop!
+
+Allez, quoi, t'es pas marrant... C'est pas l'heure de la sieste, faut s'réveiller...
+
+...
+
+Oh mince, j'ai tué Nounours!
+
+...
+
+Roh, faut qu'j'trouve un truc sinon Papa Nowel, il va être drôlement en colère!
+
+Coup d’œil à droite, coup d’œil à gauche : personne n'a rien remarqué. Parfait!
+
+JOUR 2-"1.0.0" Se coller des touffes de poil d'élan sur la peau (CT1) > Apporte 0 PC
+Maintenant s'approcher furtivement de la jeune femme qui décorait leur igloo hier.
+
+Pom pompompom pom pom pompom...
+
+Lui balancer une pincée de neige poudreuse dans les yeux.
+
+Bonne nuit, les petits!
+
+Et voilà, ni vu ni connu, j't'embrouille!
+
+--- #15 · msg974179 · Mer 14 Déc 2011, 16:27 · lesurvivant (Shaolanom)
+Lesurvivant se leva et s'étira. Il avait peu dormi et n'arrêtait pas de penser à ce qui se passait. Il décida de se changer les idées, et de
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+Je vous parie que je tue un ours polaire en caleçon et avec une pelle. Vous allez bien manger ces prochains jours je vous le dis moi
+Il s'arma d'une mini-pelle, déchira son tee-shirt et enleva son jean et les jeta dans la neige avant de partir un peu plus loin. Il s'avança tranquillement et entendit soudain un craquement. Il vit un ours s'approcher de lui et lui donner un coup de patte, lesurv' atterrit la tête la première dans la neige, il se releva en grelottant de froid et donna un coup de pelle à l'ours
+PAF
+L'ours tomba à terre, en un seul coup de pelle lesurv' l'avait assommé. Il donna un second coup qui le tua sur le coup et le porta sur ses épaules jusqu'au campement. Il le posa près de la carcasse d'avion et se mit à genoux
+Père Nowel, accepte ce cadeaux, j'ai tué cette ours pour toi, je suis ton serviteur tout dévoué prêt à faire ce que tu veux. Je t'implore de me laisser quitter l'île. Je sais que tu est bon et que tu ne me laissera pas seul avec...se retourne, pointe le campement du doigt et se retourne à nouveau vers la carcasse eux!!! Ils sont fous à lier, je t'en prie sauve moi !!!!....
+
+--- #16 · msg974184 · Mer 14 Déc 2011, 17:23 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 2]
+
+Cette nuit là, Béru n’avait pas très bien dormi. Elle avait repensé sans cesse à ce « Père Noël ». Ca lui restait en travers de la gorge que quelqu’un puisse ainsi s’amuser d’eux. Elle s’étira péniblement, rabattit sur ses jambes ce qui lui servait de couvertures et se leva.
+
+Elle reçut alors une pincée de neige dans les yeux. Elle n’avait pas su voir de qui cela venait. Il lui semblait que c’était d’un homme, le personnage était en effet ébouriffé de poils.
+
+Elle prit une bonne quantité de neige qu’elle compacta entre ses mains. Elle lança et le projectile s’écrasa sur celui qui, étendu, le dos sur le sol gelé, avait la veille cherché le Père Noël.
+
+-"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+
+- C’est lui ! Il n’arrête pas !
+
+S’écria-t-elle montrant Bing du doigt !
+
+--- #17 · msg974201 · Mer 14 Déc 2011, 18:26 · john doe (Invité)
+JOUR 2
+Pas peu fier de son igloo, JD passa une nuit somme toute agréable malgré les rêves qui perturbèrent son sommeil. Qui était donc ce fameux Père Noël ? Et ou se cachait-il ?
+A son réveil JD se fixa comme mission de le retrouver et de lui poser quelque question sur le pourquoi du comment de tout ce ramdam...
+-"3.2.0" Guetter le Père Nowel (CT3) > Apporte 2 PC
+
+Au bout de 2 heures de guet infructueux, JD commençait à sentir ses extrémités s'engourdir, il avait bien envie cette fois aussi de se joindre à la bataille de boule de neige qui s'organisait.
+Amassant la neige avec ses pieds, il façonna quelques boules, en prit une dans chaque main, arma un bras vers l'arrière, ferma un œil et chercha une cible ... Le p'tit jeunot tueur d'ours lui ferait payer à coup sur, le grand l'allure féline visait trop bien ... Et puis tirer sur les femmes n'était pas son style ... Il laissa choir ses boules.
+Pfff, il aurait bien le temps plus tard. Avant de périr gelé, il se mit à
+-"2.1.0" Raviver le feu (CT2) > Apporte 1 PC
+
+--- #18 · msg974206 · Mer 14 Déc 2011, 18:44 · Nad (Shaolanana)
+Jour 2
+Quel casse-pied ce type, pensa-t-elle, il lui racontait sa triste existence comme s''ils se connaissaient depuis toujours.
+Il fallait trouver un moyen de s'en débarrasser temporairement.......Aller visiter la construction de JD dans les moindres détails ou découvrir le paysage qui s'offrait à eux.
+
+Elle préféra donc s'éclipser afin d'aller regarder ce magnifique mais très froid paysage blanc.
+
+-"0.0.0.1" Regarder le paysage (CTO) > Apporte 0 PC
+
+--- #19 · msg974249 · Mer 14 Déc 2011, 20:40 · Kris14 (Shaolanom)
+Jour 2
+Kris avait trouvé du pain de mie rassis dans les restes de l'avion.
+Il venait de se placer, près d'un trou dans la glace et jeté des morceaux dans l'eau
+
+Petit, petit,petit...
+Venez, venez venez...
+Petit, petit, petit...
+Oh la belle blanche, Oh la belle rouge, Oh la belle bleue
+
+Tiens, y sont bizarre les poissons ici...
+
+-"2.2.0.2" Chercher des poissons dans l'eau (CT2) > Apporte 2 PC
+
+Splash
+
+Ah non hein, ça va pas recommencer. Ça vous amuse peut-être, moi pas! Et je m'en fiche de qui c'est!!
+Alors vous me laissez regarder ces jolis petit poissons arc-en-ciel, et vous me fichez la paix avec votre neige glacée!!
+
+--- #20 · msg974294 · Jeu 15 Déc 2011, 03:00 · dine72 (Phi-Karaho)
+Jour 2
+Mais z'étaient tous fous? Qui c'étaient ces dingues qui lançaient des boules de neige sans compter? Mon nez! L'était pas assez plat, peut etre? Maintenant l'était tout rouge en plus!
+
+Fallait que je m'éloigne de ces sauvages, je partis
+
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+
+Pourquoi des racines me direz vous? Fallait bien que j'essaie de trouver de quoi me faire un cataplasme pour mon nez tout rouge!
+
+--- #21 · msg974351 · Jeu 15 Déc 2011, 16:14 · Nad (Shaolanana)
+Jour 3
+Il était temps de passer aux choses sérieuses, lorsque certains s'amusaient à la bataille de boules de neige, d'autres devaient trouver des moyens de rendre la vie sur la banquise un peu plus facile.
+
+JD avait construit un joli igloo qui pouvait tous les abriter mais il n'avait pas pensé au Père Nowel......
+
+Et oui, si je lui construis un igloo, il me sauvera la première.......
+
+Nad commença donc à façonner le plus bel igloo que l'on ait jamais vu au pôle nord.
+
+-"2.2.0.1" Tenter de faire un igloo (CT2) > Apporte 2 PC
+
+--- #22 · msg974352 · Jeu 15 Déc 2011, 16:18 · Bing (Modo à la retraite)
+Jour 3
+Bing n'aimait pas trop les regards furieux que lui lançait Nad. Elle lui faisait de plus en plus peur. Il fallait agir, et vite, avant qu'elle ne passe à l'action elle aussi ¬¬
+
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+- Làlàlà ♫ Je ne creuse pas du tout une tombe, et c'est surtout pas pour Nad non plus, je cherche juste des baies dans la neige Làlàlà ♪ Rien à voir par ici
+
+--- #23 · msg974359 · Jeu 15 Déc 2011, 16:26 · john doe (Invité)
+Jour 3
+Voir ses compagnons faire une bataille de boules de neige faisait marrer JD, il se demandait le ou laquelle finirait enseveli sous un manteau de neige façon bonhomme de neige ...
+Tient, ça manque un bonhomme de neige, allez zou je m'y colle ...
+[image http://do-while.com/img/life/cool-snowman/cool-snowman04.jpg]
+Ça c'est fait ! Maintenant pensons à bouffer un peu...
+
+JD laissa le groupe vaquer à diverses occupations: qui tentait de copier son igloo, qui creusait soi-disant pour chercher des baies ...
+
+Bon, qu'est-ce qu'on trouver par ici ... Que dale ! Allez, je vais m'attaquer à ces belles racines bien juteuses
+
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+
+--- #24 · msg974387 · Jeu 15 Déc 2011, 18:31 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 3]
+
+-Rho ! J’ai la dalle moi !
+
+Béru fouillait les carcasses de l’avion dans le but de trouver de quoi se mettre sous la dent mais elle ne trouvait rien de quoi manger. Un léger craquement dans la neige un peu plus loin l’a fit se retourner et elle vit un ours blanc s’éloigner d’un pas lent. Elle décrocha alors une barre de tôle pointue des entrailles de l’appareil et suivit l’animal. Quand elle fut à une vingtaine de mètres, elle lança de toutes ses forces son arme.
+
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+
+Celle-ci s’enfonça malheureusement dans la neige à quelques centimètres de la bête qui se retourna en grondant sourdement et qui s’élança, furieux, vers Béru.
+
+-Aaaaaah venez m’aider ! Au secours !
+
+Une course folle s’engagea alors. Béru avait difficile de courir dans la neige qui lui arrivait jusqu’au mollets mais en zigzagant entre les congères, elle put semer l’animal qui abandonna la poursuite.
+
+S’étant inutilement dépensée, l’appétit de Béru allait en grandissant. Il lui paru plus sage de s’attaquer plutôt à de petites proies. Elle se rappela alors d’une émission sur les Inuits qui, pour pécher, découpait la glace en cercle pour avoir accès à l’eau qui se trouvait en dessous. Elle voulu mettre cela en pratique et elle attendit patiemment qu’un poisson apparaisse dans cette eau si sombre par rapport à la neige qui l’environne. Après quelques heures, Béru vit une petite ombre rougeâtre passer doucement, elle brandit ce qui lui servait de lance et tenta sa chance.
+
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+
+Elle avait réussi ! Un petit poisson tout fin s’agitait au bout de sa barre en tôle. C’était là un bien maigre butin mais il allait peut-être lui couper sa faim !
+
+--- #25 · msg974395 · Jeu 15 Déc 2011, 18:58 · Gaelfe
+Toute occupée qu'elle ait été, la veille, à dissimuler la tragique disparition de Nounours, Gaelfe avait senti que le lobe de son oreille gauche lui démangeait terriblement. Et c'était là le signe que quelque chose d'étrange se tramait...
+
+Ce matin là, bien au chaud dans son duvet en plumes de pinguin, elle repensa à tout ce qui s'était passé la journée précédente.
+
+* Hum hum, quelqu'un qui broute des racines gelées... un appendice nasal écarlate... *
+
+Bon sang mais c'est bien sûr!!!
+Elle sortit précipitamment de la suite 52 qu'elle occupait dans l'igloo, dévala les escaliers, courut vers la plage enneigée, se jeta sur Dine, la serra très fort dans ses bras et l'entraina dans une valse folle en chantant à tue tête :
+
+♪ On l'appelait Nez rouge
+Ah comme il était mignon,♫
+Le p'tit renne au nez rouge, ♪
+♫ Rouge comme un lumignon.
+
+Rodolphe! Le renne préféré du Père Nowel! Comme chuis contente que tu sois là! J'ai bien failli ne pas te reconnaître! Qu'est-ce que c'est que ce déguisement? Si tu veux mon avis, tu devrais l'enlever, il n'est pas très seyant... tu vas faire peur aux p'tits enfants...
+
+*Mais...Qui dit "renne" dit "traîneau"... Et qui dit "traîneau" dit "botte"... Et qui dit "botte" se trompe parce qu'en fait c'est "hotte" qu'il fallait dire... Et qui dit "hotte" dit...*
+
+Cadeaux!!!!!!!
+JOUR 3-"3.0.0" Chercher un cadeau sur le site du crash (CT3) > Apporte 0 PC
+
+--- #26 · msg974409 · Jeu 15 Déc 2011, 20:10 · lesurvivant (Shaolanom)
+Jour 3
+
+Lesurv' regarda autour de lui, il vit un homme creuser un trou pour "chercher des baies" un peu parano depuis son arrivée sur l'ile, lesurv' imagina que la tombe était pour lui, il prit une boule de neige bien tassé dans ses mains et la lança sur Bing.
+-"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+Elle alla atterrir sur Bing, lesurvivant mit les mains dans ses poches, regarda en l'air et siffla.
+C'est pas moi c'est elle désigne Nad Moi j'ai rien fait....
+
+--- #27 · msg974419 · Jeu 15 Déc 2011, 20:25 · Kris14 (Shaolanom)
+Jour 3
+Il en esquissa une et une autre... Mais d'où sortaient-elles?
+Comment faisaient-elles pour le retrouver, il courrait à en perdre haleine. Mais elles étaient toujours derrière lui, elles le frappaient, mais au lieu de se réduire en poudre elles reprenaient de l'élan et revenaient. Les boules de neige, toujours elles. elles voulaient sa mort, il en était sûr. Mais elles ne pouvaient agir seule.
+Il venait de tomber et pas moins d'une quinzaine volaient vers lui, il sentit le premier coup, puis l second, puis le troisième, puis le... etc etc....
+Il avait du mal à respirer.
+
+C'est alors que Kris tomba au bas de sa couchette dans l'igloo-réfrigérateur-glacière où ils logeaient tous.
+
+Il venait d'avoir la frayeur de sa vie, et maintenant ils allaient payer, c'était leur faute si les boules de neige le hantaient.
+
+Il trouva un bloc de glace et à force de travail, à coup de petite cuillère, c'est tout ce qu'il avait dans la main, mangea... euh non pardon... Donc il sculpta une sorte de gourdin très anguleux.
+
+Il sortit et avisa un des rescapés, tout pâle, blanc comme neige. Il ne passerait sûrement pas la nuit. ça sent le sapin... remarqua-t-il en observant les bras frêle dudit personnage. Il prit un peu d'élan et écrasa la tête de cet énergumène qu'il réduisit à un amas de neige. Les autres allaient comprendre qu'il ne plaisantait pas avec les boules de neige.
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #28 · msg974424 · Jeu 15 Déc 2011, 20:42 · dine72 (Phi-Karaho)
+Jour 3
+
+Nez rouge !
+Ca y est! L'horreur était là! Et pourtant, j'avais résisté à la folie de
+
+-"1.0.0" Se coller des touffes de poil d'élan sur la peau (CT1) > Apporte 0 PC
+
+pour passer inaperçue. Mais c'était pire, on m'avait pris pour le renne Rodolphe.
+
+Honte sur moi! Cible de boules de neige et maintenant renne du Père Noel. Mais qu'allait il m'arriver encore avant que j'arrive à sortir d'ici?
+
+Charmer le père Noël, Charmer le père Noël, Charmer le père Noël, Charmer le père Noël, Charmer le père Noël, Charmer le père Noël...
+
+Ce tantra à l'esprit, je tentais de l'apprivoiser et me mis à
+
+-"4.2.2" Décorer le sapin géant (CT4) > Apporte 2 PC + 2 PA
+
+--- #29 · msg974489 · Ven 16 Déc 2011, 11:11 · Nad (Shaolanana)
+Jour 4
+Nad était vraiment entouré de gens bizarres et à l'esprit plutôt limités d'après les comportements de certains.
+Sans parler de ceux restés en enfance avec leur attitude puérile de dénoncer d'autres personnes pour des actes qu'ils avaient eux-mêmes commis.
+
+Elle allait devoir passer au dessus de tout cela et apprendre à vivre ici en leur compagnie en attendant que quelqu'un leur porte secours.
+
+Mais il n'était pas question de se laisser mourir de faim !!!! Certains avaient vainement tenté de pêcher ou de chasser. Il fallait maintenant passer aux choses sérieuses.
+C'est donc fermement décidée à ramener de la viande pour tous que Nad se mit à fabriquer une lance bien affilée pour partir à la chasse.
+
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+
+--- #30 · msg974499 · Ven 16 Déc 2011, 12:57 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 4]
+
+Nad était tellement décidée et sûre de pouvoir chasser un gros animal tel qu’un ours polaire que Béru se dit qu’il fallait des légumes en complément de toute cette viande.
+
+-Mais ou peut-on bien trouver des légumes dans un champ de neige et de glace ? Aaah des racines ! C’est un peu comme des carottes, de la betterave ou encore du manioc.
+
+Elle s’agenouilla au pied d’un arbre et creusa la terre. Elle brisa, coupa et extrayait de gros morceaux de racines qu’elle pela ensuite soigneusement.
+
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+
+--- #31 · msg974503 · Ven 16 Déc 2011, 12:59 · john doe (Invité)
+Jour 4
+Le comportement de certains rescapés inquiétait sérieusement JD.
+
+Hou là ..Y en a qui ne vont pas finir la semaine à ce rythme ... Soyons prévoyant.
+
+A l'aide d'un bout de tôle et d'une barre métallique récupérés sur l’épave de l'avion, JD confectionna ce qui ressemblait plus ou moins à une pelle et une pioche. Il entreprit la lourde tache de :
+
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+Mais ce fut plus dur qu'il ne pensait. De fatigue, il s'effondra dans le trou qu'il venait de creusé et piqua un roupillon ...
+
+[image http://img15.hostingpics.net/pics/960305Image1.png]
+
+--- #32 · msg974511 · Ven 16 Déc 2011, 13:42 · Bing (Modo à la retraite)
+Jour 4
+Maintenant que la tombe était creusée, il allait falloir trouver un complice. Mais il ne faisait confiance à aucun des rescapés... où allait-il donc trouver ce complice qui en plus devait être discret?
+
+-"0.0.0.3" Discuter avec un phoque (CT0) > Apporte 0 PC
+
+--- #33 · msg974547 · Ven 16 Déc 2011, 18:28 · Kris14 (Shaolanom)
+[Jour 4]
+♪♫♪♫Petit Papa Nowel
+Quand tu descendras du ciel
+Avec tous tes jouets éparpillés
+N'oublie pas, c'est pour moi qu'il faut voter...♪♫♪♫
+
+♪♫♪♫ Vive le vote, vive le vote, vive le vote pour moi
+Plus de neige, ni d'accident
+et vote pas pour grand-mère♪♫♪♫
+
+-"1.0.0.2" Prier pour être élu chef (CT1) > Apporte 0 PC
+
+--- #34 · msg974589 · Ven 16 Déc 2011, 22:07 · lesurvivant (Shaolanom)
+Jour 4
+étant un peu fatigué, Lesurv' s'assied dans la neige et resta là à
+-"0.0.0.1" Regarder le paysage (CTO) > Apporte 0 PC
+toute la journée
+
+--- #35 · msg974590 · Ven 16 Déc 2011, 22:11 · Gaelfe
+*Pfffff...j'm'ennuiej'm'ennuiej'm'ennuiej'm'ennuiej'm'ennuie...*
+
+Les amis, on fait quoi?
+
+...
+
+J'ai une super idée : si on jouait à 1,2,3 soleil?
+
+...
+
+Les copains?
+
+...
+
+Si vous m'répondez pas, le Grinch va vous manger! Croix de bois croix de fer, si je mens je vais en enfer. Au bout de 3 : un...deux...deux et demi...trois!
+
+...
+
+Par les pouvoirs qui me sont conférés, je déclare que c'est c'lui qui a dit qui est!
+
+...
+
+*Sont pas marrants! Franchement, faire semblant de ne pas me voir, c'est d'un puéril...
+Mais...une minute...peut-être qu'ils ne peuvent vraiment pas me voir...Ça voudrait dire que..*
+
+Chuis invisible!
+
+*Oh, mais alors, j'vais pouvoir... Héhé!*
+
+JOUR 4-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1PC
+
+*Bien, première étape réalisée. Maintenant, on enlève ça et ça, on prend son élan et c'est parti pour un..."
+
+PLOUF TOUT NU!!!!! YAHOUUUU!!!!!
+
+JOUR 4-"4.0.1" Partir nu(e) à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+
+--- #36 · msg974652 · Sam 17 Déc 2011, 13:07 · Mrpolins (Mister Archipel)
+Jour 5
+Dé=6
+
+Le jour 6 commence demain à 9h45.
+Je vous propose que cette journée soit un "jour RP". Le meilleur texte écrit pour ce jour 6 (et uniquement ce jour-là) sera récompensé par 2PC et 2PA. Les critères de notation sont:
+♦ la langue française
+♦ le ton (humour, etc...)
+♦ l'originalité
+♦ mais pas sur la longueur!
+Lorsque tous les RP seront faits, je lancerai un vote où vous direz quel est votre RP préféré!
+
+--- #37 · msg974655 · Sam 17 Déc 2011, 13:21 · john doe (Invité)
+Jour 5
+
+JD fut tiré de son sommeil par le chatouillis d'une moustache à l'odeur subtile de poisson pas frais. Il ouvrit un œil, puis les deux, cligna les paupières plusieurs fois histoire d'être certain qu'il ne rêvait pas : un phoque (probablement une femelle à cause du regard langoureux qu'elle lui adressait) lui léchait allègrement le visage...
+Avec un sursaut de recul dégouté, il s'essuya du revers de la manche. Le/la phoque/sse lui lança un regard triste et un gémissement plaintif.
+
+Me voila bien, pensa-t'il, un phoque me fait du gringue ..., puis s'adressant au phociné :
+
+- Dis donc ma Grosse, ne vas te faire un film, c'est que je suis marié et Marge est plutôt du genre jalouse ...
+
+-"0.0.0.3" Discuter avec un phoque (CT0) > Apporte 0 PC
+
+--- #38 · msg974658 · Sam 17 Déc 2011, 13:48 · Nad (Shaolanana)
+Jour 5
+Les ours avaient dû bien se cacher car Nad rentra presque bredouille de sa chasse, elle n'avait croisé qu'un seul et unique lapin maigrichon qui semblait à moitié endormi.
+Elle réussit donc à le harponner et le ramena fièrement au campement.
+
+Et les amis, vous avez vu, j'ai tué un lapin, j'ai tué un lapin !
+
+Il fallait maintenant tout mettre en oeuvre pour trouver de quoi accompagner ce maigre gibier avant de préparer le repas pour tous.
+Nad s'aventura un couteau à la main vers les grands sapins......
+
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+
+Si elle en trouvait suffisamment, elle mitonnerait un petit ragoût.
+
+--- #39 · msg974662 · Sam 17 Déc 2011, 13:59 · lesurvivant (Shaolanom)
+Jour 5Après avoir fixé le paysage toute la journée, Lesurv' avait faim, il trouva quelques champignons à portée de main et en prit un qu'il avala aussitôt. Le jeune homme sentit sa tête tourner, il regarda autour de lui et vit un père Noël qui le fixait étrangement, il avait un air sadique, son traineau et ses rennes étaient juste à côté de lui. Lesurv' détourna le regard
+Si je le tue je pique son traineau et je me barre d'ici, je suis sur qu'il veut me tuer, il va voir. D'abord je vais
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+pour l'enterrer, je vais pas laisser son corps comme ça au beau milieu de l'île
+Pompom, tiens j'ai envie d'une glace, si je creusais un grand trou ici?
+Lesurv' creusa donc un mini-trou avec sa pelle. Il prit ensuite sa pelle, la mit sur son épaule et marcha en direction du père noël en sifflant et en regardant en l'air. Quand il arriva vers le père Noël, il prit sa pelle à deux mains et se mit à le ruer de coup de pelle.
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #40 · msg974670 · Sam 17 Déc 2011, 14:32 · dine72 (Phi-Karaho)
+Jour 4
+Me cacher, surtout me cacher.... Tous ces gens étaient trop fous et surtout pas gentils. C'était surement l'un de ces sauvages qu'avait attaqué ce malheureux animal de la neige,
+
+-"0.0.0.2" S'extasier devant un pingouin blessé (CT0) > Apporte 0 PC
+
+... surement la folle qui croyant qu'on la voyait pas, avait sauté dans cette eau glaçée toute nue. Elle avait du tomber sur lui et l'écraser!
+
+Jour 5
+Suis désolée, amis de la nature mais j'ai vraiment trop faim. Suis obligée de faire appel à votre garde-manger naturel.
+
+-"2.2.0.2" Chercher des poissons dans l'eau (CT2) > Apporte 2 PC
+
+--- #41 · msg974671 · Sam 17 Déc 2011, 14:47 · Kris14 (Shaolanom)
+[Jour 5]
+Il n'avait envie de rien faire, motivation zéro, deux de tension. Une très mauvaise journée s'annonçait, une journée comme il en vivait trop souvent à son goût. Il se leva difficilement et trainant des pieds sortit prendre l'air. A peine dehors il eu envie de rentrer à nouveau. Il prit sur lui, malgré le bruit que pouvait faire les autres qui semblaient plutôt heureux aujourd'hui. Il détestait voir des gens bien quand il allait mal. Il se posa sur un siège,un des derniers vestiges de l'avion qui les avait amené ici. Il essaya de se vider l'esprit faisant abstraction de tout ce qui l'entourait et resta dans une pose contemplative, le regard au loin.
+
+-"0.0.0.1" Regarder le paysage (CTO) > Apporte 0 PC
+
+--- #42 · msg974675 · Sam 17 Déc 2011, 14:56 · Bing (Modo à la retraite)
+Jour 5
+- Eh toi! C'est même pas le Père-Noël à qui tu t'en prends, c'est juste une décoration!
+Attends voir, prends ça!
+
+-"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+
+--- #43 · msg974699 · Sam 17 Déc 2011, 18:55 · Superfraise (Invité)
+Désolé de m'y prendre si tard mais j'avais loupé le début de la partie et j'étais vraiment très pris au boulot ces derniers temps ! Je me lance donc dans le jeu (et une fois de plus, je m'excuse de pas coller pour l'instant à vos textes, j'essaie juste de rattraper mon retard) !
+
+[Jour 1]
+
+Argh !!! Heureusement qu'on m'a laissé emporter dans la soute avec moi ma grosse doudoune, elle ne sera pas de trop dans cet endroit !
+Bon allez, faut que je m'active, ça me fera du chaud ! Et pour garder des forces, je vais chercher à manger !
+
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+
+Qui en veut ? Je partage !!!
+
+[Jour 2]
+
+Bon je crois qu'on ne va pas réussir à partir d'ici ! Je vais commencer à préparer de quoi faire nos dernières demeures ! En plus, j'ai du mal à croire que le Père Nowel viendra vraiment sauver l'un d'entre nous !
+
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+[Jour 3]
+
+Encore en vie ? Bon et bien, faisons en sorte que notre survie se passe dans les conditions les meilleurs possibles !!!
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+[Jour 4]
+
+Bon j'en ai assez !! Je vais essayer de voir si quelqu'un d'autre peut nous aider à partir d'ici !! Avec un peu de chance, il y a des eskimos dans le coin et ils pourront nous venir en secours !!!
+
+-"2.0.0" Chercher des traces de civilisation eskimo (CT2) > Apporte 0 PC
+
+[Jour 5]
+
+Je crois que je perds la tête ! Entre le Père Nowel et les eskimos qui n'existent pas, je ne sais plus à qui parler !
+
+-"0.0.0.2" S'extasier devant un pingouin blessé (CT0) > Apporte 0 PC
+
+Dis, tu veux être mon ami ???
+
+--- #44 · msg974710 · Sam 17 Déc 2011, 19:47 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 5]
+
+Béru avait envie de s’isoler un peu. Elle se demandait de plus en plus ce qu’elle faisait dans ce lieu et ce qu’il fallait faire pour être chef. Elle pourrait proposer de tirer à la courte paille ou de faire entre survivants des petits chalenges. Celui qui apporte le plus de gibier ? Non ! Certainement pas ! Elle ne comptait pas revivre une course poursuite ! Celui qui fait le plus bel igloo ? Avec les suites, les grandes pièces et le grand confort, celui de JD le rendrait vainqueur. Pas qu’elle n’aimait pas JD mais elle n’allait tout de même pas moisir ici pour lui ! Celui qui gagnerait une bataille de boules de neige ? Houla ! Béru s’empressa d’oublier cela ! Et si elle proposait que celui qui apporte le plus de poissons serait élu chef et donc serait sauvé ? Pourquoi pas… Béru s’en alla donc pécher discrètement afin de prendre un peu d’avance.
+
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+
+Ensuite, elle les cachera sous la glace pour les congeler jusqu’au moment où elle proposera son défi aux autres.
+
+--- #45 · msg974718 · Sam 17 Déc 2011, 20:32 · Gaelfe
+Mmmm... Ce bain dans l'eau fraîche lui avait fait du bien. Sa peau s'était raffermie, ses mains et ses pieds avaient pris une jolie teinte bleutée, elle arborait fièrement de belles joues écarlates, de superbes petits cristaux de givres pendaient à ses cils et ses cheveux s'étaient rigidifiés sur son crâne formant une pyramide de glace sur laquelle était venu se poser un cormoran dodu.
+
+Gaelfe passa la matinée à se promener sur la plage. Ses compagnons avaient enduré tellement de souffrances ces derniers temps. Il était naturel qu'elle adoucisse leur journée en leur laissant admirer sa beauté sans égal.
+Elle finit par s'assoir près d'une flaque d'eau gelée dans laquelle elle contempla une fois de plus la perfection de ses traits.
+
+Miroir, mon beau miroir, c'est-y pas vrai que chuis quand même vachement plus canon que tous ceux qui sont ici?
+
+Mon enfant, lui répondit la flaque d'eau, vous êtes sans nul doute dotée d'une apparence peu commune. Mais vous ne devez pas oublier que la beauté intérieure est la seule qui mérite que l'on s'y attarde.
+
+*Quelle sotte! La beauté intérieure bien sûr! Comment n'y ai-je pas pensé plus tôt?*
+
+Elle se pencha vers le sol et se mit à
+
+JOUR 5-"0.0.0.4" Manger de la neige (CT0) > Apporte 0 PC
+
+en espérant que ses organes allaient se raffermir, que son estomac et son foie allaient prendre une jolie teinte bleutée, qu'elle arborerait fièrement de beaux poumons écarlates, que de superbes petits cristaux de givres pendraient à ses artères et que ses intestins allaient se rigidifier dans son ventre formant une pyramide de glace sur laquelle viendrait se poser un gros poisson grillé.
+
+--- #46 · msg974767 · Dim 18 Déc 2011, 09:51 · john doe (Invité)
+JOUR 6
+JD avait bien tenté de se débarrasser de l’imposant animal, mais le phoque était un vrai pot de colle et le suivait partout en le harcelant de ses ardeurs. Finalement, JD avait succombé sous les assauts de la bête et s'était pris d'affection pour elle. Instinctivement, il l'avait baptisé Bibi (sans doute une résurgence du passé).
+Tous deux gambadaient joyeusement bras dessus, bras dessous sur les verts blancs pâturages arctiques, en se comptant fleurette...
+
+-Toi au moins, tu ne me feras pas de mal, lui dit-il, pas comme ces fous furieux qui s'assomment à coup de boules de neige ou qui trucident des bonshommes de neige !
+
+Après quelques ébats sur la banquise, JD emmena Bibi jusqu'à son igloo où il lui confectionna une niche-igloo.
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+- Voila Bibi, c'est chez toi maintenant, je te prendrais bien avec moi dans ma chambre, mais les autres ne comprendraient pas ... Biz
+
+--- #47 · msg974772 · Dim 18 Déc 2011, 10:27 · Nad (Shaolanana)
+Jour 6
+De retour à l'igloo pour venir déposer ses mets en cuisine, Nad fût surprise de trouver JD en grande conversation avec un phoque.
+
+Alors l'ami, tu t'aies trouvé un gros compagnon ? dit-elle en rigolant.Bon je vais aller faire un tour à la pêche et je reviens d'ici une heure ou deux faire à manger.
+Tu crois que si tu lui demandais, ta grosse bête pourrait nous attraper du poisson ?
+
+Nad sortit de l'igloo et se dirigea vers l'immense étendue blanche qui lui faisait face avec une pioche et une pelle de fortune pour.....
+
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+
+--- #48 · msg974782 · Dim 18 Déc 2011, 11:42 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 6]
+
+La brise glacial de l’Arctique formait au ras du sol des nuages de fines neiges et piquait le visage de Béru. Malgré sa grosse écharpe et son épaisse doudoune, elle tremblotait de froid au point que ses dents, de temps à autres, claquaient entre elles. Béru se dirigea vers l’igloo pour s’abriter. Elle aurait pu aller pêcher ou chasser, cela l’aurait réchauffée, mais ce jour-là, elle était trop las de fournir un effort.
+
+-Tiens, qu’est-ce que c’est cette nouvelle petite annexe ?
+
+Elle passa sa tête à l’entrée de la petite pièce et tomba nez à nez avec un phoque.
+
+-C’est qui qui fait un élevage de phoque ici ? C’est bon la viande de phoque ?
+
+Demanda-t-elle mais personne n’était dans les environs.
+
+Avec ses petits yeux innocents et sa posture amicale, le phoque inspirait à Béru beaucoup de sympathie. Béru caressait son dos lisse en lui murmurant :
+
+-Ne t’inquiète pas, moi vivante, personne ne te mangera…. Même si tu es mignon à croquer !
+
+-"0.0.0.3" Discuter avec un phoque (CT0) > Apporte 0 PC
+
+--- #49 · msg974788 · Dim 18 Déc 2011, 12:41 · Superfraise (Invité)
+Sur l'air de http://www.deezer.com/listen-3526846, à la manière d'un épisode musical de série
+
+[ Jour 6 ]
+
+* Poum, poum, poum *
+
+Aujourd'hui, c'est horrible, il fait vraiment trop froid,
+Pour moi.
+J'ai envie de manger de quoi
+Tenir et ne plus avoir l'air délétère.
+
+Alors c'est pour ça que je vais partir faire
+Quelque chose d'extraordinaire
+et "4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+
+[image http://img37.imageshack.us/img37/4105/polarbearb.jpg]
+
+Donc vite, hauts les coeurs, c'est super !
+
+Pensez-y mes amis, soyez forts
+Bougez-vous, activez-vous, faites un effort
+Sinon je ne donne pas cher de votre corps
+Et vous finirez inévitablement congelés dehors !
+
+Ah vous mes petites otaries
+Qui trainez sur la banquise
+Sauriez-vous dans cette immense Sibérie
+De quel côté dois-je aller pour ne pas finir dans la mouise ?
+
+[image http://img842.imageshack.us/img842/6406/3santa20seal.jpg]
+
+-"1.0.0.1" Tenter de communiquer avec la faune et la flore (CT1) > Apporte 0 PC
+C'est bien sûr ce que je dois faire d'abord !
+
+--- #50 · msg974789 · Dim 18 Déc 2011, 12:46 · Kris14 (Shaolanom)
+[Jour 6]
+Kris avait fait le plus beau rêve de sa vie. Il avait pris le thé avec le Père Noël, le Lapin de Pâques, et d'autres créatures toutes aussi gentilles les une que les autres. Ils avaient chanté des chansons, mais Kris avait oublié de dire au Père Noël combien il l'appréciait et tout et tout, un peu de lèche-bottisme ne pouvait pas faire de mal, il voulait s'en sortir.
+
+Il se leva donc précipitamment, il fallait qu'il le trouve pour lui dire tout ce qu'il voulait lui dire. Il se mit à courir, cherchant dans les moindres recoins
+
+Père Noël, Père Noël ?
+....
+Y es-tu ? M'entends-tu ? Que fais-tu ?
+....
+Reviens Léon, j'ai les mêmes à la maison !
+....
+Petit Petit Petit
+....
+Ciel mon Mari
+....
+
+Il s'arrêta devant un rocher couvert de glace, il était complètement givré(1)
+
+Comment n'y avait-il pas pensé plus tôt.
+Il tourna trois fois sur lui même en prononçant le nom du Père Noël.
+
+Il attendit, encore, et encore....
+Le sifflement du vent dans les branches lui fit l'effet d'une voix, il se retourna
+
+Est-ce toi Marguerite ? Réponds moi, réponds vite...
+
+Personne. ce n'était pas possible il devait le trouver. Il repartit dans sa course folle hurlant des paroles plus ou moins incohérente et guettant dans l'espoir de le voir.
+
+-"3.2.0" Guetter le Père Nowel (CT3) > Apporte 2 PC
+
+(1)N.d.A : on parle ici de Kris bien entendu, pas du rocher.
+
+--- #51 · msg974802 · Dim 18 Déc 2011, 13:46 · dine72 (Phi-Karaho)
+]
+Jour 6
+Mais que se passait-il sur ce rocher perdu? Tout le monde chantait ou bien parlait tout seul ou aux éléments... Etait-ce la folie de Nowel qui se manifestait? de drôle de façon, d'ailleurs...
+
+Père Nowel, Père Nowel, sauvez moi, sauvez moi! Je suis gentille, moi! Rendez fous tous les autres mais pas moi! Regardez, j'ai fait ça rien que pour vous. Ca vous plait?
+
+-"4.2.2" Décorer le sapin géant (CT4) > Apporte 2 PC + 2 PA
+
+Ca y est! J'avais réussi à détourner son attention! C'était le moment ou jamais pour
+
+[Citer]
+Jour 1-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+Jour 3-"4.2.2" Décorer le sapin géant (CT4) > Apporte 2 PC + 2 PA
+
+[Citer]
+- 3 PA: Doubler sa tâche pour la journée
+
+sans qu'il n'y voit rien!
+
+[Citation de: MJ]
+► Validé!
+
+--- #52 · msg974894 · Dim 18 Déc 2011, 18:13 · Bing (Modo à la retraite)
+Jour 6
+*J'ai creusé un trou... j'ai un phoque comme complice... tout est en place. Il ne me reste plus qu'à passer à la phase finale de mon plan diaboliquement génial et infaillible*
+
+*Tout d'abord, se déguiser un bête sauvage*
+
+-"1.0.0" Se coller des touffes de poil d'élan sur la peau (CT1) > Apporte 0 PC
+
+*Parfait! maintenant, attirer la victime près du phoque qui se trouve près du trou... Comment je vais faire ça? Mais oui!*
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+*Je vais imiter le Migou!*
+
+Goulou goulou goulou! \o/
+
+*Je crois que c'est plutôt le dindon ça, mais ça marche quand même: dine recule, je lance le signal à Mr. Phoque qui lui fait un croche-patte et voilà ma victime dans le trou! Je peux en profiter pour lui piquer des trucs!*
+
+[Citer]
+Jour 1-"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+Jour 2-"4.2.2" Décorer le sapin géant (CT4) > Apporte 2 PC + 2 PA
+Jour 3-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+[Citer]
+- 4 PA: Voler la journée de quelqu'un
+
+[Citation de: MJ]
+► Validé!
+
+--- #53 · msg974941 · Dim 18 Déc 2011, 22:01 · lesurvivant (Shaolanom)
+Jour 6
+Lesurv' avait mangé quelques champignons hallucinogènes, il s'était évanoui, quand il se réveilla, le père Noël apparut devant lui, il lui dit qu'il pourrait quitter le campement si il lui obéissait et faisait tout ce qu'il lui demandait. Lesurvivant se mit donc à
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+en espérant que le père Noël l'aiderait enfin à quitter l'île.
+
+--- #54 · msg974965 · Dim 18 Déc 2011, 23:36 · Gaelfe
+Gaelfe avait trouvé un petit promontoire. D'ici, elle les voyait tous. Elle décida d'observer attentivement leurs faits et gestes. Elle finirait bien par trouver leurs faiblesses et saurait les utiliser à son avantage.
+
+Oh, le gros jaune s'est fait un copain! Ce qu'ils sont mignons à frayer de concert, ces deux-là!
+
+Y'en a une autre qui a trouvé un ami. Moi, ça f'rait longtemps que j'l'aurais fait paner et frire son compagnon...
+
+Qu'est-ce qu'elle fait celle-là? Elle creuse un trou, on dirait... Sûrement pour essayer de dénicher un peu de nourriture. Mouais, vu comment elle s'y prend, je serais étonnée qu'elle ramène autre chose que du plancton!
+
+Alors lui, par contre, c'est un prédateur, un vrai requin. Et la proie qu'il pourchasse, c'est pas vraiment un anchois... Mais que... Ça alors!... C'est pas possible, j'dois rêver... Pourtant, il ouvre la bouche en rythme, il ondule son corps en cadence : il chante! Incroyable!
+
+Comment, elle s'appelle déjà, elle? Sardine, il me semble... Ben chais pas ce qu'elle trafique mais elle met du cœur à l'ouvrage! C'est la deuxième fois qu'elle tourne autour de ce bidule vert et qu'elle y accroche des trucs. Oh, mais c'est quoi ce vilain machin tout poilu?...Ouh, j'crois qu'il y a anguille sous roche, là... Oui, c'est bien ça! V'là qu'il l'attaque! Mais que... Tiens, il prend sa place et se met lui aussi à accrocher des trucs sur ce bidule vert. Étrange...
+
+Hihihihi, y a l'modèle nettoyeur! Vas-y petit, frotte, faut qu'ça brille!
+
+L'estomac de Gaelfe se mit à gronder. Il fallait absolument qu'elle trouve un moyen de se nourrir. C'est alors qu'elle en vit un autre s'approcher.
+
+L'a pas l'air de tourner rond du bocal, c'uilà! Ce qu'il est agité! Pourquoi il s'arrête devant ce caillou? Ah, il repart... il est tout déboussolé le pauvre... à mon avis, c'est le plus fragile de tous... Désolée mon vieux mais tu es le maillon faible!
+
+Gaelfe sortit alors son petit canif de la poche de son anorak en peau de pingouin et, rapide comme l'éclair, elle le lança de toutes ses forces.
+
+Bingo, entre les deux yeux!
+
+Elle traina sa victime sur le sol, lui ouvrit le ventre et en sortit les entrailles. Puis, étant de nature généreuse, elle décida de retourner au camp pour en faire profiter les autres survivants.
+
+Un peu plus tard, allongée près du feu, le ventre plein, elle raconta à ses compagnons la journée qu'elle venait de passer.
+
+C'était vraiment chouette de pouvoir contempler pendant des heures la vie sous-marine, dit-elle en conclusion.
+
+Par contre, heureusement, que nous autres, humains, nous n'agissons pas comme ces poissons, sinon vous imaginez un peu la vie que nous aurions sur le campement?....!
+
+JOUR 6-"2.2.0.2" Chercher des poissons dans l'eau (CT2) > Apporte 2 PC
+
+[Citation de: MJ]
+► Tu as gagné le jeu RP; tu gagnes 2PC et 1PA!
+
+--- #55 · msg975002 · Lun 19 Déc 2011, 07:56 · Mrpolins (Mister Archipel)
+Jour 7
+Dé=1
+
+--- #56 · msg975008 · Lun 19 Déc 2011, 08:21 · Nad (Shaolanana)
+Jour 7
+La partie de pêche ne s'était pas avérée meilleure que cette de la chasse.....Bibi ayant refusé de lui porter main forte.
+Après avoir préparé un maigre repas, Nad se dit qu'il était temps d'apporter un peu de charme et de confort à leur demeure.
+Chargée de branches de sapins et de bouquets de houx, elle se mit à......
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #57 · msg975019 · Lun 19 Déc 2011, 09:44 · Gaelfe
+Gaelfe se sentait un peu seule. Elle devait se faire des amis. Elle aperçut Nad qui travaillait dans l'igloo. Peut-être que si elle faisait un truc qui impressionnerait la jeune femme, celle-ci consentirait à faire une partie de "Glisse-la-neige" avec elle.
+
+Hé, Nad, j'vais creuser une piscine! Une belle et grande piscine, Nad! T'as vu comme je m'y prends bien? Ça va être chouette, hein, Nad? C'est une bonne idée que j'ai eu, pas vrai Nad? Ça te fait plaisir que j'creuse une piscine, Nad? Regarde, Nad, le joli trou que je viens de faire! C'est dur quand même toute cette glace, Nad! Hé, Nad, il en faut des muscles pour creuser une piscine! Faut déjà être costaud pour avoir réussi à percer la glace, Nad! C'est un trou de toute beauté, n'est-ce pas Nad? On n'en voit pas souvent des trous de cette qualité de nos jours, Nad! Bon, j'crois que...
+
+Gaelfe s'arrêta pour reprendre sa respiration. Nad ne s’intéressait pas à ce qu'elle faisait. Elle arrêta de creuser. A défaut de piscine, il faudrait se contenter d'un trou pour pêcher.
+
+JOUR 7-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+
+Elle se sentait toujours seule quand elle vit John D'Oh passer devant elle.
+
+Eh, JD, t'as vu comme je cours vite? C'est bien ça, hein, de courir vite, JD? Moi, j'aime bien quand mes amis, ils courent vite! Toi aussi, JD? R'garde, j'vais t'attraper un ours, JD! Tu l'aimes l'ours, JD? Il est gros c'uilà, pas vrai JD? Même pas peur, hein, JD? C'est bien les amis qu'ont pas peur, tu trouves pas JD? Oh, t'as vu, il vient de faire demi tour, JD! R'garde comment j'lai esquivé, JD! T'en connais des amis qui esquivent les ours aussi bien qu'moi, JD? Tu veux le voir de plus près, JD? Attends, j'vais lui faire peur. Ca y est il fonce vers toi, JD! J'crois qu'il veut jouer avec toi, JD! C'est rigolo, n'est-ce pas JD?
+
+...
+
+JD?
+
+JOUR 7-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+
+--- #58 · msg975033 · Lun 19 Déc 2011, 10:49 · john doe (Invité)
+JOUR 7
+"Mais où est donc passé ce satané phoque ?"
+"BIIIIIIIIII-BI ! BIIIIIIIIIIIII-BI !"
+
+Rien ... Seul le blizzard lui répondait ... Avisant Nad entrain d'ajouter quelques éléments de déco dans le coin repas :
+
+"B'jour Nad , t'aurais pas vu Bibi ce matin ?
+
+Pas de réponse ... JD risqua un oeil à l'extérieur. Il vit Gaelfe creuser un trou dans la glace.
+Un peu trop grand pour pécher, pensa-t'il. A sa vue Gaelfe se lança dans une tirade effrénée, parlant de courses, d'amis, d'ours... D'OURS ?
+JD vit un plantigrade blanc comme la neige lui foncer dessus. Levant une main un signe d'arret :
+
+"Hola mon ami ! Tout doux ! Je suis pote avec Bibi, alors si tu ne veux pas d'ennui, je te conseil de faire demi-tour ...
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #59 · msg975044 · Lun 19 Déc 2011, 12:24 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 7]
+
+Sortant de l’igloo ou elle avait pu se réchauffer, Béru entendu Gaelfe discuter avec Nad qui n’avait pas l’air de lui porter grande attention. Elle aurait bien voulu ne pas l’entendre aussi car le prénom «Nad» commençait à lui résonner dans la tête. Elle s’empressa alors de s’éloigner de la source du problème.
+
+C’est alors qu’elle entendu JD hurler « Biiiiiiibiii » !
+
+-Ah ca alors ! Ils sont tous devenus malades ici ! Ils vont me rendre folle !!
+
+Béru avait l’immense besoin de s’isoler. S'en était de trop ! Elle s’assit contre le tronc d’un arbre et d’un geste nonchalant, elle creusa la neige à l’aide d’une branche morte tout en réfléchissant à sa situation tellement peu enviée.
+
+-On est dans l’Arctique, mais où ? Ici, j’ai froid, j’ai faim, je suis fatiguée, il y a rien qui va, ils sont tous fous, ils sont ennuyants, ils font des trucs anormaux. Il y a personne qui me parle, je veux retourner chez moi. En plus, qui nourrit les poissons rouges ? Ils vont mourir. C’est de la faute du soi-disant Père Noël. Ok, le carburant coute cher et pour faire plusieurs aller retour, je peux comprendre que la note peut être salée, mais il a des rennes lui !! Pfff.
+
+Tout en se lamentant à voix haute sur son sort, Béru avait déjà creuser bien profond dans la terre et sans réfléchir, elle en avait extrait des racines.
+
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+
+-Oh c’était bon ça l’autre fois, bien cuites !
+Se dit-elle le sourire aux lèvres en pensant à se remplir l’estomac.
+
+--- #60 · msg975082 · Lun 19 Déc 2011, 14:54 · Bing (Modo à la retraite)
+Jour 7
+- Psst! Toi, là! Merci pour le coup de patte de tout à l'heure! Tiens, voilà ton merlan en récompense!
+
+-"0.0.0.3" Discuter avec un phoque (CT0) > Apporte 0 PC
+
+--- #61 · msg975085 · Lun 19 Déc 2011, 15:10 · dine72 (Phi-Karaho)
+Jour 7
+Je déprimais dur depuis la veille. Je m'étais fait voler! Vous imaginez? Volée sur une île déserte remplie de glace! Je n'avais rien et on me volait! Non, vraiment, je n'avais le coeur à rien faire aujourd'hui.
+
+-"0.0.0.1" Regarder le paysage (CTO) > Apporte 0 PC
+
+--- #62 · msg975122 · Lun 19 Déc 2011, 19:03 · Superfraise (Invité)
+Jour 7
+Bon et bien hier, j'ai eu beau parler aux otaries, les flatter, leur chanteur une chanson, j'ai pas trouvé d'ours polaire à manger !
+On va retourner à des choses plus basique et normalement plus faciles et comme ça vous, ouais vous les otaries, vous arrêterez de vous moquer de moi !
+Hein quoi ? Qui a dit "mais il est fou à parler aux otaries!" ???
+
+-"2.2.0.2" Chercher des poissons dans l'eau (CT2) > Apporte 2 PC
+
+Mince j'ai oublié mes gants !
+
+--- #63 · msg975130 · Lun 19 Déc 2011, 19:17 · Kris14 (Shaolanom)
+[Jour 7]
+Kris n'avait pas vu le père Noël la veille, ce n'était pas faute de l'avoir cherché partout et appelé sans relâche.
+Ce matin il était donc d'humeur maussade, et des pensées peu joyeuses traversaient son esprit. Il sentait qu'il était sur le mauvais versant de la pente et qu'il la dégringolait à vitesse grand V.
+Peut-être allait-il finir pas faire une énorme bêtise.
+Et comme il valait mieux prévenir que guérir, autant épargner l'effort aux autres.
+Il prit une petite cuillère, sa petite cuillère fétiche et se mit à creuser.
+
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+--- #64 · msg975139 · Lun 19 Déc 2011, 19:36 · lesurvivant (Shaolanom)
+Jour 7
+Lesurv' n'en pouvait plus. Ces sept jours lui avaient paru long, son "stock" de champignons s'était considérablement réduit. Il était en train de construire un radeau mais celui-ci était allé se fracasser contre le sapin une fois que lesurv' eut tourné le dos. Il prit sa pelle et se mit à
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+Quand il finit de creuser, il se déshabilla, hurla et plongea dans le trou,puis se mit à
+-"4.0.1" Partir nu à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+
+--- #65 · msg975326 · Mar 20 Déc 2011, 13:07 · Nad (Shaolanana)
+Jour 8
+Entre les bavards et les hystériques, cette banquise était vraiment peuplée par de singuliers personnages qui attendaient tous la même chose : la délivrance !
+
+Pas un seul signe d'un quelconque sauvetage depuis maintenant 8 jours, 8 longs jours à se supporter les uns les autres et à ne manger que de maigres repas faits de racines et d'un peu de viande.
+
+Nad rêvait vraiment de quitter cette île congelée et si mystérieuse au plus vite. Elle se souvenait du mot qu'elle avait lu après le crash......seul un d'entre eux serait sauvé par le Père Nowel........
+
+C'est donc décidée à être celle-ci que Nad passa sa journée à.......
+
+-"3.2.0" Guetter le Père Nowel (CT3) > Apporte 2 PC
+
+--- #66 · msg975330 · Mar 20 Déc 2011, 13:21 · Superfraise (Invité)
+Jour 8
+Je suis un peu déprimé aujourd'hui, j'ai envie de rien faire. Surtout qu'on ne mange pas beaucoup ici et qu'il fait terriblement froid.
+Je vois que Nad guette le Père Nowel, je vais l'aider dans sa tâche !
+
+"0.0.0.1" Regarder le paysage (CTO) > Apporte 0 PC
+
+--- #67 · msg975332 · Mar 20 Déc 2011, 13:43 · dine72 (Phi-Karaho)
+Jour 8
+L'heure de la vengeance était venue. J'avais enfin compris de qui était venue l'attaque sournoise de l'avant-veille. Faisait semblant de fraterniser avec la faune locale mais le phoque m'avait tout dit...
+
+-"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+
+--- #68 · msg975337 · Mar 20 Déc 2011, 14:03 · Bing (Modo à la retraite)
+Jour 8
+- Aïeuh! Mais-euh, c'était pas moi c'était Nad qu'était poilue comme ça d'abord!
+
+*Vite, aller brûler les preuves*
+
+-"2.1.0" Raviver le feu (CT2) > Apporte 1 PC
+
+[Citer]
+Jour 5-"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+Jour 6-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+[Citer]
+- 3 PA: Doubler sa tâche pour la journée
+[Citation de: MJ]
+► Validé!
+
+--- #69 · msg975345 · Mar 20 Déc 2011, 14:46 · john doe (Invité)
+Jour 8
+JD avait échappé de peu à l'ours polaire, à croire qu'il avait un don avec les animaux.
+Ensuite il s'était mis à la recherche de Bibi (le phoque, pas Bing). Il interrogeait chacun des rescapés, mais personne ne l'avait vu. Pourtant il lui semblait l'avoir vu trainer dernièrement avec Bing.
+Alors triste comme un menhir, ou plus de circonstance, comme un iceberg, JD rentra à l'igl-hotel. Il passa par la cuisine car malgré son chagrin, il avait les crocs. Il ouvrit le frigo (oui, oui, vous avez bien lu, un frigo pour garder les denrées au frais...), rien, nada, walou, peau de balle, le néant ...
+Dépité, JD ressorti et se laissa tomber dans la neige qu'il mordit à pleines dents:
+
+-"0.0.0.4" Manger de la neige (CT0) > Apporte 0 PC
+
+Pleurant à chaudes larmes, il chouinait la bouche pleine :
+"Ch'veux bourir, ch'veux bouri-i-i-ir.
+
+--- #70 · msg975364 · Mar 20 Déc 2011, 18:18 · Gaelfe
+Ah, t'es là, toi? Ben qu'est-ce qui t'arrive mon grand? Faut pas pleurer comme ça... T'es triste? Ton copain, il te manque? Ben oui, j'comprends, mais c'est pas une raison pour manger n'importe quoi... Tu sais, et j'en sais quelque chose, s'empiffrer de neige n'amène rien de bon...si ce n'est un horrible mal de ventre... Allez, viens, on va voir s'il reste quelques racines grillées que Béru a cuisiné hier. Et qui sait, peut-être qu'en chemin, on trouvera ton ami... Mais il faut que j'te prévienne, les grosses bestioles comme lui, à part pousser des grognements et se vautrer sur la glace pour faire la sieste... A mon avis, tu n'as pas à en attendre trop...Il sert à rien ce gros machin!
+
+Non, ne recommence pas à pleurer, on va l'trouver, j'te le promets!
+
+JOUR 8-"0.0.0.3" Discuter avec un phoque (CT0) > Apporte 0 PC
+
+Ouh ouh, Jooohn D'Oh!!!!! Où es-tu? Y'a Bibi qui t'cherche partout!!!!
+
+--- #71 · msg975365 · Mar 20 Déc 2011, 18:20 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 8]
+
+Cela faisait bien plus d’une semaine que les rescapés du crash erraient maintenant sur cet iceberg perdu au milieu de l’arctique balayé par le vent glacial. Leur moral n’était pas au beau fixe. Quelques uns avaient même tenté d’en tuer d’autres. Les batailles de boule de neige n’étaient plus un amusement bon enfant. C’était devenu un moyen de se rendre des comptes.
+
+JD était venu demander à Béru si elle avait vu récemment Bibi. Ne connaissant aucun survivant porté ce nom là, elle l’avait interrogé sur cet inconnu. Il s’agissait en fait du phoque qu’elle avait pu rencontrer précédemment dans la petite pièce annexe. Elle ne l’avait pas revu depuis et répondu négativement à JD qui s’en alla, visiblement très dépité.
+
+-Il va bientôt y avoir un mort ici si la situation ne s’améliore pas !
+
+C’est pourquoi, Béru creusa un énorme trou rectangulaire dans la glace.
+
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+--- #72 · msg975397 · Mar 20 Déc 2011, 20:46 · Kris14 (Shaolanom)
+[Jour 8]
+Oh comme t'es mignon...
+Pauvre petit bout de chou...
+Mais qu'est ce qui t'arrive mon vieux...
+Aller, viens là que je t'aide...
+Oh mais comment tu t'es fichue cette écharde dans l'aile mon choupinou...
+Voilà, là ça va aller mieux n'est ce pas?
+
+-"0.0.0.2" S'extasier devant un pingouin blessé (CT0) > Apporte 0 PC
+
+--- #73 · msg975474 · Mer 21 Déc 2011, 11:04 · Mrpolins (Mister Archipel)
+Jour 9
+Dé=2
+
+--- #74 · msg975476 · Mer 21 Déc 2011, 11:51 · Gaelfe
+Hé, Bibi, on va jouer! Tu te mets là. Oui, là, sur ce truc en forme d'assiette géante. Alors... quelques racines grillées bien chaudes tout autour pour te tenir chaud. Une pomme dans la bouche parce que c'est rigolo. Un petit bouquet de persil dans les oreilles pour faire joli. Voilà! Surtout tu ne bouges pas, je reviens vite!
+
+...
+
+Nounours, où c'que t'es? J'ai du bon miam-miam pour toi!
+
+JOUR 9-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+
+Et comme ce jeu est vraiment amusant, je recommence :
+
+[Citer]
+JOUR 1-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+
+[Citer]
+JOUR 7-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+
+[Citation de: MJ]
+► Tu as gagné le jeu RP; tu gagnes 2PC et 1PA!
+
+[Citer]
+
+- 3 PA: Doubler sa tâche pour la journée
+
+[Citation de: MJ]
+► Validé!
+
+--- #75 · msg975481 · Mer 21 Déc 2011, 13:38 · dine72 (Phi-Karaho)
+Jour 9
+Non il ne m'aurait pas. Je savais que c'était lui. Il aurait beau se cacher. Je le poursuivrais jusqu'au bout. Il avait détruit toutes mes chances de quitter cette île. Je décidais de lui préparer sa prochaine demeure.
+
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+[Citer]
+Jour 6-"4.2.2" Décorer le sapin géant (CT4) > Apporte 2 PC + 2 PA
+
+Jour 8-"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+
+Jour 9-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+Je n'avais pas le choix... Pour tenter de m'en sortir, je dus me résoudre à
+
+[Citer]
+- 4 PA: Voler la journée de quelqu'un
+
+[Citation de: MJ]
+► Validé!
+
+Oh, ce que je leur en voulais à lui et au Père Nowel. Ils m'avaient réduite à une loque bravant tous ses principes d'honneur et de dignité!
+
+Gaelfe, pardonne moi! Pardonne moi!
+
+Mais c'est que je devenais encore plus folle!!!!
+
+--- #76 · msg975489 · Mer 21 Déc 2011, 15:09 · john doe (Invité)
+Jour 9
+
+Les larmes aux yeux et la bouche pleine de neige, JD avait erré toute la nuit à la recherche de Bibi quand il entendit une voix l'appeler au loin :
+
+"Ouh ouh, Jooohn D'Oh!!!!! Où es-tu? Y'a Bibi qui t'cherche partout!!!!"
+
+Il couru ivre de peur vers les cris. C'est alors qu'il le vit : Bibi était là, étendu nonchalamment sur ce qui semblait être une assiette, affublé d'une pomme et de persil ...
+Qui avait osé faire cet outrage ? Il regarda autour de lui et aperçu Gaelfe qui faisait de grands signes pour attirer un ours. Il fallait coute que coute l'en empêcher ! La seule chose qui lui vint à l'esprit était de
+
+-"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+
+--- #77 · msg975495 · Mer 21 Déc 2011, 16:26 · Bing (Modo à la retraite)
+Jour 9
+Un p'tit tas de neige par ci, un p'tit tas de neige par là...
+
+-"2.2.0.1" Tenter de faire un igloo (CT2) > Apporte 2 PC
+
+--- #78 · msg975500 · Mer 21 Déc 2011, 17:00 · lesurvivant (Shaolanom)
+Jour 9Toujours drogué par les champignons, lesurv' s'approcha d'un ours qu'il avait pris pour un être humain
+Salut, je t'avais jamais vu par ici, tu est nouveau? Pourquoi tu fais cette tête? Et lui c'est qui? Et pourquoi tu t'approche comme ça...Non fais pas ça....Non!!!!!!
+-"1.0.0.1" Tenter de communiquer avec la faune et la flore (CT1) > Apporte 0 PC
+
+--- #79 · msg975512 · Mer 21 Déc 2011, 19:02 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 9]
+
+Béru voulait fuir. Fuir cette île si inconfortable et ses habitants dont la folie s’était emparée. Elle mit serviettes de bain et vêtements chauds dans un sac en plastique bien fermé. Empoignant son fardeau, elle se déshabilla et courra, nue, jusqu’à la limite de leur iceberg. Les naufragés qu’elle croisa, la regardaient bouche bée mais elle avait pris soin de cacher grâce à ses mains et son bagage ses parties intimes.
+
+-Dites donc bande de petits pervers ! Regardez ailleurs !
+
+Après s’être acclimatée à la froideur de l’eau en s’y mettant sur le cou, les épaules et les bras, elle laissa glisser son corps dans l’océan glacial. En respirant goulument pour éviter une hypothermie, elle nagea énergiquement vers l’île de glace la plus proche.
+
+-"4.0.1" Partir nu(e) à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+
+Après plusieurs minutes de natation qui lui parut tellement longues, elle atteignit son objectif. Elle se sécha, s’habilla rapidement et inspecta les moindres recoins de cette nouvelle terre. Malgré que celle-ci était pareille que son île original, Béru s’y sentait bien. Cependant, elle commença à ressentir un vide en elle. JD, Nad, Gaelfe, et les autres lui manquait déjà. Même ce sacré Bing !
+
+--- #80 · msg975514 · Mer 21 Déc 2011, 19:09 · Kris14 (Shaolanom)
+[Jour 9]
+A la pêche au moule, moules, moules... Je n'veux plus y aller maman...
+Les gens de la ville, ville, ville m'ont prit mon panier maman...
+
+C'était la dégringolade, ou plutôt la noyade.... Il avait creusé un trou et lancé du pain... Il n'avait rien d'autre sur lui pour pêcher... Puis il avait plongé, pour attraper les poissons.
+
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+
+Lorsqu'il sortit de l'eau, bredouille, il se sentit à la fois revigoré et complètement épuisé. Il fut rapidement pris d'une crise d'éternuement et se précipita au lit, enfin dans ce qui lui servait de lit. Il sentait qu'il risquait d'être malade, il se couvrit et se plongea dans son roman, le seul qui avait réchappé du désastre.
+il adorait ce livre : Le chien de la Mère Noëlle.
+L'histoire de la mère Noëlle qui avait perdu son chien.. Il y avait aussi un certain père Kilukru et une histoire de chantage. il était fan.
+
+-"4.1.0" Lire des histoires avant de dormir (CT4) > Apporte 1 PC
+
+--- #81 · msg975534 · Mer 21 Déc 2011, 21:00 · Nad (Shaolanana)
+Jour 9
+Les journées passaient et se ressemblaient toutes, quelle tristesse et quelle lassitude.
+Nad voyait ses compagnons d'infortune devenir plus ou moins fou.....il fallait créer une diversion et occuper tout le monde pour changer les esprits.
+
+C'est ainsi qu'elle décida de créer un atelier bricolage et découverte.
+Pour montrer l'exemple après avoir essayé de rameter les troupes.....
+
+Eh oh les amis, venez ! On va s'amuser à fabriquer de beaux objets que l'on pourra ramener chez nous, dans nos vraies maisons après notre sauvetage.
+
+.....elle prit quelques bricoles récupérées dans les restes de l'avion, ramassa dans les bosquets des touffes de poils....
+
+-"1.0.0" Se coller des touffes de poil d'élan sur la peau (CT1) > Apporte 0 PC
+
+....et se fabriqua un beau déguisement ainsi que quelques bibelots qu'elle s'empressa d'aller déposer dans leur habitat de fortune.
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #82 · msg975605 · Jeu 22 Déc 2011, 10:39 · Nad (Shaolanana)
+Jour 10
+En ce jour froid et neigeux, Nad avait de plus en plus envie de s'échapper de là et pourtant elle était maintenant résignée et savait que ce jour ne viendrait jamais.
+C'est la mort dans l'âme qu'elle s'éloigna du campement, une pelle à la main pour aller creuser sa propre tombe.
+
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+--- #83 · msg975649 · Jeu 22 Déc 2011, 17:06 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 10]
+
+-Hé ! Oui, toi ! Ca va ? Ca fait un petit temps que je ne t’ai plus vu, je me demandais bien où tu te cachais ! … Moi ça va, j’ai fait une petite expédition hier mais je suis vite revenue, rien d’intéressant là-bas, je t’assure… Ton pote architecte te cherchait l’autre fois, il était désespéré, j’ai bien cru qu’il n’allait pas s’en remettre ! Aaah ! Hé bien ! Ca me fait du bien de causer un peu à quelqu’un ! Merci mon chou ! Porte-toi bien. A bientôt Bibi ! Kiss Kiss
+
+-"0.0.0.3" Discuter avec un phoque (CT0) > Apporte 0 PC
+
+--- #84 · msg975664 · Jeu 22 Déc 2011, 18:28 · Bing (Modo à la retraite)
+Jour 10
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+-"4.2.2" Décorer le sapin géant (CT4) > Apporte 2 PC + 2 PA
+
+- Oh qu'il est beau le sapin avec toutes ces sardines et merlans en décorations! Ça fait très ... très... aquatique!
+
+--- #85 · msg975665 · Jeu 22 Déc 2011, 18:40 · Kris14 (Shaolanom)
+[Jour 10]
+Faim, il avait faim aujourd'hui encore. Cela n'allait sans doute plus s'arrêter, il ne mangeait presque pas. Et en plus il avait le nez complètement pris.
+Il ne s'éloigna pas trop de l'igloo, enrubanné dans une couverture, pour ramasser quelques denrées.
+
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+
+--- #86 · msg975689 · Jeu 22 Déc 2011, 22:16 · dine72 (Phi-Karaho)
+Jour 10
+Il n'y a pas à dire, les mauvaises actions étaient épuisantes. Vidée aussi bien physiquement que moralement,j'avais besoin de me refaire des forces. Je partis
+
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+
+--- #87 · msg975691 · Jeu 22 Déc 2011, 22:35 · Gaelfe
+Gaelfe était anéantie par le comportement honteux de Dine. Cependant, elle n'était animée d'aucun sentiment de vengeance. L'amertume et le ressentiment ne faisaient pas partie de son vocabulaire. Non, elle n'était pas rancunière pour un sou et jamais elle n'en voudrait à la jeune femme.
+Elle décida de
+
+JOUR 10-"2.2.0.2" Chercher des poissons dans l'eau (CT2) > Apporte 2 PC
+
+Ouh ouh! Madame la Sar...Dine! Approche un peu que je t'arrache les nageoires, que je te découpe en rondelles et que je te dévore en sushis!
+
+--- #88 · msg975710 · Ven 23 Déc 2011, 00:33 · lesurvivant (Shaolanom)
+Jour 10
+
+Toujours drogué, Lesurv' était devenu paranoïaque, il entra dans l'igloo, alla en cuisine et se mit à
+-"3.1.0.1" Préparer le repas (CT3) > Apporte 1 PC
+il avait préparé une soupe, quand il avait fini il coupa quelques morceaux de champignons (de sa réserve personnelle), les mit dans la soupe et servit le repas.
+
+--- #89 · msg975752 · Ven 23 Déc 2011, 16:39 · Mrpolins (Mister Archipel)
+Jour 11
+Dé=5
+
+--- #90 · msg975753 · Ven 23 Déc 2011, 16:47 · john doe (Invité)
+JOUR 10
+Archifurax qu'il était le JD ... Impossible de toucher Gaelfe avec une boule de neige. Pourtant il fallait bien lui faire payer sa tentative de meurtre sur Bibi.
+Jd s'isola pour fomenter sa vengeance. De loin il la vit, elle était là à pécher "tranquillou" ...
+Mais non ! Mais cette femme est un MONSTRE ! Maintenant elle torture un piti poisson !
+Furieux comme un ... euh ... furieux quoi, il s'approcha doucement par derrière en ayant pris soin de ramasser un rondin :
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+"BOUH !! j't'ai eue !"
+
+--- #91 · msg975756 · Ven 23 Déc 2011, 16:59 · Bing (Modo à la retraite)
+Jour 11
+- Petit, petit, petit... J'ai des croquettes au bébé phoque... petit, petit, petit...
+
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+
+--- #92 · msg975758 · Ven 23 Déc 2011, 17:09 · john doe (Invité)
+JOUR 11
+JD était fier de lui, Gaelfe était quasi-morte de trouille et lui se tordait de rire parterre. Au cas où elle rendrait son dernier soupir, il commença à
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+Une fois sa tâche ingrate accomplie, JD se dirigea vers le grand sapin de Noël et l'examina. A son tour, il apporta sa touche personnelle à la décoration : il accrocha de ci, de là quelques rondelles de poissons qu'il avait dérobées à Gaelfe.
+-"4.2.2" Décorer le sapin géant (CT4) > Apporte 2 PC + 2 PA
+
+--- #93 · msg975768 · Ven 23 Déc 2011, 19:37 · Gaelfe
+Gaelfe avait encore les jambes qui flageolaient. Tout le monde semblait s'être ligué pour la faire partir. Elle devait leur prouver à tous que sa place était ici, parmi eux. Il fallait marquer un grand coup! Et quoi de mieux qu'un festin pour contenter tous ces estomacs affamés?
+Elle avait remarqué depuis quelques jours que de grandes ombres sombres glissaient sous la glace. Elle se mit donc à percer la banquise.
+
+JOUR 11-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+
+Puis armée d'un harpon taillé dans un os de baleine, elle attendit patiemment qu'une orque montre le bout de son aileron. Ce serait si chouette si elle pouvait attraper la plus grosse, celle qui avait le numéro 64 tatoué sur le flanc...
+
+Hep, Bibi, viens par là! Tati Gaelfe a installé une nouvelle piscine!
+
+--- #94 · msg975782 · Ven 23 Déc 2011, 22:18 · dine72 (Phi-Karaho)
+Jour 11
+Le festin ne serait complet qu'avec un peu de végétaux. Il me fallait de toute évidence partir
+
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+
+--- #95 · msg975785 · Ven 23 Déc 2011, 22:37 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 11]
+
+Bing, Gaelfe et Dine avaient pour projet de préparer un grand festin. L’un était parti chasser l’ours polaire, l’autre pêchait et la troisième cherchait des féculents à se mettre sous la dent. Béru pensait que cette idée était excellente, d’autant plus que c’était bientôt Noël et elle aimerait fêter cela dignement malgré leur situation si désespérante.
+
+-Une bonne petite fête ! Mais il manque de l’animation !
+
+Béru avait toujours été intriguée par la culture des Inuits. Elle se dit que de pouvoir en inviter à leur table et partager leurs coutumes serait une formidable découverte. Elle se mit alors en route dans la quête de l’eskimo.
+
+-"2.0.0" Chercher des traces de civilisation eskimo (CT2) > Apporte 0 PC
+
+--- #96 · msg975810 · Sam 24 Déc 2011, 10:25 · Nad (Shaolanana)
+Jour 11
+Nad avait bien ri de voir les autres devenir complètement cinglés.....et essayer de s'éliminer les uns les autres.
+
+Elle décida de s'éloigner un peu du campement afin de ne pas devenir une cible et s'assit sur une congère pour.....
+
+-"0.0.0.1" Regarder le paysage (CTO) > Apporte 0 PC
+
+--- #97 · msg975828 · Sam 24 Déc 2011, 12:17 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 12]
+
+Etant rentrée la veille de sa recherche d’Inuits, infructueuse à sa grande déception, Béru, exténuée ne se leva que bien plus tard après une grasse matinée revigorante. Elle était en forme et motivée de ramener à tout ses compagnons de fortune de la bonne viande rassasiante.
+
+Elle mit en place un piège qu’elle espèra infaillible : Elle creusa un énorme trou dans l’épaisse neige en prenant bien la précaution de ne pas atteindre l’eau qui se trouvait sous la glace. Elle croisa plusieurs fines branches de conifères entre elles en les faisant prendre appui sur le bord du trou. Elle recouvrit le tout de neige et délimita en traçant avec ses pieds le contour du trou masqué afin d’avoir des repères. Il ne fallait pas qu’elle se prenne à son propre piège ! Elle partit ensuite, armée de sa lance qui lui avait déjà servi précédemment, à la recherche d’une proie.
+
+Il était là, avec ses grands yeux pour mieux la voir, ses grandes oreilles pour mieux l’entendre et ses grandes dents pour mieux la manger ! Béru se montra à lui et le nargua :
+
+-Houhouuuu ! Viens m’attraper si ne t’es pas un ours mal léché !
+
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+
+L’ours blanc gronda et se rua à la poursuite de Béru qui prit la direction de son piège. A son approche, elle prit son élan et sauta au dessus. Quelques mètres au-delà, elle se retourna et admira son piège céder sous le poids de l’énorme bête. Béru revient sur ses pas et planta sa lance dans l’animal qui se débattait dans ce trou qu’il ne pouvait quitter. Elle avait réussi !
+Elle cria d’une voix joyeuse et fière :
+
+-J’ai tué un ours ! Venez m’aider !
+
+--- #98 · msg975840 · Sam 24 Déc 2011, 12:53 · dine72 (Phi-Karaho)
+Jour 12
+Beru avait appelé à l'aide. Elle avait tué un énorme ours.
+Enfin une qui ne cherchais pas à se débarrasser des autres mais au contraire à participer à la vie de la communauté puisque de toute évidence, le père Nowel nous avait abandonné!
+
+Je décidais de commencer par
+
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+... pour pouvoir jeter la carcasse de l'ours au fur et à mesure ou nous la dépècerions.
+
+--- #99 · msg975842 · Sam 24 Déc 2011, 13:04 · Gaelfe
+J'arrive Béru!!!
+
+Félicitations!!! C'est une énorme bête! On va se régaler! Bon alors maintenant, tu vas... euh...Mouais, pour le sortir de là, il faudrait...hum, chais pas trop en fait... Peut-être que si... grumpf, non. Et tu penses pas qu'en... non, c'est pas une bonne idée... ce serait pas mal de le... ou sinon... pfff...Ah, je sais! T'as qu'à... enfin, euh, tu vois, quoi...
+
+Bon ben, en attendant, J'vais préparer le sapin pour ce soir. Ravie de t'avoir aidé, Beru! A ce soir!
+
+JOUR 12-"4.2.2" Décorer le sapin géant (CT4) > Apporte 2 PC + 2 PA
+
+--- #100 · msg975857 · Sam 24 Déc 2011, 16:31 · Bing (Modo à la retraite)
+Jour 12
+Encore un p'tit tas de neige par ci, encore un p'tit tas de neige par là...
+
+-"2.2.0.1" Tenter de faire un igloo (CT2) > Apporte 2 PC
+
+--- #101 · msg975858 · Sam 24 Déc 2011, 16:40 · john doe (Invité)
+JOUR 12
+Passant non loin de Bing, JD en profita pour lui piquer de quoi faire une boule de neige
+
+-"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+
+"Et hop, dans ta face ! Noyeux Joël !"
+
+--- #102 · msg975899 · Dim 25 Déc 2011, 11:57 · Nad (Shaolanana)
+Jour 12
+Y'avait de l'agitation au campement avec l'exploit de chasse de Beru. Elle décida de les laisser se débrouiller avec l'ours et en profita pour s'éloigner en compagnie de Bibi.
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+T'as vu, il ont fini par nous trouver de quoi manger pour quelques jours.....
+On va pouvoir varier un peu nos menus.
+
+J'ai pas trop envie de participer à dépecer la bête, j'ai plus envie de récupérer des petites des morceaux de l'avion afin.....
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+C'est chargé de restes de plastiques divers et tissus de rideaux qu'elle revint dans l'igloo pour apporter une touche de couleurs.....tout ce blanc le donnait le vertige.
+
+--- #103 · msg975960 · Lun 26 Déc 2011, 00:05 · lesurvivant (Shaolanom)
+Jour 11
+Les champignons lui avaient fait perdre la raison, depuis quelques temps il voyait des pères Nowels partout, il avait surpris une discussion entre eux, ils voulaient les forcer à travailler pour eux, ils allaient les envoyer fabriquer des jouets dans une usine de lutin. Il ne pouvait pas laisser faire ça. Il avait pris sa pelle et était prêt, il ne se laisserait pas faire. Il avait tout prévu, il allait leur tendre une embuscade. Il se mit quelque part, s'allongea et attendit, ils arrivèrent, ils étaient plusieurs et trainaient une carcasse d'ours sur leurs épaules. Il prit sa pelle à deux mains et ne fit plus un geste...Puis il jaillit
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #104 · msg975976 · Lun 26 Déc 2011, 11:14 · john doe (Invité)
+Jour 14
+Le 13ème jour avait été horrible, une tempête de neige s'étant abattue sur les rescapés. JD s'était enfoui sur un tas de neige et avait résisté tant bien que mal ...
+Maintenant il était affamé. Alors il se mis à la recherche d'un peu de subsistance :
+
+"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+
+Il du s'y reprendre à 2 fois tellement il avait faim
+
+[Citer]
+-"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+[Citer]
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+[Citer]
+
+- 3 PA: Doubler sa tâche pour la journée
+
+[Citation de: MJ]
+Validé!
+
+--- #105 · msg975980 · Lun 26 Déc 2011, 12:14 · Nad (Shaolanana)
+Jour 14
+Après avoir passé du temps ici, Nad avait croisé plein de petits animaux sympas et elle décida de leur fabriquer une jolie petite habitation rien que pour eux.....
+
+-"2.2.0.1" Tenter de faire un igloo (CT2) > Apporte 2 PC
+
+Et comme rien ne bougeait, elle décida de prendre le taureau par les cornes et de se présenter comme chef
+
+[Citer]
+Jour 1
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"4.2.2" Décorer le sapin géant (CT4) > Apporte 2 PC + 2 PA
+Jour 2
+-"0.0.0.1" Regarder le paysage (CTO) > Apporte 0 PC
+Jour 3
+-"2.2.0.1" Tenter de faire un igloo (CT2) > Apporte 2 PC
+Jour 4
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+Jour 5
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+Jour 6
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+Jour 7
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+Jour 8
+-"3.2.0" Guetter le Père Nowel (CT3) > Apporte 2 PC
+Jour 9
+-"1.0.0" Se coller des touffes de poil d'élan sur la peau (CT1) > Apporte 0 PC
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+Jour 10
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+Jour 11
+-"0.0.0.1" Regarder le paysage (CTO) > Apporte 0 PC
+Jour 12
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+Jour 14
+-"2.2.0.1" Tenter de faire un igloo (CT2) > Apporte 2 PC
+
+--- #106 · msg975982 · Lun 26 Déc 2011, 12:22 · Mrpolins (Mister Archipel)
+Je déclare Nad éligible!
+
+--- #107 · msg975992 · Lun 26 Déc 2011, 13:25 · dine72 (Phi-Karaho)
+Ah, mademoiselle Nad, vous voulez devenir notre chef! Mais vous n'avez jamais rien fait pour moi, jamais tenté d'empêcher les sauvages qui sont ici avec nous, de nous trucider à coups de boules de neige et vous voudriez que je vote pour vous?
+
+Pour une Valérie Domidat, décoratrice professionnelle qui ne pense qu'à elle en allant se promener dans la faune et la flore locale ou en regardant le paysage, qui ne pense qu'à son confort en ayant tenté désespérément de nous construire un igloo que JD avait déjà fait et de nous améliorer ce fameux habitat?
+
+Non, ce qu'il nous faut comme chef, c'est quelqu'un de courageux prêt à partir à l'assaut de cet horrible Père Nowel au lieu de le guetter!
+
+Oui, je propose la rébellion envers cet horrible père Nowel qui nous a abandonné hier sans festin, sans cadeaux, sous cette horrible tempête !
+
+--- #108 · msg976000 · Lun 26 Déc 2011, 14:51 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Béru, malgré toute la sympathie qu'elle avait pour Nad, s'exprima :
+
+- Exactement Dine ! Je pense comme toi ! Je ne pense pas qu'une Valérie Domidat, décoratrice professionnelle pourrait être une chef qui sache vraiment tous nous dirriger, nous rassurer et nous donner des ordres - à part "Fais un bonhomme de neige ici, pose du lichen là , ça ferait plus joli" - qui permettraient à la communauté de vivre dans la paix et en autarcie complète à long terme. Je ne crois pas que c'est ce qu'il nous faut comme chef.
+
+--- #109 · msg976002 · Lun 26 Déc 2011, 15:08 · lesurvivant (Shaolanom)
+Lesurv' avait enfin retrouvé la raison
+Pareil, je pense qu'une Valérie Domidat, décoratrice professionnelle ne peut pas être chef.
+
+--- #110 · msg976004 · Lun 26 Déc 2011, 15:16 · Bing (Modo à la retraite)
+Allons-y pour Valérie Domidat, décoratrice professionnelle!
+
+--- #111 · msg976034 · Lun 26 Déc 2011, 18:58 · Gaelfe
+Z'ont raison les copains Nad. Chuis désolée mais moi non plus, je ne peux pas obéir aux ordres d'une Valérie Domidat, décoratrice professionnelle. Tu passerais ton temps à nous obliger à mettre des guirlandes sur ces fichus sapins et des bougies ridicules aux fenêtres de notre igloo. Et on en aurait fini des parties de Fonce-la-luge, de Chatouille-Pingouin et de Gobe-neige. Et ça vois-tu je ne pourrais pas l'accepter... Jamais!
+
+--- #112 · msg976066 · Mar 27 Déc 2011, 01:01 · john doe (Invité)
+Tiens des élections !
+
+" C'est qui la miss qui se présente à Miss France ? Je vote pour Nad soit élue Valérie Domidat, décoratrice professionnelle. Elle est vraiment douée en D&CO ! Regardez ce qu'elle a fait de note igloo :
+
+[image http://bruixeta.b.r.pic.centerblog.net/ic86h817.gif]
+
+--- #113 · msg976101 · Mar 27 Déc 2011, 19:11 · Mrpolins (Mister Archipel)
+Les survivants ne se sont pas trompés: Nad est Valérie Domidat.
+Déçus de voir que cette prétendante était si faible, Nad sera livrée au terrible Grinch qui n'en fait qu'une bouchée.
+
+Le quotidien recommence pour les autres. Qui sera le vainqueur?
+
+Le jour 14 continue! Je vous dirai quand le jour 15 commencera.
+
+--- #114 · msg976102 · Mar 27 Déc 2011, 19:14 · Bing (Modo à la retraite)
+Jour 14
+- Pitits, pitits, pitits...
+
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+
+--- #115 · msg976117 · Mar 27 Déc 2011, 21:46 · Gaelfe
+Papaaaa Nooowel! Eh t'as vu, on lui a dit à Nad qu'elle pouvait pas être chef! Parce que le Chef, c'est toi, bien sûr!
+
+...
+
+Dis, maintenant, on peut les avoir nos cadeaux?
+
+JOUR 14-"3.2.0" Guetter le Père Nowel (CT3) > Apporte 2 PC
+
+--- #116 · msg976137 · Mer 28 Déc 2011, 00:32 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 14]
+
+Sortir l’ours du trou n’avait pas été une mince affaire. Béru avait finalement opté pour la solution de découper l’animal sur place, amener la viande dans l’igloo et jeter les restes dans le trou creusé par Dine. Ils avaient pu ainsi manger la veille tout en restant cloitré dans l’igloo à l’abri de la tempête de neige.
+
+Ce matin là, Béru s’approcha de John d’Oh qui était accroupis au sol en train de déterrer des racines, beaucoup de racines, le double qu’il pouvait en ramasser en une journée. Elle le poussa et lui piqua le tout !
+
+[Citer]
+
+-"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA[/color]
+
+[Citer]
+- 4 PA: Voler la journée de quelqu'un
+
+Voulant changer de méthode que celle qu’elle avait déjà testée avec le piège, Béru se prépara un camouflage.
+
+-"1.0.0" Se coller des touffes de poil d'élan sur la peau (CT1) > Apporte 0 PC
+
+Et repartit pour une traque à l’ours polaire.
+
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+
+Forte de ses expériences de chasse et ayant acquis une grande confiance en elle, elle partit pour se mesurer au Grinch qui avait dévoré Nad. C’est ainsi que Béru la vengea.
+
+[Citer]
+1) -"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+2) -"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+3) -"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+4) -"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+5) -"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+6) -"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+7) -"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+8) -"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+
+[Citer]
+-"8.2.1.2" Combattre le Grinch (8 actions rouges ) > Apporte 2 PC + 1 PA
+
+Elle prépara le dîner pour tous ses compagnons. Quand ils furent rassemblés et eurent tous entamé le repas, solennellement, elle se proposa comme chef.
+
+[Citer]
+Jour 1 : -"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+Jour 2 : -"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+Jour 3 : -"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+Jour 4 : -"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+Jour 5 : -"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+Jour 6 : -"0.0.0.3" Discuter avec un phoque (CT0) > Apporte 0 PC
+Jour 7 : -"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+Jour 8 : -"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+Jour 9 : -"4.0.1" Partir nu(e) à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+Jour 10 : -"0.0.0.3" Discuter avec un phoque (CT0) > Apporte 0 PC
+Jour 11 : -"2.0.0" Chercher des traces de civilisation eskimo (CT2) > Apporte 0 PC
+Jour 12 : -"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+Jour 14 : -"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+-"1.0.0" Se coller des touffes de poil d'élan sur la peau (CT1) > Apporte 0 PC
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+-"8.2.1.2" Combattre le Grinch (8 actions rouges )> Apporte 2 PC + 1 PA
+
+--- #117 · msg976163 · Mer 28 Déc 2011, 11:32 · Mrpolins (Mister Archipel)
+Beru n'est pas éligible!
+Tu ne peux pas voler la journée de John D'oh car tu es obligée de voler la journée de celui qui a posté avant toi (soit Gaelfe). Tu voles donc la journée de Gaelfe, mais tu ne fais pas de tâche prestigieuse et ta candidature est rejetée.
+
+Le jeu continue.
+
+Jour 15
+Dé=6
+
+--- #118 · msg976168 · Mer 28 Déc 2011, 12:34 · john doe (Invité)
+Jour 15
+JD s'en était bien tiré sur ce coup, Béru avait bien tenté de lui piquer son tas de racines, mais en digne karatéka, ceinture noire 50è dan, il l'avait esquivée et envoyée valdinguer près de Gaelfe.
+
+"Non mais t'as vu ça Bibi ? Elle est pas gonflée !"
+
+Bibi émit grognement approbatif .
+
+-"0.0.0.3" Discuter avec un phoque (CT0) > Apporte 0 PC
+
+--- #119 · msg976192 · Mer 28 Déc 2011, 17:03 · Bing (Modo à la retraite)
+Jour 15
+- J'ai été sage, je veux mes cadeaux! ¬¬
+
+-"3.0.0" Chercher un cadeau sur le site du crash (CT3) > Apporte 0 PC
+
+--- #120 · msg976193 · Mer 28 Déc 2011, 17:14 · lesurvivant (Shaolanom)
+Jour 15
+
+Je veux partir d'iciiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii!!! Hé, y'a un bateau là-bas, à l'aide!!!!!!!!!!!!!!!!!!
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+Pfff......Il est passé maintenant, conn... de bateau!! Bon ben je crois que je vais mourir ici, il me reste plus qu'à creuser ma tombe
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+--- #121 · msg976201 · Mer 28 Déc 2011, 19:28 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 15]
+
+Béru avait raté sa tentative de voler John d’Oh. Il avait su l’intercepter et maintenant il allait se méfier d’elle. Pour Béru, c’était une grosse erreur de s’en être pris à celui qui avait si bien pris les choses en mains sur le campement en construisant le superbe igloo qui les abrite tous des tempêtes et du froid.
+
+Il fallait qu’elle trouve un moyen de se racheter de sa faute. Elle cherchait désespérément, assise au milieu de cette atmosphère si vide, si blanche qu’est leur île arctique. Ses yeux fixaient sans la regarder une herbe devant elle, courbée comme si elle était lasse de porter le poids de sa vie si rude. Béru avait tant de question à lui poser.
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+Si seulement l’herbe pouvait lui répondre.
+
+--- #122 · msg976204 · Mer 28 Déc 2011, 19:44 · dine72 (Phi-Karaho)
+Jour 14
+La journée avait été affreuse. Nad avait été dévorée toute vivante devant nous. Nous étions tous coupables car c'est nous qui n'avions pas voulu d'elle comme chef.
+Souhaitant rendre un dernier hommage au peu qu'il restait d'elle (Le Grinch avait eu quelques renvois!), je me mis à [color]
+
+-"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+
+sur laquelle nous pourrions nous recueillir à sa mémoire.
+
+Je n'avais pas fini de ce côté que Béru qui avait elle aussi des vélléités de pouvoir, fit valdinguer JD, qui, heureusement avait réussi à s'en sortir. Ni l'un ni l'autre ne s'en était rendu compte mais ils avaient fait un trou dans notre igloo. Je fus obligée de me remettre au travail et dut
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+Jour 15
+Toutes ces tensions nerveuses m'avaient épuisé. Je décidais d'aller me promener pour décompresser et partis tranquillement
+
+-"2.0.0" Chercher des traces de civilisation eskimo (CT2) > Apporte 0 PC
+
+Peut être que la rencontre avec des autochtones nous rendraient un peu plus civilisés.
+
+--- #123 · msg976253 · Jeu 29 Déc 2011, 10:34 · Gaelfe
+Lorsque Béru atterrit près d'elle, Gaelfe éprouva un peu de compassion à son égard. La pauvre, se faire prendre alors qu'elle tenter de les voler et se voir refuser sa candidature de chef.... C'était pas de chance quand même... Elle devait se sentir bien seule maintenant.
+Gaelfe, dont la générosité et la bonté d'âme n'était plus à prouver, décida d'aller lui tenir compagnie.
+
+Hélas, en arrivant, elle constata que la jeune femme était déjà en pleine discussion.
+
+Ah ouais, c'est comme ça alors! Madame Beru ne veut pas de mon amitié! Madame Béru a trouvé une amie! En plus, chais pas ce qu'elle lui trouve à cette herbe parce que franchement, elle est toute maigre et pas bien verte en plus!
+
+Vexée, elle préféra s'asseoir et jouer à "Où est Charlie?".
+
+JOUR 15-"0.0.0.1" Regarder le paysage (CTO) > Apporte 0 PC
+
+--- #124 · msg976261 · Jeu 29 Déc 2011, 11:24 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 16]
+
+Après la mort de Nad, tous les survivants étaient désespérés. Cela faisait plus de deux semaines qu’ils attendaient les secours et Béru pensait qu’il ne fallait pas qu’ils restent comme ça, il fallait qu’ils retrouvent des forces pour continuer à y croire. Ils avaient bien réussi à survivre jusqu’à présent !
+
+Elle partit chercher des féculents pour leur redonner des forces.
+
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+
+Pour venger Nad et pour amener de la viande excellente, elle s’arma de sa lance et partit, prenant son courage à deux mains, se mesurer au Grinch.
+
+[Citer]
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+-"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+
+[Citer]
+-"8.2.1.2" Combattre le Grinch (8 actions rouges) > Apporte 2 PC + 1 PA
+
+Quand tous étaient réunis pour déguster ces délicieux mets de viande de Grinch et de racines rissolées, Béru prit la parole et se proposa comme chef.
+
+[Citer]
+Jour 1 : -"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+Jour 2 : -"2.0.1" Lancer une boule de neige (CT2) > Apporte 1 PA
+Jour 3 : -"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+-"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+Jour 4 : -"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+Jour 5 : -"1.1.0" Faire un trou dans la banquise pour pêcher (CT1) > Apporte 1 PC
+Jour 6 : -"0.0.0.3" Discuter avec un phoque (CT0) > Apporte 0 PC
+Jour 7 : -"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+Jour 8 : -"1.1.1" Creuser une tombe dans la glace (CT1) > Apporte 1 PC + 1 PA
+Jour 9 : -"4.0.1" Partir nu(e) à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+Jour 10 : -"0.0.0.3" Discuter avec un phoque (CT0) > Apporte 0 PC
+Jour 11 : -"2.0.0" Chercher des traces de civilisation eskimo (CT2) > Apporte 0 PC
+Jour 12 : -"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+Jour 14 : -"1.0.0" Se coller des touffes de poil d'élan sur la peau (CT1) > Apporte 0 PC
+-"4.4.1" Chasser l'ours polaire (CT4) > Apporte 4 PC + 1 PA
+-"3.2.0" Guetter le Père Nowel (CT3) > Apporte 2 PC
+Jour 15 : -"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+Jour 16 : -"3.3.0" Chercher des racines gelées (CT3) > Apporte 3 PC
+-"8.2.1.2" Combattre le Grinch (8 actions rouges) > Apporte 2 PC + 1 PA
+
+--- #125 · msg976285 · Jeu 29 Déc 2011, 15:15 · Mrpolins (Mister Archipel)
+Je déclare Beru éligible!
+
+--- #126 · msg976297 · Jeu 29 Déc 2011, 16:22 · john doe (Invité)
+[Citation de: John D'oh le Mer 28 Déc 2011, 08:37]
+"Ça va pas non !"
+
+JD était furax contre Béru. Non seulement elle avait tenter de lui piquer sa récolte de racine, mais en plus voila qu'elle aussi postulait comme chef ...
+
+Et puis quoi encore ? pensa-t'il Elle ne veut pas aussi les clés de l'igloo ?
+
+"Mais pour qui te prend tu ? Paske tu as combattu le Grinch, tu crois qu'on va te choisir ?
+Pour avoir autant de culot tu dois surement être Jack & Co., le boucher habitué des chambres froides ! "
+
+--- #127 · msg976300 · Jeu 29 Déc 2011, 16:48 · Bing (Modo à la retraite)
+Un tel besoin de racines me laisse penser qu'elle est l'apiculteur de chez Bouton Floral...
+Advienne que pourra!
+
+--- #128 · msg976312 · Jeu 29 Déc 2011, 18:51 · lesurvivant (Shaolanom)
+Encore une pensa-t-il.... Il prit la parole
+Je penche pour l'apiculteur de chez Bouton Floral aussi
+
+--- #129 · msg976329 · Jeu 29 Déc 2011, 21:17 · Gaelfe
+Vous vous souvenez de Bouba? Mais si!
+
+Bouba, Bouba, mon petit ourson
+qui roule et qui glisse sur la blanche, blanche, neige
+
+Je l'avais prévenu pourtant!
+
+Bouba, Bouba, fais bien attention
+De ne pas t'éloigner du chemin de ta maison
+
+Ben Beru, elle a tué Bouba! C'est Jack & Co., le boucher habitué des chambres froides !
+
+--- #130 · msg976335 · Jeu 29 Déc 2011, 21:41 · dine72 (Phi-Karaho)
+Mais c'était vraiment impossible!
+C'était quoi cette obsession pour devenir chef?
+
+Surement une overdose de racines de la part de L'apiculteur de chez Bouton Floral - parce qu'ils le valent bien que devait être Beru!
+
+--- #131 · msg976340 · Jeu 29 Déc 2011, 22:47 · Superfraise (Invité)
+Suis d'accord avec gaelfe, c'est Jack & Co., le boucher habitué des chambres froides
+
+--- #132 · msg976341 · Jeu 29 Déc 2011, 22:54 · Mrpolins (Mister Archipel)
+Etant donné que les votes sont égaux, nous allons attendre le vote de Kris qui départagera les votes.
+Beru sera déclarée vainqueur si Kris ne répond pas avant le 1er janvier.
+
+--- #133 · msg976705 · Dim 01 Jan 2012, 14:09 · Mrpolins (Mister Archipel)
+Les votes étant très partagés, j'ai le plaisir de vous annoncer que Beru a gagné la partie: le Père Noël viendra la chercher; pour les autres, tant pis pour vous: vous resterez à vie sur l'île.
+
+[Citation de: Les Métiers]
+1- Lesurvivant - Jack & Co., le boucher habitué des chambres froides
+2- John D'oh - Le journaliste reporter pour Enquête Exclusive sur le Père Nowel
+3- Superfraise - Le vendeur en téléphonie mobile
+4- Beru007 - L'apiculteur de chez Bouton Floral - parce qu'ils le valent bien
+5- Nad - Valérie Domidat, décoratrice professionnelle
+6- Gaelfe - La caissière dépressive jusqu'à ce jour
+7- Kris14 - L'amateur d'Art avec un grand A
+8- Dine72 - L’échappé de l'asile psychiatrique
+9- Bing - Le cascadeur qui tombe à pic (de glace)
+10- Lauriiine74 - L'informaticien multi-usage au chômage
+
+--- #134 · msg976706 · Dim 01 Jan 2012, 14:10 · Bing (Modo à la retraite)
+Félicitudes beru!
+
+--- #135 · msg976718 · Dim 01 Jan 2012, 15:11 · dine72 (Phi-Karaho)
+Bravo Beru!
+Mais j'avais raison, quelle idée père noël de sauver l'apiculteur!
+
+--- #136 · msg976723 · Dim 01 Jan 2012, 15:26 · Bing (Modo à la retraite)
+Moi je trouve pas!
+
+Y parait que petit à petit les abeilles disparaissent, alors il faut le plus de professionnels sur le coup pour éviter ça! Y parait que c'est tout l'écosystème que ça met en danger si elles disparaissent vraiment!
+
+J'avoue qu'en tant que cascadeur, je suis assez inutile
+
+--- #137 · msg976727 · Dim 01 Jan 2012, 15:38 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Merci
+J'ai eu chaud avec vos votes !
+Oui c'est vrai Bing, les abeilles dispersent tellement bien le pollen dans l'atsmophère que, il parait que si elles n'étaient plus là, l'espèce humaine ne vivrait pas plus de 3 ans sur Terre.
+Bravo à vous tous aussi, c'était super chouette de jouer avec vous
+Merci Mrpolins, c'était très sympa
+
+--- #138 · msg976746 · Dim 01 Jan 2012, 18:10 · Superfraise (Invité)
+Bravo beru007 ^^
+Désolé d'avoir lâché un peu l'affaire sur la fin, mais j'avais pris un mauvais départ !
+Merci MrPolins, c'était parfait ces transformations du jeu pour coller à la saison
+
+--- #139 · msg976759 · Dim 01 Jan 2012, 19:00 · john doe (Invité)
+Bravo béru et merci mrpo pour ce background original
+
+--- #140 · msg976760 · Dim 01 Jan 2012, 19:04 · Mrpolins (Mister Archipel)
+Merci! Je vous dis à bientôt pour de nouvelles parties!
+Un background original, ça vous plait? Comme celle-ci ou la partie 18 de Bing par exemple? Ou vous préférez votre petite île plus classique?
+
+--- #141 · msg976764 · Dim 01 Jan 2012, 19:29 · Bing (Modo à la retraite)
+Une alternance ça peut le faire! Rester dans le classique, mais varier pour des évènements spéciaux: Noël, Pâques, Saint Valentin, le début de l'été, la rentrée, ...
+
+--- #142 · msg976765 · Dim 01 Jan 2012, 19:40 · Nad (Shaolanana)
+Félicitations Beru
+Merci à Polins pour le travail bien organisé une fois encore et l'originalité de cette partie.
+Merci aux autres concurrents, ce fût un plaisir de jouer avec vous.
+
+Par contre j'suis pas douée pour deviner les métiers car je n'avais que 2 bonnes trouvailles parmi vous.
+
+--- #143 · msg976787 · Dim 01 Jan 2012, 21:12 · lesurvivant (Shaolanom)
+Oo j'étais le boucher je le savais même plus, en plus j'étais à deux doigts de voter pour le boucher moi aussi J'aurais pu le dire, de toute façon j'aurais pas été candidat ça m’intéresse pas.
+
+Ah oui, et bravo à la gagnante et merci pour cette partie polins.
+
+--- #144 · msg976791 · Dim 01 Jan 2012, 21:19 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Merci pour vos félicitations
+Je suis d'accord avec Bing pour varier les parties par période de l'année, enfin comme il a dit
+
+--- #145 · msg976838 · Lun 02 Jan 2012, 00:37 · dine72 (Phi-Karaho)
+J'étais passé rapidement donc me revoilà pour remercier polins. J'ai bien aimé l'originalité de cette partie moi aussi.
+
+Ceci dit suis devenue une adepte du 649 mais c'est vrai que c'est sympa d'avoir un background différent de temps en temps!
+
+Merci encore à tous mes partenaires. Je dirais juste une chose , il me semble qu'il y en avait qui correspondai(en)t plus que moi à mon profil!!!!!
+
+--- #146 · msg976956 · Lun 02 Jan 2012, 19:33 · Gaelfe
+Félicitation Chef Béru! Et un grand merci MrPolins!
+
+Pour le background, c'est chouette d'alterner je trouve.
+
+--- #147 · msg977041 · Mar 03 Jan 2012, 11:31 · Kris14 (Shaolanom)
+Félicitations à Beru
+
+Merci à MrPolins, et mes plus plates excuses mais je n'ai vraiment pas eu le temps ni l'occasion de me connecter pour jouer durant mes vacances et je rentre juste... J'suis désolé
+Les BG originaux, c'est plus sympa!!!

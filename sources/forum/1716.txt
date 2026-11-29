@@ -1,0 +1,530 @@
+# [tips] Aides diverses pour les rescapés de Mokona (MAJ:26/10)
+
+forum: Mokona
+source: http://forum.650km.com/index.php?topic=1716.0
+messages: 11 (captures lues : 3)
+
+--- #0 · msg18263 · Jeu 23 Mar 2006, 10:07 · Aandromak [Absence Inopinée] (Avatar de la féminité)
+Voiçi le topic tips de MOKONA.
+
+[image http://urbantm.free.fr/mokoflag/drapmokona.gif]
+
+Sachez que ces topic ont tous été créés par vos informations. Ils sont donc pour la plupart toujours en cours de construction. N'hésitez donc pas à ajouter et compléter les informations sur notre île.
+Si vous avez des compléments d'informations postez les à la fin de ce topic.
+
+DESCRIPTION DES TERRAINS [http://forum.650km.com/index.php?topic=1716.msg18264#msg18264]
+INDEX DES ARTEFACTS [http://forum.650km.com/index.php?topic=1716.msg18265#msg18265]
+MALADIES CIRCULANTS SUR MOKONA [http://forum.650km.com/index.php?topic=1716.msg18266#msg18266]
+BESTIAIRE [http://forum.650km.com/index.php?topic=1716.msg18267#msg18267]
+LIEUX ET HORAIRES POUR TROUVER DES AMIS [http://forum.650km.com/index.php?topic=1716.msg18271#msg18271]
+LIEU POUR FAIRE DU TROC [http://forum.650km.com/index.php?topic=1716.msg19241#msg19241]
+LES RUINES DE MOKONA [http://forum.650km.com/index.php?topic=1716.msg90860#msg90860]
+LES PLANTES [http://www.650kilometres.com/forum/viewtopic.php?pid=132513#p132513]
+
+Vous pouvez également consulter et participer :
+Recensement des Mokonakas et Mokonahinés. [http://forum.650km.com/index.php?topic=7304.0]
+Classement officieux des Mokonakas et Mokonahinés. [http://forum.650km.com/index.php?topic=8168.0]
+
+--- #1 · msg18264 · Jeu 23 Mar 2006, 10:08 · Aandromak [Absence Inopinée] (Avatar de la féminité)
+DESCRIPTION DES TERRAINS
+
+Effet sur les ressources de l'inventaire
+Effet sur les ressources de l'inventaire avec une probabilité d'échec
+Effet sur le survivant
+Effet spécial
+
+[Citer]
+
+> Lagon
+> [image http://www.650km.com/data/iles/3/21674838.png]
+> Action basique
+> Boire de l'eau (-30% de soif)
+> Action potentielle
+> Pêcher (ajoute X unité(s) de poisson à l'inventaire)
+> Chasser un animal marin (ajoute X unité(s) de poisson à l'inventaire)
+> Poser/Vérifiez le contenu de votre petit/grand filet de pêche (ajoute X unité(s) de poisson à l'inventaire)
+
+[Citer]
+
+> Barrière de corail
+> [image http://www.650km.com/data/iles/3/76421204.png]
+> Action basique
+> Boire de l'eau salée (-30% de soif)
+> Se baigner (-20/30% d'hygiène)
+> Ramasser des crustacés (ajoute X unité(s) de coquillage à l'inventaire)
+> Action potentielle
+> Pêcher (ajoute X unité(s) de poisson à l'inventaire)
+> Chasser un animal marin (ajoute X unité(s) de poisson à l'inventaire)
+> Poser/Vérifiez le contenu de votre petit/grand filet de pêche (ajoute X unité(s) de poisson à l'inventaire)
+
+[Citer]
+
+> Plage
+> [image http://www.650km.com/data/iles/3/88341805.png]
+> Action basique
+> Ramasser des coquillages (ajoute X unité(s) de coquillage à l'inventaire)
+> Se baigner (-20/30% d'hygiène)
+> Action potentielle
+> Pêcher (ajoute X unité(s) de poisson à l'inventaire)
+> Poser/Vérifiez le contenu de votre petit/grand filet de pêche (ajoute X unité(s) de poisson à l'inventaire)
+
+[Citer]
+
+> Desert
+> [image http://www.650km.com/data/iles/3/42669334.png]
+> Action basique
+> Boire l'eau contenue dans les cactus (-30% de soif)
+> Chasser (ajoute X unité(s) de viande à l'inventaire)
+
+[Citer]
+
+> Clairière
+> [image http://www.650km.com/data/iles/3/73364792.png]
+> Action basique
+> Recueillir des racines (ajoute X unité(s) de fruits et légumes à l'inventaire)
+> Cueillir des fruits (ajoute X unité(s) de fruits et légumes à l'inventaire)
+> Ramasser des feuilles (ajoute X unité(s) de feuille à l'inventaire)
+> Chasser (ajoute X unité(s) de viande à l'inventaire)
+
+[Citer]
+
+> Lisière
+> [image http://www.650km.com/data/iles/3/37910774.png]
+> Action basique
+> Recueillir des racines (ajoute X unité(s) de fruits et légumes à l'inventaire)
+> Ramasser du bois (ajoute X unité(s) de bois à l'inventaire)
+> Chasser (ajoute X unité(s) de viande à l'inventaire)
+> Action potentielle
+> Poser/Vérifiez le contenu de votre collet/collet tranchant (ajoute X unité(s) de viande à l'inventaire)
+
+[Citer]
+
+> Jungle
+> [image http://www.650km.com/data/iles/3/59254934.png]
+> Action basique
+> Ramasser du bois (ajoute X unité(s) de bois à l'inventaire)
+> Ramasser des feuilles (ajoute X unité(s) de feuille à l'inventaire)
+> Rechercher des ossements (ajoute X unité(s) d'os à l'inventaire)
+> Cueillir des fruits (ajoute X unité(s) de fruits à l'inventaire)
+> Chasser (ajoute X unité(s) de viande à l'inventaire)
+> Action potentielle
+> Poser/Vérifiez le contenu de votre collet/collet tranchant (ajoute X unité(s) de viande à l'inventaire)
+
+[Citer]
+
+> Colline
+> [image http://www.650km.com/data/iles/3/95840768.png]
+> Actions basiques
+> Ramasser des pierres (ajoute X unité(s) de pierre à l'inventaire)
+> Récolter des champignons (ajoute X unité(s) de fruits à l'inventaire)
+> Chasser (ajoute X unité(s) de viande à l'inventaire)
+> Action potentielle
+> Poser/Vérifier le contenu de votre collet/collet tranchant (ajoute X unité(s) de viande à l'inventaire)
+
+[Citer]
+
+> Montagne
+> [image http://www.650km.com/data/iles/3/68322008.png]
+> Action basique
+> Ramasser des pierres (ajoute X unité(s) de pierre à l'inventaire)
+> Ramasser des silex (ajoute X unité(s) de silex à l'inventaire)
+> Chasser (ajoute X unité(s) de viande à l'inventaire)
+> Chercher des oeufs dans les nids (ajoute X unité(s) de viande à l'inventaire)
+> Manger la neige (-10% de soif)
+
+[Citer]
+
+> Volcan
+> [image http://www.650km.com/data/iles/3/80672079.png]
+> Ation basique
+> Ramasser des pierres (ajoute X unité(s) de pierre à l'inventaire)
+> Ramasser des silex (ajoute X unité(s) de silex à l'inventaire)
+> Tenter d'allumer une torche (Permet d'obtenir du feu pour le campement)
+
+Lieux spéciaux
+
+[Citer]
+
+> Source
+> [image http://www.650km.com/data/iles/3/71909689.png]
+> Action basique
+> Boire de l'eau fraiche (-30% de soif)
+> Se baigner (-20/30% d'hygiène)
+> Action potentielle
+> Pêcher (ajoute X unité(s) de poisson à l'inventaire)
+
+[Citer]
+
+> Site du crash
+> [image http://www.650km.com/data/iles/3/66822348.png]
+> Action basique
+> Rechercher de la tôle (ajoute X unité(s) de tole à l'inventaire)
+> Rechercher du tissu (ajoute X unité(s) du tissu à l'inventaire)
+> Rechercher un objet civilisé (ajoute X unité(s) d'objet à l'inventaire)
+> Chercher des survivants (ajoute X ami(s) à la liste d'amis)
+> Tenter d'allumer une torche (Permet d'obtenir du feu pour le campement)
+
+[Citer]
+
+> Ruines
+> [image http://www.650km.com/data/iles/3/53173949.png]
+> Action basique
+> Récupérer les pierres des fondations (ajoute X unité(s) de pierre à l'inventaire)
+> Fouiller les lieux
+> Chercher des survivants (ajoute X ami(s) à la liste d'amis)
+
+[Citer]
+
+> Epave pirate
+> [image http://www.650km.com/data/iles/3/72586498.png]
+> Action basique
+> Récupérer des bouts de bateau (ajoute Y unité(s) de bois à l'inventaire)
+> Rechercher de vieux tissu pirate (ajoute Y unité(s) de tissu à l'inventaire)
+> Action potentielle
+> Chasser un animal marin (ajoute X unité(s) de poisson à l'inventaire)
+
+Vous noterez que l'épave pirate permet d'obtenir des ressources de bases (Y par action, avec Y>X, X étant la quantité de ressources récupérée par des actions autres que celles-ci)
+
+SOMMAIRE [http://forum.650km.com/index.php?topic=1716.0]
+
+--- #2 · msg18265 · Jeu 23 Mar 2006, 10:12 · Aandromak [Absence Inopinée] (Avatar de la féminité)
+INDEX DES ARTEFACTS
+
+[Citer]
+
+> Famille soins divers et variés
+
+> Courant
+
+> [image http://www.650km.com/data/objets/20/28557790.gif]
+> Barre de céréales (-30% de faim)
+> [image http://www.650km.com/data/objets/39/23782486.gif]
+> Bouteille de thé glacé (-30% de soif)
+> [image http://www.650km.com/data/objets/181/79421582.gif]
+> Baton de sourcier (-20% de soif)
+> [image http://www.650km.com/data/objets/40/42549805.gif]
+> Lingette parfumée (+30% d'hygiène)
+> [image http://www.650km.com/data/objets/248/69563713.gif]
+> Rasoir jetable (+20% d'hygiène)
+
+> Inhabituel
+
+> [image http://www.650km.com/data/objets/13/60995349.gif]
+> Sachet de thé (-30% de fatigue)
+> [image http://www.650km.com/data/objets/18/49305587.gif]
+> Tube d'aspirine (soigne fièvre et infections)
+> [image http://www.650km.com/data/objets/45/51711267.gif]
+> Sirop (soigne le rhume)
+> [image http://www.650km.com/data/objets/43/37750325.gif]
+> Sachet de riz (soigne la diarhée)
+> [image http://www.650km.com/data/objets/17/39446960.gif]
+> Pansement (+30% de santé)
+
+> Rare
+
+> [image http://www.650km.com/data/objets/68/43862420.gif]
+> Boîte de pansements (contient 5 pansements)
+> [image http://www.650km.com/data/objets/66/83403521.gif]
+> Boite à pharmacie (+30% de santé chaque nuit pendant 5 jours)
+> [image http://www.650km.com/data/objets/184/69163394.gif]
+> Boîte de thé (contient 20 sachets de thé)
+> [image http://www.650km.com/data/objets/59/57075694.gif]
+> Vaccin (soigne la grippe et la tuberculose)
+> [image http://www.650km.com/data/objets/69/36364245.gif]
+> Savon de Marseille (+30% sur chaque action d'hygiène pendant 3 jours)
+> [image http://www.650km.com/data/objets/58/53668309.gif]
+> Vieux baril de vin (+50% santé, -50% soif, -50% hygiène)
+
+[Citer]
+
+> Famille bonus ressources
+
+> Courant
+
+> [image http://www.650km.com/data/objets/54/91029192.gif]
+> Boite d'alumettes (+5 points maîtrise du feu pour un feu)
+
+> Inhabituel
+
+> [image http://www.650km.com/data/objets/19/72178205.gif]
+> Machette (+10% ramassage de bois pour 5 jours)
+> [image http://www.650km.com/data/objets/46/5791961.gif]
+> Balai brosse (+10% ramassage de feuilles pour 5 jours)
+> [image http://www.650km.com/data/objets/47/35748774.gif]
+> Marteau (+10% de rammassage de pierre pendant 5 jours)
+> [image http://www.650km.com/data/objets/49/11776811.gif]
+> Masse (+10% ramassage de silex pour 5 jours)
+> [image http://www.650km.com/data/objets/50/30652918.gif]
+> Casse-noisette (+10% de rammassage d'os pendant 5 jours)
+> [image http://www.650km.com/data/objets/51/77577809.gif]
+> Ciseau a tôle (+10% ramassage de tole pour 5 jours)
+
+> Difficile à trouver
+
+> [image http://www.650km.com/data/objets/245/54039303.gif]
+> Panier en osier (+10% de ramassage de fruits pour 2 jours)
+> [image http://www.650km.com/data/objets/249/28454033.gif]
+> Rateau de plage (+20% de ramassage de coquillages pour 3 jours)
+> [image http://www.650km.com/data/objets/244/89661279.gif]
+> Machette épaisse (+20% de ramassage de bois pour 3 jours)
+> [image http://www.650km.com/data/objets/62/68691846.gif]
+> Scie a bois (+30% de ramassage de bois pour 5 jours)
+> [image http://www.650km.com/data/objets/60/5886458.gif]
+> Balai a pelouse (+30% de ramassage de feuilles pour 5 jours)
+> [image http://www.650km.com/data/objets/61/81006986.gif]
+> Marteau-pointe (+30% de rammassage de pierre pendant 5 jours)
+> [image http://www.650km.com/data/objets/63/18464623.gif]
+> Maillet en fonte (+30% de rammassage de silex pendant 5 jours)
+> [image http://www.650km.com/data/objets/64/49587087.gif]
+> Scalpel (+30% de ramassage d'os pour 5 jours)
+> [image http://www.650km.com/data/objets/65/37561726.gif]
+> Poste a soudure (+30% de ramassage de tôle pour 5 jours)
+> [image http://www.650km.com/data/objets/56/71581695.gif]
+> Hache de bûcheron (nécessaire pour l'aptitude évoluée correspondante)
+> [image http://www.650km.com/data/objets/57/88035895.gif]
+> Pioche de mineur (nécessaire pour l'apritude évoluée correspondante)
+
+[Citer]
+
+> Famille utilitaires
+
+> [image http://www.650km.com/data/objets/52/33851713.gif]
+> Bidon d'essence (+10 points de maitrise du feu pour 3 jours)
+> [image http://www.650km.com/data/objets/53/70727631.gif]
+> Croquettes pour chien (+10% dans la compétence chasse pour 5 jours)
+> [image http://www.650km.com/data/objets/246/33487581.gif]
+> Petit appeau (+5% dans la compétence chasse pour 2 jours)
+> [image http://www.650km.com/data/objets/67/30284313.gif]
+> Boussole électronique (+50% dans la compétence chasse pour 3 jours)
+> [image http://www.650km.com/data/objets/41/28933418.gif]
+> Boite d'asticots (+10 points de pêche pour 3 jours)
+> [image http://www.650km.com/data/objets/55/76762994.gif]
+> Fusée de détresse (+20% en appel à l'aide pendant 3h)
+> [image http://www.650km.com/data/objets/70/56226368.gif]
+> Ramette de papier (+500 unités de feuille)
+> [image http://www.650km.com/data/objets/72/28792091.gif]
+> Statue grecque (+500 unités de pierre)
+> [image http://www.650km.com/data/objets/71/55633226.gif]
+> Armoire normande (+500 unités de bois)
+> [image http://www.650km.com/data/objets/250/35663893.gif]
+> Vieille couverture (+100 unités de tissu)
+
+SOMMAIRE [http://forum.650km.com/index.php?topic=1716.0]
+
+--- #3 · msg18266 · Jeu 23 Mar 2006, 10:15 · Aandromak [Absence Inopinée] (Avatar de la féminité)
+MALADIES CIRCULANT SUR MOKONA
+
+[Citer]
+
+> Rhume
+> -2% de santé par heure
+> +5% de soif par heure
+> durée 20h
+> Se soigne avec un sirop
+
+[Citer]
+
+> Diarrhée
+> -0.5% santé par heure
+> +5% soif par heure
+> durée 20h
+> Se soigne avec un sachet de riz
+
+[Citer]
+
+> Fièvre
+> -1% de santé par heure
+> -5% d'hygiène par heure
+> durée 15h
+> Se soigne avec un tube d'aspirine
+
+[Citer]
+
+> Infection
+> -4 % de santé par heure
+> durée 30h
+> Se soigne avec un tube d'aspirine
+
+[Citer]
+
+> Tuberculose
+> -5% de santé par heure
+> -10% de faim par heure
+> durée 48h
+> Se soigne avec un vaccin
+
+[Citer]
+
+> Grippe
+> -4% de santé par heure
+> durée 48h
+> Se soigne avec un vaccin
+
+Il manque des infos sur la grippe et sur les durées (nota si vous étes malade, vous l'êtes depuis l'update (00h00), faites le calcul) [http://www.650kilometres.com/forum/viewtopic.php?id=1717]
+
+SOMMAIRE [http://forum.650km.com/index.php?topic=1716.0]
+
+--- #4 · msg18267 · Jeu 23 Mar 2006, 10:17 · Aandromak [Absence Inopinée] (Avatar de la féminité)
+BESTIAIRE
+
+Vous trouverez la faune de Mokona classée par animaux ou par type de terrains : ici [http://forum.650km.com/index.php?topic=12863.0]
+
+SOMMAIRE [http://forum.650km.com/index.php?topic=1716.0]
+
+--- #5 · msg18271 · Jeu 23 Mar 2006, 10:28 · Aandromak [Absence Inopinée] (Avatar de la féminité)
+LIEUX ET HORAIRES POUR TROUVER DES AMIS
+
+[Citer]
+
+> RECAPITULATIF : [/u]
+> Horaires
+> - Tout les jours entre 17h00 et 22h00 : Rendez-vous sur un des lieu de crash et faites recherchez des survivants.
+
+> Lieux
+> -Dimanche, Lundi, : Crash du Nord
+> -Mardi, Mercredi : Crash du Sud
+> -Jeudi, Vendredi : Crash du Nord
+> -Samedi : Crash du Sud
+
+Cela dit, ces horaires ne sont là qu'à titre indicatif. Vous pouvez faire des recherches en-dehors de ces heures. De plus, n'essayez pas de donner rendez-vous à une personne en particulier car vu le nombre de joueurs présents sur les sites de crash, la probabilité de trouver une personne en particulier est extrêmement faible, mais... on ne sait jamais.
+Les horaires ci-dessus sont là pour augmenter vos chances de trouver des joueurs actifs.
+
+SOMMAIRE [http://forum.650km.com/index.php?topic=1716.0]
+
+--- #6 · msg19241 · Lun 27 Mar 2006, 13:10 · Aandromak [Absence Inopinée] (Avatar de la féminité)
+LIEU POUR FAIRE DU TROC.
+
+[Citer]
+
+> En ligne 6 et colonne 5 vertical (a droite de la source) : Mataliki capitale de Mokona
+
+Il a été convenu sur le forum Mokona, que dans le but de faciliter les trocs, les survivants de Mokona doivent s'intaller aux coordonnées 6*5.
+
+Ces coordonnées correpondent à l'emplacement de la capitale de Mokona : Mataliki.
+
+Le but de cette capitale est de concentrer les campements de tout les joueurs afin de faciliter les trocs.
+
+En effet si vous êtes installé en 3*1, rien ne vous oblige à vous déplacer, mais cela vous coutera moins de fatigue lors du déplacement si tout vos amis se groupent en un lieu déterminé.
+
+SOMMAIRE [http://forum.650km.com/index.php?topic=1716.0]
+
+--- #7 · msg90860 · Dim 13 Aoû 2006, 21:52 · Looping (Evil Moderator)
+LES RUINES DE MOKONA
+
+Vous savez tous accéder maintenant aux ruines de Mokona. Vous connaissez les règles. Voici l'explication du nom des ruines, choisi par l'Elu qui les a ouvertes: Kephrem.
+
+Le nom est La crypte du Krak.
+
+Commençons par une explication prise mot par mot : "Crypte" et "Krak" donc.
+Crypte : nom féminin, du latin crypta, du grec kruptos signifiant caché.
+Espace consturit sous le sol d'une église notamment, servant de chapelle et pouvant abriter des tombeaux ou des reliques de martyrs, de saints.
+
+Pour le côté caché de la chose, on peut dire que l'accès fut compliqué à trouver, pour le côté martyr il s'agit de tous les naufragés présents
+Et puis ces ruines cachent encore des choses, donc il me paraît approprié.
+
+Krak : nom masculin, de l'arabe karak.
+Ensemble fortifié construit aux 13-14èmes siècles par les croisés en Palestine et en Syrie.
+
+C'est le côté fortifié qui a retenu mon attention, ainsi que la 1ère lettre du mot, le K. En effet je voulais trouver un mot commençant par cette lettre pour 2 raisons : c'est la 1ère lettre de mon nom et elle fait partie du nom de l'île.
+
+J'ai ensuite songé à assembler ces 2 mots (j'ai fait plusieurs combinaisons auparavant avec d'autres mots, la faille, le passage... ainsi que d'autres débutant par K), car la sonorité de l'ensemble me plaisait : La crypte du Krak...
+On peut donc imaginer que notre île a été auparavant habitée par des guerriers (les croisés), d'ailleurs la présence de ces fameuses ruines nous force à admettre une présence humaine avant nous. Et qui dit présence humaine dit forcément tombeaux, sépultures cachées, et je l'espère trésors à découvrir.
+En attendant avec impatience de voir si le contenu qui nous attend tendra à confirmer le nom que j'ai choisi.
+
+Bonnes découvertes à venir à l'ensemble des naufragés de Mokona !
+
+SOMMAIRE [http://forum.650km.com/index.php?topic=1716.0]
+
+--- #8 · msg132513 · Lun 06 Nov 2006, 16:26 · Muchu (Ancien Modo Noob)
+LES PLANTES
+
+L'Agripaume:
+
+[image http://www.650km.com/data/objets/157/17900480.gif]
+Pousse près des ruines ou des chemins jusqu'à 1000 m.
+Propriété : antispasmodique, cicatrisant, expectorante, tonique
+
+La Bourrache:
+
+[image http://www.650km.com/data/objets/158/31031245.gif]
+Pousse surtout dans des terrains incultes, décombres jusqu'à 1800 m.
+Proriétés : dépurative, diurétique, laxative et sudorifique.
+
+Le Cynorrhodon:
+
+[image http://www.650km.com/data/objets/159/31605769.gif]
+Pousse en prairie, et bois jusqu'à 1600 m.
+Propriété : antiseptiques, astringentes.
+
+L'Eucalyptus:
+
+[image http://www.650km.com/data/objets/160/18612261.gif]
+Pousse dans des milieux méridionnaux jusqu'a 1000 m
+Propriété : antiséptique, astringent, fébrifuge, stimulant, bactéricide
+
+L'Euphraise:
+
+[image http://www.650km.com/data/objets/161/3849087.gif]
+Pousse dans les prairies, bruyères, clairière jusqu'à 3000 m
+Propriété : analgesique, astringente, anti-inflammatoire
+
+Le Houx
+
+[image http://www.650km.com/data/objets/119/4132729.gif]
+Pousse en sous-bois, forêt et clairrière jusqu'à 2 000 mètres.
+Propriété : antispasmodique, tonique, fébrifuge.
+
+La Joubarbe:
+
+[image http://www.650km.com/data/objets/162/22144326.gif]
+Pousse dans des ruines, rochers, jusqu'à 2800 m
+Propriété : antispasmodique, astringente, émolliente, vulnéraire
+
+Le Lierre Terrestre
+
+[image http://www.650km.com/data/objets/163/46198469.gif]
+Pousse dans les bois, lisière jusqu'à 1600 m.
+Propriété : expectorante, antiseptique, diurétique.
+
+Le Millepertuis:
+
+[image http://www.650km.com/data/objets/164/76742366.gif]
+Pousse dans les ruines et lisières jusqu'à 1600 m.
+Propriété : cicatrisante, anti-inflammatoire, sédatif.
+
+La Myrte:
+
+[image http://www.650km.com/data/objets/165/91163591.gif]
+Vie en général dans les maquis, jungles ou garriques jusqu'à 800 m
+Propriétés : antiseptique, astringent
+
+La Quintefeuille:
+
+[image http://www.650km.com/data/objets/166/8029424.gif]
+Pousse dans les lisières et collines jusqu'à 1700 m.
+Propriété : Dépurative, astringentes et digestive.
+
+Le Serpolet:
+
+[image http://www.650km.com/data/objets/167/63538446.gif]
+Vis en général dans les lieux arides jusqu'à 2500 m.
+Proriétés : antiseptique, antispasmodique, carminatif, hémostatique etc...
+
+Le Sonchus Oleraceus
+
+[image http://www.650km.com/data/objets/116/81046434.gif]
+Plante commune autrement appelée herbe à lapin
+
+SOMMAIRE [http://forum.650km.com/index.php?topic=1716.0]
+
+--- #9 · msg132523 · Lun 06 Nov 2006, 16:39 · Muchu (Ancien Modo Noob)
+Chers Mokonakas et Mokonahinés.
+
+Certaines modifications ont été apportées aux caractéristiques des animaux rencontrés sur Mokona. Aidez nous donc à mettre à jour le bestiaire, histoire qu'il soit conforme à la réalité
+
+Merci de ne poster ici que ce que vous pensez devoir ajouter dans les aides. Ce n'est pas un topic pour demander de l'aide. Pour ça, il y a d'autres endroits prévus exprès.
+
+--- #10 · msg146611 · Ven 01 Déc 2006, 22:32 · Muchu (Ancien Modo Noob)
+Pour l'instant seul les plantes et le bestiaire (sauf la dernière bebete qui est apparue dans les ruines - celle qui est toute jolie) peuvent etre mis à jour. Tout le reste est et reste interdit jusqu'à nouvel ordre...
+
+SOMMAIRE [http://www.650kilometres.com/forum/viewtopic.php?pid=18263#p18263]

@@ -1,0 +1,889 @@
+# [Rééquilibrage] La fabrication des lances empoisonnées
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=35526.0
+messages: 141 (captures lues : 4)
+
+--- #0 · msg482025 · Mar 27 Mai 2008, 10:15 · PhilouZ (Graphiste de 650km)
+Bonjour à tous,
+
+Suite à une quête récente où l'on devait fabriquer des lances empoisonnées qui à elles seules pouvaient blesser des animaux furieux et très résistants, certains joueurs se sont constitués un stock de cette même lance et rendent du coup l'équilibrage du jeu précaire.
+
+C'est pour cette raison que nous avons modifié la fabrication de cet objet en le limitant à 1 seul et unique exemplaire.
+
+Pour tout ceux qui auraient fabriqués plus d'une lance à la fois et ont encore un stock en ce moment, nous allons procéder dans la journée au lancement d'une application correctrice. Cette routine vérifiera les comptes un par un et descendra votre stock personnel de lance à 1 seul et unique exemplaire.
+
+Si vous aviez plus d'un exemplaire, la quantité de ressources pour les fabriquer toutes vous sera rendus dans votre inventaire.
+
+De plus, la fabrication du dit élément sera limité à 1 seul exemplaire possédé pour éviter que cela se reproduise.
+
+Désolé pour la gène occasionnée mais ce rééquilibrage était nécessaire et indispensable pour la suite du jeu.
+
+Merci de votre compréhension et surtout bon jeu
+
+--- #1 · msg482027 · Mar 27 Mai 2008, 10:18 · francky34 (Mokonaka)
+Je me disais aussi...avec un appat et une lance...on était sure de faire mouche a tous les coups
+
+Bon bein tant pis...de tout façon..je savais que ça pouvais pas durer ...
+
+--- #2 · msg482031 · Mar 27 Mai 2008, 10:23 · zazaboum (Inahoderi)
+Dommage pour le temps qu'on y avait passé !
+
+Mais c'est le jeu et vous savez mieux que nous ce qui est équilibré ou pas.
+
+--- #3 · msg482032 · Mar 27 Mai 2008, 10:24 · Toupine (Phi-Karaho)
+"Nous vous remercions pour la gène occasionnée"
+Y'a pas comme un soucis dans cette phrase ?
+
+Merci pour le rééquilibrage, ça fait du bien de ne plus voir certains amis joueurs faire des merveilles alors qu'on peine pour arriver au même résultat.
+
+--- #4 · msg482037 · Mar 27 Mai 2008, 10:28 · mouick 72 (Inahoderi)
+Bonjour, les champignons qui servaient à la fabrications vont nous être rendu, mais à quoi serviront-ils?
+Auront-ils une valeur ou seront-ils remplacés par des fruits et légumes?Merci, bonne journée à tous.
+
+--- #5 · msg482039 · Mar 27 Mai 2008, 10:31 · valinor (Mu-Karaho)
+Je doute énormément que les ingrédients soient remboursés.
+
+edit : oups
+
+--- #6 · msg482040 · Mar 27 Mai 2008, 10:31 · Angie (Shibari d'Enfer)
+"Si vous aviez plus d'un exemplaire, la quantité de ressources pour les fabriquer toutes vous sera rendus dans votre inventaire."
+
+--- #7 · msg482042 · Mar 27 Mai 2008, 10:33 · SanPe (Shaolanom)
+Je piges pas, ça veut dire que si on casse le bouzin, on peut plus faire la quete c'est ça ?
+
+Parce que, personnellement, j'ai du fabriquer une 15aine de lance, mais j'ai toujours pas réussi à tuer la bestiole en question. Pourtant je suis niveau 67
+
+--- #8 · msg482044 · Mar 27 Mai 2008, 10:34 · Lunenoire (Shaolanana)
+si si mais tu devras refabriquer une lance à chaque fois que tu casseras celle que tu as équipé....
+
+--- #9 · msg482045 · Mar 27 Mai 2008, 10:35 · harry (Inahoori)
+je voulais juste savoir si on loupe le S pourras t'on en refaire une?
+
+--- #10 · msg482046 · Mar 27 Mai 2008, 10:36 · Lunenoire (Shaolanana)
+oui mais une seule à la fois....
+
+--- #11 · msg482048 · Mar 27 Mai 2008, 10:38 · zazaboum (Inahoderi)
+[Citation de: mouick 72 le Mar 27 Mai 2008, 10:28]
+
+> Bonjour, les champignons qui servaient à la fabrications vont nous être rendu, mais à quoi serviront-ils?
+> Auront-ils une valeur ou seront-ils remplacés par des fruits et légumes?Merci, bonne journée à tous.
+
+On les mettra au troc et ça aidera certains qui en ont besoin pour fabriquer la lance.
+
+--- #12 · msg482049 · Mar 27 Mai 2008, 10:39 · mouick 72 (Inahoderi)
+Je me permets de réintervenir car il y a tout de même quelque chose d'étrange dans cette décision car le déséquilibrage des comptes se fait déjà avec la possibilité ou pas d'acheter des graines , en ce qui me concerne mon stock de lances ou de vêtements spéciaux a été constitués avec l'achat de graines, je n'en aurais pas autant sinon. je suis au niveau 99 en 143 jours avec le même principe!
+
+--- #13 · msg482050 · Mar 27 Mai 2008, 10:40 · zazaboum (Inahoderi)
+T'inquiètes pas les dévs vont réfléchir à ça aussi, si ce n'est déjà fait. Perso je n'ai utilisé que les sachets du grattage pour les ramasser.
+
+--- #14 · msg482051 · Mar 27 Mai 2008, 10:41 · dx (Mokonaka)
+Bon bein un peu décu, je m'attendais à ce qu'on ne puisse plus ramasser de champis, ca aurait limité la construction dans le temps...
+Dommage j'en avais ... 170 mais bon d'un côté jsuis content jvais récupérer du bois ! ca tombe bien cest mon objectif mdr.
+
+Est ce que quelqu'un peut confirmer qu'on pourra en créer une par une seulement ?
+merci.
+
+--- #15 · msg482053 · Mar 27 Mai 2008, 10:43 · valinor (Mu-Karaho)
+[Citation de: dx le Mar 27 Mai 2008, 10:41]
+
+> Est ce que quelqu'un peut confirmer qu'on pourra en créer une par une seulement ?
+> merci.
+
+Il suffit de relire la news pour confirmer.
+
+--- #16 · msg482056 · Mar 27 Mai 2008, 10:45 · titSarthoise (Shaolanana)
+[Citation de: mouick 72 le Mar 27 Mai 2008, 10:39]
+
+> Je me permets de réintervenir car il y a tout de même quelque chose d'étrange dans cette décision car le déséquilibrage des comptes se fait déjà avec la possibilité ou pas d'acheter des graines
+
+C'est pas une histoire d'équilibrage sur un rapport égalité ou pas avec les autres, à mon avis. C'est plutôt une question d'équilibrage par rapport aux évents ou autres qui nous attendent... Il est normal, pour pouvoir tuer des bêtes balèses, de passer par l'augmentation de niveaux et l'acquisition progressive de l'aptitude "secret du chasseur". Mais tout ce bel équilibre est cassé par la possibilité d'avoir une arme surpuissante, qui au départ n'était prévue que pour une quête donnée.
+
+--- #17 · msg482057 · Mar 27 Mai 2008, 10:45 · dx (Mokonaka)
+[Citer]
+
+> Citation de la news :
+> De plus, la fabrication du dit élément sera limité à 1 seul exemplaire possédé pour éviter que cela se reproduise.
+
+Oki
+
+--- #18 · msg482064 · Mar 27 Mai 2008, 10:50 · PhilouZ (Graphiste de 650km)
+Je ne vois pas dans la news où sont les zones d'ombres.
+
+Tout est indiqué pas à pas pour ceux qui prennent le temps de lire et de chercher à comprendre.
+
+--- #19 · msg482067 · Mar 27 Mai 2008, 10:51 · mouick 72 (Inahoderi)
+Oui, mais si on ne tue pas le sanglier, cette arme pourra toujours servir pour tuer autre chose, on ne se sert que d'une à la fois! pas besoin de stock.
+
+--- #20 · msg482072 · Mar 27 Mai 2008, 10:53 · Bigbentem (Mister Inaho)
+Bha je ne sais pas ce que ça cache, mais moi qui m'étais dis chouette pour les ruines je suis paré, mais là on va me rendre mes ustensiles et plus possible d'en faire de nouvelle, faut vraiment que je garde précieusement celle que vous aller me laisser
+
+--- #21 · msg482073 · Mar 27 Mai 2008, 10:54 · titSarthoise (Shaolanana)
+[Citation de: mouick 72 le Mar 27 Mai 2008, 10:51]
+
+> Oui, mais si on ne tue pas le sanglier, cette arme pourra toujours servir pour tuer autre chose, on ne se sert que d'une à la fois! pas besoin de stock.
+
+Ah ben c'est sûr que pour les joueurs pleins de mauvaise volonté, les devs peuvent pas empêcher la triche ^^
+
+--- #22 · msg482076 · Mar 27 Mai 2008, 10:55 · zazaboum (Inahoderi)
+Est-ce que ça pourra se faire en "correction de compte" ou ça sera automatique ? *j'en connais un qui va dire que je n'ai pas tout lu*
+
+edit : comme BbT je les gardais amoureusement pour les ruines à défaut d'être capable d'amasser des sachets de thé.
+
+--- #23 · msg482077 · Mar 27 Mai 2008, 10:55 · gaara1
+Salut,
+
+ouai, ouai, enfin je suis pas trop d"accord avec vous car le desequilibre est deja bien present, moi j'ai fini la quete avec une seule lance, donc impossibilité de la refaire (j'en 4 en stock que je gardais precieusement pour d'autre defis !!), et je sais que certain on mis enormement de temps a faire la quete voir ne l'on toujours pas fini, donc ils se gavent avec les lances !!!!
+Même s'ils ne peuvent en faire que une par une ils suffit de pas finir la quete et hop des lances a gogo.
+vous avez cas reduire le nombre possible de lance, mais pas a une seule !!!
+
+voila mon avis.
+
+ps: c'est pour quand la prochaine session des Ruines ?? svp
+
+--- #24 · msg482080 · Mar 27 Mai 2008, 10:58 · valinor (Mu-Karaho)
+Tu n'as pas compris... Dans l'inventaire, on ne pourra avoir qu'UNE SEULE lance en tout et pour tout.
+
+--- #25 · msg482085 · Mar 27 Mai 2008, 11:00 · milouse
+[Citation de: gaara1 le Mar 27 Mai 2008, 10:55]
+
+> vous avez cas reduire le nombre possible de lance, mais pas a une seule !!!
+
+ouai une seule c'est un peu dur quand meme...
+
+--- #26 · msg482089 · Mar 27 Mai 2008, 11:02 · caCtus (Miss Shaolan)
+[Citation de: zazaboum le Mar 27 Mai 2008, 10:55]
+
+> Est-ce que ça pourra se faire en "correction de compte" ou ça sera automatique ? *j'en connais un qui va dire que je n'ai pas tout lu*
+
+Tu n'as pas tout lu.
+Ca se fera dans la journée. (Si on nous demandais de passer par le correcteur, y'en aurait pas mal qui préfèreraient oublier ce détail. )
+
+@Gaara : Ca ne changerait rien au fait qu'on puisse en profiter en contournant le problème. Mais ceux qui ont fini la quête seront "rééquilibrés" une fois pour toute.
+Pour éviter ces contournements, il faudrait ptèt désactiver l'action Chasse normale lorsque l'on est équipé de la lance. Enfin s'il le faut les admins prendront les décisions qui sont à prendre, comme maintenant.
+
+--- #27 · msg482090 · Mar 27 Mai 2008, 11:04 · mouick 72 (Inahoderi)
+Je n'appelle pas ça tricher de ne pas vouloir faire une quête qui demande beaucoup d'énergie à un petit niveau , je précise que j'ai tué le sanglier et suis au niveau 99, je ne parle donc pas pour moi. Au contraire je pense que ça aurait aidé ceux qui commencent le jeu et ça leur aurait donné une chance de participer (imaginons que les ruines ouvrent!)
+
+--- #28 · msg482091 · Mar 27 Mai 2008, 11:05 · tefeiri86 (Inahoori)
+j'ai bien fait de ne pas faire de stocks
+
+--- #29 · msg482093 · Mar 27 Mai 2008, 11:05 · caCtus (Miss Shaolan)
+C'est profiter d'un élément qui ne devrait pas nous être accessible en dehors de cette quête.
+
+Ca pourrait aider les petits niveaux pour les ruines (par exemple) : c'est là un parfait exemple du déséquilibrage.
+
+--- #30 · msg482095 · Mar 27 Mai 2008, 11:06 · PhilouZ (Graphiste de 650km)
+Cette arme est une arme de quête, il est donc normal de ne pouvoir la fabriquer que pendant celle ci.
+C'est la raison pour laquelle le parchemin de fabrication est détruit à la fin.
+
+En revanche, les amanites et autres ressources auront leur utilité dans les temps à venir, soyez en certain. Vous ne perdez rien au change, si vous n'avez pas tué le sanglier, vous pourrez toujours fabriquer votre lance, si vous l'avez tué, il vous resteras une lance en inventaire comme souvenir.
+
+Pour ceux qui ont terminé la quête et n'ont plus de lance en inventaire, il y aura toujours un moyen d'en trouver plus tard pendant le jeu.
+Ne vous inquiétez pas pour vos collections, on a des idées à foison pour remédier à vos manques...
+
+--- #31 · msg482096 · Mar 27 Mai 2008, 11:06 · Triton (The famous Shaol' Naturaliste)
+autre petite question: j'ai une lance que j'avais aiguisée (elle est dans les objets "usés") et une lance normale comme si elle venait d'être fabriquée... j'espère que c'est cette seconde lance qui sera enlevée
+
+--- #32 · msg482098 · Mar 27 Mai 2008, 11:07 · titSarthoise (Shaolanana)
+[Citation de: mouick 72 le Mar 27 Mai 2008, 11:04]
+
+> Je n'appelle pas ça tricher de ne pas vouloir faire une quête qui demande beaucoup d'énergie à un petit niveau , je précise que j'ai tué le sanglier et suis au niveau 99, je ne parle donc pas pour moi. Au contraire je pense que ça aurait aidé ceux qui commence le jeu .(imaginons que les ruines ouvrent!)
+
+Moi non plus, je ne dis pas que ceux qui ne font pas la quête trichent. Je dis juste que manifestement, les devs n'ont pas prévu que la lance puisse nous servir à autre chose qu'à cette quête. À partir de là, j'appelle "tricher" le fait de profiter de cette lance pour autre chose, c'est tout.
+
+Mais oh ça va, "tricher" c'est pas une accusation de meurtre hein, moi aussi je l'ai déjà fait Faut pas prendre la mouche comme ça ^^
+
+--- #33 · msg482103 · Mar 27 Mai 2008, 11:09 · Mac Gyver 9 (Shaolanom)
+Et quand on a fini la quete et que l'on casse sa lance, on pourra de nouveau en faire une ou c'est uniquement pour ceux qui n'ont pas fini la quete. Si, on peut encore en faire, je vois pas l'interet, ou lieu d'aller au stock, on en fabrique une nouvelle
+
+Car ceux qui la casse n'en n'auront plus et ceux qui s'avent réparer les armes garderont leur seules lance à vie. On aura alors un déséquilibrage entre ceux qui savent réparer et ceux qui ne savent pas (ils n'oseront pas l'utiliser).
+
+Les betes féroces des quetes doivent alors pouvoir etre batue sans cette lance (pour que ceux qui ne savent pas réparer et c'est dure à trouver et pas fabricable cet objet de réparation).
+Hier, j'ai eu quand même 2 coma avec une lance et assez bien habillé (je n'ai eu le temps de frapper qu'un seul coup de lance, on m'a mis dans le coma d'un coup). Et parfois il mourait d'un coup sans me frapper.
+
+Le parchemin n'est détruit que si on chasse apres l'avoir tué
+Il n'y a que un ou deux coup et un des deux meure déja, c'est pas un combat long mais violent
+
+Je vais regretter d'avoir fini ma quete...le petit niveau fabrique une lance pas trop dur et leur chasse est terrible et le haut niveau on su faire la quete et il n'auront plus de lance
+Comme le dis cactus, autant réserver la lance à sa quete d'origine et c'est tout, ainsi ce sera réelement bien équilibré, on la garde juste comme souvenir de chasse
+
+--- #34 · msg482104 · Mar 27 Mai 2008, 11:08 · Maddi (Phi-Karaho)
+Petite question
+Lors d'un event des devs il y a eut une bestioles très méchante qui sans lance nous envoyait dans le comas direct (je le sais j'ai essayer 2fois... ou comment gaché un pet de lapin -_-' )
+Le fait d'enlever les lances me semble parfaitement justifier
+Mais est ce qu'il y aura encore des bebetes de ce style ? Car sans armes vraiment puissante... (j'avoue que sur le dernier event j'avais penser qu'aux armes "traditionnelle", aucune rouge )
+
+--- #35 · msg482108 · Mar 27 Mai 2008, 11:13 · mouick 72 (Inahoderi)
+Mais oh ça va, "tricher" c'est pas une accusation de meurtre hein, moi aussi je l'ai déjà fait Faut pas prendre la mouche comme ça ^^
+
+A mon âge, je ne prends pas la mouche comme ça, rien dans ce que j'ai dit ne le laisse penser d'ailleurs, je participe tout simplement à un débat qui pour une fois me plaît bien.
+
+--- #36 · msg482110 · Mar 27 Mai 2008, 11:15 · PhilouZ (Graphiste de 650km)
+Après à vous de voir si vous préférez utiliser votre lance ou la garder en collection à la fin de l'évent, chacun sa décision.
+
+Sachez de toute façon que le script viens d'être lancé et que tout les comptes sont donc traités.
+
+La solidité de votre lance est au maximum de sa solidité de base, il n'y avais pas de tri si vous aviez utilisé un artefact de réparation dessus.
+
+Bon jeu.
+
+--- #37 · msg482111 · Mar 27 Mai 2008, 11:15 · laguite (Mu-Karaho)
+Bonjour à tous,
+
+Si je comprend bien finalement je comprend pas (je m'explique)
+
+Si je comprends bien, nous ne pouvons plus avoir qu'une seul lance, pour ce faire et pour corrigé le tire nos ressources qui ont servit a fabriquer le surplus seront rendu;
+Je prend donc mon exemple, j'ai 8 lances, donc il va m'en rester qu'une seul et j'aurais en plus les ressource pour faire 7 autres lances.
+
+Nous ne pouvons fabriquer qu'une seul lance à la fois et donc en posséder qu'une.
+
+Donc je vois pas du tout le limitation. Qu'est ce que ça me change ? rien.
+De toute façon, on peut pas équiper plusieurs lance en même temps. Donc qu'elle soit sous forme de ressource ou construite quel est la différence
+
+Une fois ma lance casser, j'en construit une autre (grace au ressource rendu).
+Donc je suis pas en manque de lance, je peux toujours utilisé 8 lances de suite si le coeur m'en dit.
+
+Donc je comprend pas trop en quoi c'est un rééquillibrage.
+
+Ou bien, dans quelque temps on pourra plus en fabriquer et donc a ce moment la, on sera limité à une lance.
+Donc si je comprend bien, c'est une annonce pour nous dire que dans peu de temps on pourra plus en fabriquer ?
+
+--- #38 · msg482112 · Mar 27 Mai 2008, 11:16 · valinor (Mu-Karaho)
+Ce qui change, c'est lorsque tu auras fini la quête, tu n'auras plus qu'une lance en stock et aucune possiblité d'en reconstruire.
+
+--- #39 · msg482113 · Mar 27 Mai 2008, 11:17 · PhilouZ (Graphiste de 650km)
+Ce que tu ne comprend pas laguite, c'est simplement qu'une fois que tu auras terminé la quête en tuant le sanglier, le parchemin de fabrication de la lance sera détruit et tu ne pourras plus la fabriquer tout simplement.
+
+--- #40 · msg482119 · Mar 27 Mai 2008, 11:23 · mouick 72 (Inahoderi)
+Donc pour les petits malins je redis ne tuez pas le sanglier!
+
+--- #41 · msg482120 · Mar 27 Mai 2008, 11:24 · Angie (Shibari d'Enfer)
+je trouve ça moyen justement d'appuyer ce point là
+
+--- #42 · msg482121 · Mar 27 Mai 2008, 11:24 · zazaboum (Inahoderi)
+[Citation de: mouick 72 le Mar 27 Mai 2008, 11:23]
+
+> Donc pour les petits malins je redis ne tuez pas le sanglier!
+
+Oui mais si tu veux te faire des PA et avoir des objets tu chasses de temps en temps les bêtes furieuses et le sanglier c'est aléatoire pour le tuer.
+
+[Citation de: Angie le Mar 27 Mai 2008, 11:24]
+
+> je trouve ça moyen justement d'appuyer ce point là
+
+Bien d'accord !
+
+--- #43 · msg482122 · Mar 27 Mai 2008, 11:26 · laguite (Mu-Karaho)
+Tres bien merci de votre réponse,
+
+En faite je ne savais pas que la quête se terminait si on tuait le sanglier
+
+Donc je comprends mieux, l'intérêt.
+
+--- #44 · msg482124 · Mar 27 Mai 2008, 11:28 · petibonohm (Inahoori)
+Alors la, je dis bravo
+
+j'ai dépensé 15 pierres pour augmenter la resistance, et comme par hasard c'est pas celle la qui reste !!
+
+franchement, je ne suis pas d'accord !
+
+j'aimerai bien pouvoir en parler avec un modérateur !
+
+merci
+
+++BeN pas content du tout
+
+--- #45 · msg482130 · Mar 27 Mai 2008, 11:31 · Bigbentem (Mister Inaho)
+Bon je garde mon collector moi
+
+--- #46 · msg482133 · Mar 27 Mai 2008, 11:33 · zazaboum (Inahoderi)
+Du coup on va récupérer plein de ficelle !
+
+--- #47 · msg482138 · Mar 27 Mai 2008, 11:35 · tigroo (Mokonaka)
+Niarf, je me faisais un plaisir d'aller aux ruines avec elles
+
+--- #48 · msg482142 · Mar 27 Mai 2008, 11:38 · PhilouZ (Graphiste de 650km)
+comme souvent, pour quelques malins ou gens qui abusent, une majorité en paye le prix.
+
+Nous sommes désolé mais comprenez que c'était pour le bien du jeu.
+
+--- #49 · msg482148 · Mar 27 Mai 2008, 11:40 · Bigbentem (Mister Inaho)
+[Citation de: PhilouZ le Mar 27 Mai 2008, 11:38]
+
+> comme souvent, pour quelques malins ou gens qui abusent, une majorité en paye le prix.
+
+> Nous sommes désolé mais comprenez que c'était pour le bien du jeu.
+
+On se doute que vous n'avez pas fais ça de gaité de cœur!!!
+
+--- #50 · msg482158 · Mar 27 Mai 2008, 11:46 · titSarthoise (Shaolanana)
+[Citation de: mouick 72 le Mar 27 Mai 2008, 11:23]
+
+> Donc pour les petits malins je redis ne tuez pas le sanglier!
+
+Oui, enfin sauf quand on aura besoin du cadeau laissé par ce fameux sanglier
+
+--- #51 · msg482159 · Mar 27 Mai 2008, 11:46 · mouick 72 (Inahoderi)
+[Citation de: Angie le Mar 27 Mai 2008, 11:24]
+
+> je trouve ça moyen justement d'appuyer ce point là
+
+Je voulais simplement insister sur le fait que sans graines pas d'énergie, sans énergie pas de stock car l'on préfère passer les niveaux, et aussi que je ne comprenais pas l'intérêt de la modification si l'on peut la contourner et que seuls ceux qui ont terminé la quête sont pénalisés.
+
+--- #52 · msg482163 · Mar 27 Mai 2008, 11:48 · titSarthoise (Shaolanana)
+[Citation de: mouick 72 le Mar 27 Mai 2008, 11:46]
+
+> seuls ceux qui ont terminé la quête sont pénalisés.
+
+Au risque de me répéter, quand on saura à quoi peut bien servir le cadeau du sanglier, à mon avis on ne se considèrera pas du tout comme pénalisés !
+
+--- #53 · msg482164 · Mar 27 Mai 2008, 11:48 · PhilouZ (Graphiste de 650km)
+Ben c'est le cas de le dire, de toute façon, quoi que l'on fasse, même en passant 3 fois plus de temps à préparer une quête, il y aura toujours un petit quelque chose qu'on aura pas prévu.
+
+Les joueurs sont les meilleurs pour optimiser les actions et trouver des combinaisons d'astuces pour détourner l'utilisation première. C'est bien connu.
+
+Et là, la fabrication en masse d'une arme de quête pour devenir invincible en est une.
+
+On reconnais que le joueur a donc passé du temps à jouer et à faire ces armes, mais comprenez que ce n'était pas le but de la quête de vous rendre invincible au combat.
+
+Imaginez vous que vous êtes tout de même des survivants. Avec parfois des sentiments de supériorité dans certaines quêtes, comme celle là, abattre un sanglier avec une lance empoisonné donne un sentiment de sur puissance, mais ce sentiment doit rester temporaire pour ne pas gâcher le plaisir de jouer de la suite du scénario.
+
+--- #54 · msg482176 · Mar 27 Mai 2008, 11:53 · mouick 72 (Inahoderi)
+[Citation de: titSarthoise le Mar 27 Mai 2008, 11:48]
+
+> Au risque de me répéter, quand on saura à quoi peut bien servir le cadeau du sanglier, à mon avis on ne se considèrera pas du tout comme pénalisés !
+
+Je l'ai tué, je connais les cadeaux, c'est vrai que c'est chouette quand même! Adieu la surpuissance!
+
+--- #55 · msg482177 · Mar 27 Mai 2008, 11:53 · petibonohm (Inahoori)
+Je comprend pourquoi vous l'avez fait,
+
+mais les coûts pour faire ces stocks de lance (en sachet de thé, temps,...) ne sont pas remboursé... et ça reste difficile à quantifier pour les Devs...
+
+J'ai justement attendus et pas tué le S pour bénéficier encore de cet arme... (objectif : 3 Lions ou autre...)
+
+j'attends de voir l'évolution de cette discussion
+
+++BeN
+
+--- #56 · msg482200 · Mar 27 Mai 2008, 12:03 · Triton (The famous Shaol' Naturaliste)
+le temps et les sachets de thé sont remboursés puisque les ressources reviennent dans l'inventaire si j'ai bien compris (et ressource=énergie=temps)...
+c'est juste les pierres d'affutages qui m'embêtent mais bon...ça aurait rendu le calcul plus compliqué...je comprend.
+
+--- #57 · msg482207 · Mar 27 Mai 2008, 12:06 · PhilouZ (Graphiste de 650km)
+Et toutes les ressources sont toujours utiles à un moment ou à un autre, même les champignons... apparemment Angel a encore des idées en tête...
+
+--- #58 · msg482215 · Mar 27 Mai 2008, 12:09 · prune999 (Mokonahiné)
+moi je suis un peu déçue, même si je comprends le but de ce rééquilibrage, mais bon, j'aurais préféré que ce soit annoncé bien avant la fin de la quête.
+
+j'espère que la suite du jeu compensera. je précise que je n'avais pas des dizaines de lances, mais comme je connaissais leur fragilité, j'en avais 8 en stock et j'ai tué le sanglier avec la première lance....
+
+--- #59 · msg482227 · Mar 27 Mai 2008, 12:24 · PhilouZ (Graphiste de 650km)
+C'était sans compter sur les moyens mis à disposition par YaPaDeSouci pour contrer les petits malins...
+
+Donc plus de soucis avec cette quête pour tout ceux qui auraient déjà tué le sanglier.
+
+Bon jeu tout de même.
+
+Son dicton, quand une quête est mal codée, je rectifie le tir.
+
+--- #60 · msg482230 · Mar 27 Mai 2008, 12:26 · alcor (Shaolanom)
+Ayant fini la quête depuis longtemps, ayant perdu plus d'une douzaine de lance (je comprends le rééquilibrage) j'aimerai savoir combien on récupère de ressources ou bidouilles par lance détruite?
+Apparemment certains ont profité du micro évent épée de l'élu hier pendant 10 minutes pour s'en gaver d'où le problème. Il est évident que s'il y a trop d'élus cela risque de perturber le jeu, à mon avis.
+
+--- #61 · msg482233 · Mar 27 Mai 2008, 12:29 · PhilouZ (Graphiste de 650km)
+En fait on redonne le nombre exacte de ressources pour la fabrication des lances.
+
+--- #62 · msg482239 · Mar 27 Mai 2008, 12:33 · prune999 (Mokonahiné)
+Mais on ne peut plus les faire puisque le sanglier a détruit les parchemins....
+
+--- #63 · msg482240 · Mar 27 Mai 2008, 12:34 · Triton (The famous Shaol' Naturaliste)
+et entre Epée de l'élu et lance il y a pas photo .... la puissance est 20 fois inférieure
+
+--- #64 · msg482242 · Mar 27 Mai 2008, 12:35 · prune999 (Mokonahiné)
+[Citation de: Triton le Mar 27 Mai 2008, 12:34]
+
+> et entre Epée de l'élu et lance il y a pas photo .... la puissance est 20 fois inférieure
+
+et la solidité est la même???
+
+--- #65 · msg482245 · Mar 27 Mai 2008, 12:40 · Triton (The famous Shaol' Naturaliste)
+vais pas donner les détails non plus
+
+--- #66 · msg482255 · Mar 27 Mai 2008, 12:54 · animator (Mokonaka)
+Il est vraiment dommage que la lance ayant été améliorée avec des pierres d'affutage ne soit pas celle gardée dans l'inventaire. A minima il aurait été juste de redonner les pierres d'affutage ayant servi a l'amélioration de la lance dans nos inventaire.
+
+--- #67 · msg482256 · Mar 27 Mai 2008, 12:56 · zazaboum (Inahoderi)
+Comment veux-tu que les dévs le sachent ? Tout le monde peut arguer du fait d'en avoir utilisé !
+
+--- #68 · msg482259 · Mar 27 Mai 2008, 13:00 · Triton (The famous Shaol' Naturaliste)
+ben si Zaza ce serait calculable à partir de leur solidité actuelle (pas bien sur de ce qui a été ajouté puis soustrait... c'est compréhensible là?) Par exemple j'avais une solidité double à celle de départ sur une de mes lances (au cas où)....
+m'enfin bon comme je disais je pense que ça aurait pas mal de lignes de code en plus et donc de travail...et donc de temps... temps que je suis sur ils ont a consacrer à des choses plus importantes
+
+--- #69 · msg482276 · Mar 27 Mai 2008, 13:24 · Erebos (Inahoori)
+Salut tout le monde,
+
+Philouz, j'ai très bien compris la news et son contenu y compris son utilité pour la suite du jeu.
+Cependant, tu ne réponds pas à toutes les questions et je trouve ca dommage de faire "mine que rien" ou "j'ai pas lu".
+Je m'explique:
+Dans mon cas, j'avais que 3 lances d'avance donc j'en perds 2 et je vais pas m'affoler pour ca mais j'aimerais une réponse à deux questions essentielles suite à cette news.
+
+Première question: Qu'allez-vous faire avec les joueurs qui volontairement ne finiront pas la quête pour rester redoutable en chasse ou évents ?
+Car sans action de votre part, il y en aura. Combien de joueurs seront capables d'ouvrir un nouveau compte juste pour recommencer sans terminer la quête du sanglier ?...
+
+Deuxième question: Concernant les trois derniers évents des dévs, plusieurs ont profités de cette lance en sur-stock pour les réussir et sont déjà avantagés des gains correspondants.
+Qu'elle justice de rééquilibrage employer ? Leur retirer les gains ?
+
+Ce genre de rectification aurait dû avoir lieu avant selon moi mais quoi qu'il en soit j'aimerais quand même que les posts soient lu et trouver réponses à leurs questions.
+
+Merci d'avance,
+
+--- #70 · msg482285 · Mar 27 Mai 2008, 13:32 · titSarthoise (Shaolanana)
+Je ne suis pas PhilouZ, mais en tant que simple survivante je trouve des p'tites réponses logiques dans ma p'tite tête.
+
+Concernant ta première question, je ne suis pas sûre de préférer l'invincibilité plutôt que la suite du scénario qui arrivera certainement, nous permettant plein de choses super grâce au bonus de fin de la quête du sanglier... Je suis sûre que ceux qui préfèreront garder leur lance seront pénalisés à un moment ou à un autre, par manque de cet objet !
+
+Quant à ta deuxième question, je suppose que tant pis, c'est fait, c'est fait, mais ce genre d'abus n'arrivera plus par la suite, voilà. Qu'est-ce que ça peut nous faire, si quelques personnes ont triché ? (probablement bien peu, puisque vu la durée des events il y a déjà très peu de gens qui ont pu y participer) Grand bien leur fasse, ça ne m'empêche pas de vivre ma vie de survivante, surtout que je sais que ça n'arrivera plus.
+
+Ce genre de rectification, comme tu dis, arrive au moment où les devs s'aperçoivent du malaise. On ne peut pas tout prévoir toujours
+
+--- #71 · msg482293 · Mar 27 Mai 2008, 13:45 · Triton (The famous Shaol' Naturaliste)
+pour la première question...
+soit tu es encore dans la quête et tu ne peux construire qu'une lance (la reconstruire si tu l'as utilisée)
+Mais si tu ne la finis pas tu n'auras pas la récompense...
+soit tu n'est plus dans la quête et tu peux toujours utiliser ta lance, la réparer, et en plus profiter des résultats de la quete...
+
+à chacun de faire son choix....
+
+Par contre....je fais rarement des réclamations mais là
+
+[Citation de: Cactus]
+
+> Comme je me demandais si la lance équipée serait prise en compte (vu que les équipements ne sont pas pris en compte dans les objectifs s'ils sont portés), j'ai pris soin de surveiller mon stock avant et après le rééquilibrage. ^^
+
+> J'avais 4 lances : 1 équipée, 3 neuves.
+> A présent j'en ai encore 2 : 1 équipée, 1 neuve.
+> Celle équipée n'a pas du être comptée lors de la vérification.
+> Moi ça ne me dérange pas, mais je vous laisse en juger et me retirer la lance en trop s'il le faut.
+
+[Citation de: YaPas]
+
+> Non pas de problème on laisse celle équipée. Pas d'inquiétude donc.
+
+> Bon jeu !
+
+faut rester logique...soit on veut rééquilibrer le jeu et laisser une lance à chacun, soit on le fait pas...mais pas quelque chose entre les deux où ceux qui ont une lance équipée par hasard en profite.
+
+Edit de philouZ : Commencez pas à chipotter et jouer sur les mots s'il vous plait, oui les lances équipés sont passées et certains joueurs en ont 2, et alors ? C'est la dur loi de la vie. Plus sérieusement, on va pas commencer à jouer au redresseur de comptes sinon vous allez tous pleurer. vous avez tous consciemment ou pas profiter à un moment donné d'une incohérence ou d'un bug. Et à ce rythme, la prochaine fois on supprimeras tout à tout le monde pour pas se prendre la tête et faire de jaloux.
+
+--- #72 · msg482295 · Mar 27 Mai 2008, 13:51 · PhilouZ (Graphiste de 650km)
+Pour commencer Erebos, tu n'as rien à exiger de moi. Je te donne les réponses que je veux bien te donner et je n'ai aucune obligation de tout te dire.
+Ce n'est pas parce que je ne vous dis pas tout que je ne lis pas ce que vous écrivez.
+
+Mais je vais être gentil et te répondre tout de même.
+
+Question 1 : il n'y a plus ce cas de figure, car ceux qui ont décidé de garder les parchemins après avoir abattu le sanglier auront la surprise de découvrir que celui-ci s'est disloqué tout seul à leur prochaine connexion. Il arrive que certains scripts ou quêtes aient quelques manques et à ce moment là on les corrige.
+
+Question 2 : C'est justement avec cette quête et les messages des joueurs parlant de la lance pour s'en débarrasser que nous avons décidé de modifier la quête et le nombre de lances en stock. donc il pourrait certe y avoir des joueurs qui continueront un peu d'abuser du système, on ne peut pas tout contrôler non plus sans devenir des dictateurs qui vérifient tout les comptes en permanence, mais on va réfléchir à des outils et solutions pour éviter que ça se reproduise.
+
+De toute façon, la quête du sanglier prendra bientôt fin de façon plus définitive pour éviter les abus. A l'avenir, les quêtes prendront plus de temps à être faite pour éviter que ce genre de choses ne se reproduisent.
+
+ps: Ne commencez pas les réclamations en tout genre car on a fait au mieux pour lancer une nouvelle quête cet après-midi qui va pouvoir satisfaire tout le monde. Ou sinon envoyez un mail à [e-mail masqué] [mailto:[e-mail masqué]] mais venez avec de bons arguments si vous demandez des rétributions.
+
+--- #73 · msg482299 · Mar 27 Mai 2008, 14:04 · Erebos (Inahoori)
+J'exige pas puisque je précise "j'aimerais" à chaque fois.
+
+Je rajouterais même qu'il n'y a rien qui fasse plus de mal que l'ignorance et ce n'est pas de moi
+
+Cela ne remet pas en cause que 650 est un bon jeu virtuel mais, le dialogue reste essentiel dans notre société.
+
+Edit: Merci pour les réponses Philouz
+
+--- #74 · msg482303 · Mar 27 Mai 2008, 14:08 · katialine (Inahoderi)
+[Citation de: mouick 72 le Mar 27 Mai 2008, 11:53]
+
+> [Citation de: titSarthoise le Mar 27 Mai 2008, 11:48]
+
+> > Au risque de me répéter, quand on saura à quoi peut bien servir le cadeau du sanglier, à mon avis on ne se considèrera pas du tout comme pénalisés !
+
+> Je l'ai tué, je connais les cadeaux, c'est vrai que c'est chouette quand même! Adieu la surpuissance!
+
+Je l'ai aussi tué mais je n'ai jamais trouvé le cadeau qu'il m'a apporté, si quelqu'un pouvait me le dire par MP!
+
+--- #75 · msg482306 · Mar 27 Mai 2008, 14:11 · Gabby (Melanahnis)
+Ce qui compte, c'est le jeu, non ? Donc, le challenge, l'equilibre... Si tout le monde a des armes surpuissantes, il faut créer des ennemis encore plus puissants... Et les désequilibres seront de plus en plus grands entre deux qui n'auraient pas encore commencé la quete (ou ceux qui l'auraient fini sans stocker) et ceux qui avaient pleins de lances.
+
+J'ai perdu pleins de lances dans l'opération, et bon... voilà ! Je garde un bel objet en souvenir, un *** qui me permet d'avoir des chemises bien repassées (^^) et le jeu continue pour tout le monde... Je les gardais pour les ruines (un jour ^^), mais les ruines seront faisables sans, alors pourquoi s'en faire ? Quel animal a besoin d'une arme pareille pour etre tué ? Le jour ou ça sera le cas, on avisera .
+
+--- #76 · msg482310 · Mar 27 Mai 2008, 14:14 · Orq64 (Inahoori)
+Comme prune, je devais avoir environ 8 lances en stock, au cas où.
+Depuis la fin de la quête, j'ai dû me servir de cette arme 2 ou 3 fois tout au plus (je n'ai pas utilisé de pierre d'affûtage) et en une occasion où j'aurais très bien pu réussir sans (chasse d'animaux de dangerosité "moyenne").
+
+Je savais pertinemment que c'était un petit truc anormal et m'attendais à ce que ce soit rectifié et régularisé un jour. Ce jour est arrivé, je ne suis pas surpris, ni déçu. Et je ne suis pas non plus jaloux (quel horrible sentiment ) de ceux qui en ont profité davantage. C'est comme ça et c'est tout.
+
+Je comprends tout à fait les arguments de l'équipe, (quand bien même il n'y en aurait pas, pour moi ce serait pareil) et les soutiens moralement face à la levée de bouclier qu'ils doivent affronter.
+
+--- #77 · msg482367 · Mar 27 Mai 2008, 15:08 · Bigbentem (Mister Inaho)
+Franchement je comprend pourquoi maintenant
+
+--- #78 · msg482372 · Mar 27 Mai 2008, 15:09 · PhilouZ (Graphiste de 650km)
+Je savais bien que vous comprendriez le pourquoi des équilibrages avec le prochain évent.
+
+Et ce n'est pas pour vous voler car on a encore des tas d'objets aussi divers que variés en stock qui vous attendent.
+
+--- #79 · msg482388 · Mar 27 Mai 2008, 15:28 · Bigbentem (Mister Inaho)
+[Citation de: PhilouZ le Mar 27 Mai 2008, 15:09]
+
+> Je savais bien que vous comprendriez le pourquoi des équilibrages avec le prochain évent.
+
+> Et ce n'est pas pour vous voler car on a encore des tas d'objets aussi divers que variés en stock qui vous attendent.
+
+Oui mais je dois avouer que mes lances m'auraient été bien utiles
+
+Et sans vouloir faire de mauvais esprit ceux qui peuvent encore les faire vont être un peu avantager non?
+
+--- #80 · msg482400 · Mar 27 Mai 2008, 15:37 · PhilouZ (Graphiste de 650km)
+Il y a très peu de monde qui peut encore les faire à ce jour.
+
+--- #81 · msg482403 · Mar 27 Mai 2008, 15:38 · Bigbentem (Mister Inaho)
+[Citation de: PhilouZ le Mar 27 Mai 2008, 15:37]
+
+> Il y a très peu de monde qui peut encore les faire à ce jour.
+
+Il est fort ce PhilouZ il a lut dans mes pensées merci de la réponse à la question sous-entendu t'es un chef
+
+--- #82 · msg482408 · Mar 27 Mai 2008, 15:42 · lundi44
+Alors là pas d'accord je me suis crevé à ramasser des champignons et le matos nécessaire pourquoi maintenant on le retire sous prétexte que certains n'y arrive pas, je trouve cela abusif de votre part moi aussi je vais me plaindre alors car certain avant plus vite que d'autre !!!
+Je ne suis pas contente du tout !!!
+
+--- #83 · msg482425 · Mar 27 Mai 2008, 15:55 · valinor (Mu-Karaho)
+Relis la news en entier, tu as du louper une phrase.
+
+--- #84 · msg482431 · Mar 27 Mai 2008, 15:58 · frejo (Shaolanom)
+Ok tu as passé du temps et de l'énergie à ramasser les ressources nécessaire à la confection des lances mais elles t'ont été restituées (les ressources). Et puis tu n'ai pas la seul à avoir fait des stocks, donc tu n'ai pas désavantagé
+
+Et puis avoue que la lance est bien spécifique à la quête du sanglier, on ne pouvait pas l'utiliser avant contre les grizzly par exemple et ce n'est pas le but recherché par les dévs de pouvoir "se faire" des nounours comme un simple petit lapin.
+Surtout que les quêtes, tel que celle de la chimère d'os, seraient devenues "trop simples" avec ces lances. Il faut bien que l'aventure soit corsée un minimum si l'on veut y trouvait du plaisir en la faisant
+
+ps: Et si certains avancent plus vite que d'autre, ils utilisent peut-être leurs sachets de thé que tu économise ou ils ont tout simplement payés qq graines
+
+--- #85 · msg482514 · Mar 27 Mai 2008, 17:15 · soffia80 (Shaolanana)
+je n'arrive pas à tuer le sanglier est-ce que je vais être bloquée si par la suite la quête est stoppée?
+
+--- #86 · msg482526 · Mar 27 Mai 2008, 17:25 · PhilouZ (Graphiste de 650km)
+Non, tu n'auras juste pas réussi la quête mais ce qu'il donne sera trouvable différemment, rassure-toi.
+
+On est pas du genre à bloquer les joueurs dans leur avancée dans le jeu. ^^
+
+--- #87 · msg482549 · Mar 27 Mai 2008, 17:40 · soffia80 (Shaolanana)
+ça me rassure parce qu'il est vraiment tenace ce sanglier , j'espère qu'on aura encore un peu de temps pour le tuer
+
+--- #88 · msg482576 · Mar 27 Mai 2008, 18:01 · zazaboum (Inahoderi)
+[Citation de: soffia80 le Mar 27 Mai 2008, 17:40]
+
+> ça me rassure parce qu'il est vraiment tenace ce sanglier , j'espère qu'on aura encore un peu de temps pour le tuer
+
+J'allais le dire ! J'en ai deux qui n'ont pas encore réussi la quête et j'ai même un peu abandonné à force de leur faire prendre des claques. Je vais reprendre cette quête, ils ont pas mal évolué depuis.
+
+--- #89 · msg482921 · Mar 27 Mai 2008, 22:48 · lostmiss (Inahoderi)
+n'empèche ceux qui ont fini la quete du sanglier ils sont désavantagés car impossible de faire la quete de la chimere d'os, alors qu'avec la lance E on peut la faire et refaire comme de rien!
+
+--- #90 · msg482931 · Mar 27 Mai 2008, 22:53 · Mac Gyver 9 (Shaolanom)
+Pas d'accord
+
+J'ai su la faire sans probleme et sans la lance (et sans les éléments de l'élu non plus)
+
+Il faut bien s'équiper, c'est tout
+
+--- #91 · msg483002 · Mar 27 Mai 2008, 23:36 · PhilouZ (Graphiste de 650km)
+Quand vous arrêterez de vous plaindre, on aura fait un grand pas en avant !!!
+
+Si si, je vous assure...
+
+--- #92 · msg483011 · Mar 27 Mai 2008, 23:46 · Mac Gyver 9 (Shaolanom)
+C'est vrai que ca ira mieux
+
+Philouz va encore s'énerver, c'est peut-etre lui qui rend le jeu indisponible pour le moment...
+
+Il nous prévare surement quelque chose...
+
+Ah ca y est, c'est réparé (seulement 500 connectés ?) mais pas de nouvelle phrase...
+
+--- #93 · msg483091 · Mer 28 Mai 2008, 07:59 · baba06
+et ont les fabriques ou les lances?
+
+--- #94 · msg483093 · Mer 28 Mai 2008, 08:06 · Mac Gyver 9 (Shaolanom)
+va voir le topic "La chasse aux animaux dangereux " dans le journal du héros
+
+Tout est bien expliqué
+
+--- #95 · msg483540 · Mer 28 Mai 2008, 16:39 · Exploreur (Inahoori)
+Salut à tous,
+
+On parle de désiquilibrage dans le jeu par rapport aux lances, certes je comprends que tout le monde doit être au même niveau pour la fabrication de ce type d'arme...Mais à ce moment là, il y a d'autres désiquilibrage aussi...Un exemple : le concour, nombres de personnes qui peuvent téléphonner de leurs boite sans que cela leur coûte un seul euro...alors que d'autres ne peuvent pas, vide leur stock de sachets de thé, et reste tard pour utiliser un max le % d'énergie, donc les chances ne sont pas les même pour tous le monde....
+
+Enfin ce n'est juste qu'un remarque sans grande importance, mais je tenais à vous en faire part.
+
+Slts.
+
+--- #96 · msg483541 · Mer 28 Mai 2008, 16:40 · Angie (Shibari d'Enfer)
+sauf que le concours c''était indépendant du jeu
+
+--- #97 · msg483609 · Mer 28 Mai 2008, 18:32 · PhilouZ (Graphiste de 650km)
+Mais arrêtez de dire n'importe quoi...
+
+Nous on vous parle d'équilibre dans le jeu. Après on va pas équilibrer et faire un jeu pour les riche, pour les moins riche, pour les jeunes, pour les plus agés, pour les maigres, pour les plus enrobés...
+
+Faut arrêter 2 secondes de reprendre tout ce que l'on vous dit au mot près et de jouer sur les nuances.
+
+Par équilibrage, on entend que la lance est un objet spéciale pour une quête bien particulière. Certains l'ont utilisé pour rendre le jeu plus facile. A la limite, c'est de notre faute, on aurait du voir le coup venir mais on a pas envisagé que ça prendrait cette ampleur.
+
+Donc on rectifie et on remet le tout à un niveau de jeu plus proche de l'expèrience que l'on souhaite vous faire vivre.
+
+Si vous voulez faire un jeu où vous incarnez un dieu qui ne craint rien, changez de jeu et trouvez vous autre chose.
+
+Ici, vous allez faire des quêtes tout en étant un survivant qui a survécu au crash de votre avion... ne pensez pas que vous serez un jour immortel ou que vous ne craindrez plus rien et que tout sera facile.
+
+Le but de ce jeu est que vous surviviez, voilà tout.
+
+--- #98 · msg483630 · Mer 28 Mai 2008, 19:01 · Exploreur (Inahoori)
+Ok PhilouZ >> message bien reçu et en prend note...
+
+++
+
+--- #99 · msg483631 · Mer 28 Mai 2008, 19:03 · hppavillon (Inahoderi)
+[Citation de: Exploreur le Mer 28 Mai 2008, 16:39]
+
+> Salut à tous,
+
+> On parle de désiquilibrage dans le jeu par rapport aux lances, certes je comprends que tout le monde doit être au même niveau pour la fabrication de ce type d'arme...Mais à ce moment là, il y a d'autres désiquilibrage aussi...Un exemple : le concour, nombres de personnes qui peuvent téléphonner de leurs boite sans que cela leur coûte un seul euro...alors que d'autres ne peuvent pas, vide leur stock de sachets de thé, et reste tard pour utiliser un max le % d'énergie, donc les chances ne sont pas les même pour tous le monde....
+
+> Enfin ce n'est juste qu'un remarque sans grande importance, mais je tenais à vous en faire part.
+
+> Slts.
+
+Ouhla ! J'oserais jamais téléphoner d'un poste de mon boulot moi. Je tiens trop à mon job, j'aime trop mon boulot et les gens pour lesquels je travaille
+
+Les appels je les fais avec mes sous à moi. Je peux le faire, oui. A quoi servirait donc l'argent si ce n'est à se faire plaisir (à condition que les besoins élémentaires soient assouvis bien sûr) ? Et puis en plus, si ça peut aider une société à engager un chômeur, ben tant mieux. Euh ... désolée Philouz ... je sais que ça t'agace mais je peux pas m'en empêcher ... c'est une idée fixe.
+Tiens, lorsque l'avion s'écrasera sur une autre île, je créerais un nouveau personnage qui se nommera "Idée fixe"
+
+--- #100 · msg483662 · Mer 28 Mai 2008, 19:40 · PhilouZ (Graphiste de 650km)
+Je te le dis gentiment mais ton idée fixe ferait bien de rester là où elle est car je prend ces remarques comme de la provocation.
+
+Te voilà prévenue à présent hppavillon.
+
+--- #101 · msg483703 · Mer 28 Mai 2008, 20:40 · didouxe (Shaolanom)
+bonjour a tous
+
+j viens de casser ma lance empoisonner et j peux pas en fabriquer d otre snifff pkoiiiiiiiiii
+
+--- #102 · msg483704 · Mer 28 Mai 2008, 20:41 · zazaboum (Inahoderi)
+Donc tu as dû terminer la quête.
+
+--- #103 · msg483705 · Mer 28 Mai 2008, 20:42 · PhilouZ (Graphiste de 650km)
+Parce que tu as terminé la quête qui te permettait cette fabrication et qu'une fois terminé, cette quête est définitivement finie.
+
+Voilà pourquoi.
+
+--- #104 · msg483707 · Mer 28 Mai 2008, 20:43 · didouxe (Shaolanom)
+ok merci dommage c etais nickel pour la quête de la chimere loool
+
+merci a tous bonne soirée et bon jeu...
+
+--- #105 · msg483877 · Mer 28 Mai 2008, 22:56 · Mac Gyver 9 (Shaolanom)
+Pas besoin de tous ça, il fallait etre prudent avec la lance
+
+Il y a plein d'arme fabricable ou trouvable (il y un amis en pirogue), J'ai déja réussit avec plein d'arme différente (je ne vais quand même pas tous vous siter, il faut essayer), du moment que l'on as assez de défence pour tenir 5 rounds, il moura bien un jours (parfois aux bout de plusieur essais)
+
+--- #106 · msg484164 · Jeu 29 Mai 2008, 10:58 · petibonohm (Inahoori)
+l'attaque de la lance est passé de 400 à 40 ?
+
+++BeN
+
+--- #107 · msg484166 · Jeu 29 Mai 2008, 10:59 · Lunenoire (Shaolanana)
+regarde dans le topic "la vie des dev en temps réel" => c'est normal
+
+--- #108 · msg484237 · Jeu 29 Mai 2008, 11:31 · PhilouZ (Graphiste de 650km)
+La vie des bestioles en question est aussi passée de 600 à 60, donc rien d'anormal, les % restent les même mais à la baisse.
+
+En revanche, l'arme empoisonnée est vraiment efficace sur les bons animaux ( ceux de la quête ). Car l'action qui s'y rattache n'est possible qu'avec la lance équipée.
+
+Ainsi, on rééquilibre le jeu.
+
+--- #109 · msg484242 · Jeu 29 Mai 2008, 11:34 · Erebos (Inahoori)
+Ca c'est une très très bonne initiative de rééquilibrage !
+
+Voilà qui met fin aux abus de la lance une fois pour toutes !
+
+--- #110 · msg484303 · Jeu 29 Mai 2008, 12:54 · Mac Gyver 9 (Shaolanom)
+Ainsi tout le monde sur le même pied d'égalité
+
+Ca fera un bon souvenir de chasse ("empoisonné", vu la polémique...) suplémentaire...
+
+A part la quete, elle ne servira plus beaucoup sans se casser...
+
+C'est mieux ainsi
+
+--- #111 · msg484306 · Jeu 29 Mai 2008, 12:56 · AdelK (Lline's padawan)
+Moi qui n'arrivait pas à le tuer après je ne sais meme plus combien de tentatives, et bien depuis l'équilibrage j'ai enfin pu lui faire la peau au mastodonte!
+
+--- #112 · msg484308 · Jeu 29 Mai 2008, 13:02 · harry (Inahoori)
+idem
+
+--- #113 · msg484319 · Jeu 29 Mai 2008, 13:15 · caCtus (Miss Shaolan)
+[Citation de: PhilouZ le Jeu 29 Mai 2008, 11:31]
+
+> En revanche, l'arme empoisonnée est vraiment efficace sur les bons animaux ( ceux de la quête ). Car l'action qui s'y rattache n'est possible qu'avec la lance équipée.
+
+J'ai accès à la chasse aux animaux puissants sans être équipée de la lance. C'est pas normal, ou j'ai mal compris?
+
+--- #114 · msg484330 · Jeu 29 Mai 2008, 13:21 · PhilouZ (Graphiste de 650km)
+Tente l'action pour voir...
+
+--- #115 · msg484342 · Jeu 29 Mai 2008, 13:28 · caCtus (Miss Shaolan)
+OK, j'avais pas testé vu que j'étais pas censée pouvoir. ^^
+
+Mais si tu le dis je fais confiance.
+
+--- #116 · msg484392 · Jeu 29 Mai 2008, 14:06 · zazaboum (Inahoderi)
+Gare au coma ! J'ai testé par mégarde !
+
+edit : Ah ? On peut plus ? Tant mieux !
+
+--- #117 · msg484407 · Jeu 29 Mai 2008, 14:30 · Cynthia4410 (Inahoderi)
+euh petite question, hier la lance donnait encore 400 d'attaque alors pourquoi donne t'elle que 40 aujourd'hui?vous avez encore modifié ca??la je trouve que c'est pas très juste, résultat le requin s'enfuit et la lance se dégrade en un rien de temps même avec des petites araignées ridicules!!cela vient t'il uniquement de mon compte cette différence d'attaque?
+
+--- #118 · msg484409 · Jeu 29 Mai 2008, 14:31 · Touki (Inahoderi)
+[Citation de: PhilouZ le Jeu 29 Mai 2008, 11:31]
+
+> La vie des bestioles en question est aussi passée de 600 à 60, donc rien d'anormal, les % restent les même mais à la baisse.
+
+> En revanche, l'arme empoisonnée est vraiment efficace sur les bons animaux ( ceux de la quête ). Car l'action qui s'y rattache n'est possible qu'avec la lance équipée.
+
+> Ainsi, on rééquilibre le jeu.
+
+--- #119 · msg484410 · Jeu 29 Mai 2008, 14:32 · valinor (Mu-Karaho)
+[Citer]
+
+> la je trouve que c'est pas très juste, résultat le requin s'enfuit et la lance se dégrade en un rien de temps même avec des petites araignées ridicules!!
+
+Au contraire, c'est se battre contre des animaux normaux avec la lance qui n'est pas normal. Voilà qui est corrigé.
+
+--- #120 · msg484424 · Jeu 29 Mai 2008, 14:40 · Cynthia4410 (Inahoderi)
+peut-être mais le requin a 150 de vie donc ca me parait pas très légitime!!de plus il faut une partie tactique dans ce jeu et les tacticiens comme moi ont préféré fabriquer plein de lances en prévisions des futures ruines et on se fait taper sur les doigts.alors qu'on nous les enlèves d'accord mais que l'attaque soit divisée par 10 je ne suis pas d'accord, car maintenant il faut quasiment 100% pour tuer un des animaux de la quete de la chimère!!!car il n'y a pas que le fait que l'animal s'enfuit, il y a aussi les autres petits animaux à la place et les classiques "vous ne trouvez pas d'animal cette fois ci".en plus moi j'ai juste refait la quete pour avoir du poisson pour mes objectif grace au requin et bien j'aurai mieux fait de partir à la peche j'en aurai peut-être eu autant que de récolter le poisson d'un requin fantome!!!enfin bref puisque ca a été décidé c'est ainsi mais moi je dis juste que je trouve pas ca juste car tout le monde pouvait faire des lances et décider du nombre qu'il voulait fabriquer!voila bon jeu a tous
+
+--- #121 · msg484430 · Jeu 29 Mai 2008, 14:47 · AdelK (Lline's padawan)
+Les requins existaient avant les lances empoisonnées, et donc étaient tuables sans cette arme... Donc faut revenir à la méthode classique!
+
+La lance a été créée pour un event bien particulier, pas pour nous faire devenir des "supers survivants".
+
+--- #122 · msg484434 · Jeu 29 Mai 2008, 14:50 · sebllorente (Melanahnis)
+Et puis sans lance empoisonnée, la quête de la chimère est facilement réalisable. Suffit de savoir où se servir !!!!
+
+--- #123 · msg484443 · Jeu 29 Mai 2008, 14:56 · zazaboum (Inahoderi)
+Tous les râleurs devraient faire un petit stage de survie sous la V1 et ils reviendraient ici avec un grand sourire !
+
+--- #124 · msg484504 · Jeu 29 Mai 2008, 15:53 · Mac Gyver 9 (Shaolanom)
+C'est vrai que la vie était dure durant la V1...
+
+Des objectifs terribles
+J'avais des objectifs plus gros sous la V1 en bas niveau et plus petit sous la V2 en haut niveau et avec plus de tous en haut niveau : PA (pas de Haka), compétence (6 pt par objectif, on a vite plus de compétence), arme plus puissante, livre plus nombreux, pas de cabane et donc troc plus dur et plus rare,...
+
+Et en plus, l'énergie était très précieuse (rappel : 10% pour une action et 5 % pour un déplacement)
+
+--- #125 · msg484507 · Jeu 29 Mai 2008, 15:55 · valinor (Mu-Karaho)
+Les objectifs de chasse de tarés aussi... Chasser 450 animaux
+
+Bref, j'arrête de flooder.
+
+--- #126 · msg484639 · Jeu 29 Mai 2008, 18:20 · Mac Gyver 9 (Shaolanom)
+C'est vrai, j'ai eu ca aussi en juillet et j'ai eu de la chance car je n'ai pas su beaucoup jouer et la V2 m'a sauvé car pour tuer tout ca, il en faut des armes, des ressource (armes et vetements) et de l'énergie
+
+Je sortait à peine d'une autre chasse de même envergure et j'avais déja l'impression d'avoir exterminé la faune de l'ile et des ruines de mai-juin (heureusement qu'elle étaient là pour me changer les idée tout en chassant)
+
+Il n'y avait pas non plus d'appat pour les objectifs viandes...
+maintenant on est assuré d'avoir 50 viandes d'un coup sans problème avec maximum 5000 à avoir alors qu'avant, il en fallait parfois 12000 (en plus et pas en tout !)
+
+--- #127 · msg485025 · Ven 30 Mai 2008, 00:34 · Cynthia4410 (Inahoderi)
+oui mais avant c'était avant!!!faut vivre dans le présent!!!
+
+--- #128 · msg485144 · Ven 30 Mai 2008, 09:27 · leon5151 (Averti pour insulte et irrespect)
+Il faut arreter de faire ce que vous voulez un peu, si vous donnez le droit de fabriquer des lance a 400 de dégats il faut assumer ou limiter la fabrication a 1 en inventant je ne sais quelle histoire. Et voila que maitenant elle passe de 400 a 40. Vous savez plus ou vous en etes ou quoi? Et meme pas prévenu dans les news. Résultat, un coma pour moi croyant battre le ***CENSURE*** tranquillement.
+Merci....
+
+--- #129 · msg485147 · Ven 30 Mai 2008, 09:32 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Je pense que tu rêves si tu crois que dans les jeux les rééquilibrages sont fait avec le consentement des joueurs.
+
+Après vous pouvez râler tant que vous voulez mais ce genre de choses se produira certainement de nouveau dans l'avenir lorsque l'on jugera que c'est nécessaire pour rester dans l'esprit de 650km.
+
+--- #130 · msg485149 · Ven 30 Mai 2008, 09:37 · leon5151 (Averti pour insulte et irrespect)
+Comment ne pas penser qu'en incluant une arme qui fait des dégats de 400 ne va pas fausser le jeu?? Faut pas etre super intelligent pour le savoir non???
+
+--- #131 · msg485150 · Ven 30 Mai 2008, 09:39 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+On ne doit pas l'être alors mais c'est normal que l'on ait corrigé notre stupidité du coup.
+
+Merci de ta clairvoyance.
+
+--- #132 · msg485153 · Ven 30 Mai 2008, 09:41 · Mac Gyver 9 (Shaolanom)
+Même avec une arme de moins de 40, j'arrive à le tuer, c'est bien d'avoir une attaque de fou mais si tu ne te protege pas assez, tu y passe quand même.
+
+Mais je vis dans le présent.
+C'est juste pour rappeler aux nouveau qu'on a su survivre à la V1 alors pourquoi tout le monde doit raler sur la V2, on sait quand même bien y vivre.
+
+C'est quand même un jeu de survie, on ne meurt pas, si on est dans le coma, on attend 4 heure et c'est repartit, si on est invisible, ca ne sert plus à rien de prévoir des quete, autant recevoir les cadeau quand on fait la sieste (ainsi, on ne perdrait même pas d'énergie)
+
+Un combat sans risque est déloyale.
+Et puis, on a quand même des betes sauvages à tuer sans arme à feu. J'aimerais bien vous y voir avec un tigre, un lion, un ours ou un crocodile avec votre arc à fleche, lance (non empoisonée,et encore même empoisonée on peut viser à coté) ou hache !!!
+Je te défie même avec une lance empoisonée de te battre en vrai sans une égratinure... (ils bougent vite, il te faudra bien viser à moins de te promener avec un stock de lance mais c'est pas pratique pour la mobilité)
+Ce serai plutôt une bonne paire de bottes qu'il faudrait !
+
+--- #133 · msg485196 · Ven 30 Mai 2008, 10:34 · AdelK (Lline's padawan)
+Bravo Léon5151, tu viens de gagner un avertissement pour insulte et irrespect... Les devs ne sont ni des chiens ni des imbéciles, essaie d'y penser la prochaine fois.
+
+--- #134 · msg485212 · Ven 30 Mai 2008, 10:45 · Mac Gyver 9 (Shaolanom)
+ils font plein de progret tous les jours
+
+On a maintenant un jeu qui est très fluide (même avec 1500 connectés)
+
+Personne n'est parfais, sinon, on crée un jeu et puis on s'en va.
+
+50 km respire, vit et évolue, c'est quand même formidable (d'autre jeu sont figé, et on aucune évolution)
+
+Ils ont voulu nous faire plaisir avec des quetes, normale que quand c'est fini, tout les avantage sont réduit
+
+C'est une aventure et heureusement qu'il y a un risque (même aux niveau 100, on n'a la joie de tomber dans le coma, c'est pour ca que je joue encore, il y a encore de l'imprévu)
+Sur une ile déserte, il faut etre en permanance sous c'est garde même si on a construit le campement de Robinson Crusoé
+
+--- #135 · msg485263 · Ven 30 Mai 2008, 11:43 · leon5151 (Averti pour insulte et irrespect)
+On ne peut plus dire ce que l'on pense maintenant???
+Le forum sert simpement a dire des "bravo, bravo, super, vous etes trop fort"
+C'est ce que je dis le + souvent, mais la il me semblait que ma remarque était justifié, afin que cela ne se reproduise plus a l'avenir afin d'avoir un meilleur jeu.
+
+--- #136 · msg485269 · Ven 30 Mai 2008, 11:46 · Touki (Inahoderi)
+la critique est acceptée si celle ci se fait sans insulte et dans la compréhension mutuelle. Sur ce le sujet est clos.
+
+--- #137 · msg485271 · Ven 30 Mai 2008, 11:46 · leon5151 (Averti pour insulte et irrespect)
+Si tu le dis....
+
+--- #138 · msg485278 · Ven 30 Mai 2008, 11:54 · valinor (Mu-Karaho)
+[Citation de: leon5151 le Ven 30 Mai 2008, 11:46]
+
+> Si tu le dis....
+
+Ben, on peut débattre encore pendant deux semaines sur le pourquoi du comment mais je vois pas trop l'intérêt.
+
+L'équipe a reconnu avoir fait une erreur de jugement, ils l'ont corrigé et puis voilà.
+
+--- #139 · msg485281 · Ven 30 Mai 2008, 12:01 · PhilouZ (Graphiste de 650km)
+Bon ce topic part en sucette, je ferme avant que ça devienne le grand n'importe quoi.
+
+En gros, leon5151, la critique est tout a fait accepté si elle est constructive.
+Là tes propos était insultant et mal choisis. La prochaine fois, relis bien avant de valider ton post pour qu'il n'y ai pas d'insultes.
+
+Bon jeu à tous.
+
+--- #140 · msg485286 · Ven 30 Mai 2008, 12:04 · AdelK (Lline's padawan)
+Sous etendre que les gens de l'équipe sont stupides et incompétents, ça s'appelle dépasser les bornes... Ils sont pourtant toujours ouverts aux critiques et à l'avis des joueurs... Mais encore faut il que ça soit fait avec respect...
+
+Si ton avertissement te pose un problème, c'est à discuter par MP merci!

@@ -1,0 +1,261 @@
+# [Aide] Les Maladies et la Météo
+
+forum: Aides : les conseils du Vieux Sage
+source: http://forum.650km.com/index.php?topic=42189.0
+messages: 4 (captures lues : 3)
+
+--- #0 · msg550523 · Mer 03 Sep 2008, 14:19 · Le Vieux Sage (Modo)
+[image http://marsue.650km.free.fr/Jeu/_Autres/Titres/Sommaire.gif]
+
+________________________________________________
+
+[image http://media.650km.com/media/7/data/objets/59/57075694.gif] [http://forum.650km.com/index.php?PHPSESSID=vq3i34aro9tmn8l0uri4tl5so0&topic=42189.msg550526#msg550526][image http://media.650km.com/media/7/data/meteo/1/69980579.gif] [http://forum.650km.com/index.php?PHPSESSID=vq3i34aro9tmn8l0uri4tl5so0&topic=42189.msg550527#msg550527]
+
+________________________________________________
+
+Les Maladies [http://forum.650km.com/index.php?PHPSESSID=vq3i34aro9tmn8l0uri4tl5so0&topic=42189.msg550526#msg550526] La Météo [http://forum.650km.com/index.php?PHPSESSID=vq3i34aro9tmn8l0uri4tl5so0&topic=42189.msg550527#msg550527]
+
+[Citer]
+Pour plus de précisions sur les maladies et la météo,
+consultez le chapitre "Maladies et Météo" [http://forum.650km.com/index.php?PHPSESSID=vq3i34aro9tmn8l0uri4tl5so0&topic=46409.msg593061#msg593061] du
+
+[image http://marsue.650km.free.fr/Jeu/_Autres/Titres/Grimoire.gif] [http://forum.650km.com/index.php?PHPSESSID=vq3i34aro9tmn8l0uri4tl5so0&topic=46409.0]
+
+--- #1 · msg550526 · Mer 03 Sep 2008, 14:22 · Le Vieux Sage (Modo)
+Les Maladies
+
+__________________________________________________________________________________
+
+[]
+
+> Abcès
+
+> Maladie de Niveau 2 | Durée normale : 12h
+
+> Effets (/heure)
+> -10 % Faim
+
+> ► Soin Anti-Abcès
+
+> [image http://media.650km.com/media/7/data/objets/496/66217073.gif]
+> Léger
+> (-4h)
+
+[]
+
+> Angine
+
+> Maladie de Niveau 2 | Durée normale : 24h
+
+> Effets (/heure)
+> -10 % Soif | -5 % Hygiène
+
+> ► Soin Anti-Angine
+
+> [image http://media.650km.com/media/7/data/objets/494/71732186.gif]
+> Léger
+> (-10h)
+
+[]
+
+> Asthme
+
+> Maladie de Niveau 3 | Durée normale : 12h
+
+> Effets (/heure)
+> -10 % Hygiène
+
+> ► Soin Anti-Asthme
+
+> [image http://media.650km.com/media/7/data/objets/495/70165444.gif]
+> Léger
+> (-5h)
+
+[]
+
+> Bronchite
+
+> Maladie de Niveau 3 | Durée normale : 24h
+
+> Effets (/heure)
+> -10 % Soif | -2 % Hygiène | -1 % Santé
+
+> ► Soin Anti-Bronchite
+
+> [image http://media.650km.com/media/7/data/objets/176/49619672.gif]
+> Léger
+> (-10h)
+
+[]
+
+> Diarrhée
+
+> Maladie de Niveau 1 | Durée normale : 20h
+
+> Effets (/heure)
+> -0,5 % Santé | -5 % Soif
+
+> ► Remède ► Soins Anti-Diarrhée
+
+> [image http://media.650km.com/media/7/data/objets/43/37750325.gif]
+> Sachet Riz
+> (soigne) [image http://media.650km.com/media/7/data/objets/171/33583508.gif]
+> Léger
+> (-10h)[image http://media.650km.com/media/7/data/objets/173/15404818.gif]
+> Moyen
+> (-20h)[image http://media.650km.com/media/7/data/objets/170/4980941.gif]
+> Fort
+> (-30h)
+
+[]
+
+> Fièvre
+
+> Maladie de Niveau 1 | Durée normale : 15h
+
+> Effets (/heure)
+> -1 % Santé | -1 % Hygiène
+
+> ► Remède ► Soins Anti-Fièvre
+
+> [image http://media.650km.com/media/7/data/objets/18/49305587.gif]
+> Tube Aspirine
+> (soigne) [image http://media.650km.com/media/7/data/objets/493/62750154.gif]
+> Léger
+> (-8h)[image http://media.650km.com/media/7/data/objets/177/79682999.gif]
+> Moyen
+> (-20h)[image http://media.650km.com/media/7/data/objets/175/58958090.gif]
+> Fort
+> (-30h)
+
+[]
+
+> Grippe
+
+> Maladie de Niveau 4 | Durée normale : 48h
+
+> Effets (/heure)
+> -5 % Santé | -10 % Hygiène
+
+> ► Remède
+
+> [image http://media.650km.com/media/7/data/objets/59/57075694.gif]
+> Vaccin
+> (soigne)
+
+[]
+
+> Infection
+
+> Maladie de Niveau 2 | Durée normale : 30h
+
+> Effets (/heure)
+> -2 % Santé
+
+> ► Remède
+
+> [image http://media.650km.com/media/7/data/objets/18/49305587.gif]
+> Tube Aspirine
+> (soigne)
+
+[]
+
+> Poison léger
+
+> Maladie de Niveau 2 | Durée normale : 48h
+
+> Effets (/heure)
+> -2 % Santé
+
+> ► Soin Anti-Poison léger
+
+> [image http://media.650km.com/media/7/data/objets/607/23829053.gif]
+> Fiole / Léger
+> (-2h)
+
+[]
+
+> Poison virulent
+
+> Maladie de Niveau 4 | Durée normale : 8h
+
+> Effets (/heure)
+> -10 % Santé | -5 % Energie
+
+> ► Soin Anti-Poison virulent
+
+> Aucun connu à ce jour !
+
+[]
+
+> Rhume
+
+> Maladie de Niveau 1 | Durée normale : 20h
+
+> Effets (/heure)
+> -2 % Santé | -5 % Soif
+
+> ► Remède ► Soins Anti-Rhume
+
+> [image http://media.650km.com/media/7/data/objets/45/51711267.gif]
+> Sirop
+> (soigne) [image http://media.650km.com/media/7/data/objets/179/46705901.gif]
+> Léger
+> (-10h)[image http://media.650km.com/media/7/data/objets/180/88134974.gif]
+> Moyen
+> (-20h)[image http://media.650km.com/media/7/data/objets/178/86654908.gif]
+> Fort
+> (-30h)
+
+[]
+
+> Tuberculose
+
+> Maladie de Niveau 4 | Durée normale : 48h
+
+> Effets (/heure)
+> -5 % Santé | -10 % Faim
+
+> ► Remède
+
+> [image http://media.650km.com/media/7/data/objets/59/57075694.gif]
+> Vaccin
+> (soigne)
+
+[]
+
+> Venin
+
+> Maladie de Niveau 3 | Durée normale : 10h
+
+> Effets (/heure)
+> -5 % Santé | -10 % Soif | -20 % Hygiène
+
+> ► Remède
+
+> Aucun connu à ce jour !
+
+[image http://philouzping.free.fr/650km/Images_Forum/sommaire.gif] [http://forum.650km.com/index.php?topic=42189.msg550523#msg550523]
+
+--- #2 · msg550527 · Mer 03 Sep 2008, 14:23 · Le Vieux Sage (Modo)
+La Météo
+
+[Citer]
+
+[image http://media.650km.com/media/7/data/meteo/1/69980579.gif] [image http://media.650km.com/media/7/data/meteo/2/91458742.gif] [image http://media.650km.com/media/7/data/meteo/3/60909624.gif]
+
+[image http://media.650km.com/media/7/data/meteo/4/43095888.gif] [image http://media.650km.com/media/7/data/meteo/5/9416354.gif]
+
+Pour l'instant les effets du temps ne sont pas implantés,
+y compris les maladies attrapées lors de la MAJ.
+
+[image http://philouzping.free.fr/650km/Images_Forum/sommaire.gif] [http://forum.650km.com/index.php?PHPSESSID=vq3i34aro9tmn8l0uri4tl5so0&topic=42189.msg550523#msg550523]
+
+--- #3 · msg592910 · Dim 09 Nov 2008, 13:30 · Le Vieux Sage (Modo)
+[image http://media.650km.com/media/7/data/objets/59/57075694.gif]
+
+[Citer]
+Pour plus de précisions sur les maladies et la météo,
+consultez le chapitre "Maladies et Météo" [http://forum.650km.com/index.php?PHPSESSID=vq3i34aro9tmn8l0uri4tl5so0&topic=46409.msg593061#msg593061] du
+
+[image http://marsue.650km.free.fr/Jeu/_Autres/Titres/Grimoire.gif] [http://forum.650km.com/index.php?PHPSESSID=vq3i34aro9tmn8l0uri4tl5so0&topic=46409.0]

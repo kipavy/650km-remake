@@ -1,0 +1,88 @@
+# [Bug V2] Livre couture
+
+forum: Bugs V2 Résolus
+source: http://forum.650km.com/index.php?topic=8464.0
+messages: 18 (captures lues : 9)
+
+--- #0 · msg206947 · Jeu 07 Jun 2007, 23:47 · Pias
+bon j'ai vu aucun sujet la dessus j'espere avoir bien regarde.
+donc voila je me suis equipe d'un boite d'asticots pour pecher y'a qqs jours, petit soucis : "durée restante : 71 Heures(s)" et ca bouge pas depuis que je m'en suis equipe.
+
+--- #0 · msg207854 · Sam 09 Jun 2007, 11:24 · BigPask
+Sorry.... j'ai pas trop suivi ces derniers jours......... Honte à moi!!
+
+Par contre, j'ai un bug et je ne sais pas où le mettre car les post sur le sujet ont été fermé. Dis moi si je dois créer un nouveau post:
+dans le campement, j'ai 2 evolutions du même type qui apparraissent: la barriere en bois et le muret en pierre. Je pense que c'est pas trop normal même s'il ny a plus le systeme de niveau, non??
+
+@+
+
+--- #0 · msg207950 · Sam 09 Jun 2007, 15:51 · tartinette
+lorsque je joue je dois s'en arret actualiser les pages : jouer - inventaire etc
+le tout prend un temps infini, plusieur secondes à chaque action.
+autre choses : j'ai le livre de couture, mais peut pas m'en servir ?
+
+--- #1 · msg207018 · Ven 08 Jun 2007, 01:17 · PhilouZ (Graphiste de 650km et)
+On attend que quelqu'un d'autre test pour voir si le bug est lié à l'ancienne version ou au déploiement de ce soir.
+
+Quelqu'un peut tester une boite d'asticot dès qu'il le pourra ? merci d'avance ^^
+
+--- #1 · msg207855 · Sam 09 Jun 2007, 11:27 · DragoonWise (Inahoori)
+Ce sont deux installations différentes, ce n'est pas un bug.
+
+--- #1 · msg207955 · Sam 09 Jun 2007, 16:08 · Lline (Bibliothécaire)
+Bonjour à toi
+J'ai édité ton message pour enlever les smileys en trop, on a bien compris le sentiment général
+C'est en effet long à charger, ce n'est pas un bug, mais c'est une version beta, pas une version définitive, il y a donc des choses à corriger et à optimiser
+
+Pour le livre de couture, tu peux préciser?
+Il est dans ton inventaire? Si oui, depuis quand? L'avais-tu trouvé avant jeudi soir?
+Tu ne peux pas fabriquer d'habits pour quelle raison? Parce que tu n'as pas les zones correspondantes dans la page de fabrication? ou parce que le lien de fabrication ne fonctionne pas?
+Quel est ton navigateur (Internet Explorer, Firefox, etc.) et ton système d'exploitation?
+
+--- #2 · msg207022 · Ven 08 Jun 2007, 01:19 · Lline (Bibliothécaire)
+Equipé à l'instant, je te dis quoi demain
+
+--- #2 · msg207856 · Sam 09 Jun 2007, 11:30 · Lline (Bibliothécaire)
+En effet, ce n'est pas un bug, a priori
+
+--- #2 · msg207978 · Sam 09 Jun 2007, 17:08 · tartinette
+merci de la rapidité de ta réponse.
+le livre je l'ai trouvé aujourd'hui.
+mon navigateur : opéra
+voilà les réponses.
+
+--- #3 · msg207026 · Ven 08 Jun 2007, 01:20 · PhilouZ (Graphiste de 650km et)
+Merci ma belle
+
+--- #3 · msg207949 · Sam 09 Jun 2007, 15:50 · BigPask
+Alors pourquoi le muret en pierre n'est pas apparu au début???
+Mais seulement depuis 2 jours... Et je n'ai pas compris de digue....
+
+--- #3 · msg207987 · Sam 09 Jun 2007, 17:33 · Lline (Bibliothécaire)
+Et pour le problème de fabrication? qu'est-ce qui ne fonctionne pas?
+
+--- #4 · msg207217 · Ven 08 Jun 2007, 05:24 · Pias
+bon je viens de passer jeter un oeil sur le compte ca viens de passer a 70h ca fais pile poil 72h ou peut etre 73h (72+1) que j'en suis equipe.
+en effet j'espere que les modifications que vous avez faits on regle le soucis mais bizare que je sois le premier a m'en rendre compte ou a qui se bug arrive. je repasse en fin de journee pour dire si ca se remet a baisser normalement ou pas la j'ai 4h de coma.
+
+bonne journee et bravo pour votre travail sur cette nouvelle version
+
+--- #4 · msg207956 · Sam 09 Jun 2007, 16:10 · Lline (Bibliothécaire)
+Parce qu'il y avait un bug avant jeudi soir
+Le muret aurait dû être disponible dès le départ, ça a été corrigé avec le redéploiement de jeudi
+
+--- #5 · msg207246 · Ven 08 Jun 2007, 08:46 · Lline (Bibliothécaire)
+Chez moi y'a pas de souci, le temps a été correctement décompté
+
+--- #5 · msg207993 · Sam 09 Jun 2007, 17:57 · BigPask
+Ok! C'est cool!
+
+Merci encore!!
+
+--- #6 · msg207250 · Ven 08 Jun 2007, 08:56 · Michel Delamarne (Inahoori)
+Je confirme ce que dit Lline : pas de problème de décompte chez moi non plus
+
+--- #7 · msg207317 · Ven 08 Jun 2007, 11:19 · PhilouZ (Graphiste de 650km et)
+Et voilà donc un nouveau bug de résolu ^^
+
+Youpiiiiiiiiiiiiiiiiiii... dansons la cariocaaaa... ♪♫ ♫♪♫ ♪ ...

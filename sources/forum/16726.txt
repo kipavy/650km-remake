@@ -1,0 +1,43 @@
+# vous avez trouve 0 tissu
+
+forum: Les signaux de fumée
+source: http://forum.650km.com/index.php?topic=16726.0
+messages: 8 (captures lues : 1)
+
+--- #0 · msg296241 · Ven 19 Oct 2007, 12:50 · zeph68 (Shaolanana)
+bonjour,
+je suis sur le site du bateau pirate, et en ramassant du tissu, je n ai rien trouve.
+("vous avez trouve 0 tissu") j ai deja souvent trouve seulement 1 tissu, mais alors ne rien trouver c est pas tres normal, surtout sur le bateau pirate... a moins que ce soit une nouvelle "amelioration"?
+
+ps: je dois trouver 1300 tissus pour mon objectif, je sens que ca va etre sportif...
+
+print screen sur demande.
+
+--- #1 · msg296242 · Ven 19 Oct 2007, 12:51 · ingridb (Inahoderi)
+c'est normal !
+tu peux trouver plus de tissus que sur le sites de crash, mais tu peux aussi ne pas en trouver du tout !
+ce n'est donc pas un bug
+
+--- #2 · msg296243 · Ven 19 Oct 2007, 12:52 · Looping ([Mokona ModerA-Team])
+C'est normal. Sur les bateaux, on peut faire 0 tissus. Par contre, sans artefacts ni compétences, le maximum est de 20, donc ça compense
+
+--- #3 · msg296384 · Ven 19 Oct 2007, 15:15 · zeph68 (Shaolanana)
+j ai beau positiver, me disant que d ordinaire je trouve beaucoup de tissus etc, mais a l instant ça m est encore arrive, et 2 fois de suite en plus, ...
+ça doit être nouveau quand même, j ai déjà ramasse des milliers de tissus sur le bateau pirate, sans jamais avoir de résultats exotiques (j ai toujours admis que des trouvailles du style "1", ça peut arriver de temps en temps)
+
+conséquence: je suis devenue polio, après des semaines sur l île. c est quand même un comble
+
+--- #4 · msg296386 · Ven 19 Oct 2007, 15:17 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+C'est nouveau depuis le passage à la V2... Donc ça fait un moment déjà : tu as du avoir de la chance jusque là
+
+--- #5 · msg296852 · Sam 20 Oct 2007, 12:30 · PhilouZ (Graphiste de 650km)
+C'est en effet une nouveauté de la V2 !
+
+On y ramasse plus qu'ailleurs mais on peut aussi en ramasser bien moins voir avec certaines actions se faire attaquer sans le demander.
+
+--- #6 · msg297310 · Dim 21 Oct 2007, 03:22 · Krishnaelfe (Shaolanana)
+hep au fait avec des artefact cest possible de trouver 0? aussi bien silex que feuilles toles ect...
+
+--- #7 · msg297354 · Dim 21 Oct 2007, 09:47 · Orq64 (Inahoori)
+Hélas oui !
+L'explication étant que les artefacts n'augmentent que le max de ressources trouvables à la base, pas le minimum. Donc 0 à la base + X % de 0 = toujours 0.

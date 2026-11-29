@@ -1,0 +1,81 @@
+# £ [En cours de résolution] Inversion image sécurité et santé
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=16081.0
+messages: 14 (captures lues : 8)
+
+--- #0 · msg272601 · Sam 15 Sep 2007, 18:31 · gilgarou (Shaolanom)
+Bon un autr ptit bug ( ca faisait lgtp )
+Je ne crois pas l'avoir vu noter donc je pense qu'il est bon de le noter :
+après un mois de jeu j'ai voulu essayé une autre ile donc je m'inscrit.
+Résultat avec 3 nouvelles adresses je n'ai toujours pas reçus les messages de confirmation.
+Au début je me dit que c'est a cause d'hotmail, donc je vais voir le courier indésirable, mais pour aucune de mes 3 adresses je n'ai reçu le message
+
+Je peux survivre avec 1 compte, mais bon au bout d'un mois bloqué a devoir tuer 1 belouga...
+Finalment je vien de trouver un livret me permettant de fabriquer la barque donc pour le belouga ca va aller peut etre un peu mieux.
+
+--- #0 · msg283395 · Sam 29 Sep 2007, 23:44 · Maddi (Phi-Karaho)
+Bon je m'en plains pas (et même loin de là c'est plutôt un bug agréable)
+Mais on m'a offert 10points d'aptitudes.
+
+Alors le circonstances :
+J'avais de côté 17pts d'aptitudes, que j'ai repartis entre vendredi soir et ce matin
+Et là ce soir je vois que j'ai encore 10points d'aptitudes... Sur le coup j'ai pensé ne pas avoir tout reparti... Mais apràs les avoir mis quelque chose m'a titillé (j'ai complété une aptitude qui n'aurais pas du l'être) donc j'ai recompté tous mes points et comparé a mon niveau... On m'a bien offert 10points (et je vous en remercie c'est adorable de votre part )
+
+--- #0 · msg288774 · Lun 08 Oct 2007, 22:18 · Yanonix
+L'image de la sécurité du camps est inversé avec celle de la santé, c'est juste un petit détail ^^
+
+--- #1 · msg272605 · Sam 15 Sep 2007, 18:42 · loulou2110 (Inahoderi)
+Euh d'abord tu ne peux avoir qu'un compte pour une addresse email, donc si tu essaye d'avoir d'autres comptes sur la même addresse c'est normal que tu ne puisses pas...
+Et sinon moi des bélouga j'en ai croisé pleins en cherchant du bois sur la vieille épave ou en chassant des animaux marins au même endroit... Si ça peut t'aider...
+
+--- #1 · msg285429 · Mer 03 Oct 2007, 01:08 · margo
+moi c'est l'inversse .J'avais 6 pts d'aptitude que j'avais de cote et que je pensais les repartir un peu plus tard ,et tout a l'heure lors de la mise a jour de minuit ,j'ai perdu mes 6 points .
+Je ne suis pas contente ,je voudrai bien recuperer mes 6 points car j'ai mis pres de 2 mois pour passer le niveau qui me les a donné .
+
+--- #1 · msg288776 · Lun 08 Oct 2007, 22:20 · Touki (Inahoderi)
+"bug" déjà connu les devs s'en occuperont après réglage des bugs plus importants
+
+--- #2 · msg272651 · Sam 15 Sep 2007, 20:16 · gilgarou (Shaolanom)
+J'essai pas avec la même adresse.
+J'en ai créées spécialement pour les jeux online.
+Et puis il y a le message avec Vendredi qui me dit que le message a été envoyé.
+
+Et pour les belouga ba ca fait 2 semaines que je ramasse du bois et du tissu. Mais quand c'est pas un requin marteau c'est un poisson torpille . Mais patience, patience, je persévere.
+
+--- #2 · msg288777 · Lun 08 Oct 2007, 22:22 · Looping ([Mokona ModerA-Team])
+Connu, mais pas recensé. Ce qui va être fait dans les secondes qui suivent
+
+--- #2 · msg290131 · Jeu 11 Oct 2007, 00:07 · Manuestperdu
+Je ne sais pas si je devrais me plaindre d'un tel bug mais...
+J'ai recalculé au moins 10 fois, et j'ai 2 points d'ermitage en trop (-> Le total de 224 points, ce qui n'est pas divisible par 6).
+
+Surtout, ne vous pressez pas pour le résoudre celui-là...
+
+--- #3 · msg286493 · Jeu 04 Oct 2007, 14:47 · Looping ([Mokona ModerA-Team])
+Toujours d'actualité ?
+
+--- #3 · msg290362 · Jeu 11 Oct 2007, 10:57 · Evolena (Phi-Karaho)
+Tu n'as pas eu un souci de niveau qui aurait régréssé à un moment ?
+Ca m'était arrivé : un retour dans le passé de quelques heures, en perdant les 2 ou 3 niveaux acquis durant ce laps de temps, et retour au même nombre de points d'ermitage non utilisés qu'auparavant... ce qui fait que j'ai "gagné" les 5 points que j'avais attribué entre temps.
+
+--- #4 · msg287865 · Dim 07 Oct 2007, 11:02 · gilgarou (Shaolanom)
+Effectivement.
+Nouvelle adresse, nouvelle tentative mais c'est toujours un echec.
+
+--- #4 · msg290693 · Jeu 11 Oct 2007, 17:43 · Manuestperdu
+[Citation de: Evolena le Jeu 11 Oct 2007, 10:57]
+
+> Tu n'as pas eu un souci de niveau qui aurait régréssé à un moment ?
+> Ca m'était arrivé : un retour dans le passé de quelques heures, en perdant les 2 ou 3 niveaux acquis durant ce laps de temps, et retour au même nombre de points d'ermitage non utilisés qu'auparavant... ce qui fait que j'ai "gagné" les 5 points que j'avais attribué entre temps.
+
+Pas de régression, non. En fait, ça faisait plusieurs jours que j'avais changé de niveau, mais j'ai dépensé les points d'ermitage bien plus tard, avant l'update de 0h00... Et le lendemain, ils étaient de retour.
+
+Je vais pas tarder à changer de niveau de toute façon, je vais voir si ça s'égalise. En attendant, dois-je dépenser mes 2 points "cadeaux"?!? Ou ça risque de "bousculer" le serveur et de me faire régresser?
+
+En tout cas, je trouve ça énorme. J'attends avec impatience le bug qui multipliera mes ressources par 2!!!
+
+--- #5 · msg288552 · Lun 08 Oct 2007, 17:06 · Looping ([Mokona ModerA-Team])
+Est-ce que tu veux bien m'envoyer par MP les noms de comptes que tu as voulu créer ainsi que les adresses mails utilisées ? Cela pour aider les développeurs à retrouver tes tentatives d'inscription.
+
+Et est-ce que quelqu'un d'autre a eu ce problème ?

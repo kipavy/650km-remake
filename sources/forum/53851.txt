@@ -1,0 +1,50 @@
+# la pagina no se carga
+
+forum: Bugs
+source: http://forum.650km.com/index.php?topic=53851.0
+messages: 11 (captures lues : 2)
+
+--- #0 · msg684592 · Dim 10 Mai 2009, 00:30 · mequi
+tengo un problema hace tres días que no se me carga la pagina podríais decirme que sucede
+saludos mequi
+
+--- #1 · msg684613 · Dim 10 Mai 2009, 09:44 · Neftis
+Yo tengo el mismo problema y por eso vine al foro, queda esperando a alant.antevenio.com durante mucho rato y cuando al fin carga y quiero hacer algo es como que termino mi sesión y me saca.
+Por favor, alguna solución, hace 2 ó 3 días que no puedo jugar
+
+--- #2 · msg684651 · Dim 10 Mai 2009, 12:17 · Elliotte (Modo)
+hola
+voy a comunicarlo a los desrrolladores del juego, pero ya podéis eliminar los cookies y los ficheros temporales (opción de internet). amenudo permite al servidor de ir más rápido.
+
+--- #3 · msg684839 · Lun 11 Mai 2009, 06:06 · Neftis
+ya borre los cookies e intente también entrar por otro navegador, yo normalmente uso el firefox e intente entrar por el ie y me pasa exactamente lo mismo.
+
+--- #4 · msg684928 · Lun 11 Mai 2009, 16:06 · ISACK
+Igualmente yo a mi no se carga la pagina o esta muy lento no se porque pense que era un problema de conexion pero ya la cambie y aun sigue asi lento
+
+--- #5 · msg685332 · Mer 13 Mai 2009, 13:25 · verson
+lo siento por abrir el otro tema, pero segun mis compañeros a ellos no les deja ni jugar por lo que leo, pero en mi caso yo juego, lo unico que entre una accion y otra se keda un buen rato hasta que se carga la siguiente paguina, espero que se solucione el problema, saludos y gracias.
+
+--- #6 · msg685417 · Mer 13 Mai 2009, 18:16 · ErChAvAlIn
+Yo he conseguido la solución. Primero quiero pedir perdón si esto no lo puedo poner, porque no aparece en las normas de la sección. Os comento:
+Como la pagina que va mal es el servidor Antevenio.com (publicidad, solo falla el español) instalé Firefox (un navegador de internet) y le añadí un plugin que se llama AD Block (descargarble desde la web de firefox). Al instalarlo le di a la flecha de al lado del botón que sale escrito ABP (una vez instalado) y le di a preferencias. Luego alli le di a Añadir filtro y escribir como direccion antevenio.com. De ese modo esa pagina no carga pero si te carga el juego. Si os da fallos, podeis bloquear los anuncios de 650km.es (no recomendado porque es de lo único que puede ganar la web) añadiendo como filtro: |http://media.650km.com/media/es/1/images/pub/*. Una vez que se arregle el servidor yo quitare el bloqueo a esa web eliminando el filtro, para que podamos aportar algo al juego.
+Mucha suerte en el jeugo!!
+
+--- #7 · msg685421 · Mer 13 Mai 2009, 18:21 · Elliotte (Modo)
+verson, no pasa nada, sólo que es más facil para nosotros ver donde hay realmente un probema cuando todo está junto. y pienso que es la misma cosa que ocurre para todo, sólo que es más o menos grave.
+
+ErChAvAlIn, con ese filtro, ¿ya no tienes problemas de carga?
+sería una explicación a que no se encuentra ese problema del lado francés
+
+si eso funciona, ya podéis hacerlo todos.
+
+buen paciencia.
+
+--- #8 · msg685422 · Mer 13 Mai 2009, 18:27 · ErChAvAlIn
+Elliotte el único problema es que la publicidad de la web no seria vista por nadie de los que añadan el filtro. Pero funciona al 100%. Desde que lo hice la página me carga en 2 segundos, incluso más rapido que antes al no tener que descargarse los anuncios a tu ordenador
+
+--- #9 · msg685531 · Mer 13 Mai 2009, 23:34 · verson
+he seguido el consejo de ErChAvAlIn y me va a la perfeccion, gracias y saludos.
+
+--- #10 · msg685640 · Jeu 14 Mai 2009, 15:20 · J17
+a mi tambien me pasa, pero yo estoy jugando tambien al francs y el frances me va igual de rapido que siempre, el unico servidor que va mal es el español

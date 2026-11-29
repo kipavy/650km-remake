@@ -1,0 +1,154 @@
+# [Bug] Fabricación cuerdas
+
+forum: Bugs
+source: http://forum.650km.com/index.php?topic=51273.0
+messages: 18 (captures lues : 1)
+
+--- #0 · msg653738 · Ven 20 Fév 2009, 16:26 · Sheneyda
+Hola a todos,tengo 2 problemillas
+1, me han desaparecido todos los cepos, solo me queda el de lobos, el resto han desaparecido de 1 dia para otro.
+2, he fabricado 4 obillos de cuerda y tenia ya dos, en total tendria que tener 6 y la sorpresa es que no tengo ni 1, no me aparecen en el inventario, aunque me han descontado las hojas los obillos no estan.
+
+Muchas gracias
+
+--- #1 · msg653796 · Ven 20 Fév 2009, 18:11 · Elliotte (Shaolanana)
+hola.
+para lo de los cepos de acero, es normal: funcionan sólo 15 veces.
+para la cuerda, ¿has hecho la reparación automática de cuenta (en perfil del juego)?
+si no funciona, indicame tu nombre en el juego.
+
+--- #2 · msg653852 · Ven 20 Fév 2009, 19:40 · agabi10
+Una cosa, ¿estas mirando las cuerdas donde son?
+
+Tienen que estar en Remiendos > Fijación
+
+--- #3 · msg654082 · Sam 21 Fév 2009, 10:56 · Sheneyda
+Hola elliote,
+Ya he hecho lo de reparar cuenta y nada, me pone que no hay ningun error en la cuanta.
+Mi nombre en el juego es el mismo que en el foro Sheneyda.
+Muchas gracias
+
+Sí lo estoy mirando donde es y no me aparece nada mas que el alambre, no me aparecen los 6 obillos de cuerda.
+Gracias tambien
+
+--- #4 · msg654100 · Sam 21 Fév 2009, 12:23 · agabi10
+[Citation de: Sheneyda le Sam 21 Fév 2009, 10:56]
+
+> Sí lo estoy mirando donde es y no me aparece nada mas que el alambre, no me aparecen los 6 obillos de cuerda.
+> Gracias tambien
+
+De nada, es que muchos de los bugs que he visto escritos aqui al final fueron porque la gente miraba donde no era y por si acaso siempre viene bien preguntar
+
+--- #5 · msg654179 · Sam 21 Fév 2009, 16:21 · Marsue (Modo)
+Hola,
+
+¿En la fabricación de objetos, que le indica cómo cuerdas en stock?
+¿Qué mensaje tienes cuando fabriques la cuerda?
+
+¿Puedes intentarlo de nuevo? En la fabricación de objetos :
+1-Mira la cantidad de cuerdas
+2-Mira la cantidad de hojas (pasando el ratón sobre la imagen de la hoja)
+3-Haga clic en la fabricación para producir una unidad de cuerda
+4-Mira de nuevo la cantidad de cuerdas
+5-Mira de nuevo la cantidad de hojas
+
+Y nos dicen el resultado de todo esto.
+
+--- #6 · msg654967 · Lun 23 Fév 2009, 11:48 · Sheneyda
+Tampoco funciona, he hecho cuerda y solo me sale la que acabo de hacer, los otros 6 ovillos nada.
+Y las hojas me las desconto porque tenia 96 hojas, hice 4 ovillos, me quedaron 56 hojas y no aparecieron los ovillos. Lo peor es que los 2 ovillos que tenía tampoco aparecieron.
+
+--- #7 · msg654975 · Lun 23 Fév 2009, 11:57 · agabi10
+Lo que Marsue te ha pedido es que le digas todos los resultados de todos los pasos (o eso he entendido yo), por ejemplo.
+
+1. Tengo 0 cuerdas
+2. Tengo 30 hojas.
+3. Hago 1 cuerda.
+4. Tengo 1 cuerda.
+5. Quedan 20 hojas.
+
+Es para ver si todo lo que ocurre es lo que debería ocurrir, ya que si hace algo extraño (por muy pequeño que sea) puede servir para encontrar el error y que no vuelva a ocurrir. Aunque es posible que sólo ocurra en unas circunstancias concretas (conozco una web en la que ocurría un error cada hora 56 de la semana y que tardaron en darse cuenta para arreglarlo meses porque la gente no daba exactamente los datos que les pedian)
+
+--- #8 · msg655048 · Lun 23 Fév 2009, 14:44 · Elliotte (Shaolanana)
+Sheneyda, Marsue pedía que vuelvas a hacer cuerda para ver si funciona o no. cuando no ha funcionado, ¿has tenido un mensaje de error? ¿o algo parecido?
+¿no habrás usado esa cuerda fabricando algo? (ropa, un objeto...)
+
+--- #9 · msg655529 · Mar 24 Fév 2009, 12:26 · Sheneyda
+[Citation de: Marsue le Sam 21 Fév 2009, 16:21]
+
+> Hola,
+
+> ¿En la fabricación de objetos, que le indica cómo cuerdas en stock?
+> R. Cuerdas en estock 0
+
+> ¿Qué mensaje tienes cuando fabriques la cuerda?
+> R. Ha fabricado "x" unidades de cuerda
+
+> ¿Puedes intentarlo de nuevo? R. Sí En la fabricación de objetos :
+
+> 1-Mira la cantidad de cuerdas
+> R. Unidades de cuerda 0
+
+> 2-Mira la cantidad de hojas (pasando el ratón sobre la imagen de la hoja)
+> R. Unidades de hoja 46
+
+> 3-Haga clic en la fabricación para producir una unidad de cuerda
+> R. Ha fabricado 4 unidades de cuerda.
+
+> 4-Mira de nuevo la cantidad de cuerdas
+> R. Unidades de cuerda 4
+
+> 5-Mira de nuevo la cantidad de hojas
+> R. Unidades de hoja 6
+
+> Y nos dicen el resultado de todo esto.
+
+> Como ves todo correcto, pero las otras 6 nada de nada y ahora las necesito
+
+Elliotte, no he utilizado la cuerda porque segun la fabrique desaparecio, mejor dicho, ni siquiera llego a aparecer, la fabrique porque la necesitaba y no pude usarla porque no estaba, ni la que acababa de hacer ni la que ya tenia, hecha, nada. Tube que gastar las hojas que me quedaban en volver a hacerla para poder fabricar lo que necesitaba. Gracias
+
+--- #10 · msg656410 · Jeu 26 Fév 2009, 12:57 · Sheneyda
+¿no hay solucion a mi problema?
+
+--- #11 · msg656446 · Jeu 26 Fév 2009, 14:29 · Elliotte (Shaolanana)
+se espera la respuesta de los desarrolladores. nosotros no podemos nada en el juego.
+
+--- #12 · msg657080 · Ven 27 Fév 2009, 21:41 · Sheneyda
+Entonces seguire esperando, muchas gracias
+
+--- #13 · msg658478 · Mar 03 Mar 2009, 10:49 · Sheneyda
+Me ha vuelto ha pasar otra vez lo mismo con las cuerdas, tenía 9 ovillos de cuerda, he fabricado 1, tenia que tener 10 en total y cuando he ido a fabricarme los calcetines me pone que me faltan objetos, ¡SORPRESA! LAS CUERDAS OTRA VEZ. y me han desaparecido las diez.
+Por favor intentad solicionarmelo lo antes posible, ya son 16 cuerdas las que me han desaparecido, no puedo hacer mas porque no me quedan hojas y no puedo comprarlas a haka porque necesito los puntos de aventura para pasar de nivel.
+Las 9 que tenia las compre a haka, en total le compre 20, no me parece justo que me desaparezca como si nada.
+
+--- #14 · msg667293 · Lun 23 Mar 2009, 16:52 · Rasdruk
+A mi tambien me ocurre lo mismo, es un problema de traducción.
+
+Las cosas que requieren "cordel" si te dira que dispones de dicho material, los objetos que pidan cuerda, te diraque no diponen de ese material.
+
+Por lo que he observado es un problema de traducciones. los objetos que dicen que requiere cuerda no puedes hacerlos porque lo que se fabrica es cordel no cuerda.
+
+Ejemplo:
+
+Pequeña red de pesca
+
+10 "cordel" 5 madera
+
+Caña de pescar
+
+5 madera 5 "cuerda" 1 anzuelo
+
+--- #15 · msg667318 · Lun 23 Mar 2009, 18:00 · bgg
+hola!! a mi me ocurre igual, y también dice que no tengo láminas de metal y tengo más de 1000, no lo entiendo, ayer me funcionaba.
+
+--- #16 · msg667437 · Lun 23 Mar 2009, 20:55 · Rasdruk
+Si es lo mismo que con la cuerda y cordel
+
+Laminas de metal - chapa.
+
+Por favor a ver si se puede corregir esto pronto que necesito hacer tela impermeable para poder subir de nivel y por culpa del bug no puedo.
+
+--- #17 · msg667439 · Lun 23 Mar 2009, 21:06 · lasuertes
+Eso eso, a ver si lo arreglan rápido, yo ya estaba desesperada porque no entendía porque en un sitio me ponía que tenía 50 de cordel y luego iba a fabricar y ponía que no tenía, claro en el otro sitio le llaman cuerda.
+
+Por favor, a ver si se soluciona pronto...que queremos subir de nivel jejeje

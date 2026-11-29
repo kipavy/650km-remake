@@ -1,0 +1,27 @@
+# Déconnexion automatique
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=62722.0
+messages: 4 (captures lues : 2)
+
+--- #0 · msg787276 · Lun 15 Mar 2010, 00:27 · Robine8
+Bonsoir,
+
+Depuis plusieurs jours maintenant, j'ai un problème de déconnexion automatique...
+
+Comme à l'accoutumée, lorsque je ne joue pas à 650km, je le laisse sur un onglet et quand j'y reviens après chaque heure, j'actualise ma page en cliquant sur "Jouer".
+
+Ce qui a pour conséquence depuis peu de me déconnecter et il me faut à nouveau saisir mes identifiants (qui sont retenus par le jeu et mon navigateur).
+
+Ce n'est pas bien grave en soi mais c'est gênant sur la plaisir et la fluidité du jeu.
+
+--- #1 · msg787292 · Lun 15 Mar 2010, 00:53 · mimi-25 (Shaolanana)
+Salut,
+
+Rien n'a été changé dans tes propriétés de PC relatives aux mots de passe ?
+
+--- #2 · msg787296 · Lun 15 Mar 2010, 01:12 · Robine8
+Absolument rien...
+
+--- #3 · msg798228 · Ven 26 Mar 2010, 03:20 · Angelstar (Grand stratéguerre de l'archipel)
+aucune modif sur le jeu pour la gestion des cookies, cela viens sans aucun doute de ta configuration de navigateur internet.

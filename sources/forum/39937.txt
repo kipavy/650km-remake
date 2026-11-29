@@ -1,0 +1,40 @@
+# [Résolu] ceinturon mal placé
+
+forum: Bugs Résolus
+source: http://forum.650km.com/index.php?topic=39937.0
+messages: 5 (captures lues : 1)
+
+--- #0 · msg531881 · Mer 30 Jui 2008, 00:58 · Erebos (Inahoori)
+Solidité: 40
+Un ceinturon de conquistador avec ses plaques protectrices.
+Solidité : 40 | Défense : 9
+
+Et pourtant il est dans les vêtements altérés. Je l'ai jamais équipé non plus.
+
+Pas grave mais bon quand vous pourrez regarder ca. J'ai testé le correcteur sans succès.
+
+--- #1 · msg531904 · Mer 30 Jui 2008, 08:13 · goyave
+bonjour,
+j'ai le meme probleme
+merci
+
+--- #2 · msg531907 · Mer 30 Jui 2008, 08:16 · Seven (Melanahbrico)
+je viens aussi de m'en rendre compte et l'explication est peut-etre dans la solidité de base "enregistrée" pour le ceinturon car quand on l'equipe, on lit 190% de solidité en cours.
+et pas 100%.
+bizz
+
+--- #3 · msg532141 · Mer 30 Jui 2008, 15:11 · TofClo (Mu-Karaho)
+Bonjour,
+
+J'ai gagné une ceinture de conquistador dans la salle des cadavres.
+Hier elle était dans mes "vêtements" et aujourd'hui elle est dans mes "vêtements altérés".
+Je ne comprends pas car je ne l'ai pas utilisé et sa solidité est à 40 soit 100% de sa solidité initiale.
+
+Je voudrais savoir si c'est un bug ou non et si cela est modifiable même si ce n'est pas bien grave en soit.
+
+Merci d'avance.
+
+--- #4 · msg532146 · Mer 30 Jui 2008, 15:13 · Angie (Shibari d'Enfer)
+topic fusionné avec un topic déja existant
+
+meric de lire les titres des topic existant avant d'en créer de nouveaux

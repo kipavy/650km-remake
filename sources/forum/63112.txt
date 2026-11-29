@@ -1,0 +1,21 @@
+# Affichage défense
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=63112.0
+messages: 1 (captures lues : 1)
+
+--- #0 · msg792882 · Ven 19 Mar 2010, 21:18 · Orq64 (Inahoori)
+Rien de méchant, je veux juste signaler un truc bizarre.
+
+J'avais comme objectif un tatou à tuer. Connaissant le chiffre d'attaque peu élevé de la bête, je me suis déséquipé complètement pour ne garder qu'une hache de cérémonie. Les caractéristiques qui se sont alors affichées autour de l'équipement de mon perso étaient celles-ci :
+
+Attaque : 120 - Défense : -15
+
+J'ai quand même lancé le combat, en me demandant si j'allais perdre par exemple 18 points de santé si l'animal attaquait avec une puissance de 3.
+J'ai constaté qu'il n'en était rien, puisqu'avec cette attaque je n'ai perdu que 3 points.
+
+L'affichage de mes caractéristiques sur la page du combat indique bien une défense égale à 0.
+
+Si à l'occasion ce peut être fait facilement, ce serait sympa de corriger ce léger "défaut" d'affichage sur l'image de la tenue équipée.
+
+N'hésitez pas à déplacer ce topic vers la section la plus appropriée : bugs ou suggestions/améliorations.

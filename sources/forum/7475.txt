@@ -1,0 +1,640 @@
+# [650km V2] Et si on testait?
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=7475.0
+messages: 122 (captures lues : 3)
+
+--- #0 · msg199241 · Jeu 31 Mai 2007, 00:11 · Tourix (Administrateur)
+Bonsoir ou bonne nuit à tous,
+
+Après moult péripéties dues à des serveurs et autres orages tumultueux. Après reconfiguration et mis en place (en cours) de procédures de sauvegardes automatiques. Après beaucoup de mois de développement intensifs jusqu'à sentir mauvais sous les bras. J'ai la joie de vous demander, avant d'aller me coucher, de nous aider dans la dernière étape de la dernière ligne droite de la fin du développement de la V2: est-ce que vous pouvez nous trouver les bugs qui n'ont pas encore été trouvés par nos vaillants, fiers, courageux et sans reproche alpha et beta testeurs privés ?
+
+Pour cela, c'est très simple mais voici les quelques règles du jeu :
+
+Il faut vous inscrire et partir de 0
+Vous démarrez avec 250 sachets de thé
+Merci de reporter les bugs sur le forum (un seul bug par topic et inversement, un seul topic pour le même bug)
+Pour les reports de bug, merci d'être explicite, d'indiquer votre système d'exploitation, votre navigateur, sa version et un ou plusieurs screenshots
+Il est possible que les comptes soient remis à 0 pendant la beta si la découverte de certains type de bugs le justifie.
+
+Et maintenant?
+
+rien pour le moment, juste ça : http://beta.650km.com
+
+--- #1 · msg199244 · Jeu 31 Mai 2007, 00:17 · rapadonf (Major Geek)
+Un grand merci à toi qui te travailles encore bien tard.
+
+Enfin le bout du tunnel on dirait
+
+--- #2 · msg199733 · Jeu 31 Mai 2007, 13:21 · Maddi (Phi-Karaho)
+Bravo a vous !
+C'est la derniere ligne droite courage !!
+
+(Sinon j'ai encore le bestiaires que j'avais fait pour la beta privée... Donc si ca interresse ??)
+
+--- #3 · msg199737 · Jeu 31 Mai 2007, 13:23 · PhilouZ (Graphiste d'Omegames et surtout de 650km)
+Non ça tu va le garder pour toi je pense !
+
+--- #4 · msg199743 · Jeu 31 Mai 2007, 13:26 · Gwena (Melanahbrico)
+dernière étape avant d'avoir nos vrai comptes en V2 ...
+encore bravo pour l'avance du lancement de la béta, on est pas encore en juin mais le 31 mai
+
+nan plus sérieusement cette nouvelle version du jeu est vraiment super sympa, c'est du supr boulot =D =D
+
+--- #5 · msg199744 · Jeu 31 Mai 2007, 13:26 · Touki (Inahoderi)
+et vous pensez vraiment qu'il va pas y avoir de spoil? vous êtes optimistes
+
+--- #6 · msg199746 · Jeu 31 Mai 2007, 13:28 · Looping (Modérateur)
+Les bugs, c'est dans la section bugs...
+
+--- #7 · msg199750 · Jeu 31 Mai 2007, 13:36 · smach34 (Inahoori)
+Yeahhhhh je suis dessus mais je suis sur que les beta et alpha testeur ont bien fais leur boulot
+
+--- #8 · msg199762 · Jeu 31 Mai 2007, 13:42 · albizia78 (Phi-Karaho)
+je fais une annonce amis (hé oui encore ce cher objectifs amis) venez au crash nord cherchez vos amis s'il vous plaît.... =D
+
+--- #9 · msg199769 · Jeu 31 Mai 2007, 13:45 · ozils (Inahoderi)
+=D
+Bon ben c'est parti, découverte, et chasse aux éventuels bugs.
+
+Merci à vous, c'est génial!
+(vous êtes des super-héros? )
+
+--- #10 · msg199773 · Jeu 31 Mai 2007, 13:45 · Touki (Inahoderi)
+Moi je suis dans le coma je teste ^^ on va voir s'il dure bien 4h ^^
+
+--- #11 · msg199778 · Jeu 31 Mai 2007, 13:48 · smach34 (Inahoori)
+On est tous sur la meme ile pour beta tester j'imagine???
+
+--- #12 · msg199779 · Jeu 31 Mai 2007, 13:48 · Maddi (Phi-Karaho)
+Tout comme Albizia je vous attend au crash nord ^^
+
+Smasch -> Oui tous sur Shaolan
+
+--- #13 · msg199781 · Jeu 31 Mai 2007, 13:49 · Touki (Inahoderi)
+Vi on est tous sur Shaolan ^^
+
+--- #14 · msg199784 · Jeu 31 Mai 2007, 13:50 · smach34 (Inahoori)
+moi je suis au crash sud
+
+raté
+
+--- #15 · msg199860 · Jeu 31 Mai 2007, 14:37 · Inachis (Invité)
+Petite question : on ne trouve plus les livres du niveau 1 du premier coup avec la V2 ?
+
+Raison de ma question : j'ai parcouru toutes les cases de l'île une première fois, comme j'avais 16 cases maritimes et qu'il n'y en a que 15 sur Shaolan, j'ai reparcouru la carte en essayant de trouver celle qui me manquait. J'ai coché à nouveau toutes les cases, mais j'ai rien trouvé !
+Après un deuxième tour complet, et une petite pause, je me reconnecte, et là le livre apparait dans mon inventaire !
+Yes !
+mais je n'ai pas vu sur quelle case il a été trouvé.
+
+--- #16 · msg199864 · Jeu 31 Mai 2007, 14:40 · Looping (Modérateur)
+Il se peut qu'il y ait des évènements qui fassent que le livre n'est pas trouvé. Si il se trouve sur la case de la carte de trésor par exemple. Tu trouves la carte, mais pas le livre. As-tu trouvé ta carte ? Si ce n'est pas le cas, je te suggère de poster ce truc dans la section bugs.
+
+--- #17 · msg199867 · Jeu 31 Mai 2007, 14:44 · Inachis (Invité)
+En effet, j'ai trouvé la carte lors de mon premier passage ! mais le livre n'était pas encore dans mes objectifs
+
+--- #18 · msg199869 · Jeu 31 Mai 2007, 14:48 · Angelstar (Grand stratéguerre de l'archipel)
+donc c'est normal que tu ne l'ai pas trouvé
+
+--- #19 · msg199870 · Jeu 31 Mai 2007, 14:55 · Looping (Modérateur)
+[Citation de: Inachis le Jeu 31 Mai 2007, 14:44]
+
+> mais le livre n'était pas encore dans mes objectifs
+
+Même avec ça, Angel ?
+
+--- #20 · msg199871 · Jeu 31 Mai 2007, 14:56 · Angelstar (Grand stratéguerre de l'archipel)
+bah il ne peux pas trouver le livre s'il ne fait pas parti de ses objectifs
+
+--- #21 · msg199872 · Jeu 31 Mai 2007, 14:57 · Lline (Bibliothécaire)
+(elle)
+
+Miss, tu as fait 2 tours de carte à partir du moment où le livre était dans tes objectifs ou pas?
+
+--- #22 · msg199874 · Jeu 31 Mai 2007, 14:58 · mateo95 (Inahoori)
+On dirait qu'il y a du monde qui joue, car ça lag à mort, mais bon c'est normal, on continuera la visite plus tard !
+
+--- #23 · msg199875 · Jeu 31 Mai 2007, 15:01 · bullrot
+slt a tous un petit problème j arrive pas a m connecté a la bêta un petit coût de main serait cool merci d'avance bon jeu a tous +++
+
+--- #24 · msg199876 · Jeu 31 Mai 2007, 15:02 · bastet881
+oui moi aussi c'est lent 1/2 h pour faire une ligne sur la carte et la je pouvais plus y retourne
+je recommencerai plus tard
+
+--- #25 · msg199877 · Jeu 31 Mai 2007, 15:03 · sarahdut
+waaaaah trop bien merci merci merci
+mais oui ca pédale un peu !!!
+
+--- #26 · msg199878 · Jeu 31 Mai 2007, 15:03 · Inachis (Invité)
+Effectivement, dès que le livre a été dans mes objectifs, j'ai fait un tour de la carte complètement. Comme j'ai pas trouvé ce livre, j'ai compté les cases maritimes, j'en avais 16. J'ai demandé à d'autres joueurs combien il y en avait, on m'a dit 15, puis on m'a dit 16 !
+J'ai continué à chercher pour trouver la case qui me manquait, et j'ai refait un tour complet aussi.
+Au bout d'un moment, j'en ai eu marre. J'ai arrêté. Quand je me suis reconnectée, le livre était dans mon inventaire.
+
+--- #27 · msg199881 · Jeu 31 Mai 2007, 15:08 · Angelstar (Grand stratéguerre de l'archipel)
+ok, il se peux que tu ai parcouru toute une ligne sans t'appercevoir que tu l'avais trouvé, normalement dès que tu trouve un livre, il disparait de la zone d'objectif restant, c'est visible assez rapidement en général.
+
+--- #28 · msg199886 · Jeu 31 Mai 2007, 15:14 · Inachis (Invité)
+Ben justement, je trouve ça bien d'avoir les objectifs manquant en première *page, et c'est comme ça que je voyais que le livre était toujours pas trouvé !
+Mais t'en fais pas, ce doit être parce qu'on est toute une ruée à surfer en même temps qu'il faut du temps pour que certains trucs apparaissent ;-)
+Là maintenant, j'avais les 100 tissus pour faire une veste, il m'a fallu un temps impossible pour pouvoir afficher la page de fabrication d'objets.
+Donc, ce doit être la faute au succès trop grand
+
+--- #29 · msg199888 · Jeu 31 Mai 2007, 15:18 · Angelstar (Grand stratéguerre de l'archipel)
+oui la beta ouverte est aussi là pour que nous optimisions la fluidité du jeu dans son ensemble
+
+--- #30 · msg199901 · Jeu 31 Mai 2007, 15:54 · lutine28
+Alors il nous est arrive un truc de fou aujourd'hui,
+Un collegue et moi testons la beta de la V2 et hop, je me logue avec mon compte et que vois : le sien de compte avec son pseudo et ce qu'il a fait !
+J'ai trouve cela tres bizarre !
+
+--- #31 · msg199906 · Jeu 31 Mai 2007, 16:18 · Codexxx2
+[Citation de: Angelstar le Jeu 31 Mai 2007, 15:18]
+
+> oui la beta ouverte est aussi là pour que nous optimisions la fluidité du jeu dans son ensemble
+
+Et bien je crois que toutes les conditions sont requises... ça rame ! Mais je viens d'y passer 1 heure sans décoller tellement j'aime : plus clair, le paysage qui change en haut en fonction des déplacements... un bonheur !
+Des plus vraiments bien pour le jeu : l'énérgie qui diminue c'est logique, l'actualisation en temps réel des objectifs en fonction des ressources c'est top. En revance je regrette beaucoup la visualisation permanente des ressources car quand on fait plusieurs trucs à la fois c'est indispensable. C'est pour l'instant le seul bémol à cette maginfique V2.
+
+Bravo et merci.
+
+--- #32 · msg199916 · Jeu 31 Mai 2007, 16:43 · SEUL (Mokonaka)
+Les animations sont superbes, les dessins sont tout zolis, les nouvelles fonctions de la pages principales sont géniales,.....
+
+Un seul truc négatif pour l'instant, lorsqu on boit l'eau du recup, il n y a aucun symbole pour nous dire qu on a deja effectué l'action de "Se désaltéré". C'est dommage mais pas grave
+
+--- #33 · msg199917 · Jeu 31 Mai 2007, 16:44 · smach34 (Inahoori)
+Bah moi il doit y avoir trop de monde il va super lentement...
+comme si j'avais une connexion 56Ko
+
+--- #34 · msg199920 · Jeu 31 Mai 2007, 16:55 · SEUL (Mokonaka)
+J ai une petite question pour Angelstar. ^^
+
+Comment se fait il que ca rame plus sous la V2 que sous la V1 ? A ce moment précis, il y a 90 connectés de plus a la V1 qu a la V2 et ca ne rame pas sur la V1!
+
+Le serveur de la V2 beta est plus lent que celui de la V1 ou bien c est le meme ?
+
+Merci d'avance pour ces précisions
+
+--- #35 · msg199932 · Jeu 31 Mai 2007, 17:25 · Tourix (Administrateur)
+Parce que la V2 est encore en beta, et justement la beta c'est fait pour identifier et résoudre ce genre de choses
+
+--- #36 · msg199934 · Jeu 31 Mai 2007, 17:27 · SEUL (Mokonaka)
+Ah ok. Merci
+
+--- #37 · msg199938 · Jeu 31 Mai 2007, 17:28 · 333kalissia
+mais le compte qu'on avais sur la version 1 va être annulé aussi...
+
+--- #38 · msg199939 · Jeu 31 Mai 2007, 17:29 · SEUL (Mokonaka)
+Nop. Il va etre migré sur la V2 finale prochainement
+
+--- #39 · msg199940 · Jeu 31 Mai 2007, 17:29 · Looping (Modérateur)
+[Citation de: Codexxx2 le Jeu 31 Mai 2007, 16:18]
+
+> En revance je regrette beaucoup la visualisation permanente des ressources car quand on fait plusieurs trucs à la fois c'est indispensable.
+
+Une alternative est à l'étude...
+
+--- #40 · msg199942 · Jeu 31 Mai 2007, 17:30 · 333kalissia
+ha j'ai eu peur! merci!!
+en tout cas je n'arrive pas à y jouer à la version béta...
+
+--- #41 · msg199944 · Jeu 31 Mai 2007, 17:31 · SEUL (Mokonaka)
+[Citation de: Looping le Jeu 31 Mai 2007, 17:29]
+
+> [Citation de: Codexxx2 le Jeu 31 Mai 2007, 16:18]
+
+> > En revance je regrette beaucoup la visualisation permanente des ressources car quand on fait plusieurs trucs à la fois c'est indispensable.
+
+> Une alternative est à l'étude...
+
+Tant de mystere
+
+A ce propose, V2 beta inaccessible actuellement
+
+--- #42 · msg200033 · Jeu 31 Mai 2007, 19:27 · mute (Phi-Karaho)
+Bonjour tout le monde, donc je m'y mets aussi
+connexion très très lente, ce qui ne m'a pas empêché de rester scotchée devant mon écran (oh les papillons qui voletent, c'est meugnon) de m'apercevoir que je ne perdais d'énergie qu'en déplacement et pas dans l'action ( "ramasser des fruits") je suppose que c'est un bug
+et puis, après un déplacement, j'ai eu ça :
+[image http://img77.imageshack.us/img77/8755/rapporterreur20h05copielu0.jpg]
+comme je ne connaissais je vous en fais profiter, des fois que ...
+et je suis sur Firefox 2.0.0.4, des fois que aussi
+Voilou, sinon ça fait plaisir de la voir enfin cette V2 (même en béta) merci tout plein à toute l'équipe
+
+--- #43 · msg200039 · Jeu 31 Mai 2007, 19:31 · Lline (Bibliothécaire)
+C'est normal pour le moment la beta a été suspendue pour quelques réglages. Vous en faites pas, ça reviendra.
+
+--- #44 · msg200052 · Jeu 31 Mai 2007, 19:44 · mateo95 (Inahoori)
+Moi j'ai réussi a avoir -10 en énergie mdr, et aussi des petit bug, des feuilles ramassé et non contabilisé, mais bon c'est pas grave, avec 250 sachet de thé, j'ai le droit a quelques bug
+
+--- #45 · msg200064 · Jeu 31 Mai 2007, 19:52 · Ayana
+Les bugs que j'ai noté :
+
+- l'énergie à -5%
+- la croix rouge signalant la position sur la carte à 1 case de retard.
+- l'inventaire dans lequel les images (et les liens) des différentes rubriques n'apparaissent pas à chaque fois.
+- la lenteur d'escargot neurasthénique
+
+--- #46 · msg200069 · Jeu 31 Mai 2007, 20:00 · Maddi (Phi-Karaho)
+[Citation de: Tourix le Jeu 31 Mai 2007, 00:11]
+
+> Merci de reporter les bugs sur le forum (un seul bug par topic et inversement, un seul topic pour le même bug)
+
+Mettez vos bug dans la section bug se sera plus simple pour les dev de les voir
+
+--- #47 · msg200100 · Jeu 31 Mai 2007, 20:37 · nounou4 (Inahoderi)
+j'arrive pas a validée mon inscription même en inscrivant le lien manuellement j'aurais bien aimé la testé moi la V2
+
+--- #48 · msg200120 · Jeu 31 Mai 2007, 21:05 · lc5 (Phi-Karaho)
+me too nounou! lu plus haut : ils réajustent..... patience et encore patience!!!
+
+--- #49 · msg200158 · Jeu 31 Mai 2007, 21:48 · Tyrael (Mokonaka)
+La patience est une vertue.
+J'ai vraiment hate de pouvoir essayer cette béta !
+
+--- #100 · msg203529 · Lun 04 Jun 2007, 12:26 · allan1994
+la V est super mais il y a quelque chose qui est nul:sur la section"JOUER" on ne voi pas combien on a de bois piere etc...
+On ne pourrait pas regler sa?
+
+--- #101 · msg203534 · Lun 04 Jun 2007, 12:31 · smach34 (Inahoori)
+Si tu lisais les commentaire d'avant, c'est quelques choses qui a été signaler et une alternative devrait etre mise en place
+
+Soyons patiens
+
+--- #102 · msg203551 · Lun 04 Jun 2007, 12:55 · mute (Phi-Karaho)
+Est ce qu'il y aura une session de ruines en bêta V2 ? Juste histoire de tester évidemment...
+Je me demandais également si les plantes collectées uniquement sur les ruines seront présentées dans l'onglet des ressources de bases de l'inventaire comme en V1, et si c'est le cas pourront-elles être différenciées.
+Paske là le classement par ordre alphabétique tout mélangé avec les ressources de base, c'est pas top, on passe son temps sur la molette.
+Ben oui + on en a, + on en veut ...
+
+--- #103 · msg203788 · Lun 04 Jun 2007, 17:51 · lutine28
+J'ai un petit soucis avec le port 9080, la societe ou je travaille ne laisse pas passer ce port, j'espere que c'est jsute pour la Beta et qu'apres la migration nous pourrons jouer sur le port normal
+
+En tout cas j'ai joue chez moi et c'etait tres sympa !
+
+--- #104 · msg203789 · Lun 04 Jun 2007, 17:53 · Camisole (Melanahnis)
+Travail au lieu de jouer !
+
+--- #105 · msg203790 · Lun 04 Jun 2007, 17:54 · Looping (Mokona ModerA-Team)
+Oui, ce port là, c'est temporaire.
+
+--- #106 · msg204000 · Lun 04 Jun 2007, 22:50 · catoche
+bon moi aussi j'ai à peu près les mêmes bugs :
+
+énergie jusqu'à -15%
+des feuilles ou du bois qui ne se comptabilise pas
+j'avance d'une case et je reste à la même place (parfois il faut cliquer 2 ou 3 fois pour avancer d'une case)
+- en avançant d'une case je perds 15% d'énergie au lieu de 5
+- ah oui, le logiciel ne semble pas bien calculer : j'étais à 43, j'ai ramassé plus de 50 feuilles et je me suis retrouvée avec 41 feuilles sans que je fasse quoi que ce soit ou du genre 10 + 14 = 13
+
+sinon le graphisme est agréable
+
+--- #107 · msg204020 · Lun 04 Jun 2007, 23:09 · zazaboum (Inahoderi)
+[Citer]
+
+> énergie jusqu'à -15%
+
+Je ne pense pas que cela soit vraiment un bug. Je trouve même ça pratique et quand tu recharges avec du thé tu verras que tes -15% sont décomptés.
+
+Enfin c'est à confirmer pour le non-bug.
+
+--- #108 · msg204038 · Lun 04 Jun 2007, 23:40 · Flashe85 (Mokonahiné)
+euh, on peut descendre beaucoup plus bas que -15%
+dans mon cas, je suis allée jusqu'à -550% donc là c'est un bug...
+
+--- #109 · msg204046 · Lun 04 Jun 2007, 23:46 · mumudelg
+je n'ai pas vu si on en parle ailleurs:
+
+la version béta devrait durer +/- combien de temps? (me réjouis d'y être a fond )
+
+--- #110 · msg204054 · Lun 04 Jun 2007, 23:50 · PhilouZ (Graphiste de 650km et)
+Plus très longtemps si on fini bien le boulot commencé ce qui a l'air d'être le cas
+
+Et oui ce sont des bugs, mais bientôt ils ne seront plus que souvenirs
+
+--- #111 · msg204063 · Lun 04 Jun 2007, 23:59 · mumudelg
+en effet je confirme : tres bon boulot à tous ceux qui bossent la dessus
+
+--- #112 · msg204159 · Mar 05 Jun 2007, 08:22 · Tavia (Inahoderi)
+J'ai un objectif assez spécial a remplir pour atteindre le N15, a savoir tuer 3 belettes alors je chasse, je chasse et je chasse encore, des animaux j'en tue plein, mais pas de belette, comment fait-on pour tuer un animal spécifique, j'ai jamais eu ça dans la V1 c'est nouveau?
+
+Je précise que je chasse dans la plaine là ou il y est sencé avoir des belettes.
+
+--- #113 · msg204169 · Mar 05 Jun 2007, 08:45 · Singlar (Inahoderi)
+J'ai aussi un objectif de ce type (mais pas avec des belettes) au niveau 10 et c'est effectivement pas de la tarte.
+
+La question que je poserais serait de savoir si le recensement de la faune sur Shaolan V2 est le même que sur Shaolan V1 et si on peut se fier sur les lieux de vie des bestioles.
+
+--- #114 · msg204199 · Mar 05 Jun 2007, 09:24 · lylyrian
+J'aimerais bien savoir comment marche la betaV2 aujourd'hui... En fait depuis hier j'essaie de me connecter (et de sortir de ma pause ), mais après la page où on se connecte, plus rien. La page est introuvable. J'peux même pas enlever ma pause
+Est-ce que c'est simplement l'hebergement qui a un souci, ou un bug lié à la pause ? Là, il y avait parait-il 70 personnes en ligne : je ne devrais pas avoir de souci.
+Ca marchait à peu près vendredi... Comme tout le monde quoi !
+
+--- #115 · msg204204 · Mar 05 Jun 2007, 09:30 · Lline (Bibliothécaire)
+Tu t'es mis en pause quand?
+
+--- #116 · msg204289 · Mar 05 Jun 2007, 11:22 · lylyrian
+Vendredi matin... vers 8h. Bonne remarque, donc, ma pause n'est pas fini (il me manque 4-5 h là si je me trompe pas).
+Mais je n'ai même pas accès à la page qui indique qu'on est en pause. tout simplement, après avoir entré mon login et mon mot de passe, y'a plus rien. Un conflit d'interet dans les requetes ?
+
+Une fois ma pause finie je retente, on verra...
+
+--- #117 · msg204854 · Mar 05 Jun 2007, 18:44 · Hinata Hyuuga (Inahoderi)
+J'ai remarqué qu'on tombait beaucoup plus souvent malade dans la V1 maintenant , avec des nouvelles maladies d'ailleurs ^^ Non content de bosser sur V2 , vous rectifiez la V1 ... Bande de perfectionnistes !
+
+--- #118 · msg205113 · Mar 05 Jun 2007, 23:36 · Flashe85 (Mokonahiné)
+je pense que c'est surtout qu'avant, les maladies à la MAJ avaient été désactivées (enfin il me semble)
+
+les devs ne doivent plus toucher à la V1 ... d'autant que la sortie de la V2 est proche
+
+--- #119 · msg205195 · Mer 06 Jun 2007, 00:18 · Athor
+ils avaient désactivé les maladies en fait - mais ils les ont réactivées depuis, ça fait un petit moment déjà!
+
+--- #120 · msg205309 · Mer 06 Jun 2007, 08:21 · nounette82
+aie aie aie
+
+--- #121 · msg205310 · Mer 06 Jun 2007, 08:25 · nounette82
+Moi j'arrive pas a passer au niveau 4 parceque j'ai trouvé le livre d'armes mais qu'il reste dans mes objectifs. Je verifie et il est bien dans mon inventaire mais il ne part pas de mes objectifs affichés sur la version B... Snioupff, kes ke je fais???
+
+--- #122 · msg205361 · Mer 06 Jun 2007, 10:07 · Lline (Bibliothécaire)
+Je crois malheureusement qu'il te faut te désinscrire et recommencer...
+
+--- #123 · msg205534 · Mer 06 Jun 2007, 13:31 · crococaro
+bonjour a tous
+
+moi dans mes objectifs je dois avoir un élastique mais vu que les ruines ne sont pas ouverte dans la V2 je ne peux pas avoir les élements pour en fabriquer un ...
+a moins que les plantes peuvent maintenant se trouver en dehors des ruines ?
+
+--- #124 · msg205623 · Mer 06 Jun 2007, 15:05 · Tavia (Inahoderi)
+Moi aussi je suis bloquée depuis plusieurs jours à cause des belettes
+
+--- #125 · msg205905 · Mer 06 Jun 2007, 21:00 · Hinata Hyuuga (Inahoderi)
+Je ne sais pas si ça aidera les devs , mais j'ai remarqué que de nombreux membres devaient se réinscrire parce qu'il ne trouvaient pas leur livre , moi pour l'instant j'ai l'effet inverse : j'ai recu des ressources et un livre de niveau I que je n'ai jamais cherché ni trouvé ( j'en suis au livre de chasse et on m'a attribué le livre de pêche en bonus )
+
+--- #126 · msg206090 · Jeu 07 Jun 2007, 00:52 · lonelie (Inahoderi)
+Bonsoir!
+Je trouve la V2 vraiment super,bravoooooo!!!
+Jusqu'à présent j'avais pas trop de problèmes pour jouer,mis à part les bugs déjà énumérés.Mais là je suis bloquée....arf
+On me demande pour passer au niveau 14 de construire,alors que c'est déjà fait.Et mon niveau de "Faim" ne monte pas bien que je mange je mange et je mange.Au contraire,il baisse.Je vais mourir de faim lol
+Je suis affamée,amochée,j'attire les mouches et j'ai la gorge sèche
+Mais le test était vraiment sympa!!!
+
+--- #127 · msg206280 · Jeu 07 Jun 2007, 12:10 · PhilouZ (Graphiste de 650km et)
+Merci de laisser vos avis ici, mais pour les bugs, on a une section dédiée pour ça !
+
+--- #128 · msg206338 · Jeu 07 Jun 2007, 13:13 · Bigbentem (Inahoori)
+Merci pour cette Béta publique c'est une plaisir bon je suis un peu frustré parce que mon proxy au taf ne veux pas aller sur le port que vous avez défini donc peu de temps de jeux mais le peu que je fais me plait, je ne doute pas que une fois tout les petites coquilles corrigés (courrage aux développeur la tache est lourde mais les remerciement et notre admiration sera éternel) la version final serra un bonheure et surtout relancera le jeux, s'il en avait encore besoin .
+
+Donc un grand merci à tous
+
+--- #129 · msg206847 · Jeu 07 Jun 2007, 22:08 · ozils (Shaolanana)
+J'passais juste pour dire que j'ai été émerveillée de voir tous ces "résolu" côté bug... *___*
+J'suis même allée lire chaque message de Mohicane, tous ses "Bug résolu", "C'est résolu", "Je pense que c'est réglé", c'est magnifique.
+
+On sent que la fin approche, que vous avez fait et faites un boulot monstre, et tout ça pour nous donner un truc qui sera génial au final.
+Merci.
+
+--- #130 · msg206875 · Jeu 07 Jun 2007, 22:41 · DragoonWise (Inahoori)
+Oui, la bêta répond bien là je trouve. Beaucoup de bugs ont été corrigés.
+Bravo à l'équipe de devs.
+
+--- #131 · msg206879 · Jeu 07 Jun 2007, 22:47 · Tyrael (Mokonaka)
+Ouai pareil lol ça m'a fait trop plaisir tout ces résolu
+
+Et c'est vrai que j'ai constaté aucun nouveau problème depuis
+
+Je viens aussi de remarquer la super carte indiquant notre position, celle du campement, des piège pour la chasse et la pêche, ainsi que "B-3" au lieu de "2-3" (je trouve que ça va facilité le repérage d'amis sur le plan ) et puis l'aspect poussièreux, l'aspect d'un vrai carte de pirate quoi (TMC Powa ) c'est tout bonnement magnifique
+
+J'aime 650 et son équipe
+
+--- #132 · msg206930 · Jeu 07 Jun 2007, 23:30 · PhilouZ (Graphiste de 650km et)
+hé hé hé
+
+Je vous l'avais bien dit que chaques problèmes seraient réglés en leur temps et que pour le moment c'était l'optimisation pour la lenteur et les bugs.
+
+C'est pas fini on a encore du boulot (et les claviers piannottent sévères derrière moi ) mais on va y arriver grace à vos remarques et débuggages ! ; )
+
+Merci à vous de continuer à béta-tester pour qu'on sorte le jeu sans bug dans les délais les plus courts. ^^
+
+--- #133 · msg207229 · Ven 08 Jun 2007, 08:28 · Titouan (Mu-Karaho)
+Pas un bug ni un avis mais juste une petite question que je n'ai pas vu évoquer :
+Les cases terrestres et maritimes sont-elles les mêmes sur Shaolan V1 et Shaolan V2 ?
+Une case m'est inaccessible sur V2 alors que j'y vais très bien sur V1.
+
+--- #134 · msg207257 · Ven 08 Jun 2007, 09:30 · smach34 (Inahoori)
+effectivement, je ne connais pas shaolan V1 mais une case terrestre est devenu marine dans la V2
+
+--- #135 · msg207261 · Ven 08 Jun 2007, 09:40 · Titouan (Mu-Karaho)
+Merci
+
+--- #136 · msg207289 · Ven 08 Jun 2007, 10:16 · Angelstar (Grand stratéguerre de l'archipel)
+concernant la cartographie nous allons remettre exactement la même que dans la V1, juste un petit réglage de dernière minute et ce sera bon (imaginez qu'un survivant ai posé son campement là, il vas nager avec les poissons dans la V2 )
+
+--- #137 · msg207794 · Sam 09 Jun 2007, 05:00 · jarez
+Bonjour,
+Je l'ai déja indiqué, j'ai le plus grand respect pour le travail de l'équipe qui a developpé la V2,
+Respirez !
+Mais ...
+Dans l'état des choses, cette version est totalement inexploitable. Heureusement que la V1 est toujours là avec son excellent concept.
+Critiquer le travail des autres est trés facile, mais en temps qu'utilisateur, je dois avouer que je n'ai plus du tout envi d'aller dans le monde de la V2.
+Amitiés à tous.
+
+--- #138 · msg207819 · Sam 09 Jun 2007, 09:24 · Michel Delamarne (Inahoori)
+Cette section est normalement réservée aux bugs et déjà assez chargée en ce moment ... mais bon ...
+
+Déjà il faudrait étoffer ta critique ... si j'ai bien compris ce qui te dérange c'est que ce soit "totalement inexploitable" ?? A cause de quoi ?? Des multiples bugs ??
+Il faut bien comprendre que le but d'une version béta est avant tout de tester et traquer les bugs et non de jouer ...
+L'ensemble des bugs seront corrigés pour la version finale (et beaucoup ont déjà été corrigés sur la béta) et ce moment là le jeu ne sera plus "inexploitable" ...
+Patience ...
+
+--- #139 · msg207826 · Sam 09 Jun 2007, 10:00 · Schorkette (ModoZen)
+oui c'est une version béta, pleine de bugs, et puis rien ne t'oblige à aller tester
+
+(je déplace....)
+
+--- #140 · msg207916 · Sam 09 Jun 2007, 13:38 · Looping (Mokona ModerA-Team)
+Et moi je ferme fusionne ^^
+
+C'est normal que la V2 soit inexploitable, c'est une version beta. Si elle était parfaite et prête à l'utilisation, ça serait pas une beta ^^
+
+--- #141 · msg207945 · Sam 09 Jun 2007, 15:36 · voilalesoleil
+Bonjour à tous,
+
+Je sais que je ne suis pas au bon endroit pour ce message et je m'en excuse par avance mais je ne savai pas trop où le caser.
+
+Je voulais en tant que joueur de la V1 donner mon avis et mon sentiment sur la V2 que j'ai testé ce jour.
+
+Tout d'abord bravo pour le déceloppement qui est très bon.
+
+Cependant malgré les points positifs (visualisation des objectifs directement sur la première page par exemple), j'ai noté deux points négatifs :
+
+- le fait de plus voir son inventaire sur la page de jeu principal
+- la partie concenrant la nourriture toujours sur cette première page ne me semble pas forcément très utile.
+
+Sinon je trouve que cela rame pas mal, dû à la version Beta ?
+
+Voilà pour le moment après 10 minutes de jeu et mes premières impressions.
+
+A votre disposition pour plus d'explication.
+
+--- #142 · msg207964 · Sam 09 Jun 2007, 16:39 · Looping (Mokona ModerA-Team)
+[Citation de: voilalesoleil le Sam 09 Jun 2007, 15:36]
+
+> Je sais que je ne suis pas au bon endroit pour ce message et je m'en excuse par avance mais je ne savai pas trop où le caser.
+
+Voilà qui est fait...
+
+[Citer]
+
+> - le fait de plus voir son inventaire sur la page de jeu principal
+
+Cela fait partie des choses qui seront ré-étudiées après la sortie de la V2.
+
+[Citer]
+
+> - la partie concenrant la nourriture toujours sur cette première page ne me semble pas forcément très utile.
+
+Je dirais le contraire. Quand tu viens de rencontrer une bestiole qui t'a couté quelques points de vie, tu peux rapidement remonter ta santé...
+
+--- #143 · msg207996 · Sam 09 Jun 2007, 18:16 · missmelpi
+moi j'adore le v2, bon ok ya des bugs, mais c'est normale le monde ce fait pas en un jour.
+
+felicitation a ceux qui font et planche sur la v2
+
+et question, c'est pour quand la sortie reel? j'ai hate
+
+--- #144 · msg210433 · Mer 13 Jun 2007, 12:15 · Singlar (Inahoderi)
+Je viens de franchir enfin un niveau après avoir eu un mal de chien à trouver trois satanées bestioles (4 à 5 jours de quête tout de même !).
+
+Deux remarques par rapport à mes nouveaux objectifs personnalisés (c'est bien ça ?) :
+
+1) il m'est demandé de tuer 5 bestioles dont je tairai le nom mais il est indiqué que j'en ai déjà tué deux ce qui me semble véridique mais c'était précédemment....
+
+Celà veut-il dire qu'il y a une comptabilité de nos chasses ?
+
+2) il m'est demandé de fabriquer des objets pour lesquels j'ai bien la notice. Cependant je ne peux le faire car je n'ai ou bien pas les éléments (certains trouvables dans les ruines) ou bien je suis encore incapable de fabriquer ces éléments.
+
+Celà impliquerait donc qu'il me faille trouver d'abord les livres adéquats. Est-ce voulu ? Si c'est le cas ça ne me dérange pas mais pffft ça risque d'être long....
+Ne serait-il pas plus judicieux de demander de trouver les fameux livres avant (donc en fait un objectif intermédiaire ?)
+
+--- #145 · msg210435 · Mer 13 Jun 2007, 12:18 · Looping (Mokona ModerA-Team)
+1) Oui, vous avez un 'tableau de chasse' personnel comptabilisant toutes les espèces chassées.
+
+2) Si je vois bien de quoi tu parles (p*** a******), et si j'ai bien compris la métaphore de Mohicane, cet objectif ne devrait plus exister dans la V2 finalisée. Pour ce qui est des objectifs qui demanderaient de trouver des livres (trouvables sur l'île), c'est normal.
+
+--- #146 · msg210445 · Mer 13 Jun 2007, 12:47 · Singlar (Inahoderi)
+1) chouette car c'est tout de même une incitation à chasser et un encouragement pour tous ceux qui poursuivant inlassablement des bestioles précises, mine de rien, se retrouvent avec un tableau de chasse impressionnant !
+
+2) même pas on me demande un G en CB (cf livre de coûture 4)
+
+--- #147 · msg210451 · Mer 13 Jun 2007, 12:52 · Looping (Mokona ModerA-Team)
+en CB ?? en CT tu veux dire ?
+Si c'est ça, alors, c'est normal.
+
+--- #148 · msg210482 · Mer 13 Jun 2007, 13:27 · Piochounette (Mu-Karaho)
+Concernant le 1) les objectifs de chasse nous demanderont toujours de tuer des animaux en plus ou bien il est possible, si l'on a bcp chassé avant, d'avoir l'objectif deja validé lors d'un passage de niveau ?
+(au quel cas, je n'ai pas d'interet a chasser tant qu on ne me le demande pas)
+
+--- #149 · msg210492 · Mer 13 Jun 2007, 13:33 · Maddi (Phi-Karaho)
+Pour ta question je crois qu'il est possible qu'on te demande un jour un objectif deja valider.
+Mais je suis pas sure, il faudrait d'un dev repondre pour etre sur
+(Mais comme parfois on te demande des elements que tu peux deja avoir, pourquoi se seraidifferents pour la chasse ?)
+
+--- #150 · msg210501 · Mer 13 Jun 2007, 13:36 · Piochounette (Mu-Karaho)
+Bah parceque c'est le cas pour les differentes ressources, j'avasi deja essayé de faire des gros stocks pour voir. Mais toi tu parles d'objectifs avec des artefacts par exemple je pense.
+
+--- #151 · msg210505 · Mer 13 Jun 2007, 13:38 · Maddi (Phi-Karaho)
+Non, je pense surtout au amis et fabrication d'objet
+
+--- #152 · msg210509 · Mer 13 Jun 2007, 13:40 · zazaboum (Inahoderi)
+[Citation de: Maddi le Mer 13 Jun 2007, 13:33]
+
+> Pour ta question je crois qu'il est possible qu'on te demande un jour un objectif deja valider.
+> Mais je suis pas sure, il faudrait d'un dev repondre pour etre sur
+> (Mais comme parfois on te demande des elements que tu peux deja avoir, pourquoi se seraidifferents pour la chasse ?)
+
+Déjà arrivé ce genres de choses : artefacts compris. C'est bien en fait !
+
+--- #153 · msg210510 · Mer 13 Jun 2007, 13:40 · Piochounette (Mu-Karaho)
+Pour les amis, je n'ai jamais eu d'objectif directement validés, donc je ne saurais dire. Par contre, les objets, vu que c'est demandé une seule fois, c'est un objectif "unique", donc ca doit etre consideré differement a mon avis
+
+--- #154 · msg210516 · Mer 13 Jun 2007, 13:45 · Looping (Mokona ModerA-Team)
+Pour les amis, j'ai déjà eu des objectifs directement validés.
+Pour les objets à fabriquer aussi.
+Pour les ressources, jamais.
+Pour les animaux, je n'ai aucune idée, je n'ai pas encore eu le cas.
+
+--- #155 · msg211357 · Jeu 14 Jun 2007, 06:39 · jarez
+Bonjour tout le monde.
+La V2 est stable, rapide, sympa, pleine d'idées.
+Chaleureuses féllicitations à toute l'équipe pour en arriver à ce résultat en si peu de temps.
+Amitiés à tous.
+
+--- #156 · msg212030 · Mar 19 Jun 2007, 22:31 · Esmeralda (Famous Shaolanana)
+Bon, je viens de perdre tous mes aterfacts et ressources Un bug
+
+--- #157 · msg212037 · Mar 19 Jun 2007, 22:33 · mute (Phi-Karaho)
+pareil tout perdu,
+mais le forum est revenu , ça c'est bien, ouf! j'ai eu peur
+
+--- #158 · msg212045 · Mar 19 Jun 2007, 22:40 · Touki (Inahoderi)
+un redéploiement peut être
+
+--- #159 · msg212071 · Mar 19 Jun 2007, 22:54 · AdelK (Phi-Karaho)
+Tout tout perdu aussi... Mais bon je partais pas de grand chose vu que je meurs tout le temps contre des zanimaux...
+
+--- #160 · msg212245 · Mer 20 Jun 2007, 07:41 · Titouan (Mu-Karaho)
+Tout est revenu ce matin sauf mon filet de pêche posé hier
+
+--- #161 · msg212476 · Mer 20 Jun 2007, 12:59 · lc5 (Phi-Karaho)
+hello! ce matin voilà ce que je trouve comme objectifs!
+
+Vous êtes au niveau 12. Pour passer au niveau suivant, vous devez :
+Posséder 27 ami(s).
+Vous pouvez trouver des amis en faisant un appel à l'aide sur les sites de crash.
+Il vous manque encore 4 ami(s) pour remplir cet objectif.
+renard
+Tuez 3 renard(s). Partez à la chasse. Vous devez encore tuer 2 renard(s) pour remplir cet objectif.
+
+Par ailleurs voici l'état de mon survivant:
+Vos caractéristiques ont été modifiées :
+
+* Santé : 20
+* Hygiène : -20
+* Faim : 55
+* Soif : 5
+
+Hors, hier quand j'ai quitté le jeu mon objectif amis était rempli (et dans mes msg aujourdhui personne ne m'a supprimé! et il me restait un seul renard a tué. Pour ce qui est des artefacts et des ressources il semblerait également que tout ce que j'avais capitalisé dans la journée d'hier ne soit plus comtabilisé! Et mon survivant était en bien meilleur état! La nuit fut bien rude!
+
+Oups!!!!
+
+--- #162 · msg212513 · Mer 20 Jun 2007, 14:41 · Lline (Bibliothécaire)
+En fait miss, y'a eu un redéploiement hier soir pour mettre en ligne une version avec moins de bugs, et qui a nécessité d'aller récupérer des données un peu plus anciennes... Donc ce que tu avais fait juste avant le redéploiement n'a pas été sauvegardé, en quelque sorte... Heureusement que ça n'est qu'une version de test
+
+--- #163 · msg212827 · Mer 20 Jun 2007, 20:48 · Camisole (Melanahnis)
+Une date de sortie officielle ? Une bonne nouvelle ou tout simplement une constatation de l'avancement ?
+
+--- #164 · msg212880 · Mer 20 Jun 2007, 22:00 · DianeNet (Mokonahiné)
+suffit d'aller dans les bugs résolus. Ca avance
+
+--- #165 · msg213160 · Jeu 21 Jun 2007, 10:15 · bjaaland
+j'ai des nasiques à chasser, sans ya un lieu specifique pour les attraper ces bestioles ?? Rien a faire j'en trouve pas !!! help !!
+
+--- #166 · msg213168 · Jeu 21 Jun 2007, 10:23 · zazaboum (Inahoderi)
+Les nasiques me tombent dessus dans les ruines. C'est tout ce que je me rappelle !!!
+
+gaffes ils mordent !!!
+
+--- #167 · msg213262 · Jeu 21 Jun 2007, 12:59 · bjaaland
+oui ca c'est ok moi aussi je les trouve dans la V1 mais dans la V2 on peut pas rentrer dans les ruines et on peut pas chasser
+
+--- #168 · msg213302 · Jeu 21 Jun 2007, 15:15 · Lline (Bibliothécaire)
+Tu peux pas entrer dans les ruines sur la V2 en effet, par contre tu peux tout à fait chasser
+
+--- #169 · msg213690 · Ven 22 Jun 2007, 12:08 · baston
+bonjour,cela fait 2 jours que je ne sais plus allée sur la v2 et vous?
+
+--- #170 · msg213695 · Ven 22 Jun 2007, 12:14 · Lline (Bibliothécaire)
+C'est "normal", voir là [http://forum.650km.com/index.php/topic,8999.0.html]
+
+--- #171 · msg213725 · Ven 22 Jun 2007, 13:31 · baston
+merci je n'avais pas vue

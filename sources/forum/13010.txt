@@ -1,0 +1,242 @@
+# [Aide aux bugs] Problèmes de connexion
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=13010.0
+messages: 36 (captures lues : 2)
+
+--- #0 · msg249614 · Mer 22 Aoû 2007, 16:16 · PhilouZ (Graphiste de 650km)
+Chers joueurs,
+
+Certains d'entre vous semblent éprouver des difficultés à se connecter au jeu ou au forum. Votre navigateur affiche une page blanche ou un "site introuvable" ? Voilà un solution qui pourrait peut-être vous aider. Elle a permis de solutionner ce problème chez un utilisateur de Free par exemple.
+
+Si toutefois vous aviez toujours des problèmes de connexion, quel qu'en soit le type, merci de laisser ici un message avec :
+- votre système d'exploitation
+- votre navigateur et sa version
+- votre fournisseur d'accès internet
+- votre pseudo sur le jeu
+- une indication de ce qui est affiché à l'écran (au mieux, une capture d'écran)
+
+Merci d'éviter le flood et/ou de répondre aux forumeurs qui postent, ça nous permettra d'avoir une vue d'ensemble des problèmes rapidement.
+
+En premier lieu, essayer de vider vos cookies, supprimer les fichiers temporaires du navigateur. Fermer le navigateur et éteignez votre modem. Rallumez le ensuite et rouvrez le navigateur. Peut-être que le problème sera résolu.
+
+Sinon voici la solution à essayer:
+
+Aller dans le répertoire C:\WINDOWS\system32\drivers\etc (etc est le nom du répertoire, ce n'est pas et cetera )
+
+Ouvrir le fichier "hosts" (dans un bloc note)
+
+Ajouter ces lignes:
+
+91.121.124.44 650km.com
+91.121.124.44 www.650km.com [http://www.650km.com]
+213.186.33.18 forum.650km.com
+
+--- #1 · msg249656 · Mer 22 Aoû 2007, 17:09 · PhilouZ (Graphiste de 650km)
+Alors des personnes ont résolu leur problème ainsi ou pas ?
+
+--- #2 · msg250483 · Jeu 23 Aoû 2007, 18:35 · roulette
+Oui, j'ai un pc sur lequel je ne parvenais pas à me connecter et ça a marché avec la modification indiquée. Merci
+
+--- #3 · msg251702 · Sam 25 Aoû 2007, 15:31 · Luke (Shaolanom d'Elite)
+J'avais le même problème également.
+Je suis sous linux (ubuntu 7.04) avec firefox 2.0.0.6 et chez Free.
+J'ai adapté la manip de PhilouZ en allant modifier mon fichier /etc/hosts et depuis ça refonctionne .
+
+A noter que je ne pouvais également plus accéder au forum et qu'une manip analogue (avec l'ip du fofo) me permet maintenant de reposter à nouveau de chez moi .
+
+Merci encore PhilouZ, ça me manquait de ne plus pouvoir jouer de chez moi !
+
+--- #4 · msg252344 · Dim 26 Aoû 2007, 19:17 · Clancyaddict (Inahoderi)
+Je suis sous :
+Windows XP
+Internet explorer 7
+Numericable
+
+Avec la manip ça ne fonctionne pas, mais en tapant directement : 91.121.124.44 dans mon navigateur ça marche.
+Et comme on peut accéder au forum en passant par une recherche sur google, je pense que ça peut en aider d'autres.
+
+--- #5 · msg252349 · Dim 26 Aoû 2007, 19:19 · Looping ([Mokona ModerA-Team])
+Au fait, vous utilisez www.650km.com [http://www.650km.com] ou www.650kilometres.com [http://www.650kilometres.com] ?
+Parce que la deuxième ne marche plus...
+
+--- #6 · msg252372 · Dim 26 Aoû 2007, 19:41 · nirouco (Melanahnis)
+Avec l'info de looping ça remarche. Merci.
+Par contre cela marchait encore ce matin avec http://www.650kilometres.com/
+
+--- #7 · msg252374 · Dim 26 Aoû 2007, 19:43 · Looping ([Mokona ModerA-Team])
+Oui, oui, pour moi aussi.
+
+D'ailleurs ce matin j'utilisais encore www.650kilometrescom/forum [http://www.650kilometrescom/forum] pour le forum et ça marchait pas. Donc j'avais ni forum, ni jeu !
+
+Ils ont du zigouiller ces deux adresses cet aprem.
+
+--- #8 · msg252379 · Dim 26 Aoû 2007, 19:50 · NimporteNawak (Inahoderi)
+oops désolé post inutile ça remarche mauvais lien et pourtant ça marchait les autres jours ;p
+et en fait je crois que j'ai windows xp, internet explorer 7 livebox
+
+--- #9 · msg252445 · Dim 26 Aoû 2007, 21:37 · neige
+[Citation de: Clancyaddict le Dim 26 Aoû 2007, 19:17]
+
+> Je suis sous :
+> Windows XP
+> Internet explorer 7
+> Numericable
+
+> Avec la manip ça ne fonctionne pas, mais en tapant directement : 91.121.124.44 dans mon navigateur ça marche.
+> Et comme on peut accéder au forum en passant par une recherche sur google, je pense que ça peut en aider d'autres.
+
+Personnellement c'est cette solution qui a fonctionnée après avoir accédé au forum grace à google.
+
+J'avais une page blanche.
+Je suis sous :
+Windows XP
+Firefox
+Le neuf
+
+--- #10 · msg252449 · Dim 26 Aoû 2007, 21:44 · esay101 (Inahoori)
+bonsoir
+
+j'ai aussi rencontrer le même problème ça marche ce matin et cette après midi plus rien.
+
+message d'erreur " page impossible a afficher "
+OS win Xp pro
+IE 7
+Pâs d'accès au jeux ni au forum
+
+alors au hasard j'ai tapé " 650 km" sur google et ho !!! miracle je suis arrive sur la page de jeu.
+
+j'ai donc remis cette adresse dans mes favoris mais c'est assez aléatoire. donc au pire des cas je repasserais par google
+
+--- #11 · msg252492 · Dim 26 Aoû 2007, 22:54 · syl69 (Shaolanana)
+Meeerrciii Looping !
+
+depuis 2h cet après-midi pouvais plus me connecter au jeu, me suis dit quelques petits problèmes, pas grave, verrai plus tard, certainement trop de monde, rééssayé à d'autres heures, rien; puis là ce soir me suis dit allons quand même voir sur le forum,
+et ... la réponse est là : changer l'adresse !
+
+--- #12 · msg252700 · Lun 27 Aoû 2007, 04:24 · delete
+La solution de passer par Google est ok pour ceux qui n'ont pas envie de bidouiller
+
+--- #13 · msg252733 · Lun 27 Aoû 2007, 09:29 · cyrlouez
+Cela aurait bien de prévenir du changement d'adresse ailleurs que sur le forum, parce que moi j'accède au forum par le site... Or comme l'adresse du site a changé, je ne pouvais pas accéder à celle du forum, qui, en plus a elle aussi changé! A ce petit jeu-là, j'ai perdu une demi-journée de jeu, et je ne sais pas dans quel état sera mon rescapé. Bref, dans le cas d'un changement majeur, comme celui de l'adresse, il aurait été préférable d'envoyer un mail ux joueurs ou d'indiquer la nouvelle adresse quelque part...
+
+C'est tout pour le moment...
+
+--- #14 · msg252758 · Lun 27 Aoû 2007, 10:04 · Looping ([Mokona ModerA-Team])
+C'était peut-être pas volontaire de la part des développeurs !! Et comme c'était le week-end pour tout le monde...
+
+--- #15 · msg252808 · Lun 27 Aoû 2007, 10:51 · Aandromak (Avatar de la féminité)
+[Citation de: laficelle38 le Ven 10 Aoû 2007, 20:57]
+
+> Je ne sais pas si je dois poster là ou dans "résolu", bref, vous déplacerez mon message si besoin dans la bonne section (merci d'avance).
+
+> J'avais donc un souci de pages non actualisées quand je passais d'un compte à l'autre, les pages affichées étaient celles du compte ouvert précédement, je passais mon temps à faire F5. Et même en vidant le cache à chaque sortie, ça ne fonctioonnait pas.
+> J'ai donc trouvé la solution :
+> dans "outils", "préférences", "avançé","historique" , sous "vérifier si la page du cache est mise à jour sur le serveur" , il faut cocher "toujours" pour les 2 (vérifier les documents et vérifier les images).
+
+> Voilà, si ça peut aider quelqu'un....
+
+Edit : ce joueur utilise le navigateur Opera.
+
+--- #16 · msg252917 · Lun 27 Aoû 2007, 12:55 · cyrlouez
+M'enfin un nom de domaine n'arrive pas à expiration sans prévenir, ils avaient forcément la date... Et en plus, vu que depuis la V2 la nouvelle adresse tournait déjà, je pense que la fermeture de l'ancienne adresse était prévue... Bref c'est bizarre, parce que le site est quand même le gagne-pain d'une partie de l'équipe, et ils prennent le risque de perdre une partie de leurs joueurs avec le changement d'adresse non annoncé du site Et du forum...
+
+--- #17 · msg253513 · Mar 28 Aoû 2007, 01:21 · PhilouZ (Graphiste de 650km)
+Etant toujours en vacances mais présent sur le forum, je ne peux pas répondre pour l'ensemble de l'équipe mais j'ai été comme vous étonné de ce soucis.
+
+La bannière forum pointe vers 650km.com à présent et je vous en dirais plus quand j'en saurais plus.
+
+La rentrée n'est pas encore effective pour tout le monde, la preuve, je suis en vacances mais bosse chez moi pour préparer la rentrée et suis à fond sur une petite surprise qui fera son apparition prochainement...
+
+A suivre donc.
+
+--- #18 · msg253643 · Mar 28 Aoû 2007, 11:00 · murielleh1
+je n'arrive pas du tout a avoir la page du jeux soit www.650kilometres.com [http://www.650kilometres.com] est ce que c'est pour tout le monde ou seulement chez moi j'ai une page entierement blanche est ce que c'est normale merci de me repondre je ne peut donc pas jouer depuis samedi 25 aout je suis triste de pas pouvoir jouer
+
+--- #19 · msg253714 · Mar 28 Aoû 2007, 12:20 · Flashe85 (Mokonahiné)
+c'est normal, regarde l'annonce en haut du forum, c'est indiqué que l'adresse www.650kilometres.com [http://www.650kilometres.com] ne fonctionne plus et qu'il faut utiliser www.650km.com [http://www.650km.com] maintenant
+
+--- #20 · msg253765 · Mar 28 Aoû 2007, 13:43 · murielleh1
+[Citation de: Flashe85 le Mar 28 Aoû 2007, 12:20]
+
+> c'est normal, regarde l'annonce en haut du forum, c'est indiqué que l'adresse www.650kilometres.com [http://www.650kilometres.com] ne fonctionne plus et qu'il faut utiliser www.650km.com [http://www.650km.com] maintenant
+
+un grand merci pour l'info c'est vrai que je n'avais pas lu en haut du site mais j'avais aussi du mal a retrouver le forum car habituellement je passer par le site du coup j'ai mis le forum dans mes favoris
+super je peux de nouveau jouer mais mon personnage est dans le coma va falloir attendre 4 h enfin je serai encore patiente
+
+--- #21 · msg253769 · Mar 28 Aoû 2007, 13:56 · cyrlouez
+Hihi je sens que plein de monde va rappliquer avec le même problème, les modos vont encore s'arracher les cheveux comme du temps du bon vieux "le jeu est bloqué depuis trois jours" d'il ya deux semaines
+
+Courage...
+
+--- #22 · msg253774 · Mar 28 Aoû 2007, 14:05 · isad62
+Même problème.
+
+windows xp
+club-internet
+isad62
+
+a l'écran : Internet ne peut pas afficher cette page Web.
+
+--- #23 · msg253788 · Mar 28 Aoû 2007, 14:36 · erratum (Shaolanom)
+Il y a un léger blocage actuellement : patience donc !
+
+--- #24 · msg254095 · Mar 28 Aoû 2007, 21:50 · murielleh1
+j'ai un nouveau problème j'étais a 35% de fatigue de quoi pouvoir rejouer un peu et sa a diminuer d'un coup jusque 0 % et c'était écris vous êtes trop fatigue pour cette action quelqu'un a t'il eu ce même problème aujourd'hui merci de me répondre
+
+--- #25 · msg255853 · Jeu 30 Aoû 2007, 13:31 · danalyon
+Quelle galère...depuis ce week-end impossible de me connecter et voilà mon rescapé est dans le coma
+
+Bref, après une petite recherche sur google et le changement du lien dans mes favoris j'ai pu retrouver mon campement
+
+--- #26 · msg255973 · Jeu 30 Aoû 2007, 15:35 · FANTOME
+pareil !!!!!!
+Je suis sur 2 machines différentes et même problème que tous et puis là d' un coup ça marche !!!!!! Sauf ( sans faire la pleureuse ) pour mon personnage qui se retrouve dans le coma !!!!!!
+Sympa les gars !!
+Allez c'est rien mais bon un peu les boules !!
+FANTOME 46
+XP
+LIVE BOX
+
+--- #27 · msg256580 · Jeu 30 Aoû 2007, 23:07 · shagar (Inahoderi)
+Ben moi, je viens juste de pouvoir me connecter, j'y arrivais pas depuis dimanche 12h00, j'arrivais pas non plus à avoir le forum, comme plusieurs ici et surement pour les mêmes raisons. M'enfin tout content de pouvoir jouer, mon personnage est dans le coma... et zut et flute et rezut, et reflute comme disait ma grand-mère qui était très polis même en colère. C'est ma faute, j'ai pas pensé à changer l'adresse de mes favoris faut-y être bête.
+
+--- #28 · msg256824 · Ven 31 Aoû 2007, 06:37 · shagar (Inahoderi)
+bon je suis sorti du coma, je me suis lavé, j'ai bu, j'ai mangé, mais je peux rien faire d'autre, même pas répondre aux messages de mes amis. Impossible de se déplacer ! Il me marque "en attente de www.650km.com [http://www.650km.com] et ça fait plus rien !! Bouhou ... je veux jouer ...!!! sniff !
+
+--- #29 · msg257417 · Ven 31 Aoû 2007, 17:23 · shagar (Inahoderi)
+je voulais signaler que c'est bon, enfin je peux rejouer. Merci tout de même.
+
+--- #30 · msg262178 · Mar 04 Sep 2007, 22:10 · tomy15
+bonsoir
+Je viens de me connecter vers 22h00 et il me semble que le site est super lent
+Est ce moi ou bien lon travaille sur le site
+Merci beaucoup d'avance et bonne soirée
+
+--- #31 · msg289091 · Mar 09 Oct 2007, 15:55 · capricasix
+Bonjour,
+
+J'ai également le problème: lorsque je passe par mes Favoris, la page d'accueil n'est pas lisible.
+
+J'ai fait toutes les démarches que vous nous conseilliez plus haut, et rien de neuf. Ma page est blanche avec juste la colonne avec mon pseudo + mot de passe et jouer. C'est tout.
+
+Ca m'ennuie parce que je ne suis jamais au courant des infos sur les maj, ou les cadeaux offerts par le site.
+
+Y a -t-il quelque chose qui cloche sur mon PC ou c'est le site qui a un problème?
+
+Merci d'avance à la personne qui me répondrat
+
+--- #32 · msg289092 · Mar 09 Oct 2007, 15:58 · Looping ([Mokona ModerA-Team])
+Oui, ça m'arrive aussi, mais une fois que tu es connecté tu as bien accès à la page d'acceuil où sont affichées les nouvelles non ?
+
+--- #33 · msg289096 · Mar 09 Oct 2007, 16:04 · capricasix
+Non, dés que j'ai tapé mon pseudo et mon mot de passe, j'ai la page du jeu, avec la carte, les actions possibles...
+
+Je n'arrive pas à avoir les news du site. Par exemple, il y a quelques semaines, on avait des feuilles ou fruits (je sais plus) en plus à chaque action faite et bien, je l'ai su par une amie qui joue également. C'est ça mon problème, je n'arrive pas à avoir ça http://www.650km.com/jeu/accueil.html;jsessionid=F74D01D2B2CABC7AA65FCDC5BB59F870.tomcat1
+Alors qu'en passant par Google j'arrive à le voir
+
+--- #34 · msg289102 · Mar 09 Oct 2007, 16:20 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+au pire, il suffit de cliquer sur Accueil, si jamais tu ne tombes pas sur les News à la connexion...
+
+--- #35 · msg289110 · Mar 09 Oct 2007, 16:53 · Looping ([Mokona ModerA-Team])
+Quel est le lien que tu utilises en favori ?

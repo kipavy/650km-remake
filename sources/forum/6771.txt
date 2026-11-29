@@ -1,0 +1,879 @@
+# [aide] Complétez le topic Aide de Inaho
+
+forum: L'île d'Inaho
+source: http://forum.650km.com/index.php?topic=6771.0
+messages: 111 (captures lues : 11)
+
+--- #0 · msg163706 · 29 Déc 2006 à 21:40:43 · aa987654 (Inahoderisticadienne en chef)
+Si vous avez lu le topic des tips d'Inaho : Inaho passée à la loupe [http://forum.650km.com/index.php?topic=12303.0] et que vous avez des informations à rajouter, faites le ici.
+
+--- #1 · msg237980 · Lun 06 Aoû 2007, 15:50 · Dark Irina (Demonic Angel)
+Pour la mise à jour du bestiaire, et afin de la rendre efficace, merci de suivre le formulaire suivant :
+
+[Citer]
+
+> Nom de l'animal :
+> image de l'animal : (facultatif)
+> Attaque :
+> Vie :
+> Viande/poisson :
+> Os :
+> Points d'aventure :
+> Bonus :
+> Lieu :
+
+Tout post qui ne suivra pas ce formulaire sera ignoré et supprimé
+
+Note aux recenseurs d'animaux : merci de donner les caractéristiques des animaux que vous chassez seulement, pas ceux qui vous attaquent sur un terrain, sauf pour les bêtes rencontrées nulle part ailleurs
+
+NOUVEAUTE :
+Vous pouvez maintenant parler des bonus des animaux, des animaux argentés ainsi que des points d'aventures !
+
+--- #1 · msg277109 · 15 Avr 2007 à 18:11:27 · divemaster (Inahoori)
+Salut dans les ruine(je pense que l'on peut en parler maintenant que c'est fini ) *censuré*
+
+--- #2 · msg244480 · Jeu 16 Aoû 2007, 00:21 · Dark Irina (Demonic Angel)
+Note aux recenseurs d'animaux : merci de donner les caractéristiques des animaux que vous chassez seulement, pas ceux qui vous attaquent sur un terrain, sauf pour les betes rencontrées nulle part ailleurs
+
+--- #2 · msg277138 · 15 Avr 2007 à 19:07:55 · Lline (Lil's padawan)
+Primo, ça n'est pas un loup...
+Et secundo, ça fait partie des ruines : tant qu'il n'y a pas eu d'accord explicite dans les annonces ou par un modo, c'est toujours interdit.
+En l'occurence, il n'y a pas eu d'accord explicite donc merci de ne pas dévoiler l'image, le nombre ni la nature des bidouilles obtenues grâce à cette bébête
+
+--- #2 · msg332134 · Mar 04 Déc 2007, 19:30 · zazaboum (Inahoderi)
+Nom de l'animal :LOUP
+Viande:15
+Os :3
+Points d'aventure :2
+Bonus :
+Lieu :Colline
+
+Nom de l'animal :POISSON TORPILLE
+poisson : 8
+Os :
+Points d'aventure : 5
+Bonus :
+Lieu : Epave
+
+Nom de l'animal :RENARD ARGENTE
+Viande:2
+Os :
+Points d'aventure :10
+Bonus :1 peau argentée
+Lieu : Ruines
+
+Nom de l'animal :TERMITE CARNIVORE
+Viande : 1
+Os :
+Points d'aventure : 5
+Bonus :
+Lieu : Ruines
+
+Nom de l'animal : PYTHON
+Viande : 10
+Os :
+Points d'aventure : 2
+Bonus :
+Lieu : Ruines
+
+Nom de l'animal :SERPENT NAJA
+Viande: 2
+Os :
+Points d'aventure : 2
+Bonus :
+Lieu : Ruines
+
+Nom de l'animal : RENARD
+Viande: 2
+Os : 1
+Points d'aventure : 1
+Bonus :
+Lieu : Colline
+
+Nom de l'animal : LYNX
+Viande : 10
+Os :
+Points d'aventure : 1
+Bonus :
+Lieu : Colline
+
+Nom de l'animal : ESPADON
+poisson : 15
+Os :
+Points d'aventure : 2
+Bonus :
+Lieu : Epave
+
+Nom de l'animal : CHIEN SAUVAGE
+Viande : 5
+Os :
+Points d'aventure : 1
+Bonus :
+Lieu : Lisière
+
+--- #2 · msg354278 · Dim 30 Déc 2007, 17:45 · aa987654 (Inahoderi)
+[Citation de: micfred le Lun 24 Déc 2007, 21:25]
+
+> Viande os pois. coque P.A. Atta. Vie
+
+> 2 0 0 0 0 15 8 Aigle
+> 1 0 0 0 0 12 20 Araignée matoutou
+> 1 0 0 0 1 25 5 Petite araignée
+> 1 0 0 0 0 1 15 Belette
+> 7 2 0 0 0 21 15 Belier
+> 5 0 0 0 5 24 15 Chien sauvage
+> 10 5 0 0 0 18 20 Cochon sauvage
+> 0 0 0 5 0 10 9 Crabe
+> 2 0 0 0 0 2 12 Castor
+> 20 0 0 0 5 49 80 Crocodile
+> 7 0 0 0 0 1 57 Fourmilier
+> 5 0 0 0 0 0 10 Lapin
+> 2 0 0 0 0 1 10 Lievre
+> 15 3 0 0 2 44 50 Loup
+> 25 7 0 0 5 40 40 Lion
+> 10 0 0 0 6 30 25 Lynx
+> 10 10 0 0 0 10 23 Nasique
+> 2 0 0 0 0 3 10 Oie
+> 50 15 0 0 10 82 80 Ours brun
+> 30 10 0 0 5 43 100 Panthère noire
+> 10 0 0 0 2 30 46 Pyton
+> 5 0 0 0 0 1 9 Pélican
+> 1 0 0 0 0 1 9 Pigeon
+> 2 1 0 0 1 23 21 Renard
+> 40 5 0 0 10 4 120 Tatou
+> 7 4 0 0 2 30 25 Varan venimeux
+> 2 0 0 0 2 32 20 Serpent Naja
+
+> 0 0 10 0 0 9 50 Bélouga
+> 0 0 15 0 2 44 30 Espadon
+> 0 0 15 0 2 30 60 Epaulard
+> 0 0 5 0 0 15 28 Fugu
+> 1 0 5 0 0 20 29 Narval
+> 0 0 8 0 5 36 20 Poisson torpille
+> 15 0 50 0 5 51 90 requin marteau 1 gant
+> 10 0 40 0 5 57 80 requin scie 1 gant
+
+Pourrais tu respecter le formulaire, stp
+là, c'est illisible pour moi, donc je peux pas faire la maj...
+
+Sinon, pour les autres posts : Maj Faite !!
+
+--- #3 · msg265455 · Ven 07 Sep 2007, 19:01 · monz (Inahoori)
+bonjour !
+ce n'est pas pour ressencer un animal ( je voulais mais il est déja inscrit ) c'est pour une info sur :
+" la fameuse bete "
+PhilouZ éxiste vraiment ou c'est une légende ?
+pour les térrain , certaine action je ne peux pas les faire ( équipement non compris ) ,
+y 'a t'il des aptitude a développer ?
+merci !
+
+--- #3 · msg277377 · 16 Avr 2007 à 06:11:39 · divemaster (Inahoori)
+ok merci de la réponse tanpis alors mais pourrais ton savoir quand es que l'on aura le droit dans parler
+
+--- #3 · msg291630 · Ven 12 Oct 2007, 19:00 · loulou2110 (Inahoderi)
+Juste pour dire que j'ai croisé un grizzly avec une attaque de 49, je l'ai donc taillé en pièce sans aucune pitié...
+
+--- #3 · msg334682 · Ven 07 Déc 2007, 09:33 · Bigbentem (Mister Inaho)
+[Citer]
+
+> Nom de l'animal : Lion
+> image de l'animal : (facultatif)
+> Attaque :
+> Vie :
+> Viande/poisson : 25
+> Os : 7
+> Points d'aventure : 5
+> Bonus :
+> Lieu : Savane
+
+Parce que c'est toi DI
+
+--- #3 · msg354534 · Dim 30 Déc 2007, 22:36 · hppavillon (Inahoderi)
+Salut,
+
+J'ai tué quelques animaux et voici les points d'aventure que j'ai reçus :
+Lion = 5
+Naja = 2
+Ours brun = 10
+Panthère noire = 5
+Python = 2
+Renard = 1
+Termite carnivore = 5
+Poisson torpille = 5
+
+--- #4 · msg265857 · Sam 08 Sep 2007, 11:06 · lebreton (Inahoori)
+Bonjour, une petite MAJ pour les maladies:
+
+Diarrhée: - 6% de faim par heure.
+
+--- #4 · msg277617 · 16 Avr 2007 à 14:46:47 · aa987654 (Inahoderisticadienne en chef)
+à mon avis, il y aura une annonce de faite lorsque l'on pourra parler des nouveautés librement
+En attendant, il va falloir te montrer patient et garder toutes tes découvertes pour toi
+
+--- #4 · msg302525 · Mar 30 Oct 2007, 09:53 · monz (Inahoori)
+les objet que j'ai trouvé , sa va si elle sont a décripter comme je l'ai fait en haut ?
+
+--- #4 · msg334710 · Ven 07 Déc 2007, 10:31 · Dark Irina (Demonic Angel)
+Dites les loulous, vous pourriez donner ces infos en suivant le formulaire (sans forcément tout remplir bien sûr)
+Merci
+
+--- #4 · msg354747 · Lun 31 Déc 2007, 05:04 · hppavillon (Inahoderi)
+Je viens de croiser un espadon, j'étais plus forte que lui et in fine j'ai reçu 15 poissons
+
+--- #5 · msg265931 · Sam 08 Sep 2007, 12:33 · aa987654 (Inahoderi)
+[Citation de: monz le Ven 07 Sep 2007, 19:01]
+
+> bonjour !
+> ce n'est pas pour ressencer un animal ( je voulais mais il est déja inscrit ) c'est pour une info sur :
+> " la fameuse bete "
+> PhilouZ éxiste vraiment ou c'est une légende ?
+> pour les térrain , certaine action je ne peux pas les faire ( équipement non compris ) ,
+> y 'a t'il des aptitude a développer ?
+> merci !
+
+envoie moi un mp précis, je te dirai
+
+pour la fameuse créature PhilouZ, c'est un petit clin d'oeil pour lui rassure toi, tu ne tombera pas sur lui
+
+--- #5 · msg279517 · 18 Avr 2007 à 15:15:49 · nebisa (Inahoderi)
+je ne sais pas si je poste au bon endroit.... j'espére que vous me pardonnerez si je me trompe !
+
+J'ai trouvé plusieurs plantes dans les ruines les semaines passées et je me demandais si elles servaient à quelques choses ?
+
+--- #5 · msg302542 · Mar 30 Oct 2007, 10:10 · Dark Irina (Demonic Angel)
+Crypter les messages, ça a peu d'intérêt
+
+Vous pouvez dire que vous avez trouver les artefacts de l'event, dans le sujet de l'event, ici, ça n'est pas la peine tant qu'ils ne sont pas officiellement ouverts à la discussion.
+
+Et je vous rappelle qu'en cas de doute, il vaut mieux envoyer un mp aux modos avant de poster
+
+--- #5 · msg334724 · Ven 07 Déc 2007, 10:52 · zazaboum (Inahoderi)
+[Citation de: Dark Irina le Ven 07 Déc 2007, 10:31]
+
+> Dites les loulous, vous pourriez donner ces infos en suivant le formulaire (sans forcément tout remplir bien sûr)
+> Merci
+
+Tout de suite !
+
+--- #5 · msg355076 · Lun 31 Déc 2007, 18:13 · zazaboum (Inahoderi)
+Nom animal : chèvre
+Lieu à ajouter : clairière
+Le reste : identique à ce qui est noté
+
+--- #6 · msg265963 · Sam 08 Sep 2007, 13:06 · monz (Inahoori)
+merci pour la proposition mais j'ai regarder l'arbres des aptitude !
+
+--- #6 · msg279544 · 18 Avr 2007 à 15:27:07 · Lline (Lil's padawan)
+Oui, elles ont une utilité, que tu comprendras quand tu auras trouvé le livre correspondant... dans les ruines (donc pas avant la prochaine session d'ouverture )
+
+--- #6 · msg334740 · Ven 07 Déc 2007, 11:26 · maya97 (Inahoderi)
+Nom de l'animal :Tatou argenté
+image de l'animal : (facultatif)
+Attaque :variable
+Vie :Max rencontré 185
+Viande/poisson :je sais plus entre 10 et 50, dès que j'en choppe un autre je préciserais
+Os :
+Points d'aventure :30
+Bonus :longue vue
+Lieu :Ruines[/quote]
+
+--- #6 · msg355150 · Lun 31 Déc 2007, 21:29 · hppavillon (Inahoderi)
+Le grizzly m'a donné 10 PA et le calamar géant m'en a donné 20.
+
+--- #7 · msg265983 · Sam 08 Sep 2007, 13:26 · PhilouZ (Graphiste de 650km)
+Bien sur que si tu peux tomber sur moi sur Inaho, mais il faut me trouver sur un site de Crash !
+
+--- #7 · msg279587 · 18 Avr 2007 à 16:17:41 · nebisa (Inahoderi)
+d'accord !
+
+merci pour ces précisions ... j'vais aller camper devant les ruines en attendant qu'elles ouvrent à nouveau !
+
+--- #7 · msg334904 · Ven 07 Déc 2007, 15:29 · Dark Irina (Demonic Angel)
+[Citation de: Dark Irina le Lun 06 Aoû 2007, 15:50]
+
+> NOUVEAUTE :
+> Vous pouvez maintenant parler des bonus des animaux, des animaux argentés ainsi que des points d'aventures ![/color][/b][/center]
+
+Par contre si tu as les details des caractéristiques attaque/vie ça serait bien aussi, on dit tout sur tous les animaux maintenant.
+
+--- #7 · msg356434 · Mer 02 Jan 2008, 19:58 · Orq64 (Inahoori)
+Cadeau, l'image du tatou argenté qu'il manque : [image http://91.121.97.47/media/3/data/animaux/9/68554913.gif]
+
+Et un bonheur n'arrivant jamais seul, celle du renard argenté :[image http://91.121.97.47/media/3/data/animaux/33/19098.gif]
+
+--- #8 · msg266479 · Sam 08 Sep 2007, 23:14 · jango
+J'ai une nouvelle maladie à déclarer.
+"Bronchite"
+-10% soif/heure
+-1% santé/heure
+-2% hygiène/heure
+
+Remède inconnu car je ne posséde dans ma trousse que vaccin, tube d'aspirine et sirop. Ces 3 remèdes sont inefficaces. C'est d'ailleurs étrange que le sirop n'est aucun effet car sa description est:
+"Sirop:Un flacon qui apaise la gorge et les bronches.
+A usage unique.
+Soigne le rhume."
+
+On lit "apaise la gorge et les bronches". Or une bronchite est une irritation des bronches.
+
+A méditer
+
+--- #8 · msg286351 · 24 Avr 2007 à 13:43:47 · maximek
+moi je voudrer savoir commen on peu avoir le livre d'arme 1 ... je c sa doi vs parraitre 1 peu béte sette question mai sa fai 1 semaines que je cherche partou( sur les case terestre ) comme vs dite de faire et je trouve pas alor jespere que qelqu1 peu maider
+
+--- #8 · msg337583 · Lun 10 Déc 2007, 17:28 · maya97 (Inahoderi)
+Nom de l'animal :Tatou argenté
+image de l'animal : (facultatif)
+Attaque : Entre 5 et 10
+Vie : Entre 153 et 185
+Viande/poisson : 60 viandes
+Os : Idem
+Points d'aventure :35 pendant l'évent je suppose, sinon 30.
+Bonus :longue vue
+Lieu :Ruines
+
+Nom de l'animal :Renard argenté
+image de l'animal : (facultatif)
+Attaque : 12,13,20 (3 fois), 25
+Vie : 34, 35, 40 (3 fois), 46
+Viande/poisson : 2 viandes
+Os : 0
+Points d'aventure :15 pendant l'évent sinon 10.
+Bonus :1 unité de peau argentée
+Lieu : Ruines
+
+--- #8 · msg356527 · Mer 02 Jan 2008, 21:21 · ddsp99 (Inahoori)
+Je jurerais que je me suis fait attaquer par une termite carnivore dans un cimetiere ce matin !!!
+
+--- #9 · msg266594 · Dim 09 Sep 2007, 08:35 · monz (Inahoori)
+bonjour ! comme je vois un climat méchant , je me suis dit si tu aller les mettre ?
+
+--- #9 · msg286361 · 24 Avr 2007 à 13:52:37 · Jack Sparrow (comMODOre grillé d'Inaho)
+Bin là c'est pas trop l'endroit pour poster ta question mais bon.
+
+Sinon regarde bien le nombre de cases qui sont inaccessible sur ta carte t'es censé en avoir 19, si t'en a plus refait bien le tour et tu vas trouver ton livre
+
+--- #9 · msg356539 · Mer 02 Jan 2008, 21:32 · zazaboum (Inahoderi)
+[Citation de: ddsp99 le Mer 02 Jan 2008, 21:21]
+
+> Je jurerais que je me suis fait attaquer par une termite carnivore dans un cimetiere ce matin !!!
+
+T'es sûr que ce n'est pas une petite araignée plutôt ?
+
+--- #10 · msg267037 · Dim 09 Sep 2007, 15:09 · general_bob
+le post de jango me fait penser qu'il serait utile d'ajouter dans les maladies le traitement approrié, ce n'est qu'une ligne supplementaire et ca evite de chercher le bon remède en devant lire le descriptif de chaqu'un.
+
+PS: ta remarque sur le sirop semble pertiente mais il s'agit apparement d'un sirop pour le rhume autrement dit pour les voies aeriennes superieures. Or la bronchite concerne les voies aérienne profonde.
+
+En gros soigner une bronchite avec un traitement pour le rhume, c'est comme soigner une gastro-enterite avec un bain de bouche.
+
+--- #10 · msg286380 · 24 Avr 2007 à 14:05:19 · maximek
+oui ben jai 19 case inaccessible mai jai tj pas mon livre
+!!!!
+
+--- #10 · msg356759 · Jeu 03 Jan 2008, 08:02 · ddsp99 (Inahoori)
+[Citation de: zazaboum le Mer 02 Jan 2008, 21:32]
+
+> [Citation de: ddsp99 le Mer 02 Jan 2008, 21:21]
+
+> > Je jurerais que je me suis fait attaquer par une termite carnivore dans un cimetiere ce matin !!!
+
+> T'es sûr que ce n'est pas une petite araignée plutôt ?
+
+Sur l'instant je me suis dit faut que je le note et puis bien entendu je l'ai pas fait, du coup je peux plus être formel, mais à 99% (laisson une part au doute ) je dirais que c'était une termite (je n'ai croisé d'araignée depuis longtemps ...).
+
+De plus aujourd'hui j'ai chassé :
+un python :
+Caractéristiques de l'animal
+Attaque : 15 (ce qui est inférieur à ce qui est indiqué dans le bestiaire, tant mieux d'ailleurs )
+
+un lion :
+Caractéristiques de l'animal
+Vie : 57 (ce qui est supérieur à ce qui est indiqué dans le bestiaire, tant pis )
+
+un nasique :
+Caractéristiques de l'animal
+Attaque : 13 (ce qui est supérieur à ce qui est indiqué dans le bestiaire, re-tant pis )
+
+un pélican
+Caractéristiques de l'animal
+Attaque : 10 (ce qui est inférieur à 11 indiqué dans le bestiaire)
+Vie : 11 (ce qui est supérieur à 10 indiqué dans le bestiaire)
+
+un crocodile
+Caractéristiques de l'animal
+Attaque : 50 (ce qui est inférieur à 60 indiqué dans le bestiaire)
+Points Aventure : 5
+
+--- #11 · msg267056 · Dim 09 Sep 2007, 16:37 · aa987654 (Inahoderi)
+je ferai la maj demain
+
+si on connait les traitements pour soigner les maladies, on peut les mettre
+
+--- #11 · msg286383 · 24 Avr 2007 à 14:08:05 · Jack Sparrow (comMODOre grillé d'Inaho)
+Tu n'es alors pas passé sur toutes les cases depuis que tu as le livre dans tes objectif, il se trouve a coup sur si on passe sur la cas et qu'il est dans tes objectif, tu vas devoir refaire un tour complet
+
+--- #11 · msg357099 · Jeu 03 Jan 2008, 15:21 · Auroboros (Shaolanom)
+Vous combattez un(e) poisson torpille [image http://91.121.97.47/media/3/data/animaux/47/3515222.gif]
+Caractéristiques de l'animal
+Attaque : 53 - Vie : 20
+
+Belle chasse, vous récupérez 8 unité(s) de poisson.
+Belle chasse, vous récupérez 5 unité(s) de point d'aventure.
+
+--- #12 · msg277871 · Sam 22 Sep 2007, 12:46 · nico57970 (Inahoori - Averti 1 fois - pub interdite)
+slt j'ai trouver un nouvelle artefact je ne pense pas kil soit secret
+
+voila je les enlever, j'ai aussi envoyer un mp a PhilouZ
+je t'envoie aussi un mp car j'ai trouver un truc que je pense c'est secret mais on sais jamais!
+
+A+
+
+--- #12 · msg291337 · 28 Avr 2007 à 14:36:46 · Crunsh76 (Inahoderi)
+Bonjour j'avais déjà lu le topic d'aide il y a bien 3semaines de celà, et n'avait pas trouver une "bête" (si cela en ai vraiment une!) dans le bestiaire!
+
+Aujourd'hui je retombe dessus, et je me demande si je suis la seule à me faire attaquer par elle !!!
+
+Nouvelle Bebête :
+
+non personne ne veut la connaitre ? Bon tant pis...
+
+L'animal fuit quasiment toujours...
+
+Rencontrer souvent dans la jungle, et dans les lisieres près d'Omphalos ![/i]
+
+Voilà, en espérant aider, ou trouver réponse à ma question
+
+Edit par Jack Sparrow : Y'a des règles à lire et des sujets censuré merci de ne pas révéler trop de choses aux nouveaux joueur, dans le doute demandez l'avis d'un modérateur avant de poster un nouvel animal
+
+--- #12 · msg358628 · Ven 04 Jan 2008, 19:50 · fadet (Inahoori)
+animal : lièvre
+lieu : clairière (pas besoin de se déplacer, on peut le chasser directement)
+
+--- #13 · msg277946 · Sam 22 Sep 2007, 14:36 · aa987654 (Inahoderi)
+à mon avis, le nouvel artefac est aussi secret
+
+on va attendre qu'un modo nous le dise
+
+--- #13 · msg291454 · 28 Avr 2007 à 16:40:31 · ozils (Inahoderi)
+Je l'ai rencontré aussi plusieurs fois (m'suis même dit "wééé c'est Bob l'époge" -pour ceux qui comprendront, ou pas ><"), rencontré plus souvent au dessus du Crash Sud. Me semble en avoir déjà tué, mais ça je suis pas sûre, j'y ferai plus attention la prochaine fois.
+
+Edit par Jack Sparrow : L'image comme le nom sont interdit ici pour le moment
+
+***Désolée c'est mon jour de bitises apparemment. ><
+
+--- #13 · msg360170 · Dim 06 Jan 2008, 13:23 · Auroboros (Shaolanom)
+[Citation de: zazaboum le Mer 02 Jan 2008, 21:32]
+
+> [Citation de: ddsp99 le Mer 02 Jan 2008, 21:21]
+
+> > Je jurerais que je me suis fait attaquer par une termite carnivore dans un cimetiere ce matin !!!
+
+> T'es sûr que ce n'est pas une petite araignée plutôt ?
+
+Je confirme ! Bien sûr, je n'ai pensé a ce topic qu'après m'être déplacé, donc je n'ai ni fait de screen, ni noté les caractèristiques, mais je viens bien de me faire attaquer par une termitte carnivore dans le cimetière (I-9 exactement), simplement en me baladant
+
+--- #14 · msg278056 · Sam 22 Sep 2007, 19:06 · monz (Inahoori)
+bonjour ! quelqu'un pourais me dire a quoi serre la digue.
+par MP ou sinon , il pourrais y avoir une section campement dans le topic " Inaho passée à la Loupe ".
+ps : si je dois édité mon méssage , dite le moi.
+
+--- #14 · msg295085 · 02 Mai 2007 à 13:19:54 · brunbear (Inahoori)
+j'ai trouver un nouvel animal!
+
+un nounours à la guimauve, peut-être?
+Attaque : ?? , Vie : ??
+j'ai l'image mais je peux pas le mettre
+
+Edit by Lline : Et tu fais bien de pas la mettre!
+Cet animal est encore tabou, en cas de doute, merci de demander par MP à un modo...
+
+--- #14 · msg360180 · Dim 06 Jan 2008, 13:29 · ddsp99 (Inahoori)
+Euh, je crois que vous avez pas compris le but de ce post ...
+C'est d'apporter de nouvelles informations par rapport à ce qui est répertoirié dans le [Aide] Inaho passée à la Loupe (BESTIAIRE etc) [http://forum.650km.com/index.php?topic=12303.0]
+Or, sauf erreur de ma part (et dans ce cas je vous demande de m'excuser), les informations que vous avez apporté sur le poisson torpille et sur le lièvre sont déjà connues ...
+
+--- #15 · msg279760 · Mar 25 Sep 2007, 14:17 · loulou2110 (Inahoderi)
+Est-ce que les effets de la météo sont secrets... Parce que sinon j'aimerais bien partager mes constatations avec d'autres survivants...
+
+--- #15 · msg299863 · 07 Mai 2007 à 22:16:16 · aliots
+combat !Vous chassez un nodule à plumes bleues sur pattes articulées
+Attaque : un certain nombre , Vie : je ne sais pas combien
+
+C'est une sorte de petit truc à plumes sur pattes je vien de le rencontrer dans la jungle. Par contre j'ai pas la photo mais il me semble ne pas l'avoir vu dans le bestiaire du forum.
+
+Edit Lline : et pour cause, cet animal est encore tabou... voir les trois messages ci-dessus... Quand on a un doute sur ce qu'il est permis de dévoiler sur ce forum, on contacte un modo
+
+--- #15 · msg360195 · Dim 06 Jan 2008, 13:46 · Orq64 (Inahoori)
+Bien vu ddsp99.
+
+Pour ma part, j'ai tué un chien sauvage sur la plage (désolé, pas de screen, pas de caractéristiques).
+Il ne m'a donné que de la viande (pas d'os, pas de point d'aventure).
+Pour ce qui est des points, il en a donné par le passé il me semble, mais ça devait être lors d'un event.
+
+On peut également supprimer la ligne bonus pour cet animal, de même que pour les najas, pythons et termites.
+
+--- #16 · msg279813 · Mar 25 Sep 2007, 16:43 · monz (Inahoori)
+tu pourrais me les envoyer par MP ( si c'est interdit dite le vite !!!! )
+merci pour la réponse qui est a 2 post de celui si.
+
+--- #16 · msg300751 · 09 Mai 2007 à 03:27:45 · rawn (Inahoori)
+J'aurais une maladie à ajouter. C'est la deuxième fois que je me prends une bronchite, et elle n'est pas encore dans la liste.
+
+Bronchite
+-1% santé par heure
++10% soif par heure
+durée 24 heures
+se soigne avec
+
+--- #16 · msg360455 · Dim 06 Jan 2008, 18:54 · Auroboros (Shaolanom)
+[Citation de: ddsp99 le Dim 06 Jan 2008, 13:29]
+
+> Euh, je crois que vous avez pas compris le but de ce post ...
+> C'est d'apporter de nouvelles informations par rapport à ce qui est répertoirié dans le [Aide] Inaho passée à la Loupe (BESTIAIRE etc) [http://forum.650km.com/index.php?topic=12303.0]
+> Or, sauf erreur de ma part (et dans ce cas je vous demande de m'excuser), les informations que vous avez apporté sur le poisson torpille et sur le lièvre sauf déjà connues ...
+
+Oupsssss, exact
+
+J'ai dû confondre avec une autre bestiole Je viens d'éditer mon message
+
+--- #17 · msg280109 · Mer 26 Sep 2007, 06:24 · aa987654 (Inahoderi)
+la par contre je ne sais pas pour la météo, il faut demander à un modo
+
+--- #17 · msg301112 · 09 Mai 2007 à 14:34:41 · Harisson (Inahoori)
+Moi j'ai regardé le bestiaire de l'île est j'ai vu un animal qui n'est soi-disant visible QUE dans les ruines,mais moi,je l'ai vu dans la jungle:il s'agit du crocodile!
+
+P.S.:J'avais déjà envoyé un MP à aa987654 il y a quelques jours mais j'ai l'impression qu'il n'a pas été reçu car je n'ai pas eu de réponse.
+
+--- #17 · msg360667 · Dim 06 Jan 2008, 21:08 · zazaboum (Inahoderi)
+Animal : CHIEN SAUVAGE
+Viande : 5 unités
+Lieu : lisière -
+Je confirme PAS DE PA
+
+Animal : LYNX
+Lieu : colline -
+Viande : 10 unités
+P.A : 6
+Bonus : rien
+Os : rien
+
+--- #18 · msg280683 · Mer 26 Sep 2007, 16:40 · monz (Inahoori)
+et pour la digue
+
+--- #18 · msg301121 · 09 Mai 2007 à 14:42:39 · aa987654 (Inahoderisticadienne en chef)
+je ferai la maj dans qq jours
+
+@Harisson : si j'ai bien reçu ton mp, désolé de ne pas t'avoir répondu mais je comptais bien mettre à jour le bestiaire
+
+--- #18 · msg361063 · Lun 07 Jan 2008, 07:47 · ddsp99 (Inahoori)
+Alors en me déplaçant ce matin (petit footing matinal ):
+J'ai recroissé une termite dans un cimetierre (ça se confirme donc).
+
+Sinon, j'ai croisé aussi :
+un castor :
+Caractéristiques de l'animal
+Attaque : 1
+Vie : 15
+Viande 2 unité(s)
+Os : 0
+Bonus : 0
+Ce qui est assez différent de ce qui est précisé dans le bestiaire (sauf pour le bonus ).
+NB: c'était en arivant à la source.
+
+un tigre :
+Caractéristiques de l'animal
+Bonus : 5 Points d'Aventure
+
+un fugu :
+Caractéristiques de l'animal
+Vie : 24
+
+--- #19 · msg280730 · Mer 26 Sep 2007, 16:47 · Lline (Bibliothécaire)
+[Citer]
+
+> Bronchite
+
+> -1% de santé
+> -2% d'hygiène
+> -10% de soif
+
+En ce qui concerne les effets de la météo, aucune idée, j'ai donc relayé la question
+Pour ce qui est des deux artefacts présents depuis jeudi, il est autorisé d'en parler. En revanche, ce n'est pas le cas des deux derniers ajouts qui ne seront trouvables désormais que dans les ruines
+
+La digue quant à elle sert à protéger le campement, en théorie... en pratique pour le moment les évènements négatifs n'ont pas encore été implémentés, ça viendra sans doute lors d'une future évolution. Mais ta question aurait plus facilement trouvé une réponse si tu l'avais posée dans la section Aide et foire aux questions, monz
+
+--- #19 · msg369812 · Mar 15 Jan 2008, 14:53 · patore2 (Inahoori)
+Je suis tombe sur un squelette ci qui m'a donné pas mal d'os (250 je crois).
+Enfin juste pour mettre la section artefacts de ressource à jour. Désolé pas de capture d'écran.
+
+--- #20 · msg280735 · Mer 26 Sep 2007, 16:50 · Bigbentem (Inahoori)
+[Citation de: Lline le Mer 26 Sep 2007, 16:47]
+
+> Pour ce qui est des deux artefacts présents depuis jeudi, il est autorisé d'en parler.
+
+Donc On va avoir leur belle photo dans la liste Super bienvenu à eux
+
+--- #20 · msg371442 · Mer 16 Jan 2008, 19:08 · Muu (Inahoori)
+Bonjour, c'est juste pour dire que sur le terrain "lisière" on peut aussi chasser.
+
+--- #21 · msg280785 · Mer 26 Sep 2007, 17:47 · PhilouZ (Graphiste de 650km)
+En parler oui mais pas encore montrer les images de ce que j'en sais.
+
+Sinon pour la météo, vous pouvez parler de ce que vous pensez être bon, mais on ne confirmera rien de ce que vous direz pour le moment
+
+--- #21 · msg373717 · Sam 19 Jan 2008, 02:02 · Manuestperdu
+[Citation de: patore2 le Mar 15 Jan 2008, 14:53]
+
+> Je suis tombe sur un squelette ci qui m'a donné pas mal d'os (250 je crois).
+> Enfin juste pour mettre la section artefacts de ressource à jour. Désolé pas de capture d'écran.
+
+Je confirme, c'est "squelette animal" (250 os). j'ai l'icône qui va avec, mais je ne sais pas comment l'afficher sur le forum...
+
+Autre remarque: j'ai chassé pdt 1j et demi dans la jungle, et je n'ai pas chassé une seule panthère noire...
+
+--- #22 · msg281510 · Jeu 27 Sep 2007, 14:37 · loulou2110 (Inahoderi)
+Bon alors c'est parti pour les spéculations sur la météo,
+J'ai une forte tendance à penser que la mousson amène des rhumes car en deux mousson, mes trois persos ont tous chopé des rhumes...
+Je sais que ça ne sert pas à grandchose mais moi j'aime bien découvrir les ficelles du jeu...
+Et si tout le monde regarde les maladies qu'il chope en fonction de la météo... bah on le saura et on sera content!!
+
+--- #22 · msg374174 · Sam 19 Jan 2008, 18:38 · ddsp99 (Inahoori)
+[Citation de: Manuestperdu le Sam 19 Jan 2008, 02:02]
+
+> Je confirme, c'est "squelette animal" (250 os). j'ai l'icône qui va avec, mais je ne sais pas comment l'afficher sur le forum...
+
+Pour insérer une image il faut mettre l'URL (adresse internet) de l'image que tu veux afficher entre deux bornes img (je peux pas l'écrire la borne sinon ça fout la grouille dans le message).
+Tu n'as qu'à faire citer sur mon message et tu verras le code (NB: inutile de soumettre le message bien entendu une fois cité ...).
+[image http://91.121.97.47/media/4/data/objets/308/27606573.gif]
+
+--- #23 · msg281803 · Jeu 27 Sep 2007, 20:57 · aa987654 (Inahoderi)
+bon alors, ce week end, promis, je fais la maj
+
+là, j'étais un peu surbookée...
+
+--- #23 · msg374883 · Dim 20 Jan 2008, 15:06 · Manuestperdu
+Nouvel artefact de ressources que j'ai trouvé en me balladant sur l'île!
+
+Edit: ah... Il semblerait que ça soit interdit.. Bizarre, j'ai pourtant vérifié dans la liste des sujets interdits.
+
+Euh... Modo, si c'est corrigé en rouge, c'est que j'ai pas le droit de le dire, mmh?
+
+@ DSPP99: thx, comme tu le vois, ton conseil m'a été utile...
+
+--- #24 · msg281880 · Jeu 27 Sep 2007, 22:42 · monz (Inahoori)
+merci pour la réponse sur la digue ( sa devrais servir pour la mouson )
+
+--- #24 · msg374932 · Dim 20 Jan 2008, 15:59 · zazaboum (Inahoderi)
+Je pense que pour l'instant tu devrais te contenter de compléter sur les animaux et attendre pour les artefacts que les modos nous en donnent l'autorisation.
+
+--- #25 · msg283909 · Dim 30 Sep 2007, 22:09 · aa987654 (Inahoderi)
+maj faite !!
+
+--- #25 · msg376879 · Mar 22 Jan 2008, 17:46 · Manuestperdu
+[Citation de: zazaboum le Dim 20 Jan 2008, 15:59]
+
+> Je pense que pour l'instant tu devrais te contenter de compléter sur les animaux et attendre pour les artefacts que les modos nous en donnent l'autorisation.
+
+Ok!
+
+Je me permets quand même une remarque constructive (= qui cherche à ne PAS être agressive): j'ai trouvé assez flou la notion de sujets "interdits". Pour certains c'est limpide (ne pas parler des livres), mais pour d'autres, c'est pas très clair (notamment pour les artefacts liés à des events: comment savoir si l'artefact est lié exclusivement à cet événement?!).
+
+La preuve: j'ai bien vérifié la charte du forum avant de poster, et je me retrouve malgré tout à communiquer sur un sujet interdit alors que ce n'était pas intentionnel. J'ai corrigé à temps, heureusement, sinon c'était ban définitif direct. Dur!
+
+--- #26 · msg285583 · Mer 03 Oct 2007, 13:24 · flash (Inahoori)
+j'ai touver un artefact sur le site du crash!! je ne sais pas si cela fait parti des deux nouveaux dont vous parliez mais je pense que cela nécessiterais un petit MAJ
+
+Edit Par Jack Sparrow : Dans le doute il vaut mieux demander par MP à un Modo avant de poster sur le forum
+
+--- #26 · msg376892 · Mar 22 Jan 2008, 17:51 · Zeery (Inahoderi)
+C'est pourquoi il est précisé de demander à un modo lorsqu'on est pas sûr
+
+--- #27 · msg285587 · Mer 03 Oct 2007, 13:27 · Bigbentem (Inahoori)
+Je ne pense pas que l'on ai le droit d'en parler tel quel... Un modo validera
+
+--- #27 · msg377950 · Mer 23 Jan 2008, 13:41 · maara
+je sais pas si c'est là qu'il faut le mettre mais tant pis
+
+je suis à la recherche d'une oie pour passer au niveau 12 et ca fait 3 jours que je vais en lisières et en clairières mais je n'en trouve
+
+Je sais comment faire l'appat mais il me faut des ingrédients que je n'ai pas que dois je faire??
+
+--- #28 · msg287619 · Sam 06 Oct 2007, 15:30 · lebreton (Inahoori)
+Coucou,
+
+Voici un nouvel objet pour le ramassage de ressources (il ne s'agit pas d'un des fameux 2 objets super-spéciaux, que j'ai par ailleurs trouvés)
+
+scie à métaux
+*** garde ça pour toi ***
+
+P.S: si un modo passe par-là en disant que j'ai le droit de montrer, je vous mettrai l'image d'ici ce soir
+
+Edit Lline : Image et caractéristiques interdites pour le moment, merci
+
+--- #28 · msg378486 · Mer 23 Jan 2008, 21:00 · Manuestperdu
+[Citation de: Zeery le Mar 22 Jan 2008, 17:51]
+
+> C'est pourquoi il est précisé de demander à un modo lorsqu'on est pas sûr
+
+Ben, c'est ça le drame justement... J'étais sûr de mon coup, jusqu'à ce que je découvre mon mess corrigé par le site. C'est ça qui m'a mis la puce à l'oreille, sinon, j'y voyais que du feu.
+
+--- #29 · msg288190 · Dim 07 Oct 2007, 22:30 · aa987654 (Inahoderi)
+sujet secret
+
+--- #29 · msg380476 · Ven 25 Jan 2008, 15:44 · ingridb (Inahoderi)
+le belugo ne se trouve pas dans les lagons mais uniquement sur l'épave (j'en suis certaine à 99% car jamais trouver et impossible d'appâter)
+
+--- #30 · msg381490 · Sam 26 Jan 2008, 14:21 · Guskate (Inahoori)
+Je voulais juste dire que je viens de trouver un artefact que je n'ai pas vu dans la liste:
+
+*censuré*
+
+edit Dark Irina : c'est un artefact dont on ne parle pas pour le moment
+
+--- #31 · msg382351 · Dim 27 Jan 2008, 08:51 · Myraël (Inahoderi)
+bonjour,
+
+je dois tuer un tatoué argenté, dans le bestiaire c'est écrit qu'on le trouve dans les ruines
+mais sur la case des ruines, on ne peut chasser
+
+donc il faut le chasser sur les cases proches des ruines ?
+
+--- #32 · msg382354 · Dim 27 Jan 2008, 08:58 · zazaboum (Inahoderi)
+Soit en ramassant des pierres, soit en fouillant les ruines, mais tu ne rencontreras pas que des tatous argentés et en appatant.
+
+--- #33 · msg384174 · Lun 28 Jan 2008, 18:29 · sorick
+Sur la plage Est d'Inaho j'ai tuer un Varan Venimeux en me déplacent
+
+Nom animal : Varan Venimeux(déplacement)
+Lieu à ajouter : Plage
+Le reste : identique à ce qui est noté
+
+--- #50 · msg409196 · Dim 02 Mar 2008, 16:50 · caCtus (Miss Shaolan)
+Les lieux fouillables.
+
+Mais ce topic n'est pas un topic pour demander de l'aide, il sert à compléter le topic d'Inaho.
+
+--- #51 · msg418488 · Ven 14 Mar 2008, 11:32 · Gzu27 (Inahoori)
+Petite précision :
+
+Varan venimeux "chassable" aussi sur la plage.
+
+C'est en tout là que je viens d'en tuer un.
+
+Edit : non pas chassable, je me suis mal exprimé. Y'en a un qui m'est tombé d'ssus. S'pas pareil
+
+--- #52 · msg418586 · Ven 14 Mar 2008, 12:32 · wweraw (Inahoori)
+je viens de tomber sur une variante du croco
+
+Vous combattez un(e) crocodile agressif
+Caractéristiques de l'animal
+
+*censuré*
+
+Merci de ne pas dévoiler les carac ou gains des animaux agressifs
+
+je suis aussi tombé sur un jagua énervé
+
+--- #53 · msg418636 · Ven 14 Mar 2008, 12:54 · Minibenou (Inahoori)
+A oui moi aussi je viens d'en combattre un de croco agressif !
+
+C'est drôlement agressif ! J'allais poster les caractéristiques mais apparament faut pas
+
+--- #54 · msg420996 · Lun 17 Mar 2008, 15:07 · tefeiri86 (Inahoori)
+j'ai battu un rat l'autre jour sur le bateau pirate, il m'a donné un *censuré* en mourant
+pourtant je ne l'ai pas appercu dans le bestiaire ?!?
+
+C'est un des animaux liés à l'event du trésor des bateaux, merci de ne pas dévoiler ses caractéristiques ni ses gains
+De plus , il n'apaprait pas dans le bestiaire car c'est un animal d'evenement ponctuel.
+
+--- #55 · msg421032 · Lun 17 Mar 2008, 15:47 · zazaboum (Inahoderi)
+[Citation de: Gzu27 le Ven 14 Mar 2008, 11:32]
+
+> Petite précision :
+
+> Varan venimeux "chassable" aussi sur la plage.
+
+> C'est en tout là que je viens d'en tuer un.
+
+> Edit : non pas chassable, je me suis mal exprimé. Y'en a un qui m'est tombé d'ssus. S'pas pareil
+
+On peut l'appâter sur la plage donc je présume qu'on peut le chasser aussi.
+
+--- #56 · msg421075 · Lun 17 Mar 2008, 16:21 · caCtus (Miss Shaolan)
+Pas forcément. On peut appâter aux ruines sans pouvoir chasser, par exemple. ^^
+
+--- #57 · msg421776 · Mar 18 Mar 2008, 02:31 · Kasou (Inahoori)
+Le Thon est présent sur l'épave pirate.
+De même pour le Requin marteau.
+Le Pélican s'y trouve également, sans ramasser du bois.
+
+--- #58 · msg421829 · Mar 18 Mar 2008, 08:56 · Kasou (Inahoori)
+Le Crabe ne se trouve pas sur l'Epave pirate, en revanche il est bien présent sur la Vieille épave.
+...ou alors c'est suite à pas de chance. Vous avez déjà remarqué une différenciation des deux épaves ?
+
+--- #59 · msg421930 · Mar 18 Mar 2008, 11:34 · tefeiri86 (Inahoori)
+y en a une ou on ramasse du tissu pirate "blanc" et l'autre du tissu pirate "noir avec des tetes de morts" enfin d'apres le dessin des actions possibles
+
+et sans compter l'event special
+
+--- #60 · msg421939 · Mar 18 Mar 2008, 12:03 · Dark Irina [Absente] (Demonic Angel)
+Ici n'est pas le bon endroit pour un débat sur les épaves, ouvres plutot un topic dans Aide et Foire aux Questions
+
+--- #61 · msg433859 · Lun 31 Mar 2008, 09:06 · ingridb (Inahoderi)
+j'ai trouvé une petite araignée sur l'épave nord
+
+--- #62 · msg433864 · Lun 31 Mar 2008, 09:17 · wahzaboy (Inahoori)
+requin scie
+Caractéristiques de l'animal
+Attaque : 50 - Vie : 70
+
+Bonus: Belle chasse, vous récupérez 1 unité(s) de gant droit en cuir
+
+--- #63 · msg434199 · Lun 31 Mar 2008, 17:22 · micfred (Inahoori)
+En plus des endroits indiqués, on trouve également des tatous ordinaires sur le site de crash
+
+--- #64 · msg436846 · Jeu 03 Avr 2008, 15:06 · rochdibs (Inahoori)
+Pour le nasique préférez la clairière car en appâtant dans la jungle vous tombez plus sur des tatous que sur des nasiques.
+
+Beloga sur épave pirate en ramassant du bois.
+
+Un conseil à chaque fois qu'un animal à tuer figure dans vos objectifs suivez la méthode:
+1- Préparez l'appât.
+2- Si l'appât sert pour plusieurs animaux, Allez à l'endroit où seul votre animal y sera.
+
+exemple tatou + nasique à la jungle
+appât sert pour tatou + nasique.
+
+nasique se trouve à la jungle + à la clairière
+tatou ne se trouve pas à la clairière
+
+donc appâter nasique à la clairière
+cette méthode est infaillible et vous permets d'économiser vos appâts
+
+--- #65 · msg443878 · Jeu 10 Avr 2008, 21:27 · nonoloulou (Inahoderi)
+je voulais "chasser" un calamar geant au niveau de la barriere de corail selon le bestiaire mais je suis tombée 2 fois de suite sur un epaulard donc nous trouvons les epaulards egalement a la barriere de corail et pas seulement dans les lagons.
+
+--- #66 · msg464336 · Ven 02 Mai 2008, 13:30 · Elz (Inahoderi)
+Je viens d'appâter un pigeon sur le site du crash donc il quitte parfois les collines pour venir squatter le crash.
+J'ai fait un ptit screen pour la route, en laissant un tout petit bout de carte pour montrer où je suis.
+
+[image http://img225.imageshack.us/img225/5805/capturegr9.th.jpg] [http://img225.imageshack.us/my.php?image=capturegr9.jpg]
+
+--- #67 · msg465940 · Lun 05 Mai 2008, 15:12 · rochdibs (Inahoori)
+Nom animal : termites carnivores
+Lieu à ajouter : cimetière
+
+--- #68 · msg466898 · Mar 06 Mai 2008, 18:20 · rochdibs (Inahoori)
+Animal : petite araignée
+Lieu à rajouter: en ramassant du bois sur épave pirate
+
+--- #69 · msg466905 · Mar 06 Mai 2008, 18:36 · zazaboum (Inahoderi)
+[Citation de: rochdibs le Mar 06 Mai 2008, 18:20]
+
+> Animal : petite araignée
+> Lieu à rajouter: en ramassant du bois sur épave pirate
+
+On peut l'appâter aussi à cet endroit.
+
+--- #70 · msg469428 · Sam 10 Mai 2008, 18:42 · assilem (Inahoderi)
+J'ai rencontré un tatou argenté (j'ai l'image) qui avait 192 point de vie

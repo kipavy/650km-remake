@@ -1,0 +1,34 @@
+# $ [Bientôt résolu] Bug dans les livres de Zoologie
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=22694.0
+messages: 5 (captures lues : 1)
+
+--- #0 · msg357157 · Jeu 03 Jan 2008, 16:02 · gouzdaille (Shaolanom)
+salut a tous !!
+C'est Gouzdaille qui a un pb avec l'un de ses livres dernièrement trouvé : son image est remplacée par l'expression "livre de zoologie 6" dans laliste des livre, comme le montre l'image ci-contre :
+
+[image http://img524.imageshack.us/img524/2557/livresym8.gif]
+Je n'ai aucun renseignement sur les animaux qu'aurait dû me donner le livre 6 et je n'ai aucun appât supplémentaire gagné par ce livre, comme cela s'est fait avec les autres livres quand je les ai découvert !
+C'est embêtant car les objectifs liés aux chasses dépendent en autres des appâts pour la chasse et des infos sur les animaux, donc je souhaiterai pouvoir me servir de ce livre durement gagné ( car depuis ce livre, je n'ai plus trouver de livre, aucun en plusieurs tours de l'ile et un niv 19 de personnage...J'ai lu qu'il fallait être patient car les livres sont bien cachés, mais peut être que je ne peux plus recevoir de livre depuis celui en panne ?)Je pense que c'est un bug, je vous adresse donc le soucis...
+Merci d'avance aux devs et pour la résolution, et aux modérateurs de transmettre mon message aux interréssés !
+
+--- #1 · msg357158 · Jeu 03 Jan 2008, 16:03 · Bigbentem (Mister Inaho)
+Moi quand je mets ma souris sur le texte il me donne l'info bulle après pour les appâts il faut d'autres livres aussi donc pas de bug à ma connaissance
+
+Edit Lline parce que bon, c'est ptet pas la peine de trop en dire non plus
+
+--- #2 · msg357159 · Jeu 03 Jan 2008, 16:06 · Lline (Bibliothécaire)
+C'est a priori juste un souci d'image, car je te confirme que chez moi les appâts correspondants sont bien présents
+Il doit te manquer un autre livre pour débloquer leur fabrication...
+
+--- #3 · msg357160 · Jeu 03 Jan 2008, 16:06 · Looping (Evil Moderator)
+Alors, le bug d'affichage est connu et sera résolu au prochain déploiement du jeu, comme mentionné dans le récapitulatif de bugs.
+Ensuite, si tu passes ta souris sur le texte "livre de zoologie 6", une infobulle apparaitra.
+Finalement, si rien de nouveau n'est apparu, c'est qu'il te manque un livre d'une autre collection, mais ils sont plus difficiles à trouver.
+
+--- #4 · msg357165 · Jeu 03 Jan 2008, 16:09 · gouzdaille (Shaolanom)
+ok, merci d'avoir tiré ca au clair si vite !!!
+Dans ces cas précis, on ne sait jamais si cela vient de l'image ou d'un bug !
+Tu peux fermer le topique comme résolu vu qu'il sera réglé au prochain déploiement...
+Merci encore !

@@ -1,0 +1,26 @@
+# impossible d'accomplir les actions
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=70902.0
+messages: 6 (captures lues : 2)
+
+--- #0 · msg935810 · Ven 22 Avr 2011, 22:54 · loic39
+Bonjour, lorsque je suis sur une case, je ne peux accomplir aucune action, il y a marquer : chargement veuillez patienter et rien ne se passe, même en cliquant de nouveau dessus rien ne se passe. Ensuite par exemple lorsque je clique sur fabrication d'objets et que je clique ensuite sur armes, artefacts ou autre je reviens sur la page d'accueil pareil avec les amis, les artefacts, les bidouilles ... etc.
+Pourriez-vous m'aider, merci.
+
+--- #1 · msg935812 · Ven 22 Avr 2011, 23:04 · sud (Miss Shaolan)
+Salut,
+
+as-tu fais le réparateur de compte (page profil du jeu) ? Vidé mémoire cache et cookies ?
+
+--- #2 · msg935813 · Ven 22 Avr 2011, 23:08 · loic39
+Il est même impossible d'aller sur ma page profil. Je viens d'essayer.
+
+--- #3 · msg935830 · Sam 23 Avr 2011, 05:33 · Psikopat (Shaolanom)
+Essaie ces liens alors : ICI [http://www.650km.com/jeu/reparer_compte.html]et ICI [http://www.650km.com/jeu/vider_cache.html]
+
+--- #4 · msg935840 · Sam 23 Avr 2011, 11:03 · loic39
+C'est bon le jeu remarche ! Merci de votre aide
+
+--- #5 · msg935865 · Sam 23 Avr 2011, 16:39 · Psikopat (Shaolanom)
+Bon jeu

@@ -1,0 +1,47 @@
+# comment faire ?
+
+forum: Robinson aide Vendredi
+source: http://forum.650km.com/index.php?topic=71846.0
+messages: 10 (captures lues : 1)
+
+--- #0 · msg951592 · Mar 09 Août 2011, 22:18 · alexis9653 (Shaolanom)
+salut
+je voudrait savoir comment on créé un outil pour le jeu comme les sujet précédent ?
+
+--- #1 · msg951602 · Mar 09 Août 2011, 22:43 · Nad (Shaolanana)
+Bonsoir,
+
+Peux-tu être plus précise ? Quel outil veux-tu construire ?
+
+--- #2 · msg951605 · Mar 09 Août 2011, 22:45 · alexis9653 (Shaolanom)
+bah je c pas enfaîte mais je souhaite juste savoir comment fair
+on sais jamais peut être une idée de géni plus tard
+
+--- #3 · msg951606 · Mar 09 Août 2011, 22:49 · Nad (Shaolanana)
+Pour toutes constructions d'objets ou d'outils tu cliques sur l'avant dernière icone de la barre de taches du jeu. (Bobine de ficelle + marteau)
+
+Tu peux ensuite quels outils / bidouilles /outils ou autres tu peux construire en fonction des livres en ta possession.
+
+J'espère avoir répondu à ta question.
+
+--- #4 · msg951607 · Mar 09 Août 2011, 22:50 · alexis9653 (Shaolanom)
+non pas ce genr d'outil
+mais ceux qui utilise les flux xml
+
+--- #5 · msg951608 · Mar 09 Août 2011, 22:55 · Nad (Shaolanana)
+Alors là, je ne peux t'être d'aucun secours..... désolée.
+
+--- #6 · msg951609 · Mar 09 Août 2011, 22:58 · alexis9653 (Shaolanom)
+merci quand même si tu connais quelqu'un ?
+
+--- #7 · msg951644 · Mer 10 Août 2011, 11:57 · Bigbentem (Mister Renard)
+Tout dépend de ce que tu veux faire.
+Pour ma part j'ai participer et je participe toujours à un outil d'aide que jeu qui utilise GreaseMonkey un outil javascript qui permet de scripter les pages du jeu et rendre certaine action plus simples.
+
+Pour les flux XML, il suffit de faire des codes php qui pars les flux XML fournit par 650km
+
+--- #8 · msg951660 · Mer 10 Août 2011, 15:27 · alexis9653 (Shaolanom)
+j'aimerais en fair un sans greasmonkey
+
+--- #9 · msg951710 · Jeu 11 Août 2011, 12:38 · Bigbentem (Mister Renard)
+Donc il te reste le php et des appel vers les flux xml

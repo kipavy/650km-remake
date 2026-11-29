@@ -1,0 +1,245 @@
+# [web] GenFichTroc - Essayez le !
+
+forum: Le feu de camp
+source: http://forum.650km.com/index.php?topic=10803.0
+messages: 29 (captures lues : 3)
+
+--- #0 · msg232075 · Lun 30 Jui 2007, 11:44 · joyre (Inahoori)
+Bonjour, voilà, il y a quelques semaines, je voulais apprendre le php (ce que 'ai fait avec le site du zéro ! [http://www.siteduzero.com/tuto-3-4-0-un-site-dynamique-avec-php.html]) et puis je me suis dit que je pourrait peut-être faire un générateur de fiche de troc. C'est amusant comme idée vous ne trouvez pas ?
+
+C'est ce que j'ai fait, vous indiquez les valeurs de ce que vous souhaitez troquer, garder, etc et lui, il génère un code à copier sur votre fiche de troc du forum de 650KM.
+
+Merci de l'essayer et de me dire ce que vous en pensez
+Lien dans ma signature !
+
+--- #1 · msg232078 · Lun 30 Jui 2007, 11:47 · Angie (Shibari d'Enfer)
+tu as parlé de ça à angelstar avant ?
+
+--- #2 · msg232081 · Lun 30 Jui 2007, 11:50 · joyre (Inahoori)
+Pourquoi ? Il faut ?
+Je ne vois pas ce que je fait de mal, je développe un petit code et je vous demande de tester.
+
+--- #3 · msg232085 · Lun 30 Jui 2007, 11:51 · Jack Sparrow (ComMODOre grillé d'Inaho)
+[Citer]
+
+> [image http://www.650kilometres.com/images/bois.gif][image http://www.650kilometres.com/images/pierre.gif][image http://www.650kilometres.com/images/feuillage.gif][image http://www.650kilometres.com/images/fruits_et_legumes.gif] [image http://img408.imageshack.us/img408/7654/userbar2dh3.gif] [image http://www.650kilometres.com/images/fruits_et_legumes.gif][image http://www.650kilometres.com/images/feuillage.gif][image http://www.650kilometres.com/images/pierre.gif][image http://www.650kilometres.com/images/bois.gif]
+
+MISE À JOUR : 30/07/2007 à 11 h 48
+
+[Citer]
+
+> Besoin : je cherche
+> [image http://www.650kilometres.com/images/bois.gif] 10 unités
+
+[Citer]
+
+> Échange : je troque
+
+> [image http://www.650kilometres.com/images/pierre.gif] 20 unités
+
+[Citer]
+
+> Séquestre : je conserve
+
+> [image http://www.650kilometres.com/images/feuillage.gif] 30 unités
+
+--- #4 · msg232087 · Lun 30 Jui 2007, 11:53 · Dark Irina (Demonic Angel)
+Parceque 650km est un peu copyrighté quand même, ses graphismes aussi
+
+Alors oui, tu dis bien que 650 ne t'appartient pas, mais une autorisation serait la bienvenue...
+
+--- #5 · msg232088 · Lun 30 Jui 2007, 11:53 · Lline (Bibliothécaire)
+T'as pas grand chose en stock, Jack
+
+--- #6 · msg232089 · Lun 30 Jui 2007, 11:53 · Looping ([Mokona ModerA-Team])
+[Citer]
+
+> [image http://www.650kilometres.com/images/bois.gif][image http://www.650kilometres.com/images/pierre.gif][image http://www.650kilometres.com/images/feuillage.gif][image http://www.650kilometres.com/images/fruits_et_legumes.gif] [image http://img408.imageshack.us/img408/7654/userbar2dh3.gif] [image http://www.650kilometres.com/images/fruits_et_legumes.gif][image http://www.650kilometres.com/images/feuillage.gif][image http://www.650kilometres.com/images/pierre.gif][image http://www.650kilometres.com/images/bois.gif]
+
+MISE À JOUR : 30/07/2007 à 11 h 52
+
+[Citer]
+
+> Besoin : je cherche
+> [image http://www.650kilometres.com/images/bois.gif] 9999 unités[image http://www.650kilometres.com/images/pierre.gif] 9999 unités[image http://www.650kilometres.com/images/feuillage.gif] 9999 unités[image http://www.650kilometres.com/images/tissu.gif] 9999 unités[image http://www.650kilometres.com/images/tole.gif] 9999 unités[image http://www.650kilometres.com/images/silex.gif] 9999 unités[image http://www.650kilometres.com/images/poisson.gif] 9999 unités[image http://www.650kilometres.com/images/viande.gif] 9999 unités[image http://www.650kilometres.com/images/fruits_et_legumes.gif] 9999 unités[image http://www.650kilometres.com/images/coquillage.gif] 9999 unités[image http://www.650kilometres.com/images/os.gif] 9999 unités
+
+[Citer]
+
+> Échange : je troque
+
+[Citer]
+
+> Séquestre : je conserve
+
+--- #7 · msg232090 · Lun 30 Jui 2007, 11:54 · Jack Sparrow (ComMODOre grillé d'Inaho)
+Tout ça pour qu'on te dise que tu as pleins de choses en stock Loo
+
+Edit : Autant pour moi je lis pas en fait, donc en fait tout ça pour qu'on te donne pleins de choses en fait
+
+--- #8 · msg232091 · Lun 30 Jui 2007, 11:56 · Looping ([Mokona ModerA-Team])
+Au-delà du fait de savoir si tu peux ou pas faire ce truc, j'ai deux remarques:
+
+- Pourquoi limiter à 9999 ? Parfois on a besoin de beaucoup plus !!
+- Si je veux 'séquestrer' certaines denrées, je n'ai pas forcément besoin de dire combien je veux en garder, vu que personne est sensé connaitre ce que j'ai en stock. Tu devrais donc mettre des cases à cocher (un truc en plus en PHP ), et là, si t'as coché la case, l'icône apparait de ce que tu veux garder.
+
+@Jack: En fait, j'ai presque tous mes stocks à 10000, mais pas moyen de le dire, puis j'ai pas forcément envie de donner quelque chose
+
+--- #9 · msg232093 · Lun 30 Jui 2007, 11:57 · joyre (Inahoori)
+[Citer]
+
+> Parceque 650km est un peu copyrighté quand même, ses graphismes aussi
+
+> Alors oui, tu dis bien que 650 ne t'appartient pas, mais une autorisation serait la bienvenue...
+
+J'ai pas copié le graphisme.
+Mais si vous y tenez, je peux demander une autorisation
+
+--- #10 · msg232098 · Lun 30 Jui 2007, 12:02 · Lline (Bibliothécaire)
+Par ailleurs la bannière du haut... faudrait voir à l'enlever, on s'appelle pas tous Joyre
+
+Ceci dit personnellement je ne l'utiliserai pas, parce que je préfère mes présentations et que j'ai fini par connaître les codes pour les images et les différentes balises
+Mais ça peut sans doute aider ceux qui débutent sur le forum, j'imagine
+
+--- #11 · msg232100 · Lun 30 Jui 2007, 12:03 · Soliante (Miss Modotte)
+Ben, dans la mesure où tu intègres les icônes, tu copies le graphisme
+
+Mais je trouve que tout ceci est une bonne idée pour ceux qui ne sont pas habitués avec les codes (ceci dit, c'est comme ça qu'on apprend)
+
+--- #12 · msg232107 · Lun 30 Jui 2007, 12:06 · joyre (Inahoori)
+[Citer]
+
+> Ben, dans la mesure où tu intègres les icônes, tu copies le graphisme Clin d'oeil
+
+Ah ouai, merde ! Pas pensé
+Comment je fait pour demander l'autorisation à Angelstar ?
+
+Sinon, si je peux, je prévoit de continuer le développement et de rajouter la gestion des amis et un cadre je solde ........ [liste déroulante pour choisir la ressource] contre ........ [liste déroulante pour choisir la ressource]
+
+De plus il faut que je modifie l'image d'en-tête parce que c'est la mienne et qu'il y a marqué [Joyre]
+
+--- #13 · msg232117 · Lun 30 Jui 2007, 12:10 · Dark Irina (Demonic Angel)
+J'ai pas dit que c'était une mauvaise idée hein
+
+Mais c'est mieux de demander avant
+et pour demander à engelstar, essaie un mp ou un mail
+
+on peut aussi nous les modos remonter l'info
+
+--- #14 · msg232125 · Lun 30 Jui 2007, 12:14 · joyre (Inahoori)
+Bon, je préfère que vous vous chargiez de lui faire remonter l'info !
+Vous le connaissez mieux que moi.
+
+Et puis ben si il veux pas, vous n'aurez qu'a supprimer ce topic, et moi, je supprimerai ma signature !
+
+--- #15 · msg232177 · Lun 30 Jui 2007, 13:23 · PhilouZ (Graphiste de 650km)
+Moi je dis surtout qu'avec l'arrivée de la V2, ça va un peu devenir obsolète vu que les images ne se trouveront plus aussi facilement.
+
+Sinon remarque de la direction d'Omegames, il n'y a aucun soucis pour que les forumeurs utilisent cet outil pour leur troc s'ils le désirent.
+
+Les puristes qui préfèrent tapper leur code ou mise en page perso à la main continueront comme ils l'ont toujours fait.
+
+Ce qui aurais été mal et sanctionné, ça aurais de chercher à faire un code qui cherche à accèder au code de la V2.
+
+mais là c'est un outil communautaire, et Omegames encourage de genre d'initiatives personnelles pour peu que l'intéréssé s'adresse à un modérateur, admin ou dèv avant histoire de pas bosser pour rien.
+
+Donc c'est fun et amusant ton code, beau boulot ^^
+
+--- #16 · msg232307 · Lun 30 Jui 2007, 16:52 · djrafou (Shaolanom)
+C'est un peu dommage qu'il faille s'inscrire je trouve mais bon ^^
+
+--- #17 · msg232317 · Lun 30 Jui 2007, 17:06 · joyre (Inahoori)
+[Citer]
+
+> C'est un peu dommage qu'il faille s'inscrire je trouve mais bon ^^
+
+@djrafou : L'inscription n'est nécessaire que pour que l'ordinateur puisse retenir les valeurs que tu met dans les cases d'une connexion sur l'autre
+
+[Citer]
+
+> Moi je dis surtout qu'avec l'arrivée de la V2, ça va un peu devenir obsolète vu que les images ne se trouveront plus aussi facilement.
+
+@Philouz : Puis-je uploader les image des ressources sur mon FTP pour pas avoir "d'ennui" lors du passage à la V2 ?
+
+--- #18 · msg233610 · Mer 01 Aoû 2007, 14:48 · sarahdut (Melanahbrico)
+moi j'ai jamais fait de fiche de code car je n'avais pas envie de me casser la tête, je te remercie donc pour ta solution qui va bien me servir
+
+--- #19 · msg233851 · Mer 01 Aoû 2007, 22:01 · joyre (Inahoori)
+Merci beaucoup pour tes encouragements
+N'hésites pas à aller sur le forum de GenFichTroc [http://www.lagazetteverte.fr/punbb] pour suivre les nouveautés et donner ton avis ainsi que des suggestions d'amélioration.
+
+Encore merci d'utiliser GenFichTroc !
+
+--- #20 · msg245379 · Ven 17 Aoû 2007, 05:33 · joyre (Inahoori)
+Des modifications mineures ont été apportés.
+Voir http://www.lagazetteverte.fr/genfichtroc pour plus de détails.
+
+--- #21 · msg249932 · Mer 22 Aoû 2007, 23:19 · joyre (Inahoori)
+oO° Réorganisation de l'arborescence du site terminée °Oo rédigé le 16/08/2007 - 23h01
+
+Voilà ... Cette news pour vous dire que la restructuration de l'arborescence du site est terminée et l'entête du site est désormais inclue aux pages php grace à la fonction include() de PHP. Donc pour moi, cela vas devenir beaucoup plus pratique ! Les liens ont par conséquent été modifiés.
+
+Désormais l'accès au site se fait par l'intermédiaire de l'URL suivante : http://www.lagazetteverte.fr/genfichtroc
+Merci de mettre à jour vos favoris. Je laisse cependant encore une redirection de l'ancienne adresse vers la nouvelle.
+
+De votre côté, vous pouvez noter la modification de la section séquestre (remplacement des zones de texte par des cases à cocher) ainsi que l'apparition d'une nouvelle barre de navigation en dessous de l'entête. Cette barre est en phase de test (version bêta), aussi si vous rencontrez des soucis d'utilisation avec, merci de créer un post dans le forum Feedback-Bugs de GenFichTroc [http://lagazetteverte.fr/punbb/viewforum.php?id=3]
+De plus, une page de maintenance a été mise en place pour éviter d'engendrer des bugs lors des MAJ.
+
+@ bientôt !
+Commenter/voir les commentaires de cette news [http://lagazetteverte.fr/genfichtroc/commentaires.php?idnews=7&titrenews=R%E9organisation%20de%20l'arborescence%20du%20site%20termin%E9e]
+
+--- #22 · msg266777 · Dim 09 Sep 2007, 12:14 · joyre (Inahoori)
+[image http://tbn0.google.com/images?q=tbn:UXHg1LK3xkPGUM:http://www.cc-brennevaldecreuse.fr/images/divers/maintenance.gif]
+Le service sera indinponible pendant toute cette journée (dimanche 9 septembre).
+En effet, notre hébergeur, Olympe-Network [http://www.o-n.fr] est en train de procéder à une migration des données vers de nouveaux serveurs, plus puissants et plus fiables (qui leur appartiennent désormais).
+
+Nous vous invitons à nous rejoindre à partir du lundi 10 et nous vous rappellons que vous pouvez désormais gérer les plantes dans votre fiche de troc ...
+
+Merci à vous de tester GenFichTroc [http://www.lagazetteverte.fr/genfichtroc]
+Si vous cliquez sur le lien avant lundi, il est normal que vous tombiez sur une erreur 404.
+
+--- #23 · msg280985 · Mer 26 Sep 2007, 21:21 · joyre (Inahoori)
+Adieux
+
+La base de données de GenFichTroc vient d'être piratée.
+La totalité des informations s'y trouvants ont été supprimés.
+Le(s) pirate(s) n'ont pas pu visualiser les données contenues dans la BDD.
+Ne possédant pas de sauvegarde de la base de donnée, il m'est impossible de la restaurer.
+De son côté, l'hebergeur ne possède plus de sauvegarde asser récente de ma BDD.
+Face à cet echec, je n'ai pas la force ni le courage de continuer.
+Si vous êtes deçus, sachez que je le suis autant voir plus que vous.
+
+Je tient à remercier toutes les personnes m'ayant accompagné dans cette merveilleuse aventure,
+j'ai fait une erreur en ne sauvegardant ma BDD, j'en assume à présent les conséquence amers : c'est la fin
+
+Pour la gestion de vos trocs, je vous conseil l'excellent site de Kanji tof ou cricris :
+>> http://cricris.olympe-network.com/trocs/index.php
+
+--- #24 · msg281015 · Mer 26 Sep 2007, 21:40 · Lline (Bibliothécaire)
+Outch pas cool pour toi, ça
+
+--- #25 · msg300802 · Sam 27 Oct 2007, 18:31 · joyre (Inahoori)
+Le site est de retour !
+http://www.lagazetteverte.o-n.fr/genfichtroc
+
+Sans forum, sans rubrique news, sans livre d'or ni page pour présenter l'équipe mais le générateur fonctionne !
+
+Après quelques heures de travail pour reconstituer la structure de la BDD à partir de mes script PHP, le générateur fonctionne à nouveau !
+
+Pour les gens qui étaient déjà inscrits, vous devez vous réinscrire ceci à cause de la perte des infos contenus dans la BDD du au piratage .
+
+--- #26 · msg326645 · Mar 27 Nov 2007, 23:01 · rapadonf (Major Geek)
+Je me permet de laissé la dernière adressee de la cabane des troqueurs pour ceux qui seraient en mal de trocs
+
+http://cjabet.free.fr/trocs/
+
+--- #27 · msg326651 · Mar 27 Nov 2007, 23:07 · joyre (Inahoori)
+Roooo
+
+Ici c'est le topic de GenFichTroc ...
+Pas de la cabane des troqueurs ^^
+Va faire de la pub sur le bon topic
+
+--- #28 · msg327231 · Mer 28 Nov 2007, 18:10 · rapadonf (Major Geek)
+Je me suis permis parce qu'après avoir cliqué sur le lien dans ta signature je suis tombé sur une page d'erreur et j'en ai peut-être trop vite conclu que tu avait abandonné ce projet
+
+à ce propos, les autres liens de ta signature sont également périmés

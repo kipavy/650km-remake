@@ -1,0 +1,121 @@
+# [Bug à traiter en urgence] Ticket Surf
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=14841.0
+messages: 21 (captures lues : 8)
+
+--- #0 · msg272588 · Sam 15 Sep 2007, 18:01 · Culass (Shaolanom)
+Bonjour,
+
+Hier j'ai acheté un ticket Surf pour la somme de 15€. J'ai utilisé une partie pour acheter 20 graines de guarana à 10€.
+
+Or à l'instant j'ai voulu acheter 10 graines pour 5€, je rentre donc mon code et là surprise je me prend cette erreur :
+OVERLFLOW ON ATTRIBUT SID
+
+L'url de l'erreur était : https://nts0.ticket-surf.com/NTS3/SCRIPTS/INCLUDE/error_os.php?Status=210
+
+Merci donc je me recréditer mes 5€ sur mon ticket ou alors m'ajouter mes 10 graines de guarana dans mon inventaire.
+
+Merci beaucoup car j'en ai grand besoin !!!
+
+--- #0 · msg316349 · Jeu 15 Nov 2007, 00:27 · Tigerlily (Inahoderi)
+Hello,
+
+Je joue sur inaho avec le pseudo Tigerlily, et il y a quelques jours j'ai crée un autre perso sur Shaolan nommé lilybabe, ce soir Tigerlily et Lilybabe se sont rencontrées !!!
+
+Je m'explique : Tigerlily était au crash sud sur inaho a accumulé de la tole, et lilybabe avait besoin d'amis pour passer au niveau supérieur sur shaolan donc elle a criée et elle a eu Tigerlily dans ses amis !!!
+
+Alors que mes deux persos ne sont pas sur la même ile
+
+Tigerlily et Lilybabe ne peuvent pas trocquer, juste s'envoyer des messages et je ne peux supprimer Lilybabe des amis de Tigerlily et Tigerlily des amis de Lilybabe donc c'est bizarre tout ça ...
+
+Donc si c'est déja arrivé a quelqun...
+
+Sinon ben je signale ce gros bug, voila je crois que c'est fait, heuuu bien sur j'ai les screens a l'appui
+
+--- #1 · msg272761 · Sam 15 Sep 2007, 22:37 · Triton (The famous Shaol' Naturaliste)
+les dev regarderont ton problèmes dès que possible soit en sur (là c'est le weekend donc il faudra sans doute attendre un peu)
+
+--- #1 · msg316350 · Jeu 15 Nov 2007, 00:28 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+C'est pas plutôt survenu avec le système de parrainage cette amitié inter-iles ?
+
+--- #2 · msg284363 · Lun 01 Oct 2007, 18:11 · Culass (Shaolanom)
+Bonsoir,
+
+Cela fait maintenant 15 jours que j'ai signalé ce bug au sujet d'un ticket surf... donc je venais un peu aux nouvelles !!
+
+Merci pour votre réponse.
+Culass
+
+--- #2 · msg316353 · Jeu 15 Nov 2007, 00:30 · Tigerlily (Inahoderi)
+Ben j'en sais rien, le parrainage c'est pas a partir du niveau 10 ?
+
+--- #3 · msg315749 · Mer 14 Nov 2007, 16:21 · Looping ([Mokona ModerA-Team])
+Résolu ?
+
+--- #3 · msg316355 · Jeu 15 Nov 2007, 00:32 · Looping ([Mokona ModerA-Team])
+Non, tu deviens automatiquement ami avec la personne qui t'a parrainé, et donc... le parrain est ami de son filleul.
+
+--- #4 · msg315981 · Mer 14 Nov 2007, 20:02 · Culass (Shaolanom)
+Et non malheureusement...
+
+J'ai bien peur que ce soit passé à la trappe étant donné que ça doit pas arriver souvent... mais bon c'est bien dommage car 5€ de perdu !
+
+--- #4 · msg316356 · Jeu 15 Nov 2007, 00:32 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+[Citer]
+
+> Vous aimez 650KM.COM ? Parlez en à vos amis, votre concierge, votre boulanger, bref, à tout le monde quoi… Lorsque vos amis s’inscriront sur le jeu, ils indiqueront votre nom de survivant dans la partie PARRAIN du bulletin d’inscription.
+> Ensuite, au niveau 10, il gagnera 10 SACHETS DE THE ; dans le même temps, vous en gagnerez 3.
+> Cela est valable pour tous les « filleuls » que vous parrainerez, sans limites.
+
+Et apparemment, les parrains et filleuls se retrouvent amis in game même s'ils ne sont pas sur la même ile...
+
+--- #5 · msg315982 · Mer 14 Nov 2007, 20:04 · Lline (Bibliothécaire)
+Tu devrais peut-être essayer d'envoyer directement un mail à Omegames par le biais de la page Contacts en expliquant clairement ton problème...
+
+--- #5 · msg316357 · Jeu 15 Nov 2007, 00:34 · Tigerlily (Inahoderi)
+Ha bon ok tout s'explique alors lol, merci de vos réponses
+
+--- #6 · msg315988 · Mer 14 Nov 2007, 20:06 · Culass (Shaolanom)
+Mouais ok !
+
+Mais bon je viens de m'apercevoir que j'ai perdu le code de ce fameux ticket surf donc bon... vous pouvez fermer !
+De toute façon j'ai compris la leçon... quand j'achète des graines je paye direct par cb ça évite les intermédiaires et les soucis
+
+--- #6 · msg316392 · Jeu 15 Nov 2007, 01:37 · PhilouZ (Black Spider Modo et Graphiste de 650km)
+Ouf j'ai eu peur.
+
+Parce que sinon, ça aurait voulu dire que tu avaios une super méga grosse voix grâve !
+
+--- #7 · msg315996 · Mer 14 Nov 2007, 20:09 · Lline (Bibliothécaire)
+Outch oui, si tu as perdu le code ça risque d'être compliqué
+Mais de manière générale si tu as un souci avc un code acheté, hésite pas à te servir du formulaire Contacts, surtout qu'il y a une petite équipé dédiée aux mails chez Omegames et que de toute façon, eux seuls peuvent d'aider...
+
+--- #8 · msg315998 · Mer 14 Nov 2007, 20:10 · Looping ([Mokona ModerA-Team])
+Aïe, je croyais que tu avais déjà envoyé un message à Omegames depuis longtemps
+Mince, j'ai pas pensé à te le dire.
+
+--- #9 · msg316005 · Mer 14 Nov 2007, 20:13 · Culass (Shaolanom)
+Et non !
+
+En fait je pensais que cette section bug servait à faire la même chose... que les bugs étaient remontés à l'équipe d'Omegames !
+Et donc que mon mail ferait doublon...
+
+Mais bon c'est le jeu ma pov lucette
+Après ce n'est que 5€ vous me direz... c pas la mort mais bon c'est un peu frustrant !
+
+--- #10 · msg316009 · Mer 14 Nov 2007, 20:15 · Lline (Bibliothécaire)
+Bah vi, on remonte les bugs, mais un problème de ce genre perdu au milieu de tous les autres sera pas forcément repéré correctement, surtout que c'est un bug ponctuel... Dans un cas comme celui-là il vaut mieux en effet directement envoyer un mail, c'est plus efficace...
+Désolée que personne n'ait pensé à te le dire plus tôt (moi la première ^^)
+
+--- #11 · msg316010 · Mer 14 Nov 2007, 20:17 · Culass (Shaolanom)
+Pas de soucis !
+Je le saurais pour la prochaine fois... en espérant qu'il n'y ait pas d'autres prochaines fois justement
+
+--- #12 · msg316033 · Mer 14 Nov 2007, 20:29 · Looping ([Mokona ModerA-Team])
+OK.
+
+Bon, ben je ferme alors, malheureusement.
+
+--- #50 · msg315989 · Mer 14 Nov 2007, 20:06 · Touki (Inahoderi)
+Forcément ....

@@ -1,0 +1,416 @@
+# [Interview] Les questions des joueurs...
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=9309.0
+messages: 23 (captures lues : 1)
+
+--- #0 · msg217512 · Ven 29 Jun 2007, 13:28 · PhilouZ (Graphiste de 650km et)
+Bonjour à tous,
+
+comme vous avez pu le remarquer, l'ensemble de l'équipe d'Omegames est moins présente sur le forum en vue de la sortie prochaine de la V2.
+Mais nous ne vous oublions pas pour autant et c'est pour cela que nous venons à vous aujourd'hui.
+
+Afin de répondre à vos questions, nous mettons ce topic en place pour que vous puissiez y laisser vos questions inhérentes à 650km ou de façon plus générale à Omegames.
+
+Vous allez donc pouvoir poser vos questions et nous mettrons en place dans quelques jours un topic Interview comportant les réponses aux questions les plus pertinantes.
+
+Toute l'équipe de 650km vous répondra... graphistes, développeurs, concepteurs, etc... n'hésitez pas à poser les questions qui vous trottent dans la tête depuis si longtemps, vous aurez peut-être la réponse.
+
+Bonnes questions et surtout bon jeu
+
+--- #1 · msg217513 · Ven 29 Jun 2007, 13:30 · Looping (Mokona ModerA-Team)
+Résumé des questions
+
+Omegames et ses projets
+
+[Citer]
+
+> Question de Sidenn [http://forum.650km.com/index.php?action=profile;u=6582]:
+> J'aurais aimé avoir des nouvelles du projet "Vampira-city". Où en est-il, que devient-il, peut-on en voir des screen-shot ?
+
+[Citer]
+
+> Questions de Looping [http://forum.650km.com/index.php?action=profile;u=1138]:
+> Question 1: Quels sont vos futurs projets, si c'est pas indiscret. Euh en fait, ça l'est, donc j'espère même pas avoir une réponse
+
+> Question 2: Combien y a-t-il d'employés chez Omegames, qui bosse sur quoi ?
+
+> Question 3: Quels sont les futurs développements prévus sur 650km après la V2 ?
+
+> Question 4: Est-ce que Tourix fait vraiment repasser ses chemises par sa mère ?
+
+[Citer]
+
+> Questions de Zazaboum [http://forum.650km.com/index.php?action=profile;u=8790]:
+> * quelle est le statut de votre société ?
+> * combien êtes-vous dans votre société ?
+> * depuis quand existe-t'elle ?
+> * faites-vous du travail à domicile ou êtes-vous dans les mêmes locaux ?
+> * depuis quand avez-vous commencé à travailler sur la V2 ?
+> * combien êtes-vous à travailler sur le projet V2 ?
+> * travaillez-vous sur d'autres développements ou créations ?
+> * combien coute le développement d'un tel jeu ?
+> * quelle est la part de revenus issue de vos partenaires ?
+> * quelle est la part de revenus issue des joueurs ? (à ce propos je trouve le prix des GG élevé)
+> * combien de jeux créés par vous sont actuellement en fonction ?
+> * vous dormez quand ? vous n'en rêvez pas la nuit ?
+> * vous ne nous trouvez jamais chiant(e)s ?
+
+650km en général
+
+[Citer]
+
+> Question de Sauron [http://forum.650km.com/index.php?action=profile;u=3099]:
+> Vous n'avez jamais pensé faire une version anglophone du jeu ?
+
+[Citer]
+
+> Question de M2TER [http://forum.650km.com/index.php?action=profile;u=7948]:
+> Alors ma(mes) question(s) est(sont) toute simple..
+> Dans le campement, on construit des element tels que les barrieres, mur etc.. pour se proteger des innodations, tremblement de terre ou autre intemperies.. Intemperies malheureusement inexistantes sur la V1. Y en aura t il dans la V2?
+> Je trouve qu'il n'y a pas assez d'action exterieures (si ce n'est de tomber malade a 00h seulement de tps en tps quand il pleut.) De plus, j'ai aussi remarqué qu'il etait parfois plus rentable de mourrir, ou de chopper d'autre maladie que de se guerrir..
+
+[Citer]
+
+> Questions de rapadonf [http://forum.650km.com/index.php?action=profile;u=1887]:
+> Question 1: j'avais lu l'intervention d'un forumeur se disant d'un studio (Blizzard je crois), et qu'il vous demandait si vous étiez intéressé pour vendre une license du concept du jeu. Qu'en est-il ?
+
+> Question 2: Pensez-vous adapter 650km dans d'autres langues, et développer une version pour mobile / pda ?
+
+[Citer]
+
+> Question de maya97 [http://forum.650km.com/index.php?action=profile;u=1161]:
+> Pour revenir sur la question de Rapadonf, la société Omegames est-elle opéable? Ne craignez vous pas qu'un jeu concurrent apparaisse et soit une pure copie?
+
+[Citer]
+
+> Questions de beaugégé [http://forum.650km.com/index.php?action=profile;u=5668]:
+> L'amélioration étant un maître mot...je formule, un voeu personnel, à l'adresse des gestionnaires :
+
+> - essayez de FAIRE VARIER les plaisirs et donc les objectifs !!! J'ose vous dire que je ne fais pas partie des personnes qui apprécient de devoir augmenter les stocks de matières premières de façon exponentielle.
+
+> rechercher 800 viandes, puis 1000, puis 1200 n'a rien de vraiment excitant !
+
+> Je suis plus friand de recherches ou de fabrication d'objets ! (un naufragé...doit avoir de l'imagination ! et faire travailler ses méninges).
+
+> Pourquoi pas prévoir des quizz ou des QCM sur certaines cases permettant d'obtenir des artefacts ou objets de quête ? Ce n'est pas utopique...je crois...
+
+> Un deuxième souhait : Je ne joue pas à 650 kms avec un esprit de compétition...mais l'équilibrage bien calibré est indispensable afin de ne pas stagner sur un objectif...pendant une période trop importante !
+
+> - Chasser des animaux...oui ! mais un nombre raisonnable !
+> - Ramasser des pierres...oui ! mais à condition de pouvoir les utiliser facilement !
+
+> J'ai la preuve, maintenant que je connais un peu mieux le jeu, que l'imagination des développeurs est telle que nous pourrions être surpris par nos futurs objectifs ! Clin d'oeil
+
+> La monotonie...ne peut et ne doit être présente où Omegames intervient !
+
+[Citer]
+
+> Question de floflo76 [http://forum.650km.com/index.php?action=profile;u=8579]:
+> - Les personnes comme moi qui ont ouvert la porte bleue avec un peu de retard se retrouvent très décu de ne rien trouver derrière celle ci malgré la perte de temps et d'energie pour l'ouvrir, aurons nous la possibilité de retrouver ce qui s'y trouvait ou pas ? si non, pourrons nous savoir ce qui s'y cachait ?
+
+La V2 (tiens, des questions sur la V2, étrange )
+
+[Citer]
+
+> Question de Camisole [http://forum.650km.com/index.php?action=profile;u=4889]:
+> Dans la V2, la taille de l'écran sera-t-elle la même que celle de la béta ? Car celle-ci, plus grande qu'en V1 ralentit les chargement des pages même si ils ont été considérablement accéléré.
+
+[Citer]
+
+> Question de Sauron [http://forum.650km.com/index.php?action=profile;u=3099]:
+> Par contre, vu que je me retrouve assez vite limité en niveau (manque de thé), je n'ai pas encore pu tester l'arbre d'aptitudes. Est-ce que vous avez modifié les conditions d'apparition des aptitudes évoluées (parce que une qui était sensée apparaitre n'est pas apparue). Et est-ce que vous avez ajouté/retiré des aptitudes et enfin est-ce que de nouvelles aptitudes vont apparaitre par la suite ?
+
+[Citer]
+
+> Questions de Tyler Lecteur [http://forum.650km.com/index.php?action=profile;u=9691]:
+> Question 1: Je me posais une question concernant le développement de la V2 et ce topic tombe à point
+
+> Est que toutes vos idées de bases trouvent ou trouveront leur place dans la V2 voir V2.xx ou vous est-il arrivé de devoir renoncer à certaines choses pour des questions de codage trop compliqué ou trop lourd ?
+> En gros est ce que les difficultés de codages peuvent être à l'origine d'une modification des projets initiaux ou est ce que certaines idées vous tiennent suffisamment à coeur pour batailler longuement sur un point précis pas forcément flagrant aux yeux des joueurs ?
+
+> Question 2: J'ai une autre question mais qui marche que si la réponse est honnête
+
+> Est ce que la V2 qui vas sortir prochainement est à la hauteur de ce que le/les concepteur(s) du jeu attendai(en)t ?
+> L'ambition était-elle trop grande ou au contraire plus le développement du jeu prenait forme plus de choses vous avez pu y rajouter allant même plus loin que les attentes initiales ?
+
+> Je suppose que c'est ni tout noir ni tout blanc
+
+> Bon c'est un peu dans le même esprit que ma question précédente mais j'aime bien connaitre les tenants et les aboutissants entre projet et produit fini
+
+[Citer]
+
+> Question de daisy21 [http://forum.650km.com/index.php?action=profile;u=9654]:
+> Bonjour, j'ai une petite interrogation sur comment le transfert vers la V2 va se faire:
+
+> J'ai remarqué que les objectifs sont différents dans les 2 versions, en particulier que certains objectifs arrivent dans un ordre différent comme le livre de couture qui est demandé avant le livre d'arme dans la V2. Avez-vous pris cela en compte pour l'implantation de la V2? Ce serait embêtant de devoir refaire un objectif qu'on a déjà fait et encore pire de ne pas pouvoir trouber un livre 1 parce qu'on est déjà supposé l'avoir selon les objectifs de la V2.
+
+[Citer]
+
+> Question de maya97 [http://forum.650km.com/index.php?action=profile;u=1161]:
+> Moi j'ai une question simple mais bête: je pense que comme la majorité des français, après de longs mois de très dur labeur à programmer la V2, vous allez tous prendre quelques semaines de vacances largement bien méritées (enfin je suppose, Angelstar doit vous les accorder et se les accorder). Que se passera t-il si il y a un bug sur la V2 pendant vos vacances ou un problème de serveur?
+> Mohicane ou Tourix ou Philouz seront-ils enchainés pour parer à ce genre d'incident?
+
+[Citer]
+
+> Question de SEUL [http://forum.650km.com/index.php?action=profile;u=6164]:
+> Est ce que les objets deposables (filet de peche, piege a loup, ...) qui sont deja posés sur la V1 pourront etre migrés vers la V2 ?
+
+[Citer]
+
+> Question de Ludi33 [http://forum.650km.com/index.php?action=profile;u=9374]:
+> J'ai testé la V2 et je la trouve super à quelques exceptions près : Je trouve qu'il faut beaucoup + faire d'actions pour remonter ses barres (se baigner, boire, etc...) par rapport à l'ancienne version (où en environ 4 actions ça suffisait). Ensuite, si on boit dans la source, au bout de la 2ème fois, on est malade (pareil si on s'y baigne) ; résultat, la santé baisse très souvent mais pourtant il faut bien boire et se laver !! Se sont les détails pour jouer qui découragent un peu (pour ma part) car je passe plus mon temps à essayer de remonter mon niveau de faim, soif, santé... qu'à explorer l'île. Autre chose qui est moins gênant mais qui était sympa sur la 1ère version, c'était l'inventaire de base (bois, feuilles, etc...) qui n'apparait plus en bas de page : on ne sait jamais où on en est ! Sinon toutes les nouveautés sont bien (ce qu'il reste à faire pour atteindre l'objectif, la nouvelle interface, l'image d'en haut qui change dès qu'on change d'endroit...)
+> En fait ma question serait, est-ce que ce genre de détail sera amélioré par la suite ?
+
+[Citer]
+
+> Questions de celerie [http://forum.650km.com/index.php?action=profile;u=8957]:
+> Dans la V2:
+> combien il y aura d'îles?
+> est ce qu'il y aura des ruines?
+
+[Citer]
+
+> Question de Tornade [http://forum.650km.com/index.php?action=profile;u=7999]:
+> Je n'aurais qu'une question :
+
+> Ne pourriez-vous pas mettre un petit menu déroulant pour choisir le nombre de victuailles que l'on aimerais ingurgiter ?
+
+> Je pose cette question car sur la V1, je clique une fois sur viande (par exemple) et ensuite j'actualise la page du jeu puis cela répète l'action, donc je trouve ceci très pratique. Par contre cette manip. ne fonctionne pas sur la V2 (qui est vraiment superbe, en passant) et donc je dois à chaque coup sortir mon clavier de dessous mon bureau et c'est assez chiant lol (bah vi j'ai un bureau de M... Lol ). Hé puis je trouve les menus déroulants, tellement pratique hi hi hi
+
+> Enfin, bon ce n'est pas quelque chose de primordial mais juste une idée qui a surgit dans mon cerveau, tel le renard aux dents affûtées bondissant sur le lapin unijambiste.
+
+[Citer]
+
+> Question de Crapaud07 [http://forum.650km.com/index.php?action=profile;u=8669]:
+> Alors voila je voudrais savoir (plutot comprendre ) sur quoi la v2 va faire des changement !?! va-t-il faloir reconstruire notre campement retrouver nos artecats ? ainsi que nos amis ?
+
+[Citer]
+
+> Question de Buffy_Angel [http://forum.650km.com/index.php?action=profile;u=491]:
+> j'ai remarque que
+> - les points d'hygiene diminuaient de la meme maniere qu'augmentait ceux de faim
+> - et que le nombre de points récuperes lorsque l'on se lave, et bien c'est pas terrible
+> est ce que un réequilibrage est prevu?
+
+> donc d'une maniere plus generale :
+> quelles sont les parties du jeu qui devraient etre reéquilibrées?
+
+[Citer]
+
+> Question de Piochounette [http://forum.650km.com/index.php?action=profile;u=7441]:
+> Lors du passage de la V1 à la V2, les objectifs du genre "tuer X poulets" vont apparaitre.
+> X tiendra compte de quoi ? Du niveau du joueur, ou bien cela sera compté comme un novuel objectif, donc depart de 0 ?
+> (en gros, je veux savoir si on risque de se ramasser des "tuer 46 tarentules" alros qu'on n'avait pas de tarentules à la V1) ^^
+
+[Citer]
+
+> Question de :
+
+[Citer]
+
+> Question de :
+
+[Citer]
+
+> Question de :
+
+--- #2 · msg217517 · Ven 29 Jun 2007, 13:40 · Camisole (Melanahnis)
+Dans la V2, la taille de l'écran sera-t-elle la même que celle de la béta ? Car celle-ci, plus grande qu'en V1 ralentit les chargement des pages même si ils ont été considérablement accéléré.
+
+--- #3 · msg217541 · Ven 29 Jun 2007, 14:07 · Looping (Mokona ModerA-Team)
+SVP, évitez les questions à la noix. Ca nous donne du boulot en plus. A la limite, faites un topic dans le Feu de Camp avec des questions stupides, mais pas ici
+
+(Camisole, je parle pas de ton message )
+
+--- #4 · msg217592 · Ven 29 Jun 2007, 14:45 · Sauron
+Bonjour
+
+Et félicitations pour la V2. Je l'ai testée, elle est géniale.
+
+Par contre, vu que je me retrouve assez vite limité en niveau (manque de thé), je n'ai pas encore pu tester l'arbre d'aptitudes. Est-ce que vous avez modifié les conditions d'apparition des aptitudes évoluées (parce que une qui était sensée apparaitre n'est pas apparue). Et est-ce que vous avez ajouté/retiré des aptitudes et enfin est-ce que de nouvelles aptitudes vont apparaitre par la suite ?
+
+Merci
+
+PS: Je suis à la recherche d'un emploi, mais je ne sais ni programmer ni dessiner. Vous avez besoin de personne ?
+
+--- #5 · msg217619 · Ven 29 Jun 2007, 15:39 · Tyler Lecteur (Inahoori)
+Bonjour
+
+Je me posais une question concernant le développement de la V2 et ce topic tombe à point
+
+Est que toutes vos idées de bases trouvent ou trouveront leur place dans la V2 voir V2.xx ou vous est-il arrivé de devoir renoncer à certaines choses pour des questions de codage trop compliqué ou trop lourd ?
+En gros est ce que les difficultés de codages peuvent être à l'origine d'une modification des projets initiaux ou est ce que certaines idées vous tiennent suffisamment à coeur pour batailler longuement sur un point précis pas forcément flagrant aux yeux des joueurs ?
+
+Merci et courage pour la sortie de la V2
+
+--- #6 · msg217637 · Ven 29 Jun 2007, 16:24 · Sauron
+Vous n'avez jamais pensé faire une version anglophone du jeu ?
+
+--- #7 · msg217684 · Ven 29 Jun 2007, 17:18 · Ludi33
+Bonjour,
+J'ai testé la V2 et je la trouve super à quelques exceptions près : Je trouve qu'il faut beaucoup + faire d'actions pour remonter ses barres (se baigner, boire, etc...) par rapport à l'ancienne version (où en environ 4 actions ça suffisait). Ensuite, si on boit dans la source, au bout de la 2ème fois, on est malade (pareil si on s'y baigne) ; résultat, la santé baisse très souvent mais pourtant il faut bien boire et se laver !! Se sont les détails pour jouer qui découragent un peu (pour ma part) car je passe plus mon temps à essayer de remonter mon niveau de faim, soif, santé... qu'à explorer l'île. Autre chose qui est moins gênant mais qui était sympa sur la 1ère version, c'était l'inventaire de base (bois, feuilles, etc...) qui n'apparait plus en bas de page : on ne sait jamais où on en est ! Sinon toutes les nouveautés sont bien (ce qu'il reste à faire pour atteindre l'objectif, la nouvelle interface, l'image d'en haut qui change dès qu'on change d'endroit...)
+En fait ma question serait, est-ce que ce genre de détail sera amélioré par la suite ?
+J'espère ne pas m'être montrée trop critique, ce n'est pas mon but, je veux juste expliquer mon avis :-)
+
+--- #8 · msg217689 · Ven 29 Jun 2007, 17:27 · Tyler Lecteur (Inahoori)
+J'ai une autre question mais qui marche que si la réponse est honnête
+
+Est ce que la V2 qui vas sortir prochainement est à la hauteur de ce que le/les concepteur(s) du jeu attendai(en)t ?
+L'ambition était-elle trop grande ou au contraire plus le développement du jeu prenait forme plus de choses vous avez pu y rajouter allant même plus loin que les attentes initiales ?
+
+Je suppose que c'est ni tout noir ni tout blanc
+
+Bon c'est un peu dans le même esprit que ma question précédente mais j'aime bien connaitre les tenants et les aboutissants entre projet et produit fini
+
+--- #9 · msg217693 · Ven 29 Jun 2007, 17:33 · daisy21 (Shaolanana)
+Bonjour, j'ai une petite interrogation sur comment le transfert vers la V2 va se faire:
+
+J'ai remarqué que les objectifs sont différents dans les 2 versions, en particulier que certains objectifs arrivent dans un ordre différent comme le livre de couture qui est demandé avant le livre d'arme dans la V2. Avez-vous pris cela en compte pour l'implantation de la V2? Ce serait embêtant de devoir refaire un objectif qu'on a déjà fait et encore pire de ne pas pouvoir trouber un livre 1 parce qu'on est déjà supposé l'avoir selon les objectifs de la V2.
+
+Merci et félicitation pour pour ce jeu vraiment génial.
+
+--- #10 · msg217715 · Ven 29 Jun 2007, 18:13 · M2TER
+Bonjour a tous..
+
+Tout d'abord bravo a l'equipe de 650km.
+
+Alors ma(mes) question(s) est(sont) toute simple..
+Dans le campement, on construit des element tels que les barrieres, mur etc.. pour se proteger des innodations, tremblement de terre ou autre intemperies.. Intemperies malheureusement inexistantes sur la V1. Y en aura t il dans la V2?
+Je trouve qu'il n'y a pas assez d'action exterieures (si ce n'est de tomber malade a 00h seulement de tps en tps quand il pleut.) De plus, j'ai aussi remarqué qu'il etait parfois plus rentable de mourrir, ou de chopper d'autre maladie que de se guerrir..
+
+Merci
+Bonne continuation a l'equipe, et bonne survie aux joueurs.
+Bye
+
+--- #11 · msg217739 · Ven 29 Jun 2007, 18:42 · rapadonf (Major Geek)
+Bonsoir,
+
+j'avais lu l'intervention d'un forumeur se disant d'un studio (Blizzard je crois), et qu'il vous demandait si vous étiez intéressé pour vendre une license du concept du jeu. Qu'en est-il ?
+
+Pensez-vous adapter 650km dans d'autres langues, et développer une version pour mobile / pda ?
+
+Merci à vous tous.
+
+bisou à Ginette
+
+--- #12 · msg217801 · Ven 29 Jun 2007, 20:35 · maya97 (Inahoderi)
+Moi j'ai une question simple mais bête: je pense que comme la majorité des français, après de longs mois de très dur labeur à programmer la V2, vous allez tous prendre quelques semaines de vacances largement bien méritées (enfin je suppose, Angelstar doit vous les accorder et se les accorder). Que se passera t-il si il y a un bug sur la V2 pendant vos vacances ou un problème de serveur?
+Mohicane ou Tourix ou Philouz seront-ils enchainés pour parer à ce genre d'incident?
+
+[Citation de: rapadonf le Ven 29 Jun 2007, 18:42]
+
+> j'avais lu l'intervention d'un forumeur se disant d'un studio (Blizzard je crois), et qu'il vous demandait si vous étiez intéressé pour vendre une license du concept du jeu. Qu'en est-il ?
+
+Pour revenir sur la question de Rapadonf, la société Omegames est-elle opéable? Ne craignez vous pas qu'un jeu concurrent apparaisse et soit une pure copie?
+
+Sur la V2 que j'ai surtout testée en Bêta privée, pas grand chose à dire c'est super bien( j'adore le déplacement en diagonale et la vision de notre personnage et la variété des objectifs), j'attends surtout les évolutions de concept du jeu et les nouvelles aventures qu'avait imaginé Angelstar à l'origine. Utilisation des objets de quête, évolution des ruines, et voyage inter-iles. Mais je pense que vous commencerez à mettre cela en place à la rentrée.
+
+Dernière petite question: peut être avais-je mal lue, mais la migration V1 vers la V2 va t-elle vraiment durer 6 mois?
+
+Bonnes vacances à tous.
+
+--- #13 · msg217818 · Ven 29 Jun 2007, 21:28 · beaugege
+Je commencerai par vous remercier pour le concept du jeu qui n'a pas pas d'équivalent !
+
+Bravo donc à toutes les personnes qui ont oeuvré pour cette V2...chez Omegames.
+
+L'amélioration étant un maître mot...je formule, un voeu personnel, à l'adresse des gestionnaires :
+
+- essayez de FAIRE VARIER les plaisirs et donc les objectifs !!! J'ose vous dire que je ne fais pas partie des personnes qui apprécient de devoir augmenter les stocks de matières premières de façon exponentielle.
+
+rechercher 800 viandes, puis 1000, puis 1200 n'a rien de vraiment excitant !
+
+Je suis plus friand de recherches ou de fabrication d'objets ! (un naufragé...doit avoir de l'imagination ! et faire travailler ses méninges).
+
+Pourquoi pas prévoir des quizz ou des QCM sur certaines cases permettant d'obtenir des artefacts ou objets de quête ? Ce n'est pas utopique...je crois...
+
+Un deuxième souhait : Je ne joue pas à 650 kms avec un esprit de compétition...mais l'équilibrage bien calibré est indispensable afin de ne pas stagner sur un objectif...pendant une période trop importante !
+
+- Chasser des animaux...oui ! mais un nombre raisonnable !
+- Ramasser des pierres...oui ! mais à condition de pouvoir les utiliser facilement !
+
+J'ai la preuve, maintenant que je connais un peu mieux le jeu, que l'imagination des développeurs est telle que nous pourrions être surpris par nos futurs objectifs !
+
+La monotonie...ne peut et ne doit être présente où Omegames intervient !
+
+Merci de votre attention !
+
+--- #14 · msg217820 · Ven 29 Jun 2007, 21:32 · Sidenn
+Bonjour,
+
+J'aurais aimé avoir des nouvelles du projet "Vampira-city". Où en est-il, que devient-il, peut-on en voir des screen-shot ?
+
+Merci d'avance,
+
+Sidenn
+
+--- #15 · msg217841 · Ven 29 Jun 2007, 22:17 · SEUL (Mokonaka)
+Question: Est ce que les objets deposables (filet de peche, piege a loup, ...) qui sont deja posés sur la V1 pourront etre migrés vers la V2 ?
+
+--- #16 · msg217847 · Ven 29 Jun 2007, 22:24 · Looping (Mokona ModerA-Team)
+[Citation de: rapadonf le Ven 29 Jun 2007, 18:42]
+
+> j'avais lu l'intervention d'un forumeur se disant d'un studio (Blizzard je crois), et qu'il vous demandait si vous étiez intéressé pour vendre une license du concept du jeu. Qu'en est-il ?
+
+Il s'agissait d'une hoax fait par un forumeur qui s'est fait bannir pas longtemps après (pour d'autres raisons). Comme le faisait observer Tourix: comme si la société Blizzard allait prendre contact avec Omegames via le forum un dimanche après-midi ^^
+
+--- #17 · msg217856 · Ven 29 Jun 2007, 22:43 · Looping (Mokona ModerA-Team)
+[Citation de: maya97 le Ven 29 Jun 2007, 20:35]
+
+> Dernière petite question: peut être avais-je mal lue, mais la migration V1 vers la V2 va t-elle vraiment durer 6 mois?
+
+Tu as vraiment mal lu
+Je connais pas les détails, mais le temps de transfert sera sans doute de l'ordre de grandeur de l'heure ou de jour.
+
+--- #18 · msg217858 · Ven 29 Jun 2007, 22:47 · Looping (Mokona ModerA-Team)
+Merci d'éviter de poser des questions techniques du genre: pourquoi j'ai pas accès à la beta, pourquoi ça plante, etc. Ces questions ont leur place plutot ici [http://forum.650km.com/index.php/board,52.0.html].
+
+Les questions attendues sont plutot de l'ordre de: quels sont vos futurs projets, combien y a-t-il d'employés chez Omegames, qui bosse sur quoi, quels sont les futurs développements prévus sur 650km après la V2, est-ce que Tourix fait vraiment repasser ses chemises par sa mère (euh, non, peut-être pas ça )
+
+--- #19 · msg218224 · Sam 30 Jun 2007, 13:58 · zazaboum (Inahoderi)
+Bon alors Tourix ? oui ou non
+
+Quelques questions :
+
+* quelle est le statut de votre société ?
+* combien êtes-vous dans votre société ?
+* depuis quand existe-t'elle ?
+* faites-vous du travail à domicile ou êtes-vous dans les mêmes locaux ?
+* depuis quand avez-vous commencé à travailler sur la V2 ?
+* combien êtes-vous à travailler sur le projet V2 ?
+* travaillez-vous sur d'autres développements ou créations ?
+* combien coute le développement d'un tel jeu ?
+* quelle est la part de revenus issue de vos partenaires ?
+* quelle est la part de revenus issue des joueurs ? (à ce propos je trouve le prix des GG élevé)
+* combien de jeux créés par vous sont actuellement en fonction ?
+* vous dormez quand ? vous n'en rêvez pas la nuit ?
+* vous ne nous trouvez jamais chiant(e)s ?
+
+Non, je ne suis pas Audit ! merci pour tout.
+
+--- #20 · msg218226 · Sam 30 Jun 2007, 14:16 · celerie (Inahoderi)
+salut
+j'ai des questions sur la v2
+combien il y aura d'îles?
+est ce qu'il y aura des ruines?
+
+--- #21 · msg218473 · Sam 30 Jun 2007, 22:01 · Tornade (Phi-Karaho)
+Bonjour,
+
+Je n'aurais qu'une question :
+
+Ne pourriez-vous pas mettre un petit menu déroulant pour choisir le nombre de victuailles que l'on aimerais ingurgiter ?
+
+Je pose cette question car sur la V1, je clique une fois sur viande (par exemple) et ensuite j'actualise la page du jeu puis cela répète l'action, donc je trouve ceci très pratique. Par contre cette manip. ne fonctionne pas sur la V2 (qui est vraiment superbe, en passant) et donc je dois à chaque coup sortir mon clavier de dessous mon bureau et c'est assez chiant lol (bah vi j'ai un bureau de M... ). Hé puis je trouve les menus déroulants, tellement pratique hi hi hi
+
+Enfin, bon ce n'est pas quelque chose de primordial mais juste une idée qui a surgit dans mon cerveau, tel le renard aux dents affûtées bondissant sur le lapin unijambiste.
+
+P.S: Pendant que j'y suis, j'en profite pour dire que j'adore ce jeu et que je félicite toute l'équipe pour tout le travail et l'énergie qu'ils y mettent. Franchement, de toutes les simulations virtuelles que je fait ou que j'ai faites, celui-ci est de loin le meilleur. Alors, bravo à toute l'équipe.
+
+--- #22 · msg218771 · Dim 01 Jui 2007, 18:07 · crapaud07 (Inahoderi)
+bonjour bonjour !
+
+Alors voila je voudrais savoir (plutot comprendre ) sur quoi la v2 va faire des changement !?! va-t-il faloir reconstruire notre campement retrouver nos artecats ? ainsi que nos amis ?
+
+merci d'avance !

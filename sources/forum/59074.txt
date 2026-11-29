@@ -1,0 +1,24 @@
+# bug journal des anciens
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=59074.0
+messages: 5 (captures lues : 2)
+
+--- #0 · msg746866 · Mer 11 Nov 2009, 21:07 · petroval (Shaolanom)
+Bonjour,
+
+Je n'arrive pas à acheter le journal des anciens malgré que j'ai tous les 650km points nécessaires. Il ne se passe strictement rien lorsque je clique sur "acheter maintenant", comme si l'image ne comportait aucun lien... Que se passe t-il ?
+
+--- #1 · msg746892 · Mer 11 Nov 2009, 22:01 · Triton (Naufragé esseulé)
+tu clic bien sur l'onglet dans ancien en haut à droite du jeu?
+
+--- #2 · msg746894 · Mer 11 Nov 2009, 22:02 · petroval (Shaolanom)
+oui... d'ailleurs le lien pour acheter les points ne fonctionne pas non plus en passant par là
+
+--- #3 · msg746895 · Mer 11 Nov 2009, 22:06 · Triton (Naufragé esseulé)
+étrange (c'est donc bien celui-là: http://www.650km.com/jeu/devotion.html )
+essaye de vider ton cache/cookie et de relancer la page (ctrl+F5)
+
+--- #4 · msg746896 · Mer 11 Nov 2009, 22:26 · petroval (Shaolanom)
+Nickel, après avoir vidé les caches/cookies tout à fonctionné normalement.
+Merci beaucoup Triton

@@ -1,0 +1,44 @@
+# [suggaliérations]En vracs...
+
+forum: Suggestions et Améliorations
+source: http://forum.650km.com/index.php?topic=21749.0
+messages: 1 (captures lues : 1)
+
+--- #0 · msg348818 · Sam 22 Déc 2007, 22:15 · riesseg (Nounours vert romantique de Mokona)
+le titre
+Pourquoi suggalérations? ça veut rien dire? t'as pas lu les règles? boulet!
+Beuh nan... mais vu que je vais faire un mixe des deux, bin je le fais aussi dans le titre.
+
+le contenu de ce qui va suivre
+Ca va être en vrac, ça a peut être déjà été dit...et surrement par moi dans le sujet avec le vote des ressources. J'avoue que je suis pu très fidèle et je ne savais pas que ce forum était revenu. Je suis tombé dessus par hasard, donc je l'étrenne.
+Je m'excuse par avance pour tout ce qui va suivre... Mais j'espere que dans la multitude, y'aura des trucs qui seront relevés par l'équipe que je l'aime, l'aime, l'aime.
+
+general
+0/Troll-mode: acheter 34serveurs
+1/dans les minis jeu: ne pas mettre le "il vous reste Xparties". Laissez l'image en couleur quand il reste une partie de dispo, et quand y'a pu de partis, mettre une image autre (image en NB avec un texte "plus de partie dispo")
+
+ergonomie
+pour l'inventaire, et l'inventaire des bidouilles.
+1/ mettre la fabrication des armes et articles de peche dans l'onglet chasse/peche qui pour l'instant ne sert quasiment à rien (en plus, il n'affiche pas les articles de chasses). L'onglet pourrai rassembler le listing ET la fabrication... met toujours l'équipement des armes dans la page de l'équipement.
+2/ pour ce qui est du menu bidouille. je ne doute pas que vous ayez deja une idée... dans le doute:
+- mettre la fabrication des gants en paire. asqu'on fabrique rarement un seul gants...
+- mettre une option "fabriquer un habit complet de [type]" pour gagner un peu de temps (ainsi que 3requetes, et 3refresh )
+- bien que diviser en catégories, pourquoi pas mettre des onglets ici aussi? verticaux, à gauche, pour ce qui est médecines, habits, outils, [ajout de la semaine derniere]... ca permettrai de ne plus avoir a scroller pendant 107ans pour atteindre la chausette de tissu... pour les parties, vous pouvez même faire 1onglet par type de livre ca serai des plus logiques.
+
+gameplay
+1/pour les objectifs, diminuer carrément les collectes de ressources. C'est rasoirs et rien que de voir le titre et la quantité (plusieurs milliers) ça fait pleurer. préférez les objectifs de fabrications d'objet plutot.
+2/ forcer la fabrique d'objet et de fouiller les recoins des possibilités. quand on trouve un livre, l'objectif suivant sera de faire tout ce qu'il y'a dans le livre. on trouve plusieurs livres? soit vous stockez et ca sera pour l'objectifs suivant, soit seul le dernier livre trouver et prit en compte pour l'objectif.
+3/ rendre plus avantageux/vital le campement.
+- Faites que la douche nettoie plus que les lingettes (surtout quand elle est évoluée).
+- rendre le recuperateur d'eau plus attractif, bien plus que les bouteilles (surtout quand il est évolué)
+----- exemple pour les 2: niv1: 15%, niv2: 30%, niv3: 50%, niv4: 70% histoire qu'on soit content de l'avoir construit... Et quand on voit le dessin (une belle douche avec resevoir, sol en dur et porte OU un evier surelever, avec robinet et une grosse reserve) on espere pouvoir se laver proprement et boir de tout son soul
+- Le feu plus attractif. si on est dans le camp ET le feu et allumé, viande et poisson apporte 50% plus de nourriture et 10% moins de pert d'hygiène
+- le bassin et le jardin plus rentable. j'irai pas jusqu'a vous dire de faire une gestion complexe des deux, avec en fonction du nombre de graines planté, est ce que le jardin est arrosé, est ce qu'il est béché OU en fonction du nombre de poisson dedans, de la bouffe qu'on leur donne, est ce que l'eau est propre (remarquez, ça serai cool pour la v2.5 ou la v3 )
+- une nuit dans le cpt plus profitable. regain d'energie, de vie, reduction de la perte de l'hygiène ( on est dans un lit) et de la nourriture (on a une couverture, il fait moins froid, on est en sécurité donc on dort mieux et on tremble pas) SI il y'a le feu(et poum, il reprend un peu d'importance suis la) apres, il me semble qu'i ly'a deja un regain de vie? je sais pas, j'y suis jamais à la maj
+4/ pour les objectifs encore, pourquoi ne pas forcer a chaque passage a niveau a avoir un p'tit stock de matiere premiere? genre SI il y'a moins de X unités de [ficelle, fil de fer, toile renforcée, armes, habit, medocs] ALORS en faire plus de Y (en fonction du niveau). Bien sur, d'autres objectifs autour...
+5/ les plantes... voui... je sais pas du tout comment ça marche. Il parait que ca se trouve que dans les ruines... j'pense que couplet a une compétences "herboriste" qui apparaitrai quand on a trouver 2,3,4 ou 5 livres serai pas mal. après, pour certaines cases, une options "rechercher des plantes médicinales". on trouve les plantes en fonction du nbre de livre qu'on a, en fonction de la case, du type de terrain de la case, et du nombre de point dans la comp herboriste. ca existe peut être, j'avoue que j'ai pas passer de niveau depuis un baille
+6/ la barque. Elle est cool... mais une fois qu'elle est faite, on ne "l'utilise" plus (tout du moins pour l'instant. on pourrait commencer par faire un radeau, qui nous permettrai d'aller que sur qques cases (les lagons et les criques) puis apres seulement passer a la barque (toutes les cases) pis pourquoi pas ajouter une voile (50%de cout de deplacement). Ca serai marrant et redonnerai un peu de punch a cet outil (outre l'option hypothétique du déplacement inter îles)
+
+peut etre d'autres idées un jour... Mais y'a deja un peu de matière là, nan? et dans le tas, vu que j'ai pas lu le forum, y'en a peut être la moitié de nouveau... je sais pas... a m'ferai plaisir de savoir approximativement (un 'ti pourcentage) le taux d'idée nouvelle... juste comme ça a titre indicatif.
+
+Bravo pour tout ce que vous faites, une double ration de café pour les programmeurs, et bonne chance pour la suite.

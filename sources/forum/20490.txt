@@ -1,0 +1,119 @@
+# [A traiter - Bloquant] Impossible de fabriquer certaines bidouilles
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=20490.0
+messages: 29 (captures lues : 1)
+
+--- #0 · msg338975 · Mer 12 Déc 2007, 07:53 · baptistou
+bonjour,
+lorsque je veux fabriquer de la ficelle ,j'ai le message disant que je n'ai pas les ressources disponibles alors que j'ai des feuilles , donc je ne peux pas fabriquer ma ficelle , .
+merci et au plaisir.
+
+--- #1 · msg338989 · Mer 12 Déc 2007, 09:18 · evelyne (Phi-Karaho)
+Essaie de fabriquer des ficelles une par une pour voir si ça marche
+
+--- #2 · msg338995 · Mer 12 Déc 2007, 09:29 · mvb
+J'ai le même problème et une par une çà ne marche pas non plus!
+
+--- #3 · msg338996 · Mer 12 Déc 2007, 09:31 · Looping (Evil Moderator)
+Si vous voulez, envoyez-moi un message personnel avec vos identifiants, que j'aille regarder ça.
+
+--- #4 · msg339009 · Mer 12 Déc 2007, 09:55 · baptistou
+je viens de t'envoyer mon identifiants en MP , merci d'avance .
+
+--- #5 · msg339014 · Mer 12 Déc 2007, 10:15 · Looping (Evil Moderator)
+Identifiants = pseudo + mot de passe
+
+--- #6 · msg339018 · Mer 12 Déc 2007, 10:21 · baptistou
+c'est fait je te les ai envoyés en MP , désolé
+
+--- #7 · msg339024 · Mer 12 Déc 2007, 10:27 · Looping (Evil Moderator)
+Bon, j'ai essayé, alors il semblerait que ce soit tous les objets demandant des feuilles qui soient devenus infabricables. J'ai essayé le sac de graine, la fronde et la ficelle, rien, aucun ne marche. J'ai essayé autre chose (fil de fer... désolé si j'ai fabriqué un fil, c'était pour tester), et ça marche bien. Donc seuls les objets nécessitant des feuilles posent problème.
+
+Sur mon compte (donc sur le même browser), il n'y aucun problème.
+
+Je signale le problème chez les développeurs.
+@Devs: si vous avez besoin des identifiants, demandez-moi.
+
+--- #8 · msg339034 · Mer 12 Déc 2007, 10:40 · baptistou
+merci d'avoir regardé et de faire passer le message aux devs.
+
+--- #9 · msg340393 · Jeu 13 Déc 2007, 12:44 · baptistou
+il m'est toujours impossible de fabriquer de la ficelle, quelqu'un a du nouveau?
+
+--- #10 · msg340791 · Jeu 13 Déc 2007, 20:19 · Angelstar (Grand stratéguerre de l'archipel)
+je ne rencontre pas ce souci, est-il toujours d'actualité?
+
+--- #11 · msg340805 · Jeu 13 Déc 2007, 20:24 · Looping (Evil Moderator)
+Oui, je viens d'essayer avec son compte. Je te file ses ID si tu veux ?
+
+(Sur mon compte ça marche nickel)
+
+--- #12 · msg340857 · Jeu 13 Déc 2007, 20:49 · mvb
+Même lorsque je ramasse des feuilles, ce n'est pas comptabilisé....
+
+--- #13 · msg340936 · Jeu 13 Déc 2007, 21:29 · baptistou
+le bug est toujours d'actualité malheureusement , pour moi je ne peux toujours pas fabriquer de ficelles par contre lorsque je ramasse des feuilles , elles sont comptabilisées.
+
+--- #14 · msg341353 · Ven 14 Déc 2007, 07:45 · baptistou
+encore et toujours pas possible de fabriquer de la ficelle
+
+--- #15 · msg341355 · Ven 14 Déc 2007, 07:47 · Lline (Bibliothécaire)
+Bah euh tu sais, entre hier soir 21h30 et ce matin 7h45 l'équipe de développeurs était pas forcément totalement mobilisés hein... Il leur arrive de dormir aussi
+Mais vu que c'est encore d'actualité ils se pencheront sur le problème
+
+--- #16 · msg341403 · Ven 14 Déc 2007, 09:37 · Angelstar (Grand stratéguerre de l'archipel)
+[Citation de: Looping le Jeu 13 Déc 2007, 20:24]
+
+> Oui, je viens d'essayer avec son compte. Je te file ses ID si tu veux ?
+
+> (Sur mon compte ça marche nickel)
+
+tu peux me transmettre ça par mp? je verrais avec l'équipe technique si c'est trop etrange
+
+--- #17 · msg341478 · Ven 14 Déc 2007, 11:22 · baptistou
+merci de vous pencher sur le problème , c'est sympa
+
+--- #18 · msg341505 · Ven 14 Déc 2007, 11:47 · Looping (Evil Moderator)
+ID transmis
+
+--- #19 · msg341707 · Ven 14 Déc 2007, 16:55 · baptistou
+ok merci d'avoir transmis les ID , toujours le meme probleme a cette heure ci mais je pense que ça va etre vite résolu.
+
+--- #20 · msg342067 · Sam 15 Déc 2007, 01:47 · amonthot
+bonjour
+
+au même titre que baptistou, j'ai un bug sur la fabriquation de tout les objet comportant du fil de fer.
+j'ai tout les composants mais il me dit que je n'ai pas toutes les ressources necessaire
+
+--- #21 · msg342103 · Sam 15 Déc 2007, 09:13 · tagazou45
+j ai le meme probleme je ne peut pas fabrique de la ficelle. tres embetant
+
+--- #22 · msg342635 · Sam 15 Déc 2007, 20:54 · amonthot
+petite precision , c bien les craft à base de fil de fer comme la toile imperméable ou la hâche double qui bug chez moi et non le craft de fil de fer comme le dit le titre
+
+--- #23 · msg342641 · Sam 15 Déc 2007, 21:02 · baptistou
+je crois que pour ce weekend c'est raté pour la réparation de ce bug , mais je me console avec le super event des livres!!!
+ça ne fonctionne toujours pas pour la ficelle
+
+--- #24 · msg343630 · Lun 17 Déc 2007, 11:11 · baptistou
+mon probleme est toujours d'actualité , je vais bientot etre bloqué car il me faut fabriquer de la ficelle pour passer au niveau suivant.
+merci d'avance et à bientot
+
+--- #25 · msg343837 · Lun 17 Déc 2007, 16:22 · baptistou
+quelqu'un pourait me dire s'il y a une avancée pouyr mon souci de ficelle , car là je suis bloqué!
+
+--- #26 · msg343840 · Lun 17 Déc 2007, 16:24 · Angie (Shibari d'Enfer)
+je pense que tu t'en appercevra quand ton probleme sera réglé
+c'est dans les mains des devs, personne en sait plus
+
+ps: la fonction "modifier" marche très bien hein )
+
+--- #27 · msg344107 · Lun 17 Déc 2007, 20:32 · baptistou
+justement pour modifier j'ai pas réussi ce coup ci , tant pis, et pour mon bug , je suis un peu bloqué là donc je vais aller sur un site de crash et rechercher des artefatcs et m'ennuyer un peu
+
+--- #28 · msg344228 · Lun 17 Déc 2007, 22:01 · chrisfsa (Grand Chasseur d'Inaho)
+Pour ma part, je n'arrive plus à faire de glu, alors que j'y suis arrivé il y a quelques heures? J'ai utilisé tout mon houx, et ensuite j'ai été en chercher chez haka, donc je me demande s'il serait possible que le jeu croit que je n'en ai plus? Je précise que j'en ai 60 dans mon inventaire, et tous les autres objets nécessaires à la fabrication de la glu...
+
+En fait, c'est bien un problème de houx... j'ai essayé d'en échanger, et voici ce que ça donne: Erreur : Un des participants ne posséde pas les ressources nécessaires (chrisfsa - houx - 2/5).
+Donc, apparemment, même si dans mon inventaire, j'ai 60 houx, ce n'est pas le cas en réalité... Comment résoudre ce prob?

@@ -1,0 +1,21 @@
+# [JEU] Solution pour les problèmes d'accès
+
+forum: ANNONCES OFFICIELLES
+source: http://forum.650km.com/index.php?topic=33067.0
+messages: 1 (captures lues : 1)
+
+--- #0 · msg458119 · Jeu 24 Avr 2008, 22:34 · Looping (Evil)
+Voici la démarche à effectuer pour résoudre le problème d'accès à 650km.cm que certains joueurs rencontrent :
+
+- Aller dans le répertoire \WINDOWS\system32\drivers\etc
+- Avec le bloc note, éditer le fichier : hosts
+- ajouter les lignes suivantes tout à la fin:
+78.109.84.27 www.650km.com [http://www.650km.com]
+78.109.84.27 650km.com
+- enlever les autres lignes qui comportent 650km.com (pas celle du forum)
+- enregistrer (pas 'enregistrer sous') le fichier
+
+Eventuellement (mais sans doute non nécessaire), redémarrer votre PC.
+Ca a marché pour moi, ça devrait marcher pour vous.
+
+Attention, si vous essayez cette solution le soir quand le site rencontre des lenteurs, il se peut que cette solution ne soit pas encore visible. Mais une fois l'affluence diminuée, cela devrait fonctionner.

@@ -1,0 +1,72 @@
+# impossible de se connecter
+
+forum: Les signaux de fumée
+source: http://forum.650km.com/index.php?topic=15917.0
+messages: 15 (captures lues : 2)
+
+--- #0 · msg287697 · Sam 06 Oct 2007, 19:57 · ingridb (Inahoderi)
+quand j'ouvre 650 voilà ce que je trouvre :
+"Erreur
+L'exception suivante s'est produite : Could not get JDBC Connection; nested exception is com.mysql.jdbc.CommunicationsException: Communications link failure due to underlying exception: ** BEGIN NESTED EXCEPTION ** java.net.ConnectException MESSAGE: Connection refused STACKTRACE: java.net.ConnectException: Connection refused at java.net.PlainSocketImpl.socketConnect(Native Method) at java.net.PlainSocketImpl.doConnect(PlainSocketImpl.java:333) at java.net.PlainSocketImpl.connectToAddress(PlainSocketImpl.java:195) at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:182) at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:366) at java.net.Socket.connect(Socket.java:519) at java.net.Socket.connect(Socket.java:469) at java.net.Socket.<init>(Socket.java:366) at java.net.Socket.<init>(Socket.java:208) at com.mysql.jdbc.StandardSocketFactory.connect(StandardSocketFactory.java:173) at com.mysql.jdbc.MysqlIO.<..."
+je vous passe les dizaines d'autres lignes
+
+et quand j'essaie de me connecter, il me dit que mon mot de passe ou mon login est incorrect, ce qui est faux.
+je suppose que c'est passagé, mais je préviens au cas où.
+
+je suis sur FF 2.0.0.7
+
+edit : idem sur IE 7
+
+--- #1 · msg287698 · Sam 06 Oct 2007, 19:58 · Zeery (Inahoderi)
+Même chose sous IE .
+Bonne chance pour débugguer !
+
+--- #2 · msg287699 · Sam 06 Oct 2007, 19:59 · markal (Inahoori)
+pareil pour moi f f 2.007
+
+--- #3 · msg287700 · Sam 06 Oct 2007, 20:01 · hppavillon (Inahoderi)
+ouf j'suis pas la seule
+
+--- #4 · msg287701 · Sam 06 Oct 2007, 20:01 · 2zouzou
+idem pour moi, j'étais en train de valider un troc et j'ai eu cette page
+
+plus moyen de me reconnecter
+sous ff v 1.5
+
+--- #5 · msg287703 · Sam 06 Oct 2007, 20:05 · frejo (Shaolanom)
+a mon avis c'est pareil pour tout le monde !
+
+--- #6 · msg287704 · Sam 06 Oct 2007, 20:05 · feingo (Mokonaka)
+Pareil chez moi, je n'arrive pas à me connecter.
+
+Help
+
+--- #7 · msg287705 · Sam 06 Oct 2007, 20:08 · valentine59
+*se traîne lamentablement sur le sol, le visage en sueur, les traits tirés de n'avoir pas pu boire ni manger depuis ce midi*
+
+Rahhhhhh .... je ne suis pas la seule ......
+
+--- #8 · msg287707 · Sam 06 Oct 2007, 20:14 · riesseg (Nounours vert romantique de Mokona)
+De toute évidence, il y'a un problème coté serveur.
+Un méchant bug qui a tout fait planté.
+
+Va falloire être passiant... et harceler Omegames pour qu'ils réparent ça vite
+
+--- #9 · msg287710 · Sam 06 Oct 2007, 20:16 · ghisou (Shaolanana)
+rassurée que ça ne vienne pas de chez moi oufff
+
+--- #10 · msg287713 · Sam 06 Oct 2007, 20:22 · mog13
+idem pour moi sur FF 2.0.0.7
+
+--- #11 · msg287716 · Sam 06 Oct 2007, 20:25 · Kent1
+J'espère que le site n'a pas été hacké parceque la sinon je vous raconte pas la galère
+
+--- #12 · msg287717 · Sam 06 Oct 2007, 20:26 · papillonbleu (Inahoderi)
+Idem sous IE 7...
+Je crois qu'il va nous falloir attendre la fin du week-end
+
+--- #13 · msg287718 · Sam 06 Oct 2007, 20:27 · SEUL (Mokonaka)
+Ca remarche.
+
+--- #14 · msg287724 · Sam 06 Oct 2007, 21:07 · ghisou (Shaolanana)
+merci pour la réparation rapide

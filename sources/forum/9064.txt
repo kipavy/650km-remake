@@ -1,0 +1,72 @@
+# Changement de serveur
+
+forum: Tchat & Quizz
+source: http://forum.650km.com/index.php?topic=9064.0
+messages: 4 (captures lues : 1)
+
+--- #0 · msg214407 · Dim 24 Jun 2007, 15:02 · Almikki (Miss Pingouin)
+Voici une petite annonce pour vous tenir au courant : le serveur Sbird, sur lequel sont hébergés les canaux de 650km, ferme.
+Nous allons donc être redirigés sur un autre serveur ! Cela étant dit, ça ne se fera pas peut-être pas instantanément, donc pas d'inquiétudes si vous n'arrivez pas à rejoindre les chans... (tchat, quizz,...).
+L'applet (c'est-à-dire la fenêtre qui vous mène au tchat lorsque vous cliquez sur l'onglet "chat" en haut de la page de jeu) devra bien sûr être mis à jour, donc ne vous inquiétez pas si lui non plus ne fonctionne pas tout de suite ^^
+
+Merci de votre compréhension et n'hésitez pas à poser vos questions sur ce topic, il est là pour ça (nous répondrons dans la mesure du possible )
+
+--- #1 · msg214958 · Lun 25 Jun 2007, 21:55 · isadu22
+Coucou Almikki,
+Vite, le scrabble nous manque déjà et tous ses visiteurs.
+A bientôt
+Sylvalain
+
+--- #2 · msg215669 · Mar 26 Jun 2007, 19:06 · ozils (Shaolanana)
+Bonjour.
+(pour ceux qui ne savent pas, je suis caCtus sur IRC )
+
+Le Tchat de 650 kilomètres a enfin emménagé sur un nouveau serveur (FrancoChat).
+
+Mais l'applet du site (c'est la fenêtre qui s'ouvre lorsque vous cliquez sur l'onglet "Chat", sur la page d'accueil du site) n'est pas encore mis à jour.
+Ainsi, lorsque vous essayez de vous connecter, vous verrez ce message d'erreur :
+
+[Citer]
+
+> Impossible de se connecter : java.net.ConnectException : Connection refused: connect
+
+Pour le moment, afin de rejoindre le bon serveur et ainsi pouvoir se connecter au Tchat 650, il vous faudra taper cette commande dans l'applet :
+
+[Citer]
+
+> /server irc.francochat.org
+
+(n'oubliez pas le slash, sinon ça ne fonctionnera pas --- pour ceux qui ont un script, c'est la même commande ^^)
+
+Vous aurez ainsi à nouveau accès au Tchat.
+Dès que l'applet sera mis à jour, vous verrez que vous serez directement connecté sans avoir à taper cette commande, mais ce n'est pas encore le cas.
+
+Autre solution : vous pouvez également venir depuis l'applet de FrancoChat en cliquant sur ce lien [http://www.liberty-irc.net/principaux/coolsmile.php], une fois connecté, vous pouvez joindre le chan de 650 avec cette commande : /join #650kilomètres (toujours sans oublier le slash ^^) --- (déconseillé aux joueurs du Scrabble, la fenêtre est petite, c'est pas pratique)
+
+Quant au Quizz et au Scrabble, ils devraient être à nouveau opérationnels dès que possible.
+
+Merci de votre compréhension, n'hésitez pas à faire passer le message aux gens qui n'auraient pas vu cette annonce et que vous pouvez contacter.
+Bon tchat à tous.
+
+N'hésitez pas non plus à poser vos questions ici ou par MP.
+
+Je rappelle que le Tchat est indépendant du jeu ou du forum, lorsqu'il y a un problème sur l'un, ça n'a rien à voir avec l'autre.
+
+--- #3 · msg216028 · Mer 27 Jun 2007, 10:22 · beaugege
+Bonjour,
+
+Je confirme que le quizz et le scrabble refonctionnent !
+
+Pour se connecter...il y a lieu d'utiliser la procédure habituelle : Connection au chat !
+
+puis :
+
+Tapez : /server irc.francochat.org (Entrée)
+
+Enfin selon votre choix :
+
+/join #650kms-quizz ou /join #650kms-scrabble
+
+Ce n'est pas compliqué...si j'y suis arrivé !
+
+Vous pouvez également !

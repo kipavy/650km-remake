@@ -1,0 +1,395 @@
+# Site inaccessible ?
+
+forum: Aide et foire aux questions (FAQ)
+source: http://forum.650km.com/index.php?topic=75561.0
+messages: 78 (captures lues : 2)
+
+--- #0 · msg1044217 · Ven 09 Août 2013, 16:35 · Annonyme
+Chez moi, le site est inaccessible. Est-ce un bug chez moi, ou avez-vous le même problème ?
+
+--- #1 · msg1044218 · Ven 09 Août 2013, 16:43 · tiki29 (Mokonahiné)
+Oui 404 not found
+
+--- #2 · msg1044219 · Ven 09 Août 2013, 16:47 · John D'oh (disciple de Whakapapa)
+vous faites allusion au jeu ?
+idem pour moi.
+
+peut-être un mise-à-jour, un backup... dès que nous en saurons plus, vous serez informés.
+
+--- #3 · msg1044220 · Ven 09 Août 2013, 17:11 · vlin
+idem
+
+--- #4 · msg1044237 · Sam 10 Août 2013, 07:07 · John D'oh (disciple de Whakapapa)
+et voilà, c'est reviendu !
+
+--- #5 · msg1044246 · Sam 10 Août 2013, 08:22 · Annonyme
+Ouaips ! Merci !
+
+J'aurais quand même bien voulu savoir ce qui s'était passé... Je n'ai pas trouvé l'info sur le forum
+
+A part ça, le sujet peut être verrouillé. (mais j'aimerais quand même bien savoir ce qui s'est produit hier)
+
+--- #6 · msg1044250 · Sam 10 Août 2013, 11:01 · John D'oh (disciple de Whakapapa)
+nous non plus, nous ne savons.
+
+--- #7 · msg1044254 · Sam 10 Août 2013, 12:03 · NicolasD
+Bonjour a tous, je reprend mon compte que je n'avais pas utilise depuis quelques années et je m'aperçois que je ne peux plus acceder a certaine option comme construire canne a peche , etc... ma page est vide sur beaucoup d'option... Est ce normal? Merci
+
+--- #8 · msg1044260 · Sam 10 Août 2013, 17:53 · Angelstar (Grand stratéguerre de l'archipel)
+salut,
+
+Oui il semble y avoir un problème de serveur chez dedibox, je tente de régler le problème au plus vite avec leur service...
+
+Je vous tiens au courant!
+
+--- #9 · msg1044261 · Sam 10 Août 2013, 19:36 · Angelstar (Grand stratéguerre de l'archipel)
+Alors, sans vraiment comprendre pourquoi, le serveur tomcat de 650km.com ne se maintient pas "up"... il tombe après une activité de quelques minutes/secondes.
+J'ai ouvert un autre ticket pour comprendre car rien d'apparent ne semble causer ce souci...
+
+Je vous tiens informé dès que y'a du neuf.
+
+--- #10 · msg1044262 · Sam 10 Août 2013, 20:35 · Annonyme
+Aujourd'hui à nouveau, ça fait quelques heures que je ne parviens pas à me connecter, mais je suppose que tu es au courant.
+
+Attendons donc que tu aies de meilleures nouvelles !!!
+
+--- #11 · msg1044263 · Sam 10 Août 2013, 21:15 · vlin
+Idem, pareil pour tout le monde je suppose, plus d'accès. Bon courage.
+
+--- #12 · msg1044264 · Sam 10 Août 2013, 21:29 · Angelstar (Grand stratéguerre de l'archipel)
+Merci... Ça fait un peu chier parceque pour le moment je vois pas d'où le souci provient, j'attend qu'un technicien se réveille
+
+--- #13 · msg1044273 · Dim 11 Août 2013, 16:32 · Angelstar (Grand stratéguerre de l'archipel)
+salut,
+
+toujours pas de news des techniciens, je suis navré mais je sus un peu démuni tant que je n'ai pas de retour de leurs parts...
+
+--- #14 · msg1044275 · Dim 11 Août 2013, 17:30 · Annonyme
+On sait bien que tu n'y es pour rien, et que tu es au moins aussi ennuyé que nous.
+En tout cas, merci de nous tenir au courant, même s'il n'y a rien de neuf
+
+Ce qui est râlant, c'est que j'avais commencé à dépenser mon thé afin de gagner des places au classement du concours des coquillages dorés, et que je n'ai même pas eu le temps d'aller recharger mes batteries au campement hier, le site est tombé en panne avant.
+Je risque bien d'avoir investi mon thé en pure perte !
+Mais bon, il y a probablement d'autres joueurs dans mon cas.
+C'est râlant, mais il y a plus grave, dans l'existence !
+
+--- #15 · msg1044276 · Dim 11 Août 2013, 17:52 · Tavernicole (Shaolanom)
+Pas soucis, on attend tranquillement que ça revienne.
+Et comme il y a un peu de soleil, on va aller faire bronzette en attendant !
+
+--- #16 · msg1044288 · Lun 12 Août 2013, 07:28 · Angelstar (Grand stratéguerre de l'archipel)
+en fonction je rallongerai le concours de quelques jours.
+Oui, profitez du soleil
+
+--- #17 · msg1044293 · Lun 12 Août 2013, 09:47 · Annonyme
+Le week-end est terminé. Tu devrais avoir une réponse, des éclaircissements, voire une réparation du site, ce matin, non ?
+
+--- #18 · msg1044294 · Lun 12 Août 2013, 10:02 · shogun21
+Salut, je suis aussi joueur sur 650 km et il m'est impossible de me connecter sur 650 km. Pareil erreur 404, help ...
+
+--- #19 · msg1044295 · Lun 12 Août 2013, 10:36 · John D'oh (disciple de Whakapapa)
+shogun, le big boss a dit un peu (plus haut) que ça bugue et il se sait pas pourquoi.
+merci de ta compréhension.
+
+--- #20 · msg1044323 · Lun 12 Août 2013, 16:37 · Angelstar (Grand stratéguerre de l'archipel)
+oui, j'ai une réponse...
+" Ce n'est pas matériel... voilà voilà..."
+
+Bon, je m'en doutais sinon on aurai pas de forum déjà, j'ai demandé à ce qu'il "pousse" un peu au dessus des évidences pour faire leur taf!
+
+Je vous tiens au jus...
+
+--- #21 · msg1044324 · Lun 12 Août 2013, 16:48 · koupaia (Shaolanana)
+si la seule réponse que vous avez eu est ce qui apparaît entre guillemets je ne trouve pas ça très professionnel de leur part !
+
+--- #22 · msg1044325 · Lun 12 Août 2013, 16:55 · Annonyme
+[Citation de: Angelstar le Lun 12 Août 2013, 16:37]
+oui, j'ai une réponse...
+" Ce n'est pas matériel... voilà voilà..."
+
+Bon, je m'en doutais sinon on aurai pas de forum déjà, j'ai demandé à ce qu'il "pousse" un peu au dessus des évidences pour faire leur taf!
+
+Je vous tiens au jus...
+
+Tu pourras leur faire connaître ta devise inscrite sous ton pseudo :
+[Citer]
+Ca fait du bien de travailler avec des pros! et tu pourras leur dire que tu ne parlais pas d'eux !!!
+
+--- #23 · msg1044332 · Lun 12 Août 2013, 21:11 · chalala (Shaolanana)
+idem pour 3 personnes de chez nous on voulait rejouer et impossible depuis 2/3 jour ça marque 404 not found
+merci pour la réponse des techniciens on ne peut qu'aller sur le forum
+bonne soirée à tous
+
+--- #24 · msg1044343 · Mar 13 Août 2013, 00:05 · krista25 (Inahoderi)
+Hello J ai le même problème que Chalala.. 404 not found.. J espère que je vais survivre !!! bon jeu à tous. Krista25 - Inaho..
+
+--- #25 · msg1044344 · Mar 13 Août 2013, 00:23 · vlin
+C'est général, je pense, on est tous dans le même cas avec le même message d'erreur.
+On verra quand ça reviendra.
+Bonne nuit tout le monde.
+
+--- #26 · msg1044363 · Mar 13 Août 2013, 11:00 · Psikopat (Shaolanom)
+Merci de lire les messages précédents avant de poster. Le problème est identique à tout le monde.
+
+--- #27 · msg1044380 · Mar 13 Août 2013, 20:00 · Angelstar (Grand stratéguerre de l'archipel)
+bon, chez dedibox je parle à des stagiaires ou des robots...
+Je n'obtiendrai rien de leurs part, je vais chercher de l'aide ailleurs :
+
+administrateur serveur searching - in progress
+
+--- #28 · msg1044381 · Mar 13 Août 2013, 20:06 · valinor (Mu-Karaho)
+Ouais, le support de dedibox est détestable.
+Perso, ça fait 4 ans que je suis chez OVH et j'y reste.
+
+Je suis pas exactement admin server mais j'en gère un depuis quelques années maintenant. Je peux peut être t'aider ?
+
+--- #29 · msg1044386 · Mar 13 Août 2013, 21:49 · keldar (Shaolanom)
+Bon courage pour le dépannage : )
+
+Je suis impatient de reprendre la partie
+
+--- #30 · msg1044440 · Mer 14 Août 2013, 17:24 · Angelstar (Grand stratéguerre de l'archipel)
+j'ai fait appel à un externe qui se penche sur le souci là, maintenant... devrait avoir des news dans quelques heures.
+C'est gentil valinor, mais je cherche un admin réseaux avec une bonne maîtrise de TOMCAT.
+
+Bah les services techniques sont compétents jusqu'à ce qu'on fasse appel à eux OVH je leur parle plus après le plantage de 2008 qui m'a couté une bonne partie de ma base de donnée et la perte d'un mois de compte joueur
+
+--- #31 · msg1044443 · Mer 14 Août 2013, 20:02 · Angelstar (Grand stratéguerre de l'archipel)
+Ça avance,
+Druidik et la version espagnole est up.
+Pour notre version il y a encore du travail....
+Je vous tiens informé.
+
+Merci de votre patience!
+
+--- #32 · msg1044456 · Mer 14 Août 2013, 22:12 · Thursday (Shaol' SimpsoNana)
+Disons qu'il vaut mieux que la panne tombe en août pour gêner moins de gens, mais pour réparer, idem, dedibox semble s'être concentré sur les plages tropicales plutôt que les machines d'hébergement.
+Là où il y a des coquillages dorés...
+
+--- #33 · msg1044457 · Mer 14 Août 2013, 22:32 · Angelstar (Grand stratéguerre de l'archipel)
+mouais
+
+--- #34 · msg1044460 · Mer 14 Août 2013, 22:47 · sebeur
+On peut avoir une heure approximative pour le retours de 650km svp? (à plus ou moins 3-4H près), ça serait sympas
+
+--- #35 · msg1044461 · Mer 14 Août 2013, 23:16 · Thursday (Shaol' SimpsoNana)
+Je parierais sur moins le quart.
+La date et l'heure restent à définir
+
+--- #36 · msg1044462 · Mer 14 Août 2013, 23:25 · vlin
+mdr Thursday
+Pas de problème, je patiente pour ma part. ça fait une petite pause ramassage coquillages, ça va mieux, je ne rêve plus de coquillages la nuit mdr ^^
+
+--- #37 · msg1044463 · Mer 14 Août 2013, 23:30 · Annonyme
+[Citation de: sebeur le Mer 14 Août 2013, 22:47]
+On peut avoir une heure approximative pour le retours de 650km svp? (à plus ou moins 3-4H près), ça serait sympas
+
+Contrairement à Thursday, je pense que le site refonctionnera à la demie.
+Mais je suis d'un naturel optimiste, c'est bien connu.
+Enfin, peut-être à moins 25, dans le pire des cas.
+
+--- #50 · msg1044516 · Ven 16 Août 2013, 09:30 · anmavtb (Shaolanom)
+Sur tous les jeux internet auxquels je joue, 650km est surêment le meilleur pour son originalité.
+
+--- #51 · msg1044526 · Ven 16 Août 2013, 16:06 · leocorne
+en tout cas un grand merci à toi Angelstar, car tu te demene comme un diable pour tous les joueurs de 650km !!!
+là où d'autres font le minimum et encore sans beaucoup d'empressement ni se sentir impliquer le moins du monde toi tu laches rien !!!
+donc merci encore et c'est bien mérité
+
+--- #52 · msg1044536 · Ven 16 Août 2013, 22:12 · Naelline
+Oh bah ouf, j'avais enfin de nouveau un peu de temps pour jouer, après des mois d'absence, j'ai eu peur en voyant 404
+
+Je patiente donc comme tous les autres. Courage courage.
+
+--- #53 · msg1044544 · Sam 17 Août 2013, 09:11 · virious
+moi je dis : courage
+
+--- #54 · msg1044586 · Sam 17 Août 2013, 23:45 · Angelstar (Grand stratéguerre de l'archipel)
+Toujours sur le pont de secours, j'ai eu de l'aide mais ça n'a rien donné... J'attend toujours de l'aide d'un ancien développeur qui a fait l'installation du jeu, pas joignable pour le moment.
+
+--- #55 · msg1044599 · Dim 18 Août 2013, 13:55 · Fantome (Shaolanom)
+COURAGE !!!
+
+--- #56 · msg1044602 · Dim 18 Août 2013, 17:35 · Annonyme
+Après les nouvelles données le 15 août, voici celles données un dimanche... Même si le site est toujours en rade, notre Angelstar est tout le temps là, lui
+
+--- #57 · msg1044833 · Dim 18 Août 2013, 23:28 · koupaia (Shaolanana)
+mais je trouve sa un peu bizarre que la version espagnole soit en ligne et pas la version française, il y a tant que sa de chose différentes entre les deux ?
+
+--- #58 · msg1044873 · Mar 20 Août 2013, 12:48 · Angelstar (Grand stratéguerre de l'archipel)
+Alors, des nouvelles :
+Le jeu s'est relancé MAIS l'application "tombe" encore sans comprendre le souci.
+J'ai 1 dev (le dernier de TFS) et 1 administrateur réseau qui tentent de résoudre ce problème bien trop technique pour moi.
+
+Ça avance doucement mais ça avance!
+
+--- #59 · msg1044874 · Mar 20 Août 2013, 12:50 · Annonyme
+Chez moi, il n'est pas relancé du tout, ou alors j'ai raté le bon moment.
+
+L'essentiel est que ça avance, fût-ce lentement
+
+--- #60 · msg1044906 · Mer 21 Août 2013, 09:58 · vlin
+idem Annonyme
+
+404 Not Found
+nginx/1.0.5
+
+courage ;-)
+
+--- #61 · msg1044909 · Mer 21 Août 2013, 10:19 · Thursday (Shaol' SimpsoNana)
+Je sens que notre 404 chauffe, elle va pas tarder à redémarrer, allez hue cocotte, tout le monde pousse derrière !
+[image http://img138.imageshack.us/img138/1535/w2w.gif]
+
+--- #62 · msg1044964 · Mer 21 Août 2013, 23:30 · Chri6
+Bonjour à tous,
+
+Comme certains peuvent le voir, je suis un nouveau membre sur le forum. Bref, j'ai entendu dire qu'il y avait un problème dans le jeu et que celui-çi dur plusieurs jours. J'ai prévu une news qui devrait sortir demain soir sur un site sur les jeux video pour tenir les gens au courant.
+
+Bonne soirée !
+
+--- #63 · msg1044965 · Jeu 22 Août 2013, 00:30 · Annonyme
+[Citation de: Chri6 le Mer 21 Août 2013, 23:30]
+Bonjour à tous,
+
+Comme certains peuvent le voir, je suis un nouveau membre sur le forum. Bref, j'ai entendu dire qu'il y avait un problème dans le jeu et que celui-çi dur plusieurs jours. J'ai prévu une news qui devrait sortir demain soir sur un site sur les jeux video pour tenir les gens au courant.
+
+Bonne soirée !
+
+Ah, ça, c'est une bonne idée, Christopher !
+Tu ne connais donc pas le jeu 650km, tu entends dire qu'il y a un problème de connexion, et tu fonces pour t'inscrire sur le forum afin de nous faire savoir que tu vas écrire une news pour un forum sur les jeux pour "tenir les gens au courant".
+C'est vraiment une très très bonne idée, et nous te remercions de l'avoir eue. Aucun de nous n'avait pensé à informer des "gens" sur cette panne. Parce que nous, avec nos petits cerveaux pas futés, on s'était bêtement dit que soit les "gens" connaissaient 650km parce qu'ils y jouaient, auquel cas ils n'avaient pas besoin d'une news le leur disant, soit les "gens" ne connaissaient pas 650km, et ne savaient donc pas qu'il y avait une panne, mais on avait supposé que ça ne les intéressait pas, puisqu'ils n'y jouaient pas...
+Et on avait conclu, nous les joueurs pas futés, qu'informer les "gens" était résolument inutile...
+Heureusement que tu es passé par là avec tes idées lumineuses, Christopher !
+
+Merci à toi pour cette idée que nous n'aurions jamais eue
+
+PS : Moi, je serais d'avis qu'on prévienne les médias, parce qu'il y a des millions de "gens" dans le monde qui voudraient être mis au courant de cette panne.
+On commence par Le Monde, ou par Libération ? par CNN, ou par TF1 ?
+
+--- #64 · msg1044966 · Jeu 22 Août 2013, 04:21 · Angelstar (Grand stratéguerre de l'archipel)
+Lol!
+Effectivement je suis déjà sur le pont pour vous tenir informé et tenter de régler le problème avec l'aide qu'on me fournis.
+En revanche pour faire de la publicité sur 650km je suis pas contre mais si tu peux attendre que le jeu refonctionne c'est mieux
+
+--- #65 · msg1044997 · Jeu 22 Août 2013, 11:25 · alexandra071
+Bonjour à tous, après quelque jours d'ennuie, j'ai décidée de jouer sur la version espagnol en attendant que la notre remarche . En tout cas merci à Angelstar qui fait tout pour que le site refonctionne.
+
+--- #66 · msg1045000 · Jeu 22 Août 2013, 12:20 · Annonyme
+[Citation de: alexandra071 le Jeu 22 Août 2013, 11:25]
+Bonjour à tous, après quelque jours d'ennuie, j'ai décidée de jouer sur la version espagnol en attendant que la notre remarche . En tout cas merci à Angelstar qui fait tout pour que le site refonctionne.
+
+En jouant sur le site espagnol, tu peux récupérer ton naufragé francophone ?
+ou bien tu es obligée de créer un nouveau naufragé hispanophone ?
+
+--- #67 · msg1045002 · Jeu 22 Août 2013, 12:33 · Thursday (Shaol' SimpsoNana)
+C'est exactement la question que je me pose, merci Annonyme
+
+--- #68 · msg1045005 · Jeu 22 Août 2013, 13:37 · koupaia (Shaolanana)
+on doit tous recommencer
+
+--- #69 · msg1045006 · Jeu 22 Août 2013, 13:45 · Thursday (Shaol' SimpsoNana)
+ç'aurait été trop beau ! On va continuer à pousser la 404...
+
+--- #70 · msg1045009 · Jeu 22 Août 2013, 21:00 · Drusilla
+Rha ben flûte alors, rentrée de vacances, voilà que je suis privée de mes vacances virtuelles (ben vi, l'île, le sable, les cocotiers... quand on travaille dans un bunker, c'est l'évasion).
+
+Bon courage pour redémarer tout ça, je suis sur un autre jeu en ligne qui est resté planté un mois en avril/mai. Espérons que ça ne soit pas aussi long
+
+Du coup, j'offre le goûter pour tous, qu'on s'occupe sagement en attendant.
+
+[image http://cuisine-maman-anne.chez-alice.fr/crepes.gif]
+
+--- #71 · msg1045030 · Ven 23 Août 2013, 10:14 · Thursday (Shaol' SimpsoNana)
+Que voilà une bien belle et bonne idée ! Miam...
+
+--- #72 · msg1045031 · Ven 23 Août 2013, 10:43 · Tavernicole (Shaolanom)
+Ok, alors j'ajoute les indispensables compléments...
+
+[image http://www.savourezlabretagne.com/ca1/conf.nsf/TECHLSTIMGBYKEY/00006317/$File/Cidre-de-Rozavern.jpg]
+
+--- #73 · msg1045033 · Ven 23 Août 2013, 11:07 · Thursday (Shaol' SimpsoNana)
+Que de contenus, voilà du contenant, j'arrive !
+
+[image http://img7.imageshack.us/img7/6013/eimg.jpg]
+
+--- #74 · msg1045038 · Ven 23 Août 2013, 12:38 · John D'oh (disciple de Whakapapa)
+c'est bien sympa tout ça, mais je vous rappelle qu'ici on est dans une section d'aide qui se veut sérieuse.
+je vous invite à poursuivre ce picnic dans Le feu de camp, merci .
+
+--- #75 · msg1045041 · Ven 23 Août 2013, 14:23 · alexandra071
+Effectivement il faut se créer un nouveau compte sur la version espagnol, mais en étant plus débutant dans le jeu, il s'agit d'un jeu d'enfant pour tout recommencer et n'en devenir que meilleur . Et de plus ça passe le temps
+
+--- #76 · msg1045060 · Sam 24 Août 2013, 02:41 · Angelstar (Grand stratéguerre de l'archipel)
+Bonjour à tous,
+Bon.... toujours pas de nouvelles concluantes pour la remise en ligne du jeu, il démarre, il s'éteint sans savoir pourquoi... toujours en investigation mais sachez que pour le moment tous vos survivants vont bien, ils dorment tous et vous les récupérerez dans un bon état.
+La seule chose qui sera changée c'est que vos cartes des iles seront brumeuses comme si vous ne l'aviez jamais parcouru, c'était un test de 'soulagement' de données sans incidence particulière pour les joueurs.
+
+Je vous tiens au courant dès que ça avance sur ce problème, encore mille fois désolé de ce dérangement
+
+--- #77 · msg1045061 · Sam 24 Août 2013, 02:52 · Thursday (Shaol' SimpsoNana)
+Cela veut-il dire qu'il faudra refaire tous les parcours ?
+
+--- #78 · msg1045062 · Sam 24 Août 2013, 03:23 · 45200
+N'y a t'il pas possibilité de relancé le jeu aux dernières bonnes configuration via une sauvegarde?
+Je pense qu'on préfère perdre un mois d'avancée de jeu et pouvoir y rejouer que d'attendre ^^
+A moins que le problème soit ailleurs
+
+--- #79 · msg1045070 · Sam 24 Août 2013, 09:59 · Schpountz
+J'ai du mal à comprendre comment cela peut prendre autant de temps.
+Déjà, les logs du serveur devrait en dire beaucoup. Pourrait-on les voir ?
+
+Si le service plante, c'est soit qu'il y a un problème sur sur l'hébergement ou le service même (configuration, disque plein, etc...), soit que l'application fait une action foireuse.
+
+Pour vérifier cela, il suffirait de remplacer le code source du site par un "Hello World" (ne pas oublier les cron aussi), si le service tombe toujours, c'est que le problème ne vient pas de l'application elle-même.
+
+Dans ce cas, à votre place, je vérifierais l'état des disques, de la mémoire, du CPU (Bref, vérifier qu'il n'y a pas de surcharge des ressources).
+Ensuite, il faut aussi vérifier de quand date les derniers changement dans les configurations du service. S'ils sont pas loin de la date du 1er crash, c'est peut-être un signe.
+
+Si le problème vient de l'application, supprimez tous les caches et les logs de l'application. J'ai déjà vu une application galérer à cause du volume des caches ou des logs.
+
+Mais peut-être avez-vous déjà fait tout ça
+
+--- #80 · msg1045096 · Sam 24 Août 2013, 21:21 · Angelstar (Grand stratéguerre de l'archipel)
+Le problème ne vient pas des donnes, donc pas besoin de sauvegarde.
+
+Le souci se situe sur le serveur applicatif (catalina), les logo démontrent bien des problèmes qui seraient liés a des fichiers XML corrompus ou a des appels corrompus.
+Le problème actuellement c'est la disponibilité du développeur qui est sur 4 tâches en même temps (pas sur 650km), et qu'il progresse lentement.
+Vu que c'est lui qui s'est chargé de l'intégration, et est le plus a même de régler le souci dans des plus courts que si je faisais appel a un autre dev qui devrait replonger dans le code source du moteur et comprendre l'installation.
+
+--- #81 · msg1045097 · Sam 24 Août 2013, 21:45 · vlin
+Patience, patience, laissons faire la personne habituée à ça. On peut patienter hein.
+Y'a des milliers de choses à faire en attendant.
+
+--- #82 · msg1045116 · Dim 25 Août 2013, 10:21 · Sillia (Shaolanana)
+Bon courage Angelstar, et merci de nous tenir au courant comme tu le fais.
+
+--- #83 · msg1045117 · Dim 25 Août 2013, 10:25 · Annonyme
+Oui, oui, nous serons patients !
+Merci de nous tenir au courant comme tu le fais, ça aide à patienter
+
+--- #84 · msg1045121 · Dim 25 Août 2013, 15:29 · Romeya (Shaolanana)
+La patience est mère de toutes vertus !!!
+
+Bon courage Angelstar...
+
+--- #85 · msg1045122 · Dim 25 Août 2013, 15:42 · Tavernicole (Shaolanom)
+Merci Angelstar pour tous tes efforts, et merci au développeur qui bosse comme un forcené pour rétablir le jeu. Et bises à tous !
+
+--- #86 · msg1045125 · Dim 25 Août 2013, 21:25 · chalala (Shaolanana)
+coucou les amis nous patienterons bien entendu et comme le dit si bien Romeya "la patience est mère de toutes les vertus".
+
+--- #87 · msg1045198 · Mar 27 Août 2013, 11:20 · DaiSuki (Shaolanom)
+La patience des fois c'est chiant.
+Mais pas pour ce jeu
+
+--- #88 · msg1045209 · Mar 27 Août 2013, 18:57 · Angelstar (Grand stratéguerre de l'archipel)
+bon... J'ai de mauvaises nouvelles, après plusieurs jours de recherche le dev n'a toujours pas trouvé le problème (il a trop peu de temps à accorder à 650km...), je fais donc appel à vous chers geek et dev qui lisez ces lignes.
+
+Si vous êtes développeur Java, que vous êtes familiarisé avec les applications web en JSP collés derrière un serveur tomcat, que catalina est autre chose que le nom d'un ouragana et que vous voulez relever le défi de remettre 650km.com en ligne ET être adulé par des milliers de joueurs comme le sauveur du jeu, contactez-moi : alain.truffier@[at]omegames.com
+
+Une bonne expérience concrète dans le domaine est souhaitable à montrer, je n'ai pas envie de balancer des logs juste pour le plaisir parceque là y'a urgence et je cherche de l'aide où je peux.
+
+Merci à vous
+
+--- #89 · msg1045211 · Mar 27 Août 2013, 19:54 · chalala (Shaolanana)
+alors vite qu'un sauveur vienne à la rescousse.... c'est vrai qu'on va l'aduler après ça

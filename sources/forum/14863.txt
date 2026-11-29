@@ -1,0 +1,113 @@
+# [suggestion] bestiaire indiviuel
+
+forum: Suggestions et Améliorations
+source: http://forum.650km.com/index.php?topic=14863.0
+messages: 19 (captures lues : 3)
+
+--- #0 · msg273023 · Dim 16 Sep 2007, 11:54 · tukan (Inahoori)
+Bonjour tous le monde,
+
+Tous d'abord, si j'ai pas poster dans le bon forum je m'en excuse par avance mais j'ai pas trouver mieux
+J'ai une tite idée qui peut être sympa pour le jeu, Ça serais d'avoir un bestiaire individuel, Je m'explique :
+
+Le principe : Le bestiaire référencerais tous les animaux que vous avez tué ou croisé, avec plus ou moins de détails. Mais il n'y aurais marqué que les animaux tué ou croisé, en gros il n'y aurais aucune référence aux animaux que vous n'avez pas croisé (pour préserver le secret du jeu).
+
+L'intégration dans le jeu : Le bestiaire serais accessible par un lien dans le menu du jeu (par exemple, un lien "bestiaire" en dessous du lien "troc").
+Il se présenterait comme un tableau avec comme colonnes : Skin, Nom, Nombre tués, Lieux des rencontres, [peut etre : force, vie, défense].
+
+Solution technique : Je sais que les frags sont déjà stockés pour chaque joueur (il y a des objectifs du genre : tuez 3 Aigles) donc après il faudrait stocker les animaux croisés (si ce n'est pas déjà fait ) puis coder l'affichage (je pense pas que soit trop trop long) par contre c'est sur que ça peut se compliquer pour stocker les infos sur les bestioles (je parle de la force, défense et vie pour ceux qui ne me suivraient pas) mais bon je pense qu'un bestiaire de base peut déjà être sympa...
+
+Après ce n'est qu'une suggestion donc bon...
+
+Mais je pense que sa peut apporter quelque chose de sympa au jeu
+
+Voila, donc vous en pensez quoi ? n'hésitez pas à commenter, donner des idées d'améliorations..
+
+Tukan, naufragé d'inaho
+
+Ps : si je vois que le sujet intéresse du monde, je ferais peut être une image du bestiaire comme je l'imagine.
+
+désolé pour les fautes d'orthographe mais j'ai fait de mon mieux.
+
+--- #1 · msg273034 · Dim 16 Sep 2007, 12:18 · Tomate (Mister et Oracle en formation de Karaho)
+Idée judicieuse à laquelle j'avais déjà légèrement pensé..Mais c'est du boulot tout ça!
+
+--- #2 · msg273084 · Dim 16 Sep 2007, 13:16 · tukan (Inahoori)
+Oui c'est sur que sa fera un peu de boulot (comme toute amélioration) mais je pense pas que ça en fasse beaucoup. C'est sur que suivant les infos qu'on veut y mettre ça peu devenir un casse-tête mais bon, comme je l'ai dit dans mon premier post, les données de base (à savoir le nombre et le nom de chaque bête tué) sont déjà stocké donc que la version simple (sans les caractéristiques) ça ne doit vraiment pas être compliquer à faire.
+
+Ce que je veux dire c'est que c'est juste un module qu'on ajoute, on ne doit pas retoucher ce qu'on a déjà fait (j'ai fait des scripts où j'ai du retoucher tout le système de combat pour pouvoir y mettre un historique et je suis d'accord que c'est trèèèès long et fastidieux ).
+
+Après c'est sur, faut le codé tous sa donc tous est dans la motivation et la disponibilité de nos amis d'Omegame .
+
+Tukan naufragé d'Inaho
+
+--- #3 · msg273088 · Dim 16 Sep 2007, 13:19 · Camisole (Melanahnis)
+Sa doit être pas mal.
+
+Pour !
+
+--- #4 · msg273582 · Dim 16 Sep 2007, 20:56 · crapaud07 (Inahoderi)
+pour aussi ! après je sais pas si les autres ....
+
+bon jeu et bonne soirée
+
+--- #5 · msg274115 · Lun 17 Sep 2007, 12:41 · Angelstar (Grand stratéguerre de l'archipel)
+une page bestiaire est déjà prévue depuis pas mal de temps, d'ou justement la necessité de flaguer les animaux
+
+--- #6 · msg274159 · Lun 17 Sep 2007, 13:32 · Triton (The famous Shaol' Naturaliste)
+heuuu...flaguer ça veux dire quoi ô grand Angel?
+
+--- #7 · msg274175 · Lun 17 Sep 2007, 13:51 · Buffy_Angel (Shaolanana)
+flag c'est drapeau en anglais ...
+peut etre que ca signiufie mettre un drapeau sur la tete des animaux
+c'est dans les nouveaux objectifs
+
+ok ok je sors
+
+--- #8 · msg274176 · Lun 17 Sep 2007, 13:52 · smach34 (Inahoori)
+Flag c'est checker... de pointer vers
+
+ces mes racines anglo saxonne qui ressorte
+
+--- #9 · msg274277 · Lun 17 Sep 2007, 15:11 · PhilouZ (Modo de Noël et Graphiste de 650km)
+Qu'est ce que ça m'amuse de vous voir venir parler d'idées d'améliorations qu'on a en stock depuis des mois mais qu'on a pas encore eu le temsp de faire...
+
+Si vous saviez les cartons d'addon qui attendent au chaud...
+
+--- #10 · msg274278 · Lun 17 Sep 2007, 15:13 · Angie (Shibari d'Enfer)
+ben justement on sais pas
+
+--- #11 · msg274281 · Lun 17 Sep 2007, 15:14 · PhilouZ (Modo de Noël et Graphiste de 650km)
+Moi oui et j'ai des années de boulot assurées là
+
+--- #12 · msg274282 · Lun 17 Sep 2007, 15:16 · Bigbentem (Mister Inaho)
+Dites il se moquerait pas un peu de nous le Philouz
+
+--- #13 · msg274283 · Lun 17 Sep 2007, 15:18 · Angie (Shibari d'Enfer)
+il se la pete ouais
+
+--- #14 · msg274284 · Lun 17 Sep 2007, 15:19 · PhilouZ (Modo de Noël et Graphiste de 650km)
+Grâââve !!!
+
+--- #15 · msg274293 · Lun 17 Sep 2007, 15:39 · Bigbentem (Mister Inaho)
+[Citation de: PhilouZ le Lun 17 Sep 2007, 15:19]
+
+> Grâââve !!!
+
+T'es trop fort PhilouZ
+
+--- #16 · msg287014 · Ven 05 Oct 2007, 01:00 · adnsky (Shaolanom)
+d'un coté si des joueurs y pense c'est que vos amélioration vont dans le même sens que les attentes des joueurs donc c'est cool
+
+--- #17 · msg287029 · Ven 05 Oct 2007, 01:22 · jack59 (Mu-Karaho - Averti 1 fois pour flood)
+Hé ! Philouz
+
+Fait attention à toi , tu à les yeux et le visage tout rouge. Il ne faut pas que tu tombe malade
+car on n'a trop besoin de toi .
+Prend quelque jour de repos bien mérité et tout iras mieux plus tard.
+Amicalement jack...
+
+--- #18 · msg287049 · Ven 05 Oct 2007, 02:07 · Looping (Evil Moderator)
+Allez, ça part en flood tout ça
+
+Je ferme.

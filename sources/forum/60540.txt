@@ -1,0 +1,134 @@
+# Vous avez un problème? (action impossible, affichage étrange etc...) Lisez-moi!
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=60540.0
+messages: 15 (captures lues : 3)
+
+--- #0 · msg759824 · Mer 06 Jan 2010, 23:13 · Angelstar (Grand stratéguerre de l'archipel)
+Bonjour,
+
+650km est un jeu très complexe et il arrive que certains comptes comportent, au fil du temps et des actions, certaines erreurs qui peuvent causer les soucis suivants :
+
+♦ Impossibilité d'accéder à son campement
+♦ Impossibilité de se déplacer
+♦ Actions impossibles
+♦ Messages d'erreur "JAVANULEXCEPTION"
+♦ Ressources négatives
+♦ Objectifs non pris en compte ou négatif
+♦ Erreurs d'affichage
+
+Pour l'ensemble de ces erreurs et bien d'autres non citées, Omegames a mis en place 2 outils bien distincts :
+
+--> RÉPARER LE COMPTE DU JOUEUR <-- [http://www.650km.com/jeu/reparer_compte.html]
+(cliquez sur ce lien pour utiliser cet outil)
+
+--> RÉPARER LE CAMPEMENT <-- [http://www.650km.com/jeu/vider_cache.html]
+(cliquez sur ce lien pour utiliser cet outil)
+
+Ces liens sont également existants dans votre page PROFIL [http://www.650km.com/jeu/profil.html]
+[image http://marsue.650km.free.fr/Jeu/Grimoire/Menu.Header.Profil.jpg]
+Avant d'ouvrir une nouvelle discussion dans cette section, nous vous invitons à utiliser ces 2 outils de correction. Le traitement est automatique et rapide.
+
+Si vous ne voyez pas la barre du menu du haut du jeu, c'est que vous utilisez une ancienne version d'Internet Explorer. Il vous suffit de faire une mise à jour de votre navigateur pour régler le problème.
+
+[Citer]
+Si le problème persiste,
+ouvrez une nouvelle discussion en indiquant précisément
+votre souci et le nom du survivant concerné.
+
+--- #1 · msg878393 · Ven 10 Sep 2010, 12:52 · moana91
+bonjour,
+je suis toute nouvelle sur le jeu mais je m'apercois qu'il me manque une barre d'outils me permettant d'accéder à mon profil, de me déconnecter, d'avoir de l'aide.
+Je suis moana91.
+pourriez vous m'aider à réparer cette anomalie?
+merci!
+
+--- #1 · msg957554 · Jeu 29 Sep 2011, 08:13 · fredba
+j'ai un pb avec le petit bassin qui piège les poissons. Qui ne fonctionne pas même après la réparation du campement.
+
+Merci
+
+Fredba
+
+--- #2 · msg878395 · Ven 10 Sep 2010, 13:46 · Psikopat (Shaolanom)
+Bonjour moana91,
+
+Je pense que cela vient de la version de ton navigateur. Tu utilises Internet Explorer ? Quelle version ?
+
+Merci d'avance et bon jeu
+
+--- #2 · msg957572 · Jeu 29 Sep 2011, 09:04 · Marsue (Miss Mokona)
+Quel problème ? Tu as quand même l'action ? Tu as un message d'erreur ?
+
+--- #3 · msg879017 · Dim 12 Sep 2010, 14:23 · moana91
+oui, j'utilise internet exploreur .
+En utilisant mozilla firefox, le problème est réglé!
+merci pour l'aide!
+
+--- #3 · msg957651 · Jeu 29 Sep 2011, 15:44 · Parangon (Shaolanana)
+Pour récolter les poissons, il faut un filet
+
+--- #4 · msg957796 · Ven 30 Sep 2011, 15:28 · fredba
+en effet le problème vient de moi qui ne sait pas lire les message !
+il faut en effet un filet et cela va beaucoup mieux !
+
+merci
+
+--- #5 · msg958310 · Lun 03 Oct 2011, 22:11 · deimos06
+Bonjour,
+
+L'un de mes objectifs est de tuer une araignée matoutou (ainsi qu'avoir certaines ressources). Il m'en reste 2 à tuer.
+Depuis que j'ai cet objectif j'en ai déjà tué 5.
+
+Mon compteur ne change pas. je dois toujours en tuer 2 :!
+
+cdt
+
+--- #6 · msg958326 · Mar 04 Oct 2011, 03:25 · Angelstar (Grand stratéguerre de l'archipel)
+voilà, c'est réglé
+
+--- #7 · msg959893 · Mer 12 Oct 2011, 23:03 · fyntred (Shaolanom)
+Bonjour,
+
+je poste maintenant ici en plus du sujet sur le belouga dans la section FAQ.
+Je pense que j'ai un objectif impossible pour mon niveau.
+3 jours dessus et plus de 600 energie depensé, 1 belouga vu.
+Je suis tres loin du 50%.
+Je consomme toutes mes resosurces pour me requinqué et refabriquer mes armes, c'est pénible.
+Merci
+PS: désolé pour le double post en redondance avec l'autre sujet.
+
+--- #8 · msg959944 · Jeu 13 Oct 2011, 10:59 · fyntred (Shaolanom)
+Angelstar, si tu peux regarder le sujet dans le FAQ sur mon belouga, j'ai laissé une image qui m'étonne un pb de niveau d'animaux par rapport au mieux. C'est peut etre lié avec mon belouga mais je ne sais pas.
+Merci
+
+--- #9 · msg969957 · Ven 25 Nov 2011, 18:56 · biloba
+bonjour
+
+j'en suis au niveau 16
+et je n'ai toujours pas eu l'icone me permettant d'installer mon campement et cela sur n'importe quel case
+
+si je veux reparer le campement comme on me le propose sur le lien + haut, je dois renseigner mon email et on me reponds que cet email est déjà utilisé ... ben oui forcément par moi !
+
+que dois-je faire ???
+
+--- #10 · msg977523 · Jeu 05 Jan 2012, 18:59 · Indoe (Shaolanom)
+Bonjour,
+
+J'ai eu un petit bug pas très sympa ce matin :
+
+Suite à un combat, je tombe dans le coma.
+J'en sors 4 heures plus tard, mais je me retrouve avec la moitié d’énergie environ (ce qui me restait après le combat) au lieu des 100% habituels.
+
+Je ne suis pas retombé dans le coma depuis, donc je ne sais pas encore s'il y a redondance.
+
+Tentative de réparation du compte et suppression du cache n'y ont rien changé.
+
+Pour info je joue sous Firefox avec un "Wintel" de base.
+
+Merci pour votre attention
+
+--- #11 · msg980434 · Sam 21 Jan 2012, 11:21 · titounet2 (Shaolanom)
+Bonjour! juste une question sur le ramassage de la tôle!!
+Est-il normal que je n'en ramasse qu'un maximun de 14 en ayant équipé chalumaut et pince coupante?
+Merci de votre réponse! Bonne journée!!

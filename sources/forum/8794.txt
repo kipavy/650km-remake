@@ -1,0 +1,20 @@
+# [Bug V2 - résolu] santé à 0 et coma
+
+forum: Bugs V2 Résolus
+source: http://forum.650km.com/index.php?topic=8794.0
+messages: 3 (captures lues : 1)
+
+--- #0 · msg211743 · Mar 19 Jun 2007, 16:50 · Flashe85 (Mokonahiné)
+alors, après un combat, ma santé était à 0 mais il ne m'était pas indiqué que j'étais dans le coma
+
+alors qu'en retournant sur la page jouer, j'étais dans le coma (logique de toute manière)
+
+[image http://img508.imageshack.us/img508/2874/bug650betaug0.th.jpg] [http://img508.imageshack.us/my.php?image=bug650betaug0.jpg]
+
+--- #1 · msg211749 · Mar 19 Jun 2007, 16:55 · Mohicane (Administrateur)
+Merci en effet il y avait une erreur... Corrigé en mode express ... et très jolie coup d'oeil parce que c'est vraiement un cas particulier.... C'est vrai quoi pour que l'anaimal en face vous retire juste pile poil vos point de vie....
+
+Mohicane
+
+--- #2 · msg211754 · Mar 19 Jun 2007, 16:58 · Flashe85 (Mokonahiné)
+oui, normalement, ils nous mettent une grosse correction, alors y'a pas de problème

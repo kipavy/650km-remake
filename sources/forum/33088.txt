@@ -1,0 +1,977 @@
+# [news] Disparition de la MAJ de 23h00
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=33088.0
+messages: 147 (captures lues : 4)
+
+--- #0 · msg458649 · Ven 25 Avr 2008, 14:27 · PhilouZ (Graphiste de 650km)
+Alors qu'en pensez vous ?
+
+--- #1 · msg458652 · Ven 25 Avr 2008, 14:31 · valinor (Mu-Karaho)
+Merveilleuse idée qui va faire autant de bien aux serveurs de 650km qu'aux joueurs !
+
+Bon, il faut s'attendre à 150 questions et rapports de bugs pour les gens qui ne lisent jamais les news mais on va pas se plaindre.
+
+--- #2 · msg458654 · Ven 25 Avr 2008, 14:31 · loulou2110 (Inahoderi)
+Je trouve que c'est une excellente idée, qui va permettre de désengorger le trafic des joueurs, en plus chacun décide de son heure, donc y'auras pas de jaloux!!
+Bref c'est une super idée et ça risque d'éliminer une bonne partie des bugs, ralentissements ramages et Cie...
+
+Bravo les dèvs!!
+
+--- #3 · msg458657 · Ven 25 Avr 2008, 14:32 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+[Citation de: valinor le Ven 25 Avr 2008, 14:31]
+
+> Bon, il faut s'attendre à 150 questions et rapports de bugs pour les gens qui ne lisent jamais les news mais on va pas se plaindre.
+
+*lève le doigt* Bah moi si je vais me plaindre justement...
+
+--- #4 · msg458661 · Ven 25 Avr 2008, 14:33 · littled (Melanahbrico)
+Je viens de faire une petite sieste... C'est top ! Et surtout très pratique pour tous ceux qui ne pouvaient pas forcément être devant leur ordi à 23h et donc ne pouvaient pas profiter de la mise à jour...
+Merci beaucoup !
+
+--- #5 · msg458663 · Ven 25 Avr 2008, 14:34 · Angie (Shibari d'Enfer)
+ah bah non Yapa, que j'ai un peu de boulot
+
+et vive la sieste, vais enfin profiter de la maj \o/
+
+--- #6 · msg458665 · Ven 25 Avr 2008, 14:35 · zoguette
+C'est une idée géniale , super pratique, équitable, et surtout adieu les ralentissements de 23h!! Bravo!
+
+--- #7 · msg458668 · Ven 25 Avr 2008, 14:35 · grumpf7 (Inahoderi)
+Excellente initiative
+
+ça devrait considérablement réduire les soucis d'engorgement du serv entre 22h et minuit (on pourra vérifier ça ce soir ^^)
+
+juste une question: il est 14h33 je peux déjà ramener mes bonhommes aux campements et faire la sieste du jour ?
+
+ha bah y'a la réponse dans les messages qui ont été postés le temps que j'écrive ça, donc juste un grand merci alors
+
+--- #8 · msg458669 · Ven 25 Avr 2008, 14:36 · PhilouZ (Graphiste de 650km)
+Notez bien que c'est une version test pour voir si le jeu supporte mieux les charge ainsi, il n'y a rien de définitif mais disons que c'est une piste que l'on souhaitais explorer avec vous.
+
+--- #9 · msg458671 · Ven 25 Avr 2008, 14:37 · floflo76 (Inahoori)
+Bonne idée surtout que cela bugguait vraiment trop entre 22h30 et 23h30, sachant aussi qu'il y a des personnes qui se couchent tot et enfin d'autres comme les quebecois qui avaient un décalage horaire.
+
+ps : il faut changer l'en tete du forum avec :
+" La MAJ quotidienne se fait à nouveau à 23h heure de Paris."
+
+--- #10 · msg458672 · Ven 25 Avr 2008, 14:37 · celmar (Inahoori)
+Je trouve également que c'est une bonne idée...
+Plus de surcharge à 23h puisque tout le monde ne rentrera pas a son campement à cette heure la...
+Et les 100% d'énergie seront pas dépensés à 23h par 2500 personnes
+
+En plus une ptite sieste à 14h pour récupérer de l'énergie pour attaquer l'aprèm, c'est nickel.
+Repartir au boulot à 23h c'était assez dur
+
+En plus le retour au campement était parfois difficile et ca arrivait de pas reussir à rentrer.
+Alors que maintenant on pourra rentrer quand on veut.
+
+Sinon une ptite question... Je suppose que l'action sieste sera réinitialisée également à 4h00 ?
+
+En espérant que ça résolve le problème de surcharge
+Mais ca m'a l'air d'être une bonne idée pour aller dans ce sens.
+
+Bon jeu à tous
+
+--- #11 · msg458673 · Ven 25 Avr 2008, 14:38 · valinor (Mu-Karaho)
+[Citation de: PhilouZ le Ven 25 Avr 2008, 14:36]
+
+> Notez bien que c'est une version test pour voir si le jeu supporte mieux les charge ainsi, il n'y a rien de définitif mais disons que c'est une piste que l'on souhaitais explorer avec vous.
+
+Le début risque d'être houleux mais quand quelques semaines, les dodos vont s'étaler dans la journée, cela ne peut pas vraiment être pire qu'en ce moment.
+
+--- #12 · msg458674 · Ven 25 Avr 2008, 14:38 · worldismad (Melanahbrico)
+c'est vraiment une super idée
+merci beaucoup
+
+par contre je sent que vers 18h - 19h ça sera charger...
+mais bon probablement plus fluide tout de même
+
+--- #13 · msg458676 · Ven 25 Avr 2008, 14:39 · jb777 (Mu-Karaho)
+Rien à dire de spécial ...
+... ah si !!! c'est une superbe idée
+
+--- #14 · msg458684 · Ven 25 Avr 2008, 14:42 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+[Citer]
+
+> Sinon une ptite question... Je suppose que l'action sieste sera réinitialisée également à 4h00 ?
+
+La sieste est réactivée à partir de 00h01 comme pour la douche ou autre.
+
+--- #15 · msg458685 · Ven 25 Avr 2008, 14:43 · worldismad (Melanahbrico)
+j'ai testé et ça fonctionne nickel
+
+--- #16 · msg458687 · Ven 25 Avr 2008, 14:43 · badangel (Shaolanana)
+enfaite je trouve c'est vraiment plus agréable dans un sens, car ça ira plus vite , mais ce que je trouve un peut triste, c' est que maintenant à 23.00 heures il n'y aura donc plus autant de monde qui joue et on n'est plus tous ensemble dans un sens . et puis il n'y aura plus autant de monde sur le forum le soir...
+
+mais je sais que ça a du être changé, parce-que le jeu ramait trop le soir à 23.00 et j'imagine que ça n'a pas dû être une décision facile à prendre je pense...
+
+finalement, je pense que c'est une bonne solution (voir même la seule ) et que les "forumeurs" vont continuer à passer ici le soir (j'espère)
+
+HS: je crois que ce topic (ta question PhilouZ) va avoir beaucoup de réponses, parce-que quand moi j'ai commencé à écrire il n'y avait pas encore de réponses à ta question et en ce momentet il y a déjà 15 messages ... bon ok j'écris lentement...
+
+--- #17 · msg458689 · Ven 25 Avr 2008, 14:44 · paradoxxx (Inahoori)
+Fantastique ! Vraiment super ^^ J'espère que ca passera en définitif car ca contente tout le monde.
+(Ca me fait penser je vais donner les résultat de mon sondage qui n'a plus lieu )
+
+--- #18 · msg458693 · Ven 25 Avr 2008, 14:46 · Abbyss (Phi-Karaho)
+Je trouve cette initiative parfaite
+Surtout pour mon gamin de 12 ans qui est totalement accro au jeu et qui me prenait un peu la tête afin de veiller pour être present au moment de la MAJ
+J'avais droit a des négociations sans fin tous les soirs
+Vous m'otez une belle épine du pied
+Il vient de tester et trouve ça nickel
+
+Il est vrai aussi qu'à 23 heure le site subissait de gros ralentissements ou était difficile d'accès ce qui était décourageant
+Mais tout devrait rentrer dans l'ordre désormais
+Merci a vous
+
+--- #19 · msg458696 · Ven 25 Avr 2008, 14:49 · DianeNet (Mokonahiné)
+C'est vraiment magnifique. Je peinais pour rentrer au campemnt, quand j'y arrivait Puis, je ne pouvais même pas profiter de l'energie, suite aux ralentissements.
+J'espère que le test sera concluant !
+
+--- #20 · msg458698 · Ven 25 Avr 2008, 14:50 · Bigbentem (Mister Inaho)
+C'est une idée génial enfin, on peux suivre le jeux à notre dispo, profité de la misa à jour tout les jours sans avoir a être patient le soir je pense que les perf serveur vont s'en ressentir je viens de tester c'est nickel!!!!
+
+Bravo, c'est simple, rapide, flexible.... je n'ai qu'un mot BRAVO
+
+--- #21 · msg458699 · Ven 25 Avr 2008, 14:50 · PhilouZ (Graphiste de 650km)
+Notez que si les tests sont concluants, cela apparaitra sans doute sous une nouvelle forme. Enfin ne mettons pas la charrue avant les dévs.
+
+--- #22 · msg458700 · Ven 25 Avr 2008, 14:51 · Maddi (Phi-Karaho)
+Je trouve l'idée bonne ^^
+Même si je sens qu'au debut je vais me faire avoir ! (23h05 : Ba pourquoi j'ai pas eu ma MAJ ?... *reflexion intense* pour enfin tilter... )
+
+Par contre j'ai une question debile, la sieste elle remonte aussi notre santé ? (comme la MAJ)
+
+--- #23 · msg458701 · Ven 25 Avr 2008, 14:51 · Mac Gyver 9 (Shaolanom)
+Tout simplement génial
+
+J'allais même le proposer dans la section suggestion que l'on puisse étaler la mise à jour du moins entre 22h et 2h du matin
+
+Cela fait plusieur jour que je n'arrivait plus à jouer normalement entre 22h30 et minuit et je devais parfois renoncer à beaucoup d'énergie (entre 100 et 200%) et à plusieurs trocs
+
+De plus je rentre parfois chez moi passé 23 heure et donc je perdais les 100 % d'énergie accumulée d'avant 23 heures
+
+Maintenant, le jeu devrait être plus fluide
+
+Merci
+
+--- #24 · msg458705 · Ven 25 Avr 2008, 14:55 · Orq64 (Inahoori)
+Comme le plus souvent, belle réactivité de la part d'Omégames.
+Les doléances ont été entendues et prises en considération.
+
+Merci à toi PhilouZ et à toute l'équipe.
+
+--- #25 · msg458706 · Ven 25 Avr 2008, 14:55 · floflo76 (Inahoori)
+[Citation de: YaPaDeSouci le Ven 25 Avr 2008, 14:42]
+
+> [Citer]
+
+> > Sinon une ptite question... Je suppose que l'action sieste sera réinitialisée également à 4h00 ?
+
+> La sieste est réactivée à partir de 00h01 comme pour la douche ou autre.
+
+Les mises à jour du troc, météo, maladie etc… se feront désormais à 4h00 du matin (heure de Paris) et non plus à 23h00.
+
+donc yapa, certaines à 00h00 et d'autres à 4h00...c'est cà ?
+
+--- #26 · msg458707 · Ven 25 Avr 2008, 14:56 · Bigbentem (Mister Inaho)
+[Citation de: floflo76 le Ven 25 Avr 2008, 14:55]
+
+> [Citation de: YaPaDeSouci le Ven 25 Avr 2008, 14:42]
+
+> > [Citer]
+
+> > > Sinon une ptite question... Je suppose que l'action sieste sera réinitialisée également à 4h00 ?
+
+> > La sieste est réactivée à partir de 00h01 comme pour la douche ou autre.
+
+> Les mises à jour du troc, météo, maladie etc… se feront désormais à 4h00 du matin (heure de Paris) et non plus à 23h00.
+
+> donc yapa, certaines à 23h00 et d'autres à 4h00...c'est cà ?
+
+Oui tout à 4h00 maintenant!!!
+
+Je pense d'ailleurs que la mise à jour de la sieste serra du lot
+
+--- #27 · msg458708 · Ven 25 Avr 2008, 14:57 · _Aline_ (Phi-Karaho)
+Je trouve cette innovation vraiment géniale.
+
+Si je puis me permettre, je vais surement passer pour la relou de service, mais il y a une petite faute dans l'annonce :
+
+Celui-ci ne vous coûtera aucune ressource et sera fonctionnelle immédiatement.
+
+C'est le nouvel objet qui sera fonctionnel, fonctionnel est donc à mettre au masculin
+
+--- #28 · msg458709 · Ven 25 Avr 2008, 14:57 · Helzoune (Shaolanana)
+Oh yeah ! C'est vrmt bien !! Puisque je travaille, souvent je la manquais !! Alors là :D
+
+Super idée ..
+
+--- #29 · msg458712 · Ven 25 Avr 2008, 14:59 · evamzot (Inahoderi)
+Bonjour tout le monde !
+Je trouve cette idée géniale !!
+Simplement il me reste une question: en ce qui concerne la récupération de santé grâce à la nuit au campement, elle se fera, elle aussi à 4h, ou en même temps que la sieste ? (Ce qui serait plus pratique pour éviter de devoir rentrer au campement 2 fois dans la journée)
+Merci pour cette précision
+
+Ps: j'espère ne pas avoir mal compris le message d'annonce sinon je vais me faire taper sur les doigts
+
+--- #30 · msg458713 · Ven 25 Avr 2008, 14:59 · Ajrarn (Melanahnis)
+Bonjour à toutes et à tous.
+
+Je trouve cette idée également très bonne.
+Et je tiens à vous félicitez pour celle-ci.
+J'espère que le résultat sera au rendez-vous pour vous(question serveur).
+
+Merci encore et continuez comme ça.
+Je suis sur 650km depuis quasiment le tout début et vraiment il n'a fait que d'évoluer dans le bon sens et de me satisfaire.
+
+Encore Bravo !!!!
+
+--- #31 · msg458714 · Ven 25 Avr 2008, 14:59 · floflo76 (Inahoori)
+[Citation de: Bigbentem le Ven 25 Avr 2008, 14:56]
+
+> Oui tout à 4h00 maintenant!!!
+
+je voulais dire MINUIT et 4H00 et non yapa a précisé 00H01 pour la sieste, douche etc...d'ou ma question...
+
+--- #32 · msg458718 · Ven 25 Avr 2008, 15:01 · Helzoune (Shaolanana)
+Je voudrais savoir pour les tickets et le jeu de lapins ça va reste toujours minuit ?
+
+--- #33 · msg458719 · Ven 25 Avr 2008, 15:02 · Gzu27 (Inahoori)
+Très bonne chose
+
+Si je me souviens bien (ou si je ne plante pas, ça a l'air d'être une habitude en ce moment pour moi ) c'était la suggestion d'un joueur, non ?
+
+Donc double bravo, d'abord pour cette amélioration, puis ensuite ça prouve qu'il y a bel et bien communication entre l'équipe d'Omegame et les joueurs dans les deux sens. (comme ça, ceux qui pourrait éventuellement prétendre le contraire... héhé).
+
+En espérant qu'elle soit efficace
+
+--- #34 · msg458722 · Ven 25 Avr 2008, 15:03 · antek (Mu-Karaho)
+pour ma part mon commentaire sera très court: "ENFIN!!"
+
+--- #35 · msg458723 · Ven 25 Avr 2008, 15:03 · PhilouZ (Graphiste de 650km)
+* autant pour moi, je reprend au propre car je dis n'importe quoi *
+
+Nous sommes en test donc ça peut changer dans les temps à venir le temps qu'on optimise tout ça.
+
+--- #36 · msg458725 · Ven 25 Avr 2008, 15:04 · Eveine (Shaolanana)
+Bravo ! Merveilleuse initiative !
+Plus besoin de rester debout jusqu'à 23h pour bénéficier des 100% d'énergie ... Juste une remarque, vous auriez du y penser plus tôt
+
+--- #37 · msg458726 · Ven 25 Avr 2008, 15:05 · Bigbentem (Mister Inaho)
+Merci PhilouZ comme ça on est claire, il reste si tu peux, c'est confirmer la mise à jours des ticket a gratter!! s'il te plait
+
+* Tiens ça doit leur donner froid les bonnes idées, PhilouZ a remis son tee-Shirt *
+
+--- #38 · msg458729 · Ven 25 Avr 2008, 15:07 · Flashe85 (Mokonahiné)
+Trop bien!!
+
+En effet, j'étais comme certains à ne pas pouvoir profiter de la MAJ car pas spécialement devant l'ordi et donc là, plus de problème
+
+Et en plus, ca permettra sans doute de rentrer plus facilement au campement car ces derniers jours, c'était vraiment galère
+
+BRAVO aux devs en tout cas!
+
+--- #39 · msg458731 · Ven 25 Avr 2008, 15:08 · Charybde
+Totalement pour !
+
+Et pour ma part ca fonctionne sans heurts pour le moment (pas de bug a l'horizon quoi )
+
+Edit : j'ai oublié donc j'y reviend : le bonus de santé apporté par le campement est bien compter a partir du moment ou la sieste a été utilisée ? Si non, c'est un peu comme les soins qui sont encore a part, ce serait peut etre a etudier (mais je dis ca, je dis rien, c'est pour aider )
+
+--- #40 · msg458740 · Ven 25 Avr 2008, 15:13 · Sunsett (Shaolanana)
+Testé et approuvé !
+
+--- #41 · msg458742 · Ven 25 Avr 2008, 15:14 · PhilouZ (Graphiste de 650km)
+Alors je reprend pour être plus clair :
+
+MAJ de 00h00 :
+se doucher
+boire au récupérateur
+se reposer
+récupérer fruits
+récupérer poissons
+s'occuper de l'O***
+relever ses filets de pêche
+relever les collets
+
+MAJ de 04h00 :
+récupération de santé si au campement ( mais YaPaDeSoucis tente de rajouter l'effet de l'action avec la sieste )
+Maladies
+Trocs
+
+Quand vous le voulez en journée :
+faire une sieste qui redonne 100% d'énergie au campement
+
+--- #42 · msg458745 · Ven 25 Avr 2008, 15:15 · Artefact2 (Mu-Karaho)
+Bien pensé, bravo.
+
+--- #43 · msg458748 · Ven 25 Avr 2008, 15:16 · Bigbentem (Mister Inaho)
+LoL t'as biens fais de récapitulé parce que c'est pas du tout ce que j'avais compris
+
+--- #44 · msg458757 · Ven 25 Avr 2008, 15:21 · Flashe85 (Mokonahiné)
+ah, donc quand on fait la sieste, on ne récupère pas de santé? Il faudra quand même etre à notre campement à 4h?
+
+J'espère que Yapa va réussir alors!
+
+--- #45 · msg458760 · Ven 25 Avr 2008, 15:22 · Bigbentem (Mister Inaho)
+[Citation de: Flashe85 le Ven 25 Avr 2008, 15:21]
+
+> ah, donc quand on fait la sieste, on ne récupère pas de santé? Il faudra quand même etre à notre campement à 4h?
+
+> J'espère que Yapa va réussir alors!
+
+Falsh, YaPas bosse dessus donc je pense que, je sais pas pourquoi, mais je suis même certain qu'il va nous trouver une solution, c'est Marqué dessus YaPasDeSouci
+
+--- #46 · msg458763 · Ven 25 Avr 2008, 15:24 · Flashe85 (Mokonahiné)
+je n'en doute pas
+
+Déjà, choisir son heure de MAJ, c'est trop top!
+
+--- #47 · msg458764 · Ven 25 Avr 2008, 15:24 · grumpf7 (Inahoderi)
+[Citation de: PhilouZ le Ven 25 Avr 2008, 15:14]
+
+> Alors je reprend pour être plus clair :
+
+> MAJ de 00h00 :
+> se doucher
+> boire au récupérateur
+> se reposer
+> récupérer fruits
+> récupérer poissons
+> s'occuper de l'O***
+> relever ses filets de pêche
+> relever les collets
+
+> MAJ de 04h00 :
+> récupération de santé si au campement ( mais YaPaDeSoucis tente de rajouter l'effet de l'action avec la sieste )
+> Maladies
+> Trocs
+
+> Quand vous le voulez en journée :
+> faire une sieste qui redonne 100% d'énergie au campement
+
+Même chose que flashe, j'espère que la santé sera rajoutée à la sieste, moi je l'avais compris comme ça en fait (ça me paraissait logique, mais faut croire que ma logique à moi n'est pas celle de tout le monde ^^)
+
+encore bravo pour ces améliorations, et si celle ci est ajoutée ça sera parfait
+
+--- #48 · msg458765 · Ven 25 Avr 2008, 15:25 · skara
+tout simplement merci!!
+
+Je trouve ça génial, ça évite les inégalités entre les joueurs (décalage horaire, travail ou parents...) et en plus ça évite les lags de 23h.
+
+Parfait!!
+
+--- #49 · msg458769 · Ven 25 Avr 2008, 15:28 · Ekans
+Comme tous les valeureux survivants, je suis enchanté par cette nouvelle.
+Il était parfois difficile de rester devant l'ordi jusqu'à 23H00 (vie conjugale, professionnelle...) et encore quand c'était pas 23H45 à cause des ralentissements. Ce jeu est (presque) parfait et ils arrivent encore à nous étonner !!!
+
+F E L I C I T A T I O N S[/glow]
+
+--- #50 · msg458775 · Ven 25 Avr 2008, 15:29 · Flashe85 (Mokonahiné)
+[Citation de: grumpf7 le Ven 25 Avr 2008, 15:24]
+
+> Même chose que flashe, j'espère que la santé sera rajoutée à la sieste, moi je l'avais compris comme ça en fait (ça me paraissait logique, mais faut croire que ma logique à moi n'est pas celle de tout le monde ^^)
+
+> encore bravo pour ces améliorations, et si celle ci est ajoutée ça sera parfait
+
+ce n'est peut-etre pas un problème de logique, mais plutot un problème de programmation
+
+Il n'est pas toujours facile de tout programmer
+
+--- #51 · msg458783 · Ven 25 Avr 2008, 15:38 · bochon13 (Inahoderi)
+En 1 mot SUPER Et croisons les doigts pour que techniquement ça fonctionne
+
+--- #52 · msg458787 · Ven 25 Avr 2008, 15:40 · zazaboum (Inahoderi)
+C'est vraiment le top du top et tout bénéf. Super merci pour cette application qui arrange tout le monde. J'espère qu'elle pourra perdurer.
+
+--- #53 · msg458789 · Ven 25 Avr 2008, 15:43 · koke (Inahoori)
+J'ajoute mon 'moi aussi' abusif
+
+trés bonne idée ! à voir si cela change quelque chose !
+
+Merci à toute l'équipe !
+
+--- #54 · msg458791 · Ven 25 Avr 2008, 15:43 · MaKoMo (Shaolanom)
+Très bonne idée, tout le monde va pouvoir en profiter et ce, à tout point de vue
+
+--- #55 · msg458799 · Ven 25 Avr 2008, 15:50 · albina (Mokonahiné)
+Super idée, je vais enfin pouvoir me coucher tot!
+vous etes des amour
+
+--- #56 · msg458804 · Ven 25 Avr 2008, 15:58 · antonof10 (Mu-Karaho)
+je ne sais plus comment exprimer ma gratitude
+je vais finir par acheter des graines moi...
+
+--- #57 · msg458805 · Ven 25 Avr 2008, 15:59 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Bon normalement à partir de maintenant la récupération de santé est avec la sieste. Elle prend en compte l'aptitude premiers soins et la boîte à pharmacie comme c'était le cas avant. Elle ne sera donc pas à 4h00 du matin.
+
+Bon jeu à tous !
+
+Ah oui j'oubliais : Désolé à ceux qui ont déjà cliqué et qui n'ont pas eu la mise à jour de la santé.
+
+--- #58 · msg458811 · Ven 25 Avr 2008, 16:02 · albina (Mokonahiné)
+
+
+--- #59 · msg458816 · Ven 25 Avr 2008, 16:09 · Bigbentem (Mister Inaho)
+Pour YaPa et tout l'équipe :
+
+HIP HIP
+
+--- #60 · msg458826 · Ven 25 Avr 2008, 16:20 · zazaboum (Inahoderi)
+Pas grave pour la santé pour aujourd'hui, ça se récupère mieux que l'énergie. Merci
+
+--- #61 · msg458849 · Ven 25 Avr 2008, 16:44 · BABETTE94550 (Inahoderi)
+bonjour
+merci pour cette nouveauté qui ravie beaucoup de gens
+je vais enfin pouvoir me coucher de bonne heure
+
+un grand merci à toute l'équipe
+vous êtes formi, formi, formidable !!!
+
+--- #62 · msg458852 · Ven 25 Avr 2008, 16:50 · SanPe (Shaolanom)
+Ca serait cool que l'icone soit un hamac, ou truc dans le genre.
+Ca manquait au campement
+Pis ça collerait vachement à l'univers du jeu
+
+--- #63 · msg458856 · Ven 25 Avr 2008, 16:57 · jucane (Inahoderi)
+merci merci et encore merci.Je suis une couche tôt ;donc je ne profitais jamais de la mise a jour.
+je viens de le faire maintenant.
+merci a toute l'équipe ;c'est un grand pas pour l'humanité des survivant...
+
+--- #64 · msg458859 · Ven 25 Avr 2008, 17:03 · Toupine (Phi-Karaho)
+J'adore, tout simplement.
+
+Plus besoin d'attendre 23h pour récupérer la santé perdue quand on a par malheur croisé un ours à 9h du matin ou à 15h dans l'après-midi
+
+*un clic y'a plus gros bobo \o/*
+
+Et tout le monde pourra enfin réellement profité des 100% d'énergie, parce qu'entre les plus jeunes et ceux qui doivent aller dormir tôt pour les cours ou le travail le lendemain, ça en faisait de l'énergie de perdue
+
+Merci l'équipe
+
+--- #65 · msg458860 · Ven 25 Avr 2008, 17:06 · willbx (Mokonaka)
+un grand merci à toute l'équipe!!! Enfin nous allons pouvoir nous coucher à des heures raisonnables! Fini les yeux globuleux, le teint blafard, l'haleine de chacal et la thermos de café le matin... mon rêve a été exaucé.... merci et encore bravo...
+
+--- #66 · msg458862 · Ven 25 Avr 2008, 17:13 · X_Polux_X (Inahoori)
+HOURRRAAAA !!!
+
+(de rien Bigbentem !!!)
+
+Bon alors...
+LA, je crois que je vais être clair et concis...
+
+Je l'ai rêvé... Vous l'avez fait !!!
+C'est une super idée !!! GARDEZ LA !!!
+Merci !!!
+
+650km POWAAA !!!
+
+--- #67 · msg458868 · Ven 25 Avr 2008, 17:22 · Buffy_Angel (Shaolanana)
+c'est vraiment une super idee
+tout le monde va pouvoir en profiter comme il veut
+
+vous etes formidables
+esperons que cette periode de test soit concluante
+
+bon week end a tous
+vous l'avez bien merite
+
+--- #68 · msg458869 · Ven 25 Avr 2008, 17:23 · JiM (Melanahnis)
+HOURRAAAAA !!!
+
+(même si à chaque fois que je dis "hourra" maintenant ce me fait penser à Elftor et à rien d'autre...^^)
+
+Une belle avancée pour les joueurs!
+Omegames est à la pointe de la programmation et à l'écoute des joueurs.
+De quoi satisfaire tout le monde, petits et grands.
+----------------------------------------------------------PlayerMag
+
+--- #69 · msg458873 · Ven 25 Avr 2008, 17:27 · Batguy (Shaolanom - Averti 1 fois pour mauvais esprit)
+yes je vais enfin arreter de fracasser mon clavier et ma souris à cause des ces foutus ralentissements de 23h00 et quelques et de ces purés de messages " vous avez deja une action en cours et gnagnagna et gnagnagna " ...............
+
+i'm happy !
+
+bvo et encore bvo !
+
+--- #70 · msg458877 · Ven 25 Avr 2008, 17:30 · Orq64 (Inahoori)
+[Citation de: _Aline_ le Ven 25 Avr 2008, 14:57]
+
+> Je trouve cette innovation vraiment géniale.
+
+> Si je puis me permettre, je vais surement passer pour la relou de service, mais il y a une petite faute dans l'annonce :
+
+> Celui-ci ne vous coûtera aucune ressource et sera fonctionnelle immédiatement.
+
+> C'est le nouvel objet qui sera fonctionnel, fonctionnel est donc à mettre au masculin
+
+Tu aurais pu aussi ajouter le ralentit. Ça leur aurait évité de devoir y revenir.
+
+Quoi qu'il en soit, encore BRAVO pour cette modification.
+
+--- #71 · msg458890 · Ven 25 Avr 2008, 17:46 · 1sey1 (Inahoori)
+Je suis d'accord avec tous les avis positifs que j'ai lu jusqu'à présent, donc pour ne pas répéter encore et encore les même chose et je contenterai de 101 mots (des développeurs comme vous devraient pouvoir comprendre le binaire) : VRAIMENT UNE TRÈS BONNE IDÉE
+
+--- #72 · msg458909 · Ven 25 Avr 2008, 18:05 · cat17 (Shaolanana)
+je vais enfin pouvoir me coucher de bonne heure, (malade du jeux)
+
+merci de cette bonne idée,
+
+je viens d'essayer franchement c'est trop bien ...et pour tout le monde
+
+--- #73 · msg458935 · Ven 25 Avr 2008, 18:40 · rakham (Shaolanom)
+Quelle idée géniale que cette sieste! Je viens de m'offrir une méga-ronflette qui m'a mis en pleine forme.
+Plus besoin d'attendre 23h, d'ailleurs ces jours-ci j'y avais renoncé (perte d'artéfacts, campement inaccessible, fabrication d'objets impossible, etc.......).
+Je ne sais pas qui a eu cette idée mais on peut dire que c'est une idée de GENIE.
+BRAVO et MERCI.
+
+--- #74 · msg458942 · Ven 25 Avr 2008, 18:51 · lc5 (Phi-Karaho)
+super le petit roupillon!!! vraiment épatant!!!
+
+--- #75 · msg458946 · Ven 25 Avr 2008, 19:00 · dx (Mokonaka)
+Rolalala oui c'est puissant !!!!!
+
+Merci !
+
+--- #76 · msg458954 · Ven 25 Avr 2008, 19:08 · Ayana (Phi-Karaho)
+Yahlaaaa !
+
+--- #77 · msg458957 · Ven 25 Avr 2008, 19:13 · caCtus (Miss Shaolan)
+(J'ai pas lu toutes les interventions, trop de monde. ^^)
+
+Hé bien moi je suis sûrement un peu maso... Mais je n'aimais pas l'idée de pouvoir chacun "choisir sa MAJ" comme bon nous semble, ce simplement dans un but de faciliter le jeu. ^^" (Bon, je ne dis pas que je ne vais pas en profiter, au contraire... )
+
+Par contre, étant donné que ça devrait régler les soucis de lenteur vers 23h, là je suis complètement contente pour tous ceux qui en souffraient. (Je vais quand même pas venir râler qu'un problème qui dure depuis si longtemps aie trouvé une solution. )
+
+--- #78 · msg458969 · Ven 25 Avr 2008, 19:29 · willbx (Mokonaka)
+j'aurais bien aimé avoir un hamac comme icone dans le campement... c'est plus évocateur....
+
+--- #79 · msg458975 · Ven 25 Avr 2008, 19:42 · Orq64 (Inahoori)
+Un petit mot en passant pour confirmer que d'une, ça marche à merveille et de deux, l'aptitude premiers soins fait son effet également.
+Il y avait eu un défaut avec celle-ci qui devait être résolu et je n'avais pas encore vérifié. Eh bien là, je peux confirmer que c'est bon : 27% de récup donc les 20% "normaux" + 7% correspondant à mes points dans l'aptitude.
+
+Ils sont vraiment... ils sont vraiment... ils sont vraiment phénoménal la la la lère !
+
+--- #80 · msg458993 · Ven 25 Avr 2008, 20:14 · Camisole (Melanahnis)
+J'adore cette idée de "faire la sieste" !!!!!
+
+--- #81 · msg459010 · Ven 25 Avr 2008, 20:37 · SanPe (Shaolanom)
+[Citation de: willbx le Ven 25 Avr 2008, 19:29]
+
+> j'aurais bien aimé avoir un hamac comme icone dans le campement... c'est plus évocateur....
+
+hum hum
+
+[Citation de: SanPe le Ven 25 Avr 2008, 16:50]
+
+> Ca serait cool que l'icone soit un hamac, ou truc dans le genre.
+> Ca manquait au campement
+> Pis ça collerait vachement à l'univers du jeu
+
+--- #82 · msg459023 · Ven 25 Avr 2008, 20:51 · soffia80 (Shaolanana)
+super idée! on va éviter le rush de 23h
+
+--- #83 · msg459029 · Ven 25 Avr 2008, 21:04 · sardom (Inahoori)
+Ce n'est pas fabuleux de devoir faire obligatoirement la sieste au campement
+
+j'essaye de m'expliquer
+
+quand tu es sur une case distante du campement pour remplir une mission, tu dois revenir au campement pour pouvoir en bénificier
+
+et le jour ou tu seras sur une autre ile tu feras comment??
+
+donc tu devrais pouvoir faire ta sieste n'importe ou, quitte a ne pas avoir les 100% quand tu es a l'extérieur, mais un 80%
+
+voilà mon point de vue
+
+pour le reste l'idée est excellente
+
+--- #84 · msg459032 · Ven 25 Avr 2008, 21:07 · worldismad (Melanahbrico)
+je ne vois pas où est le problème sardom
+quand la maj était à 23h il falait aussi être dans son campement
+avec la sieste ça ne change rien
+on bénéficie d'un cadeau encore plus arrangeux qu'avant et tu te plains...
+c'est pas terrible
+
+--- #85 · msg459045 · Ven 25 Avr 2008, 21:18 · sardom (Inahoori)
+alors je n'en ai jamais profité, car a 23heures, je suis ailleurs
+
+excusé moi
+
+--- #86 · msg459069 · Ven 25 Avr 2008, 21:34 · SanPe (Shaolanom)
+[Citation de: worldismad le Ven 25 Avr 2008, 21:07]
+
+> je ne vois pas où est le problème sardom
+> quand la maj était à 23h il falait aussi être dans son campement
+> avec la sieste ça ne change rien
+> on bénéficie d'un cadeau encore plus arrangeux qu'avant et tu te plains...
+> c'est pas terrible
+
+Je trouvais la critique constructive perso
+
+--- #87 · msg459075 · Ven 25 Avr 2008, 21:36 · zazaboum (Inahoderi)
+En fait, il y a une chose que je vais regretter (hormis les ralentissements pour la MAJ) c'est l'idée qu'au même moment on faisait tous la même chose et je trouvais ça très sympath, vu que visuellement nous sommes toujours seul(e)s sur notre île.
+
+--- #88 · msg459087 · Ven 25 Avr 2008, 21:45 · DianeNet (Mokonahiné)
+Ben moi, non, parce que quand j'arrivais à rentrer, je ne savais plus connecter pour dépenser l'énergie
+Maintenant, ça va, plus besoin de précipitation à 21 hrs puisque ça bugguait à 22 hrs et on peut en profiter, tandis qu'avant, il fallait attendre 0hr30 dans le meilleur des cas Et à cette hrs là, c'est dur !
+
+--- #89 · msg459092 · Ven 25 Avr 2008, 21:49 · zazaboum (Inahoderi)
+Dans l'absolu je ne regrette pas, mais juste l'idée communautaire qui me plaisait. Après le côté pratique, l'utilisation (rare) c'était une autre histoire. En fait, je suis très communauté et tout ce qui s'en éloigne me plonge dans la nostalgie. Mais pas les galères !
+
+--- #90 · msg459093 · Ven 25 Avr 2008, 21:50 · cat17 (Shaolanana)
+moi je ne regrette rien du tout, bien au contraire, et je pense que certains survivants vont etre bien contents, genre les plus petits d'entre nous qui doivent se coucher de bonne heure...
+
+--- #91 · msg459095 · Ven 25 Avr 2008, 21:52 · zazaboum (Inahoderi)
+Moi aussi je me couche de bonne heure. Ca fait des semaines, voire des mois, que je ne profitais pas de la MAJ et que je ne rentrais pas au camp.
+
+Relis donc ce que j'ai écris et tu verras que ta réponse n'a rien à voir avec mes pensées et mes écrits.
+
+--- #92 · msg459103 · Ven 25 Avr 2008, 21:55 · cat17 (Shaolanana)
+cool la zaza, tu prends toujours tout pour toi...
+
+--- #93 · msg459118 · Ven 25 Avr 2008, 22:02 · zazaboum (Inahoderi)
+[Citation de: cat17 le Ven 25 Avr 2008, 21:55]
+
+> cool la zaza, tu prends toujours tout pour toi...
+
+Non, non, juste 9,99 fois sur 10 !
+
+--- #94 · msg459173 · Ven 25 Avr 2008, 22:41 · loulounat (Shaolanana)
+merciiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii!!!!
+
+--- #95 · msg459215 · Ven 25 Avr 2008, 23:14 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Bon bah moi je viens de vider ma barre d'énergie en un temps records. Le site ne rame plus comme avant. Je suis super content.
+
+Est ce que c'est pareil de votre côté ?
+
+--- #96 · msg459217 · Ven 25 Avr 2008, 23:16 · Touki (Inahoderi)
+owi on est contents que ça rame plus
+
+(ça marche nickel)
+
+--- #97 · msg459219 · Ven 25 Avr 2008, 23:20 · krisx (Répertorieuse Shaol')
+La navigation est bien fluide comme en pleine journée, c'est nickel
+
+Merci beaucoup !
+
+--- #98 · msg459228 · Ven 25 Avr 2008, 23:40 · acl (Inahoderi)
+Ca marche nickel
+Merci!
+Je compte pas le nombre d'heureux que ça va faire!!!
+
+merci aux développeurs
+
+--- #99 · msg459235 · Ven 25 Avr 2008, 23:48 · atomx35 (Shaolanom)
+oui c'est formidable
+j'étais pas très content l'autre soir
+mais la, toute mes excuses et très bonne idée
+de mon cote ça ne rame pas du tout
+merci et encore bravo
+bon jeu
+a++
+
+--- #100 · msg459242 · Ven 25 Avr 2008, 23:59 · Zeery (Inahoderi)
+Une seule chose à dire ! C'est merci
+
+--- #101 · msg459295 · Sam 26 Avr 2008, 02:19 · orchid (Inahoderi - Amazone tombeuse d'ours brun)
+Bravo, bravo, bravo!!! Excellente idée vraiment!! J'ai plus d'excuse pour veiller tard maintenant!
+
+C'est vraiment une nette amélioration du jeu, l'idée du chacun gère comme il veut!
+
+Encore bravo et merci pour vos bonnes idées!
+
+--- #102 · msg459311 · Sam 26 Avr 2008, 08:41 · ratfakir (Shaolanom)
+On ne le dira jamais assez : bravo et merci pour cette idée fabuleuse.
+
+Enfin on n'est plus obligés d'attendre la MAJ et de ramer à fond à 23h... Génial !
+
+Et pour l'aspect communautaire c'est bien aussi je trouve, puisqu'en ne passant pas 1 heure à dépenser l'énergie, ça laisse du temps pour venir sur le forum !
+
+--- #103 · msg459320 · Sam 26 Avr 2008, 09:29 · Looping (Standard Moderator)
+LE PIED !!
+
+Non seulement la MAJ de 23h créait des problèmes d'engorgement, mais ce que je trouve qui était non équitable, c'est que tout le monde n'en profitait pas, eu égard à leurs horaires (travail, famille, fuseau horaire). Je trouve cette modification géniale.
+
+Ce que je trouve bien aussi, c'est maintenant l'affichage de l'île des amis dans la liste de trocs...
+
+--- #104 · msg459346 · Sam 26 Avr 2008, 10:56 · yona (Inahoori)
+très bonne idée et sur les deux plans :
+=> pour la charge
+=> et pour ceux (comme moi) qui ne restaient pas jusqu'à 23h pour avoir droit à la màj qui vont enfin pouvoir en profiter !!! j'ai l'impression d'avoir un bonus...
+
+--- #105 · msg459385 · Sam 26 Avr 2008, 12:04 · harry (Inahoori)
+tout simplement merci
+
+--- #106 · msg459479 · Sam 26 Avr 2008, 14:33 · deadboy (Inahoori)
+bravo a vous superbe idée.
+vous etes les boss
+
+--- #107 · msg459497 · Sam 26 Avr 2008, 14:43 · Orq64 (Inahoori)
+[Citation de: PhilouZ le Ven 25 Avr 2008, 15:14]
+
+> Alors je reprend pour être plus clair :
+
+> MAJ de 00h00 :
+> se doucher
+> boire au récupérateur
+> se reposer
+> récupérer fruits
+> récupérer poissons
+> s'occuper de l'O***
+> relever ses filets de pêche
+> relever les collets
+
+> MAJ de 04h00 :
+> récupération de santé si au campement ( mais YaPaDeSoucis tente de rajouter l'effet de l'action avec la sieste )
+> Maladies
+> Trocs
+
+> Quand vous le voulez en journée :
+> faire une sieste qui redonne 100% d'énergie au campement
+
+Je fais remonter ce topic bien utile, pour ceux qui n'ont pas lu les premières pages et aussi pour faire 2 petites remarques :
+
+1) Pourquoi laisser les maladies et les trocs à 4 h (pour la santé, il a déjà été dit que c'est modifié) ? Ce n'est pas que ça gêne beaucoup, mais je ne trouverais pas anormal que ça soit à minuit comme le reste.
+2) Concernant les pièges (filets, collets et autres), ce n'est pas une action propre au campement ou qui ne se fait qu'une fois par jour. On peut les relever toutes les heures. Je préfère le préciser pour les nouveaux.
+
+--- #108 · msg459521 · Sam 26 Avr 2008, 15:19 · full_moon (Shaolanana)
+Je voulais juste dire que j'ai fait une tite sieste ce matin, et je suis heureuse de vous dire que la sieste à pas mal de vertue XD
+
+1) Elle redonne les 100% d'énergie
+2) Elle rend 30% de santé (si je ne me trompe pas ^^)
+3) On peut l'utiliser quand on veut
+
+En gros, c'est super ^^
+Moi j'adore, et puis en + la MAJ de 23h j'y avais jamais accès...Donc, je trouve que cela rend le jeu plus équitable
+
+--- #109 · msg459553 · Sam 26 Avr 2008, 16:21 · Alexis034 (Inahoori)
+c'est tout a fait ça Full_Moon, sauf que pour la santé ça dépend de tes aptitudes donc par forcément 30%
+
+mais sur le reste c'est juste.
+
+Merci de nous avoir fait cette sieste qui m'évite de gardé les yeux ouvert jusque 23h voir 1h00 quand ça encombre.
+encore une fois Merci
+
+--- #110 · msg459577 · Sam 26 Avr 2008, 17:06 · method
+Je poste vraiment pas souvent, mais là vraiment je tenais vraiment à vous feliciter parce que c'est vraiment UNE TRES TRES BONNE IDEE !
+
+Tellement simple que personne n'y avait pensé et pourtant tellement efficace! bravo
+
+--- #111 · msg459589 · Sam 26 Avr 2008, 17:21 · anthodidg (Inahoori)
+un grand MERCI,c'est génial!!!!!!!
+
+Le seul probleme récurent de 650km est désormais résolue,que demander de plus!
+
+vive ce jeu,vive les devs,vive les modos,bref vive tout le monde!!!
+
+--- #112 · msg459599 · Sam 26 Avr 2008, 17:40 · hppavillon (Inahoderi)
+Merci d'avoir tenu compte du sondage pour lequel certains étaient opposés
+Merci d'avoir dit merci au concepteur de ce sondage
+Merci pour vos améliorations continuelles destinées à nous donner beaucoup de plaisir
+Bref :
+
+--- #113 · msg459612 · Sam 26 Avr 2008, 18:08 · margo (Shaolanana)
+superbe idée .......je passerais moins de temps sur le forum entre 23h et minuit (ceci me permettait de patienter pour pouvoir jouer quand il y avait saturation sur le site ) et je pourrais me coucher plus tot .
+
+Bien sur je continuerais a aller sur le forum ,mais a des heures plus raisonnables pour moi ;
+MERCI beaucoup !
+
+--- #114 · msg459722 · Sam 26 Avr 2008, 20:17 · dx (Mokonaka)
+Juste un petit truc, je ne sais pas si ça a été dit ... :
+ce serait chouette d'avoir un indicateur comme "Vous avez déjà fait la sieste aujourd'hui"
+qui permettrait de savoir ou on en est...
+
+Vous allez me dire : "bah quand on clique sur la sieste alors qu'on la déjà fait ça nous indique : Error vous avez déja fait dodo .... etc.."
+
+Mais là je parle d'une petite phrase inscrite qquepart dans la page campement qu'on pourrait lire même si on est pas sur la case campement... enfin jme comprend lol
+
+Non?
+
+--- #115 · msg459770 · Sam 26 Avr 2008, 21:09 · zazaboum (Inahoderi)
+@dx : effectivement ça serait un super plus, car maintenant que c'est à notre bon vouloir quand on a plusieurs persos c'est déroutant. J'en ai un qui ne l'a pas utilisé mais quant à savoir lequel...
+
+Mais je reconnais aussi qu'il ne faut pas trop en demander en 48H, ça viendra ou pas, mais on finira par s'organiser en interne. Un pli à prendre.
+
+--- #116 · msg459776 · Sam 26 Avr 2008, 21:17 · Orq64 (Inahoori)
+Excellente idée, dx.
+C'est vrai qu'il m'est arrivé parfois de ne plus savoir si je l'ai déjà fait, car c'est fait tantôt le matin, tantôt le soir.
+
+Mais il y a déjà dans la section des suggestions la même idée pour les installations exploitables du campement.
+Veux-tu que je rajoute pour toi (et en te citant) cette nouveauté ?
+
+--- #117 · msg459780 · Sam 26 Avr 2008, 21:19 · asirier (Inahoori)
+Y a qu'une chose à dire : BRAVO
+
+Fallait y penser et c'est génial, fini les prises de têtes tous les soir à 23h à cause des surcharges des serveurs.
+
+BRAVO, BRAVO et encore MERCI de faire en sorte d'améliorer sans cesse la jouabilité.
+
+--- #118 · msg460026 · Dim 27 Avr 2008, 11:03 · sebllorente (Melanahnis)
+ben moi je trouve ça génial comme idée. C'est bien mieux ainsi car chacun peut faire sa sieste quand il veut plutôt que d'attendre 23h, heure où le site était devenu difficilement praticable.
+Moi je dis qu'il faudrait garde cette brillante idée !!!!
+
+--- #119 · msg460044 · Dim 27 Avr 2008, 11:12 · micfred (Inahoori)
+Moi çà m'a permis de récuperer de la santé.
+Malgré toute mes competences au max(il me reste juste logistique)si j'étais dans mon campement à l'heure c'était 0% de santé.
+J'avais pris l'habitude de manger avant de me doucher, maintenant, il va falloir que je change ma ptite routine et cest très bien.
+
+Seul bémol, c'est qu'au lieu de ramer beaucoup entre 22h et 0h, çà rame un peu tout le temps!
+En semaine, ce sera comme aux heures de pub télé, la ou on consomme un max d'eau pour les c...
+
+En clair,on a déplacé le problème en le diluant sur plusieurs tranches horaires mais pas résolu!
+Mai on avance..on avance
+
+--- #120 · msg460059 · Dim 27 Avr 2008, 11:25 · yona (Inahoori)
+c'est vrai que ce matin c'est un peu dur... mais bon je pense que les devs trouveront la solution
+
+--- #121 · msg460079 · Dim 27 Avr 2008, 11:46 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Il vaut mieux diluer le problème sur toute la journée justement.
+
+--- #122 · msg460087 · Dim 27 Avr 2008, 11:59 · micfred (Inahoori)
+[Citation de: YaPaDeSouci le Dim 27 Avr 2008, 11:46]
+
+> Il vaut mieux diluer le problème sur toute la journée justement.
+
+je ne dis pas le contraire, c'est pour çà que je dis" on avance... on avance" mais en précisant que tout ne me semble pas résolu
+
+--- #123 · msg460171 · Dim 27 Avr 2008, 13:47 · prissou01 (Shaolanana)
+super cette nouvelle action au campement, deja pour ceux qui jouent tard le soir ( 'fin a 11h quoi XD ) et aussi pour ceux qui jouent pendant la journée et qui ne peuvent pas profiter de la maj !
+
+rien qu'un mot : MERCI
+
+--- #124 · msg460210 · Dim 27 Avr 2008, 14:47 · lilly (Inahoderi)
+Trois jours déjà que je peux faire la sieste. Conclusion : c'est génial, j'adore !
+Je ne poste pas souvent, mais je voulais vraiment vous dire un gros MERCI!
+
+--- #125 · msg460217 · Dim 27 Avr 2008, 14:53 · niniduc (Mokonahiné)
+Coucou !
+j'ai une petite question concernant la sieste : à quelle heure l'action est remise à jour ? car il me semble avoir fait ma sieste hier vers 19 ou 20 h, et là maintenant, ça me met que j'ai déjà fait l'action. (ou alors je l'ai faite ce matin quand je n'étais pas reveillée, mais je doute.... )
+
+--- #126 · msg460219 · Dim 27 Avr 2008, 14:57 · catalpas
+Voila une excellente nouveauté !
+Comme vous savez les créer !
+Bravo à l'équipe et en particulier a celui qui a eu cette idée de génie .
+Merci pour ce jeu toujours aussi sympa.
+
+--- #127 · msg460229 · Dim 27 Avr 2008, 15:13 · Orq64 (Inahoori)
+@niniduc : c'est à minuit normalement.
+
+--- #128 · msg460267 · Dim 27 Avr 2008, 15:52 · chaolly (Inahoderi)
+qu'une chose a dire bravo vous avez trouver LA solution qui arrange tout le monde quelque soit le pays ou on se trouve brillante idee encore merci a toute l'equipe et au genis qui a eu cette idée
+
+--- #129 · msg460315 · Dim 27 Avr 2008, 17:11 · niniduc (Mokonahiné)
+Orq, merci de ta réponse.
+En y réfléchissant, c'est probable que je m'en sois servi après minuit... je m'y pers un peu avec les autres membres de ma tribu...
+
+--- #130 · msg460333 · Dim 27 Avr 2008, 17:27 · navik (Mu-Karaho)
+juste pour dire que d'inventer la fonction sieste est vrai top et qu'il fallait y penser,
+
+Cette option est vraiment chouette car plus besoin d'attendre 23h00
+
+a+
+
+--- #131 · msg460354 · Dim 27 Avr 2008, 18:01 · jef91 (Shaolanom)
+De même que tout les autres, je remercie et félicite les devs, parce que le jeu est totalement fluide : cette solution est vraiment génial
+
+Mais au risque de paraitre rabat-joie, toutes ces félicitations (bien que mérités) me poussent à avancer un bémol : je trouve ça juste dommage car ça facilite (encore) un peu plus le jeu : 100% d'énergie et plus de 35 de santé tous les jours, ca fait beaucoup.
+'fin bon, en fait c'est juste le seul défaut que j'ai réussi à trouver
+
+en bref : BRAVO
+
+--- #132 · msg460451 · Dim 27 Avr 2008, 19:35 · navik (Mu-Karaho)
+[Citation de: jef91 le Dim 27 Avr 2008, 18:01]
+
+> De même que tout les autres, je remercie et félicite les devs, parce que le jeu est totalement fluide : cette solution est vraiment génial
+
+> Mais au risque de paraitre rabat-joie, toutes ces félicitations (bien que mérités) me poussent à avancer un bémol : je trouve ça juste dommage car ça facilite (encore) un peu plus le jeu : 100% d'énergie et plus de 35 de santé tous les jours, ca fait beaucoup.
+> 'fin bon, en fait c'est juste le seul défaut que j'ai réussi à trouver
+
+> en bref : BRAVO
+
+si tenté qu'il faut en trouver,
+
+--- #133 · msg460501 · Dim 27 Avr 2008, 20:12 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+L'énergie et la santé qu'offre la sieste sont strictement identique à ce qui était fait pendant la mise à jour de 23h. Je n'ai rien changé de ce côté.
+
+Maintenant comme vous l'a dit PhilouZ, ceci est surtout un test pour voir si cela aide le serveur. Il y aura certainement des améliorations d'apporter au système pour mieux l'intégrer dans l'esprit du jeu par la suite.
+
+--- #134 · msg460504 · Dim 27 Avr 2008, 20:17 · koulou (Shaolanana)
+merci merci merci
+
+ma stratégie, rentrer a 21.00h pour ne pas m'enerver a tenter de retrouver mon campement, et y retourner a 0.30h pour profiter de la MAJ , est à revoir
+
+et c'est genial !!
+
+jef91: pour l'energie et la santé , ca ne change rien, on avait dejà cette recuperation en etant au campement a 23.00h.
+
+merci merci merci
+
+il y a encore des ralentissements dans la journée, mais c'est peut etre dû au ramassage intensif de diapos
+
+--- #135 · msg460512 · Dim 27 Avr 2008, 20:24 · francky34 (Mokonaka)
+Qu 'elle bonheur cette sieste...
+
+J 'étais du genre a sortir du lit et rallumer l'ordi pour profiter de la maj....
+et surtout..fini les ralentissements le soir....Que de joie que de joie
+
+--- #136 · msg460535 · Dim 27 Avr 2008, 20:51 · sonia44 (Inahoderi)
+Je trouve tout ça très sympa; ça rame bcp moins et l'idée est bien trouvée.Merci à vous et au passage,merci bcp aux devs pour tous les events qui se déroulent en ce moment et qui sont vraiment sympa.Vive 650km!!!!
+
+--- #137 · msg460540 · Dim 27 Avr 2008, 20:55 · nounours92 (Inahoori)
+salut !
+hé bien un grand merci pour cette réorganisation de la mise a jour car c'est franchement beaucoup plus pratique ! la on peut le gérer quand nous le voulons et ainsi c'est beaucoup plus facile de gérer nos emplois du temps si on ne veut pas rater de % d'énergie ! d'autant que cela m'a servi des ce weekend ! donc c'est une innovation qui est arrivé a point nommé pour moi et vous m'en voyez ravi !
+pour la dissolussion du bouchon de 22h00 à 0h00 sur les autres tranches horaires moi je trouve que c'est une très bonne idée ! pour moi cela a peut être un peu ralenti les autres tranches horaires mais au moins on ne passe plus une plombe à essayer de jouer nos rescapés ! donc bien joué !
+donc que du bon !
+hip hip hip hourraaaaaaa !
+
+@++++++++ nounours92
+
+--- #138 · msg460717 · Dim 27 Avr 2008, 23:26 · sebbastou (Inahoori)
+Encore une superbe idée des devs, espérons que les tests soient concluants et que cette action soit intégrée définitivement dans le jeu.
+
+En tout cas je n'ai qu'un mot à dire BRAVO !!!!!! et longue vie à 650km !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+--- #139 · msg460749 · Lun 28 Avr 2008, 06:52 · full_moon (Shaolanana)
+Je voulais juste dire que la sieste est mise à jour à 4h du matin et non pas à 23h ^^
+Donc si vous l'utiliser à 22h, elle ne sera réutilisable qu'à 4h. (et non pas à 23h)
+
+[Citer]
+
+> Récapitulatif:
+
+> 23h: MAJ => baisse des stats, récupération d'énergie, maladie, ticket à gratter, etc
+
+> 4h: MAJ => troc, météo, sieste, douche, etc...
+
+--- #140 · msg460753 · Lun 28 Avr 2008, 06:58 · Orq64 (Inahoori)
+Où as-tu pris ces infos ?
+Ce n'est pas ce qu'a dit PhilouZ quelques posts plus haut...
+
+--- #141 · msg460800 · Lun 28 Avr 2008, 10:00 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+La sieste est de nouveau actionnable à partir de 00h00.
+
+--- #142 · msg460804 · Lun 28 Avr 2008, 10:18 · killerlolo (Melanahnis)
+C'est une super idée, super pratique, équitable, et surtout adieu les ralentissements de 23h
+On peut enfin choisir quand ont veut utiliser cette sieste et je trouve ca top car ont a le choix et ca c'est beau
+Bravo à toute l'équipe
+
+--- #143 · msg460809 · Lun 28 Avr 2008, 10:34 · marjjj (Phi-Karaho)
+merci pour cette chouette idée
+non seulement c'est fluide mais en plus je ne rate plus la mise à jour si je ne dors pas chez moi, je fais une sieste avant de partir!
+
+M E R C I
+
+--- #144 · msg460847 · Lun 28 Avr 2008, 11:27 · nounours92 (Inahoori)
+voila au moins une idée qui ne devrait pas susciter de mécontentements !
+
+@+++++ nounours92
+
+--- #145 · msg460866 · Lun 28 Avr 2008, 11:41 · j-fi (Melanahnis)
+En un peu plus de 2 ans de jeu, j'ai rarement profité de la mise à jour (car trop tardive pour une marmotte comme moi).
+A partir de maintenant, je vais pouvoir en profiter tous les jours, alors je n'ai qu'un seul mot à dire : MERCI
+
+--- #146 · msg461384 · Lun 28 Avr 2008, 21:40 · Miaoune (Shaolanana)
+Quel plaisir de ne plus avoir à attendre pour profiter de la MAJ !
+Je me joins aux autres pour vous dire merci (et un gros à celui/celle/ceux qui a/ont eu l'idée d'instaurer ce système)

@@ -1,0 +1,157 @@
+# Niveau 86
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=58259.0
+messages: 20 (captures lues : 2)
+
+--- #0 · msg738795 · Jeu 15 Oct 2009, 09:14 · tophe4
+bonjour,
+
+je suis au niveau 86 et on me demande un objectif pour du tissus de 44565 pieces alors que pour les feuilles et la tole on est autour de 10 à 11000 pieces.
+
+Si qq un a deja passé ce niveau qu'il me dise si ca ete on cas.
+
+merci
+
+--- #1 · msg738797 · Jeu 15 Oct 2009, 09:20 · Psikopat (Shaolanom)
+Salut,
+
+Oui, c'est tout à fait normal,
+
+As tu bien regardé les objectifs ? On te demande d'avoir un total de xxx éléments, mais c'est en fonction de ton stock que tu possèdes.
+
+Les objectifs avant le niveau 100 tiennent compte de ton stock, afin d'éviter le passage de niveau trop rapide.
+
+Par exemple, que tu ais 0 tissu, ou bien 100 000 tissus, tu auras la même quantité à ramasser pour le même niveau.
+
+Tu vois ce que je veux dire ?
+
+Bon jeu
+
+--- #2 · msg738965 · Jeu 15 Oct 2009, 20:45 · tophe4
+je suis d'accord avec toi, mais l'objectif pour ce niveau en tissus est de 44565 pieces alors que l'objectif pour la tole est de 11750 et pour les feuilles 10250, donc c'est 4 fois plus
+
+--- #3 · msg738987 · Jeu 15 Oct 2009, 20:57 · FC EL DIABLO (Mu-Karaho)
+Ce que veux dire Psikopat c'est que si tu dois posséder :
+- 44565 tissus c'est que ton stock doit tourner autour de 40000.
+- 11750 tôles c'est que ton stock doit tourner autour de 7000.
+- 10250 feuilles c'est que ton stock doit tourner autour de 6000.
+
+Dis moi si je me trompe
+
+Il se base sur ton stock actuel. Si tu avais eu 20000 tissus...il t'en aurait demandé 24000 environ.
+
+--- #4 · msg739104 · Ven 16 Oct 2009, 09:16 · tophe4
+Non FC EL DIABLO,
+
+les objectifs son fixe il ne varie pas par rapport a tes stocks.
+
+Ce que dit piskopat c'est :
+
+Objectif tissus 44565 pieces / j'en possede 20000 / il m'en reste a trouvé 24565
+
+moi ce que je dit c'est que l'objectif de base qui m'est demandé est 4 fois superieur en Tissus que pour les autres. donc l'objet de ma question " es que c'est normale "
+
+Je sais que y a eu des bug a un moment sur les objectifs.
+
+--- #5 · msg739248 · Ven 16 Oct 2009, 18:58 · Elliotte (Modo.es)
+je confirme ce que dit FC EL DIABLO, et si tu regarde bien, Psikopat dit la meme chose : les objectifs dépendent de ton stock.
+plus ton stock est important, plus tu auras l'impression que ton objectif est important, mais en fait, c'est une quantité de ressource à ramasser qui est demandé.
+
+est-ce que tu comprends mieux ?
+bon jeu
+
+--- #6 · msg739277 · Ven 16 Oct 2009, 20:42 · tophe4
+on ne se comprend pas, mais c'est pas grave.
+
+bonne chance a ceux qui vont passé le niveau 86
+
+--- #7 · msg739321 · Sam 17 Oct 2009, 02:23 · djividior (Shaolanom)
+Pour se comprendre il faudrait que tu nous donnes les quantités qui restaient à ramasser au début du niveau pour arriver aux quantités totales demandées (que tu nous as données), pour chaque ressource.
+
+--- #8 · msg739341 · Sam 17 Oct 2009, 08:57 · tophe4
+ok si je suis votre ressonnement vous etes entrain de me dire que l'objectif a atteindre est different pour chaque nauffragé parcequ'il est calculé par rapport au stock deja posséde par le nauffragé.
+es exact ?
+
+--- #9 · msg739343 · Sam 17 Oct 2009, 09:07 · Marsue (Modératrice)
+Oui ! En quelques sortes....
+
+Disons pour être plus précis que le calcul de l'objectif se fait sur la quantité que tu devras ramasser et non posséder, ensuite il ajoute cette valeur à ton stock pour obtenir l'objectif global à atteindre.
+
+Comme déjà expliqué, admettons qu'au niveau 86 il va calculer que tu dois ramasser 4 000 feuilles. Si tu as déjà en stock 30 000 feuilles, il te demandera un objectif global de 34 000 feuilles.
+
+Cette technique permet de ne pas être handicapé par notre stock, c'est à dire que tu aies 6 feuilles ou 50 000 dans ton inventaire tu devras toujours en ramasser 4 000. Ce qui n'était pas le cas avant (avant si tu avais 40000 feuilles tu te retrouvais avec un objectif de 150000 feuilles ^^')
+
+--- #10 · msg739459 · Sam 17 Oct 2009, 18:40 · tophe4
+ok maintenant je comprend mieux. donc moi j'avais un peu plus de 30 000 tissus et donc mon objectif est de 44 565, ce qui me fait a collecte 14 565 pieces quand on sais que pour le tissus c'est le seul ou tu ne peu utilise aucune aide j'en ai pour 2 mois
+
+--- #11 · msg739460 · Sam 17 Oct 2009, 18:45 · Elliotte (Modo.es)
+c'est sur que 14000 ça fait beaucoup...
+
+tu es sur que tu n'as pas fabriqué quelque chose que demandait des tissus depuis que tu as ton nouvel objectif ?
+
+--- #12 · msg739601 · Dim 18 Oct 2009, 08:53 · tophe4
+et non j'ai rien fabriqué
+et c'est pour ca aussi que je m'etonne car pour la tole et pour les feuilles on me demande un objectif de 10 000 à 11 000 et avec le stock que j'avais il me manquais 3 000 à 4 000 pieces.
+
+c'est d'ou l'objet de ma 1er question. es que qq un a passé ressament le niveau 86 et ce rappel d'une telle quantité de tissus ?
+
+--- #13 · msg739777 · Dim 18 Oct 2009, 20:43 · OwLo (Inahoori)
+Bonsoir,
+possible qu'il y ait un bug...
+bon jeu
+
+--- #14 · msg739791 · Dim 18 Oct 2009, 22:18 · Triton (Naufragé esseulé)
+[Citation de: tophe4 le Dim 18 Oct 2009, 08:53]
+
+> es que qq un a passé ressament le niveau 86 et ce rappel d'une telle quantité de tissus ?
+
+ça ne changera rien vu que les objectifs sont tous différents en fonction des personnes
+
+--- #15 · msg739808 · Dim 18 Oct 2009, 23:46 · OwLo (Inahoori)
+[Citation de: Triton le Dim 18 Oct 2009, 22:18]
+
+> [Citation de: tophe4 le Dim 18 Oct 2009, 08:53]
+
+> > es que qq un a passé ressament le niveau 86 et ce rappel d'une telle quantité de tissus ?
+
+> ça ne changera rien vu que les objectifs sont tous différents en fonction des personnes
+
+je veux bien croire que les objectifs soient en fonction de nos stocks, cela me parait normal, mais en fonction des personnes cela m'inquiète...
+
+--- #16 · msg739809 · Dim 18 Oct 2009, 23:49 · Triton (Naufragé esseulé)
+de toute façon il faut attendre le passage d'un dev pour avoir une réponse précise, qu'il vérifie directement sur le compte (d'ailleurs pourrait on connaitre ton identifiant in game tophe?)
+
+--- #17 · msg739810 · Dim 18 Oct 2009, 23:51 · Elliotte (Modo.es)
+[Citation de: OwLo le Dim 18 Oct 2009, 23:46]
+
+> je veux bien croire que les objectifs soient en fonction de nos stocks, cela me parait normal, mais en fonction des personnes cela m'inquiète...
+
+cela veut juste dire que les ressources demandées (pas la quantité, mais le type : bois, tissu...) n'est pas fixe pour un objectif.
+pour passer au niveau suivant une personne peut avoir besoin de 4000 tissus pendant que pour une autre ce sera 4000 bois.
+
+c'est mieux dit comme cela ?
+
+--- #18 · msg739811 · Lun 19 Oct 2009, 00:07 · OwLo (Inahoori)
+[Citation de: Elliotte le Sam 17 Oct 2009, 18:45]
+
+> c'est sur que 14000 ça fait beaucoup...
+
+> tu es sur que tu n'as pas fabriqué quelque chose que demandait des tissus depuis que tu as ton nouvel objectif ?
+
+Je ne suis pas certain
+Mais comme le dit Triton, attendons le passage d'un dev...
+Bonne nuit à tous
+
+--- #19 · msg739836 · Lun 19 Oct 2009, 09:07 · Triton (Naufragé esseulé)
+[Citation de: OwLo le Lun 19 Oct 2009, 00:07]
+
+> [Citation de: Elliotte le Sam 17 Oct 2009, 18:45]
+
+> > c'est sur que 14000 ça fait beaucoup...
+
+> > tu es sur que tu n'as pas fabriqué quelque chose que demandait des tissus depuis que tu as ton nouvel objectif ?
+
+> Je ne suis pas certain
+
+heu quelque chose que je suis pas sur de comprendre...tu as aussi un soucis avec ton compte Owlo?

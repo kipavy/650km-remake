@@ -1,0 +1,503 @@
+# affichage minimum
+
+forum: Bugs traités
+source: http://forum.650km.com/index.php?topic=60669.0
+messages: 84 (captures lues : 54)
+
+--- #0 · msg760455 · Dim 10 Jan 2010, 08:07 · evelyne (Phi-Karaho)
+•
+•Jouer
+•Amis (5)
+•Messagerie
+•Trocs (2)
+•Boutique
+•Mini-jeux
+•Fond d'écran
+C'est tout ce que je vois sur la page. Il n'y a rien d'autre (dessins)
+J'ai actualisé mais ça ne fait rien.
+Avez-vous une solution ?
+
+--- #1 · msg760456 · Dim 10 Jan 2010, 08:16 · friga (Phi-Karaho)
+idem pour moi ;
+je ne vois que les pub qui sont tres tres presentes!
+impossible de jouer
+
+--- #2 · msg760458 · Dim 10 Jan 2010, 08:26 · Jokerwinlo
+Bonjour, idem pour moi, rien ne s'affiche (sauf 2 encarts de pub impossible à fermer d'ailleurs) donc impossible de jouer.
+Merci de bien vouloir remédier à ce problème car sinon beaucoup de perte en vue dans le jeu...
+Bon dimanche à tous et bon jeu si possible...
+
+--- #3 · msg760459 · Dim 10 Jan 2010, 08:36 · HOMEREU (Shaolanana)
+pareil
+
+impossible de jouer
+
+--- #4 · msg760460 · Dim 10 Jan 2010, 08:40 · valera (Shaolanana)
+je croi que ses pareil pour tout le mondes maleureusement
+
+--- #5 · msg760461 · Dim 10 Jan 2010, 08:46 · eden06100 (Shaolanana)
+idem impossible de jouer ce matin !!!
+
+bon dimanche à tous !
+
+--- #6 · msg760462 · Dim 10 Jan 2010, 08:48 · valera (Shaolanana)
+bon je croi que je vais aller me coucher car je pense aps que sa s'arange pour l'instent en espérant que tout soie rentré en ordre a mon réveil bonne nuit a tous ou plutot bon matin vue que moi ses encore la nuit
+
+--- #7 · msg760463 · Dim 10 Jan 2010, 08:50 · Youpey (Shaolanana)
+En effet j'ai moi aussi eu la surprise d'avoir cet affichage quand je me suis connectée. Je suis soulagé de ne pas être la seule mais il est bien dommage de ne pas pouvoir jouer
+Est ce simplement un petit beug?
+Merci en tout cas pour l'aide et la rapidité à nous aider.
+
+--- #8 · msg760464 · Dim 10 Jan 2010, 08:52 · dameforet (Shaolanana)
+J'ai le même soucis ...
+Snif ...
+
+--- #9 · msg760465 · Dim 10 Jan 2010, 08:57 · dokidoc
+J'ai le même probleme, mais moi, j'ai toute ma page jouer, mais il n'y a que mes options et les amis qui posent un probleme... J'espère que c'est rien!
+
+--- #10 · msg760466 · Dim 10 Jan 2010, 09:02 · adalia7 (Inahoderi)
+iddem
+mais on arrive quand même à utiliser l'énergie pour les ramassages ou les déplacement, en cliquant sur les mots au lieu des images absentes.
+Par contre impossible de troquer, et d'avoir accès aux actions du campement.
+
+--- #11 · msg760467 · Dim 10 Jan 2010, 09:03 · dominin
+Idem pour moi, je joue sous FF et j'ai réactualisé mon cache ... rien n'y fait ...
+
+--- #12 · msg760468 · Dim 10 Jan 2010, 09:05 · phanechris (Shaolanana)
+arrggghhhh....moi aussi! impossible de jouer ce matin!!pas d'affichage:(
+
+--- #13 · msg760470 · Dim 10 Jan 2010, 09:16 · natauger (Shaolanana)
+on peut limiter les dégats en utilisant quand même son nrj, au moins pour ramasser des MP. Si on clic sur la case ressource, on voit l'énergie qui baisse, en éspèrant que ce bug soit réparé dans la journée...
+
+--- #14 · msg760474 · Dim 10 Jan 2010, 09:30 · mahajaion (Mu-Karaho)
+J'ai eut ce soucis, mais en déconnectant et re-connectant l'affichage redevient normal...
+
+--- #15 · msg760476 · Dim 10 Jan 2010, 09:31 · Roby Fanion (Shaolanana)
+idem pour moi, et je ne peux rien faire du tout
+
+--- #16 · msg760479 · Dim 10 Jan 2010, 09:47 · Montbars (Shaolanom)
+J'ai la même chose avec la même page d'accueil et je ne peux pas du tout rentrer dans mes comptes, au secours !
+
+--- #17 · msg760480 · Dim 10 Jan 2010, 09:52 · Le Troll (Inahoori)
+A ce que je voie, tous le monde à le même soucis, ca me rassure.
+
+Il n'y a plus qu'a attendre.
+
+[image http://img64.imageshack.us/img64/1863/bugzx.jpg]
+
+--- #18 · msg760481 · Dim 10 Jan 2010, 09:53 · marvelgoug (Shaolanom)
++1
+
+ça doit venir du refresh de la BDD car j'y ai joué vers 2H30 et ça passait nickel
+
+++
+
+--- #19 · msg760482 · Dim 10 Jan 2010, 09:57 · kalimalice (Shaolanana)
+pour moi l'affichage va à peu près mais j'ai voulu gratter mes ticket ,en cliquant sur le premier j'ai eu page vierge et en retournant j'ai perdu tout mes ticket
+
+--- #20 · msg760502 · Dim 10 Jan 2010, 11:01 · Xcp (Shaolanana)
+Pareil pour moi pour les tickets, alors qu'il me faut des PA
+
+--- #21 · msg760504 · Dim 10 Jan 2010, 11:11 · Hyelda
+Bonjour, chez moi aussi ça bug !
+quand j'ai voulu jouer aux mini jeux, j'ai eu une page blanche. J'ai voulu raffraichir... et j'ai tout perdu
+
+--- #22 · msg760505 · Dim 10 Jan 2010, 11:22 · friga (Phi-Karaho)
+d'habitude c'est un site de jeu qui nous met quelques pubs;
+aujourd'hui c'est un site de pub qui tente de nous appater par un jeu inaccessible
+
+--- #23 · msg760508 · Dim 10 Jan 2010, 11:29 · Trauma (Shaolanom)
+Même bug pour moi :s
+
+Tout est blanc et désorganisé
+
+--- #24 · msg760509 · Dim 10 Jan 2010, 11:33 · sud (Shaolanana)
+salut,
+je pense que le problème est général au vu des messages ; je pense qu'étant dimanche le problème ne sera résolu que lundi alors faut patienter.
+
+--- #25 · msg760511 · Dim 10 Jan 2010, 11:37 · LilRemi (Shaolanom)
+Si vous êtes sur la bonne case et voulez tout de même utiliser votre énergie, faites Ctrl+R sous FF.
+Chez moi ça affiche :
+
+[]
+
+> Actions disponibles
+> Boire de l'eau du cactus
+> Chasser
+> Poser un collet tranchant
+> Poser un piège à loup acéré
+> Ramasser les ossements
+
+Et les actions sont cliquables
+
+--- #26 · msg760513 · Dim 10 Jan 2010, 11:50 · stickmou
+meme gros souci
+
+--- #27 · msg760514 · Dim 10 Jan 2010, 11:53 · olivzov (Shaolanana)
+Même problème que tout le monde. Ca limite fortement les capacités de jeu.
+
+--- #28 · msg760515 · Dim 10 Jan 2010, 11:58 · orangevg (Mu-Karaho)
+j'ai déjà eu ce problème hier et également maintenant, toujours sous internet explorer.
+par contre, le jeu fonctionne toujours sous firefox.
+
+--- #29 · msg760517 · Dim 10 Jan 2010, 12:00 · Kyborash (Shaolanana)
+Ah, moi qui croyais que ma connexion faisait encore des siennes, je suis rassurée de voir que je ne suis pas la seule
+Pour info, j'ai le même souci sur Druidik, en moins "grave", mais je ne peux également faire aucune action, à part Chasser un ennemi...
+Effectivement, ça réduit grandement les possibilités de jeu Enfin, en tout cas, ça devient beaucoup plus compliqué de jouer u_u'
+
+--- #30 · msg760518 · Dim 10 Jan 2010, 12:04 · joluju
+C'est parce-que http://media.650km.com ne répond plus, donc pas d'images et pas de style.
+
+--- #31 · msg760519 · Dim 10 Jan 2010, 12:05 · Angie (Shibari d'Enfer)
+Le bug semble généralisé, il n'est donc pas necessaire que tout le monde poste
+
+merci
+
+--- #32 · msg760521 · Dim 10 Jan 2010, 12:08 · Suleyman (Shaolanom)
+En rafraichissant la page du jeu, j'arrive sur une page html certes très l'aide mais dans laquelle tous les liens fonctionnent. C'est un peu plus acrobatique et moins agréable mais cela permet de jouer...
+
+--- #33 · msg760526 · Dim 10 Jan 2010, 12:17 · Lili92i
+Bonjour chers aventuriers,
+
+Si vous voulez utiliser vos actions disponibles dans votre campement, vous n'avez qu'à taper : http://www.650km.com/jeu/campement.html
+
+Si vous voulez fabriquer des objets, vous n'avez qu'à taper :
+http://www.650km.com/jeu/fabrication.html
+
+Pour utiliser vos artefacts, tapez :
+http://www.650km.com/jeu/artefacts.html
+Et vous cliquez sur utiliser pour l'objet que vous voulez utiliser.
+
+Et vous pouvez faire d'autres choses aussi en tapant :
+http://www.650km.com/jeu/LA PAGE OU VOUS VOULEZ ALLER.html
+En remplaçant LA PAGE OU VOUS VOULEZ ALLER par inventaire par exemple. Ce qui donne http://www.650km.com/jeu/inventaire.html
+
+Mais je n'ai pas trouvé le moyen de faire des trocs...
+
+Vous pouvez également utiliser vos tickets de grattage, j'ai essayé, ça fonctionne.
+Vous pouvez aussi récolter des ressources...
+Vous pouvez aussi vous déplacer, en cliquant sur "nord-est", "nord-ouest"...
+
+J'espère en avoir aidé certains.
+Bref, vous pouvez jouer normalement mais c'est juste qu'il n'y a pas les images (sans blague).
+Bon jeu, (même avec les bugs)
+
+Cordialement Lili92i
+
+--- #34 · msg760527 · Dim 10 Jan 2010, 12:21 · adalia7 (Inahoderi)
+merci lili ! j'étais au bord du coma, ne pouvant pas manger ni utiliser mes pansements...
+
+trop géniale ton astuce : on peut jouer (presque) normalement !
+
+Suite du système D : pour info, j'ai réussi à lancer des trocs à partir de la cabane... si ça peut aider.
+
+--- #35 · msg760528 · Dim 10 Jan 2010, 12:24 · dine72 (Phi-Karaho)
+Pour moi j'ai réussi à faire la demande de trocs par l'intermédiaire de la cabane. Par contre je n'ai pas accès à la lecture des messages...
+
+--- #36 · msg760530 · Dim 10 Jan 2010, 12:27 · Toupine (Phi-Karaho)
+Le truc étrange, c'est qu'au départ j'avais tout affiché correctement.
+Un clic : les barres oranges n'apparaissaient plus.
+Quelques clics plus tard, plus de header
+Quelques clics encore plus tard, la mini carte disparue
+Quelques clics plus tard...
+Enfin bref, tous les quelques clics, quelques images disparues, et sans aucun rapport avec l'action effectuée.
+
+La version html, sans css, à au moins l'avantage de pouvoir être jouée même si c'est vrai, cémoche
+
+--- #37 · msg760532 · Dim 10 Jan 2010, 12:32 · kath19
+je pense que c'est général par contre quand ça tombe le dimanche c'est foutu ce n'est en général réparé que le lundi, tant pis. Bon dimanche
+
+--- #38 · msg760537 · Dim 10 Jan 2010, 13:25 · sebdu69 (Shaolanom)
+[Citation de: Toupine le Dim 10 Jan 2010, 12:27]
+
+> Le truc étrange, c'est qu'au départ j'avais tout affiché correctement.
+> Un clic : les barres oranges n'apparaissaient plus.
+> Quelques clics plus tard, plus de header
+> Quelques clics encore plus tard, la mini carte disparue
+> Quelques clics plus tard...
+> Enfin bref, tous les quelques clics, quelques images disparues, et sans aucun rapport avec l'action effectuée.
+
+> La version html, sans css, à au moins l'avantage de pouvoir être jouée même si c'est vrai, cémoche
+
+Ca doit être parce que ton pc "garde en mémoire" les bannières et tout ça
+
+Sinon j'ai le même problème c'est chiant mais ça reste "jouable"
+
+--- #39 · msg760545 · Dim 10 Jan 2010, 13:54 · adalia7 (Inahoderi)
+La page pour consulter ses ressources a pour adresse :
+
+http://www.650km.com/jeu/inventaire.html
+
+Est-ce que quelqu'un a celle pour faire les offrandes à l'ancien ?
+
+--- #40 · msg760549 · Dim 10 Jan 2010, 14:11 · mahajaion (Mu-Karaho)
+Un complément du bug, je ne peut sortir du coma.
+Il me manque l'icône pour cliquer.
+
+--- #41 · msg760550 · Dim 10 Jan 2010, 14:15 · Ouhlala (Shaolanana)
+Hello !
+
+Comme Mahajaion....mon jeu est bloqué...impossible de sortir du coma...
+La page de fond semble être bloquée....bizarre
+
+--- #42 · msg760551 · Dim 10 Jan 2010, 14:16 · Assoupe (Phi-Karaho)
+bonjour,
+
+ça doit venir du serveur car c'est idem pour moi avec un ordi boosté et un flash plyer à jour.
+
+--- #43 · msg760552 · Dim 10 Jan 2010, 14:17 · Calivia (Inahoderi)
+je ne peux strictement rien faire depuis ce matin car j'ai des croix et de la pub. j'ai essayé avec les adresses et ça ne change rien
+bon dimanche à tous
+
+--- #44 · msg760553 · Dim 10 Jan 2010, 14:20 · marvelgoug (Shaolanom)
+[Citation de: orangevg le Dim 10 Jan 2010, 11:58]
+
+> j'ai déjà eu ce problème hier et également maintenant, toujours sous internet explorer.
+> par contre, le jeu fonctionne toujours sous firefox.
+
+ça ne passe pas sur FF ni IE chez moi en tous cas...
+
+--- #45 · msg760554 · Dim 10 Jan 2010, 14:23 · Assoupe (Phi-Karaho)
+[Citation de: Assoupe le Dim 10 Jan 2010, 14:16]
+
+> bonjour,
+
+> ça doit venir du serveur car c'est idem pour moi avec un ordi boosté et un flash plyer à jour.
+
+en fait, certaines actions n'apparaissent pas : je me suis équipé d'une hache de bucheron et je ne vois pas apparaitre les actions comme couper du bois, seulement une case vide comme ceci :
+[image http://i16.servimg.com/u/f16/11/56/32/25/erreur10.jpg] [http://www.servimg.com/image_preview.php?i=128&u=11563225]
+
+de plus, dans les mini jeux je n'ai pas vu apparaitre les grattages.
+
+j'ai cliqué sur les deux liens de réparations du compte sans succès... voilà !!
+
+--- #46 · msg760556 · Dim 10 Jan 2010, 14:27 · Ouhlala (Shaolanana)
+Oui je rejoins Assoupe....
+Certaines icones ne sont plus là...et comme l'icone de sortie du coma n'est plus là, impossible d'en sortir et donc de jouer
+
+--- #47 · msg760558 · Dim 10 Jan 2010, 14:39 · Lenaelle (Shaolanana)
+Impossibilité d'envoyer des messages par le jeu
+
+Je ne vois pas le "envoyer"
+
+--- #48 · msg760559 · Dim 10 Jan 2010, 14:43 · zoas (Mu-Karaho)
+Merci Lili92i
+j'ai éviter le coma de justesse
+
+--- #49 · msg760560 · Dim 10 Jan 2010, 14:43 · Psikopat (Shaolanom)
+[Citation de: Angie le Dim 10 Jan 2010, 12:05]
+
+> Le bug semble généralisé, il n'est donc pas nécessaire que tout le monde poste
+
+> merci
+
+[image http://smileys.sur-la-toile.com/repository/Musique/distrait-siffle.gif]
+
+--- #50 · msg760565 · Dim 10 Jan 2010, 15:07 · Youpey (Shaolanana)
+Bon ben moi vais bientôt être dans le coma car je suis morte de faim et je n'arrive pas à me nourir. sniff.
+
+--- #51 · msg760572 · Dim 10 Jan 2010, 15:24 · joluju
+Adalia, pour les anciens, c'est devotion.html
+
+--- #52 · msg760574 · Dim 10 Jan 2010, 15:27 · haben (Shaolanom)
+Pour ceux qui sont dans le coma :
+
+http://www.650km.com/jeu/sortir_coma.html
+
+J'étais dans le coma depuis hier et j'ai juste vu et cliqué sur un petit carré bleu pour me sortir du coma maintenant.
+
+Dommage ce bug, je suis à 290 points d'aventure du niveau 100, j'espérais trop l'atteindre aujourd'hui après bientôt 900 jours de jeux. Espérons que cela soit vite corrigé...
+
+--- #53 · msg760575 · Dim 10 Jan 2010, 15:27 · samlépète
+ben,
+
+comme un petit peu tout le monde je joue en mode texte
+
+sans doute le fouet en ivoire est apparu avant pour que l'on puisse l'utiliser sur ce qui a généré le bug
+
+--- #54 · msg760576 · Dim 10 Jan 2010, 15:32 · benini (Melanahnis)
+je ne peux strictement rien faire depuis ce matin car j'ai des croix et de la pub. j'ai essayé avec les adresses et ça ne change rien
+bon dimanche à tous
+
+--- #55 · msg760577 · Dim 10 Jan 2010, 15:44 · Angelstar (Grand stratéguerre de l'archipel)
+bonjour
+Il semble y avoir des maintenances d'urgence chez OVH ce qui cause ce souci d'affichage.
+Cela devrait être résolu dans la journée, tout du moins c'est ce qui semble être prévu.
+
+Je vous tiendrais au courant rapidement.
+
+Désolé pour la gêne occasionnée.
+
+--- #56 · msg760580 · Dim 10 Jan 2010, 15:51 · Petit Lovelace
+Bug total pour moi !
+Impossible de jouer.
+
+PS. J'ai eu un autre bug ce matin sur un autre jeu en ligne (The West) mais il est revenu à la normale après quelques heures.
+Y a-t-il concomitance ? Je ne pense pas car la nature du bug était différente.
+
+--- #57 · msg760587 · Dim 10 Jan 2010, 16:01 · Ouhlala (Shaolanana)
+[Citation de: Angelstar le Dim 10 Jan 2010, 15:44]
+
+> bonjour
+> Il semble y avoir des maintenances d'urgence chez OVH ce qui cause ce souci d'affichage.
+> Cela devrait être résolu dans la journée, tout du moins c'est ce qui semble être prévu.
+
+> Je vous tiendrais au courant rapidement.
+
+> Désolé pour la gêne occasionnée.
+
+Merci Angel de nous tenir informés même un dimanche !!....Remarquez que c'est souvent le dimanche que ça arrive les bugs, c'est comme les pannes de voitures
+
+--- #58 · msg760589 · Dim 10 Jan 2010, 16:03 · Angelstar (Grand stratéguerre de l'archipel)
+[Citation de: Petit Lovelace le Dim 10 Jan 2010, 15:51]
+
+> Bug total pour moi !
+> Impossible de jouer.
+
+> PS. J'ai eu un autre bug ce matin sur un autre jeu en ligne (The West) mais il est revenu à la normale après quelques heures.
+> Y a-t-il concomitance ? Je ne pense pas car la nature du bug était différente.
+
+Ovh semble subir des soucis de reseaux globaux au niveau europe, ce qui pourrait expliquer également ces soucis sur d'autres sites.
+
+--- #59 · msg760598 · Dim 10 Jan 2010, 16:14 · Zouque (Shaolanana)
+En attendant, pour s'aider si on a à se déplacer, on peut utiliser les cartes des îles qu'on trouve dans les «conseils du Vieux Sage» ( http://forum.650km.com/index.php?topic=42342.0 ), question de savoir où on est!
+
+--- #60 · msg760610 · Dim 10 Jan 2010, 16:37 · crazydriverbus
+mon compte crazydriverbus ne fonctionne pas correctement la barre d'energie a diparue ainsi que la barre ou s'affiche les objectif alors que je devais passer au niveau superieur 84, j'ai plusieurs fois tenter la reparation mais il me dit que mon compte ne comporte pas de probleme que dois je faire.
+merci je suis sur shaolan sur mon campement en d7.
+
+--- #61 · msg760613 · Dim 10 Jan 2010, 16:41 · internic2 (Phi-Karaho)
+[Citation de: Le Troll le Dim 10 Jan 2010, 09:52]
+
+> A ce que je voie, tous le monde à le même soucis, ca me rassure.
+
+> Il n'y a plus qu'a attendre.
+
+> [image http://img64.imageshack.us/img64/1863/bugzx.jpg]
+
+Même combat !!!
+intrnic2
+
+--- #62 · msg760617 · Dim 10 Jan 2010, 17:07 · mimi-25 (Shaolanana)
+Merci à Lili92i pour les astuces.
+
+C'est dans un sens rassurant de voir que c'est général... moi qui croyait que c'était mon pc !!!
+
+--- #63 · msg760620 · Dim 10 Jan 2010, 17:19 · lynxattentive2
+c'est que même si on tape les phrases en haut, j'arrive tout de même pas à armé mon survivant
+
+--- #64 · msg760630 · Dim 10 Jan 2010, 17:32 · Ekli (Shaolanana)
+Merci Angel mais toujours pas d'amélioration pour moi ...
+
+--- #65 · msg760632 · Dim 10 Jan 2010, 17:33 · lynxattentive2
+je crois que c'est pareil pour tout le monde, y a plus qu'à attendre..... J'espère qu'ils tomberont pas dans le coma pour manque de nourriture
+
+--- #66 · msg760640 · Dim 10 Jan 2010, 17:51 · adalia7 (Inahoderi)
+[Citation de: joluju le Dim 10 Jan 2010, 15:24]
+
+> Adalia, pour les anciens, c'est devotion.html
+
+merci beaucoup jolulu =
+
+--- #67 · msg760642 · Dim 10 Jan 2010, 17:55 · willbx (Mokonaka)
+ça faisait longtemps que le site n'avait pas eu des soucis d'affichages sans que ce soit de la faute de l'équipe...
+Pour un vieux de la vieille comme moi, je sais que cela va bientôt remis en place d'ici demain (hé! les mecs on est dimanche, même sur Paname (enfin Montreuil proche banlieue de Paname) les bureaux sont fermés...)
+Donc : soyez tranquille et attendez....
+
+tiens Angel juste savoir, tu pourrais nous donner une estimation sur la mise en place de la quête du tombeau Part 2. Merci beaucoup...
+
+--- #68 · msg760643 · Dim 10 Jan 2010, 17:55 · Angelstar (Grand stratéguerre de l'archipel)
+[Citation de: Ekli le Dim 10 Jan 2010, 17:32]
+
+> Merci Angel mais toujours pas d'amélioration pour moi ...
+
+les réglages seront visibles pour tout le monde, dès qu'ovh aura régler leurs pb.
+
+--- #69 · msg760644 · Dim 10 Jan 2010, 17:58 · Lili92i
+Re-bonjour chers aventuriers,
+
+Pour ne pas tomber dans le coma par "famine", tapez :
+http://www.650km.com/jeu/artefacts.html
+Et vous pourez enfin manger !!
+Sinon, vous pouvez cliquer sur jouer, allez au bas de la page, et vous pourez manger de la viande, des coquillages, des fruits et des poissons. (Les nombres correspondent au nombre de viande par exemple, que vous avez dans votre inventaire. Si vous voulez savoir ce que vous allez manger, référez-vous à votre inventaire. Exemple : sur la page jouer, il est écrit 23, vous regardez sur la page inventaire ce dont vous avez 23 en stock, et vous saurez ce que vous consomez. En gros, le nombre 23 de la page jouer correspond au "viande 23 en stock" de votre inventaire).
+Pour aller dans votre inventaire, tapez :
+http://www.650km.com/jeu/inventaire.html
+
+Pas facile à expliquer...J'espère que vous aurez compris.
+Bon courage
+
+Cordialement Lili92i
+
+--- #70 · msg760645 · Dim 10 Jan 2010, 18:09 · Snice
+Bonjour,
+
+Je possède 3 ordinateurs seulement 1 seul afficher normalement ...
+Il y avait des problèmes d'affichages j'ai alors mis à jour adobe flash player et quand je suis revnu sur le site après avoir redémarrer firefox voilà que l'affichage devient minimum....
+Il est donc possible que la nouvelle version d'adobe flash player soit un peu en cause...
+Je ne sais pas après ^^
+
+En esperant que le problème se résout vite....
+
+--- #71 · msg760646 · Dim 10 Jan 2010, 18:12 · Triton (Naufragé esseulé)
+tu avais peut être juste l'affichage normal encore en mémoire cache et il s'est effacé après avoir redémarré firefox
+
+--- #72 · msg760648 · Dim 10 Jan 2010, 18:21 · Tockart (Shaolanom)
+ben moi ça marche super cool
+
+j'ai pu recolter max de ressources
+
+nananèreuuuuhhhhhhhhh
+
+un peu seul certe mais une ile pour moi rien que pour moi enfin une ile déserte
+
+non c'est meme po vrai d'abord
+
+patience
+
+--- #73 · msg760649 · Dim 10 Jan 2010, 18:25 · Triton (Naufragé esseulé)
+merci d'éviter le flood inutile histoire de garder ce topic clair.
+
+--- #74 · msg760650 · Dim 10 Jan 2010, 18:29 · Tockart (Shaolanom)
+juste un peu d'humour
+
+en fait moi aussi cela ne marche pas
+
+ecrit comme cela le flood passe mieux.....
+
+--- #75 · msg760651 · Dim 10 Jan 2010, 18:29 · MmeScsi
+hum... je suis nouvelle, level 7 donc toute jeune et franchement je galère à jouer même avec les liens de Lili, enfin même en tapant les URL moi même, les admin ne peuvent-ils pas nous éviter des coma ou perte de quoi que ce soit ? j'ai réussi à ramasser du bois mais bon... laver ou autre impossible :s
+
+en tout cas vivement que le serveur re fonctionne !!!
+
+--- #76 · msg760652 · Dim 10 Jan 2010, 18:31 · mimi-25 (Shaolanana)
+CHOUETTE ça remarche pour moi ...
+
+--- #77 · msg760655 · Dim 10 Jan 2010, 18:36 · Le Troll (Inahoori)
+Pour moi l'affichage vient de redevenir normal.
+
+--- #78 · msg760657 · Dim 10 Jan 2010, 18:40 · Ouhlala (Shaolanana)
+Idem pour moi....tout est revenu !
+
+ça n'aura pas duré longtemps ...cool
+
+--- #79 · msg760663 · Dim 10 Jan 2010, 18:49 · Orq64 (Inahoori)
+Yep ! Comme ça fait plaisir de revoir nos si belles images...
+
+--- #80 · msg760667 · Dim 10 Jan 2010, 19:02 · lynxattentive2
+je confirme, tout est redevenu normal chez moi aussi
+
+--- #81 · msg760670 · Dim 10 Jan 2010, 19:40 · Angelstar (Grand stratéguerre de l'archipel)
+Ca y est, confirmation officielle d'OVH.
+Désolé pour cette gêne
+
+--- #82 · msg760673 · Dim 10 Jan 2010, 19:59 · josiezig
+[Citation de: Ouhlala le Dim 10 Jan 2010, 18:40]
+
+> ça n'aura pas duré longtemps ...cool
+
+5 Mns, ce n'est pas lontps
+
+--- #83 · msg760674 · Dim 10 Jan 2010, 20:00 · Angie (Shibari d'Enfer)
+si le problème est résolu le sujet peut etre clos
+
+Bon jeu

@@ -1,0 +1,39 @@
+# £ [En cours de résolution] Points d'aptitudes offerts
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=15563.0
+messages: 5 (captures lues : 2)
+
+--- #0 · msg283395 · Sam 29 Sep 2007, 23:44 · Maddi (Phi-Karaho)
+Bon je m'en plains pas (et même loin de là c'est plutôt un bug agréable)
+Mais on m'a offert 10points d'aptitudes.
+
+Alors le circonstances :
+J'avais de côté 17pts d'aptitudes, que j'ai repartis entre vendredi soir et ce matin
+Et là ce soir je vois que j'ai encore 10points d'aptitudes... Sur le coup j'ai pensé ne pas avoir tout reparti... Mais apràs les avoir mis quelque chose m'a titillé (j'ai complété une aptitude qui n'aurais pas du l'être) donc j'ai recompté tous mes points et comparé a mon niveau... On m'a bien offert 10points (et je vous en remercie c'est adorable de votre part )
+
+--- #1 · msg285429 · Mer 03 Oct 2007, 01:08 · margo
+moi c'est l'inversse .J'avais 6 pts d'aptitude que j'avais de cote et que je pensais les repartir un peu plus tard ,et tout a l'heure lors de la mise a jour de minuit ,j'ai perdu mes 6 points .
+Je ne suis pas contente ,je voudrai bien recuperer mes 6 points car j'ai mis pres de 2 mois pour passer le niveau qui me les a donné .
+
+--- #2 · msg290131 · Jeu 11 Oct 2007, 00:07 · Manuestperdu
+Je ne sais pas si je devrais me plaindre d'un tel bug mais...
+J'ai recalculé au moins 10 fois, et j'ai 2 points d'ermitage en trop (-> Le total de 224 points, ce qui n'est pas divisible par 6).
+
+Surtout, ne vous pressez pas pour le résoudre celui-là...
+
+--- #3 · msg290362 · Jeu 11 Oct 2007, 10:57 · Evolena (Phi-Karaho)
+Tu n'as pas eu un souci de niveau qui aurait régréssé à un moment ?
+Ca m'était arrivé : un retour dans le passé de quelques heures, en perdant les 2 ou 3 niveaux acquis durant ce laps de temps, et retour au même nombre de points d'ermitage non utilisés qu'auparavant... ce qui fait que j'ai "gagné" les 5 points que j'avais attribué entre temps.
+
+--- #4 · msg290693 · Jeu 11 Oct 2007, 17:43 · Manuestperdu
+[Citation de: Evolena le Jeu 11 Oct 2007, 10:57]
+
+> Tu n'as pas eu un souci de niveau qui aurait régréssé à un moment ?
+> Ca m'était arrivé : un retour dans le passé de quelques heures, en perdant les 2 ou 3 niveaux acquis durant ce laps de temps, et retour au même nombre de points d'ermitage non utilisés qu'auparavant... ce qui fait que j'ai "gagné" les 5 points que j'avais attribué entre temps.
+
+Pas de régression, non. En fait, ça faisait plusieurs jours que j'avais changé de niveau, mais j'ai dépensé les points d'ermitage bien plus tard, avant l'update de 0h00... Et le lendemain, ils étaient de retour.
+
+Je vais pas tarder à changer de niveau de toute façon, je vais voir si ça s'égalise. En attendant, dois-je dépenser mes 2 points "cadeaux"?!? Ou ça risque de "bousculer" le serveur et de me faire régresser?
+
+En tout cas, je trouve ça énorme. J'attends avec impatience le bug qui multipliera mes ressources par 2!!!

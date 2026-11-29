@@ -1,0 +1,491 @@
+# $ [Soucis Connexion] 503-504 STU, Gateway, Erreur class java et autres
+
+forum: Les signaux de fumée
+source: http://forum.650km.com/index.php?topic=23855.0
+messages: 13 (captures lues : 2)
+
+--- #0 · msg367066 · Sam 12 Jan 2008, 23:10 · Lline (Modératrice)
+[Citation de: Situation les 14 et 15 janvier]
+
+> ► Fermeture du jeu le 14 pour maintenance
+
+> ► Réouverture le 15 dans la journée pour effectuer des tests sur le jeu, certains blocages ayant été trouvés et résolus. Ceci ne signifie pas que tous les problèmes soient réglés.
+
+[Citer]
+
+> Des réglages complémentaires seront effectués sur les serveurs durant les jours à venir, ce qui aura certaines incidences, inévitables, sur la stabilité du jeu, et dont nous nous excusons par avance.
+> Merci de votre compréhension.
+
+[Citation de: Situation le WE du 12/13 janvier]
+
+> Les serveurs tournent très mal ce WE, ce qui a pour conséquence :
+> ► des déconnexions intempestives
+> ► un jeu très souvent inaccessible
+> ► des messages d'erreur divers et variés : 503 (ou 504) Service Temporarily Unuvailable et autres Gateway system, voire des messages d'erreur bien plus longs...
+
+> Sachez que c'est le cas chez tout le monde et que bien sûr l'équipe d'Omegames est au courant et fera son possible pour améliorer la situation. La résolution des problèmes de lenteur et de connexion est LA priorité absolue de l'équipe.
+
+> En attendant que la situation s'améliore, mieux vaut éviter de construire des bidouilles sous peine de risquer la perte pure et simple des ressources. Contentez-vous, si vous arrivez à vous connecter, de ramasser des ressources ou des artefacts, c'est plus sûr
+
+> Bon WE à tous.
+
+--- #1 · msg367072 · Sam 12 Jan 2008, 23:12 · Lline (Modératrice)
+RAPPEL : pour discuter des lenteurs et autres connexions impossibles c'est dans le site du crash, y'a déjà un topic [http://forum.650km.com/index.php?topic=19780.msg366979#msg366979] ouvert pour ça.
+
+Je vous rappelle que la section des bugs n'est destinée qu'à recevoir les descriptions objectives et concises (sans commentaires, en gros) des bugs et messages d'erreurs rencontrés, et en aucun cas de dériver en discussion autour
+
+Merci d'avance et bonne soirée à tous
+
+--- #2 · msg367146 · Sam 12 Jan 2008, 23:56 · Lline (Modératrice)
+Messages d'erreur rencontrés
+
+Inutile de poster ici si votre message d'erreur est déjà recensé ci-dessous
+
+[Citer]
+
+> 650km est en maintenance, merci de patienter quelques instants
+
+503 Service Temporarily Unavailable
+
+The server is temporarily unable to service your request due to maintenance downtime or capacity problems. Please try again later.
+
+Gateway Time-out
+
+The proxy server did not receive a timely response from the upstream server.
+
+Erreur
+L'exception suivante s'est produite : class java.lang.NullPointerException
+Cause:
+Trace:
+
+Etat HTTP 404 - /
+
+type Rapport d'état
+
+message /
+
+description La ressource demandée (/) n'est pas disponible.
+Apache Tomcat/5.5.23
+
+Erreur
+L'exception suivante s'est produite : Could not get JDBC Connection; nested exception is org.apache.commons.dbcp.SQLNestedException: Cannot get a connection, pool error Timeout waiting for idle object class org.springframework.jdbc.CannotGetJdbcConnectionException
+Cause:
+Cannot get a connection, pool error Timeout waiting for idle object
+Trace:
+
+org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:80)
+org.springframework.orm.ibatis.SqlMapClientTemplate.execute(SqlMapClientTemplate.java:178)
+org.springframework.orm.ibatis.SqlMapClientTemplate.queryForObject(SqlMapClientTemplate.java:222)
+com.omegames.kilometres.dao.ibatis.SqlMapActionDao.getAction(SqlMapActionDao.java:67)
+com.omegames.kilometres.service.impl.ActionManagerImpl.getAction(ActionManagerImpl.java:51)
+com.omegames.kilometres.web.jeu.ActionController.handleRequest(ActionController.java:41)
+org.springframework.web.servlet.mvc.SimpleControllerHandlerAdapter.handle(SimpleControllerHandlerAdapter.java:44)
+org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:717)
+org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:658)
+org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:392)
+org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:347)
+javax.servlet.http.HttpServlet.service(HttpServlet.java:690)
+javax.servlet.http.HttpServlet.service(HttpServlet.java:803)
+org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:269)
+org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:265)
+org.acegisecurity.intercept.web.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:107)
+org.acegisecurity.intercept.web.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:72)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.ui.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:124)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.providers.anonymous.AnonymousProcessingFilter.doFilter(AnonymousProcessingFilter.java:125)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.ui.rememberme.RememberMeProcessingFilter.doFilter(RememberMeProcessingFilter.java:142)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.wrapper.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:81)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.ui.AbstractProcessingFilter.doFilter(AbstractProcessingFilter.java:271)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.ui.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.context.HttpSessionContextIntegrationFilter.doFilter(HttpSessionContextIntegrationFilter.java:249)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.util.FilterChainProxy.doFilter(FilterChainProxy.java:149)
+org.acegisecurity.util.FilterToBeanProxy.doFilter(FilterToBeanProxy.java:98)
+org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:215)
+org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188)
+org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:210)
+org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:174)
+org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:117)
+org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:108)
+org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:151)
+org.apache.jk.server.JkCoyoteHandler.invoke(JkCoyoteHandler.java:200)
+org.apache.jk.common.HandlerRequest.invoke(HandlerRequest.java:283)
+org.apache.jk.common.ChannelSocket.invoke(ChannelSocket.java:773)
+org.apache.jk.common.ChannelSocket.processConnection(ChannelSocket.java:703)
+org.apache.jk.common.ChannelSocket$SocketConnection.runIt(ChannelSocket.java:895)
+org.apache.tomcat.util.threads.ThreadPool$ControlRunnable.run(ThreadPool.java:685)
+java.lang.Thread.run(Thread.java:595)
+
+Erreur
+L'exception suivante s'est produite : SqlMapClient operation; uncategorized SQLException for SQL []; SQL state [null]; error code [0]; --- The error occurred in com/omegames/kilometres/dao/ibatis/maps/survivant.xml. --- The error occurred while applying a result map. --- Check the Survivant.map. --- Check the result mapping for the 'campement' property. --- Cause: org.apache.commons.dbcp.SQLNestedException: Cannot get a connection, pool error Timeout waiting for idle object; nested exception is com.ibatis.common.jdbc.exception.NestedSQLException: --- The error occurred in com/omegames/kilometres/dao/ibatis/maps/survivant.xml. --- The error occurred while applying a result map. --- Check the Survivant.map. --- Check the result mapping for the 'campement' property. --- Cause: org.apache.commons.dbcp.SQLNestedException: Cannot get a connection, pool error Timeout waiting for idle object class org.springframework.jdbc.UncategorizedSQLException
+Cause:
+--- The error occurred in com/omegames/kilometres/dao/ibatis/maps/survivant.xml. --- The error occurred while applying a result map. --- Check the Survivant.map. --- Check the result mapping for the 'campement' property. --- Cause: org.apache.commons.dbcp.SQLNestedException: Cannot get a connection, pool error Timeout waiting for idle object
+Trace:
+
+org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.translate(SQLStateSQLExceptionTranslator.java:96)
+org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.translate(SQLErrorCodeSQLExceptionTranslator.java:257)
+org.springframework.orm.ibatis.SqlMapClientTemplate.execute(SqlMapClientTemplate.java:184)
+org.springframework.orm.ibatis.SqlMapClientTemplate.executeWithListResult(SqlMapClientTemplate.java:204)
+org.springframework.orm.ibatis.SqlMapClientTemplate.queryForList(SqlMapClientTemplate.java:243)
+com.omegames.kilometres.dao.ibatis.SqlMapAmitieDao.getAmis(SqlMapAmitieDao.java:26)
+com.omegames.kilometres.service.impl.AmitieManagerImpl.getAmis(AmitieManagerImpl.java:33)
+com.omegames.kilometres.service.impl.AmitieManagerImpl.isDansListeAmis(AmitieManagerImpl.java:106)
+com.omegames.kilometres.web.jeu.MessagerieController.handleRequest(MessagerieController.java:51)
+org.springframework.web.servlet.mvc.SimpleControllerHandlerAdapter.handle(SimpleControllerHandlerAdapter.java:44)
+org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:717)
+org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:658)
+org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:392)
+org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:347)
+javax.servlet.http.HttpServlet.service(HttpServlet.java:690)
+javax.servlet.http.HttpServlet.service(HttpServlet.java:803)
+org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:269)
+org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:265)
+org.acegisecurity.intercept.web.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:107)
+org.acegisecurity.intercept.web.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:72)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.ui.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:124)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.providers.anonymous.AnonymousProcessingFilter.doFilter(AnonymousProcessingFilter.java:125)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.ui.rememberme.RememberMeProcessingFilter.doFilter(RememberMeProcessingFilter.java:142)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.wrapper.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:81)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.ui.AbstractProcessingFilter.doFilter(AbstractProcessingFilter.java:271)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.ui.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.context.HttpSessionContextIntegrationFilter.doFilter(HttpSessionContextIntegrationFilter.java:249)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:275)
+org.acegisecurity.util.FilterChainProxy.doFilter(FilterChainProxy.java:149)
+org.acegisecurity.util.FilterToBeanProxy.doFilter(FilterToBeanProxy.java:98)
+org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:215)
+org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188)
+org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:210)
+org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:174)
+org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:117)
+org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:108)
+org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:151)
+org.apache.jk.server.JkCoyoteHandler.invoke(JkCoyoteHandler.java:200)
+org.apache.jk.common.HandlerRequest.invoke(HandlerRequest.java:283)
+org.apache.jk.common.ChannelSocket.invoke(ChannelSocket.java:773)
+org.apache.jk.common.ChannelSocket.processConnection(ChannelSocket.java:703)
+org.apache.jk.common.ChannelSocket$SocketConnection.runIt(ChannelSocket.java:895)
+org.apache.tomcat.util.threads.ThreadPool$ControlRunnable.run(ThreadPool.java:685)
+java.lang.Thread.run(Thread.java:595)
+
+Connexion réinitialisée pendant le chargement de la page (dimanche 19h30)
+
+La connexion avec le serveur a été réinitialisée pendant le chargement de la page :
+
+* Le site est peut-être temporairement indisponible ou surchargé. Réessayez plus
+tard ;
+
+* Si vous n'arrivez à naviguer sur aucun site, vérifiez la connexion
+au réseau de votre ordinateur ;
+
+* Si votre ordinateur ou votre réseau est protégé par un pare-feu ou un proxy,
+assurez-vous que Firefox a l'autorisation d'accéder au Web."
+
+serveur introuvable
+impossible d'afficher la page
+La page que vous recherchez est actuellement indisponible. Le site Web rencontre peut-être des difficultés techniques, ou vous devez modifier les paramètres de votre navigateur.
+
+La connexion a échoué
+
+Firefox ne peut établir de connexion avec le serveur à l'adresse www.650km.com.
+
+* Le site est peut-être temporairement indisponible ou surchargé. Réessayez plus
+tard ;
+
+* Si vous n'arrivez à naviguer sur aucun site, vérifiez la connexion
+au réseau de votre ordinateur ;
+
+* Si votre ordinateur ou votre réseau est protégé par un pare-feu ou un proxy,
+assurez-vous que Firefox a l'autorisation d'accéder au Web.
+
+Internet Explorer ne peut pas afficher cette page Web
+
+Causes les plus probables :
+Vous n’êtes pas connecté à Internet.
+Le site Web rencontre des problèmes.
+Il se peut que l’adresse contienne une erreur de frappe.
+
+Essayez la chose suivante :
+Diagnostiquer les problèmes de connexion
+Informations
+
+Erreur
+L'exception suivante s'est produite : Could not get JDBC Connection; nested exception is com.mysql.jdbc.CommunicationsException: Communications link failure due to underlying exception: ** BEGIN NESTED EXCEPTION ** java.net.ConnectException MESSAGE: Connection refused STACKTRACE: java.net.ConnectException: Connection refused at java.net.PlainSocketImpl.socketConnect(Native Method) at java.net.PlainSocketImpl.doConnect(PlainSocketImpl.java:333) at java.net.PlainSocketImpl.connectToAddress(PlainSocketImpl.java:195) at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:182) at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:366) at java.net.Socket.connect(Socket.java:519) at java.net.Socket.connect(Socket.java:469) at java.net.Socket.<init>(Socket.java:366) at java.net.Socket.<init>(Socket.java:208) at com.mysql.jdbc.StandardSocketFactory.connect(StandardSocketFactory.java:173) at com.mysql.jdbc.MysqlIO.<init>(MysqlIO.java:267) at com.mysql.jdbc.Connection.createNewIO(Connection.java:2739) at com.mysql.jdbc.Connection.<init>(Connection.java:1553) at com.mysql.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:266) at org.apache.commons.dbcp.DriverConnectionFactory.createConnection(DriverConnectionFactory.java:38) at org.apache.commons.dbcp.PoolableConnectionFactory.makeObject(PoolableConnectionFactory.java:294) at org.apache.commons.pool.impl.GenericObjectPool.borrowObject(GenericObjectPool.java:840) at org.apache.commons.dbcp.PoolingDataSource.getConnection(PoolingDataSource.java:96) at org.apache.commons.dbcp.BasicDataSource.getConnection(BasicDataSource.java:880) at org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:113) at org.springframework.orm.ibatis.SqlMapClientTemplate.execute(SqlMapClientTemplate.java:190) at org.springframework.orm.ibatis.SqlMapClientTemplate.queryForObject(SqlMapClientTemplate.java:271) at com.omegames.kilometres.dao.ibatis.SqlMapSurvivantDao.getSurvivantByJoueurLogin(SqlMapSurvivantDao.java:56) at com.omegames.kilometres.service.impl.SurvivantManagerImpl.getSurvivant(SurvivantManagerImpl.java:91) at com.omegames.kilometres.service.impl.SurvivantManagerImpl.getCurrentSurvivant(SurvivantManagerImpl.java:82) at com.omegames.kilometres.web.jeu.JeuController.handleRequest(JeuController.java:60) at org.springframework.web.servlet.mvc.SimpleControllerHandlerAdapter.handle(SimpleControllerHandlerAdapter.java:48) at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:875) at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:809) at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:476) at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:431) at javax.servlet.http.HttpServlet.service(HttpServlet.java:690) at javax.servlet.http.HttpServlet.service(HttpServlet.java:803) at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:269) at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:264) at org.acegisecurity.intercept.web.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:107) at org.acegisecurity.intercept.web.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:72) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.ui.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:110) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.providers.anonymous.AnonymousProcessingFilter.doFilter(AnonymousProcessingFilter.java:125) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.ui.rememberme.RememberMeProcessingFilter.doFilter(RememberMeProcessingFilter.java:142) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.wrapper.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:81) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.ui.AbstractProcessingFilter.doFilter(AbstractProcessingFilter.java:217) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.ui.logout.LogoutFilter.doFilter(LogoutFilter.java:106) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.context.HttpSessionContextIntegrationFilter.doFilter(HttpSessionContextIntegrationFilter.java:229) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.util.FilterChainProxy.doFilter(FilterChainProxy.java:148) at org.acegisecurity.util.FilterToBeanProxy.doFilter(FilterToBeanProxy.java:98) at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:215) at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188) at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:210) at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:174) at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127) at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:117) at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:108) at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:151) at org.apache.jk.server.JkCoyoteHandler.invoke(JkCoyoteHandler.java:200) at org.apache.jk.common.HandlerRequest.invoke(HandlerRequest.java:283) at org.apache.jk.common.ChannelSocket.invoke(ChannelSocket.java:773) at org.apache.jk.common.ChannelSocket.processConnection(ChannelSocket.java:703) at org.apache.jk.common.ChannelSocket$SocketConnection.runIt(ChannelSocket.java:895) at org.apache.tomcat.util.threads.ThreadPool$ControlRunnable.run(ThreadPool.java:685) at java.lang.Thread.run(Thread.java:595) ** END NESTED EXCEPTION ** Last packet sent to the server was 0 ms ago. class org.springframework.jdbc.CannotGetJdbcConnectionException
+Cause:
+Communications link failure due to underlying exception: ** BEGIN NESTED EXCEPTION ** java.net.ConnectException MESSAGE: Connection refused STACKTRACE: java.net.ConnectException: Connection refused at java.net.PlainSocketImpl.socketConnect(Native Method) at java.net.PlainSocketImpl.doConnect(PlainSocketImpl.java:333) at java.net.PlainSocketImpl.connectToAddress(PlainSocketImpl.java:195) at java.net.PlainSocketImpl.connect(PlainSocketImpl.java:182) at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:366) at java.net.Socket.connect(Socket.java:519) at java.net.Socket.connect(Socket.java:469) at java.net.Socket.(Socket.java:366) at java.net.Socket.(Socket.java:208) at com.mysql.jdbc.StandardSocketFactory.connect(StandardSocketFactory.java:173) at com.mysql.jdbc.MysqlIO.(MysqlIO.java:267) at com.mysql.jdbc.Connection.createNewIO(Connection.java:2739) at com.mysql.jdbc.Connection.(Connection.java:1553) at com.mysql.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:266) at org.apache.commons.dbcp.DriverConnectionFactory.createConnection(DriverConnectionFactory.java:38) at org.apache.commons.dbcp.PoolableConnectionFactory.makeObject(PoolableConnectionFactory.java:294) at org.apache.commons.pool.impl.GenericObjectPool.borrowObject(GenericObjectPool.java:840) at org.apache.commons.dbcp.PoolingDataSource.getConnection(PoolingDataSource.java:96) at org.apache.commons.dbcp.BasicDataSource.getConnection(BasicDataSource.java:880) at org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:113) at org.springframework.orm.ibatis.SqlMapClientTemplate.execute(SqlMapClientTemplate.java:190) at org.springframework.orm.ibatis.SqlMapClientTemplate.queryForObject(SqlMapClientTemplate.java:271) at com.omegames.kilometres.dao.ibatis.SqlMapSurvivantDao.getSurvivantByJoueurLogin(SqlMapSurvivantDao.java:56) at com.omegames.kilometres.service.impl.SurvivantManagerImpl.getSurvivant(SurvivantManagerImpl.java:91) at com.omegames.kilometres.service.impl.SurvivantManagerImpl.getCurrentSurvivant(SurvivantManagerImpl.java:82) at com.omegames.kilometres.web.jeu.JeuController.handleRequest(JeuController.java:60) at org.springframework.web.servlet.mvc.SimpleControllerHandlerAdapter.handle(SimpleControllerHandlerAdapter.java:48) at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:875) at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:809) at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:476) at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:431) at javax.servlet.http.HttpServlet.service(HttpServlet.java:690) at javax.servlet.http.HttpServlet.service(HttpServlet.java:803) at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:269) at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:264) at org.acegisecurity.intercept.web.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:107) at org.acegisecurity.intercept.web.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:72) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.ui.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:110) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.providers.anonymous.AnonymousProcessingFilter.doFilter(AnonymousProcessingFilter.java:125) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.ui.rememberme.RememberMeProcessingFilter.doFilter(RememberMeProcessingFilter.java:142) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.wrapper.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:81) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.ui.AbstractProcessingFilter.doFilter(AbstractProcessingFilter.java:217) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.ui.logout.LogoutFilter.doFilter(LogoutFilter.java:106) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.context.HttpSessionContextIntegrationFilter.doFilter(HttpSessionContextIntegrationFilter.java:229) at org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274) at org.acegisecurity.util.FilterChainProxy.doFilter(FilterChainProxy.java:148) at org.acegisecurity.util.FilterToBeanProxy.doFilter(FilterToBeanProxy.java:98) at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:215) at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188) at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:210) at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:174) at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127) at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:117) at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:108) at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:151) at org.apache.jk.server.JkCoyoteHandler.invoke(JkCoyoteHandler.java:200) at org.apache.jk.common.HandlerRequest.invoke(HandlerRequest.java:283) at org.apache.jk.common.ChannelSocket.invoke(ChannelSocket.java:773) at org.apache.jk.common.ChannelSocket.processConnection(ChannelSocket.java:703) at org.apache.jk.common.ChannelSocket$SocketConnection.runIt(ChannelSocket.java:895) at org.apache.tomcat.util.threads.ThreadPool$ControlRunnable.run(ThreadPool.java:685) at java.lang.Thread.run(Thread.java:595) ** END NESTED EXCEPTION ** Last packet sent to the server was 0 ms ago.
+Trace:
+
+org.springframework.orm.ibatis.SqlMapClientTemplate.execute(SqlMapClientTemplate.java:204)
+org.springframework.orm.ibatis.SqlMapClientTemplate.queryForObject(SqlMapClientTemplate.java:271)
+com.omegames.kilometres.dao.ibatis.SqlMapSurvivantDao.getSurvivantByJoueurLogin(SqlMapSurvivantDao.java:56)
+com.omegames.kilometres.service.impl.SurvivantManagerImpl.getSurvivant(SurvivantManagerImpl.java:91)
+com.omegames.kilometres.service.impl.SurvivantManagerImpl.getCurrentSurvivant(SurvivantManagerImpl.java:82)
+com.omegames.kilometres.web.jeu.JeuController.handleRequest(JeuController.java:60)
+org.springframework.web.servlet.mvc.SimpleControllerHandlerAdapter.handle(SimpleControllerHandlerAdapter.java:48)
+org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:875)
+org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:809)
+org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:476)
+org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:431)
+javax.servlet.http.HttpServlet.service(HttpServlet.java:690)
+javax.servlet.http.HttpServlet.service(HttpServlet.java:803)
+org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:269)
+org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:264)
+org.acegisecurity.intercept.web.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:107)
+org.acegisecurity.intercept.web.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:72)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:110)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.providers.anonymous.AnonymousProcessingFilter.doFilter(AnonymousProcessingFilter.java:125)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.rememberme.RememberMeProcessingFilter.doFilter(RememberMeProcessingFilter.java:142)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.wrapper.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:81)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.AbstractProcessingFilter.doFilter(AbstractProcessingFilter.java:217)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.logout.LogoutFilter.doFilter(LogoutFilter.java:106)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.context.HttpSessionContextIntegrationFilter.doFilter(HttpSessionContextIntegrationFilter.java:229)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.util.FilterChainProxy.doFilter(FilterChainProxy.java:148)
+org.acegisecurity.util.FilterToBeanProxy.doFilter(FilterToBeanProxy.java:98)
+org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:215)
+org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188)
+org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:210)
+org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:174)
+org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:117)
+org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:108)
+org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:151)
+org.apache.jk.server.JkCoyoteHandler.invoke(JkCoyoteHandler.java:200)
+org.apache.jk.common.HandlerRequest.invoke(HandlerRequest.java:283)
+org.apache.jk.common.ChannelSocket.invoke(ChannelSocket.java:773)
+org.apache.jk.common.ChannelSocket.processConnection(ChannelSocket.java:703)
+org.apache.jk.common.ChannelSocket$SocketConnection.runIt(ChannelSocket.java:895)
+org.apache.tomcat.util.threads.ThreadPool$ControlRunnable.run(ThreadPool.java:685)
+java.lang.Thread.run(Thread.java:595)
+
+--- #3 · msg367702 · Dim 13 Jan 2008, 16:36 · Lline (Modératrice)
+Pourquoi tous ces problèmes sur le jeu?
+
+L'explication de PhilouZ :
+
+[Citation de: PhilouZ le Dim 13 Jan 2008, 16:27]
+
+> Alors je vais vous expliquer un peu ce qui se passe sur le jeu et le pourquoi des ralentissements pour que tous comprennent, je ne vais pas entrer dans les détails techniques avec le noms des programmes ou processus mais m'en tenir au fait.
+
+> L'architecture actuelle du jeu est très complexe, entre les serveurs, le moteur interne à Omegames, les outils qui font tourner l'ensemble, les logiciels complémentaires d'analyses et de gestion de données, etc... Le tout doit marcher ensemble et parfois l'un de ces outils fonctionne mal, alors on le modifie et on change de version allant vers ce que j'appelerais le point inconnu.
+
+> C'est soit on résout le bug et tout remarche nickel, soit ça le résoult partiellement mais le plus gros du soucis n'est pas là, et là on doit rechercher ailleurs.
+
+> Parfois, les modifications apportées font que la nouvelle situation est pire que l'ancienne mais ça, on ne peut pas le savoir avant de le tester. C'est aussi ça d'être à la pointe d'une nouvelle technologie pour des jeux sur Internet.
+
+> Et c'est là que le bât blesse finalement, car vous ne le réalisez pas, mais on utilise le moteur digne d'un concorde pour faire tourner une application qui serait plus proche de l'avion de ligne bas de gamme. Alors oui on peut dire que c'est pas adéquat mais en fait, on fait ça pour la préparation de la suite du jeu qui en sera grandement facilité une fois le tout au point, ainsi que l'avenir de la société et de ses jeux que l'on a encore dans les cartons.
+
+> Voilà pour l'explication complète, je peux pas faire mieux.
+
+> Ah si, pour finir, je peux juste dire que ceux qui développent le jeu sont les progs, à l'heure actuelle ils sont plus ou moins 4 avec chacun leur spécificité et domaine particulier et sont sur la seule tache de rendre le jeu plus fluide que de l'eau.
+
+> Les évènements particuliers ne demandent l'attention que du service communication dans un premier temps puis d'Angelstar et de moi même. Donc pas la peine de demander aux dèvs de se concentrer uniquement sur le problème de lenteur, ils y sont déjà et ne font plus que ça.
+
+> Merci de votre écoute et j'espère que cela aura éclairé vos lanternes.
+
+--- #4 · msg368420 · Lun 14 Jan 2008, 11:44 · Angelstar (Grand stratéguerre de l'archipel)
+Je suis navré, mais le jeu est coupé et mis en maintenance pour le moment...
+Nous espérons le remettre en ligne le plus rapidement possible, mais au vu des soucis de connexion d'une part et de l'apparition de bugs gênants, j'ai pris cette lourde décision.
+
+Nous vous tiendrons au courant dès que nous aurons des informations.
+
+--- #5 · msg370285 · Mar 15 Jan 2008, 19:36 · Lline (Modératrice)
+[Citation de: PhilouZ le Mar 15 Jan 2008, 15:49]
+
+> Bonjour à tous et à toutes,
+
+> bon et bien vous allez pas le croire mais le site est réouvert, en fait les dèveloppeurs grâce à vos encouragements ont mis les bouchés double et ont trouvé ce qui semblait être l'une des causes principales des soucis serveur.
+
+> Du coup, comme vous le devinez, nous rouvrons le jeu pour voir si l'on est sur la bonne voie mais en effet ça semble pas mal du tou, en tout les cas nosu ici en interne on est assez content de nous.
+
+> Donc merci de tout vos messages d'encouragements et nous vous souhaitons un bon jeu sur 650km
+
+> L'équipe de 650km
+
+[Citer]
+
+> Bonjour,
+
+> Comme vous avez pu le constater, le jeu a été redéployé à nouveau et a rouvert ses portes. Avec ce nouveau déploiement a eu lieu une mise à jour Majeure.
+
+> Lire la suite ici [http://forum.650km.com/index.php?topic=24102.0]
+
+--- #6 · msg370290 · Mar 15 Jan 2008, 19:40 · Lline (Modératrice)
+Nouveaux Messages d'erreur rencontrés après la MAJ majeure du 15/01
+
+Inutile de poster ici si votre message d'erreur est déjà recensé ci-dessous
+
+Cette erreur survient lorsqu'on essaye de se connecter, et empêche toute connexion au jeu.
+Recontré également en sorite de coma. Plus de détails là.
+[http://forum.650km.com/index.php?topic=24112.0]
+
+[Citer]
+
+> Erreur
+> L'exception suivante s'est produite :
+> Cause:
+> Trace:
+
+Erreur
+L'exception suivante s'est produite : Could not open JDBC Connection for transaction; nested exception is org.apache.commons.dbcp.SQLNestedException: Cannot get a connection, pool error Timeout waiting for idle object class org.springframework.transaction.CannotCreateTransactionException
+Cause:
+Cannot get a connection, pool error Timeout waiting for idle object
+Trace:
+
+org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:238)
+org.springframework.transaction.support.AbstractPlatformTransactionManager.getTransaction(AbstractPlatformTransactionManager.java:377)
+org.springframework.transaction.interceptor.TransactionAspectSupport.createTransactionIfNecessary(TransactionAspectSupport.java:261)
+org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:101)
+org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:171)
+org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:204)
+$Proxy67.getAction(Unknown Source)
+com.omegames.kilometres.service.impl.ActionManagerImpl.getAction(ActionManagerImpl.java:51)
+com.omegames.kilometres.web.jeu.ActionController.handleRequest(ActionController.java:36)
+org.springframework.web.servlet.mvc.SimpleControllerHandlerAdapter.handle(SimpleControllerHandlerAdapter.java:48)
+org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:875)
+org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:809)
+org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:476)
+org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:431)
+javax.servlet.http.HttpServlet.service(HttpServlet.java:690)
+javax.servlet.http.HttpServlet.service(HttpServlet.java:803)
+org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:269)
+org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:264)
+org.acegisecurity.intercept.web.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:107)
+org.acegisecurity.intercept.web.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:72)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:110)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.providers.anonymous.AnonymousProcessingFilter.doFilter(AnonymousProcessingFilter.java:125)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.rememberme.RememberMeProcessingFilter.doFilter(RememberMeProcessingFilter.java:142)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.wrapper.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:81)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.AbstractProcessingFilter.doFilter(AbstractProcessingFilter.java:217)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.logout.LogoutFilter.doFilter(LogoutFilter.java:106)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.context.HttpSessionContextIntegrationFilter.doFilter(HttpSessionContextIntegrationFilter.java:229)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.util.FilterChainProxy.doFilter(FilterChainProxy.java:148)
+org.acegisecurity.util.FilterToBeanProxy.doFilter(FilterToBeanProxy.java:98)
+org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:215)
+org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188)
+org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:210)
+org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:174)
+org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:117)
+org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:108)
+org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:151)
+org.apache.jk.server.JkCoyoteHandler.invoke(JkCoyoteHandler.java:200)
+org.apache.jk.common.HandlerRequest.invoke(HandlerRequest.java:283)
+org.apache.jk.common.ChannelSocket.invoke(ChannelSocket.java:773)
+org.apache.jk.common.ChannelSocket.processConnection(ChannelSocket.java:703)
+org.apache.jk.common.ChannelSocket$SocketConnection.runIt(ChannelSocket.java:895)
+org.apache.tomcat.util.threads.ThreadPool$ControlRunnable.run(ThreadPool.java:685)
+java.lang.Thread.run(Thread.java:595)
+
+Gateway Time-out
+The proxy server did not receive a timely response from the upstream server.
+
+--- #7 · msg377505 · Mar 22 Jan 2008, 23:12 · Ayana (Phi-Karaho)
+Etat HTTP 500 -
+
+--------------------------------------------------------------------------------
+
+type Rapport d'exception
+
+message
+
+description Le serveur a rencontré une erreur interne () qui l'a empêché de satisfaire la requête.
+
+exception
+
+org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction; nested exception is org.apache.commons.dbcp.SQLNestedException: Cannot get a connection, pool error Timeout waiting for idle object
+org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:238)
+org.springframework.transaction.support.AbstractPlatformTransactionManager.getTransaction(AbstractPlatformTransactionManager.java:377)
+org.springframework.transaction.interceptor.TransactionAspectSupport.createTransactionIfNecessary(TransactionAspectSupport.java:261)
+org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:101)
+org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:171)
+org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:204)
+$Proxy90.getJoueur(Unknown Source)
+com.omegames.kilometres.service.impl.JoueurManagerImpl.getJoueur(JoueurManagerImpl.java:44)
+com.omegames.kilometres.security.AuthenticationDaoImpl.loadUserByUsername(AuthenticationDaoImpl.java:32)
+org.acegisecurity.providers.dao.DaoAuthenticationProvider.retrieveUser(DaoAuthenticationProvider.java:87)
+org.acegisecurity.providers.dao.AbstractUserDetailsAuthenticationProvider.authenticate(AbstractUserDetailsAuthenticationProvider.java:115)
+org.acegisecurity.providers.ProviderManager.doAuthentication(ProviderManager.java:188)
+org.acegisecurity.AbstractAuthenticationManager.authenticate(AbstractAuthenticationManager.java:45)
+org.acegisecurity.ui.webapp.AuthenticationProcessingFilter.attemptAuthentication(AuthenticationProcessingFilter.java:71)
+org.acegisecurity.ui.AbstractProcessingFilter.doFilter(AbstractProcessingFilter.java:199)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.logout.LogoutFilter.doFilter(LogoutFilter.java:106)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.context.HttpSessionContextIntegrationFilter.doFilter(HttpSessionContextIntegrationFilter.java:229)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.util.FilterChainProxy.doFilter(FilterChainProxy.java:148)
+org.acegisecurity.util.FilterToBeanProxy.doFilter(FilterToBeanProxy.java:98)
+
+note La trace complète de la cause mère de cette erreur est disponible dans les fichiers journaux de Apache Tomcat/5.5.23.
+
+--------------------------------------------------------------------------------
+
+Apache Tomcat/5.5.23
+
+--- #8 · msg377600 · Mer 23 Jan 2008, 00:17 · Orq64 (Inahoori)
+Un autre type d'erreur (je ne l'avais encore jamais vu) :
+
+Un message a été automatiquement envoyé à Omegames contenant toutes les informations nécessaires à la résolution du problème.
+
+Veuillez nous excuser pour la gêne occasionnée.
+
+Retour au jeu
+
+--- #9 · msg377703 · Mer 23 Jan 2008, 07:31 · acl (Inahoderi)
+J'ai eu le même message. Ceci dit je faisais une action qui a du se télescoper juste avec la MAJ de 21heures... Je pense que j'ai eu la MAJ et que mon action a été poubellisée, et c'est probablement pour ça que j'ai eu ce message....
+
+--- #10 · msg379469 · Jeu 24 Jan 2008, 19:34 · jef91 (Shaolanom)
+D'après le message dans l'en-tête du forum, je suppose qu'une solution définitive a été mise en place ('me trompe? )
+C'est génial, et je tiens à remercier et féliciter les dèvs de leur travail!
+
+--- #11 · msg379679 · Jeu 24 Jan 2008, 21:11 · Equisandine (Phi-Karaho)
+Non, aucune solution n'a été mise en place pour résoudre ce problème, du moins chez moi. Campement, fabrication d'objets, ressources et objectifs... c'est le néant, un message d'erreur en ayant remplacé un autre. Dans la mesure où un de mes objectifs consiste à construire un abri en tôle renforcé, je doute d'y arriver un jour puisqu'à chaque clic sur mon campement, j'ai :
+
+"Un message a été automatiquement envoyé à Omegames contenant toutes les informations nécessaires à la résolution du problème.
+
+Veuillez nous excuser pour la gêne occasionnée.
+
+class java.lang.NullPointerException
+Cause:
+Trace:
+Retour au jeu "
+
+--- #12 · msg394267 · Dim 10 Fév 2008, 13:51 · lapine_maligne (Shaolanana)
+Oh! un nouveau :
+
+Bad Request
+Your browser sent a request that this server could not understand

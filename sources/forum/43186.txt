@@ -1,0 +1,18 @@
+# Probleme mot de passe
+
+forum: Tchat & Quizz
+source: http://forum.650km.com/index.php?topic=43186.0
+messages: 2 (captures lues : 1)
+
+--- #0 · msg564062 · Mar 23 Sep 2008, 06:40 · Boreal (Mu-Karaho)
+Voila, lors de ma derniere connection au chat, je me suis creer un mot de passe (/ns register ********* [mon adresse mail]) Puis j'ai quitter la chat un bon moment apres. La, j'essaye de me reconnecter, et je vois qu'il ne me demande pas mon mot de passe......
+Quelqu'un pourait m'expliquer ou j'ai fait un connerie betise?
+
+Merci a vous,
+Boreal
+
+--- #1 · msg564068 · Mar 23 Sep 2008, 07:28 · caCtus (Miss Shaolan)
+Il me semble qu'il ne te le demandera pas automatiquement.
+
+Y'a peut-être une option à ajouter si tu veux vraiment sécuriser ton pseudo, pour que l'utilisateur ait 20 secondes pour taper la commande avec mot de passe (/ns identify mdp).
+J'irai regarder ça quand je me connecte, si tu veux.

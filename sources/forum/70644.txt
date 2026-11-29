@@ -1,0 +1,19 @@
+# No puedo moverme por el mapa
+
+forum: Bugs
+source: http://forum.650km.com/index.php?topic=70644.0
+messages: 3 (captures lues : 12)
+
+--- #0 · msg929324 · Mer 23 Mar 2011, 10:16 · Rasdruk
+Buenas desde hace un par de días no puedo moverme por el mapa, le doy a las fechitas de movimiento del dibujo del mapa y no ocurre nada, algunos días despues del cambio de día me funciona un rato pero me deja de funcionar despues. Puedo entrar en todas las opciones, en mi campamentos, en regalos etc, menos moverme por el mapa o recoger fruta u otras cosas del recuadro donde este.
+
+Le di a la opción de reparar cuenta y nada, sigue igual. También debo decir que he probado desde otro ordenador y me ocurre lo mismo.
+
+--- #1 · msg929833 · Ven 25 Mar 2011, 11:36 · Rasdruk
+Bueno no se se ha hecho algo o se ha arreglado solo, pero desde ayer me esta funcionando todo correctamente, gracias.
+
+--- #2 · msg930087 · Sam 26 Mar 2011, 14:53 · Elliotte (Modo)
+pues mejor, porque no sé cual era el problema y mis colegas tampoco.
+si vuelve podrás intentar de vaciar los ficheros temporales... pero no sé si cambiará mucho.
+
+buen juego

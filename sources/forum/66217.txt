@@ -1,0 +1,1329 @@
+# [649km] - Le jeu - partie 17
+
+forum: 649km
+source: http://forum.650km.com/index.php?topic=66217.0
+messages: 145 (captures lues : 4)
+
+--- #0 · msg856312 · Lun 21 Juin 2010, 13:37 · Mrpolins (Mister Archipel)
+Partie 17
+
+Calendrier des journées
+[Citer]
+- jour 1: lundi 21/06 - dé=3
+- jour 2: mardi 22/06 à 12h - dé=1
+- jour 3: mercredi 23/06 - dé=5
+- jour 4: jeudi 24/06 à 13h15 - dé=2
+- jour 5: vendredi 25/06 - dé=2
+- jour 6: samedi 26/06 à 9h16 - dé=5
+- jour 7: dimanche 27/06 - dé=6
+- jour 8: lundi 28/06 à 14h30 - dé=3
+- jour 9: mardi 29/06 - dé=4
+- jour 10: mercredi 30/06 à 11h11 - dé=4
+- jour 11: jeudi 1/07 - dé=6
+- jour 12: vendredi 2/07 à 9h02 - dé=1
+- jour 13: samedi 3/07 - dé=3
+- jour 14: dimanche 4/07 à 7h- dé=5
+- jour 15: lundi 5/07 - dé=2
+- jour 16: mardi 6/07 à 12h- dé=4
+...
+
+Tableau des statuts
+[image http://img257.imageshack.us/img257/5905/sanstitreku7.jpg]
+
+Liste des joueurs
+[Citer]
+1- shanti - joueur 1
+2- john doe - joueur 2
+3- dine72 - joueur 3
+4- lyon973 - joueur 4
+5- TarekDLuffy - joueur 5
+6- etoiledeneig - joueur 6
+7- julien13 - joueur 7
+8- Ouhlala - joueur 8
+9- kris14 - joueur 9
+10- rikswaiz - joueur 10 éliminé au jour 14
+
+Liste des Tâches
+[Citer]
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+-"0.0.0.3" S'extasier devant un oiseau blessé (CT0) > Apporte 0 PC
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"2.0.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+-"2.1.0" S’occuper du feu (CT2) > Apporte 1 PC
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+-"3.0.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+-"3.1.0.1" Préparer la pitance (CT3) > Apporte 1 PC
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"4.0.1" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+-"4.1.0" Veiller la nuit (CT4) > Apporte 1 PC
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+[Citer]
+Légende
+En rouge: Vous sortez du campement pour chercher de quoi manger.
+En orange: Vous sortez du campement pour trouver un moyen de fuir cette île.
+En rose (hotpink): Vous sortez du campement pour améliorer votre quotidien.
+CT: Compétence de Travail.
+PC: Point de Compétence.
+PA: Point d'Action.
+Liste des Tâches Prestigieuses
+[Citer]
+-"8.2.1.1" Construire un radeau pour les survivants (8 actions oranges) > Apporte 2 PC + 1 PA
+-"8.2.1.2" Combattre la bête des ruines (8 actions rouges) > Apporte 2 PC + 1 PA
+-"8.2.1.3" Fabriquer un jacuzzi près de la source (8 actions roses) > Apporte 2 PC + 1 PA
+
+--- #1 · msg856313 · Lun 21 Juin 2010, 13:39 · Mrpolins (Mister Archipel)
+Le voyage avait l'air amusant. Prendre l'avion puis après le bateau pour une croisière en Polynésie, n'est-ce pas le rêve? En tout cas, chaque passager de la compagnie Omegames-Online était très enthousiasme à l'idée d'un voyage si beau, si poétique.
+
+Cette fois, le voyage ne se fait pas en montgolfière pour l'Archipel maudit de 649km, mais la fin de ce voyage est presque aussi douloureuse que la précédente.
+
+La carlingue de l'appareil est mise à mal par les vents tenaces de l'Archipel qui font écraser l'avion.
+
+Après le crash, les dix survivants de l'appareil se retrouvent sur une île apparemment déserte. Ils sont perdus, déboussolés, à l'écart de toute civilisation; ils ne le savent pas, mais le continent le plus proche est exactement 649 kilomètres de tout continent civilisé.
+
+Il va falloir commencer à travailler pour vivre, même si l'île est très hostile aux survivants. La dangerosité de l'endroit empêchera-t-elle les rescapés de vivre?
+
+De plus, dès le premier jour, alors que la tempête est toujours aussi grande, les survivants voient à différents endroits que de grandes statues et pierres sculptées ont été érigées sur l'île. Une civilisation avait dû exister sur l'île, mais maintenant, elle doit être disparue.
+
+Ah, monde cruel! Pourquoi ont-ils été aussi pourris par la nature, ces dix rescapés? Ils se font la compétition, tous laids qu'ils sont, au lieu de s'entre-aider. Les séries américaines influencent vraiment trop leur comportement!
+
+--- #2 · msg856315 · Lun 21 Juin 2010, 13:40 · Mrpolins (Mister Archipel)
+Jour 1
+Dé=3
+
+--- #3 · msg856330 · Lun 21 Juin 2010, 14:28 · rikswaiz (Admin)
+Jour 1
+*Oh non, me voilà coincé sur un île déserte avec des bouseux ! J'ai envie de crier zut, flute, crotte...
+
+Rikswaiz s'approche du groupe de rescapés et s'adresse à eux, bien qu'il n'en avait pas la moindre envie.
+
+- Bon, les gens, soyons clair. Vous et moi n'appartenons pas au même monde. Je n'ai aucune envie de frayer avec des ploucs de première classe de votre espèce. Donc, moi, j'm'en vais pêcher, histoire de trouver de quoi sustenter mon estomac. Si j'en ai trop, je vous ferai la bonté de vous filer mes restes.
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #4 · msg856347 · Lun 21 Juin 2010, 15:22 · john doe (Invité)
+Jour 1
+- Toc-toc badaboum, et hop sur les 2 pieds !
+
+Fier de son atterrissage, JD esquisse un large sourire qui se fige aussitôt, une espèce de snobinard s'approche de la dizaine de rescapés et les toise du regard et les invective.
+
+*Mais pour qui il se prend celui-là ? Attend tu vas voir toi ... Ça va être ta fête Duchnok .
+
+Ruminant ses pensées et réfrénant sa colère, JD préfère s'éloigner un instant. Il avise un tas de bois mort :
+
+* Si l'autre glandu ramène à manger, ça sera toujours bien de le faire chauffer.
+
+-"2.1.0" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #5 · msg856406 · Lun 21 Juin 2010, 17:41 · dine72 (Phi-Karaho)
+Jour 1
+N'étant pas du tout du genre individualiste, dine n'apprécie pas du tout l'attitude du bonhomme qui a invectivé tout le monde...
+N'écoutant que son bon coeur et préférant tenter de rassembler tout le monde, elle décide de
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #6 · msg856411 · Lun 21 Juin 2010, 18:16 · Shanti (Phi-Karaho)
+Jour 1
+Oh nooon pas encore ! Décidément, shanti n’a pas de chance avec les avions, faudra sérieusement songer à arrêter d’y embarquer. Après tout, il y a d’autres moyens de transports qui sont très bien, s’il le faut la prochaine fois elle irait à la nage, ca sera toujours mieux.
+
+Donc crashée une fois de plus, elle jette un œil rapide aux alentours. Brr, de la jungle partout, shanti ne veut même pas imaginer le genre de bestioles qui peut habiter là. Et puis ces cailloux bizarres un peu partout, s’il y a des indigènes ici, ils doivent avoir des goûts… spéciaux.
+
+Et en plus, les autres survivants, eh ben ca n’a pas l’air d’être des bons, ca râle déjà de partout. Va falloir commencer tout de suite à leur apprendre des manières, non mais, ils se croient tout permis sous prétexte qu’on est sur une île apparemment déserte.
+
+-"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+
+--- #7 · msg856444 · Lun 21 Juin 2010, 19:42 · Kris14 (Shaolanom)
+Jour 1
+* Mais pourquoi j'ai mal partout moi??
+Et il est où mon siège ? Pourquoi ce courant d'air ? *
+
+Kris ouvre les yeux et se retrouve sur le sable dans une position grotesque. Son sang ne fait qu'un tour, il commence à paniquer se demandant se qui lui est arrivé et où il est.
+Peu à peu il retrouve ses esprit et comprend....
+
+Jetant un regard alentour il remarque qu'ils ne sont plus que dix sur une sorte d'ilôt.
+Il entend vaguement une des personnes faire preuve d'un individualisme consternant. * Pourvu que je ne sois pas obligé de lui parler *
+* Tiens mais qu'est ce que raconte cette fille? Ah oui on dirait qu'elle donne des leçons de bonnes manières... je ne crois pas que ce soit le moment. Moi je veux ma maman et mon papa et mon doudou *
+Kris se rend compte que ce genre de caprice n'est plus de son âge mais éclate quand même en un sanglot bruyant...
+Il ne lui reste plus qu'a :
+
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #8 · msg856472 · Lun 21 Juin 2010, 20:48 · Etoiledeneig (Phi-Karaho)
+Jour 1
+
+Oh non, c'est pas vrai, dites-moi que je rêve...
+
+Etoile fait un tour sur elle-même mais à part un panorama à photographier , il n'y a rien !!!
+Pas un magasin, pas un coiffeur, pas un téléphone, ... Une pire situation peut-elle exister ?!
+Soudain, elle voit qu'elle n'est pas toute seule et que certaines personnes de ce groupe se prennent pour des supérieurs en puissance.
+
+Pff, seulement du poisson mais il en faut plus pour faire un repas équilibré .
+Youhou , bonjour. Je m'appelle Etoile de Neig mais je vous en prie appeller moi Etoile. Je vais nous chercher quelques petites baies pour faire un bon repas et s'il en reste nous pourrons faire des petits cocktails pour votre fête. Bonne idée n'est ce pas ?"
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #9 · msg856541 · Lun 21 Juin 2010, 22:29 · Ouhlala (Shaolanana)
+Jour 1
+Mais qu'est-ce je fais dans cette galère ! ...Non contente de m'écraser en avion, j'ai l'impression d'être dans un asile de fou. Une qui prépare une fête, une autre qui donne des cours de savoir vivre ! On aura tout vu vraiment.
+
+Se rapprochant d'un bernard l'ermite : Tu es tranquille toi au moins n'est-ce pas ? ...tu veux bien devenir mon ami ?
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+Il n'a pas l'air de vouloir me répondre lui...bon je réessaierai plus tard...
+Mais il faut que je m'échappe d'ici à tout prix !!! Je vais faire un grand feu, oui voilà !
+
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+--- #10 · msg856579 · Mar 22 Juin 2010, 01:22 · lyon973 (Shaolanom)
+Jour 1 N'étant pas rassuré par la solidité du campement, je décidai :
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+Je pensai également que faire du feu ne suffisait pas et qu'il fallait manger, donc je fis :
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #11 · msg856633 · Mar 22 Juin 2010, 12:06 · dine72 (Phi-Karaho)
+Jour 2
+Après la fête, qui, il me semble, avait quand même plu et aidé à faire connaissance, il devenait urgent de :
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #12 · msg856641 · Mar 22 Juin 2010, 13:00 · Shanti (Phi-Karaho)
+Jour 2
+Une soirée jet-set sur une île perdue, en plus juste après le crash, fallait quand-même le faire. Contre toute attente, finalement elle était plutôt réussie, au moins ca a permis de se changer les idées.
+
+Ce matin, shanti voit une survivante déjà affairée à tout nettoyer, ah que c'est beau de regarder les autres travailler. Mais rien qu'à regarder, ca fatigue... *baaaaiiille*
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #13 · msg856653 · Mar 22 Juin 2010, 14:22 · lyon973 (Shaolanom)
+Jour 2[/b]
+
+Une soirée jet-set.. Aucun respect pour nous, surtout après le crash...
+
+Je vis Dine72 nettoyer et décidai de l'aider... *soupir*
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #14 · msg856662 · Mar 22 Juin 2010, 14:30 · rikswaiz (Admin)
+Jour 2
+Rikswaiz rentre au camp le ventre plein, mais les mains vides.
+
+- Ah, euh, ben nan, la pêche a pas été terrible... Vous faites quoi là ? Non, ne me dites rien, je m'en tape en fait !
+
+Rikswaiz, s'approche de shanti et lui lance:
+
+- Tu fais quoi sinon dans la vie ? Non, ne me dis rien, je m'en tape aussi. Moi, je suis rentier. C'est à dire que je gagne de la thune en n'en foutant pas une ! Un genre de fonctionnaire tu vois ? Donc, je passe mes journées à ne rien foutre. Je... blabla... blabla..
+
+"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #15 · msg856717 · Mar 22 Juin 2010, 17:52 · julien13 (Shaolanom)
+jour 2
+
+apres cette fete j'avais la dale et pour faire bonne impression comme personne on se connaisait pas je decidais de:
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #16 · msg856741 · Mar 22 Juin 2010, 19:05 · john doe (Invité)
+Jour 2
+La fête organisée par Dine fut bien sympa mais fatigante. En voyant son reflet dans une mare, JD se dit qu'il fallait faire quelque chose pour retrouver un visage plus humain.
+Avisant non loin de là un singe entrain de s'abreuver, il récupéra un peu de bave qui faisait une flaque luisante au soleil. Un peu dégouté quand même il se l'appliqua sur le visage en réprimant une nausée .
+
+* Aaaarg ça daube en plus
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+--- #17 · msg856772 · Mar 22 Juin 2010, 20:43 · Kris14 (Shaolanom)
+Jour 2
+Kris avait fini par prendre part à la fête et s'était relativement bien amusé. Bien qu'il ne pouvait de temps en temps de jeter des suppliques au ciel...
+Après une courte nuit de sommeil, voyant les autres plus ou moins affairés, il partit se balader un peu et découvrit quelque chose de très triste et très attendrissant. Un pauvre oiseau qui avait du se battre et maintenant semblait avoir une patte cassée...mais qui continuait à avancer d'un pas claudiquant.
+Il resta un moment à :
+
+-"0.0.0.3" S'extasier devant un oiseau blessé (CT0) > Apporte 0 PC
+
+--- #18 · msg856784 · Mar 22 Juin 2010, 21:06 · Etoiledeneig (Phi-Karaho)
+Jour 2
+
+Etoile était triste malgré la petite fête de cette nuit, allait-elle rester longtemps sur cette île ?
+
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+Mais bon c'est pas pour cette raison qu'on va se laisser faire bouffer par un ours !
+
+-"4.1.0" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #19 · msg856817 · Mar 22 Juin 2010, 22:13 · Ouhlala (Shaolanana)
+Jour 2
+Voir tous les autres survivants s'activer ainsi ne me donne qu'une seule envie....
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+C'est pas la peine non plus d'être 10 à papillonner, et puis ne rien faire est revigorant !
+
+--- #20 · msg856866 · Mer 23 Juin 2010, 00:29 · Mrpolins (Mister Archipel)
+Jour 3
+Dé=5
+
+--- #21 · msg856875 · Mer 23 Juin 2010, 01:57 · dine72 (Phi-Karaho)
+Jour 3
+Bien que ma journée d'hier ait été bien remplie, je me sentais pleine d'entrain pour essayer de survivre à ce crash et profitant de ma bonne forme, je décidais d'aller :
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #22 · msg856903 · Mer 23 Juin 2010, 09:19 · rikswaiz (Admin)
+Jour 3
+Rik n'en pouvait plus de voir ces losers s'agiter à améliorer leur campement.
+
+- Bon sang, quand je pense que c'est parce que mon jet privé était en panne que je me retrouve là parmi vous, ça m'fait enrager ! Ça ne fait que 3 jours qu'on est là et je peux déjà plus vous voir en peinture ! Vous êtes risibles. Je vais m'éloigner un peu avant de vraiment m'énerver.
+
+"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #23 · msg856929 · Mer 23 Juin 2010, 10:33 · john doe (Invité)
+Jour 3
+- C'est ça casse-toi pôv" c** ! Et va te faire bouffer par les araignées matoutou, ça nous fera des vacances !
+JD laissa exploser sa colère. Décidément, ce Riks était un vrai malappris.
+*Qu'il ailles donc se faire voir ailleurs ... Et au cas où il se ferait bouffer, je vais quand même prévoir une tombe.
+
+JD récupéra un morceau de métal, un bout de bois et de la corde et fabriqua une pelle rudimentaire mais assez efficace :
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+*Tiens, cette pelle ferait aussi une arme redoutable. Et si j'allais exploser la tronche à l'autre guignol ?
+Naaaan ça va pas mon pôv JD, va plutôt tuer une bestiole.
+Sur cette pensée troublante, JD pénétra dans la jungle luxuriante à la rechercher d'une proie :
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #24 · msg856954 · Mer 23 Juin 2010, 11:51 · TarekDLuffy
+Jour 3
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+Jour 2
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #25 · msg856960 · Mer 23 Juin 2010, 12:02 · Shanti (Phi-Karaho)
+Jour 3
+Hmpf, sérieusement, on est sur une île déserte, et même ici y a pas moyen de faire une sieste tranquille sans qu’il y en ait un qui vienne nous emm**der avec ses histoires qui n’intéressent personne
+
+Shanti en avait marre, et si elle voulait être tranquille, il fallait prendre les choses en main. Elle avait vu JD creuser une tombe, c’est parfait, ce sera déjà la moitié du boulot de fait. Reste plus qu’à se fabriquer une arme quelconque, ou même un gros caillou fera l’affaire.
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #26 · msg856963 · Mer 23 Juin 2010, 12:29 · julien13 (Shaolanom)
+jour 2
+
+apres avoir ramasser de la viande hier je decidais de:
+-"2.1.0" S’occuper du feu (CT2) > Apporte 1 PC
+pour manger la viande chaude et en meme temps se rechauffer car il faisait tres froid sur cette ile.
+
+--- #27 · msg856964 · Mer 23 Jun 2010, 12:31 · TarekDLuffy
+Jour 2
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #27 · msg857002 · Mer 23 Juin 2010, 14:57 · lyon973 (Shaolanom)
+Jour 3
+Lyon973 se lassait d'être ici avec des survivants pas très sympatiques...
+Il se lança donc dans une prière :
+"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #28 · msg857106 · Mer 23 Juin 2010, 20:24 · Kris14 (Shaolanom)
+Jour 3
+Kris s'était rendu compte qu'il souffrait d'insomnies en ce moment.... Il avait donc décidé de dormir dans la journée quand il fut réveillé par des cris. Il crut comprendre que le survivant hautain avait encore fait des siennes.
+Certains le regardaient d'un air étrange....
+Il décidé de fonctionner à l'envers et de s'occuper la nuit. Il en profiterait pour :
+
+-"4.1.0" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #29 · msg857140 · Mer 23 Juin 2010, 21:41 · Ouhlala (Shaolanana)
+Jour3
+Au réveil, soudain un choc, le campement est SALE !!
+
+Ni une ni deux, en fouillant dans mon sac je trouve une arme anti-saleté imparable : une brosse à dent !
+Pas une seconde à perdre, je décide de
+
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+--- #30 · msg857147 · Mer 23 Juin 2010, 21:55 · Etoiledeneig (Phi-Karaho)
+Jour 3
+
+Nous sommes un groupe et pourtant Etoile se sentait si seule , tellement seule...
+Ce qu'il faut pour aller mieux, c'est parler , parler à n'importe qui .
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #31 · msg857300 · Jeu 24 Juin 2010, 13:46 · Ouhlala (Shaolanana)
+Jour 4
+En voyant le manège de certaine, je ne sais pas pourquoi mais je crois que nous serons moins nombreux ce soir... et il faudrait pas que ça salisse notre campement après !
+Au cas où, je vais
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #32 · msg857305 · Jeu 24 Juin 2010, 13:56 · dine72 (Phi-Karaho)
+Jour 4
+Je n'avais pas été assez efficace hier, voulant augmenter le stock de nourriture, je repartis :
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #33 · msg857310 · Jeu 24 Juin 2010, 15:10 · rikswaiz (Admin)
+Jour 4
+- Bon sang, qu'est-ce que je ne donnerais pas pour mater Wimbledon dans mon jacuzzi ! Quand je pense que j'avais fait installer un écran géant dans ma salle de bain géante, je me sens déprimé. Tout ce que j'espère, c'est que ma femme ne casse pas tout en allumant le dispositif. Elle a été vice Miss-monde, mais elle a pas inventé le fil à couper l'eau chaude... Rhaa, je radote ! Bon sang, je veux partir d'ici ! J'ai rien à faire avec cette bande de miséreux ! Y'a vraiment personne pour venir me sauver dans le coin ? Pas un seul Yacht qui passerait par là ? j'vous préviens, si un bateau arrive et qu'il n'y a qu'une place, j'l'ai demandé le premier !
+
+"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #34 · msg857313 · Jeu 24 Juin 2010, 15:16 · john doe (Invité)
+Jour 4
+La chasse avait été fructueuse, et l'ours grillé un vrai régal. Mais pour faire cuire tout ça il avait fallu beaucoup de bois, JD avait ramassé pas mal de bois mort et s'était mis à
+
+-"2.1.0" S’occuper du feu (CT2) > Apporte 1 PC
+*Y m'énerve l'aut' VIP à la manque ... Promis la place sera pour toi, plus vite tu partiras, mieux on se portera...
+
+--- #35 · msg857328 · Jeu 24 Juin 2010, 16:17 · Shanti (Phi-Karaho)
+Jour 4
+Quatre jours déjà sur cette fichue île, et toujours aucun bateau à l'horizon qui viendrait les secourir. Shanti commençait à ressentir le manque de protéines, de viande, de chocolat aussi, mais pour ce dernier point ca risquait d'être difficile d'en trouver ici, faudrait mettre la main sur le lapin de pâques. La veille elle avait posé quelques pièges rudimentaires dans la jungle, avec un peu de chance, ce soir elle fera un barbecue.
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #36 · msg857357 · Jeu 24 Juin 2010, 18:07 · julien13 (Shaolanom)
+jour 4
+
+Comme la derniere nuit j'avais mieux dormi que les autres soir je decidais de
+-"4.1.0" Veiller la nuit (CT4) > Apporte 1 PC
+Mais comme julien en avait comme meme marre de rester sur cette ile je voulais
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #37 · msg857392 · Jeu 24 Juin 2010, 18:41 · TarekDLuffy
+Jour 4
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+--- #38 · msg857398 · Jeu 24 Juin 2010, 18:49 · Kris14 (Shaolanom)
+Jour 4
+*Rester debout la nuit c'est bien beau, mais après on est crevé le lendemain, et l'autre là qui arrête pas de se plaindre... Mais faites le taire, quelqu'un veut bien s'occuper de lui svp??.....
+Bon aller, il me faut une tâche reposante*
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #39 · msg857546 · Ven 25 Juin 2010, 01:09 · lyon973 (Shaolanom)
+Jour 4
+Ah, je suis faaaaaaatiguéééé *baille*
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #40 · msg857594 · Ven 25 Juin 2010, 12:09 · Mrpolins (Mister Archipel)
+Jour 5
+Dé=2
+
+--- #41 · msg857597 · Ven 25 Juin 2010, 12:17 · rikswaiz (Admin)
+Jour 5
+Rikswaiz sentait à nouveau son estomac gargouiller. il avait envie d'huitres, de caviar et de homard.
+
+- Personne a envie de me faire à manger, là ? J'vous payerai dès que je pourrai à nouveau utiliser ma visa... j'demande pas grand chose, un homard thermidor, quelques huîtres fraîches... Non ? Pffff ! La semaine dernière encore, je mangeais chez Maxim's et là, j'suis obligé de manger des... des fruits ! Sales en plus ! Quelle décadence. Dès que je rentre, j'réserve le Comme chez soi pour moi tout seul !
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #42 · msg857671 · Ven 25 Juin 2010, 16:48 · john doe (Invité)
+Jour 5
+*Tiens je ne comprend pas .. j'ai coup de mou tout d'un coup, pourtant j'étais en forme ce matin
+
+Alors qu'il était frais comme un gardon ce matin, JD se senti complètement à plat. Incapable de se lever, il décida à rester près du feu et de s'en occuper.
+
+-"2.1.0" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #43 · msg857711 · Ven 25 Juin 2010, 17:22 · julien13 (Shaolanom)
+jour 5
+
+comme la priere d'hier n'avais pas tres bien marcher je decidais d'employer les grands moyen alors je:
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+pour rempir le stock de nourriture je suis partit
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #44 · msg857724 · Ven 25 Juin 2010, 18:06 · Shanti (Phi-Karaho)
+Jour 5
+- C'est fichu, 5 jours sans secours, ils ne viendront plus, c'est mort, on va tous mourir à petit feu sur ce maudit caillou, si on se fait pas bouffer par un ours avant. Je ne lutte plus, j'abandonne, on est maudits, c'est la mort sûr...
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #45 · msg857743 · Ven 25 Juin 2010, 18:50 · dine72 (Phi-Karaho)
+Jour 5
+
+Complètement déboussolée, je ne savais plus ou j'en étais et me mis sans m'en rendre compte à :
+
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+--- #46 · msg857746 · Ven 25 Juin 2010, 18:51 · Kris14 (Shaolanom)
+Jour 5
+La pêche avait été peu fructueuse, juste de quoi combler un petit quart du vide de son estomac...
+Et en plus maladroit qu'il était il avait disperser des écailles partout en essayant de préparer son poisson.
+Il avait gagné le droit de
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #47 · msg857779 · Ven 25 Juin 2010, 20:16 · Ouhlala (Shaolanana)
+Jour 5
+Incroyable mais quel teint étincelant, ce grain de peau, cette mine !
+J'avais bien remarqué John Doe se fabriquer une sorte de masque écœurant ... mais jamais je n'aurais pensé que cela aurait un tel effet !
+Heureusement que j'avais épié ses gestes ...sans perdre une minute, je fabrique à mon tour cette mixture nauséabonde pour me m'appliquer
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+A moi la jeunesse !
+
+--- #48 · msg857791 · Ven 25 Juin 2010, 20:36 · Etoiledeneig (Phi-Karaho)
+Jour 5
+
+Aujourd'hui c'est décidé ! Enfin cette nuit... Je vais admirer le coucher et le lever du soleil
+
+-"4.1.0" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #49 · msg858104 · Sam 26 Juin 2010, 09:25 · dine72 (Phi-Karaho)
+Jour 6
+Après ce moment de flottement que je ne pouvais m'expliquer, peut etre le contre-coup du crash, j'avais enfin repris mes esprits, me demandant d'ailleurs ou j'avais bien pu trouver cette fameuse brosse à dents. De nouveau en pleine possession de mes moyens, je repartis:
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #50 · msg858108 · Sam 26 Juin 2010, 09:34 · julien13 (Shaolanom)
+jour 6
+
+julien avait tres fin et parta fouiller l'ile mais sur le chemin il trouva du bois,de la corde et un bout de fer pour l'hamecon donc je decida de construire une canne et de
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #51 · msg858119 · Sam 26 Juin 2010, 10:53 · john doe (Invité)
+Jour 6
+JD se sentait bien mieux aujourd'hui, la nuit avait été profitable. Après avoir avalé quelques baies, de la noix de coco pour son petit déjeuner, JD se mit à nettoyer et ranger le campement qui en avait bien besoin :
+*La survie sommaire n'empêchait pas un minimum d'organisation et de propreté.
+
+A cette pensée, JD se redressa d'un coup et tel un zombie se dirigea vers la carcasse de l'avion. Il se mit à fouiller frénétiquement les valises et les sacs de voyage épars. Au bout d'un long moment, en sueur, il leva les bras au ciel, un sourire béat lui fendait le visage.
+A sa main droite, il tenait sa trouvaille : un sèche-cheveux.
+
+*Maintenant, il faut que je trouve une prise de courant ... Peut-être que l'une des statues de pierres repérées un peu plus tôt en était équipée ?
+
+L'absurdité de sa réflexion ne l'effleura même pas.
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+-"3.0.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+
+--- #52 · msg858124 · Sam 26 Juin 2010, 12:02 · rikswaiz (Admin)
+Jour 6
+- Bon dieu, aujourd'hui, c'était le tournoi de golf que j'allais forcément gagner ! Zut ! Que quelqu'un vienne me tirer de là !
+
+Rikswaiz s'écarta des autres péquenauds pour allumer un feu de détresse. Devant lui, un gros crabe rouge s'attaquait à d'autres, plus petits.
+
+- Tiens, le crabe, t'as raison, faut les bouffer les p'tits, c'est la loi de la jungle ! Moi j'me priverais pas de bouffer les autres là s'il le fallait ! Allez, je mise 500 dollars sur toi, me fait pas perdre ma thune, hein !
+
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #53 · msg858128 · Sam 26 Juin 2010, 12:50 · Etoiledeneig (Phi-Karaho)
+Jour 6
+
+Je me demande si c'était une si bonne idée ...
+Etoile avait une tête ... des mauvais jours qui ont eu un courte nuit. Il était temps qu'elle se fasse un soin beauté pour retrouver une tête acceptable. Le soin à la mode avait eu l'air de fonctionner sur les autres et il devrait bien marcher pour moi aussi.
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+--- #54 · msg858170 · Sam 26 Juin 2010, 15:03 · lyon973 (Shaolanom)
+Jour 5
+Je vis une plage et décida :
+-"4.0.1" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+
+Jour 6
+Lyon973 se promenait quand il remarqua un OS ; il décida d'en chercher et de les examiner :
+-"2.0.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #55 · msg858187 · Sam 26 Juin 2010, 15:43 · Kris14 (Shaolanom)
+Jour 6
+Kris avait terminé son rangement du campement...
+La nuit s'était déroulé tranquillement.
+Mais voilà, un autre jour s'était levé et personne n'était venu les chercher.
+Il commençait à avoir les nerfs à vif.
+
+* Et maintenant, que vais-je faire??.....*
+* Ah tiens l'autre là recommence à se plaindre, pour changer....
+Eh mais il fait quoi lui à bazarder toutes les valises rescapées.. Ah non c'est pas possible je venais de ranger moi...
+
+Bon alors par lequel je commence ?? Il faut que je me décide et vite, sinon je vais craquer*
+
+Kris ramassa une pierre qui ferait certainement l'affaire et décida de :
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #56 · msg858195 · Sam 26 Juin 2010, 16:08 · Shanti (Phi-Karaho)
+Jour 6
+Son petit coup de déprime de la veille était passé, shanti avait repris le dessus et décidait d’en tirer le meilleur de cette vie sur l’île. Elle commençait par ramasser des noix de coco, qu’elle vidait pour en faire des lampions et partait à la chasse aux lapins pour pouvoir faire un barbecue. Rien de mieux pour se changer les idées que d'
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #57 · msg858249 · Sam 26 Juin 2010, 21:11 · Ouhlala (Shaolanana)
+Jour 6
+Magnifique ! Je viens de voir mon reflet dans une flaque... ce masque est miraculeux !
+Ça tombe bien, je vois qu'une nouvelle fête se prépare ce soir, je vais faire des ravages !
+
+Faut que je mange quelque chose si je veux être en forme ce soir .... je vais aller
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #58 · msg858325 · Dim 27 Juin 2010, 01:03 · Mrpolins (Mister Archipel)
+Jour 7
+Dé=6
+
+--- #59 · msg858333 · Dim 27 Juin 2010, 02:04 · dine72 (Phi-Karaho)
+Jour 7
+La fête qu'avait organisée l'une des crashées s'était plutôt bien passée. Mais je dois dire que j'avais du ennuyer pas mal les autres participants...
+J'avais un peu abusé du lait de coco et ma langue s'était un peu déliée. Je crois bien que j'avais passé la nuit à :
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #60 · msg858349 · Dim 27 Juin 2010, 08:21 · john doe (Invité)
+Jour 7
+Après un long moment d'absence, JD reprit ses esprits :
+
+*Mais qu'est-ce que je fous avec un sèche-cheveux à la main, moi ?
+Houlala, je crois que je délire ... Surement une insolation, je vais aller me reposer.
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #61 · msg858394 · Dim 27 Juin 2010, 11:49 · julien13 (Shaolanom)
+jour 7
+
+apres avoir était chercher a manger julien avait trouvé au loin un petit animal donc il alla voir et puis il decidais de rester toute la journée a
+-"0.0.0.3" S'extasier devant un oiseau blessé (CT0) > Apporte 0 PC
+
+--- #62 · msg858407 · Dim 27 Juin 2010, 13:04 · rikswaiz (Admin)
+Jour 7
+Rikswaiz commençait doucement à perdre prise... La folie le guettait... Il se remémora alors sa rencontre avec un dénommé lesurv' dans une soirée VIP chez Régine. L'homme l'avait fasciné avec ses histoires de chasse à l'ours à mains nues. Même Chuck Norris, qui était là lui aussi, était sur le cul en entendant ses histoires. Pourrait-il en faire autant ? Qui ne tente rien n'a rien...
+N'empêche, Rik' se confectionna un lance-pierre et quelques silex bien taillés au cas où. Combattre un ours à mains nues, faut être taré !
+
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #63 · msg858449 · Dim 27 Juin 2010, 18:49 · Etoiledeneig (Phi-Karaho)
+Jour 7
+Vraiment Etoile ce n'est pas raisonnable, une nuit blanche et une fête à la suite... Tu n'as plus XXans .
+Aujourd'hui, il fait chaud, quelqu"un va chercher à manger même si c'est le râleur de service...
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #64 · msg858461 · Dim 27 Juin 2010, 19:33 · TarekDLuffy
+Jour 7
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #65 · msg858464 · Dim 27 Juin 2010, 19:44 · Ouhlala (Shaolanana)
+Jour 7
+
+En regardant autour de moi les occupations de mes compagnons d'inforturne, je réalisais qu'il était plus que temps de reprendre un peu tout ça en main !
+Un qui dort, une qui ne fait rien, l'autre qui raconte sa vie ... non non, je vais leur donner quelques conseils d'experte et :
+
+-"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+
+--- #66 · msg858471 · Dim 27 Juin 2010, 20:41 · Kris14 (Shaolanom)
+Jour 7
+Finalement, Kris n'avait put se résoudre à se débarrasser d'un des survivants... Il avait finalement abandonné l'idée au moment de passer à l'acte...
+Ce matin il lui sembla que le râleur n'avait rien à dire et c'était tant mieux....
+
+Il se rendit compte qu'il avait une faim de loup et se décida à aller chercher quelques baies
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #67 · msg858562 · Dim 27 Juin 2010, 22:37 · Shanti (Phi-Karaho)
+Jour 7
+- Bon ben, comme c’est parti, il semble qu’on va rester ici encore un moment, autant s’installer comme il faut, construire tout ce qu'on peut, et se faire un stock de nourriture
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #68 · msg858723 · Lun 28 Juin 2010, 17:12 · john doe (Invité)
+Jour 8
+L'après-midi tirait presque à sa fin et JD n'avait croisé aucun de ses compagnons d'infortune.
+
+*J'espère qu'ils ne se sont pas fait bouffer par un animal souvage ou attaquer par une tribu indigène songea-t'il. Quoique si l'autre snobinard disparait, ça ne me gènera pas.
+
+Le repas du soir n'allait pas se préparer tout seul, JD fit le tour du campement à la recherche de nourriture.
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #69 · msg858731 · Lun 28 Juin 2010, 17:25 · Shanti (Phi-Karaho)
+Jour 8
+Shanti s'était levée tôt ce matin pour faire un tour de l'île. Ses compagnons d'infortune étant plus bizarres les uns que les autres, elle se dit que peut-être il serait possible de trouver d'autres personnes ici, à l'autre bout de l'île. Trouver des indigènes pourrait être dangereux certes, mais ca pouvait aussi leur apporter de l'aide, ca valait la peine de prendre le risque.
+
+-"2.0.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #70 · msg858775 · Lun 28 Juin 2010, 19:46 · Kris14 (Shaolanom)
+Jour 8
+Les rares baies que Kris avait trouvées la veille ne lui avaient pas suffit. Il s'était levé affamé et son ventre émettait des gargouillements inquiétants. Il lui fallait de la viande, de la bonne viande bien rouge et riche en protéines...
+Il entreprit de :
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #71 · msg858804 · Lun 28 Juin 2010, 20:56 · Etoiledeneig (Phi-Karaho)
+Jour 8
+
+Etoile commençait à en avoir assez. Son monde, sa vie , sa famille, tout lui manquait.
+Ca aurait du être un voyage tranquille sans nuage...
+Etoile se tourna vers la mer et
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #72 · msg858816 · Lun 28 Juin 2010, 21:17 · dine72 (Phi-Karaho)
+Jour 8
+Il était temps que je me reprenne... J'avais envie de plus consistant, je décidais donc de partir :
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #73 · msg858892 · Lun 28 Juin 2010, 22:12 · Ouhlala (Shaolanana)
+jour 8
+Je crois que je commence à prendre goût à ces fêtes, pas de raison je vais aussi en préparer une !
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+Mais je ne sais pas pourquoi...j'ai peur que cela tourne mal, alors au cas où je vais :
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #74 · msg859053 · Mar 29 Juin 2010, 08:31 · rikswaiz (Admin)
+Jour 8
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #75 · msg859096 · Mar 29 Juin 2010, 13:11 · Mrpolins (Mister Archipel)
+Jour 9
+Dé=4
+
+--- #76 · msg859098 · Mar 29 Juin 2010, 13:19 · Shanti (Phi-Karaho)
+Jour 9
+Aujourd'hui, c'est jour de flemme. Shanti se pose sur la plage dans son transat fabriqué la veille à partir de quelques feuilles de bananiers et des os de l'ours chassé par dine (eh oui, les situations désespérées nous permettent d'apprendre des choses surprenantes) et scrute l'horizon
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #77 · msg859100 · Mar 29 Juin 2010, 13:23 · dine72 (Phi-Karaho)
+Jour 9
+J'avais bien aimé la fête mais le lait de coco avait de nouveau agi sur moi et j'avais pendant la nuit
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+Le réveil fut encore plus dur quand je me rendis compte que j'avais meme pour tenter d'éliminer toute trace
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #78 · msg859107 · Mar 29 Juin 2010, 13:40 · rikswaiz (Admin)
+Jour 9
+N'importe quoi, du moment que je vois pas leurs tronches...
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #79 · msg859112 · Mar 29 Juin 2010, 14:11 · julien13 (Shaolanom)
+jour 9
+
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+--- #80 · msg859114 · Mar 29 Juin 2010, 14:24 · john doe (Invité)
+Jour 9
+Les baies rouges n'avaient pas calmé la faim de JD, de plus la fête organisée par Ouhlala avait aussi accentué cette sensation...
+
+*Il me faut du lourd et Dine a bouffé tout son ours ... Je vais m'en chercher un aussi pour moi seul, na !
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #81 · msg859174 · Mar 29 Juin 2010, 19:07 · Kris14 (Shaolanom)
+Jour 9
+Les pièges lui avaient permis de manger un peu de viande, il avait toutefois saliver devant le magnifique ours de Dine, mais celle-ci n'en avait fait qu'un bouchée au sens quasi littéral du terme. Par contre la soirée avait été très amusantes, il en remercia longuement Ouhlala.
+Puis pris d'une soudaine envie d'aller vers la plage, il croisa un joli crabe auprès de qui il commença un monologue espérant sans doute une réponse qui, malheureusement, ne vint pas...
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+Puis ayant trouvé divers morceaux de bois et feuillages ainsi que des pierres qui pourraient certainement l'aider dans sa besogne il retourna au campement pour tenter
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #82 · msg859289 · Mar 29 Juin 2010, 23:53 · lyon973 (Shaolanom)
+Jour 7 Lyon973 étais las, très las..... Mais il voulait manger, surtout ça... Il tenta de surprendre les animaux devant leur environnement :
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+Jour 8 Lyon973 était furieux contre un survivant dont il ne nommera pas le nom
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+Il était très très fatigué après s'être cogné sous un cocotier et sans qu'il ait pu se retenir, il pria avant de se coucher :
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+Jour 9 Lyon973 n'arrivait pas à récupérer son sommeil :
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #83 · msg859339 · Mer 30 Juin 2010, 11:20 · Shanti (Phi-Karaho)
+Jour 10
+Shanti se lève tranquillement, mange quelques fruits et un reste de l’ours de la veille en guise de petit déjeuner. Rassasiée, elle s’en va faire sa toilette matinale dans la mer, quand elle aperçoit son reflet dans la surface de l’eau.
+
+- Oh mon dieu, mes cheveux, c’est horrible, j’ai l’air d’une sauvage. Il faut absolument que je fasse quelque chose pour remédier à cette apparence, c’est la faute à l’eau salée et au séchage à l’air marin. Me faut un sèche-cheveux, viiiiiite. Peut-être en fouillant bien...
+
+-"3.0.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+
+--- #84 · msg859347 · Mer 30 Juin 2010, 12:14 · julien13 (Shaolanom)
+jour 10
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #85 · msg859353 · Mer 30 Juin 2010, 12:27 · john doe (Invité)
+Jour 10
+JD remarqua que Shanti fouillait les valises à la recherche de quelque chose. Il lui proposa son aide, elle avait besoin d'un sèche-cheveux ...
+
+-Je te prête le mien si tu veux, le seul problème est de trouver une prise de courant. J'ai déjà regardé au pied des statues, mais rien !
+
+Encore une fois, l'absurdité des propos ne choqua personne, cette ile avait surement une influence sur le mental des naufragés.
+Il devenait urgent de quitter rapidement cette ile inquiétante, JD ramassa de gros troncs d'arbre qu'il tira sur le point le plus élevé de l'ile.
+Péniblement, il fit du feu et son bucher se voyait maintenant à des kilomètres à la ronde.
+
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+--- #86 · msg859385 · Mer 30 Juin 2010, 13:27 · dine72 (Phi-Karaho)
+Jour 10
+Mon geste d'hier m'avait rempli de honte... Tentant désespérément de me cacher, j'avais essayé de
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+Je n'avais pas réussi à obtenir ce que je voulais, au contraire, le résultat sur ma peau attirait tous les regards.... Désespérée, je
+
+-"4.0.1" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+
+Peut-être trouverais-je de l'aide et pourrais-je me pardonner à moi-même?
+
+--- #87 · msg859464 · Mer 30 Juin 2010, 16:20 · TarekDLuffy
+Jour 10
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #88 · msg859491 · Mer 30 Juin 2010, 17:03 · lyon973 (Shaolanom)
+Jour 10C'était inquiétant ce silence, quand soudain je vis quelqu'un :
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #89 · msg859540 · Mer 30 Juin 2010, 19:46 · Kris14 (Shaolanom)
+Jour 10
+Kris avait été satisfait de son travail de la veille, le résultat lui plaisait, il passerait au moins une bonne nuit.
+C'est donc frais qu'il s'éveilla et constata à son grand regret qu'il avait malencontreusement tué deux papillons en améliorant sa couchette.
+Ému jusqu'au larme il ramassa une pelle et trouva un coin tranquille où il commença à
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Ne prêtant nullement aux regards ahuri qu'on pouvait lui lancer. Il déposa soigneusement un boite qu'il avait trouvé et dans laquelle il avait mis les pauvres papillons multicolores qui devaient déjà voler vers d'autres cieux.
+Triste il resta un moment près de la tombe de fortune puis la nuit tomba et il ne put trouver le sommeil, la tristesse le taraudant.
+
+Il décida de rester là et de
+
+-"4.1.0" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #90 · msg859553 · Mer 30 Juin 2010, 20:10 · Etoiledeneig (Phi-Karaho)
+Jour 9
+
+Etoile avait décidé de se rendre utile à la vie sur notre île et elle se mit à
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+Jour 10
+
+Ce soir, poisson !
+Etoile tenta alors de
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #91 · msg859681 · Mer 30 Juin 2010, 22:04 · Ouhlala (Shaolanana)
+jour 9
+J'ai vraiment trop envie de faire la fête allez ! Je recommence ce soir et
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+jour 10
+C'est en pleine forme après cette fête mémorable que je me levais. Ohh la faim me tenaillait...j'allais chercher notre pitance et
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #92 · msg860264 · Ven 02 Juil 2010, 09:58 · Mrpolins (Mister Archipel)
+Jour 11
+Dé=6
+
+Le jour 12 commence également aujourd'hui, comme prévu.
+
+--- #93 · msg860296 · Ven 02 Juil 2010, 11:31 · john doe (Invité)
+Jour 11
+La vie rude et sauvage commençait à peser sur le moral de JD, la moindre émotion le mettais dans tous ses états. Un animal blessé ne lui donnait pas envie de chasser mais de
+-"0.0.0.3" S'extasier devant un oiseau blessé (CT0) > Apporte 0 PC
+Jour 12
+
+Le lendemain, après avoir soigné le volatile, JD tentant de lui réapprendre à voler.
+Il me mit à courir sur la plage en agitant les bras tel un goéland ... Ces camarades d'infortune le regardaient bizarement .
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #94 · msg860317 · Ven 02 Juil 2010, 12:22 · dine72 (Phi-Karaho)
+Jour 11Je n'avais rien vu, ni faune, ni flore sur la terre sur laquelle j'avais abordé! Mon angoisse de ne pas être comprise, mon souhait de me faire pardonner suite à mes actions inimaginables, mon envie d'aider au campement, mon désir de rentrer sur une terre plus connue... A mon retour je ne pus m'empêcher de
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+Jour 12Mais dans le feu de l'action, et bavarde comme j'étais, mon naturel repris le dessus et je me mis à
+-"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+
+--- #95 · msg860322 · Ven 02 Juil 2010, 12:44 · rikswaiz (Admin)
+Jour 11
+Hey ! tenez, j'ai trouvé un gros bout d'bois pour le campement ! Génial hein ? ha bé non, je sais pas quoi en faire... Je suis pas un manuel, moi, je traîne pas avec les ouvriers. Moi, tout ce que je sais faire, c'est compter les chiffres sur mon compte en banque, et les dépenser accessoirement.
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+Jour 12
+Y m'fatiguent à s'agiter comme ça...
+
+- On est perdus bande de nouilles ! Pourquoi vous vous acharnez ?
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #96 · msg860432 · Ven 02 Juil 2010, 18:59 · Shanti (Phi-Karaho)
+Jour 11
+Ce soir, shanti avait prévu de faire un barbecue, il restait pas mal de viande qu’il fallait utiliser, c’était l’occasion parfaite
+
+-"2.1.0" S’occuper du feu (CT2) > Apporte 1 PC
+
+Pour être plus à l’aise, le campement doit être impeccable
+
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+Jour 12
+Le nettoyage du campement de la veille l’avait bien achevée, aujourd’hui, shanti a décidé qu’elle ne ferait absolument rien, qu’ils se débrouillent, les autres
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #97 · msg860445 · Ven 02 Juil 2010, 19:11 · Kris14 (Shaolanom)
+Jour 11Kris avait trop veillé... Il se sentait fatigué. Et il avait passé un long moment à écouter Dine raconter sa vie...
+Il ne trouva rien de mieux à faire que d'aller
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+Jour 12
+Il crut surprendre la voix de Dine qui a priori était en train d'essayer de rééduquer quelqu'un, il s'approcha d'elle et commença à
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #98 · msg860485 · Ven 02 Juil 2010, 20:36 · julien13 (Shaolanom)
+jour 11
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+jour 12
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+--- #99 · msg860566 · Ven 02 Juil 2010, 22:20 · Ouhlala (Shaolanana)
+Les jours se suivaient à une rapidité fulgurante.
+
+jour 11A voir le comportement de certains, je décidais de redonner un cours ce serait bien utile !
+-"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+
+jour 12
+Alors que depuis hier il semblait qu'ils aient tous décidé de raconter leur vie, pour ma part je me retournais vers la nature et sa rudesse... je restais ainsi des heures à
+-"0.0.0.3" M'extasier devant un oiseau blessé (CT0) > Apporte 0 PC
+
+--- #100 · msg860710 · Sam 03 Juil 2010, 11:45 · Mrpolins (Mister Archipel)
+Jour 13
+Dé=3
+
+--- #101 · msg860713 · Sam 03 Juil 2010, 11:58 · john doe (Invité)
+Jour 13
+La fête, les cours de savoir-vivre, la vie des uns et des autres, ça va un moment, mais JD avait besoin de concret. Le corps a des besoins naturels qu'ils faut combler et la faim fait partie de ceux-ci.
+
+JD prit un panier en osier fait main et partit
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #102 · msg860724 · Sam 03 Juil 2010, 12:23 · dine72 (Phi-Karaho)
+Jour 13
+Finalement après tant de bavardages, je finis par me rendre compte qu'après tout, nous étions tous avec les mêmes besoins... communiquer, partager nos angoisses sur ce qui nous était arrivé, resasser nos souvenirs d'une autre vie, tenter d'améliorer au maximum notre survie sur cette ile...
+Peut etre avions nous besoin en fait de nous détendre et d'oublier notre situation... Je me mis donc à
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+Après tout, les précédentes avaient plutot eu du succès!
+
+Je me faisais par contre une seule promesse... Ne pas toucher au lait de coco!
+
+--- #103 · msg860736 · Sam 03 Juil 2010, 13:24 · julien13 (Shaolanom)
+jour 13
+
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+--- #104 · msg860766 · Sam 03 Juil 2010, 14:54 · rikswaiz (Admin)
+Jour 13
+J'me demande si y'a moyen de pêcher des esturgeons dans le coin... je suis en sérieux manque de caviar, moi !
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #105 · msg860767 · Sam 03 Juil 2010, 15:00 · Kris14 (Shaolanom)
+Jour 13
+Raconter sa vie ça va un moment, mais après un certain temps on finit forcément par aborder des sujets plus ou moins sensible.
+Kris n'en avait pas dormi de la nuit, il était sûr d'en avoir trop dit sur lui...
+
+Et maintenant, voilà qu'en plus d'être fatigué, il avait une faim de loup.
+* Bon allez je vais aller faire un tour j'en profiterez pour vérifier les pièges, j'espère pouvoir rapporter de quoi se remplir la panse, on pourra les farcir avec des baies... huumm.* Kris salivait rien que d'y penser.
+* En plus il y a une fête qui se prépare c'est trop bien....
+Oh mais que vois-je monsieur je-suis-mieux-que-tout-le-monde est en train de pêcher, c'est assez comique.. peut-être va-t-il partager..... Euh je peux toujours rêver. * Kris eut un sourire
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #106 · msg860768 · Sam 03 Juil 2010, 15:04 · Shanti (Phi-Karaho)
+Jour 13
+Plus les jours passaient, plus le campement commençait à ressembler à une porcherie. A force ca va attirer les ours et les sangliers, va falloir y remédier rapidement.
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #107 · msg860909 · Dim 04 Juil 2010, 07:06 · dine72 (Phi-Karaho)
+Jour 14
+La fête s'était super bien passée... Nous semblions nous organiser pour une vie de groupe harmonieuse que ce soit pour la tenue du camp que pour la recherche de nourriture... J'avais beaucoup apprécié les petits plats farcis aux baies que nous avaient offert kris et JD !
+
+Je m'offris donc une journée pour moi, au programme bain, sieste, et pour finir
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+pourrait etre une bonne idée!
+
+--- #108 · msg860971 · Dim 04 Juil 2010, 18:33 · Kris14 (Shaolanom)
+Jour 14
+Une fois de plus la fête avait été réussie, et les animaux que l'on avait farcis avec les baies nous avaient changé de notre maigre pitance habituelle.
+Mais maintenant, Kris souhaitait une nourriture plus lourde que les quelques baies qu'il pouvait trouver. Alors il parti vers la forêt pour :
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #109 · msg860973 · Dim 04 Juil 2010, 18:37 · Shanti (Phi-Karaho)
+Jour 14
+14 jours déjà, shanti commençait à se dire que jamais personne n'allait venir les chercher ici. Tant que être bloqués sur une île déserte, autant en faire le maximum et s'installer comme il faut
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #110 · msg860989 · Dim 04 Juil 2010, 19:40 · Etoiledeneig (Phi-Karaho)
+Jour 12
+
+Etoile avait l'impression que ces 3 derniers jours était passé à une vitesse !
+
+Déjà le 12e jour après son crash, elle -"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC sans s'en rendre compte et elle le faisait machinalement. Après cela, elle décida de -"1.1.0" Relever des pièges (CT1) > Apporte 1 PC pour pouvoir nourrir en partie le groupe.
+
+Jour 13
+
+Le lendemain, Etoile toujours la tête dans les nuages rêvait à son éventuel retour à la civilisation alors qu'hier elle avait amélioré son campement dans le monde sauvage. Elle garda son regard fixé vers la mer et -"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC toute la journée.
+
+Jour 14
+
+A la fin du quatorzième jour, Etoile se réveilla de sa torpeur, elle ne se souvenait pas de grand chose de ces trois derniers jours mais des bouts lui revenait. Par exemple, aujourd'hui elle pensait qu'elle avait rencontré d'étranges animaux: une sorte de tatou mais argenté ! Elle avait aussi vu un renard argenté. Mais le plus étrange c'est que ces animaux avaient voulu lui dire quelque chose!
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+Finalement elle avait attéri près de ruines étranges et effrayantes. Elle retourna au campement en réfléchissant à sa rencontre.
+
+--- #111 · msg861037 · Dim 04 Juil 2010, 21:08 · Ouhlala (Shaolanana)
+Jour 13
+Après presque deux semaines, je commençais à ressentir de brusques envie de manger comme avant...
+Histoire d'améliorer notre ordinaire, je m'en allais :
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+A mon retour avec ma belle pièce, je
+-"1.1.1" Creusais une tombe (CT1) > Apporte 1 PC + 1 PA
+idée saugrenue j'avoue, mais je comptais y ensevelir l'ours pour qu'il se conserve plus longtemps
+
+Jour 14
+J'en étais toujours à me nourrir plus sainement, avec les protéines, les fruits seront parfaits :
+je vais
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #112 · msg861126 · Dim 04 Juil 2010, 23:11 · john doe (Invité)
+Jour 14
+De bon matin, JD partit relever les pièges posés par ses compagnons. Il y trouva une dizaines de cailles qui s'étaient laissées prendre. JD loua les bons esprits de l'ile.
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+Ces soirées mondaines avaient du bon, elles permettaient de garder le moral en se distrayant. JD décida d'en organiser une à son tour. Il confectionna des amuse-bouches avec les cailles qu'il avait attrapées le matin des canapés à base de feuilles de coco et de baies.
+
+* C'est pas du caviar ni du foie gras, mais ça plaira surement à Riks ..
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #113 · msg861216 · Lun 05 Juil 2010, 09:56 · rikswaiz (Admin)
+Jour 14
+
+Rikswaiz songeait avec nostalgie à son yacht qui l'attendait, amarré quelque part à Bora-Bora...
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #114 · msg861219 · Lun 05 Juil 2010, 10:15 · rikswaiz (Admin)
+Jour 15
+Rikswaiz rassembla les bouseux autour du feu de camp et s'adressa à eux, tel Néron haranguant la plèbe.
+
+- Je crois vous avoir déjà dit à quel point je ne pouvais pas vous voir en peinture, je ne recommencerai donc pas. Mais il me semble que tout ce cirque a suffisamment duré. Ce qu'il vous fait c'est un chef de camp, quelqu'un d'une intelligence supérieure qui pourra vous guider vers le retour à la civilisation. Et je vous ai bien observé, il n'y en a pas un pour rattraper l'autre ! En revanche, je présente toutes les qualités de supériorité qui feront de moi un chef de camp. Et puis j'ai toujours aimé donné des ordres à mes larbins. Je n'ai fait que ça toute ma vie durant...
+
+Donc, à moins que quelqu'un ne trouve à s'y opposer, je prendrai la direction des opérations !
+
+[Citer]
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #115 · msg861265 · Lun 05 Juil 2010, 13:43 · Mrpolins (Mister Archipel)
+Je déclare rikswaiz éligible pour le rôle de chef de village!
+
+A vous de voter pour savoir quel est son rôle!
+
+--- #116 · msg861267 · Lun 05 Juil 2010, 13:47 · john doe (Invité)
+Jour 15
+*Tiens tiens, le/la snobinard(e) qui se manifeste ...
+
+Toi comme chef ? Mais tu rêves, je préfère encore lécher les pieds des statues !
+A mon avis, tu es :
+
+[Citer]
+Working-girl le jour, gogo-danseuse la nuit :
+- Avoir une majorité de tâches faites hors campement
+- Avoir au moins 30 PC
+
+--- #117 · msg861272 · Lun 05 Juil 2010, 13:53 · dine72 (Phi-Karaho)
+Jour 15
+Non mais ça va pas... L'a pratiquement pas participé depuis 2 semaines et veut maintenant être notre chef!
+Une working-girl le jour, gogo-danseuse la nuit en plus! Le mec qui s'assume pas dans sa tête! Nous parlait que de ses affaires.... Jamais nous a dit qu'il savait faire la fête aussi...
+
+Non mais! J'en veux pas, moi, d'un mec comme ça, comme chef!
+
+--- #118 · msg861273 · Lun 05 Juil 2010, 13:53 · Shanti (Phi-Karaho)
+Ah ben voilà qu’il veut être chef de camp celui-là, on aura vraiment tout entendu, il manque pas d’air. Cela dit, je comprends un peu mieux pourquoi il est tant aigri. Ca doit pas être facile tous les jours de mener une double vie de la sorte. Je pense que rikswaiz se déguise dans la vie de tous les jours en…
+
+Working-girl le jour, gogo-danseuse la nuit
+
+--- #119 · msg861400 · Lun 05 Juil 2010, 20:05 · Etoiledeneig (Phi-Karaho)
+Ce type est vraiment insupportable. En plus habitué à tout avoir et à tout obtenir, il est encore plus irrité parce que sur l'île, ses jobs ne lui est d'aucun secour. Il ne peut être que Working-girl le jour, gogo-danseuse la nuit . Je refuse d' avoir une personne à double personnalité comme chef.
+
+--- #120 · msg861425 · Lun 05 Juil 2010, 20:48 · Kris14 (Shaolanom)
+* Il est encore en train de faire des siennes celui-la... Il commence vraiment à devenir lourd...
+Je pense qu'il est Working-girl le jour, gogo danseuse la nuit en plus nous avons affaire à un gars avec double personnalité... Il ferait mieux de consulter un psy plutôt que de nous saouler.... *
+
+--- #121 · msg861487 · Lun 05 Juil 2010, 21:32 · Ouhlala (Shaolanana)
+J'en étais sûre ! Nous sommes entourés de psychopathes
+
+Je rêve, non content d'être désagréable, voilà que la Working-girl le jour, gogo danseuse la nuit veut nous diriger ! Plutôt retourner à la nage chez moi !
+
+--- #122 · msg861780 · Mar 06 Juil 2010, 14:09 · Mrpolins (Mister Archipel)
+Les survivants avaient eu raison: Rikswaiz était bien working-girl le jour et gogo-danseuse la nuit. :')
+
+Après avoir tué et mangé le malheureux prétendant (si si), ils se remirent à leurs tâches...
+
+Jour 15
+Dé=2
+
+--- #123 · msg861788 · Mar 06 Juil 2010, 14:19 · john doe (Invité)
+Jour 15
+*Bon maintenant qu'on s'est débarrassé de l'aut' ... euh ... machin, il faut remettre un peu d'ordre ici
+
+JD s'empara d'un kit de nettoyage préalablement trouvé dans les reste de la carcasse calcinée de l'avion.
+Il se mit a briquer, balayer, lustrer tout le campement en chantonnant :
+
+♪ ♫Ka sa yé misyé bobo
+Fo pa'w kon-prann bibi sé on kouyon
+Si tout lé mwen o founo
+Fo' wa tann vou on jou ké ni maldon
+Nétwayé, baléyé, astiké
+Kaz la toujou penpan
+Ba'w manjé, baw lanmou
+E pou vou an kafey an chantan, Ha ♪ ♫
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #124 · msg861866 · Mar 06 Juil 2010, 19:13 · dine72 (Phi-Karaho)
+Jour 15
+L'éviction de ce soi-disant prétendant à la direction du camp avait soulagé tout le monde.Alors que JD avait entrepris de nettoyer le camp, je me demandais ce que je pourrais faire aujourd'hui! C'est alors que je ne pus m'empêcher de
+
+-"0.0.0.3" S'extasier devant un oiseau blessé (CT0) > Apporte 0 PC
+
+--- #125 · msg861867 · Mar 06 Juil 2010, 19:15 · dine72 (Phi-Karaho)
+Jour 15
+Dès notre arrivée sur cette île, j'avais apprécié la source et m'étais imaginée pouvoir en faire profiter tout le groupe en construisant une structure appropriée.
+Jour après jour, j'avais donc entrepris de réaliser les fondations de ce qui pourrait être le lieu de détente de tous.
+
+[Citer]
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+-"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+-"0.0.0.3" S'extasier devant un oiseau blessé (CT0) > Apporte 0 PC[/b]
+Ayant enfin réalisé tout ce qui était nécessaire pour demarrer la dernière étape, j'entrepris de
+
+-"8.2.1.3" Fabriquer un jacuzzi près de la source > Apporte 2 PC + 1 PA
+
+espérant que nous pourrions tous en jouir ensemble.
+
+--- #126 · msg861868 · Mar 06 Juil 2010, 19:15 · dine72 (Phi-Karaho)
+Jour 15
+A mon tour, j'ose me présenter devant vous et sollicite l'honneur d'être votre chef de camp!
+Je vous remercie de me consacrer un peu d'attention afin de déterminer si ma candidature vous agrée.
+
+Voici depuis ces 15 jours que nous avons partagé ensemble depuis notre crash ce que j'ai réalisé afin de faciliter notre acclimatation à tous.
+
+[Citer]
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+-"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+-"4.0.1" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+-"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+-"0.0.0.3" S'extasier devant un oiseau blessé (CT0) > Apporte 0 PC
+-"8.2.1.3" Fabriquer un jacuzzi près de la source > Apporte 2 PC + 1 PA
+
+--- #127 · msg862219 · Mer 07 Juil 2010, 16:05 · Mrpolins (Mister Archipel)
+Je déclare dine72 éligible pour le rôle de chef de village!
+
+(Hors Jeu: je suis d'humeur sadique aujourd'hui, alors les messages de ceux qui ont voté sans premission sont supprimés. )
+
+--- #128 · msg862226 · Mer 07 Juil 2010, 16:27 · john doe (Invité)
+Sympa cette idée de jacuzzi !
+Mais ça sent l'entourloupe pour vouloir nous acheter et que l'on te choisisse pour chef ...
+Moi je dis : .... OUI !
+
+A part ça entre nous, tu ne serais pas :
+
+[Citer]
+Jack & Co., le boucher des halles :
+- Chasser l'ours des forêts (au moins 1 fois)
+- Relever des pièges (au moins 2 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+--- #129 · msg862231 · Mer 07 Juil 2010, 16:35 · Shanti (Phi-Karaho)
+Encore une qui veut être chef, qu'est-ce qui les prend tous, on était bien avant, c'était l'anarchie, on vivait en paix.
+
+Mais bon, tant qu'à avoir une cheffe, j'imagine qu'une maniaque de la propreté, version Bree van de Kamp pourrait bien faire l'affaire, au moins le campement sera toujours propre
+
+(Hors Jeu: Maieuhh! )
+
+--- #130 · msg862258 · Mer 07 Juil 2010, 18:05 · Etoiledeneig (Phi-Karaho)
+Dine avait l'air plutot sympathique mais qui était-elle avant ? Ces capacités sont importantes pour qu'elle sache diriger correctement le groupe. Je dirai que dine, tu étais
+
+[Citer]
+Candidate déchue de la Star Academy :
+- Tenter d'éliminer un survivant (au moins 1 fois)
+- Organiser une soirée jet-set façon Robinson Crusoé (au moins 1 fois)
+- Avoir au moins 20 PC
+
+--- #131 · msg862312 · Mer 07 Juil 2010, 20:29 · Kris14 (Shaolanom)
+* Encore une.. On va la faire cuire comment?? en civet peut être?? L'autre était plutôt gouteux...*
+Kris eut un haut le cœur et se trouva complètement écœurant à cette pensée, que lui arrivait-il il n'avait jamais imaginé qu'il deviendrai un jour anthropophage...
+Bon alors euh moi pour ma part je pense que Dine est une
+
+[Citer]
+Caissière dépressive jusqu'à ce jour :
+- Raconter sa vie à qui veut bien l'entendre (au moins 1 fois)
+- Partir à la nage vers la terre la plus proche (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+ça ne m'étonnerait pas, maintenant qu'elle va mieux, elle veut faire la fête tout le temps c'est pour ça qu'elle en organisait plein et qu'elle racontait ça vit à tout va....
+
+--- #132 · msg862322 · Mer 07 Juil 2010, 20:57 · Ouhlala (Shaolanana)
+Ohh mais je t'ai reconnue !!!
+
+Tu es Jack & Co., le boucher des halles :
+- Chasser l'ours des forêts (au moins 1 fois)
+- Relever des pièges (au moins 2 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+Je savais bien que je t'avais déjà vu quelque part ! Oh la meilleure viande que j'ai jamais mangée ... au moins si tu deviens chef on mangera bien je suis sûre !
+
+--- #133 · msg863117 · Ven 09 Juil 2010, 15:37 · Mrpolins (Mister Archipel)
+Allez! Il manque des votes!! Trois exactement!
+
+--- #134 · msg864291 · Lun 12 Juil 2010, 13:08 · rikswaiz (Admin)
+Désolé, j'ai été submergé de travail...
+
+S'il n'est pas trop tard, je pense aussi à Jack & Co., le boucher des halles
+
+--- #135 · msg864395 · Lun 12 Juil 2010, 18:54 · lyon973 (Shaolanom)
+Moi également...
+Heu, Dine, ça se voit que tu es Jack & Co., le boucher des halles, tu ne peux pas me tromper..
+
+--- #136 · msg864890 · Mer 14 Juil 2010, 14:49 · Mrpolins (Mister Archipel)
+Devant le peu de répartie des survivants, je déclare dine72 vainqueur de cette partie de 649km! Bravo!
+
+[Citer]
+1- shanti - candidat déchu de la star académie
+2- john doe - cascadeur qui tombe à pic
+3- dine72 - caissière dépressive jusqu'à ce jour
+4- lyon973 - peintre en bâtiment vitré
+5- TarekDLuffy - sapeur pompier sexy
+6- etoiledeneig - voyante, médium, para-psychologue
+7- julien13 - saltimbanque du cirque d'hiver
+8- Ouhlala - maniaque de la propreté façon Bree Van de Kamp
+9- kris14 - étudiant en 6ème année de doctorat
+10- rikswaiz - working-girl le jour, gogo-danseuse la nuit
+
+--- #137 · msg864926 · Mer 14 Juil 2010, 15:34 · Shanti (Phi-Karaho)
+Bravo dine \o/
+
+Tu nous a bien embrouillés sur ce coup, bien joué
+
+--- #138 · msg864948 · Mer 14 Juil 2010, 16:49 · dine72 (Phi-Karaho)
+Super! Tous au jaccuzzi!
+
+Bien contente d'avoir réussi à vous troubler... etoiledeneig aurait pu aussi avoir raison car j'étais partie sur ces 4 possibilités là mais l'erreur de dé de mrpolins a chamboulé mes prévisions et du coup vous n'aviez plus effectivement que 3 choix !
+
+Mais ceci dit j'ai eu de la chance car vous auriez pu choisir le bon... :rolleyes:
+J'avoue qu'en ce qui concerne JD et shanti j'avais mon idée sur leur profession...
+
+Bravo à tous et à bientot pour la prochaine !
+
+--- #139 · msg865000 · Mer 14 Juil 2010, 19:09 · john doe (Invité)
+Bravo Dine pour cette victoire, tu m'as bien emberlificoté ...
+Et bravo aussi à Riks pour son RP bien délirant
+
+--- #140 · msg865238 · Jeu 15 Juil 2010, 10:38 · Etoiledeneig (Phi-Karaho)
+C'était très chouette de jouer et je suis contente de ma toute première parte. Bravo à Dine pour sa manipulation de caissière
+
+--- #141 · msg865281 · Jeu 15 Juil 2010, 14:00 · lyon973 (Shaolanom)
+Bravo à Toi Dine
+
+--- #142 · msg866197 · Dim 18 Juil 2010, 19:29 · Kris14 (Shaolanom)
+[Citation de: john doe le Mer 14 Juil 2010, 19:09]
+Et bravo aussi à Riks pour son RP bien délirant
+C'est vrai que JD a raison il était sympa ton RP Riks
+
+Sinon bravo Dine, même si je t'avais démasquée
+
+--- #143 · msg868473 · Mer 28 Juil 2010, 14:26 · Ouhlala (Shaolanana)
+Bravo Dine !
+
+Désolée Polins de n'avoir pu terminer le jeu avec vous ... je me rattraperais pour les prochaines parties

@@ -1,0 +1,72 @@
+# amanites phalloïdes
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=59057.0
+messages: 15 (captures lues : 2)
+
+--- #0 · msg746610 · Mer 11 Nov 2009, 12:44 · calamine11 (Shaolanana)
+bonjour,
+j'ai ramassé les amanites phalloïdes avec le gant vert pour 50 énergie ( j'avais au moins ramassé 50 unités) et je n'ai rien de nouveau dans mes ressources ( 1 unité que j'avais déjà), j'aimerai savoir s'il s'agit d'un bug ou d'une mauvaise manip/compréhension de ma part. merci.
+
+--- #1 · msg746613 · Mer 11 Nov 2009, 12:50 · Triton (Naufragé esseulé)
+tu es sur que ce sont bien des amanites que tu as ramassé et pas des champignons normaux?
+
+--- #2 · msg746633 · Mer 11 Nov 2009, 13:54 · calamine11 (Shaolanana)
+peut-^etre pas tous les clics, mais certains c'est sur!!
+
+je viens de réessayer, ça marche pas rien dans les ressources végétales alors que j'avais bien récolté "7 unités d'ammanites phalloïdes", comprends pas!!
+
+--- #3 · msg746644 · Mer 11 Nov 2009, 14:08 · Triton (Naufragé esseulé)
+as tu tué le sanglier furieux? as tu encore une lance?
+
+--- #4 · msg746671 · Mer 11 Nov 2009, 16:26 · calamine11 (Shaolanana)
+je n'ai pas commencé la quête, j'ai juste acheté le gant et le parchemin, donc la nouvelle icône est apparue ( c'est pour ça que je suis presque sûre que ce n'étaient pas des champignons normaux), et je voulais construire la lance pour récupérer de la viande et commencer la quête.
+merci Triton de suivre l'affaire
+
+--- #5 · msg746674 · Mer 11 Nov 2009, 16:34 · Triton (Naufragé esseulé)
+bizarre en effet. Essaye déjà le correcteur de compte dans ton profil et recommence à ramasser des champignons pour voir ce que ça donne.
+
+--- #6 · msg746686 · Mer 11 Nov 2009, 17:01 · calamine11 (Shaolanana)
+j'ai pas trouvé dans mon profil comment corriger mon compte
+
+je viens de recommencer la cueillette 1 fois et j'ai reperdu 15 amanites qui ne sont pas parvenues jusqu'à mes ressources, j'arrête, j'attends qu'on trouve une solution!
+
+--- #7 · msg746706 · Mer 11 Nov 2009, 17:32 · Elliotte (Modo.es)
+le correcteur de compte est tout en bas, dans ton profil du jeu.
+il y a 2 outils : un spécial campement et un général. il faut que tu fasse le général.
+dans le doute, tu peux aussi fider caches et cookies (dans option d'internet)
+
+--- #8 · msg746808 · Mer 11 Nov 2009, 20:02 · calamine11 (Shaolanana)
+je vois une rubrique "actions" à gauche de la page qui me propose d' "effacer le compte", c'est ça?
+ça fait flipper, je voudrais pas me supprimer de l'île!!
+
+--- #9 · msg746813 · Mer 11 Nov 2009, 20:05 · Ouhlala (Shaolanana)
+[Citation de: calamine11 le Mer 11 Nov 2009, 20:02]
+
+> je vois une rubrique "actions" à gauche de la page qui me propose d' "effacer le compte", c'est ça?
+> ça fait flipper, je voudrais pas me supprimer de l'île!!
+
+Ouhlala non ! Il faut que tu ailles dans "profil" (dans ta page de jeux et non ici) et tout en bas tu verras l'outil correcteur de compte....
+
+--- #10 · msg746837 · Mer 11 Nov 2009, 20:23 · calamine11 (Shaolanana)
+merci beaucoup, effectivement je me trompais de profil, je le sentais pas j'avais raison!!!
+Effectivement mon compte comportait des erreurs, maintenant j'attends la prochaine heure pour réessayer les champi venimeux!!!
+encore merci à tous ceux qui m'ont aidée, je reposterai si j'ai toujours le même problème
+
+je viens de me rendre compte que la seule ammanite que j'avais dans mon inventaire a disparu!!! very strange!!
+
+--- #11 · msg746874 · Mer 11 Nov 2009, 21:19 · calamine11 (Shaolanana)
+ça y est ça marche!!! merci à tous pour votre aide
+
+--- #12 · msg746875 · Mer 11 Nov 2009, 21:21 · Ouhlala (Shaolanana)
+Cool ! Bon ramassage Calamine
+
+--- #13 · msg746940 · Jeu 12 Nov 2009, 09:24 · Thursday
+J'ai eu le même souci que Calamine, pareil je suis allée dans mon profil, ça m'a dit que je pouvais retourner jouer après correction des erreurs, l'unique amanite qui s'affichait a également disparu, mais ensuite quand je retourne au jeu, chaque fois que je me lance dans une cueillette avé mon joli gant, ça affiche «java.lang.NullPointerExeption» avec une grande croix comme si je pouvais pas effectuer cette action.
+Du coup je reste à zéro pointé en amanites.
+Que puis-je faire docteurs ?
+J'oubliais : évidement quand je retourne dans mon profil et correcteur de compte : «Votre compte ne comportait pas d'erreur». Et pourtant... toujours le même message javamachinbidule.
+
+--- #14 · msg747000 · Jeu 12 Nov 2009, 15:53 · Thursday
+Bon ça marche. Je sais pas s'il y a eu intervention ou si c'est en re-retournant dans profil, mais tout roule.
+Whoopie !

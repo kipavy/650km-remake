@@ -1,0 +1,28 @@
+# impossible d'utiliser mon campement
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=59121.0
+messages: 4 (captures lues : 2)
+
+--- #0 · msg747204 · Ven 13 Nov 2009, 00:43 · lc5 (Phi-Karaho)
+quand je clique sur campement
+Une erreur s'est produite
+Un message a été automatiquement envoyé à Omegames contenant toutes les informations nécessaires à la résolution du problème.
+
+Veuillez nous excuser pour la gêne occasionnée.
+
+class java.lang.NullPointerException
+Cause:
+Trace:
+Retour au jeu
+
+--- #1 · msg747208 · Ven 13 Nov 2009, 02:03 · Flashe85 (Mokonahiné - Team CII)
+As tu essayé le correcteur de compte spécial campement en bas de la page profil?
+
+--- #2 · msg747234 · Ven 13 Nov 2009, 08:40 · nath01 (Shaolanana)
+moi idem
+mais quand je vais dans mon profil je ne vois pas de correcteur de compte
+
+--- #3 · msg747235 · Ven 13 Nov 2009, 08:42 · nath01 (Shaolanana)
+ok j ai trouve ca marche
+merci

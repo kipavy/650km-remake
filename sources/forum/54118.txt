@@ -1,0 +1,48 @@
+# Aptitude scout
+
+forum: Aide et foire aux questions (FAQ)
+source: http://forum.650km.com/index.php?topic=54118.0
+messages: 9 (captures lues : 1)
+
+--- #0 · msg687691 · Mer 20 Mai 2009, 14:20 · Steph DAVID
+Quelqu'un peut il préciser l'effet de l'aptitude scout sur la recherche?
+
+En l'ayant monté un peu je trouve de 1 à 11 fuilles (par exemple).
+
+Ca marche comment? Une unité de plus par point d'aptitude? Un % ?
+
+--- #1 · msg687694 · Mer 20 Mai 2009, 14:34 · caCtus (Modératrice)
+Il me semble que l'aptitude Scout n'augmente pas directement le nombre de ressources que tu vas ramasser, mais le nombre maximum qu'il t'es possible de trouver.
+En gros (et avec des nombres au pif), au niveau 0 tu trouves entre 1 et 10 feuilles, avec Scout au max tu trouves entre 1 et 20 feuilles par action.
+
+Ca reste à confirmer quand même.
+
+--- #2 · msg687809 · Mer 20 Mai 2009, 20:20 · cilek (Shaolanana)
+Je me suis fait la meme reflexion,j ai augmenté de 12 points l aptitude scout (j etais a 6) je me suis meme equipée d un rateau qui augmente la recolte de feuilles de 30 % et je ne ramasse pas plus de 15 feuilles (environ) ....
+
+--- #3 · msg687843 · Mer 20 Mai 2009, 22:43 · Steph DAVID
+15 feuilles, ça ferait une bonus de 50%
+Donc si le rateau donne 30%, tu n'aurais que 20% avec l'aptitude scout à 12, soit environ 2% par point?
+
+Ce n'est pas énorme.
+
+--- #4 · msg687891 · Jeu 21 Mai 2009, 10:50 · cilek (Shaolanana)
+En fait c est meme pire que ça car j avais 6 points avant d ajouter mes 12,j en suis donc a 18.... :/Et je ne recolte vraiment que des cacahuetes,j ai bien verifié,pour l instant le maxi c est 16 feuilles,vraiment pas terrible...
+
+--- #5 · msg687989 · Jeu 21 Mai 2009, 18:03 · Steph DAVID
+Ah, on peut trouver des cacahouètes? Ouù à ça, moi je ne trouve que des fruits
+
+--- #6 · msg687995 · Jeu 21 Mai 2009, 18:23 · WarriorM (Inahoori)
+Avec l'aptitude bûcheronnage et scout au max (30) et équipé de la hache du bucheron et de balai brosse et de balai à pelouse, je récolte 60 feuilles en un coup au maximum (et je descends jamais en dessous de 12)
+Et pour ce qui est des cacahouètes, StephDAVID, c'est une expression pour dire qu'il (ou elle) ne trouve pas grand chose. Je sais pas si t'as question était sérieuse ou pas donc je préfère préciser.
+
+--- #7 · msg687996 · Jeu 21 Mai 2009, 18:27 · cilek (Shaolanana)
+Non steph je ne trouve pas vraiment de cacahuètes,c etait juste pour dire que je ne trouve pas grand chose
+
+--- #8 · msg688000 · Jeu 21 Mai 2009, 18:52 · Elliotte (Modo.es)
+WarriorM, tu es en train de confondre plusieurs choses :
+
+-l'aptitude bûcheron qui marche avec la hache (=tailler)
+-l'aptitude scout qui augmente leramassage des feuilles
+
+les artefacts n'augmentent que le ramassage des feuilles.

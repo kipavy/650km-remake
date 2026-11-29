@@ -1,0 +1,33 @@
+# bug quete "la chimère d'os"
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=35576.0
+messages: 6 (captures lues : 1)
+
+--- #0 · msg482835 · Mar 27 Mai 2008, 21:47 · hahaha37
+bonsoir,
+
+Alors moi j'ai un bug je pense... J'ai réalisé une fois la quête sur mon perso hahaha37, puis j'avais tous ce qu'il fallait pour la faire une deuxième fois, mais au moment de faire la dernière action, j'ai eu un message d'erreur "Vous ne possédez pas une telle quantité de pavé", et suite à ça, je n'ai plus les différents objets dans mon inventaire (et j'ai bien regardé dans la bonne catégorie) y compris le tout premier... Et je n'ai pas non plus 2 exemplaires de l'objet final, mais un seul...
+
+Donc si quelqu'un pourrait m'éclairer là dessus, ça serait pas mal ^^
+
+Sinon géniale cette quete
+
+PS: j'espère que vous m'aurez compris, car j'ai essayé de préservé au maximum les informations pour réaliser cette nouvelle quête :x
+
+--- #1 · msg482900 · Mar 27 Mai 2008, 22:32 · mat.duf (Inahoori)
+bonje l'ai pas fait 2 fois donc je ne peux pas te dire si c'est normal mais essaye le correcteur de compte (onglet profil)
+
+--- #2 · msg482940 · Mar 27 Mai 2008, 22:58 · hahaha37
+je l'ai fait mais ça me dit que le compte ne comportait pas d'erreur ...
+
+--- #3 · msg482963 · Mar 27 Mai 2008, 23:11 · Triton (The famous Shaol' Naturaliste)
+bizarre je l'ai fait deux fois sans soucis....
+j'aurais pensé qu'il te manquait le premier objet de la quête mais apparemment pas à ce que tu dis...et si tu retourne au point de départ ça recommence à 0?
+
+--- #4 · msg483014 · Mar 27 Mai 2008, 23:47 · hahaha37
+oui si je retourne au point de départ, ça recommence a zero :s
+Mais tant que j'ai pas de réponse pour ce bug, je préfère ne pas recommencer ^^
+
+--- #5 · msg483022 · Mar 27 Mai 2008, 23:55 · Triton (The famous Shaol' Naturaliste)
+vi ce serait bête...attend demain qu'un dev vérifie ça

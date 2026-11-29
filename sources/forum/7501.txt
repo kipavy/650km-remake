@@ -1,0 +1,48 @@
+# [* Bug V2 résolu] Rhume impromptu et autres maladies
+
+forum: Bugs V2 Résolus
+source: http://forum.650km.com/index.php?topic=7501.0
+messages: 10 (captures lues : 1)
+
+--- #0 · msg199397 · Jeu 31 Mai 2007, 09:16 · Lline (Bibliothécaire)
+Je viens d'attraper un rhume pour 25h en... répartissant mes points d'aptitude...
+Je veux bien que ça soit dangereux, mais quand même
+
+Bon, je précise que :
+- je ne me suis baignée nulle part, étant toujours niveau 1, j'ai juste "récupéré un campement" (dans une pochette surprise, tout ça) et ramassé des fruits puis des champignons, puis validé mon objectif et réparti mes points, et en revenant sur la page de jeu j'avais ce fichu rhume.
+- je n'ai découvert que 3 cases en plus du crash : mon campement, la source et une colline. Il ne me semble pas avoir attrapé le rhume en passant sur la case source (je n'ai fait que passer dessus) mais je ne suis pas totalement à 100% catégorique.
+
+Par ailleurs, on ne connaît pas ses effets : pas d'info bulle qui donnerait les renseignements. J'imagine que c'est peut-être le cas pour les autres maladies aussi...
+(du moins sous FF 1.0.7 sous XP)
+
+--- #1 · msg201130 · Ven 01 Jun 2007, 14:39 · elodie1226
+Meme chose, un rhume en ramassant du bois .....
+
+--- #2 · msg201137 · Ven 01 Jun 2007, 14:44 · Flashe85 (Mokonahiné)
+une fièvre pour moi mais vu mon niveau d'énergie, je suis pas sûre que cela soit une référence
+
+--- #3 · msg201251 · Ven 01 Jun 2007, 15:54 · shinjitsu-gensou
+Salut, moi j'ai eut le droit à l'ashme juste après de la diarhé en ramassant des ressources (je l'ai ai pas mangé je vous rassure )
+
+--- #4 · msg201355 · Ven 01 Jun 2007, 17:06 · albizia78 (Phi-Karaho)
+idem sous FF 2.0.0.4 pas d'infobulles pour la diarrhée.
+
+--- #5 · msg202210 · Sam 02 Jun 2007, 11:58 · DJIanis5552 (Inahoori)
+Pour moi, un rhume gagné en construisant mon campement, alors que tout était à 100 % (santé, etc ...) et qu'il faisait beau.
+Alors je sais pas si c'est une modification ou un bug, mais ça pourrais devenir embêtant
+
+--- #6 · msg202279 · Sam 02 Jun 2007, 13:32 · Singlar (Inahoderi)
+idem pour Laute mon perso qui a attrapé un curieux rhume en ramassant des champignons.
+
+--- #7 · msg202284 · Sam 02 Jun 2007, 13:47 · nounou4 (Inahoderi)
+je me suis chopé une angine c'est de ma fauter je me suis baigné dans le lac le problème ces que il y a 5 minutes il me restait 6 heure de maladie et la elle viens de repassé a 12h de maladie
+
+--- #8 · msg202348 · Sam 02 Jun 2007, 15:58 · Schorkette (ModoZen)
+ok, inutile de tous signaler ce bug
+
+je ferme
+
+--- #9 · msg206611 · Jeu 07 Jun 2007, 15:56 · Mohicane (Administrateur)
+Au même titre que l'on ne ramasse plus de ressource pour les autres on ne devrait plus tombé malade à la place des autres.
+
+Mohicane

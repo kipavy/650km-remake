@@ -1,0 +1,176 @@
+# [aide] Complétez le topic Aide de Inaho
+
+forum: Inaho
+source: http://forum.650km.com/index.php?topic=35444.0
+messages: 11 (captures lues : 2)
+
+--- #0 · msg480835 · Dim 25 Mai 2008, 21:58 · zazaboum (Inahoderi - Avertie pour attitude irrespectueuse)
+Pour la mise à jour du bestiaire, et afin de la rendre efficace, merci de suivre le formulaire suivant :
+
+[Citer]
+
+> Nom de l'animal :
+> image de l'animal : (facultatif)
+> Attaque :
+> Vie :
+> Viande/poisson :
+> Os :
+> Points d'aventure :
+> Bonus :
+> Lieu :
+
+Tout post qui ne suivra pas ce formulaire sera ignoré et supprimé
+Note aux recenseurs d'animaux : merci de donner uniquement les caractéristiques des animaux que vous CHASSEZ ou APPATER., en dehors des Quêtes et autres lubies des Dévs !
+
+Merci DI et Bing
+
+--- #1 · msg522301 · Dim 13 Jui 2008, 17:06 · zazaboum (Inahoderi - Avertie pour attitude irrespectueuse)
+APPEL A TOUTES LES BONNES VOLONTÉS - FIABLES !
+
+J'aimerais faire le point sur les maladies et leurs ravages. Merci
+
+--- #1 · msg577732 · Mer 15 Oct 2008, 15:00 · zazaboum (Inahoderi)
+Puisqu'il y a eu modifications des PA, merci de m'aider à mettre à jour.
+
+Je mettrais au fur et à mesure les modifs dans ce post, donc, avant de poster assurez vous que ça n'a pas déjà été signalé.
+
+AIGLE : 0
+Belette 0
+BELOUGA : 0
+Calamar géant = 50 PA
+crabe : 0PA
+Crocodile = 5 PA Epaulard : 5
+EPAULARD : 5
+espadon : 2PA
+Fourmilier = 5 PA
+fugu 5 PA
+GRIZZLY : 30
+fourmilier = 5 PA
+LION : 15
+LOUP : 10
+LYNX : 10
+Naja : RAS
+OURS BRUN ; 10
+Panthère noire = 20 PA
+Petite araignée = 1 PA
+poisson torpille : 5PA
+PYTHON : 2
+RENARD = 5
+RENARD ARGENTE : 5
+REQUIN BLEU : 15
+REQUIN MARTEAU : 5
+requin scie : 15 PA
+Tatou = 10 PA
+TERMITES : 5
+Tigre = 30 PA
+VARAN : 2
+
+Je ferais le tri ensuite.
+
+--- #2 · msg522606 · Lun 14 Jui 2008, 09:21 · Kennocha (Inahoderi)
+Je viens d'attraper la diarrhée.
+
+Les données sont :
+-durée : 20h
+-santé : -0.5 par heure
+-faim : -5.0 par heure
+
+--- #2 · msg579619 · Sam 18 Oct 2008, 18:41 · Orq64 (Inahoori)
+Aigle ==> pas de modif, toujours 0 PA.
+
+Tu devrais mettre les animaux par ordre alphabétique dans ton classement, zaza.
+Cela te permettrait de mieux t'y retrouver...
+Loup, poisson torpille et termite y figurent 2 fois.
+
+Pour info, il ne reste à vérifier (hors animaux agressifs, bizarres, blancs agressifs, furieux) "que" :
+
+castor 0
+cerf 0
+épaulard 5
+lapin sauvage
+lièvre
+narval 0
+pélican
+requin bleu 15
+requin marteau 5
+thon 0
+
+--- #3 · msg523815 · Mer 16 Jui 2008, 10:02 · Evolena (Phi-Karaho)
+La fièvre :
+durée normale 15 heures
+perte horaire : 1% santé et 5% hygiène
+
+--- #4 · msg524228 · Mer 16 Jui 2008, 19:31 · nathgyver (Inahoderi)
+chopé un rhube ce matin
+
+durée normale : 20h
+
+perte horaire :
+santé : -1 %
+soif : -5 %
+
+--- #5 · msg531839 · Mar 29 Jui 2008, 23:23 · leocorne
+Salut !!!
+Pour l'instant je n'ai pas d'infos sur les maladies mais dès que j'apprends quelque chose je viendrais complèter ton post !
+Pour l'heure je voulais juste te donner les infos que j'ai relevé sur les diverses plantes d'Inaho !
+Je te mets toutes mesinfos après à toi de voir si tu estime que c'est utile ou non mais ça je pense que ça peu aider dans la recherche d'une plnante en particulier.
+Nb : j'ai remis celles que tu avais déjà en précisant l'endroit exact où je les ai moi-même trouvé sur la carte
+
+agripaume : Pousse près des ruines ou des chemins jusqu'à 1 000 mètres (lisière). Propriétés : antispasmodique, cicatrisant, expectorante, tonique.
+
+amanite phalloïde : Un champignon vénéneux et mortel en cas d'ingestion (colline). Apparait quand on possède le gant vert.
+
+bétoine : Pousse surtout dans des sous bois, clairière jusqu'à 1 700 mètres (?). Propriétés : astringente, expectorante, stomachique.
+
+bourrache : Pousse surtout dans des terrains incultes, décombres jusqu'à 1 800 mètres (montagne, colline). Propriétés : dépurative, diurétique, laxative et sudorifique.
+
+cerise : Pousse près des sources d'eau ou dans les plaines jusqu'à 1 000 mètres (lisière, colline). Propriétés : dépurative, anti-inflammatoire, laxative.
+
+coing : Pousse surtout dans sous-bois, lisière jusqu'à 1 300 mètres (?). Propriétés : anti-diarrhéique, Astringent.
+
+guimauve : Pousse surtout dans zone côtière, source d'eau jusqu'à 300 mètres (plage, source). Propriétés : béchique, émolliente.
+
+houx : Pousse en sous-bois, forêt et clairière jusqu'à 2 000 mètres (jungle). Propriétés : antispasmodique, tonique, fébrifuge.
+
+joubarbe : Pousse dans des ruines, rochers, jusqu'à 2 800 mêtres (montagne). Propriétés : antispasmodique, astringente, émolliente, vulnéraire.
+
+lierre terrestre : Pousse dans les bois, lisières jusqu'à 1 600 mètres (jungle). Propriétés : expectorante, antiseptique, diurétique.
+
+millepertuis : Pousse dans les ruines et lisières jusqu'à 1 600 mètres (clairière). Propriétés : cicatrisante, anti-inflammatoire, sédatif.
+
+myrte : Vit en général dans les maquis, jungles ou garrigues jusqu'à 800 mètres (plage). Propriétés : antiseptique, astringent.
+
+noyer : Pousse surtout dans les forêts denses, jusqu'à 700 mètres (jungle). Propriétés : anti-septique, tonique, vermifuge.
+
+saponaire : Pousse surtout dans les plaines, lisières, collines, jusqu'à 1 600 mètres (?). Propriétés : diurétique, cholérétique.
+
+scabieuse succise : Pousse surtout dans les marais, jusqu'à 2 000 mètres (colline, montagne). Propriétés : expectorante, astringente, dépurative.
+
+serpolet : Vit en général dans les lieux arides jusqu'à 2 500 mètres (désert). Propriétés : antiseptique, antispasmodique, carminatif, hémostatique.
+
+sureau noir : Pousse surtout dans les sous-bois et les ruines, jusqu'à 1 000 mètres (lisière). Propriétés : laxatif, diurétique, adoucissant.
+
+voilà ! bye à plus
+
+--- #6 · msg531855 · Mar 29 Jui 2008, 23:46 · zazaboum (Inahoderi - Avertie pour attitude irrespectueuse)
+Ok, merci. N'oublie pas qu'il ne faut pas encore parler des nouvelles plantes tant que nous n'aurons pas le feu vert d'Omegames.
+
+edit : par contre, je pourrais toujours préparer le texte pour ce moment là et tu peux m'envoyer un MP pour les infos.
+
+--- #7 · msg531953 · Mer 30 Jui 2008, 11:15 · leocorne
+Ok je ne parlerais pas de choses non autorisées par Omegames mais comment sait-on ce qui est autorisé à être divulgué ? Je suis sur 650km depuis peu et je ne connais pas encore toutes les astuces donc s'il y a un endroit où je peux aller voir ce qu'on dire ou non pourrais-tu me le faire savoir stp ? merci d'avance
+A l'avenir je t'enverrai des mp pour être sûre de ne pas dévoiler ce qui n'a pas à l'être !
+merci en tout cas pour l'info car je ne savais pas donc désolée d'avance si j'ai trop parlé lol !
+bye
+
+--- #8 · msg532840 · Jeu 31 Jui 2008, 17:16 · superpigeon (Inahoori)
+Bonjour !
+Alors déjà merci pour ce bestiaire & co vraiment très utile.
+Je voudrais apporter ma petite participation :
+Il m'a été impossible d'utiliser l'action "apater" avec un appat éxotique en lisière (F5).
+Or je cherchais à apater un nasique qui est sensé s'apater à 100% de chances en lisières
+Par contre, dans la jungle (E5) pas de problème l'action appater est apparue et j'ai pu attrapper 4 nasiques coup sur coup.
+
+Voilà, bon, je n'ai pas mis en forme comme c'était demandé, mais en même temps c'était difficilement exprimable en chiffres.
+
+Voilà, j'espère avoir apporté mon petit caillou à l'édifice

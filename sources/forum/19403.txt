@@ -1,0 +1,279 @@
+# [En cours de résolution] Problèmes de lenteur aux alentours de 23h
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=19403.0
+messages: 31 (captures lues : 3)
+
+--- #100 · msg335513 · Sam 08 Déc 2007, 11:27 · titSarthoise (Shaolanana)
+11:27
+
+[Citer]
+
+> Etat HTTP 503 - Cette application n'est pas disponible actuellement
+
+> type Rapport d'état
+
+> message Cette application n'est pas disponible actuellement
+
+> description Le service demandé (Cette application n'est pas disponible actuellement) n'est pas disponible actuellement.
+> Apache Tomcat/5.5.23
+
+edit : 11:29, j'accède à la page d'accueil et me connecte sans problème
+
+edit bis : 12:37, serveur inaccessible.
+
+--- #101 · msg335761 · Sam 08 Déc 2007, 15:57 · gouzdaille (Shaolanom)
+15h50 : ca fait deja 1 heure que rien, ne fonctionne, on s'identifie mais aucune action realisable ! c'etait comme ca ce matin, ce midi...Il y a actuellement 548 personnes de connectées, donc que l'on nous disent pas que c'est l'affluence des joueurs qui bloque : si 500 personne bloquent le serveur, alors il faut changer le serveur : Vtech c'est juste pour les enfants !
+Le pb est de plus en plus fréquent et dure de plus en plus longtemps !
+Je ne sais plus quoi faire...c'est de plus en plus decevant...
+
+--- #102 · msg335767 · Sam 08 Déc 2007, 15:59 · Lline (Bibliothécaire)
+Ce n'est pas l'affluence qui ralentit tout, ce sont les tests effectués depuis quelques jours par l'équipe d'Omegames.
+
+--- #103 · msg335776 · Sam 08 Déc 2007, 16:14 · SEUL (Mokonaka)
+Je veux pas faire mon chiant mais le probleme, il est la:
+
+[image http://img45.imageshack.us/img45/8245/sanstitre2gi4.png]
+
+C'est le chemin que les paquets empruntent pour être transmis du site vers les routeurs des joueurs. (Bon la c est vers mon routeur. ) Il y a un serveur a moitié mort sur la route. Faudrait peut etre contacter l'hébergeur.
+
+--- #104 · msg336298 · Dim 09 Déc 2007, 01:28 · professorX (Cortex de l'archipel)
+Bonsoir,
+
+après 3 jours de check intense (pour pas mettre 1 mois..), on a identifié un point de ralentissement dans le moteur lui-même qui pourrait (et j'utilise le conditionnel) être la cause de ce qu'il se passe depuis quelques semaines.
+On fera un correctif d'ici mardi/mercredi car c'est assez complexe à corriger.
+
+Croyez-nous : si cela vous gêne pour jouer, on en est arrivé à un point où cela nous empêche, nous, de dormir.
+Mais comme on a le souci et l'envie de pousser beaucoup plus loin ce moteur pour vous faire profiter de toute sa puissance, on vous demande juste un peu de patience.
+
+merci.
+
+Profx et Tourix.
+
+--- #105 · msg336454 · Dim 09 Déc 2007, 11:14 · papillon33 (Shaolanom)
+[Citation de: professorX le Dim 09 Déc 2007, 01:28]
+
+> Bonsoir,
+
+> après 3 jours de check intense (pour pas mettre 1 mois..), on a identifié un point de ralentissement dans le moteur lui-même qui pourrait (et j'utilise le conditionnel) être la cause de ce qu'il se passe depuis quelques semaines.
+> On fera un correctif d'ici mardi/mercredi car c'est assez complexe à corriger.
+
+> Croyez-nous : si cela vous gêne pour jouer, on en est arrivé à un point où cela nous empêche, nous, de dormir.
+> Mais comme on a le souci et l'envie de pousser beaucoup plus loin ce moteur pour vous faire profiter de toute sa puissance, on vous demande juste un peu de patience.
+
+> merci.
+
+> Profx et Tourix.
+
+dites-moi Profx, cela vous aide ce qu'a montré Seul ou pas??
+car vous n'en faites même pas cas.. comme si le message était invisible pour vous....
+parce que je trouve sympa que des gens compétents essaient de vous aider...
+car de l'aide.. vous semblez en avoir vraiment besoin.. et même s'il se trompe il faut le lui dire!
+à plus et bon boulot!
+
+--- #106 · msg336529 · Dim 09 Déc 2007, 12:38 · professorX (Cortex de l'archipel)
+Bonjour Papillon,
+
+sans rentrer dans une discussion technique trop complexe, c'est un problème d'architecture logicielle sur lequel nous nous focalisons. C'est un peu comme des vases communicants : ça se remplit d'un côté et ça ne se vide pas assez de l'autre.
+Il ne s'agit pas de problème de compétence, mais plutôt de soucis de montée en charge d'un coup (début d'heure, 23h etc etc) qui oblige à concevoir globalement les choses différemment. Nous avons bien vu le post de Seul, et nous nous focaliserons dessus une fois le correctif apporté si besoin.
+
+Pour la comparaison, imaginez une ville de 1000 habitants, elle a des services adaptés pour 1000 habitants. Si sa population croît rapidement, il y aura tout un tas de problèmes nouveaux qui vont arriver (nettoyages, services sociaux, activités...). Disons qu'on est dans cette phase là : on a ajouté beaucoup de choses au jeu dernièrement, corrigé beaucoup de défauts , donc plus de joueurs, donc des soucis non prévus qui apparaissent (en l'occurrence, un, majeur actuellement, qu'on a maintenant identifié).
+
+Donc oui, l'aide est bienvenue, mais l'important est de traiter chaque point un par un, sinon on ne peut pas savoir exactement quel est l'impact sur le jeu.
+
+Pour ceux qui font les comparaisons avec d'autres jeux web 'plus rapides', sans problème etc etc, nous espérons pouvoir, une fois tous les problèmes résolus, faire partager notre avis sur la question: la complexité du moteur, ses capacités... A l'heure actuelle tout est fossé à cause d'un point précis sur lequel on travaille intensivement.
+
+bien à vous.
+
+--- #107 · msg336621 · Dim 09 Déc 2007, 13:43 · AdelK (Phi-Karaho & talentueuse artiste)
+13h46, 968 connectés, et c'est tout à fait jouable!
+
+--- #108 · msg336624 · Dim 09 Déc 2007, 13:47 · Looping (Dark Moderator)
+Oui, c'est fluide, mais assez souvent, on a "Service Temporarily Unavailable". Mais actualiser fait revenir le jeu sans problème.
+
+--- #109 · msg337040 · Dim 09 Déc 2007, 21:59 · papillon33 (Shaolanom)
+@profx : merci pour ta réponse et sachez que nous avons vu toutes les améliorations apportées et nous les apprécions à leur juste valeur... bon courage et à bientôt!
+
+--- #110 · msg337155 · Dim 09 Déc 2007, 23:16 · Zeery (Inahoderi)
+MAJ ok avec quelques Service Temporarily Unavailable mais ça reste fluide.
+
+--- #111 · msg337316 · Lun 10 Déc 2007, 10:36 · larm229 (Mu-Karaho)
+C'est bon j'ai réussi a me connecter a 10h30
+
+--- #112 · msg337350 · Lun 10 Déc 2007, 11:19 · schumiga (Shaolanana)
+10h45 : Pas de problème de connexion, le jeu est assez rapide.
+
+Par contre, depuis 3 jours, impossible de jouer au mini-jeu où il faut tuer les lapins et les pigeons. Pourtant, j'y arrivais avant. Je suis sous Linux (dernière version) et j'utilise FF.
+
+--- #113 · msg337703 · Lun 10 Déc 2007, 19:15 · Mangoukan
+en ce moment :
+
+[Citer]
+
+> Connexion réinitialisée
+> La connexion avec le serveur a été réinitialisée pendant le chargement de la page.
+> * Le site est peut-être temporairement indisponible ou surchargé. Réessayez plus
+> tard ;
+
+> * Si vous n'arrivez à naviguer sur aucun site, vérifiez la connexion
+> au réseau de votre ordinateur ;
+
+> * Si votre ordinateur ou votre réseau est protégé par un pare-feu ou un proxy,
+> assurez-vous que Firefox a l'autorisation d'accéder au Web.
+
+config : 2 ordi
+vista ou XP
+Firefox
+
+21 h 33 je ne peux toujours pas me connecter
+
+.
+
+--- #114 · msg337971 · Lun 10 Déc 2007, 23:04 · caCtus (Miss Shaolan et MJ des Autres)
+23:03
+
+J'arrive à me connecter, même si c'est un peu long.
+Par contre pour les actions, je tombe souvent sur l'erreur cité juste au-dessus. Un coup de F5 et ça repart, mais ça n'empêche pas de retrouver cette erreur à l'action suivante.
+
+Dans la journée j'ai eu quelques petites fois ce souci, mais en général ça tournait bien.
+Bon courage.
+
+--- #115 · msg337973 · Lun 10 Déc 2007, 23:06 · Zeery (Inahoderi)
+Tout fonctionnait avant 23h mais aprés j'ai des temporary unavailable
+
+--- #116 · msg338051 · Mar 11 Déc 2007, 00:35 · rapadonf (Major Geek)
+Malgré quelques pages innaccessibles, ça a plutôt bien fonctionner entre 22h et minuit, c'est encourageant finalement.
+
+--- #117 · msg338086 · Mar 11 Déc 2007, 03:51 · nounours92
+salut a tous ! he bien pour ma part je suis sur la page de maintenance depuis environ 23h30 ! donc pas d'acces au jeu ! mais la je suppose que cela a une explication meme si j'ignore laquelle ! lol
+
+@++++++ nounours92
+
+--- #118 · msg338087 · Mar 11 Déc 2007, 04:05 · ostral (Inahoori)
+mais maintenant on a une belle page qui nous prévient que le site est en maintenance !
+,et on rame plus en ésperant que ça fonctionne !
+c'est beaucoup plus agréable!!
+
+--- #119 · msg338198 · Mar 11 Déc 2007, 11:17 · pisokel (Shaolanana)
+ils ont pu dire: Merci de patienter quelques heures (ou jours) !!!
+
+Prenez ça comme des encouragements les gars (devs). On vous soutient
+
+Hier depuis 17h: impossible de se connecter
+Aujourd'hui jusqu'à maintenant: en maintenance
+
+Merci
+
+--- #120 · msg338275 · Mar 11 Déc 2007, 13:00 · Looping (Dark Moderator)
+Allez, les enfants, un test grandeur nature !!
+Est-ce que ça rame chez quelqu'un ?
+
+--- #121 · msg338276 · Mar 11 Déc 2007, 13:01 · Zeery (Inahoderi)
+NAN
+
+--- #122 · msg338280 · Mar 11 Déc 2007, 13:07 · ostral (Inahoori)
+c'est franchement trés fluide trés agreable!
+
+STTTOOP!! on touche plus à rien
+
+un pipip OURRAAA!!
+bravo aux dev!!
+
+--- #123 · msg338311 · Mar 11 Déc 2007, 13:34 · Gzu27 (Inahoori)
+Entre le clic et l'action, je compte à peu près 1/2 seconde. Pour moi, c'est tout à fait fluide et très jouable.
+
+(D'ailleur, ma 1/2'' est sans doute dû à ce que j'ai 6 applis d'ouvertes en même temps et que mon PC n'est pas une bête de course non plus. Donc c'est good ici )
+
+Reste plus qu'à voir ce soir vers 23h (entre autre HAHAHA)
+
+--- #124 · msg338329 · Mar 11 Déc 2007, 13:49 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+Ca fait plaisir quand ça tourne comme ça !
+Merci les devs !
+
+--- #125 · msg338331 · Mar 11 Déc 2007, 13:50 · zazaboum (Inahoderi)
+C'est HYPER fluide et toutes les actions et changements de pages se font illico !
+
+--- #126 · msg338341 · Mar 11 Déc 2007, 14:04 · PIQUACHOU (Shaolanana)
+HIP HIP HOURRA bravo les devs , félicitations
+
+--- #127 · msg338344 · Mar 11 Déc 2007, 14:07 · Looping (Dark Moderator)
+A la base, je demandais si ça ramait chez quelqu'un, pas si c'était fluide
+
+Donc, si ça RAME chez quelqu'un merci de le dire ici.
+Par contre, si vous voulez crier votre joie, je vous conseille ce topic [http://forum.650km.com/index.php?topic=19780.0]
+
+Ne me veuillez pas, mais je supprimerai tous les messages de 'youpie ça marche', pour une raison de clarté
+
+--- #128 · msg338832 · Mar 11 Déc 2007, 23:12 · Looping (Dark Moderator)
+Ce message est parfaitement 'normal', ne vous inquiétez pas, les devs sont au courant, comme l'a dit Angelstar ici: http://forum.650km.com/index.php?topic=19780.msg338659#msg338659
+
+Erreur
+L'exception suivante s'est produite : Could not get JDBC Connection; nested exception is com.mysql.jdbc.exceptions.MySQLNonTransientConnectionException: Too many connections class org.springframework.jdbc.CannotGetJdbcConnectionException
+Cause:
+Too many connections
+Trace:
+
+org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:80)
+org.springframework.orm.ibatis.SqlMapClientTemplate.execute(SqlMapClientTemplate.java:165)
+org.springframework.orm.ibatis.SqlMapClientTemplate.queryForObject(SqlMapClientTemplate.java:208)
+com.omegames.kilometres.dao.ibatis.SqlMapActionDao.getAction(SqlMapActionDao.java:68)
+com.omegames.kilometres.service.impl.ActionManagerImpl.getAction(ActionManagerImpl.java:49)
+com.omegames.kilometres.web.jeu.ActionController.handleRequest(ActionController.java:41)
+org.springframework.web.servlet.mvc.SimpleControllerHandlerAdapter.handle(SimpleControllerHandlerAdapter.java:44)
+org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:723)
+org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:663)
+org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:394)
+org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:348)
+javax.servlet.http.HttpServlet.service(HttpServlet.java:690)
+javax.servlet.http.HttpServlet.service(HttpServlet.java:803)
+org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:269)
+org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:264)
+org.acegisecurity.intercept.web.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:107)
+org.acegisecurity.intercept.web.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:72)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:110)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.providers.anonymous.AnonymousProcessingFilter.doFilter(AnonymousProcessingFilter.java:125)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.rememberme.RememberMeProcessingFilter.doFilter(RememberMeProcessingFilter.java:142)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.wrapper.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:81)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.AbstractProcessingFilter.doFilter(AbstractProcessingFilter.java:217)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.logout.LogoutFilter.doFilter(LogoutFilter.java:106)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.context.HttpSessionContextIntegrationFilter.doFilter(HttpSessionContextIntegrationFilter.java:229)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.util.FilterChainProxy.doFilter(FilterChainProxy.java:148)
+org.acegisecurity.util.FilterToBeanProxy.doFilter(FilterToBeanProxy.java:98)
+org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:215)
+org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188)
+org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:210)
+org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:174)
+org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:117)
+org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:108)
+org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:151)
+org.apache.jk.server.JkCoyoteHandler.invoke(JkCoyoteHandler.java:200)
+org.apache.jk.common.HandlerRequest.invoke(HandlerRequest.java:283)
+org.apache.jk.common.ChannelSocket.invoke(ChannelSocket.java:773)
+org.apache.jk.common.ChannelSocket.processConnection(ChannelSocket.java:703)
+org.apache.jk.common.ChannelSocket$SocketConnection.runIt(ChannelSocket.java:895)
+org.apache.tomcat.util.threads.ThreadPool$ControlRunnable.run(ThreadPool.java:685)
+java.lang.Thread.run(Thread.java:595)
+
+--- #129 · msg338834 · Mar 11 Déc 2007, 23:13 · professorX (Cortex de l'archipel)
+oui oui c'est normal.
+
+bon la bonne nouvelle c'est que le problème des lenteurs semble réglé.
+
+pas trop tôt
+
+--- #130 · msg338838 · Mar 11 Déc 2007, 23:16 · Looping (Dark Moderator)
+Yeah Man !!
+
+Sur ce, je ferme ce topic qui n'a, espérons-le, plus raison d'être.
+
+Merci Tourix et ProfX, et les devs inconnus

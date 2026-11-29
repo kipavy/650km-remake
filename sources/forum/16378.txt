@@ -1,0 +1,132 @@
+# [Redondant] Promesses électorales
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=16378.0
+messages: 14 (captures lues : 3)
+
+--- #0 · msg291865 · Sam 13 Oct 2007, 00:24 · phileas
+Bonjour, il s'agit surement d'un bug dû au reset des serveurs, mais contrairement à ce qui était annoncé dans le message d'accueil du 17/09/2007
+
+"Fin du week-end et baisse des coûts en matériaux"
+
+le coût de fabrication d'un hameçon grappin est de 3 hameçons et 5 bobines de fil, au lieu de 3 hameçons et 1 bobine de fil. Bref, il est revenu à son coût initial exorbitant en tôle. Si vous pouviez corriger ça vite, ça m'arrangerait, parce que du coup je dois récupérer 500 tôles au lieu de 100 pour finir mon objectif...
+
+Phileas
+
+PS: après vérification, il en est de même pour toutes les ressources modifiées à ce moment là (hameçons, cuir, toile, casserole, donc si les gens doivent faire des hameçons, c'est le moment, ils sont à 1/2 au lieu de 1/5 en ficelle/os ).
+
+--- #1 · msg291868 · Sam 13 Oct 2007, 00:26 · SEUL (Mokonaka)
+Heu, l event de ce weekend c est sur les bouquins et 2 nouvelles bidouilles trouvables sur l'ile.
+
+JE te conseille de vider ton cache.
+
+--- #2 · msg291869 · Sam 13 Oct 2007, 00:28 · Touki (Inahoderi)
+Seul y'a eu un problème avec les ressources. Tourix fera le nécessaire je pense quand il le pourra.
+
+--- #3 · msg291871 · Sam 13 Oct 2007, 00:30 · phileas
+[Citation de: SEUL le Sam 13 Oct 2007, 00:26]
+
+> Heu, l event de ce weekend c est sur les bouquins et 2 nouvelles bidouilles trouvables sur l'ile.
+
+> JE te conseille de vider ton cache.
+
+Le changement était un changement permanent, jusqu'au reset récent
+donc ça n'a rien à voir avec l'événement de ce weekend, qui est effectivement cool.
+
+Phileas, qui a vidé son cache et te conseille à son tour de cacher ton vide.
+
+--- #4 · msg291885 · Sam 13 Oct 2007, 00:43 · SEUL (Mokonaka)
+AH bon. Pardon. J'ai cru que tu parlais de l'event du weekend dernier. ^^
+
+Sorry
+
+--- #5 · msg291894 · Sam 13 Oct 2007, 01:00 · nounours92
+salut !
+
+en ce concerne le changement des cout de fabrication de certaines bidouilles, j'ai posé la question à looping cet après midi et ce n'est que provisoire ! il suffit de s'armer de patience ! tourix a je pense pas mal de soucis déjà avec le serveur qui bug des la mise a jour ! (trois jours de suite quand même).
+il a déjà été super rapide pour rétablir les comptes qui avaient des soucis cet après midi (dont le mien) donc il va nous falloir être patient et arrêter un peu de râler car de toute façon ça ne règlera pas le soucis plus vite ! surtout qu'il a le droit de dormir aussi !
+moi je dis qu'avec tous les pépins de ces derniers jours, on est pas si mal logé que ça car dans l'ensemble on a réussi à jouer même si on a perdu quelques possibilités de jeu ! mais bon c'est pas la mort non plus !
+bon courage à tourix et au modos qui font ce qu'il peuvent et le font bien je trouve !
+
+@++++++ nounours92
+
+--- #6 · msg291902 · Sam 13 Oct 2007, 02:16 · phileas
+[Citation de: nounours92 le Sam 13 Oct 2007, 01:00]
+
+> donc il va nous falloir être patient et arrêter un peu de râler car de toute façon ça ne règlera pas le soucis plus vite !
+
+Je ne râlais pas, j'attirais juste l'attention des (du?) développeurs sur un changement que j'avais remarqué et dont je pensais qu'il n'avait pas lieu d'être, définition commune d'un bug s'il en est.
+
+[Citation de: nounours92 le Sam 13 Oct 2007, 01:00]
+
+> bon courage à tourix et au modos qui font ce qu'il peuvent et le font bien je trouve !
+
+> @++++++ nounours92
+
+Je suis de tout coeur avec cet encouragement par ailleurs.
+(E)perdument
+P
+
+--- #7 · msg291906 · Sam 13 Oct 2007, 03:02 · nounours92
+salut phileas !
+
+il fallait pas prendre ce que j'ai dit pour toi, j'en suis dsl ! en ce qui concerne ce que tu as dit le bug est déjà référence ! donc ce sera réglé !
+non mon léger coup de gueule s'adresse un peu a ceux qui au travers les topics de ces derniers jours sur les soucis du site se permette de critiquer a tord et a travers sans jamais essayer de comprendre ce qui se passe au niveau des développeurs, et qui critiques par la même tous ceux qui passe leur temps a essayer de les aider tous les jours (choses vu dans d'autres topics) !
+voila pour l'explication dans le texte ! encore dsl pour l'énervement mais bon c'est énervant voir limite pétage de plomb de voir que l'on critique gratuitement !
+
+je veux bien admettre que la suite de plantage serveur est pas marrante (je rappelle que j'en suis aussi victime) mais ça sert a rien de dire tout ce que j'ai pu lire ! au contraire, ce qui peut aider c'est ce que tu as fait, phileas, c'est de signaler ce qui ne va pas ! au moins comme ça, le retour a la normal sera peut être plus rapide et pour le plaisir de tous !
+
+@+++++++ nounours92
+
+--- #8 · msg291920 · Sam 13 Oct 2007, 06:47 · phileas
+[Citation de: nounours92 le Sam 13 Oct 2007, 03:02]
+
+> salut phileas !
+
+> il fallait pas prendre ce que j'ai dit pour toi, j'en suis dsl !
+
+> @+++++++ nounours92
+
+Ouf, l'ours n'est pas fâché après moi...moi qui n'avais pas d'arme, ni de protection, ça tombien bien
+*fait discrêtement passer un pot de miel*
+
+Phileas Frogg
+
+--- #9 · msg291921 · Sam 13 Oct 2007, 07:09 · summers (Mokonahiné)
+Heu moi je me demandais (betement peut etre) si le week de la découverte etait toujours d'actualité du fait des bug qu'il y a eu. Voila donc si un modo pouvait me renseigner la dessus, sa serait sympa merci.
+
+--- #10 · msg291923 · Sam 13 Oct 2007, 07:27 · Black Looping (Dark Moderator)
+[Citation de: phileas le Sam 13 Oct 2007, 00:24]
+
+> Bonjour, il s'agit surement d'un bug dû au reset des serveurs, mais contrairement à ce qui était annoncé dans le message d'accueil du 17/09/2007
+
+> "Fin du week-end et baisse des coûts en matériaux"
+
+> le coût de fabrication d'un hameçon grappin est de 3 hameçons et 5 bobines de fil, au lieu de 3 hameçons et 1 bobine de fil. Bref, il est revenu à son coût initial exorbitant en tôle. Si vous pouviez corriger ça vite, ça m'arrangerait, parce que du coup je dois récupérer 500 tôles au lieu de 100 pour finir mon objectif...
+
+> Phileas
+
+> PS: après vérification, il en est de même pour toutes les ressources modifiées à ce moment là (hameçons, cuir, toile, casserole, donc si les gens doivent faire des hameçons, c'est le moment, ils sont à 1/2 au lieu de 1/5 en ficelle/os ).
+
+Et si vous lisiez un peu les autres sujets de la section bugs, vous auriez remarqué que ce problème à déjà été signalé. Ton sujet doit être au moins le 5ème qui en parle (cherche pas les autres, je les ai effacés).
+
+--- #11 · msg291991 · Sam 13 Oct 2007, 11:52 · hppavillon (Inahoderi)
+Je suis de tout coeur avec phileas. En effet, ceux qui n'ont pas la possibilité de passer leur journée entière sur le forum ne voient pas nécessairement les messages déjà envoyés.
+Un peu de compréhension pour ceux qui ont des tas d'autres choses à faire pour survivre dans la vraie vie serait vraiment bienvenue
+Merci.
+
+[Edit Lline pour éviter les citations à rallonges ;-)]
+
+--- #12 · msg292143 · Sam 13 Oct 2007, 17:23 · Lline (Bibliothécaire)
+C'est aussi pour ça qu'il existe une fonction Recherche, très utile sur le forum notamment pour vérifier si un bug a déjà été signalé (il suffit de se mettre dans la section concernée et de faire une recherche par mot clé...)
+
+--- #13 · msg292512 · Dim 14 Oct 2007, 14:34 · Black Looping (Dark Moderator)
+[Citation de: hppavillon le Sam 13 Oct 2007, 11:52]
+
+> Je suis de tout coeur avec phileas. En effet, ceux qui n'ont pas la possibilité de passer leur journée entière sur le forum ne voient pas nécessairement les messages déjà envoyés.
+> Un peu de compréhension pour ceux qui ont des tas d'autres choses à faire pour survivre dans la vraie vie serait vraiment bienvenue
+> Merci.
+
+> [Edit Lline pour éviter les citations à rallonges ;-)]
+
+Vous avez autre chose à faire que passer votre journée à chercher des sujets dont le titre est choisi de telle manière qu'il laisse le moins d'équivoque possible quant à la nature du sujet qu'il traite ?? Et bien moi j'ai autre chose à faire que de passer tout le temps derrière ceux qui regardent pas, alors merci de votre compréhension !!!

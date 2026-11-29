@@ -1,0 +1,67 @@
+# Scrabble : Préparation d'une nouvelle règle
+
+forum: Tchat & Quizz
+source: http://forum.650km.com/index.php?topic=19422.0
+messages: 7 (captures lues : 1)
+
+--- #0 · msg328084 · Jeu 29 Nov 2007, 19:24 · caCtus (Shaolanana)
+Bonjour à tous.
+
+Après une proposition de Beaugégé, nous (enfin surtout Anakin ) avons réfléchit à l'ajout d'une nouvelle règle concernant le jeu du Scrabble sur le Tchat.
+
+Il se trouve que les meilleurs passent beaucoup de temps sur le jeu, ils ont donc beaucoup d'entraînement et trouvent de longs mots très rapidement. (Ce qui est normal.)
+Hors, pour les débutants qui arrivent sur le jeu, cela peut paraître très décourageant : on met un moment pour trouver un mot de 5-6 lettres, et un habitué surenchérit avec des 10, 11 lettres...
+
+Pour éviter que beaucoup de nouveaux arrivants ne se découragent et abandonnent l'idée de jouer au Scrabble, une règle similaire à ce qui existe déjà sur le Quizz devrait être prochainement ajoutée.
+
+Rappel : sur le Quizz, les joueurs ayant fini dans le top5 sur une semaine ne peuvent pas marquer de points la semaine qui suit. Cela permet aux autres de pouvoir participer et augmenter leur score jusqu'à finir par atteindre le top eux aussi.
+
+Une pénalité est donc prévue pour les joueurs ayant fini dans le top5 du Scrabble la semaine précédente. Ce ne sera peut-être pas exactement le même système que pour le Quizz, c'est encore à la réflexion. Puis une fois cela décidé, il faudra que ça soit codé, donc l'ajout de la règle n'est pas pour tout de suite non plus. C'est encore au stade de l'étude.
+
+Je me doute que les habitués du Scrabble risquent d'être mécontents, mais nous espéront qu'ils comprendront cette décision.
+
+Vous pouvez bien entendu laisser vos avis, voire vos propositions, concernant cette future règle.
+
+Bon Scrabble à tous.
+
+--- #1 · msg328150 · Jeu 29 Nov 2007, 20:11 · k-ro2308
+Bon premier message sur le forum pour vous dire que je suis en faveur de cette idée
+
+Il est vrai que certaines personnes (et c'est tout à leur honneur) ont un niveau bien supérieur au mien (je prend d'ailleur des lecons en les regardant jouer). Mais à coté de cela, les nouveaux n'ont aucune chance de gagner.
+
+L'idée de faire comme sur le quizz (ne pas jouer une semaine sur deux) serait bonne mais:
+
+- sur le quizz, la semaine suivant celle ou l'on a finit dans le top 5, on ne marque pas, mais on a toujours la possibilité de répondre. Je pense qu'il faudrait qu'on ne puisse plus repondre. Enfin que les reponses ne soient pas prises en compte par nos chers robinson et crusoe.
+
+Mais il est vrai que quand je suis arrivée sur le scrabble la premiere fois, j'etais toute heureuse d'avoir pondu un mot de 8 lettres et bon ben voila...
+
+Bonne initiative!
+
+K-ro!
+
+--- #2 · msg328437 · Jeu 29 Nov 2007, 23:39 · valwil
+Alors déjà bonsoir à tous
+Je suis également favorable à cette idée.
+Bon je sais pas trop encore comment vous allez la mettre en place mais je trouve ça plus logique et plus loyal pour tout le monde.
+Je ne suis pas une très bonne joueuse mais étant admin du serveur je suis très présente.
+Par contre ma politique de jeu est avant tout d'aider les nouveaux et je m'efface souvent quand il y a des joueurs sauf si du même niveau.Mais malheureusement tout le monde ne pense pas à faire la même chose ce qui est bien dommage.Donc je pense qu'effectivement si on arrive à trouver un système pour laisser une chance à tous je suis 100% pour
+
+--- #3 · msg328549 · Ven 30 Nov 2007, 11:21 · kiloue
+bonjour a tous , j'ai découvert le scrabble il a environ 1 mois, enfin ce scrabble et je le trouve sympa.Je suis tout a fait d'accord à la mise en place de règles comme sur le quizz mais j'aurais en plus une suggestion, ou plutôt une façon de jouer à soumettre. Voila ,j'ai du mal à comprendre l'état d'esprit des personnes qui "volent" un mot, c a d , rajoute simplement une lettre au mot précédent. Pour ma part et pour d'autres joueurs, il serait plus convenable de l'indiquer au joueur qui aurait"louper" cette lettre(comme un "s" pour le pluriel ou u "e" pour une conjugaison.
+Enfin , on verra ce qu'il en devient mais toujours est il que je continuerai de jouer :p
+bisous
+
+--- #4 · msg328611 · Ven 30 Nov 2007, 12:33 · caCtus (Shaolanana)
+Je suis tout à fait d'accord avec toi Kiloue, c'est une simple question de savoir-vivre... Je ne joue pas souvent au Scrabble, mais j'essaie d'éviter de "voler" les réponses des autres aussi...
+Mais bon, interdire "informatiquement" ces pratiques est impossible... Le tout est de vous entendre entre joueurs et d'essayer de faire comprendre à ceux qui jouent de cette façon que c'est pas génial pour celui qui était en train de chercher à tâtons.
+
+Et en cas d'abus, vous pouvez toujours faire appel au modérateurs, on pourra au moins essayer de "sermoner" la personne en question.
+
+--- #5 · msg328829 · Ven 30 Nov 2007, 17:10 · rikswaiz
+Je suis totalement pour l'idée d'un top5 au scrabble, ça devrait attirer des joueurs.
+En même temps, ce serait sympa si "on" (j'adore faire ça ) pouvait trouver une solution pour les doublons qui apparaissent dans le top10 quand on se paye le coffre (ce qui fait que certains joueurs qui sont dans le top10 n'y apparaissent plus). J'ai cru comprendre que c'était difficile à coder... une solution intermédiaire consisterait à instaurer un top20 comme au quizz, on pourrait alors plus facilement calculer sa position.
+
+J'aurais p'têt dû ouvrir un autre topic pour ça, mais bon, voilà ça me passait par l'esprit juste là maintenant.
+
+--- #6 · msg328849 · Ven 30 Nov 2007, 17:32 · caCtus (Shaolanana)
+On m'a parlé des doublons dans le top oui, j'ai pas tout à fait compris pourquoi ça arrive (je connais pas les règles du Coffre itou ), quand j'ai 5 minutes je me renseignerai là-dessus. Je pense qu'il doit y avoir possibilité de corriger ça quand même...

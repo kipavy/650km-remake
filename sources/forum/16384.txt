@@ -1,0 +1,198 @@
+# [Bug] Connexion impossible
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=16384.0
+messages: 38 (captures lues : 39)
+
+--- #0 · msg291977 · Sam 13 Oct 2007, 11:12 · evelyne (Phi-Karaho)
+Ca vient de chez moi ou bien c'est toujours le bug ?
+Ce matin, ça marchait bien, mais à 11h, plus moyen de me connecter.
+
+--- #1 · msg291979 · Sam 13 Oct 2007, 11:15 · JQuinn
+[Citation de: evelyne le Sam 13 Oct 2007, 11:12]
+
+> Ca vient de chez moi ou bien c'est toujours le bug ?
+> Ce matin, ça marchait bien, mais à 11h, plus moyen de me connecter.
+
+Moi c'est pareil, trop long, j'arrive à rien....
+
+--- #2 · msg291980 · Sam 13 Oct 2007, 11:16 · fabrice.52
+C'est toujours le bug, ca fonctionnait à peu près ce matin mais de nouveau HS. La patience est hélas notre seule option
+
+--- #3 · msg291981 · Sam 13 Oct 2007, 11:19 · Kallisto
+je me demande s'il ya quelqu'un chez Omagames pendant le week-end...
+
+--- #4 · msg291983 · Sam 13 Oct 2007, 11:21 · Dark Irina (Demonic Angel)
+Alors la connexion rame voire ne fonctionne pas, et le week end, Omegames comme vous meme est en week end
+
+Il faudra attendre gentiment lundi, sans ouvrir 50 topics, merci
+
+--- #5 · msg291990 · Sam 13 Oct 2007, 11:50 · 01boulder01 (Inahoori)
+Ce n’est vraiment pas de bol, à chaque fois que je me connecte, le jeu ne fonctionne pas, et sur le forum, je vois qu’il fonctionnait peut de temps avant.
+Et cela depuis trois jours, pas moyen de jouer, pas moyen de gratter mes cartes, rien.
+
+Patience, patience, pour une fois que je suis en week-end, si en plus il faut attendre jusqu’à lundi….. Et le week-end Event…
+
+Juste pour dire que j’ai pas de chance, et malgré tout, j’adore ce jeu et je souhaite tout de bon à tous ceux qui s’occupe du jeu, de cet excellent jeu, même si parfois il y a des bugs.
+
+Salutations et bonne continuation.
+
+Sur ce, m’en vais faire un tour au champignons.
+
+--- #6 · msg292001 · Sam 13 Oct 2007, 12:06 · evelyne (Phi-Karaho)
+Je suis rassurée que ce soit un bug. Nous sommes donc tous logés à la même enseigne.
+Bon courage aux développeurs. Qu'ils se reposent bien ce week-end, car ils ont du boulot qui les attend lundi, les pauvres.
+Faut pas râler, c'est un jeu GRATUIT, on ne le répète pas assez.
+Bon week-end à tous, même sans notre île préférée.
+
+--- #7 · msg292006 · Sam 13 Oct 2007, 12:12 · Xacier1
+c est moi ou ça rebug de nouveau ?
+
+--- #8 · msg292008 · Sam 13 Oct 2007, 12:17 · hppavillon (Inahoderi)
+L'île est comme l'étoile de Brel : inaccessible
+
+--- #9 · msg292019 · Sam 13 Oct 2007, 12:41 · trojan
+bonjour la bidouille ne marche pas, je vous envoie les elements
+-windows XP
+-internet explorer 6
+-orange
+-trojan
+-impossible d'afficher la page
+
+--- #10 · msg292023 · Sam 13 Oct 2007, 12:57 · babyboop (Inahoderi)
+voila je sais pas pourquoi mais depuis ce matin je ne peux plus me connecter au jeu c'est trop horrib je loupe ma recherche de livres
+
+--- #11 · msg292030 · Sam 13 Oct 2007, 13:14 · ellea08 (Shaolanana)
+J'ai essayé comme indiqué
+vidé le cache etc... j'ai même fait disc cleaner et redemarrer mon pc
+ajouté : 91.121.124.44 650km.com
+91.121.124.44 www.650km.com [http://www.650km.com]
+213.186.33.18 forum.650km.com
+
+à windows/host/drivers/(..)
+rien
+alors windows XP2
+firefox2.02
+numericable
+ellea08
+impossible d'afficher la page( le seveur met trop de temps à repondre)
+
+--- #12 · msg292039 · Sam 13 Oct 2007, 13:24 · Dark Irina (Demonic Angel)
+Alors, c'est pour tout le monde la meme chose, et au vu du probleme, c'est le serveur qu'il faut incriminer, odnc voilà, il faut prendre son mal en patience
+
+--- #13 · msg292059 · Sam 13 Oct 2007, 13:41 · Angelstar (Grand stratéguerre de l'archipel)
+notre hebergeur à un problème sur l'ensemble de ses réseaux (OVH) ce qui nous cause les soucis actuels.
+Nous tentons de notre côté de trouver une solution de dépannage en attendant qu'ils règlent leurs soucis.
+Actuellement le jeu est coupé afin de travailler "off" tranquillement, dès que nous avons des avancées vous serez prévenu ici.
+
+--- #14 · msg292067 · Sam 13 Oct 2007, 14:13 · shagar (Inahoderi)
+Si c'était possible de nous donner des infos sur les progrès, avec une "projection" de la reprise, cela pourrais nous permettre de savoir combien de temps, on va attendre, sans rester bêtement devant son ordi, a pas oser bouger, de peur de louper la reprise. Puis, ça maintiendrai l'espoir, a défaut de brûler des cierges ou de l'encens pour vous porter des ondes positives dans vos efforts de forcenés du clavier. Bon courage à vous, mais si on râle parfois, c'est que le jeu est trop prenant, d'où la frustration de l'attente. En fait chaque fois qu'on râle qu'on peut pas jouer, c'est un compliment sur la réalisation du jeu.
+
+--- #15 · msg292069 · Sam 13 Oct 2007, 14:21 · Jack Sparrow (ComMODOre grillé d'Inaho)
+La meilleure solution pour se retrouver avec une floppées de plaintes c'est de s'avancer à donner une date de retour à la normale sans justement pouvoir l'évaluer. Il se trouve que ça dépend de l'hébergeur et que nous ne pouvons pas de toute façon faire autre chose que pronostiquer sur l'heure de retour, du coup tu n'auras pas ce genre d'informations.
+
+On a tout à perdre à annoncer quelques choses qui ne dépends pas de nous
+
+Donc pas d'autres solutions que de passer de temps en temps voir s'il y a du nouveau
+
+--- #16 · msg292075 · Sam 13 Oct 2007, 14:37 · rapadonf (Major Geek)
+Si si il y a bien eu des nouveaux, et même 9 pour le moment !
+(c'est le nombre de nouveaux forumeurs inscrits aujourd'hui)
+
+A vous le studio (Omegame bien sur).
+
+--- #17 · msg292076 · Sam 13 Oct 2007, 14:39 · crapaud07 (Inahoderi)
+moi , je viens de reussir a me connecter ! ya a peine 2 minutes !
+alors bon jeu
+
+--- #18 · msg292077 · Sam 13 Oct 2007, 14:40 · rapadonf (Major Geek)
+Connection possible, ils sont vraiment trop fort chez OMEGAME (on t'aime)
+
+--- #19 · msg292078 · Sam 13 Oct 2007, 14:40 · Angelstar (Grand stratéguerre de l'archipel)
+voilà donc ce qui est prévu :
+
+- le jeu est de nouveau fonctionnel totalement.
+- Il sera sous surveillance tout le week-end
+- chaque nuit une équipe de surveillance est prévue pour pallier à tout disfonctionnement du serveur
+- Dès dimanche soir des tests de maintien de l'activité seront mis en place pour automatiser certaines tâches
+- Dès lundi une enquête sera ouverte pour verifier l'état des lieux des capacités de notre hebergeur à nous informer le plus rapidement possible sur des disfonctionnement eventuels.
+
+L'évennement est prolongé jusqu'au mardi 16 octobre 12h00.
+
+--- #20 · msg292080 · Sam 13 Oct 2007, 14:41 · Dark Irina (Demonic Angel)
+Dsi Angel, y'a moyen de faire cette annonce sur la page d'accueil du jeu ?
+
+--- #21 · msg292085 · Sam 13 Oct 2007, 14:52 · AdelK (Phi-Karaho)
+Bon ben moi je voulais juste dire un grand merci à Angelstar pour sa disponibilité... Je crois que plus personne ne peut dire que vous ne prenez pas soin de vos joueurs!
+
+--- #22 · msg292087 · Sam 13 Oct 2007, 14:54 · Angelstar (Grand stratéguerre de l'archipel)
+DI c'est fait
+
+y'a des gens qui ont dit qu'on prenait pas soins de vous?
+
+--- #23 · msg292088 · Sam 13 Oct 2007, 14:55 · SEUL (Mokonaka)
+Super merci.
+
+Mais en Francais, on ecrit "connexion" et non "connection". (Vous avez vu, notre Angel de compet est bilingue. )
+
+Vous êtes vraiment la meilleur equipe de jeu en ligne qu'on puisse trouver. Vous êtes toujours présent en cas de souci et vous êtes toujours a l'ecoute des joueurs.
+
+--- #24 · msg292090 · Sam 13 Oct 2007, 15:00 · Dark Irina (Demonic Angel)
+T'es trop fort gegel, merci
+
+--- #25 · msg292099 · Sam 13 Oct 2007, 15:18 · shagar (Inahoderi)
+merci pour la connexion, et merci pour les infos, je trouve très sympa que l'on soit informés sur les pannes et les solutions, idem pour le petit reportage sur le salon, c'était bien fait. Encore merci.
+
+--- #26 · msg292124 · Sam 13 Oct 2007, 16:25 · lody_kun (Mu-Karaho)
+Merci pour la disponiblité et les efforts pour le maintien du serveur, On n'en demandait pas tant bon courage pour la suite des évênements.
+un fan de plus en plus fan
+
+--- #27 · msg292130 · Sam 13 Oct 2007, 16:35 · kinphil
+Bonjour, c'est la première fois que je poste! Ce jeux est vraiment très attachant, et c'est quand ça bloque que l'on s'en rend vraiment compte! Merci pour le we spécial livre, je suis bloqué depuis 1 mois à cause de ce satané manuel de survie N3: j'espère que les programmateurs ont bien augmenté leur probabilité de découverte! Nous communiquerez-vous un jour un tableau avec les %? (histoire de déprimer...!)
+Donc bon jeu à tous et merci pour le travail effectué par les administrateurs!
+
+--- #28 · msg292135 · Sam 13 Oct 2007, 16:44 · Angelstar (Grand stratéguerre de l'archipel)
+salut kinphil
+non, il y a des choses qui ne vous seront jamais transmis, le % de trouvaille des livres en fait parti
+
+Sachez toutefois que plus le livre est haut en niveau et plus il est difficile à trouver, certains ne sont d'ailleurs trouvable qu'a certains endroit comme les ruines par exemple.
+
+Bon jeu
+
+--- #29 · msg292301 · Sam 13 Oct 2007, 23:21 · nan49230
+Depuis ce matin, je n'arrivais pas à me connecter. Ce soir, enfin ça marche !!!!
+Par contre, grosse déception au moment du jeu, ça rame un max pour les déplacements et les demandes d'actions, quant au tichet, impossible de le gratter... en plus on me dit que je n'en ai plus ?
+Bon courage pour la suite, ce n'est pas gagner.
+Au revoir.
+
+--- #30 · msg292302 · Sam 13 Oct 2007, 23:24 · shagar (Inahoderi)
+comme vous voulez surveiller ce qui ce passe la nuit, a savoir que j'ai pu me connecter a 23 h 15, mais quasiment impossible de me déplacer, j'ai cru passer la nuit hors de mon campement, difficultés aussi pour ramasser des objets ou chasser... En espérant que ça vous serve à quelque chose...
+
+--- #31 · msg292316 · Dim 14 Oct 2007, 00:39 · Abfab
+A signaler qu'un truc bizarre vient de m'arriver, j'étais en H1 et je me suis comme par magie retrouvé téléporté en I9 ... si il y a eu une restauration quelconque pendant que j'étais connecté pas de problème, mais dans le cas contraire je crois qu'il y a un problème quelque part
+
+--- #32 · msg292322 · Dim 14 Oct 2007, 01:15 · Angelstar (Grand stratéguerre de l'archipel)
+pas a ma connaissance, je transmet ces informations au services techniques pour une vérifiaction en début de semaine.
+
+--- #33 · msg292325 · Dim 14 Oct 2007, 01:18 · rapadonf (Major Geek)
+es-tu sur de ne pas avoir cliqué plusieurs fois sur la flêche de déplacement ne voyant pas ton perso bougé ?
+
+--- #34 · msg292326 · Dim 14 Oct 2007, 01:25 · markal (Inahoori)
+moi même en cliquant comme un dingue il m'a fallu 40 minutes pour user toute mon énergie juste en me déplaçant.
+
+pour jouer je fais une action, je déconnecte, je reconnecte et je recommence la manoeuvre.
+
+donc pour mes autres persos, j'ai juste gratté le ticket.
+
+--- #35 · msg292759 · Dim 14 Oct 2007, 20:21 · johnny-hama (Shaolanom)
+ben moi c'est de nouveau un problème de connections sa remarché jusqu'a aujourd'hui mais maintenant depuis 20h c'est "impossible de se connecter" voila je sais pas si c'est tous le monde pareil mais merci de me tenir d'avantage au courant bon jeu a tous...
+
+--- #36 · msg292780 · Dim 14 Oct 2007, 20:42 · sharks2001 (Shaolanom)
+Effectivement cela a replanté peu avant 20h et donc pas d'évolution des comptes à 20h
+
+On dirait bien que la situation n'est pas stabilisée.
+
+--- #37 · msg292785 · Dim 14 Oct 2007, 20:44 · nounours92
+le jeu est de nouveau accessible !
+
+@+++++++ nounours92

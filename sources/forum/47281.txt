@@ -1,0 +1,53 @@
+# [Annonce] Week-end du 29 et 30 Novembre... & prolongations
+
+forum: Les signaux de fumée
+source: http://forum.650km.com/index.php?topic=47281.0
+messages: 5 (captures lues : 7)
+
+--- #0 · msg605153 · Ven 28 Nov 2008, 18:58 · caCtus (Miss Shaolan)
+Bonsoir.
+
+Voici un message de l'équipe de Powanet (le réseau qui héberge les salons #650km) :
+
+[]
+
+> Nous allons procéder a une migration de serveur le weekend du 29 et 30 Novembre. Cette migration vise le serveur de ZoneVirtuel uniquement. Merci de vous connecter uniquement au serveur de Paris Pour les prochains jours! Pour les applets : http://applets.powanet.free.fr/paris/ Merci !
+
+Le serveur ZoneVirtuel étant celui que vous joignez via le site 650km.com, vous risquez de rencontrer des problèmes de connexion durant le week-end.
+Deux solutions s'offrent à vous :
+
+-Rejoindre la page http://applets.powanet.free.fr/paris , vous atterrirez sur le réseau. Tapez ensuite une des ces commandes pour joindre les canaux 650km :
+
+/join #650km
+/join #650km-quizz
+/join #650km-scrabble
+-Télécharger le script 650 à cette adresse :
+http://forum.650km.com/index.php?topic=16689.msg295702#msg295702
+
+Robinson étant hébergé sur le serveur ZoneVirtuel, je pense que le quizz sera hors-service le temps de la migration. Je préciserai l'info dès que j'aurais contacté les administrateurs (ou qu'on aura constaté la chose ). (*Edit : c'est confirmé. ^^)
+
+Espérons que les perturbations seront de courte durée, néanmoins j'imagine que cette migration a pour but de mettre fin aux fréquentes pannes du serveur.
+
+--- #1 · msg606437 · Dim 30 Nov 2008, 16:02 · caCtus (Miss Shaolan)
+Le quizz ne fonctionne donc pas, ce qui peut causer un léger décalage dans la fin de la semaine.
+
+Comme je dois remettre le quizz à zéro manuellement, et que je ne peux pas le guetter toute la nuit, il est possible que la fin de la semaine ait lieu seulement Lundi dans la journée (si Robinson est revenu d'ici là).
+
+Merci de votre compréhension.
+
+--- #2 · msg608666 · Mer 03 Déc 2008, 20:15 · caCtus (Miss Shaolan)
+Bonsoir,
+
+Robinson est revenu, mais d'après ce qu'on m'a décrit, il a un peu perdu la boule...
+
+Je suis vraiment désolée de vous dire qu'il va falloir attendre ce week-end pour que je regarde ça, je suis complètement débordée en ce moment (même pour cette "urgence").
+A moins que Bourikette ou Rikswaiz n'aient le temps de s'y coller et de contacter ZeroCool.
+
+Toutes mes excuses, Vendredi soir 20h30 je bosse dessus si ça n'est pas réglé!
+
+--- #3 · msg608691 · Mer 03 Déc 2008, 20:55 · Bourikette (Shaolanana)
+Vu avec Zerocool, ça remarche!
+ça ne m'aura couté qu'un pv hot! Pfiou, qu'est c'que j'ferai pas pour les users
+
+--- #4 · msg608699 · Mer 03 Déc 2008, 21:03 · caCtus (Miss Shaolan)
+OK nickel, merci.

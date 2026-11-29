@@ -1,0 +1,86 @@
+# Roses mal effacées?
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=70469.0
+messages: 17 (captures lues : 4)
+
+--- #0 · msg923320 · Lun 28 Fév 2011, 09:09 · micfred (Inahoori)
+En cherhant des plantes sur les ruines,une fois sur 4 ou 5 actions, j'ai:
+
+groovy.lang.MissingMethodException: No signature of method: java.lang.Boolean.call() is applicable for argument types: (script1298868436288$_run_closure1) values: {script1298868436288$_run_closure1@39be112e}
+
+--- #1 · msg923550 · Mar 01 Mar 2011, 01:58 · dine72 (Phi-Karaho)
+J'ai le même type de message
+[]
+
+> groovy.lang.MissingMethodException: No signature of method: java.lang.Boolean.call() is applicable for argument types: (script1298868541922$_run_closure1) values: {script1298868541922$_run_closure1@48ab28d2}
+
+dans la jungle ou je ne trouve plus de noyer depuis la fin des roses. On dirait que c'est ce message qui s'affiche chaque fois que ca pourrait en etre... alors que j'ai toutes les autres plantes, houx, lierre et muguet...
+et l'energie n'est pas décomptée dans ce cas là comme si l'action n'était pas prise en compte???
+
+--- #2 · msg923572 · Mar 01 Mar 2011, 08:08 · micfred (Inahoori)
+Sur les cases montagnes les scabieuses semblent aussi avoir disparues pour les memes motifs
+
+--- #3 · msg923576 · Mar 01 Mar 2011, 10:51 · abel.fer (Inahoori)
+Donc ça doit être pareil pour tout le monde, pas facile quand 2 de mes survivants recherche du noyer
+
+--- #4 · msg923972 · Jeu 03 Mar 2011, 04:35 · dine72 (Phi-Karaho)
+Juste pour savoir si ces soucis ont été pris en compte car je suis comme abel.fer, objectif noyer... Merci
+
+--- #5 · msg924015 · Jeu 03 Mar 2011, 10:50 · blutch (Mokonaka)
+Idem pour moi sur Mokona :
+
+"groovy.lang.MissingMethodException: No signature of method: java.lang.Boolean.call() is applicable for argument types: (script1298986066744$_run_closure1) values: {script1298986066744$_run_closure1@34c4c643}"
+
+--- #6 · msg924044 · Jeu 03 Mar 2011, 13:22 · folkoch (Inahoori)
+Message identique pour moi avec un objectif scabieuse
+
+--- #7 · msg924297 · Ven 04 Mar 2011, 10:00 · diagono
+idem pour moi. plus de scabieuse. pas évident de réaliser un objectif...
+
+groovy.lang.MissingMethodException: No signature of method: java.lang.Boolean.call() is applicable for argument types: (script1298986094804$_run_closure1) values: {script1298986094804$_run_closure1@316cf364}
+
+--- #8 · msg924454 · Ven 04 Mar 2011, 15:01 · Psikopat (Shaolanom)
+Je pense qu'il n'est pas nécessaire de signaler chaque fois qu'on le rencontre. Le problème est général et est bien signalé.
+
+--- #9 · msg924705 · Sam 05 Mar 2011, 07:04 · meninwhite (Inahoori)
+Oui mais ca commence à faire long !!!!
+
+Même message de mon côté :
+
+groovy.lang.MissingMethodException: No signature of method: java.lang.Boolean.call() is applicable for argument types: (script1298986066744$_run_closure1) values: {script1298986066744$_run_closure1@79846f2f}
+
+--- #10 · msg924715 · Sam 05 Mar 2011, 09:56 · djividior (Shaolanom)
+Je plussoie aussi, ça fait une semaine, et l'équipe semble active, puisqu'un autre concours est lancé ainsi que les challenges communautaires, donc j'ai du mal à voir pourquoi le problème des roses, qui ne semble pas trop difficile traine 1 semaine ?
+
+On verra lundi
+
+--- #11 · msg925078 · Lun 07 Mar 2011, 17:02 · micfred (Inahoori)
+pas de nouvelles!
+Il me manque 3000 scabieuses pour un de mes perso! HELP!!
+comme le concours est fini, j'aurai bien aimé reprendre mon petit ramassage
+
+--- #12 · msg925082 · Lun 07 Mar 2011, 17:29 · abel.fer (Inahoori)
+Moi aussi j'aimerais bien pouvoir reprendre
+Depuis une semaine, seul les trocs nous aide....c'est sur à ce rythme là faut pas compter changer de niveau rapidement
+
+--- #13 · msg925630 · Jeu 10 Mar 2011, 06:51 · meninwhite (Inahoori)
+Toujours pas réglé les enfants !!!
+
+--- #14 · msg926243 · Sam 12 Mar 2011, 12:54 · JaneDoe92
+Argh plus d'une semaine maintenant...
+
+--- #15 · msg926684 · Lun 14 Mar 2011, 17:16 · dine72 (Phi-Karaho)
+Aurait-on été oublié?
+
+Juste pour signaler que c'est pareil aussi pour le sureau sur les ruines...
+
+--- #16 · msg926688 · Lun 14 Mar 2011, 17:39 · micfred (Inahoori)
+[Citation de: dine72 le Lun 14 Mar 2011, 17:16]
+
+> Aurait-on été oublié?
+> color]
+
+Je me fais la meme reflexion, on est à 2 semaines et rien, pas le moindre petit mot sur le topic genre: "on s'en occupe"
+
+Les interressés se donnent-ils la peine de regarder la section bug?

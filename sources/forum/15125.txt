@@ -1,0 +1,32 @@
+# £ [En cours de résolution] Problème page troc (page des ressources)
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=15125.0
+messages: 7 (captures lues : 2)
+
+--- #0 · msg277788 · Sam 22 Sep 2007, 10:38 · jack shepard (Inahoori)
+il y a certain de mes amis avec lesquelles je n'arrive pas a proposer un troc malgrés que j'ai des trocs disponnibles.la page se bloque en cours de telechargement?
+
+--- #1 · msg277790 · Sam 22 Sep 2007, 10:42 · Lline (Bibliothécaire)
+Se bloque, c'est à dire? Rien ne s'affiche?
+
+--- #2 · msg277792 · Sam 22 Sep 2007, 10:44 · Marsue51 (Mokonahiné et Noveliste du mois)
+Si c'est le même problème que moi il faut descendre sur la page c'est bien affiché mais en dessous...
+
+--- #3 · msg286521 · Jeu 04 Oct 2007, 15:32 · Lline (Bibliothécaire)
+Et si ça le fait avec tous les amis... parce que si y'a juste une partie qui s'affiche il se peut qu'il s'agisse d'amis qui n'ont pas de ressources (genre... des zombies quoi ) et dans ce cas, forcément, leurs ressources ne s'affichent pas...
+
+--- #4 · msg287881 · Dim 07 Oct 2007, 11:28 · smach34 (Inahoori)
+Voila j'ai aussi un probleme pour envoyer des troc quand je clique sur proposer un troc.
+Ma page charger reste avec chargement de la page en cours.. Et rien ne s'affiche..
+J'ai essayé de rafraichir,plusieur fois, vider le cache et les cookies. Et avec different amis, le probleme de chargement reste identique.
+
+Mais je remarque que je ne suis aps le seul.
+
+--- #5 · msg288034 · Dim 07 Oct 2007, 19:03 · Marsue51 (Mokonahiné et Noveliste du mois)
+Attention smach34, comme dis plus haut, j'ai le même problème mais moi c'est parce que les formulaires sont plus bas dans la page, j'ai "chargement en cours" et en dessous les trocs.
+
+--- #6 · msg288165 · Dim 07 Oct 2007, 21:59 · smach34 (Inahoori)
+moi non impossible de les afficher avec IE6
+
+Par contre avec firefox ca marche du feu de dieu...

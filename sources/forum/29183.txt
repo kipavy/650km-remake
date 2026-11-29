@@ -1,0 +1,35 @@
+# Vous avez déjà... une action en cours.
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=29183.0
+messages: 7 (captures lues : 2)
+
+--- #0 · msg415305 · Lun 10 Mar 2008, 20:53 · vaniya (Inahoderi)
+Bonsoir !
+
+Loin de moi l'idée de jouer la carte de la redondance, mais je ne comprends pas que cette action persiste a apparaitre alors que je n'ai absolument pas cliqué comme une malade sur ma souris . Même quand je me déplace ça m'affiche ça. Aujourd'hui c'est peut être normal avec la maintenance etc... mais tous les jours, notamment de 23h à minuit c'est assez répétitif. normal ou pas ? ou j'ai peut être rater un topic... dans ce cas je m'en excuse. Bonne soirée
+
+--- #1 · msg415307 · Lun 10 Mar 2008, 20:57 · OL69- (Inahoori)
+C'est quand le serveur est sur-fréquenté je pense !
+
+... ça me le fait aussi souvent à la MAJ !
+
+--- #2 · msg415321 · Lun 10 Mar 2008, 21:12 · vaniya (Inahoderi)
+ok mais bon du coup la page "vous avez déjà une action en cours" n'a aucun rapport. enfin c'est pas bloquant mais ça oblige en gros à se déconnecter et se reconnecter 40 fois pour faire chaque action... bon ok je commence à passer pour une râleuse j'arrête
+
+--- #3 · msg415332 · Lun 10 Mar 2008, 21:22 · Looping (Evil Moderator)
+En fait, quand le serveur rame vraiment fort (ce qui semble être le cas ce soir), alors, même un seul clic peut amener ce message.
+
+Que ça rame entre 23h et minuit, c'est depuis longtemps, mais là il faut avouer qu'à cette heure-ci, c'est étrange. Enfin, je suppose que c'est la conséquence du fait que les devs sont en train de chercher une solution au gros bug du WE (enfin, j'en sais pas plus )
+
+--- #4 · msg415371 · Lun 10 Mar 2008, 22:05 · vaniya (Inahoderi)
+Merci de ta réponse et ça ne gâchera pas mon plaisir de toute façon
+
+--- #5 · msg415893 · Mar 11 Mar 2008, 16:54 · Tourix (Élu plus belle paire de fesses 2008)
+C'est exactement ça, c'est simplement l'effet de la surcharge des serveurs quand il y a du monde.
+
+Nous essayons évidemment d'optimiser les traitements mais quand il y a du monde, il y a du monde...
+
+--- #6 · msg415955 · Mar 11 Mar 2008, 17:30 · evelyne (Phi-Karaho)
+Ca me l'a fait aussi, tout de suite.
+J'ai créé un post pour un souci de troc et je n'ai pas eu de réponse. Vous voulez bien regarder mon (petit) problème. Merci

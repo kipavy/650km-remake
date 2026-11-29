@@ -1,0 +1,70 @@
+# Messages des mini-events
+
+forum: Aide et foire aux questions (FAQ)
+source: http://forum.650km.com/index.php?topic=29743.0
+messages: 12 (captures lues : 2)
+
+--- #0 · msg420878 · Lun 17 Mar 2008, 12:14 · Orq64 (Inahoori)
+Quelqu'un peut me dire pourquoi je n'arrive pas à lire ces phrases dans la bannière ?
+J'ai suivi les conseils de caCtus donnés dans un autre topic qui est fermé : j'ai cherché dans options et un peu partout, je n'ai rien trouvé concernant ce problème d'affichage.
+Adobe est bien installé et je suis sous IE.
+
+--- #1 · msg420880 · Lun 17 Mar 2008, 12:15 · maya97 (Inahoderi)
+[Citation de: Orq64 le Lun 17 Mar 2008, 12:14]
+
+> Quelqu'un peut me dire pourquoi je n'arrive pas à lire ces phrases dans la bannière ?
+> J'ai suivi les conseils de caCtus donnés dans un autre topic qui est fermé : j'ai cherché dans options et un peu partout, je n'ai rien trouvé concernant ce problème d'affichage.
+> Adobe est bien installé et je suis sous IE.
+
+Il semble que sous IE6 on ne puisse pas les voir, pas de problèmes sous mozilla par contre.
+
+--- #2 · msg420883 · Lun 17 Mar 2008, 12:17 · micfred (Inahoori)
+sur la page d'accueil, quand tu vas dans options tu ne les aurais pas désactivées par hasard un jour pour aller plus vite?
+
+--- #3 · msg420886 · Lun 17 Mar 2008, 12:20 · maya97 (Inahoderi)
+[Citation de: micfred le Lun 17 Mar 2008, 12:17]
+
+> sur la page d'accueil, quand tu vas dans options tu ne les aurais pas désactivées par hasard un jour pour aller plus vite?
+
+Si c'est pour moi, non non, je n'ai jamais rien désactivé. Il y a également longtemps que je ne vide plus les caches, et les évents fonctionnent toujours pour moi.
+
+--- #4 · msg420890 · Lun 17 Mar 2008, 12:26 · Orq64 (Inahoori)
+Moi non plus, je n'ai rien désactivé. D'ailleurs, c'est où que tu les actives/désactives ?
+
+--- #5 · msg421167 · Lun 17 Mar 2008, 17:55 · BABETTE94550 (Inahoderi)
+dans la page jeu options
+
+--- #6 · msg421172 · Lun 17 Mar 2008, 17:57 · caCtus (Miss Shaolan)
+Effectivement, ça ne marche toujours pas sous IE6.
+Par contre si tu peux faire une mise à jour d'où tu es Orq (je dis ça au cas où c'est au boulot...), sous IE7 ça fonctionne.
+
+--- #7 · msg421183 · Lun 17 Mar 2008, 18:06 · melvin81 (Inahoderi)
+Et bien moi je suis sous IE7 et les petits messages sont les mêmes depuis vendredi
+
+--- #8 · msg421187 · Lun 17 Mar 2008, 18:09 · Orq64 (Inahoori)
+Merci maya et caCtus. Je pense que ça vient sûrement de là alors.
+Je ne sais pas si une mise à jour vers IE7 est possible, car c'est au boulot en effet.
+Je verrai donc demain.
+
+En revanche, de chez moi donc avec IE7, à l'instant je n'ai que les anciennes phrases :
+"mais pourquoi tout le monde..."
+"forcément..."
+"ça grouille par ici"
+
+J'ai pourtant supprimé cookies et fichiers temporaires.
+
+Est-ce qu'il y a quelqu'un à qui cela est déjà arrivé ?
+
+--- #9 · msg421251 · Lun 17 Mar 2008, 18:39 · caCtus (Miss Shaolan)
+Je suis sous Firefox, en général si les messages ne changent pas, je force l'actualisation et ça marche.
+
+Mais pas ce soir... Peut-être que les anciens ont été remis entre le temps où j'ai lu le topic et le moment où je suis allée voir sur le jeu? Sais pô...
+
+--- #10 · msg421288 · Lun 17 Mar 2008, 18:51 · mrbacardi (Shaolanom)
+Peut-être essayé un CTRL+F5.
+
+Pour info, avec FFX sous Ubuntu (et gnash pour le flash), les messages ne marchent pas...
+
+--- #11 · msg421296 · Lun 17 Mar 2008, 18:54 · Orq64 (Inahoori)
+Ca y est, j'ai réussi à voir le premier des tous nouveaux, celui de l'élu qui pourra de l'aide trouver.
+Et sans rien faire de plus...

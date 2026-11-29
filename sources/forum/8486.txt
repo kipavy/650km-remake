@@ -1,0 +1,80 @@
+# [V2 résolu - à supp] Artefact Durée illimitée le retour
+
+forum: Bugs V2 Résolus
+source: http://forum.650km.com/index.php?topic=8486.0
+messages: 15 (captures lues : 7)
+
+--- #0 · msg206790 · Jeu 07 Jun 2007, 20:56 · pierni
+j ai trouvé le livre de couture pour fabriquer le tee-shirt et le pantalon simple et je ne l ai pas reçu et ne peut donc plus avancer dans le jeu merci de me dire comment je doit faire
+
+--- #0 · msg207854 · Sam 09 Jun 2007, 11:24 · BigPask
+Sorry.... j'ai pas trop suivi ces derniers jours......... Honte à moi!!
+
+Par contre, j'ai un bug et je ne sais pas où le mettre car les post sur le sujet ont été fermé. Dis moi si je dois créer un nouveau post:
+dans le campement, j'ai 2 evolutions du même type qui apparraissent: la barriere en bois et le muret en pierre. Je pense que c'est pas trop normal même s'il ny a plus le systeme de niveau, non??
+
+@+
+
+--- #0 · msg208079 · Sam 09 Jun 2007, 22:54 · maya97 (Inahoderi)
+Je m'excuse par avance de rouvrir le topic de Pias mais ma boîte d'asticot équipée depuis plus de 3 jours indique toujours 70 heures d'utilisation et ma boîte de croquettes pour chien équipée depuis au moins 2 jours m'offre encore 117 heures d'utilisation.
+Désolé Philouz bug non résolu
+
+--- #1 · msg206906 · Jeu 07 Jun 2007, 23:13 · Michel Delamarne (Inahoori)
+Bug déjà signalé : voir ici [http://forum.650km.com/index.php/topic,7638.msg200415.html#msg200415]
+Toujours penser à lire le topic [Bugs V2] RECAPITULATIF [http://forum.650km.com/index.php/topic,7638.0.html] avant de poster un bug !
+
+Sinon il n'y a rien à faire sinon attendre que le bug soit corrigé :
+et puis une version béta c'est fait pour tester et dénicher les erreurs et non pas pour jouer ...
+Cela dit merci d'avoir pris le temps de venir sur le forum !
+
+--- #1 · msg207855 · Sam 09 Jun 2007, 11:27 · DragoonWise (Inahoori)
+Ce sont deux installations différentes, ce n'est pas un bug.
+
+--- #1 · msg208091 · Sam 09 Jun 2007, 23:14 · Lline (Bibliothécaire)
+Maya, c'est résolu pour tous les artefacts équipés à partir du redéploiement, normalement... Tes boîtes ont dû l'être avant (le redéploiement date de jeudi vers 16h...)
+
+Donc pour tous ceux équipés avant, y'a toujours le problème, mais plus pour ceux qu'on équipe maintenant
+
+--- #2 · msg206913 · Jeu 07 Jun 2007, 23:19 · PhilouZ (Graphiste de 650km et)
+Ben euh pour le coup Michel, tu te trompes un peu...
+
+On a redéployé une béta cet après midi avec une correction des bugs et celui ci ne devrait plus être.
+
+A quand remontes ton bug pierni ? Cet après midi après 18h00 ou avant ?
+
+Si c'est d'avant, pour le bug c'est normal. Si c'est après, on va revoir un peu ce qui a pu se passer et te demander plus d'infos.
+
+navigateur, système d'exploitation, etc...
+
+--- #2 · msg207856 · Sam 09 Jun 2007, 11:30 · Lline (Bibliothécaire)
+En effet, ce n'est pas un bug, a priori
+
+--- #3 · msg207949 · Sam 09 Jun 2007, 15:50 · BigPask
+Alors pourquoi le muret en pierre n'est pas apparu au début???
+Mais seulement depuis 2 jours... Et je n'ai pas compris de digue....
+
+--- #3 · msg208023 · Sam 09 Jun 2007, 20:00 · pierni
+c était avant 18 heure et je voulais vous dire que je trouve votre vrèment super
+
+--- #4 · msg207956 · Sam 09 Jun 2007, 16:10 · Lline (Bibliothécaire)
+Parce qu'il y avait un bug avant jeudi soir
+Le muret aurait dû être disponible dès le départ, ça a été corrigé avec le redéploiement de jeudi
+
+--- #4 · msg208025 · Sam 09 Jun 2007, 20:01 · Lline (Bibliothécaire)
+Si c'était avant 18h alors c'est un problème sans doute réglé désormais... mais pour toi la seule solution va malheureusement être de supprimer ton compte et de recommencer...
+Ceci dit, tu ne devrais plus rencontrer ce problème si tu recommences
+
+--- #5 · msg207993 · Sam 09 Jun 2007, 17:57 · BigPask
+Ok! C'est cool!
+
+Merci encore!!
+
+--- #5 · msg208554 · Lun 11 Jun 2007, 00:30 · catoche
+bon je viens de trouver le manuel de couture 4 et comme j'étais surprise je suis allée voir dans mes livres et surprise j'ai tous les 1er (j'étais persuadé qu'il m'en manquais) . bon je veux bien avoir le manuel de couture 1 et 4 mais je crois qu'il m'en manque n'est-ce pas et je suis au niveau 10.
+
+voilà, merci à vous tous qui passez votre temps à nous faire un jeu agréable et nous saurons attendre que tous les bugs soient réglés avant de passer à la version définitive.
+
+merci à vous pour ce jeu.
+
+--- #6 · msg208671 · Lun 11 Jun 2007, 10:53 · Lline (Bibliothécaire)
+Y'a pas d'incompatibilité, au-delà du niveau 10 on peut trouver tous les autres livres dans n'importe quel ordre

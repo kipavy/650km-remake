@@ -1,0 +1,91 @@
+# [sondage] Modification possible des actions de ramassage de ressource
+
+forum: Le conseil
+source: http://forum.650km.com/index.php?topic=43922.0
+messages: 13 (captures lues : 2)
+
+--- #50 · msg572572 · Lun 06 Oct 2008, 15:03 · sonicbob84 (Inahoori)
+a oué c'est pas con sa pour les animaux comment sa se passe
+
+reponses: un pop-up aparait avec le combat continuer l'action revenir a la page principale
+
+--- #51 · msg572587 · Lun 06 Oct 2008, 15:13 · Mac Gyver 9 (Shaolanom)
+[Citation de: cedix le Lun 06 Oct 2008, 15:00]
+
+> L'idée est bien mais c'est quand même mieux si c'est paramétrable (l'idée de de sonicbob84 est pas mal).
+
+> Par contre de temps en temps quand on ramasse des ressources on tombe sur des animaux. Ca marcherais comment dans ce cas là ? (Désolé si c'est dit plus haut et que je l'ai râté !)
+
+ben suffit de casser la boucle au premier animal rencontré...
+
+--- #52 · msg572589 · Lun 06 Oct 2008, 15:16 · cedix (Shaolanom)
+Why not !
+
+--- #53 · msg572596 · Lun 06 Oct 2008, 15:27 · PhilouZ (Graphiste de 650km)
+Moi j'ai voté 5% pour embêter YaPaDeSouci... Je ne vois rien d'autres de plus à ajouter.
+
+Voilà, c'est fait.
+
+--- #54 · msg572599 · Lun 06 Oct 2008, 15:36 · filoupette
+idee mais c'est peut etre trop de boulot
+
+chaque icone de ressource est en 3 parties, les 2 coins en haut et en bas a droite coupés.
+
+quand on clique en plein milieu c'est les 5%, en haut a droite 15% et en bas a droite 30%
+
+--- #55 · msg572602 · Lun 06 Oct 2008, 15:37 · Jack Sparrow (ComMODOre grillé d'Inaho)
+J'ai voté 5% aussi et vu les avis donnés pour le moment je pense qu'il faudrait effectivement laisser la possibilité de faire les actions une à une pour garder la flexibilité du jeu mais je pense tout comme Mac Gyver 9 pour l'ajout d'action.
+
+[Citation de: Mac Gyver 9 le Lun 06 Oct 2008, 14:41]
+
+> On pourrait laisser 5% et mettre une autre action full energie pour les actions de ramassage sans attaque...exemple au crash, mettre 5 % tole et toute énergie restant en tole...
+
+Le cadre des actions semble suffisamment grand pour permettre d'ajouter des actions de ramassages groupé, genre pour 30% d'énergie. Ceux qui veulent ramasser en gros utilisent la nouvelle action et économie au serveur 5 requêtes à chaque clic mais la possibilité de ne dépenser que 5% est toujours accessible.
+En plus ça permettrais à mon cousin (PhilouZ pour les nouveaux ) de faire de nouveaux icones
+
+--- #56 · msg572614 · Lun 06 Oct 2008, 15:46 · sonicbob84 (Inahoori)
+moi je pense que mon idée est tres bien ^^ je vous ai fait un exemple (trop fort se sonicbob84^^)
+
+[image http://img148.imageshack.us/img148/7201/sanstitrezy0.jpg] [http://imageshack.us]
+[image http://img148.imageshack.us/img148/sanstitrezy0.jpg/1/w705.png] [http://g.imageshack.us/img148/sanstitrezy0.jpg/1/]
+
+--- #57 · msg572650 · Lun 06 Oct 2008, 16:13 · Evolena (Phi-Karaho)
+Sauf que c'est typiquement une suggestion qui a été faite, que Yapadesouci a trouvé intéressante mais impossible techniquement, et la raison pour laquelle il propose un autre moyen de le faire, réalisable lui
+
+--- #58 · msg572820 · Lun 06 Oct 2008, 19:38 · sonicbob84 (Inahoori)
+pourquois c'est impossible ? rien est impossible surtout pas en programmation ^^
+
+certes ca doit etre beaucoup de boulot
+
+--- #59 · msg572826 · Lun 06 Oct 2008, 19:42 · Mac Gyver 9 (Shaolanom)
+le code actuel ne le permet pas et il faudrait tous changer d'où ma solution d'une action 5% et une full energie (c'est faisable facilement avec les quetes...)
+
+Si la case des action est trop petite pour tout mettre, on peut mettre full energie que pour les ressource demandée en objectif quand on a pas assez de place, sinon, tout en double...c'est possible car les icones quette sont présent ou pas en fonction de l'évolution personelle de la quette...
+
+--- #60 · msg572840 · Lun 06 Oct 2008, 19:55 · zazaboum (Inahoderi)
+[Citation de: sonicbob84 le Lun 06 Oct 2008, 19:38]
+
+> pourquois c'est impossible ? rien est impossible surtout pas en programmation ^^
+
+> certes ca doit etre beaucoup de boulot
+
+Tu devrais lire le post de YaPa avant d'être aussi catégorique. Il sait ce qu'il peut proposer ou pas.
+
+--- #61 · msg572842 · Lun 06 Oct 2008, 19:57 · Evil Loo (Grand Gourou)
+[Citation de: sonicbob84 le Lun 06 Oct 2008, 19:38]
+
+> pourquois c'est impossible ? rien est impossible surtout pas en programmation ^^
+
+> certes ca doit etre beaucoup de boulot
+
+En effet, ce n'est pas impossible. C'est juste qu'il faudrait modifier trop de trucs, mais c'est juste trop de boulot et Yapadesoucis n'a pas le temps de développer cela.
+Cette suggestion revient souvent, et en explorant les moyens d'améliorer la fluidité du jeu, la solution sondée a été envisagée... celle du nombre d'action au choix n'étant pas réalisable rapidement.
+
+Mais le résultat du sondage est clair: statut quo.
+
+--- #62 · msg572862 · Lun 06 Oct 2008, 20:06 · yona (Inahoori)
+je préfère 5%
+c'est vrai que là, ça rame à nouveau vu l'ouverture des ruines
+mais :
+1) je ne pense pas que ça gagnerait beaucoup pour éviter que ça rame
+2) ne pas avoir le choix sur les deux actions restantes, je pense que ça m'enlèverait du plaisir et que ça deviendrait trop mécanique...

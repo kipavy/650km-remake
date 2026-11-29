@@ -1,0 +1,108 @@
+# [Résolu] Pas de récupération d'énergie
+
+forum: Bugs Résolus
+source: http://forum.650km.com/index.php?topic=16221.0
+messages: 19 (captures lues : 2)
+
+--- #0 · msg290361 · Jeu 11 Oct 2007, 10:57 · Looping ([Mokona ModerA-Team])
+Depuis hier soir, aucune récupération d'énergie (ni aux MAJ horaires à partir de celle de 18h, ni à la MAJ de minuit).
+Ne vous affolez pas, tout est bloqué, l'énergie, la faim, la soif, la santé et l'usure des artefacts, donc on est juste bloqués, pas de danger de mort
+
+Inutile de venir dire que vous aussi blabla, les développeurs sont certainement déjà au courant et travaillent sans doute déjà dessus.
+
+Merci de votre compréhension.
+
+Et vu que tout le monde n'a pas l'air de comprendre que ça sert à rien de râler, je ferme ce topic et je supprimerai tout autre topic qui y ressemble ! Je viens de perdre 5 minutes à lire des "moi aussi, moi aussi" sans trouver une seule information utile, et j'ai autre chose à faire de ma journée !!
+
+--- #1 · msg290369 · Jeu 11 Oct 2007, 11:04 · mimissicu (Shaolanana)
+je viens de récupérer 30% d'énergie!!
+voilà c'était juste pour prévenir!
+
+--- #2 · msg290370 · Jeu 11 Oct 2007, 11:05 · rapadonf (Major Geek)
+Ah je vais voir ça et garre à toi sui c'est une blague
+
+En effet j'ai 30% moi aussi
+merci pour l'info
+
+--- #3 · msg290372 · Jeu 11 Oct 2007, 11:07 · Evolena (Phi-Karaho)
+Juste au moment où Looping réécrivait son post en encore plus gros... je compatis pour lui !
+
+Alors essayons de ne pas tous dire "ouais ça remarche pour moi aussi, on aura des sachets de thé en compensation ?"
+
+Juste merci, donc
+
+--- #4 · msg290374 · Jeu 11 Oct 2007, 11:08 · Angie (Shibari d'Enfer)
+\o/
+
+quoi on aura pas 50 sachets de thé pour nous dedommager ? zut alors
+
+--- #5 · msg290375 · Jeu 11 Oct 2007, 11:09 · Bigbentem (Inahoori)
+Angie c'est pas gentil de te moquer
+
+--- #6 · msg290376 · Jeu 11 Oct 2007, 11:10 · Looping ([Mokona ModerA-Team])
+SVP, arrêtez avec ce flood, vous allez me foutre de mauvais poil !!
+
+Bon, c'est 30%, c'est pas 15%, donc c'est encore pas normal.
+
+--- #7 · msg290377 · Jeu 11 Oct 2007, 11:10 · Angie (Shibari d'Enfer)
+rooh je me moque pas je fais de l'humour
+
+@loo: euh c'est possible de corriger la faute dans le titre ? ça fait mal aux yeux
+edit: ah ben meme pas besoin de demander, trop fort
+
+promis je flood plus
+
+--- #8 · msg290380 · Jeu 11 Oct 2007, 11:11 · Looping ([Mokona ModerA-Team])
+[Citation de: Angie le Jeu 11 Oct 2007, 11:10]
+
+> @loo: euh c'est possible de corriger la faute dans le titre ? ça fait mal aux yeux
+
+Déjà fait
+
+--- #9 · msg290382 · Jeu 11 Oct 2007, 11:12 · Bigbentem (Inahoori)
+Plus de flood promis...
+
+Je pense que comme la MAJ était en vrac, peut-être les développeurs ont ressorti la vielle version du code qui mettait 30%!!! c'est une hypothèse!!!!
+
+--- #10 · msg290383 · Jeu 11 Oct 2007, 11:13 · Stef
+Y a pas de problème pour moi, j'ai eu 15% avant 11h et 15% à 11h
+
+--- #11 · msg290385 · Jeu 11 Oct 2007, 11:14 · Looping ([Mokona ModerA-Team])
+Tout juste Stef, c'est bien ce qu'il me semblait.
+Reste à savoir d'où viennent ces 15% juste avant 11h.
+
+--- #12 · msg290386 · Jeu 11 Oct 2007, 11:15 · Bigbentem (Inahoori)
+Effectivement info intéressante, moi je n'ai vue que le poste 11h!!!
+
+donc peut-être un passage de MAJ manuel pour valider le script et un passage en auto pour confirmer!!!
+
+Son réactif chez Omegames
+
+--- #13 · msg290424 · Jeu 11 Oct 2007, 11:48 · safouenchatti
+salut
+depuis minuit je n'ai reçu que 30% d'énergie
+ça veut dire 0% à minuit et de minuit j'usqu'a 9h on n'a rien récupéré
+==> j'ai veillé toute la nuit pour rien
+
+--- #14 · msg290426 · Jeu 11 Oct 2007, 11:49 · Lline (Bibliothécaire)
+Merci de lire ça [http://forum.650km.com/index.php?topic=16221.0]...
+
+--- #15 · msg290439 · Jeu 11 Oct 2007, 12:02 · kermit29 (Shaolanom)
+safouenchatti ?! tu as veillé toute la nuit, et tu n'as pas réussi à tomber sur tous les messages redondants parlant de ça ?? et bé !
+
+Apparemment la MAJ est repartie pour un tour puisque celle de 12h vient de fonctionner.MERCI !
+
+--- #16 · msg290446 · Jeu 11 Oct 2007, 12:06 · Buffy_Angel (Shaolanana)
+je me suis connecte a 11h50 : 30%
+et la je reviens : + 15%
+donc Merci Tourix il a bien bosser
+
+--- #17 · msg290451 · Jeu 11 Oct 2007, 12:10 · Looping ([Mokona ModerA-Team])
+Voilà, problème réglé. Merci de votre patience.
+
+--- #18 · msg290492 · Jeu 11 Oct 2007, 13:01 · PhilouZ (Graphiste de 650km)
+le 30% de 11 heures était normal et voulu de la part de Tourix pour tester.
+
+Mais à présent, les 15% toutes les heures sont de retour.
+
+Bon jeu à tous

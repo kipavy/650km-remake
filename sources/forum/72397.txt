@@ -1,0 +1,1906 @@
+# [649km] - Le jeu - partie 21
+
+forum: 649km
+source: http://forum.650km.com/index.php?topic=72397.0
+messages: 138 (captures lues : 3)
+
+--- #0 · msg978379 · Mar 10 Jan 2012, 16:30 · Mrpolins (Mister Archipel)
+Partie 21
+
+Calendrier des journées
+[Citer]
+- jour 1: dimanche 15/01 - dé=3
+- jour 2: lundi 16/01 à 13h - dé=1
+- jour 3: mardi 17/01 - dé=5
+- jour 4: mercredi 18/01 à 11h11 - dé=4
+- jour 5: jeudi 19/01 - dé=2
+- jour 6: vendredi 20/01 à 13h31 - dé=6
+- jour 7: samedi 21/01 - dé=5
+- jour 8: dimanche 22/01 à 9h59 - dé=1
+- jour 9: lundi 23/01 à 13h13 - dé=3
+- jour 10: mardi 24/01 - dé=6
+- jour 11: mercredi 25/01 à 11h11 - dé=4
+- jour 12: jeudi 26/01 - dé=3
+- jour 13: vendredi 27/01 à 8h08 - dé=1
+- jour 14: samedi 28/01 - dé=5
+- jour 15: (à suivre)
+- jour 16:
+...
+
+Tableau des statuts
+[image http://img257.imageshack.us/img257/5905/sanstitreku7.jpg]
+
+Liste des joueurs
+[Citer]
+1- Bing - joueur 1
+2- Dine72 - joueur 2
+3- John D'oh - joueur 3 (éliminé au jour 13)
+4- Nad - joueur 4
+5- Lesurvivant - joueur 5
+6- Beru007 - joueur 6
+7- Gaelfe - joueur 7
+8- Ennoid - joueur 8
+9- Kris14 - joueur 9
+10- Parangon - joueur 10 (éliminée au jour 13)
+
+Liste des Tâches
+[Citer]
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"2.0.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+-"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+-"3.0.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+-"3.1.0.1" Préparer la pitance (CT3) > Apporte 1 PC
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+-"4.0.1" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+-"4.1.0" Épier son amant (CT4) > Apporte 1 PC
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+[Citer]
+Légende
+En rouge: Vous sortez du campement pour chercher de quoi manger.
+En orange: Vous sortez du campement pour trouver un moyen de fuir cette île.
+En rose (hotpink): Vous sortez du campement pour améliorer votre quotidien.
+CT: Compétence de Travail.
+PC: Point de Compétence.
+PA: Point d'Action.
+Liste des Tâches Prestigieuses
+[Citer]
+-"8.2.1.1" Construire un radeau pour les survivants (8 actions oranges) > Apporte 2 PC + 1 PA
+-"8.2.1.2" Combattre la bête des ruines (8 actions rouges) > Apporte 2 PC + 1 PA
+-"8.2.1.3" Fabriquer un jacuzzi près de la source (8 actions roses) > Apporte 2 PC + 1 PA
+Liste des actions PA
+[Citer]
+- 2 PA: Obtenir un indice sur le métier d'un autre joueur (par MP)
+- 3 PA: Doubler sa tâche pour la journée
+- 3 PA: Échange de profession avec un joueur choisi (par MP)
+- 4 PA: Annule un échange de profession (par MP)
+- 4 PA: Voler la journée de quelqu'un (le post qui précède)
+- 4 PA: Le "paf" assomme un autre survivant et l'empêche de jouer pour deux journées
+
+[Citer]
+Evènements particuliers
+- Jour 9: John D'oh double sa journée (organiser une soirée jet-set version Robinson Crusoé)
+- Jour 9: Ennoid paffe Bing pour les jours 9 & 10
+- Jour 9: Dine72 vole la journée de Nad (cueillir des roses & s'occuper du feu)
+- Jour 11: Gaelfe double sa journée (cueillir des roses)
+- Jour 11: Dine72 double sa journée (chasser l'ours des forêts)
+- Jour 11: John D'oh vole la journée de Ennoid (organiser une soirée jet-set version Robinson Crusoé)
+- Jour 11: Bing double sa journée (guetter un navire au loin)
+- Jour 11: Kris14 double sa journée (nettoyer le campement & récurer le campement avec une brosse à dents)
+- Jour 13: John D'oh postule comme chef mais n'est pas éligible: il est éliminé, ainsi que Parangon, son amoureuse.
+- Jour 13: Ennoid et Gaelfe gagnent le concours des lettres: 2PC et 1PA en plus pour chacune
+- Jour 14: Dine72 postule comme chef et gagne la partie, ainsi que Ennoid, son amoureuse
+
+--- #1 · msg979027 · Sam 14 Jan 2012, 16:47 · Mrpolins (Mister Archipel)
+Règle supplémentaire pour la partie : les Amoureux
+
+[Citer]
+En ce début d'année, Cupicon, petit ange adorant accoupler les gens de façon aléatoire et de manière à mettre son grain de sel rose là où il n'y a pas besoin, se cache sur la petite île se trouvant à 649km de toute terre civilisée sur laquelle dix pauvres andouilles prêtes à être casées ensemble se retrouvent.
+Vous pensiez prendre votre petit avion tranquillement, mais ne vous inquiétez pas, le fait que vous ne vous soyez pas lavé depuis approximativement trois jours ne vous empêchera pas de trouver compagnon.
+Le 14 Février n'est que dans un mois mais Cupicon a envie de tester ses nouvelles flèches; quoi de mieux que dix êtes humains prêts à s'aimer dans la nianianterie la plus aiguë?
+► En début de partie, 5 couples sont formés. Ils resteront jusqu'à la fin du jeu et doivent rester secrets.
+
+► Chaque couple pourra discuter en MP et chacun pourra dévoiler son rôle à son amoureux.
+
+► Si un joueur est éliminé, sont amant l'est aussi. Et inverse: l'amant du joueur qui sera chef gagnera lui aussi.
+
+► L'amoureux d'un joueur qui se présente comme chef ne peut pas dévoiler le rôle de l'autre.
+Exemple: si Polins est amoureux de Krisx et que Krisx (sapeur-pompier) se présente en tant que chef, Polins ne pourra pas voter "sapeur-pompier".
+
+► Je propose à chaque joueur de m'envoyer en MP, avant le jour 7 (samedi 21/01) une lettre d'amour destinée à votre amant, en faisant en sorte que son identité ne soit pas dévoilée.
+Je posterai ensuite dans le topic des Messages Supprimés lesdites lettres et nous voterons pour désigner la lettre la plus pleine d'amour, celle qui pue l'eau de rose sur toute l'île. Le gagnant recevra 2PC et 1PA.
+
+► De plus, des tâches inédites se sont glissées dans le jeu:
+- cueillir des baies comestibles => cueillir des roses
+- veiller la nuit => épier son amant
+- donner des cours de savoir vivre => donner des leçons de séduction
+- s'extasier devant un oiseau blessé => écrire dans son journal intime
+
+--- #2 · msg979158 · Dim 15 Jan 2012, 00:12 · Mrpolins (Mister Archipel)
+Jour 1
+Dé=3
+
+--- #3 · msg979173 · Dim 15 Jan 2012, 02:26 · dine72 (Phi-Karaho)
+Jour 1
+J'avais été piquée! Vous imaginez? Piquée!
+C'est sûr que 3 jours sans douche après un atterrissage forcé, pouvaient attirer les ennuis! J'étais bien placée en fille des Tropiques pour savoir que les moustiques aimaient bien la moiteur....
+Mais si je sentais bien la sensation de piqure, je n'en trouvais pas la trace sur moi!
+Et en plus, je me sentais toute drôle! Que m'était-il arrivé? Curieusement, je ne pus m'empêcher de partir
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+Mais qu'allaient penser les autres de moi?
+
+--- #4 · msg979177 · Dim 15 Jan 2012, 09:17 · Nad (Shaolanana)
+Jour 1
+Qu'est-ce qui ne tournait pas rond chez moi ????? Déjà que j'avais embarqué dans ce minable coucou et maintenant je sentais une impression plutôt dégoulinante et poisseuse s'emparer de mon être......
+
+Où était passé mon côté rustre, femme solitaire et tue l'amour ?
+Non, je sentais la niaiserie me tomber dessus depuis que nous avions atterri avec fracas sur cette île.
+
+Il fallait me ressaisir, je décidais donc de........
+
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+Et d'aller discuter avec la première plante venue pour lui raconter mes mésaventures.
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #5 · msg979183 · Dim 15 Jan 2012, 10:10 · Ennoid (Répertorieuse Shaol')
+Jour 1
+Tout en s'extirpant péniblement des décombres de son avion qui venait tout juste de se crasher inopinément sur une île inconnue, Ennoid fut mystérieusement frappée par un sortilège inconnu. Instantanément elle se mit à éprouver de l'affection pour cet homme qui se trouvait devant elle à cet instant. Il était juste... parfait ! Elle sentit les battements de son coeur s'accélérer, son visage rougir à une vitesse déconcertante, et incapable de prononcer le moindre son, horriblement troublée par ces sentiments nouveaux qu'elle n'avait pas anticipés et que de toute évidence elle n'arrivait pas à gérer, elle s'enfuit en courant vers la jungle hostile.
+
+*Ah mais non bon sang, c'est quoi ce délire ?!? Faut absolument que je me pousse de ce trou perdu au plus sacrant avant de perdre complètement la raison !!!*
+
+Après quelques minutes de course folle dans une forêt austère, déjà épuisée, elle s'appuya à un arbre pour reprendre son souffle et faire le point, s'interrogeant sur cette soudaine et étrange sensation qui avait envahie son coeur et tout son être sans préavis, lui fichant la trouille de sa vie. Perdue dans ces pensées elle ne remarqua pas le singe perché sur l'arbre qui s'apprêtait à lui cracher en plein visage pour lui faire part de son mécontentement. C'était son territoire, et il comptait bien le défendre à coup de crachats gluants !
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+Surprise par cette attaque insolite, elle s'empressa de s'essuyer le visage et rebroussa chemin, préférant encore affronter cet homme qui l'avait tant troublée que ce dégoûtant singe qui se prenait pour un lama. Revenue sur les lieux du crash elle ne prit même pas le temps de regarder autour d'elle et se dirigea immédiatement vers l'océan, y plongea, et tenta désespérément de...
+
+-"4.0.1" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+
+--- #6 · msg979200 · Dim 15 Jan 2012, 12:21 · Parangon (Invité)
+Jour 1
+Ca fera bientôt 3 jours que ce voyage a commencé et que tous les voyageurs espéraient arriver à l'hôtel pour pouvoir profiter des bienfaits de la civilisation ! Presque 3 jours sans pouvoir prendre une bonne douche, alors que la chaleur caniculaire exacerbe les odeurs corporelles de chacun !
+
+A présent que l'avion s'est crasher sur cette île, la peur, la fumée et le stress réhaussent toutes ces odeurs nauséabondes. Mais, une seule personne, une seule dans ce groupe dégage un parfum irrésistible !
+
+- Qu'est-ce qui m'arrive ? Je me sens toute drôle ! Comme cet homme sent bon ! Ohh ! J'ai des frissons. Nous sommes tous couverts de sueur et de crasse, les vêtements pratiquement en lambeaux ; mais lui, ça lui va très bien. Et qu'est-ce qu'il sent bon... Je n'ai jamais senti de parfum pous énivrant. Il faut qu'il me voit. Je vais installer un petit coin agréable et j'espère bien qu'il s'approchera.
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #7 · msg979206 · Dim 15 Jan 2012, 13:14 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 1]
+Quand elle reprit connaissance, encore assise sur son siège, Béru pensait qu’ils étaient arrivés à destination après ces 3 derniers jours de voyage alliant tout les moyens de transport possibles et imaginables. Mais son siège ainsi incliné, les masques d’oxygène qui pendouillaient du plafond lui rappela les difficultés de vol avant qu’elle ne s’évanouisse. Béru jeta un coup d’œil au hublot et vit les débris de l’avion joncher le sol d’une forêt épaisse. Elle déboucla sa ceinture et sortit tant bien que mal de l’appareil. Certains passagers s’activaient déjà à des tâches plus ou moins utiles. Une odeur nauséabonde emplit les narines de Béru qui leva son bras et sentit son aisselle.
+
+-Argh ! C’est moi qui pue comme ça !
+
+C’est alors qu’elle le vit. Il était tellement magnifique dans son jeans troué maculé de boue. Elle avait envie de rire, de pleurer, de le serrer dans ses bras pour se réconforter ensemble de ce crash qu’ils avaient vécu. Mais Béru n’en fit rien, elle ne le connaissait pas et était bien trop timide. Les secours allaient de toute façon arriver. Elle se dirigea vers la plage et guetta l’horizon.
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #8 · msg979255 · Dim 15 Jan 2012, 17:31 · Bing (Modo à la retraite)
+Jour 1
+Je vais pêcher deux petites sardines pour en faire des boucles d'oreilles pour offrir à ma moitié! Je suis sûr que ça va lui plaire et ça ira parfaitement avec son teint!
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #9 · msg979256 · Dim 15 Jan 2012, 17:53 · Gaelfe
+Jour 1
+Gaelfe arqua ses petites jambes trapues, banda les muscles puissants de ses bras velus, poussa un grognement sourd et frappa de toutes ses forces. La lame en tôle de la hache qu'elle avait confectionné la veille avec les débris de la carlingue s'abattit sur le tronc du bananier.
+Tiiimbeeeer!!!!
+L'arbre s'écrasa sur le sol. Elle renifla bruyamment et essuya la sueur qui perlait sur son front huileux. Comblée, elle fit craquer la jointure de ses doigts et s'assit lourdement sur le sable. Il était temps de s'accorder quelques minutes de repos bien méritées. Le soleil était au zénith et il flottait dans l'air, une odeur âcre et musquée, l'enivrant mélange du parfum des corps sales et moites et des exhalaisons des restes du repas de la veille qui se décomposaient lentement près du feu.
+Quelle tournure étonnante pouvait prendre les évènements, tout de même! Voilà de ça quelques jours, alors qu'elle se rendait en avion sur les lieux de son stage "tronçonnage artistique des carcasses de bœufs charolais", le destin avait fait en sorte que soient exaucés ses rêves les plus fous... Une île déserte, la vie à la dure, le travail âpre et rude, les conditions extrêmes, les échanges bourrus avec des survivants virils... Bref, l'Aventure!
+
+Éructant avec satisfaction, les yeux mi-clos, elle promena son regard sur ses compagnons qui s'activaient sur la plage.
+
+*Bon, y a bien une ou deux chiffes molles dans le lot mais, dans l'ensemble, z'ont plutôt l'air solide, les gonzes...*
+
+Sans quitter le groupe des yeux, elle enfourna son index boudiné dans la bouche pour tenter de déloger un morceau de poisson qui s'était coincé entre ses dents la veille quand, quelque chose d'affreux se produisit.
+
+Bom bom bom badabombom tchi bom cabom cabom
+
+Son cœur se mit à battre de façon désordonné. Sa respiration s’accéléra. Elle sentit les muscles de son visage se tendre. Ses lèvres se rapprochèrent l'une de l'autre et formèrent un petit O. Ses paupières s'ouvrirent et se fermèrent convulsivement. Terrifiée, elle observa, impuissante, sa main plonger dans ses cheveux gras et glisser une mèche derrière son oreille. Et comble de l'horreur, de sa gorge sortit alors un petit rire idiot!
+Paniquée, elle ferma les yeux et compta jusqu'à trois.
+
+* Garde ton calme ma grosse! Analyse la situation : le coeur qui bat fort, le souffle court, la bouche en cul de poule, les battements de cils, le rire suraigu et les gestes efféminés... Ça ne peut vouloir dire qu'une chose...*
+
+Z'avez essayé d'm'empoisonner, bande de nases!
+
+Et ivre de rage, elle s'empara de la première arme qui lui tomba sous la main et se rua sur la personne qui se tenait la plus proche d'elle.
+
+"Tu vas payer pour les autres, créature de l'enfer! Tiens prends ça! Et encore ça! Et puis ça aussi!", hurla-t'elle en tentant d'assommer Parangon à coup de banane trop mûre.
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #10 · msg979308 · Dim 15 Jan 2012, 21:12 · Kris14 (Shaolanom)
+[Jour 1]
+Kris se sentait tout chose depuis qu'il était tombé ici. Tomber était d'ailleurs un euphémisme pour décrire la chute spectaculaire que leur avion avait fait. Un triple salto avant suivi d'un piqué du nez en vrille mémorable, un looping et...
+Le noir complet, plus rien jusqu'à il y a quelques heures quand il avait ouvert les yeux et constaté qu'il était encore entier sans comprendre pourquoi.
+
+On peut dire que leur chute n'avait rien à envier aux démonstrations qu'il avait vu au Bourget. Cette pensée le ramena à l'instant présent et compris qu'il ne reverrait peut-être jamais ses amis et ses collègues...
+
+Regardant autour de lui il ressentit un petit quelque chose, un sentiment étrange et qu'il pensait qu'il ne vivrait plus jamais depuis l'accident fatal. Mais voilà, il semblait qu'il venait de trouver son âme sœur ici au milieu de nulle part parmi les dix personnes ayant survécus.
+
+Il devait s'occuper, ne serait-ce que pour se faire bien voir de la personne qu'il avait en vue.
+
+Il pris un pelle en commença à creuser, les corps des autres passagers méritaient d'être inhumé proprement.
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #11 · msg979332 · Dim 15 Jan 2012, 22:48 · lesurvivant (Shaolanom)
+Jour 1
+Trois jours qu'ils s'étaient écrasé ici...Il ne savait pas comment il avait pu survivre, il s'était un peu isolé du groupe car il n'aimait pas le contact des gens, il avait monté son propre campement bien à l'écart, il chassait et pêchait pour lui...Mais il y'avait cette femme qu'il aimait bien et dont il était tombé amoureux, il lui avait donné rendez-vous un soir et maintenant ils se voyaient en cachette chaque soir, et il avait décidé de déménager pour la rejoindre. Mais en arrivant au campement il ressentit un certain malaise, une des survivantes passait le balai et se faisait un petit coin, une folle venait de se jeter à la mer pour quitter cette île à la nage, une autre agressait un survivant à coup de banane et enfin une autre attendait l'arrivée des secours sur la plage. Il décida de changer les idées et de partir dans la jungle pour
+-"2.0.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #12 · msg979396 · Lun 16 Jan 2012, 13:19 · dine72 (Phi-Karaho)
+Jour 2
+Mon bouquet de roses était fabuleux mais je n'avais osé le donné... La timidité... Les conditions de vie dans lesquelles nous étions... J'avais trop peur de me faire envoyer sur mon fameux bouquet de roses!
+Mais il fallait que je détourne les yeux de l'objet de toutes mes attentions et que je m'occupe à quelquechose de bien fatigant pour éviter de penser. L'un d'entre nous avait commencé à s'occuper des corps des passagers qui n'avaient pas survécu. Je décidais de lui prêter main forte et me mis moi aussi à
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #13 · msg979398 · Lun 16 Jan 2012, 13:22 · Nad (Shaolanana)
+Jour 2
+Elle avait aperçu cette créature et depuis plus rien ne pouvait lui retirer de la tête......
+Etre aussi faible n'était pourtant pas dans ses habitudes.
+
+Nad n'en pouvait plus de tous ces sentiments qui bouillaient en elle. Elle sentait la chaleur l'envahir au fur et à mesure que cet être discret passait près d'elle.
+
+Soudain elle eut une pensée folle......Tant pis, elle allait passer à l'acte et se décida à :
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+--- #14 · msg979405 · Lun 16 Jan 2012, 13:39 · Parangon (Invité)
+[Jour 2]
+J'avais presque fini de dégager un coin tranquille quand une furie s'est jetée sur moi et m'a bombardée de bananes trop mûres. Personne ne réagissait. Ils étaient tous occupés soit à creuser un trou, soit à chercher Dieu sait quoi, soit à nager. Comment devais-je réagir ? Elle était bien trop forte pour moi ! Engager un combat de catch avec elle aurait trop fait plaisir à la gente masculine. Je risquais de me retrouver complètement dénudée, couverte de gnons et, mon orgueil en prendrait un sacré coup.
+
+Je pris la résolution de rester zen et de voir le bon côté de la chose.
+
+- C'est gentil de m'apporter toutes ces bananes. Tu pouvais me les donner simplement, au lieu de m'en mettre partout, mais je vais me débrouiller, rassure-toi. J'avais justement besoin de me faire un masque : j'ai la peau un peu sèche en ce moment et, cela lui fera beaucoup de bien. Si tu en as d'autres, n'hésite pas à les déposer là.
+
+Consciencieusement, je me mis à étaler la chair des bananes sur mon visage, mon cou et mes bras, puis je décidai de m'allonger sur la plage pour laisser sécher ce masque improvisé.
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #15 · msg979422 · Lun 16 Jan 2012, 14:43 · Bing (Modo à la retraite)
+Jour 2
+16 Janvier 2035:
+Les enfants, est-ce que je vous ai raconté la fois où j'ai pris l'avion et qu'il s'est écrasé sur une île déserte. Eh bien, c'est aussi l'histoire de comment j'ai rencontré votre mère (ou pas)...
+
+*Dulum dulum dulum dulum dulududum*
+[image http://i.imm.io/eHBs.gif]
+*Papapapaaaa papa papaaaa papala papala papapala papaaaaa*
+♫
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #16 · msg979495 · Lun 16 Jan 2012, 19:30 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 2]
+Béru se sentait sale et que les pores de son visage étaient encrassées de sueur et de saleté. Elle s’agenouilla à côté d’une flaque d’eau claire et s’y regarda.
+
+*Oooh mon beau miroir, mon joli miroir, suis-je la plus répugnante ?
+
+Elle ne se reconnaissait plus dans son reflet. Elle trouva non loin de là une pomme entamée. Une trace de dent accompagnée d’un liquide gluant et transparent ne rendait pas la pomme très appétissante mais Béru s’enduisit le visage de la substance.
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+* Tant qu’on est ici, autant tester des cosmétiques !
+
+Béru voulait se rapprocher de cet homme pour qui son cœur battait toujours.
+
+*Quoi de mieux qu’une danse langoureuse sous la lueur de la lune où leurs corps se chercheraient au rythme des tamtams ?
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #17 · msg979501 · Lun 16 Jan 2012, 19:44 · Kris14 (Shaolanom)
+[Jour 2]
+Il l'avait observée toute la journée pendant qu'il creusait, il n'avait d'yeux que pour son âme sœur. Il s'en était fallu de peu qu'il se précipite et lui fasse une parade nuptiale tel un magnifique paon. Tout y aurait été, les roucoulements et la roue, il était doué, il avait fait l'école du cirque quand il était gamin.
+
+Mais finalement sa timidité l'avait emporté et il s'était retiré assez tôt pour dormir.
+Il n'avait sauvé qu'une chose de la catastrophe, en même temps vu qu'il le glissai dans l'ourlet de son pantalon il n'allait pas le perdre, c'était son journal. Et ce matin il n'y tenait plus, il fallait qu'il note tout.
+Il le sortit et commença à écrire :
+
+[Citer]
+Ile perdue au milieu de nulle part : jour 2
+
+Elle a les yeux bleus Bélinda,
+Elle a le front blond Bélinda,
+...
+Elle est dans mon sommeil comme une fleur
+Un soleil sans soleil et sans chaleur
+Vous pouvez m’aider à la trouver
+
+Mon cher petit journal adoré
+Mon âme sœur j'ai enfin trouvé
+Bélinda n'est pas son nom
+Je devrais lui composer une chanson
+
+...
+
+Il continua à noter dans son petit carnet tout ce qui lui passait par la tête. Noircissant plusieurs pages et parfois réfléchissant longuement à ce qu'il pouvait écrire sur son âme sœur.
+
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+
+--- #18 · msg979542 · Lun 16 Jan 2012, 21:30 · lesurvivant (Shaolanom)
+Jour 2
+
+Elle lui avait tant manqué cette nuit, il s'était perdu dans la forêt et avait trouvé des ruines, il avait voulu s'y aventurer mais avait eu peur au dernier moment, il reviendrait sans doute plus tard, et puis à l’intérieur il avait entendu du bruit et vu une ombre passer, il en avait déduit qu'il y'avait une bête dans ces ruines et avait fait demi-tour, et sur le chemin une pensée lui traversa l'esprit, elle était en train de le tromper, elle ne l'avait pas vu de la journée, elle pensait qu'il était mort et, déçu d'avoir perdu son amoureux, elle était allé avec quelqu'un d'autre....Il se mit à courir, traversa une bonne partie de la forêt en essayant d'imaginer la scène, puis il s'arrêta au beau milieu de la forêt, essoufflé, se disant que non, elle ne le ferait pas, elle ne retrouverait jamais quelqu'un comme lui, aussi intelligent, beau et précieux au campement. Puis il vit des images dans sa tête et se mit à courir jusqu'au campement, il arriva en hurlant, essoufflé et s'écroula par terre au milieu du campement, tout le monde le fixait.... Il fit semblant de ne rien voir.
+Euh....Ces ruines sont dangereuses, il y'a une bête qui m'a poursuivi je crois, je l'ai semé...Bon je vais chercher des....pommes... derrière....ce.... bui....sson, qui sait, il y'en aura peut-être.....
+Un peu gêné, il se dirigea vers le buisson en sifflant et se cacha derrière, la position parfaite pour
+-"4.1.0" Épier son amant (CT4) > Apporte 1 PC
+
+--- #19 · msg979583 · Mar 17 Jan 2012, 00:11 · Gaelfe
+JOUR 2
+Visiblement, ce n'était pas cette mauviette de Parangon qui avait tenté de l'empoisonner. Non, il fallait avoir un minimum de tripes pour oser s'attaquer à elle. Mais qui?
+
+Gaelfe s'approcha du groupe. Elle allait poser la question. Y' avait pas à tortiller, fallait qu'elle sache. Et si celui qui cherchait à la tuer n'était pas un lâche, il se dénoncerait. Alors, ils pourraient régler ça, tous les deux, à la régulière. Elle avait besoin de se défouler de toutes manières et elle n'était pas contre une bonne grosse bagarre.
+
+Elle gonfla son torse musculeux, se racla la gorge, cracha un petit jet verdâtre sur le sable et...
+
+Rien ne sortit. Pas un son. Sa bouche s'était subitement asséchée. Elle voulut déglutir. Impossible. Sa langue restait obstinément collée contre son palais. Son visage devint brûlant. Elle essaya de faire demi-tour mais ses jambes se mirent à trembler et elle chancela. Battant les bras pour rétablir son équilibre, Gaelfe heurta Beru qui se trémoussait comme un asticot sur une pièce de viande avariée. Son corps massif bascula en avant et elle s'écrasa lourdement sur un buisson épineux. Buisson épineux qui poussa un petit cri étouffé.
+
+* Mais qu'est-ce qu'il fiche planqué là-dedans? L'est un peu dérangé, ce mioche!*
+
+Prenant appui sur le crâne de Lesurvivant, Gaelfe se redressa lentement. Son vertige était passé mais une sensation désagréable persistait. Ça se passait dans son ventre. C'était un peu comme si une nuée de papillons voltigeait dans son estomac.
+
+* Nuée de papillons, mon oeil, ouais! Tu parles, j'dois être en hypo, j'ai la dalle! Faut que j'me remplisse le bide vite fait!"
+
+Prenant brusquement conscience que les survivants la dévisageaient, elle s'éloigna à reculons en serrant les poings, l'air mauvais, et gagna la lisière de la forêt ou elle entreprit de trouver de quoi se restaurer.
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #20 · msg979604 · Mar 17 Jan 2012, 09:13 · Ennoid (Répertorieuse Shaol')
+Jour 2
+Après avoir été brutalement ramenée de force sur la berge par une vague colossale et de toute évidence déterminée à ne pas la laisser partir aussi facilement de cet endroit, Ennoid s'effondra, épuisée par ses efforts vains, abattue par son échec, sur la plage au sable chaud et soudainement si confortable sous son corps brisé et meurtri...
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+Et elle rêva de lui...
+
+--- #21 · msg979644 · Mar 17 Jan 2012, 12:29 · john doe (Invité)
+[JOUR 1]
+JD semblait flotter comme dans un rêve. Autour de lui tout n'était que beauté, douceur, miel ...
+
+* Miel ? Mmmmh !
+
+... Pourtant cela paraissait à la fois réel et irréel, les parfums des fleurs, la puanteur des corps calcinés, la douceur des fleurs, la douleur des blessures.
+Tout à coup son regard fut attiré par une vision enchanteresse, les yeux lui en sortirent des orbites, la langue roula jusqu'au sol, il fallait absolument qu'il lui parle, l'accoste, lui montre ses pect', lui raconte comment il était mino, les bonbecs fabuleux qu'on piquait chez l' marchand, Car-en-sac et Minto, caramel à un franc et les mistrals gagnants (tin tin tin !)
+
+*Plus tard, plus tard, pensa-t'il d'abord je dois l'impressionner.
+
+Il couru partout comme un dératé, ramassa ceci, cueilli cela, disposait ici, mit là ...
+
+"- Voila, comme ça ça va lui plaire."
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+[JOUR 2]
+L'objet de ses désirs ne lui avait pas encore prêté attention, pourtant JD sentait bien que ses arrangements avaient fait de l'effet. La vieille, le catch féminin à coup de bananes lui avait soutiré un rictus... Il fallait se tirer d'ici au plus vite et avec son ange
+
+En attendant il avait des frissons .. Était-ce le froid ou la fébrilité due à cette passion ? JD remis quelques bûches dans le feu.
+
+-"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+
+--- #22 · msg979669 · Mar 17 Jan 2012, 15:46 · Mrpolins (Mister Archipel)
+Jour 3
+Dé=5
+
+--- #23 · msg979682 · Mar 17 Jan 2012, 15:59 · Bing (Modo à la retraite)
+Jour 3
+Allons-y les matous, on attrape sa partenaire et on la laisse pas s'échapper car voilà qui arrive un slow auquel elles ne pourront par résister. Cette chanson, c'est pour tous les couples naufragés out there.
+Have fun, aww yeah!
+
+[image http://i.imm.io/eKUY.jpeg]
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #24 · msg979690 · Mar 17 Jan 2012, 16:13 · john doe (Invité)
+[JOUR 3]
+*Tiens, quelle merveilleuse idée cette sauterie !
+
+JD s'approcha timidement de l'élu de son cœur, les mains moites, le palpitant battant la chamade, le rouge aux joues tel un ado qui va à son premier rencard ...
+
+"- M'accorderiez-vous cette danse ? dit-il en faisant une révérence. Et voila nos 2 tourtereaux partis dans une danse endiablée.
+
+♫♪♫♪ ♪♪ ♪♫♫ ♪♪♪ ♪♪♫
+
+"- Oups ! Excusez-moi, mais je viens de me rendre compte que j'ai oublié de faire un truc ce matin.
+
+Laissant sa cavalière plantée là, JD fila prestement vers la plage où il se mit à
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #25 · msg979734 · Mar 17 Jan 2012, 18:07 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 3]
+Son cœur était comblé d’amour mais son estomac restait bien vide.
+
+*Dans les trous des arbres, sous une pierre, dans un précipice… Hum je n’y trouve rien !
+
+Ramassant des gros troncs d’arbres, des lianes desséchées mais encore solides, de fines branches flexibles, Béru fournit son énergie à élaborer toutes sortes de stratagème pour attraper un gibier qui passerait par là.
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+*Dans deux ou trois heures, j’irai voir si tout cela a fonctionné…
+
+--- #26 · msg979743 · Mar 17 Jan 2012, 18:46 · Nad (Shaolanana)
+Jour 3
+Cette idée de fête la mettait mal à l'aise car elle n'avait jamais été très douée pour danser (à part quelques slows en écrabouillant les pieds de ses partenaires ).
+
+Elle aurait pourtant aimé se blottir dans ses bras et rester là pendant des heures......Elle s'y voyait déjà.
+
+Mais la raison l'emporta sur les sentiments et elle s'obligea à le chasser de son esprit en allant....
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #27 · msg979746 · Mar 17 Jan 2012, 18:55 · lesurvivant (Shaolanom)
+Jour 3
+Aieuh...ça fait mal... Puisque c'est comme ça comptez pas sur moi pour participer à votre petite fête là, ni vous rapporter à manger, débrouillez-vous tout seul
+Lesurv' s'installa dans une tente qu'il avait monté lui-même et s'enferma dedans toute la journée, il se mit à bouquiner et à
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #28 · msg979757 · Mar 17 Jan 2012, 19:34 · Kris14 (Shaolanom)
+Jour 3
+Sa chanson à son grand amour n'avait pas vraiment avancé. Mais la soirée de Beru avait été très amusante il avait pu danser, ou plutôt gigoter comme un asticot au bout d'un hameçon, mais il s'en moquait, les autres pensaient ce qu'ils voulaient, il était amoureux alors il pouvait déplacer des montagnes, enfin des petits rochers il ne fallait pas non plus exagérer.
+
+Une autre fête se préparait, il allait sans doute y participer mais avant cela il fallait faire quelques provisions.
+Après avoir vérifié un quinzaine de fois que son journal était toujours à sa place, il se mit torse nu et commença à dessiner des signes tribaux, des traits tout tordus et des formes toutes bizarres si vous préférez, il n'avait jamais supporté les cours d'art plastique.
+
+Il allait sûrement l'impressionner. Il en était sûr. Il fallait qu'il se fasse remarquer, ainsi dérapa-t-il dans une flaque de boue et s'étala-t-il par terre, la tête dans le sable tel une autruche.
+
+Après s'être malhabilement relevé et s'être à moitié étouffé avec le sable, il partit vers sa proie, marchant aussi silencieusement que le permettait le couinement de sa chaussure droite.
+Mort ou vif il allait leur fournir de la viande.
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #29 · msg979763 · Mar 17 Jan 2012, 20:13 · Parangon (Invité)
+[Jour 3]
+
+Je m'étais endormie sur la plage et le masque avait séché sur moi. Je n'avais pas eu le courage de me lever pour participer à la fête organisée par Beru, malgrè les tam-tam qui résonnaient encore dans mes oreilles.
+A mon réveil, le masque asséché tomba sur le sol avec la crasse. Et, c'est avec une peau de bébé que, profitant de mon emplacement, je me mis à
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PCRien à l'horizon !
+
+- Bah ! tant pis, ou tant mieux. Je pourrai profiter de l'élu de mon coeur.
+
+Une nouvelle fête avait été organisée par Bing, et presque tous les couples dansaient enlacés, au son d'une musique qui venait...d'on ne sait d'où...
+Mon prince m'avait invitée à cette première danse, mais des affaires plus pressantes l'avaient contraint à devoir s'éclipser !
+
+Euphorique, me sentant tout en beauté, et malgré son départ, je continuai à danser seule, en espérant que les couples comprendraient le message
+
+[image http://i.picasion.com/pic48/0f3af8fff80769bd7c3b4fbb000958cb.gif] [http://picasion.com/] -"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+--- #30 · msg979800 · Mar 17 Jan 2012, 21:21 · Gaelfe
+JOUR 3
+*Ses dents plus blanches que les neiges du Kilimandjaro... Ses jolis yeux bleu-glacier... La douce fraicheur de son haleine... Ses éclats de rire qui tourbillonnent dans l'air comme mille flocons givrés. Son teint hâlé et ses cheveux décolorés par le soleil qui lui donne l'air d'un moniteur de ski de Chamonix... Une telle avalanche d'émotions me glace le sang, je tremble et je grelotte, mon cœur transi et frissonnant s'interroge : serais-je amoureuse de...
+
+Ou c'est-y pas plutôt qu'un de ces idiots a oublié de remuer les braises et qu'on s'les gèle?*
+
+-"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+
+--- #31 · msg979870 · Mer 18 Jan 2012, 04:53 · dine72 (Phi-Karaho)
+Jour 3
+
+J'observais de loin l'objet de ma flamme. La soirée d'hier soir m'avait permis de l'approcher... J'adorais danser... Et ces moments de détente dans cet océan de difficultés pour survivre après le crash m'avait redonné espoir. Je n'avais pas été repoussée. D'accord, nous avions tous plus ou moins dansé les uns avec les autres mais il m'avait semblé sentir comme une connexion étrange avec l'un d'entre eux. Mon coeur m'avait semblé s'envoler.
+
+C'est pleine de joie et d'espoir que je me levais ce matin, bien décidée à tout faire pour rentrer chez nous. Je voulais pouvoir vivre toute une vie d'amour et je n'oserais jamais me déclarer sur cette ile ou je ne pouvais rien offrir que mon amour.
+
+Je me mis à
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+Tout en alimentant le feu, je rêvais de notre futur. Je réalisais brusquement que je fixais sans y penser une petite marguerite perdue au milieu de la plage. Une marguerite dans le sable? Impossible, dirions nous! Mais avec l'amou,r était arrivé l'espoir, et prête à tout pour construire mon bonheur, je me mis à effeuiller cette marguerite.... M'aime, m'aime pas, m'aime, m'aime pas, ....
+
+Etait-ce la bonne solution pour
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+Ce n'est qu'à l'annonce de la nouvelle soirée de ce soir que je sortis de mes rêveries et que je me rendis compte que la jolie marguerite n'était plus, par ma faute. M'avait on vu? Mais que penserait mon amour de moi?
+
+--- #32 · msg979901 · Mer 18 Jan 2012, 11:22 · Bing (Modo à la retraite)
+Jour 4
+Cueillons des roses rouges
+Du plus éclatant des rouges
+Il faut les cueillir coûte que coûte
+Pour que ma moitié elles envoûtent
+Cueillons ces roses rouges ... ♫
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+--- #33 · msg979905 · Mer 18 Jan 2012, 11:46 · dine72 (Phi-Karaho)
+Jour 4
+Deux soirées à suivre.... J'avais pu me rapprocher de mon amour et j'étais en pleine forme.
+Mais en regardant notre campement, je me dis qu'il était temps de s'occuper un peu de notre confort. Il ne serait pas dit que je ne participerais pas.... Sans attendre une seconde de plus, je commencais à
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #34 · msg979913 · Mer 18 Jan 2012, 12:08 · Nad (Shaolanana)
+Jour 4
+Toutes ces nouvelles sensations qui lui dévoraient le coeur et l'esprit l'épuisaient.
+Nad n'avait pas habitude de se laisser submerger mais là, rien ne pouvait plus la sortir des ténèbres de l'amour, car oui, c'était bien d'amour qu'il s'agissait.
+Alors pourquoi y résister ? Par peur de souffrir encore une fois ?
+
+Tout cela méritait réflexion......elle devait s'éloigner du campement quelques heures afin de faire le point.
+
+Quand soudain elle s'écroula sur le sable et.....
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+Bien sûr son sommeil fût agité car elle ne faisait que rêver à l'être aimé.
+
+--- #35 · msg979921 · Mer 18 Jan 2012, 12:54 · john doe (Invité)
+[JOUR 4]
+Le bal était fini, la soirée avait été meeeerveilleuse. Ils avaient dansé toute la nuit, les yeux dans les yeux.
+Ils s'étaient raconté leurs vies, puis ils avaient un peu flirté, s'étaient bécoté et ne résistant plus à la passion qui les inondait, ils avaient abandonné le groupe pour être seuls quelques moment ... histoire de savourer tranquillement leurs punch ....
+
+Le petit matin les surpris enlacés tendrement. JD se leva au ralenti comme au cinéma, ébroua sa douce crinière blonde ... (NDR : euh pardon je m'égare, c'est pas mon style, mais faut dire que l'atmosphère environnante est quelque peu perturbante )
+
+"- Mon Amour, as-tu faim ? Oui ! Alors ne bouge pas, ton JiDounet va te chercher de quoi te sustenter .
+
+Il pris un gros bout de bois et se dirigea vers la forêt pour
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+Passant près de la tombe qu'il avait creusée la veille, il vit qu'elle s'était ensablée, alors il se remis au travail
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #36 · msg979924 · Mer 18 Jan 2012, 13:07 · Gaelfe
+JOUR 4
+Pour la première fois depuis bien longtemps, Gaelfe était découragée. Se nourrir de racines et de larves de moustiques, ça, ça ne lui faisait pas peur. Hacher menu des troncs de cocotier pour alimenter le feu était une activité saine qu'elle appréciait particulièrement. Affronter les températures caniculaires le jour et le froid glacial la nuit n'était pas si compliqué. Et s'il fallait combattre à mains nues un tigre enragé, elle l'aurait fait avec joie. Elle se sentait prête à tout pour survivre. Enfin presque... Parce que cohabiter avec des gus qui passaient leurs journées à roucouler en battant des cils, à frétiller sur de la musique sirupeuse, à se tartiner le visage de substances étranges et à décimer tout ce que l'île comptait comme fleurs... Ça, c'était au dessus de ses forces! Et que dire de tous les désagréments corporels dont elle était affligée chaque fois qu'elle croisait le chemin de...
+
+Cette île devait être hantée! Il fallait qu'elle mette les voiles!
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #37 · msg979927 · Mer 18 Jan 2012, 14:02 · Parangon (Invité)
+[Jour 4]
+La soirée avait été douce et très romantique, mais un peu épuisante aussi. J'avais dansé pratiquement toute la nuit, et, aujourd'hui, je n'avais plus la force de faire quoi que ce soit. J'avais envie de réfléchir un peu à tout cela et paresser sur ma couche me semblait le meilleur endroit.
+
+Il y avait des roses partout. Un peu trop, même. Leur parfum entêtant me donnait des hallucinations. Je voyais un visage sur chaque rose. Elles savaient des choses, j'en étais certaine. Est-ce que mon amoureux me trompait ?! Je voulus en avoir le coeur net et je leur posais la question.
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #38 · msg979933 · Mer 18 Jan 2012, 14:55 · Ennoid (Répertorieuse Shaol')
+Jour 3
+Fidèle à ses habitudes, Ennoid avait dormi plus longtemps que prévu, son roupillon sur la plage s'étant transformé en coma profond de 24 heures...
+
+Mais lorsqu'elle ouvrit enfin les yeux il était là, penché sur elle, souriant et encore plus beau que dans son souvenir. Il la salua et lui demanda si elle avait bien dormi, mais elle fut incapable de répondre, trop émue et bouleversée par cette soudaine et troublante proximité. Malgré un effort de concentration soutenu, aucun son n'arriva à sortir de sa bouche, et elle ne put qu'afficher un sourire niais et admiratif sur son visage encore endormi et plein de sable.
+
+À travers les brumes du sommeil qui commençaient tranquillement à se dissiper elle entendit une musique au loin, et avant même de s'en rendre compte il l'avait soulevée et elle se retrouvait debout sur ses jambes et énergiquement entraînée par sa nouvelle flamme vers la piste de dance improvisée par les survivants décidément en manque de rapprochements.
+
+Quand il se retourna et la prit dans ses bras, visiblement désireux de danser ce slow avec elle et personne d'autre, elle comprit que c'était gagné, que lui aussi éprouvait une incontrôlable attirance envers elle.
+
+Heureuse, les yeux clos, la tête appuyée au creux de son épaule, elle savoura cet instant magique, souhaitant secrètement qu'il dure éternellement. Sa peau était si douce, son odeur si irrésistible, et ses bras si puissants ! Elle était définitivement sous le charme.
+
+*Hééé ! Mes pieds ne touchent même plus le sol ! Oooh comme il est fort mon homme !
+Ou alors est-ce l'amour qui me donne des ailes ?*
+
+Une fois le d.j. épuisé et la fête terminée, les survivants se dispersèrent chacun de leur côté. Ennoid, entichée comme jamais, partie gaiement en gambadant vers la lisière de la forêt pour...
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+... qu'elle comptait déposer amoureusement à ses pieds, espérant ainsi finir de le charmer, et peut-être aussi dans le but d'obtenir la permission de dormir ce soir à ses côtés !
+
+--- #39 · msg979970 · Mer 18 Jan 2012, 19:40 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 4]
+Depuis quelques jours, Béru observait la femme aux gros bras robustes, qui crachait des molards au sol après s’être raclée la gorge. Sa façon de regarder les autres avec négligence la rendait antipathique mais Béru avait la forte intuition que dans ce corps manquant de féminité battait un cœur qui ne demandait que de l’amour. Elle avait été surprise de voir Gaelfe regarder un autre survivant avec beaucoup d’attention et d’admiration.
+
+*Gaelfe est amoureuse mais elle repousse ses sentiments !
+
+Béru rejoignait la silhouette imposante du garçon manqué sur la plage. Elle était nerveuse car Gaelfe était impressionnante et imprévisible.
+
+-Hum… Excuse-moi de te déranger… Mais… euuuh… j’ai vu que tu sembles avoir un petit faible pour lui. Euh… Je ne voudrais pas me mêler de tes affaires… Euuuh mais tu sais l’amour, c’est quelque chose de beau, de tellement enrichissant et épanouissant. Euuuh je ne sais pas combien de temps on va rester ici mais euuuh ce qui est sûr c’est qu’autant passer notre temps ici agréablement ! Alors fonce ! Ouvre-lui ton cœur ! Enfin euuuh c’est mon avis, tu fais ce que tu veux… Enfin voilà quoi… Hum. A tantôt !
+
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+--- #40 · msg979983 · Mer 18 Jan 2012, 21:32 · Kris14 (Shaolanom)
+Jour 4
+♫Dites lui que je pense à elle, que j'aime toujours les chansons qui parlent d'amour et d'hirondelles, de chagrin de vent et de frisson.♫
+
+Pour penser à elle, il y pensait! Son âme sœur était omniprésente à son esprit. Où qu'il regarde il savait qu'il allait la voir. Un peu comme s'il s'était transformé en boussole.
+
+La soirée dansante de la veille lui avait cependant miné le moral, d'une il avait cette chanson en tête depuis, impossible de la faire partir et de deux il l'avait vu danser avec d'autres personnes, pleins d'autres, presque tous les naufragés.
+C'en était plus qu'il ne pouvait supporter, il était sûr qu'elle devait le tromper, non ça ne pouvait continuer, il devait en avoir le cœur net.
+
+Il fit mine de se diriger vers les quelques bosquets qui se trouvaient non loin du campement et il commença à
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+Il pouvait ainsi faire d'une pierre deux coups : et rapporter de la nourriture, et surveiller son aimée à travers les taillis. C'était parfait.
+
+-"4.1.0" Épier son amant (CT4) > Apporte 1 PC
+
+--- #41 · msg980003 · Jeu 19 Jan 2012, 07:25 · Mrpolins (Mister Archipel)
+Jour 5
+Dé=2
+
+--- #42 · msg980014 · Jeu 19 Jan 2012, 08:18 · Ennoid (Répertorieuse Shaol')
+Jour 4
+- Quoi ? Personne ce soir n'a pensé à organiser une fête ?
+
+Désirant revivre la formidable soirée de la veille, cherchant désespérément un prétexte pour se rapprocher à nouveau de son bien-aimé, elle alla convaincre "D.J. Matou" de refaire sa prestation en échange de quelques poissons.
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+Elle s'approcha ensuite de son beau ténébreux, l'enlaça, et à son oreille murmura doucement...
+
+- Fais-moi danser tendrement, fais-moi danser très longtemps...
+
+~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~
+Jour 5
+Une odeur de fleurs pourries empestait le campement ce matin. Il était plus que temps de se débarrasser de toutes ces roses coupées et maintenant fanées - voir même à moitié décomposées - qui traînaient dans le campement depuis quelques jours. N'osant pas s'aventurer trop loin dans la forêt pour les bazarder, elle décida plutôt de...
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+... pour ensuite y jeter et y enterrer la pestilentielle cause de cette déplaisante et fâcheuse nausée matinale qui avait troublé son sommeil si précieux.
+
+--- #43 · msg980016 · Jeu 19 Jan 2012, 08:31 · Nad (Shaolanana)
+Jour 5
+Après quelques oeillades vers le campement, Nad vit qu'il n'y avait pas encore beaucoup d'activité (à part Ennoid qui mettait un peu d'ordre au campement).
+Tous devaient encore dormir après la soirée jet-set d'hier.
+
+Cette situation devenait pesante, elle n'osait déclarer sa flamme à l'être de tous ses tourments et elle ne songeait plus qu'à trouver une solution pour qu'ils soient tous sauvées....ça ferait pensait-elle un moyen de se faire remarqué.
+
+Elle partit donc sur la plage pour....
+
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+Une fois cette tâche accomplie, elle revint s'asseoir au campement et guetta son réveil.
+
+--- #44 · msg980035 · Jeu 19 Jan 2012, 11:46 · dine72 (Phi-Karaho)
+Jour 5
+Il y avait eu une autre soirée hier soir. C'avait été génial... Me lover dans les bras de mon cher et tendre.... sans éveiller le moindre soupçon... J'étais timide et je ne voulais pas surtout étaler ma vie privée devant les autres naufragés.
+Mais au cours de la soirée, j'en avais vu un à l'écart, les yeux fixés sur un des danseurs, n'osant aller l'aborder.
+J'étais heureuse. Tout le monde devait être heureux! Je décidais de lui
+
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+--- #45 · msg980054 · Jeu 19 Jan 2012, 12:42 · john doe (Invité)
+[Jour 5]
+Les soirées dansantes s'enchainaient à un rythme endiablé . Finalement ce crash n'allait pas être si désagréable que ça ... JD se lança dans une pitite choré façon parade nuptiale dont il avait le secret :
+
+♫♪♫♪♫ Ces soirées là ah ah ah ah on drague on branche
+Toi-même tu sais pourquoi oui oui
+Pour qu'on finisse ensemble toi et moi c'est pour ça
+On aime tous ces soirées là jusqu'à l'aube, on les aime jusqu'à l'aube baby♫♪♫♪♫
+
+L'effet escompté se produisit, sa belle se pâmait d'amour, des étincelles dans les yeux, prête à se donner corps et âme à son galant.
+
+"- Bouge pas Chérie, je reviens de suite !"
+
+JD fila vers un prés qu'il avait repéré plutôt, il y cueilli quelques fleurs pour sa belle :
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+Courant ventre à terre, il revint les offrir à sa Dulcinée :
+
+"- Accepte ces modestes fleurs en gage de mon amour pour toi ! "
+
+--- #46 · msg980072 · Jeu 19 Jan 2012, 13:44 · Parangon (Invité)
+[Jour 5]
+J'avais questionné les roses sur les sentiments de celui que j'aimais plus que tout au monde ... Elles ne m'avaient apporté aucune réponse.
+Le campement débordait de ces fleurs qui évidemment comportaient des épines. Il y en avait vraiment trop. Les rescapés, pris de folie amoureuse, ne cessaient d'en rapporter, encore...et encore... L'odeur de ces fleurs devenait entétante et leur putréfaction n'arrangeait rien !
+Une jolie jeune femme, prénommée Enno, devait éprouver le même embarras olfactif que moi, car elle creusait un trou pour y ensevelir les vestiges de ces pauvres fleurs sacrifiées au temple de l'amour. Elle les poussait à main nue, ou du pied dans le trou. Je la regardais faire en me disant
+
+- Les épines des roses sont symbole des peines et des tourments qui accompagnent l'amour. J'veux pas souffrir, moi ! Ce doit être cette île qui nous tourne la tête. Je veux retourner chez moi. Je veux reprendre mon travail. Il faut que je parte d'ici !
+
+Je détournai les yeux de mon Apollon cherchant une issue de secours
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #47 · msg980078 · Jeu 19 Jan 2012, 14:35 · Bing (Modo à la retraite)
+Jour 5
+Je me demande si mon piège à amoureuse, rempli de chocolats et de bouquets de fleurs a fonctionné...
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #48 · msg980108 · Jeu 19 Jan 2012, 17:59 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 5]
+La veille, Béru avait donné des conseils à Gaelfe mais elle était désespérée car elle-même n’arrivait même pas à les suivre. Ce n’était cependant pas pour les même raison, autant Gaelfe était de caractère bourre-dedans sans sentiments, autant Béru était de timidité maladive.
+
+Elle faisait les cents pas entre la plage et le campement en passant par le grand feu allumé par Nad. Elle réfléchissait à la manière dont elle pouvait s’y prendre pour lui montrer ses sentiments. De nombreux couples s’étaient déjà formés lors des petites fêtes mais elle n’avait pas eu le cran, elle, de se jeter à l’eau.
+
+Ce soir là, elle demanda à DJ matou de faire péter le son, mais aussi d’y glisser quelques slows.
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+C’est alors qu’elle l’emmena, main dans la main, au centre de la piste de danse en terre battue. Elle l’enlaça par les épaules, posa sa tête sur son cœur et devina ses pectoraux saillants.
+
+*wouaaaah il est fort !
+
+Un sourire comblé et discret se dessina sur le visage de Béru.
+
+--- #49 · msg980127 · Jeu 19 Jan 2012, 19:09 · Kris14 (Shaolanom)
+Jour 5
+J'ai honte, mais qu'est ce que j'ai honte! Mais pourquoi j'ai douté... Pourquoi je ne lui ai pas fait confiance. Comment puis-je encore me regarder dans un miroir?
+Mais qu'est ce qu'il m'a pris.
+AU moins je suis fixé, j'ai l'impression que les sentiments son réciproques!
+
+Oh lalalala, le voilà.
+Non, non ne va pas par là, oui c'est ça il y a un truc sur ta droite, oui oui sur ta droite aller tourne, tourne aller un peu plus, oui tu y es presque encore un peu, oui vas-y attrape le, encore un effort. Oui c'est bien c'est ça...
+
+Ouais j'lai eu!
+Regardez regardez tous comme il est beau, on va se régler ce soir avant la soirée de Beru!
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #50 · msg980160 · Jeu 19 Jan 2012, 21:21 · lesurvivant (Shaolanom)
+Jour 4
+Il l'avait vu dansé avec quelqu'un d'autre à la soirée de Bing, elle avait dansé avec quelqu'un d'autre!! Qu'est qu'elle lui trouvait de mieux que lui? Il l'observait et était fou de rage, QU'EST QU'IL AVAIT DE PLUS QUE LUI!!!??? Une pensée lui traversa l'esprit, il allait l'éliminer, seul l'un des deux pourrait l'emporter, il lui avait déclaré la guerre, et maintenant il allait se venger. Lesurv était parti se coucher sans se mêler aux autres invités, il entra dans sa tente pour préparer sa vengeance, s'écroula à genoux et se mit à
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+Jour 5
+Il avait toujours envie de les tuer, il voulait la tuer elle car elle était allé avec quelqu'un d'autre, et lui il voulait le tuer aussi... Il préparait sa vengeance, il les laissa faire leur fête et alla s'isoler en forêt, il allait dresser un animal et le retourner contre eux deux, ça leur apprendra...Une fois près des ruines, il sortit une boite de croquette qu'il avait trouvé sur le site de crash
+Petit, petit, viens petit, voila bien, approche-toi, n'ai pas peur, très bien, comment tu t'appelles?
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+Malheureusement pour lesurv', son plan n'avait pas marché, la bête s'était enfui et l'avait mordu, il allait devoir le faire lui-même. Armé de sa boite de croquette vide, il retourna au campement, il y'avait encore des danseurs sur la piste, il fondit sur l'un d'eux et le frappa de plusieurs coup de boites de croquette.
+Tiens, ça t'apprendra, prend-ça, et ça, et ça....
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #51 · msg980182 · Ven 20 Jan 2012, 00:59 · Gaelfe
+JOUR 5
+*Mais de quoi elle s'mêle, celle-ci? Et gnignigni "enrichissant et épanouissant"...et gnagnagna "ouvre-lui ton coeur"... Non mais dites-moi que je rêve!!! Comme si j'avais du temps à perdre dans ces machins à l'eau de rose! Parce que bon, ils sont bien contents d'avoir de quoi se remplir la panse, hein! Et c'est pas en se bisouillant à longueur de journée qu'ils vont gagner leur croûte, ces bons-à-rien...
+'fin, une fois de plus, c'est Bibi qui s'y colle...*
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+*Ah non! Ils en ont laissé partout par terre! Ah ben, c'est malin, j'en ai plein les orteils! Et c'est ce machin vert qui aurait la vertu de... N'importe-quoi... Oh, ça sent pas si mauvais, en fait... Et ça a même un p'tit goût de noisette... Et si... Bon, personne ne regarde? Allez, hop! Histoire de ne pas mourir idiote...*
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+--- #52 · msg980249 · Ven 20 Jan 2012, 13:53 · Bing (Modo à la retraite)
+Jour 6
+Le secret dans la chasse amoureuse, c'est la persévérance!
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+Toujours rien... A part une cariboute égarée...
+Passons aux grands moyens!
+
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+Si avec ça elle ne me voit pas, je rends mon tablier de DJ!
+
+--- #53 · msg980251 · Ven 20 Jan 2012, 13:58 · dine72 (Phi-Karaho)
+Jour 6
+Ces petites soirées étaient bien sympas. Nous avions tous envie de nous rapprocher de notre ame soeur et ces soirées s'y prêtaient bien. "DJ Matou" était doué. Il savait quand mettre un peu d'ambiance et quand être un peu plus langoureux.
+J'avais pu profiter pour me lover dans les bras tant aimés. J'espère cependant que je ne l'avais pas trop ennuyé. Je crois que j'avais été un peu trop bavarde. J'avais passé la soirée à
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #54 · msg980253 · Ven 20 Jan 2012, 14:03 · Nad (Shaolanana)
+Jour 6
+"Dj Matou" avait pris la relève pour le bûcher de signalement.
+Je me sentais épuisée à force de réfléchir et d'échafauder des plans dans ma tête pour le séduire et surtout vaincre ma timidité.
+Je décidais donc de.....
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+En espérant qu'il viendrait à passer par là.
+
+--- #55 · msg980256 · Ven 20 Jan 2012, 14:56 · Parangon (Invité)
+[Jour 6]
+La "furie" qui m'avait agressée, sans que je comprenne pourquoi, il y a quelques jours, était partie chasser l'ours. J'étais intriguée par sa capacité à faire des choses, que nous, pauvres femmes, ne pouvions pas faire. Je voulais savoir comment elle se débrouillait et comment elle pourrait faire pour tuer un ours.
+En espérant que si les choses tournaient mal, surtout pour moi , elle ne me laisserait pas me faire bouffer par un ours, je décidai d'aller la rejoindre.
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #56 · msg980260 · Ven 20 Jan 2012, 15:18 · john doe (Invité)
+[Jour 6]
+JD était heureux. Heureux mais épuisé. Épuisé par la succession des soirées dansantes. Même si l'Amour lui donnait des ailes, il avait grand besoin de repos.
+Il en profitait pour explorer cette ile qui les accueillait depuis près d'une semaine déjà. Il était comme sur un petit nuage, papillonnant de-ci, de-là, de fleur en fleurs tel un colibri aux couleurs chatoyantes. Il humait le parfum enivrant des roses, celui plus délicat de la violette... Cela lui rappelait des bonbons de son enfance à Toulouse qu'il dévorait par paquets entiers.
+Plus tard dans l'après-midi, fourbu, il s'allongea dans les herbes hautes d'une colline. Le vent faisait onduler doucement les grandes tiges. Il ne lui fallut pas longtemps pour s'assoupir et songer à sa nouvelle conquête.
+*Elle était là, devant lui, à demi-nue dans ses vêtements déchirés, ses longs cheveux soyeux ondulant au gré du vent. Elle était si belle...*
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #57 · msg980280 · Ven 20 Jan 2012, 17:48 · Kris14 (Shaolanom)
+Jour 6
+Il s'éveilla avec un mal de crâne incroyable. Lors de la dernière soirée dansante un abruti s'était mis à le frapper avec il ne savait quoi, sans doute une énorme bûche. Il tâta machinalement sa tête et sentit une bosse.
+
+Hé mais il a faillit me tuer. il est fou!
+Il ne perds rien pour....
+
+Il venait de voir son âme sœur, là, pas loin, le cours de ses pensées s'arrêta, puis repris à toute allure.
+Il allait lui faire un joli cadeau. Un très joli cadeau. Un bouquet comme on n'en avait jamais vu encore. Puis il irait au pieds de son balcon et lui ferait la sérénade en évitant d'être entendu de ses parents. Elle apprécierait sûrement puis il écouterait le si joli son de sa voix. Peut-être même l'inviterait-elle à monter dans sa chambre. Il escaladerait le mur déposerait un baiser sur ses douces lèvres et partirait aussitôt puis il reviendrait le lendemain et recommencerait.
+Ou au moins pouvait-il rêver de faire tout cela.
+
+Il se mit aussitôt en quête de fleurs, les plus belles pour la personne la plus merveilleuse au monde.
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+--- #58 · msg980287 · Ven 20 Jan 2012, 18:28 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 6]
+Fouillant dans son gros sac de voyage, Béru en extrayait un petit carnet sur lequel était gravé en lettre d’or « 2012 ». Il s’agissait de son agenda. Elle l’ouvrit à la page du jour et se souvient y avoir inscrit en lettres bleues « vacances » accompagnées d’un smiley joyeux. En dessous, les lignes des heures successives n’étaient pas utilisées. Elle prit son stylo, accroché à son calepin, et écrivit.
+
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+
+« L’avion s’est crashé au milieu d’une île déserte
+et je vit ici avec les autres survivants.
+Je ne suis cependant pas triste de ce qui m’est arrivée
+parce que je pense être tombée amoureuse.
+Il était dans l’avion comme moi,
+mais je ne l’avais même pas aperçu.
+Grâce à ce crash, j’ai pu le rencontrer,
+il est tellement exceptionnel.
+C’est un grand jour !
+Je pense que c’est l’homme de ma vie ! »
+
+--- #59 · msg980305 · Ven 20 Jan 2012, 19:46 · Gaelfe
+JOUR 6
+[image http://img841.imageshack.us/img841/5038/jou6.png] [http://imageshack.us/photo/my-images/841/jou6.png/]
+
+Eh l'ours, tu veux pas lâcher Parangon cinq minutes? Tu mets du sang partout, c'est pénible!
+
+--- #60 · msg980332 · Ven 20 Jan 2012, 20:54 · lesurvivant (Shaolanom)
+Jour 6
+Il se réveilla avec la gueule de bois, tentant de sa rappeler péniblement de la soirée d'hier. Lesurv' s'étira, quand il se souvint: Après avoir pété un câble et tenté d'assassiner Kris avec une boîte de croquette, il avait bu une bouteille d'alcool toruvé prés de la carcasse d'avion, et maintenant il se sentait ridicule: Comment pourrait-elle l'aimer après ce qu'il a fait? En plus il puait,ne s'étant pas lavé depuis six jours. Il se regarda dans un miroir, ses cheveux étaient tout ébouriffés et sales. Il décida d'aller
+-"3.0.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+Il se mit donc à inspecter le site du crash.
+
+--- #61 · msg980421 · Sam 21 Jan 2012, 08:05 · Ennoid (Répertorieuse Shaol')
+Jour 6
+C'était d'une telle tristesse !!! Certaines personnes semblaient éprouver des difficultés à exprimer leur amour à leur douce et tendre moitié, à gérer ces sentiments nouveaux qui faisaient perdre la tête et incitaient à faire les pires folies au nom de la passion...
+
+Dans sa grande bonté, rayonnante du bonheur d'avoir trouvé son bien-aimé, elle eut pitié de ces quelques pauvres âmes perdues et décida de les aider à surmonter leurs tourments pour qu'ils puissent enfin vivre leur idylle pleinement et aveuglément. Aussi passa-t-elle la journée à :
+
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+--- #62 · msg980435 · Sam 21 Jan 2012, 11:23 · Mrpolins (Mister Archipel)
+Jour 7
+Dé=5
+
+--- #63 · msg980439 · Sam 21 Jan 2012, 11:37 · Parangon (Invité)
+[Jour 7]
+La chasse à l'ours s'était mal passée pour moi. Je m'étais faite agressée, une nouvelle fois, et Gaelfe n'avait rien fait pour tenter de me venir en aide. Fidèle à son caractère bourru, elle était restée à observer la scène tout en faisant quelques petites remontrance à l'énorme ours qui avait tenté de me bouffer. Mais, l'ours s'en fichait !
+Finalement, j'avais réussi à m'échapper. J'étais dans un piteux état ! Ca ne se passerait pas comme ça. Ma vengeance serait terrible.
+
+-Je t'aurai, Gaelfe ! Je t'aurai...
+
+Je ne pouvais rien faire pour le moment ; mais, la vengeance est un plat qui se mange froid
+
+Tout en réflechissant à la façon dont je pourrai assouvir ma vengeance, je me dis qu'il y avait peut-être sur cette île des gens plus sociables. Il fallait que je les trouve.
+
+-"2.0.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+Je profitais également de cette recherche pour
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+--- #64 · msg980453 · Sam 21 Jan 2012, 12:12 · Nad (Shaolanana)
+Jour 7
+Les bavardages et différentes leçons données par les uns ou les autres avaient eu raison de son calme......Nad était maintenant à bout de nerfs.
+
+Elle avait besoin de méditer et de prendre la décision qui pouvait tout changer.
+
+Elle se dirigea l'océan pour ......
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+Le bruit des vagues l'apaiserait sûrement.
+
+--- #65 · msg980457 · Sam 21 Jan 2012, 12:16 · dine72 (Phi-Karaho)
+Jour 7
+Je ne savais pourquoi mais il fallait que je m'occupe. J'avais besoin de faire un peu d'exercice. Le meilleur moyen tout en se rendant utile, entre les carcasses d'ours et les roses fanées, était de
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Une fois cela fait, je trouvais finalement que ce n'était pas une mauvaise idée de s'amuser tous les soirs. A mon tour de faire appel à "DJ Matou" et
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #66 · msg980463 · Sam 21 Jan 2012, 12:26 · john doe (Invité)
+[Jour 7]
+"- Dis Gaelfe, au lieu de soutenir Nounours, t'aurais pu aider Parangon ! On est tous dans la même galère ! On doit s'entraider, pas s'entretuer ...
+
+Tout le monde semblait à cran et si JD ne se retenait pas, il allait faire un malheur. Il décida d'utiliser son énergie à quelque chose d'utile :
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #67 · msg980468 · Sam 21 Jan 2012, 13:04 · Ennoid (Répertorieuse Shaol')
+Jour 7
+Elle devait absolument trouver une façon de se rendre utile, ne pouvant plus continuer à passer ses journées entières à traîner et à rêvasser de l'être-aimé, bien qu'elle l'aurait souhaité. Les autres membres du clan risquaient de bientôt lui reprocher son inactivité...
+
+Nad avait décidé d'aller pêcher, et John D'oh de son côté était parti chasser. Elle alla ramasser des herbes aromatiques dans les sous-bois, prépara le feu, et se tint prête à désosser leurs nombreuses captures pour concocter un fabuleux repas digne d'un cuistot de la Team.
+
+-"3.1.0.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+--- #68 · msg980516 · Sam 21 Jan 2012, 15:42 · Bing (Modo à la retraite)
+Jour 7
+- Reviens ma douce, même toute poilute je t'aime quand même!
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #69 · msg980539 · Sam 21 Jan 2012, 18:06 · Kris14 (Shaolanom)
+Jour 7
+Il avait la pêche aujourd'hui. Il se sentait capable de déplacer des montagnes. Seulement il ne l'avait pas croisée.
+Les autres lui paraissaient de plus en plus sauvages. Il commençait à craindre que s'ils se rendaient compte de son amour il se débarrassent de lui et de sa chère et tendre. Il fallait qu'il trouve quelque chose pour la voir sans être vu.
+
+Il partit donc en quête de son aimée et trouva un bon poste d'observation, à couvert discret et constata-t-il avec horreur rempli d'araignées. Il changea immédiatement de lieu d'observation, grimpant en haut d'un cocotier en espérant que personne ne le verrai là en haut. Lui au moins avait une vision dégagée sur tout le campement.
+
+-"4.1.0" Épier son amant (CT4) > Apporte 1 PC
+
+--- #70 · msg980601 · Sam 21 Jan 2012, 20:51 · Gaelfe
+JOUR 7
+Quelle est cette langueur en laquelle je me noie?
+Pourquoi suis-je mélancolique lorsqu'il est loin de moi?
+Ce trouble qui m'envahit dès que je le vois,
+Cette chaleur en mon cœur quand résonne sa voix,
+Sont-ce les flèches d'Amour qui diffusent leur poison sournois?
+Succomberais-je aux feu de ce violent émoi?
+Abdiquerais-je devant Eros et ses douces lois?
+
+Non, j'préfèrerais plutôt qu'on m'arrache le foie,
+M'en vais, à la place, aux braises rajouter un peu d'bois...
+-"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+
+--- #71 · msg980793 · Dim 22 Jan 2012, 00:04 · lesurvivant (Shaolanom)
+Jour 7
+Ayant cherché un sèche-cheveux toute la journée d'hier, Lesurv' décida d'aller se reposer, il quitta le campement et se dirigea vers un cocotier pour y faire la sieste, il vit Kris qui fixait le campement, lesurv' haussa les épaules et s'endormit.
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #72 · msg980816 · Dim 22 Jan 2012, 10:21 · john doe (Invité)
+[Jour 8]
+On est dimanche ! On est dimanche !
+
+Fidèle à son habitude dominicale, JD préparait son matériel de pêche: gaules, appâts, ainsi qu'une glacière remplie de casse-croutes et bières bien fraiches ...
+
+♫♫♪♪♫
+C'est à peine l'aurore
+Et je tombe du plume
+Mon amour dort encore
+Du sommeil de l'enclume
+Je la laisse à ses rêves
+Où je n' suis sûrement pas
+Marlon Brando l'enlève,
+Qu'est c' que je foutrais là ?
+Sur un cheval sauvage,
+Ils s'en vont ridicules
+Dehors y a un orage,
+Y sont mouillés c'est nul !
+Moi j'affûte mes gaules
+Pour partir à la pêche
+Musette sur l'épaule,
+Saucisson, bière fraîche
+
+Quand le soleil arrive,
+Mon amour se réveille
+Le cœur à la dérive,
+Les yeux pleins de sommeil
+Téléphone à sa mère
+Qu'est sa meilleure amie
+Paroles éphémères
+Et tous petits soucis
+J'aimerais bien entendre
+Ce qu'elle dit de moi
+C'est sûrement très tendre,
+Enfin bon, j'entends pas
+Moi je plante mon hameçon
+Tout en haut d'une branche
+Je tire sur le nylon,
+Me ruine une phalange
+
+Le jour avance un peu,
+Mon amour se maquille
+Un œil et puis les deux,
+C'est futile mais ça brille
+Qui veut-elle séduire,
+Je suis même pas là
+Je me tue à lui dire
+Qu'elle est mieux sans tout ça
+Que ses yeux sont plus clairs
+Quand ils sont dans ma poche
+Que vouloir trop plaire
+C'est le plaisir des moches
+Moi je sors une truite
+D'au moins cent vingts kilos
+J' l'ai pitié trop petite,
+Je la rejette à l'eau
+
+Il est midi passé,
+J e reviens les mains vides
+Trop de vent, pas assez,
+L'eau était trop humide
+Alors je rentre chez moi
+Triste comme un menhir
+Et personne n'est là
+Pour m'entendre mentir
+Mon amour est partie,
+Est partie pour toujours
+J'ai perdu mon amour
+Et j'ai perdu ma vie
+♪♪♫♫♪
+Renaud Sechan/J-P Bucolo
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #73 · msg980823 · Dim 22 Jan 2012, 11:16 · Ennoid (Répertorieuse Shaol')
+Jour 8
+Ennoid fut brutalement réveillée à l'aurore par l'horrible chant tonitruant d'un pêcheur trop motivé. N'arrivant plus à retrouver le sommeil, elle passa ces quelques heures qui la séparaient du réveil des autres à se remémorer tous les curieux et troublants évènements qui c'étaient produits sur cette drôle d'île en 8 jours...
+
+*Déjà 8 jours que nous nous sommes crashés ! Le temps défile à une vitesse folle ici !*
+
+Entre toutes ces fêtes organisées, son idylle avec son beau roméo et les comportements étranges et farfelus de ses copains naufragés, elle ne voulait absolument rien oublier de tout ce qui s'était passé. Aussi décida-t-elle de tout noter.
+
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+
+--- #74 · msg980824 · Dim 22 Jan 2012, 11:43 · Nad (Shaolanana)
+Jour 8
+Quel était cet animal qui poussait des cris de douleurs ? Nad s'avança prudemment de l'endroit d'où lui parvenait la plainte.......Quelle ne fût pas sa surprise en s'apercevant qu'il s'agissait de JD qui essayait de se prendre pour Renaud.
+
+Elle préféra s'éclipser plutôt que de rester là à souffrir en écoutant cette chanson.....
+
+Elle allait faire une surprise à l'être aimé en allant......
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+Elle les déposerait en catimini devant sa couche sans un mot en espérant qu'il saurait.
+
+--- #75 · msg980835 · Dim 22 Jan 2012, 12:11 · Parangon (Invité)
+[Jour 8]
+Toutes ces émotions des derniers jours m'avaient mise sur les rotules. Aujourd'hui serait peut-être plus calme. Je regardais mes compagnons ! Enno écrivait son journal, Kris était perché au sommet d'un cocotier...pourvu qu'il ne tombe pas... Nad était partie cueillir des roses, John chantait à tue tête, Lesurv' se reposait et avait décidé de ne rien faire.
+
+Le chant de John me vrillait les oreilles. J'avais besoin de calme pour réfléchir à notre situation. M'éloignant du groupe, je trouvais un coin tranquille dans une crique et m'allongeais pour méditer. Mais le sommeil s'est rapidement emparé de moi.
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #76 · msg980840 · Dim 22 Jan 2012, 12:15 · dine72 (Phi-Karaho)
+Jour 8
+
+Mais quels étaient ces cris? Une chanson? Mais qui pouvait souffrir cette cacophonie? Je ne pouvais supporter une tel massacre. Mes oreilles si sensibles.... Il me fallait trouver de quoi les protéger... Du coton? Ou en trouver sur cette ile?
+Et c'est alors que je vis revenir Nad, les bras remplis de roses. Des pétales! Oui, Nad allait me sauver! La douceur des pétales de roses feraient le bouchon sauveur du massacreur de chansons!
+
+Mais non, trop tard... Je ne la voyais plus:
+
+Je n'allais pas pouvoir supporter tout ça. J'allais faire un massacre.
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #77 · msg980874 · Dim 22 Jan 2012, 15:11 · Bing (Modo à la retraite)
+Jour 8
+[RPiste en grève, parce qu'on en a gros!]
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #78 · msg980891 · Dim 22 Jan 2012, 17:01 · Gaelfe
+JOUR 8
+Quel joli brin de voix! Quel plaisir de s'éveiller sur un rythme aussi entrainant! Pour sûr que ce chant viril va attirer les quelques bécasses qui traînent dans le coin!
+
+Toute guillerette, Gaelfe s'en alla donc
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #79 · msg980897 · Dim 22 Jan 2012, 17:05 · lesurvivant (Shaolanom)
+Jour 8
+Lesurv qui était en train de se reposer tranquillement fut dérangé par JD et sa chanson (si on peut appeler ça une chanson). Il prit la première chose qu'il vit, c'est à dire une branche et la lança sur JD, il le rata et tenta de se rendormir, il se tourna dans tout les sens, mais impossible. Il se leva et regarda autour de lui, les survivants étaient sur les nerfs, Lesurv' se boucha les oreilles et partit ramasser du bois en forêt pour
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+J'espère qu'ils arriveront à temps...
+
+--- #80 · msg980903 · Dim 22 Jan 2012, 17:13 · Mrpolins (Mister Archipel)
+Voici les huit lettres que Cupicon a reçu:
+
+[Citation de: Lettre 1]
+A Toi mon Amour,
+Voila 10 déjà 5 jours
+Que tu m'as tapé dans l'oeil
+Et que je brule d'amour.
+Je suis comme un écureuil
+Qui mate une noisette.
+Je ne dors et ne mange plus.
+Tu es entré dans ma tête,
+Car tu m'as vraiment plu.
+Viens, fuyons cette ile,
+Vivons notre amour ailleurs.
+Ils sont tous débiles
+Je te couvrirais de fleurs.
+Ton *bip* pour toujours
+[Citation de: Lettre 2]
+Mon tendre ami,
+Je vous fais parvenir cette missive. Lisez-la avec soin ! Souvenez-vous que parfois, un message peut en cacher deux autres !
+
+Si aujourd'hui, je prends la plume, c'est qu'il faut que je vous fasse un aveu :
+Jamais nul être sur Terre ne troubla ainsi mon âme.
+Vous vous montrez parfois tellement distrait :
+Aviez-vous remarqué que je vous aimais ?
+Dans la forêt, rappelez-vous, vous m'aviez dit avoir perdu
+L'idée folle de pouvoir un jour, découvrir la passion et vivre
+De jolies choses. A ces mots, j'ai commencé à
+Vous caresser la joue. Vous avez alors éclaté de
+Rire. Vous êtes-vous aperçu que c'était
+De la honte qui empourprait mes joues ?
+Moi qui cachais, depuis des jours, ce que
+Je ressentais pour vous, cette affection, que
+Vous, à ce moment-là, réclamiez avec tant d'ardeur :
+Briserais-je la mélancolie qui vous accable en vous offrant
+La clef du Bonheur et celle du Paradis?
+Tête, corps et âme, je m'abandonne à vous toute entière.
+Et si,
+Je pouvais subtiliser, à mon tour, votre cœur et que
+Vous fermiez les yeux sur ce petit larcin, je vous
+Dévorerais de baisers et de caresses. Vos jours, aussi doux que possible, je
+Les rendrais. Je vous le promets.
+Yeux dans les yeux, nous avancerons ensemble sur le chemin de l'Amour Éternel...
+[Citation de: Lettre 3]
+Je t'aime, je t'aime, je t'aime
+Oh ! que je t'aime
+Ma raison vacille
+Je ne suis qu'une femme
+La plus folle des femmes
+Et pourtant je t'aime
+
+Je t'aime, je t'aime, je t'aime
+D'amour et de haine
+Je t'aime, je t'aime, je t'aime
+Tant que j'en délire
+Je n'ai rien à dire
+Ma douce torture
+Que te dire je t'aime
+
+Ta tigresse
+[Citation de: Lettre 4]
+Cher Toi,
+Le jour où notre avion s’est crashé,
+J’aurai normalement du être sous le choc,
+Mais mon moral était loin d’être désespéré,
+Même si nous n’avions pas de manioc.
+
+Il n’a suffit sur toi que d’un regard,
+Qu’est né en mon être un désir,
+Ton prénom n’est point Gaspard,
+Toute ma vie, j’aimerai te l’offrir.
+
+Sur mon chemin, je ne te laisserai choir,
+Des roses en main, tu m’as fait la cour,
+Nous nous souhaiterons le bonsoir,
+Après nous avoir démontrer notre amour.
+[Citation de: Lettre 5]
+Mon amour,
+
+Lorsque ton regard a croisé le mien, j'ai immédiatement su que je venais de trouver mon âme sœur.
+Tout mon être s'est arrêté un instant face à ta vision enchanteresse. Tes cheveux ondulés flottant dans la brise matinale, tes yeux ténébreux cachant mille et un secrets, ton nez parfait, ta magnifique bouche... Tu ne pouvais-être qu'un ange tombé du ciel.
+Je t'ai abordé et tu m'as parlé de ta voix envoutante, le monde autour de moi m'a soudain paru à la fois immense et complètement minuscule, mais mes yeux ne pouvaient se détacher de toi.
+
+Depuis ce jour, je pense à toi. Sans cesse tu es présente dans mes pensées. Mes nuits sont si douces depuis que je t'ai croisée.
+Je me rappelle comme si c'était hier de notre première conversation, oui c'est vrai que c'était il y a moins d'une semaine, mais j'ai l'impression que je te connais depuis toujours. Je pense que nos destins étaient liés depuis longtemps.
+
+Ma douce, j'aime le son cristallin de ta voix et ta manière de rougir lorsque nous discutons.
+Il me tarde que nous fassions une nouvelle promenade le long de la plage. Nous pourrons nous asseoir et regarder le soleil se coucher sur l'océan.
+
+Le temps loin de toi me paraît si long.
+
+Mon coeur est à toi pour toujours,
+Je t'aime
+[Citation de: Lettre 6]
+Amour inattendu,
+
+Toi qui as su dégeler la gangue qui existait autour de mon coeur,
+Toi qui fait vibrer toutes les fibres de mon être,
+Toi qui enfin me redonne confiance dans l'être humain,
+Accepte cette toute petite lettre que j'ose à peine t'envoyer
+Tellement elle représente peu face à tout ce que je ressens pour toi!
+
+Je ne suis pas douée avec les mots mais
+Je dois pourtant faire l'effort pour toi
+Mon âme sœur si inattendue
+Mon opposé et en même temps mon double que
+Je n'aurais jamais osé espérer
+
+C'est par les actes que je te montrerais
+Combien je peux apporter à ta vie
+Incroyablement heureuse
+Extraordinairement comblée
+C'est tous les jours que je te prouverais mon amour
+
+Tu seras l'objet de toutes mes attentions
+Tu seras la seule obsession de ma vie
+Tu seras l'assouvissement de tous mes désirs
+Choyée, câlinée, caressée tous les jours
+Tu seras le centre de ma vie
+
+Éternellement,
+[Citation de: Lettre 7]
+[image http://i41.servimg.com/u/f41/14/71/84/45/649_km10.jpg]
+[Citation de: Lettre 8]
+[image http://img805.imageshack.us/img805/2793/bordure.jpg]
+Ô toi mon tendre amour,
+Mon prince, mon roi, mon idéal...
+
+Qu'elle est donc cette sensation étrange qui m'envahit
+Mon cœur de marbre se serait-il remis à battre ?
+J'ai froid, je tremble, je suis transie
+Je suis effrayée, mais à la fois pourtant si comblée.
+
+Mais comment cela a-t-il pu se produire
+Comment ai-je pu ne jamais rien voir venir ?
+Par un quelconque sortilège, en plein cœur j'ai été touchée
+Et à la vision de ton corps d'Adonis j'ai succombé.
+
+Ô créature mythique d'un autre monde
+Es-tu seulement réel ?
+Ou n'es-tu que le fruit de mon imagination
+Un divin fantasme inassouvi...
+
+Pour la toute première fois de ma vie
+Je ne pense plus uniquement à ma seule survie
+Te rendre heureux est désormais ma priorité
+Je dois tout faire pour ne jamais te désapointer.
+
+Ton parfum enchanteur est encré au fond de moi
+Ton visage m'apparaît chaque fois que je ferme les yeux
+La douce chaleur de ta peau me fait divaguer
+Jamais je n'aurais cru qu'une telle perfection puisse exister.
+
+Ces rares mais si fabuleux moments où
+Loin des regards indiscrets, à l'insu de tous
+Nous nous retrouvons enfin, enlacés sous un palmier
+Me donnent la force et le courage de persévérer.
+
+Mais cet anonymat un jour me rendra folle
+Je rêve du moment où nous n'aurons plus à nous cacher
+Où je pourrai grimper sur la plus haute colline de l'archipel
+Et exclamer mon amour au monde entier.
+
+Peu m'importe dorénavant d'être seccourue
+Être ici, où là-bas...
+L'important c'est d'être dans tes bras
+Je ne repartirai pas de cette île sans toi.
+
+Alors je t'en supplie défions les convenances
+Ignorons les "qu'en dira-t-on"
+Jouons la carte de l'indifférence
+Et ensemble au grand jour célébrons notre union.
+
+Ta douce envoûtée,
+♥♥♥ Bip ♥♥♥
+Vous pouvez dès maintenant voter pour la lettre que vous préférez dans le topic des Messages Supprimés. Le nom de ceux qui ont envoyé les lettres et du gagnant seront révélés à la fin.
+
+--- #81 · msg980955 · Dim 22 Jan 2012, 19:21 · Kris14 (Shaolanom)
+Jour 8
+Que de bruit ce matin. JD chantait fort faux.
+Il s'approcha de Parangon et persuadé qu'elle faisait semblant de dormir commença à lui parler de tout et de rien.
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #82 · msg980962 · Dim 22 Jan 2012, 19:56 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 7]
+Tous les autres survivants semblaient absorbés par les tâches quotidiennes. La plupart étaient nerveux : Parangon en voulait à Gaefe pour absence d’aide à autrui en danger, Nad ne tolérait plus aucune remarque ni conseil, JD était d’avis que le mieux était de s’entraider et Béru était bien d’accord avec sa vision des choses. Elle avait d’ailleurs perdu tout espoir de quitter le bout de terre égarée au milieu de l’Océan sur laquelle, il y a une semaine, leur avion s’était écrasé. Joignant ses mains, s’agenouillant dans l’herbe haute d’une clairière calme, levant ses yeux au ciel, elle se mit à prier pour que quelqu’un, n’importe qui, vienne les chercher.
+
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+* Venez me chercher avec l’homme de ma vie ! S’il vous plait !
+
+[Jour 8]
+Ce matin-là, bien emmitouflée dans sa couverture, Béru rêvait d’amour et d’eau fraiche. Elle se réveilla soudainement en sursaut. Dans un geste machinal, elle voulut éteindre son réveil mais celui-ci n’y était pas. Elle ouvrit les yeux péniblement et vit la toile de la tente. Elle comprit alors que sa prière de la veille n’avait pas été exaucée. Ils étaient toujours sur l’île de leur naufrage aérien. Elle se leva et chercha l’endroit d’où lui parvenait le bruit qui l’avait réveillée. Ce n’était qu’autre que JD qui semblait vouloir appâter le poisson d’une manière peu satisfaisante.
+
+*Ce boucan va faire fuir tous les animaux !!
+
+C’est alors que lui vint une idée. Et si elle utilisait ce vacarme pour chasser ? Elle l’utiliserait pour rabattre le gibier jusqu’à elle. Il fallait alors qu’elle se tienne à l’opposé du chahut de JD et elle attendrait là.
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+Elle patienta un long moment mais aucun ours ne se manifesta. Il y eu cependant une bande de nasique qui, sautant d’arbres en arbres, cracha sur Béru au passage.
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+--- #83 · msg981144 · Lun 23 Jan 2012, 13:13 · john doe (Invité)
+[JOUR 9]
+La chansonnette poussée la vieille par le bon JD n'avait visiblement pas plu à ses compagnons d'infortune. Décidément le chant et lui faisaient 2 ..Alors pour se faire pardonner, quoi de mieux d'une petite sauterie ?
+
+"-Les amis ! Je vous invite à une soirée dansante !"
+
+[image http://d6.img.v4.skyrock.net/d62/backtothefutur85/pics/470081002_small.jpg]
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citer]
+- 3 PA: Doubler sa tâche pour la journée
+[Citer]
+JOUR 3
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+JOUR 4
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+[Citation de: MJ]
+OK!
+
+--- #84 · msg981145 · Lun 23 Jan 2012, 13:14 · Ennoid (Répertorieuse Shaol')
+Jour 9
+À son réveil ce matin-là elle resta allongée de longues minutes, lasse, observant avec dédain une famille de cafards qui tentait par tous les moyens de se pousser avec les restes d'une carcasse d'opossum qui avait servie de repas la veille, les nuées de petites mouches à fruits qui entouraient les bouquets de roses fanées, le mille-pattes hideux qui marchait le long de sa jambe...
+
+- Ooouuaaaaaaaaaaaaah !!!
+
+Dans sa panique elle fit quatorze fois le tour du campement en courant, tout en arrachant ses vêtements, pour finalement aller se jeter à la mer, souhaitant ainsi se débarrasser définitivement de l'intrus qui en réalité avait déjà lâché prise depuis longtemps.
+
+Lorsqu'elle revint au campement quelques minutes plus tard, peu fière de sa toute légère perte de contrôle, elle scruta à nouveau les lieux du regard. Partout où elle regardait crasse et bestioles rampantes régnaient ! Il était hors de question de demeurer dans un endroit aussi sale.
+
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+Obnubilée par son nouveau défi, elle n'avait point réalisé qu'à quatre pattes par terre avec sa brosse à dent et sa tenue devenue... légère depuis sa rencontre avec le mille-patte, elle risquait d'attirer l'attention plus qu'elle ne le désirait.
+
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+Une fois sa tâche terminée, satisfaite de la propreté des lieux, elle se dirigea vers les bois d'où elle revint quelques minutes plus tard avec un gros bâton de bois, aux proportions semblables à celle d'un bâton de baseball. Elle se dirigea innocemment vers le groupe en sifflotant, puis soudainement pris son élan et sans crier gare frappa de toute ses forces le crâne de... Bing !
+
+[Citer]
+Jour 4 -"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+Jour 5 -"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+Jour 6 -"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+[Citer]
+- 4 PA: Le "paf" assomme un autre survivant et l'empêche de jouer pour deux journées
+[Citation de: MJ]
+OK!
+- Méfiez-vous du chat qui dort !
+
+Déclara-t-elle simplement à l'assistance figée et abasourdie devant une telle violence gratuite...
+
+--- #85 · msg981158 · Lun 23 Jan 2012, 13:55 · Nad (Shaolanana)
+Jour 9
+Y'avait de l'orage dans l'air et les coups commençaient à pleuvoir du côté d'Ennoid......Pauvre fille, la folie s'était emparée d'elle.
+
+A l'occasion de la nouvelle sauterie organisée par JD, Nad se dit qu'il serait bien de décorer un peu les lieux mais pour ça, il lui fallait aller......
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+et créer une atmosphère chaleureuse......
+
+-"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+
+--- #86 · msg981174 · Lun 23 Jan 2012, 14:35 · dine72 (Phi-Karaho)
+Jour 9
+
+Je voulais offrir des roses à mon amour et Nad revenait avec des fleurs toutes cueillies. L'occasion était trop belle...
+
+[Citer]
+Jour 2-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Jour 7-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citer]
+-
+- 4 PA: Voler la journée de quelqu'un (le post qui précède)
+
+[Citation de: MJ]
+OK!
+
+Après avoir déposé mes roses devant la couche de mon amour, j'eus un peu de remords et m'enfuis un peu plus loin. Les yeux dans le vague, ...
+
+"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #87 · msg981259 · Lun 23 Jan 2012, 19:35 · Gaelfe
+JOUR 9
+Ah enfin un peu d'action! Dans cette ambiance électrique, Gaelfe se sentit pousser des ailes : elle allait, contrairement à son habitude, participer à la soirée organisée par John D'Oh! Mais ces soirées étant d'ordinaire fort ennuyeuses, elle décida de préparer un petit spectacle, histoire de mettre un peu d'animation. Elle enfila donc son bonnet à clochette, ses chaussons fourrées de plumes de mouettes et sa tunique en poils de loup. Elle observa un instant son reflet dans une flaque d'eau. IL risquait d'être là ce soir... Elle décida donc de féminiser un peu sa tenue de fête en y ajoutant un collier orné de crânes de musaraignes et de phalanges de babouins.
+
+Puis elle partit d'un bon pas en direction de la forêt. Elle avait besoin d'un partenaire pour répéter son numéro de claquettes bavaroises...
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #88 · msg981260 · Lun 23 Jan 2012, 19:39 · Kris14 (Shaolanom)
+Jour 9
+Mais que se passait_il ici?
+Les gens devenaient complètement fous!! Il se tapaient dessus violemment, se piquaient leurs fleurs de l'un à l'autre. JD semblait avoir tout à coup quatre bras, il préparait une soirée et une contre-soirée en parallèle. Et la bucheronne qui essayait d'apprendre à danser à un ours.
+C'était à n'y rien comprendre. Cela annonçait-il un grave danger? Il savait que les animaux ressentaient les catastrophes naturelles avant les humains. Mais après ce crash, ne redevenaient-ils pas tous des animaux. Oui ce devait être ça ils retrouvaient leur instinct primaires.
+Il y allait avoir du grabuge. Pourvu que son aimée ne soit pas mêlée à tout ça.
+
+Il préféra prendre quelques précautions et se préparer au cas où il finirait par y avoir des morts.
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #89 · msg981274 · Lun 23 Jan 2012, 20:53 · Parangon (Invité)
+[Jour 9]
+John avait organisé une nouvelle fête. Je n'avais pas très envie de participer à cette fête car j'espérais toujours trouver d'autres traces de vie humaine sur cette île. Je partis donc
+
+-"2.0.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #90 · msg981628 · Mar 24 Jan 2012, 17:16 · Mrpolins (Mister Archipel)
+Jour 10
+Dé=6
+
+--- #91 · msg981630 · Mar 24 Jan 2012, 17:24 · Nad (Shaolanana)
+Jour 10
+Nad était dégoûtée par l'attitude de Dine (se faire détrousser de toutes ces roses pour l'être aimé), mais comme la violence n'apportait rien de bon, elle préféra bouder loin du campement et de ses occupants.
+
+Elle rentra dans la jungle pour.....
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Et la prochaine fois que Dine recommencerait, Nad passerait à l'action !!!!
+
+--- #92 · msg981632 · Mar 24 Jan 2012, 17:29 · john doe (Invité)
+[JOUR 10]
+10 jours. Ça faisait exactement 10 jours qu'ils s'étaient crashés sur cette île surprenante... JD se posait pas mal de questions :
+
+Pourquoi ? Qui ? Comment ? Quand ? ... Pourquoi sur cette île ? Qui est responsable de ce merdier ? Comment va-t'on s'en sortir ? Quand arriveront les secours ?
+
+JD avait besoin de faire le point, il s'isola du groupe. Il s'assit face sur la plage face au soleil couchant et nota ses pensées dans un petit calepin.
+
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+
+--- #93 · msg981633 · Mar 24 Jan 2012, 17:32 · dine72 (Phi-Karaho)
+Jour 10
+J'étais désolée et allais m'excuser vers Nad. Mais en fait, je crois que j'avais besoin de
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #94 · msg981661 · Mar 24 Jan 2012, 18:38 · Gaelfe
+JOUR 10
+Trop l'éclate, cette soirée! Et les gars, ça vous dit pas de s'faire un p'tit after dans le... Zzzzzzzzzzz zzzzzzz zzzzzzzzzzzzz...
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #95 · msg981665 · Mar 24 Jan 2012, 18:59 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 9]
+Une merveilleuse fête était organisée par JD. Une fête avec le ventre creux n’allait pas être très réussie, les survivants n’auraient pas d’énergie pour se trémousser sur la piste de danse. C’est pourquoi, Béru rassembla du manioc, des noix de cocos et des restes de viande et fit mijoter le tout dans une casserole cabossée et légèrement noire de suie.
+
+-"3.1.0.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+Elle espérait surtout montrer ses talents de cuisinière à celui qu’elle aimait.
+
+[Jour 10]
+Epuisée du grand air, des corvées et de cette vie sur cette île, Béru s’éclipsa discrètement loin du campement.
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+Elle espérait cependant qu’il vienne la rejoindre. Ses mains douces et chaudes seraient posées sur sa taille dénudée, son regard bienveillant ne regarderait plus qu’elle et ils discuteraient ainsi de leurs projets futurs.
+
+--- #96 · msg981666 · Mar 24 Jan 2012, 19:01 · Kris14 (Shaolanom)
+Jour 10
+Je vais lui offrir une rose pour chaque jour depuis que je la connais, puis une rose pour chaque soirée où j'ai pensé à elle, et une rose pour chaque jour où je l'ai vue et encore une rose pour chaque jour où l'on s'est parlé et encore une pour...
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+--- #97 · msg981692 · Mar 24 Jan 2012, 20:04 · Parangon (Invité)
+[Jour 10]
+Dans ma recherche de gens civilisés qui ne montraient pas des signes de folie en creusant des tombes, en inondant notre camp de roses, en piquant les bouquets des copains, en nettoyant le camp avec une brosse à dents...et j'en oublie certainement ...j'avais fini par m'égarer.
+Je tombais sur une trace d'ours très reconnaissable [image http://img15.hostingpics.net/pics/703424ours.png] [http://www.hostingpics.net/viewer.php?id=703424ours.png] , et, dans ma petite tête, je me dis que le moment était peut-être venu de prendre enfin ma revanche sur ce plantigrade qui n'avait pas hésité à m'attaquer par surprise.
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+Une fois que je lui aurais fait sa fête, à lui, le tour de Gaelfe viendrait.
+
+--- #98 · msg981801 · Mer 25 Jan 2012, 06:37 · Ennoid (Répertorieuse Shaol')
+Jour 10
+- Mais où est donc passée la charmante ambiance romantique et timide des premiers jours? Et l'enivrante atmosphère mielleuse et torride des jours qui ont suivi? Qu'est-ce que ce soudain bellicisme? Est-ce ainsi que vous désirez célébrer Cupicon, avec conflits et hostilités en tout genre?
+
+Peut-être avait-elle très légèrement contribué à briser l'enchantement qui régnait au campement en attaquant aussi froidement le D.J. la veille? Repentante, elle voulu rattraper le coup et calmer l'agressivité palpable tout en rétablissant le mood sensuel et passionné dans lequel ils baignaient tous quelques jours plus tôt...
+
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+--- #99 · msg981851 · Mer 25 Jan 2012, 12:21 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Jour 11]
+L'ambiance romantique dont Ennoid parlait la veille manquait aussi à Béru. Avec ce mépris qui avait parcouru le campement ces derniers jours, Béru appuya les dires d'Ennoid.
+
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+--- #100 · msg981852 · Mer 25 Jan 2012, 12:42 · Gaelfe
+JOUR 11
+Elle s'était enfin décidée à l'approcher. Peut-être qu'elle lui ferait un sourire, juste histoire d'être aimable... Bon, c'était pas un mauvais bougre après tout. Elle pouvait bien lui dire bonjour, ça engageait à quoi? Et puis, il avait l'air d'avoir les joues assez douces. Pour vérifier, elle allait lui faire la bise, pourquoi pas? Et du peu qu'elle en avait vu, son torse était aussi musclé que celui d'un orang-outan mâle. Alors quel mal y aurait-il à ce qu'elle se serre très fort contre lui? Fallait bien s'assurer que ses pectoraux étaient aussi développés qu'ils en avaient l'air... Ça voulait pas dire qu'elle avait des idées derrière la tête, c'était pas l'genre de la maison, ça. Non, elle voulait juste savoir s'il était aussi solide qu'il en avait l'air... Simple curiosité... Un genre d'expérience scientifique, quoi... Ni plus, ni moins... Pas de quoi en faire tout un plat.
+Bon, et puisqu'elle se trouvait à côté de la clairière, elle allait lui ramener une petite bricole. Trois fois rien. Un p'tit souvenir. Par politesse.
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+Et comme elle n'aimait pas faire les choses à moitié, elle en profita pour :
+
+[Citer]
+
+- 3 PA: Doubler sa tâche pour la journée
+
+[Citer]
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+[Citation de: MJ]
+OK!
+
+--- #101 · msg981857 · Mer 25 Jan 2012, 13:17 · dine72 (Phi-Karaho)
+Jour 11
+Je sentais bien qu'il fallait que je me fasse pardonner. Peut etre qu'en allant chercher de quoi faire un bon repas...
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+[Citer]
+Jour 5-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+Jour 8-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Jour 11-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+[Citer]
+-
+- 3 PA: Doubler sa tâche pour la journée
+
+[Citation de: MJ]
+OK!
+Avec 2 ours il devrait y en avoir suffisamment pour faire un sacré banquet!
+
+--- #102 · msg981858 · Mer 25 Jan 2012, 13:19 · Parangon (Invité)
+[Jour 11]
+La chasse à l'ours ne s'était pas mal passée, sauf que l'ours que j'avais trouvé était un vieil animal déjà mort. Je ne pouvais vraiment pas le ramener au camp. Nous serions tous morts, à notre tour, si nous mangions sa chair. Il empestait vraiment. Je ne supportais pas son odeur. Je décidai donc de l'enterrer.
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #103 · msg981876 · Mer 25 Jan 2012, 14:31 · Ennoid (Répertorieuse Shaol')
+Jour 11
+- Poursuivons notre quête de l'ambiance romantique parfaite ! Je ne sais pas pour vous, mais moi j'ai une folle envie de danser aujourd'hui !
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #104 · msg981877 · Mer 25 Jan 2012, 14:33 · john doe (Invité)
+Jour 11
+Malgré tout l’amour qu'il avait pour Elle, JD n'en pouvait plus de celle ile ... Même dans ses pires cauchemars , il n'aurait jamais imaginé que cela puisse être si pénible.
+Et dire qu'il voulait postuler pour participer à Koh Lanta ! Il tomba les genoux à terre et leva les yeux au ciel :
+
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+La nuit dernière avait été terrible : un cyclone était passé à quelques kms de l'ile et le campement avait souffert. JD remit en peu d'ordre et décida qu'il fallait consolider leur abri. A l'aide de branchages et feuilles de palmier, il entreprit de rendre la petite cabane plus confortable pour Elle et lui :
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+Satisfait de lui, il contempla son chef-d’œuvre. Puis il se dirigea vers Ennoid :
+
+"- Tu ne sais pas animer, laisse moi faire !"
+
+[Citer]
+-
+- 4 PA: Voler la journée de quelqu'un (le post qui précède)
+
+[Citer]
+Jour 9
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citation de: MJ]
+OK!
+[Citation de: MJ]
+OK!
+
+--- #105 · msg981888 · Mer 25 Jan 2012, 16:06 · Bing (Modo à la retraite)
+Jour 11
+Ohé, ohé, capitaine abandonné... ♫
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+[Citer]
+Jour 3-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+Jour 7-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+[Citer]
+- 3 PA: Doubler sa tâche pour la journée
+
+[Citation de: MJ]
+OK!
+
+--- #106 · msg981901 · Mer 25 Jan 2012, 17:43 · Nad (Shaolanana)
+Jour 11
+Aujourd'hui, j'ai décidé de m'accorder un repos bien mérité......
+
+-"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #107 · msg981918 · Mer 25 Jan 2012, 18:55 · Kris14 (Shaolanom)
+Jour 11
+Kris était d'une humeur massacrante. Il ne pouvait pas rester en place. Il avisa la saleté et le désordre dans leur campement de fortune. Il se transforma en véritable fée du logis, même si certains l'auraient plutôt qualifié de tornade ménagère...
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+[Citer]
+- 3 PA: Doubler sa tâche pour la journée
+
+[Citer]
+
+[Citation de: kris14 le Dim 15 Jan 2012, 21:12]
+[Jour 1]-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+[Citation de: kris14 le Mar 17 Jan 2012, 19:34]
+Jour 3-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+[Citation de: kris14 le Lun 23 Jan 2012, 19:39]
+Jour 9-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+[Citation de: MJ]
+OK!
+
+--- #108 · msg981993 · Mer 25 Jan 2012, 22:30 · lesurvivant (Shaolanom)
+Jour 9:
+Pfff je suis épuisé, je vais dormir je pense...Ah non j'ai faim, je vais aller pêcher...
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+Jour 10
+Mais...C'est quoi ce bazar, pourquoi Bing est assommé? L'ambiance a été plombée d'un coup, je dois quitter cette île
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+Jour 11
+C'est malsain par ici, je vais m'isoler je crois
+Je vous laisse, je dois aller euh.....faire des trucs en forêt...
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #109 · msg982104 · Jeu 26 Jan 2012, 14:04 · Mrpolins (Mister Archipel)
+Jour 12
+Dé=3
+
+--- #110 · msg982113 · Jeu 26 Jan 2012, 15:18 · john doe (Invité)
+[JOUR 12]
+Depuis quelques jours JD sentait que l'attirance de sa Belle n'était plus aussi forte qu'au début. Il se demandait si elle n'avait pas des vues sur un autre survivant...
+Il repéra un arbre au feuillage bien touffu et facile à escalader. Il prit position sur une branche assez épaisse (son embonpoint nécessitait quelques précautions) :
+
+-"4.1.0" Épier son amant (CT4) > Apporte 1 PC
+
+Il l'observa une bonne partie de la journée. Finalement, il s'était fait du mouron pour rien, elle avait vaqué à différentes occupations anodines.
+
+--- #111 · msg982120 · Jeu 26 Jan 2012, 15:54 · Bing (Modo à la retraite)
+Jour 12
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+--- #112 · msg982123 · Jeu 26 Jan 2012, 16:56 · Nad (Shaolanana)
+Jour 12
+Il fallait joindre l'utile à l'agréable.....comme Nad n'avait pu offrir son dernier bouquet étant donné que la méchante Dine le lui avait volé, Nad devait recommencer afin de se manifester auprès de qui vous savez.
+
+C'est d'un pas léger qu'elle s'éloigna vers la mer en coupant par la roseraie.......
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+Elle fit un bouquet de 12 roses rouges, une pour chaque jour depuis qu'elle avait croisé son regard si envoûtant.
+
+Une fois son bouquet en sécurité dans sa musette de pêche, Nad tenta de se changer les idées en essayant de rapporter du poisson pour le dîner.
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #113 · msg982133 · Jeu 26 Jan 2012, 17:13 · Parangon (Invité)
+[Jour 12]
+Dine avait ramené 2 ours au camp. Nous avions fait bombance. Avant de me trouver sur cette île, il ne me serait jamais venu à l'esprit de manger de l'ours. Mais, nécessité oblige. J'étais néanmoins un peu écoeurée par toute cette viande d'ours, et, je craignais que quelqu'un en ramène... encore. Je voulais la faire disparaître. Je me mis donc à
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Je pourrai ainsi y ensevelir toutes les carcasses !
+
+--- #114 · msg982138 · Jeu 26 Jan 2012, 17:30 · dine72 (Phi-Karaho)
+Jour 12
+Le temps commencait à me paraitre long et je déprimais un peu. Il me fallait m'occuper un peu de moi
+
+-"3.0.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+
+--- #115 · msg982160 · Jeu 26 Jan 2012, 19:08 · Kris14 (Shaolanom)
+Jour 12
+Un peu de nourriture c'est ça qu'il lui fallait. Surtout autre chose que de l'ours, Kris commençait à en avoir sa claque des ours farcis, des ours à la broche, des civets d'ours, des ours à l'orange, des ours en peluche. Trop c'était trop.
+Il espéra avoir capturé ne serait-ce qu'un petit lapin.
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #116 · msg982220 · Ven 27 Jan 2012, 00:57 · Gaelfe
+JOUR 12
+Elle avait appâté le poisson, il était temps de ferrer sa prise. Et quoi de mieux qu'une belle soirée au clair de lune?
+
+Gaelfe décida de prendre les choses en main. Duos de mousses Banane-Tripes de sanglier, cocktails de jus de navets, pogos endiablés, symphonie a capella des plus grands tubes de Patrick Sébastien, combats de crabes... Elle avait passé la journée à tout préparer.
+
+Et le soir venu, alors que la fête battait son plein, elle termina cul sec sa bouteille d'alcool de patate, prit son courage à deux mains, se pencha vers lui et lui glissa suavement à l'oreille :
+
+"Che foudrais te dire que jelgdfju'lhgùlrgzeklerk..."
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #117 · msg982228 · Ven 27 Jan 2012, 01:42 · Ennoid (Répertorieuse Shaol')
+Jour 12
+C'était plus fort qu'elle. Tous les deux jours lui venait une rage meurtrière qu'elle n'arrivait pas à contenir. Elle avait à nouveau besoin d'une victime, alors elle passa la journée à espionner les survivants pour choisir avec soins sa prochaine cible...
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+Elle avait trouvé sur qui elle déverserait sa fureur cette fois. Elle resta là un moment à l'observer, tapie dans l'ombre...
+
+- Qu'est-ce que tu en dis toi l'arbre ? On s'attaque à çuilà ?
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #118 · msg982240 · Ven 27 Jan 2012, 08:13 · dine72 (Phi-Karaho)
+Jour 13
+J'avais beaucoup apprécié la journée d'hier. Je décidais de continuer...
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+--- #119 · msg982242 · Ven 27 Jan 2012, 08:23 · Nad (Shaolanana)
+Jour 13
+L'ennui et son indifférence commençaient à peser.......déjà 13 jours qu'ils étaient là, sur cette île, coupés du reste du monde.
+
+Il fallait guetter le moindre signe des secours qui étaient certainement à leur recherche.
+Nad s’assit sur le sable pour.....
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #120 · msg982248 · Ven 27 Jan 2012, 09:53 · Gaelfe
+JOUR 13
+*Pauvre Dine, elle n'a pas le teint très frais ce matin. Chuis pas sûre qu'elle passe la nuit...*
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #121 · msg982263 · Ven 27 Jan 2012, 10:32 · john doe (Invité)
+JOUR 13
+Pour une raison inexpliquée, JD fut pris d'une subite envie de nettoyer le camp.
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+Une fois sa tâche accomplie, il s'approcha du petit groupe de rescapés
+
+"- Heum heum ... J'ai à vous parler . Il est est temps que quelqu'un ici prenne les choses en mains. Ce campement part en sucette, tout le monde fait tout et n'importe quoi. Voila je vous demande de me choisir comme guide.
+
+[Citer]
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+(- 3 PA: Doubler sa tâche pour la journée)
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+(- 4 PA: Voler la journée de quelqu'un (le post qui précède))
+=>-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+-"4.1.0" Épier son amant (CT4) > Apporte 1 PC
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #122 · msg982473 · Ven 27 Jan 2012, 22:13 · Mrpolins (Mister Archipel)
+John D'oh n'est pas éligible. La partie continue, le jour commence demain.
+
+--- #123 · msg982500 · Ven 27 Jan 2012, 22:40 · Mrpolins (Mister Archipel)
+[Citation de: Les lettres]
+1- John D'oh
+2- Gaelfe
+3- Parangon
+4- Beru007
+5- Kris14
+6- Dine72
+7- Nad
+8- Ennoid
+N'ont pas rendu de lettre: Bing & Lesurvivant
+Gaelfe et Ennoid gagnent 2PC et 1PA grâce au concours!
+
+John D'oh, qui n'est pas éligible, doit selon les dures règles de 649km... être éliminé.
+Dans son sillage, il emporte son amoureuse: Parangon.
+La partie peut donc reprendre, mais un couple nous a quitté.
+
+--- #124 · msg982507 · Ven 27 Jan 2012, 23:01 · Kris14 (Shaolanom)
+Jour 13
+Mais qu'est ce qu'il lui avait pris à ce JD de se proposer comme chef.
+Kris aller profiter de l'éviction des amoureux pour discrètement se prélasser au soleil.
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #125 · msg982516 · Ven 27 Jan 2012, 23:29 · Bing (Modo à la retraite)
+Jour 13
+"Cher Journal,
+Aujourd'hui j'ai enfin trouvé un stylo pour te mettre à jour. Le problème, c'est qu'il chante "Tata Yoyo" dès que j'écris avec. Tu comprendras donc la brièveté de cette page.
+
+Bien à toi.
+
+PS: Tout compte fait, je vais continuer et te raconter ma vie depuis le début. Je sais combien ma douce moitié aime cette chanson, je m'en voudrais de la priver de sa chanteuse préférée dans un moment pareil.
+
+Je suis né en..."
+♫ Taaaaataaaa Yoooyoooo ♫
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+
+--- #126 · msg982549 · Sam 28 Jan 2012, 05:26 · Ennoid (Répertorieuse Shaol')
+Jour 13
+Ennoid se sentait coupable concernant les derniers revirements de situation... Aussi elle décida d'aller retrouver sa copine Nad et de lui raconter ses nouvelles péripéties, incluant ses terribles actes répréhensibles des derniers jours. C'était plus fort qu'elle, elle avait besoin de se confier et de se vider le coeur.
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+Mais malgré ses confidences elle ne se sentit pas soulagée pour autant. Elle devait se rendre à l'évidence, elle était devenue une dangereuse meurtrière. Le côté sombre commençait à prendre le dessus sur elle, et elle avait de plus en plus besoin de ces tueries pour se sentir bien. Bing, puis JD... Qui donc serait sa prochaine victime ?
+
+--- #127 · msg982576 · Sam 28 Jan 2012, 10:04 · Mrpolins (Mister Archipel)
+Jour 14
+Dé=5
+
+--- #128 · msg982578 · Sam 28 Jan 2012, 10:21 · Nad (Shaolanana)
+Jour 14
+La maladresse de JD avait causé sa perte ainsi que celle qu'il croyait aimer en secret (mais Nad avait découvert le pot aux roses rapidement tant ils avaient manqué de finesse).
+
+Quelle perte malgré tout......Nad s'était attachée à eux.
+
+La veille elle n'avait pas pu méditer et pêcher à sa guise avec cette pipelette d'Ennoid venue perturber cet instant qui devait être réparateur. Sans parler de cette petite chanson qui passait en boucle durant quelques instants.... ♫ Taaaaataaaa Yoooyoooo ♫
+
+Il fallait pourtant qu'elle arrive à se ressourcer, seule, quelques heures.
+Elle quitta donc le campement en marchant au hasard jusqu'à trouver une crique retirée pour......
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+En espérant que cette fois-ci personne ne viendrait troubler cet instant de calme.
+
+--- #129 · msg982617 · Sam 28 Jan 2012, 12:47 · dine72 (Phi-Karaho)
+Jour 14Je décidais ce matin d'aller promener
+
+-"2.0.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+J'en profiterais pour faire un beau bouquet pour mon ange
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+--- #130 · msg982619 · Sam 28 Jan 2012, 12:49 · dine72 (Phi-Karaho)
+Sur la route me vient à l'esprit une idée. Et si je me présentais comme chef
+
+[Citer]
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+- 4 PA: Voler la journée de quelqu'un
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+-"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+- 3 PA: Doubler sa tâche pour la journée
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+-"3.0.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+-"2.0.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+--- #131 · msg982634 · Sam 28 Jan 2012, 14:12 · Mrpolins (Mister Archipel)
+Dine est éligible!
+
+--- #132 · msg982672 · Sam 28 Jan 2012, 16:55 · Nad (Shaolanana)
+Je ne sais pas si Dine mérite d’être notre chez car elle n'a pas toujours été sympa avec moi.....
+Et pis je pense qu'elle est L’échappée de l'asile psychiatrique.
+
+--- #133 · msg982685 · Sam 28 Jan 2012, 17:43 · Bing (Modo à la retraite)
+Mon petit doigt me dit la même chose que Nad: L’échappée de l'asile psychiatrique.
+
+--- #134 · msg982690 · Sam 28 Jan 2012, 18:14 · Gaelfe
+Quant à moi, j'me demande si Dine nous aurait pas caché sa moustache et ses talents de :
+
+père au foyer
+
+--- #135 · msg982805 · Dim 29 Jan 2012, 06:50 · Ennoid (Répertorieuse Shaol')
+- Je soupçonne moi aussi Dine d'être une dangereuse folle échappée de l'asile psychiatrique!
+
+--- #136 · msg982857 · Dim 29 Jan 2012, 12:23 · Kris14 (Shaolanom)
+Non arrêtez!!! je suis sûr que Dine a toute sa tête!!!
+
+Moi je pense plutôt qu'elle serait Le journaliste reporter pour Enquête Exclusive sur les avions défectueux Je pense qu'elle a tenté de nous mener en bateau ou en avion, parce que elle était éligible à ce rôle depuis quelques temps déjà...
+
+Madame le bucheron, il me semble d'ailleurs que Dine a fait beaucoup, très beaucoup de tâches hors du campement...
+
+--- #137 · msg982866 · Dim 29 Jan 2012, 12:50 · Mrpolins (Mister Archipel)
+En cette matinée de jour 14, pendant qu'Ennoid songe au vol de profession qu'elle avait fait à John D'oh, provoquant ainsi sa chute ainsi que celle de Parangon, Dine72 se félicitait: Cupicon lui avait porté bonheur.
+
+C'est ainsi qu'en tant que peintre en bâtiment vitré, elle remporte cette partie. Ennoid vient la rejoindre et les amoureuses, contentes d'avoir évincé l'ennemi à leur profit, sont désignées grandes gagnantes de 649km, l'édition des amoureux.
+
+[Citation de: Les Métiers]
+1- Bing - Le journaliste reporter pour Enquête Exclusive sur les avions défectueux
+2- Dine72 - Le peintre en bâtiment vitré
+3- John D'oh - Le père au foyer, et fier de l'être
+devenu : La caissière dépressive jusqu'à ce jour au jour 13
+4- Nad - La working-girl le jour, gogo-danseuse la nuit
+5- Lesurvivant - Le saltimbanque du cirque d'hiver
+6- Beru007 - L’échappé de l'asile psychiatrique
+7- Gaelfe - Le candidat déchu de la Star Academy
+8- Ennoid - La caissière dépressive jusqu'à ce jour
+devenue : Le père au foyer, et fier de l'être au jour 13
+9- Krisx14 - L'étudiant en 6ème année de Doctorat
+10- Parangon - Le vendeur en téléphonie mobile
+
+[Citation de: Les Couples]
+1- Bing & Nad
+2- Dine72 & Ennoid
+3- John D'oh & Parangon
+4- Kris14 & Beru007
+5- Lesurvivant & Gaelfe

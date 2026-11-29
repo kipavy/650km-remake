@@ -1,0 +1,34 @@
+# 650Km en exécutable chez soi :-)
+
+forum: Suggestions et Améliorations
+source: http://forum.650km.com/index.php?topic=29939.0
+messages: 6 (captures lues : 1)
+
+--- #0 · msg422546 · Mar 18 Mar 2008, 19:35 · Gzu27 (Inahoori)
+Je me disais : les serveurs de 650Km connaissant régulièrement des ralentissement pour diverses raisons et ce malgré l'acharnement d'une bande de développeurs fous (mais compétents, faut r'connaître)... donc, faire de 650Km un jeu à installer sur son PC, chez soi. Toutes les requêtes ne seraient faites qu'en local, seul le strict minimum resterais obligatoirement sur les serveurs d'Omegame. Forcément. Pour ne ne rien perdre de l'interactivité entre les joueurs, les évents et les mise-à-jours.
+
+En admettant que cela soit réalisable. Non ?
+
+(Ou alors peut-être en v3 ? )
+
+--- #1 · msg422551 · Mar 18 Mar 2008, 19:38 · caCtus (Miss Shaolan)
+Oulô. A mon avis même si ça plaît on n'est pas prêts d'avoir une telle version du jeu.
+
+Mais j'adore!
+
+--- #2 · msg422559 · Mar 18 Mar 2008, 19:43 · Gzu27 (Inahoori)
+Ben ça dépend. Le jeu est déjà entièrement en Java, à mon idée (un peu simplette je le reconnais volontier) doit pas y avoir des masses de modifications à faire (toutes proportions gardées. J'aime bien cette expression, elle veut pas dire grand chose).
+
+--- #3 · msg422564 · Mar 18 Mar 2008, 19:47 · mrbacardi (Shaolanom)
+Le portage vers un jeu "normal" implique une réécriture complète du jeu, de plus, je suppose que les dévs sont spécialisé dans des langages de programmation orienté web, je ne sais pas s'ils en seraient capables.
+
+De plus, comment se faire des amis, si chacun joue de son côté? Néanmoins une version alternative en local pourrait être une idée sympa pour passer son temps.
+
+--- #4 · msg422630 · Mar 18 Mar 2008, 20:34 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+Personnellement, l'un des avantages de 650km (comme de tous les jeux sur le net) est que je peux y jouer aussi bien de chez moi que du boulot, que de n'importe où où j'ai accès à un ordinateur et une connexion internet...
+Si les requêtes sont faites en local, ça veut dire que toutes les infos concernant mon compte sont stockées en local... Donc je ne peux pas jouer ailleurs que de ma machine !
+
+Donc une version alternative pourquoi pas, mais pas plus...
+
+--- #5 · msg422645 · Mar 18 Mar 2008, 20:46 · Gzu27 (Inahoori)
+Ha oui. J'avais pas pensé à ça.

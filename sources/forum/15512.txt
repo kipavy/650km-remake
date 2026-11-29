@@ -1,0 +1,41 @@
+# £ [En cours de résolution] Premier soins inefficace
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=15512.0
+messages: 10 (captures lues : 2)
+
+--- #0 · msg282847 · Sam 29 Sep 2007, 00:23 · xilly (Inahoderi)
+lorsque je suis dans le campement a minuit, je crois que je recupere pas toute la santé qu'il faut, car avec 30 point en premier soin je n'ai recuperer que 20%
+
+--- #1 · msg283397 · Sam 29 Sep 2007, 23:46 · parate
+je croit que c'est normal
+
+--- #2 · msg283456 · Dim 30 Sep 2007, 05:06 · Satan_God (Mu-Karaho)
+Si tu lit bien le descriptif de l'aptitude, verra qu'il est marque que chaque point fait recuperer 0.5% de santer, donc pour 30 points, ta santer ne devrais monter que de 15% avec seulement cette aptitude.
+
+--- #3 · msg283491 · Dim 30 Sep 2007, 09:37 · Lline (Bibliothécaire)
+Sauf que normalement on récupère, à la base, 20 % de santé, quand on dort dans son campement, même avec 0 pt d'aptitude...
+A moins que ça n'ait changé...
+Si d'autres ont des données à ce sujet, merci d'indiquer : votre santé avant et après la MAJ, et votre nombre de points d'aptitude en premiers soins.
+
+--- #4 · msg283496 · Dim 30 Sep 2007, 09:53 · xilly (Inahoderi)
+Voila, Lline a bien decrit le probleme, si de base on recupere 20%, avec l'aptitude au max on devrait recuperer 35%
+
+--- #5 · msg283520 · Dim 30 Sep 2007, 10:48 · Orq64 (Inahoori)
+Bonjour
+
+Moi, je récupère effectivement 20 % pile à chaque grosse MAJ dans le campement.
+Je n'avais jamais fait attention à ça, mais j'ai 6 points dans l'aptitude premiers soins. Peut-être devrais-je aussi récupérer davantage ? Peut-être n'ai-je pas assez mis de points ?...
+
+--- #6 · msg283523 · Dim 30 Sep 2007, 10:50 · Looping ([Mokona ModerA-Team])
+Où en sont tes jauges ? Parce que si tes jauges sont à 0, tu perds de la santé. Donc si tu comptes +20% (normal) +3% (aptitude) - 3% (jauges dans le rouge) = 20%.
+
+--- #7 · msg283525 · Dim 30 Sep 2007, 10:59 · Orq64 (Inahoori)
+Non Loop, j'ai en effet l'hygiène à zéro, mas elle ne fait perdre que 1 % de santé toutes les deux heures.
+J'essaierai de vérifier à nouveau ce soir à minuit pour voir ce que cela donne.
+
+--- #8 · msg283537 · Dim 30 Sep 2007, 11:28 · Lline (Bibliothécaire)
+Non, c'est 1% par heure en fait, les descriptifs sont faux (voir liste des nouveautés de la V2 )
+
+--- #9 · msg288490 · Lun 08 Oct 2007, 14:57 · Looping ([Mokona ModerA-Team])
+Est-ce qu'il y a quelqu'un pour qui l'aptitude premiers soins fonctionne bien ?

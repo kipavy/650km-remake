@@ -1,0 +1,307 @@
+# [Outil - Inventaire] Générateur de ressources
+
+forum: Robinson aide Vendredi
+source: http://forum.650km.com/index.php?topic=61443.0
+messages: 37 (captures lues : 1)
+
+--- #0 · msg763143 · Mer 20 Jan 2010, 22:20 · esbian (Shaolanom)
+Coucou
+
+aprés plusieurs essais, voici un lien où, normalement, vous pourrez télécharger le caculateur de ressources. Si le lien ne marche pas, envoyez-moi vos adresses mail par MP, je vous l'enverrai.
+
+http://freedrive.com/file/1089743
+
+Dans tous les cas, faites vous plaisir et testez le à fond. Dites ce qui marche, ce qui plante, ce qui est bien, moins bien, ce qui manque, ce qui a en trop et, en général toutes vos idées. Postez les plutôt sur le forum afin que tout le monde puisse participer (style remue-méninge...)
+
+Merci à tous
+
+--- #1 · msg763172 · Jeu 21 Jan 2010, 01:09 · Orq64 (Inahoori)
+Ton lien m'ouvre bien une page, mais je n'ai pas pu accéder à ton fichier.
+J'ai juste vu un fichier zippé, mais je n'arrive pas à l'exécuter...
+
+--- #2 · msg763174 · Jeu 21 Jan 2010, 02:29 · Tavernicole (Shaolanom)
+Sur la page, il faut cliquer sur "Download", c'est écrit en tout petit en haut à gauche, dans la zone en bleu foncé, à côté de "Send E-mail". La zoulie icône avec écrit en-dessous CR2.zip ça m'a ouvert un lien publicitaire...
+
+J'ai récupéré le pack et ai commencé à regarder. Il faut que je regarde ça de plus près, mais un premier jet de commentaires :
+
+1. Vérifie tes recettes, je suis tombé sur une erreur pratiquement tout de suite : j'ai demandé le panier de crabes, et ça m'a sorti qu'il fallait deux "râteaux à citrouilles" au lieu de deux "boîtes d'asticots".
+
+2. Danger Spoiler : on a accès à toutes les recettes, tout de suite. Si pour un joueur de niveau 20+ ce n'est pas gênant, c'est un peu plus embêtant pour les nouveaux joueurs, ça gâche un peu le plaisir... Suggestion : avoir une page de configuration dans laquelle on indique les livres que l'on a, et on ne dévoile alors que les recettes accessibles avec ces livres.
+
+3. Dans le même ordre d'esprit, serait-il possible d'entrer les ressources déjà en sa possession ? Ca éviterait de faire plein de soustractions pour savoir ce qu'il manque, ce qui nous restera après, etc. Ce serait cool qu'il y ait quelque part dans le soft un endroit où on pourrait faire un copier-coller des pages de ressources, bidouilles, artefacts etc de 650km.com et le programme, en fonction du texte collé, pourrait reconstruire ce que l'on possède déjà. Ou alors le pgm pourrait stocker identifiant et mot de passe du joueur et aller chercher les pages sur 650km.com pour y récupérer ce qui est dans notre stock...
+
+Je continuerai les tests demain, mais je trouve que c'est bien beau, bien propre et fichtrement utile ! Bravo pour cet excellent travail !
+
+--- #3 · msg763227 · Jeu 21 Jan 2010, 13:03 · Lautanie (Shaolanana)
+[Citation de: Tavernicole le Jeu 21 Jan 2010, 02:29]
+
+> je trouve que c'est bien beau, bien propre et fichtrement utile ! Bravo pour cet excellent travail !
+
+--> C'est vrai, c'est un beau boulot, très agréable, notamment visuellement.
+
+[Citation de: Tavernicole le Jeu 21 Jan 2010, 02:29]
+
+> 2. Danger Spoiler : on a accès à toutes les recettes, tout de suite. Si pour un joueur de niveau 20+ ce n'est pas gênant, c'est un peu plus embêtant pour les nouveaux joueurs, ça gâche un peu le plaisir... Suggestion : avoir une page de configuration dans laquelle on indique les livres que l'on a, et on ne dévoile alors que les recettes accessibles avec ces livres.
+
+--> je suis d'accord, faudrait qu'on soit limité aux recettes accessibles selon son niveau, donc les livres qu'on a.
+
+autre remarque, mais c'est sans doute parce que je ne sais pas bien l'utiliser:
+quand on sélectionne un objet à fabriquer, on obtient la recette de fabrication, mais pas le total de ressources de base, (ex: on a l'indication qu'il faut de la ficelle, mais ça donne pas au final combien de feuilles il faut). Faudrait que ça décompte tout en ressources, et pas seulement donner les recettes.
+Mais à priori, vu que c'est le but de cet outil, c'est que j'ai pas trouvé comment faire.
+Merci de m'orienter...
+
+Bon, vais m'y plonger plus soigneusement dès que j'ai le temps.
+
+En tout cas, merci, c'est super.
+
+--- #4 · msg763287 · Jeu 21 Jan 2010, 17:04 · Tavernicole (Shaolanom)
+Si, si, ça donne le décompte des ressources de base nécessaires, et c'est justement l'intérêt de ce type d'outil :
+
+Une fois qu'on a sélectionné ce que l'on veut fabriquer, on indique combien on veut d'unités ("Nombre de lots" sur la droite) et on clique sur "Ajouter". C'est à partir de ce moment que le nombre de ressources sur la gauche se met à jour.
+
+Comme je viens de changer de niveau, j'ai entré la liste de ce qui m'est demandé, et j'ai bien obtenu ma liste de courses : 505 bois, 275 feuilles, 510 silex, 5 tissus, 35 tôles et 500 viandes. Je vais chercher mon caddie­® et au boulot.
+
+--- #5 · msg763412 · Jeu 21 Jan 2010, 22:00 · Lautanie (Shaolanana)
+Oki merci Tavernicole!
+
+--- #6 · msg763433 · Jeu 21 Jan 2010, 22:20 · Ouhlala (Shaolanana)
+Esbian vraiment bravo
+
+Bon histoire de te faire avancer ....je vais donner mes 1ères impressions à moi aussi :
+
+1er : petit moment de tatonnement pour comprendre comment télécharger ton outil et ensuite qu'il suffisait de cliquer sur le .exe (ok suis pas douée ) mais peut être faudra-t-il une petit explication via des screen ?
+
+2ème : quelle surprise .... je trouve vraiment plus qu'aboutie ta page au niveau couleurs, "interface" tout en gardant complètement l'esprit 650km. Et le format très agréable (permettant de tout voir)
+
+3ème : l'utilisation est vraiment simplissime et ça veut dire qu'on aura vraiment tendance à l'utiliser tout le temps après => les menus déroulants, quantité à droite ....le récap de la liste de "course" tout se voit d'un coup d'oeil.
+
+4ème et dernière remarque : un peu d'accord avec Tavernicole.....on en veut plus du coup => et je pense que surtout si on pouvait (par lien avec notre page jeu peut etre comme pour la cabane ??) entrer nos quantités de ressources déjà en stock. Le resultat nous indiquant ce qu'il reste à chercher .....
+
+Par contre je ne suis pas allée jusqu'à vérifier si les quantités de ressources pour les objets étaient correctes.
+Bref après un premier test je suis vraiment bluffée....que de talentueux forumeurs nous avons !
+
+--- #7 · msg763455 · Ven 22 Jan 2010, 07:56 · esbian (Shaolanom)
+Merci pour ces compliments et heureux que cela vous plaise !
+
+Concernant les propositions sur des liens sur le site, je vais me plonger dans le XML car je suis novice dans ce domaine.
+
+Une prochaine version devrait arriver assez vite en correction de petites choses que j'ai vu : l'atelier de poterie par exemple nécessite 5 ressources et la 5ième n'apparait pas... Et puis il y a toujours le bouton "Exporter" à coder. Je m'y remets dés que j'aurais bouclé le dossier hyper-urgent en cours
+
+--- #8 · msg763485 · Ven 22 Jan 2010, 12:09 · Orq64 (Inahoori)
+Pourquoi j'arrive à lire cet outil au boulot et pas chez moi ?
+
+Mes premières réactions : sympa comme tout !
+
+Juste pour chipoter : si on pouvait supprimer l'accent superflu du foret et mettre les armes, les artefacts et les outils par ordre alphabétique, au moins dans chaque catégorie. Pour le campement, les bidouilles et les vêtements, c'est à peu près le cas.
+
+Autre chose : si on se trompe sur une seule ligne dans notre sélection, on ne peut pas la supprimer. Une RAZ efface tout : c'est dommage... Une petite fenêtre "supprimer" à côté de "ajouter" bientôt ?
+
+J'aime bien aussi le changement de bannière.
+
+Bravo en tout cas.
+
+--- #9 · msg763587 · Ven 22 Jan 2010, 18:38 · esbian (Shaolanom)
+Le tri par ordre alphabétique est fait (j'ai craqué !)
+
+Pour la suppression, il suffit de mettre un nombre négatif.
+
+--- #10 · msg763773 · Sam 23 Jan 2010, 10:13 · antonof10 (Mu-Karaho)
+Je rejoins mes amis survivants. Quels graphismes de fous ! La présentation est nickel, l'utilisation aussi. Il est vrai que découvrir des objets dont nous ne soupçonnions pas l'existence est quelque peu frustrante, mais bon. Suffit de pas être trop curieux ! En somme, c'est beau, c'est pratique, et c'est au milieu de mon bureau =D
+
+--- #11 · msg764056 · Dim 24 Jan 2010, 09:30 · esbian (Shaolanom)
+Coucou
+
+Attention, tous les items liés à la forge provoquent un plantage du logiciel. Après investigation, il s'avère qu'il ne s'agit pas d'un bug logiciel. En effet, l'erreur est provoquée par une redondance cyclique dans les recettes. Je m'explique :
+- Pour faire une forge, il faut (entre autres) un marteau;
+- pour faire un marteau, il faut (entre autres) un petit fer de masse;
+- Pour faire un petit fer de masse, il faut ... une forge !!
+
+Donc voilà, le problème actuel mais j'y réfléchis.
+
+Pour info :
+- les listes d'items sont désormais triées ;
+- des tips ont été ajoutés sur les images ;
+- La cinquième ressource a été ajoutée ;
+- le changement de bannière est cyclique et n'est plus lié au choix d'une catégorie ;
+- Des recettes ont été corrigées ;
+- La structure des fichiers a été modifiée.
+
+La version téléchargeable est toujours la 0.1.a. Voulez-vous que je mette en disponible la 0.2.d sachant que le problème lié à la forge n'est (encore) résolu ?
+
+Si vous trouvez d'autres problèmes, n'hésitez pas à l'indiquer sur le forum.
+
+--- #12 · msg764101 · Dim 24 Jan 2010, 13:28 · antonof10 (Mu-Karaho)
+Au niveau du récupérateur d'eau filtrée, ça bug aussi. Ca ferme le schmilblik.
+"Line-1:
+
+Error: Subscript used with non-Array variable."
+
+Si ça peut aider.
+
+Edit : Pour le récupérateur d'eau filtrée pure, aussi.
+
+--- #13 · msg764462 · Mar 26 Jan 2010, 09:59 · esbian (Shaolanom)
+Bonjour,
+
+j'ai testé les récupérateurs d'eau filtrée et d'eau filtrée pure, ça ne plante pas à mon niveau. Est-ce systématique ?
+
+Concernant le XML, les flux actuels ne permettent pas de récupérer les stocks de ressources, l'état du campement ou les livres possédés.
+Est-ce envisageable de les activer ?
+
+Pour le reste, j'avance pour la correction du bug de la forge.
+
+--- #14 · msg764467 · Mar 26 Jan 2010, 10:41 · Bigbentem (Inahoori)
+A ma connaissance cela a déjà été demandé et l'équipe n'est pas foncièrement contre mais, il n'y a pas de bras pour faire les dev derrière en ce moment...
+
+Donc ça doit faire parti des cartons en attente et priorisation dans les développement à venir.
+Pour ce que j'en sais d'autre en fait les derniers à avoir fait la chose le font avec un copier/collé des pages et un parcage ou avec une connexion au site avec le compte user et un parcage des pages concernées.
+
+--- #15 · msg764470 · Mar 26 Jan 2010, 11:28 · esbian (Shaolanom)
+OKI merci pour l'info. Je vais voir ce que je peux faire.
+
+--- #16 · msg764980 · Jeu 28 Jan 2010, 14:06 · patsev (Shaolanom)
+Erreur au niveau de la recette de la fronde (5 pierres demandées dans le jeu, 5 silex dans le calculateur)
+
+--- #17 · msg765218 · Ven 29 Jan 2010, 12:57 · esbian (Shaolanom)
+Reçu
+
+Désolé pour le temps d'attente pour la nouvelle version, mais l'adaptation prend plus de temps que j'en ai à y consacrer... Cependant j'y travaille
+
+--- #18 · msg767906 · Lun 08 Fév 2010, 12:05 · esbian (Shaolanom)
+Coucou
+
+J'ai deux nouvelles à vous annoncer :
+
+* La première : en accord avec moi-même et après avoir adhérer totalement à mes arguments, la version 1.0 du calculateur est dispo en version bêta !
+
+* La seconde : le fichier ZIP est téléchargeable à l'adresse : http://esbian.site.voila.fr.
+
+Pour la suite :
+- Mise en ligne d'une ch'tite vidéo de démonstration.
+- Prise en compte de vos remarques concernant la visibilité des items
+- Récupération des informations du personnage
+
+Comme d'habitude, n"hésitez pas à le torturer et à faire part de vos questions, remarques (bonnes ou mauvaises), doutes, souhaits, fantasmes , ...
+
+--- #19 · msg767929 · Lun 08 Fév 2010, 13:06 · Bigbentem (Inahoori)
+Je viens de charger ta mise à jours mais j'ai un mauvaise nouvelles je suis désolé!!!
+
+Le mout dans la marmite en tole fait un grosse erreur je pense que c'est le même genre que l'histoire de récursion de la forge.... je suis bien triste pour toi...
+
+De plus je me suis rendu compte que tel qu'est faite l'interface tu ne peux afficher plus de 999 ressource dans le tableau des ressources de gauche, tu passe bien à 1000 mais tout ne s'affiche pas!!!
+
+Voila voila pour les premier test!! sinon toujours aussi bien la petite chose
+
+--- #20 · msg768031 · Lun 08 Fév 2010, 18:52 · esbian (Shaolanom)
+Coucou
+
+C'est bizarre, j'ai téléchargé la version en ligne (on ne sait jamais...) pour tester sur un autre PC que le mien, cela a l'air de fonctionner. Voici une partie du screenshot que j'obtiens :
+
+[image http://site.voila.fr/esbian/screenshot2.JPG?0.5144956818883978]
+
+La nouvelle version remplace complétement l'ancienne, les deux ne sont compatibles.
+As-tu un message d'erreur ? D'autres items posent-ils le même problème, d'autres problèmes ? Peux-tu mettre un screenshot, histoire de voir par moi-même ?
+D'autres personnes ont également des soucis ?
+
+@++
+
+--- #21 · msg768033 · Lun 08 Fév 2010, 19:00 · JAMES BOND 95 (Inahoori)
+tres beau generateur de ressource tres clair et tres lisible
+
+--- #22 · msg768189 · Mar 09 Fév 2010, 09:21 · Bigbentem (Inahoori)
+esbian, autant pour moi j'ai re téléchargé et ré installé. Avant j'ai supprimé l'ancienne version de mon poste, j'ai du avoir un petit souci au unzip, il a du me faire un truc étrange je confirme tout fonctionne désolé de la ferrailleur !!
+
+--- #23 · msg768512 · Mar 09 Fév 2010, 22:24 · chattton
+[Citation de: antonof10 le Dim 24 Jan 2010, 13:28]
+
+> "Line-1:
+
+> Error: Subscript used with non-Array variable."
+
+bonjour
+
+j'ai ce message pour l'élastique
+
+--- #24 · msg768553 · Mer 10 Fév 2010, 09:07 · Bigbentem (Inahoori)
+je viens de tester j'ai le même message... bon courrage
+
+--- #25 · msg768625 · Mer 10 Fév 2010, 12:57 · esbian (Shaolanom)
+Bien reçu.
+
+Je corrige et je mets à dispo dés que possible.
+
+--- #26 · msg768761 · Mer 10 Fév 2010, 20:07 · esbian (Shaolanom)
+Coucou
+
+Bonne nouvelle, le moteur est bon. Ce sont deux fichiers de données qui avaient une coquille. Résultat : un patch de données à mettre dans le répertoire data.
+
+Ce patch n'est valable que pour la version 1.0 et sera directement intégré dans les versions à venir.
+
+Désolé, pour ce petit problème en espérant que je n'ai pas trop laissé passer d'erreurs ...
+
+--- #27 · msg768959 · Jeu 11 Fév 2010, 12:19 · esbian (Shaolanom)
+Coucou
+
+pas d'autres problèmes à l'horizon ? Tout fonctionne correctement ?
+
+--- #28 · msg769007 · Jeu 11 Fév 2010, 17:21 · Bigbentem (Inahoori)
+il semble bien, rien de choquant en tout les cas
+
+Félicitation
+
+--- #29 · msg769092 · Jeu 11 Fév 2010, 20:45 · Lautanie (Shaolanana)
+[Citation de: esbian le Jeu 11 Fév 2010, 12:19]
+
+> pas d'autres problèmes à l'horizon ? Tout fonctionne correctement ?
+
+Faut que je me replonge dedans... pour bien mesurer tout ces avancées notoires.
+Cela dit, j'ai déjà recommandé ton outil à des joueurs.
+
+Sinon, ben voulais te dire que ta signature, c'est top. Top pratique, top efficace!
+
+--- #30 · msg772466 · Mer 24 Fév 2010, 13:33 · esbian (Shaolanom)
+Coucou
+
+me revoilà de retour sur le fofo... ceci dit mon emploi du temps reste très chargé. Petite question : est-ce qu'une version 64 bits vous intéresse ? Pour info, la prochaine évolution sera la mise en place d'une fiche joueur Offline (pour le moment...) mais il va falloir attendre un peu !
+
+--- #31 · msg774122 · Dim 28 Fév 2010, 15:22 · anais-72 (Melanahbrico)
+Coucou,
+je viens de télécharger ton calculateur, magnifique au passage et j'ai tenté de calculer les ressources necessaires pour obtenir la forge. Je crois qu'il n'a pas apprécié :
+AutoIt Error
+
+Line -1:
+
+Error: Recursion level has been exceeded - AutoIt will quit to prevent stack overflow.
+
+Sinon, très bien
+
+--- #32 · msg774192 · Dim 28 Fév 2010, 18:42 · vittoria (Shaolanana)
+Salut, même chose pour moi, message d'erreur pour calculer les ressources nécessaires pour fabriquer une marmite en fer. Y a aussi des erreurs puisqu'il y a du sable à vert pour le mout dans une marmite en tôle et pour d'autres bidouilles de ce genre...
+
+Sinon l'idée de pouvoir calculer précisément (et en quelques clics seulement ) les ressources dont on a besoin est bien pratique.
+
+--- #33 · msg779539 · Mer 10 Mar 2010, 23:52 · esbian (Shaolanom)
+Pour anais-72 :
+J'ai testé la version en ligne et je n'ai pas réussi à reproduire l'erreur. Est-ce qu'elle se produit avec d'autres items?
+
+Pour vittoria :
+Le sable à vert pour le moût dans une marmite en fer, c'est normal dans ce moteur puisqu'il faut un marteau et donc une forge... Le problème ne devrait normalement plus se poser à terme. Une solution serait d'ajouter une forge puis les items que tu souhaites et enfin retrancher la forge. C'est un Mc Gyver mais cela devrait te donner le bon résultat.
+
+Ne vous inquiétez pas, je ne vous oublie pas mais mon emploi du temps est quelque peu chargé en ce moment.
+@++
+
+--- #34 · msg784286 · Ven 12 Mar 2010, 23:02 · esbian (Shaolanom)
+Bonjour,
+
+Mac Gyver 9 m'a fait remonter un problème de téléchargement sur le site. Il est corrigé, cependant il faudra peut-être vider le cache de votre navigateur afin de la correction apparaisse.
+
+@++
+
+--- #35 · msg784718 · Sam 13 Mar 2010, 03:51 · Angelstar (Grand stratéguerre de l'archipel)
+je viens de tester ton outils, à part quelques erreurs, mais c'est normal (y'a beaucoup d'objet dans 650km) je le trouve également très bien fait!
+Bravo! voilà une aide pour faciliter la vie de vos survivants.
+
+--- #36 · msg785305 · Sam 13 Mar 2010, 12:41 · esbian (Shaolanom)
+Merci pour ces compliments. J'espère qu'il vous est utile.
+Pour les erreurs, oublis, remarques, souhaits... n'hésitez pas à les poster. Je ne suis pas très très présent ces derniers temps mais dans tous les cas, j'en prendrais compte.
+@++

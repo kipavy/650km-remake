@@ -1,0 +1,937 @@
+# [Script] La Boite à Malices
+
+forum: Robinson aide Vendredi
+source: http://forum.650km.com/index.php?topic=56590.0
+messages: 126 (captures lues : 30)
+
+--- #0 · msg713049 · Ven 07 Aoû 2009, 09:38 · Kasou (Inahoori)
+Ayant pour habitude de modifier les jeux auxquels je joue régulièrement, j'ai développé un script qui ajoute différentes fonctionnalités à 650km.
+Au menu : super clic, liste des trocs par ile et emplacement, lancement auto de toutes les actions du Campement, grattage auto des tickets, blocage de la quantité de nourriture à 99...
+-> Par ici pour découvrir la BAM [http://650km.valdun.net] [image http://www.projet-area.net/style_emoticons/default/grog.gif]
+
+Je la fais évoluer en fonction de mes idées, de celles que je voie sur le forum, de celles que l'on me propose.
+En espérant qu'elle vous servira autant qu'elle me sert.
+
+Pour la petite histoire, ce script existe depuis octobre 2008 et est utilisé par quelques centaines d'entre vous, mais je l'avais plus-ou-moins mis de côté pour me concentrer sur son équivalent à Druidik [http://www.druidik.com] Ce n'est que suite à une discussion-rappel sur ce forum que ce sujet s'ouvre de manière plus officielle, merci à ses auteurs
+
+[]
+
+> FAQ, Aide
+
+~La BAM ne marche pas/plus
+1. Vérifiez que vous n'avez pas désactivé Greasemonkey : la tête de singe en bas à droite de Firefox doit être en couleurs, cliquez dessus si ce n'est pas le cas.
+Actualisez ensuite la page du jeu en appuyant sur F5.
+2. Vérifiez que vous avez bien Firefox [http://www.mozilla-europe.org/fr/firefox/] et Greasemonkey [https://addons.mozilla.org/fr/firefox/addon/748] à jour.
+Vous pouvez voir votre version de Firefox en allant sur ? -à droite d'Outils- › A propos. La version de Greasemonkey est indiquée dans Outils › Modules complémentaires puis en regardant dans la liste.
+3. Ça ne marche toujours pas ? Postez ici et donnez des détails, on essayera de comprendre pourquoi
+
+~Le jeu m'affiche Une erreur s'est produite à chaque fois qu'il y a un combat avec le super-clic, normal ?
+C'est lié à la manière dont la BAM récupère vos données pour les mettre à jour sans recharger la page (énergie, santé, garde-manger et équipement). L'astuce est de faire une autre action ou de vous déplacer une fois vos combats finis, même si vous n'avez plus d'énergie
+
+~Est-ce que la BAM pourrait être développée pour IE ou d'autres navigateurs ?
+Ça m'est impossible car aucun autre navigateur que Firefox ne me donne la possibilité de le faire
+Pour ceux qui ont du mal à franchir le pas et à installer Firefox, je peux vous aider en vous annonçant qu'il est possible de lui mettre un thème [https://addons.mozilla.org/fr/firefox/browse/type:2/cat:all?show=100&sort=popular] et pire, en mettre un qui le fait ressembler à IE [https://addons.mozilla.org/fr/firefox/addon/4988] [image http://www.projet-area.net/style_emoticons/default/transpi.gif]
+
+~Je ne peux pas installer/passer à la dernière version de Firefox sur le pc que j'utilise, comment faire ?
+Vous pouvez vous rabattre sur une version portable [http://portableapps.com/apps/internet/firefox_portable/localization].
+Elle est conçue pour fonctionner sur n'importe quel type de stockage (aussi bien sur le disque dur de votre PC qu'une clé USB, un baladeur ou autre). Elle fonctionne avec un lanceur spécialisé qui garde les extensions et les thèmes pour pouvoir les utiliser d’un ordinateur à un autre.
+-> Infos, Aide, Détails (en anglais) [http://portableapps.com/support/firefox_portable/]
+
+~J'ai des question à propos de la BAM pour Druidik
+Le support se fait depuis la Taverne de Druidik [http://xxlplan.ovh.net/~kmolrejq/latavernededruidik.com/index.php?topic=384.msg2637].
+
+--- #1 · msg713053 · Ven 07 Aoû 2009, 09:51 · valinor (Mu-Karaho)
+Super boulot Kasou, rien à dire.
+
+En fait si, un ptit truc. Il existe des sites permettant de convertir des scripts Greasemonkey en extension Firefox indépendante. Je pense que tu devrais y regarder parce que pas mal de gens vont pas vouloir installer deux choses différentes même si c'est facile à faire.
+
+--- #2 · msg713058 · Ven 07 Aoû 2009, 10:11 · Syl (Inaho' Miss Archipel)
+Bonjour ,
+
+J'avais déjà la BAM depuis quelques mois et je trouve cela très pratique
+
+Mais là, impossible de mettre à jour Enfin si, ça me dit que c'est mis à jour dans la barre en bas mais quand j'ouvre 650 km ou la Cabane, j'ai de nouveau une fenêtre me demandant de mettre à jour ! Je fais donc ok.
+
+Mais je n'ai plus la BAM sur le jeu !! le "super clic" a disparu
+
+- Greasemonkey est activé
+- J'ai vidé les caches, j'ai déconnecté/reconnecté
+- J'ai fait F5
+- Enfin, je crois que j'ai fait tout ce qui était possible de faire mais à chaque connexion/déconnexion de pseudo, j'ai la fenêtre me demandant si je veux installer la nouvelle version
+
+Je ne sais pas si je suis très claire mais en conclusion, je n'ai plus la BAM mais une fenêtre qui s'ouvre
+
+--- #3 · msg713059 · Ven 07 Aoû 2009, 10:25 · Kasou (Inahoori)
+Hello
+
+[Citation de: valinor le Ven 07 Aoû 2009, 09:51]
+
+> Il existe des sites permettant de convertir des scripts Greasemonkey en extension Firefox indépendante. Je pense que tu devrais y regarder parce que pas mal de gens vont pas vouloir installer deux choses différentes même si c'est facile à faire.
+
+Bof, j'trouve ça plus lourd, moins facile à gérer et moins intuitif que du js injecté dans une page ^^ Et j'imagine même pas le bousin pour maj une extension qui n'est pas passée par la moulinette à vérif Mozilla et ne se trouve pas sur les dépots officiels. Cette moulinette est géniale et nous garantit un minimum de sécurité, mais la BAM n'est pas adaptée pour y rentrer ^^
+Pour ce qui est des réfractaires, tant pis pour eux, ceux qui ont franchi le pas leur apprendront ce qu'ils perdent
+Merci pour les félicitations en tout cas valinor
+
+Syl, essaye de maj directement depuis le site : http://650km.valdun.net/?bam-telecharger
+
+--- #4 · msg713062 · Ven 07 Aoû 2009, 10:34 · Syl (Inaho' Miss Archipel)
+Ça fait pareil Kasou
+
+La fenêtre de demande de mise à jour s'ouvre sans cesse, j'ai toujours le souci d'affichage des combats mais je n'ai plus la BAM
+
+--- #5 · msg713063 · Ven 07 Aoû 2009, 10:42 · Kasou (Inahoori)
+Pas bon le matin... pas bon... si je pense pas à actualiser de A à Z le système de maj ça peut pas marcher
+Laisse-la s'installer le prochain coup, mes excuses pour le faux départ
+
+--- #6 · msg713064 · Ven 07 Aoû 2009, 10:51 · Syl (Inaho' Miss Archipel)
+\o/ Ça marche ^^
+
+Merci beaucoup Kasou (et laisse tomber mon MP désespéré )
+
+Donc, maintenant, je peux dire que la BAM est un outil génial dont je me sers depuis plusieurs mois et dont je n'ai que du bien à dire
+
+Toujours le problème d'affichage des combats mais ça, ce n'est pas toi !
+
+--- #7 · msg713073 · Ven 07 Aoû 2009, 11:41 · Bigbentem (Mister Inaho)
+Kasou merci \o/
+
+Mais bon j'étais déjà un convaincu moi
+
+--- #8 · msg713082 · Ven 07 Aoû 2009, 12:50 · Psikopat (Shaolanom)
+Arf, ma bam espagnole ne marche plus
+
+Vais devoir refaire toute la manip...
+
+--- #9 · msg713135 · Ven 07 Aoû 2009, 16:25 · Ayana (Phi-Karaho)
+Voilà un très bon outil
+
+Petite suggestion : pourrais tu nous développer un classement des équipements par famille dans la section "Equiper". J'imagine (je n'en sais rien) que ça ne doit pas être plus compliqué que de classer les trocs?
+Ca, ce serait top plutôt que de passer 3 jours à chaque fois à chercher les différents morceaux d'équipement d'une même tenue.
+
+--- #10 · msg713997 · Mar 11 Aoû 2009, 11:20 · Bigbentem (Mister Inaho)
+Moi si c'est c'est faisable je verrais plutot une action d'équipement automatique et de dés-équipement automatique
+
+--- #11 · msg714217 · Mar 11 Aoû 2009, 21:51 · francky34 (Mister Mokona)
+Puisque nous sommes au suggestions
+Moi je verrais bien pour le campement d'enlever l'alambic et le moulin a huile comme pour le feu de camp...
+
+En tout cas ça fait pas longtemps que j'ai decouvert la BaM, et je trouve ça géniale
+
+--- #12 · msg714219 · Mar 11 Aoû 2009, 21:54 · valinor (Mu-Karaho)
+Encore mieux que d'enlever ou laisser les actions automatiques, rajouter une page où on pourrait configurer l'outil à sa guise.
+
+--- #13 · msg714257 · Mer 12 Aoû 2009, 03:48 · Kasou (Inahoori)
+Hello
+
+[Citation de: Ayana le Ven 07 Aoû 2009, 16:25]
+
+> pourrais tu nous développer un classement des équipements par famille dans la section "Equiper". J'imagine (je n'en sais rien) que ça ne doit pas être plus compliqué que de classer les trocs?
+
+Par famille ou par emplacement ?
+
+[Citation de: Bigbentem le Mar 11 Aoû 2009, 11:20]
+
+> Moi si c'est c'est faisable je verrais plutot une action d'équipement automatique et de dés-équipement automatique
+
+C'est-à-dire ? Pouvoir équiper un objet sans avoir à enlever d'abord l'actuel ?
+
+[Citation de: valinor le Mar 11 Aoû 2009, 21:54]
+
+> Encore mieux que d'enlever ou laisser les actions automatiques, rajouter une page où on pourrait configurer l'outil à sa guise.
+
+Ca peut se faire
+
+--- #14 · msg714306 · Mer 12 Aoû 2009, 11:19 · Bigbentem (Mister Inaho)
+[Citation de: Kasou le Mer 12 Aoû 2009, 03:48]
+
+> [Citation de: Bigbentem le Mar 11 Aoû 2009, 11:20]
+
+> > Moi si c'est c'est faisable je verrais plutot une action d'équipement automatique et de dés-équipement automatique
+
+> C'est-à-dire ? Pouvoir équiper un objet sans avoir à enlever d'abord l'actuel ?
+
+Je pensais à une action unique qui déshabille notre survivant en entier
+Si en plus on eut avoir le fait de remplacer un équipement par un autre je suis pas contre, l'action dés-équiperais l'item en cours et mettre le nouveau à la place en une fois le rêve pour les ruines
+
+Pour ce qui est du classement par tenu je dirais par famille pour ma part
+Tout les vêtements en tissu ensemble et tout les vêtements en cuirs tanné ensemble
+
+--- #15 · msg714322 · Mer 12 Aoû 2009, 12:05 · Syl (Inaho' Miss Archipel)
+[Citation de: Bigbentem le Mer 12 Aoû 2009, 11:19]
+
+> Pour ce qui est du classement par tenu je dirais par famille pour ma part
+> Tout les vêtements en tissu ensemble et tout les vêtements en cuirs tanné ensemble
+
+Ah oui, ça, ça serait une bonne idée L'armoire est bien pleine et complètement en bazar et comme toutes les filles je conclue toujours par : Pffff....j'ai rien à m'mettre
+
+Plus sérieusement, il y a ceci [http://forum.650km.com/index.php?topic=35741.0]qui traîne depuis plus d'un an !!
+
+--- #16 · msg714371 · Mer 12 Aoû 2009, 13:44 · Bigbentem (Mister Inaho)
+Oui Syl ce qui serai une avance en faite sur ce qui est prévu d'après YaPas
+
+--- #17 · msg714517 · Mer 12 Aoû 2009, 21:20 · Ayana (Phi-Karaho)
+[Citation de: Kasou le Mer 12 Aoû 2009, 03:48]
+
+> Hello
+
+> [Citation de: Ayana le Ven 07 Aoû 2009, 16:25]
+
+> > pourrais tu nous développer un classement des équipements par famille dans la section "Equiper". J'imagine (je n'en sais rien) que ça ne doit pas être plus compliqué que de classer les trocs?
+
+> Par famille ou par emplacement ?
+
+Comme dit Bigbentem, par famille : tout cuir, tout tissus et surtout "tout tenue de l'élue" qui s'avèrerait très pratique
+
+--- #18 · msg715535 · Lun 17 Aoû 2009, 15:49 · fee.clochette (Phi-Karaho)
+Salut Kasou,
+avec les ruines certaines évolutions viennent à l'esprit, dont effectivement ce bouton qui au moins deshabillerais d'un coup le survivant histoire d'économiser quelques clic!!
+mais je pensais à un petit truc qu'il y a sur druidik, c'est l'affichage du nombre de points de vie directement sur la barre d'affichage , je m'explique : pour l'énergie on a le chiffre en clair à coté de la barre, mais pour la vie ce n'est pas le cas alors que je ne pense pas être la seule à la surveiller de près lorsque l'on est dans les ruines, vous allez me dire qu'on peut surveiller par le fait qu'il soit amoché, ou legerement blessé,mais personellement, je ne trouve ça pas assez précis,
+Enfin voilà, ça fait une suggestion de plus
+Et merci pour cette bam que j'ai découvert avec druidik!
+
+--- #19 · msg736957 · Ven 09 Oct 2009, 21:22 · caCtus (Modératrice)
+Hello Kasou,
+
+[Citation de: Psikopat le Ven 09 Oct 2009, 20:47]
+
+> [Citation de: markal le Ven 09 Oct 2009, 16:10]
+
+> > ben pour moi le challenge 2 c'est réglé, je n'ai pas une seule pub qui s'affiche.
+
+> Pour répondre à Angelstar, le problème est que je pense que Markal utilise la BàM, script de Greasemonkey, qui supprime toutes les pubs sur 650km. J'en déduis ça puisque j'ai été dans la même situation, ne trouvant pas l'emplacement du lien pour le challenge 2.
+
+Je ne sais pas si la BàM en est la cause, je ne l'utilise pas sur 650, mais au cas où, si ça ne te demande pas trop de boulot, tu crois pouvoir débloquer juste la pub du Challenge 2? (Le bouton violet jeu-gratuit.net, en bas du jeu.)
+Enfin c'est toi qui vois, c'est histoire que ceux qui veulent participer au challenge et utilisent la BàM ne soient pas obligés de la désactiver. (Si c'est bien cet outil qui bloque la pub.)
+
+--- #20 · msg737036 · Sam 10 Oct 2009, 07:24 · Kasou (Inahoori)
+Hey caCtus
+
+Yep c'est bien la BAM qui provoque ça, en revanche les pubs ne sont pas masquées sur la page de connexion.
+Je peux changer ça, mais est-ce utile ? Comme vous voulez
+
+--- #21 · msg737041 · Sam 10 Oct 2009, 08:51 · Psikopat (Shaolanom)
+Je pense qu'il serait plus intéressant de désactiver la masquage des petits icônes publicitaires du bas le temps du challenge, principalement sur la page jouer.
+
+Personnellement, je n'accède jamais à la page connexion de mon coté, puisque tout est déjà mémorisé et donc ça fait longtemps que je n'ai pas vu cette page
+
+EDIT : En passant Kasae, serait-il possible que dans le campement, tu pourrais rajouter au script les nouvelles actions (2 actions) à ne pas réaliser lors du déclenchement automatique, comme tu as fais pour le feu de camp ?
+
+--- #22 · msg738968 · Jeu 15 Oct 2009, 20:46 · FC EL DIABLO (Mu-Karaho)
+Mais comment est ce que j'ai fais...vu le temps que je passe sur le forum...pour louper cette BàM
+
+Elles est géniale et très pratique. Bravo à toi.
+J'ai toujours été épaté par les personnes comme toi qui réalisent ces outils. Cela peut te paraître facile...mais moi...ça m'épate !!!
+
+Je trouve le super clic...super
+
+En tout cas...je vais réfléchir à des suggestions et attendre les nouvelles avec impatience.
+
+Merci
+
+--- #23 · msg739065 · Jeu 15 Oct 2009, 22:56 · Orq64 (Inahoori)
+Tiens, c'est vrai, je n'avais pas témoigné ma reconnaissance ici... mais je l'ai fait sur l'autre site.
+
+J'ai découvert cet outil il y a quelques jours et comme toi, FC, j'apprécie particulièrement le clic à répétition automatique.
+
+Egalement le grattage auto des tickets. Je vois toujours le résultat des trois, alors qu'en les grattant individuellement, il m'arrivait régulièrement, depuis quelque temps, d'avoir une page blanche et j'étais donc obligé d'aller consulter mes stocks pour voir ce que j'avais obtenu.
+
+Le lien Cabane direct depuis le jeu est également appréciable. Même si on l'avait dans nos favoris, il faut toujours plusieurs clics, tandis que là non, un seul suffit.
+
+Enfin, mon avis quant aux suggestions.
+Concernant l'onglet Equipements, comment être contre une possibilité de déséquiper/équiper notre survivant plus rapidement ? Par type de tenue me conviendrait parfaitement, sachant que l'on pourrait toujours équiper/déséquiper n'importe quel accessoire individuellement.
+
+Et pour les actions du campement lancées toutes ensemble, je n'ai pas encore testé, ne voulant faire habituellement utiliser que la réserve d'eau, la douche, le jardin, le bassin et la sieste.
+
+Etant admiratif devant tant de talent, j'attends les prochaines évolutions avec hâte.
+
+--- #24 · msg739898 · Lun 19 Oct 2009, 16:22 · caCtus (Modératrice)
+[Citation de: Kasou le Sam 10 Oct 2009, 07:24]
+
+> Je peux changer ça, mais est-ce utile ?
+
+Je suggérais ça au passage, mais a priori les utilisateurs (je n'utilise pas la BàM 650km ^^) n'ont pas l'air de s'en soucier donc finalement c'est peut-être pas la peine de t'embêter!
+
+--- #25 · msg741987 · Lun 26 Oct 2009, 20:11 · valinor (Mu-Karaho)
+J'ai très légèrement modifié ton script pour écrire en dur le nom des plantes et minéraux à côté de la quantité. Autant c'est facile de repérer les minéraux mais ça me saoule de passer la souris sur chaque image pour voir de quelle plante il s'agit.
+
+Ca serait sympa de rajouter cette info si cela intéresse d'autres gens que moi.
+
+--- #26 · msg742001 · Lun 26 Oct 2009, 20:27 · Kasou (Inahoori)
+Hey valinor,
+
+Wai, pourquoi pas
+
+Merci à tous pour les félicitations. J'ai noté chacune de vos suggestions, je vais essayer d'en intégrer quelques-unes sous peu
+
+--- #27 · msg742342 · Mar 27 Oct 2009, 19:39 · fee.clochette (Phi-Karaho)
+Bonjour!
+Je suis une adepte depuis quelques mois de cette boite à malice bien pratique, or mon pc a migré vers windows 7, et g beau avoir re installé firefox dernière version, grease monkey est activé, j'ai cliqué sur les script de valdun, mais rien ne se produit? j'actualise la page, j'ai redémarré firefox et les script ne revienne plus?
+est ce que j'ai raté quelque chose? je ne vois pas pourquoi ça ne serait pas compatible?
+
+--- #28 · msg742352 · Mar 27 Oct 2009, 20:04 · Kasou (Inahoori)
+Hello fee.clochette,
+
+Je suis dans l'incapacité de vérifier, j'ai dans mes projets de me racheter un portable avec Windows 7 d'installé... mais en attendant... ^^
+Je peux au moins supposer : c'est l'installation de la BAM qui ne passe pas ? Rien ne se produit quand tu cliques sur le lien d'install [http://650km.valdun.net/?bam-telecharger] ?
+
+--- #29 · msg742375 · Mar 27 Oct 2009, 20:54 · FC EL DIABLO (Mu-Karaho)
+Bonsoir,
+
+Concernant le campement...serait-il possible de choisir les actions que l'on veut faire mais en utilisant la BàM ?
+Je m'explique...cela serait un système de cases à cocher pour éviter de faire la chasse avec son dino ou de fabriquer des bouteilles d'huile par exemple.
+
+Merci d'avance
+
+--- #30 · msg742380 · Mar 27 Oct 2009, 21:08 · Psikopat (Shaolanom)
+Je crois que c'est déjà ce qu'il se passera lors de la prochaine mise à jour
+
+Sinon, en attendant, si tu veux que certaines ne s'activent pas (je pense à l'huile et l'acool), MP moi FC
+
+--- #31 · msg742392 · Mar 27 Oct 2009, 21:59 · Orq64 (Inahoori)
+Pour l'alcool et l'huile, c'est facile... il suffit de ne plus avoir de bouteille (ou de noyer)...
+
+--- #32 · msg742430 · Mer 28 Oct 2009, 08:12 · FC EL DIABLO (Mu-Karaho)
+[Citation de: Orq64 le Mar 27 Oct 2009, 21:59]
+
+> Pour l'alcool et l'huile, c'est facile... il suffit de ne plus avoir de bouteille (ou de noyer)...
+
+...c'est ce que je pensais aussi...mais c'est bien plus compliqué que ça
+Moi et les scripts...ça fait 3
+
+En tout cas...merci à toi Psikopat pour ton aide
+
+--- #33 · msg742433 · Mer 28 Oct 2009, 08:19 · fee.clochette (Phi-Karaho)
+[Citation de: Kasou le Mar 27 Oct 2009, 20:04]
+
+> Hello fee.clochette,
+
+> Je suis dans l'incapacité de vérifier, j'ai dans mes projets de me racheter un portable avec Windows 7 d'installé... mais en attendant... ^^
+> Je peux au moins supposer : c'est l'installation de la BAM qui ne passe pas ? Rien ne se produit quand tu cliques sur le lien d'install [http://650km.valdun.net/?bam-telecharger] ?
+
+merci de ta réponse rapide!
+si si, la fenetre apparait bien, je peux cliquer sur installer, pour moi tout est installé, quand je fais clic droit sur la tête de singe -> gérer les scripts, g bien les 2 script, celui de la BAM 650km et celui de druidik , mais pas de box pour gratter les trois tickets en même temps, ni pour classer les amis, par contre je viens d'ouvrir les yeux et de voir que le super clic est bien présent lui!!?? et le lien vers la cabane aussi d'ailleurs?
+
+--- #34 · msg747353 · Ven 13 Nov 2009, 16:32 · marvelgoug (Shaolanom)
+hello
+
+question: lorsque l'on va sur la page dl de la BAM, il y a un truc qui m'a "attiré" l'oeil mais je ne vois pas comment on peut faire...
+
+[]
+
+> Si vous ne connaissez pas encore La cabane des troqueurs, je vous conseille d'aller vous y inscrire immédiatement !
+> Ce site permet de rechercher des troqueurs en fonction des ressources que l'on veut troquer ; les recherches étant faites sur les fiches tenues à jour, le commerce tourne ! Avec seulement 10 trocs dans une journée vous pouvez échanger 2.000 de vos ressources... intéressant hein, ça donne envie d'avoir plein d'amis dans La cabane
+
+comment qu'on fait chef pour les 10 trocs
+
+merkiii
+
+++
+
+--- #35 · msg747355 · Ven 13 Nov 2009, 16:35 · valinor (Mu-Karaho)
+Tu lances 2 trocs et tu en reçois 8
+
+--- #36 · msg747356 · Ven 13 Nov 2009, 16:42 · Bigbentem (Mister Inaho)
+oui c'est ce que j'allais dire t'as 5 amis
+
+--- #37 · msg747381 · Ven 13 Nov 2009, 17:55 · marvelgoug (Shaolanom)
+[Citation de: valinor le Ven 13 Nov 2009, 16:35]
+
+> Tu lances 2 trocs et tu en reçois 8
+
+[Citation de: Bigbentem le Ven 13 Nov 2009, 16:42]
+
+> oui c'est ce que j'allais dire t'as 5 amis
+
+je n'avais pas bien percuté sur la phrase...j'suis resté bloqué au chiffre 10 possible
+
+mais bon; il faut que tout le monde joue le jeu de la cabane des troqueurs et surtout mettre à jour...
+
+++
+
+--- #100 · msg792025 · Jeu 18 Mar 2010, 20:23 · Orq64 (Inahoori)
+Bonsoir.
+
+J'ai un petit souci avec l'action répéter un ramassage. Jusqu'à maintenant, ça marchait dès le premier coup. Dernièrement, il fallait que je m'y reprenne à plusieurs fois. Et là, je viens de faire ma sieste et j'ai passé quasiment (j'ai gardé un peu d'énergie pour des tests) toute ma barre en cliquant action par action.
+
+D'où cela peut-il venir ? Je précise que le grattage des tickets et les actions du campement regroupées fonctionnent normalement.
+
+--- #101 · msg792029 · Jeu 18 Mar 2010, 20:27 · Psikopat (Shaolanom)
+Salut Orq,
+
+Je n'ai pas rencontré ces problèmes de mon côté dans mes récentes utilisations du multi-clic, que ce soit avec une valeur supérieure à zéro, ou avec 0.
+
+Ce que je peux te conseiller, c'est de désinstaller l'outil, puis de le réinstaller
+
+Bon jeu.
+
+--- #102 · msg792048 · Jeu 18 Mar 2010, 20:50 · Ouhlala (Shaolanana)
+Coucou
+
+....oui chez moi aussi ça fonctionne très bien : heu au cas où tu n'aurais pas un autre chiffre que "0" écrit ?
+
+du genre
+"jusqu'à 95% d'énergie"
+
+--- #103 · msg792099 · Jeu 18 Mar 2010, 21:36 · Orq64 (Inahoori)
+Ouhlala, j'ai pas compris ta question. Désolé.
+Il est écrit "jusqu'à 99% d'énergie". J'ai bon ?
+
+--- #104 · msg792104 · Jeu 18 Mar 2010, 21:38 · valinor (Mu-Karaho)
+Non, tu n'as pas bon du tout.
+
+Cela veut dire que le script va s'arrêter si jamais tu risques de descendre en dessous de 99% d'énergie.
+
+--- #105 · msg792109 · Jeu 18 Mar 2010, 21:41 · Orq64 (Inahoori)
+Ah, okayyy !
+Mon pc a des soucis de mémoire en ce moment. Ça peut venir de là ?
+
+--- #106 · msg792110 · Jeu 18 Mar 2010, 21:42 · valinor (Mu-Karaho)
+Pas du tout. Clique sur le 99 et écris 0 à la place.
+
+--- #107 · msg792124 · Jeu 18 Mar 2010, 21:49 · Orq64 (Inahoori)
+Yes, c'est reparti ! Merci vali, Ouhlala et Psi.
+
+Je n'avais jamais remarqué qu'on pouvait changer ce nombre.
+Bizarre qu'il ait changé tout seul d'ailleurs.
+
+--- #108 · msg792133 · Jeu 18 Mar 2010, 21:57 · valinor (Mu-Karaho)
+Si tu cliques sur "Super Clic", ça passe automatiquement à 99%.
+
+--- #109 · msg792156 · Jeu 18 Mar 2010, 22:11 · Orq64 (Inahoori)
+Exact. Mais ça revient quand à 0 alors? Parce que je clique souvent sur super clic, mais seulement pour arrêter le script en cours, pour garder suffisamment d'énergie pour pouvoir retourner au campement par exemple.
+Et j'ai toujours pu réutilisé réutiliser la BAM derrière sans avoir à toucher quoi que ce soit.
+
+J'ai trouvé ! A chaque actualisation.
+
+--- #110 · msg792199 · Jeu 18 Mar 2010, 22:59 · Ouhlala (Shaolanana)
+Contente d'avoir pu t'aider
+
+Ohh je suis fière de savoir quelque chose qu'un "ancien" ne savait pas
+
+--- #111 · msg806401 · Ven 09 Avr 2010, 13:01 · Psikopat (Shaolanom)
+Bonjour tout le monde
+
+Voilà, j'ai découvert il y a peu de temps le multi-clic pour les combats, et je trouve ça très utile. Par contre, quelques problèmes assez contraignants quand on l'utilise beaucoup de fois à la suite :
+
+* La barre de vie ne se met pas à jour automatiquement (heureusement, y'a le cadre du résultat du combat qui l'indique)
+* L'équipement ne se met pas à jour, donc on n'est pas informé lorsqu'on se retrouve à poil [image http://smileys.sur-la-toile.com/repository/Musique/distrait-siffle.gif]
+
+Alors je voulais savoir si c'était possible d'intégrer ça ?
+Bonne journée à tous, et bon début de week-end.
+
+--- #112 · msg806424 · Ven 09 Avr 2010, 14:10 · Kasou (Inahoori)
+Hello Psiko,
+
+Normalement ils se mettent à jour tous les deux. La barre de vie c'est certain, l'équipement j'ai voulu vérifier mais j'ai fait le fou à me lancer dans un combat et j'me suis fighté contre un croco... il m'a envoyé valser pour 4h ^^"
+
+Je jetterai un coup d'oeil plus prudent ce soir
+
+edit : une maj de Greasemonkey est sortie hier. La BAM Druidik ne marche plus avec, c'est peut-être la même chose pour 650km. Je viens de l'installer, je regarderai ce que ça donne
+Si c'est bien ça et en attendant, vous pouvez repasser à la précédente version de GM [https://addons.mozilla.org/fr/firefox/addons/versions/748]
+
+--- #113 · msg806601 · Ven 09 Avr 2010, 21:42 · Psikopat (Shaolanom)
+Bon pas besoin d'essayer, tout se met à jour ¬¬
+
+Toutes mes excuses, je sais pas pourquoi j'ai eu l'impression que ça ne se mettait pas à jour
+Bonne soirée.
+
+EDIT : Par contre, je viens de rencontrer un ptit problème : lorsque l'on utilise la BàM pour un combat, et qu'après le combat, on recharge la page, on obtient un message d'erreur
+
+--- #114 · msg812127 · Dim 18 Avr 2010, 23:47 · Kasou (Inahoori)
+Hello Psiko,
+
+Je te laisse lire le premier message de la discussion
+
+--- #115 · msg812220 · Lun 19 Avr 2010, 09:54 · Psikopat (Shaolanom)
+Bonjour Kasou,
+
+Désolé je n'avais pas vu ce point du message
+
+Merci de ta réponse
+
+--- #116 · msg812851 · Lun 19 Avr 2010, 20:54 · rapadonf (Major Geek)
+Merci Kasou
+
+--- #117 · msg814122 · Mer 21 Avr 2010, 15:38 · john doe (Mister Shaolan)
+J'ai installé la BAM lundi, pendant le bug .. et je viens de tester ... c'est géant ! MERCI !
+
+--- #118 · msg814853 · Jeu 22 Avr 2010, 21:21 · Psikopat (Shaolanom)
+Bonjour Kasou,
+
+Bon cette fois-ci, j'espère ne pas dire quelque chose de faux, et de déjà recensé xD
+Voilà, il y a un petit problème lorsque les actions dépassent deux lignes. Ce qui fait que le teste du super-clic se superpose sur la fenêtre des objectifs. Ce qui fait aussi que le cadre où l'on détermine l'énergie que l'on souhaite conserver devient inaccessible.
+
+Rien de mieux qu'une image pour expliquer le truc :
+[image http://img88.imageshack.us/img88/640/problmebm.jpg]
+Voilà, bon jeu à tous
+
+--- #119 · msg815264 · Ven 23 Avr 2010, 13:06 · Bigbentem (Inahoori)
+Bah pose un piège pour résoudre...
+
+--> [] (déjà parti)
+
+--- #120 · msg815465 · Ven 23 Avr 2010, 20:04 · caCtus (Modératrice)
+Ah j'avais remarqué ça chez Haka mais c'est vrai que chez moi c'était la seule case gênante donc bon pour si peu j'ai rien dit, je n'avais pas pensé à ceux qui ont 50 sortes de pièges en stock + les actions de feuilles/bois ou pierre/silex évoluées etc. ^^
+
+--- #121 · msg815473 · Ven 23 Avr 2010, 20:23 · Orq64 (Inahoori)
+Et en plus, il y a aussi le frangin qui rapplique de temps en temps...
+
+--- #122 · msg815927 · Sam 24 Avr 2010, 11:55 · ladystarlight (Shaolanana)
+bonjour, j'ai un problème pour (ré)installer la BAM. Le script s'affiche sans s'installer tout seul. Je ne sais pas comment faire pour remédier à ce souci. J'ai un message "Line 145, char 11, error '('attendu, code 800A03ED, source : erreur de compilation Microsoft JScript.
+Je précise que je suis novice (et le mot en faible) en informatique. Quelqu'un peut-il m'aider avec des mots tout simples ? D'avance merci.
+P.S. : la BAM est un outil magique !!!
+
+--- #123 · msg816076 · Sam 24 Avr 2010, 19:54 · Mac Gyver 9 (Shaolanom)
+tu es bien sous FF (firefox) avec greasemonkey d'installé ? Tu as du oublier cet addon en réinstallant le tout du coup il n'installe pas le script mais te l'affiche
+
+--- #124 · msg816886 · Lun 26 Avr 2010, 07:25 · ladystarlight (Shaolanana)
+Bonjour à tous, c'est bon, il me manquait effectivement la tête de singe. Merci
+
+--- #125 · msg822394 · Mar 04 Mai 2010, 00:15 · Kasou (Inahoori)
+Hello ici,
+
+Psyko, pour faire suite à ton message, j'en ai profité pour faire une petite maj
+J'espérais pouvoir mettre une jolie barre de scroll qui apparaitrait automatiquement avec 3 lignes d'actions, mais la structure de la page ne me le permet (raisonnablement) pas, alors j'ai simplement positionné le Super clic au-dessus des objectifs.
+
+J'en ai profité pour traiter deux autres ptits points que j'avais de côté... cay toujours ça de plus
+
+Bonne semaine à tous
+
+--- #126 · msg822398 · Mar 04 Mai 2010, 00:24 · Orq64 (Inahoori)
+Un peu d'aide, svp ?
+J'ai le message d'alerte. Je suis les instructions pour vider le cache et lorsque j'actualise, j'ai toujours le même message d'alerte.
+Il faut peut-être seulement que je ferme et que je rouvre le jeu ou bien ce peut être autre chose ?
+
+--- #127 · msg822405 · Mar 04 Mai 2010, 00:34 · Kasou (Inahoori)
+Hello Orq64,
+
+Donne-moi les deux n° de version affichés par le message d'alerte
+
+--- #128 · msg822410 · Mar 04 Mai 2010, 01:06 · Orq64 (Inahoori)
+version actuelle : 9.11.15
+version disponible : 10.05.04
+
+--- #129 · msg822414 · Mar 04 Mai 2010, 01:14 · Kasou (Inahoori)
+Ton pc ne veut pas prendre la nouvelle version...
+A défaut de pouvoir te dire pourquoi, tu peux essayer de l'installer autrement :
+- Ouvre un autre navigateur (Chrome, Opera, IE, ...)
+- Affiche le script de la BAM [http://650km.valdun.net/?bam-telecharger] et enregistre-le sur ton Bureau
+- Ouvre-le avec Firefox, Greasemonkey te proposera de l'installer
+
+--- #130 · msg822416 · Mar 04 Mai 2010, 01:21 · Orq64 (Inahoori)
+Okay. Merci. J'essaye de suite.
+
+Kasou, lorsque je clique sur le lien que tu m'as donné, il faut pas que je fasse "installer" à ce niveau , c'est ça ?
+
+--- #131 · msg822418 · Mar 04 Mai 2010, 01:22 · Syl (Sylfureuse de l'Archipel)
+J'ai eu le même souci qu'Orq.
+Pas eu besoin d'ouvrir un autre navigateur, j'ai simplement cliqué sur ton lien, j'ai eu une fenêtre " Installation pour Greasemonkey" qui s'est ouverte, j'ai cliqué sur "installer", je suis revenue sur le jeu, un coup de F5 et ça fonctoinne !!
+
+En tout cas, merci beaucoup Kasou Je ne peux plus m'en passer de cette BAM et si je dois jouer sur un autre ordi que le mien, je commence par l'installer et si je n'en ai pas le droit, je râle
+
+--- #132 · msg822422 · Mar 04 Mai 2010, 01:33 · Orq64 (Inahoori)
+Je viens de cliquer sur installer. Rien ne se passe.
+
+Edit : J'ai encore fait une tentative sur FF et j'ai essayé avec IE. J'ai bien le message pour installer, mais j'ai l'impression que rien ne se passe...
+
+Edit2 : Ça semble bon maintenant.
+Je verrai si c'est bien la dernière version à l'usage.
+
+--- #133 · msg822427 · Mar 04 Mai 2010, 01:49 · Ouhlala (Shaolanana)
+je viens d'avoir le même problème !
+
+Mais j'ai réussit en suivant les conseils de la fenêtre :
+
+En faisant Crtl Shift Sup et laissant coché seulement "cache" ... puis après F5
+J'ai enfin pu réinstaller la BAM
+Enfin il me semble bien que c'est la bonne version
+
+--- #134 · msg822429 · Mar 04 Mai 2010, 01:51 · Orq64 (Inahoori)
+Merci les filles. J'ai édité plus haut.
+
+--- #135 · msg822430 · Mar 04 Mai 2010, 01:59 · Ouhlala (Shaolanana)
+Cool et merci aussi Kasou
+
+--- #136 · msg822436 · Mar 04 Mai 2010, 02:48 · Orq64 (Inahoori)
+Cela va de soi.
+
+--- #137 · msg822473 · Mar 04 Mai 2010, 07:40 · john doe (Mister Shaolan)
+manip de Syl OK !
+
+merci Kasou
+
+--- #138 · msg822497 · Mar 04 Mai 2010, 08:30 · zanyth
+Je viens de découvrir cet outils il y a quelques jours, il est vraiment très utile et aurait pu épargner à ma pov' souris quelques dizaines de milliers de clic si je l'avais découvert plus tôt ;-)
+
+J'ai une petite suggestion à faire : N'utilisant pas la cabane des troqueurs (pour tout dire je me suis inscrit dessus avec l'installation de la BAM) lorsque je veux faire du troc, j'envoie un message avec ce que je cherche et ce que je peux donner à tous mes amis. Cependant la messagerie ne permet pas l'envoi multiple (à moins que je sois passer joyeusement dessus, ce qui est possible) cette action est donc rapidement fatigante lorsque l'on a plus de 10 amis ...
+
+D'où ma suggestion (!!) :
+Lorsque l'on écrit un message : avoir une checkbox (1 par niveau d'étoile d'amis) sur le côté, le message est envoyé à tous les amis du niveau d'étoile lorsque leurs checkbox respectives sont cochées.
+Exemple, les checkbox sont décochées par défaut, je clique sur la checkbox de niveau 1 d'étoile : le message est envoyée a tous les joueurs dans mon classement étoile de niveau 1.
+
+Penses tu que cela soit possible de l'intégrer ?
+
+A la limite, j'ai des connaissances en informatique et ça me tenterai bien de me tester ce genre de dev ...
+
+--- #139 · msg822517 · Mar 04 Mai 2010, 09:35 · Bigbentem (Inahoori)
+sans vouloir prendre de décision pour Kasou je pense qu'il ne mettra pas ce système en place, la messagerie InGame ne possède pas cette fonction afin d'éviter le spam et de surgarder le serveur.
+
+Imagine les Niveau 100 qui enverrai à tours de mail des postes à leurs 300 amis!!
+
+La cabane est justement là pour éviter ce genre de problème les troqueurs actifs sont recenser et répondent aux besoin des uns et des autres. Tu peux facilement envoyer un message aux personnes que tu souhaite cibler sans inonder tout les joueurs que tu connais.
+
+--- #140 · msg822563 · Mar 04 Mai 2010, 10:38 · Orq64 (Inahoori)
+Pas mieux que Bbt.
+
+C'est clair que tu te compliques la vie en n'utilisant pas la Cabane.
+Va vite (re)découvrir ce site. L'inscription y est facile, rapide et gratuite.
+
+L'immense majorité de ceux qui y ont goûté ne peut plus s'en passer.
+
+--- #141 · msg822625 · Mar 04 Mai 2010, 11:57 · Kasou (Inahoori)
+Hello ici
+
+Ah ! Je viens enfin de comprendre où vous étiez bloqués dans l'installation de la maj : Firefox bloquait l'ouverture de la page de maj (pop-up) et donc vous n'aviez rien qui vous proposait de l'installer :p
+Bon, pour le prochain coup, vérifiez qu'il ne vous affiche pas une barre en haut de l'écran vous disant qu'un pop-up a été bloqué ^^
+
+zanyth, content que tu découvres la BAM Après tout, vous n'êtes pas plus de 400 à l'utiliser, pense à tous ces pauvres crusoés en slip qui cliquent encore avec passion
+Quand à ta suggestion, elle est effectivement réalisable mais je confirme ce qu'a dit Bbt, d'autant que la Cabane reste plus pratique : elle te permet de savoir ce que veulent tes amis, de leur dire ce que toi tu veux et de savoir qui est actif pour faire du troc, dans une interface dédiée !
+S'il fallait spammer tes contacts une seule fois, ce serait pour leur dire de venir eux aussi sur la Cabane s'ils n'y sont pas déjà ^^
+
+--- #142 · msg822679 · Mar 04 Mai 2010, 13:50 · sud (Shaolanana)
+[Citation de: Kasou le Mar 04 Mai 2010, 11:57]
+
+> Après tout, vous n'êtes pas plus de 400 à l'utiliser, pense à tous ces pauvres crusoés en slip qui cliquent encore avec passion
+
+Y a des Crusoés qui aimeraient bien *soupir*.... mais sans Firefox, pas possible !
+
+--- #143 · msg822927 · Mar 04 Mai 2010, 19:15 · zanyth
+Je comprends parfaitement vos remarques (c'est pour cela que j'ai ajouté le choix du niveau d'étoile et que tout soit décoché par défaut).
+
+Le problème de la cabane est que je n'ai que 1/10 ème de mes amis qui y sont inscrits (et encore moins d'actifs) ce qui limite énormément mes possibilités à faire du troc ...
+
+--- #144 · msg823461 · Mer 05 Mai 2010, 14:52 · prairie
+Hello! J'ai un souci, j'ai installé la BAM aujourd'hui, j'ai joué 5 mn et vérifié un peu toutes les fonctions de la BAM. Sur mon campement, il ne me restait qu'alambic et feu, j'ai pas compris le systême et les ai activé (pas grave) puis j'ai configuré avec les cadres rouges et depuis, impossible de retourner au jeu, j'ai un message d'erreur d'Omegames. A la section bugs, on m'a dit de poster ici
+PS: je peux faire toutes les actions: trocs, messagerie etc mais pas acceder à la page jeu Merci d'avance
+
+--- #145 · msg823467 · Mer 05 Mai 2010, 14:56 · Kasou (Inahoori)
+Hello prairie,
+
+Pour faire suite au message de Psyko [http://forum.650km.com/index.php?topic=64297.msg823456#msg823456], si c'est lié à un combat que tu as fait avec le super-clic, il te suffit de te déconnecter/reconnecter au jeu.
+
+Si ça n'a rien à voir, envoie-moi une copie d'écran de ta page par MP, que je regarde plus en détails
+
+edit : Bon bin hop, problème résolu, t'avais pas regardé le premier message de cette discussion
+
+--- #146 · msg823471 · Mer 05 Mai 2010, 15:05 · prairie
+Merci Kasou, c'est réglé! C'est exactement ça, j'avais fait un combat avant . Mis à part ce souci de départ, cette BAM me semble pas mal du tout
+
+--- #150 · msg829166 · Lun 17 Mai 2010, 18:08 · esthell
+je viens de verifier au cas ou!! tout est a jour!!
+
+--- #151 · msg829595 · Mar 18 Mai 2010, 09:22 · Bigbentem (Inahoori)
+Je viens de me rendre compte d'un petit bug liée aux actions spéciales comme faire son tarzan, c'est une action qui demande 10% et donc pour la BAM en fin il essai désespérément de fait une action avec 8% d'énergie puisque normalement c'est 5% qui est nécessaire...
+
+--- #152 · msg830530 · Mer 19 Mai 2010, 16:43 · Psikopat (Shaolanom)
+Salut tout le monde,
+
+J'ai une autre suggestion d'amélioration ^^'
+Pour le script gérant les actions du campement. Lorsque l'on a pas de bêches / épuisettes, on est bien prévenu que l'on a pas pu effectuer l'action. Le problème est que l'image de l'action disparait.
+
+Serait-il possible que l'image de l'action reste apparente, afin de ne pas recharger la page du campement (qui est longue en plus) ? Comme ça, on pourrait simplement ouvrir un nouvel onglet pour se ré équiper, et nous n'aurions pas besoin de recharger le campement
+
+Qu'en penses-tu ? Possible ?
+
+--- #153 · msg834329 · Mer 26 Mai 2010, 14:52 · moxfulder69 (Shaolanom)
+@esthell : cela peut venir du cache qui ne se vide pas. Voir dans "Outils/Options/Vie privée" : cocher la case "vider l'historique lors de la fermeture de Firefox" en cliquant sur le bouton "Paramètres" pour cocher la case "cache". Le reste, c'est selon tes envies...
+
+@Kasou : perso, j'aimerai remettre dans le script (en local après install, pas dans ta version distribuée) les paramètres pour une connexion auto à la cabane. Peux-tu me dire ce qu'il faut remettre (que tu as retiré dans la version 9.08.07) ?
+Autre question : pourquoi ne pas mettre ton script sur userscript.org où sont centralisés les scripts greasemonkey ?
+
+--- #154 · msg860803 · Sam 03 Jui 2010, 18:50 · Goliat (Shaolanom)
+[Citation de: esthell le Lun 17 Mai 2010, 17:56]
+
+> coucou! depuis la nouvelle mise a jour de la BAM j'ai quelques soucis! en effet pour les tickets ca me marque gain non renseigné /W3C//DTD XHTML 1
+> de plus le super click ne fonctionne plus!!!
+> que faire?
+
+J'ai le même problème qu'esthell depuis hier.
+
+--- #155 · msg862975 · Ven 09 Jui 2010, 09:03 · Bigbentem (Inahoori)
+Idée idiote du matin...
+
+Je suis en chasse au PA, pour changer et je m'ennuie à mettre le bon chiffre dans la case viande on pourrait avoir une action sur le double clic ou autre du champs qui met tout seul la bonne valeur, oui je sais j'abuse!!!!
+
+--- #156 · msg878011 · Mer 08 Sep 2010, 14:14 · Annonyme
+Bonjour,
+Je viens de changer d'ordinateur, et j'ai voulu installer la Boîte à Malice pour me faciliter le jeu... Eh bien, la BAM fonctionne, mais seulement pour les tickets à gratter ! Puisqu'elle fonctionne partiellement, c'est que Greasemonkey est correctement installé. Le problème doit donc venir de la BAM. Peut-être n'est-ce pas la bonne version ?
+
+Qui pourrait soit me donner le lien pour la bonne version, soit émettre des suggestions pour résoudre mon problème ?
+
+Merci d'avance !
+
+--- #157 · msg878211 · Jeu 09 Sep 2010, 12:14 · Psikopat (Shaolanom)
+Bonjour,
+
+Il n'est pas nécessaire de créer un nouveau message pour être plus vu. Si tu n'as pas eu de réponses, c'est que sûrement les personnes qui sont passées ne pouvaient pas t'aider
+
+Je ne vois pas directement d'où ça peut venir, donc je vais faire les questions fréquentes : Firefox est-il à jour ? Je pense que la BàM doit l'être, sinon tu as un message lors de l'ouverture de ta page jeu.
+
+Bon jeu
+
+--- #158 · msg878214 · Jeu 09 Sep 2010, 12:26 · Annonyme
+[Citation de: Psikopat le Jeu 09 Sep 2010, 12:14]
+
+> Bonjour,
+
+> Il n'est pas nécessaire de créer un nouveau message pour être plus vu. Si tu n'as pas eu de réponses, c'est que sûrement les personnes qui sont passées ne pouvaient pas t'aider
+
+> Je ne vois pas directement d'où ça peut venir, donc je vais faire les questions fréquentes : Firefox est-il à jour ? Je pense que la BàM doit l'être, sinon tu as un message lors de l'ouverture de ta page jeu.
+
+> Bon jeu
+
+C'est surtout que je galère depuis 48h sur un ordinateur super-lent... alors, si au moins la BAM fonctionnait, j'éviterais de perdre 45 minutes à cliquer...
+Voilà pourquoi j'ai re-créé mon message ailleurs. D'ailleurs, c'est écrit quand on ajoute un message sur un topic tombé en désuétude : il est suggéré de créer un nouveau message... puisqu'on me le suggère, je le fais ;-)
+
+Et pour répondre à tes questions, oui, tout est à jour, Firefox, Greasemonkey, tout...
+
+--- #159 · msg878220 · Jeu 09 Sep 2010, 13:33 · Kasou (Inahoori)
+Hello ici,
+
+BBT, Psyko, idées notées, j'espère pouvoir trouver prochainement un week-end pour coder tout ça
+
+[Citation de: moxfulder69 le Mer 26 Mai 2010, 14:52]
+
+> @Kasou : perso, j'aimerai remettre dans le script (en local après install, pas dans ta version distribuée) les paramètres pour une connexion auto à la cabane. Peux-tu me dire ce qu'il faut remettre (que tu as retiré dans la version 9.08.07) ?
+> Autre question : pourquoi ne pas mettre ton script sur userscript.org où sont centralisés les scripts greasemonkey ?
+
+mox, pour ce qui concerne ta première question, je te laisse te débrouiller par toi-même...
+Lorsque j'ai retiré cette fonctionnalité, j'en ai expliqué les raisons et ce ne serait pas jouer le jeu que de la remettre
+Pour ta seconde question, effectivement je pourrais mettre la BAM sur userscripts.org, mais je ne souhaite pour l'instant pas le faire car ça me ferait un espace supplémentaire à gérer, et puis j'ai déjà tout ce qu'il faut : un site dédié et un espace de support présent dans le forum du jeu, peux pas y avoir mieux
+
+esthell, je n'ai pas eu de retour depuis nos derniers échanges de MPs où je te donnais diverses pistes de résolution. Le problème est-il réglé ?
+
+Annonyme, je viens d'installer la BAM sur mon pc du boulot, toujours aucun souci.
+Ta BAM est forcément à jour si tu l'as installée depuis son site (650km.valdun.net) et si tu as Firefox+GM également à jour, y'a plus qu'à chercher le problème.
+La première étape peut-être d'essayer de désactiver tous les extensions de Firefox (Outils > Modules complémentaires > Extensions) à part Greasemonkey, de redémarrer Firefox puis de regarder si ça marche et, si c'est le cas, réactiver tes extensions une-à-une pour trouver celle qui fait planter.
+
+Si ça ne change rien, alors il faut vérifier que le profil de Firefox n'est pas corrompu. Le seul moyen de le faire est de tester avec un autre profil et de regarder si ça marche.
+- Le plus simple pour tester avec un autre profil est d'ouvrir une nouvelle session sur ton pc (Démarrer > Changer d'utilisateur)
+- L'autre méthode est de créer un nouveau profil [http://support.mozilla.com/fr/kb/Gestion+des+profils]
+Une fois que c'est fait, tu te retrouveras avec un Firefox à 'nu', comme neuf. Il faudra que tu réinstalles Greasemonkey (puis redémarrer Firefox), ensuite remettre la BAM.
+
+Tiens-moi au courant
+
+--- #160 · msg878295 · Jeu 09 Sep 2010, 19:50 · Kasou (Inahoori)
+Autre piste de recherche plus rapide à mettre en œuvre :
+-> Ouvre la console d'erreur (Outil > Console d'erreurs - raccourci clavier : Ctrl+Maj+J)
+-> Appuie sur le bouton Effacer, puis sur le bouton Erreurs
+-> Charge la page Jouer de 650km [http://www.650km.com/jeu/jouer.html]
+-> Si des erreurs sont apparues, envoie-moi ça par MP, on regardera ensemble
+
+--- #161 · msg878311 · Jeu 09 Sep 2010, 21:32 · moxfulder69 (Shaolanom)
+[Citation de: Kasou le Jeu 09 Sep 2010, 13:33]
+
+> [Citation de: moxfulder69 le Mer 26 Mai 2010, 14:52]
+
+> > @Kasou : perso, j'aimerai remettre dans le script (en local après install, pas dans ta version distribuée) les paramètres pour une connexion auto à la cabane. Peux-tu me dire ce qu'il faut remettre (que tu as retiré dans la version 9.08.07) ?
+> > Autre question : pourquoi ne pas mettre ton script sur userscript.org où sont centralisés les scripts greasemonkey ?
+
+> mox, pour ce qui concerne ta première question, je te laisse te débrouiller par toi-même...
+> Lorsque j'ai retiré cette fonctionnalité, j'en ai expliqué les raisons et ce ne serait pas jouer le jeu que de la remettre
+
+Merci Kasou pour ta réponse.
+Je ne demandais pas un retour arrière : j'avais bien précisé "en local après install, pas dans ta version distribuée".
+A l'époque de ta modification, je ne jouais pas à 650km. J'ai donc cherché lesdites explications sans succès sur ce forum comme sur ton site...
+J'ai bien cherché par moi-même pour la modification du script mais sans succès. Tant pis. De toutes les façons, je ne vais que très peu sur la cabane... (peut-être à cause de ça ?)
+Mais je reste un fidèle de la BàM, ne serait-ce que pour les mini-jeux.
+Bonne continuation à toi...
+
+--- #162 · msg878836 · Sam 11 Sep 2010, 19:59 · Annonyme
+[Citation de: Kasou le Jeu 09 Sep 2010, 13:33]
+
+> Annonyme, je viens d'installer la BAM sur mon pc du boulot, toujours aucun souci.
+> Ta BAM est forcément à jour si tu l'as installée depuis son site (650km.valdun.net) et si tu as Firefox+GM également à jour, y'a plus qu'à chercher le problème.
+> La première étape peut-être d'essayer de désactiver tous les extensions de Firefox (Outils > Modules complémentaires > Extensions) à part Greasemonkey, de redémarrer Firefox puis de regarder si ça marche et, si c'est le cas, réactiver tes extensions une-à-une pour trouver celle qui fait planter.
+
+> Si ça ne change rien, alors il faut vérifier que le profil de Firefox n'est pas corrompu. Le seul moyen de le faire est de tester avec un autre profil et de regarder si ça marche.
+> - Le plus simple pour tester avec un autre profil est d'ouvrir une nouvelle session sur ton pc (Démarrer > Changer d'utilisateur)
+> - L'autre méthode est de créer un nouveau profil [http://support.mozilla.com/fr/kb/Gestion+des+profils]
+> Une fois que c'est fait, tu te retrouveras avec un Firefox à 'nu', comme neuf. Il faudra que tu réinstalles Greasemonkey (puis redémarrer Firefox), ensuite remettre la BAM.
+
+> Tiens-moi au courant
+
+En fait, ainsi que je l'avais précisé, j'avais utilisé un vieil ordinateur en attendant de recevoir mon tout beau tout neuf... et le tout beau tout neuf, qui vient d'arriver, fonctionne parfaitempent avec sa boîte à malice... Ouf !
+
+Merci donc, tout est résolu :-)
+
+--- #163 · msg889981 · Ven 22 Oct 2010, 15:14 · Bigbentem (Inahoori)
+Petit souci avec la BAM lors de sont utilisation pour la chasse intensive.
+quand je rafraichie la page jeux j'ai une erreur qui me dit que la page n'est plus accessible.
+ne me reste que la déconnexion !!
+
+--- #164 · msg889991 · Ven 22 Oct 2010, 15:35 · Kasou (Inahoori)
+Hello Bbt
+
+Problème listé en première page ^^
+
+--- #165 · msg889992 · Ven 22 Oct 2010, 15:37 · Psikopat (Shaolanom)
+Salut Kasou,
+
+J'étais en train de lui répondre que c'était un peu le même problème que pour le super-clic avec les animaux, tu m'as devancé ^^
+
+Sinon en passant, as-tu des améliorations en cours de prévues ? Tu sais si tu pourras te replonger sur la BàM ?
+
+Bon début de week-end en avance
+
+--- #166 · msg889993 · Ven 22 Oct 2010, 15:38 · Bigbentem (Inahoori)
+Ok je sort!!
+
+C'est juste que j'ai rechargé la page N fois cet après-midi pour tester mon petit script!! et que j'ai fini par craquer!! :rolleyes:
+
+--- #167 · msg905814 · Jeu 23 Déc 2010, 23:49 · Ayana (Phi-Karaho)
+Firefox 4.0 sortira bientôt (je viens de la charger en béta et pour l'instant c'est bien plus rapide). Mais la BAM ne fonctionne pas dessus
+
+--- #168 · msg905827 · Ven 24 Déc 2010, 00:50 · Kasou (Inahoori)
+Hello Ayana
+
+La version finale de Ff n'est pas prévue avant encore 2 mois facile, mais je vais essayer de voir ça à l'occasion, au moins pour savoir si c'est dû à la BAM ou à un problème de compatibilité de Greasemonkey qui n'est pas encore prêt lui non plus pour Ff 4
+
+Psiko : j'ai plein d'améliorations de prévues, mais je crains malheureusement que ma vie professionnelle ne me laisse plus suffisamment de temps pour pouvoir les faire.
+Si l'un de vous a les compétences nécessaires pour contribuer au script et a suffisamment le souci du détail et de l'optimisation pour le garder propre et performant, je l'invite volontiers à me contacter Je vous posterai la liste des évos auxquelles j'avais pensées pour vous donner des idées
+En ce qui concerne la maintenance de la BAM, pas d'inquiétudes de ce côté là, je m'arrangerai toujours pour trouver les minutes nécessaires pour qu'elle soit en marche
+
+--- #169 · msg905956 · Ven 24 Déc 2010, 15:33 · Ayana (Phi-Karaho)
+Oui, je n'avais pas réagi. C'est GreaseMonkey lui même qui n'est pas compatible puisque Firefox me l'a signalé à l'installation.
+
+Rien que pour la BAM, je pense revenir à FF3 en attendant
+
+--- #170 · msg905970 · Ven 24 Déc 2010, 16:45 · Kasou (Inahoori)
+Mets les deux en parallèle, je ne crois pas que c'est des plus simple mais c'est possible
+
+--- #171 · msg906770 · Mer 29 Déc 2010, 13:06 · Spout (Shaolanom)
+Bonjour,
+
+J'aurais voulu savoir s'il était possible que le super clic du campement ne lances pas le feu. Car il ne sert a rien actuellement, et ça m'énerve de gaspiller du bois ^^
+
+Merci,
+
+Spout
+
+--- #172 · msg906771 · Mer 29 Déc 2010, 13:16 · Kasou (Inahoori)
+Salut Spout,
+
+Les actions sont paramétrables, tu peux choisir celles que tu veux activer ou non, y'a quelques explications quand tu passes ta souris sur le ptit truc de la BAM
+
+--- #173 · msg906773 · Mer 29 Déc 2010, 13:34 · moxfulder69 (Shaolanom)
+De mémoire, il me semble que c'est <ctrl> + clic sur le feu pour le passer en orange afin qu'il ne soit plus pris en compte...
+
+EDIT : Après vérification, c'est <MAJ> + clic (quand tu appuie sur la touche <MAJ>, tu passes en mode configuration dans le campement).
+
+--- #174 · msg906965 · Jeu 30 Déc 2010, 11:01 · Spout (Shaolanom)
+Merci, je n'avais pas vu !
+
+--- #175 · msg929356 · Mer 23 Mar 2011, 14:19 · marilyn30 (Inahoderi)
+Bonjour
+
+Je viens d'installer firefox 4 ainsi que la bam, mais elle ne fonctionne pas.
+Help please, je suis perdue sans mon petit singe...
+J'ai redémarrer l'ordi, vidé les caches mais rien n'y fait !
+
+Merci pour vos réponses
+
+--- #176 · msg929357 · Mer 23 Mar 2011, 14:25 · Kasou (Inahoori)
+Salut marilyn30,
+
+C'est classique avec chaque maj majeure de Firefox ou Greasemonkey, la BAM n'est certainement pas le seul userscript impacté.
+Je vais attendre une semaine avant de commencer à regarder, le temps que Greasemonkey/Firefox fassent d'éventuelles adaptations/corrections qui pourraient corriger d'elles-même le problème
+
+--- #177 · msg929358 · Mer 23 Mar 2011, 14:27 · marilyn30 (Inahoderi)
+ok merci
+une semaine sans mon petit singe... snif snif
+
+--- #178 · msg930863 · Mar 29 Mar 2011, 12:18 · Syl (Sylfureuse et Héroïne de l'Archipel)
+C'est vrai qu'elle nous manque la BAM sous FF 4
+
+Seul fonctionne le grattage des mini-jeux .....
+
+--- #179 · msg935232 · Lun 18 Avr 2011, 23:35 · Ayana (Phi-Karaho)
+Un petit up en espérant revoir la BAM tourner un jour. J'avais oublié combien certaines actions étaient ennuyeuses sur le jeu.
+
+Un petit bam ban d'encouragement pour Kasou
+
+--- #180 · msg935238 · Mar 19 Avr 2011, 03:14 · Kasou (Inahoori)
+Salut les naufragés,
+
+Mes excuses pour ce retard, je viens de corriger la BAM
+Je vous laisse me confirmer que tout est ok, mais dans l'ensemble ça devrait être bon.
+
+Il semble que la fenêtre de téléchargement ne marche plus, vous allez donc avoir droit à un joli message de maj qui sert à rien. Rendez-vous directement à l'adresse de téléchargement du script : http://650km.valdun.net/?bam-telecharger
+
+Bon jeu à tous
+
+--- #181 · msg935264 · Mar 19 Avr 2011, 11:08 · moxfulder69 (Shaolanom)
+YIPAAAHHHH !!!! Chez moi ça a marché nickel au détail près que j'ai d'abord dû valider valdun.net pour installer le script puis rafraichir la page. J'ai alors de nouveau eu le message de MAJ qui s'est parfaitement déroulé (enfin, je crois, je n'ai pas souvenir d'autre problème).
+Quelle joie de retrouver le super-clic !
+Merci à toi Kasou et tu sais, pour les excuses, on a déjà de la chance que tu ais écris le script, alors on ne va pas faire la fine bouche quand même !
+
+--- #182 · msg935266 · Mar 19 Avr 2011, 11:31 · marilyn30 (Inahoderi)
+Bonjour,
+
+Pas moyen de l'installer chez moi, help please !
+Comment fait on pour valider le script ? J'ai un message d'erreur me disant que l'éditeur est inconnu et mon PC refuse de me l'installer.
+Ca y est, ça marche ! Génial !
+Merci Kasou
+
+--- #183 · msg935303 · Mar 19 Avr 2011, 21:36 · Ayana (Phi-Karaho)
+Merci beaucoup Kasou. Le super clic, c'est trop d'bonheur
+
+--- #184 · msg935316 · Mar 19 Avr 2011, 23:27 · Goliat (Shaolanom)
+Merci. Ça faisais environ 10 mois que je n'avais plus la BAM. Le super Clic ne fonctionnais plus, les tickets non plus : gain non renseigné /W3C//DTD XHTML 1 et ni le campement. Par contre, les pubs étaient enlevé à il y avais le lien de la cabane. J'avais désinstaller greasemonkey, mise à jour de Firefox (3.6, 4 et ceux avant) reinstaller le Bam et rien ne marchait. J'ai onc décidé tentôt de désinstaller COMPLETEMENT (j'ai sauvegardé mes marques pages ) et là ça fonctionne. Si ce problème arrive prochainement, vous saurez quoi faire.
+
+[Citation de: esthell le Lun 17 Mai 2010, 17:56]
+
+> coucou! depuis la nouvelle mise a jour de la BAM j'ai quelques soucis! en effet pour les tickets ca me marque gain non renseigné /W3C//DTD XHTML 1
+> de plus le super click ne fonctionne plus!!!
+> que faire?
+
+Ton problème est réglé esthell ?
+
+--- #185 · msg935340 · Mer 20 Avr 2011, 09:28 · Annonyme
+Salut à tous,
+
+J'ai essayé 100 fois d'installer la nouvelle version (en suivant la procédure indiquée), rien à faire ! Dans Greasemonkey, je lis à chaque fois que la version en place est la version précédente (10 et qq). J'ai tout fait pour l'éradiquer, pourtant !
+
+Vous avez une idée de ce que je dois faire ?
+
+--- #186 · msg935347 · Mer 20 Avr 2011, 09:36 · Kasou (Inahoori)
+Salut Annonyme,
+
+1- Supprime la BAM
+2- Vide ton cache
+3- Relance Firefox
+4- Remets la BAM
+
+Ça devrait le faire
+
+--- #187 · msg935350 · Mer 20 Avr 2011, 09:50 · Annonyme
+A y est, ça marche !!!
+
+C'est ce que j'ai fait 10 fois hier, et ça n'avait pas fonctionné. Là, ça a fonctionné. Je vais maintenant voir si ça fonctionne sur le site !
+
+Merci pour ton aide, rapide et efficace !!!
+
+--- #188 · msg954538 · Mer 07 Sep 2011, 16:02 · prairie (Shaolanana)
+Hello! Impossible de retrouver le mode d'emploi de la BAM! Je ne sais plus comment on bloque une action automatique dans le campement.
+
+De plus en relisant les fonctionnalités de la BAM, j'ai vu cette possibilité d'envoyer des demandes d'amitié en masse, késako? Merci d'avance
+
+--- #189 · msg954548 · Mer 07 Sep 2011, 16:14 · Kasou (Inahoori)
+Salut prairie,
+
+Tu peux essayer le mode d'emploi de Syl [http://forum.650km.com/index.php?topic=56590.msg747897#msg747897] pour le paramétrage des actions du campement
+
+L'envoi de demandes d'amitié en masse se fait en interaction avec La cabane des troqueurs, ça permet d'avoir plein d'amis d'un coup en fonction de tes activités de troc. Je te laisse regarder comment ça fonctionne si tu veux plus d'infos
+
+--- #190 · msg954571 · Mer 07 Sep 2011, 17:07 · prairie (Shaolanana)
+Merci Kasou

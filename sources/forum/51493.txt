@@ -1,0 +1,24 @@
+# Mi juego jamás anda bien
+
+forum: Preguntas de Uso Frecuente
+source: http://forum.650km.com/index.php?topic=51493.0
+messages: 4 (captures lues : 1)
+
+--- #0 · msg656080 · Mer 25 Fév 2009, 14:00 · milkis
+Hola. Cada día entro al juego y me dice que estoy en el nivel 1, cuando en realidad ya voy por el 4. No puedo hacer nada más que recorrer la isla y buscar cosas. Pincho en Objetivos y me da los del nivel 1. Esto ocurre en todo momento, exceptuando la noche, ahí pareciera que se acuerdan de actualizar el juego, y la verdad es que es muy desgastante... Soy de Argentina y el horario en el cual funciona bien es a partir de las 21:00 hs, o sea las 00:00 hs de España. Cuando intento entrar por la mañana y el resto del día anda mal. Hoy me marca que estoy en el día 13, lo cual es certero, pero las pestañas de arriba marcan cualquier cosa. Espero una respuesta y en lo posible que esto se solucione. Muchas gracias.
+
+--- #1 · msg656091 · Mer 25 Fév 2009, 14:14 · Elliotte (Shaolanana)
+parece que sea un problema de actualisación del juego. para que funcione, te aconsejo de eliminar regularmente los ficheros temporales y los cookies en opción de internet.
+al acer eso, debería ir bien.
+ven a decir lo que pasa.
+
+--- #2 · msg656142 · Mer 25 Fév 2009, 16:05 · milkis
+Muchísimas gracias Elliotte!! Probé haciendo lo que me recomendaste y ahora funciona bárbaro.
+Ya pueden cerrar el tema porque resolví el problema
+
+--- #3 · msg656145 · Mer 25 Fév 2009, 16:11 · Elliotte (Shaolanana)
+¡pues mejor!
+cuando vuelve a ocurrir, hazlo de nuevo.
+
+► Respuesta dada
+► Tema cerrado

@@ -1,0 +1,53 @@
+# [Résolu] Pas de possibilité de faire une action
+
+forum: Bugs traités
+source: http://forum.650km.com/index.php?topic=68325.0
+messages: 7 (captures lues : 1)
+
+--- #0 · msg879740 · Jeu 16 Sep 2010, 20:53 · dame cafetiere
+Bonjour tout le monde,
+
+Désolée de vous embêter mais j'ai le même problème avec mes 2 survivants (Dame Cafetiere et Made).
+Depuis ce matin, je n'arrive pas à faire une action. Ma barre d'énergie reste bloquée sur 100%, je ne peux rien faire
+J'ai fait l'outil correcteur de compte. Tout était bon pour l'un (Dame Caf'), des erreurs ont été corrigées pour l'autre (Made), mais je ne peux toujours rien faire.
+
+Depuis ce matin, j'ai éteins le PC (ma solution la plus efficace pour gérer bien des problèmes ).
+Je suis sous linux et navigue avec Firefox.
+
+Je ne suis pas mes stats à la miette prêt, mais je pense que ma santé, propreté et consort diminuent.
+A priori, je n'ai pas de problèmes sur les autres pages : je me suis fabriquée des flèches pour voir
+
+Merci d'avance à celui qui prendra le temps de m'expliquer ce qui se passe.
+
+--- #1 · msg879745 · Jeu 16 Sep 2010, 20:57 · sud (Disciple de Whakapapa)
+salut,
+
+as-tu essayé de vider ta mémoire cache ?
+
+--- #2 · msg879802 · Ven 17 Sep 2010, 07:34 · dame cafetiere
+J'essaie ça dès que je la trouve !!!
+
+--- #3 · msg879806 · Ven 17 Sep 2010, 08:43 · sud (Disciple de Whakapapa)
+Tu cliques sur "outils" (normalement en haut sur ta barre) puis "options internet".
+Une fenêtre s'ouvre et sur l'onglet "Général" tu as "historique de navigation". Clique sur "supprimer..."
+Tu sélectionnes "fichiers temporaires" et "cookies" et tu fais "supprimer".
+Normalement après cette opération tu peux de nouveau bouger.
+
+Bonne chance et bon jeu.
+
+--- #4 · msg879815 · Ven 17 Sep 2010, 09:45 · Mac Gyver 9 (Shaolanom)
+CTRL-F5 marche aussi pour recharger la page actuelle complètement sans passer par le cache
+
+Et je me demande si l'outil de correction du campement c'est pas justement un simple vider cache Quand on regarde le lien http://www.650km.com/jeu/vider_cache.html En plus, on a pas de message comme quoi c'est bien fait, on est tout de suite redirigé vers la page profil
+
+--- #5 · msg879905 · Ven 17 Sep 2010, 21:15 · dame cafetiere
+Merci beaucoup pour tout !! J'ai rien fait de particulier, à part aller bosser et éteindre le PC et ce soir ça fonctionne comme il faut !
+Comme quoi, allez bosser à du bon
+
+--- #6 · msg880018 · Sam 18 Sep 2010, 09:44 · Marsue (Modo)
+On va conseiller ça aux prochains tiens pour voir leur réaction !
+
+Bon ben merci à tous pour votre aide et bonne continuation sans encombres à dame cafetiere !
+
+► Bug résolu
+► Je ferme

@@ -1,0 +1,1188 @@
+# Affichage
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=51604.0
+messages: 202 (captures lues : 6)
+
+--- #0 · msg657227 · Sam 28 Fév 2009, 13:34 · Orq64 (Inahoori)
+Un petit souci d'affichage de l'équipement.
+
+Je suis équipé de la tenue en ivoire complète et le bouclier n'apparaît pas sur la page "jouer" alors qu'il figure bien comme équipé dans l'onglet équipements.
+
+Je m'en suis aperçu lors d'un combat : sous le chiffre de la défense apparaît mon nombre de pierres (j'étais bien équipé de la fronde auparavant).
+
+C'est pas un gros souci, car je crois que les caractéristiques liées à ce bouclier sont bien prises en compte dans le calcul des points d'attaque et de défense. Mais ce qui est gênant, c'est que l'on peut penser que notre bouclier a été détruit lors du combat, ce qui n'est bien sûr pas le cas (j'ai gagné ce dernier).
+
+--- #1 · msg657264 · Sam 28 Fév 2009, 15:29 · Mac Gyver 9 (Shaolanom)
+et tu as quoi dans ton fichier XML ? c'est peut-etre un problème de cache puisque tu l'as bien dans les équipement mais pas dans la page jeu...
+
+--- #2 · msg659504 · Jeu 05 Mar 2009, 11:17 · Mac Gyver 9 (Shaolanom)
+Alors, c'est réglé ? C'était le cache ou Yapa à résolu le problème (ou son correcteur )
+
+--- #3 · msg751250 · Dim 29 Nov 2009, 23:37 · Orq64 (Inahoori)
+Un petit up, car le souci d'affichage des protections est toujours d'actualité, comme celui des appâts d'ailleurs.
+Il me semble qu'un topic avait été ouvert à ce sujet, mais je ne l'ai pas retrouvé.
+
+J'ai d'affiché dans les bidouilles usées (toutes avec une solidité de 1 sauf 6 appâts pour prédateurs à 0 et 1 appât pour grands carnassiers à -7 ) :
+
+- 14 appâts d'herbe
+- 2 appâts de viande fine
+- 1 appât de viandes puantes
+- 1 appât pour grands carnassiers
+- 8391 appâts pour prédateurs
+
+Les autres appâts, affichés en bidouilles non équipées, le sont normalement.
+
+Je précise qu'en ce moment, je n'ai aucun appât équipé et que la correction de compte n'a rien donné.
+
+Je sais que YaPa n'est plus là, mais si un dév pouvait avoir l'amabilité de jeter un œil à ce souci, car la page commence à devenir lourde...
+Merci.
+
+Edit : + 16 boucliers en os tous neufs dans la section des équipements altérés (et 1 intact en stock à la bonne place), soit 17 au total.
+
+--- #4 · msg755798 · Mar 15 Déc 2009, 14:19 · Angelstar (Grand stratéguerre de l'archipel)
+salut Orq64, la liste des objets est celle indiquée juste au dessus?
+Je peux te remplacer ceux-ci et ça devrais résoudre ton problème
+
+Désolé pour le retard
+
+--- #5 · msg756016 · Mer 16 Déc 2009, 12:34 · OwLo (Inahoori)
+Bonjour,
+même problème pour moi:
+_ 68 appâts pour prédateur solidité 1
+_ 11 appât d'herbe solidité -2
+_ 2 appâts de viandes puantes solidité -302
+_ 1 appât pour grand carnassier solidité -1
+et dans l'équipement:
+_ 46 boucliers en os solidité 50
+
+Même pseudo que sur le forum
+Merci
+
+Réglé pour toi, beaucoup d'appât, mônsieur est chasseur
+
+--- #6 · msg756030 · Mer 16 Déc 2009, 13:52 · Triton (Modérateur)
+soucis du bouclier présent là également: http://forum.650km.com/index.php?topic=60061.0
+
+--- #7 · msg756031 · Mer 16 Déc 2009, 13:59 · Bigbentem (Inahoori)
+Petit souci sur le compte de bigbentem aussi à l'occasion
+
+--- #8 · msg756046 · Mer 16 Déc 2009, 15:01 · Angelstar (Grand stratéguerre de l'archipel)
+ok triton y'a doublon...
+Biggentem fait moi le même type de liste que owlo
+
+--- #9 · msg756059 · Mer 16 Déc 2009, 16:03 · Rafinouzze (Shaolanom)
+Mon nom dans le jeu: Rafinouzze
+
+Pareil pour moi:
+
+-6 appâts de viandes puantes - solidité 1
+-3 appâts pour prédateurs - solidité 1
+
+-1 bouclier en os - solidité 50
+
+Reglé
+
+--- #10 · msg756062 · Mer 16 Déc 2009, 16:09 · Ouhlala (Shaolanana)
+Bonjour
+
+Je me permets de donner aussi ma petite liste...si "réparation possible"
+Mon pseudo jeu : Ouhlala
+
+- 8 boucliers en os - solidité 50
+
+- 14 appâts pour prédateurs - solidité 1
+
+Merci d'avance
+
+Réglé
+
+--- #11 · msg756078 · Mer 16 Déc 2009, 17:38 · OwLo (Inahoori)
+Pas si chasseur que ça Angel
+Merci pour ton intervention si rapide en tout cas
+Juste une petite chose:
+pour mes boucliers en os non équipés, quand je passe mon curseur dessus c'est indiqué solidité 31, alors que la description indique 50, j'en ai donc équipé 1 pour voir et il est à 100% de solidité et bien à 31 de solidité quand je passe mon curseur dessus.
+C'est peut-être normal mais je tenais à le signaler
+Bonne soirée
+
+--- #12 · msg756108 · Mer 16 Déc 2009, 20:40 · Orq64 (Inahoori)
+[Citation de: Angelstar le Mar 15 Déc 2009, 14:19]
+
+> salut Orq64, la liste des objets est celle indiquée juste au dessus?
+> Je peux te remplacer ceux-ci et ça devrais résoudre ton problème
+
+> Désolé pour le retard
+
+Pas de souci. Je comprends que tu doives composer avec le départ de deux piliers d'Omegames et tu y fais face avec brio, je trouve.
+
+J'ai édité mon post au-dessus pour y apporter deux modifs : les appâts ont un peu changé et j'ai ajouté comme beaucoup les boucliers en os.
+
+--- #13 · msg756142 · Mer 16 Déc 2009, 22:40 · Angelstar (Grand stratéguerre de l'archipel)
+bah tu sais, quand j'ai lancé la V1 j'étais seul à regler les problèmes, ça me rajeunis
+P.S.: les piliers sont ceux qui restent pour que rien ne tombe
+
+P.S.: tu peux me donner le nom du survivant concerné?
+
+--- #14 · msg756151 · Mer 16 Déc 2009, 22:54 · Ouhlala (Shaolanana)
+Toutes mes "affaires" ont repris leur place
+
+Merci "Super Angel"
+
+--- #15 · msg756155 · Mer 16 Déc 2009, 22:58 · Angelstar (Grand stratéguerre de l'archipel)
+de rien! bon jeu Ouhlala!
+
+--- #16 · msg756156 · Mer 16 Déc 2009, 23:16 · Orq64 (Inahoori)
+[Citation de: Angelstar le Mer 16 Déc 2009, 22:40]
+
+> P.S.: tu peux me donner le nom du survivant concerné?
+
+Je n'ai qu'un seul perso : SISSI69
+
+--- #17 · msg756159 · Mer 16 Déc 2009, 23:36 · Angelstar (Grand stratéguerre de l'archipel)
+désolé Orq64
+
+Ton inventaire doit être tout propre là non?
+
+--- #18 · msg756160 · Mer 16 Déc 2009, 23:45 · OwLo (Inahoori)
+Moi tu ne veux pas me répondre angel
+
+--- #19 · msg756161 · Mer 16 Déc 2009, 23:46 · Angelstar (Grand stratéguerre de l'archipel)
+oups pardon
+je regarde ça dans un instant
+
+--- #20 · msg756163 · Mer 16 Déc 2009, 23:54 · Angelstar (Grand stratéguerre de l'archipel)
+voilà, c'est réglé
+
+--- #21 · msg756167 · Mer 16 Déc 2009, 23:59 · Orq64 (Inahoori)
+Euh, c'est nickel pour les appâts. Waouh ! Ça fait plaisir !
+Les boucliers en os, pas encore.
+
+--- #22 · msg756171 · Jeu 17 Déc 2009, 00:20 · Angelstar (Grand stratéguerre de l'archipel)
+voilà, c'est fait
+
+--- #23 · msg756173 · Jeu 17 Déc 2009, 00:34 · OwLo (Inahoori)
+Dsl angel, mais rien de changer pour moi, toujours une solidité de 31 pour mes 46 boucliers en os
+Bon courage
+
+--- #24 · msg756174 · Jeu 17 Déc 2009, 00:35 · Orq64 (Inahoori)
+Yeah ! Efficacité maximale. Merki, Angel.
+
+--- #25 · msg756176 · Jeu 17 Déc 2009, 00:47 · Angelstar (Grand stratéguerre de l'archipel)
+de rien Orq
+
+Haaa? Owlo c'est bizzare, je vais voir ça de plus près
+
+--- #26 · msg756177 · Jeu 17 Déc 2009, 00:50 · OwLo (Inahoori)
+merci beaucoup, mais tu peux quand même aller dormir
+
+--- #27 · msg756179 · Jeu 17 Déc 2009, 01:00 · Angelstar (Grand stratéguerre de l'archipel)
+Bon owlo, c'est bizzare et je sais pas de quoi ça viens, mais j'ai beau supprimer les bouclier et t'en remettre des neufs, la solidité reste à 31.
+Je te propose de tenter une petite experience qui pourrait résoudre le pb.
+
+Je t'ai supprimé tes boucliers
+Joue normalement
+Demain, après un gros refesh de la BDD (dans la nuit) je te remettrai les boucliers et on verra ce que ça donne.
+Ca te vas?
+
+Je vais maintenant aller dormir
+
+--- #28 · msg756180 · Jeu 17 Déc 2009, 01:03 · OwLo (Inahoori)
+Pas de problème Angel, tu le mérites bien, on voit ça demain
+Bonne nuit
+
+--- #29 · msg756183 · Jeu 17 Déc 2009, 03:52 · Flashe85 (Mokonahiné - Team CII)
+Même souci pour moi
+
+(Flashe85) :
+- bouclier en os
+- appat d'herbe
+- appat de viande puante
+- appat pour prédateurs
+
+(flashouille) :
+- bouclier en os
+- appat de viande puante
+- appat pour prédateurs
+
+Donc si tu peux faire quelque chose Angel, ca serait cool
+
+--- #30 · msg756185 · Jeu 17 Déc 2009, 06:15 · marilyn30 (Inahoderi)
+bonjour
+
+même problème que les autres en ce qui concerne les vêtemets et les appâts, je les ai en "x" exemplaires pur tous mes pseudos à savoir :
+
+-marilyn30
+-chounette30
+-jamray73
+-kathleen30
+-lorie13
+-melyssa73
+-sophie7330
+
+merci de bien vouloir m'arranger ça Angel
+
+--- #31 · msg756200 · Jeu 17 Déc 2009, 09:16 · Rafinouzze (Shaolanom)
+Ah, c'est plus joli comme ça
+Merci Angel.
+
+--- #32 · msg756201 · Jeu 17 Déc 2009, 09:17 · Angelstar (Grand stratéguerre de l'archipel)
+marilyn, il me faut une liste précise pour chaque survivant.
+exceptionnellement je vais m'occuper de tout tes survivants, mais ce sera la seule fois le multi-compte étant toléré mais pas autorisé (pour eviter des problèmes techniques justement).
+
+--- #33 · msg756248 · Jeu 17 Déc 2009, 13:07 · marilyn30 (Inahoderi)
+ok merci Angel
+
+--- #34 · msg756283 · Jeu 17 Déc 2009, 16:19 · Bigbentem (Inahoori)
+17 Bouclier en OS
+2 Appâtes de viande puante
+16 Appâts pour prédateurs
+
+Je crois que c'est tout pour Bigbentem
+
+--- #35 · msg756435 · Ven 18 Déc 2009, 00:05 · Angelstar (Grand stratéguerre de l'archipel)
+Owlo, je reprend notre affaire et je te dis ce qu'il en est
+
+edit : Bon il y a un problème sur ton inventaire que je n'arrive pas a résoudre, je ne sais pas pourquoi mais le bouclier en os s'affiche systématique sur ton compte à une solidité de 31... je cherche encore un peu puis je te donnerai quelques bouclier en os en plus pour compenser les 19 points de solidité qui te manque sur chaque.
+
+--- #36 · msg756440 · Ven 18 Déc 2009, 01:05 · Angelstar (Grand stratéguerre de l'archipel)
+Owlo c'est reglé
+
+--- #37 · msg756441 · Ven 18 Déc 2009, 01:05 · Angelstar (Grand stratéguerre de l'archipel)
+Flashe85 réglé
+
+--- #38 · msg756442 · Ven 18 Déc 2009, 01:07 · Angelstar (Grand stratéguerre de l'archipel)
+Flashouille réglé
+
+--- #39 · msg756443 · Ven 18 Déc 2009, 01:09 · Angelstar (Grand stratéguerre de l'archipel)
+je crois que j'ai compris comment résoudre ce pb sans savoir d'où il vient.
+Toutefois la correction est assez simple à faire, d'ailleurs je crois que c'est réglé pour toutes les personnes qui ont eu des pb sur des objets "neufs" en multiple.
+Si vous rencontrez d'autres soucis, faite le moi savoir.
+Je laisse ce sujet ouvert pour le moment
+
+Bon jeu
+
+--- #40 · msg756448 · Ven 18 Déc 2009, 02:33 · Flashe85 (Mokonahiné - Team CII)
+Merci
+
+--- #41 · msg756465 · Ven 18 Déc 2009, 09:35 · Bigbentem (Inahoori)
+[Citation de: Bigbentem le Jeu 17 Déc 2009, 16:19]
+
+> 17 Bouclier en OS
+> 2 Appâtes de viande puante
+> 16 Appâts pour prédateurs
+
+> Je crois que c'est tout pour Bigbentem
+
+Étrange je n'ai plus que 15 boucliers en OS
+
+--- #42 · msg756466 · Ven 18 Déc 2009, 09:37 · OwLo (Inahoori)
+Super boulot, Merci
+
+--- #43 · msg756473 · Ven 18 Déc 2009, 10:29 · Rafinouzze (Shaolanom)
+Maintenant mes 2 boucliers en os ont 31 points de solidité alors que je ne les ais pas utilisés
+Et pour les appâts c'est pareil :
+
+-6 appâts de viande puantes - solidité -144
+-3 appâts pour prédateurs - solidité -9
+
+--- #44 · msg756548 · Ven 18 Déc 2009, 16:35 · Angelstar (Grand stratéguerre de l'archipel)
+Rafinouzze, tu as déjà utilisé l'outil de correction?
+
+--- #45 · msg756615 · Ven 18 Déc 2009, 18:59 · Orq64 (Inahoori)
+Oh, non ! Mes 17 boucliers en os sont tous revenus dans les vêtements altérés et avec une solidité de 31 également !
+
+L'outil de correction n'a rien donné. Enfin, il a bien trouvé des erreurs, mais pas celle-ci (lesquelles ?).
+Désolé, Angel.
+
+Et je viens d'aller vérifier sur la page des appâts, c'est pareil : 1 appât de viandes à -144 et 91 appâts pour prédateurs à -9 !
+
+--- #46 · msg756632 · Ven 18 Déc 2009, 20:00 · Angie (Shibari d'Enfer)
+En même temps est ce vraiment génant pour jouer ?
+
+Je pense que Angel a peut être mieux à faire que batailler avec ça non ?
+(mais ce n'est que mon avis ^^)
+
+--- #47 · msg756637 · Ven 18 Déc 2009, 20:20 · Orq64 (Inahoori)
+Cela n'empêche pas de jouer, mais c'est assez gênant, oui, car ça alourdit considérablement la page.
+
+--- #48 · msg756657 · Ven 18 Déc 2009, 21:30 · OwLo (Inahoori)
+C'est vrai que ça alourdit la page, d'un autre côté suite aux différentes interventions de Angel, le problème est revenu avec mes appâts pour prédateur et viandes puantes en négatif sur 3 ou 4 pages (pour l'instant le problème des boucliers en os avec une solidité de 31 n'est pas revenu), donc il vaut peut-être mieux laisser régler le problème de fond, plutôt que de demander à Angel de réparer tous les comptes...
+Bonne soirée à tous
+
+--- #49 · msg756668 · Ven 18 Déc 2009, 22:00 · Rafinouzze (Shaolanom)
+J'ai utilisé le correcteur de compte et ça n'a pas marché.
+
+Mais bon de toute façon c'est pas très important
+Merci tout de même Angel
+
+--- #50 · msg756751 · Sam 19 Déc 2009, 12:30 · Ouhlala (Shaolanana)
+Hello !
+
+Et oui chez moi aussi....l'affichage s'est de nouveau "buggé"....
+et cette fois ci tous mes 8 boucliers en os sont passés en plus en solidité 31 au lieu de 50
+
+Un peu navrant pour la solidité (du coup ils sont pas très costaud les boucliers...) mais c'est sur que je comprenne que tu ne puisses pas te concentrer à nouveau là dessus Angel !
+
+--- #51 · msg756774 · Sam 19 Déc 2009, 15:15 · Angelstar (Grand stratéguerre de l'archipel)
+je viens de refaire la manip pour remettre les objets dans leurs état normal.
+Pour les objets avec une valeur négative il faut que je passe sur votre compte directement pour les retirer.
+Dite moi sur ça marche de nouveau, et si ça reviens demain. Parceque si c'est le cas ça veux dire que c'est un script de mise à jour de la nuit qui fout la m...
+
+--- #52 · msg756778 · Sam 19 Déc 2009, 15:31 · Orq64 (Inahoori)
+Les boucliers en os sont toujours là.
+
+--- #53 · msg756779 · Sam 19 Déc 2009, 15:33 · Ouhlala (Shaolanana)
+Hello Angel !
+
+Merci pour ton aide, bien que comme le souligne Angie il n'y ait rien de grave !
+
+.....Oui comme pour Orq me concernant les 8 boucliers , 14 appats prédateurs et 6 appats de viandes puantes sont toujours tous "buggés" avec une valeur négative (mais toujours utilisables).
+
+Juste une précision....ils sont passés en valeur négative mais je ne les ai encore pas "usés".
+Je voudrais pas les perdre
+
+PS : je ne pense pas qu'il y ait un lien mais pour info j'utilise la BAM...
+
+--- #54 · msg756780 · Sam 19 Déc 2009, 15:38 · Angelstar (Grand stratéguerre de l'archipel)
+les objets avec valeurs négative je dois passer dessus à la main.
+Pour le bouclier en os je crois que je vais simplement refaire le code de l'objet, en espérant que le souci soit résolu au moins pour celui-ci.
+
+Edit : j'ai refait le code, dites moi si ça change quelque chose?
+
+--- #55 · msg756782 · Sam 19 Déc 2009, 15:45 · Ouhlala (Shaolanana)
+Désolée Angel....aucun changement chez moi
+
+--- #56 · msg756783 · Sam 19 Déc 2009, 15:49 · Angelstar (Grand stratéguerre de l'archipel)
+je prends la main sur ton compte.
+
+houlala c'est bon pour toi
+
+--- #57 · msg756784 · Sam 19 Déc 2009, 15:52 · Ouhlala (Shaolanana)
+ok ! j'y touche plus alors !
+
+--- #58 · msg756785 · Sam 19 Déc 2009, 15:53 · Orq64 (Inahoori)
+Chez moi non plus.
+
+--- #59 · msg756786 · Sam 19 Déc 2009, 16:01 · Angelstar (Grand stratéguerre de l'archipel)
+Orq64 c'est fait aussi
+C'est clair que je pourrais pas corriger tous les comptes avec ce problème, je pense que beaucoup ne se manifestent pas.
+Houlala, orq64 dites moi si demain le problème revient, ça m'interresse
+
+--- #60 · msg756790 · Sam 19 Déc 2009, 16:05 · Ouhlala (Shaolanana)
+Promis je te tiendrais au courant
+
+Encore merci "SuperAngel" de t'occuper si bien de nous
+
+--- #61 · msg756793 · Sam 19 Déc 2009, 16:14 · Orq64 (Inahoori)
+C'est tout bon, boucliers et appâts ont repris leur place.
+Je te tiendrai au courant de la suite.
+
+Merci pour ton intervention.
+
+--- #62 · msg756939 · Dim 20 Déc 2009, 13:09 · Ouhlala (Shaolanana)
+Hello "SuperAngel"
+
+Comme promis me voilà au rapport du matin :
+
+Depuis ta "divine" intervention .....plus aucun problème d'affichage sur mon compte et ce même après la mise à jour de la nuit.
+Encore merci
+
+--- #63 · msg756944 · Dim 20 Déc 2009, 13:42 · Orq64 (Inahoori)
+Idem chez moi, appâts comme boucliers n'ont pas bougé.
+J'espère que cette stabilité se maintiendra dans le temps.
+
+--- #64 · msg756963 · Dim 20 Déc 2009, 15:14 · OwLo (Inahoori)
+Bon, maintenant que le problème semble réglé
+
+1 appât de viandes puantes solidité -144
+68 appâts pour prédateur solidité -9
+
+Toujours même pseudo que sur le forum
+Merci Angel
+
+--- #65 · msg757016 · Dim 20 Déc 2009, 19:33 · Rafinouzze (Shaolanom)
+Mes 2 boucliers en os sont retournés en solidité 31.
+
+--- #66 · msg757101 · Lun 21 Déc 2009, 03:08 · Angelstar (Grand stratéguerre de l'archipel)
+Owlo c'est réglé
+
+Rafinouzze c'est réglé aussi, bien que ton bouclier ne semblait pas comporter de souci
+
+--- #67 · msg757102 · Lun 21 Déc 2009, 03:15 · Angelstar (Grand stratéguerre de l'archipel)
+merci de votre patience à tous, en esperant que le souci ne se représente pas toute les semaines
+Il faut savoir que d'après les dernières informations techniques que j'ai eu, ces soucis viennent du fait que les appâts demandent des objets complexes pour leurs fabrications.
+Je vais donc tenter d'y remédier en changeant les recettes, mais ne vous attendez pas à ces changements pour noël, Omegames est en fermeture annuelle, mais pas moi!
+
+--- #68 · msg757157 · Lun 21 Déc 2009, 15:01 · Ouhlala (Shaolanana)
+Merci surtout à toi Angel
+
+Tu restes donc présent pendant les fêtes !!...vraiment SuperAngel alors
+
+--- #69 · msg757300 · Mar 22 Déc 2009, 15:16 · Angelstar (Grand stratéguerre de l'archipel)
+oui, pas tout le temps, j'essaye de me reposer un peu, cependant je ne me repose que d'un oeil
+
+--- #70 · msg757941 · Dim 27 Déc 2009, 10:57 · Orq64 (Inahoori)
+Bonjour.
+
+J'espère que les fêtes de Nowel se sont bien passées.
+J'ai une bonne et une mauvaise nouvelle.
+Je commence par la mauvaise : les boucliers en os ont encore migré hier soir, affichés avec une solidité de 50.
+La bonne : les appâts n'ont pas bougé, eux.
+
+Bonne chance, Angel.
+
+--- #71 · msg758117 · Dim 27 Déc 2009, 23:45 · OwLo (Inahoori)
+Idem pour moi Angel
+Bonne chance
+
+--- #72 · msg758394 · Mar 29 Déc 2009, 11:48 · Angelstar (Grand stratéguerre de l'archipel)
+j'ai fait un vidage du cache serveur, dite moi si ça change de votre côté?
+
+--- #73 · msg758397 · Mar 29 Déc 2009, 12:01 · OwLo (Inahoori)
+Tout est rentré dans l'ordre pour moi
+Merci
+
+--- #74 · msg758401 · Mar 29 Déc 2009, 12:43 · Orq64 (Inahoori)
+Chez moi aussi, c'est bon.
+Merci pour ton intervention, Angel.
+
+--- #75 · msg758435 · Mar 29 Déc 2009, 17:44 · Angelstar (Grand stratéguerre de l'archipel)
+de rien ça devient de plus en plus simple pour moi de "résoudre" ce pb
+
+--- #76 · msg758974 · Sam 02 Jan 2010, 18:09 · Orq64 (Inahoori)
+[Citation de: Angelstar le Mar 29 Déc 2009, 17:44]
+
+> ça devient de plus en plus simple pour moi de "résoudre" ce pb
+
+Tant mieux, parce qu'il est particulièrement tenace, le bougre. En particulier les boucliers en os, de retour dans les équipement altérés avec une solidité de 50 chacun.
+Mais il semble que les appâts ne veulent plus bouger, eux.
+
+--- #77 · msg759005 · Sam 02 Jan 2010, 20:06 · OwLo (Inahoori)
+Bon idem pour moi
+Bon si tu veux bien Orq64, la prochaine fois qu'il y a un problème, on poste pour nos 2 pseudos
+
+--- #78 · msg759013 · Sam 02 Jan 2010, 20:26 · Orq64 (Inahoori)
+Arrête de déc*****, tu me fais flooder !
+Pardon aux modos.
+
+--- #79 · msg759169 · Dim 03 Jan 2010, 15:12 · Ouhlala (Shaolanana)
+[Citation de: Orq64 le Sam 02 Jan 2010, 18:09]
+
+> [Citation de: Angelstar le Mar 29 Déc 2009, 17:44]
+
+> > ça devient de plus en plus simple pour moi de "résoudre" ce pb
+
+> Tant mieux, parce qu'il est particulièrement tenace, le bougre. En particulier les boucliers en os, de retour dans les équipement altérés avec une solidité de 50 chacun.
+> Mais il semble que les appâts ne veulent plus bouger, eux.
+
+Hello ....je rejoins mes 2 comparses....mes boucliers sont redevenus "buggés" peut être n'ont ils pas apprécié le passage en 2010
+
+--- #80 · msg759332 · Lun 04 Jan 2010, 16:49 · Angelstar (Grand stratéguerre de l'archipel)
+Ouhlala dit moi ce qu'il en est maintenant?
+
+--- #81 · msg759501 · Mar 05 Jan 2010, 17:24 · OwLo (Inahoori)
+Bonsoir,
+re-problème avec 11 appâts d'herbe, solidité 1.
+Bon courage
+
+--- #82 · msg759502 · Mar 05 Jan 2010, 17:51 · Ouhlala (Shaolanana)
+[Citation de: Angelstar le Lun 04 Jan 2010, 16:49]
+
+> Ouhlala dit moi ce qu'il en est maintenant?
+
+Bonsoir Angel
+
+Alors c'est un peu curieux....j'ai maintenant 3 boucliers en os qui ont retrouvé leur place et toujours 3 boucliers en os dans les "usés".
+Et par contre comme Owlo c'est aussi mes 6 appâts d'herbe qui sont passé à solidité 1...
+
+Désolée de tous ces tracas !!
+
+--- #83 · msg759537 · Mar 05 Jan 2010, 20:26 · Orq64 (Inahoori)
+Je lis vos deux nouveaux posts. Je me suis donc empressé d'aller vérifier chez moi.
+Devinez quoi, je vais faire dans l'originalité : mes 15 appâts d'herbe ont 1 de solidité
+
+Ah, si, je vais quand même faire plus original : tous mes boucliers en os sont redevenus intacts !
+Quand même bizarre, ce bug...
+
+Désolé et bon courage, étoile angélique.
+
+--- #84 · msg759585 · Mer 06 Jan 2010, 01:09 · Angelstar (Grand stratéguerre de l'archipel)
+vérifiez vos appâts et dites moi?
+de toute manière je vais faire des modifications sur les appâts très bientôt, ça résoudra peut-être le problème de manière définitive, ce serait bien
+
+Houlala, les 3 boucliers usés ne le sont pas? t'es sûr?
+
+--- #85 · msg759586 · Mer 06 Jan 2010, 01:21 · Orq64 (Inahoori)
+Appâts d'herbe réintégrés chez moi.
+Tout est nickel, pour le moment (ou pas ).
+
+--- #86 · msg759676 · Mer 06 Jan 2010, 12:48 · Ouhlala (Shaolanana)
+Hello !
+
+Tout est rentré dans l'ordre chez moi aussi : appâts et boucliers
+(...pour te répondre en retard, oui c'est sur qu'ils n'étaient pas usés )
+
+Encore merci Angel pour toutes ces améliorations et corrections que tu mets en place
+
+--- #87 · msg759707 · Mer 06 Jan 2010, 14:40 · floflo76 (Inahoori)
+Pour les boucliers en os, ca va maintenant, j'avoue que 46 boucliers en usés, c'était pas marrant pour s'équiper et descendre toute la page à chaque fois ( surtout dans les ruines où il faut se changer etc..)
+
+pour les appats :
+
+- 1 appat de crustacé normal et 1 appat de crustacé usé avec -3
+- 68 appats pour prédateurs normaux et 8 appats pour prédateurs à 0 et 2 appats pour prédateurs à -9
+
+les correcteurs de compte me disent que tout est normal
+
+bon courage
+
+--- #88 · msg759714 · Mer 06 Jan 2010, 14:46 · Angelstar (Grand stratéguerre de l'archipel)
+[Citation de: Ouhlala le Mer 06 Jan 2010, 12:48]
+
+> Hello !
+
+> Tout est rentré dans l'ordre chez moi aussi : appâts et boucliers
+> (...pour te répondre en retard, oui c'est sur qu'ils n'étaient pas usés )
+
+> Encore merci Angel pour toutes ces améliorations et corrections que tu mets en place
+
+de rien
+
+Floflo76 ça devrait être bon maintenant, sinon donne moi le nom exact des appâts qui posent souci
+
+--- #89 · msg759716 · Mer 06 Jan 2010, 14:50 · floflo76 (Inahoori)
+comme je l'avais marqué plus haut, ceux qui posent souci sont :
+
+1 appat de crustacé à -3
+8 appats pour prédateurs à 0
+2 appats pour prédateurs à -9
+
+--- #90 · msg759717 · Mer 06 Jan 2010, 14:53 · Angelstar (Grand stratéguerre de l'archipel)
+dit moi comment c'est maintenant?
+
+--- #91 · msg759719 · Mer 06 Jan 2010, 14:55 · floflo76 (Inahoori)
+BRAVO à toi...belle réactivité et belle efficacité !
+
+--- #92 · msg759806 · Mer 06 Jan 2010, 20:50 · OwLo (Inahoori)
+Bon je suis le dernier à répondre (mais le premier à signaler le problème cette fois ci ), mais comme mes frère et soeur de bug, Orq64 et Ouhlala , tout est rétabli pour moi aussi
+Merci Angel
+
+--- #93 · msg760478 · Dim 10 Jan 2010, 09:39 · mahajaion (Mu-Karaho)
+Je viens de lire ce post, et tous mes persos ont également le soucis des appâts en solidité 1 ou négative.
+Il n'y a pas plus de soucis que l'affichage car lorsque je veux les équiper je le peux.
+
+Je me permettais juste d'intervenir pour signaler que le bug doit être général.
+
+--- #94 · msg760609 · Dim 10 Jan 2010, 16:36 · Angelstar (Grand stratéguerre de l'archipel)
+correcteur de compte en priorité, reviens ici après
+
+--- #95 · msg760619 · Dim 10 Jan 2010, 17:14 · Ouhlala (Shaolanana)
+Hello Angel
+
+....histoire de te donner un peu de travail quand le bug général sera réglé
+
+Effectivement sur mon compte aussi :
+1 fouet en ivoire affiché arme altérée bien qu'il ne le soit pas
+et
+3 appâts de graines + 6 appâts d'herbes affichés en solidité 1
+
+Mais bon encore une fois ce n'est que pour te tenir informé de ce petit bug récurrent mais sans gravité ni incidence sur notre jeu
+Bon courage pour l'autre soucis plus important !!
+
+EDIT : Oui Orq...je pense que nous nous suivons pour ce bug . Et oui comme tu le dis les boucliers sont eux restés bien sages !
+EDIT 2 : Eh eh Owlo ...oui bien vu => le fouet est redevenu normal, et par contre effectivement mes 6 appats d'herbe sont aussi devenus en solidité 1
+
+--- #96 · msg760636 · Dim 10 Jan 2010, 17:40 · Orq64 (Inahoori)
+Je poste pour deux, car Owlo doit être dans le même cas.
+Le prochain de nous 3 qui poste le premier le fait pour les deux autres, ça marche ?
+
+Même motif, même punition que la voisine du-dessus.
+Sont revenus en altérés alors qu'il sont censé être neufs :
+14 appâts de graine avec une solidité de 1,
++ 15 appâts d'herbe avec une solidité de 1 également,
+- 5 fouets en ivoire avec une solidité maximale (le 6ème avec une solidité de 1, c'est normal).
+
+Le point positif, si c'en est un, les boucliers en os n'ont pas bougé.
+Mais l'autre bug d'affichage des images est bien entendu prioritaire.
+Bon courage, Angel.
+
+Edit : pour ajouter les appâts d'herbe et retirer les fouets en ivoire.
+Dédicace spéciale à Ouhlala et OwLo : nous devons avoir une configuration proche. Bon à savoir pour l'avenir.
+
+--- #97 · msg760731 · Dim 10 Jan 2010, 22:44 · OwLo (Inahoori)
+Merci à mon frère et ma soeur de bug (Orq64 et Ouhlaa ) de le signaler, même bug pour mes 7 appâts de graine, mais je rajoute le bug de mes 11 appâts d'herbe (valable aussi pour mon frére et ma soeur de bug je présume )
+Pour les fouet en ivoire, rien de spécial pour moi, 6 avec une solidité de 70 et 1 avec une solidité de 398 (grâce aux ruines).
+Bon courage Angel
+
+--- #98 · msg760732 · Dim 10 Jan 2010, 22:50 · mahajaion (Mu-Karaho)
+J'ai fait des corrections de comptes mais le problèmes des appâts est toujours présent.
+Par contre les fouets sont redevenus neufs... MAIS avant la correction du compte...
+
+Comme les autres le bug n'est qu'esthétique...
+
+--- #99 · msg760820 · Lun 11 Jan 2010, 15:10 · Lautanie (Shaolanana)
+Bonjour,
+
+Dans mes bidouilles de chasse, plusieurs appâts s'affichent anormalement comme usés (4 appâts d'herbe + 3 appâts de graines). Ce problème est allé en croissant ces derniers jours, puisque cela a commencé avec un seul appât.
+
+J'ai utilisé le correcteur de compte du profil plusieurs fois, et même le correcteur de campement (au cas où), sans effet.
+
+Pouvez-vous y jeter un oeil quand vous en aurez le temps?
+Merci par avance.
+
+PS: ai reposté ici sur les conseils avisés d'un forumeur
+
+--- #100 · msg760823 · Lun 11 Jan 2010, 15:22 · Orq64 (Inahoori)
+Bienvenue au club !
+Si tu en as, surveille aussi tes boucliers en os et tes fouets en ivoire, durant quelques jours au moins. Ils font aussi partie de ces objets capricieux...
+
+--- #101 · msg760849 · Lun 11 Jan 2010, 16:38 · Angelstar (Grand stratéguerre de l'archipel)
+et là dite moi ce que ça donne pour les appat d'herbe, graine et fouet en ivoire?
+
+--- #102 · msg760856 · Lun 11 Jan 2010, 16:45 · Orq64 (Inahoori)
+Chez moi, on voit que M. Propre est passé.
+
+--- #103 · msg760863 · Lun 11 Jan 2010, 17:02 · Lautanie (Shaolanana)
+Tout est rentré dans l'ordre. ça c'est du ménage!
+
+--- #104 · msg760873 · Lun 11 Jan 2010, 17:26 · Angelstar (Grand stratéguerre de l'archipel)
+cool pourvu que ça dure, avec la modification des recettes d'appât, j'ai bon espoir
+
+--- #105 · msg760889 · Lun 11 Jan 2010, 18:15 · Ouhlala (Shaolanana)
+Hello !
+
+Magnifique Angel ....opération réussit !! Tout est rentré à sa place !!
+
+Merci
+
+--- #106 · msg760892 · Lun 11 Jan 2010, 18:19 · OwLo (Inahoori)
+Tout est ok chez moi aussi
+Merci
+
+--- #107 · msg760976 · Lun 11 Jan 2010, 23:32 · Lautanie (Shaolanana)
+Bonjour,
+désolée, nouveau problème d'affichage:
+
+Dans la messagerie du jeu, les messages envoyés apparaissent normalement.
+Par contre, les messages reçus conservés sont limités à 3, les autres s'effacent même sans que je les supprime. Il me semblait qu'on pouvait en conserver plus...
+
+Le correcteur de compte n'a pas fonctionné là-dessus.
+
+Merci par avance pour vos lumières ou corrections.
+
+Edit: apparemment, c'est bon, ça remarche normalement. Merci!
+
+--- #108 · msg762370 · Lun 18 Jan 2010, 18:56 · Orq64 (Inahoori)
+Altération, le retour !
+Bon, on aura tenu 8 jours...
+
+Alors, toujours les appâts, pour prédateurs cette fois : la totalité avec une solidité de 1 !
+
+Boucliers en os : R.A.S.
+Fouets en ivoire : R.A.S.
+
+Désolé, Angel.
+
+--- #109 · msg762376 · Lun 18 Jan 2010, 19:04 · Ouhlala (Shaolanana)
+Rhho oui ...du coup en lisant ton message Orq je suis allée voir :
+
+Même résultat : tous mes appâts pour prédateurs en solidité 1
+
+Ne voyant plus ce bug réapparaître j'ai bien cru qu'il avait disparu....
+
+So sorry Angel (un peu d'anglais histoire de pas tout copier sur le texte d'Orq )
+
+--- #110 · msg762385 · Lun 18 Jan 2010, 19:38 · mimi-25 (Shaolanana)
+Bonjour à tous,
+
+Première question :est-ce vraiment génant d'avoir des solidités d'appâts en négatif ?
+
+Deuxième question : les boucliers en os et les fouets en ivoire sont-elles les seules armes susceptibles d'avoir des problèmes ?
+Comme j'ai vu ce post après avoir perdu mes boucliers en os pour cause de pb de solidités, je préfère faire attention pour la prochaine fois ...
+
+Mimi
+
+--- #111 · msg762531 · Mar 19 Jan 2010, 01:34 · Orq64 (Inahoori)
+Pour répondre à ta première question, je dirai oui, c'est gênant déjà d'avoir des objets qui se déplacent dans les altérés alors qu'ils sont neufs. Peu importe leur solidité, même s'il est possible qu'elle soit également altérée si on les utilise... Je n'ai pas testé personnellement, mais il me semble avoir lu plus haut que quelqu'un s'en était plaint.
+Et c'est vachement lourd en affichage (d'autant plus quand ça rame) lorsque tu as comme moi 91 appâts affichés un par un dans les altérés. Je te laisse imaginer le temps et les manips nécessaires pour trouver ce que je veux dans mon inventaire...
+
+Et à ta seconde question, je réponds également oui. Pour l'instant, ce sont les seuls accessoires avec les appâts qui aient été touchés par ce bug. C'est déjà pas mal.
+
+--- #112 · msg762702 · Mar 19 Jan 2010, 17:02 · Angelstar (Grand stratéguerre de l'archipel)
+voilà, Orq dit moi ce que ça dit chez toi?
+
+--- #113 · msg762704 · Mar 19 Jan 2010, 17:05 · Ouhlala (Shaolanana)
+Hello !
+
+Impeccable de mon côté tous les appâts ont repris leur place.
+Merci Angel
+
+...bon ....c'est vrai je ne suis pas Orq....
+
+--- #114 · msg762716 · Mar 19 Jan 2010, 17:23 · mimi-25 (Shaolanana)
+-> Orq
+
+Merci pour ta réponse. Pour les appâts, je n'ai pas eu de souci quand je les ai utilisés, mais effectivement je n'en ai pas beaucoup
+
+Mimi
+
+--- #115 · msg762758 · Mar 19 Jan 2010, 18:02 · Orq64 (Inahoori)
+De rien, mimi.
+
+@Angel : Les appâts récalcitrants ont été rapatriés dans la bonne section. Remarque, je n'y attendais un peu beaucoup lorsque j'ai lu le post de Ouhlala.
+Pas de souci non plus avec les deux autres équipements. Tant que j'y suis, je vérifie en même temps.
+Je te dis à la prochaine en espérant que ce ne soit pas avant... pfiou !
+Merci pour tout !
+
+--- #116 · msg762789 · Mar 19 Jan 2010, 19:33 · OwLo (Inahoori)
+Bon rien pour moi non plus, arrêtez de poster dans cette section Ouhlala et Orq64, vous me faites peur à chaque fois, et je vais tout regarder
+Merci à toi Angel, si tu es venu corriger chez moi aussi sans que je me sois aperçu du problème...
+Bonne soirée à tous
+
+--- #117 · msg762797 · Mar 19 Jan 2010, 20:01 · Ouhlala (Shaolanana)
+Désolée de "flooder" mais vraiment Owlo tu m'as trop fait rire !
+J'avoue qu'il en est de même pour moi dès que je vois vos noms !
+
+Mais ces petits soucis ont quand même l'air de se stabiliser grâce à ton intervention Angel...
+
+--- #118 · msg762798 · Mar 19 Jan 2010, 20:07 · Angelstar (Grand stratéguerre de l'archipel)
+bah tant mieux même si c'est pas complètement réglé, au moins c'est moins fréquent
+
+--- #119 · msg762806 · Mar 19 Jan 2010, 20:29 · FC EL DIABLO (Mu-Karaho)
+Hello...je me joint au petit groupe
+
+Les appâts de crustacés sont en solidité négative chez moi mais cela ne me dérange pas...c'est juste pour le signaler
+
+--- #120 · msg762809 · Mar 19 Jan 2010, 20:42 · dine72 (Phi-Karaho)
+Suis déjà passé sur ce message, j'étais concernée aussi...
+
+Par curiosité j'ai été voir chez moi et...
+Juste pour info et c'est d'ailleurs curieux, j'ai 6 appats de viandes puantes en négatif (certains -144, d'autres (-561)et 3 normaux sur mon pseudo dine24
+
+--- #121 · msg763799 · Sam 23 Jan 2010, 12:04 · Lautanie (Shaolanana)
+Bonjour,
+
+Y'a à nouveau un problème d'affichage dans mon équipement, avec deux boucliers d'ivoire anormalement usés. Correcteur de compte utilisé sans effet.
+
+Serait-il possible d'y jeter un œil ? Merci d'avance...
+
+bonne journée!
+
+--- #122 · msg763819 · Sam 23 Jan 2010, 13:20 · joluju
+Pour info j'ai moi aussi des appâts de viande puante à -144, mais ça ne me gêne pas et c'est pas intéressant en soi, c'est pas pour ça que je poste. C'est parce-que je me souviens qu'il y a eu un problème rebelle similaire au moment d'halloween avec les gants à citrouille, la solidité devenait négative, et qu'il a pu être résolu sans revenir ensuite. Alors peut-être qu'une correction fondée sur le même principe serait applicable, j'en sais fichtre rien, mais sait-on jamais ?
+
+--- #123 · msg763908 · Sam 23 Jan 2010, 18:37 · Orq64 (Inahoori)
+Je touche du bois, tout est bien rangé chez moi pour l'instant (appâts, boucliers et fouets).
+
+Edit : Reçu Ouhlala. Attendons le troisième larron !
+
+Edit 2 : Cool ! On n'aura pas attendu longtemps. Même pas mal ! Merci OwLo.
+
+Edit 3 : Il y a donc bien deux clans maintenant : celui des 3 O... et les autres !
+
+--- #124 · msg763925 · Sam 23 Jan 2010, 19:58 · Ouhlala (Shaolanana)
+....Je te suis Orq pour dire que également chez moi tout est en ordre
+
+Angel, petit flood juste pour que tu saches que "ta réparation" chez nous a bien résisté !
+
+Edit : Cool !! 3ème larron arrivé RAS
+....Même pas peur ....heu enfin juste un ti peu alors
+
+--- #125 · msg763952 · Sam 23 Jan 2010, 21:38 · OwLo (Inahoori)
+Je confirme les propos de Ouhlala et Orq64, tout va bien chez moi aussi (même pas eu peur vous deux )
+Edit: le clan des 3 0 n'ont même pas peur des bugs, enfin juste un petit peu , merci à toi Angel
+
+--- #126 · msg765618 · Sam 30 Jan 2010, 17:40 · Orq64 (Inahoori)
+Oh non ! Voilà qu'après les boucliers en os, les appâts et les fouets en ivoire ce sont les haches rudimentaires qui font des leurs.
+
+Mes 14 sont passées en altérées, avec une solidité intacte pourtant.
+Ouhlala et OwLo, faites gaffe !
+
+--- #127 · msg765671 · Sam 30 Jan 2010, 21:12 · Ouhlala (Shaolanana)
+!!! Les haches !!
+
+Je confirme et te suis Orq : oui 14 haches moi aussi ... mêmes symptômes que mon comparse
+
+Désolée Angel, mais il y a quand même du progrès
+
+... je pense qu'Owlo ne devrait pas tarder
+Ouhlala membre actif du clan des 3.0
+
+--- #128 · msg765763 · Dim 31 Jan 2010, 10:57 · Syl (Sylfureuse de l'Archipel)
+Oui les haches rudimentaires !! mais les appâts aussi qui sont en solidité - 3 et - 2 !!
+
+J'pensais pas en avoir autant en fait, mais de les voir ainsi étalés, ça prend de la place !!!
+
+Petit bug récurrent mais pas gênant pour jouer
+
+--- #129 · msg765993 · Dim 31 Jan 2010, 22:26 · Angelstar (Grand stratéguerre de l'archipel)
+et maintenant ça donne quoi?
+
+--- #130 · msg765996 · Dim 31 Jan 2010, 22:29 · Ouhlala (Shaolanana)
+Super Angel
+
+De mon côté plus rien à signaler, merci
+
+--- #131 · msg766015 · Dim 31 Jan 2010, 23:05 · jubjub
+j'avais 3 hache rudimentaire ce matin et trois sont deja alterees ces oir sans y jouer pour le reste je peus pas te dire je suis dans le coma
+merci angel
+
+--- #132 · msg766024 · Dim 31 Jan 2010, 23:32 · Orq64 (Inahoori)
+[Citation de: Ouhlala le Dim 31 Jan 2010, 22:29]
+
+> Super Angel
+
+> De mon côté plus rien à signaler, merci
+
+Pas mieux.
+
+--- #133 · msg766028 · Dim 31 Jan 2010, 23:44 · Syl (Sylfureuse de l'Archipel)
+Merci Angel , c'est impec pour les haches
+
+Mais panique encore pour les appâts
+
+--- #134 · msg766052 · Lun 01 Fév 2010, 06:56 · jubjub
+oupsss j'ai oublier de te redonner mon pseudo jubjub
+merci
+
+--- #135 · msg766256 · Lun 01 Fév 2010, 21:51 · Riton77 (Shaolanom)
+Salut,
+
+j'ai aussi un problème avec :
+
+-sinse : 3 haches rudimentaires altérés
+-rimel : 2 haches rudi
+-riton777 : 1 haches rudi
+
+Merci d'avance
+
+--- #136 · msg766260 · Lun 01 Fév 2010, 21:59 · sud (Shaolanana)
+les corrections sont faites pour tout le monde ou ceux qui demandent ?
+sud : problème de hache
+
+--- #137 · msg766261 · Lun 01 Fév 2010, 22:00 · Angelstar (Grand stratéguerre de l'archipel)
+syl c'est quels appâts?
+normalement pour les haches ça devrait être ok
+
+--- #138 · msg766262 · Lun 01 Fév 2010, 22:02 · sud (Shaolanana)
+ben oui c'est magique ou quoi ?
+en tout cas, c'est rapide !
+
+--- #139 · msg766266 · Lun 01 Fév 2010, 22:08 · Riton77 (Shaolanom)
+Super rapide..
+ultra efficace...
+
+MERCI
+
+il me manque aussi une centaine de sachets de thé...
+
+Bon ok je sors
+
+--- #140 · msg766297 · Lun 01 Fév 2010, 23:41 · Syl (Sylfureuse de l'Archipel)
+[Citation de: Angelstar le Lun 01 Fév 2010, 22:00]
+
+> syl c'est quels appâts?
+> normalement pour les haches ça devrait être ok
+
+Oups Désolée d'avoir raté ton passage
+
+alors :
+- Appât de viandes puantes --> 2 sont bien rangées et 10 se baladent avec - 2 de solidité
+- Appât de crustacés --> 10 sont bien rangés et 2 se baladent avec - 2 de soldité aussi
+Pour les autres appâts, c'est tout bon
+
+--- #141 · msg766436 · Mar 02 Fév 2010, 18:57 · jubjub
+vi c doit etre fait mais comme j'ai jouer avec je ne le vois pas
+pas grave
+merci qd meme angel
+
+--- #142 · msg766778 · Mer 03 Fév 2010, 22:16 · OwLo (Inahoori)
+Désolé à mes comparses du club des 3, j'arrive en retard. J'avais vu le problème pour les haches, mais je n'ai pas eu le temps de poster ce jour là, et j'ai oublié ensuite...
+Je viens de regarder, et je n'ai plus le problème, merci à toi Angel , preuve qu'un seul poste et le problème est réglé pour nous 3 , on doit servir de référence pour les bugs...
+Bonne soirée à tous
+
+--- #143 · msg767041 · Ven 05 Fév 2010, 09:54 · Syl (Sylfureuse de l'Archipel)
+Angel, si tu repasses par là....
+
+Mon souci est toujours d'actualité
+
+Compte IG : melvin81 - Ça ne le fait pas sur les autres
+
+--- #144 · msg767160 · Ven 05 Fév 2010, 20:11 · Angelstar (Grand stratéguerre de l'archipel)
+je vois ça ce soir
+
+--- #145 · msg767273 · Sam 06 Fév 2010, 05:22 · Angelstar (Grand stratéguerre de l'archipel)
+c'est bon?
+
+--- #146 · msg767296 · Sam 06 Fév 2010, 09:19 · Syl (Sylfureuse de l'Archipel)
+Bonjour Angel
+
+Je viens de regarder.....et c'est toujours pareil pour les appâts
+
+--- #147 · msg767318 · Sam 06 Fév 2010, 10:43 · OwLo (Inahoori)
+Bonjour,
+problème avec les appâts pour grands carnassiers avec une solidité de 1.
+Orq64 et Ouhlala vous devriez y jeter un coup d'oeil
+
+--- #148 · msg767320 · Sam 06 Fév 2010, 10:51 · Orq64 (Inahoori)
+C'est fait. J'étais justement en train de regarder.
+Même motif, même punition : 19 appâts pour grands carnassiers (la totalité) avec 1 de solidité.
+
+Ça sent la journée à bugs, ça. Bon courage, Angel.
+
+--- #149 · msg767324 · Sam 06 Fév 2010, 11:02 · sud (Shaolanana)
+itou pour sud et sud13. Merci Angel
+
+--- #150 · msg767361 · Sam 06 Fév 2010, 12:49 · jubjub
+j'en remet une couche pour moi aussi angel
+pseudo jubjub
+merci et bon week end quand meme
+
+--- #151 · msg767366 · Sam 06 Fév 2010, 13:06 · Ouhlala (Shaolanana)
+[Citation de: OwLo le Sam 06 Fév 2010, 10:43]
+
+> Bonjour,
+> problème avec les appâts pour grands carnassiers avec une solidité de 1.
+> Orq64 et Ouhlala vous devriez y jeter un coup d'oeil
+
+Eh oui évidemment idem pour moi : appâts grands carnassiers aussi ....désolée Angel effectivement ça sent le week end occupé ça
+
+Bon courage et merci d'avance
+
+--- #152 · msg769868 · Dim 14 Fév 2010, 14:38 · OwLo (Inahoori)
+Bonjour à tous,
+nouveau problème pour les appâts de viandes puantes avec une solidité de 1
+
+--- #153 · msg769881 · Dim 14 Fév 2010, 14:51 · jubjub
+tu as tout a fait raison meme soucis jubjub
+
+--- #154 · msg769883 · Dim 14 Fév 2010, 14:57 · Ouhlala (Shaolanana)
+[Citation de: OwLo le Dim 14 Fév 2010, 14:38]
+
+> Bonjour à tous,
+> nouveau problème pour les appâts de viandes puantes avec une solidité de 1
+
+Et oui ce bug semble récurent....j'ai aussi une hache en solidité 1 !
+Bon ramassage de roses à tous
+
+--- #155 · msg769892 · Dim 14 Fév 2010, 15:24 · Angelstar (Grand stratéguerre de l'archipel)
+et maintenant ça donne quoi?
+
+--- #156 · msg769894 · Dim 14 Fév 2010, 15:28 · Syl (Sylfureuse de l'Archipel)
+Tout pareil pour moi Angel
+
+Edit : j'ai vérifié sur mes autres comptes où tout est revenu à la normal \o/
+
+Seul melvin81 résiste à la réorganisation de ses appâts
+
+--- #157 · msg769912 · Dim 14 Fév 2010, 17:15 · jubjub
+tu es notre sauveur angel
+merci
+
+--- #158 · msg769947 · Dim 14 Fév 2010, 19:44 · Ouhlala (Shaolanana)
+Impeccable ... même deuxpeccables ! J'ai mangé un clown, je sais
+
+Merci Angel
+
+--- #159 · msg769948 · Dim 14 Fév 2010, 19:54 · Syl (Sylfureuse de l'Archipel)
+Beuhhh....y'a donc que pour moi que ce n'est pas bon ?
+
+--- #160 · msg769955 · Dim 14 Fév 2010, 20:22 · Orq64 (Inahoori)
+Je confirme, aucun souci chez moi, que ce soit les appâts, les armes ou les boucliers.
+
+--- #161 · msg772102 · Lun 22 Fév 2010, 22:12 · OwLo (Inahoori)
+Nouveau problème sur les appâts exotiques et les appâts pour grand carnassiers avec une solidité de 1
+A contrôler aussi sur les autres persos habitués à ce genre de bug, comme Ouhlala (en vacance), et Orq64, ainsi que jubjub, syl, et sud (désolé de l'oubli) nouveaux venus dans le clan
+Bon courage Angel...
+
+--- #162 · msg772106 · Lun 22 Fév 2010, 22:20 · sud (Shaolanana)
+chez mes deux persos pareil owlo !
+Angel a encore du pain sur la planche !
+
+--- #163 · msg772118 · Lun 22 Fév 2010, 23:31 · Nimirel (Shaolanana)
+Bonjour,
+
+Juste pour le signaler,idem pour mes appâts exotiques(bidouilles usées,solidité:1).
+
+--- #164 · msg772213 · Mar 23 Fév 2010, 13:48 · jubjub
+merci owlo de penser a nous
+le probleme se pose aussi chez moi
+vive le retour de Wend mon pauvre angel
+
+--- #165 · msg772314 · Mar 23 Fév 2010, 21:00 · josiezig
+Même problème chez mon naufragé (josiezig))
+
+--- #166 · msg772838 · Jeu 25 Fév 2010, 16:08 · jubjub
+les solidites sont redevenues normales
+merci pour le travail
+jub
+
+--- #167 · msg773018 · Jeu 25 Fév 2010, 21:07 · OwLo (Inahoori)
+Idem pour moi...
+Merci
+
+--- #168 · msg773174 · Ven 26 Fév 2010, 10:20 · Syl (Sylfureuse de l'Archipel)
+Aucun changement pour moi !
+J'ai toujours des appâts en solidité -2 et qui se baladent
+
+--- #169 · msg773839 · Sam 27 Fév 2010, 16:30 · sud (Shaolanana)
+appâts bouillis en altérés. Mais ceux que je viens de fabriquer en normaux.
+
+--- #170 · msg773937 · Sam 27 Fév 2010, 18:31 · Orq64 (Inahoori)
+Pas de problème d'appât chez moi.
+Pas vérifié le reste.
+
+--- #171 · msg774021 · Dim 28 Fév 2010, 02:06 · dine72 (Phi-Karaho)
+J'ajoute ma pierre à l'édifice
+
+j'ai toujours quelques appats en solidité négative
+
+Mais je viens de fabriquer 18 appats bouillis, j'en utilise 3 à la suite et quand je viens pour équiper le quatrième tous ceux qui restaient étaient passés en solidité négative alors qu'ils apparaissaient dans les appats normaux avant...
+
+--- #172 · msg774022 · Dim 28 Fév 2010, 02:14 · Orq64 (Inahoori)
+Bon, même problème.
+Mes deux derniers appâts bouillis sont passés avec une solidité de -3.
+
+Mais deux infos supplémentaires : d'une part, lorsque j'ai tenté de les équiper, ça m'a renvoyé sur la page bidouille qui s'ouvre au départ (outillage) ; d'autre part, j'ai quand même pu les utiliser normalement.
+
+--- #173 · msg774371 · Lun 01 Mar 2010, 02:03 · Angelstar (Grand stratéguerre de l'archipel)
+et maintenant?
+
+--- #174 · msg774372 · Lun 01 Mar 2010, 02:07 · Orq64 (Inahoori)
+Maintenant, je ne sais pas.
+Mais j'en ai fabriqué et utilisé plein tantôt et je n'ai plus rencontré le problème.
+
+Bonne nuit.
+
+--- #175 · msg774396 · Lun 01 Mar 2010, 08:44 · Syl (Sylfureuse de l'Archipel)
+Pas moyen Angel C'est toujours pareil
+
+- Appâts de Viandes puantes 3 en stock et 10 en en solidité négative
+- Appâts de Crustacés 10 en stock et 2 en solidité négative
+
+Mon compte fait de la résistance Ce n'est pas gênant pour jouer, c'est vrai, juste pas très "esthétique"
+
+--- #176 · msg774533 · Lun 01 Mar 2010, 13:21 · Angelstar (Grand stratéguerre de l'archipel)
+en fait faut me dire quels appât pose souci.. là ca devrait marcher
+
+Je testerai quelque chose... de stupide mais on sais jamais, je vais retirer le ^ de appât
+
+--- #177 · msg774563 · Lun 01 Mar 2010, 13:48 · Syl (Sylfureuse de l'Archipel)
+Angel, je t'ai fait un screen d'écran, ça sera plus simple pour t'expliquer
+
+http://img10.hostingpics.net/pics/176804Sans_titre.png
+
+--- #178 · msg774669 · Lun 01 Mar 2010, 16:57 · Angelstar (Grand stratéguerre de l'archipel)
+et là?
+
+--- #179 · msg774684 · Lun 01 Mar 2010, 17:25 · Syl (Sylfureuse de l'Archipel)
+Arf.....je suis désolée de te le dire Angel mais c'est toujours pareil, rien de changé
+
+--- #180 · msg774723 · Lun 01 Mar 2010, 18:39 · Angelstar (Grand stratéguerre de l'archipel)
+et là?
+
+--- #181 · msg774762 · Lun 01 Mar 2010, 19:43 · ankuetas (Inahoori)
+L'affichage du bouclier est défaillant sur la page de jeu et j'ai 1 appât de graine à -2.
+Pseudo forum= pseudo ingame
+
+--- #182 · msg774779 · Lun 01 Mar 2010, 20:32 · Syl (Sylfureuse de l'Archipel)
+\o/ \o/ Merci Angel !! Tout est rentré dans l'ordre
+
+--- #183 · msg775293 · Mer 03 Mar 2010, 00:22 · Angelstar (Grand stratéguerre de l'archipel)
+ankuetas quel bouclier?
+
+--- #184 · msg775784 · Jeu 04 Mar 2010, 20:59 · ankuetas (Inahoori)
+1 bouclier en Os mais aussi celui des anciens
+
+--- #185 · msg776811 · Lun 08 Mar 2010, 09:23 · sud (Shaolanana)
+rebonjour,
+
+appâts apparaissant de nouveau en bidouilles usées :
+
+- chez sud : appâts viandes puantes + 3 appâts bouillis
+- sud13 : appâts viandes puantes seulement.
+
+Merci !
+
+--- #186 · msg777835 · Mer 10 Mar 2010, 01:07 · Angelstar (Grand stratéguerre de l'archipel)
+et maintenant?
+
+--- #187 · msg777922 · Mer 10 Mar 2010, 08:53 · sud (Shaolanana)
+OK pour les appâts viandes puantes par contre sud a toujours 3 appats bouillis en bidouilles usées.
+Merci
+
+--- #188 · msg792818 · Ven 19 Mar 2010, 20:38 · Orq64 (Inahoori)
+Bonsoir.
+
+Un petit passage rapide pour dire que ce bug est toujours d'actualité, en tout cas pour les appâts (je n'ai pas vérifié le reste).
+
+Actuellement : mes 4 appâts bouillis altérés avec une solidité de -6.
+
+Il y a quelques jours, c'était un autre type d'appât ; je n'ai pas noté lequel, c'est revenu à la normale peu après que je l'ai remarqué, dans la même journée. Il me semble que c'était aussi l'appât de viandes puantes, comme sud. Mais je n'en suis pas absolument certain.
+
+Edit le 21/03 : +1 appât de viandes puantes altéré (avec une solidité de 1 )
+
+--- #189 · msg792826 · Ven 19 Mar 2010, 20:43 · Ouhlala (Shaolanana)
+Et bien pour une fois .... de mon côté rien à signaler : j'ai pourtant bien des appâts de viande puantes mais ils sont intacts
+Pareil pour les armes, tout est parfaitement rangé
+
+--- #190 · msg792876 · Ven 19 Mar 2010, 21:14 · OwLo (Inahoori)
+Bonsoir,
+pour moi, appâts bouillis -6, et appâts de viandes puantes -4
+
+--- #191 · msg792890 · Ven 19 Mar 2010, 21:22 · Orq64 (Inahoori)
+Ouhlala, tu es sûre d'avoir bien regardé ?
+
+--- #192 · msg793007 · Sam 20 Mar 2010, 01:26 · Ouhlala (Shaolanana)
+Eh eh !! Oui oui je viens de regarder de nouveau = chez moi tout va bien
+
+--- #193 · msg793009 · Sam 20 Mar 2010, 01:29 · Orq64 (Inahoori)
+Lâcheuse !
+Hé, hé ! Serait-ce de bon augure pour nous ?
+
+--- #194 · msg793015 · Sam 20 Mar 2010, 01:52 · Ouhlala (Shaolanana)
+...oui je suis favorisée on dirait !
+
+C'est clair que c'est plutôt positif, devrait bientôt rentrer dans l'ordre aussi pour vous...forcement !
+
+Edit : 12h00...eh bien apparemment c'est un effet retard
+Mes 7 appâts viandes puantes sont aussi maintenant avec solidité 1
+
+--- #195 · msg793078 · Sam 20 Mar 2010, 11:01 · Psikopat (Shaolanom)
+Bon, j'ai pas l'habitude de poster pour simplement dire "moi aussi", mais apparemment, chez certains ça bug, et chez d'autres pas
+
+Donc pour moi, mes 11 appâts bouillis ont une solidité de -6.
+
+Et nouveauté qui n'était pas là hier après-midi, mes 11 appâts de viandes puantes viennent ont une solidité de 1 (dans les bidouilles usées)
+
+Voilà, bon jeu.
+
+--- #196 · msg793567 · Dim 21 Mar 2010, 12:08 · josiezig
+Voici pour moi:
+
+17 appats de viande puantes, solidité 1
+2 appats bouillis, solidité -6
+2 appats exotiques, solidité -5
+
+--- #197 · msg795451 · Mar 23 Mar 2010, 07:59 · skoch
+bonjour, petit soucis pour changer de niveau je dois faire 2 pantalons en cuir se que j'ai fais il sont bien dans mon stock mais dans la page pour changer de niveau je n'en voie qu'un j'ai fais actualiser mais toujours rien que dois je faire?
+
+--- #198 · msg795475 · Mar 23 Mar 2010, 09:28 · Orq64 (Inahoori)
+Tu devrais poster ce genre de question plutôt dans Aide et FàQ. Ici, c'est un problème d'affichage particulier, qui ne concerne que les appâts et quelques armes ou boucliers.
+
+Tu es sûr de ne pas t'être équipé de ce vêtement ? Si c'est le cas, déséquipe-le et tout devrait rentrer dans l'ordre.
+
+--- #199 · msg795565 · Mar 23 Mar 2010, 12:27 · Ouhlala (Shaolanana)
+Hello
+
+Concernant nos petits soucis :
+
+Je ne sais pas si tu es intervenu Angel, mais me concernant tout est rentré dans l'ordre
+
+--- #200 · msg795632 · Mar 23 Mar 2010, 13:54 · Psikopat (Shaolanom)
+Chez moi, les appâts bouillis sont toujours défectueux
+
+--- #201 · msg795686 · Mar 23 Mar 2010, 15:26 · Orq64 (Inahoori)
+Idem chez moi.
+
+Edit : Problème toujours d'actualité le 30/03/10 avec 4 appâts bouillis avec une solidité de -6 et 6 appâts de crustacés avec une solidité de -7.

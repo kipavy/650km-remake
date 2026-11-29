@@ -1,0 +1,139 @@
+# [Redondant et pas bug] Affichage météo et maladie
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=16124.0
+messages: 27 (captures lues : 9)
+
+--- #0 · msg289258 · Mar 09 Oct 2007, 20:54 · kifkif66
+Voilà 3 jours qu'en soirée, je ne peux pas me connecter suite à une maintenance du serveur.
+Etant donnée que je suis pas à mon campement quand cela arrive, je me retrouve lorsque je me reconnecte le lendemain dans un état pitoyable (maladie, affamée, hygiène au plus bas).
+
+Je ne trouve pas cela trés normal étant donnée que cela n'est pas de ma volonté.
+Les administrateurs du site devraient dans de tels cas, faire en sorte que capacités ne diminuent pas.
+
+--- #0 · msg289515 · Mer 10 Oct 2007, 12:48 · sabrina0705
+salut
+
+j ai un souci je suis bloquée au niveau 35 depuis 1 mois et demie et je commence a trouver le temps long tout ça pour une masse qui n existe pas, j ai utilisé beaucoup de sachet de thé et je n arrête pas de fouiller le crash a part avoir des boites d asticots et des bouteilles de thé , je ne trouve pas le jeu si intéressant du coup
+
+je commence a me lasser sachant que j aime ce jeu pourtant on n arrête pas de me dire de fouiller le crash mais il n y a rien, a qui faut il que je me renseigne pour que éventuellement on m aide a passer ce niveau
+
+c est la 1ère fois que je reste bloquée aussi longtemps ....
+
+merci
+sabrina
+
+--- #0 · msg289743 · Mer 10 Oct 2007, 18:09 · djkiss83
+salut j'ai la meteo qui ne s'affiche plus et de savoir si je suis malade non plus , ensuite cela fait ~ 2 mois que j'ai ameliorer tout mon campement niveaux 2 et il m'est impossible de le faire evoluer niveaux 3 merci de m'aider .
+
+--- #1 · msg289259 · Mar 09 Oct 2007, 20:56 · Angie (Shibari d'Enfer)
+euh j'ai pas de probleme de maintenant moi
+
+--- #1 · msg289536 · Mer 10 Oct 2007, 13:21 · Bigbentem (Inahoori)
+Je ne vais surement pas être très efficace dans ma réponse mais en dehors de fouillé les crash ou d'arpenter de long en large ton ile il n'y a pas vraiment moyen d'en obtenir rapidement. Ce qui est dommage c'est de ne pas avoir pu profité de l'évent pour tomber dessus!!!
+
+Aller courage, y'en a pleins, faut juste bien chercher....
+
+--- #1 · msg289745 · Mer 10 Oct 2007, 18:13 · koke (Inahoori)
+pour la météo, essai de vider ton cache, j'ai le même problème que toi !!
+
+Pour ton campement, tu dois débloquer une certaine aptitude pour pouvoir continuer l'évolution de ton campement !!
+
+Voilà, bon jeu à toi !!
+
+--- #2 · msg289260 · Mar 09 Oct 2007, 20:56 · Black Looping (Dark Moderator)
+Le site est accessible là. Tu n'y a pas accès ?
+
+--- #2 · msg289559 · Mer 10 Oct 2007, 13:56 · maya97 (Inahoderi)
+La masse n'est pas que trouvable, tu peux l'avoir par un autre moyen.
+Courage
+
+--- #2 · msg290074 · Mer 10 Oct 2007, 23:04 · djkiss83
+j'ai vider le cache mais la meteo et les symptomes ne reapparaisse pas
+
+--- #3 · msg289299 · Mar 09 Oct 2007, 21:46 · kifkif66
+non j'ai pas accés, j'arrive sur une page qui me dit que le serveur est en maintenance.
+
+--- #3 · msg289562 · Mer 10 Oct 2007, 13:59 · Bigbentem (Inahoori)
+Alors çà c'est une info de première mains...
+
+Moi qui pensais qu'on ne pouvais pas les fabriquer!!!!
+
+Vivement ce week-end et les livres manquants
+
+--- #3 · msg290108 · Mer 10 Oct 2007, 23:36 · Lline (Bibliothécaire)
+Pour la météo oui, ça a déjà été signalé, ça arrive périodiquement, peut-être un problème d'image.
+
+Pour les symptômes c'est aussi déjà signalé, on sait juste si on est malade ou pas, et ce depuis le lancement de la V2.
+
+Le reste n'est pas un bug, comme l'a répondu koke.
+
+Comme y'a rien de neuf, on ferme
+
+--- #4 · msg289301 · Mar 09 Oct 2007, 21:49 · Angie (Shibari d'Enfer)
+essaie en vidant des caches (cookies)
+
+--- #4 · msg289564 · Mer 10 Oct 2007, 14:01 · Black Looping (Dark Moderator)
+Oui, tu peux la fabriquer, mais tant que les ruines ne seront pas ouvertes, ce genre d'objectifs seront beaucoup trop durs à réaliser. Sachez que ce 'bug' est le tout premier dans la catégorie bugs urgents. Enfin, ce que nous, modérateurs de la section bugs, considérons comme urgent. Les développeurs ont peut-être une autre vision.
+
+--- #5 · msg289302 · Mar 09 Oct 2007, 21:52 · kifkif66
+je n'y connais pas grand chose, comment dois-je faire pour vider mon cache
+
+--- #5 · msg289567 · Mer 10 Oct 2007, 14:02 · Gzu27 (Inahoori)
+Si, souviens-toi, lors de l'event du 26 on pouvait choper plus facilement des bidouilles pour les fabriquer... J'imagine que c'est toujours trouvable, mais peut-être dans les ruines (qui vont bientôt rouvrir si j'ai bien lu )
+
+edit : bon, bah j'ai encore ma réponse finalement. J'aurais du lire avant de poster.
+
+--- #6 · msg289305 · Mar 09 Oct 2007, 21:55 · Angie (Shibari d'Enfer)
+IE dans outils > options > supprimer cookies
+Firefox outils > effacers mes traces > cocher "supprime ler cookies"
+
+quelquechose comme ça
+
+--- #6 · msg289570 · Mer 10 Oct 2007, 14:05 · Bigbentem (Inahoori)
+Effectivement, je me doutais que les fer de masse donnais droit à la fabrication des item mais je pensais que les livres correspondant se trouvais dans les ruines avec les items identique que j'ai déjà toruvé dans les ruines eux aussi!
+
+Merci Loop pour les infos
+
+--- #7 · msg289314 · Mar 09 Oct 2007, 22:05 · kifkif66
+j'ai tout supprimé, et cela fait toujours la même chose.
+J'arrive sur page qui me dit que le site est en maintenance. Il n'y a qu'un accés au forum.
+
+--- #7 · msg290274 · Jeu 11 Oct 2007, 07:48 · sabrina0705
+salut
+
+CA Y EST JE L AIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII AU BOUT D UN MOIS ET DEMI JE SUIS CONTENTE
+
+quelle surprise quand j ai fouiller une fois de plus le crash et que vois je UNE MASSE!!!!!!!!!
+
+bon maintenant c est bon je vais pouvoir avancer, merci pour tous ceux qui m ont encourager.....
+
+a plus tard
+
+--- #8 · msg289315 · Mar 09 Oct 2007, 22:05 · Angie (Shibari d'Enfer)
+tu passe par quelle adresse ? celle dans la baniere du forum ?
+
+--- #8 · msg290292 · Jeu 11 Oct 2007, 08:23 · Lline (Bibliothécaire)
+Impec, contente pour toi
+Bonne continuation.
+
+--- #9 · msg289321 · Mar 09 Oct 2007, 22:17 · kifkif66
+je passe par 650km.com
+Cela fonctionnait trés bien, mais depuis 3 jours, je tombe toujours sur cette page qui m'indique que le serveur est en maintenance.
+
+--- #10 · msg289324 · Mar 09 Oct 2007, 22:19 · kifkif66
+sur la page est inscrit que le beta test est coupé pour cause de maintenance des serveurs.
+
+--- #11 · msg289326 · Mar 09 Oct 2007, 22:23 · Angie (Shibari d'Enfer)
+euh la beta est finie depuis un moment
+
+avec cette adresse ?
+http://www.650km.com/public/accueil.html
+
+--- #12 · msg289329 · Mar 09 Oct 2007, 22:27 · kifkif66
+Eh bien ça marche beaucoup mieux, merci à tous
+
+--- #13 · msg289331 · Mar 09 Oct 2007, 22:39 · Angie (Shibari d'Enfer)
+pas de probleme
+
+bon jeu

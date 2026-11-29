@@ -1,0 +1,133 @@
+# £ [En cours de résolution] Ramassage non comptabilisé
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=15852.0
+messages: 25 (captures lues : 8)
+
+--- #0 · msg238841 · Mar 07 Aoû 2007, 18:45 · Hayden (Inahoderi)
+Bon, là j'etais sur ma page normale, j'avais faim, soif ,un peu amochée et tres sale ( sortie de coma) j'avais deco un peu auparavant parce que ça avait l'air coincé tellement c'etait lent, et là donc je suis sur ma page, tout baigne, avant de manger quoi que ce soit, je clique sur mon inventaire pour voir si il me reste des artefacts pour manger, boire etc... et là, coma ! en cliquant sur l'inventaire alors que je suis sur mon campement sans bouger sans rien faire.
+
+Ces derniers jours, j'ai eu du mal a jouer tellement c'etait lent, du coup j'ai déco a chaque fois et a chaque retour qques heures apres, je suis ds le coma, bizarre, non ?
+
+J'ai oublié de preciser, mon pseudo IG est Aergolym
+
+--- #0 · msg281478 · Jeu 27 Sep 2007, 13:44 · jack59 (Mu-Karaho)
+Je ne voie plus la temperature qu'il fait
+seulement le carré avec le petit X rouge a l'intérieur
+
+Bonne journée
+
+(modification du titre qui piquait un peu les yeux quand même ^^)
+
+--- #0 · msg287146 · Ven 05 Oct 2007, 12:15 · jalna (Inahoderi)
+Bonjour,
+
+J'ai regardé sur le post "Récapitulatif de bug", mais je n'ai pas trouvé le mien, donc je vous l'expose :
+
+Aujourd'hui à 11h55, j'avais 503 tôle, 5 % d'énergie.
+A 12h02, j'utilise mes 20 % d'énergie (5 + 15 de la mise à jour) pour ramasser 7 tôles, puis 2 tôles.
+Je vérifie mon inventaire et je n'ai que 505 tôles au lieu de 512. Mon premier ramassage n'a pas été comptabilisé.
+
+Si quelqu'un a une idée du problème ....
+Bon jeu
+
+--- #1 · msg239231 · Mer 08 Aoû 2007, 03:14 · musteng06 (Mu-Karaho)
+oui ca m'est deja arrivé une fois
+sinon autre probleme, j ai eu 2 coma d'un coup et ils ont duré 5h chacuns
+
+--- #1 · msg281480 · Jeu 27 Sep 2007, 13:46 · Bigbentem (Inahoori)
+Moi j'ai même plus le cadre
+
+Doit y avoir de la mise à jour en coure
+
+--- #1 · msg287149 · Ven 05 Oct 2007, 12:24 · loulou2110 (Inahoderi)
+Si ton premier ramassage a eu lieu lors de la MAJ, il se peut que ça ai buggé, car il ne faut jamais faire d'action pendant la MAJ. Ensuite vu que ce midi il y a dû y avoir affluence à cause de l'évent, ça a pu causer ce bug... Bref ce midi c'était l'heure fatidique, t'aurais mieux fait d'attendre un peu (comme à minuit ou une heure du mat' ). Il vaut mieux toujours attendre au moins 5 minutes après les MAJ pour jouer, sinon il y a des risques...
+
+--- #2 · msg252730 · Lun 27 Aoû 2007, 09:24 · smach34 (Inahoori)
+Je suis inaho en case H1 ( c'est a dire l'epave du sud ) je ramasse du tissu de puis 2 à 3 jours.. En me connectant mes caracteristique etait entre 30 et 60 sauf l'hygiene a zero. Apres deux actions de ramassage de tissu sur l'epave, je me suis retrouvé dans le coma..
+
+En cherchant sur le forum je n'ai vu personne qui a eu le meme probleme que ca.
+
+Merci a vous a bientot
+
+REmerci
+
+--- #2 · msg281691 · Jeu 27 Sep 2007, 18:47 · jef91 (Shaolanom)
+je n'ai plus d'indicateur de metéo non plus...
+
+--- #2 · msg287167 · Ven 05 Oct 2007, 13:29 · jalna (Inahoderi)
+Merci pour ta réponse.
+J'avais aussi pensé au problème de la mise à jour, mais je voulais avoir une confirmation.
+Bon jeu
+
+--- #3 · msg252841 · Lun 27 Aoû 2007, 11:28 · mamasch (Melanahbrico)
+J'avais le même problème hier, je suis sur Melanah et je ramassais du bois sur l'épave du sud, quand soudain, après la 5eme ou 6eme action je me retrouve dans le coma pour 4 heures encore...
+
+Peut-être qu'il s'agit d'un bug, car je ne me suis pas fait attaquer par un animal et mes caractéristiques étaient à peu près correctes !!!
+
+Voilà, au moins nous savons maintenant que nous ne sommes pas les seuls à avoir ce problème !!
+
+--- #3 · msg283087 · Sam 29 Sep 2007, 13:09 · solau2 (Phi-Karaho)
+toujours pas de météo qui s'affiche, et je suis malade car j'étais en dehors de mon campement.
+
+--- #4 · msg252847 · Lun 27 Aoû 2007, 11:33 · Angie (Shibari d'Enfer)
+idem pour moi ce matin, mais j'ai pris ça pour une attaque par un animal marin
+
+--- #4 · msg283116 · Sam 29 Sep 2007, 13:42 · zazaboum (Inahoderi)
+faites le ménage dans vos caches, cookies et autres fichiers temporaires, relancer le navigateur et ça ira (j'ai dû le faire ce matin, ça faisait pareil !)
+
+Et puis c'est pas la peine que vous le voyiez c'est l'horreur !!!
+
+--- #5 · msg283194 · Sam 29 Sep 2007, 15:44 · jef91 (Shaolanom)
+je viens d'essayer, ca marche pas...
+
+--- #5 · msg287230 · Ven 05 Oct 2007, 15:02 · Looping ([Mokona ModerA-Team])
+Toujours d'actualité ce binz ?
+
+--- #6 · msg283203 · Sam 29 Sep 2007, 16:09 · Culass (Shaolanom)
+Moi pareil plus de cadre météo depuis quelques heures déjà... et en vidant cache et cookies c exactement la même chose !!!
+
+Sinon à part ça je me suis pris 4 maladies depuis ce matin ! Je trouve ça un peu abusé... a peine j'utilise un artefact de santé que je me rechoppe quelque chose
+
+--- #6 · msg287274 · Ven 05 Oct 2007, 16:01 · AdelK (Phi-Karaho & talentueuse artiste)
+Ben moi j'ai eu le cas il y a deux jours et mon loup ce matin, alors qu'il avait la patate, pas malade pas de gros animal méchant rien...
+
+--- #7 · msg283217 · Sam 29 Sep 2007, 16:40 · zazaboum (Inahoderi)
+Moi aussi j'ai plus de météo !! Mais c'était le déluge !
+
+--- #7 · msg287276 · Ven 05 Oct 2007, 16:02 · Looping ([Mokona ModerA-Team])
+OK, merci.
+
+--- #8 · msg283231 · Sam 29 Sep 2007, 17:26 · jef91 (Shaolanom)
+ba ouai, mais être malade tous les jours, c'est pas cool... surtout quand on sait même pas quel temps est à l'origine de nos misère...
+si quelqu'un a une solution, ce serait sympa svp
+
+--- #9 · msg283233 · Sam 29 Sep 2007, 17:33 · zazaboum (Inahoderi)
+Savoir ou ne pas savoir quel temps te rend malade n'est pas vraiment nécessaire pour ne pas l'être. C'est à chaque fois qu'il pleut, mousson ou autre que tu es malade !
+
+Ce qui importe c'est ta résistance aux maladies, cad dans ton campement et les artefacts que tu peux avoir.
+
+Le temps n'est pas vraiment mon souci principal, étant donné que je n'ai pas monté au max mais points de risque de maladie. Je cherche plutôt des artefacts pour me soigner !!
+
+--- #10 · msg283248 · Sam 29 Sep 2007, 18:08 · jef91 (Shaolanom)
+[Citation de: zazaboum le Sam 29 Sep 2007, 17:33]
+
+> Savoir ou ne pas savoir quel temps te rend malade n'est pas vraiment nécessaire pour ne pas l'être. C'est à chaque fois qu'il pleut, mousson ou autre que tu es malade !
+
+certes, mais j'ai remarqué aussi que certains temps étaient plus ou moins suivis de mauvais temps ; enfin, c'est ce que j'ai cru constater en tout cas...
+
+mais toujours est-il que c'est pas agréable de ne pas avoir d'indicateur...
+
+--- #11 · msg285481 · Mer 03 Oct 2007, 09:47 · babaoa (Inahoderi)
+???bonjour à tous!
+idem plus d'indicateur de météo depuis plus de 4 jours c'est un peu gênant pour gérer les risques de maladie!!!mais je vois que je ne suis pas la seule concernée donc je vais patienter sagement....
+
+--- #12 · msg286351 · Jeu 04 Oct 2007, 10:11 · Ingwaz (Shaolanana)
+Moi aussi j'ai le même problème avec la météo.
+Je pensais que le temps que ce petit problème soit résolu, un bulletin météo de chaque ile (si elle est différente pour toutes) soit donner sur le forum tous les jours.
+Pas bête l'idée?
+
+--- #13 · msg286511 · Jeu 04 Oct 2007, 15:17 · Looping ([Mokona ModerA-Team])
+Moi chi, moi chi, moi chi...
+
+OK, OK, on a compris les enfants, ça marche pas. Papa bug va recenser ça.

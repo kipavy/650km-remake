@@ -1,0 +1,369 @@
+# [Site] Classement des naufragés
+
+forum: Robinson aide Vendredi
+source: http://forum.650km.com/index.php?topic=62382.0
+messages: 40 (captures lues : 5)
+
+--- #50 · msg859543 · Mer 30 Jun 2010, 19:50 · Psikopat (Shaolanom)
+C'est surtout BBT qu'il faut remercier je crois
+
+--- #51 · msg859547 · Mer 30 Jun 2010, 19:53 · Mac Gyver 9 (Shaolanom)
+j'ai mis merci à tous
+
+quoique BBT lui, il a voulu me pendre
+
+--- #52 · msg859570 · Mer 30 Jun 2010, 20:31 · Le Troll (Inahoori)
+Bravo Mac Gyver
+
+Je viens de découvrir ton site.
+
+Je vais mi inscrire.
+
+--- #53 · msg859585 · Mer 30 Jun 2010, 20:58 · Orq64 (Inahoori)
+Bonsoir à tous.
+
+Mac, j'ai aussi ce message, au niveau de l'onglet Dévotions :
+[]
+
+> Accès frauduleux detecté. Vous essayez de vous connecter avec un code different du votre.
+
+Je suis pourtant sur mon pc habituel.
+
+--- #54 · msg859621 · Mer 30 Jun 2010, 21:31 · Mac Gyver 9 (Shaolanom)
+Bonsoir Orq
+
+heu c'est la boite de dialogue avec OK ou annuler ? Si oui il doit manquer une partie du message
+
+OK permet de rentrer le code mais il faut pour ca être inscrit sur mon site auparavant (c'est déjà fait pour toi)
+
+Normalement ca doit fonctionner sur tous les PC, il suffit la première fois de lui donner le code
+
+Au fait, tu as la connexion automatique sur le site classement qui fonctionne ou pas ?
+
+Je me demande si j'ai pas été un peu fort avec ce message qui fait peur Je vais peut-être en rajouter des plus "doux" pour éviter de tomber sur cette erreur
+
+--- #55 · msg859647 · Mer 30 Jun 2010, 21:47 · Orq64 (Inahoori)
+C'est bien cette boîte de dialogue. Quel est le code ?
+J'accède à ton site, oui.
+
+--- #56 · msg859683 · Mer 30 Jun 2010, 22:06 · Mac Gyver 9 (Shaolanom)
+Si tu as accès à mon site alors c'est le même code que pour le site
+
+Si tu l'as déjà perdu ou pas enregistré dans FF, je peux te le rendre par MP
+
+Je vais sortir une nouvelle version dans 5 minutes qui vérifie avant l'envoi des données si vous êtes bien inscrit au niveau du script, ca devrait limiter les "Accès frauduleux détecté"
+
+Edit : Nouvelle version qui fait une vérification d'inscription coté script (pas coté serveur)
+
+--- #57 · msg859698 · Mer 30 Jun 2010, 22:22 · Orq64 (Inahoori)
+Tu es génial, Big Mac !
+Il n'y a que le classement des Anciens pour lequel je n'apparais toujours pas. Il faut aller sur le campement, c'est ça ?
+
+--- #58 · msg859700 · Mer 30 Jun 2010, 22:30 · Mac Gyver 9 (Shaolanom)
+Non c'est sur la page dévotion et si tu veux mettre tes monuments à jour, il faut être sur le campement (la case pas la page)
+
+C'est pas dans le XML donc c'est le script qui s'en charge
+
+--- #59 · msg859703 · Mer 30 Jun 2010, 22:37 · Orq64 (Inahoori)
+Bah, à l'occasion d'une nouvelle actualisation, ça me semble tout bon maintenant.
+Sauf les monuments, mais c'est normal, car je ne suis pas revenu sur la case campement.
+
+--- #60 · msg859819 · Jeu 01 Jui 2010, 10:22 · Bigbentem (Inahoori)
+[Citation de: Mac Gyver 9 le Mer 30 Jun 2010, 19:53]
+
+> j'ai mis merci à tous
+
+> quoique BBT lui, il a voulu me pendre
+
+Serte mais j'ai dit merci et je n'ai fais que te tendre la corde moi j'ai rien voulu c'est toi qui proposait je te rappel!!!
+
+Je cite :
+
+[Citation de: Mac Gyver 9 le Mer 30 Jun 2010, 15:20]
+
+> évidement quand on écrit Inahon au lieu de Inaho et que c'est sur Inaho que tu as ton monument
+
+> réessaie pour savoir si je dois aller me pendre ou pas
+
+--- #61 · msg859822 · Jeu 01 Jui 2010, 10:27 · Mac Gyver 9 (Shaolanom)
+je dis que je vais me pendre et on me propose une corde au leiu de m'en empêcher
+
+Ajout des noms des anciens et des icônes pour le classements des anciens
+
+[Citation de: Bigbentem le Jeu 11 Mar 2010, 10:13]
+
+> Pis in petit picto pour le favoris aussi.... Comment ça j'abuse
+
+C'est fait aussi en fait c'était déjà fait mais ca marchais pas, comprend d'ailleurs pas pourquoi il refusait les liens relatifs
+
+--- #62 · msg860025 · Jeu 01 Jui 2010, 21:33 · maya97 (Inahoderi)
+C'est bon ça marche. Mais il y a plus de 6 mois que je ne me dévoue plus aux anciens.
+Bravo Mac.
+
+--- #63 · msg874227 · Sam 28 Aoû 2010, 12:18 · Orq64 (Inahoori)
+Bonjour.
+
+Après un onglet Dévotions modifié, je viens de passer sur ton site et j'ai vu des trucs qui me chiffonnent sur les classements des Anciens.
+Sur Inaho, j'ai 6 points d'aptitude et 0 est affiché (le reste est ok : idoles, monument et dévotions).
+Sur Karaho : 2 points d'aptitude et 0 est affiché (le reste est ok).
+Sur Melanah : 0 points d'aptitude et 6 est affiché (le reste est ok).
+Sur Mokona : 0 points d'aptitude et 2 est affiché (le reste est ok).
+Sur Shaolan : Tout est bon.
+
+Je pense que la confusion vient de l'erreur qu'a fait Omegames sur les Anciens de Karaho et Mokona, même si ce ne sont que les représentations des Anciens qui ont été inversées sur la rosace.
+Et si tu inverses ces deux anciens, cela modifie forcément leurs amis et entraîne de fait l'inversion entre Inaho et Melanah.
+Pour info, mais tu le sais certainement déjà, tu peux vérifier nos dires sur le classement inter-îles que nous tenons régulièrement à jour.
+
+Autre question. Je suppose que tu as bien mis une icône en haut de la colonne "idoles" et une pour les "dévotions", voire pour le monument, comme tu l'as fait pour les points d'aptitude.
+Comment se fait-il que ces icônes n'apparaissent pas chez moi ? Je ne vois que celles des colonnes "Anciens" et "Aptitudes".
+
+--- #64 · msg874231 · Sam 28 Aoû 2010, 14:09 · nathgyver (Inahoderi)
+Whouah Mac, t'as encore fait un boulot de malade
+Bon, ca y est je suis inscrite, mais j'ai pas encore eu le temps de mettre tout a jour
+
+--- #65 · msg879243 · Lun 13 Sep 2010, 18:35 · Mac Gyver 9 (Shaolanom)
+Bonjour,
+
+, pas vu le message plus tôt, c'est que j'ai été fort occupé ces temps ci
+
+Pour orq, j'ai rien changé depuis et personne n'aurait vu la faute
+
+Bon pour toi dans la BDD et sur le site j'ai 6 points pour Melanah et 2 pour Mokona donc c'est pas une erreur dans la génération de la page classement (avec tous ses noms d'ile et de données on ne sait jamais surtout que j'ai fait plein de c/c pour les iles en partant de celle de Shaolan )
+
+Bon je pense que Inaho et Mélanah sont inversé dans le script car j'ai
+
+function AnalysePageAptitude(){
+if (/Colonisation/.test(aptitude_nom[0].innerHTML)){
+var niveau = aptitude[i].getElementsByClassName('aptitude-amelioration');
+var aptitude_Inaho = /\d+/.exec(niveau[0].innerHTML);
+}else
+if (/Instinct prédateur/.test(aptitude_nom[0].innerHTML)){
+var niveau = aptitude[i].getElementsByClassName('aptitude-amelioration');
+var aptitude_Karaho = /\d+/.exec(niveau[0].innerHTML);
+}else
+if (/Génie logistique/.test(aptitude_nom[0].innerHTML)){
+var niveau = aptitude[i].getElementsByClassName('aptitude-amelioration');
+var aptitude_Melanah = /\d+/.exec(niveau[0].innerHTML);
+}else
+if (/Main guérisseuse/.test(aptitude_nom[0].innerHTML)){
+var niveau = aptitude[i].getElementsByClassName('aptitude-amelioration');
+var aptitude_Mokona = /\d+/.exec(niveau[0].innerHTML);
+}else
+if (/Symbiose/.test(aptitude_nom[0].innerHTML)){
+var niveau = aptitude[i].getElementsByClassName('aptitude-amelioration');
+var aptitude_Shaolan = /\d+/.exec(niveau[0].innerHTML);
+
+Colonisation : Inaho
+Génie logistique : Melanah
+
+Instinct prédateur : Karaho
+Main guérisseuse : mokona
+
+Si on pouvait me confirmer l'inversion (ou pas^^), ca serait sympa
+
+La première, c'est logique, l'autre, l'erreur persiste alors dans le jeu
+
+edit : ah oui sur votre classement c'est bien l'inverse, ca n'y était pas quand j'ai fait le site
+
+Si c'est que ca , je ferais une MAJ du script rapidement
+
+Heu moi je vois bien 5 icônes sur les 6 pages classement des anciens (c'est ceux de Shaolan sur la page total puisque les nouveaux sont tous là ) sur les 2 adresses du site, ca doit venir de ton cache qui a du retenir le moment où les images n'étaient pas encore là
+
+@nathgyver : merci
+
+--- #66 · msg879259 · Lun 13 Sep 2010, 20:45 · Orq64 (Inahoori)
+mac : Les icônes sont là, c'était sûrement un problème de cache en effet.
+
+Pour le reste, tu as compris le souci. Prends ton temps pour régler ça.
+
+--- #67 · msg879269 · Lun 13 Sep 2010, 21:10 · Mac Gyver 9 (Shaolanom)
+ah ouf c'était le cache
+
+Bon je changerais sans doute ca demain car je vais voir si je vais pas modifier la BDD pour que tout corresponde (intervertir les données des iles fautives) en espérant pas tout planter d'autant plus que j'essaie autre chose en même temps pour le classement
+
+Et merci pour la découverte de la coquille
+
+--- #68 · msg879338 · Mar 14 Sep 2010, 11:32 · Mac Gyver 9 (Shaolanom)
+Voilà c'est à jour
+
+J'ai même corrigé les données de tout le monde pour que ce soit juste
+
+Si quelqu'un pouvait tester, ca serait sympa
+
+Il suffit d'aller voir la page Anciens, la MAJ se fera automatiquement. Ensuite, recharger la page anciens pour lancer le script classement
+
+--- #69 · msg879519 · Mer 15 Sep 2010, 17:55 · Mac Gyver 9 (Shaolanom)
+Nouveauté : Possibilité de mettre ses données des anciens à jour en ligne sans passer par le script.
+
+Il y a une page MAJ des Anciens qui permet de rentrer dans un tableau pré-rempli les données concernant le classement des anciens
+
+C'est pour tout ceux qui n'ont pas FF et greasemonkey, ils pourront faire aussi partie du classement
+
+Bon jeu et bon classement à tous
+
+--- #70 · msg879554 · Mer 15 Sep 2010, 20:53 · Orq64 (Inahoori)
+[Citation de: Mac Gyver 9 le Mar 14 Sep 2010, 11:32]
+
+> Si quelqu'un pouvait tester, ca serait sympa
+
+Pour moi, c'est tout bon.
+
+--- #71 · msg879774 · Jeu 16 Sep 2010, 21:40 · maya97 (Inahoderi)
+[Citation de: Orq64 le Mer 15 Sep 2010, 20:53]
+
+> [Citation de: Mac Gyver 9 le Mar 14 Sep 2010, 11:32]
+
+> > Si quelqu'un pouvait tester, ca serait sympa
+
+> Pour moi, c'est tout bon.
+
+Pareil, pour moi c'est bon.
+
+--- #72 · msg879782 · Jeu 16 Sep 2010, 22:28 · Mac Gyver 9 (Shaolanom)
+ok merci
+
+reste plus qu'à tester la MAJ des anciens pour ceux qui n'ont pas FF ainsi que les multi comptes maj manuellement, je pense pas que quelqu'un l'a déjà testé car il y a toujours le même nombre de classé sur la page des anciens
+
+Après, ca, le site sera autonome et compatible avec tous les navigateurs (du moins les plus courant)
+
+--- #73 · msg884995 · Mar 05 Oct 2010, 14:02 · Mac Gyver 9 (Shaolanom)
+J'ai rajouté la date de construction des monuments et l'ordre des monuments comme il y a sur le classement sur ce forum. Cela n'apparait que pour ceux qui l'ont spécifiée.
+
+Pour compléter les dates et l'ordre, c'est comme pour ceux qui n'ont pas FF, ca se passe sur la page "MAJ Anciens". Il suffit de compléter les données à changer et cliquer sur envoyer. (le tableau est prérempli )
+
+Si certain forumeur pouvaient tester si tout fonctionne bien, ca serai sympa car j'ai pas de monuments pour tester moi même.
+
+Si vous avez d'autres proposition à me faire pour améliorer le site de classement, je suis ouvert à toutes vos suggestion
+
+--- #74 · msg885001 · Mar 05 Oct 2010, 14:29 · Le Troll (Inahoori)
+Bonjour Mac,
+
+Je viens de tester et de mettre à jour "Le Troll"
+Sur mes quatre monuments un seul pose problème , celui de Mokona.
+La date n'est pas prise en compte.
+
+Merci pour ton site qui mériterait d'être plus connu des joueurs.
+
+@+
+
+Edit: Idem pour "Chapardeuse"
+
+--- #75 · msg885005 · Mar 05 Oct 2010, 14:44 · Mac Gyver 9 (Shaolanom)
+Salut,
+
+Merci pour les test
+
+Je viens de corriger un truc (= au lieu de == dans un if ), du coup maintenant, tu sais voir dans la colonne monument, l'ordre et la date
+
+Pour mokona, j'ai bien une date (29/09/10, c'est tout récent félicitation ) et (4) pour l'ordre
+
+C'est où que t'as pas vu mokona MAJ ? dans le tableau juste après l'envoi pour contrôler l'enregistrement ?
+Si oui, je viens de corriger, il manquait un _ dans le nom de ma variable
+Si tu réenvois le formulaire sans rien changer, tu devrais voir mokona Ça mettra juste ta date de MAJ à jour
+
+C'est vrai que c'est plutôt lent à démarrer le site, ca viendra bien avec le bouche à oreille ou bien avec un peu de pub dans les différents classement du forum comme on fait bien avec la cabane du troqueur dans les topic de fiche de troc.
+
+--- #76 · msg885007 · Mar 05 Oct 2010, 14:54 · Le Troll (Inahoori)
+Re
+C'est après envoyer que je ne voie pas la date.
+Je voie juste l'ordre.
+Par contre la date que j'ai rentrée reste bien en mémoire dans la MàJ.
+Je viens de ré essayer, rien à changé, la date ne s'affiche pas après "envoyer"
+
+Edit: Oui maintenant je peux voir la date dans le classement Mokona, elle est bien prise en compte.
+
+C'est après "envoyer" que ça cloche, juste pour Mokona.
+
+--- #77 · msg885008 · Mar 05 Oct 2010, 14:58 · sud (Disciple de Whakapapa)
+Je viens d'inscrire mes survivants.
+Ton classement viens de m'apprendre quelque chose : je suis une piètre chasseuse car je ne me vois pas.
+En tous cas c'est super bien fait. Merci !
+
+--- #78 · msg885017 · Mar 05 Oct 2010, 15:33 · Mac Gyver 9 (Shaolanom)
+heu sud, tu as fais les 2 MAJ ? (une avec le XML, bestiaire,... et l'autre pour les anciens si t'as pas le script d'installé)
+
+@ troll : c'est normalement corrigé, il y avait un s en trop à Monument(s) pour la date de mokona
+
+--- #79 · msg885018 · Mar 05 Oct 2010, 15:33 · sud (Disciple de Whakapapa)
+J'ai pas les anciens...
+
+--- #80 · msg885022 · Mar 05 Oct 2010, 15:39 · Mac Gyver 9 (Shaolanom)
+c'est pas grave, tu pourras mieux te classer ailleurs Moi avec les anciens, je ne fais que algue et ca c'est pas récompensé dans le classement total contrairement à Druidik avec les talents.
+
+Les anciens, c'est un truc séparé, ca rentre même pas dans le classement total
+
+Par contre, tu dois aller sur la page "MAJ", tu choisis le pseudo à mettre à jour et puis tu clic sur envoyer Tu verras alors une longue page avec ton bestiaire et après ca, tu seras dans les classements
+
+--- #81 · msg885023 · Mar 05 Oct 2010, 15:44 · sud (Disciple de Whakapapa)
+Ah OK j'avais pas pigé.
+J'dois être un peu blonde...
+
+--- #82 · msg885086 · Mar 05 Oct 2010, 20:06 · Le Troll (Inahoori)
+[Citation de: Mac Gyver 9 le Mar 05 Oct 2010, 15:33]
+
+> @ troll : c'est normalement corrigé, il y avait un s en trop à Monument(s) pour la date de mokona
+
+Re Bj Mac
+C'est nickel !
+C'est bien corrigé,Bon boulot.
+@+
+
+--- #83 · msg885104 · Mar 05 Oct 2010, 20:54 · Orq64 (Inahoori)
+Je confirme, c'est tout bon pour moi aussi.
+
+Sauf quelques petites coquilles orthographiques, comme celle-ci :
+
+[]
+
+> Attention : MAJ des anciens à ne faire que si vous n'avez pas le script d'installé (avec FireFox et greasemonkey) car c'est autamatique avec le script
+
+--- #84 · msg885111 · Mar 05 Oct 2010, 21:03 · Mac Gyver 9 (Shaolanom)
+ok, content que j'ai pas eu trop de bug de lancement
+Merci pour vos tests
+
+pour les coquilles, je travaille dans notepad++ (genre de super bloc note) et donc j'ai pas les corrections orthographiques.
+
+S'il y a d'autres fautes, n'hésiter pas à me les signaler
+
+--- #85 · msg885146 · Mar 05 Oct 2010, 22:18 · Orq64 (Inahoori)
+Okay.
+
+Ici :
+[]
+
+> Rappel
+> Aptitudes Karaho : Main guérisseuse
+> Aptitudes Inaho : Génie logistique
+> Aptitudes Melanah : Colonisation
+> Aptitudes Mokona : Instinct prédateur
+> Aptitudes Shaolan : Symbiose
+
+Je mettrai aptitude au singulier, car chaque Ancien ne permet de développer qu'une aptitude.
+
+--- #86 · msg885226 · Mer 06 Oct 2010, 08:29 · Mac Gyver 9 (Shaolanom)
+ah oui^^
+
+corrigé
+
+Merci
+
+--- #87 · msg885421 · Mer 06 Oct 2010, 21:47 · Mac Gyver 9 (Shaolanom)
+Visiblement, l'adresse courte du site pose quelques problèmes pour certain utilisateur qui utilisent IE
+
+L'adresse complète du site est :
+
+http://ns11.freeheberg.com/~macgyver/650km/index.php
+
+Vous aurez ainsi le favicon (icône dans les favoris), le titre de la page du site ainsi que quelques bugs en moins surtout avec IE. Sinon, c'est exactement le même contenu car l'adresse "courte" est juste une iframe de redirection.
+
+PS : pour ceux qui ont le script, ils ont un lien sur le jeu en dessous de troc avec l'adresse complète
+
+--- #88 · msg885440 · Mer 06 Oct 2010, 22:04 · sud (Disciple de Whakapapa)
+Pour info, l'icône n'apparaît pas sous IE mais qu'est-ce qui fonctionne sous IE, hein ?
+
+--- #89 · msg885452 · Mer 06 Oct 2010, 22:22 · Mac Gyver 9 (Shaolanom)
+ah oui tiens, j'avais pas vu
+
+en tout cas, ca fonctionne sous FF et Chrome
+
+Sans doute parce que mon icône est en 32*32 pixel et que IE ne le gère pas (16*16 max) A moins que c'est du au fond transparent de mon favicon. Faudrait que j'essaie de mettre un icône rien que pour ceux qui ont IE pour pas dégrader la qualité de celui pour FF ou chrome. Il doit y avoir moyen avec les commentaires conditionnel. Je regarderai ca demain

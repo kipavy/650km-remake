@@ -1,0 +1,59 @@
+# Cazas y puntos
+
+forum: Bugs
+source: http://forum.650km.com/index.php?topic=50080.0
+messages: 6 (captures lues : 2)
+
+--- #0 · msg638891 · Lun 26 Jan 2009, 18:32 · Qwas
+Hola. Bueno, mi bug es simple, aunque alomejor es un malentendido. He hecho como unas 4 cazas donde me han salido animales y los he vencido, el problema es que no me han dado puntos de aventura. Queria saber si se trata de un bug. Estoy seguro de no haverlos recivido, pues necesito un numero determinado de puntos de aventura y sabia cuantos me faltaban, y despues de la caza me seguian faltando los mismos (me explico. Si me faltan 20 puntos de aventura antes de las cazas, despues de las cazas donde me tendrian que haver dado puntos me seguian faltando aun 20 puntos, por eso se que no me los han dado). Pense que alomejor era un fallo temporal de la pagina y que mas tarde se me darian, pero esto me paso a las 12 hora española y hasta ahora nada...
+
+Muchas gracias.
+
+P.D: Ahora mismo me acaba de pasar. Nose si hay animales que no dan puntos o como va. A continuacion copiare el reporte:
+
+-Lucha contra un(a) tarántula
+Características del animal
+Ataque : 10 - Vida : 20
+
+Sus características antes del combate
+Ataque : 16 - Defensa : 20attaque
+
+Su ataque le ha costado 8 punto(s) de vida al animal
+El animal ataca con una potencia de 6 (No sufre ningún daño, ha evitado el ataque)
+Trata de atacarlo pero lamentablemente no consigue herirlo
+El animal ataca con una potencia de 7 (No sufre ningún daño, ha evitado el ataque)
+Su ataque le ha costado 5 punto(s) de vida al animal
+El animal ataca con una potencia de 8 (No sufre ningún daño, ha evitado el ataque)
+Su ataque le ha costado 12 punto(s) de vida al animal
+
+El animal ha muerto, gana el duelo
+Su salud es de 91% al acabar el combate
+Buena caza recupera 1 unidad(es) de carne
+
+--- #1 · msg638965 · Lun 26 Jan 2009, 19:39 · elliotte (Shaolanana)
+¡es que todos los animales no dan puntos de aventura! no es tan facil tenerlos
+mira, a cada vez te dicen lo que ganas. en el combate que has pusto pone al final :
+
+[Citation de: Qwas le Lun 26 Jan 2009, 18:32]
+
+> El animal ha muerto, gana el duelo
+> Su salud es de 91% al acabar el combate
+> Buena caza recupera 1 unidad(es) de carne
+
+¡¡eso significa que ese animal te ha dado 1 carne y nada más!!
+
+para tener esos puntos de aventura, lo mejor son los minijuegos.
+
+--- #2 · msg638969 · Lun 26 Jan 2009, 19:42 · Qwas
+Ok, muchas gracias. Esque me extrañaba y habia pensado algo de eso, pero mejor preguntar.
+
+Muchas gracias.
+
+--- #3 · msg638982 · Lun 26 Jan 2009, 19:56 · rafaboniar
+hay animales que dan bastantes puntos, la termita da 5, yo siempre la cazo en las ruinas
+
+--- #4 · msg639087 · Lun 26 Jan 2009, 21:10 · elliotte (Shaolanana)
+si pero las ruinas son peligrosas, te pueden atacar unos animales muy potentes...
+
+--- #5 · msg639147 · Lun 26 Jan 2009, 22:03 · Disruption
+Yo solo he estado una vez en coma en todo lo que tengo el personaje, y fue por un oso que me salió en las ruinas, así que no es un sitio aconsejable, y menos al principio XDDDD

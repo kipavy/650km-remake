@@ -1,0 +1,97 @@
+# mode pause
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=16220.0
+messages: 18 (captures lues : 7)
+
+--- #0 · msg290349 · Jeu 11 Oct 2007, 10:44 · bucephale
+BOnjour,
+
+depuis quelques temps à chaque fois que je me connecte au site je suis en mode pause. Alors que je ne m'y suis pas mis ...
+aujourd'hui impossible de jouer : je n'ai plus d'energie alors que d'habitude ça ne change rien ... je récupère de l'energie comme si je n'était pas connecté ...
+
+--- #0 · msg290856 · Jeu 11 Oct 2007, 20:50 · grenouille59170 (Inahoderi)
+bonsoir aujourd'hui j ai du changé 2 fois de mot de passe le première ete le même que le jour de l inscription ;cet après midi en voulant me connecte; login et mot de passe incorrecte, j ai du refaire la demande
+1h00 plus tard rebelotte alors qu'il était entrant et retenu ;que se passe t'il? quelqu'un peut il me renseignée d'avance merci
+
+--- #0 · msg296851 · Sam 20 Oct 2007, 12:29 · koke (Inahoori)
+Bonjour amis développeurs et modérateurs ! (même les gentils ptis joueurs qui vont lire ce messages bien sûr ! )
+
+Bon alors voilà le pti problème que j'viens de rencontrer :
+
+J'me baladais tranquillement sur mon île en 'mode chasseur' quand j'ai affronter la terrible bête du nom de 'loup'... Jusque là rien d'anormal sauf que j'ai quand même pris un screen pour vous expliquer !
+
+[image http://img530.imageshack.us/img530/6820/sanstitre1wu7.jpg]
+
+Comme vous avez pu le constater j'ai GAGNÉ l'affrontement
+
+Mais il me reste 0% de santée !! (mais j'ai quand même gagné hein ! )
+
+Et en revenant sur le jeu bin j'étais dans le coma ! Alors est-ce normal ? un manque de chance ou bien quelque chose d'autre?
+
+Merci d'avoir pris le temps de lire mon ti' problème
+
+--- #1 · msg290355 · Jeu 11 Oct 2007, 10:50 · loulou2110 (Inahoderi)
+Pour l'énergie c'est normal il n'y a pas eu de MAJ depuis hier en fin de journée.
+Pour le mode pause, là je ne peut pas t'aider...
+
+--- #1 · msg290997 · Jeu 11 Oct 2007, 23:45 · rapadonf (Major Geek)
+il doit y avoir des interventions sur les serveurs et la bdd de l'heure précédente à du être rechargeé je suppose
+
+--- #1 · msg296853 · Sam 20 Oct 2007, 12:32 · Almikki (Miss Pingouin)
+Bein si je dis pas de bêtise, tu as vécu une situation plutôt insolite : tu as tué le loup, mais il t'a tué aussi... Tu récupères donc bien ce que tu peux sur la carcasse, mais étant à 0% de vie, bein t'es mort ^^ donc coma
+
+--- #2 · msg296854 · Sam 20 Oct 2007, 12:36 · koke (Inahoori)
+bin ça ouai j'avais bien vu
+
+Mais j'attends d'autres réponses pour savoir si c'est vraiment normal .. (Or nOt !! )
+
+Parce que si j'suis mort bin j'récupère rien !! mais si j'récupère c'est que j'suis pas mort ! Or j'suis mort !!
+
+Enfin bref , j'attends de voir mais merci pour ta réponse
+
+--- #2 · msg300295 · Ven 26 Oct 2007, 17:34 · Looping ([Mokona ModerA-Team])
+Des nouvelles ?
+
+Si pas de nouvelles d'ici une semaine, je le considèrerai comme résolu.
+
+--- #2 · msg300297 · Ven 26 Oct 2007, 17:36 · Looping ([Mokona ModerA-Team])
+Des nouvelles ?
+
+Si pas de nouvelles d'ici une semaine, je le considèrerai comme résolu.
+
+--- #3 · msg296902 · Sam 20 Oct 2007, 14:12 · jef91 (Shaolanom)
+C'était quoi tes caractéristiques en défense? parce que tu perdais plus de vie que l'attaque de l'animal...
+
+--- #4 · msg296903 · Sam 20 Oct 2007, 14:15 · Looping ([Mokona ModerA-Team])
+Il y a des armes qui donnent des points négatifs en défense. Donc si il était à -4 en défense et que l'attaque du loup est de 2, alors il perd 6 points de vie.
+
+--- #5 · msg296954 · Sam 20 Oct 2007, 16:19 · koke (Inahoori)
+j'étais à 4 de défense comme indiqué sur la screen !!
+Enfin j'voulais juste signaler que ce que j'ai vécu est super rare
+
+Et puis si ce n'est pas un bug, désolé du post posé au mauvais endroit !!
+
+--- #6 · msg296961 · Sam 20 Oct 2007, 16:32 · Looping ([Mokona ModerA-Team])
+A vrai dire, je ne sais pas si c'est un bug, ou si c'est un cas particulier non prévu.
+
+--- #7 · msg296965 · Sam 20 Oct 2007, 16:37 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+Le truc qui est bizarre, c'est que étant à 0% de santé, il n'aurait pas du pouvoir faire sa dernière attaque...
+
+--- #8 · msg296990 · Sam 20 Oct 2007, 17:49 · PhilouZ (Graphiste de 650km)
+L'ultime assault du guerrier en tombant ?
+
+j'avais ma lance dans les bras et le loup est venu s'empaler dessus pendant ma chute ?
+
+--- #9 · msg297168 · Sam 20 Oct 2007, 21:58 · Ayana (Phi-Karaho)
+Renomme ton personnage Schrödinger [http://fr.wikipedia.org/wiki/Chat_de_Schr%C3%B6dinger]
+
+--- #10 · msg297196 · Sam 20 Oct 2007, 22:43 · koke (Inahoori)
+@PhilouZ : dans ce cas j'me sens vachement supérieur
+
+Et j'suis trés content d'avoir découvert un aspect du jeu trés étrange et peu être bien non-prévu ! =D
+
+On va entendre parler de moi chez Omegames!
+
+--- #11 · msg300516 · Ven 26 Oct 2007, 23:49 · Culass (Shaolanom)
+Non moi aussi ça m'est déjà arrivé ce cas de figure... mais bon je l'ai pas signalé car je ne trouvais pas ça si étrange !!!

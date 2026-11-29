@@ -1,0 +1,106 @@
+# help! ça marche pas (douche sieste grattage)
+
+forum: Aide et foire aux questions (FAQ)
+source: http://forum.650km.com/index.php?topic=72187.0
+messages: 13 (captures lues : 1)
+
+--- #0 · msg965227 · Dim 06 Nov 2011, 22:45 · perdi (Shaolanana)
+bonjour
+je reviens après une très très longue absence (plusieurs mois) et j'ai retrouvé avec grande joie les petits naufragés mais mon bonheur a été de très courte durée:
+je gratte en vain mes tickets et je ne récupère ni ressources ni sachets ni PA
+j'accède à mon campement mais je ne peux pas me doucher ni faire la sieste
+j'ai tenté de réparer mon compte dans PROFIL et ça n'a rien changé
+pourtant je me ballade dans l'ile je mange et je récupère des objets
+suis je bête ou pas intelligente? ou les 2?
+que faire? merci d'avance
+
+--- #1 · msg965456 · Lun 07 Nov 2011, 20:19 · pagrette (Inahoori)
+[Citer]
+je ne récupère ni ressources
+Aucune ressource ? Normalement, tu gagne au moins 50 unités de quelque chose .. ?
+
+--- #2 · msg965522 · Lun 07 Nov 2011, 22:27 · perdi (Shaolanana)
+en fait, je viens de constater que ma page ne se met pas à jour au fur et à mesure de mes actions
+exemplons:
+je gratte mes 3 tickets, je vois 10 tissus 1 sachet de thé et x PA
+mais je vois toujours marqué que je peux gratter mes 3 tickets
+je m'équipe d'un appat, j'utilise l'appat, j'ai tué un loup qui me donne des PA, mais je vois dans les objectifs en bas de page que je n'ai pas plus de PA
+J'ai cliqué plusieurs fois sur actualiser mais ça n'a rien changé
+pat contre, si je me déconnecte puis que je reviens sur mon naufragé, alors je constate que je n'ai plus de tickets à gratter et que j'ai botenu les PA du loup que j'ai tué
+le bug semble venr de chez moi pourquoi
+je suis pas assez calée pour comprendre ce qui se passe dans les entrailles de "compiouteur"
+help donc
+
+--- #3 · msg965524 · Lun 07 Nov 2011, 22:31 · Krisx
+Ah, on touche peut-être la solution du doigt !
+
+Essaye Ctrl+F5 sur les pages où l'affichage ne te semble pas correct, et dis-nous si ça change quelque chose
+
+--- #4 · msg965527 · Lun 07 Nov 2011, 22:37 · perdi (Shaolanana)
+je dois aller me coucher mais dès demain soir j'essaie et je rends compte du résultat
+merci d'avance et bonne nuit
+
+--- #5 · msg966614 · Ven 11 Nov 2011, 17:41 · Krisx
+Perdi ?
+Ça t'a aidé ?
+
+--- #6 · msg967276 · Dim 13 Nov 2011, 23:47 · perdi (Shaolanana)
+yes yes yes mais euh ! ctrl+F5 à chaque fois que je tapes sur une touche, c'est galère !! est que c'est à vie que je devrai faire ça ????
+
+--- #7 · msg967986 · Mer 16 Nov 2011, 22:56 · perdi (Shaolanana)
+et quoi t'est ce que c'est il qu'on gagne quand on a tapé "CTRL + F5" 375.000 fois ?
+non sérieux, c'est devenu pas marrant du tout
+et mes autres naufragés c'est idem
+est ce pour me punir de vous avoir lachement abandonnés pendant plusieurs mois? lol
+quequ'un a t il trouvé un moyen de m'aider? merci
+
+--- #8 · msg968075 · Jeu 17 Nov 2011, 15:42 · vlin
+bonjour perdi,
+
+oui ça doit pas être marrant
+
+normalement ctrl + F5 vide ton cache je pense
+
+sinon réessaie de vider le cache de ton navigateur
+Sur Firefox :
+historique
+Supprimer l’historique récent
+effacer
+
+Sur IE7
+Outils
+Options internet
+Onglet “Général”
+Supprimer
+En bas,supprimer (cocher la case)
+ok
+
+il peut y avoir des fois quelques variantes selon version que l'on a
+
+et en utilisant un autre navigateur,ça ne changerait rien?
+
+heu
+
+et sur d'autres jeux tu as essayé,ça va?
+tu n'as que ce problème ici?
+
+--- #9 · msg968761 · Dim 20 Nov 2011, 13:13 · perdi (Shaolanana)
+problème que sur 650 km
+j(essaie ce que tu préconises et on verra
+en tout cas, merci d'avance
+
+--- #10 · msg969169 · Mar 22 Nov 2011, 05:11 · perdi (Shaolanana)
+résultat RAS
+et moi MARRE
+je vais faire des dévotions et continuer à tpat
+
+--- #11 · msg969170 · Mar 22 Nov 2011, 05:23 · perdi (Shaolanana)
+oups! mes doigts ont fait un noeud, je reprends:
+
+résultat RAS
+et moi MARRE
+je vais faire des dévotions et continuer à taper CTRL+F5 mais si qqu'un a une lumineuse idée je suis oreneur
+merci
+
+--- #12 · msg969331 · Mar 22 Nov 2011, 22:26 · Krisx
+Euh, tu as utilisé un autre navigateur et le problème persiste ? Oo

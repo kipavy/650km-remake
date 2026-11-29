@@ -1,0 +1,124 @@
+# £ [En cours de résolution] Teletransportation et retour au camp
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=15514.0
+messages: 13 (captures lues : 2)
+
+--- #0 · msg282872 · Sam 29 Sep 2007, 00:46 · shadok (Shaolanom)
+salut j'ai lu un peut partout et j'ai pas vu le bug qui vient de m'arriver donc op je signal !
+après la mise a jour (environ 00H20) je me suis rendu de mon campement en C3 sur shaolan dans la barrière de corail en D1 (arrivé sur place il me restait 85% de fatigue à utiliser) je lance une chasse au bebete marine pour trouver des fugus demandé pour mes objectifs de passage de niveau la chasse marche et je tombe sur un narval (gentil comme bebete ) je la tue sans problème et lorsque je clique sur retour je me retrouve teletransporté sur ma case de campement (toujours C3) et ma fatigue est remonté a 100%
+en plus lors de mon retour au campement j'ai chopé une fievre pour 15 heures
+voila j'espère que j'ai été assez descriptif pour que ça vous renseigne un peut sur la nature du bug !
+je sais pas si ça a rapport avec le bug mais quand je suis retourné a la barrière de corail et que j'ai refait des chasses sur 9 tentatives de chasse aucune na été fructueuse !
+ciao A+ et bon courrage ;-)
+
+--- #1 · msg282891 · Sam 29 Sep 2007, 01:11 · Looping ([Mokona ModerA-Team])
+J'ai eu plus ou moins pareil.
+
+En fait, je voulais aller de E5 en B4 (sur Mokona) à 0h30. Premier déplacement ok (E5-->D5). Puis après le site à ramé. J'avais beau cliquer pour me déplacer, etc, ça bougeait pas. Je me suis déconnecté, j'ai réessayé plusieurs fois sans succès. Puis ça a marché. Donc j'ai continué mes déplacements (D5-->B4) puis j'ai chassé l'animal marin 8 fois. Et en revenant à 1h05, j'étais en A4 avec 95% d'énergie.
+
+Donc si je décortique bien, tout ce que j'ai fait entre le moment où ça a ramé, et le refresh de 1h, ça n'a pas été comptabilisé. Donc il en était resté avec l'état: case D5, 95% de fatigue en mémoire, il m'a fait 3 déplacements que j'avais 'envoyé' quand ça ramait et m'envoyer en A4 avec le nouvel état: 80% de fatigue.
+
+Tout ce que j'ai fait entre la case D5 bloquée et la case A4, il n'en a pas tenu compte. Par contre, les flèches que j'ai utilisées ont été décomptées, donc je suppose que les résultats de mes chasses ont été comptabilisés, mais ça je peux pas le jurer.
+
+Je sais que c'est pas très clair, mais c'est assez difficile à analyser.
+
+--- #2 · msg282905 · Sam 29 Sep 2007, 01:41 · Tantar
+meme chose pour moi...
+
+J'étais aller me laver à la plage......
+
+Et a une heure retour au camp aussi dsale qu'avant et malade...
+
+Et bien sur j'ai pas réussit a récupérer mon niveau de propreté....
+
+--- #3 · msg282926 · Sam 29 Sep 2007, 02:12 · ghisou (Shaolanana)
+idem, par contre je ne sais plus où je suis allée sur les alentours de 0Hpas beaucoup
+j'ai utilisé mes 100% d'énergie en tout cas
+je reviens jouer un peu avant de me coucher et là retour au camp, énergie au maximum, mais pas d'autre douche
+et le pire dans tout ça, j'avais gratté mon ticket et gagné 3 sachets de thé, à tout hasard je vais jeter un oeil sur le même ticket, et au lieu de me dire que j'ai déjà joué, il me dit que j'ai perdu
+j'aimerais bien au moins récupéré mes sachets de thé s'il vous plait
+
+--- #4 · msg283015 · Sam 29 Sep 2007, 11:20 · Orq64 (Inahoori)
+C'est un bug déjà signalé depuis un bon moment, les amis (je compatis, j'en ai aussi été victime cette nuit et j'ai attrapé seulement de l'asthme).
+http://forum.650km.com/index.php?topic=11280.msg236888#msg236888
+Ce bug a par la suite été repris plusieurs fois sous d'autres topics.
+
+A votre décharge, il est vrai que tous ces topics figurent dans la section des bugs résolus, alors que visiblement ils ne le sont pas...encore.
+
+Une petite suggestion à ce sujet. Dans le chapitre des bugs (résolus comme non résolus), ne pourrait-il pas y avoir des sous-chapitres pour ranger ces bugs par thème afin de les retrouver plus facilement ?
+Il y en a déjà 3 pages d'un côté et 7 pages de l'autre et c'est difficile de s'y retrouver.
+
+Merci au modo qui nous donnera son avis.
+
+--- #5 · msg283069 · Sam 29 Sep 2007, 12:47 · Lline (Bibliothécaire)
+Bah... dans l'absolu, pourquoi pas, mais les gens ne regardent déjà pas si le bug a été signalé avec une seule section, alors imagine avec 5 ou 10...
+
+--- #6 · msg283218 · Sam 29 Sep 2007, 16:40 · shadok (Shaolanom)
+desolé ! j'avoue pas avoir été regardé dans les bugs résolus ! alors que j'ai regardé les autres tous un par un !!
+en même temps vu qu'il venais de ce produire j'ai pas pensé qu'il était résolu, forcement !
+m'enfin bon je suis desolé pour le message supplémentaire ! mais en même temps si je l'avais pas signaler les créateurs du jeu aurais pas pus savoir que le bug se reproduisais de nouveau !
+cela dit ! en réfléchissant un peut je pense que le bug n'est rien d'autre qu'un bug de surcharge des serveurs car a priori tout le monde a eu le problème a peut près au même moment ! et c'est un moment ou le serveur est charger comme une bourrique ! du a la mise a jour de 00H00
+ce bug avait disparue je pense en même temps que la mise a jour ce faisais a 1h ! vu qu'il était plus tard moins de connecter donc pas de surcharge du serveur !
+dite moi ce que vous pensez de cette idée !
+ciao A+
+
+--- #7 · msg283251 · Sam 29 Sep 2007, 18:17 · Orq64 (Inahoori)
+[Citation de: shadok le Sam 29 Sep 2007, 16:40]
+
+> en réfléchissant un peut je pense que le bug n'est rien d'autre qu'un bug de surcharge des serveurs car a priori tout le monde a eu le problème a peut près au même moment ! et c'est un moment ou le serveur est charger comme une bourrique ! du a la mise a jour de 00H00
+
+Je ne sais pas si le problème vient d'une surcharge du serveur, laissons les dévs s'en occuper.
+
+[Citation de: shadok le Sam 29 Sep 2007, 16:40]
+
+> ce bug avait disparue je pense en même temps que la mise a jour ce faisais a 1h ! vu qu'il était plus tard moins de connecter donc pas de surcharge du serveur !
+
+Faux, ce problème existait alors même que la MAJ était à 1 h. Plusieurs topics en témoignent.
+
+--- #8 · msg283423 · Dim 30 Sep 2007, 00:25 · shadok (Shaolanom)
+citation : Faux, ce problème existait alors même que la MAJ était à 1 h. Plusieurs topics en témoignent.
+
+bah alors c'est pô ça ! dommage ça aurais été plus simple pour les développeurs !
+bon courrage au admin pour les bugs et pour la suite du jeu !
+
+ciao A+
+
+--- #9 · msg284936 · Mar 02 Oct 2007, 13:07 · Buffy_Angel (Shaolanana)
+je deplace mon topic ici, meme si mon bug est un peu different : je suis retournee a la case ou j'etais avant que le site ne rame
+
+bonjour
+
+hier soir j'ai eu un mal de chien a 23h00 pour retourner a mon campement (4 deplacements) à partir du crash sud.
+le site etait extremement long.
+J'ai reussi en 30 minutes environ, ainsi que me laver et boire.
+
+et quelle surprise ce matin de me retrouver comme hier au crash sud comme si les deplacements n'avaient pas eut lieu. De plus l'hygiene et la soif sont revenues comme si je ne les avait pas utiliser.
+
+voila juste pour que vous soyez au courant
+
+bonne journee
+buffy
+
+--- #10 · msg285426 · Mer 03 Oct 2007, 01:05 · X_Polux_X (Inahoori)
+Problème un peu simillaire pour moi aussi :
+A 00h50 environ, Je pars de D6 sur Inaho pour aller en F6 (pour accepter 2 trocs...) puis en G7 (pour en accepter 2 autres...), jusque là, pas d'embrouille... Ensuite je décide d'aller en F8 mais... POUFFF !!!
+Je me suis retrouvé en C7 (allléllluuuilllaaaa)
+J'ai vérifié dans mon arbre des aptitudes et je n'ai pas mis suffisament de points dans "Téléportation" et "Maitrise Mentale" pour pouvoir aller aussi loin avec seulement 5% d'énergie...
+
+Je m'en remet donc à vous !!!!
+
+@ bientôt merci d'avance
+
+Polux
+
+Edit : En plus je me suis chopé une VILAINE diarrhée à l'issu de ma téléportation...
+
+--- #11 · msg285462 · Mer 03 Oct 2007, 08:50 · ingridb (Inahoderi)
+pareil pour moi et les deux perso dont je m'occupe, le hic c'est que j'ai chopé une tuberculose pour 41h avec ce bazard !!
+
+--- #12 · msg285479 · Mer 03 Oct 2007, 09:46 · kermit29 (Shaolanom)
+C'est relativement étrange pour moi également. J'attendais patiemment minuit pour pouvoir finir mes objectifs, et m'envoler vers le niveau 16.Une fois cette heure passée, les objectifs terminés, je quitte donc le niveau 15, nouveaux objectifs, c'est reparti pour un tour !
+Vers 1h20....je me retrouve dans mon campement, avec une petite maladie, 100% d'énergie, et...je suis au niveau 15, avec les objectifs de mon niveau 16 !
+(Bon, en contrepartie, j'ai reparti 6points d'aptitudes)
+C'est pas vraiment gênant, mais je voulais tout de même le dire

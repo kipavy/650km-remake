@@ -1,0 +1,157 @@
+# bug déplacement sur l'ile depuis lamise à jour du 1/10
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=43713.0
+messages: 27 (captures lues : 1)
+
+--- #0 · msg569141 · Jeu 02 Oct 2008, 07:15 · versatyl (Inahoderi)
+Bonjour,
+
+je ne sais pas si c'est le cas de d'autres personnes,
+mais je ne peux plus me déplacer sur l'ile depuis la mise à jour du 1/10
+je ne sais pas si ça a vraiment un rapport mais est-ce quelqu'un peut venir à mon aide
+le problème se produit sur mes deux comptes versatyl et tatween.
+
+merci d'avance pour votre aide !!!!
+
+--- #1 · msg569146 · Jeu 02 Oct 2008, 07:28 · Elli6
+J'ai le même problème.
+Je ne peux pas me déplacer et je ne peux rien ramasser.
+
+Y a-t-il une solution ?
+
+Merci
+
+--- #2 · msg569155 · Jeu 02 Oct 2008, 07:31 · Angie (Shibari d'Enfer)
+essayez de vider le cache ?
+ça marche bien chez moi
+
+--- #3 · msg569187 · Jeu 02 Oct 2008, 08:43 · mamy2 (Inahoori)
+meme chose je peut rien faire
+
+--- #4 · msg569189 · Jeu 02 Oct 2008, 08:47 · Angie (Shibari d'Enfer)
+même après avoir vidé le cache ?
+
+--- #5 · msg569191 · Jeu 02 Oct 2008, 08:50 · mamy2 (Inahoori)
+je ne sais pas faire
+
+--- #6 · msg569200 · Jeu 02 Oct 2008, 09:05 · Angie (Shibari d'Enfer)
+sous firefox > quelquechose comme options / effacer mes traces
+sous Iexplorer > outils / options internet / général / historique de navigation
+
+à peu près comme ça
+
+--- #7 · msg569255 · Jeu 02 Oct 2008, 10:17 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Est ce que le module javascript est activé sur vos navigateurs ? Quel navigateur utilisait vous ?
+
+--- #8 · msg569268 · Jeu 02 Oct 2008, 10:48 · dematbreizh
+les déplacements sont devenus comme les actions: cliquez une fois et attendez une minute!
+
+--- #9 · msg569273 · Jeu 02 Oct 2008, 10:54 · Syl (Inahoderi)
+[Citation de: YaPaDeSouci le Jeu 02 Oct 2008, 10:17]
+
+> Est ce que le module javascript est activé sur vos navigateurs ? Quel navigateur utilisait vous ?
+
+Pour moi :
+Javascript activé et j'ai essayé sous IE et Firefox : même résultat....
+Ca ne le fait pas à chaque fois mais quand ça arrive, c'est assez...perturbant !
+
+--- #10 · msg569275 · Jeu 02 Oct 2008, 10:57 · Aerith Gainsborough (Phi-Karaho)
+suis obligee d'actualiser la page apres chaque action / deplacement pour en avoir le resultat, depuis egalement la MAJ
+
+Navigateur Opera Version 9.27
+Java active
+
+--- #11 · msg569441 · Jeu 02 Oct 2008, 14:33 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Vous avez la petite image "veuillez patienter" qui apparait après le clic ? Vous attendez que cette image ait disparu ?
+
+--- #12 · msg569443 · Jeu 02 Oct 2008, 14:34 · keleanash
+[Citation de: YaPaDeSouci le Jeu 02 Oct 2008, 10:17]
+
+> Est ce que le module javascript est activé sur vos navigateurs ? Quel navigateur utilisait vous ?
+
+Quelqu'un aurait-il des conseil pour le navigateur " Safari " je ne peux ni me deplacer ni faire une action. Firefox ne marche pas sur mon ordi et Internet Explorer est vraiment lent.
+
+--- #13 · msg569446 · Jeu 02 Oct 2008, 14:37 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Il ne m'est pas possible de tester sous Safari donc si vous avez ce navigateur il est possible que cela pose des problèmes. Tu peux essayer avec Chrome s'il existe sur ton système.
+
+--- #14 · msg569450 · Jeu 02 Oct 2008, 14:41 · Syl (Inahoderi)
+[Citation de: YaPaDeSouci le Jeu 02 Oct 2008, 14:33]
+
+> Vous avez la petite image "veuillez patienter" qui apparait après le clic ? Vous attendez que cette image ait disparu ?
+
+Non, il n'y a rien qui se passe quand on clique...C'est comme-ci on ne cliquait pas (je ne sais pas si c'est bien clair comme explication !)
+
+--- #15 · msg569453 · Jeu 02 Oct 2008, 14:43 · Evolena (Phi-Karaho)
+Alors, il faut que tu commences par "mettre à jour les CSS" (les feuilles de style, qui contiennent la nouvelle image d'attente), en faisant CTRL-R (du moins, sous Firefox).
+Au moins j'ai appris quelque chose hier ^^
+
+--- #16 · msg569455 · Jeu 02 Oct 2008, 14:46 · Syl (Inahoderi)
+C'est ce que je fais Evolena !
+
+Mais ça reste tout pareil...Mais je précise bien que ça ne le fait pas à chaque fois...
+
+--- #17 · msg569459 · Jeu 02 Oct 2008, 14:48 · Evolena (Phi-Karaho)
+Ca arrive souvent que mon premier clic sur l'icône d'action ou la flèche de déplacement ne marche pas. Tous les suivants sont OK par contre. C'est comme ça pour toi ?
+
+--- #18 · msg569469 · Jeu 02 Oct 2008, 14:58 · keleanash
+[Citation de: YaPaDeSouci le Jeu 02 Oct 2008, 14:37]
+
+> Il ne m'est pas possible de tester sous Safari donc si vous avez ce navigateur il est possible que cela pose des problèmes. Tu peux essayer avec Chrome s'il existe sur ton système.
+
+Merci PhilouZ pour ta reponse rapide.
+Je vais essayer.
+
+--- #19 · msg569625 · Jeu 02 Oct 2008, 18:31 · versatyl (Inahoderi)
+j'ai vidé le cache, mes traces et tout et tout!!!
+rien de différent de ce matin ou d'hier soir
+ça me fait comme je sais plus qui qui a marqué:
+
+Non, il n'y a rien qui se passe quand on clique...C'est comme-ci on ne cliquait pas (je ne sais pas si c'est bien clair comme explication grin !)
+
+de plus maintenant que j'ai actualisé ma page , je me suis fait virer du site, je me reconnecte et j'ai toute ma page d'accueil qui est en "vrac"
+j'essaye de me deplacer et là le reve ça fonctionne !!!
+
+merci
+
+--- #20 · msg569659 · Jeu 02 Oct 2008, 18:58 · bbbbbb
+je suis mauricette9729
+j'ai exactement le même problème depuis hier-j'ai vidé l'historique d'Internet Explorer, je fais CTRL+R, ca active uniquement la rotation du E de l'explorateur.mais rien ne se passe........
+De rage, j'allais tout fermer quand je me décide à n'utiliser qu'un seul onglet pour internet et là le miracle : =)j'ai enfin pu me déplacer................ Mais comme il y avait en memoire 2 tentatives de déplacements précédents, je ne suis pas arrivée sur la case désirée...............
+et maintenant , :'(plus rien à faire pour en repartir.......je suis désespérée, il va mourir mon petit bonhomme
+
+--- #21 · msg569671 · Jeu 02 Oct 2008, 19:09 · bbbbbb
+ben je reviens, j'ai corriger les erreurs comme préconisé, je clique pour me déplacer et là miracle, ça marche...............j'espère que ça va tenir......j'ai pu me baigner miracle!!!!!!!!!!!!!!!!!
+
+--- #22 · msg569672 · Jeu 02 Oct 2008, 19:11 · bbbbbb
+et toc , ça ne marche plus, si je dois me déconnecter tout le temps, je vais abandonner!!!!!!!!!dommage, j'aimais bien ce jeu
+
+--- #23 · msg569886 · Jeu 02 Oct 2008, 21:55 · cerisefraiche (Phi-Karaho)
+Tous ces problèmes viennent du contrôle ActiveX qui doit s'éxecuter automatiquement sur le site avec le navigateur par défaut de l'ordinateur.
+
+--- #24 · msg570064 · Ven 03 Oct 2008, 08:19 · Aerith Gainsborough (Phi-Karaho)
+en fait le probleme n'est pas systematique
+tantot la petite animation veuillez patienter apparait, tantot non
+par contre pour les deplacement, jamais je ne l'ai eue Oo
+
+ctrl+R ou ctrl+F5 me font rechercher ma page et donc valider mon action, mais cela recommence a l'action suivante
+hier soir par contre j'avais bien l'animation, ce matin plus rien
+
+l'animation sous IE par contre (version 6) fonctionne, c'est a rien y comprendre ...
+
+/edit
+ah si, sous IE l'animation apparait aussi lors des deplacements
+
+/edit 2
+Fonctionne aussi sous FF V 2.0.0.15
+par contre le jeu est tres lent (ca viens peut etre du navigateur)
+
+donc le probleme viendrait d'opera chez moi, mais j'ai beau regarder, je vois pas quelles options rentrent en compte
+
+--- #25 · msg570066 · Ven 03 Oct 2008, 08:20 · mamy2 (Inahoori)
+toujour pareil peut rien faire
+
+--- #26 · msg571437 · Sam 04 Oct 2008, 18:32 · Aerith Gainsborough (Phi-Karaho)
+up ?
+une reponse ?
+qq chose ?

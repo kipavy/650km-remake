@@ -1,0 +1,1643 @@
+# [649km] - Le jeu - partie 23
+
+forum: 649km
+source: http://forum.650km.com/index.php?topic=73634.0
+messages: 124 (captures lues : 3)
+
+--- #0 · msg1026632 · Mar 15 Jan 2013, 03:26 · Gaelfe
+[image http://img46.imageshack.us/img46/8203/4056finfonddeluniverswa.jpg] [http://imageshack.us/photo/my-images/46/4056finfonddeluniverswa.jpg/]
+
+*PARTIE 23*
+
+Calendrier des journées
+[Citer]
+- jour 1: Mardi 15 janvier - 7h00 : Dé 3
+- jour 2: Mercredi 16 janvier - 7h00 : Dé 5
+- jour 3: Jeudi 17 janvier - 15h00 : Dé 1
+- jour 4: Vendredi 18 janvier : Dé 6
+- jour 5: Samedi 19 janvier - 12h00 : Dé 2
+- jour 6: Dimanche 20 janvier : Dé 4
+- jour 7: Lundi 21 janvier - 7h00 : Dé 1 (Thursday : n'oublie pas d'inscrire le jour! )
+- jour 8: Mardi 22 janvier - 5h30 : Dé 5
+- jour 9: Mercredi 23 janvier - 7h00 : Dé 6
+- jour 10: Jeudi 24 janvier : Dé 3
+- jour 11: Vendredi 25 janvier - 1h15 : Dé 4
+- jour 12: Samedi 26 janvier Dé 2
+- jour 13:
+- jour 14:
+- jour 15:
+- jour 16:
+...
+Tableau des statuts
+[image http://img825.imageshack.us/img825/2841/tableau649.jpg] [http://imageshack.us/photo/my-images/825/tableau649.jpg/]
+
+Liste des joueurs
+[Citer]
+1- Bing - joueur 1
+2- Kris14 - joueur 2
+3- Thursday - joueur 3
+4- Beru007 - joueur 4
+5- John D'oh - joueur 5
+6- Gwena - joueur 6
+7- dine72 - joueur 7
+8- dodo61 - joueur 8
+9- dedeland90 - joueur 9
+10- Esmeralda - joueur 10
+11- Annonyme - joueur 11
+12- Nad - joueur 12
+
+[Citer]
+Evènements particuliers
+- Jour 9: Dine72 double sa journée (Répertorier les espèces locales et chasser le Tarnouille)
+- Jour 10 : Thursday double sa journée (Réaliser une Comédie musicale et Creuser une tombe)
+- Jour 11 : Kris14 double sa journée (Bâtir un village)
+- Jour 12 : Dine72 vole la journée de Dodo61 (Réfléchir eau courante) et se présente comme chef
+
+Dine72 gagne la partie le douzième jour!
+
+--- #1 · msg1026633 · Mar 15 Jan 2013, 03:38 · Gaelfe
+Liste des Tâches
+[Citer]
+-"0.0.0" Compter ses orteils (CTO) > Apporte 0 PC
+-"0.0.0" Chanter I will survive (CTO) > Apporte 0 PC
+-"0.0.0" Contempler l'Infini (CTO) > Apporte 0 PC
+-"0.0.0" Faire un bouquet d' écorces de Floutzes (CT0) > Apporte 0 PC
+-"0.0.0" Réciter un poème à l'oreille de son voisin (CT0) > Apporte 0 PC
+-"1.0.0" Essayer de s'envoler (CT1) > Apporte 0 PC
+-"1.0.0" Prier la Super Patate Masquée (CT1) > Apporte 0 PC
+-"1.0.0" Se créer une combinaison spatiale chic et distinguée (CT1) > Apporte 0 PC
+-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+-"1.1.0" Croquer des pierres molles (CT1) > Apporte 1 PC
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"2.0.0" Tenter de fabriquer un émetteur céleste (CT2) > Apporte 0 PC
+-"2.0.0" Entreprendre de cartographier les lieux (CT2) > Apporte 0 PC
+-"2.0.1" Danser le Zbouiki-bouiki (CT2) > Apporte 0 PC + 1 PA
+-"2.1.0" Tricoter plein de trucs pour ne pas avoir froid (CT2) > Apporte 1 PC
+-"2.2.0" Cacher la poussière et les ordures (CT2) > Apporte 2 PC
+-"2.2.0" Se lancer dans la culture de plantes vernaculaires (CT2) > Apporte 2 PC
+-"3.0.0" Construire une échelle pour atteindre l'étoile la plus proche (CT3) > Apporte 0 PC
+-"3.1.0" Préparer un dîner presque parfait (CT3) > Apporte 1 PC
+-"3.1.0" Réfléchir à un moyen d'avoir l'eau courante (CT3) > Apporte 1 PC
+-"3.2.0" Réaliser une fresque murale (CT3) > Apporte 2 PC
+-"3.3.0" Se risquer à traire un Grakniuok (CT3) > Apporte 3 PC
+-"3.1.0" Ouvrir un atelier de relooking extraterrestre (CT3) > Apporte 1 PC
+-"4.0.0" Essayer de contacter la Terre avec un mégaphone géant (CT4) > Apporte 0 PC
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+-"4.1.0" Veiller amoureusement sur le sommeil de ses petits camarades (CT4) > Apporte 1 PC
+-"4.1.0" Élever des petits mioums (CT4) > Apporte 1 PC
+-"4.2.0" Tenter de rafistoler le drakkar (CT4) > Apporte 2 PC
+-"4.2.2" Offrir aux survivants une comédie musicale exceptionnelle (CT4) > Apporte 2 PC + 2 PA
+-"4.3.0" Commencer à bâtir un village (CT4) > Apporte 3 PC
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+[Citer]
+Légende
+En rouge: Vous sortez du campement pour chercher de quoi manger.
+En orange: Vous sortez du campement pour trouver un moyen de fuir cette île.
+En rose (hotpink): Vous sortez du campement pour améliorer votre quotidien.
+CT: Compétence de Travail.
+PC: Point de Compétence.
+PA: Point d'Action.
+Liste des Tâches Prestigieuses
+[Citer]
+-"8.2.1.1" Construire un vaisseau spatial végétal (8 actions oranges) > Apporte 2 PC + 1 PA
+-"8.2.1.2" Pratiquer le rodéo sur le dos d'un ver géant épineux (8 actions rouges) > Apporte 2 PC + 1 PA
+-"8.2.1.3" Réussir sa première opération de chirurgie esthétique sur un alien (8 actions roses) > Apporte 2 PC + 1 PA
+Liste des actions PA
+[Citer]
+- 2 PA: Obtenir un indice sur le métier d'un autre joueur (ne peut se faire après le jour 11)
+- 3 PA: Doubler sa tâche pour la journée
+- 3 PA: Échange de profession avec un joueur choisi
+- 4 PA: Annule un échange de profession
+- 4 PA: Voler la journée de quelqu'un (le post qui précède)
+- 4 PA: Le "paf" assomme un autre survivant et l'empêche de jouer pour deux journées
+
+--- #2 · msg1026634 · Mar 15 Jan 2013, 03:40 · Gaelfe
+Liste des Métiers
+Le Fermier Stellaire :
+- Se risquer à traire un Grakniuok (au moins 3 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 21 PC
+
+Le Hurleur Lyrique :
+- Réciter un poème à l'oreille de son voisin (au moins 1 fois)
+- Essayer de contacter la Terre avec un mégaphone géant (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+Le Danseur Etoile Paranoïaque :
+- Tenter d'éliminer un survivant (au moins 1 fois)
+- Offrir aux survivants une comédie musicale exceptionnelle (au moins 1 fois)
+- Avoir au moins 20 PC
+
+Le Bricoleur Lunatique :
+- Tricoter plein de trucs pour ne pas avoir froid (au moins 2 fois)
+- Construire une échelle pour atteindre l'étoile la plus proche (au moins 1 fois)
+- Creuser une tombe (au moins 1 fois)
+- Avoir au moins 21 PC
+
+Le Styliste Cosmique :
+- Se créer une combinaison spatiale chic et distinguée (au moins 1 fois)
+- Réciter un poème à l'oreille de son voisin (au moins 2 fois)
+- Avoir fait au moins deux actions PA
+- Avoir au moins 22 PC
+
+L'Etudiant en Sciences Oniriques :
+- Compter ses orteils (au moins 1 fois)
+- Se lancer dans la culture de plantes vernaculaires (au moins 1 fois)
+- Veiller amoureusement sur le sommeil de ses petits camarades (au moins 2 fois)
+- Avoir au moins 20 PC
+
+Le Chasseur de Chimères:
+- Essayer de s'envoler (au moins 2 fois)
+- Chasser un Tarnouille à crête verte (au moins 2 fois)
+- Avoir au moins 20 PC
+
+Le Chef Etoilé :
+- Chasser un Tarnouille à crête verte (au moins 1 fois)
+- Répertorier les espèces locales comestibles (au moins 2 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+L'Ethnologue Galactique :
+- Danser le Zbouiki-bouiki (au moins 1 fois)
+- Tenter de rafistoler le drakkar (au moins 1 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 25 PC
+
+Le Sculpteur de Comètes :
+- Réaliser une fresque murale (au moins 3 fois)
+- Avoir au moins 21 PC
+
+L'Inventeur victime du Syndrome du Démiurge :
+- Tenter de fabriquer un émetteur céleste (au moins 1 fois)
+- Creuser une tombe (au moins 1 fois)
+- Commencer à bâtir un village (au moins 1 fois)
+- Avoir au moins 24 PC
+
+L'Explorateur Casanier :
+- Avoir une majorité de tâches dans le campement
+- Avoir fait au moins deux actions PA
+- Avoir au moins 28 PC
+
+Le Joyeux Plombier :
+- Réfléchir à un moyen d'avoir l'eau courante (au moins 1 fois)
+- Danser le Zbouiki-bouiki (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+Le Flibustier Spatial :
+- Tenter de rafistoler le drakkar (au moins 2 fois)
+- Tenter de fabriquer un émetteur céleste (au moins 2 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 18 PC
+
+Le Bâtisseur de Futilités :
+- Réaliser une fresque murale (au moins 1 fois)
+- Tenter de rafistoler le drakkar (au moins 1 fois)
+- Tricoter plein de trucs pour ne pas avoir froid (au moins 2 fois)
+- Avoir au moins 19 PC
+
+L'Ingénieur Rêveur :
+- Essayer de s'envoler (au moins 1 fois)
+- Tenter de fabriquer un émetteur céleste (au moins 2 fois)
+- Réaliser une fresque murale (au moins 1 fois)
+- Avoir au moins 24 PC
+
+Le Compteur de Moutons:
+- Compter ses orteils (au moins 1 fois)
+- Veiller amoureusement sur le sommeil de ses petits camarades (au moins 2 fois)
+- Avoir au moins 22 PC
+
+Le Randonneur sur Voie Lactée :
+- Avoir une majorité de tâches faites hors campement
+- Avoir au moins 30 PC
+
+--- #3 · msg1026635 · Mar 15 Jan 2013, 06:01 · Gaelfe
+[image http://img818.imageshack.us/img818/2917/10009137ported39embarqu.jpg] [http://imageshack.us/photo/my-images/818/10009137ported39embarqu.jpg/]
+
+C’est en courant que Nad franchit les portes. Echevelée, transpirante, sa valise battant ses flancs au gré de sa folle course, elle arrive enfin près du petit groupe. Aussitôt, des applaudissements retentissent, des sifflements joyeux fusent et une pluie de confettis dorés se met à voltiger dans la pièce.
+
+Dans son costume en lycra orange, ses santiags en peau de zébu mordoré bien ancrées dans le sol, l’animateur du bulletin d’informations de la World International Cosmic TV se met à hurler d’une voix stridente :
+
+« Et voilà notre dernière gagnante !!! Juste à temps ! Acclamons-la encore une fois : pour Nad, hip hip hiiiiippp… »
+
+Un silence gêné répond au présentateur. Quelque part quelqu’un se racle la gorge. Un autre toussote discrètement. Nad regarde timidement le bout de ses escarpins à roulettes.
+
+L’animateur triture brièvement son col en plumes de paon, jette un coup d’œil à la caméra et reprend d’un ton allègre:
+
+« Chers amis de Terre et d’Outre-Terre, l’instant est historique !
+
+Voici les douze chanceux qui ont été tirés au sort pour participer à l’aventure la plus extraordinaire de cette décennie. Douze personnalités exceptionnelles qui ont pu bénéficier hier du programme instantané mis au point par les plus éminents scientifiques de notre galaxie. Ils ont eu une journée, je dis bien une journée toute entière, pour pouvoir étudier dans les moindres détails les subtilités du voyage spatial. Rien n’a été laissé au hasard : pilotage acrobatique, cuisine stellaire, géographie cosmographique, j’en passe et des meilleures !
+
+Et c’est aujourd’hui, oui aujourd’hui, que ces hommes et ces femmes surentrainés vont partir pour une fabuleuse aventure : atteindre enfin le Grand Rebord, l’ultime frontière entre notre Univers et … euh… celui d’à côté !
+
+Ah, cher public, quelle excitation ! Quelle épopée palpitante ! Quel merveilleux périple ! Quel… Ah, excusez-moi, on me fait signe que l’heure tourne et qu’il est temps pour nos valeureux voyageurs de gagner leur drakkar intergalactique.
+
+Mais avant de laisser ces intrépides aventuriers s’installer dans leurs cabines, adressons tous ensemble une prière pour la réussite de leur entreprise. »
+
+Dans un joyeux tohu-bohu, tout le monde commence à s’agiter. Chacun pose le doigt, la tentacule ou la tige métallique sur le nez, l’organe pédonculé ou le schmbloumf de son voisin. Le silence se fait enfin. Et légères comme une libellule martienne, les premières notes du Cantique Unique Universel Sacré s’égrènent dans les airs * :
+
+«♫ Super Patate, tu n'es pas
+De notre galaxie
+Mais du fond de la nuit
+(Patate Masquée)
+♪D'aussi loin que l'infini
+Tu descends jusqu'ici
+Pour sauver tous les hommes…♫
+
+Gloire à notre Sérénissime Tubercule ! »
+
+* Pour plus de simplicité, nous avons transcris ici la version française du Cantique Unique Universel Sacré. Vous pouvez obtenir les versions plutoniennes, vénusiennes et mercuriennes sur le canal 32 de votre traducteur astral. Pour les autres langages, veuillez adresser une demande au Comité pour la Pluralité des Langues et Borborygmes Cosmiques.
+
+--- #4 · msg1026636 · Mar 15 Jan 2013, 06:38 · Gaelfe
+[image http://img834.imageshack.us/img834/9980/drakkar02.png] [http://imageshack.us/photo/my-images/834/drakkar02.png/]
+
+Inutile de plonger dans les détails techniques, votre décollage s’est bien passé. Et le voyage se déroule parfaitement bien. Vous commencez à vous détendre un peu. Les conversations vont bon train et votre drakkar intergalactique commence à prendre son rythme de croisière.
+
+« Eh ! Quelqu’un a vu mon frisbee ? »
+
+« Vous connaissez l’histoire du Zblarge qui rencontre un hippopotame ? »
+
+« Alors elle va le voir et elle lui dit… »
+
+« J’peux finir la purée de Broufignolles ? »
+
+« Si j’appuie sur ce bouton vert là, ça fait quoi ? »
+
+[image http://img11.imageshack.us/img11/5323/megaexplosion.jpg] [http://imageshack.us/photo/my-images/11/megaexplosion.jpg/]
+
+Impossible de décrire ce qu’il vient de se passer. De toutes façons, vous savez bien ce que vous venez de vivre, n’est-ce pas ? Ou bien il va falloir penser à accroître votre consommation de nutriments essentiels au développement de la mémoire.*
+
+Bien, je vous mets sur la piste : une explosion, une odeur de cochon grillé, la désagréable sensation que l’on frotte votre corps avec de vieilles chaussettes en poils de zèbre…
+Et puis, l’atterrissage catastrophe sur cette minuscule planète. Planète non répertoriée dans l’Encyclopédie Omnisciente du Professeur Polins. A présent, il va vous falloir survivre et tenter de repartir. Et puis, comme vous n’êtes que des terriens et n’avez pas encore la sagesse des Gkurioms en matière d’autonomie, il faudra que vous élisiez un chef pour pouvoir vous organiser. Allez, au boulot !
+
+*Reportez-vous pour cela à l’excellent ouvrage du Grand Concile Pour la Santé Des Entités Vivantes Ou Assimilées : Bien manger sans dévorer mon voisin. .
+
+[image http://img201.imageshack.us/img201/9314/paysageos.jpg] [http://imageshack.us/photo/my-images/201/paysageos.jpg/]
+
+--- #5 · msg1026639 · Mar 15 Jan 2013, 08:00 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 1
+Était-il raisonnable de croire que cet atterrissage forcé au deçà de la destination prévue était une porte ouverte à une réalité différente que celle espérée. Quoi de mieux que de tenter en faire une force plutôt que de geindre sa situation.
+
+Après quelques minutes de désorientation, la passagère qu'elle était s’extirpa des décombres encore en feu et tout en vérifiant son enveloppe charnelle, comptait mentalement les passagers en vie. Il s’avérait que tous étaient sains et saufs, enfin l'espérait-elle, parce que rien ne disait que le crash de l'avion n'eusse altérer la raison de certains mais tels était les faits : tous vivaient plus ou moins.
+
+Pour fêter la vie, Esme, épicurienne de nature, s'en fut à la recherche de quelque chose à rôtir sur le feu encore en activité du crash pour que chacun retrouve si ce n'est des forces au moins un semblant de vie quotidienne autour d'un repas.
+
+S'avançant prudemment en dehors du périmètre vital, prenant au passage un bout de ferraille long et coupant comme arme, la voilà en chasse de nourriture.
+Une crête verte pointait au dessus d'un fourré attira la survivante et se mis en quête de le ramener sans se soucier de quel danger que ce soit. Chance ou pas, la voilà à trainer son trophée vers le point de chute de l'avion tout en chantant :
+
+♫ Super Patate, tu n'es pas
+De notre galaxie
+Mais du fond de la nuit
+(Patate Masquée)
+♪D'aussi loin que l'infini
+Tu descends jusqu'ici
+Pour sauver tous les hommes…♫
+
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+--- #6 · msg1026649 · Mar 15 Jan 2013, 08:20 · Nad (Shaolanana)
+Jour 1
+Complètement sonnée, Nad essaya tant bien que mal de se mettre debout. Cette terre hostile n'était vraiment pas idéale pour ses escarpins à roulettes.......Il lui faudrait enfiler au plus vite des chaussures plus confortables si elle arrivait à retrouver un jour sa valise.
+
+Mais avant tout, il fallait célébrer le fait d'être en vie. C'était un miracle.
+C'est pourquoi elle alla sur la plage pour........
+
+-"2.0.1" Danser le Zbouiki-bouiki (CT2) > Apporte 0 PC + 1 PA
+
+--- #7 · msg1026674 · Mar 15 Jan 2013, 08:57 · john doe (Invité)
+Jour 1
+Pourquoi fallait-il que ça se passe toujours mal lorsqu'il allait quelque part ? Des semaines d'entrainement intensif et tout ça pour se crasher sur une planète inconnue ! De quoi sortir des ses gonds (électroniques bien sur) ...
+
+Première chose : OK ! tous ses doigts, membres et organes étaient là (même sa réserve de Duff cachée dans la doublure de sa combi n'avait pas souffert), finalement ce n'était pas si catastrophique.
+
+Deuxième chose : ses compagnons de voyage avaient l'air d'avoir survécu et semblaient être plus ou moins indemnes. Miracle de la technologie !
+
+Bon, et maintenant on fait quoi ? Les yeux dans le vide, JD se contenta de
+
+-"0.0.0" Contempler l'Infini (CTO) > Apporte 0 PC
+
+--- #8 · msg1026685 · Mar 15 Jan 2013, 09:20 · Gwena (Melanahbrico)
+Jour 1
+mais pourquoi je suis venue encore me mettre dans cette galère !!
+
+-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+
+--- #9 · msg1026696 · Mar 15 Jan 2013, 11:57 · Thursday (Shaol' SimpsoNana)
+Jour 1
+Bon, pour la déco, on repassera !
+Oh, mais quels jolis pigments minéraux ! Quelques décoctions de ces fleurs d'Hiboglotys indigènes et j'aurais de beaux orangés, après réduction...
+Le mur de cette grotte qui abritera nos repas mérite un peu d'attention, z'allez voir ce qu'on peut réaliser sans pinceaux...
+
+-"3.2.0" Réaliser une fresque murale (CT3) > Apporte 2 PC
+
+--- #10 · msg1026707 · Mar 15 Jan 2013, 13:23 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 1
+C’est d’un seul mouvement fluide que Béru extirpe son corps athlétique de la carlingue de l’avion. Elle constate la situation : les débris jonchent le sol mais chacun d’eux se lève, indemne de l’incident, et s’emploie à une tâche plus ou moins utile.
+
+En parcourant le lieu du crash, sous ses pas, elle entend « Crack ». Elle venait d’écraser une plante verte-rouge parsemée de petits grains rose en forme de crotte de souris. Mais soudainement, alors que la plante se trouvait aplatie, un jus verdâtre s’échappant de ses tissus endommagés, reprend vie. Elle redevient ce qu’elle était. Béru, amusée par cette trouvaille, récolte les petits grains en concluant que ceux-ci étaient l’essence-même de la plante.
+
+-"2.2.0" Se lancer dans la culture de plantes vernaculaires (CT2) > Apporte 2 PC
+
+Elle voit non loin d’elle une énorme bête. Se souvenant de ses cours de biologie - animal intergalaxiaire, elle reconnaît ce corps monoforme dénué de poil, de couleur brune, soutenu par six pattes rectangulaires. Ces êtres, bien que sans yeux, pouvait évoluer dans leur environnement sans se cogner aux nombreux obstacles. On ignore encore si c’est par l’odorat ou grace aux ondes qu’ils se repèrent. Les scientifiques les avaient étudiés et certes fort différents de nos animaux, ces spécimens fournissent un lait doux et facilement digérable.
+
+-"3.3.0" Se risquer à traire un Grakniuok (CT3) > Apporte 3 PC
+
+--- #11 · msg1026741 · Mar 15 Jan 2013, 20:08 · Kris14 (Shaolanom)
+Jour 1
+Qui? Que? Quoi? Dont? Où?
+Excusez moi madame auriez-vous l'obligeance de m'indiquer où nous nous trouvons? Quoi ce n'est pas votre jardin ici??
+
+Laissant à ses plantations l'étrange demoiselle, Kris se dirige vers un bruit caractéristique... L'écoulement de l'eau. Il farfouille dans les quelques débris et trouve deux gourdes semblant encore intactes. Juste ce qu'il lui fallait.
+
+Il s'avance prudemment (trois pas en avant deux en arrière) vers l'endroit d'où semble venir le bruit.
+
+Oooooh, comme c'est ....
+Il ne peut trouver les mots pour décrire ce qu'il voit
+
+Kris remplit une gourde et boit. Il s'assied et attends. 1h... 2h.... 18h plus tard finalement ne sentant pas plus mal, ni mieux qu'avant il remplit les gourdes et il réalise que les autres doivent avoir soif.
+Ainsi va-t-il passer sa soirée à courir partout pour apporter de l'eau aux uns et aux autres.
+
+-"3.1.0" Réfléchir à un moyen d'avoir l'eau courante (CT3) > Apporte 1 PC
+
+--- #12 · msg1026744 · Mar 15 Jan 2013, 20:20 · dodo61 (Shaolanana)
+Jour 1
+
+Et voila après une journée difficile tous le monde est bien fatigué et a besoin d'une nuit de récupération.
+Il faut quelqu'un pour veiller sur les autres et je m'y colle.. Faites de beaux rêves dd est là pour veiller sur vous.
+
+. "4.1.0" Veiller amoureusement sur le sommeil de ses petits camarades (CT4) > Apporte 1 PC
+
+--- #13 · msg1026749 · Mar 15 Jan 2013, 20:32 · Bing (Modo à la retraite)
+Jour 1
+Alors qu'il perdait espoir, des paroles pleines de sagesse vinrent heurter le système auditif de Bing:
+Bon, et maintenant on fait quoi ?
+
+Et aussitôt, Ses petites cellules grises se mirent en action.
+Bon sang mais c'est bien sûr! Nous devons faire QUOI! Un Quantifieur Utilitaire d'Ondes Infrarouges! Avec quelques modifications dans le fonctionnement primaire de cet outil il pourrait sans doute ...
+
+-"2.0.0" Tenter de fabriquer un émetteur céleste (CT2) > Apporte 0 PC
+
+Aussitôt dit, aussitôt fait. C'était plutôt simple si on savait reconnaître les éléments nécessaires à la fabrication d'un QUOI dans les débris du vaisseau: un volant, un magnétiseur, un laser, quelques morceaux de tôle et pour faire tenir tout ça en place... sa ceinture pantalonnaire!
+
+C'est ainsi que tous les survivants purent assister au spectacle incroyable de Bing, pantalon aux chevilles, tendant un émetteur céleste vers les cieux, transmettant un message en morse en sifflant.
+
+"J'aurais peut-être du mettre un caleçon aujourd'hui..." -pensa-t-il en sentant la brise maritime lui caresser les cuisses.
+
+--- #14 · msg1026775 · Mer 16 Jan 2013, 07:35 · Gwena (Melanahbrico)
+Jour 2
+la déco n'est vraiment pas top ici, j'ai vu qu'un autre voyageur avait essayé de décorer un peu mais bon je vais continuer
+
+-"3.2.0" Réaliser une fresque murale (CT3) > Apporte 2 PC
+
+--- #15 · msg1026786 · Mer 16 Jan 2013, 07:52 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 2
+De très bonne humeur, Béru se lève et chantonne :
+
+-Coucouuuu. Vous avez bien dormi ?
+
+-Brouuuu aabrrr Rouuu
+
+Son ventre vient d’exprimer un petit creux à combler. Il y a des baies qui n’attendent qu’elle à quelques pas de là. Mais sont-elles mangeables ?
+
+-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+
+--- #16 · msg1026792 · Mer 16 Jan 2013, 08:15 · Nad (Shaolanana)
+Jour 2
+Chacun des survivants avaient l'air d'avoir trouvé une occupation. Ils semblaient tous absorbés par ce qu'ils faisaient donc Nad se mit à ........
+
+-"0.0.0" Compter ses orteils (CTO) > Apporte 0 PC pour être certaine que personne ne lui en avait volé pendant la nuit.
+
+--- #17 · msg1026794 · Mer 16 Jan 2013, 08:16 · john doe (Invité)
+Jour 2
+Après avoir scruté une bonne partie de la nuit le vide intersidéral dans l'espoir d'apercevoir les secours, JD s'endormit la tête dans les genoux. Il fut réveillé par la jeune Béru et ses chantonnements. Elle s'était déjà affairée à la recherche de baies comestibles et la veille, elle avait débuté un jardin horticole. JD se dit qu'un petit coup de main lui ferait plaisir. Il partit donc explorer une jungle étrange mais luxuriante à la recherche de plantes à cultiver.
+
+-"2.2.0" Se lancer dans la culture de plantes vernaculaires (CT2) > Apporte 2 PC
+
+--- #18 · msg1026871 · Mer 16 Jan 2013, 11:28 · Thursday (Shaol' SimpsoNana)
+Jour 2
+Après avoir tenté de me teindre les orteils avec un vernis de ma fabrication locale (ok, j'ai un peu improvisé), je fus près de la dépression au vu du résultat : la couleur virait et le vernis refusait de tenir, ô, disgrâce !
+Après un petit déjeuner racinaire (bulbes de Scalaire bleue bouillis, feuilles de Chowanga infusées), ces plantes eurent un effet bénéfique inattendu. Je sortais complètement de ma déprime et entamais en beuglant de toutes mes tripes un chant bientôt repris par tous les survivants :
+
+-"0.0.0" Chanter I will survive (CTO) > Apporte 0 PC
+
+--- #19 · msg1026877 · Mer 16 Jan 2013, 12:17 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 2
+Mais que se passe-t-il ?!
+
+Était-il dérisoire de croire que le Tarnouille était bien mort en sentant sa crête verte se mettre à durcir en approchant du semblant de campement.
+Un sifflement étrange attira son attention et la vue de l'homme avec ses engins en et à l'air (l'émetteur et l'autre^^) fit rougir la chasseuse qui se détourna pour regarder sa proie et vérifier son état.
+Esme fila vite loin de l'énergumène pour se ressaisir et plus elle s'éloignait, plus la crête se ramollissait. Étranges phénomènes (Bing et la crête)...
+
+Rêvassant, elle pluma les ailes après avoir enlever les poils du corps du Tarnouille; ce qui lui prit toute la nuit.
+Le lendemain, elle fit disparaître le tout sous la carlingue fumante, abandonnant le gibier à qui avait envie de le cuisiner. Elle, elle avait besoin de dormir.
+
+-"2.2.0" Cacher la poussière et les ordures (CT2) > Apporte 2 PC
+
+--- #20 · msg1026905 · Mer 16 Jan 2013, 14:18 · Bing (Modo à la retraite)
+Jour 2
+J’aime bien les mioums.
+
+Parce que le mioum c’est un animal dont on parle jamais alors que c’est un animal qui peut être, qui peut être très important.
+
+Parce que moi je trouve que être ami avec un mioum souvent c’est plus important qu’être ami avec, avec des vrais amis. Il vous protège. Si y’avait du danger et ben "Et ben moi, et... je suis ami avec un mioum!"
+
+-"4.1.0" Élever des petits mioums (CT4) > Apporte 1 PC
+
+--- #21 · msg1026932 · Mer 16 Jan 2013, 15:46 · dodo61 (Shaolanana)
+Jour 2
+
+Au secours A l'aide aidez nous!!!!!!
+
+4.0.0" Essayer de contacter la Terre avec un mégaphone géant (CT4) > Apporte 0 PC
+
+--- #22 · msg1026964 · Mer 16 Jan 2013, 19:46 · Kris14 (Shaolanom)
+Jour 2
+Ouuuuuuaaaaaaahhhhhh
+
+Kris étouffa son baillement, autant qu'il le put. Il avait mal aux jambes mais se sentait pourtant en forme.
+Alors qu'il vagabondait observant ce qui l'entourait et écoutant un chant proche il eut une idée. Oui il allait mettre l'ambiance ici.
+
+Beru, Thursday, impec, vous avez déjà préparé les décors et puis ta voix Thursday, on dirait... on dirait... Je sais pas... un chien ayant un chat dans la gorge et qui s'est coincé une patte dans une porte automatique. Ces crescendo-decrescendo en Do-Mi-Si-la-Sol-Fa-Si-La-Si-Ré dièse majeur, c'est Ex-ac-te-ment ce qu'il me faut. Parfait tu joueras le rôle de la lune, ça te va hein, en plus il y a juste un couplet à chanter, au moment où il prends le vélo. Beru toi tu feras le bruit du vent dans les arbres... ce sera merveilleux. On va jouer "Extraterrestre Side Story". C'est une composition à moi. Je ferais les autres personnages ne vous inquiétez pas. J'entends déjà les applaudissements, les rappels et les hourra de la foule en délire
+
+-"4.2.2" Offrir aux survivants une comédie musicale exceptionnelle (CT4) > Apporte 2 PC + 2 PA
+
+Mais je ne peux pas entrer en scène comme ça... Surtout après ce qu'il s'est passé pour "La ligne verte du tramway nommée Wanda"... Oui le pylône électrique à eu un petit accident... il a été électrocuté...
+Depuis avant tous mes récitals il faut que je fasse ça....
+
+Il prit une pelle et commença à
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #23 · msg1027077 · Jeu 17 Jan 2013, 13:57 · dine72 (Phi-Karaho)
+Jour 1
+Mais quel atterrissage, Nom d'une Super patate!
+Et nous avions tous survécu!
+Prête à tout car nous ne savions pas ce que nous réservait l'avenir, je me mis, sitôt mes esprits revenus à
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #24 · msg1027089 · Jeu 17 Jan 2013, 14:16 · dine72 (Phi-Karaho)
+Jour 2
+Une comédie musicale? Il m'était impossible de résister. C'est ainsi que je me retrouvais en train de
+
+-"2.0.1" Danser le Zbouiki-bouiki (CT2) > Apporte 0 PC + 1 PA
+
+--- #25 · msg1027106 · Jeu 17 Jan 2013, 15:00 · john doe (Invité)
+Jour 3
+- Non mais c'est pas bientôt finir ce capharnaüm ! On ne s'entend plus penser ici !
+
+Si il a bien quelque chose que JD ne supportait pas, c'est bien la médiocrité artistique ... Et là Kris battait surement un record ... En plus il avait recruté les 2 seules personnes qui avaient apparemment un minimum de jugeote ...
+
+Mon Dieu ! Mais comment allons nous nous sortir de cette aventure ?
+
+JD sortit de ses pensées et se mit à la recherche d'une solution ... Il avisa le QUOI (l'émetteur) fabriqué par Bing le 1er jour .
+
+Mmmmh songea-t'il, Avec mes notions d'électronique et mon talent inné pour le bricolage, je devrais pouvoir en faire quelque chose ...
+
+JD explora les décombres du drakkar spatial et mis la main sur ce qu'il cherchait :
+un Annulateur Magnétique Pour Lancer des Informations, plus communément appelé AMPLI.
+A l'aide de quelques outils trouvés dans la boite à gants du cockpit, JD fixa l'AMPLI sur le QUOI. Il le porta à ses lèvres après en avoir activé l'interrupteur de mise en marche (je vous évite ici le nom technique, trop incongru) et prononça ces quelques mots qui resteraient gravés à tout jamais dans l'esprit des survivants :
+
+- ♫♪ Et on fait tourner les serviett-eu
+Comm' des petites girouett-eu
+Ca nous fait du vent dans les couett-eu
+C'est bête, c'est bête,mais c'est bon pour la têt-eu ♪♪
+
+-"4.0.0" Essayer de contacter la Terre avec un mégaphone géant (CT4) > Apporte 0 PC
+
+--- #26 · msg1027108 · Jeu 17 Jan 2013, 15:04 · dine72 (Phi-Karaho)
+Jour 3
+Mais qu'est ce qu'ils avaient mis dans le punch hier soir? Quelle plante inconnue avaient ils bien pu utiliser? Et moi qui étais toujours prête à boire n'importe quoi!
+
+Voilà que je me retrouvais en train d'
+
+-"1.0.0" Essayer de s'envoler (CT1) > Apporte 0 PC
+
+--- #27 · msg1027111 · Jeu 17 Jan 2013, 15:10 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 3
+Un œil s'ouvrit quand au lointain proche se fit entendre des sons humains. Ouvrant péniblement les yeux, elle s'extirpa de sa cachette où elle avait piqué un petit somme, pour se rendre compte que certains avaient l'âme festives. Son côté artistique stimulée, tout en buvant l'eau d'une gourde trainant par là, Esme glana de-ci et de-là du bois carbonisé, des feuilles de phiradousses vertes, des baies rouges d'asperogus et d'autres joyeusetés que la nature offraient largement.
+
+Elle s'était mise en tête de reproduire à la façon des grottes de Lascaux, sur un rocher à proximité, en témoignage de leurs passages ; l'homme qui avait eu un comportement si surprenant, sans oublier de noter ce que chantait le creveur de tympan.
+
+Alors qu'elle pilait, infusait, extrayait, suait, zieutait de temps à autres les autres, tirait la langue sous l'effort, l'artiste en herbe s'amusait en imaginant la tête de potentiels futurs visiteurs du site :
+
+Entre l'énergumène avec son truc, un autre qui chante à nous rendre sourd du n'importe quoi, pour sûr qu'on va nous prendre pour des rescapés d'un asile d'antan.
+
+-"3.2.0" Réaliser une fresque murale (CT3) > Apporte 2 PC
+
+--- #28 · msg1027112 · Jeu 17 Jan 2013, 15:12 · Nad (Shaolanana)
+Jour 3
+Ne supportant plus cette terre hostile, Nad n'avait qu'une idée en tête : fuir.
+Grimpant sur ce qui lui semblait être une colline, Nad avait l'impression qu'elle serait plus près des Dieux pour
+
+-"1.0.0" Prier la Super Patate Masquée (CT1) > Apporte 0 PC
+
+"Mais que se passe-t-il ?" hurla-t-elle. Cette bute verte se mit à bouger sous ses pieds, lui faisant perdre l'équilibre.
+Elle se retrouva les fesses dans un buisson.
+
+C'est en réalisant ce qu'elle avait devant elle qu'elle attrapa le premier pieu venu pour en faire une arme et s'élança derrière proie.
+
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+--- #29 · msg1027125 · Jeu 17 Jan 2013, 16:04 · Gwena (Melanahbrico)
+Jour 3
+Ce pays est vraiment bizarre et ce que je vois autour de moi ne me rassure pas du tout !
+
+Je vais m'occuper comme je peux en tricotant:
+"2.1.0" Tricoter plein de trucs pour ne pas avoir froid (CT2) > Apporte 1 PC
+
+Voilà des pulls pour tout le monde !!
+
+J'ai soif vous pensez que du lait va sortir de ce machin ? Bon je me tente ça nous fera du calcium
+-"3.3.0" Se risquer à traire un Grakniuok (CT3) > Apporte 3 PC
+
+--- #30 · msg1027148 · Jeu 17 Jan 2013, 17:00 · Thursday (Shaol' SimpsoNana)
+Jour 3
+Tout ce petit monde s'active à son tour et à son rôle, mais il y a toujours un coin ou a lieu une comédie musicale, une séance come on, let's party, bref, toujours un coin où l'on festoie !
+
+-"2.0.1" Danser le Zbouiki-bouiki (CT2) > Apporte 0 PC + 1 PA
+
+--- #31 · msg1027158 · Jeu 17 Jan 2013, 17:39 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 3
+-Pffff. J'en ai marre. Je veux trop me barrer d'ici !
+
+-"3.0.0" Construire une échelle pour atteindre l'étoile la plus proche (CT3) > Apporte 0 PC
+
+--- #32 · msg1027161 · Jeu 17 Jan 2013, 17:48 · Kris14 (Shaolanom)
+Jour 3
+Le spectacle de la veille avait connu un franc succès. Personne n'avait lancé quoi que ce soit sur scène, cela signifiait surement qu'ils avaient apprécié.
+
+Kris sursauta en entendant la voix qui hurlait des paroles sans queue ni tête. L'agitation du jour lui tapait sur le système, il lui fallait un chewing-gum pour se calmer.
+Le seul qu'il trouva dans les décombres semblait avoir déjà servi et à plusieurs reprise en plus. Ses nerfs n'allaient pas tenir longtemps.
+Il se baissa et ramassa un caillou. Testa son élasticité et décida qu'il ferait l'affaire.
+
+-"1.1.0" Croquer des pierres molles (CT1) > Apporte 1 PC
+
+--- #33 · msg1027173 · Jeu 17 Jan 2013, 18:29 · dodo61 (Shaolanana)
+Jour 3
+
+Comme je n'ai pas une imagination débordante comme tous les rescapés de ce vol,je m'en vais occuper mes petits doigts pour voir si je peux trouver de quoi manger!!!!
+
+"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+
+--- #34 · msg1027335 · Ven 18 Jan 2013, 17:49 · Gaelfe
+Tapie dans l’obscurité, elle guette sa proie. Elle l’a surveillé toute la nuit. Immobile et silencieuse. Attendant le meilleur moment pour lancer l’attaque. Car la frappe doit être rapide et efficace, elle le sait. Elle n’a pas droit à l’erreur. Alors elle l’observe encore, laissant la fureur et la rage l’envahir peu à peu, gonfler son corps massif et lourd d’une énergie dévastatrice. Son heure de gloire approche. Plus que quelques secondes.
+
+Ramassée sur elle-même, elle se concentre un instant, rassemble ses forces et soudain, plus rapide encore qu’un troupeau de Brouignards fuyant devant un Spluck affamé, elle bondit…
+
+BUUUUUUT !!!!!!
+L’étoile solaire G54E vient de percuter la lune ZF43. Damned, je me suis faite encore avoir, pense cette dernière en roulant hors du ciel de la PNREOPP*.
+Mais elle ne cède pas au désespoir. Car, elle le sait, tapie dans la lumière, elle guettera sa proie. Elle la surveillera toute la journée. Immobile et silencieuse. Attendant le meilleur moment pour lancer l’attaque… Comme tous les soirs depuis des milliers d’années.
+
+* PNREOPP : cf Mes hypothèses et extrapolations sur ce qu’il peut bien se passer la nuit sur une planète non répertoriée dans l’Encyclopédie Omnisciente du Professeur Polins [http://forum.650km.com/index.php?topic=7760.msg1027304#msg1027304] par Thursday.
+
+[image http://img600.imageshack.us/img600/6504/soleillune.jpg] [http://imageshack.us/photo/my-images/600/soleillune.jpg/]
+
+Le jour s’est levé ! Réveillez-vous !
+
+JOUR 4 - Dé 6
+
+--- #35 · msg1027342 · Ven 18 Jan 2013, 18:33 · Kris14 (Shaolanom)
+Jour 4
+Kris se réveilla difficilement et se sentit tout patraque. Aussi se pencha-t-il vers le premier être qui lui passait sous la main et entama une longue comptine où il était question de trois petits chat, de chapeau de paille et de paillasson.
+
+-"0.0.0" Réciter un poème à l'oreille de son voisin (CT0) > Apporte 0 PC
+
+--- #36 · msg1027351 · Ven 18 Jan 2013, 20:26 · dine72 (Phi-Karaho)
+Jour 4
+Je mourrais de faim. Cette planète était une catastrophe coté bouffe.
+
+Il me fallait commencer par
+
+-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+
+Ayant toutes les infos souhaitées, je pus enfin
+
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+--- #37 · msg1027357 · Ven 18 Jan 2013, 20:40 · Nad (Shaolanana)
+Jour 4
+N'étant pas très douée pour la chasse (comme vous l'aurez deviné Nad n'avait pas réussi à zigouiller de Tarnouille à crête verte), elle rentra bredouille au campement de fortune.
+Mais son esprit avait travaillé durant tout ce chemin et elle voulait remonter le moral de ses compagnons d'infortune.
+
+Elle décida donc de
+
+-"3.1.0" Préparer un dîner presque parfait (CT3) > Apporte 1 PC
+
+Avec les vivres que les autres auraient trouvé.
+
+--- #38 · msg1027361 · Ven 18 Jan 2013, 20:52 · dodo61 (Shaolanana)
+Jour4
+
+Comme elle ne sais plus quoi faire pour s'occuper elle a décidé de
+
+:"0.0.0" Compter ses orteils (CTO) > Apporte 0 PC
+
+--- #39 · msg1027379 · Ven 18 Jan 2013, 23:00 · john doe (Invité)
+Jour 4
+Alors qu'il hurlait à la mort sous la lune (ZF43, me souffle-t'on dans l'oreillette) JD fut surpris par le soudain lever du jour ... Un râle guttural mourut dans sa gorge :
+
+*GAAARRRGL*
+
+Ses instincts primitifs n'étaient pas totalement assouvis, il lui fallait encore rendre hommage à la Lune :
+
+-"3.0.0" Construire une échelle pour atteindre l'étoile la plus proche (CT3) > Apporte 0 PC
+
+--- #40 · msg1027398 · Sam 19 Jan 2013, 08:21 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 4
+Jour, nuit, jour, nuit, le temps passait si vite à tel point qu'elle se réveillait au pied du rocher qui encore la veille, succombait sous son art primaire, sans se rendre compte qu'elle s'y était endormie.
+Après le rêve étrange de vol de planètes et de sales bêtes, il ne lui restait qu'une chose à faire pour se mettre à l'abri pour la nuit prochaine. Munie d'un semblant de pelle fabriquée avec quelques fragments de la carlingue, elle creusa, creusa et creusa encore comme sa vie en dépendait, de peur que la nuit ne tombe déjà.
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #41 · msg1027413 · Sam 19 Jan 2013, 12:00 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 5
+Assise au fond de sa tombe ornée d'un drapeau blanc, à l'abri de presque rien, voilà qu'Esme s'était mise en tête de créer une comédie musicale relatant la survie des 12 passagers du crash, pour que leur histoire se perpétue comme une légende.
+
+Noircissant des feuilles entières de mots sans suite, de ratures et autres idées saugrenues, il en ressortait pas grand chose mais déjà suffisamment pour
+-"4.2.2" Offrir aux survivants une comédie musicale exceptionnelle (CT4) > Apporte 2 PC 2 PA
+
+Voilà un titre qui veut tout et rien dire mais qui en jette !
+
+On pouvait lire le semblant d'affiche épinglé sur le tronc d'un Floutzes :
+
+[Citer]
+Je vous convie à participer à une autre comédie musicale :
+H.P 1.0.0 du P.G.R* ou la vie décadente des survivants.
+Distribution des rôles :
+Bing joué par John d'oh
+Kris14 joué par Bing
+Thursday joué par Nad
+Beru007 joué par Thursday
+John D'oh joué par Kris14
+Gwena joué par dine72
+dine72 joué par dodo61
+dodo61 joué par Esmeralda
+dedeland90 joué par Annonyme
+Esmeralda joué par Beru007
+Annonyme joué par dedeland90
+Nad joué par Gwena
+
+La mise en scène :
+- Bing avancera de trois pas puis reculera de deux pas, avec des gourdes en main, le long d'une tombe, tout en chantonnant : «Beru les feuilles au vent, l'imitation d'un chien avec un chat dans la gorge par Thurdsay, Do-Mi-Si-la-Sol-Fa-Si-La-Si-Ré.
+- Kris14, un panier de plantes vernaculaires au bras, perché sur une échelle, chantera dans un mégaphone en contemplant l'infini : « Et on fait tourner les serviett-eu, Comm' des petites girouett-eu, Ca nous fait du vent dans les couett-eu, C'est bête, c'est bête,mais c'est bon pour la têt-eu » .
+- Thursday une couronne de plantes verniculaire sur la tête, traira d'une main un Grakniuok et de l'autre main tiendra l'échelle de Kris tout en énumérant à voix haute, le nom des espèces locales comestibles.
+- Beru007 chassera le tarnouille avec Gwena avec un balai pour que de temps en temps elle puisse cacher la poussière et les ordures en les jetant (pour les faire coller) sur la fresque en cours, Sans oublier de plonger une fois toutes les cinq minutes dans la tombe creusée.
+- John d'Oh vêtu d'un simple mioum sur son épaule, sifflera dans un émetteur en accompagnant Kris dans sa chanson.
+- Gwena, vêtue d'un bavoir, en compagnie de Beru, chassera un tarnouille avec un couteau et une fourchette pour pouvoir préparer un diner presque parfait tout en dansant le Zbouiki-bouiki et en priant la Super Patate Masquée d'avoir encore ses 11 orteils en place.
+- Dine72 essayera de perturber Thursday en énumérant à sa façon, le nom des espèces locales comestibles et en prenant un autre pis du Grakniuok pour le traire aussi tout en mettant de temps en temps, de la peinture de différentes couleurs sur le corps de Nad pour l'aider dans la réalisation de sa fresque.
+- Dodo61 en énumérant avec Thursday et Dine, le nom des espèces locales comestibles, creusera la tombe dans laquelle Bing fera son aller-retour, en dansant le Zbouiki-bouiki et essayant de s'envoler de temps en temps, se prenant pour un papillon pour essayer de détourner le tarnouille chassé.
+- dedeland90 dormira dans un coin avec Annonyme dans les bras.
+- Esmeralda se joignant au capharnaüm des énumérations des espèces locales comestibles tout en comptant ses orteils et en bordant de temps en temps, Annonyme et dedeland90, essayera de prendre le mégaphone de Kris.
+- Annonyme dormira dans les bras de dedeland90.
+- Nad, le corps barbouillé de décoctions orangées, en dansant le Zbouiki-bouiki se frottera contre le mur de la scène, en chantant « I will survive ».
+
+Pendant qu'elle attendait les comédiens, elle constitua la scène de bric et de broc sans oublier la tombe nécessaire pour certains, elle se mit à
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC 1 PA
+
+*Hôpital Psychiatrique du Presque Grand Rebord
+
+--- #42 · msg1027414 · Sam 19 Jan 2013, 12:06 · Nad (Shaolanana)
+Jour 5
+Nad vit JD en plein travail, il était en train de construire une échelle.
+Comme elle avait une arrière pensée qui lui trottait dans la tête, il fallait qu'elle se mette ce survivant dans la poche.
+
+Elle se dirigea vers lui avec les restes de son dîner presque parfait que pas grand monde avait touché. Elle savait qu'étant un homme, il avait toujours une tripe de vide et qu'il ne pourrait pas résister à une bonne nourriture.
+
+"Eh ! salut JD. J'me disais que ce bon petit plat te ferait du bien après tous tes efforts pour construire cette magnifique échelle.
+Je sais bien que peu d'entre nous avons suffisamment d'ambition afin de nous sortir de ce mauvais pas."
+
+Nad n'avait qu'une seule idée en tête, utiliser l'échelle de JD afin de
+
+-"1.0.0" Essayer de s'envoler (CT1) > Apporte 0 PC
+
+--- #43 · msg1027419 · Sam 19 Jan 2013, 13:32 · john doe (Invité)
+Jour 5
+Finalement JD avait du renoncer à son projet grandiose, non pas manque de temps ni de moyens - les vestiges du drakkar avaient fourni suffisamment de matériaux pour la construction de son échelle - mais tout simplement parce qu'il s'était laissé divertir par l'annonce d’une énième comédie musicale .
+Il était allé dire sa façon de penser à Esmé et au retour son échelle avait disparue... A la place, il y avait un plat contenant ce qui ressemblait vaguement à un ragout de Grakniuok, la saveur en moins ... Jetant un coup aux alentours, il aperçu Nad sur le dernier échelon de SON échelle. Elle agitait les bras à la façon d'une poulnarde pourpre essayant de prendre son envol.
+
+Pffff ! lâcha-t'il entre les dents, Elle n'a qu'à se gaufrer, ça lui fera les pieds !
+
+Le plat laissé par Nad ne l’inspirait pas, alors il se mit en quête d'un gibier :
+
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+Chemin faisant, JD sortit son petit calepin en peau de yackadi à plumes et prit quelques notes : (♫♪♫♪♪)
+
+-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+
+--- #44 · msg1027427 · Sam 19 Jan 2013, 15:13 · Kris14 (Shaolanom)
+Jour 5
+Ouais j'ai un rôle dans la comédie musicale d'Esmé... Youpi Yahoo HipHipHip Hourra...
+Kris s'éloigna en improvisant une étrange gigue.
+
+-"2.0.1" Danser le Zbouiki-bouiki (CT2) > Apporte 0 PC + 1 PA
+
+--- #45 · msg1027441 · Sam 19 Jan 2013, 17:28 · Bing (Modo à la retraite)
+Jour 3
+Nad plus Nad égale NadNad - Poème avant-dadaiste, par Bing.
+
+Pour compter ses orteils, Nad n'a d'égal que Nad,
+Elle dépasse les dix, car Nad, d'égal, elle n'en a.
+
+Pour chasser le Tarnouille, Nad n'a d'égal que Nad,
+Elle dépasse la Tarnouille à la course, oublie qu'elle chasse le Tarnouille et dépasse le record du 100 mètres.
+Car Nad, d'égal, elle n'en a.
+
+Pour préparer le dîner, Nad n'a d'égal que Nad,
+Elle dépasse les doses indiquées car elle ne connait que le mot générosité.
+Car Nad, d'égal, elle n'en a.
+
+Pour s'envoler, Nad n'a d'égal que Nad,
+Elle dépasse les étoiles, la lune et Saturne, pour s'en revenir vers nous.
+Car Nad, d'égal, elle n'en a.
+
+-"0.0.0" Réciter un poème à l'oreille de son voisin (CT0) > Apporte 0 PC
+
+--- #46 · msg1027445 · Sam 19 Jan 2013, 17:39 · Bing (Modo à la retraite)
+Jour 4
+Bing remonta ses manches et s'attela à...
+
+-"4.2.0" Tenter de rafistoler le drakkar (CT4) > Apporte 2 PC
+
+Il avait une grande idée en tête, et il était persuadé de réussir. Un boulon par ci, un vis par là, un Mioum ici et un Tarnouille là... C'est ainsi qu'un drakkar légèrement plus petit que l'original, mais certainement beaucoup plus rapide, se dressait fièrement devant lui.
+
+Il s'installa sur le siège de pilotage, actionna le levier de décollage. Il allait...
+
+-"1.0.0" Essayer de s'envoler (CT1) > Apporte 0 PC
+
+Malheureusement, le décollage eut l'effet d'un pétard mouillé et tout ce à quoi son drakkar ressemblait était un énorme caillou ricochant sur l'eau et disparaissant à l'horizon.
+
+Bing revint à la nage et se promit de faire mieux dès le lendemain.
+
+--- #47 · msg1027446 · Sam 19 Jan 2013, 17:46 · Bing (Modo à la retraite)
+Jour 5
+*Tentant de se rappeler de son texte en faisant de grands gestes disgracieux*:
+"Beru s'effeuille devant un panneau de limitation, c'est le tien, de chat, dans le garage de Thursday! Domicile adoré, si facile à cirer!"
+
+*Révérence*
+
+'Oh, je dois imiter le papillon maintenant? Vite, un déguisement!'
+
+-"1.0.0" Se créer une combinaison spatiale chic et distinguée (CT1) > Apporte 0 PC
+
+--- #48 · msg1027450 · Sam 19 Jan 2013, 18:06 · Thursday (Shaol' SimpsoNana)
+Jour 5
+Ji five
+Et je suppose que je suis pas la seule à avoir un creux...
+
+-"3.3.0" Se risquer à traire un Grakniuok (CT3) > Apporte 3 PC
+
+Didon, bébé Tarnouille, faut nous en laisser ! Je savais pas que les Grakniuoks pouvaient se laisser approcher d'un Tarnouille ! Enfin un bébé.
+[image http://img694.imageshack.us/img694/4958/promenadedetarnouille.gif]
+
+--- #49 · msg1027454 · Sam 19 Jan 2013, 18:32 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 4
+La nuit avait été longue et ce matin, Béru a froid de fatigue. Elle enfuit ses mains dans ses poches et sent au toucher des petits grains. Elle les regarde et se souvient du premier jour ou elle les avait récoltées sur les plantes miracles. C’est avec dédain qu’elle les lançait autour d’elle comme si elle nourrissait des poules.
+
+-"2.2.0" Se lancer dans la culture de plantes vernaculaires (CT2) > Apporte 2 PC
+
+--- #50 · msg1027456 · Sam 19 Jan 2013, 18:34 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 5
+-Chouette une comédie musicale ! Hé Esmé ! Quelle organisation, ça déchire !
+
+C’est ainsi que Béru court dans tout les sens avec un balai, puis danse le zbouiki-bouiki dans un rythme endiablé. Elle finit sa prestation par sa prière à Super-Patate, la déesse des orteils tous présents.
+
+C’est contente de sa démonstration théâtrale qu’elle va contrôler sa culture semée la veille. Elle surprend une demi-douzaine de petits dragonnets tout verts pas plus hauts que 3 pommes piétiner son champ.
+
+-Hééé bande de vauriens !
+
+Ils sursautent à son cri et se tournent vers elle. Leurs petites pattes de devant couvrant leurs bouches, la queue recroquevillée entre leurs jambes, le regard désolé des chiots, Béru craque.
+
+-"4.1.0" Élever des petits mioums (CT4) > Apporte 1 PC
+
+--- #51 · msg1027469 · Sam 19 Jan 2013, 19:24 · Thursday (Shaol' SimpsoNana)
+Jour 4
+Je devant les déjà enterrés...
+
+J'ai un creux
+-"1.1.0" Croquer des pierres molles (CT1) > Apporte 1 PC
+
+Viens, mon bébé Tarnouille...
+
+--- #52 · msg1027471 · Sam 19 Jan 2013, 19:45 · dodo61 (Shaolanana)
+Jour 5
+
+A table!!!! Voila, je n'avais pas fini de prononcer ces deux mots que déjà j'étais happé par une bande d'affamés qui n'hésitèrent pas à me piétiner!!!!Mais ce repas sera t'il à leur gout?
+
+Je l'espère !!! surtout après avoir essayé de:
+
+"3.1.0" Préparer un dîner presque parfait (CT3) > Apporte 1 PC
+
+--- #53 · msg1027487 · Sam 19 Jan 2013, 21:14 · dine72 (Phi-Karaho)
+Jour 5
+Pas de comédie musicale sans décors dignes de ce nom, je me mis en tête de
+
+-"3.2.0" Réaliser une fresque murale (CT3) > Apporte 2 PC
+
+--- #54 · msg1027506 · Dim 20 Jan 2013, 01:55 · Gaelfe
+Extrait du bulletin d’informations de la World International Cosmic TV :
+
+[...] Nous sommes toujours sans nouvelle du drakkar affrété pour mener des explorations de l'autre côté du Grand Rebord. L'équipage, rappelons-le, était constitué de valeureux terriens qui, suite au Grand Tirage au Sort, avaient été formés aux techniques de survie intergalactique.
+
+Que sont-ils devenus ces courageux humanoïdes? Ont-ils atteint les limites de l'infini? Errent-ils, seuls et apeurés, parmi des nuages de météorites assassines? Se sont-ils entre-dévoré sous l'effet conjugué de la faim et de l'ennui?
+Ainsi plongés dans les affres de l'incertitude, nous ne pouvons malheureusement qu'imaginer les plus folles hypothèses.
+
+Et c'est le cœur gros, chers citoyens de Terre et d'Outre-Terre, que nous scrutons les cieux, guettant le moindre signe de ces héros des temps modernes. Torturés par l'angoisse, que pourrions-nous dire de plus au sujet de ces intrépides voyageurs? Quel message leur transmettre si le signal de la retransmission de ce bulletin d'informations leur parvenait aux oreilles?
+
+Eh bien, je crois que nous pourrions leur dire : "Tant pis pour vous!". Car voici venue l'heure des gigantesques soldes Vénusiennes! Des soldes qui, comme vous le savez, offrent chaque semaine, une occasion exceptionnelle de faire de bonnes affaires! Ce matin, une foule nombreuse se pressait devant les portes des Mégamarchés. Certains avaient passé la nuit dehors, attendant fébrilement l'ouverture des boutiques. Il semblerait qu'un record d'affluence ait été [...]
+
+[image http://img541.imageshack.us/img541/8112/thealienmusicstorebyalv.jpg] [http://imageshack.us/photo/my-images/541/thealienmusicstorebyalv.jpg/]
+
+JOUR 6 - Dé 4
+
+--- #55 · msg1027519 · Dim 20 Jan 2013, 08:15 · dodo61 (Shaolanana)
+Jour 6
+
+Ca y est c les soldes!!! vite il faut que je cultive plus vite afin d'en vendre un maximum
+
+"2.2.0" Se lancer dans la culture de plantes vernaculaires (CT2) > Apporte 2 PC
+
+--- #56 · msg1027522 · Dim 20 Jan 2013, 08:43 · john doe (Invité)
+Jour 6
+La veille JD était rentré bredouille de la chasse (broucouille comme on dit dans le Bouchonnois). Par contre, son calepin était rempli de notes, la collecte d'info sur les denrées comestibles avait été plus fructueuse.
+
+Un peu grognon et en trainant les pieds, JD alla quand même participer à la comédie musicale.
+
+Le lendemain matin, Il se leva avec la faim au ventre. Il consulta ses notes et fit son choix en espérant ne pas s'être trompé dans ses relevés:
+
+-"1.1.0" Croquer des pierres molles (CT1) > Apporte 1 PC
+
+--- #57 · msg1027524 · Dim 20 Jan 2013, 09:08 · Nad (Shaolanana)
+Jour 6
+Dans un coin de son esprit, Nad s'était souvenue qu'aujourd'hui démarraient les soldes.
+Elle se dit alors qu'il serait bien qu'elle fasse un semblant de commerce sur cette planète.....Pourquoi ne pas troquer des denrées contre de quoi fabriquer un moyen de communication sophistiqué ?
+
+Prenant avec elle quelques armes made in Nad, elle s'éloigna du campement de fortune pour partir
+
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+--- #58 · msg1027525 · Dim 20 Jan 2013, 09:14 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 6
+La comédie musicale eut son succès malgré tout et toute cette énergie dépensée eut raison de la motivation d'Esme à faire quelque chose d'utile en ce 6ème jour. Surtout qu'elle se souvenait que les soldes commençaient sur Vénus et qu'elle avait espérée les faire au Grand Rebord.
+Ne perdant pas espoir d'y arriver à temps, s'ils arrivaient à se sauver de cet endroit dépourvu de civilisation, elle s'octroya une journée pour s'occuper d'elle en massant ses jambes en autres, afin d'être fin prête à courir les mégastores.
+
+Ses pieds en éventail dans l'eau, elle s'amusa à
+-"0.0.0" Compter ses orteils (CTO) > Apporte 0 PC
+et eut un rictus d'effroi quand son total n'était pas le bon.
+
+Au voleur, il me manque un orteil ! Ce n'est ni Patrice, Philippe ou Gérard qui est coupable mais c'est Nad qui en a un de trop !
+
+Personne ne semblait prêter attention à son accusation et cela était compréhensible. Alors qu'elle se préparait à le récupérer, en s'essuyant ses pieds, elle se rendit compte qu'elle s'était trompée dans ses calculs.
+
+Oups, désolée ! Le compte est bon...
+
+--- #59 · msg1027550 · Dim 20 Jan 2013, 13:37 · dine72 (Phi-Karaho)
+Jour 6
+J'avais passé une supersoirée. Les décors étant encore là (personne ne les avait détruit dans sa folie du jour...), j'avais pensé refaire une comédie musicale, tout étant déjà bien écrit dans ma tête. Mais comme personne ne semblait pouvoir être raisonnable je me sentis investie d'une mission et me mis à
+
+-"4.3.0" Commencer à bâtir un village (CT4) > Apporte 3 PC
+
+--- #60 · msg1027553 · Dim 20 Jan 2013, 13:51 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 6
+
+Malgré le stress, ya pas de détresse.
+Je suis ici, parmis mes amis.
+Dodo va nous acheter plein de cadeaux,
+Esmé, pour mettre de l’ambiance est trop douée,
+Nad échange de la viande pas trop fade,
+JD n’a plus la force de se lever,
+Dine construit une jolie cabine,
+Ceux que je n’ai pas cités font la grasse matinée.
+
+-"0.0.0" Réciter un poème à l'oreille de son voisin (CT0) > Apporte 0 PC
+
+--- #61 · msg1027587 · Dim 20 Jan 2013, 15:59 · Bing (Modo à la retraite)
+Jour 6
+Depuis quelques jours, Bing se sentait un peu patraque. Comme si quelque chose l'empêchait de faire les choses comme il faut, comme si on essayait de le retenir par les jambes pour le ralentir dans ses mouvements.
+
+Chose étrange, il ne s'était pourtant jamais senti aussi libre...
+
+C'est alors que le regard de l'un des rescapés attira son attention. Il roulait des yeux, comme s'il voulait qu'il regarde vers la même direction que lui. Ce qu'il fit, il baissa ses yeux et finalement le problème était résolu: il se baissa et remonta son pantalon.
+
+*J'espère que personne ne l'aura remarqué*
+
+Malgré tout, il faisait toujours un peu frisquet, il décida alors de...
+
+-"2.1.0" Tricoter plein de trucs pour ne pas avoir froid (CT2) > Apporte 1 PC
+
+... avec la laine de ses Mioums apprivoisés.
+
+--- #62 · msg1027604 · Dim 20 Jan 2013, 17:36 · Kris14 (Shaolanom)
+Jour 6
+Kris s'éveillé tard, mais de bonne humeur. Il avait fait un rêve étrange, une histoire de folle course au prix le moins cher...
+
+Il avait eu une idée. Il allait monter un spectacle et cette fois-ci tout le monde participerai. Il voyait déjà ça d'ici.
+Ouverture du rideau la rue devant une grande enseigne de vêtements... Partout des grosses affiches fluorescentes et des néons clignotants annonçant des Réductions Tarifaires Titanesques -70%, -80%. Le premier rôle masculin passe devant la boutique... Première chanson... Le soir tombe, le premier tôle féminin et le second rôle féminin entrent sur scène elles portent l'équipement complet du campeur breton du dimanche (penser à éviter le cirée jaune quand même)... Seconde chanson. La nuit tombe avec elle quelques flocons de neige descendent du ciel... Troisième chanson... Lendemain matin, réveil par l'arrivée d'un autobus de touristes... Quatrième chanson... La foule s'amasse devant le magasin... l'attente commence.. 5eme chant... Arrivé du second rôle masculin, directeur de l'enseigne... chanson... Le premier rôle masculin arrive en voiture il aperçoit sa femme (premier rôle) plaquée contre la porte du magasin... chant... Ouverture des portes, hystérie générale tout le monde se précipite... chant (duo des premiers rôles)... c'est la pagaille, tout le monde tente d'arracher les vêtements des mains des autres on ne trouve plus sa taille nulle part et la caissière ne sait plus où donner de la tête. Elle hurle "ça suffit!!" tout le monde s’arrête, la musique se lance et chant général tout le monde il est heureux tout le monde il est content on danse avec les mannequins etc etc etc... Annonce de la fermeture du magasin chant des premiers rôles : madame est fière de ses trouvailles, monsieur à mal pour son portefeuille Extinction des lumières dans le magasin, départ de la caissière chant du directeur sous une pluie de billets
+
+Il ne restait donc plus à Kris qu'à trouver les paroles qui aillent bien et assez de personne pour jouer dans sa nouvelle oeuvre.
+
+-"4.2.2" Offrir aux survivants une comédie musicale exceptionnelle (CT4) > Apporte 2 PC + 2 PA
+
+--- #63 · msg1027666 · Lun 21 Jan 2013, 07:40 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 7
+Elle a réussit à s’en approcher ! Maintenant, elle tâte le ventre de l’animal avec douceur et délicatesse. Pendant plusieurs minutes elle cherche et ses mouvements deviennent de plus en plus frénétiques car elle stress : chaque moment aux côtés de la bête peut être dangereux !
+
+-"3.3.0" Se risquer à traire un Grakniuok (CT3) > Apporte 3 PC
+
+Enfin, elle sent une protubérance mais le Grakniok réplique brutalement. Béru ne saisit pas trop le problème quand elle est projetée violement. Elle se retrouve assise au pied d’un Floutze et comprend enfin : C’était un mâle…
+
+--- #64 · msg1027676 · Lun 21 Jan 2013, 08:14 · Nad (Shaolanana)
+Jour 7
+Cette partie de chasse avait épuisé Nad. Elle revint donc au campement et décida de se reposer pour cette journée.
+
+Elle décida donc de s'asseoir confortablement dans un coin afin de
+
+-"4.1.0" Veiller amoureusement sur le sommeil de ses petits camarades (CT4) > Apporte 1 PC
+
+Pendant qu'elle allait
+
+-"1.1.0" Croquer des pierres molles (CT1) > Apporte 1 PC
+
+--- #65 · msg1027696 · Lun 21 Jan 2013, 08:48 · Gwena (Melanahbrico)
+Jour 4
+"4.0.0" Essayer de contacter la Terre avec un mégaphone géant (CT4) > Apporte 0 PC
+Jour 5
+-"3.1.0" Ouvrir un atelier de relooking extraterrestre (CT3) > Apporte 1 PC
+Jour 6
+"2.0.1" Danser le Zbouiki-bouiki (CT2) > Apporte 0 PC + 1 PA
+Jour7
+"2.1.0" Tricoter plein de trucs pour ne pas avoir froid (CT2) > Apporte 1 PC
+"3.2.0" Réaliser une fresque murale (CT3) > Apporte 2 PC
+
+--- #66 · msg1027736 · Lun 21 Jan 2013, 14:14 · dine72 (Phi-Karaho)
+Jour 7
+Finalement je l'avais eu ma comédie musicale....
+
+Mais ce que j'avais mal aux pieds! Ne serait-ce pas que...?
+
+-"0.0.0" Compter ses orteils (CTO) > Apporte 0 PC
+
+Ouf! Le problème ne venait pas de là.
+
+--- #67 · msg1027758 · Lun 21 Jan 2013, 16:26 · john doe (Invité)
+Jour 7
+Au bout d'une semaine JD remarqua enfin que 2 membres de l'expédition avait disparus - dedeland90 & Annonyme-
+
+C'est dingue que personne n'ai remarqué leur disparition... Bon je vais voir où ils sont. pensa-t'il
+
+JD fouilla les décombres de leur vaisseau - la réplique d'un drakkar ancestral et qui aurait du les mener au Grand Rebord - aucunes traces ...
+
+Seraient-ce des saboteurs ? Se seraient-ils enfuis dans les capsules de sauvetage avant le crash ? Mystère et boule de gruikm ...
+
+Occupé à farfouiller la carlingue, JD ne vit, ni ne senti qu'une ombre se glissait derrière lui. Pourtant une sorte de 7ème sens l'alerta. Il se retourna juste à temps pour voir le tarnouille bondir sur lui. Son instinct et ses réflexes lui permirent d'éviter de justesse les griffes et des dents acérées de la bête affamée. En roulant sur le coté, il eut le temps de se saisir d'un bout de métal pointu qu'il enfonça dans le flan de l'animal. Le tarnouille poussa un gémissent plaintif et rendit son dernier souffle.
+JD se redressa, tremblant un peu, contempla le cadavre :
+
+Voilà qui remplira nos estomacs ce soir !
+
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+--- #68 · msg1027781 · Lun 21 Jan 2013, 19:18 · dodo61 (Shaolanana)
+Jour 7
+
+"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+
+--- #69 · msg1027787 · Lun 21 Jan 2013, 20:00 · Kris14 (Shaolanom)
+Jour 7
+Et si quelqu'un faisait une soirée... Oups il n'avait rien à se mettre..; Vite aller hop, un peu de Floutzes, une de ces peaux de Tarnouille, une de ces pierre molles pour la couleur. Cela devrait faire 'affaire....
+Kris s'approcha d'un rocher et s'admira, se tournant et se retournant, la tête en l'air, les pieds en hauts, sur un bras... (inutile de préciser que la pierre n'était absolument pas réfléchissante... si les pierres pensaient ça se saurait)
+
+Ainsi vêtu d'un étrange accoutrement ne couvrant pas grand chose de sa peau, il se rendit sur le site où avaient lieu les spectacles. Au moins cela couvrait la partie de son corps qui faisait sa fierté... son nez.
+
+-"1.0.0" Se créer une combinaison spatiale chic et distinguée (CT1) > Apporte 0 PC
+
+--- #70 · msg1027804 · Mar 22 Jan 2013, 06:29 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 7
+Le temps passait et il était pénible de partir à la recherche d'eau. Les yeux perdus dans l'eau, elle se mit
+-"3.1.0" Réfléchir à un moyen d'avoir l'eau courante (CT3) > Apporte 1 PC
+
+"Alors, il faudrait un point de source puis faudrait un système d'écoulement et à l'arrivée un réservoir.
+Donc il faudrait déjà trouver le matériel, genre du bambou, des lianes pour fixer tout ça, creuser un trou pour la réserve et surtout trouver une source."
+
+Fatiguée de ses réflexions, elle s'endormit en rêvant d'un système qui passait entre les branches des arbres pour faire le dénivelé et qu'elle nommerait Ovital...
+
+--- #71 · msg1027805 · Mar 22 Jan 2013, 06:35 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 8
+Au réveil le lendemain, elle crut avoir la solution pour que chacun puisse avoir de l'eau à domicile et se mit en quête de trouver un point d'eau qui soit susceptible d'être le départ du système. Toute émoustillée de son idée, elle esquissa quelques pas de danse.
+
+-"2.0.1" Danser le Zbouiki-bouiki (CT2) > Apporte 0 PC + 1 PA
+
+--- #72 · msg1027810 · Mar 22 Jan 2013, 07:20 · john doe (Invité)
+Jour 8
+Repu mais épuisé par le trop plein d'émotion, JD eut le sommeil agité. Il fit un rêve dans lequel se mêlaient drakkar, Grand Rebord, Tarnouille, comédie musicale, chorégraphies endiablées.
+Le réveil fut difficile, JD se fit servi un café bien serré, café fait à base de graines locales. la réserve était quasiment épuisée. Après avoir petit-déjeuné, JD se rendit au jardin potager.
+
+-"2.2.0" Se lancer dans la culture de plantes vernaculaires (CT2) > Apporte 2 PC
+
+--- #73 · msg1027811 · Mar 22 Jan 2013, 07:38 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 8
+Un quartier de baie dans la bouche, Béru la recrache immédiatement en toussotant. Elle rature alors avec acharnement une ligne sur son calepin.
+
+[Citer]
+-Fruit vert-rouge gros comme une petite clémentine.
+
+-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+
+C’est ainsi qu’elle continue sa balade dans la flore de cette planète inexplorée.
+
+--- #74 · msg1027823 · Mar 22 Jan 2013, 08:06 · Nad (Shaolanana)
+Jour 8
+En ce 8ème jour sur cette terre hostile, Nad avait ce matin vraiment le cafard.
+Elle était persuadée qu'ils allaient tous finir ici.
+
+Elle décida donc d'aller
+
+-"0.0.0" Contempler l'Infini (CTO) > Apporte 0 PC
+
+--- #75 · msg1027828 · Mar 22 Jan 2013, 09:28 · Gwena (Melanahbrico)
+Jour 8
+Yen a marre de voir que des extraterrestres moches et pas du tout dans la tendance.
+Tel William Kernivola j'installe un stand : "un nouveau look pour une nouvelle vie"
+
+"3.1.0" Ouvrir un atelier de relooking extraterrestre (CT3) > Apporte 1 PC
+
+--- #76 · msg1027917 · Mar 22 Jan 2013, 19:42 · Thursday (Shaol' SimpsoNana)
+Jour 7
+
+-"2.2.0" Cacher la poussière et les ordures (CT2) > Apporte 2 PC
+
+Jour 8
+-"0.0.0" Compter ses orteils (CTO) > Apporte 0 PC
+
+Désolée, je dois faire court !
+
+--- #77 · msg1027919 · Mar 22 Jan 2013, 19:51 · Kris14 (Shaolanom)
+Jour 8
+Kris se réveilla de mauvaise humeur... Il voulais prendre un café, et constata que cet !@%$^*x# de JD avait fini la réserve de grains. Ni une ni deux Kris attrapa la cafetière et se précipita en hurlant vers JD
+
+Savez-vous assomer les JD à la mode... à la mode... à la mode de chez moi...
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+Une fois calmé il réalisa que son acte aurait très bien pu très mal tourné si la poignée de la cafetière n'avait cédé et que l'objet n'avait volé plus loin que Kris ne l'aurait cru.
+Il devait s'en excuser...
+
+-"1.0.0" Prier la Super Patate Masquée (CT1) > Apporte 0 PC
+
+--- #78 · msg1027922 · Mar 22 Jan 2013, 20:37 · dodo61 (Shaolanana)
+Jour 8
+
+Veiller amoureusement sur le sommeil de ses petits camarades (CT4) > Apporte 1 PC
+
+--- #79 · msg1027928 · Mar 22 Jan 2013, 23:01 · dine72 (Phi-Karaho)
+Jour 8
+Comment n'y avais je pas pensé? Vu notre situation, l'aide ne pouvait venir que du ciel...
+
+-"2.0.0" Tenter de fabriquer un émetteur céleste (CT2) > Apporte 0 PC
+
+--- #80 · msg1027929 · Mer 23 Jan 2013, 07:18 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 9
+De retour, exténuée par sa recherche d'un point d'eau adéquat à Ovital, elle s'était endormie sans demander son reste. Ce matin-là, après avoir bu son café grâce à la nouvelle réserve de grains, en chantant sans savoir pourquoi :
+« Savez-vous creuser des trous, à la mode, à la mode, savez vous creuser des trous à la mode de Kris »
+elle s'attela à faire une réserve d'eau en creusant un trou à un point stratégique du semblant de campement.
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #81 · msg1027931 · Mer 23 Jan 2013, 07:35 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 9
+-Savez-vous danser comme des fous, à la mode, à la mode, savez vous danser comme des fous à la mode de Kris
+
+Béru avait cette chanson en tête et ne pu s’empêcher de
+
+-"2.0.1" Danser le Zbouiki-bouiki (CT2) > Apporte 0 PC + 1 PA
+
+--- #82 · msg1027933 · Mer 23 Jan 2013, 07:59 · Nad (Shaolanana)
+Jour 9
+Entendre les autres survivants chanter redonna espoir et sérénité à Nad.
+C'est d'un pas léger qu'elle se dirigea vers la grotte chargée de baies et autres accessoires pour
+
+-"3.2.0" Réaliser une fresque murale (CT3) > Apporte 2 PC
+
+--- #83 · msg1027936 · Mer 23 Jan 2013, 08:50 · Gwena (Melanahbrico)
+Jour 9
+"4.2.0" Tenter de rafistoler le drakkar (CT4) > Apporte 2 PC
+
+--- #84 · msg1027941 · Mer 23 Jan 2013, 09:46 · john doe (Invité)
+Jour 9
+La veille, JD avait remarqué un phénomène étrange : les cafetières volaient bas cette saison ...
+Pour une raison inconnue, ce matin il se levait avec un air en tête ♫♫♪♪♫♪♪♫♫ .
+Sortant de leur abri de fortune, JD avisa l'enclos dans lequel paissaient quelques ruminants endémiques et s'y dirigea en chantonnant :
+
+Savez-vous traire un 'niuok, à la mode, à la mode, savez vous traire un 'niuok à la mode de Kris.
+
+-"3.3.0" Se risquer à traire un Grakniuok (CT3) > Apporte 3 PC
+
+--- #85 · msg1027942 · Mer 23 Jan 2013, 09:51 · dine72 (Phi-Karaho)
+Jour 9
+Mais quelle folle j'étais, j'avais perdu mon répertoire du mangeable dans le coin. Je ne pus que m'y remettre une nouvelle fois.
+-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+
+Il faut dire que je n'avais pas perdu ma journée car au cours de mes pérégrinations, j'avais réussi à -"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+Ceci dit j'avais également du manger un champignon hallucinogène car ayant tout oublié et n'ayant gardé aucune trace écrite (on se demande d'ailleurs sur quoi j'aurais pu écrire), je dus tout recommencer
+
+[Citer]
+- 3 PA: Doubler sa tâche pour la journée
+
+Jour 1-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Jour 2-"2.0.1" Danser le Zbouiki-bouiki (CT2) > Apporte 0 PC + 1 PA
+
+Jour 4-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+L'idée lumineuse me vint enfin. En utilisant la crete verte du tarnouille et un peu de sang, mon répertoire ne pourrait faire que des envieux.
+-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+
+Et vous me croyez si vous le voulez mais je recroisais sur ma route cet animal si étrange.
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+--- #86 · msg1027955 · Mer 23 Jan 2013, 11:27 · dodo61 (Shaolanana)
+Jour 9
+
+"0.0.0" Contempler l'Infini (CTO) > Apporte 0 PC
+
+--- #87 · msg1027993 · Mer 23 Jan 2013, 19:16 · Kris14 (Shaolanom)
+Jour 9
+Oh, mais j'ai envie de rien faire aujourd'hui... Et ce mal de crâne, j'ai tellement mal dormi cette nuit...
+Kris s'allongea et tourna, se retourna, se re-retourna (et ainsi de suite, vous complèterez vous même la suite logique) mais il n'y arrivait pas...
+Bougon il chercha autour de lui, pas de moutons... pas de berger, pas de mioums ou de Grakniuok... Pas même l'ombre d'une personne...
+Il enleva ses chaussure et chercha le sommeil.
+
+1...2...3...4 oh que cet ongle est long...5...6...7...8...9...10 l'est pas joli celui là...
+1...2...3...4 oh que cet ongle est long...5...6...7...8...9...10 l'est pas joli celui là...
+1...2...3...4 oh que cet ongle est long...5...6...7...8...9...10 l'est pas joli celui là...
+.... et ainsi de suite jusqu'à
+1...2...3...4 oh que cet ongle est long...5...Rrrrrrrrfffllllll Rrrrrrrrrflllllll
+
+-"0.0.0" Compter ses orteils (CTO) > Apporte 0 PC
+
+--- #88 · msg1028006 · Mer 23 Jan 2013, 22:16 · Thursday (Shaol' SimpsoNana)
+Jour 9
+Un peu décalée, je trouve le garde manger vide. Tant pis.
+
+"1.1.0" Croquer des pierres molles (CT1) > Apporte 1 PC
+
+--- #89 · msg1028037 · Jeu 24 Jan 2013, 11:27 · Gaelfe
+[image http://img560.imageshack.us/img560/4816/catherinenelsonfutureme.jpg] [http://imageshack.us/photo/my-images/560/catherinenelsonfutureme.jpg/]
+
+JOUR 10 - Dé 3
+
+--- #90 · msg1028042 · Jeu 24 Jan 2013, 12:22 · john doe (Invité)
+Jour 10
+A l'aube du 10ème jour, JD eut soudain une inspiration divine... Il s'approcha doucement de Nad (qu'il avait légèrement vexée quelques jours plus tôt)et lui déclama un poème de son cru :
+
+- Ô toi belle Nadège,
+Blanche comme la neige.
+Au mur tu peins une fresque,
+Tel un chef d’œuvre, presque.
+
+"0.0.0" Réciter un poème à l'oreille de son voisin (CT0) > Apporte 0 PC
+
+--- #91 · msg1028049 · Jeu 24 Jan 2013, 15:44 · Thursday (Shaol' SimpsoNana)
+Jour 10
+Hayli, haylo, je rentre du boulot !
+J'ai trouvé plein de pierres épatantes et taillé quelques arbres sur place,
+
+"4.3.0" Commencer à bâtir un village (CT4) > Apporte 3 PC
+
+Oh nom d'une bûche en polystyrène ! Mon dos n'est pas équipé, j'aurais dû me faire infiltrer du téflon dans les vertèbres !
+
+--- #92 · msg1028058 · Jeu 24 Jan 2013, 17:08 · Nad (Shaolanana)
+Jour 10
+Nad sentit le rouge lui monter aux joues à écouter JD lui réciter un poème de son cru. Mais elle ne devait pas tomber dans ce piège. Tous les hommes (ou du moins ceux qu'elle avait connu sur la planète Terre) n'avaient été que des mufles et de beaux parleurs.
+
+Elle préféra trouver une occupation qui pourrait lui faire oublier cet instant d'égarement et qui serait utile pour leur communauté.
+
+-"2.0.0" Tenter de fabriquer un émetteur céleste (CT2) > Apporte 0 PC
+
+--- #93 · msg1028062 · Jeu 24 Jan 2013, 17:38 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 10
+Danser la veille lui avait creusé l’appétit. Béru se construit une arme, une pointe en tôle provenant du drakkar, fixée à une perche en bois dont elle avait pris soin d’arracher l’écorce. C’est en âme de guerrière qu’elle part chasser.
+
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+A l’abri des arbres, un tarnouille rumine les yeux mi-clos. D’un seul geste, Béru lançe sa lance qui atterri …sur la tête d’un pauvre mapali (ce genre de tout petit lapin trop adorable) qui meurt sur le coup. Embarrassée par ce meurtre ignoble qu’elle a commis, Béru ne peut s’empêcher de
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Afin d’y enfuir le corps du malheureux ainsi que l’arme du crime.
+
+--- #94 · msg1028073 · Jeu 24 Jan 2013, 18:56 · dodo61 (Shaolanana)
+Jour 10
+
+-"2.2.0" Se lancer dans la culture de plantes vernaculaires (CT2) > Apporte 2 PC
+
+"3.1.0" Préparer un dîner presque parfait (CT3) > Apporte 1 PC
+
+--- #95 · msg1028079 · Jeu 24 Jan 2013, 19:40 · Kris14 (Shaolanom)
+Jour 10
+Madame, cette peau de Grakniuok va vous aller à merveille. Non? Vous ne trouvez pas? Mais si regardez-vous, cela met vos yeux en valeur. C'est-y pas fantastico-mirobolanto-extraordinario??? Non...
+Bien, bien, bien... Une cliente difficile, c'est parfait.
+J'ai cette crête de Tarnouille, si, si c'est de la vraie, allez-y touchez ne vous gênez pas, ce serait parfait en écharpe n'est-ce pas?....
+Euh... faites attention quand même, la bestiole n'est pas tout à fait hors service, si vous voyez ce que je veux dire...
+Mais je peux vous proposer ces jolis gants en Mioum...
+Ouch ça doit faire mal... Non ce n'est pas normal qu'ils vous aient mordu... Donner, je m'en occuperai plus tard.
+Il me reste le... le... ben non je crois qu'il ne me reste pas grand chose, vous savez avec les soldes les stocks s'épuisent vite.
+
+-"3.1.0" Ouvrir un atelier de relooking extraterrestre (CT3) > Apporte 1 PC
+
+--- #96 · msg1028089 · Ven 25 Jan 2013, 02:55 · dine72 (Phi-Karaho)
+Jour 10
+
+Je m'étais endormie repue... quand brusquement je me retrouvai à
+
+-"1.1.0" Croquer des pierres molles (CT1) > Apporte 1 PC
+
+Quel cauchemar!
+
+--- #97 · msg1028090 · Ven 25 Jan 2013, 03:01 · dine72 (Phi-Karaho)
+Jour 11
+
+Il n'y avait pas de doute,je préférai la viande
+
+"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+--- #98 · msg1028091 · Ven 25 Jan 2013, 07:11 · dodo61 (Shaolanana)
+Jour 11
+
+Après avoir englouti la bête sans partager avec les autres, et les os du monstre s'étant miraculeusement transformé en poussière, je me résignais à:
+
+"2.2.0" Cacher la poussière et les ordures (CT2) > Apporte 2 PC afin de ne pas me faire surpendre par les survivants restants.
+
+--- #99 · msg1028096 · Ven 25 Jan 2013, 08:03 · Nad (Shaolanana)
+Jour 11
+Plus les jours passaient et plus Nad s’ennuyait....Il fallait qu'elle trouve un nouvel hobby car personne ne savait quand ils seraient retrouvés.
+
+Elle décida donc d'attirer dans une grotte qu'elle avait soigneusement aménagée un couple ou deux de mioums.
+Elle avait décidé.....
+
+-"4.1.0" Élever des petits mioums (CT4) > Apporte 1 PC
+
+Ça ferait de jolies petites bêtes de compagnie.
+
+--- #100 · msg1028098 · Ven 25 Jan 2013, 08:30 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 11
+Savez-vous qui j’ai vu
+Se balader tout dodu,
+Il a tout manger
+Sans rien partager.
+
+Il les a bien planqués
+Mais je l’ai capté,
+Les os et poussières
+Dissimulés sous la terre.
+
+Faisant semblant de rien,
+Ce garçon est un coquin,
+Qui fait tout en solo,
+C’est mon ami, Dodo !
+
+-"0.0.0" Réciter un poème à l'oreille de son voisin (CT0) > Apporte 0 PC
+
+--- #101 · msg1028102 · Ven 25 Jan 2013, 09:17 · Gwena (Melanahbrico)
+jour 10
+
+"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+
+jour 11
+
+"2.2.0" Se lancer dans la culture de plantes vernaculaires (CT2) > Apporte 2 PC
+
+--- #102 · msg1028104 · Ven 25 Jan 2013, 09:18 · Thursday (Shaol' SimpsoNana)
+Jour 11
+Je m'entraîne en cachette depuis quelques jours avec Nero, le bébé Tarnouille, on a eu tellement de bonheur dans les spectacles donnés par Kris et Esme ! j'ai bricolé des chapeaux-claque et commencé à faire courir la rumeur ; j'ai préparé des instruments à cordes (bois et chanvre de Pnreopp), à vent (bois), et percus (bois et peau de Tarnouille).
+Prenez-en possession et laissez-vous posséder par leur son enivrant !
+Emplissez la jungle de vos clameurs !
+Et de vos voix puissantes traversez les lieues !
+Habillez-vous de l'âme jusqu'au corps !
+Ah qu'elle va battre, la forêt, d'un coeur enthousiaste !
+
+Je frémis, je frémis, j'en suis toute fébrile, amis, oyez mon appel et venez vous réjouir !
+
+"4.2.2" Offrir aux survivants une comédie musicale exceptionnelle (CT4) > Apporte 2 PC + 2 PA
+
+Bon, faut que je fasse une pause, sinon, je vais creuser ma tombe !
+
+"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Ah quelle belle journée, tout de même !
+
+3 PA: Doubler sa tâche pour la journée
+
+3PA :
+"1.1.1" Creuser une tombe : 1 PA
+"2.0.1" Danser le Zbouiki-bouiki : 1 PA
+"4.4.1" Chasser un Tarnouille à crête verte : 1 PA
+
+--- #103 · msg1028107 · Ven 25 Jan 2013, 09:46 · Thursday (Shaol' SimpsoNana)
+Revoilà J6, mon jour sans fin, précédents à virer, celui-ci provisoirement bon jusqu'à la prochaine...
+Jour 6
+(j'ai bien dit JOUR 6 qui était amputé !)
+
+On va l'appeler La Mère Lachaise. Et je planterai bien quelques arbres là et par là.
+Pas mal, cette pierre, pas trop dure à graver, je mets ça de côté.
+
+Et allez, on continue de creuser...
+
+"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+J'ai abusé du lait de GRakniuok fermenté, et pendant la nuit je me suis réveillée en train d'étrangler quelqu'un !
+
+"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #104 · msg1028113 · Ven 25 Jan 2013, 11:37 · john doe (Invité)
+Jour 11
+Comme souvent JD avait un petit creux ... Il alla au garde-manger en espérant grignoter un peu du tarnouille rapporté dans la nuit par Dine ... Hélas, trois hélas ! Plus un seul morceau de viande, il ne restait qu'une carcasse vide.
+Dépité, JD se rendit au dehors et ramassa un caillou qui je semblait appétissant .
+
+-"1.1.0" Croquer des pierres molles (CT1) > Apporte 1 PC
+
+--- #105 · msg1028158 · Ven 25 Jan 2013, 19:00 · Kris14 (Shaolanom)
+Jour 11
+Plic, ploc.... plic, ploc... plic...
+Plic, ploc, plic, ploc..... ploc...
+plic... ploc, ploc, ploc.... plic,plic...
+
+Ouuuhhhh que ça m'énerve... Toit tout pourri... Bon c'est pas tout ça mais si je veux dormir bien il va falloir que je fasse quelque chose pour remédier à cela.
+
+-"4.3.0" Commencer à bâtir un village (CT4) > Apporte 3 PC
+
+- 3 PA: Doubler sa tâche pour la journée
+
+[Citation de: Justification]
+
+[Citation de: kris14 le Mer 16 Jan 2013, 19:46]
+Jour 2-"4.2.2" Offrir aux survivants une comédie musicale exceptionnelle (CT4) > Apporte 2 PC + 2 PA
+
+[Citation de: kris14 le Sam 19 Jan 2013, 15:13]
+Jour 5-"2.0.1" Danser le Zbouiki-bouiki (CT2) > Apporte 0 PC + 1 PA
+
+--- #106 · msg1028189 · Ven 25 Jan 2013, 22:31 · Gaelfe
+T'as vu comme ils sont laids?
+
+Monstrueux, même!
+
+Surtout celui-là!
+
+Tu crois que c'est un mâle ou une femelle?
+
+Je sais pas trop. Ils se ressemblent tous.
+
+Comment ils font pour manger? Ils n'ont pas de scrougne tubulaire!
+
+Peut-être avec leur gloubinuche?
+
+Oui, peut-être... Z'ont pas l'air très futés en tous les cas.
+
+Ah ça non! Sont pas du genre à avoir inventé le Fluk à pernouiller le Yourgl!
+
+Hihihihi!
+
+Chut! Ris pas si fort, tu vas les réveiller!
+
+[image http://img405.imageshack.us/img405/8103/640x4489414baskingkodam.jpg] [http://imageshack.us/photo/my-images/405/640x4489414baskingkodam.jpg/]
+
+JOUR 12 - Dé 2
+
+--- #107 · msg1028213 · Sam 26 Jan 2013, 07:59 · john doe (Invité)
+Jour 12
+Le repas de la veille n'avait rassasié JD. Il prit une arme de fortune et partit dans la jungle à la recherche de gibier.
+
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+Hélas, ses talents de chasseur étaient plus que limités. Cette fois encore il du se satisfaire d'un repas minéral ...
+
+-"1.1.0" Croquer des pierres molles (CT1) > Apporte 1 PC
+
+--- #108 · msg1028215 · Sam 26 Jan 2013, 09:46 · Nad (Shaolanana)
+Jour 12
+Nad y avait pensé une partie de la nuit. Cette fois-ci, il fallait que ça fonctionne.
+Elle ne supportait être ici car en plus, elle avait l'impression d'être épiée par de drôles de petits êtres.
+
+Elle s'attacha les ailes qu'elle avait fabriqué et secoua les bras pour
+
+-"1.0.0" Essayer de s'envoler (CT1) > Apporte 0 PC
+
+--- #109 · msg1028221 · Sam 26 Jan 2013, 11:00 · Thursday (Shaol' SimpsoNana)
+Jour 12
+Frottage de mains, affûtage de coutiaux, étalage de belles nappes, et retour en cuisine.
+La braise est parfaite :
+installons nos brochettes.
+Secouons la farine
+pour la pâtisserie fine
+
+[image http://img819.imageshack.us/img819/9230/galetteo.jpg]
+C'est une vraie maison, faite hier, la galette (super fastoche, faut que je vous la copie à côté)
+
+"3.1.0" Préparer un dîner presque parfait (CT3) > Apporte 1 PC
+
+--- #110 · msg1028266 · Sam 26 Jan 2013, 14:08 · dodo61 (Shaolanana)
+Jour 12
+
+Le diner était vraiment parfait, enfin un bon déjeuner... mais maintenant qui va faire la vaisselle? Voyons voir!!! Il faut réfléchir......
+
+"3.1.0" Réfléchir à un moyen d'avoir l'eau courante (CT3) > Apporte 1 PC
+
+--- #111 · msg1028280 · Sam 26 Jan 2013, 15:24 · dine72 (Phi-Karaho)
+Jour 12
+Je me levais ce matin prise d'une brusque envie de faire de l'art et me mis à la recherche de l'endroit parfait pour
+
+-"3.2.0" Réaliser une fresque murale (CT3) > Apporte 2 PC
+
+A peine avais je fini que j'aperçus l'animal qui me permettrait de réaliser mon rêve de toujours. Sans y réfléchir plus, je courus
+
+-"8.2.1.2" Pratiquer le rodéo sur le dos d'un ver géant épineux (8 actions rouges) > Apporte 2 PC + 1 PA
+
+[Citer]
+
+-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+-"1.1.0" Croquer des pierres molles (CT1) > Apporte 1 PC
+"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+Super fière de mes exploits, je commençais à réfléchir à notre avenir sur cette planète si particulière. Mais il fallait pour prouver aux autres que j'étais prête à tout réaliser une dernière action, il est vrai, pas très glorieuse mais qui prouverait que j'étais prête à tous les extrêmes pour nous permettre de survivre.
+
+- 4 PA: Voler la journée de quelqu'un
+
+[Citer]
+Jour 9-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+Jour 11
+"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+Jour 12-"8.2.1.2" Pratiquer le rodéo sur le dos d'un ver géant épineux (8 actions rouges) > Apporte 2 PC + 1 PA
+
+[Citer]
+"3.1.0" Réfléchir à un moyen d'avoir l'eau courante (CT3) > Apporte 1 PC
+
+Mesdames, messieurs,
+
+J'ai l'honneur de me présenter à la candidature des représentants des pauvres echoués... euh non... crashés que nous sommes. En effet, comme vous avez pu le constater, si je ne suis pas très belle parleuse, je suis par contre capable de tous les exploits y compris les plus bas
+
+... je vous prie, d'ailleurs cher dodo, de bien vouloir m'excuser...
+
+et c'est ce que nous devons attendre d'un chef digne de ce nom!
+
+Mesdames, messieurs, je me présente comme chef!
+
+--- #112 · msg1028311 · Sam 26 Jan 2013, 21:04 · Gaelfe
+Elle est ambitieuse, elle a travaillé dur, n'hésitant pas à voler le boulot de ses p'tits camarades pour parvenir au sommet... Oui, chers terriens,
+
+Dine est éligible au poste de chef!
+
+Mais a-t-elle été assez rusée pour camoufler ses véritables objectifs? A vous de voter!
+
+[Citer]
+JOUR 1 :-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+JOUR 2 :-"2.0.1" Danser le Zbouiki-bouiki (CT2) > Apporte 0 PC + 1 PA
+
+JOUR 3 :-"1.0.0" Essayer de s'envoler (CT1) > Apporte 0 PC
+
+JOUR 4 :-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+JOUR 5 :-"3.2.0" Réaliser une fresque murale (CT3) > Apporte 2 PC
+
+JOUR 6 :-"4.3.0" Commencer à bâtir un village (CT4) > Apporte 3 PC
+
+JOUR 7 :-"0.0.0" Compter ses orteils (CTO) > Apporte 0 PC
+
+JOUR 8 :-"2.0.0" Tenter de fabriquer un émetteur céleste (CT2) > Apporte 0 PC
+
+JOUR 9 :-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+-"1.1.0" Répertorier les espèces locales comestibles (CT1) > Apporte 1 PC
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+JOUR 10 :-"1.1.0" Croquer des pierres molles (CT1) > Apporte 1 PC
+
+JOUR 11:-"4.4.1" Chasser un Tarnouille à crête verte (CT4) > Apporte 4 PC + 1 PA
+
+JOUR 12 :-"3.2.0" Réaliser une fresque murale (CT3) > Apporte 2 PC
+-"8.2.1.2" Pratiquer le rodéo sur le dos d'un ver géant épineux (8 actions rouges) > Apporte 2 PC + 1 PA
+-"3.1.0" Réfléchir à un moyen d'avoir l'eau courante (CT3) > Apporte 1 PC
+
+Vous avez jusqu'à Dimanche 27 janvier - 21h.
+
+--- #113 · msg1028323 · Dim 27 Jan 2013, 00:53 · Thursday (Shaol' SimpsoNana)
+Rhôôô... mais alors t'es Chef étoilé, que j'parie !
+
+--- #114 · msg1028328 · Dim 27 Jan 2013, 02:14 · Bing (Modo à la retraite)
+Soit j'en vois, des étoiles, soit tu es effectivement Le Chef Etoilé!
+C'est ça pour quoi qu'je vote!
+
+--- #115 · msg1028335 · Dim 27 Jan 2013, 09:05 · dodo61 (Shaolanana)
+Pour ma part je pense aussi que tu doit être: un chef étoilé
+
+--- #116 · msg1028336 · Dim 27 Jan 2013, 09:21 · Esmeralda (Famous Shaolanana Miss Archipel)
+Pourquoi fallait-il voler la journée de dodo, si ce n'est pour s'accaparer sa tâche. Parce que pour les autres options, Dine aurait pu le faire en jour 11.
+Donc je pense que Dine est le joyeux plombier.
+
+--- #117 · msg1028339 · Dim 27 Jan 2013, 09:35 · Nad (Shaolanana)
+Les deux métiers peuvent coller......Et c'est pas faux ce qu'avance Esmé.
+Alors je vote pour le joyeux plombier également.
+
+--- #118 · msg1028360 · Dim 27 Jan 2013, 10:04 · john doe (Invité)
+chef étoilé ou joyeux plombier ? joyeux plombier ou chef étoilé ?....
+
+D'oh ! mais je n'en sais rien ... allez pif, paf, pouf, ça sera toi : joyeux plombier
+
+--- #119 · msg1028366 · Dim 27 Jan 2013, 10:11 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Félicitations pour ta proposition de chef
+Je pense que tu es ....... Joyeux plombier !
+
+--- #120 · msg1028392 · Dim 27 Jan 2013, 16:54 · Kris14 (Shaolanom)
+Quoi déjà quelqu'un qui veut être chef??
+Kris sortit un morceau de carcasse arrondi de sa poche... Pile ou Face... Il le lança et... il prit conscience que si les deux faces étaient semblables cela ne l'aiderait pas...
+
+Je vais dire après que tu est Chef étoilé
+
+--- #121 · msg1028420 · Dim 27 Jan 2013, 22:55 · Thursday (Shaol' SimpsoNana)
+Oh oui ! Kris est dans l'étoile !
+
+--- #122 · msg1028480 · Lun 28 Jan 2013, 12:08 · Gaelfe
+Les votes sont clos. Et vous n'avez pas su vous mettre d'accord. Alors que faisait-elle, notre chère Dine, avant de se lancer dans cette désastreuse aventure? Cuisinait-elle du Shlarg confit et sa compotée de Bizibis dans les plus grands restaurants d'Uranus? Ou, armée de sa clef à molette, allait-elle combattre les fuites et sauver les éviers bouchés?
+
+Mais non, mes amis, vous n'êtes pas observateurs! Regardez : ses mollets durs comme de l'acier, son sens aigu de l'orientation, son endurance sans limite, ... Ça ne vous met pas la siphonaptère à l'oreille?
+
+Oui, chers terriens, Dine a fait carrière comme randonneuse sur Voie Lactée! Et elle est maintenant votre chef! Préparez-vous à de longues heures de balades en forêt en fredonnant "Un kilomètre à pieds, ça use, ça useuuuuuuh,..." pendant des heures et des heures et des heures! A vous les ampoules et les tendinites!
+
+Saisissez votre bâton de marche et votre petit sac à dos et acclamez bien fort votre nouvelle patronne :
+
+Gloire à Dine!
+
+Et un conseil : avant d'aller vous promener, n'oubliez pas votre Guide du Voyageur Galactique! [http://www.youtube.com/watch?v=k_FGrZ1w078]
+
+[image http://img21.imageshack.us/img21/3828/640x4776496hiwehavebeen.jpg] [http://imageshack.us/photo/my-images/21/640x4776496hiwehavebeen.jpg/]
+
+--- #123 · msg1028483 · Lun 28 Jan 2013, 12:14 · Gaelfe
+[Citer]
+
+Métiers
+
+1- Bing L'Inventeur victime du Syndrome du Démiurge :
+- Tenter de fabriquer un émetteur céleste (au moins 1 fois)
+- Creuser une tombe (au moins 1 fois)
+- Commencer à bâtir un village (au moins 1 fois)
+- Avoir au moins 24 PC2- Kris14 Le Danseur Etoile Paranoïaque :
+- Tenter d'éliminer un survivant (au moins 1 fois)
+- Offrir aux survivants une comédie musicale exceptionnelle (au moins 1 fois)
+- Avoir au moins 20 PC3- ThursdayL'Explorateur Casanier:
+- Avoir une majorité de tâches dans le campement
+- Avoir fait au moins deux actions PA
+- Avoir au moins 28 PC4- beru007Le Chef Etoilé :
+- Chasser un Tarnouille à crête verte (au moins 1 fois)
+- Répertorier les espèces locales comestibles (au moins 2 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC5- John D'ohLe Hurleur Lyrique:
+- Réciter un poème à l'oreille de son voisin (au moins 1 fois)
+- Essayer de contacter la Terre avec un mégaphone géant (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC6- GwenaLe Bâtisseur de Futilités:
+- Réaliser une fresque murale (au moins 1 fois)
+- Tenter de rafistoler le drakkar (au moins 1 fois)
+- Tricoter plein de trucs pour ne pas avoir froid (au moins 2 fois)
+- Avoir au moins 19 PC7- dine72Le Randonneur sur Voie Lactée:
+- Avoir une majorité de tâches faites hors campement
+- Avoir au moins 30 PC8- dodo61L'Etudiant en Sciences Oniriques :
+- Compter ses orteils (au moins 1 fois)
+- Se lancer dans la culture de plantes vernaculaires (au moins 1 fois)
+- Veiller amoureusement sur le sommeil de ses petits camarades(au moins 2 fois)
+- Avoir au moins 20 PC9- dedeland90
+L'Ethnologue Galactique :
+- Danser le Zbouiki-bouiki (au moins 1 fois)
+- Tenter de rafistoler le drakkar (au moins 1 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 25 PC10- Esmeralda
+Le Sculpteur de Comètes :
+- Réaliser une fresque murale (au moins 3 fois)
+- Avoir au moins 21 PC11- AnnonymeLe Bricoleur Lunatique:
+- Tricoter plein de trucs pour ne pas avoir froid (au moins 2 fois)
+- Construire une échelle pour atteindre l'étoile la plus proche (au moins 1 fois)
+- Creuser une tombe (au moins 1 fois)
+- Avoir au moins 21 PC12- NadLe Chasseur de Chimères :
+- Essayer de s'envoler (au moins 2 fois)
+- Chasser un Tarnouille à crête verte (au moins 2 fois)
+- Avoir au moins 20 PC
+
+[Citer]
+JOUR 9 : Esméralda change de profession avec Dedeland90.
+Elle perd 3¨PA et devient : L'Ethnologue Galactique :
+
+- Danser le Zbouiki-bouiki (au moins 1 fois)
+- Tenter de rafistoler le drakkar (au moins 1 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 25 PC
+
+Dedeland90 devient donc Sculpteur de comètes.

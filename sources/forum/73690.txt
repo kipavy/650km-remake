@@ -1,0 +1,1641 @@
+# [649km] - Le jeu - partie 24
+
+forum: 649km
+source: http://forum.650km.com/index.php?topic=73690.0
+messages: 139 (captures lues : 3)
+
+--- #0 · msg1029345 · Mar 05 Fév 2013, 12:39 · Mrpolins (Mister Archipel)
+Partie 24
+
+Calendrier des journées
+[Citer]
+- jour 1: dimanche 10/02 - dé = 3
+- jour 2: lundi 11/02 à 15h - dé = 5
+- jour 3: mardi 12/02 - dé = 2
+- jour 4: mercredi 13/02 à 10h - dé = 6
+- jour 5: jeudi 14/02 - dé = 1
+- jour 6: vendredi 15/02 à 13h40 - dé = 4
+- jour 7: samedi 16/02 - dé = 2
+- jour 8: dimanche 17/02 - dé = 6
+- jour 9: lundi 18/02 à 5h - dé = 1
+- jour 10: mardi 19/02 à 15h - dé = 4
+- jour 11: mercredi 20/02 à 10h - dé = 5
+- jour 12: jeudi 21/02 à 13h20 - dé = 3
+- jour 13: vendredi 22/02 - dé = 6
+- jour 14: samedi 23/02 - dé = 2
+...
+
+Tableau des statuts
+[image http://i362.photobucket.com/albums/oo68/mrpolins/650km%20-%20Bazar/sanstitreku7.jpg]
+
+Liste des joueurs
+[Citer]
+1- Nad - joueur 1
+2- Esmeralda - joueur 2
+3- Beru007 - joueur 3
+4- Gwena - joueur 4 (éliminée au jour 14)
+5- John d'Oh - joueur 5 (éliminé au jour 14)
+6- Bing - joueur 6
+7- Thursday - joueur 7 (éliminée au jour 14)
+8- Ennoid - joueur 8
+9- Gaelfe - joueur 9
+10- Dine72 - joueur 10
+
+Liste des Tâches
+[Citer]
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+-"0.0.0.2" Organiser une séance massages (CTO) > Apporte 0 PC
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"2.0.0" Conspirer contre les autres joueurs (CT2) > Apporte 0 PC
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+-"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+-"3.0.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+-"3.1.0.1" Préparer la pitance (CT3) > Apporte 1 PC
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+-"4.0.1" Faire le tour de l'île à la nage (CT4) > Apporte 0 PC
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+-"4.1.0" Épier son amant (CT4) > Apporte 1 PC
+-"4.2.0" Faire des offrandes au MJ (CT4) > Apporte 2 PC
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+[Citer]
+Légende
+En rouge: Vous sortez du campement pour chercher de quoi manger.
+En orange: Vous sortez du campement pour trouver un moyen de rester sur cette île.
+En rose (hotpink): Vous sortez du campement pour améliorer votre quotidien.
+CT: Compétence de Travail.
+PC: Point de Compétence.
+PA: Point d'Action.
+
+Liste des Tâches Prestigieuses
+[Citer]
+-"8.2.1.1" Construire une hutte verrouillée de l'intérieur (8 actions oranges) > Apporte 2PC + 1PA
+-"8.2.1.2" Combattre la bête des ruines (8 actions rouges) > Apporte 2 PC + 1 PA
+-"8.2.1.3" Fabriquer un jacuzzi près de la source (8 actions roses) > Apporte 2 PC + 1 PA
+Liste des actions PA
+[Citer]
+- 2 PA: Obtenir un indice sur le métier d'un autre joueur (par MP)
+- 3 PA: Doubler sa tâche pour la journée
+- 3 PA: Échange de profession avec un joueur choisi (par MP)
+- 4 PA: Annule un échange de profession (par MP)
+- 4 PA: Voler la journée de quelqu'un (le post qui précède)
+- 4 PA: Le "paf" assomme un autre survivant et l'empêche de jouer pour deux journées
+
+[Citer]
+Evènements particuliers
+- Jour 2 : Beru007 trouve une rose, elle fait une tâche supplémentaire (tenter de tuer un survivant)
+- Jour 8 : Dine vole la journée de Nad
+
+--- #1 · msg1029346 · Mar 05 Fév 2013, 12:39 · Mrpolins (Mister Archipel)
+Règles supplémentaires pour la partie
+[image http://media.650km.com/media/7/data/objets/907/61441016.gif]
+Les Amoureux
+[Citer]
+
+________
+
+En ce début d'année, Cupicon, petit ange adorant accoupler les gens de façon aléatoire et de manière à mettre son grain de sel rose là où il n'y a pas besoin, se cache sur la petite île se trouvant à 649km de toute terre civilisée sur laquelle dix pauvres andouilles prêtes à être casées ensemble se retrouvent.
+Vous pensiez prendre votre petit avion tranquillement, mais ne vous inquiétez pas, le fait que vous ne vous soyez pas lavé depuis approximativement trois jours ne vous empêchera pas de trouver compagnon.
+Le 14 Février arrive à grands pas mais Cupicon a envie de tester ses nouvelles flèches ; quoi de mieux que dix êtes humains prêts à s'aimer dans la nianianterie la plus aiguë?
+
+► En début de partie, 5 couples sont formés. Ils resteront jusqu'à la fin du jeu et doivent rester secrets.
+
+► Chaque couple pourra discuter en MP et chacun pourra dévoiler son rôle à son amoureux, puis établir une stratégie.
+
+► Si un joueur est éliminé, sont amant l'est aussi. Et inverse : l'amant du joueur qui sera chef gagnera lui aussi.
+
+► L'amoureux d'un joueur qui se présente comme chef ne peut pas dévoiler le rôle de l'autre.
+Exemple: si Polins est amoureux d'Ennoid et que Ennoid (sapeur-pompier) se présente en tant que chef, Polins ne pourra pas voter "sapeur-pompier".
+Les Tâches inédites
+[Citer]
+► De plus, des tâches inédites se sont glissées dans le jeu :
+- cueillir des baies comestibles => cueillir des roses
+- veiller la nuit => épier son amant
+- donner des cours de savoir vivre => donner des leçons de séduction
+- s'extasier devant un oiseau blessé => écrire dans son journal intime
+
+► Les tâches oranges sont changées en "vous sortez du campement pour trouver un moyen de rester sur cette île". La tâche prestigieuse est par conséquent elle aussi modifiée.
+Les Roses
+[Citer]
+► Des roses (voir le petit dessin au-dessus) seront dispersées tout au long de la partie dans tout le forum (catégorie du Compost/Poubelle exceptée). Je ne vous dirai pas quand je les ajouterai. Il y en aura cinq dispersées au maximum.
+
+► Le joueur qui trouve une rose doit citer le post ou bien donner le lien vers le post sur le topic du jeu. Il ne s'agit pas de posts où il y avait déjà des roses dedans mais des posts que j'aurai modifié.
+
+► Le bénéfice de chaque rose obtenue peut varier. Le résultat sera publié officiellement dans le topic du jeu.
+
+► Chaque joueur ne peut dévoiler plus de deux roses dans toute la partie.
+
+--- #2 · msg1029354 · Mar 05 Fév 2013, 12:57 · Mrpolins (Mister Archipel)
+Les Dix Métiers
+
+[Citer]
+L'apiculteur de chez Bouton Floral - parce qu'ils le valent bien :
+- Cueillir des roses (exactement 3 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 21 PC
+
+La caissière dépressive jusqu'à ce jour :
+- Raconter sa vie à qui veut bien l'entendre (au moins 1 fois)
+- Faire le tour de l'île à la nage (au moins 2 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 20 PC
+
+L’échappé de l'asile psychiatrique :
+- Se faire un masque de bave de nasique (au moins 1 fois)
+- Raconter sa vie à qui veut bien l'entendre (au moins 2 fois)
+- Avoir fait au moins deux actions PA
+- Avoir au moins 22 PC
+
+Jack & Co., le boucher des halles :
+- Chasser l'ours des forêts (au moins 1 fois)
+- Relever des pièges (au moins 2 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 22 PC
+
+Le journaliste reporter pour Enquête Exclusive sur la télé-réalité :
+- Donner des leçons de séduction (au moins 1 fois)
+- Ecrire dans son journal intime (au moins 1 fois)
+- Faire des offrandes au MJ (au moins 1 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 25 PC
+
+L'opticien qui aime le rock et les louves :
+- Guetter un navire au loin (au moins 3 fois)
+- Relever des pièges (au moins 1 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 21 PC
+
+Le père en quête de famille recomposée :
+- Avoir une majorité de tâches dans le campement
+- Avoir fait au moins deux actions PA
+- Avoir au moins 28 PC
+
+La maniaque de la propreté, version Bree van de Kamp :
+- Récurer le campement avec une brosse à dent (au moins 1 fois)
+- Donner des leçons de séduction (au moins 2 fois)
+- Avoir fait au moins une action PA
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 21 PC
+
+Le sapeur-pompier sexy :
+- Guetter un navire au loin (au moins 1 fois)
+- Faire des offrandes au MJ (exactement 1 fois)
+- S'occuper du feu (au moins 3 fois)
+- Avoir au moins 24 PC
+
+Hercule, ancien super-héros :
+- Tirer au flanc (au moins deux fois)
+- Avoir fait au moins deux actions PA
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 20 PC
+
+--- #3 · msg1029884 · Dim 10 Fév 2013, 14:43 · Mrpolins (Mister Archipel)
+Dans l'avion vous amenant sur "L'île des plaisirs", vous vous regardez mutuellement, tous étrangers les uns des autres, les caméras braquées sur chacun de vous.
+
+Vous êtes les dix candidats retenus pour l'émission, après un casting de prestige. Vous allez passer quelques jours sur cette île. Le but du jeu fixé par le staff est très clair : faire semblant de former avec un inconnu l'un des cinq couples. Vous ouvrez une enveloppe et lisez le nom de votre partenaire. Certains sont déçus, d'autres plutôt contents : *Ça aurait pu être pire...*
+
+Chacun sa poire, chacun ses activités à remplir. Et le couple gagnant remportera un gros chèque. Pourquoi participer à cette émission ? L'appât du gain ou être filmé et vu à la télé, par Mamie Simone qui vous regardera dans son fauteuil, à 6490 kilomètres d'ici...
+
+Le petit avion atterrit sur cette île. Grand soleil,vent chaud passant dans les cheveux des dix candidats. Puis l'avion repart. L'île est très petite, entre sable blanc et jungle touffue, et bordée par un océan d'un bleu magnifique. Les caméras fixées dans les arbres vous rappellent à la tâche : vous passez sur la grande antenne française, il va falloir leur donner du spectacle...
+
+Jour 1 - Dé = 3
+
+--- #4 · msg1029886 · Dim 10 Fév 2013, 17:32 · Nad (Shaolanana)
+Jour 1
+"L'île des plaisirs".....Quelle drôle d'idée de s'être inscrite dans cette émission ????
+Et toutes ces caméras qui allaient les observer et renvoyer leur image dans ces foyers.
+
+Nad fût un instant déstabilisée avant de trouver ce qu'elle devait faire.......
+
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+--- #5 · msg1029889 · Dim 10 Fév 2013, 18:24 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 1
+Passer à la TV dans ce genre de télé-réalité rend Béru impatiente, excitée et en même nerveuse. Elle rêvait depuis très longtemps de pouvoir être prise comme candidate. C'est avec une grande curiosité, le coeur battant à la chamade qu'elle arrache grossièrement le repli de l'enveloppe pour y lire le prénom de son élu. Un sourire sur le coin de ses lèvres, elle jette rapidement un regard discret vers son nouveau compagnon d'aventure.
+
+-"4.1.0" Épier son amant (CT4) > Apporte 1 PC
+
+--- #6 · msg1029907 · Dim 10 Fév 2013, 21:21 · Gwena (Melanahbrico)
+jour 1
+
+"4.2.0" Faire des offrandes au MJ (CT4) > Apporte 2 PC
+
+"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #7 · msg1029923 · Lun 11 Fév 2013, 07:33 · john doe (Invité)
+JOUR 1
+Enfin ! Oui, enfin ils étaient posés sur l'ile des plaisirs.
+JD attendait ça depuis plusieurs jours. Et 3 jours plutôt le courrier tant espéré était arrivé : il était parmi les 10 derniers candidats. Sa valise faite à la hâte, il avait rapidement rejoint l'aéroport, embarqué dans le vol affrété par la prod'. Le confort était moyen et le personnel de bord restreint. Tant pis. On verrait la suite.
+
+Une fois posé, le staff distribua des enveloppes à chaque participant et le jeu démarrait.
+JD essaya d'identifier sa partenaire de jeu, il balaya du regard les badges nominatifs des candidates. Ses yeux montèrent jusqu'au visage : déjà elle lui envoyait un sourire radieux. Ça commençait bien.
+
+Par contre, l'hébergement était du même niveau que l'avion ... Pas de temps à perdre :
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #8 · msg1029960 · Lun 11 Fév 2013, 10:59 · Thursday (Shaol' SimpsoNana)
+Jour 1
+Bon, ben on va devoir camper sur cette île...
+J'ai déjà faim.
+
+"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #9 · msg1029970 · Lun 11 Fév 2013, 11:39 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+[Citation de: Orq64 le Sam 04 Août 2012, 22:17]
+
+[Citation de: vonotar le Lun 23 Juil 2012, 08:49]
+Par contre 20 paires de bottes de pirates
+Alors, celles-ci, j'en ai 82 paires !
+
+[Citation de: orangevg le Lun 23 Juil 2012, 12:25]
+dans les cages, je choisis toujours celle de conquistador, les vêtements ont de meilleures caractéristiques.
+C'est vrai, mais j'aime bien le sabre de pirate pour sa solidité.
+
+[image http://media.650km.com/media/7/data/objets/907/61441016.gif]
+
+--- #10 · msg1030025 · Lun 11 Fév 2013, 15:03 · Gwena (Melanahbrico)
+Après avoir donné un petit billet en douce au présentateur de l'émission et creusé ma tombe, on ne sait jamais ce qui peut arriver dans ce genre de jeu, c'est ça qui est génial, et je suis prêt à mourir si c'est en tant que star , je vais un peu nettoyer le camp, qui n'est pas du tout présentable pour passer à la télé
+
+JOUR 2
+
+"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+tentons quand même de rester sexy en toute occasion afin de pouvoir pourquoi pas changer de partenaire à la fin du jeu, je suis un peu là pour ça aussi, même si ma douce ne s'en doute pas
+
+--- #11 · msg1030030 · Lun 11 Fév 2013, 15:06 · Thursday (Shaol' SimpsoNana)
+Jour 2(l'heure c'est l'heure )
+
+Matez-moi ces balaises qui s'approchent du lagon !
+On va le faire à l'ancienne, je vais choper quelques diptères, des vrais,
+
+[image http://img837.imageshack.us/img837/2940/dipterex2.jpg]
+(ben oui, ça va être la Saint-Valentin !)
+pas des en plastique qu'on trouve même en supermarquette !
+
+[image http://img706.imageshack.us/img706/2632/mouchespeche.jpg]
+
+2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+Faites chauffer le barbecue !
+
+--- #12 · msg1030038 · Lun 11 Fév 2013, 15:17 · Gaelfe
+JOUR 1
+- Il est pas bien beau!
+- T'aurais pu trouver mieux...
+- Ou pire...
+- Ça c'est pas certain!
+- Ils t'ont pas gâté, c'est sûr!
+- Moi, j'le trouve pas mal.
+- T'es aveugle, ma pauvre fille?
+- Mais si, en plissant les yeux...
+- Et en louchant un peu...
+- Mouais...
+- Il a toujours l'air niais en tous les cas.
+- Même en agitant la tête de droite à gauche...
+- Ou en remuant les narines de haut en bas...
+- Bon, d'accord, peut-être...
+- Pas peut-être! Il a l'air idiot!
+- C'toi l'idiote!
+- Tu m'parles pas sur ce ton!
+- J'te parle comme je veux!
+- Ah, commencez pas, hein!
+- Qu'est-ce qu'elle a celle-ci?
+- Ouais, qu'est-ce que t'as?
+- Tu veux t'battre?
+- Vous m'faites pas peur!
+- Minable!
+- Calmez-vous, ça va mal finir...
+- Toi, tu te calmes!
+- Non, toi!
+- Pauvre cloche!
+- Gargouille!
+- Scolopendre!
+- Tête de poulpe!
+- Face de limace!
+- Eh!
+- Oh!
+- On avait dit : pas les mollusques.
+- Oui, on l'avait dit!
+- Pas les mollusques!
+- C'est la règle!
+- Désolée.
+- Mes mots ont dépassé ma pensée.
+- C'est bon.
+- T'es pardonnée.
+- Mais recommence pas.
+- Bon, ben...
+- Qu'est-ce qu'on fait?
+- Chais pas.
+- Moi, j'ai faim.
+- Pas moi.
+- Z'avez pas sommeil?
+- Non.
+- Un peu.
+- Moi, j'dis que...
+- Tu devrais aller chercher à manger!
+- Et toi , tu devrais aller discuter avec l'autre là.
+- Quel autre?
+- Le moche.
+- Le benêt.
+- Il est pas moche!
+- La ferme!
+- Toi, la ferme!
+- D'où tu me donnes des ordres?
+- Pour qui elle se prend?
+- J'vais t'en coller une!
+- Ah ouais?
+- Ouais!
+- Et ben, viens, j't'attends!
+- Non, toi, tu viens!
+- Non, toi!
+- Crapaud!
+- Ragondin!
+- Crâne d'huitre!
+- Eh!
+- Oh!
+- On avait dit : pas les...
+
+Faisant taire les voix dans sa tête, Gaelfe s'en alla en chantonnant. Elle espérait trouver de quoi faire un bon repas ce soir.
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #13 · msg1030044 · Lun 11 Fév 2013, 16:49 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 1
+Elle prit l’enveloppe qu’on lui tendait et tout en jetant un regard noir au messager, elle l’ouvrit et jeta un œil sur le nom inscrit.
+
+Quel nom ! C’est une fille ou un gars ?
+
+N’obtenant réponse, Esme n’eut que le choix de s’installer dans l’avion et observer mine de rien, chacun des passagers.
+
+Va falloir que je me fasse discrète pour savoir qui est cet(te) énergumène.
+
+Et voilà qu’on devinait l’île par le hublot et oh surprise, il ne semblait avoir aucun complexe ni même le moindre baraquement pour se loger. Tout en écarquillant les yeux sur le manque de civilité, elle resta le nez collé sur le hublot alors que l’avion avait atterri mais il était temps de sortir de l’avion et de rejoindre les autres et ce n’est pas l’envie qui la motivait loin de là, mais bon quand il faut y aller, faut y aller.
+Maugréant contre son frère qui l’avait inscrite, elle se releva d’un bond et d’un pas décidé rejoignit le groupe en affichant son plus large sourire hypocrite pour ces foutous caméras qui trainaient partout tout en marmonnant.
+
+Heureusement qu’il y a l’appât du gain, sinon pfff... Mais quand même, faut être fou pour tenter cette aventure à la vue de tout un chacun. Je te hais mon frère…
+
+Après l’effet de surprise, elle se présenta aux autres en faisant le tour et ne marqua aucun signe extérieur (pas de richesse) quand elle sut qui était l’individu qui est son soi-disant partenaire.
+
+Une chose de faite et zou. Bon et maintenant ?
+
+Elle observa un moment les uns et les autres s’activer avant de lever les épaules et de filer vers l’océan
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+en espérant qu’il se rapproche pour fuir cet endroit. Franchement, ce n’était pas son truc d’être dans une téléréalité.
+
+--- #14 · msg1030045 · Lun 11 Fév 2013, 16:51 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 2
+Après une nuit mouvementée au bord de la plage, elle se déshabilla et fila se baigner pour se décrasser un peu mais l’appel de la nature la fit aller en forêt en évitant les caméras : il y avait des limites à son manque de pudeur hein.
+Au loin, elle perçut des bruits de gros animal et fila vite trouver de quoi
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+pour faire une fosse à ours. Après avoir bien sué eau et sang, elle mit quelques branchages pour cacher le piège et se mit de façon que le vent porte son odeur vers l’animal au loin.
+Tout en faisant du bruit et bougeant près de la fosse, elle nargua la proie pour qu’il espère croire qu’elle était la proie.
+
+Allez mon petit, viens manger, c’est bon par ici. Regarde, je m’offre à toi ! Allez viens ! Petit, petit, petit…
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #15 · msg1030050 · Lun 11 Fév 2013, 17:28 · john doe (Invité)
+JOUR 2
+Le jeu était bien lancé, JD se sentait comme chez lui, à l'aise devant les caméras. En plus, les candidates étaient en majorité, ce qui n'était pas pour lui déplaire. L'ile aux plaisirs décuplait sa libido - surement le parfum envoutant des roses dont l'ile était entièrement couverte.
+Après avoir fait quelques étirements et exercices physiques (dans le but non avoué de séduire la gente féminine), JD héla ces demoiselles qui se réunirent autour de lui :
+
+- Dites les filles, savez-vous que la semaine dernière j'ai déjeuné avec Brad Pitt ? Il me disait qu'il pensait sérieusement à un rôle pour moi dans le prochain Ocean's fourteen .... blabla blabla blabla
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #16 · msg1030057 · Lun 11 Fév 2013, 18:00 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 2
+Cassez un oeuf entier dans le récipient. Ajoutez-y du sable fin, des crottes de lapin écrasées, des feuilles de palmées finement hachées, des yeux de poisson si vous en avez sous la main, des poils de n'importe quel être vivant (ou morts) et enfin de la bave de nasique. Laissez reposer sous le soleil pendant une heure.
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+-Brad Pitt ??!! Houuuuuu
+
+Mais Béru, le visage enduit de l'épaisse substance brunâtre, s'interrompt subitement de sa folle réaction, seul LUI devait compter maintenant.
+
+--- #17 · msg1030070 · Lun 11 Fév 2013, 19:30 · Gaelfe
+JOUR 2
+On le lui avait dit : pour réussir en téléréalité, il faut des cris et des coups, il faut des papouilles et des bisous, il faut d'la haine et d'la romance.
+
+Gaelfe était un peu enrouée ce matin. Sûrement, cette fichue brise marine. Fallait pas compter sur elle pour hurler aujourd'hui. Oh que non. Et puis en plus, elle se sentait toute faible. C'était sûr, elle avait du attraper la grippe. Manquait plus que ça. Quelle poisse. Jamais d'chance. Toujours à elle que ça arrivait ce genre de truc. Vraiment, c'était pas du juste. Pourquoi elle? Elle avait rien fait d'mal, sapristi! Sa tête à couper que quelqu'un avait triché. On avait du l'empoisonner. La contaminer avec un virus exotique. Pas possible autrement. Z'étaient tous jaloux. Z'avaient peur d'elle. C'pour ça...
+Enfin, bref, elle n'allait certainement pas abimer ses petits poings délicats en les fracassant sur le crâne d'un de ces méchants candidats.
+
+Il restait l'histoire d'amour. Gaelfe n'était pas contre quelques gouzis-gouzis. Y en avait une qui lui plaisait bien. Enfin, au début. Parce qu'ensuite, elle s'était mise à nettoyer le campement. Avec un balai. Un balai! Gaelfe détestait les balais. Elle ne supportait pas leur air hautain. Pour qui se prenaient-ils?
+
+Ensuite, elle avait remarqué une jolie naïade qui sortant de l'eau, avait commencé à creusé le sol. Gaelfe s'était donc approchée lentement, tapie dans l'ombre et à l'instant précis où elle allait se jeter sur la jeune femme pour l'estourbir de câlins, cette dernière s'écria :
+
+[Citation de: Esmeralda le Lun 11 Fév 2013, 16:51]
+[...] Regarde, je m’offre à toi ! Allez viens ! Petit, petit, petit…
+C'était raté. La jeune femme avait visiblement quelqu'un d'autre à séduire.
+
+Un peu vexée, Gaelfe s'éloigna. Elle croisa un Apollon qui racontait des histoires qui avaient l'air très drôles. Mais, il y avait bien trop de monde autour de lui. Gaelfe était pudique.
+
+Elle continua son chemin. Un être abominable se dressa devant elle. Son visage dégoulinait et une odeur de putréfaction se dégageait de lui. Certainement pas l'odeur de l'amour!
+
+Gaelfe s'enfuit. Essoufflée, elle finit par s'assoir sur le sable. Y avait bien encore son partenaire secret. Elle pourrait lui faire des bisous. Non. Fallait pas exagérer quand même.
+
+Bon, si elle voulait devenir une star de la téléréalité, y avait pas 36 solutions. Elle s'approcha de la jeune femme qui pêchait non loin de là. Battant des cils et arborant une moue boudeuse du plus bel effet, elle s'accroupit près d'elle. Et plongeant son regard langoureux dans le sien, Gaelfe avança doucement la main.
+
+Motus et Mouche cousue!, s'exclama-t-elle en s'enfuyant avec une pleine poignée d'insectes volants.
+
+Elle les empaqueta soigneusement dans une feuille de bananier et la fit passer en douce à un jeune caméraman.
+
+Pour Mrpolins, murmura-t-elle.
+
+Elle espérait vraiment que ce présent lui permettrait d'accéder rapidement à la célébrité.
+
+-"4.2.0" Faire des offrandes au MJ (CT4) > Apporte 2 PC
+
+--- #18 · msg1030081 · Lun 11 Fév 2013, 20:13 · Nad (Shaolanana)
+Jour 2
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #19 · msg1030099 · Mar 12 Fév 2013, 04:02 · dine72 (Phi-Karaho)
+Jour 1
+
+Mais quelle idée! S'inscrire dans une émission de téléréalité... et à l'autre bout du monde! Comme si j'avais une chance d'y rencontrer l'élu de mon coeur!
+Furieuse après moi meme, je descendis de cet avion sans meme avoir pris la peine d'ouvrir mon enveloppe.
+
+Ceci dit il n'était pas question que je me laisse aller. Il me fallait trouver mon déjeuner
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #20 · msg1030100 · Mar 12 Fév 2013, 04:07 · dine72 (Phi-Karaho)
+Jour 2
+
+N'étant toujours pas décidée a savoir qui serait mon alter ego, je m'enfuis dans la foret. Quelle ne fut pas ma surprise de me retrouver en train de
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+De toute évidence l'ambiance commençait à déteindre sur moi puisque j'avais continué et
+
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+A qui me demanderez vous? Mais aux roses bien sur!
+
+--- #21 · msg1030102 · Mar 12 Fév 2013, 06:48 · Mrpolins (Mister Archipel)
+Jour 3 - Dé = 2
+
+--- #22 · msg1030104 · Mar 12 Fév 2013, 07:21 · Nad (Shaolanana)
+Jour 3
+Tous avaient l'air plus ou moins "spéciaux", ils faisaient un peu peur à Nad.
+Jamais elle n'arriverai à s'acclimater elle en était certaine. L'angoisse au fond d'elle était trop importante.
+
+Il fallait qu'elle se libère afin de pouvoir gagner cette télé-réalité. Cela passait par un rituel un peu bizarre.....
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #23 · msg1030118 · Mar 12 Fév 2013, 07:38 · john doe (Invité)
+JOUR 3
+JD avait su capté l'attention des ses partenaires féminines. Il était temps de passer aux choses sérieuses. S'isolant dans ses "appartements", il fit sa toilette et prit soin de son apparence.
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+Une fois revêtu de sa plus belle tenue (tongs à paillettes, bermuda à cœurs, chemise hawaïenne ouverte sur son poitrail musclé et velu et parfum envoutant), JD rameuta les candidates :
+
+- Les Filles ! Rendez-vous sur la plage ! Aujourd'hui c'est la teuf ! Qui veut être la première à danser avec moi ?
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #24 · msg1030119 · Mar 12 Fév 2013, 07:46 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 3
+En voyant l'accoutrement plus qu'étrange de JD, Béru ne peut s'empêcher de
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #25 · msg1030123 · Mar 12 Fév 2013, 08:22 · Thursday (Shaol' SimpsoNana)
+Jour 3
+Grosse journée protéines !
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #26 · msg1030126 · Mar 12 Fév 2013, 08:51 · Gwena (Melanahbrico)
+Jour 3
+
+"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #27 · msg1030194 · Mar 12 Fév 2013, 20:02 · Gaelfe
+JOUR 3
+
+Gaelfe croisa John D'oh.
+
+Ô Divines Flammes, Ô Puissant Brasier, crépitez, flambez! Que, devant vous, mes pupilles s'embrasent, mes iris brûlent, mes globes oculaires fondent! Que le Grand Feu Purificateur purge mes rétines de cette vision d'horreur! Vade retro bermudas, tongs et paillettes!
+
+-"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+
+--- #28 · msg1030223 · Mar 12 Fév 2013, 21:38 · dine72 (Phi-Karaho)
+Jour 3
+La fête de JD avait semble t il emballé toutes les filles. Histoire de ne pas me faire remarquer, je m'en allai
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+histoire de participer à la décoration, meme si c'était un peu moins flamboyant...
+
+--- #29 · msg1030268 · Mer 13 Fév 2013, 10:00 · john doe (Invité)
+JOUR 4
+La fête organisée par JD avait été un franc succès, elle avait duré jusqu'au bout de la nuit. Tout le monde s'était amusé comme des fous, dansant, buvant et se séduisant mutuellement. Certaines scènes allaient surement passer au zapping ou dans le bêtisier.
+
+Après une courte nuit de sommeil, JD se réveilla avec l'âme guillerette. Ce matin il avait envie d'être romantique. Une rose rouge pour chacune des filles présentes lui vaudrait bien un bisou - ou plus si affinité.
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+- D'oh ! Mais ça pique !
+
+--- #30 · msg1030269 · Mer 13 Fév 2013, 10:02 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 4
+-A la fête forraine, c’est toujours ma sœur qui arrivait à choper la flosh dans le manège. Du coup, elle avait droit à des tours en plus. C’est peut être pour cela qu’aujourd’hui, elle tourne rond, elle a gardé le rythme. Comment ça « tourner rond », ça se dit pas ?
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #31 · msg1030270 · Mer 13 Fév 2013, 10:02 · Gwena (Melanahbrico)
+Jour 4
+"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #32 · msg1030271 · Mer 13 Fév 2013, 10:04 · Thursday (Shaol' SimpsoNana)
+Jour 4
+Aujourd'hui, je tire ma flemme...
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #33 · msg1030272 · Mer 13 Fév 2013, 10:05 · Nad (Shaolanana)
+Jour 4
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+La séduction passe avant tout par des estomacs bien remplis, non ?
+
+--- #34 · msg1030290 · Mer 13 Fév 2013, 13:23 · dine72 (Phi-Karaho)
+JOUR 4
+La fête d'hier avait été trop bien.
+Ayant fini par céder à la tentation de voir avec qui j'avais été accouplée... euh assortie, j'en avais profité pour me rapprocher de mon élu.
+
+Il me fallait à tout prix recommencer. je décidais sans perdre une minute d'
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #35 · msg1030303 · Mer 13 Fév 2013, 18:01 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 3
+Du coin de l’œil, Esme s’était aperçue que faute d’ours, elle avait attiré une nana un peu fofolle.
+Son envie de prendre au piège un animal tombant à l’eau, elle retourna au campement se reposer.
+Le Lendemain, au rythme de la complainte au feu de la fofolle, Esme se mit à
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC.
+
+--- #36 · msg1030306 · Mer 13 Fév 2013, 18:02 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 4De nature solitaire, ce jour-là, elle se mit dans un coin pour
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+Et après un remerciement du bout des lèvres, se servit de la rose de l’énergumène comme marque-page.
+
+--- #37 · msg1030338 · Jeu 14 Fév 2013, 07:36 · Mrpolins (Mister Archipel)
+Jour 5 - Dé = 1
+
+--- #38 · msg1030340 · Jeu 14 Fév 2013, 07:58 · Nad (Shaolanana)
+Jour 5
+La séduction ça va bien un moment mais ça fatigue. Nad avait décidé qu'aujourd'hui était journée de repos......
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #39 · msg1030346 · Jeu 14 Fév 2013, 08:16 · Thursday (Shaol' SimpsoNana)
+Jour 5
+
+Les espèces endogènes sont tout à fait intéressantes, mais les comestibles ne sont pas légion. Alors il faut aller les chercher comme on peut.
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #40 · msg1030356 · Jeu 14 Fév 2013, 09:54 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 5
+Il fallait un endroit pour mettre tous les déchets, pour cela elle décida de
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #41 · msg1030386 · Jeu 14 Fév 2013, 13:38 · Ennoid (Répertorieuse Shaol')
+Jour 1
+Mais où était donc passée cette candidate que tous avaient pu apercevoir dans l'avion mais qui avait mystérieusement disparue après l'atterrissage? Souhaitant plaire à son partenaire elle était immédiatement partie à la recherche du cadeau parfait, quelque chose qui l'impressionnerait...
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+Elle revint triomphante vers le campement, armée de son butin végétal qu'elle s'apprêtait à remettre à son valentin, lorsqu'elle aperçu celui-ci discutant avec une autre candidate. Anéantie par cette haute trahison elle resta planquée dans les buissons, mangea les roses cueillies plus tôt (fallait bien se nourrir un peu!), et réfléchit jusqu'à la nuit à une façon discrète de se débarrasser de cette horrible pouffiasse qui tentait déjà de lui voler son namoureux...
+
+-"2.0.0" Conspirer contre les autres joueurs (CT2) > Apporte 0 PC
+
+--- #42 · msg1030392 · Jeu 14 Fév 2013, 13:49 · Ennoid (Répertorieuse Shaol')
+Jour 2
+Cruellement en manque d'imagination pour assouvir sa terrible vengeance elle passa la journée entière assise sur la plage à...
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #43 · msg1030394 · Jeu 14 Fév 2013, 13:57 · john doe (Invité)
+JOUR 5
+Chaud comme la braise, JD papillonnait d'une fille à une autre : son seul rival (masculin) était alité avec une forte grippe. Autant en profiter , une telle occasion ne se présenterait plus.
+
+Bon allez les filles ! On remet ça ! Musique à donf et champ' à gogo !
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #44 · msg1030396 · Jeu 14 Fév 2013, 14:10 · dine72 (Phi-Karaho)
+JOUR 5
+Il fallait que je raconte tout ce qui s'était passé la nuit dernière
+
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+
+--- #45 · msg1030397 · Jeu 14 Fév 2013, 14:16 · Ennoid (Répertorieuse Shaol')
+Jour 3
+Une autre journée qu'elle passa seule sur la plage, loin des autres candidats, trop occupée à discuter avec un joli petit crabe qui passait par là...
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+C'est bien connu, la solitude est néfaste pour la santé mentale.
+
+--- #46 · msg1030403 · Jeu 14 Fév 2013, 14:39 · Ennoid (Répertorieuse Shaol')
+Jour 4
+Petite fringale aujourd'hui...
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+Autant tirer profit de toutes ces mouches qui lui tournaient autour depuis quelques jours! Qui aurait cru qu'il pouvait y avoir des avantages à ne plus prendre de douche!
+
+--- #47 · msg1030405 · Jeu 14 Fév 2013, 14:49 · Ennoid (Répertorieuse Shaol')
+Jour 5
+Aujourd'hui Ennoid se décida enfin à rejoindre le campement et les autres candidats. Elle en apostropha un au hasard et lui raconta ses fabuleuses péripéties des derniers jours.
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #48 · msg1030412 · Jeu 14 Fév 2013, 15:20 · Gwena (Melanahbrico)
+Jour 5
+
+"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #49 · msg1030423 · Jeu 14 Fév 2013, 16:50 · Gaelfe
+JOUR 4
+
+♪ Oh mon bateau
+Tu es le plus beau des bateaux
+Et tu me guides sur les flots
+Vers ce qu'il y a de plus beau
+Tu es le plus beau des bateaux ♫
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #50 · msg1030431 · Jeu 14 Fév 2013, 17:37 · Gaelfe
+JOUR 5
+
+[Citer]
+Aujourd'hui : MASSAGES A VOLONTE
+
+Exceptionnel! A ne pas rater!
+
+Massage aux pierres chaudes
+Massage aux oursins glacés
+Massage in the bottle (plébiscité par Sting)
+Massage tonifiant
+Massage affaiblissant
+Massage californien (avec la participation exceptionnelle des Beach Boys)
+Massage de l'épiglotte
+Massage comme une image
+
+Et beaucoup d'autres! Venez les découvrir!
+
+Nos huiles de massage sont fabriquées à partir de produits naturels : huile de moteur, huile de foie de morue, huile de coude.
+
+-"0.0.0.2" Organiser une séance massages (CTO) > Apporte 0 PC
+
+--- #51 · msg1030451 · Jeu 14 Fév 2013, 22:26 · Mrpolins (Mister Archipel)
+Il y a maintenant trois jours, Beru se baladait en forêt, quand elle découvrit un rose au sol...
+Cela lui donna une idée étrange :
+
+[Citer]
+Action supplémentaire de Beru, jour 2 :
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+En cette belle journée de Saint-Valentin, il semblerait qu'il y ait d'autres roses sur l'île (HRP : une seule )... Quel cadeau idéal pour votre amant(e) !
+
+--- #52 · msg1030461 · Ven 15 Fév 2013, 07:47 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 5
+La fête de la veille organisée par Dine avait rendu le campement légèrement sens dessus dessous. Malgré ses yeux mi-clos par la fatigue, les courbatures d’avoir dansé jusqu’au bout de la nuit, et le souvenir de son rapprochement avec son Amour, Béru s’entreprit à un grand rangement.
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #53 · msg1030487 · Ven 15 Fév 2013, 13:40 · Nad (Shaolanana)
+Jour 6
+Cette journée de repos m'avait fait du bien, je devais maintenant partir à la conquête de l'être aimé.
+Pour cela, il me faudrait......
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+--- #54 · msg1030488 · Ven 15 Fév 2013, 13:40 · Ennoid (Répertorieuse Shaol')
+Jour 6
+Que pouvait-elle faire pour se faire pardonner son absence des premiers jours et s'intégrer à ce groupe de candidats farfelus? Peut-être qu'un modeste festin pourrait aider... Un ours farci à l'orignal, recette perso...
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #55 · msg1030489 · Ven 15 Fév 2013, 13:42 · Thursday (Shaol' SimpsoNana)
+Jour 6
+Ah... que mon Valentin resté à la maison me manque...
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #56 · msg1030491 · Ven 15 Fév 2013, 13:52 · dine72 (Phi-Karaho)
+JOUR 6
+Entre le nettoyage du camp et la bête que nous avait emmené ennoid, je sentais bien qu'il fallait que je prépare quelquechose pour les déchets.
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #57 · msg1030493 · Ven 15 Fév 2013, 14:03 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 6
+* Mais qu’est ce qu’elle a elle à le regarder ?
+C’est qu’elle lui sourit en plus !
+T’énerve pas Béru, t’énerve pas.
+Mais ! Vas y qu’elle me pousse pour être au plus proche de lui !!!
+
+Les poings fermés, le regard droit, les sourcils froncés, la mâchoire serrée, Béru la repousse violemment avec la ferme intention de se débarrasser de cette mégère en criant :
+
+-Hé ho ! Ca va aller ?!!
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+[Citer]
+O tout Puissant,
+Je suis complètement à cran,
+Éloignez-la de mon Amour,
+Que je puisse le séduire un jour.
+Je risque de la tuer,
+Si personne ne vient nous chercher.
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #58 · msg1030514 · Ven 15 Fév 2013, 17:26 · john doe (Invité)
+JOUR 6
+JD était fourbu. Enchainer les teufs et les excès laissait des trâces. La vieille, il avait profité de la séance de massage organisée par Gaelfe. Ce matin au moment de se raser, en voyant son visage dans le miroir, il pris peur...
+
+*Bon là, faut qu'je fasse quelque chose
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+--- #59 · msg1030515 · Ven 15 Fév 2013, 17:46 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 6
+Il était temps de s'intégrer un peu à son tour parmi les autres et de proposer une fête à sa façon autrement qu'une touche de bofatittude de certain mâle en manque.
+A minuit elle propose un bain dans le plus simple appareil avec boisson fermentée à gogo.
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2
+
+--- #60 · msg1030612 · Sam 16 Fév 2013, 12:50 · Gaelfe
+JOUR 6
+Elle était rigolote Esméralda. Elle proposait des fêtes marrantes où elle se trémoussait toute nue dans la mer. C'était rigolo, ça oui. Mais c'était pas comme ça qu'on allait faire décoller l'audimat... Il était temps de lui ouvrir un peu les yeux.
+
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+En, plus, franchement, frotter son corps dénudé un peu partout, ce n'était pas super hygiénique.
+
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+--- #61 · msg1030617 · Sam 16 Fév 2013, 14:40 · Mrpolins (Mister Archipel)
+Jour 7 - Dé = 2
+
+--- #62 · msg1030623 · Sam 16 Fév 2013, 15:29 · john doe (Invité)
+JOUR 7
+
+Le campement était dans un tel état malgré les efforts de Gaelfe que JD prit les choses en main :
+- Bon Gaelfe, l'intention y est mais alors le résultat... Ce n'est pas tout de faire la bimbo sexy. Regarde un pro faire. Liquide sol Moumoune !
+
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+- Et puis pour les leçons de séduction tu repasseras - le linge- Tu as autant de charisme qu'une huître accrochée à son rocher.
+Alors vois-tu, se trémousser en tenue d'Eve, ça va 5 minutes. Le mâle en rut est plus exigeant ces temps-ci blablabla blablabla blablabla
+
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+--- #63 · msg1030625 · Sam 16 Fév 2013, 15:57 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 7
+Pendant que JD s'efforçait à l'instruire sur l'art de la séduction à sa manière, elle fila en douce. Non pas qu'elle avait pris la mouche mais avait piqué les mouches de Thursday pour
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #64 · msg1030626 · Sam 16 Fév 2013, 16:49 · Ennoid (Répertorieuse Shaol')
+Jour 7
+L'ours de la veille était déjà digéré, fallait trouver autre chose pour se sustenter...
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #65 · msg1030630 · Sam 16 Fév 2013, 18:21 · Thursday (Shaol' SimpsoNana)
+Jour 7
+J't'en foutrais des nounours !
+[image http://img62.imageshack.us/img62/6632/nounoursw.jpg]
+
+Maintenant, c'est la guerre, armons notre kalash en carton, ça va faire mal !
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+Avec un régime pareil, je creuse ma tombe avec mes dents...
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #66 · msg1030631 · Sam 16 Fév 2013, 18:24 · Nad (Shaolanana)
+Jour 7
+
+A défaut de communiquer avec les autres, Nad décida de.....
+
+-"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #67 · msg1030641 · Sam 16 Fév 2013, 19:00 · Gaelfe
+JOUR 7
+
+D'humeur poétique, Gaelfe se mit à remuer les braises en cherchant l'inspiration.
+
+Feu Follet
+
+Feu
+Fol
+Laid
+-"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+
+--- #68 · msg1030669 · Sam 16 Fév 2013, 20:14 · dine72 (Phi-Karaho)
+Jour 7
+
+Les efforts de Gaelfe et de JD avaient fini par payer. Mais il manquait la déco
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+--- #69 · msg1030678 · Sam 16 Fév 2013, 21:08 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 7
+De l'ours, de l'ours, de l'ours...
+On mange quoi ce soir ? de l'ours...
+C'est devant une caméra qu'elle supplie la prod' qu'ils puissent manger autres choses.
+C'est avec appétit donc qu'elle ...
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+en espérant qu'on leur apporte des mets abondants et variés.
+
+--- #70 · msg1030756 · Dim 17 Fév 2013, 12:54 · Mrpolins (Mister Archipel)
+Jour 8 - Dé = 6
+La seconde rose n'est toujours pas trouvée... !
+
+--- #71 · msg1030761 · Dim 17 Fév 2013, 13:32 · Gaelfe
+JOUR 8
+
+La seconde rose n'est toujours pas trouvée... ! La seconde rose n'est toujours pas trouvée... ! La seconde rose n'est toujours pas trouvée... !
+
+Gaelfe s'était réveillée avec le besoin impérieux de couvrir le Tout Puissant Producteur Polins de fleurs.
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+--- #72 · msg1030762 · Dim 17 Fév 2013, 13:46 · Nad (Shaolanana)
+Jour 8
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+[Citer]
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+[Citer]
+- 4 PA: Le "paf" assomme un autre survivant et l'empêche de jouer pour deux journées
+Thursday se prit un coup derrière la tête.
+
+[Citer]
+MJ : Paf validé, puis dévalidé (voir post de Gaelfe).
+
+--- #73 · msg1030775 · Dim 17 Fév 2013, 14:28 · dine72 (Phi-Karaho)
+Jour 8
+
+- 4 PA: Voler la journée de quelqu'un
+
+[Citer]
+Jour 2-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+JOUR 4-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+JOUR 6-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+[Citer]
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+J'étais fière de moi. J'avais vengé la copine. Quelle idée de l’empêcher de jouer...
+Cependant, ne voulant pas indisposer le MJ, je décidais de
+
+-"4.2.0" Faire des offrandes au MJ (CT4) > Apporte 2 PC
+
+[Citer]
+MJ : Action validée.
+
+--- #74 · msg1030777 · Dim 17 Fév 2013, 14:50 · Thursday (Shaol' SimpsoNana)
+Jour 8
+Y a des voleurs compulsifs ! Et alors sur cette île, je vais pas tarir. Figurez-vous que dans une vie antérieure...
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #75 · msg1030798 · Dim 17 Fév 2013, 17:12 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 8
+Une envie de farniente en ce dimanche l'a fit s'installer sur la plage, pour profiter d'
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+
+--- #76 · msg1030865 · Lun 18 Fév 2013, 07:19 · john doe (Invité)
+JOUR 8
+JD avait le blues ... Alors qu'il devrait être comme un coq dans la basse-cour avec toutes ces poules à disposition, il saturait de leurs petites mesquineries.
+Il passa la journée sur la plage à
+
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #77 · msg1030872 · Lun 18 Fév 2013, 07:52 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 8
+Fatiguée de toutes les fêtes qui se succèdent, Béru ne pouvait que se faire toute petite et...
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #78 · msg1030921 · Lun 18 Fév 2013, 12:06 · dine72 (Phi-Karaho)
+Jour 9
+Fatiguée de toutes mes bonnes actions, je méritais bien de
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #79 · msg1030923 · Lun 18 Fév 2013, 12:23 · Thursday (Shaol' SimpsoNana)
+Jour 9
+Et une fois n'est pas coutûme : c'est Dine qui ouvre le bal malgré le décalage horaire, bravo !
+Quant à moi, n'écoutant que mon courage qui ne me disait rien, mais alors rien du tout, je suis partie...
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #80 · msg1030930 · Lun 18 Fév 2013, 13:28 · Gaelfe
+JOUR 9
+
+Mon petit journal adoré,
+
+Voilà un moment que je n'ai pas titillé tes pages virginales de ma plume coquine. Tu m'en vois navrée. Il faut me pardonner, mon roudoudou en papier. C'est qu'il se passe tellement de choses ici.
+
+Tiens, pas plus tard que hier, y a Nad qui, dans un accès de violence incroyable, a roué de coups la pauvre Thursday. Comme elle était parti à la chasse un peu auparavant (Nad, pas Thursday), peut être qu'elle a l'a pris pour un ours. Faut dire qu'ils sont tous les deux tellement poilus (Thursday et l'ours, pas Nad, enfin Nad un peu aussi quand même).
+
+Ensuite, Dine, ben, elle a volé tous le fruit des efforts de Nad et elle a réanimé Thursday. Ce qui était trop chouette c'est que le Grand Producteur Polins, il a cru que c'était moi la sauveuse de Thursday. Moi, sauver Thursday! Tu y crois, toi? Comme si j'allais risquer de perdre pour qu'une de mes concurrentes assez inconsciente pour se faire prendre au piège par Nad Les Gros Bras puisse revenir en jeu!... Enfin, tu penses bien que j'ai pas essayé de les détromper. S'ils sont assez bêtes pour s'imaginer que je possède le sens du sacrifice...
+
+Ne me regarde pas comme ça, bloc-notes de mon coeur! C'est la règle ici : faut mentir, voler, trahir,... Et puis, c'est pas moi qui l'ai assommé, après tout! Se faire passer pour une héroïne, c'est pas non plus un drame, pas vrai? De toutes façons, ils ont fini par découvrir la vérité. Ma gloire fut passagère.
+
+Je suis obligée de te laisser, mon joli cahier d'amour. Prends soin de toi. Je reviendrai très vite te chatouiller les lignes avec mon stylo bic.
+
+Milles baisers tâchés d'encre,
+
+Gaelfe.
+
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+
+--- #81 · msg1030933 · Lun 18 Fév 2013, 13:40 · Nad (Shaolanana)
+Jour 9
+Nad était découragée par ses efforts vains de la veille. Comment cette maudite Dine avait pu lui jouer un tel tour.
+
+Elle était certaine d'une chose en tout cas, tous les concurrents n'étaient que des traîtres et des fourbes.
+
+Elle se dirigea vers la jungle afin de discuter avec les adorables petits singes qu'elle avait repéré à son arrivée.
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #82 · msg1030936 · Lun 18 Fév 2013, 13:45 · Ennoid (Répertorieuse Shaol')
+Jour 8
+Ça y'est, c'était prévisible, elles perdent la tête. Ça se tappe dessus, ça se vole...
+Mieux vaut ne pas traîner dans les parages aujourd'hui!
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #83 · msg1030939 · Lun 18 Fév 2013, 14:06 · Ennoid (Répertorieuse Shaol')
+Jour 9
+Était-ce par un total hasard de circonstances que Dine, par son vol, avait héroïquement sauvé Thursday la veille? Ou était-ce plutôt parce que ces deux-là étaient de fourbes complices complotant sournoisement dans le dos des autres concurrents? Cette île la rendait-elle extra-lucide? Ou au contraire complètement paranoïaque?
+
+Peut-être qu'avec un bon massage, une ambiance calme et détendue et des huiles essentielles aux doux arômes elle arriverait à les faire parler et leur tirer les vers du nez...
+
+- Diiiiiine! Thuuuursday! Ça vous dirait une p'tite séance de massothérapie?
+
+-"0.0.0.2" Organiser une séance massages (CTO) > Apporte 0 PC
+
+--- #84 · msg1030966 · Lun 18 Fév 2013, 18:50 · john doe (Invité)
+JOUR 9
+
+Bon allez les filles ! On remet ça ! Musique à donf et champ' à gogo !
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #85 · msg1031006 · Lun 18 Fév 2013, 21:51 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 9
+Nad qui essaie de mettre Thuesday k.o., protégée par Dine qui vole à Nad tout ses biens, Ennoid qui maniguance une tactique pour en savoir plus sur ce sauvetage, et JD qui continue malgré tout à vouloir mettre le feu. Et le campement qui souffre de toutes ces agitations.
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #86 · msg1031081 · Mar 19 Fév 2013, 15:02 · Nad (Shaolanana)
+Jour 10
+Aujourd'hui, j'irais faire un beau bouquet pour décorer le campement.
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+--- #87 · msg1031087 · Mar 19 Fév 2013, 16:51 · Ennoid (Répertorieuse Shaol')
+Jour 10
+- Eurk mais qu'est-ce qui chlingue autant?! Y'a une carcasse morte qui traîne dans le coin?
+
+Elle inspecta le campement, mais tout était propre, Beru ayant fait le grand ménage la veille.
+
+- Ah ben non zut, c'est moi qui empeste comme ça!
+
+Par peur de repousser et faire fuir son partenaire (ou carrément causer son asphyxie) Ennoid décida d'aller faire un petit tour dans l'océan pour se rafraîchir. Elle pataugeait paisiblement, se laissant doucement bercer par les vagues, lorsque...
+
+- Aaaaaah!!! Un requin!!!
+
+-"4.0.1" Faire le tour de l'île à la nage (CT4) > Apporte 0 PC
+
+--- #88 · msg1031088 · Mar 19 Fév 2013, 17:07 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 9
+Sentant la fin de la téléréalité, il lui fallait penser à se faire belle pour retrouver sa vraie moitié en dehors des projecteurs et du faux couple dont elle était à demi pour les nécessités du jeu.
+Un bon décrassage et
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+fera l'affaire.
+
+--- #89 · msg1031089 · Mar 19 Fév 2013, 17:09 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 10
+Il était temps quand même qu'elle aille vérifier la fosse à ours qu'elle avait préparer l'autre jour.
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+Alors que fièrement elle s'aperçoive que son piège avait fonctionner, un cri venant de la mer l'interpella.
+Il fallait faire quelque chose pour la personne qui était au prise avec un requin.
+Son sang ne fit qu'un tour, l’adrénaline aidant, elle découpa l'ours pris au piège et traina une grosse partie qu'elle jeta à l'eau pour attirer le requin et permettre ainsi à l'inconsciente de retourner sur la plage saine et sauve.
+
+--- #90 · msg1031090 · Mar 19 Fév 2013, 18:00 · Gaelfe
+JOUR 10
+Quand elle vit Esméralda se précipiter sur la plage avec son steak d'ours, Gaelfe se dit qu'elle aussi devait faire quelque chose pour celle qui avait maille à partir avec un requin.
+Alors, rassemblant son courage, elle se mit à :
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Toute cette saine activité lui avait procuré une grande joie. Ça n'arrivait pas souvent sur cette île, il fallait fêter ça!
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #91 · msg1031091 · Mar 19 Fév 2013, 18:20 · Thursday (Shaol' SimpsoNana)
+Jour 10
+Avec un maillot de bain rouge, c'est mieux !
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #92 · msg1031093 · Mar 19 Fév 2013, 18:33 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 10
+Béru se promène le long de la plage quand elle remarque Esméralda qui profite qu’Ennoid se baigne pour appâter un requin auprès de cette dernière.
+
+-Héééé Esmé !
+
+Crie-t-elle furieusement. Esméralda n’a pas le temps de se retourner que déjà Béru lui a donné un coup brutal sur la tête au moyen d’un bâton.
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+Elle ne reconnait que trop tard son erreur. Esméralda tentait justement de sauver Ennoid ! Malade de culpabilité, elle prie avec ferveur de pouvoir quitter cet endroit.
+
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+Elle tente ensuite de recommencer sa journée sans commettre les mêmes fautes stupides mais en vain…
+
+[Citer]
+3 PA: Doubler sa tâche pour la journée
+
+[Citer]
+Action supplémentaire de Beru, jour 2 : -"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+Jour 6 : -"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+[Citer]
+MJ : Action validée.
+
+--- #93 · msg1031128 · Mar 19 Fév 2013, 23:38 · dine72 (Phi-Karaho)
+Jour 10
+Bien reposée, je partis
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+--- #94 · msg1031185 · Mer 20 Fév 2013, 10:10 · Nad (Shaolanana)
+Jour 11
+Nad avait envie de devenir un peu populaire auprès des autres concurrents.
+Pourquoi ne pas essayer de mettre un peu d'ambiance sur l'île de tous les plaisirs ?
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #95 · msg1031193 · Mer 20 Fév 2013, 10:14 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 11
+Craignant déjà la fureur d'Esmé suite à sa double erreur de la veille, Béru creuse une tombe... La sienne.
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #96 · msg1031199 · Mer 20 Fév 2013, 10:21 · Thursday (Shaol' SimpsoNana)
+Jour 11
+ça me détend...
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #97 · msg1031220 · Mer 20 Fév 2013, 11:59 · john doe (Invité)
+JOUR 10
+
+-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+[/quote]
+
+--- #98 · msg1031221 · Mer 20 Fév 2013, 12:00 · john doe (Invité)
+JOUR 11
+
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+
+--- #99 · msg1031223 · Mer 20 Fév 2013, 12:45 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 11
+Après s'être remise de son agression gratuite, folle de rage, Esme senfonça dans la forêt.
+
+Et voilà ce que c'était que de vouloir aider quelqu'un, on en prend plein la tête !
+
+A défaut d'être présentable pour sa moitié, elle aurait de quoi faire une belle omelette, avec non pas un mais deux gros œufs d'autruche qu'elle avait désormais sur la tête... Pas de doute il va falloir remercier l'infâme responsable.
+
+Où es-tu bougresse ? Une fois ne t'a pas suffit, il a fallu que tu recommences ?
+Attends que je te trouve et je ferais de toi de la pâtée !!!
+
+En chasse comme si c'était pour un ours
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+elle dissémina ci et là des pièges tout en pensant à les relever de temps en temps, au cas où.
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+Je t'aurai Beru, je t'aurai !
+
+--- #100 · msg1031265 · Mer 20 Fév 2013, 19:24 · Gaelfe
+JOUR 11
+Bon, en utilisant deux ou trois coquillages, une poignée de brindilles et ce gros caillou, j'vais nous faire une petite salle de billard...
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+Et pourquoi se contenter d'une salle de billard quand on peut en avoir deux?
+
+[Citer]
+
+- 3 PA: Doubler sa tâche pour la journée
+
+[Citer]
+JOUR 10 :
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citer]
+MJ : Action acceptée
+
+--- #101 · msg1031288 · Mer 20 Fév 2013, 22:17 · dine72 (Phi-Karaho)
+Jour 11
+Je ne sais de quoi j'avais revé cette nuit mais pourquoi avais je cette furieuse envie de
+
+-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+Je commençais a avoir sérieusement peur de ceder à la folie. Je me mis à
+
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #102 · msg1031391 · Jeu 21 Fév 2013, 13:22 · Nad (Shaolanana)
+Jour 12
+Aujourd'hui Nad se sentait d'humeur joyeuse et avait envie de répandre de doux messages sur l'île.
+
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+--- #103 · msg1031415 · Jeu 21 Fév 2013, 14:27 · Gaelfe
+JOUR 12
+MrPolins avait refusé qu'elle construise une deuxième salle de billard. Ce n'était pas grave. Gaelfe adressa un clin d'oeil au Grand Producteur et sans le quitter des yeux se mit à :
+
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #104 · msg1031420 · Jeu 21 Fév 2013, 14:47 · dine72 (Phi-Karaho)
+Jour 12
+Il m'étais venu ce matin une envie de poissons
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+Je n'étais pas satisfaite. Je décidais de recommencer
+- 3 PA: Doubler sa tâche pour la journée
+
+[Citer]
+Jour 8-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+Jour 11-"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+-"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+[Citer]
+MJ : Action acceptée !
+
+--- #105 · msg1031429 · Jeu 21 Fév 2013, 15:19 · Thursday (Shaol' SimpsoNana)
+Jour 12
+Allez, à l'indenne...
+-"4.0.1" Faire le tour de l'île à la nage (CT4) > Apporte 0 PC
+
+--- #106 · msg1031448 · Jeu 21 Fév 2013, 18:18 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 12
+Les doux messages d’Amour que Nad dispersaient sur l’île, la colère apaisée de Dine suite à ses prières, les sentiments qui émanaient de chacun d’entre eux pour l'élu de leur cœur, tout cela donnait aux survivants une impression d’être dans un rêve.
+
+Mais il fallait se réveiller ! Les roses fanées jonchaient le sol, les os de gibiers divers décoraient le coin où ils mangeaient, une odeur de poissons régnaient sur le campement. Béru retrousse ses manches et se met à
+
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+Et pas qu’une seule fois !
+
+[Citer]
+- 3 PA: Doubler sa tâche pour la journée
+
+[Citer]
+Jour 6 : -"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+Jour 10 : -"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+[Citer]
+MJ : Action acceptée !
+
+--- #107 · msg1031501 · Ven 22 Fév 2013, 07:44 · john doe (Invité)
+jour 12
+Mu par une folle envie, JD se mit frénétiquement à
+
+-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+Surement une crise de jalousie envers Béru qui avait donné un beau coup de neuf au campement
+
+[Citer]
+- 4 PA: Voler la journée de quelqu'un (le post qui précède)
+:
+
+[Citation de: John D'oh le Mar 12 Fév 2013, 07:38]
+JOUR 3-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citation de: John D'oh le Jeu 14 Fév 2013, 13:57]
+JOUR 5-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citer]
+MJ : Action acceptée ! Tu "améliores l'hbitat une fois, Beru une fois aussi.
+
+--- #108 · msg1031550 · Ven 22 Fév 2013, 08:27 · Mrpolins (Mister Archipel)
+Jour 13 - Dé = 6
+
+--- #109 · msg1031551 · Ven 22 Fév 2013, 08:33 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Jour 13
+JD avait prétendu la veille qu'il avait fait le ménage alors que c'était elle qui avait mis la main à la pâte !
+Ce matin, elle ressent le besoin de se confier...
+
+-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+--- #110 · msg1031555 · Ven 22 Fév 2013, 08:49 · Nad (Shaolanana)
+Jour 13
+On mourrait de faim ici ! Il fallait organiser un festin pour toute la troupe.
+Et pour ça, il fallait de la bonne viande fraîche. Nad hésitait entre dépecer un joueur ou....
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+--- #111 · msg1031581 · Ven 22 Fév 2013, 10:58 · Gaelfe
+JOUR 13
+D'humeur bucolique, Gaelfe décida de :
+
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+--- #112 · msg1031585 · Ven 22 Fév 2013, 11:02 · john doe (Invité)
+JOUR 13
+
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+--- #113 · msg1031673 · Ven 22 Fév 2013, 17:56 · dine72 (Phi-Karaho)
+Jour 13
+Cela faisait longtemps qu'on avait pas fait la fete
+
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+--- #114 · msg1031678 · Ven 22 Fév 2013, 18:20 · Thursday (Shaol' SimpsoNana)
+Jour 13
+Je ne reconnais plus le campement, pas une feuille ni un caillou ne traîne, tout rutile, brille, sent bon. La vaisselle a dû être lavée plusieurs fois aussi, tellement elle a l'air de sortir de boutique. Y a eu du zèle et du sur-zèle.
+Mais qu'advint-il donc ? Je ne vois qu'une explication : une armée de Môssieurs Propre est passée.
+[image http://img809.imageshack.us/img809/4153/mrpropre.jpg]
+Chuis fatiguée rien que d'imaginer tout ce concours de récurage !
+
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #115 · msg1031742 · Sam 23 Fév 2013, 10:21 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 12
+N'ayant pu attraper Beru, il lui vit une idée machaivélique mais pour cela il lui fallait
+-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+Esme retira toutes les épines des roses et les dissimula dans la couche de Beru.
+
+--- #116 · msg1031744 · Sam 23 Fév 2013, 10:21 · Esmeralda (Famous Shaolanana Miss Archipel)
+Jour 13
+Il lui fallait raconter ses péripéties et en garder trace. Il ne lui restait plus qu'à
+-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+
+--- #117 · msg1031757 · Sam 23 Fév 2013, 11:18 · Mrpolins (Mister Archipel)
+Jour 14 - Dé = 2
+
+--- #118 · msg1031764 · Sam 23 Fév 2013, 12:10 · john doe (Invité)
+JOUR 14
+JD trouvait qu'il y avait du laisser-aller au sein du groupe, il fallait sévir ... En attendant, il commença à :
+-"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Et tant qu'il y était, avec sa pelle et sa pioche, il se mit à :
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+Un espace détente lui ferait le plus grand bien :
+
+-"8.2.1.3" Fabriquer un jacuzzi près de la source (8 actions roses) > Apporte 2 PC + 1 PA
+
+[Citation de: John D'oh le Lun 11 Fév 2013, 17:28]
+JOUR 2-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+[Citation de: John D'oh le Mar 12 Fév 2013, 07:38]
+JOUR 3-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citation de: John D'oh le Jeu 14 Fév 2013, 13:57]
+JOUR 5-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citation de: John D'oh le Ven 15 Fév 2013, 17:26]
+JOUR 6-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+[Citation de: John D'oh le Sam 16 Fév 2013, 15:29]
+JOUR 7-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+[Citation de: John D'oh le Lun 18 Fév 2013, 18:50]
+JOUR 9-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citation de: John D'oh le Mer 20 Fév 2013, 11:59]
+JOUR 10-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+- Hey les filles ! Venez par ici, j'ai à vous parler : depuis le début du jeu c'est vraiment le bordel ici, chacune fait son truc dans son coin et au final rien ne bouge. Il faut donc un chef et ça ne peut être que moi !
+
+[Citer]
+JOUR 1-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+[Citer]
+JOUR 2-"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+
+[Citer]
+JOUR 3-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citer]
+JOUR 4-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+[Citer]
+JOUR 5-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citer]
+JOUR 6-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+[Citer]
+JOUR 7-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+
+[Citer]
+JOUR 8
+-"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+[Citer]
+JOUR 9-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citer]
+JOUR 10-"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+
+[Citer]
+JOUR 11-"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+
+[Citer]
+jour 12-"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+[Citer]
+- 4 PA: Voler la journée de quelqu'un (le post qui précède)
+
+[Citer]
+JOUR 13 -"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+--- #119 · msg1031797 · Sam 23 Fév 2013, 12:54 · Mrpolins (Mister Archipel)
+John D'oh, se sentant délaissé par son amante Dine72, décida de se présenter comme chef... Les désirs de la gloire potentielle l'ont tellement troublé qu'il ne s'est pas rendu compte qu'il ne remplissait pas les exigences de son métier.
+
+Un hélicoptère, sorti de nul part atterrit sur l'île et prend JD, éliminé... Dine72 écrase une petite larme, mais reste de la partie.
+
+Le jeu continue !
+
+--- #120 · msg1031803 · Sam 23 Fév 2013, 14:04 · Nad (Shaolanana)
+Jour 14
+Quel vacarme sur l'île. A trop vouloir gouverner, JD s'était lui-même torpillé et capturé le commando spécial, il s'envolait maintenant dans cet hélico.
+
+Il faisait bon rester sur nos gardes maintenant. Les hostilités avaient commencé.
+Nad décida de se retirer dans la jungle afin de réfléchir aux prochains évènements et surtout la faim lui tenaillait le ventre....
+
+-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+Chemin faisant, elle croisa Dine. Elle n'oubliait pas l'humiliation qu'elle avait subi le jour 8. Aussi c'est avec une certaine hargne qu'elle asséna un grand coup de gourdin dernière la tête de cette traîtresse.
+
+- 4 PA: Le "paf" assomme un autre survivant et l'empêche de jouer pour deux journées
+
+[Citer]
+-"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+-"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citer]
+MJ : Action acceptée !
+
+--- #121 · msg1031820 · Sam 23 Fév 2013, 16:38 · Thursday (Shaol' SimpsoNana)
+Jour 14
+
+J'ai tué personne, j'ai volé personne. Je suis la zen qui va killer du monstre ruiné.
+-"8.2.1.2" Combattre la bête des ruines (8 actions rouges) > Apporte 2 PC + 1 PA
+et on va tous rentrer en classe tout classe en jet ptet.
+
+8 actions rouges :
+"4.4.1" Chasser l'ours des forêts > 4 PC + 1 PA
+"2.2.0.2" Pêcher à la mouche > 2 PC
+"2.2.0.2" Pêcher à la mouche > 2 PC
+"1.1.0" Relever des pièges > 1 PC
+"1.1.0" Relever des pièges > 1 PC
+"4.4.1" Chasser l'ours des forêts > 4 PC + 1 PA
+"1.1.0" Relever des pièges > 1 PC
+"2.2.0.2" Pêcher à la mouche > 2 PC
+
+Du coup, j'ai ptet une idée pour sortir de l'île en first class... Et aux fourneaux aussi, chuis chef, z'allez vous régaler.
+Et je proute les paffeuses et je sauve dine-ma-sauveuse (un peu tard du coup) du jeu précédent, pensées spéciales ultramarines !
+
+--- #122 · msg1031826 · Sam 23 Fév 2013, 17:56 · Thursday (Shaol' SimpsoNana)
+Jour 14
+J'aime bien l'île, mais...
+-"4.0.1" Faire le tour de l'île à la nage (CT4) > Apporte 0 PC
+-"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+J'ai tué personne, j'ai volé personne. Je suis la zen qui va killer du monstre ruiné.
+-"8.2.1.2" Combattre la bête des ruines (8 actions rouges) > Apporte 2 PC + 1 PA
+et on va tous rentrer en classe tout classe en jet ptet.
+
+8 actions rouges :
+
+"2.2.0.2" Pêcher à la mouche > 2 P"4.4.1" Chasser l'ours des forêts > 4 PC + 1 PA
+"2.2.0.2" Pêcher à la mouche > 2 PC
+"2.2.0.2" Pêcher à la mouche > 2 PC
+"1.1.0" Relever des pièges > 1 PC
+"1.1.0" Relever des pièges > 1 PC
+"4.4.1" Chasser l'ours des forêts > 4 PC + 1 PA
+"1.1.0" Relever des pièges > 1 PCC
+
+Du coup, j'ai ptet une idée pour sortir de l'île en first class... Et aux fourneaux aussi, chuis chef, z'allez vous régaler.
+Et je proute les paffeuses et je sauve dine-ma-sauveuse (un peu tard du coup) du jeu précédent, pensées spéciales ultramarines !
+
+Tous les jours, de 1 à 14 :
+"4.4.1" Chasser l'ours des forêts > 4 PC + 1 PA
+"2.2.0.2" Pêcher à la mouche > 2 PC
+"2.2.0.2" Pêcher à la mouche > 2 PC
+"0.0.0.1" Tirer au flanc > 0 PC
+"1.1.0" Relever des pièges > 1 PC
+"3.2.0" Guetter un navire au loin > 2 PC
+"4.4.1" Chasser l'ours des forêts > 4 PC + 1 PA "1.1.1" Creuser une tombe 1 PC + 1 PA
+"0.0.0.4" Raconter sa vie à qui veut bien l'entendre > 0 PC
+"1.1.0" Relever des pièges > 1 PC
+"3.2.0" Guetter un navire au loin > 2 PC
+"2.2.0.2" Pêcher à la mouche > 2 PC
+-"4.0.1" Faire le tour de l'île à la nage (CT4) > Apporte 0 PC
+-"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+-"4.0.1" Faire le tour de l'île à la nage (CT4) > Apporte 0 PC -"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+(Merci JD)
+
+--- #123 · msg1031855 · Dim 24 Fév 2013, 16:04 · Mrpolins (Mister Archipel)
+Thursday est éligible !
+
+--- #124 · msg1031856 · Dim 24 Fév 2013, 17:36 · Esmeralda (Famous Shaolanana Miss Archipel)
+D'après mes déductions, il n'y a que deux possibilités :
+Hercule, ancien super-héros
+La caissière dépressive jusqu'à ce jour
+
+Mais comme à la base, Thursday ne voulait rien faire le dernier jour, je pense qu'elle est :
+
+Hercule, ancien super-héros
+
+--- #125 · msg1031857 · Dim 24 Fév 2013, 17:52 · Nad (Shaolanana)
+Je pense à Hercule, ancien super-héros.
+
+--- #126 · msg1031865 · Dim 24 Fév 2013, 23:07 · dine72 (Phi-Karaho)
+Moi, au vu de la façon dont s'est laissé faire Thursday... Ne pas se venger de la méchante Nad! Elle aurait pu lui voler sa journée, l'assomer, je ne sais pas moi... je pense que Thursday n'est pas du style combatif!
+
+Par conséquent, elle ne peut être que la caissière dépressive jusqu'à ce jour.
+
+--- #127 · msg1031868 · Dim 24 Fév 2013, 23:53 · Gaelfe
+J'ai bien observé Thursday : sa tête me disait quelque chose. Et puis, tout à coup, le flash! J'me suis souvenue où je l'avais vu. Au Zamidézanimo. L'animalerie. C'est là qu'elle travaillait. Vous vous rappelez pas? Mais si! Y avait eu des soupçons de trafic de tarnouilles à une certaine époque... Ben, la Thursday, depuis cette affaire, elle n'a jamais plus été la même... Mieux vaut qu'elle aille se reposer. Devenir chef, c'est difficile, chuis pas certaine qu'elle tienne le choc.
+
+caissière dépressive jusqu'à ce jour
+
+--- #128 · msg1031872 · Lun 25 Fév 2013, 07:45 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Il faut trancher... Arf !
+
+Oui oui je vois bien Thursday derrière sa caisse, un regard triste vers l'heure qui n'avance pas et toujours ces mêmes clients à supporter. Vous l'avez deviner,
+je pense à caissière dépressive jusqu'à ce jour.
+
+--- #129 · msg1031878 · Lun 25 Fév 2013, 07:55 · john doe (Invité)
+caissière dépressive jusqu'à ce jour
+
+pour moi aussi.
+
+--- #130 · msg1032011 · Lun 25 Fév 2013, 21:57 · Mrpolins (Mister Archipel)
+Thursday était bien la caissière dépressive. Un hélicoptère revient sur l'île, la prend au passage. En pleurs, la prétendante vaincue prend avec elle celle qui était et est l'élue de son coeur : Gwena.
+
+Le jeu continue donc.
+
+--- #131 · msg1032013 · Lun 25 Fév 2013, 22:43 · Gaelfe
+JOUR 14
+Eliminé le John d'Oh! A la trappe, la Thursday! Pour fêter ça, Gaelfe décida d'allumer un grand feu de joie.
+
+-"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+
+Puis elle prit la parole :
+
+Mes chers amis, mon tendre amour secret, nous ne pouvions décemment pas avoir à notre tête une hôtesse de caisse pleurnicharde. Et encore moins un Don Juan de quat'sous! Non, ce qu'il faut à notre groupe de valheureux candidats, c'est quelqu'un qui a de la poigne! Quelqu'un à la hauteur!
+
+...
+
+Moi!
+
+[Citer]
+JOUR 1-"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+
+[Citer]
+JOUR 2 -"4.2.0" Faire des offrandes au MJ (CT4) > Apporte 2 PC
+
+[Citer]
+JOUR 3 -"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+
+[Citer]
+JOUR 4 -"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+[Citer]
+JOUR 5 -"0.0.0.2" Organiser une séance massages (CTO) > Apporte 0 PC
+
+[Citer]
+JOUR 6 -"2.0.1" Donner des leçons de séduction (CT2) > Apporte 0 PC + 1 PA
+-"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+
+[Citer]
+JOUR 7 -"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+
+[Citer]
+JOUR 8 -"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+[Citer]
+JOUR 9 -"0.0.0.3" Ecrire dans son journal intime (CT0) > Apporte 0 PC
+
+[Citer]
+JOUR 10 -"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+
+[Citer]
+JOUR 11 -"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+- 3 PA: Doubler sa tâche pour la journée
+
+[Citer]
+JOUR 12 -"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+[Citer]
+JOUR 13-"3.3.0" Cueillir des roses (CT3) > Apporte 3 PC
+
+[Citer]
+JOUR 14
+-"2.1.0" S'occuper du feu (CT2) > Apporte 1 PC
+
+--- #132 · msg1032165 · Mar 26 Fév 2013, 21:02 · Mrpolins (Mister Archipel)
+Gaelfe est éligible !
+
+--- #133 · msg1032174 · Mar 26 Fév 2013, 21:52 · beru007 (Répertorieuse Shaol' & Rédactrice des Shaol'News)
+Je pense que Gaelfe a mis le feu sur cette île de l'Amour mais qu'elle peut l'éteindre aussi !
+A moins que ce soit nous qui l'éteignions, ce sapeur-pompier sexy !
+
+--- #134 · msg1032176 · Mar 26 Fév 2013, 22:44 · Nad (Shaolanana)
+Et pourquoi le journaliste reporter pour Enquête Exclusive sur télé-réalité devrait avoir les lauriers et la place de gouverneur chef ?
+
+Non, je n'en veux pas d'un chef qui fait de la lèche au MJ !
+
+--- #135 · msg1032178 · Mer 27 Fév 2013, 04:28 · dine72 (Phi-Karaho)
+Je trouve que Gaelfe a trop voulu mettre le feu à mon adoré JD. C'est pour ça que je ne veux pas d'un sapeur-pompier (même s'il est ) sexy comme chef!
+
+--- #136 · msg1032179 · Mer 27 Fév 2013, 07:30 · Esmeralda (Famous Shaolanana Miss Archipel)
+Gaelfe n'a pas levé le petit doigt pour sauver qui que ce soit, malgré ce que l'on cru un moment et bien qu'elle ait voulu sauter sur tout ce qui bougeait, hésitant (moi) entre les deux possibilités, je vais départager en faisant une parité :
+
+le journaliste reporter pour Enquête Exclusive sur télé-réalité
+
+--- #137 · msg1032335 · Jeu 28 Fév 2013, 00:41 · Mrpolins (Mister Archipel)
+Les votes étant égaux, je déclare gagnante Gaelfe, ainsi que son amoureuse... Beru007 ! Félicitudes !
+
+--- #138 · msg1032336 · Jeu 28 Fév 2013, 00:41 · Mrpolins (Mister Archipel)
+[Citation de: Les Métiers]
+1- Nad - L'apiculteur de chez Bouton Floral - parce qu'ils le valent bien
+2- Esmeralda - L'opticien qui aime le rock et les louves
+3- Beru007 - Le père en quête de famille recomposée
+4- Gwena - Le sapeur-pompier sexy
+5- John d'Oh - La maniaque de la propreté, version Bree van de Kamp
+6- Bing - L’échappé de l'asile psychiatrique
+7- Thursday - La caissière dépressive jusqu'à ce jour
+8- Ennoid - Jack & Co., le boucher des halles
+9- Gaelfe - Le journaliste reporter pour Enquête Exclusive sur la télé-réalité
+10- Dine72 - Hercule, ancien super-héros
+
+[Citation de: Les Couples]
+1- Nad & Ennoid - Couple 1
+2- Esmeralda & Bing - Couple 2
+3- Beru007 & Gaelfe - Couple 3
+4- Gwena & Thursday - Couple 4
+5- John d'Oh & Dine72 - Couple 5

@@ -1,0 +1,1572 @@
+# [649km] - Le jeu - partie 22
+
+forum: 649km
+source: http://forum.650km.com/index.php?topic=73000.0
+messages: 113 (captures lues : 3)
+
+--- #0 · msg998994 · Dim 06 Mai 2012, 17:42 · Ennoid (Répertorieuse Shaol')
+[image http://img23.imageshack.us/img23/8538/mayapapillongalactique.jpg]
+~ Partie 22 ~
+
+Calendrier des journées
+[Citer]
+- jour 1: Dimanche 6 Mai - Dé 5
+- jour 2: Lundi 7 Mai 13h00 - Dé 2
+- jour 3: Mardi 8 Mai - Dé 4
+- jour 4: Mercredi 9 Mai 17h00 - Dé 3
+- jour 5: Jeudi 10 Mai 15h00 - Dé 6
+- jour 6: Samedi 12 Mai 8h00 - Dé 1
+- jour 7: Dimanche 13 Mai - Dé 5
+- jour 8: Lundi 14 Mai 11h00 - Dé 4
+- jour 9: Mardi 15 Mai - Dé 1
+- jour 10: Mercredi 16 Mai 23h00 - Dé 2
+- jour 11: Jeudi 17 Mai 19h00 - Dé 6
+- jour 12: Vendredi 18 Mai - Dé 3
+- jour 13: Samedi 19 Mai 13h00 - Dé 2
+- jour 14: Dimanche 20 Mai - Dé ?
+- jour 15: Lundi 21 Mai - Dé ?
+- jour 16: Mardi 22 Mai 16h00 - Dé 5
+...
+
+Tableau des statuts
+[image http://img257.imageshack.us/img257/5905/sanstitreku7.jpg]
+
+Liste des joueurs
+[Citer]
+1- Krisx - joueur 1
+2- Lesurvivant - joueur 2
+3- Véro08 - joueur 3
+4- Patouche40 - joueur 4
+5- Marsue - joueur 5
+6- Gaelfe - joueur 6
+7- Dine72 - joueur 7
+8- John D'oh - joueur 8
+9- Bing - joueur 9
+10- Kris14 - joueur 10
+
+Liste des Tâches
+[Citer]
+-"0.0.0.1" Se balader dans les couloirs du temple (CTO) > Apporte 0 PC
+-"0.0.0.2" Faire la sieste sur l'ancien trône du roi Pakal(CTO) > Apporte 0 PC
+-"0.0.0.3" Plaindre un pauvre perroquet blessé (CT0) > Apporte 0 PC
+-"0.0.0.4" Chiquer du peyotl pour se purifier l'âme (CT0) > Apporte 0 PC
+-"1.0.0.1" Apprivoiser un iguane (CT1) > Apporte 0 PC
+-"1.0.0.2" Invoquer les Dieux pour qu'ils vous viennent en aide (CT1) > Apporte 0 PC
+-"1.0.0" Se faire une coiffe de plumes de quetzal (CT1) > Apporte 0 PC
+-"1.1.0" Capturer des scorpions bien dodus pour le dîner (CT1) > Apporte 1 PC
+-"1.1.1" Construire un sarcophage (CT1) > Apporte 1 PC + 1 PA
+-"2.0.0" Tenter de décrypter les hiéroglyphes mayas (CT2) > Apporte 0 PC
+-"2.0.1" Donner des leçons d'histoire (CT2) > Apporte 0 PC + 1 PA
+-"2.1.0" Recueillir l'eau de source qui ruisselle le long des murs de pierres (CT2) > Apporte 1 PC
+-"2.2.0.1" Dépoussiérer les lieux (CT2) > Apporte 2 PC
+-"2.2.0.2" Chasser l'anaconda (CT2) > Apporte 2 PC
+-"3.0.0" Fabriquer une pioche d'obsidienne pour tenter de creuser un tunnel (CT3) > Apporte 0 PC
+-"3.1.0.1" Préparer le repas (CT3) > Apporte 1 PC
+-"3.1.0.2" Polir les pierres précieuses qui ornent les fresques murales (CT3) > Apporte 1 PC
+-"3.2.0" Attendre l'arrivée des secours (CT3) > Apporte 2 PC
+-"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+-"4.0.1" Tâtonner les murs à la recherche d'un passage secret (CT4) > Apporte 0 PC
+-"4.0.2" Tenter d'empoisonner un touriste (CT4) > Apporte 0 PC + 2 PA
+-"4.1.0" Monter la garde pendant la nuit (CT4) > Apporte 1 PC
+-"4.2.0" Frapper contre les parois du temple pour appeler à l'aide (CT4) > Apporte 2 PC
+-"4.2.2" Organiser un sacrifice pour apaiser la colère des Dieux (CT4) > Apporte 2 PC + 2 PA
+-"4.3.0" Piller le sarcophage du roi Pakal(CT4) > Apporte 3 PC
+-"4.4.1" Chasser le jaguar sacré (CT4) > Apporte 4 PC + 1 PA
+
+Légende
+[Citer]
+En rouge: Vous cherchez de quoi manger.
+En jaune: Vous tentez de trouver un moyen de fuir le temple.
+En vert: Vous tentez d'améliorer votre quotidien.
+CT: Compétence de Travail.
+PC: Point de Compétence.
+PA: Point d'Action.
+
+Liste des Tâches Prestigieuses
+[Citer]
+-"8.2.1.1" Fabriquer des explosifs pour faire sauter les murs du temple (8 actions jaunes)
+-> Apporte 2 PC + 1 PA
+-"8.2.1.2" Combattre le légendaire et redoutable crocodile géant (8 actions rouges)
+-> Apporte 2 PC + 1 PA
+-"8.2.1.3" Entrer en transe pour prédire la véritable date de la fin du monde (8 actions vertes)
+-> Apporte 2 PC + 1 PA
+
+Liste des actions PA
+[Citer]
+- [2 PA] Obtenir un indice sur le métier d'un autre joueur
+- [3 PA] Doubler sa tâche pour la journée
+- [3 PA] Échange de profession avec un joueur choisi
+- [4 PA] Annule un échange de profession
+- [4 PA] Voler la journée de quelqu'un (le post qui précède)
+- [4 PA] Le "paf" assomme un autre survivant et l'empêche de jouer pour deux journées
+
+--- #1 · msg998995 · Dim 06 Mai 2012, 17:44 · Ennoid (Répertorieuse Shaol')
+Évènements Particuliers:
+- Jour 5: Bing double sa journée (chercher des fèves de cacao)
+- Jour 9: Gaelfe double sa journée (chercher des fèves de cacao + chasser l'anaconda)
+- Jour 10: Dine72 double sa journée (chasser le jaguar sacré + capturer des scorpions)
+- Jour 13: Bing postule comme chef et gagne la partie !
+
+--- #2 · msg998996 · Dim 06 Mai 2012, 17:45 · Ennoid (Répertorieuse Shaol')
+Les Métiers
+
+Maître chocolatier de la pâtisserie Bec Sucré:
+- Chercher des fèves de cacao (au moins 3 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 21 PC
+
+La caissière dépressive jusqu'à ce jour:
+- Chiquer du peyotl pour se purifier l'âme (au moins 1 fois)
+- Tâtonner les murs à la recherche d'un passage secret (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+Le candidat déchu de la Star Academy, frustré un jour frustré toujours:
+- Tenter d'empoisonner un touriste (au moins 1 fois)
+- Organiser un sacrifice pour apaiser la colère des Dieux (au moins 1 fois)
+- Avoir au moins 20 PC
+
+L'homme à tout faire... ou presque:
+- Recueillir l'eau de source qui ruisselle le long des murs de pierres (au moins 2 fois)
+- Fabriquer une pioche d'obsidienne pour tenter de creuser un tunnel (au moins 1 fois)
+- Construire un sarcophage (au moins 1 fois)
+- Avoir au moins 21 PC
+
+L’échappé de l'asile psychiatrique:
+- Se faire une coiffe de plumes de quetzal (au moins 1 fois)
+- Chiquer du peyotl pour se purifier l'âme (au moins 2 fois)
+- Avoir fait au moins deux actions PA
+- Avoir au moins 22 PC
+
+L'agent de sécurité pas très rassuré:
+- Se balader dans les couloirs du temple (au moins 1 fois)
+- Chasser l'anaconda (au moins 1 fois)
+- Monter la garde pendant la nuit (au moins 2 fois)
+- Avoir au moins 20 PC
+
+L'informaticien multi-usage au chômage:
+- Apprivoiser un iguane (au moins 2 fois)
+- Chasser la jaguar sacré (au moins 2 fois)
+- Avoir au moins 20 PC
+
+Jack Russell, chasseur invétéré :
+- Chasser le jaguar sacré (au moins 1 fois)
+- Capturer des scorpions bien dodus pour le dîner (au moins 2 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+Le journaliste reporter pour Enquête Exclusive sur les civilisations disparues:
+- Donner des leçons d'histoire (au moins 1 fois)
+- Tenter de décrypter les hiéroglyphes mayas (au moins 1 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 25 PC
+
+Le rockeur qui n'aime pas trop bosser:
+- Attendre l'arrivée des secours (au moins 3 fois)
+- Avoir au moins 21 PC
+
+Le peintre en quête perpétuelle d'inspiration:
+- Tenter de décrypter les hiéroglyphes mayas (au moins 1 fois)
+- Construire un sarcophage (au moins 1 fois)
+- Piller le sarcophage du grand roi Pakal 1er (au moins 1 fois)
+- Avoir au moins 24 PC
+
+Le père au foyer, et fier de l'être:
+- Avoir une majorité de tâches noires
+- Avoir fait au moins deux actions PA
+- Avoir au moins 28 PC
+
+La maniaque de la propreté, version Bree van de Kamp:
+- Polir les pierres précieuses qui ornent les fresques murales (au moins 1 fois)
+- Dépoussiérer les lieux (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+Le saltimbanque sorti tout droit d'un freak show:
+- Se faire une coiffe de plumes de quetzal (au moins 2 fois)
+- Plaindre un pauvre perroquet blessé (au moins 2 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 18 PC
+
+Le sapeur-pompier sexy:
+- Attendre l'arrivée des secours (au moins 1 fois)
+- Frapper contre les parois du temple pour appeler à l'aide (au moins 1 fois)
+- Recueillir l'eau de source qui ruisselle le long des murs de pierres (au moins 2 fois)
+- Avoir au moins 19 PC
+
+Le vendeur en téléphonie mobile:
+- Apprivoiser un iguane (au moins 1 fois)
+- Invoquer les Dieux pour qu'ils vous viennent en aide (au moins 2 fois)
+- Attendre l'arrivée des secours (au moins 1 fois)
+- Avoir au moins 24 PC
+
+La voyante, médium, para-psychologue:
+- Faire la sieste sur l'ancien trône du roi Pakal 1er (au moins 1 fois)
+- Monter la garde pendant la nuit (au moins 2 fois)
+- Avoir au moins 22 PC
+
+La working-girl le jour, gogo-danseuse la nuit :
+- Avoir une majorité de tâches de couleur (rouges-oranges-vertes)
+- Avoir au moins 30 PC
+
+--- #3 · msg998997 · Dim 06 Mai 2012, 17:50 · Ennoid (Répertorieuse Shaol')
+C'est parti ! Vous voilà embarqués dans cet avion prêt à décoler mais qui ne vous inspire guère confiance. Tenaillés par un horrible pressentiment, vous regarder par le hublot le sol qui s'éloigne à mesure que l'avion gagne de l'altitude.
+
+L'avion va se crasher, vous en êtes persuadés !
+
+Férocement agrippés à vos sièges, vous jetez un regard aux autres passagers et constatez que certains semblent aussi inquiets que vous... Rien pour vous rassurer !
+
+Mais contrairement à vos présomptions vous arrivez tous sains et saufs à destination:
+
+Le Mexique
+Le vol vous ayant épuisés et troublés, vous rejoignez votre hôtel pour y laisser vos bagages et prendre une douche chaude, histoire de vous préparer pour la visite guidée déjà planifiée à votre horaire peut-être un brin trop chargé...
+
+--- #4 · msg998999 · Dim 06 Mai 2012, 17:59 · Ennoid (Répertorieuse Shaol')
+[image http://img515.imageshack.us/img515/2214/mayapalenqueruinsweb.jpg]
+Le Temple Maya
+Palenque, cité Maya et ruines d'une civilisation aujourd'hui disparue mais que vous avez toujours désiré voir de vos propres yeux, et tout au fond, le fameux Temple Des Inscriptions, la pyramide Maya que vous devez visiter en ce premier jour...
+
+Vous suivez machinalement le guide, trop claqués par votre voyage aérien pour pouvoir pleinement apprécier les détails des fresques murales composées d'or pur et de joyaux véritables, l'architecture maya si ancienne et si typique, les légendes des nombreux trésors ensevelis et insoupçonnés, les codex encore indéchiffrés...
+
+Vous traînez à l'arrière du groupe, exténués, et tentez de suivre tant bien que mal les explications du guide touristique. Le temps d'un instant vous vous appuyez contre la paroi d'un mur pour vous reposer, mais êtes renversés par un mouvement inattendu du mur en question.
+
+Vous venez d'ouvrir un passage secret, une galerie inconnue jusqu'à ce jour. Vous vous faufilez à l'intérieur, et une dizaine de touristes curieux vous suivent vers ces souterrains vierges et inexplorés, lorsque le passage décide de se refermer sur lui-même.
+
+Le reste du groupe et les guides touristiques n'ont pas remarqué votre disparition et continuent leur visite guidée à travers le temple, s'éloignant de vous de plus en plus. Vous tentez d'enfoncer toutes les pierres autour de la porte mais rien n'y fait, le passage ne s'ouvre plus, vous êtes pris au piège. Vous martelez la porte de pierre de vos poings, tentez d'appeler à l'aide, mais personne ne vient à votre rescousse.
+
+Aucune issue, aucune communication possible, vous êtes bel et bien emprisonnés dans cette partie secrète du temple et nul ne sait que vous y êtes enfermés.
+
+Combien de temps prendront les autorités locales pour remarquer votre disparition ? Combien de temps leur faudra-t-il pour découvrir l'endroit où vous êtes désormais tous enfermés ? Deux ou trois semaine probablement... Nous sommes au Mexique, ne l'oublions pas !
+
+Heureusement pour vous, touristes, une riche mais très surprenante faune locale s'est aussi retrouvée emprisonnée dans ces sombres couloirs et vous permettra de subsister pendant quelques temps.
+
+Vous devrez vous organiser pour survivre jusqu'à l'arrivée des secours et élire un chef. Bonne chance !
+
+[image http://img804.imageshack.us/img804/9978/mayaanicentpyramidemaya.jpg]
+
+--- #5 · msg999000 · Dim 06 Mai 2012, 18:01 · Ennoid (Répertorieuse Shaol')
+Jour 1 - Dé 5
+
+--- #6 · msg999020 · Dim 06 Mai 2012, 20:13 · john doe (Invité)
+Jour 1
+JD avait économisé des mois pour s'offrir cette escapade mexicaine. Il comptait bien profiter à fond du bar à volonté et de tous les avantages fournis par le luxueux hôtel *****.
+
+A regret, il s'était laissé entrainer dans une visite guidée d'un site maya. La montée des dizaines de marches lui avait coupé les jambes, il mourrait de soif ...
+Devant ses yeux dansait un verre de mojito bien frais. JD tend une main pour s'en saisir ... Rien une hallucination due au jet-lag. JD s'adosse contre un mur pour reprendre ses esprits et ... badaboum ... le mur bascule, JD se retrouve les 4 fers en l'air de l'autre coté de la cloison, entrainant avec lui 9 autres touristes.
+
+Teuh teuh ! JD se relève en s'époussetant, regarde autour de lui abasourdi, tout comme les 9 touristes qui le fixent sévèrement ...
+
+- Ben quoi ? Ça ne vous arrive jamais ?
+
+Après avoir vainement tenter de refaire basculer le pan de mur, JD s'assied au sol .
+
+-"3.2.0" Attendre l'arrivée des secours (CT3) > Apporte 2 PC
+
+--- #7 · msg999025 · Dim 06 Mai 2012, 20:29 · patouche40 (Shaolanana)
+Jour 1
+
+patouche affolée par la situation,se met à courir en tout sens cherchant une éventuelle
+sortie et criant à tout vent:
+HA!!!! Mr JD ,vous n en loupez pas une,ne touchez plus à rien,on ne sait jamais.C est
+surement vous qu'on appelle catastrophe.
+Bon,il faut que patouche se calme un peu et puis avec tout le parcours effectue,les touristes ont tres soif:
+
+-"2.1.0" Recueillir l'eau de source qui ruisselle le long des murs de pierres (CT2) > Apporte 1 PC
+
+une fois un peu calmée ,patouche adresse ces exuses à JD.
+
+--- #8 · msg999029 · Dim 06 Mai 2012, 21:11 · lesurvivant (Shaolanom)
+JOUR 1
+Lesurv' était lui aussi pris au piège, distraitement il avait suivi le touriste et s'était retrouvé pris au piège, il le fixa d'un air plein de rage et se jura dans sa tête de se venger.
+Je vais préparer de quoi me venger, cette faune doit bien abriter de quoi faire des armes.
+Il vit des gros morceaux de bois prêt à être utilisé et décida d'en faire un sarcophage
+-"1.1.1" Construire un sarcophage (CT1) > Apporte 1 PC + 1 PA
+
+Après avoir fini de construire le sarcophage il se fabriqua une lame et créa du poison à partir de champignons vénéneux. Il enduit la lame de poison et se dirigea vers le touriste par qui tout était arrivé. Il leva la lame et le visa.
+-"4.0.2" Tenter d'empoisonner un touriste (CT4) > Apporte 0 PC + 2 PA
+
+--- #9 · msg999034 · Dim 06 Mai 2012, 21:19 · dine72 (Phi-Karaho)
+Jour 1
+
+Enfin mon rêve se réalisait! Le Mexique! Le voyage de ma vie! J'avais failli louper l'avion, l'agence de voyage avait oublié de me prévenir du changement d'horaire! J'étais partie furax mais hors de question qu'ils me gachent mon séjour! Je m'occuperais d'eux à mon retour!
+
+Première excursion : les temples mayas! Si le soleil et les paysages étaient plus mon truc, je ne voulais pas louper l'occasion et admirais avec attention tous les passages, murs et signes que je pouvais apercevoir quand ce lourdaud de JD ...eh, oui j'avais retrouvé quelques habitués des voyages catastrophes... nous fit tomber dans une galerie secrète!
+
+J'étais d'humeur optimiste et après tout personne n'avait jamais pu prétendre explorer des galeries secrètes dans un temple Maya. Je le pris du bon côté et décidais avant toute chose de
+
+-"2.2.0.1" Dépoussiérer les lieux (CT2) > Apporte 2 PC
+
+--- #10 · msg999071 · Lun 07 Mai 2012, 11:39 · Kris14 (Shaolanom)
+[Jour 1]
+Kris était euphorique en admirant le temple, c'était si beau et il se sentait tellement petit à côté. Il avait attendu ce moment depuis des mois.
+
+Enfin tout ça c'était avant que cet idiot s’appuie n'importe où et les coince dans une salle secrète de cette pyramide. Pour parfaire la situation il s'était cogné le crâne sur une colonne. Il allait avoir une belle bosse.
+
+Un peu déboussolé il observa les gravures et prit une voix caverneuse.
+
+Ô grand Quetzalcóatl aide moi à trouver le chemin de la sortie. Rends moi à la misère du monde inférieur. - Parce que je veux pas mourir enfermé ici moi - Ô grand dieu je me mets à ton service pour l'éternité - enfin on verra hein - dans l'espoir d'un signe de toi - un signe indiquant le sortie serait un plus...
+
+-"1.0.0.2" Invoquer les Dieux pour qu'ils vous viennent en aide (CT1) > Apporte 0 PC
+
+Il se releva et se dirigea droit vers le groupe
+
+Y a-t-il parmi vous une jeune femme encore pure? Hein? Hé, Oh, vous m'écoutez? Personne ne veut avoir ce grand honneur? Bon...
+Ô grand Quetzalcóatl soit témoin qu'aucune de ces créatures n'a voulu t'honorer. Qu'ils soient foudroyé par ta colère.
+Moi, Kris je vais t'offrir... euh... - non pas ma vie faut pas rêver... - ce magnifique coq - mais il y a des animaux ici? - en chantant ta gloire.
+
+Il attrapa le pauvre animal et se dirigea vers le grand et magnifique autel où trônait un étrange couteau en or et pierres précieuses.
+
+-"4.2.2" Organiser un sacrifice pour apaiser la colère des Dieux (CT4) > Apporte 2 PC + 2 PA
+
+--- #11 · msg999081 · Lun 07 Mai 2012, 14:26 · john doe (Invité)
+Jour 2
+JD était encore confus de sa maladresse, mais quand il vit ce type ce mettre à prier et invoquer les dieux dans un simulacre de sacrifice, il s'offusqua :
+
+- Mais ! Mais ... 'spice de ... de ... fada ! J'espère que tu comptes le faire cuire au moins ce coq ? Non mais qui est-ce qui m'a foutu un naze pareil ? Tu veux qu'on crève la dalle bougre de bougre de biiip ?
+
+Ravalant sa colère, JD arpente la galerie à la recherche de nourriture. C'est qu'il ne tient pas à faire un malaise vagal.
+
+-"1.1.0" Capturer des scorpions bien dodus pour le dîner (CT1) > Apporte 1 PC
+
+--- #12 · msg999084 · Lun 07 Mai 2012, 15:13 · Gaelfe
+[JOUR 1]
+Yahouuuu!!! Nous sommes les Elus! La fin du monde est proche et c'est nous les Elus!!! Nous survivrons à l'Apocalypse, les amis. Une ère nouvelle va naître! Préparons nous au bouleversement du Grand Tout! Honorons la grandeur des Glorieux Burritos, prosternons nous devant la puissance de la Légendaire Fajita, chantons les louanges du Guacamole Sacré!
+
+Gaelfe se tourna vers ses compagnons. Chez certains, les raisons pour lesquelles ils avaient été choisi afin de participer au Renouveau Cosmique ne sautaient pas immédiatement aux yeux mais les Dieux devaient bien savoir ce qu'ils faisaient après tout.
+
+Elle s'approcha de l'un d'entre eux, celui qui arborait une protubérance violacée sur le front, certainement le point d'entrée d'un canal énergétique astral. Il avait commencé le Grand Rituel. Il n'y avait pas de temps à perdre : elle devait l'aider. Elle ramassa le volatile qu'il venait de poser sur l'autel sacrificiel et le disposa harmonieusement sur le sommet de son crâne. Elle était prête à entamer la danse du Cactus Épileptique...
+
+-"1.0.0" Se faire une coiffe de plumes de quetzal (CT1) > Apporte 0 PC
+
+--- #13 · msg999122 · Lun 07 Mai 2012, 22:43 · Marsue (Admin)
+Jour 1
+
+Ouf !!!
+
+Marsue était soulagée d'avoir pu quitter cet avion saine et sauve ! Elle détestait les avions !! Remise de ses émotions et après une bonne douche elle se sentait déjà mieux, un peu fatiguée mais nettement plus sereine !
+
+Plus sereine jusqu'à ce qu'elle vit un des autres touristes avec lesquels elle faisait la visite d'un temple maya passer à travers un mur !
+
+Ben vlà aut' chose !!
+
+Marsue n'était pas très téméraire, par contre elle était d'une curiosité maladive ! Elle ne put donc s'empêcher d'aller voir ce qu'il s'était passé... elle traversa à son tour le mur, du moins là où il y avait un mur quelques secondes plus tôt mais à peine la poussière dissipée elle entendit un bruit de pierres qui bougeaient... Eh oui comme dans les films, le mur s'était refermé les emprisonnant ainsi dans... et bien on ne sait pas dans quoi !! Il allait falloir le découvrir !
+
+J'étais déjà curieuse de découvrir l'intérieur de ce temple maya mais je ne pensais pas en voir autant !
+
+Les autres touristes semblaient déjà bien affairer à tout un tas de tâches, certaines curieuses d'ailleurs, Marsue quand à elle décida dans un 1er temps d'explorer les lieux afin de voir ce qu'elle pourrait en tirer, peut-être dès le lendemain...
+
+"0.0.0.1" Se balader dans les couloirs du temple (CTO) > Apporte 0 PC
+
+--- #14 · msg999126 · Lun 07 Mai 2012, 22:58 · Marsue (Admin)
+Jour 2
+Après avoir intelligemment exploré les lieux, Marsue avait dorénavant un plan détaillé dans sa tête...
+
+(en fait elle s'était paumée, elle a tournée en rond toute la journée, a pleurniché de trouille à plusieurs reprises, et a fini par rejoindre le groupe grâce à un vrai miracle car totalement au hasard, sacrée visite !!)
+
+Tssss
+
+En tout cas elle avait pu admirer, à force de passer et repasser au même endroit, de magnifiques fresques murales qui représentaient apparemment les dieux des lieux ! Elle se dit que ce serait peut-être pas bête si ces fameux Dieux les observaient profaner leur temple secret de se les mettre dans la poche ou au moins de ne pas s'attirer leur foudre !!
+
+Ça tombe bien elle avait vu quelques rats morts pas loin, elle alla les chercher et les déposa au pied de la fresque.
+
+"4.2.2" Organiser un sacrifice pour apaiser la colère des Dieux (CT4) > Apporte 2 PC + 2 PA
+
+Au cas où les rats déjà morts ne conviendraient pas, et ce ne serait pas non plus très étonnant, Marsue décida de se fabriquer un abri, en plus ça pourra toujours lui servir le jour où ça se corsera avec ses copains touristes et en attendant elle pourra toujours y faire la sieste !
+
+"1.1.1" Construire un sarcophage (CT1) > Apporte 1 PC + 1 PA
+
+--- #15 · msg999144 · Mar 08 Mai 2012, 00:46 · krisx (Invité)
+Jour 1
+
+Krisx a trop chaud. Elle a soif aussi. Et mal aux pieds.
+Rhhaaaa saletés de moustiques !!!
+
+Jamais elle n'aurait dû accepter de tirer à la courte paille pour décider où, elles et ses deux copines, partiraient en voyage, jamais ! Évidemment, les deux autres s'amusaient comme des folles... Facile, quand on peut passer ses journées au soleil sans cramer ! Si elle avait su, c'est quatre tubes de crème qu'elle aurait emmenés, et deux bombes d'anti-moustiques. Elle guette des signes du guide qui pourraient indiquer la fin de la visite, mais celui-ci déverse inlassablement son flot d'explications et les emmène plus loin. Pourvu qu'il y ait une ville avec une pharmacie dans les parages.
+
+Ah chouette, ceux-là semblent avoir trouvé les toilettes ! Appréciant cette découverte d'un confort inattendu, Krisx se faufile à la suite du groupe. Il y a là une dizaine de personnes, elle espère que les cabinets ne seront pas trop dégoûtants...
+Soudain, la pénombre envahit les lieux avec un grand bruit de porte en pierre qui se referme.
+Krisx a peur du noir. Très peur.
+
+AAAAAAAHHHHHH !!! AU SECOURS !!! VOUS ÊTES OÙ ? ME LAISSEZ PAS TOUTE SEULE, LES BÊTES VONT VENIR, JE LES ENTENDS !
+
+-"4.2.0" Frapper contre les parois du temple pour appeler à l'aide (CT4) > Apporte 2 PC
+
+--- #16 · msg999147 · Mar 08 Mai 2012, 01:33 · krisx (Invité)
+Jour 2
+
+La lumière est finalement revenue : en fait, sous le coup de la surprise, Krisx a fermé les yeux sans s'en rendre compte. Quelqu'un lui a suggéré de les rouvrir et depuis, ça va mieux !
+
+Les autres touristes sont plutôt bizarres, deux sont même particulièrement inquiétants. Il ne vaut mieux pas les quitter des yeux, on ne sait jamais.
+Son estomac grogne. Elle est fatiguée.
+Elle s'approche d'une dénommée Patouche, affairée à dépecer un gros tigre. Plus loin, un certain Monsieur D'oh poursuit des scorpions avec avidité. Beurk ! Krisx déglutit.
+
+Elle commence à se résigner, quand elle remarque de drôle de plantes au sol. Voilà qui devrait pouvoir la faire tenir jusqu'à l'arrivée des secours ! Elle cueille quelques-uns de ces petits cactus bombés et les rince soigneusement à l'eau de source, avant d'y planter ses dents.
+
+-"0.0.0.4" Chiquer du peyotl pour se purifier l'âme (CT0) > Apporte 0 PC
+
+--- #17 · msg999149 · Mar 08 Mai 2012, 06:19 · Ennoid (Répertorieuse Shaol')
+Jour 3 - Dé 4
+
+--- #18 · msg999160 · Mar 08 Mai 2012, 10:49 · krisx (Invité)
+Jour 3
+
+Décidément, depuis qu'elle a rouvert les yeux, Krisx ne cesse de constater à quel point l'endroit est lumineux ! Et quelles jolies couleurs ! Rose, orange, mauve... Ce matin elle a longuement discuté avec un papillon qui lui avait demandé l'heure, et ça lui a donné envie d'en être un elle aussi.
+Elle parcourt maintenant l'endroit en battant des bras et en sautillant.
+Youhou je vooooole !
+
+Les autres touristes sont fabuleux, et comme ils sont beaux, avec leur peau bleutée et leurs cheveux blancs ! Elle aimerait leur faire un cadeau pour les remercier de lui avoir fait découvrir ces toilettes merveilleuses. Du chocolat ! Elle va fabriquer du chocolat !
+
+-"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+
+--- #19 · msg999161 · Mar 08 Mai 2012, 11:41 · Bing (Modo à la retraite)
+Jour 1
+Quand est-ce qu'on mange?
+Fut sa première pensée. C'est vrai quoi, il faisait faim et il n'avait pas mangé depuis son deuxième petit-déjeuner de ce matin. Il consulta sa montre et fulmina intérieurement, il venait déjà de manquer pas moins de trois repas!
+
+Il consulta les alentours du regard et remarqua un animal tout jaune tacheté de noir: un jaguar! Puisqu'il n'y avait que ça, il allait se faire un bon steak de jaguar! Mais à peine avait-il tenté une approche que l'animal se retourna soudainement et plaida sa cause:
+
+- Non, surtout ne fais pas cette bêtise! Tiens, je vais te raconter une blague Maya: tu sais ce que c'est un Inca?
+
+- Euh, non...
+
+- C'est un Aztèque qui n'a pas trouvé la frontière!
+Déclara la jaguar en se tapant sur la cuisse.
+
+- Ahahaha, sacré jaguar!
+Répondit Bing en se tenant les côtés tellement il rigolait.
+
+La bête en profita pour s'enfuir et Bing se trouva fort dépourvu lorsque de rigoler il arrêtut.
+La morale de cette histoire n'est pas bien difficile à deviner, alors c'est pas moi qui vais vous aider à la trouver!
+
+-"4.4.1" Chasser le jaguar sacré (CT4) > Apporte 4 PC + 1 PA
+
+--- #20 · msg999163 · Mar 08 Mai 2012, 11:46 · Bing (Modo à la retraite)
+Jour 2
+-"2.0.1" Donner des leçons d'histoire (CT2) > Apporte 0 PC + 1 PA
+
+(Ndlr: malheureusement, tout le monde s'étant endormi, personne ne se souviendra jamais du seul cours d'histoire que ne donna jamais Bing. Forcément, quand toute une audience s'endort on en tire la conclusion logique qu'il faut changer de branche.)
+
+--- #21 · msg999164 · Mar 08 Mai 2012, 11:47 · Bing (Modo à la retraite)
+Jour 3
+On va pas couper les chemins en quatre, dans ce genre de temple antique il y a toujours un mécanisme caché, il suffit de faire la bonne action au bon moment et on pourra tous filer d'ici si on ne veut pas que ce tombeau soit NOTRE tombeau!
+
+J'ai vu assez de film sur cette civilisation (La Route d'Eldorado et Kuzco pour être plus précis) pour savoir ce qu'il faut faire dans ces cas là, et croyez-moi c'est pas jojo. Mais puisqu'il faut que quelqu'un se dévoue...
+
+-"4.2.2" Organiser un sacrifice pour apaiser la colère des Dieux (CT4) > Apporte 2 PC + 2 PA
+
+Il plaça alors la victime sur l'autel sacrificiel, bien en face du cadran maya en lui intimant de ne pas bouger, que tout serait fini dans très peu de temps. De son sac, il extirpa l'arme qui allait servir pour le sacrifice, le métal scintilla à la lumière des torches de la salle et refléta un instant son regard remplie d'une folie meurtrière.
+
+Lentement, il approcha l'arme de la victime et soudain, d'un geste précis et chirurgical, comme s'il avait fait sa toute sa vie, il plongea...
+la cuillère dans le pot de Nutella non-entamé, bien décidé à le vider de son contenu.
+
+Il espéra que son sacrifice ne trouverait pas l'hiver à sa porte.
+
+--- #22 · msg999173 · Mar 08 Mai 2012, 12:11 · Kris14 (Shaolanom)
+[Jour 2]
+Hé mais d'où elle sortait cette folle. c'était mon sacrifice, et elle me l'a piqué!!
+En même temps, elle était tel- hahaha tel- hihihi tellement ridicule hohohoho, avec ce truc sur la tête.
+
+Bon maintenant que j'ai pu le récupérer au péril de ma vie, j'ai bien cru qu'elle allait me mordre, et qu'il est bien vidé faut pas le laisser se perdre, aller hop mon p'tit coco, vient donc rencontrer le dieu des flammes...
+
+-"3.1.0.1" Préparer le repas (CT3) > Apporte 1 PC
+
+--- #23 · msg999175 · Mar 08 Mai 2012, 12:21 · Kris14 (Shaolanom)
+[Jour 3]
+
+Hum hum,
+M'sieur, Dame,
+Excusez moi de vous demander pardon
+
+Oh, oh, c'est moi qui vous parle, regarder en direction de ma lumière....
+hé, qui a dit que c'était juste une bosse?
+Mais non c'est la marque du grand Quetzalcóatl!!
+
+bon revenons à nos moutons...
+Euh... ben... c'est malin, j'sais plus ce que j'voulais vous dire...
+
+Oups, la honte, oh vais aller me cacher moi... oui, cela devrait aller, je vais pouvoir créer une petite chambre/planque/réserve de nourriture perso et au moins ils m'oublieront....
+
+-"1.1.1" Construire un sarcophage (CT1) > Apporte 1 PC + 1 PA
+
+--- #24 · msg999188 · Mar 08 Mai 2012, 13:54 · patouche40 (Shaolanana)
+JOUR 3
+patouche repue de ce festin de roi commençait avoir les paupières lourdes et avait bien besoin d une bonne sieste.Elle commençat a chercher un coin retiré de tous ces tordus du ciboulot de peur qu ils ne cherchent a la donner en sacrifice a quelques Dieu que ce soit.
+En s enfonçant dans la caverne,elle decouvre un fauteuil bien confortable qui lui assurerait
+un bon repos.Verifiant que personne ne l ai suivi, ni vu,elle s installe bien confortablement
+et s endort du sommeil du juste.
+
+-"0.0.0.2" Faire la sieste sur l'ancien trône du roi Pakal(CTO) > Apporte 0 PC
+
+[image http://t3.gstatic.com/images?q=tbn:ANd9GcQkeWlNonYpzKDx6j5B4Q0NGQvd7ePkDkLAzIDhKDVNglF33Q_y8M5Rnd7zig]
+
+--- #25 · msg999213 · Mar 08 Mai 2012, 17:24 · lesurvivant (Shaolanom)
+JOUR 2:
+Vous avez vu les écritures sur les murs? ça doit vouloir dire un truc, je vais jeter un oeil pour voir.
+-"2.0.0" Tenter de décrypter les hiéroglyphes mayas (CT2) > Apporte 0 PC
+
+--- #26 · msg999231 · Mar 08 Mai 2012, 19:06 · patouche40 (Shaolanana)
+JOUR 2
+
+Mon Dieu,mais dans quelle galère tu m'as mis.
+Fin du monde,apocalypse,ére nouvelle,bouleversement ect,ect mais hooooooo!!!!!!!!!!!!!!!!
+cela fait que le deuxieme jour qu' on est enfermé et y en a qu'y débloque dejà.
+Je veux bien qu'on panique un peu les premières minutes mais faut pas s 'affoler ,on est encore dans un pays civilisé,on va surement nous retrouver très vite.
+Des sacrifices ,comment vous y allez.Et puis un coq pour 10 et quelques scorpions
+pour le dessert,c'est un peu léger.
+Moi j ai la dalle,me faut plus qu'une cuisse de poulet pour rassasier mes 110 kg.
+Je vais aller voir si je trouve plus gros qu'un coq:
+
+-"4.4.1" Chasser le jaguar sacré (CT4) > Apporte 4 PC + 1 PA
+et voilà,je me reseve la cuisse de cette bébette là,si ça vous dérange pas et de plus vu
+que c'est un animal sacre ,ça amusera miss gaelfe et mister kris.
+
+--- #27 · msg999252 · Mar 08 Mai 2012, 23:53 · véro08
+Jour 1
+
+Véro allait devoir se manifester auprès des survivants... comment faire ... ?
+jouer franc jeu avec eux... dès le premier échange...
+
+elle avait été la dernière à s'être faufilée dans cette longue galerie..
+enfin.. la dernière.. l'avant dernière..
+seul un iguane avait pu se faufiler à sa suite avant que le pan de mur ne se referme...
+
+le premier jour... il lui semblait bien loin ce premier jour..
+elle avait craint, certes, mais gardé l'espoir de ressortir très vite de ce piège..
+si un seul pouvait ressortir, ce devait être elle..
+
+alors elle avait patienté.. dans une cavité près de cette entrée..
+et s'était liée d'amitié avec cet iguane...
+plus facile d' Apprivoiser un iguane (CT1) > Apporte 0 PC
+que d'approcher les humains..
+les heures passants, les autres s'étaient animés.. à part le fameux JD qui, après les avoir tous mis dans cette galère, avait décidé d'attendre les secours..
+Certains autres survivants semblaient bien plus fragiles..
+comment imaginer que dès le premier jour, certains envisageaient déjà des sacrifices pour apaiser la colère des dieux..
+
+Jour 3 rebelote pour la seconde nuit
+Monter la garde pendant la nuit (CT4) > Apporte 1 PC
+au réveil.. son estomac lui rappela qu'elle n'avait rien mangé depuis ...
+bon.. vite...
+une solution pour assouvir cette faim...
+au diable le régime, au diable ses habitudes alimentaires..
+vite.. transformer son sac à dos en garde manger en
+Capturant des scorpions bien dodus pour le dîner (CT1) > Apporte 1 PC
+
+la chasse fut si bonne qu'une fois rassasiée, elle décida de s'approcher du groupe.. elle n'allait tout de même pas rester spectatrice... çà risquait de durer...
+partager son repas lui semblait une bonne façon de se faire apprécier... ?
+
+--- #28 · msg999284 · Mer 09 Mai 2012, 10:38 · john doe (Invité)
+Jour 3
+Jour après jour, le petit groupe faisait connaissance. JD trouvait qu'ils étaient tous plus timbrés les uns que les autres, et que je te fais des sacrifice à gogo, et que je te mâche des plantes bizarres, et que je parle avec les animaux.
+
+*Je crois que je vais péter un plomb si je reste là avec ces fadas.
+
+JD s'approche discrètement de la paroi qui s'était dérobée sous lui :
+
+-"4.2.0" Frapper contre les parois du temple pour appeler à l'aide (CT4) > Apporte 2 PC
+
+--- #29 · msg999292 · Mer 09 Mai 2012, 13:30 · patouche40 (Shaolanana)
+JOUR 4
+
+Patouche,après avoir bien profité de sa trouvaille qui lui a permit non seuleument de passer une bonne nuit mais de plus a faire une grasse matinée copieuse,se redirigea
+vers le groupe,voir si ils avaient retrouvé leur esprit.
+En revenant,elle put constater que les affolés des premiers jours s étaient un peu calmé
+mais que certain comme JD commençait à montrer les signes de la claustrophobie.Elle meme avait bien du mal à garder son calme ,vu qu elle ne supporte pas n on plus d être enferme et cela faisait 4 jours qu ils étaient tous là et que les vivres commençaient à manquer.
+Peut être que si les secours n arrivaient dans les prochains jours,il faudrait songer à:
+
+-"4.2.2" Organiser un sacrifice pour apaiser la colère des Dieux (CT4) > Apporte 2 PC + 2 PA
+
+(apaiser la colère et la faim de chacun surtout comme dans ce film "les survivants" où
+ils se bouffent entre eux.Bon enfin, on en est pas encore là.)
+Patouche pense qu à l heure actuelle,les recherches sont en bonne voix et que ce n est qu une question d heure ,voir quelques jours.
+Tout compte fait ,pas rassuré du tout par toutes ces relexions,Patouche se mit à faire elle aussi quelques prières mais en silence:
+
+-"1.0.0.2" Invoquer les Dieux pour qu'ils vous viennent en aide (CT1) > Apporte 0 PC
+
+[image http://t2.gstatic.com/images?q=tbn:ANd9GcQ3p5C-SRWsTb68YYkCuh1azv-lBqw2ggUsuCzGe9oO4zI3R98koQ][image http://t1.gstatic.com/images?q=tbn:ANd9GcRNNGhQZX062c6X_TRYfK45k68aYqpeeP0RkmKR6QNcrhX6aHyP7w]
+
+--- #30 · msg999309 · Mer 09 Mai 2012, 18:12 · Bing (Modo à la retraite)
+Jour 4
+Le sacrifice d'un pot entier de Nutella n'avait pas marché, pourtant n'était-ce pas la pays du chocolat ici? Sans doute fallait-il trouver un met plus local, il n'allait pas gaspiller son deuxième pot de Nutella qu'il gardait précieusement dans son sac, bien calé entre son troisième pot de Nutella et son quatrième pot de Nutella, posé juste en dessous de son cinquième pot de Nutella et juste en dessous de ses deux pots de Nutella de secours!
+
+Un ingrédient supplémentaire était donc nécessaire et c'est en tentant de déchiffrer les étranges dessins aux murs que l'idée lui vint: des scorpions!
+
+En explorant les environs à leur recherch, il tomba sur un lac sombre et juste au bord il y avait... mais oui, des scorpions! Ils avaient l'air beaucoup plus gros que ce à quoi il s'attendait mais après tout il n'en avait jamais vu en vrai, peut-être était-ce là leur taille normale.
+
+Mais en s'approchant, les bestioles s'agitèrent, et au lieu de s'enfuir elles s'attaquèrent toutes à lui, il y en avait une bonne demi-douzaine. Ils faisaient un bruit bizarre, comme s'ils lui posaient des questions auxquelles il ne trouvait malheureusement pas de réponse:
+"Est-ce que Chèque? A ce que châle?"
+
+Il prit ses jambes à son cou et grimpa sur l'autel, hors de portée des monstruosités qui l'avaient attaqué. Les bêtes tournaient maintenant autour de lui en lançant des "O ce que choc? Eut-ce que Chûle?"
+
+Comment de débarrasser de ces assaillants alors qu'il était désarmé? C'est alors qu'il eut la révélation: il disposait toujours de son sac à dos et c'est à grands coups de pots de Nutella qu'il se débarrassa des scorpions, visant juste à chaque coup, juste entre les quat'z'yeux.
+Lorsqu'il eut terminé, six carcasses de scorpions bien dodus gisaient là, au pied de l'autel sacrificiel. Voilà qui ferait un bon festin!
+
+-"1.1.0" Capturer des scorpions bien dodus pour le dîner (CT1) > Apporte 1 PC
+
+--- #31 · msg999310 · Mer 09 Mai 2012, 18:21 · véro08
+Jour 4
+
+Entre ceux qui s'étaient délecté d'un morceau de jambonneau de jaguar et les odeurs du chocolat que Krisx avait commencé à faire fondre, il est sûr que Véro n'eut guère de succès en voulant partager ses scorpions.. Elle aperçut Bing venait au devant du groupe avec son sac, lui aussi, rempli de scorpions dodus..
+
+Elle décida une nouvelle fois d'observer ses colocataires d'infortune et s'assit tout près du trône du roi Pakal, suivie de près par son iguane..
+A deux pas de là, au milieu de la crypte, elle découvrit le sarcophage dudit roi... quelle surprise pouvait-il y avoir à l'intérieur ?
+Elle était certaine d'avoir été la seule à entendre la leçon d'histoire de Bing puisqu'elle avait monté la garde alors que les autres étaient tous endormis...
+et cette leçon avait suscité son intérêt.. sa curiosité pour être plus juste..
+
+Et si elle y jetait un oeil .. ?
+Et si elle y trouvait un trésor qui pourrait intéresser la communauté scientifique.... un journaliste reporter pour enquête exclusive sur les civilisations disparues ... ?
+Et si.. Et si.... Elle se prit à rêver au jour où les secours viendraient les libérer, et à être une des héroïnes de la presse internationale, celle qui aurait découvert le trésor du temple....
+
+Grand dilemne... ce n'était quand même pas dans ses habitudes que de .... voler...........
+Jetant un oeil autour d'elle pour voir si quelqu'un l'observait, elle s'approcha du sarcophage... et
+
+Pilla le sarcophage du roi Pakal(CT4) > Apporte 3 PC
+
+--- #32 · msg999339 · Mer 09 Mai 2012, 23:12 · Kris14 (Shaolanom)
+[Jour 4]
+
+Kris tapota délicatement sur l'épaule de la fille à l'iguane, il se rendit compte qu'il n'avait pas retenu son prénom.
+
+Excusez mademoiselle, mais je crois que ce sarcophage est le mien... Vous n'y trouverez sûrement pas grand....
+
+Elle s'était retourné brutalement et il prit peur. Dans sa retraite précipitée -fuite si cela vous fait plaisir- il ne vit pas le mur devant lui, mais vit bien les trente-six torches légendaires.
+
+Et une bosse de plus, une...
+
+Mais ses pensées furent vite interrompues par les gravures qu'il avait devant les yeux. Une illumination le frappa de plein fouet.
+
+Hé regarde où tu vas toi!!
+
+Il ne prit pas la peine d'attendre d'hypothétiques excuses et mit en pratique ce qu'il avait compris... Il fallait qu'il se mette à la place de l'animal, copier son comportement, pour pouvoir l'attraper, c'est ce qu'il avait interprétée*. Il s'allongea sur le ventre et se mit à ramper en quête de sa proie.
+
+-"2.2.0.2" Chasser l'anaconda (CT2) > Apporte 2 PC
+
+*Pour ceux qui serait intéressés, la gravure représentait simplement les épreuves de natation des JO de Londres en 2012
+
+--- #33 · msg999353 · Jeu 10 Mai 2012, 09:40 · Gaelfe
+[JOUR 2]
+BOUM BOUM BOUM BOUM
+Nous, pauvres âmes égarées, avons besoin de toi! J'invoque ton pouvoir tout-puissant, Ô grand Al'Hèdde! Je t'ordonne de venir jusqu'à nous!
+
+-"4.2.0" Frapper contre les parois du temple pour appeler à l'aide (CT4) > Apporte 2 PC
+
+[JOUR 3]
+Les mains meurtries à force de cogner contre les murs, Gaelfe observa avec satisfaction que John D'Oh avait pris le relai. Pour le remercier, elle décida de l'instruire un peu :
+
+Contrairement à ce que l'on pourrait penser, le Grand Al'Hèdde arrivait à peine au genou d'un maya normalement constitué. C'est d'ailleurs grâce à sa petite taille qu'il fut nommé "Dieu des Os Courts". Ses pouvoirs étaient nombreux. Il possédait ainsi une excroissance démesurée sur l'omoplate qui projetait sur le sol une grande zone d'ombre. Cela permettait aux paysans écrasés par la chaleur de venir s'abriter du soleil. On appelait ce service rendu aux allergiques du coup de soleil "épauler quelqu'un". L'expression est restée.
+Al'Hèdde faisait également preuve d'une force incroyable. Ses mains immenses étaient capables de donner des gifles d'une violence inouïe à ceux qui n'avaient pas été sages. C'est pourquoi on venait souvent le chercher pour donner "un coup de main" à celui qui le méritait.
+Il possédait un petit chien rigolo nommé Sekkour qui savait faire tout un tas de tours très drôles. Las, le pauvre animal était dépourvu de pattes et Al'Hèdde devait "porter Sekkour" pour aller d'un endroit à l'autre. D'une grande générosité, le dieu "prêtait Sekkour" bien volontiers pour animer les fêtes de village.
+C'est vraiment un chouette dieu!
+
+-"2.0.1" Donner des leçons d'histoire (CT2) > Apporte 0 PC + 1 PA
+
+--- #34 · msg999382 · Jeu 10 Mai 2012, 16:44 · Bing (Modo à la retraite)
+Jour 5
+-"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+
+[Citer]
+- [3 PA] Doubler sa tâche pour la journée
+[Citer]
+Jour 2-"2.0.1" Donner des leçons d'histoire (CT2) > Apporte 0 PC + 1 PA
+Jour 3-"4.2.2" Organiser un sacrifice pour apaiser la colère des Dieux (CT4) > Apporte 2 PC + 2 PA
+
+--- #35 · msg999387 · Jeu 10 Mai 2012, 17:24 · john doe (Invité)
+Jour 4 JD était fermement décidé à sortir de ces galeries secrètes. Il passa à nouveau la journée à :
+-"4.2.0" Frapper contre les parois du temple pour appeler à l'aide (CT4) > Apporte 2 PC
+
+- HELP! AL'HEDDE ! SORTEZ NOUS DE LA !
+
+Epuisé, il s’arrêta. Ses mains n'étaient plus que les moignons rougis par le sang. Surgissant de nulle part, un petit iguane multicolore se mit à lécher les gouttes de sang au sol. Perplexe JD lui demande :
+
+- T'aime ça hein ? T'en veux encore ? Allez viens, sers toi ...
+
+JD tend ses mains à l'animal qui s’empresse de les lécher avidement. Aussi surprenant que ça paraisse, JD se sent mieux, ses mains ne le font plus souffrir.
+
+- Hey mais c'est cool ça ! TU vas devenir mon soigneur attitré, je vais t'appeler Dr House!
+
+-"1.0.0.1" Apprivoiser un iguane (CT1) > Apporte 0 PC
+
+--- #36 · msg999389 · Jeu 10 Mai 2012, 17:30 · Gaelfe
+[JOUR 4]
+Quand elle partait à l'étranger, Gaelfe aimait s'intégrer à la population locale. Elle ne parlait pas vraiment bien l'espagnol mais elle en connaissait l'accent:
+
+Né t'inquièté pas, Senior Juan D'Ohlé, yé souis sourr qué Al'Hèdde a entendu à nosotros. Il va envoyer à nosotros sou fidèlo compagnéro. Il né nous resté plou qu'à attendre l'arrivée dé Sekkour...
+
+-"3.2.0" Attendre l'arrivée des secours (CT3) > Apporte 2 PC
+
+--- #37 · msg999390 · Jeu 10 Mai 2012, 17:32 · john doe (Invité)
+Jour 5
+Le lendemain, les mains de JD avaient presque guéri. Dr House ne quittait plus JD qui le fournissait en hémoglobine.
+
+JD se faisait une raison sur leur sort à tous, 5 jours déjà .. Où sont les secours ? John regarde autour de lui, ses compagnons vaquaient à différentes tâches, Bing un gars athlétique au corps félin ramasse des fèves, il ferait probablement du chocolat avec ...
+JD se dit qu'un tel festin ne pouvait se faire dans un endroit aussi répugnant. Il ôte son t-shirt à l'effigie d'Homer S. et se met à :
+
+-"2.2.0.1" Dépoussiérer les lieux (CT2) > Apporte 2 PC
+
+--- #38 · msg999437 · Jeu 10 Mai 2012, 20:55 · véro08
+Jour 5
+pfiou... y'en a qui sont quand même un peu timbrés dans l'histoire...
+
+Véro n'en finissait plus de réfléchir et de considérer les comportements des uns et des autres.. Il est vrai qu'elle avait fait chou blanc.. et qu'elle n'avait récupéré aucun trésor dans le sarcophage de Kris.. à peine croyable d'ailleurs, vu que d'après les explications de Bing, c'était bien dans cette crypte qu'était celui du roi Pakal..
+
+affaire à suivre... recherches à poursuivre...
+pour l'instant, priorité à une petite
+
+-"0.0.0.2" sieste sur l'ancien trône du roi Pakal(CTO) > Apporte 0 PC
+
+et mon iguane... il est (rrrr.... ronflements...) passé (rrrr.... ronflements...) où ??....
+
+--- #39 · msg999449 · Jeu 10 Mai 2012, 22:05 · Kris14 (Shaolanom)
+[Jour 5]
+La chasse de la veille avait été un fiasco total. Il avait réussi à attraper une crampe au genoux droit, une énième bosse après avoir rencontré un mur de trop près, des éraflures au coude gauche, et une cheville tordu lorsque finalement il s'était relevé juste à temps pour ne pas tomber au fin fond d'une fosse hérissée de pique.
+
+Au moins aujourd'hui se disait-il il aurait plus de chance, sa proie allait directement tomber dans son piège. Une sorte de cage de faraday construite grâce à quelques morceaux de bois piqués sur le sarcophage de Marsue et des lianes en folie trouvée à peu près partout...
+
+Il ne lui restait plus qu'à l'attirer ici
+
+Petit petit petit....
+Vient ici mon minou...
+Aller regarde la joli pelote de fifil...
+
+-"4.4.1" Chasser le jaguar sacré (CT4) > Apporte 4 PC + 1 PA
+
+--- #40 · msg999451 · Jeu 10 Mai 2012, 22:33 · krisx (Invité)
+Jour 4
+
+Ohlala ça ne va pas... ça ne va pas du tout, mais alors pas du tout... Il fait une chaleur, ici ! Krisx claque des dents, un bataillon de marteaux-piqueurs semble avoir élu domicile dans son crâne... Recroquevillée dans un coin, elle se sent incapable de bouger ses membres devenus trop lourds. Son regard vide fixe droit devant elle, obnubilé par un environnement informe et dansant...
+
+Une demi-journée plus tard, elle sort brusquement de sa torpeur, comme tirée de son sommeil par un réveil imaginaire. Son ventre grogne bruyamment. Elle ne doit pas reprendre de ces maudites plantes, elles lui ont fait un effet détestable, et impossible de se rappeler ce qu'elle a fait la veille !
+...
+Mais quand même, elle a faim...
+Il faut qu'elle se dégourdisse les jambes, qu'elle se change les idées.
+
+-"2.2.0.1" Dépoussiérer les lieux (CT2) > Apporte 2 PC
+
+--- #41 · msg999453 · Jeu 10 Mai 2012, 22:59 · krisx (Invité)
+Jour 5
+
+Les jours sont longs et ennuyeux, les secours se font attendre... Le reste du groupe part dans un délire général, et Krisx se sent proche de basculer dans la folie elle aussi. Répondant à un besoin de s'isoler, autant qu'à celui de chercher une issue, elle décide de partir explorer les lieux, équipée des indispensables petits cailloux et d'une torche.
+
+C'est ainsi qu'elle finit par atterir dans une sorte de caveau, au milieu duquel se tient un solide tombeau baigné par un faisceau de lumière.
+Même en montant dessus, elle ne pourrait atteindre la cavité beaucoup trop haute, aussi elle entreprend d'inspecter la sépulture. Le couvercle se déplace avec une facilité invraisemblable et laisse apparaître sans surprise un vieux squelette poussiéreux.
+
+-"4.3.0" Piller le sarcophage du roi Pakal(CT4) > Apporte 3 PC
+
+Krisx allait remettre le couvercle en place et tourner les talons lorsqu'un objet coloré attire son attention : un paquet de plumes intactes, déposé aux pieds du mort. L'idée de s'en faire une coiffe pour se moquer de la bande d'allumés l'amuse assez.
+Elle s'en retourne, les plumes en main et le sourire aux lèvres.
+
+-"1.0.0" Se faire une coiffe de plumes de quetzal (CT1) > Apporte 0 PC
+
+--- #42 · msg999457 · Ven 11 Mai 2012, 00:04 · Marsue (Admin)
+Jour 3
+Les voilà déjà rendu au 3ème jour et il faut bien avouer que Marsue n'avait pas beaucoup fait avancer leur éventuelle sortie !! Entre se promener et construire un sarcophage qui de toute évidence ne leur servirait pas à s'échapper de ce labyrinthe ce n'était pas glorieux ! D'ailleurs, en regardant le sarcophage, Marsue se rendit compte qu'il en manquait un bout...
+
+Qui a osé toucher à mon sarcophage qui sert à rien ?
+
+Il n'y avait qu'au sacrifice aux Dieux à la limite auquel Marsue croyait, d'ailleurs elle recommencerait bien mais cette fois-ci sans les rats morts parce que c'est un peu dégueu quand même...
+
+-"1.0.0.2" Invoquer les Dieux pour qu'ils vous viennent en aide (CT1) > Apporte 0 PC
+
+--- #43 · msg999459 · Ven 11 Mai 2012, 00:05 · Marsue (Admin)
+Jour 4
+Manifestement l'invocation de la veille n'avait pas fonctionné car ils étaient toujours tous coincés là, certains commençaient d'ailleurs à en perdre un peu la tête à les écouter, cela dit ils étaient peut-être déjà timbrés avant...
+
+Marsue ne savait que faire dans ce temple, elle avait envie de rendre service aux autres mais ne savait pas comment s'y prendre ! En observant gaelfe en train de raconter tout un tas de trucs dont elle ne comprenait pas tout à vrai dire, elle se dit qu'elle devait avoir soif à baragouiner ainsi et ça ne devait pas être la seule, car ils sont tous un peu bavards quand même ! La voilà donc parti chercher de l'eau pour réhydrater un peu tout ce monde là !
+
+A la vôtre !
+
+-"2.1.0" Recueillir l'eau de source qui ruisselle le long des murs de pierres (CT2) > Apporte 1 PC
+
+--- #44 · msg999460 · Ven 11 Mai 2012, 00:05 · Marsue (Admin)
+Jour 5
+Tic, Tic, Tic, Tic, Tic
+
+Voilà ce que Marsue avait entendu toute la nuit !! Non ce n'était pas le bruit d'un goutte à goutte, c'était le tic tac de la montre d'un des autres touristes ! Sauf que ce n'était pas un tic tac normal d'une montre, non, cette montre là ne faisait que des tic, ce qui donnait un bruit assez bizarre sur lequel Marsue avait évidemment focalisé toute la nuit en imaginant à quoi pourrait correspondre ces "tic", comme par exemple une fille qui tapoterait un ongle sur le couvercle d'un pot de nutella, ou encore une mouche qui rebondirait sans cesse sur une vitre fermée, pour finalement sur le matin et après une nuit blanche se demander à qui pouvait bien appartenir cette foutue montre !!!!
+
+Bref, Marsue était crevée aujourd'hui, elle était incapable d'effectuer la moindre action...
+
+-"3.2.0" Attendre l'arrivée des secours (CT3) > Apporte 2 PC
+
+--- #45 · msg999463 · Ven 11 Mai 2012, 01:24 · Gaelfe
+[JOUR 5]
+Ce jour là, Gaelfe avait décidé de faire une pause. Les Dieux étaient sûrement en train de faire mijoter le flux des énergies combinatoires dans leur grand chaudron cosmique et elle le savait, rien n'était plus agaçant que d'être dérangé alors qu'on mettait au point une recette de cuisine, fut-elle supra-naturelle.
+
+Elle passa donc la journée à observer ses camarades vaquer à de bien ennuyeuses tâches. Mais ils étaient dans un lieu ensorcelé, un de ces lieux où des miracles peuvent parfois s'accomplir. Et c'est ainsi qu'elle assista à un incroyable tour de magie. Krisx se tenait près du tombeau du célèbre prêtre maya, Lah Bèye. Peut-être que le défunt était pudique et ne supportait pas qu'on lui tripote les ossements. Ou bien était-il chatouilleux et n'aimait pas trop qu'on lui gratouille les côtes. Toujours est-il que brusquement, à la place de Krisx, apparut un drôle de volatile. Pauvre bête! Elle devait être fort mal en point car elle n'avait de plumes que sur le sommet du crâne, son bec était terriblement atrophié. Quelqu'un de mal intentionné avait enfilé au bout de ses pattes glabres, d'une longueur anormale, des souliers rouges à talons hauts. Et que dire de ses ailes...
+
+-"0.0.0.3" Plaindre un pauvre perroquet blessé (CT0) > Apporte 0 PC
+
+--- #46 · msg999574 · Sam 12 Mai 2012, 02:20 · dine72 (Phi-Karaho)
+Jour 2
+Une fois de plus, j'étais entourée de fous. Imperturbable, je continuais de
+
+-"2.2.0.1" Dépoussiérer les lieux (CT2) > Apporte 2 PC
+
+C'est alors qu'au fond d'un couloir, je fis une découverte incroyable... un arbre au milieu des ces ruines! Et les fruits avaient bien l'air de ressembler à mon péché mignon
+Après examen plus approfondi, ce n'en était en fait que la version brut
+
+-"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+
+Je n'allais cependant pas m'en priver!
+
+--- #47 · msg999575 · Sam 12 Mai 2012, 02:30 · dine72 (Phi-Karaho)
+Jour 3
+Le nettoyage fait, je puis enfin m'asseoir dans un coin propre et c'est en admirant l'agitation des uns et des autres que je pus
+
+-"3.2.0" Attendre l'arrivée des secours (CT3) > Apporte 2 PC
+
+--- #48 · msg999576 · Sam 12 Mai 2012, 02:36 · dine72 (Phi-Karaho)
+Jour 4
+Au bout de plusieurs heures d'attente, je dus me résoudre à l'évidence. Malgré les invocations, les sacrifices divers et variés,
+
+sacrifier du Nutella.... non mais vraiment!,
+
+les cris au Sekkour, les appels Al'Hèdde, le mur ne se rouvrait pas. Peut etre même avait on éloigné tous les habitants du coin avec tous nos cris....
+
+Toujours est il que je n'allais pas me laisser abattre, il était temps de remplir nos estomacs. Il était temps de
+
+-"4.4.1" Chasser le jaguar sacré (CT4) > Apporte 4 PC + 1 PA
+
+--- #49 · msg999577 · Sam 12 Mai 2012, 02:40 · dine72 (Phi-Karaho)
+Jour 5
+Requinquée par le festin de la veille, je partis en exploration
+
+"0.0.0.1" Se balader dans les couloirs du temple (CTO) > Apporte 0 PC
+
+--- #50 · msg999583 · Sam 12 Mai 2012, 08:00 · john doe (Invité)
+Jour 6
+Le nettoyage de la veille avait épuisé JD, la poussière s'était agglomérée dans du nutella. JD n'avait pas chômé pour redonner à ces lieux leurs propreté et splendeur passés : tout brillait du sol au plafond.
+Fourbu, JD alla s'assoir sur un vieux siège qui trônait au milieu d'un grande salle richement décorée.
+
+-"0.0.0.2" Faire la sieste sur l'ancien trône du roi Pakal(CTO) > Apporte 0 PC
+
+--- #51 · msg999602 · Sam 12 Mai 2012, 11:37 · Kris14 (Shaolanom)
+[Jour 6]
+
+Il n'avait jamais croisé quelqu'un avec une guigne comme la sienne.
+Sa dernière bosse en date datait d'environ 3 minutes et 42 secondes et 16 centièmes (ou 17 on ne sait pas trop), quand il avait mis le pied dans une substance gluante, qui s'était avéré être du nutella poussiéreux, qu'il avait dérapé et s'était à moitié assommé sur l'autel en pierre. Comble de maladresse, il avait écrasé un pauvre petit oiseau dans sa chute.
+
+Il regardait maintenant la bestiole qui gesticulait difficilement en essayant de s'envoler, et il éclata en sanglot devant un aussi pitoyable spectacle, et en plus c'était sa faute, les dieux allaient lui en vouloir, il ne pourrait jamais sortir d'ici vivant maintenant.
+
+-"0.0.0.3" Plaindre un pauvre perroquet blessé (CT0) > Apporte 0 PC
+
+--- #52 · msg999611 · Sam 12 Mai 2012, 13:24 · Gaelfe
+[JOUR 6]
+Kris pleurnichait devant un petit tas de plumes. Gaelfe s'approcha et ne put retenir un cri de ravissement. C'était le petit chapeau dont elle s'était servi le premier jour pour sa danse rituelle. Elle croyait l'avoir perdu et voilà que Kris, visiblement ému par cette découverte, l'avait retrouvé!
+
+Elle le ramassa (le chapeau, pas Kris), le cogna à plusieurs reprises contre le sol (toujours le chapeau : il remuait drôlement, le bougre) et le remercia (Kris, pas le chapeau).
+
+-"1.0.0" Se faire une coiffe de plumes de quetzal (CT1) > Apporte 0 PC
+
+Aussitôt qu'elle eut posé les plumes sur sa tête, ses yeux se révulsèrent et de sa bouche sortit une voix étrange :
+
+♫ Mexico, Mexiihiiiiico
+Sous ton soleil qui chante héhi,
+Le temps paraît trop court
+Pour goûter au bonheur de chaque jour ♫
+Mexico, Mexihiiiiiiiico
+Et cela s'arrêta brusquement. A travers elle, les Dieux avaient parlé. Le message était clair. Ils étaient furieux et si on ne trouvait pas rapidement de quoi les satisfaire, ils les tueraient tous. De la plus horrible manière qui soit : à coups de Luis Mariano.
+
+Elle ne pouvait pas laisser faire ça! Elle s'empara d'un poignard en argent qui traînait par là (c'est fou le nombre de trucs qui jonchent le sol de ce temple, tout de même!) et s'approcha du trône du roi Pakal. Elle leva le poignard au dessus de sa tête et ...
+
+T'ention, John D'Oh, ça risque de piquer un peu...
+
+-"4.2.2" Organiser un sacrifice pour apaiser la colère des Dieux (CT4) > Apporte 2 PC + 2 PA
+
+--- #53 · msg999619 · Sam 12 Mai 2012, 14:04 · dine72 (Phi-Karaho)
+Jour 6
+Mais la folle reprenait du service.... en plus en insultant le mirifique Luis Mariano.....
+
+JD, attention!!!!!
+
+De toute évidence, il fallait avoir un endroit ou se planquer lorsque l'on baissait la garde avec tous ces fous qui trainaient....
+
+"1.1.1" Construire un sarcophage (CT1) > Apporte 1 PC + 1 PA
+
+--- #54 · msg999620 · Sam 12 Mai 2012, 14:15 · Bing (Modo à la retraite)
+Jour 6
+On a voulu trouver le rêve Maya alors qu’on est dans le vortex. Vous voulez abandonner? Vous êtes conscients j’espère qu’on a touché le nerf central!
+
+-"0.0.0.4" Chiquer du peyotl pour se purifier l'âme (CT0) > Apporte 0 PC
+
+--- #55 · msg999640 · Sam 12 Mai 2012, 19:15 · patouche40 (Shaolanana)
+JOUR 6
+
+Patouche arriva à temps pour sauver les cailloux étranges sur lesquels était appuyé JD.
+Elle poussa énergiquement Gaelfe avant qu'elle ne massacre ces pierres par le sang de JD qu'elle voulait sacrifié.
+Une fois débarrassé de Gaelfe,elle secoua JD afin de le réveiller pour voir de plus près sa trouvaille.Ces pierres étaient serties dans les fresques qui ornaient ce trône surement royal.
+Avec le chapeau de plumes que Gaelfe avait fait tomber dans sa fuite,elle se mit à:
+
+-"3.1.0.2" Polir les pierres précieuses qui ornent les fresques murales (CT3) > Apporte 1 PC
+
+Après plusieurs heures de briquage intensif,sa decouverte ressemblait à ça:
+
+[image http://t3.gstatic.com/images?q=tbn:ANd9GcSlcr0mfpzsZgpPlA0ihswS0Bja8hZKI8FF61X94QfombSipUjYug]
+
+Pouvait on imaginé qu'il puisse y avoir autant de richesses sur un si petit trône!!
+
+--- #56 · msg999653 · Sam 12 Mai 2012, 23:50 · krisx (Invité)
+Jour 6
+
+Pour tromper l'ennui, Krisx poursuit son exploration du temple.
+
+-"0.0.0.1" Se balader dans les couloirs du temple (CTO) > Apporte 0 PC
+
+--- #57 · msg999698 · Dim 13 Mai 2012, 20:05 · Ennoid (Répertorieuse Shaol')
+Jour 7 - Dé 5
+
+--- #58 · msg999700 · Dim 13 Mai 2012, 20:18 · Bing (Modo à la retraite)
+Jour 7
+-"4.4.1" Chasser le jaguar sacré (CT4) > Apporte 4 PC + 1 PA
+
+Et cette fois je ne me laisse pas avoir ¬¬
+
+--- #59 · msg999704 · Dim 13 Mai 2012, 20:53 · patouche40 (Shaolanana)
+JOUR 7
+
+Vu que Bing était parti à la chasse au gros matou ,Patouche se dit qu'elle serait assez
+fière d'elle si elle pouvait ramener un anaconda.
+
+-"2.2.0.2" Chasser l'anaconda (CT2) > Apporte 2 PC
+
+Et de plus, on aura au moins le choix du menu pour une fois.
+
+[image http://t3.gstatic.com/images?q=tbn:ANd9GcQVaxfi6wyRrl-GlPQEbT6PP444rslcBgThNhixNDiUh9j0xzW-BA]
+
+Finalement,je ne sais pas si c'était une bonne idée.......
+Au secouuuuuuuuuuuuuurrrrrrrrrrrr!!!!!!!!!!!!!!!!!!!!!!!!!
+
+--- #60 · msg999708 · Dim 13 Mai 2012, 23:10 · krisx (Invité)
+Jour 7
+
+N'écoutant que son courage, Krisx arrache le poignard en argent des mains de Gaelfe et vole au secours de Patouche en train de se faire dévorer par un gros serpent.
+Elle stoppe net devant l'enchevêtrement de jambes, d'anneaux, de bras, se rappelant soudainement qu'elle a très peur de ces horribles bestioles. Elle décide de s'accorder quelques instants pour adresser une petite prière aux dieux : si elle met sa jolie coiffe en plumes de quetzal et qu'elle leur dit qu'il s'agit d'un sacrifice pour eux, ils devraient l'entendre, non ?
+
+-"4.2.2" Organiser un sacrifice pour apaiser la colère des Dieux (CT4) > Apporte 2 PC + 2 PA
+
+--- #61 · msg999718 · Lun 14 Mai 2012, 03:53 · dine72 (Phi-Karaho)
+Jour 7
+C'est à croire que l'air de ce temple était vicié. Ca n'arretait pas de courir à droite et à gauche, de bousculer les uns et les autres, de piquer la dernière découverte du copain....
+Il fallait que je rappelle à tous ce que de telles attitudes pouvaient amener... combien la discorde était source de conflits avec des conséquences aussi affreuses que la mort, rappeler toutes les guerres à laquelle l'humanité avait du faire face pour satisfaire les ego de certains qui se croyaient mieux que d'autres, ......
+
+...
+
+-"2.0.1" Donner des leçons d'histoire (CT2) > Apporte 0 PC + 1 PA
+
+...........................................................................................
+
+....................rappeler tout simplement que rien ne valait la paix entre les êtres!
+
+--- #62 · msg999727 · Lun 14 Mai 2012, 07:50 · john doe (Invité)
+Jour 7
+JD était sain et sauf. Patouche l'avait sauvé du sacrifice tenté par Gaelfe à son encontre.
+Par contre, il n’était pas satisfait de son travail, la miss avait bien salopé le trône. Alors il se mit à la tâche pour ôter toutes ces taches ... Et tant qu(il y était, il attaqua les murs ...
+
+-"3.1.0.2" Polir les pierres précieuses qui ornent les fresques murales (CT3) > Apporte 1 PC
+
+Du coin de l'oeil, il vit Patouche se débattre avec ce qui semblait être un ridicule petit serpent.
+
+*N'importe quoi ! Que ce soit pour le ménage ou pour la cuisine, cette fille n'est vraiment pas douée ...
+
+--- #63 · msg999757 · Lun 14 Mai 2012, 11:50 · Bing (Modo à la retraite)
+Jour 8
+Bing enfourcha ses lunettes de plongée et inspecta les murs aux dessins énigmatiques...
+
+-"2.0.0" Tenter de décrypter les hiéroglyphes mayas (CT2) > Apporte 0 PC
+
+Des personnages étranges transportaient des trucs étranges et transformaient le tout en un liquide épais qu'ils buvaient. Les personnages qui absorbaient cette boisson semblaient devenir plus forts et courageux: il y en avait un tout petit aux grosses moustaches jaunes et avec des ailes sur son casque qui arrachait des arbres à mains nues. Une étrange bête, toute petite, semblait regarder la scène avec tristesse.
+
+S'il pouvait fabriquer cette boisson, il pourrait peut-être sortir de ce temple sain et sauf.
+Il partit alors en quête de l'ingrédient principal.
+
+-"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+
+--- #64 · msg999775 · Lun 14 Mai 2012, 16:47 · john doe (Invité)
+Jour 8
+JD n'en pouvait plus, il avait beau s'occuper à droite et à gauche, l'air libre lui manquait.
+Une semaine s'était écoulée depuis qu'ils s'étaient retrouvés bloqués dans cette partie secrète du temple. Temple aux pouvoirs surnaturels quand on voyait le comportement de certains ...
+*Si ça se trouve, elle était déjà félée avant...
+
+Une fois de plus, JD se rue sur les parois et les martèle, mais cette fois avec une grosse pierre ramassée au sol :
+-"4.2.0" Frapper contre les parois du temple pour appeler à l'aide (CT4) > Apporte 2 PC
+
+Après quelques coups, JD lâche sa pierre : 1 tête et 4 pattes en sortaient maintenant...
+Une tortue Gopherus s'enfuit prestement en le traitant de "asesino sin corazón".
+
+--- #65 · msg999779 · Lun 14 Mai 2012, 19:15 · patouche40 (Shaolanana)
+JOUR 8
+
+Patouche avait besoin de se remettre de ces émotions.Heureusement pour elle que krisx passait par là au moment où l'anaconda commencait à vouloir la dévorer.Mais comment pourrait elle jamais la remercier de l'avoir sauvé.
+Et cet huluberlu de JD qui était tout prêt quand cet ENORME anaconda l'avait attaqué, il n'a même pas daigné lever le petit doigt pour l'aider alors qu'elle-même lui avait sauver la vie la veille.
+Que d'ingratitude ,quel manque de civilité de sa part.Comment les gens pouvait etre aussi méchant et tout ça malgré les recommandations de dine72 qui avait fait de son mieux pour calmer les MAUVAIS esprits.
+IL lui fallait à patouche s'isoler pour réflechir à tout ça et surtout établir un plan de vengeance contre cet énergumène,elle décida de s'éloigner et d'aller faire un tour pour se rafraichir les idées.
+
+-"0.0.0.1" Se balader dans les couloirs du temple (CTO) > Apporte 0 PC
+
+[image http://t0.gstatic.com/images?q=tbn:ANd9GcSAw5cnYwJn2V_glzBIx4tOYIqlfqKNFSYNdvXAC7iVylnOiKVw]
+
+(je suis peu pas très douée en cuisine mais coté ménage ça laisse à désirer aussi et si je ne m'abuse un certain JD si est collé y a pas 3 jours de ça,non?)
+
+--- #66 · msg999811 · Lun 14 Mai 2012, 23:23 · Kris14 (Shaolanom)
+[Jour 7]
+
+Pour une fois il ne s'était cogné nulle...
+Ah non, erreur! Alors qu'il se disait qu'il allait établir un record du plus long moment sans nouvelle bosse il avait machinalement envoyé un coup de pied dans un caillou. Mais malheureusement pour lui cette petite pierre était fixée au sol.
+
+Un bruit étrange et sourd s'était ensuite fait entendre et une petit trappe s'était ouverte sur le côté gauche d'une colonne*.
+
+Maintenant, Kris sautillait sur place en hurlant et maudissant tout les être supérieurs possible
+
+Ouille ouille ouille...
+Aïe Aïe Aïe
+Ouch Ouch Ouch
+
+$@ù^¤£"-(&;:§!
+
+-"1.0.0.2" Invoquer les Dieux pour qu'ils vous viennent en aide (CT1) > Apporte 0 PC
+
+Comprenant rapidement qu'il n'aurait sans doute pas de succès avec de telles paroles il s'approcha de la petite trappe et entrepris de fouiller la cachette et d'en sortir sa magnifique trouvaille.
+
+-"4.3.0" Piller le sarcophage du roi Pakal(CT4) > Apporte 3 PC
+
+[/color]
+
+NdA: *Si tant est que l'on puisse différencier les côtés gauche et droit d'un cylindre.
+
+--- #67 · msg999812 · Lun 14 Mai 2012, 23:29 · krisx (Invité)
+Jour 8
+
+Épuisée par les émotions, Krisx adresse un pauvre sourire à Patouche et se laisse tomber à terre.
+Une semaine qu'ils se sont perdus, et toujours personne pour les secourir...
+
+-"3.2.0" Attendre l'arrivée des secours (CT3) > Apporte 2 PC
+
+--- #68 · msg999813 · Lun 14 Mai 2012, 23:36 · Kris14 (Shaolanom)
+[Jour 8]
+
+Kris se cachait et évitait les autre survivants. Il admirait sa trouvaille, il ne put s'empêcher de l'approcher du sommet de son crâne et la poser sur ses cheveux un peu sales. Depuis le temps qu'ils étaient coincés là (les survivants pas les cheveux) ce n'était pas vraiment étonnant personne ne semblait avoir trouvé de salle de bain.
+
+C'est avec une grande fierté qu'il s'avança dans la lumière qui filtrait par une haute fente et tombait sur lui par un habile jeu de pierres polies. Il trouva aussi une sorte de puits empli d'eau sombre et observa son reflet.
+
+Oh que je suis joli, que je me semble beau. Si mon ramage se rapporte à mon plumage. Je suis sûrement le Grand Quetzal des hôtes de ce temple.
+
+Il se mit à chanter à voix haute. Prenant soin de mettre en avant sa splendide coiffe.
+
+-"1.0.0" Se faire une coiffe de plumes de quetzal (CT1) > Apporte 0 PC
+
+--- #69 · msg999818 · Lun 14 Mai 2012, 23:59 · Gaelfe
+[JOUR 7]
+Gaelfe était épuisée. Il fallait qu'elle soit en forme pour le jour où la fin du monde adviendrait. Ça ne se faisait vraiment pas de piquer du nez alors que toute forme de vie disparaissait de la surface de la Terre. Bien sûr, elle pourrait demander à l'un de ses compagnons survivants de lui raconter mais c'était pas pareil.
+Elle décida donc de se reposer un peu. Elle se construisit un petit nid douillet dans lequel elle se blottit. Puis elle ferma les yeux, bercée par le récit de Dine.
+
+-"1.1.1" Construire un sarcophage (CT1) > Apporte 1 PC + 1 PA
+
+*******************************************************************
+
+[JOUR 8]
+Un bruit étrange la tira du sommeil. Au centre de la pièce se tenait une créature extraordinaire. La peau glabre, le crâne surmonté d'une superbe touffe de plumes, elle se tenait près du puits. Probablement, la réincarnation du fameux Dieu des Poulets.
+La pauvre bête avait commencé à entamer un chant à la gloire de Quetzal. C'était horrible. On aurait dit que quelqu'un avait frotté ses cordes vocales avec du papier de verre. Peut-être était-elle asthmatique? On aérait pas souvent par ici.
+Il fallait faire quelque chose. Gaelfe prit un balai et un plumeau et commença à
+
+-"2.2.0.1" Dépoussiérer les lieux (CT2) > Apporte 2 PC
+
+--- #70 · msg999819 · Mar 15 Mai 2012, 00:28 · dine72 (Phi-Karaho)
+Jour 8
+Toujours dans un esprit de rassemblement (c'était le mot à la mode du moment), je me mis à
+
+"3.1.0.1" Préparer le repas (CT3) > Apporte 1 PC
+
+comptant bien que tout le monde y participerait!
+
+--- #71 · msg999912 · Mer 16 Mai 2012, 01:21 · Ennoid (Répertorieuse Shaol')
+Jour 9 - Dé 1
+
+--- #72 · msg999914 · Mer 16 Mai 2012, 01:49 · Bing (Modo à la retraite)
+Jour 9
+Bing agita soudain les bras dans tous les sens.
+
+Attendez, on peut pas rester ici plus longtemps: c'est le pays des chauve-souris!
+
+Il s'enfuit à travers les couloirs du temple, moulinant avec ses bras à en attirer un troupeau d'Hidalgos.
+
+-"0.0.0.4" Chiquer du peyotl pour se purifier l'âme (CT0) > Apporte 0 PC
+
+--- #73 · msg999932 · Mer 16 Mai 2012, 10:02 · john doe (Invité)
+Jour 9
+*Bon aujourd'hui je n'en fous pas une rame ...Tiens, il était bien confortable ce trône...
+
+-"0.0.0.2" Faire la sieste sur l'ancien trône du roi Pakal(CTO) > Apporte 0 PC
+
+--- #74 · msg999945 · Mer 16 Mai 2012, 13:56 · patouche40 (Shaolanana)
+JOUR 9
+
+Patouche avait bien pris le temps de réfléchir et était bien décidée de jouer un sale tour à M JD .
+De plus ,elle n’était plus tranquille dans ces couloirs ,Bing avait décidé de chasser d’imaginaires chauve-souris et battait l’air avec une telle violence qu’il pourrait blessé quelqu’un ,valait mieux le laisser seul le temps que se dissipe les effets du Peyotl.
+Il serait bon pour lui que quelqu’un se décide à lui dire que cela n’est pas très bon de chiquer ces cactus en longueur de journée et qu’il va finir par tomber malade.
+
+Patouche savait que les effets secondaire de ce produit était la soif et qu’à son réveil ,Bing aurait besoin d’une grande quantité d’eau .Elle alla donc :
+-"2.1.0" Recueillir l'eau de source qui ruisselle le long des murs de pierres (CT2) > Apporte 1 PC
+Et comme il en fallait beaucoup ,elle décida de réitérer son action :
+
+---- [3 PA] Doubler sa tâche pour la journée
+-------------------------------------------------------------------------------------
+ACTION CONCERNANT LES 3 PA :
+Jour 2 :-"4.4.1" Chasser le jaguar sacré (CT4) > Apporte 4 PC + 1 PA
+Jour 4 : -"4.2.2" Organiser un sacrifice pour apaiser la colère des Dieux (CT4) > Apporte 2 PC + 2 PA
+--------------------------------------------------------------------------------------
+
+Patouche décida après ça de préparer sa petite vengeance.
+Mais tout d’abord il lui fallait préparer le final ,c'était la partie la plus longue
+-"1.1.1" Construire un sarcophage (CT1) > Apporte 1 PC + 1 PA.
+
+[image http://www.guidegypte.com/images/gifs_animes/momie/tombeau_momies.gif]
+
+Dors bien JD ,dors bien……………
+
+--- #75 · msg999958 · Mer 16 Mai 2012, 15:56 · Gaelfe
+[JOUR 9]
+Une rigole de sueur dégoulinait entre les omoplates de Gaelfe. La chaleur était vraiment devenue étouffante. Incapable de faire le moindre mouvement, elle s'apprêtait à se rouler en boule dans un coin pour faire une petite sieste en attendant que la température redescende quand un courant d'air lui balaya le visage. Les Dieux, une fois encore, venaient leur apporter du soutien : un ventilateur humain traversait les couloirs apportant sur son passage une fraicheur bienfaisante. Il hurlait des trucs à propose de rongeurs et de crânes dégarnis. Probablement un de ces messages divins dont le sens échappait au commun des mortels.
+Gaelfe craignait que Bing ne finisse par s'épuiser. Il en était hors de question : il faisait bien trop chaud! Elle décida donc de lui fournir cette drogue qu'il affectionnait et qui lui permettrait de tenir encore des heures :
+
+-"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+
+[Citer]
+[3 PA] Doubler sa tâche pour la journée
+[Jour 3]-"2.0.1" Donner des leçons d'histoire (CT2) > Apporte 0 PC + 1 PA
+[Jour 6]-"4.2.2" Organiser un sacrifice pour apaiser la colère des Dieux (CT4) > Apporte 2 PC + 2 PA
+Et maintenant que la température n'était plus un problème, elle se dit qu'il était temps d'aller chercher cette fameuse Anna dont avait parlé Patouche, il y avait de cela 2 jours. Peut-être pourrait-elle les aider à se préparer au Grand Jour?
+
+-"2.2.0.2" Chasser l'anaconda (CT2) > Apporte 2 PC
+
+--- #76 · msg999995 · Mer 16 Mai 2012, 21:50 · Kris14 (Shaolanom)
+[Jour 9]
+
+Kris n'avait envie de rien faire aujourd'hui. Quand soudain une tornade disparut avant même qu'il l'ai vu arriver. Il ne comprit pas bien l'enchaînement des évènements.
+La seule chose au sujet de laquelle il percuta, ce fut le pauvre oiseau qui essayant d'éviter la tempête se précipita droit sur son bras et y entra dedans à tire d'aile.
+
+La pauvre petite bête tomba au sol et Kris s'agenouilla et s'épancha en excuses les plus farfelues. Il ressentait dans son bras la douleur que l'oiseau ressentait dans son aile toute tordue. C'était étrange cette soudaine empathie envers les animaux. Bientôt il en était sûr on l’appellerait Élisa Kikiss Delajungle.
+
+-"0.0.0.3" Plaindre un pauvre perroquet blessé (CT0) > Apporte 0 PC
+
+--- #77 · msg1000004 · Mer 16 Mai 2012, 23:03 · john doe (Invité)
+Jour 10
+Cette journée de repos avait été bénéfique, JD se réveilla en pleine forme en matin du 10ème jour. Par contre avec un peu de recul, le trône n'était pas si confortable que ça. JD se dit qu'il lui fallait un couchage plus agréable et un même temps plus sur ...Une étrange sensation qu'on en voulait à sa personne plainait dans l'air.
+
+JD se mit à la tâche et confectionna un lit bien moelleux pourvu d'un couvercle verrouillable de l'intérieur. Il avait même pensé à l'équiper d'une petite lucarne grillagée.
+
+-"1.1.1" Construire un sarcophage (CT1) > Apporte 1 PC + 1 PA
+
+--- #78 · msg1000006 · Mer 16 Mai 2012, 23:08 · Bing (Modo à la retraite)
+Jour 10
+A force de gesticulations et de moulinages, Bing attrapa dans son sillon un anaconda qui faisait sa sieste pendu à une des racines qui sortaient du plafond. Inutile de préciser que l'animal fut assez désappointé de se faire réveiller de la sorte.
+
+Bing dut alors -"2.2.0.2" Chasser l'anaconda (CT2) > Apporte 2 PC qui commençait à l'étouffer pour en faire son petit-déjeuner.
+
+--- #79 · msg1000007 · Mer 16 Mai 2012, 23:14 · Gaelfe
+[JOUR 10]
+Toujours pas d'Anna Conda. Où se cachait-elle?
+
+-"4.0.1" Tâtonner les murs à la recherche d'un passage secret (CT4) > Apporte 0 PC
+
+--- #80 · msg1000019 · Jeu 17 Mai 2012, 05:57 · patouche40 (Shaolanana)
+JOUR 5
+Après avoir longuement prié ,Patouche se mit a regardé autour d'elle.Elle tomba en admiration sur cette iguane qui suivait Véro comme un petit chien,qui la cherchait dés qu 'elle s'éloignait et qui faisait le beau quand elle le caressait.
+Patouche se dit qu'elle avait bien de la chance d'avoir un animal de compagnie à qui elle pouvait confier tous ses secrets.Peu être qu avec un peu de chance ,Patouche pourrait elle même avoir son propre iguane.Aprés de longues recherches ,elle finit par en trouver
+un et essayat d':
+
+1.0.0.1" Apprivoiser un iguane (CT1) > Apporte 0 PC
+[image http://t2.gstatic.com/images?q=tbn:ANd9GcTfEFV79XMZmUGV0ORcDgE0aPhKjhz4ML2DPrGSrmpHKUC6SXxF]
+
+Il est pas très sociable celui-là peu être que Vero pourra me donner quelques conseils.
+J ai quand même un peu peur.
+
+--- #81 · msg1000039 · Jeu 17 Mai 2012, 15:25 · dine72 (Phi-Karaho)
+Jour 9
+Le repas d'hier avait été dévoré même si je n'avais pas l'impression que mon objectif de départ soit bien rempli. Il n'y avait qu'à voir l'attitude de la demoiselle Patouche....
+
+Décidant de laisser tomber le rassemblement, je ne m'occcuperai plus que de moi
+
+-"1.1.0" Capturer des scorpions bien dodus pour le dîner (CT1) > Apporte 1 PC
+
+--- #82 · msg1000043 · Jeu 17 Mai 2012, 15:37 · dine72 (Phi-Karaho)
+Jour 10
+Mon en-cas ne m'avait pas suffi, il me fallait passer à plus consistant
+
+-"4.4.1" Chasser le jaguar sacré (CT4) > Apporte 4 PC + 1 PA
+
+Ceci dit, un petit assaisonnement ne serait pas de trop
+
+-"1.1.0" Capturer des scorpions bien dodus pour le dîner (CT1) > Apporte 1 PC
+
+[Citer]
+[3 PA] Doubler sa tâche pour la journée
+
+Jour 4-"4.4.1" Chasser le jaguar sacré (CT4) > Apporte 4 PC + 1 PA
+
+Jour 6"1.1.1" Construire un sarcophage (CT1) > Apporte 1 PC + 1 PA
+
+Jour 7-"2.0.1" Donner des leçons d'histoire (CT2) > Apporte 0 PC + 1 PA
+
+--- #83 · msg1000052 · Jeu 17 Mai 2012, 19:18 · patouche40 (Shaolanana)
+JOUR 10
+
+Patouche était très fatigué et trouvé le temps très long ,cela faisait 10 jours ,10 longues journée à attendre que les secours arrivent , 10 longues journée à cohabiter avec des gens qui ne font pas trop d'effort pour améliorer la situation , 10 longues journées à s'alimenter avec du pas grand chose .Le quotidien de Patouche lui manquait fortement ,plus particulièrement sa cuisine où elle passe des heures à préparer des petits plats pour ces amis et son lit ,son lit lui manque terriblement avec son matelas à eau et sa couette bien chaude qui lui assure des nuits paisibles.Elle commençait à se demander si un jour elle retrouverait tout ça.
+
+Elle n'avait très sommeil ce soir,elle décida de:
+
+-"4.1.0" Monter la garde pendant la nuit (CT4) > Apporte 1 PC
+
+[image http://t0.gstatic.com/images?q=tbn:ANd9GcQc4lo2xpQ8WcofOYe_P-n2jb0Cp1PbfCXuN4HwlorxUJTvUl62cw]
+
+--- #84 · msg1000055 · Jeu 17 Mai 2012, 19:43 · Bing (Modo à la retraite)
+Jour 11
+Les pots de Nutella qui avaient survécu étaient aujourd'hui vides. C'est ainsi que, l'œil hagard et la truffe humide, Bing cherchait à présent un fix pour combler son manque de cacao.
+
+-"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+
+--- #85 · msg1000057 · Jeu 17 Mai 2012, 20:25 · Kris14 (Shaolanom)
+[Jour 10]
+
+Kris ayant réussi à faire s'envoler le perroquet, qui n'avait rien trouvé de mieux à faire que se précipiter directement vers un anaconda...
+
+Tant pis pour lui, de toute façon Kris avait d'autre chats à fouetter. Enfin, des chats il n'en avait pas beaucoup vu ces derniers temps. Il se dirigea lentement vers nulle part. Errant sans but jusqu'à se perdre dans un couloir rempli de toiles d'araignée sur lesquelles se promenaient des bestioles de la taille d'une soucoupe.
+
+Il fit demi tour et, dans un nuage de poussière, pris la poudre d'escampette. Étonnamment revint dans la salle principale en moins d'une minute. Bon il fallait qu'il sorte de là, il n'allait pas survivre un jour de plus. Il se mit à faire les cents pas, à tourner en rond, à chantonner... Histoire de passer le temps.
+
+-"3.2.0" Attendre l'arrivée des secours (CT3) > Apporte 2 PC
+
+--- #86 · msg1000059 · Jeu 17 Mai 2012, 20:42 · Kris14 (Shaolanom)
+[Jour 11]
+
+Personne n'était venu. Il n'en pouvait plus d'attendre. Il allait craquer. Prenant le ciel à témoin il hurla un flot de jurons et de suppliques aux dieux. Il se mit à faire des mouvement comme s'il était en transe. Il se rappela alors qu'il n'avait que très peu mangé durant ces derniers jours. Puis il tomba à la renverse évanoui. Se cognant au passage la tête sur les dalles du sol, bien entendu...
+
+Il entendit alors une voix caverneuse, les dieux semblaient en colère contre lui. Ils voulaient qu'il agisse au lieu de se plaindre. Il devait leur prouver sa foi en eux. Et peut-être, oui ils disaient bien peut-être, il lui viendraient en aide.
+
+Kris reprit connaissance, sans trop comprendre pourquoi son visage était mouillé. Mais il avait d'autre préoccupations. Il se leva et comme un somnambule avança vers l'autel où se trouvait un nouveau coutelas, en os, celui-ci semblait l'attendre. Il attrapa l'arme sacrificielle et commença à réciter des paroles incohérentes dans une langue toute aussi improbable. Il n'avait même pas réfléchi à ce qu'il allait sacrifier. Sans doute la première chose qui passerait.
+
+-"4.2.2" Organiser un sacrifice pour apaiser la colère des Dieux (CT4) > Apporte 2 PC + 2 PA
+
+--- #87 · msg1000060 · Jeu 17 Mai 2012, 20:49 · dine72 (Phi-Karaho)
+Jour 11
+Il me fallait vraiment m'évader car la folie des autres allait m'atteindre. Pourquoi pas essayer le nectar local?
+
+-"0.0.0.4" Chiquer du peyotl pour se purifier l'âme (CT0) > Apporte 0 PC
+
+--- #88 · msg1000069 · Jeu 17 Mai 2012, 21:33 · john doe (Invité)
+Jour 11
+JD avait passé une bonne nuit sans la crainte de se faire estourbir par un des ces fadas qui ne pensent qu'à sacrifier quelqu'un pour s'en sortir ...
+
+*des malades j'vous dis, des malades ...
+
+La nuit avait été tellement bénéfique que l'esprit de JD s'était mis en branle (ça faisait longtemps). Il s'approche des parois, mais cette fois ce n'est pas pour taper dessous comme un sourd, mais pour étudier les dessins qui y figuraient ...
+
+* si ça se trouve, ces héro' ..., ces hiro'..., ces glyf' ..., enfin ces graffiti indiquent la sortie ...
+
+-"2.0.0" Tenter de décrypter les hiéroglyphes mayas (CT2) > Apporte 0 PC
+
+--- #89 · msg1000095 · Ven 18 Mai 2012, 08:55 · véro08
+aaaaaahhhh.............
+hummmmmmmmmmmmmmmm.................
+rrrrrrrrrrrrrrrrrrrrrrrr...
+Véro avait bien du mal à ouvrir les yeux.... Cette sieste sur le trône du roi Pakal avait duré... et, honnêtement, elle serait bien restée un peu plus.. mais son 6ème sens l'avait avertie que le sieur d'Oh se dirigeait.. trainant les pieds.. grommelant... et ... s'affalant sur le trône qu'elle venait de libérer...
+
+Jour 6La solitude est à l'esprit ce que la diète est au corps, mortelle lorsqu'elle est trop longue.. .. Même si la sieste avait physiquement été réparatrice... et la diète profitable... il était temps qu'elle rejoigne le groupe... mais avant
+
+2.1.0 : recueillir l'eau de source qui ruisselle le long des murs de pierres (CT2)
+
+Jour 7A petits pas, c'est vers son iguane qu'elle se dirigea en tout premier..
+Après plusieurs jours, celui-ci semblait avoir pris de mauvaises habitudes auprès des autres (de quel nom surprenant l'avaient-ils affublé déjà ?... .. ah oui.. dr house..... !..)
+elle décida de
+ré 1.0.0.1 apprivoiser son iguane (CT1)
+sous les yeux ébahis de Patouche..
+
+Jour 8Dr house avait encore les écailles toutes entachées du sang de JD.. et du nutella dont il avait dû s'empifrer en son absence. Comment çà se lave un iguane.. certainement pas avec les rares lingettes qui lui restaient au fond du sac.. bon, on va faire simple .. un coup d'eau...
+
+2.1.0 : recueillir l'eau de source qui ruisselle le long des murs de pierres (CT2)
+
+Mais qu'est-ce que c'est ??
+Elle n'avait pas beaucoup d'éléments pour identifier le.. "minerai ?".. dont étaient constituées les pierres le long desquelles l'eau ruisselait..
+Elle se souvint alors du seul cours d'histoire et de géologie locale qu'elle seule avait entendue au début du séjour.. Bing n'avait-il pas évoqué l'obsidienne ? c'était quoi déjà ?
+elle se concentra, ferma les yeux et réentendu mot pour mot : "L'Obsidienne est un minerai très dur qui se créée lors de la rencontre entre l'eau et la lave. Une Pioche est nécessaire pour miner de l'obsidienne. " ...
+Ses idées s'emmêlaient.. fabriquer une pioche pour récupérer l'obsidienne, et il faut une pioche d'obsidienne pour creuser le tunnel qui pourraient nous sortir de là..
+un cercle vicieux..
+Le couteau sacrificiel... en voilà une brillante idée... ainsi équipée, tant bien que mal, elle s'attaqua à la paroi pour
+3.0.0 Fabriquer une pioche d'obsidienne pour tenter de creuser un tunnel (CT3)
+
+Jour 9Comment çà, qu'est-ce que je fais.. ?
+Vous étiez tous endormis pendant la leçon d'histoire de Bing.. Il faut vraiment que je vous la refasse ?
+2.0.1 Donner des leçons d'histoire (CT2) et de géologie !..
+
+Jour 10La pioche était décidément très utile... sous la couche d'obsidienne qui s'était accumulée au fil des siècles, elle découvrit une fresque murale ornée de pierres précieuses..
+magnifiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiique !!..
+elle, d'habitude si discrète ne put s'empêcher de hurler le bonheur de sa découverte...
+tout en s'empressant de
+
+3.1.0.2 Polir les pierres précieuses qui ornent les fresques murales (CT3)
+
+--- #90 · msg1000172 · Ven 18 Mai 2012, 19:59 · patouche40 (Shaolanana)
+JOUR 11
+
+Une fois la nuit passée à méditer sur ce qu'elle allait bien pouvoir devenir,Patouche se ressaisit et se dit que si elle devait mourrir ici autant profiter de ces derniéres journées.
+Peu être serait il bon d'ailleurs de préparer sa dernière demeure ,autant commencer maintenant parce qu'il allait lui falloir pas mal de temps pour :
+
+-"1.1.1" Construire un sarcophage (CT1) > Apporte 1 PC + 1 PA
+
+Elle souhaite s'assurer d'être bien installé avec tout le confort qui se doit:
+
+[image http://www.clipart-fr.com/data/gif/halloween/gif_anime_halloween_095.gif]
+
+Aprés celui là, je m'occuperai de celui de JD (avec moins de confort,evidement)
+
+--- #91 · msg1000180 · Ven 18 Mai 2012, 20:02 · Ennoid (Répertorieuse Shaol')
+Jour 12 - Dé 3
+
+--- #92 · msg1000206 · Ven 18 Mai 2012, 20:33 · Gaelfe
+[JOUR 11]
+Oh! L'a fait bobo,Coco? Viens avec moi, joli zoizeau : je vais te donner du bon manger, te câliner, te brosser les plumes, jouer à la baballe avec toi, te faire tout plein de bisous, te chanter des chansons, te mettre des rubans sur les ailes, te raconter des histoires drôles, te fabriquer un joli petit nid, t'apprendre à faire du vélo, te faire boire du jus de raisins, te gratouiller la tête, te promener partout, te faire danser la salsa, te réciter des poèmes, te dessiner un mouton, te jouer des maracas, te porter sur mon dos, t'offrir des cadeaux, te déguiser en super-héros, te faire prendre un bon bain, te faire goûter du bon vin,...
+
+-"0.0.0.3" Plaindre un pauvre perroquet blessé (CT0) > Apporte 0 PC
+
+--- #93 · msg1000213 · Ven 18 Mai 2012, 21:36 · Bing (Modo à la retraite)
+Jour 12
+Son sixième sens lui disait qu'il restait encore quelques scorpions bien dodus qui rodaient dans les environs...
+
+-"1.1.0" Capturer des scorpions bien dodus pour le dîner (CT1) > Apporte 1 PC
+
+--- #94 · msg1000219 · Ven 18 Mai 2012, 22:44 · Gaelfe
+[JOUR 12]
+
+Ça vous tente de l'Ara rôti sauce Mole?
+
+-"3.1.0.1" Préparer le repas (CT3) > Apporte 1 PC
+
+--- #95 · msg1000249 · Sam 19 Mai 2012, 08:54 · véro08
+Jour 11oups... Véro n'avait-elle pas éveillé les soupçons en criant son bonheur d'avoir découvert les pierres de la fresque ?
+partager sa joie et sa trouvaille avait été sa première réaction.. mais au final..
+coup d'oeil à gauche.. coup d'oeil à droite... personne n'avait rien entendu ...
+oufffffffff..
+l'enfermement commençait à jouer sur sa personnalité..
+elle qui n'avait jamais pensé à elle commençait à développer des sentiments quelque peu égoïstes..
+peut être y avait il toujours un moyen de s'enfuir... en emportant les pierres qu'elle pourrait révéler au monde entier... (peut être même les monnayer au musée national ?.....) mais pour çà il faut sortir....
+hop, les pierres dans le sac, bien couvées par Dr House, elle décida de
+
+-"0.0.0.1" Se balader dans les couloirs du temple (CTO) > Apporte 0 PC
+
+Jour 12qui ne tente rien n'a rien... jusqu'ici elle avait gardé son sang froid... mais là..
+
+4.2.0 Frapper contre les parois du temple pour appeler à l'aide (CT4)
+
+--- #96 · msg1000259 · Sam 19 Mai 2012, 11:08 · Kris14 (Shaolanom)
+Jour 12
+Mais de quoi Gaelfe était-elle en train de parler... A ramolli, mais qui a ramolli??? Non mais elle va voir elle, pour qui elle se prend de dire que je suis tout ramollo...
+Je vais lui montrer moi. Tiens tu vas voir, je vais nettoyer tout ça sans les mains...
+Il se mit à quatre patte et commença à souffler sur la poussière qui trainait sur le sol.
+Il n'était pas un ramolli.... Ils allaient voir...*
+
+-"2.2.0.1" Dépoussiérer les lieux (CT2) > Apporte 2 PC
+
+*Il n'est bien sûr nullement nécessaire de préciser que Kris s'était cogné (pour la 42,5**ème fois) au moment où Gaelfe parlait.
+**Pour le décompte précis c'est par MP
+
+--- #97 · msg1000268 · Sam 19 Mai 2012, 12:25 · john doe (Invité)
+Jour 12
+Ce jour JD senti le vent tourner. Comme une épée de Damoclès sur sa tête, il avait l'impression qu'on en voulait à sa personne. Toute la journée, se tenant à l'écart de Patouche, il concocte une décoction à base de plantes qui lui semblent avoir un effet "neutralisant" .
+
+-"4.0.2" Tenter d'empoisonner un touriste (CT4) > Apporte 0 PC + 2 PA
+
+De plus pour cachet son méfait il décide d' :
+
+-"1.0.0.1" Apprivoiser un iguane (CT1) > Apporte 0 PC
+
+"- Dr House, piti piti, viens ici ... Papa JD a quelque chose pour toi
+
+--- #98 · msg1000274 · Sam 19 Mai 2012, 13:00 · Bing (Modo à la retraite)
+Jour 13
+Un peu d'action lui ferait le plus grand bien, il décida donc d'aller...
+
+-"2.2.0.2" Chasser l'anaconda (CT2) > Apporte 2 PC
+
+Mais soudainement pendant sa chasse, il tomba nez à nez avec un lac Lacoste! Un grand truc pas très chic avec un logo crocodile grandeur nature. L'animal commençant à s'intéresser de trop près à sa personne, il n'eut d'autre choix que de...
+
+-"8.2.1.2" Combattre le légendaire et redoutable crocodile géant (8 actions rouges) -> Apporte 2 PC + 1 PA
+
+[Citer]
+Jour 1: -"4.4.1" Chasser le jaguar sacré (CT4) > Apporte 4 PC + 1 PA
+Jour 4: -"1.1.0" Capturer des scorpions bien dodus pour le dîner (CT1) > Apporte 1 PC
+Jour 5: -"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+-"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+Jour 7: -"4.4.1" Chasser le jaguar sacré (CT4) > Apporte 4 PC + 1 PA
+Jour 8: -"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+Jour 10: -"2.2.0.2" Chasser l'anaconda (CT2) > Apporte 2 PC
+Jour 11: -"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+Vainqueur du combat, Bing sortit de l'eau avec un élégant sac à main en peau de crocodile:
+
+[image http://i.imm.io/pIHn.jpeg]
+Fort de son exploit, il se présenta alors pour le poste de chef de groupe, en espérant que son charisme fasse assez d'effet.
+
+[Citer]
+Jour 1: -"4.4.1" Chasser le jaguar sacré (CT4) > Apporte 4 PC + 1 PA
+Jour 2: -"2.0.1" Donner des leçons d'histoire (CT2) > Apporte 0 PC + 1 PA
+Jour 3: -"4.2.2" Organiser un sacrifice pour apaiser la colère des Dieux (CT4) > Apporte 2 PC + 2 PA
+Jour 4: -"1.1.0" Capturer des scorpions bien dodus pour le dîner (CT1) > Apporte 1 PC
+Jour 5: -"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+-"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+Jour 6: -"0.0.0.4" Chiquer du peyotl pour se purifier l'âme (CT0) > Apporte 0 PC
+Jour 7: -"4.4.1" Chasser le jaguar sacré (CT4) > Apporte 4 PC + 1 PA
+Jour 8: -"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+-"2.0.0" Tenter de décrypter les hiéroglyphes mayas (CT2) > Apporte 0 PC
+Jour 9: -"0.0.0.4" Chiquer du peyotl pour se purifier l'âme (CT0) > Apporte 0 PC
+Jour 10: -"2.2.0.2" Chasser l'anaconda (CT2) > Apporte 2 PC
+Jour 11: -"3.3.0" Chercher des fèves de cacao (CT3) > Apporte 3 PC
+Jour 12: -"1.1.0" Capturer des scorpions bien dodus pour le dîner (CT1) > Apporte 1 PC
+-"8.2.1.2" Combattre le légendaire et redoutable crocodile géant -> Apporte 2 PC + 1 PA
+Jour 13: -"2.2.0.2" Chasser l'anaconda (CT2) > Apporte 2 PC
+
+--- #99 · msg1000283 · Sam 19 Mai 2012, 15:21 · Ennoid (Répertorieuse Shaol')
+Bing et son incommensurable charisme sont éligibles au poste de chef !
+
+--- #100 · msg1000291 · Sam 19 Mai 2012, 16:07 · john doe (Invité)
+JD fut vraiment surpris de la candidature du dénommé Bing ... Enfin pas vraiment.
+
+"- Môssieur Bing, alors comme ça vous voulez être notre chef d'équipe, notre guide spirituel, bref notre sha-man ifique ? Et bien soit, soyez-le !
+N'empêche que je pense avoir découvert votre profession, bien que j'ai encore quelques hésitations, je crois que vous êtes :
+
+Maître chocolatier de la pâtisserie Bec Sucré:
+- Chercher des fèves de cacao (au moins 3 fois)
+- Avoir fait au moins une action PA
+- Avoir au moins 21 PC
+Pas tout à fait sur de lui, JD se retourne vers le reste du groupe en espérant qu'ils le suivront dans son raisonnement ....
+
+--- #101 · msg1000304 · Sam 19 Mai 2012, 18:37 · Gaelfe
+Oh, tout mais pas ça! Bing chef! C'était du grand n'importe-quoi!
+Le Jour de la Communion Interstellaire approchait et ils avaient besoin d'un leader, un vrai de vrai. Quelqu'un qui pourrait s'adresser aux Dieux. Quelqu'un comme...
+
+*Moi!*
+Patouche, à la rigueur, qui avait prouvé qu'elle était capable de jouer avec un gros serpent. Ou encore Véro qui parlait aux iguanes. Ou bien Dine. Même Kris aurait fait un meilleur chef que Bing. Tout le monde d'ailleurs aurait fait un meilleur chef que Bing ('fin sauf John D'Oh, fallait pas exagérer quand même...).
+
+Mes amis,
+
+Ne vous laissez pas duper par l'addiction de Bing aux substances chocolatées. Il est plus malin qu'il n'en a l'air. Observez plutôt, ses longs cils aguicheurs, sa silhouette voluptueuse, ses gestes gracieux, sa démarche chaloupée, son sourire ravageur, ses déhanchements provocants, ses postures sensuelles...
+
+Bing, tu ne trompes personne. Je sais que tu es :
+
+La working-girl le jour, gogo-danseuse la nuit :
+- Avoir une majorité de tâches de couleur (rouges-oranges-vertes)
+- Avoir au moins 30 PC
+Et tu es fou de croire ne serait-ce un instant que Les Grands Ordonnateurs de l'Univers se laisseront prendre au jeu de ton érotisme torride!!!
+
+--- #102 · msg1000305 · Sam 19 Mai 2012, 18:38 · Kris14 (Shaolanom)
+Quoi comment ils se présente comme chef. Kris inspira profondément... Grosse erreur, il avait oublié qu'il soufflait sur la poussière...
+
+Kof Kof Kof Teuf
+arrrrrhhhh
+Atchi! Atchi!
+
+Hum hum excusez, je pense que Bing nous cache bien des choses, je ne pense absolument pas comme toi JD... M'est avis comme Gaelfe qu'il est :
+
+La working-girl le jour, gogo-danseuse la nuit :
+- Avoir une majorité de tâches de couleur (rouges-oranges-vertes)
+- Avoir au moins 30 PC
+Rappelez vous de sa danse effrénée d'il y a quelques jours. Et tout ce nutella dans son sac, pour quand il doit manger sur le pouce...
+
+--- #103 · msg1000316 · Sam 19 Mai 2012, 19:26 · véro08
+hum hum....
+aura-t-il fallu ce dernier combat pour que je reconnaisse en Bing le fameux
+Jack Russell, chasseur invétéré
+
+. chasser le jaguar sacré (au moins 1 fois)
+. capturer des scorpions bien dodus pour le dîner (au moins 2 fois)
+. avoir fait une tâche prestigieuse
+. avoir au moins 19 PC
+le dernier tome de ses aventures est paru récemment.. çà se déguste à la petite cuillère, comme le nutella... il y faisait état de toutes ses techniques de chasse (les pates à tartiner chocolatées, le moulin à vent...) et je suis prête à parier que le prochain tome narrera notre aventure mexicaine (sous le soleil de mexico, çà dure à peine une semaine, mais quelle semaine et quel crescendo ... ) et ses prouesses (anaconda, jaguar, scorpions, crocodile...)
+
+--- #104 · msg1000318 · Sam 19 Mai 2012, 19:36 · patouche40 (Shaolanana)
+Alors pour moi Bing ,alias jack Russell,c'est bien joué de nous.Il se l'ai joué toute en finesse ,discrètement ,comme si de rien n'était ,un spécialiste et véritable expert du jeu.
+Il nous a tourné en bourrique avec son nutela et son interet du chocolat.Je présume que c'est un grand gourmand.Et son action prestigieuse de dernière minute comme si il ne lui restait plus que cette solution pour récuperer 2 pc de plus.
+Perso,j'ai l'intime conviction que M Bing n'est autre que:
+
+Jack Russell, chasseur invétéré :
+- Chasser le jaguar sacré (au moins 1 fois)
+- Capturer des scorpions bien dodus pour le dîner (au moins 2 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+(je vois que Véro vient d'avoir la même idee que moi)
+
+--- #105 · msg1000323 · Sam 19 Mai 2012, 21:29 · dine72 (Phi-Karaho)
+Quel roublard, ce Bing!
+Tenter de nous enduire de chocolat pour nous troubler... Il a bien caché son jeu, cette fripouille en combattant le crocodile le jour de sa candidature ! A croire qu'il compte sur un bel article en première page du quotidien local "le 649kmflood"!
+
+Eh, bien non, il ne m'aura pas! Je reste persuadée qu'il est :
+
+La working-girl le jour, gogo-danseuse la nuit :
+- Avoir une majorité de tâches de couleur (rouges-oranges-vertes)
+- Avoir au moins 30 PC
+
+--- #106 · msg1000470 · Dim 20 Mai 2012, 17:51 · krisx (Invité)
+Levant le nez, et un sourcil circonspect, à l'annonce de Bing, Krisx écoute avec attention les arguments de ses compagnons. Il est évident que le prétendant au poste de chef a su brouiller les pistes afin que son métier reste bien secret...
+Ainsi, c'est un peu au hasard qu'elle se décide.
+
+La working-girl le jour, gogo-danseuse la nuit :
+- Avoir une majorité de tâches de couleur (rouges-oranges-vertes)
+- Avoir au moins 30 PC
+
+--- #107 · msg1000495 · Dim 20 Mai 2012, 20:27 · Ennoid (Répertorieuse Shaol')
+Véro et Patouche ont vu juste et ont reconnu le célèbre Jack Russell, chasseur invétéré ! Félicitations, mais malheureusement pour vous ce n'est pas suffisant, car le rusé chasseur est parvenu à embrouiller tous les autres touristes.
+
+À contre-cœur vous couronnez votre nouveau roi et l'installez confortablement sur le trône qui lui revient de droit en espérant qu'il n'abusera pas trop de son pouvoir et ne vous fera pas la vie dure d'ici à ce que les secours vous retrouvent enfin, s'ils vous retrouvent un jour...
+
+Prosternez-vous devant Bing, votre nouveau roi Maya !
+[image http://img824.imageshack.us/img824/1217/mayachatroimaya5418w460.jpg]
+
+[Citation de: Les Métiers]
+1- Krisx - L’échappé de l'asile psychiatrique
+2- Lesurvivant - L'informaticien multi-usage au chômage
+3- Véro08 - La voyante, médium, para-psychologue
+4- Patouche40 - Le candidat déchu de la Star Academy, frustré un jour frustré toujours
+5- Marsue - Maître chocolatier de la pâtisserie Bec Sucré
+6- Gaelfe - La caissière dépressive jusqu'à ce jour
+7- Dine72 - Le journaliste reporter pour Enquête Exclusive sur les civilisations disparues
+8- John D'oh - La maniaque de la propreté, version Bree van de Kamp
+9- Bing - Jack Russell, chasseur invétéré
+10- Kris14 - Le saltimbanque sorti tout droit d'un freak show
+
+--- #108 · msg1000496 · Dim 20 Mai 2012, 20:33 · Gaelfe
+Gloire à Bing!
+
+--- #109 · msg1000500 · Dim 20 Mai 2012, 20:38 · véro08
+Jour 13
+
+Même si elle avait toujours imaginé qu'il eût été préférable d'élire un chef selon ses mérites et sa profession de foi, Véro s'empressa de saluer le nouveau roi.
+
+Ave Bi(n)g Boss Jack !..
+Puissé-je saluer votre nomination en vous
+
+-"3.1.0.1" Préparant le repas (CT3) > Apporte 1 PC
+
+Il me reste un pot de nutella ....
+
+--- #110 · msg1000510 · Dim 20 Mai 2012, 21:03 · Kris14 (Shaolanom)
+En comprenant qu'il s'était trompé sur le compte de Bing, Kris balança un coup de pied vers une colonne, la rata, tourna sur lui même et tomba à plat ventre face au trône.
+
+Bon, cette chute passera sûrement inaperçue..
+
+Il marmonna un vague
+
+Félicitation à toi Ô Grand Bing!
+
+--- #111 · msg1000523 · Dim 20 Mai 2012, 22:21 · john doe (Invité)
+Mais où JD avait été chercher une telle idée ? Bien sur que Bing est Jack Russell, chasseur invétéré, comment ne l'avait-til pas reconnu, lui qui figurait à la une de tous les magasines people ...
+JD s'empressa de lui demander un autographe ....
+
+--- #112 · msg1000588 · Lun 21 Mai 2012, 13:50 · patouche40 (Shaolanana)
+Felicitatation à Bing ou Jack ,on ne sait plus.Ce dont on est certain ,c est qu'il raffole du chocolat et en particulier du Nutella et qu'il sait bien joué de nous à se faire passer pour un survivant discret et indépendant a chiquer son peyotl et manger son chocolat en longueur de journée:
+[image http://t2.gstatic.com/images?q=tbn:ANd9GcT2gAZzt2clkYigVavtz7Blf5CcNqgUOWRtuKEcBDO3KbBuzkuFzA]
+
+Finalement le voilà devenu roi sans que personne ne si attende:
+[image http://battement.d.elle.free.fr/cadrl914.gif]
+
+Je lui dis BRAVO et je me prosterne devant vous:
+Oh GRAND ROI N°22
+
+[image http://t1.gstatic.com/images?q=tbn:ANd9GcS8EQt0vt_FLvbnARvBSLak8XXUvlJQSpoWNs4ztY3nKi3MB02w]
+
+LONGUE VIE AU ROI

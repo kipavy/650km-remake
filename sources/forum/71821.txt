@@ -1,0 +1,59 @@
+# [Bug-3] Construction objet
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=71821.0
+messages: 9 (captures lues : 1)
+
+--- #0 · msg950791 · Mar 02 Août 2011, 23:52 · catellk (Phi-Karaho)
+Bonjour, depuis quelques temps j'ai parfois des problèmes pour construire des objets (n'importe lesquels). J'ai pourtant bien tout ce qui est demandé mais j'obtient le message d'erreur "vous n'avez pas les ressources requises". C'est un peu dérangeant mais en institant quelques jours ça finit par passer. Quelqu'un peut-i m'aider ? Merci d'avance.
+
+Pseudo IG :
+
+Difficile d'effectuer certaines fabrications, message d'erreur "vous n'avez pas les ressources requises" alors que si. A utilisé l'outil de réparation qui lui a supprimé ses 1250 tôles.
+
+--- #1 · msg950808 · Mer 03 Août 2011, 07:50 · Marsue (Miss Mokona)
+Bonjour,
+
+Il faudrait que tu nous dises quel objet exactement, cela nous permettrait de te dire éventuellement ce qu'il te manque, peut-être que c'est une ressource type feuilles qu'il te manque dans une fabrication intermédiaire.
+
+--- #2 · msg950823 · Mer 03 Août 2011, 12:20 · catellk (Phi-Karaho)
+Par exemple : j’essaye de faire une pelle rudimentaire
+il faut 20 tôles j'en ai 1246
+il faut 1 colle d'os j'en ai 2
+i faut 5 bois j'en ai 1442
+voilà pourquoi je pense qu'il s'agit d'un bug !!!
+et en ce moment j'ai le même problème avec le piège à loup acéré (je vous épargne le décompte)
+Il y a peu de temps c'était les pièces de cuir qui ne fonctionnaient pas alors que j'en utilise depuis longtemps et que maintenant ça refonctionne. Voilà pourquoi je ne pense pas que ce soit moi qui me trompe dans mes calculs.
+
+--- #3 · msg950826 · Mer 03 Août 2011, 12:27 · catellk (Phi-Karaho)
+Bon alors là je ne comprends pus rien, je viens d'utiliser l'outil de correction trouvé ici
+http://forum.650km.com/index.php?topic=60540.0
+et oh stupéfaction mon stock de tôle vient d'être réduit à 0 , peut être même que j'ai perdu d'autre chose mais je ne connais pas mes stocks par coeur!
+Quelqu'un peut-il faire en sorte que je récupère ce que j'ai perdu ?
+
+--- #4 · msg950828 · Mer 03 Août 2011, 13:16 · Psikopat (Shaolanom)
+Je pense que Marsue te posait cette question, à propos des fabrications qui demandent des éléments fabricables par lots (2, 3, 5 ...). Et que ceux-ci doivent être en nombre suffisant (la fabrication automatique ne se fait pas)
+
+--- #5 · msg951177 · Dim 07 Août 2011, 00:20 · catellk (Phi-Karaho)
+Alors il n'y a aucun moyen de récupérer ma tôle ? Où peut-être que je devrait créer un nouveau post ?
+
+--- #6 · msg951184 · Dim 07 Août 2011, 09:11 · Psikopat (Shaolanom)
+Bonjour,
+
+Le jeu est en plein travaux, et Angelstar a l'air assez occupé. Mais je pense que dès que quelqu'un qui sera en mesure de faire quelque chose aura le temps, il passera sûrement ici
+
+--- #7 · msg953559 · Ven 26 Août 2011, 09:22 · Ryuzaki (Inahoori)
+Bonjour, j'avais le même problème de message "vous n'avez pas les ressources requises"
+Mais après avoir utilisé la fonction de correction de la page du profil (il m'a dit que mon profil comportait des erreurs)
+Je me retrouve a 0 silex (alors je viens de dépenser mon énergie à en prendre ...)
+De plus, maintenant, quand j'essaie de reprendre des silex, j'ai l'erreur suivante : java.lang.NullPointerException à la place du nombre de silex récupéré.
+
+edit: je peux à nouveau récupérer des silex après avoir "réparé mon campement" (aucun lien mais j'ai essayé quand même)
+Cependant tout mon stock à quand même disparu :s
+
+--- #8 · msg954561 · Mer 07 Sep 2011, 16:31 · Marsue (Miss Mokona)
+@catelk : après avoir effectué les 2 outils de réparation as-tu encore le même problème ?
+
+Ton pseudo dans le jeu est catellk ?
+
+Comme déjà dit angelstar est très occupé donc malheureusement ce ne sera peut-être pas pour tout de suite que tu récupèreras ta tôle...

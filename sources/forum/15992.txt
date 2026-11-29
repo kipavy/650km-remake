@@ -1,0 +1,71 @@
+# £ [En cours de résolution] Lenteur d'affichage de la page de liste des trocs
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=15992.0
+messages: 8 (captures lues : 2)
+
+--- #0 · msg285031 · Mar 02 Oct 2007, 15:27 · Tavia (Inahoderi)
+Moi aussi j'ai un probleme avec la page de troc, elle ne bloque pas completement, mais elle met très très longtemps à s'ouvrir et ensuite lorsque je clique sur le nom de la personne qui m'a envoyé un troc pour voir c'est pareil, il faut une éternité pour que le troc s'affiche.
+Il faudrait peut être que l'on puisse supprimer les vieilles propositions pour que la page s'ouvre plus vite on n'a pas besoin de garder tout ca, et ce serait mieux aussi si le classement se faisait dans l'autre sens , c'est à dire les plus récents en premiers.
+
+Bonne journée
+
+--- #1 · msg285161 · Mar 02 Oct 2007, 19:38 · Marsue51 (Mokonahiné et Noveliste du mois)
+Tu es loin d'être la seule à souhaiter ces quelques améliorations, mais il y a apparemment des priorités autres. Il faut donc attendre...
+
+Quand au long chargement de ta page, je ne pense pas que ce soit en rapport avec le nombre d'anciens trocs par contre je ne vois quel en est la cause.
+
+Pour moi des pages comme la liste d'amis ou tout simplement de jeu ont plus d'éléments à charger que celle de réception des trocs donc je pige pas...
+
+--- #2 · msg286507 · Jeu 04 Oct 2007, 15:16 · Looping ([Mokona ModerA-Team])
+Toujours d'actualité ?
+
+Tu peux nous dire combien tu as d'amis ? Combien environ tu as de trocs dans ta liste ?
+Quel est ton explorateur, ton système d'exploitation, ta carte graphique ?
+
+--- #3 · msg286796 · Jeu 04 Oct 2007, 20:14 · Tavia (Inahoderi)
+Pour Looping : En ce qui me concerne oui c'est toujours d'actualité.
+
+J'ai firefox, win XP home et ma carte graphique c'est une radeon 7000
+
+580 amis et sur ma page de trocs il a 360 propositions
+
+Donc c'est très long pour afficher la page en elle meme et ensuite quand je clique sur la proposition qui m'interesse, c'est à nouveau très long pour afficher le troc. Sinon je n'ai aucun problème de lenteur sur le jeu en général c'est uniquement sur cette page. Par ailleurs ma soeur jour elle aussi, mais elle troque beaucoup moins que moi et chez elle c'est beaucoup plus rapide (par chez elle j'entends son compte, mais sur le même ordi que moi)
+
+Voila si besoin de plus ample renseignement vous pouvez me demander. Merci
+
+Pour Lline : ce n'est pas la page pour faire une demande de troc, mais celle pour accepter les trocs qu'on me propose, donc rien a voir avec les ressources. Enfin du moins en ce qui me concerne.
+
+--- #4 · msg287384 · Ven 05 Oct 2007, 19:14 · 2zouzou
+Bonjour
+
+je rencontre le même problème
+
+la page d'amis est très longue à charger (plus de 200 amis)
+
+quand à la page troc, je vais être obligée d'ici peu d'oublier le jeu car ça devient impossible pour moi de faire du troc
+
+je dois avoir au moins une centaine de troc je pense dedans, les premiers temps elle s'affichait correctement
+mais il me faut plus d'une minute pour arriver à l'afficher et pouvoir accèder au troc proposé, ensuite une fois que je clique sur le troc re-attente pàour que la proposition s'affiche
+
+arrivée à un certain niveau de jeu sans le troc, c'est du suicide pure de vouloir faire les niveaux sans faire de trocs
+
+je ne vois pas comment je vais pouvoir continuer à jouer dans ces conditions
+
+ne serait-il pas possible de supprimer les trocs accepté ou refusé comme dans la messagerie ?
+ça ne semble peut-être pas une priorité mais je vais être obligée d'abandonner, s'il vous plait faite quelque chose
+
+merci d'avance de votre attention à ce problème
+
+--- #5 · msg287387 · Ven 05 Oct 2007, 19:19 · Looping ([Mokona ModerA-Team])
+La suppression des trocs dans la liste fait partie des futurs amélioration du jeu. Mais vous donner une date quant à leur implémentation, ça je ne saurais pas le faire.
+
+--- #6 · msg287519 · Sam 06 Oct 2007, 09:35 · Marsue51 (Mokonahiné et Noveliste du mois)
+Il est vrai que si ça provoque un ralentissement de ce genre, ce serait peut-être bien de placer ce souci dans la liste des "prioritaires".
+
+D'ailleurs Loop, il me semble ne pas avoir vu ce probleme dans le récap des bugs, est-ce que ce serait parce que ce serait plus une amélioration qu'un bug ou pas ?
+
+--- #7 · msg287540 · Sam 06 Oct 2007, 10:15 · Tavia (Inahoderi)
+En tout ca c'est très génant, ce matin j'avais 9 propositions de trocs il m'a fallu 1/2 heure pour toutes les accepter
+
+Ca commence a faire long.

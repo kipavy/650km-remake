@@ -1,0 +1,106 @@
+# [* Bug V2 - résolu] Action : Boire de l'eau à la source...
+
+forum: Bugs V2 Résolus
+source: http://forum.650km.com/index.php?topic=7563.0
+messages: 19 (captures lues : 1)
+
+--- #0 · msg199608 · Jeu 31 Mai 2007, 12:07 · Lline (Bibliothécaire)
+... donne faim (10% de plus).
+
+Alors soit c'est une erreur... parce que quand même, c'est pas hyper top logique...
+Soit c'est pas une erreur parce que vous faites ce que vous voulez mais dans ce cas il faudrait ajouter cet effet dans la case action, sous le % de soif qu'on gagne...
+
+--- #1 · msg202015 · Sam 02 Jun 2007, 08:55 · Witchblade (Shaolanana)
+Boire donne soif ?
+
+J'avais une petite soif donc je vais à la source boire un coup.
+Bon je reprend quelques heures de fievre en plus dans l'histoire mais ça augmente ma soif de 2% puis de 11%... et pour la seconde fois j'ai bien regardé : ça augmente bien
+
+[image http://img300.imageshack.us/img300/9723/boirewc4.jpg]
+
+--- #2 · msg202186 · Sam 02 Jun 2007, 11:30 · Lline (Bibliothécaire)
+En fait la barre augmente bien, mais c'est le texte qui n'est pas très logique : la barre devrait ête à 0% quand on n'a pas soif, or elle est à 100% quand on n'a pas soif
+
+--- #3 · msg203169 · Dim 03 Jun 2007, 19:41 · mai
+Bon ben moi a toute les fois que j'ai bu à la source j'ai attrappé un rhume et je me suis affamé . À la chasse ben vraiment pas chanceuse depuis le début je n'ai rien attrappé et quand je ramasse des fruits ben la plupart du temps rien d'apparait dans mes réserves meme si c'est écrit récolter 9 fruits. Ca fait que maintenant je suis dans le coma pour 4 heures alors boire de l'eau m'a rendue bien malade .
+
+--- #4 · msg203407 · Lun 04 Jun 2007, 09:26 · nathy23
+je tombe malade a chaque fois que je bois ou que je me baigne
+
+en plus etant dans le coma mes performences etaient au plus bas et l'hygiène et la soif ne remonte qu'entre 2% et 18% (mais c'est plutot rare) a chaque action donc 10% d'energie en moins..
+
+est ce normal?? si oui, on va passer notre temps à boire ou a se laver...
+
+--- #5 · msg203846 · Lun 04 Jun 2007, 18:20 · zazaboum (Inahoderi)
+Pour se baigner l'action est plus qu'aléatoire (un peu trop même) quant au pourcentage gagné : il va de 1 à 10 % ^pour une perte de 10% d'énergie à chaque fois ! Sans compter que l'on peut aussi tomber malade à se baigner, comme à boire.
+
+Cela fait beaucoup ! Pour l'instant avec 250 sachets de thé offerts pour tester c'est déjà pas facile, on est tout le temps malade ou comateux, mais quand on sera dans le vrai jeu !!!!
+
+J'ai passé 150 sachets à boire et à me baigner !!! LOL !
+
+Bon courage pour la suite des corrections et félicitations pour ce qui est déjà fait.
+
+--- #6 · msg204819 · Mar 05 Jun 2007, 17:08 · Hayden
+Tout pareil que Lline : j'ai plus faim du tout mais juste un peu soif , alors je bois un coup a la source et ça me donne faim 10 % de plus , pas bien normal, surtout que qd je me baigne, ce qui demande qd même un effort physique, ça ne change rien a ma faim....
+
+--- #7 · msg204889 · Mar 05 Jun 2007, 18:32 · Tornade (Phi-Karaho)
+J'ai le même bug, je bois a la source et non seuleument ma soif augmente mais aussi ma barre n'évolue pas (ni plus, ni moin).
+
+Par ailleurs, depuis que je me suis inscrite je suis malade et mon message ne change pas :
+
+Rhume pour encore 33 heures (33h sur 650km, c'est égale à combien de jour dans la réalité ? )
+
+Quoi qu'il en soit, bon courage aux programmeurs
+
+--- #8 · msg204909 · Mar 05 Jun 2007, 18:54 · catoche
+même bug, je bois à la source et je tombe malade, je bois de l'eau salée et ça me donne encore plus soif ! +4% ( remarquez, ça je comprends !)
+
+et votre eau, elle est sale parce qu'elle ne nettoie pas bien
+
+bon n'empêche que pour continuer à tester il va falloir redonner des sachets de thés...
+
+--- #9 · msg204936 · Mar 05 Jun 2007, 19:08 · zazaboum (Inahoderi)
+Oui volontiers pour les sachets de thé parce que maintenant du coup on avance au ralentit et on ne peux pas tester les niveaux supérieurs !!
+
+Ingle n'a plus que le thé qu'lle peut gratter et Zazaboum, rame, rame, mais elle a plein de copains ! ALors on fait causette !
+
+--- #10 · msg205107 · Mar 05 Jun 2007, 22:29 · Lline (Bibliothécaire)
+En même temps le but n'est pas forcément de tester les niveaux supérieurs à toute allure, hein...
+
+--- #11 · msg207423 · Ven 08 Jun 2007, 13:35 · zazaboum (Inahoderi)
+AH ! Bon ! Je pensais qu'il fallait essayer d'aller le plus loin possible !
+
+Bon courage pour la suite.
+
+J'ai donc ralentit la cadence.
+
+--- #12 · msg207917 · Sam 09 Jun 2007, 12:39 · Ayana (Phi-Karaho)
+A chaque fois que je bois je m'enrhume ou je choppe la diarrhée. Je dois avoir l'estomac très fragile et une petite constitution ou un sacré manque de bol.
+
+Boire désaltère de manière aléatoire : 7%, 10 %, 11%... A croire qu'il existe de l'eau moins mouillée
+
+Emplacement : source en C-5. Navigateur : Firefox 2.2.0.4
+
+--- #13 · msg207919 · Sam 09 Jun 2007, 12:45 · Lline (Bibliothécaire)
+Le fait que ça soit aléatoire, c'est normal, nouvelle règle
+
+Pour les maladies, je pense qu'il s'agit plus d'un besoin d'équilibrage...
+
+--- #14 · msg207939 · Sam 09 Jun 2007, 13:57 · mayas
+lulu à tous, moi aussi même probleme avec l'eau, trop de bugs pour moi, en plus ça rame à mort quand j'arrive à me connecter, si la version finale est comme cela pas la peine, pas tres logique tu bois et tu est malade, lol tu rammasse des fruits et les a meme pas, qui à réussi à tuer un animal, moi il y en a jamais......
+
+--- #15 · msg207957 · Sam 09 Jun 2007, 15:12 · Lline (Bibliothécaire)
+A ton avis pourquoi fait-on une beta-test? Pour tester pardi. Il est bien évident que la version finale sera débugguée et optimisée
+
+Pour le ramassage de fruits que tu dis ne pas recevoir... c'est encore le cas depuis hier matin?
+
+--- #16 · msg208089 · Sam 09 Jun 2007, 22:12 · Ayana (Phi-Karaho)
+Petite précision, le bug de faim est toujours là quand on boit. Et sinon je viens d'en reprendre pour 11 heures de rhumes aux 12 heures qu'il me restait
+
+--- #17 · msg208092 · Sam 09 Jun 2007, 22:15 · Lline (Bibliothécaire)
+Oui, il est toujours là, c'est bien pour ça qu'il n'a pas été enlevé du récapitulatif des bugs...
+
+--- #18 · msg210387 · Mer 13 Jun 2007, 09:58 · Mohicane (Administrateur)
+Bah en fait elle donne plus faim l'eau de source .... je sais pas qui a mis mis ca dans nos scriptounets (petite bête qui exécute les actions a votre place sans que vous vous en rendiez compte)...
+
+Mohicane

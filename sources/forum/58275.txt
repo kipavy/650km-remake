@@ -1,0 +1,88 @@
+# carte au trésor
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=58275.0
+messages: 17 (captures lues : 2)
+
+--- #0 · msg739152 · Ven 16 Oct 2009, 12:48 · srylanka
+bonjour,
+je suis niveau 100 avec 799 jours de jeu, j'ai le parchemin, mais malgré mes tours d'ile innombrables : impossible de trouver un morceau de la carte au trésor cela dure depuis plusieurs mois.
+j'ai essayé le correcteur de jeu mais il en ressort qu'il n'y a pas d'anomalie
+que dois-je faire ?
+merci d'avance
+carolina99
+
+--- #1 · msg739382 · Sam 17 Oct 2009, 11:59 · Normajean (Shaolanana)
+Salut,
+
+Voici une question bête mais à tu ramasser le vieux parchemin des pirates ?
+
+--- #2 · msg739384 · Sam 17 Oct 2009, 12:08 · djividior (Shaolanom)
+Hum hélas c'est une très vieille quête qui date d'avant la V2 (il y a 808 jours). Et elle a subit des bugs récurrents. Pour moi, si tu n'as pas trouvé les morceaux dans un temps raisonnable, tu ne les trouveras jamais. Il y a peu être une implémentation avec très peu de chance mais dans ce cas, c'est une vraiment une espérance négligeable...
+Perso, j'ai 4 morceaux de carte, deux doublons (!), et depuis un an je n'ai rien trouvé de plus.
+
+--- #3 · msg739387 · Sam 17 Oct 2009, 12:21 · srylanka
+merci djividior
+donc autant dire que je dois passer à autre chose
+
+--- #4 · msg739775 · Dim 18 Oct 2009, 20:35 · OwLo (Inahoori)
+Bonsoir,
+moi j'ai trouvé les 4 morceaux en environ 1 an, et il y a plus de 6 mois...
+Donc possible qu'il y a un bug, car ne pas trouver un seul morceau de carte en 2 ans me parait bizarre.
+Bonne soirée
+
+--- #5 · msg739792 · Dim 18 Oct 2009, 22:20 · Triton (Naufragé esseulé)
+merci de vous assurer de ce que vous dites avant de vous avancer.
+Par contre la question de Normajean n'est pas bête.
+
+--- #6 · msg739795 · Dim 18 Oct 2009, 22:32 · OwLo (Inahoori)
+[Citation de: Triton le Dim 18 Oct 2009, 22:20]
+
+> merci de vous assurer de ce que vous dites avant de vous avancer.
+> Par contre la question de Normajean n'est pas bête.
+
+C'est vrai que la question de Normajean est intérréssante, mais citer le ou les personnes qui s'avancent et qui se trompent le serait aussi, en expliquant pourquoi, pour lui, elle ou eux, ainsi que pour les autres
+
+--- #7 · msg739796 · Dim 18 Oct 2009, 22:46 · Triton (Naufragé esseulé)
+je n'ai jamais dit que quelqu'un se trompait mais je ne vois pas de raisons de dire qu'il est impossible de trouver les morceaux s'ils ne sont apparus jusqu'à présents ou de dire qu'il y a sans doute un bug, c'est tout
+Essayez tant que possible d'aider les gens dans cette section en limitant tant que faire se peut vos avis personnels qui peuvent parfois être trompeurs
+
+--- #8 · msg739806 · Dim 18 Oct 2009, 23:30 · OwLo (Inahoori)
+Bonsoir,
+je n'ai jamais dit, ni moi ni personne d'autre, qu'il y a sans doute un bug (juste une possibilité ), et je ne vois pas de raison de dire qu'il n'y en a pas non plus .
+C'est vrai que de ne trouver aucun morceau de carte en 2 ans, est peut-être normal
+Donc essayons tant que possible, d'aider les devs, en signalant les problèmes pouvant être des bugs, s'il y a "bug".
+Bonne soirée
+
+--- #9 · msg739823 · Lun 19 Oct 2009, 06:42 · srylanka
+bonjour,
+je tiens à préciser que j'ai le parchemin depuis fort longtemps (quand ? je ne sais plus mais certainement depuis, au moins, plus d'un an, j'ai 802 jours de jeu) entre deux quêtes je parcours mon ile de bas en haut, de haut en bas, de gauche à droite et de droite à gauche... parfois même en diagonale et je repasse systématiquement sur les cases où je trouve un objet, histoire de voir si un morceau de la carte n'y est pas caché, mais nada !
+en tout cas merci à vous tous de votre bonne volonté à vouloir m'aider c'est sympa
+
+--- #10 · msg739835 · Lun 19 Oct 2009, 09:05 · Triton (Naufragé esseulé)
+mais heu cette carte...est ce que tu saurais à tout hasard où tu l'as trouvée? enfin sur quelle ile?
+
+--- #11 · msg739930 · Lun 19 Oct 2009, 17:54 · srylanka
+cela fait si longtemps que je ne me rappelle absolument pas
+penses-tu que les morceaux de la carte seraient sur une autre île ?
+
+--- #12 · msg739957 · Lun 19 Oct 2009, 19:19 · Elliotte (Modo.es)
+si tu n'as pas établi ton campement sur l'ile où tu t'es crashé, c'est un risque...
+
+--- #13 · msg739969 · Lun 19 Oct 2009, 19:52 · srylanka
+si j'ai installé mon campement presque immédiatement lorsque je me suis crashée sur SHAOLAN, mais simplement je ne me rappelle plus si j'ai trouvé le parchemin sur mon île ou lors de mes voyages sur les autres îles
+
+--- #14 · msg740082 · Mar 20 Oct 2009, 11:56 · Triton (Naufragé esseulé)
+normalement le parchemin se trouve assez rapidement, donc la plupart du temps là où tu pose ton campement. Ceci dit ça dépend si tu es parti rapidement à l'aventure su les autres iles ou pas.
+
+ton pseudo in game c'est carolina99? qu'un dev puisse regarder ça à l'occasion
+
+--- #15 · msg740102 · Mar 20 Oct 2009, 13:25 · srylanka
+mon pseudo est effectivement carolina99
+et je n'ai commencé à partir à l'aventure sur les autres îles bien après plusieurs semaines voire mois.
+
+--- #16 · msg743150 · Ven 30 Oct 2009, 15:19 · luciluke (Shaolanana)
+Bonjour,
+En cherchant des citrouilles, je viens de touver le morceau n°3 (dans le coin de C3)de la carte au trésor. Mais il n'apparait pas dans mes objets de quète.
+Le correcteur de compte ne l'a pas fait appararaitre non plus ?
+coucherdesoleil sur inaho

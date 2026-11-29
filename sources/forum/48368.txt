@@ -1,0 +1,73 @@
+# [Bug] Altura de pagina / Menu du Haut
+
+forum: Bugs
+source: http://forum.650km.com/index.php?topic=48368.0
+messages: 14 (captures lues : 2)
+
+--- #0 · msg619818 · Mer 24 Déc 2008, 19:21 · elliotte (Shaolanana)
+angelstar dice "¡Pulse que el enlace “FORO” en encima de la zona de juego y divierten bien!"
+pues, no veo ese enlace....
+
+Pour les dev's => Certains ne voient pas le menu tout en haut du jeu, ou très partiellement.
+Vider le cache et autres astuces ne font rien.
+
+--- #1 · msg619820 · Mer 24 Déc 2008, 19:28 · tametame (Mokonaka)
+excuse moi mais tu peut traduire... ( je ne parle pas espagnole )
+
+--- #2 · msg619822 · Mer 24 Déc 2008, 19:40 · Marsue (Moko Miss Archipel)
+¿Por qué? Es una sección española aquí.
+
+Pourquoi ? C'est une section espagnole ici.
+
+--- #3 · msg619842 · Mer 24 Déc 2008, 20:09 · Bing (Modérateur)
+Yo lo veo, entre 'ayuda' y 'opciones'
+
+--- #4 · msg619850 · Mer 24 Déc 2008, 20:14 · Marsue (Moko Miss Archipel)
+no yo
+
+--- #5 · msg619853 · Mer 24 Déc 2008, 20:19 · Bing (Modérateur)
+Entonces que sí que hay problema
+Teneis que ver esto :
+
+[image http://img296.imageshack.us/img296/1993/forore3.png]
+
+Quizá intenten de reactualizar ?
+o "vider le cache" ? Que non sé como se dice esto
+
+--- #6 · msg619855 · Mer 24 Déc 2008, 20:24 · daking
+No, aparece por la mitad, haga lo que se haga... En algunos casos ni aparece medio trozo xD
+[image http://i43.tinypic.com/2q24j9s.jpg]
+
+--- #7 · msg619864 · Mer 24 Déc 2008, 20:40 · albertooo
+Intentalo con el mozilla firefox. Puede que te funcione
+
+--- #8 · msg619865 · Mer 24 Déc 2008, 20:41 · daking
+Ya lo hice... E igual xD
+
+--- #9 · msg619866 · Mer 24 Déc 2008, 20:42 · albertooo
+No se, a mi me funciona bien. Intenta reiniciando o modifica las opciones del navegador
+
+--- #10 · msg619880 · Mer 24 Déc 2008, 21:37 · elliotte (Shaolanana)
+yo ni tengo linea verde.... intente todo (eliminar archivos temporales y cookies, ctrl+f5) y tb en FF... pero nada !!
+
+puedo poner una captura de pantalla si me explican como se hace
+
+[Citation de: Bing le Mer 24 Déc 2008, 20:19]
+
+> o "vider le cache" ? Que non sé como se dice esto
+
+es eliminar los archivos temporales
+
+edit : gracias Cactus para el cursillo de informática... aqui está :
+[image http://images.imagup.com/08/1230179465_650km.es-sin_lineaverde.jpg]
+
+--- #11 · msg619888 · Mer 24 Déc 2008, 21:55 · Bing (Modérateur)
+Muchas gracias !
+
+Ahora creo que no hay nada que hacer, sino esperar que los dev's solucionan el problema.
+
+--- #12 · msg619930 · Jeu 25 Déc 2008, 00:46 · ildara
+yo tampoco lo veo, asi me volvia loca buscando el foro.... menos mal que agregue la pagina a favoritos
+
+--- #13 · msg620566 · Ven 26 Déc 2008, 23:49 · facuquin
+me pasa lo mismo que ildara y elliotte y daking si me lo pueden arreglar a por cierto ya intente todo lo que dijeron en el foro

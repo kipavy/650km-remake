@@ -1,0 +1,43 @@
+# [news] Test de la migration des comptes vers la V2 (14/07/2007)
+
+forum: ANNONCES OFFICIELLES
+source: http://forum.650km.com/index.php?topic=9937.0
+messages: 3 (captures lues : 2)
+
+--- #0 · msg225217 · Sam 14 Jui 2007, 15:43 · PhilouZ (Black Spider Modo et Graphiste de 650km)
+Bonjour à tous,
+
+Vous risquez de rencontrer des lenteurs sur le serveur BETA de 650Km V2 ce week-end.
+
+Nous testons sur le serveur la migration de tous les comptes de la V1 sur la V2.
+Avec cette action, les ressources du serveur seront utilisées à plus de 95%.
+
+Merci pour votre compréhension
+
+L'équipe 650Km
+
+--- #1 · msg231049 · Ven 27 Jui 2007, 22:51 · Lline (Bibliothécaire)
+AVIS GENERAL : Un test de migration a été effectué ce vendredi soir (27/07/2007)
+Vos comptes V1 sont toujours actifs, il s'agit juste d'un test de migration sur la V2
+Ne supprimez en aucun cas vos comptes de la V1 ! Il ne s'agit que d'un test, pas de la migration définitive !
+
+Pour vous connecter à la Beta V2 il faut donc désormais utiliser les identifiants de votre compte V1. Les anciens comptes V2 ont été, comme prévu depuis l'origine, supprimés.
+
+Avant de reporter un bug merci de lire le RECAPITULATIF [http://forum.650km.com/index.php?topic=7638.0] ainsi que les points suivants :
+
+[Citer]
+
+> - hormis sur Shaolan, les cartes sont "vierges", c'est comme si vous n'aviez jamais exploré l'île
+> - tous les équipements sont déséquipés et ramenés à leur maximum de solidité, pensez donc à vous rééquiper avant de bouger sinon vous ne ferez pas long feu!
+> - tous les pièges et filets sont de retour, à l'état neuf, dans l'inventaire, et non plus posés sur les cases
+> - toutes les propositions de troc en attente et tous les messages sont perdus
+> - les objectifs sont modifiés lors de la migration
+> - tous les points d'aptitude doivent être redistribués
+> - l'arbre des aptitudes a changé, ne vous étonnez pas de ne pas retrouver tout de suite certaines compétences !
+
+Par ailleurs c'est une base qui date de quelques jours qui a été mise en place donc il est logique que vous ne retrouviez pas tout ce qui est actuellement dans la V1 (artefacts and co), voire que vous vous retrouviez plusieurs niveaux en arrière.
+
+En outre, la migration a été effectuée il y a un petit moment donc c'est normal aussi si vous devez remonter vos caractéristiques.
+
+--- #2 · msg232976 · Mar 31 Jui 2007, 19:10 · Black Looping (Dark Moderator)
+Un conseil: allez lire la page d'accueil de la V1.

@@ -1,0 +1,353 @@
+# [Outil - Nowel] Gadget iGoogle 650km
+
+forum: Robinson aide Vendredi
+source: http://forum.650km.com/index.php?topic=48102.0
+messages: 52 (captures lues : 3)
+
+--- #0 · msg616035 · Mer 17 Déc 2008, 17:12 · Roen (Mokonaka)
+Pour les utilisateur de iGoogle, voici un gadget directement sur votre accueil google qui évoluera avec les futurs xml dévoilés par les devs du jeu:
+
+-Suivez le lien [image http://www.gmodules.com/ig/images/plus_google.gif] [http://www.google.com/ig/adde?source=atgs&moduleurl=650km.xade-fr.com/gadget650km.xml]
+-Cliquez sur "Ajouter à Google"
+-Entrez votre numéro identifiant trouvé dans la partie "profil" du jeu.
+-Et voilà.
+
+Si vous avez des suggestions, je suis preneur, je ferais tout ce qui est en mon pouvoir pour améliorer le gadget selon vos souhaits.
+
+Evolutions:
+Fait:
+
+-Choix entre theme classique et thème noel (mea culpa je suis un pourri graphiste:D)
+-Clarifier l'option identifiant (possibilité de confusion avec login du jeu)
+-possibilité d'enregistrer plusieur persos avec menu déroulant pour navigation entre eux
+
+A faire:
+
+-plus de couleur dans les titres
+-trier la liste par odre alpha
+-pouvoir trier par nombre de cible/attaque
+
+Abandoné:
+-Limiter la largeur à 200px pour les plus basse résolutions
+Commentaire: vraiment dans 200px,j'ai éssayé,j'arrive pas à faire tenir. Et puis à moins d'être en 800*600, ça doit passer, en revanche j'ai mis la largeur à 100%, on pourra imaginer donc après sondage sur les résolution d'utiliser plus de place que le 250px actuel.
+
+--- #1 · msg616055 · Mer 17 Déc 2008, 17:31 · El Pompistador (Développeur Java)
+[Citation de: Roen le Mer 17 Déc 2008, 17:10]
+
+> [Citation de: YaPaDeSouci le Mer 17 Déc 2008, 17:04]
+
+> > Perso, j'ai super hâte de voir vos réalisations!
+
+> Ok c'est parti.
+
+> Pour les utilisateur de iGoogle, voici un gadget avec vos stats de nowel:
+
+> Suivez ce lien
+> http://fusion.google.com/add?source=atgs&moduleurl=http%3A//650.xade-fr.com/650NowelGadget.xml
+
+> -Cliquez sur "Ajouter à Google"
+> -Entrez votre pseudo (facultatif) et surtout votre identifiant.
+
+> Et voilà, vous saurez en temps réel qui vous mitraille de boules de neiges.
+
+J'ai trouvé un bug Si j'entre du texte dans l'identifiant, ca bogue !
+
+Sinon un grand bravo! c très original sous la forme d'un gadget google. Belle rapidité d'exécution ^^.
+
+--- #2 · msg616068 · Mer 17 Déc 2008, 17:38 · Roen (Mokonaka)
+[Citation de: El Pompistador le Mer 17 Déc 2008, 17:31]
+
+> J'ai trouvé un bug Si j'entre du texte dans l'identifiant, ca bogue !
+
+> Sinon un grand bravo! c très original sous la forme d'un gadget google. Belle rapidité d'exécution ^^.
+
+Oui j'ai pas géré les erreurs.
+
+je viens de faire un die sur l'erreur que vous annoncez si le XML est pas bon.
+Si vous aviez une liste des codes erreurs, on pourrait les gérer dans un switch pour mettre un texte à notre sauce aux utilisateurs.
+
+--- #3 · msg616071 · Mer 17 Déc 2008, 17:45 · Bigbentem (Mister Inaho)
+Beau travail bon, je dois avouer que je ne voie pas toute la fenêtre mais joli
+
+--- #4 · msg616074 · Mer 17 Déc 2008, 17:48 · Angie (Shibari d'Enfer)
+ça me dit "identifiant invalide" ^^
+
+--- #5 · msg616078 · Mer 17 Déc 2008, 17:49 · Roen (Mokonaka)
+[Citation de: Bigbentem le Mer 17 Déc 2008, 17:45]
+
+> Beau travail bon, je dois avouer que je ne voie pas toute la fenêtre mais joli
+
+C'est un problème avec Google. La fenêtre faisait 250px de haut, je l'ai augmentée à 380. Mais je pense que google à le xml en cache car j'ai beau réinstaller 200 fois, il me la colle toujours à 250px.
+
+Je verrais demain, s'il faut je ferais un nouvel URL pour le gadget, ça fera pitête sauter le cache.
+
+[]
+
+> ça me dit "identifiant invalide" ^^
+
+Plutôt explicite
+Tu as bien vérifié ton identifiant sur la page profil du jeu ?
+
+--- #6 · msg616081 · Mer 17 Déc 2008, 17:50 · Flashe85 (Mokonahiné - Team CII)
+Tout d'abord, bravo pour la réactivité
+
+Sinon, 1 petite suggestion comme çà:
+
+y'aurait-il la possibilité de sauvegarder la liste de nos persos quelque part ou juste faire un affichage afin que l'on n'ait pas à rechercher l'identifiant à chaque fois. Car ceux qui en ont plusieurs, ca peut devenir assez chaud de se souvenir de chaque numéro
+
+Je ne sais pas par contre si c'est faisable et sous quelle forme
+
+--- #7 · msg616091 · Mer 17 Déc 2008, 17:58 · Roen (Mokonaka)
+[Citation de: Flashe85 le Mer 17 Déc 2008, 17:50]
+
+> y'aurait-il la possibilité de sauvegarder la liste de nos persos quelque part ou juste faire un affichage afin que l'on n'ait pas à rechercher l'identifiant à chaque fois. Car ceux qui en ont plusieurs, ca peut devenir assez chaud de se souvenir de chaque numéro
+
+> Je ne sais pas par contre si c'est faisable et sous quelle forme
+
+Oui c'est faisable, je peux soit mettre plusieurs champ identifiant, soit vous mettrez un / séparant chaque identifiant.
+Et dans le gadget un menu déroulant permettant de choisir le perso à afficher.
+
+Je regarderais ça demain si j'ai un moment.
+
+--- #8 · msg616093 · Mer 17 Déc 2008, 18:01 · Angie (Shibari d'Enfer)
+ben oui jsuis loggée
+
+--- #9 · msg616162 · Mer 17 Déc 2008, 19:16 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Comme dit dans le topic épinglé pour le moment la seule erreur que vous pouvez avoir est un problème d'identifiant et dans ce cas le noeud error aura un USER_NOT_FOUND.
+
+--- #10 · msg616219 · Mer 17 Déc 2008, 19:55 · Ayana (Phi-Karaho)
+Edit : j'ai rien dit. Je viens de comprendre.
+
+--- #11 · msg616280 · Mer 17 Déc 2008, 20:48 · Marsue (Moko Miss Archipel)
+Mais c'est génial ! Je rêve, l'event est à peine commencé !
+
+Pour les suggestions, oui y'en a toujours .
+
+Si y'a moyen je verrais bien le fond mauve de l'event, et puis un peu de couleur dans les titres (total, lancées, reçues, etc...), et puis je verrais bien le total en bas.
+
+Sinon je ne vois pas la colonne bilan en entier, c'est normal ? C'est ptet parce que j'ai 3 colonnes de gadgets ?
+
+En tout cas, bravo et merci, c'est trop fort !
+
+--- #12 · msg616297 · Mer 17 Déc 2008, 20:57 · Angelstar (Grand stratéguerre de l'archipel)
+[Citation de: Angie le Mer 17 Déc 2008, 17:48]
+
+> ça me dit "identifiant invalide" ^^
+
+j'ai le même problème également, j'aurai été curieux de voir ça
+
+--- #13 · msg616347 · Mer 17 Déc 2008, 21:38 · Roen (Mokonaka)
+[Citation de: Marsue le Mer 17 Déc 2008, 20:48]
+
+> Mais c'est génial ! Je rêve, l'event est à peine commencé !
+
+> Pour les suggestions, oui y'en a toujours .
+
+> Si y'a moyen je verrais bien le fond mauve de l'event, et puis un peu de couleur dans les titres (total, lancées, reçues, etc...), et puis je verrais bien le total en bas.
+
+> Sinon je ne vois pas la colonne bilan en entier, c'est normal ? C'est ptet parce que j'ai 3 colonnes de gadgets ?
+
+> En tout cas, bravo et merci, c'est trop fort !
+
+Je vais voir pour les couleurs, c'est toujours possible, je peux meme faire differents sets de couleurs selectionnables.
+Le total je l'ai mis en haut parcequ'une fois qu'on uura plein de ligne faudrait scroller 2 heures pour le voir en bas.
+Si tu as 3 colonnes sur une base résolution, je crois que le minimum de largeur annoncé par google est 200px, et j'ai du tabler sur 250 en largeur, je tenterais de réduire les polices, c'est vrai que dans la précipitation j'ai zappé pas mal de règles , je remettrais d'aplomb petit à petit.
+
+--- #14 · msg616396 · Mer 17 Déc 2008, 22:31 · cat17 (Shaolanana - 1 avertissement non respect des règles de nowel)
+j'aimerai savoir comment s'appelle le gadget dans igoogle pour le rajouter a ma page perso - merci
+
+--- #15 · msg616451 · Mer 17 Déc 2008, 23:40 · Rigoletta (Phi-Karaho)
+[Citation de: Angelstar le Mer 17 Déc 2008, 20:57]
+
+> [Citation de: Angie le Mer 17 Déc 2008, 17:48]
+
+> > ça me dit "identifiant invalide" ^^
+
+> j'ai le même problème également, j'aurai été curieux de voir ça
+
+Même chose pour moi et ce, pour mes 4 perso.
+
+--- #16 · msg616457 · Mer 17 Déc 2008, 23:48 · Rigoletta (Phi-Karaho)
+Oups, je mettais mon pseudo à la place de ID.
+
+Pour ceux qui ont le même problème, allez voir dans votre profil à côté de votre pseudo, il y a un numéro.
+
+Tout fonctionne bien maintenant.
+
+Merci pour l'outil
+
+--- #17 · msg616462 · Mer 17 Déc 2008, 23:54 · Marsue (Moko Miss Archipel)
+Ah oui tiens ça me fait penser que j'ai oublié une suggestion tout à l'heure : il faudrait remplacer "identifiant" par "n° ID", je pense qu'on serait moins paumé, car moi aussi j'ai hésité.
+
+--- #18 · msg616556 · Jeu 18 Déc 2008, 09:41 · El Pompistador (Développeur Java)
+Je ne vois pas trop pourquoi tu demande le pseudo et pas uniquement le n° d'identifiant étant donné que le xml contient le pseudo du joueur correspondant à l'ID ...
+
+--- #19 · msg616558 · Jeu 18 Déc 2008, 09:43 · Roen (Mokonaka)
+[Citation de: El Pompistador le Jeu 18 Déc 2008, 09:41]
+
+> Je ne vois pas trop pourquoi tu demande le pseudo et pas uniquement le n° d'identifiant étant donné que le xml contient le pseudo du joueur correspondant à l'ID ...
+
+Résidu d'un autre gadget que j'avais fais, qui m'a servit de canva, en effet, ici c'est inutile et je vais le supprimer.
+
+--- #20 · msg616559 · Jeu 18 Déc 2008, 09:49 · El Pompistador (Développeur Java)
+Ok je me tais alors
+
+--- #21 · msg616598 · Jeu 18 Déc 2008, 11:22 · Angelstar (Grand stratéguerre de l'archipel)
+ça fonctionne correctement chez moi, très sympa cet outils
+
+--- #22 · msg616619 · Jeu 18 Déc 2008, 11:59 · sanco (Phi-Karaho)
+Ca marche nickel ! C'est cool ça
+
+--- #23 · msg616785 · Jeu 18 Déc 2008, 16:19 · Flashe85 (Mokonahiné - Team CII)
+petite suggestion :
+
+Peux tu ajouter un tri sur les joueurs selon le nombre de fois qu'ils nous ont eu et le nombre de fois qu'on les a touché, toujours en séparant les 2 situations
+
+--- #24 · msg616789 · Jeu 18 Déc 2008, 16:28 · lutine28 (Melanahbrico)
+Trop bien !
+Merci !
+
+--- #25 · msg616793 · Jeu 18 Déc 2008, 16:33 · Bigbentem (Mister Inaho)
+Est-il envisageable de trier les noms par ordre alpha ??
+
+--- #26 · msg616832 · Jeu 18 Déc 2008, 17:31 · guigour76 (Mu-Karaho)
+Mince moi je le trouve pas le n°ID
+
+--- #27 · msg616833 · Jeu 18 Déc 2008, 17:32 · Marsue (Moko Miss Archipel)
+Sur le jeu dans profil, en haut tu as ton pseudo et à côté l'ID.
+
+--- #28 · msg616837 · Jeu 18 Déc 2008, 17:39 · guigour76 (Mu-Karaho)
+J'ai honte mais je vois pas
+
+--- #29 · msg616842 · Jeu 18 Déc 2008, 17:43 · Flashe85 (Mokonahiné - Team CII)
+Bah dans le menu en haut du jeu, tu vas dans profil, y'a ton numéro de jeu à coté de ton pseudo
+
+--- #30 · msg616843 · Jeu 18 Déc 2008, 17:43 · Marsue (Moko Miss Archipel)
+C'est un numéro à 5 ou 6 chiffres hein.
+
+--- #31 · msg616845 · Jeu 18 Déc 2008, 17:45 · guigour76 (Mu-Karaho)
+Ah ca doit etre celui inscrit à la fin de ma bannière pour les boules de neiges
+
+--- #32 · msg616846 · Jeu 18 Déc 2008, 17:47 · Flashe85 (Mokonahiné - Team CII)
+c'est cela même
+
+--- #33 · msg616847 · Jeu 18 Déc 2008, 17:49 · Marsue (Moko Miss Archipel)
+Euh oui aussi sinon !
+
+--- #34 · msg617099 · Ven 19 Déc 2008, 08:31 · caro7550
+ça marche super!! Merci beaucoup
+
+Sinon,moi aussi, je ne vois pas bien la dernière colonne mais ça ne gêne vraiment pas.
+Par contre, j'ai eu El Pompistador et il n'apparait pas...moi qui voulais imprimer et afficher mon tableau de chasse!!...
+
+--- #35 · msg617119 · Ven 19 Déc 2008, 10:06 · guigour76 (Mu-Karaho)
+Oui c'est vrai il me manque également tous les membres du staaf
+
+--- #36 · msg617123 · Ven 19 Déc 2008, 10:14 · El Pompistador (Développeur Java)
+[]
+
+> Sinon,moi aussi, je ne vois pas bien la dernière colonne mais ça ne gêne vraiment pas.
+> Par contre, j'ai eu El Pompistador et il n'apparait pas...moi qui voulais imprimer et afficher mon tableau de chasse!!... Langue Lol
+
+T'inkiète pas, tu auras un signe distinctif quand tu aura touché tous les devs...
+
+--- #37 · msg617130 · Ven 19 Déc 2008, 10:23 · maya97 (Inahoderi)
+Très sympa de voir qui essaye de vous transformer en bonhomme bonnefemme de neige.
+
+--- #38 · msg617144 · Ven 19 Déc 2008, 10:45 · caro7550
+[Citation de: El Pompistador le Ven 19 Déc 2008, 10:14]
+
+> []
+
+> > Sinon,moi aussi, je ne vois pas bien la dernière colonne mais ça ne gêne vraiment pas.
+> > Par contre, j'ai eu El Pompistador et il n'apparait pas...moi qui voulais imprimer et afficher mon tableau de chasse!!... Langue Lol
+
+> T'inkiète pas, tu auras un signe distinctif quand tu aura touché tous les devs...
+
+Je ne m'inquiètes pas car j'ai eu mes sucres d'orge...mais je ne pourrais pas fanfaronner....lol
+Je voulais juste faire avance le schmilblick!
+
+--- #39 · msg617283 · Ven 19 Déc 2008, 15:13 · Roen (Mokonaka)
+Grosse mise à jour, dans l'optique de l'élargissement futur aux nouveau xml, j'ai refais complètement le gadget.
+
+Il contient maintenant une barre de menu en haut pour naviguer entre les différentes infos (bon forcement comme on a que le xml de nowel pour l'instant ça se voit pas trop.
+Le premier menu permet à ceux qui ont plusieurs personnage de naviguer entre eux, il vous suffit pour cela de saisir vos différents numéro id (limités à 5) dans les paramètres du gadget (si vous n'entrez qu'un numéro, vous n'aurez pas ce menu).
+
+Pour avoir la nouvelle version (qui sera definitive, on changera plus d'adresse), vous devez réinstaller le gadget depuisce lien [http://www.google.com/ig/adde?source=atgs&moduleurl=650km.xade-fr.com/gadget650km.xml]
+
+--- #40 · msg617293 · Ven 19 Déc 2008, 15:32 · Flashe85 (Mokonahiné - Team CII)
+J'ai rentré les identifiants de 2 persos et l'affichage de la liste est le même pour les deux comptes
+
+Sinon, c'est cool qu'on puisse mettre plusieurs persos
+
+--- #41 · msg617294 · Ven 19 Déc 2008, 15:35 · Syl (Miss Inaho)
+J'ai un petit souci...j'ai installé et rentré les 2 n° ID mais ça reste bloqué sur le 1er ! J'essaye de passer de l'un à l'autre mais non...Et pourtant, j'ai les 2 noms et ça me dit "Vous verrez maintenant les informations de ****"
+
+Edit : Même souci que Flashy alors !
+
+--- #42 · msg617296 · Ven 19 Déc 2008, 15:37 · Flashe85 (Mokonahiné - Team CII)
+Je t'ai grillé Syl
+
+En tout cas, Roen, bravo car ton outil est super pratique pour savoir qui ne nous aime pas
+
+--- #43 · msg617304 · Ven 19 Déc 2008, 15:49 · Roen (Mokonaka)
+Je regarde ce qui va pas avec les pseudos.
+Ca doit marcher maintenant, voila ce que c'est d'appeller une varialbe usserID d'un côté et ID de l'autre.
+
+--- #44 · msg617307 · Ven 19 Déc 2008, 15:57 · Syl (Miss Inaho)
+Génial ! ça marche ["voila ce que c'est d'appeller une varialbe usserID d'un côté et ID de l'autre" en chinois ça ne serait pas pire question compréhension ]
+
+Merci beaucoup-beaucoup
+
+--- #45 · msg617310 · Ven 19 Déc 2008, 16:00 · Flashe85 (Mokonahiné - Team CII)
+et oui forcément, les noms de variables, c'est un peu chiant à gérer des fois (moi, j'ai compris Syl )
+
+Par contre, sur mes 2 persos, sur la 1ere ligne, ils ont quelqu'un qui ne les a ni attaqué ni été attaqué
+
+Donc, y'a le nom et 3 zéros derrière
+Bizarre
+
+--- #46 · msg617319 · Ven 19 Déc 2008, 16:11 · Roen (Mokonaka)
+[Citation de: Flashe85 le Ven 19 Déc 2008, 16:00]
+
+> Par contre, sur mes 2 persos, sur la 1ere ligne, ils ont quelqu'un qui ne les a ni attaqué ni été attaqué
+
+> Donc, y'a le nom et 3 zéros derrière
+> Bizarre
+
+Ca c'est parce que je suis un boulet.
+C'est corrigé.
+
+--- #47 · msg617321 · Ven 19 Déc 2008, 16:14 · Flashe85 (Mokonahiné - Team CII)
+Mais non mais non
+
+Merci du boulot fait en tout cas
+
+--- #48 · msg617717 · Sam 20 Déc 2008, 13:38 · Orq64 (Inahoori)
+Juste une petite chose pas gênante pour moi, mais bon, je signale.
+
+J'ai entré de tête mon numéro d'identifiant et malgré mon erreur (d'un chiffre au milieu seulement ), mon tableau de chasse s'est affiché.
+
+Sinon, un rangement alphabétique serait pas mal non plus.
+
+Bravo en tout cas au concepteur de cet outil !
+
+--- #49 · msg617724 · Sam 20 Déc 2008, 13:50 · Roen (Mokonaka)
+[Citation de: Orq64 le Sam 20 Déc 2008, 13:38]
+
+> J'ai entré de tête mon numéro d'identifiant et malgré mon erreur (d'un chiffre au milieu seulement ), mon tableau de chasse s'est affiché.
+
+Je pense que tu as eu le classement d'un autre joueur.
+
+--- #50 · msg617743 · Sam 20 Déc 2008, 14:14 · Orq64 (Inahoori)
+J'y ai pensé, mais ça ressemblait plus qu'étrangement à mon tableau personnel. Je suis quasiment sûr que c'était le bon.
+Je l'avais déjà feuilleté plusieurs fois auparavant et je me souviens de la plupart des joueurs que j'ai touchés. Et une joueuse m'a dit m'avoir atteint 3 fois, ce qui correspondait également.
+
+--- #51 · msg618397 · Dim 21 Déc 2008, 20:53 · El Pompistador (Développeur Java)
+[]
+
+> (bon forcement comme on a que le xml de nowel pour l'instant ça se voit pas trop.
+
+T'inquiète pas Roen, on planche sur la suite...
+
+Un grand bravo pour ton travail !

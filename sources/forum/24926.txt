@@ -1,0 +1,54 @@
+# Le Chat est-il malade ?
+
+forum: Tchat & Quizz
+source: http://forum.650km.com/index.php?topic=24926.0
+messages: 9 (captures lues : 1)
+
+--- #0 · msg376611 · Mar 22 Jan 2008, 13:55 · titSarthoise (Shaolanana)
+Je n'arrive pas à me connecter au chat aujourd'hui, ni par mIRC ni par l'applet java... Tous deux me disent un truc du genre " * Unable to connect to server (Connection timed out)". C'est moi qui ai un problème, ou est-ce généralisé ?
+
+(EDIT : au fait, j'ai essayé, je me connecte sans problèmes à d'autres serveurs que FrancoChat)
+
+--- #1 · msg376619 · Mar 22 Jan 2008, 13:58 · caCtus (Miss Shaolan)
+Tsss toi tu ne lis pas le Mode d'Emploi.
+
+/server 91.121.31.153
+
+Ca devrait suffire.
+
+--- #2 · msg376624 · Mar 22 Jan 2008, 14:01 · titSarthoise (Shaolanana)
+Euh, possible
+
+Mais j'ai rien changé de ce que je fais d'habitude, et le mode d'emploi ne m'a pas l'air d'avoir changé depuis hier, alors du coup...
+
+Bref, ces histoires informatiques me dépassent. Merci je teste desuite
+
+--- #3 · msg376631 · Mar 22 Jan 2008, 14:03 · caCtus (Miss Shaolan)
+C'est général, j'pense que le serveur sur lequel tu te connectes d'habitude (qui doit être le même que pour moi) a planté. Ctte adresse fonctionne quasiment tout le temps, je la garde toujours de côté au cas où. ^^
+
+--- #4 · msg376703 · Mar 22 Jan 2008, 14:47 · Batguy (Shaolanom)
+moi non plus j'y arrive pas !
+
+helppppppppppppp please !
+
+--- #5 · msg376726 · Mar 22 Jan 2008, 15:12 · caCtus (Miss Shaolan)
+[Citation de: caCtus le Mar 22 Jan 2008, 13:58]
+
+> Tsss toi tu ne lis pas le Mode d'Emploi.
+
+> /server 91.121.31.153
+
+> Ca devrait suffire.
+
+Ca donne quoi?
+
+--- #6 · msg376729 · Mar 22 Jan 2008, 15:21 · Batguy (Shaolanom)
+je le rentre où ca => /server 91.121.31.153
+
+dsl y a desfois je suis une quiche en informatique et là en loccurence je ne sais pas comment faire
+
+--- #7 · msg376731 · Mar 22 Jan 2008, 15:23 · caCtus (Miss Shaolan)
+Là où tu écris pour parler sur le Tchat en temps normal.
+
+--- #8 · msg376735 · Mar 22 Jan 2008, 15:29 · Batguy (Shaolanom)
+merci bcp cactus, ca fonctionne

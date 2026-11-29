@@ -1,0 +1,299 @@
+# login ou mot de passe incorrect
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=31762.0
+messages: 44 (captures lues : 1)
+
+--- #0 · msg440712 · Lun 07 Avr 2008, 18:19 · juliedesprés (Shaolanana)
+bonjour,
+voila, je cherche à me connnecter sur 650km avec mon mot de passe habituel, et rien, le site ne me reconnait plus (login ou mot de passe incorrect), alors je me fais envoyer un nouveau mot de passe par mail, je retente une connexion avec le numéro envoyé, et toujours rien.
+Donc voila, à trois reprises j'ai fait cette manip... et je ne parviens pas à me connecter au site aujourd'hui...
+help!!! mon pseudo dans le jeu : juliedesprés
+ps : ça m'était déjà arrivé une fois il y a quelques mois mais ça s'était réglé tout seul.
+
+--- #1 · msg440757 · Lun 07 Avr 2008, 18:45 · mat.duf (Inahoori)
+retape tout, réessaye si ça ne marche toujours pas vide le cache et retape et si ça marche toujours pas reviens nous le dire.
+
+--- #2 · msg440768 · Lun 07 Avr 2008, 18:55 · juliedesprés (Shaolanana)
+bon, y a vraiment un soucis, j'ai tout retapé : rien
+puis j'ai vidé le cache et retapé : rien
+j'ai tout eteint, j'ai rallumé et tout retapé : rien...
+snifff...
+
+--- #3 · msg440788 · Lun 07 Avr 2008, 19:12 · kikigui (Shaolanom)
+idem sur le compte de mon fils, impossible de se loger (pseudo : guiguiocé)
+
+merci pour lui
+
+--- #4 · msg440804 · Lun 07 Avr 2008, 19:20 · bouz (Inahoderi)
+bonjour,
+avec mon personnage Krakanax sur shaolan, j'arrive à me connecter. mais sur l'onglet jouer, j'ai une erreur c'est produite..... si je clique sur la carte j'ai la même page qui s'affiche ds la nouvelle fenetre
+j'accède aux onglets amis messagerie ......
+j'ai vider les caches mais rien n'y fait
+au secours
+
+--- #5 · msg440807 · Lun 07 Avr 2008, 19:23 · mat.duf (Inahoori)
+peut-être des effets secondaires de la maintenance.
+
+--- #6 · msg440879 · Lun 07 Avr 2008, 20:12 · eugenie31
+meme probleme que vous les amis, c'est pas cool
+je viens de regarder sur le forum et des personnes perdent leur perso en supprimant d'autres comptes
+je sais pas pour vous mais moi j'ai rien supprimé mais plutot ouvert un nouveau compte, alors...
+je sais pas si il y a un rapport. en tout cas les comptes paraissent définitivement perdu, snifff
+pour info j'ai aussi essayé de me renvoyer plusieurs fois un mot de passe mais rien y fait
+et biensur c'est le perso le plus avancé qui fonctionne plus
+bon, il n'y a plus qu'à esperer qu'une solution soit trouvée
+
+--- #7 · msg440950 · Lun 07 Avr 2008, 21:04 · juliedesprés (Shaolanana)
+j'avais lu des post sur le probleme d'avoir plusieurs comptes en effet...
+sauf que moi, je n'en ai qu'un...
+enfin maintenant je n'en ai peut etre plus du tout, et c'est bête, parce que je venais d'arriver au niveau 30!!
+
+--- #8 · msg440997 · Lun 07 Avr 2008, 21:47 · Myraël (Inahoderi)
+je n'ai qu'un compte et impossible aussi de me connecter
+
+j'ai demandé un nouveau mot de passe, vider les caches, redemander un autre mot de passe et toujours rien
+
+mon pseudo est Myraël
+
+--- #9 · msg441045 · Lun 07 Avr 2008, 22:30 · Ilhytze
+Bonjour! Cela m'a fait la même chose que vous, impossible de me connecter! J'ai alors demandé un autre mot de passe et je me suis rendu compte que mon pseudo avait changer d'écriture: c'est devenu IlhytzÃ© au lieu de Ilhytze. En mettant mon pseudo avec la nouvelle écriture j'ai réussi à me connecter. Vérifier vous aussi que l'écriture n'a pas changée, cela viens ptre de là?
+Mais maintenant j'ai un autre problème c'est que le site refuse que je change mon mot de passe, il y a d'écrit :
+Erreur
+* Failed to convert property value of type [java.lang.String] to required type [int] for property pays; nested exception is java.lang.NumberFormatException: For input string: ""
+
+Si quelqu'un à une idée? merci d'avance
+
+--- #10 · msg441051 · Lun 07 Avr 2008, 22:32 · ocean27 (Inahoori)
+j'ai fait la même chose que Myraël.
+Mais, es-que les accents pourraient poser problème?
+(mon spodo: océan27)
+
+--- #11 · msg441060 · Lun 07 Avr 2008, 22:37 · mélina33
+help!!!!!!!!!!!!!!... idem pour moi....c'est après le problème de maintenance de cet aprem que plus moyen d'accéder au site..(login ou mot de passe incorrect) ....j'ai aussi retenté l'envoi de nouveaux mots de passe par 2 fois mais la connection ne se fait toujours pas....Pouvez vous nous dire si nos comptes sont perdus ( j'espère vraiment que non!!!) ou s'il y a moyen de réparer le problème ( ) (mon login dans le jeu est mélina33).
+En vous remerciant infiniment par avance...bonne continuation à tous
+
+--- #12 · msg441062 · Lun 07 Avr 2008, 22:39 · Boécia (Inahoderi)
+quitte à faire redondant, moi aussi j'ai un problème de connexion depuis tout à l'heure. Mon pseudo est Boécia. J'ai moi aussi tenté le coup du nouveau mot de passe, deux fois, mais rien n'y fait
+
+est-ce vraiment possible que le compte ait été supprimé?
+
+si il y avait moyen, comme pour tous les autres, de débloquer mon compte, ce serait cool (surtout que je devais passer niveau 39 aujourd'hui ).
+
+merci!
+
+--- #13 · msg441066 · Lun 07 Avr 2008, 22:42 · mat.duf (Inahoori)
+faudrait qu'un modo passe ici pour dire si c'est suite à la maintenance.
+
+--- #14 · msg441168 · Lun 07 Avr 2008, 23:58 · mélina33
+[Citation de: Boécia le Lun 07 Avr 2008, 22:39]
+
+> quitte à faire redondant, moi aussi j'ai un problème de connexion depuis tout à l'heure. Mon pseudo est Boécia. J'ai moi aussi tenté le coup du nouveau mot de passe, deux fois, mais rien n'y fait..
+
+perso j'ai déjà eu à faire à un bug technique et yapadesouci a bien eu besoin de chacun des pseudo car les comptes ne pouvaient être réparés qu'au cas par cas donc si c'est le cas ici on est bien obligé de se faire connaître si l'on veux espérer voir quelqu'un nous venir en aide puisque si c'était général tout le monde serait concerné ce qui n'est pas le cas (j'ai un perso qui fonctionne toujours) donc pas de soucis à être redondant...(en tout cas à défaut d'avoir une explication définitive des modos !!!)
+
+--- #15 · msg441335 · Mar 08 Avr 2008, 09:32 · circée (Melanahbrico)
+[Citation de: mélina33 le Lun 07 Avr 2008, 23:58]
+
+> perso j'ai déjà eu à faire à un bug technique et yapadesouci a bien eu besoin de chacun des pseudo car les comptes ne pouvaient être réparés qu'au cas par cas donc si c'est le cas ici on est bien obligé de se faire connaître
+
+juste un ptit message pour dire que j'ai le même bug donc si faut se signaler au cas par cas, bah c'est fait
+
+merci et bon courage !!
+
+--- #16 · msg441339 · Mar 08 Avr 2008, 09:39 · juliedesprés (Shaolanana)
+Re bonjour à tous !!!
+grâce à l'astuce de Ilhytze (en remplaçant juliedesprés par juliedesprÃ©s) j'ai enfin réussi à me connecter.
+Il s'agirait donc bien d'un bug de connexion pour les pseudo qui ont des accents.
+J'ai donc pu retrouver mon ptit naufragé quasi mort de faim, mais y a quand même un ptit bug à résoudre. bon courage à tous
+
+--- #17 · msg441345 · Mar 08 Avr 2008, 09:51 · sophie2808
+bonjour a tous!!
+je suis une nouvelle venue sur le cite et moi mon probleme differe legerement du votre :impossible d'entrer dans le jeu le cite est en maintenance depuis hier et apparement j'ai l'impression qu'il n'y a que moi et que les autres joueurs arrive finalement a se connecter malgré quelques soucis d'identifiant.que faut il faire?
+
+--- #18 · msg441353 · Mar 08 Avr 2008, 09:54 · Maddi (Phi-Karaho)
+Essaye de vider tes cache et cooki (tu trouveras comment faire dans le grimoire dans ma signature) ou de faire un refreech forcer
+ctrl + F5
+
+--- #19 · msg441436 · Mar 08 Avr 2008, 11:13 · kikigui (Shaolanom)
+quelqu'un pourrait nous confirmer que le problème des comptes avec accents va être résolu ?? A l'heure du post, c'est toujours impossible de se connecter.
+
+merci par avance
+
+--- #20 · msg441465 · Mar 08 Avr 2008, 11:38 · mélina33
+[Citation de: Ilhytze le Lun 07 Avr 2008, 22:30]
+
+> Bonjour! Cela m'a fait la même chose que vous, impossible de me connecter! J'ai alors demandé un autre mot de passe et je me suis rendu compte que mon pseudo avait changer d'écriture: c'est devenu IlhytzÃ© au lieu de Ilhytze. En mettant mon pseudo avec la nouvelle écriture j'ai réussi à me connecter.
+
+[Citation de: juliedesprés le Mar 08 Avr 2008, 09:39]
+
+> Re bonjour à tous !!!
+> grâce à l'astuce de Ilhytze (en remplaçant juliedesprés par juliedesprÃ©s) j'ai enfin réussi à me connecter.
+> Il s'agirait donc bien d'un bug de connexion pour les pseudo qui ont des accents.
+> J'ai donc pu retrouver mon ptit naufragé quasi mort de faim, mais y a quand même un ptit bug à résoudre. bon courage à tous
+
+ok pour l'info ça a aussi fonctionné pour moi aussi en remplaçant mélina33 par mÃ©lina33. Donc je confirme le problème d'accent remplacé par les caractères spéciaux.
+Merci beaucoup à tous pour l'entraide c'est cool de revenir sur le forum quand les soluces sont trouvées perso pour en faire profiter les autres.....bonne continuation
+
+--- #21 · msg441468 · Mar 08 Avr 2008, 11:40 · baptistou
+moi aussi je n'ai plus du tout accés à un de mes comptes le pseudo: tuné , j'aimerais savoir moi aussi ou ça en est , s'il est supprimé ou non , j'ai moi aussi tout essayé pour que ça marche.
+merci d'avance et à bientot.
+
+--- #22 · msg441526 · Mar 08 Avr 2008, 12:23 · Myraël (Inahoderi)
+j'ai essayé plusieurs fois avec MyraÃ©l et ça ne fonctionne pas
+
+--- #23 · msg441535 · Mar 08 Avr 2008, 12:32 · Ilhytze
+Tu as essayé avec MyrÃ©l?
+
+--- #24 · msg441537 · Mar 08 Avr 2008, 12:34 · skara
+Je pense que c'est normal, le Ã© correspond au é dans le langage informatique utilisé (je ne sais pas lequel)
+
+le ë correspond surement à un autre code.
+
+Il suffit de le trouver (mais je ne sais pas où)
+
+Essaye peut-être avec Ã< à la place du ë mais je ne suis pas sure que ça soit le bon code
+
+--- #25 · msg441544 · Mar 08 Avr 2008, 12:43 · Athéna29
+Bon ben j'ai aussi eu la maudite idée de mettre un accent dans mon login (Athéna29) et j'ai donc le même pbm. J'ai réussi à l'instant à me connecter avec vos conseils mais j'aimerais bien récupérer mon "é"!!
+
+--- #26 · msg441550 · Mar 08 Avr 2008, 12:52 · skara
+ah voilà je pense avoir trouvé la liste des code ça doit être une histoire d'UTF8 :
+
+Ã§ = ç
+Ã© = é
+Ã¨ = è
+Ãª = ê
+Ã« = ë
+ÃŠ = Ê
+Ã‹ = Ë
+Ã® = î
+Ã¯ = ï
+Ã¬ = ì
+ÃŽ = Î
+Ã² = ò
+Ã´ = ô
+Ã¶ = ö
+Ãµ = õ
+Ã³ = ó
+Ã¸ = ø
+Ã” = Ô
+Ã– = Ö
+Ã = à
+Ã¢ = â
+Ã¤ = ä
+Ã¥ = å
+Ã‚ = Â
+Ã„ = Ä
+Ã¹ = u
+Ã» = û
+Ã¼ = ü
+Ã› = Û
+Ãœ = Ü
+Ã² = ñ
+Ã± = ñ
+
+--- #27 · msg441587 · Mar 08 Avr 2008, 13:27 · baptistou
+en effet , il faut changer le lettre avec l'accent par Ã© , merci beaucoup pour votre système , c'est super d'avoir trouvé une solution . bon jeu
+
+--- #28 · msg441747 · Mar 08 Avr 2008, 15:41 · hagard (Inahoori)
+Hello !!!
+
+Bon ben j'ai tout essayé avec mon login "Hagärd du Nörd"
+en remplaçant les lettres avec accent par les autres
+en demandant un nouveau mot de passe : rien n'y fait,
+Malheureusement toujours bloqué !!!!
+
+Bouuuuuuhooouuuuhhhh
+
+Fait' quelque chose !!!!
+
+--- #29 · msg441761 · Mar 08 Avr 2008, 15:50 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Bonjour,
+
+en effet suite à la maintenance d'hier il y a eu quelques difficultés avec l'encodage. Nous travaillons sur le problème.
+
+Merci de votre patience.
+
+--- #30 · msg441774 · Mar 08 Avr 2008, 16:01 · caCtus (Miss Shaolan)
+J'ai un personnage nommé Ismaëlle, et aucun problème d'accent chez moi... ce n'est donc pas général, étonnant. Oô
+
+--- #31 · msg441775 · Mar 08 Avr 2008, 16:06 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Ce ne serait pas drôle si c'était général !
+
+--- #32 · msg441888 · Mar 08 Avr 2008, 18:04 · mélina33
+Une petite précision pour tous ceux qui comme moi sont inscrits à la cabane des troqueurs et qui connaissent en ce moment le problème d'encodage.
+
+Comme vous le savez votre login dans le jeu est étroitement lié avec les copier/coller que font vos amis dans leur liste. Donc avec le soucis actuel ne vous attendez pas à recevoir des trocs de qui que ce soit puisque vous apparaissez désormais comme étant non inscrits.
+
+Je m'explique : en ce moment mon pseudo est devenu mÃ©lina33 au lieu de mélina33 donc lorsque mes amis m'enregistrent dans leur liste à la cabane en faisant un copier/coller, et bien c'est mA©lina33 qui apparaît (oui là bas aussi problème de reconnaissance de certains accents donc le ~ saute en plus ).
+
+Résultat : vu que mon inscription à la cabane s'est faite avec le login melina33, je n'apparais pas en gras souligné comme les inscrits et lorsque mes amis cliquent la fonction recherche je ne risque pas d'être compatible avec eux pour les échanges puisque inconnue...logique!!
+
+Donc soit le problème d'encodage est provisoire auquel cas patience, car même si les gens ne troquent pas avec vous, vous êtes néanmoins tout à fait aptes à effectuer les vôtres.
+
+Par contre si vous receviez des tas de propositions de trocs chaque jour et que ce bug passager vous lèse dans vos échanges rien de vous empêche de créer un nouveau pseudo à la cabane tel qu'il apparaît dorénavant (n'hésitez pas à demander confirmation à vos amis pour vérifier l'orthographe telle qu'elle est dans leur liste pour être sûr) de manière à rester toujours visible avec les ressources que vous recherchez.
+
+Voili c'était juste un petit conseil des fois où ça perdure un peu dans le temps, et j'espère avoir été assez claire...sur ce bonne continuation à tous
+
+La cabane des troqueurs : http://cjabet.free.fr/trocs/
+
+--- #33 · msg441897 · Mar 08 Avr 2008, 18:13 · micfred (Inahoori)
+Reçu 5 sur 5 et là, c'est forgeard qui te le dit
+
+--- #34 · msg442495 · Mer 09 Avr 2008, 11:19 · hagard (Inahoori)
+Bonjour,
+histoire de faire remonter un peu le sujet, qu'il soit po oublié !
+Vu que le Bug, n'a pas été inscrit comme (A traiter)
+et que le moyen de le contourner ne marche pas chez moi
+Cela ne me dérangerais pas si vous enleviez les accents de mon login
+"Hagärd du Nörd" si ça vous arrange !!
+Pas de prob je serais patient !!
+
+Bon Courage à toute l'équipe !!!
+
+--- #35 · msg442664 · Mer 09 Avr 2008, 15:43 · Tourix (Élu plus belle paire de fesses 2008)
+sauf erreur de ma part, c'est réparé
+
+--- #36 · msg442713 · Mer 09 Avr 2008, 16:35 · hagard (Inahoori)
+Rebonjour !
+
+Désolé de vous ennuyé avec ça, mais pour ma part, ça n'a pas l'air d'être réparé,
+j'ai essayé avec toutes les combinaisons possibles d'après mon login original : "Hagärd du Nörd",
+tel que, sans les accent : Hagard du Nord, avec les signe de remplacement : HagÃ¤rd du Nörd - HagÃ¤rd du NÃ¶rd, en redemandant un nouveau mot de passe, rien n'y fait, cela ne marche pas !!
+
+D'ailleurs dans le mail de nouveau mot de passe, il apparait ceci :
+"Voici votre nouveau mot de passe : Login: Hag�?rd du Nörd..."
+Mon login a donc toujours l'air d'être défectueux !
+
+Merci
+
+--- #37 · msg442738 · Mer 09 Avr 2008, 17:10 · Tourix (Élu plus belle paire de fesses 2008)
+je t'ai remis Hagärd du Nörd
+
+--- #38 · msg442744 · Mer 09 Avr 2008, 17:21 · hagard (Inahoori)
+MERCI BEAUCOUP
+CA MARCHE !
+Géant ! génial ! Super !!
+
+--- #39 · msg442802 · Mer 09 Avr 2008, 18:30 · Athéna29
+Et heu pour nous alors c'est réparé ou pas ?
+
+--- #40 · msg442940 · Mer 09 Avr 2008, 21:23 · caCtus (Miss Shaolan)
+[Citation de: Tourix le Mer 09 Avr 2008, 15:43]
+
+> sauf erreur de ma part, c'est réparé
+
+Teste donc, et viens signaler ici si le problème existe toujours.
+
+--- #41 · msg443030 · Mer 09 Avr 2008, 22:47 · eugenie31
+et re
+voilà mon login comportant bien un é ça doit etre le meme probleme et donc la meme solution
+mais tant pis si je dois passer pour une inculte mais j'arrive bien à faire le Ã mais pas le c dans le cercle
+je le vois pas sur le clavier Help
+
+--- #42 · msg443032 · Mer 09 Avr 2008, 22:48 · Zeery (Inahoderi)
+Je ne sais pas non plus mais le copier-coller est ton ami.
+
+--- #43 · msg443071 · Mer 09 Avr 2008, 23:21 · caCtus (Miss Shaolan)
+Enfonce la touche "Alt", en la conservant enfoncée, tape "184", puis relâche tout.

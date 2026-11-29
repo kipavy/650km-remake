@@ -1,0 +1,1560 @@
+# [649km] - Le jeu - partie 16
+
+forum: 649km
+source: http://forum.650km.com/index.php?topic=63707.0
+messages: 172 (captures lues : 5)
+
+--- #0 · msg808121 · Mar 13 Avr 2010, 11:47 · Mrpolins (Mister Archipel)
+Partie 16
+
+Calendrier des journées
+[Citer]
+- jour 1: mardi 13/04 - dé=4
+- jour 2: mercredi 14/04 à 5h30 - dé=1
+- jour 3: jeudi 15/04 - dé=6
+- jour 4: vendredi16/04 à 9h09 - dé=2
+- jour 5: samedi 17/04 - dé=3
+- jour 6: dimanche 18/04 à 13h31 - dé=5
+- jour 7: lundi 19/04 - dé=2
+- jour 8: mardi 20/04 à 10h25 - dé=4
+- jour 9: mercredi 21/04 - dé=1
+- jour 10: jeudi 22/04 à 12h - dé=2
+- jour 11: vendredi 23/04 - dé=5
+- jour 12: samedi 24/04 à 14h48 - dé=3
+- jour 13: dimanche 25/04 - dé=6
+- jour 14: lundi 26/04 à 7h - dé=4
+- jour 15: mercredi 28/04 - dés=1+3
+
+Tableau des statuts
+[image http://img257.imageshack.us/img257/5905/sanstitreku7.jpg]
+
+Liste des joueurs
+[Citer]
+1- Moussanot - joueur 1
+2- missmariie - joueur 2
+3- rastaman69 - joueur 3
+4- dine72 - joueur 4
+5- xozaso - joueur 5
+6- shanti - joueur 6 gagnante au jour 15
+7- gaelfe - joueur 7
+8- john doe - joueur 8 éliminé au jour 14
+9- Cele31 - joueur 9
+10- Ouhlala - joueur 10 éliminé au jour 14
+11- Maybe - joueur 1
+
+Liste des Tâches
+[Citer]
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+-"0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+-"3.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"4.0.0" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+-"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+-"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+[Citer]
+Légende
+En rouge: Vous sortez du campement pour chercher de quoi manger
+En orange: Vous sortez du campement pour trouver un moyen de fuir cette île
+
+--- #1 · msg808367 · Mar 13 Avr 2010, 17:25 · Mrpolins (Mister Archipel)
+Il aura suffi d'un gros oiseau dans la carlingue pour bousiller ce bel avion, qui avait pourtant l'air costaud!
+
+Bref, au bout de quelques heures de trajet, vous vous retrouvez la joue collée contre le siège d'avant, dans une position derrière bien en arrière, l'élégance même quoi!
+
+L'avion fait un joli piquet et s'écrase sur une île...
+
+Plusieurs heures plus tard, vous n'êtes plus que 11 à être rescapés du crash. L'île semble déserte...
+
+Il va falloir s'activer pour survivre!!!
+
+--- #2 · msg808369 · Mar 13 Avr 2010, 17:25 · Mrpolins (Mister Archipel)
+Jour 1
+Dé=4
+
+--- #3 · msg808372 · Mar 13 Avr 2010, 17:29 · Cele31 (Shaolanana)
+J'avais pris un avion pour aller au Canada et profiter de la neige pour pratiquer toutes sortes de sports hivernales et me voila coincé avec des inconnus sur une île déserte, le seul avantage c'est qu'il fait beau.
+
+Je décide donc de chercher à manger, c'est que j'ai faim moi et au passage je trouverais peut être des gens.
+
+Jour 1
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #4 · msg808379 · Mar 13 Avr 2010, 17:51 · john doe (Invité)
+- Oh my God ! Quel choc !
+Je constate que nous sommes très peu de survivants. Pas de blessures mortelles ni graves, tout le monde tient sur ses jambes.
+Maintenant il va falloir s'organiser pour se repérer, survivre et se signaler.
+Déjà une jeune femme qui répond au prénom de Cele prend l'initiative de cueillir quelques baies et de voir si l'ile est habitée.
+
+De mon coté , je pense qu'il est urgent de signaler notre position aux sauveteurs qui ne tarderont pas, je l'espère ...
+
+JOUR 1
+"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+--- #5 · msg808430 · Mar 13 Avr 2010, 18:43 · rastaman69
+Rastaman n'en revenait pas,a moitie comateux dans l'avion suite a tous ce qu'il avait fumer avant d'embarquer le voilà qu'il se réveillait sur la plage l'avion complètement déglinguer
+mais que c'était il donc passer,il lui fallait le temps de reprendre ces esprits
+
+Rasta allât au centre du village et pensa qu'il serais bon d'allumer un feu de camp pour la nuit,il avait entendu dire que quelqu'un étais déjà partis chercher des baies
+
+je m'occupe du feu pour manger ce soir,on auras déjà les baies et le feu et après je vais aller mater sur la plage pour voir si le feu de signalisation n'attire pas de bateau
+
+et rasta ramassa du bois sec et le frotta pendant de longue minutes avant que le feu ne prenne,ensuite éreinter par ce travail mais néanmoins satisfait de son exploit,il allât s'installer sur une des plus hautes dune et scruta l'horizon a la recherche d'un bateau
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #6 · msg808433 · Mar 13 Avr 2010, 18:49 · missmariie (Shaolanana)
+Bon pendant que les autres s'affairent moi je vais creuser une tombe parce que il y aura forcément quelqu'un a y mettre dedans.
+
+Jour 1-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #7 · msg808436 · Mar 13 Avr 2010, 18:54 · Ouhlala (Shaolanana)
+Je ne voulais pas prendre cet avion ! J'étais sûre que c'était une mauvaise idée...
+Voyager pour se changer les idées : et ben c'était réussit ! Me voilà coincer avec ces sauvages sur cette île...
+
+Je voudrais pas être pessimiste mais je sens que nous n'allons jamais survivre à 11... missmarie m'a devancée .....m'en fou tant pis, je vais donc de ce pas :
+
+Jour 1-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+Et n'oubliez pas de ramasser assez à manger pour tout le monde :rolleyes:
+
+--- #8 · msg808518 · Mar 13 Avr 2010, 20:33 · dine72 (Phi-Karaho)
+HRP : Il me semble que John Doe ne peut pas faire cette action après celle qu'il vient de faire donc au cas ou elle ne serait pas valable, je la récupère ???
+
+Quoi, encore un avion qui tombe? Mais je les choisis, mes vols! Pour la peine, je ne me mets pas au boulot de suite... J'en ai marre de me crasher!
+
+Je préfère aller :
+
+Jour 1
+"0.0.2" Piquer un roupillon à la plage :(CTO) > Apporte 0 PC
+
+Et si ça se passe bien, peut etre que je participerais à l'effort collectif
+
+Non, mais! Pourquoi mes avions tombent tous?
+
+--- #9 · msg808550 · Mar 13 Avr 2010, 21:40 · Gaelfe
+Un crash ! Comme c’est amusant ! Et cette île, cette plage, c’est si pittoresque…Sans parler de tous ces petits êtres qui s’agitent en vain autour de moi… Ne sont-ils pas adoraaables ?
+Oh et ce pauvre petit matou aux longues oreilles qui a l’air d’avoir faim …
+Heureusement une jeune dame de ma condition sait faire face à toutes sortes de situations.
+Je vais donc, avec élégance et distinction,
+
+JOUR 1
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #10 · msg808557 · Mar 13 Avr 2010, 21:56 · Shanti (Phi-Karaho)
+Petit à petit, shanti revient à elle et ouvre les yeux avec difficulté. Autour d'elle, c'est le chaos, il y a de la fumée, du feu !! "Faudra penser à éteindre le barbecue..."
+
+D'un seul coup, ses souvenirs lui reviennent en pleine tête. Un avion, un vol, une détonation comme si quelque chose était arraché à l'appareil, la panique des passagers, et puis l'interminable descente.
+
+En rassemblant toute l'énergie qui lui reste, shanti se lève péniblement et regarde aux alentours. Il y a des survivants... Des gens perdus comme elle qui errent dans ce paysage sauvage, certains qui guettent l'horizon avec une lueur d'espoir que quelqu'un vienne nous sortir de là, d'autres restent couchés par terre sans bouger, elle voit même une jeune femme creuser un trou... une tombe?
+
+D'autres personnes semblent plus optimistes et s'essaient à l'allumage d'un feu et tentent de trouver des baies sauvages. Shanti ne supporterait pas de rester là sans rien faire, elle se dit que la meilleure chose serait de faire comme eux et de trouver de la nourriture. Mais où?
+
+Du coin de l'oeil, shanti aperçoit un lapin blanc qui disparait dans la forêt. Sur un coup de tête, elle décide de le suivre et de tenter de lui parler
+
+Jour 1
+"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #11 · msg808574 · Mar 13 Avr 2010, 22:10 · maybe (Inahoderi)
+Ah berk de la poussière, vite il faut laver ce campement avant d'attraper des microbes !
+
+Jour 1 :
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #12 · msg808598 · Mar 13 Avr 2010, 22:57 · xozaso (Shaolanana)
+* clignement des yeux *
+
+... Un tronc ...
+
+* comate et se réveille soudainement *
+
+Un arbre ?
+
+* regarde tout autour d'elle *
+
+La jungle ! Tout autour d'elle, elle ne voit qu'arbres, lianes et tout autre sorte de végétaux. Elle qui s'était privée pendant deux longues années pour pouvoir partir étudier au Canada, voilà que quelques heures avant son but elle se retrouve dans une foret vierge. Rhaa, la poisse l'auras suivis jusqu'au bout .... au pas ! Peut-être allait t'elle pouvoir survivre là oû personne n'en ressort alors qu'elle a toujours tout loupée là oû tout le monde réussit.
+
+" Ouah ! Mais j'suis oû moi ? Oû est-ce que j'ai bien pue atterrir ? Un crash ! Il me manquée plus que ca ! Mais dans quelle galère j'me suis encore misse !!
+
+* tombe à genoux sur la sol, écrasant un litchi au passage, et se met à pleurer les larmes de son cerveau. *
+
+Peu à peu, je reprit mes esprits. Il étant tant de prendre une décision. Sur ce, je me mit à prier.
+
+[ Jour 1 ]
+[ -"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC ]
+
+--- #13 · msg808840 · Mer 14 Avr 2010, 12:35 · Ouhlala (Shaolanana)
+Déjà le jour 2 !
+
+Bon je suis bonne à rien ...m'en vais :
+
+JOUR 2
+-"0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #14 · msg808856 · Mer 14 Avr 2010, 12:54 · dine72 (Phi-Karaho)
+Pour me rattraper de ma mauvaise volonté d'hier, je décidai de
+
+Jour 2
+
+"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #15 · msg808858 · Mer 14 Avr 2010, 12:55 · john doe (Invité)
+Allez zou ça m'a tué de faire ce bûcher, aujourd'hui je glande :
+
+Jour 2
+"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #16 · msg808904 · Mer 14 Avr 2010, 13:38 · Shanti (Phi-Karaho)
+Hey ils sont au taquet tous ces survivants, surtout quand il s'agit de glandouiller ^^
+
+Shanti de son côté à récupéré suffisamment de forces pour se rendre réellement utile à la survie sur l'île. Chercher à manger? Oui, mais alors tant qu'à faire faut voir grand, très grand. Ni une, ni deux, elle décide d'aller
+
+Jour 2
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+Mais vu son manque d'expérience, il vaudrait mieux prendre des précautions, parce que oui, aller chasser seule en forêt peut être très dangereux. En prévoyance d'un accident presque certain, elle se met d'abord à
+
+Jour 2
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #17 · msg808959 · Mer 14 Avr 2010, 14:59 · missmariie (Shaolanana)
+A peine arriver sur cette île que je commence à m'ennuyer moi.
+Alors c'est décidé je pars chercher des gens avec qui je pourrais parlais!
+Et qui sait, peut-être qu'il m'aideront à partir d'ici
+
+jour 2-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #18 · msg809125 · Mer 14 Avr 2010, 18:30 · Gaelfe
+Ah deuxième jour...Voyons donc ce que mes charmants compagnons sont en train de faire pour que nous arrivions à survivre... Alors deux sont en train de se reposer...Bon...Une autre cueille des fraises... Bien...Ah, celle ci semble faire une promenade...Parfait...Et en voilà une qui part chasser l'ours à mains nues...
+
+Ah Mon Dieu, nous n'allons jamais nous en sortiiiirrr!!!!!
+JOUR 2
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #19 · msg809299 · Mer 14 Avr 2010, 21:05 · Moussanot (Disciple de Whakapapa)
+J'ai pas fait grand chose hier et j'y ai pris goût donc pourquoi changer, donc aujourd'hui je décide de :
+Jour 2
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #20 · msg809530 · Jeu 15 Avr 2010, 00:05 · dine72 (Phi-Karaho)
+Sur mon élan, je profitai pour :
+
+Jour 3
+
+"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #21 · msg809538 · Jeu 15 Avr 2010, 00:14 · Cele31 (Shaolanana)
+Jour 3
+
+La cueillette de baies et la recherche d'un population indigène m'avais beaucoup occupé et fatigué le premier jour. C'est pour cela que personne ne me vit le second jour, j'avais passé le journée à dormir. Enfin mon repos ne fut pas tranquille, tout un tas de bébêtes et de bruits l'ont dérangé. Je décidais de guetter un navire tellement j'étais horrifié par ces bestioles et je n'avais pas envie de finir dans le ventre d'une horrible bête.
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #22 · msg809549 · Jeu 15 Avr 2010, 00:35 · Ouhlala (Shaolanana)
+Jour 3
+J'étais sûre que nous étions en danger et après n'avoir rien fait les 1ers jours, cette fois j'allais aider la communauté :
+
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+
+--- #23 · msg809565 · Jeu 15 Avr 2010, 03:19 · xozaso (Shaolanana)
+" Je veux voir un visage d'homme ! Une ville ! Bordel ! Seigneur ! Je n'en peux plus de te supplier ! Et ceux depuis deux jours en plus. "
+
+Finalement prier n'amener à pas grand chose. Elle se sentit faible, très faible. Il fallait manger !!
+
+[ Jour 3 : ]
+
+[ "3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC ]
+
+--- #24 · msg809570 · Jeu 15 Avr 2010, 07:25 · Shanti (Phi-Karaho)
+Jour 3
+
+La chasse à l'ours de la veille fut éprouvante, après avoir suivi des traces pendant un long moment dans la forêt qui se sont avérées être les siennes, shanti a tout de même fini par attraper... une araignée matoutou. Ca n'a l'air de rien comme ça, mais c'est plein de gras, et grillée sur le feu, ça a un goût de marshmallow.
+
+Aujourd'hui du coup, c'est jour de repos. Shanti récupère le vieux bouquin qu'elle a trouvé dans la forêt, installe un des sièges de l'avion pas trop abîmés sur le sable, et s'en va
+
+-"0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #25 · msg809573 · Jeu 15 Avr 2010, 08:02 · john doe (Invité)
+A l'aube du 3ème jour, JD se dit qu'après avoir bien glandé, il fallait bien s'occuper de quelque chose ici.
+*Sinon "ils" finiront par m'éliminer au conseil ce soir ... Mince je me goure de jeu, ça doit être les effets de la faim.
+- Bon le feu commence à faiblir, et il fait frais, je vais chercher du bois.
+JD fit le tour du campement, ramassa quelques menues brindilles, puis se ravisa et ramena un tronc de séquoia (mais oui bien sur ) qui fit tournoyer sur le bout des ses doigts comme une majorette le ferait avec son baton.
+- Voila, je vous laisse le débiter !
+
+jour 3
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #26 · msg809589 · Jeu 15 Avr 2010, 10:37 · maybe (Inahoderi)
+Il fait vraiment froid sur cette île, je m'occupe du feu !
+
+[Jour 3]
+-"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+Et pour certains qui se sentiraient trop glacés
+
+1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #27 · msg809607 · Jeu 15 Avr 2010, 11:36 · Moussanot (Disciple de Whakapapa)
+Bon, allez, 2 jours à fainéanter, il faut se bouger...,
+Puisqu'un certain John Doe s'occupe du feu, je m'en vais construire un abri pour ce feu afin qu'il soit protégé des intempéries...
+
+Jour 3
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+Mais bon, vu la solidité du machin, il vaudrait mieux que l'on nous retrouve assez rapidement
+
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #28 · msg809608 · Jeu 15 Avr 2010, 11:45 · Gaelfe
+Ah c'est l'effervescence ici. Bon alors discrètement j'en profite pour:
+
+JOUR 3
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #29 · msg809695 · Jeu 15 Avr 2010, 13:35 · rastaman69
+Rasta avais mis un certain a se remettre de se crash,il n'avait pas tous compris en fait et hier il étais rentrer en état de stress et n'avais rien pu faire,maintenant la il commençais a retrouver ses esprits mais une petite sieste s'imposait néanmoins
+cela faisait longtemps qu'il étais sur la plage et décida de s'allonger pour faire une sieste
+
+[jour 3]
+-"0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #30 · msg810279 · Ven 16 Avr 2010, 09:19 · dine72 (Phi-Karaho)
+C'est bien gentil, les petits zoiseaux, la nature, et tout ça... Mais va p'têt' falloir chercher à manger aujourd'hui! Sinon les autres, vont dire que j'en profite!
+
+Jour 4
+
+"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #31 · msg810285 · Ven 16 Avr 2010, 09:31 · Shanti (Phi-Karaho)
+Jour 4
+
+En regardant autour d'elle, shanti constate que leur abri de fortune présente encore de sérieux défauts. La pluie s'infiltre par le toit basique en feuilles de bananiers, le petit protège-feu risque de s'écrouler d'un instant à l'autre, il faudrait trouver également quelque chose pour améliorer le confort du sol... Genre une fourrure d'ours, ce serait parfait ! Un jour elle sera prête à attraper Winnie...
+
+Mais en attendant, elle se met au boulot dans le campement
+
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #32 · msg810292 · Ven 16 Avr 2010, 10:18 · Cele31 (Shaolanana)
+Jour 4
+
+Aucun navire ne passa au large, il semblait que notre cas était désespéré. Je décidais donc de faire un peu de ménage. Cela m'occuperait les esprits et m'empêcherait de ruiner de noires pensées. En plus le campement commençait à avoir grise mine.
+
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #33 · msg810299 · Ven 16 Avr 2010, 10:33 · john doe (Invité)
+Après une nuit de sommeil bien agitée, JD se réveilla, vérifia autour de lui que tous les survivants étaient encore là.
+Il vit Cele occupée à faire du rangement, le campement en avait bien besoin. Shanti avait décidé d'arranger le modeste abri que nous avions construit avec hâte.
+
+- Vous savez où est Dine, leur demanda JD.
+- Oui, elle est partie chasser, répondirent-elles en chœur.
+
+Opinant du chef, JD balaya du regard le site du crash : il y avait encore beaucoup de corps non enterrés .
+Il décida donc de creuser encore quelques tombes pour donner une sépulture décente à ces pauvres gens.
+
+Jour 4
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #34 · msg810303 · Ven 16 Avr 2010, 10:39 · rastaman69
+a cette sieste ma fait le plus grand bien,je commence a trouver mon rythme de croisière sur cette île vide de tous autres habitants a part nous les survivants
+
+Rasta se dirigea alors vers le mer et entrepris un brin de toilette,il y avait quand même de jolies filles parmi les rescapés et autant les aborder avec une bonne hygiène,seulement après avoir nettoyer ces longues rasta il lui fallait maintenant un sèche cheveux pour finir tous ça
+il partis donc en quête de ce bel objets sur les site du crash ou toutes les valises avait explosée et offrait ainsi leurs moults trésors
+
+[jour 4]
+-"3.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+
+--- #35 · msg810318 · Ven 16 Avr 2010, 11:12 · maybe (Inahoderi)
+Et bien au mons être sur une île peu avoir un aspect éducatif
+
+[jour 4]
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #36 · msg810327 · Ven 16 Avr 2010, 11:39 · Moussanot (Disciple de Whakapapa)
+Pff, prier hier n'a apparemment servit à rien pour l'arrivée des secours, je vais aller vérifier quand même :
+Jour 4
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #37 · msg810494 · Ven 16 Avr 2010, 16:16 · Gaelfe
+Oh mais que vois-je? Ils ont remis ça! Cette fois, c'est Dine qui tente de nous ramener du steack de grizzly... ET LE REGIME DANS TOUT CA?
+
+Pour moi ce soir, ce sera brochettes d'airelles :
+
+JOUR 4 :
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #38 · msg810596 · Ven 16 Avr 2010, 19:44 · missmariie (Shaolanana)
+Après rester des heures à chercher une civilisation qui aurait pu me sortir de là et ne trouvant rien, je me résigne à rentrer et décide d'oublier tout cela en allant pêcher.
+
+Jour 4
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #39 · msg810627 · Ven 16 Avr 2010, 21:27 · xozaso (Shaolanana)
+Enfin !!! J'ai retrouvée les miens ! Ca sert des fois de ramasser des baies comestibles.
+
+Toute cette énergie qui se réveille en moi. Ca motive de revoir des êtres humains, de ne plus se sentir seule dans ce monde. Je suis tellement énervée que je crois que mon corps sera incapable de dormir cette nuit.
+
+C'est l'occasion rêvée pour surveiller ce nouveau village cette nuit. Ca permettrais en plus de prouver à mon équipe que je suis motivée à aller au Canada. C'est mon rêve depuis tellement lomgtemps et j'y suis là, à deux doigt d'y être vraiment.
+
+Toute ces réflexions que rendent encore plus boule d'énergie. En tout cas, une chose est sûre : je vais bien guetter cette nuit. Les survivants peuvent comptés sur moi.
+[ jour 4 ]
+
+[ -"4.1" Veiller la nuit (CT4) > Apporte 1 PC ]
+
+--- #40 · msg810656 · Ven 16 Avr 2010, 22:21 · xozaso (Shaolanana)
+" .. Rhagnagnagna .... Rhagnagnagna .... "
+
+Je n'en pouvais plus d'attendre cette nuit, il fallaît m'occuper en attendant.
+
+* pars énergiquement en foret ramener de quoi améliorer le campement *
+
+[ Jour 2 ]
+
+[ -"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC ]
+
+--- #41 · msg810729 · Ven 16 Avr 2010, 23:29 · Ouhlala (Shaolanana)
+Jour 4
+Je décidais d'un peu m'activer pour la communauté :
+
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+--- #42 · msg810950 · Sam 17 Avr 2010, 08:49 · Mrpolins (Mister Archipel)
+Jour 5
+Dé=3
+
+--- #43 · msg810975 · Sam 17 Avr 2010, 10:36 · john doe (Invité)
+Voilà déjà 5 jour que l'avion s'était crashé. Le moral n'était pas au beau fixe, loin de là.
+Qui voudrait jouer au survivant involontairement ?
+Bien que Gaelfe s'était déjà occupé du feu, JD rajouta quelques buches, histoire de ne pas pendre de risque : de gros nuages noirs menaçants arrivaient rapidement de l'ouest, il faillait à tout prix éviter de perdre ce feu si précieux.
+Après s'être restauré de quelques baies - décidément la viande ne passait pas le matin -, JD parti vers les hauteurs, décidé à scruter l'horizon. Il emmena les jumelles qu'il avait récupérées dans une valise éventrée.
+
+JOUR 5
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #44 · msg810994 · Sam 17 Avr 2010, 11:09 · Cele31 (Shaolanana)
+Jour 5
+Nettoyer le campement m'avais fatiguée et je ne voyais pas aller chercher à défier un ours, alors je décidais d'aller me promener et d'étudier la faune et flore du coin. Je faisais des études scientifiques, je découvrirais peut être des espèces intéressante et cela me ferait une jolie ballade.
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #45 · msg811000 · Sam 17 Avr 2010, 11:32 · Shanti (Phi-Karaho)
+Jour 5
+
+Plusieurs jours se sont écoulés depuis leur arrivée malencontreuse sur l'île, et toujours même pas l'ombre d'un navire ou d'un avion de recherche à l'horizon. Shanti observait ses compagnons d'infortune. La plupart d'entre eux avaient l'air aussi exténués qu'elle l'était. Il fallait essayer de préparer quelque chose à manger avec les quelques maigres ressources trouvées sur cette île.
+
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+--- #46 · msg811001 · Sam 17 Avr 2010, 11:35 · Moussanot (Disciple de Whakapapa)
+Bon ben toujours pas de bateau à l'horizon, pfiou mais c'est quoi ce bordel?
+Des morceaux d'avions et des vêtements déchiquetés jonchaient le sol :
+
+Jour 5
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #47 · msg811011 · Sam 17 Avr 2010, 12:10 · missmariie (Shaolanana)
+Décidément je n'ai pas de chance. D'abord je me crache ici, ensuite je ne trouve aucune civilisation pouvant nous sortir de là et pour finir je ne trouve aucun poisson!
+Mais bon il ne faut pas se laisser abattre je repart dans la forêt pour chercher des baies comestibles.
+
+Jour 5
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #48 · msg811054 · Sam 17 Avr 2010, 13:33 · Ouhlala (Shaolanana)
+Jour 5
+
+Je vais continuer sur ma lancée et chercher de quoi nous nourrir ...
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #49 · msg811119 · Sam 17 Avr 2010, 15:03 · dine72 (Phi-Karaho)
+J'étais contente de moi, j'avais ramené un bel ours.
+Mais pour mettre les restes, j'avais décidé de :
+
+Jour 5
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Je décidai ensuite de
+
+"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+pour tenter de retrouver le monde civilisé
+
+--- #50 · msg811167 · Sam 17 Avr 2010, 18:38 · Gaelfe
+Manger, dormir, faire du feu...C'est d'un ennui mortel la vie de survivant...
+
+Ah, tiens Dine72 me tourne le dos. Elle est en train de creuser un trou trés profond. Ce serait si facile de m'approcher d'elle et de...
+
+JOUR 5-"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #51 · msg811469 · Dim 18 Avr 2010, 07:36 · rastaman69
+Rasta avait passer un certain a se reposer et se pouponner il étais temps maintenant de passer au chose sérieuse,le feu de camp étais certes bien beau et les flemme d'un beau rouge bleuté
+mais sans viande a cuire cela va vite diminuer les ressources physique de tous ce petits monde,il étais donc temps de partir a la chasse
+
+a ce soir les amis je vais me payer la tête d'un ours
+
+et rasta ramassa une belle grosse branche,un beau morceau de silex qu'il tailla en pointe,et un paquet de feuille qu'il tressa en ficelle au préalable afin de pouvoir attaché solidement le silex a la branche
+
+voila je suis équipé a tous a l'heure,enfin si je m'en sort vivant face a ces bêtes sauvages
+
+[jour 5]
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #52 · msg811517 · Dim 18 Avr 2010, 11:39 · maybe (Inahoderi)
+Maybe se réveilla en sursaut, elle avait trop dormi ! (mince ça n'existait pas comme action). Du coup elle s'activa pour rattrapper le temps perdu.
+
+[Jour 5]
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+[Jour 6 ]
+-"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+--- #53 · msg811562 · Dim 18 Avr 2010, 13:31 · dine72 (Phi-Karaho)
+Après tant d'efforts, je voulais me reposer un peu et profiter de la nature mais il fallait quand meme participer... Je décidai donc de
+
+Jour 6
+
+"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+Cette activité un peu plus calme me ferait du bien!
+
+--- #54 · msg811563 · Dim 18 Avr 2010, 13:31 · Ouhlala (Shaolanana)
+Jour 6
+
+Déjà le 6ème jour !
+Je suis maintenant en pleine forme et après avoir ...
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+(vaut mieux être prévoyant...les autres ne me semblent pas aussi fringants que moi) [image http://smileys.sur-la-toile.com/repository/Musique/distrait-siffle.gif]
+
+C'est dans la forêt que je pars bien décidée à :
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #55 · msg811565 · Dim 18 Avr 2010, 13:32 · Shanti (Phi-Karaho)
+Jour 6
+
+Les survivants commençaient petit à petit à prendre leurs marques dans leur nouvel habitat. Personne n’était venu les secourir jusqu’à maintenant, il se pourrait qu’ils seraient prisonniers de ce cailloux pendant très longtemps encore.
+
+Il devenait urgent d’essayer d’explorer plus en profondeur cette île pour en savoir plus sur elle
+
+"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #56 · msg811566 · Dim 18 Avr 2010, 13:33 · Cele31 (Shaolanana)
+Jour 6
+-"4.0.0" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+
+--- #57 · msg811620 · Dim 18 Avr 2010, 15:23 · missmariie (Shaolanana)
+Jour 6
+Wouah! Déjà six jours que je suis là et je n'ai qu'une envie c'est de manger du CHOCOLAT! Mais je n'arrive pas à en trouver.
+Il faut que je mange quelque chose de sucré mais quoi?
+Je sais, je vais:
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+et après je nettoierais le campement parce qu'il est vraiment sale.
+
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #58 · msg811638 · Dim 18 Avr 2010, 16:05 · john doe (Invité)
+JD avait mal dormi, le comportement de Gaelfe l'avait surpris, illusion ou réalité, mais il semblait qu'elle avait tenté de pousser Dine dans une tombe. Il faudrait tirer cela au clair, plus tard, pour l'instant JD retourna à son son occupation favorite : scruter l'horizon .
+
+Jour 6
+"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #59 · msg811713 · Dim 18 Avr 2010, 18:21 · Moussanot (Disciple de Whakapapa)
+Bon, ben puisqu'on est là depuis un moment, je m'en vais aller construire une douche pasque là, ça commence à sentir le fennec .... :rolleyes:
+
+JOUR 6
+
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #60 · msg811714 · Dim 18 Avr 2010, 18:25 · xozaso (Shaolanana)
+Traîner, finalement, il n'y a quand même rien de mieux à faire sur cette île. Peut-être que je vais mourir ici, mais au moins j'aurai connue la vie, la vraie, celle oû l'on vie comme on le veux.
+
+[ jour 6 ]
+
+[ -"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC ]
+
+--- #61 · msg811720 · Dim 18 Avr 2010, 18:33 · Gaelfe
+Malgré tous mes efforts, nous sommes toujours 11 survivants...
+Ah, tiens John Doe me tourne le dos. Debout sur son rocher, il est en train de scruter l'horizon. Ce serait si facile de m'approcher de lui et de...
+
+Oh, ça m'fatigue d'avance, je vais plutôt:
+
+JOUR 6-"0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #62 · msg812269 · Lun 19 Avr 2010, 11:34 · Mrpolins (Mister Archipel)
+Jour 7
+Dé=2
+
+--- #63 · msg812277 · Lun 19 Avr 2010, 11:43 · john doe (Invité)
+Déjà une semaine depuis le crash ... et pas un signe des secours, ni d'une quelconque vie humaine sur cette ile maudite.
+Le désespoir envahissait JD petit-à-petit, il envisagea même de prier "le Tout-Puissant" pour qu'on les retrouve, mais son pragmatisme repris le dessus :
+
+*- Mon pôv' JD,voilà que tu commence à croire en Dieu, vraiment ça ne va plus ... Ça doit être les effets conjugués de la faim, du manque de sommeil et de l'abus de baies.
+
+Et puis il y avait le cas Gaelfe. Que tramait-elle ? JD était quasiment certain de l'avoir vue tenter d'éliminer Dine ... Et hier ? Ne s'était-elle pas glissée discrètement derrière lui pendant son guet ?
+
+D'ailleurs, le guet lui avait fatigué les yeux, à quelqu'un d'autre de prendre le relais .
+JD repris la pelle bien décidé à enterrer les derniers corps sans vie.
+
+*-Et en plus un peu d'exercice me fera du bien, sinon je vais perdre trop de muscles.
+
+Jour 7
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #64 · msg812278 · Lun 19 Avr 2010, 11:44 · Ouhlala (Shaolanana)
+Jour 7
+
+Je vais me chercher quelques vitamines moi !
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #65 · msg812280 · Lun 19 Avr 2010, 11:47 · missmariie (Shaolanana)
+Jour 7
+Non mais c'est pas possible! Le feu est presque éteint est personne ne s'en occupe, il faut vraiment tout faire soi-même ici!
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #66 · msg812282 · Lun 19 Avr 2010, 11:49 · maybe (Inahoderi)
+Bon je vais essayer de me faire des amis
+
+Jour 7
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #67 · msg812286 · Lun 19 Avr 2010, 11:55 · Shanti (Phi-Karaho)
+Jour 7
+
+Après s'être fabriqué un arc et quelques flèches avec des pointes en os, shanti décide de faire une nouvelle tentative de
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #68 · msg812299 · Lun 19 Avr 2010, 12:10 · Moussanot (Disciple de Whakapapa)
+J'croyais déjà pas en Dieu, mais là il est carrément sur répondeur, je vais essayé de le rappeler pour voir s'Il est moins occupé ... :rolleyes:
+
+Jour 7
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #69 · msg812313 · Lun 19 Avr 2010, 12:21 · Cele31 (Shaolanana)
+Jour 7
+J'en avais marre de ne manger que de la viande. En plus Ouhlala allant chercher des baies, je me disais que du poisson cuisiné avec serait parfait. Je pris ma canne à pêche made in 649km et partis en direction de la plage.
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+Je fus très contente car cela mordait bien et j'aurai surement de quoi satisfaire tous les estomacs si la journée continuait comme ça. Le surplus pourrait être fumé.
+
+--- #70 · msg812317 · Lun 19 Avr 2010, 12:33 · Gaelfe
+Je sens que depuis quelques temps, des regards suspicieux se posent sur moi... Il est temps de faire diversion.
+
+Notre cabane serait bien mieux avec de jolis rideaux.
+
+JOUR 7
+
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #71 · msg812378 · Lun 19 Avr 2010, 13:35 · dine72 (Phi-Karaho)
+Jour 7
+
+J'avais envie de faire un peu d'exercice , je décidai donc de
+
+-"4.0.0" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+
+histoire de voir si nous pouvions trouver de l'aide ailleurs.
+
+--- #72 · msg812506 · Lun 19 Avr 2010, 15:38 · xozaso (Shaolanana)
+[ Jour 7 ]
+
+Pouhalala, c'est pas possible ! Mais que c'est-il passée cette nuit ? Le campement commence à être envahie de saloperie. Même la nouvelle douche n'est plus utilisable : tout les déchets végétaux se sont fourrés à l'intérieur.
+Bon ben je croix que si je veux me laver, il faut que je prenne mon courage à deux mains :
+
+[ -"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC ]
+
+Enfin tout propre ! Le campement un peu moins que moi mais j'ai quand même bien bossée, il était en piteuse état. Rhoo, j'participe plus trop à notre sortie sur l'île. C'est vraie que maintenant je m'y sent bien mais quand même, je vais peut-être pas finir ma vie ici. Allez participons un peu en guettant la venue éventuelle de notre sauveur.
+
+[ -"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC ]
+
+--- #73 · msg813298 · Mar 20 Avr 2010, 10:25 · maybe (Inahoderi)
+Non mais on se gêle aujourd'hui !
+
+[Jour 8]
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #74 · msg813301 · Mar 20 Avr 2010, 10:27 · john doe (Invité)
+Encore une nuit agitée ... décidément cette histoire avec Gaelfe le travaillait .
+La fatigue et la chaleur commençait à lui peser, le délire était proche ...
+JD prit la pelle et une idée lui traversa l'esprit :
+*- Ah comme ça Gaelfe veut éliminer du survivant ... C'est toi qui va y passer ma vieille !
+Intérieurement, il eut un rire sarcastique.
+*De toutes façons, la nourriture se faisait rare, il fallait bien survivre...
+JD se glissa furtivement derrière sa cible, leva la pelle, et ... CRAC !
+Un bruit derrière lui le fit sursauter, il se cacha dans un buisson , quelqu'un approchait.
+*Do'h ! Raté.
+
+JOUR 8
+-"4.0.1" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+
+--- #75 · msg813304 · Mar 20 Avr 2010, 10:32 · Shanti (Phi-Karaho)
+Shanti sentait comme une menace peser sur le campement, les survivants devenaient de plus en plus paranoïaques, la faim, la soif et le manque de confort semblent petit à petit endommager leur raison.
+
+Afin d'échapper à cette folie, elle décidait de s'en aller pour essayer de trouver des gens capables de les aider
+
+[Jour 8]
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #76 · msg813325 · Mar 20 Avr 2010, 10:47 · dine72 (Phi-Karaho)
+Jour 8
+
+Bien fatiguée par ma nage, je m'allongeai pour
+
+"0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #77 · msg813337 · Mar 20 Avr 2010, 11:20 · Cele31 (Shaolanana)
+Jour 8
+Le poisson cuisiné aux baies avait eu un tel succès que mes compagnons m'en redemander. Mais comme ils avaient tous finis, je devais aller en rechercher pour compléter les stocks.
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #78 · msg813344 · Mar 20 Avr 2010, 11:45 · Moussanot (Disciple de Whakapapa)
+Maintenant que l'aménagement du camp est fais,un peu de repos bien mérité....
+Pfff, j'arrive pas à dormir et je crève la dalle, vais pas attendre que Cele sois revenue de sa pêche-cueillette, tant pis je vais devoir m'y coller :
+
+Jour 8
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+--- #79 · msg813369 · Mar 20 Avr 2010, 13:09 · Ouhlala (Shaolanana)
+Jour 8
+
+Je sentais bien qu'il y avait du meurtre dans l'air...je n'avais pas rêver JD avec sa pelle derrière Gaelfe.
+Histoire de prendre de l'avance je pris à mon tour une pelle pour :
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #80 · msg813370 · Mar 20 Avr 2010, 13:14 · missmariie (Shaolanana)
+Jour 8
+Et bien moi les amis aujourd'hui j'ai la pêche!
+Alors je vais améliorer notre habitat, qui il faut le dire est en mauvaise état.
+Aller hop!
+
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #81 · msg813461 · Mar 20 Avr 2010, 16:48 · Gaelfe
+Quelle journée magnifique ! Une journée qui donne envie de fredonner…
+
+De la cabane, s’échappe le chant joyeux et plein d’entrain de MissMariie : « Si j’avais un marteau, je cognerais le jour, je cognerais la nuit, j’y mettrais tout mon coeuuuuuur ! ».
+
+Un peu plus loin, Maybe a entamé une danse étrange autour du feu. De temps à autre, elle jette dans les flammes une poignée de brindilles en scandant « Alluuuumer le feu, allumeeeeeer le feu !!».
+Près d’elle, Moussanot, fait rôtir les restes d’ours de la veille et entonne : « Je préfère manger à la cantine, ‘vec les copains et les copines ; et même si la viande est dure comme caoutchouc au moins je suis sûr de rigoler un bon coup ! »
+
+Ce matin, Cele, canne à pêche dans une main et petit panier dans l’autre, s’en est allée « à la pèche aux moulemoulemoules » tandis que Shanti arpente la forêt : « Enfant du soleil, tu parcours la Terre le ciel Cherche ton chemin C'est ta vie, c'est ton destin… »
+
+Sur la plage, Dine lézarde au soleil : « Je ne veux pas travailler, je ne veux pas déjeuner, je veux seulement oublier… ».
+Ouhlala creuse avec énergie le sol : « J’fais des trous, des p’tits trous, toujours des p’tits trous… »
+
+Quant à John Doe, il s’est évaporé « Il était où hein il était où ? Où il était le gentil ti Kiki ? ».
+
+Je profite de ce délicieux moment pour plonger mon regard vers l’horizon.
+
+JOUR 8
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+« Maman les p’tits bateaux qui vont sur l’eau, ont-ils des jambes ?... »
+
+Soudain, un frisson me parcourt l’échine. Je me retourne, personne. J’ai bien cru que… Bizarre, bizarre. J’ai dit bizarre ? Comme c’est étrange….
+
+--- #82 · msg813716 · Mar 20 Avr 2010, 21:51 · xozaso (Shaolanana)
+Les autres survivants avais vraiment l'air de moins bien supporter cette vie sur l'île que moi, rien qu'à regarder leur tête aujourd'hui je compris que ce n'était pas un bon jour pour eux. Le mieux, pensais-je, était de m'éclipser dans la nature pour vivre mon bonheur toute seule ....
+
+.. toute seule .... toute seule ..... toute seule .... toute seule .... toute seule ..... toute seule ... toute seule ....
+
+Et si finalement, je n'était pas si seule que ça ? C'est vraie que depuis que je suis sur cette île, je ne suis pas vraiment moi, comme si autre chose était rentrée en moi et m'avais changé en celle que je suis actuellement.
+Et si cette autre chose serait justement la nature elle même ?
+
+[ jour 8 ]
+
+[ -"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC ]
+
+--- #83 · msg813969 · Mer 21 Avr 2010, 11:27 · Mrpolins (Mister Archipel)
+Jour 9
+Dé=1
+
+--- #84 · msg813972 · Mer 21 Avr 2010, 11:35 · Shanti (Phi-Karaho)
+Jour 9
+
+Au cours de sa ballade en forêt, shanti s’est rendue compte qu’elle ne pouvait pas survivre toute seule sur cette île. Elle décidait donc à contrecœur de retourner au campement. Pour essayer d’échapper à la folie qui semble s’y être répandue, elle commençait à s’affairer à s’occuper du bien-être du groupe.
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+--- #85 · msg813978 · Mer 21 Avr 2010, 11:49 · Cele31 (Shaolanana)
+Jour 9
+Après tous les efforts que j'avais fourni pour proposer de la nourriture fraiche et bien cuisiné, je décidais que j'avais bien mériter de me reposer. Je pris de quoi manger, une couverture, et m'installai sur la plage. Je vérifais avant de m'étendre que personne ne rodai dans les parages. Certains avaient l'air bizarre. On dirait que le soleil leur tapait sur le système.
+
+-"0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #86 · msg813990 · Mer 21 Avr 2010, 12:05 · dine72 (Phi-Karaho)
+Jour 9
+Ce petit somme sur la plage m'avait fait du bien. Peine d'énergie, je partis
+
+3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #87 · msg814005 · Mer 21 Avr 2010, 12:36 · Gaelfe
+Aujourd'hui, je termine l'oeuvre de Ouhlala :
+
+JOUR 9
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #88 · msg814010 · Mer 21 Avr 2010, 12:43 · maybe (Inahoderi)
+J'ai l'impression que ça fait la queue pour cette activité
+
+Jour 9
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #89 · msg814043 · Mer 21 Avr 2010, 13:34 · Ouhlala (Shaolanana)
+Jour 9
+
+Gaelfe prenait la relève...ça tombait bien j'étais épuisée je ne voyais plus qu'une chose à faire :
+
+Rien, et ce n'était pas facile ça !
+
+--- #90 · msg814114 · Mer 21 Avr 2010, 15:26 · missmariie (Shaolanana)
+Jour 9
+Cela fait déjà 9 jours que je suis là et je n'ai personne à qui parler (be oui qui voudrait parler à des gens complétement fous) c'est pourquoi je me suis résigné à chercher de la compagnie qui ne me coupe pas la parole et qui soit toujours d'accord avec ce que je dis.
+
+"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #91 · msg814116 · Mer 21 Avr 2010, 15:30 · john doe (Invité)
+JD était bien tranquille dans son buisson ... il y resta plus longtemps que prévu.
+Personne ne remarquerait son absence : ils étaient tous occupés à chantonner ou à ne rien faire..
+
+-*Et si je me faisais discret ? pensa t'il.
+
+JOUR 9
+plus d'action CT0 dispo
+
+--- #92 · msg814435 · Jeu 22 Avr 2010, 12:00 · john doe (Invité)
+Aujourd'hui JD, décida qu'il ferait son compte à Gaelfe.
+Il patienta dans le buisson ou il avait passé la veille, épiant chacun des gestes de sa cible.
+Quand elle passa tout près et fut seule, JD lui sauta dessus :
+ET PAF ! Un grand coup de massue sur le coin du ciboulot .
+Jour 10
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Et je PAF Gaelfe (- 4PA)
+
+--- #93 · msg814452 · Jeu 22 Avr 2010, 12:38 · Cele31 (Shaolanana)
+Jour 10
+Après une bonne journée passée au bord de la mer, je décidais qu'il fallait m'occuper. Mais j'avais du attraper un petit rhume, je n'étais guère en forme. Alors je décidais de chercher des traces indiquant une présence humaine. Peut être rencontrais-je des indigènes capables de m'apprendre des cataplasmes et autres inhalations pour se dégager le nez. J'en avais marre d'éternuer toute les deux minutes. Et au vu de l'attitude de John Doe, je préférais m'éloigner avant d'être sa prochaine cible, faible comme je l'étais-je.
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+--- #94 · msg814461 · Jeu 22 Avr 2010, 13:05 · Gaelfe
+JOUR 10Aaaaah, j'm'sens puissante comme un cochon sauvage aujourd'hui !!!!! J'vais pouvoir transformer ce vieux baobab en allumettes, bâtir une statue d'Ouhlala en coquilles d'huitres, tordre le cou à 5 ou 6 grizzlis, faire une récolte colossale de myrt..... PAF !!!!
+
+--- #95 · msg814481 · Jeu 22 Avr 2010, 13:38 · Shanti (Phi-Karaho)
+Jour 10
+
+Déjà 10 jours sur cette maudite île.
+Autour de shanti s'était installé un climat de folie, elle observait John Doe courant partout en brandissant une massue, et elle devait même enjamber le corps apparemment sans vie de gaelfe pour sortir du campement
+
+Pour s'éloigner de tout ça, elle décidait d'aller fouiller la carcasse de l'avion, peut-être y trouverait-elle un objet outil à la survie
+
+-"3.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+
+--- #96 · msg814491 · Jeu 22 Avr 2010, 13:55 · missmariie (Shaolanana)
+Jour 10
+Cela fait déjà dix jours qu'on est ici et des cas de folie sont apparus.
+Pour éviter tous débordement je préfère rester discrète et m'occuper du feu (il ne vaut mieux pas rester seul dans le noir ces temps-ci, on ne sait jamais surtout avec des fous dans les parages)
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #97 · msg814623 · Jeu 22 Avr 2010, 18:22 · Moussanot (Disciple de Whakapapa)
+Ca pète de partout ici des pafs dans la trombine c'est pas très sympa tout ça
+*à genoux*
+
+Jour 10
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+--- #98 · msg814744 · Jeu 22 Avr 2010, 20:06 · Ouhlala (Shaolanana)
+Jour 10
+Incroyable toute cette violence, je ne rêve pas JD nous fait un remake de massacre à la massue
+
+Je préfère m'éloigner discrètement de camp et aller
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #99 · msg815088 · Ven 23 Avr 2010, 00:18 · dine72 (Phi-Karaho)
+Jour 10
+
+Les baies me m'avaient pas suffi. Je voulais du plus consistant, je partis
+
+"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+HRP : Avec toutes mes excuses
+
+--- #100 · msg815091 · Ven 23 Avr 2010, 00:25 · xozaso (Shaolanana)
+[ jour 9 ]
+
+Cette nouvelle naissance en moi m'as emmenée loin, très loin. Me voilà de l'autre côté de l'île, également sur une plage. Maintenant voilà que mon bide crie, oui il crie à la faim ! Je vais retraverser l'île pour rejoindre mes semblables et en même temps je vais en profiter pour
+
+[ -"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC ]
+
+[ jour 10 ]
+
+Et voilà, je suis au revenue au camp avec un ours. Quel délice de le déguster, je sens toute ses saveurs dans ma bouche, que c'est délicieux!
+Bon, il faut montrer que je suis de nouveau avec eux :
+
+* se dirige vers la plage et scrute l'horizon *
+
+[ -"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC ]
+
+--- #101 · msg815196 · Ven 23 Avr 2010, 10:37 · Mrpolins (Mister Archipel)
+Jour 11
+Dé=5
+
+--- #102 · msg815198 · Ven 23 Avr 2010, 10:39 · Shanti (Phi-Karaho)
+Jour 11
+
+Avec tout ce qui se passe par ici, les coups de massue, la folie, les animaux sauvages, shanti se dit qu'il serait pas de trop de
+
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+--- #103 · msg815212 · Ven 23 Avr 2010, 11:11 · john doe (Invité)
+JD se rendit compte qu'il était peut-être aller trop loin.
+Tout peunot, il s'avança vers ses co-rescapés :
+- "Je vous prie de m'excuser, je se sais pas ce qu'il m'est passé par la tête, surement une insolation.
+Pour me faire pardonner, je vais vous préparer un bon repas."
+Ce qui fut dit, fut fait.
+
+JOUR 11
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+--- #104 · msg815230 · Ven 23 Avr 2010, 11:26 · maybe (Inahoderi)
+Y a du laisser aller ici !
+
+[Jour 11 ]
+
+"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+--- #105 · msg815246 · Ven 23 Avr 2010, 12:10 · dine72 (Phi-Karaho)
+Jour 11
+Ce que je vis à mon retour de la chasse m'obligea à
+
+"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+--- #106 · msg815247 · Ven 23 Avr 2010, 12:12 · Cele31 (Shaolanana)
+Jour 11.
+Pendant mon étude de la faune et flore, j'avais remarqué une tanière d'ours. Cet ours se rendait tout les jours en passant par le même chemin à une petite rivière pour y pêcher son poisson. Je décidais de lui tendre un piège. Je n'étais pas folle au point de penser tuer par moi un ours. Je n'avais pas la carrure mais la ruse était une autre méthode.
+Je fignolais mon piège avant de me percher dans un arbre, attendant qu'il veuille bien passer par la. Je tenais une lance que je m'étais fabriquée.
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+L'ours tomba bien dans mon piège et l'achever ne me prit que quelques minutes. Mais je mis bien une 1h ou 2h à la ramener au campement tellement il était lourd.
+J'étais toute guillerette d'avoir réussi cette exploit.
+
+--- #107 · msg815258 · Ven 23 Avr 2010, 12:35 · missmariie (Shaolanana)
+Jour 11
+Je ne veux plus rester ici! Les cocotiers sa va bien 5 minutes, si je reste encore une semaine de plus ici je sens que je vais finir complétement folle! Il faut que je fasse quelque chose pour sortir de là et vite.
+Je vais commencer par chercher quelqu'un dans la forêt pour m'aider et après je regarderai si il n'y a pas un bateau qui trainerai dans les parages. Qui sait il pourra peut être me sortir de là.
+
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #108 · msg815303 · Ven 23 Avr 2010, 14:50 · Gaelfe
+JOUR 11
+
+PAF !!!
+
+--- #109 · msg815471 · Ven 23 Avr 2010, 20:20 · Ouhlala (Shaolanana)
+Jour 11
+
+[Citer]
+Edit Polins: Cette action n'est pas comptée! Si tu as 4CT tu fais une action à 4CT et c'est tout.
+J'ai commencé ma journée par :
+
+-"0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+Activité nécessaire puisque j'étais bien décidée à
+
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+
+Bourde réparée, merci
+
+--- #110 · msg815972 · Sam 24 Avr 2010, 14:48 · dine72 (Phi-Karaho)
+Jour 12
+Afin de garder le campement dans un état correct, je commençais par
+
+"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Nous pourrions y mettre les restes car je souhaitais partir
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #111 · msg815973 · Sam 24 Avr 2010, 14:48 · Gaelfe
+...illes. C'est d'ailleurs par là que je vais commencer!
+
+JOUR 12
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+J'sais pas pourquoi mais j'me tiens une de ces migraines, moi...
+
+--- #112 · msg815974 · Sam 24 Avr 2010, 14:51 · Shanti (Phi-Karaho)
+Jour 12
+
+Veux partir, veux partir, veux partir, veux partir, veux partir ! Un jour forcément quelqu’un passera à proximité de ce maudit îlot, suffit d'y croire...
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #113 · msg815975 · Sam 24 Avr 2010, 14:52 · john doe (Invité)
+Hier,Cele avait rapporté un ours, une belle bête qui assurerait plusieurs jours de bonne viande.
+Histoire d'offrir un peu plus de variété aux repas des survivants, JD emprunta la canne à pêche de Cele.
+Une fois revenu avec de belles prises ressemblant à des truites arc-en-ciel, JD les vida, les nettoya, et les mis à cuire.
+
+JOUR 12
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+--- #114 · msg815976 · Sam 24 Avr 2010, 14:55 · missmariie (Shaolanana)
+Jour 12
+
+Après avoir passé une journée à chercher un moyen de fuir d'ici sans aucun résultats je me résigne à rentrer au campement. Et comme j'étais tout sale, je partis me laver. Ça fait quant même du bien de se laver! Mais mes cheveux étant tout mouillé je décida de chercher de quoi me les sécher.
+
+-"3.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+
+--- #115 · msg815986 · Sam 24 Avr 2010, 15:33 · Cele31 (Shaolanana)
+Jour 12
+
+Après l'activité fatigante de la vieille, je décidais d'aller étudier de nouveau la faune et flore de cette île. Et puis cela me permettrait de m'éloigner de ces gens bizarres. Je voyais déjà Dine72 en train de creuser une tombe, pour Gaelfe ou bien pour la carcasse d'un ours ? Je n'avais pas envie de vérifier.
+
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #116 · msg815988 · Sam 24 Avr 2010, 16:06 · Ouhlala (Shaolanana)
+Jour 12
+Voyant que JD avait préparé à manger...je sentais bien qu'il fallait :
+
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+
+S'il est bon cuisinier, c'est pas vraiment un "sorcier du logis"
+
+--- #117 · msg816315 · Sam 24 Avr 2010, 23:43 · maybe (Inahoderi)
+Il fait toujours aussi froid...
+
+[Jour 12]
+"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+--- #118 · msg816344 · Dim 25 Avr 2010, 00:09 · Mrpolins (Mister Archipel)
+Jour 13
+Dé=6
+
+--- #119 · msg816352 · Dim 25 Avr 2010, 00:18 · Ouhlala (Shaolanana)
+Jour 13
+
+Une envie soudaine de viande
+Vite je me mets en route pour
+
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #120 · msg816362 · Dim 25 Avr 2010, 00:35 · dine72 (Phi-Karaho)
+Jour 13
+L'ours que j'avais ramené était énorme, Ouhlala étant partie en chercher un autre, je fus obligée de
+
+"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Une deuxième était nécessaire pour mettre le reste des déchets!
+
+--- #121 · msg816363 · Dim 25 Avr 2010, 00:41 · Cele31 (Shaolanana)
+Jour 13.
+Pendant ma ballade de la veille, j'avais trouvé des buissons plein de baies juteuse. Avec mon petit panier en osier, tressé par moi, je m'en fus dans la forêt en chantonnant, toute guillerette.
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+
+--- #122 · msg816418 · Dim 25 Avr 2010, 09:59 · john doe (Invité)
+JD avait visiblement trouvé un bon coin de pêche. Il décida donc d'y retourner afin de refaire le stock de poissons.
+
+JOUR 13
+
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #123 · msg816473 · Dim 25 Avr 2010, 11:37 · Shanti (Phi-Karaho)
+Jour 13
+
+Rhâlàlà que d'émotions ces derniers jours. Il est grand temps de se reposer aujourd'hui, après tout, si mes calculs sont justes, on est dimanche
+
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #124 · msg816488 · Dim 25 Avr 2010, 12:19 · missmariie (Shaolanana)
+Jour 13
+Et bien moi j'ai bien envie de me reposer un peu.
+Aller hop.
+
+-"0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+--- #125 · msg816644 · Dim 25 Avr 2010, 19:48 · Gaelfe
+JOUR 13
+La douleur qui me vrillait le crâne hier est toujours là. Un vrai supplice. Qui plus est, j'ai la désagréable sensation que mes compagnons m'observent avec plus de commisération que d'ordinaire. Quant à John doe, chaque fois j'aperçois son visage chafouin, j'ai les poils des avant-bras qui se hérissent... Quelque chose m'échappe...
+
+Bon, peu importe, je suis aujourd'hui dans l'incapacité de bouger un seul orteil.
+
+--- #126 · msg816870 · Lun 26 Avr 2010, 00:59 · xozaso (Shaolanana)
+[ jour 11 ] [/b]
+
+Que de gens qui flaimardent aujourd'hui, le soleil est déjà bien levée et frappe fort. C'est vraie que c'est la journée parfaite pour traîner.
+
+[ -"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC ][/b]
+
+[ jour 12 ] [/b]
+
+Je me réveille doucement sous ce panorama exotique quand j'aperçois gaelfe qui crie toute sa douleur par l'expression de son corps. Des souffre parmi nous. Et si c'était le résultat d'une autre présence humaine sur cette île. Et si des sauvages vivaient également sur cette île.
+
+* comme à se déplacer en scrutant le sol à la recherche de traces de pieds humains à proximité du campement *
+
+[ -"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC ][/b]
+
+[ jour 13 ] [/b]
+
+Plus de cinq heures de recherche et pas une seule trace .... Tout compte fait, je vais me contenter d'observer les alentours du campement, sans en bouger.
+
+[ -"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC ][/b]
+
+--- #127 · msg816885 · Lun 26 Avr 2010, 07:04 · dine72 (Phi-Karaho)
+Jour 14
+Après tout ce que j'ai fait ces derniers jours, je me donne le droit aujourd'hui de
+
+"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+--- #128 · msg816887 · Lun 26 Avr 2010, 07:52 · john doe (Invité)
+Si JD avait bien tenu ses comptes, cela faisait maintenant 2 semaines que l'avion s'était crashé et que le petit groupe survivaient tant bien que mal.
+Malgré quelques dissensions, la survie se passait bien, mais le moral était au plus bas. De plus son coup de massue malencontreux sur Gaelfe lui pesait beaucoup sur la conscience, ce n'est pas habituellement dans son caractère, bien au contraire
+Histoire de se prouver quelque chose à lui-même et au groupe, il parti à la chasse
+
+JOUR 14
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+De retour de la chasse, JD rassembla ses compagnons d'infortune et leur fit une annonce :
+- Voila,ça fait 2 semaines que sommes ici, que nous survivons tant bien que mal, mais très désorganisés.
+J'ai beaucoup réfléchi depuis quelques jours et je me suis dit qu'il fallait quelqu'un pour organiser la survie.
+Je me propose donc comme chef -je n'aime pas le mot - si vous êtes d'accord.
+Sachez que je regrette beaucoup d'avoir assommé Gaelfe, d'ailleurs je te demande publiquement de m'excuser.
+
+JD énuméra ensuite les taches qu'il avait effectué:
+JOUR 1
+"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+JOUR 3
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+JOUR 4
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+JOUR 5
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+JOUR 6
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+JOUR 7
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+JOUR 10
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+JOUR 11
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+JOUR 12
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+JOUR 13
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+JOUR 14
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+--- #129 · msg816922 · Lun 26 Avr 2010, 10:12 · maybe (Inahoderi)
+[Jour 13]
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+-"1.0.1" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+
+[Jour 14]
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+Je vais réfléchir à ta proposition de chef...
+
+--- #130 · msg816925 · Lun 26 Avr 2010, 10:19 · Shanti (Phi-Karaho)
+Jour 14
+
+Au petit matin, le feu est sur le point de mourir, il faut faire quelque chose rapidement
+
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+Un peu plus loin dans le campement, shanti entend une sorte de discours. Intriguée, elle s'approche et arrive à temps pour entendre dire John Doe: Je me propose donc comme chef
+
+Pfiouuuu, il se croit où celui-là? Nous n'avons pas besoin d'un chef, nous nous en sortons très bien comme ça. Et si nous devions en élire un, je ne pense pas que je voudrais d'un sapeur-pompier sexy qui brandit des massues comme chef...
+
+--- #131 · msg816959 · Lun 26 Avr 2010, 11:20 · Cele31 (Shaolanana)
+Jour 14
+Je décidais de faire le plein de nourritures. En plus mon célèbre poisson aux baies plaisaient beaucoup. En tout cas l'autre zigoto de JD n'avait pas tardé pour demander le poste. Après avoir assommer l'un des nôtres, vla qui se prend pour un chef. Ce sera quoi au prochain tour, il noie quelqu'un ?
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+
+--- #132 · msg817008 · Lun 26 Avr 2010, 13:27 · missmariie (Shaolanana)
+Jour 14
+Non! Non! Non! Je ne veux pas de chef! Qu'on le brûle! En plus cela fera une pierre deux coups car on pourra peut-être être repéré. Et on sortira de ce trou perdu! YOUPIII !!!!
+
+-"4.2" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+
+--- #133 · msg817012 · Lun 26 Avr 2010, 13:35 · Gaelfe
+JOUR 14
+- Ah ben c'est l'comble, t'excuser! Non mais !
+Jamais, tu m'entends, JAMAIS, je n'aurais imaginé que l'un d'entre nous puisse ne serait-ce qu'envisager le quart de la moitié du dixième de ce crime affreux dont tu t'es rendu coupable! C'est scandaleux!
+Vous avez raison mes amies, un tel personnage ne mérite pas le poste de chef!
+Sur ce, je vais voir ce que Cele nous a rapporté de bon.
+
+3.1" Préparer la pitance (CT3) > Apporte 1 PC[/center]
+
+--- #134 · msg817271 · Lun 26 Avr 2010, 19:39 · Mrpolins (Mister Archipel)
+Je déclare que John doe peut se présenter dans le rôle de chef de camp! Veuillez voter au plus vite pour savoir qui il est.
+
+Si la majorité a trouvé, il sera éliminé, et le jeu reprendra.
+Sinon, John doe sera déclaré vainqueur.
+
+Bonne chance!
+
+--- #135 · msg817278 · Lun 26 Avr 2010, 19:49 · dine72 (Phi-Karaho)
+Après réflexion intense et étude attentive des éléments en notre possession et me basant sur une étude éclairée du genre humain (en supposant que JD en fait partie ou, tout du moins, réagit comme tout humain normalement constitué), je fais mon choix et déclare que John Doe est
+
+Sapeur Pompier sexy
+
+--- #136 · msg817281 · Lun 26 Avr 2010, 19:51 · Gaelfe
+Je fais la synthèse de ce qu'ont dit Shanti, Dine et Missmariie et je vote pour qu'on brûle le sapeur-pompier sexy!
+
+vote : Sapeur-pompier sexy
+
+--- #137 · msg817283 · Lun 26 Avr 2010, 19:53 · Shanti (Phi-Karaho)
+Au cas où ça n'aurait pas été pris en compte plus haut, je re-vote:
+
+Sapeur-pompier sexy
+
+--- #138 · msg817288 · Lun 26 Avr 2010, 19:56 · Mrpolins (Mister Archipel)
+(Au fait, vos posts ne doivent absolument pas être modifiés.)
+
+--- #139 · msg817326 · Lun 26 Avr 2010, 20:38 · maybe (Inahoderi)
+Et bien j'ai l'impression qu'on s'est fait passé le mot :
+vote : Sapeur-pompier sexy
+
+--- #140 · msg817454 · Lun 26 Avr 2010, 22:19 · Cele31 (Shaolanana)
+Je vote également pour sapeur-pompier sexy
+
+--- #141 · msg817535 · Lun 26 Avr 2010, 23:15 · Ouhlala (Shaolanana)
+Présente !
+
+Je rejoins mes camarades naufragés : Sapeur-Pompier Sexy
+Ce qui lui va tellement bien
+
+PS : puis-je encore poster pour le jour 14 ?
+
+--- #142 · msg817540 · Lun 26 Avr 2010, 23:20 · Mrpolins (Mister Archipel)
+Hop! Sept voix comme sapeur-pompier sexy.
+John doe était bien ce bel étalon là!
+
+John doe, tu es donc le maillon faible!
+Tu passes à la trappe, car tu es éliminé.
+
+Le jeu reprend pour les autres, vous pouvez poster vos actions de ce 14ème jour!
+Et demain... mini-event!
+
+--- #143 · msg817568 · Lun 26 Avr 2010, 23:41 · Ouhlala (Shaolanana)
+Jour 14
+
+Il me fallait méditer après l'échec de JD et pour cela j'allais
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+Ohhhh une révélation ! Je dois me proposer d'être votre chef pour vous guider vers le salut !
+Regardez tout ce que j'ai fait pour vous, cela vous convaincra j'en suis certaine :
+
+[Citer]
+Jour 1
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+JOUR 2
+-"0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+Jour 3
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+Jour 4
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+Jour 5
+-"2.2.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+Jour 6
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+Jour 7
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+Jour 8
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+Jour 9
+rien
+Jour 10
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+Jour 11
+Action supprimée par Polins. (Voir le post concerné.)
+-"0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+-"4.1" Veiller la nuit (CT4) > Apporte 1 PC
+Jour 12
+-"2.2.1" Nettoyer le campement (CT2) > Apporte 2 PC
+Jour 13
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+Jour 14
+-"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+--- #144 · msg817748 · Mar 27 Avr 2010, 11:55 · Mrpolins (Mister Archipel)
+L'action de piquer un roupillon était passé dans les filets mais impossible. Elle est donc supprimée.
+
+Mais Ouhlala est élisible! A vos claviers!
+
+--- #145 · msg817789 · Mar 27 Avr 2010, 12:26 · Cele31 (Shaolanana)
+Je vote pour en étudiant en 6ème année de doctorat.
+
+--- #146 · msg817818 · Mar 27 Avr 2010, 12:59 · Shanti (Phi-Karaho)
+Mouarf, j'hésite
+
+Allez je vote pour voyante, médium, para-psychologue
+
+--- #147 · msg817822 · Mar 27 Avr 2010, 13:01 · missmariie (Shaolanana)
+J'ai même pas eu le temps de voté pour JD Mais bon le principale c'est qu'il soit éliminé
+A peine remis de mes émotions qu'un autre ou plutôt une autre se prétend être chef. Non mais n'importe quoi!
+
+Et après une longue hésitation, je me décide à voter pour:
+
+Voyante, médium, para-psychologue
+
+--- #148 · msg817979 · Mar 27 Avr 2010, 14:52 · maybe (Inahoderi)
+Intéressant... Voilà un chef plus intriguant... Mais il est malin ce lionceau, j'aurais tendance à voter pour...
+
+[Vote ]Etudiant en 6ème année de Doctorat
+
+--- #149 · msg818152 · Mar 27 Avr 2010, 20:07 · Gaelfe
+Et un de moins! Au suivant !
+
+C'est Ouhlala qui souhaite règner sur nous tous à présent. Oh non! elle va nous obliger à charrier des tonnes de caillasses afin d'ériger une statue à son effigie....
+Se prosterner devant un félin en pierre qui a les cheveux devant les yeux, jamais!
+
+vote : étudiante en 6ème année de Doctorat
+
+--- #150 · msg818323 · Mar 27 Avr 2010, 23:06 · dine72 (Phi-Karaho)
+Malgré une réflexion intense et une étude attentive des éléments en notre possession mais ne pouvant me baser sur une étude éclairée du genre humain (nous avons affaire à une lionne), je reste dans le doute et l'expectative, deux hypothèses étant plausibles. Obligée de tirer à pile ou face mais ne souhaitant pas d'égalité, et pariant sur une intelligence reconnue de l'espèce léonine, je dis que Ouhlala est :
+
+Etudiante en 6ème année de Doctorat
+
+--- #151 · msg818361 · Mar 27 Avr 2010, 23:45 · xozaso (Shaolanana)
+Que de péripéties, et pourtant non JD ne sera pas chef. Quand à Ouhlala, je ne le pense pas non plus. On effet, mon petit doigt a comme dirais-t'on un 6ème sens.
+Vote : Etudiante en 6ème année de Doctorat
+
+--- #152 · msg818416 · Mer 28 Avr 2010, 00:22 · Mrpolins (Mister Archipel)
+Plus que quelques votes!!
+
+--- #153 · msg818515 · Mer 28 Avr 2010, 08:52 · Mrpolins (Mister Archipel)
+Ouhlala était bien l'étudiante en 6ème année de doctorat...
+Elle est par conséquent éliminée!
+
+Aujourd'hui, le soleil se lève après une longue journée et nuit de votes... Chacun des neuf survivants restants se sent pourtant en pleine forme. C'est pourquoi aujourd'hui, il y a double-ration de dés, double-ration d'actions! Profitez-en!
+
+Jour 15
+Dés=1+3
+
+--- #154 · msg818569 · Mer 28 Avr 2010, 10:25 · Shanti (Phi-Karaho)
+Après toutes ces agitations, shanti décide d’aller se changer les idées dans la forêt, une petite promenade lui fera du bien. Et qui sait, peut-être qu’elle tombera enfin sur des indigènes
+
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+Quelques heures plus tard, la panse bien rempli de baies diverses trouvé lors de sa promenade, shanti s’en va faire une sieste digestive à la plage. N’ayant trouvé encore une fois aucune trace d’indigènes qui pourraient les sortir de là, elle en profite pour
+
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #155 · msg818571 · Mer 28 Avr 2010, 10:28 · Shanti (Phi-Karaho)
+Lasse de voir le campement en désorganisation, shanti se dit que finalement un chef ne serait pas plus mal. Malgré le fait que ses deux prédécesseurs se soient fait bannir, elle prend son courage à deux mains et déclare devant tout le monde :
+
+« A mon tour, je me présente comme chef de camp, il est grand temps que les choses changent par ici »
+
+[Citer]
+Jour 1
+"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+Jour 2
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Jour 3
+-"0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+
+Jour 4
+-"4.3" Améliorer l’habitat (CT4) > Apporte 3 PC
+
+Jour 5
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+Jour 6
+"1.0.0" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+
+Jour 7
+-"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+Jour 8
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+
+Jour 9
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+-"3.1" Préparer la pitance (CT3) > Apporte 1 PC
+
+Jour 10
+-"3.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+
+Jour 11
+-"1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+
+Jour 12
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+Jour 13
+-"0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+
+Jour 14
+-"2.1" S’occuper du feu (CT2) > Apporte 1 PC
+
+Jour 15
+-"3.3" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+-"2.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+-"3.2" Guetter un navire au loin (CT3) > Apporte 2 PC
+
+--- #156 · msg818689 · Mer 28 Avr 2010, 14:18 · Mrpolins (Mister Archipel)
+C'était fait pour!
+
+Shanti est élisible! Les votes sont relancés! ^^
+Suara-t-elle se cacher mieux que ses prédécesseurs? C'est ce que nous allons voir!
+
+--- #157 · msg818708 · Mer 28 Avr 2010, 14:53 · Gaelfe
+Décidement, ça n'arrête pas! Shanti à présent... Faut dire qu'elle en a accompli des choses en 15 jours!
+Beaucoup même... Trop?
+
+Qui voudrait d'une informaticienne comme chef?
+
+vote : Informaticien multi-usage (Développeur / Web-designer / Infographiste / Garçon de course)
+
+--- #158 · msg818869 · Mer 28 Avr 2010, 20:34 · Cele31 (Shaolanana)
+Cela n'arrête pas ils veulent tous être chef. On n'a même pas le temps d'aller aux toilettes. He be il y a du choix dans son métier.
+
+vote : Informaticien multi-usage (Développeur / Web-designer / Infographiste / Garçon de course)
+
+--- #159 · msg818954 · Mer 28 Avr 2010, 22:00 · dine72 (Phi-Karaho)
+Fatiguée par mes multiples réflexions intenses et études attentives des éléments forunis par nos trois candidats successifs à la chefferie et n'ayant pas le temps de me baser sur une étude éclairée du genre humain (je suis en retard pour les votes), je me décide à dire, rejoignant mes autres camarades s'étant déjà prononcés, que shanti est :
+
+Informaticien multi-usage (Développeur / Web-designer / Infographiste / Garçon de course)
+et que par conséquent, occupant suffisament de fonctions, elle ne peut prétendre en plus à un poste de chef!
+
+--- #160 · msg819066 · Mer 28 Avr 2010, 23:35 · maybe (Inahoderi)
+Je suis tout à fait d'accord ! Laissez donc nous profiter de la plage et de ses activités en paix !
+
+vote : Informaticien multi-usage (Développeur / Web-designer / Infographiste / Garçon de course)
+
+--- #161 · msg819100 · Jeu 29 Avr 2010, 00:34 · missmariie (Shaolanana)
+Et bien. Et bien. Je vois que cela se bouscule au portillon pour le poste de chef!
+En ce qui me concerne je vais faire comme les autres et donc voté pour
+
+Informaticien multi-usage (Développeur / Web-designer / Infographiste / Garçon de course)
+
+--- #162 · msg819187 · Jeu 29 Avr 2010, 12:26 · Moussanot (Disciple de Whakapapa)
+Pareil pour moi, je pense que shanti est :
+
+Informaticien multi-usage (Développeur / Web-designer / Infographiste / Garçon de course)
+Désolé à tous pour mon manque de présence, j'avais zappé ...
+
+--- #163 · msg819393 · Jeu 29 Avr 2010, 19:03 · Mrpolins (Mister Archipel)
+Avec pleins de voix pour un rôle qu'elle ne possède pas, je déclara shanti gagnante! \o/
+
+Merci aux participants pour votre enthousiasme, la section a un nouveau souffle!
+
+Et sachez que la prochaine partie, de nouveaux rôles et de nouvelles actions entreront en jeu... Pour votre plus grand plaisir (ou pas ).
+
+[Citer]
+1- Moussanot - père au foyer et fier de l'être
+2- missmariie - cascadeur qui tombe à pic
+3- rastaman69 - l'opticien qui aime le rock et les loups
+4- dine72 - working-girl le jour, gogo-danseuse la nuit
+5- xozaso - voyante, médium, para-psychologue
+6- shanti - jack & co. le boucher des halles
+7- gaelfe - apiculteur chez Bouton Floral
+8- john doe - sapeur-pompier sexy
+9- Cele31 - vendeur en téléphonie mobile
+10- Ouhlala - étudiant en 6ème année de doctorat
+11- Maybe - saltimbanque du cirque d'hiver
+
+--- #164 · msg819427 · Jeu 29 Avr 2010, 19:55 · Gaelfe
+Shanti, chef?
+
+Aaaah non, hors de question !!!! Shanti, je vais te réduire en...
+
+Pardon? Vous avez dit "boucher des halles"?
+
+...
+
+GLOIRE A NOTRE NOUVELLE CHEF!!!!!
+
+--- #165 · msg819485 · Jeu 29 Avr 2010, 21:08 · Shanti (Phi-Karaho)
+Niark niark ayé j'ai pris le contrôle de ce cailloux
+
+Allez j'enlève mon déguisement d'informaticien et je déclare le barbecue ouvert !
+
+--- #166 · msg819562 · Jeu 29 Avr 2010, 22:26 · maybe (Inahoderi)
+Ouais youhou !!
+N'empêche blasée, j'étais presque prête à me présenter ...
+Moi ça me va comme chef ! Félicitations
+Et ça sera saucisse merguez pour moi !
+
+--- #167 · msg819637 · Ven 30 Avr 2010, 08:08 · john doe (Invité)
+Bravo Shanti
+tu me mettras un T-bone svp .
+
+et merci MrPo pour l'orga, c'était sympa et je me suis bien amusé et même si j'ai été le 1er éliminé, j'ai quand même paffé quelqu'un
+
+--- #168 · msg819736 · Ven 30 Avr 2010, 12:14 · Cele31 (Shaolanana)
+Bravo à Shanti et à Mr Polins pour l'organisation de ce jeu, je me suis bien amusée .
+
+--- #169 · msg819775 · Ven 30 Avr 2010, 13:46 · dine72 (Phi-Karaho)
+Bravo, mrpolins
+
+je réponds présente pour la prochaine partie
+
+--- #170 · msg819777 · Ven 30 Avr 2010, 13:50 · Ouhlala (Shaolanana)
+boucher des halles ! J'avais pas vu
+
+Bravo à la gagnante et merci Polins pour ta patience
+
+c'était vraiment sympa et puis tout le monde à mit des petits Rp marrants c'était vraiment cool pour ça
+
+--- #171 · msg820486 · Ven 30 Avr 2010, 23:15 · xozaso (Shaolanana)
+désolé, j'ai eu un problème d'ordinateur.
+
+En tout cas j'ai bien aimée !!!

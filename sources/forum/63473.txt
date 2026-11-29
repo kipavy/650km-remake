@@ -1,0 +1,48 @@
+# amanites phalloïdes
+
+forum: Aide et foire aux questions (FAQ)
+source: http://forum.650km.com/index.php?topic=63473.0
+messages: 8 (captures lues : 2)
+
+--- #0 · msg803585 · Ven 02 Avr 2010, 11:41 · Georges_
+Bonjour à tous,
+
+Pour mon premier message sur ce forum, j'aimerai avoir une petite aide sur la quête de la lance empoisonnée.
+J'ai scrupuleusement suivi les indications que j'ai pu glaner, acheté les gants, ainsi que le parchemin, je récolte des amanites phalloïdes sauf que... sauf que lorsque je consulte mon inventaire je n'ai qu'une amanite phalloïde et impossible de faire monter ce chiffre malgré mes différentes tentatives espacées dans le temps et à différents niveaux du jeu(je suis niveau 47).
+Qu'est-ce qui m'aurait échappé à votre avis ?
+
+Merci pour vos réponses.
+
+--- #1 · msg803590 · Ven 02 Avr 2010, 11:46 · sebllorente (Melanahnis)
+Tu cliques bien sur "ramasser des champignons étranges" et non "rammasser des champignons" au quel cas tu ne trouveras pas d'amanites
+
+--- #2 · msg803596 · Ven 02 Avr 2010, 11:50 · Georges_
+Vi vi vi, l'icône avec le p'tit gant vert et tout et tout.
+Le pire c'est que j'ai bien un message du genre, "vous avez ramassé XX amanites phalloïdes"
+
+--- #3 · msg803598 · Ven 02 Avr 2010, 11:52 · sebllorente (Melanahnis)
+et tu n'as toujours qu'une amanite en stock ? As tu pensé au correcteur de compte sur la page "Profil" ?
+
+--- #4 · msg803614 · Ven 02 Avr 2010, 12:06 · Georges_
+Ah, je progresse !
+
+[]
+
+> Votre compte comportait des erreurs
+> Votre compte comportait diverses erreurs qui sont maintenant corrigées. Si un problème persistait malgré tout, n'hésitez pas à venir sur le forum afin qu'un membre de l'équipe puisse vous aider.
+
+> Veuillez nous excuser pour la gêne occasionnée.
+
+Je n'ai plus ma seule et unique amanite par contre quand je tente de récolter de nouveau, j'ai le droit à ça: java.lang.NullPointerException.
+Je suppose que je dois aller sur le sous-forum d'aide technique (s'il y en a un)?
+
+--- #5 · msg803617 · Ven 02 Avr 2010, 12:13 · sebllorente (Melanahnis)
+oui je crois que tu devrais aller vers la section "Bugs" !!!
+
+--- #6 · msg803618 · Ven 02 Avr 2010, 12:15 · Georges_
+En fait, il suffisait d'attendre un rafraichissement chez 650km.
+Merci beaucoup pour tes conseils et ton temps
+
+--- #7 · msg803619 · Ven 02 Avr 2010, 12:18 · sebllorente (Melanahnis)
+tant mieux si j'ai pu t'aider
+Bon jeu à toi

@@ -1,0 +1,940 @@
+# [Solution Quête] Le chemin du pirate
+
+forum: Le journal du zéro
+source: http://forum.650km.com/index.php?topic=41324.0
+messages: 15 (captures lues : 10)
+
+--- #0 · msg543639 · Ven 22 Aoû 2008, 14:52 · Le Vieux Sage (Modérateur)
+[image http://i220.photobucket.com/albums/dd57/Soliante/650/Tombeau-1.gif]
+
+[Citation de: Important]
+
+> [image http://media.650km.com/media/7/data/objets/545/50464838.gif]
+> Il faudra que le joueur soit en possession du livre d’armes 5
+> pour effectuer cette quête unique.
+
+[Citer]
+
+> ETAPE 1
+
+[image http://media.650km.com/media/7/data/actions/141/22126095.gif]
+
+Sur Shaolan
+► Dans la clairière, en G7, le joueur peut trouver un arbre creux. Une action spéciale y est présente : "Récupérer le tube en bois dans l'arbre creux"
+
+[image http://lline650.free.fr/Quetes/ArbreCreuxShaolan.png] [image http://media.650km.com/media/7/data/actions/467/46316602.gif]
+Case G7
+► Elle permet de récupérer 1 « Parchemin verdâtre de Brigand».
+
+[Citation de: Message]
+
+> [image http://media.650km.com/media/7/data/objets/633/40067378.gif]Vous voyez un très vieil arbre dont la base du tronc est creux, vous voyez un objet à l’intérieur. Vous trouvez un tube en bois que vous ouvrez, vous en sortez un parchemin verdâtre.
+
+> « Pitance de phacochère ! Il faut que je retrouve mon cousin, ce Rackham s’est déjà trop longtemps joué de moi.
+> Depuis près de 4 mois il arrive à se cacher dans cet archipel, et même après avoir retrouvé son refuge je n’arrive pas à mettre la main sur lui, ni sur son trésor.
+> Je suis sûr qu’il se cache derrière cette cascade, mais j’ignore comment y entrer à nouveau, une autre idole à trouver peut-être ? Non ce serait trop facile…
+> Je suis retourné sur cette île marécageuse où je suis sûr d’y trouver un indice.»
+
+[image http://media.650km.com/media/7/data/actions/161/15932414.gif]
+
+Sur Namoha
+► Le joueur doit se rendre sur la case A9 (bateau pirate). Une action est alors visible : "Chercher un lieu caché dans le bateau" (nécessite d’être équipé d’une loupe – 5 NRJ)
+
+[image http://media.650km.com/media/7/data/actions/468/8369339.gif] [image http://media.650km.com/media/7/data/actions/469/92420132.gif]
+► Il faut effectuer cette action 10 fois. Un message précise : Vous fouillez et sentez que vous êtes prêt de trouver quelque chose
+► La dixième fois, une nouvelle action apparait : "Ouvrir le panneau secret".
+(-1 marteau-pointe, -30 NRJ) (Nota bene : le marteau pointe doit être en stock et non équipé)
+
+► Gain : 1 « panneau en bois gravé».
+
+[Citation de: Message]
+
+> [image http://media.650km.com/media/7/data/objets/634/44247166.gif]Vous sortez votre loupe et tel un détective vous scrutez ce bateau pirate échoué. Au bout de plusieurs investigations vous remarquez enfin un défaut dans la paroi intérieur de la coque du bateau comme si il y avait une cachette ici.
+> Vous prenez 1 marteau et 1 pointe et dégagez soigneusement le panneau de la cachette, vous voyez tout de suite un coffre fermé à clé, avec une gravure de flamme sur une plaque en métal. Un message est gravé sur le revers du panneau de la cachette.
+
+> « Moi Rackham, le plus grand des pirates je suis obligé de fuir comme un lâche ! Brigand, mon satané cousin ne cesse de me poursuivre, il veux mon trésor mais ne réussira qu’à attirer la malédiction de cet archipel sur lui.
+> L’entrée de mon refuge est gardée jour et nuit, il m’est impossible d’y accéder par la cascade, heureusement que j’ai trouvé ce passage secret dans les montagnes, je prépare ma vengeance…
+> Cette île sera son tombeau..»
+
+► Pour ouvrir le coffre qui a été mis à jour, le joueur doit d'abord trouver la clé de feu qui se trouve dans les tréfonds du fortin.
+► Dès que le joueur a enlevé le panneau en bois il voit l'action : Utiliser la clé de feu (-5 énergie), mais il ne pourra ouvrir le coffre que lorsqu'il aura la clé.
+
+[image http://media.650km.com/media/7/data/actions/470/33225515.gif]
+
+--- #0 · msg543643 · Ven 22 Aoû 2008, 14:59 · Le Vieux Sage (Modérateur)
+[image http://i220.photobucket.com/albums/dd57/Soliante/650/Ouille.gif]
+
+[image http://media.650km.com/media/7/data/actions/144/88511186.gif]
+
+Sur Mokona
+► Se rendre sur une case du volcan de Mokona et effectuer l'action "Ramasser un œuf géant".
+[image http://media.650km.com/media/7/data/actions/163/85416666.gif]
+
+Sur l'île où est installé votre campement
+► Une fois rentré à votre campement, vous aurez un nouvel élément exploitable : votre œuf. Il faudra bien en prendre soin et le réchauffer tous les jours au coin de votre feu de camp pour le voir grandir.
+
+[image http://media.650km.com/media/7/data/actions/164/17070478.gif] [image http://media.650km.com/media/7/data/actions/165/19423250.gif] [image http://media.650km.com/media/7/data/actions/167/31944107.gif]
+
+► Dans un premier temps vous devrez donc le réchauffer jusqu'à ce que l'oeuf change en une version plus colorée, puis finisse par éclore. Pour cela, il faut bien sûr dans un premier temps allumer un feu dans votre campement.
+
+► Il est possible que votre œuf ne passe pas correctement le cap d'une évolution et que l'expérience rate, se terminant en œuf au plat géant. Vous devrez alors recommencez en retournant chercher un nouvel œuf au volcan.
+[image http://media.650km.com/media/7/data/objets/404/79248543.gif]
+
+► Si vous ne pouvez pas nourrir correctement votre bébé dino, ou que vous oubliez de réchauffer votre œuf, pas de panique, il va juste arrêter d'évoluer et reprendra le cours de son évolution quand vous vous occuperez à nouveau de lui.
+
+[Citation de: Evolutions successives]
+
+> [image http://media.650km.com/media/7/data/objets/398/61469395.gif]► Un œuf géant un peu froid, qui fait toc-toc quand vous tapez dessus. Vous devez le réchauffer 1 fois par jour au coin du feu.
+> (Au passage de l'œuf à l'œuf coloré, il se peut que ça échoue)
+
+> [image http://media.650km.com/media/7/data/objets/399/70626647.gif]► Un œuf géant tacheté de rouge et de vert encore un peu froid. Vous devez le réchauffer 1 fois par jour au coin du feu.
+> (Au passage de l'œuf coloré au bébé dino, il se peut que ça échoue)
+
+> [image http://media.650km.com/media/7/data/objets/400/11625765.gif]► Un bébé dino en pleine croissance qui reste toujours dans sa coquille. Vous devez le nourrir 1 fois par jour avec de la viande.
+> (Le passage du bébé dino au petit dino se passe sans soucis, mais veillez bien à le nourrir correctement)
+
+> [image http://media.650km.com/media/7/data/objets/401/39917785.gif]► Un petit dino qui peut chasser pour vous si vous lui demandez gentiment. Il part chasser pour vous 1 fois par jour et vous rapporte donc de la viande en grande quantité.
+> (Le petit dino chasse pour vous, mais il se peut très bien qu'il décide de s'enfuir et de ne plus jamais revenir... Dans ce cas, vous pouvez recommencer la quête en retournant chercher un œuf géant sur le volcan.)
+
+Les gains et bonus
+[image http://media.650km.com/media/7/data/actions/168/70169206.gif]
+► De la viande en grande quantité rapportée par votre petit dino domestiqué.
+Attention, en prenant de l'age, votre petit dino retrouvera ses instincts les plus primaires... méfiance... Il pourrait très bien se sauver ou vous prendre pour son petit déjeuner...
+
+--- #0 · msg543644 · Ven 22 Aoû 2008, 15:00 · Le Vieux Sage (Modérateur)
+[image http://i220.photobucket.com/albums/dd57/Soliante/650/Le-Chemin-du-pirate.gif]
+
+[Citation de: Important]
+
+> [image http://media.650km.com/media/7/data/objets/105/36338109.gif] ou [image http://media.650km.com/media/7/data/objets/415/58658.gif]
+
+> Il faut que le joueur soit équipé du sabre pirate ou du sabre de Rackham pour mener cette quête jusqu’au bout.
+
+[Citer]
+
+> ETAPE 1 : Sur les traces de Rackham
+
+[image http://s220.photobucket.com/albums/dd57/Soliante/650/th_VoyagerversNamoha.gif]
+
+Sur namoha
+
+► Si le joueur possède au moins 1 cristal luminescent, 1% santé et 1 unité de tissu il voit une action dans les marais : "S’approcher de la roche brillante" (-1% santé, -1 tissu).
+
+[image http://lline650.free.fr/Quetes/MaraisNamoha.png]
+Un marais
+(quelconque) [image http://i220.photobucket.com/albums/dd57/Soliante/650/sapprocherdelarochebrillante.gif]
+
+► Gain : 1 « Message de Rackham».
+
+[Citation de: Message]
+
+> [image http://media.650km.com/media/7/data/objets/546/91627728.gif]« Du cristal bleu que vous avez trouvé dans les ruines s’illumine. Vous voyez une sorte de stèle devant vous qui s’illumine d’une lueur bleue.
+> Vous passez le cristal devant la pierre et vous voyez qu’un message y est gravé :
+
+> « Moi Rackham, le pirate à la barbe pourpre ai trouvé mon refuge. Caché aux yeux de tous il ne sera révélé qu’aux partisans de ma cause.
+> Frères pirates, trouvez-moi ! Nous ferons la peau à ce Brigand le bon Jean de malheur.
+
+> R.»
+
+> Vous prenez un morceau de tissu que vous avez sur vous et notez ce qui est écrit avec un peu de votre sang.
+> Vous perdez 1 point de santé et 1 unité de tissu.
+> Vous récupérez un nouvel objet de quête : message de Rackham.
+
+► Le joueur doit ensuite se rendre sur la case G4 de Namoha (foret dense).
+► Une action y est alors visible, si le joueur est bien équipé d'un sabre : "Coupez les branches épaisses" (-10% énergie)
+
+[image http://lline650.free.fr/Quetes/ForetDenseNamoha.png]
+Forêt Dense
+(G4) [image http://i220.photobucket.com/albums/dd57/Soliante/650/couperlesbranchesepaises.gif]
+
+► Cette action nécessite d’être équipé d’une machette épaisse. Si le joueur n’est pas équipé de la machette épaisse il verra le message suivant : «Une machette épaisse sera nécessaire pour déblayer ce coin. »
+► L'action doit être réalisée 10 fois, et coûte 10 points d’énergie à chaque tentative.
+► Une fois cette action effectuée 10 fois, une nouvelle action apparait : "Lire le message lumineux" (-1% santé, -1 tissu).
+
+[image http://i220.photobucket.com/albums/dd57/Soliante/650/recopierlemessagelumineux.gif]
+► Gain : 1 « Message du Grimoire de Rackham».
+
+[Citation de: Message]
+
+> [image http://media.650km.com/media/7/data/objets/548/11081290.gif]« Vous approchez un cristal bleu d’un gros rocher qui se dégage de l’environnement.
+> Vous voyez qu’un message y est gravé :
+
+> « Frère pirate, trouver mon refuge ne sera pas une chose aisée.
+
+> J’ai parcouru tant de chemin dans cet archipel et placé maints indices pour que tu me trouves. Là où la terre crache du feu sera l’étape pour que l’on se retrouve.
+> En cherchant bien tu trouvera la roche bleue à creuser.
+
+> Si tu es digne de me rencontrer tu saura comment ouvrir cette pierre qui me sert de grimoire, car un trésor s’y cache.
+> Rejoint moi frère pirate !
+
+> R.»
+
+> Vous prenez un morceau de tissu que vous avez sur vous et notez ce qui est écrit avec un peu de votre sang.
+> Vous perdez 1 point de santé et 1 unité de tissu.
+> Vous récupérez un nouvel objet de quête : message du grimoire de Rackham.
+
+► Toujours sur la même case, une nouvelle action est alors apparue. Pour ouvrir la pierre, il faut que le joueur possède sur lui 5 cristaux luminescents et une masse (et soit toujours équipé d'un sabre).
+Il voit alors l’action : "Ouvrir la pierre" (-5 cristaux, -1 masse, -10% énergie)
+
+[image http://lline650.free.fr/Quetes/ForetDenseNamoha.png]
+Forêt Dense
+(G4) [image http://i220.photobucket.com/albums/dd57/Soliante/650/ouvrirlapierre.gif]
+
+► Gains :
+
+[Citer]
+
+> 50 unités de fer
+> 1 javelot
+> 20 points d’aventure 50
+> [image http://media.650km.com/media/7/data/objets/350/65332727.gif] 1
+> [image http://media.650km.com/media/7/data/objets/544/16138789.gif] 20
+> [image http://media.650km.com/media/7/data/objets/309/99540924.gif]
+
+--- #1 · msg543641 · Ven 22 Aoû 2008, 14:55 · Le Vieux Sage (Modérateur)
+[Citer]
+
+> ETAPE 2
+
+[image http://media.650km.com/media/7/data/actions/141/22126095.gif]
+
+Sur Shaolan
+
+► Aiguillé par le message du panneau gravé, le joueur se rend en B7 (grotte humide).
+
+[image http://media.650km.com/media/7/data/iles/1/52581914.png]
+Case B7
+
+► Il voit alors une action "Faire un barrage de déviation du flux d’eau"
+(-2000 argiles, - 2000 algues gluantes, - 2000 pierres, -30 énergie)
+
+[image http://media.650km.com/media/7/data/actions/471/46333041.gif]
+
+► Une fois le barrage réalisé, une nouvelle action apparait :
+"S’enfoncer dans la grotte humide". (- 5 énergie)
+
+[image http://media.650km.com/media/7/data/actions/472/56782526.gif]
+
+--- #1 · msg543646 · Ven 22 Aoû 2008, 15:01 · Le Vieux Sage (Modérateur)
+[Citer]
+
+> ETAPE 2 : Sous la roche bleue
+
+[image http://i220.photobucket.com/albums/dd57/Soliante/650/voyagerversMoko.gif]
+
+Sur Mokona
+
+► Le joueur doit se rendre en B7 (Pic du volcan).
+► Une nouvelle action y est disponible :
+"Creuser la terre bleue" (-1 pelle rudimentaire, -10% énergie)
+► Le joueur doit effectuer cette action 10 fois. Il perd 1 pelle à chaque action.
+
+[image http://lline650.free.fr/Quetes/VolcanMokona.png]
+Pic du Volcan
+(B7) [image http://i220.photobucket.com/albums/dd57/Soliante/650/creuserlaterrebleue.gif] [image http://i220.photobucket.com/albums/dd57/Soliante/650/ramasserlecoffre.gif]
+
+► Lorsque l’action a été effectuée 10 fois, le joueur voit une nouvelle action :
+"Ramasser le coffre" (-10% énergie)
+
+► Le coffre contient des objets et un parchemin :
+
+[Citer]
+
+> 1 bouclier en fer
+> 20 bouteilles d’alcool
+> 50 grès
+> 1 moule en sable à vert pour lame de fer
+> 1 Parchemin crasseux de Rackham
+> [Objet de quête] 1
+> [image http://media.650km.com/media/7/data/objets/550/32227288.gif]20
+> [image http://media.650km.com/media/7/data/objets/107/3047329.gif]50
+> [image http://media.650km.com/media/7/data/objets/553/22913955.gif]1
+> [image http://media.650km.com/media/7/data/objets/551/80780864.gif]
+
+[Citation de: Parchemin crasseux]
+
+> [image http://media.650km.com/media/7/data/objets/552/25977390.gif]« Frère pirate, j’ai laissé dans ce coffre ce qu’il te faudra pour survivre à l’étape suivante.
+> J’ai perdu ma main il y a quelques mois, dévorée par un terrible requin. Heureusement j’arrive toujours à tenir une bouteille de l’autre main.
+> Retrouve le requin qui m’a mutilé car je tenais l’indice que je devais dissimuler dans ce coffre.
+> Ces bêtes se dévorant entre eux, cela risque d’être compliqué de trouver le bon, mais un pirate ne se laisse pas décourager par une partie de pêche difficile !
+
+> Je t’attends frère !
+> R. »
+
+--- #2 · msg543647 · Ven 22 Aoû 2008, 15:01 · Le Vieux Sage (Modérateur)
+[Citer]
+
+> ETAPE 3 : Les dents de la mer
+
+[image http://i220.photobucket.com/albums/dd57/Soliante/650/V2Lagoncopie.gif]
+
+Sur l'océan...
+[image http://media.650km.com/media/7/data/iles/2/4207770.png]
+N'importe quel lagon
+► Le joueur pourra voir sur les cases "lagon" l’action spéciale suivante : "Chasser le grand requin blanc" (visible seulement s'il est toujours équipé d'un sabre).
+
+[image http://i220.photobucket.com/albums/dd57/Soliante/650/Requinblcagressif.gif]
+► Le requin n'est trouvable que pendant une heure, toutes les quatre heures.
+► Le joueur pourra trouver un requin blanc spécial parmi les autres requins qu’il pourra chasser grâce à cette action spéciale.
+
+► Ce requin possède sur lui les objets suivants :
+
+[Citer]
+
+> 900 poissons
+> 100 pointes en os
+> 50 points d’aventure
+> 1 bouteille avec un message dedans [Objet de quête] 900
+> [image http://media.650km.com/media/7/data/objets/6/72374271.gif]100
+> [image http://media.650km.com/media/7/data/objets/601/61547904.gif]50
+> [image http://media.650km.com/media/7/data/objets/309/99540924.gif]
+
+[Citation de: Message]
+
+> [image http://i220.photobucket.com/albums/dd57/Soliante/650/bouteilleavecdesmessagesdedans.gif]« Frère pi..te, qu’y a-t-il de pl.s t.is.e pour nous que d’être o..igé de p.rcou.r les terres, ar..es de su.croît…
+> Je dois abs.lu.ent rendre l’ac..s à mon refuge d.g.e de nous, a.nsi je ser..s à l’abri de mon sat.né c..sin.
+> Il n’aura pas mon t.és.., il app.rtient aux P.r.es ! Le .ode est .orme., les ..ens d’un pirate lui .ppar.ie..ent jusqu’à ce qu’un a.tre les lui p..nne.
+
+> Sur ce.te .le où le .éser. ..mpe tu devras br.le. là où est i.scri. notre .a.q.e. Tu tro..eras alors la c.é qui ser…a à .uv.ir mon r.fu.e.
+
+> Je t’at..nds frè.e !
+> R.»
+
+[Citation de: Décodage du message]
+
+> « Frère pirate, qu’y a-t-il de plus triste pour nous que d’être obligé de parcourir les terres, arides de surcroît…
+> Je dois absolument rendre l’accès à mon refuge digne de nous, ainsi je serais à l’abri de mon satané cousin.
+> Il n’aura pas mon trésor, il appartient aux Pirates ! Le code est formel, les biens d’un pirate lui appartiennent jusqu’à ce qu’un autre les lui prenne.
+
+> Sur cette île où le désert rampe tu devras brûler là où est inscrit notre marque. Tu trouveras alors la clé qui servira à ouvrir mon refuge.
+
+> Je t’attends frère !
+> R.»
+
+--- #2 · msg543655 · Ven 22 Aoû 2008, 15:10 · Le Vieux Sage (Modérateur)
+[Citer]
+
+> ETAPE 3 : ENTREE DE LA GROTTE HUMIDE
+
+► Après avoir monté la déviation de fortune pour dévier le cours d’eau de la grotte, vous voyez qu’une corniche vous permet de vous enfoncer un peu plus loin.
+Vous y posez le pied et vous vous agrippez au mur.
+
+Vous continuez votre progression sur cette corniche puis arrivez sur un terre-plein où le sol semble stable et sec.
+Il fait très sombre ici, il vas être dangereux de continuer sans une torche résistante à l’humidité qui règne ici.
+
+► Une nouvelle action est alors visible : Allumer une torche
+(-1 gros amadouvier, -10 bois, -5 tissus épais, -1 boîte d'allumettes, -5 énergie)
+
+[image http://media.650km.com/media/7/data/actions/474/1741103.gif]
+
+► L’amadouvier peut se trouver dans la jungle et n'est visible que lorsque le joueur a accès à cette salle de la grotte.
+[image http://media.650km.com/media/7/data/iles/3/79563655.png]
+Une jungle quelconque
+► Une action spéciale est disponible sur toutes les cases Jungle :
+"Chercher un amadouvier" (-5 énergie)
+
+[image http://media.650km.com/media/7/data/actions/473/54449297.gif]
+► Résultats de l'action :
+
+[Citation de: table des probabilités]
+
+> Quelle ressourceCatégorieCombienQuel %
+
+> _________________________________________________________________________
+
+> Fruits et légumesRessource végétaleEntre 15 et 2080%
+
+> Amanite phalloïdeRessource végétaleEntre 1 et 515%
+
+> [image http://media.650km.com/media/7/data/objets/637/31919432.gif]
+> Gros amadouvier
+
+> Objet de quête
+> 1
+> 5%
+
+► Dès que le joueur trouve le gros amadouvier, l’action n’est plus disponible.
+
+[image http://media.650km.com/media/7/data/actions/141/22126095.gif] [image http://lline650.free.fr/Quetes/GrotteShaolan.png]
+
+Retour dans la Grotte de Shaolan
+
+► "Allumer une torche"
+(-1 gros amadouvier, -10 bois, -5 tissus épais, -1 boîte d'allumettes, -5 énergie)
+
+► Vous entourez de tissu épais quelques morceaux de bois de taille idéale, vous extrayez un peu d’amadou du gros champignon, que vous étalez sur le tissu puis l’allumez.
+Il fait maintenant très clair dans ce couloir, et là vous remarquez tout de suite sur la paroi des petits cristaux qui reflètent la lumière, vous n’êtes pas expert mais on dirait du plomb sous sa forme naturelle.
+
+► Vous récupérez :
+
+[Citer]
+
+> 1 torche d’amadou [objet de quête]
+> Entre 20 et 100 unités de plomb (Ressource Minérale)
+> 50 points d’aventure 1
+> [image http://media.650km.com/media/7/data/objets/639/69538520.gif] 20 à 100
+> [image http://media.650km.com/media/7/data/objets/568/95407337.gif] 50
+> [image http://media.650km.com/media/7/data/objets/309/99540924.gif]
+
+► Vous pouvez continuer de progresser dans le couloir.
+
+[image http://media.650km.com/media/7/data/actions/485/45268134.gif]
+
+--- #3 · msg543649 · Ven 22 Aoû 2008, 15:01 · Le Vieux Sage (Modérateur)
+[Citer]
+
+> ETAPE 4 : La Marque des Pirates
+
+[image http://i220.photobucket.com/albums/dd57/Soliante/650/Voyagerverskaraho.gif]
+
+Sur Karaho
+► Le joueur se rend sur Karaho, dans le Désert Aride, en C8. Il y trouve une action spéciale : "Brûler la marque pirate dans le sol" (-50 boites d’allumettes, -5 bidons d’essence, -10% énergie)
+
+[image http://lline650.free.fr/Quetes/DesertAride.png]
+Désert Aride
+(C8) [image http://i220.photobucket.com/albums/dd57/Soliante/650/brulerlamarquedupirate.gif] [image http://i220.photobucket.com/albums/dd57/Soliante/650/fouillerlescendres.gif]
+
+► Lorsque l’action a été effectuée, cela dévoile une autre action : "Fouiller les cendres" (-10% énergie)
+
+► Gains :
+
+[Citer]
+
+> 2 pointes en fer
+> 1 idole en jade [Objet de quête]
+> 50 points d’aventure 2
+> [image http://media.650km.com/media/7/data/objets/543/22659655.gif]1
+> [image http://media.650km.com/media/7/data/objets/602/82461405.gif]50
+> [image http://media.650km.com/media/7/data/objets/309/99540924.gif]
+
+► Sur l’idole en jade est gravé un message :
+
+[Citation de: Message]
+
+> [image http://media.650km.com/media/7/data/objets/602/82461405.gif]
+> « Cette idole est la clé.
+> Là où l’eau coule un peu plus qu’ailleurs, tu trouveras mon refuge.
+
+> R.»
+
+--- #3 · msg543666 · Ven 22 Aoû 2008, 15:22 · Le Vieux Sage (Modérateur)
+[Citer]
+
+> ETAPE 4 : LE COULOIR DE RONCES
+
+► Vous continuez de progresser dans le couloir lorsque vous êtes bloqué et face à un véritable mur de ronces.
+Des racines, des branches, le tout armé d’épines grosses et tranchantes comme des dents de requins.
+Il va falloir trouver une solution pour se débarrasser de ça.
+
+► "Débroussailler"
+(-1 marmite en tôle, -1000 fruits, -100 bois, -1 bêches, -5 machettes à bois, -5 énergie)
+
+[image http://img514.imageshack.us/img514/4168/57861311hq6.gif]
+
+► Vous vous souvenez soudain d’une vieille recette de votre grand-mère qui réussissait à éradiquer n’importe quelle plante résistante avec sa mixture de pomme de terre.
+Vous sortez une marmite en tôle, la remplissez d’eau et la faite bouillir sur un tas de bois en feu.
+Une fois à ébullition vous ajoutez une incroyable quantité de pommes de terre et laissez bouillir durant plusieurs heures.
+Pendant ce temps vous tranchez, coupez et arrachez les plus gros morceaux de ronces et de racines que vous pouvez, mais vos vêtements en prennent un coup.
+Vous perdez 5 de solidité à tous vos vêtements.
+
+Enfin, une fois la mixture complètement bouillie, vous versez l’eau des pommes de terre sur le sol pour éviter que les ronces repoussent.
+C’est sûr, quand vous repasserez ici, la route sera sans danger.
+
+Vous traversez le mur de ronces et poursuivez votre lente progression lorsque vous remarquez un objet singulier coincé dans des racines.
+
+► Vous récupérez :
+
+[Citer]
+
+> 1 boule en fer [objet de quête]
+> 200 unités de noyer (Ressource Végétale)
+> 100 points d’aventure 1
+> [image http://media.650km.com/media/7/data/objets/640/77217263.gif] 200
+> [image http://media.650km.com/media/7/data/objets/485/25459642.gif] 100
+> [image http://media.650km.com/media/7/data/objets/309/99540924.gif]
+
+[image http://media.650km.com/media/7/data/actions/485/45268134.gif]
+
+--- #4 · msg543650 · Ven 22 Aoû 2008, 15:02 · Le Vieux Sage (Modérateur)
+[Citer]
+
+> ETAPE 5 : A l'assaut du Refuge
+
+[image http://i220.photobucket.com/albums/dd57/Soliante/650/VoyagerversShaol.gif]
+
+Sur Shaolan
+
+► Le joueur doit se rendre en F7 (Source d’eau), où il trouve l’action spéciale : "Présenter l’idole à la source".
+
+[image http://i220.photobucket.com/albums/dd57/Soliante/650/Prsenteridolelasource.gif]
+► Une action l’amène alors dans une salle des ruines où les 5 premières actions du fortin sont visibles et peuvent s’enchaîner sans avoir à sortir du fort. Le joueur peut également sortir pour aller récolter les objets nécessaires à la réalisation de ces actions : tant qu'il aura l'idole en jade et qu'il sera équipé d'un sabre, il pourra à nouveau entrer dans le fortin.
+
+REFUGE DE RACKHAM
+
+[Citation de: Message]
+
+> Vous levez l’idole devant la cascade d’eau, et vous remarquez que son débit diminue.
+> Vous passez la cascade d’eau et découvrez un passage creusé dans la terre.
+> Vous arpentez un long chemin étroit et sombre puis au bout d’une heure vous entrez dans une sorte de géode naturelle. Là, flanquée contre la paroi vous voyez un vieux fortin en bois usé par le temps.
+> Flottant difficilement dans un courant d’air, vous voyez un reste de l’étendard des pirates.
+> Vous passez la porte du fortin et découvrez la place centrale.
+
+[image http://media.650km.com/media/7/data/actions/356/18947150.gif]
+► "Fouiller la partie de gauche du fortin" (-10% énergie, -100 cristaux lumineux, -1 pioche)
+► Le joueur doit posséder 100 cristaux luminescents et 1 pioche de mineur
+
+► Nota Bene : cette action n'est pas visible si le joueur possède déjà un pistolet à silex (trouvé par exemple dans les ruines).
+
+[Citation de: Partie gauche du fortin]
+
+> Vous enjambez des poutres et des caisses, vous manquez à plusieurs reprises de trébucher.
+> Vous entrez dans une sorte de remise et vous fouillez les lieux.
+> Au bout d’un instant vous remarquez que les cristaux luminescents que vous avez sur vous commencent à briller.
+> Vous vous approchez d’un mur d’où vous provient un courant d’air.
+> C’est très clair, le mur cache quelque chose.
+> Vous prenez 1 pioche et brisez le mur.
+> Lorsque le mur est détruit vous pénétrez dans une salle totalement noire, seul les cristaux semblent éclairer ce lieu.
+> Vous jetez une centaine de cristaux dans la pièce et vous comprenez tout de suite que vous êtes tombé sur l’armurerie !
+
+> Vous récupérez :
+
+> [Citer]
+
+> > 1 bouclier en bois
+> > 1 sabre pirate
+> > 1 pistolet à silex 1
+> > [image http://media.650km.com/media/7/data/objets/605/24524364.gif]1
+> > [image http://media.650km.com/media/7/data/objets/105/36338109.gif]1
+> > [image http://media.650km.com/media/7/data/objets/604/8948755.gif]
+
+[image http://media.650km.com/media/7/data/actions/357/8106172.gif]
+► "Fouiller la partie de droite du fortin" (-10% énergie, -1000 pierres)
+► Le joueur doit posséder au moins 1000 pierres.
+
+► Nota Bene : cette action n'est pas visible si le joueur possède déjà des munitions pour pistolet à silex (trouvées par exemple dans les ruines).
+
+[Citation de: Partie droite du fortin]
+
+> Vous enjambez des poutres et des caisses, vous manquez à plusieurs reprises de trébucher.
+> Vous entrez dans une sorte de remise et vous fouillez les lieux.
+> Vous ouvrez une porte d’où provient une forte odeur de soufre.
+> Vous voyez une énorme cage dans un coin de la salle avec une sorte de tapis bondé d’objets divers.
+> Vous voyez au fond de cette salle différents trous avec des annotations au-dessus, 50cm, 25cm, 10cm.
+> Il s’agit d’un jeu comme à la fête foraine !
+> Il faut jeter des objets dans les trous pour faire tourner le tapis afin d’amener les objets au bord de la cage.
+> Vous prenez une énorme quantité de pierre et vous commencez à jouer… après un très long moment vous gagnez !
+
+> Vous récupérez :
+
+> [Citer]
+
+> > 5 cordelettes
+> > 5 tissus épais
+> > 1 anti-poison
+> > 20 munitions pour pistolet à silex 5
+> > [image http://media.650km.com/media/7/data/objets/351/48191955.gif]5
+> > [image http://media.650km.com/media/7/data/objets/364/78984601.gif]1
+> > [image http://media.650km.com/media/7/data/objets/607/23829053.gif]20
+> > [image http://media.650km.com/media/7/data/objets/606/46107810.gif]
+
+[image http://media.650km.com/media/7/data/actions/380/61198361.gif]
+► "Fouiller la partie supérieure du fortin" (-1 hache de bûcheron, -10% énergie)
+► Le joueur doit posséder au moins 1 hache de bûcheron
+
+► Nota Bene : cette action n'est pas visible si le joueur possède déjà de la poudre noire (trouvée par exemple dans les ruines).
+
+[Citation de: Partie supérieure du fortin]
+
+> Vous gravissez l’escalier en bois en essayant de ne pas traverser une marche pourrie.
+> Vous êtes sur la palissade, vous surplombez le fortin et d’où vous êtes vous voyez l’envers de la cascade.
+> Il y a tout un tas de débris ici, vous fouillez un peu le coin et tombez sur plusieurs sacs suspendus par une énorme poutre.
+> Vous prenez votre hache de bûcheron et abattez cette poutre.
+
+> Vous récupérez :
+
+> [Citer]
+
+> > 20 unités de grès
+> > 20 unités de fer
+> > 20 unités de sable à vert
+> > 100 unités de bois
+> > 5 unités de poudre noire 20
+> > [image http://media.650km.com/media/7/data/objets/553/22913955.gif]20
+> > [image http://media.650km.com/media/7/data/objets/350/65332727.gif]20
+> > [image http://media.650km.com/media/7/data/objets/352/22800041.gif]100
+> > [image http://media.650km.com/media/7/data/objets/2/45343258.gif]5
+> > [image http://media.650km.com/media/7/data/objets/609/23748036.gif]
+
+[image http://media.650km.com/media/7/data/actions/381/32731754.gif]
+► "Fouiller la tourelle sud du fortin" (-1 fusée de détresse, -1 lance, -10 ficelles, -50 cordelettes, -10% énergie)
+► Le joueur doit possèder au moins 1 fusée de détresse, 1 lance, 10 ficelles, 50 cordelettes.
+
+► Nota Bene : cette action n'est pas visible si le joueur possède déjà des billes de plomb (trouvées par exemple dans les ruines).
+
+[Citation de: Tourelle sud]
+
+> Vous empruntez l’escalier en colimaçon de la tourelle puis, au bout de quelques minutes arrivez au sommet.
+> Vous jetez un œil par les créneaux en pierre de la tour, et votre regard s’arrête sur une sorte de promontoire naturel de la grotte, inaccessible à pied et qui ne peux être remarqué que de ce point de vue.
+> Sur ce promontoire vous voyez une très grosse caisse.
+
+> Vous prenez une lance et une fusée de détresse que vous attachez fortement l’une à l’autre avec de la ficelle. Vous attachez la cordelette au bout de la lance.
+
+> Vous placez la lance sur un créneau, visez un peu au dessus de la caisse et mettez le feu à la fusée.
+> La lance fonce vers le promontoire et se plante violemment dans la roche. Vous testez la lance en tirant sur la cordelette puis attachez cette dernière autour d’un créneau.
+> Vous avez fait une tyrolienne que vous empruntez jusqu’au promontoire.
+> Vous ouvrez la grosse caisse…
+
+> Vous récupérez :
+
+> [Citer]
+
+> > 20 casseroles
+> > 50 unités de lapis-lazuli
+> > 1 tube en acier
+> > 200 flèches des anciens
+> > 5 unités de billes de plomb 20
+> > [image http://media.650km.com/media/7/data/objets/110/64823874.gif]50
+> > [image http://media.650km.com/media/7/data/objets/562/82695725.gif]1
+> > [image http://media.650km.com/media/7/data/objets/561/55271776.gif]200
+> > [image http://media.650km.com/media/7/data/objets/234/41634861.gif]5
+> > [image http://media.650km.com/media/7/data/objets/542/14622004.gif]
+
+[image http://media.650km.com/media/7/data/actions/382/79507529.gif]
+► "Fouiller la tourelle nord du fortin" (-1 pioche, -1 ciseau à tôle, -1 loupe, -10% énergie)
+► Le joueur doit posséder au moins 1 fusée de détresse, 1 pioche, 1 ciseau à tôle, 1 loupe
+
+[Citation de: Tourelle Nord]
+
+> Vous arrivez difficilement à mettre un pied devant l’autre tellement il y a des débris au sol, lorsque vous vous arrêtez net.
+
+> Vous avez senti un filet d’air vous souffler sur le visage, provenant d’une partie rocheuse de la tourelle. C’est un passage secret.
+
+> Vous prenez votre pioche et frappez sur la pierre puis arrivez à vous frayer un chemin et entrer dans un couloir humide. Près d’une centaine de mètre plus loin, vous arrivez dans un cul de sac et faite face à un sarcophage en métal blanc assez fin.
+> Vous prenez un ciseau à tôle et entamez l’ouverture du sarcophage. Cela vous prend plusieurs heures et enfin vous arrivez à dégager les parties métalliques.
+> Vous voyez une grosse grille protégeant une armoire métallique et êtes fasciné par le système d’ouverture qui est devant vous.
+> Des tubes, des glissières, des billes de métal, des ressorts, un vrai casse-tête.
+> Vous comprenez que le point de départ est cette bouteille qui contient un liquide bleu qui, lorsqu’il sera en ébullition soulèvera le bouchon, déclenchant tout le reste du mécanisme.
+> Bizarrement dans cette pièce sombre vous remarquez un filet de lumière provenant du plafond.
+
+> Vous prenez un morceau du sarcophage pour dévier la lumière puis la faite passer dans la loupe, direction la bouteille.
+> Au bout d’un instant vous voyez des bulles ! Ca marche !
+> Le bouchon saute, entraînant le départ d’une bille sur des rails qui vient heurter un morceau de bois qui bascule pour laisser passer un filet d’eau etc etc… tout ce chemin dure quelques secondes puis vous sentez que la grille bouge.
+
+> Vous ouvrez l’armoire facilement.
+
+> Vous récupérez :
+
+> [Citer]
+
+> > Le livre de poterie 1
+> > 1 arc des anciens
+> > 1 gros fer de masse
+> > 1 petit fer de masse
+> > 1 fer de pioche
+> > 1 fer de hache
+> > 1 lame en fer
+> > 2 pierres d’affûtage [image http://media.650km.com/media/7/data/objets/596/59544999.gif]
+> > 1[image http://media.650km.com/media/7/data/objets/233/44072112.gif] 1[image http://media.650km.com/media/7/data/objets/121/5078358.gif]
+> > 1[image http://media.650km.com/media/7/data/objets/132/22403475.gif] 1[image http://media.650km.com/media/7/data/objets/118/40781693.gif]
+> > 1[image http://media.650km.com/media/7/data/objets/117/50477668.gif] 1[image http://media.650km.com/media/7/data/objets/122/40494775.gif]
+> > 2[image http://media.650km.com/media/7/data/objets/247/87656043.gif]
+
+► Une fois les 5 actions ci-dessus réalisées (ou moins si certaines ne sont pas visibles à cause des objets déjà possédés par ailleurs), une nouvelle action devient visible.
+
+[image http://media.650km.com/media/7/data/actions/452/81780433.gif]
+► "Fouiller le fond du fortin" (-1 idole, -10% énergie)
+► Le joueur doit posséder au moins 1 fusée de détresse, 1 pioche, 1 ciseau à tôle, 1 loupe, et l'idole de jade.
+
+[Citation de: Fond du fortin]
+
+> Vous vous dirigez vers l’arrière du fortin et vous remarquez un escalier qui descend dans le sol.
+> Vous arrivez dans une salle assez bien éclairée et remarquez une stèle en pierre où est posé un livre.
+> Cette scène vous rappelle vaguement quelque chose et vous sortez l’idole de votre poche.
+
+> Vous vous approchez de la stèle, vous vous frottez le menton, époutierez l’idole, puis vous vous frottez les doigts engourdis par le stress.
+> Vous pensez même entendre une musique dans votre tête !
+> Vous approchez votre main gauche du livre et votre main droite qui tient l’idole de la stèle.
+> D’un geste sûr et habile vous retirez le livre et posez l’idole!
+
+> Vous ressortez de la salle en vous disant que finalement ce n’était pas si compliqué que ça !
+
+> Vous récupérez :
+
+> [Citer]
+
+> > Le livre d’armes 5 [image http://media.650km.com/media/7/data/objets/545/50464838.gif]
+
+► Il ne reste plus qu'à sortir du fortin en cliquant sur la seule action disponible à présent :
+► "Sortir du refuge de Rackham"
+
+[image http://media.650km.com/media/7/data/actions/355/1174788.gif]
+
+[Citation de: Quête Terminée]
+
+> Quête Terminée
+> L’idole disparaissant, la quête ne peut être refaite.
+
+--- #4 · msg543669 · Ven 22 Aoû 2008, 15:31 · Le Vieux Sage (Modérateur)
+[Citer]
+
+> ETAPE 5 : A SE TAPER SUR LES MURS…
+
+► Vous commencez à être fatigué, et vous avez un de ces maux de tête...
+Vous faites une halte.
+Rien à faire, vous avez l’impression d’entendre votre cœur palpiter entre vos tempes, ça devient insupportable… Une chose vous ferait du bien, un peu de détente, une boisson fraîche, un brin de musique douce et une compagnie agréable.
+Mais là vous êtes dans un donjon humide, ça pue…vous aussi. Côté musique c’est le chant des moustiques et côté compagnie c’est plutôt les cafards… Hmmmm !! ça y est ! c’est reparti de plus belle…
+Il faut trouver quelque chose ! Il y a bien une plante qui est capable de soigner ce mal de crâne ?
+
+► Une nouvelle action est alors visible : Soigner ce mal de tête
+(-1 tas de graine de griffonia, -5 coutelas en os, -5 énergie)
+
+[image http://media.650km.com/media/7/data/actions/476/18156693.gif]
+
+► Les graines de Griffonia : objet que le joueur peut trouver dans tous les environnements désert. Il n'est visible que lorsque le joueur a accès à cette salle dans la Grotte de Shaolan.
+[image http://media.650km.com/media/7/data/iles/2/31740880.png]
+Un désert quelconque
+► Il peut alors effectuer l'action : "Chercher un tas de graines de Griffonia" (-5 énergie)
+
+[image http://media.650km.com/media/7/data/actions/477/55948483.gif]
+► Résultats de l'action :
+
+[Citation de: table des probabilités]
+
+> Quelle ressourceCatégorieCombienQuel %
+
+> __________________________________________________________________________
+
+> SerpoletRessource végétaleEntre 15 et 2080%
+
+> GraineBidouille matière premièreEntre 1 et 515%
+
+> [image http://media.650km.com/media/7/data/objets/641/70400294.gif]
+> Tas de
+> graines de Griffonia
+
+> Objet de quête
+
+> 1
+
+> 5%
+
+► Dès que le joueur trouve le tas de graines de Griffonia, l’action n’est plus disponible.
+
+[image http://media.650km.com/media/7/data/actions/141/22126095.gif] [image http://lline650.free.fr/Quetes/GrotteShaolan.png]
+Retour dans la Grotte de Shaolan
+
+► "Soigner ce mal de tête"
+(-1 tas de graine de griffonia, -5 coutelas en os, -5 énergie)
+
+[image http://media.650km.com/media/7/data/actions/476/18156693.gif]
+► Vous sortez les graines de Griffonia, ouvrez la coque et absorbez le contenu.
+C’est dingue !! Au bout de quelques minutes ça va déjà mieux !
+
+Vous gagnez :
+
+[Citer]
+
+> 100% de santé
+> Si vous aviez une maladie elle est totalement soignée. 100%
+> [image http://media.650km.com/media/7/images/45x45/sante.gif]
+
+► Vous reprenez votre incursion dans ce couloir qui devient de plus en plus large et haut.
+Au bout d’un instant vous sentez une forte odeur, comme du soufre. Vous voyez, enfiché dans la paroi du couloir, un squelette, comme si le couloir l’avait digéré.
+Au pied du cadavre vous voyez une petite bourse, vous l’ouvrez…
+
+Vous récupérez :
+
+[Citer]
+
+> 1 pièce en or [Objet de quête]
+> 120 points d’aventure 1
+> [image http://media.650km.com/media/7/data/objets/642/51348645.gif]120
+> [image http://media.650km.com/media/7/data/objets/309/99540924.gif]
+
+[image http://media.650km.com/media/7/data/actions/485/45268134.gif]
+
+--- #5 · msg543674 · Ven 22 Aoû 2008, 15:47 · Le Vieux Sage (Modérateur)
+[Citer]
+
+> ETAPE 6 : IL NEIGE SOUS TERRE ?
+
+► Vous arrivez au bout du couloir semble t-il. Vous traversez sous un porche naturel et entrez dans un lieu où la température est proche de zéro ! Il neige !! Vous ne souveniez même plus de la sensation des flocons qui fondent sur votre visage, mais aussi étrange que cela puisse paraître, ici… il neige…
+En levant la tête nous ne voyez qu’un gros brouillard d’où tombe cette neige, et en plongeant votre regard loin devant vous, vous remarquez une grosse masse se diriger vers vous…
+Il s’agit d’un … UN OURS POLAIRE !!??
+Manifestement pour avancer plus loin il va falloir lui montrer qui est le plus fort ! en souhaitant que ce soit vous…
+
+► "Chasser l’ours polaire" (Attaque : 80 - Défense : 80)
+
+[image http://media.650km.com/media/7/data/actions/478/18660006.gif]
+
+► Gains :
+
+[Citer]
+
+> 80 unités de viande (Ressources de base)
+> 15 unités de munitions pour pistolet à silex (Arme)
+> 1 unité de tube en acier (Bidouille de Fonderie)
+> 50 unités de points d'aventure 80
+> [image http://media.650km.com/media/7/data/objets/10/25312874.gif]15
+> [image http://media.650km.com/media/7/data/objets/606/46107810.gif]1
+> [image http://media.650km.com/media/7/data/objets/561/55271776.gif]50
+> [image http://media.650km.com/media/7/data/objets/309/99540924.gif]
+
+► Une fois l’ours abattu, une nouvelle action est visible : "Dégager et sécuriser le chemin"
+(-5 pelle rudimentaire, -100% soif, -50% faim -1000 sable à vert, -5 énergie)
+
+[image http://media.650km.com/media/7/data/actions/479/89085796.gif]
+
+► Bon, c’est vous le plus fort ! HA !haaaa !!
+Bon ce n’est pas tout, mais toute cette neige est un véritable obstacle entre vous et le chemin que vous apercevez plus loin.
+Vous prenez 1 pelle puis commencez à dégager un chemin, au bout d’une heure votre pelle se casse, en voyant ce que vous avez dégagé, vous comprenez que ça va vous prendre un bon gros moment.
+Vous jetez du sable sur le chemin et commencez à boire de l’eau, beaucoup d’eau…
+Au début vous commencez par écrire votre prénom dans la neige…souvenir d’enfance (Techniquement, si vous êtes une femme, c’est possible sans se mouiller les pieds !), puis vous urinez abondamment sur le sable pour garder le chemin un peu désenneigé.
+
+► Vous gagnez :
+
+[Citer]
+
+> 150 points d’aventure
+> [image http://media.650km.com/media/7/data/objets/309/99540924.gif]
+
+[image http://media.650km.com/media/7/data/actions/487/38094621.gif]
+
+--- #6 · msg543676 · Ven 22 Aoû 2008, 15:52 · Le Vieux Sage (Modérateur)
+[Citer]
+
+> ETAPE 7 : ÇA CHAUFFE !
+
+► Vous quittez ce lieu où il neigeait et vous commencez à vous réchauffer un peu, mais par contre dans ce couloir, il commence à faire chaud… vraiment très chaud !
+Vous voyez face à vous une cascade… de lave… bloquer le couloir.
+En effet, cette coulée bloque le couloir comme si un rideau de feu était tendu devant vous.
+Il est impossible de vous approcher à moins de 50 mètres de la cascade, votre peau commencerait à sentir le cochon grillé.
+Vous distinguez, difficilement, une excroissance rocheuse au plafond, juste derrière ce rideau de lave.
+Si seulement vous arriviez à faire tomber ces rochers, peut-être que le rideau de lave serait bouché ou contourné ?
+Mais comment fait-on pour atteindre ce rocher… vous ne pouvez pas vous approcher plus, sans brûler vif.
+
+► "Boucher le flux de lave"
+(- 1 boule en fer, -2000 bois, -20 pointes en fer,-5 marteaux, -25 cordelettes, -50 pièces de cuir, -5 énergie)
+
+[image http://media.650km.com/media/7/data/actions/480/27603561.gif]
+
+► Bon, au grand problème il faut trouver une grande solution !
+Vous décidez de vous reposer ici… vous trouverez bien quelque chose.
+Après votre sieste vous vous étirez en regardant votre prochain défi, quand l’éclair de génie vous frappe !
+
+Vous montez une structure en bois, solidifiée avec quelques pointes en fer, et fabriquez une petite baliste fixée aux parois du couloir par des armatures en bois.
+Vous préparez un système de lancé, comme une fronde géante, avec des cordelettes et des morceaux de cuir pour placer la boule en fer que vous avez trouvée quelques salles plus tôt.
+
+Vous n’avez droit qu’à un seul essai.
+L’idée est de tirer la boule en fer suffisamment fort pour traverser la cascade de lave, afin de fracasser le rocher placé juste derrière, l’éboulement des rochers devant boucher la cascade de lave…
+
+Vous ajustez le boulet dans le réceptacle en cuir, bandez la structure en bois en tirant sur les cordelettes, visez, un peu comme vous pouvez, puis vous lâchez !
+Le boulet file… traverse la cascade de lave et vient s’écraser dans la masse rocheuse dans un « SLPATCH ! »… vous vous attendiez surtout à un « BOUM ! », mais bon…
+
+Au bout d’un instant vous entendez d’autres bruits…
+Tout d’abord le petit« boum ! » du boulet en fer qui tombe de la masse rocheuse, puis un « ploc !ploc », puis un « shhhiiitttt ! ». C’est à ce moment que vous comprenez ce qu’il se passe.
+Vous venez de « déboucher », une arrivée d’eau, et vous craignez le pire lorsque la lave et l’eau entreront en contact. Courageusement vous fuyez à toute vitesse, et retournez sous la neige.
+
+Vous sentez que la terre tremble, un vacarme incroyable provient du couloir et ce n’est qu’au bout de quelques heures que le silence revient.
+Vous retournez prudemment à la cascade et vous voyez un bloc de roche noire et brillante remplacer la coulée de lave.
+
+Vous passez votre chemin et ramassez quelques objets au passage.
+
+►Vous gagnez :
+
+[Citer]
+
+> 50 unités d’obsidienne (Ressource Minérale)
+> 200 points d’aventure 50
+> [image http://media.650km.com/media/7/data/objets/630/53350483.gif]200
+> [image http://media.650km.com/media/7/data/objets/309/99540924.gif]
+
+[image http://media.650km.com/media/7/data/actions/488/44096422.gif]
+
+--- #7 · msg543683 · Ven 22 Aoû 2008, 15:57 · Le Vieux Sage (Modérateur)
+[Citer]
+
+> ETAPE 8 : SUR LE FIL…
+
+► Le couloir semble interminable… Vous avancez et sentez quelque chose se coller sur votre visage.
+Ce n’est qu’un petit fil d’araignée, rien de bien méchant.
+Au bout de quelques pas, vous êtes obligé d’écarter les toiles avec votre torche, puis vous vous arrêtez devant un mur blanc opaque qui se dresse devant vous.
+C’est étonnant, la quantité impressionnante de fils d’araignée collés entre eux, forme une structure solidifiée.
+Vous frappez du poing, ça sonne creux, c’est élastique, très solide… Comment passer cet obstacle ?
+
+► "Passer l’obstacle"
+(- 20 bouteilles d’alcool, -100 tissu épais, -16 pointes en tôle, - 10 masses,
+- 2000 houille, -5 énergie)
+
+[image http://media.650km.com/media/7/data/actions/481/9014547.gif]
+
+► Vous le savez, le fil d’araignée est le plus solide élément naturel de la création. Aussi souple qu’un cheveu et aussi résistant que l’acier, il est clair que ce mur est indestructible.
+Vous allez essayer de l’effriter, en espérant que les fibres de cette toile ne soient pas si compressés que ça.
+
+Vous prenez des pointes en tôle et vous les plantez là où la toile est un peu plus souple et fragile. Vous placez une grande quantité de houille sous les pointes que vous avez plantées, préparez des cocktails Molotov et vous vous écartez un peu du mur.
+
+Vous lancez le premier cocktail sur la houille qui s’embrasse rapidement. Vous continuez à lancer vos projectiles sur le gros tas de houille.
+Il commence à faire très chaud ici, et vous voyez les pointes en tôle devenir rouges, ça marche ! Le mur commence à se consumer de l’intérieur.
+Au bout de quelques heures, la houille est complètement consumée et le mur est totalement brûlé.
+Vous donnez un grand coup de pied dans la masse qui s’effondre dans un tas de suie crasseuse.
+
+[Citer]
+
+> ► Vous gagnez :
+> 200 points d’aventure
+> [image http://media.650km.com/media/7/data/objets/309/99540924.gif] ► Vous perdez :
+> 100% d’hygiène
+> [image http://media.650km.com/media/7/images/60x60/hygiene.gif]
+
+[image http://media.650km.com/media/7/data/actions/489/86034455.gif]
+
+--- #8 · msg543691 · Ven 22 Aoû 2008, 16:02 · Le Vieux Sage (Modérateur)
+[Citer]
+
+> ETAPE 9 : VUE SUR LE FORTIN
+
+► Le couloir devient plus clair, vous entendez une cascade qui coule au loin, vous pensez que le fortin de Rackham n’est plus très loin !
+
+Vous arrivez sur un promontoire où le fortin se situe en contrebas à au moins 100 mètres de votre position mais surtout à près de 30 mètre de haut…
+Vous vous penchez, regardez sur les côtés du promontoire pour trouver un moyen de descendre… rien.
+Comment faire pour descendre de là ? Sauter ? C’est la mort assurée.
+Alors que vous alliez rebrousser chemin, vous remarquez quelque chose dans la roche à votre hauteur, cachée derrière des racines.
+Vous époussetez et voyez une plaque de métal avec une inscription :
+
+[Citer]
+
+> « Le divin pose ses mains sur mon front, et laisse sa marque à mes pieds,
+
+> Il ouvre ses mains et tend ses doigts puis me demande des offrandes
+> Toi qui nais de la mer, et meurs dans la mer, tu seras l’offrande
+> Toi qui nais de la mer et meurs sur la terre, tu seras l’offrande
+> Toi qui nais de la montagne, et vit éternellement, tu seras l’offrande
+
+> Il ouvre sa main droite et tend ses doigts puis me demande des offrandes
+> Toi qui viens de la terre, éclatant de verre, gis ici, tu seras l’offrande
+> Toi qui viens de la terre, boueuse et amoureuse, tu seras l’offrande
+> Toi qui viens de la terre, rouge et fragile, tu seras l’offrande
+
+> Fermant sa main il me tend l’index et me demande
+> Toi qui es divin par le fruit et malin par le fût, tu seras l’offrande
+> Toi qui es l’ami des marins et l’outil des veuves, tu seras l’offrande
+
+> Pliant son index il me tend son pouce et me demande
+> Toi le borgne, vois comme un cyclope, laisse ton œil, il sera l’offrande
+
+> Le divin ravi de ses cadeaux, s’en va vers son domaine et me montre le chemin. »
+
+► Encore une énigme de Rackham, je crois que l’histoire des doigts et des mains indique une quantité et le reste la nature des offrande…
+Au sol, juste en dessous de la plaque, vous voyez un trou creusé dans la roche.
+
+► "Donner les offrandes" (? ? ?)
+
+[image http://media.650km.com/media/7/data/actions/482/21054975.gif]
+
+[Citer]
+
+> La suite ? Eh bien petit scarabée, elle ne te sera dévoilée qu'en temps utile,
+> quand, conjuguant vos efforts de survivants, quelques-uns d'entre vous
+> auront réussi à déchiffrer cette énigme...
+
+[Non, rien de modifié, juste une faute de frappe ^^]

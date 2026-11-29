@@ -1,0 +1,198 @@
+# [Bug ] Retour des composants du cuir, toiles... à leurs anciennes valeurs
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=16334.0
+messages: 27 (captures lues : 9)
+
+--- #0 · msg291491 · Ven 12 Oct 2007, 16:05 · Tawi (Shaolanana)
+Bonjour,
+
+Je ne crois pas que ça ait été signalé mais j'ai remarqué qu'on était revenu à l'ancienne façon de faire du cuir, à savoir 20 bois, 20 pierres et 20 viandes.
+Juste pour le signaler...
+
+--- #0 · msg293163 · Lun 15 Oct 2007, 12:44 · anacamptis (Shaolanana)
+bonjour,
+je n'ai pas vu de discussion à ce sujet, je suis donc peut etre la seule concernée : je n'ai pas eu de mise à jour cette nuit : passé minuit j'étais à 0% ou 5, je ne sais plus, j'ai cru que la mise à jour se ferait plus tard et ce matin j'etais à 90%.
+Merci de votre réponse
+Anacamptis
+
+--- #0 · msg293818 · Mar 16 Oct 2007, 10:44 · Ghost Buster
+Bonjour à tous.
+
+Désolé de ré-ouvrir ce sujet mais celui qui se trouve là :
+http://forum.650km.com/index.php?topic=11212.0
+
+est verrouillé.
+
+Pendant ce WE de trouvailles, j'ai chargé une loupe.
+
+J'ai été ravi de voir dès mon second déplacement que j'avais trouvé un morceau du parchemin (j'en avais déjà trois...) et je me suis donc hâté d'aller le reconstruire, et là, oups ! il me manquait toujours un morceau ! Je vais dans mon inventaire et vois qu'effectivement, je possédais 2 mêmes coins et le dernier me manquait toujours. Déçu, je continue mon parcours...
+
+Quelques pas plus loin, surprise ! Je tombe cette fois sur le bon morceau manquant ! J'assemble le parchemin (au passage, j'ai rien capté...) et je continue ma route...
+
+Et là boum, en UNE SEULE journée, je me retrouve avec mon parchemin complet et trois morceau en plus ! (en gros, j'ai retrouvé coup sur coup les 4 morceaux de parchemin alors que j'en avait déjà trois...)
+
+De plus, je me suis baladé tout le WE avec un cache vidé tous les jours, une loupe et au moins 15 sachets de thé et je n'ai trouvé aucun bouquin...
+
+En plus de vous signaler que le problème des parchemins continue toujours, j'ai une question :
+
+Serait-il possible s'il vous plaît de me remplacer mes 3 morceaux de carte en trop par les 2 super-livres qui nous attendait ce WE ?
+
+Merci d'avoir été attentif à ce post et bon courage à toute l'équipe.
+
+Ghost Buster.
+
+EDIT : J'ai oublié de préciser que je n'avait plus la possibilité de fabriquer le parchemin dans l'inventaire.
+
+--- #1 · msg291496 · Ven 12 Oct 2007, 16:08 · Looping ([Mokona ModerA-Team])
+Ah mince.
+
+Idem pour la toile... enfin bref, tout ce qui avait été changé il y a pas longtemps.
+
+Bon je note.
+
+--- #1 · msg293167 · Lun 15 Oct 2007, 12:46 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+Est-ce que tu étais bien dans ton campement ?
+Parce que personnellement, j'ai bien eu la MAJ cette nuit...
+
+--- #1 · msg293823 · Mar 16 Oct 2007, 10:53 · Lline (Bibliothécaire)
+Il n'a jamais été dit que le bug était résolu, mais qu'il était en cours de résolution
+Tant qu'il n'est pas marqué comme résolu c'est inutile de le signaler à nouveau.
+Par ailleurs le fait de trouver plusieurs fois le même morceau n'est absolument pas bloquant pour le jeu donc ce n'est pas un bug prioritaire.
+
+En ce qui concerne l'event de ce we, je ne sais pas où tu as vu que 2 nouveaux super livres devaient arriver ce we, je suppose que tu as mal interprété la news... Si tu n'as trouvé aucun nouveau livre c'est peut-être tout simplement que tu avais déj trouvé tous ceux qui sont trouvables en dehors des ruines.
+
+En ce qui concerne ton edit, c'est normal aussi, une fois que tu as assemblé le parchemin tu ne peux plus l'assembler à nouveau, par contre tu peux le lire et il faudra probablement attendre la correction du bug sur les grandes cartes pour pouvoir trouver le trésor...
+
+--- #2 · msg291590 · Ven 12 Oct 2007, 18:24 · Dark Irina (Demonic Angel)
+Merci de nous avoir signalé ça Tawi.
+Un peu de politesse et de courtoisie avant de fermer le topic, c'est plus agréable, Loo
+
+--- #2 · msg293189 · Lun 15 Oct 2007, 13:07 · Maddi (Phi-Karaho)
+Il est possible aussi que tu te soit connecte au moment ou elle aurait dut avoir lieu et qu'elle est "sautée"
+
+--- #2 · msg293898 · Mar 16 Oct 2007, 13:41 · Ghost Buster
+[Citation de: Lline le Mar 16 Oct 2007, 10:53]
+
+> Il n'a jamais été dit que le bug était résolu, mais qu'il était en cours de résolution
+> Tant qu'il n'est pas marqué comme résolu c'est inutile de le signaler à nouveau.
+
+En effet, mais dans le post que j'ai donné au début de mon message, le modérateur demandait si des personnes continuaient de trouver des morceaux de parchemin en double. Le dernier cas datant de 3 semaines, je tenait juste à signaler que ça ne s'était pas arrêté et que j'en avais trouvé plusieurs en quelques déplacements.
+
+[Citation de: Lline le Mar 16 Oct 2007, 10:53]
+
+> Par ailleurs le fait de trouver plusieurs fois le même morceau n'est absolument pas bloquant pour le jeu donc ce n'est pas un bug prioritaire.
+
+Tout à fait d'accord sur ce point, mais si la découverte de ceux-ci se fait au détriment de la découverte d'autres objets, cela devient plus embêtant, même si toujours pas prioritaire (par exemple, en trouvant trois doublons alors que j'ai déjà tous les morceaux, cela m'a peut-être empêché de trouvé entre un et trois autres objets...).
+
+[Citation de: Lline le Mar 16 Oct 2007, 10:53]
+
+> En ce qui concerne l'event de ce we, je ne sais pas où tu as vu que 2 nouveaux super livres devaient arriver ce we, je suppose que tu as mal interprété la news... Si tu n'as trouvé aucun nouveau livre c'est peut-être tout simplement que tu avais déj trouvé tous ceux qui sont trouvables en dehors des ruines.
+
+En fait oui, j'ai lu 2 objets inédits pour en construire d'autres et j'ai interprété ça comme étant des livres au lieu d'un nouvel objet... Erreur de ma part, tant pis pour les bouquins
+
+[Citation de: Lline le Mar 16 Oct 2007, 10:53]
+
+> En ce qui concerne ton edit, c'est normal aussi, une fois que tu as assemblé le parchemin tu ne peux plus l'assembler à nouveau, par contre tu peux le lire et il faudra probablement attendre la correction du bug sur les grandes cartes pour pouvoir trouver le trésor...
+
+J'ai mis l'édit pour signaler que je ne pouvais plus fabriquer cette carte malgré le fait qu'il me restait d'autres morceaux de carte. C'est donc une limitation qui marche correctement...
+
+J'amerais ajouter que si je ne m'investi pas plus sur 650, c'est parceque je suis déjà Webmaster sur un autre jeu et que cela me prend énormément de temps. Tout ça pour dire que je ne poste pas sur un forum à moins de trouver quelque chose de vraiment bizarre... J'ai juste voulu signaler que des morceaux de carte en trop continuaient d'être trouvé et que j'en avais découvert plusieurs à la suite. Ce n'est peut-être rien, c'est peut-être normal, mais je préfère le dire.
+
+Sur ce, bon courage à tous.
+
+--- #3 · msg291628 · Ven 12 Oct 2007, 18:58 · Looping ([Mokona ModerA-Team])
+Tu as raison, mais là je viens de passer la journée à trier, effacer, recenser, enfin bref, que des joyeusetés, donc j'ai un peu zappé le côté courtoisie
+
+Donc... merci Tawi
+
+Au fait, Tawi, tu me prêtes ta Wii ?
+(désolé, faut que je décompresse)
+
+--- #3 · msg293233 · Lun 15 Oct 2007, 14:11 · Looping ([Mokona ModerA-Team])
+En effet, ça m'est arrivé 2 fois, si tu as le malheur de faire n'importe quelle action pil poil au moment de la MAJ, alors elle se fait pas...
+
+--- #3 · msg293904 · Mar 16 Oct 2007, 13:52 · Looping ([Mokona ModerA-Team])
+Merci de nous donner toutes ces précisions, même si en l'occurence elles ne nous apportent rien de neuf sur ce que nous savons déjà
+
+--- #4 · msg292141 · Sam 13 Oct 2007, 17:14 · Tawi (Shaolanana)
+Je n'ai malheureusement pas de Wii
+
+Sinon, c'est mieux mais c'est pas encore ça : on est passé à 10 pierres au lieu de 10 silex
+
+--- #4 · msg293237 · Lun 15 Oct 2007, 14:13 · Evolena (Phi-Karaho)
+Ca m'est déjà arrivé aussi d'être au campement pendant la MAJ quotidienne, d'avoir d'ébord 15%, puis les 100%. Si je joue ces 15%, parfois j'ai eu ensuite 100%, parfois 100% - ce que j'avais joué sur les 15, et parfois rien du tout... ça doit donc être ça.
+
+Sinon, il y a tout de même eu une MAJ horaire qui a sauté : de 0% à 1h et quelques, je n'avais que 75% après 7h au lieu de 90%. C'est pas bien grave, mais je signale quand même.
+
+--- #5 · msg292264 · Sam 13 Oct 2007, 21:42 · rapadonf (Major Geek)
+ça c'est sur, on est encore gagnants, qu'est-ce qu'on nous gatte tout de même
+
+--- #5 · msg293254 · Lun 15 Oct 2007, 14:38 · Orq64 (Inahoori)
+Oui, je confirme ce dernier point. Il y a encore des MAJ horaires à 15% qui sautent.
+
+Je ne sais pas à quelle heure ça se produit, mais cette dernière nuit comme une autre fois dans la semaine, après avoir eu mes 100% d'énergie de la MAJ de minuit et les avoir utilisés entièrement, je me suis retrouvé avant 7 h à 75% au lieu de 90%.
+
+Cela dit, félicitations pour ce que vous faites et bon courage pour la résolution des bugs restants.
+
+--- #6 · msg292314 · Dim 14 Oct 2007, 00:32 · dragibus (Shaolanana)
+Et dire que je m'use à troquer des silex depuis une semaine !
+De plus en plus difficile d'élaborer des stratégies avec ces bugs aléatoires
+
+--- #6 · msg293687 · Lun 15 Oct 2007, 23:26 · anacamptis (Shaolanana)
+MERCI POUR CES REPONSES
+
+--- #7 · msg292349 · Dim 14 Oct 2007, 08:30 · Titouan (Mu-Karaho)
+gagnant vite dit rap' : tu n'as pas passé ces derniers jours à casser du silex
+Faut que je recommence avec les pierres
+
+--- #8 · msg292390 · Dim 14 Oct 2007, 10:03 · Miko (Shaolanana)
+argh
+et maintenant ce sont encore les anciens cout?
+parce que pour la fabrication des hameçons grapins à la base il fallait 1 fil de fer et il y a quelques jours il en fallait 5, sacré différence quand on en a besoin de plusieurs dizaines et qu'on s'etait prévu un objctif de "tant de toles" snif
+
+--- #9 · msg292403 · Dim 14 Oct 2007, 10:23 · superromu (Shaolanom)
+Bonjour,
+
+le coût pour faire une pièce de cuir était :
+20 bois 20 pierres 20 viandes
+est passé a
+10 bois 10 silex 10 viandes
+et maintenant :
+10 bois 10 pierres 10 silex.
+
+dois je continuer a prendre du silex ou je me mets a la pierre ?
+
+bonne journée
+Romu
+
+édit: j avais pas vu le post précédent.
+mais il est un chouilla différent
+
+--- #10 · msg292696 · Dim 14 Oct 2007, 18:49 · nounours92
+salut !
+
+moi j'aimerai savoir si la modification des silex en pierre pour la fabrication du cuir est définitive ou pas ?
+
+merci d'avance de la réponse !
+
+@++++ nounours92
+
+--- #11 · msg292697 · Dim 14 Oct 2007, 18:52 · zazaboum (Inahoderi)
+C'est pas logique de faire du cuir sans viande !!
+
+--- #12 · msg293003 · Lun 15 Oct 2007, 08:43 · dragibus (Shaolanana)
+c'est revenu à 10 bois + 10 pierres + 10 viandes
+
+allez, encore un pti effort pour nous remettre les silex, siouplait !!
+
+--- #13 · msg293408 · Lun 15 Oct 2007, 19:10 · superromu (Shaolanom)
+c est tout bon pour le cuir.
+
+merci
+
+--- #14 · msg293518 · Lun 15 Oct 2007, 20:57 · dragibus (Shaolanana)
+oui, c'est vrai, merci
+
+--- #15 · msg293731 · Mar 16 Oct 2007, 00:46 · Looping ([Mokona ModerA-Team])
+Réglé. Je ferme.

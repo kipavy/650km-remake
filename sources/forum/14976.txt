@@ -1,0 +1,117 @@
+# [Suggestion] Artefact
+
+forum: Suggestions et Améliorations
+source: http://forum.650km.com/index.php?topic=14976.0
+messages: 17 (captures lues : 2)
+
+--- #0 · msg275410 · Mar 18 Sep 2007, 11:51 · Gzu27 (Inahoori)
+Voilà, moi ça me paraît étrange ces artefact qui s'éffritent invariablement entre nos mains au bout d'un certain laps de temps. Qu'on les utilise ou non.
+
+Prenon l'exemple des ciseaux à tôle, ça dure 5 jours et le décompte se fait en heure. Je m'équipe mais je décide de faire tout à fait autre chose (ou de varié avec d'autres actions), et le décompte poursuit son oeuvre jusqu'à rouillure inéxorable et après 5 jours on se retrouve avec un peu de poussière orange-marron au fond de la poche.
+
+Il serait plus logique que les artefacts ne s'usent que quand on les utilise en fait. Genre : ciseaux à tôle 30 utilisations, après quoi, l'affût est tout émoussé, le moyeu a laché sous la contrainte, etc.
+
+De la même manière, les artefact ne 'bonifie' pas assez. Essayer d'arracher des morceaux de tôles à mains nues, vous allez souffrir je vous le garantie (dans la famille neu-neu qui a déjà essayer, je voudrais Gzu... ) tandis qu'avec des ciseux ça va beaucoup mieux...
+Je verrais bien, +X tôle à chaque utilisation.
+
+Évidement, une fois équipé l'artefact reste équipé et le survivant n'a d'autre choix que de l'utiliser s'il veut ramasser de la tôle. Comme actuellement quoi, sinon ça va vite devenir ingérable au niveau de l'inventaire j'imagine.
+
+Voilà, ce ne sont que 2 petites suggestions, qui je le sais auraient tendance à faciliter la vie du survivant ce qui n'est peut-être pas trop dans l'optique des développeurs qui aimeraient garder un certain niveau de difficulté, mais après tout, je prêche pour ma paroisse
+
+--- #1 · msg275415 · Mar 18 Sep 2007, 11:53 · Gzu27 (Inahoori)
+Et en parlant de rouille, ça m'a fait penser à une maladie qu'on pourrait choper en tentant de prendre des bouts de tôle sur l'appareil... mais voilà comme à chaque fois il suffit que je cherche un terme quand j'en ai besoin pour ne plus m'en rapeller.
+
+Enfin voilà, la maladie qu'on chope lorsqu'on se coupe avec un bout de ferrail rouillé.
+
+Oui, le tétanos, merci Bigbentem
+
+--- #2 · msg275417 · Mar 18 Sep 2007, 11:55 · Bigbentem (Mister Inaho)
+Oui ça c'est le tétanos
+
+Edit : Y'a pas de 'h' dans tétanos BBT
+
+--- #3 · msg275427 · Mar 18 Sep 2007, 12:03 · PhilouZ (Modo de Noël et Graphiste de 650km)
+En effet Gzu, ça perdrait de son sens de tout faciliter et rendrait le jeu sans saveur.
+
+A vaincre sans périls, on triomphe sans gloire.
+
+--- #4 · msg275432 · Mar 18 Sep 2007, 12:09 · Gzu27 (Inahoori)
+D'un autre côté si on passe d'un décompte en heure à un décompte en nombre d'utilisation, il est aussi possible de règler le nombre pour ne pas trop faciliter le jeu
+
+--- #5 · msg275434 · Mar 18 Sep 2007, 12:11 · JiM (Melanahnis)
+Yep, bien vu, mais je me souviens que ça avait déjà été proposé et... rejeté.
+Mais continuons à avoir des idées! Parfois ca passe!
+
+--- #6 · msg275439 · Mar 18 Sep 2007, 12:18 · Gzu27 (Inahoori)
+Ha ok, au temps pour moi alors
+
+Je continue à cogiter sur des petits trucs alors
+
+--- #7 · msg275445 · Mar 18 Sep 2007, 12:24 · PhilouZ (Modo de Noël et Graphiste de 650km)
+Disons que le fait que ça soit en heure apporte un certain plus au jeu, c'est une évidence.
+
+--- #8 · msg275465 · Mar 18 Sep 2007, 12:50 · Eltaris (Shaolanom)
+Je vois pas trop le plus que ça apporte, mais bon...
+
+En fait, je voulais juste réagir sur une remarque de Gzu : le fait que les artefacts ajoutent un +X ressources plutôt qu'un pourcentage...
+
+L'idée est pas mal et rejint une autre suggestion déjà faite qui proposait que le porcentage s'applique au résultat de la recherche de ressource et non simplement au maximum qu'il est possible de trouver.
+
+ex : si on peut trouver entre 1 et 10 coquillages
+avec un artefact +30%, on trouve entre 1 et 10 coquillage plus 30%. Actuellement, il semble que ce soit plus entre 1 et 13
+
+La différence peut sembler minime, mais quand on s'équipe d'un artefact +30% et qu'on voit qu'on récolte toujours des quantités proches de 1, c'est limite si on se demande à quoi sert l'artefact. Je dirasi que c'est apreil pour les compétences, elles devraient augementer la quantité trouvée et non simplement le maximum qu'on peu trouver...
+
+Maitenant, ça avait déjà dû être proposé dans la V1. En tout cas, j'aimerai bien savoir pourquoi le mode de calcul actuel a été choisi (par curiosité).
+
+--- #9 · msg275468 · Mar 18 Sep 2007, 12:52 · Touki (Inahoderi)
+si tu as des sachets de thé ou des graines de guarana ça te permet d'utiliser plus de fois ton artefact plutôt que si c'était en utilisation.
+
+--- #10 · msg275496 · Mar 18 Sep 2007, 13:26 · PhilouZ (Modo de Noël et Graphiste de 650km)
+Ce mode de calcul a été choisi par les admins parce qu'ils en ont le pouvoir tout simplement et qu'ils voulaient ces règles-ci.
+
+Disons plus simplement que je pense quand à moi que ces artefacts donnent un potentiel de récupération supplémentaire mais n'apportent pas forcément plus.
+
+Et puis c'est toujours amusant aussi de vous voir rager quand avec un +40% vous ne récupérez qu'une unité de ressource.
+Je rappelle également que l'on parle ici d'un jeu gratuit, et donc par l'occasion les admins n'ont pas de compte à vous rendre quand à leur choix pour le jeu.
+
+--- #11 · msg275526 · Mar 18 Sep 2007, 14:08 · Lline [Absente] (Bibliothécaire)
+Et puis quand on a des compétences qui permettent de ramasser plus de ressources à la base, le fait que ce soit un % qui s'applique peut aussi s'avérer plus intéressant...
+
+--- #12 · msg275527 · Mar 18 Sep 2007, 14:11 · Eltaris (Shaolanom)
+Oulà ! On se calme....
+
+Comme je l'ai dit, ce n'était que pure curiosité de ma part. Ne pas voir ici de critique ou quoique ce soit.
+
+En tout cas, cette partie de ta réponse Philouz me contente tout à fait : "Disons plus simplement que je pense quand à moi que ces artefacts donnent un potentiel de récupération supplémentaire mais n'apportent pas forcément plus."
+Pour le reste...
+
+D'ailleurs, il serait pas mal d'ajouter cette phrase dans la FAQ, cela éviterai nombre de grincements de dents... Bref, perso, je m'en fou, je suis pas le développeur ici. Et pour ce qui est de la gratuité, cela n'empêche en rien d'expliquer les choses (1. ça coute pas grand chose et 2. ça évite de s'en prendre plein la face alors que tout ce qu'on veut c'est que les gens s'amusent...). Maintenant, je dis ça, je dis rien, c'est pas moi qui développe...
+
+Bonne journée tout de même PhilouZ...
+
+--- #13 · msg275528 · Mar 18 Sep 2007, 14:14 · PhilouZ (Modo de Noël et Graphiste de 650km)
+Je ne suis pas énnervé Eltaris, pardonne moi si tu l'as pris comme tel.
+
+Je t'explique juste que parfois il est des choses qui sont immuables et hors de la compréhension humaine. Plus simplement, les règles sont ce que les dèvs ont voulu en faire, elles évoluent et peuvent changer au grès de leurs envies et il n'y a pas forcément de réponse à donner, vu que parfois nous même on ne sait pas pourquoi la nature du jeu est ainsi faite...
+
+Bonne journée à toi aussi
+
+--- #14 · msg275556 · Mar 18 Sep 2007, 14:47 · Eltaris (Shaolanom)
+C'est surtout le " " avec la phrase qui précède...
+
+Sinon, je comprend bien que ce sont les développeurs qui choisissent, mais la FAQ devrait pouvoir répondre à ce genre d'interrogation, évitant alors, comme je le disais, nombre de récriminations.
+
+Bon, la V2 est totue neuve et la FAQ doit être revue, je m'en doute. Mais ça peut être des infos interressantes à ajouter.
+
+--- #15 · msg275643 · Mar 18 Sep 2007, 16:34 · PhilouZ (Modo de Noël et Graphiste de 650km)
+Sache que le est le smiley préféré des modos !
+
+On peut le décliner à toutes les sauces...
+
+--- #16 · msg275774 · Mar 18 Sep 2007, 20:08 · Evolena (Phi-Karaho)
+[Citation de: Eltaris le Mar 18 Sep 2007, 14:47]
+
+> mais la FAQ devrait pouvoir répondre à ce genre d'interrogation, évitant alors, comme je le disais, nombre de récriminations.
+
+Bof, vu déjà le peu de personnes qui doivent la lire avant de poser une question multi-redondante... je pense pas que grand monde la regarderait avant de récriminer ^^

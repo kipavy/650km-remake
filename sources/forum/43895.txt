@@ -1,0 +1,138 @@
+# [Solution Quête] La lanterne éternelle
+
+forum: Le journal du zéro
+source: http://forum.650km.com/index.php?topic=43895.0
+messages: 1 (captures lues : 1)
+
+--- #0 · msg571027 · Sam 04 Oct 2008, 08:23 · Le Vieux Sage (Modérateur)
+[image http://i220.photobucket.com/albums/dd57/Soliante/650/lanterne-1.gif]
+
+[Citation de: Important]
+
+> [image http://media.650km.com/media/7/data/actions/161/15932414.gif]
+
+> Cette quête se déroule intégralement sur Namoha.
+> Le joueur doit donc avoir achever la quête Mon rêve était trop beau pour la réaliser.
+
+► Le joueur ira sur la case D7 de Namoha (rocher pourpre).
+
+► Une action sera alors visible : Ramasser le bras squelettique.
+
+[image http://media.650km.com/media/7/data/actions/289/2986905.gif]
+► Il gagnera 1 « Parchemin brillant ».
+[image http://media.650km.com/media/7/data/objets/479/34711438.gif]
+
+[]
+
+> J'ai suivi le capitaine dans toutes ses aventures mais là je m'y refuse.
+> Agdjindan m'a confié que même le second commence à avoir peur de ses réactions, depuis qu'il a trouvé cette lanterne qui ne s'éclaire que dans certaines salles lointaines du vieux temple, il s'enfonce de plus en plus dans un délire malsain.
+> La semaine dernière personne n'a voulu le suivre dans cette salle d'où provenait ce terrible grognement, lui, bien sûr est entré puis est réapparu quelques heures plus tard un sac plein de trésor!
+> Il n'a pas voulu nous montrer ses trouvailles! Il a juste dit « Si vous voulez vous enrichir il vous faudra passer la bête! Celui qui a ce courage peut emprunter la lanterne éternelle ».
+> Personne n'a voulu lui prendre la lanterne, mais moi je l'ai fais à son insu! Pas pour trouver ces trésors inconnus, mais pour éviter qu'il nous force à retourner dans ce lieu maudit de Dieu.
+
+> J'ai démonté la lanterne en 4 morceaux que j'ai dispersés sur cette île. J'ai jeté un morceau dans les marais, un autre a été dévoré par un animal bizarre, je me suis débarrassé du troisième mais je ne me souviens plus où, et le dernier je l'ai mis en lieu sûr.
+
+> Le rocher pourpre me sert de lieu de refuge le temps de trouver mieux.
+> Celui qui lira ces mots doit savoir que retrouver cette lanterne vous apportera la richesse et la folie !
+
+> Je suis damné et j'accepte mon sort...
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+[]
+
+> [...] J'ai jeté un morceau dans les marais [...]
+
+► En se rendant sur une case de marais, le joueur verra l'action Fouiller dans le marais.
+
+[image http://media.650km.com/media/7/data/actions/287/4073742.gif]
+► Il gagnera 1 « Cage de la lanterne ».
+[image http://media.650km.com/media/7/data/objets/474/8487101.gif]
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+[]
+
+> [...] un autre a été dévoré par un animal bizarre [...]
+
+► En se rendant sur une case de marais, le joueur verra l'action Chasser un animal bizarre.
+
+[image http://media.650km.com/media/7/data/actions/288/91153480.gif]
+► Il devra alors tuer un crocodile cornu.
+
+► Au cours de ses chasses, il pourra rencontrer :
+
+[]
+
+> [image http://media.650km.com/media/7/data/animaux/73/65732182.gif]Crocodile cornu
+> Gains :
+> • 100 viandes
+> • 50 pièces de cuir
+> • 100 os
+> • 50 amidons
+> • 50 opales
+> • 1 anneau de maintien [objet de quête]
+> • 200 points d'aventure
+
+> __________
+
+> [image http://media.650km.com/media/7/data/animaux/74/53918278.gif]Araignée à 20 pattes
+> Gains :
+> • 1 viande
+> • 2 points d'aventure
+
+> __________
+
+> [image http://media.650km.com/media/7/data/animaux/75/64831357.gif]Renard cyclope
+> Gains :
+> • 25 viandes
+> • 10 points d'aventure
+> • 5 flèches
+
+> __________
+
+> [image http://media.650km.com/media/7/data/animaux/76/63433037.gif]Oie avec des dents
+> Gains :
+> • 5 viandes
+> • 5 os
+> • 1 point d'aventure
+
+> __________
+
+> [image http://media.650km.com/media/7/data/animaux/77/89389087.gif]Nasique bleu
+> Gains :
+> • 30 viandes
+> • 5 flèches doum-doum
+> • 15 points d'aventure
+
+► Il gagnera 1 « Anneau de maintien ».
+[image http://media.650km.com/media/7/data/objets/475/59053241.gif]
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+[]
+
+> [...] je me suis débarrassé du troisième mais je ne me souviens plus où [...]
+
+► Sur la pirogue de Haka (en F9 sur Namoha), le joueur pourra échanger 500 points contre 1 miroir réfléchissant.
+
+[image http://media.650km.com/media/7/data/actions/286/93606187.gif]
+► Il gagnera 1 « Miroir réfléchissant ».
+[image http://media.650km.com/media/7/data/objets/477/2855719.gif]
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+[]
+
+> [...] et le dernier je l'ai mis en lieu sûr [...]
+
+► Une fois les 3 éléments précédents rassemblés, le joueur pourra retourner au rocher pourpre effectuer l'action Fouiller le rocher pourpre.
+
+[image http://media.650km.com/media/7/data/actions/292/29193237.gif]
+► Il gagnera 1 « Porte flamme ».
+[image http://media.650km.com/media/7/data/objets/476/63205663.gif]
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+► Le joueur pourra alors assembler sa « Lanterne éternelle », dans l'onglet Objets de la page Fabrication, achevant ainsi cette quête.
+
+[image http://media.650km.com/media/7/data/objets/478/31851124.gif]

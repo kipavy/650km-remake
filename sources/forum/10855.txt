@@ -1,0 +1,206 @@
+# [Troc] Essayez GenFichTroc !
+
+forum: Mokona
+source: http://forum.650km.com/index.php?topic=10855.0
+messages: 26 (captures lues : 3)
+
+--- #0 · msg232326 · Lun 30 Jui 2007, 17:19 · joyre (Inahoori)
+Bonjour, voilà, il y a quelques semaines, je voulais apprendre le php (ce que 'ai fait avec le site du zéro !) et puis je me suis dit que je pourrait peut-être faire un générateur de fiche de troc. C'est amusant comme idée vous ne trouvez pas ?
+
+C'est ce que j'ai fait, vous indiquez les valeurs de ce que vous souhaitez troquer, garder, etc et lui, il génère un code à copier sur votre fiche de troc du forum de 650KM.
+
+Merci de l'essayer et de me dire ce que vous en pensez
+Lien dans ma signature !
+
+Pour les bugs, les suggestions, encouragements etc. rendez vous sur le forum de GenFichTroc [http://www.lagazetteverte.fr/punbb]
+
+Avec l'aimable autorisation de l'équipe d'Omegame
+
+--- #1 · msg232369 · Lun 30 Jui 2007, 18:33 · DianeNet (Mokonahiné)
+J'ai essayé de m'inscrire et j'ai eu ça :
+Un nouvel utilisateur s'est inscrit avec la même IP que vous il y a moins d'une heure. Afin de prévenir les inscriptions abusives, au moins une heure doit s'écouler entre deux inscriptions depuis la même adresse IP. Désolé pour le désagrément.
+
+Hors, c'est impossible, il n'y a personne qui peux utiliser mon IP.
+Pourrais-tu expliquer ce qui se passe ? Merci
+
+--- #2 · msg232390 · Lun 30 Jui 2007, 19:57 · joyre (Inahoori)
+Tu parles de l'inscription sur le forum ou sur mon générateur ?
+Parce que sur mon générateur, je n'ai pas mis de restriction d'IP !
+
+--- #3 · msg232443 · Lun 30 Jui 2007, 22:16 · DianeNet (Mokonahiné)
+C'est le forum
+L'adresse directe dans le post au dessus
+Et il faut s'inscrire pour chaque île ? et chaque login ?
+
+--- #4 · msg232724 · Mar 31 Jui 2007, 12:47 · joyre (Inahoori)
+Non, tu te rescence sur ton ile.
+Ensuite si tu veux (et seulement pour ça) faire des suggestions et des repports de bugs tu post sur mon forum; il n'est pas nécéssaire de s'inscrire !
+
+--- #5 · msg232784 · Mar 31 Jui 2007, 14:29 · strooiman (Inahoderi)
+Magnifique, merci. Pour ceux pas très doués comme moi, c'est très pratique
+
+--- #6 · msg232831 · Mar 31 Jui 2007, 15:44 · TetacK (Mokonaka)
+TU PEUX JE PENSE Optimiser le code du txte en sortie etlimiter les balises repetées à chaque fois !!!
+
+(réduction de la longueure du texte par 2 !
+
+--- #7 · msg249936 · Mer 22 Aoû 2007, 23:21 · joyre (Inahoori)
+oO° Réorganisation de l'arborescence du site terminée °Oo rédigé le 16/08/2007 - 23h01
+
+Voilà ... Cette news pour vous dire que la restructuration de l'arborescence du site est terminée et l'entête du site est désormais inclue aux pages php grace à la fonction include() de PHP. Donc pour moi, cela vas devenir beaucoup plus pratique ! Les liens ont par conséquent été modifiés.
+
+Désormais l'accès au site se fait par l'intermédiaire de l'URL suivante : http://www.lagazetteverte.fr/genfichtroc
+Merci de mettre à jour vos favoris. Je laisse cependant encore une redirection de l'ancienne adresse vers la nouvelle.
+
+De votre côté, vous pouvez noter la modification de la section séquestre (remplacement des zones de texte par des cases à cocher) ainsi que l'apparition d'une nouvelle barre de navigation en dessous de l'entête. Cette barre est en phase de test (version bêta), aussi si vous rencontrez des soucis d'utilisation avec, merci de créer un post dans le forum Feedback-Bugs de GenFichTroc [http://lagazetteverte.fr/punbb/viewforum.php?id=3]
+De plus, une page de maintenance a été mise en place pour éviter d'engendrer des bugs lors des MAJ.
+
+@ bientôt !
+Commenter/voir les commentaires de cette news [http://lagazetteverte.fr/genfichtroc/commentaires.php?idnews=7&titrenews=R%E9organisation%20de%20l'arborescence%20du%20site%20termin%E9e]
+
+--- #8 · msg250315 · Jeu 23 Aoû 2007, 14:17 · TetacK (Mokonaka)
+c'est sim^pa mais mes questions/remarques restent les mêmes !
+
+1- optimisation de la longueur du message :
+
+[center][img]http://www.650kilometres.com/images/pierre.gif[/img] [b]100 unités[/b] [/center]
+[center] [img]http://www.650kilometres.com/images/feuillage.gif[/img] [b]200 unités[/b] [/center]
+[center] [img]http://www.650kilometres.com/images/tissu.gif[/img] [b]200 unités[/b] [/center]
+[center] [img]http://www.650kilometres.com/images/viande.gif[/img] [b]100 unités[/b][/center]
+
+peux etre remplacé par :
+
+[center][b]
+[img]http://www.650kilometres.com/images/pierre.gif[/img] 100 unites
+[img]http://www.650kilometres.com/images/feuillage.gif[/img] 200 unités
+[img]http://www.650kilometres.com/images/tissu.gif[/img] 200 unités
+[img]http://www.650kilometres.com/images/viande.gif[/img] 100 unités
+[/b][/center]
+
+2- controle de cohérence :
+1 element ne peux etre a la fois :
+- proposé au troc,
+- demandé en echange,
+- conservé
+alors un peu de JS permettrait de verouiller les cellules en conséquences,
+et un peu de script Php eviterai ce traitement de requettes !
+
+3- mise en forme :
+tous les textes sont en Gras : ca retire l'interet des balises, donc faut pas tout mettre en gras sinon ca ne veux plus rien dire la preuve ce texte !!!!
+
+--- #9 · msg250319 · Jeu 23 Aoû 2007, 14:19 · TetacK (Mokonaka)
+et juste un deplus pour la forme
+
+4- le titre n'est peut etre pas obligé d'etre "quote" ca fait un peu trop du coup !
+
+--- #10 · msg251531 · Sam 25 Aoû 2007, 10:21 · joyre (Inahoori)
+@TetacK
+
+[Citer]
+
+> Merci !
+
+> Votre suggestion d'optimisation du code a été mise en place.
+> Pour le contrôle de cohérence, c'est un peu plus pointu et je ne sais pas comment faire
+> La mise en forme a elle aussi été révisée ...
+
+--- #11 · msg259546 · Dim 02 Sep 2007, 01:14 · tintin007t (Mélanahnis)
+oO° Affichage des images des ressources °Oo rédigé le 02/09/2007 - 00h30
+
+Bonsoir,
+
+Depuis quelque temps, les images des ressources provenant du serveur de 650km rencontrent certains problèmes. En effet, celles-ci disparaissent et réapparaissent à leur bon vouloir.
+Or, ce problème impliquait la création et la lecture des fiches de troc difficiles.
+
+Afin de pallier à ce problème, les images des ressources ont été hébergées sur un autre serveur. Vous pouvez donc dès à présent les retrouver lors de la création des fiches de troc, mais également à l'affichage dans vos fiches sur 650Km.
+
+Bien cordialement,
+
+L'équipe GenFichTroc
+
+Commenter/voir les commentaires de cette news [http://lagazetteverte.fr/genfichtroc/commentaires.php?idnews=8&titrenews=Affichage des images des ressources]
+
+--- #12 · msg280982 · Mer 26 Sep 2007, 21:18 · joyre (Inahoori)
+Adieux
+
+La base de données de GenFichTroc vient d'être piratée.
+La totalité des informations s'y trouvants ont été supprimés.
+Le(s) pirate(s) n'ont pas pu visualiser les données contenues dans la BDD.
+Ne possédant pas de sauvegarde de la base de donnée, il m'est impossible de la restaurer.
+De son côté, l'hebergeur ne possède plus de sauvegarde asser récente de ma BDD.
+Face à cet echec, je n'ai pas la force ni le courage de continuer.
+Si vous êtes deçus, sachez que je le suis autant voir plus que vous.
+
+Je tient à remercier toutes les personnes m'ayant accompagné dans cette merveilleuse aventure,
+j'ai fait une erreur en ne sauvegardant ma BDD, j'en assume à présent les conséquence amers : c'est la fin
+
+Pour la gestion de vos trocs, je vous conseil l'excellent site de Kanji tof ou cricris :
+>> http://cricris.olympe-network.com/trocs/index.php
+
+--- #13 · msg281303 · Jeu 27 Sep 2007, 09:09 · TetacK (Mokonaka)
+n'as tu pas gardé les scripts pour creer les fiches ?
+
+si oui avec un peu d'aide Kanji pourrai les integrer dans ses pages pour faire la generation des fiches de troc par la même occasion et ainsi tout ne se pert pas !!!
+
+--- #14 · msg281494 · Jeu 27 Sep 2007, 14:06 · rapadonf (Major Geek - Averti pour incitation abusive au parrainage)
+je ne me souviens pas m'être inscrit sur le site de kanji, mais j'y étais quand même
+et j'ai fait ma maj
+
+--- #15 · msg281503 · Jeu 27 Sep 2007, 14:25 · francky34 (Mokonaka)
+je me suis inscris y a pas longtemps ...
+
+--- #16 · msg281520 · Jeu 27 Sep 2007, 14:54 · TetacK (Mokonaka)
+Kanji est HS, mais j'attend de savoir ce qui peut etre recupéré,
+
+en attendant:
+Pour trouver des trocs automatique : http://cricris.olympe-network.com/trocs/index.php
+
+allez Viva Moko !
+
+--- #17 · msg281565 · Jeu 27 Sep 2007, 16:04 · joyre (Inahoori)
+J'ai conservé mes scripts mais je n'ai plus rien du côté des structures de bases de données et toutes vos informations ont été supprimés, je serait à la limite OK, pour filer mes script à Kanjis du moment qu'il cite bien que ce script était de ma création ... à voir donc.
+
+--- #18 · msg281591 · Jeu 27 Sep 2007, 16:36 · TetacK (Mokonaka)
+t'as même pas la structure de la bdd
+
+dommage mais les scripts de "reformatage" pour la mise en page de toute facon devrons s'appuyer sur la Bdd de Kanji ....
+
+à lui de voir !
+
+--- #19 · msg300798 · Sam 27 Oct 2007, 18:26 · joyre (Inahoori)
+Le site est de retour !
+http://www.lagazetteverte.o-n.fr/genfichtroc
+
+Sans forum, sans rubrique news, sans livre d'or ni page pour présenter l'équipe mais le générateur fonctionne !
+
+Après quelques heures de travail pour reconstituer la structure de la BDD à partir de mes script PHP, le générateur fonctionne à nouveau !
+
+Pour les gens qui étaient déjà inscrits, vous devez vous réinscrire ceci à cause de la perte des infos contenus dans la BDD du au piratage .
+
+--- #20 · msg301685 · Dim 28 Oct 2007, 21:31 · rapadonf (Major Geek - Averti pour incitation abusive au parrainage)
+Est-ce vraiment utile de réouvrir ce site maintenant que les inscriptions commencent à affluer sur le site de Kanji ?
+
+--- #21 · msg301696 · Dim 28 Oct 2007, 22:19 · joyre (Inahoori)
+Chacun est libre d'aller sur le site qu'il veux.
+Certaines personnes ont réclamé le site et notemment zazaboum, je n'ai fais que les écouter.
+
+--- #22 · msg301700 · Dim 28 Oct 2007, 22:25 · rapadonf (Major Geek - Averti pour incitation abusive au parrainage)
+Je comprend tout à fait
+
+C'est juste qu'il ne faudrait pas que les joueurs s'éparpillent car la force du truc c'est d'être tous sur le même afin d'optimiser les trocs.
+
+Remarque j'étais inscrit sur l'ancienne version de ton site et si je me souviens bien il servait juste à optimiser la mise en page de nos fiche de troc ?
+
+--- #23 · msg301709 · Dim 28 Oct 2007, 22:47 · joyre (Inahoori)
+Oui, c'est bien ça, il te permet de créer simplement et rapidement une fiche de troc pour le forum ...
+
+--- #24 · msg301712 · Dim 28 Oct 2007, 22:57 · rapadonf (Major Geek - Averti pour incitation abusive au parrainage)
+Bien que je me sois inscrit sur la première version de ton site, je ne m'en étais jamais servi pour mettre à jour ma fiche.
+
+Mais je dois admettre que ce genre d'initiative est très utile pour beaucoup de joueurs.
+Le truc c'est que l'on peut aussi le faire sur le site de Kanji, mais il est vrai que sur le tien le résultat est plus joli
+
+Merci.
+
+--- #25 · msg447344 · Lun 14 Avr 2008, 22:15 · Alexis034 (Inahoori)
+edit :nettoyage

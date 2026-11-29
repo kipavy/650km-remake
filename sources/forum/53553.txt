@@ -1,0 +1,57 @@
+# Une erreur s'est produite
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=53553.0
+messages: 8 (captures lues : 1)
+
+--- #0 · msg682226 · Ven 01 Mai 2009, 22:24 · Lewella
+Bonjour,
+
+Depuis hier soir, même message d'erreur à chaque tentative d'accès à la page de jeu :
+
+[]
+
+> Une erreur s'est produite
+
+> Un message a été automatiquement envoyé à Omegames contenant toutes les informations nécessaires à la résolution du problème.
+
+> Veuillez nous excuser pour la gêne occasionnée.
+
+Les autres pages du jeu fonctionnent normalement. J'ai tenté les liens de corrections de comptes dans le profil, une vidange du cache du navigateur, rien n'y fait.
+
+Mon compte sur le jeu est le même que mon pseudo du forum. Merci d'avance si quelqu'un a une piste, ça m'embête de perdre une journée (et une sieste) de ramassage de muguet...
+
+--- #1 · msg682258 · Ven 01 Mai 2009, 23:18 · Elliotte (Modo.es)
+es-tu sure d'avoir fait le bon correcteur de compte ? il y en a un spécifique pour le campement
+
+--- #2 · msg682335 · Sam 02 Mai 2009, 14:00 · Lewella
+Comme dit, j'ai fait les deux, histoire d'être bien sure...
+Toujours le même problème ce matin.
+J'ai testé sur un autre PC, un autre navigateur, rien à faire.
+
+--- #3 · msg682571 · Dim 03 Mai 2009, 14:52 · Lewella
+Une journée plus tard... Toujours le même problème.
+Le lien de correction de compte m'indique gentiment que mon compte ne comporte pas d'erreur et que si j'ai toujours un problème je peux en parler ici....
+
+--- #4 · msg682575 · Dim 03 Mai 2009, 15:01 · Elliotte (Modo.es)
+si tu as ce message, c'est que tu n'utilise pas le bon correcteur....
+pour le campement, il faut cliquer sur le deuxième !
+
+--- #5 · msg682713 · Dim 03 Mai 2009, 20:54 · Lewella
+Au risque de me répéter :
+
+[Citation de: Lewella le Sam 02 Mai 2009, 14:00]
+
+> Comme dit, j'ai fait les deux, histoire d'être bien sure...
+
+Et ceci dit, je vois pas pourquoi il faudrait que j'utilise le correcteur de campement si la page du campement s'affiche correctement... C'est la page de JEU qui ne s'affiche pas.
+
+--- #6 · msg682724 · Dim 03 Mai 2009, 21:26 · Elliotte (Modo.es)
+désolée, comme c'est un bug très fréquent et que tu parlais d'avoir perdu une sièste...
+
+as-tu essayé de faire f5 ou ctrl+f5... des fois c'est juste une question de chargement un peu long...
+tu peux aussi essayer avec un autre navigateur. firefox marche bien en général...
+
+--- #7 · msg682740 · Dim 03 Mai 2009, 22:26 · Lewella
+Oui, F5, ctrl+F5, purge du cache navigateur, autre navigateur (j'utilise Firefox par défaut déjà)...
+J'ai perdu une sieste dans le sens où, comme je ne peux plus faire aucune action, je peux pas dépenser mes % d'énergie...

@@ -1,0 +1,629 @@
+# [fautes d'orthographes]
+
+forum: Bug esthétique & dans les règles
+source: http://forum.650km.com/index.php?topic=130.0
+messages: 47 (captures lues : 3)
+
+--- #0 · msg841 · 11 Jan 2006 à 20:45:17 · angelstar (Grand stratéguerre de l'archipel)
+Sont recensées içi toutes les fautes d'orthographes du site.
+
+Merci de ne pas poster ailleurs.
+
+--- #1 · msg3595 · 09 Fév 2006 à 09:57:17 · Aarian (Déesse gomorrhéenne)
+Sous la rubrique ANNONCES OFICIELLES est écrit
+
+C'est ici que l'équipe de 650km vous indiquera les nouveautés, améliorations et modifications du jeu.
+
+[Citation de: "suz"]
+
+> page d'accueil :
+
+> Bienvenue à tous sur l'île petits survivants, voici le nouveau jeu développé par l'équipe d'adelian.net , j'espère que vous aller prendre plaisir à jouer, et n'hésitez pas à nous faire part de vos remarques! Bon jeu!
+
+[Citation de: "Linu"]
+
+> Coucou !
+
+> Bon, chuis désolée, beaucoup trouveront qu'un post de ce genre est tout à fait inutile, mais ... ça me démange depuis que je joue, ce petit "e" qui manque.... (c'est mon futur métier d'enseignante qui se fait remarquer )
+
+> Alors voilà, dans l'espèce de truc (chais pas comment ça s'appelle) qui nous dit "Bienvenue sur l'île XXX !" ben ... il manque un "e" à bienvenue ... En tant que substantif il est invariable et ne change pas, ce mot...
+
+> voili... bon, je vais me faire oublier maintenant, hein...
+
+[Citation de: "oze"]
+
+> Dans l'alerte Javascript d'accueil:
+> Bievenue sur l'île !
+
+> Dans Aptitudes:
+> Permet de faire un feu d'une durée de (points/3) heures. (+ le bonus de la compétence maîtrise de la nature)
+
+> Dans Campement:
+> Vous n'avez pas les ressources nécessaires pour construire ceci.
+
+> Voilà voilà, je n'ai pas fait toutes les pages.
+> Le jeu est vraiment superbe! :p
+
+[Citation de: "jmage"]
+
+> à la page d'ouverture!!!On trouve :
+
+> "Arriverez vous à survir dans ce lieu hostile? "
+
+> "Survir" est bien sûr un mot que je ne connait pas !
+
+[Citation de: "Alvin"]
+
+> [Citation de: Sheepy]
+
+> > J'en ai vu quelques unes :
+
+> > dans objectifs pour niveau 2 :
+
+> > [Citer]
+
+> > > Le feuillage est une ressource qui permet de fabriquer tout un tas de choses utiles, il peut être obtenu dans la jungle par exemple
+
+> > [Citer]
+
+> > > La pierre est également une ressource de base, elle peut se trouver sous forme de galets par exemple à ramasser sur les plages
+
+> > [Citer]
+
+> > > C'est une construction vous perm(m)ettant de ne pas mourir de soif
+> > > (avec un seul m)
+
+> > Dans campement, habitat niv 1
+> > pour la douche :
+
+> > [Citer]
+
+> > > Description : Vous pouvez vous y laver (hygiène +5%)
+
+[Citation de: "DarkTux"]
+
+> Dans Inventaire > Artefacts
+
+> [Citer]
+
+> > Vos artefacts utilisables
+> > ** - équiper
+> > 2 unités
+> > +XX% de ra(m)massage de **.
+
+> > ** - équiper
+> > 1 unités
+> > +XX% de ra(m)massage de **.
+
+> > ** - équiper
+> > 1 unités
+> > +XX% de ra(m)massage d'**.
+
+> Ne serait pas mieux avec un seul "m" ? =) ( Désolé pour la censure dans tous les sens, presque barbare, mais ça m'amuse tellement de découvrir les noms des objets, que je pense préfèrable de les cacher. )
+
+> J'espère que celà n'a pas déjà été dit.
+
+[Citation de: "dark-devil "]
+
+> Voilà, le E de DES a été oublié dans la page des aptitudes dans maitrise de la nature il y a écrit "2% de bonus au résultat ds compétences élémentaires utilisées. "
+
+[Citation de: "ScOrpiuS "]
+
+> Pour faire une douche dans équipement il ya à :
+
+> Description : Vous pouvz vous y laver (hygiène +5
+
+> Il manque le "e" de vous pouvez !!
+
+--- #2 · msg6219 · 18 Fév 2006 à 14:19:18 · Aarian (Déesse gomorrhéenne)
+[Citation de: Jérémyzebest]
+
+> Dans aide, les tips :
+> j'ai mis en rouge les lettres en trop ou les lettres qui manquent
+
+> [Citer]
+
+> > FAIM 0% vous êtes affamé, vous perdrez des points de santé tant que vous serez dans cet état.
+> > 1% diminution de votre faim grâce a l'absorption de cocquillage et de fruit
+> > 2% diminution de votre faim grâce a l'absorption de poisson
+> > 5% diminution de votre faim grâce a l'absorption de viandre
+> > 30% diminution de votre faim grâce a l'absorption de barres de céréales
+
+> > FATIGUE0% c'est la quantité de fatigue qui vous permet d'effectuer vos actions, vous êtes donc frais et dispo!
+> > 5% c'est le coût d'un déplacement
+> > 10% c'est le coût d'une action (chasser, pêcher...)
+> > 15% c'est la récupération par heure de la fatigue.
+> > 30% c'est la quantité de fatigue diminuée par l'utilisation d'un sachet de thé
+> > 50% c'est la quantité de fatigue diminuée par l'utilisation d'une graine de guarana
+> > 100% c'est la quantité de fatigue qui vous indique que vous devez attendre 1 heure ou utilisez un bonus (graine de guarana, sachet de thé etc...)
+
+> > SANTE 0% vous êtes dans le coma, vous êtes donc immobilisé pendant 4 heures, déplacé dans votre campement et vous pourrez au bout de ce délai reprendre la partie avec une meilleure santé
+> > 1% c'est la quantité de santé qu'une unité de poisson vous permet de récupérer
+> > 2% c'est la quantité de santé qu'une unité de viande vous permet de récupérer
+> > 30% c'est la quantité de santé récupérée par l'utilisation de pansement.
+
+> > CHASSE- Vos "Statistiques de combat" en page centrale vous indiquent votre facteur d'attaque et de défense. L'attaque est conditionnée par votre santé générale et par la puissance de l'arme que vous tenez en main. La défense est conditionnée par votre santé générale et par les vêtements que vous portez (certaines armes offrent également des bonus de défense).
+> > - L'action chasse vous permet de trouver des animaux. Ces animaux sont différents suivant l'environnement de la chasse (foret, jungle etc...) plus votre aptitude de chasse est élevée et plus vous aurez de chance de trouver un animal. Vous risquez par contre de tomber sur un animal sauvage qui peut vous infliger des dégats importants.
+> > - La chasse peut nécessiter l'utilisation d'armes, celles-ci ont une durée de vie qui est représentée par leur solidité. chaque round effectué pendant une chasse diminue d'autant la solidité d'une arme (si vous avez une fronde solidité 5 et que vous effectuez une chasse qui se déroule en 3 round, la fronde aura donc une solidité de 2 à la fin du combat). une fois à 0 elle est détruite.
+> > - La chasse peux nécessiter le port de vêtements. ils fonctionnent exactement de la même façon que les armes.
+
+> [Citer]
+
+> > PECHE- L'action pêche (là y'avais 2 espaces ^^)vous permet de trouver des poissons. la quantité de poisson est déterminée par le lieu où vous pêchez et l'outil[/color=red](pas de "s")[/color] qui vous sert pour pêcher.
+
+> > - Les outils de pêche comme la canne à pêche ou le lancé, ont une durée de vie qui est représentée par leur solidité. chaque action de pêche effectuée diminue de 1 la solidité de l'outil(encore pas de "s").Une fois à 0 elle est détruite.
+
+> > FILETS ET PIEGES- Lorsque vous avez un filet ou un piège vous pouvez le placer là où toute les actions de chasse(y'avais 2 espaces) (pour les pièges) et pêche(pas de "s" a pêche, ou alors faut en mettre un a chasse ...) (pour les filets) sont possible.
+> > Une fois posé, vous pourrez le visiter chaque heure afin de voir si le piège ou filet a récupéré des proies. Vous pouvez relever autant de fois les filets et pièges que leur solidité le permet. Chaque relevage de piège/filet fait baisser la solidité de 1 point.
+
+> > VIANDE- On récupère de la viande en chassant des bêtes sauvages ou en allant chercher des oeufs de rapaces dans les montagnes.
+
+> > ARTEFACTS- On récupère des artefacts en fouillant les décombres sur les sites de crash (action : recherche d'objets civilisés). La chance de trouver un objet est conditionnée par la compétence recherche.
+> > - On récupère certains artefacts ou objets spéciaux (livre de chasse, pièce spéciale) en se déplaçant sur la carte.
+> > - On retrouve la liste de ses artefacts dans l'inventaire, bouton ARTEFACTS.
+
+> [Citer]
+
+> > FABRIQUATION- Les fabrications sont faisables si vous possédez la connaissance (livre de survie, couture, chasse etc...) et les ressources (bois, pierre etc...).
+> > Chaque objet(pas de "s") fabriqué de la sorte est directement placé dans votre inventaire dans la catégorie chasse, pêche, bidouille qui correspond à l'objet fabriqué.
+
+> > COMA- Lorsque votre santé est à 0 vous tombez dans le coma. Cela veut dire que votre compte est désactivé pendant 2(y'a marqué 4 heures un peu plus haut ...) heures. Au bout de ces 2 heures vous pourrez vous réveiller dans votre campement avec une meilleure santé et un repos complet (0% de fatigue).
+
+> > CAMPEMENT- Lorsque l'on DORT dans son campement, cela signifie passer minuit dans la case de son campement (représentée par une petite maison sur la mini-carte)
+> > - Le campement est le refuge du survivant, c'est là qu'il entrepose ses ressources, ses objets et c'est également là qu'il reviendra pour se remettre de son COMA.
+> > - Vous pouvez améliorer votre campement en construisant des structures qui vous permettront (... dommage y'avais presque pas de faute ^^) d'avoir un semblant de confort de de sécurité.
+
+> > SECURITE- La sécurité dans le campement permet de prévenir des dangers qui pourraient se produire durant la nuit. Que ce soit lié au intempéries ou aux attaques de bêtes sauvages, votre niveau de sécurité vous permet de diminuer les chances d'être attaqué ou limitera la perte de vos ressources.
+
+--- #3 · msg12953 · 07 Mar 2006 à 13:48:04 · Yann-Pol (Shaolanom)
+[Citer]
+
+> actions disponibles :chasser
+> receuillir des racines
+> ramasser des feuilles
+
+recueillir[/b] des racines
+?[/b]
+
+--- #4 · msg52372 · 03 Jun 2006 à 18:17:06 · garga22
+Légères erreurs supplémentaires, dans la description de l'artefact "hache de bucheron" :
+
+Nécessaire pour le XXXXXXX(spoiler). A utiliser uniquement lors du déblocage da la compétence correspondante
+(Il suffit juste de le remplacer par "de")
+
+Ainsi que pour la description de la canne à pêche (aussi pour la canne niveau 2):
+
++ 5% pour les 15 prochaines pêche aprés l'équipement.
+(Il manque un petit "s")
+
+De plus, dans les 4 premiers manuels de coutures, l'accent est mis au mauvais endroit sur le mot "vêtements" !
+
+--- #5 · msg62087 · 18 Jun 2006 à 19:31:08 · Invité (Invité)
+je repasse pour une autre faute de frappe dans les tips, paragraphe viande
+il y a inscrit: "5% diminution de votre faim grâce a l'absorption de viandre"
+la faute est sur "viandre".
+Rassurez vous je m amuse pas à les chercher c est seulement le hasard qui m y conduit ! ! ! Dailleur j en fait aussi trés régulierement....
+
+--- #6 · msg63640 · 20 Jun 2006 à 18:22:38 · widget
+moi j'en fait plein des fautes lol c'etait juste pour vous dire qu'on dit :
+
+poste à souder ou poste de soudure
+
+un poste à soudure c'est pas français du moins a ma connaissance mais peut etre que je me trompe
+
+--- #7 · msg68222 · 01 Jui 2006 à 09:49:37 · Canard-wc
+Non prise en compte du sexe dans la :
+
+[Citer]
+
+> [image http://www.650kilometres.com/images/fatigue.gif]Fatigue Vous êtes crevé ! Besoin d'énergie ?
+
+C'est juste un petit truc mais vous dites " Bug esthétique " alors je souligne ^_^
+Donc juste il manque un " e " en fin de crever si on est une femme
+
+___________________________________________________________________
+
+Ensuite quand on laisse la souris sur Fatique :
+
+[Citer]
+
+> indique votre niveau d'é[/color]nergie , vous récuperez 15% par heure
+
+J'ai mis en gras l'accent qu'il manque à énergie -_^
+
+___________________________________________________________________
+
+Dans
+[Citer]
+
+> [image http://www.650kilometres.com/images/faim.gif]Faim
+
+Si on laisse la souris dessus il y a écrit :
+
+[Citer]
+
+> indique votre faim, si vous êtes à[/color] ...
+
+Il faut remplacé le â par à ^_^
+
+___________________________________________________________________
+
+Des chtit trucs (m'en voulez pas de faire remarquer ca :p )
+
+[Citer]
+
+> [image http://www.650kilometres.com/images/icones/bidon_dessence.gif]bidon d'essence
+> +10points de [surprise].
+
+Il manque un espace après le 10 ^_^
+De meme pour :
+
+[Citer]
+
+> [image http://www.650kilometres.com/images/icones/boite_dasticots.gif]boîte d'asticots
+> +10points dans la compé[/color]tence[surprise].
+
+De plus il me semble que boîte prend un accent ^
+Et manque aussi l'accent é à compétence. -_-
+
+___________________________________________________________________
+
+Dans les Livrets:
+
+[Citer]
+
+> [image http://www.650kilometres.com/images/icones/manuel_de_couture_I.gif]
+> Manuel de couture X
+> Permet la confection de vêtements en tissu.
+
+Et non l'inverse dans les accents ê
+
+--- #8 · msg86300 · 08 Aoû 2006 à 14:36:52 · md.carter
+08/08/2006. Correction de nombreuses fautes d'orthographe, merci à tous pour les signalements
+
+--- #9 · msg86707 · 08 Aoû 2006 à 23:28:19 · Samael
+Pour éviter de parler d'un truc censuré, apparemment le texte d'une cons_tru_c_tion(stop les censures auto -_-) n'est pas le même pour la page campement et la page d'objectif "Etre équipé de: xxxx xx xôxx xxxxxxxx" :
+le problème est que dans la page d'objectif, pour le ô il est noté &orcirc; au lieu de ô
+J'sais pas si c'est clair
+
+--- #10 · msg92175 · 15 Aoû 2006 à 17:15:47 · sarahdut (Melanahbrico)
+il y a une faute sur un état de santé, cela s'écrit "nausées violentes". Je crois me souvenir que l'accord n'a pas été fait.
+
+--- #11 · msg93338 · 17 Aoû 2006 à 12:56:05 · pounard
+pour les ruines, il devrait y avoir marque: "entrer dans le labyrinthe" et non pas "rentrer dans le labyrinthe"
+
+en effet entrer signifie: "aller de l'extérieur vers l'intérieur" , ce qui est le cas ici, alors que rentrer signifie :"entrer de nouveau"
+
+bon spa tres grave, mais a l oreille ca me gene un peu.
+
+--- #12 · msg94395 · 19 Aoû 2006 à 09:19:00 · Samael
+[Citation de: Samael]
+
+> Pour éviter de parler d'un truc censuré, apparemment le texte d'une cons_tru_c_tion(stop les censures auto -_-) n'est pas le même pour la page campement et la page d'objectif "Etre équipé de: xxxx xx xôxx xxxxxxxx" :
+> le problème est que dans la page d'objectif, pour le ô il est noté &orcirc; au lieu de ô
+> J'sais pas si c'est clair
+
+Bonjour,
+
+C'était le "toit en tôle renforcé", il est noté "toit en t&orcirc;le renforcé" et maintenant que je l'ai construit, je vois pas l'image de ma cons_tru_c_tion(certainement à cause de la mauvaise url)
+
+--- #13 · msg97404 · 23 Aoû 2006 à 12:44:59 · juju_b93 (Phi-Karaho)
+Dans la dernière annonce sur la page d'accueil : "Aujourd'hui les labyrinthes ont refermé leurs portes" et pas "refermées"
+Quand on active ou désactive les infobulles dans Options : "Les infobulles sont désactivées" et "Les infobulles sont réactivées"
+
+--- #14 · msg101664 · 31 Aoû 2006 à 10:33:09 · finaël
+Les ojectifs pour passer aux niv 8.
+C'est écrit : 100 bois
+Il peux tre ramass un peu partout
+Il peux se ramasser un peu partout.
+
+--- #15 · msg101667 · 31 Aoû 2006 à 11:05:23 · Looping (Under-God(e))
+[Citation de: finaël]
+
+> Il peux se ramasser un peu partout.
+
+Je dirais même: "Il peut être ramassé un peu partout"
+
+--- #16 · msg104953 · 06 Sep 2006 à 12:49:05 · taniab
+[Citer]
+
+> Faim: trés faim
+
+sur la page pour jouer j'ai trouvé ceci
+très
+
+--- #17 · msg108712 · 14 Sep 2006 à 15:07:57 · Gzu27
+Je n'ai pas lu tout le post sur les fautes, mais j'en ai relévé quelques-une (je ne compte pas les miennes, pas pure hypocrisie de ma part )
+
+Dans l'inventaire :
+A usage unique, il faut un accent au "a". À usage unique.
+Dans les armes, ce n'est pas les armes qui sont équipées, mais nous, donc "équipé" (enfin, je crois). Et "solidité" pas "solidite".
+
+Dans les bidouilles :
+Vos objets bidouille, un "s" à bidouille.
+Puis un espace après le premier point dans la phrase : "Une veste en tissu simple.Solidité 20."
+Pour ficelle, je sais pas. On dit de la ficelle, mais on parle en unité...
+Pour 'hamecon", il faut un "ç".
+
+Dans chasse et peche : (un accent circonflexe sur pêche)
+Voici la liste des objets chasse et peche dont vous disposez : (idem)
+
+Collet et collet tranchant :
+Peut-être relevé 10 fois aprés avoir été posé.Permet de piéger des petits animaux.
+Il faut un espace espace après le premier point.
+
+Objectif :
+Trouver le livre de pêche I.
+[blablabla]... de vos déplacements sur l'le. l'île.
+
+(c'est un peu dans le désordre, pardon)
+Dans les livres :
+manuel de couture I
+Permet la confection de vetêments en tissu. Vêtements.
+
+Bon bhé ouàlà, pour un premier post sur ce genre de forum, sans du tout mettre présenter au préalable. Ch'uis un chipoteur :-p
+
+--- #18 · msg109052 · 14 Sep 2006 à 22:54:58 · neoxtof (Melanahnis)
+Bonsoir à tous,
+
+personne n'a remarqué la belle faute d'orthographe dans l'annonce concernant la fin de la mise à jour ?
+
+"nous avons maintenant 2 serveur ..." Il ne manquerait pas un petit s par hasard ?
+
+[EDIT] il y en a une deuxième !!
+"nous avons remis toute les statistiques ..."
+
+Allez, bonne nuit
+
+[REEDIT] une deuxième faute dans la même phrase !! "pour acceuillir" Ca s'écrirait pas plutôt Accueillir ?
+
+--- #19 · msg111509 · 20 Sep 2006 à 16:13:46 · tarzoon (Melanahnis)
+page inventaire, chouette des descriptions viennent d'être ajouter, ainsi que son lot de fautes
+
+os
+Récupété sur des cadavres d'animaux, l'os devient une matière première pour un survivant!
+il faut un R
+
+silex
+Déjà utilisé par nos ancètres, ils sont tranchants et pas très facile à manier...
+il faut un accent circonflex ^
+
+encore merci pour toutes les nouveautés... on se régale
+
+--- #20 · msg111549 · 20 Sep 2006 à 17:03:21 · juju_b93 (Phi-Karaho)
+Dans la description du silex : "ils sont tranchants et pas très faciles à manier..."
+Dans celle de la tôle : "Récupérée sur toute partie métallique qu'un survivant peut trouver!"
+Sinon, beaucoup de nouveautés en un jour !
+
+EDIT : même faute que dans le post d'en-dessous avec la bourrache, et pas de "s" à Propriétés pour l'agripaume, sinon pour la myrte : "Vit en général dans les maquis, jungles ou garrigues..." et pour le serpolet : "Vit en général..."
+
+Dans la description du mortier pilon : "sauf que l'on voit bien qu'il est fait main et ne peut servir qu'une seule fois..."
+Dans celle du sucre : "cristallisation"
+
+--- #21 · msg112259 · 21 Sep 2006 à 16:29:35 · zoidberg
+Dans le dscriptif du serpolet il est écrit 'Proriétés' au lieu de 'Propriétés'
+
+--- #22 · msg113439 · 24 Sep 2006 à 13:17:16 · dragibus (Shaolanana)
+Pour les nouvelles plantes : le descriptif devrait toujours commencer par "pousse" car on a des "vie et des "vis".
+Pour la tôle, il est écrit "partie métalique". Il faudrait corriger en "métallique"
+
+--- #23 · msg113441 · 24 Sep 2006 à 13:21:38 · dragibus (Shaolanana)
+Silex : déjà utilisés : le "s" est à rajouter aussi à "facile" dans le même descriptif.
+
+--- #24 · msg120934 · 08 Oct 2006 à 20:47:55 · Tourix (Administrateur)
+[Citation de: lalin30fr]
+
+> 0 unités neuves possedés
+
+> => 0 unités neuves possedées
+
+Je dirais même 0 unité neuve possédée
+
+Mais ne vous inquiétez pas on est en train de donner un coup de balai là, ça risque de prendre 2 semaines mais après ça ira mieux
+
+--- #25 · msg122592 · 12 Oct 2006 à 18:58:00 · Pernelle
+Dans les objectifs pour passer du niveau 16 au niveau 17 :
+Il faut rajouter un 'F' à 'assoifé'.
+
+--- #26 · msg126611 · 23 Oct 2006 à 11:08:11 · zoidberg
+Dans le descriptif de l'anti-rhume moyen il est écrit :
+
+"A prendre ne inhalation"
+
+à la place de :
+
+"A prendre en inhalation"
+
+--- #27 · msg126869 · 23 Oct 2006 à 20:06:41 · epoks
+Dans les objectifs pour accéder au niveau 7 :
+(...)Vous le trouverez au hasard de vos déplacements sur l'le.(...)
+
+=> Vous le trouverez au hasard de vos déplacements sur l'île.
+
+--- #28 · msg126871 · 23 Oct 2006 à 20:07:34 · crazyoldman (Inahoori)
+a l instant ds les ruines
+
+[Citer]
+
+> Vous fouillez le cadavre quand vous sentez que votre sang coule le long de votre bras. Vous venez de vous couper avec un crochet tranchant qui semblait être accroché à la place de sa main gauche. Vous pedrez 15% de santé.
+
+perdez ?
+
+--- #29 · msg126897 · 23 Oct 2006 à 20:55:58 · Princesse (Shaolanana)
+Un peu partout dans les messages des ruines, il y a "lueure". On dit une "lueur", le mot est féminin donc pas besoin de rajouter de E
+
+--- #30 · msg127062 · 24 Oct 2006 à 08:39:29 · zoidberg
+Dans le descriptif d'un nouvel artefact qui procure du tissu :
+"100 unités de tissu!."
+Il y a un point d'excalmation, suivi d'un point.
+
+Dans le descriptif du mortier pilon:
+"peux servir qu'un seul fois"
+au lieu de:
+"peux servir qu'une seul fois"
+
+--- #31 · msg127482 · 25 Oct 2006 à 08:19:22 · zoidberg
+Quand j'arrache des plantes il est écrit ça :
+
+"vous reconnaissez 5 unités de euphraise !!"
+
+au lieu de :
+
+"vous reconnaissez 5 unités d'euphraise !!"
+
+--- #32 · msg128094 · 26 Oct 2006 à 10:27:01 · zoidberg
+Dans un combat :
+
+" Votre attaque a couté 6 points de vie a la bete
+L'attaque de la bete vous a retiré 22 points de santé
+
+Le coup de la bete etait trop puissant"
+
+au lieu de :
+
+" Votre attaque a coûté 6 points de vie à la bête
+L'attaque de la bête vous a retiré 22 points de santé
+
+Le coup de la bête était trop puissant"
+
+--- #33 · msg130684 · 01 Nov 2006 à 14:33:20 · cimoi (Shaolanom)
+Dans mes objectifs au niveau 39, voilà ce que j'ai:
+
+Avoir au pire saignements en sante
+Avoir au pire sent mauvais en hygiene
+
+A la place de:
+
+Avoir au pire saignements en santé
+Avoir au pire sent mauvais en hygiène
+
+C'est pas si grave, mais bon, je le dis quand même
+
+--- #34 · msg134537 · 10 Nov 2006 à 14:12:39 · zoidberg
+Dans mes objectifs il est écrit cela :
+
+Avoir trouvé un objet de type : cable téléphonique
+
+au lieu de :
+
+Avoir trouvé un objet de type : câble téléphonique
+
+--- #35 · msg135829 · 13 Nov 2006 à 13:56:58 · nirouco (Melanahnis)
+Cela ressemble à un râteau de jardin, mais ses dents sont beaucoup(sans S) plus épaisses et plus ressérrées, idéal pour ramasser plus de coquillages! +20% coquillages pendant 5 jours.
+
+--- #36 · msg140238 · 22 Nov 2006 à 08:09:00 · sarahdut (Melanahbrico)
+mortier pilon
+Cet objet ressemble vaguement à un mortier-pilon, sauf que l'on vois bien qu'il est fait main et ne peux servir qu'un seul fois...
+
+on voiT
+il peuT servir qu'unE seulE fois
+
+panier en osier
+Un panier fait en osier, il est troué de partout, mais permettra de faire une meilleur récolte. +10% ramassage de fruit pendant 2 jours.
+
+une meilleurE
+ramassage de fruitS
+
+machette épaisse
+Une machette avec une lame épaisse, idéal pour couper du petit bois très facilement.
+
+idéalE
+
+baton de sourcier
+Un baton à 3 branche, lorsque vous vous en saisissez il se met à trembler et deviens subitement lourd lorsque vous vous trouvez près d'un point d'eau
+
+3 brancheS
+devienT
+
+c'est tout ce qui me vient à l'esprit pour l'instant
+
+--- #37 · msg140461 · 22 Nov 2006 à 13:46:43 · doume74
+Bonjour,
+
+Vous avez trouvé un artefact : boite d'alumettes !
+
+Allumettes:/
+
+--- #38 · msg140485 · 22 Nov 2006 à 14:00:50 · calva (Inahoderi)
+Message du 2 avril : "les gens pourront me lire"
+
+--- #39 · msg142256 · 24 Nov 2006 à 11:32:41 · zoidberg
+dans une des salles "spéciales" qui peuvent entrainer un événement bon ou mauvais il y a eu ça :
+
+"Vous vous approchez de l’endroit où la dalle est sensée d’arrêter puis le cliquetis s’arrête, la dalle ne descend plus."
+
+au lieu de :
+
+"Vous vous approchez de l’endroit où la dalle est sensée s’arrêter puis le cliquetis s’arrête, la dalle ne descend plus."
+
+--- #40 · msg142692 · 24 Nov 2006 à 18:09:26 · Doflamingo (Mu-Karaho)
+Vous glissez votre doigt dans l’œil droit et vous appuyez sur le bouton que vous sentez tout au fond. Vous ressentez une décharge dans votre bras. Il s’agit certainement d’une sensation normale lorsque l’on se fait piquer un doigt par quelque chose de très pointu. Vous sortez votre doigt et vous remarquez une a*****e accompagnée de son f*l, planté dans votre chair.
+Vous perdez 2% % de vie mais vous récupérez ****
+
+--- #41 · msg143062 · 25 Nov 2006 à 12:09:11 · legolasantoine (Inahoori)
+dans le laby quant on troive un des nouveau artefact sa marque :"vous trouver UN tres joli lou** " alors que sa devrait UNE
+
+--- #42 · msg143383 · 26 Nov 2006 à 09:57:33 · cimoi (Shaolanom)
+Partie Inventaire, Section chasse et pêche:
+
+canne à pêche - déséquiper
+Compétence Pêche + 5% pour les 15 prochaines pêche aprés l'équipement.
+
+canne à pêche - déséquiper
+Compétence Pêche + 5% pour les 15 prochaines pêches après l'équipement.
+
+Et:
+
+Voici la liste des objets chasse et peche dont vous disposez :
+
+Voici la liste des objets chasse et pêche dont vous disposez :
+
+Partie Profil:
+
+Ces champs sont nécessaire pour recevoir vos lots à bon port.
+
+Ces champs sont nécessaires pour recevoir vos lots à bon port.
+
+--- #43 · msg143419 · 26 Nov 2006 à 11:58:36 · Triton (Famous Shaol' Naturaliste)
+[Citation de: "somebody"]
+
+> ne me fait pas perdre mon temps
+
+vous comprendrez j'en suis sur
+
+--- #44 · msg143542 · 26 Nov 2006 à 17:14:51 · Jamie Fraser
+En voyageant, j'ai trouvé quelques perles, mais je peux pas les remettre dans le contexte. Je me souviens seulement que c'était dans les ruines.
+
+steacks! --- S'écrit steaks normalement.
+champignons rouge --- Faire l'accord, rouges
+petits champignon --- Idem, champignons
+il pourrais --- Franchement, ca prend un t < pourrais.
+un objet en bonne état -- On dirait qu'un québécois est passé ici. bon état.
+Transfert effecuté -- effectué
+si vous aviez juste cligner des yeux! --- cligné
+rateau de plage - équiper --- équipé
+1 unités --- au singulier please
+
+Ca ressemble à rateau de jardin, mais ses dents sont beaucoups plus épaisses et plus ressérrées, idéal pour ramasser plus de coquillage! +20% coquillage pendant 5 jours.
+
+Ca ressemble à un râteau de jardin, mais ses dents sont beaucoup plus épaisses et resserrées, idéal pour ramasser plus de coquillages! +20% coquillages pendant 5 jours.
+
+Vous entendez à « clic ».
+Vous voyez alors la mâchoire d’un énorme piège à loup acéré se refermé violement sur votre bras déchiquetant une bonne partie de votre chair !
+Vous hurlez de douleur tout en vous délogeant, puis tomber en syncope lorsque, enfin vous y arrivez.
+
+Vous entendez un « clic ».
+Vous voyez alors la mâchoire d’un énorme piège à loup acéré se refermer violement sur votre bras déchiquetant une bonne partie de votre chair !
+Vous hurlez de douleur tout en vous délogeant, puis tombez en syncope lorsque, enfin vous y arrivez.
+
+C'est tout pour cette fois-ci. ;-) Je suis mort deux fois, ca va faire.
+
+--- #45 · msg144189 · 27 Nov 2006 à 19:17:14 · legolasantoine (Inahoori)
+Moi je redit que l'ubn des new artefact a un probleme on voit marquer vous trouver UN jolie lou** alors que sa devrait être UNE
+
+--- #46 · msg145290 · 29 Nov 2006 à 21:57:33 · calva (Inahoderi)
+[Citer]
+
+> Vous entendez le grondement de la porte qui se referme mais là par contre assez rapidement... vous prenez un livre de justesse avant la fermeture sa fermeture!
+
+Perso je trouve pas ça très français...

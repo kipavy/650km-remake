@@ -1,0 +1,36 @@
+# Au secours, le Tchat ne fonctionne pas
+
+forum: Tchat & Quizz
+source: http://forum.650km.com/index.php?topic=27706.0
+messages: 4 (captures lues : 1)
+
+--- #0 · msg401483 · Jeu 21 Fév 2008, 10:28 · caCtus (Miss Shaolan)
+Bonjour.
+
+En ce moment, si vous essayez d'accéder au Chat via le site 650km, vous vous retrouverez avec une page blanche "Erreur du chargement de l'applet Java".
+En attendant que le souci soit réglé, voici deux solutions de secours pour contourner le problème.
+
+Télécharger le script 650km : plus d'informations ICI [http://forum.650km.com/index.php?topic=16689.msg295702#msg295702].
+
+Passer par l'applet du serveur Francochat : ça se passe PAR ICI [http://www.liberty-irc.net/principaux/coolsmile.php].
+Entrez votre pseudo, puis cliquez sur "Connexion". Une fois connecté, tapez la commande
+/join #650kilomètres pour nous rejoindre.
+Pour ceux qui veulent jouer au Quizz en passant par cet applet, n'utilisez pas de couleurs : le bot ne prendra pas vos réponses en compte.
+
+Bon Tchat à tous.
+
+--- #1 · msg404883 · Lun 25 Fév 2008, 22:52 · olivette (Inahoderi)
+Vous pouvez également passer par l'applet du serveur Liberty, qui fonctionne comme celui de Francochat indiqué par caCtus. Le lien est ICI [http://www.liberty-irc.net/pjirc2/]
+
+Entrez votre pseudo, puis cliquez sur "Connexion". Une fois connecté, tapez la commande
+/join #650kilomètres pour nous rejoindre. J'ajoute un screen pour tous ceux qui auraint des difficultés à remplir les champs => ICI [http://img223.imageshack.us/img223/1151/ircappletmz1.jpg]
+
+Et par celui là, les couleurs fonctionnent pour le quizz
+
+A bientôt sur le Tchat
+
+--- #2 · msg415490 · Mar 11 Mar 2008, 08:14 · kieffer (Shaolanom)
+j'ai tous éssayé ça ne marche pas !!!!
+
+--- #3 · msg415609 · Mar 11 Mar 2008, 11:45 · caCtus (Miss Shaolan)
+Tu as Java?

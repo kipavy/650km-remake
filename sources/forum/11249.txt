@@ -1,0 +1,237 @@
+# [Fautes d'orthographes]
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=11249.0
+messages: 31 (captures lues : 2)
+
+--- #0 · msg236586 · Sam 04 Aoû 2007, 13:35 · koke (Inahoori)
+Bonjour à vous, je viens à l'instant de découvrir une petite erreur dans l'inventaire dans la rubrique 'fabrication d'objets'
+
+je vois ceci :
+
+[Citer]
+
+> Fabriquer des de ressources
+
+Pour moi ça ne veut rien dire ... j'peu m'tromper, c'est vrai, mais je ne pense pas.
+C'est une petite erreur (vous pouvez fermer ce post une fois lu mais je voulais juste vous avertir!
+Mais occupez vous d'abord des bugs de migration (même si le jeu est trés fluide maintenant (Merci à vous tous !! ) )
+
+J'reviens dans la soirée, donc je ne pourrait pas répondre tout de suite !!
+
+Bonne journée.
+
+--- #1 · msg237058 · Dim 05 Aoû 2007, 10:56 · bisca40 (Mu-Karaho)
+idem même si ce n'est pas très grave, c'est plus grammatical!
+Quand on chasse un animal, on récupère en plus 10 unités de os
+
+Le de os pourrait etre remplacé en d'os
+voila!
+
+--- #2 · msg237104 · Dim 05 Aoû 2007, 12:28 · Orq64 (Inahoori)
+identique à bisca
+
+Dans les objectifs à atteindre, avoir au moins x% de d'hygiène.
+
+--- #3 · msg240141 · Jeu 09 Aoû 2007, 03:51 · Nitro84
+Je c'est pas si sa était déjà dit
+
+Je le dit quand même
+
+Quand on fait un feu de camp il y a écrit dans le petit cadre qui nous indique les actions que l'on a faite
+
+"Vous avez créé un joli de feu de camp."
+
+Voila ... a++++
+
+--- #4 · msg240143 · Jeu 09 Aoû 2007, 04:22 · AdelK (Phi-Karaho)
+Excuse moi mais si ton post était écrit sans faute aussi ça serait encore mieux aussi....
+
+--- #5 · msg240145 · Jeu 09 Aoû 2007, 04:27 · Bing (Inahoori et MJ RP)
++1 (dsl j'avoue avoir des boutons à la vue de certaines fautes ^^')
+
+--- #6 · msg241313 · Ven 10 Aoû 2007, 22:09 · koke (Inahoori)
+@bing -> et bin dis donc j'imagine même pas le nombre de boutons sur ta tête
+
+Post à supprimer aucun rapport avec le sujet
+
+--- #7 · msg243240 · Mar 14 Aoû 2007, 10:39 · chrystelle06
+Bonjour !
+
+Moi dans mon campement, j'ai trouvé celle-là de faute : "Un bassin qui piège et retiens les poissons.
+Poisson : utilisable 1 fois par jour." Je pense qu'il faudrait plutôt un T à "retient". Sinon désolée !
+
+--- #8 · msg247393 · Lun 20 Aoû 2007, 00:00 · Averse
+le message après avoir allumé un feu au campement :
+Vous avez créé un joli de feu de camp.
+
+--- #9 · msg250157 · Jeu 23 Aoû 2007, 10:56 · kuni
+* Pour les objets de quête, un "truc" rouge a cette description :
+
+Il s'agit d'un outil que tout le monde connait mais il en manques des morceaux. (pas de S)
+
+* Pour la description de la barre de céréales :
+
+Un simple barre de céréales. (ajouter S)
+
+* Pour la statue grecque et sa description :
+
+Une statue en pierres de taille humaine. (pas de S)
+
+--- #10 · msg250171 · Jeu 23 Aoû 2007, 11:08 · frejo (Shaolanom)
+allait voir les bug qui sont déjà recensés, car celui des fautes d'orthografes y est déjà (mais je sais pas pour quelles fautes précisément) !
+
+et ce bug n'ait pas très "urgent" puisqu'il n'empêche pas de jouer correctement donc quand il sera corrigé c'est que le jeu sera plus agréable a jouer
+
+--- #11 · msg250175 · Jeu 23 Aoû 2007, 11:09 · timetpum (Shaolanom)
+Ok avec kuni, pour les 2 premiers.
+Par contre pas de S à pierre pour la statue. Elle est en pierre, c'est la matière.... on dit bien en plastique et pas en plastiqueS......pour le bois c'est autre chose
+
+Amicalement
+
+--- #12 · msg250178 · Jeu 23 Aoû 2007, 11:10 · Looping ([Mokona ModerA-Team])
+[Citation de: timetpum le Jeu 23 Aoû 2007, 11:09]
+
+> Ok avec kuni, pour les 2 premiers.
+> Par contre pas de S à pierre pour la statue. Elle est en pierre, c'est la matière.... on dit bien en plastique et pas en plastiqueS......pour le bois c'est autre chose
+
+> Amicalement
+
+J'allais dire exactement la même chose, puis j'ai bien relut son message, et il dit justement d'enlever le S !!
+
+--- #13 · msg250180 · Jeu 23 Aoû 2007, 11:13 · kuni
+oui, pas de S à pierre, c'est ce que j'ai écrit (il faut l'enlever, bref oui, c'était pas facile à noter). J'aurais du le noter :
+
+Une statue en pierreS de taille humaine. (pas de S)
+
+@timetpum : je ne fait que reprendre les bugs déjà mentionné et je les complete. Bien sûr ce n'est pas urgent (quoique ...) mais ça reste utile à préciser.
+
+--- #14 · msg250295 · Jeu 23 Aoû 2007, 13:51 · timetpum (Shaolanom)
+Désolé, la boulette
+
+@kuni : Je n'ai pas dit que c'était urgent moi.....c'est frejo le coupable ..... bien au contraire, c'est important de lever les bugs même si par la suite ils ne sont pas prioritaires
+
+--- #15 · msg250357 · Jeu 23 Aoû 2007, 15:29 · Aandromak (Avatar de la féminité)
+[Citation de: friga le Jeu 09 Aoû 2007, 20:39]
+
+> si quelqu'un 'a deja signalé cette faute excusez moi et effacez ce message :
+
+> Diarrhée pour encore 1 heures
+
+> c'est peut être pas possible pour le programme d'enlever l ' S
+
+--- #16 · msg257453 · Ven 31 Aoû 2007, 18:00 · Korah
+Allez hop, j'apporte ma petite pierre à l'édifice :
+
+La plupart des plantes possèdent plusieurs propriétés mais le mot "propriété" est souvent au singulier.
+
+Et sinon :
+
+quintefeuille :
+Pousse dans les lisières et collines jusqu'à 1 700 mètres. Propriétés : Dépurative, astringentes et digestive.
+
+silex :
+Déjà utilisés par nos ancêtres, ils sont tranchants et pas très faciles à manier.
+
+bourrache :
+Pousse surtout dans des terrains incultes, décombres jusqu'à 1 800 mètres. Propriétés : dépurative, diurétique, laxative et sudorifique.
+
+serpolet :
+Vist en général dans les lieux arides jusqu'à 2 500 mètres. Propriétés : antiseptique, antispasmodique, carminatif, hémostatique.
+
+cynorrhodons :
+Pousse en prairie, et bois jusqu'à 1 600 mètres. Propriétés : antiseptiques, astringentes.
+
+euphraise :
+Pousse dans les prairies, bruyères, clairières jusqu'à 3 000 mètres. Propriétés : analgesique, astringente, anti-inflammatoire.
+
+myrte :
+Viet en général dans les maquis, jungles ou garriqgues jusqu'à 800 mètres. Propriétés : antiseptique, astringent.
+
+eucalyptus :
+Pousse dans des milieux méridionnaux jusqu'aà 1 000 mètres. Propriétés : antiséptique, astringent, fébrifuge, stimulant, bactéricide.
+
+barre de céréales :
+Une simple barre de céréales.
+A usage unique.
+Faim : +30%
+
+Les Livres d'herbologie :
+... Il traite de maladies communes assez faciles à soigner.
+
+Livre de cuisine 2 :
+Permet de fabriquer des ustensiles de cuisines compliqués et d'apprendre à s'en servir.
+
+Livret du chasseur 2 :
+Permet de fabriquer des éléments de chasses évolués.
+
+--- #17 · msg258800 · Sam 01 Sep 2007, 17:00 · latitou (Inahoderi)
+bonjour, je m'arrete sur ce post pour vous dire qu'il y a une faute sur le titre de ce post.
+en effet, on n'écrit pas fautes d'orthographes mais fautes d'orthographe, ce dernier reste au singulier, car il est établi ici comme une science, en général.
+voilou.
+bonne journée
+latitou
+
+--- #18 · msg263031 · Mer 05 Sep 2007, 18:45 · Kasou
+Pas une faute de français mais une erreur dans un nombre :
+
+[Citer]
+
+> [image http://www.650km.com/data/objets/92/93666884.gif] arc de chasse
+> L'arc de chasse est une arme redoutable.
+> Dégâts : 2 | Solidité : 100 | Chasse : +15 | Défense : -5
+
+--- #19 · msg264080 · Jeu 06 Sep 2007, 16:47 · mcgardens
+je sais que ca n'a pas beaucoup d'importance mais "vacances" sans S ca m'éclate les yeux !!! ... ca on sait lécrire en CP ce mot .... dans les messages d'accueil cest répété plusieurs fois. voila je sais que ca sert a rien mais je trouve ca un peu abusé ... sur ce bonne continuation!
+
+lol dsl oui dans retour de vacances et vacances et maintien du service. (jsuis une fille ^^)
+
+--- #20 · msg264128 · Jeu 06 Sep 2007, 17:31 · Orq64 (Inahoori)
+Très bonne remarque, mac, mais ce sera encore mieux quand tu auras précisé où tu as relevé les fautes, afin d'éviter aux correcteurs de passer encore plus de temps à chercher.
+
+--- #21 · msg264183 · Jeu 06 Sep 2007, 18:22 · zazaboum (Inahoderi)
+Il a vu ça dans le post en page d'accueil du jeu : titre et à propos des ruines aussi.
+
+--- #22 · msg264343 · Jeu 06 Sep 2007, 20:41 · Orq64 (Inahoori)
+Merci pour lui Zaza
+
+--- #23 · msg284126 · Lun 01 Oct 2007, 12:16 · Crusader (Grand Ancêtre Mu-Karaho)
+Juste un petit oubli ..
+Lorsque on veut effectuer l'action "ramasser du tissu corsair" sur l'épave pirate ... il manque justement le "e" à la fin de corsaire ...
+
+--- #24 · msg290003 · Mer 10 Oct 2007, 22:05 · lordetroy
+et encore et toujours, une faute déjà signalée pour la version 1 dans les aptitudes:
+il s'agit d'un bivouaC et non pas "bivouaque" qui est la conjugaison du verbe bivouaquer ....
+
+--- #25 · msg290018 · Mer 10 Oct 2007, 22:20 · Looping ([Mokona ModerA-Team])
+[Citation de: lordetroy le Mer 10 Oct 2007, 22:05]
+
+> et encore et toujours, une faute déjà signalée pour la version 1 dans les aptitudes:
+> il s'agit d'un bivouaC et non pas "bivouaque" qui est la conjugaison du verbe bivouaquer ....
+
+Ca avait été corrigé, mais il semblerait que des versions se soient croisées, et l'erreur est revenue.
+
+--- #26 · msg290483 · Jeu 11 Oct 2007, 12:49 · sanjikun
+c'est qoi se binz j'ai posté et il y a plus mon message sur se site aussi on cencure?
+
+--- #27 · msg290485 · Jeu 11 Oct 2007, 12:54 · Angie (Shibari d'Enfer)
+écrire un post bourré de fautes sur un topic sur les fautes d'ortho c'est moyen ^^
+
+--- #28 · msg290491 · Jeu 11 Oct 2007, 13:01 · Gzu27 (Inahoori)
+[Citation de: sanjikun le Jeu 11 Oct 2007, 12:49]
+
+> c'est qoi se binz j'ai posté et il y a plus mon message sur se site aussi on cencure?
+
+Bah oui, c'est évident et necessaire malheureusement comme dans tous forum assez fréquenté. Et ce n'est pas de la censure mais un simple maintien pour garder un forum cohérent où chacun peut facilement trouver ce qu'il cherche. Il y a quelques recommandations à suivre pour poster, par exemple : éviter les hors-sujets.
+
+--- #29 · msg290703 · Jeu 11 Oct 2007, 17:52 · Manuestperdu
+Dans la description de l'artefact "scalpel", "extrêmement" s'écrit avec un accent circonflexe (Un comble! je ne suis pas sûr de l'orthographe de "circonflexe"... ).
+
+--- #30 · msg290718 · Jeu 11 Oct 2007, 18:05 · Manuestperdu
+Dans la description de la canne à pêche, "attraper", 2 "T", mais un seul "P",
+
+Même chose dans la description du "lancé de pêche".
+
+Dans la description du "silex", "Déjà utilisé par nos ancêtres, ils sont tranchants et pas très facile à manier", il faut que "utilisés" soit au pluriel, car il se réfère aux silex.
+
+Edit: Oups! pour les silex, la faute a déjà été relevée. Par contre, je ne suis pas d'accord, "facile" doit rester au singulier, amha.

@@ -1,0 +1,722 @@
+# [Aide] Suggestions
+
+forum: Aides : les conseils du Vieux Sage
+source: http://forum.650km.com/index.php?topic=47301.0
+messages: 95 (captures lues : 35)
+
+--- #0 · msg602768 · Mar 25 Nov 2008, 19:39 · Le Vieux Sage (Modo)
+Suggestions
+
+Vous pouvez dans ce topic nous faire part d'éventuelles suggestions d'amélioration sur le contenu de ces aides (et non sur le jeu) : ajouts, modifications, organisation,...
+
+Merci de noter que cela ne veut absolument pas dire qu'on les appliquera, toutefois on pourra en tenir compte si elles s'avèrent intéressantes.
+
+Par ailleurs, merci de lire les suggestions déjà proposées avant de proposer la vôtre.
+
+Attention :
+
+► Pour toute question sur le jeu, merci de vous diriger impérativement vers la FAQ [http://forum.650km.com/index.php?PHPSESSID=vq3i34aro9tmn8l0uri4tl5so0&board=21.0].
+
+► Pour toute suggestion concernant le jeu, c'est PAR ICI [http://forum.650km.com/index.php?PHPSESSID=vq3i34aro9tmn8l0uri4tl5so0&board=56.0].
+
+► Pour nous signaler une erreur dans ces aides c'est PAR ICI [http://forum.650km.com/index.php?PHPSESSID=vq3i34aro9tmn8l0uri4tl5so0&topic=46899.0].
+
+--- #1 · msg602966 · Mar 25 Nov 2008, 23:36 · trundorn (Melanahnis)
+bonjour,
+
+ayant parcouru avec délectation cette section, j'aurais une suggestion pour satisfaire les "anciens" et les collectionneurs (dont je suis), ainsi que les curieux :
+
+faire apparaitre les différentes versions des divers objets dont le graphisme a évolué. Je pense entre autre à l'inoubliable "hache de cérémonie", ou encore la version précédente des "garde manger".
+cela permettrait de plus à tout ceux qui ne connaissent pas ces versions de se faire une idée de l'évolution constante de la partie graphique de notre jeu préféré.
+
+quoi qu'il en soit, bravo pour ce travail titanesque.
+
+► Suggestion refusée
+Bien que l'idée nous plaisait, cela nous demanderait du travail pour un résultat qui ne serait pas vraiment utile. Par contre nous encourageons les forumeurs volontaires qui auraient ces images à les recenser quelque part.
+
+--- #2 · msg602990 · Mer 26 Nov 2008, 00:54 · Elliotte (Modo à la retraite)
+ah.. je me disais aussi
+
+sinon, quelques proposition/questions :
+- dans le topic des ruines, est-ce possible d'indiquer dans quelle ruine se trouve chaque type de salle ??
+
+► Suggestion acceptée
+Elle sera donc mise en place dès que possible.
+
+--- #3 · msg603034 · Mer 26 Nov 2008, 08:26 · Mac Gyver 9 (Shaolanom)
+Tout d'abbord félicitation pour ce boulot digne du vieux sage...
+
+On a énormément d'infos : propa d'appater, caractéristique des animaux, tous ce qui est trouvable, salle des ruines,...tout y est...enfin presque...il ne manque plus que d'avoir le min et le max de ramassage pour chaque ressource en fonction du terrain sans les bonus evidement...il y a encore eu un débat là dessus aujourd'hui avec les os...
+
+► Suggestion refusée
+Nous ne trouvons pas cela nécessaire. Par ailleurs avec ce genre d'infos nous rentrerions un peu trop dans les données techniques du jeu.
+
+--- #4 · msg603915 · Jeu 27 Nov 2008, 15:30 · rapadonf (Major Geek)
+Dans la section des livres ça peut être sympa d'ajouter la carte à imprimer lorsqu'on se lance à la recherche d'un livre (ou d'un morceau de téléphone).
+
+Moi cette nouvelle section ne m'a pas appris grand chose, mais quand même un petit peu, comme par exemple que la sarbacane est un collector, il me semblait que l'on pouvait en obtenir (rarement) dans l'une des salles des ruines. Ou alors cela n'est pas mentionné car on peut quasiment tout trouver dans les ruines comme me l'a déjà expliqué miss archipel pour le bouclier en os
+
+--- #4 · msg604489 · Ven 28 Nov 2008, 03:53 · vincent77 (Inahoori)
+Ca serait interressant si vous metteriez les plans des ruines.!
+
+► Suggestion refusée
+Omegames comme l'équipe de modération de ce forum est pour l'instant contre la diffusion des plans des ruines dans l'esprit du plaisir de la découverte et du mystère qui englobe ces fameuses ruines.
+
+--- #5 · msg604166 · Jeu 27 Nov 2008, 18:47 · Triton (Modo dé-masqué)
+[Citation de: rapadonf le Jeu 27 Nov 2008, 15:30]
+
+> Dans la section des livres ça peut être sympa d'ajouter la carte à imprimer lorsqu'on se lance à la recherche d'un livre (ou d'un morceau de téléphone).
+
+si je ne m'abuse c'est déjà dans le grimoire, qui ne disparaitra pas.
+
+--- #5 · msg635813 · Jeu 22 Jan 2009, 10:38 · micfred (Inahoori)
+Pour les plantes et le minerai on a la distinction entre trouvable et ramassable, mais pas pour les ressources de base.
+
+Exemple: si je regarde à:
+Os , j'ai ramassable sur jungle et cimetierre mais on ne dit pas:
+récupérable avec chasse ou artefact squelette ou ticket à gratter.
+
+Tissu, trouvable ticket à gratter ou vielle couverture
+
+Poisson: trouvable ticket à gratter et RECOLTABLE campement si bassin
+
+etc, etc....
+
+► Suggestion refusée
+Nous avons bien compris que cela vous simplifierait la tâche, toutefois nous considérons que vous avez la possibilité de retrouver toutes ces infos sans trop de difficulté dans les différents topics. De plus cela alourdirait nettement la mise en page pour des ressources (de base) que vous maitrisez rapidement.
+
+--- #6 · msg604231 · Jeu 27 Nov 2008, 19:57 · Mac Gyver 9 (Shaolanom)
+[Citation de: Triton le Jeu 27 Nov 2008, 18:47]
+
+> [Citation de: rapadonf le Jeu 27 Nov 2008, 15:30]
+
+> > Dans la section des livres ça peut être sympa d'ajouter la carte à imprimer lorsqu'on se lance à la recherche d'un livre (ou d'un morceau de téléphone).
+
+> si je ne m'abuse c'est déjà dans le grimoire, qui ne disparaitra pas.
+
+Oui, je confirme, c'est bien dans le grimoire...
+
+Le grimoire garde le mystère et ici tout est révélé...un peu comme le journal du héros et zéros...ainsi, le nauffragé sait toujours choisir ce qu'il veut savoir ou pas...
+
+--- #6 · msg647877 · Dim 08 Fév 2009, 20:56 · Keurda124 (Mu-Karaho)
+Dans la section équipement,
+
+Certains sont trouvables sur des animaux (des chaussettes et des gants de cuir).
+Ça peut être bien de le préciser (en plus de "Achetable" et "Fabricable").
+
+► Suggestion refusée
+Même principe que ci-dessus.
+
+--- #7 · msg658681 · Mar 03 Mar 2009, 20:40 · Keurda124 (Mu-Karaho)
+Dans la section Campement :
+
+A propos des éléments complémentaires (presse, alambic, forge, poterie) :
+Quelle aptitude s'applique pour calculer leur solidité ?? Architecture, Bivouac, Construction ou les 3 ??
+
+Si vous avez la réponse, je pense que ce serait bien de le mettre dans l'aide.
+
+Merci
+
+► Les 3, mais la solidité n'est pas implantée.
+
+--- #8 · msg604528 · Ven 28 Nov 2008, 08:29 · ankuetas (Inahoori)
+La je pense que tu peux encore attendre.
+C'est une des seules choses encore top secrète et ça risque de le rester un moment.
+
+--- #8 · msg660713 · Dim 08 Mar 2009, 11:39 · Mac Gyver 9 (Shaolanom)
+On pourrait mettre dans le titre des différents topic le degré de spoil...par exemple pour le bestiaire pas de problème, un débutant peu le lire mais pour celui des ruines temple ou livres, c'est plutôt méga spoil...
+
+une échelle sur 5 ou un avertissement sera pratique...car on envoie souvent voir le vieux sage et beaucoup n'osent pas y aller alors que certaine section sont sans problème et nous vaut toujours les même question (et je consulte le vieux sage à leur place)...
+
+► Suggestion refusée
+L'idée n'était pas mauvaise, le souci c'est que nous ne pouvons pas établir de degrés de spoil. En effet ce ne sont pas les données qui ont un degré de spoil mais plutôt les joueurs en fonction de leur avancement dans le jeu.
+
+--- #9 · msg604532 · Ven 28 Nov 2008, 08:51 · atanas (Mu-Karaho)
+[Citation de: vincent77 le Ven 28 Nov 2008, 03:53]
+
+> Ca serait interressant si vous metteriez les plans des ruines.!
+
+ce serait dommage a ce moment la autant donner la solution des quetes avant meme leur parution
+
+--- #9 · msg691012 · Dim 31 Mai 2009, 20:52 · femmededoudou (Shaolanana)
+Etant curieuse, j'ai cherchais un topic portant sur les objectifs à remplir. Comme je n'en ai pas trouvé, je propose que l'on en crée un, pour renseigner les joueurs curieux (comme moi ) sur ce qui les attende!!
+
+► Suggestion refusée
+Hormis les 10 premiers niveaux, pour les suivants, chacun a des objectifs différents. Tu trouveras les types d'objectifs dans le grimoire.
+
+--- #10 · msg604659 · Ven 28 Nov 2008, 12:08 · Angie (Shibari d'Enfer)
+vous les laissez pas souffler hein ^^
+
+--- #10 · msg691416 · Mar 02 Juin 2009, 00:10 · flauclau (Mokonaka)
+Alors voila, sa me viens a l'esprit, comme ça, comme les ruines sont ouvertes;
+Dans le topic "[Aide] Les Ruines", le Vieux Sage pourrait parler du fils d'Ariane de la cabane des Troqueurs.
+(Personnellement je l'utilise, mais j'ai pas encore compris le truc des couleurs des type de salles
+
+(Sinon en parlant de la cabane des Troqueurs, y aurait pas un moyen de mettre un lien sur 650km.com? Je pense pas etre le seul a faire une recherche dans google a chaque fois que je veut y aller
+
+► Suggestion refusée
+La cabane des troqueurs n'est pas géré par 650km.com mais par un forumeur et joueur, il gère donc lui même les aides. Par ailleurs vous trouverez le lien de ce site à plusieurs reprises dans le grimoire.
+
+--- #11 · msg604668 · Ven 28 Nov 2008, 12:22 · Dark Irina (Demonic Angel)
+C'est un peu la course à qui trouvera la faille je trouve...
+Mais bon, moi je n'ai pas sué des semaines sur cette aide c'est pas à moi d'être un peu amère face à ça...
+
+--- #11 · msg691445 · Mar 02 Juin 2009, 09:38 · jeandalf (Shaolanom)
+[...]
+
+Par contre j'ai une suggestion aussi :
+
+Quand on débute j'ai trouvé très difficile l'utilisation du grimoire surtout partie "bidouille" à cause de l'utilisation des images sans le nom des produits
+
+par exemple le plus marquant dans la partie santé, il faut pas mal de recherche pour savoir ce que c'est que [image http://media.650km.com/media/7/data/objets/120/53597011.gif] ou [image http://media.650km.com/media/7/data/objets/107/74714275.gif]
+
+le nom des livres est mis , pourquoi pas le nom des produits...
+
+merci
+
+► Suggestion refusée
+En fait déjà nous considérons que ces aides sont (ou du moins doivent être) consultées à un niveau avancé du jeu et donc la légende n'est pas nécessaire. Par ailleurs, il n'y a pas eu beaucoup de commentaires à ce sujet et nous n'avons jamais eu echo que cela posait réellement problème, donc pour l'instant on reste comme ça.
+
+--- #12 · msg604705 · Ven 28 Nov 2008, 13:17 · Evolena (Phi-Karaho)
+Mais non, c'est juste qu'on veut aider, apporter notre pierre à l'édifice pour permettre d'atteindre la perfection
+D'ailleurs, j'ai même pas tout lu ^^
+
+--- #12 · msg694338 · Mar 09 Juin 2009, 23:28 · Orq64 (Disciple de Whakapapa)
+Serait-il possible d'ajouter quelque part une ligne disant que l'on peut perdre un nombre conséquent de points de solidité sur plusieurs vêtements au cours d'un même combat ?
+
+Je m'explique. Je croyais qu'en combat on ne pouvait perdre qu'un point par vêtement ou protection par round (je ne sais pas où j'avais lu ça :rolleyes:).
+Je me suis rendu compte ce matin qu'il n'en était rien, puisque le dino m'a fait perdre mon unique gant gauche de l'élu que j'avais eu tant de mal à récupérer...
+Pourtant, il avait encore 6 points de solidité et j'étais prêt à le recoudre sitôt le combat terminé, pensant qu'il me resterait bien un point dessus.
+
+Voilà, je ne demande pas de chiffres précis (je sais que vous n'allez pas nous les donner ), mais au moins une mention pour les nouveaux. Pour moi, c'est trop tard, mais je ne me ferai plus avoir, enfin j'essaierai...
+
+Edit :
+
+Bonsoir. Je me permets un petit ajout à mon post :
+
+[Citation de: Orq64 le Mar 09 Jun 2009, 23:28]
+
+> Je croyais qu'en combat on ne pouvait perdre qu'un point par vêtement ou protection par round (je ne sais pas où j'avais lu ça :rolleyes:).
+
+Maintenant, je sais. Je n'avais pas rêvé. C'est ici, dans la partie Equipements du Grimoire, dont je n'ai d'ailleurs pas vu la/les modif(s) annoncée(s). ???
+
+[]
+
+> Lors d'un combat, à chaque round, une pièce de l'équipement, au hasard, perd un point de solidité.
+
+Alors, question préalable à ma suggestion : bug temporaire chez moi ou erreur de formulation ?
+Car s'il y a eu bug, pas la peine de modifier quoi que ce soit.
+
+► Suggestion acceptée
+Il devait s'agir en fait d'une petite erreur ou alors le jeu a été modifié entre temps, quoiqu'il en soit ce point a été supprimé du grimoire.
+
+--- #13 · msg604741 · Ven 28 Nov 2008, 13:57 · lundi44
+bonjour
+félicitations dabord pour tout ce que vous faite j'ai parcouru internet de long en large et franchement c'est le seul jeu intéréssant de la planète et qui vous donne envie de vous connecter à l'infini pour jouer
+j'apporte une demande les animaux tués pourrait ils apparaitre dans chasse et pêche
+merci à vous
+
+--- #13 · msg699066 · Ven 19 Juin 2009, 16:27 · BigBenTem (Mister Renard)
+Est-il envisageable de remettre le liens "citer" dans la grimoire ça permettrait de pouvoir mettre des copie "jolie" quan on site le grimoire dans une réponse... Plutot que de devoir reformater tant bien que mal le morceau repris!!!
+
+J'illustre ici [http://forum.650km.com/index.php?PHPSESSID=vq3i34aro9tmn8l0uri4tl5so0&topic=55171.msg699065#msg699065]
+
+► Suggestion refusée
+Comme expliqué auparavant, la seule possibilité pour vous permettre de citer un topic fermé est de le rouvrir et nous avons décidé qu'il était plus prudent de les laisser fermés.
+
+--- #14 · msg604748 · Ven 28 Nov 2008, 14:08 · Marsue (Moko Miss Archipel)
+Il s'agit ici de suggestions concernant cette section Aides.
+
+Pour les suggestions sur le jeu, merci de te diriger là : Suggestions et Améliorations [http://forum.650km.com/index.php?board=56.0].
+
+Attention, ta suggestion (bestiaire individuel) a déjà été proposée.
+
+--- #14 · msg702515 · Mar 30 Jun 2009, 14:06 · julien13 (Shaolanom)
+pourrait t-on mettre la vie et l'attaque des animaux de la quete de juan sebastien devient fou.
+
+--- #14 · msg747699 · Sam 14 Nov 2009, 20:01 · Lautanie (Shaolanana)
+Petite suggestion, un peu anecdotique, mais bon:
+
+Serait-il possible d'ajouter dans le Glossaire l'explication du terme "Points de vie"?
+
+En fait, dans le Grimoire, est mentionné le niveau de Santé.
+Or, lorsque l'on chasse ou est attaqué par un animal, ce qui est mentionné, c'est la perte de Point de vie.
+On comprend intuitivement que c'est la même chose, surtout en voyant les résultats, mais bon, vu que les "Points d'aventure" sont mentionnés dans le Glossaire, pourquoi pas aussi les "Points de vie"?
+
+Peut-être que vous ne jugerez pas cela utile,
+mais il me semble que chaque "terme de base" du jeu devrait être expliqué dans le Glossaire.
+Amélioration mineure, certes.
+
+► OK ajouté au glossaire (me dire si la définition simpliste suffit ou pas)
+
+--- #15 · msg604871 · Ven 28 Nov 2008, 16:32 · Orq64 (Inahoori)
+Je plussoie Evolena.
+
+Comme nous sommes des joueurs organisés, nous avions déjà chacun notre propre base de données que nous comparons avec cette nouvelle FAQ pour corriger nos erreurs.
+
+Et lorsque la FAQ est erronée, on le signale, c'est tout. Et on peut se tromper aussi.
+J'ajouterai qu'il y a très peu d'erreurs par rapport au boulot que cela a dû représenter.
+
+Bravo aux rédacteurs de cette aide.
+
+--- #15 · msg709531 · Jeu 23 Jui 2009, 21:22 · Marsue (Modératrice)
+Nous avons étudié, discuté, voté vos suggestions, vous trouverez notre réponse dans chacun des posts.
+
+Merci pour vos idées.
+
+--- #15 · msg764319 · Lun 25 Jan 2010, 17:43 · Thelastlegend (Shaolanom)
+Pourrait-on continuer à remplir le récapitulatif des quêtes : La Lanterne éternelle/Le Chemin du Pirate/Le Tombeau perdu/Au voleur !; comme celle déjà faites svp ?
+
+► OK mis à jour.
+
+--- #16 · msg606299 · Dim 30 Nov 2008, 14:10 · sirmaiden (Shaolanom)
+Dans le campement, il faudrait expliquer a quoi sert la sécurité ! (ben oui, je suis niveau 55 et j'en ai toujours aucune idée, et ici j'ai même pas trouvé la réponse )
+
+--- #16 · msg721170 · Jeu 03 Sep 2009, 20:44 · julien13 (Shaolanom)
+pourquoi moi je n'ai pas de réponse ???
+
+--- #16 · msg898537 · Jeu 25 Nov 2010, 12:34 · Psikopat (Shaolanom)
+Bonjour Marsue,
+
+[Citation de: Marsue le Jeu 25 Nov 2010, 11:22]
+1) Les salles étaient présentes ainsi dans le Temple donc c'est pour ça qu'elles sont renseignées comme cela dans les aides.
+Donc en fait, il existe bel et bien deux salles différentes ? Une avec une seule action, et une autre avec la même action, plus une autre ? Les résultats des deux mêmes actions sont-ils les mêmes ?
+
+[Citation de: Marsue le Jeu 25 Nov 2010, 11:22]
+2) Je pense que c'est une erreur. Si quelqu'un veut calculer les tenues manquantes je les rajouterais volontiers. En fonction de ce qui est mentionné dans les caractéristiques des éléments :
+- Tenue en maille légère : Défense +65
+- Tenue de pirate : Défense +49 (Protection comprise, mais pas présente sur l'image ???) / Attaque +20
+- Tenue de Rackham : Défense +84 / Attaque : 35
+- Tenue du survivant en slip : Chasse +30
+- Tenue du légionnaire : Défense +105 / Attaque +62
+
+Je n'ai pas trop comprit comme était fait la "Solidité"
+
+PS : Voilà les mentions présentes pour les "packs"
+
+[Citer]
+- Tenue de pirate : Attaque : +20 | Défense : +55 | Solidité : 165 <= Défense différente ? ???
+- Tenue de Rackham : Attaque : +35 | Défense : +84 | Solidité : 2705
+- Tenue du légionnaire : Attaque : +62 | Défense : +105 | Solidité : 285
+
+► OK mis à jour, merci !
+
+--- #17 · msg606302 · Dim 30 Nov 2008, 14:13 · Mac Gyver 9 (Shaolanom)
+Lors de la V1, on se faisait attaquer la nuit...plus tu avait de la sécurité et moins tu te faisait attaquer...mais maintenant, cela ne sert plus à rien...c'est comme les denrée périsable ou la météo ou le feu de camps, ca ne sert plus...dommage...mais ca reviendra bien un jour...
+
+--- #17 · msg721201 · Jeu 03 Sep 2009, 21:21 · Marsue (Modératrice)
+Parce que t'es arrivé en cours de séance de votes ^^
+
+--- #17 · msg898539 · Jeu 25 Nov 2010, 12:47 · Orq64 (Disciple de Whakapapa)
+Okay, j'ai bien compris qu'il n'y a donc pas d'erreur au niveau des Aides.
+Mais cela ne nous dit toujours pas pourquoi cette salle apparaît à l'identique dans deux catégories.
+
+Concernant les tenues :
+
+maille légère : 65 en défense, 210 de solidité
+pirate : 44 en défense avec le sabre (4 avec le pistolet) et 20 de dégâts avec le sabre (70 avec le pistolet), 205 de solidité avec le sabre (305 avec le pistolet) (+30 en chasse si pistolet)
+Rackham : 84 en défense et 35 de dégâts, 420 de solidité
+légionnaire : 105 en défense et 62 de dégâts, 285 de solidité
+survivant en slip : 30 en chasse, 5 de solidité
+
+sauf erreur(s)
+
+Grillé par Psi , mais je poste quand même ! (et moi, j'ai mis du gras )
+
+Edit : Psi, tu es sûr de la solidité du pack de Rackham ?
+
+► OK mis à jour, merci !
+
+--- #18 · msg606314 · Dim 30 Nov 2008, 14:23 · Marsue (Moko Miss Archipel)
+[Citation de: sirmaiden le Dim 30 Nov 2008, 14:10]
+
+toi même
+
+--- #19 · msg606320 · Dim 30 Nov 2008, 14:27 · sirmaiden (Shaolanom)
+[Citation de: Marsue le Dim 30 Nov 2008, 14:23]
+
+> [Citation de: sirmaiden le Dim 30 Nov 2008, 14:10]
+
+> toi même
+
+Non mais ! Tant pis, puisque les modos sont pas polis ici, je signalerais même pas l'erreur que j'ai trouvé au niveau de l'équipement en cuir tanné !
+J'aurais pu vous dire qu'il fait +50 en défenses et pas +45, mais ça vous apprendra !
+
+--- #19 · msg747713 · Sam 14 Nov 2009, 21:26 · Marsue (Modératrice)
+Oui tu as tout à fait raison. D'ailleurs il semble qu'il y avait aussi autre chose où il y avait 2 termes pour le désigner mais je ne sais plus quoi...
+
+--- #20 · msg606323 · Dim 30 Nov 2008, 14:30 · Triton (Modo dé-masqué)
+bah écoute vu le boulot je pense que c'est à toi de faire montre d'un minimum de respect
+
+--- #20 · msg747991 · Dim 15 Nov 2009, 17:46 · Lautanie (Shaolanana)
+► OK ajouté au glossaire (me dire si la définition simpliste suffit ou pas)
+[/quote]
+
+Oui, c'est nickel: simple, court et explicite!
+Merci!
+
+--- #20 · msg849087 · Jeu 10 Jun 2010, 21:05 · Lc5 (Phi-Karaho)
+une rubrique sur les frères... je ne trouve plus les infos dans un super topic qui concernait ce sujet
+
+--- #21 · msg606327 · Dim 30 Nov 2008, 14:33 · Marsue (Moko Miss Archipel)
+[Citation de: sirmaiden le Dim 30 Nov 2008, 14:27]
+
+> Non mais ! Tant pis, puisque les modos sont pas polis ici,
+
+Modos ou pas, on aime pas quand on nous tire la langue !
+
+--- #21 · msg748059 · Dim 15 Nov 2009, 20:56 · Marsue (Modératrice)
+De rien.
+
+--- #21 · msg849125 · Jeu 10 Jun 2010, 21:24 · Marsue (Modératrice)
+J'ai pas tout compris mais c'est ça [http://forum.650km.com/index.php?topic=45560.msg738360#msg738360] que tu cherches ?
+
+--- #22 · msg606335 · Dim 30 Nov 2008, 14:39 · Lline (Modératrice)
+Quand soi-même on n'est pas poli, faut pas s'attendre à mieux en retour, hein...
+
+--- #22 · msg749437 · Sam 21 Nov 2009, 15:17 · joluju
+Bonjour, j'espère que je poste au bon endroit, j'ai remarqué une différence entre ce qui est écrit dans les conseils du vieux sage et ce que j'observe. Je suis sur la case B-6 (Volcan) de Mokona, et une action "Chercher des pierres spéciales" est proposée, en plus de l'action "Ramasser des pierres". Dans les conseils du vieux sage, section Terrains, terrain Volcan, cette action n'existe pas.
+
+--- #22 · msg849132 · Jeu 10 Jun 2010, 21:27 · Lc5 (Phi-Karaho)
+oui en partie l'info est là .. j'avais pas vu! mais c'est aussi le topic où il y avait les heures un topic qui semble t il , est à la poubelle!!!!! hélas... !
+
+merci
+
+--- #23 · msg606337 · Dim 30 Nov 2008, 14:40 · sirmaiden (Shaolanom)
+Heu mais ... c'était de l'humour vous savez ?
+
+Sinon j'ai aussi vu dans ce message [http://forum.650km.com/index.php?topic=45548.msg586007#msg586007] une faute énorme (mais pas grave hein !)
+
+Ya écrit "des animaux c'étaient" alors que c'est un "s" qu'ils faut mettre : "des animaux s'etaient" !
+
+Mais heu, on doit le signaler les fautes d'orthographe ?
+
+--- #23 · msg749439 · Sam 21 Nov 2009, 15:21 · Triton (Naufragé esseulé)
+il s'agit d'une action spéciale d'une quête. Elles ne sont pas rajoutées aux terrains.
+
+--- #23 · msg849166 · Jeu 10 Jun 2010, 21:44 · Marsue (Modératrice)
+Ça doit être ça [http://forum.650km.com/index.php?topic=61623.0] alors.
+
+Par contre c'est volontaire que les heures ne soient pas dans les aides donc ta suggestion ne peut-être acceptée.
+
+--- #24 · msg606339 · Dim 30 Nov 2008, 14:41 · caCtus (Miss Shaolan)
+[Citation de: sirmaiden le Dim 30 Nov 2008, 14:40]
+
+> Mais heu, on doit le signaler les fautes d'orthographe ?
+
+Ben une Aide sans fautes c'est toujours plus agréable donc j'imagine que si tu en déniches, faut pas hésiter à le noter.
+
+--- #24 · msg752855 · Sam 05 Déc 2009, 13:25 · nono2424
+Serait-il possible d'incorporer les trocs de cristaux luminescents.
+Ils sont très durs à trouver dans les ruines (qui n'ouvrent pas très longtemps) donc c'est presque impossible de faire la quête "le chemin du pirate" en entier.
+
+merci
+
+--- #24 · msg879398 · Mar 14 Sep 2010, 20:09 · Mrpolins (Mister Melanah'nimateur)
+Je mets en suggestion parce que je l'ai pas trouvé. C'était pour chaque terrain, de savoir quelles animaux ont peut chasser dessus!
+
+--- #25 · msg606345 · Dim 30 Nov 2008, 14:43 · sirmaiden (Shaolanom)
+Bon voila, j'ai signalé une erreur et une faute pour l'instant, je retourne a la "chasse"
+
+--- #25 · msg752856 · Sam 05 Déc 2009, 13:27 · Marsue (Modératrice)
+[Citation de: Le Vieux Sage le Mar 25 Nov 2008, 19:39]
+
+> Vous pouvez dans ce topic nous faire part d'éventuelles suggestions d'amélioration sur le contenu de ces aides (et non sur le jeu)
+
+--- #25 · msg879401 · Mar 14 Sep 2010, 20:41 · Psikopat (Shaolanom)
+Bonjour Mrpolins,
+
+Et bien si ils y sont [http://forum.650km.com/index.php?topic=45548.msg586004#msg586004] ^^
+
+Bon jeu
+
+--- #26 · msg606383 · Dim 30 Nov 2008, 15:12 · elliotte (Shaolanana)
+mais ce n'est pas au bon endroit que tu signales ça : ici on fait des suggestion...
+tous ce qui concerne les mise à jour et erreurs, se fait dans le topic des mise à jour
+
+--- #26 · msg752917 · Sam 05 Déc 2009, 18:31 · maya97 (Inahoderi)
+Suggestion : incorporer le "fameux" grimoire de l'archipel directement dans le jeu. Ce serai pas mal pour les débutants.
+
+--- #26 · msg896455 · Lun 15 Nov 2010, 21:22 · Orq64 (Inahoori)
+Bonsoir.
+
+Deux questions.
+
+1) Pourquoi l'action "ramer" apparaît-elle dans deux types de salles différents (Tezcatlipoca et Cernunnos), alors qu'il semble que ce soit strictement la même action (même texte de présentation, nom de l'action identique, même icône, mêmes prérequis) ? Même si dans certains cas, peut apparaître à la place l'action "tenter de retirer l'objet", quel intérêt de la mettre toute seule à un autre endroit ?
+
+2) Je viens de constater que sous la tenue en maille légère (et les tenues de pirate, de Rackham, du légionnaire Orangevg et du survivant en slip :rolleyes:) n'apparaissent pas la solidité et la défense de la tenue complète (et les éventuels points d'attaque ou de dégâts), comme c'est le cas sous les autres. Y a-t-il une raison ou est-ce juste un oubli ?
+
+--- #27 · msg606390 · Dim 30 Nov 2008, 15:15 · Lline (Modératrice)
+Comme quoi l'humour est quelque chose de terriblement subjectif
+Je confirme, n'hésite pas à signaler aussi les fautes, on a passé des heures et des heures sur ces aides mais y'a forcément des choses qui nous ont échappé. Mais dans le bon topic, c'est mieux
+
+--- #27 · msg752941 · Sam 05 Déc 2009, 20:20 · Marsue (Modératrice)
+Même s'il n'est pas sur une page du jeu, le grimoire est quand même accessible directement via le le bouton "aide".
+
+Cela dit pareil qu'au dessus :
+
+[Citation de: Le Vieux Sage le Mar 25 Nov 2008, 19:39]
+
+> Vous pouvez dans ce topic nous faire part d'éventuelles suggestions d'amélioration sur le contenu de ces aides (et non sur le jeu)
+
+--- #27 · msg898513 · Jeu 25 Nov 2010, 11:22 · Marsue (Modératrice)
+1) Les salles étaient présentes ainsi dans le Temple donc c'est pour ça qu'elles sont renseignées comme cela dans les aides.
+
+2) Je pense que c'est une erreur. Si quelqu'un veut calculer les tenues manquantes je les rajouterais volontiers.
+
+--- #28 · msg606597 · Dim 30 Nov 2008, 18:56 · sirmaiden (Shaolanom)
+Oui je viens de remarquer ça -_-" Comme quoi quand je veux faire quelque chose de bien, je le fait mal \o/
+
+Bon sinon petite suggestion, il faudrait peut-être préciser dans le topic adéquat que la défense du campement et la météo ne servent actuellement a rien, ca éviterait qu'on le redemande (quoique à part moi, personne n'a posé la question )
+
+--- #28 · msg764173 · Dim 24 Jan 2010, 21:15 · droph
+bonjour ,
+
+le jeu est trés bien pensé mais j'aurais aimé une petite amelioration dans la section:mini-jeux,
+jaurais aimé qu'il y ait au moins un jeu.........
+
+un ticket à gratter , c'est bien mais ça ne rapporte pas beaucoup de distraction........
+
+un grand merci....
+
+--- #29 · msg606627 · Dim 30 Nov 2008, 19:31 · elliotte (Shaolanana)
+bin c'est parce qu'on le sait
+(tous les anciens de la V1 sont au courant !! )
+
+--- #29 · msg764174 · Dim 24 Jan 2010, 21:18 · Psikopat (Shaolanom)
+[Citation de: Marsue le Sam 05 Déc 2009, 13:27]
+
+> [Citation de: Le Vieux Sage le Mar 25 Nov 2008, 19:39]
+
+> > Vous pouvez dans ce topic nous faire part d'éventuelles suggestions d'amélioration sur le contenu de ces aides (et non sur le jeu)
+
+Ça se répète par ici
+
+Droph, ici, ce sont les suggestion concernant l'aide, et non le jeu en lui-même. Si tu souhaites émettre une suggestion sur le jeu, c'est par ici [http://forum.650km.com/index.php?board=56.0] !
+
+Bon jeu
+
+PS : Pense à regarder dans le sommaire des suggestion, pour voir si celle-ci n'a pas été déjà proposée.
+
+--- #30 · msg606783 · Dim 30 Nov 2008, 22:29 · Evolena (Phi-Karaho)
+Pour tirer la langue gentiment, (: P) c'est mieux que (: langue : )
+
+--- #30 · msg764185 · Dim 24 Jan 2010, 22:19 · Orq64 (Inahoori)
+Et comme je ne suis pas sûr que tu le trouves dans le lien que t'a donné mon voisin du dessus, je vais te donner un semblant de réponse.
+Il y avait il y a quelque temps un vrai mini-jeu avec lequel on pouvait se détendre (ou se stresser au choix ). C'était le jeu des lapins, mais il a été supprimé pour triche avérée de certains...
+
+--- #30 · msg898553 · Jeu 25 Nov 2010, 14:19 · Psikopat (Shaolanom)
+Non, j'ai juste récupéré ces informations dans la boutique, je n'ai pas vérifié. Vrai que ça fait beaucoup
+
+--- #31 · msg607707 · Mar 02 Déc 2008, 16:02 · pampam
+Ca serait bien de mettre une rubrique sur les points aventures, comment les trouvé, et qu'est ce qui en rapporte le plus
+
+Edit : j'ai rien dit
+
+--- #31 · msg898573 · Jeu 25 Nov 2010, 17:22 · Marsue (Modératrice)
+[Citation de: Psikopat le Jeu 25 Nov 2010, 12:34]
+
+> Donc en fait, il existe bel et bien deux salles différentes ? Une avec une seule action, et une autre avec la même action, plus une autre ? Les résultats des deux mêmes actions sont-ils les mêmes ?
+
+C'est ce que j'en ai conclue car le texte change un peu et donc dans l'une il y a une action en plus donc je suppose que le modo qui a ajouté ces salles (incapable de dire si c'est moi ou pas) n'a pas inventé l'une ou l'autre de ces 2 salles, il ou elle a forcément récupéré ces 2 salles telles quelles dans le Temple. Après savoir pourquoi ça c'est une autre question qui n'a pas sa place dans cette section mais je pense que c'est tout simplement une erreur qui n'est pas bien méchante de toute façon.
+
+Merci beaucoup pour les valeurs des tenues manquantes !!! En plus 2 fois au moins je suis certaine qu'il n'y a pas d'erreur ! Pour Rackham je prends 420 de solidité c'est ça ?
+
+--- #32 · msg617823 · Sam 20 Déc 2008, 18:33 · Psikopat (Shaolanom)
+Bonjour à tous, merci encore à ceux qui ont contribué à cette aide
+
+Voilà, moi ce que j'aimerai bien, c'est qu'on soit informé lorsque des choses sont mis à jour, par exemple les livres, les artefacts, équipement. Un peu comme il y a pour les "infos en temps réel".
+
+Pour l'instant, on est informé d'un rajout lors d'un nouveau post dans le sujet, ou de l'édition du DERNIER post du sujet.
+
+Alors ce qui serait intéressant, ce serait une rubrique, avec les informations qui ont été mises à jour et date en option. Par exemple, je viens de voir que le nouveau livre de survie v!ient d'être rajouté, mais rien ne le montrait, à part si on lit les correctifs apportés par les joueurs.
+
+Voilà, j'espère avec été compréhensible, j'apporterai des précisions si nécessaire.
+
+Et j'en profite pour vous souhaiter un bon et joyeux Noël à vous tous
+
+--- #32 · msg764326 · Lun 25 Jan 2010, 18:11 · Triton (Naufragé esseulé)
+je ne comprend pas la suggestion
+les aides de ces quêtes sont complètes (sauf le tombeau perdu of course)
+
+--- #32 · msg898586 · Jeu 25 Nov 2010, 18:13 · Psikopat (Shaolanom)
+[Citation de: Marsue le Jeu 25 Nov 2010, 17:22]
+
+> il ou elle a forcément récupéré ces 2 salles telles quelles dans le Temple. Après savoir pourquoi ça c'est une autre question qui n'a pas sa place dans cette section mais je pense que c'est tout simplement une erreur qui n'est pas bien méchante de toute façon.
+
+Moi c'est ce que je pense. Je suis certain que cette différenciation existe, puisque je ne tombe jamais sur la salle aux deux actions lorsque je ne passe pas dans les salles du type associé.
+
+Mais après ouais, pourquoi cette différenciation ? Une différence existe-t-elle entre les deux action qui semblent identiques ? Serait-il possible de se renseigner de ce côté ?
+
+[Citation de: Marsue le Jeu 25 Nov 2010, 17:22]
+
+> Merci beaucoup pour les valeurs des tenues manquantes !!! En plus 2 fois au moins je suis certaine qu'il n'y a pas d'erreur ! Pour Rackham je prends 420 de solidité c'est ça ?
+
+Je pense que prendre 2 705 serait sûrement une grosse erreur...
+Pour la tenue de Rackham :
+
+[]
+
+> Tricorne de Rackham Solidité : 50
+
+> Veste de Rackham Solidité : 60
+
+> Gant de Rackham Solidité : 20
+
+> Pantalon de Rackham Solidité : 60
+
+> Bottes de Rackham Solidité : 40
+
+> Crochet de Rackham Solidité : 40
+
+> Sabre de Rackham Solidité : 150
+
+> Total : 50 + 60 + 20 + 60 + 40 + 40 + 150 = 420
+
+Donc je pense que oui
+
+--- #33 · msg617847 · Sam 20 Déc 2008, 19:10 · caCtus (Famous Shaolanana)
+Yep, un bref historique des mises à jour peut être sympa, quand après quelques jours à vérifier que l'info n'y est toujours pas on arrête de l'attendre... Au moins quand elle arrive, on est tout de suite au courant.
+
+(Souvent pratique de savoir ce qu'il y a dans les aides pour pouvoir filer rapidement des liens aux questions redondantes. ^^)
+
+--- #33 · msg764329 · Lun 25 Jan 2010, 18:19 · Thelastlegend (Shaolanom)
+Il est pourtant bien écrit :
+
+"Pas encore dans ce récap :
+
+► La Lanterne éternelle
+► Le Chemin du Pirate
+► Le Tombeau perdu
+► Au voleur !"
+
+--- #34 · msg617856 · Sam 20 Déc 2008, 19:30 · Marsue (Modératrice)
+Vous n'avez pas le news qui apparait quand un sujet est modifié ?
+
+Envoyer vers les aides, je ne suis pas convaincue. Autant que celui qui veut aller regarder y aille c'est une chose autant envoyer quelqu'un ici à la moindre question ça peut être dangereux s'il ne connait l'étendue de cette section, il risque de découvrir des choses sans le vouloir...
+
+--- #34 · msg764331 · Lun 25 Jan 2010, 18:23 · Psikopat (Shaolanom)
+@Triton : => ICI [http://forum.650km.com/index.php?topic=30237.msg705892#msg705892]
+
+@Thelastlegend : Le récap de ces quêtes, tu les trouveras dans Le journal du zéro [http://forum.650km.com/index.php?board=104.0]
+
+--- #35 · msg617858 · Sam 20 Déc 2008, 19:39 · caCtus (Famous Shaolanana)
+Bah le "New" on le voit qu'à l'ajout d'un post ou Edit du dernier post. ^^
+
+Je croise souvent des personnes qui veulent de l'aide de A à Z. En gros je pourrais prendre leur compte et jouer pour eux ce serait pareil.
+Pis quand ça veut tout tout de suite, que c'est pas poli, que ça dit même pas merci ni aurevoir une fois l'aide donnée... Ca donne pas envie de prendre du temps pour eux.
+Dans ces cas-là je perds pas mon temps à expliquer les choses à demi-mot en sachant pertinemment qu'il reviendra me poser la même question le lendemain (si c'est pas 15 minutes plus tard) parce que "il trouve pas". Donc avoir certains liens sous la main peut être intéressant parfois.
+
+Maintenant le plus "gros" "problème" me concernant est juste que j'ai pas encore pris le coup de naviguer dans les différents topics pour trouver ce que je cherche.
+Mais l'idée de l'historique me paraissait sympa pour ceux qui l'utilisent souvent. ^^
+
+*Edit : Awi pis y'a tout ce qui concerne les nouveautés (depuis juillet 2008 ><) où j'ai du mal à suivre. Mais bon au pire j'ai toujours un user addict sous la main pour répondre à ma place. ^^
+
+--- #35 · msg764337 · Lun 25 Jan 2010, 18:53 · Triton (Naufragé esseulé)
+oulà fallait le trouver ce topic ^^"
+La boite noire sert à conserver d'anciens topics, c'est en quelque sorte la mémoire du forum, mais il ne faut pas prendre son contenu pour argent comptant
+
+sommaire ici: http://forum.650km.com/index.php?topic=48224.0
+
+--- #36 · msg617860 · Sam 20 Déc 2008, 19:41 · Psikopat (Shaolanom)
+Bon j'allais donner à peu près la même réponse, mais le truc qui pique a été plus rapide
+
+--- #37 · msg617863 · Sam 20 Déc 2008, 19:49 · Triton (Naufragé esseulé)
+[Citation de: caCtus le Sam 20 Déc 2008, 19:39]
+
+> Dans ces cas-là je perds pas mon temps à expliquer les choses à demi-mot en sachant pertinemment qu'il reviendra me poser la même question le lendemain (si c'est pas 15 minutes plus tard) parce que "il trouve pas". Donc avoir certains liens sous la main peut être intéressant parfois.
+
+là c'est pas compliqué: tu lui répond plus, ou à la limite qu'il continue à chercher
+
+--- #38 · msg617875 · Sam 20 Déc 2008, 20:09 · Marsue (Modératrice)
+J'allais dire la même chose, je trouve ça super sympa d'aider les autres mais dans des situations telles que tu les décris, certains méritent de se débrouiller tout seul encore plus que d'avoir une réponse toute cuite.
+
+Sinon, je pensais que le topic des mises à jour suffisait en fait, au pire on peut peut-être rajouter un post quand c'est une mise à jour non demandée par un joueur, mais j'avoue que personnellement créer un topic mises à jour effectuées en plus ça ne m'emballe pas des masses, car faire les mises à jour c'est déjà un peu fastidieux, et là ça nous fait une tâche encore en plus... (nan suis pas feignante !)
+
+--- #39 · msg617877 · Sam 20 Déc 2008, 20:09 · caCtus (Famous Shaolanana)
+Beh sur le Chat c't'un peu notre job de répondre. ^^' Alors j'm'embête pas mais je le fais.
+
+'fin je commence à refaire mes alias (commandes raccourcis) avec des liens tous préparés. C'est pas super chaleureux comme réponse mais au final, vu le degré de gentillesse et de patience de certains, ça m'fait pas culpabiliser plus que ça! M'enfin c't'une autre discussion tout ça. ^^
+
+Enfin je pense que pour les bêtes mises à jour (genre le croco a une attaque max de 15 au lieu de 10 -au pif), c'pas nécessaire de laisser un mot, z'avez suffisamment de boulot comme ça pour devoir noter chaque détail qui change.
+Mais genre une nouvelle ressource fait son arrivée sur le jeu, quelques semaines plus tard (ou jours peut-être, maintenant que cette section n'est plus "secrète") l'info est ajoutée dans le Grimoire... Juste une 'tite ligne : "décembre 2008 -> ajout des infos concernant le bidule", ça peut nous permettre de savoir que la prochaine fois qu'on a besoin d'infos là-dessus, on sait que ça y a été ajouté. ^^
+Bon vous me direz, chercher directement dans les topics ça coûte pas cher non plus... Mais c'est vrai que quand l'info n'y est pas, on va chercher un peu partout avant d'être sûr qu'elle n'a toujours pas été ajoutée. Alors qu'avec ce système d'historique, pas besoin de fouiller "toute" l'aide, on sait que c'est peine perdue.
+
+Après perso je n'en mourrai pas si ça n'est pas fait. Mais je trouvais que l'idée pouvait être bien pour d'autres.
+
+(Bon Psikopat, j'ai joué toutes mes cartes là, maintenant j'veux mon chèque et tu t'débrouilles pour la suite! )
+
+*Piaf :
+
+[Citation de: Marsue le Sam 20 Déc 2008, 20:09]
+
+> Sinon, je pensais que le topic des mises à jour suffisait en fait, au pire on peut peut-être rajouter un post quand c'est une mise à jour non demandée par un joueur, mais j'avoue que personnellement créer un topic mises à jour effectuées en plus ça ne m'emballe pas des masses, car faire les mises à jour c'est déjà un peu fastidieux, et là ça nous fait une tâche encore en plus... (nan suis pas feignante !)
+
+Oui je viens de tilter qu'on peut déjà voir pas mal de trucs dans le topic des maj, avais pô pensé. ^^
+Mais c'est clair que si z'avez pô le courage d'en faire un nouveau juste pour l'historique, vous embêtez pas.
+
+--- #40 · msg617883 · Sam 20 Déc 2008, 20:18 · Marsue (Modératrice)
+Aaahh, j'avais pas capté que tu parlais des réponses sur le Chat ! Et sinon t'inquiètes j'avais bien compris qu'on dicutait et que ce n'était pas une demande express comme certains peuvent le faire !
+
+Comme les erreurs et oublis commencent à se tasser il ne devrait y avoir essentiellemeny que des nouveautés maintenant, donc si on poste dans les mises à jour un petit mot quand on rajoute un truc, vous devriez tous y trouver votre compte non ?
+
+--- #41 · msg617885 · Sam 20 Déc 2008, 20:23 · caCtus (Famous Shaolanana)
+Ben vi moi je voyais le truc essentiellement sur les nouveautés. (Nouvelle ressource, nouvelle action...)
+
+Les modifications dues à des erreurs, je ne pense pas que ça soit très important de laisser une note à chaque fois. Enfin j'en vois pas l'intérêt.
+
+Un petit mot histoire de dire "telle action a été ajoutée dans l'aide" comme tu le proposes, ça me paraît très bien, pas besoin de plus. ^^
+Enfin c'est tèt pas ainsi que Psikopat voyait les choses... 'tous cas dans l'idée que je me faisais de la chose ça suffirait largement.
+
+--- #42 · msg617887 · Sam 20 Déc 2008, 20:30 · Marsue (Modératrice)
+Vala, pour Psikopat, je lui ai fait un exemple avec son livre de survie :
+
+http://forum.650km.com/index.php?topic=46899.msg617886#msg617886
+
+Par contre il est prévu qu'on fasse un peu de tri dans ce topic de temps à autre, mais bon si 1 mois après on enlève qu'on a ajouté tel livre, je ne pense pas que ce soit gênant...
+
+--- #43 · msg617890 · Sam 20 Déc 2008, 20:33 · Psikopat (Shaolanom)
+Et la date, l'heure de l'ajout, à propos de quel évènement et le lien pour y aller ?
+
+Nan je rigole bien für, merci bien Marsue, jamais vu une suggestion aussi rapidement mise en place ^^
+
+Merci et bon Noël à vous :p
+
+--- #44 · msg617891 · Sam 20 Déc 2008, 20:35 · caCtus (Famous Shaolanana)
+[Citation de: Psikopat le Sam 20 Déc 2008, 20:33]
+
+> Et la date, l'heure de l'ajout, à propos de quel évènement et le lien pour y aller ?
+
+Vraiment une feignante cette Marsue!
+
+Bah merci itou, et oui je pense que si le post disparaît après quelques semaines on aura largement le temps d'avoir intégré le changement.
+
+--- #45 · msg617943 · Sam 20 Déc 2008, 22:13 · Marsue (Modératrice)
+Et bien si ça va à tout le monde ('fin nous 3) c'est farpait !
+
+--- #46 · msg627677 · Dim 11 Jan 2009, 14:21 · Marsue (Modératrice)
+[Citation de: Le Vieux Sage le Mar 25 Nov 2008, 19:39]
+
+> Vous pouvez dans ce topic nous faire part d'éventuelles suggestions d'amélioration sur le contenu de ces aides (et non sur le jeu) : ajouts, modifications, organisation,...
+
+saveafterme, j'ai déplacé ton post, ici : Suggestions et Améliorations [http://forum.650km.com/index.php?board=56.0]
+
+--- #47 · msg627760 · Dim 11 Jan 2009, 16:11 · saveafterme (Mokonaka)
+désolé et merci ....
+
+--- #50 · msg636208 · Jeu 22 Jan 2009, 18:49 · berlioz01 (Mu-Karaho)
+on devrait mettre le nom des salles du temple
+
+--- #52 · msg654454 · Dim 22 Fév 2009, 10:42 · willydelyon
+alors bonjour déjà !!! j'ai remarqué que des que j'ai plus d'énergie et que j'arrive en fin de jeu je n'ai qu'a combattre desarmé et me laisser perdre pour retrouver après un coma tout à 50% est 100% d'énergie je sais c'est déloyale mais bon!!! es normal d'agir ainsi ? merci pour la reponse cdt
+
+Edit Marsue : publicité interdite --> lien supprimé
+
+--- #53 · msg654458 · Dim 22 Fév 2009, 10:53 · Marsue (Modératrice)
+Bonjour,
+
+Ici, ce sont des suggestions sur la rédaction des aides du jeu.
+
+Tu trouveras les liens pour émettre une suggestion ou pour poser une question sur le jeu dans le tout 1er post de ce topic.
+
+Par ailleurs, merci de lire les règles du forum, en effet la publicité est interdite.

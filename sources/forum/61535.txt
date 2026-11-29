@@ -1,0 +1,107 @@
+# big probleme a la construction de l'autel...
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=61535.0
+messages: 16 (captures lues : 1)
+
+--- #0 · msg771343 · Ven 19 Fév 2010, 22:14 · mouff (Inahoori)
+Bonjour,
+
+Je poste ici pour la 3 ou 4e fois sur le même sujet, en désespoir de cause, car mon souci n'est toujours pas résolu : j'ai atteint les 40 points de dévotion envers l'ancien chasseur des iles. Mais en remplissant des missions sur Karaho, comme indiqué sur ma fiche joueur (et comme un administrateur ou un dev a l'époque m'avait précisé de faire, en me disant que le bug était réglé et que seul comptait l'affichage sur ma fiche de dévotions...). Le hic, c'est qu'a présent, je ne peut pas construire son autel a mon campement, mais celui du guérisseur !!!
+
+Quelqu'un(e) aurait-il(elle) la bonté de voir si c'est possible d'inverser une fois pour toutes les points de dévotions ou les icônes, que sais-je, afin que je sache précisément ou aller afin d'augmenter tel ou tel poste de dévotion ? Et surtout que je ne perde pas les 20 niveaux (Arrrrrrgh !) de missions de dévotion envers le chasseur parce que j'ai fait comme il m'était précisé....
+
+Ce serait vraiment chic de la part d'Omegames !
+d'avance merci de ce que vous pourrez démêler a mon problème !
+
+Cordialement,
+Mouff (mon pseudo).
+
+--- #1 · msg771347 · Ven 19 Fév 2010, 22:18 · caCtus (Modératrice)
+Bonsoir,
+
+Histoire que ta demande soit bien claire : tu demandes une correction dans l'affichage du jeu, ou bien dans la distribution des tes points?
+
+--- #2 · msg771447 · Sam 20 Fév 2010, 14:35 · mouff (Inahoori)
+bien voila : sur l'onglet "dévotions", les points sont bien dédiés au chasseur. Mais pas sur celui "campement" ou ils sont au guérisseur ! et si je suis ce qui est dit a l'onglet "dévotions", je dois aller sur karaho pour le chasseur, alors que j'y trouve le totem du guérisseur !
+
+Et du coup, je voudrais être sur qu'a l'avenir, les iles correspondent a ce qui est dit dans l'onglet "dévotions" (la répartition des points, mais aussi les iles et les malus ...). Histoire que je ne soit pas obligé d'aller résoudre des quêtes du guérisseur pour avoir des points du chasseur que je ne peux en fait utiliser que pour le guérisseur...!
+
+Enfin je sais pas, sur toute la communauté de joueur, y'a que moi ou ca correspond pas
+
+Merci de ce que vous pourrez faire !
+
+--- #3 · msg772491 · Mer 24 Fév 2010, 14:57 · mouff (Inahoori)
+...Au fait, j'ai terminé un objectif avec l'ancien guérisseur que je croyais être le chasseur et ma question est : dois-je le valider avant ou après votre éventuelle intervention sur la re attribution des points (sachant que j'attendrais bien pour avoir 5 points de dévotions au lieux de 2, si je peux construire l'autel, vu que j'ai déjà 40 points accumulés...).
+
+Bref, j'attends de vos news pour savoir quoi faire...
+
+Cordialement,
+mouff.
+
+--- #4 · msg774360 · Lun 01 Mar 2010, 01:19 · Angelstar (Grand stratéguerre de l'archipel)
+il est possible qu'il y ai un souci d'image mal placé... Normalement Karaho est bien le chasseur et pas le médecin. le tableau de dévotion dans l'onglet est la référence, mais je vais voir demain avec le game-designer de l'add-on des anciens.
+
+--- #5 · msg776345 · Sam 06 Mar 2010, 12:10 · mouff (Inahoori)
+Bonjour Angelstar,
+
+merci de t'occuper de mon souci ! Mais mis a part l'affichage, que vont devenir mes points de dévotion pourrais-je les utiliser pour l'ancien chasseur sur lesquels ils sont crédités actuellement ?
+
+Cordialement,
+mouff.
+
+--- #6 · msg777833 · Mer 10 Mar 2010, 01:00 · Angelstar (Grand stratéguerre de l'archipel)
+tes points de dévotions sont bien là, on regarde le GDD (Game design Document) pour bien vérifier où est l'erreur.
+
+Je te tiens au courant.
+
+--- #7 · msg777869 · Mer 10 Mar 2010, 05:51 · nathgyver (Inahoderi)
+je m'incruste dans cette discussion, parce qu'il y a quelque chose qui n'est pas logique du tout.
+
+Sur Karaho, les objectifs sont plutôt en lien avec les plantes et remèdes. Ce qui parait logique pour un médecin. Mais je lit ici que sur Karaho c'est l'ancien chasseur et Mokona l'ancien médecin, alors que sur Mokona, ce sont des objectifs chasse et ressources animales (viande, poisson, coquillages...).
+
+Je ne comprends pas vraiment la logique là....
+
+--- #8 · msg778887 · Mer 10 Mar 2010, 18:24 · mouff (Inahoori)
+un grand merci a toi Angelstar, vu l'heure a laquelle tu as répondu
+
+--- #9 · msg779531 · Mer 10 Mar 2010, 23:50 · frejo (Shaolanom)
+En faite quand on a 30 points de dévotion pour l'ancien médecin de Mokona, il nous faut construire l'autel du chasseur, qui serait sur Mokona, d'où le problème. Parce que s'il faut avoir les points du chasseur pour construire l'autel du médecin, le résultat va être complexe
+
+Après je ne sais pas lequel est sur telle île, et les objectifs demandés. L'ancien de Shaolan ne se compliquant pas la tête avec ces détails
+
+--- #10 · msg786817 · Dim 14 Mar 2010, 16:26 · mouff (Inahoori)
+toujours pas de news sur le correctif Angelstar, alors je me rappelle a toi ...
+
+Je suis bloqué pour valider mon objectif de l'ancien en cours, ne sachant a quel saint me vouer, c'est le cas de le dire !
+
+Encore une fois, je me demande combien de joueurs ont percutés sur ce problème, mis a part frejo...
+
+--- #11 · msg786844 · Dim 14 Mar 2010, 17:09 · dine72 (Phi-Karaho)
+Personnellement j'ai construit l'autel de l'Ancien de Mokona avec des points de dévotion récupérés avec des offrandes faites à l'Ancien de Mokona sans souci...
+
+Je ne sais pas si ca vous donne une indication mais qui sait...
+
+--- #12 · msg787071 · Dim 14 Mar 2010, 22:13 · Angelstar (Grand stratéguerre de l'archipel)
+le game-designer qui a bosser sur les anciens reviens demain, je vois avec lui.
+
+--- #13 · msg788601 · Lun 15 Mar 2010, 22:16 · Angelstar (Grand stratéguerre de l'archipel)
+de retour,
+Donc vous pourrez le constater l'image des anciens a été corrigée dans l'onglet "Dévotion"!
+Il y avait en effet une inversion entre le chasseur et le médecin.
+
+Bon jeu
+
+--- #14 · msg788944 · Mar 16 Mar 2010, 10:30 · mouff (Inahoori)
+HEIN !!!
+
+Mais c'est totalement injuste !!!
+
+cela fait des mois que je respecte ce que l'onglet dévotion précise, comme on me l'a expliqué, que je pose des questions sur ce sujet (regardez mes anciens post, sur ce sujet, et hors de ce fil de discussion), en précisant depuis le début qu'il y a un couac, que je rempli des missions du chasseur, ce que je recherche, avec des objectifs du médecin, que je patiente et soutien financièrement ce jeu et la tour de passe passe, on me dit qu'en fait c'était la disposition des iles qui compte !!!
+
+Alors, certes, je comprends que peut-être, pour vous ce soit plus simple que de me ré attribuer de façon juste et honnête les points au chasseur, mais comprenez ma colère !
+
+n'est-il vraiment pas possible de faire autrement, si je suis le seul concerné, cela n'est peut-être pas si long a faire ?
+
+--- #15 · msg789427 · Mar 16 Mar 2010, 18:57 · Angelstar (Grand stratéguerre de l'archipel)
+il y a eu une erreur dans le cercle de dévotion, elle est corrigée, en ce qui te concerne on vois ça en MP

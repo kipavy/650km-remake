@@ -1,0 +1,162 @@
+# [Résolu] probleme compteur kilometrique
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=64517.0
+messages: 36 (captures lues : 1)
+
+--- #0 · msg826403 · Mar 11 Mai 2010, 18:33 · ludi
+bonjour
+
+j'ai acheter les compteur kilométrique chez haka
+je l'ai activé mais ca ne marche pas il me reste 1% et on me dit que je suis trop fatigue pour rejoindre mon campement!!
+
+est ce normal
+
+Merci de vos réponses
+
+ludi
+
+--- #1 · msg826408 · Mar 11 Mai 2010, 18:40 · Triton (Modérateur)
+je n'ai pas d'explication officielle comme je ne connais pas le fonctionnement du machin mais
+-soit ton dernier % est "bloqué" (attends de voir lorsque tu en auras 2 ou plus)
+-soit il y a un soucis et le correcteur de compte le réglera
+-soit il y a un soucis et pis ça fonctionne pas ^^"
+
+--- #2 · msg826440 · Mar 11 Mai 2010, 19:16 · FC EL DIABLO (Mu-Karaho)
+Bonsoir,
+
+Je confirme l'histoire du 1%...il y a bien un message qui dit que l'on est trop fatigué pour effectuer cette action. Le correcteur de compte ne règle pas ce problème.
+
+De plus...je viens d'utiliser un compteur il y a quelques minutes...durée 3 jours...alors que le décompte indique 47H restantes...ce qui n'est pas possible ...il n'est présent que depuis peu.
+
+--- #3 · msg826685 · Mer 12 Mai 2010, 10:45 · findecano62 (Shaolanom)
+Bonjour à tous.
+J'ai le même problème, il ne me reste plus qu'1% d'énergie, et j'ai acheté le compteur kilométrique, cependant impossible de faire un pas de plus.
+Le problème viendrait-il d'un oubli dans le script du jeu ?
+Du genre lors de la vérification de déplacement, une condition teste si l'on possède assez d'énergie (soit 2%), seulement lors de l'implémentation du compteur, la condition n'a pas été changée pour le cas du 1% requis.
+C'est juste une supposition, mais étant moi-même programmeur, je connais bien les rouages de la machine
+
+--- #4 · msg826701 · Mer 12 Mai 2010, 11:18 · Triton (Modérateur)
+c'est fort possible. Heureusement ce n'est pas un drame, je ne sais pas si Angel saura le corriger
+Pour El Diablo, donne nous ton pseudo in game qu'Angel puisse vérifier/changer ça quand il passera (j'espère).
+
+--- #5 · msg826703 · Mer 12 Mai 2010, 11:23 · FC EL DIABLO (Mu-Karaho)
+Merci Triton ...déjà répondu dans le site du crash à Marsue (Pseudo IG = pseudo forum).
+Angelstar à commencé à regarder...puis est certainement parti se coucher ...j'attends la suite car vu ce que coûte le compteur kilométrique...j'espère bien l'utiliser 72H et non 48
+
+--- #6 · msg826706 · Mer 12 Mai 2010, 11:25 · Triton (Modérateur)
+ben vi je comprend bien ^^"
+bon ben s'il regarde alors patience
+
+--- #7 · msg826708 · Mer 12 Mai 2010, 11:28 · FC EL DIABLO (Mu-Karaho)
+Je suis patient ...je me doute qu'il n'a pas que mon cas à régler.
+
+--- #8 · msg826711 · Mer 12 Mai 2010, 11:31 · Triton (Modérateur)
+sans doute pas mais (heureusement) il ne doit pas y en avoir beaucoup vu que le changement a eu lieu rapidement après le lancement ('fin j'espère -_-")
+
+--- #9 · msg826761 · Mer 12 Mai 2010, 13:19 · HOMEREU (Shaolanana)
+idem pour la durée de vie du compteur : durée restante de 29 heures
+pseudo HOMEREU
+merci
+
+--- #10 · msg826779 · Mer 12 Mai 2010, 13:55 · Angelstar (Grand stratéguerre de l'archipel)
+Bonjour, oui c'est "normal", le compteur vous "rembourse" 1% d'énergie, mais le déplacement coûte en normal 2%.
+Donc le jeu attend une dépense de 2% pour vous rembourser 1%.
+Ai-je été clair?
+
+--- #11 · msg826783 · Mer 12 Mai 2010, 14:06 · Angelstar (Grand stratéguerre de l'archipel)
+HOmereu et Diablo, je vous ai rajouté 24 heures
+
+--- #12 · msg826786 · Mer 12 Mai 2010, 14:15 · FC EL DIABLO (Mu-Karaho)
+Merci Angelstar
+
+EDIT : C'est clair pour les 1% restant.
+
+--- #13 · msg826863 · Mer 12 Mai 2010, 16:08 · HOMEREU (Shaolanana)
+sympa
+merci
+
+--- #14 · msg827209 · Jeu 13 Mai 2010, 10:22 · marvelgoug (Shaolanom)
+hello
+
+sur un de mes perso; je ne peux carrément pas équiper le compteur
+
+j'ai fait le correcteur de compte et il me dit qu'il y avait bien des erreurs mais ça ne change pas après...
+
+--- #15 · msg827239 · Jeu 13 Mai 2010, 12:51 · Triton (Modérateur)
+ça fait quoi quand tu veux l'équiper?
+
+--- #16 · msg827305 · Jeu 13 Mai 2010, 17:07 · marvelgoug (Shaolanom)
+hello triton
+
+quand je clique dessus pour l'équiper, il y a juste un rafraîchissement de la page mais il n'est pas équipé.
+
+ensuite, quand je reviens sur la page du jeu; il y a ce message: "Impossible d'équiper cet objet."
+
+j'en ai 9 en stock sur un de mes persos et j'ai encore de l'énergie >1%
+
+--- #17 · msg827505 · Ven 14 Mai 2010, 11:34 · patlord
+j'ai exactement le même problème
+
+--- #18 · msg827750 · Sam 15 Mai 2010, 08:24 · Gribouille72 (Shaolanana)
+Bonjour, j'ai également le même problème : un message s'affiche : " impossible d'équiper cet objet "
+
+--- #19 · msg831164 · Jeu 20 Mai 2010, 20:09 · Angelstar (Grand stratéguerre de l'archipel)
+qu'en est-il maintenant?
+
+--- #20 · msg831188 · Jeu 20 Mai 2010, 20:45 · Gribouille72 (Shaolanana)
+Bonsoir, toujours pareil en ce qui me concerne.
+
+--- #21 · msg831193 · Jeu 20 Mai 2010, 20:51 · Triton (Modérateur)
+je ne sais pas ce qu'Angel à changé, mais essaye toujours le correcteur de compte+le rafraichissement du coup (ctrl+F5)
+
+--- #22 · msg831226 · Jeu 20 Mai 2010, 21:23 · Angelstar (Grand stratéguerre de l'archipel)
+pour gagner du temps, indiquez moi le nom de vos survivants
+
+--- #23 · msg831240 · Jeu 20 Mai 2010, 21:39 · Gribouille72 (Shaolanana)
+Mon nom dans le jeu est Gribouille72.
+
+--- #24 · msg832111 · Dim 23 Mai 2010, 09:12 · marvelgoug (Shaolanom)
+hello
+
+le perso concerné: cloclo10270
+
+++
+
+--- #25 · msg832540 · Lun 24 Mai 2010, 10:41 · Gribouille72 (Shaolanana)
+Bonjour, toujours rien de changé pour moi, j'aimerais au moins récupérer mes points d"aventure et rendre cet objet inutile. Merci.
+
+--- #26 · msg833520 · Mar 25 Mai 2010, 15:31 · Gribouille72 (Shaolanana)
+Il n'y a personne ?
+
+--- #27 · msg833522 · Mar 25 Mai 2010, 15:35 · Triton (Modérateur)
+entre hier et aujourd'hui non. Pas la peine de upper le sujet, il est toujours ouvert et sera regardé/traité par Angel dès qu'il aura le temps de s'y pencher. Personne d'autre ne peut corriger le soucis, désolé.
+
+--- #28 · msg833538 · Mar 25 Mai 2010, 16:00 · Gribouille72 (Shaolanana)
+Upper ? je ne connais pas ce terme désolée. Mais je ne suis pas obligée de savoir que le problème est toujours d'actualité puisque que personne ne m'avait répondu depuis le 20 Mai, je ne pense pas être une personne qui ennuie les gens, je relançais ma question pour être au courant c'est tout. Désolée.
+
+--- #29 · msg833554 · Mar 25 Mai 2010, 16:12 · Triton (Modérateur)
+Comme indiqué dans les règles de la section, un peu de patience est demandé. Seuls les devs ont la capacité de régler les problèmes du jeu et ils regardent les sujets ouverts dès qu'ils en ont le temps. Je ne pense pas non plus avoir dit que tu ennuyais les gens, seulement d'être patiente. Merci de ta compréhension.
+
+--- #30 · msg833666 · Mar 25 Mai 2010, 17:53 · Gribouille72 (Shaolanana)
+Non, mais sur le moment ta réponse m'avait semblé un peu sèche, je suis très patiente, je suis sur le jeu avec un autre personnage (nathy72) depuis 824 jours, il y a eu d'autres problèmes qui ont demandé du temps et je n'ai jamais râlé. Je voulais avoir la réponse que tu viens de me donner, c'est tout lol,
+j'ai tout mon temps.
+
+--- #31 · msg833696 · Mar 25 Mai 2010, 18:15 · Triton (Modérateur)
+oki désolé si j'ai été un peu sec
+
+--- #32 · msg833697 · Mar 25 Mai 2010, 18:17 · Gribouille72 (Shaolanana)
+Pas de souci, je me suis peut-être moi aussi mal exprimé, je n'ai pas trop l'habitude des forums.
+
+--- #33 · msg833754 · Mar 25 Mai 2010, 19:04 · Angelstar (Grand stratéguerre de l'archipel)
+bonsoir,
+désolé du temps de réponse, voilà les compteurs ont été remplacé et devraient fonctionner normalement
+
+Bon jeu
+
+--- #34 · msg833875 · Mar 25 Mai 2010, 20:19 · Gribouille72 (Shaolanana)
+Merci et encore désolée.
+
+--- #35 · msg833925 · Mar 25 Mai 2010, 20:48 · Triton (Modérateur)
+pas de soucis
+Je ferme alors. Si le soucis n'est pas corrigé sur un des comptes faites moi signe.

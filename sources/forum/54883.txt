@@ -1,0 +1,310 @@
+# [Outil - Trocs] La cabane des Troqueurs
+
+forum: Robinson aide Vendredi
+source: http://forum.650km.com/index.php?topic=54883.0
+messages: 54 (captures lues : 8)
+
+--- #50 · msg760693 · Dim 10 Jan 2010, 20:59 · Psikopat (Shaolanom)
+Salut, peut-être une fausse manipulation de ta part (car aucun soucis de ce côté chez moi). Tu as peut-être diminué la taille de ton affichage de ton navigateur (ctrl + molette ou autre).
+
+Essaie ctrl + A. => Essaie ctrl + @.
+
+Ps : Je ne pense pas que ça soit ça, mais j'essaie de faire avec mes compétences ! [image http://smileys.sur-la-toile.com/repository/Musique/distrait-siffle.gif]
+
+--- #51 · msg760737 · Dim 10 Jan 2010, 23:01 · Triton (Naufragé esseulé)
+essaye ctrl+"+" ou ctrl+molette de ta souris.
+
+--- #52 · msg760779 · Lun 11 Jan 2010, 10:11 · Psikopat (Shaolanom)
+Arf, oui je me suis trompé de manip [image http://smileys.sur-la-toile.com/repository/Musique/distrait-siffle.gif]
+
+Essaie plutôt crtl+@ ^^"
+
+--- #53 · msg760813 · Lun 11 Jan 2010, 14:37 · Triton (Naufragé esseulé)
+arf désolé j'avais pas vu ton post psikopat... j'étais à la fin de la page et pas vu qu'il y en avait une autre ^^"
+
+--- #54 · msg760861 · Lun 11 Jan 2010, 16:59 · Lautanie (Shaolanana)
+Merci, merci, les gars, c'est magique!!!
+Magique le raccourci clavier.
+Plus besoin d'aller soudoyer Haka pour qu'il me refile une loupe!
+
+Accessoirement, viens de comprendre pourquoi, alors que je suis censée être myope, suis devenue hypermétrope. Bigleuse de toute façon, surtout en ce moment.
+
+Qui c'est qui a un troisième œil en rab?
+
+--- #55 · msg760883 · Lun 11 Jan 2010, 18:05 · basdu67
+salut
+chez moi tout est normal
+peut être que tu as dézoomer alors essaye contrôle + molette avant sa devrait redevenir normal
+
+--- #56 · msg762631 · Mar 19 Jan 2010, 13:51 · esbian (Shaolanom)
+Coucou
+
+J'ai un souci pour accéder à mon tableau de chasse (on se tire la bourre avec un copain). Est-ce normal ? Sommes-nous les seuls ? Mon cri sera-t-il entendu ? Pourquoi mon verre est vide ??
+
+--- #57 · msg762779 · Mar 19 Jan 2010, 19:21 · nathgyver (Inahoderi)
+Hello,
+
+Suis-je la seule à ne pas pouvoir accéder à la cabane ce soir ?
+
+Erreur 500 - Erreur interne du serveur
+
+--- #58 · msg762780 · Mar 19 Jan 2010, 19:22 · Psikopat (Shaolanom)
+Non, il y a bien un problème au niveau de free
+
+--- #59 · msg762782 · Mar 19 Jan 2010, 19:25 · nathgyver (Inahoderi)
+Bon, ben au moins, ca ne viens pas de chez moi
+Merci Psikopat
+
+--- #60 · msg764336 · Lun 25 Jan 2010, 18:50 · ZINSKY10
+Il semblerait qu'il y ait un bug avec la cabane des troqueurs:
+Tableau de chasse plus dispo
+Import des amis via XML plus dispo.
+
+Suis-je le seul?
+
+Qui peut nous aider à résoudre le pb?
+
+--- #61 · msg764383 · Lun 25 Jan 2010, 21:20 · olivermax (Inahoori)
+bonsoir à tous,
+
+je n'ai pas de problème d'accès à la cabane des troqueurs, ni aux ressources,
+
+par contre je ne peux pas accèder au tableau de chasse, on me dit :" impossible d'accéder à 650 km, le site doit etre en maintenance".
+
+est ce que je suis le seul?
+ya t-il une solution ?
+est ce temporaire ?
+
+merci d'avance pour la ou les réponses.
+
+--- #62 · msg764387 · Lun 25 Jan 2010, 21:24 · valinor (Mu-Karaho)
+- Non, tu n'es pas le seul.
+- Pour la solution, tu peux toujours utiliser un autre site (http://forum.650km.com/index.php?topic=48922.0). Bon, évidemment, il y a moins de fonctionnalités que le tableau de la cabane.
+
+--- #63 · msg764392 · Lun 25 Jan 2010, 21:50 · olivermax (Inahoori)
+j'imagine qu'ils vont arranger ça !!!
+
+--- #64 · msg764432 · Lun 25 Jan 2010, 23:53 · Triton (Naufragé esseulé)
+roh l'aut' qui fait sa pub
+
+--- #65 · msg764779 · Mer 27 Jan 2010, 18:50 · Tavernicole (Shaolanom)
+Bonsoir,
+
+Le tableau de chasse de la cabane des troqueurs ne fonctionne pas, tout comme tous les sites chez free qui utilisent les flux XML de 650km.
+
+Devant les abus commis par certains utilisateurs (installation de proxies ou d'outils non sécurisés ou bogués qui effondraient les serveurs mutualisés) au mépris des règles de fonctionnement des espaces perso, l'administrateur a dû bloquer toutes les sorties des sites perso. Les fonctions qui permettaient de récupérer des données sur d'autres sites retournent désormais une erreur. Cette erreur est interprétée par le site de la cabane des troqueurs comme une impossibilité d'accéder au site 650km.com pour raison de maintenance, d'où le message affiché.
+
+Note pour l'admin de la cabane des troqueurs : Désormais, l'accès aux sites externes depuis les sites perso de free est soumis à demande et mise en liste blanche par l'admin des pages perso, demande qui doit être effectuée depuis le newsgroup "proxad.free.services.pagesperso". Je l'ai faite par deux fois pour mon site de génération de signatures, et je n'ai toujours pas de réponse ni de mise en liste blanche. De même que tous les autres webmestres qui ont posté une demande. Sur le groupe de discussion, ça sent le foutoir à plein nez, la patience à l'air de commencer à faire défaut et ça commence à s'invectiver sec... Mais bon, vu que ça à l'air d'être le seul moyen de débloquer les accès...
+
+--- #66 · msg764789 · Mer 27 Jan 2010, 19:06 · olivermax (Inahoori)
+bon bah on va etre patient et on verra !!!!
+
+--- #67 · msg764993 · Jeu 28 Jan 2010, 16:17 · Tavernicole (Shaolanom)
+Ca y est, le tableau de chasse remarche !
+
+Je ne sais pas si c'est ma demande de déblocage qui a eu de l'effet pour le site de la cabane en plus du mien, ou si l'admin de la cabane a des biceps deux fois plus persuasifs que les miens, mais on peut retourner visiter notre charnier.
+
+--- #68 · msg774401 · Lun 01 Mar 2010, 09:06 · Kyborash (Shaolanana)
+Bonjour ^^
+
+J'ai une question bête
+J'étais inscrite sur la Cabane il y a quelques temps (sûrement plus d'un an) et il semblerait que je ne sois plus inscrite. Est-ce qu'il y a une clause de "tu viens plus, tu disparais" ou bien une razzia des comptes ?
+En gros, faut-il que je recrée un compte ?
+
+--- #69 · msg775052 · Mar 02 Mar 2010, 15:28 · Mac Gyver 9 (Shaolanom)
+Il y a eu au moins un nettoyage des anciens comptes sans connexion, tu en fais peut-être partie
+
+Si ton compte n'existe plus, il te suffit de le refaire. Comme il faut le bon pseudo, tu seras vite fixée si ca va pas^^
+
+--- #70 · msg776154 · Ven 05 Mar 2010, 18:59 · Kyborash (Shaolanana)
+Ca doit être ça alors ^^
+Eh bien j'y retourne
+
+--- #71 · msg788766 · Mar 16 Mar 2010, 00:56 · pelonie (Inahoderi)
+bonjour, depuis quelques temps je ne peux plus mettre à jour la liste de mes ressources, j ai pourtant vidé les cookies, je ne sais plus quoi faire, quelqu un pourrait m aider?
+merci d avance
+pelonie.
+
+--- #72 · msg794110 · Lun 22 Mar 2010, 01:45 · pelonie (Inahoderi)
+personne n a de reponse à mon message precedent? snif...
+
+--- #73 · msg795547 · Mar 23 Mar 2010, 12:10 · etoiledeneig (Phi-Karaho)
+Salut, je suis pas une pro de l'informatique alors je peux pas t'aider mais si tu mets ta question dans la foire aux questions tu auras plus de chance qu'on te réponde.Tu peux demander à un modo aussi.
+
+--- #74 · msg799601 · Ven 26 Mar 2010, 23:08 · Triton (Modérateur)
+nop pas dans la FAQ, cette question concerne la cabane
+j'ai pas d'idée perso, il vaut mieux attendre le créateur de la cabane
+
+--- #75 · msg800187 · Sam 27 Mar 2010, 21:18 · pelonie (Inahoderi)
+mais quand viendra t il donc notre cher createur de la cabane, mon probleme ne se regle pas, je crois que je vais mes ressources et tout recommancer...snif...
+
+--- #76 · msg803576 · Ven 02 Avr 2010, 10:51 · Psikopat (Shaolanom)
+Salut,
+
+As-tu essayé avec un autre navigateur / Quel navigateur (+ version) utilises-tu ?
+
+Bon jeu.
+
+--- #77 · msg803978 · Ven 02 Avr 2010, 22:30 · amadeo76 (Shaolanom)
+suggestion : faire un système de récupération de mot de passe
+
+j'ai perdu le mieux (me rappel pas non plus mon pseudo vu que je ne jouais plus et de rejoue qu'occasionnellement pour atteindre le niveau 100 (plus que 6 niv))
+
+--- #78 · msg804744 · Lun 05 Avr 2010, 12:26 · Mac Gyver 9 (Shaolanom)
+le pseudo, c'est celui du jeu 650 km
+
+t'as essayé avec la récupération de MdP existant ?
+
+C'est dans aide (bouée rouge et blanche), tu rentres ton login et tu devrais retrouver ton MdP par mail
+
+--- #79 · msg805139 · Mar 06 Avr 2010, 18:52 · amadeo76 (Shaolanom)
+ah, je n'avais pas trouvé, j'ai recrée un compte c'était plus rapide
+
+--- #80 · msg806007 · Jeu 08 Avr 2010, 19:57 · Mac Gyver 9 (Shaolanom)
+heu ton compte de la cabane doit avoir le même pseudo que sur le jeu
+
+--- #81 · msg827114 · Mer 12 Mai 2010, 23:38 · prairie (Shaolanana)
+Hello! J'écris même si c'est un peu désert dès fois que quelqu'un passe par là.Ben voilà, je suis un peu bornée en informatique et je ne comprends pas comment on peut faire apparaitre le lien actif de sa fiche de troc sur son profil dans le forum Merci d'avance
+
+--- #82 · msg827141 · Jeu 13 Mai 2010, 00:07 · Kasou (Inahoori)
+Hello prairie,
+
+En réalité tu peux le mettre dans ta signature (lien Profil en haut du forum > Modifier > Informations), comme amadeo76 3 messages au-dessus
+
+Tu dois copier dans ta signature le code donné sur la page Mes ressources
+
+--- #83 · msg827142 · Jeu 13 Mai 2010, 00:07 · Triton (Modérateur)
+ta fiche de troc est là: http://cjabet.free.fr/trocs/fiche.php?fiche=7498
+suffit de mettre ce lien dans ta signature
+
+je sais pas très bien comment avoir le n'° d'ID de la cabane mais le tiens est donc 7498
+ps: d'ailleurs amadeo a mis le lien du site, pas de sa fiche
+
+--- #84 · msg827170 · Jeu 13 Mai 2010, 01:07 · prairie (Shaolanana)
+Ouais, génial! Merci beaucoup à vous, j'aurais trouvé super classe d'avoir le lien sous la forme "ma fiche de troc" comme les pros mais déjà, je suis épatée par ce que je viens de réussir. Remerci au roi Triton de s'être donné la peine d'aller farfouiller pour retrouver mon adresse
+
+--- #85 · msg827172 · Jeu 13 Mai 2010, 01:09 · Kasou (Inahoori)
+Bis repetita : T'as juste à copier le code donné sur la page Mes ressources de la Cabane, sans rien d'autre à faire
+
+--- #86 · msg827183 · Jeu 13 Mai 2010, 01:32 · prairie (Shaolanana)
+Ben oui Kasou, je sens que je t'énerve mais là, je viens de bidouiller un quart d'heure sur mon profil et les codes en vérifiant à chaque fois et que couic! J'en suis donc revenue au copier/coller de Triton qui fonctionne.Recopier un code en bas de la page ressources: OK! mais quel code Y'en a 3 ou 4 entre crochets avec des trucs écrits avant, après...
+
+--- #87 · msg827186 · Jeu 13 Mai 2010, 01:53 · Kasou (Inahoori)
+Bin celui marqué ma fiche de troc sur le net, l'avant-dernière ligne
+Tu dois avoir marqué un truc du genre :
+
+prairie - [url=http://cjabet.free.fr/trocs/fiche.php?fiche=7498]ma fiche de troc sur le net[/url]
+
+Ne t'en fais pas, ma remarque était juste là pour te pousser à découvrir le code
+La meilleure façon de comprendre un code inconnu est à base de suppression de lignes/test pour voir ce qui a changé
+
+--- #88 · msg827192 · Jeu 13 Mai 2010, 02:21 · prairie (Shaolanana)
+Génial! Aprés 272 essais, j'y suis arrivé! Mille fois merci
+
+--- #89 · msg835287 · Jeu 27 Mai 2010, 15:16 · moxfulder69
+J'ai une question bête (comme je les adore !) : le niveau ne peut pas être récupéré par flux xml (ou autre moyen) ?
+A partir du moment où la cabane a notre n° de compte 650km, il peut en récupérer toutes les données, dont le niveau. On ne pense pas forcément à le mettre à jour....
+
+--- #100 · msg889172 · Mar 19 Oct 2010, 08:31 · Mac Gyver 9 (Shaolanom)
+Moi là maintenant ca fonctionne bien.
+
+Il faut regarder le nombre de connecté à droite du menu, ca peut aider. Free ne donne pas non plus un big serveur par client, c'est sans doute du mutualisé (plusieurs client par serveur). Ce qui fait qu'à certaine heure comme le soir, le serveur sans la cabane peut déjà êtr bien occupé avec les autre site et donc la cabane a du mal à trouver de la puissance.
+
+Il faut aussi savoir que le plan est une image et qu'il doit utiliser une librairie graphique ce qui est assez gourmand en ressource. Quand 50 personnes demandent un big plan (non optimisé avec les R), ben forcement free n'aime pas et bloque l'accès au site à certain internaute
+
+--- #101 · msg893742 · Jeu 04 Nov 2010, 09:05 · modibule (Phi-Karaho)
+bonjour,
+à qui puis-je m'adresser pour un bug sur la cabane des troqueurs?
+j'ai plusieurs soucis, mais si "on" pouvait faire un truc pour que les taux des troqueurs apparaissent, ce serait vraiment gentil! (je n'y vois plus, et mes amis troqueurs commencent à m'en vouloir!)
+merci pour vos réponses...
+et bon jeu!
+modibule
+
+--- #102 · msg893748 · Jeu 04 Nov 2010, 09:45 · Psikopat (Shaolanom)
+Malheureusement, je crois que les créateur ne passe plus sur le forum, et je ne sais pas s'il continue à s'occuper de son outil
+
+Mais peut-être que certains pourront-en dire plus que moi
+
+--- #103 · msg893761 · Jeu 04 Nov 2010, 13:20 · modibule (Phi-Karaho)
+on va attendre les réponses alors!
+merci!
+
+--- #104 · msg893779 · Jeu 04 Nov 2010, 14:04 · Mac Gyver 9 (Shaolanom)
+en effet, ca fait longtemps que je n'ai plus vu cricri
+
+Pour ton bug, je suis pas sur de tout comprendre ???
+
+Chez moi, ca fonctionne bien, je vois le taux des autres joueurs. Il faut passer sa souris sur les ressources pour voir les taux dans une infobulle. Si tu ne vois que le nom de la ressources, c'est que le joueur n'a pas défini de taux de troc.
+
+Pour tes autres problème ou bug (tu parles de plusieurs soucis), donne les nous, on verra bien ce qu'on sait en faire et si c'est vraiment un bug ou pas.
+
+--- #105 · msg894180 · Sam 06 Nov 2010, 03:02 · djividior (Shaolanom)
+[Citer]
+Actif dernièrement: Lun 16 Nov 2009, 09:50
+
+J'ai bien peur que cricris ne réponde plus. Heureusement la cabane est fiable !
+
+--- #106 · msg894628 · Dim 07 Nov 2010, 11:11 · modibule (Phi-Karaho)
+bonjour,
+petite explication: quand je passe ma souris sur une ressource d'un ami qui a mis des taux, l'infobulle de ces taux apparait en bas de page (j'en vois un petit bout qui dépasse en bas de mon écran.) plus je descent pour avoir de la place pour l'afficher, plus cette infobulle descent et disparait... donc pas de taux...
+de plus, mes amis (certains, pas tous!) me disent ce qu'il y a sur leur fiche, et ca ne correspond pas à ce qui est affiché à la cabane sur leur fiche de troc; un peu comme si la mise à jour n'avait pas été faite.
+bon, en tout cas, je pense vraiment laisser tomber la cabane (dommage) et je vais faire du troc à l'ancienne... en envoyant des messages par pigeon!
+si jamais cricri passait par là tout de même, merci de me laisser un MP!
+bon jeu et bon dimanche!
+
+--- #107 · msg894673 · Dim 07 Nov 2010, 13:18 · djividior (Shaolanom)
+ça sent le problème coté navigateur quand même. Tu devrais voir si tu possèdes un navigateur suffisamment à jour. Si ça continue, je ne vois pas trop...
+
+--- #108 · msg894711 · Dim 07 Nov 2010, 15:06 · Mac Gyver 9 (Shaolanom)
+ah oui l'infobulle qui dépasse^^
+
+C'est à cause de sa grande taille et de la résolution de ton écran qui est trop petite
+
+Essaie de mettre la fiche dont tu veux voir le taux le plus haut possible sur ta page pour avoir l'infobulle la plus haute possible. Essaie aussi de ne pas avoir trop de barre d'outil sur ton navigateur, ca réduit l'espace de surf. Chrome est assez compact pour ca
+
+Pour les autres fiches, c'est quoi qui est différent ? le taux ou la quantité de ressources indiquée ? Pour les taux, comme c'est basé sur la tôle, on peut se tromper sur le taux entre 2 autres ressources. J'ai déjà eu le cas, je recevais des drôle de troc et en fait, c'était moi qui avait mis ses valeurs là
+
+Faut pas laisser tomber la cabane pour ca, elle peut te permettre au moins de repérer les bon troqueurs compatible avec ta fiche et ensuite soit tu vois directement avec eux sur la messagerie du jeu ou bien avec la cabane avec l'outil de comparaison de fiche avec un joueur déterminé.
+
+--- #109 · msg895569 · Jeu 11 Nov 2010, 17:54 · maya97 (Inahoderi)
+Erreur 500 - Erreur interne du serveur
+
+Disparition de la cabane ?
+
+--- #110 · msg895570 · Jeu 11 Nov 2010, 18:12 · Mac Gyver 9 (Shaolanom)
+non ca doit être free qui déconne car j'ai eu un autre soucis avec un autre site sous free il y a un bon quart d'heure et c'est toujours en panne
+
+Donc il faudra encore se montrer patient
+
+--- #111 · msg987536 · Mar 21 Fév 2012, 13:49 · stilnox (Inahoori)
+bonjours a tous
+
+je viens vers vous car je voulais savoir si il était possible de rajouter des emplacement pour crée les lignes type de salle sur le site de la cabane.
+
+nous pouvons actuellement en enregistré 60 alors qu'il en existe beaucoup plus.
+
+Merci d'avance pour votre réponse.
+Stilnox
+
+--- #112 · msg987539 · Mar 21 Fév 2012, 14:13 · Orq64 (Disciple de Whakapapa)
+Hélas non.
+Et ce n'est visiblement pas prêt de changer.
+
+--- #113 · msg987722 · Mer 22 Fév 2012, 11:24 · Tavernicole (Shaolanom)
+[Citation de: stilnox le Mar 21 Fév 2012, 13:49]
+je viens vers vous car je voulais savoir si il était possible de rajouter des emplacement pour crée les lignes type de salle sur le site de la cabane.
+
+nous pouvons actuellement en enregistré 60 alors qu'il en existe beaucoup plus.
+Bonjour,
+
+Il n'existe que 16 types de salles (cf: http://forum.650km.com/index.php?topic=45978.0). Il est inutile d'entrer dans le détail puisque d'une visite à l'autre d'une même salle son contenu sera différent.
+
+Comme il est expliqué dans le topic ci-dessus, une salle a un type qui ne change jamais. Une salle de type Bisounours sera toujours une salle de type Bisounours. Par contre, d'un passage à l'autre dans la même salle, vous y trouverez l'une des salles du type Bisounours. Donc une fois ce sera la salle avec un tas de débris, une autre fois la stalactite, une autre fois les cailloux, etc. C'est tiré au hasard lorsque vous entrez dans la salle... Qui reste néanmoins de type Bisounours.
+
+Il n'existe que 9 salles qui sont fixes, donc toujours au même endroit, et il n'en existe qu'une par ruine (si vous en avez deux dans votre plan, c'est que vous avez pris un raccourci, et vous avez un type de salle adapté à ça dans la cabane). Pour corser l'affaire, certaines de ces salles fixes n'apparaissent pas forcément. Un coup elle y est, un coup elle est remplacée par une autre salle...
+
+Tout ça permet d'avoir des sessions de ruines qui changent à chaque fois, avec des contenus variés et des aventures sympa.
+
+Sachez cependant que les ruines comportent exactement le même nombre de salles + raccourcis : n salles + p raccourcis = nombre constant.
+
+Bon courage avec votre plan. Avec un peu d'astuce vous trouverez comment c'est fichu et vous verrez que les développeurs du jeu sont vraiment plein de ressources, eux aussi.

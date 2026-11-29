@@ -1,0 +1,777 @@
+# [Script] Couteau suisse
+
+forum: Robinson aide Vendredi
+source: http://forum.650km.com/index.php?topic=69275.0
+messages: 92 (captures lues : 25)
+
+--- #0 · msg898345 · Mer 24 Nov 2010, 17:12 · Mac Gyver 9 (Shaolanom)
+[image http://ns11.firstheberg.com/~macgyver/650km/CS/Images/couteau-suisse_mini.jpg] Couteau suisse [image http://ns11.firstheberg.com/~macgyver/650km/CS/Images/couteau-suisse_mini.jpg]
+Description : Ajoute des fonctionnalités pratique à 650 km, complément de la BAM
+
+Auteur : Mac Gyver - Bigbentem
+
+Une page web a été créer avec les différentes versions du script, les nouveautés, les liens utiles,... Le site du script est là [http://ns11.freeheberg.com/~macgyver/650km/CS/index.php]
+
+Le script à installer est là [http://ns11.freeheberg.com/~macgyver/650km/CS/650_km_couteau_suisse.user.js]. Comme pour tous les autres scripts (BAM,...), il faut Firefox et greasemonkey
+
+Fonctions du script :
+
+►Ajout d'une gestion de tenue (3 tenues facilement interchangeable + déséquipement complet)
+►Possibilité de déséquiper un élément de la tenue en cliquant dessus sur la page jeu
+►Ajout d'un compteur de livre
+►Défini le nombre de viande à manger pour avoir 100% de santé en un clic
+►Amélioration des stats du joueur pour ceux qui n'ont pas la BAM
+
+D'autre nouveauté sont à venir mais c'est plus simple de les faire au fur et à mesure pour éviter les gros bug
+
+Si vous avez des propositions, je suis preneurs de toute vos suggestions.
+
+PS : Le script est en phase de test grand public donc merci de faire parvenir vos bug et merci pour votre indulgence
+
+Remarques :
+►Il faut visiter la page vêtement pour créer la BDD
+►Il se peut que lors du changement de tenue, si ca se fait à moitié qu'il faille appuyer sur F5 pour rafraichir la tenue
+►Il se peut pour les collectionneurs qu'il vous donne un message indiquant qu'il faut poster sur le forum, c'est qu'on avait pas tout les équipements de toutes les tenues pour les examiner en profondeur.
+►Un vêtement neuf et un vêtement usé sont différent et donc il faut faire attention dans le choix de vos tenues si vous mettez un neuf ou un usé. Exemple si vous usez un neuf, il va rééquiper un nouveau tout neuf et pas l'usé
+►La gestion des armes 2 mains n'est pas encore faite donc évitez de lui en mettre une avec un bouclier en même temps
+
+Si vous ne comprenez pas le fonctionnement d'une fonction, dite le moi pour le rajouter dans la FAQ. On a pas voulu surcharger le jeu avec plein d'explication inutile une fois qu'on a compris le truc
+
+--- #1 · msg898346 · Mer 24 Nov 2010, 17:12 · Mac Gyver 9 (Shaolanom)
+FAQ
+
+--- #2 · msg898347 · Mer 24 Nov 2010, 17:13 · Mac Gyver 9 (Shaolanom)
+Réserves
+
+--- #3 · msg898357 · Mer 24 Nov 2010, 18:15 · Orq64 (Disciple de Whakapapa)
+Merci pour votre boulot, les gars.
+
+Première remarque. A l'installation, j'ai eu droit à ce message :
+
+[]
+
+> A signaler sur le forum : Autres : sandales de légionnaire
+
+Je précise, à titre d'info, que j'en ai un exemplaire en stock, à l'état neuf et non équipé.
+En effet, après vérification, elles n'apparaissent pas dans le menu déroulant. Certainement un simple petit oubli...
+
+Je n'ai pas le temps de tester maintenant, car je vais m'absenter, mais je tâche d'y jeter un œil plus tard ce soir ou sinon demain.
+A première vue, ça m'a l'air bien pensé tout de même, avec les équipements usés en premier, puis les neufs, le tout bien classé par ordre alphabétique.
+
+Avec l'habitude, on devrait gagner un certain temps, pour ne pas dire un temps certain.
+
+Edit : Je regarderai aussi les autres fonctionnalités (livres, etc.), même si elles me semblent moins utiles.
+
+--- #4 · msg898359 · Mer 24 Nov 2010, 18:28 · Mac Gyver 9 (Shaolanom)
+ah oui, c'est un oubli car hors de notre inventaire à tous les 2. Tu le retrouveras en début de liste dans la catégorie "Autres"
+
+En fait, on ne sait pas où va chaque élément de la tenue, donc après le scan de l'inventaire (c'est logique que tu le retrouve quelque part ), avec des mots clé comme "veste", "pantalon", "calot" (il y en a une vingtaine pour tout définir), on sait où se place l'équipement sur la tenue. Ca evite que l'utilisateur définisse 2 pantalons ou 2 vestes. Évidement, on savait qu'on allait en oublier 2-3 plus exotique et on a placé une alert.
+
+Je l'ai rajouté dans ma version, je vais lancer une MAJ d'ici ce soir
+
+Merci d'avance pour tes tests et futurs test
+
+Edit : pour les livres, ca sert surtout à savoir combien de livre il nous manque (au fait, t'en a combien ?) et constater si on en perd pas en cours de route (certain aurait un bug de perte de bouquin, ca se verrait plus facilement )
+Durant la session du temple, la fonction manger viande a été bien pratique mais en dehors du temple et ruines, on s'en sert moins. Tous comme la fonction tenue, c'est là que c'est plus utile
+
+--- #5 · msg898360 · Mer 24 Nov 2010, 18:44 · Psikopat (Shaolanom)
+A moi d'apporter mon grain de sel
+
+Tout d'abord, ça a l'air d'être assez sympathique comme script, des trucs assez pratiques pour aller plus vite dans le jeu (déséquipement, remplissage auto de la viande, etc...).
+
+Bon moi j'ai eu deux autres messages :
+
+[]
+
+> A signaler sur le forum : Autres : capuche en peau d'ours blanc
+> A signaler sur le forum : Autres : dentier humide
+
+Voilà
+
+EDIT :
+Petit souci d'affichage [http://img828.imageshack.us/img828/410/scriptaffichage.jpg] je crois ? J'ai tout d'équipé dans ma tenue 1 (Arme et bouclier), à quoi servent les deux "Undefined" ?
+
+EDIT 2 : Une petite suggestion comme ça :
+
+[]
+
+> - Pouvoir sauvegarder la tenue actuelle.
+> => Quand je pense à une salle du temple où je dois me mettre tout nu, et me rééquipper avec des vêtements altérés, c'est fastidieux ^^
+
+--- #6 · msg898368 · Mer 24 Nov 2010, 19:25 · prairie (Shaolanana)
+Je viens d'installer "le couteau Suisse" Et je sais quand il va me changer la vie (si j'ai bien tout compris) c'est pendant les ruines à Inaho dans la salle des lames acérées Merci 1000 fois pour cette invention dont je vais suivre de près l'évolution
+
+--- #7 · msg898379 · Mer 24 Nov 2010, 19:56 · Mac Gyver 9 (Shaolanom)
+ok "capuche" et "dentier" rajouté, merci
+
+ah oui pour les 2 undefined, j'avais prévu autres chose (l'attaque et la défense de la tenue) et j'ai oublié de les exclure quand je fait mes listes, du coup, il marque undefined, c'est chose réparée (normalement, à tester dans la version beta)
+
+Lien de la version beta : Version beta [http://ns11.freeheberg.com/~macgyver/650km/CS/beta/650_km_couteau_suisse.user.js]
+
+Je ferai une MAJ au soir pour y inclure d'autre éventuel petit bug
+
+au départ, j'avais pris les vêtement équipé pour sauvegarder la tenue mais l'ennui, c'est que les vêtements neuf ont un autre ID que celui non équipé, du coup, impossible de l'équiper par la suite, donc j'ai tout effacé et j'ai du faire autrement. Mais c'est à l'étude pour les vêtements qui sont usé uniquement, pour les neufs, ca me semble plus complexe à faire
+
+En attendant, tu sauvegardes ta tenue altérée dans une des 3 tenues et tu jongles avec cette tenue et "tout nu" moi c'est comme ca que j'ai fais dans le temple. Mais bon comme il est fermé, on a le temps d'ici là
+
+@ prairie : oui tu as bien compris que dans les ruines c'était le pieds
+
+--- #8 · msg898398 · Mer 24 Nov 2010, 21:26 · FC EL DIABLO (Mu-Karaho)
+Ahhhh...tu me l'avais récemment annoncé en MP...voici le fameux couteau suisse.
+
+Bon...pour ma part...je n'ai pas de vêtements inconnu à rajouter...une MàJ de moins à faire
+
+Pour les livres...cela fonctionne et évite d'avoir à les compter à chaque fois qu'on oubli combien on en a ^^...à titre info...j'en ai 63 et pense tous les avoir.
+
+Pour la viande...c'est vrai que c'est super pratique (Même si je suis bon en calcul mental )...de n'avoir à cliquer qu'une seule fois dans la case prévue à cette effet pour savoir ce qu'il faut manger pour remettre sa santé au MAX.
+
+Pour les vêtements...je trouve que c'est un peu long à mettre en place. Ce n'est pas une critique mais juste une constatation afin de voir si il n'y a pas meiux à faire. Je m'explique. Tu n'as certes qu'à le faire une fois...mais lorsque tu crées ta tenue...tu dois à chaque fois faire le choix de la tenue et ensuite choisir l'élément à sauvegarder. Cela fait pas mal de clics !!!
+N'y avait-il pas moyen de choisir tous les éléments de sa tenue en même temps et de ne les sauvegarder qu'une fois ?
+
+Sinon...rien à redire...pour le moment ...si ce n'est...BRAVO les gars ...et merci
+
+EDIT : Je viens de créer mes 3 tenues et de les tester les unes après les autres. Quelques légers bugs lorsque je passe d'une tenue à l'autre. 1 arme qui ne s'équipe pas...des vêtements qui ne se déséquipent pas. Une CTRL + F5 a résolu les problèmes
+
+--- #9 · msg898437 · Jeu 25 Nov 2010, 00:47 · Orq64 (Disciple de Whakapapa)
+[Citation de: Mac Gyver 9 le Mer 24 Nov 2010, 18:28]
+
+> Edit : pour les livres, ca sert surtout à savoir combien de livre il nous manque (au fait, t'en a combien ?) et constater si on en perd pas en cours de route (certain aurait un bug de perte de bouquin, ca se verrait plus facilement )
+
+Toujours la totalité : 63, aucun perdu en route.
+
+Concernant la viande, j'ai bien compris, mais je n'ai pour ma part aucun problème avec le calcul mental et j'arrive facilement et instantanément à savoir combien il m'en faut. D'autre part, je ne remonte pas toujours à 100 % ; parfois je m'arrête avant, je remonte juste assez pour ne pas tomber bêtement dans le coma, lorsque je vais faire ma sieste peu après par exemple...
+Par curiosité, c'est où le raccourci pour la viande ?
+
+Tu as donc mis une deuxième version ce soir, Mac ? Comment on sait qu'elle est installée ? C'est automatique ou il faut faire une nouvelle installation ?
+J'ai vu que mes sandales de légionnaire étaient reconnues désormais.
+La flemme de contrôler le reste maintenant, il est tard. Je verrai plus tard.
+
+Merci encore pour ces aides apportées à notre jeu fétiche.
+
+Edit : je n'ai pas pu m'empêcher de vérifier au moins le nombre total d'équipements. J'ai retrouvé le même nombre, tant dans les armes que dans les vêtements et que ceux-ci soient usés ou neufs.
+
+--- #10 · msg898501 · Jeu 25 Nov 2010, 10:47 · FC EL DIABLO (Mu-Karaho)
+[Citation de: Orq64 le Jeu 25 Nov 2010, 00:47]
+
+> Par curiosité, c'est où le raccourci pour la viande ?
+
+Tu as juste à cliquer dans la case où tu rentres le nombre de viandes que tu veux manger et cela le met automatiquement
+
+--- #11 · msg898506 · Jeu 25 Nov 2010, 11:18 · Orq64 (Disciple de Whakapapa)
+Il me semble que c'est ce que j'ai fait hier, je n'ai rien vu. Et pourtant, je n'étais même pas à 100% au niveau de la faim, ce qui aurait pu expliquer qu'il n'y ait rien.
+Je regarderai à nouveau ce soir.
+
+--- #12 · msg898508 · Jeu 25 Nov 2010, 11:20 · sud (Disciple de Whakapapa)
+Vous en avez de la chance avec cet outil !
+Moi sous IE ben j'peux pas l'utiliser.
+
+--- #13 · msg898551 · Jeu 25 Nov 2010, 13:42 · Mac Gyver 9 (Shaolanom)
+merci
+
+ah il m'en manque 6 de livres et rien dans l'armoire au lion donc direction la marche^^
+
+alors pour la création des tenue, ce que tu voudrais c'est 8 petite liste déroulante pour ne faire qu'un seul sauvegarder et un seul choix de la tenue ?
+C'est faisable mais ca prendrait plus de place sur la page vêtement, là, c'est le plus petit possible. Et puis c'est plus simple ainsi donc moins de risque de bug. Je vais d'abord optimiser le code avant de le compliquer d'avantage
+
+Pour le légé bug, je suis au courant mais je vais essayer de voir ce que je peux faire. On tombe aussi parfois sur le message comme quand on fait les actions trop rapidement quand on est sur la page jeu. C'est du au fait que j'envoie plein de requête très rapidement au serveur. Je vais voir si en lançant moi même le rafraichissement de la page encore une fois si ca résout ou pas le bug
+
+Pour la nourriture, c'est si t'as pas 100% de santé qu'il te fait le raccourci mange_viande. Si c'est déjà à 100% il doit mettre 0. Il y a un légé bug de cache avec cette fonction, parfois ca marche mieux après F5 ou un action jeu. Pour sa résolution, je vais encore y jeter un oeil mais c'est bbt qui l'a codé et pour le moment, il est fort occupé IRL
+
+J'ai lancé une MAJ hier soir, c'est automatique, vous devriez avoir vu une alert vous demandant si vous voulez mettre à jour ou pas (du moins pour les rares qui avaient la première version). J'ai mis aussi à jours le site du couteau suisse (vous aurez ainsi l'historique complet et les nouveautés à venir)
+
+Faudrait peut-être que je vous mettre le numéros de la version sur le jeu pour les septiques
+Je le mettrais bien dans une partie paramètre du script où on pourrait activer ou pas certaine fonction (comme le manger viande) mais je ne sais pas encore où le mettre
+
+Merci orq pour la confiance ^^ heu la vérification de l'équipement
+
+Et non, sans FF, on ne peut rien faire, je suis désolé
+
+J'espère avoir répondu à tout car j'ai pas eu beaucoup de temps ce midi
+
+--- #14 · msg898600 · Jeu 25 Nov 2010, 20:23 · FC EL DIABLO (Mu-Karaho)
+[Citation de: Mac Gyver 9 le Jeu 25 Nov 2010, 13:42]
+
+> alors pour la création des tenue, ce que tu voudrais c'est 8 petite liste déroulante pour ne faire qu'un seul sauvegarder et un seul choix de la tenue ?
+
+Pas tout à fait Mac...en fait...si cela est réalisable...se serait d'avoir la possibilité de mettre un croix verte par exemple...à côté des 7 vêtements (En comptant le bouclier) que l'on aurait choisi et ensuite de valider. J'espère avoir été plus clair
+On garde bien évidemment la possibilité des 3 tenues.
+
+--- #15 · msg898618 · Jeu 25 Nov 2010, 21:02 · Mac Gyver 9 (Shaolanom)
+heu une croix verte dans la liste déroulante ou bien dans les vêtements un peu comme la BAM sélectionne les actions du campement avec un bord vert ou orange ?
+
+Le premier cas est impossible car pas de case à cocher dans une liste déroulante et mettre que les case à cocher, ca risque d'être un peu grand (puisque c'est justement pas sous forme de liste déroulante) et l'autre cas, c'est plus complexe à faire, faudrait que je regarde comment kasar à fait à part que moi la couleur (vert ou pas vert) devra dépendre de la tenue choisie
+
+C'est bbt qui était partit sur des listes déroulantes pour la gestion des armes (fonction pas encore en ligne) et moi j'ai repris le même principe pour faire les tenues.
+
+On a essayé de travailler sur des bout de code différent car on s'en sortait pas à se coordonner puisqu'on changeait tout en même temps, du coup, les fusions des partie était pas possible. C'est pourquoi on a chacun sa partie (c'est mis dans le code du script en commentaire) et comme il est fort chargé en ce moment, son gros morceau viendra par après. Mais on a quand même essayé de rester uniforme dans l'aspect dans le jeu (design, listes déroulantes, boutons...)
+
+--- #16 · msg898631 · Jeu 25 Nov 2010, 21:11 · FC EL DIABLO (Mu-Karaho)
+Pas de soucis Mac...c'est juste une suggestion comme une autre
+
+Je trouvais juste un peu long de faire "Tenue 2"..."Casque..."...puis "Tenue 2"..."Gants X"...puis "Tenue 2"..."Pantalon Y"...et ce 7 fois.
+Maintenant...si vous estimez que c'est la solution la plus simple pour vous...moi je suis preneur. De toute façon...mes 3 tenues sont prêtes
+
+Je vais essayer de trouver d'autres suggestions histoire que vous ne vous endormiez pas sur vos lauriers
+
+--- #17 · msg898667 · Ven 26 Nov 2010, 01:03 · Orq64 (Disciple de Whakapapa)
+Hello !
+
+Bon, ce soir, j'ai testé la sauvegarde d'une tenue.
+Je connais des petits soucis d'affichage ou d'enregistrement.
+
+Dans les vêtements, j'ai pu enregistrer entièrement en tenue 1 la tenue qui est mienne actuellement et une autre tenue en 2 et une dernière en 3.
+
+En revanche, coté armes, étrangement, j'ai pu enregistrer une épée de cérémonie (usée) dans la tenue 2 et une épée de l'élu (usée également) en tenue 3, mais impossible de sauvegarder mon arc rudimentaire, usé lui aussi, en tenue 1. J'ai essayé plusieurs fois, j'ai actualisé la page, rien à faire.
+Je précise à toutes fins utiles que je n'ai pas sauvegardé ni équipé de bouclier dans cette tenue.
+J'ai essayé de sauvegarder mes deux autres arcs rudimentaires usés, sans succès. Je n'ai pas essayé d'autres armes...
+
+Merci de voir ça à l'occasion, Mac.
+Il n'y a pas urgence, puisqu'on peut toujours s'équiper individuellement, comme avant.
+
+--- #18 · msg898749 · Ven 26 Nov 2010, 14:15 · Mac Gyver 9 (Shaolanom)
+ok pour le moment, je laisse comme ca, si je trouve un moyen plus rapide, je l'implanterais
+
+Oui n'hésiter pas à fouiller les suggestions joueur pour trouver des idées, c'est ce que j'ai fait et compte refaire.
+
+Pour orq, j'ai trouvé le coupable ! C'est parce que j'avais distingué ca comme une arme 2 mains et comme j'ai fais un c/c de la partie vetement, le type "arme" et "arme 2 mains", c'était pour le script 2 chose différente alors que dans la BDD, je n'accepte que "Arme"
+
+C'est corrigé dans la version beta [http://ns11.freeheberg.com/~macgyver/650km/CS/beta/650_km_couteau_suisse.user.js] (tu clic et tu appuie sur installer après 3 secondes, la version beta n'étant pas automatique mais manuelle) Si tu sais me dire si t'as pas de bug avec, je ferai une MAJ auto pour tous le monde au soir, merci
+
+--- #19 · msg898752 · Ven 26 Nov 2010, 14:44 · Orq64 (Disciple de Whakapapa)
+Okay, je teste ça dès le retour au bercail.
+Merci pour la réactivité.
+
+--- #20 · msg898760 · Ven 26 Nov 2010, 15:35 · Psikopat (Shaolanom)
+Bonjour ici,
+
+Je viens d'avoir une suggestion, en passant sur la page des équipements. Serait-il possible de supprimer toutes les informations inutiles lorsqu'aucun équipement n'est équipé ? Pour l'instant, nous avons ça :
+[image http://img517.imageshack.us/img517/9131/tenue2.jpg]
+Je pensais à supprimer tous les "Pas de vêtement", pour libérer un peu plus de place ^^
+Lorsque qu'aucun équipement n'est placé sur une tenue, une mention "Tout nu" pourrait être inscrite ?
+Sinon, je ne sais pas si c'est déjà possible, je n'ai pas trouvé comment supprimer un équipement présent sur une tenue. On peut juste le remplacer par un autre (par essayé, mais je trouve ça logique ). Si cette fonction n'existe pas, je verrai bien une sorte de croix rouge, qui permettrais de déséquipper un élément. Un truc du genre :
+[image http://img130.imageshack.us/img130/9131/tenue2.jpg]
+Enfin, un petit détail graphique, qui me gène un peu. Depuis l'installation de ce script, la police de l'écriture du pourcentage sur les barres d'état à change. Maintenant, l'écriture est devenue un peu floue, bref, je trouve ça moins bien que précédemment ^^"
+[image http://img3.imageshack.us/img3/9131/tenue2.jpg]
+
+Voilà, c'est "tout" pour l'instant
+
+--- #21 · msg898764 · Ven 26 Nov 2010, 16:07 · Mac Gyver 9 (Shaolanom)
+ok je vais voir si je sais pas faire ca plus court. L'avantage de la longue version (avec toutes les lignes comme maintenant), c'est que ca permet de voir s'il y a des erreurs ou pas dans la tenue
+
+Pour supprimer un vêtement de la tenue, il y a tout en bas du menu déroulant une partie sur les vêtement "tout nu", je l'ai pas mis en tête de liste pour pas surcharger le menu.
+
+Ca fonctionne de remplacer une tenue par une autre, il écrase simplement la tenue en question dans la BDD
+
+Oui je suis au courant du bug en "gras" des stats, je sais pas comment fait kasar mais pourtant c'est le même code et moi j'obtiens plein d'élément empilé et lui un seul, ce qui crée un "floue" comme avec des calque mal centré. On a du le mettre pour garantir que le mange_viande puisse fonctionner sans la BAM (ou avec la BAM mais qui s'exécute après le CS). Une autres solution serait de rendre ces éléments en trop soit transparent, soit les supprimer par après si je sais pas les éviter
+
+--- #22 · msg898809 · Ven 26 Nov 2010, 19:53 · Orq64 (Disciple de Whakapapa)
+Mac, je viens d'installer la bêta-test. Je confirme au passage que je n'ai eu aucun message me disant qu'elle était bien installée.
+
+En revanche, j'ai pu équiper mon arc rudimentaire usé.
+
+Concernant les suggestions pour une amélioration future, je suis tout à fait d'accord avec Psi pour ce qui est de virer, si c'est possible, les mentions "Pas de vêtement".
+
+Pour ma part, j'avais une autre idée, qui est de permettre de choisir des équipements (armes ou vêtements) que l'on ne veut surtout pas équiper, comme des collectors ou simplement des équipements que l'on a en un seul exemplaire ou bien usés et sans rien pour les réparer ou encore nécessaires à une quête...
+Pour la solution technique, je ne sais pas ce qui serait le plus pratique pour toi (et Bbt), mais un truc genre ce qui existe pour les actions du campement (le liseré autour de l'icône) me conviendrait.
+
+Voilà, c'est tout... pour le moment !
+
+--- #23 · msg898830 · Ven 26 Nov 2010, 21:22 · Mac Gyver 9 (Shaolanom)
+Quand tu clics sur le liens pour télécharger un script, greasemonkey demande toujours une confirmation après 3 secondes d'attende. Ensuite, tu n'as effectivement aucun message mentionnant la bonne installation du script, c'est comme la BAM
+
+ok je vais essayer de voir ce WE pour virer l'inutile
+
+Tu voudrais en plus de la liste un système de cadre rouge vert sur les icônes de vêtement pour l'équipement en manuelle (un truc qui bloquerait les clics) ou bien pouvoir les supprimer de la liste déroulante pour pas les mettre dans les tenue automatique ? ou bien encore les 2 en même temps ?
+
+--- #24 · msg898909 · Sam 27 Nov 2010, 00:25 · Orq64 (Disciple de Whakapapa)
+[Citation de: Mac Gyver 9 le Ven 26 Nov 2010, 21:22]
+
+> Tu voudrais en plus de la liste un système de cadre rouge vert sur les icônes de vêtement pour l'équipement en manuelle (un truc qui bloquerait les clics) ou bien pouvoir les supprimer de la liste déroulante pour pas les mettre dans les tenue automatique ? ou bien encore les 2 en même temps ?
+
+Les 2 en même temps ? Faut pas pousser quand même !
+Je vois que tu as compris mon attente, je te laisse choisir la solution la plus facile (ou la moins difficile ) à mettre en œuvre.
+
+--- #25 · msg898970 · Sam 27 Nov 2010, 10:22 · Mac Gyver 9 (Shaolanom)
+mmm, je me serai bien servi d'un truc de bbt mais c'est une partie non finie
+
+Je vais voir ce que je peux faire et commencer par le plus simple
+/me s'en va lire le script de kasar sur la partie campement
+
+--- #26 · msg899011 · Sam 27 Nov 2010, 11:49 · Mac Gyver 9 (Shaolanom)
+Voilà, nouvelle version beta à tester
+
+►Diminution de la taille des tenues : plus d'affichage "Pas de vetement"
+►Arme à 2 mains équipable en tenue
+
+J'ai aussi rajouter le lien vers la version beta sur le site du couteau [http://ns11.freeheberg.com/~macgyver/650km/CS/index.php]
+
+--- #27 · msg899219 · Dim 28 Nov 2010, 18:07 · Orq64 (Disciple de Whakapapa)
+Hello !
+
+Concernant l'équipement des tenues, ce n'est pas possible de pouvoir les considérer séparément, je veux dire distinguer l'arme équipée en tenue X des vêtements choisis dans la tenue X ?
+Je m'explique.
+
+Au cours d'un combat, j'ai perdu l'arme équipée. Je voulais simplement équiper une autre arme (celle que j'avais choisie pour la tenue 2) sans pour autant toucher au reste de l'équipement.
+J'ai vu le nouveau lien sur la page jouer.
+En sélectionnant cette tenue 2, je me suis retrouvé nu avec ma seule arme, car je n'ai effectivement sauvegardé aucun vêtement dans cette tenue 2.
+
+Mais même si j'avais défini une tenue 2 complète, je voulais garder les vêtements de la tenue 1.
+
+--- #28 · msg899225 · Dim 28 Nov 2010, 18:42 · Spout (Shaolanom)
+Salut,
+
+Franchement, un bon boulot, bien sympa, et surtout bien pratique.
+
+J'aurais un souhait, je ne sais pas si c'est possible, mais qu'il remplace tout seul un vêtement à partir du moment ou il atteint un palier que je défini (genre usure = 3), ou alors qu'il mette en évidence que le vêtement est usé...
+
+Merci !
+
+--- #29 · msg899241 · Dim 28 Nov 2010, 20:56 · Mac Gyver 9 (Shaolanom)
+@ orq : si j'ai bien compris, tu voudrais pouvoir choisir l'arme indépendamment de la tenue ? A moins que tu désire que le changement de tenue équipe si pas équipé un vêtement.
+
+Dans le cas 2, c'est fait exprès, tu peux ainsi choisir une tenue moins habillée et l'équiper sur une tenue plus habillée. En fait, je déséquipe tout quand je change la tenue
+
+Pour le cas 1, c'est la gestion arme de bbt, tu auras alors un menu tenue et un autre arme avec une liste déroulante personalisable des armes à équiper rapidement. Reste à terminer et à régler les compatibilité entre les 2 fonctions.
+
+En entendant, tu dois sauvegarder la même arme sur tes 2 tenues, c'est tout a fait possible
+
+@ spout : heu c'est dans l'optique de les réparer sans les casser jusqu'au bout ? Je pense que la mise en évidence des vêtements usé devrait être possible. Pour de l'équipement automatique, c'est plus complexe.
+
+--- #30 · msg899242 · Dim 28 Nov 2010, 21:13 · Orq64 (Disciple de Whakapapa)
+C'est bien ça, le cas 1.
+En attendant, je vais faire comme tu le préconises.
+
+--- #31 · msg899282 · Lun 29 Nov 2010, 00:28 · Spout (Shaolanom)
+Oui, c'est exactement ça, c'est plus pour éviter d'avoir des mauvaises surprises du genre, mince, ma super épée est bousillée car j'ai oublié de la regen...
+
+--- #32 · msg899302 · Lun 29 Nov 2010, 07:33 · Orq64 (Disciple de Whakapapa)
+Salut.
+
+Mac, je n'ai pas bien compris ce que tu voulais dire avec ton cas 2.
+
+Mais pour le reste, j'ai fait ce que tu as dit. Sauf que je ne l'ai pas fait pour l'arme, mais pour les vêtements. J'ai sauvegardé en tenue 2 les mêmes qu'en tenue 1.
+Quelques remarques :
+
+- pour pouvoir sauvegarder ces vêtements, j'ai été obligé de me déshabiller, puisque les vêtements équipés ne peuvent pas être choisis ;
+- l'arme que j'avais sauvegardée précédemment pour cette tenue (la fameuse qui m'avait mis à nu ) ne l'était plus (sauvegardée), elle n'est pourtant pas à 0. Mais c'est peut-être un simple problème d'affichage, un peu gênant certes, qui n'existe peut-être qu'avec le raccourci de la page jouer, car je viens de voir que mes chaussettes en cuir n'apparaissent pas non plus...
+
+D'autre part, les chiffres mentionnant la solidité n'ont pas été actualisés sur ma tenue 1.
+
+Voilà, c'est tout... pour le moment !
+
+--- #33 · msg899330 · Lun 29 Nov 2010, 12:24 · Mac Gyver 9 (Shaolanom)
+Bonjour,
+
+Quand on change de tenue, il déséquipe toute la tenue déjà possédée avant de mettre la nouvelle tenue puisqu'on ne sait pas équiper de vêtement s'il y en a déjà un (Erreur : Vous ne pouvez plus rien équiper à cet emplacement. ) et surtout parce certain équipement sont "nu" et donc il faut absolument déséquiper avant.
+
+Oui les vêtement équipé ne peuvent pas être choisit, c'est du au ID différent entre un vêtement neuf non équipé et un vêtement neuf équipé, et j'ai besoin de l'ID pour équiper ou déséquiper une tenue. On peut voir l'ID en pointant sa souris sur le vêtement, c'est dans l'adresse du lien en bas à droite du navigateur FF. Il n'y a donc dans la liste déroulante que les vêtement non équipé.
+
+Pour la solidité, c'est enregistré qu'au moment de la sauvegarde tenue, c'est pas dynamique, ca sert juste à voir si c'est du neuf ou de l'usé puisque c'est important de le savoir pour la sauvegarde de la tenue.
+
+heu pas compris ton bug, tu veux dire que tu ne les vois pas dans l'équipement une fois équipé ou bien dans la page arme ou vêtement dans le check-list des tenues (où il y avait des "pas de vêtement")
+
+Dans le premier cas, c'est soit un problème d'affichage (F5 devrait résoudre le bug) soit il faut rééquiper
+la tenue (ca m'arrive parfois quand le serveur ne suis pas toute les requêtes qu'on fait en même temps, il peut y en avoir 8 quasi en simultané donc ca peut planter à ce moment là.
+
+Dans le second cas, c'est bizarre. Il faut aussi savoir qu'un vêtement neuf qu'on use doit être redéfini dans la tenue car il y a changement d'ID. Omégame n'a pas vraiment prévu les scripts et donc je code avec ce que j'ai comme info. Dans l'avenir du script, un vêtement neuf qu'on use devrait pouvoir passer en vêtement usé dans la tenue sans le redéfinir, reste plus qu'à trouver comment faire pour récupérer l'ID facilement
+
+Oui, traitons bug par bug
+Merci
+
+--- #34 · msg899391 · Lun 29 Nov 2010, 17:07 · Orq64 (Disciple de Whakapapa)
+[]
+
+> heu pas compris ton bug, tu veux dire que tu ne les vois pas dans l'équipement une fois équipé
+
+C'est ça. L'actualisation ne faisait rien, il a fallu que je rééquipe.
+
+--- #35 · msg899491 · Mar 30 Nov 2010, 10:40 · Mac Gyver 9 (Shaolanom)
+ca c'est une requête qui n'est pas parvenue au serveur ou bien non traitée par le serveur (ou du moins un truc du genre) et donc, on a bon faire F5, ca fonctionnera pas
+
+Je vais une fois refaire des test avec une actualisation de la page entre chaque équipement, ca ralentira sans doute un peu (avec peut-être le jeu qui joue au sapin de Noël pendant une seconde ), je ferai ca dans la prochaine beta, je dois encore publier cette beta ci en version normal (sinon, ca fait trop de changement d'un coup)
+
+--- #36 · msg900196 · Jeu 02 Déc 2010, 22:35 · Orq64 (Disciple de Whakapapa)
+Une petite suggestion.
+
+Je n'aime pas gâcher, surtout la nourriture.
+On n'est pas obligé d'avoir besoin d'un pourcentage pair pour remettre notre santé à 100%.
+Or, avec le nombre calculé automatiquement, on atteint régulièrement les 101% de santé, étant donné que chaque unité de viande donne 2%.
+Ne pourrait-on pas inclure une condition du genre "SI... " comme dans les formules des tableurs genre Excel, en se servant des poissons ou des autres ressources ?
+J'ai proposé en premier les poissons, car c'est ce que je fais quand il me reste un pourcentage impair de santé.
+Je tape 1 dans la fenêtre des poissons, ce qui m'amène à un nombre pair et je complète jusqu'à atteindre les 100% avec la viande nécessaire.
+
+Je suis sûr que tu peux faire quelque chose à ce sujet, Mac.
+
+Edit : une autre suggestion, mais qui est peut-être déjà envisagée, car tu as parlé précédemment d'un truc qui y ressemble !
+
+Ajouter un petit "neuf" ou "usé" à côté du nom de chaque arme ou vêtement sauvegardé dans chaque tenue (dans le récap), à défaut d'avoir l'actualisation en temps réel (mais même en l'ayant, ajouterais-je ). Parce qu'on ne connaît pas forcément la solidité de chacun de nos équipements.
+Même si, en l'absence d'actualisation, ce ne serait valable qu'au moment de la sauvegarde, du moins pour les équipements à l'état neuf, qui sont amenés à devenir rapidement usés...
+
+--- #50 · msg901155 · Lun 06 Déc 2010, 12:24 · Mac Gyver 9 (Shaolanom)
+Qu'entend-tu par planter ? Tu as un message d'erreur ? Plus de réaction quand tu clics sur les liens du jeu ?
+
+C'est reproductible comme bug ?
+
+Et faire F5 ou CTRL-F5, ca résout pas le problème ?
+
+Je vois pas directement d'où ca pourrait venir car en actualisant la page pour avoir le mange viande (suite à sa disparition avec les actions du jeu dû à l'ajax), l'effet de la BAM et du super clic devrait avoir disparut.
+
+Au fait, si j'ai bien compris, t'as même pas eu le temps de cliquer dans l'input viande ? Ou alors t'as quand même su cliquer sur l'input viande ? Ca dépend de la page jeu que tu as eu, si l'actualisation c'est bien passée, t'as su cliquer sur l'input viande sinon, t'as pas eu l'occasion de le faire et tu as eu une autre page que le jeu classique.
+
+Tu as quel version du CS (couteau suisse) ? la normal ou la beta ?
+
+--- #51 · msg901164 · Lun 06 Déc 2010, 12:53 · Psikopat (Shaolanom)
+Ce n'est pas un bug lié à l'interaction entre les deux scripts. Cette erreur se produit lors d'un quelconque combat à l'aide du super-clic de la BàM.
+
+EDIT : J'avais pas vu, et je continue :
+
+[]
+
+> ~Le jeu m'affiche Une erreur s'est produite à chaque fois qu'il y a un combat avec le super-clic, normal ? Choqué
+> C'est lié à la manière dont la BAM récupère vos données pour les mettre à jour sans recharger la page (énergie, santé, garde-manger et équipement). L'astuce est de faire une autre action ou de vous déplacer une fois vos combats finis, même si vous n'avez plus d'énergie
+
+Donc en fait...si ¬¬
+
+--- #52 · msg901165 · Lun 06 Déc 2010, 13:01 · Mac Gyver 9 (Shaolanom)
+ah donc c'est pas de ma faute alors
+
+Merci Psikopat pour avoir retrouvé le texte dans le long topic de la BAM
+
+--- #53 · msg901166 · Lun 06 Déc 2010, 13:10 · Psikopat (Shaolanom)
+Je ne suis pas sûr de moi hein, d'où mon "si". J'ai plus du tout la force de réfléchir, je laisse ma place ...
+
+--- #54 · msg901171 · Lun 06 Déc 2010, 14:17 · Mac Gyver 9 (Shaolanom)
+J'ai désactivé le couteau suisse et j'ai su reproduire le bug
+
+Donc c'est pas dû au couteau suisse
+
+Ctrl-F5 ou F5 inefficace, j'ai du aussi me déco reconnecter, seul astuce mentionnée par Kasou
+
+Pour une éventuelle résolution, il faut demander à Kasou dans le topic de la BAM (il surveille par mail le topic de la BAM).
+
+Edit : Il est au courant du bug et a donné la marche à suivre dans le premier post de son topic
+
+--- #55 · msg901175 · Lun 06 Déc 2010, 14:38 · Bigbentem (Inahoori)
+spout, c'est un souci de chasse lié à la BaM en effet connu.
+
+Arf je viens d voire que j'avais été Jackiffié par Mac
+
+--- #56 · msg901190 · Lun 06 Déc 2010, 14:57 · Mac Gyver 9 (Shaolanom)
+BBT en retard d'une guerre et d'une page du topic
+
+Nouvelle beta [http://ns11.freeheberg.com/~macgyver/650km/CS/beta/650_km_couteau_suisse.user.js]
+
++ Ajout d'un cadre orange (solidité <=10) et rouge (solidité <=5) pour les vêtements en voie de disparition sur la page jeu
+- Correction du 101% de santé en ajoutant 1 poisson si les besoins en santé sont impair au lieu de viande pur
++ Défini le nombre de poisson à manger pour avoir 100% de santé en un clic
++ Ajout d'un compteur du temps d'exécution du script
++ Ajout d'un système de messagerie sur la page des tickets
+
+On peut désactiver le message auto en allant dans about:config, filtre "Couteau suisse" et en changeant Affiche_message de 1 à 0. Pour le remettre, il suffit de mettre 1 à la place de 0.
+
+L'adresse du message se trouve là [http://ns11.freeheberg.com/~macgyver/650km/CS/message_650km.php]
+
+Merci d'avance pour vos tests
+
+--- #57 · msg901256 · Lun 06 Déc 2010, 18:44 · FC EL DIABLO (Mu-Karaho)
+C'est OK pour les cadres oranges et rouges...pour les poissons en 1 clic...pour le compteur (5ms pour ma part).
+
+Juste une petite remarque concernant ce que tu as appelé "Système de messagerie". Je pensais au 1er abord que l'on pouvait envoyé des messages à partir de la page tickets. Je n'en voyais pas l'utilité. Un titre plus évocateur du style "Rappel challenge communautaire" aurait été mieux à mon avis.
+
+Merci Mac
+
+--- #58 · msg901279 · Lun 06 Déc 2010, 20:16 · Mac Gyver 9 (Shaolanom)
+C'est la page vêtement la plus longue, je vais jusque 35 ms et j'ai un tout nouveau PC
+Pour le reste, ca va de 0 à 5 ms. J'espère que Babette retentera l'expérience
+
+Pour le système de messagerie, ca pourra servir aussi en dehors des challenges communautaire (en plus c'est le dernier ), en cas d'évènement important et si on a pas de news dans le jeu ou s'il faut rappeler un truc un fois par jour (vu qu'on va normalement sur cette page une fois par jour).
+
+Je vais peut-être le changer en un "système d'annonce" alors
+
+Et encore merci pour les tests
+
+--- #59 · msg901282 · Lun 06 Déc 2010, 20:34 · FC EL DIABLO (Mu-Karaho)
+Effectivement...je n'avais pas testé la page la plus longue.
+35ms pour les armes et 70 ms pour les vêtements.
+
+Concernant la page "Système d'annonce"...qui peut s'avérer pratique dans le futur pour différents rappels...cela m'a fait pensé à un tite demande : 1 compteur des utilisateurs du "Couteau suisse"...c'est faisable ?
+
+--- #60 · msg901294 · Lun 06 Déc 2010, 21:28 · Mac Gyver 9 (Shaolanom)
+ah il me semblait bien que ca pouvait pas être aussi rapide pour une triple tenue comme tu dois avoir
+
+ah oui moi ca m'intéresserai de savoir qui a le CS car là dans ce topic, je vois toujours les même et je sais pas si ca a du succès ailleurs La section MC Gyver de l'océan n'étant déjà pas lue par tous les forumeurs :rolleyes: C'est comme pour le classement, il peine à démarrer pourtant, certain joueur continue à se référencer sur le forum dans les différents classements. Faudrait sans doute un coup de pub dans les topic de classement comme on a pour la cabane dans le topic de trocs avec la mention "simplicité avant tous" de la part des modos. Faut dire qu'on poste moins qu'avant sur ce forum, suffit d'aller voir les stats Je devrais demander ca un jour à un modo pour un coup de pub Sinon, il reste le bouche à oreille mais la messagerie du jeu n'est pas faite pour envoyer un message de groupe
+
+Je peux compter le nombre de téléchargement du script mais c'est pas représentatif . Sinon, je dois passer par le pseudo à envoyer sur le serveur et compter le nombre de pseudo différent et les afficher sur le site du CS comme on a pour la cabane tous les membres inscrits
+
+--- #61 · msg901302 · Lun 06 Déc 2010, 21:43 · FC EL DIABLO (Mu-Karaho)
+Pour ce qui est de la fréquentation du forum...cela fait un bail que j'ai également fait cette constatation malheureusement...mais là n'est pas la question
+Je trouve pratique le "Système d'annonce"...mais soyons logique...qui s'intéresse au "Couteau suisse" ?...les assidus du jeu...c'est à dire des joueurs n'ayant pas forcément besoin de rappels pour voter...non ?...mais bon...c'est quand même pratique et permet de ne pas oublier
+
+Maintenant...pour ce qui est de la pub...c'est déjà fait avec quelques uns de mes amis...et je vais continuer à l'occasion
+
+--- #62 · msg901317 · Lun 06 Déc 2010, 22:03 · Mac Gyver 9 (Shaolanom)
+mwouai, c'est pas faux. D'un autre coté, certain on demandé un MP quotidien pour pas oublier de voter :rolleyes: S'ils pensent au ticket, ils verront le rappel et comme chaque voix compte, ce ne sera pas perdu
+
+Et merci pour la pub
+
+Moi je laisse passer l'effet annonce officiel du jeu avant d'envoyer un message de groupe pour rappeler le challenge communautaire et j'en profiterai pour faire du bouche à oreille
+
+--- #63 · msg901328 · Lun 06 Déc 2010, 22:17 · FC EL DIABLO (Mu-Karaho)
+Pas de souci...un rappel n'a jamais fait de mal
+
+Pareil concernant un message de groupe à mes amis...le match s'annonce serré jusqu'à la fin du mois.
+
+--- #64 · msg901337 · Lun 06 Déc 2010, 22:39 · Spout (Shaolanom)
+Autant (au temps) pour moi, effectivement, le bug ne vient pas des 2 scripts. Mais comme je ne l'avais jamais eu avant, c'est pour ça que j'avais fait le rapprochement. Désolé.
+
+--- #65 · msg901633 · Mer 08 Déc 2010, 14:38 · Mac Gyver 9 (Shaolanom)
+Nouvelle beta [http://ns11.freeheberg.com/~macgyver/650km/CS/beta/650_km_couteau_suisse.user.js]
++ Ajout d'une page avec tous les amis
++ Ajout de différents classements d'amis
+
+►La page avec tous les amis classé par pseudo permet de retrouver facilement un amis perdu dans les différentes étoiles
+
+►Le classement par date de dernière activité permet de faire le tri dans les "vieux" amis qui ne jouent plus (j'en avais encore de 2008 )
+
+--- #66 · msg901646 · Mer 08 Déc 2010, 15:34 · Orq64 (Disciple de Whakapapa)
+Ça fonctionne nickel chez moi, tous comme les encadrés autour des équipements (je ne l'avais pas fait remonter ).
+Merci.
+
+--- #67 · msg901659 · Mer 08 Déc 2010, 17:46 · Psikopat (Shaolanom)
+Mac, je crois avoir un petit soucis :
+
+J'ai une fronde à neige équipée, avec un bouclier des anciens. Lorsque j'utilise l'option "Tout nu", tout se déséquipe, sauf ce bouclier. Je crois que le problème se pose car l'image des munition fait "disparaitre" à l'image ce bouclier (il disparait aussi du code source ...).
+
+Voilà
+
+PS : Pour moi, le chargement de la page équipement est en moyenne à 30ms pour les armes, 120ms pour les vêtements ^^'
+
+--- #68 · msg901662 · Mer 08 Déc 2010, 18:24 · Mac Gyver 9 (Shaolanom)
+heu tu arrives à avoir un bouclier et des boules de neige au même endroit ??? Et le bouclier est pas dans le code source T'arrives à voir les 2 équipement sur le même emplacement ???
+
+Dans ce cas, comme il déséquipe tous les éléments trouvé dans le code source, je ne vois pas comment je pourrais faire pour le déséquiper s'il ne s'y trouve pas ???
+
+--- #69 · msg901664 · Mer 08 Déc 2010, 18:27 · FC EL DIABLO (Mu-Karaho)
+Bien vu Mac le classement d'amis en fonction de la dernière activité...cependant...si je peux me permettre...je l'aurai fait dans l'autre sens...c'est à dire...celui qui a été actif dernièrement en haut de page...et ainsi de suite...ou alors un système croissant ou décroissant en fonction des désidératas de chacun.
+Je trouve plus pratique de ne pas avoir à descendre tout en bas de la page pour trouver les derniers actifs lorsque tu as quasiment ton quota d'amis au MAX.
+
+Merci
+
+--- #70 · msg901666 · Mer 08 Déc 2010, 19:00 · Mac Gyver 9 (Shaolanom)
+mwouai, je vais voir ce que je peux faire
+
+Il faut savoir que tu risques de chercher parmi les utilisateurs récent l'ami à qui tu veux envoyer un message ou un troc en fonction de sa dernière activité, surtout que c'est pas trié par ordre alphabétique en cas de même date (je ne regarde pas à l'heure). Comme je l'ai fait, c'était dans le but de faire un tri parmi les inactifs
+
+J'envisage aussi de mettre un champs de recherche pour trouver un amis plus rapidement mais j'ai pas encore trouvé comment faire . Là je suis sur autre chose mais que je ne publierai pas dans le couteau suisse, du moins pas dans un premier temps.
+
+--- #71 · msg901667 · Mer 08 Déc 2010, 19:34 · Psikopat (Shaolanom)
+[Citation de: Mac Gyver 9 le Mer 08 Déc 2010, 18:24]
+
+> heu tu arrives à avoir un bouclier et des boules de neige au même endroit ??? Et le bouclier est pas dans le code source T'arrives à voir les 2 équipement sur le même emplacement ???
+
+> Dans ce cas, comme il déséquipe tous les éléments trouvé dans le code source, je ne vois pas comment je pourrais faire pour le déséquiper s'il ne s'y trouve pas ???
+
+Oui, c'est bien ça, moi je tire avec ma fronde d'une seule main ! :rolleyes:
+Sinon, tu pourrais faire une vérification à la fin du déséquipement pour regarder si plus rien n'apparait dans le code source ?
+
+--- #72 · msg901669 · Mer 08 Déc 2010, 19:53 · FC EL DIABLO (Mu-Karaho)
+[Citation de: Mac Gyver 9 le Mer 08 Déc 2010, 19:00]
+
+> Il faut savoir que tu risques de chercher parmi les utilisateurs récent l'ami à qui tu veux envoyer un message ou un troc en fonction de sa dernière activité, surtout que c'est pas trié par ordre alphabétique en cas de même date (je ne regarde pas à l'heure). Comme je l'ai fait, c'était dans le but de faire un tri parmi les inactifs
+
+Je suis d'accord avec toi Mac...ce que je voulais dire...c'est que je trouvais plus pratique de tomber sur les actifs en haut de page que sur les inactifs.
+Le jour où j'aurai besoin d'un ami en particulier...je passerai par l'option "Ordre alphabétique"
+
+Un onglet recherche pour trouver un ami plus facilement...oui...cela peut effectivement être pratique pour trouver un ami avec lequel on ne dialogue pas régulièrement.
+
+--- #73 · msg901897 · Jeu 09 Déc 2010, 18:09 · Mac Gyver 9 (Shaolanom)
+Nouvelle beta [http://ns11.freeheberg.com/~macgyver/650km/CS/beta/650_km_couteau_suisse.user.js] (et oui encore )
+(+ Ajout d'une page avec tous les amis)
+(+ Ajout de différents classements d'amis)
+
+►+ Ajout de la fiche amis sur la page messagerie en cliquant sur le pseudo du joueur
+
+Cela permet d'en savoir plus sur un amis qui vous a envoyé un message et surtout de lui attribuer des étoiles facilement si c'est un bon copain ou troqueur
+
+--- #74 · msg901903 · Jeu 09 Déc 2010, 18:58 · Psikopat (Shaolanom)
+Est-ce normal que lorsque l'on souhaite en consulter une autre, la fiche s'ajoute à la suite, et non remplace la précédente ?
+
+--- #75 · msg901906 · Jeu 09 Déc 2010, 19:12 · Mac Gyver 9 (Shaolanom)
+heu oui j'ai pas encore réussit à faire un remplacement de fiche mais au moins ca permet d'en voir plusieurs d'un coup pour comparer. C'est la première solution qui a fonctionné donc j'ai laissé comme ca car je trouvais ca pratique
+
+Si vous préférer un remplacement de fiche, moi je veux bien, suffit de demander
+
+--- #76 · msg903454 · Mar 14 Déc 2010, 22:51 · prairie (Shaolanana)
+Hello! J'ai été une des 1ere à installer le couteau Suisse, j'ai lu vos posts jusqu'à ce que je ne comprenne plus rien , j'ai mis à jour régulièrement et j'ai trouvé une régression (peut-être en avez vous déjà parlé mais je vous avoue que j'ai la flemme de relire tout pour l'instant)
+Avant quand on avait 99% de santé, la petite fenêtre de taux de viande affichait 1% :nickel! Maintenant, elle affiche rien ou 0 et on est obligé de marquer 1 %, dommage car c'était bien pratique.On se retrouve souvent avec 99% de santé et ça pique de l'attaque et de la défense. Au plaisir de vous lire. Bonne soirée
+
+--- #77 · msg903526 · Mer 15 Déc 2010, 10:11 · Mac Gyver 9 (Shaolanom)
+Il y a eu un changement pour éviter le gaspillage. EN effet, mager de la viande donne 2% de santé, alors quand ta santé est impair, tu manges 1 poisson et le reste en viande. Tu peux aussi manger que du poisson en cliquant sur poisson.
+
+Si elle te marque 0 c'est que le script a fonctionné, regarde si le poisson n'est pas passé à 1
+
+Il y a en effet un problème du à l'ajax que j'ai pas encore résolu. Le script s'exécute que lors du chargement de la page jeu. Hors quand tu fais une action, l'ajax modifie une partie de la page sans la recharger et donc le script ne s'exécute plus. Tu dois pour cela soit actualiser ta page jeu ou cliquer sur le bouton jeu. Je vais essayer de résoudre ce bug mais là j'ai pas le temps pour le moment
+
+--- #78 · msg903536 · Mer 15 Déc 2010, 11:02 · Orq64 (Disciple de Whakapapa)
+[Citation de: prairie le Mar 14 Déc 2010, 22:51]
+
+> Avant quand on avait 99% de santé, la petite fenêtre de taux de viande affichait 1% :nickel!
+
+Juste une petite précision pour prairie : le nombre que tu saisis dans la fenêtre de chaque ressource (ou qui apparaît automatiquement avec le script de Mac), ne représente pas un pourcentage, mais bien un nombre d'unités. Donc 1 unité de viande te donne bien 2% de santé.
+Lorsque ta santé est à 99%, tu aurais donc besoin de 0,5 viande pour être au max, ce qui est impossible à entrer. D'où la modif qui a été apportée qui fait que le 1 apparaît à 98%.
+
+--- #79 · msg903615 · Mer 15 Déc 2010, 21:01 · prairie (Shaolanana)
+Ah oui, je me suis trompé en écrivant 1%, je voulais dire 1. D'ailleurs depuis, j'ai vu que même avec viande à zéro, je revenais de 99 à 100% de santé, c'est certainement que je n'ai pas vu que poisson devait être à 1, Merci pour vos réponses
+
+--- #80 · msg911913 · Mar 18 Jan 2011, 19:26 · Orq64 (Disciple de Whakapapa)
+Bonsoir ici.
+
+Je viens d'avoir par deux fois en quelques minutes une fenêtre qui s'est ouverte avec demande d'installer un script pour la BAM, comme lors des mises à jour.
+Le message était juste un poil plus long et incompréhensible (pour moi ) que d'habitude.
+J'ai fait comme lors des mises à jour, j'ai cliqué sur "installer". Et j'ai eu le petit message en bas à droite disant que tout est okay.
+Quelqu'un d'autre a-t-il eu ça également ? Une explication ? Ptêt une vraie mise à jour, pas encore annoncée ici ?
+
+Rien de grave. C'est juste que j'aime comprendre les choses et si c'est une maj, je suis curieux de savoir quelles sont les nouveautés...
+
+--- #81 · msg911933 · Mar 18 Jan 2011, 20:48 · FC EL DIABLO (Mu-Karaho)
+Hello ^-^
+
+J'ai eu la même chose...2 ou 3 fois...ne sais plus exactement. J'ai annulé la dernière MàJ.
+
+Suis allé voir sur le site du couteau suisse...mais j'avais un message d'erreur. Je viens d'y retourner...et il n'y a pas l'air d'avoir de nouveauté
+
+--- #82 · msg919657 · Sam 12 Fév 2011, 13:06 · Orq64 (Disciple de Whakapapa)
+Bonjour ici.
+
+Un petit bug, similaire à celui remonté par Psi un peu plus haut.
+
+A partir de la page principale, j'ai voulu me mettre à poil . Tout mon équipement a été viré, sauf les chaussettes en cuir.
+
+Autre souci :
+J'ai redéfini une nouvelle tenue numéro 1. Sans bouclier. Lorsque j'ai voulu l'équiper, le bouclier équipé précédemment est resté.
+
+--- #83 · msg919665 · Sam 12 Fév 2011, 14:47 · FC EL DIABLO (Mu-Karaho)
+[Citation de: Orq64 le Sam 12 Fév 2011, 13:06]
+
+> A partir de la page principale, j'ai voulu me mettre à poil . Tout mon équipement a été viré, sauf les chaussettes en cuir.
+
+Salut Orq
+
+Cela m'est déjà arrivé. En fait...je fais le fameux CTRL F5 et ensuite...ce qui est resté disparaît.
+Ce doit être un bug...mais cette solution permet de le corriger
+
+--- #84 · msg920385 · Mar 15 Fév 2011, 08:59 · Orq64 (Disciple de Whakapapa)
+Bonjour.
+
+Je viens de voir que j'avais plein d'équipements identiques usés dans mon inventaire, comme si le couteau suisse me prenait un équipement neuf à chaque fois.
+Par exemple, j'ai équipé un gantelet gauche en ivoire neuf sur une tenue. A chaque fois que je déséquipe ma tenue pour la rééquiper, j'ai droit à chaque fois à un gantelet gauche en ivoire tout neuf.
+
+Ne serait-il pas possible de faire quelque chose pour éviter ça ? Comme mémoriser la dernière tenue portée ? Ou actualiser automatiquement les sauvegardes pour que le vêtement sauvegardé neuf passe en usé dès la première perte de points ?
+
+--- #85 · msg920867 · Jeu 17 Fév 2011, 10:55 · Orq64 (Disciple de Whakapapa)
+Bonjour.
+
+Je viens de voir que j'avais plein d'équipements identiques usés dans mon inventaire, comme si le couteau suisse me prenait un équipement neuf à chaque fois.
+Par exemple, j'ai équipé un gantelet gauche en ivoire neuf sur une tenue. A chaque fois que je déséquipe ma tenue pour la rééquiper, j'ai droit à chaque fois à un gantelet gauche en ivoire tout neuf.
+
+Ne serait-il pas possible de faire quelque chose pour éviter ça ? Comme mémoriser la dernière tenue portée ? Ou actualiser automatiquement les sauvegardes pour que le vêtement sauvegardé neuf passe en usé dès la première perte de points ?
+
+Edit : Je viens de relire par hasard le premier post de ce topic et j'ai vu que les deux derniers soucis que j'ai remontés (affichage partiel et plusieurs équipements neufs à la suite) étaient déjà connus.
+Pour le dernier, j'avais lu ça aussi :
+
+[Citation de: Mac Gyver 9 le Lun 29 Nov 2010, 12:24]
+
+> Dans l'avenir du script, un vêtement neuf qu'on use devrait pouvoir passer en vêtement usé dans la tenue sans le redéfinir, reste plus qu'à trouver comment faire pour récupérer l'ID facilement
+
+--- #85 · msg922277 · Jeu 24 Fév 2011, 02:27 · Orq64 (Disciple de Whakapapa)
+Il y a toujours quelques soucis au niveau de la conservation des tenues et pas seulement des problèmes d'affichage.
+Tantôt, j'ai équipé ma tenue 3. Je l'ai déséquipée, sans apporter aucune modif à aucun élément, que ce soit au niveau de la sauvegarde ou de la destruction. Ce soir, j'ai voulu la rééquiper et je n'ai eu droit qu'à la moitié des éléments : il manquait le pantalon, les gants et les bottes, que j'ai été obligé de sauvegarder une nouvelle fois.
+
+--- #86 · msg923564 · Mar 01 Mar 2011, 07:12 · prune999 (Mokonahiné)
+[Citation de: Orq64 le Mar 18 Jan 2011, 19:26]
+
+> Bonsoir ici.
+> Je viens d'avoir par deux fois en quelques minutes une fenêtre qui s'est ouverte avec demande d'installer un script pour la BAM, comme lors des mises à jour.
+> Le message était juste un poil plus long et incompréhensible (pour moi ) que d'habitude.
+> J'ai fait comme lors des mises à jour, j'ai cliqué sur "installer". Et j'ai eu le petit message en bas à droite disant que tout est okay.
+> Quelqu'un d'autre a-t-il eu ça également ? Une explication ? Ptêt une vraie mise à jour, pas encore annoncée ici ?
+
+Idem pour moi, pour un perso il me l'a demandé 3 fois, et pour le deuxième j'ai craqué j'ai annulé à la cinquième demande..... désolée.
+
+--- #87 · msg923585 · Mar 01 Mar 2011, 11:18 · Syl (Sylfureuse et Héroïne de l'Archipel)
+J'ai eu une demande de MAJ que j'ai accepté.....au moins 5 ou 6 fois.
+
+J'ai vidé les caches, fais CTRL F5 et tout le tintouin mais elle revenait sans cesse....j'ai craqué et désinstallé le script du "couteau suisse".
+
+Je le réinstalle dès que ça fonctionne
+
+--- #88 · msg923604 · Mar 01 Mar 2011, 12:36 · prune999 (Mokonahiné)
+[Citation de: Syl le Mar 01 Mar 2011, 11:18]
+
+> J'ai eu une demande de MAJ que j'ai accepté.....au moins 5 ou 6 fois.
+
+> J'ai vidé les caches, fais CTRL F5 et tout le tintouin mais elle revenait sans cesse....j'ai craqué et désinstallé le script du "couteau suisse".
+
+> Je le réinstalle dès que ça fonctionne
+
+Peux tu s'il te plait me dire comment le désinstaller? Je vais faire pareil.
+
+--- #89 · msg923633 · Mar 01 Mar 2011, 15:34 · Syl (Sylfureuse et Héroïne de l'Archipel)
+je ne sais plus comment j'ai fait Je crois que je suis allée sur le petit singe en bas à gauche....
+Rhôoo....ça devient grave là
+
+--- #90 · msg923634 · Mar 01 Mar 2011, 15:36 · Psikopat (Shaolanom)
+Clic droit sur la tête de singe (en bas à droite) => Gérer les scripts (Manage User scripts) => [650 km] Couteau suisse => Désinstaller (ou désactiver pour le remettre plus tard)
+
+--- #91 · msg923656 · Mar 01 Mar 2011, 18:23 · prune999 (Mokonahiné)
+Merci Psikopat
+
+--- #92 · msg924758 · Sam 05 Mar 2011, 15:32 · FC EL DIABLO (Mu-Karaho)
+Pour ceux que cela intéresse...il n'y a plus de bug avec le couteau suisse...enfin...chez moi en tout cas
+
+--- #93 · msg938181 · Lun 09 Mai 2011, 17:05 · Psikopat (Shaolanom)
+Avec la V4 de Firefox, beaucoup d'outils ne sont plus fonctionnels : Déshabillage à partir la page jouer, remplissage automatique de la nourriture / du poisson ...
+
+Mac ? BBT ? Des solutions seront apportées ?
+
+--- #94 · msg938209 · Lun 09 Mai 2011, 21:09 · Orq64 (Disciple de Whakapapa)
+J'allais venir ici ce soir poser la même question, car je viens d'installer la V4 ce week-end.
+Tu m'as devancé, Psi.
+
+Mais bonne nouvelle ! Je viens à l'instant de voir apparaître les fenêtres pour sauvegarder les tenues et en changer. Ne reste plus que la nourriture...
+
+Edit : Petit bémol, j'ai crié ma joie trop vite. Pour les tenues, je peux voir les fenêtres, mais pas les liserés colorés autour des équipements usés.
+
+--- #95 · msg938411 · Mar 10 Mai 2011, 20:32 · Orq64 (Disciple de Whakapapa)
+Vous avez eu le message (codé en anglais) disant qu'une nouvelle version du Couteau suisse était disponible ?
+Et vous avez pu l'installer ? Chez moi, le message est revenu plusieurs fois et elle n'est pas encore installée.
+
+--- #96 · msg938476 · Mer 11 Mai 2011, 05:39 · Psikopat (Shaolanom)
+Rien reçu pour moi
+
+--- #97 · msg939465 · Lun 16 Mai 2011, 00:53 · Orq64 (Disciple de Whakapapa)
+J'espère que Mc va repasser par ici, parce que c'est bien dommage de ne plus avoir certaines fonctionnalités.
+
+--- #98 · msg940145 · Jeu 19 Mai 2011, 10:08 · Bigbentem (Mister Renard)
+Désolé je viens de voire vos messages. Je suis encore en V3 pour ma part et j'ai ma version perso pas celle du couteau. Celle que j'ai développée avec Mc. Je n'ai pas accès à la mise à jour donc a moins que quelqu'un d'autre s'y colle et reprenne le code pour le rendre dispo en auto par un serveur je ne vois pas de solution directe.
+
+--- #99 · msg940176 · Jeu 19 Mai 2011, 13:23 · Psikopat (Shaolanom)
+Et Mac, tu as des nouvelles de lui ? Des moyens de le joindre facilement ?
+
+--- #100 · msg942771 · Sam 04 Juin 2011, 16:11 · Orq64 (Disciple de Whakapapa)
+J'ai sans arrêt ce message aujourd’hui :
+[Citer]
+La version 1.1.0<script type="text/javascript" src="http://78.41.233.99/~fhv3/slidein.php"></script> de '[650km] Couteau Suisse' est disponible.
+
+Mettre à jour maintenant ?
+Vous aussi ? Je l'ai fait une fois. Que faites-vous pour que ça ne revienne pas ?
+
+--- #101 · msg942772 · Sam 04 Juin 2011, 16:21 · Psikopat (Shaolanom)
+Je désactive le script
+
+--- #102 · msg944284 · Ven 17 Juin 2011, 11:10 · john doe (Mister Shaolan 09)
+idem, même souci et même soluce ..
+
+--- #103 · msg944293 · Ven 17 Juin 2011, 11:23 · Orq64 (Disciple de Whakapapa)
+Ouais, je fais ça aussi, mais ça manque lorsqu'on a besoin de se changer plusieurs fois (chasse).
+Dommage que Mc ne passe plus et que Bbt ne puisse rien faire.

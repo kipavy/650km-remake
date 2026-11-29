@@ -1,0 +1,81 @@
+# ne peux plus rien faire
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=59035.0
+messages: 14 (captures lues : 2)
+
+--- #0 · msg746225 · Mar 10 Nov 2009, 08:51 · miminne
+bonjour, depuis hier soir, je ne peux faire aucunes action, deplacement et autres actions dispo sur la case sont impossibles, par contre, les minis jeux et le reste c bon!
+merci de voir pour que je puisse jouer, je suis bel et bien bloquée.
+
+--- #1 · msg746228 · Mar 10 Nov 2009, 08:53 · ledusa (Inahoori)
+ta fait correcteur de compte?
+
+--- #2 · msg746234 · Mar 10 Nov 2009, 09:27 · hanji
+moi non plus, exactement la meme chose que miminne, rien ne marche sauf les mini jeux, par contre la publicité sur activia tourne à plein régime avec le son
+
+--- #3 · msg746248 · Mar 10 Nov 2009, 11:16 · sabou2 (Phi-Karaho)
+essayez les correcteur de compte (page profil du jeu tout en bas) + vidange des caches / cookies
+
+--- #4 · msg746302 · Mar 10 Nov 2009, 14:11 · hanji
+j'ai tout essayé et cela ne marche toujours pas à part cette pub (et que celle-ci qui, quant elle est présente m'empeche de jouer)
+
+--- #5 · msg746328 · Mar 10 Nov 2009, 15:24 · petroval (Shaolanom)
+Idem, ca fait maintenant 10j que je n'ai pas accès au jeu... Ne perdons pas espoir...
+
+--- #6 · msg746346 · Mar 10 Nov 2009, 16:12 · sabou2 (Phi-Karaho)
+vous avez essayer de changer de navigateur ?
+
+--- #7 · msg746377 · Mar 10 Nov 2009, 17:23 · miminne
+ok, tout refonctionne apres le correcteur de compte, quelqu'un sait si je peux demander des sachets de the en compensation du jeu perdu, et comment faire pour les demander, merci
+
+bon jeu a tous
+
+--- #8 · msg746381 · Mar 10 Nov 2009, 17:38 · Triton (Naufragé esseulé)
+vu qu'il ne s'agit pas d'un concours et que tu ne paye pas pour jouer, aucun dédommagement n'est prévu de manière automatique. Et vu que ça ne fait que depuis hier soir ça se justifie pas vraiment.
+
+--- #9 · msg746382 · Mar 10 Nov 2009, 17:43 · miminne
+arf!! j'ai parler trop vite!!
+
+j'ai fait 6 actions et c'est de nouveau bloqué après avoir gait le correcteur et changer de navigateur!!!
+
+j'y connais pas grand chose, mais j'aimerai continuer de jouer
+
+merci
+
+--- #10 · msg746384 · Mar 10 Nov 2009, 17:45 · miminne
+ok pour le the, c comprehensible, je me ferais un café alors
+
+mais c toujours pas jouable, je comprend pas ce qu'il se passe
+
+--- #11 · msg746517 · Mar 10 Nov 2009, 23:16 · sabinnou
+J'ai le meme problème, plus rien ne répond, je ne peux ni me déplacer ni ramasser mes objets de quète !
+Sabinnou
+
+--- #12 · msg746882 · Mer 11 Nov 2009, 21:40 · petroval (Shaolanom)
+Juste pour signaler que j'ai de nouveau accès au jeu depuis hier, et cela sans raison valable (c'est génial la magie informatique).
+
+Ceci dit, je me demande si ce n'est pas le passage sur la case où se trouve le trésor qui fait bugger le jeu ; le bug a commencé à partir du moment où je suis passé par là (depuis, j'évite soigneusement d'aller sur cette case, et tout se passe bien...).
+
+De plus, à force de fouiller le forum pour trouver une explication à ce bug, je suis tombé sur une solution que j'ai appliqué, mais j'avais déjà accès au jeu lorsque je l'ai fait donc je ne sais pas si ça a eu un effet direct ou non :
+
+- Aller dans le répertoire \WINDOWS\system32\drivers\etc
+- Avec le bloc note, éditer le fichier : hosts
+- ajouter les lignes suivantes tout à la fin:
+78.109.84.27 www.650km.com [http://www.650km.com]
+78.109.84.27 650km.com
+- enlever les autres lignes qui comportent 650km.com (pas celle du forum)
+- enregistrer (pas 'enregistrer sous') le fichier
+Eventuellement (mais sans doute non nécessaire), redémarrer votre PC.
+
+En tout cas, depuis je n'ai aucun pb, mais j'avoue que je ne suis pas prêt de remettre les pieds sur la case du trésor...
+Voilà, bonne chance à vous.
+
+--- #13 · msg746932 · Jeu 12 Nov 2009, 08:26 · miminne
+oki merci, ça remarche, effectivement vive la magie!!
+
+je vais eviter la case ou j'etais alors on sait jamais!!
+
+bref encore un bug inexpliqué et inexplicable
+
+bon jeu a tous

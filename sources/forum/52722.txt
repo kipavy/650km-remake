@@ -1,0 +1,137 @@
+# [Résolu] bug survivant bloqué
+
+forum: Bugs traités
+source: http://forum.650km.com/index.php?topic=52722.0
+messages: 15 (captures lues : 1)
+
+--- #0 · msg670570 · Mar 31 Mar 2009, 19:20 · BABETTE94550 (Inahoderi)
+bonjour, MANON94550 vient de construire sa carte aux trésor, et arriver sur la case du trésor un message d'erreur!!!
+mais le pire c'est que je suis bloquer je ne peux plus bouger car toujours cette phrase
+merci yapa
+
+--- #1 · msg670574 · Mar 31 Mar 2009, 19:26 · Triton (Naufragé esseulé)
+en fermant la fenêtre et en relancant ça reste bloqué?
+essaye en vide tes cookies/caches
+
+--- #2 · msg670797 · Mer 01 Avr 2009, 09:42 · BABETTE94550 (Inahoderi)
+Bonjour Lline, c'est ce que j'ai fait hier, et ce matin toujours bloqué
+Le même message=
+
+Une erreur s'est produite
+Un message a été automatiquement envoyé à Omegames contenant toutes les informations nécessaires à la résolution du problème.
+
+Veuillez nous excuser pour la gêne occasionnée.
+
+class java.lang.NullPointerException
+Cause:
+Trace:
+
+com.omegames.kilometres.service.impl.ActionManagerImpl.getActionsFromDepots(ActionManagerImpl.java:94)
+com.omegames.kilometres.web.jeu.JeuController.handleRequest(JeuController.java:131)
+org.springframework.web.servlet.mvc.SimpleControllerHandlerAdapter.handle(SimpleControllerHandlerAdapter.java:48)
+org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:875)
+org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:809)
+org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:476)
+org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:431)
+javax.servlet.http.HttpServlet.service(HttpServlet.java:689)
+javax.servlet.http.HttpServlet.service(HttpServlet.java:802)
+org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:269)
+org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:264)
+org.acegisecurity.intercept.web.FilterSecurityInterceptor.invoke(FilterSecurityInterceptor.java:107)
+org.acegisecurity.intercept.web.FilterSecurityInterceptor.doFilter(FilterSecurityInterceptor.java:72)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:110)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.providers.anonymous.AnonymousProcessingFilter.doFilter(AnonymousProcessingFilter.java:125)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.rememberme.RememberMeProcessingFilter.doFilter(RememberMeProcessingFilter.java:142)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.wrapper.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:81)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.AbstractProcessingFilter.doFilter(AbstractProcessingFilter.java:217)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.ui.logout.LogoutFilter.doFilter(LogoutFilter.java:106)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.context.HttpSessionContextIntegrationFilter.doFilter(HttpSessionContextIntegrationFilter.java:229)
+org.acegisecurity.util.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:274)
+org.acegisecurity.util.FilterChainProxy.doFilter(FilterChainProxy.java:148)
+org.acegisecurity.util.FilterToBeanProxy.doFilter(FilterToBeanProxy.java:98)
+org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:215)
+org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:188)
+org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:213)
+org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:172)
+org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:117)
+org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:108)
+org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:151)
+org.apache.coyote.http11.Http11Processor.process(Http11Processor.java:874)
+org.apache.coyote.http11.Http11BaseProtocol$Http11ConnectionHandler.processConnection(Http11BaseProtocol.java:665)
+org.apache.tomcat.util.net.PoolTcpEndpoint.processSocket(PoolTcpEndpoint.java:528)
+org.apache.tomcat.util.net.LeaderFollowerWorkerThread.runIt(LeaderFollowerWorkerThread.java:81)
+org.apache.tomcat.util.threads.ThreadPool$ControlRunnable.run(ThreadPool.java:689)
+java.lang.Thread.run(Thread.java:595)
+Retour au jeu
+je vous ai fait un coller copier du message , merci et bonne journée
+
+--- #3 · msg670805 · Mer 01 Avr 2009, 10:03 · sabou2 (Phi-Karaho)
+tu as fais le correcteur de compte? (page profil du jeu tout en bas)
+
+--- #4 · msg670813 · Mer 01 Avr 2009, 10:11 · BABETTE94550 (Inahoderi)
+[Citation de: sabou2 le Mer 01 Avr 2009, 10:03]
+
+> tu as fais le correcteur de compte? (page profil du jeu tout en bas)
+
+bonjour,
+oui bien sur, avant de poster dans BUG, j'ai fait tout ce qui était possible de faire !!!
+
+--- #5 · msg670835 · Mer 01 Avr 2009, 10:52 · Triton (Naufragé esseulé)
+donc à chaque fois que tu lance le jeu ça te fait ça...
+poil aux bras...
+
+--- #6 · msg670843 · Mer 01 Avr 2009, 11:05 · BABETTE94550 (Inahoderi)
+tout à fait ma grande , poil aux glandes
+
+--- #7 · msg670847 · Mer 01 Avr 2009, 11:11 · Triton (Naufragé esseulé)
+et en essayant avec un autre navigateur? (aïe plus dur) poil au saule pleureur
+
+--- #8 · msg670870 · Mer 01 Avr 2009, 11:25 · BABETTE94550 (Inahoderi)
+rien à faire non plus avec IE, je suis désespérée..... poil aux nénés
+
+--- #9 · msg671008 · Mer 01 Avr 2009, 13:35 · BABETTE94550 (Inahoderi)
+Je viens de remettre le pc en route, et j'ai bien eue la new en page d'accueil mais toujours impossible de jouer
+merci
+
+EDIT= si c'est un poisson d'avril, c'est pas drôle yapa viens à mon secours !!!! merci
+
+login jeu MANON94550
+
+--- #10 · msg671395 · Mer 01 Avr 2009, 18:23 · Triton (Naufragé esseulé)
+c'est étrange quand même...
+c'était quoi la dernière chose que tu as faites?
+
+--- #11 · msg671418 · Mer 01 Avr 2009, 19:08 · BABETTE94550 (Inahoderi)
+et bien en recherchant le cadran pour mon objectif, j'ai trouvé le dernier mx de carte , donc j'ai construit ma carte ,j'ai été lire le parchemin, et je suis allé sur la case ou ce trouvait mon trésor case G/8 et la!!! et bien j'ai eu ce message d'erreur
+c'est la barbe tout de même car en plus je loupe l'évent 1 avril
+par contre je peux aller dans les tickets et dans les icônes du haut = artefact, fabrication et tout le tointoin !!!!
+je sais plus quoi faire j'espère que yapa va vite s'occuper d'une mamie en pleur de ne pas pouvoir s'occuper de sa petite MANON94550 en plus elle risque sa vie la pauvre
+
+--- #12 · msg671513 · Mer 01 Avr 2009, 20:46 · nielda (Mokonahiné)
+coucou
+
+je suis dans le meme cas que toi exactement .
+je suis sur la caseou se trouve le trésor et impossible de bouger .
+pour moi c'est la case E7 .
+je loupe donc aussi l'évent du 1er avril .
+c'est toujours marqué :
+Une erreur s'est produite Un message a été automatiquement envoyé à Omegames contenant toutes les informations nécessaires à la résolution du problème.
+
+Veuillez nous excuser pour la gêne occasionnée.
+j'ai essayé avec IE et firefox ... c'est idem
+
+--- #13 · msg671713 · Mer 01 Avr 2009, 22:44 · Triton (Naufragé esseulé)
+donc c'est la case trésor qui provoque ce blocage, au moins on a le déclencheur. Un dev regardera ça le plus viiiite possible.
+
+--- #14 · msg671748 · Mer 01 Avr 2009, 23:23 · BABETTE94550 (Inahoderi)
+Merci Looping, et je promet ce n'est pas un poisson d'avril hélas
+bonne soirée à tous

@@ -1,0 +1,42 @@
+# [forum] erreur dans les artefact des conseil du vieux sage ?
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=69727.0
+messages: 3 (captures lues : 3)
+
+--- #0 · msg906200 · Dim 26 Déc 2010, 12:18 · ranlaris (Inahoderi)
+BOnjour,
+
+je viens d'aller y faire un tour et je crois qu'il y a une erreur
+sur le forum, a propos des idoles il est noté :
+
+Idole de Karaho
+Une idole à l'effigie des anciens médecins
+de Karaho qui augmente définitivement votre
+aptitude mains guérisseuses de 1.
+
+et
+
+Idole de Mokona
+Une idole à l'effigie des anciens chasseurs
+de Mokona qui augmente définitivement votre
+aptitude instincts prédateurs de 1.
+
+hors, quand je vais voir sur la page "devotion" du jeu, j'ai :
+
+Mokona: ancien medecin de l'archipel
+
+et
+
+Karaho : ancien chasseur de l'archipel.
+
+M'est avis que c'est incohérent.
+Lequel des deux est vrai ?
+
+merci de votre réponse ^^
+
+--- #1 · msg906201 · Dim 26 Déc 2010, 12:22 · Mac Gyver 9 (Shaolanom)
+Il y a une erreur dans le jeu
+
+--- #2 · msg906213 · Dim 26 Déc 2010, 15:20 · Orq64 (Disciple de Whakapapa)
+Je confirme, l'erreur est bien dans le jeu : les Anciens de Karaho et Mokona sont inversés sur la rosace.

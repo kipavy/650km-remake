@@ -1,0 +1,111 @@
+# [V1] problème de connexion
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=9286.0
+messages: 17 (captures lues : 1)
+
+--- #0 · msg216981 · Jeu 28 Jun 2007, 18:39 · lionnette (Inahoderi)
+cela fait une semaine que ni mon conjoint ni moi n'arrivons à nous connecter au site
+http://www.650kilometres.com/
+
+après avoir entré l'adresse, voici le message d'erreur :
+"Impossible d'afficher la page
+La page que vous recherchez est actuellement indisponible. Le site Web rencontre peut-être des difficultés techniques, ou vous devez modifier les paramètres de votre navigateur. "
+
+nous n'avons rien changé dans les paramètres des navigateurs et des ordis et, comble, le site marche très bien via le navigateur d'aol... uniquement installé sur mon ordi (et pas top pratique...)
+
+je tourne sur IE6 et mon ami sur Mozilla5 et IE6.
+
+un avis, un témoignage, une soluce
+help !!!!!!!!!!!
+
+lionnette
+
+--- #1 · msg216985 · Jeu 28 Jun 2007, 18:41 · Lline (Bibliothécaire)
+Euh... à tout hasard, essayez de vider les caches et les cookies...
+
+--- #2 · msg217027 · Jeu 28 Jun 2007, 20:06 · Flashe85 (Mokonahiné)
+avez vous essayé avec l'adresse 650km.com ?
+
+--- #3 · msg217033 · Jeu 28 Jun 2007, 20:17 · lionnette (Inahoderi)
+Réponse à tous 2 :
+- je viens de faire
+- ça marche pas
+
+et maintenant ??
+
+--- #4 · msg217038 · Jeu 28 Jun 2007, 20:25 · Lline (Bibliothécaire)
+Essaye juste avec http://650kilometres.com/ pour voir?
+
+--- #5 · msg217065 · Jeu 28 Jun 2007, 21:41 · lionnette (Inahoderi)
+sans succès...
+
+--- #6 · msg217633 · Ven 29 Jun 2007, 17:17 · Aandromak (Avatar de la féminité)
+Et avec une version plus récente de vos navigateurs ? Tentez une mise à jour... (problème complexe...)
+
+--- #7 · msg218468 · Sam 30 Jun 2007, 22:26 · lionnette (Inahoderi)
+Les navigateurs sont à jour, le problème ne vient pas de là...
+
+--- #8 · msg218566 · Dim 01 Jui 2007, 04:11 · Flashe85 (Mokonahiné)
+y'a quelqu'un d'autre qui parlait d'un problème de controle active X (cf ici [http://forum.650km.com/index.php/topic,9228.0.html])
+
+vous n'avez pas un petit message en haut de la page internet qui s'afficherait?
+
+--- #9 · msg218608 · Dim 01 Jui 2007, 11:37 · lionnette (Inahoderi)
+Je n'ai rien modifié dans mes paramètres Internet...
+La veille au soir j'ai joué normalement, le lendemain matin, le site avait disparu de la toile !
+
+Pas de message d'erreur concernant activeX, simplement l'ordi cherche, cherche, cherche, et finalement ne trouve pas, comme si le site n'existait plus, ou comme quand on se trompe d'adresse...
+
+Et ce malgré les copie-colle à partir d'aol, les tentatives détournées et les essais multiples d'adresses diverses et variées...
+
+C'est fortement frustrant !! Et c'est le seul jeu online qui réagit de la sorte !
+
+--- #10 · msg218658 · Dim 01 Jui 2007, 13:37 · tientien57 (Mu-Karaho)
+Essaye d'installer la version 7 d'internet explorer !!! On ne sait jamais j'ai deja eu ce problême mais pas avec ce site
+
+--- #11 · msg218696 · Dim 01 Jui 2007, 14:40 · Flashe85 (Mokonahiné)
+[Citation de: lionnette le Sam 30 Jun 2007, 22:26]
+
+> Les navigateurs sont à jour, le problème ne vient pas de là...
+
+bah logiquement tientien, lionnette a déjà dû installer IE7 et FF2 vu qu'elle a mis à jour ses navigateurs
+
+aurais tu fait une mise à jour de windows entre la veille au soir et le matin? est ce que tes mises à jour de windows se font automatiquement?
+
+--- #12 · msg218851 · Dim 01 Jui 2007, 20:50 · lionnette (Inahoderi)
+Flashe85 a raison, je viens de troquer ma très sympathique version 6 de IE pour celle, moins belle, n°7, et toujours pas de résultat.
+
+Le test internet fait par IE indique que je n'ai pas de problème de connexion et que, à moins d'une erreur de frappe, je devrais pouvoir accéder au site...
+Testé par des iens google et jeu-virtuel.fr, tous les autres jeux s'ouvrent, 650 reste désespérément inaccessible.
+
+Par contre, effectivement, Windows se mat à jour automatiquement...
+Tu as une piste de réflexion là dessus Llashe85 ??
+
+--- #13 · msg218918 · Dim 01 Jui 2007, 22:38 · tientien57 (Mu-Karaho)
+Alors supprime tout ton dossier temporary internet files , cookies , les caches , les hitoriques !!!! Tu y arrivera un jour sinon si ça ne marche pas essaye de desinstaller IE7 et reinstalle le !!!
+
+--- #14 · msg218942 · Dim 01 Jui 2007, 22:58 · Flashe85 (Mokonahiné)
+[Citation de: lionnette le Dim 01 Jui 2007, 20:50]
+
+> Par contre, effectivement, Windows se mat à jour automatiquement...
+> Tu as une piste de réflexion là dessus Llashe85 ??
+
+euh non pas spécialement (je suis plutôt experte linux) mais des fois, windows met des trucs à jour qui peuvent poser problème par la suite
+
+sinon, autre possibilité: as tu essayé de désactiver ton pare feu ou ton antivirus juste pour tester? (pense à les remettre après)
+
+ou encore, tu peux faire le test suivant. tu fais un ping sur l'adresse du jeu (193.189.147.31). la manière est décrite ici [http://www.lixium.fr/support/ping/], voir si vous arrivez bien à contacter le site de 650km
+
+--- #15 · msg220791 · Jeu 05 Jui 2007, 10:16 · lionnette (Inahoderi)
+De manière totalement inexpliquée et inexplicable le jeu remarche depuis hier via IE et Mozilla...
+Aucun de nous n'a rien fait à son ordi simplement, comme chaque jour, testé l'adresse... et bingo...
+
+Encore un mystère de l'informatique...
+Merci à ceux qui ont pris du temps pour me répondre...
+Lionnette
+
+--- #16 · msg220800 · Jeu 05 Jui 2007, 10:26 · Flashe85 (Mokonahiné)
+un cookie qui trainait et qui est arrivé à expiration peut être
+
+bah fallait le manger et puis c'est tout (ok je sors)

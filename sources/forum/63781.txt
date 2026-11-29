@@ -1,0 +1,1079 @@
+# [Bug] Gros problèmes d'affichage
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=63781.0
+messages: 153 (captures lues : 5)
+
+--- #0 · msg811470 · Dim 18 Avr 2010, 08:33 · wilson650 (Shaolanana)
+bonjour
+
+l'affichage ne permet de voir que les actions écrites alignées à gauche et des pub
+pas pratique pour jouer
+
+merci de votre aide
+
+Edit Marsue :
+
+~ Récap' Topic ~
+Bonjour,
+
+Tout le monde est malheureusement touché par ces soucis d'affichage et personne ne sait quand le jeu reviendra à la normale.
+
+Voici les interventions d'angelstar à ce sujet :
+
+[Citation de: Angelstar le Lun 19 Avr 2010, 03:43]
+
+> Bonsoir,
+
+> Désolé mais ce souci est lié à la maintenance de serveur chez notre hébergeur, indépendant de notre volonté j'espère que cela ne durera pas plus longtemps.
+
+> Je n'ai pas été prévenu de cette maintenance, je prends l'évènement comme vous tous
+
+[Citation de: Angelstar le Lun 19 Avr 2010, 23:38]
+
+> Bon je suis vraiment navré mais notre hebergeur (OVH) peine à faire un reboot du serveur... c'est la seule chose qu'il doivent faire et ils ne semble pas y mettre du leur, peut-être à causes des vacances...
+
+> Je les harcèlent jours et nuits pour qu'ils remettent le jeu en etat le plus vite possible, j'espère que demain sera de meilleur augure.
+
+> Merci de votre patience.
+
+[Citation de: Angelstar le Mar 20 Avr 2010, 17:50]
+
+> Boujour tout le monde,
+> Je viens de recevoir des informations techniques d'OVH, je vous en fais part :
+
+> []
+
+> > Bonjour,
+
+> > Veillez nous excuser pour la gêne occasionnée.
+> > Nous avons plusieurs machines compromises sur ce routeur qui génèrent des flux anormaux. Les réseaux xx.xx.xxx à xxx sont impactés.
+> > Un commentaire sera ajouté en cas de nouvelle.
+> > Merci pour votre compréhension.
+
+> > Cordialement
+
+> Donc clairement ils sont face à un problème qui impacte plusieurs serveur y compris celui de 650km et druidik, ils travaillent dessus depuis lundi et n'avancent pas très vite...
+> J'attends des nouvelles et je vous en fais part également.
+
+> Désolé pour la gêne occasionnée.
+
+En attendant, certains d'entre vous se débrouillent avec quelques astuces qu'ils ont gentiment partagés avec les autres, si ça vous intéresse voici les principales :
+
+[Citation de: Ouhlala le Dim 18 Avr 2010, 16:37]
+
+> pardon je n'etais peut être pas claire..
+
+> Une fois connecté = et sans changer d'onglet = taper dans la barre d'adresse une autre adresse (celle du forum ou n'importe laquelle en fait !celle là par ex : http://www.google.fr/
+
+> Une fois arrivé sur cette nouvelle page vous faites "page précédente" (avec la flèche du navigateur...) et là vous vous retrouverez sur votre page de jeux mais avec toutes les images et actions...
+
+> Par contre ça ne marche qu'avec le navigateur Firefox-Mozilla...pas avec Internet explorer
+
+> J'espère que c'est plus clair...
+
+[Citation de: koke le Lun 19 Avr 2010, 13:22]
+
+> Essai avec cette adresse (pour sortir du coma)
+
+> http://www.650km.com/jeu/sortir_coma.html
+
+[Citation de: Ouhlala le Lun 19 Avr 2010, 13:45]
+
+> pour les déplacements je t'ai mis comment te déplacer sur cette photo :
+
+> --> http://img1.imagilive.com/0410/Capturer.JPG
+
+> faut cliquer sur Nord, Sud, etc selon où tu veux aller
+
+> désolée pour la qualité de la capture ...
+
+[Citation de: nathgyver le Lun 19 Avr 2010, 13:57]
+
+> petit rappel des actions principales
+
+> Pour ceux qui sont inscrits à la cabane, si vous avez rempli la case "emplacement de votre campement en", il ne devrait pas être trop dur à retrouver en utilisant Nord-Ouest Nord Nord-Est Ouest Est Sud-Ouest Sud Sud-Est de la page jeu
+
+> http://www.650km.com/jeu/campement.html (il faut se trouver sur la case de son campement)
+> http://www.650km.com/jeu/inventaire.html
+> http://www.650km.com/jeu/artefacts.html
+> http://www.650km.com/jeu/equipement.html
+> http://www.650km.com/jeu/bidouilles.html
+> http://www.650km.com/jeu/outils.html
+> http://www.650km.com/jeu/fabrication.html
+> http://www.650km.com/jeu/objectifs.html
+
+> pour ceux qui ont faim ou soif, et qui ont des barres de céréales / bouteilles de thé :
+> http://www.650km.com/jeu/artefacts.html, utiliser une barre de céréales (une bouteille de thé)
+
+> pour ceux qui veulent manger de la viande :
+> http://www.650km.com/jeu/se_nourrir.html?viandes=x
+> x étant le nombre que vous voulez ingurgiter..., ça marche aussi en remplaçant viandes, par fruits, coquillages ou poissons.
+
+> pour ceux qui ont la santé dans les chaussettes :
+> http://www.650km.com/jeu/artefacts.html utiliser un pansement
+
+[Citation de: Psikopat le Lun 19 Avr 2010, 18:44]
+
+> Pour ceux qui veulent le lien pour changer de niveau :
+
+> []
+
+> > http://www.650km.com/jeu/niveau_suivant.html
+
+[Citation de: Psikopat le Lun 19 Avr 2010, 23:06]
+
+> L'avantage c'est que j'ai le lien pour sortir de pause :
+
+> http://www.650km.com/jeu/options.html?action=sortirPause
+
+Merci de rester courtois, même si nous comprenons que cette situation est gênante, ça ne sert à rien de s'énerver et d'être méprisant, il faut juste malheureusement prendre son mal en patience. Profitez-en pour vous divertir sur le forum !
+
+PS : pour ceux qui se demandent pourquoi seules les pubs sont affichées, c'est normal c'est l'hébergeur de 650km qui est en rade, les pubs étant hébergées ailleurs, elles s'affichent donc sans soucis.
+
+~ En attendant... ~
+
+Vous êtes nombreux à découvrir le forum malheureusement quand il y a un gros problème sur le jeu. C'est dommage car la FAQ et la section BUGS sont loin d'être les plus marrantes...
+
+Pour découvrir le forum et passer le temps en attendant le retour à la normale du jeu, voici quelques pistes à explorer :
+
+► Arbre à singes [http://forum.650km.com/index.php?board=25.0] : vous y trouverez plein de petits jeux qui ne demande souvent pas de suivi particulier ni d'investissement trop lourd. Bref de quoi se divertir et passer le temps en toute simplicité !
+
+► Le feu de camp [http://forum.650km.com/index.php?board=4.0] : c'est là où on discute de tout et de rien, on floode, on s'échange des vidéos marrantes, des blagues, etc...
+
+► Le site de crash [http://forum.650km.com/index.php?board=6.0] : ici nous discutons des nouveautés (ou autres) du jeu.
+
+► Sections iliennes [http://forum.650km.com/index.php?action=collapse;c=6;sa=collapse;#6] : vous découvrirez là bas la vie de chaque île, des jeux, des histoires, etc...
+
+► Les moaïs [http://forum.650km.com/index.php?board=31.0] : venez visiter les nombreuses galeries d'art de nos forumeurs et pourquoi pas créer vous même votre propre galerie !
+
+► La bibliothèque [http://forum.650km.com/index.php?board=10.0] : eh oui même sur une île déserte nous avons notre propre bibliothèque ! Venez lire les nombreux ouvrages qui ne demandent que ça. Vous pouvez également écrire votre propre roman !
+
+Merci pour votre patience !
+
+--- #1 · msg811471 · Dim 18 Avr 2010, 08:46 · Siryanne
+Moi je n'ai pu gratter aucun ticket, et mon 2ème perso qui est dans le coma ne peut pas se réveiller, le lien d'image ne se charge pas!
+Donc je ne sais pas si ça vient de ma connexion ou s'il y a un problème ce matin...
+
+--- #2 · msg811472 · Dim 18 Avr 2010, 08:47 · kalimalice (Shaolanana)
+moi rien du tout un bel écran blanc avec quelques pubs
+
+--- #3 · msg811473 · Dim 18 Avr 2010, 08:49 · globulon
+Globulon sur Shaolan
+bonjour à tous!
+Même soucis que wilson650!
+
+--- #4 · msg811474 · Dim 18 Avr 2010, 08:50 · dudulle7
+bonjour
+impossible de jouer probleme d'affichage egalement.Je suis allée sur mon profil pour réparer mais pas de probléme reconnu .
+A L'AIDEEEEEEEEEE
+
+--- #5 · msg811475 · Dim 18 Avr 2010, 08:55 · mimi-25 (Shaolanana)
+Effectivement même problème qu'il y a quelques mois. C'est jouable mais pas pratique. Vivement que tout rentre en ordre ...
+
+--- #6 · msg811477 · Dim 18 Avr 2010, 09:04 · tet2rat (Shaolanana)
+Bonjour,
+meme problème que tout le monde...
+qui qui va bosser le dimanche
+merci d'avance pour la resolution de probleme
+
+--- #7 · msg811478 · Dim 18 Avr 2010, 09:17 · marilyn30 (Inahoderi)
+Bonjour,
+
+page blanche également, impossible de jouer
+
+--- #8 · msg811484 · Dim 18 Avr 2010, 09:28 · Robinson.Nad (Shaolanana - 1 averto : insultes + remise en cause de la modération)
+Même problème que mes camarades.
+Heureusement il fait beau vais pouvoir flâner dehors ce dimanche.
+
+--- #9 · msg811485 · Dim 18 Avr 2010, 09:30 · adalia7 (Inahoderi)
+c'est quand même jouable un minimum en déroulant l'écran pour trouver les actions voulues, et en cliquant sur les mots.
+
+- Par exemple en cliquant sur "ramasser des feuilles" pour au moins ne pas gaspiller l'énergie (tout en profitant de l'évent
+
+- les résultats des actions s'affichent si on cherche bien, de même que le pourcentage d'énergie, etc
+
+- en cliquant sur "sud", "nord-est", etc... on arrive à se déplacer
+
+Donc on n'est pas complètement au point mort, patientons
+
+--- #10 · msg811496 · Dim 18 Avr 2010, 10:17 · Lenaelle (Shaolanana)
+Bonjour !
+
+Même problème
+
+Je peux me connecter mais impossible de jouer.
+
+--- #11 · msg811503 · Dim 18 Avr 2010, 10:34 · marvelgoug (Shaolanom)
+[Citation de: adalia7 le Dim 18 Avr 2010, 09:30]
+
+> c'est quand même jouable un minimum en déroulant l'écran pour trouver les actions voulues, et en cliquant sur les mots
+
++1
+
+mais la plupart ont dû faire un coma en voyant la page blanche...c'est pour ça qu'ils n'ont pas pu faire défiler la page
+
+--- #12 · msg811508 · Dim 18 Avr 2010, 10:42 · adalia7 (Inahoderi)
+On arrive à naviguer plus ou moins bien en remplaçant dans la barre d'adresse le mot "jouer" par : "artefacts" "inventaire " "equipement" ... comme ça:
+
+http://www.650km.com/jeu/artefacts.html
+
+j'ai pas trouvé comment avaler la viande, alors j'évite les comas avec les pansements
+
+--- #13 · msg811514 · Dim 18 Avr 2010, 11:24 · lechene (Shaolanom)
+, gloups, impossible de jouer, toutes les actions sont à gauche
+Je suis vraiment un Robinson sans slip, perdu sur mon île, et sans aucun repère
+
+--- #14 · msg811518 · Dim 18 Avr 2010, 11:42 · adalia7 (Inahoderi)
+un peu de débrouillardise !!
+
+les actions sont cliquables, on arrive quand même à jouer, lis mes posts précédents.
+
+bon d'accord c'est pas pratique et il fait beau dehors
+
+--- #15 · msg811521 · Dim 18 Avr 2010, 11:46 · cenorme
+pareil depuis déja un bout de temps,il y a de nombreux problemes d'affichage,il faut attendre de nombreuses secondes pour qu'une page arrive et des qu'elle arrive il te manque des trucs sur cette page(sauf la pub qui est bien présente).
+trop de pub tue le jeu,ça énerve un peu qu'une simple action pour la valider il faut dix fois plus de temps pour la faire.
+
+--- #16 · msg811522 · Dim 18 Avr 2010, 11:51 · lechene (Shaolanom)
+Merci adalia7 , tu as raison; il fait très beau dehors, çà va me faire du bien , en attendant que ce problème soit résolu
+
+--- #17 · msg811524 · Dim 18 Avr 2010, 12:01 · Semag
+Pareil...
+J'imagine que c'est le site media.650km.com qui est down, lui qui contient tout les graphismes...
+
+--- #18 · msg811528 · Dim 18 Avr 2010, 12:04 · jumbo3
+pareil que tout le monde
+on arrive un minimum à jouer mais c'est pas le top
+par contre, vous arrivez à vous déplacer?
+
+--- #19 · msg811530 · Dim 18 Avr 2010, 12:04 · josiezig
+[Citation de: adalia7 le Dim 18 Avr 2010, 09:30]
+
+> c'est quand même jouable un minimum en déroulant l'écran pour trouver les actions voulues, et en cliquant sur les mots.
+
+> - Par exemple en cliquant sur "ramasser des feuilles" pour au moins ne pas gaspiller l'énergie (tout en profitant de l'évent
+
+> - les résultats des actions s'affichent si on cherche bien, de même que le pourcentage d'énergie, etc
+
+> - en cliquant sur "sud", "nord-est", etc... on arrive à se déplacer
+
+> Donc on n'est pas complètement au point mort, patientons
+
+Chez moi, les cases action n'ont pas de légende, sauf la 1e pour la chasse. En tatonnant, j'ai trouver que c'était la 2e qui permettait de ramasser des feuilles
+
+--- #20 · msg811531 · Dim 18 Avr 2010, 12:07 · Annonyme
+En effet, c'est jouable, à condition de recourir aux trucs donnés ci-dessus... Merci !
+
+--- #21 · msg811533 · Dim 18 Avr 2010, 12:11 · Ouhlala (Shaolanana)
+Et si vous voulez aller sur le campement il faut _une fois connecté_ remplacer dans la barre d'adresse le mot "jouer" par "campement" et comme ça on peut faire sa sieste et autres actions du campement
+
+ça tombe toujours le week end ce genre de soucis...ils vont surement régler ce problème rapidement
+
+--- #22 · msg811535 · Dim 18 Avr 2010, 12:13 · jumbo3
+ok merci j'avais pas vu pour les déplacements !
+
+--- #23 · msg811537 · Dim 18 Avr 2010, 12:15 · Siryanne
+Bon je comprends pas, avec mon premier perso tout marche sans problème, j'ai pas du tout les problèmes dont vous parlez par contre mon deuxième n'a toujours pas le lien pour se réveiller de son coma...
+
+--- #24 · msg811538 · Dim 18 Avr 2010, 12:19 · kalimalice (Shaolanana)
+avec une page comme cela je vois pas trop ce que je peux faire
+
+http://yfrog.com/bg650kmsp
+
+--- #25 · msg811541 · Dim 18 Avr 2010, 12:28 · Ouhlala (Shaolanana)
+@Siryanne =C'est curieux ça...ta page s'affiche normalement Siryanne ? Enfin tant mieux pour toi
+Pour le coma l'image n'est plus là mais tu devrais avoir un texte ou une phrase sur lequel en cliquant tu pourras sortir du coma...ou sinon essaye peut être de cliquer sur "jouer" ?
+Quelqu'un d'autre aura peut être plus de précisions à te donner ...
+
+@kalimalice : ta est comme la notre = en fait les actions sont toujours disponibles mais disposées sous forme de liste
+Tu peux en cliquant sur les mots ou photos correspondants faire les actions que tu souhaites.... en relisant les postes précédents tu trouveras des explications et astuces
+
+--- #26 · msg811542 · Dim 18 Avr 2010, 12:31 · adalia7 (Inahoderi)
+[Citation de: kalimalice le Dim 18 Avr 2010, 12:19]
+
+> avec une page comme cela je vois pas trop ce que je peux faire
+
+> http://yfrog.com/bg650kmsp
+
+Il faut dérouler ta page plus bas : tout y est ou presque mais aligné sur la gauche et sur une grande longueur : descends !
+
+--- #27 · msg811548 · Dim 18 Avr 2010, 12:45 · wilson650 (Shaolanana)
+essaie sur
+
+http://www.650km.com/jeu/jouer.html
+
+--- #28 · msg811590 · Dim 18 Avr 2010, 14:04 · aelis (Shaolanana)
+pareil pour moi
+pub et menu coté gauche mais sinon page blanche
+
+--- #29 · msg811593 · Dim 18 Avr 2010, 14:10 · Ouhlala (Shaolanana)
+[Citation de: adalia7 le Dim 18 Avr 2010, 12:31]
+
+> [Citation de: kalimalice le Dim 18 Avr 2010, 12:19]
+
+> > avec une page comme cela je vois pas trop ce que je peux faire
+
+> > http://yfrog.com/bg650kmsp
+
+> Il faut dérouler ta page plus bas : tout y est ou presque mais aligné sur la gauche et sur une grande longueur : descends !
+
+Je te conseille de lire les précédents messages Aelis, il y a quand même moyen de jouer...
+
+--- #30 · msg811601 · Dim 18 Avr 2010, 14:22 · kalimalice (Shaolanana)
+j'ai déroulé la page et j'ai pu ramasser des feuilles mieux que rien merci
+
+--- #31 · msg811603 · Dim 18 Avr 2010, 14:26 · prairie
+Sur Mozilla, j'ai trouvé un truc pour afficher a peu pres normalement ( ma barre d'hygiene affiche 0 mais bien comptabilisée à 75) il faut aller sur un autre site quelconque sur le même onglet et revenir en arriere (reculer d'une page) et là nickel!
+
+--- #32 · msg811608 · Dim 18 Avr 2010, 14:36 · Ouhlala (Shaolanana)
+Oui j'ai pu faire ça aussi mais faut le faire à chaque action... en tout cas bonne astuce
+
+--- #33 · msg811612 · Dim 18 Avr 2010, 14:53 · Falbalala
+pour ma part, je sens le coma proche... je suis affamée et je ne trouve aucun endroit pour manger
+pas grave... en attendant, ç arrive et ça n'est pas la fin (faim ) du monde même si j'adore ce jeu, une journée sans ne va pas me tuer
+
+--- #34 · msg811613 · Dim 18 Avr 2010, 15:03 · prairie
+Falbala, essaie mon truc tu auras peut être accès a ta nourriture
+
+--- #35 · msg811615 · Dim 18 Avr 2010, 15:07 · Otakumad (Shaolanom)
+Le jeu reste "jouable". Pour ma part j'arrive tout de même à faire mes actions, il suffi de repéré où sont les bons liens^^
+
+--- #36 · msg811623 · Dim 18 Avr 2010, 15:32 · kruggs
+Semag oui, toutes les images et css sont stocker sur ( surment une vm ou vhost ) media.* et il est out donc rien ne charge lol
+Apres pour jouer, comme le dit certain, c'est chiant, mais fesable, avec la souris vous mattez les liens en bas de notre navigateur voir ou cela mene, sinon cliker et observer ou pour les plus ardu regarder le code source et cliker en fct de
+
+--- #37 · msg811626 · Dim 18 Avr 2010, 15:48 · lynxattentive2
+Comment faire pour leur donner des fruits, je peux inscrire combien je veux en donner mais pas valider mon action?
+
+--- #38 · msg811633 · Dim 18 Avr 2010, 16:01 · Ouhlala (Shaolanana)
+Le truc de Prairie peut t'aider :
+
+Si tu utilises Firefox (mozilla) = tu te connectes normalement, puis sans te déconnecter tu "charges" une autre page quelconque (le forum par exemple), et tu cliques sur la flèche (page précédente) = là tu retrouveras ta page de jeu normale avec toutes les icones et tu pourras donc te nourrir
+
+--- #39 · msg811658 · Dim 18 Avr 2010, 16:23 · Lenaelle (Shaolanana)
+[Citation de: Ouhlala le Dim 18 Avr 2010, 16:01]
+
+> Le truc de Prairie peut t'aider :
+
+> Si tu utilises Firefox (mozilla) = tu te connectes normalement, puis sans te déconnecter tu "charges" une autre page quelconque (le forum par exemple), et tu cliques sur la flèche (page précédente) = là tu retrouveras ta page de jeu normale avec toutes les icones et tu pourras donc te nourrir
+
+Euh ... ça marche pas chez moi ce que tu dis.
+
+car je vois bien "forum" avant que je me connecte mais dès que je me connecte je ne vois plus "forum"
+
+et j'ai page blanche pour le jeu ... Impossible de jouer.
+
+--- #40 · msg811667 · Dim 18 Avr 2010, 16:33 · chantal13 (Inahoderi)
+MOI PAREIL
+
+--- #41 · msg811669 · Dim 18 Avr 2010, 16:37 · Ouhlala (Shaolanana)
+pardon je n'etais peut être pas claire..
+
+Une fois connecté = et sans changer d'onglet = taper dans la barre d'adresse une autre adresse (celle du forum ou n'importe laquelle en fait !celle là par ex : http://www.google.fr/
+
+Une fois arrivé sur cette nouvelle page vous faites "page précédente" (avec la flèche du navigateur...) et là vous vous retrouverez sur votre page de jeux mais avec toutes les images et actions...
+
+Par contre ça ne marche qu'avec le navigateur Firefox-Mozilla...pas avec Internet explorer
+
+J'espère que c'est plus clair...
+
+--- #42 · msg811676 · Dim 18 Avr 2010, 16:43 · Ryuzaki (Inahoori)
+[Citation de: Ouhlala le Dim 18 Avr 2010, 16:37]
+
+> pardon je n'etais peut être pas claire..
+
+> Une fois connecté = et sans changer d'onglet = taper dans la barre d'adresse une autre adresse (celle du forum ou n'importe laquelle en fait !celle là par ex : http://www.google.fr/
+
+> Une fois arrivé sur cette nouvelle page vous faites "page précédente" (avec la flèche du navigateur...) et là vous vous retrouverez sur votre page de jeux mais avec toutes les images et actions...
+
+> Par contre ça ne marche qu'avec le navigateur Firefox-Mozilla...pas avec Internet explorer
+
+> J'espère que c'est plus clair...
+
+Hum ma page se recharge quand meme et du coup j'ai l'affichage moisi
+
+--- #43 · msg811679 · Dim 18 Avr 2010, 16:45 · morganeavalon
+bon la ça commence a m'énervé depuis hier soir il y as çe problème impossible de jouer écran blanc j'ai vider la cache fait le cleaner essayé plusieurs navigateur fait un outil de correction du compte donc ça serais sympa que le problème soit régler le plus rapidement
+
+ps:
+pour mettre des pub qui font buger l'ordi la ont le fait
+pour mettre des objet hors de prix a la boutique la ont le fait
+mais pour régler des bug important plus personnes!!!!!!!!
+
+--- #44 · msg811683 · Dim 18 Avr 2010, 16:52 · Triton (Modérateur)
+heu merci de te calmer. Le soleil brille, les oiseaux chantent et si vous alliez vous balader pendant qu'il y a ces soucis? Le jeu n'est pas un concours et le temps non joué n'influence pas votre évolution.
+Les publicités ne sont pas choisies pas Omegames mais par la régie de pub. S'ils font des changements durant le weekend vous comprendrez qu'il est difficile d'obtenir quelqu'un pour réparer ça rapidement.
+Merci de votre compréhension.
+
+--- #45 · msg811693 · Dim 18 Avr 2010, 17:25 · VampireCaro
+Si c'était un jeu payant on pourrait se plaindre, mais là, un jour sans jouer c'est pas la mort.......
+Le coma, oui, peut-être en revanche.
+Je constate le problème aussi, mais je suis détendue......
+
+--- #46 · msg811694 · Dim 18 Avr 2010, 17:31 · TjP
+Dsl mais moi aussi je ne comprends pas
+
+Les bugs sont de plus en plus nombreux (comme la pub d'ailleurs), on nous demande de voter tous les jours pour obtenir de pseudos récompenses (puisqu'on n'y arrive presque jamais) et il faut payer pour avoir des avantages qui, par exemple, peuvent être perdus illico presto dans les ruines (Salle des flaques de boue et graines de guarana --> vous jetez 2 graines dans une flaque de boue, vous en récupérez 1 )
+
+Donc, il y en a un peu assez d'entendre tout le temps les modos dire: prenez votre mal en patience, on n'y peut rien. On aimerait plutôt être soutenu par vous auprès de Omegames et bénéficier de quelques compensations justement méritées.
+
+Enfin, ceci n'est que mon avis.
+
+--- #47 · msg811695 · Dim 18 Avr 2010, 17:37 · djudjunouv (Shaolanom)
+650 Km bug un truc de geudin !
+
+le fond est blanc et tout les boutons utilisable sont écrit en bleu ce qui empêche plus ou moins de jouer car des boutons ne s'affiche pas !!!
+
+(je suis plutôt détendu du fait que l'on m'a internet après avoir exploser mon PC a la dynamite et couru a poil dans la rue en hurlant )
+
+mais sinon a part sa je suis détendu ++ les gent(bon) (elle est bien bonne)
+
+--- #48 · msg811696 · Dim 18 Avr 2010, 17:43 · lynxattentive2
+ryuzaki,merci pour ton truc mais comme tu le dis si bien, je suis avec internet explorer, alors je suis pas plus avancer pour nourrir mes survivants
+
+--- #49 · msg811700 · Dim 18 Avr 2010, 17:53 · beabea (Shaolanana)
+[Citation de: TjP le Dim 18 Avr 2010, 17:31]
+
+> Dsl mais moi aussi je ne comprends pas
+
+> Les bugs sont de plus en plus nombreux (comme la pub d'ailleurs), on nous demande de voter tous les jours pour obtenir de pseudos récompenses (puisqu'on n'y arrive presque jamais) et il faut payer pour avoir des avantages qui, par exemple, peuvent être perdus illico presto dans les ruines (Salle des flaques de boue et graines de guarana --> vous jetez 2 graines dans une flaque de boue, vous en récupérez 1 )
+
+> Donc, il y en a un peu assez d'entendre tout le temps les modos dire: prenez votre mal en patience, on n'y peut rien. On aimerait plutôt être soutenu par vous auprès de Omegames et bénéficier de quelques compensations justement méritées.
+
+> Enfin, ceci n'est que mon avis.
+
+y en a quand meme qui pretendent beaucoup pour le peu qu'ils donnent... la critique negative n'est jamais constructive... t'as l'air d'un syndicaliste là
+
+--- #50 · msg811702 · Dim 18 Avr 2010, 17:55 · Triton (Modérateur)
+on va pas se lancer dans un débat, ce n'est qu'un jeu, pas la peine de s'exciter que l'on ait un avis ou un autre.
+D'où mon conseil: respirez profondément et profitez du soleil.
+
+--- #51 · msg811703 · Dim 18 Avr 2010, 17:56 · tijean (Mu-Karaho)
+Salut a tous,
+Pareil que vampirecaro.
+En espérant que ca ira mieux demain.
+
+--- #52 · msg811706 · Dim 18 Avr 2010, 18:04 · choupinett63 (Mokonahiné)
+Même problème que les autres. Le + de la ceuillette des feuilles va t elle être prolonger?
+
+--- #53 · msg811708 · Dim 18 Avr 2010, 18:07 · Triton (Modérateur)
+aucune idée...Angel nous le dira sans doute demain
+
+--- #54 · msg811760 · Dim 18 Avr 2010, 19:00 · Falbalala
+rho, faisons la ronde des câlins plutôt que de râler!
+sophie, merci pour ton truc ça a marché et j'ai pu manger
+et je pense sans aucun soucis que les créateurs du site sauront se faire pardonner ce soucis
+puis bon, c''est le week end... les modés du site ont une vie! et les pubs tout aussi pénibles soient elles font que le site est à 80% gratuit, pensez-y
+et puis , le week end, on profite! on sort!
+
+--- #55 · msg811765 · Dim 18 Avr 2010, 19:05 · kath19
+C'est pas grave on a pu profiter du soleil au lieu d'être collé au moniteur du PC ça peut avoir du bon de temps en temps.
+
+--- #56 · msg811767 · Dim 18 Avr 2010, 19:09 · TjP
+[Citation de: beabea le Dim 18 Avr 2010, 17:53]
+
+> [Citation de: TjP le Dim 18 Avr 2010, 17:31]
+
+> > Dsl mais moi aussi je ne comprends pas
+
+> > Les bugs sont de plus en plus nombreux (comme la pub d'ailleurs), on nous demande de voter tous les jours pour obtenir de pseudos récompenses (puisqu'on n'y arrive presque jamais) et il faut payer pour avoir des avantages qui, par exemple, peuvent être perdus illico presto dans les ruines (Salle des flaques de boue et graines de guarana --> vous jetez 2 graines dans une flaque de boue, vous en récupérez 1 )
+
+> > Donc, il y en a un peu assez d'entendre tout le temps les modos dire: prenez votre mal en patience, on n'y peut rien. On aimerait plutôt être soutenu par vous auprès de Omegames et bénéficier de quelques compensations justement méritées.
+
+> > Enfin, ceci n'est que mon avis.
+
+> y en a quand meme qui pretendent beaucoup pour le peu qu'ils donnent... la critique négative n'est jamais constructive... t'as l'air d'un syndicaliste là
+
+C'est sûr qu'il vaut mieux se protéger devant le: "Nous n'y sommes pour rien"
+ça c'est très constructif
+
+Quant au syndicaliste, je vais être d'après tes dires le 1er patron syndiqué
+Et là aussi je pourrais te rétorquer ce que tu viens de décrier une phrase au dessus mais je vais m'en arrêter là.
+
+--- #57 · msg811773 · Dim 18 Avr 2010, 19:26 · Ryuzaki (Inahoori)
+....Sinon personne n'a une astuce pour manger ?
+Le mien va bientôt mourir de faim alors qu'il a plein de nourriture en stock....il doit sacrement baver devant le pauvre
+
+--- #58 · msg811785 · Dim 18 Avr 2010, 19:39 · josiezig
+[Citation de: kruggs le Dim 18 Avr 2010, 15:32]
+
+> ou pour les plus ardu regarder le code source et cliker en fct de
+
+"en fact de" -> qq1 peut me traduire ca, svp?
+
+--- #59 · msg811794 · Dim 18 Avr 2010, 19:45 · adalia7 (Inahoderi)
+[Citation de: Ryuzaki le Dim 18 Avr 2010, 19:26]
+
+> ....Sinon personne n'a une astuce pour manger ?
+> Le mien va bientôt mourir de faim alors qu'il a plein de nourriture en stock....il doit sacrement baver devant le pauvre
+
+essaie l'artefact pansement, ça redonne la santé comme la viande.
+
+--- #60 · msg811795 · Dim 18 Avr 2010, 19:46 · Triton (Modérateur)
+[Citation de: josiezig le Dim 18 Avr 2010, 19:39]
+
+> "en fact de" -> qq1 peut me traduire ca, svp?
+
+en fct de = en fonction de.
+
+--- #61 · msg811806 · Dim 18 Avr 2010, 20:05 · Elz (Inahoderi)
+Est ce que quelqu'un a réussi à faire sa sieste ? J'arrive à accéder à mon campement mais je trouve pas le lien. Y'a une solution ?
+
+Edit : Je précise ; ça marche pas chez moi le retour-arrière, ça rafraichit la page quand même.
+
+--- #62 · msg811808 · Dim 18 Avr 2010, 20:06 · Ouhlala (Shaolanana)
+Oui j'ai réussi .... mais je suis sur FF et j'ai la BAM installée c'est peut être pour ça
+
+--- #63 · msg811810 · Dim 18 Avr 2010, 20:09 · Elz (Inahoderi)
+Ah bizarre, moi aussi je suis sous Firefox avec la BAM. Je vais regarder le code source de la page pour voir si je trouve quelque chose.
+
+--- #64 · msg811812 · Dim 18 Avr 2010, 20:14 · Ouhlala (Shaolanana)
+Alors si tu as la BAM tu devrais l'avoir en bas avec le rectangle 'lancer toutes les actions"
+
+Mais tu es bien sur cette page ? http://www.650km.com/jeu/campement.html
+
+--- #65 · msg811814 · Dim 18 Avr 2010, 20:17 · Elz (Inahoderi)
+J'ai rien dit, je viens de faire toutes mes actions grâce à la BAM.
+J'étais pas dans mon campement, donc évidemment ça marche moins bien Sans les images, je m'en suis pas rendu compte !
+
+--- #66 · msg811815 · Dim 18 Avr 2010, 20:18 · Ouhlala (Shaolanana)
+oui c'est sûr que tu pouvais toujours chercher ton hamac
+
+--- #67 · msg811817 · Dim 18 Avr 2010, 20:26 · caCtus (Modératrice)
+[Citation de: TjP le Dim 18 Avr 2010, 19:09]
+
+> C'est sûr qu'il vaut mieux se protéger devant le: "Nous n'y sommes pour rien"
+> ça c'est très constructif
+
+1° Les modérateurs n'y sont pour rien, nous ne sommes pas développeurs du jeu.
+
+2° Tout ce qui vous a été demandé ici, c'est de calmer vos ardeurs.
+
+3° Le prochain qui vient râler ici pour autre chose que ce bug (ah au passage, toi, joueur impatient qui ne me liras pas, on sait que toi aussi, tu es touché par le bug), ou qui le fera d'une manière irrespectueuse envers les développeurs, modérateurs, ou autres joueurs, ne serait-ce qu'un smiley qui ne me convient pas, il en paiera le prix.
+
+4° Si vous avez un problème avec les propos ou les décisions des modérateurs, merci de leur en faire part par MP.
+
+--- #68 · msg811825 · Dim 18 Avr 2010, 20:38 · dine72 (Phi-Karaho)
+coucou tout le monde
+BAM, ca veut dire quoi deja? Merci
+
+--- #69 · msg811827 · Dim 18 Avr 2010, 20:42 · Yobinou
+[Citation de: dine72 le Dim 18 Avr 2010, 20:38]
+
+> coucou tout le monde
+> BAM, ca veut dire quoi deja? Merci
+
+Boite à malice
+
+--- #70 · msg811828 · Dim 18 Avr 2010, 20:42 · caCtus (Modératrice)
+Il s'agit de la Boîte à Malices, un script qui ajoute quelques fonctions aux jeu, pour le rendre plus pratique. Les infos ICI [http://forum.650km.com/index.php?topic=56590.0].
+
+--- #71 · msg811831 · Dim 18 Avr 2010, 20:46 · Shogoki
+[Citation de: caCtus le Dim 18 Avr 2010, 20:26]
+
+> 3° Le prochain qui vient râler ici pour autre chose que ce bug (ah au passage, toi, joueur impatient qui ne me liras pas, on sait que toi aussi, tu es touché par le bug), ou qui le fera d'une manière irrespectueuse envers les développeurs, modérateurs, ou autres joueurs, ne serait-ce qu'un smiley qui ne me convient pas, il en paiera le prix.
+
+En fait , je pense que l'aspect désagréable est plus destinés aux Ô combien lourdingues commentaires vu revus lu relus revulu et velus : Du calm lol c kn jeu sérieu / La critique négative ça sert a rien (ah bon ? c'est aussi logique que faire du binaire sans 0 ...) , evidemment les modérateurs n'y sont pour rien (encore qu'un massage des pieds détendrait). La seule diffèrence réside dans le fait qu'a mon avis , les joueurs payant ont un tantinnet plus le droit a la plainte (pas confondre avec aggression stupide non plus , hein) que les joueurs non payants.
+
+Enfin quoi qu'il en soit, ca doit pas être difficile de dissocier les comptes payants des comptes non payants et leur offrir 2 ou 3 graines nan? (j'précise que je n'en fais pas parti).
+
+Bonne continuation.
+
+--- #72 · msg811833 · Dim 18 Avr 2010, 20:48 · Triton (Modérateur)
+surtout que même payant, les graines ne sont pas utilisées durant les problèmes de jeu. Il n'y a pas d'abonnement donc pas de perte d'argent avec le temps passé sans jeu. Seuls peut être les propriétaires du nouvel arbre à Guarana pourraient râler s'ils n'arrivent pas à obtenir leur graine journalière.
+
+--- #73 · msg811835 · Dim 18 Avr 2010, 20:49 · dine72 (Phi-Karaho)
+Merci, finalement j'ai réussi à aller dans mon campement sur IE avec le lien du campement...
+
+Je vais voir si ça marche pour mes 2 autres pseudos...
+
+--- #74 · msg811938 · Dim 18 Avr 2010, 21:45 · Nimirel (Shaolanana)
+Bonsoir,
+
+C'est tout à fait jouable
+
+J'ai réussi à sortir du coma,en cliquant sur la barre verticale bleue en dessous de : vous pouvez à présent sortir du coma.
+
+--- #75 · msg811952 · Dim 18 Avr 2010, 21:54 · Drius (Mu-Karaho)
+On peux constater que quoi qu'il advienne, la pub marche parfaitement.
+
+--- #76 · msg811959 · Dim 18 Avr 2010, 21:58 · dine72 (Phi-Karaho)
+Pour répondre à certains, j'ai réussi à faire toutes mes actions dans le campement et mes demandes de troc (y en a meme une qui a déjà eu sa réponse) et ce, pour trois pseudos et sur IE
+
+donc c'est faisable même si je reconnais que c'est plus agréable dans les conditions normales
+
+Est ce que quelqu'un se rappelle l'adresse http://....... pour la fabrication des bidouilles et autres? Merci
+
+Dslée, j'ai trouvé : fabrication tout simplement
+
+--- #77 · msg811974 · Dim 18 Avr 2010, 22:07 · Ouhlala (Shaolanana)
+c'est celle là Dine : http://www.650km.com/jeu/fabrication.html
+
+--- #78 · msg811977 · Dim 18 Avr 2010, 22:08 · dine72 (Phi-Karaho)
+Merci Ouhlala
+
+--- #79 · msg812049 · Dim 18 Avr 2010, 22:43 · whitespirite
+bonsoir,
+je viens de m'inscrire depuis hier !! lol
+pour un debut de jeu c'est sympa
+espere que mon robinson va pas mourrir de faim et de soif en plus il va puer a 100m
+va t'il y avoir de la part des développeurs une remise a jour sur la santé robinson ?
+j'ai essayé tous les truc ca marche pas chez moi
+bonne nuit a tous et demain sera un nouveau jour
+
+--- #80 · msg812057 · Dim 18 Avr 2010, 22:46 · Triton (Modérateur)
+si tu veux commencer à 100% tu peux aussi supprimer ton compte et te résincrire
+mais sinon, même si tes caractéristiques sont très basses ce n'est pas un réel problème non plus
+
+--- #81 · msg812065 · Dim 18 Avr 2010, 22:49 · Otakumad (Shaolanom)
+Pour les graines il y aura surement un remboursement^^ néanmoins cela m'étonnerait que les développeurs bossent le dimanche... Une simple attente est demandé sachant que le jeu est un minimum jouable. Difficilement certes mais plusieurs actions peuvent être faites.
+
+--- #82 · msg812080 · Dim 18 Avr 2010, 22:55 · dine72 (Phi-Karaho)
+Comme je l'ai dit plus haut,
+
+et je précise que je ne suis pas une douée de l'informatique, et que je suis sous Internet Explorer
+
+J'ai fait toutes mes actions du campement et hors campement en ayant perdu aucune énergie; j'ai meme pu faire mes demandes de trocs...
+
+et pour 3 persos...
+
+--- #83 · msg812096 · Dim 18 Avr 2010, 23:04 · Ouhlala (Shaolanana)
+Pareil que ma voisine du dessus ! ...faut croire qu'en fait on est très douées
+
+--- #84 · msg812104 · Dim 18 Avr 2010, 23:08 · dine72 (Phi-Karaho)
+Ca doit être ça
+
+--- #85 · msg812132 · Dim 18 Avr 2010, 23:56 · josiezig
+[Citation de: Drius le Dim 18 Avr 2010, 21:54]
+
+> On peux constater que quoi qu'il advienne, la pub marche parfaitement.
+
+Oh que oui
+
+--- #86 · msg812141 · Lun 19 Avr 2010, 00:23 · survivor76 (Inahoderi)
+Survivor76 sur Inaho;
+
+J'ai visiblement le même problème que tout le monde!
+
+Bon courage à l'équipe!
+
+--- #87 · msg812145 · Lun 19 Avr 2010, 00:40 · Abra
+Mince moi qui pestait contre mon ordinateur qui faisait encore tout bugguer...
+Je vais devoir m'excuser
+
+En tout cas moi ce que j'en dis c'est que ça met un peu de challenge dans la gestion de la cueillette de feuilles... ça change un peu que de cliquer sur un bouton qui a une tête de feuilles.
+Enfin je dois être la seule que ça fait marrer...
+
+*sort*
+
+Et oubliez pas de rester zen les gens, tout n'est pas cassé !
+
+--- #88 · msg812148 · Lun 19 Avr 2010, 00:43 · Ouhlala (Shaolanana)
+Abra ... c'est vrai que ça romp la monotonie au moins.
+
+Et puis surement que dans la journée de demain ils trouveront le "bug" ... en tout cas merci à la BAM ça facilite bien les actions
+
+--- #89 · msg812186 · Lun 19 Avr 2010, 03:43 · Angelstar (Grand stratéguerre de l'archipel)
+bonsoir,
+désolé mais ce souci est lié à la maintenance de serveur chez notre hébergeur, indépendant de notre volonté j'espère que cela ne durera pas plus longtemps.
+
+Je n'ai pas été prévenu de cette maintenance, je prends l'évènement comme vous tous
+
+--- #90 · msg812201 · Lun 19 Avr 2010, 07:25 · bobodu64
+moi de meme pages blanche impossible de jouer et de faire qoi ce soit
+
+--- #91 · msg812208 · Lun 19 Avr 2010, 09:04 · celynejust (Shaolanana)
+[Citation de: kalimalice le Dim 18 Avr 2010, 08:47]
+
+> moi rien du tout un bel écran blanc avec quelques pubs
+
+--- #92 · msg812209 · Lun 19 Avr 2010, 09:09 · sud (Shaolanana)
+@celynejust et aux autres précédents et à venir : en utilisant la barre de défilement vers le bas, on voit tout ce qu'il y a sous les pubs car tout le site est à la verticale.
+
+--- #93 · msg812210 · Lun 19 Avr 2010, 09:12 · capricasix
+Egalement ce problème depuis hier.
+
+Le vrai soucis c'est que je ne parviens pas à nourrir mon p'tit gars ... et il a drôlement fin
+
+--- #94 · msg812213 · Lun 19 Avr 2010, 09:18 · celynejust (Shaolanana)
+[Citation de: sud le Lun 19 Avr 2010, 09:09]
+
+> A tous les utilisateurs précédents et à venir : en utilisant la barre de défilement vers le bas, on voit tout ce qu'il y a sous les pubs car tout le site est à la verticale.
+
+--- #95 · msg812214 · Lun 19 Avr 2010, 09:26 · Siryanne
+[Citation de: dine72 le Dim 18 Avr 2010, 22:55]
+
+> Comme je l'ai dit plus haut,
+
+> et je précise que je ne suis pas une douée de l'informatique, et que je suis sous Internet Explorer
+
+> J'ai fait toutes mes actions du campement et hors campement en ayant perdu aucune énergie; j'ai meme pu faire mes demandes de trocs...
+
+> et pour 3 persos...
+
+Oui mais je pense que les plus ou moins bonnes connexions influencent un peu l'affichage.
+Peut-être que malgré tous vos bons conseils, certains les suivent mais ça ne marche toujours pas à cause de leur connexion ou configuration.
+Moi par exemple avec mon premier perso, je n'ai rencontré AUCUN problème depuis hier, il y a juste quelques images qui ne s'affichent pas mais ça ne gêne pas du tout le jeu, et je n'ai aucune page blanche à part le campement. Par contre mon 2ème est toujours dans le coma (ça commence à ressembler à la mort lààààà quand mêêêêême!) mais je vais essayer cette petite ligne bleue que j'ai lue plus haut...
+
+edit: ah bah 'a pas ligne bleue, tant pis
+
+--- #96 · msg812217 · Lun 19 Avr 2010, 09:40 · Mélaine (Shaolanom)
+En effet, j'arrive à effectuer les actions, du moins je pense car je n'ai aucun retour pour pour le savoir (même en bas de l'écran).
+Moi, j'estime que c'est pas jouable.
+Donc je ressortirais du coma quand ça sera réglé et/ou quand je penserais à revenir jouer.
+En attendant, on a de la chance, il fait beau et je vais retourner me ballader.
+Amusez-vous bien devant votre écran blanc... enfin presque.
+Et pour ceux qui sont censé régler tout ça... ben... au boulot !
+
+--- #97 · msg812223 · Lun 19 Avr 2010, 10:12 · mimi-25 (Shaolanana)
+Pour ceux qui ont plusieurs persos ...
+Supprimer caches/cookies lorsque vous basculer de l'un à l'autre afin de pouvoir accéder correctement aux actions de campement et aux mini jeux.
+
+--- #98 · msg812226 · Lun 19 Avr 2010, 10:18 · yolicoeur (Shaolanana)
+Coucou les gens !
+
+Bon, évidemment, même problème pour moi aussi.. peut-être le fameux nuage de cendre y est pour quelques chose LoL !!
+
+Alors, pour ceux qui meurent de fin, moi j'ai réussi à lui faire avaler des barres de céréales (si vous en avez en stock, bien sûr !). Dans la barre d'adresse tout en haut de votre écran, remplacer "jouer" par "artefacts" et vous verrez "barres de céréales" il faut juste cliquer dessus pour en manger une et remplir un peu l'estomac de votre affamé...
+
+Bon courage aux joueurs et aux admins qui doivent bosser dur en ce moment !!
+
+--- #99 · msg812227 · Lun 19 Avr 2010, 10:19 · pierrot04
+même souci pour moi je ne peut rien faire tout est affiché à gauche.
+J'ai tout essayé je ne peut pas accéder à mon campement et pour toutes les autres actions c'est galère.
+La dernière que cela m'est arrivé ca n'avait duré qu'une journée mais la ca fait presque trois jours (remarque il y a eu le week-end) par contre si ce problème pouvait être résolu rapidement ce serait pas mal du tout.
+Je sais que tout le monde fait de son mieux, alors restons zen et profitons des vacances et du beau temps!!!
+
+--- #350 · msg813547 · Mar 20 Avr 2010, 19:05 · nanie169 (Inahoderi)
+le volcan , c'est la faute aux ecolos (dixit de nombreuses gens sur le net ... ) ! au bucher les ecolos !!!!
+aller , bon courage à toute l'equipe !
+
+--- #351 · msg813549 · Mar 20 Avr 2010, 19:06 · Ouhlala (Shaolanana)
+Pour Chantal : tu devrais lire ça ...
+
+[]
+
+> Pour ceux qui cherchent des astuces et réponses au bug, Marsue nous a fait un chouette récap là :
+
+> http://forum.650km.com/index.php?topic=63781.msg811470#msg811470
+
+Ta théorie est intéressante Angel ! Mais pourquoi pas après tout !
+
+--- #352 · msg813553 · Mar 20 Avr 2010, 19:11 · Ayana (Phi-Karaho)
+Bonjour Angelstar. Les mésaventures d'OVH me rappellent fortement celles qu'ont pu rencontrer les webmaster du Site du Zéro [http://www.siteduzero.com/] qui ont fini par aller voir ailleurs devant leur absence de réactivité. Tu pourrais peut être te mettre en contact avec M@teo [http://www.siteduzero.com/contact.html] si un changement d'hébergeur t'intéresse
+
+--- #353 · msg813557 · Mar 20 Avr 2010, 19:15 · Aerith Gainsborough (Phi-Karaho)
+[Citation de: Angelstar le Mar 20 Avr 2010, 17:50]
+
+> boujour tout le monde,
+> je viens de recevoir des informations techniques d'OVH, je vous en fais part :
+
+> []
+
+> > Bonjour,
+
+> > Veillez nous excuser pour la gêne occasionnée.
+> > Nous avons plusieurs machines compromises sur ce routeur
+> > qui génèrent des flux anormaux. Les réseaux xx.xx.xxx
+> > à xxx sont impactés.
+> > Un commentaire sera ajouté en cas de nouvelle.
+> > Merci pour votre compréhension.
+
+> > Cordialement
+
+> Donc clairement ils sont face à un problème qui impacte plusieurs serveur y compris celui de 650km et druidik, ils travaillent dessus depuis lundi et n'avancent pas très vite...
+> J'attends des nouvelles et je vous en fais part également.
+
+> Désolé pour la gêne occasionnée.
+
+c'est l'heure de la negoce pour une, voir plusieures factures gratuites ^^
+
+--- #354 · msg813558 · Mar 20 Avr 2010, 19:18 · orangevg (Mu-Karaho)
+ou l'heure pour aller voir chez un autre serveur aussi.
+
+--- #355 · msg813596 · Mar 20 Avr 2010, 19:58 · Marsue (Modératrice)
+\o vote pour le changement d'hébergeur !
+
+--- #356 · msg813605 · Mar 20 Avr 2010, 20:04 · Kurt22
+http://www.650km.com/jeu/se_nourrir.html?viandes=x
+
+me suis gouré de touche et j'ai fait :
+
+http://www.650km.com/jeu/se_nourrir.html?viandes=340
+
+OVH j'ai connu aussi et j'ai changé...akamai c'est bien un vrai 100% d'activité et pas un faut 99% comme la pub d'OVH...mais c'est plus chers.
+
+--- #357 · msg813608 · Mar 20 Avr 2010, 20:05 · orangevg (Mu-Karaho)
+oh les boules!
+sauf si tu as 160 000 et quelques en stock comme moi!
+
+--- #358 · msg813609 · Mar 20 Avr 2010, 20:07 · Ouhlala (Shaolanana)
+oups ! attention à l'indigestion Kurt
+
+--- #359 · msg813627 · Mar 20 Avr 2010, 20:30 · Kurt22
+puis voila la réaction en chaine - 340 d'hygiène, diaré.....prout....oups et faux que je change de pantalon
+
+--- #360 · msg813692 · Mar 20 Avr 2010, 21:32 · dine72 (Phi-Karaho)
+[Citation de: Marsue le Mar 20 Avr 2010, 18:23]
+
+> *prie pour que ça touche pas le forum, prie et reprie...*
+
+[Citation de: Ouhlala le Mar 20 Avr 2010, 18:34]
+
+> Ohh non Marsue ! c'est possible
+> *rejoint Marsue dans ses prières*
+
+Rajoute ses prières....
+Plus de forum, pas beaucoup de 650, mais qu'est ce que je vais faire?
+
+--- #361 · msg813693 · Mar 20 Avr 2010, 21:33 · orangevg (Mu-Karaho)
+lire mon journal par exemple ...
+ok je ->[]
+
+--- #362 · msg813700 · Mar 20 Avr 2010, 21:39 · Ouhlala (Shaolanana)
+Orangevg en période promo !
+
+--- #363 · msg813784 · Mar 20 Avr 2010, 23:16 · prairie
+Bon, ben moi je reviens d'une journée à Disneyland, je suis sur les rotules! Je vois que chez moi le truc Mozilla qui consistait à chercher un autre site puis à reculer d'une page, ça a fonctionné 2 jours mais c'est fini, la situation se dégrade!
+Par contre les trocs que j'ai proposés, ça a marché, on m'a répondu
+Bon , je vais essayer de couper un peu de bois en évitant les sautillements qui te donnent "vous avez cueilli 4 unités de lierre terrestre" qui ne m'interessent pas vraiment je ne peux pas appuyer sur la touche shift pour les éviter car elle est pétée depuis 3 mois!! Je vais rêver de Mickey et ses amis. Bon courage à tous
+
+--- #364 · msg813834 · Mer 21 Avr 2010, 00:26 · clikan (Shaolanana)
+Je croyais que le problème venait de ma connexion internet qui déconnait.
+Je ne suis pas sûre que ça me rassure que ce soit un bug général.
+Au moins, ça me laisse le temps de revenir sur le forum, à défaut de pouvoir jouer
+
+--- #365 · msg813853 · Mer 21 Avr 2010, 02:08 · Yobinou
+Youhou j'ai réussi à passer mon niveau
+
+Bon 3000 fruits & légumes, au moins c'est simple avec la boite à malice de ramasser des fruits... mais ça reste long
+
+J'utilise firefox et toute les actions sont réalisables, sauf manger. Pour cela j'utilise google chrome.
+
+--- #366 · msg813854 · Mer 21 Avr 2010, 02:13 · dine72 (Phi-Karaho)
+[Citation de: orangevg le Mar 20 Avr 2010, 21:33]
+
+> lire mon journal par exemple ...
+> ok je ->[]
+
+Premièrement j'ai déjà lu, pas tout c'est vrai et pas récemment
+
+Et enfin, si y a pas de fofo,je peux pas lire ton journal non plus
+
+Alors prie avec nous
+
+--- #367 · msg813900 · Mer 21 Avr 2010, 04:46 · Angelstar (Grand stratéguerre de l'archipel)
+voilà, le problème est désormais résolu, en esperant qu'OVH arrive à tenir ses serveurs en etat.
+
+Bon jeu à tous!
+
+--- #368 · msg813901 · Mer 21 Avr 2010, 04:51 · jeje33150 (Shaolanom)
+bonjour tous le monde
+
+les bonne nouvelle sont la ce matin a l'heure ou j'ecris ce message (4h45min) figuré vous que ca remarche
+l'affichage est complet suffisait juste de patienté un peu aller je vous laisse
+
+bonne journée et bon jeu
+
+--- #369 · msg813903 · Mer 21 Avr 2010, 06:14 · Le Troll (Inahoori)
+ça fait plaisir de retrouver le jeu comme avant.
+
+Bon jeu à tous
+
+--- #370 · msg813904 · Mer 21 Avr 2010, 06:54 · Marsue (Modératrice)
+Pfff même pas drôle, c'était plus marrant sans les images !
+
+*se demande si OVH a reçu des menaces de la part des joueurs de 650km ?*
+
+--- #371 · msg813909 · Mer 21 Avr 2010, 07:23 · Robinson.Nad (Shaolanana - 1 averto : insultes + remise en cause de la modération)
+Merci à l'équipe pour les petits cadeaux même si vous n'étiez pas responsable du problème.
+Nous avons essayé de patienter ; cela n'a pas été simple de jouer sans image. Ce n'est plus qu'un mauvais souvenir.
+Bonne journée et bon jeu à tous.
+
+--- #372 · msg813913 · Mer 21 Avr 2010, 07:52 · Philbert (Shaolanom)
+Oui merci à toute l'équipe!
+
+Et puis, quelques jours sans jouer, finalement, j'y suis arrivé sans crise de nerf
+
+c'est comme arrêter de fumer, c'est l'entourage qui subit
+
+--- #373 · msg813918 · Mer 21 Avr 2010, 08:25 · suzie33
+Super contente de retrouver le jeu dans sa normalité.
+Merci pour les cadeaux bien que vous n'étiez pas en cause.
+Bon jeu à tous.
+
+--- #374 · msg813925 · Mer 21 Avr 2010, 08:41 · COXYONE
+Merci à l'équipe d'avoir pris soin de nous !!
+et on y retourne !!
+
+--- #375 · msg813928 · Mer 21 Avr 2010, 08:59 · yolicoeur (Shaolanana)
+Hourra !!! ça y est notre jeu préféré est de nouveau en état "normal" de fonctionnement !!...
+
+Quelle belle surprise ce matin ! merci pour avoir remédié à ce problème et merci aussi pour le pet de lapin (ça peut toujours servir)... merci aussi à tous les joueurs pour leurs astuces durant ce bug, qui m'ont permis de pouvoir jouer "à l'aveugle"...
+
+Bonne journée et bon jeu à tous
+
+--- #376 · msg813929 · Mer 21 Avr 2010, 09:03 · Doremi Magique (Shaolanana)
+Aaaaaaaaaaah! ça va mieux d'un coup! Ils avaient bobo les p'tits nerfs
+
+Merci à l'équipe pour avoir bravé la tempête de fans en colère et les pti cadeaux font vraiment plaisir.
+
+Bon c'est pas tout mais ya du poiscaille qui m'attend... au bout de trois jours, t'imagines pas l'état
+
+Par contre on dirait que je vais devoir réinstaller la bam
+
+--- #377 · msg813931 · Mer 21 Avr 2010, 09:06 · eldritk (Inahoori)
+Pour info, c'est dYsfonctionnement. Je sais le Y ça fait moche mais c'est l'orthographe correcte.
+
+--- #378 · msg813942 · Mer 21 Avr 2010, 09:23 · sud (Shaolanana)
+presque déçue que les images soient revenues...
+c'était bien comme ça non ?
+
+merci pour les petits cadeaux... je vais le garder précieusement ce joli petit pet de lapin.
+
+--- #379 · msg813943 · Mer 21 Avr 2010, 09:24 · prune999 (Mokonahiné)
+Merci pour le pet de lapin, c'est mieux quand même, avant ça avait un côté encore plus aventureux, mais pas facile.
+
+--- #380 · msg813951 · Mer 21 Avr 2010, 10:12 · harry (Inahoori)
+merci
+
+--- #381 · msg813957 · Mer 21 Avr 2010, 10:40 · nathgyver (Inahoderi)
+bon ben voilà, retour à la normale.
+L'ambiance est restée bonne pendant la crise grâce à l'entraide entre joueurs.
+Contente ^^
+Bon jeu à tous !
+et merci pour les cadeaux
+
+--- #382 · msg813960 · Mer 21 Avr 2010, 10:50 · Orq64 (Inahoori)
+Tout pareil qu'au dessus !
+C'est vrai que la "crise" s'est mieux passée que certaines fois précédentes : moins de posts incendiaires, une formidable entraide...
+
+Touchez plus à rien, OVH !
+
+--- #383 · msg813963 · Mer 21 Avr 2010, 11:08 · marjjj (Phi-Karaho)
+Trop contente de retrouver mon petit jeu!
+Merciiiii à tous, pour les astuces, pour les cadeaux et pour le bon esprit de tous
+Excellente journée à vous! et...Bon Jeu ;
+
+--- #384 · msg813967 · Mer 21 Avr 2010, 11:26 · worldismad (Melanahbrico)
+cool ca remarche
+par contre j'ai un perso dans le coma mais pas de pet de lapin...
+d'après la news on devait nous en fournir un
+comment fait-on pour l'obtenir ?
+
+--- #385 · msg813979 · Mer 21 Avr 2010, 11:50 · mimi-25 (Shaolanana)
+Idem pour mon second perso, du coup je suis retourné dans mes artéfacts spéciaux une deuxième fois et par magie il était là
+
+Ca fait bizarre de retrouver la page toute jolie mais c'est tellement plus agréable pour jouer...
+
+Edit Marsue : pour supprimer une citation inutile car du message précédent.
+
+--- #386 · msg813987 · Mer 21 Avr 2010, 11:59 · worldismad (Melanahbrico)
+je ne peux pas accéder à mon inventaire vu que je suis dans le coma
+donc je ne peux même pas voir s'il le pet de lapin y est et l'utiliser du coup
+
+--- #387 · msg814034 · Mer 21 Avr 2010, 13:24 · Ouhlala (Shaolanana)
+C'est presque trop facile maintenant !
+Enfin heureuse quand même que tout soit rentré dans l'ordre et que la bonne humeur soit restée de mise
+
+--- #388 · msg814049 · Mer 21 Avr 2010, 13:39 · Youpey (Shaolanana)
+Bonjour,
+
+J'ai vu passer ce bug depuis dimanche en venant chaque jour pour voir comment se déroulaient les explications que vous donniez ici. Sans poster j'ai pu voir soutien, conseil mais aussi à ma plus grande désolation, de l'énervement.
+Perso je vous remercie tous. Aux joueurs donnant des astuces pour pouvoir malgré tout avancer dans notre survie sur l'île mais aussi aux modo et admin pour nous aider à rester calmes mais surtout pour leur actes de présences.
+
+Merci aussi pour les cadeaux offerts. Je trouve sympa d'être à 100% en faim, soif, ... mais aussi le pet de lapin.
+Voilà.
+Passez une bonne journée.
+
+--- #389 · msg814081 · Mer 21 Avr 2010, 14:30 · blandine (Shaolanana)
+bonjour merci pour toutes vos indications qui mon permis de continuer a jouer mais dur dur bon enfin tout et rentrer dans l'ordre et merci pour le pet de lapin
+
+--- #390 · msg814084 · Mer 21 Avr 2010, 14:31 · Marsue (Modératrice)
+Je le savais qu'on avait des lecteurs en secret, y'en a toujours !
+
+De rien et bonne journée également.
+
+--- #391 · msg814164 · Mer 21 Avr 2010, 17:40 · Jokerwinlo
+Heureuse d'avoir pu enfin retrouver le jeu normalement car même si j'ai pu faire quelques trucs et malgré les astuces soumises, il y a des actions que je ne pouvais faire ou alors pas tout compris...
+Bonne soirée et bon jeu à tous !
+
+--- #392 · msg814295 · Mer 21 Avr 2010, 22:58 · dine72 (Phi-Karaho)
+Je viens moi aussi dire que je suis très contente d'avoir retrouvé le site avec tout son graphisme et ses images. C'est beaucoup plus facile et agréable de jouer ainsi
+
+Meme si j'ai pu me débrouiller, je viens aussi remercier pour le cadeau du pet de lapin, pour moi un très beau cadeau, le plus beau des cadeaux (il est arrivé sur mes 3 persos, je m'étais posé la question ce matin très tot car un seul l'avait déja eu)
+
+Et bravo aux modos et à Angelstar qui ont su restés zen avec nous joueurs, y compris les raleurs(meme si je me doute que ça a du fumer un peu avec l'hébergeur )
+
+Merci
+
+--- #393 · msg814497 · Jeu 22 Avr 2010, 14:13 · francesse (Phi-Karaho - 1 averto : non respect)
+Bonjour,
+
+j'ai l'impression d'être une" extra terrestre" dans votre petit monde de" béni oui oui", Je vous le dit franchement
+je n'ai pas envie de dire MERCI j'ai subi comme tous, 3 jours ou je n'ai pas joué n'ayant pu faire pratiquement
+aucune action (je suis certainement plus maladroite que les autres) mais le résultat est là , je n'ai récupéré aucune énergie et ai perdu 6 graines ayant acheté un arbre (investissement à vie disait-on ça je n'y croyais
+pas mais j'en ai déjà l'amorce d'une petite preuve) car si j'ai bien compris personne ne me dédommagera
+alors moi je vous le dit je m'en moque qui fait quoi ce que je constate c'est que ce jeu est dominé par le fric et les problèmes de plus en plus nombreux,
+qu'il faut de plus en plu payé pour un résultat de plus en plus médiocre et des actions de plus en plus ennuyeuses je n'ai toujours PAS réussi à construire mon monument sur Karaho alors que je m'y attelle depuis le début mais je refuse de payer pour avoir des PA etc.. etc on est bien loin de la première mouture
+qui était beaucoup plus intéressante et à moindre frais
+Voilà ce que j'avais à dire et je ne pense pas être la seule surtout dans les anciens joueurs à le penser mais beaucoup ont capitulé et sont parti ce que je ne ferai pas ayant beaucoup trop investi et je pense
+naïvement qu'il y aura peut-être une prise de conscience de la part des responsables
+FRANCESSE
+
+--- #394 · msg814508 · Jeu 22 Avr 2010, 14:39 · Angie (Shibari d'Enfer)
+C'est bien beau tout ça mais ce problème ne venait pas d'Omegames ^^
+
+--- #395 · msg814530 · Jeu 22 Avr 2010, 15:55 · orangevg (Mu-Karaho)
+et il ne nous a pas empêcher de jouer.
+moi j'ai pu récolter mes graines sans problème.
+il a eu des explications avec les liens d'accès pour jouer. j'ai équipé une bêche, une bidouille, fais mes actions de campement, tout comme les autres. et même mangé aussi!
+
+--- #396 · msg814536 · Jeu 22 Avr 2010, 16:10 · Marsue (Modératrice)
+Déjà, permets moi de te le dire, je n'apprécie pas trop ton expression de "béni oui oui" que je prends comme péjorative envers des joueurs qui sont juste soit plus compréhensifs que toi soit qui ont perdu moins que toi. Je te remercierais donc à l'avenir de rester correcte envers les autres ou tout du moins de faire attention dans le choix de tes termes afin de ne vexer personne.
+
+Je comprends que ce soit frustrant de ne pas avoir pu jouer pendant 3 jours (tout le monde n'ayant pas forcément réussi à jouer avec les astuces données) mais je pense personnellement que ce n'est pas dramatique. Perdre des graines oui en effet ça c'est un peu plus embêtant mais bon sur 365 jours par an, c'est une perte certes mais minime quand même, il faut savoir relativiser. Ce sont des choses qui malheureusement arrivent et dans la vie de tous les jours, encore l'autre jour je me suis fait arnaquer en passant en caisse sur un article qui est passé 2 € plus cher, je m'en suis rendu compte trop tard, bon ben tant pis, je n'ai pas non plus porté réclamation auprès de la direction du magasin… Est-ce que ça fait de moi forcément une idiote ? Une bonne poire ? Une "béni oui oui" ?
+
+Je ne sais pas pourquoi angelstar n'a pas dédommagé les graines perdues pendant ces 3 jours. Ne trouvait-il pas ça nécessaire ? N'y a-t-il tout simplement pas pensé ? N'était-ce peut-être pas possible techniquement ? Je n'en sais rien, mais ne connaissant pas la raison et dans le doute ne crois-tu pas qu'il mérite d'abord la question avant les accusations et les reproches ?
+
+--- #397 · msg814592 · Jeu 22 Avr 2010, 17:38 · orangevg (Mu-Karaho)
+je pense plutot que pour rembourser le guarana perdu, il aurait fallut qu'il traite chaque joueur au cas par cas pour voir ce que chacun aurait perdu, ce qui est impossible.
+et comment évaluer l'énergie que chacun aurait perdu, en sachant que ne pouvant pas tous être connecté de manière à tout utiliser sans perte, certaisn ont perdu plus ou moins que d'autres.
+et pour la durée perdue des artéfacts et bidouilles? comment l'estimer?
+c'est purement impossible sans riquer de léser ou d'avantager certains joueurs.
+alors un peu d'énergie ou quelques graines, cela ne remet pas en péril notre naufragé.
+
+--- #398 · msg814602 · Jeu 22 Avr 2010, 17:57 · john doe (Mister Shaolan)
+Ni joueur assidu, ni beni oui-oui, pas géné plus que ça par le bug, je comprend que ça puisse arriver, mais marre de ces joueurs qui ralent pour un oui ou pour un non, surtout qu'à la base le jeu est gratuit, pas d'abo comme d'autres (dofus par ex) !
+
+Simplement meric l'équipe d'omegames pour le dédomagement !
+
+--- #399 · msg816073 · Sam 24 Avr 2010, 19:51 · francesse (Phi-Karaho - 1 averto : non respect)
+Bonsoir,
+
+Recevoir des leçons de politesse de la part de joueurs "bien pensant" qui ne supportent pas la liberté d'expression me fait sourire "béni oui " n'est pas un terme incorrect , pour moi , il représente ce que vous êtes toujours prêts vous extasier pour n'importe quoi , mais, remarquez que d'une certaine manière vous avez raison puisque ,apparemment, non seulement vous avez jouez normalement et en plus on vous un fait un cadeau sachez seulement que la plupart des joueurs n'ont pas eu votre chance et que de toute façon ce message était destiné aux responsables et non aux groupes des "satisfaits quoiqu'on fasse". Sachez seulement que je ne râle pas pour n'importe quoi mais à bon escient que ça vous plaise ou non et je pense que le forum existe pour ça . Comme je n'aime pas la polémique vous pouvez vous déchaîner je ne ne prendrai pas la peine de vous répondre
+Bien à vous
+Francesse
+
+--- #400 · msg816087 · Sam 24 Avr 2010, 20:34 · caCtus (Modératrice)
+La "leçon de politesse" c'est une modératrice qui te l'a faite. Tu n'es pas contente OK (c'est compréhensible), tu ne comprends pas que d'autres le soient OK, mais tu restes correcte envers eux.
+
+--- #401 · msg816130 · Sam 24 Avr 2010, 21:45 · francesse (Phi-Karaho - 1 averto : non respect)
+bonsoir Modératrice;
+En temps que modératrice tu es juge et partie à mon avis tu aurais du t'abstenir OK !!!!
+
+--- #402 · msg816160 · Sam 24 Avr 2010, 22:05 · caCtus (Modératrice)
+Pardon? J'aurais dû m'abstenir?
+
+C'est toi qui aurais vraiment dû t'abstenir de certaines choses :
+
+- remettre en cause mon impartialité : je ne vois pas en quoi en tant que modératrice je serais juge et partie, les modérateurs ne travaillant pas chez Omegames. De plus, c'est vraiment pas de bol que tu n'aies pas lu le topic dans lequel tu viens de poster, il y a quelques jours je faisais la même remarque (rester correct envers les joueurs qui ne sont pas du même avis) à des joueurs qui ne se plaignaient pas de la situation (bug & dédommagement).
+
+- me demander de m'abstenir : en tant que modératrice, je suis là, entre autres, pour reprendre les joueurs qui ne respectent pas les autres joueurs ni les remarques des modérateurs, ce que je venais donc de faire.
+
+- t'adresser à moi sur ce ton.
+
+Ce comportement te vaut un avertissement, à l'avenir prends soin de rester correcte envers les autres et de respecter les remarques que te font les modérateurs. S'il y a un problème avec celles-ci, il y a d'autres moyens de le régler que leur demander de s'abstenir.
+
+A tous : il serait temps de vous mettre dans le crâne que les modérateurs ne sont pas là juste pour faire l'animation pour vos beaux yeux, nous sommes aussi là pour vous cadrer si l'on estime qu'il est bon de le faire. Ca commence à bien faire de se voir dicter notre façon d'agir à la moindre petite remarque.

@@ -1,0 +1,862 @@
+# [Infos Temps Réel] La vie du serveur et des employés
+
+forum: ANNONCES OFFICIELLES
+source: http://forum.650km.com/index.php?topic=34556.0
+messages: 81 (captures lues : 33)
+
+--- #0 · msg3560 · Jeu 09 Fév 2006, 02:11 · Angelstar (Grand stratéguerre de l'archipel)
+Un chat vient d'etre installé sur 650km, si vous desirez partager votre experience avec les autres rescapes du site, il vous suffit de vous rendre sur :
+http://connexion.asterochat.com/?id=65395
+
+Pour ceux qui rencontrent des soucis, il est peux être necessaire de télecharger JAVA :
+
+http://www.java.com/fr/download/windows_ie.jsp
+
+discutez bien
+
+--- #0 · msg136197 · Mar 14 Nov 2006, 09:32 · Aandromak (Mokonaka)
+Ci-dessous, voici la liste des forumeurs bannis et le motif du ban.
+
+--- #0 · msg473802 · Ven 16 Mai 2008, 10:45 · PhilouZ (Graphiste de 650km)
+Bonjour,
+
+je créé ce topic pour vous tenir régulièrement informé des modifications et des soucis que l'on rencontre que ce soit avec le jeu ou avec le serveur.
+
+Ainsi, cela éviteras sans doutes les multiples topics de raleries aussi diverses que variés et vous permettrons d'être quasiment tenu au courant en temps réel quand on passe le site en maintenance, quand on le réouvre.
+
+Quand on effectue un test sur une nouvelle fonctionnalité, etc...
+
+--- #1 · msg136198 · Mar 14 Nov 2006, 09:33 · Aandromak (Mokonaka)
+[Citer]
+
+> Caro42
+
+Date d'échéance : Jamais
+
+Motif : SMS / Orthographe / Flood
+
+--- #1 · msg473810 · Ven 16 Mai 2008, 10:52 · PhilouZ (Graphiste de 650km)
+Mercredi 14 Mai - 11h00
+
+Grosse Mise à jour pour la page des amis, une possibilité de les trier par nombres d'étoiles. 0 pour les nouveaux amis, 1 pour les amis peu connus, etc... jusqu'à 5 étoiles pour les super potes avec qui on effectue des trocs réguliers. En interne tout marche comme sur des roulettes et le gain de temps de chargement est flagrant.
+
+Mais au moment de la mise à jour, on constate que les plus de 1 000 joueurs connectés tous en même temps sur la dite page pour faire du ménage cause des soucis de lenteur, il va falloir trouver une solution.
+
+--- #2 · msg136200 · Mar 14 Nov 2006, 09:34 · Aandromak (Mokonaka)
+[Citer]
+
+> Zykmu
+
+Date d'échéance : Jamais
+
+Motif : Agressivité
+
+--- #2 · msg473812 · Ven 16 Mai 2008, 10:53 · PhilouZ (Graphiste de 650km)
+Jeudi 15 Mai - 14h30
+
+Le serveur se comporte de façon étrange. Ca n'a visiblement rien à vois avec les soucis de lenteur lié à la page des amis, autre chose se passe et ralentis tout... On cherche l'origine du problème et tente d'alléger en urgence certaines pages un peu trop lourdes.
+
+Jeudi 15 Mai - 16h00
+
+YaPaDeSouci décide d'effectuer quelques modifications sur certaines pages lourdes qui causent des soucis au serveur. Il créé un verrouillage automatique de 2 secondes sur les actions de la page jouer, ainsi on limite les multi-clics mais on risque un autre soucis mineur, nous verrons bien...
+
+En même temps, il décide d'alléger la page du campement en rendant invisible les actions de campement déjà effectuée. Ainsi on évite de cliquer sur une action déjà faite, donc on gagne quelques requêtes inutiles supplémentaires.
+
+--- #3 · msg136201 · Mar 14 Nov 2006, 09:35 · Aandromak (Mokonaka)
+[Citer]
+
+> WillyLeBarge
+
+Date d'échéance : 26.11.06
+
+Motif : Proposition de don de compte joueur
+
+--- #3 · msg473818 · Ven 16 Mai 2008, 10:58 · PhilouZ (Graphiste de 650km)
+Vendredi 16 Mai - 09h30
+
+On a constaté les soucis de lenteurs toute la nuit sans pouvoir intervenir. Au petit matin, YaPaDeSouci est déjà sur le pied de guerre et cherche l'origine du problème pour le résoudre. Typhon est aussi sur le coup, ils cherchent à comprendre de leur côté les causes à effets... Bonne chance.
+
+La section bug est déjà remplie de topic non fondés et qui ne sont en fait que des améliorations que les joueurs n'ont pas comprises. On va tenter de tout expliquer calmement. Ils ont tellement pris l'habitude de râler pour un oui pour un non que maintenant c'est la foire dans tout les topics. Il va falloir y remédier.
+
+Vendredi 16 Mai - 12h21
+
+Il commence à faire sérieusement faim là et on a des pistes sur ce qui cause des soucis. On est en pleine application de modifications et on va pouvoir tenter en local dans un premier temps.
+
+Sur le forum pendant ce temps, les modérateurs sont au taquet et mettent en place de nouveaux topics pour recentrer les discutions et éviter que les râleurs ou floodeurs ne s'en donnent trop à coeur joie. Ça avance dans le bon sens tout ça donc...
+
+Vendredi 16 Mai - 15h50
+
+Visiblement d'après Tyhpon, le soucis n'est pas dans le poids des pages ni le nombre de requêtes SQL mais bel et bien un soucis de configuration de serveur depuis hier aux environs de 14h20.
+Le plus amusant étant qu'il n'y a eu de notre part aucune modification sur le serveur à cette heure ni même de la journée...
+
+YaPaDeSouci se prend la tête entre les mains et commence à entamer une danse salvatrice pour concentrer ses neurones sur un seul et unique problème. En général c'est très efficace quand il fais ça mais ses joues rouges et les veines saillantes sur son front lui donnent un aspect effrayant.
+
+Allez collègue, tu vas y arriver.
+
+Vendredi 16 Mai - 19h15
+
+Enfin ils ont trouvés le soucis, après plus de 100 redémarrages du serveur ( oui oui vous n'avez pas mal lu ), au cours d'une modification de la BDD et de ses accès l'erreur est trouvée.
+
+YapaDeSouci voit le nombre de script en attente sur le serveur chuter de 800 secondes d'attentes à 20 millisecondes. Un hourra est crié dans la salle et les hourra chez Typhon par téléphone interposé se font entendre. Visiblement ils ont trouvés le soucis et en discutent entre programmeurs et administrateurs réseau.
+
+- Tu vois c'était pas compliqué, juste un soucis de configuration des pitchs et des potchs.
+- J'y avais pensé mais ça paraissais trop simple alors j'ai plutôt reconfiguré l'interface externe en passant par un double switch à port biphasé.
+- tout a fait d'accord avec toi mais en fait c'était bien plus simple.
+- Coco me l'avais dit hier justement qu'on devrait passer par...
+- Quelqu'un veut un café ?
+- Non mais chut, tu vois pas qu'on discute serveur ?
+
+Bon c'est en gros ce qu'un graphiste comprend à ce genre de discutions, pleisn de mots qui ont l'air savant pour parler de matériel et configuration système.
+
+Mais le résultat est là, avec 1 600 joueurs connectés en simultanés, on est à peine à 1/3 de ce que le serveur peut contenir. Même quand tout le monde vide sa barre d'énergie et utilise sa sieste pour remettre le couvert, 10 000 requêtes simultanées et le serveur est loin des sueurs froides.
+
+Mission accomplie.
+
+Bravo à vous les gars, les joueurs et toute l'équipe d'Omegames sont fiers de vous.
+
+--- #4 · msg141284 · Jeu 23 Nov 2006, 10:47 · Schorkette (Invité)
+[Citer]
+
+> AlexX
+
+Date d'échéance : 24.11.2006
+
+Motif : A redemandé un plan des ruines après une première censure
+
+--- #4 · msg476687 · Lun 19 Mai 2008, 17:05 · PhilouZ (Graphiste de 650km)
+Lundi 19 Mai - 17h05
+
+Après un weekend et une journée d'observation, nous ne constatons aucun ralentissement majeurs du jeu.
+
+Il est serein et tourne tranquillement. Nous attendons de voir si le bug des scores non enregistrés de la chasse aux lapins ne serait pas résolu du même coup...
+
+En tout les cas, nous avons la liste des gagnants en interne et sourions de reconnaître certains pseudos de forumeurs. Les premiers lots physiques sont envoyés par la poste aux gagnants. Pour d'autres lots, nous allons devoir envoyer des mails de confirmations et de prises d'informations.
+
+La semaine commence donc plutôt bien si ce n'est la journée de jeudi qui risque d'être folklorique avec les grèves en prévision... Je sens que le RER ne va pas être notre ami.
+
+--- #5 · msg143554 · Dim 26 Nov 2006, 17:28 · Looping (Grand Gourou)
+[Citer]
+
+> Alombre
+
+Date d'échéance : Jamais
+
+Motif : Vulgarité suite à deux remarques quant au respect des consignes des classements. Re-banni définitivement pour foutage de gueule.
+
+Si on vous demande de mettre ENT ou MAJ, c'est qu'il y a une raison.
+
+--- #5 · msg477683 · Mer 21 Mai 2008, 11:27 · PhilouZ (Graphiste de 650km)
+Mercredi 21 Mai - 11h26
+
+C'est avec joie et bonheur que YaPaDeSouci termine l'application qui remet les lots pour le jeu concours. Nous lançons donc la dite appli et la distribution commence.
+
+Au bout de quelques minutes, elle se termine et nous commençons la vérification de des remises de gains avec un logiciel interne. Il nous faut moins de 30 secondes pour voir que tout s'est déroulé à la perfection.
+
+Les joueurs vont donc être content car ils ont tous eu leur lots virtuels de remis en mains propre sur leur compte joueur. C'est beau la technique quand ça marche snas accroc.
+
+--- #6 · msg145949 · Jeu 30 Nov 2006, 18:57 · Angelstar (Grand stratéguerre de l'archipel)
+[Citer]
+
+> vittel78
+
+Date d'échéance : 08/12/2006
+
+Motif : écriture SMS continue après moult avertissement et foutage de gueule caractérisé.
+
+A deux doigts de se faire supprimer son compte forum + jeu (j'aime pas qu'on vienne sur un forum juste pour faire chier)
+
+--- #6 · msg479250 · Ven 23 Mai 2008, 11:42 · PhilouZ (Graphiste de 650km)
+Vendredi 23 Mai - 11h40
+
+Nous passons le site en maintenance pour apporter des modifications au jeu... Plus de détails plus tard, YaPaDeSouci m'appelle pour terminer de déployer le jeu.
+
+Vendredi 23 Mai - 11h50
+
+Après quelques vérifications rapides et une bonne tranche de rigolade, nous ré-ouvrons le site.
+
+Les modifications sont les suivantes :
+
+- Remise en place des évolutions du campement dans la page campement suite aux nombreux messages qui nous ont bien saturé nos boites à MP et ont rendu YaPaDeSouci encore plus grognon que d'habitude.
+
+- Suppression de la page du jeu concours et remplacement de celle-ci par la page de Résultat affichant la liste des 5 000 gagnants du jeu.
+
+- Des modifications mineures pour continuer dans le sens d'optimisations des requêtes au jeu et esthétiques que vous ne verrez pas puisque liés au panneau d'admin du jeu.
+
+- Modifications dans l'organisation des animaux et le fait de les rendre objectifiable ou non, il est bien efficace notre super codeur chef de projet YaPa.
+
+Je pense avoir rien oublié là du coup ou si c'est oublié, ben je vous le dirais pas, nà !
+
+--- #7 · msg147080 · Sam 02 Déc 2006, 19:43 · Schorkette (Invité)
+[Citer]
+
+> benjik
+
+Date d'échéance: jamais
+
+Motif :Tentative d'extorsion d'email
+
+[Citer]
+
+> arci
+
+Date d'échéance : 04-12-2006
+
+Motif :spoiler sur les ruines, (déjà un averto)
+
+[image http://echo.levillage.org/134/images/crotte.jpg]
+
+--- #7 · msg481408 · Lun 26 Mai 2008, 15:51 · PhilouZ (Graphiste de 650km)
+Lundi 26 Mai - 15h50
+
+Alors que nous travaillons sur les futurs nouveautés du jeu, les dévs s'éclatent sur leurs micro évents et rient de créer des super Nounours et autres animaux joyeux...
+
+Pendant ce temps là, Angelstar est en train de peaufiner son prochain évènement avec ce qui ressemble étrangement à... mais oui... c'est bien ça, c'est... Bon ok on va pas spoiler mais en tout les cas, je connais des collectionneurs qui vont devenir fou et vont encore vouloir blinder d'idées la sections suggestions et améliorations.
+
+En parlant de ça, j'ai un évènement qui monte doucement depuis mon bulbe rachidien. Je vais encore y songer quelques instants et je vais commencer à y travailler de ce pas. hé hé hé
+
+--- #8 · msg170106 · Mar 09 Jan 2007, 19:29 · Looping (Grand Gourou)
+[Citer]
+
+> Slock / Quotidien de Karaho / OLOLOLO
+
+Date d'échéance : 13/01/2007
+
+Motif : Utilisation abusive de multicompte forum. Avait été prévenu que la sanction tomberait.
+
+--- #8 · msg484089 · Jeu 29 Mai 2008, 10:09 · PhilouZ (Graphiste de 650km)
+Jeudi 29 Mai - 10h08
+
+Ce matin nous devons mettre le serveur en maintenance. YaPaDeSouci espère que le tout ne dureras pas plus d'une heure mais on sait comment ça se passe un redéploiement, avec ses imprévus et ses impondérables.
+
+Sinon on a aussi revu la quête des animaux furieux et de la lance empoisonnée. Elle est bien moins puissante comme arme à présent et on ne peut effectuer l'action de chasse des animaux furieux seulement si on est équipé des dites lances.
+
+De plus, nous travaillons actuellement sur une énigme forum express qui aura de l'importance pour le jeu... La suite dans moins d'une heure.
+
+hé hé hé
+
+--- #9 · msg184755 · Sam 27 Jan 2007, 11:31 · Jack Sparrow (ComMODOre grillé d'Inaho)
+[Citer]
+
+> le Guerrier de la Jungle
+
+Date d'échéance : Jamais
+
+Motif : Diffusion de photo trash
+
+[Citer]
+
+> Maître de l'île
+
+Date d'échéance : En attente d'explications
+
+Motif : Rediffusion de photo trash ^^
+
+--- #9 · msg488645 · Mar 03 Jun 2008, 11:12 · PhilouZ (Graphiste de 650km)
+Mardi 3 juin - 11h11
+
+Ben rien de spécial ce matin mais je trouvais ça amusant de poster à cette heure ci en particulier.
+
+--- #10 · msg201089 · Ven 01 Jun 2007, 14:56 · PhilouZ (Graphiste de 650km)
+[Citer]
+
+> JaCkO lE dÉgLiNgO
+
+Date d'échéance : 19 juin 2007
+
+Motif : Abus du language SMS sur le forum et flood sur un topic de Tourix !
+Et récit d'Yves.
+
+--- #10 · msg507540 · Mar 24 Jun 2008, 10:50 · PhilouZ (Graphiste de 650km)
+Mardi 24 juin - 10h45
+
+Les ruines sont lancées depuis hier 11h00 et ont a eu quelques ralentissements entre 1500 et 1900 connectés mais pas de plantage. Ce qui est une très bonne chose, vu que l'entrée dans les ruines coutant 60% d'énergie puis à l'intérieur, on peut avoir plusieurs dizaines de clic sans plus dépenser d'énergie.
+
+Bref, YaPaDeSouci a eu de nouvelles idées d'optimisation cette nuit en dormant et donc pour cette raison, nous allons mettre le jeu en maintenance à partir de 11h00 et ce pendant une petite demi heure. En espérant que ces optimisations porteront leurs fruits.
+
+A plus tard pour d'autres infos. Au passage, Revolver s'amuse comme un petit fou de lire vos commentaires sur le roman photo [http://omegames.com/blog/index.php?2008/06/23/20-omegames-vous-racontes-une-histoire-episode-2], vous lui faites drôlement plaisir en tout cas avec vos réactions.
+
+--- #11 · msg202957 · Dim 03 Jun 2007, 12:32 · Schorkette (Invité)
+[Citer]
+
+> Marcopolo
+
+Date d'échéance: Jamais
+
+Motif: critique inutile, foutage de gueule et critique du travail de nos devs chéris qui donnent bcp de leur temps pour nous
+
+--- #11 · msg508700 · Mer 25 Jun 2008, 11:17 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Mercredi 25 juin - 11h15
+
+Le jeu va être mis en maintenance d'ici 10 minutes. Cette intervention assez courte me permettra de mettre en place les dernières optimisations afin de continuer à vous proposer un jeu toujours plus rapide.
+
+Merci de votre compréhension.
+
+--- #12 · msg227138 · Mer 18 Jui 2007, 22:07 · PhilouZ (Graphiste de 650km)
+[Citer]
+
+> William Turner
+
+Date d'échéance: 3 jours
+
+Motif: A volontairement donné une réponse sur le forum pour l'Enigme, tu n'aurais pas du jouer avec le feu...
+
+--- #12 · msg508883 · Mer 25 Jun 2008, 14:38 · PhilouZ (Graphiste de 650km)
+Mercredi 25 juin - 14h40
+
+Nous repassons le jeu en maintenance pendant quelques minutes le temps de faire quelques petites modifications sur certaines parties du jeu.
+
+Nous espérons que ça ne vous causeras pas de gène, ou le cas échéant, que vous continuerez à vadrouiller dans les ruines ou au dehors une fois la maintenance passée.
+
+Et sinon à part ça, vous ça va ?
+
+--- #13 · msg230038 · Mer 25 Jui 2007, 19:04 · Looping (Grand Gourou)
+[Citer]
+
+> Caledo21
+
+Date d'échéance: je sais pas encore
+
+Motif: Agressivité répétée et foutage de g***
+
+(Si vous n'avez pas suivi l'affaire et pas vu les messages qui ont été supprimés, ne tirez pas de conclusion hâtive )
+
+--- #13 · msg509589 · Jeu 26 Jun 2008, 10:47 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Jeudi 26 juin - 10h45
+
+Le jeu va être mis en maintenance d'ici 30 minutes. Cette intervention me permettra de mettre en place des outils nécessaires en interne à la bonne gestion de la communauté. Les résultats seront invisible pour vous mis à part le déménagement du chat sur un nouveau serveur.
+
+Elle devrait durer au maximum 30 minutes.
+
+Merci de votre compréhension.
+
+--- #14 · msg233294 · Mer 01 Aoû 2007, 05:42 · Jack Sparrow (ComMODOre grillé d'Inaho)
+[Citer]
+
+> Mister.beE
+
+Date d'échéance : 4 aout 2007
+
+Motif : vulgarité sur le forum + modification d'une édition de modérateur
+
+--- #14 · msg512691 · Lun 30 Jun 2008, 15:16 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Lundi 30 juin - 15h15
+
+Le jeu va être mis en maintenance d'ici 15 minutes. Cette intervention va permettre de retirer le jeu du tir au lapin, de corriger le problème des bêches qui s'usent dans les ruines. Cela sera l'occasion également de mettre de nouvelles salles dans les ruines pour cette semaine.
+
+J'espère que le jeu ne restera fermer qu'une demi heure mais cela peut durer plus longtemps.
+
+Merci de votre compréhension.
+
+--- #15 · msg235784 · Ven 03 Aoû 2007, 14:04 · Aandromak (Mokonaka)
+[Citer]
+
+> anti-tane
+
+Date d'échéance : Jamais
+
+Motif : Vulgarité
+
+--- #15 · msg512813 · Lun 30 Jun 2008, 17:09 · PhilouZ (Graphiste de 650km)
+Lundi 30 juin - 17h08
+
+Suite à la maintenance, nous avons eu un petit soucis qui nous a forcé à repasser en mode maintenance pour un délai que nous espérons pas trop long.
+
+Nous vous tiendront au courant mais ça devrais pas prendre trop longtemps vu qu'on est à 3 sur le soucis.
+
+Merci de votre compréhension.
+
+--- #16 · msg237959 · Lun 06 Aoû 2007, 15:20 · Jack Sparrow (ComMODOre grillé d'Inaho)
+[Citer]
+
+> testeur115
+
+Date d'échéance : 9 Août Excusez de la petite erreur, en fait c'est Jamais la bonne réponse...
+
+Motif : Agressivité à répétition et stupidité (insulte un modérateur après avertissement de ban temporaire...)
+
+--- #16 · msg512823 · Lun 30 Jun 2008, 17:20 · PhilouZ (Graphiste de 650km)
+Lundi 30 juin - 17h19
+
+Après avoir fermé le site quelques minutes, nous constatons qu'il n'y a rien d'anormal mais que visiblement le serveur a fais des siennes. Après l'édition d'une ou deux actions et une batterie de test, nous décidons de réouvrir le jeu.
+
+Pour notre part, il n'y a plus de soucis, à vous de découvrir les nouvelles possibilités des ruines...
+
+Merci à vous et bon jeu
+
+--- #17 · msg242558 · Dim 12 Aoû 2007, 20:38 · Muchu (Ancien Modo Noob)
+[Citer]
+
+> tropnul
+
+Date d'échéance : Jamais
+
+Motif : Insultes, non-respect des règles et non-respect d'autrui
+
+--- #17 · msg512857 · Lun 30 Jun 2008, 17:42 · PhilouZ (Graphiste de 650km)
+Lundi 30 juin - 17h19
+
+Maintenance de l'après-midi, session 3.
+
+Encore désolé de la gêne occasionnée mais le serveur bug et veut pas manger sa bouillie, du coup on a été obligé de le punir et maintenant il fais du boudin.
+
+On fais au mieux.
+
+--- #18 · msg242795 · Lun 13 Aoû 2007, 13:13 · Soliante [Absente] (Angel Modotte)
+[Citer]
+
+> magret
+
+Date d'échéance : Jamais
+
+Motif : Spamm dans les boîtes mp
+
+--- #18 · msg512886 · Lun 30 Jun 2008, 17:54 · PhilouZ (Graphiste de 650km)
+Lundi 30 juin - 17h54
+
+Une bonne nouvelle n'arrivant jamais seule, vous pouvez retourner jouer et courir gaiement dans les ruines.
+
+Bon jeu à tous
+
+--- #19 · msg248239 · Lun 20 Aoû 2007, 21:22 · PhilouZ (Graphiste de 650km)
+[Citer]
+
+> William Turner
+
+Date d'échéance: Jamais
+
+Motif: Flood, insultes, non respect du règlement, trollisme aigû, ...
+
+--- #19 · msg513443 · Mar 01 Jui 2008, 10:20 · PhilouZ (Graphiste de 650km)
+Mardi 1 Juillet - 10h20
+
+Ce matin, YaPaDeSouci est en train d'apporter quelques autre modifications sur le jeu.
+
+Réparer le système d'action du campement qui est instable à cause du cache depuis hier, il est en liaison satellite avec Typhon pour résoudre ça au plus vite.
+
+Pour la pub, il va aussi faire en sorte qu'il n'y ai plus de scroll vertical pour les résolutions de 1280 x 1024.
+
+Voilà l'avancée de travaux de la matinée en ce qui le concerne.
+
+Le reste de l'équipe s'occupe des ruines et d'aller acheter du scotch et des cartons.
+
+--- #20 · msg318923 · Dim 18 Nov 2007, 01:04 · Soliante [Absente] (Angel Modotte)
+[Citer]
+
+> Riasroc Mas (Trol de Wiliam Turner & Sam Corsair
+
+Date d'échéance : Jamais !
+Motif : Trollisme aïgu, flood incohérant, spam dans les boites mp ... 3 raisons de trop pour rester sur ce forum.
+
+--- #20 · msg513819 · Mar 01 Jui 2008, 17:04 · PhilouZ (Graphiste de 650km)
+Mardi 1 Juillet - 17h04
+Il y a des jours comme ça...
+
+Depuis lundi soir, un sombre fléau s'est abattu sur le jeu 650km.
+
+En effet, un nombre important de survivants se retrouvent comme des âmes en peine en rentrant à leur campement. ( Ok admettons que ça arrive à tout les survivants ) Ils se regardent dans le blanc des yeux, s'adossent à un morceau de tôle ou à un bout de bois et ne se souviennent plus ce qu'ils étaient venu faire ici.
+
+YaPaDeSouci m'a envoyé un pigeon voyageur afin que l'on se retrouve devant la pirogue près de son campement sur Namoha. Il m'a confirmé qu'Angelstar nous rejoindrais sur place afin que l'on discute d'un plan d'attaque. Revolver quand à lui a préféré dénier l'invitation prétextant un projet important qu'il devait finir au plus tôt. ( toujours le même celui là, quand il sagit de discuter du jeu, il a toujours autre chose à faire )
+
+Nous nous retrouvions donc au pied de la pirogue pour constater que plus personne ne savait quoi faire une fois rentré chez soi. Ils avaient beau se proposer des activités, personne ne semblait motivé ni enclin à faire quoi que ce soit.
+
+- " Et si on se faisait un petit peu de jardinage ? Regarde j'ai de belles carottes et laitues à ramasser pour le repas de ce soir. "
+- " Non j'ai pas envie et en plus je ne sais même pas comment faire... "
+- " C'est pourtant simple, il suffit de... de prendre... ben mince, me souviens plus non plus... "
+- " Et ben tu vois que ça viens pas que de moi ! "
+
+En effet, une malédiction pesait visiblement sur toute personne rentrant à son campement, une fosi arrivé sur place, il ne se souvenait de rien et était incapable de faire quoi que ce soit.
+
+Angel eu la bonne idée de proposer de rentrer lui même à son campement pour vérifier ce qu'il en était, voilà 2 jours que nous n'avons pas de nouvelles de lui, je pense qu'il s'est fait avoir également.
+
+Il ne reste plus que YaPaDeSouci et moi même de lucide et déjà je me sens impuissant face à la situation. Il me regarde et me dit de ne pas m'inquiéter, que demain tout ira mieux, qu'il va s'occuper de ce problème en priorité et faire en sorte qu'on puisse aller manger un grec en récompense de tout ces efforts.
+
+S'il y a bien une personne capable d'une telle mission, c'est bien lui. Il est fini le temps où il était impossible de faire quoi que ce soit sans que ça ne nous emmène sur un autre soucis. Bien loin la période où l'on ne pouvais pas avancer sans craindre de trébucher. A présent, grâce à notre chef, l'avenir semblait radieux.
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+En ce moment même, YaPaDeSouci est en train de résoudre les problèmes d'actions invisibles dans le campement. Nous tachons de faire au mieux et espérons résoudre tout cela dans les délais les plus brefs.
+
+Merci de votre compréhension et surtout de votre patience
+
+Bon jeu
+
+--- #21 · msg337510 · Lun 10 Déc 2007, 15:55 · Looping (Grand Gourou)
+[Citer]
+
+> inaho_beach
+
+Date d'échéance: Jamais
+
+Motif: A posté un message faisant du commerce de codes. A été averti que ce procédé n'était pas autorisé sur le forum, mais a continué en floodant les boites à MP des forumeurs.
+
+--- #21 · msg517916 · Lun 07 Jui 2008, 11:55 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Lundi 7 Juillet - 11h55
+
+Le serveur sera mis en maintenance d'ici 5 minutes afin de fermer les ruines.
+
+Tous les joueurs qui s'y trouvent encore seront ramenés à l'entrée. Il est possible que pendant cette sortie vous rencontriez un animal et que par conséquent vous mourriez.
+
+La durée de cette fermeture ne devrait pas excéder les 30 minutes.
+
+--- #22 · msg373171 · Ven 18 Jan 2008, 16:12 · Lline (Modératrice)
+[Citer]
+
+> jackK et ses autres comptes ou futurs comptes (dont ThC)
+
+Date d'échéance: 8 jours... pour le moment.
+
+Motif: se complait dans le SMS, avec une forte tendance au flood et au trollisme, faisant fi des avertissements qui lui sont adressés et supprimant son compte à la moindre remarque pour mieux revenir sous un autre nom.
+
+--- #22 · msg524575 · Jeu 17 Jui 2008, 09:54 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Jeudi 17 Juillet - 9h45
+
+Un problème sur la deuxième partie de la quête "le chemin du pirate" a rendu possible la récupération d'une nouvelle idole alors qu'ils avaient fini en théorie la quête.
+
+L'un d'entre vous a pris la peine de m'envoyer un mp pour me prévenir que cette faille existait. Il sera en conséquence récompensé pour cela.
+
+Quand aux autres qui se sont bien gardés de me tenir informer de leur trouvaille, je vais conserver une liste de leur pseudo. Je verrai dans la journée avec Angelstar les mesures à prendre.
+
+Je vous rappelle que toute exploitation d'une faille du système est susceptible de rencontrer des représailles. N'essayez pas de jouer à ce petit jeu avec moi. Je peux être très dur quand il le faut jusqu'à la suppression de votre compte joueur.
+
+Bien entendu vos idoles en trop seront supprimés automatiquement durant la matinée.
+
+Bon jeu à tous !
+
+--- #23 · msg374375 · Sam 19 Jan 2008, 23:29 · Lline (Modératrice)
+[Citer]
+
+> Alain
+
+Date d'échéance: 8 jours
+
+Motif: SPOIL sur une partie du contenu du coffre au trésor.
+
+--- #23 · msg526884 · Lun 21 Jui 2008, 14:00 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Lundi 21 Juillet - 13h55
+
+Je vais couper le jeu afin de déployer des nouveautés. Cette coupure est prévu pour 14h30 et durera je pense au moins 2 heures.
+
+Vous aurez la joie de découvrir à votre retour :
+- Une nouvelle sous catégorie dans l'onglet "Ressources".
+- L'onglet "Bidouilles" sera ordonné sous forme de sous onglet.
+- L'onglet "Objets de quête" sera également mieux rangé.
+- Les cristaux luminescents se trouveront désormais dans le sous onglet "Bidouilles de matière première".
+- L'île où vont se crasher les avions sera dorénavant Karaho.
+
+Bon jeu à tous !
+
+Lundi 21 Juillet - 17h15
+
+Le jeu est ouvert.
+
+Amusez vous bien !
+
+--- #24 · msg396954 · Mer 13 Fév 2008, 19:59 · Jack Sparrow (ComMODOre grillé d'Inaho)
+[Citer]
+
+> titehandballeuse
+
+Date d'échéance : 14 jours
+
+Motif : A révélé le contenu du coffre
+
+--- #24 · msg527386 · Mar 22 Jui 2008, 10:12 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Lundi 22 Juillet - 10h10
+
+Le jeu est coupé depuis maintenant une vingtaine de minutes afin de réparer les problèmes sur les forges personnelles que certains d'entre vous ont rencontré ce matin.
+
+J'espère que cette coupure ne sera pas trop longue.
+
+Merci de votre patience.
+
+--- #25 · msg403762 · Dim 24 Fév 2008, 10:50 · Lline (Modératrice)
+[Citer]
+
+> sullivan05
+
+Date d'échéance : 2 jours
+
+Motif : A révélé le nom de l'un des nouveaux items de l'event spécial du WE.
+
+--- #25 · msg531062 · Lun 28 Jui 2008, 16:25 · PhilouZ (Graphiste de 650km)
+Lundi 28 Juillet - 13h05
+
+Nous allons couper le jeu afin de déployer des nouveautés. Cette coupure est prévu pour 14h00 et durera environ 1 heures.
+
+Vous aurez la joie de découvrir à votre retour :
+- Une modification de la page fabrication permettant de fabriquer des objets même sans avoir tout les composants nécessaire à partir du moment où vous en avez les ressources.
+- Une correction à l'intérieur des ruines au niveau de la gestion des actions.
+- Une modification de la procédure d'affichage des valeurs d'attaque et de défense a été effectuée.
+- Les ruines vous livreront un nouvelle part de leurs mystères et de nouvelles actions seront donc disponible.
+
+Bon jeu à tous !
+
+Lundi 28 Juillet - 16h25
+
+Nous allons devoir couper le jeu pendant quelques dizaines de minutes afin de redéployer un petit addon pour la page fabrication.
+
+Bon jeu à tous !
+
+--- #26 · msg417210 · Jeu 13 Mar 2008, 01:13 · Soliante [Absente] (Angel Modotte)
+[Citer]
+
+> Samanjaro
+
+Date d'échéance : 2 jours
+
+Motif : Insulte par mp (Accusation olfactive infondée envers une modératrice)
+
+--- #26 · msg537962 · Lun 11 Aoû 2008, 12:19 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Lundi 11 août - 12h20
+
+Bonjour à tous,
+
+en raison d'un problème important sur le système de passage de niveaux et de calculs des objectifs le jeu sera coupé à 14h00 pour une durée de 30 minutes environ.
+
+Si après la coupure le problème persiste un plan d'urgence est prévu et il y aura une nouvelle coupure de 30 minutes environ. Mais nous espérons ne pas devoir en arriver là.
+
+Suite à cette maintenance si le problème est bien résolu le jeu devrait gagner en fluidité quelques heures plus tard.
+
+Merci de votre patience.
+
+--- #27 · msg419544 · Sam 15 Mar 2008, 12:50 · AdelK (Lline's padawan)
+[Citer]
+
+> bestboule
+
+Date d'échéance: 2 mois
+
+Motif: Insultes caractérisées
+
+--- #27 · msg538097 · Lun 11 Aoû 2008, 15:43 · Dark PhilouZ (Graphiste de 650km)
+Lundi 11 août - 15h43
+
+Bonjour bonjour,
+
+parfois quand on est chargé de boulot et qu'on doit tout faire rapidement, il peut nous arriver de faire une petite erreur, comme par exemple mettre une icône qui ne correspond pas vraiment à l'objet.
+
+Ainsi, une icône que certains auront découvert ce weekend et qui était verte a changé de forme et est devenue noire. Ainsi bien plus proche de la réalité. Méa culpa.
+
+--- #28 · msg452633 · Sam 19 Avr 2008, 20:54 · Lline (Modératrice)
+[Citer]
+
+> simba202
+
+Date d'échéance : 1 mois
+
+Motif : spoil à répétition sur les artefacts du coffre au trésor, malgré un avertissement
+
+--- #28 · msg540994 · Lun 18 Aoû 2008, 14:03 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Lundi 18 août - 14h05
+
+Le jeu sera mis en maintenance à 14h30. La coupure durera environ 30 minutes.
+
+Vous aurez ensuite la possibilité de régler dans la page profil un nouveau paramètre vous permettant de recevoir 5 à 6 fois par an sous la forme d'un email les bons plans de 650km.com.
+
+Par défaut, les personnes ayant souhaité recevoir la lettre d'information recevront également les bon plans de 650km.com.
+
+Si cela ne vous intéresse pas il vous suffira de décocher la case et de sauvegarder votre profil.
+
+Bon jeu à tous !
+
+Lundi 18 août - 15h20
+
+Notre hébergeur subit quelques problèmes mais rien de grave. La prolongation de la maintenance ne devrait pas être trop longue.
+
+Merci de votre patience.
+
+--- #29 · msg453469 · Dim 20 Avr 2008, 21:21 · Looping (Grand Gourou)
+[Citer]
+
+> Samaranjo
+
+Date d'échéance : jamais
+
+Motif : Trollisme
+
+--- #29 · msg549962 · Mar 02 Sep 2008, 15:30 · Dark PhilouZ (Graphiste de 650km)
+Mardi 2 Septembre - 15h30
+
+Le jeu est en maintenance depuis 14h30. La coupure dure depuis 1 heure et termineras d'ici peu.
+
+Au programme, des ajouts, des modifications, des quêtes, des salles des ruines modifiées et tout un tas d'autres surprises...
+
+De plus, l'icône de la bouteille d'huile a été modifiée et l'alcool est devenue une bouteille d'alcool avec son icône qui a également changée.
+
+Bon jeu à tous !
+
+--- #30 · msg465795 · Lun 05 Mai 2008, 10:18 · PhilouZ (Graphiste de 650km)
+[Citer]
+
+> fomalhaut (et son multicompte Liane)
+
+Date d'échéance : Lun 12 Mai 2008
+
+Motif : Répétitions de signature abusive et insulte aux modérateurs
+
+--- #30 · msg559621 · Mer 17 Sep 2008, 12:28 · Dark PhilouZ (Graphiste de 650km)
+Mercredi 17 Septembre - 12h27
+
+Une maintenance aura lieu à 14h00. Elle devrait durer 2 à 3 heures mais apporteras son lot de surprises.
+
+Bon jeu à tous !
+
+--- #31 · msg466032 · Lun 05 Mai 2008, 17:29 · PhilouZ (Graphiste de 650km)
+[Citer]
+
+> marcmax
+
+Date d'échéance : Lun 12 Mai 2008
+
+Motif : Propos incorrects à propos du concours et grossièretés
+
+--- #31 · msg560756 · Jeu 18 Sep 2008, 11:21 · Dark PhilouZ (Graphiste de 650km)
+Jeudi 18 Septembre - 11h22
+
+[image http://media.650km.com/media/7/data/environnements/28/12228372.jpg]
+
+Nous venons de remettre en place le header d'Haka qui vous aidera à mieux comprendre la quête. L'ancien header est resté chargé alors on l'a forcé à aller faire un petit tour ailleurs.
+
+Nous vous rappelons que vous n'êtes pas obligé d'acheter des filets à papillons ou des gros sacs à papillons pour faire la récolte mais ces artefacts vous aideront à en récolter en plus grand nombre et à en stocker beaucoup plus avant de devoir retourner vider vos sacs chez Haka.
+
+Bon jeu et bonne chasse à tous.
+
+--- #32 · msg473898 · Ven 16 Mai 2008, 11:37 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+[Citer]
+
+> SEUL et tout ses multi-comptes
+
+Date d'échéance : Ven 30 Mai 2008
+
+Motif : Propos incorrects, signature provocatrice.
+
+--- #32 · msg561031 · Jeu 18 Sep 2008, 16:23 · Dark PhilouZ (Graphiste de 650km)
+Jeudi 18 Septembre - 16h15
+
+Le jeu va passer en maintenance à 16h30 et devrait durer environ 1h30.
+
+Cette maintenance aura pour but de corriger certains bugs et soucis de la boutique comme la clarté des offres sur la page d'accueil, et de spécifier le type de paiement de ces offres.
+
+--- #33 · msg561840 · Ven 19 Sep 2008, 13:33 · PhilouZ (Graphiste de 650km)
+Jeudi 19 Septembre - 13h33
+
+Le jeu va passer en maintenance à partir de maintenant et ce pendant 5 minutes.
+
+Edit: le jeu a réouvert et les liens pubs en flash sur les promotions actuelles est enfin redevenue dynamique et tourne sur les offres du moment.
+
+--- #34 · msg564290 · Mar 23 Sep 2008, 14:20 · PhilouZ (Graphiste de 650km)
+mardi 23 Septembre - 14h20
+
+Le jeu est passé en maintenance depuis quelques minutes. cette maintenance devrait durer une petite heure.
+
+Merci de votre compréhension.
+
+--- #35 · msg564336 · Mar 23 Sep 2008, 15:12 · PhilouZ (Graphiste de 650km)
+mardi 23 Septembre - 15h12
+
+Un cafard un peu plus coriace que prévu risque de prolonger de quelques minutes supplémentaires la maintenance.
+
+On fais en sorte de le gazer de bombe diverses et variés et on lui balance des roquettes SQL anti-moustiques en espérant que ça marche.
+
+On vous tiendra informé à moins que vous ne voyez par vous même que le site est sorti de la maintenance.
+
+Bon forum en attendant ^^
+
+--- #36 · msg564402 · Mar 23 Sep 2008, 15:56 · PhilouZ (Graphiste de 650km)
+Mardi 23 Septembre - 15h58
+
+Merdouille, on a perdu Angelstar dans un couloir, il a voulu partir seul en expédition pour traquer la bête et il s'est fait piéger...
+
+YaPaDeSouci et moi même préparons une expédition pour aller le chercher, nous avons fait le plein d'eau de nourriture et de graines de guarana.
+
+Revolver nous a dit que ce n'était pas la peine de tenter de le sauver et que la bestiole oserait pas y toucher, mais on a un gros doute sur ce dernier fait.
+
+La bête se débat et nous sommes toujours à ses trousses... On en a encore pour quelques temps le temps de l'assommer et de l'attirer hors du système.
+
+Souhaitez nous bonne chance.
+
+--- #37 · msg564467 · Mar 23 Sep 2008, 16:42 · PhilouZ (Graphiste de 650km)
+Mardi 23 Septembre - 16h42
+
+Et voilà :
+
+[image http://www.tvacres.com/images/bug_raid2.jpg]
+
+Bon jeu
+
+--- #38 · msg568599 · Mer 01 Oct 2008, 15:24 · PhilouZ (Graphiste de 650km)
+Mercredi 1er octobre - 15h23
+
+Suite à la maintenance de toute la matinée, le jeu a réouvert ses portes.
+Il est possible que le site repasse en maintenance au cours de la semaine pour effectuer quelques réglages.
+
+Bon jeu
+
+--- #39 · msg572520 · Lun 06 Oct 2008, 14:12 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Lundi 6 octobre - 14h00
+
+Le jeu est mis en maintenance pour environ 30 à 40 minutes.
+
+Cela va être l'occasion de corriger quelques bugs comme celui de la carte. Je vais essayer également de modifier les fichiers liés à l'AJAX afin de voir si cela aide ceux qui ont des problèmes avec des navigateurs préhistoriques.
+
+De plus, quelques changements niveau ergonomie vont avoir lieu comme l'affichage automatique des news lorsque celles ci ont été mises à jour ou bien l'affichage des bidouilles lorsque l'on clique sur la fabrication au lieu des armes.
+
+Bon jeu à tous!
+
+--- #40 · msg572548 · Lun 06 Oct 2008, 14:45 · PhilouZ (Graphiste de 650km)
+Lundi 6 octobre - 14h43
+
+La maintenance continue et on termine les derniers ajustements Ajaxiens. La crasse s'en va partout à YaPaDeSouci en rajoute une couche.
+
+Au passage, vous devriez voir l'état des locaux depuis qu'on utilise l'Ajax, tout le monde respire un peu mieux tellement ça fais du frais. le serveur nous en remercie et c'est grâce à cela qu'on peut préparer encore plus de surprises pour les temps à venir.
+
+Merci le Mr propre d'Omegames.
+
+--- #41 · msg572594 · Lun 06 Oct 2008, 15:21 · PhilouZ (Graphiste de 650km)
+Lundi 6 octobre - 15h21
+
+La maintenance est terminée.
+
+Bon jeu à tous
+
+--- #42 · msg574517 · Jeu 09 Oct 2008, 10:30 · PhilouZ (Graphiste de 650km)
+Jeudi 9 octobre - 10h30
+
+Je viens à peine de terminer la tenue de la grande gagnante du concours de la chasse aux papillons, je lui ai remis son lot et attend ses impressions.
+
+Pour avoir moi même testé la tenue face à quelques bêtes plus ou moins féroces, je peux vous dire que certaines bébêtes y ont laissé de la fourrure.
+
+Les pauvres, ils ne savaient pas que rosiesite était aussi bonne couturière et une guerrière habile.
+
+Bon jeu à tous
+
+--- #43 · msg577586 · Mer 15 Oct 2008, 12:09 · PhilouZ (Graphiste de 650km)
+Mercredi 15 octobre - 12h09
+
+Une maintenance aura lieu en début d'après midi pour quelques rééquilibrages dans le jeu, notamment au niveau des attributions des PA par les animaux et de l'objectif qui aura fait couler tant d'encres.
+
+Nous vous avions demandés d'attendre quelques jours voir semaines pour tester ce nouvel objectif avant de crier au scandale.
+Nous avons donc eu le temps de tester et de mettre à profit certaines de vos remarques pour nous forger notre propre opinion.
+
+La maintenance commencera à 14h00, nous ne pouvons pas encore annoncer de délai pour celle ci, mais nous espérons qu'elle ne durera pas plus d'une heure.
+
+Merci de votre écoute et de votre compréhension
+
+Bon jeu à tous
+
+--- #50 · msg630912 · Ven 16 Jan 2009, 11:27 · PhilouZ (Graphiste de 650km)
+Vendredi 16 Janvier 2009 - 11h27
+
+Sympa ces petites astuces de jeu mais qu'est-ce que ça peut bien vouloir dire ?
+
+--- #51 · msg631265 · Ven 16 Jan 2009, 17:58 · PhilouZ (Graphiste de 650km)
+Vendredi 16 Janvier 2009 - 17h58
+
+Et pendant que les joueurs cliquent comme des fous pour ouvrir le temple des Dévs, ces même Dévs restent à travailler pour sortir la nouvelle version du site d'Omegames.
+
+Ils sont forts mais où vont-ils chercher tout ça ?
+
+--- #52 · msg633451 · Lun 19 Jan 2009, 11:03 · PhilouZ (Graphiste de 650km)
+Lundi 19 Janvier 2009 - 11h03
+
+Le blog d'Omegames a été mis à jour.

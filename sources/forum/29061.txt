@@ -1,0 +1,203 @@
+# [A LIRE] Site inaccessible -> En cours de maintenance, pas de panique ;)
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=29061.0
+messages: 40 (captures lues : 3)
+
+--- #0 · msg414365 · Dim 09 Mar 2008, 20:34 · jub47 (Shaolanom)
+Edit by Lline
+
+[Citer]
+
+> Le jeu a été fermé quelques heures et l'équipe d'Omegames travaille toujours dessus actuellement, donc il peut arriver qu'il soit à nouveau mis en maintenance à tout moment. Le jeu risque donc d'être instable pendant quelques temps encore.
+
+--- #1 · msg414373 · Dim 09 Mar 2008, 20:37 · prune999 (Mokonahiné)
+J'ai réussi à me connecter un petit peu et à aller dans mon campement..... ils doivent travailler sur le bug....
+
+--- #2 · msg414375 · Dim 09 Mar 2008, 20:39 · jub47 (Shaolanom)
+oui je me disait la même chose les devs doivent travailler sur les bugs merci a eux
+
+--- #3 · msg414376 · Dim 09 Mar 2008, 20:41 · micfred (Inahoori)
+Vous les voyez bosser un dimanche soir, vous?
+
+--- #4 · msg414377 · Dim 09 Mar 2008, 20:41 · titSarthoise (Shaolanana)
+[Citation de: Tourix le Dim 09 Mar 2008, 20:23]
+
+> Nous avons mis en place une solution qui résout le soucis. Cependant il va nous falloir effectuer plus de recherches pour en identifier précisément l'origine.
+
+edit : Micfred --> incroyable mais vrai
+
+--- #5 · msg414397 · Dim 09 Mar 2008, 20:50 · rapadonf (Major Geek)
+J'avais constaté des soucis d'affichage sur la page de messagerie avant que le site devienne inaccessible, j'ai bien cru à des nouveautés...
+Mais j'ai vite réalisé qu'ils devaient certainement bosser sur le bug d'accès aux pages vitales du jeu !
+
+Merci l'équipe, on vous aime
+
+--- #6 · msg414406 · Dim 09 Mar 2008, 20:55 · Minibenou (Inahoori)
+Il faut s'armer d'un peu de patience.
+
+Débugger est souvent plus facile lorsque le serveur n'est pas assaillit par des centaines de connections et des milliers de requètes...
+
+Surtout qu'on est bientôt à la mise à jour, chacun rentre chez soit...
+
+--- #7 · msg414413 · Dim 09 Mar 2008, 21:05 · amadeo76 (Shaolanom)
+oui, bon courage à vous et surtout à vos copines, elles doivent faire la goule si elles font pas partie de l'equipe alors une tite pensée pour elle
+
+--- #8 · msg414426 · Dim 09 Mar 2008, 21:30 · Looping (Evil Moderator)
+[Citation de: micfred le Dim 09 Mar 2008, 20:41]
+
+> Vous les voyez bosser un dimanche soir, vous?
+
+Et bien tu serais surpris !! Cela dit, la section bug n'est pas une section à discussion et encore moins à flood. Donc je ferme cette discussion
+
+--- #9 · msg414702 · Lun 10 Mar 2008, 12:26 · gouzdaille (Shaolanom)
+juste un point de retour d'info concernant le jeu : tout a l'air de fonctionner tout de suite, chaque onglet permet d'arriver aux pages désirées. La fluidité du jeu est normal, et semble stable.
+Hier soir, comme tout le monde, ca marchait pas !
+Bon courage aux devs !
+
+--- #10 · msg414703 · Lun 10 Mar 2008, 12:29 · Tourix (Élu plus belle paire de fesses 2008)
+Nous sommes en train d'étudier d'où viennent les soucis qui empêchent d'accéder aux pages, c'est effectivement pour ça que le jeu est instable en ce moment.
+
+Désolé pour la gêne occasionnée
+
+--- #11 · msg414814 · Lun 10 Mar 2008, 14:29 · tropy (Inahoderi)
+J'ai eu accès au jeu et les pages fonctionnaient tout à fait normalement sur mes deux comptes.
+Cependant, lorsque l'un de mes persos a passé son niveau, après avoir fabriqué les objets nécessaires, les pages qui étaient inaccessibles ce week-end le sont redevenues.
+Si cette info peut aider les devs à résoudre le problème...
+Bon courage à vous en tout cas et merci de votre boulot !
+
+--- #12 · msg414883 · Lun 10 Mar 2008, 15:26 · poupette62
+Allez, je vous remonte le moral, j'ai pu aller un peu sur mon compte, et j'ai eu le temps de voir qu'il y aura de nouveaux mini-jeux. Pour l'instant ils ne fonctionnent pas encore, mais ils sont déjà présents, c'est bon signe. Alors patience, et à bientôt sur ce super jeu.
+
+--- #13 · msg414952 · Lun 10 Mar 2008, 15:59 · Tourix (Élu plus belle paire de fesses 2008)
+euh...
+Non en fait t'as rien vu.
+
+Je suis un Men In Black, regarde bien la lumière. *flash*
+
+Non plus sérieusement, nous avons accidentellement déployé une mauvaise version que nous n'avions pas retenue. Désolé pour les faux espoirs
+
+--- #14 · msg414959 · Lun 10 Mar 2008, 16:01 · harry (Inahoori)
+
+
+--- #15 · msg415100 · Lun 10 Mar 2008, 17:27 · ll33003 (Inahoderi)
+Moi je ne peux pas du tout me connecter. Ça m'énerve. J'espère que le problème sera bientôt résolu.
+
+--- #16 · msg415110 · Lun 10 Mar 2008, 17:31 · Dark Irina (Demonic Angel)
+Personne ne peut se connecter, pas la peine de t'enerver, le jeu est en maintenance
+
+--- #17 · msg415161 · Lun 10 Mar 2008, 18:08 · poupette62
+bon d'accord, je n'ai rien vu, ya plus rien, j'ai du manger un truc bizzarre à midi.
+
+--- #18 · msg415210 · Lun 10 Mar 2008, 18:49 · Asianboy
+Plusieurs déconnexions (inexpliquées ?)... Bizarre.
+
+--- #19 · msg415214 · Lun 10 Mar 2008, 18:53 · jub47 (Shaolanom)
+News du 9/03/08
+Le jeu est plus ou moins accessible mais toujours en cours de maintenance,
+rendant le jeu instable. Des coupures peuvent donc survenir à tout moment.
+voila tous
+
+--- #20 · msg415242 · Lun 10 Mar 2008, 19:26 · lamiedecoeur (Inahoderi)
+et je confirme le bug !!!!!! depuis hier je n arrive que tres peu de temps aavoir acces a mes deux comptes et j ai du repartir tout mes points aptitudes en totalite !! j esperes que cela va s arranger.
+
+--- #21 · msg415316 · Lun 10 Mar 2008, 21:05 · Lline (Bibliothécaire)
+Ce n'est pas un bug... tu trouveras plus d'infos dans l'annonce en en-tête du forum d'un part, et dans ce topic [http://forum.650km.com/index.php?topic=28727.0] d'autre part
+
+--- #22 · msg415431 · Lun 10 Mar 2008, 23:42 · worldismad
+waou
+il valait le coup ce bug : malgré l'heure et le nombre de joueur connectés c'est vraiment fluide
+merci
+
+--- #23 · msg415464 · Mar 11 Mar 2008, 06:51 · karagoula (Inahoderi)
+Ben pour moi cane marche toujours pas aujourd'hui.Et vous?
+
+--- #24 · msg415466 · Mar 11 Mar 2008, 06:57 · OL69- (Inahoori)
+En maintenance ...
+
+Patientons !
+
+--- #25 · msg415484 · Mar 11 Mar 2008, 07:47 · orchid (Inahoderi - Amazone tombeuse d'ours brun)
+Chez moi ça marche nickel depuis hier soir: fluidité et surtout retour de mes onglets campement et fabrication d'objets.Ouf! (courage à ceux pour qui ce n'est pas rétabli )
+
+Merci à vous qui travaillez pour qu'on s'amuse!
+
+--- #26 · msg415552 · Mar 11 Mar 2008, 10:38 · bune (Shaolanom)
+bizarre en ce qui me concerne
+Hier soir chez moi ça marchait
+Ce matin pareil, et la au boulot j'ai l'écran "site en maintenance"
+C'est général ou c'est au taf que ça déconne ?
+
+Bune
+
+--- #27 · msg415582 · Mar 11 Mar 2008, 11:21 · caCtus (Miss Shaolan)
+Essaie la manip : Ctrl + F5. Ca forcera l'actualisation, en général ça suffit.
+
+--- #28 · msg415895 · Mar 11 Mar 2008, 16:57 · Tourix (Élu plus belle paire de fesses 2008)
+je suis content de voir que ça porte ses fruits.
+
+Encore désolé pour la gêne occasionnée
+
+--- #29 · msg416551 · Mer 12 Mar 2008, 13:37 · zazaboum (Inahoderi - 1 averto pour vulgarité/aggressivité)
+Est-ce que à chaque fois que le message "une erreur technique..... un message a été envoyé..." vous en recevez un ? Comment arrivez-vous à les gérer ? Ça doit en faire un "certain" nombre ! Et ça change quoi en fait puisque vous savez que le jeu est instable ?
+
+Question qui ne sert à rien, mais je me la pose à chaque fois que je ne peux pas me connecter et que je vois cette phrase.
+
+edit : c'est rigolo, j'ai voulu connecter Erratum et en fait je suis sur le compte Zaza avec lequel j'avais essayé juste avant !
+
+--- #30 · msg416587 · Mer 12 Mar 2008, 14:09 · potter67
+il m'ai arrivé la même chose, Zaza et même en me dirigeant vers le nord mon personnage est parti vers le sud, la tornade certainement
+
+--- #31 · msg416603 · Mer 12 Mar 2008, 14:20 · mappy
+oh là là on est mercredi 12 mars et c'est dur de se connecter. mais bon je pense que les technicos s'activent. Bon courage à eux !!!
+
+j'ai un soucis également au sujet des trocs mais je ne sais pas si c'est ici qu'il faut que je le mette. j'ai proposé des trocs qui ont été acceptés et ont très bien fonctionné par contre ils n'apparaissent pas comme "troc accepté". Est ce bien normal ?
+merci de votre réponse où de m'indiquer où je dois poster (je suis pas très douée et j'ai un peu de mal à me diriger)
+
+a très bientôt
+
+--- #32 · msg416624 · Mer 12 Mar 2008, 14:36 · zazaboum (Inahoderi - 1 averto pour vulgarité/aggressivité)
+On ne voit pas si nos trocs ont été acceptés. C'est à celui qui accepte de te le dire. Par contre si ils sont refusés tu reçois un message automatique.
+
+--- #33 · msg416625 · Mer 12 Mar 2008, 14:38 · Lunenoire (Shaolanana)
+Je pense qu'il veut dire que sur la page des trocs ses trocs ne passent pas de "en attente" à "Accepté"
+
+--- #34 · msg416666 · Mer 12 Mar 2008, 15:21 · StevAustin (Inahoori)
+Bonjour
+
+J'aime bien ce jeu mais là je commence a pogner les nerfs un peu.... Je perds des trucs je ne peux me doucher ds mon ampement mon campement inaccessible.... À Quand cela va être réglé..?
+
+Seront nous dédommagé?
+
+--- #35 · msg416669 · Mer 12 Mar 2008, 15:26 · Bigbentem (Mister Inaho)
+StevAustin, dédommagé de quoi???
+Tu ne paye pas un service que je sache... enfin je ne crois pas!!!
+De plus pour la douche ce matin ça fonctionnais donc tout ces problème là sont résolu, là, nous somme juste face à serveur quelque peu récalcitrant qui refuse de tourner rond;) donc un peu de patience ça va revenir en attendant doit bien y avoir des choses a faire au Québec, il est encore tot chez vous donc calme et sérénité...
+
+--- #36 · msg416673 · Mer 12 Mar 2008, 15:30 · StevAustin (Inahoori)
+[Citation de: Bigbentem le Mer 12 Mar 2008, 15:26]
+
+> StevAustin, dédommagé de quoi???
+> Tu ne paye pas un service que je sache... enfin je ne crois pas!!!
+> De plus pour la douche ce matin ça fonctionnais donc tout ces problème là sont résolu, là, nous somme juste face à serveur quelque peu récalcitrant qui refuse de tourner rond;) donc un peu de patience ça va revenir en attendant doit bien y avoir des choses a faire au Québec, il est encore tot chez vous donc calme et sérénité...
+
+Quelle réponse intelligente!!! Wow je suis ébloui
+
+--- #37 · msg416681 · Mer 12 Mar 2008, 15:37 · clo (Inahoderi)
+3 messages et tu es déja désagréable ...
+
+Comment crois tu que ton ironie va aider à résoudre les bugs ? D'autre part, oui, il arrive que nous sayons dédommagés en sachets de thé. Omegames n'a pas interêt à perdre ses joueurs !Donc puisque tu n'as pas le choix, tu attends et tu essayes de ne pas t'énerver inutilement.
+
+--- #38 · msg416685 · Mer 12 Mar 2008, 15:39 · StevAustin (Inahoori)
+[Citation de: clo le Mer 12 Mar 2008, 15:37]
+
+> 3 messages et tu es déja désagréable ...
+
+> Comment crois tu que ton ironie va aider à résoudre les bugs ? D'autre part, oui, il arrive que nous sayons dédommagés en sachets de thé. Omegames n'a pas interêt à perdre ses joueurs !Donc puisque tu n'as pas le choix, tu attends et tu essayes de ne pas t'énerver inutilement.
+
+Merci de ta réponse au moins toi tu m'as éclairé;) Et non je suis pas énervé lol mais je hais des réponses comme j'ai eu. Au moins toi tu as pris le temps de m'expliquer pour le thé et je t'en remerci!!!
+
+--- #39 · msg416690 · Mer 12 Mar 2008, 15:41 · Angie (Shibari d'Enfer)
+tu peux ne pas aimer la réponse de Bigbentem, mais tu peux être respectueux dans ta réponse aussi
+
+effectivement Omegames a toujours fait quelquechose pour dédommager les joueurs des désagréments

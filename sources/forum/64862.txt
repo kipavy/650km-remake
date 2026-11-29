@@ -1,0 +1,262 @@
+# [Général] Pb serveur OVH
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=64862.0
+messages: 50 (captures lues : 2)
+
+--- #0 · msg834982 · Jeu 27 Mai 2010, 05:45 · Angelstar (Grand stratéguerre de l'archipel)
+Bonsoir,
+Cette nuit le serveur OVH où sont chargées les pages de 650km est en défaut.
+L'équipe d'OVH tente son maximum pour remettre le jeu en état le plus vite possible.
+
+Merci de votre patience.
+
+--- #1 · msg834996 · Jeu 27 Mai 2010, 07:05 · brezette (Inahoori)
+bonjour, c'est devenu une habitude chez eux?
+
+--- #2 · msg835000 · Jeu 27 Mai 2010, 07:20 · alléedesalouettes
+C'est bien vrai mais soyons patients
+
+--- #3 · msg835002 · Jeu 27 Mai 2010, 07:21 · Robinson.Nad (Shaolanana)
+Heureusement qu'il y a l'évent sur le fofo pour que l'on s'amuse en attendant.
+
+--- #4 · msg835004 · Jeu 27 Mai 2010, 07:27 · dine72 (Phi-Karaho)
+ben oui venez donc faire un petit tour à La Foire aux Quasi-Modos, ca permettra de patienter...
+
+--- #5 · msg835027 · Jeu 27 Mai 2010, 08:14 · john doe (Mister Shaolan)
+quelqu'un se souvient de comment faire les actions du campement en cas de bug ?
+
+--- #6 · msg835035 · Jeu 27 Mai 2010, 08:36 · orangevg (Mu-Karaho)
+pour faire les actions du campements et autres, on peut se référer au dernier sujet relatif à ce problème:
+
+http://forum.650km.com/index.php?topic=63781.0
+
+vous y retrouverez en premier post un récapitulatif bien utile.
+
+--- #7 · msg835036 · Jeu 27 Mai 2010, 08:36 · dine72 (Phi-Karaho)
+Je crois que c'est ça
+http://www.650km.com/jeu/campement.html
+
+--- #8 · msg835039 · Jeu 27 Mai 2010, 08:55 · bonowrc (Inahoori)
+on retourne aux sources, comme les jeux sous ms-dos ou il fallait écrire les actions que l'on voulait réaliser.
+
+--- #9 · msg835062 · Jeu 27 Mai 2010, 09:43 · basal thrull
+[Citation de: orangevg le Jeu 27 Mai 2010, 08:36]
+
+> pour faire les actions du campements et autres, on peut se référer au dernier sujet relatif à ce problème:
+
+> http://forum.650km.com/index.php?topic=63781.0
+
+> vous y retrouverez en premier post un récapitulatif bien utile.
+
+le point sur les actions de déplacement est un lien mort... pour héberger une image faites le sous noelshack, elle reste bien plus longtemps sur la base de donnée
+
+--- #10 · msg835114 · Jeu 27 Mai 2010, 10:40 · spountchzy
+ca devient presque un jeu dans le jeu pour certains de jouer en mode BUG!!!
+
+Moi, franchement ca me désole, qu'un site comme celui ci n'a pas eu la sagesse, de prendre plus de précautions, quand on sait (et j'en fais partie) que certains ne jouent pas que gratuitement!!!
+C'est limite un manque de respect pour ceux qui donne de l'argent pour que le site fonctionne correctement!!!!
+
+Mais bon si ca amuse la majorité, je m'incline et j'attends mes pets de lapin gratuit pour me réveiller, de mon comas... comme l'autre fois...
+
+Sur ce bon jeu a toutes et a tous
+
+--- #11 · msg835124 · Jeu 27 Mai 2010, 11:06 · moxfulder69
+@ spountchzy : je comprends bien ta frustration en tant que client "payant" mais il se trouve que ce sont les serveurs de l'hébergeur qui ont un problème (semble-t-il quelque peu récurrent chez OVH). Le site lui-même n'y est pour rien. Même si Angel sauvegarde les données, les remettre sur un serveur qui ne fonctionne pas ne changera rien.
+A part investir dans son propre serveur avec tout ce que cela entraine derrière (ou changer d'hébergeur), je ne vois pas ce qu'il peut faire...
+
+PS : ça marchait encore vers 4h45 et plus vers 5h15... entre mon départ du boulot et mon arrivée à la maison.
+
+--- #12 · msg835180 · Jeu 27 Mai 2010, 12:04 · martineh
+bonjour
+moi je suis trés dessus car je passe par mois la somme de 60 à 90 euros
+voilà ce que j'avais a dire
+martineh
+PS ET EN PLUS J'ADORE CE JEU
+
+--- #13 · msg835182 · Jeu 27 Mai 2010, 12:09 · Orq64 (Inahoori)
+[Citation de: basal thrull le Jeu 27 Mai 2010, 09:43]
+
+> le point sur les actions de déplacement est un lien mort... pour héberger une image faites le sous noelshack, elle reste bien plus longtemps sur la base de donnée
+
+Flûte, c'est celui qu'il me fallait.
+
+--- #14 · msg835195 · Jeu 27 Mai 2010, 12:39 · prairie (Shaolanana)
+N'oubliez pas il y a aussi le coup:on ouvre sa page 650km puis on va sur n'importe quel autre site (trouvé dans vos favoris par exemple) et on fait"reculer d'une page"
+
+--- #15 · msg835200 · Jeu 27 Mai 2010, 12:55 · Roby Fanion (Shaolanana)
+quand un serveur " déconne " aussi souvent, l' idéal serait d' en changer. c' est vrai que ces pannes sont frustrantes. allez, courage tout le monde
+
+--- #16 · msg835201 · Jeu 27 Mai 2010, 12:57 · john doe (Mister Shaolan)
+merci pour le lien du campement (j'avais localisé le mien)ut
+mais ma question était plutôt sur les actions sur le campement dormir, boire etc etc ... peut-on (petit petons) quand même les faire et si oui comment .
+
+--- #17 · msg835210 · Jeu 27 Mai 2010, 13:09 · TarekDLuffy
+heureusement que c'est pas arrivé pendant les ruines sinon la galere lol
+
+--- #18 · msg835213 · Jeu 27 Mai 2010, 13:14 · josiezig
+[Citation de: Roby Fanion le Jeu 27 Mai 2010, 12:55]
+
+> quand un serveur " déconne " aussi souvent, l' idéal serait d' en changer.
+
+Ca déjà été suggéré, mais pas fait, apparemment
+
+--- #19 · msg835218 · Jeu 27 Mai 2010, 13:19 · Angelstar (Grand stratéguerre de l'archipel)
+Ca n'est malheureusement pas à nous de pouvoir décider de quand et de quoi OVH doit faire comme mise à jour de matériel ça serait trop simple...
+Le serveur est toujours en défaut et les test continue.
+
+--- #20 · msg835257 · Jeu 27 Mai 2010, 14:08 · Angelstar (Grand stratéguerre de l'archipel)
+Le problème est toujours actif.
+Le temps de réponses du service technique pour les urgence haute est de 12h.
+Il s'agirait d'un problème généralisé sur 1 migration de routeur OVH qui impacterai 1000 serveur dédié.
+Je vous tiens informé de l'évolution de la résolution.
+
+--- #21 · msg835277 · Jeu 27 Mai 2010, 14:43 · Jokerwinlo
+[Citation de: Angelstar le Jeu 27 Mai 2010, 13:19]
+
+> Ca n'est malheureusement pas à nous de pouvoir décider de quand et de quoi OVH doit faire comme mise à jour de matériel ça serait trop simple...
+> Le serveur est toujours en défaut et les test continue.
+
+OK, mais c'est quand même à vous de pouvoir décider de changer de serveur, non ?
+Pas tellement du genre râleuse mais là ça devient de plus en plus souvent répétitifs ce genre de problèmes...
+
+--- #22 · msg835280 · Jeu 27 Mai 2010, 14:49 · Angelstar (Grand stratéguerre de l'archipel)
+Je suis bien d'accord ça devient un peu trop fréquent... 3 fois depuis le début de l'année quand même...
+Pour le changement de serveur la seule chose que je peux faire (et que j'ai déjà fait) c'est demandé à changer d'emplacement de serveur, la réponse est assez clair, les mises à jours d'OVH suivent un planning précis et chacun aura son tour.
+Là ils sont en train de migrer 1 routeur qui contient 1000 site internet, le routeur à 6 ans et ils le change là.
+Malheureusement OVH reste encore la meilleure solution d'hébergement actuel donc il faut prendre son mal en patience, même si pour le coup je commence à en manquer sérieusement!
+
+--- #23 · msg835289 · Jeu 27 Mai 2010, 15:19 · rafjol
+quand estce que ca remarchera . je perd patience
+
+--- #24 · msg835298 · Jeu 27 Mai 2010, 15:33 · Youpey (Shaolanana)
+Bon c'est sûr c'est embêtant quand ça plante mais on peut se débrouiller quand même pour jouer. Le seul truc qui est casse pied là maintenant c'est la lenteur de chargement des pages.
+
+--- #25 · msg835309 · Jeu 27 Mai 2010, 15:47 · spriggan (Shaolanom)
+En tant qu'ancien client OVH... je n'ai qu'un conseil :
+FUYEEEEEEEEEZ
+
+n'importe quel petit data center artisanal fera beaucoup mieux l'affaire, croyez-moi !
+(et vos interloculteurs ne pourront pas etre + désagréables que nos amis d'OVH)
+
+bon courage pour cette Nième galère
+
+--- #26 · msg835312 · Jeu 27 Mai 2010, 15:48 · dine72 (Phi-Karaho)
+[Citation de: john doe le Jeu 27 Mai 2010, 12:57]
+
+> merci pour le lien du campement (j'avais localisé le mien)ut
+> mais ma question était plutôt sur les actions sur le campement dormir, boire etc etc ... peut-on (petit petons) quand même les faire et si oui comment .
+
+oui tu peux faire
+mais je viens de rentrer je me rappelle plus comment on fait donc je peux pas te dire exactement
+
+je repasse plus tard si c'est toujours coincé
+
+--- #27 · msg835317 · Jeu 27 Mai 2010, 15:54 · john doe (Mister Shaolan)
+Merchi Didine
+
+--- #28 · msg835333 · Jeu 27 Mai 2010, 16:08 · Youpey (Shaolanana)
+Voilà ce que je peux donner John doe :
+
+http://www.650km.com/jeu/se_nourrir.html?viandes=x (x étant le nombre que tu veux donner à manger, viandes est évidemment à remplacer par fruits ou poissons en fonction de ce que tu veux donner)
+http://www.650km.com/jeu/campement.html
+http://www.650km.com/jeu/inventaire.html
+http://www.650km.com/jeu/artefacts.html
+http://www.650km.com/jeu/equipement.html
+http://www.650km.com/jeu/bidouilles.html
+http://www.650km.com/jeu/outils.html
+http://www.650km.com/jeu/fabrication.html
+
+--- #29 · msg835334 · Jeu 27 Mai 2010, 16:09 · john doe (Mister Shaolan)
+merci j'ai déjà tout ça
+
+--- #30 · msg835338 · Jeu 27 Mai 2010, 16:11 · sud (Shaolanana)
+pour le campement il me semble que les actions sont comme pour les autres pages, disponibles.
+Il suffit d'être sur la case.
+
+--- #31 · msg835359 · Jeu 27 Mai 2010, 16:23 · dominin
+Il faudrait peut être que les admins pensent à changer d'hébergeur pour quelque chose de plus 'fiable' car le problème est relativement récurant...
+
+--- #32 · msg835375 · Jeu 27 Mai 2010, 16:37 · Angelstar (Grand stratéguerre de l'archipel)
+j'y travail paralèllement, mais j'espère pouvoir régler le souci là, puis faire la migration des données proprement.
+
+--- #33 · msg835397 · Jeu 27 Mai 2010, 16:54 · john doe (Mister Shaolan)
+[Citation de: sud le Jeu 27 Mai 2010, 16:11]
+
+> pour le campement il me semble que les actions sont comme pour les autres pages, disponibles.
+> Il suffit d'être sur la case.
+
+non les actions ne sont pas proposées, même avec la boite à malices qui permet de gratter automatiquement ou de faire quand même un super clic
+
+--- #34 · msg835403 · Jeu 27 Mai 2010, 16:56 · sud (Shaolanana)
+la dernière fois pourtant j'avais fait les actions campement...
+
+--- #35 · msg835410 · Jeu 27 Mai 2010, 16:59 · john doe (Mister Shaolan)
+ah je regarderais mieux toute à l'heure chez moi
+
+--- #36 · msg835421 · Jeu 27 Mai 2010, 17:06 · billegate (Shaolanom)
+patience.....
+je suis la depuis 2006.....et je ne me plaint pas ...les pannes ça arrive..
+ici le jeu évolue....c'est génial.....faite un tour sur jurrasiclife.com vous verrez un jeu au ralenti et avec celui la il faut de la patience........un level tous les 2 ans....
+
+bill
+
+--- #37 · msg835422 · Jeu 27 Mai 2010, 17:06 · Angelstar (Grand stratéguerre de l'archipel)
+bon, cette fois c'est décidé, je vais préparer la migration des données sur le serveur principale de notre hebergeur Typhon.
+3 erreur d'OVH en moins de 6 mois c'est 1 fois de trop.
+Désolé pour les problèmes que vous pourriez avoir les 2/3 prochains jours, nous allons essayer de faire ça de manière la plus transparente possible pour vous.
+
+--- #38 · msg835426 · Jeu 27 Mai 2010, 17:09 · orangevg (Mu-Karaho)
+pour ma part, aucun problème dans mon campement, j'y ai fait toutes les activités sans problème.
+
+--- #39 · msg835430 · Jeu 27 Mai 2010, 17:10 · sud (Shaolanana)
+ça donnera l'occasion (s'il y a problèmes) aux joueurs de venir s'amuser à la fête foraine. ^^
+
+--- #40 · msg835432 · Jeu 27 Mai 2010, 17:10 · Orq64 (Inahoori)
+Merci pour toutes les infos que tu nous as communiquées aujourd'hui, big chief.
+Bonne chance pour la grande migration.
+
+--- #41 · msg835435 · Jeu 27 Mai 2010, 17:12 · john doe (Mister Shaolan)
+courage pour la migration Angel !
+je suis entrain de me demander si les bugs ne sont pas liés à la présence d'évent forum ...
+
+--- #42 · msg835442 · Jeu 27 Mai 2010, 17:16 · orangevg (Mu-Karaho)
+alors supprimons les évents forum!!!!
+
+oui je sais. je ->[]
+
+--- #43 · msg835449 · Jeu 27 Mai 2010, 17:20 · dine72 (Phi-Karaho)
+sors pas! viens plutot jouer!
+
+JD: tu as réussi à faire tes actions... moi je viens de faire ce que je t'ai dit et les actions sont disponibles dans meme format que "chasser, cueillir, etc..."
+
+--- #44 · msg835450 · Jeu 27 Mai 2010, 17:20 · Angelstar (Grand stratéguerre de l'archipel)
+non non aucun rapport, les serveur RPS d'OVH ont l'air d'être connu pour leurs instabilité mais là c'est de pire en pire, donc voilà, faut trouver une solution, c'est mon boulot
+
+--- #45 · msg835480 · Jeu 27 Mai 2010, 17:56 · john doe (Mister Shaolan)
+non ...
+je vous ai fait des copie d'écran, dites moi ou c'est
+[image http://img69.imageshack.us/img69/3418/scr5410369.th.jpg] [http://img69.imageshack.us/i/scr5410369.jpg/][image http://img180.imageshack.us/img180/8380/scr5436601.th.jpg] [http://img180.imageshack.us/i/scr5436601.jpg/][image http://img28.imageshack.us/img28/7513/scr5462265.th.jpg] [http://img28.imageshack.us/i/scr5462265.jpg/][image http://img267.imageshack.us/img267/9495/scr5487161.th.jpg] [http://img267.imageshack.us/i/scr5487161.jpg/]
+
+--- #46 · msg835481 · Jeu 27 Mai 2010, 17:59 · orangevg (Mu-Karaho)
+normal, tu n'es pas rentré dans ton campement, là!
+il faut aller dans ton campement pour avoir accès à ses fonctions.
+
+--- #47 · msg835482 · Jeu 27 Mai 2010, 18:00 · sud (Shaolanana)
+rha quelle chance tu as les icônes toi !
+Dans la barre d'adresse tapes "campement" à la place de "jouer".
+là tu auras la page campement.
+
+--- #48 · msg835484 · Jeu 27 Mai 2010, 18:02 · titepuce (Shaolanana)
+Ce qui me désole vraiment c'est qu'OVH est connu pour être plus que nul !! c'est ce qu'on appelle un secret de polichinelle. J'ai monté quelques forum chez eux et ça a été vite vu : bye bye au bout de quelques mois ... alors franchement, qu'est-ce que vous faites encore chez eux ??
+
+Qu'il y ait un bug, deux bug passent encore, 3 bug c'est trop ... des hébergeurs il y en a à la pelle quand on ne peut pas héberger soi-même (et je précise : l'informatique et les sites internet, entre autre de jeu, c'est mon métier !!!).
+
+Autre chose me choque : régulièrement vous nous demandez de cliquer sur des liens pour faire apparaître 650km dans un "top jeu" ... ben sincèrement vous ne méritez pas d'y apparaître. j'ai 8 jeux en ligne et 650km est de loin le plus instable !!!! et je ne parle pas de ceux qui investissent en euros dans un bidule qui fonctionne quand il a le temps et qui seraient en droit de réclamer un fonctionnement parfait !!!
+
+Alors il serait largement temps d'étudier l'abandon d'OVH et le rapatriement des routines sur un serveur propriétaire ...
+
+sur ce je vais aller faire comme les autres et cliquer sur un affichage totalement dégradé voire entrer des ad http à la main ...
+
+--- #49 · msg835486 · Jeu 27 Mai 2010, 18:05 · sud (Shaolanana)
+Angel vient de dire qu'il allait y avoir déménagement un peu plus haut...

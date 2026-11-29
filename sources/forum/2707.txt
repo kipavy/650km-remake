@@ -1,0 +1,137 @@
+# A LIRE AVANT DE POSTER : Récap pb esthétiques & ds règles [MAJ:7/12]
+
+forum: Bug esthétique & dans les règles
+source: http://forum.650km.com/index.php?topic=2707.0
+messages: 1 (captures lues : 1)
+
+--- #0 · msg35680 · 05 Mai 2006 à 14:34:50 · Aarian (Déesse gomorrhéenne)
+Voici un guide pour présenter vos posts dans cette rubrique :
+
+Tout d'abord, vous devez rechercher en premier lieu si le bug esthétique ou l'erreur dans les règles dont vous souhaitez faire part à déja été posté avant vous!
+
+Ensuite, les titres de chaque topic doivent être clair et explicite. Ils doivent permettre d'en comprendre le contenu.
+
+Chaque titre de topic doit être precédé de la balise [esthétique] ou [règles].
+
+Merci de suivre ces petites règles pour une meilleure lisibilité du forum.
+
+Merci aux admin. et aux dev. de supprimer lorsque le problème est résolu[/u]
+
+Points de compétence
+
+[Citer]
+
+> Lorsque l'on attribue des points de compétences, il y a un mauvais équilibrage entre le nombre de points d'aptitudes a dépensé réel et celui que l'on peut voir afficher dans le menu a gauche.
+
+Coordonnées de la carte
+
+[Citer]
+
+> Il serait nécessaire de modifier les coordonées de la carte en mettent des chiffres sur un axe et des lettres sur l'autres, afin de ne plus confondre les coordonnées.
+> Expl : j'habite en 6*5, n'est pas clair s'agit-il de la case 65 ou de la case 56?
+
+Modifier le texte des objectifs
+
+[Citer]
+
+> Lors de certains objectifs, la construction d'installations du campement peut etre demandée. Pour éviter de confondre ces installations, au lieu d'avoir l'objectif Etre équipé de ***, il serait mieux d'avoir Faire évolué votre ***
+
+Texte descriptif
+
+[Citer]
+
+> Les livres ne sont pas tous classés de la même manière (niv 1, niv I, livre/livret/manuel...
+
+[Citer]
+
+> Pour le niveau 5 d'habitat, le total devrait faire +75% de sécurité, il en fait +50:
+> un des bonus d'un des 3 batiments qui donne ce bonus n'a pas l'air d'être comptabilisé
+> (je crois que c'est le mur ou la barrière)(Idem pour les niveaux de batisseurs supérieurs)
+
+[Citer]
+
+> L'empoisonnement ne passe pas en "état" comme une maladie, il faudrait revoir ce point.
+
+[Citer]
+
+> Dans une certainne aptitude secrete la description est :
+> "Permet de récupérer de plus de **,de **, *"
+> Il n'y aurait pas un "de" en trop?!?
+
+[Citer]
+
+> Sur la page d'inscription il y a ecrit:"Quel objet voulez vous pour débuter ?" juste avant que l'on donne nos coordonnées (login,mot de passe....),et elle est ecrite encore une fois après ou cette fois ci on choisit vraiment l'objet.
+> Ne devrait-ce pas etre une phrase du genre "vos informations" ??
+
+[Citer]
+
+> Les ressources nécessaires à l'évolution des installations exploitables ne sont pas visibles
+
+[Citer]
+
+> Relevable 30 fois une fois posé.Permet de gagner entre 10 et 20 (et non 30) unités de poissons.
+
+[Citer]
+
+> Lors du ramassage de n'importe quelle ressource, on obtient un message qui débute par l'icone de cette ressource, suivie de "Vous avez ramassé....".
+> Lorsque l'on ramasse de la tôle, il n'y a pas d'icone qui apparait.
+
+[Citer]
+
+> Les nouveaux livrets ont des 1,2,3 au lieu de I,II,III
+
+Problème de logique
+
+[Citer]
+
+> Dans l'infobulle qui s'affiche lorsque l'on reste sur le niveau de soif dans l'écran 'Jouer', il est écrit que l'on va perdre des points de vie si on est à 0% de soif, alors que c'est plutot quand on est à 100%...
+
+[Citer]
+
+> Pour le pantalon de cuir on est à 10 ficeles et 30 pieces de cuir, pour le tanné on est à 10 et 50. Normal.
+> Mais pour la veste de 50 ficelles et 50 pieces de cuir on passe à 10 et 70. Ici l'evolution est en sens inverse...?
+
+[Citer]
+
+> Supprimer la possibilité de 'fouiller les lieux' lorsque l'on se trouve sur les ruines, car ça ne sert plus à rien étant donné que quand on tente de le faire un message nous dit que c'est trop dangereux et que les ruines sont déjà ouvertes...
+
+Problème de code
+
+[Citer]
+
+> Il y a un bug d'affichage.
+> [image http://img240.imageshack.us/img240/5617/defaffle8.gif]
+> Et uniquement avec Firefox
+
+[Citer]
+
+> Dans les infobulles de la page JOUER les balises "" s'affiche clairement et ne sont pas interpréptées si l'on stationne sur les quantités de ressources consommables, et ce après avoir désactivé les infos-bulles. En revanche quand les info-bulles sont actives tout est ok.
+
+[Citer]
+
+> Quand on se trouve dans le labyrinthe et qu'on laisse la souris sur la barre de santé on nous marque
+> "indique votre niveau d'energie, vous récuperez 15% par heure"
+
+[Citer]
+
+> Il semble qu'il y ait un problème avec le
+> avant "Pas les ressources dispo pour construire une "installation exploitable"" car il s'affiche sur la meme ligne que l'autre installation exploitable.
+
+[Citer]
+
+> Sur la page Bonus, le code html du é est interprété :
+> "permettront de soigner diarrhées, fièvres et infections." (il semble y avoir des différence en fonction des naviguateurs car le bug n'est pas toujours présent.)
+
+[Citer]
+
+> Quand on fabrique un objet, un lien voir apparait. Ce lein est mort.
+
+[Citer]
+
+> On ne peut pas voir la quantité des ressources necessaires à la construction des installations exploitables si on n'est pas sur son campement.
+
+Problème d'affichage
+
+[Citer]
+
+> L'image du toit niveau 4 n'apparait pas

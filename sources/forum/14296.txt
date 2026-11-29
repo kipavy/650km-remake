@@ -1,0 +1,482 @@
+# [Aide] Spécial V2
+
+forum: Melanah
+source: http://forum.650km.com/index.php?topic=14296.0
+messages: 5 (captures lues : 1)
+
+--- #0 · msg263819 · Jeu 06 Sep 2007, 12:48 · Camisole (Melanahnis)
+Voila avec la sortie de la V2, les topic d'aide sont, pour beaucoup, inutiles. C'ets pour cela que, avec l'accord d'Almikki, j'ai décidé de refaire tous les topic d'aide réunis dans ce topic avec l'aide de tintin007.
+
+D'autres modification seront apportées par la suite.
+
+1) Les terrains [http://forum.650km.com/index.php?topic=14296.msg263821#msg263821]2) Les plantes [http://forum.650km.com/index.php?topic=14296.msg263823#msg263823]3) Les maladies [http://forum.650km.com/index.php?topic=14296.msg263824#msg263824]4) Les artefacts [http://forum.650km.com/index.php?topic=14296.msg269015#msg269015]
+Certaine info sont encore inexactes ou manquantes. Si vous avez quelque chose a préciser, veuillez m'en informer par MP
+
+--- #1 · msg263821 · Jeu 06 Sep 2007, 12:49 · Camisole (Melanahnis)
+Les terrains :
+
+Effet sur les ressources de l'inventaire
+Effet sur les ressources de l'inventaire avec une probabilité d'échec
+Effet sur le survivant
+Effet spécial
+
+Site de crash
+
+[image http://www.650km.com/data/iles/5/42353115.png][image http://www.650km.com/data/iles/5/7917318.png]
+Action basique :
+
+Rechercher de la tôle (ajoute X unité(s) de tole à l'inventaire)
+Rechercher du tissu (ajoute X unité(s) du tissu à l'inventaire)
+Rechercher un objet civilisé (ajoute X unité(s) d'objet à l'inventaire)
+Chercher des survivants (ajoute X ami(s) à la liste d'amis)
+Tenter d'allumer une torche (Permet d'obtenir du feu pour le campement)
+
+Plaine
+
+[image http://www.650km.com/data/iles/5/55146172.png]
+Action basique:
+
+Chasser (ajoute X unité(s) de viande à l'inventaire)
+Ramasser des feuilles (ajoute X unité(s) de feuille à l'inventaire)
+Recueillir des racines (ajoute X unité(s) de fruits et légumes à l'inventaire)
+
+Plage
+
+[image http://www.650km.com/data/iles/5/40213091.png]
+Action basique:
+
+Ramasser des coquillages (ajoute X unité(s) de coquillage à l'inventaire)
+Ramasser des galets (ajoute X unité(s) de pierre à l'inventaire)
+Se baigner (-20/30% d'hygiène)
+
+Action potentielle :
+
+Pêcher (ajoute X unité(s) de poisson à l'inventaire)
+Poser/Vérifiez le contenu de votre petit/grand filet de pêche (ajoute X unité(s) de poisson à l'inventaire)
+
+Ruines
+
+[image http://www.650km.com/data/iles/5/18693792.png]
+Action basique:
+
+Récupérer les pierres des fondations (ajoute X unité(s) de pierre à l'inventaire)
+Fouiller les lieux
+
+Bateau pirate / Vieille épave
+
+[image http://www.650km.com/data/iles/5/48584554.png][image http://www.650km.com/data/iles/5/97157244.png]
+Action basique:
+
+Récupérer des bouts de bateau (ajoute Y unité(s) de bois à l'inventaire)
+Rechercher de vieux tissu pirate (ajoute X unité(s) de tissu à l'inventaire)
+
+Vous noterez que l'épave pirate permet d'obtenir des ressources de bases
+(Y par action, avec Y>X, X étant la quantité de ressources récupérée par des actions autres que celles-ci)
+
+Lagon
+
+[image http://www.650km.com/data/iles/5/68729943.png]
+Action basique:
+
+Boire de l'eau (-30% de soif)
+
+Action potentielle :
+
+Pêcher (ajoute X unité(s) de poisson à l'inventaire)
+Poser/Vérifiez le contenu de votre petit/grand filet de pêche (ajoute X unité(s) de poisson à l'inventaire)
+
+Lisière
+
+[image http://www.650km.com/data/iles/5/85191307.png]
+Action basique:
+
+Ramasser du bois (ajoute X unité(s) de bois à l'inventaire)
+Cueillir des fruits (ajoute X unité(s) de fruits à l'inventaire)
+
+Jungle
+
+[image http://www.650km.com/data/iles/5/2485857.png]
+Action basique:
+
+Ramasser du bois (ajoute X unité(s) de bois à l'inventaire)
+Ramasser des feuilles (ajoute X unité(s) de feuille à l'inventaire)
+Rechercher des ossements (ajoute X unité(s) d'os à l'inventaire)
+Cueillir des fruits (ajoute X unité(s) de fruits à l'inventaire)
+Chasser (ajoute X unité(s) de viande à l'inventaire)
+
+Action potentielle :
+
+Poser/Vérifiez le contenu de votre collet/collet tranchant (ajoute X unité(s) de viande à l'inventaire)
+
+Source
+
+[image http://www.650km.com/data/iles/5/28393170.png]
+Action basique:
+
+Boire de l'eau fraiche (-30% de soif)
+Se baigner (-20/30% d'hygiène)
+
+Action potentielle :
+
+Attraper des poisssons (ajoute X unité(s) de poisson à l'inventaire)
+Pêcher (ajoute X unité(s) de poisson à l'inventaire)
+Poser/Vérifier le contenu de votre filet de pêche (ajoute X unité(s) de poisson à l'inventaire)
+
+Montagne
+
+[image http://www.650km.com/data/iles/5/20376251.png]
+Action basique:
+
+Ramasser des pierres (ajoute X unité(s) de pierre à l'inventaire)
+Ramasser des silex (ajoute X unité(s) de silex à l'inventaire)
+Chasser (ajoute X unité(s) de viande à l'inventaire)
+Chercher des oeufs dans les nids (ajoute X unité(s) de viande à l'inventaire)
+Manger la neige (-10% de soif)
+
+Grotte
+
+[image http://www.650km.com/data/iles/5/42361903.png]
+Action basique:
+
+Se baigner dans eau vive
+Boire l'eau qui s'écoule (-30% de soif)
+Plonger dans le lac souterrain (-20/30% d'hygiène)
+Chasser (ajoute X unité(s) de viande à l'inventaire)
+
+Colline
+
+[image http://www.650km.com/data/iles/5/82945594.png]
+Action basique:
+
+Ramasser des pierres (ajoute X unité(s) de pierre à l'inventaire)
+Récolter des champignons (ajoute X unité(s) de fruits à l'inventaire)
+Chasser (ajoute X unité(s) de viande à l'inventaire)
+
+Action potentielle :
+
+Poser/Vérifiez le contenu de votre collet/collet tranchant (ajoute X unité(s) de viande à l'inventaire)
+
+Cratère
+
+[image http://www.650km.com/data/iles/5/30000852.png]
+Action basique:
+
+Ramasser des pierres (ajoute X unité(s) de pierre à l'inventaire)
+Ramasser des silex (ajoute X unité(s) de silex à l'inventaire)
+Chasser (ajoute X unité(s) de viande à l'inventaire)
+Chercher des oeufs dans les nids (ajoute X unité(s) de viande à l'inventaire)
+Manger la neige (-10% de soif)
+
+--- #2 · msg263823 · Jeu 06 Sep 2007, 12:51 · Camisole (Melanahnis)
+Les plantes:
+
+L'agripaume:
+
+[image http://www.650km.com/data/objets/157/17900480.gif]
+
+Pousse près des ruines ou des chemins jusqu'à 1000 m.
+Propriété : antispasmodique, cicatrisant, expectorante, tonique
+
+La Bourrache:
+
+[image http://www.650km.com/data/objets/158/31031245.gif]
+
+Pousse surtout dans des terrains incultes, décombres jusqu'à 1800 m.
+Proriétés : dépurative, diurétique, laxative et sudorifique.
+
+Le Cynorrhodons:
+
+[image http://www.650km.com/data/objets/159/31605769.gif]
+
+Pousse en prairie, et bois jusqu'à 1600 m.
+
+Propriété : antiseptiques, astringentes.
+
+L'Eucalyptus:
+
+[image http://www.650km.com/data/objets/160/18612261.gif]
+
+Pousse dans des milieux méridionnaux jusqu'a 1000 m
+
+Propriété : antiséptique, astringent, fébrifuge, stimulant, bactéricide
+
+L'Euphraise :
+
+[image http://www.650km.com/data/objets/161/3849087.gif]
+
+Pousse dans les prairies, bruyères, clairière jusqu'à 3000 m
+
+Propriété : analgesique, astringente, anti-inflammatoire
+
+Le Houx :
+
+[image http://www.650km.com/data/objets/119/4132729.gif]
+
+Pousse en sous-bois, forêt et clairrière jusqu'à 2000m.
+
+Propriété : antispasmodique, tonique, fébrifuge.
+
+La Joubarbe:
+
+[image http://www.650km.com/data/objets/162/22144326.gif]
+
+Pousse dans des ruines, rochers, jusqu'à 2800 m
+Propriété : antispasmodique, astringente, émolliente, vulnéraire
+
+Le Lierre Terrestre:
+
+[image http://www.650km.com/data/objets/163/46198469.gif]
+
+Pousse dans les bois, lisière jusqu'à 1600 m.
+
+Propriété : expectorante, antiseptique, diurétique.
+
+Le Millepertuis:
+
+[image http://www.650km.com/data/objets/164/76742366.gif]
+
+Pousse dans les ruines et lisières jusqu'à 1600 m.
+
+Propriété : cicatrisante, anti-inflammatoire, sédatif.
+
+La Myrte:
+
+[image http://www.650km.com/data/objets/165/91163591.gif]
+
+Vie en général dans les maquis, jungles ou garriques jusqu'à 800 m
+Propriétés : antiseptique, astringent
+
+Le Quintefeuille:
+
+[image http://www.650km.com/data/objets/166/8029424.gif]
+
+Pousse dans les lisières et collines jusqu'à 1700 m.
+
+Propriété : Dépurative, astringentes et digestive.
+
+Le Serpolet:
+
+[image http://www.650km.com/data/objets/167/63538446.gif]
+
+Vis en général dans les lieux arides jusqu'à 2500 m.
+Proriétés : antiseptique, antispasmodique, carminatif, hémostatique etc...
+
+Le Sonchus Oleraceus:
+
+[image http://www.650km.com/data/objets/116/81046434.gif]
+
+Une plante à la fleur jaune assez commune autrement appelée herbe à lapin.
+
+--- #3 · msg263824 · Jeu 06 Sep 2007, 12:52 · Camisole (Melanahnis)
+Les maladies
+A venir
+
+--- #4 · msg269015 · Mer 12 Sep 2007, 11:56 · Camisole (Melanahnis)
+Les artefacts :
+
+Artefacts d'amélioration :
+
+Fil et aiguille[image http://www.650km.com/data/objets/236/9724233.gif]
+Une simple bobine de fil avec une belle aiguille en métal. Solidité des vêtements portés : + 10
+( ne peut pas dépasser la solidité de base )
+
+Kit de couture[image http://www.650km.com/data/objets/237/8378458.gif]
+Un kit de couture complet.
+Solidité des vêtements portés : + 30
+( ne peut pas dépasser la solidité de base )
+
+Pierre d'affûtage[image http://www.650km.com/data/objets/247/87656043.gif]
+Une pierre d’affûtage qui redonne de la solidité aux armes. Solidité de l'arme équipée : + 10
+( peut dépasser la solidité de base )
+
+Artefacts de caractéristiques :
+
+Baril de vin[image http://www.650km.com/data/objets/58/53668309.gif]
+Un vieux baril en bois rempli de bon vin.
+A usage unique.
+Santé : +50% | Soif : +50% | Hygiène : -50%
+
+Barre de céréales[image http://www.650km.com/data/objets/20/28557790.gif]
+Un simple barre de céréale.
+A usage unique.
+Faim : +30%
+
+Baton de sourcier[image http://www.650km.com/data/objets/181/79421582.gif]
+Une brindille qui trouve les bons points d'eau.
+Soif : +10% sur chaque action de soif pendant 3 jours.
+
+Bidon d'essence[image http://www.650km.com/data/objets/52/33851713.gif]
+Un bidon rempli d’essence.
+Maîtrise du feu : +10 points pendant 3 jours.
+
+Boîte à pharmacie[image http://www.650km.com/data/objets/66/83403521.gif]
+Une boîte renfermant des éléments de soins.
+Santé : +30% chaque nuit pendant 5 jours.
+
+Boîte d'allumettes[image http://www.650km.com/data/objets/54/91029192.gif]
+Une simple boîte d’allumettes.
+Maîtrise du feu : +5 points pendant 3 heures.
+
+Boîte d'asticots[image http://www.650km.com/data/objets/41/28933418.gif]
+Une boite en métal contenant des asticots assez frais.
+Pêche : +10 points pendant 3 jours.
+
+Boîte de pansements[image http://www.650km.com/data/objets/68/43862420.gif]
+Une petite boîte contenant 5 pansements.
+( ajoute 5 pansements dans l'inventaire )
+
+Bouteille de thé glacé[image http://www.650km.com/data/objets/39/23782486.gif]
+Une boisson désaltérante.
+A usage unique.
+Soif : +30%
+
+Fusée de détresse[image http://www.650km.com/data/objets/55/76762994.gif]
+Une fusée de détresse parfaitement conservée.
+Appel à l’aide : +20 points pendant 3 heures.
+
+Lingette parfumée[image http://www.650km.com/data/objets/40/42549805.gif]
+Des lingettes aux senteurs des îles.
+A usage unique.
+Hygiène : +30%
+
+Longue vue[image http://www.650km.com/data/objets/232/73767406.gif]
+Une longue vue dont les lentilles sont intactes.
+Appel à l’aide : +50 points pendant 5 jours.
+
+Pansement[image http://www.650km.com/data/objets/17/39446960.gif]
+Le remède idéal pour les petits bobos.
+A usage unique.
+Santé : +30%
+
+Rasoir jetable[image http://www.650km.com/data/objets/248/69563713.gif]
+Un rasoir jetable Kic en plastique orange.
+A usage unique.
+Hygiène : +20%
+
+Sachet de thé[image http://www.650km.com/data/objets/13/60995349.gif]
+Un sachet contenant du très bon thé.
+A usage unique.
+Energie : +30%
+
+Savon de Marseille[image http://www.650km.com/data/objets/69/36364245.gif]
+Un savon jaune et carré sentant très bon.
+Hygiène : +30% sur chaque action d'hygiène pendant 3 jours.
+
+Artefacts de chasse :
+
+Boussole électronique[image http://www.650km.com/data/objets/67/30284313.gif]
+Un petit appareil pouvant aider à se repérer.
+Chasse : +30 points pendant 3 jours.
+
+Croquettes pour chiens[image http://www.650km.com/data/objets/53/70727631.gif]
+Des croquettes pour attirer les animaux.
+Chasse : +10 points pendant 5 jours.
+
+Petit happeau[image http://www.650km.com/data/objets/246/33487581.gif]
+Un petit sifflet qui imite les cris d'animaux.
+Chasse : +5 points durant 2 jours.
+
+Artefacts de ressources :
+
+Balai a pelouse[image http://www.650km.com/data/objets/60/5886458.gif]
+Un balai dont le manche est en bon état.
+Feuille : +30% au ramassage pendant 5 jours.
+
+Balai à brosse[image http://www.650km.com/data/objets/46/5791961.gif]
+Une brosse en parfait état accrochée au bout d'un manche en bois.
+Feuille : +10% au ramassage pendant 5 jours.
+
+Casse-noisette[image http://www.650km.com/data/objets/50/30652918.gif]
+Un outil permettant de broyer de petits objets.
+Os : +10% au ramassage pendant 5 jours.
+
+Ciseaux à tole[image http://www.650km.com/data/objets/51/77577809.gif]
+Des ciseaux capables de couper le métal.
+Tôle : +10% au ramassage pendant 5 jours.
+
+Hache de bûcheron[image http://www.650km.com/data/objets/56/71581695.gif]
+L'outil indispensable d'un bon bûcheron. ( à utiliser uniquement une fois la compétence Bûcheronnage débloquée ). Durée : 10
+
+jours.
+
+Machette a bois[image http://www.650km.com/data/objets/19/72178205.gif]
+Une machette digne d'un aventurier.
+Bois : +10% au ramassage pendant 5 jours.
+
+Machette épaisse[image http://www.650km.com/data/objets/244/89661279.gif]
+Une machette avec une lame très large.
+Bois : +20% au ramassage pendant 3 jours.
+
+Maillet en fonte[image http://www.650km.com/data/objets/63/18464623.gif]
+Un maillet assez lourd pour briser les silex.
+Silex : +30% au ramassage pendant 5 jours.
+
+Marteau[image http://www.650km.com/data/objets/47/35]
+Un marteau abandonné sur l'île.
+Pierre : +10% au ramassage pendant 5 jours.
+
+Marteau-pointe[image http://www.650km.com/data/objets/61/81006986.gif]
+Un marteau et une pointe en acier.
+Pierre : +30% au ramassage pendant 5 jours.
+
+Masse[image http://www.650km.com/data/objets/49/11776811.gif]
+Un outil pratique pour récupérer du silex.
+Silex : +10% au ramassage pendant 5 jours.
+
+Panier en osier[image http://www.650km.com/data/objets/245/54039303.gif]
+Une petit panier en osier tressé.
+Fruits et légumes : +10% au ramassage pendant 2 jours.
+
+Petite scie a bois[image http://www.650km.com/data/objets/62/68691846.gif]
+Une petite scie à bois à peine rouillée.
+Bois : +30% au ramassage pendant 5 jours.
+
+Pioche de mineur[image http://www.650km.com/data/objets/57/88035895.gif]
+L'outil indispensable d'un bon mineur. ( à utiliser uniquement une fois la compétence Excavation débloquée ). Durée : 10
+
+jours.
+
+Poste a soudeur[image http://www.650km.com/data/objets/65/37561726.gif]
+Très utile pour débarrasser un avion de son fuselage en un rien de temps.
+Tôle : +30% au ramassage pendant 10 jours.
+
+Ramette de feuilles[image http://www.650km.com/data/objets/70/56226368.gif]
+Un stock important de feuilles blanches.
+A usage unique.
+Feuille : +500
+
+Râteau de plage[image http://www.650km.com/data/objets/249/28454033.gif]
+Un râteau pour les grands enfants.
+Coquillage : +20% au ramassage pendant 3 jours.
+
+Scalpel[image http://www.650km.com/data/objets/64/49587087.gif]
+Un scalpel en inox extrèmement tranchant.
+Os : +30% au ramassage pendant 5 jours.
+
+Artefacts de santé :
+
+Sachet de riz[image http://www.650km.com/data/objets/43/37750325.gif]
+Des féculents pour un effet rapide.
+A usage unique.
+Soigne la diarrhée.
+
+Sirop[image http://www.650km.com/data/objets/45/51711267.gif]
+Un flacon qui apaise la gorge et les bronches.
+A usage unique.
+Soigne le rhume.
+
+Tube d'aspirine[image http://www.650km.com/data/objets/18/49305587.gif]
+Un tube de petits comprimés de paracétamol.
+A usage unique.
+Soigne la fièvre et les infections.
+
+Vaccin[image http://www.650km.com/data/objets/59/57075694.gif]
+Une seringue dans un emballage stérile.
+A usage unique.
+Soigne la grippe et la tuberculose.
+
+Artefacts de recherche :
+
+Loupe[image http://www.650km.com/data/objets/238/55835260.gif]
+L'ustensile utile du parfait détective.
+Recherche : +30 points sur chaque action de recherche pendant 5 jours.

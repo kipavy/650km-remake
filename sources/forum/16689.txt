@@ -1,0 +1,173 @@
+# Tchat et Quizz : mode d'emploi
+
+forum: Tchat & Quizz
+source: http://forum.650km.com/index.php?topic=16689.0
+messages: 9 (captures lues : 3)
+
+--- #0 · msg295653 · Jeu 18 Oct 2007, 17:33 · Almikki (Modotte)
+Sur ce tchat, vous pouvez discuter du jeu ou de n'importe quel sujet avec les autres naufragés. Vous pouvez aussi poser les questions dont vous n'avez pas trouvé la réponse sur le forum ou dans la FAQ, nous nous ferons un plaisir de vous répondre.
+
+Il existe également un quizz et un scrabble vous permettant de remporter des sachets de thé et exceptionnellement, lors de soirées spéciales, des objets rares.
+Pour obtenir les sachets (le premier/la première du top en gagne 30, ce qui est loin d'être négligeable), il vous suffit d'être dans le top 20, qui est remis à zéro tous les dimanches vers minuit... Les sachets sont distribués une fois par mois.
+Pour vous divertir, un 650bornes est également à votre disposition.
+
+Il y a quelques règles élémentaires à respecter, pour le bien-être de tous : nous vous demandons d'éviter toute forme de pub, flood, insulte et autres désagréments... Ainsi, dans un respect mutuel, nous pourrons passer d'agréables moments tous ensemble.
+
+En cas de problèmes de connexion ou autre, n'hésitez pas à contacter les responsables : Anakin [http://forum.650km.com/index.php?action=pm;sa=send;u=140] et caCtus [http://forum.650km.com/index.php?action=pm;sa=send;u=8440], ou les modérateurs dont Olivette [http://forum.650km.com/index.php?action=pm;sa=send;u=8664] et Almikki [http://forum.650km.com/index.php?action=pm;sa=send;u=1743].
+
+--- #1 · msg295695 · Jeu 18 Oct 2007, 18:34 · Almikki (Modotte)
+Sommaire
+(cliquez sur la phrase voulue)
+
+- A qui s'adresser ? [http://forum.650km.com/index.php?topic=16689.msg295697#msg295697]
+- Un pseudo, c'est quoi ? [http://forum.650km.com/index.php?topic=16689.msg295700#msg295700]
+- Comment accéder aux différents salons 650kilomètres ? [http://forum.650km.com/index.php?topic=16689.msg295701#msg295701]
+- Comment utiliser le script 650km ? [http://forum.650km.com/index.php?topic=16689.msg295702#msg295702]
+- Que faire en cas de problèmes de connexion ? [http://forum.650km.com/index.php?topic=16689.msg295703#msg295703]
+- Comment décompresser un fichier avec WinRAR ? [http://forum.650km.com/index.php?topic=16689.msg295704#msg295704]
+
+--- #2 · msg295697 · Jeu 18 Oct 2007, 18:36 · Almikki (Modotte)
+A qui s'adresser ?
+
+Les personnes avec un @ à côté de leur pseudo sont les opérateurs, et ceux avec un % sont les modérateurs. Ils sont tous là pour modérer et faire régner l'ordre, ainsi que répondre aux questions des utilisateurs.
+C'est donc à eux que vous pouvez vous adresser afin d'avoir une réponse à vos questions...
+De plus Anthony [http://forum.650km.com/index.php?action=pm;sa=send;u=140], CaCtus [http://forum.650km.com/index.php?action=pm;sa=send;u=8440], Olivette [http://forum.650km.com/index.php?action=pm;sa=send;u=8664] et Almikki [http://forum.650km.com/index.php?action=pm;sa=send;u=1743] sont régulièrement sur le forum. Donc si vous n'avez pas accès au tchat, n'hésitez pas à leur envoyer un mp !
+
+--- #3 · msg295700 · Jeu 18 Oct 2007, 18:39 · Almikki (Modotte)
+Le pseudo :
+
+C'est le nom sous lequel vous apparaissez. Pour exemple, le pseudo d'Anthony (qui est le responsable du tchat) est AnAKiN.
+
+Pour ne pas qu'une autre personne que vous utilise le pseudo que vous avez choisi, tapez
+[Citer]
+
+> /ns register motdepasse adressemailvalide
+
+(remplacez bien sûr "motdepasse" par le mot de passe de votre choix et "adressemailvalide" par une adresse que vous utilisez)
+
+Si vous voulez changer de pseudo, tapez
+[Citer]
+
+> /nick NouveauPseudo
+
+Si vous faites partie des gagnants du quizz ou du scrabble et que votre pseudo y est différent de votre pseudo de jeu (www.650km.com [http://www.650km.com]), veuillez me le signaler (par mp [http://forum.650km.com/index.php?action=pm;sa=send;u=1743] ou directement sur le quizz) afin que je vous ajoute dans le topic approprié [http://forum.650km.com/index.php?topic=16689.msg298611#msg298611] et donc que vos sachets puissent vous être distribués.
+
+--- #4 · msg295701 · Jeu 18 Oct 2007, 18:40 · caCtus (Miss Shaolan)
+Accéder aux différents salons 650kilomètres :
+
+-#650kilomètres : aide, discussions autour du jeu, ou autres
+
+-Les jeux : gagnez des sachets de thé chaque semaine en atteignant le top
+-#650kms-Quizz (Attention : le quizz ne reconnaît pas les couleurs utilisées par l'outil du site 650km vous permettant d'accéder au jeu. Pensez à la modifier pour écrire en noir donc.)
+-#650kms-Scrabble
+-#650bornes (pas de lots pour ce jeu pour le moment)
+La distribution des lots se fait tous les débuts de mois pour le mois précédent, donc soyez patients, et sachez que vous n'êtes pas oubliés !
+
+-#650kms-Script : aide pour l'utilisation du script 650km
+
+Pour joindre un de ces salons, tapez la commande "/join", suivi du nom du salon.
+exemple pour le quizz :
+
+/join #650kms-quizz
+Si la commande ne fonctionne pas, tapez /list : un nouvel onglet apparaît, vous y trouverez la liste de tous les salons du serveur, il vous suffit de double-cliquer sur celui que vous souhaitez rejoindre.
+
+N'hésitez pas à appeler un modérateur [http://forum.650km.com/index.php?topic=16689.msg295697#msg295697] à votre aide (en tapant son pseudo sans faute) pour qu'il vous réponde. (il arrive que nous soyons occupés, quelques minutes de patience sont parfois recommandées)
+
+Les commandes sont à taper au même endroit que pour envoyer un message sur le Tchat.
+
+--- #5 · msg295702 · Jeu 18 Oct 2007, 18:40 · caCtus (Miss Shaolan)
+Utiliser le script 650km :
+
+Un script mIRC est un logiciel vous permettant de vous connecter au Tchat, sans passer par le site.
+
+Téléchargez le script ICI [http://coorprowave.free.fr/650.rar].
+C'est un fichier .rar, il faut le décompresser à l'aide de WinRAR. (voir l'aide [http://forum.650km.com/index.php?topic=16689.msg295704#msg295704] plus loin)
+Une fois le script installé, lancez l'application mIRC.exe, cliquez sur "Continue".
+Cliquez ensuite sur "Connecter", puis configurez votre profil (votre pseudo et votre mot de passe, le reste est facultatif).
+
+--- #6 · msg295703 · Jeu 18 Oct 2007, 18:41 · caCtus (Miss Shaolan)
+Problèmes de connexion :
+
+Si vous lisez ce message d'erreur :
+
+[Citer]
+
+> *** You are permanently banned from FrancoChat
+
+Il se peut que la sécurité vous ait banni. Ne paniquez pas, si vous n'arrivez pas à contacter rapidement un modérateur, ce ban devrait s'enlever automatiquement au bout d'une heure. S'il dure plus de 24 heures, dans ce cas contactez un modérateur du Tchat par MP pour qu'il demande la suppression du ban.
+
+En venant depuis le site :
+
+-Rien ne se passe
+
+Pensez à télécharger Java, qui fait fonctionner l'applet pour accéder au Tchat. (Google est votre ami. )
+
+-Messages d'erreur :
+
+[Citer]
+
+> Plusieurs machines java exécutant la même procédure sont à l'origine d'une erreur.
+
+Essayez de redémarrer votre session, tout simplement.
+Vérifiez que Java ne "tourne pas en double" : appuyez simultanément sur les touches Ctrl+Alt+Suppr pour accéder au Gestionnaire des tâches => onglet Applications, fermez tout ce qui concerne Java.
+Si cela ne suffit pas, désinstallez et supprimez entièrement Java de votre PC (n'hésitez pas à aller dans le Panneau de Configuration => Ajout/Suppression de Programmes, et supprimez tout ce qui concerne Java), pour le réinstaller tout proprement.
+
+[Citer]
+
+> Impossible de se connecter : java.net.ConnectException : Connection timed out: connect
+
+Tapez la commande suivante :
+
+/server 82.138.68.132
+
+Avec le script :
+
+Message d'erreur :
+
+[Citer]
+
+> Unable to connect on server
+
+Tapez la commande suivante :
+
+/server 82.138.68.132
+Si vous rencontrez ce problème à chaque démarrage :
+Allez dans le dossier contenant le script.
+Ouvrez le fichier "dialog" avec le Bloc-Notes.
+A la fin du code, il vous faudra modifier les lignes 236; 244 et 251. Elles sont de la forme :
+
+connect irc.francochat.orgChangez-les en :
+
+connect 82.138.68.132Attention à ne pas supprimer une accolade!
+
+--- #7 · msg295704 · Jeu 18 Oct 2007, 18:41 · caCtus (Miss Shaolan)
+Décompresser un fichier avec WinRAR :
+
+Double-cliquez sur le fichier à décompresser : WinRAR se lance.
+Cliquez sur l'icône "Extraire", dans la barre d'outils. Choisissez l'emplacement désiré pour votre fichier, et le tour est joué.
+
+Pour plus de précisions concernant ces explications, n'hésitez pas à contacter les modérateurs du Tchat.
+
+--- #8 · msg298611 · Mar 23 Oct 2007, 18:23 · Almikki (Modotte)
+Récapitulatif des changements de pseudo :
+(pour ceux qui postent les scores)
+
+Belle-et-Rebelle-x3 sur le quizz = La miss rebelle du 95 dans le jeu
+CaCtus sur le quizz = Ozils dans le jeu
+chipp sur le quizz = chippeur89 dans le jeu
+elias sur le quizz = l'arbre à lait dans le jeu
+fceldiablo sur le quizz = FC EL DIABLO dans le jeu
+hahaha sur le quizz = hahaha37 dans le jeu
+hypnotik sur le quizz = krystel34 dans le jeu
+Jen2604 sur le quizz = HeleneSegara dans le jeu
+Kalimero sur le quizz = kalimero66 dans le jeu
+k-ro2308 sur le quizz = kro2308 dans le jeu
+olivette sur le quizz = zitoune0205 dans le jeu
+pearl sur le quizz = pearl queen dans le jeu
+sisina sur le quizz = sisina667 dans le jeu
+susieq sur le quizz = susie q dans le jeu
+tipimousse sur le quizz = tipimousse1234 dans le jeu
+tite sur le quizz = tite mogwaie dans le jeu
+titiaa sur le quizz = titia33 dans le jeu
+tit_titi sur le quizz = gr0sminet dans le jeu
+vivilavilaine sur le quizz = Sally57 dans le jeu

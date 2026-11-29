@@ -1,0 +1,385 @@
+# [A LIRE AVANT DE POSTER] Récapitulatif des bugs recensés
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=15808.0
+messages: 24 (captures lues : 4)
+
+--- #0 · msg286528 · Jeu 04 Oct 2007, 15:35 · Looping ([Mokona ModerA-Team])
+Bonjour les p'tits loustics,
+
+Alors voilà, je viens de passer une petite plombe à classer les bugs, les recenser, supprimer les doublons, ceux qui n'étaient pas des bugs, etc.
+
+Alors, voilà les 'règles':
+
+- Quand un topic est marqué £ [En cours de résolution] ou [A traiter], cela veut dire qu'il fait partie de la liste des bugs soumise aux développeurs. Attention, ça ne veut pas dire qu'ils sont là, pile poil en train de bosser dessus, ça veut juste dire que c'est dans leur liste. Donc si un bug est vraiment pas urgent, ne vous attendez pas à ce qu'il soit résolu rapidement.
+
+- Quand un topic est marqué [Résolu], il ne trainasse pas longtemps dans la section bug, donc si vous avez posté un message de bug et que vous ne le trouvez plus, faites un petit tour par la sous-section "Bug Résolus", ou alors carrément dans la poubelle, si c'est pas un bug, mais une erreur de votre part. Un petit conseil pour retrouver un de vos topic, utilisez la fonction 'Voir les messages' dans votre profil.
+
+- Quand un topic est redondant, soit, je le fusionne avec l'ancien, soit je le marque comme redondant et il prend pas longtemps après le chemin de la poubelle. Donc si vous ne retrouvez vraiment pas votre sujet, c'est qu'il est carrément effacé. Tout ceci dans un soucis de clarté (voir point suivant).
+
+- Une liste regroupant tous les bugs recensés et non corrigés va être mise à la suite de ce message (merci à Triton pour sa première liste, mais je reprends le relais ). Si un sujet que vous avez posté est supprimé directement, c'est qu'il est à coup sûr dans cette liste. Tout ceci pour ne pas encombrer inutilement la section bug.
+
+- Si un bug est marqué comme résolu, mais qu'en fait il ne l'est pas, vous pouvez ré-ouvrir un sujet.
+
+- Le flood, moi j'aime bien, mais pas ici. Ici, c'est du sérieux, ici, c'est là que ça bosse dur. Alors tout ce qui est flood, même si ça me fait rire, ça vole direct dans la poubelle, et ce sera assortit d'un avertissement.
+
+- S'il vous plait, quand vous venez mentionner un bug, assurez un peu son suivi. Souvent on voit des gens venir se plaindre, en général une réponse est donnée rapidement (dans la majorité des cas), ou alors des demandes de précisions sont faites. Mais si le forumeur ne suit pas l'évolution du sujet qu'il a crée, nous, on ne peut rien faire et on ne peut pas transmettre le bug aux développeurs pour assurer sa résolution. Donc vous êtes perdants au final.
+
+Voilà, merci de votre compréhension, et merci d'avoir lu ceci. Et comme c'est marqué [A LIRE AVANT DE POSTER], et bien je considère que tout quidam qui poste dans la section bug l'a lu, donc j'applique les règles à la lettre.
+
+--- #1 · msg287271 · Ven 05 Oct 2007, 15:55 · Looping ([Mokona ModerA-Team])
+Listing Bugs V2 Vendredi 05/10/2007 15:55
+
+• Mauvaise durée du vie du poste à soudure :
+http://forum.650km.com/index.php?topic=11148.0
+
+• Ordre et doublon des icones du campement :
+http://forum.650km.com/index.php?topic=11156.0
+
+• Changement de niveau inopérant :
+http://forum.650km.com/index.php?topic=11211.0
+http://forum.650km.com/index.php?topic=14979.0
+avec absence de points d'aptitudes :
+http://forum.650km.com/index.php?topic=11814.0
+
+• Doublon de parchemin ou de livre:
+http://forum.650km.com/index.php?topic=11212.0
+http://forum.650km.com/index.php?topic=16799.0
+
+• Dégâts des armes, les définitions ne sont pas correctes :
+http://forum.650km.com/index.php?topic=11259.0
+http://forum.650km.com/index.php?topic=12876.0
+
+• Problèmes de flèches directionelles :
+http://forum.650km.com/index.php?topic=11271.0
+
+• Perte de parchemin :
+http://forum.650km.com/index.php?topic=11298.0
+
+• Artefact boite de pansement disparue :
+http://forum.650km.com/index.php?topic=11320.0
+
+• Ressources alimentaires non périssables :
+http://forum.650km.com/index.php?topic=11394.0
+
+• Coma intempestif :
+http://forum.650km.com/index.php?topic=11636.0
+
+• Bug onglet déconnexion :
+http://forum.650km.com/index.php?topic=11982.0
+
+• Problèmes d'objectifs que ce soit des animaux ou objets infabricables sans les livres des ruines, ou plusieurs objets inutiles (barque...) :
+http://forum.650km.com/index.php?topic=12371.0
+http://forum.650km.com/index.php?topic=14202.0
+http://forum.650km.com/index.php?topic=12946.0
+
+• Passage de 2 niveaux du champ de culture demandé :
+http://forum.650km.com/index.php?topic=12379.0
+
+• Problème avec le coffre au trésor :
+http://forum.650km.com/index.php?topic=12611.0
+
+• Calcul de la résistance aux maladies : le toit fait foirer le calcul
+http://forum.650km.com/index.php?topic=12806.0
+http://forum.650km.com/index.php?topic=13689.0
+http://forum.650km.com/index.php?topic=15387.0
+
+• Avancer dans l'eau sans barque :
+http://forum.650km.com/index.php?topic=12807.0
+
+• Malade après une pause :
+http://forum.650km.com/index.php?topic=12995.0
+
+• Sachet de thé inefficace :
+http://forum.650km.com/index.php?topic=13039.0
+http://forum.650km.com/index.php?topic=14854.0
+
+• Le bêche :
+- disparait : http://forum.650km.com/index.php?topic=13449.0
+- impossible à équiper: http://forum.650km.com/index.php?topic=15775.0
+
+• Retour en arrière de niveaux :
+http://forum.650km.com/index.php?topic=13609.0
+
+• Diminution de 20% energie sur le site du crash :
+http://forum.650km.com/index.php?topic=13627.0
+
+• Déplacements inexpliqués :
+http://forum.650km.com/index.php?topic=14180.0
+http://forum.650km.com/index.php?topic=15188.0
+http://forum.650km.com/index.php?topic=15514.0
+
+• Pièges dans le cimetière d'Inaho: icône présente mais action impossible :
+http://forum.650km.com/index.php?topic=14568.0
+
+• Deux combinés de téléphone trouvés :
+http://forum.650km.com/index.php?topic=14678.0
+
+• Inscription à la newsletter impossible:
+http://forum.650km.com/index.php?topic=14845.0
+
+• Quelques MAJ horaires n'ont pas lieu :
+http://forum.650km.com/index.php?topic=14982.0
+http://forum.650km.com/index.php?topic=15715.0
+
+• Troc possible uniquement sur la case d'où le troc a été envoyé :
+http://forum.650km.com/index.php?topic=15085.0
+
+• Animaux anormalement agressifs :
+http://forum.650km.com/index.php?topic=15223.0
+
+• Actions soit-disant déjà exécutées au campement :
+http://forum.650km.com/index.php?topic=15227.0
+
+• Déplacements coutant 10 % d'énergie :
+http://forum.650km.com/index.php?topic=15352.0
+
+• Icônes de météo non affichée :
+http://forum.650km.com/index.php?topic=15386.0
+
+• Disparition de bidouilles et de ressources :
+http://forum.650km.com/index.php?topic=15408.0
+http://forum.650km.com/index.php?topic=15179.0
+
+• Problème d'affichage de la page de connexion :
+http://forum.650km.com/index.php?topic=15414.0
+
+• Problème d'affichage :
+http://forum.650km.com/index.php?topic=15452.0
+
+• Aptitude premiers soins inefficace :
+http://forum.650km.com/index.php?topic=15512.0
+
+• Points d'aptitudes offerts :
+http://forum.650km.com/index.php?topic=15563.0
+
+• Boite à pharmacie inefficace :
+http://forum.650km.com/index.php?topic=15652.0
+
+• Sessions Serveurs HTTP :
+http://forum.650km.com/index.php?topic=15673.0
+
+• Ramassage non comptabilisé :
+http://forum.650km.com/index.php?topic=15852.0
+
+• La carte agrandie foire sur certaines îles. Mokona notamment où seule la première ligne et les pièges/filets sont affichés. Mais le problème vaut pour les autres îles également.
+
+• Problème de chargement de la page de trocs (celle avec les ressources)
+http://forum.650km.com/index.php?topic=15125.0
+
+• Problème de chargement de la page de trocs (celle avec la liste des trocs)
+http://forum.650km.com/index.php?topic=15992.0
+
+• Impossible de s'inscrire
+http://forum.650km.com/index.php?topic=14842.0
+
+Messagerie et Amis :
+
+• Déconnexion à retard des sur la page amis :
+http://forum.650km.com/index.php?topic=12739.0
+
+• Amis ineffacables : http://forum.650km.com/index.php?topic=13034.0
+
+• Communication unidirectionelle : http://forum.650km.com/index.php?topic=12401.0
+
+• Message d'erreur quand réponse à un ami qui vient de nous supprimer :
+http://forum.650km.com/index.php?topic=14637.0
+
+• Témoin rouge (1) toujours présent même quand message lu :
+http://forum.650km.com/index.php?topic=14852.0
+
+Esthétiques :
+
+• Affichage des ‘ :
+http://forum.650km.com/index.php?topic=11053.0
+
+• Problème affichage de la G8 sur la carte aggrandie :
+http://forum.650km.com/index.php?topic=11016.0
+
+• Infobulles, les définitions ne sont pas correctes :
+http://forum.650km.com/index.php?topic=11325.0
+
+• Torche :
+http://forum.650km.com/index.php?topic=11826.0
+
+• Décallage pour le décompte de jours présents :
+http://forum.650km.com/index.php?topic=14105.0
+
+• Inversion des images sécurité et santé dans le campement :
+http://forum.650km.com/index.php?topic=16081.0
+
+--- #1 · msg350417 · Mar 25 Déc 2007, 19:53 · Looping (Evil Moderator)
+Récapitulatif des bugs répertoriés
+
+[Citer]
+
+> Sommaire
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/hot_poll.gif] Interface [http://forum.650km.com/index.php?topic=15808.msg350418#msg350418]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Déplacements, Actions, Energie [http://forum.650km.com/index.php?topic=15808.msg350419#msg350419]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Amis, Messagerie, Trocs [http://forum.650km.com/index.php?topic=15808.msg350420#msg350420]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Objectifs [http://forum.650km.com/index.php?topic=15808.msg350421#msg350421]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Campement [http://forum.650km.com/index.php?topic=15808.msg350422#msg350422]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Aptitudes [http://forum.650km.com/index.php?topic=15808.msg350423#msg350423]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Ressources [http://forum.650km.com/index.php?topic=15808.msg350424#msg350424]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Artefacts [http://forum.650km.com/index.php?topic=15808.msg350425#msg350425]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Livres [http://forum.650km.com/index.php?topic=15808.msg350426#msg350426]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Equipement, Combats, chasse, pêche [http://forum.650km.com/index.php?topic=15808.msg350427#msg350427]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Bidouilles, Objets de chasse et pêche [http://forum.650km.com/index.php?topic=15808.msg350428#msg350428]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Quêtes (Trésor, Objets de quête, Points d'Aventure) [http://forum.650km.com/index.php?topic=15808.msg350429#msg350429]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Fabrication d'objets [http://forum.650km.com/index.php?topic=15808.msg350430#msg350430]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Mini-jeux [http://forum.650km.com/index.php?topic=15808.msg350435#msg350435]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Maladies, Coma [http://forum.650km.com/index.php?topic=15808.msg350436#msg350436]
+> [image http://forum.650km.com/Themes/theme_650km/images/topic/normal_post.gif] Connexion et Divers [http://forum.650km.com/index.php?topic=15808.msg350444#msg350444]
+
+--- #2 · msg290516 · Jeu 11 Oct 2007, 13:15 · Looping ([Mokona ModerA-Team])
+Je suppose que vous vous demandez souvent: "pourquoi mon message disparait sans explication ?"
+
+Ben... pour ça:
+
+[Citation de: Looping le Jeu 04 Oct 2007, 15:35]
+
+> - Quand un topic est redondant, moi je me casse pas la nenette à réexpliquer dix fois la même chose, je fous directement au bac. Donc si vous ne retrouvez vraiment pas votre sujet, c'est qu'il est carrément effacé. Tout ceci dans un soucis de clarté (voir point suivant).
+
+--- #2 · msg350418 · Mar 25 Déc 2007, 19:54 · Looping (Evil Moderator)
+INTERFACE
+
+--- #3 · msg295372 · Jeu 18 Oct 2007, 12:01 · Looping ([Mokona ModerA-Team])
+S'il vous plait, quand vous venez mentionner un bug, assurez un peu son suivi. Souvent on voit des gens venir se plaindre, en général une réponse est donnée rapidement (dans la majorité des cas), ou alors des demandes de précisions sont faites. Mais si le forumeur ne suit pas l'évolution du sujet qu'il a crée, nous, on ne peut rien faire et on ne peut pas transmettre le bug aux développeurs pour assurer sa résolution. Donc vous êtes perdants au final.
+
+--- #3 · msg350419 · Mar 25 Déc 2007, 19:55 · Looping (Evil Moderator)
+DEPLACEMENTS, ACTIONS, ENERGIE
+
+--- #4 · msg299149 · Mer 24 Oct 2007, 19:59 · Looping ([Mokona ModerA-Team])
+Le sujet "Vous avez passé des niveaux de tutorials sans objectifs? " n'est pas un sujet où l'on dit qu'on ne trouve pas son livre. Il concerne ceux à qui on n'a pas demandé de trouver les livres de niveau I (couture I, chasse I, survie I, armes I, pêche I) et qui ont passé les niveaux auxquels on aurait dû le demander.
+
+Par exemple. Pour finir le niveau 2, vous devez avoir 1 livre; pour le 3, 2 livres (au total); et ainsi de suite jusqu'au niveau 6 (5 livres). Si vous êtes au niveau 3 par exemple, et que vous avez déjà le livre demandé au niveau 2, mais que vous ne trouvez pas le livre qu'on vous demande, c'est que vous cherchez mal, ce n'est pas un bug.
+
+En conséquence, je supprimerai tous les messages qui ne correspondent pas à la description de ce sujet. Si votre message a été supprimé, c'est que votre compte ne posait pas de problème.
+
+--- #4 · msg350420 · Mar 25 Déc 2007, 19:56 · Looping (Evil Moderator)
+AMIS, MESSAGERIE, TROCS
+• Communication unidirectionelle :
+http://forum.650km.com/index.php?topic=12401.0
+
+• Amis avec le caractère ' dans leur pseudo non supprimables :
+http://forum.650km.com/index.php?topic=25078.0
+
+--- #5 · msg350421 · Mar 25 Déc 2007, 19:56 · Looping (Evil Moderator)
+OBJECTIFS
+• Ressources non prises en compte pour les objectifs :
+Résolus
+
+• Animaux non comptabilisés dans les objectifs :
+http://forum.650km.com/index.php?topic=16566.0
+
+• Passage de 2 niveaux du champ de culture demandé : (?)
+http://forum.650km.com/index.php?topic=12379.0
+
+--- #6 · msg350422 · Mar 25 Déc 2007, 19:57 · Looping (Evil Moderator)
+CAMPEMENT
+• Les actions dans mon campement ont disparues :
+Normal, vous n'êtes pas dans votre campement ^^
+
+• Construction impossible dans le campement:
+Résolu
+
+--- #7 · msg350423 · Mar 25 Déc 2007, 19:58 · Looping (Evil Moderator)
+APTITUDES
+• Points d'aptitudes non distribués :
+A priori Résolu
+
+• Points d'aptitudes offerts :
+A priori Résolu
+
+--- #8 · msg350424 · Mar 25 Déc 2007, 19:58 · Looping (Evil Moderator)
+RESSOURCES
+• Denrées impossibles à manger :
+Résolu
+
+• Ressources alimentaires non périssables :
+http://forum.650km.com/index.php?topic=11394.0
+
+--- #9 · msg350425 · Mar 25 Déc 2007, 19:59 · Looping (Evil Moderator)
+ARTEFACTS
+• Sachet de thé inefficace :
+http://forum.650km.com/index.php?topic=13039.0
+
+--- #10 · msg350426 · Mar 25 Déc 2007, 19:59 · Looping (Evil Moderator)
+LIVRES
+• Doublon de livre:
+http://forum.650km.com/index.php?topic=16799.0
+http://forum.650km.com/index.php?topic=20310.0
+
+--- #11 · msg350427 · Mar 25 Déc 2007, 20:00 · Looping (Evil Moderator)
+EQUIPEMENT, COMBATS, CHASSE, PECHE
+• Disparition d'armes :
+http://forum.650km.com/index.php?topic=21831.0
+
+• Flèches doum-doum qui s'équipent avec l'arc normal :
+http://forum.650km.com/index.php?topic=19100.0
+
+--- #12 · msg350428 · Mar 25 Déc 2007, 20:01 · Looping (Evil Moderator)
+BIDOUILLES, OBJETS DE CHASSE ET PECHE
+• Epuisette impossible à ré-équiper :
+http://forum.650km.com/index.php?topic=20485.0
+
+--- #13 · msg350429 · Mar 25 Déc 2007, 20:01 · Looping (Evil Moderator)
+QUETES (Trésor, Objets de quête, Points d'Aventure)
+• Doublon de parchemin:
+http://forum.650km.com/index.php?topic=11212.0
+
+• Coffre non visible sur la carte de l'île, une fois la carte au trésor assemblée et lue :
+http://forum.650km.com/index.php?topic=25105.0
+
+• Deux combinés de téléphone trouvés / objets de la quête du téléphone trouvés alors que non demandés dans les objectifs :
+http://forum.650km.com/index.php?topic=14678.0
+http://forum.650km.com/index.php?topic=23752.0
+
+--- #14 · msg350430 · Mar 25 Déc 2007, 20:02 · Looping (Evil Moderator)
+FABRICATION D'OBJETS
+• Bidouilles impossibles à fabriquer alors que les ressources sont là :
+Résolu
+
+--- #15 · msg350435 · Mar 25 Déc 2007, 20:13 · Looping (Evil Moderator)
+MINI-JEUX
+• Chasse aux lapins: score pas toujours pris en compte :
+http://forum.650km.com/index.php?topic=19029.0
+
+• Chasse aux lapins: score impossible :
+cyber-tiger 325060655
+Oui, oui, on sait...
+
+--- #16 · msg350436 · Mar 25 Déc 2007, 20:14 · Looping (Evil Moderator)
+MALADIES, COMA
+• Comas intempestifs ou inexpliqués:
+http://forum.650km.com/index.php?topic=11636.0
+
+--- #17 · msg350444 · Mar 25 Déc 2007, 20:38 · Looping (Evil Moderator)
+CONNEXION ET DIVERS
+• Les problèmes de connexion, c'est là que ça se passe:
+http://forum.650km.com/index.php?topic=23855.0
+
+• Sessions Serveurs HTTP :
+http://forum.650km.com/index.php?topic=15673.0
+
+Esthétiques :
+
+• Affichage des ‘ :
+http://forum.650km.com/index.php?topic=11053.0
+
+--- #18 · msg364578 · Jeu 10 Jan 2008, 17:39 · Looping (Evil Moderator)
+Le déploiement de ce jeudi 10 a apporté une grosse part de résolutions de bugs. Ceux-ci ont été transféré dans la section Bugs résolus. Cependant si vous constatez que certains de ceux mentionnés comme résolus sont toujours présent, merci de le signaler
+
+--- #19 · msg411946 · Jeu 06 Mar 2008, 17:46 · Lline (Bibliothécaire)
+[Citation de: PhilouZ le Jeu 06 Mar 2008, 17:22]
+
+> Bonjour à tous,
+
+> Depuis quelques semaines certains d’entre vous subissent un bug gênant qui les empêche de jouer normalement, bloquant l’inventaire, le campement ou la page de fabrication et même la validation des objectifs.
+> Ce bug est en cours de résolution et vous ne devriez plus vous retrouver bloqué. Dans le processus de résolution, certains d'entre vous devront répartir à nouveau leurs points d'aptitude. Nous nous excusons de la gêne occasionnée
+
+> Amusez-vous bien, à très vite !
+
+> L'équipe 650km.com
+
+Un grand nombre de bugs bloquants étant donc a priori résolus, les topics correspondants seront fermés et archivés dans la section des bugs résolus

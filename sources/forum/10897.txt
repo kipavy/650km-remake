@@ -1,0 +1,480 @@
+# [Interview du 29 Juin 2007] Les réponses d'Omegames
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=10897.0
+messages: 14 (captures lues : 6)
+
+--- #0 · msg232956 · Mar 31 Jui 2007, 18:23 · PhilouZ (Graphiste de 650km)
+Résumé des questions
+
+Omegames et ses projets
+
+[Citer]
+
+> Question de Sidenn [http://forum.650km.com/index.php?action=profile;u=6582]:
+> J'aurais aimé avoir des nouvelles du projet "Vampira-city". Où en est-il, que devient-il, peut-on en voir des screen-shot ?
+
+> Angelstar : Le projet Vampira-city est en stand-by, le concept conçu sur ce projet était trop conséquent pour être simplement codé, il fallait trouver une alternative technologique pour permettre de créer un jeu vraiment innovant. C’est dans cette même optique de malléabilité que le Rixengine© (le moteur de 650km.com V2) a été développé.
+
+[Citer]
+
+> Questions de Looping [http://forum.650km.com/index.php?action=profile;u=1138]:
+> Question 1: Quels sont vos futurs projets, si c'est pas indiscret. Euh en fait, ça l'est, donc j'espère même pas avoir une réponse
+
+> Tourix : Prendre des vacances et acheter une villa au bord de l’océan. Attends on a dit projets ou rêves ?
+
+> Question 2: Combien y a-t-il d'employés chez Omegames, qui bosse sur quoi ?
+
+> Tourix : Vous pourrez avoir la liste complète sur la page crédits du site qui fait son apparition dans la V2. Mais sinon une équipe de développement chez Omegames est composée d’un chef de projet, d’une équipe de graphiste (1 à 2 selon les périodes) d’une équipe de développeurs (1 à 2 également) et un game designer.
+
+> Question 3: Quels sont les futurs développements prévus sur 650km après la V2 ?
+
+> Tourix : Nous envisageons plusieurs possibilités et au jour d’aujourd’hui nous n’avons pas encore pris notre décision définitive. Globalement, il s’agit de ceux qui ont été annoncés dans les interviews précédentes.
+
+> Question 4: Est-ce que Tourix fait vraiment repasser ses chemises par sa mère ?
+
+> Tourix : Bien sûr que non. Au nom de l’égalité des sexes, je fais faire ça par mon père.
+
+[Citer]
+
+> Questions de Zazaboum [http://forum.650km.com/index.php?action=profile;u=8790]:
+> * quelle est le statut de votre société ?
+> * combien êtes-vous dans votre société ?
+> * depuis quand existe-t'elle ?
+> * faites-vous du travail à domicile ou êtes-vous dans les mêmes locaux ?
+> * depuis quand avez-vous commencé à travailler sur la V2 ?
+> * combien êtes-vous à travailler sur le projet V2 ?
+> * travaillez-vous sur d'autres développements ou créations ?
+> * combien coute le développement d'un tel jeu ?
+> * quelle est la part de revenus issue de vos partenaires ?
+> * quelle est la part de revenus issue des joueurs ? (à ce propos je trouve le prix des GG élevé)
+> * combien de jeux créés par vous sont actuellement en fonction ?
+> * vous dormez quand ? vous n'en rêvez pas la nuit ?
+> * vous ne nous trouvez jamais chiant(e)s ?
+
+> Candy : OMEGAMES SARL existe depuis FÉVRIER 2006.
+> Notre bureau est situé à LOGNES dans le 77 et compte 5 personnes à l'heure actuelle.
+> Nous avons actuellement 2 jeux sur Internet (Adelian.net et 650Km.com), de plus nous commencerons prochainement le développement d’un nouveau projet.
+> Concernant les revenus et coûts nous gardons cela secret pour l’instant.
+> Nous dormons quand nous sommes fatigués ou quand notre écran parait sombre et flou.
+> Concernant la nuit, me concernant je rêve d’une plage avec du sable fin de cocotiers et d’une plage bleu comme le ciel. (A vous de voir si cela ressemble à 650Km ou à des vacances )
+> Sinon pour la dernière question, pas du tout car sans les joueurs nous ne pourrions pas améliorer le jeu et faire vivre nos employés.
+
+[Citer]
+
+> Question de smach34 [http://forum.650km.com/index.php?action=profile;u=4607]:
+> Est ce que vous etes obligé d'avoir le statut de societé pour monter un tel projet de jeu??
+
+> Angelstar : Il est d’obligation légale de posséder un statut moral lorsque l’on possède une activité commerciale à but lucratif.
+
+[Citer]
+
+> Question de Roxanne [http://forum.650km.com/index.php?action=profile;u=9918]:
+> Si je comprends bien, la V2 est en phase d'approche finale... Après ces mois d'efforts intenses, et j'imagine après quelques vacances, quels sont vos prochains projets d'envergure chez Omegames? Optimiser et effectuer quelques réglages sur la V2, embrayer sur les nouveautés, ou plutôt faire porter l'effort sur l'un de vos deux autres jeux?
+
+> Je pense notamment à Adelian sur lequel je me suis également inscrite et qui semble attendre impatiemment une nouvelle jeunesse Sourire
+
+> PhilouZ : Oui nous comptons bien prendre quelques jours voir semaines de vacances pour récupérer des nombreuses heures de sommeil en retard.
+
+[image http://echo.levillage.org/134/images/crotte.jpg]
+
+[Citer]
+
+> Questions de kooki [http://forum.650km.com/index.php?action=profile;u=1323]:
+> Quelques 'tites questions qui me sont venus à l'esprit...
+
+> Question 1
+> L'ambiance au boulot, c'est plutôt :
+> a) tout le monde hyper concentré, le casque sur les oreilles et "me parle pas, tu me fais ch déranges"
+> b) batailles de boulettes de papier 5 fois par jour, pauses café 2 fois par heure
+> c) un mix des deux, genre on bosse comme des dingues pendant 6 heures et à la septième heure c'est le drame et tout le monde se défoule
+> d) la réponse D
+
+> PhilouZ : A
+> Angelstar : a) tout le monde hyper concentré, le casque sur les oreilles et "me parle pas, tu me déranges"
+> Tourix : c
+> Revolver : "c". Enfin c'est surtout valable pour le vendredi, fin de semaine et approche du week-end oblige, en même temps le lundi se serait plutôt la réponse "a" qui collerait le mieux, retour de week-end oblige ...
+> Mohicane : c
+> Candy : C
+
+> Question 2
+> Entre employés, c'est plutôt :
+> a) on passe déjà sept douze heures par jour ensemble au boulot, on va pas en plus se farcir les autres en civil
+> b) bouffe, apéro, ciné, on se quitte jamais
+> c) on s'aime bien, on se voit souvent hors boulot, mais y a des jours où il faut changer d'air, revenir au monde réel et voir d'autres gens
+> d) la réponse D
+
+> PhilouZ : B
+> Angelstar : d) il arrive qu’on se fasse des bouffent ensemble, ou on fait du sport ensemble, ça nous détend, en plus on s’entend tous bien.
+> Tourix : Je ne côtoie que des gens que j’aime bien
+> Revolver : "c". Mais je reste très sectaire, on est comme ça nous les graphistes, on fréquente que des gens qui distinguent correctement les couleurs .
+> Mohicane : d
+> Candy : A
+
+> Question 3
+> Le grand manitou stratéguerre, il est plutôt :
+> a) à l'écoute des propositions de chacun et prêt à participer aux batailles de boulettes (voir question 1)
+> b) "causes toujours, tu m'intéresses!" et "c'est pas bientôt fini ces gamineries?! vous comptez vous mettre à bosser un jour?!"
+> c) ça dépend des jours, et de ce qu'il a mangé au petit-déj
+> d) la réponse D
+
+> PhilouZ : C
+> Angelstar : a) à l'écoute des propositions de chacun et prêt à participer aux batailles de boulettes (voir question 1)
+> Tourix : c’est un de ses traits de caractère
+> Revolver : "c", en même temps y a pas d'indien ici.
+> Mohicane : Pfiou .... bah heu c on va dire je me mouille pas trop là et puis ca dépend duquel grand manitou?
+> Candy : C
+
+> Question 4
+> En parlant de petit-déj, vous êtes plutôt :
+> a) café et croissant(s)
+> b) thé et tartine(s)
+> c) N******k et C******c chocolat et céréales
+> d) la réponse D
+
+> PhilouZ : D (soit rien le matin ou presque)
+> Angelstar : a) café et croissant(s)
+> Tourix : ça dépend des matins, ce matin je me suis fait des œufs
+> Revolver : "b", mais sans les tartines, le thé c'est bon, buvez-en.
+> Mohicane : c
+> Candy : A
+
+> et pour finir une question existencielle !
+
+> Question 5 (pour Philouz)
+> Est-ce que Tourix a posé pour son avatar ?
+
+> PhilouZ : OfCourse
+> Angelstar : Oui, j’ai la preuve en photo !
+> Tourix : y en a d’autres, on va en faire des cartes collector
+> Revolver : euh, on peut en revenir à la question sur le p’tit-déj’ ?
+> Mohicane : Non PhilouZ a tout fait de mémoire... :mdr :
+> Candy : sans commentaires...
+
+[Citer]
+
+> Questions de Roxanne [http://forum.650km.com/index.php?action=profile;u=9918]:
+> Sinon, je trouve le QCM de Kooki amusant, et j'ajouterais pour le compléter :
+
+> Question 6
+> Dans l'équipe, en cas de petit creux, vous êtes plutôt...
+> a) chocolats
+> b) caramels
+> c) cacahuètes
+> d) réponse D
+
+> PhilouZ : D (fruits pour faire attention à la courbe de bézier)
+> Angelstar : chocolates
+> Tourix : cassoulet
+> Revolver : d, je mange des brushs photoshop, oui j’aime mon métier…
+> Mohicane : a
+> Candy : D
+
+> Question 7 : le retour des avatars
+> - Angelstar a-t-il vraiment une pile de bouquins sur son bureau pour pouvoir faire la sieste réfléchir tranquille?
+
+> PhilouZ : oui pour les bouquins sous les papiers en vrac
+> Angelstar : J’ai bien une pile de bouquin mais derrière mon bureau, sinon je n’aurai pas de place pour travailler
+> Tourix : quand je code, je regarde pas ce qu'il se passe derrière moi
+> Revolver : Pas la moindre idée, la pile est peut-être cachée derrière la multitude de bouteilles de soda dispersées sur son bureau.
+> Mohicane : bien entendu
+> Candy : Oui
+
+> - L'oiseau de Mohicane est-il la mascotte de l'équipe? Clin d'oeil et si non... en avez-vous une?
+
+> PhilouZ : non pour l’oiseau mascotte et je pense pas qu’on en ai pour le moment
+> Angelstar : Notre mascotte c’est PhilouZ !
+> Tourix : une mascotte c'est pas une marque de bière ?
+> Revolver : Pas de mascotte pour le moment, mais peut-être que le panda qu’on a à côté de notre porte le deviendra, ou pas .
+> Mohicane : On a jamais revu l'oiseau mais sûr il m'aime bien maintenant. Et non pas de mascotte.
+> Candy : Non…
+
+650km en général
+
+[Citer]
+
+> Question de Sauron [http://forum.650km.com/index.php?action=profile;u=3099]:
+> Vous n'avez jamais pensé faire une version anglophone du jeu ?
+
+> Angelstar : Nous y avons déjà pensé et c’est certainement une chose que nous ferons un jour, mais nous n’avons pas de date à fournir.
+
+[Citer]
+
+> Question de M2TER [http://forum.650km.com/index.php?action=profile;u=7948]:
+> Alors ma(mes) question(s) est(sont) toute simple..
+> Dans le campement, on construit des element tels que les barrieres, mur etc.. pour se proteger des innodations, tremblement de terre ou autre intemperies.. Intemperies malheureusement inexistantes sur la V1. Y en aura t il dans la V2?
+> Je trouve qu'il n'y a pas assez d'action exterieures (si ce n'est de tomber malade a 00h seulement de tps en tps quand il pleut.) De plus, j'ai aussi remarqué qu'il etait parfois plus rentable de mourrir, ou de chopper d'autre maladie que de se guerrir..
+
+> Tourix : Remarque intéressante. Dans la V2 les résultats d’actions sont bien plus variés et il ne sera pas rare de se faire attaquer ou de tomber malade dans certaines conditions. Quant à la remarque sur le coma, je répondrai simplement que chacun a sa manière de jouer.
+
+[Citer]
+
+> Questions de rapadonf [http://forum.650km.com/index.php?action=profile;u=1887]:
+> Question 1: j'avais lu l'intervention d'un forumeur se disant d'un studio (Blizzard je crois), et qu'il vous demandait si vous étiez intéressé pour vendre une license du concept du jeu. Qu'en est-il ?
+
+> Tourix : Ce forumeur m’a bien fait marrer mais honnêtement, une société intéressée par 650km ne fait proposition sur le forum, un dimanche de surcroit.
+
+> Question 2: Pensez-vous adapter 650km dans d'autres langues, et développer une version pour mobile / pda ?
+
+> Tourix : Les deux sont à l’étude, même si une version mobile semble être compliquée à adapter. En gros, ce n’est pas exclus.
+
+[Citer]
+
+> Question de maya97 [http://forum.650km.com/index.php?action=profile;u=1161]:
+> Pour revenir sur la question de Rapadonf, la société Omegames est-elle opéable? Ne craignez vous pas qu'un jeu concurrent apparaisse et soit une pure copie?
+
+> Angelstar : Nous ne sommes pas à l’abri d’un plagiat bien évidement.. le fait d’être une structure professionnelle nous « couvre » sur certains points des droits d’auteurs.
+
+[Citer]
+
+> Questions de beaugégé [http://forum.650km.com/index.php?action=profile;u=5668]:
+> L'amélioration étant un maître mot...je formule, un voeu personnel, à l'adresse des gestionnaires :
+
+> - essayez de FAIRE VARIER les plaisirs et donc les objectifs !!! J'ose vous dire que je ne fais pas partie des personnes qui apprécient de devoir augmenter les stocks de matières premières de façon exponentielle.
+
+> rechercher 800 viandes, puis 1000, puis 1200 n'a rien de vraiment excitant !
+
+> Je suis plus friand de recherches ou de fabrication d'objets ! (un naufragé...doit avoir de l'imagination ! et faire travailler ses méninges).
+
+> Pourquoi pas prévoir des quizz ou des QCM sur certaines cases permettant d'obtenir des artefacts ou objets de quête ? Ce n'est pas utopique...je crois...
+
+> Un deuxième souhait : Je ne joue pas à 650 kms avec un esprit de compétition...mais l'équilibrage bien calibré est indispensable afin de ne pas stagner sur un objectif...pendant une période trop importante !
+
+> - Chasser des animaux...oui ! mais un nombre raisonnable !
+> - Ramasser des pierres...oui ! mais à condition de pouvoir les utiliser facilement !
+
+> J'ai la preuve, maintenant que je connais un peu mieux le jeu, que l'imagination des développeurs est telle que nous pourrions être surpris par nos futurs objectifs ! Clin d'oeil
+
+> La monotonie...ne peut et ne doit être présente où Omegames intervient !
+
+> PhilouZ : Les équilibrages n’ont pas encore pu être implémenté dans la beta test car il faudrait pour cela remplacer la base de données actuelle par celle corrigée, effaçant ainsi les comptes beta test. Cela sera fait lors du grand test de migration prochain qui sera fait avant le passage définitif à la V2.
+
+[Citer]
+
+> Question de floflo76 [http://forum.650km.com/index.php?action=profile;u=8579]:
+> - Les personnes comme moi qui ont ouvert la porte bleue avec un peu de retard se retrouvent très décu de ne rien trouver derrière celle ci malgré la perte de temps et d'energie pour l'ouvrir, aurons nous la possibilité de retrouver ce qui s'y trouvait ou pas ? si non, pourrons nous savoir ce qui s'y cachait ?
+
+> Angelstar : Je peux comprendre la frustration des personnes qui, au bout de nombreuses semaines ont réussi à ouvrir la porte et ne découvre qu’une salle presque vide, récemment déménagée. Sachez que cela est scénaristiquement voulu et croyez moi, le fait d’avoir « la clé » de cette salle vous permettra d’accéder à tellement de choses nouvelle plus tard que le jeu en vaut la chandelle. Mais je n’en dirais pas plus préférant vous laisser le plaisir de la découverte.
+
+La V2 (tiens, des questions sur la V2, étrange )
+
+[Citer]
+
+> Question de Camisole [http://forum.650km.com/index.php?action=profile;u=4889]:
+> Dans la V2, la taille de l'écran sera-t-elle la même que celle de la béta ? Car celle-ci, plus grande qu'en V1 ralentit les chargement des pages même si ils ont été considérablement accéléré.
+
+> Mohicane : Oui il n'y a pas de changement entre la beta et la version finale si ce n'est que ce ne sera plus une version de test mais bien le jeu officielle.
+
+[Citer]
+
+> Question de Sauron [http://forum.650km.com/index.php?action=profile;u=3099]:
+> Par contre, vu que je me retrouve assez vite limité en niveau (manque de thé), je n'ai pas encore pu tester l'arbre d'aptitudes. Est-ce que vous avez modifié les conditions d'apparition des aptitudes évoluées (parce que une qui était sensée apparaitre n'est pas apparue). Et est-ce que vous avez ajouté/retiré des aptitudes et enfin est-ce que de nouvelles aptitudes vont apparaitre par la suite ?
+
+> PhilouZ : L’arbre des aptitudes a en effet changé, débloquer vos compétences ne demandera pas forcément les même aptitudes ou points au passage de la V2. Et pour encore plus de découvertes, l’intégralité des points sera redonnée à votre survivant pour que vous puissiez les répartir selon votre guise. Si c’est pas un cadeau ça ?
+
+[Citer]
+
+> Questions de Tyler Lecteur [http://forum.650km.com/index.php?action=profile;u=9691]:
+> Question 1: Je me posais une question concernant le développement de la V2 et ce topic tombe à point
+
+> Est que toutes vos idées de bases trouvent ou trouveront leur place dans la V2 voir V2.xx ou vous est-il arrivé de devoir renoncer à certaines choses pour des questions de codage trop compliqué ou trop lourd ?
+> En gros est ce que les difficultés de codages peuvent être à l'origine d'une modification des projets initiaux ou est ce que certaines idées vous tiennent suffisamment à coeur pour batailler longuement sur un point précis pas forcément flagrant aux yeux des joueurs ?
+
+> Mercredi : En effet, il arrive parfois que certaines idées doivent être revues à la baisse pour des questions de délais. Les retards de la sortie de la V2 en sont un exemple.
+
+> Question 2: J'ai une autre question mais qui marche que si la réponse est honnête
+
+> Est ce que la V2 qui vas sortir prochainement est à la hauteur de ce que le/les concepteur(s) du jeu attendai(en)t ?
+> L'ambition était-elle trop grande ou au contraire plus le développement du jeu prenait forme plus de choses vous avez pu y rajouter allant même plus loin que les attentes initiales ?
+
+> Je suppose que c'est ni tout noir ni tout blanc
+
+> Bon c'est un peu dans le même esprit que ma question précédente mais j'aime bien connaitre les tenants et les aboutissants entre projet et produit fini
+
+> Mercredi : La V2 est au plus proche de ce que nous avions imaginé à l'origine. Je dirais même que nous sommes frappés par la qualité du résultat final.
+> Cependant, nous avons du en effet revoir certains concept à la baisse, mais c'est dans une optique d'améliorations dans les versions suivantes.
+
+> Question 3: Lors de la migration V1 -> V2 y'aura t-il des changements d'objectif ou garderons nous les objectifs en cours ?
+> Je pose la question étant donné qu'il y a semble-t-il une modification du générateur d'objectif
+
+> Et question subsidiaire est ce que ces éventuels changement d'objectif prendront en compte l'avancée des joueurs dans l'objectif en cours ou quelqu'un qui est à deux doigts de valider son objectif peut-il se retrouver à devoir recommencer quasiment depuis le début un nouvel objectif ?
+
+> Mercredi : C'est une question très intéressante car en effet au moment de la sortie de la V2, les objectifs vont être totalement recréé pour chaques joueurs. Il y a plusieurs améliorations et changements donc vous pouvez consulter la liste ici [http://forum.650km.com/index.php?topic=10888.msg232861#msg232861].
+
+[Citer]
+
+> Question de daisy21 [http://forum.650km.com/index.php?action=profile;u=9654]:
+> Bonjour, j'ai une petite interrogation sur comment le transfert vers la V2 va se faire:
+
+> J'ai remarqué que les objectifs sont différents dans les 2 versions, en particulier que certains objectifs arrivent dans un ordre différent comme le livre de couture qui est demandé avant le livre d'arme dans la V2. Avez-vous pris cela en compte pour l'implantation de la V2? Ce serait embêtant de devoir refaire un objectif qu'on a déjà fait et encore pire de ne pas pouvoir trouber un livre 1 parce qu'on est déjà supposé l'avoir selon les objectifs de la V2.
+
+> Angelstar : L’ordre des objectifs du tutorial ont été modifié pour essayer de sécuriser un peu plus le joueur. L’inversion des objectifs du livre de couture et livre d’arme à été demandée par les alpha testeur. Il semble en effet plus simple de pouvoir s’équiper de vêtement avant d’aller chasser…la migration des données prendra cette inversion des objectifs en compte.
+
+[Citer]
+
+> Question de maya97 [http://forum.650km.com/index.php?action=profile;u=1161]:
+> Moi j'ai une question simple mais bête: je pense que comme la majorité des français, après de longs mois de très dur labeur à programmer la V2, vous allez tous prendre quelques semaines de vacances largement bien méritées (enfin je suppose, Angelstar doit vous les accorder et se les accorder). Que se passera t-il si il y a un bug sur la V2 pendant vos vacances ou un problème de serveur?
+> Mohicane ou Tourix ou Philouz seront-ils enchainés pour parer à ce genre d'incident?
+
+> PhilouZ : S'il y a un bug, nous ferons comme nous avons toujours fait. On tachera de le résoudre dans les meilleurs délais.
+
+[Citer]
+
+> Question de SEUL [http://forum.650km.com/index.php?action=profile;u=6164]:
+> Est ce que les objets deposables (filet de peche, piege a loup, ...) qui sont deja posés sur la V1 pourront etre migrés vers la V2 ?
+
+> PhilouZ : Non les objets déposables sur la V1 ne seront pas migrés sur la V2. En fait, ils ne resteront pas au sol mais reviendront dans votre inventaire avec leur solidité remise au maximum. Vous pourrez donc les reposer ensuite où bon vous semblera.
+
+[Citer]
+
+> Question de Ludi33 [http://forum.650km.com/index.php?action=profile;u=9374]:
+> J'ai testé la V2 et je la trouve super à quelques exceptions près : Je trouve qu'il faut beaucoup + faire d'actions pour remonter ses barres (se baigner, boire, etc...) par rapport à l'ancienne version (où en environ 4 actions ça suffisait). Ensuite, si on boit dans la source, au bout de la 2ème fois, on est malade (pareil si on s'y baigne) ; résultat, la santé baisse très souvent mais pourtant il faut bien boire et se laver !! Se sont les détails pour jouer qui découragent un peu (pour ma part) car je passe plus mon temps à essayer de remonter mon niveau de faim, soif, santé... qu'à explorer l'île. Autre chose qui est moins gênant mais qui était sympa sur la 1ère version, c'était l'inventaire de base (bois, feuilles, etc...) qui n'apparait plus en bas de page : on ne sait jamais où on en est ! Sinon toutes les nouveautés sont bien (ce qu'il reste à faire pour atteindre l'objectif, la nouvelle interface, l'image d'en haut qui change dès qu'on change d'endroit...)
+> En fait ma question serait, est-ce que ce genre de détail sera amélioré par la suite ?
+
+> Mohicane : Bien évidemment il y aura de nouveau du travail de fait sur la V2 de 650km. Par contre ce sera fonction des priorités que se sera fixée l'équipe.
+
+[Citer]
+
+> Questions de celerie [http://forum.650km.com/index.php?action=profile;u=8957]:
+> Dans la V2:
+> combien il y aura d'îles?
+> est ce qu'il y aura des ruines?
+
+> Angelstar : La V2 sortira avec les îles actuelles. Une toute nouvelle île est déjà prête et nous l’intégrerons dans les prochains mois. Il n’y aura certainement pas de session de ruine durant l’été, nous nous concentrons sur d’autre ajout du jeu. Les ruines sont essentielles au jeu, nous le savons, et bien évidemment nous les ajouterons dès que possible (avec un nouveau design orienté V2, ça devrait vous plaire ! ).
+
+[Citer]
+
+> Question de Tornade [http://forum.650km.com/index.php?action=profile;u=7999]:
+> Je n'aurais qu'une question :
+
+> Ne pourriez-vous pas mettre un petit menu déroulant pour choisir le nombre de victuailles que l'on aimerais ingurgiter ?
+
+> Je pose cette question car sur la V1, je clique une fois sur viande (par exemple) et ensuite j'actualise la page du jeu puis cela répète l'action, donc je trouve ceci très pratique. Par contre cette manip. ne fonctionne pas sur la V2 (qui est vraiment superbe, en passant) et donc je dois à chaque coup sortir mon clavier de dessous mon bureau et c'est assez chiant lol (bah vi j'ai un bureau de M... Lol ). Hé puis je trouve les menus déroulants, tellement pratique hi hi hi
+
+> Enfin, bon ce n'est pas quelque chose de primordial mais juste une idée qui a surgit dans mon cerveau, tel le renard aux dents affûtées bondissant sur le lapin unijambiste.
+
+> PhilouZ : Non il n’y aura pas de menu déroulant pour choisir la quantité de viande, il te faudra malheureusement mieux agencer ton bureau pour avoir accès à ton clavier. Désolé…
+
+[Citer]
+
+> Question de Crapaud07 [http://forum.650km.com/index.php?action=profile;u=8669]:
+> Alors voila je voudrais savoir (plutot comprendre ) sur quoi la v2 va faire des changement !?! va-t-il faloir reconstruire notre campement retrouver nos artecats ? ainsi que nos amis ?
+
+> Angelstar : Le campement ne bougera pas, la migration tiendra compte de vos évolutions, certains noms de vos équipements de campement seront par contre modifiés, mais pas de panique, il s’agit des mêmes constructions. Les artefacts qui sont équipés (reste XX heures) seront remis dans l’inventaire avec leurs solidités d’origine et vous retrouverez vos amis. La V2 est une version améliorée graphiquement parlant, mais également dans la cohérence du jeu en général, vous vous en rendrez compte par vous-même.
+
+[Citer]
+
+> Question de Buffy_Angel [http://forum.650km.com/index.php?action=profile;u=491]:
+> j'ai remarque que
+> - les points d'hygiene diminuaient de la meme maniere qu'augmentait ceux de faim
+> - et que le nombre de points récuperes lorsque l'on se lave, et bien c'est pas terrible
+> est ce que un réequilibrage est prevu?
+
+> donc d'une maniere plus generale :
+> quelles sont les parties du jeu qui devraient etre reéquilibrées?
+
+> PhilouZ : Décrire ici tout ce qui va ou a été équilibré nous ferait une page bien trop longue alors sans entrer dans les détails je vais juste donner leur noms : Aptitudes et compétences, actions environnementales, hygiène, soif, faim, fatigue, santé, chasse, pêche, rencontres d’animaux, maladies, trocs, déplacements, bonus en tout genres, objectifs, coûts de fabrication, combats, armes et équipement, artefacts, …
+
+[Citer]
+
+> Question de Piochounette [http://forum.650km.com/index.php?action=profile;u=7441]:
+> Lors du passage de la V1 à la V2, les objectifs du genre "tuer X poulets" vont apparaitre.
+> X tiendra compte de quoi ? Du niveau du joueur, ou bien cela sera compté comme un novuel objectif, donc depart de 0 ?
+> (en gros, je veux savoir si on risque de se ramasser des "tuer 46 tarentules" alros qu'on n'avait pas de tarentules à la V1) ^^
+
+> Tourix : Je ne peux pas dévoiler les règles d’objectif mais sache que tous les compteurs d’animaux sont remis à 0 avec la V2
+
+[Citer]
+
+> Question de Flashe85 [http://forum.650km.com/index.php?action=profile;u=4380]:
+> Quelle technologie (langage?) a été employée pour la V2?
+
+> Mohicane : Pour la V2 nous utilisons Java2EE et un framework très utile : Spring. Du coté Web nous avons opté pour des pages JSP pour une meilleure cohérence et compatibilité avec Java. Et pour la base de données nous utilisons MySQL.
+
+[Citer]
+
+> Question de tientien57 [http://forum.650km.com/index.php?action=profile;u=7510]:
+> Est-ce qu'avec la V2 , il y aura d'autres aptitudes evolués ??
+
+> Est-ce que ce sera plus facile d'utiliser des matieres premieres ?? genre pierre , silex ou os qui avec la V1 sont assez chiant a liquider mis part avec le troc !!! ^^
+
+> Angelstar : Non pas d’autre aptitudes avec la V2. Les matières première « chiante à liquider » ont déjà trouvée une utilité non négligeable dans certaines salles des ruines, et l’ajout de nouveaux livre (et donc de nouvelle recette) vous permettra d’utiliser un peu plus votre stocks de ressources.
+
+[Citer]
+
+> Questions de Roxanne [http://forum.650km.com/index.php?action=profile;u=9918]:
+> Il m'est venu quelques questions, au sujet du passage de la V1 vers la V2 :
+> - qu'adviendra-t-il de nos pièges et collets posés sur la carte? Ils resteront positionnés comme dans la V1, avec le même stade d'usure?
+
+> Tourix : Ils reviendront tous dans l’inventaire avec leur solidité remise à neuf
+
+> - que se passera-t-il si nous avons des artefacts équipés au moment de la migration? conservés tels quels, perdus, rendus? Clin d'oeil
+
+> Tourix : Tout comme les pièges, ils reviennent dans l’inventaire et ils seront tout neufs
+
+> - que deviendront les éventuelles propositions de troc que nous aurions laissées en attente dans notre messagerie?
+> - les messages seront-ils récupérés également ? (étant donné que dans la V1 nous n'avons pas la date ni l'heure, ce qui est le cas dans la V2)
+
+> Tourix : Les propositions de troc et les messages sont quant à eux perdus, nous n’avons pas pu faire autrement malheureusement
+
+Nous espérons que vous avez apprécié la franchise de nos réponses.
+Les débats peuvent continuer à la suite de ce topic si vous le désirez, nous le laissons ouverts pour vos remarques, avis et autres joyeusetées...
+
+--- #1 · msg233027 · Mar 31 Jui 2007, 20:35 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+Merci beaucoup à vous tous pour toutes ces réponses !
+
+Plus un gros pour l'arrivée de la W !
+
+--- #2 · msg233043 · Mar 31 Jui 2007, 21:52 · tintin007t (Mélanahnis)
+Merci beaucoup pour ces réponses claires et concises !
+
+Et un gros pour l'arrivée de la V2 et un autre pour votre travail magnifique !
+
+--- #3 · msg233588 · Mer 01 Aoû 2007, 14:28 · Bing (Inahoori et MJ RP)
+Très interressant à lire, ça laisse à penser qu'on aura bien des surprises encore
+Où vont-ils chercher tout ça ? ^^
+
+--- #4 · msg233767 · Mer 01 Aoû 2007, 18:38 · rapadonf (Major Geek)
+Merci pour toutes ces précisions, on va devoir réapprendre la survie
+
+Y'a une fiesta de prévue pour fêter l'événement (entre vous ou sur le forum) ?
+
+--- #5 · msg233796 · Mer 01 Aoû 2007, 19:41 · PhilouZ (Graphiste de 650km)
+Il y a surtout des vacances pour se reposer.
+
+--- #6 · msg233855 · Mer 01 Aoû 2007, 22:09 · erratum (Shaolanom)
+Merci pour tout et bon repos dès que vous pourrez.
+
+--- #7 · msg322227 · Jeu 22 Nov 2007, 17:58 · professorX (Cortex de l'archipel)
+youpla boom
+
+Tourix&Profx
+
+--- #8 · msg336812 · Dim 09 Déc 2007, 17:48 · chantalbru (Mokonahiné)
+message à omegames:
+je pense que les pros font un travail colossal et que omegames devrait leur offrir:
+1 un voyage en amoureux sous les tropiques, pour les colorer un peu
+2 un voyage en famille pour rappeler aux enfants ce qu'est un papa ou une manan
+3 une super prime de noël parce que c'est noël !!
+
+--- #9 · msg336837 · Dim 09 Déc 2007, 18:13 · Angelstar (Grand stratéguerre de l'archipel)
+on y pense
+
+--- #10 · msg348650 · Sam 22 Déc 2007, 18:23 · Berendal (Inahoori)
+À quand la V3 ?
+
+--- #11 · msg348724 · Sam 22 Déc 2007, 19:44 · Angelstar (Grand stratéguerre de l'archipel)
+houlaaa!!! s'il doit y en avoir une un jour ce sera pas pour tout de suite, à moins d'être frappé par la grâce du dieu du jeu vidéo
+
+--- #12 · msg348884 · Sam 22 Déc 2007, 23:37 · Berendal (Inahoori - Averti 1 fois pour flood)
+Rooo, Angelstar veut pas travailler ?
+Ok, alors on attendra longtemps...
+
+--- #12 · msg435563 · Mer 02 Avr 2008, 03:29 · Krishnaelfe (Shaolanana)
+*se frotte les mains*
+
+[image http://img406.imageshack.us/img406/5830/poissonnagewl8.png]
+
+angelstar poissonné
+
+(je commence un beau tableau de chasse )

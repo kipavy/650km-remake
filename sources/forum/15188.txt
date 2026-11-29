@@ -1,0 +1,63 @@
+# £ [En cours de résolution] Déplacement intempestif Avion vers Campement
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=15188.0
+messages: 11 (captures lues : 2)
+
+--- #0 · msg278993 · Lun 24 Sep 2007, 07:24 · acl (Inahoderi)
+Mon problème semble être le problème inverse d'un problème déja connu:
+
+Ce WE j'ai attendu les mises à jours de 1h du matin (j'ai même attendu 1h20, pour pas risquer de tomber en plein sur le moment de la mise à jour) afin d'être à 100% d'énergie et je suis retournée sur le site du crash (sud). J'ai dépensé tous mes points pour récupérer le plus possible d'objets civilisés.
+Jusque-là pas de problèmes!
+Je me déconnecte... et le matin à 7 heures je me reconnecte.
+Résultat: je me retrouve à mon campement, et malade de surcroit (alors que je n'étais pas malade à 1h du mat)
+Par contre, je ne crois pas avoir perdu les artéfacts que j'ai récolté.
+
+Apparamment, un pb analogue est connu dans l'autre sens (campement vers crash).
+
+Serait-ce un effet des Autres?
+bizarre...
+
+--- #1 · msg279015 · Lun 24 Sep 2007, 09:09 · Orq64 (Inahoori)
+J'ai eu exactement le même phénomène cette nuit (je ne me suis pourtant déplacé du campement qu'à 1 h 37 ).
+J'avais déjà vécu cela une précédente fois et c'était à chaque fois dans le même sens, mais cela n'a pas d'importance.
+
+C'est un bug déjà signalé et noté en cours de résolution (bug de téléportation).
+
+Il semblerait que le bug fasse revenir notre perso à la case occupée lors de la dernière MAJ.
+La cause semble être la mauvaise météo dont la mise à jour est décalée par rapport au regain d'énergie. Ce qui explique que l'on attrape une maladie de surcroît.
+
+Bon courage aux dévs.
+
+--- #2 · msg279031 · Lun 24 Sep 2007, 09:46 · Culass (Shaolanom)
+Ca me rassure de vous lire ! Car j'ai eu exactement le même soucis cette nuit j'ai attrapé une maladie et je me suis retrouvé à mon campement alors que j'étais bien loin de la...
+
+--- #3 · msg279095 · Lun 24 Sep 2007, 11:40 · fanda
+pareil pour moi ! surtout que a la MAJ j'avais mis ma santé, bouffe, soif et hygiene a 100 %
+
+on doit tous avoir été la cible d'aliens qui nous ont téléportés
+
+--- #4 · msg279477 · Lun 24 Sep 2007, 21:19 · Vend dredi
+Est-ce que vous avez une astuce pour tomber malade ?
+
+Parce que moi a chaque fois que je suis tombé malade c'était entre 1h et 2h, et a chaque j'ai récupéré 100% d'energie a 1h (normal, enfin décalage d'une heure) et quand je suis tombé malade a chaque fois a 2h, pouf re-100%
+
+--- #5 · msg279700 · Mar 25 Sep 2007, 11:34 · fanda
+
+
+--- #6 · msg279710 · Mar 25 Sep 2007, 11:59 · Gzu27 (Inahoori)
+Je me demande si c'est bien raisonnable de vouloir profiter d'une faille Mr Dredi
+
+Sinon, non, hormis éteindre le feu s'il est allumé, ne pas rester dans son camps pour se passer de sa protection et espérer qu'il flotte. Ou pire comme en ce moment
+
+--- #7 · msg280082 · Mer 26 Sep 2007, 01:08 · Vend dredi
+Je pensais que c'était une compensation du fait qu'on ai une maladie (comment ça je suis pas crédible ?)
+
+--- #8 · msg280443 · Mer 26 Sep 2007, 15:50 · Looping ([Mokona ModerA-Team])
+En fait, cela fait cet effet là, où que vous alliez. Quand on est malade à la MAJ de 1h, à celle de 2h on est ramené dans son campement. Enfin, pas toujours, mais ça je sais pas pourquoi. Ca me le fait souvent.
+
+--- #9 · msg288479 · Lun 08 Oct 2007, 14:43 · Looping ([Mokona ModerA-Team])
+Est-ce que quelqu'un a encore eu ce problème depuis que la mise à jour journalière est revenue à minuit ?
+
+--- #10 · msg288703 · Lun 08 Oct 2007, 20:29 · daisy21 (Shaolanana)
+Oui j'ai eu ce problème une couple de fois depuis que la MAJ est revenue à minuit. Et une fois je sais que le retour au campement/ regain du 100% d'énergie c'est fait presque 2 heures plus tard car je me suis connectée pour jouer vers 1h20 et j'étais toujours sur le lieu du crash puis à 2 heures j'avais été retourné au campement.

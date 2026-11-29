@@ -1,0 +1,557 @@
+# [649km] - Les Règles du Jeu
+
+forum: 649km
+source: http://forum.650km.com/index.php?topic=53935.0
+messages: 9 (captures lues : 2)
+
+--- #0 · msg685252 · Mer 13 Mai 2009, 00:06 · Mrpolins (Melanah'nimateur & Mister 2009)
+649km
+
+~ Le Jeu Officieux du Forum Officiel ~
+
+[image http://i362.photobucket.com/albums/oo68/mrpolins/650km%20-%20Bazar/James_Bond_Islands_by_al_salloum.jpg]
+
+Ô pauvres occidentaux industrialisés entassés dans la carlingue de cet avion… Comment pouvaient-ils imaginer que celui-ci se crasherait inopinément dans un archipel situé à 649km du continent le plus proche???
+Sur la petite dizaine de survivants, dont vous faites partie, il faudra montrer que vous êtes le plus apte à survivre en milieu hostile. Sans jamais rien laisser transparaître votre ancienne profession, saurez-vous gagner la confiance du groupe et surpasser vos rivaux?
+
+Sommaire
+
+[Citer]
+~ Le Jeu (Règle 1.1) ~ [http://forum.650km.com/index.php?topic=53935.msg685253#msg685253]
+~ Les Statuts et les Tâches ~ [http://forum.650km.com/index.php?topic=53935.msg685254#msg685254]
+~ Fin de Partie ~ [http://forum.650km.com/index.php?topic=53935.msg685256#msg685256]
+~ Le Paf (Règle 1.2) ~ [http://forum.650km.com/index.php?topic=53935.msg685257#msg685257]
+~ Les Tâches Prestigieuses (Règle 1.3) ~ [http://forum.650km.com/index.php?topic=53935.msg685258#msg685258]
+~ Les Sujets Ouverts ~ [http://forum.650km.com/index.php?topic=53935.msg807756#msg807756]
+~ Les Métiers ~ [http://forum.650km.com/index.php?topic=53935.msg821083#msg821083]
+~ Historique des parties ~ [http://forum.650km.com/index.php?topic=53935.msg855610#msg855610]
+
+--- #1 · msg685253 · Mer 13 Mai 2009, 00:07 · Mrpolins (Melanah'nimateur & Mister 2009)
+Le Jeu (Règle 1.1)
+
+Le but du jeu:
+
+649km est un jeu où vous devrez effectuer des tâches pour survivre. Pour gagner une partie, un joueur doit avoir:
+=> Rempli ses objectifs personnels
+=> Avoir fait en sorte que personne ne sache quel était la nature de ses objectifs (son métier)
+
+En début de partie, le MJ envoie à chaque joueur une profession et ses objectifs. Le joueur devra remplir tous ses objectifs. Après cela, il annoncera publiquement qu'il veut se proposer chef de camp, mais ne devra pas dévoiler sa profession. Il fera le bilan de toutes les actions qu'il a fait au cours de la partie.
+
+Ensuite, les autres joueurs devront voter et dire leur soupçons au sujet de la profession du postulant.
+Si la majorité des joueurs a trouvé la profession, le jeu continue jusque quelqu'un d'autre se présente au poste de chef de camp.
+Sinon, le postulant deviendra chef de camp.
+
+La liste des professions ici. [http://forum.650km.com/index.php?topic=53935.msg821083#msg821083]
+
+--- #2 · msg685254 · Mer 13 Mai 2009, 00:09 · Mrpolins (Melanah'nimateur & Mister 2009)
+Les Statuts et les Tâches
+
+Les Statuts:
+
+Il existe 6 statuts différents qui sont déterminés en début de journée par un lancé de dé effectué par le MJ.
+
+A chaque statut correspond une Compétence au Travail (CT), qui plus elle est élevée, plus elle offre de possibilité sur les tâches à faire durant la journée:
+
+• J’ai la patate, CT5 (divisable en CT4/CT1 ou CT3/CT2)
+• En forme, CT4
+• Fatigué, CT3
+• Usé, CT2
+• Exténué, CT1
+• Malade ne travaille pas (CT0)
+
+En début de partie, le MJ attribue une colonne dans le tableau des statuts à chaque joueur.
+
+Tableau des statuts
+
+[image http://img257.imageshack.us/img257/5905/sanstitreku7.jpg]
+
+Les Tâches:
+
+Chaque jour en fonction de leur statut, les joueurs reçoivent une Compétence de Travail. Plus elle est élevée plus les joueurs auront le choix parmi les tâches disponibles.
+
+Un joueur ayant une CT4 aura la possibilité de choisir par Compétences de Travail inférieures. Ainsi un joueur ayant une CT2 aura le choix entre les tâches nécessitant une CT2, une CT1 ou une CT0.
+
+Seule la CT5 peut être divisée en CT4+CT1 et CT3+CT2 pour pouvoir effectuer 2 tâches.
+
+Chaque jour, chaque tâche ne peut être effectuée que par un seul joueur.
+Si deux joueurs ont choisi une même tâche, celui ayant posté le premier effectue cette tâche et le second devra poster dans un autre message une action qui n'est pas déjà utilisée (heure de vos posts faisant foi).
+
+Si un joueur ne peut choisir une tâche en rapport avec sa CT, il ne fait rien de la journée.
+
+Comme chaque tâche effectuée apporte un bénéfice à la communauté, les actions apportent des Points de Compétence (PC) aux joueurs. Les PC sont relatifs à l’apport des actions à la communauté.
+Les PC sont nécessaires pour remplir les objectifs des joueurs.
+
+Certaines tâches apportent également des Points d'Actions (PA). Avec un certain nombre de PA, il est possible d'effecteur des actions spéciales.
+
+Liste des Tâches
+[]
+
+> -"0.0.0.1" Tirer au flanc (CTO) > Apporte 0 PC
+> -"0.0.0.2" Piquer un roupillon à la plage :s (CTO) > Apporte 0 PC
+> -"0.0.0.3" S'extasier devant un oiseau blessé (CT0) > Apporte 0 PC
+> -"0.0.0.4" Raconter sa vie à qui veut bien l'entendre (CT0) > Apporte 0 PC
+> -"1.0.0.1" Tenter de communiquer avec la faune et/ou la flore (CT1) > Apporte 0 PC
+> -"1.0.0.2" Prier que l'on vienne vous chercher (CT1) > Apporte 0 PC
+> -"1.0.0" Se faire un masque de bave de nasique (CT1) > Apporte 0 PC
+> -"1.1.0" Relever des pièges (CT1) > Apporte 1 PC
+> -"1.1.1" Creuser une tombe (CT1) > Apporte 1 PC + 1 PA
+> -"2.0.0" Chercher des traces de civilisation indigène (CT2) > Apporte 0 PC
+> -"2.0.1" Donner des cours de savoir vivre (CT2) > Apporte 1 PA
+> -"2.1.0" S’occuper du feu (CT2) > Apporte 1 PC
+> -"2.2.0.1" Nettoyer le campement (CT2) > Apporte 2 PC
+> -"2.2.0.2" Pêcher à la mouche (CT2) > Apporte 2 PC
+> -"3.0.0" Chercher un sèche-cheveux sur le site du crash (CT3) > Apporte 0 PC
+> -"3.1.0.1" Préparer la pitance (CT3) > Apporte 1 PC
+> -"3.1.0.2" Récurer le campement avec une brosse à dents (CT3) > Apporte 1 PC
+> -"3.2.0" Guetter un navire au loin (CT3) > Apporte 2 PC
+> -"3.3.0" Cueillir des baies comestibles (CT3) > Apporte 3 PC
+> -"4.0.1" Partir à la nage vers la terre la plus proche (CT4) > Apporte 0 PC
+> -"4.0.2" Tenter d'éliminer un survivant (CT4) > Apporte 0 PC + 2 PA
+> -"4.1.0" Veiller la nuit (CT4) > Apporte 1 PC
+> -"4.2.0" Construire un bûcher de signalement (CT4) > Apporte 2 PC
+> -"4.2.2" Organiser une soirée jet-set version Robinson Crusoé (CT4) > Apporte 2 PC + 2 PA
+> -"4.3.0" Améliorer l’habitat (CT4) > Apporte 3 PC
+> -"4.4.1" Chasser l'ours des forêts (CT4) > Apporte 4 PC + 1 PA
+
+[]
+
+> Légende
+> En rouge: Vous sortez du campement pour chercher de quoi manger.
+> En orange: Vous sortez du campement pour trouver un moyen de fuir cette île.
+> En rose (hotpink): Vous sortez du campement pour améliorer votre quotidien.
+> CT: Compétence de Travail.
+> PC: Point de Compétence.
+> PA: Point d'Action.
+
+Liste des Tâches Prestigieuses
+(voir les Tâches Prestigieuses [http://forum.650km.com/index.php?topic=53935.msg685258#msg685258])
+[]
+
+> -"8.2.1.1" Construire un radeau pour les survivants (8 actions oranges) > Apporte 2 PC + 1 PA
+> -"8.2.1.2" Combattre la bête des ruines (8 actions rouges) > Apporte 2 PC + 1 PA
+> -"8.2.1.3" Fabriquer un jacuzzi près de la source (8 actions roses) > Apporte 2 PC + 1 PA
+
+Lorsqu'un joueur se décide pour une tâche, il indique le numéro de la journée, il nomme le nom de la tâche qu'il a choisi ainsi que le numéro de la tâche choisie.
+
+[]
+
+> Exemple :
+> [Jour n°X]
+> Mes amis, aujourd'hui je m'en vais aller chasser l'ours. Réjouissez vous car vous pourrez vous remplir le ventre ce soir grâce à moi.
+> -"4.4" Chasser l'ours des forêts (CT4) > Apporte 4 PC
+
+NB: Il est interdit de modifier vos posts, si votre action à déjà été postée par un autre joueur, vous devrez refaire un post et supprimer le contenu du mauvais.
+Toutes les actions contenues dans des posts modifiés ne seront pas prisent en compte donc soyez vigilants.
+
+Si un joueur n'a pas fait d'actions pour un ou plusieurs jours, il peut la/les rattraper durant la partie, à condition qu'un post ne comporte pas les actions de plusieurs journées. Un post ne contient donc que les actions d'une seule journée.
+
+Voici la liste des actions avec des PA:
+- 4 PA: Le "paf" assomme un autre survivant et l'empêche de jouer pour deux journées (voir Règles 1.2)
+- 4 PA: Annule un échange de profession.
+- 3 PA: Échange de profession avec un joueur choisi.
+
+Le changement se fait via l'intervention du MJ, par MP. L'échange peut se faire à TOUT moment de la partie, tant qu'un joueur n'est pas déclaré vainqueur (donc durant le vote du chef).
+
+[]
+
+> Exemple :
+> Le joueur 1, pompier, veux changer de profession avec le joueur 3.
+> Il envoie un MP au MJ, et le MJ donne échange les professions en envoyant respectivement un MP aux joueurs 1 et 3.
+> Le joueur 1 et 3 apprennent leur nouvelle profession.
+> Le joueur 3 ne connaît le nom du joueur qui a échangé avec lui.
+
+Les Évènements:
+
+D'après le choix du Meneur de Jeu, il est possible que des évènements arrivent au cours du jeu. Ces évènements, publiques ou privés, ont pour but d'avantager les candidats les plus méritants, les plus chanceux, ou bien de punir les moins actifs au camp.
+
+Les évènements sont propres à chaque partie et sont décidés par le Meneur de Jeu. Ils sont en rapport avec les statuts (exemple: un joueur obtient un dé de 5 au lieu de 2) ou avec les tâches (exemple: un joueur obtient 1 PA).
+
+--- #3 · msg685256 · Mer 13 Mai 2009, 00:10 · Mrpolins (Melanah'nimateur & Mister 2009)
+Fin de partie
+
+[image http://i362.photobucket.com/albums/oo68/mrpolins/650km%20-%20Bazar/Winner_by_photosTan.jpg?t=1316971039]
+
+Lorsqu'un joueur a rempli ses objectifs, il annonce aux autres joueurs qu'il postule au poste de chef du village.
+Il poste un message récapitulant toutes les tâches (avec leur numéro) qu'il a pu faire au cours de la partie, afin de se faire juger par ses pairs.
+
+Chacun peut alors exprimer son opinion vis-à-vis de la profession du postulant par un vote.
+Le post de vote ne doit pas être modifié!
+
+Si la majorité des autres joueurs devine la profession du postulant, il est éliminé, et la partie continue.
+Si la majorité des autres joueurs ne devine pas la profession du postulant, il est déclaré vainqueur de la partie.
+En cas d'égalité entre deux professions proposées, cela signifie que la majorité n'est pas atteinte et dans ce cas le postulant l'emporte.
+
+--- #4 · msg685257 · Mer 13 Mai 2009, 00:10 · Mrpolins (Melanah'nimateur & Mister 2009)
+Le Paf (Règle 1.2)
+
+A partir de la partie 6, l'élimination d'un joueur n'est plus possible.
+
+Cette action est remplacée par un "paf" équivalent à un coup de massue qui empêche votre victime de poster son (ses) action pour la journée en cour et la suivante.
+Cependant si la victime à déjà posté pour cette journée, alors le "paf" ne sera actif que pour une seule journée, donc la suivante. Vérifiez donc bien avant d'utiliser cette action qui demandera 4 PA que vous pouvez cumuler en effectuant les actions suivantes: 1.1.1, 2.0.1, 4.0.2, 4.2.2. et 4.4.1.
+
+Il sera impératif que la journée en cours figure dans le même post que votre paf.
+
+N'oubliez pas non plus que toute journée ne comportant pas d'indication du type [Jour X] ne sera pas valide.
+Tous post ayant été modifié ne sera pas valide non plus. Si vous vous êtes trompé, il vous faudra donc refaire un nouveau message sans oublier de prendre en compte les actions éventuellement effectuées par vos compagnons.
+
+--- #5 · msg685258 · Mer 13 Mai 2009, 00:10 · Mrpolins (Melanah'nimateur & Mister 2009)
+Les Tâches Prestigieuses (Règle 1.3)
+
+Les tâches prestigieuses sont un plus dans l'aventure, depuis la partie 17.
+
+Il n'est possible d'en accomplir qu'une par partie.
+
+Une tâche prestigieuse s'accomplit juste avant que le joueur se propose chef de camp. Elle rapportera 2PC et 1PA.
+
+Pour pouvoir en faire une, il faudra avoir fait huit actions d'une catégorie. Ces actions seront récapitulées pour pouvoir faire cette tâche.
+
+Par exemple, pour construire un radeau pour les survivants, il faut avoir accompli 8 actions oranges.
+
+[]
+
+> -"8.2.1.1" Construire un radeau pour les survivants (8 actions oranges) > Apporte 2 PC + 1 PA
+> -"8.2.1.2" Combattre la bête des ruines (8 actions rouges) > Apporte 2 PC + 1 PA
+> -"8.2.1.3" Fabriquer un jacuzzi près de la source (8 actions roses) > Apporte 2 PC + 1 PA
+
+--- #6 · msg807756 · Lun 12 Avr 2010, 18:16 · Mrpolins (Melanah'nimateur & Mister 2009)
+Les Sujets Ouverts
+
+[image http://i362.photobucket.com/albums/oo68/mrpolins/surf.jpg]
+
+Pour chaque partie de 649km, trois topics au total sont ouverts:
+
+► Avant le jeu:
+→ Le topic des Inscriptions:
+Quand les 10 joueurs attendus se sont inscrits, le Meneur de Jeu envoie un MP (Message Personnel) à tous les joueurs, les invitant à confirmer leur inscription soit en réponse au MP, ou soit dans dans le topic des inscriptions.
+
+► Pendant le jeu:
+→ Le topic du Jeu:
+C'est là que ce joue la partie, où les joueurs postent leurs actions, où chaque prétendant postule pour être chef de camp, et où les votent ont lieu.
+
+→ Le topic des Messages Supprimés:
+Les joueurs pourront parfois faire des erreurs (exemple: faire une action qui a déjà été demandée le même jour), et comme aucun post ne doit être modifié, des messages ne serviront à rien.
+Ils seront transportés dans ce topic-là pour ne pas encombrer le topic de Jeu.
+
+Les topics d'Inscriptions et de Messages Supprimés seront remis à zéro à chaque partie.
+
+Il existe également un topic de flood autour du jeu [http://forum.650km.com/index.php?topic=7760.0] qui est permanent. Ici chacun peut donner ses impressions, ses avis, mais aussi et surtout poser des questions sur le fonctionnement du jeu.
+
+--- #7 · msg821083 · Sam 01 Mai 2010, 20:23 · Mrpolins (Melanah'nimateur & Mister 2009)
+Les Métiers
+
+L'opticien qui aime le rock et les loups :
+- Guetter un navire au loin (au moins 3 fois)
+- Avoir au moins 21 PC
+
+Saltimbanque du cirque d'hiver :
+- Construire un bûcher (au moins 2 fois)
+- S'occuper du feu (au moins 2 fois)
+- Avoir au moins 18 PC
+
+Vendeur en téléphonie mobile :
+- Chercher à communiquer avec la faune et/ou la flore (au moins 1 fois)
+- Chercher des traces de civilisation indigène (au moins 2 fois)
+- Guetter un navire au loin (au moins 1 fois)
+- Avoir au moins 24 PC
+
+Apiculteur de chez Bouton Floral - parce qu'ils le valent bien :
+- Cueillir des baies comestibles (au moins 3 fois)
+- Avoir au moins 21 PC
+
+Cascadeur qui tombe à pic :
+- S'occuper du feu (au moins 2 fois)
+- Chercher un séche-cheveu sur le site du crash (au moins 1 fois)
+- Creuser une tombe (au moins 1 fois)
+- Avoir au moins 21 PC
+
+Informaticien multi-usage (Développeur / Web-designer / Infographiste / Garçon de course) :
+- Chercher à communiquer avec la faune et/ou la flore (au moins 2 fois)
+- Chasser l'ours des forêts (au moins 2 fois)
+- Avoir au moins 20 PC
+
+Etudiant en 6ème année de Doctorat :
+- Tirer au flanc (au moins 1 fois)
+- Pêcher à la mouche (au moins 1 fois)
+- Veiller la nuit (au moins 2 fois)
+- Avoir au moins 20 PC
+
+Peintre en bâtiment vitré :
+- Chercher des traces de civilisation indigène (au moins 1 fois)
+- Creuser une tombe (au moins 1 fois)
+- Améliorer l'habitat (au moins 1 fois)
+- Avoir au moins 24 PC
+
+Père au foyer, et fier de l'être :
+- Avoir une majorité de tâches dans le campement
+- Avoir au moins 30 PC
+
+Working-girl le jour, gogo-danseuse la nuit :
+- Avoir une majorité de tâches faites hors campement
+- Avoir au moins 30 PC
+
+Sapeur-pompier sexy :
+- Guetter un navire au loin (au moins 1 fois)
+- Construire un bûcher (au moins 1 fois)
+- S'occuper du feu (au moins 2 fois)
+- Avoir au moins 19 PC
+
+Jack & Co., le boucher des halles :
+- Chasser l'ours des forêts (au moins 1 fois)
+- Relever des pièges (au moins 2 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+Voyante, médium, para-psychologue :
+- Tirer au flanc (au moins 1 fois)
+- Veiller la nuit (au moins 2 fois)
+- Avoir au moins 22 PC
+
+Candidat déchu de la Star Academy :
+- Tenter d'éliminer un survivant (au moins 1 fois)
+- Organiser une soirée jet-set façon Robinson Crusoé (au moins 1 fois)
+- Avoir au moins 20 PC
+
+Caissière dépressive jusqu'à ce jour :
+- Raconter sa vie à qui veut bien l'entendre (au moins 1 fois)
+- Partir à la nage vers la terre la plus proche (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+La maniaque de la propreté, version Bree van de Kamp :
+- Récurer le campement avec une brosse à dent (au moins 1 fois)
+- Donner des leçons de savoir-vivre (au moins 1 fois)
+- Avoir fait une tâche prestigieuse
+- Avoir au moins 19 PC
+
+--- #8 · msg855610 · Sam 19 Juin 2010, 00:29 · Mrpolins (Melanah'nimateur & Mister 2009)
+Historique des parties
+
+[]
+
+> Partie 3MJ: Rapadonf
+
+> ___________________________________________________________
+
+> Inscrits:BingDianeNetZazaboum
+
+> __tintin007tTetackstress21
+
+> __jb777albizia78Piochounette
+
+> __DragoonWise
+
+> Victoire de Zazaboum au jour 15.
+
+[]
+
+> Partie 4MJ: Rapadonf
+
+> ___________________________________________________________
+
+> Inscrits:BingFomalhautZazaboum
+
+> __marinalacanonlesurvivantCrazyO
+
+> __William TurnerAd'Hilt
+
+> __luc555piratesdescaraibes
+
+> Victoire de lesurvivant au jour 17.
+
+[]
+
+> Partie 5MJ: Rapadonf
+
+> ___________________________________________________________
+
+> Inscrits:BingFomalhautZazaboum
+
+> __Hiltmikki6piratesdescaraibes
+
+> __lesurvivantRomeyaCulass
+
+> __luc555
+
+> Victoire de Bing au jour 14.
+
+[]
+
+> Partie 6MJ: Rapadonf
+
+> ___________________________________________________________
+
+> Inscrits:BingZazaboummikki6
+
+> __lesurvivantRomeyaCulass
+
+> __Hiltfomalhautpiratesdescarabies
+
+> __ozils
+
+> Victoire de Culass au jour 14.
+
+[]
+
+> Partie 7MJ: Rapadonf
+
+> ___________________________________________________________
+
+> Inscrits:BingpiratesdescaraibesHilt
+
+> __CulassRomeyamikki6
+
+> __fomalhautlesurvivantZazaboum
+
+> __caCtus
+
+> Victoire de Romeya au jour 16.
+
+[]
+
+> Partie 8MJ: Rapadonf
+
+> ___________________________________________________________
+
+> Inscrits:BinglesurvivantRomeya
+
+> __ZazaboumZeeryHilt
+
+> __CulasspiratesdescaraibescaCtus
+
+> __pisokel
+
+> Victoire de Bing au jour 14.
+
+[]
+
+> Partie 9MJ: Rapadonf
+
+> ___________________________________________________________
+
+> Inscrits:erratumBingZeery
+
+> __Hiltpiratesdescaraibespisokel
+
+> __RomeyalesurvivantMarsue
+
+> __ageofempires
+
+> Victoire de Zeery au jour 15.
+
+[]
+
+> Partie 10MJ: Rapadonf
+
+> ___________________________________________________________
+
+> Inscrits:ErratumlesurvivantZeery
+
+> __BingpiratesdescaraibesRomeya
+
+> __HiltZubokoAntonof10
+
+> __cassandrarcl
+
+> Victoire de Bing au jour 14.
+
+[]
+
+> Partie 11MJ: Rapadonf
+
+> ___________________________________________________________
+
+> Inscrits:piratesdescaraibeslesurvivantRomeya
+
+> __BingZubokoZazaboum
+
+> __HiltAntonof10lapine-maline
+
+> __caCtusLeslou
+
+> Victoire de Romeya au jour 15.
+
+[]
+
+> Partie 12MJ: Rapadonf
+
+> ___________________________________________________________
+
+> Inscrits:Alexis034lesurvivantBing
+
+> __KirsxRomeyaCrazyO
+
+> __piratesdescaraibesSlin10mat.duf
+
+> __wirkwayle_canard_wc
+
+> Victoire de Wirkway au jour 14.
+
+[]
+
+> Partie 13MJ: Rapadonf
+
+> ___________________________________________________________
+
+> Inscrits:Krisxwirkwaypiratesdescaraibes
+
+> __mat.dufrexRomeya
+
+> __alexis034majestik25Bing
+
+> __manga33
+
+> Victoire de Wirkway au jour 17.
+
+[]
+
+> Partie 14MJ: Rapadonf
+
+> ___________________________________________________________
+
+> Inscrits:Romeyaatanaswirkway
+
+> __alexis034mamzellealexerex
+
+> __mrpolinsBingZazaboum
+
+> __charles36
+
+> Victoire de Alexis034 au jour 14.
+
+[]
+
+> Partie 15MJ: Rapadonf
+
+> ___________________________________________________________
+
+> Inscrits:Bingalexis034Syl
+
+> __Romeyawirkwaycharles36
+
+> __rexmat.dufgroinrose
+
+> __marliche
+
+> Victoire de Mat.duf au jour 12.
+
+[]
+
+> Partie 16MJ: Mrpolins
+
+> ___________________________________________________________
+
+> Inscrits:Moussanotmissmariierastaman69
+
+> __dine72xozasoshanti
+
+> __gaelfeJohn doeCele31
+
+> __OuhlalaMaybe
+
+> Victoire de Shanti au jour 15.
+
+[]
+
+> A faire:
+> - parties 1 & 2
+> - partie 17

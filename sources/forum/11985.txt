@@ -1,0 +1,278 @@
+# [aide] Réflexions sur l'Aide d'Inaho
+
+forum: Inaho
+source: http://forum.650km.com/index.php?topic=11985.0
+messages: 16 (captures lues : 2)
+
+--- #0 · msg240633 · Jeu 09 Aoû 2007, 22:21 · Orq64 (Inahoori)
+Une question toute bête et une suggestion
+
+La question :
+N'est-il pas possible de demander les infos sur les animaux rencontrés aux personnes qui ont entré toutes ces infos dans le jeu au départ au lieu de demander aux joueurs ?
+C'est vrai que l'idée de vouloir garder une part de surprise et de mystère est louable.
+Cependant, j'y vois plusieurs inconvénients :
+1) Ceci encombre le forum inutilement avec de nombreux posts, souvent incomplets ou erronés qui plus est, et ne permet pas d'avoir un bestiaire exact et précis.
+2) Cette pratique ne permet pas non plus de faire remonter de vrais bugs éventuels. Par exemple : un animal peut attaquer avec un nombre de points compris entre x et y. Si l'attaque est inférieure à x ou supérieure à y, est-ce réellement un bug ? Actuellement, on signale des renseignements (attaques, vie, lieux, ressources obtenues) différents de ceux déjà donnés sans savoir s'il s'agit d'un bug et sans savoir s'il n'y aura pas d'autres découvertes sur le même animal.
+
+La suggestion :
+On pourrait donner davantage de précisions sur les aptitudes sans que cela nuise à la découverte ni au plaisir du jeu. En effet, je lis un peu partout qu'il faut bien positionner ses points d'aptitudes. Or, d'une part on ne sait pas quel nombre de points il faut affecter aux aptitudes de bases pour débloquer les aptitudes améliorées et évoluées, ni ce qu'elles permettent de faire en plus ou en mieux. D'autre part, chacune d'entre elles a son importance dans son domaine, cela dépend de ce que l'on doit ou veut faire. Ne connaissant pas les objectifs d'avance et ceux-ci étant de toute façon différents d'un niveau à l'autre, d'un joueur à un autre et très variés (ramassage, quête d'objet, rencontre d'amis, objectifs de chasse ou de pêche...), mon avis est qu'on ne peut pas dire qu'une aptitude est de manière générale meilleure ou plus importante qu'une autre.
+Mon cas personnel à titre d'exemple :
+Je progressais régulièrement (17 niveaux en deux mois environ) et prenais autant de plaisir à jouer sur la V1. Sur la V2, j'ai positionné mes 102 points d'aptitude pour l'essentiel sur trois des aptitudes les plus citées, à savoir bivouac, scout et chasse. Je n'ai pas senti de réelles différences par rapport à la V1 sur le plan de la progression dans le jeu (je ne parle pas des graphismes, jouabilité...). Certes, j'ai progressé de 4 niveaux en 8 jours, mais j'attribue cela plus à la chance d'avoir eu des objectifs assez facilement réalisables (un seul animal ou deux à tuer + des pourcentages de faim, soif, hygiène ou santé à atteindre), voire à des bugs (le fameux "avoir 0 amis"). Je précise que je ne suis pas spécialement armé et équipé jusqu'aux dents pour la chasse et je n'ai pas encore l'aptitude améliorée "secret du chasseur". En outre, j'ai souvent croisé les animaux nécessaires lors de déplacements sans les chasser.
+
+J"en ai fini pour l'instant. Désolé d'avoir été un peu long et merci pour la réponse à ma question et vos remarques et avis sur ma suggestion.
+
+--- #1 · msg240649 · Jeu 09 Aoû 2007, 22:46 · LT-P
+[Citation de: Orq64 le Jeu 09 Aoû 2007, 22:21]
+
+> C'est vrai que l'idée de vouloir garder une part de surprise et de mystère est louable.
+> Cependant, j'y vois plusieurs inconvénients :
+> 1) Ceci encombre le forum inutilement avec de nombreux posts, souvent incomplets ou erronés qui plus est, et ne permet pas d'avoir un bestiaire exact et précis.
+> 2) Cette pratique ne permet pas non plus de faire remonter de vrais bugs éventuels. Par exemple : un animal peut attaquer avec un nombre de points compris entre x et y. Si l'attaque est inférieure à x ou supérieure à y, est-ce réellement un bug ? Actuellement, on signale des renseignements (attaques, vie, lieux, ressources obtenues) différents de ceux déjà donnés sans savoir s'il s'agit d'un bug et sans savoir s'il n'y aura pas d'autres découvertes sur le même animal.
+
+Je suis complètement de ton avis. Cette manie de vouloir absolument conserver une aura de mystère pour préserver je ne sais quel attrait de découverte empoisonne la vie des joueurs qui essayent de se dépatouiller dans un univers bancal. Déjà que les choses ne marchent pas toujours comme il faut, alors si en plus on nage dans le flou personne ne s'en sort.
+
+Savoir qu'il existe des animaux argentés ne gâche en rien leur première rencontre. Et le coup des Livres Secrets dont ils ne faut pas parler mais dont tout le monde discute à mots couverts est au delà de l'étrange.
+
+J'ai résolu mon contourner mon problème de chasse d'animal marin (fugu) à grands coups de sachets de thé (il m'en a fallu 23, en plus de 8 jours complets passé à chasser) pour enfin réussir à me sortir d'un problème dont personne n'a voulu m'expliquer clairement les tenants et aboutissants, à savoir: « quelles compétences influent en quelle façon sur la chasse d'animaux marins ». Pour ceux que ça intéresse, la formule de chasse est très probablement une composante d'au moins chasse, pèche et secret du chasseur. Mais va t'en faire des expérimentations avec les aptitudes, tiens. Ce n'est pas comme si on pouvait équiper et déséquiper des points de compétence.
+
+C'est pour cela qu'avec d'autres joueurs, nous discutons sur un autres forums pour échanger concrètement des informations et essayer de résoudre réellement toutes ces questions (comme *censuré* par exemple), car cela devient souvent plus que frustrant.
+
+Donc, oui, je partage totalement ton avis et soutiens ta suggestion !
+
+--- #2 · msg240658 · Jeu 09 Aoû 2007, 23:04 · aa987654 (Inahoderi)
+Alors, premièrement, le topic d'aide sert aux nouveaux naufragés et leur permet d'avoir un apperçu de ce qu'ils peuvent trouver sur l'ile.
+
+Certains objets ou animaux sont tabous, car l'esprit du jeu tent à "survivre" dans un milieu à priori hostile, rempli de mystère et quête.
+Chacun doit donc avoir la possibilité de découvrir ces éléments et ainsi pimenter son jeu.
+
+Ensuite, concernant les points d'aptitudes, là, aussi, votre choix dans la répartition des points vous est propre et débloque ou non de nouvelles aptitudes.
+Le stade de la découverte est aussi important.
+un seul conseil : garder une réserve de points à distribuer que vous pourrez placer judicieusement lors d'un objectif un peu plus difficile à réaliser
+
+Concernant enfin votre impression de nager dans un flou total, il suffit simplement par mp d'exposer vos questions "tabous" ou non à un joueur plus expérimenté ou à un modo pour avoir une réponse.
+
+voilà
+
+--- #3 · msg240665 · Jeu 09 Aoû 2007, 23:37 · Dark Irina (Demonic Angel)
+@ orq64 et LT-p : la "manie" tenir des informations secretes est la decision d'Omegames
+
+Ce jeu est un jeu de decouverte, on va pas tout dévoiler pour que vous puissiez passer vos niveaux le plus vite possible puisqu'il n'y a que ça qui semble vous intéresser...
+Je suis désolée pour vous qu'il n'existe pas un livre de soluces comme pour les jeux videos consoles ou pc, vous pourriez aller tellement plus vite...
+
+La raison principale des "secrets" c'est popur preserver les nouveaux joueurs. Vous aimeriez que je vous raconte la fin d'Usual Suspects, de Harry Potter 7 ou n'importe quelle autre oeuvre à suspense ?
+
+C'est pareil pour ce jeu, beaucoup du plaisir de jouer vient du plaisir de la découverte
+
+Discutez ailleurs si vous voulez, mais ne venez pas ici pour spoiler les autres
+
+[Citer]
+
+> 1) Ceci encombre le forum inutilement avec de nombreux posts, souvent incomplets ou erronés qui plus est, et ne permet pas d'avoir un bestiaire exact et précis.
+
+Il est complet et precis et se complete au fur et à mesure, tout comme els posts sont effacés au fur et à mesure; d'ici qq semaines, il n'y aura plus de nouvelles données
+
+[Citer]
+
+> 2) Cette pratique ne permet pas non plus de faire remonter de vrais bugs éventuels. Par exemple : un animal peut attaquer avec un nombre de points compris entre x et y. Si l'attaque est inférieure à x ou supérieure à y, est-ce réellement un bug ? Actuellement, on signale des renseignements (attaques, vie, lieux, ressources obtenues) différents de ceux déjà donnés sans savoir s'il s'agit d'un bug et sans savoir s'il n'y aura pas d'autres découvertes sur le même animal.
+
+Il n'y a pas de bug : un animal a une force d'attaque et de vie qui entre dans une certaine fourchette, voila pourquoi les données diffèrent
+
+Quant tu lis attaque 81-117, ça veut dire que la force l'attaque de cet animal va de 81 à 117
+
+Je ne vois pas ce qui te gene...
+
+--- #4 · msg240685 · Ven 10 Aoû 2007, 00:07 · Orq64 (Inahoori)
+[Citation de: Dark Irina le Jeu 09 Aoû 2007, 23:37]
+
+> Ce jeu est un jeu de decouverte, on va pas tout dévoiler pour que vous puissiez passer vos niveaux le plus vite possible puisqu'il n'y a que ça qui semble vous intéresser...
+> Je suis désolée pour vous qu'il n'existe pas un livre de soluces comme pour les jeux videos consoles ou pc, vous pourriez aller tellement plus vite...
+
+> DI, quand ai-je dit que je voulais passer mes niveaux le plus vite possible ? J'ai juste parlé de progresser, ce qui ne me semble pas absurde. J'aime bien en effet les jeux où le but est clairement affiché et peut être atteint un jour...
+
+> [Citer]
+
+> > 1) Ceci encombre le forum inutilement avec de nombreux posts, souvent incomplets ou erronés qui plus est, et ne permet pas d'avoir un bestiaire exact et précis.
+
+> Il est complet et precis et se complete au fur et à mesure, tout comme els posts sont effacés au fur et à mesure; d'ici qq semaines, il n'y aura plus de nouvelles données
+
+> Peut-être, mais pourquoi ne pas répondre à ma toute première question, car je maintiens qu'il sera peut-être complet et précis un jour, mais dieu seul sait quand.
+
+> [Citer]
+
+> > 2) Cette pratique ne permet pas non plus de faire remonter de vrais bugs éventuels. Par exemple : un animal peut attaquer avec un nombre de points compris entre x et y. Si l'attaque est inférieure à x ou supérieure à y, est-ce réellement un bug ? Actuellement, on signale des renseignements (attaques, vie, lieux, ressources obtenues) différents de ceux déjà donnés sans savoir s'il s'agit d'un bug et sans savoir s'il n'y aura pas d'autres découvertes sur le même animal.
+
+> Il n'y a pas de bug : un animal a une force d'attaque et de vie qui entre dans une certaine fourchette, voila pourquoi les données diffèrent
+
+> Quant tu lis attaque 81-117, ça veut dire que la force l'attaque de cet animal va de 81 à 117
+
+> Je ne vois pas ce qui te gene...
+
+> Ce qui me gêne, c'est que quand on lit 81-117, on peut trouver des caratéristiques inférieures à 81 ou supérieures à 117 (ça m'est arrivé et je l'ai déjà signalé), donc imprécision pas forcément handicapante dans ce cas, mais imprécision quand même et surtout dans quel intérêt ?
+
+--- #5 · msg240691 · Ven 10 Aoû 2007, 00:13 · Dark Irina (Demonic Angel)
+[Citer]
+
+> N'est-il pas possible de demander les infos sur les animaux rencontrés aux personnes qui ont entré toutes ces infos dans le jeu au départ au lieu de demander aux joueurs ?
+
+Ces personnes sont les devs et le fait de demander aux joueurs fait partie du processus de decouverte
+
+[Citer]
+
+> Ce qui me gêne, c'est que quand on lit 81-117, on peut trouver des caratéristiques inférieures à 81 ou supérieures à 117 (ça m'est arrivé et je l'ai déjà signalé), donc imprécision pas forcément handicapante dans ce cas, mais imprécision quand même et surtout dans quel intérêt ?
+
+Mais c'est justement ça l'interet de poster toutes les caractéristiques de tous les animaux que tu chasses car si tu en chasses un qui a des caracteristiques differentes, on les rajoute au bestiaire !
+Ce ne sont pas des bugs !
+
+--- #6 · msg240702 · Ven 10 Aoû 2007, 00:25 · LT-P
+[Citation de: Orq64 le Ven 10 Aoû 2007, 00:07]
+
+> [Citation de: Dark Irina le Jeu 09 Aoû 2007, 23:37]
+
+> > Ce jeu est un jeu de decouverte, on va pas tout dévoiler pour que vous puissiez passer vos niveaux le plus vite possible puisqu'il n'y a que ça qui semble vous intéresser...
+> > Je suis désolée pour vous qu'il n'existe pas un livre de soluces comme pour les jeux videos consoles ou pc, vous pourriez aller tellement plus vite...
+
+> DI, quand ai-je dit que je voulais passer mes niveaux le plus vite possible ? J'ai juste parlé de progresser, ce qui ne me semble pas absurde. J'aime bien en effet les jeux où le but est clairement affiché et peut être atteint un jour...
+
+Je ferais également la même remarque. En effet, se voir systématiquement répondre « continue d'essayer », « c'est le hasard » ou encore « héhé, cherche un peu » quand on essaye de trouver de l'aide pour savoir si on fait face à un problème technique ou si'il s'agit réellement d'une étape du jeu est non seulement très frustrant, mais en plus agaçant car on n'a l'impression d'être laissé seul parmi une communauté.
+
+[Citation de: Orq64]
+
+> [Citer]
+
+> > 1) Ceci encombre le forum inutilement avec de nombreux posts, souvent incomplets ou erronés qui plus est, et ne permet pas d'avoir un bestiaire exact et précis.
+
+> Il est complet et precis et se complete au fur et à mesure, tout comme els posts sont effacés au fur et à mesure; d'ici qq semaines, il n'y aura plus de nouvelles données
+
+> Peut-être, mais pourquoi ne pas répondre à ma toute première question, car je maintiens qu'il sera peut-être complet et précis un jour, mais dieu seul sait quand.
+
+Pareil. Sans compter que cela ajoute une charge de travail à tout le monde: les nouveaux qui parcours tous les forums à la recherche d'information, les modérateurs qui doivent sans cesse répondre aux même questions, et les joueurs ayant déjà quelques niveaux essayant de comprendre ce qui se passe.
+
+Expliquer plus concrètement des mécanismes de base du jeu ne gache pas nécessairement l'effet de surprise. On voit bien se qui se passe avec la chasse: des bestiaires sont créés, avec les caractéristiques de chaque animal. Au final, tous les joueurs désirant avoir accès à l'information pour jouer d'une façon plus confortable en profitent, et ceux qui veulent absolument tout faire par eux-même sont libres de ne pas lire. Mais l'information existe, au moins.
+
+[Citation de: Orq64]
+
+> Ce qui me gêne, c'est que quand on lit 81-117, on peut trouver des caratéristiques inférieures à 81 ou supérieures à 117 (ça m'est arrivé et je l'ai déjà signalé), donc imprécision pas forcément handicapante dans ce cas, mais imprécision quand même et surtout dans quel intérêt ?
+
+Toi aussi tu as eu ce coup là ? Moi, je suis tombé sur un belouga qui avait la force d'un requin bleu, je ne te dis pas la surprise. Comme je ne pouvais pas vérifier si c'était vraiment un problème, j'ai laissé passé, mais maintenant que tu le dis, en effet, c'était louche.
+
+--- #7 · msg240714 · Ven 10 Aoû 2007, 00:49 · Orq64 (Inahoori)
+[Citation de: Dark Irina le Ven 10 Aoû 2007, 00:13]
+
+> [Citer]
+
+> > N'est-il pas possible de demander les infos sur les animaux rencontrés aux personnes qui ont entré toutes ces infos dans le jeu au départ au lieu de demander aux joueurs ?
+
+> Ces personnes sont les devs et le fait de demander aux joueurs fait partie du processus de decouverte
+
+> [Citer]
+
+> > Ce qui me gêne, c'est que quand on lit 81-117, on peut trouver des caratéristiques inférieures à 81 ou supérieures à 117 (ça m'est arrivé et je l'ai déjà signalé), donc imprécision pas forcément handicapante dans ce cas, mais imprécision quand même et surtout dans quel intérêt ?
+
+> Mais c'est justement ça l'interet de poster toutes les caractéristiques de tous les animaux que tu chasses car si tu en chasses un qui a des caracteristiques differentes, on les rajoute au bestiaire !
+> Ce ne sont pas des bugs !
+
+Bah, bon, tant pis alors. Je laisse tomber.
+
+Je ne suis pas davantage convaincu de l'intérêt de ce flou et de ces imprécisions dans le jeu.
+Pour ma part, loin de me procurer plus de plaisir, cela m'en retire au contraire...
+
+Merci quand même d'avoir répondu.
+
+PS : LT-P merci de ta compréhension et de ton soutien (==>MP)
+
+--- #8 · msg240745 · Ven 10 Aoû 2007, 03:18 · xen (Inahoori)
+Ah la civilisation du prémaché et des joueurs adeptes des soluces et tips en tout genre quand c'est pas des codes d'immortalité ou que sais-je ... /me regrette parfois son premier Ghosts and Goblins *nostalgie*
+
+Plus sèrieusement vous incarnez des naufragés sur une île , et par définition un naufragé çà doit apprendre à se démerder ... Perso je n'aurais pas donné l'arbre des aptitudes , on a bien fait sans jusqu'ici .
+Un conseil quand même , suivez ce que dit aa987654 en mettant des pts de côtés et en les distribuant en masse au moment opportun pour un objectif ou dans ce qui vous paraît le plus important à développer suivant ce que vous rencontrez comme difficulté , les énoncés sont quand même assez explicites pour avoir des pistes sans trop se bousculer les neurones .
+
+--- #9 · msg240747 · Ven 10 Aoû 2007, 03:36 · LT-P
+[Citation de: xen le Ven 10 Aoû 2007, 03:18]
+
+> Ah la civilisation du prémaché et des joueurs adeptes des soluces et tips en tout genre quand c'est pas des codes d'immortalité ou que sais-je ...
+
+Non, non, pas du tout. Bien au contraire même. Il s'agit simplement de profiter au mieux du jeu en évitant de se retrouver bêtement bloqué sur un point technique précis.
+
+Par exemple, si je donne un examen à mes élèves en leur disant « Le barême ? Héhé, c'est secret. Je ne voudrais pas vous gâcher la surprise de la découverte, alors essayez et voyez par vous même si vous avez fait le bon choix » je suis sur de terminer l'heure avec un clavier d'ordinateur planté entre les côtes.
+
+Ici, c'est la même chose: il ne s'agit pas tant de « tricher » que de jouer en ayant un minimum d'information sur les tenants et aboutissants.
+
+[Citer]
+
+> Plus sèrieusement vous incarnez des naufragés sur une île , et par définition un naufragé çà doit apprendre à se démerder ...
+
+Exactement, c'est un jeu et non pas une simulation, donc les choses ne sont pas fidèles à la réalité. La mort n'est pas définitive, on part à la recherche d'un annuaire mouillé, et on cherche en permanence à tirer le meilleur bénéfice de ses actions. C'est pour cela que ce n'est pas une aberration de parler de valeurs chiffrées, de score et de formule de chasse: c'est un jeu qui ne suis pas la réalité.
+
+[Citer]
+
+> Perso je n'aurais pas donné l'arbre des aptitudes , on a bien fait sans jusqu'ici .
+
+Au contraire, c'est une bonne chose. Cela lève des ambiguités, fais gagner du temps, et les joueurs l'auraient fait de toute façon (d'autres forums ont même des informations sur les niveaux nécessaires pour débloquer les compétences). Les personnes n'ayant pas envie de les lire ferment les yeux, et les autres s'en servent pour mieux progresser et ainsi faire plus de choses. C'est un choix, mais il faut que ce choix existe.
+
+[Citer]
+
+> Un conseil quand même , suivez ce que dit aa987654 en mettant des pts de côtés et en les distribuant en masse au moment opportun pour un objectif ou dans ce qui vous paraît le plus important à développer suivant ce que vous rencontrez comme difficulté
+
+Thésauriser les points de compétences ne marche pas vraiment. Par exemple, conserver pendant des jours et des jours des points de compétence au lieu de les placer en « Scout » pour améliorer ses ressources, en se disant qu'un jour on en aura besoin en « Appel à l'aide », n'est pas rentable. On passe plus de temps à jouer, et le problème se représentera le niveau suivant; sauf que là le joueur ne disposera plus de points de compétence en réserve.
+
+--- #10 · msg240749 · Ven 10 Aoû 2007, 04:04 · xen (Inahoori)
+[Citation de: LT-P le Ven 10 Aoû 2007, 03:36]
+
+> Il s'agit simplement de profiter au mieux du jeu en évitant de se retrouver bêtement bloqué sur un point technique précis.
+
+Justement profiter au mieux de ce jeu c'est incarner le plus fidèlement possible un naufragé qui doit comprendre et s'adapter à son nouvel environnement , plus le suivi du scénario semi-imposé, ce n'est pas une course , tu devrais le comprendre . Si tu te plantes en développant une aptitude qui donne rien ben tant pis pour toi , c'est la vie , l'expérimentation , c'est comme çà qu'un humain évolue ...
+
+[Citation de: LT-P le Ven 10 Aoû 2007, 03:36]
+
+> Par exemple, si je donne un examen à mes élèves en leur disant « Le barême ? Héhé, c'est secret. Je ne voudrais pas vous gâcher la surprise de la découverte, alors essayez et voyez par vous même si vous avez fait le bon choix » je suis sur de terminer l'heure avec un clavier d'ordinateur planté entre les côtes.
+
+> Ici, c'est la même chose: il ne s'agit pas tant de « tricher » que de jouer en ayant un minimum d'information sur les tenants et aboutissants.
+
+Savoir que tu es prof me désole un peu pardonne-moi ayant été de la maison , j'espère que c'est pas de sciences , car si tu devrais savoir que si tu n'amènes pas tes élèves à réfléchir par eux-même et que tu leur donne que du tout cuit , ben ils en garderont pas grand-chose amha
+Et je répète tu es un naufragé qui est censé apprendre seul et non pas un élève qui attend qu'on lui communique un savoir .
+
+[Citation de: LT-P le Ven 10 Aoû 2007, 03:36]
+
+> Exactement, c'est un jeu et non pas une simulation, donc les choses ne sont pas fidèles à la réalité. La mort n'est pas définitive, on part à la recherche d'un annuaire mouillé, et on cherche en permanence à tirer le meilleur bénéfice de ses actions. C'est pour cela que ce n'est pas une aberration de parler de valeurs chiffrées, de score et de formule de chasse: c'est un jeu qui ne suis pas la réalité.
+
+Il est difficile et sans doute utopique, de reproduire exactement la réalité , mais çà n'empèche pas les devs d'essayer de s'en approcher le plus fidèlement possible avec leurs 0 et 1 , ton but à toi étant de te mettre dans la peau du personnage et de faire ta vie au mieux
+
+[Citation de: LT-P le Ven 10 Aoû 2007, 03:36]
+
+> Thésauriser les points de compétences ne marche pas vraiment. Par exemple, conserver pendant des jours et des jours des points de compétence au lieu de les placer en « Scout » pour améliorer ses ressources, en se disant qu'un jour on en aura besoin en « Appel à l'aide », n'est pas rentable. On passe plus de temps à jouer, et le problème se représentera le niveau suivant; sauf que là le joueur ne disposera plus de points de compétence en réserve.
+
+Si si çà marche très bien ,bien entendu pas dans tous les cas et suivant ce qu'on va te demander , je vais pas développer (héhéhé tu sais le mystère ) , je ne dis pas qu'il faut le faire tout le temps , mais il y a quand même certains points stratégiques , et aussi le jour où tu te retrouves avec un big big objectif , ben si t'as au moins une 15aine de pts d'ermitage de côté , t'es bien content de les mettre dans l'aptitude adéquate (cette "thésaurisation" peut se faire aisément lorsqu'on a un objectif qui ne nécessite pas une aptitude particulière ou qu'on a celle-ci déjà à fond) .
+Bon ceci dit , en V2 à la différence de la V1 , à part une peut-être , les aptitudes sont toutes utiles et il y a moins de différence d'importance entre elles .
+
+Bonne aventure
+
+--- #11 · msg240808 · Ven 10 Aoû 2007, 09:21 · Jack Sparrow (ComMODOre grillé d'Inaho)
+Tout se que je pense a déjà été dit mais j'me fou, je le redis parce que j'ai envie c'est tout
+
+Le but du jeu, n'en déplaise à certains, est de découvrir une île, d'apprendre à se familiariser avec elle et d'y évoluer. Comme toutes découvertes qui se respectent celles du jeu se font souvent sur des hasards, sur des tests, sur des tâtonnements. Le fait de mettre des points dans une aptitude et de s'en vouloir après coup fait partis de ces tâtonnements et n'est nullement un frein au jeu, c'est l'essence même du jeu à mon goût.
+
+Quel est l'intérêt d'avoir un arbre des aptitudes complet ? D'avancer tête baissée dans le jeu sans avoir à se poser la moindre question et sans "perdre" le moindre point ? Si c'est ça le but c'est bien triste et on est effectivement dans le trip des jeux réalisés avec la soluce sous les yeux, perdu c'est pas du tout le concept de ce jeu.
+
+Pour ma part je n'aurais même pas donné l'arbre des aptitudes même si je comprend que le fait qu'il ai changé depuis la V1 aurait posé des problèmes s'il n'était pas présenté. En tout cas ne comptez pastrop sur un arbre complet et puis comme vous l'avez dit y'a de toute façon d'autres moyens de le trouver si vraiment vous le vouliez (MP aux autres joueurs, etc...)
+
+Pour le bestiaire là encore, hormis le fait que les devs ont d'autres chats à fouetter, c'est aux joueurs de le compléter et de le mettre sur pied, c'est un moyen de travailler ensemble et de ne pas avoir une aide prémachée.
+
+Le dernier point sur lequel je voudrais revenir c'est sur le fait qu'une aide très détaillée du jeu (comme vous le suggérez) sur le forum n'empêcherait pas les nouveaux joueurs de découvrir et qu'il leur suffirait de ne pas la lire. Nous ici nous avons toujours opté pour le cas inverse et ça ne changera d'ailleurs jamais, c'est à dire que l'aide est faite par les joueurs, avec la non exhaustivité des informations que cela peut engendrer et queceux qui en veulent toujours plus, toujours plus de détails et d'informations ont a se bouger un peu pour les trouver (MP a des modos ou joueurs, etc...). C'est la politique du forum et du jeu et c'est quelque chose d'immuable.
+
+--- #12 · msg240945 · Ven 10 Aoû 2007, 13:00 · hppavillon (Inahoderi)
+Pour ma part, si les autres joueurs peuvent donner des explications par MP, je ne vois pas pourquoi tout le monde ne pourrait pas en profiter et que cela soit publié sur le forum !
+
+--- #13 · msg240947 · Ven 10 Aoû 2007, 13:05 · Jack Sparrow (ComMODOre grillé d'Inaho)
+Parce que ce n'est pas la politique du forum d'afficher toutes les informations tout simplement
+
+--- #14 · msg240954 · Ven 10 Aoû 2007, 13:21 · hppavillon (Inahoderi)
+[Citation de: Jack Sparrow le Ven 10 Aoû 2007, 13:05]
+
+> Parce que ce n'est pas la politique du forum d'afficher toutes les informations tout simplement
+
+Et il s'agit d'un concept qui ne peut en aucun cas être remis en question ?
+
+--- #15 · msg240957 · Ven 10 Aoû 2007, 13:22 · Dark Irina (Demonic Angel)
+C'est la decison d'Omegames, le sujet a été maintes fois abordé et la politique reste la meme
+
+Il y a des choses qui sont deja sorties du placard secret, n'est ce pas suffisant ?

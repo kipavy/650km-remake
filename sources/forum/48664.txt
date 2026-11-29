@@ -1,0 +1,238 @@
+# [XML] Aide Version 0.9.1.2
+
+forum: Robinson aide Vendredi
+source: http://forum.650km.com/index.php?topic=48664.0
+messages: 3 (captures lues : 2)
+
+--- #0 · msg622846 · Ven 02 Jan 2009, 11:58 · Le Vieux Sage (Modérateur)
+Salut O Robinson Développeur !
+
+Du nouveau dans les flux XML de 650km.com !
+
+Cette nouvelle version met à votre disposition la liste des amis du survivant. Cette liste a pour principal avantage de vous fournir les identifiants des amis du survivant ainsi que leur paramètre de flux XML.
+Vous pourrez ainsi instaurer un lien entre les joueurs et leur permettre consulter l'équipement et le tableau de chasse de leurs amis.
+
+Comme d'habitude, nous postons cette documentation avant la sortie des flux afin que vous puissiez être prêt pour le déploiement !
+
+[]
+
+> Nouveautés 0.9.1.2 :
+
+> - Suppression du flux des boules de neige
+> - Liste des amis
+> - Equipement du survivant
+> - En résultent de nouveaux types de requêtes
+
+> Nouveautés 0.8.12.1 :
+
+> - Changement d'adresse + nouveau paramètre
+> - Le tableau de chasse
+> - Passage en anglais des balises (sauf balises provisoires de nowel)
+> - Ajout d'attributs sur le survivant (désormais appelé "player")
+> - Ajout d'attributs dans le noeud <header>.
+> - Passage de la mise à jour à 20 minutes.
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+1) Comment accéder à ces données XML :
+
+Nouvelle adresse pour les flux XML :
+
+[]
+
+> http://www.650km.com/xml/request.xml?type=type&id=id
+
+[]
+
+> Paramètre_____Description
+
+> typePermet de définir le type de flux que l'on souhaite récupérer. Les valeurs possibles sont :"friends", "equipment", "hunting" et "all"
+
+> idIdentifiant joueur qui est désormais affiché dans la page profil [http://www.650km.com/jeu/profil.html] à côté de votre login.
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+2) Exemple de fichier :
+
+Voici un exemple du fichier :
+
+<kilometres>
+<header language="fr" link="www.650km.com" imagesUrl="http://media.650km.com/media/7/data/" version="0.9.1.2">
+</header>
+<data>
+<player login="agrosjea" gender="M" location="Shaolan E8" level="25" alive="1" disease="infection" diseaseTime="20" camp="Shaolan E5" lastActivity="20-07-2008" pauseDate="20-07-2008">
+<hunting>
+<animal name="ours" img="animaux/53/87625682.gif">250</animal>
+<animal name="lapin" img="animaux/52/7168722.gif">20</animal>
+</hunting>
+<friends>
+<friend id="24" name="ami1" xmlAllowed="1" level="0"/>
+<friend id="4865" name="ami2" xmlAllowed="0" level="4"/>
+</friends>
+<equipment>
+<object name="ciseaux à tôle" slot="divers" img="objets/51/77577809.gif">
+Des ciseaux capables de couper le métal.<br/>Tôle : +10% au ramassage pendant 5 jours.
+</object>
+<object name="veste de l'élu" slot="torse" img="objets/379/94550120.gif">
+La réplique approximativement exacte de la veste de l'élu légendaire.<br/>Solidité : 20 | Attaque : +10 | Défense : + 15
+</object>
+</equipment>
+</player>
+</data>
+</kilometres>
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+3) Structure du fichier :
+
+[]
+
+> Noeuds_________Description
+
+> <kilometres>Tous les futurs xml générés pour 650km seront contenus dans ce noeud !
+
+> <header>Contient des données d'ordre général
+
+> <player>Joueur
+
+> <nowel>Ce noeud sera utilisé juste pour les événements de Noël il va donc bientôt disparaitre
+
+> <listeCibles>Liste des personnes que vous avez touché
+
+> <cible>Personne que vous avez touché
+
+> <listeAttaquants>Liste des personnes qui vous ont touché
+
+> <attaquant>Personne qui vous a touché
+
+> <hunting>Tableau de chasse du joueur
+
+> <friends>Amis du joueur
+
+> <equipment>Équipement actuel du joueur
+
+3.1) Header :
+
+[]
+
+> Attribut________Description
+
+> languageLangue des données du XML
+
+> linkLien vers 650km
+
+> imagesUrlUrl où sont stockées les images du jeu
+
+> versionVersion des flux XML
+
+3.2) Player :
+
+[]
+
+> Attribut________Description
+
+> genderSexe (M/F)
+
+> locationPosition actuelle (Ile case)
+
+> levelNiveau du survivant
+
+> aliveComa ou vivant (0 ou 1)
+
+> diseaseDerniere maladie (non présent, jamais été malade)
+
+> diseaseTimeTemps de maladie restant (0=non malade, non présent, jamais été malade)
+
+> campPosition du campement (si non présent, campement non posé)
+
+> lastActivityDate de derniere activité du joueur
+
+> pauseDateDate de mise en pause (si non présent, joueur en activité)
+
+3.3) Animal :
+
+[]
+
+> Attribut________Description
+
+> nameNom de l'animal
+
+> imgLien vers l'icône de l'animal (à concaténer avec le path imagesUrl du header)
+
+La valeur est le nombre d'animaux tués.
+
+3.4) Nowel :
+
+La valeur contenue dans les noeuds <cible> et <attaquant> est le nombre de fois que l'on a touché ou que l'on a été touché.
+Par exemple "cible1" a été touché 10 fois par "monSurvivant" et "monSurvivant" a été touché 100 fois par "attaquant2".
+
+3.4) Friend
+
+[]
+
+> Attribut________Description
+
+> idIdentifiant du survivant, que vous pouvez directement utiliser pour générer un autre flux XML
+
+> nameNom de l'ami
+
+> xmlAllowedAutorise ou n'autorise pas les flux XML (0 ou 1)
+
+3.5) Object
+
+[]
+
+> Attribut________Description
+
+> nameNom de l'objet
+
+> slotEmplacement de l'objet (tête, pieds, divers...)
+
+> imgLien vers l'icône de l'objet (à concaténer avec le path imagesUrl du header)
+
+La valeur de ce noeud est la description de l'objet.
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+4) Erreurs :
+
+Les erreurs utiliseront un noeud spécial : le noeud <error>, fils du noeud <data>.
+Elle a pour attribut un code.
+
+[]
+
+> Code___________________Description
+
+> USER_NOT_FOUNDL'identifiant du joueur n'existe pas
+
+> XML_NOT_ALLOWEDLe joueur n'autorise pas les flux XML
+
+> UNKNOWN_REQUEST_TYPELe type de requête n'existe pas
+
+Note : d'autres types d'erreurs seront surement ajoutés et nous mettrons bien évidemment à jour ce tableau.
+
+Exemple de fichier XML comportant une erreur :
+
+<kilometres>
+<header/>
+<data>
+<error code="USER_NOT_FOUND"/>
+</data>
+</kilometres>
+
+[image http://img352.imageshack.us/img352/4259/barre2xz4.jpg]
+
+5) Informations additionnelles :
+
+- Pour éviter un trop grand nombre de requêtes, nous avons mis en place un système de cache qui rafraichira les données toutes les 20 minutes.
+Nous vous conseillons donc de faire de même sur vos sites afin d'éviter de surcharger le serveur en requêtes.
+
+- Nous vous encourageons à mettre en commun ici tout ce qui pourrait être utiles aux développeurs pour réaliser leurs applications (tutos, bibliothèques, liens divers...)
+
+- Enfin, n'hésitez pas à poster dans cette section vos réalisations afin que les joueurs puissent en profiter et que vous puissiez avoir des retours.
+
+--- #1 · msg624196 · Lun 05 Jan 2009, 13:22 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Le nouveau flux XML est maintenant activé.
+
+--- #2 · msg639676 · Mar 27 Jan 2009, 17:15 · Triton (Naufragé esseulé)
+Le flux XML a été modifié!

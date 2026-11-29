@@ -1,0 +1,135 @@
+# Le site utilise trop de mémoire processeur? :O
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=25613.0
+messages: 26 (captures lues : 2)
+
+--- #0 · msg385277 · Mar 29 Jan 2008, 20:46 · shinjitsu-gensou
+Salut tout le monde, bon j'ai trouvé ça étonnant, j'ai presque un giga de rame et sans rien faire de spécial je ramais
+
+Donc je me suis demandé de quoi cela pouvait venir, et en fermant différentes choses je me suis finalement aperçu que cela venait du site de l'île (et pas de mon navigateur internet)
+
+Au début je me suis dit "c'est pas possible", donc je relance le site de l'île et une nouvelle fois j'ai le droit à une charge processeur à 100%
+
+Donc voila c'est un peu gênant si le jeu demande autant de ressources (je dois avouer que même des mmorpg ou des jeux assez récent ne font même pas ramé mon pc donc un jeu sur navigateur...)
+
+PS : Je n'ai ni virus, ni spyware, ni autre malware (je sais m'en débarrassé donc si jamais quelqu'un pense que ça vient de ça je dis tout de suite non lol)
+
+--- #1 · msg385286 · Mar 29 Jan 2008, 21:00 · Triton (The famous Shaol' Naturaliste)
+je doute fort que ton lag soit du au site...surtout avec un Go de ram. Essaye toujours de désactiver le header flash dans les options mais ça me parait très bizarre
+
+--- #2 · msg385292 · Mar 29 Jan 2008, 21:09 · Touki (Inahoderi)
+à moi aussi j'ai à peine 550Mo de pris avec la TV qui tourne sur l'ordi, le site,msn et word...donc ça doit venir de chez toi désolée
+
+--- #3 · msg385314 · Mar 29 Jan 2008, 21:39 · shinjitsu-gensou
+Apparement juste la page d'accueil me fait ça (et j'ai essayé sur un autre pc l'autre jour c'était un très vieux pc la page d'accueil été pratiquement impossible à acceder mais le reste du site pas de problème) donc je ne sais pas de quoi ça peut venir exactement en tout cas dès que je pars de la page d'accueil la charge de mon UC diminue et quand je quitte le jeu elle est a 0% même en faisant d'autres choses donc là je séche
+
+--- #4 · msg385338 · Mar 29 Jan 2008, 22:02 · Triton (The famous Shaol' Naturaliste)
+il a pas tort....le chargement de la page d'accueil produit un pic....
+rien qui ne ralentisse mon pc mais il y a un pic....
+
+faudrait voir si d'autres personnes avec un vieux pc ont des problèmes mais....ton 1Go me laisse perplexe
+
+edit: me demande si c'est pas simplement la longueur de la page. Faudrait peut être que les dev charcutent dans les news histoire de garder que les dernières en première page
+
+--- #5 · msg385377 · Mar 29 Jan 2008, 22:25 · shinjitsu-gensou
+bah comme je l'ai dit je n'ai pas exactement 1Go de ram, en tout j'ai 768 (donc presque un giga) mais bon ça ne devrait pas me faire ça même avec 768Mo de ram (je suis sous XP et je navigue avec Firefox donc...)
+
+Je pense que l'animation flash est peut être trop lourde mais pas sûr :s en tout cas petite astuce pour les gens qui ont un vieux pc et qui ne peuvent pas ce conecté directement au site :
+
+Tapez une lettre dans le champs ou rentré votre pseudo et validé comme ça il vous dira qu'il doit y avoir une erreur de pseudo ou de mots de passe et là vous pourrez tapé votre pseudo sans etre obligé d'attendre 3h
+
+--- #6 · msg385625 · Mer 30 Jan 2008, 09:55 · anton1 (Shaolanom)
+Sans vouloir flooder, j'ai le même problème.
+Moi aussi 1Go de ram, sous IE et firefox même combat je monte a 100% du processeur.
+
+--- #7 · msg386264 · Mer 30 Jan 2008, 18:43 · anton1 (Shaolanom)
+Ok, ca viens de l'header en flash depuis qu'il y a les mini events, en le desactivant (dans les options de 650) cela refonctionne correctement.
+
+--- #8 · msg387602 · Ven 01 Fév 2008, 00:16 · gloino
+Ok, merci pour l'info : j'ai le même problème avec firefox et Internet explorer...a chaque fois il me marque que le navigateur ne "répond pas" ...obligé de tout fermer à chaque fois et éventuellement de lancer une restauration...
+J'ai plusieurs onglet configurés au démarrage dont 650km...j'ai agit par déduction en les désactivant un à un, et ça vient bien de 650...
+
+Bref, ça fait planter les navigateurs.
+
+--- #9 · msg387604 · Ven 01 Fév 2008, 00:25 · titSarthoise (Shaolanana)
+J'sais pas, avec 224 Mo de RAM sur un pc portable avec XP et firefox je n'ai jamais fait planter mon navigateur avec 650km... Bon, évidemment ça rame et lag un peu mais pas plus que le reste ! Faut dire, j'attends jamais le chargement complet de la page d'accueil pour entrer mon pseudo et mdp, et j'ai désactivé les headers flash dès le début, mais c'est par égards pour mon pc et ma connexion.
+
+[Citation de: Triton le Mar 29 Jan 2008, 22:02]
+
+> edit: me demande si c'est pas simplement la longueur de la page. Faudrait peut être que les dev charcutent dans les news histoire de garder que les dernières en première page
+
+Si tu parles de la page de news, ça n'est pas la même que la page d'accueil, hein
+
+--- #10 · msg387686 · Ven 01 Fév 2008, 09:07 · shinjitsu-gensou
+Oui mais le problème quand on désactive les header flash c'est que quand on supprime cookie, historique et toute traces internet ça les remets... donc a ce niveau là c'est pas super utile, là dés le démarage le pc doit lancé deux flash et pas des plus petit, sans parlé des pub en bas de la page... ça aide pas --'
+
+--- #11 · msg388464 · Sam 02 Fév 2008, 00:50 · gloino
+Ben en fait, j'ai viré 650 des onglets au démarrage (j'arrivais directement sur la page "jouer" sans passer par l'identifiant à taper ou le code). Depuis, j'ouvre 650 depuis les marque-pages (j'arrive toujours directement sur la page "jouer" sans passer par les identifiants de connexion) et j'ai l'impression que ça ne plante plus...je croise les doigts !
+
+Par contre, je ne crois pas que ça venait des headers flash pour moi, car j'ai fait un essai (même désactivés, le navigateur plante quand 650 est ouvert au démarrage)
+
+Je ne sais pas si ça pourra aider quelqu'un, si je suis le seul dans ce cas ou si je suis complètement à côté de la plaque quant aux causes de ces plantages, mais bon, voilà où j'en suis pour le moment...
+
+--- #12 · msg389339 · Dim 03 Fév 2008, 11:19 · niniduc (Mokonahiné)
+Je ne sais pas si c'est le même genre de problèmes, mais depuis une dizaine de jours (je ne sais pas trop en fait, j'ai l'impression que ça a commencé avec l'apparition des grosses pubs en bas), mon PC rame à fond quand 650 est ouvert. j'ai des messages assez réguliers "manque de mémoire virtuelle" (un truc du genre).j'ai 256 Mo de RAM.
+J'ai passé mon après midi d'hier à désinfecter l'ordi (spybot, ad-aware et compagnie), rien trouvé.
+En désactivant les header-flashs, ça marche pas mieux.
+Et ce matin, en passant par IE pour jouer, impossible de se connecter, ou quand j'y arrive, je suis déconnectée en faisant une action (acceptation d'un troc par exemple). Sur Opera, ça marche un peu mieux mais il met un temps fou à charger les pages (faut attendre que les pubs apparaissent....).
+Bref, je ne sais plus quoi faire.
+Si quelqu'un a des solutions, je suis preneuse !
+
+--- #13 · msg389602 · Dim 03 Fév 2008, 16:42 · boudicca (Inahoderi)
+Mon pc rame aussi quand je suis sur 650 depuis la corrrection du probleme d'accessibilité du jeu et des différentes mises à jour. Ma ventilo et le disque dur tourne à fond à partir de quelques minutes sur le jeu et ça se calme que quand je quitte le jeu. (Je suis niveau débutant concernant l'informatique donc ne me sortez pas de termes trop technique merci d'avance). En résumé, mon ordi s'active comme quand il l'antivirus fait une analyse complète de l'ordi.
+
+--- #14 · msg392971 · Ven 08 Fév 2008, 12:57 · niniduc (Mokonahiné)
+Oui, idem pour moi, le ventilo tourne à fond. Si je coupe 650, ça se calme (pas toujours je l'admets) mais il ne tourne plus sans interruption.
+
+--- #15 · msg393426 · Sam 09 Fév 2008, 03:44 · Averse
+j'ai ce problème là sur mon 2eme PC (ADBlock n'est pas installé dessus)
+mais sur le PC principal pas de soucis de ralentissements depuis que jai désactivé toutes les pubs avec ADblock. ( http://adblockplus.org/fr/installation )
+
+--- #16 · msg393630 · Sam 09 Fév 2008, 13:27 · niniduc (Mokonahiné)
+Oui, mais pour Opera ou IE (que j'utilise parfois quand ça rame trop avec Opera), y a t'il un équivalent de Adblock?
+
+--- #17 · msg393729 · Sam 09 Fév 2008, 16:14 · SAMMY
+J'ai Adblock et mon portable tourne a plein tube.... même avec 1Go de ram.... Donc le problème ne vient des pubs du site....
+
+En tout cas, j'ai observé la mémoire utilisée par le navigateur lorsque je suis uniquement connecté sur 650km. Et bien, c'est le triple des autres sites quels qu'ils soient.....
+
+--- #18 · msg393733 · Sam 09 Fév 2008, 16:23 · lapine_maligne (Shaolanana)
+primo, comment on fait pour savoir le nombre de go de ramage...
+
+secundo, moi mon pc est ok, alors peut-etre est-il temps pour vous de faire le menage de vos fichiers et de faire un bon nettoyage....
+
+--- #19 · msg393776 · Sam 09 Fév 2008, 17:58 · rapadonf (Major Geek)
+SOUS XP:
+- pour voir la quantité de RAM de ton PC, clic-droit sur le poste de travail puis "propriété"
+- pour voir la charge mémoire c'est avec ce bon vieux ctrl+alt+supp (ou gestionnaire des taches en faisant un clic-droit sur la barre des taches)
+
+--- #20 · msg393833 · Sam 09 Fév 2008, 18:56 · purplehaze (Shaolanana)
+bon bin pour ma part j ai exactement le meme probleme que certain a ce ke je vois ... enfin ca ne vient pas de chez nous moi jai 2.5Go de memoire je joue a tout les derniers jeux COD4 et tralala (sans lag)
+par contre des que je me met sur 650 l ordi commence a booster ca vient de chez eux je sait pas se qu il on rajouter ou quoi ou qu est ce mais sa fais booster les pc .
+
+--- #21 · msg393882 · Sam 09 Fév 2008, 19:43 · SAMMY
+Voila ce qu'il se passe lorsqu'on charge uniquement le site de 650km.
+
+[image http://img220.imageshack.us/img220/6026/sanstitreim2.png]
+
+Fun hein....
+
+--- #22 · msg393986 · Sam 09 Fév 2008, 23:05 · titSarthoise (Shaolanana)
+Etrange... Je viens de faire un petit test pour voir. Je vous rappelle que j'ai 224Mo de RAM. Eh bien, pour ouvrir 650km seul, effectivement le gestionnaire affiche "UC utilisée : 100%" pendant une fraction de seconde. Mais pour afficher un autre jeu comme Adelian, il dit pareil. Pour le forum il approche les 90%. Et pour ce qui est de la mémoire utilisée, elle passe de un peu moins de 60 000 Ko pour n'importe quel site (Adelian, le forum, un autre site de jeux...), à un peu plus de 60 000 Ko pour 650km, mais rien d'extraordinaire... Je ne sais pas si on peut dire qu'il y a un vrai problème d'utilisation de mémoire, vu que mon pauvre petit PC s'en sort très bien...
+
+Pour ce qui est du ventilo qui tourne, de toute façon le mien ne s'arrête quasiment jamais ^^
+
+--- #23 · msg393999 · Sam 09 Fév 2008, 23:22 · SAMMY
+Essaie de lire un message dans le jeu et regarde comme l'utilisation de la mémoire monte en flèche.
+
+--- #24 · msg394014 · Sam 09 Fév 2008, 23:41 · Touki (Inahoderi)
+le jeu est en java ça peut venir de ça : le framework java peut éventuellement être mal installé voire défectueux et déconner entraiînant les résultats que tu as à l'écran. Ce n'est qu'une supposition, les causes éventuelles peuvent être plus nombreuses.
+
+Désinstalle et réinstalle java ensuite réessaye de te connecter ensuite si jamais c'est pareil vérifie tous les plugins,les toolbars etc... en gros t'as l'embarras du choix...
+
+--- #25 · msg394559 · Dim 10 Fév 2008, 20:59 · shinjitsu-gensou
+Oui le problème peut venir de java car j'ai le même problème avec Dofus ou d'autres jeux en java, donc java a fait une mauvaise maj.

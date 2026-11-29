@@ -1,0 +1,73 @@
+# [Traité] Disparition de l'option "construire une barque"
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=20007.0
+messages: 14 (captures lues : 2)
+
+--- #0 · msg334423 · Jeu 06 Déc 2007, 22:56 · thowyth (Mokonaka)
+Bonsoir, j'ai un léger soucis depuis cet après-midi. Je dois construire 2 barques de plus que celle que j'ai déjà pour remplir la fin de mes objectifs mais la construction de barque à disparu de ma liste de fabrication d'objet depuis cet après-midi... j'ai pu la voir juste après mon passage de niveau mais depuis, plus rien, comme si je n'avais plus le livre requis
+
+Je récapitule mes livres pour éviter toute réponse à ce sujet :
+
+armes 4
+outillage 1
+chasse 3
+pêche 4
+couture 4
+survie 3
+
+Merci d'avance pour vos réponses
+
+--- #1 · msg334427 · Jeu 06 Déc 2007, 22:59 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+Bonsoir,
+
+C'est bizarre... Chez moi, elle y est toujours... Juste à côté de la canne à pêche, comme d'habitude...
+
+--- #2 · msg334434 · Jeu 06 Déc 2007, 23:00 · sabou2 (Phi-Karaho)
+tu as essayé de vider tes caches?
+
+--- #3 · msg334436 · Jeu 06 Déc 2007, 23:01 · clo (Inahoderi)
+Je confirme, chez moi aussi la possibilité de construire une barque a disparu.
+
+J'ai le livre, j'en ai déja construit une.
+
+--- #4 · msg334440 · Jeu 06 Déc 2007, 23:04 · Touki (Inahoderi)
+ça a peut être été supprimé momentanément pour éviter les objectifs de constrction de barque?
+
+--- #5 · msg334444 · Jeu 06 Déc 2007, 23:04 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+Ah oui effectivement, je l'ai plus non plus sur Shaolan... Par contre, sur Inaho, elle est toujours là...
+
+--- #6 · msg334447 · Jeu 06 Déc 2007, 23:06 · zazaboum (Inahoderi)
+Je l'ai toujours sur Shaolan et sur Inaho, mais je n'ai vérifié qu'un compte sur chaque île.
+
+edit : mais aucune barque construite.
+
+--- #7 · msg334448 · Jeu 06 Déc 2007, 23:06 · sabou2 (Phi-Karaho)
+ah, effectivement je ne l'ai plus non plus (sur Karaho)
+
+--- #8 · msg334451 · Jeu 06 Déc 2007, 23:08 · clo (Inahoderi)
+Suis QUE sur Inaho et ai plus barque.
+
+--- #9 · msg334455 · Jeu 06 Déc 2007, 23:09 · Jack Sparrow (ComMODOre grillé d'Inaho)
+Il doit s'agir effectivement d'une modification en but de la suppression du bug des constructions de plusieurs barques dans les objectifs.
+
+Les comptes qui ont les bons livres mais pas de barques peuvent en construire une, à partir du moment où la barque est construite elle n'est plus fabricable. Je suppose que d'ici demain il y aura du nouveau à ce niveau là
+
+--- #10 · msg334458 · Jeu 06 Déc 2007, 23:11 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+Effectivement, chez moi, ça correspond :
+pas de barque <-> construction possible
+barque <-> pas de construction possible
+
+--- #11 · msg334629 · Ven 07 Déc 2007, 04:20 · rapadonf (Major Geek)
+En gros c'est comme pour la fabrication de la carte au trésor, la "recette" disparait une fois que c'est construit !
+En constante évolution ce jeu
+
+--- #12 · msg334661 · Ven 07 Déc 2007, 08:43 · Lline (Bibliothécaire)
+En conclusion, thowyth, si tu as toujours des barques à construire dans ton objectif, je te conseille d'envoyer un petit mail à Omegames par le biais de la page Contact du jeu pour signaler le souci et qu'ils modifient ton objectif vu qu'il est devenu infaisable
+
+--- #13 · msg334683 · Ven 07 Déc 2007, 09:34 · thowyth (Mokonaka)
+[Citation de: Lline le Ven 07 Déc 2007, 08:43]
+
+> En conclusion, thowyth, si tu as toujours des barques à construire dans ton objectif, je te conseille d'envoyer un petit mail à Omegames par le biais de la page Contact du jeu pour signaler le souci et qu'ils modifient ton objectif vu qu'il est devenu infaisable
+
+Ok, c'est exactement le cas, je suis donc ton conseil. Merci.

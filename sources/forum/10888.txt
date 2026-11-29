@@ -1,0 +1,2249 @@
+# [V2] La liste complète des nouveautés
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=10888.0
+messages: 380 (captures lues : 51)
+
+--- #0 · msg232861 · Mar 31 Jui 2007, 16:35 · PhilouZ (Graphiste de 650km)
+Pour commencer, voici quelques recommandations et explication sur la façon dont va se dérouler le passage de la V1 à la V2 :
+
+• Les amis, les ressources, les artefacts, les livres, les objets de quêtes, les vêtements et armes, ... tout cela sera migré en intégralité.
+
+• L'arbre des aptitudes ayant changé, vous récupèrerez tout vos points et pourrez ainsi les redistribuer à votre convenance. Cependant attention, certaines aptitudes seront plus ou moins difficiles à retrouver. Pour vous aider l'arbre sera visible dans la section AIDE du jeu ainsi que sur le forum, mais il sera partiel. On vous dira quelles compétences débloquent quelle autre mais pas le nombre de points à investir dans chacune.
+
+• Les artefacts en cours d'utilisation au moment de la migration retourneront dans l'inventaire avec leur solidité au maximum. Vous pourrez donc les réutiliser quand bon vous semblera.
+
+• Les armes et vêtements en cours d'utilisation au moment de la migration retourneront aussi dans votre inventaire avec leur solidité au maximum. Pensez bien à vous rééquiper avant de commencer à jouer, les animaux sont féroces dans l'archipel.
+
+• Les pièges, collets et filets posés sur votre carte seront également remis dans votre inventaire au maximum de leur solidité. Vous pourrez les reposer plus stratégiquement.
+
+• De nouveaux animaux ont fait leur apparition dans l'archipel, aussi bien marins que terrestres, méfiez vous et prenez garde où vous mettez les pieds.
+
+• Votre campement ne changera pas de place cependant des changements mineurs peuvent avoir eu lieu à l'intérieur de celui-ci. Comme par exemple le changement de nom d'un équipement ou les coûts de fabrications revues et corrigés. La solidité des équipements sera également revue en fonction des nouveaux critères de la V2.
+
+• Les règles des éléments exploitables du campement ont changées... Nous ne pourrez maintenant les utiliser qu'une seule fois par jour. Par contre si vous montez les bonnes aptitudes, la récolte n'en sera que meilleur (veillez à bien répartir vos points de façon logique).
+
+• Les dernières demandes de troc qui n'auront pas été validées à temps seront perdues. Il vous faudra refaire vos demandes de troc.
+
+• Les messages n’ont pas pu être inclus dans la migration, votre boîte de messagerie sera donc vide à l’ouverture de la V2.
+
+• Les objectifs vont être recalculés pendant la migration pour coller au moteur de la V2, vous ne retrouverez donc pas vos objectifs de la V1. Les objectifs seront maintenant plus cohérents y compris sur la quantité des ressources à récupérer.
+
+• Des rééquilibrages ont eu lieu sur les environnements. Certaines cases maritimes ou terrestres ont changées, comme l'îlot de Shaolan par exemple qui ne sera plus accessible sans barque.
+
+• La santé de votre personnage a désormais une importance primordiale dans le jeu, se balader sur l'île sans être en pleine forme risque de vous causer des désagréments divers et variés... Pensez à toujours rester en bonne santé.
+
+--- #1 · msg233717 · Mer 01 Aoû 2007, 17:15 · PhilouZ (Graphiste de 650km)
+• Les aptitudes ont été revues intégralement afin de rendre l’évolution plus pertinente, l’arbre des aptitudes est disponible dans la section AIDE du jeu.
+
+• La notion de BONUS à été largement prise en compte dans la V2, il existe donc une multitude de bonus. Cela a pour effet d’augmenter les ramassages des ressources à chaque évolution de son personnage, et de faciliter les actions de pêche et chasse, et de... plein d'autres surprises à découvrir par vous même...
+
+• La canne à pêche ne se détériore plus à chaque tentative, mais uniquement sur celles qui ont réussi.
+
+• Le réveil du coma a été modifié. Toutes les caractéristiques de santé sont montées à 50%, l’énergie est à 100%.
+
+• Des actions spéciales ont été ajoutées permettant d’obtenir des artefacts en fouillant ces lieux, mais attention ces actions ne sont pas sans danger.
+
+• Une nouvelle action de pêche est disponible dans les sources d’eaux, équivalente à la recherche d’œuf dans les nids d’aigles.
+
+• De nouvelles maladies ont fait leur apparition comme l’angine ou l’abcès.
+
+• Les animaux marins sont désormais présents, ceux qui possèdent des barques peuvent pêcher le gros et chasser dans les lagons.
+
+• Un équilibrage a été effectué concernant le niveau des animaux. Vous ne pourrez plus rencontrer de gros animaux dangereux lors de vos actions de chasse, si vous êtes à un petit niveau. Par contre lors de vos déplacements vous pouvez toujours vous faire attaquer par n’importe quels animaux sauvages présents dans l’environnement où vous vous situez.
+
+• Les vêtements possèdent désormais une solidité (durée de vie de l’objet) et une défense (valeur de protection du vêtement). Même si la solidité baisse, la valeur de défense reste la même, à la différence de la V1.
+
+• De nouveaux vêtements ont été créés comme les gants, les chaussettes etc. Les livres de couture existants permettent de débloquer la fabrication de ces nouveaux vêtements.
+
+• Les armes ont été triées par type : arme de tir, arme de jet, arme d’hast, arme de contact. De manière générale les armes à 2 mains donnent un malus de défense, mais offre des valeurs d’attaque ou des bonus de chasse importants.
+
+• La carte comporte désormais des coordonnées Alphanumériques.
+
+• La carte agrandie (en cliquant sur la petite croix rouge de la mini-carte) permet de voir sa position sur l'île, l’emplacement de son campement ainsi que l’ensemble des pièges et filets qui y ont été posés.
+
+• De nombreux artefacts ont été modifiés, comme par exemple le savon de Marseille qui ne sert plus une seule fois comme dans la V1, mais qui est désormais équipable pour une durée de plusieurs heures et donne des bonus sur les actions d'hygiène de la page jouer.
+
+• Les objets ont été triés en catégories : les bidouilles se répartissent donc en bidouilles de soins, de fixation, d’outillage etc… et de même pour les artefacts.
+
+• Certains éléments de campement portent désormais un nom différent, mais possèdent les mêmes caractéristiques.
+
+• Les aptitudes supérieures de soin ne permettent plus de devenir invincible.
+
+• Les arcs et les flèches possèdent des valeurs de dégâts séparées, mais ne fonctionnent pas les uns sans les autres.
+
+• La fronde utilise des pierres comme munitions.
+
+• La fronde de chasse utilise des silex.
+
+• Les éléments exploitables du campement (bac de pisciculture, jardin etc…) ne sont désormais utilisables qu’une fois par jour, mais rapportent plus de poisson ou de fruits et légumes si vous investissez dans les aptitudes correspondantes.
+
+• Le jardin possède désormais 2 évolutions.
+
+• Si la faim, l’hygiène ou la soif tombe à zéro vous ne perdrez plus qu’1 point de santé par heure. Dans la V1 la soif faisait perdre 2 points par heure et l’hygiène faisait perdre 0.5 point par heure.
+
+• Le site des ruines sert désormais de lieu de rencontre, on peut y faire des appels à l’aide comme sur le site de crash.
+
+• Boire dans les sources d’eau désaltère beaucoup plus que partout ailleurs, mais vous pouvez tomber malade.
+
+• Vous pouvez vous déplacer dans 8 directions au lieu de 4 dans la V1.
+
+• Vous pouvez voir les ressources disponibles lors de la fabrication d’un objet en passant la souris sur les ressources de la recette.
+
+• L’inventaire contient désormais une page réservée aux éléments de quête.
+
+• L’inventaire contient désormais une page d’équipement où il est possible de gérer les éléments portés par le survivant.
+
+• De nouveaux objectifs vous seront proposés lors du passage de vos niveaux. Certains vous paraitront assez simples tandis que certains sont de véritables challenges !
+
+• Certaines cases des îles ont été modifiées pour plus de cohérence avec l’environnement (une case où n’apparaît plus de sable ou très peu change de PLAGE à LAGON).
+
+• Les îlots sont devenus des cases maritimes, donc uniquement accessibles avec une barque. Il n’y aura donc jamais d’objets de quêtes ou de livres à ces endroits.
+
+• Chaque action texte à été remplacée par une icône représentative de cette même action.
+
+• Chaque lieu possède sa propre représentation visuelle (header) en haut de page.
+
+• De nouveaux évènements météo ont fait leur apparition.
+
+• Les rencontres avec les animaux se déroulent désormais en 5 rounds maximum.
+
+• 2 comptes jeu ne peuvent plus être validés par le même compte mail.
+
+--- #2 · msg233720 · Mer 01 Aoû 2007, 17:18 · PhilouZ (Graphiste de 650km)
+Voilà une liste non éxaustive des améliorations et ajouts...
+
+Nous ne vous dévoilons pas tout pour laisser une part de mystère. Sachez cependant que les règles sur le forum vis à vis de la V2 vont bientôt évoluer également et changer pour être en accord avec le jeu.
+
+Vous en serez informé par vos modérateurs en temps voulu.
+
+--- #3 · msg234655 · Jeu 02 Aoû 2007, 15:03 · rapadonf (Major Geek)
+qu'est-il advenu des zombis ?
+une gestion a-t-elle été programmée pour qu'ils disparaissent des zones de crash après un certain temps d'inactivité ?
+
+zut même sur ce topic j'ai réussi à me faire griller par un boulet
+
+--- #4 · msg234714 · Jeu 02 Aoû 2007, 15:22 · xen (Inahoori)
+Je dis énorme bravo et grand merci pour toutes ces amélio fantastiques et le travail accompli !!!
+En vrac , tout le module chasse , objectifs , aptitudes , mouvements , nouveaux lieux et actions , j'en passe et des meilleures pour pas faire un pavé , c'est de la giga balle
+
+Edit : ce passage est déjà évoqué ailleurs donc j'édite , j'en ai profité pour peut-être apprendre enfin à quoi servait cette belle pierre bleue qui a besoin du côté obscur héhéhé
+
+--- #5 · msg234724 · Jeu 02 Aoû 2007, 15:26 · Angie (Shibari d'Enfer)
+on comprend mieux pourquoi ça à pris tout ce temps, et ça en valait vraiment la peine
+merci
+
+--- #6 · msg234731 · Jeu 02 Aoû 2007, 15:29 · William Turner (Banni ad vitam eternam)
+Moi je dit que le serveur en prend un coup ce 2 Août!!!
+
+--- #7 · msg234737 · Jeu 02 Aoû 2007, 15:31 · PhilouZ (Graphiste de 650km)
+Non pas encore, là il gère c'est les progs qu ien prennent un coup.
+D'ailleurs, ça fait 5 minutes qu'on leur a rien donné.
+
+* prend son fouet et se lève de sa chaise *
+
+- Tourix ? j'arrives et j'ai une surprise pour toi...
+
+--- #8 · msg234739 · Jeu 02 Aoû 2007, 15:31 · Angie (Shibari d'Enfer)
+@ william : tu crois vraiment que c'est le topic pour venir dire ça ?
+
+--- #9 · msg235022 · Jeu 02 Aoû 2007, 18:53 · nico49 (Inahoori)
+jai un problemme je narive plus a me conecet sur mon con ???pt
+
+--- #10 · msg235033 · Jeu 02 Aoû 2007, 19:06 · PhilouZ (Graphiste de 650km)
+Et bien déjà fais en sorte de te faire comprendre et ensuite parcours la section bug du forum, tu y trouveras des réponses.
+
+--- #11 · msg235066 · Jeu 02 Aoû 2007, 19:59 · Buffy_Angel (Shaolanana)
+Philouz, l'equipe de dev et tous les modos ont recu un carton d'invitation :
+
+http://forum.650km.com/index.php?topic=278.msg235062#msg235062
+
+--- #12 · msg235351 · Ven 03 Aoû 2007, 03:42 · bisca40 (Mu-Karaho)
+je dis vraiment bravo à toute l'équipe de 650km! la V2 est magnifique! félicitations encore
+
+--- #13 · msg235359 · Ven 03 Aoû 2007, 04:18 · EMERSON
+Super la nouvelle version , j'adore
+
+Et zut pour l'objectif 24 ,en V1 il fallait un annuaire, je l'avais trouve en moins de 2 jours
+
+Là , faut que je recommence mon objectif , et cette fois-çi , c'est un combiné tel
+
+Bon ,allons chercher ce combiné
+
+Et dire, que je pensais quand je suis arrive sur cette ile , etre enfin debarrasse de tout le modernisme actuel et revenir à une vie saine
+
+Bravo à tous les createurs du jeu , super boulot
+
+--- #14 · msg235364 · Ven 03 Aoû 2007, 06:24 · bisca40 (Mu-Karaho)
+je te dit bonne chance EMERSON car c'était mon objectif en V1 de trouvé le combiné j'ai fait plus de 15 fois le tour de l'île sans le trouvé! bonne chance
+moi je dois tuer un cochon sauvage ( jespère que ce que l'on dit n'est pas censuré!)
+
+--- #15 · msg235375 · Ven 03 Aoû 2007, 07:42 · lilig (Melanahbrico)
+wouah ! yep ! youh ! salto avant, salto arrière (aïe mes rhumatismes )
+j'ai découvert une nouveauté non anoncée.
+N'insistez pas JE NE DIRAI RIEN ! même sous la torture ou mp, bandes de petits sacripants
+Mille merci et mille à nos devs chéris
+la V2 ? j'
+
+et re wouah ! yep ! youh ! salto avant, salto arrière et tanpis pour les rhumatismes
+
+--- #16 · msg235470 · Ven 03 Aoû 2007, 10:07 · PhilouZ (Graphiste de 650km)
+J'insiste, envoi moi un MP pour m'expliquer je te prie lilig.
+
+Cordialement.
+
+--- #17 · msg235474 · Ven 03 Aoû 2007, 10:09 · Buffy_Angel (Shaolanana)
+bonjour
+
+dis moi Philouz stp est ce que ma petite surprise a plu a l'equipe ?
+
+merci d'avance
+buffy
+
+ca me fait tres plaisir alors d'avoir pû a mon tour etre l'auteur d'un moment de détente !
+
+--- #18 · msg235477 · Ven 03 Aoû 2007, 10:10 · PhilouZ (Graphiste de 650km)
+Oui merci pour la petite fête, ça nous as fait bien plaisir de nous détendre 30 secondes avant de reprendre le boulot !
+
+--- #19 · msg235601 · Ven 03 Aoû 2007, 11:47 · TetacK (Mokonaka)
+a la recherche de 3 termites à ecraser ! decidement ...
+elles sont ou ces petites betes ?
+
+petites ..petites ..petites ..petites ..
+
+--- #20 · msg235612 · Ven 03 Aoû 2007, 11:55 · Ghost Buster
+[Citation de: TetacK le Ven 03 Aoû 2007, 11:47]
+
+> a la recherche de 3 termites à ecraser ! decidement ...
+> elles sont ou ces petites betes ?
+
+> petites ..petites ..petites ..petites ..
+
+Idem, j'ai fait le tour de l'île et je suis pratiquement tombé sur tout sauf sur les termites !
+
+Bravo encore pour cette V2 au design superbe. En espérant que ça tournera un peu mieux à l'avenir (là ça lag à mort) et que je trouve cette fichue termite !
+
+--- #21 · msg235618 · Ven 03 Aoû 2007, 11:58 · Miaoune (Shaolanana)
+Et les fourmiliers ? Se cachent où ?
+Ca mangent des termites ces bestioles là nan ?
+Là où y a des termites, doit donc y avoir des fourmiliers ^^
+*Va suivre TetacK en esperant trouver des fourmiliers*
+
+--- #22 · msg235626 · Ven 03 Aoû 2007, 12:02 · PhilouZ (Graphiste de 650km)
+Merci d'éviter de flooder dans les topics officiels V2
+
+--- #23 · msg235728 · Ven 03 Aoû 2007, 13:26 · daktari
+ouias, annoncée depuis 6 mois, ça marche pas vraiment la V2..
+apres 15 minutes d'attente, la page inventaire ne s'affiche toujours pas...
+donc impossible de jouer.
+et ceci ,ce n'est pas de l'ordre de "ravo ls progs, super boulot, faut pas leur taper dessus" mais plutot du : on passe en V2 en été, les joueurs serviront de testeurs. ouais. tres amateurs tout ça.
+les nouveautés du jeu sont plus de nouvelles lourdeurs qu'n vrai travail de programmation.
+que faire? laisser tomber le jeu, ou alros ,dans combie nde temps on peut esperer que ça marche, c'est à dire jouable parce que l'affichage d'une page prend moins de 15 minutes?
+
+--- #24 · msg235755 · Ven 03 Aoû 2007, 13:51 · sabou2 (Phi-Karaho)
+si tu lis les posts dans la section bug tu verras qu'il y a surcharge en ce moment + effectivement uqelques bug restant (meme si la v2 avait ete testée)
+
+cela devrait s'arranger dans mes jours prochains
+
+--- #25 · msg235791 · Ven 03 Aoû 2007, 14:06 · lilig (Melanahbrico)
+[Citation de: daktari le Ven 03 Aoû 2007, 13:26]
+
+> annoncée depuis 6 mois, ça marche pas vraiment la V2..
+> on passe en V2 en été, les joueurs serviront de testeurs. ouais. tres amateurs tout ça.
+> les nouveautés du jeu sont plus de nouvelles lourdeurs qu'n vrai travail de programmation.
+
+Quand on n'est pas satisfait de quelque chose on va voir ailleurs. Il y a plein d'autres sites de jeu où l'on peut s'em... à 100 sous de l'heure.
+Je trouve particulièrement déplacé de faire ce type de commentaire, alors que les devs à mon avis font preuve d'un grand professionnalisme, pour nous satisfaire et pour notre plaisir.
+
+--- #26 · msg235792 · Ven 03 Aoû 2007, 14:07 · hppavillon (Inahoderi)
+S'arranger dans les prochains jours J'ai lu à maintes reprises que durant le week-end c'est congé (bien mérité) pour nos concepteurs. Disons donc que cela devrait s'arranger la semaine prochaine
+
+--- #27 · msg235797 · Ven 03 Aoû 2007, 14:09 · Evolena (Phi-Karaho)
+[Citation de: daktari le Ven 03 Aoû 2007, 13:26]
+
+> on passe en V2 en été, les joueurs serviront de testeurs. ouais. tres amateurs tout ça.
+
+eh bien... en fait, quand les joueurs ont commencé à tester la v2 début juin, donc il y a déjà 2 mois (peut-on alors dire que la migration actuelle est un test de la v2 ? :roll:), il y a eu les mêmes problèmes de surcharge. Avec beaucoup moins de joueurs, cela s'entend. Donc depuis, ça s'est tout de même amélioré de ce point de vue là, même si le nombre de joueurs cherchant à jouer en même temps est toujours plus important que prévu et supporté par les serveurs.
+
+Cependant... peut-on dire que ces tests ont été inutiles, qu'on sert actuellement de testeurs ? Si c'était le cas, on aurait les mêmes problèmes aujourd'hui qu'il y avait alors pendant les surcharges... à savoir que les actions que l'on faisait avaient des résultats totalement aléatoires, ou plutôt mélangés : tu ramassais des feuilles, et tu te retrouvais avec les poissons pêchés par le voisin. Et encoren, je ne parle pas d'autres bugs, et des problèmes d'équilibrage...
+
+Alors... penses-tu vraiment que la v2 n'a pas été testée ? Avec sans doute une alpha, puis la beta privée qui a duré un certain temps, puis 2 mois de beta publique, puis une semaine de test de migration de compte ? Il faut voir aussi que cette v2 n'est pas une simple amélioration de ce qui existait en v1... Tout a été entièrement recodé avec des technologies différentes !
+
+Et quand on parle de s'arranger dans les prochains jours, dans le w-e, c'est pas parce que les développeurs seront là ou pas, mais parce que quand tout le monde aura réussi à se connecter, à répartir ses points d'aptitudes, à jouer avec son équipement et la nouvelle interface, l'affluence massive de joueurs se diluera, et les serveurs seront naturellement moins surchargés...
+
+--- #28 · msg235822 · Ven 03 Aoû 2007, 14:24 · PhilouZ (Graphiste de 650km)
+Evolena +1
+
+--- #29 · msg235894 · Ven 03 Aoû 2007, 15:34 · daktari
+"Cependant... peut-on dire que ces tests ont été inutiles, qu'on sert actuellement de testeurs ? Si c'était le cas, on aurait les mêmes problèmes aujourd'hui qu'il y avait alors pendant les surcharges..."
+
+vu les nombreux problemes qu'il y a aujourd'hui, cela veut dire que la verisn test avait les meme problemes plus un tas d'autres, et etait donc bien injouable et intestable.. CQFD.
+
+le teste du cahrge du serveur n'est e nrien lié aux nouveautés, et peut etre mené facilement.
+ce qui est étonnant, c est qu'à l'heure actuelle, certaines lenteurs ont diminuées : accès possibles aux aptitudes, ressources.par ocntre le déplacement sur la carte est impossible.
+est ce dire que c'est lié à un problème de programmation?
+car la répartition que tu cites (aptitudes etc..) ne semble pas être mise en jeu.
+mais ta réponse semble claire:
+ça marchera mieux, simplement parce que les joueurs se connecterons moins massivement.
+$c est donc une reconnaissance implicite du probleme de charge de connection et de sous dimensionement du serveur?
+dans ce cas, pourquoi ne pas mettre en acceuil une alerte qui le signale? plutot que laiser entendre que les developeur trvaillent dessus, alors que la réponse esperée viens des joueurs?
+formulé ainsi ça serait plus "compréhensible non?
+reste que le déplacement sur la carte est impossible
+
+--- #30 · msg235911 · Ven 03 Aoû 2007, 15:44 · PhilouZ (Graphiste de 650km)
+Je comprend pas ton problème vu que moi j'arrives à bouger ?
+
+--- #31 · msg236048 · Ven 03 Aoû 2007, 18:25 · daktari
+"Je comprend pas ton problème vu que moi j'arrives à bouger ? "
+
+ha parce que commetu parviens à bouger (les bras, la tete? ) c'est donc une rgle universelle?
+je ne peux pas me déplacer sur la carte, ça "mouline", et reste ainsi, sans que le déplacement s'opére.
+au fait, tu arrivesà manger et boire, te déplacer et t'eclairer? parce que peut etre que grace à toi on va réosudre le probleme de la faim dans le monde ainsi que les problemes energétiques non? hahah
+
+--- #32 · msg236064 · Ven 03 Aoû 2007, 18:53 · lilig (Melanahbrico)
+[Citation de: daktari le Ven 03 Aoû 2007, 18:25]
+
+> "Je comprend pas ton problème vu que moi j'arrives à bouger ? "
+
+> ha parce que commetu parviens à bouger (les bras, la tete? ) c'est donc une rgle universelle?
+> je ne peux pas me déplacer sur la carte, ça "mouline", et reste ainsi, sans que le déplacement s'opére.
+> au fait, tu arrivesà manger et boire, te déplacer et t'eclairer? parce que peut etre que grace à toi on va réosudre le probleme de la faim dans le monde ainsi que les problemes energétiques non? hahah
+
+Il persiste et signe un futur banni ?
+
+--- #33 · printpage · Ven 03 Aoû 2007, 19:21 · Dark Irina [Absente]
+[Citation de: daktari le Ven 03 Aoû 2007, 18:25]
+
+> "Je comprend pas ton problème vu que moi j'arrives à bouger ? "
+
+> ha parce que commetu parviens à bouger (les bras, la tete? ) c'est donc une rgle universelle
+
+Moi j'arrive à tout faire.
+
+Ce n'est pas parceque ça mouline chez toi que c'est une règle universelle.
+
+Ah et ton impertinence, que tu crois super spirituelle j'imagine, tu peux la faire mouliner ailleurs.
+Critiquer pour faire le malin, ça ne fait rire que toi; le fond et la forme, tu connais ? Voilà pourquoi il est difficile de te prendre au sérieux...
+
+--- #33 · msg236082 · Ven 03 Aoû 2007, 19:21 · Dark Irina (Demonic Angel)
+[Citation de: daktari le Ven 03 Aoû 2007, 18:25]
+
+> "Je comprend pas ton problème vu que moi j'arrives à bouger ? "
+
+> ha parce que commetu parviens à bouger (les bras, la tete? ) c'est donc une rgle universelle
+
+Moi j'arrive à tout faire.
+
+Ce n'est pas parceque ça mouline chez toi que c'est une règle universelle.
+
+Ah et ton impertinence, que tu crois super spirituelle j'imagine, tu peux la faire mouliner ailleurs.
+Critiquer pour faire le malin, ça ne fait rire que toi; le fond et la forme, tu connais ? Voilà pourquoi il est difficile de te prendre au sérieux...
+
+--- #34 · msg236140 · Ven 03 Aoû 2007, 21:02 · gmayeur (Mokonaka)
+Ca va mieux en faisant des actions, puis actualiser. C'est ce que j'ai constaté. La V2 est bien belle, et moi qui ai fait 20 ans d'informatique, je dis que dans 1 mois maxi, tout marchera comme sur des roulettes.
+
+--- #35 · msg236187 · Ven 03 Aoû 2007, 22:22 · saveafterme (Mokonaka)
+j'allais dire la même chose !
+
+Et puis quel ... ce dak ! Si t'es capable de faire mieux, nous t'en prions
+
+--- #36 · msg236191 · Ven 03 Aoû 2007, 22:32 · William Turner (Banni ad vitam eternam)
+Je suis d'accord avec toi, mais il faudra attendre qu'il y ais moins de personnes:
+[image http://images1.hiboox.com/images/3107/3iqc2ex4.jpg]
+
+--- #37 · msg236797 · Sam 04 Aoû 2007, 20:51 · auxanne
+c'est quoi un poisson torpille?
+qq chose me dit que ca se peche pas!
+qq'un en a deja vu?
+
+--- #38 · msg236799 · Sam 04 Aoû 2007, 20:52 · Triton (The famous Shaol' Naturaliste)
+as tu simplement cherché sous google?
+
+--- #39 · msg236813 · Sam 04 Aoû 2007, 21:48 · auxanne
+c'est une raie ,
+personne en a vu j'arrive pas a mettre la main dessus!!!!
+
+--- #40 · msg236816 · Sam 04 Aoû 2007, 22:02 · Triton (The famous Shaol' Naturaliste)
+voila qui est mieux ^^
+
+ben les raies sont dans la mer. Tu les obtiendras en chassant les animaux marins (pas en pechant)
+
+--- #41 · msg236889 · Dim 05 Aoû 2007, 01:12 · Orq64 (Inahoori)
+[Citation de: Triton le Sam 04 Aoû 2007, 22:02]
+
+> voila qui est mieux ^^
+
+> ben les raies sont dans la mer. Tu les obtiendras en chassant les animaux marins (pas en pechant)
+
+Hey Triton, es-tu bien sûr de ce que tu avances ?
+
+Le poisson torpille est en effet un poisson de la famille des raies. Or, c'est avant tout un poisson et les poissons, même les plus gros, se pêchent il me semble.
+Comme je l'ai déjà signalé dans un précédent mp à Lline, lorsqu'on parle de "chasser un animal marin", on pense tout de suite à un gros mammifère style cétacé ou autre pinnipède qu'à un poisson.
+
+Donc une petite suggestion : s'il doit y avoir des "discordances" entre la famille de ces nouveaux "animaux marins" et leur mode de chasse/pêche, il me semble assez important d'informer les joueurs de quels animaux il faut chasser et lesquels on doit pêcher...
+
+Sur ce, bonne nuit à tous
+
+--- #42 · msg236894 · Dim 05 Aoû 2007, 01:16 · Lline (Bibliothécaire)
+Les animaux demandés en objectifs sont du type chasse, donc obtenus en chassant, pas en pêchant.
+Que ce soient des animaux terrestres, des crustacés, des poissons ou des mammifères marins
+Pour les animaux marins, ils peuvent être chassés soit en mer, soit sur 2 cases spéciales sur la plage, si l'on dispose d'équipement de chasse adéquat...
+
+--- #43 · msg236903 · Dim 05 Aoû 2007, 01:21 · Orq64 (Inahoori)
+Merci Lline de cet éclaircissement qui me semblait nécessaire.
+
+Reçu 5/5 et pour toi 20/20 comme toujours pour ta promptitude et ta délicatesse
+
+--- #44 · msg236912 · Dim 05 Aoû 2007, 01:26 · Lline (Bibliothécaire)
+De rien et merci
+
+(j'espère juste avoir pas dit trop de bêtises mais je crois pas... le cas échéant je vous en informerais )
+
+--- #45 · msg237996 · Lun 06 Aoû 2007, 16:15 · visiteur (Shaolanom)
+bonjour
+j'ai pu constaté a plusieurs reprise que j'avais plus de difficulté a me connecter a mon compte lorsqu'il y avait au alentours de 400 utilisateurs en ligne que lorsqu'il y avait plus de 2000 utilisateurs déjà connecte
+(s'est drôle)
+
+difficile d'avaler la pilule quand pour minuit je suis dans mon campement et qu'à la maj je me retrouve avec seulement 30 de fatigue au lieu des 100 prévus sniff (heureusement que cela ne m'arrive pas tous les jours sinon je ne rentrerais même plus au camp
+en attendant que ces petits problèmes soient résolu je tiens a remercier pour le travail déjà mener pour supprimer la multitude de bug connu sur la version d'essais
+
+--- #46 · msg238000 · Lun 06 Aoû 2007, 16:20 · Lline (Bibliothécaire)
+Pour les 30 de fatigue méfie-toi, quand il pleut à la MAJ, ça prend toujours plus longtemps pour remettre l'énergie à 100%, c'était déjà le cas sur la V1
+
+--- #47 · msg238043 · Lun 06 Aoû 2007, 17:40 · SEUL (Mokonaka)
+[Citation de: visiteur le Lun 06 Aoû 2007, 16:15]
+
+> j'ai pu constaté a plusieurs reprise que j'avais plus de difficulté a me connecter a mon compte lorsqu'il y avait au alentours de 400 utilisateurs en ligne que lorsqu'il y avait plus de 2000 utilisateurs déjà connecte
+> (s'est drôle)
+
+J ai constaté cela aussi. C'est vraiment étrange.
+
+--- #48 · msg238072 · Lun 06 Aoû 2007, 18:19 · visiteur (Shaolanom)
+[Citation de: Lline le Lun 06 Aoû 2007, 16:20]
+
+> Pour les 30 de fatigue méfie-toi, quand il pleut à la MAJ, ça prend toujours plus longtemps pour remettre l'énergie à 100%, c'était déjà le cas sur la V1
+
+> dans mon cas je suis rester dans mon camps toute la nuit
+> a 1 heure du matin rien n'avait changer
+> a 2heure du matin idem
+> bref le jeu s'est déroulé normalement après la maj de minuit sans jamais retrouver les points de fatigue perdu
+
+--- #49 · msg239659 · Mer 08 Aoû 2007, 17:00 · ficelle77
+:mad:je suis un peu dégoutée de ne trouver que maintenant une explication sur la distribution des points d'aptitude.
+J'ai tout fait au pif puisque dans la précédente version il n'y avait pas d'aide ni d'explications sur le déblocage de nouvelles aptitudes, et je me retrouve sans certaines, alors que dans la V1 elles étaient complètes (en particulier bûcheronnage et excavation) ; je sais que je ne suis pas la seule dans ce cas...
+
+Y a-t-il quelque chose à faire
+
+--- #50 · msg239661 · Mer 08 Aoû 2007, 17:02 · chrisfsa (Grand Chasseur d'Inaho)
+Je ne voudrais pas te décourager, mais je pense que la réponse est non, malheureusement... Enfin, tu peux toujours envoyer un mail à Omegames, ils seront je pense plus à même de te répondre que moi
+
+--- #51 · msg239669 · Mer 08 Aoû 2007, 17:10 · TetacK (Mokonaka)
+[Citation de: ficelle77 le Mer 08 Aoû 2007, 17:00]
+
+> :mad:je suis un peu dégoutée de ne trouver que maintenant une explication sur la distribution des points d'aptitude.
+> J'ai tout fait au pif puisque dans la précédente version il n'y avait pas d'aide ni d'explications sur le déblocage de nouvelles aptitudes, et je me retrouve sans certaines, alors que dans la V1 elles étaient complètes (en particulier bûcheronnage et excavation) ; je sais que je ne suis pas la seule dans ce cas...
+
+> Y a-t-il quelque chose à faire
+
+ben se ronger les ongles, raler, ... malheureusement j'ai debuté comme toi et j'ai (plus rapidement) trouvé les schéma sur le Fofo ... !
+
+--- #52 · msg239672 · Mer 08 Aoû 2007, 17:12 · olivette (Inahoderi)
+[Citation de: ficelle77 le Mer 08 Aoû 2007, 17:00]
+
+> :mad:je suis un peu dégoutée de ne trouver que maintenant une explication sur la distribution des points d'aptitude.
+> J'ai tout fait au pif puisque dans la précédente version il n'y avait pas d'aide ni d'explications sur le déblocage de nouvelles aptitudes, et je me retrouve sans certaines, alors que dans la V1 elles étaient complètes (en particulier bûcheronnage et excavation) ; je sais que je ne suis pas la seule dans ce cas...
+
+> Y a-t-il quelque chose à faire
+
+Que maintenant
+l'arbre des aptitudes a été mis sur le forum le jour de la sortie de la V2.. donc ça fait plusieurs jours.. ou alors j'ai mal compris ta remarque
+je pense qu'une fois que tu as mis tes points tu ne peux pas les changer...
+
+--- #53 · msg239867 · Mer 08 Aoû 2007, 19:53 · hppavillon (Inahoderi)
+[Citation de: ficelle77 le Mer 08 Aoû 2007, 17:00]
+
+> :mad:je suis un peu dégoutée de ne trouver que maintenant une explication sur la distribution des points d'aptitude.
+> J'ai tout fait au pif puisque dans la précédente version il n'y avait pas d'aide ni d'explications sur le déblocage de nouvelles aptitudes, et je me retrouve sans certaines, alors que dans la V1 elles étaient complètes (en particulier bûcheronnage et excavation) ; je sais que je ne suis pas la seule dans ce cas...
+
+> Y a-t-il quelque chose à faire
+
+Oui : lors de tes prochains passages de niveau, tu pourras affecter de nouveaux points de compétence en t'inspirant de l'aide qui est maintenant disponible.
+
+--- #54 · msg240069 · Jeu 09 Aoû 2007, 00:03 · mrpiens (Inahoori)
+Hello
+
+Un petit passage pour dire que j'ai le même prob que ficelle77 cad que j'ai distribué (comme un abruti) mes points de compétences comme je le pensais sans lire le nouvel arbre. Je sais c'est ma faute J'ai voulu aller trop vite sans prendre le temps de lire le forum....grrrrr c'est pas bien ça
+
+S’il existe un moyen de revenir en arrière, ça serait génial !! sinon il reste plus qu'à faire comme hppavillon le dit : en profiter pour bien répartir les points au prochain niveau maintenant qu'on a "tous" lu le nouvel arbre d'aptitudes
+
+Bon courage ficelle77 et bonne chance sur la V2 à tous
+
+PS : merci pr cette nouvelle version, qui après les prob de lenteur "à devenir fou" lol, semble être super !
+
+--- #55 · msg240108 · Jeu 09 Aoû 2007, 00:37 · rapadonf (Major Geek)
+c'est triste pour toi, tu aurai du lire le message en page d'acccueil qui comporte un lien vers l'arbre des aptitudes
+
+je crois que tu n'as plus qu'à passer des niveaux pour gagner de nouveau points
+
+je me doutait bien que la redistribution des points ferait des déçus
+
+aller courage et bon jeu à toi quand même
+
+--- #56 · msg240639 · Jeu 09 Aoû 2007, 22:30 · Hox
+Désolé de casser l’ambiance mais ce jeu est devenu n’importe quoi, étant actif min 5 connexion min par jour, avec la nouvelle version je passe mon temps a prendre ma douche et a boire de l’eau, alors que 6 actions auparavant me permettais de d’être propre et étanché dans la nouvelle version l’indice saleté et soif descende comme une flèche et nous prenne tout nos action au détriment des collecte et autres action ca fait 3 jours que je ne fait que ca.
+Vous auriez du laissez les 2 versions distincte l’une de l’autre.
+
+Je suis niv 35 et je crois que si ca continue je vais abandonné ou donner mon compte
+
+--- #57 · msg240651 · Jeu 09 Aoû 2007, 22:47 · Evolena (Phi-Karaho)
+Ah, j'avais l'impression que la faim baissait deux fois moins vite qu'avant, le reste ne diminue ni plus ni moins qu'en v1.
+
+Prenons un personnage qui ne se lave pas, au bout de 2 jours il perdra 1 point de vie toutes les deux heures, ce qui se compense donc en mangeant... 12 poissons ou 6 viandes par jour (on oublie la perte d'hygiène puisqu'on est déjà repoussant), ce qui de plus nourrit dans le même temps de 24 ou 30 points, soit autant ou plus que la perte de faim quotidienne. Il ne reste donc plus qu'à boire à hauteur de 24 points par jour, 19 maximum donc puisqu'on peut boire au campement. Sinon, la nuit au campement et 24 fruits font aussi l'affaire, même plus besoin de boire !
+
+Si je compte mettons deux actions pour se procurer la nourriture (et encore, avec des filets/pièges, ça ne prend même pas d'énergie !), il reste donc 4 actions pour boire, ce qui doit bien suffire pour moins de 20%. Pour l'option fruits, en 6 actions ça doit aussi en moyenne être suffisant.
+Bref, 6 actions par jour pour se maintenir en bonne santé, rassassié et désaltéré, mais ccrade, ça suffit amplement !
+
+Ah, bien sur, c'est sans compter les maladies et les mauvaises rencontres... pour les premières, mieux vaut attendre qu'elles passent avant de remonter les barres, etr ne se préoccuper que de stabiliser sa santé. Pour les secondes, il faut juste un peu plu de poisson/viande... donc relever un peu plus de pièges qu'un par jour ^^
+
+Et sinon, en partant d'un état parfait, il doit falloir quelque chose comme... (2 jours sans perte de PV... puis 2 jours en perdant 1 toutes les 2h, ça fait 24PV en 4 jours... puis 3,5 PV par heure, sur les 75 environ qui restent, ça fait encore 20h...) un peu moins de 5 jours pour tomber dans le coma. Donc, en ne se souciant aucunement de sa santé/faim.soif/hygiène, hors maladies et blessures, un coma touts les deux jours et demi.
+
+C'est vraiment si difficile que ça à gérer ?
+
+--- #58 · msg240741 · Ven 10 Aoû 2007, 01:49 · xen (Inahoori)
+[Citation de: Evolena le Jeu 09 Aoû 2007, 22:47]
+
+> C'est vraiment si difficile que ça à gérer ?
+
+Surtout pour un niv35 ...
+
+--- #59 · msg240761 · Ven 10 Aoû 2007, 07:45 · TetacK (Mokonaka)
+c'est bien gentil les pieges mais faut il encore les construire !
+ilest vrai que ce n'est pas difficile de survivre, mais cela prend effectivement plus de temps que dans la V1 !!!
+
+--- #60 · msg240779 · Ven 10 Aoû 2007, 08:35 · Evolena (Phi-Karaho)
+Un collet suffit pour obtenir 6 viandes par jour, et ce n'est pas si couteux que cela, il ne faut pas abuser. Les filets, c'est plus couteux, je conçois.
+
+--- #61 · msg240827 · Ven 10 Aoû 2007, 10:09 · Jack Sparrow (ComMODOre grillé d'Inaho)
+Après la V2 n'est pas là non plus pour rendre le jeu plus facile, il y avait des incohérences dans la V1 qui rendait notre survivant quasi immortel malgré qu'il soit, sale, assoiffé et affamé, tout ça a été un peu réajusté pour que ces caractéristiques aient une incidence, sinon autant les supprimer
+
+--- #62 · msg243014 · Lun 13 Aoû 2007, 19:33 · louan
+Kikou, le monde (perdu ??) j'ais juste un tite question : comment faire pour envoyer un message à quelqu'un qui n'ait pas dans mes "amis" ?? je suis une quiche ou une grue au choix, oui, je sais...je précise, que je connait le pseudo de la dite personne...
+
+--- #63 · msg243016 · Lun 13 Aoû 2007, 19:34 · Triton (The famous Shaol' Naturaliste)
+c'est tout simple: il n'y a pas moyen (soit dit en passant c'est pas vraiment l'endroit pour poser ce genre de questions)
+
+--- #64 · msg247278 · Dim 19 Aoû 2007, 20:00 · nilo71 (Shaolanom)
+merci
+
+--- #65 · msg247973 · Lun 20 Aoû 2007, 17:31 · papablouz
+bonjour a tous quelqun peut me dire ou trouve le poisson torpille merci d avance
+
+--- #66 · msg247978 · Lun 20 Aoû 2007, 17:32 · erratum (Shaolanom)
+[Citation de: papablouz le Lun 20 Aoû 2007, 17:31]
+
+> bonjour a tous quelqun peut me dire ou trouve le poisson torpille merci d avance
+
+Hello va voir dans le bestiaire de ton île. Il y a un lien en haut de cette page. Si tu ne le vois il faut que tu appuies sur la petite croix tout en haut à droite, ça va dérouler l'en-tête.
+
+Bonne recherche.
+
+edit : correction fautes ortograf !!!
+
+--- #67 · msg247980 · Lun 20 Aoû 2007, 17:33 · Soliante (The Orange Modotte)
+Consulte le bestiaire de ton île
+
+(Les liens ici [http://forum.650km.com/index.php?topic=12317.0] ou écris en gros dans l'en-tête du forum)
+
+--- #68 · msg277286 · Ven 21 Sep 2007, 10:46 · Vend dredi
+[Citation de: Evolena le Jeu 09 Aoû 2007, 22:47]
+
+> C'est vraiment si difficile que ça à gérer ?
+
+Ca l'est même moin que ce que tu dit je trouve...
+
+La douche te permet de remonter a un certain % tout les jours, dans mon cas 20%, ça éconosime quelques créneaux de deux heures ou on ne perdra pas de santé.
+Pour la soif perso j'ai toujours largement assez de bouteilles pour ne pas avoir a depenser d'energie a boire, pourtant je ne recherche jamais d'artefacts (a par pendant la brocante, et parfois sur ruines).
+
+Au final il y a juste a manger 1 poisson toutes les deux heures ou une viande toutes les quatres heures, même moins du fait de la douche.
+Un simple colet posé au campement suffit au final.
+
+Donc perso la gestion des jauges ne me demande pour ainsi dire rien, ce qui demande plus de dépenses c'est les betes un peu costaudes, l'equipement a refaire de temps en temps, surtout les armes, et les maladies qui parfois sont assez virulentes quand même.
+Une fois j'étais a l'autre bout de la carte (mon campement est au milieu) et je n'avais plus d'armes, une veste cassée, et pas de quoi en faire une arme potable. J'ai voulu rentrer au campement avec une simple sagaie bah ça a pas manqué je suis tomber dans le coma 3 cases plus loin, avec 100% de santé au début du combat.
+
+--- #69 · msg296660 · Ven 19 Oct 2007, 23:21 · waviou1 (Melanahnis)
+bravo a toute l'équipe, pour la v2 qui est formidable, seul point noir, je suis trop prssé que les ruines ouvrent car j'aimerais bien pouvoir aller y faire un tour facon suicide jusqu'a me prendre un ours en pleine face(au niveau 20 avec une pauvre hache sa pardonne pas).
+
+--- #70 · msg300581 · Sam 27 Oct 2007, 06:31 · selenim
+même chose, bravo pour le boulot abattu... juste une chose : je suis quand même étonné de ne plus pouvoir ramasser de feuilles d'arbres en forêt ! (c'est pourtant là qu'il y en a le plus, non ??!!)
+
+Edit by Soliante : Il s'agit d'un bug en cours de résolution.
+(Voir ici, dans la section bug [http://forum.650km.com/index.php?topic=17006.0] pour plus d'informations.)
+
+--- #71 · msg322226 · Jeu 22 Nov 2007, 17:57 · professorX (Cortex de l'archipel)
+youpla boom
+
+Tourix&Profx
+
+--- #72 · msg323559 · Ven 23 Nov 2007, 22:40 · Ayana (Phi-Karaho)
+Un bateau magique est donc apparu sur la grande carte, suite à la news.
+
+Je vais pouvoir troquer mon malheureux point d'aventure
+
+--- #73 · msg323587 · Ven 23 Nov 2007, 23:01 · sebllorente (Melanahbrico)
+Ben avec 1 point, ça va être dur d'avoir quelquechose, car il est pas tendre en affaire le tatoué !!!!!!!!!!!
+
+Je ferais pas mieux, j'ai 3 pts !!!
+
+--- #74 · printpage · Sam 08 Déc 2007, 08:21 · larm229
+quand je vois que beaucoup rale parcequ'ils ont attribué leurs aptitude n'importe comment ca me sidére
+il faut réfléchir et attribuer les points ou l'on veut et pas attendre qu'on nous dise ou les mettre chacun privilége ce qu'il préfere...;
+faut apprendre a prendre ses responsabilité et assumé ses choix
+
+--- #75 · printpage · Sam 08 Déc 2007, 16:49 · hppavillon
+[Citation de: larm229 le Sam 08 Déc 2007, 08:21]
+
+> quand je vois que beaucoup rale parcequ'ils ont attribué leurs aptitude n'importe comment ca me sidére
+> il faut réfléchir et attribuer les points ou l'on veut et pas attendre qu'on nous dise ou les mettre chacun privilége ce qu'il préfere...;
+> faut apprendre a prendre ses responsabilité et assumé ses choix
+
+C'est bien de s'exprimer ! Ca va ? tu te sens mieux ???
+
+--- #76 · printpage · Jeu 13 Déc 2007, 10:27 · WarriorM
+Trop bien cette news sur Haka : le sac de plantes ! Il viendrait des ruines cet inconnu... lol
+En tout cas, très bonne idée des dévs ! Merci
+
+--- #77 · printpage · Jeu 13 Déc 2007, 10:56 · PIQUACHOU
+Très bonne idée, cette nouveauté chez le tatoué, en plus l'image est trop sympa !!! :angel:
+
+--- #78 · printpage · Jeu 13 Déc 2007, 11:16 · PhilouZ
+/me se demande pourquoi on montre les images des nouveautés dans les news...
+:rolleyes: :/
+
+Qu'en pensez vous ?
+Vous ne préfèreriez pas ne pas vraiment savoir ce que c'est et trouver par vous même ?
+
+--- #79 · printpage · Jeu 13 Déc 2007, 11:22 · Lunenoire
+Je suis assez étonnée en effet que l'on aie nommé et montré la nouveauté....mais je l'avais vu hier soir donc j'ai pas eu l'effet...zut ils ont gâché la surprise....
+
+--- #80 · printpage · Jeu 13 Déc 2007, 11:23 · loulou2110
+Si, mille fois si !!
+Chuis tout à fait d'accord avec toi PhilouZ, on a cas fonder le CDCQNVPVI (le Club De Ceux Qui Ne Veulent Pas Voir les Images) Allez, tous avec nous!!! :D
+
+--- #81 · printpage · Jeu 13 Déc 2007, 11:23 · Gzu27
+Que le joueur aura envie de savoir à l'avance pour voir après s'il dépense de l'énergie pour aller chez Haka ou pas. C'est un joueur, c'est normal.
+
+Que la décision reviens à ceux (et à celles s'il y a des femmes) qui font le déroulement de l'histoire parce que la majorité des joueurs auront une tendance à se faciliter la survie ;) Qu'il faut nous contraindre un peu =) (HaaAAaa faut faire nous MAL !)
+
+(Que ceci n'est qu'un avis perso parmis tant d'autres)
+
+Edit : et qu'après relecture, je me dis que je deviens pas trop pire en langue de bois et que j'aurais du entamer une carrière de politique :lol:
+
+--- #82 · printpage · Jeu 13 Déc 2007, 11:29 · Jack Sparrow
+Disons que là il s'agit de quelque chose que l'on trouve dès que l'on se rend à la pirogue d'Haka donc si l'image n'est pas montrée dans la news on a la découverte 2 minutes plus tard une fois sur place, je ne pense pas que ça gâche la surprise.
+
+Lorsqu'il s'agit de nouveaux artefacts trouvables au hasard des déplacements sur l'île juste le temps d'un week end là je trouve important de flooter l'objet comme c'est fait jusqu'à maintenant histoire d'avoir la surprise en tombant dessus. Même si c'est frustrant pour ceux qui ne trouvent pas l'artefact.
+
+Pour les livres je suis partagé mais je pense au final qu'étant donné que la liste des livres présents sur l'île a été révélé c'est peut être plus stratégique de dire quels sont les nouveaux livres, quoi que c'est bien plus agréable de juste savoir qu'il y a un nouveau livre et de découvrir lequel en tombant dessus :/
+OUi j'suis pas clair, c'est normal j'arrive pas trop à savoir :/
+Allez disons que pour les livres nouveau nouveau (qui ne sortent pas des ruines) je préfèrerai ne pas savoir de quel type de livre il s'agit pour le découvrir, quitte à la rendre public au bout de 15 jours dans le topic liste des livres. Pour ceux qui sortent des ruines il vaut mieux effectivement préciser lequel il s'agit histoire que ceux qui l'ont déjà ne tournent pas sans cesse dans le vent :)
+
+--- #83 · printpage · Jeu 13 Déc 2007, 11:33 · Gzu27
+D'un autre côté et d'un point de vue purement RP, il n'y a aucune raison qu'un personnage (et donc son joueur) sache ce qu'il risque de trouver à l'avance. Que ce soit artefact, livre, étal d'Haka, animaux, etc.
+
+--- #84 · printpage · Jeu 13 Déc 2007, 11:34 · PhilouZ
+C'est bien ce que je pensais. On est donc bien d'accord que garder un principe de nouveautés (quitte à vous révéler ensuite ce que le weekend apportait) est quelquechose d'important au jeu.
+
+Merci de vos différents avis, on en tiendra compte. ;)
+
+Bon jeu et bonne chasse aux PA. ^^
+
+--- #85 · printpage · Jeu 13 Déc 2007, 11:38 · Angie
+en meme temps tu n'a eu que 4 réponses phil :/
+
+meme si je pense que c'est un peu l'avis de tout le monde ^^
+
+--- #86 · printpage · Jeu 13 Déc 2007, 11:55 · Orq64
+Eh bien moi, désolé, mais je vais nager à contre-courant.
+
+En effet, si les plantes sont la nouveauté d'Haka (rien ne garantit que ce soit ça, après tout ?), c'est une excellente nouvelle bien évidemment, en particulier pour ceux qui sont actuellement bloqués par un objectif de fabrication qui en nécessite.
+Mais ce n'est pas le cas de tout le monde, pas le mien en tout cas.
+Aussi, je ne vais pas me précipiter à la pirogue, juste pour savoir tout sur cette nouveauté, d'autant plus que l'on ne connaît pas les coûts pour l'obtenir. Peut-être me manquerait-il des points d'aventure ?!
+
+Moralité : Toujours en admettant que la nouveauté soit les plantes, ça m'arrange plutôt de le savoir.
+
+--- #87 · printpage · Jeu 13 Déc 2007, 12:00 · PhilouZ
+Quand c'est une news pour expliquer la résolution de quelquechose de buguant ou génant, il est normal de communiquer dessus voir de montrer l'image. Pourquoi pas.
+
+En gros voilà ma pensée, montrer les images des livres éxixtants des ruines pas encore redéployé, les image d'un objet résolvant un soucis etc... pas de problème.
+
+Mais quand on créé un nouvel artefact ou bien qu'un nouveau livre apparait, je ne pense pas qu'il soit bon de vous montrer ce que c'est, ça gache la découverte de savoir que le livre de couture 13 sort en même temps que le manuel du point de croix 4. Bon ok du coup tu peux envisager faire des napperons pour ta table basse et partir à la recherche de ce que ça peut apporter mais je pense que c'est dommage d'en savoir trop.
+
+/me se rappelle l'époque où il criait de joie les poings en l'air après avoir trouvé un livre qu'il ne connaissait pas.
+
+Pour moi, le plaisir de la découverte doit être primordial. Enfin c'est mon avis. :)
+
+--- #88 · printpage · Jeu 13 Déc 2007, 12:17 · larm229
+MOI NON , je trouve que c'est super de dire et demontrer ce que les devs nous permettent et nous montre combien ils sont a notre écoute
+pour ce qui est de chez haka il est évident que dire ce qui si trouve ou non n'a que peu d'importance du moment ou l'on sait qu'il y a des nouveautés chez lui....
+mais pour ce qui est des nouveautés sur l'ile ... chut
+mais a la fin du week end il faudrait nous le dire...;
+
+euuh... juste une question, c'est disponible dés maintenant parceque j'ai trouvé quelque chose de sympa meme si c'est pas énorme
+
+--- #89 · printpage · Jeu 13 Déc 2007, 13:06 · Maddi
+100%
+D'accord avec Loulou
+
+C'est mieux de garder du mystere ^^
+(Meme si apres on triche par MP pour savoir de quoi il s'agit :-[ )
+
+--- #90 · printpage · Jeu 13 Déc 2007, 13:09 · Zeery
+D'accord avec Phil aussi, j'aime les surprises et dévoiler 15 jours après histoire de savoir ce qu'on a raté si on l'a raté c'est une bonne idée.
+
+--- #91 · printpage · Jeu 13 Déc 2007, 13:16 · caCtus
+[Citation de: PhilouZ le Jeu 13 Déc 2007, 12:00]
+
+> /me se rappelle l'époque où il criait de joie les poings en l'air après avoir trouvé un livre qu'il ne connaissait pas.
+
+*n'a pas vraiment connu une époque telle que celle-ci* :/
+("T'avais qu'à arriver avant." n'est pas, selon moi, une bonne réponse. :P)
+
+[Citer]
+
+> Pour moi, le plaisir de la découverte doit être primordial. Enfin c'est mon avis. :)
+
+De mon point de vue, c'est le but du jeu...
+Monter au niveau 100 n'est pas ce qui m'intéresse, même si en ce moment je joue en suivant mes objectifs. Mais me dire "Chouette, un nouveau livre qui va sûrement m'aider à passer mon niveau, je pars à sa recherche!" est moins cool qu'un "Oh, un livre! *va voir ce que c'est et à quoi il sert* Super, ça va m'aider à aller plus vite!". (Si², y'a nuance. ;))
+
+--- #92 · printpage · Jeu 13 Déc 2007, 13:44 · Marsue51
+Moi je suis à mi-chemin (enfin je crois).
+
+Je trouve aussi que l'effet de surprise est important ! On est encore plus content quand on découvre l'objet une fois trouvé que si c'était annoncé avant.
+
+Par contre, ce qui est gênant c'est quand on ne trouve pas l'objet en question.
+
+A force on ne sait plus quels sont les nouveaux artefacts, et quels sont les anciens !
+
+Tiens ça me penser à ça : http://forum.650km.com/index.php?topic=18342.msg319151#msg319151
+
+@Philouz : Est-ce toujours OK ou est-ce que finalement ce serait trop compliqué ?
+
+--- #93 · printpage · Jeu 13 Déc 2007, 13:51 · zazaboum
+[Citation de: PhilouZ le Jeu 13 Déc 2007, 11:16]
+
+> /me Vous ne préfèreriez pas ne pas vraiment savoir ce que c'est et trouver par vous même ?
+
+OUI :P
+
+--- #94 · printpage · Jeu 13 Déc 2007, 13:59 · PhilouZ
+Je suis justement en train debosser là dessus Marsue. ;)
+
+Je vous prépare avec les modos un joli document que je mettrais à jour régulièrement.
+
+--- #95 · printpage · Jeu 13 Déc 2007, 14:07 · Bigbentem
+Merci Myster PhilouZ ;)
+
+Juste parce que je suis un peu casse .... ( :-[) serrait-il possible me mettre à jours la liste des livre trouvable dans la poste que tu as fais... j'y perd un peu mon latin, j'irais pour la fine bouche peut-être jusqu'à demander qu'il soient dans le même ordre que dans le jeux si j'osais (Ha j'ai osé :D )
+
+--- #96 · printpage · Jeu 13 Déc 2007, 14:37 · PhilouZ
+livres ajoutés mais non l'ordre ne sera pas changé car l'ordre d'affichage des ruines est leur ordre d'apparition sur le jeu, entre le tutoriel et l'ajout des nouveaux livres.
+
+Je ne me baserais pas sur l'affichage ingame pour le coup, faut pas pousser mémé dans les orties. :evil:
+
+--- #97 · printpage · Jeu 13 Déc 2007, 14:55 · Bigbentem
+Je rigolais Philouz, je rigolais :mdr: :mdr:
+
+Merci t'es un chef ;)
+
+--- #98 · printpage · Jeu 13 Déc 2007, 19:10 · Marsue51
+Cool ! :D Je sents que ça va être encore mieux qu'on ne l'espérait !
+
+--- #99 · printpage · Jeu 13 Déc 2007, 23:01 · rapadonf
+c'est exactement le cas
+
+--- #100 · msg319699 · Dim 18 Nov 2007, 23:33 · acl (Inahoderi)
+Un grand bravo à toute l'équipe de développement pour ce jeu magnifique
+On y devient très rapidement accro
+
+Je connais peu de gens qui viendraient comme vous travailler le week-end comme vous le faites
+pour réparer les bugs du jeu
+(dans mon boulot si on doit revenir le samedi, on entend plutot les gens se plaindre!!!)
+Alors un grand merci pour tous les efforts que vous faites
+Bravo et encore merci!!!
+
+--- #100 · msg341109 · Jeu 13 Déc 2007, 23:08 · Lline (Bibliothécaire)
+Je sais que j'arrive après la bataille mais moi les images dans les news ça me casse une très grande partie de l'effet de surprise aussi
+Si on veut quand même mettre des images pour faire joli, je serais plus pour que Phil fasse une image "livre" avec un gros ? dessus, genre attention y'a un nouveau livre mais à vous de trouver lequel... Idem pour les nouveaux artefacts, un truc tout flou avec un ? dessus... qu'on ne sache pas par avance ce que ça va être...
+
+--- #101 · msg322225 · Jeu 22 Nov 2007, 17:57 · professorX (Cortex de l'archipel)
+youpla boom
+
+Tourix&Profx
+
+--- #101 · msg341338 · Ven 14 Déc 2007, 07:26 · bern1515 (Shaolanom)
+Voilà une idée qui me plait aussi, garder le plus de mystère possible!
+
+Comme il nous estimpossible de ne pas lire les news, sinon on rate les WE spéciaux, autant qu'elles soient le plus floues possible!
+
+--- #102 · msg323803 · Sam 24 Nov 2007, 12:10 · alexandra
+Bonjour à toute l'équipe de 650km,
+
+Je tenais à vous remercier et vous féliciter ce que vous avez créé.
+
+L'interface est sympa comme elle est actuellement, et très pratique les icônes en haut.
+Vous faites très bien vivre le site, on ne s'ennuie jamais car il y a toujours de nouvelles idées pour nous coller à l'écran.
+Petit clin d'oeil au nouveau mini jeu: lequel d'entre vous fait une allergie chronique aux pigeons et aux lapins En tout cas je suis nase à ce truc j'ai fait 3343eme honteux! .
+
+Voilà ce petit message pour vous féliciter de tout le travail abattu pour nos petites joies de vivre
+
+Bises à tous
+
+--- #102 · msg341811 · Ven 14 Déc 2007, 19:21 · Nickym
+Vive le mystère +1
+
+--- #103 · msg325282 · Lun 26 Nov 2007, 15:10 · Looping [Absent] (Evil Moderator)
+Etrangement je n'ai jamais posté dans ce topic, mais là, je ne pouvais pas laisser passer l'occasion (ceux qui doivent comprendre comprendront). En un seul mot:
+
+MERCI
+
+--- #103 · msg342935 · Dim 16 Déc 2007, 11:19 · PIQUACHOU (Shaolanana)
+J'ai remarqué que l'onglet "chat" a disparu, il est devenu invisible
+
+--- #104 · msg325290 · Lun 26 Nov 2007, 15:22 · nouf59 (Shaolanana)
+Je profite de ce topic pour remercier toute l'équipe de 650km pour leur écoute !
+J'ai récolté 2 objectifs irréalisables et en à peine 24h à chaque fois, ils ont résolu le problème
+
+Merci encore pour le plaisir que vous nous donnez !
+
+--- #104 · msg342944 · Dim 16 Déc 2007, 11:30 · Marsue51 (Moko Miss Archipel)
+Moi je l'ai toujours. (entre forum et options)
+
+--- #105 · msg326341 · Mar 27 Nov 2007, 17:34 · lucille28 (Shaolanana)
+moi aussi j'aime bien ce jeu.. au debut...c'etait plus au moins facile..et maintenant que je suis au niveau4 je trouve qu'il complique drolement vite.. en enfin bref..ce n'est pas cela qui va m'empecher de continuer.. ..il est tres original..ce qui fait qu'il soit special et extraordinaire...
+
+--- #105 · msg343081 · Dim 16 Déc 2007, 14:56 · PIQUACHOU (Shaolanana)
+[image http://img90.imageshack.us/img90/8712/chathj9.jpg]
+Voila ce que j'ai depuis ce matin, si cela peut aider bon jeu a tous ,( par contre si je clique dessus j'arrive tout de meme sur le chat)
+
+--- #106 · msg326398 · Mar 27 Nov 2007, 18:42 · Angelstar (Grand stratéguerre de l'archipel)
+c'est très gentil lucille28
+il faut savoir que le jeu tend à devenir plus facile et donc permettre aux joueurs d'augmenter dans les niveaux plus vite (c'est notre objectif principal).
+
+--- #106 · msg343270 · Dim 16 Déc 2007, 19:16 · Marsue51 (Moko Miss Archipel)
+Ah oui en effet ! Y'a comme un blanc !
+
+Juste des fois que, tu as essayé de tout fermer, et de supprimer tes cookies ?
+
+--- #107 · msg327766 · Jeu 29 Nov 2007, 12:41 · jarez
+Bonjour,
+Autant je sais écrire des critiques, autant je sais reconnaitre du bon boulot.
+Félicitations ! le jeu est super, le timeframe est bon, le scénario est bon, des découvertes à chaque clic, le sujet est infini pour l'avenir.
+Ca donne envie et je n'hésiterai pas à souscrire des allopass pour vous amenez un minimum de rémunération.
+Bravo !
+
+--- #107 · msg364470 · Jeu 10 Jan 2008, 16:28 · Triton (The famous Shaol' Naturaliste)
+non!? vous avez vu ça?
+sisi regardez mieux...dans les minijeux
+
+woaw
+merchi les dev
+
+terrrible....j'ai eu 200 ....(héhé surprise )
+
+--- #108 · msg341422 · Ven 14 Déc 2007, 10:02 · titejuliette (Shaolanana)
+Un grand merci pour le boulot que vous faites. Ce jeu est super et malgré les lenteurs, bugs, galères, je suis restée à attendre patiemment que tout rentre dans l'ordre.
+
+Passez de bonnes fêtes de fin d'année
+
+--- #108 · msg364485 · Jeu 10 Jan 2008, 16:34 · Bab83 (Shaolanom)
+Excellent
+
+Bravos les dev !!
+
+--- #109 · msg341665 · Ven 14 Déc 2007, 15:43 · tigroo (Mokonaka)
+Thanks à toute l'équipe et ses membres -depuis le début ou pas- pour ce jeu qui tient drôlement bien la route, le seul casual game qui me retient -normal j'ai échoué sur une île- depuis presque le début du jeu.
+
+Oui je suis inscrit depuis février 2006 environ et le temps est passé vite mais le jeu est meilleur chaque mois, si on devait vous decerner un prix, ce serait le prix Pulitzer des jeux sur le net!
+
+Un grand bravo, que vos efforts soient récompensés et bonne fête de fin d'année!
+
+PS: Un petit SMS pour vous
+
+--- #109 · msg364488 · Jeu 10 Jan 2008, 16:37 · BABETTE94550 (Inahoderi)
+ET en plus j'ai eue mes sachets de the pour parrainage
+
+merci et à toute l'équipe
+
+--- #110 · printpage · Jeu 10 Jan 2008, 17:00 · Looping [Absent]
+En tous cas la stèle va faire plaisir aux chasseurs de glu ;)
+
+--- #110 · msg356130 · Mer 02 Jan 2008, 15:18 · Uzagie (Mokonahiné)
+Omegames, je t'aime !!!!
+
+MERCI POUR TOUT !!!!!! QUEL JEU GENIAL !!!! MERCI ET BRAVO AUX CREATEURS, ADMINISTRATEURS, MODERATEURS !!!!!!!!!!!!!
+SINCEREMENT, POUR MOI 650KM ET SON EQUIPE, CE SONT LES N°1 !!!
+
+VIVE 650KM !!!!
+
+--- #110 · msg364523 · Jeu 10 Jan 2008, 17:00 · Looping (Evil Moderator)
+En tous cas la stèle va faire plaisir aux chasseurs de glu
+
+--- #111 · msg357572 · Jeu 03 Jan 2008, 21:21 · Hawks (Mokonaka)
+Franchement, ce jeu est énorme
+Un concept super, tout le temps en évolution, avec un graphisme particulier extra
+Ce que je préfère le plus moi, c'est quand on reçoit un message du grand manitou
+Preuve que y'a des gens derrière, que sa bouge , avec tout ces event, c'est magnifique ^^
+Alors continuez comme sa, j'espère que ce jeu durera aussi longtemps que euuuhhh , la vie d'un Fénix ? x) (whoua la comparaison qui tue xD, on a jamais fait mieux )
+Zetes les meilleurs et encore bravo ^^
+
+--- #111 · msg364524 · Jeu 10 Jan 2008, 17:01 · PhilouZ (Modo de Noël et Graphiste de 650km, 1 averto pour flood)
+Tu m'étonnes, la stèle elle est cool
+
+--- #112 · msg364207 · Jeu 10 Jan 2008, 12:23 · Seven (Melanahbrico)
+Des mini events avec des enigmes maintenant?!
+
+mais où va-t-on???
+je sais : au 7ème ciel !!!!
+
+encore merci!!! trop cool ce jeu!
+j'adore le jeu!!! j'adore les dev!!!! j'adore les modo !!!
+(j'adore pas les sushis)
+je vous adore tous!!
+
+--- #112 · msg364530 · Jeu 10 Jan 2008, 17:03 · Touki (Inahoderi)
+J'aurais aimé des petits dessins différents (avant de cliquer dessus sur la page des jeux) selon les grattages mais on peut pas tout avoir
+
+--- #113 · msg364334 · Jeu 10 Jan 2008, 14:49 · gkermarr (Shaolanom)
+je tenais tout simplement a feliciter les gens qui on crées ce jeu et qui participe actuellement a l evolution du jeu ,car je trouve ce jeu absolument genial , j ai meme rendu accroc plusieurs collegues a moi
+
+merci pour tout ce que vs faites
+
+--- #113 · msg364532 · Jeu 10 Jan 2008, 17:04 · AdelK (Phi-Karaho & talentueuse artiste)
+Peut etre que Philouz nous préparera ça plus tard?!
+
+--- #114 · msg364490 · Jeu 10 Jan 2008, 16:38 · tigroo (Mokonaka)
+Félicitations pour savoir sortir de votre chapeau en feuilles de palmier des jeux et mini-jeux toujours aussi attractifs qu'inatendu Quel plaisir!
+
+--- #114 · msg364536 · Jeu 10 Jan 2008, 17:05 · magic25 (Shaolanom)
+youpie youpie plein de bois dans le coffre !!!
+
+--- #115 · msg364575 · Jeu 10 Jan 2008, 17:36 · rapadonf (Major Geek)
+[Citation de: Touki le Jeu 10 Jan 2008, 17:03]
+
+> J'aurais aimé des petits dessins différents (avant de cliquer dessus sur la page des jeux) selon les grattages mais on peut pas tout avoir
+
+moi j'aime déjà beaucoup les dessins deux nouveaux jeux
+quant aux gains de la stèle, c'est vraiment une idée qu'elle est bonne
+
+--- #115 · msg365268 · Ven 11 Jan 2008, 11:58 · babaoa (Inahoderi)
+bonjour à tous je ne suis certainement pas au bon endroit pour évoquer ceci mais!!!
+je tiens a remercier chaleureusement toutes l'équipes et en particulier les développeurs pour toutes c'est améliorations portées dans le jeu , les nouveautés ainsi que les cadeaux (sachets) dédommageant notre patience virtuelle...
+grand bravo!!!! aux despérados.............mdr
+bonne journée à toutes et à tous
+
+--- #116 · msg364581 · Jeu 10 Jan 2008, 17:41 · sabou2 (Phi-Karaho)
+Merci
+
+--- #116 · msg365455 · Ven 11 Jan 2008, 14:24 · docmimi74 (Shaolanom)
+malgré les ralentissements actuels , avec un peu de persévérance , je n'ai pas perdu grand chose comme energie
+
+quand on ajoute en plus le doublement du temps de jeu
+
+les derniers events qui furent très généreux
+
+l'arrivée de Haka et de ses échanges
+
+l'annonce de la distribution de 60 sachets de thé
+
+j'oublie certainement quelque chose..
+
+ben l'année 2008 commence dans le bonheur
+
+--- #117 · msg364628 · Jeu 10 Jan 2008, 18:07 · zazaboum (Inahoderi)
+Vous me faites baver ! C'est mauvais pour le portable ça ! Je ne sais tjrs pas de quoi vous parlez !
+
+--- #117 · msg365861 · Ven 11 Jan 2008, 19:55 · ARAGORN26 (Inahoori)
+M E R C I !
+
+Oh lala, 75 sachets de thés d'un coup (Waou), un event week end, un event énigme, c'est trop pour mon petit coeur...je frole l'apopléxie ! Et en plus, je trouve des livres sur Inaho (qui me manquait gravement) à la pelle, c'est plus que Noël là !
+En attendant je savoure les nouveaux pics de PhilouZ dans la section fabrication d'objets, je me régale, JE ME REGALE ! JE VOUS AIME !
+ça mérite bien un coup de fil pour appeller l'opératrice guarana, une bonne copine maintenant.
+Merci Angel, merci les modos...
+
+--- #118 · msg364633 · Jeu 10 Jan 2008, 18:21 · rapadonf (Major Geek)
+alors là pour le savoir tu peux te gratter (tes tickets hein)
+
+--- #118 · msg368024 · Dim 13 Jan 2008, 21:12 · ellena
+j'ai trouver il y a peux un jeux qui avais l'air bien mes très vite je me suis rendus compte que non
+, le jeux (régle nule) et dans le forum vexant et pas du tout patient ...
+je me suis rendu compte a quel point se site étais bien et dans le forum simpa et patient
+
+je vous souhaite donc bonne chance pour les petits réglages complémentaires du site
+et vous remerci pour les sachets de thé de noel ...
+
+--- #119 · msg364636 · Jeu 10 Jan 2008, 18:24 · zazaboum (Inahoderi)
+[Citation de: rapadonf le Jeu 10 Jan 2008, 18:21]
+
+> alors là pour le savoir tu peux te gratter (tes tickets hein)
+
+Ha Ha Ha ! PTDR !
+
+J'ai REUSSI à gratter 1 fois ! Youpi ! *contente Zaza*
+
+--- #119 · msg368991 · Lun 14 Jan 2008, 19:04 · benji1005 (Mu-Karaho)
+oui chapeau au créateur et dev de ce jeu
+il est vraiment génial
+je suis qu'au niveau 18 mais je kiffe trop
+
+--- #120 · msg364682 · Jeu 10 Jan 2008, 19:27 · andréa117 (Melanahbrico)
+J'ai eu le temps de gratter mes 3 tickets avant que le jeu reparte en erreur à l'instant.
+Je doit dire que les deux noueaux jeu sont trés intéressant. surtout le gain de la stèle ca c'est une véritable bonne idée. Ca va etre facile d'augmenter son stoc de .......................... non je vous laisse découvrir par vous même.
+
+MERCI A TOUTE L'EQUIPE !!!!!!!!!!!!!!!!!!!!
+
+--- #120 · msg369236 · Lun 14 Jan 2008, 21:45 · fuugy (Shaolanana)
+Je ne savais pas, jusqu'à présent où poster mes congratulations.
+La chose est faite. Donc;
+
+Toutes mes félicitations pour ce jeu, ou plutôt ces jeux!
+le tir aux lapins, les évents, les énigmes et le jeu lui même évidement .
+J'ai hâte de découvrir les ruines.
+A l'heure actuelle il est impossible de jouer mais tan pis, j'attends avec excitation le nouveau redémarrage
+du jeu.
+Tous mes voeux à vous tous qui faite de jeu un pur moment de bonheur.
+Trop génial
+
+Merci et bravo
+
+--- #121 · msg365031 · Ven 11 Jan 2008, 01:32 · floflo76 (Inahoori)
+sympa les grattages effectivement...bravo à tous
+
+--- #121 · msg369648 · Mar 15 Jan 2008, 11:44 · eliane3
+un grand merci a tout les dévelopeurs et a toute les personne qui rendent ce jeux si magnifique!
+avec les évent toute les semaine et les nouveauté on ne ce lasse jamais!
+
+vraiment bravo et mème si en ce momen le site fait des sienne on est avec vous! bon courage et bonne chance.
+
+--- #122 · msg365229 · Ven 11 Jan 2008, 11:34 · hollyshadow (Mister Mokona)
+kyaaaaaaaa génial ces nouveaux jeux!!!!un peu d'aide dans cette jungle n'est jamais de refus ^^
+Les events éclaires sont aussi une idée lumineuse avec l'enigme et tout
+
+Ouaaaaaaaa à Omegames ils gèèèrent!!!!
+
+--- #122 · msg369659 · Mar 15 Jan 2008, 11:56 · Bigbentem (Mister Inaho)
+Ils sont Beaux, ils sont Forts, ils sont Développeurs, une grande ovation pour toutes l'équipe Technique!!!!
+
+Hooooooo HOOOOOOOOO HOOOOOOOOOOOOOOO
+
+\o/ \o/
+OOLLAAAAAAAAAAAAA
+\o/ \o/
+
+--- #123 · msg365269 · Ven 11 Jan 2008, 11:58 · loulou2110 (Inahoderi)
+J'aime beaucoup les évents énigmes même si je suis une buse en énigme
+
+Mais sinon je vous tire mon chapeau pour les nouveaux mini-jeux, c'est vraiment génial!!! Surtout pour les petits persos, mon petit niveau sur Shaolan, et ben ça l'a bien aidé tout ça!!! Merci beaucoup!!! Vous êtes géniaux!!!!!
+
+--- #123 · msg369668 · Mar 15 Jan 2008, 12:03 · Phileas Topvenere (Shaolanom)
+c'est clair je serai sobre : BRAVO!
+
+--- #124 · msg367782 · Dim 13 Jan 2008, 17:46 · erratum (Shaolanom)
+Je plussoie les nouveaux mini-jeux sont d'enfer et sont d'une aide appréciable ! Merci !
+
+--- #124 · msg369684 · Mar 15 Jan 2008, 12:36 · aeriss (Shaolanana)
+Super, vous êtes géniaux. Grand bravo et merci pour ce super jeu. je suis devenue accro.
+
+Encore BRAVO.
+
+--- #125 · msg368232 · Lun 14 Jan 2008, 00:19 · vivie71
+ouiiiiin de quoi vous parlez ??
+Ai pas réussi à allez sur l'île ce week-end, ai toujours été calée.
+Comme maintenant, j'y arrive pas !!!!!
+
+Pô juste
+
+--- #125 · msg369972 · Mar 15 Jan 2008, 17:00 · Zazou (Phi-Karaho)
+Un petit message pour dire Bravo d'avoir été si rapide et merci pour tout!!!
+Car Deux jours sans 650km c'est franchement long quand on a l'habitude d'être scotché à ce jeu!!!!
+Merci pour tout§
+Bonne continuation!!!!
+
+ps: Les énigmes étaient franchement cools!
+
+--- #126 · msg369749 · Mar 15 Jan 2008, 13:45 · SEUL (Mokonaka)
+Arf, nouvelle image pour le ramassage des crustacés.
+
+--- #126 · msg370031 · Mar 15 Jan 2008, 17:27 · Angelstar (Grand stratéguerre de l'archipel)
+merci à toi et amuse toi bien! on travail dur pour que vous puissiez vous amuser, ça nous fait toujours plaisir de voir que ce n'est pas en vain
+
+--- #127 · msg369762 · Mar 15 Jan 2008, 14:00 · zazaboum (Inahoderi)
+Oui, belle image, mais du coup elle donne envie de manger !
+
+--- #127 · msg370096 · Mar 15 Jan 2008, 17:58 · BABETTE94550 (Inahoderi)
+oui un grand bravo pour un grand et beau jeu 650KM est le meilleur
+bisous à toute l'equipe
+
+--- #128 · msg369791 · Mar 15 Jan 2008, 14:35 · Angelstar (Grand stratéguerre de l'archipel)
+oui nous avons eu quelques remonté d'information concernant cette icone où apparaissait un crabe, qui pouvait poser des soucis de compréhension vis à vis de l'objectif de chasse d'animaux
+
+--- #128 · msg370102 · Mar 15 Jan 2008, 18:03 · larm229 (Mu-Karaho - Averti 2 fois pour flood)
+FELICITATION pour ce travail énorme fournit
+MERCI pour ce jeu que vous nous faites vivre gratuitement
+FELICITATION pour cette noble tache
+
+passer autant de temps a travailler sur un jeu que vous laisser a disposition gratuite je trouve ca vraiment beau...
+
+--- #129 · msg369859 · Mar 15 Jan 2008, 15:43 · erratum (Shaolanom)
+Tu as raison, c'est beaucoup plus clair pour les actions sachant qu'on ne peux pas chasser les crabes.
+
+*cherche la mayo pour le homard*
+
+--- #129 · msg370111 · Mar 15 Jan 2008, 18:07 · Berendal (Inahoori - Averti 1 fois pour flood)
+Je me répète mais c'est pas grâve, MERCI à OMEGAMES pour leur travail magnifique
+
+--- #130 · msg369958 · Mar 15 Jan 2008, 16:46 · Bigbentem (Mister Inaho)
+C'est une solution génial çà ICI LA LE LIEN [http://forum.650km.com/index.php?topic=24102.msg369950#msg369950]
+
+Moi qui m'énervais contre les pauvre petites flèche ou les ramassage de tout et rien qui se faisiat pas oui n'avoues!!! Au moins là je laisserais le serveur tranquille
+
+C'est bien trouvé, c'est bien Tomy!!!
+
+--- #130 · msg370133 · Mar 15 Jan 2008, 18:20 · Nickym
+Tout semble fluide! Félicitations....
+
+Le problème était-il du aux "multi-clics" ? (puisque j'ai vu que ça ne marchait plus je me suis dit que c'est ça qui faisait des soucis )
+
+EDIT : C'est bonn j'ai vu l'explication sur le forum de ces "multi-clics"... Aarf desolé! C'est ça qui posait problème
+
+--- #131 · msg370192 · Mar 15 Jan 2008, 18:50 · greenmonkey (Shaolanom)
+merci pour tout
+
+dommage que ce ne soit pas vraiment fini au final(petit bug)
+
+et pas merci au gens qui signale des bugs dans 500000 topics différents pour la meme chose!
+
+--- #131 · msg382006 · Sam 26 Jan 2008, 22:07 · Ayana (Phi-Karaho)
+Tiens, un truc que je n'avais jamais remarqué. Les constructions du campement ont un indice de solidité.
+
+Exemple : Récupérateur d'eau propre : Solidité 109.
+
+--- #132 · msg370326 · Mar 15 Jan 2008, 20:02 · benji1005 (Mu-Karaho)
+meci pour tt, pour le jeu (le meilleur), pour les devs (trop forts), les modos (cools) et angelstar )super doué en énigme ^^)
+MERCI a tt l'équipe de 650 d'avoir été si rapide a remettre le jeu en route ^parce que 3jours sans c vraiment dur !!
+
+--- #132 · msg382007 · Sam 26 Jan 2008, 22:08 · Evolena (Phi-Karaho)
+Comme tu dis... tu ne l'avais jamais remarqué ^^
+Ca existait déjà en v1 ^^
+
+--- #133 · msg370342 · Mar 15 Jan 2008, 20:16 · andréa117 (Melanahbrico)
+Un grand MERCI aux dévs d'avoir été aussi rapide.
+
+Tout n'est peut etre pas encore réglé mais c'est déjà super le travail que vous avez fourni.
+
+BRAVO.
+
+--- #133 · msg382009 · Sam 26 Jan 2008, 22:12 · rapadonf (Major Geek)
+oui
+
+--- #134 · msg370649 · Mar 15 Jan 2008, 22:58 · DianeNet (Mokonahiné)
+Grand merci aux dev. Avec ces nouvelles règles tout devrait aller mieux. C'est génial !
+
+--- #135 · msg370730 · Mar 15 Jan 2008, 23:51 · nanouk
+Je me joins aux autres pour remercié de la rapidité et de toutes les améliorations que vous faites en permanence pour notre plus grand plaisir.
+
+Continuez et nous resterons fidèles voire même ACCROS;;;
+
+--- #136 · msg370785 · Mer 16 Jan 2008, 01:20 · nounours92 (Inahoori)
+salut a tous !
+
+tu sais angelstar, je suis le premier à pester devant mon écran de PC quand ça marche pas, mais je sais aussi que Rome ne s'est pas construite en un jour ! c'est peut être pour ca que je relativise autant et ce qui me permet de ne pas m'énerver sur le forum ! quoique la quand on voit la prose de certain moi je dis qu'il y a des coup de pied au cul qui se perdent !
+
+maintenant je n'ai jamais doute un seul instant que vous y arriveriez par contre la ou je suis scotcher, c'est que je m'attendais a une fermeture du site plus longue et donc je suis ravi de cette réouverture que je trouve hyper rapide (même si vous êtes toujours en période de tests) et cela prouve votre compétence et votre efficacité contrairement aux dires de certains dans d'autres topics !
+
+en tout cas un grand merci de nous avoir rendu notre jeu ! moi je crois que j'y suis définitivement accroc !
+
+bonne continuation et bon courage pour la suite car je suppose que les soucis sont pas tous réglés loin de la ! mais bon faut pas désepérer !
+
+@++++++ nounours92
+
+PS : au moins, vous allez pouvoir retrouver un certain nombre d'heures de sommeil ! donc reposez vous un peu car on a besoin des talents de toute l'équipe !
+
+--- #137 · msg370812 · Mer 16 Jan 2008, 03:02 · bibichah
+je voulais juste dire félicitations et merci beaucoup !
+ca fait du bien de re pouvoir jouer a son jeu préféré
+
+--- #138 · msg370911 · Mer 16 Jan 2008, 09:37 · kasskroute (Inahoori)
+Je sais pas où poster mon MERCI alors je le mets là.
+
+Dans un premier temps c'était surtout pour remercier de la rapidité de la "livraison" du houx gagner sur le rébus.
+
+Et j'en profite pour vous dire tout simplement MERCI pour le jeux, pour votre patience ;-) et pour occuper une partie de mes journées !
+
+--- #150 · msg411966 · Jeu 06 Mar 2008, 18:00 · Maddi (Phi-Karaho)
+Je savais que tu n'étais pas net Phil !
+
+--- #151 · msg414940 · Lun 10 Mar 2008, 15:53 · kermit29 (Shaolanom)
+Le jeu remarche...excellent, bravo pour ces efforts...
+Dommage que je n'ait eu le temps que d'apercevoir des nouveaux tickets..ça réservait de bon petits grattages sympathique....
+Pour quand alors ces nouveaux tickets de façons permanentes?
+
+--- #152 · msg414992 · Lun 10 Mar 2008, 16:15 · AdelK (Lline's padawan)
+Comme l'a dit Tourix dans je ne sais plus trop quel topic, c'etait une erreur de manip et ce qui a été vu était juste des versions qui n'ont pas été retenues, donc pas de nouveaux tickets en vue...
+
+--- #153 · msg415035 · Lun 10 Mar 2008, 16:40 · kermit29 (Shaolanom)
+Merci beaucoup.
+
+j'avoue que je m'y perd dans ce forum, à force de se balader dans ce labyrinthe......je pensait le connaitre, mais il regorge de secrets...
+
+--- #154 · msg424699 · Jeu 20 Mar 2008, 18:29 · Triton (The famous Shaol' Naturaliste)
+ouiiii la page spéciale Paques ^^
+
+--- #155 · msg424780 · Jeu 20 Mar 2008, 19:20 · Maddi (Phi-Karaho)
+Très jolie la page de pâque ^^
+(Mais elle me donne envie de manger un gros œuf en chocolat )
+
+--- #156 · msg425181 · Jeu 20 Mar 2008, 23:35 · rapadonf (Major Geek)
+Elles sont zolies les nouvelles images des paperasse dans les objets de quête
+
+--- #157 · msg448867 · Mer 16 Avr 2008, 13:02 · lc5 (Phi-Karaho)
+oui très zolies!
+
+--- #158 · msg453985 · Lun 21 Avr 2008, 12:19 · soffia80 (Shaolanana)
+merci pour la nouveauté sur la page de troc on sait maintenant où se trouve la personne qui propose le troc!
+
+--- #159 · msg454026 · Lun 21 Avr 2008, 12:45 · Zeery (Inahoderi)
+Ah oui en effet ! C'est cool, juste à trouver une meilleure mise en page mais c'est génial ! ^^
+
+--- #160 · msg454094 · Lun 21 Avr 2008, 13:33 · jef91 (Shaolanom)
+génial, c'est même sur la liste d'amis!!
+
+--- #161 · msg454096 · Lun 21 Avr 2008, 13:34 · zazaboum (Inahoderi)
+[Citation de: jef91 le Lun 21 Avr 2008, 13:33]
+
+> génial, c'est même sur la liste d'amis!!
+
+Alors là c'est GEANT ! Dès que possible je vais aller admirer et profiter de cette nouveauté.
+
+--- #162 · msg454104 · Lun 21 Avr 2008, 13:39 · soffia80 (Shaolanana)
+c'est vrai l'île est aussi rajoutée dans la liste des amis, on pouvait pas faire mieux!
+
+--- #163 · msg454108 · Lun 21 Avr 2008, 13:41 · zazaboum (Inahoderi)
+Du coup on va pouvoir aller crier partout sans être embêté pour troquer ensuite ! Super !
+
+--- #164 · msg454164 · Lun 21 Avr 2008, 14:34 · Orq64 (Inahoori)
+Oh OUI ! Oh OUI !
+Encore une super amélioration !
+
+Il ne manque plus que ceux qui ne sont pas sur la même île apparaissent d'une autre manière, un peu comme sur la Cabane des Troqueurs.
+Comment ça j'en demande toujours plus ? Ben oui, mais c'est parce que vous êtes trop forts !!!
+
+--- #165 · msg454166 · Lun 21 Avr 2008, 14:37 · Evolena (Phi-Karaho)
+Sans compter... bah, c'est dans le grimoire de l'archipel, donc on peut le dire ^^
+Les trajets inter-île sont directs désormais
+
+--- #166 · msg454212 · Lun 21 Avr 2008, 16:05 · DianeNet (Mokonahiné)
+[Citation de: Orq64 le Lun 21 Avr 2008, 14:34]
+
+> Oh OUI ! Oh OUI !
+> Encore une super amélioration !
+
+> Il ne manque plus que ceux qui ne sont pas sur la même île apparaissent d'une autre manière, un peu comme sur la Cabane des Troqueurs.
+> Comment ça j'en demande toujours plus ? Ben oui, mais c'est parce que vous êtes trop forts !!!
+
+Ou en police normale, pas en gras. Ce serait tout de suite plus clair
+La seule chose qui manque avec le troc, c'est savoir automatiquement quand c'est accepté. Ca viendra !
+Bonne idée en tout cas ! Félicitations, les Dev !
+
+--- #167 · msg454253 · Lun 21 Avr 2008, 16:42 · floflo76 (Inahoori)
+par contre, cela dévoile un élément important d'une quête ou bien peut être que cela n'apparait que si celle ci est terminée...
+
+--- #168 · msg454615 · Lun 21 Avr 2008, 20:58 · cat17 (Shaolanana)
+GENIAL C'EST POSSIBLE
+
+[Citation de: DianeNet le Lun 21 Avr 2008, 16:05]
+
+> [Citation de: Orq64 le Lun 21 Avr 2008, 14:34]
+
+> > Oh OUI ! Oh OUI !
+> > Encore une super amélioration !
+
+> > Il ne manque plus que ceux qui ne sont pas sur la même île apparaissent d'une autre manière, un peu comme sur la Cabane des Troqueurs.
+> > Comment ça j'en demande toujours plus ? Ben oui, mais c'est parce que vous êtes trop forts !!!
+
+> Ou en police normale, pas en gras. Ce serait tout de suite plus clair
+> La seule chose qui manque avec le troc, c'est savoir automatiquement quand c'est accepté. Ca viendra !
+> Bonne idée en tout cas ! Félicitations, les Dev !
+
+--- #169 · msg455307 · Mar 22 Avr 2008, 13:52 · jef91 (Shaolanom)
+non, ca apparait même si la quete n'est pas finie floflo
+
+qu'est-ce qui est possible cat?
+
+--- #170 · msg455783 · Mar 22 Avr 2008, 20:45 · cat17 (Shaolanana)
+de voir sur qu'elle ile se trouve les troqueurs amis ect...
+
+--- #171 · msg456717 · Mer 23 Avr 2008, 17:31 · Titektm (Inahoderi)
+Tien maintenant les iles ne sont plus en cercles !
+A partir de ton ile tu peux aller sur celle que tu veux ça facilite le jeux, mais j'trouvai ça pas mal avant !
+
+--- #172 · msg460946 · Lun 28 Avr 2008, 13:34 · Bigbentem (Mister Inaho)
+Merci pour le changement de la page de fabrication, c'est une solution sympa, j'espère que ça soulagera effectivement le serveur, y'a plus qu'a apprendre les différent appartenances des item part onglet
+
+son, super actif ces dev, moi je vous le dis
+
+C'est bon, enfin je crois pour moi la page est stabilisé pour les fabrications, va vraiment falloir s'habituer à la nouvelle répartition!!!
+
+Si, je peux me permettre un commentaire; la P***E*B*** je l'aurais mis dans les armes mais bon c'est qu'un avis et franchement c'est pas bien gênant
+
+--- #173 · msg460998 · Lun 28 Avr 2008, 15:03 · clikan (Shaolanana)
+[Citation de: Titektm le Mer 23 Avr 2008, 17:31]
+
+> Tien maintenant les iles ne sont plus en cercles !
+> A partir de ton ile tu peux aller sur celle que tu veux ça facilite le jeux, mais j'trouvai ça pas mal avant !
+
+Je préfère ce nouveau système, car l'ancien était assez inégalitaire lorsqu'on voulait ou devait, pour une quête par exemple, aller sur une île en particulier en devant passer par 1 ou 2 autres îles, suivant celle de départ.
+
+Un grand bravo pour toutes les récentes améliorations! C'est super!
+
+--- #300 · msg474877 · Sam 17 Mai 2008, 10:48 · buffylatueuse
+c'est vraiment super!!
+mais j'ai un gros problème , je ne peut pas utilisé les actions de mon campement !!!
+il n'y a que l'action "faire un feu de camp qui marche" je ne peut meme pas faire une sieste!!
+
+merci de m'aider!
+
+--- #301 · msg474879 · Sam 17 Mai 2008, 10:50 · caCtus (Miss Shaolan)
+C'est normal.
+
+Les actions sont utilisables toutes les 24h. Ainsi, si tu as utilisé ta douche hier à 13h, elle réapparaîtra aujourd'hui à 13h.
+
+Ce système est provisoire et pourrait être modifié dans le courant de la semaine prochaine.
+
+--- #302 · msg475213 · Sam 17 Mai 2008, 16:54 · buffylatueuse
+a oki merci!!!
+
+--- #303 · msg475220 · Sam 17 Mai 2008, 17:05 · prissou01 (Shaolanana)
+super toutes ces ameliorations !
+par contre le truc des actions campement c'est pas super
+
+--- #304 · msg475225 · Sam 17 Mai 2008, 17:23 · Océane
+C'est super que les messages envoyés apparaissent maintenant !!! Juste un petit regret : les trocs envoyés n'apparaissent pas ! Mais je pense que c'est une question de temps et que vous y avez déjà songé !
+Merci pour votre super travail !
+
+--- #305 · msg475232 · Sam 17 Mai 2008, 17:29 · valinor (Mu-Karaho)
+Vu que quand tu envois un troc, aucun message n'est envoyé, il ne peut y avoir de message dans "courrier envoyé".
+
+Par contre, la seule chose pour moi qui fait cruellement défaut, c'est le nombre de troc restant qui s'affiche rarement mais pas tout le temps.
+
+--- #306 · msg475236 · Sam 17 Mai 2008, 17:32 · jef91 (Shaolanom)
+[Citation de: prissou01 le Sam 17 Mai 2008, 17:05]
+
+> par contre le truc des actions campement c'est pas super
+
+Combien de fois faudra-t-il le repeter?
+C'est provisoire
+
+[Citation de: valinor le Sam 17 Mai 2008, 17:29]
+
+> Par contre, la seule chose pour moi qui fait cruellement défaut, c'est le nombre de troc restant qui s'affiche rarement mais pas tout le temps.
+
+totalement d'accord avec toi
+
+--- #307 · msg475703 · Dim 18 Mai 2008, 08:48 · bolondo
+Le tri des actions dans le campement, c'est génial ! !
+Bon travail !
+
+Le tri des amis, il va falloir s'adapter...
+
+Merci pour tout ce boulot.
+Même si durant deux jours, il a été difficile de jouer, pas grave
+Ce n'est qu'un jeu.
+
+--- #308 · msg475721 · Dim 18 Mai 2008, 09:59 · zazaboum (Inahoderi)
+Question sur le trocs refusés :
+
+Ils sont faits en automatique à 4H du matin, heure de la MAJ de plein de choses mais ils sont "vieux" de combien de temps à peu près ?
+
+--- #309 · msg475724 · Dim 18 Mai 2008, 10:08 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+C'est au cinquième jour que le ménage est fait pour les trocs.
+
+--- #310 · msg475726 · Dim 18 Mai 2008, 10:20 · zazaboum (Inahoderi)
+Ok, donc ça craint au niveau troqueurs quand ils sont connectés à la date du jour ! Merci pour l'info, je vais du ménage donc !
+
+--- #311 · msg475880 · Dim 18 Mai 2008, 13:48 · prissou01 (Shaolanana)
+petite question : comment fait on pour faire nos actions campemant ?
+
+--- #312 · msg475885 · Dim 18 Mai 2008, 13:54 · Triton (The famous Shaol' Naturaliste)
+jette un coup d'oeil aux annonces en haut du forum
+
+--- #313 · msg475897 · Dim 18 Mai 2008, 14:06 · prissou01 (Shaolanana)
+merci, je l'avais deja lu mais oublié
+
+--- #314 · msg475936 · Dim 18 Mai 2008, 15:45 · poupoune974
+tres bien mais est ce que c'est normal que jen'ai tjrs pas eu la recompense du jeu concour
+
+--- #315 · msg475943 · Dim 18 Mai 2008, 15:52 · jef91 (Shaolanom)
+(tu n'est pas dans le bon sujet, mais ce n'est pas grave)
+Ce concours et sous controle d'un huissier de justice, tu aura ta récompense quand il aura fait don travail.
+
+--- #316 · msg475965 · Dim 18 Mai 2008, 16:16 · mcgardens (Inahoderi)
+perso je trouve que les étoiles aux amis ca sert vraiment a rien surtout que les trocs jai du en avoir 1 ou 2 depuis que je suis sur ce jeu et ca date pas dy hier ... puis pour les catégories de toutes sortes cest pas terrible pcquon mets 15ans a trouver ce quon veux alors quavant on avait tout sur la meme page cétait plus rapide. Bon ben bonne continuation
+
+--- #317 · msg475967 · Dim 18 Mai 2008, 16:17 · zazaboum (Inahoderi)
+Quand tu as plus de 2000 amis c'est super long ! Les trocs c'est super pratique et les étoiles encore plus même si c'est un boulot d'enfer ! Mais je vais y arriver.... dans quelques mois !
+
+--- #318 · msg475968 · Dim 18 Mai 2008, 16:17 · valinor (Mu-Karaho)
+C'est sûr que si tu ne fais jamais de trocs, les amis ne servent à rien...
+
+Mais pour les gros troqueurs qui passaient 10 minutes à chercher un nom dans la liste, c'est super utile.
+
+--- #319 · msg475970 · Dim 18 Mai 2008, 16:19 · zazaboum (Inahoderi)
+Et ne serait-ce que pour passer un petit mot aux coupaings/coupines ! Il y a de la communication aussi sur le jeu, enfin pour moi, qui ne se résume pas aux trocs.
+
+--- #320 · msg475992 · Dim 18 Mai 2008, 16:57 · sourine (Inahoderi)
+l'idée des actions campement qui disparaissent quand on les a utilisé moi je trouve cela génial !!
+au moins maintenant je sais si j'ai déjà fait ma douche ou pas, etc...
+pour l'heure de retour des actions cela sera sûrement mieux lorsque cela sera comme avant aux heures de mise à jour (minuit chaque jour) comme ça si un soir je prend ma sieste à 23h je peux la reprendre à minuit et jouer plus longtemps par ex. car faire une sieste à 13 h et n'avoir le bouton action de nouveaux dispo qu'à 13h le lendemain il faudrait se souvenir sur chaque compte à quelle heure on a fait dodo !
+Mais bon ça ce sera peut être possible à minuit après les tests en cours des dévs...
+
+en attendant les modifs de tris des ressources me plaisent beaucoup !!!! Je ne retrouvait plus mes ressources de bases noyées parmi les plantes !!
+merci pour le boulot !
+
+--- #321 · msg476251 · Dim 18 Mai 2008, 22:25 · Jjlfevrier (Inahoori)
+c'est bien mais je ne trouve plus mon P..D. Est un bug ou normal, je ne peux plus chasser
+
+--- #322 · msg476253 · Dim 18 Mai 2008, 22:29 · Zeery (Inahoderi)
+Il s'est sûrement enfui. Ce sont des choses qui arrivent. (gros doute sur le "ce" là ??)
+
+--- #323 · msg476261 · Dim 18 Mai 2008, 22:37 · Orq64 (Inahoori)
+[Citation de: Zeery le Dim 18 Mai 2008, 22:29]
+
+> (gros doute sur le "ce" là ??)
+
+Non, non. Sois tranquille. Que voudrais-tu mettre à la place ?
+
+--- #324 · msg476267 · Dim 18 Mai 2008, 22:44 · Zeery (Inahoderi)
+J'ai honte mais j'ai hésité avec ceux
+*Part se cacher...*
+
+--- #325 · msg476697 · Lun 19 Mai 2008, 17:17 · lila513 (Inahoderi)
+bonjour
+a quoi serves les étoiles dans les amis . merci
+
+--- #326 · msg476706 · Lun 19 Mai 2008, 17:41 · prissou01 (Shaolanana)
+quand tu as beaucoup d'amis et que tu recherche un troqueur avec qui tu es tres ami ou alors qui est de haut niveau donc qui te donne les ressources presque gratuitement, tu peux mettre beaucoup d'étoiles a ceux ci ce qui t'aidera à le retrouver plus tard
+
+--- #327 · msg476894 · Lun 19 Mai 2008, 21:15 · lumafa (Inahoderi)
+coucou
+
+par contre je sais pas si je suis sur le bon forum
+
+petite question avec tout c est changement je n arrive pas a trouver des objet que je récupère style ciseau a tôle casse noisette etc j ai bo passer toutes les cases je les retrouve pas au secour ou dois je chercher merci pour la réponse
+
+--- #328 · msg476899 · Lun 19 Mai 2008, 21:17 · caCtus (Miss Shaolan)
+Dans l'onglet Artefacts tu as plusieurs sous-onglets.
+
+--- #329 · msg476901 · Lun 19 Mai 2008, 21:22 · lumafa (Inahoderi)
+merci cactus
+
+--- #330 · msg477751 · Mer 21 Mai 2008, 13:27 · zazaboum (Inahoderi)
+Cool le hamac !
+
+--- #331 · msg477772 · Mer 21 Mai 2008, 13:48 · cat17 (Shaolanana)
+moi aussi cela me ferai plaisir un jolie petit hamac tendu entre 2 palmiers sur la plage,
+je me vois déjà dedans
+
+--- #332 · msg477784 · Mer 21 Mai 2008, 14:01 · zazaboum (Inahoderi)
+Mais on l'a le hamac dans notre campement !
+
+--- #333 · msg478097 · Mer 21 Mai 2008, 20:09 · Marsue51 (Moko Miss Archipel)
+Aaah j'ai pas rêvé on l'avait pas le hamac avant ?
+
+L'est top chouette, me suis vautrée dedans tout à l'heure, l'est confortable en plus !
+
+--- #334 · msg478119 · Mer 21 Mai 2008, 20:28 · sebllorente (Melanahnis)
+euh, l'est où le hamac ?
+
+--- #335 · msg478132 · Mer 21 Mai 2008, 20:43 · titSarthoise (Shaolanana)
+Le dessin de la sieste est désormais un hamac
+
+--- #336 · msg478285 · Mer 21 Mai 2008, 22:27 · sebllorente (Melanahnis)
+ok merci. Ce matin je n'avais rien de nouveau
+
+--- #337 · msg478798 · Jeu 22 Mai 2008, 18:21 · prissou01 (Shaolanana)
+super le hamac pour la sieste
+
+--- #338 · msg478832 · Jeu 22 Mai 2008, 19:06 · cat17 (Shaolanana)
+a enfin je l'ai vu ce hamac, mais il fallait attendre de pouvoir faire la sieste de nouveau
+
+super ce campement 3 étoiles
+
+--- #339 · msg478841 · Jeu 22 Mai 2008, 19:12 · zerocool61
+C'est vrai que hier matin, quand j'ai fait ma sieste, il n'y étais pas. Ce matin, quel plaisir j'ai eu de faire la sieste dans ce super hamac. En plus, je suis en vacances, et j'en ai profiter du hamac
+
+--- #340 · msg479271 · Ven 23 Mai 2008, 12:03 · Triton (The famous Shaol' Naturaliste)
+Petite question à nos cher dev concernant les dernières modifs..Philouz indique des modification dans les animaux. Cela comprend il également des modification dans leur localisation? non parce que les joueurs préviennent souvent quand une nouvelle zone est disponible mais c'est plus compliqué quand une ancienne zone de chasse n'est plus disponible pour un animal (c'est clair ce que je dis? ^^")...ce qui fait qu'on a de temps des "faux bugs" du genre "y a pas moyen d'appater à cet endroit"....
+
+--- #341 · msg479283 · Ven 23 Mai 2008, 12:17 · PhilouZ (Graphiste de 650km)
+Non rien à voir, juste une façon de pouvoir les gérer qui sera plus pratique pour nous quand on fais des micro évents ou même des nouveaux évents...
+
+--- #342 · msg479385 · Ven 23 Mai 2008, 14:59 · zazaboum (Inahoderi)
+Merci pour fabrication campement dans campement, mais du coup j'ai cherché l'onglet un moment ! Comme quoi on se fait à tout !
+
+--- #343 · msg479586 · Ven 23 Mai 2008, 19:41 · Marsue51 (Moko Miss Archipel)
+Ah tiens oui je prefere là moi.
+
+--- #344 · msg481469 · Lun 26 Mai 2008, 16:54 · rapadonf (Major Geek)
+Super le hamac dans le campement
+
+--- #345 · msg481647 · Lun 26 Mai 2008, 19:26 · Orq64 (Inahoori)
+Ouah, l'est pas en avance le Rapounet sur ce coup, ça fait bientôt 8 jours qu'il est apparu.
+
+Cela dit, je préfère aussi que les évolutions des installations du campement soient revenues dans l'onglet du même nom, comme c'était avant.
+Je les trouve plus à leur place ici, mais c'est un avis strictement personnel.
+
+--- #346 · msg481652 · Lun 26 Mai 2008, 19:29 · zazaboum (Inahoderi)
+Je l'avais déjà dit quand ça avait changé de place mais c'est vrai que c'est plus facile de voir ce qu'on peut faire quand on est au campement et je ne pensais pas toujours à aller cliquer sur l'onglet fabrication pour savoir.
+
+--- #347 · msg481661 · Lun 26 Mai 2008, 19:33 · rapadonf (Major Geek)
+bah chez moi, le hamac n'est apparu qu'aujourd'hui parmi les installations de mon campement, mais je l'avais bien eu pour le lien de la sieste en même temps que le dernier redéploiement.
+
+--- #348 · msg481675 · Lun 26 Mai 2008, 19:40 · zazaboum (Inahoderi)
+Exact ! On avait l'icône pour utilisation mais l'équipement hamac n'y était pas encore.
+
+--- #349 · msg481686 · Lun 26 Mai 2008, 19:44 · caCtus (Miss Shaolan)
+Ah ouais, il a la classe ce hamac-là.
+
+Justement je me disais que c'était dommage de n'pas avoir le même dessin que pour l'action... ^^
+
+Au fait, ça représentait quoi avant? J'ai lu une baguette magique, mais j'ai jamais trop su ce que ça pouvait représenter...
+
+--- #350 · msg373013 · Ven 18 Jan 2008, 14:21 · tigroo (Mokonaka)
+Est ce vraiment de sa volonté? L'affichage (ou appelez ça comme vous désirez) n'a t-il tout simplement pas buggé?
+
+Tout comme j'avais fait un score de 9586 pts qui n'a pas été pris en compte (bon 7500 j'exagère )
+
+**edit** En dépassant les 10 000 pts c'est pas possible un bug?
+
+J'vous jure c'est pas parce que c'est un tigger que j'l'connais! Et non c'est pas moi!
+
+--- #350 · msg481710 · Lun 26 Mai 2008, 19:58 · Touki (Inahoderi)
+un tourbillon avec des ptites étoiles style assomé dans un BD
+
+--- #351 · msg373022 · Ven 18 Jan 2008, 14:28 · haben (Shaolanom)
+Salut tout le monde,
+je veux juste donné mon simple avis. S'il avait vraiment voulu tricher afin de remporter un lot, il aurait fait dans les 9500 points, histoire que ça passe inaperçu. Mais maintenant avec son score tellement gros qui dépasse même les capacités d'affichage de la page des scores. C'est plutôt juste histoire de se faire remarquer, rien de plus. Un petit delete dans la base de donnée et c'est réglé...
+Bon week end.
+
+--- #351 · msg481841 · Lun 26 Mai 2008, 22:07 · PhilouZ (Graphiste de 650km)
+Et c'est touki qui remporte un petit sablé.
+
+--- #352 · msg373031 · Ven 18 Jan 2008, 14:32 · Angie (Shibari d'Enfer)
+bug ou triche, je pense pas qu'on ai réellement notre mot à dire; Omegames gerera ce "probleme" comme bon lui semble, et ils n'ont pas pour réputation d'etre des dictateurs qui sanctionnent à l'aveugle
+
+--- #353 · msg373032 · Ven 18 Jan 2008, 14:33 · rapadonf (Major Geek)
+Il aurait quand même pu se contenter de 50.000 points
+
+--- #354 · msg373041 · Ven 18 Jan 2008, 14:40 · badie41
+la c'est clair il exagere
+parce que pour ce qui triche pas c'est pas du jeu
+aplus bon tir aux lapin quand meme
+
+--- #355 · msg373047 · Ven 18 Jan 2008, 14:47 · francys (Mokonaka)
+serait-il possible de faire 2 classement ? a) celui des tricheurs b) celui des non tricheurs ?
+
+--- #356 · msg373448 · Ven 18 Jan 2008, 21:00 · mydidine (Shaolanana)
+Quelque soit la raison de son score, je pense également qu'il n'est pas nécessaire de fermer son compte.
+Cependant, s'il a triché, je trouve qu'il a abusé quand meme !
+
+--- #357 · msg373493 · Ven 18 Jan 2008, 21:27 · Marsue51 (Moko Miss Archipel)
+En parcourant en travers ce sujet, je voulais juste dire (je sais pas pourquoi d'ailleurs ) que même si on nous revelait à tous la technique pour tricher, je ne pense pas que tout le monde prendrait le temps de s'y pencher et de s'en servir !
+
+Moi par exple : niet ! Quedale ! Nada ! En gros j'aurais pas envie de m'emm... juste pour un jeu flash !
+
+--- #358 · msg373582 · Ven 18 Jan 2008, 22:47 · PhilouZ (Modo Assassin et Graphiste de 650km)
+C'est gentil mydidine ce que tu dis, et c'est cool de donner son avis mais sache que la décision n'appartient qu'à l'équipe d'Omegames.
+
+--- #359 · msg373612 · Ven 18 Jan 2008, 23:26 · Batguy (Shaolanom)
+[Citation de: francys le Ven 18 Jan 2008, 14:47]
+
+> serait-il possible de faire 2 classement ? a) celui des tricheurs b) celui des non tricheurs ?
+
+excellent, j'approuve !
+
+--- #360 · msg373702 · Sam 19 Jan 2008, 01:37 · PhilouZ (Modo Assassin et Graphiste de 650km)
+Moi je pense surtout que l'on va trouver un moyen de soit retirer complètement le mini-jeu soit ne plus faire de classement et donc de lots.
+
+Et oui, que voulez vous, quelques un trichent et c'est tout le monde qui trinque...
+
+--- #361 · msg373708 · Sam 19 Jan 2008, 01:44 · Maddi (Phi-Karaho)
+Moi je prefere qu'on suprime les lots et qu'on laisse le mini jeu !!!
+
+Certe je peux pas toujours y jouer mais il est quand meme tres sympas se serai vraiment dommage de le suprimer par ce que certain ont voulut jouer aux plus malins !!
+(Surtout qu'il y a du travail deriere !! et le jeu en lui meme est apprecier )
+
+--- #362 · msg373722 · Sam 19 Jan 2008, 02:15 · Looping [Absent] (Evil Moderator)
+[Citation de: Maddi le Sam 19 Jan 2008, 01:44]
+
+> (Surtout qu'il y a du travail deriere !! et le jeu en lui meme est apprecier )
+
+Tchu dis ! Et trois pils offertes en plus (PJ). Tout ça pour rien ?
+
+--- #363 · msg373724 · Sam 19 Jan 2008, 02:35 · PhilouZ (Modo Assassin et Graphiste de 650km)
+Non il reviendrais surement mais sous une autre forme. Bien que je pense que supprimer les lots soit un manque, je pense que c'est le plus raisonnable.
+
+--- #364 · msg373728 · Sam 19 Jan 2008, 02:59 · nounours92 (Inahoori)
+salut à tous !
+
+encore une fois la majorité risque de trinquer pour une minorité de casse-couilles ! dsl si je ne m'autocensure pas mais franchement ce petit nom d'oiseau est largement mérité !
+on a un petit jeu sympas qui peut améliorer le quotidien, et il faut qu'un bande d'imbécile pervertisse ce jeu a leur profits ! moi je ne triche pas pourtant j'arrive a avoir un sachet de thé 2 fois sur trois en moyenne ! mais c'est vrai que pour ces messieurs ce ne dois pas être suffisant !
+
+pfffffffff attitude lamentable et préjudiciable a tous ! messieurs si vous êtes un tantinet responsables arrêter vos betises !!!!! vous ne mériter que mon mépris !
+
+@+++++++ nounours92
+
+--- #365 · msg374093 · Sam 19 Jan 2008, 16:47 · CocoVincent62 (Inahoori)
+Il ne faut pas supprimer le jeu pour un tricheur de son espèce!
+C'est le meilleur des mini-jeux!
+
+--- #366 · msg374288 · Sam 19 Jan 2008, 21:16 · JcVandamme (Shaolanom)
+sinon au niveau des prix de cette semaine j'imagine qu'il n'aura pas sa recompense et que les places seront décalées?
+
+nan je dis pas ça parce que j'ai fais + de 9000
+
+et que je pourrais avoir un meilleur prix
+
+--- #367 · msg374369 · Sam 19 Jan 2008, 23:26 · Batguy (Shaolanom)
+[Citation de: nounours92 le Sam 19 Jan 2008, 02:59]
+
+> salut à tous !
+
+> encore une fois la majorité risque de trinquer pour une minorité de casse-couilles ! dsl si je ne m'autocensure pas mais franchement ce petit nom d'oiseau est largement mérité !
+> on a un petit jeu sympas qui peut améliorer le quotidien, et il faut qu'un bande d'imbécile pervertisse ce jeu a leur profits ! moi je ne triche pas pourtant j'arrive a avoir un sachet de thé 2 fois sur trois en moyenne ! mais c'est vrai que pour ces messieurs ce ne dois pas être suffisant !
+
+> pfffffffff attitude lamentable et préjudiciable a tous ! messieurs si vous êtes un tantinet responsables arrêter vos betises !!!!! vous ne mériter que mon mépris !
+
+> @+++++++ nounours92
+
+tkt nounours "casse couille" ca reste super gentil par rapport à ce qu'ils sont vraiment !!!
+
+--- #368 · msg374554 · Dim 20 Jan 2008, 10:15 · bicounette63 (Shaolanana)
+personnellement depuis que je sais qu'on triche à ce jeu, çà ne me donne plus envie d'y jouer...
+tant pis je laisse tomber mes ti lapins mignons
+c'est dommage je les aimais bien mes ti lapinoux
+bon courage aux devs pour la suite
+
+--- #369 · msg374557 · Dim 20 Jan 2008, 10:22 · Zeery (Inahoderi)
+Moi je continues de jouer malgré les tricheries car je les aime bien les lapinoux et puis de tout façon je n'étais pas prête de rentrer dans le top 20 mais j'arrive régulièrement à être dans le top 2000 (ben quoi juste 2 zéro de différence ^^)
+
+--- #370 · msg374793 · Dim 20 Jan 2008, 13:37 · hppavillon (Inahoderi)
+[Citation de: Batguy le Sam 19 Jan 2008, 23:26]
+
+> [Citation de: nounours92 le Sam 19 Jan 2008, 02:59]
+
+> > salut à tous !
+
+> > encore une fois la majorité risque de trinquer pour une minorité de casse-couilles ! dsl si je ne m'autocensure pas mais franchement ce petit nom d'oiseau est largement mérité !
+> > on a un petit jeu sympas qui peut améliorer le quotidien, et il faut qu'un bande d'imbécile pervertisse ce jeu a leur profits ! moi je ne triche pas pourtant j'arrive a avoir un sachet de thé 2 fois sur trois en moyenne ! mais c'est vrai que pour ces messieurs ce ne dois pas être suffisant !
+
+> > pfffffffff attitude lamentable et préjudiciable a tous ! messieurs si vous êtes un tantinet responsables arrêter vos betises !!!!! vous ne mériter que mon mépris !
+
+> > @+++++++ nounours92
+
+> T'es un homme ou une femme ? Parce que là, franchement, casser les couilles ça doit quand même pas faire du bien
+
+> tkt nounours "casse couille" ca reste super gentil par rapport à ce qu'ils sont vraiment !!!
+
+--- #371 · msg374815 · Dim 20 Jan 2008, 13:58 · bicounette63 (Shaolanana)
+Zeery moi aussi j'étais dans le top 2000
+
+--- #372 · msg374836 · Dim 20 Jan 2008, 14:12 · rapadonf (Major Geek)
+Moi j'ai réussi l'exploit de monté sur le podium en début de semaine (évidemment avec le compte d'un ami)
+par contre il s'est fait dégagé depuis mais restera tout de même entre 20 et 200 ème
+
+mêem sans gains je jouerai, c'est l'fun ce jeu
+
+--- #373 · msg374869 · Dim 20 Jan 2008, 14:49 · nirouco (Melanahnis)
+Pourquoi ne pas attribuer les prix au hasard dans les 200 premiers. Exp = cette semaine le 13ème aura 10 points d'aventure + 3 sachets, le 133 aura 200 points d'aventure et 10 pets de lapin , etc. Donc on garde tout de même la volonté d'^tre dans les 200 premiers mais la répartition des lots se fait complétement au hasard et donc plus de raison de tricher .... Encore que pour certains je sais pas ...
+
+--- #374 · msg374950 · Dim 20 Jan 2008, 16:34 · Nallet
+bonjour,
+
+mes scores sur PC portable sont plus élevé que sur PC bureau.
+
+explication:
+mon pc portable rame, les lapins vont moins vite sauf le projectile donc plus de temps de visé.
+mais je n'ai jamais depassé les 6000 points faute de stabilité du défilements des images.
+
+autre 9938 score de cette semaine / 50 tires soit une moyenne de 198,76 par lapins . je ne pense pas que cela soi réalisable sans une bidouille ou faut le embaucher au GIGN comme tireur d'élite.
+
+je ne pense pas avoir vu plus de 8 lapins a 400 par sessions ou bien je n'ai pas de chance. 3200
+" 15 200 " 3000
+" 15 150 " 2250
+" 20 80 " 1600
+" 20 50 " 1000
+____ ______
+soit un total 78 tires pour 50 réalisables 11050
+
+ces valeurs ne sont que des valeurs moyenne.
+
+je ne parle pas du score de 325060655 qui probablement doit être un bug.
+
+--- #375 · msg374963 · Dim 20 Jan 2008, 17:01 · rapadonf (Major Geek)
+Moi je ne triche pas et j'ai déjà réalisé des moyennes à plus de 200 points, malheureusement je n'ai jamais assomé 50 lapins !
+Par contre des scores de 8000 9000 voire même 10000 points sont tout à fait possible, encore faut il que l'on tombe sur une partie avec beaucoup de lapins rapides dans le fond.
+Mais j'y crois, je sais que j'arriverai à passer cette barre un de ces jours à force d'entrainement.
+
+Sinon pour info, il y a des lapins à presque 500 points des fois, mais ce n'est pas écrit bien gros.
+
+--- #376 · msg374979 · Dim 20 Jan 2008, 17:19 · Zeery (Inahoderi)
+C'est à mon tour d'être 650ème
+[image http://img132.imageshack.us/img132/3416/lapinstl2.jpg]
+
+--- #377 · msg375098 · Dim 20 Jan 2008, 18:54 · Mykérinos (Shaolanom)
+Hello,
+
+J'aimerais bien savoir comment on peut tuer + que 325 millions de lapins en une semaine ?......................
+
+--- #378 · msg375112 · Dim 20 Jan 2008, 19:02 · rapadonf (Major Geek)
+c'est réservé aux tricheurs
+
+--- #379 · msg375113 · Dim 20 Jan 2008, 19:03 · Mykérinos (Shaolanom)
+:lol:Il me semblais aussi...
+
+--- #380 · msg375117 · Dim 20 Jan 2008, 19:06 · rapadonf (Major Geek)
+par contre j'ignore comment il a pu faire ça
+
+--- #381 · msg375160 · Dim 20 Jan 2008, 19:33 · celmar (Inahoori)
+le probleme de laisser le jeu en place c'est qu'on ne peut etre sur de personne.
+Meme les personnes qui ont fait plus de 9000 peuvent avoir triche plus subtilement que cyber-tiger.
+
+L'avantage de ce score hors norme c'est qu'il montre qu'il est possible de hacker ce mini jeu.
+
+Ca doit d'ailleurs pas etre tres complique :
+Un logiciel qui casse le swf.
+Pis derriere il faut simuler la requete d'enregistrement
+En php y'a une lib qui permet de faire ca facilement.
+Elle permet de recuperer la session pis apres de faire des requetes POST ou GET sur un serveur distant
+
+En tout cas c'est quand meme dommag parce que je commencais a etre regulierement dans les 200 premiers
+
+--- #382 · msg375175 · Dim 20 Jan 2008, 19:50 · samanta (Shaolanana)
+moi des foi j'arrive à monter dans le top 2000 en début de semaine mais ça ne dure jamais
+j'en n'ai marre de rien gagner
+
+--- #383 · msg375179 · Dim 20 Jan 2008, 19:51 · CocoVincent62 (Inahoori)
+[Citation de: Zeery le Dim 20 Jan 2008, 17:19]
+
+> C'est à mon tour d'être 650ème
+> [image http://img132.imageshack.us/img132/3416/lapinstl2.jpg]
+
+Ah c'ETAIT moi le 650ème! x)
+Maintenant je suis dans les 660
+
+--- #384 · msg375191 · Dim 20 Jan 2008, 19:58 · rapadonf (Major Geek)
+[Citation de: celmar le Dim 20 Jan 2008, 19:33]
+
+> Un logiciel qui casse le swf.
+
+ça me rappel les années 80 sous amstrad, fallait désassembler les jeu
+
+ça doit être beaucoup plus compliqué maintenant, et ce n'est pas moi qui vais perdre mon temps pour ça.
+
+--- #385 · msg375201 · Dim 20 Jan 2008, 20:03 · Muu (Inahoori)
+On sait qui triche on devrait prendre des mesures radicales. Tout d'abord annoncer en news que les tricheurs seront sanctionnés et puis s'il y a triche on bann? Ou bien pourquoi ne pas instaurer un système de récompense par joueur?
+
+Je m'explique: au lieu de faire une système de récompense entre les joueurs, on fait un système en fonction du niveau atteind par le joueur. Par exemple plus un joueur fera de points en une semaine plus son cadeau sera bon. On pourrait par exemple faire: si 4.000 pts 1 sachets puis si le joueur arrive à dépasser 9.000 points 4 ou 5 sachets vu que celà est quand même rare? Mais bon le système de triche ne serait pas éradiqué
+
+--- #400 · msg503791 · Ven 20 Jun 2008, 17:25 · PhilouZ (Graphiste de 650km)
+Attention de ne pas dévoiler le contenu des nouvelles actions...
+Les modos veillent à ce que vous gardiez les infos pour vous.
+
+Merci d'avance
+
+--- #401 · msg503796 · Ven 20 Jun 2008, 17:26 · Gabby (Melanahnis)
+Hohoho, les montagnes deviennent bien sympathiques d'un coup...
+
+--- #402 · msg503799 · Ven 20 Jun 2008, 17:27 · Mac Gyver 9 (Shaolanom)
+Et sur Shaolan et mokona aussi
+Ca doit etre sur toute les iles (on est à 4/5)
+
+--- #403 · msg503805 · Ven 20 Jun 2008, 17:30 · Psikopat (Shaolanom)
+Un peu partout je crois en fait ^^
+
+--- #404 · msg503813 · Ven 20 Jun 2008, 17:35 · Maddi (Phi-Karaho - Team CII)
+Ouaaaaaaaaaiiiiiiiiiiiiiiiiiiii !!
+\o/
+(vais sortir Maddi du coma pour la peine )
+
+--- #405 · msg503820 · Ven 20 Jun 2008, 17:37 · rapadonf (Major Geek)
+et aussi en plaine
+
+géniales ces nouveautés, ça donne l'eau à la bouche
+
+--- #406 · msg503835 · Ven 20 Jun 2008, 17:57 · Mac Gyver 9 (Shaolanom)
+La censure est levée ? (bien sur que sur le type de l'action pas le reste)
+
+Il y a une news dans le jeux accesible à tous
+
+--- #407 · msg503843 · Ven 20 Jun 2008, 18:00 · PhilouZ (Graphiste de 650km)
+On peut parler de l'action "Cueillir des plantes" qui est disséminé sur beaucoup d'environnements mais pas de ce qu'elle peut rapporter.
+
+--- #408 · msg504502 · Sam 21 Jun 2008, 11:10 · jef91 (Shaolanom)
+tiens, c'est marrant, quand je clique sur une action, le "actions disponibles se décalent un peu sur la gauche...
+
+ya que chez moi que ça fait ça??
+
+--- #409 · msg504551 · Sam 21 Jun 2008, 11:53 · Goupilo (Mu-Karaho)
+L'action "cueillir des plantes" est donc nouvelle? Car je n'y avait pas accès avant
+
+Goupilo
+
+--- #410 · msg504553 · Sam 21 Jun 2008, 11:57 · zazaboum (Inahoderi - Avertie pour attitude irrespectueuse)
+[Citation de: Goupilo le Sam 21 Jun 2008, 11:53]
+
+> L'action "cueillir des plantes" est donc nouvelle? Car je n'y avait pas accès avant
+
+> Goupilo
+
+Oui, d'hier. Tu as les news sur le jeu qui sont en gras.
+
+--- #411 · msg504644 · Sam 21 Jun 2008, 13:56 · cat17 (Shaolanana)
+et combien de sortes de ressources differentes apporte cette nouvelle action ?
+
+--- #412 · msg504840 · Sam 21 Jun 2008, 18:27 · Marsue [al playa] (Moko Miss Archipel)
+Concernant cette nouvelle action "ceuillir des plantes", je vous conseille la lecture de ce sujet :
+
+[News] - [Censure ON] - Mets des fleurs dans ta barbe!
+[http://forum.650km.com/index.php?topic=37479.msg503807#msg503807]
+
+Attention, jusqu'à nouvel ordre, ce sujet est soumis à censures.
+
+--- #413 · msg507152 · Lun 23 Jun 2008, 22:20 · francky34 (Mokonaka)
+il y a une action auto ...qui nous empeche d'utiliser un sachet de thé pour rien
+
+Merci pour les étourdis comme moi
+
+--- #414 · msg507165 · Lun 23 Jun 2008, 22:28 · Angelstar (Grand stratéguerre de l'archipel)
+lol ça fait un petit moment déjà
+
+--- #415 · msg507169 · Lun 23 Jun 2008, 22:33 · francky34 (Mokonaka)
+...Je m'en étais jamais rendu compte...car normalement j'utilise mes artéfact avec des gants de chirurgien ...
+
+Mais avec l'euphorie des ruines ...me controle plus trés bien
+
+--- #416 · msg508597 · Mer 25 Jun 2008, 07:48 · Evolena (Phi-Karaho)
+Oui... avec 55% d'énergie, j'ai pas pu utiliser une graine de garana pour aller dans les ruines, puisque ça faisait dépasser 100% (et avec la précédente quête qui marchait pas au début, j'avais grillé mes derniers sachets de thé...).
+
+Sinon... c'est moi ou un des nouveaux objets fabricables avec un des nouveaux livres a déjà existé par le passé ? Parce que sinon, j'explique par pourquoi j'en avais déjà un dans l'inventaire, fabriqué avant la v2 je crois !
+
+--- #417 · msg509313 · Mer 25 Jun 2008, 21:48 · clikan (Shaolanana)
+Il semblerait que désormais, les icônes d'action du campement ne changent plus de place. Hasard, ou il s'agit d'une des améliorations du jour? En tout cas, c'est plus pratique
+
+--- #418 · msg510899 · Ven 27 Jun 2008, 18:38 · Goupilo (Mu-Karaho)
+Oui, c'est sûrement pas le hasard: du jour au lendemain, Pfffuit, tadaaaam, prshhhhhiiiii et flassshhhhhh...? Enfin bref, c'est encore l'équipe de 650 km qui nous surprend!
+
+--- #419 · msg510902 · Ven 27 Jun 2008, 18:40 · zazaboum (Inahoderi - Avertie pour attitude irrespectueuse)
+Je viens de les utiliser et elles bougent toujours
+
+--- #420 · msg510907 · Ven 27 Jun 2008, 18:43 · clikan (Shaolanana)
+Idem chez moi, ça devait être le hasard mercredi...
+
+--- #421 · msg511403 · Sam 28 Jun 2008, 14:00 · Goupilo (Mu-Karaho)
+Bon, chez moi aussi ça bouge...
+ça devait être le hasard, Pfffuit, tadaaaam, prshhhhhiiiii et flassshhhhhh... du jour au lendemain, ça bouge plus! et du lendemain au jour, hhhhhhsssalf, iiiiihhhhhsrp, maaaadat et tiufffp... ça bouge encore!
+
+--- #422 · msg519740 · Mer 09 Jui 2008, 17:05 · Orq64 (Inahoori)
+Je peux fabriquer une nouvelle bidouille de matière première : la p***** ** t****
+
+Comme je n'ai pas trouvé de nouveau livre, je ne sais pas comment ni depuis quand elle est apparue.
+Si quelqu'un peut m'en dire plus par mp évidemment, ce serait sympa.
+
+--- #423 · msg519742 · Mer 09 Jui 2008, 17:06 · zazaboum (Inahoderi - Avertie pour attitude irrespectueuse)
+[Citation de: Orq64 le Mer 09 Jui 2008, 17:05]
+
+> Je peux fabriquer une nouvelle bidouille de matière première : la p***** ** t****
+
+> Comme je n'ai pas trouvé de nouveau livre, je ne sais pas comment ni depuis quand elle est apparue.
+> Si quelqu'un peut m'en dire plus par mp évidemment, ce serait sympa.
+
+J'ai vu ça hier mais je ne sais pas d'où ça vient ni depuis quand. Du coup j'ai fabriqué pour la collec !
+
+--- #424 · msg519754 · Mer 09 Jui 2008, 17:14 · rex (Shaolanom)
+Moi ausi j'ai fabriqué pour la collec.
+Je me demande bien ce que ça peut annoncer ?
+
+--- #425 · msg519828 · Mer 09 Jui 2008, 18:43 · maya97 (Inahoderi)
+[Citation de: Orq64 le Mer 09 Jui 2008, 17:05]
+
+> Je peux fabriquer une nouvelle bidouille de matière première : la p***** ** t****
+
+> Comme je n'ai pas trouvé de nouveau livre, je ne sais pas comment ni depuis quand elle est apparue.
+> Si quelqu'un peut m'en dire plus par mp évidemment, ce serait sympa.
+
+A mon avis c'est en rapport avec les ruines. Par précaution j'en ai fabriqué quelques unes.
+
+--- #426 · msg519838 · Mer 09 Jui 2008, 19:03 · Angelstar (Grand stratéguerre de l'archipel)
+oui, ceux qui ont le livre adéquat peuvent la fabriquer
+bien entendu, elle servira très bientôt, mais pour quoi faire?.... ça vous verrez
+
+--- #427 · msg519847 · Mer 09 Jui 2008, 19:15 · zazaboum (Inahoderi - Avertie pour attitude irrespectueuse)
+Donc nous avons trouvé un livre ! J'ai pas dû faire la visite de cette section. Vais en faire quelques unes en plus alors.
+
+--- #428 · msg519861 · Mer 09 Jui 2008, 19:27 · valinor (Mu-Karaho)
+[Citation de: zazaboum le Mer 09 Jui 2008, 19:15]
+
+> Donc nous avons trouvé un livre ! J'ai pas dû faire la visite de cette section. Vais en faire quelques unes en plus alors.
+
+Le livre, on l'avait déjà mais l'objet vient d'être rajouté.
+
+--- #429 · msg519873 · Mer 09 Jui 2008, 19:44 · maya97 (Inahoderi)
+[Citation de: valinor le Mer 09 Jui 2008, 19:27]
+
+> [Citation de: zazaboum le Mer 09 Jui 2008, 19:15]
+
+> > Donc nous avons trouvé un livre ! J'ai pas dû faire la visite de cette section. Vais en faire quelques unes en plus alors.
+
+> Le livre, on l'avait déjà mais l'objet vient d'être rajouté.
+
+Oui ça ne l'était pas à 18 h 43 quand j'ai posté. Pas de nouveau livre donc.
+
+--- #430 · msg519888 · Mer 09 Jui 2008, 19:58 · zazaboum (Inahoderi - Avertie pour attitude irrespectueuse)
+OK, merci. Comme je ne regarde jamais ce que permettent de faire les livres...
+
+--- #431 · msg519920 · Mer 09 Jui 2008, 21:04 · Orq64 (Inahoori)
+Merci de vos éclaircissements. C'est vrai que c'est subtil de rajouter un objet comme ça, discrètement.
+
+Merci Angel d'avoir levé le doute.
+
+--- #432 · msg519943 · Mer 09 Jui 2008, 21:32 · Syl (Inahoderi)
+[Citation de: Orq64 le Mer 09 Jui 2008, 17:05]
+
+> Je peux fabriquer une nouvelle bidouille de matière première : la p***** ** t****
+
+Je ne m'y ferai jamais à ces abréviations...je cherchais comment fabriquer une Pomme de Terre
+
+Oui, oui...je sors !...
+
+--- #433 · msg520013 · Mer 09 Jui 2008, 22:52 · Erebos (Inahoori)
+Je viens de comprendre (et voir) juste à l'instant
+
+--- #434 · msg520125 · Jeu 10 Jui 2008, 09:32 · tintin007t (Mélanahnis)
+J'ai cherché dans ma liste de fabrication, et j'ai rien trouvé...
+Me manque quel livre Bizarre, je croyais bien tous les avoir...
+Vous pourriez m'envoyer un petit MP please pour m'ouvrir les yeux ?
+
+--- #435 · msg520127 · Jeu 10 Jui 2008, 09:36 · Maddi (Phi-Karaho - Team CII)
+Pareil je l'avais pas vu jusqu'à présent...
+Mais maintenant c'est dans mon inventaire
+
+Quand a ce que sa va permettre de faire, j'ai l'impression que sa sera lier avec un autre livre...
+
+--- #436 · msg520134 · Jeu 10 Jui 2008, 10:05 · Orq64 (Inahoori)
+MP envoyé, tintin.
+
+--- #437 · msg520167 · Jeu 10 Jui 2008, 11:24 · rapadonf (Major Geek)
+merci les gens pour le renseignement, je vais aller m'en fabriquer moi aussi
+
+--- #438 · msg520182 · Jeu 10 Jui 2008, 12:09 · prissou01 (Shaolanana)
+ah oui, je viens de remarquer aussi.
+
+en ai fait 1 au cas ou ( de tte facon j'ai pas les ressources pour en faire plus )
+
+--- #439 · msg520251 · Jeu 10 Jui 2008, 14:07 · Seven (Melanahbrico)
+ya une nouvelle quete !!!!
+ya une nouvelle quete !!!
+
+faut ouvrir un post!!!!!!!!
+ça a commencé???
+
+on peut foncer???
+
+--- #440 · msg520254 · Jeu 10 Jui 2008, 14:09 · zazaboum (Inahoderi - Avertie pour attitude irrespectueuse)
+J'y suis ! J'ai trouvé un truc mais pas encore la 1ère partie de ce qui est annoncé dans les news du jeu.
+
+--- #441 · msg520260 · Jeu 10 Jui 2008, 14:13 · Seven (Melanahbrico)
+Moi aussi, j'ai un TRUC !!!
+
+--- #442 · msg520290 · Jeu 10 Jui 2008, 14:33 · Lline (Modo)
+Le topic concernant la nouvelle quête [http://forum.650km.com/index.php?topic=38783.msg520258#msg520258] étant ouvert, merci d'en discuter plutôt là bas
+
+--- #443 · msg523744 · Mer 16 Jui 2008, 02:54 · mamzellealexe
+J'Aimerais mieux des roche a place des silex lol
+
+--- #444 · msg524204 · Mer 16 Jui 2008, 19:06 · prissou01 (Shaolanana)
+tien, un raccourcis pour le blog en haut, j'ai jamais remarqué
+
+--- #445 · msg524292 · Mer 16 Jui 2008, 21:02 · clikan (Shaolanana)
+Il est là depuis un certain temps pourtant
+
+En tout cas, pleins de jolies nouveautés grâce à la dernière quête: un grand merci aux dévs
+
+--- #446 · msg524302 · Mer 16 Jui 2008, 21:19 · theauchoco (Mu-Karaho)
+[Citation de: clikan le Mer 16 Jui 2008, 21:02]
+
+> Il est là depuis un certain temps pourtant
+
+> En tout cas, pleins de jolies nouveautés grâce à la dernière quête: un grand merci aux dévs
+
+oui, j'attend de voir à quoi elles servent, super graphismes et description en tout cas les devs
+
+--- #447 · msg524465 · Jeu 17 Jui 2008, 00:52 · rapadonf (Major Geek)
+En effets, superbes nouveautés, vivement les ruines et les prochains bouquins
+
+J'aurai besoin du livre de pyrotechnie pour préparer un beau feu d'artifice, il est caché où ?
+
+--- #448 · msg526147 · Sam 19 Jui 2008, 19:08 · prissou01 (Shaolanana)
+[Citation de: rapadonf le Jeu 17 Jui 2008, 00:52]
+
+> En effets, superbes nouveautés, vivement les ruines et les prochains bouquins
+
+> J'aurai besoin du livre de pyrotechnie pour préparer un beau feu d'artifice, il est caché où ?
+
+assemble les feux de detresse
+
+hum, j'aime bien le dessin de l'objet nouveau, tres jolie
+[Citation de: clikan le Mer 16 Jui 2008, 21:02]
+
+> Il est là depuis un certain temps pourtant
+
+j'aivais jamais bu vu, et moi qui cherchait dans les news a chaque fois
+
+--- #449 · msg526561 · Dim 20 Jui 2008, 19:51 · Goupilo (Mu-Karaho)
+Wouaouh! Les nouveaux objet débloqué grâce aux ruines sont FOR-MI-DABLES! C'est tout simplement un bonheur de découvrir l'ouverture des ruines près de chez soi; Mais en plus on a des super-objets permettant de survivre à tout ça!
+
+--- #450 · msg526736 · Lun 21 Jui 2008, 09:18 · Erebos (Inahoori)
+[Citation de: Gabby le Ven 20 Jun 2008, 17:26]
+
+> Hohoho, les montagnes deviennent bien sympathiques d'un coup...
+
+Oui les montagnes de Mokona sont bien sympathiques. Tout comme le cimetière d'Inaho.
+
+Ayant besoin de coquillages, je me demandais ce qu'il en était des plages de Melanah...
+
+--- #451 · msg526745 · Lun 21 Jui 2008, 09:51 · DianeNet (Mokonahiné - Team CII)
+Je n'ai pas constaté de différence
+
+--- #452 · msg526750 · Lun 21 Jui 2008, 10:02 · Erebos (Inahoori)
+Je viens de rectifier le nom de l'ile c'est Melanah avec le gros coquillage
+
+--- #453 · msg526915 · Lun 21 Jui 2008, 14:53 · rapadonf (Major Geek)
+L'icône d'une des dernière bidouille à changée depuis sont apparition, ça fait plus fabrication artisanale maintenant
+
+J'attends maintenant la fin de la maintenance pour voir les nouveau classement de mes ressources et bidouilles
+
+--- #454 · msg527053 · Lun 21 Jui 2008, 17:06 · DianeNet (Mokonahiné - Team CII)
+Sur Mélanah, il n'y a pas de barrière de corail ! (moins facile pour les coquillages)
+
+Jolie, la nouvelle icône pour la P de T
+
+--- #455 · msg527139 · Lun 21 Jui 2008, 19:06 · Erebos (Inahoori)
+[Citation de: DianeNet le Lun 21 Jui 2008, 17:06]
+
+> olie, la nouvelle icône pour la P de T
+
+Ah j'ai vu !
+
+C'est plutôt P en T
+
+--- #456 · msg527143 · Lun 21 Jui 2008, 19:08 · DianeNet (Mokonahiné - Team CII)
+Tu as raison
+
+--- #457 · msg527185 · Lun 21 Jui 2008, 19:59 · nathgyver (Inahoderi)
+et nouvelle sous section dans les ressources
+
+--- #458 · msg527196 · Lun 21 Jui 2008, 20:10 · Orq64 (Inahoori)
+Oui et dans les bidouilles aussi.
+
+Et les manuels sont devenus des livres comme les autres.
+
+--- #459 · msg528025 · Mer 23 Jui 2008, 10:57 · prissou01 (Shaolanana)
+[Citation de: Orq64 le Lun 21 Jui 2008, 20:10]
+
+> Et les manuels sont devenus des livres comme les autres.
+
+enefin les sous sections dans bidouille et le classement pas quetes !!!!!!!!!!!!!!!!
+
+--- #460 · msg528105 · Mer 23 Jui 2008, 12:52 · Angelstar (Grand stratéguerre de l'archipel)
+vous pourrez pas dire qu'on prend pas en compte vos demandes
+
+--- #461 · msg528258 · Mer 23 Jui 2008, 16:24 · Orq64 (Inahoori)
+[Citation de: Angelstar le Mer 23 Jui 2008, 12:52]
+
+> vous pourrez pas dire qu'on prend pas en compte vos demandes
+
+Je suis à peu près sûr que vous y aviez pensé avant, me trompe-je ?
+
+@prissou01 : Qu'est-ce que tu ne comprends pas ? "Manuel" (de survie, de couture) a été remplacé par "livre".
+
+--- #462 · msg530004 · Sam 26 Jui 2008, 04:12 · rapadonf (Major Geek)
+C'est énorme la quantité de nouveautés ce moi-ci
+
+Merci beaucoup beaucoup beaucoup
+
+--- #463 · msg530433 · Dim 27 Jui 2008, 12:47 · prissou01 (Shaolanana)
+[Citation de: Orq64 le Mer 23 Jui 2008, 16:24]
+
+> [Citation de: Angelstar le Mer 23 Jui 2008, 12:52]
+
+> > vous pourrez pas dire qu'on prend pas en compte vos demandes
+
+> Je suis à peu près sûr que vous y aviez pensé avant, me trompe-je ?
+
+> @prissou01 : Qu'est-ce que tu ne comprends pas ? "Manuel" (de survie, de couture) a été remplacé par "livre".
+
+ah, j'ai toujours cru que c'était des livres moi
+
+--- #464 · msg531085 · Lun 28 Jui 2008, 16:55 · shouppa (Melanahbrico - Avertie pour Spoil)
+[Citation de: News du jeu du 28 juillet]
+
+> Une modification de la procédure d'affichage des valeurs d'attaque et de défense a été effectuée
+
+je n'ai pas vu de différence...c'est bien lors des combats?
+quelqu'un pourrait il expliquer quelle est cette modification?
+
+--- #465 · msg531110 · Lun 28 Jui 2008, 18:03 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+[Citation de: shouppa le Lun 28 Jui 2008, 16:55]
+
+> je n'ai pas vu de différence...c'est bien lors des combats?
+> quelqu'un pourrait il expliquer quelle est cette modification?
+
+Il pouvait arriver que la valeur d'attaque et/ou de défense soit fausse. Ce petit problème est maintenant réglé.
+
+--- #466 · msg531119 · Lun 28 Jui 2008, 18:16 · shouppa (Melanahbrico - Avertie pour Spoil)
+d'accord...je pensais que c'etait une modification d'ordre graphique! merci de me rassurer, ainsi, je ne suis pas bigleuse lol!
+
+--- #467 · msg531913 · Mer 30 Jui 2008, 08:59 · Maddi (Phi-Karaho - Team CII)
+*arrive apres le combat*
+
+Le classement des objets de quetes quel bonheur !!!
+Pareil pour les bidouilles... Meme si je reconnais que j'ai du mal a savoir quoi est ou pour certaine (mais c'est comme tout ca viendra ^^)
+Aller il manque plus qu'a trier les equipements et se sera parfait ! (bien que séparer armes et vetements avait deja soulager les recherche ^^ )
+
+--- #468 · msg532975 · Jeu 31 Jui 2008, 20:20 · rapadonf (Major Geek)
+Et avec les nouveaux livres ce ne sont pas les nouveautés qui manquent en ce beau mois de juillet
+
+Pour les équipements, moi je verrai bien un regroupement par type de tenue (tissu, toile, cuir,...)
+
+Je retourne chercher les 2-3 bricoles qui me manquent encore, j'espère tout avoir avant la fermeture !
+
+Merci Omegame, comme toujours, pas moyen de se lasser de ce fabuleux jeu
+
+--- #469 · msg533075 · Jeu 31 Jui 2008, 23:03 · lesurvivant (Shaolanom)
+[Citation de: Maddi le Mer 30 Jui 2008, 08:59]
+
+> *arrive apres le combat*
+> Le classement des objets de quetes quel bonheur !!!
+
+oui, que du bonnheur
+et avec les nouveaux livres a venir
+
+--- #470 · msg533085 · Jeu 31 Jui 2008, 23:14 · Byakko (Inahoori)
+[Citation de: rapadonf le Jeu 31 Jui 2008, 20:20]
+
+> Pour les équipements, moi je verrai bien un regroupement par type de tenue (tissu, toile, cuir,...)
+
+le mieux ca serait plutot par type je pense ( armes d'hast, corps à corps, gants, veste , pantalon, etc...)
+
+--- #471 · msg533089 · Jeu 31 Jui 2008, 23:16 · Angelstar (Grand stratéguerre de l'archipel)
+concernant le classement de l'inventaire, je réfléchi à un système un peu plus simple de classification.
+Pourquoi pas mettre 1 seule rubrique Artefact au lieu de "artefact" et "bidouille"? On y pensera un peu plus tard
+
+--- #472 · msg533438 · Ven 01 Aoû 2008, 15:21 · Maddi (Phi-Karaho - Team CII)
+Euh... la Angel j'avoue ne pas comprendre ce que tu veux dire en gros c'est de rassembler artefact et bidouille ?
+Se sont quand meme deux grosse categorie, ca risque pas d'embrouiller plus qu'autre chose ?
+Pour ma part ce que je verrais le mieux avec "bidouille" c'est "chasse et peche" (qui sert pas a grand chose ^^')
+
+--- #473 · msg533439 · Ven 01 Aoû 2008, 15:24 · Byakko (Inahoori)
+les truc qui serait bien ca serait rassembler artefacts de santés et bidouilles de santé
+
+--- #474 · msg533440 · Ven 01 Aoû 2008, 15:25 · valinor (Mu-Karaho)
+Moi, j'aimerais bien qu'on arrête d'utiliser le mot "bidouille".
+
+Je ne suis pas un puriste de la langue française mais qu'on mette une brique dans la même section qu'un appât de crustacés me gêne un peu.
+
+De là à dire que je sais quoi mettre à la place est faux, ce doit être super galère mais bidouille était un bon nom au début du jeu mais là, il y a vraiment trop de choses dedans.
+
+--- #475 · msg533442 · Ven 01 Aoû 2008, 15:27 · Byakko (Inahoori)
+bah on a qu'a dire objets fabriqués mais je trouve ça moins marrant
+
+--- #476 · msg533645 · Ven 01 Aoû 2008, 22:56 · loulou2110 (Élue Inahoderi des ruines de la V2)
+On a qu'à dire "Bidouilles et autres trucmuches"
+Sinon, c'est vrai que c'est sympa d'avoir classé ces bidouilles, bon, pour l'instant je suis encore un peu perdue, et en plus je suis très intriguée par certains onglets encore vides, mais on va s'habituer!! Et on va découvrir ces nouveautés!!
+
+--- #500 · msg540871 · Lun 18 Aoû 2008, 04:24 · chupok
+On a des nouvelles concernant le tube en acier que certains ont dépense un peu vite?... Y a encore le tps le tps de rassembler tous les composants pour la forges mais bon... si y avait moyen d'en récupérer un autre, ce serait quand même du bonheur ( ou on attend les nouvelles ruines?)
+
+--- #501 · msg540886 · Lun 18 Aoû 2008, 09:00 · Bigbentem (Mister Inaho)
+Pas de décision prise encore donc patience....
+
+--- #502 · msg541620 · Mar 19 Aoû 2008, 16:01 · Gzu27 (Inahoori)
+Sympa l'idée de mettre une partie "censuré" et une partie "fais-toi plèz'", j'espère sincèrement que ça fonctionnement. On verra à l'usage
+
+Mais une question tout de même, pourquoi avoir mis "Aide et F.A.Q." dans la partie non-censuré ?
+
+Edit : Je sais que mon message n'est pas vraiment à sa place ici, mais après avoir réfléchi longuement (en tous cas au-delà du temps réflexe) j'ai pas trouvé d'endroit plus approprié, alors nouveauté pour nouveauté...
+
+--- #503 · msg541631 · Mar 19 Aoû 2008, 16:31 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+Parce que c'est plus facile d'aider si la question est exprimée clairement, sans initiales (y en a tellement qu'on finit par s'y perdre), demi-mots et autre "j'espère pas en dire trop, mais vais-je me faire comprendre"...
+
+--- #504 · msg541642 · Mar 19 Aoû 2008, 16:41 · Gzu27 (Inahoori)
+Ça se tient, merci
+
+--- #505 · msg550017 · Mar 02 Sep 2008, 16:28 · Dark PhilouZ (Graphiste de 650km)
+De rien.
+
+--- #506 · msg550200 · Mar 02 Sep 2008, 20:32 · FC EL DIABLO (Mu-Karaho)
+Il y a eu du changement concernant la bouteille d'huile et la bouteille d'alcool. Sympas les nouvelles icônes
+
+--- #507 · msg550201 · Mar 02 Sep 2008, 20:34 · rex (Shaolanom)
+Moi le nouvel icone de la bouteille d'huile me donne l'impression qu'on pourra certainement, un jour, fabriquer nous meme l'huile.
+
+--- #508 · msg556024 · Ven 12 Sep 2008, 14:52 · Minibenou (Inahoori)
+Reste plus qu'à implanté des graine de tournesol ou des olives
+
+--- #509 · msg560929 · Jeu 18 Sep 2008, 14:19 · Rasta
+Je suis désolé si je vais demander quelque chose qui a déjà été demandé maintes fois. Je n'ai pas eu le courage de faire une recherche sur le forum
+
+Est-ce voulu que dans l'aide du jeu, la liste des livres soit incomplète ? Est-ce relatif aux nouveautés de la V2 justement, et vous ne désirez pas dévoiler ces livres pour le moment, ou est-ce simplement un défaut de mise à jour ?
+Si c'est le cas, ai-je le droit de poster un nom de livre non présent dans la liste, sans y préciser ses caractéristiques ?
+Et où dois je poster ?
+
+--- #510 · msg560937 · Jeu 18 Sep 2008, 14:27 · Dark PhilouZ (Graphiste de 650km)
+Les aides de jeu sont actuellement en remaniement par les modérateurs du forum, elles arriveront prochainement plus complètes et jolies que jamais.
+
+--- #511 · msg562415 · Sam 20 Sep 2008, 10:49 · minella
+Bonjour à toutes et a tous,
+
+arfff je ne sais si je dois m'exprimer dans cet endroit. J'ai pas trop l'habitude de venir sur le forum, et j'avoue qu'il y a beaucoup à lire !!!!!
+
+je vais donc essayer de poser ma question en espérant ne pas déroger à la règle.
+
+ma question est la suivante :
+
+Haqa veut des papillons ..soit je veux bien moi et cela m'arrangerait de faire un échange avec ce brave homme.
+
+Doit -on être équipé pour aller à la chasse aux papillons ?
+Devons nous avoir un statut particulier ?
+Et y a t-il sur notre ile des papa des papi des papillons ?
+
+merci pour vos réponses
+
+cordialement et amicalement
+
+--- #512 · msg562610 · Sam 20 Sep 2008, 15:40 · Orq64 (Inahoori)
+En effet, tu n'es pas vraiment dans le bon topic. Celui-ci a été ouvert pour faire remonter les nouveautés permanentes que l'on découvre sur le jeu, donc pas les events particuliers, quêtes, concours, etc.
+
+D'autant qu'il y en a 2 qui traitent de cette quête/concours, intitulés "[Actif]Le mariage d'Hina", l'un avec spoil (libre de toute censure, hormis les règles générales applicables sur le forum), l'autre censuré.
+Tu trouveras aisément les liens en cliquant par exemple sur "Discussions récentes non lues".
+
+--- #513 · msg564433 · Mar 23 Sep 2008, 16:20 · sebllorente (Melanahnis)
+Des points d'aventures dans la boutique et payable avec un code audiotel !!!!!!!!
+Moi je dis bien vu l'aveugle
+
+--- #514 · msg564462 · Mar 23 Sep 2008, 16:38 · Dark PhilouZ (Graphiste de 650km)
+La plus grosse nouveautés est la possibilité de payer de gros objets par plusieurs code audiotel.
+
+--- #515 · msg564481 · Mar 23 Sep 2008, 16:50 · sebllorente (Melanahnis)
+Alors là, je suis sur le cul
+Je vais me payer un ti truc tout de suite

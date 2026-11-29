@@ -1,0 +1,141 @@
+# [Bug] La fenêtre de la grande carte ne s'ouvre pas
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=15022.0
+messages: 22 (captures lues : 2)
+
+--- #0 · msg276541 · Mer 19 Sep 2007, 21:44 · Sansan4387
+Bonjour,
+
+je n'arrive pas à me servir de la mini-carte, quand je clique sur la croix rouge, c'est la page sur laquelle je me trouve qui s'actualise mais l'agrandissement de la mini carte ne s'affiche pas. J'ai essayé avec Fire Fox et c'est pareil !
+
+je ne comprend es ce qu'il faut que je télcharge un logiciel spécial ?
+
+--- #1 · msg276543 · Mer 19 Sep 2007, 21:46 · Touki (Inahoderi)
+est ce que tu bloques les fenêtre pop up? ça peut expliquer.
+
+--- #2 · msg276611 · Mer 19 Sep 2007, 23:51 · Sansan4387
+non toujour rien pourtant
+j'ai débloque les fenêtres pop-up j'ai fait redémarrer internet explorer
+
+bonne nuit
+
+--- #3 · msg276650 · Jeu 20 Sep 2007, 00:48 · jack59 (Mu-Karaho)
+Ne t'en fait pas ,cela ne t'empêche pas de jouer.
+Car j'ai le même problème que toi ,depuis bellelurette . je ne voie que des petit
+carrés avec un X au centre. Le seul moment lorsque cela a fonctionner était sur
+bêta.
+Bonne fin de journée
+
+--- #4 · msg276686 · Jeu 20 Sep 2007, 02:18 · Angelstar (Grand stratéguerre de l'archipel)
+donne nous plus d'info, ta version d'IE, quel version de windows? as tu testé via firefox?
+
+--- #5 · msg276690 · Jeu 20 Sep 2007, 02:58 · jack59 (Mu-Karaho)
+internet ex. 7
+
+vers. 7.0.573011
+
+chiffrement 128bits
+
+testé avec et sans firefox
+
+--- #6 · msg276695 · Jeu 20 Sep 2007, 07:07 · Sansan4387
+[Citation de: jack59 le Jeu 20 Sep 2007, 02:58]
+
+> internet ex. 7
+
+> vers. 7.0.573011
+
+> chiffrement 128bits
+
+> testé avec et sans firefox
+
+c'est pareil pour moi sauf qu'il n'y a rien du tout qui s'affiche, même pas des petits carrés avec un x au centre
+
+--- #7 · msg276734 · Jeu 20 Sep 2007, 09:18 · Lline (Bibliothécaire)
+Jack, pour la grande carte qui s'affiche mal, c'est pareil chez tout le monde, ça dépend en fait de l'île sur laquelle tu es, par exemple sur Inaho ça fonctionne (à une case près ^^).
+
+Par contre, que la grande carte ne s'ouvre pas, ça c'est plus insolite... Tu n'aurais pas un bandeau mince qui s'affiche en haut de ta fenêtre quand tu essayes de cliquer sur la croix rouge, Sansan ?
+
+--- #8 · msg277067 · Jeu 20 Sep 2007, 19:16 · Sansan4387
+non il n'y as rien qui s'affiche mais j'entend un son quant je clique sur cette croix
+
+--- #9 · msg277150 · Jeu 20 Sep 2007, 22:55 · Lline (Bibliothécaire)
+Le son est sûrement lié à un blocage de l'ouverture de la fenêtre mais pour quelle raison ou plutôt où est-ce que ça peut se modifier... ça... aucune idée pour ma part
+
+--- #10 · msg277295 · Ven 21 Sep 2007, 11:01 · Gzu27 (Inahoori)
+Peut-être que c'est javascript et java qui ne sont pas activés.
+Tu peux essayer, ça mange pas de pain
+
+Pour IE : Outils > Options internet > Onglet avancé, tu as 2 cases à cocher. Appliquer et ok.
+
+Pour Firefox : Outils > Options > Onglet Contenu, là pareil, 2 cases à cocher, puis ok.
+
+--- #11 · msg277336 · Ven 21 Sep 2007, 12:35 · shanti (Phi-Karaho)
+J'ai le même souci sur mon ordi du boulot, qui est sur IE7. Quand je clique il ne se passe absolument rien, alors qu'avant (à la V1 donc) ca marchait nickel.
+
+Chez moi sous FF par contre pas de problème.
+
+Bon c'est pas très grave, je ferai sans en attendant que ca soit résolu. A moins que ce ne soit mon patron qui le bloque pour m'empecher de jouer en bossant...
+
+--- #12 · msg278669 · Dim 23 Sep 2007, 17:45 · nono190302 (Mokonahiné)
+J'ai le même soucis j'ai essayé firefox 2.0.0.7 et ie 6.0.2900. Dans le sdeux cas j'ai la fenêtre qui s'ouvre la premiere ligne qui s'affiche pis plus rien...
+Si qqn a une solution je suis preneuse car la je viens de trouver mon dernier bout de carte au tresor mais a cause de ce bug je ne peux pas trouver mon coffre.... je vous laisse imaginer mon impatience...
+
+--- #13 · msg279452 · Lun 24 Sep 2007, 20:41 · Sansan4387
+non ca ne marche toujour pas j'ai fait tout ce que tu m'a dit de faire Gzu27, j'ai même fait redémarer mon ordi mais il n'y a toujour rien qui s'affiche
+
+c'est vraie que cela ne m'empèche pas de jouer mais je ne sais jamais ou je met mes pièges alors c'est quand même un peu ennuyant !!
+
+--- #14 · msg279458 · Lun 24 Sep 2007, 20:52 · francky34 (Mokonaka)
+tu sais sansan...a l'époque sous la v1 ...
+On avait pas le droit a l'emplacement des pieges et des filets
+
+--- #15 · msg279469 · Lun 24 Sep 2007, 21:07 · Sansan4387
+oui je suis d'accord avec toi mais maintenant qu'on y a le droit autant en profiter et puis la plus part des joueurs l'on cette carte donc je ne vois pas pourquoi je n'y aurais pas le droit !
+
+--- #16 · msg279530 · Lun 24 Sep 2007, 22:33 · danalice (Mokonahiné)
+bonsoir à tous,
+je me joins à vous pour vous dire chez moi non plus ça ne fonctionne pas!!!! je suis sous IE7, avec la V1 cela ne posait aucun problème, je suis d'accord pour l'emplacement des pièges, pouquoi ne pourrais-t-on pas en profiter?
+j'espère que quelqu'un de fûté en informatique trouvera une solution
+
+--- #17 · msg282109 · Ven 28 Sep 2007, 11:41 · Seregmegilmor
+[Citation de: Sansan4387 le Jeu 20 Sep 2007, 19:16]
+
+> non il n'y as rien qui s'affiche mais j'entend un son quant je clique sur cette croix
+
+Bonjour,
+
+Ce détail me fait penser à quelque chose, il me semble que la barre d'outils Yahoo intègre un anti popup qui produit un petit son quand elle en bloque un.
+
+Je vérifierais, en faisant un clic droit sur les barres d'outils pour voir lesquelles sont affichées et lesquelles ne le sont pas, si tu n'aurais pas la barre yahoo (ou google) d'installée sur le pc, mais non affichée dans les navigateurs, et qui bloquerait le popup avec sa propre fonctionnalité intégrée.
+
+--- #18 · msg286486 · Jeu 04 Oct 2007, 14:28 · Looping ([Mokona ModerA-Team])
+Toujours d'actualité ?
+
+--- #19 · msg289700 · Mer 10 Oct 2007, 17:14 · clank1
+Bonjour à tous.
+Je suis nouveau venu et j'ai le même souci concernant la grande carte. J'ai quand même trouvé une solution de dépannage: quand vous êtes connecté à votre compte, il suffit de modifier l'adresse de la page dans la barre d'adresse en écrivant: www.650km.com/jeu/carte.html [http://www.650km.com/jeu/carte.html]
+
+Mainenant je viens de trouver une carte au trésor et le lien permettant de la lire me fait le même coup... et là je peux pas deviner l'adresse. Si quelqu'un a des suggestions, je suis preneur.
+
+Bon jeu à tous!
+
+--- #20 · msg289766 · Mer 10 Oct 2007, 18:56 · Gzu27 (Inahoori)
+La carte s'ouvre dans un pop-up.
+
+Vérifiez si vous n'avez pas un anti-popup quelconque (la barre Google, AdBlock Plus, etc.). Si c'est le cas débloquez ce qui provient de 650km
+Ça necessite aussi que les javascripts soient activés.
+
+--- #21 · msg289957 · Mer 10 Oct 2007, 21:24 · Sansan4387
+bonsoir à tous
+
+merci beaucoup clank1 pour ton idée ! ca marche j'arrive voir ma carte en grand !
+
+j'ai quand même débloqué dans les barre d'outil tous les anti pop-up pour voir mais c'est toujour pareil.
+
+la technique de clark1 fonctionne donc c'est le principal !
+merci à tous ceux qui ont répondu à ce message
+
+@ bientôt
+Sandrine

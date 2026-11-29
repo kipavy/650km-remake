@@ -1,0 +1,84 @@
+# bug achat graine
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=51578.0
+messages: 13 (captures lues : 1)
+
+--- #0 · msg656970 · Ven 27 Fév 2009, 17:43 · vero11490 (Shaolanana)
+bonjour !
+le code de commande de guarana par sms a changer j'ai essayer deux fois sans résultat sa m'envoi par retour une erreur de syntaxe pourquoi
+retour du message!
+optelo(sms non surtaxé)-désoler,votre message comprend une erreur de syntaxe.
+
+--- #1 · msg657119 · Ven 27 Fév 2009, 23:17 · christine78
+Moi aussi je me suis fait piègée, j'ai envoyé 2 SMS pour rien. En fait c'est toujours l'ancien N° 81004 avec mot de passe envoi.
+
+Sympas la non réponse....
+
+Le jeu est super, mais là je commence à croire que nous comptons pour des prunes, je rappel qu'il y a tjs le bug de la quete du tombeau et qu'apparement les pertes subies sont perdues pour de bon, puisque non réponse des devs aux bps
+
+Bon jeu qd même
+
+Christine
+
+--- #2 · msg657809 · Dim 01 Mar 2009, 23:06 · thepenguin (Mokonaka)
+Juste pour pas poster un nouveau sujet, comment ca se fait que un appel a 1.35euros plus deux minutes a 0.34euros/minute me coutent 4 euros au lieu de environ 2?
+
+--- #3 · msg657819 · Dim 01 Mar 2009, 23:43 · Mac Gyver 9 (Shaolanom)
+avec un gsm ou tel fixe ? j'ai eu une fois la blague et c'était 2 fois plus cher par GSM mais pas sur 650 km...donc à confirmer...
+
+--- #4 · msg657824 · Dim 01 Mar 2009, 23:59 · thepenguin (Mokonaka)
+Avec un téléphone portable...
+SI il y a une différence, ca aurait quand meme utilse de le noter...
+
+--- #5 · msg657938 · Lun 02 Mar 2009, 11:31 · Angelstar (Grand stratéguerre de l'archipel)
+bonjour,
+
+si j'ai bien compris votre souci c'est que vous avez utilisés le paiement par SMS (double) au 81004 et que les codes ne fonctionnent pas?
+
+Pour information Optelo s'assure que les codes que vous récupérez par l'ancien numéro fonctionne tout de même sur le jeu. Si ce n'est pas le cas il faut utiliser le formulaire http://www.passup.net/help .
+
+Les modifications de numéros, dans la mesure où nous sommes informés, ne devraient pas vous poser de souci quant à l'utilisation des codes audiotel que vous recevez.
+
+thepenguin je ne comprends ton souci... si tu as une facture de 4€ pour un appel audiotel 1.35+0.34€/mn (sur poste fixe s'entend), je t'invite également à utiliser le formulaire de support client.
+
+--- #6 · msg657942 · Lun 02 Mar 2009, 11:38 · thepenguin (Mokonaka)
+Bah justement, c'était pas sur poste fixe mais il n'y a pas marqué que c'est plus cher d'appeler avec un portable, ca aurait été cool de l'indiquer...
+
+--- #7 · msg657972 · Lun 02 Mar 2009, 12:29 · Angelstar (Grand stratéguerre de l'archipel)
+ce n'est pas plus cher pour l'appel lui-même, mais certains opérateurs doivent certainement faire payer des services complémentaires... là par contre ça dépend de votre forfait/opérateur.
+
+--- #8 · msg658025 · Lun 02 Mar 2009, 14:36 · thepenguin (Mokonaka)
+Ok merci de la réponse
+
+--- #9 · msg658040 · Lun 02 Mar 2009, 15:02 · Mac Gyver 9 (Shaolanom)
+tu n'as pas eu un message donnant les différents tarif poste fixe / GSM et puis que ce sera payant après le bip ? evidement, c'est compté depuis le début si on accepte...j'avais pas fais attention...c'est quand j'ai remarqué que je n'avais plus de crédit que je m'en suis rendu compte...
+
+Je précise que le coup de la carte vidée n'était pas pour 650 km...
+
+J'ai eu une fois ca mais je ne sais plus si c'est chez optelo ou pas...
+
+--- #10 · msg658087 · Lun 02 Mar 2009, 16:31 · vero11490 (Shaolanana)
+[Citation de: Angelstar le Lun 02 Mar 2009, 11:31]
+
+> bonjour,
+
+> si j'ai bien compris votre souci c'est que vous avez utilisés le paiement par SMS (double) au 81004 et que les codes ne fonctionnent pas?
+
+> Pour information Optelo s'assure que les codes que vous récupérez par l'ancien numéro fonctionne tout de même sur le jeu. Si ce n'est pas le cas il faut utiliser le formulaire http://www.passup.net/help .
+
+> Les modifications de numéros, dans la mesure où nous sommes informés, ne devraient pas vous poser de souci quant à l'utilisation des codes audiotel que vous recevez.
+
+> thepenguin je ne comprends ton souci... si tu as une facture de 4€ pour un appel audiotel 1.35+0.34€/mn (sur poste fixe s'entend), je t'invite également à utiliser le formulaire de support client.
+
+oui l'ancien numéro marche pour les achats sms sauf que la on édite 2 fois envoi ,car si mes souvenirs sont bon avant le premier c'était clef et le deuxième pour confirmer était envoi.
+
+--- #11 · msg658298 · Lun 02 Mar 2009, 22:20 · christine78
+En fait le souci, des 2 premiers messages, c'était que le nouveau n°81061 ne fonctionnait pas au 27 Février, J'ai fait 2 essai avec ce n°, donc 2 SMS pour rien, et j'ai essayé avec l'ancien, le 81004 et ça marchait, j'en conclu que le nouveau n° n'était pas encore en service (sms non surtaxé-désoler,votre message comprend une erreur de syntaxe).voilà pourquoi je dis que j'ai perdu 2 SMS.
+je sais pas si il marche maintenant, j'ai rien acheté depuis.
+En pconclusion our acheter 5 pets de lapin ,ça m'a couté donc 4 sms (2 pour rien et 2 sur l'ancien n° qui a fonctionné.
+
+--- #12 · msg658301 · Lun 02 Mar 2009, 22:23 · christine78
+Donc, Angelstar , c'est l'inverse que ce que tu as mis plus haut
+
+Christine

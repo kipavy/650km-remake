@@ -1,0 +1,39 @@
+# amanites phalloïdes
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=63628.0
+messages: 7 (captures lues : 3)
+
+--- #0 · msg806479 · Ven 09 Avr 2010, 15:44 · Ludi33
+Bonjour
+Voilà j'ai eu un gros bug sur les amanites phalloïdes : j'avais beau en cueillir je n'en avais qu'1 en stock (je m'en suis rendue compte qu'au bout d'au moins une 50aine ramassée). J'ai fait une réparation de compte avec l'outil du profil, maintenant c'est bon ça marche mais le compteur a été remis à 0 sur les amanites phalloïdes. Comment je peux récupérer celles perdues
+
+--- #1 · msg820324 · Ven 30 Avr 2010, 21:59 · jubjub
+il faut donner ton pseudo pour qu'angelstar puisse faire un tour sur ton compte
+bon courage
+
+--- #2 · msg820421 · Ven 30 Avr 2010, 22:51 · Sonette (Shaolanana)
+Hello,
+
+J'ai exactement le même souci : ramassage d'amanites, 1 en stock et passage à 0 après correction du compte. Mon pseudo sur le jeu est Sonette et je suis actuellement en C-7 sur Shaolan.
+
+Merci de votre bienveillante intervention !
+
+--- #3 · msg820447 · Ven 30 Avr 2010, 23:00 · Sonette (Shaolanana)
+Je complète mon post précédent : la fonction "ramasser des amanites" ne fonctionne plus. J'ai l'erreur "java.lang.NullPointerException"...
+
+--- #4 · msg820451 · Ven 30 Avr 2010, 23:01 · Ludi33
+Même pseudo ici que sur le jeu.
+
+--- #5 · msg820725 · Sam 01 Mai 2010, 14:30 · gast147 (Mu-Karaho)
+Salut,
+
+Idem pour moi, une belle exception java après réparation du compte !
+
+Mon pseudo sur le jeu est gast147.
+
+Merci,
+Gast
+
+--- #6 · msg822302 · Lun 03 Mai 2010, 21:48 · Sonette (Shaolanana)
+A priori, tout est rentré dans l'ordre pour moi et il me semble que mon stock est à jour. Merci beaucoup s'il y a eu intervention et merci,... même si ce n'est pas le cas !

@@ -1,0 +1,224 @@
+# [Outil - Au voleur] Calculateur ressources
+
+forum: Robinson aide Vendredi
+source: http://forum.650km.com/index.php?topic=46675.0
+messages: 33 (captures lues : 2)
+
+--- #0 · msg595887 · Sam 15 Nov 2008, 03:00 · symbiont
+Salut à tous
+
+Je suis fiers de vous présenter, ce matin le nouveau calculateur pour la quête " Au voleur "
+
+Comme d'hab ... ceux qui ont des idées faites le savoir
+
+Voici le lien http://symbiont.fr/voleur/
+
+--- #1 · msg595891 · Sam 15 Nov 2008, 03:55 · clikan (Shaolanana)
+Merci Symbiont, c'est encore un outil bien pratique
+
+--- #2 · msg595894 · Sam 15 Nov 2008, 06:39 · Orq64 (Inahoori)
+Quelques petites fautes d'orthographe à corriger :
+
+Dans la première phrase : est ==> es
+va ==> vas
+
+Et aussi : 2 ieme ==> 2ème
+3 ieme ==> 3ème
+
+--- #3 · msg595944 · Sam 15 Nov 2008, 11:17 · symbiont
+Quelqu'un se rappel de la premiere formule ?
+
+Et ou des suivnates ?
+
+--- #4 · msg595946 · Sam 15 Nov 2008, 11:31 · Ayana (Phi-Karaho)
+Vous avez besoin de:
+*acheter l’avis de recherche pour (niveau x 10) PA
+*aller sur xxx donc 300 poissons pour ceux qui ne sont pas de cette ile.
+*Tenter une diversion = 200 x niveau coquillages, 50 x niveau poissons et 5 x (niveau/10) graisse animale
+*Defendre votre vie = (200 x niveau) tissus.
+
+--- #5 · msg595951 · Sam 15 Nov 2008, 11:38 · symbiont
+Merci Ayana
+
+Version 0.6 à jour !
+
+Log [http://symbiont.fr/voleur/log.php]
+
+--- #6 · msg595977 · Sam 15 Nov 2008, 12:21 · maxtheo (Shaolanom)
+merci cest super j'aime ce forum actif et bien vivant et les bonnes idées comme celle ci
+
+--- #7 · msg595981 · Sam 15 Nov 2008, 12:25 · tametame (Mokonaka)
+c'est bien sa mais...
+j'ai mis lvl 150 et sa marche c'est trop drole
+
+--- #8 · msg597261 · Lun 17 Nov 2008, 18:50 · atanas (Mu-Karaho)
+quelqu'un a tenté la quete au niveau zero?
+
+--- #9 · msg597276 · Lun 17 Nov 2008, 19:02 · zazaboum (Inahoderi)
+Super, merci car je m'en souviens jamais.
+
+--- #10 · msg597519 · Lun 17 Nov 2008, 23:09 · Kyborash (Shaolanana)
+Juste une petite correction que tu dois apporter sur le calcul de "5 x (niveau/10) graisse".
+Si ça donne un chiffre à virgule, tu dois arrondir à l'entier inférieur, et non supérieur.
+Pour preuve, je suis au niveau 25 et je n'ai eu besoin que de 12 graisses animales (ton outil m'en indique 13 ^^)
+
+A part ça, sympa, ça évite de sortir la calculette et de se rappeler des formules
+
+--- #11 · msg598884 · Jeu 20 Nov 2008, 10:28 · symbiont
+[Citation de: Kyborash le Lun 17 Nov 2008, 23:09]
+
+> Juste une petite correction que tu dois apporter sur le calcul de "5 x (niveau/10) graisse".
+> Si ça donne un chiffre à virgule, tu dois arrondir à l'entier inférieur, et non supérieur.
+> Pour preuve, je suis au niveau 25 et je n'ai eu besoin que de 12 graisses animales (ton outil m'en indique 13 ^^)
+
+> A part ça, sympa, ça évite de sortir la calculette et de se rappeler des formules
+
+A je pensais le contraire ....
+
+Merci je m'en occupe !
+
+EDIT
+Voila c'est bon !!!
+
+--- #12 · msg598888 · Jeu 20 Nov 2008, 10:34 · Syl (Miss Inaho)
+Je découvre à l'instant ce nouveau calculateur...Hop dans mes "favoris" !
+
+Je suis toujours aussi fan Symbiont
+
+--- #13 · msg598964 · Jeu 20 Nov 2008, 12:18 · symbiont
+Lol ...
+
+Quitte a faire des trucs, je préféré les faire partagés
+
+Si vous avez des idées n'hésiter pas a me MP
+
+--- #14 · msg598969 · Jeu 20 Nov 2008, 12:20 · floflo76 (Inahoori)
+Idée : calculateur pour la quête du tombeau perdu...ce serait le top cà !
+
+--- #15 · msg598983 · Jeu 20 Nov 2008, 12:34 · zazaboum (Inahoderi)
+Les quantités sont fixes, il suffit de les noter quelque part.
+
+--- #16 · msg598991 · Jeu 20 Nov 2008, 12:40 · floflo76 (Inahoori)
+Bon alors un calculateur de forge, même si les quantités sont fixes, il faudrait calculer les ressources de bases nécessaires à sa réalisation.
+
+--- #17 · msg598992 · Jeu 20 Nov 2008, 12:41 · zazaboum (Inahoderi)
+ouaip
+
+--- #18 · msg599000 · Jeu 20 Nov 2008, 12:48 · valinor (Mu-Karaho)
+Je peux faire ça si symbiont ne s'en occupe pas (et que les devs n'ont pas de choses à redire).
+
+--- #19 · msg599012 · Jeu 20 Nov 2008, 13:15 · Le Troll (Inahoori)
+Vraiment sympa, Merci symbiont .
+
+--- #20 · msg599022 · Jeu 20 Nov 2008, 13:30 · pinky3022 (Shaolanom)
+je suis en train de le faire... Ça va encore mettre un chti peu de temps mais c'est pour bientôt... Calculateur géant pour tout ce qui peut être fait ou fabriqué sur 650km... que ce soit forge, bâtiments en tous genres, objets de tout poil, quêtes, objectifs.... Ca demande du boulot mais je pense avoir fini d'ici... Allez on va dire deux semaines
+
+--- #21 · msg599159 · Jeu 20 Nov 2008, 17:03 · Kyborash (Shaolanana)
+@symbiont : tu pourrais peut-être ajouter ce qu'on gagne aussi ? Certains trucs sont ajoutés aux gains en fonction du niveau, et la quantité gagnée est parfois fonction du niveau, comme après le molosse :
+
+[]
+
+> 50 viandes * (niveau/10)
+> 50 os * (niveau/10)
+> 5 pièces de cuir * (niveau/10)
+> 1 canine pointue [Objet de quête]
+
+et ensuite après le premier voleur
+
+[]
+
+> 50 points d'aventure * (niveau/10)
+> Sabre pirate
+
+Après le cuisinier
+[]
+
+> Jusqu’au niveau 20 [entre 1 et 2] [Bidouille de cuisine]
+> jusqu’au niveau 20 [entre 1 et 2] [artefact rare]
+> jusqu’au niveau 20 [entre 1 et 2] [baril de vin]
+> +
+> Entre le niveau 21 et 60 [entre 50 et 200][munitions]
+> +
+> Au dessus du niveau 60 [entre 2 et 10] [plaque en tôle]
+> [3 * niveau] [point d’aventure]
+
+Et à la fin
+[]
+
+> [1 ou 2] unité(s) de rasoir jetable
+> [1 ou 2] unité(s) de savon de Marseille
+> [1 ou 2] unité(s) de boussole électronique
+> [1 ou 2] unité(s) de tube d'aspirine
+> [1 ou 2] unité(s) de balai à pelouse
+> [entre 10 et 210] unité(s) de feuille
+> [1 ou 2]unité(s) de petite scie à bois
+> [entre 1 et 10]unité(s) de fil de fer
+> +
+> Entre le niveau 30 et 60 [entre 1 et 2] [vêtement de conquistador]
+> +
+> Au dessus du niveau 60 1 [épée de l’élu]
+> +
+> Au dessus du niveau 60 1 [bouclier en os]
+
+> Votre bravoure vous rapporte [12 * niveau] [points d'aventure]
+
+Du coup, pour les deux derniers, tu pourrais afficher uniquement ce qui peut être gagné, avec les quantités calculées quand c'est possible et une fourchette quand il y a une part d'aléatoire
+
+--- #22 · msg599525 · Ven 21 Nov 2008, 09:15 · Maddi (Miss Karaho - Team CII)
+[Citation de: floflo76 le Jeu 20 Nov 2008, 12:40]
+
+> Bon alors un calculateur de forge, même si les quantités sont fixes, il faudrait calculer les ressources de bases nécessaires à sa réalisation.
+
+Je ne sais pas si la forge est inclue dans les ancien calculateur mais il y en a deja eut de crée qui peuvent servir de base :
+http://forum.650km.com/index.php?topic=22157.0
+http://forum.650km.com/index.php?topic=25527.0
+
+--- #23 · msg599659 · Ven 21 Nov 2008, 11:55 · Kyborash (Shaolanana)
+Moi j'attends de voir ce que pinky3022 va nous proposer
+Je m'étais inscrite sur le site du 2e lien, mais j'ai rien compris (et j'ai eu la flemme de chercher), du coup, je continue à utiliser la base de connaissances de 650km pour le moment, c'est le plus pratique que j'ai trouvé à l'heure actuelle.
+
+Edit Lline : Suppression d'un lien non conforme avec les règles du forum
+Par ailleurs, sans vouloir trop m'avancer, il se peut que vous ayez très bientôt une autre source d'informations plus... officielle, on dira
+
+Oups, désolée pour le lien, je savais pas
+
+--- #24 · msg599712 · Ven 21 Nov 2008, 13:17 · pinky3022 (Shaolanom)
+mmmh... Pas con le coup de faire un copier/coller de chaque page pour indiquer combien on a d'objets de chaque sorte... Ça évite de devoir remplir chaque champ... J'aime bien ! Bon ça implique que toute mes pages ressources sont a refaire aussi. Et j'ai encore pas mal de boulot sur tout le reste... Mais c'est vrai que c'est plus pratique. Bon je vais déja finir comme je suis en train de faire et puis je changerai après si besoin est.
+
+En tout cas ma page de modifications des objectifs est plus claire que la sienne, c'est déjà ça.
+
+--- #25 · msg601002 · Dim 23 Nov 2008, 00:34 · symbiont
+Je me met une note pour la semaine prochaine
+
+Je vais voir quand j'aurais le temps !
+
+Merci en tout cas !
+
+--- #26 · msg601274 · Dim 23 Nov 2008, 14:15 · symbiont
+[Citation de: pinky3022 le Ven 21 Nov 2008, 13:17]
+
+> En tout cas ma page de modifications des objectifs est plus claire que la sienne, c'est déjà ça.
+
+Comment ça
+
+Tu peux dev. car moi tout est concentré sur une seule page ...
+
+Ca ne va pas ??
+
+--- #27 · msg601275 · Dim 23 Nov 2008, 14:25 · valinor (Mu-Karaho)
+Il ne parlait pas de toi, il parlait de l'outil de calculateur de ressources.
+
+--- #28 · msg601603 · Dim 23 Nov 2008, 22:10 · symbiont
+a ok .... X/
+
+--- #29 · msg601661 · Lun 24 Nov 2008, 01:16 · pinky3022 (Shaolanom)
+oui en effet, désolé si tu l'as pris pour toi
+
+--- #30 · msg605473 · Sam 29 Nov 2008, 11:15 · dod47 (Mu-Karaho)
+sa veux dire quoi 200*
+
+--- #31 · msg605485 · Sam 29 Nov 2008, 11:36 · valinor (Mu-Karaho)
+200 multiplié par ?
+
+--- #32 · msg605486 · Sam 29 Nov 2008, 11:36 · Dark Irina [Absente] (Demonic Angel)
+ça veut dire 200 x ton niveau

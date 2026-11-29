@@ -1,0 +1,3764 @@
+# [Mini-jeu - La Piraterie] A l'abordage !!!
+
+forum: Les Inahoristicades
+source: http://forum.650km.com/index.php?topic=8552.0
+messages: 99 (captures lues : 3)
+
+--- #0 · msg286864 · 24 Avr 2007 à 23:00:28 · Jack Sparrow (comMODOre grillé d'Inaho)
+[Citer]
+
+> Quelque part en pleine mer...
+
+> Un galion pirate d'un bon gabarit vogue sur les flots, l'équipage de flibustiers s'affaire à ses occupations, boire du rhum, contempler les cales remplies de trésors de guerre, taper le carton, faire la sieste, bref c'est l'heure de pointe. Mais comme si toute cette action ne suffisait pas une voix descend de la vigie :
+> - Navire marchand à tribord, bas sur mer, il est chargé !!
+> - Comment ça un navire marchant ? Tu veux dire un navire flottant je suppose ? Répond alors un des pirates sur le pont, pas le plus intelligent je vous l'accorde
+> - Navire commerçant espèce de @$#¤@# !!!
+> Bref, les autres pirates qui eux avaient su interpréter l'information étaient déjà en train de courir aux quatre coins du galion, oui je sais depuis quand y'a quatre coins sur un galion, bref ils couraient dans tous les sens quoi.
+> En un instant toutes les voiles sont descendues, tous les pirates sont à leur poste de manœuvres et le pavillon noir est sorti.
+
+> Le galion est en marche pour un abordage inévitable et déjà les premières chaloupes s'échappent aux trois quarts vides du navire marchand. La réputation des pirates n'est plus à faire dans ces mers et les pauvres matelots l'ont bien compris.
+
+> Plus que quelques mètres avant l'abordage, le calme avant la tempête. Mais l'euphorie elle est à son comble, bientôt toute cette énergie va engloutir ce pauvre navire tel un raz de marée.
+
+> Le contact est fait, les harpons d'amarrages sont sortis et tout le monde n'attend plus qu'une chose...
+
+> C'est alors que le Capitaine s'approche de son équipage et hurle tout en brandissant son sabre au ciel
+
+> A l'abordage !!!
+
+[Citer]
+
+> But du jeu :
+> - Vous êtes un des membres de l'équipage et allez participer au pillage du navire marchand.
+> - Vous devez vous rendre sur le navire marchand via un harpon d'amarrage.
+> - Vous devez ramasser le plus de trésors possible.
+> - Et vous devez pour finir rejoindre votre galion pirate avant que le navire marchand ne sombre dans les profondeurs.
+> - Le butin de chaque pirate de retour sur le galion est comptabilisé et les meilleurs pirates remporteront des Inahorings.
+
+> Quel pirate êtes vous ?
+> - Lors de votre premier message vous aurez à attribuer 15 points de compétence à votre pirate à répartir sur 3 caractéristiques selon votre guise, le physique, la recherche et la chance.
+> - Les compétences :
+> [image http://img257.imageshack.us/img257/361/physiquect9.png]
+> Physique
+> Votre forme physique conditionne le taux de réussite d'une tentative d'abordage
+> Statut Physique :
+> 0 à 3 points -> Casimir, pas franchement pataud mais pas franchement à l'aise non plus une fois en l'air
+> 4 à 7 points -> Mickey, physique de monsieur tout le monde (avec une option sur les oreilles quand même) mais loin de déplacer des montagnes quand même
+> 8 à 10 points -> Popeye, une boite d'épinards et plus rien n'est impossible
+
+> [image http://img156.imageshack.us/img156/1923/recherchexg8.png]
+> Recherche
+> Votre niveau de recherche conditionne votre efficacité à trouver des choses sur le navire marchand
+> Statut Recherche :
+> 0 à 3 points -> oeil de verre, techniquement vous avez des yeux mais niveau vision c'est pas ça
+> 4 à 7 points -> astigmatie légère avec correction, - d'un côté + de l'autre, tout baigne
+> 8 à 10 points -> yeux bioniques, recalé à la NASA à cause de vos yeux trop perçants, vous accédiez même aux fichiers cachés de l'ordinateur central
+
+> [image http://img223.imageshack.us/img223/3279/chanceud3.png]
+> Chance
+> Votre niveau de chance viens s'ajouter 2 fois par jour au score d'une de vos autres compétences
+> Statut Chance :
+> 0 à 3 points -> a la poisse, vous gagnez au loto mais avez perdu votre ticket, c'est monnaie courante chez vous
+> 4 à 7 points -> un trèfle à quatre feuilles qui passe sous une échelle, ni chanceux ni malchanceux bien au contraire
+> 8 à 10 points -> a le cul bordé de nouilles, lorsque vous achetez un morpion le buraliste vous en donne d'office 3
+> - Créez vous donc un passeport clair et lisible :
+
+> [Citer]
+
+> > Nom : Jack Sparrow
+> > [image http://img257.imageshack.us/img257/361/physiquect9.png] ********°° (8 points)
+
+> > [image http://img156.imageshack.us/img156/1923/recherchexg8.png] *****°°°°° (5 points)
+
+> > [image http://img223.imageshack.us/img223/3279/chanceud3.png] **°°°°°°°° (2 points)
+
+> Quelles actions disponibles ?
+> - L'abordage est l'action incontournable dans ce jeu, certes c'est une action que l'on effectue que deux fois, lors de l'abordage du navire marchand et lors du retour sur notre galion mais si elle n'est pas réussie il n'y aura pas de trésors ramenés. L'abordage est une action dite incontournable, c'est-à-dire que tant que cette action n'a pas réussi, elle sera retentée au tour suivant. l'abordage fait appel à la caractéristique Physique de votre pirate et ce sont ses points d'attributions qui seront comparés à un lancé de 2d6, si la caractéristique est au dessus du lancé l'abordage est réussi, sinon il sera essayé à nouveau au tour suivant.
+
+> - La recherche de base vous permet de trouver des petites quantités d'or ou exceptionnellement des artefacts. La recherche de base fait appel à la caractéristique Recherche de votre pirate et ce sont ses points d'attributions qui seront comparés à un lancé de 1d6, si la caractéristique est au dessus du lancé la recherche est une réussite et vous empochez des gains, sinon vous ne trouvez rien et passez à l'action suivante.
+
+> - La recherche avancée est une recherche plus poussée que la recherche de base et vous permet de trouver de plus gros trésors et de temps en temps des artefacts. Un lancé de 2d6 est comparé à votre caractéristique recherche pour déterminer si la recherche est fructueuse ou pas.
+
+> - La recherche d'élite est la technique de recherche d'artefacts par excellence. Un lancé de 3d6 est comparé à votre caractéristique recherche pour déterminer si la recherche est fructueuse ou pas.
+
+> - Le vol est la dernière action possible, c'est l'action de prédilection des gros bras qui ne maitrisent pas la recherche. Pour eux le meilleur moyen de récupérer des trésors est encore de les voler à leur voisin. Cette action s'effectue en citant le pirate que l'on veut défier et fait appel à la caractéristique force des deux pirates. Le pirate provocant le duel voit sa force augmentée du lancé 1d6 alors que le défenseur voit la sienne augmentée du lancé 1d6 + 1d3, il faut donc faire en sorte de bien choisir la cible d'un voleur pour s'assurer un gain. Si le voleur remporte le duel il empoche une partie des gains du vaincu (qu'il possède au tour de l'attaque) de manière proportionnelle à l'écart entre les tirages.
+
+> Déroulement du jeu :
+> - Au premier jour (c'est à dire au premier post) d'un joueur il commence par créer son pirate et annonce les 5 actions de sa journée, 5 actions qu'il peut choisir librement parmi les 5 actions disponibles. Bien entendu la première action du Jour 1 doit être un abordage pour arriver sur le navire marchand et commencer la récolte.
+> - En fin de journée (minuit changement de journée) le bilan des actions de chaque pirate est effectué par votre serviteur
+> - Chaque pirate verra alors son inventaire enrichi par des pièces d'or et pourquoi pas quelques artefacts si les recherches ont été fructueuses
+> - Une fois le bilan de la journée posté la journée suivante commence officiellement et vous pourrez proposer 5 nouvelles actions.
+> - Il est important de penser à utiliser intelligemment vos 2 opportunités d'ajouter votre score de chance à celui de votre choix le temps d'une action. Ainsi si vous avez privilégié la recherche à la force il sera surement indispensable que vous utilisiez la chance pour réussir un abordage.
+> - Très important -> Lors de la fin du mini-jeu seul les pirates qui seront de retour sur le galion pourront comparer leurs richesses et pour cela ils doivent réussir leur abordage de retour. Il peut être stratégique de prévoir le dernier jour les 3 dernières actions en abordage au cas ou celui ici échoue. Il serait dommage de sombrer avec le navire marchand les bras remplis de trouvailles
+
+> Les Artefacts :
+> - Il existe de (relativement) nombreux artefacts trouvables sur le navire marchand mais aucune liste ni présentation ne sera faite ici, le principe de découverte qui régit 650km est le même que j'ai appliqué ici, cela vous permettra de les découvrir au fur et à mesure que des pirates les découvrent
+> - Certains se traduisent par des gains directs, d'autres par des actions de pénalisation des autres bref plusieurs effets différents mais toujours intéressants, enfin j'espère
+
+> Exemple d'une journée :
+> Bon j'illustre un peu les règles pour que vous voyez plus clairement ce à quoi ça peut ressembler
+> Là je vais prendre l'exemple de la première journée pour y inclure l'abordage
+
+> [Citer]
+
+> > Légende
+> > texte initial du message
+> > Edition de ma pars pour le rendu des actions
+> > (commentaires)
+
+> [Citer]
+
+> > Fiche d'identité :
+> > Nom : Jack Sparrow
+> > Force : 6
+> > Recherche : 6
+> > Chance : 3
+
+> > Actions pour la première journée :
+> > 1) Abordage -> Abordage manqué (Le tirage 2d6 est supérieur à 6 correspondant à la compétence Force donc échec de l'abordage)
+> > 2) Recherche d'élite + utilisation chance -> Abordage réussi, vous êtes sur le navire marchand (L'abordage ayant loupé sur la première action il est reconduit sur la seconde action et le bonus chance s'applique donc à cet abordage. Le lancé 2d6 est inférieur à la somme compétence Force (6) + compétence Chance (3), l'abordage est réussi)
+> > 3) Recherche avancée + utilisation chance -> Vous récupérez 3 pièces d'or et un fer à cheval (Le lancé 2d6 est inférieur à la somme compétence Recherche (6) + compétence Chance (3), vous trouvez donc des trésors)
+> > 4) Recherche avancée -> Vous ne trouvez rien (Lancé 2d6 supérieur à la compétence Recherche (6))
+> > 5) Vol sur *Barbossa* -> Vous ne volez rien à *Barbossa* (Compétence Force (6) + le lancé 1d6 est inférieur à la compétence force de *Barbossa* (3) + 1d3 + 1d6, le vol est donc un échec)
+
+> > Inventaire :
+> > pièces d'or -> 3
+> > fer à cheval -> 1
+
+> > [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> > Fer à Cheval
+> > C'est comme une diligence, mais sans la diligence ni le cheval.
+> > Bonus permanent : +3 pour la chance
+
+--- #1 · msg286890 · 24 Avr 2007 à 23:18:04 · DragoonWise (Inahoori)
+[Citer]
+
+> Fiche d'identité :
+> Nom : DragoonWise
+> Force : 1
+> Recherche : 6
+> Chance : 8
+
+> Actions pour la première journée :
+> 1) Abordage + Chance -> Abordage réussit, vous êtes sur le navire marchand
+> 2) Recherche d'elite + Chance -> Vous trouvez 1 sécateur
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or mais vous en faites voler 1 par lilidémon
+> 5) Recherche -> vous trouvez 1 pièce d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 3 pièces d'or
+
+> [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> Sécateurs
+> En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+--- #2 · msg286912 · 24 Avr 2007 à 23:43:46 · lilidémon (Inahoderi βW bug hunter)
+[Citer]
+
+> Fiche d'identité
+> Nom : Lilidémon
+> Force : 8
+> Recherche : 4
+> Chance : 3
+
+> Actions pour la première journée :
+> 1) Abordage -> Abordage réussit, vous êtes sur le navire marchand
+> 2) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 3) Recherche avancée + chance -> vous ne trouvez rien
+> 4) Vol sur *DragoonWise* -> vous dérobez 1 pièce d'or à DragoonWise
+> 5) Recherche -> vous trouvez 1 pièce d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 5 pièces d'or
+
+edit : heu si je peux modifier, je rajoute mes deux chances
+
+--- #3 · msg286932 · 25 Avr 2007 à 00:16:37 · walou (Inahoori)
+[Citation de: lilidémon le 24 Avr 2007 à 23:43:46]
+
+> [Citer]
+
+> > Fiche d'identité
+> > Nom : Walou
+> > Force : 5
+> > Recherche : 5
+> > Chance : 5
+
+> > Actions pour la première journée :
+> > 1) Abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+> > 2) Recherche de base +chance -> vous trouvez 2 pièces d'or
+> > 3) Recherche de base -> vous trouvez 1 pièce d'or
+> > 4) Vol sur *lilidemon* -> votre vol est un échec, vous rentrez bredouille
+> > 5) Recherche de base -> vous trouvez 1 pièce d'or
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 4 pièces d'or
+
+--- #4 · msg287022 · 25 Avr 2007 à 02:55:05 · Fleuryne (Inahoderi)
+Fiche d'identité
+
+Nom : Fleuryne
+Force (4 points)
+recherche(8 points)
+chance(3 points)
+
+Actions pour la première journée :
+1) Abordage + Chance -> Abordage réussit, vous êtes sur le navire marchand
+2) Recherche d'elite + Chance -> vous trouvez un sabre
+3) Recherche avancée -> vous ne trouvez rien
+4) Recherche avancée -> vous trouvez 3 pièces d'or
+5) Recherche vous trouvez 2 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 5 pièces d'or
+
+> [image http://img218.imageshack.us/img218/3295/sabreqr0.png]
+> Sabre
+> Une lame fine et affutée, un pommeau qui quand il tient dans la main il tient dans la main.
+> Utilisation unique : Lors d'un vol augmente de +3 la force de l'attaquant
+
+--- #5 · msg287092 · 25 Avr 2007 à 07:53:14 · Gwena (Melanahbrico βW bug hunter)
+Fiche d'identité :
+
+NOM : Gwena59126
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 5
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 7
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 3
+
+Actions de la journée 1 :
+
+1) abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+2) recherche d'élite + chance -> vous trouvez 1 Fer à cheval
+3) recherche avancée -> vous ne trouvez rien
+4) recherche avancée -> vous ne trouvez rien
+5) recherche d'élite -> vous ne trouvez rien
+
+[Citer]
+
+> Inventaire
+> [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> Fer à Cheval
+> C'est comme une diligence, mais sans la diligence ni le cheval.
+> Bonus permanent : +3 pour la chance
+
+--- #6 · msg287154 · 25 Avr 2007 à 08:48:11 · ozils (Inahoderi)
+[Citer]
+
+> Fiche d'identité :
+> Nom : ozils
+> Force : 5
+> Recherche : 7
+> Chance : 3
+
+[Citer]
+
+> Actions pour la première journée :
+> 1) Abordage -> Abordage manqué
+> 2) Recherche avancée + utilisation chance -> Abordage manqué
+> 3) Recherche avancée -> Abordage manqué
+> 4) Recherche avancée -> Abordage manqué
+> 5) Recherche avancée + utilisation chance -> Abordage réussit, vous être sur le navire marchand
+
+Au fait : quand se termine ce Jeu?
+
+--- #7 · msg287280 · 25 Avr 2007 à 09:56:14 · balooo (Melanahnis)
+[Citer]
+
+> Fiche d'identité :
+> Nom : Balooo
+> Force : 7
+> Recherche : 6
+> Chance : 2
+
+[Citer]
+
+> Actions pour la première journée :
+> 1) Abordage + chance -> Abordage réussit
+> 2) Recherche simple -> vous trouvez 2 pièces d'or
+> 3) Recherche avancée + chance -> vous ne trouvez rien
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche simple -> vous trouvez 1 pièce d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 3 pièces d'or
+
+--- #8 · msg287470 · 25 Avr 2007 à 12:27:47 · Lorre Hell (Co-organisateur des Shaol'fiestas et βW bug hunter)
+Fiche d'identité :
+
+NOM : Lorelichou
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 4
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 6
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 5
+
+Actions de la journée 1 :
+
+1) abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+2) recherche d'élite -> vous ne trouvez rien
+3) recherche avancée + chance -> vous trouvez 4 pièces d'or et 1 sabre
+4) vol sur "ozils" -> votre vol sur ozils a loupé
+5) recherche d'élite -> vous ne trouvez rien
+
+PS : merci gwena parce que j'ai un peu fait comme toi.
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 4 pièces d'or
+
+> [image http://img218.imageshack.us/img218/3295/sabreqr0.png]
+> Sabre
+> Une lame fine et affutée, un pommeau qui quand il tient dans la main il tient dans la main.
+> Utilisation unique : Lors d'un vol augmente de +3 la force de l'attaquant
+
+--- #9 · msg287514 · 25 Avr 2007 à 12:49:47 · Hinata Hyuuga (Inahoderi)
+Fiche d'identité :
+Nom : Hinata Hyuuga
+Force : 5
+Recherche : 7
+Chance : 3
+
+Actions pour la première journée :
+1) Abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+2) Recherche avancée +chance -> vous trouvez 3 pièces d'or
+3) Recherche avancée -> vous ne trouvez rien
+4) Recherche avancée -> vous ne trouvez rien
+5) Recherche avancée -> vous ne trouvez rien
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 3pièces d'or
+
+--- #10 · msg287542 · 25 Avr 2007 à 13:03:59 · crusader (Mu-Karaho βW bug hunter)
+NOM : Crusader
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 6
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 7
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 2
+
+Actions de la journée 1 :
+
+1) abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+2) recherche de base -> vous trouvez 1 pièce d'or
+3) recherche avancée -> vous trouvez 3 pièces d'or
+4) recherche de base -> vous trouvez 1 pièce d'or
+5) recherche d'élite + chance -> vous trouvez 1 RedBull
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 5 pièces d'or
+
+> [image http://img138.imageshack.us/img138/3803/redbulluk4.png]
+> RedBull
+> Du jus de bison, c'est dire s'il y a de l'énergie à revendre là dedans.
+> Utilisation unique : Permet d'effectuer 2 actions supplémentaires
+
+--- #11 · msg287631 · 25 Avr 2007 à 13:49:54 · loulou2110 (Inahoderi βW bug hunter)
+NOM : Loulou2110
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 4
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 6
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 5
+
+Actions de la journée 1 :
+
+1) abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+2) recherche de base -> vous trouvez 2 pièces d'or
+3) recherche avancée -> vous ne trouvez rien
+4) recherche d'élite + chance -> vous ne trouvez rien
+5) recherche avancée -> vous trouvez 3 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 5 pièces d'or
+
+--- #12 · msg287661 · 25 Avr 2007 à 14:07:32 · bigbentem (Inahoori)
+[Citer]
+
+> Fiche d'identité :
+> Nom : Bigbentem
+> Force : 5
+> Recherche : 7
+> Chance : 3
+
+[Citer]
+
+> Actions pour la première journée :
+> 1) Abordage + utilisation chance -> Abordage réussit, vous êtes sur le navire marchand
+> 2) Recherche avancée -> vous trouvez 3 pièces d'or
+> 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or
+> 5) recherche d'élite + utilisation chance -> vous trouvez 1 boite d'Epinard Popeye et 1 sécateur
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 9 pièces d'or
+
+> [image http://img244.imageshack.us/img244/3605/epinardgk8.png]
+> Epinard Popeye
+> Comme dirait l'autre, y'a plein de fer et c'est bon pour les muscles, bon le seul truc c'est qu'il n'y a pas de fer dedans mais sinon pour les muscles tout ça y'a du vrai...
+> Utilisation unique : + 4 points en Force
+
+> [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> Sécateurs
+> En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+Merci ozils pour le model
+
+--- #13 · msg287763 · 25 Avr 2007 à 15:14:08 · Bing (Inahoori βW bug hunter)
+[Citer]
+
+> Fiche d'identité
+> Nom : Bing
+> Force : 5
+> Recherche : 5
+> Chance : 5
+
+> Actions pour la première journée :
+> 1) Abordage -> Abordage réussit, vous êtes sur le navire marchand
+> 2) Recherche d'élite + chance -> vous trouvez 1 Boîte de Pandore
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Vol sur *ozils* -> vous réussissez le vol mais ozil n'a rien a voler
+> 5) Recherche + chance -> vous trouvez 2 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 2 pièces d'or
+
+> [image http://img152.imageshack.us/img152/460/botedepandoreen0.png]
+> Boîte de Pandore
+> C'est beau et ça renferme surement quelque chose mais quoi ? Le risque en vaut-il la chandelle ?
+> Utilisation unique : 50% de chance d'obtenir 3 artefacts et 50% de chance d'être immobilisé pour les 3 prochaines actions
+
+--- #14 · msg287799 · 25 Avr 2007 à 15:48:30 · JiM (Melanahnis)
+[Citation de: loulou2110 le 25 Avr 2007 à 13:49:54]
+
+> NOM : JiM
+
+> [image http://img257.imageshack.us/img257/361/physiquect9.png] = 4
+
+> [image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 7
+
+> [image http://img223.imageshack.us/img223/3279/chanceud3.png] = 4
+
+> Actions de la journée 1 :
+
+> 1) abordage + chance -> Abordage manqué
+> 2) recherche avancée -> Abordage manqué
+> 3) recherche avancée -> Abordage manqué
+> 4) recherche d'élite + chance -> Abordage réussit, vous êtes sur le navire marchand
+> 5) recherche avancée -> vous trouvez 3 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 3 pièces d'or
+
+--- #15 · msg287937 · 25 Avr 2007 à 17:12:09 · Sylph (Inahoderi)
+[Citation de: Sylph le 24 Avr 2007 à 23:18:04]
+
+> [Citer]
+
+> > Fiche d'identité :
+> > Nom : Sylph
+> > Force : 1
+> > Recherche : 6
+> > Chance : 8
+
+> > Actions pour la première journée :
+> > 1) Abordage + Chance Abordage réussit, vous êtes sur le navire machand
+> > 2) Recherche avancée + Chance -> vous trouvez 5 pièces d'or et 1 paires de menottes
+> > 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> > 4) Recherche -> vous trouvez 1 pièce d'or
+> > 5) Recherche d'elite -> vous ne trouvez rien
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 9 pièces d'or
+
+> > [image http://img179.imageshack.us/img179/6213/menoteslw9.png]
+> > Menottes
+> > D'une résistance à toute épreuve ces menottes sont d'un premier choix pour vos soirées en amoureux.
+> > Utilisation unique : S'utilise sur un autre pirate et l'empêche de faire plus de 2 actions dans la journée.
+
+--- #16 · msg288024 · 25 Avr 2007 à 17:57:46 · bijou588 (Inahoderi)
+[Citer]
+
+> Fiche d'identité :
+> Nom : bijou588
+> Force : 8
+> Recherche : 5
+> Chance : 8
+
+Actions pour la première journée[/u] :[/b]
+1) Abordage + chance
+2) Recherche avancée + chance
+3) Recherche d'élite
+4) Recherche avancée
+5) recherche avancée[/quote]
+
+Merci Bigben pour le model
+
+Edit par Jack Sparrow, en fait si on fait 8+8+5 = 15 ?
+
+Actions pour la deuxieme journée
+1)Recherche+ chance
+2) Recherche avancée + chance
+3) Recherche d'élite
+4) Recherche avancée [/quote]
+5) Abordage [/quote]
+
+Actions pour la troisieme journée
+1) Recherche avancée +chance
+2) Recherche d'élite + chance
+3)Recherche avancée
+4) Recherche avancée
+5) Abordage [/quote]
+
+Actions pour la quatrieme journée
+1) Abordage + chance
+2) Recherche d'élite
+3) Recherche avancée + chance
+4) Recherche avancée
+5) Recherche + Abordage[/quote]
+
+--- #17 · msg288213 · 25 Avr 2007 à 21:32:37 · Lline (Lil's padawan)
+[Citer]
+
+> Fiche d'identité :
+> Nom : Lline
+> Force : 4
+> Recherche : 7
+> Chance : 4
+
+[Citer]
+
+> Actions pour la première journée :
+> 1) Abordage + Chance ->Abordage manqué
+> 2) Recherche d'élite + Chance ->Abordage réussit, vous êtes sur le navire marchand
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or
+> 5) Recherche avancée -> vous trouvez 3 pièces d'or
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]6 pièces d'or
+
+--- #18 · msg288241 · 25 Avr 2007 à 22:08:45 · migtou (Inahoori)
+NOM : Migtou
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 8
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 5
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 2
+
+Actions de la journée 1 :
+
+1) abordage -> Abordage manqué
+2) recherche avancée -> Abordage réussit, vous êtes sur le navire marchand
+3) recherche avancée + chance -> vous trouvez 3 pièces d'or
+4) recherche d'élite + chance -> vous ne trouvez rien
+5) recherche avancée -> vous ne trouvez rien
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 3 pièces d'or
+
+--- #19 · msg288243 · 25 Avr 2007 à 22:10:07 · Vfsunly83 (Inahoderi)
+[Citer]
+
+> Fiche d'identité:
+> Nom: Vfsunly83
+> Force:5
+> Recherche:7
+> Chance:3
+
+[Citer]
+
+> Actions pour la première journée:
+> 1) Abordage -> Abordage manqué
+> 2) Recherche avancée + chance -> Abordage réussit, vous êtes sur le navire marchand
+> 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> 4) Recherche d'élite -> vous ne trouvez rien
+> 5) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 6 pièces d'or
+
+--- #20 · msg288255 · 25 Avr 2007 à 22:17:05 · kooki (Shaolanana βW bug hunter)
+[Citation de: Fiche d'identité]
+
+> Nom : Kooki
+> Force : 4
+> Recherche : 6
+> Chance : 5
+
+[Citation de: Actions pour la première journée]
+
+> 1) Abordage + Chance -> Abordage réussit, vous êtes sur le navire marchand
+> 2) Recherche d'élite + Chance -> vous trouvez 1 détecteur de métaux
+> 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche de base -> vous trouvez 2 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 5 pièces d'or
+
+> [image http://img225.imageshack.us/img225/463/dtecteurdemtauxwy4.png]
+> Détecteur de métaux
+> Bip.....Bip.....Bip.....Bip....Bip...Bip..Bip.Bip.Biiip.Biiiiiiiip
+> Solidité 3 : Double le nombre de trouvailles lors des 3 prochaines recherches
+
+--- #21 · msg288322 · 25 Avr 2007 à 22:55:18 · Michel Delamarne (Inahoori)
+[Citer]
+
+> Fiche d'identité :
+
+> Pirate Michel Delamarne
+> [image http://img257.imageshack.us/img257/361/physiquect9.png]
+> Physique
+> 6 ■■■■■■□□□□
+
+> [image http://img156.imageshack.us/img156/1923/recherchexg8.png]
+> Recherche
+> 5 ■■■■■□□□□□
+
+> [image http://img223.imageshack.us/img223/3279/chanceud3.png]
+> Chance
+> 3 ■■■□□□□□□□
+
+[Citer]
+
+> Actions pour la première journée :
+
+> 1 ► Abordage -> Abordage réussit, vous êtes sur le navire marchant
+> 2 ► Recherche avancée + chance -> vous trouvez 4 pièces d'or
+> 3 ► Recherche de base -> vous trouvez 1 pièce d'or
+> 4 ► Recherche d'élité -> vous ne trouvez rien
+> 5 ► Recherche avancée + chance vous trouvez 3 pièces d'or
+
+[Citer]
+
+> Inventaire:
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 8 pièces d'or
+
+--- #22 · msg288504 · 26 Avr 2007 à 05:01:10 · Jack Sparrow (comMODOre grillé d'Inaho)
+La deuxième journée est officiellement commencée.
+
+Vos actions ont étaient mise à jour ainsi que vos inventaires.
+
+Pour cette deuxième journée étant donné que tout le monde a pu se rendre sur le navire marchand vous n'avez pas a utiliser l'abordage, seuls les recherches ou vol sont intéressants.
+
+Certains d'entre vous ont trouvé des artefacts et peuvent les utiliser sachant qu'utiliser un artefact n'utilise pas d'action, on peut utiliser 2 artefacts et effectuer quand même les 5 actions quotidiennes.
+
+Copier la fiche de votre pirate avec son inventaire et ajoutez y les 5 actions de la journées 2
+
+Bonne recherche à tous
+
+--- #23 · msg288509 · 26 Avr 2007 à 05:41:14 · DragoonWise (Inahoori)
+[Citer]
+
+> Fiche d'identité :
+> Nom : DragoonWise
+> Force : 1
+> Recherche : 6
+> Chance : 8 + 3
+
+> Actions pour la deuxième journée :
+> 1) Recherche d'elite + Chance -> vous trouvez 1 paire de menottes et 1 fer à cheval
+> 2) Recherche d'elite + Chance -> vous trouvez 1 polie et 1 chapeau pirate
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or
+> 5) Recherche -> vous trouvez 1 pièce d'or
+
+> Lorre Hell vous vole 1 sécateur
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 7 pièces d'or
+
+> [image http://img179.imageshack.us/img179/6213/menoteslw9.png]
+> Menottes
+> D'une résistance à toute épreuve ces menottes sont d'un premier choix pour vos soirées en amoureux.
+> Utilisation unique : S'utilise sur un autre pirate et l'empêche de faire plus de 2 actions dans la journée.
+
+> [image http://img170.imageshack.us/img170/4489/chapeauia5.png]
+> Chapeau Pirate
+> Ce chapeau n'est pas n'importe quel chapeau, c'est un chapeau pirate millésimé et quiconque le porte intimide grandement les autres
+> Utilisation unique : Lors d'un vol réduit la force de l'adversaire de - 2
+
+> [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> Fer à Cheval
+> C'est comme une diligence, mais sans la diligence ni le cheval.
+> Bonus permanent : +3 pour la chance
+
+> [image http://img101.imageshack.us/img101/4513/pouliein8.png]
+> Poulie
+> Associé à une corde deviens une parfaite petite tyrolienne
+> Utilisation unique : 1 abordage réussi sans lancer de dé
+
+--- #24 · msg288529 · 26 Avr 2007 à 07:43:59 · Lorre Hell (Co-organisateur des Shaol'fiestas et βW bug hunter)
+[Citation de: Lorre Hell le 25 Avr 2007 à 12:27:47]
+
+> Fiche d'identité :
+
+> NOM : Lorre Hell
+
+> [image http://img257.imageshack.us/img257/361/physiquect9.png] = 4
+
+> [image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 6
+
+> [image http://img223.imageshack.us/img223/3279/chanceud3.png] = 5
+
+> Actions de la journée 2 :
+
+> 1) recherche avancée + chance -> vous trouvez 4 pièces d'or
+> 2) recherche d'élite -> vous ne trouvez rien
+> 3) recherche avancée + chance -> vous ne trouvez rien
+> 4) vol sur "DragoonWise" -> vous volez 1 sécateur à "DragoonWise"
+> 5) recherche d'élite -> vous ne trouvez rien
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 8 pièces d'or
+
+> > [image http://img218.imageshack.us/img218/3295/sabreqr0.png]
+> > Sabre
+> > Une lame fine et affutée, un pommeau qui quand il tient dans la main il tient dans la main.
+> > Utilisation unique : Lors d'un vol augmente de +3 la force de l'attaquant
+
+> > [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> > Sécateurs
+> > En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> > Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+--- #25 · msg288546 · 26 Avr 2007 à 08:04:08 · Gwena (Melanahbrico βW bug hunter)
+[Citation de: gwena59126 le 25 Avr 2007 à 07:53:14]
+
+> Fiche d'identité :
+
+> NOM : Gwena59126
+
+> [image http://img257.imageshack.us/img257/361/physiquect9.png] = 5
+
+> [image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 7
+
+> [image http://img223.imageshack.us/img223/3279/chanceud3.png] = 3 + 3
+
+> Actions de la journée 1 :
+
+> 1) abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+> 2) recherche d'élite + chance -> vous trouvez 1 Fer à cheval
+> 3) recherche avancée -> vous ne trouvez rien
+> 4) recherche avancée -> vous ne trouvez rien
+> 5) recherche d'élite -> vous ne trouvez rien
+
+> Actions de la journée 2 :
+
+> 1) recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 2) recherche avancéee + chance -> vous trouvez 3 pièces d'or
+> 3) recherche avancée -> vous trouvez 3 pièces d'or
+> 4) recherche simple -> vous trouvez 2 pièces d'or
+> 5) vol sur "kooki" -> vous échouez lors de votre vol
+
+> bigbentem vous vole 6 pièces d'or
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 5 pièces d'or
+
+> > [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> > Fer à Cheval
+> > C'est comme une diligence, mais sans la diligence ni le cheval.
+> > Bonus permanent : +3 pour la chance
+
+--- #26 · msg288569 · 26 Avr 2007 à 08:22:32 · Vfsunly83 (Inahoderi)
+[Citation de: Vfsunly83 le 25 Avr 2007 à 22:10:07]
+
+> [Citation de: Fiche d'identité]
+
+> > Nom: Vfsunly83
+> > Force:5
+> > Recherche:7
+> > Chance:3
+
+> [Citation de: Actions pour la deuxième journée]
+
+> > 1) Recherche d'élite -> vous ne trouez rien
+> > 2) Recherche avancée +chance -> vous trouvez 4 pièces d'or et 1 paire de lunettes à double foyer
+> > 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> > 4) Recherche simple + chance -> vous trouvez 2 pièces d'or
+> > 5) Recherche avancée -> vous trouvez 3 pièces d'or
+
+> > [Citer]
+
+> > > Inventaire
+> > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > 18 pièces d'or
+
+> > > [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> > > Lunettes double foyer
+> > > La première paire de lunettes homologuée par le vatican, elles redonne la vue aux aveugles de naissance.
+> > > Durée 3 jours une fois équipée : + 3 points en recherche
+
+--- #27 · msg288573 · 26 Avr 2007 à 08:31:24 · walou (Inahoori)
+[Citation de: lilidémon le 24 Avr 2007 à 23:43:46]
+
+> [Citer]
+
+> > Fiche d'identité
+> > Nom : Walou
+> > Force : 5
+> > Recherche : 5
+> > Chance : 5
+
+> > Actions pour la troisiéme journée :
+> > 1) Recherche avancé +chance ->
+> > 2) Recherche avancé ->
+> > 3) Recherche de base ->
+> > 4) Recherche de base ->
+> > 5) vol su draqoon wise +chance->
+
+> > [Citer]
+
+> > > Inventaire
+> > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > 13 pièces d'or
+
+--- #28 · msg288603 · 26 Avr 2007 à 09:07:20 · bigbentem (Inahoori)
+[Citer]
+
+> Fiche d'identité :
+> Nom : Bigbentem
+> Force : 5
+> Recherche : 7
+> Chance : 3
+
+[Citer]
+
+> Actions pour la deuxième journée :
+> 1) recherche d'élite + utilisation chance -> vous trouvez 1 paires de menottes
+> 2) Recherche avancée -> vous trouvez 3 pièces d'or
+> 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Vole sur Gwena59126+ utilisation chance + Epinard Popeye -> vous volez 6 pièces d'or à gwena59126
+
+> lilidémon vous vole 1 pièce d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 20 pièces d'or
+
+> [image http://img179.imageshack.us/img179/6213/menoteslw9.png]
+> Menottes
+> D'une résistance à toute épreuve ces menottes sont d'un premier choix pour vos soirées en amoureux.
+> Utilisation unique : S'utilise sur un autre pirate et l'empêche de faire plus de 2 actions dans la journée.
+
+> [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> Sécateurs
+> En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+--- #29 · msg288604 · 26 Avr 2007 à 09:08:41 · balooo (Melanahnis)
+[Citer]
+
+> Fiche d'identité :
+> Nom : Balooo
+> Force : 7
+> Recherche : 6
+> Chance : 2
+
+[Citer]
+
+> Actions pour la deuxième journée :
+> 1) recherche d'élite + chance-> vous ne trouvez rien
+> 2) Recherche avancée+chance -> vous ne trouvez rien
+> 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or
+> 5) Recherche simple -> vous trouvez 1 pièce d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 10 pièces d'or
+
+--- #30 · msg288626 · 26 Avr 2007 à 09:35:47 · lilidémon (Inahoderi βW bug hunter)
+[Citer]
+
+> Fiche d'identité
+> Nom : Lilidémon
+> Force : 8
+> Recherche : 4
+> Chance : 3
+
+[Citer]
+
+> Actions pour la première journée :
+> 1) Abordage -> Abordage réussit, vous êtes sur le navire marchand
+> 2) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 3) Recherche avancée + chance -> vous ne trouvez rien
+> 4) Vol sur *DragoonWise* -> vous dérobez 1 pièce d'or à DragoonWise
+> 5) Recherche -> vous trouvez 1 pièce d'or
+
+> Actions pour la journée 2 :
+> 1) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 2) Vol sur *Sylph* -> vous volez 6 pièces d'or et 1 paire de menottes à *Sylph*
+> 3) Recherche d'élite + chance -> vous trouvez 1 sabre
+> 4) Recherche -> vous ne trouvez rien
+> 5) Vol sur *bigbentem* -> vous volez 1 pièce d'or à *Bigbentem*
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 15 pièces d'or
+
+> [image http://img179.imageshack.us/img179/6213/menoteslw9.png]
+> Menottes
+> D'une résistance à toute épreuve ces menottes sont d'un premier choix pour vos soirées en amoureux.
+> Utilisation unique : S'utilise sur un autre pirate et l'empêche de faire plus de 2 actions dans la journée.
+
+> [image http://img218.imageshack.us/img218/3295/sabreqr0.png]
+> Sabre
+> Une lame fine et affutée, un pommeau qui quand il tient dans la main il tient dans la main.
+> Utilisation unique : Lors d'un vol augmente de +3 la force de l'attaquant
+
+--- #31 · msg288683 · 26 Avr 2007 à 10:39:20 · ozils (Inahoderi)
+*ozils n'ayant pas été très adroite pour l'abordage () avait repris des forces avant de se mettre à la recherche de trésors*
+
+[Citer]
+
+> Fiche d'identité :
+> Nom : ozils
+> Force : 5
+> Recherche : 7
+> Chance : 3
+
+[Citer]
+
+> Actions pour la première journée :
+> 1) Abordage -> Abordage manqué
+> 2) Recherche avancée + utilisation chance -> Abordage manqué
+> 3) Recherche avancée -> Abordage manqué
+> 4) Recherche avancée -> Abordage manqué
+> 5) Recherche avancée + utilisation chance -> Abordage réussit, vous être sur le navire marchand
+
+[Citer]
+
+> Actions pour la deuxième journée :
+> 1) Recherche avancée -> vous trouvez 3 pièces d'or
+> 2) Vol sur Sylph + utilisation chance -> vous volez 3 pièces d'or à Sylph
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or
+> 5) Recherche avancée + utilisation chance -> vous trouvez 4 pièces d'or
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 13 pièces d'or
+
+--- #32 · msg288813 · 26 Avr 2007 à 12:25:42 · kooki (Shaolanana βW bug hunter)
+[Citation de: Fiche d'identité]
+
+> Nom : Kooki
+> Force : 4
+> Recherche : 6
+> Chance : 5 + 3
+
+[Citation de: Actions pour la 1ère journée]
+
+> 1) Abordage + Chance -> Abordage réussi, vous êtes sur le navire marchand
+> 2) Recherche d'élite + Chance -> vous trouvez 1 détecteur de métaux
+> 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche de base -> vous trouvez 2 pièces d'or
+
+[Citation de: Actions pour la 2ème journée]
+
+> 1) Recherche d'élite + Chance + Détecteur de métaux -> vous trouvez 2 paires de lunettes à double foyer
+> 2) Recherche d'élite + Chance + Détecteur de métaux -> vous trouvez 2 fer à cheva
+> 3) Recherche de base + Détecteur de métaux -> vous trouvez 6 pièces d'or
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche avancée -> vous ne trouvez rien
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 11 pièces d'or
+
+> [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> Fer à Cheval *2
+> C'est comme une diligence, mais sans la diligence ni le cheval.
+> Bonus permanent : +3 pour la chance
+
+> [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> Lunettes double foyer *2
+> La première paire de lunettes homologuée par le vatican, elles redonne la vue aux aveugles de naissance.
+> Durée 3 jours une fois équipée : + 3 points en recherche
+
+--- #33 · msg288929 · 26 Avr 2007 à 13:39:33 · Fleuryne (Inahoderi)
+Fiche d'identité
+
+Nom : Fleuryne
+Force (4 points)
+recherche(8 points)
+chance(3 points)
+
+Actions pour la deuxième journée :
+1) recherche d’élite+ Chance -> vous ne trouvez rien
+2) Recherche d'elite + Chance -> vous ne trouvez rien
+3) Recherche avancée -> vous trouvez 3 pièces d'or
+4) Recherche avancée -> vous trouvez 3 pièces d'or
+5) Recherche avancée -> vous ne trouvez rien
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 11 pièces d'or
+
+> [image http://img218.imageshack.us/img218/3295/sabreqr0.png]
+> Sabre
+> Une lame fine et affutée, un pommeau qui quand il tient dans la main il tient dans la main.
+> Utilisation unique : Lors d'un vol augmente de +3 la force de l'attaquant
+
+[/quote]
+
+--- #34 · msg288936 · 26 Avr 2007 à 13:44:53 · loulou2110 (Inahoderi βW bug hunter)
+[Citer]
+
+> NOM : Loulou2110
+
+> [image http://img257.imageshack.us/img257/361/physiquect9.png] = 4
+
+> [image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 6
+
+> [image http://img223.imageshack.us/img223/3279/chanceud3.png] = 5
+
+> Actions de la journée 1 :
+
+> 1) abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+> 2) recherche de base -> vous trouvez 2 pièces d'or
+> 3) recherche avancée -> vous ne trouvez rien
+> 4) recherche d'élite + chance -> vous ne trouvez rien
+> 5) recherche avancée -> vous trouvez 3 pièces d'or
+
+> Actions de la journée 2 :
+> 1)Recherche d'élite +chance -> vous trouvez 1 chapeau pirate
+> 2)Recherche avancée -> vous ne trouvez rien
+> 3)Recherche d'élite + chance -> vous trouvez 1 sécateur
+> 4)Recherche avancée -> vous trouvez 3 pièces d'or
+> 5)Recherche de base -> vous trouvez 2 pièces d'or
+
+> crusader vous vole 1 chapeau pirate
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 10 pièces d'or
+
+> > [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> > Sécateurs
+> > En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> > Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+--- #35 · msg288945 · 26 Avr 2007 à 13:52:26 · crusader (Mu-Karaho βW bug hunter)
+NOM : Crusader
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 6
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 7
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 2
+
+Actions de la journée 1 :
+
+1) abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+2) recherche de base -> vous trouvez 1 pièce d'or
+3) recherche avancée -> vous trouvez 3 pièces d'or
+4) recherche de base -> vous trouvez 1 pièce d'or
+5) recherche d'élite + chance -> vous trouvez 1 RedBull
+
+Actions de la journée 2 :
+
+1) vol sur Sylph -> vous ne volez rien à Slyph
+2) recherche d'élite + chance-> vous ne trouvez rien
+3) recherche d'élite + chance-> vous ne trouvez rien
+4) recherche de base -> vous trouvez 1 pièce d'or
+5) vol sur Loulou2110 -> vous volez 3 pièces d'or et 1 chapeau pirate à loulou2110
+6) recherche avancée + RedBull -> vous trouvez 4 pièces d'or
+5) recherche avancée + RedBull -> vous ne trouvez rien
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 13 pièces d'or
+
+> [image http://img170.imageshack.us/img170/4489/chapeauia5.png]
+> Chapeau Pirate
+> Ce chapeau n'est pas n'importe quel chapeau, c'est un chapeau pirate millésimé et quiconque le porte intimide grandement les autres
+> Utilisation unique : Lors d'un vol réduit la force de l'adversaire de - 2
+
+--- #36 · msg288979 · 26 Avr 2007 à 14:29:26 · JiM (Melanahnis)
+NOM : JiM
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 4
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 7
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 4 + 3
+
+Actions de la journée 1 :
+
+1) abordage + chance -> Abordage manqué
+2) recherche avancée -> Abordage manqué
+3) recherche avancée -> Abordage manqué
+4) recherche d'élite + chance -> Abordage réussit, vous êtes sur le navire marchand
+5) recherche avancée -> vous trouvez 3 pièces d'or
+
+Actions de la journée 2 :
+
+1) recherche avancée -> vous trouvez 3 pièces d'or
+2) recherche avancée -> vous trouves 4 pièces d'or
+3) recherche d'élite + chance -> vous trouvez 1 fer à cheval
+4) recherche d'élite + chance -> vous trouvez 1 baril de rhum et 2 aimants
+5) recherche avancée -> vous trouvez 3 pièces d'or
+
+Actions de la journée 3 :
+
+1) recherche avancée -> vous trouvez 4 pièces d'or
+2) recherche avancée -> vous trouvez 3 pièces d'or
+3) recherche d'élite + chance -> vous ne trouvez rien
+4) recherche d'élite + chance -> vous ne trouvez rien
+Utilisation Baril de Rhum sur 4) -> vous ne trouvez rien
+5) recherche avancée -> vous trouvez 3 pièces d'or
+
+crusader vous vole un aimant
+
+Actions de la journée 4 :
+
+Utilisation Aimant: Vol poulie sur Bing -> vous volez une poulie à Bing
+1) recherche avancée -> vous trouvez 3 pièces d'or
+2) recherche avancée -> vous trouvez 3 pièces d'or
+3) recherche d'élite + chance -> vous ne trouvez rien
+4) recherche d'élite + chance -> vous ne trouvez rien
+5) recherche avancée -> vous trouvez 3 pièces d'or
+
+Actions de la journée 5 :
+
+1) recherche avancée ->
+2) recherche avancée ->
+3) recherche avancée + chance ->
+4) recherche avancée + chance ->
+5) recherche avancée ->
+Utilisation poulie pour le retour ^^
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 31 pièces d'or
+
+> [image http://img101.imageshack.us/img101/4513/pouliein8.png]
+> Poulie
+> Associé à une corde deviens une parfaite petite tyrolienne
+> Utilisation unique : 1 abordage réussi sans lancer de dé
+
+--- #37 · msg289039 · 26 Avr 2007 à 15:26:47 · migtou (Inahoori)
+NOM : Migtou
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 8
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 5
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 2
+
+Actions de la journée 1 :
+
+1) abordage -> Abordage manqué
+2) recherche avancée -> Abordage réussit, vous êtes sur le navire marchand
+3) recherche avancée + chance -> vous trouvez 3 pièces d'or
+4) recherche d'élite + chance -> vous ne trouvez rien
+5) recherche avancée -> vous ne trouvez rien
+
+Actions de la journée 2 :
+
+1) recherche avancée -> vous trouvez 3 pièces d'or
+2) recherche avancée + chance -> vous ne trouvez rien
+3) recherche d'élite + chance -> vous trouvez 1 sécateur
+4) recherche avancée -> vous ne trouvez rien
+5) recherche avancée -> vous trouvez 3 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 9 pièces d'or
+
+> [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> Sécateurs
+> En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+--- #38 · msg289049 · 26 Avr 2007 à 15:42:00 · Bing (Inahoori βW bug hunter)
+[Citer]
+
+> Fiche d'identité
+> Nom : Bing
+> Force : 5
+> Recherche : 5
+> Chance : 5
+
+> Actions pour la première journée :
+> 1) Abordage -> Abordage réussit, vous êtes sur le navire marchand
+> 2) Recherche d'élite + chance -> vous trouvez 1 Boîte de Pandore
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Vol sur *ozils* -> vous réussissez le vol mais ozil n'a rien a voler
+> 5) Recherche + chance -> vous trouvez 2 pièces d'or
+
+> Actions pour la deuxième journée :
+> 1) Recherche avancée + boite de pandore + chance -> vous ne trouvez rien et lors de l'ouverture de la boîte de Pandore une étrange fumée verte s'en dégage, vous perdez très vite connaissance
+> 2) vol sur *walou* -> inconscient
+> 3) vol sur *migtou* -> inconscient
+> 4) vol sur *crusader* -> inconscient
+> 5) recherche d'élite + chance -> vous trouvez 1 RedBull
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 2 pièces d'or
+
+> [image http://img138.imageshack.us/img138/3803/redbulluk4.png]
+> RedBull
+> Du jus de bison, c'est dire s'il y a de l'énergie à revendre là dedans.
+> Utilisation unique : Permet d'effectuer 2 actions supplémentaires
+
+--- #39 · msg289177 · 26 Avr 2007 à 17:22:21 · Sylph (Inahoderi)
+[Citation de: Sylph le 25 Avr 2007 à 17:12:09]
+
+> [Citation de: Sylph le 24 Avr 2007 à 23:18:04]
+
+> > [Citer]
+
+> > > Fiche d'identité :
+> > > Nom : Sylph
+> > > Force : 1
+> > > Recherche : 6
+> > > Chance : 8
+
+> > > Actions pour la première journée :
+> > > 1) Recherche avancée -> vous trouvez 3 pièces d'or
+> > > 2) Recherche avancée + Chance -> vous trouvez 4 pièces d'or et 1 chapeau pirate
+> > > 3) Recherche avancée -> vous ne trouvez rien
+> > > 4) Recherche -> vous trouvez 1 pièce d'or
+> > > 5) Recherche d'elite + chance-> vous trouvez 1 paire de lunettes à double foyer
+
+> > > lilidémon vous vole 6 pièces d'or et 1 paire de menottes
+> > > ozils bvous vole 3 pièces d'or
+> > > Hinata vous vole 2 pièces d'or
+
+> > [Citer]
+
+> > > Inventaire
+> > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > 6 pièces d'or
+
+> > > [image http://img170.imageshack.us/img170/4489/chapeauia5.png]
+> > > Chapeau Pirate
+> > > Ce chapeau n'est pas n'importe quel chapeau, c'est un chapeau pirate millésimé et quiconque le porte intimide grandement les autres
+> > > Utilisation unique : Lors d'un vol réduit la force de l'adversaire de - 2
+
+> > > [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> > > Lunettes double foyer
+> > > La première paire de lunettes homologuée par le vatican, elles redonne la vue aux aveugles de naissance.
+> > > Durée 3 jours une fois équipée : + 3 points en recherche
+
+--- #40 · msg289298 · 26 Avr 2007 à 19:05:07 · Hinata Hyuuga (Inahoderi)
+[Citation de: Hinata Hyuuga le 25 Avr 2007 à 12:49:47]
+
+> Fiche d'identité :
+> Nom : Hinata Hyuuga
+> Force : 5
+> Recherche : 7
+> Chance : 3
+
+> Actions pour la première journée :
+> 1) Abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+> 2) Recherche avancée +chance -> vous trouvez 3 pièces d'or
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche avancée -> vous ne trouvez rien
+
+> Action pour la deuxième journée :
+> 1)Recherche d'élite + chance -> vous trouvez 1 détecteur de métaux
+> 2)Recherche d'élite + chance -> vous ne trouvez rien
+> 3)Recherche avancée -> vous ne trouvez rien
+> 4)Recherche avancée -> vous trouvez 3 pièces d'or
+> 5)Vol sur *Sylph* -> vous volez 2 pièces d'or à *Sylph*
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 8 pièces d'or
+
+> > [image http://img225.imageshack.us/img225/463/dtecteurdemtauxwy4.png]
+> > Détecteur de métaux
+> > Bip.....Bip.....Bip.....Bip....Bip...Bip..Bip.Bip.Biiip.Biiiiiiiip
+> > Solidité 3 : Double le nombre de trouvailles lors des 3 prochaines recherches
+
+--- #41 · msg289469 · 26 Avr 2007 à 21:42:22 · Lline (Lil's padawan)
+[Citer]
+
+> Fiche d'identité :
+> Nom : Lline
+> Force : 4
+> Recherche : 7
+> Chance : 4
+
+[Citer]
+
+> Actions pour la deuxième journée :
+> 1) Recherche d'élite + Chance -> vous trouvez 1 détecteur de métaux
+> 2) Recherche avancée -> vous ne trouvez rien
+> 3) Recherche de base -> vous trouvez 1 pièce d'or
+> 4) Recherche d'élite + Chance -> vous trouvez 1 sécateur
+> 5) Recherche avancée -> vous ne trouvez rien
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]7 pièces d'or
+
+> [image http://img225.imageshack.us/img225/463/dtecteurdemtauxwy4.png]
+> Détecteur de métaux
+> Bip.....Bip.....Bip.....Bip....Bip...Bip..Bip.Bip.Biiip.Biiiiiiiip
+> Solidité 3 : Double le nombre de trouvailles lors des 3 prochaines recherches
+
+> [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> Sécateurs
+> En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+--- #42 · msg289518 · 26 Avr 2007 à 22:37:46 · Michel Delamarne (Inahoori)
+[Citer]
+
+> Fiche d'identité : (mon total ne faisait que 14, j'ai mis +1 en recherche pour corriger)
+
+> Pirate Michel Delamarne
+> [image http://img257.imageshack.us/img257/361/physiquect9.png]
+> Physique
+> 6 ■■■■■■□□□□
+
+> [image http://img156.imageshack.us/img156/1923/recherchexg8.png]
+> Recherche
+> 6 ■■■■■■□□□□
+
+> [image http://img223.imageshack.us/img223/3279/chanceud3.png]
+> Chance
+> 3 ■■■□□□□□□□
+
+[Citer]
+
+> Actions pour la deuxième journée :
+
+> 1 ► Recherche de base -> vous trouvez 1 pièce d'or
+> 2 ► Recherche avancée -> vous ne trouvez rien
+> 3 ► Recherche avancée -> vous ne trouvez rien
+> 4 ► Recherche d'élite + chance -> vous trouvez 1 chapeau pirate
+> 5 ► Recherche d'élite + chance -> vous trouvez 1 chapeau pirate
+
+[Citer]
+
+> Inventaire:
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 9 pièces d'or
+
+> [image http://img170.imageshack.us/img170/4489/chapeauia5.png]
+> Chapeau Pirate *2
+> Ce chapeau n'est pas n'importe quel chapeau, c'est un chapeau pirate millésimé et quiconque le porte intimide grandement les autres
+> Utilisation unique : Lors d'un vol réduit la force de l'adversaire de - 2
+
+--- #43 · msg289691 · 27 Avr 2007 à 02:52:15 · Jack Sparrow (comMODOre grillé d'Inaho)
+Le dépouillement n'est pas terminé mais je reprend ça demain matin au plus tôt, désolé pour le retard et à très vite pour la nouvelle journée
+
+--- #44 · msg289793 · 27 Avr 2007 à 09:41:58 · Jack Sparrow (comMODOre grillé d'Inaho)
+La troisième journée est officiellement commencée
+
+Oui bon c'est pas une heure pour commencer une journée mais en même temps on est des pirates quand même
+
+Après chaque action si vous pouvez me mettre le code suivant ça me ferais très bien plaisir :
+
+[color=blue][b]-> [/b][/color]
+
+--- #45 · msg289795 · 27 Avr 2007 à 09:42:42 · Lline (Lil's padawan)
+[Citer]
+
+> Fiche d'identité
+> Nom : Lline
+> Force : 4
+> Recherche : 7
+> Chance : 4 + 3
+
+[Citer]
+
+> Actions pour la troisième journée
+> 1) Recherche d'élite + Chance + Détecteur -> vous trouvez 2 fer à cheval
+> 2) Recherche d'élite + Chance + Détecteur -> vous ne trouvez rien
+> 3) Recherche de base + Détecteur -> vous trouvez 2 pièces d'or
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche de base -> vous vous trouvez 3 pièces d'or
+
+> Michel vous vole 3 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]9 pièces d'or
+
+> [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> Fer à Cheval *2
+> C'est comme une diligence, mais sans la diligence ni le cheval.
+> Bonus permanent : +3 pour la chance
+
+> [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> Sécateurs
+> En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+--- #46 · msg289810 · 27 Avr 2007 à 09:52:28 · Lorre Hell (Co-organisateur des Shaol'fiestas et βW bug hunter)
+[Citation de: Lorre Hell le 26 Avr 2007 à 07:43:59]
+
+> [Citation de: Lorre Hell le 25 Avr 2007 à 12:27:47]
+
+> > Fiche d'identité :
+
+> > NOM : Lorre Hell
+
+> > [image http://img257.imageshack.us/img257/361/physiquect9.png] = 4
+
+> > [image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 6
+
+> > [image http://img223.imageshack.us/img223/3279/chanceud3.png] = 5
+
+> > Actions de la journée 3 :
+
+> > 1) recherche avancée -> vous ne trouvez rien
+> > 2) recherche d'élite + chance -> vous trouvez 1 RedBull
+> > 3) recherche avancée -> vous ne trouvez rien
+> > 4) recherche d'élite -> vous ne trouvez rien
+> > 5) vol sur "bigbentem" + chance + sabre -> vous volez 4 pièces d'or et 1 paire de menottes à "bigbentem"
+
+> > [Citer]
+
+> > > Inventaire
+> > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > 12 pièces d'or
+
+> > > [image http://img138.imageshack.us/img138/3803/redbulluk4.png]
+> > > RedBull
+> > > Du jus de bison, c'est dire s'il y a de l'énergie à revendre là dedans.
+> > > Utilisation unique : Permet d'effectuer 2 actions supplémentaires
+
+> > > [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> > > Sécateurs
+> > > En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> > > Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+> > > [image http://img179.imageshack.us/img179/6213/menoteslw9.png]
+> > > Menottes
+> > > D'une résistance à toute épreuve ces menottes sont d'un premier choix pour vos soirées en amoureux.
+> > > Utilisation unique : S'utilise sur un autre pirate et l'empêche de faire plus de 2 actions dans la journée.
+
+--- #47 · msg289813 · 27 Avr 2007 à 09:57:22 · balooo (Melanahnis)
+[Citer]
+
+> Fiche d'identité :
+> Nom : Balooo
+> Force : 7
+> Recherche : 6
+> Chance : 2
+
+[Citer]
+
+> Actions pour la deuxième journée :
+> 1) vol sur sylph -> vous volez 4 pièces d'or et 1 paire de lunettes à double foyer à Sylph
+> 2) Recherche d'élite + chance -> vous ne trouvez rien
+> 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> 4) Vol sur Vfsunly83 + chance -> vous volez 6 pièces d'or à Vfsunly83
+> 5) recherche avancée -> vous ne trouvez rien
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 23 pièces d'or
+
+> [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> Lunettes double foyer
+> La première paire de lunettes homologuée par le vatican, elles redonne la vue aux aveugles de naissance.
+> Durée 3 jours une fois équipée : + 3 points en recherche
+
+--- #48 · msg289824 · 27 Avr 2007 à 10:03:17 · lilidémon (Inahoderi βW bug hunter)
+[Citer]
+
+> Fiche d'identité
+> Nom : Lilidémon
+> Force : 8
+> Recherche : 4
+> Chance : 3
+
+[Citer]
+
+> Actions pour la première journée :
+> 1) Abordage -> Abordage réussit, vous êtes sur le navire marchand
+> 2) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 3) Recherche avancée + chance -> vous ne trouvez rien
+> 4) Vol sur *DragoonWise* -> vous dérobez 1 pièce d'or à DragoonWise
+> 5) Recherche -> vous trouvez 1 pièce d'or
+
+> Actions pour la journée 2 :
+> 1) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 2) Vol sur *Sylph* -> vous volez 6 pièces d'or et 1 paire de menottes à *Sylph*
+> 3) Recherche d'élite + chance -> vous trouvez 1 sabre
+> 4) Recherche -> vous ne trouvez rien
+> 5) Vol sur *bigbentem* -> vous volez 1 pièce d'or à *Bigbentem*
+
+> Actions pour la journée 3 :
+> 1) Recherche d'élite + chance -> vos menottes vous empêche d'agir (Bigbentem)
+> 2) Vol sur *bigbentem* + sabre -> vos menottes vous empêche d'agir
+> 3) Vol sur *Fleuryne* -> vos menottes vous empêche d'agir
+> 4) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 5) Recherche -> vous trouvez 1 pièce d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 19 pièces d'or
+
+> [image http://img179.imageshack.us/img179/6213/menoteslw9.png]
+> Menottes
+> D'une résistance à toute épreuve ces menottes sont d'un premier choix pour vos soirées en amoureux.
+> Utilisation unique : S'utilise sur un autre pirate et l'empêche de faire plus de 2 actions dans la journée.
+
+> [image http://img218.imageshack.us/img218/3295/sabreqr0.png]
+> Sabre
+> Une lame fine et affutée, un pommeau qui quand il tient dans la main il tient dans la main.
+> Utilisation unique : Lors d'un vol augmente de +3 la force de l'attaquant
+
+--- #49 · msg289834 · 27 Avr 2007 à 10:11:04 · bigbentem (Inahoori)
+[Citer]
+
+> Fiche d'identité :
+> Nom : Bigbentem
+> Force : 5
+> Recherche : 7
+> Chance : 3
+
+[Citer]
+
+> Actions pour la première journée :
+> 1) Abordage + utilisation chance -> Abordage réussit, vous êtes sur le navire marchand
+> 2) Recherche avancée -> vous trouvez 3 pièces d'or
+> 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or
+> 5) recherche d'élite + utilisation chance -> vous trouvez 1 boite d'Epinard Popeye et 1 sécateur
+
+[Citer]
+
+> Actions pour la deuxième journée :
+> 1) recherche d'élite + utilisation chance -> vous trouvez 1 paires de menottes
+> 2) Recherche avancée -> vous trouvez 3 pièces d'or
+> 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Vole sur Gwena59126+ utilisation chance + Epinard Popeye -> vous volez 6 pièces d'or à gwena59126
+
+> lilidémon vous vole 1 pièce d'or
+
+[Citer]
+
+> Actions pour la troisième journée :
+> 1) recherche d'élite + utilisation chance + utilisation menottes sur lilidémon-> vous trouvez 1 aimant
+> 2) Recherche avancée -> vous ne trouvez rien
+> 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> 4) Recherche d'élite + utilisation chance-> vous trouvez 1 paire de menottes
+> 5) Vole sur Sylph-> vous ne volez rien à Sylph
+
+> Hinata vous vole 2 pièces d'or
+> Lorre Hell vous vole 4 pièces d'or et 1 paire de menottes
+
+[Citer]
+
+> Actions pour la quatrième journée :
+> 1) recherche d'élite + utilisation chance-> vos menottes vous empêche d'agir (lilidémon)
+> 2) recherche d'élite -> vos menottes vous empêche d'agir
+> 3) Abordage + utilisation chance-> vos menottes vous empêche d'agir
+> 4) Abordage-> vous échouez votre retour
+> 5) Abordage-> vous échouez votre retour
+
+> walou vous vole 1 pièce d'or
+
+> Jack tu tiens compte de la quatrième journée uniquement si tu décide de l'autoriser sinon bha je montrais la garde sur le Galion
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 13 pièces d'or
+
+> [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> Sécateurs
+> En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+> [image http://img297.imageshack.us/img297/7484/aimantuo7.png]
+> Aimant
+> D'une force redoutable il attire tout ce qui passe à sa portée
+> Utilisation unique : Permet de voler un artefact de votre choix à un autre pirate
+
+* BBT peine avec les balise ce matin *
+
+--- #50 · msg289842 · 27 Avr 2007 à 10:16:21 · ozils (Inahoderi)
+[Citer]
+
+> Fiche d'identité :
+> Nom : ozils
+> Force : 5
+> Recherche : 7
+> Chance : 3
+
+[Citer]
+
+> Actions pour la première journée :
+> 1) Abordage -> Abordage manqué
+> 2) Recherche avancée + utilisation chance -> Abordage manqué
+> 3) Recherche avancée -> Abordage manqué
+> 4) Recherche avancée -> Abordage manqué
+> 5) Recherche avancée + utilisation chance -> Abordage réussit, vous être sur le navire marchand
+
+[Citer]
+
+> Actions pour la deuxième journée :
+> 1) Recherche avancée -> vous trouvez 3 pièces d'or
+> 2) Vol sur Sylph + utilisation chance -> vous volez 3 pièces d'or à Sylph
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or
+> 5) Recherche avancée + utilisation chance -> vous trouvez 4 pièces d'or
+
+[Citer]
+
+> Actions pour la troisième journée :
+> 1) Recherche avancée -> vous ne trouvez rien
+> 2) Vol sur DragoonWise + utilisation chance -> vous volez 2 pièces d'or à DragoonWise
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or
+> 5) Recherche d'élite + utilisation chance -> vous ne trouvez rien
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 18 pièces d'or
+
+--- #51 · msg289903 · 27 Avr 2007 à 10:45:36 · Gwena (Melanahbrico βW bug hunter)
+[Citation de: gwena59126 le 26 Avr 2007 à 08:04:08]
+
+> [Citation de: gwena59126 le 25 Avr 2007 à 07:53:14]
+
+> > Fiche d'identité :
+
+> > NOM : Gwena59126
+
+> > [image http://img257.imageshack.us/img257/361/physiquect9.png] = 5
+
+> > [image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 7
+
+> > [image http://img223.imageshack.us/img223/3279/chanceud3.png] = 3 + 3
+
+> > Actions de la journée 1 :
+
+> > 1) abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+> > 2) recherche d'élite + chance -> vous trouvez 1 Fer à cheval
+> > 3) recherche avancée -> vous ne trouvez rien
+> > 4) recherche avancée -> vous ne trouvez rien
+> > 5) recherche d'élite -> vous ne trouvez rien
+
+> > Actions de la journée 2 :
+
+> > 1) recherche avancée + chance -> vous trouvez 3 pièces d'or
+> > 2) recherche avancéee + chance -> vous trouvez 3 pièces d'or
+> > 3) recherche avancée -> vous trouvez 3 pièces d'or
+> > 4) recherche simple -> vous trouvez 2 pièces d'or
+> > 5) vol sur "kooki" -> vous échouez lors de votre vol
+
+> > Actions de la journée 3 :
+
+> > 1) recherche d'élite + chance -> vous trouvez 1 Détecteur de métaux
+> > 2) recherche avancée + chance -> vous trouvez 6 pièces d'or et 1 aimant
+> > 3) recherche avancée -> vous trouvez 3 pièces d'or
+> > 4) recherche simple -> vous trouvez 1 pièce d'or
+> > 5) recherche simple -> vous trouvez 1 pièce d'or
+
+> > [Citer]
+
+> > > Inventaire
+> > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > 16 pièces d'or
+
+> > > [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> > > Fer à Cheval
+> > > C'est comme une diligence, mais sans la diligence ni le cheval.
+> > > Bonus permanent : +3 pour la chance
+
+> > > [image http://img297.imageshack.us/img297/7484/aimantuo7.png]
+> > > Aimant
+> > > D'une force redoutable il attire tout ce qui passe à sa portée
+> > > Utilisation unique : Permet de voler un artefact de votre choix à un autre pirate
+
+> > > [image http://img225.imageshack.us/img225/463/dtecteurdemtauxwy4.png]
+> > > Détecteur de métaux
+> > > Bip.....Bip.....Bip.....Bip....Bip...Bip..Bip.Bip.Biiip.Biiiiiiiip
+> > > Solidité 3 : Double le nombre de trouvailles lors des 3 prochaines recherches
+
+--- #52 · msg289922 · 27 Avr 2007 à 10:55:47 · crusader (Mu-Karaho βW bug hunter)
+NOM : Crusader
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 6
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 7
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 2 + 3
+
+Actions de la journée 1 :
+
+1) abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+2) recherche de base -> vous trouvez 1 pièce d'or
+3) recherche avancée -> vous trouvez 3 pièces d'or
+4) recherche de base -> vous trouvez 1 pièce d'or
+5) recherche d'élite + chance -> vous trouvez 1 RedBull
+
+Actions de la journée 2 :
+
+1) vol sur Sylph -> vous ne volez rien à Slyph
+2) recherche d'élite + chance-> vous ne trouvez rien
+3) recherche d'élite + chance-> vous ne trouvez rien
+4) recherche de base -> vous trouvez 1 pièce d'or
+5) vol sur Loulou2110 -> vous volez 3 pièces d'or et 1 chapeau pirate à loulou2110
+6) recherche avancée + RedBull -> vous trouvez 4 pièces d'or
+5) recherche avancée + RedBull -> vous ne trouvez rien
+
+Actions de la journée 3 :
+
+1) Vol sur Jim + Chapeau de Pirate + chance -> vous volez un aimant à JiM
+2) Vol sur DragoonWise -> vous volez 3 pièces d'or et 1 fer à cheval à DragoonWise
+3) recherche avancée-> vous trouvez 3 pièces d'or
+4) recherche de base -> vous trouvez 2 pièces d'or
+5) recherche d'élite + chance -> vous trouvez 1 paire de menottes
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 21 pièces d'or
+
+> [image http://img297.imageshack.us/img297/7484/aimantuo7.png]
+> Aimant
+> D'une force redoutable il attire tout ce qui passe à sa portée
+> Utilisation unique : Permet de voler un artefact de votre choix à un autre pirate
+
+> [image http://img179.imageshack.us/img179/6213/menoteslw9.png]
+> Menottes
+> D'une résistance à toute épreuve ces menottes sont d'un premier choix pour vos soirées en amoureux.
+> Utilisation unique : S'utilise sur un autre pirate et l'empêche de faire plus de 2 actions dans la journée.
+
+> [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> Fer à Cheval
+> C'est comme une diligence, mais sans la diligence ni le cheval.
+> Bonus permanent : +3 pour la chance
+
+--- #53 · msg289981 · 27 Avr 2007 à 12:32:52 · kooki (Shaolanana βW bug hunter)
+[Citation de: Fiche d'identité]
+
+> Nom : Kooki
+> Force : 4
+> Recherche : 6 + 3
+> Chance : 5 + 3
+
+[Citation de: Actions pour la 1ère journée]
+
+> 1) Abordage + Chance -> Abordage réussi, vous êtes sur le navire marchand
+> 2) Recherche d'élite + Chance -> vous trouvez 1 détecteur de métaux
+> 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche de base -> vous trouvez 2 pièces d'or
+
+[Citation de: Actions pour la 2ème journée]
+
+> 1) Recherche d'élite + Chance + Détecteur de métaux -> vous trouvez 2 paires de lunettes à double foyer
+> 2) Recherche d'élite + Chance + Détecteur de métaux -> vous trouvez 2 fers à cheval
+> 3) Recherche de base + Détecteur de métaux -> vous trouvez 6 pièces d'or
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche avancée -> vous ne trouvez rien
+
+[Citation de: Actions pour la 3ème journée]
+
+> J'équipe mes Lunettes double foyer !
+> 1) Recherche d'élite + Chance -> vous trouvez 1 sabre et 1 RedBull
+> 2) Recherche d'élite + Chance -> vous ne trouvez rien
+> 3) Recherche de base -> vous trouvez 1 pièce d'or
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Vol sur *DragoonWise* -> vous volez 2 pièces d'or et 1 sabre à *DragoonWise*
+
+> Hinata vous vole 1 pièce d'or
+> Bing vous vole 2 pièces d'or et 1 fer à cheval
+> Michel vous vole 3 pièces d'or
+
+[Citation de: Inventaire]
+
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 8 pièces d'or
+
+> [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> Fer à Cheval
+> C'est comme une diligence, mais sans la diligence ni le cheval.
+> Bonus permanent : +3 pour la chance
+
+> [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> Lunettes double foyer équipée *2
+> La première paire de lunettes homologuée par le vatican, elles redonnent la vue aux aveugles de naissance.
+> Durée 3 jours une fois équipée : + 3 points en recherche
+
+> [image http://img138.imageshack.us/img138/3803/redbulluk4.png]
+> RedBull
+> Du jus de bison, c'est dire s'il y a de l'énergie à revendre là dedans.
+> Utilisation unique : Permet d'effectuer 2 actions supplémentaires
+
+> [image http://img218.imageshack.us/img218/3295/sabreqr0.png]
+> Sabre *2
+> Une lame fine et affutée, un pommeau qui quand il tient dans la main il tient dans la main.
+> Utilisation unique : Lors d'un vol augmente de +3 la force de l'attaquant
+
+--- #54 · msg290128 · 27 Avr 2007 à 14:07:55 · DragoonWise (Inahoori)
+[Citer]
+
+> Fiche d'identité :
+> Nom : DragoonWise
+> Force : 1
+> Recherche : 6
+> Chance : 8
+
+> Actions pour la Troisième journée :
+> 1) Recherche d'elite + Chance + Menotte sur Walou-> vous trouvez 1 sabre
+> 2) Recherche d'elite + Chance + Chapeau de pirate-> vous trouvez 6 pièces d'or, 1 chapeau pirate et 1 RedBull
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche -> vous trouvez 1 pièce d'or
+
+> Bing vous vole 2 pièces d'or et 1 poulie
+> ozils vous vole 2 pièces d'or
+> crusader vous vole 3 pièces d'or et 1 fer à cheval
+> kooki vous vole 2 pièces d'or et 1 sabre
+> walou vous vole 4 pièces d'or, 1 chapeau pirate et 1 RedBull
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 1 pièce d'or
+
+--- #55 · msg290206 · 27 Avr 2007 à 14:56:40 · Hinata Hyuuga (Inahoderi)
+[Citation de: Hinata Hyuuga le 26 Avr 2007 à 19:05:07]
+
+> [Citation de: Hinata Hyuuga le 25 Avr 2007 à 12:49:47]
+
+> > Fiche d'identité :
+> > Nom : Hinata Hyuuga
+> > Force : 5
+> > Recherche : 7
+> > Chance : 3
+
+> > Actions pour la première journée :
+> > 1) Abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+> > 2) Recherche avancée +chance -> vous trouvez 3 pièces d'or
+> > 3) Recherche avancée -> vous ne trouvez rien
+> > 4) Recherche avancée -> vous ne trouvez rien
+> > 5) Recherche avancée -> vous ne trouvez rien
+
+> > Action pour la deuxième journée :
+> > 1)Recherche d'élite + chance -> vous trouvez 1 détecteur de métaux
+> > 2)Recherche d'élite + chance -> vous ne trouvez rien
+> > 3)Recherche avancée -> vous ne trouvez rien
+> > 4)Recherche avancée -> vous trouvez 3 pièces d'or
+> > 5)Vol sur *Sylph* -> vous volez 2 pièces d'or à *Sylph*
+
+> > [Citer]
+
+> > > Inventaire
+> > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > 17 pièces d'or
+
+> > > [image http://img225.imageshack.us/img225/463/dtecteurdemtauxwy4.png]
+> > > Détecteur de métaux
+> > > Bip.....Bip.....Bip.....Bip....Bip...Bip..Bip.Bip.Biiip.Biiiiiiiip
+> > > Solidité 3 : Double le nombre de trouvailles lors des 3 prochaines recherches
+
+> Actions pour la troisième journée :
+> 1) Vol sur *Bigbentem* : -> vous volez 2 pièces d'or à *Bigbentem*
+> 2) Vol sur *kooki* + chance -> vous volez 1 pièce d'or à *kooki*
+> 3) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 4) Vol sur *Lore Hell* -> vous ne volez rien à *Lorre Hell*
+> 5 ) Recherche avancée -> vous trouvez 3 pièces d'or
+
+--- #56 · msg290278 · 27 Avr 2007 à 15:36:04 · Vfsunly83 (Inahoderi)
+[Citation de: Vfsunly83 le 26 Avr 2007 à 08:22:32]
+
+> [Citation de: Vfsunly83 le 25 Avr 2007 à 22:10:07]
+
+> > [Citation de: Fiche d'identité]
+
+> > > Nom: Vfsunly83
+> > > Force:5
+> > > Recherche:7 + 3
+> > > Chance:3
+
+> > [Citation de: Actions pour la troisième journée]
+
+> > > Equipée des Lunettes double foyer
+> > > 1) Recherche d'élite -> vous ne trouvez rien
+> > > 2) Vol sur *DragoonWise* +chance -> vous ne volez rien à *DragoonWise*
+> > > 3) Vol sur *Hinata Hyuuga*-> vous ne volez rien à *Hinata Hyuuga*
+> > > 4) Recherche d'élite + chance -> vous trouvez 1 aimant
+> > > 5) Recherche avancée -> vous trouvez 3 pièces d'or
+
+> > > baloo vous vole 6 pièces d'or
+
+> > > [Citer]
+
+> > > > Inventaire
+> > > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > > 15 pièces d'or
+
+> > > > [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> > > > Lunettes double foyer équipée
+> > > > La première paire de lunettes homologuée par le vatican, elles redonne la vue aux aveugles de naissance.
+> > > > Durée 3 jours une fois équipée : + 3 points en recherche
+
+> > > > [image http://img297.imageshack.us/img297/7484/aimantuo7.png]
+> > > > Aimant
+> > > > D'une force redoutable il attire tout ce qui passe à sa portée
+> > > > Utilisation unique : Permet de voler un artefact de votre choix à un autre pirate
+
+--- #57 · msg290284 · 27 Avr 2007 à 15:39:27 · Bing (Inahoori βW bug hunter)
+[Citation de: Bing le 26 Avr 2007 à 15:42:00]
+
+> [Citer]
+
+> > Fiche d'identité
+> > Nom : Bing
+> > Force : 5
+> > Recherche : 5
+> > Chance : 5 + 3
+
+> > Actions pour la première journée :
+> > 1) Abordage -> Abordage réussit, vous êtes sur le navire marchand
+> > 2) Recherche d'élite + chance -> vous trouvez 1 Boîte de Pandore
+> > 3) Recherche avancée -> vous ne trouvez rien
+> > 4) Vol sur *ozils* -> vous réussissez le vol mais ozil n'a rien a voler
+> > 5) Recherche + chance -> vous trouvez 2 pièces d'or
+
+> > Actions pour la deuxième journée :
+> > 1) Recherche avancée + boite de pandore + chance -> vous ne trouvez rien et lors de l'ouverture de la boîte de Pandore une étrange fumée verte s'en dégage, vous perdez très vite connaissance
+> > 2) vol sur *walou* -> inconscient
+> > 3) vol sur *migtou* inconscient
+> > 4) vol sur *crusader* -> inconscient
+> > 5) recherche d'élite + chance -> vous trouvez 1 RedBull
+
+> > Actions pour la troisième journée :
+> > 1) Vol sur *DragoonWise* -> vous volez 2 pièces d'or et 1 poulie à *DragoonWise*
+> > 2) Recherche d'élite + chance -> vous trouvez 1 poulie
+> > 3) Recherche d'élite + chance -> vous ne trouvez rien
+> > 4) Vol sur *kooki* -> vous volez 2 pièces d'or et un fer à cheval à *kooki*
+> > 5) Recherche avancée -> vous ne trouvez rien
+> > 6) Recherche d'élite + RedBull -> vous ne trouvez rien
+> > 7) Recherche avancée + RedBull -> vous ne trouvez rien
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 6 pièces d'or
+
+> > [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> > Fer à Cheval
+> > C'est comme une diligence, mais sans la diligence ni le cheval.
+> > Bonus permanent : +3 pour la chance
+
+> > [image http://img101.imageshack.us/img101/4513/pouliein8.png]
+> > Poulie *2
+> > Associé à une corde deviens une parfaite petite tyrolienne
+> > Utilisation unique : 1 abordage réussi sans lancer de dé
+
+--- #58 · msg290339 · 27 Avr 2007 à 16:20:06 · Fleuryne (Inahoderi)
+[Citer]
+
+> Fiche d'identité
+
+> Nom : Fleuryne
+> Force (4 points)
+> recherche(8 points)
+> chance(3 points)
+
+> Actions pour la troisième journée :
+> 1) recherche d’élite+ Chance -> vous trouvez 1 paire de lunettes à double foyer
+> 2) Recherche d'elite + Chance -> vous trouvez 1 RedBull
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche avancée -> vous trouvez 3 pièces d'or
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 14 pièces d'or
+
+> > [image http://img218.imageshack.us/img218/3295/sabreqr0.png]
+> > Sabre
+> > Une lame fine et affutée, un pommeau qui quand il tient dans la main il tient dans la main.
+> > Utilisation unique : Lors d'un vol augmente de +3 la force de l'attaquant
+
+> > [image http://img138.imageshack.us/img138/3803/redbulluk4.png]
+> > RedBull
+> > Du jus de bison, c'est dire s'il y a de l'énergie à revendre là dedans.
+> > Utilisation unique : Permet d'effectuer 2 actions supplémentaires
+
+> > [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> > Lunettes double foyer
+> > La première paire de lunettes homologuée par le vatican, elles redonne la vue aux aveugles de naissance.
+> > Durée 3 jours une fois équipée : + 3 points en recherche
+
+[/quote]
+
+--- #59 · msg290435 · 27 Avr 2007 à 18:31:53 · migtou (Inahoori)
+[Citation de: migtou le 26 Avr 2007 à 15:26:47]
+
+> NOM : Migtou
+
+> [image http://img257.imageshack.us/img257/361/physiquect9.png] = 8
+
+> [image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 5
+
+> [image http://img223.imageshack.us/img223/3279/chanceud3.png] = 2
+
+> Actions de la journée 3 :
+
+> 1) recherche avancée -> vous ne trouvez rien
+> 2) recherche avancée -> voue ne trouvez rien
+> 3) recherche avancée + chance -> voue ne trouvez rien
+> 4) recherche d'élite + chance -> voue ne trouvez rien
+> 5) recherche avancée -> vous ne trouvez rien
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 9 pièces d'or
+
+> > [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> > Sécateurs
+> > En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> > Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+--- #60 · msg290462 · 27 Avr 2007 à 19:08:15 · loulou2110 (Inahoderi βW bug hunter)
+[Citation de: loulou2110 le 26 Avr 2007 à 13:44:53]
+
+> [Citer]
+
+> > NOM : Loulou2110
+
+> > [image http://img257.imageshack.us/img257/361/physiquect9.png] = 4
+
+> > [image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 6
+
+> > [image http://img223.imageshack.us/img223/3279/chanceud3.png] = 5
+
+> > Actions de la journée 1 :
+> > 1) abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+> > 2) recherche de base -> vous trouvez 2 pièces d'or
+> > 3) recherche avancée -> vous ne trouvez rien
+> > 4) recherche d'élite + chance -> vous ne trouvez rien
+> > 5) recherche avancée -> vous trouvez 3 pièces d'or
+> > Actions de la journée 2 :
+> > 1)Recherche d'élite +chance -> vous trouvez 1 chapeau pirate
+> > 2)Recherche avancée -> vous ne trouvez rien
+> > 3)Recherche d'élite + chance -> vous trouvez 1 sécateur
+> > 4)Recherche avancée -> vous trouvez 3 pièces d'or
+> > 5)Recherche de base -> vous trouvez 2 pièces d'or
+> > crusader vous vole 1 chapeau pirate
+
+> > Actions de la journée 3 :
+
+> > 1) recherche d'élite + chance -> vous ne trouvez rien
+> > 2) recherche avancée -> vous trouvez 3 pièces d'or
+> > 3) recherche avancée -> vous trouvez 3 pièces d'or
+> > 4) recherche d'élite + chance -> vous trouvez 1 RedBull
+> > 5) recherche avancée -> vous ne trouvez rien
+
+> > [Citer]
+
+> > > Inventaire
+> > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > 16 pièces d'or
+
+> > > [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> > > Sécateurs
+> > > En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> > > Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+> > > [image http://img138.imageshack.us/img138/3803/redbulluk4.png]
+> > > RedBull
+> > > Du jus de bison, c'est dire s'il y a de l'énergie à revendre là dedans.
+> > > Utilisation unique : Permet d'effectuer 2 actions supplémentaires
+
+--- #61 · msg290466 · 27 Avr 2007 à 19:19:27 · walou (Inahoori)
+[Citation de: walou le 26 Avr 2007 à 08:31:24]
+
+> [Citation de: lilidémon le 24 Avr 2007 à 23:43:46]
+
+> > [Citer]
+
+> > > Fiche d'identité
+> > > Nom : Walou
+> > > Force : 5
+> > > Recherche : 5
+> > > Chance : 5
+
+> > > Actions pour la troisiéme journée :
+> > > 1) Recherche avancé +chance -> vos menottes vous empêche d'agir (DragoonWise)
+> > > 2) Recherche avancé -> vos menottes vous empêche d'agir
+> > > 3) Recherche de base -> vos menottes vous empêche d'agir
+> > > 4) Recherche de base -> vous trouvez 1 pièce d'or
+> > > 5) vol su draqoon wise +chance-> vous volez 4 pièces d'or, 1 chapeau pirate et 1 RedBull à DragoonWise
+
+> > > [Citer]
+
+> > > > Inventaire
+> > > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > > 18 pièces d'or
+
+> > > > [image http://img138.imageshack.us/img138/3803/redbulluk4.png]
+> > > > RedBull
+> > > > Du jus de bison, c'est dire s'il y a de l'énergie à revendre là dedans.
+> > > > Utilisation unique : Permet d'effectuer 2 actions supplémentaires
+
+> > > > [image http://img170.imageshack.us/img170/4489/chapeauia5.png]
+> > > > Chapeau Pirate
+> > > > Ce chapeau n'est pas n'importe quel chapeau, c'est un chapeau pirate millésimé et quiconque le porte intimide grandement les autres
+> > > > Utilisation unique : Lors d'un vol réduit la force de l'adversaire de - 2
+
+> merci bbt sans toi j'etai forfait
+
+--- #62 · msg290759 · 27 Avr 2007 à 22:34:15 · Michel Delamarne (Inahoori)
+[Citer]
+
+> Fiche d'identité :
+
+> Pirate Michel Delamarne
+> [image http://img257.imageshack.us/img257/361/physiquect9.png]
+> Physique
+> 6 ■■■■■■□□□□
+
+> [image http://img156.imageshack.us/img156/1923/recherchexg8.png]
+> Recherche
+> 6 ■■■■■■□□□□
+
+> [image http://img223.imageshack.us/img223/3279/chanceud3.png]
+> Chance
+> 3 ■■■□□□□□□□
+
+[Citer]
+
+> Actions pour la troisième journée :
+
+> 1 ► Recherche avancée -> vous ne trouvez rien
+> 2 ► Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 3 ► Recherche d'élite + chance -> vous trouvez 1 Détecteur de métaux
+> 4 ► Vol sur *Lline* + chapeau pirate -> vous volez 3 pièces d'or à *Lline*
+> 5 ► Vol sur *kooki* + chapeau pirate -> vous volez 3 pièces d'or à *kooki*
+
+[Citer]
+
+> Inventaire:
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 18 pièces d'or
+
+> [image http://img225.imageshack.us/img225/463/dtecteurdemtauxwy4.png]
+> Détecteur de métaux
+> Bip.....Bip.....Bip.....Bip....Bip...Bip..Bip.Bip.Biiip.Biiiiiiiip
+> Solidité 3 : Double le nombre de trouvailles lors des 3 prochaines recherches
+
+--- #63 · msg290885 · 28 Avr 2007 à 01:15:41 · Jack Sparrow (comMODOre grillé d'Inaho)
+Mise à jour demain dans la matinée, trop fatigué pour le faire maintenant.
+
+--- #64 · msg290971 · 28 Avr 2007 à 07:48:01 · Sylph (Inahoderi)
+[Citation de: Sylph le 24 Avr 2007 à 23:18:04]
+
+> Non mais qu'est ce que j'ai fait pour mériter ça! Je croyais que j'avais de la chance et je suis la plus grande victime des vols!!!!!!!!!!!!
+
+> [Citer]
+
+> > Fiche d'identité :
+> > Nom : Sylph
+> > Force : 1
+> > Recherche : 6
+> > Chance : 8
+
+> > Actions pour la première journée :
+> > 1) Recherche avancée -> vous ne trouvez rien
+> > 2) Recherche avancée -> vous trouvez 3 pièces d'or
+> > 3) Recherche -> vous trouvez 1 pièce d'or
+> > 4) Recherche avancée + Chance-> vous trouvez 5 pièces d'or et 1 RedBull
+> > 5) Recherche d'elite + chance-> vous trouvez 1 Détecteur de métaux
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 15 pièces d'or
+
+> > [image http://img170.imageshack.us/img170/4489/chapeauia5.png]
+> > Chapeau Pirate
+> > Ce chapeau n'est pas n'importe quel chapeau, c'est un chapeau pirate millésimé et quiconque le porte intimide grandement les autres
+> > Utilisation unique : Lors d'un vol réduit la force de l'adversaire de - 2
+
+> > [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> > Lunettes double foyer
+> > La première paire de lunettes homologuée par le vatican, elles redonne la vue aux aveugles de naissance.
+> > Durée 3 jours une fois équipée : + 3 points en recherche
+
+> > [image http://img225.imageshack.us/img225/463/dtecteurdemtauxwy4.png]
+> > Détecteur de métaux
+> > Bip.....Bip.....Bip.....Bip....Bip...Bip..Bip.Bip.Biiip.Biiiiiiiip
+> > Solidité 3 : Double le nombre de trouvailles lors des 3 prochaines recherches
+
+> > [image http://img138.imageshack.us/img138/3803/redbulluk4.png]
+> > RedBull
+> > Du jus de bison, c'est dire s'il y a de l'énergie à revendre là dedans.
+> > Utilisation unique : Permet d'effectuer 2 actions supplémentaires
+
+[/quote]
+[/quote]
+
+--- #65 · msg291461 · 28 Avr 2007 à 16:52:38 · Jack Sparrow (comMODOre grillé d'Inaho)
+Début de la nouvelle journée, de plus en plus tôt d'ailleurs
+
+Le navire marchand a été sacrément pillé depuis votre arrivé et les artefacts se sont fait très rares, vous ne trouverez à partir de maintenant que des pièces d'or.
+
+Il vous reste 2 journées à bord du navire marchand (étant donné qu'on est en week-end cette journée se terminera dimanche soir) libre à vous de revenir sur le galion dès qu'il vous semblera judicieux de mettre vos trouvailles à l'abri.
+
+Je vous précise deux petites choses par rapport à l'abordage de retour :
+- Comme l'abordage initial il est fortement lié à la chance mais vous ne devez dans aucuns cas vous retrouver sur le navire marchand en fin de clôture de la journée du 30, il est donc stratégique de prévoir plusieurs actions de retour par précaution.
+- Les artefacts poulie et sécateurs auront une place importantes lors des retours. Si les deux artefacts sont activés sur une même personne au même tour ils s'annulent et l'abordage se déroule dans des conditions normale.
+
+Vous avez jusqu'à dimanche soir minuit pour donner vos actions pour cette 4ième journées. Vous aurez ensuite jusqu'à Lundi 20h pour proposer votre dernière séquence d'actions.
+
+--- #66 · msg291467 · 28 Avr 2007 à 17:02:38 · ozils (Inahoderi)
+*ozils, peut chanceuse, se décida à prendre moins de risques pour cette journée-ci... *
+
+[Citer]
+
+> Fiche d'identité :
+> Nom : ozils
+> Force : 5
+> Recherche : 7
+> Chance : 3
+
+[Citer]
+
+> Actions pour la première journée :
+> 1) Abordage -> Abordage manqué
+> 2) Recherche avancée + utilisation chance -> Abordage manqué
+> 3) Recherche avancée -> Abordage manqué
+> 4) Recherche avancée -> Abordage manqué
+> 5) Recherche avancée + utilisation chance -> Abordage réussit, vous être sur le navire marchand
+
+[Citer]
+
+> Actions pour la deuxième journée :
+> 1) Recherche avancée -> vous trouvez 3 pièces d'or
+> 2) Vol sur Sylph + utilisation chance -> vous volez 3 pièces d'or à Sylph
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or
+> 5) Recherche avancée + utilisation chance -> vous trouvez 4 pièces d'or
+
+[Citer]
+
+> Actions pour la troisième journée :
+> 1) Recherche avancée -> vous ne trouvez rien
+> 2) Vol sur DragoonWise + utilisation chance -> vous volez 2 pièces d'or à DragoonWise
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or
+> 5) Recherche d'élite + utilisation chance -> vous ne trouvez rien
+
+[Citer]
+
+> Actions pour la quatrième journée :
+> 1) Recherche avancée -> vous trouvez 3 pièces d'or
+> 2) Recherche avancée + utilisation chance -> vous trouvez 3 pièces d'or
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche avancée + utilisation chance -> vous trouvez 5 pièces d'or
+
+> Michel vous vole 3 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 26 pièces d'or
+
+--- #67 · msg291479 · 28 Avr 2007 à 17:15:29 · Bing (Inahoori βW bug hunter)
+[Citer]
+
+> Fiche d'identité
+> Nom : Bing
+> Force : 5
+> Recherche : 5
+> Chance : 5 + 3
+
+> Actions pour la première journée :
+> 1) Abordage -> Abordage réussit, vous êtes sur le navire marchand
+> 2) Recherche d'élite + chance -> vous trouvez 1 Boîte de Pandore
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Vol sur *ozils* -> vous réussissez le vol mais ozil n'a rien a voler
+> 5) Recherche + chance -> vous trouvez 2 pièces d'or
+
+> Actions pour la deuxième journée :
+> 1) Recherche avancée + boite de pandore + chance -> vous ne trouvez rien et lors de l'ouverture de la boîte de Pandore une étrange fumée verte s'en dégage, vous perdez très vite connaissance
+> 2) vol sur *walou* -> inconscient
+> 3) vol sur *migtou* inconscient
+> 4) vol sur *crusader* -> inconscient
+> 5) recherche d'élite + chance -> vous trouvez 1 RedBull
+
+> Actions pour la troisième journée :
+> 1) Vol sur *DragoonWise* -> vous volez 2 pièces d'or et 1 poulie à *DragoonWise*
+> 2) Recherche d'élite + chance -> vous trouvez 1 poulie
+> 3) Recherche d'élite + chance -> vous ne trouvez rien
+> 4) Vol sur *kooki* -> vous volez 2 pièces d'or et un fer à cheval à *kooki*
+> 5) Recherche avancée -> vous ne trouvez rien
+> 6) Recherche d'élite + RedBull -> vous ne trouvez rien
+> 7) Recherche avancée + RedBull -> vous ne trouvez rien
+
+> Actions pour la quatrième journée :
+> 1) Vol sur *Sylph*-> vous volez 3 pièces d'or et 1 chapeau pirate à *Sylph*
+> 2) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 3) Vol sur *DragoonWise* -> vous volez 3 picèes d'or à *DragoonWise*
+> 4) Vol sur *loulou2110* -> vous ne volez rien
+> 5) Recherche d'élite + chance -> vous ne trouvez rien
+
+> JiM vous vole 1 poulie
+> Vfsunly vous vole 1 pièce d'or
+> crusader vous vole 4 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 10 pièces d'or
+
+> [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> Fer à Cheval
+> C'est comme une diligence, mais sans la diligence ni le cheval.
+> Bonus permanent : +3 pour la chance
+
+> [image http://img101.imageshack.us/img101/4513/pouliein8.png]
+> Poulie
+> Associé à une corde deviens une parfaite petite tyrolienne
+> Utilisation unique : 1 abordage réussi sans lancer de dé
+
+> [image http://img170.imageshack.us/img170/4489/chapeauia5.png]
+> Chapeau Pirate
+> Ce chapeau n'est pas n'importe quel chapeau, c'est un chapeau pirate millésimé et quiconque le porte intimide grandement les autres
+> Utilisation unique : Lors d'un vol réduit la force de l'adversaire de - 2
+
+--- #68 · msg291504 · 28 Avr 2007 à 17:48:37 · walou (Inahoori)
+[Citation de: walou le 27 Avr 2007 à 19:19:27]
+
+> [Citation de: walou le 26 Avr 2007 à 08:31:24]
+
+> > [Citation de: lilidémon le 24 Avr 2007 à 23:43:46]
+
+> > > [Citer]
+
+> > > > Fiche d'identité
+> > > > Nom : Walou
+> > > > Force : 5
+> > > > Recherche : 5
+> > > > Chance : 5
+
+> > > > Actions pour la 4eme journée :
+> > > > 1) vol su draqoon wise +chance-> vous volez 3 pièces d'or à DragoonWise
+> > > > 2) Recherche avancé+chance -> vous trouvez 3 pièces d'or
+> > > > 3) Recherche de base -> vous ne trouvez rien
+> > > > 4) Recherche de base -> vous trouvez 1 pièce d'or
+> > > > 5)reotur sur le gallion-> vous réussissez votre retour, vous voilà de retour à bord
+
+> > > > [Citer]
+
+> > > > > Inventaire
+> > > > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > > > 25 pièces d'or
+
+> > > > > [image http://img138.imageshack.us/img138/3803/redbulluk4.png]
+> > > > > RedBull
+> > > > > Du jus de bison, c'est dire s'il y a de l'énergie à revendre là dedans.
+> > > > > Utilisation unique : Permet d'effectuer 2 actions supplémentaires
+
+> > > > > [image http://img170.imageshack.us/img170/4489/chapeauia5.png]
+> > > > > Chapeau Pirate
+> > > > > Ce chapeau n'est pas n'importe quel chapeau, c'est un chapeau pirate millésimé et quiconque le porte intimide grandement les autres
+> > > > > Utilisation unique : Lors d'un vol réduit la force de l'adversaire de - 2
+
+--- #69 · msg291518 · 28 Avr 2007 à 18:00:39 · migtou (Inahoori)
+NOM : Migtou
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 8
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 5
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 2
+
+Actions de la journée 4 :
+
+1) recherche avancée -> vous ne trouvez rien
+2) Vol sur Bigbentem -> vous volez 1 pièce d'or à Bigbentem
+3) Vol sur Vfsunly83 + chance -> vous volez 4 pièces d'or à Vfsunly83
+4) recherche d'élite + chance -> vous ne trouvez rien
+5) recherche avancée -> vous ne trouvez rien
+
+DragoonWise vous vole 2 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 12 pièces d'or
+
+> [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> Sécateurs
+> En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+[/quote]
+[/quote]
+
+--- #70 · msg291527 · 28 Avr 2007 à 18:12:15 · Vfsunly83 (Inahoderi)
+[Citation de: Vfsunly83 le 27 Avr 2007 à 15:36:04]
+
+> [Citation de: Vfsunly83 le 26 Avr 2007 à 08:22:32]
+
+> > [Citation de: Vfsunly83 le 25 Avr 2007 à 22:10:07]
+
+> > > [Citation de: Fiche d'identité]
+
+> > > > Nom: Vfsunly83
+> > > > Force:5
+> > > > Recherche:7 + 3
+> > > > Chance:3
+
+> > > [Citation de: Actions pour la quatrième journée]
+
+> > > > Equipée des Lunettes double foyer
+> > > > 1) Recherche d'élite +chance-> vous trouvez 8 pièces d'or
+> > > > 2) Recherche avancée-> vous trouvez 4 pièces d'or
+> > > > 3) Utilise l'aimant et vole l'artefact "poulie" à *Bing* + chance-> vous volez 1 pièce d'or mais ne pouvez pas utiliser d'aimant car vous n'en avez plus
+> > > > 4) Recherche avancée-> vous trouvez 4 pièces d'or
+> > > > 5) Recherche avancée-> vous trouvez 5 pièces d'or
+
+> > > > walou vous vole 4 pièces d'or
+> > > > crusader vous vole 1 aimant
+
+> > > > [Citer]
+
+> > > > > Inventaire
+> > > > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > > > 33 pièces d'or
+
+> > > > > [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> > > > > Lunettes double foyer équipée
+> > > > > La première paire de lunettes homologuée par le vatican, elles redonne la vue aux aveugles de naissance.
+> > > > > Durée 3 jours une fois équipée : + 3 points en recherche
+
+--- #71 · msg291530 · 28 Avr 2007 à 18:13:15 · lilidémon (Inahoderi βW bug hunter)
+[Citation de: lilidémon le 27 Avr 2007 à 10:03:17]
+
+> [Citer]
+
+> > Fiche d'identité
+> > Nom : Lilidémon
+> > Force : 8
+> > Recherche : 4
+> > Chance : 3
+
+> [Citer]
+
+> > Actions pour la première journée :
+> > 1) Abordage -> Abordage réussit, vous êtes sur le navire marchand
+> > 2) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> > 3) Recherche avancée + chance -> vous ne trouvez rien
+> > 4) Vol sur *DragoonWise* -> vous dérobez 1 pièce d'or à DragoonWise
+> > 5) Recherche -> vous trouvez 1 pièce d'or
+
+> > Actions pour la journée 2 :
+> > 1) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> > 2) Vol sur *Sylph* -> vous volez 6 pièces d'or et 1 paire de menottes à *Sylph*
+> > 3) Recherche d'élite + chance -> vous trouvez 1 sabre
+> > 4) Recherche -> vous ne trouvez rien
+> > 5) Vol sur *bigbentem* -> vous volez 1 pièce d'or à *Bigbentem*
+
+> > Actions pour la journée 3 :
+> > 1) Recherche d'élite + chance -> vos menottes vous empêche d'agir (Bigbentem)
+> > 2) Vol sur *bigbentem* + sabre -> vos menottes vous empêche d'agir
+> > 3) Vol sur *Fleuryne* -> vos menottes vous empêche d'agir
+> > 4) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> > 5) Recherche -> vous trouvez 1 pièce d'or
+
+> > Actions pour la journée 4 :
+> > Menottes sur *bigbentem*
+> > 1) Vol sur *Vfsunly83* + sabre -> vous ne volez rien à *Vfsunly83*
+> > 2) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> > 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> > 4) Recherche d'élite + chance -> vous ne trouvez rien
+> > 5) Recherche avancée -> vous ne trouvez rien
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 25 pièces d'or
+
+--- #72 · msg291543 · 28 Avr 2007 à 18:29:43 · kooki (Shaolanana βW bug hunter)
+[Citation de: kooki le 27 Avr 2007 à 12:32:52]
+
+> [Citation de: Fiche d'identité]
+
+> > Nom : Kooki
+> > Force : 4
+> > Recherche : 6 + 3
+> > Chance : 5 + 3
+
+> [Citation de: Actions pour la 1ère journée]
+
+> > 1) Abordage + Chance -> Abordage réussi, vous êtes sur le navire marchand
+> > 2) Recherche d'élite + Chance -> vous trouvez 1 détecteur de métaux
+> > 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> > 4) Recherche avancée -> vous ne trouvez rien
+> > 5) Recherche de base -> vous trouvez 2 pièces d'or
+
+> [Citation de: Actions pour la 2ème journée]
+
+> > 1) Recherche d'élite + Chance + Détecteur de métaux -> vous trouvez 2 paires de lunettes à double foyer
+> > 2) Recherche d'élite + Chance + Détecteur de métaux -> vous trouvez 2 fers à cheval
+> > 3) Recherche de base + Détecteur de métaux -> vous trouvez 6 pièces d'or
+> > 4) Recherche avancée -> vous ne trouvez rien
+> > 5) Recherche avancée -> vous ne trouvez rien
+
+> [Citation de: Actions pour la 3ème journée]
+
+> > J'équipe mes Lunettes double foyer !
+> > 1) Recherche d'élite + Chance -> vous trouvez 1 sabre et 1 RedBull
+> > 2) Recherche d'élite + Chance -> vous ne trouvez rien
+> > 3) Recherche de base -> vous trouvez 1 pièce d'or
+> > 4) Recherche avancée -> vous ne trouvez rien
+> > 5) Vol sur *DragoonWise* -> vous volez 2 pièces d'or et 1 sabre à *DragoonWise*
+
+> > Hinata vous vole 1 pièce d'or
+> > Bing vous vole 2 pièces d'or et 1 fer à cheval
+> > Michel vous vole 3 pièces d'or
+
+> [Citation de: Actions pour la 4ème journée]
+
+> > J'utilise mon Redbull !
+> > 1) Recherche d'élite + Chance -> vous trouvez 7 pièces d'or
+> > 2) Recherche avancée + Chance -> vous trouvez 6 pièces d'or
+> > 3) Recherche de base -> vous trouvez 4 pièces d'or
+> > 4) Recherche de base -> vous trouvez 2 pièces d'or
+> > 5) Vol sur *Sylph* + Sabre -> vous volez 3 pièces d'or à *Sylph*
+> > 6) Recherche avancée -> vous ne trouvez rien
+> > 7) Recherche avancée -> vous trouvez 3 pièces d'or
+
+> > DragoonWise vous vole 3 pièces d'or
+> > Hinata vous vole 3 pièces d'or
+
+> [Citation de: Inventaire]
+
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 27 pièces d'or
+
+> > [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> > Fer à Cheval
+> > C'est comme une diligence, mais sans la diligence ni le cheval.
+> > Bonus permanent : +3 pour la chance
+
+> > [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> > Lunettes double foyer équipée *2
+> > La première paire de lunettes homologuée par le vatican, elles redonnent la vue aux aveugles de naissance.
+> > Durée 3 jours une fois équipée : + 3 points en recherche
+
+> > [image http://img218.imageshack.us/img218/3295/sabreqr0.png]
+> > Sabre
+> > Une lame fine et affutée, un pommeau qui quand il tient dans la main il tient dans la main.
+> > Utilisation unique : Lors d'un vol augmente de +3 la force de l'attaquant
+
+--- #73 · msg291614 · 28 Avr 2007 à 20:08:07 · Hinata Hyuuga (Inahoderi)
+[Citation de: Hinata Hyuuga le 27 Avr 2007 à 14:56:40]
+
+> [Citation de: Hinata Hyuuga le 26 Avr 2007 à 19:05:07]
+
+> > [Citation de: Hinata Hyuuga le 25 Avr 2007 à 12:49:47]
+
+> > > Fiche d'identité :
+> > > Nom : Hinata Hyuuga
+> > > Force : 5
+> > > Recherche : 7
+> > > Chance : 3
+
+> > > Actions pour la première journée :
+> > > 1) Abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+> > > 2) Recherche avancée +chance -> vous trouvez 3 pièces d'or
+> > > 3) Recherche avancée -> vous ne trouvez rien
+> > > 4) Recherche avancée -> vous ne trouvez rien
+> > > 5) Recherche avancée -> vous ne trouvez rien
+
+> > > Action pour la deuxième journée :
+> > > 1)Recherche d'élite + chance -> vous trouvez 1 détecteur de métaux
+> > > 2)Recherche d'élite + chance -> vous ne trouvez rien
+> > > 3)Recherche avancée -> vous ne trouvez rien
+> > > 4)Recherche avancée -> vous trouvez 3 pièces d'or
+> > > 5)Vol sur *Sylph* -> vous volez 2 pièces d'or à *Sylph*
+
+> > > [Citer]
+
+> > > > Inventaire
+> > > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > > 44 pièces d'or
+
+> > Actions pour la troisième journée :
+> > 1) Vol sur *Bigbentem* : -> vous volez 2 pièces d'or à *Bigbentem*
+> > 2) Vol sur *kooki* + chance -> vous volez 1 pièce d'or à *kooki*
+> > 3) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> > 4) Vol sur *Lore Hell* -> vous ne volez rien à *Lorre Hell*
+> > 5 ) Recherche avancée -> vous trouvez 3 pièces d'or
+
+> Actions pour la quatrième journée :
+> 1) Vol sur *Kooki* + chance : -> vous volez 3 pièces d'or à *kooki*
+> 2 ) Recherche avancée + détecteur de métaux +chance :-> vous trouvez 10 pièces d'or
+> 3) Recherche avancée + détecteur de métaux : -> vous trouvez 6 pièces d'or
+> 4) Recherche avancée + détecteur de métaux : -> vous trouvez 6 pièces d'or
+> 5) Vol sur *Sylph* : -> vous volez 2 pièces d'or à *Sylph*
+
+--- #74 · msg291646 · 28 Avr 2007 à 21:02:19 · loulou2110 (Inahoderi βW bug hunter)
+[Citation de: loulou2110 le 27 Avr 2007 à 19:08:15]
+
+> NOM : Loulou2110
+
+> [image http://img257.imageshack.us/img257/361/physiquect9.png] = 4
+
+> [image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 6
+
+> [image http://img223.imageshack.us/img223/3279/chanceud3.png] = 5
+
+> Actions de la journée 1 :
+> 1) abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+> 2) recherche de base -> vous trouvez 2 pièces d'or
+> 3) recherche avancée -> vous ne trouvez rien
+> 4) recherche d'élite + chance -> vous ne trouvez rien
+> 5) recherche avancée -> vous trouvez 3 pièces d'or
+> Actions de la journée 2 :
+> 1)Recherche d'élite +chance -> vous trouvez 1 chapeau pirate
+> 2)Recherche avancée -> vous ne trouvez rien
+> 3)Recherche d'élite + chance -> vous trouvez 1 sécateur
+> 4)Recherche avancée -> vous trouvez 3 pièces d'or
+> 5)Recherche de base -> vous trouvez 2 pièces d'or
+> crusader vous vole 1 chapeau pirate
+> Actions de la journée 3 :
+> 1) recherche d'élite + chance -> vous ne trouvez rien
+> 2) recherche avancée -> vous trouvez 3 pièces d'or
+> 3) recherche avancée -> vous trouvez 3 pièces d'or
+> 4) recherche d'élite + chance -> vous trouvez 1 RedBull
+> 5) recherche avancée -> vous ne trouvez rien
+
+> Actions de la journée 4 :
+
+> 1)Recherche d'élite -> vous ne trouvez rien
+> 2)Recherche avancée -> vos menottes vous empêche d'agir (crusader)
+> 3)Recherche avancée -> vos menottes vous empêche d'agir
+> 4)Recherche avancée -> vos menottes vous empêche d'agir
+> 5)Recherche avancée + chance-> vous ne trouvez rien
+> Utilisation RedBull
+> 6)Recherche avancée -> vous ne trouvez rien
+> 7)Vol sur Crusader + chance-> vous volez 2 pièces d'or à crusader
+
+> Fleuryne vous vole 4 pièces d'or
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 14 pièces d'or
+
+> > [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> > Sécateurs
+> > En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> > Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+--- #75 · msg291785 · 29 Avr 2007 à 00:49:55 · Fleuryne (Inahoderi)
+[Citer]
+
+> Fiche d'identité
+
+> Nom : Fleuryne
+> Force (4 points)
+> recherche(8 points + 3)
+> chance(3 points)
+
+> Actions pour la quatrième journée :
+> Utilise le redbull
+> 1) recherche avancée+ Lunettes double foyer -> vous vous trouvez 6 pièces d'or
+> 2) Recherche avancée + Chance -> vous vous trouvez 5 pièces d'or
+> 3) Recherche avancée -> vous vous trouvez 4 pièces d'or
+> 4) Recherche avancée -> vous vous trouves 3 pièces d'or
+> 5) Recherche avancée -> vous vous trouvez 3 pièces d'or
+> 6)vol sur Loulou2110 + sabre+chance-> vous volez 4 pièces d'or à loulou2110
+> 7)recherche avancée-> vous vous trouvez 5 pièces d'or
+
+> crusader vous vole 7 pièces d'or
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 37 pièces d'or
+
+> > [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> > Lunettes double foyer équipée
+> > La première paire de lunettes homologuée par le vatican, elles redonne la vue aux aveugles de naissance.
+> > Durée 3 jours une fois équipée : + 3 points en recherche
+
+--- #76 · msg291816 · 29 Avr 2007 à 02:24:06 · DragoonWise (Inahoori)
+[Citer]
+
+> Fiche d'identité :
+> Nom : DragoonWise
+> Force : 1
+> Recherche : 6
+> Chance : 8
+
+> Actions pour la quatrième journée :
+> 1) Vol sur Walou + Chance -> vous volez 2 pièces d'or à walou
+> 2) Vol sur Kooki + Chance -> vous volez 3 pièces d'or à kooki
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or
+> 5) Recherche -> vous trouvez 2 pièces d'or
+
+> Bing vous vole 3 pièces d'or
+> walou vous vole 3 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 5 pièces d'or
+
+--- #77 · msg291839 · 29 Avr 2007 à 07:58:50 · Michel Delamarne (Inahoori)
+[Citer]
+
+> Fiche d'identité :
+
+> Pirate Michel Delamarne
+> [image http://img257.imageshack.us/img257/361/physiquect9.png]
+> Physique
+> 6 ■■■■■■□□□□
+
+> [image http://img156.imageshack.us/img156/1923/recherchexg8.png]
+> Recherche
+> 6 ■■■■■■□□□□
+
+> [image http://img223.imageshack.us/img223/3279/chanceud3.png]
+> Chance
+> 3 ■■■□□□□□□□
+
+[Citer]
+
+> Actions pour la quatrième journée :
+
+> 1 ► Recherche de base -> vous ne trouvez rien
+> 2 ► Recherche de base + détecteur de métaux -> vous ne trouvez rien
+> 3 ► Recherche avancée + détecteur de métaux -> vous trouvez 6 pièces d'or
+> 4 ► Recherche avancée + chance + détecteur de métaux -> vous vous trouvez 8 pièces d'or
+> 5 ► Vol sur *ozils* + chance -> vous volez 3 pièces d'or à *ozils*
+
+> Lorre Hell vous vole 1 pièce d'or
+
+[Citer]
+
+> Inventaire :
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 34 pièces d'or
+
+--- #78 · msg291904 · 29 Avr 2007 à 09:55:15 · Lline (Lil's padawan)
+[Citer]
+
+> Fiche d'identité
+> Nom : Lline
+> Force : 4
+> Recherche : 7
+> Chance : 4 + 3
+
+[Citer]
+
+> Actions pour la quatrième journée
+> 1) Recherche d'élite + Chance -> vous trouvez 10 pièces d'or
+> 2) Recherche d'élite + Chance -> vous trouvez 7 pièces d'or
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche de base -> vous trouvez 1 pièce d'or
+> 5) Recherche de base -> vous trouvez 1 pièce d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]28 pièces d'or
+
+> [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> Fer à Cheval *2
+> C'est comme une diligence, mais sans la diligence ni le cheval.
+> Bonus permanent : +3 pour la chance
+
+> [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> Sécateurs
+> En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+--- #79 · msg291965 · 29 Avr 2007 à 11:18:06 · Lorre Hell (Co-organisateur des Shaol'fiestas et βW bug hunter)
+Fiche d'identité :
+
+NOM : Lorre Hell
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 4
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 6
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 5
+
+Actions de la journée 4 :
+
+1) vol sur "Michel Delamarne" + chance -> vous volez 1 pièce d'or à *Michel Delamarne*
+2) vol sur "Michel Delamarne" -> vous ne volez rien à *Michel Delamarne*
+3) recherche d'élite + chance -> vous trouvez 6 pièces d'or
+4) recherche avancée -> vous trouvez 3 pièces d'or
+5) recherche d'élite -> vous ne trouvez rien
+6) recherche avancée + redbull -> vous trouvez 3 pièces d'or
+7) recherche avancée + redbull -> vous trouvez 3 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 28 pièces d'or
+
+> [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> Sécateurs
+> En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+> [image http://img179.imageshack.us/img179/6213/menoteslw9.png]
+> Menottes
+> D'une résistance à toute épreuve ces menottes sont d'un premier choix pour vos soirées en amoureux.
+> Utilisation unique : S'utilise sur un autre pirate et l'empêche de faire plus de 2 actions dans la journée.
+
+--- #80 · msg292344 · 29 Avr 2007 à 20:31:39 · crusader (Mu-Karaho βW bug hunter)
+NOM : Crusader
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 6
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 7
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 2 + 3
+
+Actions de la journée 1 :
+
+1) abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+2) recherche de base -> vous trouvez 1 pièce d'or
+3) recherche avancée -> vous trouvez 3 pièces d'or
+4) recherche de base -> vous trouvez 1 pièce d'or
+5) recherche d'élite + chance -> vous trouvez 1 RedBull
+
+Actions de la journée 2 :
+
+1) vol sur Sylph -> vous ne volez rien à Slyph
+2) recherche d'élite + chance-> vous ne trouvez rien
+3) recherche d'élite + chance-> vous ne trouvez rien
+4) recherche de base -> vous trouvez 1 pièce d'or
+5) vol sur Loulou2110 -> vous volez 3 pièces d'or et 1 chapeau pirate à loulou2110
+6) recherche avancée + RedBull -> vous trouvez 4 pièces d'or
+5) recherche avancée + RedBull -> vous ne trouvez rien
+
+Actions de la journée 3 :
+
+1) Vol sur Jim + Chapeau de Pirate + chance -> vous volez un aimant à JiM
+2) Vol sur DragoonWise -> vous volez 3 pièces d'or et 1 fer à cheval à DragoonWise
+3) recherche avancée-> vous trouvez 3 pièces d'or
+4) recherche de base -> vous trouvez 2 pièces d'or
+5) recherche d'élite + chance -> vous trouvez 1 paire de menottes
+
+Actions de la journée 4 :
+
+1) Utilise Aimant sur VfSunly83 et vole "Aimant" -> vous volez un aimant à Vfsunly83
+2) Utilise Menottes sur Loulou2110 -> vous mettez les menottes à loulou2110
+3) Vol sur Fleuryne + chance-> vous volez 7 pièces d'or à Fleuryne
+4) recherche de base -> vous trouvez 1 pièce d'or
+5) Vol sur Bing + chance -> vous volez 4 pièces d'or à Bing
+
+loulou2110 vous vole 2 pièces d'or
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 31 pièces d'or
+
+> [image http://img297.imageshack.us/img297/7484/aimantuo7.png]
+> Aimant
+> D'une force redoutable il attire tout ce qui passe à sa portée
+> Utilisation unique : Permet de voler un artefact de votre choix à un autre pirate
+
+> [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> Fer à Cheval
+> C'est comme une diligence, mais sans la diligence ni le cheval.
+> Bonus permanent : +3 pour la chance
+
+--- #81 · msg292352 · 29 Avr 2007 à 20:40:47 · Sylph (Inahoderi)
+[Citation de: Sylph le 24 Avr 2007 à 23:18:04]
+
+> Non mais qu'est ce que j'ai fait pour mériter ça! Je croyais que j'avais de la chance et je suis la plus grande victime des vols!!!!!!!!!!!!
+
+> [Citer]
+
+> > Fiche d'identité :
+> > Nom : Sylph
+> > Force : 1
+> > Recherche : 6
+> > Chance : 8
+
+> > Actions pour la quatrième journée :
+> > 1) Recherche + Chance + chapeau de pirate-> vous trouvez 4 pièces d'or
+> > 2) Recherche avancée -> vous trouvez 3 pièces d'or
+> > 3) Recherche -> vous trouvez 2 pièces d'or
+> > 4) Recherche avancée -> vous ne trouvez rien
+> > 5) Vol sur Hinata + chance-> vous ne volez rien
+
+> > Bing vous vole 3 pièces d'or et 1 chapeau pirate
+> > kooki vous vole 3 pièces d'or
+> > Hinata vous vole 2 pièces d'or
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 16 pièces d'or
+
+> > [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> > Lunettes double foyer
+> > La première paire de lunettes homologuée par le vatican, elles redonne la vue aux aveugles de naissance.
+> > Durée 3 jours une fois équipée : + 3 points en recherche
+
+> > [image http://img225.imageshack.us/img225/463/dtecteurdemtauxwy4.png]
+> > Détecteur de métaux
+> > Bip.....Bip.....Bip.....Bip....Bip...Bip..Bip.Bip.Biiip.Biiiiiiiip
+> > Solidité 3 : Double le nombre de trouvailles lors des 3 prochaines recherches
+
+> > [image http://img138.imageshack.us/img138/3803/redbulluk4.png]
+> > RedBull
+> > Du jus de bison, c'est dire s'il y a de l'énergie à revendre là dedans.
+> > Utilisation unique : Permet d'effectuer 2 actions supplémentaires
+
+[/quote]
+[/quote]
+[/quote]
+
+--- #82 · msg292751 · 30 Avr 2007 à 05:21:08 · Jack Sparrow (comMODOre grillé d'Inaho)
+Une voix reconnaissable parmi toutes les autres s'élève soudain depuis le pont du galion pirate :
+
+Mettez le feu aux poudres et rejoignez le navire !!! Les navires marchand n'attendent pas !!!
+
+Parmi tout l'équipe le capitaine était bien le seul capable de donner le moindre ordre à qui que se soit et personne ne se permettrait de s'opposer à son commandement, il fallait reconnaitre qu'il menait fièrement le galion pirate le plus rentable des mers du sud et qu'il s'agissait d'un honneur pour tout pirate que d'être pris pour équipage sur l'Omegames.
+
+Aussitôt dis, aussitôt fait, les mèches sont enflammé et déjà les premiers pirate rejoignent l'Omegames sans demander leur reste. D'autres plus courageux, ou stupide, mais surtout avide de richesse préféraient rester à bord jusqu'au dernier moment, mettant leur vie en péril pour quelques piécettes de plus.
+
+Tous attendaient avec impatience le décompte final des récoltes personnelle pour espérer se voir promouvoir par le capitaine.
+
+HRP : Dernière journée sur le navire marchand mais qu'il vaut mieux terminer à bord de votre beau galion, l'Omegames. A vous de voir si vous prenez le temps de récolter quelques ultimes pièces ou si vous remonter à bord le plus vite en esquivant les pièges des autres pirates qui feront tout pour vous empêcher de remonter à bord.
+
+Vous avez le droit d'éditer vos actions en fonction des actions des autres jusqu'à 20h00, tout message posté ou éditer après 20h00 ne sera pas pris en compte, se qui signifie la mort de votre beau pirate
+
+Bonne chance pour cette clôture du pillage en bonne et du forme de ce pauvre navire marchand
+
+--- #83 · msg292795 · 30 Avr 2007 à 08:49:57 · DragoonWise (Inahoori)
+[Citer]
+
+> Fiche d'identité :
+> Nom : DragoonWise
+> Force : 1
+> Recherche : 6
+> Chance : 8
+
+> Actions pour la cinquième journée :
+> 1) Recherche -> vous trouvez 1 pièce d'or
+> 2) Recherche -> vous trouvez 2 pièces d'or
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Abordage + Chance -> vous échouez votre abordage
+> 5) Abordage + Chance -> vous réussissez votre abordage, bienvenue sur votre galion
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 8 pièces d'or
+
+[/quote]
+
+--- #84 · msg292799 · 30 Avr 2007 à 08:54:37 · ozils (Inahoderi)
+[Citer]
+
+> Fiche d'identité :
+> Nom : ozils
+> Force : 5
+> Recherche : 7
+> Chance : 3
+
+[Citer]
+
+> Actions pour la première journée :
+> 1) Abordage -> Abordage manqué
+> 2) Recherche avancée + utilisation chance -> Abordage manqué
+> 3) Recherche avancée -> Abordage manqué
+> 4) Recherche avancée -> Abordage manqué
+> 5) Recherche avancée + utilisation chance -> Abordage réussit, vous être sur le navire marchand
+
+[Citer]
+
+> Actions pour la deuxième journée :
+> 1) Recherche avancée -> vous trouvez 3 pièces d'or
+> 2) Vol sur Sylph + utilisation chance -> vous volez 3 pièces d'or à Sylph
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or
+> 5) Recherche avancée + utilisation chance -> vous trouvez 4 pièces d'or
+
+[Citer]
+
+> Actions pour la troisième journée :
+> 1) Recherche avancée -> vous ne trouvez rien
+> 2) Vol sur DragoonWise + utilisation chance -> vous volez 2 pièces d'or à DragoonWise
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous trouvez 3 pièces d'or
+> 5) Recherche d'élite + utilisation chance -> vous ne trouvez rien
+
+[Citer]
+
+> Actions pour la quatrième journée :
+> 1) Recherche avancée -> vous trouvez 3 pièces d'or
+> 2) Recherche avancée + utilisation chance -> vous trouvez 3 pièces d'or
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche avancée + utilisation chance -> vous trouvez 5 pièces d'or
+
+> Michel vous vole 3 pièces d'or
+
+[Citer]
+
+> Actions pour la cinquième journée :
+> (je prend un risque )
+> 1) Recherche avancée + utilisation chance -> vous trouvez 4 pièces d'or
+> 2) Abordage -> vous échouez votre abordage
+> 3) Abordage -> vous échouez votre abordage
+> 4) Abordage -> vous échouez votre abordage
+> 5) Abordage + utilisation chance -> vous réussissez votre abordage, bienvenue sur votre galion
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 30 pièces d'or
+
+--- #85 · msg292901 · 30 Avr 2007 à 10:49:46 · crusader (Mu-Karaho βW bug hunter)
+NOM : Crusader
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 6
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 7
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 2 + 3
+
+Actions de la journée 1 :
+
+1) abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+2) recherche de base -> vous trouvez 1 pièce d'or
+3) recherche avancée -> vous trouvez 3 pièces d'or
+4) recherche de base -> vous trouvez 1 pièce d'or
+5) recherche d'élite + chance -> vous trouvez 1 RedBull
+
+Actions de la journée 2 :
+
+1) vol sur Sylph -> vous ne volez rien à Slyph
+2) recherche d'élite + chance-> vous ne trouvez rien
+3) recherche d'élite + chance-> vous ne trouvez rien
+4) recherche de base -> vous trouvez 1 pièce d'or
+5) vol sur Loulou2110 -> vous volez 3 pièces d'or et 1 chapeau pirate à loulou2110
+6) recherche avancée + RedBull -> vous trouvez 4 pièces d'or
+5) recherche avancée + RedBull -> vous ne trouvez rien
+
+Actions de la journée 3 :
+
+1) Vol sur Jim + Chapeau de Pirate + chance -> vous volez un aimant à JiM
+2) Vol sur DragoonWise -> vous volez 3 pièces d'or et 1 fer à cheval à DragoonWise
+3) recherche avancée-> vous trouvez 3 pièces d'or
+4) recherche de base -> vous trouvez 2 pièces d'or
+5) recherche d'élite + chance -> vous trouvez 1 paire de menottes
+
+Actions de la journée 4 :
+
+1) Utilise Aimant sur VfSunly83 et vole "Aimant" -> vous volez un aimant à Vfsunly83
+2) Utilise Menottes sur Loulou2110 -> vous mettez les menottes à loulou2110
+3) Vol sur Fleuryne + chance-> vous volez 7 pièces d'or à Fleuryne
+4) recherche de base -> vous trouvez 1 pièce d'or
+5) Vol sur Bing + chance -> vous volez 4 pièces d'or à Bing
+
+loulou2110 vous vole 2 pièces d'or
+
+Actions de la journée 5 :
+
+1) Utilise Aimant sur Lore Hell et vole "Menottes" + Vol sur Fleuryne-> vous volez 1 paire de menottes à Lorre Hell et 2 pièces d'or à Fleuryne
+2) Utilise Menottes sur Hinata Hyuuga + Vol sur Hinata Hyuuga + chance-> vous volez 2 pièces d'or à Hinata
+3) Abordage -> loulou13 utilise son sécateur qui vous empêche d'aborder
+4) Abordage + chance -> Lorre Hell utilise son sécateur qui vous empêche d'aborder
+5) Abordage -> vous réussissez votre abordage, bienvenue sur votre galion
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 35 pièces d'or
+
+> [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> Fer à Cheval
+> C'est comme une diligence, mais sans la diligence ni le cheval.
+> Bonus permanent : +3 pour la chance
+
+--- #86 · msg292972 · 30 Avr 2007 à 12:22:22 · Lorre Hell (Co-organisateur des Shaol'fiestas et βW bug hunter)
+Fiche d'identité :
+
+NOM : Lorre Hell
+
+[image http://img257.imageshack.us/img257/361/physiquect9.png] = 4
+
+[image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 6
+
+[image http://img223.imageshack.us/img223/3279/chanceud3.png] = 5
+
+Actions de la journée 5 :
+
+1) recherche avancée + menottes sur crusader + chance -> vous trouvez 3 pièces d'or et vous ne pouvez utiliser vos menottes
+2) vol sur "crusader" -> vous ne volez rien
+3) recherche d'élite -> vous ne trouvez rien
+4) abordage + sécateur sur "crusader" -> vous écouez votre abordage
+5) abordage + chance -> vous réussissez votre abordage, bienvenue sur votre galion
+
+crusader vous vole 1 paire de menottes
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 31 pièces d'or
+
+--- #87 · msg292980 · 30 Avr 2007 à 12:25:18 · kooki (Shaolanana βW bug hunter)
+[Citation de: Fiche d'identité]
+
+> Nom : Kooki
+> Force : 4
+> Recherche : 6 + 3
+> Chance : 5 + 3
+
+[Citation de: Actions pour la 1ère journée]
+
+> 1) Abordage + Chance -> Abordage réussi, vous êtes sur le navire marchand
+> 2) Recherche d'élite + Chance -> vous trouvez 1 détecteur de métaux
+> 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche de base -> vous trouvez 2 pièces d'or
+
+[Citation de: Actions pour la 2ème journée]
+
+> 1) Recherche d'élite + Chance + Détecteur de métaux -> vous trouvez 2 paires de lunettes à double foyer
+> 2) Recherche d'élite + Chance + Détecteur de métaux -> vous trouvez 2 fers à cheval
+> 3) Recherche de base + Détecteur de métaux -> vous trouvez 6 pièces d'or
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Recherche avancée -> vous ne trouvez rien
+
+[Citation de: Actions pour la 3ème journée]
+
+> J'équipe mes Lunettes double foyer !
+> 1) Recherche d'élite + Chance -> vous trouvez 1 sabre et 1 RedBull
+> 2) Recherche d'élite + Chance -> vous ne trouvez rien
+> 3) Recherche de base -> vous trouvez 1 pièce d'or
+> 4) Recherche avancée -> vous ne trouvez rien
+> 5) Vol sur *DragoonWise* -> vous volez 2 pièces d'or et 1 sabre à *DragoonWise*
+
+> Hinata vous vole 1 pièce d'or
+> Bing vous vole 2 pièces d'or et 1 fer à cheval
+> Michel vous vole 3 pièces d'or
+
+[Citation de: Actions pour la 4ème journée]
+
+> J'utilise mon Redbull !
+> 1) Recherche d'élite + Chance -> vous trouvez 7 pièces d'or
+> 2) Recherche avancée + Chance -> vous trouvez 6 pièces d'or
+> 3) Recherche de base -> vous trouvez 4 pièces d'or
+> 4) Recherche de base -> vous trouvez 2 pièces d'or
+> 5) Vol sur *Sylph* + Sabre -> vous volez 3 pièces d'or à *Sylph*
+> 6) Recherche avancée -> vous ne trouvez rien
+> 7) Recherche avancée -> vous trouvez 3 pièces d'or
+
+> DragoonWise vous vole 3 pièces d'or
+> Hinata vous vole 3 pièces d'or
+
+[Citation de: Actions pour la 5ème journée]
+
+> 1) Recherche d'élite + Chance -> vous trouvez 8 pièces d'or
+> 2) Recherche avancée -> vous ne trouvez rien
+> 3) Recherche de base -> vous trouvez 2 pièces d'or
+> 4) Abordage -> vous réussissez votre abordage, bienvenue sur votre galion
+> 5) Abordage + Chance -> action inutile
+
+[Citation de: Inventaire]
+
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 37 pièces d'or
+
+> [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> Fer à Cheval
+> C'est comme une diligence, mais sans la diligence ni le cheval.
+> Bonus permanent : +3 pour la chance
+
+> [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> Lunettes double foyer équipée *2
+> La première paire de lunettes homologuée par le vatican, elles redonnent la vue aux aveugles de naissance.
+> Durée 3 jours une fois équipée : + 3 points en recherche
+
+> [image http://img218.imageshack.us/img218/3295/sabreqr0.png]
+> Sabre
+> Une lame fine et affutée, un pommeau qui quand il tient dans la main il tient dans la main.
+> Utilisation unique : Lors d'un vol augmente de +3 la force de l'attaquant
+
+--- #88 · msg293083 · 30 Avr 2007 à 13:04:45 · Vfsunly83 (Inahoderi)
+[Citation de: Fiche d'identité]
+
+> Nom: Vfsunly83
+> Force:5
+> Recherche:7 + 3
+> Chance:3
+
+[Citation de: Actions pour la cinquième journée]
+
+> Equipée des Lunettes double foyer
+> 1) Recherche d'élite +chance-> vous trouvez 8 pièces d'or
+> 2) Recherche avancée-> vous trouvez 5 pièces d'or
+> 3) Recherche simple -> vous trouvez 2 pièces d'or
+> 4) Abordage-> vous échouez votre abordage
+> 5) Abordage + chance-> vous réussissez votre abordage, bienvenue sur votre galion
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 48 pièces d'or
+
+> > [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> > Lunettes double foyer équipée
+> > La première paire de lunettes homologuée par le vatican, elles redonne la vue aux aveugles de naissance.
+> > Durée 3 jours une fois équipée : + 3 points en recherche
+
+--- #89 · msg293302 · 30 Avr 2007 à 16:10:25 · migtou (Inahoori)
+[Citation de: migtou le 28 Avr 2007 à 18:00:39]
+
+> NOM : Migtou
+
+> [image http://img257.imageshack.us/img257/361/physiquect9.png] = 8
+
+> [image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 5
+
+> [image http://img223.imageshack.us/img223/3279/chanceud3.png] = 2
+
+> Actions de la journée 4 :
+
+> 1) recherche -> vous ne trouvez rien
+> 2) recherche-> vous trouvez 2 pièces d'or
+> 3) recherche + chance -> vous trouvez 1 pièce d'or
+> 4) abordage + chance -> réussissez votre abordage, bienvenue sur votre galion
+> 5) abordage -> action inutile
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 14 pièces d'or
+
+> > [image http://img218.imageshack.us/img218/7549/scateurslz7.png]
+> > Sécateurs
+> > En acier trempé ces sécateurs sécatent tout ce qui passe à sa portée.
+> > Utilisation unique : S'utilise sur un autre pirate et lui fait rater 1 action d'abordage.
+
+[/quote]
+[/quote]
+
+--- #90 · msg293307 · 30 Avr 2007 à 16:12:17 · Hinata Hyuuga (Inahoderi)
+[Citation de: Hinata Hyuuga le 28 Avr 2007 à 20:08:07]
+
+> [Citation de: Hinata Hyuuga le 27 Avr 2007 à 14:56:40]
+
+> > [Citation de: Hinata Hyuuga le 26 Avr 2007 à 19:05:07]
+
+> > > [Citation de: Hinata Hyuuga le 25 Avr 2007 à 12:49:47]
+
+> > > > Fiche d'identité :
+> > > > Nom : Hinata Hyuuga
+> > > > Force : 5
+> > > > Recherche : 7
+> > > > Chance : 3
+> > > > Actions pour la première journée :
+> > > > 1) Abordage + chance -> Abordage réussit, vous êtes sur le navire marchand
+> > > > 2) Recherche avancée +chance -> vous trouvez 3 pièces d'or
+> > > > 3) Recherche avancée -> vous ne trouvez rien
+> > > > 4) Recherche avancée -> vous ne trouvez rien
+> > > > 5) Recherche avancée -> vous ne trouvez rien
+
+> > > > Action pour la deuxième journée :
+> > > > 1)Recherche d'élite + chance -> vous trouvez 1 détecteur de métaux
+> > > > 2)Recherche d'élite + chance -> vous ne trouvez rien
+> > > > 3)Recherche avancée -> vous ne trouvez rien
+> > > > 4)Recherche avancée -> vous trouvez 3 pièces d'or
+> > > > 5)Vol sur *Sylph* -> vous volez 2 pièces d'or à *Sylph*
+
+> > > > [Citer]
+
+> > > > > Inventaire
+> > > > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > > > 44 pièces d'or
+
+> > > Actions pour la troisième journée :
+> > > 1) Vol sur *Bigbentem* : -> vous volez 2 pièces d'or à *Bigbentem*
+> > > 2) Vol sur *kooki* + chance -> vous volez 1 pièce d'or à *kooki*
+> > > 3) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> > > 4) Vol sur *Lore Hell* -> vous ne volez rien à *Lorre Hell*
+> > > 5 ) Recherche avancée -> vous trouvez 3 pièces d'or
+
+> > Actions pour la quatrième journée :
+> > 1) Vol sur *Kooki* + chance : -> vous volez 3 pièces d'or à *kooki*
+> > 2 ) Recherche avancée + détecteur de métaux +chance :-> vous trouvez 10 pièces d'or
+> > 3) Recherche avancée + détecteur de métaux : -> vous trouvez 6 pièces d'or
+> > 4) Recherche avancée + détecteur de métaux : -> vous trouvez 6 pièces d'or
+> > 5) Vol sur *Sylph* : -> vous volez 2 pièces d'or à *Sylph*
+
+> Actions pour la dernière journée :
+> 1)Vol sur *Fleuryne* : -> Vous volez 2 pièces d'or à Fleuryne
+> 2) Vol sur *crusader* : -> vos menottes vous empêche d'agir (crusader)
+> 3)Abordage : -> vos menottes vous empêche d'agir
+> 4)Abordage + chance : -> vos menottes vous empêche d'agir
+> 5)Abordage +chance :-> vous réussissez votre abordage, bienvenue sur votre galion
+
+> crusader vous vole 2 pièces d'or
+> Si crusader m'empêche de faire + de deux actions , je choisis les deux d'abordages ^^
+
+> EDIT : mais comme Lorre Hell le menotte avant qu'il ne me menotte , ça va ?
+
+--- #91 · msg293332 · 30 Avr 2007 à 16:22:46 · Fleuryne (Inahoderi)
+[Citer]
+
+> Fiche d'identité
+
+> Nom : Fleuryne
+> Force (4 points)
+> recherche(8 points + 3)
+> chance(3 points)
+
+> Actions pour la dernière journée :
+> 1) abordage+ chance -> vous échouez votre abordage
+> 2) abordage -> vous réussissez votre abordage, bienvenue sur votre galion
+> 3) abordage-> action inutile
+> 4) abordage +chance-> action inutile
+> 5) abordage -> action inutile
+
+> Hinata vous vole 2 pièces d'or
+> Michel vous vole 2 pièces d'or
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 33 pièces d'or
+
+> > [image http://img84.imageshack.us/img84/6687/lunettestb0.png]
+> > Lunettes double foyer équipée
+> > La première paire de lunettes homologuée par le vatican, elles redonne la vue aux aveugles de naissance.
+> > Durée 3 jours une fois équipée : + 3 points en recherche
+
+--- #92 · msg293439 · 30 Avr 2007 à 17:42:23 · walou (Inahoori)
+[Citer]
+
+> Fiche d'identité
+> Nom : Walou
+> Force : 5
+> Recherche : 5
+> Chance : 5
+
+> Actions pour la 5eme journée :
+> utilisation de la red bull et du chapeau pirate
+> 1) abordage +chance-> vous réussissez votre abordage, bienvenue sur votre galion
+> 2) Recherche avancée -> action inutile
+> 3) Recherche de base -> action inutile
+> 4) Recherche de base -> action inutile
+> 5)recherche avancée -> action inutile
+> 6)vol sur Hinata Hyuuga +chance-> vous ne volez rien à Hinata
+> 7)retour sur le gallion-> action inutile
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > 25 pièces d'or
+
+--- #93 · msg293448 · 30 Avr 2007 à 17:51:44 · Lline (Lil's padawan)
+[Citation de: Lline le 29 Avr 2007 à 09:55:15]
+
+> [Citer]
+
+> > Fiche d'identité
+> > Nom : Lline
+> > Force : 4
+> > Recherche : 7
+> > Chance : 4 + 3
+
+> [Citer]
+
+> > Actions pour la dernière journée
+> > 1) Recherche avancée -> vous trouvez 4 pièces d'or
+> > 2) Recherche de base -> vous vous trouvez 1 pièce d'or
+> > 3) Recherche de base -> vous vous trouvez 2 pièces d'or
+> > 4) Abordage + Chance -> vous réussissez votre abordage, bienvenue sur votre galion
+> > 5) Abordage + Chance + Sécateur sur Bing -> action inutile
+
+> > Bing vous vole 4 pièces d'or
+
+> [Citer]
+
+> > Inventaire
+> > [image http://img406.imageshack.us/img406/9850/ordr8.png]31 pièces d'or
+
+> > [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> > Fer à Cheval *2
+> > C'est comme une diligence, mais sans la diligence ni le cheval.
+> > Bonus permanent : +3 pour la chance
+
+--- #94 · msg293495 · 30 Avr 2007 à 18:28:45 · Bing (Inahoori βW bug hunter)
+[Citer]
+
+> Fiche d'identité
+> Nom : Bing
+> Force : 5
+> Recherche : 5
+> Chance : 5 + 3
+
+> Actions pour la première journée :
+> 1) Abordage -> Abordage réussit, vous êtes sur le navire marchand
+> 2) Recherche d'élite + chance -> vous trouvez 1 Boîte de Pandore
+> 3) Recherche avancée -> vous ne trouvez rien
+> 4) Vol sur *ozils* -> vous réussissez le vol mais ozil n'a rien a voler
+> 5) Recherche + chance -> vous trouvez 2 pièces d'or
+
+> Actions pour la deuxième journée :
+> 1) Recherche avancée + boite de pandore + chance -> vous ne trouvez rien et lors de l'ouverture de la boîte de Pandore une étrange fumée verte s'en dégage, vous perdez très vite connaissance
+> 2) vol sur *walou* -> inconscient
+> 3) vol sur *migtou* inconscient
+> 4) vol sur *crusader* -> inconscient
+> 5) recherche d'élite + chance -> vous trouvez 1 RedBull
+
+> Actions pour la troisième journée :
+> 1) Vol sur *DragoonWise* -> vous volez 2 pièces d'or et 1 poulie à *DragoonWise*
+> 2) Recherche d'élite + chance -> vous trouvez 1 poulie
+> 3) Recherche d'élite + chance -> vous ne trouvez rien
+> 4) Vol sur *kooki* -> vous volez 2 pièces d'or et un fer à cheval à *kooki*
+> 5) Recherche avancée -> vous ne trouvez rien
+> 6) Recherche d'élite + RedBull -> vous ne trouvez rien
+> 7) Recherche avancée + RedBull -> vous ne trouvez rien
+
+> Actions pour la quatrième journée :
+> 1) Vol sur *Sylph*-> vous volez 3 pièces d'or et 1 chapeau pirate à *Sylph*
+> 2) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 3) Vol sur *DragoonWise* -> vous volez 3 picèes d'or à *DragoonWise*
+> 4) Vol sur *loulou2110* -> vous ne volez rien
+> 5) Recherche d'élite + chance -> vous ne trouvez rien
+
+> JiM vous vole 1 poulie
+> Vfsunly vous vole 1 pièce d'or
+> crusader vous vole 4 pièces d'or
+
+> Actions pour la quatrième journée :
+> 1) Vol sur Lline + chance + Chapeau Pirate -> vous volez 4 pièces d'or à Lline
+> 2) Recherche avancée -> vous ne trouvez rien
+> 3) Recherche de base -> vous trouvez 1 pièce d'or
+> 4) Recherche de base -> vous trouvez 2 pièces d'or
+> 5) Abordage + Poulie-> Lline utilise un sécateur qui contre votre Poulie, vous échouez votre abordage et sombrez avec le navire marchand.
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 17 pièces d'or
+
+> [image http://img237.imageshack.us/img237/1097/ferchevalxv3.png]
+> Fer à Cheval
+> C'est comme une diligence, mais sans la diligence ni le cheval.
+> Bonus permanent : +3 pour la chance
+
+--- #95 · msg293497 · 30 Avr 2007 à 18:30:47 · lilidémon (Inahoderi βW bug hunter)
+[Citer]
+
+> Fiche d'identité
+> Nom : Lilidémon
+> Force : 8
+> Recherche : 4
+> Chance : 3
+
+[Citer]
+
+> Actions pour la première journée :
+> 1) Abordage -> Abordage réussit, vous êtes sur le navire marchand
+> 2) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 3) Recherche avancée + chance -> vous ne trouvez rien
+> 4) Vol sur *DragoonWise* -> vous dérobez 1 pièce d'or à DragoonWise
+> 5) Recherche -> vous trouvez 1 pièce d'or
+
+> Actions pour la journée 2 :
+> 1) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 2) Vol sur *Sylph* -> vous volez 6 pièces d'or et 1 paire de menottes à *Sylph*
+> 3) Recherche d'élite + chance -> vous trouvez 1 sabre
+> 4) Recherche -> vous ne trouvez rien
+> 5) Vol sur *bigbentem* -> vous volez 1 pièce d'or à *Bigbentem*
+
+> Actions pour la journée 3 :
+> 1) Recherche d'élite + chance -> vos menottes vous empêche d'agir (Bigbentem)
+> 2) Vol sur *bigbentem* + sabre -> vos menottes vous empêche d'agir
+> 3) Vol sur *Fleuryne* -> vos menottes vous empêche d'agir
+> 4) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 5) Recherche -> vous trouvez 1 pièce d'or
+
+> Actions pour la journée 4 :
+> Menottes sur *bigbentem*
+> 1) Vol sur *Vfsunly83* + sabre -> vous ne volez rien à *Vfsunly83*
+> 2) Recherche avancée + chance -> vous trouvez 3 pièces d'or
+> 3) Recherche avancée -> vous trouvez 3 pièces d'or
+> 4) Recherche d'élite + chance -> vous ne trouvez rien
+> 5) Recherche avancée -> vous ne trouvez rien
+
+> Actions pour la journée 4 :
+> 1) Recherche avancée -> vous ne trouvez rien
+> 2) Recherche avancée -> vous ne trouvez rien
+> 3) Recherche d'élite + chance -> vous ne trouvez rien
+> 4) Abordage -> vous réussissez votre abordage, bienvenue sur votre galion
+> 5) Abordage + chance -> action inutile
+
+[Citer]
+
+> Inventaire
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 25 pièces d'or
+
+--- #96 · msg293523 · 30 Avr 2007 à 18:50:23 · loulou2110 (Inahoderi βW bug hunter)
+[Citation de: loulou2110 le 28 Avr 2007 à 21:02:19]
+
+> [Citation de: loulou2110 le 27 Avr 2007 à 19:08:15]
+
+> > NOM : Loulou2110
+
+> > [image http://img257.imageshack.us/img257/361/physiquect9.png] = 4
+
+> > [image http://img156.imageshack.us/img156/1923/recherchexg8.png] = 6
+
+> > [image http://img223.imageshack.us/img223/3279/chanceud3.png] = 5
+
+> > Actions de la journée 4 :
+> > 1)Recherche d'élite -> vous ne trouvez rien
+> > 2)Recherche avancée -> vos menottes vous empêche d'agir (crusader)
+> > 3)Recherche avancée -> vos menottes vous empêche d'agir
+> > 4)Recherche avancée -> vos menottes vous empêche d'agir
+> > 5)Recherche avancée + chance-> vous ne trouvez rien
+> > Utilisation RedBull
+> > 6)Recherche avancée -> vous ne trouvez rien
+> > 7)Vol sur Crusader + chance-> vous volez 2 pièces d'or à crusader
+> > Fleuryne vous vole 4 pièces d'or
+
+> > Actions de la journée 5 :
+> > 1)Recherche avancée -> vous ne trouvez rien
+> > 2)Recherche avancée -> vous trouvez 3 pièces d'or
+> > 3)Abordage + sécateurs sur Crusader -> vous échouez votre abordage
+> > 4)Abordage + chance -> vous réussissez votre abordage, bienvenue sur votre galion
+> > 5)Abordage + chance-> action inutile
+
+> > [Citer]
+
+> > > Inventaire
+> > > [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> > > 17 pièces d'or
+
+--- #97 · msg293625 · 30 Avr 2007 à 21:14:36 · Michel Delamarne (Inahoori)
+[Citer]
+
+> Fiche d'identité :
+
+> Pirate Michel Delamarne
+> [image http://img257.imageshack.us/img257/361/physiquect9.png]
+> Physique
+> 6 ■■■■■■□□□□
+
+> [image http://img156.imageshack.us/img156/1923/recherchexg8.png]
+> Recherche
+> 6 ■■■■■■□□□□
+
+> [image http://img223.imageshack.us/img223/3279/chanceud3.png]
+> Chance
+> 3 ■■■□□□□□□□
+
+[Citer]
+
+> Actions pour la dernière journée :
+
+> 1 ► Recherche de base -> vous trouvez 2 pièces d'or
+> 2 ► Vol sur *Fleuryne * + chance -> vous volez 4 pièces d'or à Fleuryne
+> 3 ► Abordage + chance -> vous réussissez votre abordage, bienvenue sur votre galion
+> 4 ► Abordage -> action inutile
+> 5 ► Abordage -> action inutile/b]
+
+[Citer]
+
+> Inventaire :
+> [image http://img406.imageshack.us/img406/9850/ordr8.png]
+> 40 pièces d'or
+
+--- #98 · msg293862 · 30 Avr 2007 à 23:49:20 · Jack Sparrow (comMODOre grillé d'Inaho)
+Les derniers pirates étaient de retour sur leur bon vieux galion, ce fameux Omegames qui leur avait permis de traverser bien des tumultes et de piller bien des navires marchands.
+
+Les mèches arrivaient à leur bout et tous se tournaient vers ce qui était encore pour quelque seconde un navire... bientôt il ne serait plus que bois et débris.
+
+Tout le monde se tut sur le pont, comme un moment de calme avant le tempête....
+
+Boummm !!!!
+
+Une pluie de planches volaient au dessus de la mer, c'était un spectacle devant lequel aucun pirate de digne de ce nom ne restait indifférent...
+
+Ils pourraient passer des heures, là, à contempler tout ce chaos, toute cette destruction mais un homme au moins sur l'Omegames avait des projets immédiats, le comptage des récoltes et le départ vers un autre navire et très vite il prit la parole pour remettre les choses à leur place
+
+Pirates, l'heure est venu de me rendre des comptes !! qu'avez vous pu récupérer sur ce navire ??
+
+Tous stoppèrent immédiatement de regarder l'horizon et se mirent à fouiller leurs poches
+
+[Citer]
+
+> DragoonWise -> 8 pièces d'or
+> ozils -> 30 pièces d'or
+> crusader -> 35 pièces d'or et 1 fer à cheval
+> Lorre Hell -> 31 pièces d'or
+> kooki -> 37 pièces d'or, 1 fer à cheval, 2 lunettes à double foyer et 1 sabre
+> Vfsunly83 -> 48 pièces d'or et 1 lunettes à double foyer
+> migtou -> 14 pièces d'or et 1 sécateur
+> Hinata Hyuuga -> 44 pièces d'or
+> Fleuryne -> 33 pièces d'or et 1 lunettes à double foyer
+> walou -> 25 pièces d'or
+> Lline -> 31 pièves d'or et 2 fer à cheval
+> Bing -> Bing ?? introuvable, surement encore sur le navire marchand, enfin on se comprend
+> lilidémon -> 25 pièces d'or
+> loulou2110 -> 17 pièces d'or
+> Michel Delamarne -> 40 pièces d'or
+
+Le capitaine appela alors 3 de ses fidèles pirates, les plus efficaces et les plus méritants.
+
+Vfsunly83, je te remercie pour ton efficacité, tu as sans conteste mérité ton titre de second de ce galion, félicitations à toi, et tâche de te montrer à la hauteur de ma confiance !!
+kooki, tu as un don inné pour découvrir tout un tas d'objets lors de tes divers pillages et cela fait de toi une personne incontournable lors d'un abordage, tu officieras désormais en tête de file et seras la seule autorité présente sur les navires accostés, tu y représenteras mon pouvoir direct, cette responsabilité si elle était trahie te coutera bien plus que ces quelques piécettes, ne l'oublie jamais !!!
+Hinata Hyuuga, quant à toi l'or n'a aucun secret pour toi, je te confie donc la tâche de veiller sur notre butin, de compter et répertorier toutes les pièces que nous possédons et avant tout je te confie les clefs de nos cales, tu sais ce que cela représente et je te sais trop intelligente pour faire la moindre chose stupide lourde de conséquence !!
+
+Tous à vos postes !! Nous partons immédiatement au sud en quête d'une nouvelle proie...

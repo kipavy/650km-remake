@@ -1,0 +1,64 @@
+# [suggestion] A propos de la fonction citer
+
+forum: Suggestions et Améliorations
+source: http://forum.650km.com/index.php?topic=11070.0
+messages: 9 (captures lues : 2)
+
+--- #0 · msg235159 · Jeu 02 Aoû 2007, 22:06 · joyre (Inahoori)
+Bonjour,
+
+J'ai constaté sur le forum que la fonction citer servait beaucoup plus à encadrer qu'à citer alors voilà ma question :
+
+Dans un souci d'esthétique , serait-il possible aux développeurs de supprimer la mention Citer : au dessus du cadre lorsque l'on utilise le code :
+
+[quote]Mon texte encadré[/quote]
+Mais de la laisser lorsque l'on utilise :
+
+[quote=nom_de_l'auteur]Ma citation[/quote]
+
+--- #1 · msg235162 · Jeu 02 Aoû 2007, 22:09 · Almikki (Squirrel Modotte)
+Je ne pense pas que ça serve plus à encadrer qu'à citer... De plus, si je me souviens bien on ne peut pas supprimer cette mention
+
+--- #2 · msg235165 · Jeu 02 Aoû 2007, 22:12 · Triton (The famous Shaol' Naturaliste)
+j'avoue que si c'était possible la suggestion n'est pas mauvaise ^^
+
+--- #3 · msg235203 · Jeu 02 Aoû 2007, 22:37 · joyre (Inahoori)
+[Citation de: Almikki le Jeu 02 Aoû 2007, 22:09]
+
+> Je ne pense pas que ça serve plus à encadrer qu'à citer... De plus, si je me souviens bien on ne peut pas supprimer cette mention
+
+Tu peux à priori toujours modifier, il suffit juste de savoir quoi modifier directement dans le code .php
+
+--- #4 · msg235208 · Jeu 02 Aoû 2007, 22:42 · Soliante [Abs] (The Orange Biomodotte)
+L'équipe des modos avait demandé cette modification lors de l'implantation de ce forum V2.
+Cela semble impossible.
+
+Dommage, mais pas insurmontable
+
+--- #5 · msg235215 · Jeu 02 Aoû 2007, 22:45 · joyre (Inahoori)
+J'essaye de me renseigner sur le forum de support de http://www.simplemachines-fr.org/ et je vous tient au courant.
+
+--- #6 · msg236748 · Sam 04 Aoû 2007, 19:30 · joyre (Inahoori)
+réponse de xoria ici : http://www.simplemachines.org/community/index.php?topic=186756.0
+
+[Citer]
+
+> Salut,
+
+> On va ruser pour ne plus afficher le mot "quote :", il faut modifier le css pour que la couleur du texte simple (pas de lien) dans le quote header soit la même que celle du background du quote header.
+
+> Si tu n'y arrives pas, post ton css et je verrai ce que je peux faire .
+
+--- #7 · msg237806 · Lun 06 Aoû 2007, 10:56 · Aandromak (Avatar de la féminité)
+Seul les bidouilleurs de code peuvent faire quelque chose sur ce point, et pour l'instant il n'ont absolument pas le temps de le faire.
+
+Merci et bon jeu.
+
+--- #8 · msg237940 · Lun 06 Aoû 2007, 15:07 · joyre (Inahoori)
+[Citer]
+
+> Seul les bidouilleurs de code peuvent faire quelque chose sur ce point, et pour l'instant il n'ont absolument pas le temps de le faire.
+
+> Merci et bon jeu.
+
+Ok, alors quand la section des suggestions sera ouverte à nouveau (quand les bugs seront résolus), je posterai dedans

@@ -1,0 +1,191 @@
+# [Redondant] Téléportation et énergie
+
+forum: Bugs techniques
+source: http://forum.650km.com/index.php?topic=16331.0
+messages: 33 (captures lues : 8)
+
+--- #0 · msg291279 · Ven 12 Oct 2007, 12:33 · kermit29 (Shaolanom)
+Edit Lline : par souci de lisibilité du topic épinglé [http://forum.650km.com/index.php?topic=16291.0], je déplace tout le reste ici. Merci pour vos encouragements à l'équipe d'Omegames, je suis sûre qu'ils apprécient.
+
+Merci de poser les choses, au moins on sait ce qu'il en ait.C'est tout de même étrange, dites moi si je me trompe, mais plus les bugs sont résolus, plus les bugs sont important. C'est vraiment louche.
+
+Merci a tous pour votre travail.
+
+--- #0 · msg291286 · Ven 12 Oct 2007, 12:41 · nounours92
+salut !
+
+voila le message d'erreur qui en ressort :
+
+Erreur
+L'exception suivante s'est produite : class java.lang.NullPointerException
+Cause:
+Trace:
+
+même chose pour les pages fabrication de bidouille dans inventaire, les objectifs et le campement avec le même message d'erreur précédement citer !
+
+et ça me sort carrément du jeu ! voila bon courage !
+
+@++++++ nounours92
+
+--- #0 · msg291445 · Ven 12 Oct 2007, 15:30 · Itomy (Shaolanana)
+Bonjour, j'ai lu un peu les bugs et je ne trouvais pas mon problème dedans alors j'écris pour vous en faire part. Moi, souvent quand je me reconnecte, mon bonhomme n'est pas ou je l'avais laissé. Il est sur une autre case et ne récupère pas toujours son énergie. Mais il ne va pas au campement. Il se retrouve sur n'importe quelle case. Moi j'ai 2 bonhomme (Itomy et HotBob) et ça me fait ça pour les 2. Comme ce matin quand je me suis connecté, HotBob était sur une épave! Une nouvelle case ou je n'avais jamais été. C'est comme si quelqu'un jouait à ma place quand je ne suis pas connecté...
+Merci de votre aide!
+
+--- #1 · msg291281 · Ven 12 Oct 2007, 12:34 · Gzu27 (Inahoori)
+Hum... le message il faudrait le mettre en rouge clignotant. Avec un panneau attention et 26 points d'exclamations
+Et pour parfaire le tout, le mettre par-dessus tout le forum.
+
+On sent un peu d'excédation chez les modos Courage, c'est jamais facile de garder son sang-froid dans ces cas-là.
+
+--- #1 · msg291293 · Ven 12 Oct 2007, 12:45 · BlairDude (Inahoderi)
+idem pour la fabrication d'objets, les objectifs et le campement
+
+--- #1 · msg291447 · Ven 12 Oct 2007, 15:32 · Looping ([Mokona ModerA-Team])
+[Citation de: Itomy le Ven 12 Oct 2007, 15:30]
+
+> Bonjour, j'ai lu un peu les bugs et je ne trouvais pas mon problème dedans alors j'écris pour vous en faire part.
+
+Ben faut croire que tu as mal regardé
+
+[Citation de: Looping le Ven 05 Oct 2007, 15:55]
+
+> • Déplacements inexpliqués :
+> http://forum.650km.com/index.php?topic=14180.0
+> http://forum.650km.com/index.php?topic=15188.0
+> http://forum.650km.com/index.php?topic=15514.0
+
+--- #2 · msg291303 · Ven 12 Oct 2007, 12:53 · Maddi (Phi-Karaho)
+Personne n'a rien recuperer et Omegames n'a pas (encore ?) dis qu'ils nous donnerai de l'energie de la sante et autre
+
+Pour ce qui est du deplacement c'est certainement des actions que tu a fait avant le plantage que le site ramai, le serveur les a pris en compte mais ne les a pas effectuer directement donc tu ne le vois que maintenant
+
+--- #2 · msg291326 · Ven 12 Oct 2007, 13:10 · Angelstar (Grand stratéguerre de l'archipel)
+le serveur vas être coupé pour résoudre ces défauts de mise à jours.
+
+--- #2 · msg291450 · Ven 12 Oct 2007, 15:34 · caCtus (Shaolanana)
+[Citation de: Itomy le Ven 12 Oct 2007, 15:30]
+
+> Moi, souvent quand je me reconnecte, mon bonhomme n'est pas ou je l'avais laissé. Il est sur une autre case et ne récupère pas toujours son énergie.
+> (...)
+> C'est comme si quelqu'un jouait à ma place quand je ne suis pas connecté...
+
+Pense peut-être à changer de mot de passe (si c'est pas déjà fait) au cas où...
+
+Ou si un de tes amis peut te dire par MP de quand date ta dernière activité sur le jeu (avant que tu te connectes, bien sûr), tu pourrais être sûr que personne n'utilise ton compte...
+
+(après c'est peut-être bien un bug hein, mais vus les symptômes, on sait jamais... )
+
+*Edit : Oups, grillée par Loo, ben apparemment y'a autant de chances que ça soit vraiment un bug. ^^
+
+--- #3 · msg291317 · Ven 12 Oct 2007, 13:06 · albi95
+Bon bah le jeu est effectivement relancé. Par contre pas de mise à jour à 13 heures.
+Ça fait 2 jours que le site connaît de gros problèmes mais je reste fidèle et j'encourage même les personnes travaillant sur ce projet (qui en est plus un) pour qu'ils fassent comme d'habitude de leur mieux.
+Bonne chance on est avec vous les gars!!
+
+--- #3 · msg291329 · Ven 12 Oct 2007, 13:12 · nounours92
+re salut !
+
+petite précision, je viens d'aller voir les parties de deux amies dont j'ai les codes d'accès et elle n'ont pas ce soucis la ! (les joueuses sont : natanys et shanette)
+
+@++++++ nounours92
+
+--- #4 · msg291320 · Ven 12 Oct 2007, 13:07 · clo (Inahoderi)
+MERCI FILOUZ POUR LE NOUVEAU GRAPHISME DU TICKET A GRATTER !
+et en plus on a retrouvé l'accès pour le début de l'event. certains ne devraient pas oublier que ce super jeu est gratuit et que personne n'est à l'abrit d'un pépin même vous.
+
+MERCI ENCORE A VOUS
+
+--- #4 · msg291332 · Ven 12 Oct 2007, 13:14 · Looping ([Mokona ModerA-Team])
+Ca vous dirait d'être patients de temps en temps ?
+
+--- #5 · msg291336 · Ven 12 Oct 2007, 13:18 · nounours92
+dsl looping loin de moi l'idée d'être impatient et de vous embêter pour le plaisir ! si ça marche pour mes deux amies pour moi le soucis n'est toujours pas réglé ! je note tout simplement ce qui ne va pas pour qu'il y ait une solution !
+mon but n'est pas de râler pour une fois ! mdrrrrrrrrrrr
+
+donc dsl de vous avoir déranger en ces temps troublés mais cela me paraissait important !
+et re dsl j'avais pas vu le message de angelstar !
+@+++++++ nounours92
+
+--- #5 · msg291349 · Ven 12 Oct 2007, 13:29 · ddlinotte (Shaolanana)
+Bonjour à tous,
+je viens juste de me connecter avec succès. Félicitations!!
+
+--- #6 · msg291338 · Ven 12 Oct 2007, 13:21 · Looping ([Mokona ModerA-Team])
+C'est juste que je sais par expérience que quand il y a un bug qui traine et des déploiements en cours, il vaut mieux prendre son mal en patience.
+
+--- #6 · msg291352 · Ven 12 Oct 2007, 13:33 · valentine59
+on ne peut plus accéder en effet à certains endroits comme le campement, ou la fabrication d'objet .... ça doit être les résidus du bug d'hier soir ....
+
+Sinon, bravo pour le nouveau ticket à gratter
+
+--- #7 · msg291340 · Ven 12 Oct 2007, 13:24 · nounours92
+ok ok pas de soucis ! mais je venais de constater que c'était pas un soucis sur tous les comptes donc ca me semblait important a signaler vu que je suis l'auteur de ce post ! histoire de ne pas trop dire de bétises ! bon allez j'arrête le flood sinon la tu auras raison de m'engueuler !
+
+@++++++ et bon courage ! nounours92
+
+--- #7 · msg291358 · Ven 12 Oct 2007, 13:43 · cmoidid06
+moi aussi je ne peux accéder à mes artefacts,mais je pense que tout le monde doit y mettre du sien et faire preuve de patience
+
+--- #8 · msg291361 · Ven 12 Oct 2007, 13:46 · Seven (Melanahbrico)
+je veux pas en remettre une couche mais ya un bug chez moi que je n'ai pas vu cité donc je le signale (comportement citoyen)
+
+quand je me connecte, la dernière action sur la page "jouer", en bas à droite, ne correspond pas du tout à ma dernière action réellement effectuée.
+
+voilou
+bon courage à l'équipe.
+
+--- #8 · msg291422 · Ven 12 Oct 2007, 15:08 · Evolena (Phi-Karaho)
+Même poste, après nettoyage des cookies... l'accès aux artefacts et au campement ne fonctionne pas sur mes deux comptes, mais tout va bien sur un compte nouvellement créé. Et la consommation de sachets de thé fonctionne dans ce cas aussi.
+
+--- #9 · msg291427 · Ven 12 Oct 2007, 15:13 · Lline (Bibliothécaire)
+Vi Evolena, Tourix est en train de bosser dessus, mais va falloir un peu de patience parce que ça ne semble pas être un insecte facile à débusquer vu que ça n'est pas systématique
+
+--- #10 · msg291437 · Ven 12 Oct 2007, 15:22 · Evolena (Phi-Karaho)
+Je voulais seulement signaler le fait que le comportement est correct sur un compte nouvellement créé, si ça peut aider Tourix
+
+--- #11 · msg291440 · Ven 12 Oct 2007, 15:24 · Looping ([Mokona ModerA-Team])
+Ca marche pour un ami qui est au niveau 100 et pas pour moi qui suis au 99, et on s'est inscrit le même jour, donc ça doit pas être lié
+
+Mais merci de ton aide tout de même
+
+--- #12 · msg291448 · Ven 12 Oct 2007, 15:32 · rachidien
+jai remarquer quelque chose a propos de se bug qui va peu etre vous aider du moins je lespère javais commencer mes recherche sans vider ma cache et c'est seulement a partir du moment ou cétait fait que ca la commencer a ne plus fonctionner a 100%
+BONNE CHANCE A VOUS
+
+--- #13 · msg291449 · Ven 12 Oct 2007, 15:33 · PIQUACHOU (Shaolanana)
+Petite info,je ne sais ou le dire, je suis dans le coma , et j'ai pu tout de même accéder a mon ticket a gratter, bonne nouvelle non !!
+
+--- #14 · msg291466 · Ven 12 Oct 2007, 15:44 · Lline (Bibliothécaire)
+Voilà, le souci d'accès aux pages d'artefacts et de fabrication devrait être réglé maintenant.
+
+On dit "Merci Tourix !"
+
+--- #15 · msg291476 · Ven 12 Oct 2007, 15:53 · Evolena (Phi-Karaho)
+On peut ?
+
+alors "merci Tourix" !
+Et les autres
+
+--- #16 · msg291479 · Ven 12 Oct 2007, 15:55 · Touki (Inahoderi)
+MERCI TOURIX
+
+--- #17 · msg291481 · Ven 12 Oct 2007, 15:57 · Maddi (Phi-Karaho)
+Merci Tourix !
+Ho toi notre Dieu, notre idole, notre maitre
+
+--- #18 · msg291483 · Ven 12 Oct 2007, 16:01 · caCtus (Shaolanana)
+On n'a pas le droit de dire "chez moi non plus ça marche pas", par contre les "ça remarche chez moi aussi, merci Tourix " ça ça dérange personne hein!
+
+Plus sérieusement, merci Tourix, et à tous ceux qui bossent, pour les Events, les débugages hypra rapides, la patience, l'envie irrésistible d'encore et toujours nous gâter, etc...
+
+--- #19 · msg291485 · Ven 12 Oct 2007, 16:02 · Lline (Bibliothécaire)
+Euh ouais, en fait c'était plus une façon de parler qu'autre chose, mais c'est pas grave
+
+--- #20 · msg291490 · Ven 12 Oct 2007, 16:05 · Looping ([Mokona ModerA-Team])
+[Citation de: ozils le Ven 12 Oct 2007, 16:01]
+
+> On n'a pas le droit de dire "chez moi non plus ça marche pas", par contre les "ça remarche chez moi aussi, merci Tourix " ça ça dérange personne hein!
+
+Si, tu remarqueras que ce genre de messages ne restent pas trop longtemps non plus, ou alors sont transférés dans le livre d'Or...
+
+D'ailleurs... je ferme

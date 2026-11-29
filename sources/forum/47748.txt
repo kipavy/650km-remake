@@ -1,0 +1,1122 @@
+# Du XML pour les contrôler tous!
+
+forum: Robinson aide Vendredi
+source: http://forum.650km.com/index.php?topic=47748.0
+messages: 140 (captures lues : 62)
+
+--- #0 · msg611639 · Mar 09 Déc 2008, 11:49 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Bonjour à tous,
+
+Hier soir m'est venue une idée et je viens vous en faire part afin de savoir si cela intéresserait la communauté. Je vais essayer d'être le plus clair possible mais parfois cela risque d'être plutôt compliqué à comprendre pour des novices en programmation.
+
+Ces derniers temps il y a de plus en plus de joueurs qui créent des petits sites web afin de faciliter la vie aux autres joueurs. J'adore cette mentalité et je souhaite l'encourager.
+
+Pour cela, je vais reprendre une idée qui avait été suggérée par certains d'entre vous mais dont je n'arrive pas à remettre la main dessus. Cette idée consiste à donner l'accès à certaines données du jeu via des flux XML.
+
+Pour faire simple, l'idée est d'appeler une certaine url avec par exemple l'id d'un survivant pour automatiquement récupérer les données le concernant comme sa liste d'amis, ses objectifs, son inventaire, son tableau de chasse etc... au format XML. Libre à vous ensuite d'exploiter ces données pour vos sites web personnels.
+
+Il serait ainsi possible de créer une sorte de facebook où à partir de votre compte vous pourriez naviguer d'amis en amis pour voir leurs équipements, inventaires et tableau de chasse etc... Libre à vous également de pourquoi pas ajouter des systèmes de messagerie interne ou même d'amitié à vos sites afin de pouvoir rencontrer de nouvelles personnes en dehors du jeu etc...
+
+Bien entendu un système serait mis en place pour ceux qui ne veulent pas voir leur compte "visité" par les autres joueurs.
+
+Vous le comprendrez facilement ce n'était pas super simple à expliquer toutefois je pense que cela peut permettre à certains d'entre vous de proposer des choses intéressantes.
+
+Si vous avez besoin d'explications complémentaires je reste disponible.
+
+Vous en pensez quoi?
+
+--- #0 · msg615439 · Mar 16 Déc 2008, 17:05 · Le Vieux Sage (Modérateur)
+Salut O Robinson-développeur !
+Nous avons constaté que certains d'entre vous construisaient des sites autour de l'univers de 650km (la cabane du troqueur, calculateur de points de citrouilles...) afin de permettre à la communauté de joueurs de faciliter certains aspects du jeu.
+Nous avons donc décidé de proposer aux développeurs/joueurs de 650km des flux XML contenant des informations liées aux jeux.(voir http://forum.650km.com/index.php?topic=47748.0)
+
+C'est désormais chose faite et nous profitons des événements de Nowel qui débutent aujourd'hui pour lancer la première version de ces flux XML.
+Le flux XML que nous avons mis en place, vous permettra d'accéder aux résultats de la grande bataille de boule de neige organisée sur l'île de Nowel. Ainsi, si les joueurs veulent connaître quels survivants ils ont touché et quels survivants les ont attaqués, il y a de fortes chances pour qu'ils le fassent sur les sites que vous réaliserez.
+
+1) Comment accéder à ces données XML
+
+Le fichier XML se trouve à l'adresse :
+http://www.650km.com/xml/scoreBouleDeNeige.xml?id=XXX
+
+avec XXX l'identifiant joueur qui est désormais affiché dans la page profil [http://www.650km.com/jeu/profil.html] à côté de votre login.
+
+2) Exemple de fichier
+
+Voici un exemple du fichier :
+
+<kilometres>
+<header />
+<data>
+<survivant nom="monSurvivant">
+<nowel>
+<listeCibles>
+<cible nom="cible1">10</cible>
+<cible nom="cible2">13</cible>
+<cible nom="cible3">20</cible>
+<cible nom="cible4">1</cible>
+</listeCibles>
+<listeAttaquants>
+<attaquant nom="attaquant1">5</attaquant>
+<attaquant nom="attaquant2">100</attaquant>
+<attaquant nom="attaquant3">1</attaquant>
+</listeAttaquants>
+</nowel>
+</survivant>
+</data>
+</kilometres>
+3) Structure du fichier
+
+[]
+
+> NoeudsDescription
+
+> <kilometres>Tous les futurs xml générés pour 650km seront contenus dans ce noeud!
+
+> <header>Pour le moment encore vide, il contiendra dans le futur des informations sur le fichier XML lui même (date/heure de création, la langue, url utiles...)
+
+> <survivant>Parait plutôt explicite :-P
+
+> <nowel>Ce noeud sera utilisé juste pour les événements de Noël
+
+> <listeCibles>liste des personnes que vous avez touché
+
+> <cible>personne que vous avez touché
+
+> <listeAttaquants>liste des personnes qui vous ont touché
+
+> <attaquant>personne qui vous a touché
+
+La valeur contenue dans les noeuds <cible> et <attaquant> est le nombre de fois que l'on a touché ou que l'on a été touché.
+
+Par exemple "cible1" a été touché 10 fois par "monSurvivant" et "monSurvivant" a été touché 100 fois par "attaquant2".
+
+4) Erreurs
+
+Les erreurs utiliseront un noeud spécial : le noeud <error>, fils du noeud <data>.
+Elle a pour attribut un code.
+
+[]
+
+> CodeDescription
+
+> USER_NOT_FOUNDl'identifiant du joueur n'existe pas
+
+Note: d'autres types d'erreurs seront surement ajoutés et nous mettrons bien évidemment à jour ce tableau.
+
+Exemple de fichier XML comportant une erreur:
+
+<kilometres>
+<header/>
+<data>
+<error code="USER_NOT_FOUND"/>
+</data>
+</kilometres>
+5) Informations additionnelles
+
+- Cette première version nous permet :
+* De voir l'intérêt pour la communauté de mettre ces informations XML à la disposition des développeurs.
+* D'observer l'impact technique que pourrait avoir ce genre de mise en place.
+
+- Cette première version vous permet :
+* D'établir un premier contact entre nos flux XML et vos sites personnels.
+* Et pour certains, d'avoir une première approche de ce format de données.
+
+- Pour éviter un trop grand nombre de requêtes, nous avons mis en place un système de cache qui rafraichira les données toutes les heures. Nous vous conseillons donc de faire de même sur vos sites afin d'éviter de surcharger le serveur en requêtes.
+
+- Nous vous encourageons à mettre en commun ici tout ce qui pourrait être utiles aux développeurs pour réaliser leurs applications (tutos, bibliothèques, liens divers...)
+
+- Enfin, n'hésitez pas a poster dans cette section vos réalisations afin que les joueurs puissent en profiter et que vous puissiez avoir des retours.
+
+--- #1 · msg611645 · Mar 09 Déc 2008, 11:58 · valinor (Mu-Karaho)
+Complètement pour bien entendu ! Je pense depuis quelques temps à faire un portail avec ces données et avec le XML, cela deviendrait effectivement beaucoup plus simple !
+
+--- #2 · msg611655 · Mar 09 Déc 2008, 12:16 · loulou2110 (Élue Inahoderi des ruines de la V2)
+Wouhou!! Si j'ai tout bien compris ça pourrait être vachement intéressant ça!!
+
+--- #3 · msg611658 · Mar 09 Déc 2008, 12:21 · Triton (Modo dé-masqué)
+bien entendu Yapa ce serait génial ^^ (bon...va falloir que j'étudie un peu l'xml moi )
+
+--- #4 · msg611665 · Mar 09 Déc 2008, 12:31 · valinor (Mu-Karaho)
+J'avais d'ailleurs proposé il y a quelques temps le principe de la signature dynamique avec une image agrémentée du pseudo, niveau et autres infos pour pouvoir faire de la pub pour 650km sur d'autres forum.
+
+--- #5 · msg611668 · Mar 09 Déc 2008, 12:35 · Triton (Modo dé-masqué)
+voila vi c'est aussi àa ça que je repensais en lisant ce sujet
+
+--- #6 · msg611702 · Mar 09 Déc 2008, 13:44 · sebllorente (Melanahnis)
+Pour être franc, j'ai pas tout saisi, mais ça me paraît sympa comme truc !!!
+
+--- #7 · msg611707 · Mar 09 Déc 2008, 13:49 · lc5 (Phi-Karaho)
+très appétissant !!!!
+les neurones s'affolent d'avance....
+
+--- #8 · msg611716 · Mar 09 Déc 2008, 14:07 · harry (Inahoori)
+tout a fais pour
+
+--- #9 · msg611723 · Mar 09 Déc 2008, 14:34 · pinky3022 (Shaolanom)
+génial ! je suis justement en train de faire un site qui calcule les ressources en fonction des objectifs, et un truc comme ça éviterait d'avoir a faire chaque fois un copier coller de tous nos onglets bidouille, artefacts, objets, équipement et ressources. En gros, plus qu'a remplir la page des objectifs en ajoutant a nos objectifs de niveau nos objectifs personnels (quêtes, objets a fabriquer, campement...) et on saura de quoi on a besoin et de quoi on peut se séparer... Utiliser ca en lien avec la cabane des troqueurs ca va rendre le troc simplissime !
+
+TRÈS TRÈS BONNE INITIATIVE !
+
+Merci
+
+Bon il me restera plus qu'a apprendre a utiliser un nouveau langage : le XML, dont j'avais entendu parler, et a finir mon site ce qui est déja pas de la tarte....
+
+(mais pourquoi j'ai choisi de faire CA comme premier site moi ? )
+
+--- #10 · msg611726 · Mar 09 Déc 2008, 14:38 · Triton (Modo dé-masqué)
+bah ça existe déjà en plus ce genre de calculateur me semble pinky ^^"
+
+--- #11 · msg611729 · Mar 09 Déc 2008, 14:44 · pinky3022 (Shaolanom)
+oui mais la personne qui s'en chargeait a abandonné le site, il n'est donc plus a jour, beaucoup de livres ont été implantés depuis, ainsi que beaucoup d'objets, en plus il n'est guère pratique, et en plus il ne comprend ni les quêtes ni les éléments de campement... Beaucoup de raisons pour en faire un autre. Surtout que depuis que ce site a été laissé pour compte on a vu arriver des choses qui rendent ce genre de calculateurs assez indispensables : forge, quête du tombeau perdu, etc. Donc même si c'est pas une nouveauté que je fais, eh ben je continue quand même.
+
+--- #12 · msg611731 · Mar 09 Déc 2008, 14:45 · Triton (Modo dé-masqué)
+oki...bonne chance si tu commence en html ^^
+
+--- #13 · msg611736 · Mar 09 Déc 2008, 14:56 · pinky3022 (Shaolanom)
+le html ca va je m'en suis sorti, c'est fini. Le css aussi. Le php j'ai déja un minimum plus de mal. En plus je me rends compte que pour certaines fonctions (qui en plus ne serviront a personne d'autre qu'a moi ), je vais devoir me mettre au javascript... Genre quand je veux rajouter un nouvel objet, indiquer par exemple qu'il fait partie des bidouilles, et que parmi les bidouilles il est dans le sous groupe "cuisine"... rien que pour pouvoir sélectionner un groupe et que dans le formulaire, le champ "sous-groupe" se remplisse avec les catégories qui correspondent, va falloir que je planche sérieusement. Et je parle même pas du formulaire qui indique le cout de chaque construction, et pour lequel le nombre d'objets varie d'une construction sur l'autre... Pour le moment j'en suis la. J'essaie de régler ces problèmes. Une fois que ce sera fini, faire en sorte que les gens puissent noter leurs objectifs et leurs stocks, ça sera plus simple. Je pense mettre ces infos en cookie pour pas surcharger. Restera plus qu'a faire les calculs. Et je les ai tous notés dans un fichier excel.
+
+En tout cas j'aurai appris bien des choses avec ce site ! Dire que j'y connaissais rien !
+
+--- #14 · msg611741 · Mar 09 Déc 2008, 15:01 · zazaboum (Inahoderi)
+Comme joueuse je pense que ça me plairait bien.
+
+--- #15 · msg611745 · Mar 09 Déc 2008, 15:03 · Le Troll (Inahoori)
+Bonjour à tous,
+
+Je suis POUR.
+
+Merci à celui qui avait eu cette idée et merci à toi Yapa de la remettre au gout du jour.
+
+Pinky j’ai hâte de voir ton site.
+
+--- #16 · msg611749 · Mar 09 Déc 2008, 15:05 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+[Citation de: Le Troll le Mar 09 Déc 2008, 15:03]
+
+> Merci à celui qui avait eu cette idée et merci à toi Yapa de la remettre au gout du jour.
+
+Comme quoi malgré ce que pense certain je regarde vos suggestions dans la section associée et lorsque le moment se présente je regarde pour les mettre en place...
+
+--- #17 · msg611751 · Mar 09 Déc 2008, 15:07 · valinor (Mu-Karaho)
+Je pense qu'un Facebook 650km serait un doublon du fofo mais avec un gestionnaire d'objectifs réellement efficace, une cabane des troqueurs remaniée et plein d'autres outils, il y a de quoi faire.
+
+--- #18 · msg611753 · Mar 09 Déc 2008, 15:09 · orangevg (Mu-Karaho)
+moi je trouve ça sympa.
+bonne idée.
+
+--- #19 · msg611787 · Mar 09 Déc 2008, 15:46 · Roen (Mokonaka)
+Je ne sais pas si je fais partie de ceux qui l'ont suggeré mais si c'est pas le cas, c'est un oubli, depuis le début je trouve que c'est un énorme manque du jeu.
+
+Edith:
+
+Apres recherche je l'avais bien suggeré en décembre 2007 dans ce fil http://forum.650km.com/index.php?topic=22157.0:
+
+Roen:
+Question à Angelstar: Dans le cas où un tel projet serait envisageable en partenariat avec omegame des requetes XML seraient elles mettable en place pour recuperer les infos.
+
+Réponse de Looping:
+Je sais que je suis pas Angelstar, mais je suis déjà quasi certain que la réponse sera non. Même si Omegames 'soutient' l'initiative, cela m'étonnerais qu'un partenariat soit envisageable.
+
+Réponse de Philouz:
+Je confirme, tout logiciel ou application faite par un joueur ou forumeur fan du jeu ne sera JAMAIS relié au jeu directement.
+
+Quand ce sera mis en place, je suis prêt à monter un site d'aide au jeu qui se base dessus.
+
+--- #20 · msg611807 · Mar 09 Déc 2008, 16:18 · Triton (Modo dé-masqué)
+je pense qu'ils parlaient de "partenariat officiel". Comme le montre la cabane, ces outils sont bien entendu appréciés mais jamais portés au rang de "site affilié"
+
+--- #21 · msg611837 · Mar 09 Déc 2008, 16:56 · Roen (Mokonaka)
+Oui, je me suis surement mal exprimé, mais si tu lis bien le fil d'origine, je tentais d'expliquer que par partenariat, j'entendais simplement la mise à disposition de flux XML bien encadrés.
+
+J'ai utilisé le terme partenariat par déformation du principe de CHPP d'Hattrick, où même si des flux XML sont mis à disposition, toute application ou site doit avoir l'aval des développeur. Par opposition le site hordes.fr propose des flux XML utilisable par n'importe qui sans contrainte particulière.
+
+C'est à cause de la volonté de l'équipe de garder secrets les secrets du jeu que j'avais opté pour l'idée de flux XML utilisables sur validation (par l'émission d'une clef d'utilisation par exemple c'est facile a mettre en place et plutôt efficace)
+
+--- #22 · msg611838 · Mar 09 Déc 2008, 16:58 · Triton (Modo dé-masqué)
+[Citation de: Roen le Mar 09 Déc 2008, 16:56]
+
+> Par opposition le site hordes.fr propose des flux XML utilisable par n'importe qui sans contrainte particulière.
+
+j'avais ça en tête également
+je pense que ce sera ce genre de flux qui sera mis en place mais à vrai dire je n'en sais rien...tout dépendra en fait de ce à quoi donnera accès ce flux
+
+--- #23 · msg611922 · Mar 09 Déc 2008, 18:04 · caCtus (Famous Shaolanana)
+Pour également.
+
+Autour de 650km se développe une communauté d'aventuriers en slip dont certains font des sites pour aider ou faciliter certaines tâches aux autres (je pense notamment à la Cabane que j'utilise régulièrement et au calculateur d'objectifs dont je m'étais beaucoup servi pendant un moment).
+Si ça peut les aider à être plus efficaces, tout en pouvant limiter les accès, j'adhère.
+
+--- #24 · msg611930 · Mar 09 Déc 2008, 18:11 · Triton (Modo dé-masqué)
+je voulais juste rajouter quelque chose, sans diminuer l'enthousiasme pour ce système, ou plutôt poser une question: pas de risque que ça re-ralentisse le serveur? les données doivent être exportées à chaque fois qu'on les visualise?
+
+--- #25 · msg611955 · Mar 09 Déc 2008, 18:32 · nathgyver (Inahoderi)
+ça serait génial (même si j'ai pas tout compris dans le détail, j'aime bien le concept )
+
+--- #26 · msg612007 · Mar 09 Déc 2008, 19:22 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+[Citation de: Triton le Mar 09 Déc 2008, 18:11]
+
+> je voulais juste rajouter quelque chose, sans diminuer l'enthousiasme pour ce système, ou plutôt poser une question: pas de risque que ça re-ralentisse le serveur? les données doivent être exportées à chaque fois qu'on les visualise?
+
+Il y aura certainement une limitation comme une mise à jour des données toutes les heures pour éviter ce genre d'inconvénient.
+
+--- #27 · msg612012 · Mar 09 Déc 2008, 19:27 · Triton (Modo dé-masqué)
+oki c'est ce que je pensais. Nickel alors
+
+--- #28 · msg612023 · Mar 09 Déc 2008, 19:40 · Mac Gyver 9 (Shaolanom)
+C'est une exelente idée...ca evitera pas mal d'acquisition de donnée à la main...cela peut ouvrir des possibilité pour la cabane...notament la mise à jour des amis...pour les ressources, cela reste à voir car on ne met pas toujours sont stock réel...mais interessant quand même...
+
+--- #29 · msg612238 · Mar 09 Déc 2008, 23:39 · Zeery (Inahoderi - Team CII)
+Excellente idée.
+Ça promets de grande chose ^^
+
+--- #30 · msg612255 · Mer 10 Déc 2008, 00:12 · Orq64 (Inahoori)
+Pas sûr d'avoir tout pigé non plus, mais l'idée a l'air plutôt valable.
+
+--- #31 · msg612271 · Mer 10 Déc 2008, 00:49 · Ayana (Phi-Karaho)
+C'est un truc à la manière de Foxgame (un module pour le jeu ogame) ? Ca récupère des infos sur la page de jeu une fois logué et ensuite on peut s'en servir pour ajouter des fonctionnalités (exemple : modifier son affichage des objectifs)
+
+--- #32 · msg612293 · Mer 10 Déc 2008, 07:56 · Roen (Mokonaka)
+[Citation de: Ayana le Mer 10 Déc 2008, 00:49]
+
+> C'est un truc à la manière de Foxgame (un module pour le jeu ogame) ? Ca récupère des infos sur la page de jeu une fois logué et ensuite on peut s'en servir pour ajouter des fonctionnalités (exemple : modifier son affichage des objectifs)
+
+Pas tout à fait, un truc comme foxgame n'a pas besoin de xml, il se contente d'analyser le code html, on peut déjà le faire à l'heure actuelle, la cabanne le fait pour analyser les listes d'amis, et j'avias posté une démo qui analysait les stock à partir du code souce.
+
+La il s'agirait d'un formatage de nos donnée format xml pour permettre à des appli/site externe d'y acceder facilement, je te donne un exemple, en appellant:
+
+http://65km.com/xml/?id=Ayana
+
+Ca donnerait:
+
+<?xml version="1.0" encoding="iso-8859-1"?>
+<stock>
+<item name="feuilles">1000</item>
+<item name="pierres">3251</item>
+<item name="toles">985</item>
+</stock>
+<objectif>
+<obj>
+<type>feuilles</type>
+<valeur>3000</valeur>
+</obj>
+<obj>
+<type>faim</type>
+<valeur>100</valeur>
+</obj>
+</objectif>
+</xml>
+
+Ce qui permet à des applis/site externe d'avoir toutes le données concernant un joueur dans un format très facilement exploitable.
+Un exemple d'utilisation concret, la partie de la cabanne ou tu défini tes stocks deviendrait inutile, le site de la cabanne irait les chercher tout seul.
+
+--- #33 · msg612309 · Mer 10 Déc 2008, 09:21 · Mac Gyver 9 (Shaolanom)
+[Citation de: Roen le Mer 10 Déc 2008, 07:56]
+
+> Un exemple d'utilisation concret, la partie de la cabanne ou tu défini tes stocks deviendrait inutile, le site de la cabanne irait les chercher tout seul.
+
+Heu, là, il faudra y aller molo...on n'a pas toujours envie de mettre son stock réel sur la cabane...parfois on veut bien y mettre 1000 silex qu'on a en plus de son objectif sans que tout parte dans la colonne du milieu...on pourrait faire ca automatiquement, semi-auto ou manuelement...mais on doit rester libre...
+
+Manuel : ben c'est comme maintenant...
+Auto : c'est le stock réel ou l'objectif restant à recevoir ou objectif en trop à donner...
+Semi auto : où on se fixerai des objectif perso pour un stock...genre avoir 5000 feuille en stock...si on en à 6000, on en donne 1000...si on en à 4000, on en demande 1000...
+On peut aussi définir des critère du choix de la colone en fonction du stock...genre stock entre 5000 et 10000...au dessus de 10000, on donne, entre 5 et 10000, recherche et propose et en dessous de 5000, on recherche...si on ne veut pas la colonne du milieu, il suffit de fixer les même borne...idem pour les taux, les faire varier en fonction de sa fiche mais c'est plus complexe à faire...genre une ressource entre 2 taux différent en fonction du rapport entre le stock et l'objectif fixé...si on en a beaucoup, taux faible pour les faire partir, si on en a pas beaucoup, taux élévé pour en recevoir plus...
+
+Pour pas surcharcher le serveur, on actualisera soit automatiquement tout les x heures (pour les compte qui sont considéré comme actif sur la cabane, moins d'une semaine) ou soit manuellement quand on se connecte à la cabane en cliquant sur un bouton...
+
+Il faudra que j'en discute avec Cricris...quand il aura le temps et quand on varra plus clair dans cette déscision...
+
+--- #34 · msg612320 · Mer 10 Déc 2008, 09:48 · PhilouZ (Graphiste de 650km)
+A l'époque, quand j'avais dit jamais, je pensais jamais vous n'aurez d'accès à la BDD.
+
+Après les différentes techniques pour donner des données, je suis graphiste et je touche pas au java donc c'était un "non" de principe.
+
+Maintenant, si YaPa dit que c'est possible et qu'il vous y encourage, imaginez bien que ce que j'avais dit il y a quelques semaines/mois.
+
+--- #35 · msg612327 · Mer 10 Déc 2008, 10:09 · Roen (Mokonaka)
+[Citation de: Mac Gyver 9 le Mer 10 Déc 2008, 09:21]
+
+> Heu, là, il faudra y aller molo...on n'a pas toujours envie de mettre son stock réel sur la cabane...parfois on veut bien y mettre 1000 silex qu'on a en plus de son objectif sans que tout parte dans la colonne du milieu...on pourrait faire ca automatiquement, semi-auto ou manuelement...mais on doit rester libre...
+
+Evidement l'idée n'était pas de mettre directement tout à visu de tout le monde, mais tu peux me croire, laisser l'utilisateur entrer tout, ou lui proposer son stock préécrit où il n'a plus qu'à choisir le montant à proposer au troc (et en cadeau madame, pour le même prix je vous met, non pas 1 mais 2 boutons +1000,+5000 pour encore moins toucher le clavier) en terme de confort d'utilisation c'est incomparable. Comme dit le MOTO de Google "simplicity is powerfull".
+
+[]
+
+> Semi auto : où on se fixerai des objectif perso pour un stock...genre avoir 5000 feuille en stock...si on en à 6000, on en donne 1000...si on en à 4000, on en demande 1000...
+> On peut aussi définir des critère du choix de la colonne en fonction du stock...genre stock entre 5000 et 10000...au dessus de 10000, on donne, entre 5 et 10000, recherche et propose et en dessous de 5000, on recherche...si on ne veut pas la colonne du milieu, il suffit de fixer les même borne...idem pour les taux, les faire varier en fonction de sa fiche mais c'est plus complexe à faire...genre une ressource entre 2 taux différent en fonction du rapport entre le stock et l'objectif fixé...si on en a beaucoup, taux faible pour les faire partir, si on en a pas beaucoup, taux élévé pour en recevoir plus...
+
+Voilà exactement ce qui irait bien. Rien a voir mais tu as déjà pensé à envoyer des mails (sur activation volontaire des mailé) quand un ami change ses besoin/offres ? Avec le nouveau système limitant le nombre d'amis, ça serait moins lourd qu'à l'époque ou j'avais plus de 1000 amis.
+
+[]
+
+> Pour pas surcharcher le serveur, on actualisera soit automatiquement tout les x heures (pour les compte qui sont considéré comme actif sur la cabane, moins d'une semaine) ou soit manuellement quand on se connecte à la cabane en cliquant sur un bouton...
+
+Ma méthode c'est de toujours de chercher, avant de décider quand récupérer, quand on aura besoin, tu peux donc oublier la lourdeur de tout les X heures en actualisant:
+-Quand l'utilisateur se connecte
+-Quand un autre utilisateur visite sa fiche fiche (ou a besoin des infos de sa fiche comme quand on veut trouver tout les trocs possible parmi ses amis).
+
+Si personne visite ma ficher pendant 15 jours alors que je me connecte tout les jours, inutile de charger les cron en récupérant mes données en permanence.
+
+--- #36 · msg612328 · Mer 10 Déc 2008, 10:10 · Roen (Mokonaka)
+[Citation de: PhilouZ le Mer 10 Déc 2008, 09:48]
+
+> A l'époque, quand j'avais dit jamais, je pensais jamais vous n'aurez d'accès à la BDD.
+
+Et c'est bien ce que j'avais compris, on s'était mal compris à l'époque sur la notion d'accès aux données, faut dire je m'explique pas toujours bien.
+
+--- #37 · msg612439 · Mer 10 Déc 2008, 13:26 · pinky3022 (Shaolanom)
+pour répondre a l'interrogation concernant la cabane des troqueurs et le fait qu'on a pas forcément envie de voir son stock affiché tel quel parce qu'on veut garder des ressources, c'est la que mon site entre en jeu, puisqu'il permet d'une part de calculer son besoin réel en ressources en fonction de tous les objectifs qu'on s'est fixés, et d'autre part de définir quelle part de notre stock de ressources on veut garder indisponibles au troc.
+
+Dans l'idéal avec une méthode de récupération directe des stocks, la démarche devient la suivante : on définit sur mon site nos objectifs et ce qu'on compte garder en stock, on clique sur un bouton, les infos sont envoyées a la cabane des troqueurs. Simple et efficace, les fiches de troc sont mises a jour en un clin d'œil et avec fidélité par rapport a tous nos impératifs.
+
+--- #38 · msg612466 · Mer 10 Déc 2008, 13:56 · zazaboum (Inahoderi)
+Et si on ne s'est pas fixé d'objectif perso et qu'on ne veut pas tout afficher en troc ?
+
+--- #39 · msg612507 · Mer 10 Déc 2008, 15:13 · pinky3022 (Shaolanom)
+ben tu remplis juste le formulaire ou tu dois indiquer combien de ressources tu veux garder hors troc, et tu mets rien dans tes objectifs perso. Ni campement, ni quête, ni objet, ni objectifs de niveau. Et voila, tu as ta fiche de troc comme tu la désire...
+
+--- #40 · msg612684 · Mer 10 Déc 2008, 18:12 · Mac Gyver 9 (Shaolanom)
+[Citation de: Roen le Mer 10 Déc 2008, 10:09]
+
+> Evidement l'idée n'était pas de mettre directement tout à visu de tout le monde, mais tu peux me croire, laisser l'utilisateur entrer tout, ou lui proposer son stock préécrit où il n'a plus qu'à choisir le montant à proposer au troc (et en cadeau madame, pour le même prix je vous met, non pas 1 mais 2 boutons +1000,+5000 pour encore moins toucher le clavier) en terme de confort d'utilisation c'est incomparable. Comme dit le MOTO de Google "simplicity is powerfull".
+
+le manuelement, c'est la situation actuel et certain voudrons peut-etre laisser une valeur fixe quelque soit le stock...sinon, c'est vrai qu'en fonction du stok, et des objectifs (stock à avoir ou stock voulu), le choix des colonnes est evident et moi, je fais ma fiche de troc et mes taux en conséquence...là, je fais tout bien une fois et puis c'est fini...en plus avec tout les troc que j'ai, certaine ressource parte tellement vite que j'ai pas le temps de m'en rendre compte...là plus de problème, dés que ca part trop vite, les pris monte et après on en donne plus jusque quand on en récupère...c'est le must pour les fournisseurs...un stock auto régulé...
+
+[]
+
+> Rien a voir mais tu as déjà pensé à envoyer des mails (sur activation volontaire des mailé) quand un ami change ses besoin/offres ? Avec le nouveau système limitant le nombre d'amis, ça serait moins lourd qu'à l'époque ou j'avais plus de 1000 amis.
+
+Avant je faisais mes liste d'amis avec différente donnée (ile, campement, cabane forum, étoile, troc recu, message recu)...ainsi, je pouvais envoyer des message à tous ceux concerné pour leur demander de s'inscrire à la cabane, changer les étoiles, en supprimer par exemple...je ne m'occupais pas des ressources...
+Comme j'approche les 300, il va falloir refaire les liste...et récupérer plus facilement les données ne serai pas du luxe car là, c'est vraiment la galère...
+
+[]
+
+> Ma méthode c'est de toujours de chercher, avant de décider quand récupérer, quand on aura besoin, tu peux donc oublier la lourdeur de tout les X heures en actualisant:
+> -Quand l'utilisateur se connecte
+> -Quand un autre utilisateur visite sa fiche fiche (ou a besoin des infos de sa fiche comme quand on veut trouver tout les trocs possible parmi ses amis).
+
+Si on fais une recherche par ile, il faut analiser toute les fiches de l'ile, les mettre à jour à ce moment là risquerait d'être un peu trop lourd
+Evidement, on pourrait les mettre à jours quand le serveur 650 km et de la cabane (surtout en temps de ruines) est moins chargé...
+
+[]
+
+> Si personne visite ma ficher pendant 15 jours alors que je me connecte tout les jours, inutile de charger les cron en récupérant mes données en permanence.
+
+On aimerais quand même bien pouvoir voir ce que montre sa fiche pour la corriger...si on a personne, c'est qu'elle est peut-etre mal faite...
+
+--- #41 · msg613297 · Jeu 11 Déc 2008, 16:54 · mmettvabien
+[Citation de: YaPaDeSouci le Mar 09 Déc 2008, 11:49]
+
+> Bonjour à tous,
+
+> Pour faire simple, l'idée est d'appeler une certaine url avec par exemple l'id d'un survivant pour automatiquement récupérer les données le concernant comme sa liste d'amis, ses objectifs, son inventaire, son tableau de chasse etc... au format XML. Libre à vous ensuite d'exploiter ces données pour vos sites web personnels.
+
+> Il serait ainsi possible de créer une sorte de facebook où à partir de votre compte vous pourriez naviguer d'amis en amis pour voir leurs équipements, inventaires et tableau de chasse etc... Libre à vous également de pourquoi pas ajouter des systèmes de messagerie interne ou même d'amitié à vos sites afin de pouvoir rencontrer de nouvelles personnes en dehors du jeu etc...
+
+> Si vous avez besoin d'explications complémentaires je reste disponible.
+
+> Vous en pensez quoi?
+
+je pensais que le jeu devais garder ces mystères... j'ai bien vu qu'il y avait de la relâche côté censure! mais quid de la politique on doit tout découvrir bidouilles, livres.....
+sinon mon humble à part ce questionnement c'est que ça peut être sympa pour les gens qui veulent échanger sur tous ces thèmes!
+
+--- #42 · msg613345 · Jeu 11 Déc 2008, 17:56 · Triton (Modo dé-masqué)
+ben il est maintenant possible d'avoir accès à toutes ces infos..;que ce soit bien ou pas je vais plus relancer le débat ici. Avec cet outils ça développera de petits programmes rajoutant ou non ces infos sur un profil joueur par exemple. Donc si l'on souhaite garder le mystère on utilisera une version "censurée"...sinon non
+
+--- #43 · msg613479 · Jeu 11 Déc 2008, 21:20 · DianeNet (Mokonahiné - Ex CII Team)
+Ben moi, à part la cabane, je ne me sers que d'un papier et de fiches individuelle. Chaque perso est suivi pour ses obj ou ses projets à construire et les calculs sont faits à la main, y compris les quêtes des ruines. Donc, je m'en servirais pt pas mais c'est une bonne idée pour les accrocs de simplification.
+
+--- #44 · msg613481 · Jeu 11 Déc 2008, 21:23 · valinor (Mu-Karaho)
+Il y a quelques temps, un joueur avait essayé de lancer des concours de chasse. Evidemment, c'était pas gérable vu que le bestiaire individuel n'existe pas.
+
+Maintenant, on pourra s'amuser à faire des ptits concours comme ça.
+
+--- #45 · msg613530 · Jeu 11 Déc 2008, 22:55 · DianeNet (Mokonahiné - Ex CII Team)
+Pourquoi pas ? C'est sympa comme idée !
+
+--- #46 · msg613932 · Ven 12 Déc 2008, 21:16 · Xt-6
+en totu cas a gérer ca va etre un sacré baza
+
+300k file a généré updaté, etc, des acces en plus au serveur,!!! un bon challenge de programmation qui promet d'etre intéressant pour yapa !
+
+Sinon l'arbre du XML et la naviguation dans le DOM vont être un beau bazard aussi !!! enfin cela depend le nombre d'infos partagées !
+
+--- #47 · msg613939 · Ven 12 Déc 2008, 21:26 · zazaboum (Inahoderi)
+Tout ceci dépasse le cadre de mes compétences mais la proposition de YaPa m'intéresse (suis curieuse) et en plus il semble lui-même "pointu" (quoiqu'en disent certaines mauvaises langues). Quand il dit qu'une amélioration va arriver, elle ne tarde jamais.
+
+--- #48 · msg614069 · Sam 13 Déc 2008, 08:59 · Roen (Mokonaka)
+[Citation de: Xt-6 le Ven 12 Déc 2008, 21:16]
+
+> en totu cas a gérer ca va etre un sacré baza
+
+> 300k file a généré updaté, etc, des acces en plus au serveur,!!! un bon challenge de programmation qui promet d'etre intéressant pour yapa !
+
+Euh non faut pas déconner, quand même, il va pas planter le serveur à ce point, les fichiers XML sont générés à la demande (avec éventuellement un petit cache pour pas abuser), si 30000 joueurs l'utilisent, il va pas générer régulièrement 10 fois plus de fichiers pour rien.
+Et si on veut limiter encore plus l'impact, suffit de scinder les infos, un xml pour le stock, un pour les objectifs, un pour les livres, un pour je sais pas quoi encore. En regroupant ce qui peut se regrouper sans trops manger le serveur si possible.
+Si on fait pas ça comme une brute, ça mange pas plus que l'accès au jeu lui même (ça mange même beaucoup moins)
+
+[]
+
+> Sinon l'arbre du XML et la naviguation dans le DOM vont être un beau bazard aussi !!! enfin cela depend le nombre d'infos partagées !
+
+En fait c'est un jeu d'enfant, avec les bonnes classes,une fois le fichier chargé, ça s'appelle comme ça:
+ressource->minérales->fer
+objectif->numéro1->type
+objectif->numéro1->valeur
+C'est tout l'interet du xml quelque soit la quantité d'info c'est plus que facilement accessible.
+
+--- #49 · msg614073 · Sam 13 Déc 2008, 09:13 · zazaboum (Inahoderi)
+Ouah la bête ! Je suis béate. Pssittt, t'as oublié un petit coup de brosse tout en bas à droite.
+
+--- #50 · msg614091 · Sam 13 Déc 2008, 10:51 · valinor (Mu-Karaho)
+YaPas va sûrement galérer pour bien générer les fiches à la demande mais il faut pas que les novices de programmation aient peur du XML.
+
+Ce n'est que du texte très bien structuré.
+
+--- #51 · msg614148 · Sam 13 Déc 2008, 12:54 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+C'est mon stagiaire qui s'en occupe pas moi.
+
+--- #52 · msg614178 · Sam 13 Déc 2008, 13:39 · zazaboum (Inahoderi)
+Passer de la pédale à la pensée ! Sacré avancement !
+
+--- #53 · msg614251 · Sam 13 Déc 2008, 15:31 · Triton (Modo dé-masqué)
+[Citation de: valinor le Sam 13 Déc 2008, 10:51]
+
+> YaPas va sûrement galérer pour bien générer les fiches à la demande mais il faut pas que les novices de programmation aient peur du XML.
+
+> Ce n'est que du texte très bien structuré.
+
+je viendrai m'adresser chez toi quand j'en aura besoin
+
+--- #54 · msg614258 · Sam 13 Déc 2008, 15:37 · valinor (Mu-Karaho)
+Pas de prob.
+
+Perso, je ferais un outil pour les bannières dynamiques, ça, c'est évident. Bon, évidemment, je suis pas graphiste donc ça risque d'être moche vers le début...
+
+--- #55 · msg614262 · Sam 13 Déc 2008, 15:44 · Triton (Modo dé-masqué)
+je te seconderai pour ça
+
+--- #56 · msg614845 · Dim 14 Déc 2008, 23:55 · Xt-6
+[Citation de: valinor le Sam 13 Déc 2008, 10:51]
+
+> YaPas va sûrement galérer pour bien générer les fiches à la demande mais il faut pas que les novices de programmation aient peur du XML.
+
+> Ce n'est que du texte très bien structuré.
+
+Novice non ,mais stagiaire (mais pas ua tarif français) et faisant pas de XML !
+
+Après réfléxion tu as raison, il suffit juste de bien organiser les données.
+
+--- #57 · msg614937 · Lun 15 Déc 2008, 11:14 · Roen (Mokonaka)
+[Citation de: Xt-6 le Dim 14 Déc 2008, 23:55]
+
+> Novice non ,mais stagiaire (mais pas ua tarif français) et faisant pas de XML !
+
+Si tu stagiairise dans le but d'en faire ton métier, je te conseille de faire un peu de XML, ça devient quasiment indispensable, plus ça va, plus c'est le standard des EDI B2B.
+
+Jette un oeil à ça http://fr3.php.net/manual/fr/function.simplexml-load-string.php tu verra c'est loin d'être compliqué.
+
+Un rapide listage des ressource tout pas beau.
+Une fois le xml récupéré via curl ou autre.
+
+$xml = simplexml_load_string($ceQueTuRecupere);
+foreach($xml->ressources as $ressource)
+echo $ressource['type'].' -> '.$ressource['quantite'].'<br/>';
+
+Bien sûr je ne suis pas devin et ne connais pas la structure qu'aura le xml de yapa. Quand il release, la première chose à faire c'est un print_r($xml) pour voir la structure.
+
+--- #58 · msg615055 · Lun 15 Déc 2008, 18:26 · Xt-6
+ou de l'afficher dans un browser
+
+Merci pour la fonction mais pour le moment j'ai pas eu besoin de travailer sur le xml, si ce n'est pour faire des graphiques avec la lib XML/SWF charts.
+
+--- #59 · msg615142 · Lun 15 Déc 2008, 21:45 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+On essaye de faire un XML assez simple pour qu'il soit accessible à tous.
+
+J'espère que les meilleurs d'entre vous viendront aider les moins expérimentés afin de créer une petite communauté autour de ça.
+
+--- #60 · msg615918 · Mer 17 Déc 2008, 15:54 · Kanji tof ou cricris (Melanahnis)
+de la bombe, je sens que la cabane vas encore fumer!
+
+c'est une très bonne ouverture pour les autres sites
+
+Pouvez vous ajouter une balise "date de mise a jour" pour savoir de quand date les infos de la page xml
+
+--- #61 · msg616020 · Mer 17 Déc 2008, 17:04 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+[Citation de: Kanji tof ou cricris le Mer 17 Déc 2008, 15:54]
+
+> Pouvez vous ajouter une balise "date de mise a jour" pour savoir de quand date les infos de la page xml
+
+C'est prévu en effet. Mais pour le moment vous allez devoir faire vos pages avec ces infos là. Le temps nous a un peu manqué!
+
+Perso, j'ai super hâte de voir vos réalisations!
+
+--- #62 · msg616032 · Mer 17 Déc 2008, 17:10 · Roen (Mokonaka)
+[Citation de: YaPaDeSouci le Mer 17 Déc 2008, 17:04]
+
+> Perso, j'ai super hâte de voir vos réalisations!
+
+Ok c'est parti.
+
+Pour les utilisateur de iGoogle, voici un gadget avec vos stats de nowel:
+
+Suivez ce lien
+http://fusion.google.com/add?source=atgs&moduleurl=http%3A//650.xade-fr.com/650NowelGadget.xml
+
+-Cliquez sur "Ajouter à Google"
+-Entrez votre pseudo (facultatif) et surtout votre identifiant.
+
+Et voilà, vous saurez en temps réel qui vous mitraille de boules de neiges.
+
+--- #63 · msg616045 · Mer 17 Déc 2008, 17:19 · Kanji tof ou cricris (Melanahnis)
+Merci YaPaDeSouci, c'est vraiment une super ouverture pour les sites extérieurs
+
+--- #64 · msg616351 · Mer 17 Déc 2008, 21:41 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+Pour discuter de l'outil proposé par Roen : [Outil - Nowel] Gadget iGoogle [http://forum.650km.com/index.php?topic=48102.0]
+
+--- #65 · msg618425 · Dim 21 Déc 2008, 22:19 · symbiont
+[Citation de: Triton le Mar 09 Déc 2008, 12:21]
+
+> bon...va falloir que j'étudie un peu l'xml moi
+
+Je vais m'y mettre tres serieusement .... aussi !!!
+
+Merci YPDS
+
+--- #66 · msg618967 · Mar 23 Déc 2008, 09:15 · Roen (Mokonaka)
+[Citation de: symbiont le Dim 21 Déc 2008, 22:19]
+
+> [Citation de: Triton le Mar 09 Déc 2008, 12:21]
+
+> > bon...va falloir que j'étudie un peu l'xml moi
+
+> Je vais m'y mettre tres serieusement .... aussi !!!
+
+> Merci YPDS
+
+Vous allez pas avoir de mal, c'est simplissime.
+
+Voila ma récup des boules de nowel ($html etant le flux XML que me renvoi 650km)
+
+//recup xml
+$xml = simplexml_load_string($html);
+//recup cibles
+foreach($xml->data->survivant->nowel->listeCibles->cible as $c)
+$stat[(string)$c['nom']]['cible'] = intval($c[0]);
+//recup attaquants
+foreach($xml->data->survivant->nowel->listeAttaquants->attaquant as $a)
+$stat[(string)$a['nom']]['att'] = intval($a[0]);
+
+--- #67 · msg619056 · Mar 23 Déc 2008, 12:25 · Triton (Modo dé-masqué)
+bon...ça reste quand même encore un peu brumeux
+donc tu passe tout en string...donc en gros tu copie juste les données du xml pour les mettre en ordre c'est ça?
+
+--- #68 · msg619064 · Mar 23 Déc 2008, 12:33 · caCtus (Famous Shaolanana)
+Bah t'as tout un tas de données à "découper" et trier selon quoi qui correspond à quoi et quoi qui t'intéresse ouaip.
+
+'fin ça m'a l'air d'être ça, je connaissais pas le xml. ^^ A première vue ça n'a pas l'air si compliqué...
+
+--- #69 · msg619069 · Mar 23 Déc 2008, 12:38 · Triton (Modo dé-masqué)
+non mais le truc c'est qu'il découpe selon ce qu'on envoit et ce qu'on reçoit (là ça va)...mais il découpe pas la valeur (par exemple le nombre de boule reçues) du nom du joueur (la personne qui vous envoi ces boules). non?
+
+--- #70 · msg619095 · Mar 23 Déc 2008, 13:23 · denis07
+[Citation de: Roen le Mer 17 Déc 2008, 17:10]
+
+> [Citation de: YaPaDeSouci le Mer 17 Déc 2008, 17:04]
+
+> > Perso, j'ai super hâte de voir vos réalisations!
+
+> Ok c'est parti.
+
+> Pour les utilisateur de iGoogle, voici un gadget avec vos stats de nowel:
+
+> Suivez ce lien
+> http://fusion.google.com/add?source=atgs&moduleurl=http%3A//650.xade-fr.com/650NowelGadget.xml
+
+> -Cliquez sur "Ajouter à Google"
+> -Entrez votre pseudo (facultatif) et surtout votre identifiant.
+
+> Et voilà, vous saurez en temps réel qui vous mitraille de boules de neiges.
+
+salut j'ai essayer d'aller sur la page ji arive mai il me demande mon id jfaut t'il m'inscrir a google ? ou c'est id de mon jeu ?
+merci
+
+--- #71 · msg619105 · Mar 23 Déc 2008, 13:45 · Roen (Mokonaka)
+[Citation de: denis07 le Mar 23 Déc 2008, 13:23]
+
+> salut j'ai essayer d'aller sur la page ji arive mai il me demande mon id jfaut t'il m'inscrir a google ? ou c'est id de mon jeu ?
+> merci
+
+L'identifiant du jeu que tu trouve sur la page profil.
+
+--- #72 · msg620583 · Sam 27 Déc 2008, 00:41 · Xt-6
+salut,
+
+j'aurais une question par rappport a la génération du XML coté serveur :
+
+les fichiers sont réels ou ce ne sont que des flux ? et comment vous les générer ?
+
+Merci de m'éclairer, meme si cela n'a pas un rapport direct avec le topic, connaitre comment un site a forte contrainte fait m'intéresserais bcp pour un projet un peu identique (gmap)
+
+--- #73 · msg620647 · Sam 27 Déc 2008, 11:36 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+[Citation de: Xt-6 le Sam 27 Déc 2008, 00:41]
+
+> salut,
+
+> j'aurais une question par rappport a la génération du XML coté serveur :
+
+> les fichiers sont réels ou ce ne sont que des flux ? et comment vous les générer ?
+
+> Merci de m'éclairer, meme si cela n'a pas un rapport direct avec le topic, connaitre comment un site a forte contrainte fait m'intéresserais bcp pour un projet un peu identique (gmap)
+
+Il n'y a pas de fichier de générer pour le moment. Une requête est envoyée à la base de données pour récupérer les informations que l'on souhaite. Ensuite on met en forme cette requête dans un balisage XML que nous avons nous même défini.
+
+Le plus long à générer ce n'est pas le flux en lui même mais la requête et encore. Or elle est mise dans un cache mémoire pour une heure. Cela signifie que durant une heure elle n'est effectivement effectuée qu'une fois.
+
+Ceci limite grandement l'impact sur le serveur.
+
+--- #100 · msg622887 · Ven 02 Jan 2009, 13:29 · Triton (Naufragé esseulé)
+yeaaaah! (oui c'était ça ma réponse )
+
+--- #101 · msg622888 · Ven 02 Jan 2009, 13:30 · Marsue (Modératrice)
+Ça pourrait être très sympa en effet !
+
+Par contre est-ce que les joueurs prendront le temps en plus des objectifs, quêtes/ruines, de faire ces défis, ça je ne peux pas dire...
+
+C'est à tenter je dirais !
+
+Edit : ou alors même si ce n'est pas par défi, ça pourrait être intéressant un classement aussi, celui qui a tué le plus de renard, le plus de grizzly, etc... ça donnerait peut-être envie à certains d'aller chasser une bestiole rien que pour se voir dans le top 5 !
+
+--- #102 · msg622897 · Ven 02 Jan 2009, 13:39 · smach34 (Inahoori)
+Super initiative j'adore.. J'avoue qu'en ce moment je me mange le cerveau avec le php et les BDD et j'ai jamais touché au XML mais ca donne envie
+
+Mais pour ceux qui veulent des tutorial pour coder je vous donne le site par excellence :
+
+- Le site du Zero [http://www.siteduzero.com/]
+
+- HTML / CSS [http://www.siteduzero.com/tutoriel-3-13666-apprenez-a-creer-votre-site-web.html]
+
+- PHP [http://www.siteduzero.com/tutoriel-3-14668-un-site-dynamique-avec-php.html]
+
+- LE XML [http://www.siteduzero.com/tutoriel-3-34847-le-xml.html]
+
+Et pour finir un editeur de texte tres sympa et utilisé également par YAPADESOUCI : Notepad++ [http://notepad-plus.sourceforge.net/fr/site.htm]
+
+Tous a vos clavierrs
+
+--- #103 · msg622915 · Ven 02 Jan 2009, 13:51 · valinor (Mu-Karaho)
+C'est vrai qu'un classement général peut être bien sympa même si cela peut être consommateur de ressources pour Omegames (il faut choper plusieurs milliers de ressources à chaque fois).
+
+Sinon, petite question à YaPas. Est ce que cela sera possible d'aviur un XML global avec les données de tout le monde car je suppose que http://www.650km.com/xml/request.xml ne marchera pas, il faudra indiquer forcément un ID de joueur.
+
+--- #104 · msg622929 · Ven 02 Jan 2009, 14:05 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Pas de données globales pour tous les joueurs.
+
+Désolé.
+
+Et en effet, il faudra indiquer un ID.
+
+--- #105 · msg622938 · Ven 02 Jan 2009, 14:17 · El Pompistador (Développeur Java)
+[]
+
+> En fait, je pensais plutôt créer un ptit jeu de défi de chasseurs.
+
+> Exemple, Triton parie à Marsue qu'il est capable de tuer plus de renards qu'elle en 48h. Le site permettrait de gérer des défis entre joueurs.
+
+> Vous en pensez quoi ?
+
+excellente idée !
+
+Sinon valinor, si don doit charger toute la base dans un seul fichier, ca va exploser
+
+--- #106 · msg623001 · Ven 02 Jan 2009, 15:27 · Mac Gyver 9 (Shaolanom)
+les données de tout le monde serai en effet très lourd...peut-etre une partie seulement, ceux qui s'inscrivent à une liste de chasseur et on limite le nombre pour avoir un fichier raisonnable...
+
+--- #107 · msg623007 · Ven 02 Jan 2009, 15:36 · valinor (Mu-Karaho)
+Ben, c'est vrai que si on veut afficher le classement des chasseurs, même en lançant un cron toutes les 24h, ça va faire très mal tout de même.
+
+--- #108 · msg623009 · Ven 02 Jan 2009, 15:42 · Marsue (Modératrice)
+Moi et mes idées à la c** ^^
+
+--- #109 · msg623011 · Ven 02 Jan 2009, 15:43 · valinor (Mu-Karaho)
+[Citation de: Marsue le Ven 02 Jan 2009, 15:42]
+
+> Moi et mes idées à la c** ^^
+
+Ben dis toi que tu n'es pas la seule à vouloir savoir qui est le plus gros chasseur de tigres du jeu.
+
+--- #110 · msg623016 · Ven 02 Jan 2009, 15:51 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+On sortira surement un jour des flux de ce genre. Donc ne vous prenez pas trop la tête non plus.
+
+--- #111 · msg623130 · Ven 02 Jan 2009, 19:34 · pinky3022 (Shaolanom)
+sympa comme idée
+
+(ici se trouvait un joli trésor mais il a été volé)
+
+--- #112 · msg624372 · Lun 05 Jan 2009, 16:58 · Mac Gyver 9 (Shaolanom)
+heu il y a aussi un bug avec le campement...tantot, il était en B4 et maintenant, il est en B1 dans le XML...
+
+PS : mon campement est en B5...
+
+--- #113 · msg624375 · Lun 05 Jan 2009, 17:01 · valinor (Mu-Karaho)
+Effectivement, le camp plante pour moi également.
+
+--- #114 · msg643827 · Lun 02 Fév 2009, 17:29 · Kanji tof ou cricris (Melanahnis)
+salut les adeptes du flux, nous somme toujours en version 0.9.1.1 !
+alors je viens aux nouvelle, la cabane et prête pour rapatrier les listes d'amis. une petite date pour la 9.1.2
+
+--- #115 · msg644267 · Mar 03 Fév 2009, 10:02 · El Pompistador (Développeur Java)
+[Citation de: kanji]
+
+> alors je viens aux nouvelle, la cabane et prête pour rapatrier les listes d'amis.
+
+Bravo !
+
+[Citation de: kanji]
+
+> une petite date pour la 9.1.2
+
+Fin de semaine .
+
+--- #116 · msg644292 · Mar 03 Fév 2009, 10:55 · Mac Gyver 9 (Shaolanom)
+ah génial, exelente nouvelle...
+
+Apres, il ne manqueras plus que les ressources et les objectifs...
+
+--- #117 · msg644306 · Mar 03 Fév 2009, 11:30 · Kanji tof ou cricris (Melanahnis)
+cool, merci pour la news
+
+--- #118 · msg644766 · Mar 03 Fév 2009, 22:09 · lc5 (Phi-Karaho)
+sympa le topo chasse!!!
+
+--- #119 · msg645018 · Mer 04 Fév 2009, 13:13 · Koveras (Shaolanom)
+Bonjour,
+
+avec le flux XML de 650km, j'ai tenté de bidouiller quelque chose pour m'amuser et bien sûr ça ne marche pas du tout!!!
+
+Voilà : j'utilise Macromedia Flash Professional 8 (version test).
+J'ai testé quelques scripts avec des fichier .xml que j'avais créés, ça marche sans problème (du moins il y a écrit à la sortie ce que je veux).
+Par contre, dès que je passe au sérieux avec le xml de 650km, plus rien ne fonctionne!
+
+Le script en ActionScript 2.0
+
+[]
+
+> myXML = new XML()
+> myXML.ignoreWhite = true;
+> myXML.load("http://www.650km.com/xml/request.xml?type=all&id=10966");
+
+> myXML.onLoad = function(reussite) {
+> if (reussite) {
+> trace ("Chargement : "+myXML.getBytesLoaded()+"/"+myXML.getBytesTotal());
+> trace ("________________________________________________________");
+> trace ("");
+> trace (myXML);
+
+> }
+> }
+
+Et là, j'obtiens :
+
+[]
+
+> Chargement : 237/237
+> ________________________________________________________
+
+> <?xml version="1.0" encoding="ISO-8859-1"?><kilometres><header language="fr" link="www.650km.com [http://www.650km.com]" imagesUrl="http://media.650km.com/media/7/data/" version="0.9.1.1" /><data><error code="UNKNOWN_REQUEST_TYPE" /></data></kilometres>
+
+En fait j'ai des gros doutes quant à la ligne :
+
+[]
+
+> myXML.load("http://www.650km.com/xml/request.xml?type=all&id=10966");
+
+mais je ne comprend pas pourquoi ça ne serait pas correct.
+
+Y a-t-il quelqu'un pour m'aider?
+Soyez indulgent, je débute...
+
+--- #120 · msg645191 · Mer 04 Fév 2009, 17:27 · Kanji tof ou cricris (Melanahnis)
+cette requette n'est pas encore active il faut utiliser pour le moment :
+
+http://www.650km.com/xml/request.xml?id=10966
+
+bon code
+
+--- #121 · msg645194 · Mer 04 Fév 2009, 17:28 · Koveras (Shaolanom)
+en effet ça marche!!!
+
+merci beaucoup
+
+--- #122 · msg645230 · Mer 04 Fév 2009, 18:21 · Triton (Naufragé esseulé)
+mhhh donc on peut utiliser du action script pour acquérir les données...intéressant
+reste plus qu'à comprendre
+
+c'est tout ton code ça? où juste un morceau Koveras?
+j'ai surtout un problème avec ""+myXML.getBytesLoaded()+"/"+myXML.getBytesTotal()" ... "getBytesLoaded" c'est une fonction d'action script? elle fait quoi?
+
+--- #123 · msg645283 · Mer 04 Fév 2009, 19:12 · Koveras (Shaolanom)
+je débute juste dans l'ActionScript.
+
+Mon but était de voir si on pouvait récuperer le .xml de 650km. Si oui, il faut développer (beaucoup) le code pour que les données soient joliment présentées (pas le plus dur!)
+
+Comme au début vraiment rien ne fonctionnait, j'ai utilisé la ligne
+
+[]
+
+> trace ("Chargement : "+myXML.getBytesLoaded()+"/"+myXML.getBytesTotal())
+
+Elle permet de voir la taille du .xml chargé (getBytesTotal()) et si tout le fichier a été chargé (getBytesLoaded()). C'est juste pour véréfier qu'il se passe quelque chose.
+
+Mais il y a un nouveau problème :
+la requette http://www.650km.com/xml/request.xml?id=10966 me permet d'afficher tout le .xml si j'utilise mon navigateur (firefox).
+Par contre, dans le code, si j'utilise la ligne
+
+[]
+
+> trace (myXML)
+
+je n'obtient à la sortie que:
+
+[]
+
+> <?xml version="1.0" encoding="ISO-8859-1"?><kilometres><header language="fr" link="www.650km.com [http://www.650km.com]" imagesUrl="http://media.650km.com/media/7/data/" version="0.9.1.1" /><data /></kilometres>
+
+La balise paire <data>...</data> sous firefox se transforme en balise seule <data /> et donc je ne peux pas voir le contenu!
+
+Une seule question : pourquoi?
+
+--- #124 · msg645289 · Mer 04 Fév 2009, 19:20 · Triton (Naufragé esseulé)
+ah oki...me disait aussi que je voyais comme ça pouvait récupérer une info du fichier.
+
+bon ben bonne chance, je suivrai de près
+
+--- #125 · msg645293 · Mer 04 Fév 2009, 19:27 · Koveras (Shaolanom)
+le problème, c'est que normalement ça peut!!
+
+En créer un .xml très simple enregistré sur mon PC et en codant "myXML.load("test.xml")" et bien j'obtiens pour "trace (myXML)" le test.xml complet. Peut-être une histoire de droit d'accès?
+
+Je ne comprends rien
+
+--- #126 · msg645908 · Jeu 05 Fév 2009, 20:17 · Koveras (Shaolanom)
+Bonsoir,
+
+du grand nouveau pour mon problème!
+Après un certain temps à bidouiller au hasard, j'ai tenté d'afficher le .xml d'un autre compte (j'aurai dû essayer dès le début!!! )et, ô surprise, tout apparait comme par magie. En regardant de plus près, je vois qu'il manque des lignes du code et enfin l'origine (mais par la solution) du problème:
+
+disease="Fièvre" se transforme en disease="Fi�e" à la sortie du code!
+
+Et voilà, l'ActionScript n'arrive pas à prendre en compte les caractères spéciaux donc il stoppe la machine...
+Avec le compte Koveras, on trouve dans le .xml " disease="Diarrhée" " et il ne le supporte pas donc il arrête la lecture du .xml.
+
+Donc nouveau problème : comment lui faire lire les caractère spéciaux?
+
+--- #127 · msg646032 · Jeu 05 Fév 2009, 21:53 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+A priori, il s'agit d'un problème d'encodage... Le fichier xml est en ISO-8859-1, et je pense que Flash attend de l'UTF-8.
+Je n'ai pas Flash installer sur ma machine pour tester, mais tu dois pouvoir faire des recherches dans ce sens pour trouver une solution.
+
+--- #128 · msg646147 · Jeu 05 Fév 2009, 23:18 · Triton (Naufragé esseulé)
+mhhh évidemment...vu sous cet angle (woaw Kooki elle parle pas souvent, mais quand elle lâche des infos faut s'accrocher )
+
+et c'est fixe le système d'encodage ou c'est paramétrable?
+
+--- #129 · msg646160 · Jeu 05 Fév 2009, 23:43 · Kooki (Co-Organisatrice des Shaol' Fiestas)
+C'est paramétrable, tout dépend comment la personne qui émet le fichier xml décide de l'encoder...
+
+En l'occurrence, c'est noté dans l'entête du fichier :
+
+<?xml version="1.0" encoding="ISO-8859-1"?>
+Quelques infos sur les jeux de caractères ici par exemple :
+http://fr.wikipedia.org/wiki/Codage_des_caract%C3%A8res
+http://openweb.eu.org/articles/jeux_caracteres
+
+--- #130 · msg646170 · Ven 06 Fév 2009, 00:11 · valinor (Mu-Karaho)
+Il existe une fonction php ut8_encode donc je suppose qu'elle doit exister en pas mal d'autres langages également.
+
+--- #131 · msg646386 · Ven 06 Fév 2009, 17:31 · YaPaDeSouci (Coupaing-collègue de PhilouZ)
+Les nouveaux flux sont actifs.
+
+--- #250 · msg420847 · Lun 17 Mar 2008, 11:19 · tigroo (Mokonaka)
+Bonjour tout le monde,
+
+Je recherche 1 ou 2 personnes sachant très bien manier Excel afin de poursuivre et perfectionner l'outil que j'ai créé. Mes connaissances étant limitées (j'ai appris tout seul jusque là) ce serait dommage de tout abandonner car apparemment quelques personnes l'utilise (609 téléchargements pour la version Beta2).
+
+Le but étant d'appliquer les différentes idées proposées (déduction de stock, campement etc) dans le logiciel, corriger les bugs (clic imprécis sur les icônes de campement) et faire de ce générateur un outil utilisable pour tous (Mêmes couleurs, fonctions, macros...)
+
+Voilà l'appel est lancé! Contactez-moi par MP ou par mail ([e-mail masqué] [mailto:[e-mail masqué]] ou [e-mail masqué] [mailto:[e-mail masqué]])
+
+Merci
+
+--- #251 · msg439588 · Dim 06 Avr 2008, 13:47 · prissou01 (Shaolanana)
+[Citation de: prissou01 le Dim 09 Mar 2008, 16:00]
+
+> en tout cas c'est super bien fait
+> moi j'adore
+> mais pour modifier les ***** il faut enlever une protection et pour sa il faut un mot de passe si j'ai tout compris...on fait comment alors ?
+> dsl mais suis pas tres douée
+
+est ce que quelqu'un pourrait me renseigner car le regarder c'est bien mais j'aimerai pourvoir m'en servir
+
+[Citation de: tigroo le Lun 17 Mar 2008, 11:19]
+
+> (609 téléchargements pour la version Beta2).
+
+mais 608 sachant comment il marche
+
+--- #252 · msg440094 · Lun 07 Avr 2008, 00:02 · clo (Inahoderi)
+
+
+--- #253 · msg454074 · Lun 21 Avr 2008, 13:10 · Manon2201 (Inahoderi)
+Il a l'air super ce logiciel ! Je l'ai téléchargé mais il s'ouvre avec quoi
+
+--- #254 · msg454139 · Lun 21 Avr 2008, 14:07 · caCtus (Famous Shaolanana)
+Tu peux l'ouvrir avec Microsoft Office Excel ou Open Office Calc (et peut-être d'autres logiciels de tableur), seulement avec ce dernier certaines fonctions ne vont pas (mais pour le principal tout roule).
+
+--- #255 · msg454361 · Lun 21 Avr 2008, 18:19 · Manon2201 (Inahoderi)
+Oh pas de chance, mon tableur ( tableur microsoft works ) ne veut pas l'ouvrir. Je suis sous Vista et c'est le seul tableur fourni. J'avais Office Excel en CD mais Vista ne veut pas le reconnaitre et donc pas d'installation possible ... Tant pis ..;
+
+--- #256 · msg454773 · Lun 21 Avr 2008, 22:49 · caCtus (Famous Shaolanana)
+Open Office est téléchargeable gratuitement et légalement sur le net, si tu veux. C'est un bon équivalent de Microsoft Office à mon goût.
+
+--- #257 · msg454818 · Lun 21 Avr 2008, 23:16 · Orq64 (Inahoori)
+Désolé de ne pas partager ton point de vue.
+A mon avis, OpenOffice est encore loin d'être l'équivalent de Microsoft Office.
+Au boulot, on nous a "imposé" OpenOffice, pour des raisons financières seulement.
+J'ai la chance d'avoir pu conserver Excel (pas Word hélas), je ne me prive pas de l'utiliser.
+
+--- #258 · msg457215 · Mer 23 Avr 2008, 23:58 · rapadonf (Major Geek)
+dépoissonnage
+
+--- #259 · msg460965 · Lun 28 Avr 2008, 14:06 · dabeguma
+Salut,
+
+Génial ce générateur. Par contre le surplus de ressources ne s'affiche pas, j'ai 0 partout. Pourquoi ?
+
+--- #260 · msg461786 · Mar 29 Avr 2008, 13:33 · caCtus (Famous Shaolanana)
+Parce que ça ne fonctionne pas, tout simplement.
+
+Tigroo avait prévu de l'ajouter, mais il n'a pas le temps actuellement de bosser dessus.
+
+--- #261 · msg468047 · Jeu 08 Mai 2008, 10:58 · ellena
+vous allez surement me trouver nule mes je narrive pas a l'ouvrir , et je ne s'est pas avec quoi ,
+quelqu'un peux me venir en aide SVP
+
+--- #262 · msg468048 · Jeu 08 Mai 2008, 10:58 · valinor (Mu-Karaho)
+Cela s'ouvre avec Microsoft Excel
+
+OpenOffice.org est à déconseiller (du moins pour ce fichier).
+
+--- #263 · msg468052 · Jeu 08 Mai 2008, 11:12 · ellena
+merci je vais esseyer
+
+quelque minute plus tard ...
+
+j'ai réussi a l'ouvrir merci
+
+--- #264 · msg468074 · Jeu 08 Mai 2008, 11:45 · ellena
+sa ne marche pas , seul les lien marche . je ne peux écrire nul par ...
+
+--- #265 · msg468075 · Jeu 08 Mai 2008, 11:48 · caCtus (Famous Shaolanana)
+Tu utilises quoi pour l'ouvrir? Excel? (Effectivement je me rends compte que j'ai conseillé OpenOffice ici, mais j'avais oublié que c'est le bordel avec ce fichier... Pénibles ces histoires de compatibilité. )
+
+Ca te donne une raison pour laquelle tu ne pourrais pas écrire?
+
+--- #266 · msg468094 · Jeu 08 Mai 2008, 12:23 · ellena
+je clique mais sa ne marche pas rien ne safiche et oui s'est excel que j'utilise
+
+--- #267 · msg468769 · Ven 09 Mai 2008, 15:46 · prissou01 (Shaolanana)
+est-ce que sa te mets : cette feuille est protégée avec la commande protection du menu outil
+1.......
+2.......etc ?
+
+moi sa me mets sa, j'ai suivi les indications et ils me disent qu'il faut un mot de passe
+
+--- #268 · msg468772 · Ven 09 Mai 2008, 15:58 · caCtus (Famous Shaolanana)
+J'ai retrouvé quelques infos dans le topic.
+
+[Citation de: joyre le Dim 30 Déc 2007, 22:24]
+
+> Personnellement, j'ai réussi à m'en servir sous OOo, il m'a simplement dit que toutes les cellules étaient verouillés, alors outils >> protection >> feuille et il m'a même pas demandé de mot de passe.
+> Et maintenant, je peux tout modifier ! Trop bien
+
+[Citation de: tigroo le Sam 05 Jan 2008, 13:01]
+
+> Pour vous faciliter la vie:
+
+> MdP des feuilles: tiggergr
+> Mdp Base de données: base
+
+> Voilà, c'est plus pratique En tout elle a l'air de vous plaire davantage, c'est cool
+
+--- #269 · msg468796 · Ven 09 Mai 2008, 16:59 · prissou01 (Shaolanana)
+je doit etre vraiment blonde j'ai essayé le code mais sa marche pas
+
+--- #270 · msg468967 · Ven 09 Mai 2008, 21:15 · ellena
+non sa ne maffiche rien , pas de message du tout ...
+
+--- #271 · msg480449 · Dim 25 Mai 2008, 04:21 · emma64
+Ca marche pas top top... quelle est la version d'excel avec lequel le prog a été fait? Si c'est sur la dernière pour éviter les soucis de bug il faudrait peut être l'enregistrer en mode compatibilité 07/2000 etc...
+
+--- #272 · msg480529 · Dim 25 Mai 2008, 11:26 · caCtus (Famous Shaolanana)
+Il me semble que c'est compatible 2003.
+
+--- #273 · msg481428 · Lun 26 Mai 2008, 16:18 · j-fi (Melanahnis)
+Je l'utilise avec une version 2000 sans aucun problème...
+
+--- #274 · msg484285 · Jeu 29 Mai 2008, 12:37 · hmarie (Inahoderi)
+Bonjour, bonjour,
+Est-ce que par hasard, ce générateur ne fonctionnerait pas avec Open Office ?
+J'ai une méchante erreur ...
+
+--- #275 · msg484374 · Jeu 29 Mai 2008, 13:50 · valinor (Mu-Karaho)
+Regarde dans les pages précédentes, le problème a déjà été abordé.
+
+--- #276 · msg484489 · Jeu 29 Mai 2008, 15:42 · hmarie (Inahoderi)
+Autant pour moi : Open Office est déconseillé ... Dommage ... Je n'ai pas autre chose ... Tant pis pour moi !
+
+--- #277 · msg484498 · Jeu 29 Mai 2008, 15:50 · valinor (Mu-Karaho)
+Utilise cette visionneuse, tu pourras garder openoffice.org et pouvoir utiliser le fichier (enfin j'espère).
+
+http://www.epsigon.fr/informatique/ressource/telechargement/excel-viewer.html
+
+--- #278 · msg484572 · Jeu 29 Mai 2008, 17:03 · hmarie (Inahoderi)
+Merci à toi valinor.
+J'essaye et je vous tiens au courant.
+
+--- #279 · msg485175 · Ven 30 Mai 2008, 10:16 · hmarie (Inahoderi)
+Comme promis donc j'ai essayé. Ca ne fonctionne pas ... Pourquoi ? Il s'agit d'une visionneuse et donc on ne peut pas modifier le fichier. Impossible de rentrer les évolutions déjà effectuées et donc de compléter les objectifs. Dommage ! C'était une bonne idée ...
+A+
+
+--- #280 · msg527975 · Mer 23 Jui 2008, 09:53 · tigroo (Mokonaka)
+Etant pris par le temps et n'ayant que des connaissances limitées sur Excel, je recherche quelqu'un qui pourrait reprendre le flambeau et développer le générateur de ressources.
+
+Bien sûr, une ou plusieurs personnes. J'ai déjà eu des mails pour de l'aide, mais là il s'agirait de reprendre en main la chose car mine de rien, il a été téléchargé près de 850 fois et beaucoup de personnes l'utilisent pour gérer leurs objectifs et autres!
+
+Il faut bien se mettre en tête que ce genre de logiciel se met à jour tous les mois tellement les nouveautés sont fréquentes (ressources etc). Je resterais également dans le projet pour donner des renseignements sur l'ancienne version mais aussi contribuer à la base de données (nombres de ressources, objets...)
+
+Voilà, si il y a des volontaires qui sentent capables d'entreprendre un beau projet
+
+--- #281 · msg540668 · Dim 17 Aoû 2008, 12:23 · narotte28 (Inahoderi)
+Salut à tous et tout d'abord merci à Tigroo pour ce super programme!!!!
+
+J'ai juste une petite question d'ordre pratique.
+Faut-il réécrire à la fois dans la base de donnée ET dans le générateur les noms complets, ou cela est censée se faire automatiquement dans les deux une fois qu'on l'écrit dans un seul?
+
+J'espère que je me fais bien comprendre !!
+
+Bisous à tous et bonne continuation pour le site, il est super!!!!!!!
+
+--- #282 · msg540868 · Lun 18 Aoû 2008, 01:33 · trundorn (Melanahnis)
+[Citation de: narotte28 le Dim 17 Aoû 2008, 12:23]
+
+> Salut à tous et tout d'abord merci à Tigroo pour ce super programme!!!!
+
+> J'ai juste une petite question d'ordre pratique.
+> Faut-il réécrire à la fois dans la base de donnée ET dans le générateur les noms complets, ou cela est censée se faire automatiquement dans les deux une fois qu'on l'écrit dans un seul?
+
+> J'espère que je me fais bien comprendre !!
+
+> Bisous à tous et bonne continuation pour le site, il est super!!!!!!!
+
+apres avoir vérifié les différentes cellules dont tu parles narotte28, je peut te confirmer qu'il faut (pour le moment) réécrire les noms sur les deux feuilles, aucun lien pour une mise à jour automatisée n'étant présent, mais c'est très simple et très rapide à mettre en place !
+si tu souhaites plus d'infos, MP
+
+PS : un super boulot de présentation et de calcul Tigroo & Miaoune, bravo à vous !

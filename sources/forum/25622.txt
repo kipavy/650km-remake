@@ -1,0 +1,361 @@
+# [débat] des objectifs dépendant de nous?
+
+forum: Le site du crash
+source: http://forum.650km.com/index.php?topic=25622.0
+messages: 66 (captures lues : 5)
+
+--- #0 · msg385379 · Mar 29 Jan 2008, 22:28 · larm229 (Mu-Karaho - Averti 1 fois pour flood)
+n'ayant jamais pu voir la réponse aprés mes quelques recherches j'en profite pour le demander ici. si cela déplait a certain alors ce topic sera vite fermé et je ni vois la aucun soucis j'aimerais juste savoir si un objetif pouvait dépendre de nos ressources...
+c'est a dire que si tous les objectifs 50 par exemple sont les meme? ou s'il fluctue avec nos ressources...
+quelqu'un quia 1000 fuilles en aura t'il autant a recherché que quelqu'un qui en a 2000?
+merci beaucoup de votre réponse
+
+--- #1 · msg385386 · Mar 29 Jan 2008, 22:35 · koke (Inahoori)
+les 1o premiers objectifs sont les mêmes puisqu'ils servent de tutoriels de jeu.
+
+Les autres sont complétements aléatoire en fonction de tes livres, tes ressources, etc ...
+
+Ex : si tu as 1ooo de feuilles il se peut que tu en ai a avoir 2ooo pour ton objectif soit 1ooo à ramasser
+Et si tu as 2ooo de feuilles tu peux en avoir 3ooo pour ton objectif soit 1ooo à ramasser !!
+
+tu as saisi?
+
+Bon jeu à toi
+
+--- #2 · msg385403 · Mar 29 Jan 2008, 22:54 · larm229 (Mu-Karaho - Averti 1 fois pour flood)
+alors la en ce moment je profite d'une hache de bucheron pour ramasser des feuilles et du bois j'en ait dans les 5000 et finallement je devrais encore en ramasser plus pour passer l'objectif moi qui comptait me faire de l'avance.
+
+--- #3 · msg385444 · Mar 29 Jan 2008, 23:25 · koke (Inahoori)
+Au moins tu sera au courant pour les prochaines fois
+
+l'objectif est calculé en fonction de ce que tu as en stock
+
+Aller bonne nuit et bon jeu à toi.
+
+--- #4 · msg385445 · Mar 29 Jan 2008, 23:28 · larm229 (Mu-Karaho - Averti 1 fois pour flood)
+Mais tu es certain de ce que tu avance loin de moi l'idée de remettre ta parole en doute juste de m'assurer que tout le monde pense la meme chose et que c'est officiel
+personnelemet je trouve ca dommage comme systéme
+
+--- #5 · msg385449 · Mar 29 Jan 2008, 23:33 · Touki (Inahoderi)
+que tu ais 0 feuilles ou 5000 feuilles on te demandera toujours d'en ramasser 2000 par exemple.
+
+avant (sous la V1 ouille ça date) on prenait en compte tes ressources qu'on soumettais à un calcul et finalement les ressources à récolter augmentaient de façon exponentielle. (vous avez jamais eu à récolter 16000 unités d'une ressource au niveau 40 (sic) estimez vous heureux )
+
+--- #6 · msg385454 · Mar 29 Jan 2008, 23:36 · clo (Inahoderi)
+[Citation de: koke le Mar 29 Jan 2008, 23:25]
+
+> l'objectif est calculé en fonction de ce que tu as en stock
+
+Grossière erreur.
+
+Ton objectif est +2500 feuilles. Il est toujours exprimé en ressources à ajouter à ton stock. Si tu as déja 1500 feuilles, ton objectif sera de 4000. Si tu as 5000 feuilles avant que ton objectif te soit attribué alors, il faudra que tu en aies 7500 pour valider ton objectif. Dans tous les cas + 2500 ressources.
+
+Pour les feuilles, ça ne pose pas de problème, tu en gardes 500 et le reste, tu le transforme en ficelle.
+
+--- #7 · msg385463 · Mar 29 Jan 2008, 23:57 · rapadonf (Major Geek)
+il me semble que les ressources sont prisese en compte mais de façon presque infime, sinon on aurait besoin de 3 fois la même chose pour les 3 ressources !
+dans les hauts niveaux la deiiférence semble être de l'ofre de quelques centaines pas plus !
+
+bref faut pas y faire attention, par contre autant tranformer les feuilles et la tôle et de n'en garder que 1000 ou 2000 en stock
+
+--- #8 · msg385465 · Mer 30 Jan 2008, 00:06 · Orq64 (Inahoori)
+clo, c'est bien ce que disait koke dans son premier post :
+
+[Citation de: koke le Mar 29 Jan 2008, 22:35]
+
+> Ex : si tu as 1ooo de feuilles il se peut que tu en ai a avoir 2ooo pour ton objectif soit 1ooo à ramasser
+> Et si tu as 2ooo de feuilles tu peux en avoir 3ooo pour ton objectif soit 1ooo à ramasser !!
+
+Comme les objectifs de ressources sont exprimés en quantités à posséder (et non à récolter, genre + XXXX), on peut donc aussi dire que ça dépend effectivement de ton stock, indrectement, même si le nombre à récolter est à peu près le même pour 2 joueurs de même niveau.
+
+--- #9 · msg385481 · Mer 30 Jan 2008, 00:43 · micfred (Inahoori)
+Les ressources de base ne comptant pas pour le calcul des objectifs à venir, je vide au maximum (j'en garde un peu pour le troc) mes ressources de base (celles qui ne sont pas dans l'objectif en cours) en fabricant des produits semi-fini:fil de fer, ficelle, pièce de cuir, pilon, colle d'os etc.. qui me servent à la fabrication des éventuels vêtements ou armes pour le niveau suivant.
+Je fais également des appats d'avance au cas ou l'objectif contiendrait des anmaux.
+
+Ça évite par exemple quand on a un stock de viande, d'avoir à ramasser 3000 viandes de plus pour l'objectif ressource plus 3000 pour fabriquer du cuir qu'on a pas si , en plus l'objectif contient des vêtements cuir.
+
+Je m'équipe également de mes vêtements cuir les plus chers en ressource car ceux équipés ne sont pas pris en compte dans l'inventaire mais le sont ensuite quand on les déséquipe.
+
+De même, je n'utilise les armoires, ramette couverture, squelette et autres que lorsque j'en ai besoin afin d'éviter que les ressources qu'ils donnent rentre dans mon stock.
+Idem pour les filets, pièges, fosse à ours, bassin et jardin que je n'use que si j'en ai besoin.
+
+--- #10 · msg385488 · Mer 30 Jan 2008, 00:51 · Orq64 (Inahoori)
+Pas mal, je dirais même sympas tes astuces micfred.
+
+Surtout celle qui consiste à s'équiper des vêtements les plus "chers".
+
+--- #11 · msg385518 · Mer 30 Jan 2008, 01:30 · X_Polux_X (Inahoori, averti 2 fois pour flood)
+Ouép
+Enfin quelqu'un de bien
+
+Bien tenté sinon larm229 quand même...
+
+Mais je confirme, depuis la V2, les objectifs ne sont plus calculés (ou très peu) en fonction de ce que tu as mais de ton niveau...
+Que tu possèdes 17000 en viande ou 20, si tu es niveau 60 tu auras environ 3000-3500 ressources à récolter et point barre...
+De plus, je crois que dans la V2 maintenant, il est plus difficile, voire même impossible d'avoir 2 fois la même ressource demandée d'affilée...
+Ca évite d'avoir des stocks démentiels qu'on ne peut même pas troquer au final...
+
+--- #12 · msg385529 · Mer 30 Jan 2008, 02:12 · rapadonf (Major Geek)
+si si, je crois qu'il m'est arrivé d'avoir trois fois de suite la même ressource, mais ce n'est plus aussi génant qu'avec le calcul d'objectif de la V1
+
+sinon les astuces de micfred, c'est aussi ma façon de jouer.
+garder 1000 unités de chaque c'est amplement suffisant (sauf pour les hauts niveaux ou les campement très évolués qui réclament pas mal de tôles).
+l'idéale est d'avoir toujours en stock de 100 à 300 ficelles, fil de fer et cuir.
+
+mais pour en revenir au titre du topic, je dirai plus que c'est dépendnat du hasard quand même
+
+--- #13 · msg385610 · Mer 30 Jan 2008, 09:28 · larm229 (Mu-Karaho - Averti 1 fois pour flood)
+merci les amis de toutes ses réponses trés compléte ...
+c'est donc surmeent la meme chose avec les animaux?
+
+--- #14 · msg385753 · Mer 30 Jan 2008, 13:07 · Maddi (Phi-Karaho)
+[Citation de: larm229 le Mer 30 Jan 2008, 09:28]
+
+> c'est donc surmeent la meme chose avec les animaux?
+
+Oui se sera toujours + x bestioles a tuer
+Tu ne peux pas les tuer par avance
+
+Les seuls objectif qu'on peut valider d'avance sont : les amis et l'hygiene, santé, faim, soif (+ certain objects de quete si tu les a recuperer sous la v1 )
+
+--- #15 · msg385848 · Mer 30 Jan 2008, 15:16 · rapadonf (Major Geek)
+l'astuce de s'équipé des meilleurs vêtements est bien pratique, aujourd'hui j'ai ainsi esquivé la fabrication de plusieurs truc en cuir tanné
+
+--- #16 · msg386447 · Mer 30 Jan 2008, 20:54 · micfred (Inahoori)
+[Citation de: rapadonf le Mer 30 Jan 2008, 15:16]
+
+> l'astuce de s'équipé des meilleurs vêtements est bien pratique, aujourd'hui j'ai ainsi esquivé la fabrication de plusieurs truc en cuir tanné
+
+Pour ma com, c'est 10%, en cash bien sur
+
+--- #17 · msg387119 · Jeu 31 Jan 2008, 16:18 · Camellia
+Je ne comprends pas pourquoi vous dites ne garder qu'un stock de 1000 ressources pour éviter les problèmes aux changements de niveaux, car si l'objectif est de récolter + 2500 une ressource telle que les feuilles (par exemple), que vous en ayez en stock 1000 ou 5000, il vous faudra tout de même en récolter 2500 en plus.
+
+--- #18 · msg387125 · Jeu 31 Jan 2008, 16:23 · Touki (Inahoderi)
+oui mais tu fais de la ficelle en réserve et si tu as une construction nécessitant de la ficelle en même temps qu'un objectif feuilles tu peux faire la construction sans toucher à tes feuilles donc en ramasser plus ... je sais pas si c'est très clair...
+
+--- #19 · msg387136 · Jeu 31 Jan 2008, 16:29 · rapadonf (Major Geek)
+Oui c'est bien pour éviter de ramasser les feuilles pour l'objectif ressource + des feuilles pour les éventuels objectifs de fabrication d'objets.
+
+--- #20 · msg387179 · Jeu 31 Jan 2008, 17:00 · Camellia
+Ah merci pour ces précisions. (si si c'est clair, Touki)
+
+J'ai compris ! Ca évite d'avoir à avoir à ramasser bien plus de ressources que nécessaires pour des objets ou des constructions à réaliser dans les objectifs.
+
+--- #21 · msg387199 · Jeu 31 Jan 2008, 17:22 · Orq64 (Inahoori)
+C'est vrai que ça semble cohérent au premier abord.
+Sauf qu'au deuxième rabord, si on touche au stock de ficelles, c'est bien comme si l'on touchait indirectement au stock de feuilles, non ? C'est-à-dire qu'il faut bien des feuilles pour reconstituer le stock de ficelles. Donc, le résultat est le même.
+(C'est ce que je voulais dire l'autre jour IRL, rap' ).
+
+--- #22 · msg387256 · Jeu 31 Jan 2008, 18:13 · titSarthoise (Shaolanana)
+Sauf que dans un même objectif, si on te demande à la fois des feuilles et un filet de pêche, tu pourras construire le filet de pêche avec les feuilles déjà transformées, tout en complétant ton stock de feuilles pour l'objectif. Pas besoin de "reconstituer" le stock de ficelles, l'objectif n'en demande jamais ! Et ces ficelles, tu les as faites avec des feuilles déjà ramassées. Donc pour l'exemple du petit filet de pêche, ça te fait 100 feuilles de moins à ramasser pour passer de niveau.
+Ce qui vaut pour les ficelles vaut aussi pour le reste.
+
+Je suis bien consciente que l'un dans l'autre, ces 100 feuilles que tu ne ramasses pas, tu les utilises quand même en entamant le stock de ficelles. Mais quand tu as déjà 3000 feuilles, tu n'as vraiment pas besoin d'en ramasser 100 de plus, autant utiliser celles que tu as déjà !
+
+--- #23 · msg387650 · Ven 01 Fév 2008, 07:06 · Touki (Inahoderi)
+excuse moi de te constredire pour la ficelle tu peux en avoir en objectif j'en ai eu quelques unes à construire il me semble. Mais c'est jamais énorme
+
+--- #24 · msg387700 · Ven 01 Fév 2008, 09:29 · titSarthoise (Shaolanana)
+Ah, au temps pour moi, je ne savais pas
+
+--- #25 · msg387735 · Ven 01 Fév 2008, 10:45 · eliane3 (Inahoori)
+salut a tous moi je voudrai revenir vite fait sur les animaux a tuer, c'est pas toujours X animaux en plus a tuer , je m'explique si j'ai comme objectif tuer 10 lièvre et que j'en ai déjà tuer 6 avant de passer le niveau il m'en demandera que 4.moi je penses que ça marche comme les amis sauf qu'on trouve plus d'amis qu'on ne tu de lièvre (sauf pour les grand chasseur qui passe leur temps a tuer de la bestiole).
+
+en tout cas merci pour l'astuce d'équiper les vêtements parceque ça fais 2 niveau que je doit construire 2 veste en cuir tanné , j'en ai 6 la et c'est plus trop marrant de récupérer tout le temps les mème ressource juste pour les vêtement.
+
+voila sinon bonne anniversaire a 650 KM !!!!!
+
+--- #26 · msg387742 · Ven 01 Fév 2008, 10:56 · deefor
+Je voudrais aussi rajouter que pour ne pas avoir des stocks démentiels d'os et de pierre il est utile de les transformer en CeO. Ces derniers étant à la base de la fabrication de la G utile pour la plupart des A donc c'est un super investissement pour d'éventuels objectifs.
+
+--- #27 · msg387753 · Ven 01 Fév 2008, 11:13 · eliane3 (Inahoori)
+alor la ta mis tellement d'abréviation que j'ai rien compris. en generale je comprent en regardant dans mes fabrication mais la je voi pas la G encor ca va des A je suis pas sur et la CeO je voi pas du tout .
+
+mais bon si tout le monde a compri sauf moi c'est pas grave
+
+--- #28 · msg387756 · Ven 01 Fév 2008, 11:22 · loulou2110 (Inahoderi)
+Bah ouais mais faut pas dire explicitement les recettes de fabrication des objets, donc il a bien eu raison de ne pas en mettre plus, et ceux qui l'ont comprennent (enfin moi j'ai compris ^^ )
+
+Sinon en ce qui concerne les animaux ça ne fonctionne absolument pas comme les amis, parce que je suis une grosse chasseuse et je peux te dire que je n'ai jamais eu un objectif animaux déjà validé (au contraire des amis). Car ça dépend des niveaux, les petits niveaux auront 1 animal en plus à tuer par rapport à ceux qu'ils auront déjà abattus, et les plus gros niveaux en auront 3 etc... Mais cela dépend aussi de la difficulté à tuer l'animal , on peut te demander à un même niveau de tuer 3 lièvres ou 1seul tigre (parce que les tigres c'est chaud quand même)... Enfin c'est ce que j'ai cru comprendre, moi...
+
+--- #29 · msg387757 · Ven 01 Fév 2008, 11:28 · eliane3 (Inahoori)
+ok pour les animaux mais pour les fabrication j'ai tout les livres et je voi toujour pas si quelqun peut m'envoyer un MP pour m'éxpliquer parceque le je cherche depuit 5 minute et rien j'ai bien 2 ou 3 idée mais ca corréspond pas trop!
+
+edit: en fait c'est bon merci deefor pour la precision j'avai pas compri pour la G ( alor c'est quoi l'abreviation pour la dexieme G?)
+
+--- #30 · msg388007 · Ven 01 Fév 2008, 16:59 · jef91 (Shaolanom)
+pour les objectifs animaux et amis, il me semble que cela dépend directement de ton niveaux en chasse et appel à l'ide. Enfin, c'est ce que j'ai cru observer...
+
+--- #31 · msg388843 · Sam 02 Fév 2008, 17:26 · PhilouZ (Modo Assassin et Graphiste de 650km)
+Allez je vais vous donner la réponse :
+
+Le calcul des ressources est l'ajout d'une valeur X de la dite ressource en fonction du niveau du personnage avec au final un modificateur variable Y. Y pouvant être un % positif comme négatif.
+
+--- #32 · msg388998 · Sam 02 Fév 2008, 20:17 · DianeNet (Mokonahiné)
+C'est pour ça alors, qu'on peut avoir un obj de 4500 tôles en partant de quasiment 0 (comme j'ai eu)
+Ben oui, j'avais eu le potager avant, donc, toutes les ressources à sec
+
+--- #33 · msg389005 · Sam 02 Fév 2008, 20:35 · prune999 (Mokonahiné)
+[Citation de: X_Polux_X le Mer 30 Jan 2008, 01:30]
+
+> De plus, je crois que dans la V2 maintenant, il est plus difficile, voire même impossible d'avoir 2 fois la même ressource demandée d'affilée...
+
+Hum, j'en suis à mon cinquième objectif viande de suite et je ne crois pas être la seule dans ce cas....
+
+--- #34 · msg391017 · Mar 05 Fév 2008, 16:12 · larm229 (Mu-Karaho - Averti 1 fois pour flood)
+prenons le cas de piége a loup acéré...ceuc nécéssite du brabelé c'est a dire 500 tole et autre... ce qui est énorme...
+j'ai eu comme objectif faire 3 piéges a loups acéré et barbelés...
+sachant que j'avais déja 3 barbelés. j'ai pu faire mes piéges mais apres il ma fallu retrouver 3500 toles non négligeable une fois qu'on y ajoute les os...
+
+je me demande donc quelle ressource il fallait faire et ce qu'il ne fallait pas faire
+* fallait il faire d barbelé? ou pas?
+* fallait il faire des piéges a l'avance. fallait til les poser?
+
+?
+
+--- #35 · msg391018 · Mar 05 Fév 2008, 16:13 · Touki (Inahoderi)
+les pièges faits à l'avance n'auraient rien changés. c'est + X pièges selon ton niveau...tu devrais contruire du fil de fer dès que tu as de la tôle en trop
+
+--- #36 · msg391020 · Mar 05 Fév 2008, 16:16 · Bigbentem (Mister Inaho)
+C'est possible ça de la tole en trop???
+
+--- #37 · msg391033 · Mar 05 Fév 2008, 16:27 · Touki (Inahoderi)
+oui après avoir passé un niveau où on te demandait de la tôle quand tu es à un niveau où on ne t'en demande pas
+
+--- #38 · msg391059 · Mar 05 Fév 2008, 17:28 · Buffy_Angel (Shaolanana)
+[Citation de: Bigbentem le Mar 05 Fév 2008, 16:16]
+
+> C'est possible ça de la tole en trop???
+
+oui c'est possible si comme moi tu as "malheureusement" fabriquer 500 bobines de fer alors que c'etait ton objectif
+
+je voulais faire du menage
+
+--- #39 · msg391127 · Mar 05 Fév 2008, 19:05 · elfique20
+Bof moi il me fallait des p******* en b***** et il me fallais plein de houx sauf que sans les ruines c'est dure et Haka il faut 20 étoiles c'est long a faire quand on a pas de chance.
+
+--- #40 · msg391158 · Mar 05 Fév 2008, 19:37 · larm229 (Mu-Karaho - Averti 1 fois pour flood)
+tu peut en troquer... si tu es inscrit sur la cabane...
+
+merci les amis
+
+--- #41 · msg392896 · Ven 08 Fév 2008, 10:48 · cyrlouez
+Ce que j'ai remarqué en tout cas, sans parler trop compliqué comme Philouz, c'est qu'on nous demandait,en termes de ressources, environ le carré de notre niveau. Quant j'étais niveau 50, on me demandait environ 2500 unités de trois ressources différentes, et maintenant c'est environ 5000, et ce, quel que soit, en effet, le stock restant. C'est un peu flippant de savoir qu'on risque de me demander une fois de plus une quantité astronomique de poisson alors que j'en ai déjà trop pour 7 vies entières !
+
+Sinon, je pense qu'il faut garder bien plus que 1000 unités en stock, parce que quand on demande de fabriquer 6 vestes tannées ou 6 grands filets de pêche, il en faut des feuilles ou de la viande ! Et en plus cela ne servira pas à reconstituer le stock, vu qu'elles serviront à faire des ficelles ou des objets.
+
+Cela étant dit, c'est mieux que dans la V1 ou il fallait récolter 35 000 unités d'une même ressource pour certains malchanceux, mais quoi qu'on fasse les quantités demandées augmentent avec le niveau (ce qui est normal dans un sens) et à partir d'un certain niveau cela devient vraiment sportif !!
+
+--- #42 · msg393764 · Sam 09 Fév 2008, 17:34 · Touki (Inahoderi)
+si dès que tu n'as pas d'objectif nécessitant des feuilles tu transforme en ficelle ça reste un bon investissement si t'as pas objectif silex bois et viande en même temps tu transforme en cuir. comme ça t'as de l'avance
+
+--- #43 · msg393842 · Sam 09 Fév 2008, 19:04 · purplehaze (Shaolanana)
+[Citation de: Maddi le Mer 30 Jan 2008, 13:07]
+
+> [Citation de: larm229 le Mer 30 Jan 2008, 09:28]
+
+> > c'est donc surmeent la meme chose avec les animaux?
+
+> Oui se sera toujours + x bestioles a tuer
+> Tu ne peux pas les tuer par avance
+
+> Les seuls objectif qu'on peut valider d'avance sont : les amis et l'hygiene, santé, faim, soif (+ certain objects de quete si tu les a recuperer sous la v1 )
+
+c est bizarre ce que tu dit car moi j ai deja eu des objectifs animaux a tuer
+par exemple 10 et en dessous il me marque il ne vous reste que 1 voir 2 ou ptre 3 animaux a tuer car je les et deja tuer auparavant
+
+--- #44 · msg393846 · Sam 09 Fév 2008, 19:07 · caCtus (Miss Shaolan)
+C'était donc bien +1, +2 ou +3 animaux.
+
+--- #45 · msg393861 · Sam 09 Fév 2008, 19:18 · micfred (Inahoori)
+[Citation de: Bigbentem le Mar 05 Fév 2008, 16:16]
+
+> C'est possible ça de la tole en trop???
+
+OU? OU? j'en veux! j'en veux!
+
+Sinon pour les animaux j'en suis à plus 6 ou plus 10.
+Par contre un truc m'a surpris, j'ai eu 1 objectif ressource inférieur à mes stock pour une ressource
+Coup de bol, c'était du poisson ou j'en avais déjà un max.
+
+--- #50 · msg400684 · Mer 20 Fév 2008, 01:32 · micfred (Inahoori)
+arrggg... re 1 objectif poisson! 6 à suivre! qui dit mieux ? résultat = 38381 poissons,
+
+--- #51 · msg400739 · Mer 20 Fév 2008, 09:53 · amadeo76 (Shaolanom)
+ouvre un magasin de sushi
+
+--- #52 · msg400842 · Mer 20 Fév 2008, 12:51 · ALEXIS034 (Inahoori)
+pour ma part, la ça devient pénible voir décourageant, trois fois de file des objectifs de viande et de coquillage (autant dire que du simple) du coup 19872 coquillage et 24772 viandes
+
+--- #53 · msg400846 · Mer 20 Fév 2008, 12:58 · Helzoune (Shaolanana)
+Moi 4 fois de suite tôle et coquillage, avec d'autre mais quand même, des coquillages , ça sert vrmt à rienn
+
+--- #54 · msg400854 · Mer 20 Fév 2008, 13:05 · ALEXIS034 (Inahoori)
+non seulement ca sert pas a grand chose mais en plus les ramassés c'est pénible et ca coupe les doigts
+
+--- #55 · msg401633 · Jeu 21 Fév 2008, 13:39 · larm229 (Mu-Karaho - Averti 1 fois pour flood)
+[Citation de: micfred le Mer 20 Fév 2008, 01:32]
+
+> arrggg... re 1 objectif poisson! 6 à suivre! qui dit mieux ? résultat = 38381 poissons,
+
+La y 'a un sérieu probléme je pense... c'est énorme la
+
+--- #56 · msg401637 · Jeu 21 Fév 2008, 13:43 · Touki (Inahoderi)
+non c'est en tout c'est pas ce qu'il doit récolter d'un coup...j'ai environ 60000 pierres et je râle pas ... c'est aléatoire les objectifs alors oui il a pas de pot mais ça m'étonnerai qu'il ai 6 fois exactement les mêmes ressources à chopper.
+
+--- #57 · msg401671 · Jeu 21 Fév 2008, 14:21 · caCtus (Miss Shaolan)
+[Citation de: dx le Ven 15 Fév 2008, 20:27]
+
+> par contre pour ce qui est des : coquillages, poissons, viandes, ce n'est pas évident de les "transformer", et à part les manger pour en réduire le nombre je ne vois pas trop quoi en faire....
+
+> voilà si qq'un a d'autres astuces ce serait sympa de les divulguer! ne les gardez pas pour vous
+
+La viande et le poisson me servent à manger, la viande est quand même bien utile pour le cuir.
+Mais c'est vrai que ces ressources ne sont pas les plus utiles, ni celles qui partent le plus vite, même en mangeant...
+
+Là où elles me sont utiles, c'est pour le troc en fait.
+
+--- #58 · msg401707 · Jeu 21 Fév 2008, 15:01 · Lline (Bibliothécaire)
+Juste une tite réaction au sujet des coquillages : à part sur une île qui ne possède pas cet environnement particulier, c'est pas plus compliqué à ramasser que les fruits... faut juste choisir le bon endroit
+
+--- #59 · msg408990 · Dim 02 Mar 2008, 11:31 · anniflo (Inahoderi)
+et si l'on parlait de ce fameux jardin botanique...500 graines! 10 beches! et surtout 8 fils barbelé qui reprèsentent à eux-seuls 400 bobines de fil de fer (soit 4000 tole!), et il n'y a jamais personne pour troquer de la tole! 2 de mes avatars sur 3 ont cette mission actuellement et c'est vraiment trop long!
+
+--- #60 · msg409097 · Dim 02 Mar 2008, 14:45 · floflo76 (Inahoori)
+tu peux faire une combinaison d'artefacts fort intéressants concernant la tole, va voir Haka, il t'en donnera 1 fort utile pour ton cas
+
+--- #61 · msg409266 · Dim 02 Mar 2008, 18:24 · anniflo (Inahoderi)
+Je sais..j'y suis déjà allée..mais cher en points et ne dure que 24h...
+
+--- #62 · msg409375 · Dim 02 Mar 2008, 21:23 · DianeNet (Mokonahiné)
+Y a intérêt à avoir une réserve de thé pour ça
+
+--- #63 · msg445754 · Dim 13 Avr 2008, 12:40 · Nobuta (Inahoderi)
+Sur les objetcifs je doit trouver de l'argile afin de fabriquer un "A de P". Seulement je ne trouve pas cette ressource sur la carte, je n'ai aucun outil à fabriquer pour la trouver... Merci de m'aiguiller (Je me suis farcie tout le grimoire de l'archipel et pas mal de topic de ce forum sans trouver ma réponse)...
+
+Merci beaucoup
+
+--- #64 · msg445755 · Dim 13 Avr 2008, 12:44 · Touki (Inahoderi)
+il suffit juste que tu finisse la quête "mon rêve était trop beau"
+
+--- #65 · msg445757 · Dim 13 Avr 2008, 12:46 · Nobuta (Inahoderi)
+Arfff c'est quoi ça... Bon je vais chercher ça, mais c'est compliqué avec le moteur de recherche du forum qui ne fonctionne pas. Tu n'aurais pas un lien stp (j'abuse )
+
+--- #66 · msg445758 · Dim 13 Avr 2008, 12:49 · Touki (Inahoderi)
+site du crash _ journal du héros _ mon rêve était trop beau
+
+--- #67 · msg445759 · Dim 13 Avr 2008, 12:50 · Elz (Inahoderi)
+Tiens c'est là que ça se passe [http://forum.650km.com/index.php?topic=30237.0], dans le Journal du Héros
+
+Grillée
+
+--- #68 · msg445760 · Dim 13 Avr 2008, 12:51 · Nobuta (Inahoderi)
+Merci beacoup
+
+--- #69 · msg445771 · Dim 13 Avr 2008, 13:14 · prune999 (Mokonahiné)
+[Citation de: anniflo le Dim 02 Mar 2008, 11:31]
+
+> et si l'on parlait de ce fameux jardin botanique...500 graines! 10 beches! et surtout 8 fils barbelé qui reprèsentent à eux-seuls 400 bobines de fil de fer (soit 4000 tole!), et il n'y a jamais personne pour troquer de la tole! 2 de mes avatars sur 3 ont cette mission actuellement et c'est vraiment trop long!
+
+qu'est ce que tu diras quand tu arrives à certaines évolutions de campement !!

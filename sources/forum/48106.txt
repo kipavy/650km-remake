@@ -1,0 +1,50 @@
+# [Outil - Nowel] Calculateur de boules de neige
+
+forum: Robinson aide Vendredi
+source: http://forum.650km.com/index.php?topic=48106.0
+messages: 9 (captures lues : 2)
+
+--- #0 · msg616121 · Mer 17 Déc 2008, 18:28 · valinor (Mu-Karaho)
+http://www.aldarion.org/picto/
+J'ai développé un outil permettant de calculer son score au jeu de Nowel, la caractéristique étant que l'outil génère une image contenant votre nombre de points, votre cible préférée, etc...
+
+Exemple :
+
+[image http://www.aldarion.org/picto/monimage-276670.png]
+
+--- #1 · msg616168 · Mer 17 Déc 2008, 19:19 · Roen (Mokonaka)
+[Citation de: valinor le Mer 17 Déc 2008, 18:28]
+
+> Le problème est que mon hébergeur n'accepte pas le crossdomain. Donc pas possible de charger le xml sur le serveur pour pouvoir le traiter.
+
+Meme avec CURL ?
+Mon hébergeur n'autorise pas les fopen crossdomain mais avec CURL ça marche nickel.
+
+--- #2 · msg616176 · Mer 17 Déc 2008, 19:24 · valinor (Mu-Karaho)
+Ben, pour l'instant, même avec CURL, ça passe pas mais j'essaie de m'en sortir autrement...
+
+Affaire à suivre.
+
+--- #3 · msg616252 · Mer 17 Déc 2008, 20:27 · valinor (Mu-Karaho)
+C'est bon, tout marche. Donnez moi vos avis !
+
+--- #4 · msg616295 · Mer 17 Déc 2008, 20:57 · Triton (Modo dé-masqué)
+nickel
+
+--- #5 · msg616392 · Mer 17 Déc 2008, 22:27 · BABETTE94550 (Inahoderi)
+Bonsoir
+ou trouver notre numéro d'identifiant de notre survivant
+c'est le même que celui de la cabane
+merci pour vos réponses
+bisous
+
+--- #6 · msg616393 · Mer 17 Déc 2008, 22:29 · valinor (Mu-Karaho)
+Oui, il se trouve également dans la page profil du jeu, à côté du pseudo.
+
+--- #7 · msg616398 · Mer 17 Déc 2008, 22:32 · BABETTE94550 (Inahoderi)
+merci Valimor t'es vraiment un ange j'essaye de suite comme on ne peux pas acceder à la page jeu je vais aller le chercher sur la cabane, encore merci et bonne soirée
+
+--- #8 · msg616786 · Jeu 18 Déc 2008, 16:22 · lutine28 (Melanahbrico)
+mon boulot m'interdit d'aller dessus
+Il croit que c'est un site de boules !!
+ah ben oui c'en est un !

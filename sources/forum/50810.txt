@@ -1,0 +1,37 @@
+# No me puedo mover.AYUDA¡
+
+forum: Bugs
+source: http://forum.650km.com/index.php?topic=50810.0
+messages: 7 (captures lues : 1)
+
+--- #0 · msg647716 · Dim 08 Fév 2009, 14:11 · peter0
+No me puedo mover , estoi al lado de la playa, con la energia a la mitad.
+Antes tenia otra cuenta y me pasaba lo mismo, la vorre y me e echo otra nueva,me sigue pasando lo mismo.
+
+E intentado reparala pero dice que no tengo ningun problema.
+Porfa ayudadme.
+
+--- #1 · msg647717 · Dim 08 Fév 2009, 14:13 · agabi10
+A mi también me pasó, pero en un par de días se solucionó sólo y ahora me va normal.
+
+--- #2 · msg647719 · Dim 08 Fév 2009, 14:18 · peter0
+Pero llo con la cuenta ke tenia antes llevava 1 mes como,minimo.
+
+--- #3 · msg647756 · Dim 08 Fév 2009, 15:56 · Elliotte (Shaolanana)
+¿no ves las felchas de desplazamiento o cuando das en una no pasa nada?
+
+puedes eliminar los ficheros temporales y los cookies en opciones de internet. también intentar con otro navegador. también puedes hacer f5 o ctrl+f5.
+
+--- #4 · msg647935 · Dim 08 Fév 2009, 23:01 · peter0
+Cuando le doi no pasa nada.
+E echo lo ke me as dicho y no pasa nada.
+
+--- #5 · msg647939 · Dim 08 Fév 2009, 23:10 · peter0
+Lla puedo en el internet explorer no podia e intetao en el firxfox y lla vale.
+GRACIAS
+
+--- #6 · msg647974 · Lun 09 Fév 2009, 01:10 · Elliotte (Shaolanana)
+pues mejor. segun la versión de explorer que tengas, puede haber unos fallos. firefox funciona bien.
+
+► Resuelto
+► Tema cerrado

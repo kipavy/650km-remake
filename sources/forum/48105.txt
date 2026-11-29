@@ -1,0 +1,34 @@
+# [Règle] Event de Nowel
+
+forum: Annonces officielles
+source: http://forum.650km.com/index.php?topic=48105.0
+messages: 1 (captures lues : 2)
+
+--- #0 · msg616117 · Mer 17 Déc 2008, 18:23 · Triton (Naufragé esseulé)
+Afin d'assurer la lisibilité du forum et le confort de tous, nous vous rappelons qu'il est interdit d'insérer une image dans la signature.
+
+Pour les mêmes raison, l'insertion de bandeaux/liens/images n'importe où sur le forum afin de gagner des boules de neige est interdit. Il en va aussi bien pour les topics existants, reliés ou non à la quête, que pour les nouveaux sujets créés.
+
+Durant la période de l'évent, toute personne enfreignant ces règles sera gratifiée d'un avertissement.
+
+Si vous souhaitez demander aux forumeurs de vous aider vous pouvez
+-insérer le lien dans votre signature, de manière discrète
+-insérer le bandeau dans le topic dédié:
+http://forum.650km.com/index.php?topic=48100.msg615948#msg615948
+
+Merci de votre compréhension.
+
+[]
+
+> Comment juste mettre le lien en signature?
+
+> Recopiez le code inscrit sur la page jouer.
+
+> [url=http://www.650km.com/public/donnerBouleDeNeige.html?id=XXXX][img]http://media.650km.com/media/7/images/noel/lienBouleDeNeige2.jpg[/img][/url]
+> sauf qu'au lieu de tout coller, remplacer:
+> [img]plein de bazar[/img] vous par une petite phrase genre "cliquez pour me donner une boule de neige".
+
+> Vous aurez donc quelque chose comme
+
+> [url=http://www.650km.com/public/donnerBouleDeNeige.html?id=XXXX]cliquez pour me donner une boule de neige[/url]=
+> cliquez pour me donner une boule de neige [http://www.650km.com/public/donnerBouleDeNeige.html?id=XXXX]

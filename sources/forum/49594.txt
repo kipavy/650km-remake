@@ -1,0 +1,158 @@
+# [étude ...] le % de chance de trouver des objets ...
+
+forum: Shaolan
+source: http://forum.650km.com/index.php?topic=49594.0
+messages: 7 (captures lues : 3)
+
+--- #0 · msg632937 · Dim 18 Jan 2009, 17:14 · saphyrox (Shaolanom)
+Cette étude est en cours ....
+
+Sachant que j'ai 30 points de recherches
+
+Site de crash
+
+sur 10 fouilles :
+
+-nombres de trouvailles
+7
+-nombres de combats
+-nombres de non-trouvailles
+3
+% = 70 %
+
+sur 20 fouilles :
+
+-nombres de trouvailles
+14
+-nombres de combats
+-nombres de non-trouvailles
+6
+%= 70 %
+
+sur 30 fouilles :
+
+-nombres de trouvailles
+30
+-nombres de combats
+-nombres de non-trouvailles
+%= 100% !
+
+sur 40 fouilles :
+
+-nombres de trouvailles
+1
+-nombres de combats
+-nombres de non-trouvailles
+%=
+
+sur 50 fouilles :
+
+-nombres de trouvailles
+-nombres de combats
+-nombres de non-trouvailles
+%=
+
+en tout :
+
+Ruines
+
+sur 10 fouilles :
+
+-nombres de trouvailles
+-nombres de combats
+-nombres de non-trouvailles
+%=
+
+sur 20 fouilles :
+
+-nombres de trouvailles
+-nombres de combats
+-nombres de non-trouvailles
+%=
+
+sur 30 fouilles :
+
+-nombres de trouvailles
+-nombres de combats
+-nombres de non-trouvailles
+%=
+
+sur 40 fouilles :
+
+-nombres de trouvailles
+-nombres de combats
+-nombres de non-trouvailles
+%=
+
+sur 50 fouilles :
+
+-nombres de trouvailles
+-nombres de combats
+-nombres de non-trouvailles
+% de chance de trouver un objet :
+
+en tout :
+
+Lac souterrains
+
+sur 10 fouilles :
+
+-nombres de trouvailles
+-nombres de combats
+-nombres de non-trouvailles
+%=
+
+sur 20 fouilles :
+
+-nombres de trouvailles
+-nombres de combats
+-nombres de non-trouvailles
+%=
+
+sur 30 fouilles :
+
+-nombres de trouvailles
+-nombres de combats
+-nombres de non-trouvailles
+%=
+
+sur 40 fouilles :
+
+-nombres de trouvailles
+-nombres de combats
+-nombres de non-trouvailles
+%=
+
+sur 50 fouilles :
+
+-nombres de trouvailles
+-nombres de combats
+-nombres de non-trouvailles
+% de chance de trouver un objet :
+
+en tout :
+
+Total de tout ça :
+étude en cours ...
+
+--- #1 · msg650362 · Ven 13 Fév 2009, 12:15 · Mac Gyver 9 (Shaolanom)
+ton étude peut-être pratique...heu je suppose que tu le fait sans loupe, histoire d'avoir des résultat cohérent...
+
+Vu tes résultats, c'est le total qui est interessant car un test à 100% et un autre à 2.5%, ca ne veut pas dire grand chose...pour le moment, tu as fais 100 tentatives pour 52 réussites...donc 52%...mais bon, il faut plus de test car les résultats sont trop différent...les résultats changent trop si on enlève un des 4 tests...
+
+--- #2 · msg650365 · Ven 13 Fév 2009, 12:31 · akitzemin (Shaolanom)
+Pour une meilleure appréciation des tests, c'est soit beaucoup de petits (quand je dit beaucoup c'est beaucoup) soit plusieurs "énormes". En plus de tout ça, c'est au niveau serveur que l'aléatoire se fait ce qui implique qu'en fonction du nombre de joueurs connectés actifs en même temps, les résultats pourront changer (oui dans les probabilités il faut prendre la totalités des jets effectués, et là la totalité n'est pas personnelle) ce qui implique qu'il faut faire encore plus de tests pour gommer cette imperfection
+
+--- #3 · msg650399 · Ven 13 Fév 2009, 13:54 · Mac Gyver 9 (Shaolanom)
+je ne vois pas le rapport avec le nombre de joueur connecté pour les probas...quand c'est x%, c'est x% qu'il y ai 10 ou 1000 joueurs connectés...
+
+pour les beaucoup de petit ou plusieur énorme, il suffit de compter le nombre de test effectué et les réussite...que ce soit 100 de suite ou 10 série de 10, cela ne change rien...le jeu ne va rien changer en fonction des coup précédent...il ne va pas diminuer les proba si on a eu quelque coup chanceux...sinon, pour le ramassage (même système), autant donner un nombre de resources fixe à la valeur moyenne...
+
+--- #4 · msg658101 · Lun 02 Mar 2009, 16:57 · lyon973 (Shaolanom)
+Normalement, c'est aléatoire avec le maximun de points en recherche, pour moi ça fait à peu près 75 % sur le crash et 20% sur la grotte
+
+--- #5 · msg664389 · Lun 16 Mar 2009, 16:28 · Triton (Naufragé esseulé)
+des changements depuis le 19 janvier?
+
+--- #6 · msg666739 · Sam 21 Mar 2009, 20:19 · lyon973 (Shaolanom)
+ce serait intéressant
