@@ -16,6 +16,14 @@ var (
 	equipRe    = regexp.MustCompile(`(?i)^[EÉ]tre équipé d'une? (.+?)\.?$`)
 )
 
+// retroObjectiveKind corrects the wiki where the retro objectifs.html says otherwise (level n, target). Level 3
+// (« Vous êtes au niveau 2 » on the retro): « Etre équipé d'un(e) pantalon en tissu / veste en tissu », where the wiki
+// says « Posséder » (joueur/pages 2026-11-29T23-02-58-832Z-goto-jeu_objectifs.html).
+var retroObjectiveKind = map[[2]any]string{
+	{3, "pantalon_en_tissu"}: "equipped",
+	{3, "veste_en_tissu"}:    "equipped",
+}
+
 // Levels extracts the scripted objectives of levels 1 to 10.
 func Levels(dir string) ([]content.Level, error) {
 	return levels(dir, nil)
@@ -75,6 +83,10 @@ func levels(dir string, log *Log) ([]content.Level, error) {
 			if !ok {
 				log.Add("Niveaux", "niveau %d : objectif « %s » non modélisé, ignoré", n, line)
 				continue
+			}
+			if k, ok := retroObjectiveKind[[2]any{n, o.Target}]; ok {
+				o.Kind = k
+				l.Source = "retro"
 			}
 			l.Objectives = append(l.Objectives, o)
 		}

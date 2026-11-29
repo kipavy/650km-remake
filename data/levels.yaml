@@ -30,13 +30,13 @@
     - kind: own_item
       target: manuel_de_couture_1
       count: 1
-    - kind: own_item
+    - kind: equipped
       target: pantalon_en_tissu
       count: 1
-    - kind: own_item
+    - kind: equipped
       target: veste_en_tissu
       count: 1
-  source: wiki
+  source: retro
 - "n": 4
   objectives:
     - kind: own_item

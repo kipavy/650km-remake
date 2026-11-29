@@ -102,6 +102,22 @@ async function doStep(page, step) {
     if (!ok) return { skipped: 'formulaire se nourrir absent' };
     await page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {});
     if (!/\/jeu\/jouer\.html/.test(page.url())) return load(page);
+  } else if (step.craft) {
+    // {"craft": {"page": "/jeu/fabrication.html?id=15", "id": 80, "quantite": 1}}: submits the fabricable's form on that page.
+    await page.goto(new URL(step.craft.page, BASE).href, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await sleep(2500);
+    const ok = await page.evaluate((c) => {
+      const h = document.querySelector(`form[action*="fabriquer_objet"] input[name="fabricable"][value="${c.id}"]`);
+      if (!h) return false;
+      const f = h.form; const q = f.elements.namedItem('quantite'); if (q) q.value = String(c.quantite || 1);
+      setTimeout(() => f.submit(), 100); return true;
+    }, step.craft);
+    if (!ok) return { skipped: `fabrication absente: ${step.craft.id}` };
+    await page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {});
+    await sleep(2500);
+    const name = `${now().replace(/[:.]/g, '-')}-craft-${step.craft.id}`;
+    writeFileSync(`${D}/pages/${name}`, await page.content());
+    if (!/\/jeu\/jouer\.html/.test(page.url())) return load(page);
   } else if (step.goto) {
     // Plain navigation to a game page (e.g. /jeu/niveau_suivant.html); the page is always saved.
     await page.goto(new URL(step.goto, BASE).href, { waitUntil: 'domcontentloaded', timeout: 60000 });

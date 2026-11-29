@@ -91,7 +91,7 @@ func TestCraftPage(t *testing.T) {
 		t.Errorf("inventory %v", s.Inventory)
 	}
 	body = e.get(t, c, ficelleSection, f)
-	if !strings.Contains(body, "Vous fabriquez 2 x Ficelle.") || !strings.Contains(body, "2 en stock") {
+	if !strings.Contains(body, "Vous avez fabriqué 2 unité(s) de ficelle") || !strings.Contains(body, "2 en stock") {
 		t.Error("craft message not shown")
 	}
 }

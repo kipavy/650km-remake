@@ -565,6 +565,13 @@ JS à ajouter dans `assets/javascript/` : `mootools.js` (7101 lignes, licence MI
 | 21:54 | Passer le niveau 1 | « Bravo, vous avez passé un niveau ! » ; niveau 2 : manuel de couture 1, pantalon en tissu, veste en tissu | 48 % |
 | 29/11 00:21 | Déplacement sur la case du manuel (tour de Shaolan) | « Vous récupérez 1 manuel de couture 1 » ; d'autres trouvailles en marchant : « Vous récupérez 1 barre de céréales » (01:08), « 1 vieux parchemin pirate » (02:26) | 2 % |
 | 29/11 nuit | Déplacement vers l'eau | « Vous ne pouvez pas vous déplacer sur l'eau sans barque. » ; hors carte : « Impossible de se déplacer dans cette direction. » ; un déplacement réussi n'affiche aucun résultat | — |
+| 29/11 17:06 | Construire douche (`?id=74`) | « Vous avez fabriqué 1 douche » ; actions du campement : `actionner.html?id=6644`, `18610`, `9069` | 31 % (gratuit) |
+| 29/11 22:59 | `fabrication.html` | sans `?id`, seulement le menu Armes (11) · Artefacts (7) · Bidouilles (12) · Objets (16) · Outils (13) · Vêtements (15) | — |
+| 29/11 23:00 | `fabrication.html?id=15` (Vêtements, couture 1) | calot `fabricable=262` (20 tissu), chaussettes `251` (30), gant droit `260` (10), gant gauche `261` (10), pantalon `80` (50), veste `81` (100) ; formulaire POST `fabriquer_objet.html` (quantite, fabricable) | — |
+| 29/11 23:01 | Fabriquer pantalon puis veste | « Vous avez fabriqué <b>1 unité(s) de pantalon en tissu</b> » (gras sur la quantité et le nom seulement) ; aucune énergie | 100 % |
+| 29/11 23:05 | `equipement.html?id=15` | colonne droite : image, lien GET `equiper.html?id=80` « équiper », « 1 en stock », description « Un pantalon en tissu fait main. », « Solidité : 15 \| Défense : +2 » (veste : « Une veste en tissu faite main. », « Solidité : 15 \| Défense : +3 ») | — |
+| 29/11 23:08 | `GET equiper.html?id=80` puis `81` | renvoie la page équipement ; Défense 6 → 11, cases pantalon et veste à 100 % | — |
+| 29/11 23:09 | Objectifs niveau 2 | « Etre équipé d'un(e) pantalon en tissu » / « veste en tissu » (le wiki dit « Posséder ») ; passage : niveau 3 = livre d'armes 1, 25 viande, être équipé d'une fronde | 100 % |
 
 Constats :
 - Chaque action de ramassage coûte 5 % d'énergie, déplacement 2 % (jungle).

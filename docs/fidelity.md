@@ -42,7 +42,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | actions | 7 | 31 | 0 | 13 | 51 |
 | items | 1 | 562 | 0 | 2 | 565 |
 | recipes | 0 | 228 | 0 | 0 | 228 |
-| levels | 0 | 8 | 0 | 0 | 8 |
+| levels | 1 | 7 | 0 | 0 | 8 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
 | animals | 0 | 56 | 0 | 0 | 56 |
 | diseases | 0 | 11 | 1 | 0 | 12 |
@@ -54,7 +54,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
-| **Total** | 23 | 1390 | 3 | 51 | 1467 |
+| **Total** | 24 | 1389 | 3 | 51 | 1467 |
 
 ## Part des estimations
 

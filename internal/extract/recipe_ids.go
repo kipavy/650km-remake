@@ -4,6 +4,18 @@ package extract
 // trésor, read in the capture: objets/284/, see questRetro). The ids of the other recipes are a guess, frozen here (>= 5000,
 // clear of the usable objects 3000-3065): never renumber, a stale form would craft something else. A new recipe needs a
 // line here, the extraction fails without it. The camp elements are built from campement.html and have none.
+// recipeRetroCaptured are the fabricable= ids read on the retro (fabrication.html?id=15, Vêtements, joueur/pages
+// 2026-11-29T23-00-26-145Z-goto-jeu_fabrication.html_id_15: objets/<id>/ icon and hidden input fabricable). They win over
+// recipeRetroIDs, whose old guess stays frozen there so that it is never reused.
+var recipeRetroCaptured = map[string]int{
+	"calot_en_tissu":       262,
+	"chaussettes_en_tissu": 251,
+	"gant_droit_en_tissu":  260,
+	"gant_gauche_en_tissu": 261,
+	"pantalon_en_tissu":    80,
+	"veste_en_tissu":       81,
+}
+
 var recipeRetroIDs = map[string]int{
 	"acier":                                 5007,
 	"alcool":                                5010,

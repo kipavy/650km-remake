@@ -469,8 +469,8 @@
   needs:
     tissu: 20
   count: 1
-  retro_id: 5050
-  retro_id_source: guess
+  retro_id: 262
+  retro_id_source: retro
   source: wiki
 - item: calot_en_toile
   book: manuel_de_couture_2
@@ -563,8 +563,8 @@
   needs:
     tissu: 30
   count: 1
-  retro_id: 5059
-  retro_id_source: guess
+  retro_id: 251
+  retro_id_source: retro
   source: wiki
 - item: chaussettes_en_toile
   book: manuel_de_couture_2
@@ -926,8 +926,8 @@
   needs:
     tissu: 10
   count: 1
-  retro_id: 5098
-  retro_id_source: guess
+  retro_id: 260
+  retro_id_source: retro
   source: wiki
 - item: gant_droit_en_toile
   book: manuel_de_couture_2
@@ -981,8 +981,8 @@
   needs:
     tissu: 10
   count: 1
-  retro_id: 5104
-  retro_id_source: guess
+  retro_id: 261
+  retro_id_source: retro
   source: wiki
 - item: gant_gauche_en_toile
   book: manuel_de_couture_2
@@ -1572,8 +1572,8 @@
   needs:
     tissu: 50
   count: 1
-  retro_id: 5167
-  retro_id_source: guess
+  retro_id: 80
+  retro_id_source: retro
   source: wiki
 - item: pantalon_en_toile
   book: manuel_de_couture_2
@@ -2102,8 +2102,8 @@
   needs:
     tissu: 100
   count: 1
-  retro_id: 5225
-  retro_id_source: guess
+  retro_id: 81
+  retro_id_source: retro
   source: wiki
 - item: veste_en_toile
   book: manuel_de_couture_2

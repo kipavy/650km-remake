@@ -543,3 +543,9 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
   côté wiki, plus récent : angine (wiki 25 h et −1 % Faim, aide 24 h), asthme (wiki −3 % Santé en plus), fièvre (wiki −5 %
   Hygiène, aide −1 %), rhume (wiki −1 % Santé et −1 % Faim, aide −2 % Santé). Le « Venin » de l'aide (niveau 3, 10 h, −5 % Santé,
   −10 % Soif, −20 % Hygiène, sans soin) n'est pas ajouté : aucune source ne dit ce qui le donne.
+- **Recettes de couture 1 relevées sur le rétro** (`fabrication.html?id=15`, 2026-11-29) : `fabricable` 262 calot, 251 chaussettes,
+  260 gant droit, 261 gant gauche, 80 pantalon, 81 veste en tissu passent de `guess` à `retro` (`recipeRetroCaptured` dans
+  `internal/extract/recipe_ids.go` ; les anciens ids devinés restent gelés). Les quantités de tissu correspondaient. Message de
+  fabrication repris du rétro : « Vous avez fabriqué N unité(s) de <objet> ».
+- **Niveau 3 : être équipé** du pantalon et de la veste en tissu (rétro `objectifs.html`), et non les posséder comme le dit le
+  wiki (`retroObjectiveKind` dans `internal/extract/levels.go`).

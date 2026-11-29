@@ -377,6 +377,8 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 			rec.RetroID, rec.RetroIDSource = q.ID, "retro"
 		case items[id].Category == "camp":
 			// built from campement.html (campBuildIDs, on the item), no fabricable id
+		case recipeRetroCaptured[id] != 0:
+			rec.RetroID, rec.RetroIDSource = recipeRetroCaptured[id], "retro"
 		default:
 			n, ok := recipeRetroIDs[id]
 			if !ok {

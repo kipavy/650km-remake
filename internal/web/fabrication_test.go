@@ -103,7 +103,7 @@ func TestFabricationObjetsMatchesCapture(t *testing.T) {
 	if s := e.state(t); s.Inventory["carte_au_tresor"] != 1 || s.Inventory["morceau_de_carte_1"] != 0 {
 		t.Errorf("inventory %v", s.Inventory)
 	}
-	if !strings.Contains(e.get(t, c, "/jeu/fabrication.html?id=16", f), "Vous fabriquez 1 x Carte au trésor.") {
+	if !strings.Contains(e.get(t, c, "/jeu/fabrication.html?id=16", f), "Vous avez fabriqué 1 unité(s) de carte au trésor") {
 		t.Error("craft message not shown")
 	}
 	// without the pieces: the confirmation is asked, the refusal changes nothing

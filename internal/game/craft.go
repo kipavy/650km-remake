@@ -94,7 +94,7 @@ func craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 	for _, id := range ids {
 		res.Messages = append(res.Messages, fmt.Sprintf("Vous fabriquez %d x %s (intermédiaire).", built[id], Name(c, id)))
 	}
-	res.Messages = append(res.Messages, fmt.Sprintf("Vous fabriquez %d x %s.", n*count, Name(c, item)))
+	res.Messages = append(res.Messages, fmt.Sprintf("Vous avez fabriqué %d unité(s) de %s", n*count, strings.ToLower(Name(c, item)))) // retro fabriquer_objet.html
 	return nil
 }
 
