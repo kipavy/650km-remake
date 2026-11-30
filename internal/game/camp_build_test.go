@@ -1,7 +1,9 @@
 package game
 
 import (
+	"slices"
 	"sort"
+	"strings"
 	"testing"
 
 	"km650/internal/config"
@@ -32,7 +34,29 @@ func campPlayer(t *testing.T, c *content.Content) State {
 	return s
 }
 
-// Every camp recipe is offered by the camp page (Buildable) and built by Build, through its construction id.
+// campReady gives the player every aptitude at its maximum and the element of each base chain at level (an abri de
+// fortune at least), but for the chain of skip: the conditions of every camp element are met.
+func campReady(s *State, c *content.Content, level int, skip string) {
+	if s.Aptitudes == nil {
+		s.Aptitudes = map[string]int{}
+	}
+	for id, a := range c.Aptitudes {
+		s.Aptitudes[id] = a.Max
+	}
+	for id, it := range c.Items {
+		if !it.CampBase || it.EvolvesFrom != "" || chainRoot(c, skip) == id {
+			continue
+		}
+		e := id
+		for c.Items[e].Level < level && c.Items[e].EvolvesTo != "" {
+			e = c.Items[e].EvolvesTo
+		}
+		s.Inventory[e] = 1
+	}
+}
+
+// Every camp recipe is obtained from the camp page, through its construction id: the first element of a chain is
+// offered by Buildable and built by Build, the next ones by Evolve from the previous one.
 func TestEveryCampRecipeIsBuildable(t *testing.T) {
 	c := loadReal(t)
 	cfg := config.Default()
@@ -51,7 +75,26 @@ func TestEveryCampRecipeIsBuildable(t *testing.T) {
 			t.Errorf("%s: build id %d leads to %q", r.Item, it.BuildID, back)
 		}
 		s := campPlayer(t, c)
-		if got := Buildable(&s, c); !contains(got, r.Item) {
+		campReady(&s, c, 4, r.Item)
+		if it.EvolvesFrom != "" {
+			s.Inventory[it.EvolvesFrom] = 1
+			if got := Evolvable(&s, c, it.EvolvesFrom); got != r.Item {
+				t.Errorf("%s: Evolvable(%s) = %q", r.Item, it.EvolvesFrom, got)
+			}
+			if contains(Buildable(&s, c, config.Default()), r.Item) {
+				t.Errorf("%s is offered by Buildable, but evolves from %s", r.Item, it.EvolvesFrom)
+			}
+			res, err := Evolve(&s, c, cfg, it.EvolvesFrom, noon)
+			if err != nil {
+				t.Errorf("%s: Evolve: %v", r.Item, err)
+				continue
+			}
+			if s.Inventory[r.Item] != 1 || s.Inventory[it.EvolvesFrom] != 0 || res.Found[r.Item] != 1 {
+				t.Errorf("%s not evolved", r.Item)
+			}
+			continue
+		}
+		if got := Buildable(&s, c, config.Default()); !contains(got, r.Item) {
 			t.Errorf("%s is not offered by Buildable", r.Item)
 		}
 		res, err := Build(&s, c, cfg, r.Item, noon)
@@ -70,7 +113,7 @@ func TestEveryCampRecipeIsBuildable(t *testing.T) {
 	if _, err := Build(&s, c, cfg, NapItem, noon); err != nil || s.Inventory[NapItem] != 1 {
 		t.Errorf("hamac: %v", err)
 	}
-	for id, want := range map[string]int{"abri_de_fortune": 73, "recuperateur_d_eau": 75, "hamac": 405} {
+	for id, want := range map[string]int{"abri_de_fortune": 73, "recuperateur_d_eau": 75, "hamac": 405, "abri_en_bois": 78, "douche_fermee": 195, "recuperateur_d_eau_propre": 196} {
 		if it := c.Items[id]; it.BuildID != want || it.BuildIDSource != "retro" {
 			t.Errorf("%s: build_id %d (%s), want %d (retro)", id, it.BuildID, it.BuildIDSource, want)
 		}
@@ -86,30 +129,104 @@ func contains(l []string, s string) bool {
 	return false
 }
 
-// A book-less construction needs the book only when its recipe has one; an owned element, or an equivalent one of the
-// same or a higher level, is no longer offered.
+// The constructions offered follow the retro captures: the abri de fortune and the hamac alone without camp element
+// (crawl-jeu_campement.html), then, the abri and the hamac built, the first element of the seven other chains
+// (…2026-11-28T18-22-26-220Z-goto-jeu_campement.html, alphabetical order). A built element leaves the list with its chain.
 func TestBuildableRules(t *testing.T) {
 	c := loadReal(t)
 	s := campPlayer(t, c)
+	got := Buildable(&s, c, config.Default())
+	if want := []string{"abri_de_fortune", "hamac"}; !slices.Equal(got, want) {
+		t.Errorf("without camp element: %v, want %v (books owned or not)", got, want)
+	}
+	if _, err := Build(&s, c, config.Default(), "douche", noon); err == nil || !strings.Contains(err.Error(), "abri de fortune") {
+		t.Errorf("douche built before the abri de fortune: %v", err)
+	}
 	for id, it := range c.Items {
 		if it.Category == "book" {
 			delete(s.Inventory, id)
 		}
 	}
-	got := Buildable(&s, c)
-	if !contains(got, "douche") || !contains(got, "jardin") || contains(got, "forge_personnelle") {
-		t.Errorf("without books: %v", got)
+	s.Inventory["abri_de_fortune"], s.Inventory["hamac"] = 1, 1
+	got = Buildable(&s, c, config.Default())
+	want := []string{"barriere_en_bois", "digue_de_retenue", "douche", "muret_de_pierre", "protege_feu", "recuperateur_d_eau", "toit_de_feuilles"}
+	if !slices.Equal(got, want) {
+		t.Errorf("after the abri de fortune: %v, want %v", got, want)
 	}
-	s.Inventory["douche_fermee"] = 1 // level 2: the douche (1) is of no use, the douche en pierre (3) is
-	got = Buildable(&s, c)
-	if contains(got, "douche") || contains(got, "douche_fermee") || !contains(got, "douche_en_pierre") {
+	s.Inventory["douche_fermee"] = 1 // an element of the chain owned: the chain leaves the list
+	got = Buildable(&s, c, config.Default())
+	if contains(got, "douche") || contains(got, "douche_fermee") || contains(got, "douche_en_pierre") {
 		t.Errorf("with a douche fermée: %v", got)
 	}
 	if _, err := Build(&s, c, config.Default(), "douche", noon); err == nil {
 		t.Error("a lower douche was built")
 	}
+	if _, err := Build(&s, c, config.Default(), "douche_en_pierre", noon); err == nil {
+		t.Error("a douche en pierre was built without evolving")
+	}
+	s.Aptitudes = map[string]int{"maitrise_de_la_terre": 1} // the wiki condition of the jardin
+	if got := Buildable(&s, c, config.Default()); !contains(got, "jardin") {
+		t.Errorf("jardin not offered with Maîtrise de la Terre 1: %v", got)
+	}
 	if !sort.StringsAreSorted(got) {
 		t.Error("Buildable is not in alphabetical order (retro campement.html)")
+	}
+}
+
+// Evolve takes the recipe of the next element and replaces the owned one; it refuses without the ingredients, without
+// the element, at the end of a chain, and when the wiki conditions of the next level are not met.
+func TestEvolve(t *testing.T) {
+	c := loadReal(t)
+	cfg := config.Default()
+	s := campPlayer(t, c)
+	s.Inventory["abri_de_fortune"] = 1
+	bois := s.Inventory["bois"]
+	res, err := Evolve(&s, c, cfg, "abri_de_fortune", noon)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if s.Inventory["abri_de_fortune"] != 0 || s.Inventory["abri_en_bois"] != 1 || s.Inventory["bois"] != bois-100 {
+		t.Errorf("after Evolve: abri %d, abri en bois %d, bois %d (was %d)", s.Inventory["abri_de_fortune"], s.Inventory["abri_en_bois"], s.Inventory["bois"], bois)
+	}
+	if len(res.Messages) != 1 || res.Messages[0] != "Vous avez fabriqué 1 abri en bois" {
+		t.Errorf("messages %q", res.Messages)
+	}
+	if _, err := Evolve(&s, c, cfg, "abri_de_fortune", noon); err == nil {
+		t.Error("evolved an element not owned")
+	}
+	// level 3: every other base chain at level 2 and 1 point of Construction (wiki)
+	if _, err := Evolve(&s, c, cfg, "abri_en_bois", noon); err == nil || Evolvable(&s, c, "abri_en_bois") != "" {
+		t.Error("abri en pierre without the other base elements at level 2")
+	}
+	campReady(&s, c, 2, "abri_en_bois")
+	s.Aptitudes = map[string]int{}
+	if _, err := Evolve(&s, c, cfg, "abri_en_bois", noon); err == nil || !strings.Contains(err.Error(), "Construction") {
+		t.Errorf("abri en pierre without Construction: %v", err)
+	}
+	s.Aptitudes["construction"] = 1
+	if Evolvable(&s, c, "abri_en_bois") != "abri_en_pierre" {
+		t.Error("abri en pierre not evolvable once the conditions are met")
+	}
+	s.Inventory["pierre"] = 10
+	before := clone(s)
+	if _, err := Evolve(&s, c, cfg, "abri_en_bois", noon); err == nil || !strings.Contains(err.Error(), "ingrédients") {
+		t.Errorf("evolved without the ingredients: %v", err)
+	}
+	if s.Inventory["abri_en_bois"] != 1 || s.Inventory["pierre"] != before.Inventory["pierre"] {
+		t.Error("a refusal changed the state")
+	}
+	s.Inventory["hamac"] = 1
+	if _, err := Evolve(&s, c, cfg, "hamac", noon); err == nil {
+		t.Error("the hamac evolved")
+	}
+	// the douche fermée keeps the shower, at a higher level
+	s.Inventory["douche"] = 1
+	delete(s.Inventory, "douche_fermee")
+	if _, err := Evolve(&s, c, cfg, "douche", noon); err != nil {
+		t.Fatal(err)
+	}
+	if lvl := EquipmentLevel(&s, c, c.Actions["prendre_une_douche"]); lvl != 2 {
+		t.Errorf("shower level %d after the evolution, want 2", lvl)
 	}
 }
 
@@ -118,6 +235,7 @@ func TestShowerBuiltThenUsed(t *testing.T) {
 	c := loadReal(t)
 	cfg := config.Default()
 	s := campPlayer(t, c)
+	s.Inventory[ShelterItem] = 1
 	s.Vitals[content.Hygiene] = 10
 	has := func() bool {
 		for _, a := range Available(&s, c, cfg, noon) {
@@ -152,6 +270,7 @@ func TestGeneratedCraftTargetsObtainable(t *testing.T) {
 	for _, n := range []int{9, 12, 20, 35, 60} {
 		for seed := int64(1); seed <= 60; seed++ {
 			s := campPlayer(t, c)
+			s.Inventory[ShelterItem] = 1
 			s.Level, s.Seed = n, seed
 			if seed%3 == 0 { // few books
 				for id, it := range c.Items {

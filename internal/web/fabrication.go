@@ -19,7 +19,7 @@ import (
 // la carte au trésor. Le formulaire est POST /jeu/fabriquer_objet.html (quantite, fabricable).
 
 // fabCat is one entry of #menu-fabrication: the ?id= of the capture, its label, the <h2> of its section (guess except
-// for Objets, [D]fabrication.html?id=16) and the item categories it lists. The retro has no camp category.
+// for Objets, [D]fabrication.html?id=16, and Vêtements, joueur/pages …goto-jeu_fabrication.html_id_15) and the item categories it lists. The retro has no camp category.
 type fabCat struct {
 	ID         int
 	Label      string
@@ -33,7 +33,7 @@ var fabCats = []fabCat{
 	{12, "Bidouilles", "Fabriquer des bidouilles", []string{"bidouille"}},
 	{16, "Objets", "Fabriquer des objets de quête", []string{"quete"}},
 	{13, "Outils", "Fabriquer des outils", []string{"tool"}},
-	{15, "Vêtements", "Fabriquer des vêtements", []string{"clothing"}},
+	{15, "Vêtements", "Fabriquer des vêtements en tissu", []string{"clothing"}}, // retro: joueur/pages …2026-11-29T23-00-26-145Z-goto-jeu_fabrication.html_id_15
 }
 
 // fabDescriptions are the descriptions the captures show in the tooltip of the product.

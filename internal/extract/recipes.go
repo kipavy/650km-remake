@@ -412,7 +412,14 @@ func buildRecipe(r rawItem, resolve func(ingredient) string, bookIDs map[string]
 		}
 		rec.Book = id
 	}
-	if extra := unlockLeftover(r.BookCell, r.BookRef); extra != "" {
+	if extra := unlockLeftover(r.BookCell, r.BookRef); r.Category == "camp" {
+		// the aptitudes and the base level of a camp element are modelled (campChains): only the rest is logged
+		extra = campAptitudeRe.ReplaceAllString(r.BookCell, "")
+		extra = unlockLeftover(campAllLevelRe.ReplaceAllString(wikitext.PlainText(extra), ""), r.BookRef)
+		if extra != "" {
+			log.Add("Non modélisé", "recette %s : condition « %s » non modélisée", r.ID, extra)
+		}
+	} else if extra != "" {
 		log.Add("Non modélisé", "recette %s : condition « %s » non modélisée", r.ID, extra)
 	}
 	if r.BookRef == "" {

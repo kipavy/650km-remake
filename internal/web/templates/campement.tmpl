@@ -3,10 +3,14 @@
   joueur/pages crawl-jeu_campement.html (avec campement, « Constructions disponibles ») et …goto-jeu_fabriquer_campement.html_id_405
   (#information « Vous avez fabriqué 1 hamac », « Actions disponibles », « Elements de votre campement »).
   guess : le résultat d'une action est écrit dans #information (le rétro n'a que celui d'une fabrication sous les yeux), sans image ;
-  les actions n'y sont offertes qu'au campement ; la sécurité ne compte que l'abri de fortune ; le lien actionner.html?id=<n> porte
+  les actions n'y sont offertes qu'au campement ; la sécurité est la somme des « Sécurité : +N » du wiki ; le lien actionner.html?id=<n> porte
   notre retro_id (le rétro y met l'id de l'élément, ex. 6644).
+  Elements possédés et « Evoluer » : joueur/pages …2026-11-29T22-59-38-622Z-goto-jeu_campement.html (coûts de l'élément suivant,
+  lien evoluer_campement.html?id=<id de l'élément possédé>, image de l'élément suivant à droite ; le hamac n'a ni coût ni évolution).
+  guess : sans campement, un refus (#information n'existe pas) est écrit au-dessus de l'image, en rouge.
 */}}{{define "content"}}
-{{if not .HasCamp}}<img src="/media/7/images/pasdecampement.jpg" alt="" />{{else}}
+{{if not .HasCamp}}{{range .Info}}<div class="text"{{if .Error}} style="color: #cd4f41;"{{end}}>{{.Text}}{{if .Bold}}<b>{{.Bold}}</b>{{end}}</div>
+{{end}}<img src="/media/7/images/pasdecampement.jpg" alt="" />{{else}}
 <div id="campement-informations">
     <div id="maladie">
         <div class="text">Résistance aux maladies :</div>
@@ -39,9 +43,20 @@
 <div class="souligne"></div>
 <div class="habitat">
     {{range .Elements}}<div class="campement-element-{{.Side}}">
-        <img title="" style="display: block; margin-right:5px; float: left;" onmouseover="affiche('','<b>{{.Name}}</b>')" onmouseout="affiche('cache')" src="{{.Image}}" alt="{{.Name}}">
+        <img title="" style="display: block; margin-right:5px; float: left;" onmouseover="affiche('','<b>{{.Name}}</b>{{if .Solidity}}<br />Solidité: {{.Solidity}}{{end}}')" onmouseout="affiche('cache')" src="{{.Image}}" alt="{{.Name}}">
         <div class="campement-element-description">{{range $i, $l := .Desc}}{{if $i}} <br> {{end}}{{$l}}{{end}}</div>
         <div class="campement-element-unite">
+            {{if .Next}}{{range .Costs}}<div class="campement-element-sous-unite">
+                <img style="display: block; margin-right:5px; float: left;" onmouseover="affiche('','<b>{{.Name}}</b><br/>{{.Stock}} en stock')" onmouseout="affiche('cache')" src="{{.Image}}" alt="{{.Name}}" title="">{{.Qty}}
+            </div>
+            {{end}}<div class="campement-element-evolution">
+                <br>
+                <div class="lien-evoluer">
+                    <a href="/jeu/evoluer_campement.html?id={{.ID}}">Evoluer</a>
+                </div>
+                <img style="display: block; float: right; margin-right: 0; margin-left: 5px; margin-top: 5px;" title="" onmouseover="affiche('','{{.Next.Name}}')" onmouseout="affiche('cache')" src="{{.Next.Image}}" alt="{{.Next.Name}}">
+            </div>
+            {{end}}
         </div>
     </div>
     {{end}}

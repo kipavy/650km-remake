@@ -601,3 +601,35 @@ Constats :
   - Noms affichés différents du terrain : B7 « Grotte » (grotte humide chez nous), C2 « Jungle » (statue de l'Ancien), D8 « Marae huna » (ruine : nom de la ruine de Shaolan, `wiki:Ruines`), G7 « Clairière » (arbre creux). Non corrigé : les lieux spéciaux sont peut-être masqués hors événement ou quête.
   - Trouvailles aléatoires en marchant (barre de céréales, vieux parchemin pirate) : à comparer avec le remake.
 
+- **Campement, constructions et évolutions** (joueur/pages `crawl-jeu_campement.html`, `…2026-11-28T18-22-26-220Z…`,
+  `…2026-11-28T20-44-38-566Z…`, `…2026-11-29T17-06-52-228Z…`, `…2026-11-29T22-59-38-622Z-goto-jeu_campement.html`) :
+  - Corrigé : « Constructions disponibles » listait à plat ~70 éléments (toute recette de campement sans livre). Le rétro
+    n'offre que l'abri de fortune et le hamac sans élément, puis, l'abri construit, le premier élément des sept autres chaînes
+    (barrière en bois, digue de retenue, douche, muret de pierre, protège feu, récupérateur d'eau, toit de feuilles), et un
+    élément construit passe dans « Elements de votre campement » (`game.Buildable`). Les éléments suivants ne s'obtiennent
+    que par « Evoluer ». guess : les éléments à livre (atelier de poterie, forge, presse, bassins, alambic) attendent aussi
+    l'abri ; un monument n'est offert qu'avec ses 40 points de dévotion (la capture n'en montre aucun, alors que tout joueur
+    a le journal des anciens).
+  - Corrigé : « Elements de votre campement » reprend le balisage du rétro : infobulle « <b>nom</b><br />Solidité: N »
+    (« <b>hamac</b> » seul), coûts de l'élément suivant, bloc `campement-element-evolution` avec
+    `lien-evoluer` → `/jeu/evoluer_campement.html?id=<id de l'élément possédé>` et l'image de l'élément suivant à droite ;
+    le hamac n'a ni coûts ni évolution. Nouvelle route `GET /jeu/evoluer_campement.html` (mêmes gardes que
+    `fabriquer_campement.html`) : prend la recette de l'élément suivant et remplace l'élément (`game.Evolve`). guess : le
+    message (« Vous avez fabriqué 1 abri en bois », comme une construction), les refus, et l'absence du bloc « Evoluer » tant
+    que les conditions du wiki pour le niveau suivant ne sont pas remplies.
+  - Corrigé : descriptions des sept éléments de la capture (douche, récupérateur d'eau, barrière, digue, muret, protège feu,
+    toit de feuilles) ; ordre des coûts tissu, feuille, pierre, silex, bois ; sécurité = somme des « Sécurité : +N » du wiki
+    (guess ; 5 sur la capture avec abri, douche, hamac et récupérateur).
+  - Corrigé (guess) : sans campement, un refus de `fabriquer_campement.html` était perdu ; il s'affiche au-dessus de
+    `pasdecampement.jpg`.
+- **Icônes trop grandes** (campement et `fabrication.html?id=15`) : le remake affiche les images du wiki (60×60, et 250×250
+  pour le récupérateur d'eau filtrée, le toit de bois renforcé et le toit en tôle renforcé), là où le rétro a deux icônes par
+  objet : une grande (inventaire, produit, élément de campement) et une petite dans les lignes d'ingrédients
+  (`objets/7/61507078.gif` pour le tissu de la fabrication, `objets/7/58576106.gif` dans l'inventaire). Les gifs du rétro vus
+  dans les captures (33 couples nom/chemin : abri de fortune 73, abri en bois 78, barrière en bois 76, digue 211, douche 74,
+  douche fermée 195, hamac 405, muret 218, protège feu 224, récupérateur d'eau 75 et propre 196, toit de feuilles 77, bois 2,
+  feuille 4, pierre 3, silex 9, tissu 7, tôle 11, viande 10, fruits et légumes 5, vêtements en tissu 80, 81, 251, 260–262) ne
+  sont ni dans `joueur/pages/crawl-*` ni dans l'archive, sauf fruits et légumes (objets/5) ; non téléchargés. Corrigé (guess) :
+  `layout_jeu.tmpl` borne les images `/wiki-img/` à 60 px (produits, éléments), 25 px dans les lignes d'ingrédients (taille des
+  petites icônes archivées, objets/280–283 et 309) et 40 px pour l'élément suivant d'« Evoluer ». Le titre de la section
+  Vêtements devient « Fabriquer des vêtements en tissu », comme la capture (seule section vue, avec le manuel de couture 1).

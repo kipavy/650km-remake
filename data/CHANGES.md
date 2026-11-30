@@ -556,3 +556,19 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
 - **Rencontre à la chasse** : 14 « Chasser » sur 14 rencontrent un animal à Chasse 0 sur le rétro (2026-11-29) ;
   `hunt.encounter_base` et `hunt.encounter_max` passent à 1 (le forum de 2008 disait « 9 fois sur 10 je ne trouve rien »).
   Un coma pendant un combat s'affiche aussi sur `combat.html` (« Votre adversaire a été trop puissant cette fois… »).
+- **Chaînes d'évolution du campement** (`campement.html`, 2026-11-28/29 ; `Équipement du campement.wiki`) : chaque élément
+  de campement porte `evolves_to` / `evolves_from` / `evolves_source` (`internal/extract/camp_chains.go`). Équipement de base :
+  sept chaînes (abri, barrière, muret, digue, douche, récupérateur d'eau, toit) lues niveau par niveau sur le wiki, familles
+  déduites des noms et descriptions (« contre la faune » muret → mur de tôle, « encaisser les inondations » digue → parapet) ;
+  abri de fortune → abri en bois, douche → douche fermée et récupérateur d'eau → récupérateur d'eau propre sont `retro`
+  (image de l'élément suivant à côté de « Evoluer »). Hors équipement de base, la ligne suivante d'un même tableau au niveau
+  suivant (bassin de pisciculture → à bac, jardin → jardin botanique → potager, protège feu → renforcé, garde-manger →
+  hermétique, alambic en tôle → en fer). Le coût d'une évolution est la recette de l'élément suivant (identique sur la capture).
+- **Conditions du campement modélisées** : `requires_base_level` et `requires_aptitudes` lus sur le wiki (niveaux 3–4 : autres
+  équipements de base au niveau 2 et 1 point de Construction ; niveau 5 : niveau 4 et 1 point d'Architecture ; 6 : 15 points ;
+  7 : 20 points ; garde-manger : équipements au niveau 2 ; garde-manger hermétique : Construction 15 ; jardin, jardin
+  botanique, potager : Maîtrise de la Terre/de l'Eau, Culture ; bassins : Pêche 10/20). `camp_base` marque l'équipement de base,
+  `security` reprend « Sécurité : +N ». Ces conditions disparaissent de la section « Non modélisé » d'`extract-log.md`.
+- **Ids de construction relevés** : 78 abri en bois, 195 douche fermée, 196 récupérateur d'eau propre passent de `guess`
+  (6000, 6025, 6056) à `retro` : chemin `media/7/data/objets/<id>/` de leur image sur la capture, égal à l'id de construction
+  pour tous les éléments vus avec les deux.

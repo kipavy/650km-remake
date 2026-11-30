@@ -153,7 +153,7 @@ func TestMonumentNeeds40(t *testing.T) {
 	s := statuePlayer(t, c, cfg, "shaolan")
 	camp := s.Pos
 	s.Camp = &camp
-	s.Inventory = map[string]int{"journal_des_anciens": 1, "bois": 500, "feuille": 500, "fruits_et_legumes": 500}
+	s.Inventory = map[string]int{"journal_des_anciens": 1, "bois": 500, "feuille": 500, "fruits_et_legumes": 500, "abri_de_fortune": 1}
 	s.Devotion = map[string]int{"shaolan": 39}
 	if _, err := Build(&s, c, cfg, "monument_de_shaolan", now); !errors.Is(err, ErrRefused) || s.Inventory["bois"] != 500 {
 		t.Errorf("39 points: %v", err)

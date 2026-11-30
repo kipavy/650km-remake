@@ -90,6 +90,7 @@ func (s *server) routes() {
 	s.handle("GET /jeu/action.html", http.AllowQuerySemicolons(s.requireUser(http.HandlerFunc(s.ajaxAction))))
 	s.handle("GET /jeu/actionner.html", s.requireUser(sameOriginOnly(s.comaGuard(http.HandlerFunc(s.actionner)))))
 	s.handle("GET /jeu/fabriquer_campement.html", s.requireUser(sameOriginOnly(s.comaGuard(http.HandlerFunc(s.fabriquerCampement)))))
+	s.handle("GET /jeu/evoluer_campement.html", s.requireUser(sameOriginOnly(s.comaGuard(http.HandlerFunc(s.evoluerCampement)))))
 	s.handle("GET /jeu/objectifs.html", s.jeuPage(http.HandlerFunc(s.objectifs)))
 	s.handle("GET /jeu/coma.html", s.requireUser(http.HandlerFunc(s.coma)))
 	s.handle("GET /jeu/combat.html", s.requireUser(s.pauseGuard(http.HandlerFunc(s.combat)))) // no comaGuard: a fight can end in a coma

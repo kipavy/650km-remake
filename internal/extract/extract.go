@@ -75,6 +75,9 @@ func Extract(dir string) (*Bundle, *Log, error) {
 	reconcileAnimalsAndDiseases(b, log)
 	fixImages(b, dir, log)
 	resolveGrants(b, log)
+	if err := campChains(dir, b, log); err != nil {
+		return nil, nil, err
+	}
 
 	for _, id := range sortedKeys(mapMarine) {
 		log.Add("Corrections", "%s : marine (classé terrain rare non marin par Terrains.wiki) d'après les légendes des cartes — %s", id, mapMarine[id])

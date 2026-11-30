@@ -243,6 +243,24 @@ func (c *Content) Validate() error {
 		if _, ok := c.Actions[i.Grants]; i.Grants != "" && !ok {
 			v.add("items.yaml", id, "grants unknown action %q", i.Grants)
 		}
+		if i.EvolvesTo != "" {
+			if n, ok := c.Items[i.EvolvesTo]; !ok || n.EvolvesFrom != id || i.Category != "camp" || n.Category != "camp" {
+				v.add("items.yaml", id, "evolves_to %q: not a camp element evolving from %s", i.EvolvesTo, id)
+			}
+			if i.EvolvesSource != "wiki" && i.EvolvesSource != "retro" {
+				v.add("items.yaml", id, "invalid evolves_source %q (want wiki or retro)", i.EvolvesSource)
+			}
+		} else if i.EvolvesSource != "" {
+			v.add("items.yaml", id, "evolves_source without evolves_to")
+		}
+		if p, ok := c.Items[i.EvolvesFrom]; i.EvolvesFrom != "" && (!ok || p.EvolvesTo != id) {
+			v.add("items.yaml", id, "evolves_from %q does not evolve into %s", i.EvolvesFrom, id)
+		}
+		for _, a := range sortedKeys(i.RequiresAptitudes) {
+			if _, ok := c.Aptitudes[a]; !ok || i.RequiresAptitudes[a] < 1 {
+				v.add("items.yaml", id, "requires_aptitudes %q: unknown aptitude or points %d < 1", a, i.RequiresAptitudes[a])
+			}
+		}
 		if !validWeaponType[i.WeaponType] {
 			v.add("items.yaml", id, "invalid weapon_type %q (want hast, distance or corps_a_corps)", i.WeaponType)
 		}

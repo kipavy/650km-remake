@@ -292,21 +292,14 @@
 - petit_dino : action chasse_avec_le_petit_dino non modélisée, ignorée
 - recette alambic_en_fer : condition « Livre de métallurgie 4 » non modélisée
 - recette alambic_en_tole : condition « Livre de métallurgie 2 » non modélisée
-- recette bassin_de_pisciculture : condition « Pêche : 10 » non modélisée
-- recette bassin_de_pisciculture_a_bac : condition « Pêche : 20 » non modélisée
 - recette bouteille_d_huile : débloquée par Presse à huile, non modélisé
 - recette brique : débloquée par Atelier de poterie, non modélisé
 - recette forge_personnelle : condition « Livre de métallurgie 2 » non modélisée
-- recette garde_manger : condition « Tous les équipements sont aux Niveau 2 » non modélisée
-- recette garde_manger_hermetique : condition « Construction : 15 » non modélisée
 - recette hache_de_bucheron : condition « Aptitude Bûcheronnage: niveau 1 » non modélisée
-- recette jardin : condition « Maîtrise de la Terre : 1 » non modélisée
-- recette jardin_botanique : condition « Maîtrise de la Terre : 20 Maîtrise de l'Eau : 1 » non modélisée
 - recette lance_empoisonnee : condition « Objet de quête » non modélisée
 - recette lance_empoisonnee : débloquée par Chasser des animaux puissants, non modélisé
 - recette machette_a_bois : condition « À l'inscription » non modélisée
 - recette pioche_de_mineur : condition « Aptitude Excavation: niveau 1 » non modélisée
-- recette potager : condition « Maîtrise de la Terre : 20 Maîtrise de l'Eau : 20 Culture : 1 » non modélisée
 
 ## Nowel (plan 4c)
 

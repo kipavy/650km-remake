@@ -3,12 +3,14 @@ package extract
 // campBuildIDs are the ids of GET /jeu/fabriquer_campement.html?id=<n>, the construction link of campement.html, by camp
 // element (every recipe of category camp, plus the hamac which has none). 73 abri de fortune, 74 douche, 75 récupérateur
 // d'eau, 76 barrière en bois, 77 toit de feuilles, 211 digue de retenue, 218 muret de pierre, 224 protège feu and 405
-// hamac are read in the captures of the retro (retro); the others are a guess, frozen here (>= 6000, clear of the usable
+// hamac are read in the captures of the retro (retro); 78 abri en bois, 195 douche fermée and 196 récupérateur d'eau
+// propre too, from the path of their image beside « Evoluer » (media/7/data/objets/<id>/…, the same id as the
+// construction link for every element seen with both); the others are a guess, frozen here (>= 6000, clear of the usable
 // objects 3000-3065 and the recipes 5000-5999): never renumber, a stale link would build something else. A new camp
 // recipe needs a line here, the extraction fails without it.
 var campBuildIDs = map[string]retroID{
 	"abri_de_fortune":                     {73, "retro"},
-	"abri_en_bois":                        {6000, "guess"},
+	"abri_en_bois":                        {78, "retro"},
 	"abri_en_brique":                      {6001, "guess"},
 	"abri_en_pierre":                      {6002, "guess"},
 	"abri_en_tole":                        {6003, "guess"},
@@ -33,7 +35,7 @@ var campBuildIDs = map[string]retroID{
 	"douche_en_pierre_fermee":             {6022, "guess"},
 	"douche_en_tole":                      {6023, "guess"},
 	"douche_en_tole_renforcee":            {6024, "guess"},
-	"douche_fermee":                       {6025, "guess"},
+	"douche_fermee":                       {195, "retro"},
 	"forge_personnelle":                   {6026, "guess"},
 	"garde_manger":                        {6027, "guess"},
 	"garde_manger_hermetique":             {6028, "guess"},
@@ -66,7 +68,7 @@ var campBuildIDs = map[string]retroID{
 	"recuperateur_d_eau_filtree_pure":     {6053, "guess"},
 	"recuperateur_d_eau_limpide":          {6054, "guess"},
 	"recuperateur_d_eau_limpide_filtree":  {6055, "guess"},
-	"recuperateur_d_eau_propre":           {6056, "guess"},
+	"recuperateur_d_eau_propre":           {196, "retro"},
 	"toit_de_bois":                        {6057, "guess"},
 	"toit_de_bois_renforce":               {6058, "guess"},
 	"toit_de_feuilles":                    {77, "retro"},

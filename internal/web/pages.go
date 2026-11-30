@@ -10,7 +10,9 @@ import (
 	"sort"
 	"strconv"
 	"strings"
+	"time"
 
+	"km650/internal/config"
 	"km650/internal/content"
 	"km650/internal/game"
 	"km650/internal/store"
@@ -301,11 +303,18 @@ const apRetroImage = "media/7/data/objets/309/31114649.gif"
 // pages of the autonomous player (joueur/pages crawl-jeu_campement.html, …goto-jeu_fabriquer_campement.html_id_405).
 
 type campElement struct {
-	ID          int // retro id of the construction (fabriquer_campement.html?id=)
+	ID          int // retro id of the element (fabriquer_campement.html?id= / evoluer_campement.html?id=)
 	Name, Image string
+	Solidity    int // in the tooltip of an owned element: « <b>abri de fortune</b><br />Solidité: 50 »
 	Desc        []string
 	Side        string // gauche or droit
 	Costs       []campCost
+	Next        *campNext // the evolution of an owned element, nil when it has none
+}
+
+// campNext is the « Evoluer » block of an owned element: the next element of its chain.
+type campNext struct {
+	Name, Image string
 }
 
 type campCost struct {
@@ -332,13 +341,21 @@ type campementData struct {
 
 const builtPrefix = "Vous avez fabriqué "
 
-// campDescriptions are the retro texts of the camp elements seen in a capture; the others have none (guess).
+// campDescriptions are the retro texts of the camp elements seen in a capture (joueur/pages
+// …2026-11-29T22-59-38-622Z-goto-jeu_campement.html); the others have none (guess).
 var campDescriptions = map[string][]string{
-	"hamac":           {"Cet élément de campement débloque une action qui vous permet de récupérer 100% d'énergie une fois par jour."},
-	"abri_de_fortune": {"Un abri rudimentaire.", "Sécurité du campement : +5 points."},
+	"hamac":              {"Cet élément de campement débloque une action qui vous permet de récupérer 100% d'énergie une fois par jour."},
+	"abri_de_fortune":    {"Un abri rudimentaire.", "Sécurité du campement : +5 points."},
+	"barriere_en_bois":   {"Une barrière rudimentaire.", "Sécurité du campement : +5 points."},
+	"digue_de_retenue":   {"Une digue rudimentaire.", "( permet d'encaisser les inondations )"},
+	"douche":             {"Une douche rudimentaire pour se laver.", "Hygiène : +5% utilisable 1 fois par jour."},
+	"muret_de_pierre":    {"Un petit muret de pierre contre la faune.", "Sécurité du campement : +5 points."},
+	"protege_feu":        {"Permet de maintenir du feu en état.", "Résistance aux maladies : +2%"},
+	"recuperateur_d_eau": {"Une réserve d'eau à boire.", "Soif : +5% utilisable 1 fois par jour."},
+	"toit_de_feuilles":   {"Un toit protecteur si l'on dort au camp à minuit.  Résistance aux maladies : +5%"},
 }
 
-var campCostOrder = []string{"feuille", "pierre", "bois"}
+var campCostOrder = []string{"tissu", "feuille", "pierre", "silex", "bois"}
 
 func campCostRank(id string) int {
 	if i := slices.Index(campCostOrder, id); i >= 0 {
@@ -350,12 +367,37 @@ func campCostRank(id string) int {
 // levelUpMessage is the retro text (#information of joueur/pages crawl-jeu_campement.html).
 const levelUpMessage = "Bravo, vous avez passé un niveau !"
 
-// campSecurity is the security of the camp. guess: only the abri de fortune (+5 points, retro text) counts.
-func campSecurity(st *game.State) int {
-	if st.Inventory["abri_de_fortune"] > 0 {
-		return 5
+// campSecurity is the security of the camp: the sum of the « Sécurité : +N » (wiki) of the owned elements. The retro
+// shows 5 with an abri de fortune (+5), a douche, a hamac and a récupérateur d'eau; the sum is a guess.
+func campSecurity(st *game.State, c *content.Content) int {
+	n := 0
+	for id, q := range st.Inventory {
+		if it := c.Items[id]; q > 0 && it.Category == "camp" {
+			n += it.Security
+		}
 	}
-	return 0
+	return n
+}
+
+// campCosts lists the ingredients of the recipe of item, in the order of the retro (tissu, feuille, pierre, silex, bois).
+func (s *server) campCosts(st *game.State, item string) []campCost {
+	rec, _ := recipeOf(s.content, item) // the hamac is free: no recipe
+	var needs []string
+	for need := range rec.Needs {
+		needs = append(needs, need)
+	}
+	slices.SortFunc(needs, func(a, b string) int {
+		ra, rb := campCostRank(a), campCostRank(b)
+		if ra != rb {
+			return ra - rb
+		}
+		return strings.Compare(a, b)
+	})
+	var out []campCost
+	for _, need := range needs {
+		out = append(out, campCost{Name: strings.ToLower(s.name(need)), Image: s.image(need), Qty: rec.Needs[need], Stock: st.Inventory[need]})
+	}
+	return out
 }
 
 func (s *server) campement(w http.ResponseWriter, r *http.Request) {
@@ -381,34 +423,29 @@ func (s *server) campement(w http.ResponseWriter, r *http.Request) {
 	}
 	d.HasCamp = true
 	d.AtCamp = *st.Camp == st.Pos
-	d.Security = campSecurity(&st)
+	d.Security = campSecurity(&st, c)
 	var ids []string
 	for id, it := range c.Items {
 		if it.Category == "camp" && st.Inventory[id] > 0 {
 			ids = append(ids, id)
 		}
 	}
-	sort.Strings(ids)
+	sort.Strings(ids) // retro: abri de fortune, douche, hamac, récupérateur d'eau
 	for _, id := range ids {
-		d.Elements = append(d.Elements, campElement{Name: strings.ToLower(s.name(id)), Image: s.image(id), Desc: campDescriptions[id]})
+		it := c.Items[id]
+		e := campElement{ID: it.BuildID, Name: strings.ToLower(s.name(id)), Image: s.image(id), Desc: campDescriptions[id]}
+		e.Solidity = it.Durability
+		// guess: the evolution is shown only when the wiki conditions of the next level are met (the retro shows it
+		// for level 1 → 2, which has none)
+		if next := game.Evolvable(&st, c, id); next != "" {
+			e.Costs = s.campCosts(&st, next)
+			e.Next = &campNext{Name: strings.ToLower(s.name(next)), Image: s.image(next)}
+		}
+		d.Elements = append(d.Elements, e)
 	}
-	for _, id := range game.Buildable(&st, c) { // guess: shown while the book is owned and no equal or better element is
-		rec, _ := recipeOf(c, id) // the hamac is free: no recipe
+	for _, id := range game.Buildable(&st, c, s.cfg) {
 		e := campElement{ID: c.Items[id].BuildID, Name: strings.ToLower(s.name(id)), Image: s.image(id), Desc: campDescriptions[id]}
-		var needs []string
-		for need := range rec.Needs {
-			needs = append(needs, need)
-		}
-		slices.SortFunc(needs, func(a, b string) int { // the retro lists feuille, pierre, bois
-			ra, rb := campCostRank(a), campCostRank(b)
-			if ra != rb {
-				return ra - rb
-			}
-			return strings.Compare(a, b)
-		})
-		for _, need := range needs {
-			e.Costs = append(e.Costs, campCost{Name: strings.ToLower(s.name(need)), Image: s.image(need), Qty: rec.Needs[need], Stock: st.Inventory[need]})
-		}
+		e.Costs = s.campCosts(&st, id)
 		d.Builds = append(d.Builds, e)
 	}
 	for _, list := range [][]campElement{d.Elements, d.Builds} {
@@ -433,19 +470,30 @@ func (s *server) campement(w http.ResponseWriter, r *http.Request) {
 // A GET that changes the state: refused cross-site like action.html. It builds the element and goes back to the camp page,
 // which shows the result (the retro prints it on the answer itself; a redirect keeps a reload from replaying the link).
 func (s *server) fabriquerCampement(w http.ResponseWriter, r *http.Request) {
+	s.campLink(w, r, "Construction inconnue.", game.Build)
+}
+
+// evoluerCampement is GET /jeu/evoluer_campement.html?id=<n>, the « Evoluer » link of an owned element of campement.html
+// (retro: the id is the one of the owned element, evoluer_campement.html?id=73 for the abri de fortune). Same guards and
+// answer as fabriquerCampement.
+func (s *server) evoluerCampement(w http.ResponseWriter, r *http.Request) {
+	s.campLink(w, r, "Elément inconnu.", game.Evolve)
+}
+
+func (s *server) campLink(w http.ResponseWriter, r *http.Request, unknown string,
+	act func(*game.State, *content.Content, config.Config, string, time.Time) (game.Result, error)) {
 	if crossSite(r) {
 		http.Error(w, "Requête refusée.", http.StatusForbidden)
 		return
 	}
 	done := func(f flash) { redirectFlash(w, r, "/jeu/campement.html", f) }
-	var item string
 	id := 0
 	if n, err := strconv.Atoi(r.URL.Query().Get("id")); err == nil {
 		id = n
 	}
-	item, _ = game.BuildItem(s.content, id)
+	item, _ := game.BuildItem(s.content, id)
 	if item == "" {
-		done(flash{Error: true, Messages: []string{"Construction inconnue."}})
+		done(flash{Error: true, Messages: []string{unknown}})
 		return
 	}
 	uid, _ := currentUser(r)
@@ -453,7 +501,7 @@ func (s *server) fabriquerCampement(w http.ResponseWriter, r *http.Request) {
 	err := s.st.WithPlayer(uid, func(p *game.State) error {
 		game.Repair(p, s.content)
 		var err error
-		res, err = game.Build(p, s.content, s.cfg, item, s.now())
+		res, err = act(p, s.content, s.cfg, item, s.now())
 		return err
 	})
 	switch {

@@ -115,3 +115,29 @@ func TestFabricationObjetsMatchesCapture(t *testing.T) {
 		t.Error("no confirmation with the pieces missing")
 	}
 }
+
+// retroFabClothes is the capture of the Vêtements section with the manuel de couture 1.
+const retroFabClothes = "/srv/650km/joueur/pages/2026-11-29T23-00-26-145Z-goto-jeu_fabrication.html_id_15"
+
+// TestFabricationClothesTissu: the Vêtements section carries the h2 of the capture, and the icon of the tissu in the
+// ingredient rows, a 60x60 wiki image where the retro has a small icon (objets/7/61507078.gif, not archived), is bounded
+// to 25 px so that it does not cover « 0 en stock » and the quantity.
+func TestFabricationClothesTissu(t *testing.T) {
+	e := newEnvData(t, "../../assets", "../../data")
+	c := e.player(t)
+	e.setState(t, func(s *game.State) { s.Inventory["manuel_de_couture_1"], s.Inventory["tissu"] = 1, 211 })
+	body := e.get(t, c, "/jeu/fabrication.html?id=15")
+	if !strings.Contains(body, "<h2>Fabriquer des vêtements en tissu</h2>") {
+		t.Error("h2 of the capture missing")
+	}
+	if b, err := os.ReadFile(retroFabClothes); err == nil && !strings.Contains(string(b), "<h2>Fabriquer des vêtements en tissu</h2>") {
+		t.Error("the capture has another h2")
+	}
+	tissu := regexp.MustCompile(`(?s)<div class="element-unite">\s*<img class="fabrication-img" [^>]*src="/wiki-img/Tissu.gif" alt="tissu"`)
+	if !tissu.MatchString(body) {
+		t.Fatal("tissu icon not in an ingredient row")
+	}
+	if !strings.Contains(body, `.element-unite img[src^="/wiki-img/"], .campement-element-sous-unite img[src^="/wiki-img/"] { max-width: 25px; max-height: 25px; }`) {
+		t.Error("the wiki icons of the ingredient rows are not bounded")
+	}
+}

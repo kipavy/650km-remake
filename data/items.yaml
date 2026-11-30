@@ -57,6 +57,10 @@
   source: wiki
   build_id: 73
   build_id_source: retro
+  evolves_to: abri_en_bois
+  evolves_source: retro
+  camp_base: true
+  security: 5
 - id: abri_en_bois
   name: Abri en bois
   image: Abri_en_bois.gif
@@ -66,8 +70,13 @@
   book_level: 0
   level: 2
   source: wiki
-  build_id: 6000
-  build_id_source: guess
+  build_id: 78
+  build_id_source: retro
+  evolves_to: abri_en_pierre
+  evolves_from: abri_de_fortune
+  evolves_source: wiki
+  camp_base: true
+  security: 10
 - id: abri_en_brique
   name: Abri en brique
   image: Abri_en_brique.gif
@@ -79,6 +88,12 @@
   source: wiki
   build_id: 6001
   build_id_source: guess
+  evolves_from: abri_en_tole_renforce
+  camp_base: true
+  security: 35
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 20
 - id: abri_en_pierre
   name: Abri en pierre
   image: Abri_en_pierre.gif
@@ -90,6 +105,14 @@
   source: wiki
   build_id: 6002
   build_id_source: guess
+  evolves_to: abri_renforce_en_pierre_et_en_tole
+  evolves_from: abri_en_bois
+  evolves_source: wiki
+  camp_base: true
+  security: 15
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: abri_en_tole
   name: Abri en tôle
   image: Abri_en_tôle.gif
@@ -101,6 +124,14 @@
   source: wiki
   build_id: 6003
   build_id_source: guess
+  evolves_to: abri_en_tole_renforce
+  evolves_from: abri_renforce_en_pierre_et_en_tole
+  evolves_source: wiki
+  camp_base: true
+  security: 25
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 1
 - id: abri_en_tole_renforce
   name: Abri en tôle renforcé
   image: Abri_en_tôle_renforcé.gif
@@ -112,6 +143,14 @@
   source: wiki
   build_id: 6004
   build_id_source: guess
+  evolves_to: abri_en_brique
+  evolves_from: abri_en_tole
+  evolves_source: wiki
+  camp_base: true
+  security: 30
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 15
 - id: abri_renforce_en_pierre_et_en_tole
   name: Abri renforcé en pierre et en tôle
   image: Abri_renforcé_en_pierre_et_en_tôle.gif
@@ -123,6 +162,14 @@
   source: wiki
   build_id: 6005
   build_id_source: guess
+  evolves_to: abri_en_tole
+  evolves_from: abri_en_pierre
+  evolves_source: wiki
+  camp_base: true
+  security: 20
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: acier
   name: Acier
   image: Acier.gif
@@ -143,6 +190,7 @@
   source: wiki
   build_id: 6006
   build_id_source: guess
+  evolves_from: alambic_en_tole
 - id: alambic_en_tole
   name: Alambic en tôle
   image: Alambic_en_tôle.gif
@@ -154,6 +202,8 @@
   source: wiki
   build_id: 6007
   build_id_source: guess
+  evolves_to: alambic_en_fer
+  evolves_source: wiki
 - id: alcool
   name: Alcool
   image: Alcool.gif
@@ -622,6 +672,10 @@
   source: wiki
   build_id: 76
   build_id_source: retro
+  evolves_to: barriere_en_bois_renforcee
+  evolves_source: wiki
+  camp_base: true
+  security: 5
 - id: barriere_en_bois_renforcee
   name: Barrière en bois renforcée
   image: Barrière_en_bois_renforcée.gif
@@ -633,6 +687,11 @@
   source: wiki
   build_id: 6010
   build_id_source: guess
+  evolves_to: barriere_en_tole
+  evolves_from: barriere_en_bois
+  evolves_source: wiki
+  camp_base: true
+  security: 10
 - id: barriere_en_tole
   name: Barrière en tôle
   image: Barrière_en_tôle.gif
@@ -644,6 +703,14 @@
   source: wiki
   build_id: 6011
   build_id_source: guess
+  evolves_to: barriere_en_tole_barbelee
+  evolves_from: barriere_en_bois_renforcee
+  evolves_source: wiki
+  camp_base: true
+  security: 15
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: barriere_en_tole_barbelee
   name: Barrière en tôle barbelée
   image: Barrière_en_tôle_barbelée.gif
@@ -655,6 +722,14 @@
   source: wiki
   build_id: 6012
   build_id_source: guess
+  evolves_to: barriere_en_tole_renforcee
+  evolves_from: barriere_en_tole
+  evolves_source: wiki
+  camp_base: true
+  security: 20
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: barriere_en_tole_renforcee
   name: Barrière en tôle renforcée
   image: Barrière_en_tôle_renforcée.gif
@@ -666,6 +741,14 @@
   source: wiki
   build_id: 6013
   build_id_source: guess
+  evolves_to: barriere_en_tole_renforcee_barbelee
+  evolves_from: barriere_en_tole_barbelee
+  evolves_source: wiki
+  camp_base: true
+  security: 25
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 1
 - id: barriere_en_tole_renforcee_barbelee
   name: Barrière en tôle renforcée barbelée
   image: Barrière_en_tôle_renforcée_barbelée.gif
@@ -677,6 +760,12 @@
   source: wiki
   build_id: 6014
   build_id_source: guess
+  evolves_from: barriere_en_tole_renforcee
+  camp_base: true
+  security: 30
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 15
 - id: bas_de_cuissarde_brigandin
   name: Bas de cuissarde brigandin
   image: 93244572.gif
@@ -698,6 +787,10 @@
   source: wiki
   build_id: 6015
   build_id_source: guess
+  evolves_to: bassin_de_pisciculture_a_bac
+  evolves_source: wiki
+  requires_aptitudes:
+    peche: 10
 - id: bassin_de_pisciculture_a_bac
   name: Bassin de pisciculture à bac
   image: Bassin_de_pisciculture_à_bac.gif
@@ -709,6 +802,9 @@
   source: wiki
   build_id: 6016
   build_id_source: guess
+  evolves_from: bassin_de_pisciculture
+  requires_aptitudes:
+    peche: 20
 - id: baton_d_explosif_leger
   name: Bâton d'explosif léger
   image: No.png
@@ -1660,6 +1756,9 @@
   source: wiki
   build_id: 211
   build_id_source: retro
+  evolves_to: digue_de_retenue_renforcee
+  evolves_source: wiki
+  camp_base: true
 - id: digue_de_retenue_renforcee
   name: Digue de retenue renforcée
   image: Digue_de_retenue_renforcée.gif
@@ -1671,6 +1770,10 @@
   source: wiki
   build_id: 6018
   build_id_source: guess
+  evolves_to: parapet_en_pierre
+  evolves_from: digue_de_retenue
+  evolves_source: wiki
+  camp_base: true
 - id: douche
   name: Douche
   image: Douche.gif
@@ -1683,6 +1786,9 @@
   source: wiki
   build_id: 74
   build_id_source: retro
+  evolves_to: douche_fermee
+  evolves_source: retro
+  camp_base: true
 - id: douche_en_brique
   name: Douche en brique
   image: Douche_en_brique.gif
@@ -1695,6 +1801,11 @@
   source: wiki
   build_id: 6020
   build_id_source: guess
+  evolves_from: douche_en_tole_renforcee
+  camp_base: true
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 20
 - id: douche_en_pierre
   name: Douche en pierre
   image: Douche_en_pierre.gif
@@ -1707,6 +1818,13 @@
   source: wiki
   build_id: 6021
   build_id_source: guess
+  evolves_to: douche_en_pierre_fermee
+  evolves_from: douche_fermee
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: douche_en_pierre_fermee
   name: Douche en pierre fermée
   image: Douche_en_pierre_fermée.gif
@@ -1719,6 +1837,13 @@
   source: wiki
   build_id: 6022
   build_id_source: guess
+  evolves_to: douche_en_tole
+  evolves_from: douche_en_pierre
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: douche_en_tole
   name: Douche en tôle
   image: Douche_en_tôle.gif
@@ -1731,6 +1856,13 @@
   source: wiki
   build_id: 6023
   build_id_source: guess
+  evolves_to: douche_en_tole_renforcee
+  evolves_from: douche_en_pierre_fermee
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 1
 - id: douche_en_tole_renforcee
   name: Douche en tôle renforcée
   image: Douche_en_tôle_renforcée.gif
@@ -1743,6 +1875,13 @@
   source: wiki
   build_id: 6024
   build_id_source: guess
+  evolves_to: douche_en_brique
+  evolves_from: douche_en_tole
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 15
 - id: douche_fermee
   name: Douche fermée
   image: Douche_fermée.gif
@@ -1753,8 +1892,12 @@
   level: 2
   grants: prendre_une_douche
   source: wiki
-  build_id: 6025
-  build_id_source: guess
+  build_id: 195
+  build_id_source: retro
+  evolves_to: douche_en_pierre
+  evolves_from: douche
+  evolves_source: wiki
+  camp_base: true
 - id: elastique
   name: Élastique
   image: Élastique.gif
@@ -2337,6 +2480,9 @@
   source: wiki
   build_id: 6027
   build_id_source: guess
+  evolves_to: garde_manger_hermetique
+  evolves_source: wiki
+  requires_base_level: 2
 - id: garde_manger_hermetique
   name: Garde-manger hermétique
   image: Garde-manger_hermétique.gif
@@ -2348,6 +2494,9 @@
   source: wiki
   build_id: 6028
   build_id_source: guess
+  evolves_from: garde_manger
+  requires_aptitudes:
+    construction: 15
 - id: glaive_de_legionaire
   name: Glaive de légionaire
   image: 26646645.gif
@@ -2835,6 +2984,10 @@
   source: wiki
   build_id: 6029
   build_id_source: guess
+  evolves_to: jardin_botanique
+  evolves_source: wiki
+  requires_aptitudes:
+    maitrise_de_la_terre: 1
 - id: jardin_botanique
   name: Jardin botanique
   image: Jardin_botanique.gif
@@ -2847,6 +3000,12 @@
   source: wiki
   build_id: 6030
   build_id_source: guess
+  evolves_to: potager
+  evolves_from: jardin
+  evolves_source: wiki
+  requires_aptitudes:
+    maitrise_de_l_eau: 1
+    maitrise_de_la_terre: 20
 - id: javelot
   name: Javelot
   image: Javelot.gif
@@ -4001,6 +4160,14 @@
   source: wiki
   build_id: 6035
   build_id_source: guess
+  evolves_to: mur_blinde_renforce
+  evolves_from: mur_de_tole_renforce
+  evolves_source: wiki
+  camp_base: true
+  security: 25
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 1
 - id: mur_blinde_renforce
   name: Mur blindé renforcé
   image: Mur_blindé_renforcé.gif
@@ -4012,6 +4179,14 @@
   source: wiki
   build_id: 6036
   build_id_source: guess
+  evolves_to: mur_en_brique
+  evolves_from: mur_blinde
+  evolves_source: wiki
+  camp_base: true
+  security: 30
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 15
 - id: mur_de_tole
   name: Mur de tôle
   image: Mur_de_tôle.gif
@@ -4023,6 +4198,14 @@
   source: wiki
   build_id: 6037
   build_id_source: guess
+  evolves_to: mur_de_tole_renforce
+  evolves_from: muret_de_pierre_renforce
+  evolves_source: wiki
+  camp_base: true
+  security: 15
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: mur_de_tole_renforce
   name: Mur de tôle renforcé
   image: Mur_de_tôle_renforcé.gif
@@ -4034,6 +4217,14 @@
   source: wiki
   build_id: 6038
   build_id_source: guess
+  evolves_to: mur_blinde
+  evolves_from: mur_de_tole
+  evolves_source: wiki
+  camp_base: true
+  security: 20
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: mur_en_brique
   name: Mur en brique
   image: Mur_en_brique.gif
@@ -4045,6 +4236,12 @@
   source: wiki
   build_id: 6039
   build_id_source: guess
+  evolves_from: mur_blinde_renforce
+  camp_base: true
+  security: 35
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 20
 - id: muret_de_pierre
   name: Muret de pierre
   image: Muret_de_pierre.gif
@@ -4056,6 +4253,10 @@
   source: wiki
   build_id: 218
   build_id_source: retro
+  evolves_to: muret_de_pierre_renforce
+  evolves_source: wiki
+  camp_base: true
+  security: 5
 - id: muret_de_pierre_renforce
   name: Muret de pierre renforcé
   image: Muret_de_pierre_renforcé.gif
@@ -4067,6 +4268,11 @@
   source: wiki
   build_id: 6041
   build_id_source: guess
+  evolves_to: mur_de_tole
+  evolves_from: muret_de_pierre
+  evolves_source: wiki
+  camp_base: true
+  security: 10
 - id: ocarina_de_l_elu
   name: Ocarina de l'élu
   image: Ocarina_de_l'elu.gif
@@ -4355,6 +4561,11 @@
   source: wiki
   build_id: 6042
   build_id_source: guess
+  evolves_from: parapet_en_tole_blinde
+  camp_base: true
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 20
 - id: parapet_en_pierre
   name: Parapet en pierre
   image: Parapet_en_pierre.gif
@@ -4366,6 +4577,13 @@
   source: wiki
   build_id: 6043
   build_id_source: guess
+  evolves_to: parapet_en_tole
+  evolves_from: digue_de_retenue_renforcee
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: parapet_en_tole
   name: Parapet en tôle
   image: Parapet_en_tôle.gif
@@ -4377,6 +4595,13 @@
   source: wiki
   build_id: 6044
   build_id_source: guess
+  evolves_to: parapet_en_tole_renforce
+  evolves_from: parapet_en_pierre
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: parapet_en_tole_blinde
   name: Parapet en tôle blindé
   image: Parapet_en_tôle_blindé.gif
@@ -4388,6 +4613,13 @@
   source: wiki
   build_id: 6045
   build_id_source: guess
+  evolves_to: parapet_en_brique
+  evolves_from: parapet_en_tole_renforce
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 15
 - id: parapet_en_tole_renforce
   name: Parapet en tôle renforcé
   image: Parapet_en_tôle_renforcé.gif
@@ -4399,6 +4631,13 @@
   source: wiki
   build_id: 6046
   build_id_source: guess
+  evolves_to: parapet_en_tole_blinde
+  evolves_from: parapet_en_tole
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 1
 - id: parchemin_brillant
   name: Parchemin brillant
   image: Parchemin_brillant.png
@@ -4824,6 +5063,11 @@
   source: wiki
   build_id: 6047
   build_id_source: guess
+  evolves_from: jardin_botanique
+  requires_aptitudes:
+    culture: 1
+    maitrise_de_l_eau: 20
+    maitrise_de_la_terre: 20
 - id: poudre_noire
   name: Poudre noire
   image: Poudre_noire.gif
@@ -4864,6 +5108,8 @@
   source: wiki
   build_id: 224
   build_id_source: retro
+  evolves_to: protege_feu_renforce
+  evolves_source: wiki
 - id: protege_feu_renforce
   name: Protège feu renforcé
   image: Protège_feu_renforcé.gif
@@ -4875,6 +5121,7 @@
   source: wiki
   build_id: 6050
   build_id_source: guess
+  evolves_from: protege_feu
 - id: queue_en_os
   name: Queue en os
   image: Queue_en_os.gif
@@ -4962,6 +5209,9 @@
   source: wiki
   build_id: 75
   build_id_source: retro
+  evolves_to: recuperateur_d_eau_propre
+  evolves_source: retro
+  camp_base: true
 - id: recuperateur_d_eau_en_brique
   name: Récupérateur d'eau en brique
   image: Récupérateur_d'eau_en_brique.gif
@@ -4974,6 +5224,11 @@
   source: wiki
   build_id: 6051
   build_id_source: guess
+  evolves_from: recuperateur_d_eau_limpide_filtree
+  camp_base: true
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 20
 - id: recuperateur_d_eau_filtree
   name: Récupérateur d'eau filtrée
   image: Récupérateur_d'eau_filtrée.gif
@@ -4986,6 +5241,13 @@
   source: wiki
   build_id: 6052
   build_id_source: guess
+  evolves_to: recuperateur_d_eau_filtree_pure
+  evolves_from: recuperateur_d_eau_propre
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: recuperateur_d_eau_filtree_pure
   name: Récupérateur d'eau filtrée pure
   image: Récupérateur_d'eau_filtrée_pure.gif
@@ -4998,6 +5260,13 @@
   source: wiki
   build_id: 6053
   build_id_source: guess
+  evolves_to: recuperateur_d_eau_limpide
+  evolves_from: recuperateur_d_eau_filtree
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: recuperateur_d_eau_limpide
   name: Récupérateur d'eau limpide
   image: Récupérateur_d'eau_limpide.gif
@@ -5010,6 +5279,13 @@
   source: wiki
   build_id: 6054
   build_id_source: guess
+  evolves_to: recuperateur_d_eau_limpide_filtree
+  evolves_from: recuperateur_d_eau_filtree_pure
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 1
 - id: recuperateur_d_eau_limpide_filtree
   name: Récupérateur d'eau limpide filtrée
   image: Récupérateur_d'eau_limpide_filtrée.gif
@@ -5022,6 +5298,13 @@
   source: wiki
   build_id: 6055
   build_id_source: guess
+  evolves_to: recuperateur_d_eau_en_brique
+  evolves_from: recuperateur_d_eau_limpide
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 15
 - id: recuperateur_d_eau_propre
   name: Récupérateur d'eau propre
   image: Récupérateur_d'eau_propre.gif
@@ -5032,8 +5315,12 @@
   level: 2
   grants: boire_de_l_eau
   source: wiki
-  build_id: 6056
-  build_id_source: guess
+  build_id: 196
+  build_id_source: retro
+  evolves_to: recuperateur_d_eau_filtree
+  evolves_from: recuperateur_d_eau
+  evolves_source: wiki
+  camp_base: true
 - id: rubis
   name: Rubis
   image: Rubis.gif
@@ -5347,6 +5634,10 @@
   source: wiki
   build_id: 6057
   build_id_source: guess
+  evolves_to: toit_de_bois_renforce
+  evolves_from: toit_de_feuilles
+  evolves_source: wiki
+  camp_base: true
 - id: toit_de_bois_renforce
   name: Toit de bois renforcé
   image: Toit_de_bois_renforcé.gif
@@ -5358,6 +5649,13 @@
   source: wiki
   build_id: 6058
   build_id_source: guess
+  evolves_to: toit_en_tole
+  evolves_from: toit_de_bois
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: toit_de_feuilles
   name: Toit de feuilles
   image: Toit_de_feuilles.gif
@@ -5369,6 +5667,9 @@
   source: wiki
   build_id: 77
   build_id_source: retro
+  evolves_to: toit_de_bois
+  evolves_source: wiki
+  camp_base: true
 - id: toit_en_tole
   name: Toit en tôle
   image: Toit_en_tôle.gif
@@ -5380,6 +5681,13 @@
   source: wiki
   build_id: 6060
   build_id_source: guess
+  evolves_to: toit_en_tole_renforce
+  evolves_from: toit_de_bois_renforce
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 2
+  requires_aptitudes:
+    construction: 1
 - id: toit_en_tole_blinde
   name: Toit en tôle blindé
   image: Toit_en_tôle_blindé.gif
@@ -5391,6 +5699,13 @@
   source: wiki
   build_id: 6061
   build_id_source: guess
+  evolves_to: toit_en_tuile
+  evolves_from: toit_en_tole_renforce
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 15
 - id: toit_en_tole_renforce
   name: Toit en tôle renforcé
   image: Toit_en_tôle_renforcé.gif
@@ -5402,6 +5717,13 @@
   source: wiki
   build_id: 6062
   build_id_source: guess
+  evolves_to: toit_en_tole_blinde
+  evolves_from: toit_en_tole
+  evolves_source: wiki
+  camp_base: true
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 1
 - id: toit_en_tuile
   name: Toit en tuile
   image: Toit_en_tuile.gif
@@ -5413,6 +5735,11 @@
   source: wiki
   build_id: 6063
   build_id_source: guess
+  evolves_from: toit_en_tole_blinde
+  camp_base: true
+  requires_base_level: 4
+  requires_aptitudes:
+    architecture: 20
 - id: torche_d_amadou
   name: Torche d'amadou
   image: Torche_d'amadou.gif

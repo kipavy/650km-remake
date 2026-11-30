@@ -29,6 +29,14 @@
         /* guess : règles sans équivalent dans la capture. Restent après le plan : les règles de combat (#resultat, #resultat #combat-*, #resultat #message*,
            .combat-round), la jauge d'usure d'un objet équipé et celle de la grande carte (#grande-carte #zecarte #position-actuelle). */
         .niveau-rouge { color: #cd4f41; }
+        /* wiki images standing for the retro icons (media/7/data/objets/N/, not archived but for a few): the wiki has one
+           image per object, mostly 60x60 but some 250x250 (récupérateur d'eau filtrée, toit de bois renforcé, toit en tôle
+           renforcé), where the retro has a large icon (inventory, product, camp element) and a small one in the ingredient
+           rows (the archived ones, objets/280..283 and 309, are 25x25; the rows are 20 px high in style.css). Bounded to
+           these sizes so that a cost row or a camp element keeps its place. */
+        .fabrication-img[src^="/wiki-img/"], .campement-element-gauche img[src^="/wiki-img/"], .campement-element-droit img[src^="/wiki-img/"] { max-width: 60px; max-height: 60px; }
+        .element-unite img[src^="/wiki-img/"], .campement-element-sous-unite img[src^="/wiki-img/"] { max-width: 25px; max-height: 25px; }
+        .campement-element-evolution img[src^="/wiki-img/"] { max-width: 40px; max-height: 40px; }
         /* wear gauge under an equipped item of #inventaire-joueur (no equipped item in the capture): style.css .equipement-jauge
            (frame cadre_equipement.gif, 50x6) holds a 4 px image that was not archived; a plain bar stands for it */
         .equipement-jauge span { display: block; height: 4px; margin: 1px 0 0 2px; background: #9b856d; }

@@ -135,6 +135,21 @@ type Item struct {
 	// (>= BuildIDGuessMin). Only the camp elements that can be built have one.
 	BuildID       int    `yaml:"build_id,omitempty"`
 	BuildIDSource string `yaml:"build_id_source,omitempty"`
+	// Camp evolution chains (campement.html « Evoluer »): EvolvesTo is the element this one evolves into, EvolvesFrom the
+	// one it evolves from; EvolvesSource is "retro" when a capture shows the link (abri de fortune → abri en bois) and
+	// "wiki" otherwise (Équipement du campement: successive levels of the same family).
+	EvolvesTo     string `yaml:"evolves_to,omitempty"`
+	EvolvesFrom   string `yaml:"evolves_from,omitempty"`
+	EvolvesSource string `yaml:"evolves_source,omitempty"`
+	// CampBase marks the « Équipement de base » of the camp (the seven chains abri, barrière, muret, digue, douche,
+	// récupérateur d'eau, toit), whose levels condition the others.
+	CampBase bool `yaml:"camp_base,omitempty"`
+	// Security is the « Sécurité : +N » of a camp element (wiki).
+	Security int `yaml:"security,omitempty"`
+	// RequiresBaseLevel: every other base chain must be owned at this level at least (wiki: « tous les autres équipements
+	// de base sont au Niveau N »); RequiresAptitudes are the aptitude points needed (wiki, « Construction : 15 »).
+	RequiresBaseLevel int            `yaml:"requires_base_level,omitempty"`
+	RequiresAptitudes map[string]int `yaml:"requires_aptitudes,omitempty"`
 }
 
 // BuildIDGuessMin is the first guessed construction id.
