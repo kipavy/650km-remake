@@ -1,5 +1,17 @@
 # Déploiement du remake 650km entre amis
 
+> **Depuis le 30/11/2026, l'instance tourne en conteneur Docker sur le LXC docker (CT104, `docker.lan`,
+> 192.168.1.149), stack `/opt/stacks/650km`, exposée sur Internet par le `cloudflared` du CT106 (192.168.1.77),
+> comme minitroopers : décision du propriétaire, qui remplace l'anti-objectif « jamais exposé ».**
+>
+> - Image : `bash deploy/docker/build-image.sh` (ici), puis `docker save km650:latest | gzip | ssh root@192.168.1.149 'gunzip | docker load'`
+>   et `ssh root@192.168.1.149 'cd /opt/stacks/650km && docker compose up -d'`.
+> - Instance : `/opt/stacks/650km/instance/` (`config.yaml` avec `assets: /app/assets`, `data: /app/data`,
+>   `secure_cookies: true` ; `650km.db` ; `backups/`), propriété de l'uid 65532 (distroless nonroot).
+> - Port `192.168.1.149:28650` ; `650km-fw.service` (copie dans `deploy/docker/`) rejette tout ce qui ne vient pas du CT106.
+> - Sauvegarde : le serveur lui-même (`ops.backup`, toutes les 6 h dans `instance/backups/`).
+> - L'ancien service systemd du CT109 (ci-dessous) est arrêté et désactivé ; la suite de ce document décrit cet ancien mode.
+
 L'instance tourne dans le conteneur LXC **CT 109** du Proxmox `pve` (192.168.1.75) :
 
 | | |

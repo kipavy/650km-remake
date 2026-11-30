@@ -1,12 +1,15 @@
-# 650km remake on the docker LXC. ./instance holds config.yaml (assets: /app/assets, data: /app/data,
-# secure_cookies: true behind Cloudflare), 650km.db and backups/; it belongs to uid 65532 (distroless nonroot).
+# NAS-specific stack (same layout as minitroopers): cloudflared runs in LXC CT106 (192.168.1.77) and reaches
+# http://docker.lan:28650. The port is bound to the LAN IP only, and the DOCKER-USER rule installed by
+# /etc/systemd/system/650km-fw.service drops anything not coming from CT106.
+# Image: km650:latest, built on the dev LXC (deploy/docker/build-image.sh) and loaded with docker load.
+name: 650km
 services:
   650km:
     image: km650:latest
     container_name: 650km
     restart: unless-stopped
+    ports:
+      - "192.168.1.149:28650:8650"
     volumes:
       - ./instance:/var/lib/650km
-    ports:
-      - "8650:8650"
     mem_limit: 256m
