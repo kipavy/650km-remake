@@ -2,8 +2,6 @@
 
 Remake fidèle de **650km : perdu dans l'océan** (Omegames, 2006-2019), jeu de survie multijoueur par navigateur, pour l'héberger soi-même entre amis et le préserver durablement.
 
-> **Dépôt privé, à ne jamais rendre public.** Il contient les assets, textes et pages archivés du jeu original. Leur récupération a été autorisée par le créateur uniquement à des fins d'archivage et de préservation. Le jeu officiel continue sur *650km rétro* (Dekronia).
-
 ## Principe
 
 - **Fidèle à la V2** : mêmes écrans, mêmes URL (`/public/…`, `/jeu/…`, `/media/7/…`), images et SWF d'origine joués par [Ruffle](https://ruffle.rs).
