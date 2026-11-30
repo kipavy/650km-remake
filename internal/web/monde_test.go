@@ -12,13 +12,13 @@ import (
 	"km650/internal/store"
 )
 
-// The socle places three empty slots of plan 4 in the game layout; a sub-plan fills them by defining its fragment.
+// The socle places two empty slots (the banner slot of plan 4a was removed) of plan 4 in the game layout; a sub-plan fills them by defining its fragment.
 func TestMondeSlots(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
 	for _, p := range []string{"/jeu/jouer.html", "/jeu/objectifs.html"} {
 		body := e.do(t, "GET", p, nil, c).Body.String()
-		for _, mark := range []string{"ZZBANDEAU", "ZZRUINE", "ZZMENU"} {
+		for _, mark := range []string{"ZZRUINE", "ZZMENU"} {
 			if strings.Contains(body, mark) {
 				t.Errorf("%s: %s without a sub-plan", p, mark)
 			}
@@ -26,12 +26,11 @@ func TestMondeSlots(t *testing.T) {
 	}
 
 	fsys := embeddedCopy(t)
-	fsys["templates/bloc_monde_bandeau.tmpl"] = &fstest.MapFile{Data: []byte(`{{define "bloc_monde_bandeau"}}ZZBANDEAU{{end}}`)}
 	fsys["templates/bloc_monde_ruine_deplacement.tmpl"] = &fstest.MapFile{Data: []byte(`{{define "bloc_monde_ruine_deplacement"}}ZZRUINE{{end}}`)}
 	fsys["templates/bloc_monde_menu.tmpl"] = &fstest.MapFile{Data: []byte(`{{define "bloc_monde_menu"}}ZZMENU{{end}}`)}
 	e.h.(*server).pages = loadTemplatesFS(fsys)
 	body := e.do(t, "GET", "/jeu/jouer.html", nil, c).Body.String()
-	order := []string{`id="main-menu-div"`, "ZZMENU", `id="maincol"`, "ZZBANDEAU", `id="environnement"`, `id="deplacement"`, "ZZRUINE", `id="deplacement-fleche"`}
+	order := []string{`id="main-menu-div"`, "ZZMENU", `id="maincol"`, `id="environnement"`, `id="deplacement"`, "ZZRUINE", `id="deplacement-fleche"`}
 	at := 0
 	for _, s := range order {
 		i := strings.Index(body[at:], s)
@@ -41,8 +40,8 @@ func TestMondeSlots(t *testing.T) {
 		at += i
 	}
 	body = e.do(t, "GET", "/jeu/objectifs.html", nil, c).Body.String()
-	if !strings.Contains(body, "ZZBANDEAU") || !strings.Contains(body, "ZZMENU") || strings.Contains(body, "ZZRUINE") {
-		t.Error("objectifs.html: the banner and the menu are on every game page, the ruin arrows only on jouer.html")
+	if !strings.Contains(body, "ZZMENU") || strings.Contains(body, "ZZRUINE") {
+		t.Error("objectifs.html: the menu is on every game page, the ruin arrows only on jouer.html")
 	}
 }
 

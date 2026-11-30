@@ -10,15 +10,15 @@ import (
 )
 
 // mondeView is the data of the world fragments (bloc_monde_*.tmpl) in pageBase.Monde, one part per sub-plan of plan 4,
-// each filled in its own file (monde_4a.go, monde_4b.go; plan 4c needs none).
+// each filled in its own file (monde_4b.go; plan 4c needs none; plan 4a's event banner was removed: not in the
+// retro, and in the page flow it shifted the move arrows' click areas).
 type mondeView struct {
-	A monde4aView
 	B monde4bView
 }
 
 // monde fills pageBase.Monde; st is nil outside a player's pages.
 func (s *server) monde(r *http.Request, st *game.State) mondeView {
-	return mondeView{A: s.monde4a(r, st), B: s.monde4b(r, st)}
+	return mondeView{B: s.monde4b(r, st)}
 }
 
 // worldOverridesAt reads the admin overrides of the world in the store (cfg.World.OverridesAt): game.WorldAt sees an
