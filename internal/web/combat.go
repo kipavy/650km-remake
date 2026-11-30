@@ -2,6 +2,7 @@ package web
 
 import (
 	"net/http"
+	"time"
 
 	"km650/internal/content"
 	"km650/internal/game"
@@ -14,7 +15,8 @@ type combatData struct {
 	Attack, Defense int
 	Slots           map[string]*slotView // by retro slot name (retroEquipSlots), after the fight
 	Combat          *combatView
-	Sante           int // health after the fight
+	Sante           int    // health after the fight
+	ComaDelay       string // « Vous allez être ramené à votre campement dans un délai de <b>1 heure</b> »
 }
 
 // Slot is the box of the retro slot name (combat.tmpl, as equipement.tmpl).
@@ -28,11 +30,14 @@ func (s *server) combat(w http.ResponseWriter, r *http.Request) {
 	if !ok {
 		return
 	}
-	if f == nil || f.Combat == nil || st.InComa {
-		http.Redirect(w, r, "/jeu/jouer.html", http.StatusFound)
+	if f == nil || f.Combat == nil || st.InComa != (f.Combat.Outcome == game.OutcomeComa) {
+		http.Redirect(w, r, "/jeu/jouer.html", http.StatusFound) // jouer.html goes on to coma.html during a coma
 		return
 	}
-	d := combatData{pageBase: s.base(w, r, &st), Combat: s.combatView(f.Combat)}
+	d := combatData{pageBase: s.base(w, r, &st), Combat: s.combatView(f.Combat), ComaDelay: "1 heure"}
+	if dur := time.Duration(float64(s.cfg.ComaDuration) / max(s.cfg.TimeMultiplier, 1)); dur != time.Hour {
+		d.ComaDelay = frenchDuration(dur)
+	}
 	d.Attack, d.Defense = game.Attack(&st, s.content), game.Defense(&st, s.content)
 	d.Sante = st.Vitals[content.Sante]
 	d.Slots = map[string]*slotView{}

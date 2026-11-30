@@ -553,3 +553,6 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
   attaque, et l'animal meurt dès que le total atteint sa vie, sans riposter ce round-là (`game.fight`). La feuille passe sur
   une page à part, `GET /jeu/combat.html` (réponse 11 d'`action.html`, comme `ajax.js` le prévoyait), avec les textes et les
   images du rétro. L'araignée matoutou donne 2 points d'aventure (`animalRetroAP`).
+- **Rencontre à la chasse** : 14 « Chasser » sur 14 rencontrent un animal à Chasse 0 sur le rétro (2026-11-29) ;
+  `hunt.encounter_base` et `hunt.encounter_max` passent à 1 (le forum de 2008 disait « 9 fois sur 10 je ne trouve rien »).
+  Un coma pendant un combat s'affiche aussi sur `combat.html` (« Votre adversaire a été trop puissant cette fois… »).

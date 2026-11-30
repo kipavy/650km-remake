@@ -240,7 +240,7 @@ type combatView struct {
 	PlayerAttack, PlayerDefense int
 	Rounds                      []roundView
 	Outcome                     string // the outcome line (game.CombatMessage)
-	Win, Flee                   bool
+	Win, Flee, Coma             bool
 	Left                        int // life the animal flees with
 	Loot                        []lootView
 	AP                          int
@@ -266,7 +266,7 @@ func (s *server) combatView(cb *game.Combat) *combatView {
 	}
 	v := &combatView{Name: cb.Animal, Attack: cb.Attack, Life: cb.Life, PlayerAttack: cb.PlayerAttack,
 		PlayerDefense: cb.PlayerDefense, Outcome: game.CombatMessage(s.content, cb), AP: cb.AP, APImage: imgURL(apRetroImage),
-		Win: cb.Outcome == game.OutcomeWin, Flee: cb.Outcome == game.OutcomeFlee, Left: cb.Left}
+		Win: cb.Outcome == game.OutcomeWin, Flee: cb.Outcome == game.OutcomeFlee, Coma: cb.Outcome == game.OutcomeComa, Left: cb.Left}
 	if a, ok := s.content.Animals[cb.Animal]; ok {
 		v.Name, v.Image = a.Name, imgURL(a.Image)
 	}

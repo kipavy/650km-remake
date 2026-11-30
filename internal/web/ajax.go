@@ -173,6 +173,13 @@ func (s *server) ajaxAction(w http.ResponseWriter, r *http.Request) {
 		st2 := st
 		extra = s.runActionHooks(in.Action, r, uid, &st2, &res)
 	}
+	if refused == "" && res.Combat != nil {
+		// As the retro: a fight answers 11 and ajax.js goes to combat.html, which shows the sheet kept in the flash,
+		// also when it ends in a coma (the sheet tells it; jouer.html then goes to coma.html).
+		setFlash(w, r, flash{Messages: res.Messages, Combat: res.Combat})
+		s.rawr(w, "11")
+		return
+	}
 	if refused != "" { // nothing changed: show the current state next to the message
 		var ok bool
 		if st, ok = s.stateForAjax(w, r); !ok {
@@ -188,12 +195,6 @@ func (s *server) ajaxAction(w http.ResponseWriter, r *http.Request) {
 			setFlash(w, r, flash{Messages: res.Messages, Combat: res.Combat})
 		}
 		s.rawr(w, "1", "true")
-		return
-	}
-	if refused == "" && res.Combat != nil {
-		// As the retro: a fight answers 11 and ajax.js goes to combat.html, which shows the sheet kept in the flash.
-		setFlash(w, r, flash{Messages: res.Messages, Combat: res.Combat})
-		s.rawr(w, "11")
 		return
 	}
 	d := s.jeuData(r, &st)

@@ -3,7 +3,7 @@
   Source : joueur/pages 2026-11-29T23-26-02-004Z-combat (victoire), 2026-11-29T23-27-06-228Z-combat (fuite),
   2026-11-29T23-29-04-624Z-combat (perte de vie, objet détruit). #combat-droit : l'équipement après le combat, puis le gain
   (#combat-resultat-gain, la première ressource) ou la fuite (#combat-resultat-perte) ; #combat-gauche : la feuille.
-  guess : la ligne de munition (aucune arme à munitions capturée) et le bilan d'un coma (le rétro va sur coma.html).
+  Coma : 2026-11-29T23-45-50-068Z-combat. guess : la ligne de munition (aucune arme à munitions capturée).
 */}}{{define "combat_case"}}{{with .View}}<div class="equipement-case">
                     <img title="" alt="{{.Name}}" src="{{.Image}}">
                     <div class="equipement-jauge">{{if .Solidity}}<img src="/media/7/images/barre_etat_equipement.gif" width="{{.WearWidth}}px">{{end}}</div>
@@ -39,6 +39,9 @@
                     </div>{{end}}{{end}}{{else if .Flee}}
             <div id="combat-resultat-perte">
                         <img src="/media/7/images/combat_animal_fuite.gif" alt="fuite">
+            </div>{{else if .Coma}}
+            <div id="combat-resultat-perte">
+                        <img src="/media/7/images/combat_mort_joueur.gif" alt="mort">
             </div>{{end}}{{end}}
 </div>
 {{with .Combat}}
@@ -65,8 +68,13 @@
     {{end}}<div id="combat-bilan">
         <div class="combat-souligne"></div>
         <div id="bilan-spacer"></div>
-                {{if .Win}}<p><img src="/media/7/images/combat_tete_mort.gif"><b>L'animal est mort, vous gagnez l'affrontement</b></p>{{else if .Flee}}<p><img src="/media/7/images/combat_animal_fuite_petit.gif"><b>Vous n'avez pu abattre votre adversaire</b>, l'animal fuit avec <span class="coup-porte">{{.Left}} points de vie</span></p>{{else}}<p><b>{{.Outcome}}</b></p>{{end}}
-                <p><img src="/media/7/images/etat_sante.gif">Votre santé est de <span class="coup-porte">{{$.Sante}}%</span> à l'issue du combat</p>
+                {{if .Win}}<p><img src="/media/7/images/combat_tete_mort.gif"><b>L'animal est mort, vous gagnez l'affrontement</b></p>{{else if .Flee}}<p><img src="/media/7/images/combat_animal_fuite_petit.gif"><b>Vous n'avez pu abattre votre adversaire</b>, l'animal fuit avec <span class="coup-porte">{{.Left}} points de vie</span></p>{{end}}
+                {{if .Coma}}<p><img src="/media/7/images/combat_mort_joueur_petit.gif">Votre adversaire a été trop puissant cette fois, <span class="perte-vie">vous êtes dans le coma</span></p>
+                        <p>&nbsp;</p>
+                        <p><img src="/media/7/images/combat_info.gif" alt="info">Vous ne perdez <b>aucune ressource</b> suite à ce coma</p>
+                        <p><img src="/media/7/images/combat_info.gif" alt="info">Vous allez être ramené à votre campement dans un délai de <b>{{$.ComaDelay}}</b></p>
+                        <p><img src="/media/7/images/combat_info.gif" alt="info">Vous vous reveillerez avec une <b>santé globale moyenne</b></p>
+                {{else}}<p><img src="/media/7/images/etat_sante.gif">Votre santé est de <span class="coup-porte">{{$.Sante}}%</span> à l'issue du combat</p>{{end}}
                 {{range .Loot}}<p><img src="{{.Image}}" width="12">Belle chasse, vous récupérez <b>{{.Qty}}</b> unité(s) de {{.Lower}}</p>
                 {{end}}{{if .AP}}<p><img src="{{.APImage}}" width="12">Belle chasse, vous récupérez <b>{{.AP}}</b> unité(s) de point d'aventure</p>{{end}}
     </div>

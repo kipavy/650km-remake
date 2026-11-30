@@ -141,9 +141,9 @@ type HuntConfig struct {
 
 func DefaultHunt() HuntConfig {
 	return HuntConfig{
-		EncounterBase:      0.05,
+		EncounterBase:      1, // retro: 14 rencontres sur 14 « Chasser » à Chasse 0 (2026-11-29)
 		EncounterPerHunt:   0.004,
-		EncounterMax:       0.9,
+		EncounterMax:       1,
 		MoveBase:           0.02,
 		MovePerHunt:        0.001,
 		MoveAttackMinLevel: 11,

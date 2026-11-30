@@ -92,7 +92,7 @@ func (s *server) routes() {
 	s.handle("GET /jeu/fabriquer_campement.html", s.requireUser(sameOriginOnly(s.comaGuard(http.HandlerFunc(s.fabriquerCampement)))))
 	s.handle("GET /jeu/objectifs.html", s.jeuPage(http.HandlerFunc(s.objectifs)))
 	s.handle("GET /jeu/coma.html", s.requireUser(http.HandlerFunc(s.coma)))
-	s.handle("GET /jeu/combat.html", s.jeuPage(http.HandlerFunc(s.combat)))
+	s.handle("GET /jeu/combat.html", s.requireUser(s.pauseGuard(http.HandlerFunc(s.combat)))) // no comaGuard: a fight can end in a coma
 	s.handle("GET /jeu/sortir_coma.html", s.requireUser(http.HandlerFunc(s.sortirComa)))
 	s.handle("GET /jeu/refresh_objectif.html", s.requireUser(http.HandlerFunc(s.refreshObjectif)))
 	s.handle("POST /jeu/action_choix.html", s.requireUser(s.choixPost()))

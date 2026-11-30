@@ -345,13 +345,26 @@ func TestAjaxComaRedirect(t *testing.T) {
 		s.Pos = game.Pos{Island: "test", Row: 4, Col: 4}
 		s.Vitals[content.Sante] = 1
 	})
-	// the retro goes to coma.html; ajax.js can only reload jouer.html ("true"), which redirects to coma.html during a coma
-	r := e.act(t, c, "chasser")
-	if len(r.Blocks) != 2 || strings.TrimSpace(r.Blocks[0]) != "1" || !strings.Contains(r.Blocks[1], "true") {
+	// as the retro (2026-11-29T23-45-50-068Z-combat): the fight answers 11, combat.html tells the coma, then the game
+	// (« retour au jeu ») goes to coma.html
+	rec := e.ajaxGet(t, c, "/jeu/action.html?id="+strconv.Itoa(e.actionID(t, "chasser"))+"&amp;t=1", sameOrigin)
+	if r := parseRawr(rec); len(r.Blocks) != 1 || strings.TrimSpace(r.Blocks[0]) != "11" {
 		t.Fatalf("answer %q", r.Raw)
 	}
 	if !e.state(t).InComa {
 		t.Fatal("not in a coma")
+	}
+	var fl *http.Cookie
+	for _, k := range rec.Result().Cookies() {
+		if k.Name == flashCookieName {
+			fl = k
+		}
+	}
+	page := e.do(t, "GET", "/jeu/combat.html", nil, c, fl).Body.String()
+	for _, want := range []string{"Votre adversaire a été trop puissant cette fois", "dans un délai de <b>1 heure</b>", "combat_mort_joueur.gif"} {
+		if !strings.Contains(page, want) {
+			t.Errorf("combat.html lacks %q", want)
+		}
 	}
 	if rec := e.do(t, "GET", "/jeu/jouer.html", nil, c); rec.Code != http.StatusFound || rec.Header().Get("Location") != "/jeu/coma.html" {
 		t.Errorf("jouer.html: status %d, Location %q, want 302 /jeu/coma.html", rec.Code, rec.Header().Get("Location"))

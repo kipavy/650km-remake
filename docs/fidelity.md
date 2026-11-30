@@ -81,7 +81,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
 | **Total des données** | 51 | 1467 | 3.5 % |
-| config (clés `# guess`) | 48 | — | — |
+| config (clés `# guess`) | 46 | — | — |
 
 ## Valeurs devinées (guess)
 
@@ -192,8 +192,6 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 | gather.small | [1, 5] |
 | haka.energy | 0 |
 | haka.offers_per_week | 12 |
-| hunt.encounter_base | 0.05 |
-| hunt.encounter_max | 0.9 |
 | hunt.encounter_per_hunt | 0.004 |
 | hunt.move_base | 0.02 |
 | hunt.move_per_hunt | 0.001 |

@@ -200,16 +200,16 @@ func TestDiseaseDefaultsAndLoad(t *testing.T) {
 
 func TestHuntDefaultsAndLoad(t *testing.T) {
 	h := Default().Hunt
-	want := HuntConfig{EncounterBase: 0.05, EncounterPerHunt: 0.004, EncounterMax: 0.9,
+	want := HuntConfig{EncounterBase: 1, EncounterPerHunt: 0.004, EncounterMax: 1,
 		MoveBase: 0.02, MovePerHunt: 0.001, MoveAttackMinLevel: 11, Rounds: 5, ClothesWearMax: 3}
 	if h != want {
 		t.Errorf("hunt defaults = %+v", h)
 	}
-	c, err := Load(writeCfg(t, "hunt:\n  move_attack_min_level: 1\n  encounter_max: 1\n"))
+	c, err := Load(writeCfg(t, "hunt:\n  move_attack_min_level: 1\n  encounter_max: 0.5\n"))
 	if err != nil {
 		t.Fatal(err)
 	}
-	if c.Hunt.MoveAttackMinLevel != 1 || c.Hunt.EncounterMax != 1 || c.Hunt.Rounds != 5 {
+	if c.Hunt.MoveAttackMinLevel != 1 || c.Hunt.EncounterMax != 0.5 || c.Hunt.Rounds != 5 {
 		t.Errorf("loaded %+v", c.Hunt)
 	}
 	for _, body := range []string{"hunt:\n  encounter_max: 1.5\n", "hunt:\n  rounds: 0\n", "hunt:\n  move_per_hunt: -1\n", "hunt:\n  clothes_wear_max: -1\n"} {

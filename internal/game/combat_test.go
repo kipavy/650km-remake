@@ -257,7 +257,12 @@ func TestAmmoConsumed(t *testing.T) {
 func TestHuntNoEncounter(t *testing.T) {
 	c := huntMini(t)
 	s := newBeach(c)
-	res := hunt(t, c, &s, &scriptRNG{floats: []float64{0.06}}) // p = 0.05 with chasse 0
+	cfg := config.Default()
+	cfg.Hunt.EncounterBase, cfg.Hunt.EncounterMax = 0.05, 0.9 // the retro meets an animal every time; the rule still holds
+	res, err := Do(&s, c, cfg, &scriptRNG{floats: []float64{0.06}}, Input{Action: "chasser"}, noon) // p = 0.05 with chasse 0
+	if err != nil {
+		t.Fatal(err)
+	}
 	if res.Combat != nil || s.Vitals[content.Energie] != 95 || len(res.Messages) == 0 {
 		t.Errorf("combat %+v energie %d msgs %v", res.Combat, s.Vitals[content.Energie], res.Messages)
 	}

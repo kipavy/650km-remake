@@ -59,9 +59,9 @@ disease:                   # risk = action base x health x hygiene x (1 - médec
   not_random: [poison_leger, poison_virulent]  # never drawn by a risky action
 
 hunt:                      # research §2
-  encounter_base: 0.05     # guess: « Chasser » meets an animal with min(encounter_max, base + chasse x per_hunt)
-  encounter_per_hunt: 0.004  # guess: 1/250
-  encounter_max: 0.9       # guess
+  encounter_base: 1        # « Chasser » meets an animal with min(encounter_max, base + chasse x per_hunt); retro: 14 encounters out of 14 at chasse 0 (2026-11-29)
+  encounter_per_hunt: 0.004  # guess: 1/250 (no effect while base is 1)
+  encounter_max: 1         # retro (see encounter_base)
   move_base: 0.02          # guess: a move meets an animal with move_base + chasse x move_per_hunt
   move_per_hunt: 0.001     # guess: 1/1000
   move_attack_min_level: 11  # no attack on moves below this level (forum:46409)
