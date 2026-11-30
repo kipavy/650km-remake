@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"slices"
 	"sort"
+	"strings"
 	"time"
 
 	"km650/internal/config"
@@ -312,11 +313,12 @@ func eat(s *State, c *content.Content, eatMap map[string]int, res *Result) error
 		case q < 1:
 			return refuse("Quantité invalide.")
 		case q > s.Inventory[id]:
-			return refuse("Vous n'en avez pas assez : %s.", rs.Name)
+			return refuse("Vous n'avez pas assez de %s!", eatWord(id, rs.Name)) // retro: « Vous n'avez pas assez de fruits! »
 		}
 		ids = append(ids, id)
 	}
 	sort.Strings(ids)
+	total := map[content.Vital]int{}
 	for _, id := range ids {
 		q := eatMap[id]
 		rs := c.Resources[id]
@@ -324,15 +326,32 @@ func eat(s *State, c *content.Content, eatMap map[string]int, res *Result) error
 			for _, v := range allVitals {
 				if d, ok := rs.Eat[v]; ok {
 					addVital(s, v, d)
+					total[v] += d
 				}
 			}
 		}
 		if s.Inventory[id] -= q; s.Inventory[id] <= 0 {
 			delete(s.Inventory, id)
 		}
-		res.Messages = append(res.Messages, fmt.Sprintf("Vous mangez %d x %s.", q, rs.Name))
 	}
+	// retro (se_nourrir.html, 10 fruits): « Vos caractéristiques ont été modifiées : Faim : 10 Soif : 10 »; the order and the
+	// negative values (coquillages: Hygiène) are a guess.
+	msg := "Vos caractéristiques ont été modifiées :"
+	for _, v := range allVitals {
+		if d, ok := total[v]; ok {
+			msg += fmt.Sprintf(" %s : %d", vitalName(v), d)
+		}
+	}
+	res.Messages = append(res.Messages, msg)
 	return nil
+}
+
+// eatWord is the word of the refusal, the field of form#seNourrir: « fruits » is read on the retro, the others guessed.
+func eatWord(id, name string) string {
+	if w, ok := map[string]string{"coquillage": "coquillages", "fruits_et_legumes": "fruits", "poisson": "poissons", "viande": "viandes"}[id]; ok {
+		return w
+	}
+	return strings.ToLower(name)
 }
 
 func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Input, now time.Time, res *Result) error {

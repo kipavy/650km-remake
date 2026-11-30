@@ -199,8 +199,16 @@ func TestEatEffectsAndBounds(t *testing.T) {
 	s := newBeach(c)
 	s.Inventory["viande"] = 4
 	s.Vitals[content.Faim], s.Vitals[content.Sante], s.Vitals[content.Hygiene] = 95, 50, 50
-	if _, err := Do(&s, c, config.Default(), NewRNG(1), Input{Action: ActionEat, Eat: map[string]int{"viande": 3}}, noon); err != nil {
+	res, err := Do(&s, c, config.Default(), NewRNG(1), Input{Action: ActionEat, Eat: map[string]int{"viande": 3}}, noon)
+	if err != nil {
 		t.Fatal(err)
+	}
+	if len(res.Messages) != 1 || !strings.HasPrefix(res.Messages[0], "Vos caractéristiques ont été modifiées : Faim : ") {
+		t.Errorf("messages %q", res.Messages)
+	}
+	s.Inventory["viande"] = 1
+	if _, err := Do(&s, c, config.Default(), NewRNG(1), Input{Action: ActionEat, Eat: map[string]int{"viande": 2}}, noon); err == nil || !strings.Contains(err.Error(), "Vous n'avez pas assez de viandes!") {
+		t.Errorf("over stock: %v", err)
 	}
 	v := s.Vitals
 	if v[content.Faim] != 100 || v[content.Sante] != 56 || v[content.Hygiene] != 44 || s.Inventory["viande"] != 1 {

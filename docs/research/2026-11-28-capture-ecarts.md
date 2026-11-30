@@ -576,6 +576,8 @@ JS à ajouter dans `assets/javascript/` : `mootools.js` (7101 lignes, licence MI
 | 29/11 23:15–23:29 | Feuille de combat (`combat.html`) | le **joueur frappe en premier**, de 0 à son attaque (0 : « Vous frappez mais ratez lamentablement votre coup ») ; l'animal de 0 à son attaque (0 : « L'animal frappe mais rate son coup »), paré jusqu'à la défense, sinon « Vous perdez N point(s) de vie » (10 contre 8 : 2) ; l'animal meurt quand le total atteint sa vie (20 sur 20) et ne riposte pas ce round-là ; 5 rounds, puis « Vous n'avez pu abattre votre adversaire, l'animal fuit avec N points de vie » ; « Votre santé est de N% à l'issue du combat » | — |
 | 29/11 23:26 | Victoire | « L'animal est mort, vous gagnez l'affrontement », « Belle chasse, vous récupérez 1 unité(s) de viande », « Belle chasse, vous récupérez **2** unité(s) de point d'aventure » (le wiki n'en donne aucun) | — |
 | 29/11 23:15–23:29 | Usure | veste et pantalon (solidité 15) détruits en 5 combats : « veste en tissu a été détruit(e). » ; la défense passe de 11 à 8 | — |
+| 29/11 23:45 | Combat à 28 % de santé | attaque 2, défense 2 (santé/10) ; « Votre adversaire a été trop puissant cette fois, vous êtes dans le coma », « Vous ne perdez aucune ressource suite à ce coma », « … ramené à votre campement dans un délai de 1 heure », « … santé globale moyenne », sur `combat.html` | — |
+| 30/11 00:55 | Sortie du coma, puis manger 10 fruits sans fruits | « Amoché » ; « Vous n'avez pas assez de fruits! » | 100 % |
 
 Constats :
 - Chaque action de ramassage coûte 5 % d'énergie, déplacement 2 % (jungle).
