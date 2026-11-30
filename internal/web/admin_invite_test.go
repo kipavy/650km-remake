@@ -123,3 +123,36 @@ func TestRegisterRevokedInviteSameMessage(t *testing.T) {
 		t.Error("a revoked code is answered differently from an unknown one")
 	}
 }
+
+func TestAdminMultiUseInvite(t *testing.T) {
+	e := newEnv(t, "../../assets")
+	c := e.admin(t)
+	f := e.adminPost(t, c, "/admin/invitation", "/admin/", url.Values{"note": {"les amis"}, "utilisations": {"0"}})
+	if msg := adminFlashText(t, f); !strings.Contains(msg, "Invitation créée") {
+		t.Fatalf("flash %q", msg)
+	}
+	invs, _ := e.st.ListInvites()
+	if len(invs) != 1 || invs[0].MaxUses != 0 {
+		t.Fatalf("invites %+v", invs)
+	}
+	if _, err := e.st.Register("Paul", "secret1", invs[0].Code, ""); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := e.st.Register("Marie", "secret1", invs[0].Code, ""); err != nil {
+		t.Fatal(err)
+	}
+	body := html.UnescapeString(e.get(t, c, "/admin/"))
+	if !strings.Contains(body, "2 utilisation(s) (illimitée) : Paul, Marie") {
+		t.Errorf("unlimited state not shown")
+	}
+	f = e.adminPost(t, c, "/admin/invitation", "/admin/", url.Values{"utilisations": {"abc"}})
+	if fl, _ := decodeFlash(f.Value); !fl.Error {
+		t.Errorf("bad uses accepted: %+v", fl)
+	}
+	// a revoked code goes under « Invitations terminées »
+	e.adminPost(t, c, "/admin/invitation/revoquer", "/admin/", url.Values{"code": {invs[0].Code}})
+	body = html.UnescapeString(e.get(t, c, "/admin/"))
+	if !strings.Contains(body, "Invitations terminées (1)") || !strings.Contains(body, "Aucune invitation utilisable.") {
+		t.Errorf("revoked invite not folded")
+	}
+}

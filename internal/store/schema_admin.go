@@ -23,4 +23,18 @@ CREATE INDEX admin_audit_target ON admin_audit(target_id, id);
 CREATE TRIGGER admin_audit_no_update BEFORE UPDATE ON admin_audit BEGIN SELECT RAISE(ABORT, 'append-only'); END;
 CREATE TRIGGER admin_audit_no_delete BEFORE DELETE ON admin_audit BEGIN SELECT RAISE(ABORT, 'append-only'); END;
 `)
+	// multi-use invitations: max_uses (0 = unlimited) and uses; invite_uses lists who registered with a code. used_by
+	// stays the first user of a code.
+	register("5-004-invites_multi_use", `
+ALTER TABLE invites ADD COLUMN max_uses INTEGER NOT NULL DEFAULT 1;
+ALTER TABLE invites ADD COLUMN uses INTEGER NOT NULL DEFAULT 0;
+UPDATE invites SET uses = 1 WHERE used_by IS NOT NULL;
+CREATE TABLE invite_uses (
+	code    TEXT NOT NULL REFERENCES invites(code),
+	user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+	at      INTEGER NOT NULL,
+	PRIMARY KEY (code, user_id)
+);
+INSERT INTO invite_uses(code, user_id, at) SELECT code, used_by, created_at FROM invites WHERE used_by IS NOT NULL;
+`)
 }

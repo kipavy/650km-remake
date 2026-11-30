@@ -1,15 +1,25 @@
+{{define "bloc_admin_invitation_etat"}}{{if .Revoked}}révoquée le {{.Revoked}}{{if .Uses}}, {{end}}{{else if not .Uses}}libre{{if ne .MaxUses 1}} ({{if .MaxUses}}0/{{.MaxUses}}{{else}}illimitée{{end}}){{end}}{{end}}{{if .Uses}}{{if eq .MaxUses 1}}utilisée par {{.UsedBy}}{{else}}{{.Uses}}{{if .MaxUses}}/{{.MaxUses}}{{end}} utilisation(s){{if not .MaxUses}} (illimitée){{end}}{{if .Logins}} : {{range $i, $l := .Logins}}{{if $i}}, {{end}}{{$l}}{{end}}{{end}}{{end}}{{end}}{{end}}
 {{define "bloc_admin_invitations"}}
     <fieldset>
         <legend>Invitations</legend>
         <form action="/admin/invitation" method="post">
             <input type="hidden" name="_csrf" value="{{.CSRF}}" />
             <input type="text" name="note" maxlength="60" placeholder="note facultative (pour Paul)" />
+            <label>utilisations <input type="number" name="utilisations" value="1" min="0" max="{{.MaxUses}}" style="width:5em" /></label> (0 = illimité)
             <input type="submit" class="submit" value="Créer une invitation" />
         </form>
         {{if .Invites}}<table>
             <tr><th>Code</th><th>Note</th><th>Créée le</th><th>État</th><th></th></tr>
-            {{range .Invites}}<tr><td><code>{{.Code}}</code></td><td>{{.Note}}</td><td>{{.Created}}</td><td>{{if .UsedBy}}utilisée par {{.UsedBy}}{{else if .Revoked}}révoquée le {{.Revoked}}{{else}}libre{{end}}</td><td>{{if and (not .UsedBy) (not .Revoked)}}<form action="/admin/invitation/revoquer" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="code" value="{{.Code}}" /><input type="submit" class="submit" value="Révoquer" /></form>{{end}}</td></tr>
+            {{range .Invites}}<tr><td><code>{{.Code}}</code></td><td>{{.Note}}</td><td>{{.Created}}</td><td>{{template "bloc_admin_invitation_etat" .}}</td><td><form action="/admin/invitation/revoquer" method="post"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="code" value="{{.Code}}" /><input type="submit" class="submit" value="Révoquer" /></form></td></tr>
             {{end}}
-        </table>{{else}}<p>Aucune invitation.</p>{{end}}
+        </table>{{else}}<p>Aucune invitation utilisable.</p>{{end}}
+        {{if .Done}}<details>
+            <summary>Invitations terminées ({{len .Done}})</summary>
+            <table>
+            <tr><th>Code</th><th>Note</th><th>Créée le</th><th>État</th></tr>
+            {{range .Done}}<tr><td><code>{{.Code}}</code></td><td>{{.Note}}</td><td>{{.Created}}</td><td>{{template "bloc_admin_invitation_etat" .}}</td></tr>
+            {{end}}
+            </table>
+        </details>{{end}}
     </fieldset>
 {{end}}

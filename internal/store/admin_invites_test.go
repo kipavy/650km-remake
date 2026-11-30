@@ -126,3 +126,57 @@ func TestAdminSchemaMigratesOldDB(t *testing.T) {
 	}
 	s2.Close()
 }
+
+func TestMultiUseInvite(t *testing.T) {
+	s := openTest(t)
+	code, err := s.CreateInviteUses(1, "amis", 2)
+	if err != nil {
+		t.Fatal(err)
+	}
+	a, err := s.Register("Paul", "secret1", code, "")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if _, err := s.Register("Marie", "secret1", code, ""); err != nil {
+		t.Fatalf("second use: %v", err)
+	}
+	if _, err := s.Register("Jean", "secret1", code, ""); !errors.Is(err, ErrInviteInvalid) {
+		t.Errorf("third use: %v, want ErrInviteInvalid", err)
+	}
+	invs, _ := s.ListInvites()
+	if len(invs) != 1 || invs[0].Uses != 2 || invs[0].MaxUses != 2 || !invs[0].Exhausted() || invs[0].UsedBy != a ||
+		strings.Join(invs[0].Logins, ",") != "Paul,Marie" {
+		t.Errorf("listed %+v", invs)
+	}
+	if err := s.RevokeInvite(code, 1); !errors.Is(err, ErrInviteInvalid) {
+		t.Errorf("revoke of an exhausted invite: %v", err)
+	}
+}
+
+func TestUnlimitedInvite(t *testing.T) {
+	s := openTest(t)
+	code, err := s.CreateInviteUses(1, "", 0)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, l := range []string{"Paul", "Marie", "Jean", "Lucie"} {
+		if _, err := s.Register(l, "secret1", code, ""); err != nil {
+			t.Fatalf("%s: %v", l, err)
+		}
+	}
+	if err := s.RevokeInvite(code, 1); err != nil {
+		t.Fatalf("revoke of a used unlimited invite: %v", err)
+	}
+	if _, err := s.Register("Luc", "secret1", code, ""); !errors.Is(err, ErrInviteInvalid) {
+		t.Errorf("after revocation: %v", err)
+	}
+	invs, _ := s.ListInvites()
+	if invs[0].Uses != 4 || invs[0].Exhausted() || len(invs[0].Logins) != 4 {
+		t.Errorf("listed %+v", invs[0])
+	}
+	for _, n := range []int{-1, MaxInviteUses + 1} {
+		if _, err := s.CreateInviteUses(1, "", n); !errors.Is(err, ErrInviteUses) {
+			t.Errorf("uses %d: %v", n, err)
+		}
+	}
+}

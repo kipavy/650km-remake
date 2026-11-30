@@ -32,6 +32,9 @@ func (s *server) requireAdmin(next http.Handler) http.Handler {
 
 type inviteView struct {
 	Code, Note, UsedBy, Created, Revoked string
+	MaxUses, Uses                        int
+	Logins                               []string
+	Done                                 bool // revoked or exhausted: listed under « Invitations terminées »
 }
 
 type playerView struct {
@@ -44,7 +47,9 @@ type playerView struct {
 
 type adminData struct {
 	pageBase
-	Invites  []inviteView
+	Invites  []inviteView // usable
+	Done     []inviteView // revoked or exhausted
+	MaxUses  int
 	Players  []playerView
 	GrantMax int
 	Reload   *reloadView // nil without a Reloader
@@ -63,13 +68,19 @@ func (s *server) admin(w http.ResponseWriter, r *http.Request) {
 		s.serverError(w, err)
 		return
 	}
-	d := adminData{pageBase: s.base(w, r, nil), GrantMax: s.cfg.Shop.GrantMax, Reload: s.reloadView(), World: s.worldView(), Backups: s.backupList()}
+	d := adminData{pageBase: s.base(w, r, nil), GrantMax: s.cfg.Shop.GrantMax, MaxUses: store.MaxInviteUses, Reload: s.reloadView(), World: s.worldView(), Backups: s.backupList()}
 	for _, i := range invites {
-		v := inviteView{Code: i.Code, Note: i.Note, UsedBy: i.UsedByLogin, Created: i.CreatedAt.In(s.cfg.Location).Format(time.DateTime)}
+		v := inviteView{Code: i.Code, Note: i.Note, UsedBy: i.UsedByLogin, Created: i.CreatedAt.In(s.cfg.Location).Format(time.DateTime),
+			MaxUses: i.MaxUses, Uses: i.Uses, Logins: i.Logins, Done: i.Exhausted()}
 		if !i.RevokedAt.IsZero() {
 			v.Revoked = i.RevokedAt.In(s.cfg.Location).Format(time.DateTime)
+			v.Done = true
 		}
-		d.Invites = append(d.Invites, v)
+		if v.Done {
+			d.Done = append(d.Done, v)
+		} else {
+			d.Invites = append(d.Invites, v)
+		}
 	}
 	for _, p := range players {
 		island := s.content.Islands[p.Island].Name
@@ -91,9 +102,21 @@ func (s *server) adminInvite(w http.ResponseWriter, r *http.Request) {
 	}
 	uid, _ := currentUser(r)
 	note := strings.TrimSpace(r.PostFormValue("note"))
-	code, err := s.st.CreateInviteNote(uid, note)
+	uses := 1
+	if v := strings.TrimSpace(r.PostFormValue("utilisations")); v != "" {
+		n, err := strconv.Atoi(v)
+		if err != nil {
+			n = -1
+		}
+		uses = n
+	}
+	code, err := s.st.CreateInviteUses(uid, note, uses)
 	if errors.Is(err, store.ErrNoteTooLong) {
 		redirectFlash(w, r, "/admin/", flash{Error: true, Messages: []string{fmt.Sprintf("La note fait au plus %d caractères.", store.MaxInviteNote)}})
+		return
+	}
+	if errors.Is(err, store.ErrInviteUses) {
+		redirectFlash(w, r, "/admin/", flash{Error: true, Messages: []string{fmt.Sprintf("Le nombre d'utilisations va de 0 (illimité) à %d.", store.MaxInviteUses)}})
 		return
 	}
 	if err != nil {
@@ -113,7 +136,7 @@ func (s *server) adminRevoke(w http.ResponseWriter, r *http.Request) {
 	err := s.st.RevokeInvite(code, uid)
 	switch {
 	case errors.Is(err, store.ErrInviteInvalid):
-		redirectFlash(w, r, "/admin/", flash{Error: true, Messages: []string{"Invitation inconnue, déjà utilisée ou déjà révoquée."}})
+		redirectFlash(w, r, "/admin/", flash{Error: true, Messages: []string{"Invitation inconnue, épuisée ou déjà révoquée."}})
 	case err != nil:
 		s.serverError(w, err)
 	default:

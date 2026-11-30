@@ -85,9 +85,9 @@ func (s *Store) Register(login, pass, invite, startItem string) (int64, error) {
 	}
 	var uid int64
 	err = s.immediate(func(ctx context.Context, c *sql.Conn) error {
-		var used sql.NullInt64
-		err := c.QueryRowContext(ctx, `SELECT used_by FROM invites WHERE code = ? AND revoked_at IS NULL`, invite).Scan(&used)
-		if errors.Is(err, sql.ErrNoRows) || (err == nil && used.Valid) {
+		var maxUses, uses int
+		err := c.QueryRowContext(ctx, `SELECT max_uses, uses FROM invites WHERE code = ? AND revoked_at IS NULL`, invite).Scan(&maxUses, &uses)
+		if errors.Is(err, sql.ErrNoRows) || (err == nil && maxUses > 0 && uses >= maxUses) {
 			return ErrInviteInvalid
 		}
 		if err != nil {
@@ -108,7 +108,10 @@ func (s *Store) Register(login, pass, invite, startItem string) (int64, error) {
 		if uid, err = res.LastInsertId(); err != nil {
 			return err
 		}
-		_, err = c.ExecContext(ctx, `UPDATE invites SET used_by = ? WHERE code = ?`, uid, invite)
+		if _, err = c.ExecContext(ctx, `UPDATE invites SET uses = uses + 1, used_by = COALESCE(used_by, ?) WHERE code = ?`, uid, invite); err != nil {
+			return err
+		}
+		_, err = c.ExecContext(ctx, `INSERT INTO invite_uses(code, user_id, at) VALUES(?, ?, ?)`, invite, uid, s.now().Unix())
 		return err
 	})
 	if err != nil {

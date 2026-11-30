@@ -4,6 +4,7 @@ import (
 	"errors"
 	"fmt"
 	"log"
+	"strings"
 	"time"
 
 	"km650/internal/config"
@@ -19,7 +20,13 @@ type Invite struct {
 	CreatedAt   time.Time
 	Note        string    // free text of the admin ("pour Paul")
 	RevokedAt   time.Time // zero while not revoked
+	MaxUses     int       // 0 = unlimited
+	Uses        int
+	Logins      []string // accounts registered with the code, in order
 }
+
+// Exhausted reports whether the invitation can no longer be used (all its uses taken).
+func (i Invite) Exhausted() bool { return i.MaxUses > 0 && i.Uses >= i.MaxUses }
 
 type PlayerSummary struct {
 	UID        int64
@@ -34,7 +41,9 @@ type PlayerSummary struct {
 // ListInvites returns every invitation, newest first.
 func (s *Store) ListInvites() ([]Invite, error) {
 	rows, err := s.db.Query(`SELECT i.code, i.created_by, COALESCE(i.used_by, 0), COALESCE(u.login, ''), i.created_at,
-		COALESCE(i.note, ''), COALESCE(i.revoked_at, 0)
+		COALESCE(i.note, ''), COALESCE(i.revoked_at, 0), i.max_uses, i.uses,
+		COALESCE((SELECT group_concat(login, char(31)) FROM (SELECT uu.login FROM invite_uses iu JOIN users uu ON uu.id = iu.user_id
+			WHERE iu.code = i.code ORDER BY iu.at, iu.rowid)), '')
 		FROM invites i LEFT JOIN users u ON u.id = i.used_by
 		ORDER BY i.created_at DESC, i.rowid DESC`)
 	if err != nil {
@@ -45,8 +54,12 @@ func (s *Store) ListInvites() ([]Invite, error) {
 	for rows.Next() {
 		var v Invite
 		var at, revoked int64
-		if err := rows.Scan(&v.Code, &v.CreatedBy, &v.UsedBy, &v.UsedByLogin, &at, &v.Note, &revoked); err != nil {
+		var logins string
+		if err := rows.Scan(&v.Code, &v.CreatedBy, &v.UsedBy, &v.UsedByLogin, &at, &v.Note, &revoked, &v.MaxUses, &v.Uses, &logins); err != nil {
 			return nil, err
+		}
+		if logins != "" {
+			v.Logins = strings.Split(logins, "\x1f")
 		}
 		v.CreatedAt = time.Unix(at, 0)
 		if revoked != 0 {
