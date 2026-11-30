@@ -1,0 +1,12 @@
+# 650km remake on the docker LXC. ./instance holds config.yaml (assets: /app/assets, data: /app/data,
+# secure_cookies: true behind Cloudflare), 650km.db and backups/; it belongs to uid 65532 (distroless nonroot).
+services:
+  650km:
+    image: km650:latest
+    container_name: 650km
+    restart: unless-stopped
+    volumes:
+      - ./instance:/var/lib/650km
+    ports:
+      - "8650:8650"
+    mem_limit: 256m
