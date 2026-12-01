@@ -70,7 +70,7 @@ func craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 	if s.Inventory == nil {
 		s.Inventory = map[string]int{}
 	}
-	p := &craftPlan{built: map[string]int{}}
+	p := &craftPlan{}
 	if err := makeUnits(s, c, item, n*max(rec.Count, 1), 0, p); err != nil {
 		return err
 	}
@@ -81,20 +81,11 @@ func craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 		return refuse("Vous n'avez pas assez d'énergie.")
 	}
 	s.Vitals[content.Energie] -= total
-	built := p.built
 	count := max(rec.Count, 1)
 	res.Found = map[string]int{item: n * count}
-	ids := make([]string, 0, len(built))
-	for id := range built {
-		if id != item {
-			ids = append(ids, id)
-		}
-	}
-	sort.Strings(ids)
-	for _, id := range ids {
-		res.Messages = append(res.Messages, fmt.Sprintf("Vous fabriquez %d x %s (intermédiaire).", built[id], Name(c, id)))
-	}
-	res.Messages = append(res.Messages, fmt.Sprintf("Vous avez fabriqué %d unité(s) de %s", n*count, strings.ToLower(Name(c, item)))) // retro fabriquer_objet.html
+	// retro fabriquer_objet.html: one message, the intermediates built on the way are not listed (joueur/pages
+	// 2026-12-01T17-32-07-190Z-craft-30, 5 hameçons built with their 5 ficelles).
+	res.Messages = append(res.Messages, fmt.Sprintf("Vous avez fabriqué %d unité(s) de %s", n*count, strings.ToLower(Name(c, item))))
 	return nil
 }
 
@@ -107,19 +98,22 @@ func recipeOf(c *content.Content, item string) (content.Recipe, bool) {
 	return content.Recipe{}, false
 }
 
+// MissingResourcesMessage is the refusal of fabriquer_objet.html when the ingredients lack, intermediates included (retro:
+// joueur/pages 2026-12-01T17-31-39-938Z-craft-25, 15 ficelles asked with 95 feuilles).
+const MissingResourcesMessage = "Vous ne possédez pas les ressources requises."
+
 // maxIntermediateDepth bounds the chain of intermediates built automatically (a recipe cycle in the data would loop).
 const maxIntermediateDepth = 8
 
-// craftPlan is what a craft built: the units made per intermediate and the number of batches at every level.
+// craftPlan is what a craft built: the number of batches at every level.
 type craftPlan struct {
-	built map[string]int
-	lots  int
+	lots int
 }
 
 // makeUnits crafts at least units of item into s.Inventory: it rounds up to whole batches, takes each ingredient from
 // the stock and builds first what is missing of an ingredient that has a recipe of its own (the retro does it
 // automatically, fabrication.html confirmation()). An ingredient already in stock is debited once, whatever the number
-// of recipes that need it; built counts the units made per intermediate. It changes s even when it fails: callers work
+// of recipes that need it. It changes s even when it fails: callers work
 // on a clone.
 func makeUnits(s *State, c *content.Content, item string, units, depth int, p *craftPlan) error {
 	rec, _ := recipeOf(c, item)
@@ -140,7 +134,7 @@ func makeUnits(s *State, c *content.Content, item string, units, depth int, p *c
 			}
 			sub, ok := recipeOf(c, id)
 			if !ok || c.Items[id].Category == "camp" || depth >= maxIntermediateDepth {
-				return refuse("Il vous manque des ingrédients.")
+				return refuse(MissingResourcesMessage)
 			}
 			if !owns(s, sub.Book) {
 				return refuse("Il vous manque le livre nécessaire.")
@@ -156,7 +150,7 @@ func makeUnits(s *State, c *content.Content, item string, units, depth int, p *c
 	}
 	for _, id := range ids { // what an intermediate used up may be needed here too
 		if s.Inventory[id] < rec.Needs[id]*batches {
-			return refuse("Il vous manque des ingrédients.")
+			return refuse(MissingResourcesMessage)
 		}
 	}
 	for _, id := range ids {
@@ -164,12 +158,8 @@ func makeUnits(s *State, c *content.Content, item string, units, depth int, p *c
 			delete(s.Inventory, id)
 		}
 	}
-	made := batches * max(rec.Count, 1)
-	s.Inventory[item] += made
+	s.Inventory[item] += batches * max(rec.Count, 1)
 	p.lots += batches
-	if depth > 0 {
-		p.built[item] += made
-	}
 	return nil
 }
 

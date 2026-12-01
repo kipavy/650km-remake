@@ -2,6 +2,7 @@ package extract
 
 import (
 	"fmt"
+	"maps"
 	"regexp"
 	"sort"
 	"strings"
@@ -377,6 +378,10 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 	outRecipes := make([]content.Recipe, 0, len(recipes))
 	for _, id := range sortedKeys(recipes) {
 		rec := recipes[id]
+		if needs, ok := recipeRetroNeeds[id]; ok {
+			log.Add(topicItems, "recette %s : ingrédients %v du rétro (wiki %v)", id, needs, rec.Needs)
+			rec.Needs, rec.Source = maps.Clone(needs), "retro"
+		}
 		switch q, isQuest := questRetro[id]; {
 		case isQuest:
 			rec.RetroID, rec.RetroIDSource = q.ID, "retro"

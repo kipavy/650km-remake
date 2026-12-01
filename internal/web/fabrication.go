@@ -15,11 +15,12 @@ import (
 // ---- fabrication ----
 //
 // Sources : sources/retro/2026-11-28-details/pages/jeu/fabrication.html (+ ?id=7|11|12|13|15|16) et joueur/pages
-// crawl-jeu_fabrication.html. Le sous-menu est par catégorie d'objet ; la seule section vue avec du contenu est Objets (16),
-// la carte au trésor. Le formulaire est POST /jeu/fabriquer_objet.html (quantite, fabricable).
+// crawl-jeu_fabrication.html (+ __id=11, __id=12, …_id_15, *-craft-*). Le sous-menu est par catégorie d'objet ; sections
+// vues avec du contenu : Objets (16), Armes (11), Bidouilles (12), Vêtements (15). Le formulaire est POST /jeu/fabriquer_objet.html (quantite, fabricable).
 
 // fabCat is one entry of #menu-fabrication: the ?id= of the capture, its label, the <h2> of its section (guess except
-// for Objets, [D]fabrication.html?id=16, and Vêtements, joueur/pages …goto-jeu_fabrication.html_id_15) and the item categories it lists. The retro has no camp category.
+// for Objets, [D]fabrication.html?id=16, and Vêtements, joueur/pages …goto-jeu_fabrication.html_id_15; Armes and Bidouilles
+// have several sections, fabSectionOf) and the item categories it lists. The retro has no camp category.
 type fabCat struct {
 	ID         int
 	Label      string
@@ -36,9 +37,57 @@ var fabCats = []fabCat{
 	{15, "Vêtements", "Fabriquer des vêtements en tissu", []string{"clothing"}}, // retro: joueur/pages …2026-11-29T23-00-26-145Z-goto-jeu_fabrication.html_id_15
 }
 
-// fabDescriptions are the descriptions the captures show in the tooltip of the product.
+// fabDescriptions are the descriptions (HTML) the captures show in the tooltip of the product: Objets (?id=16), Armes and
+// Bidouilles (joueur/pages crawl-jeu_fabrication.html__id=11 and __id=12).
 var fabDescriptions = map[string]string{
 	"carte_au_tresor": "Il s'agit des 4 morceaux de carte de la chasse au trésor réunis en un parchemin.",
+	"fronde":          "Une simple fronde en bois. <br> Dégâts : 5 | Solidité : 20 | Chasse : +1",
+	"sagaie":          "Une arme d'hast en bois et rudimentaire mais efficace. <br> Dégâts : 7 | Défense : 6 | Solidité : 20 | Chasse : +1",
+	"ficelle":         "Peut être fabriquée à partir de feuilles tressées.",
+	"hamecon":         "Nécessaire à la fabrication de certains matériels de pêche.",
+}
+
+// fabWeaponSections are the div.fabrication of Armes, in page order, by weapon type: « armes à distance » then « armes
+// d'hast » are the capture's (crawl-jeu_fabrication.html__id=11); corps à corps, the shields and their place are a guess.
+var fabWeaponSections = []struct{ Type, Title string }{
+	{"distance", "Fabriquer des armes à distance"},
+	{"hast", "Fabriquer des armes d'hast"},
+	{"corps_a_corps", "Fabriquer des armes de corps à corps"}, // guess
+	{"shield", "Fabriquer des boucliers"},                     // guess
+}
+
+// fabSectionOf is the place and the <h2> of the div.fabrication that lists the item on the page of cat. The retro splits a
+// page in sections: Armes by weapon type (fabWeaponSections), Bidouilles by the sub-menu of bidouilles.html (« bidouilles
+// de fixation » then « bidouilles de pêche », crawl-jeu_fabrication.html__id=12; the other titles and the order, that of
+// the sub-menu, are a guess). The other pages have one section, cat.Title.
+func fabSectionOf(cat *fabCat, it content.Item) (int, string) {
+	switch cat.ID {
+	case 11:
+		typ := it.WeaponType
+		if it.Category == "shield" {
+			typ = "shield"
+		}
+		for i, sec := range fabWeaponSections {
+			if sec.Type == typ {
+				return i, sec.Title
+			}
+		}
+		return len(fabWeaponSections), cat.Title
+	case 12:
+		for _, d := range invPages {
+			if d.Path != "/jeu/bidouilles.html" {
+				continue
+			}
+			for i, sub := range d.Subs {
+				if sub.Slug == it.Subcategory {
+					r := []rune(sub.Title)
+					return i, "Fabriquer des " + strings.ToLower(string(r[:1])) + string(r[1:])
+				}
+			}
+			return len(d.Subs), cat.Title
+		}
+	}
+	return 0, cat.Title
 }
 
 func fabCatOf(it content.Item) *fabCat {
@@ -68,16 +117,32 @@ type fabRecipe struct {
 	Confirm bool
 }
 
-type fabricationData struct {
-	pageBase
-	Menu    []invMenuEntry
+// fabSection is one div.fabrication: its <h2> and its recipes.
+type fabSection struct {
+	order   int
 	Title   string
 	Recipes []fabRecipe
 }
 
+// fabMessage is one line of #message-information: the retro puts the quantity and the object in bold, after « Vous avez
+// fabriqué » (joueur/pages 2026-12-01T17-32-07-190Z-craft-30).
+type fabMessage struct{ Plain, Bold string }
+
+type fabricationData struct {
+	pageBase
+	Menu     []invMenuEntry
+	Sections []fabSection
+	Info     []fabMessage
+}
+
 // tip is the HTML of an affiche() tooltip: the bold name, then the line.
 func tip(name, line string) string {
-	return "<b>" + html.EscapeString(name) + "</b><br/>" + html.EscapeString(line)
+	return tipHTML(name, html.EscapeString(line))
+}
+
+// tipHTML is tip with a line that is already HTML (the descriptions of the captures carry a <br>).
+func tipHTML(name, line string) string {
+	return "<b>" + html.EscapeString(name) + "</b><br/>" + line
 }
 
 func (s *server) fabrication(w http.ResponseWriter, r *http.Request) {
@@ -93,8 +158,16 @@ func (s *server) fabrication(w http.ResponseWriter, r *http.Request) {
 			cat = &fabCats[i]
 		}
 	}
+	if f := d.Flash; f != nil && !f.Error {
+		for _, m := range f.Messages {
+			if rest, ok := strings.CutPrefix(m, "Vous avez fabriqué "); ok {
+				d.Info = append(d.Info, fabMessage{"Vous avez fabriqué ", rest})
+			} else {
+				d.Info = append(d.Info, fabMessage{Bold: m})
+			}
+		}
+	}
 	if cat != nil { // without a known ?id= the retro shows the menu alone
-		d.Title = cat.Title
 		for _, rec := range game.Craftable(&st, s.content) {
 			it := s.content.Items[rec.Item]
 			if fabCatOf(it) != cat {
@@ -102,7 +175,7 @@ func (s *server) fabrication(w http.ResponseWriter, r *http.Request) {
 			}
 			name := strings.ToLower(s.name(rec.Item))
 			fr := fabRecipe{ID: rec.RetroID, Name: name, Image: s.image(rec.Item), Stock: st.Inventory[rec.Item],
-				Tip: tip(name, fabDescriptions[rec.Item])}
+				Tip: tipHTML(name, fabDescriptions[rec.Item])}
 			ids := make([]string, 0, len(rec.Needs))
 			for id := range rec.Needs {
 				ids = append(ids, id)
@@ -115,13 +188,24 @@ func (s *server) fabrication(w http.ResponseWriter, r *http.Request) {
 					Tip: tip(in, strconv.Itoa(have)+" en stock")})
 				fr.Confirm = fr.Confirm || have < rec.Needs[id]
 			}
-			d.Recipes = append(d.Recipes, fr)
+			order, title := fabSectionOf(cat, it)
+			i := 0
+			for i < len(d.Sections) && d.Sections[i].Title != title {
+				i++
+			}
+			if i == len(d.Sections) {
+				d.Sections = append(d.Sections, fabSection{order: order, Title: title})
+			}
+			d.Sections[i].Recipes = append(d.Sections[i].Recipes, fr)
 		}
-		sort.Slice(d.Recipes, func(i, j int) bool { return d.Recipes[i].Name < d.Recipes[j].Name })
-		for i := range d.Recipes {
-			d.Recipes[i].Side = "gauche"
-			if i%2 == 1 {
-				d.Recipes[i].Side = "droit" // the capture has one recipe; two columns as the inventory pages (guess)
+		sort.SliceStable(d.Sections, func(i, j int) bool { return d.Sections[i].order < d.Sections[j].order })
+		for _, sec := range d.Sections {
+			sort.Slice(sec.Recipes, func(i, j int) bool { return sec.Recipes[i].Name < sec.Recipes[j].Name })
+			for i := range sec.Recipes {
+				sec.Recipes[i].Side = "gauche"
+				if i%2 == 1 {
+					sec.Recipes[i].Side = "droit" // the captures have one recipe per section; two columns as the inventory pages (guess)
+				}
 			}
 		}
 	}

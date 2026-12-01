@@ -791,11 +791,11 @@
 - item: ficelle
   book: manuel_de_survie_1
   needs:
-    feuille: 5
+    feuille: 10
   count: 1
-  retro_id: 5084
-  retro_id_source: guess
-  source: wiki
+  retro_id: 25
+  retro_id_source: retro
+  source: retro
 - item: fil_barbele
   book: manuel_de_survie_3
   needs:
@@ -869,8 +869,8 @@
     feuille: 5
     pierre: 5
   count: 1
-  retro_id: 5092
-  retro_id_source: guess
+  retro_id: 24
+  retro_id_source: retro
   source: wiki
 - item: fronde_de_chasse
   book: livre_d_armes_3
@@ -1119,8 +1119,8 @@
     ficelle: 1
     os: 5
   count: 1
-  retro_id: 5118
-  retro_id_source: guess
+  retro_id: 30
+  retro_id_source: retro
   source: wiki
 - item: hamecon_grappin
   book: manuel_de_survie_2
@@ -1900,8 +1900,8 @@
     ficelle: 10
     silex: 10
   count: 1
-  retro_id: 5203
-  retro_id_source: guess
+  retro_id: 28
+  retro_id_source: retro
   source: wiki
 - item: sagaie_lourde
   book: livre_d_armes_2

@@ -6,7 +6,9 @@ package extract
 // line here, the extraction fails without it. The camp elements are built from campement.html and have none.
 // recipeRetroCaptured are the fabricable= ids read on the retro (fabrication.html?id=15, Vêtements, joueur/pages
 // 2026-11-29T23-00-26-145Z-goto-jeu_fabrication.html_id_15: objets/<id>/ icon and hidden input fabricable). They win over
-// recipeRetroIDs, whose old guess stays frozen there so that it is never reused.
+// recipeRetroIDs, whose old guess stays frozen there so that it is never reused. Armes and Bidouilles (fabrication.html?id=11
+// and ?id=12, joueur/pages crawl-jeu_fabrication.html__id=11 and __id=12, 2026-12-01): fronde 24, sagaie 28, ficelle 25,
+// hameçon 30.
 var recipeRetroCaptured = map[string]int{
 	"calot_en_tissu":       262,
 	"chaussettes_en_tissu": 251,
@@ -14,6 +16,18 @@ var recipeRetroCaptured = map[string]int{
 	"gant_gauche_en_tissu": 261,
 	"pantalon_en_tissu":    80,
 	"veste_en_tissu":       81,
+	"fronde":               24,
+	"sagaie":               28,
+	"ficelle":              25,
+	"hamecon":              30,
+}
+
+// recipeRetroNeeds are the ingredients read on the retro where they differ from the wiki (the number after the icon of each
+// element-unite). Ficelle: 10 feuilles (crawl-jeu_fabrication.html__id=12; the 5 hameçons of 2026-12-01T17-32-07-190Z-craft-30
+// took 50 feuilles for their 5 ficelles, 95 -> 45), the wiki says 5. The recipe then has the source retro. The recipes of
+// the same captures that match the wiki (fronde, sagaie, hameçon) stay wiki.
+var recipeRetroNeeds = map[string]map[string]int{
+	"ficelle": {"feuille": 10},
 }
 
 var recipeRetroIDs = map[string]int{

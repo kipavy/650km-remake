@@ -75,7 +75,7 @@ func TestCraftPage(t *testing.T) {
 	for _, want := range []string{
 		`class="fabrication-element-gauche"`, `class="nbr_fabrication"`, `class="nbr_ingredients"`, `class="element-unite"`, `class="presentation-element"`,
 		`action="/jeu/fabriquer_objet.html"`, `name="quantite"`, `name="fabricable" value="5001"`, `value="fabriquer"`,
-		`onClick="return confirmation();"`, "unité(s)", "0 en stock", `/wiki-img/ficelle.png`, "<h2>Fabriquer des bidouilles</h2>",
+		`onClick="return confirmation();"`, "unité(s)", "0 en stock", `/wiki-img/ficelle.png`, "<h2>Fabriquer des bidouilles d&#39;outillage</h2>",
 	} {
 		if !strings.Contains(body, want) {
 			t.Errorf("fabrication lacks %q", want)
@@ -91,7 +91,7 @@ func TestCraftPage(t *testing.T) {
 		t.Errorf("inventory %v", s.Inventory)
 	}
 	body = e.get(t, c, ficelleSection, f)
-	if !strings.Contains(body, "Vous avez fabriqué 2 unité(s) de ficelle") || !strings.Contains(body, "2 en stock") {
+	if !strings.Contains(body, "Vous avez fabriqué <b>2 unité(s) de ficelle</b>") || !strings.Contains(body, "2 en stock") {
 		t.Error("craft message not shown")
 	}
 }

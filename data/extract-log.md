@@ -371,6 +371,7 @@
 - recette baton_d_explosif_leger (Bidouilles d'outillage) ignorée : ingrédient "No / Fusée de détresse" inconnu (artefact ou objet non modélisé)
 - recette bottes_en_peau_d_ours_blanc (Vêtements) ignorée : ingrédient "Fil et aiguille" inconnu (artefact ou objet non modélisé)
 - recette capuche_en_peau_d_ours_blanc (Vêtements) ignorée : ingrédient "Fil et aiguille" inconnu (artefact ou objet non modélisé)
+- recette ficelle : ingrédients map[feuille:10] du rétro (wiki map[feuille:5])
 - recette griffe_droite_d_ours_blanc (Armes) ignorée : ingrédient "Fil et aiguille / Fil et aiguille" inconnu (artefact ou objet non modélisé)
 - recette griffe_gauche_d_ours_blanc (Armes) ignorée : ingrédient "Fil et aiguille / Fil et aiguille" inconnu (artefact ou objet non modélisé)
 - recette lunettes_de_vision_prismatique (Bidouilles d'outillage) ignorée : ingrédient "Loupe / Loupe" inconnu (artefact ou objet non modélisé)

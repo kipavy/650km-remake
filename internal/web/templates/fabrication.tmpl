@@ -2,9 +2,13 @@
   Page fabrication. Source : sources/retro/2026-11-28-details/pages/jeu/fabrication.html (+ ?id=16) : script confirmation(),
   #message, #menu-fabrication (Armes | Artefacts | Bidouilles | Objets | Outils | Vêtements), puis div.fabrication > h2 +
   .souligne + .spacer-10h et, par recette, .fabrication-element-gauche (img, .nbr_fabrication > form, .nbr_ingredients,
-  .presentation-element). Sans ?id=, le rétro n'affiche que le sous-menu. guess : les h2 des autres sections ; la
-  confirmation n'est demandée que si un ingrédient manque (la capture la met sur un bouton dont les 4 ingrédients manquent) ;
-  les noms d'objet en minuscules comme la capture.
+  .presentation-element). Sans ?id=, le rétro n'affiche que le sous-menu. Une page peut avoir plusieurs div.fabrication
+  (Armes : à distance puis d'hast ; Bidouilles : fixation puis pêche, joueur/pages crawl-jeu_fabrication.html__id=11|12).
+  #message : « <b>Erreur : </b> » devant un refus (…-craft-25), « Vous avez fabriqué <b>N unité(s) de …</b> » (…-craft-30).
+  La confirmation n'est demandée que si un ingrédient manque : vue sur la carte au trésor (4 ingrédients manquants), la
+  sagaie (ficelle et silex à 0) et l'hameçon (ficelle et os à 0), absente de la fronde et de la ficelle dont tout est en
+  stock ; un ingrédient de base manquant sans intermédiaire manquant n'est pas capturé (guess). guess : les h2 des autres
+  sections ; les noms d'objet en minuscules comme la capture.
 */}}{{define "content"}}
 <script type="text/javascript">
 function confirmation() {
@@ -12,7 +16,8 @@ function confirmation() {
 }
 </script>
 
-{{if .Flash}}{{template "flash" .Flash}}{{else}}<div id="message">
+{{with .Flash}}<div id="message">{{if .Error}}<div id="message-erreur"><b>Erreur : </b> {{range .Messages}}{{.}} {{end}}</div>{{else}}<div id="message-information">{{range $i, $m := $.Info}}{{if $i}}<br />{{end}}{{$m.Plain}}<b>{{$m.Bold}}</b>{{end}}</div>{{end}}</div>
+{{else}}<div id="message">
 </div>
 {{end}}
 
@@ -22,7 +27,7 @@ function confirmation() {
     -
 </div>
 
-{{if .Recipes}}<div class="fabrication">
+{{range .Sections}}<div class="fabrication">
 <h2>{{.Title}}</h2>
 <div class="souligne"></div>
 <div class="spacer-10h"></div>

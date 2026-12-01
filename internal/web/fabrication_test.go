@@ -5,6 +5,7 @@ import (
 	"os"
 	"path/filepath"
 	"regexp"
+	"sort"
 	"strconv"
 	"strings"
 	"testing"
@@ -103,7 +104,7 @@ func TestFabricationObjetsMatchesCapture(t *testing.T) {
 	if s := e.state(t); s.Inventory["carte_au_tresor"] != 1 || s.Inventory["morceau_de_carte_1"] != 0 {
 		t.Errorf("inventory %v", s.Inventory)
 	}
-	if !strings.Contains(e.get(t, c, "/jeu/fabrication.html?id=16", f), "Vous avez fabriqué 1 unité(s) de carte au trésor") {
+	if !strings.Contains(e.get(t, c, "/jeu/fabrication.html?id=16", f), "Vous avez fabriqué <b>1 unité(s) de carte au trésor</b>") {
 		t.Error("craft message not shown")
 	}
 	// without the pieces: the confirmation is asked, the refusal changes nothing
@@ -139,5 +140,96 @@ func TestFabricationClothesTissu(t *testing.T) {
 	}
 	if !strings.Contains(body, `.element-unite img[src^="/wiki-img/"], .campement-element-sous-unite img[src^="/wiki-img/"] { max-width: 25px; max-height: 25px; }`) {
 		t.Error("the wiki icons of the ingredient rows are not bounded")
+	}
+}
+
+// The Armes and Bidouilles sections (2026-12-01) with livre d'armes 1 and manuel de survie 1, and the crafts of the same
+// day: 15 ficelles refused with 95 feuilles, 5 hameçons built with their ficelles (95 -> 45 feuilles, 51 -> 26 os).
+const (
+	retroFabArmes      = "/srv/650km/joueur/pages/crawl-jeu_fabrication.html__id=11"
+	retroFabBidouilles = "/srv/650km/joueur/pages/crawl-jeu_fabrication.html__id=12"
+	retroCraftRefused  = "/srv/650km/joueur/pages/2026-12-01T17-31-39-938Z-craft-25"
+	retroCraftHamecons = "/srv/650km/joueur/pages/2026-12-01T17-32-07-190Z-craft-30"
+)
+
+var (
+	fabFormRe   = regexp.MustCompile(`(?s)<input type="submit" class="submit" value="fabriquer"( onClick="return confirmation\(\);")?\s*/>.*?name="fabricable" value="(\d+)"`)
+	fabElemRe   = regexp.MustCompile(`(?s)<div class="element-unite">.*?alt="([^"]+)" title=""\s*/?>(\d+)`)
+	fabRecipeRe = regexp.MustCompile(`(?s)<div class="fabrication-element-(?:gauche|droit)">(.*?)<div class="presentation-element">`)
+	spacesRe    = regexp.MustCompile(`\s+`)
+)
+
+// fabPage is what a fabrication page shows, one line per recipe: the h2 of its section, its fabricable id, whether it asks
+// for the confirmation and its ingredients (sorted: the retro order, neither alphabetical nor by object id, is not
+// modelled). keep, when not nil, limits it to those fabricable ids.
+func fabPage(src string, keep map[string]bool) (recipes []string) {
+	for _, sec := range strings.Split(src, `<div class="fabrication">`)[1:] {
+		h := capObjetsH.FindStringSubmatch(sec)
+		if h == nil {
+			continue
+		}
+		for _, r := range fabRecipeRe.FindAllStringSubmatch(sec, -1) {
+			f := fabFormRe.FindStringSubmatch(r[1])
+			if f == nil || (keep != nil && !keep[f[2]]) {
+				continue
+			}
+			var ins []string
+			for _, m := range fabElemRe.FindAllStringSubmatch(r[1], -1) {
+				ins = append(ins, html.UnescapeString(m[1])+" "+m[2])
+			}
+			sort.Strings(ins)
+			recipes = append(recipes, html.UnescapeString(h[1])+": "+f[2]+" confirm="+strconv.FormatBool(f[1] != "")+" "+strings.Join(ins, ", "))
+		}
+	}
+	return recipes
+}
+
+// TestFabricationArmesBidouillesMatchCaptures: with the stock of the captures, the Armes and Bidouilles pages show the
+// same sections, fabricable ids, quantities and confirmations; the refusal and the craft message are the retro's.
+func TestFabricationArmesBidouillesMatchCaptures(t *testing.T) {
+	e := newEnvData(t, "../../assets", "../../data")
+	c := e.player(t)
+	e.setState(t, func(s *game.State) {
+		s.Inventory["livre_d_armes_1"], s.Inventory["manuel_de_survie_1"] = 1, 1
+		s.Inventory["feuille"], s.Inventory["pierre"], s.Inventory["bois"] = 40, 81, 42 // os, silex, ficelle: 0
+	})
+	for page, capture := range map[string]string{"/jeu/fabrication.html?id=11": retroFabArmes, "/jeu/fabrication.html?id=12": retroFabBidouilles} {
+		raw, err := os.ReadFile(capture)
+		if err != nil {
+			t.Skip("captures of joueur/pages absent")
+		}
+		want := fabPage(decodeLatin9(string(raw)), nil)
+		keep := map[string]bool{}
+		for _, m := range fabFormRe.FindAllStringSubmatch(string(raw), -1) {
+			keep[m[2]] = true
+		}
+		// keep: the brique and the lance empoisonnée, whose unlock (atelier de poterie, quest) is not modelled, are listed
+		// by the remake without a book (data/extract-log.md)
+		if got := fabPage(e.get(t, c, page), keep); len(want) != 2 || strings.Join(got, "|") != strings.Join(want, "|") {
+			t.Errorf("%s:\n got %q\nwant %q", page, got, want)
+		}
+	}
+	e.setState(t, func(s *game.State) { s.Inventory["feuille"], s.Inventory["os"] = 95, 51 })
+	f := e.postTo(t, c, "/jeu/fabriquer_objet.html", ficelleSection, craftForm("25", "15"))
+	body := e.get(t, c, ficelleSection, f)
+	if !strings.Contains(body, `<div id="message-erreur"><b>Erreur : </b> Vous ne possédez pas les ressources requises.`) {
+		t.Error("refusal of craft-25 not shown")
+	}
+	if raw, err := os.ReadFile(retroCraftRefused); err == nil && !strings.Contains(spacesRe.ReplaceAllString(string(raw), " "), `<div id="message-erreur"> <b>Erreur : </b> Vous ne possédez pas les ressources requises.`) {
+		t.Error("the capture has another refusal")
+	}
+	if s := e.state(t); s.Inventory["feuille"] != 95 || s.Inventory["ficelle"] != 0 {
+		t.Errorf("refusal changed the inventory: %v", s.Inventory)
+	}
+	f = e.postTo(t, c, "/jeu/fabriquer_objet.html", ficelleSection, craftForm("30", "5"))
+	if s := e.state(t); s.Inventory["hamecon"] != 5 || s.Inventory["feuille"] != 45 || s.Inventory["os"] != 26 || s.Inventory["ficelle"] != 0 {
+		t.Errorf("5 hameçons: %v", s.Inventory)
+	}
+	msg := `<div id="message-information">Vous avez fabriqué <b>5 unité(s) de hameçon</b></div>`
+	if !strings.Contains(e.get(t, c, ficelleSection, f), msg) {
+		t.Error("craft message of craft-30 not shown")
+	}
+	if raw, err := os.ReadFile(retroCraftHamecons); err == nil && !strings.Contains(spacesRe.ReplaceAllString(string(raw), ""), spacesRe.ReplaceAllString(msg, "")) {
+		t.Error("the capture has another craft message")
 	}
 }

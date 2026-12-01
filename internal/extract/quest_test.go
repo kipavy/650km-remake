@@ -1,6 +1,9 @@
 package extract
 
-import "testing"
+import (
+	"maps"
+	"testing"
+)
 
 // TestRecipeRetroIDs: every recipe that is not a camp element has a frozen fabricable id, unique, clear of the ids of the
 // usable objects; the treasure map and its pieces carry the ids of the capture (objets/280-284).
@@ -54,5 +57,37 @@ func TestRecipeRetroIDs(t *testing.T) {
 		if _, ok := seen[recipeRetroIDs[id]]; !ok {
 			t.Errorf("recipeRetroIDs has %s, which has no recipe", id)
 		}
+	}
+}
+
+// TestRecipesRetroArmesBidouilles: the recipes of fabrication.html?id=11 and ?id=12 (joueur/pages, 2026-12-01) carry the
+// fabricable ids and the quantities of the capture; the ficelle takes 10 feuilles there (the wiki says 5).
+func TestRecipesRetroArmesBidouilles(t *testing.T) {
+	_, recipes, err := ItemsAndRecipes(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := map[string]struct {
+		id     int
+		needs  map[string]int
+		source string
+	}{
+		"fronde":  {24, map[string]int{"feuille": 5, "pierre": 5, "bois": 10}, "wiki"},
+		"sagaie":  {28, map[string]int{"ficelle": 10, "silex": 10, "bois": 10}, "wiki"},
+		"ficelle": {25, map[string]int{"feuille": 10}, "retro"},
+		"hamecon": {30, map[string]int{"ficelle": 1, "os": 5}, "wiki"},
+	}
+	for _, r := range recipes {
+		w, ok := want[r.Item]
+		if !ok {
+			continue
+		}
+		delete(want, r.Item)
+		if r.RetroID != w.id || r.RetroIDSource != "retro" || !maps.Equal(r.Needs, w.needs) || r.Source != w.source || r.Count != 1 {
+			t.Errorf("%s: %d %q %v %q ×%d, want %d retro %v %q ×1", r.Item, r.RetroID, r.RetroIDSource, r.Needs, r.Source, r.Count, w.id, w.needs, w.source)
+		}
+	}
+	for id := range want {
+		t.Errorf("no recipe %s", id)
 	}
 }

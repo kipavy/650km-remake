@@ -2,6 +2,7 @@ package game
 
 import (
 	"reflect"
+	"strings"
 	"testing"
 
 	"km650/internal/config"
@@ -39,7 +40,8 @@ func TestCraftBuildsIntermediates(t *testing.T) {
 		if s.Vitals[content.Energie] != 96 { // 2 lots: the cadre and the planche built
 			t.Errorf("energy %d", s.Vitals[content.Energie])
 		}
-		if len(res.Messages) != 2 || res.Found["cadre"] != 1 {
+		// retro craft-30: one message, the intermediates are not listed
+		if !reflect.DeepEqual(res.Messages, []string{"Vous avez fabriqué 1 unité(s) de cadre"}) || res.Found["cadre"] != 1 {
 			t.Errorf("result %+v", res)
 		}
 	})
@@ -69,6 +71,9 @@ func TestCraftBuildsIntermediates(t *testing.T) {
 		before := clone(s)
 		_, err := Craft(&s, c, cfg, "cadre", 1, noon)
 		refused(t, err)
+		if !strings.HasSuffix(err.Error(), ": Vous ne possédez pas les ressources requises.") { // retro craft-25
+			t.Errorf("refusal %q", err)
+		}
 		if !reflect.DeepEqual(before, s) {
 			t.Errorf("state changed: %v", s.Inventory)
 		}

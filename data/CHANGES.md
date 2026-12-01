@@ -572,3 +572,15 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
 - **Ids de construction relevés** : 78 abri en bois, 195 douche fermée, 196 récupérateur d'eau propre passent de `guess`
   (6000, 6025, 6056) à `retro` : chemin `media/7/data/objets/<id>/` de leur image sur la capture, égal à l'id de construction
   pour tous les éléments vus avec les deux.
+- **Recettes d'Armes et de Bidouilles relevées sur le rétro** (`fabrication.html?id=11` et `?id=12`, 2026-12-01) : `fabricable`
+  24 fronde, 28 sagaie, 25 ficelle, 30 hameçon passent de `guess` à `retro` (`recipeRetroCaptured`). La **ficelle coûte
+  10 feuilles** sur le rétro, et non 5 comme le dit le wiki (`recipeRetroNeeds` dans `internal/extract/recipe_ids.go`, recette
+  en source `retro` ; confirmé par les 5 hameçons fabriqués avec leurs ficelles : 95 → 45 feuilles). Fronde (5 feuilles,
+  5 pierres, 10 bois), sagaie (10 ficelles, 10 silex, 10 bois) et hameçon (1 ficelle, 5 os) correspondaient. La page
+  fabrication se découpe en sections comme le rétro : « Fabriquer des armes à distance » puis « … d'hast », « Fabriquer des
+  bidouilles de fixation » puis « … de pêche » (les autres titres et leur ordre sont `guess`). Refus repris du rétro :
+  « Erreur : Vous ne possédez pas les ressources requises. » (au lieu de « Il vous manque des ingrédients. ») ; un seul message
+  après une fabrication, « Vous avez fabriqué **N unité(s) de …** », sans les intermédiaires. La confirmation JS
+  (« Cette construction nécessite des objets intermédiaires… ») était déjà là, sur les mêmes boutons. Restent des écarts :
+  l'ordre des ingrédients (ni alphabétique ni par id d'objet sur le rétro, non reproduit), et la brique et la lance
+  empoisonnée, listées sans livre par le remake (déblocage non modélisé) et absentes des captures.
