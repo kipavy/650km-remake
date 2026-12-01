@@ -25,8 +25,8 @@ func brotherAt(t *testing.T, c *content.Content, id string) (content.Brother, Po
 }
 
 // Chuck (Shaolan C6, a#1126) is listed at 23:33 and 11:41 on the retro, outside the 01h00-07h30 of the wiki: he is there
-// at every hour. The other brothers keep the hours of the wiki (Jack, Inaho E5, 10h00 to 16h00; Vince, Namoha E6, three
-// windows).
+// at every hour. The other brothers, never seen, are taken to follow
+// Chuck (guess); the wiki hours stay in the data.
 func TestBrothersHours(t *testing.T) {
 	c := loadData(t)
 	cfg := config.Default()
@@ -50,9 +50,8 @@ func TestBrothersHours(t *testing.T) {
 		want bool
 	}{
 		{"chuck", 23, 33, true}, {"chuck", 11, 41, true}, {"chuck", 3, 0, true},
-		{"jack", 9, 59, false}, {"jack", 10, 0, true}, {"jack", 15, 59, true}, {"jack", 16, 0, false},
-		{"vince", 3, 30, true}, {"vince", 11, 30, true}, {"vince", 12, 30, false}, {"vince", 19, 0, true},
-		{"mike", 21, 59, true}, {"mike", 22, 0, false},
+		// the others, unseen, follow Chuck (guess): every hour, the wiki hours are kept as data only
+		{"jack", 9, 59, true}, {"jack", 16, 0, true}, {"vince", 12, 30, true}, {"mike", 22, 0, true},
 	} {
 		if got := listed(tc.id, tc.h, tc.m); got != tc.want {
 			t.Errorf("%s at %02d:%02d: listed %v, want %v", tc.id, tc.h, tc.m, got, tc.want)
@@ -104,8 +103,8 @@ func TestNegotiateWithChuck(t *testing.T) {
 	}
 	jack, jp := brotherAt(t, c, "jack")
 	s.Pos = jp
-	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: jack.Action.ID}, paris(2026, 12, 1, 20, 0)); err == nil {
-		t.Error("Jack answered at 20:00")
+	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: jack.Action.ID}, paris(2026, 12, 1, 20, 0)); err != nil {
+		t.Errorf("Jack at 20:00 (every hour, like Chuck on the retro): %v", err)
 	}
 	if slices.ContainsFunc(c.Brothers.List, func(b content.Brother) bool { return len(b.Trades) == 0 }) {
 		t.Error("a brother without trades")

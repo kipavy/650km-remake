@@ -219,12 +219,12 @@
 
 ## Les six frères
 
-- Buck : a#5204 guess, heures du wiki 08:00-12:00 (non vues sur le rétro)
+- Buck : a#5204 guess, présent à toute heure comme Chuck sur le rétro (guess ; heures du wiki 08:00-12:00)
 - Chuck : présent à toute heure (rétro : a#1126 vu à 23h33 et 11h41, hors des heures du wiki 01:00-07:30)
-- Jack : a#5201 guess, heures du wiki 10:00-16:00 (non vues sur le rétro)
-- Mike : a#5205 guess, heures du wiki 16:00-22:00 (non vues sur le rétro)
-- Vince : a#5202 guess, heures du wiki 03:00-04:00, 11:00-12:00, 19:00-20:00 (non vues sur le rétro)
-- Zack : a#5203 guess, heures du wiki 14:00-18:00 (non vues sur le rétro)
+- Jack : a#5201 guess, présent à toute heure comme Chuck sur le rétro (guess ; heures du wiki 10:00-16:00)
+- Mike : a#5205 guess, présent à toute heure comme Chuck sur le rétro (guess ; heures du wiki 16:00-22:00)
+- Vince : a#5202 guess, présent à toute heure comme Chuck sur le rétro (guess ; heures du wiki 03:00-04:00, 11:00-12:00, 19:00-20:00)
+- Zack : a#5203 guess, présent à toute heure comme Chuck sur le rétro (guess ; heures du wiki 14:00-18:00)
 - négociation (guess, aucune page de résultat capturée) : le dialogue du wiki, puis le premier échange du wiki dont le joueur a les objets ; énergie 0 (guess)
 
 ## Livres

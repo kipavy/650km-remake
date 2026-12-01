@@ -73,7 +73,8 @@ brothers:
     cell: E5
     hours:
       - 10:00-16:00
-    hours_source: wiki
+    any_hour: true
+    hours_source: guess
     category: Artefacts de ressource
     dialogue: Coucou, je suis Jack, je ressemble à mes frères, mais ils m'envient pour mon regard de star ! Bah c'est pas grave, ils s'y feront.
     action:
@@ -126,7 +127,8 @@ brothers:
       - 03:00-04:00
       - 11:00-12:00
       - 19:00-20:00
-    hours_source: wiki
+    any_hour: true
+    hours_source: guess
     category: Armes
     dialogue: Hola yé soui Vince, yé rechemble à mes flèles, mais ils m'envie poul mon axxent qui les fait toutes tomber ! Merci mama !
     action:
@@ -189,7 +191,8 @@ brothers:
     cell: I9
     hours:
       - 14:00-18:00
-    hours_source: wiki
+    any_hour: true
+    hours_source: guess
     category: Artefacts de chasse et Artefacts de ressource
     dialogue: Hooo, moi c'est Zack, je ressemble à mes frères, mais ils m'envient pour ma grande taille, c'est tous des nains les frèrots !
     action:
@@ -228,7 +231,8 @@ brothers:
     cell: E2
     hours:
       - 08:00-12:00
-    hours_source: wiki
+    any_hour: true
+    hours_source: guess
     category: Vêtements
     dialogue: Bienvenue chez Buck, je ressemble à mes frères, mais ils m'envient pour mon sourire ravageur ! c'est normal, je peux pas leur en vouloir !
     action:
@@ -295,7 +299,8 @@ brothers:
     cell: G7
     hours:
       - 16:00-22:00
-    hours_source: wiki
+    any_hour: true
+    hours_source: guess
     category: Armes
     dialogue: Salut chez Mike, je ressemble à mes frères, mails ils m'envient pour ma musculature ! tous des gringalets les frères !
     action:

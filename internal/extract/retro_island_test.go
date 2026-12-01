@@ -126,7 +126,7 @@ func TestRetroShaolanPlaces(t *testing.T) {
 	for _, x := range br.List {
 		cells[x.ID] = x.Island + " " + x.Cell + " " + strings.Join(x.Hours, ",")
 		trades[x.ID] = len(x.Trades)
-		if (x.ID == "chuck") != x.AnyHour || (x.ID == "chuck") != (x.Action.RetroID == 1126) {
+		if !x.AnyHour || (x.ID == "chuck") != (x.HoursSource == "retro") || (x.ID == "chuck") != (x.Action.RetroID == 1126) {
 			t.Errorf("%s: any hour %v, a#%d", x.ID, x.AnyHour, x.Action.RetroID)
 		}
 	}

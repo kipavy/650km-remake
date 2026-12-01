@@ -24,7 +24,7 @@ var (
 // brotherRetro are the brothers seen on the retro. Chuck, « Négocier avec Chuck » a#1126 on Shaolan C-6, is there at
 // 23:33-23:39 (2026-11-28) and at 11:41-11:46 (2026-12-01), hours of the game clock (heure.swf), never seen absent:
 // outside the 01h00-07h30 of the wiki, he is taken to be there at every hour. The other brothers are unseen: their id
-// is a guess (5200-5205) and they keep the hours of the wiki.
+// is a guess (5200-5205) and, like Chuck, they are taken to be there at every hour (guess: the rule seen for Chuck).
 var brotherRetro = map[string]struct {
 	RetroID int
 	AnyHour bool
@@ -73,7 +73,8 @@ func extractBrothers(dir string, b *Bundle, log *Log) error {
 				log.Add(topicBrothers, "%s : présent à toute heure (rétro : a#%d vu à 23h33 et 11h41, hors des heures du wiki %s)", name, r.RetroID, strings.Join(br.Hours, ", "))
 			}
 		} else {
-			log.Add(topicBrothers, "%s : a#%d guess, heures du wiki %s (non vues sur le rétro)", name, retroID, strings.Join(br.Hours, ", "))
+			br.AnyHour, br.HoursSource = true, "guess"
+			log.Add(topicBrothers, "%s : a#%d guess, présent à toute heure comme Chuck sur le rétro (guess ; heures du wiki %s)", name, retroID, strings.Join(br.Hours, ", "))
 		}
 		br.Action = content.Action{ID: "negocier_avec_" + id, Name: "Négocier avec " + name, RetroID: retroID, RetroIDSource: src,
 			Kind: "frere_negocier", Source: src}
