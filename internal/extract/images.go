@@ -103,4 +103,18 @@ func fixImages(b *Bundle, dir string, log *Log) {
 	for i := range b.Animals {
 		fix("animal", b.Animals[i].ID, b.Animals[i].Name, &b.Animals[i].Image)
 	}
+	// An action that Actions.wiki writes {{action|Name}} has no file: the wiki's icon named after it, when there is one
+	// (Rechercher_du_vieux_tissu_pirate.gif); without one, jouer.html shows the name.
+	for i := range b.Actions {
+		a := &b.Actions[i]
+		if a.Image != "" {
+			continue
+		}
+		if f, ok := resolveImage(have, "", a.Name); ok {
+			log.Add("Images", "action %s : icône %s (nom de l'action)", a.ID, f)
+			a.Image = f
+		} else {
+			log.Add("Images manquantes", "action %s : pas d'icône « %s » sur le wiki", a.ID, a.Name)
+		}
+	}
 }

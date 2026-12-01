@@ -5740,6 +5740,15 @@
   requires_base_level: 4
   requires_aptitudes:
     architecture: 20
+- id: torche
+  name: Torche
+  image: Torche.gif
+  category: artefact
+  subcategory: speciaux
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: torche_d_amadou
   name: Torche d'amadou
   image: Torche_d'amadou.gif

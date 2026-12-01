@@ -9,7 +9,7 @@ import (
 var (
 	validSources    = map[string]bool{"retro": true, "wiki": true, "forum": true, "guess": true}
 	validVitals     = map[Vital]bool{Faim: true, Soif: true, Hygiene: true, Sante: true, Energie: true}
-	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true, "trap_place": true, "trap_collect": true, "fish": true, "search": true}
+	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true, "trap_place": true, "trap_collect": true, "fish": true, "search": true, "make": true}
 	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true, "quete": true}
 	// validSubcategory lists the sub-menus of the retro inventory pages (artefacts.html, bidouilles.html, equipement.html)
 	// by item category; the other categories have none. Resources have a category of their own (validResourceCategory).
@@ -207,6 +207,25 @@ func (c *Content) Validate() error {
 		}
 		if a.Kind == "search" && a.Message == "" {
 			v.add("actions.yaml", id, "search action needs a message")
+		}
+		if (a.Kind == "make") != (a.Gives != "" || len(a.Costs) > 0) {
+			v.add("actions.yaml", id, "costs and gives belong to make actions, which need both")
+		}
+		if a.Kind == "make" {
+			if a.Gives != "" && !v.isItem(a.Gives) {
+				v.add("actions.yaml", id, "gives unknown item %q", a.Gives)
+			}
+			if len(a.Costs) == 0 {
+				v.add("actions.yaml", id, "make action needs costs")
+			}
+			for _, k := range sortedKeys(a.Costs) {
+				switch {
+				case !v.isResource(k) && !v.isItem(k):
+					v.add("actions.yaml", id, "costs unknown item or resource %q", k)
+				case a.Costs[k] <= 0:
+					v.add("actions.yaml", id, "cost of %s must be positive", k)
+				}
+			}
 		}
 		switch a.Kind {
 		case "trap_place", "trap_collect", "fish":

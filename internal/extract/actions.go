@@ -224,11 +224,11 @@ type retroID struct {
 }
 
 var retroIDs = map[string]retroID{
-	"attraper_des_poissons":                         {1000, "guess"},
+	"attraper_des_poissons":                         {75, "retro"}, // a#75, Source C-5 et F-7 (joueur/pages 2026-11-28 et 29)
 	"boire_de_l_eau":                                {1001, "guess"},
 	"boire_de_l_eau_d_un_cactus":                    {1002, "guess"},
-	"boire_de_l_eau_de_source":                      {1003, "guess"},
-	"boire_de_l_eau_fraiche":                        {1004, "guess"},
+	"boire_de_l_eau_de_source":                      {34, "retro"}, // a#34, Source
+	"boire_de_l_eau_fraiche":                        {33, "retro"}, // a#33, Grotte B-7
 	"boire_de_l_eau_salee":                          {63, "retro"}, // a#63 "Boire de l'eau salée", plage et repère des dauphins (joueur/pages 2026-12-01)
 	"ceuillir_des_fruits":                           {8, "retro"},  // a#8 "Cueillir des fruits"
 	"chasser":                                       {18, "retro"}, // [J]jouer.html a#18 / joueur/pages apres-0ac088b87d
@@ -248,31 +248,39 @@ var retroIDs = map[string]retroID{
 	"prendre_une_douche":                            {1018, "guess"},
 	"ramasser_des_coquillages":                      {5, "retro"}, // a#5, plage et repère des dauphins (joueur/pages 2026-12-01)
 	"ramasser_des_crustaces":                        {1020, "guess"},
-	"ramasser_des_feuilles":                         {3, "retro"}, // a#3
-	"ramasser_des_galets":                           {9, "retro"}, // a#9, plage et repère des dauphins (joueur/pages 2026-12-01)
-	"ramasser_des_oeufs":                            {1022, "guess"},
+	"ramasser_des_feuilles":                         {3, "retro"},  // a#3
+	"ramasser_des_galets":                           {9, "retro"},  // a#9, plage et repère des dauphins (joueur/pages 2026-12-01)
+	"ramasser_des_oeufs":                            {44, "retro"}, // a#44 "Chercher des oeufs dans le nid", Montagne (retroActionNames)
 	"ramasser_des_ossements":                        {25, "retro"}, // a#25
-	"ramasser_des_pierres":                          {1023, "guess"},
-	"ramasser_des_silex":                            {1024, "guess"},
+	"ramasser_des_pierres":                          {31, "retro"}, // a#31, Colline et Montagne
+	"ramasser_des_silex":                            {24, "retro"}, // a#24, Montagne
 	"ramasser_du_bois":                              {6, "retro"},  // a#6
 	"rechercher_de_la_tole":                         {26, "retro"}, // [J]jouer.html:841 a#26 "Rechercher de la tôle" (ex ramasser_des_toles)
 	"rechercher_du_tissu":                           {27, "retro"}, // [J]jouer.html:841 a#27 "Rechercher du tissu" (ex ramasser_du_tissu)
 	"chercher_des_survivants":                       {19, "retro"}, // [J]jouer.html:841 a#19 "Chercher des survivants", site de crash
 	"rechercher_un_objet_civilise":                  {28, "retro"}, // [J]jouer.html:847 a#28 "Rechercher un objet civilisé", site de crash
-	"rechercher_du_vieux_tissu_pirate":              {1025, "guess"},
-	"recolter_des_champignons":                      {1026, "guess"},
+	"rechercher_du_vieux_tissu_pirate":              {15, "retro"}, // a#15, Epave pirate I-3
+	"recolter_des_champignons":                      {32, "retro"}, // a#32, Colline
 	"recolter_son_champ":                            {1027, "guess"},
-	"recueillir_des_racines":                        {1028, "guess"},
-	"recuperer_des_bouts_de_bateau":                 {1029, "guess"},
-	"recuperer_des_pierres_des_fondations":          {1030, "guess"},
+	"recueillir_des_racines":                        {17, "retro"}, // a#17, Colline, Lisière, Plaine
+	"recuperer_des_bouts_de_bateau":                 {16, "retro"}, // a#16, Vieille épave A-2 et Epave pirate I-3
+	"recuperer_des_pierres_des_fondations":          {20, "retro"}, // a#20, Marae huna D-8
 	"relever_un_filet":                              {1031, "guess"},
 	"relever_un_piege":                              {1032, "guess"},
 	"relever_un_piege_a_loup":                       {1033, "guess"},
-	"se_baigner_en_eau_vive":                        {1034, "guess"},
+	"se_baigner_en_eau_vive":                        {72, "retro"}, // a#72, Grotte et Source
 	"se_deplacer":                                   {1035, "guess"},
 	"se_laver":                                      {12, "retro"}, // a#12 "Se baigner" (retroActionNames), plage et repère des dauphins (joueur/pages 2026-12-01)
 	"verifier_le_contenu_de_votre_fosse_a_ours":     {1037, "guess"},
 	"verifier_le_contenu_de_votre_panier_de_crabes": {1038, "guess"},
+	// retroTerrainExtras (retro.go), joueur/pages 2026-11-28 to 2026-12-01
+	"allumer_une_torche":             {65, "retro"},   // a#65, site de crash B-3 et H-6
+	"chercher_des_mineraux":          {1250, "retro"}, // a#1250, Montagne A-7, A-8, B-8
+	"chercher_des_mineraux_colline":  {1251, "retro"}, // a#1251, Colline B-6, C-6, C-7, C-8
+	"chercher_des_mineraux_source":   {1252, "retro"}, // a#1252, Source C-5, F-7
+	"plonger_dans_le_lac_souterrain": {35, "retro"},   // a#35, Grotte B-7
+	"ramasser_du_sable_a_vert":       {1256, "retro"}, // a#1256, Source C-5, F-7
+	"rechercher_du_tissu_corsair":    {76, "retro"},   // a#76, Vieille épave A-2
 }
 
 // setRetroIDs gives each action its id from retroIDs. There is no automatic numbering: an action missing from the

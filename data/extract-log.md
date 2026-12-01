@@ -13,20 +13,16 @@
 - 28571061 (crique_sauvage)
 - 43613240 (crique_sauvage)
 - 88511186 (crique_sauvage)
-- allumer_une_torche (pic_du_volcan, site_de_crash, volcan)
 - appater (arbre_creux, barriere_de_corail, cimetiere, clairiere, colline, cratere, desert, desert_aride, epave_pirate, foret_dense, grotte, grotte_humide, ilot, jungle, lagon, lisiere, marais, montagne, pic_du_volcan, plage, plaine, rocher_pourpre, ruine, site_de_crash, source, vieille_epave, volcan)
 - chercher_de_l_argile (marais)
 - chercher_des_amis (site_de_crash)
-- chercher_des_mineraux (colline, cratere, marais, montagne, pic_du_volcan, source, volcan)
 - chercher_des_objets_civilises (site_de_crash)
-- chercher_du_sable_vert (source)
 - claquer_du_talon (cratere, montagne, volcan)
 - cueillir_des_plantes (arbre_creux, clairiere, colline, desert, desert_aride, foret_dense, grotte, grotte_humide, jungle, lisiere, marais, montagne, pic_du_volcan, plage, plaine, source, volcan)
 - debrousailler (ruine)
 - deplayer_temple_devs (temple_des_devs)
 - entrer_dans_les_ruines (ruine)
 - plonger_admirer_les_coraux (barriere_de_corail)
-- plonger_dans_le_lac_souterrain (grotte, grotte_humide)
 - shaolan_icon (crique_sauvage)
 
 ## Animaux
@@ -103,6 +99,9 @@
 
 ## Images
 
+- action boire_de_l_eau_d_un_cactus : icône Boire_de_l'eau_d'un_cactus.gif (nom de l'action)
+- action rechercher_du_vieux_tissu_pirate : icône Rechercher_du_vieux_tissu_pirate.gif (nom de l'action)
+- action recolter_son_champ : icône Récolter_son_champ.gif (nom de l'action)
 - objet arc_de_chasse : "93666884.gif" absent des images archivées, remplacé par Arc_de_chasse.gif
 - objet arc_des_anciens : "Arc_ancien.gif" absent des images archivées, remplacé par Arc_des_anciens.gif
 - objet arc_rudimentaire : "30270581.gif" absent des images archivées, remplacé par Arc_rudimentaire.gif
@@ -197,6 +196,9 @@
 
 ## Images manquantes
 
+- action creuser_votre_fosse_a_ours : pas d'icône « Creuser votre fosse à ours » sur le wiki
+- action rechercher_du_tissu_corsair : pas d'icône « Rechercher du tissu corsair » sur le wiki
+- action verifier_le_contenu_de_votre_fosse_a_ours : pas d'icône « Vérifier le contenu de votre fosse à ours » sur le wiki
 - objet 1er_rouleau_de_rackham : "" absent des images archivées
 - objet 2eme_rouleau_de_rackham : "" absent des images archivées
 - objet 3eme_rouleau_de_rackham : "" absent des images archivées
@@ -300,6 +302,7 @@
 - recette lance_empoisonnee : débloquée par Chasser des animaux puissants, non modélisé
 - recette machette_a_bois : condition « À l'inscription » non modélisée
 - recette pioche_de_mineur : condition « Aptitude Excavation: niveau 1 » non modélisée
+- torche : objet donné par Allumer une torche ; son effet (feu de camp sans bois, 5 heures) n'est pas modélisé
 
 ## Nowel (plan 4c)
 
@@ -808,8 +811,6 @@
 - collet_tranchant : emplacement "outil" (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement
 - idoles des Anciens : retro_id d'objet 3061 à 3065 (guess) ; elles s'obtiennent par la prière (plan 4c), rien ne les donne encore
 - pecher : réussite et quantité de pêche tirées par le jeu (guess, recherche §3)
-- rechercher_de_la_tole : le renommage s'applique aussi à la vieille épave (guess), observé sur le site de crash seulement
-- rechercher_du_tissu : le renommage s'applique aussi à la vieille épave (guess), observé sur le site de crash seulement
 - recolter_des_champignons : risque de maladie de base 0.05 (guess, recherche §4)
 - recolter_son_champ : camp_only déduit du jardin requis (guess)
 - recolter_son_champ : quantité « Change » notée normal (guess)
@@ -824,6 +825,7 @@
 
 - Shaolan D4 : pas d'accès à pied (« Vous ne pouvez pas vous déplacer sur l'eau sans barque. »)
 - Shaolan D8 : la case des ruines s'affiche « Marae huna »
+- allumer_une_torche : « Allumer une torche (-1 bois, -5 tissu) » ajoutée, vue sur le rétro (a#65, site de crash ; -1 bois -5 tissu (forum:42408) ; affichée seulement avec 1 bois et 5 tissu (seuil guess) ; message guess ; volcan et pic du volcan (Terrains.wiki) guess)
 - aptitude appel_a_l_aide : nom « Appel à l'aide » et description lus sur aptitudes.html
 - aptitude bivouac : nom « Bivouaque » et description lus sur aptitudes.html
 - aptitude chasse : nom « Chasse » et description lus sur aptitudes.html
@@ -831,20 +833,31 @@
 - aptitude peche : nom « Pêche » et description lus sur aptitudes.html
 - aptitude recherche : nom « Recherche » et description lus sur aptitudes.html
 - ceuillir_des_fruits : quantité 1 à 10
+- chercher_des_mineraux : « Chercher des minéraux » ajoutée, vue sur le rétro (a#1250, Montagne ; message forum:51716 ; ailleurs sur Terrains.wiki (cratère, marais, pic du volcan, volcan) a#1250 guess ; minéraux trouvés non modélisés)
+- chercher_des_mineraux_colline : « Chercher des minéraux » ajoutée, vue sur le rétro (a#1251, Colline ; message forum:51716 ; minéraux trouvés non modélisés)
+- chercher_des_mineraux_source : « Chercher des minéraux » ajoutée, vue sur le rétro (a#1252, Source ; message forum:67954 ; minéraux trouvés non modélisés)
 - chercher_des_survivants : message observé, gains devinés (guess, aucun pour l'instant)
+- colline : chercher_des_mineraux remplacée par chercher_des_mineraux_colline
 - crique_sauvage : actions [boire_de_l_eau_salee ramasser_des_coquillages ramasser_des_galets se_laver] vues sur le rétro (Terrains.wiki n'en liste aucune)
 - crique_sauvage : affiché « Repère des dauphins » (Terrains.wiki : « Crique sauvage »)
 - epave_pirate : affiché « Epave pirate » (Terrains.wiki : « Épave pirate »)
 - installer_son_campement : 5 % d'énergie (le wiki disait 0)
+- plonger_dans_le_lac_souterrain : « Plonger dans le lac souterrain » ajoutée, vue sur le rétro (a#35, Grotte ; recherche d'artefact (forum:42408), artefacts non modélisés, message guess (celui du site de crash) ; grotte humide guess)
 - ramasser_des_feuilles : quantité 1 à 10
+- ramasser_des_oeufs : affichée « Chercher des oeufs dans le nid » (wiki : « Ramasser des oeufs »)
 - ramasser_des_toles : quantité 2 à 10
 - ramasser_des_toles renommée rechercher_de_la_tole (« Rechercher de la tôle »)
 - ramasser_du_bois : quantité 1 à 10
+- ramasser_du_sable_a_vert : « Ramasser du sable à vert » ajoutée, vue sur le rétro (a#1256, Source, « Chercher du sable vert » de Terrains.wiki ; message forum:51765 (paraphrase, texte de forum:51716 guess) ; sable trouvé non modélisé)
 - ramasser_du_tissu : quantité 1 à 6
 - ramasser_du_tissu renommée rechercher_du_tissu (« Rechercher du tissu »)
+- rechercher_du_tissu_corsair : « Rechercher du tissu corsair » ajoutée, vue sur le rétro (a#76, Vieille épave ; tissu (forum:42408), quantité normale guess)
 - rechercher_un_objet_civilise : message observé, gains devinés (guess, aucun pour l'instant)
 - se_deplacer : 2 % d'énergie observé en jungle
 - se_laver : affichée « Se baigner » (wiki : « Se laver »)
+- source : chercher_des_mineraux remplacée par chercher_des_mineraux_source
+- source : chercher_du_sable_vert remplacée par ramasser_du_sable_a_vert
+- vieille_epave : ramasser_du_tissu remplacée par rechercher_du_tissu_corsair
 
 ## Vêtements
 

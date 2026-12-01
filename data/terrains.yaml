@@ -123,6 +123,7 @@
     - recolter_des_champignons
     - recueillir_des_racines
     - ramasser_des_pierres
+    - chercher_des_mineraux_colline
     - chasser
     - poser_un_piege
     - relever_un_piege
@@ -152,6 +153,7 @@
     - ramasser_des_oeufs
     - ramasser_des_pierres
     - ramasser_des_silex
+    - chercher_des_mineraux
     - excaver_des_pierres
     - excaver_des_silex
     - poser_un_piege
@@ -289,6 +291,7 @@
     - chasser
     - boire_de_l_eau_fraiche
     - se_baigner_en_eau_vive
+    - plonger_dans_le_lac_souterrain
   animals:
     - crocodile
     - grizzly
@@ -308,6 +311,7 @@
     - chasser
     - boire_de_l_eau_fraiche
     - se_baigner_en_eau_vive
+    - plonger_dans_le_lac_souterrain
   animals:
     - crocodile
     - grizzly
@@ -452,6 +456,7 @@
   actions:
     - ramasser_des_feuilles
     - couper_des_feuilles
+    - chercher_des_mineraux
     - chasser
     - installer_son_campement
     - creuser_votre_fosse_a_ours
@@ -475,6 +480,7 @@
     - ramasser_des_oeufs
     - ramasser_des_pierres
     - ramasser_des_silex
+    - chercher_des_mineraux
     - excaver_des_pierres
     - excaver_des_silex
     - installer_son_campement
@@ -501,9 +507,11 @@
     - excaver_des_pierres
     - ramasser_des_silex
     - excaver_des_silex
+    - chercher_des_mineraux
     - poser_un_piege
     - relever_un_piege
     - installer_son_campement
+    - allumer_une_torche
     - poser_un_piege_a_loup
     - relever_un_piege_a_loup
   animals:
@@ -637,6 +645,7 @@
   actions:
     - rechercher_de_la_tole
     - rechercher_du_tissu
+    - allumer_une_torche
     - chercher_des_survivants
     - rechercher_un_objet_civilise
   animals:
@@ -656,6 +665,8 @@
   camp_allowed: false
   actions:
     - attraper_des_poissons
+    - chercher_des_mineraux_source
+    - ramasser_du_sable_a_vert
     - pecher
     - poser_un_filet
     - relever_un_filet
@@ -704,7 +715,7 @@
   actions:
     - pecher
     - chasser_un_animal_marin
-    - rechercher_du_tissu
+    - rechercher_du_tissu_corsair
     - recuperer_des_bouts_de_bateau
   animals:
     - crabe
@@ -727,9 +738,11 @@
     - excaver_des_pierres
     - ramasser_des_silex
     - excaver_des_silex
+    - chercher_des_mineraux
     - poser_un_piege
     - relever_un_piege
     - installer_son_campement
+    - allumer_une_torche
     - poser_un_piege_a_loup
     - relever_un_piege_a_loup
   animals:

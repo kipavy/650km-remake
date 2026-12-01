@@ -310,6 +310,11 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 	if err != nil {
 		return nil, nil, err
 	}
+	torch, err := torchItems(dir, log)
+	if err != nil {
+		return nil, nil, err
+	}
+	idols = append(idols, torch...)
 	for _, it := range append(qItems, idols...) {
 		if isResource[it.ID] {
 			log.Add(topicItems, "%s (%s) est déjà une ressource ; pas d'objet créé", it.ID, it.Category)

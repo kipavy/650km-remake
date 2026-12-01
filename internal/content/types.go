@@ -94,8 +94,12 @@ type Action struct {
 	OncePerDay bool    `yaml:"once_per_day,omitempty"`
 	// GainPerLevel is the vital gain per level of the camp equipment used.
 	GainPerLevel int `yaml:"gain_per_level,omitempty"`
-	// Message is the text of a "search" action, which finds nothing yet (crash site).
+	// Message is the text of a "search" action, which finds nothing yet (crash site, minerals, lac souterrain).
 	Message string `yaml:"message,omitempty"`
+	// Costs are the resources or items a "make" action consumes; Gives is the item it makes, one unit (Allumer une
+	// torche). The action is listed only when the player owns the costs.
+	Costs map[string]int `yaml:"costs,omitempty"`
+	Gives string         `yaml:"gives,omitempty"`
 	// Items lists the accepted items, any one of them (traps for trap_place and
 	// trap_collect, fishing tools for fish).
 	Items  []string `yaml:"items,omitempty"`

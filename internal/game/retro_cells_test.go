@@ -160,3 +160,91 @@ func TestMonReveClosed(t *testing.T) {
 		t.Error("a begun quest is stopped by the closing")
 	}
 }
+
+// TestRetroTerrainExtras runs the actions the retro shows to a level-1 player without pioche, tamis, livre de
+// minéralogie nor loupe (joueur autonome, Shaolan, 2026-11-28 to 2026-12-01): each is listed on its cell and spends
+// 5 % of energy; the searches find nothing (forum:51716 for the minerals, guess for the lac souterrain).
+func TestRetroTerrainExtras(t *testing.T) {
+	c, cfg := loadReal(t), config.Default()
+	const knowledge = "Vous n'avez rien trouvé. Vos connaissances ne sont peut être pas suffisantes"
+	for _, tc := range []struct{ cell, id, msg string }{
+		{"B8", "chercher_des_mineraux", knowledge},
+		{"B6", "chercher_des_mineraux_colline", knowledge},
+		{"C5", "chercher_des_mineraux_source", knowledge},
+		{"C5", "ramasser_du_sable_a_vert", knowledge},
+		{"B7", "plonger_dans_le_lac_souterrain", "Vous n'avez rien trouvé"},
+	} {
+		s := NewState(c, cfg, shaolanAt(tc.cell), noon)
+		s.Vitals[content.Energie] = 50
+		inv := cloneMap(s.Inventory)
+		if !hasAction(Available(&s, c, cfg, noon), tc.id) {
+			t.Errorf("%s: %s not listed: %v", tc.cell, tc.id, actionIDs(Available(&s, c, cfg, noon)))
+			continue
+		}
+		res, err := Do(&s, c, cfg, NewRNG(1), Input{Action: tc.id}, noon)
+		if err != nil {
+			t.Fatalf("%s %s: %v", tc.cell, tc.id, err)
+		}
+		if len(res.Messages) != 1 || res.Messages[0] != tc.msg || len(res.Found) != 0 {
+			t.Errorf("%s %s: %q %v", tc.cell, tc.id, res.Messages, res.Found)
+		}
+		if s.Vitals[content.Energie] != 45 || len(s.Inventory) != len(inv) {
+			t.Errorf("%s %s: energy %d, inventory %v (before %v)", tc.cell, tc.id, s.Vitals[content.Energie], s.Inventory, inv)
+		}
+	}
+
+	// Montagne: « Chercher des oeufs dans le nid » (a#44), the wiki's Ramasser des oeufs, still yields viande.
+	if a := c.Actions["ramasser_des_oeufs"]; a.Name != "Chercher des oeufs dans le nid" || a.RetroID != 44 || a.Yields != "viande" {
+		t.Errorf("ramasser_des_oeufs: %+v", a)
+	}
+
+	// Vieille épave A-2: Rechercher du tissu corsair (a#76) instead of the crash site's Rechercher du tissu.
+	s := NewState(c, cfg, shaolanAt("A2"), noon)
+	s.Vitals[content.Energie] = 50
+	if as := Available(&s, c, cfg, noon); !hasAction(as, "rechercher_du_tissu_corsair") || hasAction(as, "rechercher_du_tissu") {
+		t.Errorf("A2: %v", actionIDs(as))
+	}
+	before := s.Inventory["tissu"]
+	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: "rechercher_du_tissu_corsair"}, noon); err != nil {
+		t.Fatal(err)
+	}
+	if s.Inventory["tissu"] <= before || s.Vitals[content.Energie] != 45 {
+		t.Errorf("corsair: tissu %d -> %d, energy %d", before, s.Inventory["tissu"], s.Vitals[content.Energie])
+	}
+}
+
+// TestLightTorch: Allumer une torche (a#65) on the crash site is listed with 1 bois and 5 tissu, not without (the new
+// account of sources/retro/2026-11-28-jeu, 12 tissu and no bois, does not see it); it takes them and gives a torche
+// (forum:42408).
+func TestLightTorch(t *testing.T) {
+	c, cfg := loadReal(t), config.Default()
+	s := NewState(c, cfg, shaolanAt("B3"), noon)
+	s.Vitals[content.Energie] = 50
+	s.Inventory = map[string]int{"tissu": 12}
+	if hasAction(Available(&s, c, cfg, noon), "allumer_une_torche") {
+		t.Error("listed without bois")
+	}
+	_, err := Do(&s, c, cfg, NewRNG(1), Input{Action: "allumer_une_torche"}, noon)
+	refused(t, err)
+	s.Inventory = map[string]int{"bois": 1, "tissu": 4}
+	if hasAction(Available(&s, c, cfg, noon), "allumer_une_torche") {
+		t.Error("listed with 4 tissu")
+	}
+	s.Inventory["tissu"] = 6
+	if !hasAction(Available(&s, c, cfg, noon), "allumer_une_torche") {
+		t.Fatal("not listed with 1 bois and 6 tissu")
+	}
+	res, err := Do(&s, c, cfg, NewRNG(1), Input{Action: "allumer_une_torche"}, noon)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if s.Inventory["bois"] != 0 || s.Inventory["tissu"] != 1 || s.Inventory["torche"] != 1 || res.Found["torche"] != 1 {
+		t.Errorf("after: %v, found %v", s.Inventory, res.Found)
+	}
+	if s.Vitals[content.Energie] != 45 {
+		t.Errorf("energy %d", s.Vitals[content.Energie])
+	}
+	if hasAction(Available(&s, c, cfg, noon), "allumer_une_torche") {
+		t.Error("still listed without bois")
+	}
+}

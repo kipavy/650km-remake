@@ -214,9 +214,14 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 //   - fish (Pêcher): hidden without one of its tools (wiki:Actions: canne, lancé, harpon, lance étrange);
 //   - trap_collect: hidden without a trap of its family placed on the cell (guess for the fosse à ours, piège à loup
 //     and panier à huîtres, never placed on the retro: same rule as the collet and the filet);
-//   - hunt_marine: hidden without a hast or throwing weapon equipped (forum:18034).
+//   - hunt_marine: hidden without a hast or throwing weapon equipped (forum:18034);
+//   - make (Allumer une torche, a#65): hidden without its costs. The retro shows it on the crash site to a player with
+//     bois and tissu (4 captures), not to the new account of sources/retro/2026-11-28-jeu (12 tissu, no bois); the
+//     threshold (the costs themselves, 1 bois and 5 tissu) is a guess.
 func shown(s *State, c *content.Content, a content.Action) bool {
 	switch a.Kind {
+	case "make":
+		return ownsAll(s, a.Costs)
 	case "fish":
 		return fishTool(s, c, a) != ""
 	case "trap_collect":
@@ -425,9 +430,12 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 	case "gather":
 		return gather(s, c, cfg, r, act, now, res)
 	case "search":
-		// Crash-site searches that find nothing yet (retro: « Vous n'avez rien trouvé »); the gains are a guess.
+		// Searches that find nothing yet: crash site (retro: « Vous n'avez rien trouvé »), lac souterrain (guess), minerals
+		// and sable à vert without the livre de minéralogie (forum:51716). What they find otherwise is not modelled.
 		s.Vitals[content.Energie] -= act.Energy
 		res.Messages = append(res.Messages, act.Message)
+	case "make":
+		return makeItem(s, c, act, res)
 	case "trap_place":
 		return placeTrap(s, c, cfg, act, in.Item, now, res)
 	case "trap_collect":
@@ -481,6 +489,24 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		}
 		return refuse("Action inconnue.")
 	}
+	return nil
+}
+
+// makeItem pays the costs of a make action and gives its item (Allumer une torche: -1 bois, -5 tissu, forum:42408).
+// The refusal and the message are a guess (never seen on the retro).
+func makeItem(s *State, c *content.Content, act content.Action, res *Result) error {
+	for _, id := range sortedIDs(act.Costs) {
+		if s.Inventory[id] < act.Costs[id] {
+			return refuse("Il vous manque %d %s.", act.Costs[id]-s.Inventory[id], Name(c, id))
+		}
+	}
+	s.Vitals[content.Energie] -= act.Energy
+	for _, id := range sortedIDs(act.Costs) {
+		if s.Inventory[id] -= act.Costs[id]; s.Inventory[id] <= 0 {
+			delete(s.Inventory, id)
+		}
+	}
+	giveFound(s, c, res, act.Gives, 1)
 	return nil
 }
 

@@ -1,9 +1,12 @@
 package extract
 
 import (
+	"fmt"
 	"regexp"
+	"strings"
 
 	"km650/internal/content"
+	"km650/internal/wikitext"
 )
 
 // Values observed in play on the retro (2026-11-28, docs/research/2026-11-28-capture-ecarts.md, « Relevés en jeu »)
@@ -47,7 +50,6 @@ func applyRetro(out []content.Action, log *Log) []content.Action {
 		if r, ok := retroRenames[old]; ok {
 			a.ID, a.Name = r.ID, r.Name
 			log.Add("Valeurs observées (retro)", "%s renommée %s (« %s »)", old, r.ID, r.Name)
-			log.Add("Valeurs devinées", "%s : le renommage s'applique aussi à la vieille épave (guess), observé sur le site de crash seulement", r.ID)
 		}
 		switch a.ID {
 		case "ceuillir_des_fruits":
@@ -56,9 +58,10 @@ func applyRetro(out []content.Action, log *Log) []content.Action {
 			a.Source = "retro" // 2 % (jungle); the other terrains are a guess at 2 %
 			log.Add("Valeurs observées (retro)", "se_deplacer : 2 %% d'énergie observé en jungle")
 			log.Add("Valeurs devinées", "se_deplacer : 2 %% d'énergie hors jungle (guess)")
-		case "se_laver":
+		case "se_laver", "ramasser_des_oeufs":
+			wiki := a.Name
 			a.Name = retroActionNames[a.ID] // the id stays: players' daily marks and logs keep it
-			log.Add("Valeurs observées (retro)", "se_laver : affichée « %s » (wiki : « Se laver »)", a.Name)
+			log.Add("Valeurs observées (retro)", "%s : affichée « %s » (wiki : « %s »)", a.ID, a.Name, wiki)
 		case "installer_son_campement":
 			a.Energy, a.Source = actionEnergy, "retro"
 			log.Add("Valeurs observées (retro)", "installer_son_campement : 5 %% d'énergie (le wiki disait 0)")
@@ -69,7 +72,106 @@ func applyRetro(out []content.Action, log *Log) []content.Action {
 		log.Add("Valeurs observées (retro)", "%s : message observé, gains devinés (guess, aucun pour l'instant)", a.ID)
 		out = append(out, a)
 	}
+	for _, a := range retroTerrainExtras {
+		log.Add("Valeurs observées (retro)", "%s : « %s » ajoutée, vue sur le rétro (%s)", a.ID, a.Name, retroExtraNotes[a.ID])
+		out = append(out, a)
+	}
 	return out
+}
+
+// mineralMessage is the answer of a mineral search without the right livre de minéralogie: « Vous n'avez rien trouvé. Vos
+// connaissances ne sont peut être pas suffisantes » (forum:51716 #0, 2009, Marais ; forum:67954 #3, 2010, at the
+// Source, without the book; forum:51765 #0 for the sable à vert, « un message me disant que je n'ai sûrement pas assez
+// de connaissances »). The energy is spent (forum:51765 #3: « ça fait 250 d'énergie que je dépense sans rien trouver »).
+const mineralMessage = "Vous n'avez rien trouvé. Vos connaissances ne sont peut être pas suffisantes"
+
+// retroTerrainExtras are the actions the retro shows that the wiki extraction does not give (Actions.wiki puts them in
+// its tables of minerals and artefacts, which are not modelled, or does not have them). Joueur autonome, Shaolan,
+// 2026-11-28 to 2026-12-01, levels 1 to 3, without pioche, tamis, livre de minéralogie nor loupe:
+//   - Chercher des minéraux: a#1250 Montagne (A-7, A-8, B-8), a#1251 Colline (B-6, C-6, C-7, C-8), a#1252 Source (C-5,
+//     F-7): one action per terrain, as on the retro. Ramasser du sable à vert: a#1256, Source. The wiki asks for a
+//     pioche de mineur and a tamis (Actions.wiki « Nécessite », Ressources minérales.wiki) and a livre de minéralogie;
+//     the retro lists them without. Their answer without the book is mineralMessage; the minerals found with the
+//     pioche, the tamis and the books are not modelled (Actions.wiki: « Pour obtenir », per terrain), they find nothing;
+//   - Plonger dans le lac souterrain: a#35, Grotte B-7. « Recherche : permet de trouver un artefact » (forum:42408,
+//     Le Vieux Sage, 2008, same icon actions/35). The artefacts it finds are not modelled (forum:65108: scalpels,
+//     barres de céréales, bouteille d'alcool, poste à soudure in 2 days, « particulièrement radin »): it finds nothing,
+//     with the message of the crash-site artefact search (guess);
+//   - Allumer une torche (-1 bois, -5 tissu): a#65, Site de crash B-3 and H-6 (4 captures with bois and tissu; absent on
+//     the new account of sources/retro/2026-11-28-jeu, 12 tissu and no bois). « Fabrique une torche ► Utilise 1 unité
+//     de bois et 5 unités de tissu » (forum:42408). The Torche (Artefacts spéciaux.wiki: feu de camp without bois for
+//     5 hours, « Trouvable : Crash ») is given; its use is not modelled;
+//   - Rechercher du tissu corsair: a#76, Vieille épave A-2, where the remake had put Rechercher du tissu (guess).
+//     « Rechercher du tissu corsaire ► permet de récupérer du tissu (sur la Vieille Epave) » (forum:42408; the retro
+//     writes « corsair »). Quantity « Normale », as Rechercher du vieux tissu pirate (Actions.wiki), amount guessed.
+var retroTerrainExtras = []content.Action{
+	{ID: "chercher_des_mineraux", Name: "Chercher des minéraux", Image: "Chercher_des_mineraux.gif", Kind: "search",
+		Energy: actionEnergy, Message: mineralMessage, Source: "forum"},
+	{ID: "chercher_des_mineraux_colline", Name: "Chercher des minéraux", Image: "Chercher_des_mineraux.gif", Kind: "search",
+		Energy: actionEnergy, Message: mineralMessage, Source: "forum"},
+	{ID: "chercher_des_mineraux_source", Name: "Chercher des minéraux", Image: "Chercher_des_mineraux.gif", Kind: "search",
+		Energy: actionEnergy, Message: mineralMessage, Source: "forum"},
+	{ID: "ramasser_du_sable_a_vert", Name: "Ramasser du sable à vert", Image: "Chercher_du_sable_vert.gif", Kind: "search",
+		Energy: actionEnergy, Message: mineralMessage, Source: "forum"},
+	{ID: "plonger_dans_le_lac_souterrain", Name: "Plonger dans le lac souterrain", Image: "Plonger_dans_le_lac_souterrain.gif",
+		Kind: "search", Energy: actionEnergy, Message: "Vous n'avez rien trouvé", Source: "guess"},
+	{ID: "allumer_une_torche", Name: "Allumer une torche (-1 bois, -5 tissu)", Image: "Allumer_une_torche.gif", Kind: "make",
+		Energy: actionEnergy, Costs: map[string]int{"bois": 1, "tissu": 5}, Gives: torchItem, Source: "forum"},
+	{ID: "rechercher_du_tissu_corsair", Name: "Rechercher du tissu corsair", Kind: "gather", Energy: actionEnergy,
+		Yields: "tissu", Quantity: "normal", Source: "guess"},
+}
+
+// retroExtraNotes say where each extra action comes from, for the extraction log.
+var retroExtraNotes = map[string]string{
+	"chercher_des_mineraux":          "a#1250, Montagne ; message forum:51716 ; ailleurs sur Terrains.wiki (cratère, marais, pic du volcan, volcan) a#1250 guess ; minéraux trouvés non modélisés",
+	"chercher_des_mineraux_colline":  "a#1251, Colline ; message forum:51716 ; minéraux trouvés non modélisés",
+	"chercher_des_mineraux_source":   "a#1252, Source ; message forum:67954 ; minéraux trouvés non modélisés",
+	"ramasser_du_sable_a_vert":       "a#1256, Source, « Chercher du sable vert » de Terrains.wiki ; message forum:51765 (paraphrase, texte de forum:51716 guess) ; sable trouvé non modélisé",
+	"plonger_dans_le_lac_souterrain": "a#35, Grotte ; recherche d'artefact (forum:42408), artefacts non modélisés, message guess (celui du site de crash) ; grotte humide guess",
+	"allumer_une_torche":             "a#65, site de crash ; -1 bois -5 tissu (forum:42408) ; affichée seulement avec 1 bois et 5 tissu (seuil guess) ; message guess ; volcan et pic du volcan (Terrains.wiki) guess",
+	"rechercher_du_tissu_corsair":    "a#76, Vieille épave ; tissu (forum:42408), quantité normale guess",
+}
+
+// torchItem is the item made by Allumer une torche: the « Torche » of Artefacts spéciaux.wiki (section « Bonus »).
+const torchItem = "torche"
+
+// torchItems reads the Torche of Artefacts spéciaux.wiki (« Bonus »: « Un morceau de bois dont le tissu est enflammé »,
+// feu de camp without bois for 5 hours, « Trouvable : Crash »). It is made by Allumer une torche; its use (the feu de
+// camp) is not modelled.
+func torchItems(dir string, log *Log) ([]content.Item, error) {
+	src, err := readPage(dir, idolPage)
+	if err != nil {
+		return nil, err
+	}
+	for _, s := range sections(src) {
+		if s.Title != "Bonus" {
+			continue
+		}
+		for _, r := range wikitext.Table(s.Body) {
+			if len(r) < 2 {
+				continue
+			}
+			m := itemNameRe.FindStringSubmatch(r[1])
+			if m == nil || ID(strings.TrimSpace(wikitext.PlainText(m[1]))) != torchItem {
+				continue
+			}
+			name := strings.TrimSpace(wikitext.PlainText(m[1]))
+			log.Add("Non modélisé", "%s : objet donné par Allumer une torche ; son effet (feu de camp sans bois, 5 heures) n'est pas modélisé", torchItem)
+			return []content.Item{{ID: torchItem, Name: name, Image: firstFile(r[0]), Category: artefact, Subcategory: "speciaux", Source: "wiki"}}, nil
+		}
+	}
+	return nil, fmt.Errorf("extract: no %s in the « Bonus » section of %s", torchItem, idolPage)
+}
+
+// retroTerrainRenames replace a Terrains.wiki action id by the retro action, per terrain. The retro gives Chercher des
+// minéraux a different a#id per terrain (Colline 1251, Source 1252), shows « Ramasser du sable à vert » where the wiki
+// puts « Chercher du sable vert », and Rechercher du tissu corsair on the Vieille épave instead of the crash site's
+// Rechercher du tissu. The terrains not listed keep the wiki id (chercher_des_mineraux, a#1250 of the Montagne: guess
+// for the cratère, the marais, the pic du volcan and the volcan, never seen).
+var retroTerrainRenames = map[string]map[string]string{
+	"colline":       {"chercher_des_mineraux": "chercher_des_mineraux_colline"},
+	"source":        {"chercher_des_mineraux": "chercher_des_mineraux_source", "chercher_du_sable_vert": "ramasser_du_sable_a_vert"},
+	"vieille_epave": {"ramasser_du_tissu": "rechercher_du_tissu_corsair"},
 }
 
 // applyRetroTerrains follows the action renames, adds the crash-site searches and gives the retro terrain names.
@@ -81,7 +183,10 @@ func applyRetroTerrains(ts []content.Terrain, log *Log) {
 		}
 		var kept []string
 		for _, a := range t.Actions {
-			if r, ok := retroRenames[a]; ok {
+			if r, ok := retroTerrainRenames[t.ID][a]; ok {
+				log.Add("Valeurs observées (retro)", "%s : %s remplacée par %s", t.ID, a, r)
+				a = r
+			} else if r, ok := retroRenames[a]; ok {
 				a = r.ID
 			}
 			if t.ID != "site_de_crash" && isCrashSearch(a) {
@@ -116,7 +221,10 @@ func isCrashSearch(id string) bool {
 
 // retroActionNames are the actions the retro names otherwise than the wiki, without changing their id: « Se baigner »
 // (a#12) where Terrains.wiki puts « Se laver » on the plage (joueur autonome, 2026-12-01, every plage cell).
-var retroActionNames = map[string]string{"se_laver": "Se baigner"}
+// « Chercher des oeufs dans le nid » (a#44) where Actions.wiki and Terrains.wiki put « Ramasser des oeufs » (joueur
+// autonome, Montagne A-7, A-8 and B-8, 2026-11-28 to 2026-12-01 ; forum:42408 writes « Chercher des œufs dans le nid »
+// with the same icon actions/44 ; the cratère, never seen, is taken to follow).
+var retroActionNames = map[string]string{"se_laver": "Se baigner", "ramasser_des_oeufs": "Chercher des oeufs dans le nid"}
 
 // retroTerrainActions are the actions the retro shows on a terrain whose wiki sheet lists none (joueur autonome,
 // Shaolan I-9 « Repère des dauphins », 2026-12-01: a#63, a#5, a#9, a#12, then the trips, which are built in). The

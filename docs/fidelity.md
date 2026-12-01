@@ -40,8 +40,8 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | resources | 0 | 55 | 0 | 0 | 55 |
 | terrains | 2 | 31 | 0 | 5 | 38 |
 | islands | 0 | 7 | 0 | 0 | 7 |
-| actions | 7 | 31 | 0 | 13 | 51 |
-| items | 1 | 562 | 0 | 2 | 565 |
+| actions | 7 | 31 | 5 | 15 | 58 |
+| items | 1 | 563 | 0 | 2 | 566 |
 | recipes | 0 | 228 | 0 | 0 | 228 |
 | levels | 1 | 7 | 0 | 0 | 8 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
@@ -55,7 +55,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
-| **Total** | 26 | 1387 | 3 | 51 | 1467 |
+| **Total** | 26 | 1388 | 8 | 53 | 1475 |
 
 ## Part des estimations
 
@@ -66,8 +66,8 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | resources | 0 | 55 | 0.0 % |
 | terrains | 5 | 38 | 13.2 % |
 | islands | 0 | 7 | 0.0 % |
-| actions | 13 | 51 | 25.5 % |
-| items | 2 | 565 | 0.4 % |
+| actions | 15 | 58 | 25.9 % |
+| items | 2 | 566 | 0.4 % |
 | recipes | 0 | 228 | 0.0 % |
 | levels | 0 | 8 | 0.0 % |
 | aptitudes | 0 | 25 | 0.0 % |
@@ -81,7 +81,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | tickets | 2 | 13 | 15.4 % |
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
-| **Total des données** | 51 | 1467 | 3.5 % |
+| **Total des données** | 53 | 1475 | 3.6 % |
 | config (clés `# guess`) | 46 | — | — |
 
 ## Valeurs devinées (guess)
@@ -94,7 +94,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - montagne_enneigee
 - plaine_enneigee
 
-### actions (13)
+### actions (15)
 
 - boire_de_l_eau_d_un_cactus
 - boire_de_l_eau_de_source
@@ -104,6 +104,8 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - faire_des_boules_de_neige
 - manger_de_la_neige
 - pecher
+- plonger_dans_le_lac_souterrain
+- rechercher_du_tissu_corsair
 - rechercher_un_objet_civilise
 - recolter_des_champignons
 - recolter_son_champ
