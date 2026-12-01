@@ -495,7 +495,7 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		case s.Inventory[NapItem] <= 0:
 			return refuse("Il vous faut un hamac.")
 		case s.NapDay == today:
-			return refuse("Vous avez déjà fait la sieste aujourd'hui.")
+			return refuse("Vous ne pouvez pas effectuer cette action plus d'une fois par jour") // retro text (joueur, 2026-12-01, actionner.html?id=6644)
 		}
 		s.NapDay = today
 		s.Vitals[content.Energie] = 100
