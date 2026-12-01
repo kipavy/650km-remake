@@ -201,7 +201,8 @@ async function cycle(page) {
       const now2 = after.energie !== undefined ? after : await load(page);
       log({ the: tea.id, resultat: now2.resultat, energie: `${before} -> ${now2.energie}` });
       st = await load(page);
-      if (!(pct(st.energie) > pct(before))) tea = null;
+      // refused above 50 % (guarana rule, boutique.html): fall back to 50 %, then give up for this cycle
+      if (!(pct(st.energie) > pct(before))) tea = pct(before) > 50 ? { ...tea, below: 50 } : null;
       await sleep(rnd(plan.actionDelaySec) * 1000);
       continue;
     }
