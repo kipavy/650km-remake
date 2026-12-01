@@ -55,7 +55,10 @@ func terrainSheets(dir string) ([]terrainSheet, error) {
 			sh.Image = terrainImage(sh.ID, name)
 			sh.Marine = kind == marine || mapMarine[sh.ID] != ""
 			sh.CampAllowed = strings.Contains(p["action"], "Installer son campement")
-			sh.Overlay = strings.Contains(p["action"], "ne remplace pas le terrain d'origine")
+			// Capitale: « ne remplace pas le terrain d'origine » (lieu non officiel de la communauté). Les six frères: un frère
+			// n'est sur sa case qu'à certaines heures (wiki:Les six frères) ; le rétro montre « Colline (C-6) » hors de ces
+			// heures (joueur, 2026-12-01 11:46). Ni l'un ni l'autre ne remplace le terrain de la case.
+			sh.Overlay = strings.Contains(p["action"], "ne remplace pas le terrain d'origine") || sh.ID == "les_six_freres"
 			sh.Actions = terrainActions(p["action"], alias)
 			sh.Animals = []string{}
 			for _, a := range wikitext.Inner(p["bestiaire"], "animal") {

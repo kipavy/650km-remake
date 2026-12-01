@@ -89,11 +89,8 @@ func island(dir, name string, sheets []terrainSheet, byID map[string]terrainShee
 	for _, id := range order {
 		s := byID[id]
 		for _, c := range cells[id] {
-			if s.Overlay {
-				if prev, ok := is.Special[c]; ok && prev != id {
-					log.Add(topicIslands, "%s %s : lieu %s posé sur %s ; special garde %s", name, c, id, prev, id)
-				}
-				is.Special[c] = id
+			if s.Overlay { // shown by the wiki maps only: the cell keeps its terrain (name and actions)
+				log.Add(topicIslands, "%s %s : lieu %s sans effet sur le terrain de la case (ne le remplace pas)", name, c, id)
 				continue
 			}
 			claims[c] = append(claims[c], id)
@@ -134,6 +131,9 @@ func island(dir, name string, sheets []terrainSheet, byID map[string]terrainShee
 		}
 	}
 	for _, id := range sortedKeys(rares) {
+		if byID[id].Overlay { // not placed on the cells (logged above)
+			continue
+		}
 		var mapped []string
 		for r := 0; r < 9; r++ {
 			for col := 0; col < 9; col++ {

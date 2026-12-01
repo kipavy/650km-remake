@@ -110,8 +110,8 @@ func TestIslandShaolan(t *testing.T) {
 	}
 	wantSpecial := map[string]string{
 		"A2": "vieille_epave", "B3": "site_de_crash", "B7": "grotte", "C2": "statue_de_l_ancien",
-		"C3": "capitale", "C5": "source", "C6": "les_six_freres", "D4": "pirogue_de_haka",
-		"D8": "ruine", "E2": "ilot", "F6": "capitale", "F7": "source", "G7": "arbre_creux",
+		"C5": "source", "D4": "pirogue_de_haka",
+		"D8": "ruine", "E2": "ilot", "F7": "source", "G7": "arbre_creux",
 		"H6": "site_de_crash", "I3": "epave_pirate", "I9": "crique_sauvage",
 	}
 	if !reflect.DeepEqual(s.Special, wantSpecial) {

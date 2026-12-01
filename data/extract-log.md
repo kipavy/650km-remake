@@ -877,8 +877,16 @@
 
 ## Îles
 
-- Namoha E6 : source sous le lieu les_six_freres ; special garde les_six_freres
+- Inaho E5 : lieu les_six_freres sans effet sur le terrain de la case (ne le remplace pas)
+- Karaho I9 : lieu les_six_freres sans effet sur le terrain de la case (ne le remplace pas)
+- Melanah G7 : lieu les_six_freres sans effet sur le terrain de la case (ne le remplace pas)
+- Mokona E2 : lieu les_six_freres sans effet sur le terrain de la case (ne le remplace pas)
+- Mokona F5 : lieu capitale sans effet sur le terrain de la case (ne le remplace pas)
+- Namoha E6 : lieu les_six_freres sans effet sur le terrain de la case (ne le remplace pas)
 - Nowel : aucune coordonnée dans Terrains.wiki (ses terrains enneigés n'y ont pas de fiche) ; île non générée
+- Shaolan C3 : lieu capitale sans effet sur le terrain de la case (ne le remplace pas)
+- Shaolan C6 : lieu les_six_freres sans effet sur le terrain de la case (ne le remplace pas)
+- Shaolan F6 : lieu capitale sans effet sur le terrain de la case (ne le remplace pas)
 
 ## Îles : carte (image) contre Terrains.wiki
 
