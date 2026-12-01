@@ -177,7 +177,21 @@ async function cycle(page) {
     return plan;
   }
   if (!plan.enabled || !plan.steps.length) return plan;
-  while (pct(st.energie) > plan.minEnergy) {
+  // plan.tea {id, below}: drinks a free item (sachet de thé, retro id 13, +30 % at <= 50 %) through utiliser.html each
+  // time the energy is at or under `below`; stops for this cycle as soon as one gives nothing (none left, refused).
+  let tea = plan.tea && plan.tea.id ? plan.tea : null;
+  for (;;) {
+    if (tea && pct(st.energie) <= (tea.below ?? 50)) {
+      const before = st.energie;
+      const after = await doStep(page, { goto: `/jeu/utiliser.html?id=${tea.id}` });
+      const now2 = after.energie !== undefined ? after : await load(page);
+      log({ the: tea.id, resultat: now2.resultat, energie: `${before} -> ${now2.energie}` });
+      st = await load(page);
+      if (!(pct(st.energie) > pct(before))) tea = null;
+      await sleep(rnd(plan.actionDelaySec) * 1000);
+      continue;
+    }
+    if (!(pct(st.energie) > plan.minEnergy)) break;
     if (prog.index >= plan.steps.length) { if (plan.repeat) prog.index = 0; else break; }
     const step = plan.steps[prog.index];
     const before = st.energie;
