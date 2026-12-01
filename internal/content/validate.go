@@ -144,6 +144,20 @@ func (c *Content) Validate() error {
 				v.add(file, id+" "+label, "unknown terrain %q", is.Special[label])
 			}
 		}
+		for _, label := range sortedKeys(is.Names) {
+			if _, _, err := ParseCell(label); err != nil {
+				v.add(file, id, "names: %v", err)
+			}
+			if is.Names[label].Name == "" {
+				v.add(file, id+" "+label, "empty cell name")
+			}
+			v.source(file, id+" "+label, is.Names[label].Source)
+		}
+		for _, label := range is.Water {
+			if _, _, err := ParseCell(label); err != nil {
+				v.add(file, id, "water: %v", err)
+			}
+		}
 	}
 	if starts == 0 {
 		v.add("islands/*.yaml", "-", "no island has start: true")

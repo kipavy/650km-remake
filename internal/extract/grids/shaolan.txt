@@ -2,8 +2,11 @@
 # légende de l'image : 67 terrestres pour 14 maritimes
 # corrigé d'après le rétro (joueur autonome, 2026-11-29) : A9 est de l'eau (« Vous ne pouvez pas vous déplacer sur l'eau
 # sans barque. » depuis A8 et B8 ; type de case non vu, lagon par défaut), H7 s'affiche « Jungle » (lisière sur l'image)
+# corrigé d'après le rétro (joueur autonome, 2026-12-01) : B7 s'affiche « Grotte » (grotte humide sur l'image et dans
+# Terrains.wiki). D4 reste la pirogue de Haka mais le rétro en refuse l'accès à pied depuis E5 : c'est une case d'eau
+# (retroWater, internal/extract/retro.go ; ce qu'elle est sur le rétro n'a pas été vu, guess)
 lagon vieille_epave lagon lagon lagon lagon montagne montagne lagon
-lagon jungle site_de_crash plaine plaine colline grotte_humide montagne montagne
+lagon jungle site_de_crash plaine plaine colline grotte montagne montagne
 plage statue_de_l_ancien jungle jungle source colline colline colline plage
 barriere_de_corail plage plage pirogue_de_haka lagon plaine plaine ruine plage
 barriere_de_corail ilot lagon plage lisiere lisiere lisiere lisiere plage

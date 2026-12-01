@@ -158,6 +158,7 @@ func island(dir, name string, sheets []terrainSheet, byID map[string]terrainShee
 			log.Add(topicIslandChk, "%s : %s compte %d sur %s.wiki, %d sur la carte", name, id, counts[id], name, got[id])
 		}
 	}
+	applyRetroIsland(&is, byID[ruinTerrain].Cells[name], log)
 	return is, true, nil
 }
 

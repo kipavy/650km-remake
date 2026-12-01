@@ -35,7 +35,7 @@ func TestNowelAjaxFlight(t *testing.T) {
 		t.Fatalf("pos %+v", s.Pos)
 	}
 	body := e.get(t, c, "/jeu/jouer.html")
-	for _, want := range []string{"Nowel-I9", "Crique sauvage", `id="` + strconv.Itoa(srv.content.Nowel.Return.RetroID) + `"`} {
+	for _, want := range []string{"Nowel-I9", "Repère des dauphins", `id="` + strconv.Itoa(srv.content.Nowel.Return.RetroID) + `"`} {
 		if !strings.Contains(body, want) {
 			t.Errorf("jouer.html on Nowel lacks %q", want)
 		}

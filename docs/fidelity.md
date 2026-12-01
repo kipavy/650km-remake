@@ -37,7 +37,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | Fichier | retro | wiki | forum | guess | Total |
 |---|---:|---:|---:|---:|---:|
 | resources | 0 | 55 | 0 | 0 | 55 |
-| terrains | 0 | 33 | 0 | 5 | 38 |
+| terrains | 2 | 31 | 0 | 5 | 38 |
 | islands | 0 | 7 | 0 | 0 | 7 |
 | actions | 7 | 31 | 0 | 13 | 51 |
 | items | 1 | 562 | 0 | 2 | 565 |
@@ -54,7 +54,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
-| **Total** | 24 | 1389 | 3 | 51 | 1467 |
+| **Total** | 26 | 1387 | 3 | 51 | 1467 |
 
 ## Part des estimations
 

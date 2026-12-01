@@ -115,16 +115,11 @@ func owns(s *State, id string) bool { return id == "" || s.Inventory[id] > 0 }
 
 func atCamp(s *State) bool { return s.Camp != nil && *s.Camp == s.Pos }
 
-// TerrainAt resolves a cell's terrain, honouring the island's per-cell overrides.
+// TerrainAt resolves a cell's terrain, honouring the island's per-cell overrides (terrain, name, water).
 func TerrainAt(c *content.Content, p Pos) (content.Terrain, bool) { return terrainAt(c, p) }
 
 func terrainAt(c *content.Content, p Pos) (content.Terrain, bool) {
-	id, ok := c.CellTerrain(p.Island, p.Row, p.Col)
-	if !ok {
-		return content.Terrain{}, false
-	}
-	t, ok := c.Terrains[id]
-	return t, ok
+	return c.CellView(p.Island, p.Row, p.Col)
 }
 
 func moveAction(c *content.Content) content.Action {

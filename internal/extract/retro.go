@@ -1,6 +1,10 @@
 package extract
 
-import "km650/internal/content"
+import (
+	"regexp"
+
+	"km650/internal/content"
+)
 
 // Values observed in play on the retro (2026-11-28, docs/research/2026-11-28-capture-ecarts.md, « Relevés en jeu »)
 // override the wiki (2009). They are applied here so that regenerating data/ reproduces them.
@@ -65,9 +69,13 @@ func applyRetro(out []content.Action, log *Log) []content.Action {
 	return out
 }
 
-// applyRetroTerrains follows the action renames and adds the crash-site searches.
-func applyRetroTerrains(ts []content.Terrain) {
+// applyRetroTerrains follows the action renames, adds the crash-site searches and gives the retro terrain names.
+func applyRetroTerrains(ts []content.Terrain, log *Log) {
 	for i, t := range ts {
+		if n, ok := retroTerrainNames[t.ID]; ok {
+			ts[i].Name, ts[i].Source = n, "retro"
+			log.Add("Valeurs observées (retro)", "%s : affiché « %s » (Terrains.wiki : « %s »)", t.ID, n, t.Name)
+		}
 		var kept []string
 		for _, a := range t.Actions {
 			if r, ok := retroRenames[a]; ok {
@@ -97,4 +105,72 @@ func isCrashSearch(id string) bool {
 		}
 	}
 	return false
+}
+
+// retroTerrainNames are the terrain names the retro shows otherwise than Terrains.wiki (joueur autonome, Shaolan,
+// 2026-12-01): « Epave pirate » (I-3) without accent, « Repère des dauphins » (I-9) for the crique sauvage, whose
+// id stays (dolphin trips). The forum already calls the cove so (forum:47127 and 46815, « le repère des dauphins sur
+// l'ile de Melanah en I5 » ; forum:47213, 2013, the case « Repère des dauphins » on Namoha), while the 2008 capture
+// of forum:47127 still reads « Crique sauvage » ; the other islands are taken to follow Shaolan.
+var retroTerrainNames = map[string]string{
+	"epave_pirate":   "Epave pirate",
+	"crique_sauvage": "Repère des dauphins",
+}
+
+const ruinTerrain = "ruine"
+
+// ruinNameRe reads the name of the ruins in the cn<Island> field of the Ruine sheet: « D8 (Maraé Huna) ».
+var ruinNameRe = regexp.MustCompile(`\(([^)]+)\)`)
+
+// retroRuinNames are the names of the ruins cell as the retro shows them: « Marae huna (D-8) » (joueur autonome,
+// 2026-12-01). The other islands show the name of Terrains.wiki as written there (guess: casing and accents unseen).
+var retroRuinNames = map[string]string{"shaolan": "Marae huna"}
+
+// retroWater are the cells that the retro refuses to enter on foot (« Vous ne pouvez pas vous déplacer sur l'eau sans
+// barque. ») although the wiki puts a land terrain there. Shaolan D4, the Pirogue de Haka: refused from E5 (joueur
+// autonome, 2026-12-01). Forum:32875 (2008) says Haka moored on a cell « auparavant accessible uniquement en barque
+// [...] depuis accessible à pieds » and the map captions count the pirogue as land: the retro has gone back to water.
+// What the cell is on the retro is unseen; it stays the pirogue (guess), reached by barque. The pirogues of the other
+// islands stay land (unseen).
+var retroWater = map[string][]string{"shaolan": {"D4"}}
+
+// applyRetroIsland names the ruins cells of the island and marks its water cells. ruinCells is the raw cn<Island>
+// value of the Ruine sheet.
+func applyRetroIsland(is *content.Island, ruinCells string, log *Log) {
+	name, src := "", "guess"
+	if m := ruinNameRe.FindStringSubmatch(ruinCells); m != nil {
+		name = m[1]
+	}
+	if n, ok := retroRuinNames[is.ID]; ok {
+		name, src = n, "retro"
+	}
+	if name != "" {
+		for r := 0; r < 9; r++ {
+			for col := 0; col < 9; col++ {
+				label := content.CellLabel(r, col)
+				id, ok := is.Special[label]
+				if !ok {
+					id = is.Grid[r][col]
+				}
+				if id != ruinTerrain {
+					continue
+				}
+				if is.Names == nil {
+					is.Names = map[string]content.CellName{}
+				}
+				is.Names[label] = content.CellName{Name: name, Source: src}
+				if src == "retro" {
+					log.Add("Valeurs observées (retro)", "%s %s : la case des ruines s'affiche « %s »", is.Name, label, name)
+				} else {
+					log.Add("Valeurs devinées", "%s %s : la case des ruines s'affiche « %s », nom de Terrains.wiki (guess : casse et accents du rétro non vus)", is.Name, label, name)
+				}
+			}
+		}
+	}
+	for _, label := range retroWater[is.ID] {
+		is.Water = append(is.Water, label)
+		r, col, _ := content.ParseCell(label)
+		log.Add("Valeurs observées (retro)", "%s %s : pas d'accès à pied (« Vous ne pouvez pas vous déplacer sur l'eau sans barque. »)", is.Name, label)
+		log.Add("Valeurs devinées", "%s %s : la case reste %s, accessible en barque (guess : type de case du rétro non vu)", is.Name, label, is.Grid[r][col])
+	}
 }

@@ -168,7 +168,7 @@
     - renard_argente
   source: wiki
 - id: crique_sauvage
-  name: Crique sauvage
+  name: Repère des dauphins
   color: '#87e7ff'
   banner: ""
   image: Crique_sauvage.png
@@ -176,7 +176,7 @@
   camp_allowed: false
   actions: []
   animals: []
-  source: wiki
+  source: retro
 - id: desert
   name: Désert
   color: '#fffe07'
@@ -218,7 +218,7 @@
     - termites_carnivores
   source: wiki
 - id: epave_pirate
-  name: Épave pirate
+  name: Epave pirate
   color: '#86e6fc'
   banner: BG_Épave_pirate.jpg
   image: Épave_pirate.png
@@ -239,7 +239,7 @@
     - poisson_torpille
     - requin_marteau
     - thon
-  source: wiki
+  source: retro
 - id: foret_dense
   name: Forêt dense
   color: '#9ceb0f'

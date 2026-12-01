@@ -49,7 +49,17 @@ type Island struct {
 	Special  map[string]string `yaml:"special"`
 	MapImage string            `yaml:"map_image,omitempty"`
 	MapGrid  MapGrid           `yaml:"map_grid,omitempty"`
-	Source   string            `yaml:"source"`
+	// Names are the per-cell display names that replace the terrain name (the ruins of Shaolan show « Marae huna »).
+	Names map[string]CellName `yaml:"names,omitempty"`
+	// Water lists the cells that cannot be walked on without a barque although their terrain is land (Shaolan D4).
+	Water  []string `yaml:"water,omitempty"`
+	Source string   `yaml:"source"`
+}
+
+// CellName is the display name of one cell and its provenance (retro, wiki, forum or guess).
+type CellName struct {
+	Name   string `yaml:"name"`
+	Source string `yaml:"source"`
 }
 
 // MapGrid locates the 9x9 grid on an island map image, in image pixels.

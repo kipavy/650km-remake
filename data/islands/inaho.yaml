@@ -29,4 +29,8 @@ map_grid:
   cell: 53.33
   width: 500
   height: 525
+names:
+  F3:
+    name: Dédale d'Omphalos
+    source: guess
 source: wiki

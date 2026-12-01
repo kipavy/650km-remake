@@ -94,7 +94,7 @@ func TestIslandShaolan(t *testing.T) {
 		"plage": 19, "jungle": 13, "lisiere": 10, "lagon": 10, "colline": 4, "montagne": 4, // A9 and H7 read on the retro
 		"plaine": 4, "barriere_de_corail": 3, "clairiere": 1, "ilot": 1,
 		// rare terrains (Shaolan.wiki "Terrains rares" table, same cells on the map)
-		"arbre_creux": 1, "crique_sauvage": 1, "epave_pirate": 1, "grotte_humide": 1,
+		"arbre_creux": 1, "crique_sauvage": 1, "epave_pirate": 1, "grotte": 1, // B7 « Grotte » on the retro
 		"pirogue_de_haka": 1, "ruine": 1, "site_de_crash": 2, "source": 2,
 		"statue_de_l_ancien": 1, "vieille_epave": 1,
 	}
@@ -109,7 +109,7 @@ func TestIslandShaolan(t *testing.T) {
 		t.Errorf("counts = %v\nwant %v", counts, want)
 	}
 	wantSpecial := map[string]string{
-		"A2": "vieille_epave", "B3": "site_de_crash", "B7": "grotte_humide", "C2": "statue_de_l_ancien",
+		"A2": "vieille_epave", "B3": "site_de_crash", "B7": "grotte", "C2": "statue_de_l_ancien",
 		"C3": "capitale", "C5": "source", "C6": "les_six_freres", "D4": "pirogue_de_haka",
 		"D8": "ruine", "E2": "ilot", "F6": "capitale", "F7": "source", "G7": "arbre_creux",
 		"H6": "site_de_crash", "I3": "epave_pirate", "I9": "crique_sauvage",

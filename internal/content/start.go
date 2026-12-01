@@ -18,6 +18,30 @@ func (c *Content) CellTerrain(island string, row, col int) (string, bool) {
 	return is.Grid[row][col], true
 }
 
+// CellView returns the terrain of a cell as the player sees it: the terrain of CellTerrain with the island's cell
+// name and the water of its Water cells.
+func (c *Content) CellView(island string, row, col int) (Terrain, bool) {
+	id, ok := c.CellTerrain(island, row, col)
+	if !ok {
+		return Terrain{}, false
+	}
+	t, ok := c.Terrains[id]
+	if !ok {
+		return Terrain{}, false
+	}
+	is := c.Islands[island]
+	label := CellLabel(row, col)
+	if n, ok := is.Names[label]; ok && n.Name != "" {
+		t.Name = n.Name
+	}
+	for _, w := range is.Water {
+		if w == label {
+			t.Marine = true
+		}
+	}
+	return t, true
+}
+
 // StartPos is where new players appear: the first camp-allowed plage cell, in reading
 // order, of the start islands taken by id (guess). Validate requires it to exist.
 func (c *Content) StartPos() (island string, row, col int, err error) {

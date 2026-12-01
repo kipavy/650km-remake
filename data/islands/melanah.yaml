@@ -31,4 +31,8 @@ map_grid:
   cell: 53.33
   width: 500
   height: 525
+names:
+  G8:
+    name: Mit-Rahina
+    source: guess
 source: wiki

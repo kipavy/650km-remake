@@ -791,7 +791,12 @@
 
 ## Valeurs devinées
 
+- Inaho F3 : la case des ruines s'affiche « Dédale d'Omphalos », nom de Terrains.wiki (guess : casse et accents du rétro non vus)
+- Karaho C4 : la case des ruines s'affiche « Karakula », nom de Terrains.wiki (guess : casse et accents du rétro non vus)
+- Melanah G8 : la case des ruines s'affiche « Mit-Rahina », nom de Terrains.wiki (guess : casse et accents du rétro non vus)
+- Mokona D8 : la case des ruines s'affiche « La crypte du Krak », nom de Terrains.wiki (guess : casse et accents du rétro non vus)
 - Pirogue de Haka : 12 offres tirées chaque lundi à 4:00 (haka.offers_per_week), troc à 0 % d'énergie (haka.energy)
+- Shaolan D4 : la case reste pirogue_de_haka, accessible en barque (guess : type de case du rétro non vu)
 - boire_de_l_eau_d_un_cactus : gain soif 5 à 20 (guess), absent du wiki
 - boire_de_l_eau_de_source : gain soif 10 à 30 (guess, recherche « Écarts »), absent du wiki
 - boire_de_l_eau_de_source : risque de maladie de base 0.05 (guess, recherche §4)
@@ -817,6 +822,8 @@
 
 ## Valeurs observées (retro)
 
+- Shaolan D4 : pas d'accès à pied (« Vous ne pouvez pas vous déplacer sur l'eau sans barque. »)
+- Shaolan D8 : la case des ruines s'affiche « Marae huna »
 - aptitude appel_a_l_aide : nom « Appel à l'aide » et description lus sur aptitudes.html
 - aptitude bivouac : nom « Bivouaque » et description lus sur aptitudes.html
 - aptitude chasse : nom « Chasse » et description lus sur aptitudes.html
@@ -825,6 +832,8 @@
 - aptitude recherche : nom « Recherche » et description lus sur aptitudes.html
 - ceuillir_des_fruits : quantité 1 à 10
 - chercher_des_survivants : message observé, gains devinés (guess, aucun pour l'instant)
+- crique_sauvage : affiché « Repère des dauphins » (Terrains.wiki : « Crique sauvage »)
+- epave_pirate : affiché « Epave pirate » (Terrains.wiki : « Épave pirate »)
 - installer_son_campement : 5 % d'énergie (le wiki disait 0)
 - ramasser_des_feuilles : quantité 1 à 10
 - ramasser_des_toles : quantité 2 à 10
@@ -879,6 +888,7 @@
 - Namoha E3 : marais sur la carte, temple_des_devs dans Terrains.wiki ; la carte l'emporte
 - Namoha E3 : temple_des_devs absent de la carte (qui montre marais) ; gardé dans special seulement
 - Shaolan A9 : lagon sur la carte, montagne dans Terrains.wiki ; la carte l'emporte
+- Shaolan B7 : grotte sur la carte, grotte_humide dans Terrains.wiki ; la carte l'emporte
 - Shaolan H7 : jungle sur la carte, lisiere dans Terrains.wiki ; la carte l'emporte
 
 ## Îles : contrôle croisé avec les pages d'île
@@ -888,5 +898,6 @@
 - Karaho : plaine compte 5 sur Karaho.wiki, 6 sur la carte
 - Mokona : montagne compte 4 sur Mokona.wiki, 3 sur la carte
 - Namoha : marais compte 18 sur Namoha.wiki, 19 sur la carte
+- Shaolan : grotte_humide en B7 sur Shaolan.wiki, en  sur la carte
 - Shaolan : lisiere compte 11 sur Shaolan.wiki, 10 sur la carte
 - Shaolan : plage compte 18 sur Shaolan.wiki, 19 sur la carte

@@ -32,4 +32,8 @@ map_grid:
   cell: 53.33
   width: 500
   height: 525
+names:
+  D8:
+    name: La crypte du Krak
+    source: guess
 source: wiki

@@ -51,7 +51,7 @@ func Extract(dir string) (*Bundle, *Log, error) {
 	if b.Actions, err = actions(dir, log); err != nil {
 		return nil, nil, err
 	}
-	applyRetroTerrains(b.Terrains)
+	applyRetroTerrains(b.Terrains, log)
 	if b.Items, b.Recipes, err = itemsAndRecipes(dir, log); err != nil {
 		return nil, nil, err
 	}
