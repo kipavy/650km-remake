@@ -106,7 +106,7 @@ func TestMonReveUnlocksNamoha(t *testing.T) {
 		t.Error("Namoha open without the quest")
 	}
 	// Once only.
-	if _, ok := questStep(&s, c.Quests.ByID["mon_reve_etait_trop_beau"]); ok {
+	if _, ok := questStep(&s, cfg, c.Quests.ByID["mon_reve_etait_trop_beau"]); ok {
 		t.Error("once-quest open again")
 	}
 }

@@ -35,7 +35,7 @@ func QuestAt(s *State, id string) (step string, ok bool) {
 // questWants reports whether quest id is under way at a step that needs or consumes item, which the player lacks: the
 // quest offers of Haka (4a) are shown at that step only (avis de recherche at « traces », gant vert and parchemin
 // tacheté de rouge at « amanites »).
-func questWants(s *State, c *content.Content, id, item string) bool {
+func questWants(s *State, c *content.Content, cfg config.Config, id, item string) bool {
 	q, ok := c.Quests.ByID[id]
 	if !ok {
 		return false
@@ -43,7 +43,7 @@ func questWants(s *State, c *content.Content, id, item string) bool {
 	if _, ok := QuestAt(s, id); !ok {
 		return false
 	}
-	i, ok := questStep(s, q)
+	i, ok := questStep(s, cfg, q)
 	if !ok {
 		return false
 	}
@@ -54,12 +54,12 @@ func questWants(s *State, c *content.Content, id, item string) bool {
 
 // advanceQuests, in Advance (through advanceRuin): every quest open to the player and not started is put on its first
 // step; a repeatable quest done starts over.
-func advanceQuests(s *State, c *content.Content) {
+func advanceQuests(s *State, c *content.Content, cfg config.Config) {
 	for _, q := range c.Quests.List {
 		if p, started := s.Quests[q.ID]; started && (p.Step != "" || p.Done) {
 			continue
 		}
-		if _, ok := questStep(s, q); ok {
+		if _, ok := questStep(s, cfg, q); ok {
 			setQuest(s, q.ID, QuestProgress{Step: q.Steps[0].ID})
 		}
 	}
@@ -78,12 +78,16 @@ func questUnlocked(s *State, c *content.Content, effect string) bool {
 	return false
 }
 
-// questStep is the current step of q for the player, false when none is open (locked, finished once-quest).
-func questStep(s *State, q content.Quest) (int, bool) {
+// questStep is the current step of q for the player, false when none is open (locked, finished once-quest, closed
+// by quests.closed while not begun).
+func questStep(s *State, cfg config.Config, q content.Quest) (int, bool) {
 	if q.Window || len(q.Steps) == 0 {
 		return 0, false // temporary quests wait for an admin window (none in this plan)
 	}
 	p, started := s.Quests[q.ID]
+	if cfg.World.Quests.QuestClosed(q.ID) && questNotBegun(q, p) {
+		return 0, false
+	}
 	if !started || p.Done || p.Step == "" {
 		if p.Done && q.Once {
 			return 0, false
@@ -104,6 +108,12 @@ func questStep(s *State, q content.Quest) (int, bool) {
 		}
 	}
 	return 0, false // a step removed from the data: the quest waits (Repair could reset it)
+}
+
+// questNotBegun reports whether p has not done anything in q yet: absent, finished, or put on the first step by
+// advanceQuests without a single action (a closed quest is then hidden again).
+func questNotBegun(q content.Quest, p QuestProgress) bool {
+	return p.Done || p.Step == "" || (p.Step == q.Steps[0].ID && p.Count == 0 && p.Day == "")
 }
 
 // questProgress is the progress the current step starts from (a finished repeatable quest starts over).
@@ -149,7 +159,7 @@ func questActions(s *State, c *content.Content, cfg config.Config, now time.Time
 	today := dayIn(now, location(cfg))
 	var out []content.Action
 	for _, q := range c.Quests.List {
-		i, ok := questStep(s, q)
+		i, ok := questStep(s, cfg, q)
 		if !ok {
 			continue
 		}
@@ -181,7 +191,7 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 		return refuse("Action inconnue.")
 	}
 	q := c.Quests.ByID[ref.Quest]
-	i, open := questStep(s, q)
+	i, open := questStep(s, cfg, q)
 	if !open || i != ref.Step || !questWhere(s, c, q.Steps[i].Where) || q.Steps[i].Find {
 		return refuse("Cette action n'est pas possible ici.")
 	}
@@ -326,7 +336,7 @@ func questOnMove(s *State, c *content.Content, cfg config.Config, now time.Time,
 		return
 	}
 	for _, q := range c.Quests.List {
-		i, ok := questStep(s, q)
+		i, ok := questStep(s, cfg, q)
 		if !ok || !q.Steps[i].Find {
 			continue
 		}

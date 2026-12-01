@@ -1,6 +1,7 @@
 package config
 
 import (
+	"slices"
 	"strings"
 	"time"
 )
@@ -56,3 +57,33 @@ func applyRuins(dst *RuinsConfig, r rawRuins, bad func(format string, args ...an
 		bad("ruins.lions_energy: must be in [0, 100], got %d", dst.LionsEnergy)
 	}
 }
+
+// QuestsConfig holds the quests (quests: section of config.yaml).
+type QuestsConfig struct {
+	// Closed lists the quests not offered: a quest not begun yet does not start (no action, no step). The default
+	// closes « Mon rêve était trop beau »: the retro never shows « Fouiller le sable » (24 Plage cells and the crique of
+	// Shaolan, joueur autonome 2026-12-01, levels 1 to 3), and its news of 26/11 and 28/11/2026 list the quests of 2009
+	// put back (lance empoisonnée, lanterne éternelle, carte au trésor), not this one. In 2008-2009 it was open to every
+	// player on any plage from the start (forum:47213 #0 and #36, forum:47127): why the retro hides it is unknown.
+	Closed []string
+}
+
+func DefaultQuests() QuestsConfig {
+	return QuestsConfig{Closed: []string{"mon_reve_etait_trop_beau"}}
+}
+
+type rawQuests struct {
+	Closed *[]string `yaml:"closed"`
+}
+
+func applyQuests(dst *QuestsConfig, r rawQuests, bad func(format string, args ...any)) {
+	set(&dst.Closed, r.Closed)
+	for _, id := range dst.Closed {
+		if id == "" {
+			bad("quests.closed: empty quest id")
+		}
+	}
+}
+
+// QuestClosed reports whether quest id is closed (quests.closed).
+func (q QuestsConfig) QuestClosed(id string) bool { return slices.Contains(q.Closed, id) }

@@ -164,8 +164,8 @@ func cellActions(s *State, c *content.Content) []content.Action {
 }
 
 // Available lists the actions possible on the player's cell at now (cfg.Location day for the nap, coma end).
-// The built-in coma exit is a content.Action with an empty Kind. Terrain actions are listed even
-// when their required item is missing (Do refuses them); camp actions are listed only when owned.
+// The built-in coma exit is a content.Action with an empty Kind. An action that needs an item or a state the player
+// lacks is not listed (shown): see shown. Do still refuses such an action when it is called by its id.
 func Available(s *State, c *content.Content, cfg config.Config, now time.Time) []content.Action {
 	if s.InComa {
 		if !now.Before(s.ComaUntil) {
@@ -191,7 +191,7 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 				continue
 			}
 		}
-		if a.CampOnly && !hasRequired(s, c, a) {
+		if !shown(s, c, a) {
 			continue
 		}
 		if a.OncePerDay && s.DailyDone[a.ID] == today {
@@ -200,6 +200,31 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 		out = append(out, a)
 	}
 	return append(out, worldActions(s, c, cfg, now)...) // the dolphin trips are listed apart: DolphinTrips
+}
+
+// shown reports whether a cell action appears in #actions-environnement (or on campement.html) for the player.
+// The retro (joueur autonome, 2026-11-28 to 2026-12-01, levels 1 to 3, without hache, pioche, canne, filet, panier
+// ni piège posé) never lists an action whose item is missing: 24 Plage cells show only Boire de l'eau salée, Ramasser
+// des coquillages, Ramasser des galets and Se baigner (no Pêcher, Relever un filet, Vérifier le contenu de votre
+// panier de crabes); Jungle, Colline and Plaine no Couper des feuilles or Couper du bois, Montagne B-8 no Excaver des
+// pierres or des silex, Source no Pêcher, the épaves no Pêcher nor Chasser un animal marin, and no cell a « Relever ».
+// The forum FAQ says the same (forum:18034 #7): the marine hunt « n'apparait que si vous êtes équipé d'une arme
+// d'hast ou de jet », the trap icons do not appear when « vous n'en possédez pas ».
+//   - required item (Requires, or camp equipment granting the action): hidden without it (wiki:Actions « Nécessite »);
+//   - fish (Pêcher): hidden without one of its tools (wiki:Actions: canne, lancé, harpon, lance étrange);
+//   - trap_collect: hidden without a trap of its family placed on the cell (guess for the fosse à ours, piège à loup
+//     and panier à huîtres, never placed on the retro: same rule as the collet and the filet);
+//   - hunt_marine: hidden without a hast or throwing weapon equipped (forum:18034).
+func shown(s *State, c *content.Content, a content.Action) bool {
+	switch a.Kind {
+	case "fish":
+		return fishTool(s, c, a) != ""
+	case "trap_collect":
+		return trapIndex(s, a) >= 0
+	case "hunt_marine":
+		return marineWeapon(s, c)
+	}
+	return hasRequired(s, c, a)
 }
 
 // Do advances the clocks and executes one action. A refusal leaves s untouched.

@@ -79,3 +79,84 @@ func TestOverlaysKeepTerrain(t *testing.T) {
 		}
 	}
 }
+
+// TestActionsNeedTheirItem: an action whose item or state is missing is not listed, as on the retro (joueur autonome,
+// 2026-12-01, without hache, pioche, canne, arme d'hast ni piège posé): Jungle C-4 without Couper du bois nor Relever
+// un collet, Montagne B-8 without Excaver, Epave pirate I-3 without Pêcher nor Chasser un animal marin. Each appears
+// once its item is there; Do still refuses the hidden ones.
+func TestActionsNeedTheirItem(t *testing.T) {
+	c, cfg := loadReal(t), config.Default()
+	for _, tc := range []struct {
+		cell, id string
+		give     func(s *State)
+	}{
+		{"C4", "couper_du_bois", func(s *State) { s.Inventory["hache_de_bucheron"] = 1 }},
+		{"C4", "couper_des_feuilles", func(s *State) { s.Inventory["hache_de_bucheron"] = 1 }},
+		{"B8", "excaver_des_pierres", func(s *State) { s.Inventory["pioche_de_mineur"] = 1 }},
+		{"B8", "excaver_des_silex", func(s *State) { s.Inventory["pioche_de_mineur"] = 1 }},
+		{"I3", "pecher", func(s *State) { s.Inventory["harpon"] = 1 }},
+		{"I3", "chasser_un_animal_marin", func(s *State) {
+			s.Inventory["hallebarde"] = 1
+			s.Equipped = map[string]string{WeaponSlot: "hallebarde"}
+		}},
+		{"C4", "relever_un_piege", func(s *State) {
+			s.Traps = []Trap{{Item: "collet", Island: "shaolan", Cell: "C4", Uses: 2, NextAt: noon}}
+		}},
+		{"I8", "relever_un_filet", func(s *State) {
+			s.Traps = []Trap{{Item: "grand_filet_de_peche", Island: "shaolan", Cell: "I8", Uses: 2, NextAt: noon}}
+		}},
+		{"I8", "verifier_le_contenu_de_votre_panier_de_crabes", func(s *State) {
+			s.Traps = []Trap{{Item: "panier_de_crabes", Island: "shaolan", Cell: "I8", Uses: 2, NextAt: noon}}
+		}},
+	} {
+		s := NewState(c, cfg, shaolanAt(tc.cell), noon)
+		if hasAction(Available(&s, c, cfg, noon), tc.id) {
+			t.Errorf("%s: %s listed without its item", tc.cell, tc.id)
+		}
+		if tc.id != "relever_un_piege" && tc.id != "relever_un_filet" && tc.id != "verifier_le_contenu_de_votre_panier_de_crabes" {
+			_, err := Do(&s, c, cfg, NewRNG(1), Input{Action: tc.id}, noon)
+			refused(t, err)
+		}
+		tc.give(&s)
+		if !hasAction(Available(&s, c, cfg, noon), tc.id) {
+			t.Errorf("%s: %s not listed with its item", tc.cell, tc.id)
+		}
+	}
+	// a trap of another family or on another cell does not show the collect
+	s := NewState(c, cfg, shaolanAt("I8"), noon)
+	s.Traps = []Trap{{Item: "collet", Island: "shaolan", Cell: "I8", Uses: 2}, {Item: "petit_filet_de_peche", Island: "shaolan", Cell: "I7", Uses: 2}}
+	if as := Available(&s, c, cfg, noon); hasAction(as, "relever_un_filet") || hasAction(as, "verifier_le_contenu_de_votre_panier_de_crabes") {
+		t.Errorf("I8 with a collet here and a filet in I7: %v", actionIDs(as))
+	}
+}
+
+// TestMonReveClosed: « Mon rêve était trop beau » is closed by default (quests.closed: the retro never shows « Fouiller
+// le sable »); reopened, its first step is on every plage from level 1 (forum:47213); closed after the player began
+// it, he goes on.
+func TestMonReveClosed(t *testing.T) {
+	c, cfg := loadReal(t), config.Default()
+	fouiller := content.QuestActionID("mon_reve_etait_trop_beau", "fouiller_le_sable")
+	s := NewState(c, cfg, shaolanAt("I8"), noon)
+	s.Quests = map[string]QuestProgress{"mon_reve_etait_trop_beau": {Step: "fouiller_le_sable"}} // auto-started before the closing
+	if hasAction(Available(&s, c, cfg, noon), fouiller) {
+		t.Error("Fouiller le sable listed while the quest is closed")
+	}
+	_, err := Do(&s, c, cfg, NewRNG(1), Input{Action: fouiller}, noon)
+	refused(t, err)
+
+	open := config.Default()
+	open.World.Quests.Closed = nil
+	if !hasAction(Available(&s, c, open, noon), fouiller) {
+		t.Fatal("Fouiller le sable not listed with the quest open")
+	}
+	if _, err := Do(&s, c, open, NewRNG(1), Input{Action: fouiller}, noon); err != nil {
+		t.Fatal(err)
+	}
+	// begun: the closing no longer hides it
+	if st, ok := QuestAt(&s, "mon_reve_etait_trop_beau"); !ok || st != "pierre_ponce" {
+		t.Fatalf("after the first step: %q %v", st, ok)
+	}
+	if _, ok := questStep(&s, cfg, c.Quests.ByID["mon_reve_etait_trop_beau"]); !ok {
+		t.Error("a begun quest is stopped by the closing")
+	}
+}

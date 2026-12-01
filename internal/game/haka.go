@@ -84,7 +84,7 @@ func hakaOffers(s *State, c *content.Content, cfg config.Config, now time.Time) 
 		if o.Quest == "" {
 			continue
 		}
-		if questWants(s, c, o.Quest, o.Item) {
+		if questWants(s, c, cfg, o.Quest, o.Item) {
 			out = append(out, o)
 		}
 	}

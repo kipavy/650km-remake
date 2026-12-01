@@ -444,7 +444,7 @@ func sortedIDs(m map[string]int) []string {
 // advanceRuin, in Advance: opens the quests (advanceQuests), then ruins closed, session changed or coma -> out of the ruin, once, with a line in the journal.
 // The player's position never left the ruine terrain of the island: he is back on it.
 func advanceRuin(s *State, c *content.Content, cfg config.Config, w World, now time.Time) {
-	advanceQuests(s, c) // the quests have no hook of their own in advanceWorld
+	advanceQuests(s, c, cfg) // the quests have no hook of their own in advanceWorld
 	if s.Ruin == nil {
 		return
 	}
