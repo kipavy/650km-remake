@@ -248,3 +248,21 @@ func TestLightTorch(t *testing.T) {
 		t.Error("still listed without bois")
 	}
 }
+
+// « Pêcher » needs the canne à pêche equipped, not only owned (retro, source F-7, 2026-12-01).
+func TestFishingNeedsEquippedRod(t *testing.T) {
+	c := loadReal(t)
+	cfg := config.Default()
+	s := NewState(c, cfg, shaolanAt("F7"), noon)
+	s.Inventory["canne_a_peche"] = 1
+	if hasAction(Available(&s, c, cfg, noon), "pecher") {
+		t.Error("pecher listed with an owned, unequipped canne")
+	}
+	if s.Equipped == nil {
+		s.Equipped = map[string]string{}
+	}
+	s.Equipped[c.Items["canne_a_peche"].Slot] = "canne_a_peche"
+	if !hasAction(Available(&s, c, cfg, noon), "pecher") {
+		t.Error("pecher not listed with the canne equipped")
+	}
+}

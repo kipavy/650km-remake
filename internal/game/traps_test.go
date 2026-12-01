@@ -212,6 +212,7 @@ func TestFishingWearsRodOnlyOnSuccess(t *testing.T) {
 	cfg := config.Default()
 	s := lagoon(c)
 	s.Inventory["canne_a_peche"] = 1
+	s.Equipped = map[string]string{"outil": "canne_a_peche"}
 	res, err := Do(&s, c, cfg, &scriptRNG{floats: []float64{0.5}}, Input{Action: "pecher"}, noon)
 	if err != nil {
 		t.Fatal(err)

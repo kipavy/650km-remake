@@ -47,7 +47,7 @@ func TestShaolanPlageAsRetro(t *testing.T) {
 	}
 
 	// A canne à pêche owned: Pêcher appears.
-	e.setState(t, func(s *game.State) { s.Inventory["canne_a_peche"] = 1 })
+	e.setState(t, func(s *game.State) { s.Inventory["canne_a_peche"] = 1; s.Equipped = map[string]string{"outil": "canne_a_peche"} })
 	if got := envNames(envActions(t, e.get(t, c, "/jeu/jouer.html"))); !slices.Contains(got, "Pêcher") {
 		t.Errorf("with a canne: %q, want Pêcher", got)
 	}

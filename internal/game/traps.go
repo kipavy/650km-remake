@@ -173,10 +173,13 @@ func collectTrap(s *State, c *content.Content, cfg config.Config, r RNG, act con
 }
 
 // fishTool is the owned fishing tool of act with the best fish bonus, "" when none.
+// The tool must be equipped: on the retro « Pêcher » appears at the source F-7 only once the crafted canne à pêche is
+// equipped (equiper.html?id=15), not while it is merely owned (joueur, 2026-12-01). A tool without a slot (harpon in
+// the wiki data) cannot be equipped and still counts when owned (guess).
 func fishTool(s *State, c *content.Content, act content.Action) string {
 	best := ""
 	for _, id := range act.Items {
-		if s.Inventory[id] > 0 && (best == "" || c.Items[id].Fish > c.Items[best].Fish) {
+		if s.Inventory[id] > 0 && (c.Items[id].Slot == "" || isEquipped(s, id)) && (best == "" || c.Items[id].Fish > c.Items[best].Fish) {
 			best = id
 		}
 	}
@@ -229,4 +232,14 @@ func repairTraps(s *State, c *content.Content) {
 	if len(s.Traps) == 0 {
 		s.Traps = nil
 	}
+}
+
+// isEquipped reports whether item id is worn in some slot.
+func isEquipped(s *State, id string) bool {
+	for _, e := range s.Equipped {
+		if e == id {
+			return true
+		}
+	}
+	return false
 }
