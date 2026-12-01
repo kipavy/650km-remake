@@ -107,15 +107,18 @@ async function doStep(page, step) {
     await page.goto(new URL(step.craft.page, BASE).href, { waitUntil: 'domcontentloaded', timeout: 60000 });
     await sleep(2500);
     const ok = await page.evaluate((c) => {
-      const h = document.querySelector(`form[action*="fabriquer_objet"] input[name="fabricable"][value="${c.id}"]`);
+      // c.id: the fabricable id; c.name: the alt of the product image (its form is in the same .fabrication-element-gauche)
+      const h = c.id ? document.querySelector(`form[action*="fabriquer_objet"] input[name="fabricable"][value="${c.id}"]`)
+        : [...document.querySelectorAll('form[action*="fabriquer_objet"] input[name="fabricable"]')]
+          .find((i) => i.form.closest('.fabrication-element-gauche')?.querySelector('img')?.alt === c.name);
       if (!h) return false;
       const f = h.form; const q = f.elements.namedItem('quantite'); if (q) q.value = String(c.quantite || 1);
       setTimeout(() => f.submit(), 100); return true;
     }, step.craft);
-    if (!ok) return { skipped: `fabrication absente: ${step.craft.id}` };
+    if (!ok) return { skipped: `fabrication absente: ${step.craft.id || step.craft.name}` };
     await page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 30000 }).catch(() => {});
     await sleep(2500);
-    const name = `${now().replace(/[:.]/g, '-')}-craft-${step.craft.id}`;
+    const name = `${now().replace(/[:.]/g, '-')}-craft-${step.craft.id || String(step.craft.name).replace(/[^\w]+/g, '_')}`;
     writeFileSync(`${D}/pages/${name}`, await page.content());
     if (!/\/jeu\/jouer\.html/.test(page.url())) return load(page);
   } else if (step.goto) {
