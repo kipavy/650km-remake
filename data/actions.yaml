@@ -79,8 +79,8 @@
   source: guess
 - id: boire_de_l_eau_salee
   name: Boire de l'eau salée
-  retro_id: 1005
-  retro_id_source: guess
+  retro_id: 63
+  retro_id_source: retro
   image: Boire_de_l'eau_salée.gif
   kind: drink
   energy: 5
@@ -371,8 +371,8 @@
   source: wiki
 - id: ramasser_des_coquillages
   name: Ramasser des coquillages
-  retro_id: 1019
-  retro_id_source: guess
+  retro_id: 5
+  retro_id_source: retro
   image: Ramasser_des_coquillages.gif
   kind: gather
   energy: 5
@@ -416,8 +416,8 @@
   source: retro
 - id: ramasser_des_galets
   name: Ramasser des galets
-  retro_id: 1021
-  retro_id_source: guess
+  retro_id: 9
+  retro_id_source: retro
   image: Ramasser_des_galets.gif
   kind: gather
   energy: 5
@@ -728,9 +728,9 @@
   max: 0
   source: retro
 - id: se_laver
-  name: Se laver
-  retro_id: 1036
-  retro_id_source: guess
+  name: Se baigner
+  retro_id: 12
+  retro_id_source: retro
   image: Se_laver.gif
   kind: wash
   energy: 5

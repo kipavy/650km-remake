@@ -56,6 +56,9 @@ func applyRetro(out []content.Action, log *Log) []content.Action {
 			a.Source = "retro" // 2 % (jungle); the other terrains are a guess at 2 %
 			log.Add("Valeurs observées (retro)", "se_deplacer : 2 %% d'énergie observé en jungle")
 			log.Add("Valeurs devinées", "se_deplacer : 2 %% d'énergie hors jungle (guess)")
+		case "se_laver":
+			a.Name = retroActionNames[a.ID] // the id stays: players' daily marks and logs keep it
+			log.Add("Valeurs observées (retro)", "se_laver : affichée « %s » (wiki : « Se laver »)", a.Name)
 		case "installer_son_campement":
 			a.Energy, a.Source = actionEnergy, "retro"
 			log.Add("Valeurs observées (retro)", "installer_son_campement : 5 %% d'énergie (le wiki disait 0)")
@@ -86,6 +89,10 @@ func applyRetroTerrains(ts []content.Terrain, log *Log) {
 			}
 			kept = append(kept, a)
 		}
+		if acts, ok := retroTerrainActions[t.ID]; ok {
+			kept = append(kept, acts...)
+			log.Add("Valeurs observées (retro)", "%s : actions %v vues sur le rétro (Terrains.wiki n'en liste aucune)", t.ID, acts)
+		}
 		ts[i].Actions = kept
 		if kept == nil {
 			ts[i].Actions = []string{}
@@ -105,6 +112,17 @@ func isCrashSearch(id string) bool {
 		}
 	}
 	return false
+}
+
+// retroActionNames are the actions the retro names otherwise than the wiki, without changing their id: « Se baigner »
+// (a#12) where Terrains.wiki puts « Se laver » on the plage (joueur autonome, 2026-12-01, every plage cell).
+var retroActionNames = map[string]string{"se_laver": "Se baigner"}
+
+// retroTerrainActions are the actions the retro shows on a terrain whose wiki sheet lists none (joueur autonome,
+// Shaolan I-9 « Repère des dauphins », 2026-12-01: a#63, a#5, a#9, a#12, then the trips, which are built in). The
+// wiki sheet of the crique sauvage only has the trip icons. Other islands' coves are taken to follow Shaolan.
+var retroTerrainActions = map[string][]string{
+	"crique_sauvage": {"boire_de_l_eau_salee", "ramasser_des_coquillages", "ramasser_des_galets", "se_laver"},
 }
 
 // retroTerrainNames are the terrain names the retro shows otherwise than Terrains.wiki (joueur autonome, Shaolan,

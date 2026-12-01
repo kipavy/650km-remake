@@ -63,23 +63,6 @@ func (e *testEnv) state(t *testing.T) *game.State {
 	return s
 }
 
-// post sends the small POST form of an action with a choice (dolphin island, trap) and returns the flash cookie.
-func (e *testEnv) post(t *testing.T, c *http.Cookie, form url.Values) *http.Cookie {
-	t.Helper()
-	rec := e.do(t, "POST", "/jeu/action_choix.html", form, c)
-	if rec.Code != http.StatusSeeOther || rec.Header().Get("Location") != "/jeu/jouer.html" {
-		t.Fatalf("action: status %d, Location %q", rec.Code, rec.Header().Get("Location"))
-	}
-	f := flashCookie(rec)
-	if f == nil {
-		t.Fatal("action set no flash cookie")
-	}
-	if !f.HttpOnly || f.SameSite != http.SameSiteLaxMode || f.Path != "/jeu/" {
-		t.Errorf("flash cookie attributes: %+v", f)
-	}
-	return f
-}
-
 func TestFirstVisitCreatesPlayer(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	e.register(t, "Robinson", "vendredi")
@@ -244,15 +227,15 @@ func TestActionCSRF(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
 	tok := e.csrf(t, c)
-	expectExpired(t, e.do(t, "POST", "/jeu/action_choix.html", url.Values{"action": {"ramasser_des_feuilles"}}, c), "/jeu/jouer.html")
+	expectExpired(t, e.do(t, "POST", "/jeu/se_nourrir.html", url.Values{"coquillages": {"1"}, "fruits": {""}, "poissons": {""}, "viandes": {""}}, c), "/jeu/jouer.html")
 	if tok[:2] != "00" {
-		expectExpired(t, e.do(t, "POST", "/jeu/action_choix.html", url.Values{"_csrf": {"00" + tok[2:]}, "action": {"ramasser_des_feuilles"}}, c), "/jeu/jouer.html")
+		expectExpired(t, e.do(t, "POST", "/jeu/se_nourrir.html", url.Values{"_csrf": {"00" + tok[2:]}, "coquillages": {"1"}, "fruits": {""}, "poissons": {""}, "viandes": {""}}, c), "/jeu/jouer.html")
 	}
-	expectExpired(t, e.do(t, "POST", "/jeu/action_choix.html?_csrf="+tok, url.Values{"action": {"ramasser_des_feuilles"}}, c), "/jeu/jouer.html")
+	expectExpired(t, e.do(t, "POST", "/jeu/se_nourrir.html?_csrf="+tok, url.Values{"coquillages": {"1"}, "fruits": {""}, "poissons": {""}, "viandes": {""}}, c), "/jeu/jouer.html")
 	if s := e.state(t); s.Vitals[content.Energie] != 100 {
 		t.Errorf("energy %d after forged posts", s.Vitals[content.Energie])
 	}
-	if rec := e.do(t, "POST", "/jeu/action_choix.html", url.Values{"_csrf": {tok}}); rec.Code != http.StatusFound {
+	if rec := e.do(t, "POST", "/jeu/se_nourrir.html", url.Values{"_csrf": {tok}}); rec.Code != http.StatusFound {
 		t.Errorf("no session: status %d", rec.Code)
 	}
 }

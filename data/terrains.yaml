@@ -174,7 +174,11 @@
   image: Crique_sauvage.png
   marine: false
   camp_allowed: false
-  actions: []
+  actions:
+    - boire_de_l_eau_salee
+    - ramasser_des_coquillages
+    - ramasser_des_galets
+    - se_laver
   animals: []
   source: retro
 - id: desert

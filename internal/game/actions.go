@@ -199,11 +199,7 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 		}
 		out = append(out, a)
 	}
-	out = append(out, worldActions(s, c, cfg, now)...)
-	if onCrique(s, c) {
-		out = append(out, dolphinAction(cfg))
-	}
-	return out
+	return append(out, worldActions(s, c, cfg, now)...) // the dolphin trips are listed apart: DolphinTrips
 }
 
 // Do advances the clocks and executes one action. A refusal leaves s untouched.

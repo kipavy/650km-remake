@@ -832,6 +832,7 @@
 - aptitude recherche : nom « Recherche » et description lus sur aptitudes.html
 - ceuillir_des_fruits : quantité 1 à 10
 - chercher_des_survivants : message observé, gains devinés (guess, aucun pour l'instant)
+- crique_sauvage : actions [boire_de_l_eau_salee ramasser_des_coquillages ramasser_des_galets se_laver] vues sur le rétro (Terrains.wiki n'en liste aucune)
 - crique_sauvage : affiché « Repère des dauphins » (Terrains.wiki : « Crique sauvage »)
 - epave_pirate : affiché « Epave pirate » (Terrains.wiki : « Épave pirate »)
 - installer_son_campement : 5 % d'énergie (le wiki disait 0)
@@ -843,6 +844,7 @@
 - ramasser_du_tissu renommée rechercher_du_tissu (« Rechercher du tissu »)
 - rechercher_un_objet_civilise : message observé, gains devinés (guess, aucun pour l'instant)
 - se_deplacer : 2 % d'énergie observé en jungle
+- se_laver : affichée « Se baigner » (wiki : « Se laver »)
 
 ## Vêtements
 

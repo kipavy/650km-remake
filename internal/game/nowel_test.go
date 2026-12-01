@@ -97,7 +97,7 @@ func TestNowelSeason(t *testing.T) {
 		t.Errorf("arrival: %v %v", s.Inventory, res.Messages)
 	}
 	acts := actionIDs(Available(&s, c, cfg, dec20))
-	if slices.Contains(acts, ActionDolphin) || !slices.Contains(acts, c.Nowel.Return.ID) {
+	if len(DolphinTrips(&s, c, cfg)) != 0 || !slices.Contains(acts, c.Nowel.Return.ID) {
 		t.Errorf("on the crique of Nowel: %v", acts)
 	}
 	// End of the season: back to NowelFrom in Advance, once.

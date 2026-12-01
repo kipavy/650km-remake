@@ -1,6 +1,7 @@
 package game
 
 import (
+	"fmt"
 	"slices"
 	"sort"
 
@@ -9,7 +10,8 @@ import (
 )
 
 const (
-	// ActionDolphin is the built-in trip between islands, offered on a crique sauvage.
+	// ActionDolphin is the built-in trip between islands from a crique sauvage. It is the internal id of every trip
+	// (Input.Island names the destination); the page lists one action « Voyager vers <Île> » per island (DolphinTrips).
 	ActionDolphin = "partir_en_dauphin"
 	// CriqueTerrain is the terrain id of an island's dolphin cove (one per island, wiki:Terrains).
 	CriqueTerrain = "crique_sauvage"
@@ -19,9 +21,64 @@ const (
 	namohaIsland = "namoha"
 )
 
-// dolphinAction is listed on a crique; Kind is "" like the coma exit since it is not a data action.
-func dolphinAction(cfg config.Config) content.Action {
-	return content.Action{ID: ActionDolphin, Name: "Partir en dauphin", Energy: cfg.Travel.Energy, RetroID: content.BuiltinRetroIDMin, RetroIDSource: "guess"}
+// dolphinTrip is the a#id and the icon of the trip to an island. Retro (joueur autonome, Shaolan I-9 « Repère des
+// dauphins », 2026-12-01): a#143 Inaho, a#144 Mokona, a#145 Melanah, a#146 Karaho, a#161 Namoha; their icons are the
+// files media/7/data/actions/<id>/<n>.gif of that capture, which the wiki has under the same names (Terrains.wiki,
+// crique sauvage). Shaolan, seen from another island: a#1990 is a guess (the slot of the former single action), its
+// icon Shaolan_icon.gif comes from the same wiki line. Nowel has none: never reached by dolphin (wiki:Nowel).
+type dolphinTrip struct {
+	RetroID int
+	Source  string // of RetroID: retro or guess
+	Image   string
+}
+
+var dolphinTrips = map[string]dolphinTrip{
+	"inaho":   {143, "retro", "43613240.gif"},
+	"mokona":  {144, "retro", "88511186.gif"},
+	"melanah": {145, "retro", "14651835.gif"},
+	"karaho":  {146, "retro", "28571061.gif"},
+	"namoha":  {161, "retro", "15932414.gif"},
+	"shaolan": {content.BuiltinRetroIDMin, "guess", "Shaolan_icon.gif"},
+}
+
+// DolphinTrip is one trip offered on a crique: an action of #actions-environnement like the others.
+type DolphinTrip struct {
+	Island string
+	Action content.Action // ID is ActionDolphin
+}
+
+// DolphinTrips lists the trips shown on the player's crique, as the retro does: every other island that has a trip
+// id and a crique, Namoha included, known or not (the capture lists Namoha to a player who never left Shaolan nor did
+// its quest). Whether the dolphin goes there is checked when the trip is taken (travel). Sorted by island id.
+func DolphinTrips(s *State, c *content.Content, cfg config.Config) []DolphinTrip {
+	if !onCrique(s, c) {
+		return nil
+	}
+	var out []DolphinTrip
+	for id := range c.Islands {
+		tr, ok := dolphinTrips[id]
+		if !ok || id == s.Pos.Island || (c.Nowel.Island != "" && id == c.Nowel.Island) {
+			continue
+		}
+		if _, ok := criquePos(c, id); !ok {
+			continue
+		}
+		name := fmt.Sprintf("Voyager vers %s (-%d poissons)", islandName(c, id), cfg.Travel.Fish)
+		out = append(out, DolphinTrip{Island: id, Action: content.Action{ID: ActionDolphin, Name: name, Image: tr.Image,
+			Energy: cfg.Travel.Energy, RetroID: tr.RetroID, RetroIDSource: tr.Source}})
+	}
+	sort.Slice(out, func(i, j int) bool { return out[i].Island < out[j].Island })
+	return out
+}
+
+// DolphinTripByRetroID maps the a#id of a trip to its island.
+func DolphinTripByRetroID(retroID int) (string, bool) {
+	for id, tr := range dolphinTrips {
+		if tr.RetroID == retroID {
+			return id, true
+		}
+	}
+	return "", false
 }
 
 // discoverIsland records island as discovered, keeping s.Islands sorted.
@@ -83,7 +140,8 @@ func DolphinDestinations(s *State, c *content.Content, cfg config.Config) []stri
 	return out
 }
 
-// travel takes the dolphin from a crique to the crique of island (research §8).
+// travel takes the dolphin from a crique to the crique of island (research §8). The refusals are guesses: no trip was
+// tried on the retro (Namoha before its quest, an island not known yet, too few poissons).
 func travel(s *State, c *content.Content, cfg config.Config, island string, res *Result) error {
 	tr := cfg.Travel
 	switch {
@@ -98,7 +156,7 @@ func travel(s *State, c *content.Content, cfg config.Config, island string, res 
 	case !canReach(s, c, cfg, island):
 		return refuse("Le dauphin ne peut pas vous emmener sur cette île.")
 	case s.Inventory[FishResource] < tr.Fish:
-		return refuse("Il vous faut %d %s pour le dauphin.", tr.Fish, Name(c, FishResource))
+		return refuse("Il vous faut %d poissons pour le dauphin.", tr.Fish)
 	case s.Vitals[content.Energie] < tr.Energy:
 		return refuse("Vous n'avez pas assez d'énergie.")
 	}

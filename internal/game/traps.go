@@ -5,6 +5,7 @@ import (
 	"log"
 	"math"
 	"slices"
+	"strings"
 	"time"
 
 	"km650/internal/config"
@@ -48,6 +49,57 @@ func trapIndex(s *State, act content.Action) int {
 		}
 	}
 	return -1
+}
+
+// TrapPlacement is the placing of one owned trap: an action of #actions-environnement like the others, one per item,
+// as the retro gives each choice its own a#id (« Voyager vers Inaho », « ... Karaho »). guess: no placing was seen on
+// the retro; the label is the action's (wiki:Actions) when the player owns a single trap of the family, followed by
+// the trap's name in parentheses when he owns several.
+type TrapPlacement struct {
+	Item   string
+	Action content.Action // ID is the trap_place action
+}
+
+// TrapRetroID is the a#id of placing act.Items[i]: the action's own id for the first item, then (guess)
+// 10000 + 10 x id + i, above every other range of ids (content validation keeps i < 10).
+func TrapRetroID(act content.Action, i int) int {
+	if i == 0 {
+		return act.RetroID
+	}
+	return 10000 + 10*act.RetroID + i
+}
+
+// TrapPlacements lists the placings of act for the traps the player owns, in the action's order.
+func TrapPlacements(s *State, c *content.Content, act content.Action) []TrapPlacement {
+	owned := TrapChoices(s, act)
+	var out []TrapPlacement
+	for i, id := range act.Items {
+		if !slices.Contains(owned, id) {
+			continue
+		}
+		a := act
+		a.RetroID = TrapRetroID(act, i)
+		if len(owned) > 1 {
+			a.Name = fmt.Sprintf("%s (%s)", act.Name, strings.ToLower(Name(c, id)))
+		}
+		out = append(out, TrapPlacement{Item: id, Action: a})
+	}
+	return out
+}
+
+// TrapPlacementByRetroID maps the a#id of a placing to its action and item.
+func TrapPlacementByRetroID(c *content.Content, retroID int) (action, item string, ok bool) {
+	for _, a := range c.Actions {
+		if a.Kind != "trap_place" {
+			continue
+		}
+		for i, id := range a.Items {
+			if TrapRetroID(a, i) == retroID {
+				return a.ID, id, true
+			}
+		}
+	}
+	return "", "", false
 }
 
 // TrapChoices lists the owned items act can place, in the action's order.

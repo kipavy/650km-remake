@@ -114,3 +114,8 @@
   resource: tissu
   qty: 5
   text: "5 unités de tissu"
+- id: travel_fish
+  ref: "joueur autonome, Shaolan I-9 « Repère des dauphins », 2026-12-01 (« Voyager vers Inaho (-300 poissons) »)"
+  kind: config
+  key: travel.fish
+  expected: "300"

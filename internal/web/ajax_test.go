@@ -403,13 +403,18 @@ func readFixture2(t *testing.T, name string) string {
 	return string(b)
 }
 
-// TestChoixPost: the dolphin and the trap need a choice, so they have a small POST form instead of an a#id.
-func TestAjaxRefusesChoiceActions(t *testing.T) {
-	e := newEnv(t, "../../assets")
+// TestAjaxDolphinOffTheCrique: a trip id sent from another cell is refused, nothing changes.
+func TestAjaxDolphinOffTheCrique(t *testing.T) {
+	e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, addCriques, WithRNG(maxRNG{}))
 	c := e.player(t)
-	r := e.ajaxID(t, c, strconv.Itoa(content.BuiltinRetroIDMin))
-	if !r.Err() || !strings.Contains(r.Text(), "Choisissez") {
-		t.Errorf("dolphin by id: %q", r.Text())
+	e.setState(t, func(s *game.State) { s.Inventory[game.FishResource] = 400 })
+	before := e.state(t).Pos
+	r := e.ajaxID(t, c, "144") // Mokona
+	if !r.Err() || !strings.Contains(html.UnescapeString(r.Text()), "Cette action n'est pas possible ici.") {
+		t.Errorf("trip off the crique: %q", r.Text())
+	}
+	if s := e.state(t); s.Pos != before || s.Inventory[game.FishResource] != 400 {
+		t.Errorf("state changed: %+v, poissons %d", s.Pos, s.Inventory[game.FishResource])
 	}
 }
 
@@ -510,39 +515,40 @@ func TestNapMessage(t *testing.T) {
 	}
 }
 
-// TestAjaxRefreshesChoices: #actions-choix is in block 13, so it follows the player: after a move onto a crique the
-// answer has the dolphin form, and it disappears when the player leaves.
-func TestAjaxRefreshesChoices(t *testing.T) {
+// TestAjaxRefreshesTrips: the trips are a#ids of #actions-environnement (block 12), so they follow the player: after a
+// move onto a crique the answer lists them, and they disappear when the player leaves.
+func TestAjaxRefreshesTrips(t *testing.T) {
 	e := newEnvWith(t, "../../assets", "../content/testdata/mini", nil, addCriques, WithRNG(maxRNG{}))
 	c := e.player(t)
 	e.setState(t, func(s *game.State) {
 		s.Pos = game.Pos{Island: "test", Row: 0, Col: 0}
-		s.Inventory[game.FishResource] = 200
+		s.Inventory[game.FishResource] = 400
 	})
 	r := e.act(t, c, "se_deplacer", "se") // B2 is the crique
-	if !strings.Contains(r.Blocks[13], `action="/jeu/action_choix.html"`) || !strings.Contains(r.Blocks[13], `<option value="mokona">`) {
-		t.Errorf("block 13 lacks the dolphin form: %q", r.Blocks[13])
+	if !strings.Contains(r.Blocks[12], `<a id="144" href="#">`) || !strings.Contains(r.Blocks[12], `alt="Voyager vers Mokona (-300 poissons)"`) {
+		t.Errorf("block 12 lacks the trip to Mokona: %q", r.Blocks[12])
 	}
-	if strings.Contains(r.Blocks[12], "1990") {
-		t.Error("the dolphin is an a#id")
+	if strings.Contains(r.Blocks[13], "<form") || strings.Contains(r.Blocks[13], "<select") {
+		t.Errorf("block 13 still has a choice form: %q", r.Blocks[13])
 	}
 	r = e.act(t, c, "se_deplacer", "se")
-	if strings.Contains(r.Blocks[13], "action_choix") {
-		t.Error("the dolphin form stays after leaving the crique")
-	}
-	// no known island to go to: the dolphin is not shown at all
-	e.setState(t, func(s *game.State) { s.Pos = game.Pos{Island: "test", Row: 1, Col: 1}; s.Islands = nil })
-	e.h.(*server).cfg.Travel.KnownIslands = nil
-	if body := e.get(t, c, "/jeu/jouer.html"); strings.Contains(body, "action_choix") || strings.Contains(body, "1990") {
-		t.Error("dolphin shown without a destination")
+	if strings.Contains(r.Blocks[12], "Voyager vers") {
+		t.Error("the trips stay after leaving the crique")
 	}
 }
 
-// TestChoixRefusedFlash: a refused POST action_choix shows its error once, then the flash cookie is cleared.
-func TestChoixRefusedFlash(t *testing.T) {
+// TestPostRefusedFlash: a refused POST of jouer.html (form#seNourrir) shows its error once, then the flash cookie is cleared.
+func TestPostRefusedFlash(t *testing.T) {
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
-	f := e.post(t, c, url.Values{"_csrf": {e.csrf(t, c)}, "action": {game.ActionDolphin}, "ile": {"nulle_part"}})
+	post := e.do(t, "POST", "/jeu/se_nourrir.html", url.Values{"_csrf": {e.csrf(t, c)}, "coquillages": {"999"}, "fruits": {""}, "poissons": {""}, "viandes": {""}}, c)
+	f := flashCookie(post)
+	if post.Code != http.StatusSeeOther || f == nil {
+		t.Fatalf("status %d, flash %v", post.Code, f)
+	}
+	if !f.HttpOnly || f.SameSite != http.SameSiteLaxMode || f.Path != "/jeu/" {
+		t.Errorf("flash cookie attributes: %+v", f)
+	}
 	rec := e.do(t, "GET", "/jeu/jouer.html", nil, c, f)
 	if !strings.Contains(rec.Body.String(), `id="message-erreur"`) {
 		t.Error("refusal not shown")

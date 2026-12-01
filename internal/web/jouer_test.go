@@ -6,6 +6,7 @@ import (
 	"net/url"
 	"os"
 	"regexp"
+	"sort"
 	"strconv"
 	"strings"
 	"testing"
@@ -145,11 +146,16 @@ func TestJouerActionLinks(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	var wantIDs []int
+	var want []content.Action
 	for _, a := range game.Available(st, data, config.Default(), fixedNow) {
-		if a.Kind != "move" && !a.CampOnly && a.Kind != "nap" && a.Kind != "trap_place" && a.ID != game.ActionDolphin { // camp actions: campement.html; choices: forms
-			wantIDs = append(wantIDs, a.RetroID)
+		if a.Kind != "move" && !a.CampOnly && a.Kind != "nap" && a.Kind != "trap_place" { // camp actions: campement.html; traps: none owned
+			want = append(want, a)
 		}
+	}
+	sort.SliceStable(want, func(i, j int) bool { return actionSortKey(want[i].Name) < actionSortKey(want[j].Name) }) // by name, as the retro
+	var wantIDs []int
+	for _, a := range want {
+		wantIDs = append(wantIDs, a.RetroID)
 	}
 	body := e.get(t, c, "/jeu/jouer.html")
 	links := regexp.MustCompile(`<div class="action-icone"><a id="(\d+)" href="#">`).FindAllStringSubmatch(body, -1)

@@ -221,7 +221,7 @@ func TestHuntDefaultsAndLoad(t *testing.T) {
 
 func TestTravelAndBooksDefaults(t *testing.T) {
 	d := Default()
-	want := TravelConfig{KnownIslands: []string{"shaolan", "mokona", "inaho", "karaho", "melanah"}, Fish: 150, Energy: 5}
+	want := TravelConfig{KnownIslands: []string{"shaolan", "mokona", "inaho", "karaho", "melanah"}, Fish: 300, Energy: 5}
 	if !reflect.DeepEqual(d.Travel, want) {
 		t.Errorf("Travel = %+v, want %+v", d.Travel, want)
 	}

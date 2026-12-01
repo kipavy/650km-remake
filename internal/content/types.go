@@ -105,7 +105,8 @@ type Action struct {
 // MoveRetroIDs are the retro ids of the 8 move arrows (a#d36..a#d43 of jouer.html, [J]jouer.html:603-613), by direction.
 var MoveRetroIDs = map[string]int{"no": 36, "n": 37, "ne": 38, "e": 39, "o": 40, "so": 41, "s": 42, "se": 43}
 
-// The built-in actions (dolphin trip, coma exit) are not in the data files; their guessed retro ids come from this range.
+// The built-in actions (coma exit, move, the trip back to Shaolan) are not in the data files; their guessed retro ids
+// come from this range. The other dolphin trips have their retro ids (game.dolphinTrips).
 const BuiltinRetroIDMin, BuiltinRetroIDMax = 1990, 1999
 
 type Item struct {

@@ -96,11 +96,14 @@ func (s *server) resolveAction(raw string) (in game.Input, msg string) {
 	if dir, ok := moveDirByID[id]; ok {
 		return game.Input{Action: "se_deplacer", Dir: dir}, ""
 	}
-	switch id {
-	case content.BuiltinRetroIDMin:
-		return in, "Choisissez l'île de destination." // the dolphin needs a choice: form of #actions-choix
-	case content.BuiltinRetroIDMin + 1:
+	if id == content.BuiltinRetroIDMin+1 {
 		return game.Input{Action: game.ActionComaExit}, ""
+	}
+	if island, ok := game.DolphinTripByRetroID(id); ok { // « Voyager vers <Île> »: one a#id per island
+		return game.Input{Action: game.ActionDolphin, Island: island}, ""
+	}
+	if aid, item, ok := game.TrapPlacementByRetroID(s.content, id); ok { // one a#id per trap to place
+		return game.Input{Action: aid, Item: item}, ""
 	}
 	for _, a := range s.content.Actions {
 		if a.RetroID == id && a.Kind != "move" {

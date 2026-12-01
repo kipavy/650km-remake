@@ -153,7 +153,7 @@ Remake (`jouer.tmpl`) :
 | Bouton « ? » (`.icone-interrogation`) avec `alert()` explicatif par jauge (`:671, 696, 721, 746`) | `title` seulement | Ajouter (textes au §1.4). |
 | `#maladie` dans `#stats-joueur` (`:752-754`) | `#maladie` dans `#resultat` (l. 49) | Déplacer. |
 | `#inventaire-joueur` (positions absolues, sprite `equipement.gif`) | `#equipement` (grille 3×3, glue CSS l. 35-44, `bg-attaque-52.gif`) | Reprendre le balisage `#inventaire-*`. |
-| `#actions` : `#actions-environnement` + `#actions-objet`, liens `a#<id>` | `<form>` POST par action, `<button>` (l. 44) ; `<select>` pour l'île (dauphin) et le piège | Voir 1.6. Les choix île/piège n'ont pas d'équivalent visible ici (à capturer). |
+| `#actions` : `#actions-environnement` + `#actions-objet`, liens `a#<id>` | `<form>` POST par action, `<button>` (l. 44) ; `<select>` pour l'île (dauphin) et le piège | Voir 1.6. Capturé le 2026-12-01 (Shaolan I-9) : pas de choix, une action a#id par île (« Voyager vers Inaho (-300 poissons) », a#143) ; le remake fait de même pour l'île et, par analogie (`guess`), pour chaque piège possédé. |
 | `#resultat > fieldset > #loading + #bloc-resultat-message` | `#resultat` direct (flash, combat, coma, maladie, journal) | Reprendre le fieldset et les ids. |
 | `#objectifs` : légende « Niveau 0 - Objectifs restants », **pas** de lien Actualiser (rafraîchi automatiquement depuis le 8 nov. 2026, `ajax.js:68-75`) | « > Actualiser » (l. 55) | Retirer le lien, ou garder `#refreshObjectif`. |
 | Objectif « possession » : image 60×60 sans nombre ; objectif « ressource » : image 45×45 + nombre restant (`:884-905`) | image 40×40 + reste ou `ok.png` | Tailles 60/45. |

@@ -229,7 +229,7 @@ var retroIDs = map[string]retroID{
 	"boire_de_l_eau_d_un_cactus":                    {1002, "guess"},
 	"boire_de_l_eau_de_source":                      {1003, "guess"},
 	"boire_de_l_eau_fraiche":                        {1004, "guess"},
-	"boire_de_l_eau_salee":                          {1005, "guess"},
+	"boire_de_l_eau_salee":                          {63, "retro"}, // a#63 "Boire de l'eau salée", plage et repère des dauphins (joueur/pages 2026-12-01)
 	"ceuillir_des_fruits":                           {8, "retro"},  // a#8 "Cueillir des fruits"
 	"chasser":                                       {18, "retro"}, // [J]jouer.html a#18 / joueur/pages apres-0ac088b87d
 	"chasser_un_animal_marin":                       {1006, "guess"},
@@ -246,10 +246,10 @@ var retroIDs = map[string]retroID{
 	"poser_un_piege_a_loup":                         {1016, "guess"},
 	"poser_votre_panier_de_crabes":                  {1017, "guess"},
 	"prendre_une_douche":                            {1018, "guess"},
-	"ramasser_des_coquillages":                      {1019, "guess"},
+	"ramasser_des_coquillages":                      {5, "retro"}, // a#5, plage et repère des dauphins (joueur/pages 2026-12-01)
 	"ramasser_des_crustaces":                        {1020, "guess"},
 	"ramasser_des_feuilles":                         {3, "retro"}, // a#3
-	"ramasser_des_galets":                           {1021, "guess"},
+	"ramasser_des_galets":                           {9, "retro"}, // a#9, plage et repère des dauphins (joueur/pages 2026-12-01)
 	"ramasser_des_oeufs":                            {1022, "guess"},
 	"ramasser_des_ossements":                        {25, "retro"}, // a#25
 	"ramasser_des_pierres":                          {1023, "guess"},
@@ -270,7 +270,7 @@ var retroIDs = map[string]retroID{
 	"relever_un_piege_a_loup":                       {1033, "guess"},
 	"se_baigner_en_eau_vive":                        {1034, "guess"},
 	"se_deplacer":                                   {1035, "guess"},
-	"se_laver":                                      {1036, "guess"},
+	"se_laver":                                      {12, "retro"}, // a#12 "Se baigner" (retroActionNames), plage et repère des dauphins (joueur/pages 2026-12-01)
 	"verifier_le_contenu_de_votre_fosse_a_ours":     {1037, "guess"},
 	"verifier_le_contenu_de_votre_panier_de_crabes": {1038, "guess"},
 }

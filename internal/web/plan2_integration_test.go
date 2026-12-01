@@ -1,8 +1,8 @@
 package web
 
 import (
+	"fmt"
 	"net/http"
-	"net/url"
 	"slices"
 	"sort"
 	"strconv"
@@ -102,19 +102,8 @@ func TestRealDataPlan2(t *testing.T) {
 	if rec := e.do(t, "GET", "/jeu/jouer.html", nil, ck); rec.Code != http.StatusOK {
 		t.Fatalf("first visit: status %d", rec.Code)
 	}
-	tok := e.csrf(t, ck)
-	post := func(path, page string, form url.Values) (flash, *http.Cookie) {
-		t.Helper()
-		form.Set("_csrf", tok)
-		fc := e.postTo(t, ck, path, page, form)
-		f, _ := decodeFlash(fc.Value)
-		if f.Error {
-			t.Fatalf("%s %v refused: %v", path, form, f.Messages)
-		}
-		return f, fc
-	}
-	// act runs an action through GET /jeu/action.html (ajax.js); choice holds the island or trap, which only the small
-	// POST form /jeu/action_choix.html can send.
+	// act runs an action through GET /jeu/action.html (ajax.js); choice holds the island or trap, each with its own
+	// a#id (« Voyager vers <Île> », one placing per trap).
 	act := func(slug string, choice ...string) ajaxResp {
 		t.Helper()
 		if len(choice) == 0 {
@@ -124,14 +113,29 @@ func TestRealDataPlan2(t *testing.T) {
 			}
 			return r
 		}
-		form := url.Values{"action": {slug}}
+		st := e.state(t)
+		id := 0
 		if slug == game.ActionDolphin {
-			form.Set("ile", choice[0])
+			for _, tr := range game.DolphinTrips(st, c, cfg) {
+				if tr.Island == choice[0] {
+					id = tr.Action.RetroID
+				}
+			}
 		} else {
-			form.Set("objet", choice[0])
+			for _, p := range game.TrapPlacements(st, c, c.Actions[slug]) {
+				if p.Item == choice[0] {
+					id = p.Action.RetroID
+				}
+			}
 		}
-		post("/jeu/action_choix.html", "/jeu/jouer.html", form)
-		return ajaxResp{}
+		if id == 0 {
+			t.Fatalf("%s %s not offered", slug, choice[0])
+		}
+		r := e.ajaxID(t, ck, strconv.Itoa(id))
+		if r.Err() || len(r.Blocks) < 2 {
+			t.Fatalf("%s %s refused: %q", slug, choice[0], r.Text())
+		}
+		return r
 	}
 
 	// 1. Sachet de thé (starting gift): +30 % énergie.
@@ -197,8 +201,8 @@ func TestRealDataPlan2(t *testing.T) {
 
 	// 3. Collet: place it, see it, collect it an hour later.
 	e.setState(t, func(s *game.State) { s.Inventory["collet"] = 1 })
-	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), `<option value="collet">Collet</option>`) {
-		t.Error("collet not offered in the trap select")
+	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), `<a id="`+strconv.Itoa(c.Actions["poser_un_piege"].RetroID)+`" href="#"><img title="" onMouseOver="affiche('','Poser un collet')"`) {
+		t.Error("collet not offered as an a#id")
 	}
 	act("poser_un_piege", "collet")
 	if !strings.Contains(e.get(t, ck, "/jeu/jouer.html"), "Piège posé ici : Collet (10 relève(s), prochaine relève à") {
@@ -223,22 +227,22 @@ func TestRealDataPlan2(t *testing.T) {
 	}
 	e.setState(t, func(s *game.State) {
 		s.Pos = crique
-		s.Inventory[game.FishResource] = 150
+		s.Inventory[game.FishResource] = cfg.Travel.Fish + 10
 		s.Vitals[content.Energie] = 100
 	})
 	body = e.get(t, ck, "/jeu/jouer.html")
 	var dest string
 	for _, id := range cfg.Travel.KnownIslands {
-		if id != start.Island && strings.Contains(body, `<option value="`+id+`">`) {
+		if id != start.Island && strings.Contains(body, fmt.Sprintf("Voyager vers %s (-%d poissons)", c.Islands[id].Name, cfg.Travel.Fish)) {
 			dest = id
 			break
 		}
 	}
-	if dest == "" || !strings.Contains(body, `value="partir_en_dauphin"`) {
+	if dest == "" {
 		t.Fatal("no dolphin to a known island on the crique")
 	}
 	act(game.ActionDolphin, dest)
-	if s := e.state(t); s.Pos.Island != dest || s.Inventory[game.FishResource] != 150-cfg.Travel.Fish || !slices.Contains(s.Islands, dest) {
+	if s := e.state(t); s.Pos.Island != dest || s.Inventory[game.FishResource] != 10 || !slices.Contains(s.Islands, dest) {
 		t.Fatalf("after the dolphin: %+v, poissons %d, islands %v", s.Pos, s.Inventory[game.FishResource], s.Islands)
 	}
 	if body := e.get(t, ck, "/jeu/jouer.html"); !strings.Contains(body, `<span id="info-joueur-nom-ile">`+c.Islands[dest].Name+`</span>`) {

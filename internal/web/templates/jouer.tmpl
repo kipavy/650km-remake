@@ -5,8 +5,7 @@
   de passage de niveau). Ce qui n'est pas dans une capture est marqué « guess ».
   Les liens d'action a#<id> href="#" et les flèches a#d36..d43 sont ceux de ajax.js, qui appelle GET /jeu/action.html?id=
   (route GET de internal/web/ajax.go). Les blocs que ajax.js remplace sont dans blocs_jeu.tmpl, communs à la page et aux
-  réponses AJAX. Les actions à choix (dauphin, pose de piège) ne passent pas par un a#id : petit formulaire POST dédié (guess), dans
-  #actions-objet (bloc_actions_obj).
+  réponses AJAX. Le voyage en dauphin et la pose de piège sont des a#id comme les autres, un par île ou par piège.
 */}}{{define "content"}}
 <div id="jouer-top">
     <div id="deplacer-stats-maladie">

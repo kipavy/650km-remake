@@ -381,7 +381,7 @@ Date : 2026-11-27. Cible : fin de V2 (ce que reproduit 650km rétro, ouverture l
 - **Cases maritimes par île** : Shaolan 14, Mokona 10, Inaho 17, Karaho 6, Melanah 8 (`forum:46409`).
 - **Inter-îles** : depuis mars 2008, la **crique sauvage** (une case par île : Shaolan I9, Mokona B2, Inaho G2, Karaho F1, Melanah I5, Namoha H3 ; `wiki:Terrains`).
   - Un dauphin emmène vers n'importe quelle île connue, directement.
-  - « Chaque voyage vous coûtera 150 unités de poissons » (sûr, `forum:46409`).
+  - « Chaque voyage vous coûtera 150 unités de poissons » (`forum:46409`, 2008). Le rétro affiche 300 : « Voyager vers Inaho (-300 poissons) » (joueur autonome, Shaolan I-9, 2026-12-01), retenu.
   - La « ronde des îles » a été supprimée.
 - **Namoha** : accessible après la quête « Mon rêve était trop beau » (21/03/2008), puis librement par la crique (`wiki:Namoha`, `forum:46409`).
 - **Nowel** : île d'événement (décembre). On y va par l'action « S'envoler pour l'île de Nowel », pas par le dauphin (`wiki:Nowel`).
@@ -390,13 +390,13 @@ Date : 2026-11-27. Cible : fin de V2 (ce que reproduit 650km rétro, ouverture l
 
 ### Recommandation pour le remake
 
-- Action « Partir en dauphin » sur la crique : choix de l'île parmi les îles découvertes ; coût 150 poissons ; `guess` 5 % d'énergie.
+- Sur la crique, une action par île de destination, comme le rétro (2026-12-01) : « Voyager vers <Île> (-300 poissons) », a#143 Inaho, a#144 Mokona, a#145 Melanah, a#146 Karaho, a#161 Namoha, listées par nom. Namoha est listée même sans la quête ; le refus (quête, île inconnue, poissons) est `guess`. `guess` 5 % d'énergie.
 - Namoha : drapeau de quête. Nowel : activé par configuration (événement).
 
 ### À observer demain
 
-- Coût affiché du dauphin (poissons et énergie ?).
-- Liste des îles proposées à un nouveau joueur.
+- Coût affiché du dauphin : 300 poissons (vu le 2026-12-01) ; énergie non observée.
+- Liste des îles proposées à un nouveau joueur : les 5 autres îles, Namoha comprise (vu le 2026-12-01).
 - « Bateau » : existe-t-il un objet ou une action ?
 
 ---

@@ -172,12 +172,9 @@ type actionView struct {
 	ID, Name, Image string
 	RetroID         int // a#<RetroID>, action.html?id=<RetroID>
 	Energy          int
-	Islands         []islandOption // dolphin destinations
-	Items           []islandOption // owned traps the action can place
-	Choice          bool           // needs a choice (island, trap): listed in #actions-choix, not as an a#id
 }
 
-// islandOption is an option of a select (dolphin island, trap item).
+// islandOption is an option of a select (admin correction of a player's island).
 type islandOption struct{ ID, Name string }
 
 // foodField is one of the 4 fields of form#seNourrir, with the stock above it.
@@ -217,7 +214,6 @@ type jeuData struct {
 	Slots           map[string]*slotView // by retro name: tete, arme, torse, bouclier, main-droite, jambes, main-gauche, bottes
 	Actions         []actionView
 	CampActions     []actionView // the camp actions, listed on campement.html
-	Choices         []actionView // actions with a choice, posted to /jeu/action_choix.html (guess)
 	Gain            *gainView    // the single resource of a gathering, shown like the retro ("Vous récupérez N unités de X")
 	Traps           []string     // traps placed on the player's cell
 	Food            [4]foodField
@@ -360,39 +356,27 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 		}
 		d.Traps = append(d.Traps, fmt.Sprintf("Piège posé ici : %s (%d relève(s), %s)", s.name(tr.Item), tr.Uses, next))
 	}
-	for _, a := range game.Available(st, c, s.cfg, now) {
-		if a.Kind == "move" {
-			d.MoveID = a.ID
-			continue
-		}
-		// guess : the retro lists camp objects (hammock...) apart, in #actions-objet
-		av := actionView{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy, RetroID: a.RetroID}
-		if a.ID == game.ActionDolphin {
-			for _, id := range game.DolphinDestinations(st, c, s.cfg) {
-				av.Islands = append(av.Islands, islandOption{ID: id, Name: c.Islands[id].Name})
-			}
-			if len(av.Islands) == 0 {
-				continue // no known island to go to: not shown
-			}
-		}
-		if a.Kind == "trap_place" {
-			for _, id := range game.TrapChoices(st, a) {
-				av.Items = append(av.Items, islandOption{ID: id, Name: s.name(id)})
-			}
-			if len(av.Items) == 0 {
-				continue // no trap owned: not shown
-			}
-		}
-		if a.CampOnly || a.Kind == "nap" {
-			d.CampActions = append(d.CampActions, av) // listed on campement.html (actionner.html), not on jouer.html
-			continue
-		}
-		av.Choice = len(av.Islands) > 0 || len(av.Items) > 0
-		if av.Choice {
-			d.Choices = append(d.Choices, av)
-		}
-		d.Actions = append(d.Actions, av)
+	view := func(a content.Action) actionView {
+		return actionView{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy, RetroID: a.RetroID}
 	}
+	for _, a := range game.Available(st, c, s.cfg, now) {
+		switch {
+		case a.Kind == "move":
+			d.MoveID = a.ID
+		case a.CampOnly || a.Kind == "nap":
+			d.CampActions = append(d.CampActions, view(a)) // listed on campement.html (actionner.html), not on jouer.html
+		case a.Kind == "trap_place": // one a#id per owned trap, none without (guess: unseen on the retro)
+			for _, p := range game.TrapPlacements(st, c, a) {
+				d.Actions = append(d.Actions, view(p.Action))
+			}
+		default:
+			d.Actions = append(d.Actions, view(a))
+		}
+	}
+	for _, tr := range game.DolphinTrips(st, c, s.cfg) { // one a#id per island, as the retro
+		d.Actions = append(d.Actions, view(tr.Action))
+	}
+	sortActions(d.Actions)
 
 	for _, m := range moveDirs {
 		d.Moves = append(d.Moves, moveView{Dir: m.dir, Name: m.name})
@@ -502,75 +486,6 @@ func (s *server) nouveau(w http.ResponseWriter, r *http.Request, uid int64) {
 }
 
 const badRequest = "Requête invalide."
-
-// parseInput reads action, dir, ile (dolphin only), objet (trap to place) and eat[<id>] from the body; any other field is refused.
-func parseInput(form url.Values) (game.Input, string) {
-	var in game.Input
-	hasIsland := false
-	hasItem := false
-	for k, vs := range form {
-		if len(vs) != 1 {
-			return in, badRequest
-		}
-		v := strings.TrimSpace(vs[0])
-		switch {
-		case k == "_csrf":
-		case k == "action":
-			in.Action = v
-		case k == "dir":
-			in.Dir = v
-		case k == "ile":
-			in.Island, hasIsland = v, true
-		case k == "objet":
-			in.Item, hasItem = v, true
-		case strings.HasPrefix(k, "eat[") && strings.HasSuffix(k, "]") && len(k) > 5:
-			if v == "" {
-				continue
-			}
-			q, err := strconv.Atoi(v)
-			if err != nil {
-				return in, "Quantité invalide."
-			}
-			if q == 0 {
-				continue
-			}
-			if in.Eat == nil {
-				in.Eat = map[string]int{}
-			}
-			in.Eat[k[4:len(k)-1]] = q
-		default:
-			return in, badRequest
-		}
-	}
-	switch {
-	case in.Action == "":
-		return in, "Aucune action choisie."
-	case len(in.Eat) > 0 && in.Action != game.ActionEat:
-		return in, badRequest
-	case hasIsland && in.Action != game.ActionDolphin:
-		return in, badRequest
-	case hasItem && (in.Action == game.ActionEat || in.Action == game.ActionDolphin || in.Action == game.ActionComaExit):
-		return in, badRequest
-	}
-	return in, ""
-}
-
-// choixPost is the small POST form of the actions that need a choice (island of the dolphin, trap to place), which
-// ajax.js cannot send (it only knows the id). guess: the retro captures show no such choice.
-func (s *server) choixPost() http.HandlerFunc {
-	return s.postHandler("/jeu/jouer.html", func(form url.Values) (mutation, string) {
-		in, bad := parseInput(form)
-		if bad != "" {
-			return nil, bad
-		}
-		if a, ok := s.content.Actions[in.Action]; in.Action != game.ActionDolphin && (!ok || a.Kind != "trap_place") {
-			return nil, badRequest
-		}
-		return func(st *game.State) (game.Result, error) {
-			return game.Do(st, s.content, s.cfg, s.rng, in, s.now())
-		}, ""
-	})
-}
 
 // seNourrirPost is form#seNourrir of jouer.html ([J]jouer.html:914-969): the 4 fields coquillages, fruits, poissons
 // and viandes are always sent, empty for 0. The result reads like the retro one (joueur/log.jsonl: « Vos
@@ -694,3 +609,16 @@ func vitalName(v content.Vital) (string, string) {
 	}
 	return string(v), ""
 }
+
+// sortActions orders #actions-environnement as the retro: by name, without regard to case or accents (joueur autonome,
+// 2026-12-01, every terrain seen: « Boire de l'eau salée », « Ramasser des coquillages », « Ramasser des galets »,
+// « Se baigner », then « Voyager vers Inaho », « ... Karaho », « ... Melanah » ; « Ramasser des pierres », « Récolter des
+// champignons », « Recueillir des racines » on a colline ; Haka and quest actions in their place among them).
+func sortActions(as []actionView) {
+	sort.SliceStable(as, func(i, j int) bool { return actionSortKey(as[i].Name) < actionSortKey(as[j].Name) })
+}
+
+var actionAccents = strings.NewReplacer("à", "a", "â", "a", "ä", "a", "ç", "c", "é", "e", "è", "e", "ê", "e", "ë", "e",
+	"î", "i", "ï", "i", "ô", "o", "ö", "o", "ù", "u", "û", "u", "ü", "u", "œ", "oe", "æ", "ae")
+
+func actionSortKey(name string) string { return actionAccents.Replace(strings.ToLower(name)) }

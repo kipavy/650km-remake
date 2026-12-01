@@ -158,7 +158,8 @@ type TravelConfig struct {
 	KnownIslands []string
 	// NamohaOpen unlocks Namoha (normally after the quest « Mon rêve était trop beau »).
 	NamohaOpen bool
-	// Fish is the poissons paid per trip (forum:46409); Energy is a guess.
+	// Fish is the poissons paid per trip: 300 on the retro (« Voyager vers Inaho (-300 poissons) », joueur autonome,
+	// 2026-12-01 ; forum:46409 said 150 in 2008); Energy is a guess.
 	Fish   int
 	Energy int
 }
@@ -166,7 +167,7 @@ type TravelConfig struct {
 func DefaultTravel() TravelConfig {
 	return TravelConfig{
 		KnownIslands: []string{"shaolan", "mokona", "inaho", "karaho", "melanah"},
-		Fish:         150,
+		Fish:         300,
 		Energy:       5,
 	}
 }

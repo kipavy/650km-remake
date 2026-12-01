@@ -133,7 +133,7 @@ func TestSecureCookiesBehindProxy(t *testing.T) {
 		t.Fatalf("session cookie %+v", c)
 	}
 	e.do(t, "GET", "/jeu/jouer.html", nil, c)
-	if rec := e.do(t, "POST", "/jeu/action_choix.html", url.Values{"action": {"x"}}, c); flashCookie(rec) == nil || !flashCookie(rec).Secure {
+	if rec := e.do(t, "POST", "/jeu/se_nourrir.html", url.Values{"coquillages": {"1"}}, c); flashCookie(rec) == nil || !flashCookie(rec).Secure {
 		t.Errorf("flash cookie %+v", flashCookie(rec))
 	}
 	out := e.do(t, "GET", "/j_acegi_logout", nil, c)

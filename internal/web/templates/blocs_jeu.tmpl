@@ -49,20 +49,16 @@
 {{/* [J]jouer.html:841-847 */}}
 {{define "action"}}<div class="action-icone"><a id="{{.RetroID}}" href="#">{{if .Image}}<img title="" onMouseOver="affiche('','{{.Name}}')" onMouseOut="affiche('cache')" src="{{.Image}}" width="60" height="60" alt="{{.Name}}" />{{else}}{{.Name}}{{end}}</a></div>{{end}}
 
+{{/* Les voyages en dauphin et les poses de piège sont des actions comme les autres, une par île et par piège (comme
+     « Voyager vers Inaho (-300 poissons) », a#143, joueur autonome 2026-12-01), triées par nom (sortActions). */}}
 {{define "bloc_actions_env"}}
-                {{range .Actions}}{{if not .Choice}}{{template "action" .}}{{end}}{{end}}
+                {{range .Actions}}{{template "action" .}}{{end}}
             {{end}}
 
-{{/* #actions-objet : vide dans la capture. guess : il porte ce qui n'est pas un simple a#id, donc rafraîchi par l'AJAX
-     (bloc 13) : pièges posés sur la case, et les actions à choix (île du dauphin, piège à poser) en petit formulaire POST
-     vers /jeu/action_choix.html (ajax.js n'envoie que l'id ; aucune capture de ces choix). Les actions de campement ne
-     sont pas ici : le rétro les liste sur campement.html (actionner.html). */}}
+{{/* #actions-objet : vide dans la capture. guess : il porte les pièges posés sur la case, donc rafraîchi par l'AJAX
+     (bloc 13). Les actions de campement ne sont pas ici : le rétro les liste sur campement.html (actionner.html). */}}
 {{define "bloc_actions_obj"}}
                 {{range .Traps}}<p class="piege-pose" style="clear:both">{{.}}</p>{{end}}
-                {{if .Choices}}<div id="actions-choix" style="clear:both">
-                    {{range .Choices}}<form action="/jeu/action_choix.html" method="post" style="display:inline"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="action" value="{{.ID}}" />{{with .Islands}}<select name="ile" title="Île de destination">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}{{with .Items}}<select name="objet" title="Piège à poser">{{range .}}<option value="{{.ID}}">{{.Name}}</option>{{end}}</select>{{end}}<button type="submit">{{.Name}}</button></form>
-                    {{end}}
-                </div>{{end}}
             {{end}}
 
 {{/* [J]jouer.html:914-969 ; jeton CSRF et bouton « Manger » dans <noscript> : guess. Les 4 champs sont toujours là. */}}

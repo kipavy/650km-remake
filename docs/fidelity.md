@@ -6,7 +6,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 
 ## Écarts avec le rétro
 
-21 relevés, 0 écarts.
+22 relevés, 0 écarts.
 
 | id | attendu | remake | statut |
 |---|---|---|---|
@@ -31,6 +31,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | tissu_singulier | « 1 tissu » | « Vous récupérez 1 tissu » | ✓ |
 | tole_energy | 5 % | 5 % | ✓ |
 | tole_range | observé 10, 4, 2, 9 | 2–10 | ✓ |
+| travel_fish | travel.fish = 300 | travel.fish = 300 | ✓ |
 
 ## Provenance par fichier
 

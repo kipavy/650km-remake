@@ -96,7 +96,6 @@ func (s *server) routes() {
 	s.handle("GET /jeu/combat.html", s.requireUser(s.pauseGuard(http.HandlerFunc(s.combat)))) // no comaGuard: a fight can end in a coma
 	s.handle("GET /jeu/sortir_coma.html", s.requireUser(http.HandlerFunc(s.sortirComa)))
 	s.handle("GET /jeu/refresh_objectif.html", s.requireUser(http.HandlerFunc(s.refreshObjectif)))
-	s.handle("POST /jeu/action_choix.html", s.requireUser(s.choixPost()))
 	for _, def := range invPages {
 		s.handle("GET "+def.Path, s.jeuPage(s.inventairePage(def)))
 	}

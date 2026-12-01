@@ -71,7 +71,7 @@ hunt:                      # research §2
 travel:                    # dolphin from the crique sauvage (research §8)
   known_islands: [shaolan, mokona, inaho, karaho, melanah]  # reachable before being visited (Nowel never)
   namoha_open: false       # Namoha needs the quest « Mon rêve était trop beau »
-  fish: 150                # poissons per trip (forum:46409)
+  fish: 300                # poissons per trip: retro 2026-12-01, « Voyager vers Inaho (-300 poissons) » (forum:46409 said 150)
   energy: 5                # guess
 
 traps:                     # research §3

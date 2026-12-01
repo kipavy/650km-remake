@@ -214,6 +214,9 @@ func (c *Content) Validate() error {
 				v.add("actions.yaml", id, "%s action needs items and yields", a.Kind)
 			}
 		}
+		if a.Kind == "trap_place" && len(a.Items) > 10 {
+			v.add("actions.yaml", id, "trap_place action has %d items, at most 10 (one a#id each: game.TrapRetroID)", len(a.Items))
+		}
 	}
 
 	usedRetro := map[int]string{}
