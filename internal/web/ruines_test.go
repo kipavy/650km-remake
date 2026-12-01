@@ -30,7 +30,7 @@ func TestJouerRuinMode(t *testing.T) {
 	if !strings.Contains(page, `src="/wiki-img/Entrer_dans_les_ruines.gif"`) || strings.Contains(page, "deplacement-fleche-ruine") {
 		t.Fatal("outside: no entry, or ruin arrows")
 	}
-	rec := e.ajaxGet(t, c, "/jeu/action.html?id=3998", sameOrigin)
+	rec := e.ajaxGet(t, c, "/jeu/action.html?id=176", sameOrigin)
 	f := flashCookie(rec)
 	if r := parseRawr(rec); r.Raw != "\n1\n###RAWR###\ntrue\n" || f == nil {
 		t.Fatalf("entry: %q, flash %v", r.Raw, f)
@@ -59,7 +59,7 @@ func TestJouerRuinMode(t *testing.T) {
 
 func TestRuinAjaxMove(t *testing.T) {
 	e, c := ruinEnv(t)
-	e.ajaxID(t, c, "3998")
+	e.ajaxID(t, c, "176")
 	if r := e.ajaxID(t, c, "37"); r.Err() || e.state(t).Ruin.Cell != "A2" {
 		t.Fatalf("centre: %s at %s", r.Text(), e.state(t).Ruin.Cell)
 	}

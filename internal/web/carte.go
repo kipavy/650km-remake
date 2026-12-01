@@ -27,7 +27,7 @@ type miniCell struct {
 // div#position-actuelle > img ici.gif right after the current cell. #image-campement after the camp cell is a guess
 // (the capture has no camp).
 func (s *server) playerChrome(st *game.State) *playerChrome {
-	t, _ := game.TerrainAt(s.content, st.Pos)
+	t, _ := game.PlayerTerrainAt(st, s.content, st.Pos)
 	is := s.content.Islands[st.Pos.Island]
 	pc := &playerChrome{Banner: imgURL(t.Banner), Terrain: t.Name, Island: is.Name}
 	for row := 0; row < 9 && st.Ruin == nil; row++ { // no map in the ruins (wiki: Ruines, plan 4b)
@@ -71,7 +71,7 @@ func (s *server) carte(w http.ResponseWriter, r *http.Request) {
 			p := game.Pos{Island: st.Pos.Island, Row: row, Col: col}
 			cell := bigMapCell{Label: content.CellLabel(row, col), Here: p == st.Pos, Camp: st.Camp != nil && *st.Camp == p}
 			if game.IsVisited(&st, p) {
-				t, _ := game.TerrainAt(s.content, p)
+				t, _ := game.PlayerTerrainAt(&st, s.content, p)
 				cell.Name, cell.Tile = t.Name, imgURL(t.Image)
 				d.Discovered++
 			}

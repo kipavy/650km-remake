@@ -158,6 +158,16 @@ func (c *Content) Validate() error {
 				v.add(file, id, "water: %v", err)
 			}
 		}
+		for _, label := range sortedKeys(is.Under) {
+			u := is.Under[label]
+			if _, _, err := ParseCell(label); err != nil {
+				v.add(file, id, "under: %v", err)
+			}
+			if _, ok := c.Terrains[u.Terrain]; !ok {
+				v.add(file, id+" "+label, "under: unknown terrain %q", u.Terrain)
+			}
+			v.source(file, id+" "+label, u.Source)
+		}
 	}
 	if starts == 0 {
 		v.add("islands/*.yaml", "-", "no island has start: true")

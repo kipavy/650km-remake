@@ -159,6 +159,7 @@ func island(dir, name string, sheets []terrainSheet, byID map[string]terrainShee
 		}
 	}
 	applyRetroIsland(&is, byID[ruinTerrain].Cells[name], log)
+	applyUnder(&is, byID, log)
 	return is, true, nil
 }
 

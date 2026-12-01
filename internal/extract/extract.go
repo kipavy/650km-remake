@@ -27,7 +27,7 @@ type Bundle struct {
 // worldSteps are the extraction steps of the living world, each in the file of the sub-plan that owns it. They run
 // after the base content (they may add islands, terrains or animals, reconciled with the rest) and write in b.Files.
 var worldSteps = []func(dir string, b *Bundle, log *Log) error{
-	extractEvents, extractHaka, extractRuins, extractQuests, extractNowel, extractAncients,
+	extractEvents, extractHaka, extractRuins, extractQuests, extractNowel, extractAncients, extractBrothers,
 }
 
 const guessSlot = "outil"

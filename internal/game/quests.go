@@ -148,7 +148,7 @@ func questWhere(s *State, c *content.Content, w content.QuestWhere) bool {
 		return false
 	}
 	if w.Terrain != "" {
-		t, ok := terrainAt(c, s.Pos)
+		t, ok := playerTerrain(s, c, s.Pos)
 		return ok && t.ID == w.Terrain
 	}
 	return true

@@ -1,0 +1,360 @@
+brothers:
+  - id: chuck
+    name: Chuck
+    island: shaolan
+    cell: C6
+    hours:
+      - 01:00-07:30
+    any_hour: true
+    hours_source: retro
+    category: Vêtements
+    dialogue: Salut chez Chuck, je ressemble à mes frères, mais ils m'envient pour ma coupe ! les jaloux !
+    action:
+      id: negocier_avec_chuck
+      name: Négocier avec Chuck
+      retro_id: 1126
+      retro_id_source: retro
+      image: ""
+      kind: frere_negocier
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: retro
+    trades:
+      - label: 2 Ensembles en tissu > 1 Ensemble en toile
+        give:
+          calot_en_tissu: 2
+          pantalon_en_tissu: 2
+          veste_en_tissu: 2
+        get:
+          calot_en_toile: 1
+          pantalon_en_toile: 1
+          veste_en_toile: 1
+        source: wiki
+      - label: 2 Ensembles en toile > 1 Ensemble en peau argentée
+        give:
+          calot_en_toile: 2
+          pantalon_en_toile: 2
+          veste_en_toile: 2
+        get:
+          calot_argente: 1
+          pantalon_argente: 1
+          veste_argentee: 1
+        source: wiki
+      - label: 2 Ensembles en peau argentée > 1 Ensemble en cuir
+        give:
+          calot_argente: 2
+          pantalon_argente: 2
+          veste_argentee: 2
+        get:
+          calot_en_cuir: 1
+          pantalon_en_cuir: 1
+          veste_en_cuir: 1
+        source: wiki
+      - label: 2 Ensembles en cuir > 1 Ensemble en cuir tanné
+        give:
+          calot_en_cuir: 2
+          pantalon_en_cuir: 2
+          veste_en_cuir: 2
+        get:
+          calot_en_cuir_tanne: 1
+          pantalon_en_cuir_tanne: 1
+          veste_en_cuir_tanne: 1
+        source: wiki
+    source: wiki
+  - id: jack
+    name: Jack
+    island: inaho
+    cell: E5
+    hours:
+      - 10:00-16:00
+    hours_source: wiki
+    category: Artefacts de ressource
+    dialogue: Coucou, je suis Jack, je ressemble à mes frères, mais ils m'envient pour mon regard de star ! Bah c'est pas grave, ils s'y feront.
+    action:
+      id: negocier_avec_jack
+      name: Négocier avec Jack
+      retro_id: 5201
+      retro_id_source: guess
+      image: ""
+      kind: frere_negocier
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: guess
+    trades:
+      - label: 2 Balai-brosse > 1 Balai à pelouse
+        give:
+          balai_brosse: 2
+        get:
+          balai_a_pelouse: 1
+        source: wiki
+      - label: 2 Machette à bois > 1 Machette épaisse
+        give:
+          machette_a_bois: 2
+        get:
+          machette_epaisse: 1
+        source: wiki
+      - label: 2 Machette épaisse > 1 Petite scie à bois
+        give:
+          machette_epaisse: 2
+        get:
+          petite_scie_a_bois: 1
+        source: wiki
+      - label: 2 Masse > 1 Maillet en fonte
+        give:
+          masse: 2
+        get:
+          maillet_en_fonte: 1
+        source: wiki
+    source: wiki
+  - id: vince
+    name: Vince
+    island: namoha
+    cell: E6
+    hours:
+      - 03:00-04:00
+      - 11:00-12:00
+      - 19:00-20:00
+    hours_source: wiki
+    category: Armes
+    dialogue: Hola yé soui Vince, yé rechemble à mes flèles, mais ils m'envie poul mon axxent qui les fait toutes tomber ! Merci mama !
+    action:
+      id: negocier_avec_vince
+      name: Négocier avec Vince
+      retro_id: 5202
+      retro_id_source: guess
+      image: ""
+      kind: frere_negocier
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: guess
+    trades:
+      - label: 2 Sabre pirate > 1 Sabre de Rackham
+        give:
+          sabre_pirate: 2
+        get:
+          sabre_de_rackham: 1
+        source: wiki
+      - label: 20 Flèches doum-doum > 10 Flèches des anciens
+        give:
+          fleches_doum_doum: 20
+        get:
+          fleches_des_anciens: 10
+        source: wiki
+      - label: 3 Boomerang en os > 1 Boomerang en ivoire
+        give:
+          boomerang_en_os: 3
+        get:
+          boomerang_en_ivoire: 1
+        source: wiki
+      - label: 4 Arc de chasse > 1 Arc des anciens
+        give:
+          arc_de_chasse: 4
+        get:
+          arc_des_anciens: 1
+        source: wiki
+      - label: 4 Hache double rudimentaire > 1 Hache de cérémonie
+        give:
+          hache_double_rudimentaire: 4
+        get:
+          hache_de_ceremonie: 1
+        source: wiki
+      - label: 4 Javelot > 1 Epée de cérémonie
+        give:
+          javelot: 4
+        get:
+          epee_de_ceremonie: 1
+        source: wiki
+    source: wiki
+  - id: zack
+    name: Zack
+    island: karaho
+    cell: I9
+    hours:
+      - 14:00-18:00
+    hours_source: wiki
+    category: Artefacts de chasse et Artefacts de ressource
+    dialogue: Hooo, moi c'est Zack, je ressemble à mes frères, mais ils m'envient pour ma grande taille, c'est tous des nains les frèrots !
+    action:
+      id: negocier_avec_zack
+      name: Négocier avec Zack
+      retro_id: 5203
+      retro_id_source: guess
+      image: ""
+      kind: frere_negocier
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: guess
+    trades:
+      - label: 3 Casse-noisette > 1 Scalpel
+        give:
+          casse_noisette: 3
+        get:
+          scalpel: 1
+        source: wiki
+      - label: 3 Ciseaux à tôle > 1 Poste à soudure
+        give:
+          ciseaux_a_tole: 3
+        get:
+          poste_a_soudure: 1
+        source: wiki
+    source: wiki
+  - id: buck
+    name: Buck
+    island: mokona
+    cell: E2
+    hours:
+      - 08:00-12:00
+    hours_source: wiki
+    category: Vêtements
+    dialogue: Bienvenue chez Buck, je ressemble à mes frères, mais ils m'envient pour mon sourire ravageur ! c'est normal, je peux pas leur en vouloir !
+    action:
+      id: negocier_avec_buck
+      name: Négocier avec Buck
+      retro_id: 5204
+      retro_id_source: guess
+      image: ""
+      kind: frere_negocier
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: guess
+    trades:
+      - label: 2 Ensembles de pirate > 1 Ensemble de conquistador
+        give:
+          pantalon_de_pirate: 2
+          tricorne_de_pirate: 2
+          veste_de_pirate: 2
+        get:
+          armure_de_conquistador: 1
+          casque_de_conquistador: 1
+          ceinturon_de_conquistador: 1
+        source: wiki
+      - label: 2 Ensembles de conquistador > 1 Ensemble du légionnaire
+        give:
+          armure_de_conquistador: 2
+          casque_de_conquistador: 2
+          ceinturon_de_conquistador: 2
+        get:
+          casque_de_legionnaire: 1
+          ceinturon_de_legionnaire: 1
+          plastron_de_legionnaire: 1
+        source: wiki
+      - label: 3 Ensembles du légionnaire > 1 Armure en os
+        give:
+          casque_de_legionnaire: 3
+          ceinturon_de_legionnaire: 3
+          plastron_de_legionnaire: 3
+        get:
+          casque_en_os: 1
+          jambiere_en_os: 1
+          plastron_en_os: 1
+        source: wiki
+      - label: 3 Armures en os > 1 Armure en ivoire
+        give:
+          casque_en_os: 3
+          jambiere_en_os: 3
+          plastron_en_os: 3
+        get:
+          casque_en_ivoire: 1
+          jambiere_en_ivoire: 1
+          plastron_en_ivoire: 1
+        source: wiki
+    source: wiki
+  - id: mike
+    name: Mike
+    island: melanah
+    cell: G7
+    hours:
+      - 16:00-22:00
+    hours_source: wiki
+    category: Armes
+    dialogue: Salut chez Mike, je ressemble à mes frères, mails ils m'envient pour ma musculature ! tous des gringalets les frères !
+    action:
+      id: negocier_avec_mike
+      name: Négocier avec Mike
+      retro_id: 5205
+      retro_id_source: guess
+      image: ""
+      kind: frere_negocier
+      energy: 0
+      yields: ""
+      quantity: ""
+      requires: ""
+      camp_only: false
+      vital: ""
+      min: 0
+      max: 0
+      source: guess
+    trades:
+      - label: 2 Arc rudimentaire > 1 Arc de chasse
+        give:
+          arc_rudimentaire: 2
+        get:
+          arc_de_chasse: 1
+        source: wiki
+      - label: 2 Fronde > 1 Fronde de chasse
+        give:
+          fronde: 2
+        get:
+          fronde_de_chasse: 1
+        source: wiki
+      - label: 2 Hache rudimentaire > 1 Hache double rudimentaire
+        give:
+          hache_rudimentaire: 2
+        get:
+          hache_double_rudimentaire: 1
+        source: wiki
+      - label: 2 Lance > 1 Hallebarde
+        give:
+          lance: 2
+        get:
+          hallebarde: 1
+        source: wiki
+      - label: 2 Sagaie > 1 Sagaie lourde
+        give:
+          sagaie: 2
+        get:
+          sagaie_lourde: 1
+        source: wiki
+      - label: 2 Sagaie lourde > 1 Epée de cérémonie
+        give:
+          sagaie_lourde: 2
+        get:
+          epee_de_ceremonie: 1
+        source: wiki
+      - label: 20 Flèches > 10 Flèches doum-doum
+        give:
+          fleches: 20
+        get:
+          fleches_doum_doum: 10
+        source: wiki
+    source: wiki

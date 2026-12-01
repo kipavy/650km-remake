@@ -281,6 +281,7 @@ var retroIDs = map[string]retroID{
 	"plonger_dans_le_lac_souterrain": {35, "retro"},   // a#35, Grotte B-7
 	"ramasser_du_sable_a_vert":       {1256, "retro"}, // a#1256, Source C-5, F-7
 	"rechercher_du_tissu_corsair":    {76, "retro"},   // a#76, Vieille épave A-2
+	"fouiller_les_lieux":             {21, "retro"},   // a#21, Ruine (Marae huna D-8)
 }
 
 // setRetroIDs gives each action its id from retroIDs. There is no automatic numbering: an action missing from the

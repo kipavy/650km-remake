@@ -45,7 +45,7 @@ func TestJouerHasAjaxIDsInAndOutOfRuins(t *testing.T) {
 		}
 	}
 	check("outside", e.get(t, c, "/jeu/jouer.html"))
-	e.ajaxID(t, c, "3998")
+	e.ajaxID(t, c, "176")
 	if e.state(t).Ruin == nil {
 		t.Fatal("not in the ruins")
 	}
@@ -69,7 +69,7 @@ func TestRuinArrowsBound(t *testing.T) {
 	if strings.Contains(e.get(t, c, "/jeu/jouer.html"), "ruines.js") {
 		t.Error("ruines.js loaded outside the ruins")
 	}
-	e.ajaxID(t, c, "3998")
+	e.ajaxID(t, c, "176")
 	page := e.get(t, c, "/jeu/jouer.html")
 	i, j := strings.Index(page, `src="/javascript/ajax.js`), strings.Index(page, tag)
 	if j < 0 || i < 0 || j < i {
@@ -84,7 +84,7 @@ func TestRuinArrowsBound(t *testing.T) {
 // After a move in the ruins the page reloads: the arrows are those of the new cell.
 func TestRuinMoveReloadsArrows(t *testing.T) {
 	e, c := ruinEnv(t)
-	e.ajaxID(t, c, "3998")
+	e.ajaxID(t, c, "176")
 	r := e.ajaxID(t, c, "37")
 	if r.Raw != "\n1\n###RAWR###\ntrue\n" || e.state(t).Ruin.Cell != "A2" {
 		t.Fatalf("move: %q at %s", r.Raw, e.state(t).Ruin.Cell)

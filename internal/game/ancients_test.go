@@ -9,14 +9,57 @@ import (
 	"km650/internal/content"
 )
 
-// statuePlayer is a player of the real data on the statue of the Ancient of island, with the Journal des Anciens.
+// statuePlayer is a player of the real data on the statue of the Ancient of island, with the Journal des Anciens, at
+// helpLevel (« Proposer son aide » is open).
 func statuePlayer(t *testing.T, c *content.Content, cfg config.Config, island string) State {
 	t.Helper()
 	now := paris(2026, 11, 10, 12, 0)
 	s := NewState(c, cfg, Pos{Island: island}, now)
 	statue(t, c, &s, island)
 	s.Inventory = map[string]int{AddonItem: 1}
+	s.Level = helpLevel
 	return s
+}
+
+// The statue of Shaolan (C2) is hidden without the journal or below statueLevel: the cell is the jungle of the retro
+// (« Jungle (C-2) », levels 1 to 3). With the journal it is the statue, with the actions of the ruins (forum:57969 #11,
+// level 96); « Proposer son aide » waits for level 100 (purchase screen of the journal).
+func TestStatueSeenWithJournal(t *testing.T) {
+	c := loadData(t)
+	cfg := config.Default()
+	now := paris(2026, 11, 10, 12, 0)
+	sh, _ := c.Ancients.Ancient("shaolan")
+	for _, tc := range []struct {
+		level   int
+		journal bool
+		terrain string
+		help    bool
+	}{
+		{1, true, "jungle", false}, {statueLevel - 1, true, "jungle", false}, {50, false, "jungle", false},
+		{statueLevel, true, statueTerrain, false}, {96, true, statueTerrain, false}, {helpLevel, true, statueTerrain, true},
+	} {
+		s := statuePlayer(t, c, cfg, "shaolan")
+		s.Level = tc.level
+		if !tc.journal {
+			s.Inventory = map[string]int{}
+		}
+		if t2, _ := PlayerTerrainAt(&s, c, s.Pos); t2.ID != tc.terrain {
+			t.Errorf("level %d journal %v: terrain %q, want %q", tc.level, tc.journal, t2.ID, tc.terrain)
+		}
+		var ids []string
+		for _, a := range Available(&s, c, cfg, now) {
+			ids = append(ids, a.ID)
+		}
+		if got := slices.Contains(ids, sh.Help.ID); got != tc.help {
+			t.Errorf("level %d journal %v: help %v in %v", tc.level, tc.journal, got, ids)
+		}
+		if tc.terrain == statueTerrain && (!slices.Contains(ids, "chercher_des_survivants") || !slices.Contains(ids, "fouiller_les_lieux")) {
+			t.Errorf("level %d: statue actions %v", tc.level, ids)
+		}
+		if tc.terrain == "jungle" && !slices.Contains(ids, "ramasser_du_bois") {
+			t.Errorf("level %d journal %v: jungle actions %v", tc.level, tc.journal, ids)
+		}
+	}
 }
 
 func statue(t *testing.T, c *content.Content, s *State, island string) {

@@ -9,7 +9,7 @@ import (
 // WorldKindPrefixes are the action kinds of the living world (plan 4): an action whose Kind starts with one of them is
 // valid, and the game hands it to the sub-plan that owns the prefix (game.worldKinds). The events and the tickets
 // have no action of their own (Task 11 removed their empty prefixes event_ and ticket_).
-var WorldKindPrefixes = []string{"haka_", "ruin_", "quest_", "nowel_", "ancien_"}
+var WorldKindPrefixes = []string{"haka_", "ruin_", "quest_", "nowel_", "ancien_", "frere_"}
 
 // IsWorldKind reports whether kind belongs to the living world.
 func IsWorldKind(kind string) bool {
@@ -32,7 +32,7 @@ func readOptional(dir, name string, out any) error {
 // loadWorld reads the optional files of the living world, one loader per sub-plan.
 func loadWorld(dir string, c *Content) []error {
 	var errs []error
-	for _, load := range []func(string, *Content) error{loadEvents, loadHaka, loadRuins, loadQuests, loadTickets, loadNowel, loadAncients} {
+	for _, load := range []func(string, *Content) error{loadEvents, loadHaka, loadRuins, loadQuests, loadTickets, loadNowel, loadAncients, loadBrothers} {
 		if err := load(dir, c); err != nil {
 			errs = append(errs, err)
 		}
@@ -49,4 +49,5 @@ func (v *validator) validateWorld() {
 	v.validateTickets()
 	v.validateNowel()
 	v.validateAncients()
+	v.validateBrothers()
 }

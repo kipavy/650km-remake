@@ -78,7 +78,11 @@ func extractQuests(dir string, b *Bundle, log *Log) error {
 				continue
 			}
 			st.Action.RetroID, st.Action.RetroIDSource = next, "guess"
-			next++
+			next++ // also for a step seen on the retro: the guessed ids of the other steps stay
+			if r, ok := retroQuestActions[q.ID+"/"+st.ID]; ok {
+				log.Add("Valeurs observées (retro)", "%s / %s : « %s », a#%d (%s ; wiki : « %s »)", q.Name, st.ID, r.Name, r.RetroID, r.Note, st.Action.Name)
+				st.Action.Name, st.Action.RetroID, st.Action.RetroIDSource = r.Name, r.RetroID, "retro"
+			}
 			if img := st.Action.Image; img != "" && have != nil {
 				f, ok := resolveImage(have, stripFormat(strings.ReplaceAll(img, " ", "_")), st.Action.Name)
 				if !ok {

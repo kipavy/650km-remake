@@ -34,4 +34,8 @@ names:
   C4:
     name: Karakula
     source: guess
+under:
+  A1:
+    terrain: plage
+    source: guess
 source: wiki

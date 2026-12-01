@@ -34,4 +34,8 @@ names:
   D8:
     name: La crypte du Krak
     source: guess
+under:
+  H7:
+    terrain: plage
+    source: guess
 source: wiki

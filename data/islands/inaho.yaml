@@ -32,4 +32,8 @@ names:
   F3:
     name: Dédale d'Omphalos
     source: guess
+under:
+  C5:
+    terrain: desert
+    source: guess
 source: wiki

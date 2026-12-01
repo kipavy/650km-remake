@@ -121,7 +121,7 @@ func huntAction(s *State, c *content.Content, cfg config.Config, r RNG, act cont
 		res.Messages = append(res.Messages, "Vous n'avez trouvé aucun animal.")
 		return nil
 	}
-	t, _ := terrainAt(c, s.Pos)
+	t, _ := playerTerrain(s, c, s.Pos)
 	var cands []content.Animal
 	for _, id := range t.Animals {
 		if a, ok := c.Animals[id]; ok && a.Level <= s.Level && a.Marine == marine {
@@ -166,7 +166,7 @@ func moveEncounter(s *State, c *content.Content, cfg config.Config, r RNG, now t
 	if r.Float64() >= h.MoveBase+float64(Hunt(s, c))*h.MovePerHunt {
 		return
 	}
-	t, _ := terrainAt(c, s.Pos)
+	t, _ := playerTerrain(s, c, s.Pos)
 	var ids []string
 	for _, id := range t.Animals {
 		if _, ok := c.Animals[id]; ok {

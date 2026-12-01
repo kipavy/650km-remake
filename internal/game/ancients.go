@@ -19,6 +19,25 @@ const journalLevel = 11
 // statueTerrain is the terrain of the statue of an Ancient, one per island of the five.
 const statueTerrain = "statue_de_l_ancien"
 
+// statueLevel: from this level on, a player with the Journal des Anciens sees the statues (guess). The statue is seen
+// with the journal (forum:57969 #4 and #12, 2009: buyers see it on the map and stand « au pied de la statue » at level
+// 96, #11) and not without it: the retro player, levels 1 to 3 without the journal, sees « Jungle (C-2) » and the
+// jungle actions on Shaolan (joueur autonome, 2026-11-28 22:15 and 2026-12-01 11:36). The remake gives the journal to
+// every player (plan 3a), so the statue waits for the level where the journal starts to act (« Niveaux 11 à 99 »,
+// purchase screen, Achat_Addon_des_Anciens.jpg).
+const statueLevel = journalLevel
+
+// helpLevel: « Proposer son aide » and the offerings are open from this level on: « Niveau 100 : Accès aux nouvelles
+// actions de l'addon sur les cases des statues » (purchase screen); below it the statue only has the actions of the
+// ruins (forum:57969 #11, level 96: « fouillé les lieux, prendre des pierres [...] et c'est tout », #102).
+const helpLevel = 100
+
+// SeesStatue reports whether the player sees the statues of the Ancients (statueLevel); otherwise their cell shows the
+// terrain under them (content.Island.Under).
+func SeesStatue(s *State) bool {
+	return s != nil && s.Inventory[AddonItem] > 0 && s.Level >= statueLevel
+}
+
 // Offering is the offering in progress (State.Offering, at most one).
 type Offering struct {
 	Ancient string
@@ -77,23 +96,24 @@ func ancientCombatBonus(s *State, c *content.Content) (attack, defense, hunt int
 	return attack, 0, hunt
 }
 
-// statueAncient is the Ancient whose statue the player stands on.
+// statueAncient is the Ancient whose statue the player stands on and sees.
 func statueAncient(s *State, c *content.Content) (content.Ancient, bool) {
-	if id, ok := c.CellTerrain(s.Pos.Island, s.Pos.Row, s.Pos.Col); !ok || id != statueTerrain {
+	if id, ok := c.CellTerrain(s.Pos.Island, s.Pos.Row, s.Pos.Col); !ok || id != statueTerrain || !SeesStatue(s) {
 		return content.Ancient{}, false
 	}
 	return c.Ancients.OfIsland(s.Pos.Island)
 }
 
-// ancientActions are the actions of the statues and monuments on the cell: « Proposer son aide » on a statue (refused
-// while another offering is under way), « Faire une offrande » on the statue of the Ancient of the offering, « Faire une
-// prière » at the camp for each monument owned.
+// ancientActions are the actions of the statues and monuments on the cell: « Proposer son aide » on a statue from
+// helpLevel on (refused while another offering is under way), « Faire une offrande » on the statue of the Ancient of
+// the offering, « Faire une prière » at the camp for each monument owned.
 func ancientActions(s *State, c *content.Content, cfg config.Config, now time.Time) []content.Action {
 	var out []content.Action
 	if a, ok := statueAncient(s, c); ok {
-		if s.Offering != nil && s.Offering.Ancient == a.ID {
+		switch {
+		case s.Offering != nil && s.Offering.Ancient == a.ID:
 			out = append(out, a.Offer)
-		} else {
+		case s.Level >= helpLevel:
 			out = append(out, a.Help)
 		}
 	}

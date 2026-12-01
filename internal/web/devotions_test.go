@@ -23,7 +23,7 @@ func TestDevotionsPage(t *testing.T) {
 			t.Errorf("devotions.html lacks %q", want)
 		}
 	}
-	// « Proposer son aide » on the statue of Shaolan, through the AJAX route.
+	// « Proposer son aide » on the statue of Shaolan, through the AJAX route, at level 100 (purchase screen of the journal).
 	var statue game.Pos
 	for r := 0; r < 9; r++ {
 		for col := 0; col < 9; col++ {
@@ -32,7 +32,7 @@ func TestDevotionsPage(t *testing.T) {
 			}
 		}
 	}
-	e.setState(t, func(s *game.State) { s.Pos = statue; s.Inventory[game.AddonItem] = 1 })
+	e.setState(t, func(s *game.State) { s.Pos, s.Level = statue, 100; s.Inventory[game.AddonItem] = 1 })
 	sh, _ := srv.content.Ancients.Ancient("shaolan")
 	if r := e.ajaxID(t, c, strconv.Itoa(sh.Help.RetroID)); r.Err() {
 		t.Fatalf("help: %s", r.Raw)

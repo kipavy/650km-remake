@@ -122,6 +122,21 @@ func terrainAt(c *content.Content, p Pos) (content.Terrain, bool) {
 	return c.CellView(p.Island, p.Row, p.Col)
 }
 
+// PlayerTerrainAt is the terrain of p as the player s sees it: on the statue of an Ancient that s does not see
+// (SeesStatue), the terrain under it (Island.Under: « Jungle (C-2) » on Shaolan for the retro player).
+func PlayerTerrainAt(s *State, c *content.Content, p Pos) (content.Terrain, bool) {
+	return playerTerrain(s, c, p)
+}
+
+func playerTerrain(s *State, c *content.Content, p Pos) (content.Terrain, bool) {
+	if id, ok := c.CellTerrain(p.Island, p.Row, p.Col); ok && id == statueTerrain && !SeesStatue(s) {
+		if t, ok := c.UnderView(p.Island, p.Row, p.Col); ok {
+			return t, true
+		}
+	}
+	return terrainAt(c, p)
+}
+
 func moveAction(c *content.Content) content.Action {
 	if a, ok := c.Actions["se_deplacer"]; ok {
 		return a
@@ -140,7 +155,7 @@ func cellActions(s *State, c *content.Content) []content.Action {
 		}
 	}
 	camp := atCamp(s)
-	if t, ok := terrainAt(c, s.Pos); ok {
+	if t, ok := playerTerrain(s, c, s.Pos); ok {
 		for _, id := range t.Actions {
 			if a, ok := c.Actions[id]; ok && (camp || !a.CampOnly) {
 				add(a)
@@ -182,7 +197,7 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 	for _, a := range cellActions(s, c) {
 		switch a.Kind {
 		case "camp_install":
-			t, _ := terrainAt(c, s.Pos)
+			t, _ := playerTerrain(s, c, s.Pos)
 			if s.Camp != nil || !t.CampAllowed {
 				continue
 			}
@@ -454,7 +469,7 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		addVital(s, act.Vital, gain)
 		res.Messages = append(res.Messages, act.Name+".")
 	case "camp_install":
-		t, _ := terrainAt(c, s.Pos)
+		t, _ := playerTerrain(s, c, s.Pos)
 		if s.Camp != nil {
 			return refuse("Vous avez déjà un campement.")
 		}

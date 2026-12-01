@@ -620,10 +620,12 @@
     - recuperer_des_pierres_des_fondations
     - poser_un_piege
     - relever_un_piege
+    - chercher_des_survivants
     - poser_un_piege_a_loup
     - relever_un_piege_a_loup
     - creuser_votre_fosse_a_ours
     - verifier_le_contenu_de_votre_fosse_a_ours
+    - fouiller_les_lieux
   animals:
     - grizzly
     - ours_brun
@@ -687,7 +689,9 @@
   image: Statue_de_l'ancien.png
   marine: false
   camp_allowed: false
-  actions: []
+  actions:
+    - chercher_des_survivants
+    - fouiller_les_lieux
   animals: []
   source: wiki
 - id: temple_des_devs

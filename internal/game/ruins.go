@@ -30,13 +30,14 @@ func (r *RuinRun) clone() *RuinRun {
 	return &out
 }
 
-// Ruin actions that are not room actions. Their retro ids are guesses in the range of plan 4b (3000-4999); the moves
-// keep the arrows 36 (G), 37 (C) and 38 (D).
+// Ruin actions that are not room actions. The entry is a#176 on the retro (joueur autonome, Marae huna D-8, Sunday
+// 2026-11-29 00:21, absent on Tuesday 2026-12-01; same icon actions/176 on forum:42408). The exit is a guess in the
+// range of plan 4b (3000-4999); the moves keep the arrows 36 (G), 37 (C) and 38 (D).
 const (
 	RuinTerrain      = "ruine"
 	ActionRuinEnter  = "entrer_dans_les_ruines"
 	ActionRuinExit   = "sortir_des_ruines"
-	ruinEnterRetroID = 3998
+	ruinEnterRetroID = 176
 	ruinExitRetroID  = 3999
 	ruinLionsKind    = "armoire_aux_lions"
 )
@@ -46,7 +47,7 @@ var RuinDirs = map[string]string{"no": "G", "n": "C", "ne": "D"}
 
 func ruinEnterAction(cfg config.Config) content.Action {
 	return content.Action{ID: ActionRuinEnter, Name: "Entrer dans les ruines", Kind: "ruin_enter", Image: "Entrer_dans_les_ruines.gif",
-		Energy: cfg.World.Ruins.EntryEnergy, RetroID: ruinEnterRetroID, RetroIDSource: "guess", Source: "wiki"}
+		Energy: cfg.World.Ruins.EntryEnergy, RetroID: ruinEnterRetroID, RetroIDSource: "retro", Source: "wiki"}
 }
 
 var ruinExitAction = content.Action{ID: ActionRuinExit, Name: "Sortir des ruines", Kind: "ruin_exit", Image: "Sortir_des_ruines.gif",

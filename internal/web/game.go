@@ -336,7 +336,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 		d.Days = max(int(now.Sub(st.Created).Hours()/24), 0)
 	}
 	d.Disease = s.diseaseView(st)
-	d.Terrain, _ = game.TerrainAt(c, st.Pos)
+	d.Terrain, _ = game.PlayerTerrainAt(st, c, st.Pos)
 	d.TerrainTile = imgURL(d.Terrain.Image)
 
 	for _, vn := range vitalNames {

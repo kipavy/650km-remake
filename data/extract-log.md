@@ -197,6 +197,7 @@
 ## Images manquantes
 
 - action creuser_votre_fosse_a_ours : pas d'icône « Creuser votre fosse à ours » sur le wiki
+- action fouiller_les_lieux : pas d'icône « Fouiller les lieux » sur le wiki
 - action rechercher_du_tissu_corsair : pas d'icône « Rechercher du tissu corsair » sur le wiki
 - action verifier_le_contenu_de_votre_fosse_a_ours : pas d'icône « Vérifier le contenu de votre fosse à ours » sur le wiki
 - objet 1er_rouleau_de_rackham : "" absent des images archivées
@@ -216,6 +217,16 @@
 - objet petit_moulin_a_eau_rudimentaire : "" absent des images archivées
 - objet saucisson_justin_boudou : "Saucisson_'Justin_Boudou'.gif" absent des images archivées
 
+## Les six frères
+
+- Buck : a#5204 guess, heures du wiki 08:00-12:00 (non vues sur le rétro)
+- Chuck : présent à toute heure (rétro : a#1126 vu à 23h33 et 11h41, hors des heures du wiki 01:00-07:30)
+- Jack : a#5201 guess, heures du wiki 10:00-16:00 (non vues sur le rétro)
+- Mike : a#5205 guess, heures du wiki 16:00-22:00 (non vues sur le rétro)
+- Vince : a#5202 guess, heures du wiki 03:00-04:00, 11:00-12:00, 19:00-20:00 (non vues sur le rétro)
+- Zack : a#5203 guess, heures du wiki 14:00-18:00 (non vues sur le rétro)
+- négociation (guess, aucune page de résultat capturée) : le dialogue du wiki, puis le premier échange du wiki dont le joueur a les objets ; énergie 0 (guess)
+
 ## Livres
 
 - Livre du forgeron : le volume 2 est numéroté 1 sur Livres.wiki (doublon) ; renuméroté 2
@@ -232,6 +243,10 @@
 
 ## Non modélisé
 
+- Zack : échange « 2 Boussole électronique > 1 Crécelle en bois » ignoré (objet non extrait)
+- Zack : échange « 2 Croquettes pour chien > 1 Boussole électronique » ignoré (objet non extrait)
+- Zack : échange « 2 Petit appeau > 1 Croquettes pour chien » ignoré (objet non extrait)
+- Zack : échange « 4 Râteau de plage > 1 Sécateur » ignoré (objet non extrait)
 - action chercher_de_l_argile ignorée : produit ressources_minerales (artefacts, plantes et minéraux aléatoires non modélisés)
 - action chercher_des_mineraux ignorée : produit ressources_minerales (artefacts, plantes et minéraux aléatoires non modélisés)
 - action chercher_des_objets_civilises ignorée : produit artefact (artefacts, plantes et minéraux aléatoires non modélisés)
@@ -794,10 +809,14 @@
 
 ## Valeurs devinées
 
+- Inaho C5 : sans le journal des anciens, la case de la statue s'affiche desert (terrain classique le plus présent autour, guess)
 - Inaho F3 : la case des ruines s'affiche « Dédale d'Omphalos », nom de Terrains.wiki (guess : casse et accents du rétro non vus)
+- Karaho A1 : sans le journal des anciens, la case de la statue s'affiche plage (terrain classique le plus présent autour, guess)
 - Karaho C4 : la case des ruines s'affiche « Karakula », nom de Terrains.wiki (guess : casse et accents du rétro non vus)
+- Melanah C7 : sans le journal des anciens, la case de la statue s'affiche cratere (terrain classique le plus présent autour, guess)
 - Melanah G8 : la case des ruines s'affiche « Mit-Rahina », nom de Terrains.wiki (guess : casse et accents du rétro non vus)
 - Mokona D8 : la case des ruines s'affiche « La crypte du Krak », nom de Terrains.wiki (guess : casse et accents du rétro non vus)
+- Mokona H7 : sans le journal des anciens, la case de la statue s'affiche plage (terrain classique le plus présent autour, guess)
 - Pirogue de Haka : 12 offres tirées chaque lundi à 4:00 (haka.offers_per_week), troc à 0 % d'énergie (haka.energy)
 - Shaolan D4 : la case reste pirogue_de_haka, accessible en barque (guess : type de case du rétro non vu)
 - boire_de_l_eau_d_un_cactus : gain soif 5 à 20 (guess), absent du wiki
@@ -823,6 +842,8 @@
 
 ## Valeurs observées (retro)
 
+- La chasse aux animaux dangereux / ramasser : « Ramasser ce qui traîne », a#135 (Marae huna D-8, forum:47320 ; wiki : « Ramasser ce qui traine »)
+- Shaolan C2 : sans le journal des anciens, la statue est cachée : la case s'affiche jungle
 - Shaolan D4 : pas d'accès à pied (« Vous ne pouvez pas vous déplacer sur l'eau sans barque. »)
 - Shaolan D8 : la case des ruines s'affiche « Marae huna »
 - allumer_une_torche : « Allumer une torche (-1 bois, -5 tissu) » ajoutée, vue sur le rétro (a#65, site de crash ; -1 bois -5 tissu (forum:42408) ; affichée seulement avec 1 bois et 5 tissu (seuil guess) ; message guess ; volcan et pic du volcan (Terrains.wiki) guess)
@@ -841,6 +862,7 @@
 - crique_sauvage : actions [boire_de_l_eau_salee ramasser_des_coquillages ramasser_des_galets se_laver] vues sur le rétro (Terrains.wiki n'en liste aucune)
 - crique_sauvage : affiché « Repère des dauphins » (Terrains.wiki : « Crique sauvage »)
 - epave_pirate : affiché « Epave pirate » (Terrains.wiki : « Épave pirate »)
+- fouiller_les_lieux : « Fouiller les lieux » ajoutée, vue sur le rétro (a#21, Ruine (Marae huna D-8) ; recherche d'artefact (forum:42408), « vous n'avez rien trouvé » (forum:3490 #986, 2006) ; artefacts (flèches, forum:3490 #985) et rencontres (forum:8173) non modélisés ; énergie guess (10 % en 2006, forum:3490))
 - installer_son_campement : 5 % d'énergie (le wiki disait 0)
 - plonger_dans_le_lac_souterrain : « Plonger dans le lac souterrain » ajoutée, vue sur le rétro (a#35, Grotte ; recherche d'artefact (forum:42408), artefacts non modélisés, message guess (celui du site de crash) ; grotte humide guess)
 - ramasser_des_feuilles : quantité 1 à 10
@@ -853,10 +875,12 @@
 - ramasser_du_tissu renommée rechercher_du_tissu (« Rechercher du tissu »)
 - rechercher_du_tissu_corsair : « Rechercher du tissu corsair » ajoutée, vue sur le rétro (a#76, Vieille épave ; tissu (forum:42408), quantité normale guess)
 - rechercher_un_objet_civilise : message observé, gains devinés (guess, aucun pour l'instant)
+- ruine : fouiller_les_lieux ajoutée (a#21, vue sur le rétro, Marae huna D-8)
 - se_deplacer : 2 % d'énergie observé en jungle
 - se_laver : affichée « Se baigner » (wiki : « Se laver »)
 - source : chercher_des_mineraux remplacée par chercher_des_mineraux_source
 - source : chercher_du_sable_vert remplacée par ramasser_du_sable_a_vert
+- statue_de_l_ancien : fouiller_les_lieux ajoutée (« Autres: » de Terrains.wiki, forum:70606 ; a#21 comme sur les ruines)
 - vieille_epave : ramasser_du_tissu remplacée par rechercher_du_tissu_corsair
 
 ## Vêtements

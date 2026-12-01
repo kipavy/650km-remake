@@ -312,6 +312,22 @@
   min: 0
   max: 0
   source: wiki
+- id: fouiller_les_lieux
+  name: Fouiller les lieux
+  retro_id: 21
+  retro_id_source: retro
+  image: ""
+  kind: search
+  energy: 5
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  message: Vous n'avez rien trouvé
+  source: forum
 - id: installer_son_campement
   name: Installer son campement
   retro_id: 1012

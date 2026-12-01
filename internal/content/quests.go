@@ -149,8 +149,10 @@ func (v *validator) validateQuests() {
 				switch {
 				case a.Name == "":
 					v.add(file, id, "no action name")
-				case a.RetroID < 4000 || a.RetroID > 4999:
+				case a.RetroIDSource != "retro" && (a.RetroID < 4000 || a.RetroID > 4999):
 					v.add(file, id, "retro_id %d outside 4000-4999", a.RetroID)
+				case a.RetroIDSource == "retro" && a.RetroID <= 0:
+					v.add(file, id, "retro_id %d", a.RetroID)
 				case seen[a.RetroID] != "":
 					v.add(file, id, "retro_id %d already used by %s", a.RetroID, seen[a.RetroID])
 				default:

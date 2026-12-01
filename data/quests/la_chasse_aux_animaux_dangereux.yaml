@@ -7,10 +7,10 @@ steps:
     where:
       terrain: ruine
     action:
-      name: Ramasser ce qui traine
+      name: Ramasser ce qui traîne
       image: Ramasser_ce_qui_traine.gif
-      retro_id: 4012
-      retro_id_source: guess
+      retro_id: 135
+      retro_id_source: retro
     gives:
       parchemin_ensanglante: 1
     text: Mais pourquoi tout le monde se dirige vers les ruines ? Forcément quand il y a du monde ça attire les bêtes...

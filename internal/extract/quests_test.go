@@ -24,7 +24,7 @@ func TestQuestsExtracted(t *testing.T) {
 			if st.Find {
 				continue
 			}
-			if r := st.Action.RetroID; r < 4000 || r > 4999 || seen[r] {
+			if r := st.Action.RetroID; (st.Action.RetroIDSource != "retro" && (r < 4000 || r > 4999)) || seen[r] {
 				t.Errorf("%s/%s: retro id %d", id, st.ID, r)
 			}
 			seen[st.Action.RetroID] = true

@@ -75,7 +75,7 @@ func TestWorldStepsEmpty(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	owned := regexp.MustCompile(`^(events|haka|tickets|nowel|ancients)\.yaml$|^islands/nowel\.yaml$|^(ruins|quests)/[a-z0-9_]+\.yaml$`)
+	owned := regexp.MustCompile(`^(events|haka|tickets|nowel|ancients|brothers)\.yaml$|^islands/nowel\.yaml$|^(ruins|quests)/[a-z0-9_]+\.yaml$`)
 	for name := range b.Files {
 		if !owned.MatchString(name) {
 			t.Errorf("file %s is not owned by a sub-plan", name)

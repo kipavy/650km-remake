@@ -46,7 +46,7 @@ func TestRealDataWorld(t *testing.T) {
 	})
 
 	// Ruins of Shaolan: entry (the page reloads in ruin mode).
-	if r := e.ajaxID(t, c, "3998"); r.Raw != reload || e.state(t).Ruin == nil {
+	if r := e.ajaxID(t, c, "176"); r.Raw != reload || e.state(t).Ruin == nil {
 		t.Fatalf("entry: %q", r.Raw)
 	}
 	page := e.get(t, c, "/jeu/jouer.html")
@@ -196,7 +196,7 @@ func TestWorldNoForbiddenContent(t *testing.T) {
 		s.Vitals["energie"] = 100
 	})
 	grab("jouer (ruine)", "/jeu/jouer.html")
-	e.ajaxID(t, c, "3998")
+	e.ajaxID(t, c, "176")
 	grab("jouer (dans les ruines)", "/jeu/jouer.html")
 	e.ajaxID(t, c, "3999")
 	e.setState(t, func(s *game.State) { s.Pos = terrainPos(t, srv.content, "shaolan", game.CriqueTerrain) })

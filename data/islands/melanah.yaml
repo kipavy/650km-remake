@@ -34,4 +34,8 @@ names:
   G8:
     name: Mit-Rahina
     source: guess
+under:
+  C7:
+    terrain: cratere
+    source: guess
 source: wiki

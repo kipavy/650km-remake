@@ -52,8 +52,17 @@ type Island struct {
 	// Names are the per-cell display names that replace the terrain name (the ruins of Shaolan show « Marae huna »).
 	Names map[string]CellName `yaml:"names,omitempty"`
 	// Water lists the cells that cannot be walked on without a barque although their terrain is land (Shaolan D4).
-	Water  []string `yaml:"water,omitempty"`
-	Source string   `yaml:"source"`
+	Water []string `yaml:"water,omitempty"`
+	// Under is the terrain a cell shows to a player who does not see its place: the statue of an Ancient is seen only
+	// with the Journal des Anciens (game.SeesStatue); the retro shows « Jungle (C-2) » on Shaolan without it.
+	Under  map[string]CellUnder `yaml:"under,omitempty"`
+	Source string               `yaml:"source"`
+}
+
+// CellUnder is the terrain under a place of a cell and its provenance (retro or guess).
+type CellUnder struct {
+	Terrain string `yaml:"terrain"`
+	Source  string `yaml:"source"`
 }
 
 // CellName is the display name of one cell and its provenance (retro, wiki, forum or guess).
@@ -269,6 +278,7 @@ type Content struct {
 	Tickets  Tickets
 	Nowel    Nowel
 	Ancients Ancients
+	Brothers Brothers
 }
 
 // CellLabel returns the label of a grid cell, e.g. (3,3) -> "D4".

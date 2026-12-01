@@ -42,6 +42,21 @@ func (c *Content) CellView(island string, row, col int) (Terrain, bool) {
 	return t, true
 }
 
+// UnderView returns the terrain under the place of a cell (Island.Under), as CellView would show it, and whether the
+// cell has one.
+func (c *Content) UnderView(island string, row, col int) (Terrain, bool) {
+	is, ok := c.Islands[island]
+	if !ok {
+		return Terrain{}, false
+	}
+	u, ok := is.Under[CellLabel(row, col)]
+	if !ok {
+		return Terrain{}, false
+	}
+	t, ok := c.Terrains[u.Terrain]
+	return t, ok
+}
+
 // StartPos is where new players appear: the first camp-allowed plage cell, in reading
 // order, of the start islands taken by id (guess). Validate requires it to exist.
 func (c *Content) StartPos() (island string, row, col int, err error) {
