@@ -180,7 +180,21 @@ async function cycle(page) {
   // plan.tea {id, below}: drinks a free item (sachet de thé, retro id 13, +30 % at <= 50 %) through utiliser.html each
   // time the energy is at or under `below`; stops for this cycle as soon as one gives nothing (none left, refused).
   let tea = plan.tea && plan.tea.id ? plan.tea : null;
+  // plan.use [{id, jauge, below}]: uses an owned item (utiliser.html?id) when the gauge (#icone-faim, #icone-soif...,
+  // width out of 160 px) is under `below` %; dropped for this cycle once it no longer raises the gauge (none left).
+  let uses = Array.isArray(plan.use) ? plan.use.filter((u) => u.id && u.jauge) : [];
+  const jauge = (s, id) => { const j = s.jauges?.find((x) => x.id === id); return j ? parseFloat(String(j.w).split('/')[1]) / 1.6 : NaN; };
   for (;;) {
+    const u = uses.find((x) => jauge(st, x.jauge) < (x.below ?? 40));
+    if (u) {
+      const before = jauge(st, u.jauge);
+      await doStep(page, { goto: `/jeu/utiliser.html?id=${u.id}` });
+      st = await load(page);
+      log({ utiliser: u.id, jauge: u.jauge, avant: Math.round(before), apres: Math.round(jauge(st, u.jauge)) });
+      if (!(jauge(st, u.jauge) > before)) uses = uses.filter((x) => x !== u);
+      await sleep(rnd(plan.actionDelaySec) * 1000);
+      continue;
+    }
     if (tea && pct(st.energie) <= (tea.below ?? 50)) {
       const before = st.energie;
       const after = await doStep(page, { goto: `/jeu/utiliser.html?id=${tea.id}` });
