@@ -584,3 +584,20 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
   (« Cette construction nécessite des objets intermédiaires… ») était déjà là, sur les mêmes boutons. Restent des écarts :
   l'ordre des ingrédients (ni alphabétique ni par id d'objet sur le rétro, non reproduit), et la brique et la lance
   empoisonnée, listées sans livre par le remake (déblocage non modélisé) et absentes des captures.
+- **Objectifs des niveaux 4 à 10 relevés sur le rétro** (`objectifs.html`, joueur autonome, 2026-12-01, « Vous êtes au
+  niveau 3 » à « 9 ») : les niveaux 4 à 8 du wiki se confirment et passent en source `retro`, sauf le **collet tranchant du
+  niveau 6, à posséder** (« Posséder 1 collet tranchant ») et non à équiper (`retroObjectiveKind`) ; il perd l'emplacement
+  « outil » qu'on lui avait deviné pour cet objectif. Le niveau 8 demande aussi « Posséder 3 ami(s) », comme le wiki : toujours
+  non modélisé. Deux niveaux absents du wiki sont ajoutés (`retroExtraLevels` dans `internal/extract/levels.go`) : **niveau 9**,
+  100 silex, 100 os, 100 tissus ; **niveau 10**, 1 lingette parfumée. Les objectifs restent générés à partir du niveau 11.
+- **Livres hors objectif à leur niveau** : au niveau 9 du rétro, le joueur a ramassé les livres de métallurgie 1, de zoologie 1,
+  d'outillage 1, de poterie (« livre de poterie 1 ») et de cuisine 1 au premier passage sur leur case, cases qu'il avait
+  traversées aux niveaux 4 à 6 sans rien trouver. Leur niveau d'apparition passe à 9 (`retroBookLevel` dans
+  `internal/extract/extract.go`, `guess` borné par le relevé : entre 7 et 9 ; le wiki disait 11 ou 15, et la poterie
+  seulement par la quête du pirate). `books.other_chance` passe de 0,25 à 1 (config, relevé `livres_hors_objectif`).
+- **Attraper des poissons** (a#75, sans outil, source F-7) : 40 essais sur le rétro, 27 prises de 1 à 3 poissons (11 × 1, 9 × 2,
+  7 × 3) et 13 échecs. Quantité 1 à 3 (`retroRanges`) et nouveaux champs d'action `fail: 0.325`, `fail_message` et
+  `fail_health: 1` : « Les poissons vous ont esquivé et vous vous plantez la main sur un oursin. Vous perdez 1% de santé. »
+- **Pêcher** : id rétro 7 (`action.html?id=7`, au lieu de 1013 deviné). 1 prise (6 poissons) sur 30 avec la canne équipée à
+  Pêche 0 : `fishing.base` passe de 0,2 à 0 (canne 5 %), `fishing.quantity` de [1, 5] à [1, 10] (guess). Échec « Vous ne
+  trouvez pas de poisson cette fois-ci », prise affichée comme le rétro (« Vous récupérez 6 unités de poisson »).

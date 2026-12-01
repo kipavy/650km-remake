@@ -48,7 +48,7 @@
     - kind: equipped
       target: fronde
       count: 1
-  source: wiki
+  source: retro
 - "n": 5
   objectives:
     - kind: own_item
@@ -60,7 +60,7 @@
     - kind: own_item
       target: hamecon
       count: 5
-  source: wiki
+  source: retro
 - "n": 6
   objectives:
     - kind: own_item
@@ -69,10 +69,10 @@
     - kind: own_resource
       target: viande
       count: 50
-    - kind: equipped
+    - kind: own_item
       target: collet_tranchant
       count: 1
-  source: wiki
+  source: retro
 - "n": 7
   objectives:
     - kind: own_item
@@ -84,7 +84,7 @@
     - kind: equipped
       target: canne_a_peche
       count: 1
-  source: wiki
+  source: retro
 - "n": 8
   objectives:
     - kind: own_resource
@@ -96,4 +96,22 @@
     - kind: own_resource
       target: bois
       count: 100
-  source: wiki
+  source: retro
+- "n": 9
+  objectives:
+    - kind: own_resource
+      target: silex
+      count: 100
+    - kind: own_resource
+      target: os
+      count: 100
+    - kind: own_resource
+      target: tissu
+      count: 100
+  source: retro
+- "n": 10
+  objectives:
+    - kind: own_item
+      target: lingette_parfumee
+      count: 1
+  source: retro

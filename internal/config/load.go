@@ -99,6 +99,10 @@ type rawConfig struct {
 		Quantity       *[2]int  `yaml:"quantity"`
 		SecretPerPoint *float64 `yaml:"secret_per_point"`
 	} `yaml:"fishing"`
+	MoveFinds struct {
+		Chance *float64           `yaml:"chance"`
+		Items  map[string]float64 `yaml:"items"` // replaces the default list when set
+	} `yaml:"move_finds"`
 	Shop struct {
 		Daily    *int `yaml:"daily"`
 		Cap      *int `yaml:"cap"`
@@ -226,6 +230,10 @@ func Load(path string) (Config, error) {
 	set(&fi.Max, r.Fishing.Max)
 	set(&fi.Quantity, r.Fishing.Quantity)
 	set(&fi.SecretPerPoint, r.Fishing.SecretPerPoint)
+	set(&c.MoveFinds.Chance, r.MoveFinds.Chance)
+	if r.MoveFinds.Items != nil {
+		c.MoveFinds.Items = r.MoveFinds.Items
+	}
 	sh := &c.Shop
 	set(&sh.Daily, r.Shop.Daily)
 	set(&sh.Cap, r.Shop.Cap)
@@ -367,6 +375,14 @@ func Load(path string) (Config, error) {
 	}
 	if fi.SecretPerPoint < 0 {
 		bad("fishing.secret_per_point: must be >= 0, got %v", fi.SecretPerPoint)
+	}
+	if mf := c.MoveFinds; mf.Chance < 0 || mf.Chance > 1 {
+		bad("move_finds.chance: must be in [0,1], got %v", mf.Chance)
+	}
+	for id, w := range c.MoveFinds.Items {
+		if w < 0 {
+			bad("move_finds.items.%s: must be >= 0, got %v", id, w)
+		}
 	}
 	if sh.Daily < 0 {
 		bad("shop.daily: must be >= 0, got %d", sh.Daily)

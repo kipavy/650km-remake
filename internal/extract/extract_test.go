@@ -414,6 +414,42 @@ func TestLevel1(t *testing.T) {
 	}
 }
 
+// TestRetroLevels: objectives read on the retro objectifs.html by the autonomous player (2026-12-01, « Vous êtes au
+// niveau 3 » to « 9 »): levels 4 to 8 as on the wiki but the collet tranchant owned, not equipped; levels 9 and 10, absent
+// from the wiki, added; 11 and beyond stay generated.
+func TestRetroLevels(t *testing.T) {
+	ls, err := Levels(wikiDir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	byN := map[int]content.Level{}
+	for _, l := range ls {
+		byN[l.N] = l
+	}
+	for n := 3; n <= 10; n++ {
+		if byN[n].Source != "retro" {
+			t.Errorf("level %d source %q, want retro", n, byN[n].Source)
+		}
+	}
+	if _, ok := byN[11]; ok || len(ls) != maxScriptedLevel {
+		t.Errorf("%d levels, want 1 to %d", len(ls), maxScriptedLevel)
+	}
+	want := map[int][]content.Objective{
+		4:  {{Kind: "own_item", Target: "livre_d_armes_1", Count: 1}, {Kind: "own_resource", Target: "viande", Count: 25}, {Kind: "equipped", Target: "fronde", Count: 1}},
+		5:  {{Kind: "own_item", Target: "manuel_de_survie_1", Count: 1}, {Kind: "own_item", Target: "ficelle", Count: 10}, {Kind: "own_item", Target: "hamecon", Count: 5}},
+		6:  {{Kind: "own_item", Target: "livre_de_chasse_1", Count: 1}, {Kind: "own_resource", Target: "viande", Count: 50}, {Kind: "own_item", Target: "collet_tranchant", Count: 1}},
+		7:  {{Kind: "own_item", Target: "livre_de_peche_1", Count: 1}, {Kind: "own_resource", Target: "poisson", Count: 25}, {Kind: "equipped", Target: "canne_a_peche", Count: 1}},
+		8:  {{Kind: "own_resource", Target: "coquillage", Count: 100}, {Kind: "own_resource", Target: "tole", Count: 100}, {Kind: "own_resource", Target: "bois", Count: 100}},
+		9:  {{Kind: "own_resource", Target: "silex", Count: 100}, {Kind: "own_resource", Target: "os", Count: 100}, {Kind: "own_resource", Target: "tissu", Count: 100}},
+		10: {{Kind: "own_item", Target: "lingette_parfumee", Count: 1}},
+	}
+	for n, w := range want {
+		if !reflect.DeepEqual(byN[n].Objectives, w) {
+			t.Errorf("level %d = %+v, want %+v", n, byN[n].Objectives, w)
+		}
+	}
+}
+
 func TestAptitudes(t *testing.T) {
 	as, err := Aptitudes(wikiDir)
 	if err != nil {

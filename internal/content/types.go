@@ -105,6 +105,11 @@ type Action struct {
 	GainPerLevel int `yaml:"gain_per_level,omitempty"`
 	// Message is the text of a "search" action, which finds nothing yet (crash site, minerals, lac souterrain).
 	Message string `yaml:"message,omitempty"`
+	// Fail is the chance (0..1) that a "gather" action finds nothing: the player spends the energy, loses FailHealth %
+	// of health and reads FailMessage (« Attraper des poissons » on the retro).
+	Fail        float64 `yaml:"fail,omitempty"`
+	FailMessage string  `yaml:"fail_message,omitempty"`
+	FailHealth  int     `yaml:"fail_health,omitempty"`
 	// Costs are the resources or items a "make" action consumes; Gives is the item it makes, one unit (Allumer une
 	// torche). The action is listed only when the player owns the costs.
 	Costs map[string]int `yaml:"costs,omitempty"`

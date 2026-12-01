@@ -6,10 +6,12 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 
 ## Écarts avec le rétro
 
-22 relevés, 0 écarts.
+30 relevés, 0 écarts.
 
 | id | attendu | remake | statut |
 |---|---|---|---|
+| attraper_poissons_range | observé 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3 | 1–3 | ✓ |
+| attraper_poissons_reussite | 27 sur 40 (0.675, IC 95 % 0.520–0.799) | attraper_des_poissons (1 − fail) = 0.675 | ✓ |
 | bois_energy | 5 % | 5 % | ✓ |
 | bois_range | observé 8, 9, 4, 5, 10 | 1–10 | ✓ |
 | campement_energy | 5 % | 5 % | ✓ |
@@ -21,8 +23,12 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | feuilles_range | observé 10, 9, 6 | 1–10 | ✓ |
 | fruits_energy | 5 % | 5 % | ✓ |
 | fruits_range | observé 7, 10, 8, 4, 4, 4, 8 | 1–10 | ✓ |
+| livres_hors_objectif | books.other_chance = 1 | books.other_chance = 1 | ✓ |
 | move_jungle_energy | 2 % | 2 % | ✓ |
 | objet_civilise_energy | 5 % | 5 % | ✓ |
+| objet_civilise_rien | 0 sur 25 (0.000, IC 95 % 0.000–0.133) | rechercher_un_objet_civilise (ne trouve rien) = 0.000 | ✓ |
+| peche_canne | 1 sur 30 (0.033, IC 95 % 0.006–0.167) | pecher avec canne_a_peche = 0.050 | ✓ |
+| peche_canne_gain | « Vous récupérez 6 unités de poisson » | « Vous récupérez 6 unités de poisson » | ✓ |
 | start_tea | start.tea = 50 | start.tea = 50 | ✓ |
 | survivants_energy | 5 % | 5 % | ✓ |
 | tissu_energy | 5 % | 5 % | ✓ |
@@ -32,6 +38,8 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | tole_energy | 5 % | 5 % | ✓ |
 | tole_range | observé 10, 4, 2, 9 | 2–10 | ✓ |
 | travel_fish | travel.fish = 300 | travel.fish = 300 | ✓ |
+| trouvaille_the_glace | « Vous récupérez 1 bouteille de thé glacé » | « Vous récupérez 1 bouteille de thé glacé » | ✓ |
+| trouvailles_deplacement | 3 sur 433 (0.007, IC 95 % 0.002–0.020) | move_finds.chance = 0.007 | ✓ |
 
 ## Provenance par fichier
 
@@ -40,10 +48,10 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | resources | 0 | 55 | 0 | 0 | 55 |
 | terrains | 2 | 31 | 0 | 5 | 38 |
 | islands | 0 | 7 | 0 | 0 | 7 |
-| actions | 7 | 31 | 6 | 15 | 59 |
-| items | 1 | 563 | 0 | 2 | 566 |
+| actions | 8 | 30 | 6 | 15 | 59 |
+| items | 1 | 559 | 0 | 6 | 566 |
 | recipes | 1 | 227 | 0 | 0 | 228 |
-| levels | 1 | 7 | 0 | 0 | 8 |
+| levels | 8 | 2 | 0 | 0 | 10 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
 | animals | 0 | 56 | 0 | 0 | 56 |
 | diseases | 0 | 11 | 1 | 0 | 12 |
@@ -55,7 +63,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
-| **Total** | 27 | 1387 | 9 | 53 | 1476 |
+| **Total** | 35 | 1377 | 9 | 57 | 1478 |
 
 ## Part des estimations
 
@@ -67,9 +75,9 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | terrains | 5 | 38 | 13.2 % |
 | islands | 0 | 7 | 0.0 % |
 | actions | 15 | 59 | 25.4 % |
-| items | 2 | 566 | 0.4 % |
+| items | 6 | 566 | 1.1 % |
 | recipes | 0 | 228 | 0.0 % |
-| levels | 0 | 8 | 0.0 % |
+| levels | 0 | 10 | 0.0 % |
 | aptitudes | 0 | 25 | 0.0 % |
 | animals | 0 | 56 | 0.0 % |
 | diseases | 0 | 12 | 0.0 % |
@@ -81,8 +89,8 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | tickets | 2 | 13 | 15.4 % |
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
-| **Total des données** | 53 | 1476 | 3.6 % |
-| config (clés `# guess`) | 46 | — | — |
+| **Total des données** | 57 | 1478 | 3.9 % |
+| config (clés `# guess`) | 47 | — | — |
 
 ## Valeurs devinées (guess)
 
@@ -112,10 +120,14 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - se_baigner_en_eau_vive
 - se_laver
 
-### items (2)
+### items (6)
 
 - canne_a_peche
-- collet_tranchant
+- livre_d_outillage_1
+- livre_de_cuisine_1
+- livre_de_metallurgie_1
+- livre_de_poterie
+- livre_de_zoologie_1
 
 ### shop (12)
 
@@ -174,7 +186,6 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 |---|---|
 | ancients.bonus_per_point | 0.02 |
 | ancients.offering_share | 0.5 |
-| books.other_chance | 0.25 |
 | craft_energy | 0 |
 | disease.hygiene_low | 2 |
 | disease.hygiene_mid | 1.5 |
@@ -184,10 +195,9 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 | events.micro_from | 8 |
 | events.micro_per_day | 2 |
 | events.weekend_chance | 0.5 |
-| fishing.base | 0.2 |
 | fishing.max | 0.9 |
 | fishing.per_point | 0.01 |
-| fishing.quantity | [1, 5] |
+| fishing.quantity | [1, 10] |
 | fishing.secret_per_point | 0.02 |
 | gather.high | [1, 20] |
 | gather.high_per_point | 0.0667 |
@@ -198,6 +208,9 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 | hunt.encounter_per_hunt | 0.004 |
 | hunt.move_base | 0.02 |
 | hunt.move_per_hunt | 0.001 |
+| move_finds.items.barre_de_cereales | 1 |
+| move_finds.items.bouteille_de_the_glace | 1 |
+| move_finds.items.lingette_parfumee | 2 |
 | nowel.season.from | 12-15 |
 | nowel.season.until | 01-05 |
 | ruins.treasure_find_chance | 0.005 |

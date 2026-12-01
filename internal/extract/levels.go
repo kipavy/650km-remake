@@ -2,6 +2,7 @@ package extract
 
 import (
 	"regexp"
+	"slices"
 	"strings"
 
 	"km650/internal/content"
@@ -22,6 +23,28 @@ var (
 var retroObjectiveKind = map[[2]any]string{
 	{3, "pantalon_en_tissu"}: "equipped",
 	{3, "veste_en_tissu"}:    "equipped",
+	// Level 6 (« Vous êtes au niveau 5 »): « Posséder 1 collet tranchant », where the wiki says « Etre équipé »
+	// (joueur/pages 2026-12-01T19-49-08-045Z-goto-jeu_objectifs.html).
+	{6, "collet_tranchant"}: "own_item",
+}
+
+// retroLevelsSeen are the levels whose objectives the autonomous player read on the retro objectifs.html (« Vous êtes
+// au niveau n-1 », 2026-11-29 and 2026-12-01): the wiki values, corrected by retroObjectiveKind, become source retro.
+// Level 8 also asks for « Posséder 3 ami(s) » there, as on the wiki: friends objectives are not modelled.
+var retroLevelsSeen = map[int]bool{3: true, 4: true, 5: true, 6: true, 7: true, 8: true}
+
+// retroExtraLevels are levels Niveaux.wiki does not list, read on the retro objectifs.html (joueur/pages
+// 2026-12-01T21-18-33-285Z for level 9, « Vous êtes au niveau 8 », and 2026-12-01T21-40-56-275Z for level 10,
+// « Vous êtes au niveau 9 »). Levels 11 and beyond stay generated (Niveaux.wiki: random from level 11 on).
+var retroExtraLevels = []content.Level{
+	{N: 9, Source: "retro", Objectives: []content.Objective{
+		{Kind: "own_resource", Target: "silex", Count: 100},
+		{Kind: "own_resource", Target: "os", Count: 100},
+		{Kind: "own_resource", Target: "tissu", Count: 100},
+	}},
+	{N: 10, Source: "retro", Objectives: []content.Objective{
+		{Kind: "own_item", Target: "lingette_parfumee", Count: 1},
+	}},
 }
 
 // Levels extracts the scripted objectives of levels 1 to 10.
@@ -90,6 +113,17 @@ func levels(dir string, log *Log) ([]content.Level, error) {
 			}
 			l.Objectives = append(l.Objectives, o)
 		}
+		if retroLevelsSeen[n] {
+			l.Source = "retro"
+		}
+		out = append(out, l)
+	}
+	for _, l := range retroExtraLevels {
+		if slices.ContainsFunc(out, func(o content.Level) bool { return o.N == l.N }) {
+			continue // the wiki lists it now: keep the wiki row
+		}
+		l.Objectives = slices.Clone(l.Objectives)
+		log.Add("Niveaux", "niveau %d : objectifs relevés sur le rétro (absents de Niveaux.wiki)", l.N)
 		out = append(out, l)
 	}
 	if len(out) < maxScriptedLevel {

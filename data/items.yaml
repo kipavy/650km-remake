@@ -1595,11 +1595,11 @@
   name: Collet tranchant
   image: Collet_tranchant.gif
   category: tool
-  slot: outil
+  slot: ""
   durability: 0
   book_level: 0
   trap_uses: 15
-  source: guess
+  source: wiki
 - id: combine
   name: Combiné
   image: 29605967.gif
@@ -3238,8 +3238,8 @@
   category: book
   slot: ""
   durability: 0
-  book_level: 15
-  source: wiki
+  book_level: 9
+  source: guess
 - id: livre_d_outillage_2
   name: Livre d'outillage 2
   image: Livre_d'outillage_2.gif
@@ -3342,8 +3342,8 @@
   category: book
   slot: ""
   durability: 0
-  book_level: 15
-  source: wiki
+  book_level: 9
+  source: guess
 - id: livre_de_cuisine_2
   name: Livre de cuisine 2
   image: Livre_de_cuisine_2.gif
@@ -3358,8 +3358,8 @@
   category: book
   slot: ""
   durability: 0
-  book_level: 15
-  source: wiki
+  book_level: 9
+  source: guess
 - id: livre_de_metallurgie_2
   name: Livre de métallurgie 2
   image: Livre_de_métallurgie_2.gif
@@ -3478,16 +3478,16 @@
   category: book
   slot: ""
   durability: 0
-  book_level: 0
-  source: wiki
+  book_level: 9
+  source: guess
 - id: livre_de_zoologie_1
   name: Livre de zoologie 1
   image: Livre_de_zoologie_1.gif
   category: book
   slot: ""
   durability: 0
-  book_level: 11
-  source: wiki
+  book_level: 9
+  source: guess
 - id: livre_de_zoologie_2
   name: Livre de zoologie 2
   image: Livre_de_zoologie_2.gif

@@ -116,6 +116,13 @@ func Extract(dir string) (*Bundle, *Log, error) {
 			log.Add("Valeurs devinées", "%s : emplacement %q (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement", it.ID, guessSlot)
 		}
 	}
+	for i, it := range b.Items {
+		if lvl, ok := retroBookLevel[it.ID]; ok && it.Category == "book" {
+			log.Add("Valeurs devinées", "%s : niveau d'apparition %d (guess, le wiki dit %d) ; ramassé sur sa case au niveau 9 du rétro "+
+				"et pas aux passages précédents, au niveau 6 au plus (joueur autonome, 2026-12-01)", it.ID, lvl, it.BookLevel)
+			b.Items[i].BookLevel, b.Items[i].Source = lvl, "guess"
+		}
+	}
 	for _, it := range b.Items {
 		if it.Category == "book" && it.BookLevel == 0 {
 			log.Add("Livres", "%s : pas de niveau d'apparition (quête, ruines ou monstre) ; book_level 0", it.ID)
@@ -123,6 +130,19 @@ func Extract(dir string) (*Bundle, *Log, error) {
 	}
 	sort.Slice(b.Levels, func(i, j int) bool { return b.Levels[i].N < b.Levels[j].N })
 	return b, log, nil
+}
+
+// retroBookLevel is the level from which a book lies on its cell, where the retro differs from Livres.wiki. The autonomous
+// player picked these five up at level 9 (2026-12-01, 21:55-22:04 UTC), each on its first pass over its cell at level 9,
+// though he had crossed the same cells at levels 4 to 6 without finding them (I-2 at level 4 only): their level is in
+// 7..9 (5..9 for the livre de cuisine 1). 9 is a guess within that bound. The wiki puts them at 11 or 15, the livre de
+// poterie in a quest only (« livre de poterie 1 » on the retro).
+var retroBookLevel = map[string]int{
+	"livre_de_metallurgie_1": 9,
+	"livre_de_zoologie_1":    9,
+	"livre_d_outillage_1":    9,
+	"livre_de_poterie":       9,
+	"livre_de_cuisine_1":     9,
 }
 
 // reconcileAnimalsAndDiseases drops references the content cannot resolve:

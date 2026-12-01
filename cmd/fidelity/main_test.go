@@ -183,6 +183,25 @@ func TestRelevesMessageAndEnergy(t *testing.T) {
 	}
 }
 
+// TestRelevesChance: a chance observation passes when the remake's chance lies in the 95 % Wilson interval.
+func TestRelevesChance(t *testing.T) {
+	opt := exampleOptions(t)
+	c := loadMini(t)
+	if lo, hi := wilson(1, 30); lo < 0.005 || lo > 0.007 || hi < 0.16 || hi > 0.17 {
+		t.Errorf("wilson(1, 30) = %v, %v", lo, hi)
+	}
+	rs := []Releve{
+		{ID: "ok", Kind: "chance", Key: "move_finds.chance", Successes: 3, Trials: 433},
+		{ID: "trop_haut", Kind: "chance", Key: "move_finds.chance", Successes: 0, Trials: 2000},
+		{ID: "absente", Kind: "chance", Key: "nope.chance", Successes: 1, Trials: 2},
+	}
+	for _, g := range CheckReleves(rs, c, config.Default(), opt.Config) {
+		if g.OK != (g.ID == "ok") {
+			t.Errorf("%+v", g)
+		}
+	}
+}
+
 func TestRelevesFromJoueurLog(t *testing.T) {
 	c := loadMini(t)
 	f, err := os.Open("testdata/log.jsonl")

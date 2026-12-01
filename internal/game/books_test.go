@@ -58,6 +58,7 @@ func TestBookElsewhereOrGatherFindsNothing(t *testing.T) {
 
 func TestBookNotAskedUsesOtherChance(t *testing.T) {
 	cfg := config.Default()
+	cfg.BookOtherChance = 0.25 // the mechanism; the retro value is 1 (TestBookNotAskedAlwaysFoundOnRetro)
 	for _, tc := range []struct {
 		name  string
 		level int
@@ -84,6 +85,27 @@ func TestBookNotAskedUsesOtherChance(t *testing.T) {
 		if got := s.Inventory[survie1] == 1; got != tc.found {
 			t.Errorf("%s: found %v, want %v", tc.name, got, tc.found)
 		}
+	}
+}
+
+// TestBookNotAskedAlwaysFoundOnRetro: on the retro the autonomous player picked up 5 books no objective asked for
+// (métallurgie 1, zoologie 1, outillage 1, poterie 1, cuisine 1) on his first pass over their cells at level 9, 66 of the
+// 67 land cells of Shaolan in 93 moves (2026-12-01): books.other_chance is 1, a book is found as soon as the level allows.
+func TestBookNotAskedAlwaysFoundOnRetro(t *testing.T) {
+	cfg := config.Default()
+	if cfg.BookOtherChance != 1 {
+		t.Fatalf("books.other_chance = %v, want 1 (retro)", cfg.BookOtherChance)
+	}
+	c, s := bookBeach(t, false)
+	it := c.Items[survie1]
+	it.BookLevel = 9
+	c.Items[survie1] = it
+	s.Level = 9
+	if _, err := Do(&s, c, cfg, fixedRNG{f: 0.999}, Input{Action: "se_deplacer", Dir: "e"}, noon); err != nil {
+		t.Fatal(err)
+	}
+	if s.Inventory[survie1] != 1 {
+		t.Errorf("book of level 9 not found at level 9: %v", s.Inventory)
 	}
 }
 

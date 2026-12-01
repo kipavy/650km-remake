@@ -40,7 +40,7 @@ gather:                    # normal = round(randint(base) x (1 + bonus)), bonus 
   small: [1, 5]            # guess: ramasser des galets
 
 books:                     # each book has a fixed land cell of the start island, per player (forum:46409)
-  other_chance: 0.25       # guess: found on its cell when not asked by a current objective (level >= book level)
+  other_chance: 1          # rétro : livre hors objectif trouvé dès le 1er passage sur sa case (level >= book level), relevé livres_hors_objectif
 
 craft_energy: 0            # guess: no source gives a crafting cost
 
@@ -90,12 +90,19 @@ traps:                     # research §3
     panier_a_huitres: 40
   bonus_per_point: 0.02    # guess: chasse (viande), secret du pêcheur (poisson), maîtrise de l'eau (coquillages)
 
-fishing:                   # rod fishing, research §3 (guesses)
-  base: 0.2                # success = min(max, base + per_point x (pêche + tool fish bonus))
-  per_point: 0.01
-  max: 0.9
-  quantity: [1, 5]         # x (1 + secret_per_point x secret du pêcheur)
-  secret_per_point: 0.02
+fishing:                   # rod fishing, research §3; success = min(max, base + per_point x (pêche + tool fish bonus))
+  base: 0                  # rétro : 1 prise sur 30 « Pêcher » à pêche 0, canne équipée (relevé peche_canne) ; canne 5 %
+  per_point: 0.01          # guess
+  max: 0.9                 # guess
+  quantity: [1, 10]        # guess, comme gather.base (6 observé) ; x (1 + secret_per_point x secret du pêcheur)
+  secret_per_point: 0.02   # guess
+
+move_finds:                # artefacts communs trouvés en se déplaçant (forum:26949 « fait le tour de l'île »)
+  chance: 0.007            # rétro : 3 trouvailles sur 433 déplacements (relevé trouvailles_deplacement)
+  items:                   # guess: poids d'après la rareté du forum:45440 (commun 2, peu commun 1)
+    lingette_parfumee: 2
+    bouteille_de_the_glace: 1
+    barre_de_cereales: 1
 
 shop:                      # fictitious shop currency, research §5 (guesses)
   daily: 50                # points paid for each Paris date crossed

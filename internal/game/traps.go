@@ -204,14 +204,15 @@ func fish(s *State, c *content.Content, cfg config.Config, r RNG, act content.Ac
 	}
 	s.Vitals[content.Energie] -= act.Energy
 	if r.Float64() >= FishChance(s, c, cfg, tool) {
-		res.Messages = append(res.Messages, "Le poisson ne mord pas.")
+		res.Messages = append(res.Messages, "Vous ne trouvez pas de poisson cette fois-ci") // retro text, without a full stop
 		return nil
 	}
 	base := f.Quantity[0] + r.Intn(f.Quantity[1]-f.Quantity[0]+1)
 	q := int(math.Round(float64(base) * (1 + f.SecretPerPoint*float64(s.Aptitudes["secret_du_pecheur"]))))
 	s.Inventory[act.Yields] += q
 	res.Found = map[string]int{act.Yields: q}
-	res.Messages = append(res.Messages, fmt.Sprintf("Vous pêchez %d x %s.", q, Name(c, act.Yields)))
+	// shown as the retro's gain block « Vous récupérez 6 unités de poisson » (web.gain drops this line)
+	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, act.Yields)))
 	if wearItem(s, c, tool, 1) {
 		res.Messages = append(res.Messages, fmt.Sprintf("Votre %s se brise.", Name(c, tool)))
 	}

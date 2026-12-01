@@ -215,6 +215,14 @@ func (c *Content) Validate() error {
 				v.add("actions.yaml", id, "items: %q is not a trap (no trap_uses)", it)
 			}
 		}
+		switch {
+		case a.Fail < 0 || a.Fail > 1:
+			v.add("actions.yaml", id, "fail chance %v out of range 0..1", a.Fail)
+		case a.Fail > 0 && (a.Kind != "gather" || a.FailMessage == ""):
+			v.add("actions.yaml", id, "fail belongs to gather actions and needs a fail_message")
+		case a.FailHealth < 0:
+			v.add("actions.yaml", id, "negative fail_health %d", a.FailHealth)
+		}
 		if a.Kind == "search" && a.Message == "" {
 			v.add("actions.yaml", id, "search action needs a message")
 		}

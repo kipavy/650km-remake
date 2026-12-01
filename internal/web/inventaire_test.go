@@ -354,14 +354,14 @@ func TestInventoryCoversContent(t *testing.T) {
 	}
 }
 
-// TestEquipFromEveryPage: an item with slot « outil » (canne à pêche, collet tranchant: objectives of levels.yaml) is
-// equipped from the page that lists it, whichever it is, through a form whose target and token are filled.
+// TestEquipFromEveryPage: an item with slot « outil » (canne à pêche, objective of levels.yaml; the collet tranchant is
+// owned, not equipped, on the retro) is equipped from the page that lists it, whichever it is, through a form whose target and token are filled.
 func TestEquipFromEveryPage(t *testing.T) {
 	e := newEnvData(t, "../../assets", "../../data")
 	c := e.player(t)
 	s := e.h.(*server)
 	formRe := regexp.MustCompile(`<form action="([^"]*)" method="post"[^>]*><input type="hidden" name="_csrf" value="([^"]*)" /><button type="submit" name="equip" value="(\w+)"`)
-	for _, item := range []string{"canne_a_peche", "collet_tranchant"} {
+	for _, item := range []string{"canne_a_peche"} {
 		def, sub := s.invPageOf(item)
 		if def == nil {
 			t.Fatalf("%s has no page", item)

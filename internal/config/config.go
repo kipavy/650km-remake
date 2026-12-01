@@ -32,6 +32,7 @@ type Config struct {
 	Travel                TravelConfig
 	Traps                 TrapsConfig
 	Fishing               FishingConfig
+	MoveFinds             MoveFindsConfig
 	Shop                  ShopConfig
 	World                 WorldConfig
 	Location              *time.Location
@@ -72,7 +73,7 @@ func Default() Config {
 		GatherHighPerPoint:    0.0667,
 		GatherBonusCap:        1.40,
 		GatherHigh:            [2]int{1, 20},
-		BookOtherChance:       0.25,
+		BookOtherChance:       1,
 		CraftEnergy:           0,
 		StartTea:              50,
 		ComaWakeVitals:        50,
@@ -81,6 +82,7 @@ func Default() Config {
 		Travel:                DefaultTravel(),
 		Traps:                 DefaultTraps(),
 		Fishing:               DefaultFishing(),
+		MoveFinds:             DefaultMoveFinds(),
 		Shop:                  DefaultShop(),
 		World:                 DefaultWorld(),
 		Location:              loc,
@@ -213,7 +215,18 @@ type FishingConfig struct {
 }
 
 func DefaultFishing() FishingConfig {
-	return FishingConfig{Base: 0.2, PerPoint: 0.01, Max: 0.9, Quantity: [2]int{1, 5}, SecretPerPoint: 0.02}
+	return FishingConfig{Base: 0, PerPoint: 0.01, Max: 0.9, Quantity: [2]int{1, 10}, SecretPerPoint: 0.02}
+}
+
+// MoveFindsConfig holds the common artefacts found while moving: each move finds one with Chance, drawn by the Items
+// weights (« Vous récupérez 1 barre de céréales », retro 2026-11-29 and 2026-12-01; forum:26949, forum:45440).
+type MoveFindsConfig struct {
+	Chance float64
+	Items  map[string]float64
+}
+
+func DefaultMoveFinds() MoveFindsConfig {
+	return MoveFindsConfig{Chance: 0.007, Items: map[string]float64{"lingette_parfumee": 2, "bouteille_de_the_glace": 1, "barre_de_cereales": 1}}
 }
 
 // ShopConfig holds the fictitious shop currency (research §5, guesses): Daily points are paid for

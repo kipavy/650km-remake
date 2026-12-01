@@ -19,7 +19,18 @@ var retroRanges = map[string][2]int{
 	"ramasser_du_bois":      {1, 10},
 	"ramasser_des_toles":    {2, 10},
 	"ramasser_du_tissu":     {1, 6},
+	// 27 catches out of 40 at the source F-7 (joueur autonome, 2026-12-01): 11 × 1, 9 × 2, 7 × 3 poissons.
+	"attraper_des_poissons": {1, 3},
 }
+
+// fishCatchFail is « Attraper des poissons » without a tool: 13 misses out of 40 at the source F-7 (joueur autonome,
+// 2026-12-01, a#75), each « Les poissons vous ont esquivé et vous vous plantez la main sur un oursin. <b>Vous perdez 1%
+// de santé.</b> ». The rate is the observed one; whether an aptitude lowers it is not known.
+const (
+	fishCatchFail        = 0.325
+	fishCatchFailMessage = "Les poissons vous ont esquivé et vous vous plantez la main sur un oursin."
+	fishCatchFailHealth  = 1
+)
 
 // retroRenames are the wiki actions the retro names differently (the crash-site searches). The id changes with the
 // name; the retro id (26, 27) stays.
@@ -62,6 +73,10 @@ func applyRetro(out []content.Action, log *Log) []content.Action {
 			wiki := a.Name
 			a.Name = retroActionNames[a.ID] // the id stays: players' daily marks and logs keep it
 			log.Add("Valeurs observées (retro)", "%s : affichée « %s » (wiki : « %s »)", a.ID, a.Name, wiki)
+		case "attraper_des_poissons":
+			a.Fail, a.FailMessage, a.FailHealth = fishCatchFail, fishCatchFailMessage, fishCatchFailHealth
+			log.Add("Valeurs observées (retro)", "attraper_des_poissons : %d échecs sur 40 (%v), « %s » et %d %% de santé perdu",
+				13, fishCatchFail, fishCatchFailMessage, fishCatchFailHealth)
 		case "installer_son_campement":
 			a.Energy, a.Source = actionEnergy, "retro"
 			log.Add("Valeurs observées (retro)", "installer_son_campement : 5 %% d'énergie (le wiki disait 0)")

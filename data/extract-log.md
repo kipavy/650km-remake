@@ -232,14 +232,14 @@
 - Livre du forgeron : le volume 2 est numéroté 1 sur Livres.wiki (doublon) ; renuméroté 2
 - journal_des_anciens : pas de niveau d'apparition (quête, ruines ou monstre) ; book_level 0
 - livre_d_armes_5 : pas de niveau d'apparition (quête, ruines ou monstre) ; book_level 0
-- livre_de_poterie : pas de niveau d'apparition (quête, ruines ou monstre) ; book_level 0
 - livre_des_anciens : pas de niveau d'apparition (quête, ruines ou monstre) ; book_level 0
 - manuel_de_survie_5 : pas de niveau d'apparition (quête, ruines ou monstre) ; book_level 0
 
 ## Niveaux
 
-- Niveaux.wiki ne donne que 8 niveaux scriptés sur 10
+- niveau 10 : objectifs relevés sur le rétro (absents de Niveaux.wiki)
 - niveau 8 : objectif « Posséder 3 amis. » non modélisé, ignoré
+- niveau 9 : objectifs relevés sur le rétro (absents de Niveaux.wiki)
 
 ## Non modélisé
 
@@ -828,8 +828,12 @@
 - boire_de_l_eau_salee : gain soif 2 à 8 (guess, recherche « Écarts »), absent du wiki
 - canne_a_peche : emplacement "outil" (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement
 - ceuillir_des_fruits : minimum 1 deviné (guess), le minimum observé est 4 ; maximum 10 observé
-- collet_tranchant : emplacement "outil" (guess), un niveau demande de s'en équiper mais le wiki ne donne pas d'emplacement
 - idoles des Anciens : retro_id d'objet 3061 à 3065 (guess) ; elles s'obtiennent par la prière (plan 4c), rien ne les donne encore
+- livre_d_outillage_1 : niveau d'apparition 9 (guess, le wiki dit 15) ; ramassé sur sa case au niveau 9 du rétro et pas aux passages précédents, au niveau 6 au plus (joueur autonome, 2026-12-01)
+- livre_de_cuisine_1 : niveau d'apparition 9 (guess, le wiki dit 15) ; ramassé sur sa case au niveau 9 du rétro et pas aux passages précédents, au niveau 6 au plus (joueur autonome, 2026-12-01)
+- livre_de_metallurgie_1 : niveau d'apparition 9 (guess, le wiki dit 15) ; ramassé sur sa case au niveau 9 du rétro et pas aux passages précédents, au niveau 6 au plus (joueur autonome, 2026-12-01)
+- livre_de_poterie : niveau d'apparition 9 (guess, le wiki dit 0) ; ramassé sur sa case au niveau 9 du rétro et pas aux passages précédents, au niveau 6 au plus (joueur autonome, 2026-12-01)
+- livre_de_zoologie_1 : niveau d'apparition 9 (guess, le wiki dit 11) ; ramassé sur sa case au niveau 9 du rétro et pas aux passages précédents, au niveau 6 au plus (joueur autonome, 2026-12-01)
 - pecher : réussite et quantité de pêche tirées par le jeu (guess, recherche §3)
 - recolter_des_champignons : risque de maladie de base 0.05 (guess, recherche §4)
 - recolter_son_champ : camp_only déduit du jardin requis (guess)
@@ -854,6 +858,8 @@
 - aptitude maitrise_de_la_nature : nom « Maîtrise de la nature » et description lus sur aptitudes.html
 - aptitude peche : nom « Pêche » et description lus sur aptitudes.html
 - aptitude recherche : nom « Recherche » et description lus sur aptitudes.html
+- attraper_des_poissons : 13 échecs sur 40 (0.325), « Les poissons vous ont esquivé et vous vous plantez la main sur un oursin. » et 1 % de santé perdu
+- attraper_des_poissons : quantité 1 à 3
 - ceuillir_des_fruits : quantité 1 à 10
 - chercher_des_mineraux : « Chercher des minéraux » ajoutée, vue sur le rétro (a#1250, Montagne ; message forum:51716 ; ailleurs sur Terrains.wiki (cratère, marais, pic du volcan, volcan) a#1250 guess ; minéraux trouvés non modélisés)
 - chercher_des_mineraux_colline : « Chercher des minéraux » ajoutée, vue sur le rétro (a#1251, Colline ; message forum:51716 ; minéraux trouvés non modélisés)

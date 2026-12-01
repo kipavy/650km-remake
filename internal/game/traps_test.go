@@ -198,8 +198,9 @@ func TestFishChance(t *testing.T) {
 	c := trapMini(t)
 	cfg := config.Default()
 	s := lagoon(c)
-	if p := FishChance(&s, c, cfg, "canne_a_peche"); p < 0.2499 || p > 0.2501 {
-		t.Errorf("chance %v, want 0.25 (0.2 + (0 + 5) / 100)", p)
+	// retro: 1 catch out of 30 « Pêcher » at pêche 0 with the canne équipée (joueur autonome, 2026-12-01)
+	if p := FishChance(&s, c, cfg, "canne_a_peche"); p < 0.0499 || p > 0.0501 {
+		t.Errorf("chance %v, want 0.05 (0 + (0 + 5) / 100)", p)
 	}
 	s.Aptitudes["peche"] = 100
 	if p := FishChance(&s, c, cfg, "canne_a_peche"); p != 0.9 {
@@ -217,19 +218,20 @@ func TestFishingWearsRodOnlyOnSuccess(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if s.Inventory["poisson"] != 0 || len(s.Wear) != 0 || s.Vitals[content.Energie] != 95 || len(res.Messages) == 0 {
+	if s.Inventory["poisson"] != 0 || len(s.Wear) != 0 || s.Vitals[content.Energie] != 95 || len(res.Messages) != 1 ||
+		res.Messages[0] != "Vous ne trouvez pas de poisson cette fois-ci" {
 		t.Errorf("failed cast: poisson %d, wear %v, energy %d, messages %v", s.Inventory["poisson"], s.Wear, s.Vitals[content.Energie], res.Messages)
 	}
 	s.Aptitudes["secret_du_pecheur"] = 25 // +50 %
-	if _, err := Do(&s, c, cfg, &scriptRNG{floats: []float64{0.1}, ints: []int{4}}, Input{Action: "pecher"}, noon); err != nil {
+	if _, err := Do(&s, c, cfg, &scriptRNG{floats: []float64{0.01}, ints: []int{4}}, Input{Action: "pecher"}, noon); err != nil {
 		t.Fatal(err)
 	}
-	// randint(1, 5) = 5, x 1.5 = 7.5 -> 8
+	// randint(1, 10) = 5, x 1.5 = 7.5 -> 8
 	if s.Inventory["poisson"] != 8 || s.Wear["canne_a_peche"] != 14 {
 		t.Errorf("success: poisson %d, wear %v", s.Inventory["poisson"], s.Wear)
 	}
 	s.Wear["canne_a_peche"] = 1
-	res, err = Do(&s, c, cfg, &scriptRNG{floats: []float64{0.1}}, Input{Action: "pecher"}, noon)
+	res, err = Do(&s, c, cfg, &scriptRNG{floats: []float64{0.01}}, Input{Action: "pecher"}, noon)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -293,7 +295,7 @@ func TestBrokenEquippedRodLeavesSlot(t *testing.T) {
 		t.Fatalf("progress %+v", p)
 	}
 	s.Wear["canne_a_peche"] = 1
-	if _, err := Do(&s, c, config.Default(), &scriptRNG{floats: []float64{0.1}}, Input{Action: "pecher"}, noon); err != nil {
+	if _, err := Do(&s, c, config.Default(), &scriptRNG{floats: []float64{0.01}}, Input{Action: "pecher"}, noon); err != nil {
 		t.Fatal(err)
 	}
 	if s.Inventory["canne_a_peche"] != 0 {

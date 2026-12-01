@@ -240,7 +240,7 @@ var retroIDs = map[string]retroID{
 	"excaver_des_silex":                             {1011, "guess"},
 	"faire_une_sieste":                              {169, "retro"}, // actions/169 "Faire une sieste dans le hamac", joueur/pages goto-jeu_fabriquer_campement
 	"installer_son_campement":                       {1012, "guess"},
-	"pecher":                                        {1013, "guess"},
+	"pecher":                                        {7, "retro"}, // action.html?id=7 « Pêcher », source F-7 (joueur/raw 2026-12-01)
 	"poser_un_filet":                                {1014, "guess"},
 	"poser_un_piege":                                {1015, "guess"},
 	"poser_un_piege_a_loup":                         {1016, "guess"},

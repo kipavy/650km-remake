@@ -34,7 +34,7 @@ func TestConfigDefaults(t *testing.T) {
 	if c.GatherScoutPerPoint != 0.02 || c.GatherMasteryPerPoint != 0.02 || c.GatherHighPerPoint != 0.0667 || c.GatherBonusCap != 1.4 {
 		t.Errorf("Gather bonus = %v %v %v %v", c.GatherScoutPerPoint, c.GatherMasteryPerPoint, c.GatherHighPerPoint, c.GatherBonusCap)
 	}
-	if c.BookOtherChance != 0.25 || c.CraftEnergy != 0 || c.ComaWakeVitals != 50 {
+	if c.BookOtherChance != 1 || c.CraftEnergy != 0 || c.ComaWakeVitals != 50 {
 		t.Errorf("BookOtherChance/CraftEnergy/ComaWakeVitals = %v/%v/%v", c.BookOtherChance, c.CraftEnergy, c.ComaWakeVitals)
 	}
 	if c.Listen != ":8650" || c.DB != "650km.db" || c.Assets != "assets" || c.Data != "data" {
@@ -229,7 +229,7 @@ func TestTravelAndBooksDefaults(t *testing.T) {
 	if err != nil {
 		t.Fatalf("old books.find_chance must still load: %v", err)
 	}
-	if !c.Travel.NamohaOpen || !reflect.DeepEqual(c.Travel.KnownIslands, []string{"shaolan"}) || c.BookOtherChance != 0.25 {
+	if !c.Travel.NamohaOpen || !reflect.DeepEqual(c.Travel.KnownIslands, []string{"shaolan"}) || c.BookOtherChance != 1 {
 		t.Errorf("loaded %+v / %v", c.Travel, c.BookOtherChance)
 	}
 }
@@ -239,7 +239,7 @@ func TestTrapsAndFishingLoad(t *testing.T) {
 	if d.Traps.PlaceEnergy != 5 || d.Traps.CollectMinEnergy != 10 || d.Traps.FirstCollect != FirstCollectNextHour || d.Traps.YieldMax["fosse_a_ours"] != 30 || len(d.Traps.YieldMax) != 9 {
 		t.Errorf("traps defaults = %+v", d.Traps)
 	}
-	if d.Fishing != (FishingConfig{Base: 0.2, PerPoint: 0.01, Max: 0.9, Quantity: [2]int{1, 5}, SecretPerPoint: 0.02}) {
+	if d.Fishing != (FishingConfig{Base: 0, PerPoint: 0.01, Max: 0.9, Quantity: [2]int{1, 10}, SecretPerPoint: 0.02}) {
 		t.Errorf("fishing defaults = %+v", d.Fishing)
 	}
 	c, err := Load(writeCfg(t, "traps:\n  place_energy: 5\n  first_collect: one_hour\n  yield_max:\n    collet: 4\nfishing:\n  max: 1\n"))

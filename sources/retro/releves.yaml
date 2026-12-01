@@ -7,6 +7,8 @@
 #   move_energy      le coût d'un déplacement (se_deplacer) vaut expected
 #   config           la valeur effective de la clé key vaut expected
 #   message          le texte du gain pour qty unités de resource contient text
+#   chance           successes sur trials : la chance du remake (clé key, ou action avec son objet item à 0 aptitude)
+#                    tombe dans l'intervalle de confiance à 95 % (Wilson)
 
 - id: tole_range
   ref: "capture-ecarts.md, Relevés en jeu, 12:20-12:23"
@@ -119,3 +121,50 @@
   kind: config
   key: travel.fish
   expected: "300"
+- id: livres_hors_objectif
+  ref: "joueur autonome, Shaolan, 2026-12-01 21:41-22:15 UTC (niveau 9) : 5 livres non demandés (métallurgie 1, zoologie 1, outillage 1, poterie 1, cuisine 1), chacun au 1er passage sur sa case au niveau 9 ; 93 déplacements, 66 des 67 cases de terre (toutes sauf D-4), 27 repassages sans livre ; ces 5 cases traversées aux niveaux 4 à 6 sans livre"
+  kind: config
+  key: books.other_chance
+  expected: "1"
+- id: peche_canne
+  ref: "joueur autonome, Source F-7, 2026-12-01 20:34-20:43 UTC : 30 « Pêcher » (action.html?id=7), canne à pêche équipée, Pêche 0 (aptitudes.html) ; 29 « Vous ne trouvez pas de poisson cette fois-ci »"
+  kind: chance
+  action: pecher
+  item: canne_a_peche
+  successes: 1
+  trials: 30
+- id: peche_canne_gain
+  ref: "joueur autonome, Source F-7, 2026-12-01 20:36 UTC (joueur/raw, bloc-resultat-message)"
+  kind: message
+  resource: poisson
+  qty: 6
+  text: "Vous récupérez 6 unités de poisson"
+- id: attraper_poissons_range
+  ref: "joueur autonome, Source F-7, 2026-12-01 20:45-20:57 UTC : 40 « Attraper des poissons » (a#75), 27 prises"
+  kind: action_quantity
+  action: attraper_des_poissons
+  observed: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3]
+- id: attraper_poissons_reussite
+  ref: "joueur autonome, Source F-7, 2026-12-01 : 27 prises sur 40, 13 « Les poissons vous ont esquivé et vous vous plantez la main sur un oursin. Vous perdez 1% de santé. »"
+  kind: chance
+  action: attraper_des_poissons
+  successes: 27
+  trials: 40
+- id: trouvailles_deplacement
+  ref: "joueur autonome, Shaolan, 2026-11-28 au 2026-12-01 : 433 déplacements effectifs (478 tentés, 45 refusés), 3 trouvailles hors livres et quête (barre de céréales H-3 et B-5, bouteille de thé glacé D-7), aucune lingette"
+  kind: chance
+  key: move_finds.chance
+  successes: 3
+  trials: 433
+- id: trouvaille_the_glace
+  ref: "joueur autonome, Plaine D-7, 2026-12-01 12:03 UTC (joueur/raw, déplacement a#41)"
+  kind: message
+  resource: bouteille_de_the_glace
+  qty: 1
+  text: "Vous récupérez 1 bouteille de thé glacé"
+- id: objet_civilise_rien
+  ref: "joueur autonome, Site de crash B-3, 2026-12-01 21:41-21:49 UTC : 25 « Rechercher un objet civilisé » (action.html?id=28), 25 « Vous n'avez rien trouvé »"
+  kind: chance
+  action: rechercher_un_objet_civilise
+  successes: 0
+  trials: 25

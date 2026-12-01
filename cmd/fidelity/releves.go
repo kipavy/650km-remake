@@ -6,6 +6,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"io"
+	"math"
 	"os"
 	"regexp"
 	"sort"
@@ -32,6 +33,10 @@ type Releve struct {
 	Resource string `yaml:"resource"`
 	Qty      int    `yaml:"qty"`
 	Text     string `yaml:"text"`
+	// chance: Successes out of Trials, against the remake's chance (config Key, or Action with its Item).
+	Item      string `yaml:"item"`
+	Successes int    `yaml:"successes"`
+	Trials    int    `yaml:"trials"`
 }
 
 // LoadReleves reads the observations, rejecting unknown fields and kinds.
@@ -51,8 +56,10 @@ func LoadReleves(path string) ([]Releve, error) {
 		switch {
 		case r.ID == "" || seen[r.ID]:
 			return nil, fmt.Errorf("%s: id vide ou en double : %q", path, r.ID)
-		case !map[string]bool{"action_quantity": true, "action_energy": true, "move_energy": true, "config": true, "message": true}[r.Kind]:
+		case !map[string]bool{"action_quantity": true, "action_energy": true, "move_energy": true, "config": true, "message": true, "chance": true}[r.Kind]:
 			return nil, fmt.Errorf("%s: %s: kind inconnu %q", path, r.ID, r.Kind)
+		case r.Kind == "chance" && (r.Trials < 1 || r.Successes < 0 || r.Successes > r.Trials || (r.Key == "") == (r.Action == "")):
+			return nil, fmt.Errorf("%s: %s: chance demande 0 <= successes <= trials, trials >= 1, et key ou action", path, r.ID)
 		}
 		seen[r.ID] = true
 	}
@@ -231,6 +238,16 @@ func CheckReleves(rs []Releve, c *content.Content, cfg config.Config, cv configV
 			}
 			g.Remake = r.Key + " = " + v
 			g.OK = v == r.Expected
+		case "chance":
+			lo, hi := wilson(r.Successes, r.Trials)
+			g.Expected = fmt.Sprintf("%d sur %d (%.3f, IC 95 %% %.3f–%.3f)", r.Successes, r.Trials, float64(r.Successes)/float64(r.Trials), lo, hi)
+			p, what, ok := remakeChance(r, c, cfg, cv)
+			if !ok {
+				g.Remake = what
+				break
+			}
+			g.Remake = fmt.Sprintf("%s = %.3f", what, p)
+			g.OK = p >= lo-1e-9 && p <= hi+1e-9
 		case "message":
 			g.Expected = "« " + r.Text + " »"
 			text, err := web.GainText(r.Qty, game.Name(c, r.Resource))
@@ -251,6 +268,48 @@ func CheckReleves(rs []Releve, c *content.Content, cfg config.Config, cv configV
 		return out[i].ID < out[j].ID
 	})
 	return out
+}
+
+// wilson is the 95 % Wilson score interval of k successes out of n.
+func wilson(k, n int) (lo, hi float64) {
+	const z = 1.96
+	p, nf := float64(k)/float64(n), float64(n)
+	d := 1 + z*z/nf
+	mid := (p + z*z/(2*nf)) / d
+	half := z * math.Sqrt(p*(1-p)/nf+z*z/(4*nf*nf)) / d
+	return max(mid-half, 0), min(mid+half, 1)
+}
+
+// remakeChance is the success chance the remake gives to what a chance observation counts: a configuration key, rod
+// fishing with r.Item at 0 aptitude, a gather action that may fail, or a search, which finds nothing yet.
+func remakeChance(r Releve, c *content.Content, cfg config.Config, cv configView) (float64, string, bool) {
+	if r.Key != "" {
+		v, ok := cv.value(r.Key)
+		if !ok {
+			return 0, r.Key + " absente", false
+		}
+		p, err := strconv.ParseFloat(v, 64)
+		if err != nil {
+			return 0, r.Key + " = " + v + " (pas un nombre)", false
+		}
+		return p, r.Key, true
+	}
+	act, ok := c.Actions[r.Action]
+	if !ok {
+		return 0, "action inconnue " + r.Action, false
+	}
+	switch act.Kind {
+	case "fish":
+		if _, ok := c.Items[r.Item]; !ok {
+			return 0, "objet inconnu " + r.Item, false
+		}
+		return game.FishChance(&game.State{}, c, cfg, r.Item), act.ID + " avec " + r.Item, true
+	case "gather":
+		return 1 - act.Fail, act.ID + " (1 − fail)", true
+	case "search":
+		return 0, act.ID + " (ne trouve rien)", true
+	}
+	return 0, "chance non calculée pour " + act.Kind, false
 }
 
 func joinInts(v []int) string {

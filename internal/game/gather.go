@@ -105,6 +105,16 @@ func gather(s *State, c *content.Content, cfg config.Config, r RNG, act content.
 	if act.Yields == "" {
 		return refuse("Action indisponible.")
 	}
+	if act.Fail > 0 && r.Float64() < act.Fail { // a miss (« Attraper des poissons », retro): the energy and some health are lost
+		s.Vitals[content.Energie] -= act.Energy
+		msg := act.FailMessage
+		if act.FailHealth > 0 {
+			addVital(s, content.Sante, -act.FailHealth)
+			msg += fmt.Sprintf(" Vous perdez %d%% de santé.", act.FailHealth)
+		}
+		res.Messages = append(res.Messages, msg)
+		return nil
+	}
 	q, ok := gatherQuantity(s, c, cfg, r, act, now)
 	if !ok {
 		return refuse("Action indisponible.")

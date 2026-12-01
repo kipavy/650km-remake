@@ -189,20 +189,22 @@ func TestGeneratedTargetsAddToStock(t *testing.T) {
 	}
 }
 
-func TestLevelUpRealData8To9(t *testing.T) {
+// TestLevelUpRealData10To11: level 10 (lingette parfumée, retro) is the last of the data, 11 the first generated.
+func TestLevelUpRealData10To11(t *testing.T) {
 	c := loadReal(t)
-	if HasLevelData(c, 9) {
-		t.Skip("level 9 is in the data now")
+	if !HasLevelData(c, 10) || HasLevelData(c, 11) {
+		t.Fatal("the data should list levels 1 to 10 (Niveaux.wiki and the retro), not 11")
 	}
-	s := realAtLevel(t, c, 8)
+	s := realAtLevel(t, c, 10)
+	s.Inventory["coquillage"] = 100
 	satisfy(&s, c)
 	if err := LevelUp(&s, c, config.Default(), noon); err != nil {
 		t.Fatal(err)
 	}
-	if s.Level != 9 || s.ObjectivesLevel != 9 || len(s.Objectives) < 2 || len(s.Objectives) > 6 {
+	if s.Level != 11 || s.ObjectivesLevel != 11 || len(s.Objectives) < 2 || len(s.Objectives) > 6 {
 		t.Fatalf("level %d, objectives %d %v", s.Level, s.ObjectivesLevel, s.Objectives)
 	}
-	if !GeneratedLevel(c, 9) || GeneratedLevel(c, 8) {
+	if !GeneratedLevel(c, 11) || GeneratedLevel(c, 10) || GeneratedLevel(c, 9) {
 		t.Error("GeneratedLevel")
 	}
 	// resources are kept on level-up (guess, to check on the retro)
@@ -228,30 +230,27 @@ func TestLevelUpRealData8To9(t *testing.T) {
 	Repair(&back, c)
 	back.Inventory["bois"] += 5000
 	back.AP += 5000
-	ps := Progress(&back, c)
-	got := make([]content.Objective, len(ps))
-	for i, p := range ps {
-		got[i] = p.Objective
-	}
+	Progress(&back, c)
+	got := back.Objectives // stored as drawn; Progress may halve them (Journal des Anciens, from level 10)
 	if !reflect.DeepEqual(got, want) {
 		t.Errorf("objectives changed after reload:\n%v\n%v", got, want)
 	}
 
-	// 9 -> 10 once the generated objectives are met
+	// 11 -> 12 once the generated objectives are met
 	satisfy(&back, c)
 	if err := LevelUp(&back, c, config.Default(), noon); err != nil {
 		t.Fatal(err)
 	}
-	if back.Level != 10 || back.ObjectivesLevel != 10 || reflect.DeepEqual(back.Objectives, want) {
+	if back.Level != 12 || back.ObjectivesLevel != 12 || reflect.DeepEqual(back.Objectives, want) {
 		t.Errorf("level %d (%d) %v", back.Level, back.ObjectivesLevel, back.Objectives)
 	}
 }
 
 func TestLevelUpGeneratedRefusedIncomplete(t *testing.T) {
 	c := loadReal(t)
-	s := realAtLevel(t, c, 9)
+	s := realAtLevel(t, c, 11)
 	Repair(&s, c)
-	if s.ObjectivesLevel != 9 || len(s.Objectives) == 0 {
+	if s.ObjectivesLevel != 11 || len(s.Objectives) == 0 {
 		t.Fatalf("Repair did not generate: %d %v", s.ObjectivesLevel, s.Objectives)
 	}
 	before := clone(s)

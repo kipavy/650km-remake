@@ -29,9 +29,12 @@
   requires: ""
   camp_only: false
   vital: ""
-  min: 0
-  max: 0
-  source: wiki
+  min: 1
+  max: 3
+  fail: 0.325
+  fail_message: Les poissons vous ont esquivé et vous vous plantez la main sur un oursin.
+  fail_health: 1
+  source: retro
 - id: boire_de_l_eau
   name: Boire de l'eau
   retro_id: 1001
@@ -345,8 +348,8 @@
   source: retro
 - id: pecher
   name: Pêcher
-  retro_id: 1013
-  retro_id_source: guess
+  retro_id: 7
+  retro_id_source: retro
   image: Pêcher.gif
   kind: fish
   energy: 5
