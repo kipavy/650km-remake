@@ -10,15 +10,17 @@ import (
 )
 
 // objectifs.html lists every objective of the level with its state, after the captures
-// sources/retro/2026-11-28-details/pages/jeu/objectifs.html:268-372 (level 0) and joueur/pages crawl-jeu_objectifs.html (level 1).
-// The texts are the retro's for resources, the camp and constructions; the other kinds (equipment, kill, adventure
-// points, gauge) have no capture and their wording is a guess. jouer.html keeps the short « Objectifs restants » block.
+// sources/retro/2026-11-28-details/pages/jeu/objectifs.html:268-372 (level 0), joueur/pages crawl-jeu_objectifs.html (level 1)
+// and joueur/pages *-goto-jeu_objectifs.html (« niveau 2 » to « niveau 10 »). A card is a title, an optional hint and a
+// state line. Kill and gauge objectives have no capture and their wording is a guess. jouer.html keeps the short
+// « Objectifs restants » block.
 
 type objectifCard struct {
 	Image, Name string
 	Class       string // objectif-atteint / objectif-non-atteint
 	Verb, Qty   string // « Posséder », « 50 »
-	Unit        string // « unités de » (resources)
+	Unit        string // « unités de » (resources, counted items, adventure points)
+	Equip       bool   // « Etre équipé d'un(e) <span>name</span>. »
 	Hint        string
 	Done        bool
 	MissingQty  string // « 50 unité(s) » when something is missing
@@ -34,6 +36,15 @@ type objectifsData struct {
 	LastLevel  bool
 }
 
+// Hints of the retro objectifs.html (joueur/pages captures).
+const (
+	hintResource = "Certaines compétences et artefacts peuvent vous aider à ramasser cette ressource."
+	hintCamp     = "Vous pouvez construire cet élément dans votre campement."
+	hintRecipe   = "Vous pouvez construire cet élément si vous possédez le livre adéquat." // collet tranchant
+	hintBook     = "Les livres se trouvent au hasard de vos déplacements sur l'île."
+	hintEquip    = "Vous pouvez trouver cet objet ou le fabriquer si vous possédez le livre adéquat."
+)
+
 func (s *server) objectifCard(p game.ObjectiveProgress) objectifCard {
 	o := p.Objective
 	need := max(o.Count, 1)
@@ -43,30 +54,42 @@ func (s *server) objectifCard(p game.ObjectiveProgress) objectifCard {
 		c.Class = "objectif-atteint"
 	}
 	missing := max(need-p.Have, 0)
+	units := func() {
+		c.Unit = "unités de"
+		c.MissingQty, c.MissingTail = fmt.Sprintf("%d unité(s)", missing), " de "+c.Name+" pour remplir cet objectif."
+	}
 	switch o.Kind {
 	case "own_camp":
 		c.Name, c.Image = "campement", campObjectiveImage
 		c.Hint = "Vous pouvez installer votre campement où cela vous semble judicieux."
 	case "own_resource":
-		c.Unit = "unités de"
-		c.Hint = "Certaines compétences et artefacts peuvent vous aider à ramasser cette ressource."
-		c.MissingQty, c.MissingTail = fmt.Sprintf("%d unité(s)", missing), " de "+name+" pour remplir cet objectif."
+		units()
+		c.Hint = hintResource
 	case "own_item":
-		if s.content.Items[o.Target].Category == "camp" {
-			c.Hint = "Vous pouvez construire cet élément dans votre campement."
-		} else if s.content.Items[o.Target].Category == "book" {
-			c.Hint, c.Guess = "Les livres se trouvent sur l'île.", true // guess: the retro does not say where
-		} else {
-			c.Hint, c.Guess = "Vous pouvez fabriquer cet objet.", true
+		_, recipe := recipeOf(s.content, o.Target)
+		switch cat := s.content.Items[o.Target].Category; {
+		case need > 1:
+			units() // « 10 unités de ficelle », « 5 unités de hameçon »: no hint
+		case cat == "camp":
+			c.Hint = hintCamp
+		case cat == "book":
+			c.Hint = hintBook
+		case recipe:
+			c.Hint = hintRecipe // seen for the collet tranchant only; guess for the other crafted items
+			c.Guess = o.Target != "collet_tranchant"
 		}
+		// no recipe (lingette parfumée): no hint
 	case "equipped":
-		c.Verb, c.Guess = "Équiper", true
+		c.Equip, c.Hint = true, hintEquip // seen for fronde, canne à pêche, veste and pantalon en tissu
+		if _, recipe := recipeOf(s.content, o.Target); !recipe {
+			c.Guess = true
+		}
 	case "kill":
 		c.Verb, c.Guess = "Tuer", true
 		c.MissingQty, c.MissingTail = fmt.Sprint(missing), " "+name+" pour remplir cet objectif."
 	case "ap":
-		c.Verb, c.Name, c.Guess = "Gagner", "points d'aventure", true
-		c.MissingQty, c.MissingTail = fmt.Sprint(missing), " points d'aventure pour remplir cet objectif."
+		c.Name = "point d'aventure"
+		units()
 	case "vital":
 		vn, img := vitalName(content.Vital(o.Target))
 		c.Verb, c.Qty, c.Name, c.Image, c.Guess = "Atteindre", fmt.Sprintf("%d %% de", need), strings.ToLower(vn), img, true

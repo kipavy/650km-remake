@@ -69,7 +69,7 @@ func TestObjectifsPage(t *testing.T) {
 		s.Inventory["bois"], s.Inventory["feuille"], s.Inventory["pierre"] = 50, 50, 50
 	})
 	body = e.get(t, c, "/jeu/objectifs.html")
-	if !strings.Contains(body, `action="/jeu/niveau_suivant.html"`) || strings.Count(body, `class="objectif-atteint"`) != 5 || !strings.Contains(flat(body), "Vous avez rempli cet objectif.") {
+	if !strings.Contains(body, `action="/jeu/niveau_suivant.html"`) || strings.Count(body, `class="objectif-atteint"`) != 5 || !strings.Contains(flat(body), "Bravo vous avez rempli cet objectif.") {
 		t.Error("level-up button or done cards missing")
 	}
 	f := e.postTo(t, c, "/jeu/niveau_suivant.html", "/jeu/objectifs.html", map[string][]string{})
@@ -544,14 +544,52 @@ func TestEveryCampRecipeReachableFromCampement(t *testing.T) {
 	}
 }
 
-// A book objective says where books are found (guess), not that it can be crafted.
-func TestObjectifCardBook(t *testing.T) {
-	c, err := content.Load("../../data")
-	if err != nil {
-		t.Fatal(err)
+// The cards of the retro objectifs.html captured by the autonomous player (joueur/pages *-goto-jeu_objectifs.html,
+// « niveau 2 » to « niveau 10 »): title, hint and state line, gathered here on a single level.
+func TestObjectifCardsRetro(t *testing.T) {
+	objs := []content.Objective{
+		{Kind: "own_item", Target: "manuel_de_couture_1", Count: 1},
+		{Kind: "equipped", Target: "canne_a_peche", Count: 1},
+		{Kind: "own_item", Target: "ficelle", Count: 10},
+		{Kind: "own_item", Target: "hamecon", Count: 5},
+		{Kind: "own_item", Target: "collet_tranchant", Count: 1},
+		{Kind: "own_item", Target: "lingette_parfumee", Count: 1},
+		{Kind: "own_resource", Target: "poisson", Count: 25},
+		{Kind: "ap", Count: 99},
 	}
-	card := (&server{content: c}).objectifCard(game.ObjectiveProgress{Objective: content.Objective{Kind: "own_item", Target: "manuel_de_survie_1", Count: 1}})
-	if card.Hint != "Les livres se trouvent sur l'île." || !card.Guess {
-		t.Errorf("book card: %q guess=%v", card.Hint, card.Guess)
+	e := newEnvWith(t, "../../assets", "../../data", nil, func(c *content.Content) { c.Levels[0].Objectives = objs })
+	c := e.player(t)
+	e.setState(t, func(s *game.State) {
+		s.Inventory["manuel_de_couture_1"], s.Inventory["hamecon"], s.Inventory["poisson"] = 1, 5, 6
+		s.AP = 85
+	})
+	body := e.get(t, c, "/jeu/objectifs.html")
+	text := flat(body)
+	for _, want := range []string{
+		"Posséder 1 manuel de couture 1. Les livres se trouvent au hasard de vos déplacements sur l'île. Bravo vous avez rempli cet objectif.",
+		"Etre équipé d'un(e) canne à pêche. Vous pouvez trouver cet objet ou le fabriquer si vous possédez le livre adéquat. Vous n'avez pas encore rempli cet objectif.",
+		"Posséder 10 unités de ficelle. Il vous manque encore 10 unité(s) de ficelle pour remplir cet objectif.",
+		"Posséder 5 unités de hameçon. Bravo vous avez rempli cet objectif.",
+		"Posséder 1 collet tranchant. Vous pouvez construire cet élément si vous possédez le livre adéquat. Vous n'avez pas encore rempli cet objectif.",
+		"Posséder 1 lingette parfumée. Vous n'avez pas encore rempli cet objectif.",
+		"Posséder 25 unités de poisson. Certaines compétences et artefacts peuvent vous aider à ramasser cette ressource. Il vous manque encore 19 unité(s) de poisson pour remplir cet objectif.",
+		"Posséder 99 unités de point d'aventure. Il vous manque encore 14 unité(s) de point d'aventure pour remplir cet objectif.",
+	} {
+		if !strings.Contains(text, want) {
+			t.Errorf("objectifs.html lacks %q", want)
+		}
+	}
+	// the retro markup of an equipment title and of a done state line
+	for _, want := range []string{
+		`<p> Etre équipé d'un(e) <span class="bold_vert">canne à pêche</span>. </p>`,
+		`<p> <span class="bold_vert"> Bravo vous avez rempli cet objectif. </span> </p>`,
+		`<p> Il vous manque encore <span class="bold-orange"> 10 unité(s)</span> de ficelle pour remplir cet objectif.</p>`,
+	} {
+		if !strings.Contains(body, want) {
+			t.Errorf("objectifs.html lacks the markup %q", want)
+		}
+	}
+	if strings.Count(body, `class="objectif-atteint"`) != 2 {
+		t.Error("done cards wrong")
 	}
 }

@@ -1,9 +1,10 @@
 {{/*
-  Page objectifs. Source : sources/retro/2026-11-28-details/pages/jeu/objectifs.html:268-372 (niveau 0) et
-  /srv/650km/joueur/pages/crawl-jeu_objectifs.html (niveau 1, texte des constructions). guess : les objectifs d'équipement,
-  de chasse, de points d'aventure et de jauge (aucune capture), le texte d'un objectif rempli, le bouton de passage de niveau
-  (le rétro y va par un lien GET /jeu/niveau_suivant.html ; ici un POST avec jeton, la route change l'état) et le message
-  quand il n'y a pas de niveau suivant. Le passage de niveau revient sur cette page, comme le rétro.
+  Page objectifs. Sources : sources/retro/2026-11-28-details/pages/jeu/objectifs.html:268-372 (niveau 0),
+  /srv/650km/joueur/pages/crawl-jeu_objectifs.html (niveau 1) et /srv/650km/joueur/pages/*-goto-jeu_objectifs.html
+  (niveaux 2 à 10 : livres, équipement, objets comptés, points d'aventure, objectif rempli). guess : les objectifs de
+  chasse et de jauge (aucune capture), le bouton de passage de niveau (le rétro y va par un lien GET
+  /jeu/niveau_suivant.html ; ici un POST avec jeton, la route change l'état) et le message quand il n'y a pas de niveau
+  suivant. Le passage de niveau revient sur cette page, comme le rétro.
 */}}{{define "content"}}
 <div id="message">
     {{with .Flash}}{{if .Error}}<div id="message-erreur">{{range .Messages}}{{.}} {{end}}</div>{{end}}{{end}}
@@ -15,13 +16,13 @@
 
 <div id="cadre-objectif">
     {{range .Cards}}<div class="cadre-sous-objectif">
-        {{if .Image}}<img src="{{.Image}}" width="60" height="60" alt="{{.Name}}" class="{{.Class}}" />{{end}}
-        <p> {{.Verb}} <span class="bold_vert"> {{.Qty}}
+        {{if .Image}}<img src="{{.Image}}" width="60" height="60" class="{{.Class}}" />{{end}}
+        {{if .Equip}}<p> Etre équipé d'un(e) <span class="bold_vert">{{.Name}}</span>. </p>{{else}}<p> {{.Verb}} <span class="bold_vert"> {{.Qty}}
                 {{if .Unit}}{{.Unit}}{{end}}
                 {{.Name}}.
-        </span> </p>
+        </span> </p>{{end}}
         {{if .Hint}}<p> {{.Hint}} </p>{{end}}
-        {{if .Done}}<p> Vous avez rempli cet objectif. </p>{{else if .MissingQty}}<p> Il vous manque encore <span class="bold-orange"> {{.MissingQty}}</span>{{.MissingTail}}</p>{{else}}<p> Vous n'avez pas encore rempli cet objectif. </p>{{end}}
+        {{if .Done}}<p> <span class="bold_vert"> Bravo vous avez rempli cet objectif. </span> </p>{{else if .MissingQty}}<p> Il vous manque encore <span class="bold-orange"> {{.MissingQty}}</span>{{.MissingTail}}</p>{{else}}<p> Vous n'avez pas encore rempli cet objectif. </p>{{end}}
     </div>
     {{end}}
 </div>
