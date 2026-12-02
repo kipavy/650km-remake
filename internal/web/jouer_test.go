@@ -322,7 +322,7 @@ func TestJouerLevelUpButton(t *testing.T) {
 	if strings.Contains(body, "objectif_passeniveau.jpg") || !strings.Contains(body, "Objectifs restants") {
 		t.Error("level-up button shown before the objectives are done")
 	}
-	e.setState(t, func(s *game.State) { s.GatheredLevel, s.Gathered = s.Level, map[string]int{"feuille": 5} })
+	e.setState(t, func(s *game.State) { s.Inventory["feuille"] = 5 })
 	body = e.get(t, c, "/jeu/jouer.html")
 	if !strings.Contains(body, `action="/jeu/niveau_suivant.html"`) || !strings.Contains(body, `src="/media/7/images/objectif_passeniveau.jpg"`) || strings.Contains(body, "Objectifs restants") {
 		t.Error("level-up button missing once the objectives are done")

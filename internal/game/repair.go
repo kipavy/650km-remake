@@ -72,7 +72,7 @@ func Repair(s *State, c *content.Content) {
 		}
 	}
 	assignBookCells(s, c)
-	migrateGathered(s, c) // calls ensureObjectives
+	ensureObjectives(s, c)
 	if giveAddon(s, c) {
 		appendLog(s, "Vous recevez : "+Name(c, AddonItem)+".")
 	}

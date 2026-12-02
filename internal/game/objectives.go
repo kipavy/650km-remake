@@ -121,7 +121,7 @@ func around(r *rand.Rand, base int) int {
 }
 
 // generateObjectives draws 2 to 6 objectives for level n. Every category is drawn independently;
-// resources are amounts to gather during the level; crafts, kills and AP add to the current stock, kills and AP. Books are never asked.
+// targets add to the current stock, kills and AP. Books are never asked.
 func generateObjectives(s *State, c *content.Content, n int) []content.Objective {
 	r := levelRNG(s, n)
 	var bases []baseResource
@@ -137,7 +137,7 @@ func generateObjectives(s *State, c *content.Content, n int) []content.Objective
 	used := map[string]bool{}
 	addResource := func(b baseResource) {
 		used[b.id] = true
-		out = append(out, content.Objective{Kind: "own_resource", Target: b.id, Count: max(around(r, b.k*n), 1)}) // to gather during the level (addGathered)
+		out = append(out, content.Objective{Kind: "own_resource", Target: b.id, Count: s.Inventory[b.id] + max(around(r, b.k*n), 1)})
 	}
 	pickRes, pickKill, pickCraft, pickVital, pickAP := r.Float64() < resourceChance, r.Float64() < killChance,
 		r.Float64() < craftChance, r.Float64() < vitalChance, r.Float64() < apChance
@@ -158,8 +158,11 @@ func generateObjectives(s *State, c *content.Content, n int) []content.Objective
 				continue
 			}
 			used[id] = true
-			// own_item even for a crafted resource: crafting does not count as gathering (addGathered)
-			out = append(out, content.Objective{Kind: "own_item", Target: id, Count: s.Inventory[id] + 1})
+			kind := "own_item"
+			if _, ok := c.Resources[id]; ok {
+				kind = "own_resource"
+			}
+			out = append(out, content.Objective{Kind: kind, Target: id, Count: s.Inventory[id] + 1})
 		}
 	}
 	addVital := func() {
