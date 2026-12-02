@@ -47,6 +47,8 @@ type State struct {
 	Objectives       []content.Objective `json:",omitempty"` // generated objectives of ObjectivesLevel (levels beyond the data)
 	ObjectivesLevel  int                 `json:",omitempty"`
 	ObjectivesIsland string              `json:",omitempty"` // island the generated objectives were drawn for
+	Gathered         map[string]int      `json:",omitempty"` // resource id -> units gained by actions since level GatheredLevel began (own_resource objectives)
+	GatheredLevel    int                 `json:",omitempty"` // level Gathered counts for; 0 on saves from before the counter (see migrateGathered)
 	Traps            []Trap              `json:",omitempty"` // placed traps
 	ShopPoints       int                 `json:",omitempty"` // fictitious shop currency
 	ShopDay          string              `json:",omitempty"` // date (cfg.Location) the daily allowance was last paid up to; empty on old saves
@@ -77,18 +79,19 @@ func NewState(c *content.Content, cfg config.Config, start Pos, now time.Time) S
 		vitals[v] = 100
 	}
 	s := State{
-		Vitals:     vitals,
-		Pos:        start,
-		Start:      start,
-		Inventory:  map[string]int{},
-		Equipped:   map[string]string{},
-		Level:      1,
-		Aptitudes:  map[string]int{},
-		LastHour:   hourFloor(now),
-		LastEnergy: newLastEnergy(cfg, now),
-		LastDay:    dayIn(now, location(cfg)),
-		ShopDay:    dayIn(now, location(cfg)), // no allowance on day 0
-		Created:    now.UTC(),
+		Vitals:        vitals,
+		Pos:           start,
+		Start:         start,
+		Inventory:     map[string]int{},
+		Equipped:      map[string]string{},
+		Level:         1,
+		Aptitudes:     map[string]int{},
+		GatheredLevel: 1,
+		LastHour:      hourFloor(now),
+		LastEnergy:    newLastEnergy(cfg, now),
+		LastDay:       dayIn(now, location(cfg)),
+		ShopDay:       dayIn(now, location(cfg)), // no allowance on day 0
+		Created:       now.UTC(),
 	}
 	visit(&s, start)
 	discoverIsland(&s, start.Island)

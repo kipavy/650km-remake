@@ -50,8 +50,11 @@ func TestObjectifsPage(t *testing.T) {
 	if strings.Count(body, `class="objectif-non-atteint"`) != 2 || !strings.Contains(body, `id="aobjectifs" class="active"`) || strings.Contains(body, "objectif_passeniveau") {
 		t.Error("cards, active icon or level-up button wrong")
 	}
-	// level 1 of the retro (displayed « niveau 1 »), with a partial stock
-	e.setState(t, func(s *game.State) { s.Level = 2; s.Inventory["feuille"] = 20 })
+	// level 1 of the retro (displayed « niveau 1 »), 20 feuilles gathered during the level (the stock does not count)
+	e.setState(t, func(s *game.State) {
+		s.Level, s.GatheredLevel, s.Gathered = 2, 2, map[string]int{"feuille": 20}
+		s.Inventory["feuille"] = 200
+	})
 	text = flat(e.get(t, c, "/jeu/objectifs.html"))
 	for _, want := range []string{
 		"Vous êtes au niveau 1.",
@@ -66,7 +69,7 @@ func TestObjectifsPage(t *testing.T) {
 	// all done: the level-up button, which comes back on this page
 	e.setState(t, func(s *game.State) {
 		s.Inventory["abri_de_fortune"], s.Inventory["recuperateur_d_eau"] = 1, 1
-		s.Inventory["bois"], s.Inventory["feuille"], s.Inventory["pierre"] = 50, 50, 50
+		s.Gathered = map[string]int{"bois": 50, "feuille": 50, "pierre": 50}
 	})
 	body = e.get(t, c, "/jeu/objectifs.html")
 	if !strings.Contains(body, `action="/jeu/niveau_suivant.html"`) || strings.Count(body, `class="objectif-atteint"`) != 5 || !strings.Contains(flat(body), "Vous avez rempli cet objectif.") {

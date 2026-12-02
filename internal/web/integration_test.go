@@ -131,7 +131,10 @@ func TestRealDataLevel1(t *testing.T) {
 
 	// level 1 of the retro (data level 2): the objectives are met end to end, the abri and the water collector
 	// being built from campement.html (fabriquer_campement.html), then the level is passed from objectifs.html
-	e.setState(t, func(s *game.State) { s.Inventory["bois"], s.Inventory["feuille"], s.Inventory["pierre"] = 70, 110, 70 })
+	e.setState(t, func(s *game.State) {
+		s.Inventory["bois"], s.Inventory["feuille"], s.Inventory["pierre"] = 70, 110, 70
+		s.GatheredLevel, s.Gathered = s.Level, map[string]int{"bois": 50, "feuille": 50, "pierre": 50} // gathered during the level
+	})
 	for _, id := range []string{"73", "75"} {
 		if rec := e.ajaxGet(t, ck, "/jeu/fabriquer_campement.html?id="+id, sameOrigin); rec.Code != http.StatusSeeOther {
 			t.Fatalf("build %s: %d", id, rec.Code)

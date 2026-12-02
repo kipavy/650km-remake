@@ -160,6 +160,7 @@ func collectTrap(s *State, c *content.Content, cfg config.Config, r RNG, act con
 	bonus := cfg.Traps.BonusPerPoint * float64(s.Aptitudes[trapAptitudes[act.Yields]])
 	q := int(math.Round(float64(1+r.Intn(k)) * (1 + bonus)))
 	s.Inventory[act.Yields] += q
+	addGathered(s, act.Yields, q)
 	res.Found = map[string]int{act.Yields: q}
 	name := Name(c, t.Item)
 	res.Messages = append(res.Messages, fmt.Sprintf("Vous relevez votre %s : %d x %s.", name, q, Name(c, act.Yields)))
@@ -210,6 +211,7 @@ func fish(s *State, c *content.Content, cfg config.Config, r RNG, act content.Ac
 	base := f.Quantity[0] + r.Intn(f.Quantity[1]-f.Quantity[0]+1)
 	q := int(math.Round(float64(base) * (1 + f.SecretPerPoint*float64(s.Aptitudes["secret_du_pecheur"]))))
 	s.Inventory[act.Yields] += q
+	addGathered(s, act.Yields, q)
 	res.Found = map[string]int{act.Yields: q}
 	// shown as the retro's gain block « Vous récupérez 6 unités de poisson » (web.gain drops this line)
 	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, act.Yields)))

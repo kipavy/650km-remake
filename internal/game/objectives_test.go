@@ -31,8 +31,11 @@ func satisfy(s *State, c *content.Content) {
 		case "own_camp":
 			camp := s.Pos
 			s.Camp = &camp
-		case "own_item", "own_resource":
+		case "own_item":
 			s.Inventory[o.Target] = max(s.Inventory[o.Target], o.Count)
+		case "own_resource":
+			s.Inventory[o.Target] = max(s.Inventory[o.Target], o.Count)
+			addGathered(s, o.Target, o.Count-gathered(s, o.Target))
 		case "kill":
 			if s.Kills == nil {
 				s.Kills = map[string]int{}
@@ -143,7 +146,7 @@ func findSeed(t *testing.T, c *content.Content, s State, n int, kind string) (in
 	return 0, content.Objective{}
 }
 
-func TestGeneratedTargetsAddToStock(t *testing.T) {
+func TestGeneratedTargets(t *testing.T) {
 	c := loadReal(t)
 	s := realAtLevel(t, c, 12)
 	seed, o := findSeed(t, c, s, 12, "own_resource")
@@ -155,11 +158,12 @@ func TestGeneratedTargetsAddToStock(t *testing.T) {
 	if o.Count < int(0.8*float64(k*12)) || o.Count > int(1.2*float64(k*12))+1 {
 		t.Errorf("%v: amount outside k*N*[0.8,1.2]", o)
 	}
+	// a resource is an amount to gather during the level, whatever the stock (retro « Niveau 10 »)
 	s.Inventory[o.Target] = 1000
 	after := generateObjectives(&s, c, 12)
 	i := slices.IndexFunc(after, func(x content.Objective) bool { return x.Kind == o.Kind && x.Target == o.Target })
-	if i < 0 || after[i].Count != o.Count+1000 {
-		t.Errorf("target ignores the stock: before %v, after %v", o, after)
+	if i < 0 || after[i].Count != o.Count {
+		t.Errorf("resource target depends on the stock: before %v, after %v", o, after)
 	}
 
 	s = realAtLevel(t, c, 12)
@@ -211,9 +215,9 @@ func TestLevelUpRealData10To11(t *testing.T) {
 	if s.Inventory["coquillage"] < 100 {
 		t.Errorf("stock removed: %v", s.Inventory)
 	}
-	for _, o := range s.Objectives {
-		if o.Kind == "own_resource" && slices.ContainsFunc(baseResources, func(b baseResource) bool { return b.id == o.Target }) && o.Count <= s.Inventory[o.Target] {
-			t.Errorf("%v already met with stock %d", o, s.Inventory[o.Target])
+	for _, p := range Progress(&s, c) {
+		if o := p.Objective; o.Kind == "own_resource" && (p.Done || p.Have != 0) {
+			t.Errorf("%v already met or started (%d) with stock %d", o, p.Have, s.Inventory[o.Target])
 		}
 	}
 

@@ -122,6 +122,7 @@ func gather(s *State, c *content.Content, cfg config.Config, r RNG, act content.
 	yields := eventGatherYield(s, c, cfg, now, act)
 	s.Vitals[content.Energie] -= act.Energy
 	s.Inventory[yields] += q
+	addGathered(s, yields, q)
 	res.Found = map[string]int{yields: q}
 	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, yields)))
 	return nil

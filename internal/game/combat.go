@@ -250,6 +250,7 @@ func win(s *State, a content.Animal, cb *Combat) {
 		}
 		for id, q := range a.Loot {
 			s.Inventory[id] += q
+			addGathered(s, id, q) // the hunt feeds the viande objectives (joueur, log.jsonl)
 		}
 	}
 	cb.AP = a.AP
@@ -274,6 +275,7 @@ func addLoot(s *State, cb *Combat, loot map[string]int) {
 		}
 		cb.Loot[id] += q
 		s.Inventory[id] += q
+		addGathered(s, id, q)
 	}
 }
 

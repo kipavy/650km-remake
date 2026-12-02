@@ -46,7 +46,12 @@ func TestProgressLevel1(t *testing.T) {
 		}
 	}
 	s.Camp = &Pos{}
-	s.Inventory["fruit"] = 50
+	s.Inventory["fruit"] = 50 // the stock does not count: the fruit must be gathered during the level
+	if ps := Progress(&s, c); ps[1].Done || ps[1].Have != 0 {
+		t.Errorf("stock counted: %v", ps[1])
+	}
+	addGathered(&s, "fruit", 50)
+	s.Inventory["fruit"] = 0 // and what was gathered stays counted once eaten
 	ps := Progress(&s, c)
 	if len(ps) != 2 {
 		t.Fatalf("got %d objectives", len(ps))
@@ -82,12 +87,15 @@ func TestLevelUpGrantsSix(t *testing.T) {
 	c := levelContent()
 	s := levelState()
 	s.Camp = &Pos{}
-	s.Inventory["fruit"] = 50
+	addGathered(&s, "fruit", 50)
 	if err := LevelUp(&s, c, config.Default(), noon); err != nil {
 		t.Fatal(err)
 	}
 	if s.Level != 2 || s.AptitudePoints != 6 {
 		t.Errorf("level %d points %d", s.Level, s.AptitudePoints)
+	}
+	if s.GatheredLevel != 2 || gathered(&s, "fruit") != 0 {
+		t.Errorf("counter not reset on level-up: level %d %v", s.GatheredLevel, s.Gathered)
 	}
 }
 
@@ -171,12 +179,7 @@ func TestLevelUpAdvancesFirst(t *testing.T) {
 	cfg := config.Default()
 	s := NewState(c, cfg, Pos{}, paris(2026, 11, 21, 23, 0))
 	s.Camp = &Pos{}
-	s.Inventory["fruit"] = 52
-	before := clone(s)
-	err := LevelUp(&s, c, cfg, paris(2026, 11, 22, 0, 30)) // 52 - 5 spoiled = 47 < 50
-	if !errors.Is(err, ErrRefused) || !reflect.DeepEqual(s, before) {
-		t.Fatalf("err %v, state changed %v", err, !reflect.DeepEqual(s, before))
-	}
+	addGathered(&s, "fruit", 50)
 	s.Inventory["fruit"] = 55
 	if err := LevelUp(&s, c, cfg, paris(2026, 11, 22, 0, 30)); err != nil {
 		t.Fatal(err)
