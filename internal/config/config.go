@@ -220,13 +220,18 @@ func DefaultFishing() FishingConfig {
 
 // MoveFindsConfig holds the common artefacts found while moving: each move finds one with Chance, drawn by the Items
 // weights (« Vous récupérez 1 barre de céréales », retro 2026-11-29 and 2026-12-01; forum:26949, forum:45440).
+//
+// ObjectiveChance is the chance, on a move, to find an item of Items that the current level asks to own and that the
+// player still lacks: the retro player found no lingette parfumée in 433 moves before Niveau 9, then one after 100
+// moves while it was the level objective (2026-12-01). The value is a guess from that single find.
 type MoveFindsConfig struct {
-	Chance float64
-	Items  map[string]float64
+	Chance          float64
+	ObjectiveChance float64
+	Items           map[string]float64
 }
 
 func DefaultMoveFinds() MoveFindsConfig {
-	return MoveFindsConfig{Chance: 0.007, Items: map[string]float64{"lingette_parfumee": 2, "bouteille_de_the_glace": 1, "barre_de_cereales": 1}}
+	return MoveFindsConfig{Chance: 0.007, ObjectiveChance: 0.01, Items: map[string]float64{"lingette_parfumee": 2, "bouteille_de_the_glace": 1, "barre_de_cereales": 1}}
 }
 
 // ShopConfig holds the fictitious shop currency (research §5, guesses): Daily points are paid for

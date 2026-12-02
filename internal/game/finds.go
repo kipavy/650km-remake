@@ -13,6 +13,12 @@ import (
 // tour of the island brings (forum:26949, 2008). Unknown items are skipped.
 func moveFind(s *State, c *content.Content, cfg config.Config, r RNG, res *Result) {
 	mf := cfg.MoveFinds
+	if id := wantedFind(s, c, mf); id != "" && mf.ObjectiveChance > 0 {
+		if r.Float64() < mf.ObjectiveChance {
+			giveFound(s, c, res, id, 1)
+			return
+		}
+	}
 	if mf.Chance <= 0 {
 		return
 	}
@@ -38,4 +44,22 @@ func moveFind(s *State, c *content.Content, cfg config.Config, r RNG, res *Resul
 		x -= mf.Items[id]
 	}
 	giveFound(s, c, res, pick, 1)
+}
+
+// wantedFind returns the move-find item that an own_item objective of the current level asks for and that the player
+// does not own enough of yet, or "".
+func wantedFind(s *State, c *content.Content, mf config.MoveFindsConfig) string {
+	objs, ok := levelObjectives(s, c)
+	if !ok {
+		return ""
+	}
+	for _, o := range objs {
+		if o.Kind != "own_item" || mf.Items[o.Target] <= 0 || s.Inventory[o.Target] >= o.Count {
+			continue
+		}
+		if _, ok := c.Items[o.Target]; ok {
+			return o.Target
+		}
+	}
+	return ""
 }

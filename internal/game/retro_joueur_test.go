@@ -150,3 +150,21 @@ func TestRechercherObjetCiviliseRetro(t *testing.T) {
 		t.Errorf("inventory changed: %v -> %v", inv, s.Inventory)
 	}
 }
+
+// While the level asks for a lingette parfumée, a move finds one with move_finds.objective_chance (one find in 100
+// moves on the retro, guess), above the common chance; once owned, only the common draw remains.
+func TestMoveFindObjective(t *testing.T) {
+	c := loadData(t)
+	cfg := config.Default()
+	s := realAtLevel(t, c, 10)
+	var res Result
+	moveFind(&s, c, cfg, &scriptRNG{floats: []float64{0.008, 0.99}}, &res)
+	if s.Inventory["lingette_parfumee"] != 1 {
+		t.Fatalf("objective find: %v", res.Found)
+	}
+	res = Result{}
+	moveFind(&s, c, cfg, &scriptRNG{floats: []float64{0.008, 0.99}}, &res)
+	if len(res.Found) != 0 {
+		t.Errorf("owned already, found %v", res.Found)
+	}
+}
