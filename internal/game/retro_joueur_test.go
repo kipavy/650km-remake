@@ -93,9 +93,10 @@ func TestMoveFindRetro(t *testing.T) {
 		floats []float64
 		want   string
 	}{
-		{[]float64{0.001, 0}, "barre_de_cereales"},        // weights 1, 1, 2 in id order
-		{[]float64{0.001, 0.3}, "bouteille_de_the_glace"}, // 1.2 of 4
-		{[]float64{0.001, 0.99}, "lingette_parfumee"},     // 3.96 of 4
+		{[]float64{0.001, 0}, "barre_de_cereales"},        // weights 1, 1, 2, 1 in id order
+		{[]float64{0.001, 0.3}, "bouteille_de_the_glace"}, // 1.5 of 5
+		{[]float64{0.001, 0.6}, "lingette_parfumee"},      // 3 of 5
+		{[]float64{0.001, 0.99}, "sachet_de_the"},         // 4.95 of 5
 		{[]float64{0.5}, ""},                              // no find
 		{[]float64{cfg.MoveFinds.Chance}, ""},             // the bound is excluded
 	} {
