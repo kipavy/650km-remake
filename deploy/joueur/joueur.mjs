@@ -125,8 +125,15 @@ async function doStep(page, step) {
     // Plain navigation to a game page (e.g. /jeu/niveau_suivant.html); the page is always saved.
     await page.goto(new URL(step.goto, BASE).href, { waitUntil: 'domcontentloaded', timeout: 60000 });
     await sleep(2500);
+    let clicked = null;
+    if (step.click) {
+      // Optional button on that page (e.g. the daily climb '#pr-go' on presence.html): clicked when present.
+      clicked = await page.evaluate((sel) => { const b = document.querySelector(sel); if (!b) return false; b.click(); return true; }, step.click);
+      await sleep(4000);
+    }
     const name = `${now().replace(/[:.]/g, '-')}-goto-${step.goto.replace(/^\//, '').replace(/[^\w.-]+/g, '_')}`;
     writeFileSync(`${D}/pages/${name}`, await page.content());
+    if (step.click) log({ goto: step.goto, click: step.click, clicked, texte: await page.evaluate(() => (document.querySelector('#pr-panneau') || document.body).innerText.replace(/\s+/g, ' ').slice(0, 300)) });
     if (!/\/jeu\/jouer\.html/.test(page.url())) return load(page);
   } else return { skipped: 'étape inconnue' };
   await sleep(3500);
