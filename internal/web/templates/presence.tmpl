@@ -1,0 +1,302 @@
+{{/*
+  La montagne de la fidélité (presence.html). Source : capture du rétro du 2026-12-13 (joueur/raw/presence-2026-12-13.html,
+  l. 266-564 : style, balisage #npi-pr et script copiés tels quels), avant et après la première case grimpée.
+  Écarts volontaires : pas de joker ni de statistique « Jokers » (Mécènes et Fondateurs, mécénat en argent réel), la ligne
+  d'aide sur les jokers réduite au rachat en PA, deux choix de sauvetage au lieu de trois (grille à 2 colonnes) ; pas
+  d'avatar (le pion garde pion.png, comme un joueur du rétro sans avatar) ; icônes des objets du remake (wiki) au lieu
+  des objets/N/ du rétro. E et JETON viennent du serveur (presence.go) ; JETON est le jeton CSRF de la page.
+  Le balisage initial est celui que le script redessine (tout()) : seuls le pion et les conteneurs sont servis.
+*/}}{{define "content"}}
+<style>
+#npi-pr{color:#4a3520;font-size:13px;width:700px;max-width:100%;margin:0}
+#npi-pr,#npi-pr *{box-sizing:border-box}
+#npi-pr h2{color:#5a3c1e;margin:4px 0 2px;font-size:20px}
+#npi-pr .sous{color:#8a6a48;font-size:12px;margin-bottom:8px}
+#npi-pr .carte{position:relative;width:100%;aspect-ratio:1600/1100;border-radius:14px;overflow:hidden;border:2px solid #c9ad84;background:#cfe3ef linear-gradient(#cfe3ef,#e8dcc0 70%,#d7c49c);background-size:cover;background-position:center;box-shadow:0 2px 8px rgba(80,50,20,.18)}
+#npi-pr .cs{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#fbf3e1;border:2px solid #b8986c;box-shadow:0 1px 2px rgba(0,0,0,.25);font:bold 10px/18px Arial,sans-serif;color:#7a5a3a;text-align:center;cursor:default;z-index:2}
+#npi-pr .cs.fait{background:#7eb248;border-color:#467328;color:#fff}
+#npi-pr .cs.etape{width:40px;height:40px;display:flex;align-items:center;justify-content:center;padding:0;background:#fff8e6;border-width:3px;border-color:#c99a3c}
+#npi-pr .cs.etape.fait{background:#cfe8b4;border-color:#467328}
+#npi-pr .cs.etape img{width:28px;height:28px;object-fit:contain;display:block;margin:0}
+#npi-pr .cs.etape.fait img{opacity:.55}
+#npi-pr .cs .n{position:absolute;right:-6px;bottom:-6px;background:#5a3c1e;color:#fff;border-radius:8px;font:bold 9px/14px Arial,sans-serif;padding:0 4px}
+#npi-pr .cs.suivante{border-color:#e8a000;box-shadow:0 0 0 4px rgba(255,200,40,.55);animation:prPulse 1.4s ease-in-out infinite}
+@keyframes prPulse{50%{box-shadow:0 0 0 9px rgba(255,200,40,.15)}}
+#npi-pr .deco{position:absolute;transform:translate(-50%,-100%);pointer-events:none;z-index:1}
+#npi-pr .pion{position:absolute;width:58px;height:58px;transform:translate(-50%,-92%);transition:left .9s ease-in-out,top .9s ease-in-out;z-index:5;pointer-events:none}
+#npi-pr .pion .av{width:52px;height:52px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.45);background:#ebdbc2 url(/media/7/data/presence/pion.png) center top/cover}
+#npi-pr .pion:after{content:'';position:absolute;left:50%;bottom:-7px;margin-left:-7px;border:7px solid transparent;border-top-color:#fff;border-bottom:0}
+#npi-pr .feu{position:absolute;left:42px;top:0;width:40px;height:58px;display:none;background:url(/media/7/data/presence/flamme.png) 0 0/840px 58px no-repeat;animation:prFeu 1s steps(21) infinite}
+#npi-pr .pion.flamme .feu{display:block}
+@keyframes prFeu{to{background-position:-840px 0}}
+#npi-pr .depart{position:absolute;transform:translate(-50%,-50%);font:bold 10px Arial,sans-serif;color:#fff;background:rgba(90,60,30,.75);border-radius:8px;padding:2px 6px;z-index:2}
+#npi-pr .panneau{margin:12px 0 8px;background:#fffaf0;border:2px solid #e0d0b4;border-radius:14px;padding:12px 14px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+#npi-pr .panneau .rec{display:flex;gap:10px;align-items:center;flex:1;min-width:260px}
+#npi-pr .panneau .rec img{width:54px;height:54px;object-fit:contain;background:#fff;border:1px solid #efe3cf;border-radius:10px;padding:3px}
+#npi-pr .panneau .rec b{font-size:15px;color:#5a3c1e}
+#npi-pr .panneau .petit{font-size:12px;color:#8a6a48}
+#npi-pr .btn{display:inline-block;border:0;border-radius:22px;padding:10px 20px;font:bold 14px Arial,sans-serif;cursor:pointer;background:#d9730d;color:#fff;box-shadow:0 2px 0 #a2540a}
+#npi-pr .btn:hover{background:#e8831b}
+#npi-pr .btn[disabled]{background:#c9b9a2;box-shadow:none;cursor:not-allowed}
+#npi-pr .btn.vert{background:#5f9a34;box-shadow:0 2px 0 #3f6d1f}
+#npi-pr .btn.gris{background:#efe3cf;color:#5a3c1e;box-shadow:0 2px 0 #cdb894}
+#npi-pr .sauv{flex:1 1 100%;min-width:0}
+#npi-pr .sauv-titre{font-size:15px;font-weight:bold;color:#a2400a;margin-bottom:4px}
+#npi-pr .sauv .pr-choix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+#npi-pr .sauv .pr-opt{background:#fff;border:2px solid #e8cf9a;border-radius:12px;padding:10px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
+#npi-pr .sauv .pr-opt.off{opacity:.6}
+#npi-pr .sauv .pr-opt .ico{height:34px;font-size:26px;line-height:34px}
+#npi-pr .sauv .pr-opt .ico img{width:34px;height:34px;object-fit:contain}
+#npi-pr .sauv .pr-opt b{font-size:14px;color:#5a3c1e}
+#npi-pr .sauv .pr-opt .petit{min-height:30px}
+#npi-pr .sauv .pr-opt .btn{margin-top:auto;padding:8px 14px;font-size:13px}
+#npi-pr .fait-ok{font-size:15px;font-weight:bold;color:#467328}
+#npi-pr .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:8px 0}
+#npi-pr .stat{background:#fffaf0;border:2px solid #efe3cf;border-radius:12px;padding:8px 10px}
+#npi-pr .stat .v{font-size:18px;font-weight:bold;color:#5a3c1e}
+#npi-pr .stat .l{font-size:11px;color:#8a6a48}
+#npi-pr .barre{height:7px;background:#efe3cf;border-radius:4px;margin-top:5px;overflow:hidden}
+#npi-pr .barre i{display:block;height:100%;background:linear-gradient(90deg,#f0a020,#e05a10);border-radius:4px}
+#npi-pr .etapes{display:none;gap:6px;flex-wrap:wrap;margin:6px 0 10px}
+#npi-pr .etapes span{display:inline-flex;align-items:center;gap:5px;background:#fff8e6;border:1px solid #e6cf9a;border-radius:14px;padding:2px 9px 2px 3px;font-size:12px}
+#npi-pr .etapes span img{width:22px;height:22px;object-fit:contain}
+#npi-pr .etapes span.ok{background:#e6f2d8;border-color:#a9cf86;color:#467328}
+#npi-pr .aide{font-size:12px;color:#7a5a3a;background:#fbf6ec;border-radius:12px;padding:8px 12px;line-height:1.55}
+#npi-pr .aide ul{margin:4px 0 0 18px;padding:0}
+#npi-pr .test{margin-top:10px;border:2px dashed #c0392b;border-radius:12px;padding:8px 12px;color:#c0392b;font-size:12px}
+#npi-pr .test .btn{padding:6px 12px;font-size:12px;margin-right:6px;background:#c0392b;box-shadow:none}
+#npi-pr .toast{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%) scale(.6);opacity:0;background:#fffaf0;border:3px solid #e8a000;border-radius:18px;padding:14px 20px;text-align:center;z-index:9;box-shadow:0 6px 24px rgba(0,0,0,.35);transition:all .35s ease-out;min-width:220px}
+#npi-pr .toast.vu{opacity:1;transform:translate(-50%,-50%) scale(1)}
+#npi-pr .toast img{width:64px;height:64px;object-fit:contain;display:block;margin:4px auto}
+#npi-pr .toast .g{font-size:18px;font-weight:bold;color:#5a3c1e}
+#npi-pr .err{color:#c0392b;font-weight:bold;width:100%}
+</style>
+<div id="npi-pr">
+<h2 id="pr-titre">⛰️ La montagne de la fidélité</h2>
+<div class="sous"><span id="pr-mois"><b>1re montagne</b> · </span>Une case par jour de présence. Nouvelle journée chaque matin à 6 h (heure de France), minuit au Québec.</div>
+<div class="carte" id="pr-carte"><div id="pr-pion" class="pion"><div class="av"></div><span class="feu"></span></div></div>
+<div class="panneau" id="pr-panneau"></div>
+<div class="etapes" id="pr-etapes"></div>
+<div class="stats" id="pr-stats"></div>
+<div class="aide" id="pr-aide"></div>
+<div class="test" id="pr-test" style="display:none"></div>
+</div>
+<script type="text/javascript">
+(function () {
+var E = {{.E}};
+var JETON = {{.CSRF}};
+var IMG = '/media/7/data/presence/';
+var carte = document.getElementById('pr-carte');
+var pion = document.getElementById('pr-pion');
+/* remake: no player avatar, the pawn keeps pion.png (the retro's pawn without an avatar) */
+var occupe = false;
+function el(t, c, h) { var e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; }
+function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+function pl(n, un, plusieurs) { return n + ' ' + (n > 1 ? plusieurs : un); }
+function duree(s) { s = Math.max(0, s); var h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60); return h > 0 ? h + ' h ' + (m < 10 ? '0' : '') + m : m + ' min'; }
+function cas(n) { return E.parcours && E.parcours[n - 1]; }
+function libelle(p, q) {
+  if (!p) return '';
+  if (p.type === 'pa') return q + ' points d\u2019aventure';
+  return q + (q > 1 ? ' \u00d7 ' : ' ') + p.nom;
+}
+function positionCase(n) {
+  if (!E.cases) return [10, 90];
+  if (n <= 0) { var c = E.cases[0]; return [Math.max(3, c[0] - 6), c[1] - 1]; }
+  return E.cases[n - 1];
+}
+function placerPion(n) { var p = positionCase(n); pion.style.left = p[0] + '%'; pion.style.top = p[1] + '%'; }
+function serieApres() { return E.serie > 0 ? E.serie + 1 : 1; }
+function quantiteVue(p, serie) { return p.q * (p.type === 'ressource' && serie >= E.serieFlamme ? 2 : 1); }
+
+function dessinerCarte() {
+  var vieux = carte.querySelectorAll('.cs,.deco,.depart');
+  for (var i = 0; i < vieux.length; i++) carte.removeChild(vieux[i]);
+  if (E.image) carte.style.backgroundImage = 'url(' + E.image + ')';
+  if (!E.cases) return;
+  var d0 = positionCase(0), dep = el('div', 'depart', 'D\u00e9part');
+  dep.style.left = d0[0] + '%'; dep.style.top = (d0[1] + 5) + '%';
+  carte.appendChild(dep);
+  for (var n = 1; n <= E.cases.length; n++) {
+    var p = cas(n), c = E.cases[n - 1];
+    var etape = p && p.etape && p.type !== 'ressource';
+    var d = el('div', 'cs' + (etape ? ' etape' : '') + (n <= E.position ? ' fait' : '') + (E.aRecuperer && n === E.prochaine ? ' suivante' : ''));
+    d.style.left = c[0] + '%'; d.style.top = c[1] + '%';
+    if (etape) {
+      var src = p.img;
+      d.innerHTML = '<img src="' + esc(src) + '" alt=""><span class="n">' + n + '</span>';
+    } else d.innerHTML = n <= E.position ? '\u2713' : String(n);
+    if (p) d.title = 'Case ' + n + ' : ' + libelle(p, p.q) + (p.etape ? ' (' + p.etape + ')' : '') + (p.type === 'ressource' ? ' \u2014 doubl\u00e9 avec la flamme' : '');
+    carte.appendChild(d);
+    if (p && p.etape === 'mi-parcours') {
+      var m = el('img', 'deco'); m.src = IMG + 'mi_parcours.png'; m.style.width = '34px';
+      m.style.left = (c[0] - 0.5) + '%'; m.style.top = (c[1] + 10.5) + '%'; m.title = 'Mi-parcours';
+      carte.appendChild(m);
+    }
+    if (n === E.cases.length) {
+      var t = el('img', 'deco'); t.src = IMG + 'trophee.png'; t.style.width = '46px';
+      t.style.left = (c[0] - 5.5) + '%'; t.style.top = (c[1] + 4) + '%'; t.style.zIndex = '1';
+      carte.appendChild(t);
+    }
+  }
+  pion.className = 'pion' + (E.flamme ? ' flamme' : '');
+  placerPion(E.position);
+}
+
+function dessinerPanneau(erreur) {
+  var P = document.getElementById('pr-panneau');
+  P.innerHTML = '';
+  var p = cas(E.prochaine);
+  if (E.aRecuperer && E.sauvetage) {
+    var s = el('div', 'sauv');
+    var prix = E.prixRachat * E.manques;
+    var paImg = '';
+    for (var k = 0; E.parcours && k < E.parcours.length; k++) if (E.parcours[k].type === 'pa') paImg = E.parcours[k].img;
+    s.innerHTML = '<div class="sauv-titre">\ud83d\udd25 Ta s\u00e9rie de ' + pl(E.serieAvant, 'jour', 'jours') + ' est en danger</div>' +
+      '<div class="petit">Tu as manqu\u00e9 ' + pl(E.manques, 'jour', 'jours') + '. Pas d\u2019inqui\u00e9tude : ton pion n\u2019a pas boug\u00e9 et tu gardes tout ce que tu as gagn\u00e9. ' +
+      'Seule ta s\u00e9rie d\u2019affil\u00e9e va repartir \u00e0 1 jour, sauf si tu la sauves maintenant. Choisis :</div>';
+    var o = el('div', 'pr-choix');
+    /* remake: no joker option (Mécènes and Fondateurs, real-money patronage) */
+    var c2 = el('div', 'pr-opt' + (E.pa < prix ? ' off' : ''));
+    c2.innerHTML = '<div class="ico">' + (paImg ? '<img src="' + esc(paImg) + '" alt="">' : '') + '</div><b>' + prix.toLocaleString('fr-FR') + ' PA</b><div class="petit">Tu as ' + E.pa.toLocaleString('fr-FR') + ' points d\u2019aventure</div>';
+    var b2 = el('button', 'btn', 'Racheter ma s\u00e9rie');
+    if (E.pa < prix) b2.disabled = true;
+    b2.onclick = function () { recuperer('pa'); };
+    c2.appendChild(b2);
+    var c3 = el('div', 'pr-opt');
+    c3.innerHTML = '<div class="ico">\u21ba</div><b>Ne rien faire</b><div class="petit">Ta s\u00e9rie repart \u00e0 1 jour, tu grimpes quand m\u00eame</div>';
+    var b3 = el('button', 'btn gris', 'Grimper sans sauver');
+    b3.onclick = function () { recuperer('rien'); };
+    c3.appendChild(b3);
+    o.appendChild(c2); o.appendChild(c3);
+    s.appendChild(o);
+    P.appendChild(s);
+  } else if (E.aRecuperer) {
+    var r = el('div', 'rec');
+    var q = p ? quantiteVue(p, serieApres()) : 0;
+    r.innerHTML = (p ? '<img src="' + esc(p.img) + '" alt="">' : '') +
+      '<div><div class="petit">Case ' + E.prochaine + ' sur ' + (E.cases ? E.cases.length : 30) + '</div><b>' + esc(libelle(p, q)) + '</b>' +
+      (p && p.type === 'ressource' && serieApres() >= E.serieFlamme ? '<div class="petit">\ud83d\udd25 doubl\u00e9 gr\u00e2ce \u00e0 ta flamme</div>' : '') + '</div>';
+    P.appendChild(r);
+    var b = el('button', 'btn vert', 'Grimper d\u2019une case');
+    b.id = 'pr-go';
+    b.onclick = function () { recuperer('rien'); };
+    P.appendChild(b);
+  } else {
+    var f = el('div', 'rec');
+    var q2 = p ? quantiteVue(p, E.serie + 1) : 0;
+    f.innerHTML = '<div><div class="fait-ok">\u2714 Tu as grimp\u00e9 aujourd\u2019hui</div>' +
+      '<div class="petit">Prochaine case dans <b id="pr-compte">' + duree(E.resetDans) + '</b> : ' + esc(libelle(p, q2)) + '</div></div>';
+    P.appendChild(f);
+  }
+  if (erreur) P.appendChild(el('div', 'err', esc(erreur)));
+}
+
+function dessinerEtapes() {
+  var Z = document.getElementById('pr-etapes');
+  Z.innerHTML = '';
+  if (!E.parcours) return;
+  for (var i = 0; i < E.parcours.length; i++) {
+    var p = E.parcours[i];
+    if (!p.etape || p.type === 'ressource') continue;
+    var s = el('span', p.num <= E.position ? 'ok' : '');
+    s.innerHTML = '<img src="' + esc(p.img) + '" alt=""> ' + p.num + ' : ' + esc(libelle(p, p.q)) + ' <i style="opacity:.6">(' + esc(p.etape) + ')</i>';
+    Z.appendChild(s);
+  }
+}
+
+function dessinerStats() {
+  var S = document.getElementById('pr-stats');
+  var vers = Math.min(E.serie, E.serieFlamme);
+  var h = '<div class="stat"><div class="v">' + (E.flamme ? '\ud83d\udd25 ' : '') + pl(E.serie, 'jour', 'jours') + '</div><div class="l">' +
+    (E.flamme ? 'Flamme allum\u00e9e : ressources doubl\u00e9es' : 'S\u00e9rie d\u2019affil\u00e9e \u00b7 flamme \u00e0 ' + E.serieFlamme + ' jours') +
+    '</div><div class="barre"><i style="width:' + Math.round(vers * 100 / E.serieFlamme) + '%"></i></div></div>';
+  h += '<div class="stat"><div class="v">' + E.meilleure + '</div><div class="l">Meilleure s\u00e9rie</div></div>';
+  h += '<div class="stat"><div class="v">' + E.total + '</div><div class="l">Jours de pr\u00e9sence</div></div>';
+  h += '<div class="stat"><div class="v">' + E.sommets + '</div><div class="l">Sommets atteints</div></div>';
+  /* remake: no « Jokers : Mécènes et Fondateurs » stat */
+  S.innerHTML = h;
+}
+
+function dessinerAide() {
+  document.getElementById('pr-aide').innerHTML = '<b>Comment \u00e7a marche</b><ul>' +
+    '<li>Chaque jour, clique sur \u00ab Grimper \u00bb : ton pion avance d\u2019une case et tu re\u00e7ois ce qu\u2019elle contient.</li>' +
+    '<li>Un jour manqu\u00e9 ne te fait jamais reculer : tu reprends l\u00e0 o\u00f9 tu t\u2019\u00e9tais arr\u00eat\u00e9.</li>' +
+    '<li>' + E.serieFlamme + ' jours d\u2019affil\u00e9e allument la flamme \ud83d\udd25 : les ressources des cases sont doubl\u00e9es. Un jour manqu\u00e9 l\u2019\u00e9teint.</li>' +
+    '<li>Pour la garder allum\u00e9e : un rachat \u00e0 ' + E.prixRachat + ' PA par jour manqu\u00e9 (jusqu\u2019\u00e0 3 jours).</li>' + /* remake: without the jokers */
+    '<li>30 cases, 30 jours de pr\u00e9sence, \u00e0 ton rythme. Au sommet, tu repars au pied d\u2019une nouvelle montagne, avec de nouveaux objets.</li></ul>';
+}
+
+function dessinerTest() {
+  var T = document.getElementById('pr-test');
+  if (!E.test) { T.style.display = 'none'; return; }
+  T.style.display = 'block';
+  T.innerHTML = '<b>Pr\u00e9prod seulement</b> \u00b7 jour simul\u00e9 : ' + esc(E.jour) + ' \u00b7 ';
+  var a = el('button', 'btn', 'Passer au jour suivant');
+  a.onclick = function () { poster('test_jour', null, function (r) { if (r.ok) { E = r; tout(); } }); };
+  var z = el('button', 'btn', 'Tout remettre \u00e0 z\u00e9ro');
+  z.onclick = function () { poster('test_raz', null, function (r) { if (r.ok) { E = r; tout(); } }); };
+  T.appendChild(a); T.appendChild(z);
+}
+
+function tout(err) {
+  if (E.nom) document.getElementById('pr-titre').innerHTML = '\u26f0\ufe0f ' + esc(E.nom);
+  if (E.numero) document.getElementById('pr-mois').innerHTML = '<b>' + (E.numero === 1 ? '1re' : E.numero + 'e') + ' montagne</b> \u00b7 ';
+  dessinerCarte(); dessinerPanneau(err); dessinerEtapes(); dessinerStats(); dessinerAide(); dessinerTest();
+}
+
+function poster(action, sauver, fin) {
+  var x = new XMLHttpRequest();
+  x.open('POST', '/jeu/presence.html', true);
+  x.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+  x.onreadystatechange = function () {
+    if (x.readyState !== 4) return;
+    var r;
+    try { r = JSON.parse(x.responseText); } catch (e) { r = { ok: false, erreur: 'Petit souci de connexion, r\u00e9essaie.' }; }
+    fin(r);
+  };
+  x.send('action=' + action + '&jeton=' + encodeURIComponent(JETON) + (sauver ? '&sauver=' + sauver : ''));
+}
+
+function toast(r) {
+  var p = cas(r.num);
+  var t = el('div', 'toast');
+  var src = p ? (p.img) : '';
+  t.innerHTML = (r.sommet ? '<div class="g">\ud83c\udfc6 Sommet atteint !</div>' : '<div class="petit">Case ' + r.num + '</div>') +
+    (src ? '<img src="' + esc(src) + '" alt="">' : '') + '<div class="g">+' + esc(libelle(p, r.quantite)) + '</div>' +
+    (r.flamme && p && p.type === 'ressource' ? '<div class="petit">\ud83d\udd25 doubl\u00e9 gr\u00e2ce \u00e0 ta flamme</div>' : '') +
+    (r.sauvetage ? '<div class="petit">S\u00e9rie sauv\u00e9e (' + esc(r.sauvetage) + ')</div>' : '') +
+    (r.avertissement ? '<div class="err">' + esc(r.avertissement) + '</div>' : '');
+  carte.appendChild(t);
+  setTimeout(function () { t.className = 'toast vu'; }, 30);
+  setTimeout(function () { t.className = 'toast'; setTimeout(function () { if (t.parentNode) t.parentNode.removeChild(t); }, 400); }, r.sommet ? 4200 : 2800);
+}
+
+function recuperer(sauver) {
+  if (occupe) return;
+  occupe = true;
+  var bs = document.querySelectorAll('#pr-panneau button');
+  for (var i = 0; i < bs.length; i++) bs[i].disabled = true;
+  poster('recuperer', sauver, function (r) {
+    occupe = false;
+    if (!r.ok) { if (r.deja) location.reload(); else dessinerPanneau(r.erreur || 'Erreur.'); return; }
+    var nouvel = r.etat;
+    if (nouvel.flamme) pion.className = 'pion flamme';
+    placerPion(r.num);
+    setTimeout(function () { E = nouvel; tout(); toast(r); }, 950);
+  });
+}
+
+setInterval(function () {
+  if (E.aRecuperer || E.resetDans == null) return;
+  E.resetDans -= 30;
+  var c = document.getElementById('pr-compte');
+  if (E.resetDans <= 0) { location.reload(); return; }
+  if (c) c.innerHTML = duree(E.resetDans);
+}, 30000);
+
+if (!E.ok) { document.getElementById('pr-panneau').innerHTML = '<div class="err">Impossible de charger ta montagne. Recharge la page.</div>'; return; }
+tout();
+})();
+</script>
+{{end}}

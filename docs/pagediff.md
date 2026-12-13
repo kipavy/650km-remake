@@ -28,28 +28,31 @@ Rapport généré par `go run ./cmd/pagediff > docs/pagediff.md` (correspondance
 
 ## jouer (`/jeu/jouer.html`, état capture)
 
-ids du remake absents de la capture (2) :
+ids du remake absents de la capture (3) :
 
+- `npi-montagne`
 - `banniereimg`
 - `resultat-texte`
 
-Éléments sans id sous un id commun (comptes différents) (6) :
+Éléments sans id sous un id commun (comptes différents) (7) :
 
 - `carte > div.Shaolan-H6.element : capture 1 / remake 0`
 - `carte > div.element : capture 79 / remake 80`
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 - `seNourrir > input : capture 0 / remake 1`
 
 
 ## coma (`/jeu/coma.html`, état coma)
 
-ids du remake absents de la capture (1) :
+ids du remake absents de la capture (2) :
 
+- `npi-montagne`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (7) :
+Éléments sans id sous un id commun (comptes différents) (8) :
 
 - `coma-bas > a : capture 1 / remake 0`
 - `coma-bas > div.img-option : capture 1 / remake 0`
@@ -58,16 +61,18 @@ ids du remake absents de la capture (1) :
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 
 
 ## objectifs (`/jeu/objectifs.html`, état capture)
 
-ids du remake absents de la capture (2) :
+ids du remake absents de la capture (3) :
 
 - `position-actuelle`
+- `npi-montagne`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (6) :
+Éléments sans id sous un id commun (comptes différents) (7) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
@@ -75,16 +80,18 @@ ids du remake absents de la capture (2) :
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 
 
 ## inventaire (`/jeu/inventaire.html`, état capture)
 
-ids du remake absents de la capture (2) :
+ids du remake absents de la capture (3) :
 
 - `position-actuelle`
+- `npi-montagne`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (6) :
+Éléments sans id sous un id commun (comptes différents) (7) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
@@ -92,16 +99,18 @@ ids du remake absents de la capture (2) :
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 
 
 ## artefacts (`/jeu/artefacts.html`, état capture)
 
-ids du remake absents de la capture (2) :
+ids du remake absents de la capture (3) :
 
 - `position-actuelle`
+- `npi-montagne`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (6) :
+Éléments sans id sous un id commun (comptes différents) (7) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
@@ -109,16 +118,18 @@ ids du remake absents de la capture (2) :
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 
 
 ## bidouilles (`/jeu/bidouilles.html`, état capture)
 
-ids du remake absents de la capture (2) :
+ids du remake absents de la capture (3) :
 
 - `position-actuelle`
+- `npi-montagne`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (6) :
+Éléments sans id sous un id commun (comptes différents) (7) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
@@ -126,17 +137,19 @@ ids du remake absents de la capture (2) :
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 
 
 ## livres (`/jeu/livres.html`, état capture)
 
-ids du remake absents de la capture (3) :
+ids du remake absents de la capture (4) :
 
 - `position-actuelle`
+- `npi-montagne`
 - `banniereimg`
 - `elements`
 
-Éléments sans id sous un id commun (comptes différents) (8) :
+Éléments sans id sous un id commun (comptes différents) (9) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
@@ -146,16 +159,18 @@ ids du remake absents de la capture (3) :
 - `jeu > div.spacer2 : capture 0 / remake 1`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 
 
 ## outils (`/jeu/outils.html`, état capture)
 
-ids du remake absents de la capture (2) :
+ids du remake absents de la capture (3) :
 
 - `position-actuelle`
+- `npi-montagne`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (6) :
+Éléments sans id sous un id commun (comptes différents) (7) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
@@ -163,16 +178,18 @@ ids du remake absents de la capture (2) :
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 
 
 ## objets_quete (`/jeu/objets_quete.html`, état capture)
 
-ids du remake absents de la capture (2) :
+ids du remake absents de la capture (3) :
 
 - `position-actuelle`
+- `npi-montagne`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (6) :
+Éléments sans id sous un id commun (comptes différents) (7) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
@@ -180,16 +197,18 @@ ids du remake absents de la capture (2) :
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 
 
 ## equipement (`/jeu/equipement.html`, état capture)
 
-ids du remake absents de la capture (2) :
+ids du remake absents de la capture (3) :
 
 - `position-actuelle`
+- `npi-montagne`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (6) :
+Éléments sans id sous un id commun (comptes différents) (7) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
@@ -197,16 +216,18 @@ ids du remake absents de la capture (2) :
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 
 
 ## aptitudes (`/jeu/aptitudes.html`, état capture)
 
-ids du remake absents de la capture (2) :
+ids du remake absents de la capture (3) :
 
 - `position-actuelle`
+- `npi-montagne`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (6) :
+Éléments sans id sous un id commun (comptes différents) (7) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
@@ -214,16 +235,18 @@ ids du remake absents de la capture (2) :
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 
 
 ## fabrication (`/jeu/fabrication.html`, état capture)
 
-ids du remake absents de la capture (2) :
+ids du remake absents de la capture (3) :
 
 - `position-actuelle`
+- `npi-montagne`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (6) :
+Éléments sans id sous un id commun (comptes différents) (7) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
@@ -231,16 +254,18 @@ ids du remake absents de la capture (2) :
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 
 
 ## campement (`/jeu/campement.html`, état capture)
 
-ids du remake absents de la capture (2) :
+ids du remake absents de la capture (3) :
 
 - `position-actuelle`
+- `npi-montagne`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (6) :
+Éléments sans id sous un id commun (comptes différents) (7) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
@@ -248,16 +273,18 @@ ids du remake absents de la capture (2) :
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 
 
 ## boutique (`/jeu/boutique.html`, état capture)
 
-ids du remake absents de la capture (2) :
+ids du remake absents de la capture (3) :
 
 - `position-actuelle`
+- `npi-montagne`
 - `banniereimg`
 
-Éléments sans id sous un id commun (comptes différents) (26) :
+Éléments sans id sous un id commun (comptes différents) (27) :
 
 - `carte > div.Shaolan-B3.element : capture 0 / remake 1`
 - `carte > div.element : capture 0 / remake 80`
@@ -265,6 +292,7 @@ ids du remake absents de la capture (2) :
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
+- `menu-extras > li : capture 7 / remake 8`
 - `npi-bq > b : capture 0 / remake 15`
 - `npi-bq > button : capture 0 / remake 15`
 - `npi-bq > div : capture 0 / remake 4`

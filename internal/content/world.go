@@ -32,7 +32,7 @@ func readOptional(dir, name string, out any) error {
 // loadWorld reads the optional files of the living world, one loader per sub-plan.
 func loadWorld(dir string, c *Content) []error {
 	var errs []error
-	for _, load := range []func(string, *Content) error{loadEvents, loadHaka, loadRuins, loadQuests, loadTickets, loadNowel, loadAncients, loadBrothers} {
+	for _, load := range []func(string, *Content) error{loadEvents, loadHaka, loadRuins, loadQuests, loadTickets, loadNowel, loadAncients, loadBrothers, loadPresence} {
 		if err := load(dir, c); err != nil {
 			errs = append(errs, err)
 		}
@@ -50,4 +50,5 @@ func (v *validator) validateWorld() {
 	v.validateNowel()
 	v.validateAncients()
 	v.validateBrothers()
+	v.validatePresence()
 }

@@ -71,6 +71,7 @@
             {{if .ComaMap}}{{/* [C]coma.html:60-76 : pendant le coma, l'image clic_carte.jpg remplace la mini-carte */}}<div id="bloc-carte"><li id="carteli"><a href="#" onclick="oc();"><div id="carte"><img src="/media/7/images/clic_carte.jpg" width="90" height="90" alt="" /></div></a></li></div>{{else}}{{with .Player}}<div id="bloc-carte">{{template "bloc_carte" $}}</div>{{end}}{{end}}
             {{/* guess : les pages sociales (Amis, Messagerie, Trocs, Mini-jeux, Fond d'écran) renvoient vers « Bientôt » */}}
             <li><a href="/jeu/jouer.html">Jouer</a></li>
+            <li><a id="npi-montagne" href="/jeu/presence.html">Montagne</a></li>{{/* capture du 2026-12-13 (joueur/raw/presence-2026-12-13.html:60) : la pastille « ! » vient du script ci-dessous */}}
             <li><a href="/jeu/amis.html">Amis</a></li>
             <li><a href="/jeu/messagerie.html">Messagerie</a></li>
             <li><a href="/jeu/trocs.html">Trocs</a></li>
@@ -80,6 +81,28 @@
             {{if .IsAdmin}}<li><a href="/admin/">Admin</a></li>{{end}}
             <li id="last"></li>
         </ul>
+<script type="text/javascript">/* the « ! » of the Montagne link and the banner of jouer.html, copied from the retro (presence-2026-12-13.html:71-83) */
+(function(){var a=document.getElementById('npi-montagne');if(!a||!window.XMLHttpRequest)return;
+if(location.pathname.indexOf('/jeu/presence')===0){a.style.fontWeight='bold';}
+var x=new XMLHttpRequest();x.open('GET','/jeu/presence.html?action=etat',true);
+x.onreadystatechange=function(){if(x.readyState!==4||x.status!==200)return;var r;try{r=JSON.parse(x.responseText);}catch(e){return;}
+if(r&&r.ok&&r.aRecuperer){var p=document.createElement('span');p.className='npi-pastille';p.title='Ta case du jour t\u2019attend';
+p.textContent='!';p.style.cssText='display:inline-block;flex:0 0 17px;width:17px;height:17px;border-radius:50%;background:#e8452c;color:#fff;font:bold 12px/17px Arial,sans-serif;text-align:center;margin-left:auto;box-shadow:0 0 0 2px rgba(232,69,44,.25)';a.appendChild(p);}
+if(r&&r.ok&&r.aRecuperer&&location.pathname.indexOf('/jeu/jouer')===0){var z=document.getElementById('npi-jouer')||document.getElementById('jeu');if(z){var d=document.createElement('a');d.id='npi-bandeau-montagne';d.href='/jeu/presence.html';
+d.style.cssText='display:flex;align-items:center;gap:10px;margin:0 0 10px;padding:8px 14px;border-radius:14px;background:#fff4dc;border:2px solid #e8b04a;color:#5a3c1e;font:bold 13px Georgia,serif;text-decoration:none;box-shadow:0 2px 6px rgba(80,50,20,.12)';
+d.innerHTML='<img src="/media/7/data/presence/menu_montagne.png" alt="" style="width:34px;height:34px"><span style="flex:1">Ta case du jour t\u2019attend sur la montagne'+(r.serie>0?' \u00b7 s\u00e9rie de '+r.serie+' jour'+(r.serie>1?'s':''):'')+'</span><span style="background:#5f9a34;color:#fff;border-radius:16px;padding:5px 12px;font:bold 12px Arial,sans-serif">Grimper \u2192</span>';
+z.insertBefore(d,z.firstChild);}}
+if(r&&r.ok&&r.flamme){a.title='Flamme allum\u00e9e : '+r.serie+' jours d\u2019affil\u00e9e';}};x.send(null);})();
+</script>
+<script id="claude-fleches-montagne">
+/* copied from the retro (presence-2026-12-13.html:84-92): the 8 move arrows a#d36..d43 are absolutely positioned in the page; the banner moves their picture down but not the links, so the links follow the picture. Nothing to do without the banner. */
+(function () {
+function recaler() { var b = document.getElementById("npi-bandeau-montagne"), f = document.getElementById("deplacement-fleche"); if (!f) return; var l = f.querySelectorAll("a[id^=d]"); if (!l.length) return; var d = 0; if (b) { var t1 = f.getBoundingClientRect().top; var s = b.style.display; b.style.display = "none"; var t2 = f.getBoundingClientRect().top; b.style.display = s; d = Math.round(t1 - t2); } var v = d ? "translateY(" + d + "px)" : ""; for (var i = 0; i < l.length; i++) if (l[i].style.transform !== v) l[i].style.transform = v; }
+var n = 0, t = setInterval(function () { recaler(); if (++n > 20) clearInterval(t); }, 500);
+window.addEventListener("load", recaler);
+document.addEventListener("DOMContentLoaded", function () { recaler(); if (window.MutationObserver) new MutationObserver(function (ms) { for (var i = 0; i < ms.length; i++) for (var j = 0; j < ms[i].addedNodes.length; j++) if (ms[i].addedNodes[j].id === "npi-bandeau-montagne") { recaler(); return; } }).observe(document.body, { childList: true, subtree: true }); });
+})();
+</script>
     </div>
 
     {{/* #mma1 (News) est absent : pas de news en jeu. #mma2 garde le lien du wiki, sans fenêtre d'avertissement. */}}

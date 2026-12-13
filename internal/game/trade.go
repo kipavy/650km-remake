@@ -34,13 +34,7 @@ func Tradable(c *content.Content, id string) bool {
 // TradeDayStart is the last TradeResetHour (game time zone) at or before now: the proposals created since then count
 // for the day.
 func TradeDayStart(cfg config.Config, now time.Time) time.Time {
-	loc := location(cfg)
-	l := now.In(loc)
-	start := time.Date(l.Year(), l.Month(), l.Day(), TradeResetHour, 0, 0, 0, loc)
-	if now.Before(start) {
-		start = time.Date(l.Year(), l.Month(), l.Day()-1, TradeResetHour, 0, 0, 0, loc)
-	}
-	return start
+	return dailyResetStart(location(cfg), now, TradeResetHour)
 }
 
 // ValidateOffer checks a proposal: known tradable resources, 1 to TradeMaxPerResource units each, at most TradeMaxTotal

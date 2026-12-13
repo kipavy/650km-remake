@@ -77,6 +77,10 @@ func clone(s State) State {
 		p := *s.NowelFrom
 		out.NowelFrom = &p
 	}
+	if s.Presence != nil {
+		p := *s.Presence
+		out.Presence = &p
+	}
 	if s.Camp != nil {
 		p := *s.Camp
 		out.Camp = &p

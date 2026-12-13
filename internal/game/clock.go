@@ -71,6 +71,16 @@ func energyTick(cfg config.Config) time.Duration {
 	return cfg.EnergyTick
 }
 
+// dailyResetStart is the last hour:00 (in loc) at or before now: the start of a game day that resets at that hour.
+func dailyResetStart(loc *time.Location, now time.Time, hour int) time.Time {
+	l := now.In(loc)
+	start := time.Date(l.Year(), l.Month(), l.Day(), hour, 0, 0, 0, loc)
+	if now.Before(start) {
+		start = time.Date(l.Year(), l.Month(), l.Day()-1, hour, 0, 0, 0, loc)
+	}
+	return start
+}
+
 func localMidnight(t time.Time, loc *time.Location) time.Time {
 	y, m, d := t.In(loc).Date()
 	return time.Date(y, m, d, 0, 0, 0, 0, loc)

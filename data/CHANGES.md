@@ -601,3 +601,21 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
 - **Pêcher** : id rétro 7 (`action.html?id=7`, au lieu de 1013 deviné). 1 prise (6 poissons) sur 30 avec la canne équipée à
   Pêche 0 : `fishing.base` passe de 0,2 à 0 (canne 5 %), `fishing.quantity` de [1, 5] à [1, 10] (guess). Échec « Vous ne
   trouvez pas de poisson cette fois-ci », prise affichée comme le rétro (« Vous récupérez 6 unités de poisson »).
+
+## La montagne de la fidélité (`presence.yaml`, écrit à la main)
+
+- **Page `presence.html`** (lien « Montagne » du menu, bandeau « Ta case du jour t’attend sur la montagne » de `jouer.html`) : ajoutée
+  au rétro fin novembre 2026, capturée le 13/12/2026 avant et après la première case (`joueur/raw/presence-2026-12-13.html`). Style,
+  balisage, script et textes copiés tels quels ; le parcours (30 cases, quantités, étapes) et la position des cases sur la carte
+  sont `retro`. Images de la montagne (`fond_decembre.jpg`, `pion.png`, `flamme.png`, `mi_parcours.png`, `trophee.png`,
+  `menu_montagne.png`) reprises du rétro dans `assets/media/7/data/presence/` ; icônes des objets : celles du remake (wiki).
+- **Règles `retro`** (aide de la page et script) : une case par jour de présence, nouvelle journée à 6 h (heure de Paris), un jour
+  manqué ne fait jamais reculer, 7 jours d'affilée allument la flamme (ressources doublées, dès le 7e jour), un jour manqué l'éteint,
+  rachat de la série à 300 PA par jour manqué jusqu'à 3 jours ou « Grimper sans sauver ».
+- **Retirés** : les jokers des Mécènes et Fondateurs (mécénat en argent réel), le choix et la statistique qui vont avec ; l'avatar du
+  joueur sur le pion (le remake n'a pas d'avatars : pion.png, comme un joueur du rétro sans avatar).
+- **`guess`** : la réponse du serveur après la montée (seul le toast « Case 1 / +50 × coquillage » est vu), les textes d'erreur, le
+  sauvetage proposé dès une série d'un jour, la série rachetée qui reprend où elle était, le passage immédiat à la montagne suivante
+  au sommet, la 2e montagne et les suivantes qui reprennent le même parcours, la page ouverte pendant le coma (montée refusée en pause).
+- **Boussole électronique** (case 7) : absente des données, ajoutée dans `presence.yaml` d'après `Artefacts de chasse.wiki` (`wiki`,
+  « +30 Chasse pendant 3 jours », effet non modélisé comme les autres artefacts de chasse).

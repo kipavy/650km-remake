@@ -74,7 +74,8 @@ func files(c *content.Content) []file {
 	return append(fs, worldFiles(c)...)
 }
 
-// worldFiles are the files of plan 4 (living world): events, haka, ruins/*, quests/*, tickets, nowel, ancients. A
+// worldFiles are the files of plan 4 (living world): events, haka, ruins/*, quests/*, tickets, nowel, ancients, and
+// presence (la montagne de la fidélité). A
 // file absent from the data directory has no row.
 func worldFiles(c *content.Content) []file {
 	var fs []file
@@ -142,6 +143,17 @@ func worldFiles(c *content.Content) []file {
 			entry{a.ID + " / offrande", a.OfferingSource})
 	}
 	add("ancients", es)
+	es = nil
+	if p := c.Presence; len(p.Cells) > 0 {
+		es = append(es, entry{"presence", p.Source})
+		for _, cell := range p.Cells {
+			es = append(es, entry{fmt.Sprintf("case %02d", cell.Num), cell.Source})
+		}
+		for _, it := range p.Items {
+			es = append(es, entry{"objet " + it.ID, it.Source})
+		}
+	}
+	add("presence", es)
 	return fs
 }
 

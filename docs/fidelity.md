@@ -49,7 +49,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | terrains | 2 | 31 | 0 | 5 | 38 |
 | islands | 0 | 7 | 0 | 0 | 7 |
 | actions | 8 | 30 | 6 | 15 | 59 |
-| items | 1 | 559 | 0 | 6 | 566 |
+| items | 1 | 560 | 0 | 6 | 567 |
 | recipes | 1 | 227 | 0 | 0 | 228 |
 | levels | 8 | 2 | 0 | 0 | 10 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
@@ -63,7 +63,8 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
-| **Total** | 35 | 1377 | 9 | 57 | 1478 |
+| presence | 31 | 1 | 0 | 0 | 32 |
+| **Total** | 66 | 1379 | 9 | 57 | 1511 |
 
 ## Part des estimations
 
@@ -75,7 +76,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | terrains | 5 | 38 | 13.2 % |
 | islands | 0 | 7 | 0.0 % |
 | actions | 15 | 59 | 25.4 % |
-| items | 6 | 566 | 1.1 % |
+| items | 6 | 567 | 1.1 % |
 | recipes | 0 | 228 | 0.0 % |
 | levels | 0 | 10 | 0.0 % |
 | aptitudes | 0 | 25 | 0.0 % |
@@ -89,7 +90,8 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | tickets | 2 | 13 | 15.4 % |
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
-| **Total des données** | 57 | 1478 | 3.9 % |
+| presence | 0 | 32 | 0.0 % |
+| **Total des données** | 57 | 1511 | 3.8 % |
 | config (clés `# guess`) | 47 | — | — |
 
 ## Valeurs devinées (guess)

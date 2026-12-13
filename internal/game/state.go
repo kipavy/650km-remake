@@ -56,6 +56,7 @@ type State struct {
 	Devotion  map[string]int           `json:",omitempty"` // Ancient id -> devotion points, never negative (4c)
 	Offering  *Offering                `json:",omitempty"` // offering in progress, at most one (4c)
 	NowelFrom *Pos                     `json:",omitempty"` // cell the player flew to Nowel from, nil off Nowel (4c)
+	Presence  *Presence                `json:",omitempty"` // la montagne de la fidélité (presence.html), nil before the first climb
 
 	PausedUntil time.Time `json:",omitzero"` // pause (options.html): the earliest exit; zero when the player is not in pause
 	PausedAt    time.Time `json:",omitzero"` // start of the pause: Unpause shifts the timers by its real length

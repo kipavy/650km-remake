@@ -284,6 +284,7 @@ type Content struct {
 	Nowel    Nowel
 	Ancients Ancients
 	Brothers Brothers
+	Presence Presence // la montagne de la fidélité (presence.html)
 }
 
 // CellLabel returns the label of a grid cell, e.g. (3,3) -> "D4".

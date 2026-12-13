@@ -1,0 +1,56 @@
+# La montagne de la fidélité (/jeu/presence.html) : fichier écrit à la main (non généré par l'extracteur), comme
+# tickets.yaml. Source : page du rétro capturée le 13/12/2026 (joueur/raw/presence-2026-12-13.html, objet E du script :
+# joueur/raw/presence-E-2026-12-13.json) avant et après la première case grimpée. Tout ce qui est ci-dessous vient de
+# la capture (retro), sauf la boussole électronique, absente des autres fichiers de données (wiki « Artefacts de
+# chasse »). Les règles non montrées par la capture sont des estimations, décrites dans internal/game/presence.go.
+name: La montagne de la fidélité
+image: /media/7/data/presence/fond_decembre.jpg
+reset_hour: 6
+flame_days: 7
+buyback_ap: 300
+buyback_max_days: 3
+source: retro
+note: "guess : la 2e montagne et les suivantes reprennent ce parcours (le rétro promet « de nouveaux objets », non capturés) ; le fond reste fond_decembre.jpg."
+cells:
+  - {num: 1, type: ressource, id: coquillage, q: 50, name: coquillage, x: 10.62, y: 93.18, source: retro}
+  - {num: 2, type: ressource, id: bois, q: 50, name: bois, x: 17.4, y: 94.04, source: retro}
+  - {num: 3, type: ressource, id: feuille, q: 50, name: feuille, x: 24.19, y: 94.56, source: retro}
+  - {num: 4, type: ressource, id: fruits_et_legumes, q: 50, name: fruits et légumes, x: 30.97, y: 94.03, source: retro}
+  - {num: 5, type: ressource, id: pierre, q: 50, name: pierre, x: 37.71, y: 92.73, source: retro}
+  - {num: 6, type: ressource, id: tissu, q: 50, name: tissu, x: 44.47, y: 91.67, source: retro}
+  - {num: 7, type: artefact, id: boussole_electronique, q: 1, name: boussole électronique, step: "artefact rare", x: 51.26, y: 91.19, source: retro}
+  - {num: 8, type: ressource, id: coquillage, q: 75, name: coquillage, x: 58.05, y: 90.69, source: retro}
+  - {num: 9, type: ressource, id: os, q: 75, name: os, x: 64.82, y: 89.77, source: retro}
+  - {num: 10, type: ressource, id: poisson, q: 75, name: poisson, x: 71.56, y: 88.55, source: retro}
+  - {num: 11, type: ressource, id: tole, q: 75, name: tôle, x: 78.08, y: 85.87, source: retro}
+  - {num: 12, type: ressource, id: viande, q: 75, name: viande, x: 79.88, y: 79.32, source: retro}
+  - {num: 13, type: ressource, id: silex, q: 75, name: silex, x: 73.41, y: 76.36, source: retro}
+  - {num: 14, type: pa, q: 150, name: "point d'aventure", step: "150 PA", x: 66.68, y: 75.06, source: retro}
+  - {num: 15, type: ressource, id: silex, q: 100, name: silex, step: "mi-parcours", x: 59.89, y: 74.51, source: retro}
+  - {num: 16, type: ressource, id: eucalyptus, q: 3, name: eucalyptus, x: 53.12, y: 73.64, source: retro}
+  - {num: 17, type: ressource, id: os, q: 100, name: os, x: 46.36, y: 72.58, source: retro}
+  - {num: 18, type: ressource, id: cynorrhodon, q: 3, name: cynorrhodons, x: 40.13, y: 69.14, source: retro}
+  - {num: 19, type: ressource, id: silex, q: 100, name: silex, x: 43.69, y: 63.46, source: retro}
+  - {num: 20, type: ressource, id: poisson, q: 100, name: poisson, x: 50.36, y: 61.56, source: retro}
+  - {num: 21, type: equipement, id: veste_en_toile, q: 1, name: veste en toile, step: "pièce d'armure rare", x: 57.11, y: 60.41, source: retro}
+  - {num: 22, type: ressource, id: silex, q: 150, name: silex, x: 63.62, y: 57.87, source: retro}
+  - {num: 23, type: ressource, id: serpolet, q: 5, name: serpolet, x: 63.32, y: 51.41, source: retro}
+  - {num: 24, type: ressource, id: tole, q: 150, name: tôle, x: 56.76, y: 48.79, source: retro}
+  - {num: 25, type: ressource, id: lierre_terrestre, q: 5, name: lierre terrestre, x: 50.16, y: 46.49, source: retro}
+  - {num: 26, type: pa, q: 50, name: "point d'aventure", x: 49.06, y: 39.13, source: retro}
+  - {num: 27, type: ressource, id: bois, q: 150, name: bois, x: 55.5, y: 36.01, source: retro}
+  - {num: 28, type: equipement, id: arc_de_chasse, q: 1, name: arc de chasse, step: "arme rare", x: 59.76, y: 29.45, source: retro}
+  - {num: 29, type: pa, q: 150, name: "point d'aventure", x: 54.81, y: 22.8, source: retro}
+  - {num: 30, type: the, id: boite_de_the, q: 1, name: boîte de thé, step: "sommet", x: 55.0, y: 13.64, source: retro}
+items:
+  # Boussole électronique : artefact de chasse du wiki (« Un petit appareil pouvant aider à se repérer. », +30 Chasse
+  # pendant 3 jours, Artefacts de chasse.wiki) ; son effet n'est pas modélisé, comme les autres artefacts de chasse.
+  - id: boussole_electronique
+    name: Boussole électronique
+    image: Boussole_électronique.gif
+    category: artefact
+    subcategory: chasse
+    slot: ""
+    durability: 0
+    book_level: 0
+    source: wiki
