@@ -38,6 +38,8 @@ type Quest struct {
 	From   string            `yaml:"from,omitempty"`
 	Until  string            `yaml:"until,omitempty"`
 	Leaves map[string]string `yaml:"leaves,omitempty"`
+	// Keep lets a quest begun in its season be finished after it.
+	Keep bool `yaml:"keep,omitempty"`
 	// Unlocks names an effect of the end of the quest: "namoha" opens Namoha to the dolphin.
 	Unlocks string      `yaml:"unlocks,omitempty"`
 	Steps   []QuestStep `yaml:"steps"`
@@ -79,6 +81,9 @@ type QuestStep struct {
 	// Outcomes: one of them is drawn as well. Gather: the gifts grow with the gathering bonuses (algues gluantes).
 	Outcomes []RuinOutcome `yaml:"outcomes,omitempty"`
 	Gather   bool          `yaml:"gather,omitempty"`
+	// Beasts (with Find, no action) maps a terrain to an animal met there while hunting, as long as the player misses one of
+	// the RepeatUntil objects it carries.
+	Beasts map[string]string `yaml:"beasts,omitempty"`
 	// Forever: the step stays current to the end of the season. Bless is an item whose lasting effect the step gives; the
 	// action comes back once it is over.
 	Forever bool   `yaml:"forever,omitempty"`
@@ -209,6 +214,11 @@ func (v *validator) validateQuests() {
 				}
 			}
 			v.outcomes(file, id, st.Outcomes)
+			for t, a := range st.Beasts {
+				if _, ok := v.c.Terrains[t]; !ok || !v.isAnimal(a) {
+					v.add(file, id, "beast %q on terrain %q: unknown", a, t)
+				}
+			}
 			for _, t := range w.Terrains {
 				if _, ok := v.c.Terrains[t]; !ok {
 					v.add(file, id, "unknown terrain %q", t)
@@ -243,7 +253,9 @@ func (v *validator) validateQuests() {
 			}
 			for from, to := range st.Turns {
 				v.thing(file, id, from)
-				v.thing(file, id, to)
+				if to != "" { // "": the object is gone
+					v.thing(file, id, to)
+				}
 				if st.Needs[from] < 1 {
 					v.add(file, id, "turns %q, which the step does not need", from)
 				}
@@ -254,7 +266,7 @@ func (v *validator) validateQuests() {
 			if st.Fire && !w.Camp {
 				v.add(file, id, "a fire step happens at the camp")
 			}
-			if st.Find && len(st.Gives) == 0 {
+			if st.Find && len(st.Gives) == 0 && len(st.Beasts) == 0 {
 				v.add(file, id, "a find step gives nothing")
 			}
 		}

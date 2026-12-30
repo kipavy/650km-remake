@@ -23,6 +23,13 @@ animals:
   - {id: panthere_furieuse, name: Panthère furieuse, image: Panthère_Noire.gif, level: 0, attack_min: 50, attack_max: 50, life_min: 100, life_max: 100, loot: {viande: 30, fleches_doum_doum: 10}, ap: 90, marine: false, source: wiki}
   - {id: tigre_furieux, name: Tigre furieux, image: Tigre.gif, level: 0, attack_min: 40, attack_max: 54, life_min: 100, life_max: 100, loot: {viande: 30, couteau_belge: 1}, ap: 90, marine: false, source: wiki}
   - {id: sanglier_furieux, name: Sanglier furieux, image: Sanglier_furieux.gif, level: 0, attack_min: 20, attack_max: 40, life_min: 130, life_max: 160, loot: {fleches_doum_doum: 20}, ap: 600, marine: false, source: wiki} # le reste du butin est dans la quête
+  # La chimère d'os (Animaux évènement.wiki)
+  - {id: cerf_blanc_agressif, name: Cerf blanc agressif, image: Cerf_blanc_agressif.gif, level: 0, attack_min: 27, attack_max: 61, life_min: 146, life_max: 150, loot: {piece_de_cuir: 10, os_fin: 1}, ap: 50, marine: false, source: wiki}
+  - {id: loup_blanc_agressif, name: Loup blanc agressif, image: Loup_blanc_agressif.gif, level: 0, attack_min: 27, attack_max: 60, life_min: 150, life_max: 164, loot: {calot_en_toile: 1, cage_thoracique: 1}, ap: 30, marine: false, source: wiki}
+  - {id: ours_blanc_agressif, name: Ours blanc agressif, image: Ours_blanc_agressif.gif, level: 0, attack_min: 87, attack_max: 90, life_min: 128, life_max: 174, loot: {graisse_animale: 1, gros_os_epais: 1}, ap: 80, marine: false, source: wiki}
+  - {id: python_blanc_agressif, name: Python blanc agressif, image: Python_blanc_agressif.gif, level: 0, attack_min: 31, attack_max: 50, life_min: 150, life_max: 173, loot: {lierre_terrestre: 100, queue_en_os: 1}, ap: 15, marine: false, source: wiki}
+  - {id: requin_blanc_agressif, name: Requin blanc agressif, image: Requin_Blanc_Agressif.gif, level: 0, attack_min: 90, attack_max: 95, life_min: 147, life_max: 150, loot: {poisson: 100, gros_os: 1}, ap: 80, marine: false, source: wiki}
+  - {id: tigre_blanc_agressif, name: Tigre blanc agressif, image: Tigre_blanc_agressif.gif, level: 0, attack_min: 80, attack_max: 137, life_min: 157, life_max: 181, loot: {viande: 200, amidon: 200, os_casse: 1}, ap: 200, marine: false, source: wiki}
 recipes:
   # « Avoir le livre d'armes 6. Réunir 50 plombs et 10 charbons de bois. Tu obtiens 50 billes de plomb d'un coup. »
   - {item: billes_de_plomb, book: livre_d_armes_6, needs: {plomb: 50, charbon_de_bois: 10}, count: 50, retro_id: 5900, retro_id_source: guess, source: retro}

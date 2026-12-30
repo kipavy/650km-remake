@@ -77,6 +77,9 @@ func (p RuinPlan) Cell(label string) (RuinCell, bool) {
 	return p.Cells[i], true
 }
 
+// Ocarina is the instrument of the élu.
+const Ocarina = "ocarina_de_l_elu"
+
 // RuinCategory is a room category (Bisounours ... Ken le survivant).
 type RuinCategory struct {
 	ID     string `yaml:"id"`
@@ -113,8 +116,10 @@ type RuinAction struct {
 	Outcomes   []RuinOutcome `yaml:"outcomes"`
 	// Opens is a choice inside the room: the actions In it replace the others, and the room is not done yet. Islands limits
 	// the action to the ruins of these islands (the man in black).
-	Opens   string   `yaml:"opens,omitempty"`
-	In      string   `yaml:"in,omitempty"`
+	Opens string `yaml:"opens,omitempty"`
+	In    string `yaml:"in,omitempty"`
+	// Note is a note of the ocarina (J, V, R, B): offered to its owner; the outcomes are those of a wrong note.
+	Note    string   `yaml:"note,omitempty"`
 	Islands []string `yaml:"islands,omitempty"`
 	Source  string   `yaml:"source"`
 	Room    string   `yaml:"-"`
@@ -125,9 +130,12 @@ type RuinOutcome struct {
 	Give    map[string]int `yaml:"give,omitempty"`
 	GiveMax map[string]int `yaml:"give_max,omitempty"`
 	// Lose is taken from the player, down to nothing left.
-	Lose    map[string]int `yaml:"lose,omitempty"`
-	Vitals  map[Vital]int  `yaml:"vitals,omitempty"`
-	Disease string         `yaml:"disease,omitempty"`
+	Lose map[string]int `yaml:"lose,omitempty"`
+	// Worn: this outcome, and no other, for the player who wears all of it. WearAll is the solidity all the equipment loses.
+	Worn    []string      `yaml:"worn,omitempty"`
+	WearAll int           `yaml:"wear_all,omitempty"`
+	Vitals  map[Vital]int `yaml:"vitals,omitempty"`
+	Disease string        `yaml:"disease,omitempty"`
 	// Fight is an animal id, or "*" for an animal of the ruine terrain.
 	Fight  string `yaml:"fight,omitempty"`
 	AP     int    `yaml:"ap,omitempty"`
@@ -343,6 +351,9 @@ func (v *validator) ruinAction(file string, a RuinAction) {
 func (v *validator) outcomes(file, id string, outs []RuinOutcome) {
 	for _, o := range outs {
 		v.source(file, id, o.Source)
+		for _, ref := range o.Worn {
+			v.thing(file, id, ref)
+		}
 		for ref := range o.Lose {
 			v.thing(file, id, ref)
 		}

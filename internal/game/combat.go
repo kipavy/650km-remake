@@ -2,6 +2,7 @@ package game
 
 import (
 	"fmt"
+	"slices"
 	"sort"
 	"time"
 
@@ -114,6 +115,9 @@ func huntAction(s *State, c *content.Content, cfg config.Config, r RNG, act cont
 		return refuse("Il vous faut une arme d'hast ou de jet équipée.")
 	}
 	s.Vitals[content.Energie] -= act.Energy
+	if t, _ := playerTerrain(s, c, s.Pos); questBeast(s, c, cfg, r, t.ID, now, res) {
+		return nil
+	}
 	h := cfg.Hunt
 	p := min(h.EncounterMax, h.EncounterBase+float64(Hunt(s, c))*h.EncounterPerHunt)
 	if r.Float64() >= p {
@@ -159,7 +163,15 @@ func pickAnimal(cands []content.Animal, r RNG) (content.Animal, bool) {
 // moveEncounter: from cfg.Hunt.MoveAttackMinLevel on, any animal of the new cell may attack.
 func moveEncounter(s *State, c *content.Content, cfg config.Config, r RNG, now time.Time, res *Result) {
 	h := cfg.Hunt
-	if s.Level < h.MoveAttackMinLevel || s.InComa {
+	if s.InComa {
+		return
+	}
+	// The beasts of a quest are met « en parcourant l'île » where one cannot hunt (the python of the sources).
+	if t, _ := playerTerrain(s, c, s.Pos); !slices.Contains(t.Actions, "chasser") && !slices.Contains(t.Actions, "chasser_un_animal_marin") &&
+		questBeast(s, c, cfg, r, t.ID, now, res) {
+		return
+	}
+	if s.Level < h.MoveAttackMinLevel {
 		return
 	}
 	if r.Float64() >= h.MoveBase+float64(Hunt(s, c))*h.MovePerHunt {

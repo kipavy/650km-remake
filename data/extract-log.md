@@ -337,6 +337,10 @@
 - 24 offres communes et 3 offres de quête ; retro_id d'action 2000 à 2031 (guess)
 - non repris : cageot de citrouilles (« N'est plus disponible »)
 
+## Quêtes : icônes absentes
+
+- Le trésor de Brigand le bon Jean / Récupérer le parchemin : Parchemin_verdâtre_de_brigand.gif
+
 ## Ruines
 
 - Salle complètement noire : salle fixe absente des plans, non reprise

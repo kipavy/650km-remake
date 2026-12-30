@@ -360,24 +360,7 @@ func questFight(s *State, c *content.Content, cfg config.Config, r RNG, st conte
 	if len(pack) > 0 {
 		id = pack[r.Intn(len(pack))]
 	}
-	a := c.Animals[id]
-	if left, hurt := p.Wounds[id]; hurt {
-		a.LifeMin, a.LifeMax = left, left
-	}
-	res.Messages = append(res.Messages, "Un animal vous attaque : "+a.Name+" !")
-	fight(s, c, cfg, r, a, now, res)
-	left := res.Combat.Life
-	for _, rd := range res.Combat.Rounds {
-		left -= rd.PlayerHit
-	}
-	wounds := map[string]int{id: max(left, 0)}
-	for k, v := range p.Wounds {
-		if k != id {
-			wounds[k] = v
-		}
-	}
-	p.Wounds = wounds
-	if left > 0 {
+	if !woundedFight(s, c, cfg, r, id, p, now, res) {
 		return false
 	}
 	if n := len(pack); n > 1 { // texts of the remake
@@ -451,7 +434,7 @@ func questOnMove(s *State, c *content.Content, cfg config.Config, now time.Time,
 	}
 	for _, q := range c.Quests.List {
 		i, ok := questStep(s, cfg, q)
-		if !ok || !q.Steps[i].Find {
+		if !ok || !q.Steps[i].Find || len(q.Steps[i].Beasts) > 0 {
 			continue
 		}
 		st := q.Steps[i]
@@ -493,4 +476,56 @@ func TreasureCell(s *State, c *content.Content) (Pos, bool) {
 		return Pos{}, false
 	}
 	return cells[NewRNG(s.Seed^0x7e5041).Intn(len(cells))], true
+}
+
+// woundedFight fights the animal id, whose wounds are kept in p from one fight to the next, and reports its death.
+func woundedFight(s *State, c *content.Content, cfg config.Config, r RNG, id string, p *QuestProgress, now time.Time, res *Result) bool {
+	a := c.Animals[id]
+	if left, hurt := p.Wounds[id]; hurt {
+		a.LifeMin, a.LifeMax = left, left
+	}
+	res.Messages = append(res.Messages, "Un animal vous attaque : "+a.Name+" !")
+	fight(s, c, cfg, r, a, now, res)
+	left := res.Combat.Life
+	for _, rd := range res.Combat.Rounds {
+		left -= rd.PlayerHit
+	}
+	wounds := map[string]int{id: max(left, 0)}
+	for k, v := range p.Wounds {
+		if k != id {
+			wounds[k] = v
+		}
+	}
+	p.Wounds = wounds
+	return left <= 0
+}
+
+// beastChance is the chance that a hunt meets the beast of a quest (« en étant chanceux », guess).
+const beastChance = 0.25
+
+// questBeast plays the hunt of a beast of a current quest step on the player's terrain; false: an ordinary hunt.
+func questBeast(s *State, c *content.Content, cfg config.Config, r RNG, terrain string, now time.Time, res *Result) bool {
+	for _, q := range c.Quests.List {
+		i, ok := questStep(s, cfg, q)
+		if !ok {
+			continue
+		}
+		id := q.Steps[i].Beasts[terrain]
+		if id == "" || !slices.ContainsFunc(sortedIDs(c.Animals[id].Loot), func(x string) bool {
+			return q.Steps[i].RepeatUntil[x] > s.Inventory[x]
+		}) {
+			continue
+		}
+		if r.Float64() >= beastChance {
+			continue
+		}
+		p := questProgress(s, q)
+		if woundedFight(s, c, cfg, r, id, &p, now, res) && ownsAll(s, q.Steps[i].RepeatUntil) {
+			advanceQuest(s, c, q, i, &p, res)
+			res.Messages = append(res.Messages, "Vous avez tous les morceaux de la chimère.")
+		}
+		setQuest(s, q.ID, p)
+		return true
+	}
+	return false
 }

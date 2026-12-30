@@ -1,4 +1,10 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 12
+  title: "Version 1.11 : chimère, ocarina et trésor"
+  date: 30/12/2026
+  paragraphs:
+    - "Fin mai, un étrange morceau de pavé dépassera des lianes, du côté des ruines... Équipez-vous bien avant de le retirer : ce qui rôde ensuite est coriace."
+    - "À Inaho, seul l'élu saura faire chanter les oiseaux. Et mi-mars, Brigand le bon Jean ne devrait pas tarder : son trésor sera peut-être encore à prendre."
 - id: 11
   title: "Version 1.10 : Hina se marie"
   date: 30/12/2026

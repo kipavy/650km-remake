@@ -90,10 +90,11 @@ func inSeason(from, until string, cfg config.Config, now time.Time) bool {
 
 // seasonQuest opens a quest of the season, or ends it: what is left turns into Quest.Leaves.
 func seasonQuest(s *State, q content.Quest, cfg config.Config, now time.Time) {
-	_, started := s.Quests[q.ID]
+	p, started := s.Quests[q.ID]
 	switch in := inSeason(q.From, q.Until, cfg, now); {
 	case in && !started && s.Level >= q.MinLevel:
 		setQuest(s, q.ID, QuestProgress{Step: q.Steps[0].ID})
+	case !in && started && q.Keep && !questNotBegun(q, p): // finished later
 	case !in && started:
 		delete(s.Quests, q.ID)
 		for id, to := range q.Leaves {

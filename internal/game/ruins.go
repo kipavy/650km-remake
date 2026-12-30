@@ -19,6 +19,7 @@ type RuinRun struct {
 	Cell    string          // A1..I9 of the ruin plan
 	Session string          // World.RuinSession when the player entered
 	Done    map[string]bool `json:",omitempty"` // cells whose room action was done in this game
+	Notes   string          `json:",omitempty"` // the melody played so far on the ocarina (elu.go)
 	Choice  string          `json:",omitempty"` // the choice made in the current room (RuinAction.Opens)
 }
 
@@ -117,6 +118,9 @@ func ruinRoomActions(s *State, c *content.Content, cfg config.Config) []content.
 	room := c.Ruins.Rooms[RuinRoom(c, cfg, run, run.Cell)]
 	var out []content.Action
 	for _, a := range room.Actions {
+		if a.Note != "" && s.Inventory[content.Ocarina] <= 0 {
+			continue
+		}
 		if !inChoice(room, a, run.Choice) || (len(a.Islands) > 0 && !containsString(a.Islands, run.Island)) {
 			continue
 		}
@@ -292,7 +296,7 @@ func moveInRuin(s *State, c *content.Content, cfg config.Config, dir string, now
 	if _, ok := plan.Cell(next); !ok {
 		return refuse("Vous ne pouvez pas aller dans cette direction.")
 	}
-	run.Cell, run.Choice = next, ""
+	run.Cell, run.Choice, run.Notes = next, "", ""
 	res.Messages = append(res.Messages, "Vous avancez dans les ruines.")
 	res.Reload = true
 	questOnMove(s, c, cfg, now, res)
@@ -334,10 +338,11 @@ func doRuinRoom(s *State, c *content.Content, cfg config.Config, r RNG, act cont
 		addVital(s, v, d)
 	}
 	run := s.Ruin
-	if run.Done == nil {
-		run.Done = map[string]bool{}
-	}
 	res.Messages = append(res.Messages, act.Name+".")
+	if ra.Note != "" && !playNote(s, c, ra.Note, res) {
+		res.Reload = run.Done[run.Cell]
+		return nil
+	}
 	if ra.Opens != "" {
 		run.Choice, res.Reload = ra.Opens, true
 		for _, o := range ra.Outcomes {
@@ -345,9 +350,9 @@ func doRuinRoom(s *State, c *content.Content, cfg config.Config, r RNG, act cont
 		}
 		return nil
 	}
-	run.Done[run.Cell] = true
+	ruinDone(run)
 	if len(ra.Outcomes) > 0 {
-		applyRuinOutcome(s, c, cfg, r, pickOutcome(ra.Outcomes, r), now, res)
+		applyRuinOutcome(s, c, cfg, r, pickOutcome(possibleOutcomes(s, ra.Outcomes), r), now, res)
 	}
 	if s.Vitals[content.Sante] == 0 && !s.InComa {
 		enterComa(s, cfg, now)
@@ -411,6 +416,9 @@ func applyRuinOutcome(s *State, c *content.Content, cfg config.Config, r RNG, o 
 		d := o.Vitals[content.Vital(v)]
 		addVital(s, content.Vital(v), d)
 		res.Messages = append(res.Messages, fmt.Sprintf("%s : %+d%%.", vitalName(content.Vital(v)), d))
+	}
+	if o.WearAll > 0 {
+		wearAll(s, c, o.WearAll, res)
 	}
 	if o.AP > 0 {
 		s.AP += o.AP

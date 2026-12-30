@@ -3,6 +3,14 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.11.0
+
+- **La chimère d'os**, du 27 mai au 16 juin : retirez le pavé des ruines, affrontez six bêtes blanches et reconstituez la chimère pour une armure en os.
+- **La quête de l'élu légendaire** : dans les ruines d'Inaho, enfilez la tenue de l'élu, prenez l'ocarina et jouez la bonne mélodie.
+- **Le trésor de Brigand le bon Jean**, du 14 au 20 mars : un parchemin, un mât à fouiller et une cale pleine de surprises.
+
+Estimé, faute de relevé : la chance de croiser les bêtes, les dates de Brigand, le nombre de fouilles de la cale et la place de la harpe.
+
 ## v1.10.0
 
 - **Le mariage d'Hina** : du 17 au 30 septembre, Haka vous confie un sac et vous demande des papillons sauvages. Plus vous en apportez,

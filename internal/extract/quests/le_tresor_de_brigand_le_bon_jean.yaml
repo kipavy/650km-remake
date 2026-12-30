@@ -1,0 +1,45 @@
+# Le trésor de Brigand le bon Jean.wiki. guess : le nom des actions, leur énergie, 5 fouilles de la cale, 5 à 15 boîtes d'asticots,
+# les chances égales, les dates (vers le 17 mars 2008, forum:29833). Jean, qui assommait les retardataires, n'est pas repris.
+id: le_tresor_de_brigand_le_bon_jean
+name: Le trésor de Brigand le bon Jean
+page: Le trésor de Brigand le bon Jean
+once: true
+source: wiki
+from: "03-14"
+until: "03-20"
+leaves: {parchemin_verdatre_de_brigand: "", cle_de_la_cale: ""}
+steps:
+  - id: parchemin
+    where: {terrain: ruine}
+    action: {name: Récupérer le parchemin, image: Parchemin_verdâtre_de_brigand.gif}
+    gives: {parchemin_verdatre_de_brigand: 1}
+    text: "Brigand le bon Jean devrait arriver d'une minute à l'autre... Son trésor est caché en haut du mât de la vieille épave et dans la cale du bateau pirate."
+    source: wiki
+  - id: mat
+    where: {terrain: vieille_epave}
+    action: {name: Fouiller en haut du mât, image: "Fouiller_l'epave.gif"}
+    energy: 5
+    needs: {parchemin_verdatre_de_brigand: 1}
+    repeat_until: {cle_de_la_cale: 1}
+    outcomes:
+      - {give: {tricorne_de_pirate: 1}, text: tricorne pirate, source: wiki}
+      - {give: {pantalon_de_pirate: 1}, text: pantalon pirate, source: wiki}
+      - {give: {veste_de_pirate: 1}, text: veste pirate, source: wiki}
+      - {give: {bottes_de_pirate: 1}, text: bottes de pirate, source: wiki}
+      - {give: {sabre_pirate: 1}, text: sabre pirate, source: wiki}
+      - {give: {cle_de_la_cale: 1}, text: clé de la cale, source: wiki}
+    source: wiki
+  - id: cale
+    where: {terrain: epave_pirate}
+    action: {name: Fouiller la cale, image: "Fouiller_l'epave.gif"}
+    energy: 5
+    needs: {cle_de_la_cale: 1, parchemin_verdatre_de_brigand: 1}
+    repeat: 5
+    turns: {cle_de_la_cale: "", parchemin_verdatre_de_brigand: ""}
+    outcomes:
+      - {give: {casque_de_conquistador: 1}, text: casque de conquistador, source: wiki}
+      - {give: {armure_de_conquistador: 1}, text: armure conquistador, source: wiki}
+      - {give: {bottes_de_conquistador: 1}, text: bottes de conquistador, source: wiki}
+      - {give: {hallebarde: 1}, text: hallebarde, source: wiki}
+      - {give: {boite_d_asticots: 5}, give_max: {boite_d_asticots: 15}, text: "boîtes d'asticots", source: wiki}
+    source: wiki

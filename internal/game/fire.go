@@ -128,7 +128,7 @@ func questTurn(s *State, c *content.Content, r RNG, st content.QuestStep, res *R
 		if s.Inventory[id]--; s.Inventory[id] <= 0 {
 			delete(s.Inventory, id)
 		}
-		if to := st.Turns[id]; !failed {
+		if to := st.Turns[id]; !failed && to != "" {
 			s.Inventory[to]++
 			res.Messages = append(res.Messages, "Vous avez maintenant : "+strings.ToLower(Name(c, to))+".")
 		}

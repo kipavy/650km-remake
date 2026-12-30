@@ -6209,8 +6209,8 @@ rooms:
     islands:
       - inaho
     actions:
-      - id: salle_de_l_elu__explorer_la_salle
-        name: Explorer la salle
+      - id: salle_de_l_elu__tenter_de_prendre_l_ocarina
+        name: Tenter de prendre l'ocarina
         image: Ocarina.gif
         retro_id: 3165
         retro_id_source: guess
@@ -6231,7 +6231,242 @@ rooms:
             disease: poison_virulent
             text: -50% Santé et un poison virulent
             source: wiki
-        source: guess
+          - give:
+              bonnet_de_l_elu: 1
+            text: Un vêtement de l'élu
+            source: wiki
+          - give:
+              veste_de_l_elu: 1
+            text: Un vêtement de l'élu
+            source: wiki
+          - give:
+              pantalon_de_l_elu: 1
+            text: Un vêtement de l'élu
+            source: wiki
+          - give:
+              gant_droit_de_l_elu: 1
+            text: Un vêtement de l'élu
+            source: wiki
+          - give:
+              gant_gauche_de_l_elu: 1
+            text: Un vêtement de l'élu
+            source: wiki
+          - give:
+              bottes_de_l_elu: 1
+            text: Un vêtement de l'élu
+            source: wiki
+          - give:
+              ocarina_de_l_elu: 1
+            worn:
+              - bonnet_de_l_elu
+              - veste_de_l_elu
+              - pantalon_de_l_elu
+              - gant_droit_de_l_elu
+              - gant_gauche_de_l_elu
+              - bottes_de_l_elu
+            text: L'ocarina (nécessite la tenue entière de l'élu équipée)
+            source: wiki
+        source: wiki
+      - id: salle_de_l_elu__jouer_une_note_courte_et_aigue
+        name: Jouer une note courte et aiguë
+        image: Note_rouge.gif
+        retro_id: 3166
+        retro_id_source: guess
+        outcomes:
+          - give:
+              alcool: 1
+            lose:
+              ocarina_de_l_elu: 1
+            vitals:
+              sante: -30
+            text: Le son horrible qui est sorti de l'ocarina l'a détruit.
+            source: wiki
+          - give:
+              pansement: 1
+            lose:
+              ocarina_de_l_elu: 1
+            vitals:
+              sante: -30
+            text: Le son horrible qui est sorti de l'ocarina l'a détruit.
+            source: wiki
+          - give:
+              touillette_a_cafe: 1
+            lose:
+              ocarina_de_l_elu: 1
+            vitals:
+              sante: -30
+            text: Le son horrible qui est sorti de l'ocarina l'a détruit.
+            source: wiki
+          - lose:
+              ocarina_de_l_elu: 1
+            wear_all: 6
+            vitals:
+              sante: -60
+            text: Les cristaux éclatent en milliers de petits morceaux bien tranchants.
+            source: wiki
+          - lose:
+              ocarina_de_l_elu: 1
+            wear_all: 4
+            vitals:
+              hygiene: -100
+            text: L'ocarina s'est détruit.
+            source: wiki
+          - lose:
+              ocarina_de_l_elu: 1
+            text: La mélodie commençait bien mais n'est pas arrivée à son terme.
+            source: wiki
+        note: R
+        source: wiki
+      - id: salle_de_l_elu__jouer_une_note_courte_et_grave
+        name: Jouer une note courte et grave
+        image: Note_vert.gif
+        retro_id: 3167
+        retro_id_source: guess
+        outcomes:
+          - give:
+              alcool: 1
+            lose:
+              ocarina_de_l_elu: 1
+            vitals:
+              sante: -30
+            text: Le son horrible qui est sorti de l'ocarina l'a détruit.
+            source: wiki
+          - give:
+              pansement: 1
+            lose:
+              ocarina_de_l_elu: 1
+            vitals:
+              sante: -30
+            text: Le son horrible qui est sorti de l'ocarina l'a détruit.
+            source: wiki
+          - give:
+              touillette_a_cafe: 1
+            lose:
+              ocarina_de_l_elu: 1
+            vitals:
+              sante: -30
+            text: Le son horrible qui est sorti de l'ocarina l'a détruit.
+            source: wiki
+          - lose:
+              ocarina_de_l_elu: 1
+            wear_all: 6
+            vitals:
+              sante: -60
+            text: Les cristaux éclatent en milliers de petits morceaux bien tranchants.
+            source: wiki
+          - lose:
+              ocarina_de_l_elu: 1
+            wear_all: 4
+            vitals:
+              hygiene: -100
+            text: L'ocarina s'est détruit.
+            source: wiki
+          - lose:
+              ocarina_de_l_elu: 1
+            text: La mélodie commençait bien mais n'est pas arrivée à son terme.
+            source: wiki
+        note: V
+        source: wiki
+      - id: salle_de_l_elu__jouer_une_note_longue_et_aigue
+        name: Jouer une note longue et aiguë
+        image: Note_bleue.gif
+        retro_id: 3168
+        retro_id_source: guess
+        outcomes:
+          - give:
+              alcool: 1
+            lose:
+              ocarina_de_l_elu: 1
+            vitals:
+              sante: -30
+            text: Le son horrible qui est sorti de l'ocarina l'a détruit.
+            source: wiki
+          - give:
+              pansement: 1
+            lose:
+              ocarina_de_l_elu: 1
+            vitals:
+              sante: -30
+            text: Le son horrible qui est sorti de l'ocarina l'a détruit.
+            source: wiki
+          - give:
+              touillette_a_cafe: 1
+            lose:
+              ocarina_de_l_elu: 1
+            vitals:
+              sante: -30
+            text: Le son horrible qui est sorti de l'ocarina l'a détruit.
+            source: wiki
+          - lose:
+              ocarina_de_l_elu: 1
+            wear_all: 6
+            vitals:
+              sante: -60
+            text: Les cristaux éclatent en milliers de petits morceaux bien tranchants.
+            source: wiki
+          - lose:
+              ocarina_de_l_elu: 1
+            wear_all: 4
+            vitals:
+              hygiene: -100
+            text: L'ocarina s'est détruit.
+            source: wiki
+          - lose:
+              ocarina_de_l_elu: 1
+            text: La mélodie commençait bien mais n'est pas arrivée à son terme.
+            source: wiki
+        note: B
+        source: wiki
+      - id: salle_de_l_elu__jouer_une_note_longue_et_grave
+        name: Jouer une note longue et grave
+        image: Note_jaune.gif
+        retro_id: 3169
+        retro_id_source: guess
+        outcomes:
+          - give:
+              alcool: 1
+            lose:
+              ocarina_de_l_elu: 1
+            vitals:
+              sante: -30
+            text: Le son horrible qui est sorti de l'ocarina l'a détruit.
+            source: wiki
+          - give:
+              pansement: 1
+            lose:
+              ocarina_de_l_elu: 1
+            vitals:
+              sante: -30
+            text: Le son horrible qui est sorti de l'ocarina l'a détruit.
+            source: wiki
+          - give:
+              touillette_a_cafe: 1
+            lose:
+              ocarina_de_l_elu: 1
+            vitals:
+              sante: -30
+            text: Le son horrible qui est sorti de l'ocarina l'a détruit.
+            source: wiki
+          - lose:
+              ocarina_de_l_elu: 1
+            wear_all: 6
+            vitals:
+              sante: -60
+            text: Les cristaux éclatent en milliers de petits morceaux bien tranchants.
+            source: wiki
+          - lose:
+              ocarina_de_l_elu: 1
+            wear_all: 4
+            vitals:
+              hygiene: -100
+            text: L'ocarina s'est détruit.
+            source: wiki
+          - lose:
+              ocarina_de_l_elu: 1
+            text: La mélodie commençait bien mais n'est pas arrivée à son terme.
+            source: wiki
+        note: J
+        source: wiki
     source: wiki
   - id: salle_de_l_armoire_aux_lions
     name: Salle de l'armoire aux lions
@@ -6239,7 +6474,7 @@ rooms:
       - id: salle_de_l_armoire_aux_lions__fouiller_l_armoire
         name: Fouiller l'armoire
         image: Armoire_aux_Lions.gif
-        retro_id: 3166
+        retro_id: 3170
         retro_id_source: guess
         energy: 15
         outcomes:
@@ -6570,7 +6805,7 @@ rooms:
         source: wiki
       - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_autre_livre_rouge_livre_d_armes
         name: Mettre la main sur un autre livre rouge (livre d'armes)
-        retro_id: 3167
+        retro_id: 3171
         retro_id_source: guess
         energy: 15
         outcomes:
@@ -6582,7 +6817,7 @@ rooms:
       - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_gros_livre_gris_livre_de_metallurgie
         name: Mettre la main sur un gros livre gris (livre de métallurgie)
         image: Gris.gif
-        retro_id: 3168
+        retro_id: 3172
         retro_id_source: guess
         energy: 15
         outcomes:
@@ -6601,7 +6836,7 @@ rooms:
       - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_gros_livre_blanc_livre_de_survie
         name: Mettre la main sur un gros livre blanc (livre de survie)
         image: Blanc.gif
-        retro_id: 3169
+        retro_id: 3173
         retro_id_source: guess
         energy: 15
         outcomes:
@@ -6616,7 +6851,7 @@ rooms:
       - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_livre_jaune
         name: Mettre la main sur un livre jaune
         image: 71133253.gif
-        retro_id: 3170
+        retro_id: 3174
         retro_id_source: guess
         energy: 15
         outcomes:
@@ -6634,7 +6869,7 @@ rooms:
       - id: salle_des_des__miser_veste_et_pantalon_en_cuir
         name: Miser veste et pantalon en cuir
         image: Miser_veste_et_pantalon_de_cuir.gif
-        retro_id: 3171
+        retro_id: 3175
         retro_id_source: guess
         consumes:
           pantalon_en_cuir: 1
@@ -6645,7 +6880,7 @@ rooms:
       - id: salle_des_des__miser_des_frondes
         name: Miser des frondes
         image: Miser_des_frondes.gif
-        retro_id: 3172
+        retro_id: 3176
         retro_id_source: guess
         consumes:
           fronde: 10
@@ -6678,7 +6913,7 @@ rooms:
       - id: salle_des_des__miser_des_fleches
         name: Miser des flèches
         image: Miser_des_fleches.gif
-        retro_id: 3173
+        retro_id: 3177
         retro_id_source: guess
         consumes:
           fleches: 100
@@ -6710,7 +6945,7 @@ rooms:
       - id: salle_des_des__miser_de_la_viande
         name: Miser de la viande
         image: Miser_de_la_viande.gif
-        retro_id: 3174
+        retro_id: 3178
         retro_id_source: guess
         consumes:
           viande: 100
@@ -6741,7 +6976,7 @@ rooms:
       - id: salle_des_des__miser_des_boite_d_allumettes
         name: Miser des Boîte d'allumettes
         image: Miser_des_boites_d'allumettes.gif
-        retro_id: 3175
+        retro_id: 3179
         retro_id_source: guess
         consumes:
           boite_d_allumettes: 20
@@ -6784,7 +7019,7 @@ rooms:
       - id: salle_des_des__miser_des_bouteilles_de_the_glace
         name: Miser des bouteilles de thé glacé
         image: Miser_des_bouteilles_de_thé_glacé.gif
-        retro_id: 3176
+        retro_id: 3180
         retro_id_source: guess
         consumes:
           bouteille_de_the_glace: 20
@@ -6811,7 +7046,7 @@ rooms:
       - id: salle_des_des__miser_des_pierres
         name: Miser des pierres
         image: Miser_des_pierres.gif
-        retro_id: 3177
+        retro_id: 3181
         retro_id_source: guess
         consumes:
           pierre: 500
@@ -6844,7 +7079,7 @@ rooms:
       - id: salle_de_l_alcove__degager_l_alcove
         name: Dégager l'alcôve
         image: Alcôve.gif
-        retro_id: 3178
+        retro_id: 3182
         retro_id_source: guess
         consumes:
           casse_noisette: 1
@@ -6939,7 +7174,7 @@ rooms:
       - id: salle_aux_bougies_lilas__faire_un_peu_d_aromatherapie
         name: Faire un peu d'aromathérapie
         image: Bougies.gif
-        retro_id: 3179
+        retro_id: 3183
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -6966,7 +7201,7 @@ rooms:
       - id: salle_aux_bougies_lilas__faire_une_sieste
         name: Faire une sieste
         image: Lit.gif
-        retro_id: 3180
+        retro_id: 3184
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -7232,7 +7467,7 @@ rooms:
     actions:
       - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_a_la_fois_la_miche_de_pain_le_saucisson_et_l_opinel
         name: (Action proposée si on possède à la fois la miche de pain, le saucisson et l'opinel)
-        retro_id: 3181
+        retro_id: 3185
         retro_id_source: guess
         outcomes:
           - give:
@@ -7259,7 +7494,7 @@ rooms:
         source: wiki
       - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_la_miche_de_pain
         name: (Action proposée si on possède la miche de pain)
-        retro_id: 3182
+        retro_id: 3186
         retro_id_source: guess
         outcomes:
           - give:
@@ -7276,7 +7511,7 @@ rooms:
         source: wiki
       - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_le_saucisson
         name: (Action proposée si on possède le saucisson)
-        retro_id: 3183
+        retro_id: 3187
         retro_id_source: guess
         outcomes:
           - give:
@@ -7294,7 +7529,7 @@ rooms:
         source: wiki
       - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_l_opinel
         name: (Action proposée si on possède l'opinel)
-        retro_id: 3184
+        retro_id: 3188
         retro_id_source: guess
         outcomes:
           - give:
@@ -7314,7 +7549,7 @@ rooms:
       - id: salle_des_graines__jeter_2_graines_de_guarana_dans_une_flaque_de_boue_bleue
         name: Jeter 2 graines de guarana dans une flaque de boue bleue
         image: Jeter_2_graines_de_guarana_dans_une_flaque_de_boue_bleue.gif
-        retro_id: 3185
+        retro_id: 3189
         retro_id_source: guess
         consumes:
           graines_de_guarana: 2
@@ -7329,7 +7564,7 @@ rooms:
       - id: salle_des_graines__jeter_2_graines_de_guarana_dans_une_flaque_de_boue_rouge
         name: Jeter 2 graines de guarana dans une flaque de boue rouge
         image: Jeter_2_graines_de_guarana_dans_une_flaque_de_boue_rouge.gif
-        retro_id: 3186
+        retro_id: 3190
         retro_id_source: guess
         consumes:
           graines_de_guarana: 2
@@ -7346,7 +7581,7 @@ rooms:
       - id: salle_des_graines__jeter_3_graines_de_guarana_dans_une_flaque_de_boue_jaune
         name: Jeter 3 graines de guarana dans une flaque de boue jaune
         image: Jeter_3_graines_de_guarana_dans_une_flaque_de_boue_jaune.gif
-        retro_id: 3187
+        retro_id: 3191
         retro_id_source: guess
         consumes:
           graines_de_guarana: 3

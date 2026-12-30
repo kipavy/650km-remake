@@ -685,6 +685,17 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### Trois quêtes du wiki (version 1.11)
+
+- **Dates** : la chimère et le trésor de Brigand étaient temporaires (la case ruine relevée sur le rétro ne montre pas leurs actions). Chimère : du 27 mai
+  au 16 juin, à finir après si elle est commencée (`forum` 30237). Brigand : du 14 au 20 mars (`guess`, `forum` 29833).
+- **La chimère d'os** (`wiki`) : pavé et corne aux ruines, six bêtes blanches (fiches du `wiki`), chimère au campement, armure en os.
+  Une chasse sur quatre rencontre la bête, et ses blessures restent d'un combat à l'autre : `guess`. Le python, sur les sources où
+  l'on ne chasse pas, attaque à l'arrivée. L'appât pour carnassiers du tigre n'existe pas dans nos objets : ignoré.
+- **La quête de l'élu légendaire** (`wiki`) : un vêtement de l'élu ou l'ocarina (tenue entière portée), puis les 30 notes de la harpe.
+  Le plan d'Inaho n'a pas de salle de l'ocarina : la harpe est dans la salle de l'élu (`guess`).
+- **Le trésor de Brigand le bon Jean** (`wiki`) : parchemin, mât, cale. Cinq fouilles de la cale et chances égales : `guess`.
+
 ### Le mariage d'Hina (version 1.10)
 
 - **Le mariage d'Hina** (`wiki` ; `forum` 42905) : du 17 au 30 septembre, le sac chez Haka, 80 à 120 papillons par capture, à Melanah

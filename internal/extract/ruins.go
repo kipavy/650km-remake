@@ -178,6 +178,9 @@ func ruinCatalogue(rooms []ruinRoom, log *Log) (map[string]any, error) {
 				log.Add("Ruines", "%s : salle sans action modélisée (%d action(s) du wiki ignorées)", heading, len(rooms[i].Actions))
 				rooms[i].Actions = nil
 			}
+			if heading == chosenRoom && len(rooms[i].Actions) > 0 {
+				rooms[i].Actions = chosenRoomActions(rooms[i].Actions)
+			}
 			if heading == manInBlackRoom {
 				rooms[i].Actions = manInBlackActions()
 			}

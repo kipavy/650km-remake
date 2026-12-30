@@ -1,0 +1,99 @@
+id: la_chimere_d_os
+name: La chimère d'os
+page: La chimère d'os
+once: true
+from: 05-27
+until: 06-16
+keep: true
+steps:
+  - id: pave
+    where:
+      terrain: ruine
+    action:
+      name: Retirer le pavé
+      image: Pavé.gif
+      retro_id: 4015
+      retro_id_source: guess
+    gives:
+      pave: 1
+    text: « En mon temps l'armure de chimère était celle donnée au héros. Les chimères se dévorant entre elles, il ne sera pas étonnant de trouver des morceaux à la suite d'une chasse victorieuse. Une fois tous les morceaux réunis, tranquille dans son logis, le héros percera le secret de la chimère. »
+    source: wiki
+  - id: corne
+    where:
+      terrain: ruine
+    action:
+      name: Retirer la corne
+      image: Corne_cassée.gif
+      retro_id: 4016
+      retro_id_source: guess
+    gives:
+      corne_cassee: 1
+    text: 'Une marque est gravée dessus : « 1/7 ». Parcourez l''île et trouvez les 7 morceaux de la chimère : à la source, sur l''épave pirate, dans la jungle, la clairière, les collines et les montagnes.'
+    source: wiki
+  - id: morceaux
+    where: {}
+    action:
+      name: ""
+      retro_id: 0
+      retro_id_source: ""
+    repeat_until:
+      cage_thoracique: 1
+      gros_os: 1
+      gros_os_epais: 1
+      os_casse: 1
+      os_fin: 1
+      queue_en_os: 1
+    find: true
+    beasts:
+      clairiere: cerf_blanc_agressif
+      colline: loup_blanc_agressif
+      epave_pirate: requin_blanc_agressif
+      jungle: tigre_blanc_agressif
+      montagne: ours_blanc_agressif
+      source: python_blanc_agressif
+    source: wiki
+  - id: fabriquer
+    where:
+      camp: true
+    action:
+      name: Fabriquer la chimère
+      image: Chimère_en_os.gif
+      retro_id: 4017
+      retro_id_source: guess
+    consumes:
+      cage_thoracique: 1
+      corne_cassee: 1
+      gros_os: 1
+      gros_os_epais: 1
+      os_casse: 1
+      os_fin: 1
+      queue_en_os: 1
+    energy: 15
+    gives:
+      chimere_en_os: 1
+    text: La reconstitution d'un animal vraiment particulier…
+    source: wiki
+  - id: detruire
+    where:
+      camp: true
+    action:
+      name: Détruire la chimère
+      image: Chimère_en_os.gif
+      retro_id: 4018
+      retro_id_source: guess
+    needs:
+      masse: 1
+    consumes:
+      chimere_en_os: 1
+      pave: 1
+    energy: 15
+    gives:
+      bottes_en_os: 1
+      casque_en_os: 1
+      gantelet_droit_en_os: 1
+      gantelet_gauche_en_os: 1
+      jambiere_en_os: 1
+      plastron_en_os: 1
+    text: 'La chimère se brise : ses os forment une armure complète.'
+    source: wiki
+source: wiki

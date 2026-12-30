@@ -9,7 +9,7 @@ steps:
     action:
       name: Attraper des papillons à la main
       image: Attraper_des_papillons_à_la_main.gif
-      retro_id: 4037
+      retro_id: 4044
       retro_id_source: guess
     consumes:
       sac_a_papillons: 1
@@ -24,7 +24,7 @@ steps:
     action:
       name: Suivre votre instinct
       image: Suivre_votre_instinct.gif
-      retro_id: 4038
+      retro_id: 4045
       retro_id_source: guess
     consumes:
       sac_a_papillons_plein: 1
@@ -44,7 +44,7 @@ steps:
     action:
       name: 'Dire avec une voix légère : « Euh… Arche ? »'
       image: 82506386.gif
-      retro_id: 4039
+      retro_id: 4046
       retro_id_source: guess
     consumes:
       lettre_a_sur_un_bout_de_tissu: 1

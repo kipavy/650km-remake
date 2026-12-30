@@ -53,18 +53,18 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | recipes | 2 | 240 | 0 | 11 | 253 |
 | levels | 8 | 2 | 0 | 0 | 10 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
-| animals | 0 | 61 | 0 | 0 | 61 |
+| animals | 0 | 67 | 0 | 0 | 67 |
 | diseases | 0 | 11 | 2 | 0 | 13 |
 | shop | 1 | 0 | 2 | 23 | 26 |
 | events | 0 | 42 | 0 | 0 | 42 |
 | haka | 0 | 27 | 5 | 0 | 32 |
-| ruins | 0 | 293 | 1 | 1 | 295 |
-| quests | 0 | 46 | 6 | 4 | 56 |
+| ruins | 0 | 298 | 1 | 0 | 299 |
+| quests | 0 | 56 | 6 | 4 | 66 |
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
 | presence | 31 | 0 | 0 | 0 | 31 |
-| **Total** | 67 | 1448 | 66 | 89 | 1670 |
+| **Total** | 67 | 1469 | 66 | 88 | 1690 |
 
 ## Part des estimations
 
@@ -80,18 +80,18 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | recipes | 11 | 253 | 4.3 % |
 | levels | 0 | 10 | 0.0 % |
 | aptitudes | 0 | 25 | 0.0 % |
-| animals | 0 | 61 | 0.0 % |
+| animals | 0 | 67 | 0.0 % |
 | diseases | 0 | 13 | 0.0 % |
 | shop | 23 | 26 | 88.5 % |
 | events | 0 | 42 | 0.0 % |
 | haka | 0 | 32 | 0.0 % |
-| ruins | 1 | 295 | 0.3 % |
-| quests | 4 | 56 | 7.1 % |
+| ruins | 0 | 299 | 0.0 % |
+| quests | 4 | 66 | 6.1 % |
 | tickets | 2 | 13 | 15.4 % |
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
 | presence | 0 | 31 | 0.0 % |
-| **Total des données** | 89 | 1670 | 5.3 % |
+| **Total des données** | 88 | 1690 | 5.2 % |
 | config (clés `# guess`) | 47 | — | — |
 
 ## Valeurs devinées (guess)
@@ -181,10 +181,6 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - tonneau_du_costume_de_rackham
 - trefle_a_quatre_feuilles
 - valise_d_habits_du_survivant
-
-### ruins (1)
-
-- action salle_de_l_elu__explorer_la_salle
 
 ### quests (4)
 
