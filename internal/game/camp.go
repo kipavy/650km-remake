@@ -120,6 +120,7 @@ func BuildItem(c *content.Content, id int) (string, bool) {
 // The retro takes no energy for it (campement.html, « Vous avez fabriqué 1 hamac »), nor does the construction of the other
 // elements (guess). A refusal leaves s untouched.
 func Build(s *State, c *content.Content, cfg config.Config, item string, now time.Time) (Result, error) {
+	c = EventContent(c, cfg, now)
 	return campChange(s, c, cfg, now, func(w *State, res *Result) error {
 		if err := monumentCheck(w, c, cfg, item); err != nil { // monuments of the Ancients (4c)
 			return err
@@ -132,6 +133,7 @@ func Build(s *State, c *content.Content, cfg config.Config, item string, now tim
 // evoluer_campement.html?id=<build id of item>): it takes the recipe of the next element and replaces item with it. No
 // energy, as Build (guess). A refusal leaves s untouched.
 func Evolve(s *State, c *content.Content, cfg config.Config, item string, now time.Time) (Result, error) {
+	c = EventContent(c, cfg, now)
 	return campChange(s, c, cfg, now, func(w *State, res *Result) error { return evolve(w, c, item, res) })
 }
 

@@ -82,7 +82,17 @@ func helpArtefacts() map[string]helpArtefact {
 		"cube_philosophal":               {"Cube philosophal", "Cube_philosophal.gif", "speciaux", "Ce cube étrange vous permet de transformer 5 unités d'opale, quartz et lapis-lazuli en 5 cristaux luminescents !", content.ItemUse{}},
 		"trefle_a_quatre_feuilles":       {"Trèfle à quatre feuilles", "Trèfle_à_quatre_feuilles.gif", "speciaux", "Réduit la quantité d'objets nécessaires pour votre objectif en cours de 15% !", content.ItemUse{Clover: true}},
 		"compteur_kilometrique_portatif": {"Compteur kilométrique portatif", "Compteur_kilométrique_portatif.gif", "speciaux", "Ce compteur kilométrique portatif optimise vos déplacements ! Ils ne coûtent qu'1% d'énergie.", content.ItemUse{MoveEnergy: 1, DurationHours: days3}},
-		"secateur":                       {"Sécateur", "Sécateur.gif", "ressource", "Ce sécateur vous permet de récupérer plus de plantes.", content.ItemUse{}}, // gather filled with every plant
+		// season gifts (Artefacts de caractéristiques.wiki, Artefacts de ressource.wiki)
+		"cadeau_de_la_saint_valentin": {"Cadeau de la Saint Valentin", "Cadeau_de_la_saint_vcalentin.gif", "caracteristique", "Ce cadeau de la St Valentin donne 10 points d'énergie, 1 point de faim et soif et 2 points d'hygiène par heure durant 4 heures !",
+			content.ItemUse{Hourly: map[content.Vital]int{content.Energie: 10, content.Faim: 1, content.Soif: 1, content.Hygiene: 2}, DurationHours: 4}},
+		"castor_aux_longues_dents": {"Castor aux longues dents", "Castor_aux_longues_dents.gif", "ressource", "Ce castor vous permet de récupérer entre 25 et 50 unités de bois, grâce à une action spéciale qui ne coûte que 2% d'énergie.",
+			content.ItemUse{Action: "ramassage_de_bois", DurationHours: hoursPerDay}},
+		"souvenir_du_printemps": {"Souvenir du printemps", "Souvenir_du_printemps.gif", "ressource", "A utiliser pour se souvenir du bon vieux printemps.",
+			content.ItemUse{GatherAll: 3, DurationHours: 2}}, // two hours: the « bénédictions » of the spring quest (guess)
+		"poisson_d_avril": {"Poisson d'avril", "Poisson_d'avril.gif", "ressource", "Une grosse roche brillante en forme de poisson, elle semble contenir quelque chose...",
+			content.ItemUse{GiveOne: map[string]int{"citrine": 100, "corindon": 100, "cuivre": 100, "fer": 100, "gres": 100, "houille": 100, "lapis_lazuli": 100, "magnetite": 100,
+				"obsidienne": 100, "opale": 100, "plomb": 100, "quartz": 100, "zinc": 100, "argile": 100, "sable_a_vert": 100}}},
+		"secateur": {"Sécateur", "Sécateur.gif", "ressource", "Ce sécateur vous permet de récupérer plus de plantes.", content.ItemUse{}}, // gather filled with every plant
 	}
 }
 

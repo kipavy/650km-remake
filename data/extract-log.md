@@ -265,11 +265,7 @@
 - animal renard : note « Donne +1 Graisse animale durant des évènements »
 - animal tatou : note « Donne +5 Graisse animale durant des évènements »
 - animal tigre : note « Donne +2 Graisse animale durant des évènements »
-- artefact cadeau_de_la_saint_valentin (Artefacts de caractéristiques) ignoré : effet non modélisé
-- artefact castor_aux_longues_dents (Artefacts de ressource) ignoré : effet non modélisé
 - artefact haka_menu (Artefacts de caractéristiques) ignoré : effet non modélisé
-- artefact poisson_d_avril (Artefacts de ressource) ignoré : effet non modélisé
-- artefact souvenir_du_printemps (Artefacts de ressource) ignoré : effet non modélisé
 - monument_d_inaho : action faire_une_priere non modélisée, ignorée
 - monument_de_karaho : action faire_une_priere non modélisée, ignorée
 - monument_de_melanah : action faire_une_priere non modélisée, ignorée
@@ -587,7 +583,6 @@
 - Salle des plantes : "tas de mousse / de racine sans aucune utilité"
 - Salle des ressources : "36 soufres"
 - Salle des ressources : "X plantes végétales (à compléter)"
-- Salle des sculptures : "1 poisson d'avril"
 - Salle des sculptures : "3 Marteaux-pointes"
 - Salle des sculptures : "8 zoncs"
 - Salle des statues d'ours : "-5 points de solidité à tous les vêtements"
@@ -688,7 +683,7 @@
 - se_deplacer : 2 % d'énergie hors jungle (guess)
 - se_laver : gain hygiene 5 à 20 (guess), absent du wiki
 - se_laver : risque de maladie de base 0.05 (guess, recherche §4)
-- événements : calendrier (week-end tiré avec events.weekend_chance, 0 à events.micro_per_day micro-événements par jour), 15 mini-événements et 18 micro-événements au catalogue
+- événements : calendrier (week-end tiré avec events.weekend_chance, 0 à events.micro_per_day micro-événements par jour), 21 mini-événements et 21 micro-événements au catalogue
 
 ## Valeurs observées (retro)
 
@@ -743,28 +738,14 @@
 
 - 2007 se termine... VIVE 2008 ! : effet non modélisé : armure de conquistador avalée par un animal marin (animal non précisé)
 - 2007 se termine... VIVE 2008 ! : effet non modélisé : baisse définitive de coûts de fabrication
-- 2007 se termine... VIVE 2008 ! : effet non modélisé : épée de cérémonie trouvable comme artefact (fouille non modélisée)
-- A la recherche du fruit autorisé : non repris (objets trouvables par la fouille (non modélisée))
-- Alors? bonne prise? : effet non modélisé : viande x10 au relevé des pièges (les pièges ne passent pas par le ramassage)
 - Challenge communautaire : non repris (récompenses communautaires hors jeu)
 - Challenges communautaire : non repris (récompenses communautaires hors jeu)
-- Intolérable vie de poisson : effet non modélisé : pêche x2 (« Pêcher » n'est pas un ramassage dans le remake)
 - J'ai vu le père K complètement rond derrière : non repris (bouteille d'alcool non modélisée)
-- L'AVENTURE C'EST ENCORE L'AVENTURE ! : non repris (points d'aventure sur tous les animaux (pas un butin d'objet))
-- L'or est présent sur l'île... : non repris (hygiène des bains (pas un ramassage))
-- La marée est drôlement haute... : non repris (plafond de coquillages, pas un multiplicateur)
-- La pêche miraculeuse ! : non repris (filets de pêche x10 (les pièges ne passent pas par le ramassage))
 - Ouverture annuelle de l'île de Nowel : non repris (Nowel (plan 4c))
 - Ouverture des ruines sur 650km! : non repris (ruines (plan 4b))
-- Rahan : effet non modélisé : construction des douches à moitié prix (coûts de fabrication non modulés)
 - Tous à la plage : effet non modélisé : limité aux plages (appliqué partout)
-- Tous à la plage : effet non modélisé : pêche x2 (« Pêcher » n'est pas un ramassage dans le remake)
-- Un service pas comme les autres ! : non repris (pêche x3 (« Pêcher » n'est pas un ramassage dans le remake))
 - Un week-end qui s'annonce important ! : non repris (offre de la Pirogue de Haka (sac de plantes, déjà au catalogue))
-- Week-end bidouille : effet non modélisé : fers d'outils trouvables avec « Chercher des objets civilisés » (fouille non modélisée)
-- Week-end criage : non repris (appel à l'aide et fusées de détresse (non modélisés))
-- Week-end de folie : non repris (chances de trouver certains objets (fouille non modélisée))
-- Week-end pour les petits niveaux : non repris (coûts de fabrication réduits (non modulés))
+- Week-end criage : effet non modélisé : appel à l'aide x2 (non modélisé)
 
 ## Îles
 

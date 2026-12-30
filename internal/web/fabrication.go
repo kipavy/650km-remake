@@ -180,7 +180,7 @@ func (s *server) fabrication(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 	if cat != nil { // without a known ?id= the retro shows the menu alone
-		for _, rec := range game.Craftable(&st, s.content) {
+		for _, rec := range game.Craftable(&st, game.EventContent(s.content, s.cfg, s.now())) {
 			it := s.fabItem(rec.Item)
 			if fabCatOf(it) != cat {
 				continue

@@ -122,6 +122,9 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 		}
 		s.Aptitudes[apt] += d * n
 	}
+	if len(u.GiveOne) > 0 {
+		giveOne(s, c, cfg, u, n, now, res)
+	}
 	for id, q := range u.Give {
 		if res.Found == nil {
 			res.Found = map[string]int{}
@@ -138,7 +141,7 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 			mult = 1
 		}
 		g := cloneMap(u.Gather)
-		s.Buffs = append(s.Buffs, Buff{Item: item, Gather: g, Boost: u.Boost, VitalAction: u.VitalAction, Night: u.Night, MoveEnergy: u.MoveEnergy, Until: now.Add(time.Duration(float64(u.DurationHours) * float64(time.Hour) / mult))})
+		s.Buffs = append(s.Buffs, Buff{Item: item, Gather: g, Boost: u.Boost, VitalAction: u.VitalAction, Night: u.Night, MoveEnergy: u.MoveEnergy, Hourly: u.Hourly, GatherAll: u.GatherAll, Until: now.Add(time.Duration(float64(u.DurationHours) * float64(time.Hour) / mult))})
 		res.Messages = append(res.Messages, "Son effet est actif.")
 	}
 	return nil

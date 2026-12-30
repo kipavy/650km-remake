@@ -65,7 +65,7 @@ func Buy(s *State, c *content.Content, cfg config.Config, entryID string, n int,
 		}
 	}
 	switch {
-	case entry == nil || entry.Retired || entry.Price < 1:
+	case entry == nil || entry.Retired || !InSeason(*entry, cfg, now) || entry.Price < 1:
 		return Result{}, refuse("Cet article n'existe pas.")
 	case n < 1:
 		return Result{}, refuse("Quantité invalide.")

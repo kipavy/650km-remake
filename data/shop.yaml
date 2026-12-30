@@ -82,6 +82,42 @@
   items: {cube_philosophal: 1}
   source: guess
   note: "Vendu en boutique (forum 45440), prix inconnu : 1000 points, il ne s'use pas."
+- id: cadeau_de_la_saint_valentin
+  name: "Cadeau de la Saint Valentin"
+  section: Artefacts
+  price: 200
+  items: {cadeau_de_la_saint_valentin: 1}
+  from: "02-10"
+  until: "02-16"
+  source: guess
+  note: "En vente lors de la Saint Valentin (wiki). Prix et dates guess."
+- id: castor_aux_longues_dents
+  name: "Castor aux longues dents"
+  section: Artefacts
+  price: 200
+  items: {castor_aux_longues_dents: 1}
+  from: "02-03"
+  until: "02-09"
+  source: guess
+  note: "Vendu le week-end du 05/02/2009 (forum 45440). Prix inconnu, dates étendues à la semaine : guess."
+- id: souvenir_du_printemps
+  name: "Souvenir du printemps"
+  section: Artefacts
+  price: 300
+  items: {souvenir_du_printemps: 1}
+  from: "03-20"
+  until: "03-31"
+  source: guess
+  note: "Objet d'événement (wiki), sans prix connu. Vendu pendant les dates de la quête du printemps 2009 : guess."
+- id: poisson_d_avril
+  name: "Poisson d'avril"
+  section: Artefacts
+  price: 300
+  items: {poisson_d_avril: 1}
+  from: "04-01"
+  until: "04-07"
+  source: guess
+  note: "Objet d'événement (wiki), sans prix connu : guess."
 - id: valise_d_habits_du_survivant
   name: Valise d'habits du survivant
   section: Packs d'équipements

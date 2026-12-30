@@ -13,6 +13,9 @@ func campState(t *testing.T, c *content.Content, inv map[string]int) State {
 	s := NewState(c, config.Default(), shaolanAt("B4"), noon)
 	pos := s.Pos
 	s.Camp, s.Inventory = &pos, cloneMap(inv)
+	if s.Inventory == nil {
+		s.Inventory = map[string]int{}
+	}
 	return s
 }
 

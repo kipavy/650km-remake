@@ -42,6 +42,7 @@ func recipeOpen(s *State, r content.Recipe) bool {
 func Craft(s *State, c *content.Content, cfg config.Config, item string, n int, now time.Time) (Result, error) {
 	w := clone(*s)
 	Advance(&w, c, cfg, now)
+	c = EventContent(c, cfg, now)
 	if Paused(&w) {
 		return Result{}, refuse(PausedMessage)
 	}

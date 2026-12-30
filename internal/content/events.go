@@ -40,6 +40,9 @@ const (
 	EffectExtraLoot     = "extra_loot"     // Animal, once defeated, also gives Loot
 	EffectGatherReplace = "gather_replace" // Actions give Replace instead of their resource
 	EffectCampMult      = "camp_mult"      // gathering of the camp x Mult
+	EffectCraftMult     = "craft_mult"     // ingredients of the recipes of Items x Mult, one unit at least
+	EffectFind          = "find"           // Items can be found by searching a crash site
+	EffectAnimalAP      = "animal_ap"      // the animals that give no adventure point give Mult
 )
 
 // EventEffect is one effect of an event.
@@ -47,6 +50,7 @@ type EventEffect struct {
 	Type      string         `yaml:"type"`
 	Actions   []string       `yaml:"actions,omitempty"`
 	Resources []string       `yaml:"resources,omitempty"`
+	Items     []string       `yaml:"items,omitempty"`
 	Aptitude  string         `yaml:"aptitude,omitempty"`
 	Animal    string         `yaml:"animal,omitempty"`
 	Loot      map[string]int `yaml:"loot,omitempty"`
@@ -121,7 +125,17 @@ func (v *validator) validateEffect(file, id string, e EventEffect) {
 	}
 	needMult := true
 	switch e.Type {
-	case EffectGatherMult, EffectEnergyMult, EffectCampMult:
+	case EffectGatherMult, EffectEnergyMult, EffectCampMult, EffectAnimalAP:
+	case EffectCraftMult, EffectFind:
+		needMult = e.Type == EffectCraftMult
+		if len(e.Items) == 0 {
+			v.add(file, id, "%s without items", e.Type)
+		}
+		for _, it := range e.Items {
+			if !v.isItem(it) {
+				v.add(file, id, "unknown item %q", it)
+			}
+		}
 	case EffectAptitudeMult:
 		if _, ok := v.c.Aptitudes[e.Aptitude]; !ok {
 			v.add(file, id, "unknown aptitude %q", e.Aptitude)

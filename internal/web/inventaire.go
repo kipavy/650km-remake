@@ -227,6 +227,22 @@ func (s *server) artefactEffects(u *content.ItemUse) []string {
 	if u.RepairClothes > 0 {
 		out = append(out, fmt.Sprintf("Solidité des vêtements portés : +%d (ne peut pas dépasser la solidité de base)", u.RepairClothes))
 	}
+	if v := vitalEffects(u.Hourly); v != "" {
+		out = append(out, v+" chaque heure"+during)
+	}
+	if u.GatherAll > 0 {
+		out = append(out, fmt.Sprintf("Ramassage de toutes les ressources : +%.0f%%", 100*u.GatherAll)+during)
+	}
+	if u.Action != "" {
+		out = append(out, "Nouvelle action : « "+s.content.Actions[u.Action].Name+" »"+during)
+	}
+	if len(u.GiveOne) > 0 {
+		var parts []string
+		for _, id := range sortedIDs(u.GiveOne) {
+			parts = append(parts, strconv.Itoa(u.GiveOne[id])+" "+s.name(id))
+		}
+		out = append(out, "( contient une de ces ressources : "+strings.Join(parts, ", ")+" )")
+	}
 	if u.MoveEnergy > 0 {
 		out = append(out, fmt.Sprintf("Déplacements : %d%% d'énergie", u.MoveEnergy)+during)
 	}
@@ -250,6 +266,12 @@ func (s *server) buffEffects(b game.Buff) []string {
 	}
 	for _, id := range sortedIDs(b.Boost) {
 		out = append(out, fmt.Sprintf("%s : +%d points", s.content.Aptitudes[id].Name, b.Boost[id]))
+	}
+	if v := vitalEffects(b.Hourly); v != "" {
+		out = append(out, v+" chaque heure")
+	}
+	if b.GatherAll > 0 {
+		out = append(out, fmt.Sprintf("Ramassage de toutes les ressources : +%.0f%%", 100*b.GatherAll))
 	}
 	if b.MoveEnergy > 0 {
 		out = append(out, fmt.Sprintf("Déplacements : %d%% d'énergie", b.MoveEnergy))

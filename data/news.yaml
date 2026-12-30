@@ -1,4 +1,10 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 8
+  title: "Version 1.7 : ça bouge le week-end"
+  date: 30/12/2026
+  paragraphs:
+    - "Neuf événements de plus peuvent animer l'archipel : pêche triplée, vêtements à moitié prix, marée haute, trouvailles rares sur les sites de crash..."
+    - "La boutique suit aussi les saisons. La Saint Valentin, le castor, le printemps et le premier avril auront chacun leur cadeau, quelques jours par an."
 - id: 7
   title: "Version 1.6 : on déménage !"
   date: 30/12/2026

@@ -228,6 +228,12 @@ type ItemUse struct {
 	RepairWeapon  int `yaml:"repair_weapon,omitempty"`
 	// FireHours is the time the item adds to the camp fire, without bois (torche: 5).
 	FireHours int `yaml:"fire_hours,omitempty"`
+	// The season gifts: Hourly is added each hour for DurationHours, GatherAll is a bonus on every gathering (3 = +300 %),
+	// Action an action offered everywhere meanwhile; GiveOne is a choice of lots, one per unit.
+	Hourly    map[Vital]int  `yaml:"hourly,omitempty"`
+	GatherAll float64        `yaml:"gather_all,omitempty"`
+	Action    string         `yaml:"action,omitempty"`
+	GiveOne   map[string]int `yaml:"give_one,omitempty"`
 	// MoveEnergy is the energy of a move for DurationHours (compteur kilométrique portatif: 1); Clover takes 15 % off the
 	// resources asked by the current level.
 	MoveEnergy int  `yaml:"move_energy,omitempty"`
@@ -236,7 +242,7 @@ type ItemUse struct {
 
 // Timed reports an effect that lasts: the retro says « équiper » for these artefacts, « utiliser » for the others.
 func (u *ItemUse) Timed() bool {
-	return u.DurationHours > 0 && len(u.Gather)+len(u.Boost)+len(u.VitalAction)+len(u.Night)+u.MoveEnergy > 0
+	return u.DurationHours > 0 && (len(u.Gather)+len(u.Boost)+len(u.VitalAction)+len(u.Night)+len(u.Hourly)+u.MoveEnergy > 0 || u.GatherAll > 0 || u.Action != "")
 }
 
 // Rarities of the artefacts found while walking or searching a crash site (official help, forum:45440).
@@ -365,6 +371,9 @@ type ShopEntry struct {
 	Price   int            `yaml:"price"`
 	Items   map[string]int `yaml:"items"` // item or resource id -> quantity per purchase
 	Retired bool           `yaml:"retired,omitempty"`
-	Source  string         `yaml:"source"`
-	Note    string         `yaml:"note,omitempty"`
+	// From and Until (« 02-08 », month and day, both included) limit the sale to a season of each year.
+	From   string `yaml:"from,omitempty"`
+	Until  string `yaml:"until,omitempty"`
+	Source string `yaml:"source"`
+	Note   string `yaml:"note,omitempty"`
 }

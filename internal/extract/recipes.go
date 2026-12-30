@@ -167,6 +167,10 @@ var itemRetroIDs = map[string]struct {
 	"secateur":                       {3088, "guess"},
 	"trefle_a_quatre_feuilles":       {3090, "guess"},
 	"compteur_kilometrique_portatif": {3091, "guess"},
+	"cadeau_de_la_saint_valentin":    {3092, "guess"},
+	"castor_aux_longues_dents":       {3093, "guess"},
+	"souvenir_du_printemps":          {3094, "guess"},
+	"poisson_d_avril":                {3095, "guess"},
 	"torche":                         {3089, "guess"},
 }
 

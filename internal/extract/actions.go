@@ -90,6 +90,7 @@ func actions(dir string, log *Log) ([]content.Action, error) {
 // des plantes is listed to the owner of a livre d'herbologie only (guess: the retro never showed it to a player of level
 // 12 without one). Their message without a find is a guess, the one of the crash site.
 var searchActions = []content.Action{
+	{ID: "ramassage_de_bois", Name: "Ramassage de bois", Image: "Castor_aux_longues_dents.gif", Kind: "gather", Energy: 2, Yields: "bois", Quantity: "normal", Min: 25, Max: 50, Source: "wiki"},
 	// forum:45440, chariot vide: « -60 énergie » each.
 	{ID: "charger_le_chariot", Name: "Charger le chariot de TOUT votre campement", Image: "Chariot_vide.gif", Kind: "cart_load", Energy: 60, CampOnly: true,
 		Requires: "chariot_vide", Source: "forum"},
@@ -349,6 +350,7 @@ var retroIDs = map[string]retroID{
 	"charger_le_chariot":              {1047, "guess"},
 	"vider_le_chariot":                {1048, "guess"},
 	"ouvrir_le_coffre":                {1049, "guess"},
+	"ramassage_de_bois":               {1050, "guess"},
 	"allumer_un_feu_de_camp":          {1042, "guess"},
 	"entretenir_le_feu_de_camp":       {1043, "guess"},
 	"pecher_des_poissons_d_elevage":   {1044, "guess"},

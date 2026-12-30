@@ -99,6 +99,9 @@ func gatherQuantity(s *State, c *content.Content, cfg config.Config, r RNG, act 
 	if act.ID == fishFarm { // forum:41550: « nombre de points en aptitudes Secret du pêcheur »
 		q *= 1 + cfg.GatherMasteryPerPoint*float64(Aptitude(s, secretFishery))
 	}
+	for _, b := range s.Buffs { // souvenir du printemps: beyond the cap of the other bonuses
+		q *= 1 + b.GatherAll
+	}
 	q *= eventGatherMult(s, c, cfg, now, act)
 	n := int(math.Round(q))
 	if act.CampOnly && act.Requires != "" {

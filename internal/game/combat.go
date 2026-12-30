@@ -218,6 +218,7 @@ func fight(s *State, c *content.Content, cfg config.Config, r RNG, a content.Ani
 			cb.Rounds = append(cb.Rounds, rd)
 			cb.Left = 0
 			cb.Outcome = OutcomeWin
+			a.AP = eventAP(c, cfg, now, a)
 			win(s, a, cb)
 			addLoot(s, cb, eventLoot(s, c, cfg, now, a))
 			return

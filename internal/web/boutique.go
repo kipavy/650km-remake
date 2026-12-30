@@ -55,7 +55,7 @@ func (s *server) boutique(w http.ResponseWriter, r *http.Request) {
 	d := boutiqueData{pageBase: s.base(w, r, &st), Points: st.ShopPoints, Allowance: s.allowanceText(st.ShopPoints)}
 	index := map[string]int{}
 	for _, e := range s.content.Shop {
-		if e.Retired || e.Price < 1 {
+		if e.Retired || e.Price < 1 || !game.InSeason(e, s.cfg, s.now()) {
 			continue
 		}
 		i, seen := index[e.Section]

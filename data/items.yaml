@@ -1315,6 +1315,25 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: cadeau_de_la_saint_valentin
+  name: Cadeau de la Saint Valentin
+  image: Cadeau_de_la_saint_vcalentin.gif
+  category: artefact
+  subcategory: caracteristique
+  retro_id: 3092
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 4
+    hourly:
+      energie: 10
+      faim: 1
+      hygiene: 2
+      soif: 1
+  description: Ce cadeau de la St Valentin donne 10 points d'énergie, 1 point de faim et soif et 2 points d'hygiène par heure durant 4 heures !
+  source: forum
 - id: cadran_de_telephone
   name: Cadran de téléphone
   image: Cadran_de_téléphone.gif
@@ -1530,6 +1549,21 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: castor_aux_longues_dents
+  name: Castor aux longues dents
+  image: Castor_aux_longues_dents.gif
+  category: artefact
+  subcategory: ressource
+  retro_id: 3093
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 24
+    action: ramassage_de_bois
+  description: Ce castor vous permet de récupérer entre 25 et 50 unités de bois, grâce à une action spéciale qui ne coûte que 2% d'énergie.
+  source: forum
 - id: ceinturon_de_conquistador
   name: Ceinturon de conquistador
   image: Ceinturon_conquistador.gif
@@ -5437,6 +5471,35 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: poisson_d_avril
+  name: Poisson d'avril
+  image: Poisson_d'avril.gif
+  category: artefact
+  subcategory: ressource
+  retro_id: 3095
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    give_one:
+      argile: 100
+      citrine: 100
+      corindon: 100
+      cuivre: 100
+      fer: 100
+      gres: 100
+      houille: 100
+      lapis_lazuli: 100
+      magnetite: 100
+      obsidienne: 100
+      opale: 100
+      plomb: 100
+      quartz: 100
+      sable_a_vert: 100
+      zinc: 100
+  description: Une grosse roche brillante en forme de poisson, elle semble contenir quelque chose...
+  source: forum
 - id: pomme_bleue
   name: Pomme bleue
   image: 42597669.gif
@@ -6085,6 +6148,21 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: souvenir_du_printemps
+  name: Souvenir du printemps
+  image: Souvenir_du_printemps.gif
+  category: artefact
+  subcategory: ressource
+  retro_id: 3094
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 2
+    gather_all: 3
+  description: A utiliser pour se souvenir du bon vieux printemps.
+  source: forum
 - id: squelette_d_animal
   name: Squelette d'animal
   image: Squelette_d'animal.gif

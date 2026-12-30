@@ -47,8 +47,14 @@ events:
         animal: calamar_geant
         loot:
           poste_a_soudure: 1
-    ignored:
-      - fers d'outils trouvables avec « Chercher des objets civilisés » (fouille non modélisée)
+      - type: find
+        items:
+          - fer_de_hache
+          - fer_de_pioche
+          - gros_fer_de_masse
+          - lame_en_fer
+          - petit_fer_de_masse
+          - pointe_en_tole
     source: wiki
   - id: rahan
     name: Rahan
@@ -60,8 +66,16 @@ events:
         animal: lynx
         loot:
           squelette_d_animal: 1
-    ignored:
-      - construction des douches à moitié prix (coûts de fabrication non modulés)
+      - type: craft_mult
+        items:
+          - douche
+          - douche_fermee
+          - douche_en_pierre
+          - douche_en_pierre_fermee
+          - douche_en_brique
+          - douche_en_tole
+          - douche_en_tole_renforcee
+        mult: 0.5
     source: wiki
   - id: tabernacle
     name: Tabernacle !
@@ -85,8 +99,10 @@ events:
         resources:
           - tole
         mult: 3
-    ignored:
-      - pêche x2 (« Pêcher » n'est pas un ramassage dans le remake)
+      - type: gather_mult
+        actions:
+          - pecher
+        mult: 2
     source: wiki
   - id: scout_toujours_prets
     name: SCOUT TOUJOURS PRÊTS !!
@@ -119,8 +135,10 @@ events:
         animal: lapin
         loot:
           pet_de_lapin: 1
+      - type: find
+        items:
+          - epee_de_ceremonie
     ignored:
-      - épée de cérémonie trouvable comme artefact (fouille non modélisée)
       - armure de conquistador avalée par un animal marin (animal non précisé)
       - baisse définitive de coûts de fabrication
     source: wiki
@@ -155,8 +173,12 @@ events:
         actions:
           - ramasser_des_ossements
         mult: 5
-    ignored:
-      - viande x10 au relevé des pièges (les pièges ne passent pas par le ramassage)
+      - type: gather_mult
+        actions:
+          - relever_un_piege
+          - relever_un_piege_a_loup
+          - verifier_le_contenu_de_votre_fosse_a_ours
+        mult: 10
     source: wiki
   - id: des_trucs_et_des_bidules
     name: Des trucs et des bidules...
@@ -192,10 +214,90 @@ events:
         actions:
           - ramasser_des_galets
           - ramasser_des_coquillages
+          - pecher
         mult: 2
     ignored:
       - limité aux plages (appliqué partout)
-      - pêche x2 (« Pêcher » n'est pas un ramassage dans le remake)
+    source: wiki
+  - id: week_end_de_folie
+    name: Week-end de folie
+    kind: weekend
+    text: Augmentation des chances de trouver des Arc des Anciens, des Flèches des Anciens, des Scies à métaux ou des Protections en bois.
+    date: 19/09/2007 - 24/09/2007
+    effects:
+      - type: find
+        items:
+          - arc_des_anciens
+          - fleches_des_anciens
+          - scie_a_metaux
+          - protection_en_bois
+    source: wiki
+  - id: week_end_pour_les_petits_niveaux
+    name: Week-end pour les petits niveaux
+    kind: weekend
+    text: La fabrication des vêtements en tissu coûte deux fois moins de ressources. Les frondes, sagaies et collets ne coûtent qu'une unité de chaque ressource normalement nécessaire.
+    date: 05/10/2007 - 08/10/2007
+    effects:
+      - type: craft_mult
+        items:
+          - calot_en_tissu
+          - veste_en_tissu
+          - pantalon_en_tissu
+          - chaussettes_en_tissu
+          - gant_droit_en_tissu
+          - gant_gauche_en_tissu
+        mult: 0.5
+      - type: craft_mult
+        items:
+          - fronde
+          - sagaie
+          - collet
+        mult: 0.001
+    source: wiki
+  - id: a_la_recherche_du_fruit_autorise
+    name: A la recherche du fruit autorisé
+    kind: weekend
+    text: La Pomme bleue et l'Escabeau sont trouvables avec l'action Chercher des objets civilisés.
+    date: 16/11/2007 - 19/11/2007
+    effects:
+      - type: find
+        items:
+          - pomme_bleue
+          - escabeau
+    source: wiki
+  - id: l_aventure_c_est_encore_l_aventure
+    name: L'AVENTURE C'EST ENCORE L'AVENTURE !
+    kind: weekend
+    text: Tous les animaux vaincus font gagner des points d'aventure.
+    date: 07/12/2007 - 12/12/2007
+    effects:
+      - type: animal_ap
+        mult: 2
+    source: wiki
+  - id: week_end_criage
+    name: Week-end criage
+    kind: weekend
+    text: L'action Appel à l'aide donne 2 fois plus de chance de trouver un autre survivant. Les Fusées de détresse sont plus fréquentes dans la recherche d'artefact.
+    date: 01/02/2008 - 04/02/2008
+    effects:
+      - type: find
+        items:
+          - fusee_de_detresse
+    ignored:
+      - appel à l'aide x2 (non modélisé)
+    source: wiki
+  - id: un_service_pas_comme_les_autres
+    name: Un service pas comme les autres !
+    kind: weekend
+    text: Toutes les actions de pêche (sauf le ramassage à la source) permettent de ramasser 3 fois plus de poissons que d'habitude.
+    date: 07/03/2008 - 12/03/2008
+    effects:
+      - type: gather_mult
+        actions:
+          - pecher
+          - relever_un_filet
+          - verifier_le_contenu_de_votre_panier_de_crabes
+        mult: 3
     source: wiki
   - id: aie_ouille_ouille
     name: Aïe ouille ouille, ça pique...
@@ -413,4 +515,41 @@ events:
         resources:
           - bois
         mult: 5
+    source: wiki
+  - id: la_maree_est_drolement_haute
+    name: La marée est drôlement haute...
+    kind: micro
+    text: L'action Ramasser des coquillages peut vous donner jusqu'à 50 coquillages en une action.
+    date: 05/03/2008
+    effects:
+      - type: gather_mult
+        actions:
+          - ramasser_des_coquillages
+        mult: 5
+    source: wiki
+  - id: la_peche_miraculeuse
+    name: La pêche miraculeuse !
+    kind: micro
+    text: La quantité de poissons ramassés dans les filets est multipliée par 10.
+    date: "2008"
+    effects:
+      - type: gather_mult
+        actions:
+          - relever_un_filet
+        mult: 10
+    source: wiki
+  - id: l_or_est_present_sur_l_ile
+    name: L'or est présent sur l'île...
+    kind: micro
+    text: L'action se baigner en eau vive rapportait 3 fois plus d'hygiène. L'action se baigner rapportait 6 fois plus d'hygiène.
+    date: 28/01/2008, 14 h 05 - 15 h 25
+    effects:
+      - type: gather_mult
+        actions:
+          - se_baigner_en_eau_vive
+        mult: 3
+      - type: gather_mult
+        actions:
+          - se_laver
+        mult: 6
     source: wiki

@@ -86,6 +86,8 @@ type Buff struct {
 	VitalAction map[content.Vital]int `json:",omitempty"`
 	Night       map[content.Vital]int `json:",omitempty"`
 	MoveEnergy  int                   `json:",omitempty"`
+	Hourly      map[content.Vital]int `json:",omitempty"`
+	GatherAll   float64               `json:",omitempty"`
 }
 
 // Aptitude is the player's points in id, with those lent by the active artefacts.

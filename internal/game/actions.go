@@ -168,6 +168,11 @@ func cellActions(s *State, c *content.Content) []content.Action {
 			}
 		}
 	}
+	for _, b := range s.Buffs { // castor aux longues dents
+		if u := c.Items[b.Item].Use; u != nil && u.Action != "" {
+			add(c.Actions[u.Action])
+		}
+	}
 	if a, ok := c.Actions[unloadCartID]; ok && s.CartLoaded {
 		add(a)
 	}
@@ -474,6 +479,9 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		if len(act.Finds) > 0 {
 			return searchResource(s, c, cfg, r, act, now, res)
 		}
+		if act.ID == "rechercher_un_objet_civilise" && eventFind(s, c, cfg, r, now, res) {
+			return nil
+		}
 		if artefactSearches[act.ID] && civilFind(s, c, cfg, r, res) {
 			return nil
 		}
@@ -495,7 +503,7 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 	case "trap_collect":
 		return collectTrap(s, c, cfg, r, act, now, res)
 	case "fish":
-		return fish(s, c, cfg, r, act, res)
+		return fish(s, c, cfg, r, act, now, res)
 	case "drink", "wash":
 		if act.Vital == "" || (act.GainPerLevel <= 0 && act.Max < act.Min) {
 			return refuse("Action indisponible.")
@@ -508,6 +516,7 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		for _, b := range s.Buffs { // savon de Marseille, bâton de sourcier
 			gain += b.VitalAction[act.Vital]
 		}
+		gain = int(float64(gain) * eventNamedMult(c, cfg, now, act))
 		addVital(s, act.Vital, gain)
 		res.Messages = append(res.Messages, act.Name+".")
 	case "camp_install":

@@ -702,6 +702,21 @@
   once_per_day: true
   gain_per_level: 5
   source: wiki
+- id: ramassage_de_bois
+  name: Ramassage de bois
+  retro_id: 1050
+  retro_id_source: guess
+  image: Castor_aux_longues_dents.gif
+  kind: gather
+  energy: 2
+  yields: bois
+  quantity: normal
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 25
+  max: 50
+  source: wiki
 - id: ramasser_des_coquillages
   name: Ramasser des coquillages
   retro_id: 5

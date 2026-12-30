@@ -406,7 +406,7 @@ func campSecurity(st *game.State, c *content.Content) int {
 
 // campCosts lists the ingredients of the recipe of item, in the order of the retro (tissu, feuille, pierre, silex, bois).
 func (s *server) campCosts(st *game.State, item string) []campCost {
-	rec, _ := recipeOf(s.content, item) // the hamac is free: no recipe
+	rec, _ := recipeOf(game.EventContent(s.content, s.cfg, s.now()), item) // the hamac is free: no recipe
 	var needs []string
 	for need := range rec.Needs {
 		needs = append(needs, need)

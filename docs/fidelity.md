@@ -48,15 +48,15 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | resources | 0 | 55 | 0 | 0 | 55 |
 | terrains | 2 | 31 | 0 | 5 | 38 |
 | islands | 0 | 7 | 0 | 0 | 7 |
-| actions | 8 | 38 | 9 | 15 | 70 |
-| items | 1 | 549 | 33 | 17 | 600 |
+| actions | 8 | 39 | 9 | 15 | 71 |
+| items | 1 | 549 | 37 | 17 | 604 |
 | recipes | 2 | 238 | 0 | 11 | 251 |
 | levels | 8 | 2 | 0 | 0 | 10 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
 | animals | 0 | 61 | 0 | 0 | 61 |
 | diseases | 0 | 11 | 2 | 0 | 13 |
-| shop | 1 | 0 | 2 | 17 | 20 |
-| events | 0 | 33 | 0 | 0 | 33 |
+| shop | 1 | 0 | 2 | 21 | 24 |
+| events | 0 | 42 | 0 | 0 | 42 |
 | haka | 0 | 27 | 1 | 0 | 28 |
 | ruins | 0 | 253 | 0 | 1 | 254 |
 | quests | 0 | 42 | 0 | 4 | 46 |
@@ -64,7 +64,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
 | presence | 31 | 0 | 0 | 0 | 31 |
-| **Total** | 67 | 1392 | 47 | 83 | 1589 |
+| **Total** | 67 | 1402 | 51 | 87 | 1607 |
 
 ## Part des estimations
 
@@ -75,15 +75,15 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | resources | 0 | 55 | 0.0 % |
 | terrains | 5 | 38 | 13.2 % |
 | islands | 0 | 7 | 0.0 % |
-| actions | 15 | 70 | 21.4 % |
-| items | 17 | 600 | 2.8 % |
+| actions | 15 | 71 | 21.1 % |
+| items | 17 | 604 | 2.8 % |
 | recipes | 11 | 251 | 4.4 % |
 | levels | 0 | 10 | 0.0 % |
 | aptitudes | 0 | 25 | 0.0 % |
 | animals | 0 | 61 | 0.0 % |
 | diseases | 0 | 13 | 0.0 % |
-| shop | 17 | 20 | 85.0 % |
-| events | 0 | 33 | 0.0 % |
+| shop | 21 | 24 | 87.5 % |
+| events | 0 | 42 | 0.0 % |
 | haka | 0 | 28 | 0.0 % |
 | ruins | 1 | 254 | 0.4 % |
 | quests | 4 | 46 | 8.7 % |
@@ -91,7 +91,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
 | presence | 0 | 31 | 0.0 % |
-| **Total des données** | 83 | 1589 | 5.2 % |
+| **Total des données** | 87 | 1607 | 5.4 % |
 | config (clés `# guess`) | 47 | — | — |
 
 ## Valeurs devinées (guess)
@@ -156,8 +156,10 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - munitions_pour_pistolet_a_silex
 - outils_de_jardinage
 
-### shop (17)
+### shop (21)
 
+- cadeau_de_la_saint_valentin
+- castor_aux_longues_dents
 - chariot_vide
 - cle_magique
 - coffre_de_vetements_du_conquistador
@@ -170,7 +172,9 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - malle_de_rosiesite
 - paquetage_du_legionnaire
 - pet_de_lapin_15
+- poisson_d_avril
 - sachet_de_the
+- souvenir_du_printemps
 - tonneau_des_vetements_pirate
 - tonneau_du_costume_de_rackham
 - trefle_a_quatre_feuilles

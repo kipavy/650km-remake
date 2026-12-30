@@ -2011,6 +2011,7 @@ rooms:
           - give:
               magnetite: 9
               piege_a_loup_acere: 1
+              poisson_d_avril: 1
             text: 1 poisson d'avril, 9 magnétites et 1 piège à loup acéré
             source: wiki
           - give:

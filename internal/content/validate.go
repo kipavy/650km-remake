@@ -4,6 +4,7 @@ import (
 	"errors"
 	"fmt"
 	"sort"
+	"time"
 )
 
 var (
@@ -367,6 +368,14 @@ func (c *Content) Validate() error {
 					v.add("items.yaml", id, "boost %q: unknown aptitude or points %d < 1", a, u.Boost[a])
 				}
 			}
+			if _, ok := c.Actions[u.Action]; u.Action != "" && !ok {
+				v.add("items.yaml", id, "offers unknown action %q", u.Action)
+			}
+			for _, g := range sortedKeys(u.GiveOne) {
+				if (!v.isItem(g) && !v.isResource(g)) || u.GiveOne[g] < 1 {
+					v.add("items.yaml", id, "gives unknown %q or quantity %d < 1", g, u.GiveOne[g])
+				}
+			}
 			for _, g := range sortedKeys(u.Give) {
 				if _, ok := c.Items[g]; (!ok && !v.isResource(g)) || u.Give[g] < 1 {
 					v.add("items.yaml", id, "gives unknown %q or quantity %d < 1", g, u.Give[g])
@@ -533,6 +542,13 @@ func (c *Content) Validate() error {
 		v.source("shop.yaml", id, e.Source)
 		if e.Price < 1 {
 			v.add("shop.yaml", id, "price %d must be at least 1", e.Price)
+		}
+		if e.From != "" || e.Until != "" {
+			_, err1 := time.Parse("01-02", e.From)
+			_, err2 := time.Parse("01-02", e.Until)
+			if err1 != nil || err2 != nil || e.From > e.Until {
+				v.add("shop.yaml", id, "season %q to %q, want month-day", e.From, e.Until)
+			}
 		}
 		if len(e.Items) == 0 {
 			v.add("shop.yaml", id, "items must not be empty")

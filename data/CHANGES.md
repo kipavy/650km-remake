@@ -685,6 +685,16 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### Événements complétés et cadeaux de saison (version 1.7)
+
+- Neuf événements du `wiki` manquaient : week-end de folie, petits niveaux (vêtements en tissu à moitié prix ; frondes, sagaies et
+  collets à une unité), fruit autorisé, « L'aventure… », criage, pêche ×3, marée haute, pêche miraculeuse, bains ×3 et ×6.
+- Effets ajoutés aux événements déjà là : pêche ×2, viande ×10 aux pièges, douches à moitié prix, outils trouvables sur le crash.
+- `guess` : 10 % de chances en plus de trouver un objet d'événement ; 2 points d'aventure pour les animaux qui n'en donnent pas.
+- **Cadeaux de saison** (`wiki`) : Saint Valentin, castor aux longues dents, souvenir du printemps, poisson d'avril. En vente quelques
+  jours par an ; dates et prix `guess`. Durée du souvenir du printemps : 2 heures, `guess`.
+- Toujours absents : l'appel à l'aide doublé, l'armure avalée par un animal marin, les baisses définitives de coûts de 2008.
+
 ### Objets rares et usure des outils (version 1.6)
 
 - **Chariot vide** (`forum` 45440, 45560) : charge tout le campement (60 énergie) et le réinstalle ailleurs (60 énergie). Haka le

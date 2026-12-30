@@ -33,6 +33,17 @@ func loot(animal string, items ...any) content.EventEffect {
 	return content.EventEffect{Type: content.EffectExtraLoot, Animal: animal, Loot: l}
 }
 
+func findable(items ...string) content.EventEffect {
+	return content.EventEffect{Type: content.EffectFind, Items: items}
+}
+
+func craftMult(mult float64, items ...string) content.EventEffect {
+	return content.EventEffect{Type: content.EffectCraftMult, Mult: mult, Items: items}
+}
+
+// fishing are the actions « de pêche (sauf le ramassage à la source) ».
+var fishing = acts("pecher", "relever_un_filet", "verifier_le_contenu_de_votre_panier_de_crabes")
+
 func acts(ids ...string) []string { return ids }
 
 var (
@@ -43,38 +54,50 @@ var (
 			[]content.EventEffect{{Type: content.EffectEnergyMult, Actions: acts("rechercher_un_objet_civilise"), Mult: 0.5}}, nil},
 		{"week_end_bidouille", "Week-end bidouille", "28/09/2007 - 01/10/2007",
 			[]content.EventEffect{loot("grizzly", "bottes_de_conquistador", 1), loot("panthere_noire", "kit_de_couture", 1),
-				loot("ours_brun", "boite_de_pansements", 1), loot("tigre", "sachet_de_the", 5), loot("calamar_geant", "poste_a_soudure", 1)},
-			[]string{"fers d'outils trouvables avec « Chercher des objets civilisés » (fouille non modélisée)"}},
+				loot("ours_brun", "boite_de_pansements", 1), loot("tigre", "sachet_de_the", 5), loot("calamar_geant", "poste_a_soudure", 1),
+				findable("fer_de_hache", "fer_de_pioche", "gros_fer_de_masse", "lame_en_fer", "petit_fer_de_masse", "pointe_en_tole")}, nil},
 		{"rahan", "Rahan", "19/10/2007 - 22/10/2007",
-			[]content.EventEffect{loot("lynx", "squelette_d_animal", 1)},
-			[]string{"construction des douches à moitié prix (coûts de fabrication non modulés)"}},
+			[]content.EventEffect{loot("lynx", "squelette_d_animal", 1),
+				craftMult(0.5, "douche", "douche_fermee", "douche_en_pierre", "douche_en_pierre_fermee", "douche_en_brique", "douche_en_tole", "douche_en_tole_renforcee")}, nil},
 		{"tabernacle", "Tabernacle !", "09/11/2007 - 12/11/2007",
 			[]content.EventEffect{gatherMult(2, acts("ramasser_du_bois", "couper_du_bois"))}, nil},
 		{"intolerable_vie_de_poisson", "Intolérable vie de poisson", "23/11/2007 - 26/11/2007",
-			[]content.EventEffect{gatherMult(3, nil, "tole")},
-			[]string{"pêche x2 (« Pêcher » n'est pas un ramassage dans le remake)"}},
+			[]content.EventEffect{gatherMult(3, nil, "tole"), gatherMult(2, acts("pecher"))}, nil},
 		{"scout_toujours_prets", "SCOUT TOUJOURS PRÊTS !!", "30/11/2007 - 03/12/2007",
 			[]content.EventEffect{{Type: content.EffectAptitudeMult, Aptitude: "scout", Mult: 5}}, nil},
 		{"de_l_huile_de_coude_dans_les_semelles", "De l'huile de coude dans les semelles !", "19/12/2007 - 02/01/2008",
 			[]content.EventEffect{{Type: content.EffectEnergyMult, Mult: 0.5}}, nil},
 		{"vive_2008", "2007 se termine... VIVE 2008 !", "27/12/2007 - 02/01/2008",
-			[]content.EventEffect{gatherMult(5, nil), loot("lapin", "pet_de_lapin", 1)},
-			[]string{"épée de cérémonie trouvable comme artefact (fouille non modélisée)", "armure de conquistador avalée par un animal marin (animal non précisé)",
+			[]content.EventEffect{gatherMult(5, nil), loot("lapin", "pet_de_lapin", 1), findable("epee_de_ceremonie")},
+			[]string{"armure de conquistador avalée par un animal marin (animal non précisé)",
 				"baisse définitive de coûts de fabrication"}},
 		{"mon_doux_logis", "Mon doux logis !", "25/01/2008 - 28/01/2008",
 			[]content.EventEffect{{Type: content.EffectCampMult, Mult: 10}}, nil},
 		{"quand_on_veut_tisser_faut_pas_s_priver", "Quand on veut tisser faut pas s'priver !", "08/02/2008 - 11/02/2008",
 			[]content.EventEffect{gatherMult(5, nil, "tissu", "feuille")}, nil},
 		{"alors_bonne_prise", "Alors? bonne prise?", "15/02/2008 - 18/02/2008",
-			[]content.EventEffect{gatherMult(5, acts("ramasser_des_ossements"))},
-			[]string{"viande x10 au relevé des pièges (les pièges ne passent pas par le ramassage)"}},
+			[]content.EventEffect{gatherMult(5, acts("ramasser_des_ossements")),
+				gatherMult(10, acts("relever_un_piege", "relever_un_piege_a_loup", "verifier_le_contenu_de_votre_fosse_a_ours"))}, nil},
 		{"des_trucs_et_des_bidules", "Des trucs et des bidules...", "22/02/2008 - 26/02/2008",
 			[]content.EventEffect{gatherMult(5, acts("ramasser_des_pierres", "excaver_des_pierres"))}, nil},
 		{"c_est_bien_de_les_avoir", "C'est bien de les avoir !", "29/02/2008 - 03/03/2008",
 			[]content.EventEffect{gatherMult(5, acts("ramasser_du_bois", "couper_du_bois"))}, nil},
 		{"tous_a_la_plage", "Tous à la plage", "05/02/2010 - 08/02/2010",
-			[]content.EventEffect{gatherMult(2, acts("ramasser_des_galets", "ramasser_des_coquillages"))},
-			[]string{"limité aux plages (appliqué partout)", "pêche x2 (« Pêcher » n'est pas un ramassage dans le remake)"}},
+			[]content.EventEffect{gatherMult(2, acts("ramasser_des_galets", "ramasser_des_coquillages", "pecher"))},
+			[]string{"limité aux plages (appliqué partout)"}},
+		{"week_end_de_folie", "Week-end de folie", "19/09/2007 - 24/09/2007",
+			[]content.EventEffect{findable("arc_des_anciens", "fleches_des_anciens", "scie_a_metaux", "protection_en_bois")}, nil},
+		{"week_end_pour_les_petits_niveaux", "Week-end pour les petits niveaux", "05/10/2007 - 08/10/2007",
+			[]content.EventEffect{craftMult(0.5, "calot_en_tissu", "veste_en_tissu", "pantalon_en_tissu", "chaussettes_en_tissu", "gant_droit_en_tissu", "gant_gauche_en_tissu"),
+				craftMult(0.001, "fronde", "sagaie", "collet")}, nil}, // « ne coûtent qu'une unité de chaque ressource »
+		{"a_la_recherche_du_fruit_autorise", "A la recherche du fruit autorisé", "16/11/2007 - 19/11/2007",
+			[]content.EventEffect{findable("pomme_bleue", "escabeau")}, nil},
+		{"l_aventure_c_est_encore_l_aventure", "L'AVENTURE C'EST ENCORE L'AVENTURE !", "07/12/2007 - 12/12/2007",
+			[]content.EventEffect{{Type: content.EffectAnimalAP, Mult: 2}}, nil},
+		{"week_end_criage", "Week-end criage", "01/02/2008 - 04/02/2008",
+			[]content.EventEffect{findable("fusee_de_detresse")}, []string{"appel à l'aide x2 (non modélisé)"}},
+		{"un_service_pas_comme_les_autres", "Un service pas comme les autres !", "07/03/2008 - 12/03/2008",
+			[]content.EventEffect{gatherMult(3, fishing)}, nil},
 	}
 	microEvents = []eventSpec{
 		{"aie_ouille_ouille", "Aïe ouille ouille, ça pique...", "29/01/2008, 11 h 15 - 13 h 15",
@@ -113,19 +136,16 @@ var (
 			[]content.EventEffect{loot("grizzly", "casque_de_conquistador", 1, "armure_de_conquistador", 1, "bottes_de_conquistador", 1)}, nil},
 		{"le_souci_de_mieux_faire", "Le souci de mieux faire...", "15/01/2008, 13 h 00 - 19 h 00",
 			[]content.EventEffect{gatherMult(5, nil, "bois")}, nil},
+		{"la_maree_est_drolement_haute", "La marée est drôlement haute...", "05/03/2008",
+			[]content.EventEffect{gatherMult(5, acts("ramasser_des_coquillages"))}, nil}, // « jusqu'à 50 coquillages »: 5 x 10
+		{"la_peche_miraculeuse", "La pêche miraculeuse !", "2008",
+			[]content.EventEffect{gatherMult(10, acts("relever_un_filet"))}, nil},
+		{"l_or_est_present_sur_l_ile", "L'or est présent sur l'île...", "28/01/2008, 14 h 05 - 15 h 25",
+			[]content.EventEffect{gatherMult(3, acts("se_baigner_en_eau_vive")), gatherMult(6, acts("se_laver"))}, nil},
 	}
 	// skippedEvents are on the page but have no effect the remake models.
 	skippedEvents = map[string]string{
-		"Week-end de folie":                            "chances de trouver certains objets (fouille non modélisée)",
-		"Week-end pour les petits niveaux":             "coûts de fabrication réduits (non modulés)",
-		"A la recherche du fruit autorisé":             "objets trouvables par la fouille (non modélisée)",
-		"L'AVENTURE C'EST ENCORE L'AVENTURE !":         "points d'aventure sur tous les animaux (pas un butin d'objet)",
 		"Un week-end qui s'annonce important !":        "offre de la Pirogue de Haka (sac de plantes, déjà au catalogue)",
-		"Week-end criage":                              "appel à l'aide et fusées de détresse (non modélisés)",
-		"Un service pas comme les autres !":            "pêche x3 (« Pêcher » n'est pas un ramassage dans le remake)",
-		"La marée est drôlement haute...":              "plafond de coquillages, pas un multiplicateur",
-		"La pêche miraculeuse !":                       "filets de pêche x10 (les pièges ne passent pas par le ramassage)",
-		"L'or est présent sur l'île...":                "hygiène des bains (pas un ramassage)",
 		"J'ai vu le père K complètement rond derrière": "bouteille d'alcool non modélisée",
 		"Challenge communautaire":                      "récompenses communautaires hors jeu",
 		"Challenges communautaire":                     "récompenses communautaires hors jeu",
@@ -207,6 +227,11 @@ func extractEvents(dir string, b *Bundle, log *Log) error {
 				return fmt.Errorf("extract: event %q not found in %s", sp.title, eventsPage)
 			}
 			for _, e := range sp.effects {
+				for _, id := range e.Items {
+					if !known[id] {
+						return fmt.Errorf("extract: event %s: unknown item %q", sp.id, id)
+					}
+				}
 				for id := range e.Loot {
 					if !known[id] {
 						return fmt.Errorf("extract: event %s: unknown loot %q", sp.id, id)

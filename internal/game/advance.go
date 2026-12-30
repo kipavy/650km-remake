@@ -53,6 +53,9 @@ func advanceHours(s *State, c *content.Content, cfg config.Config, mult float64,
 		for _, v := range decayVitals {
 			addVital(s, v, -decay[v])
 		}
+		if !s.InComa {
+			hourlyGifts(s, t)
+		}
 		diseaseTick(s, c, mult, t) // before the coma check of this tick
 		if s.InComa {
 			continue
