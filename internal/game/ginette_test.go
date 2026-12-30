@@ -1,6 +1,7 @@
 package game
 
 import (
+	"slices"
 	"testing"
 
 	"km650/internal/content"
@@ -96,7 +97,7 @@ func TestRuinOutcomeEffects(t *testing.T) {
 				if len(o.Any) > 0 && o.AnyQty <= 0 {
 					t.Errorf("%s: nothing drawn", id)
 				}
-				for _, any := range o.Any {
+				for _, any := range append(slices.Clone(o.Any), o.Also...) {
 					if Name(c, any) == any {
 						t.Errorf("%s: unknown %s", id, any)
 					}

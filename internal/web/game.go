@@ -207,6 +207,7 @@ type jeuData struct {
 	TerrainTile     string
 	AtCamp          bool
 	InComa          bool
+	Weather         game.Weather
 	Disease         *diseaseView
 	Vitals          []vitalView
 	Energy          vitalView
@@ -321,6 +322,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 		Coord:      coord,
 		CoordDash:  coord[:1] + "-" + coord[1:],
 		InComa:     st.InComa,
+		Weather:    game.WeatherAt(s.cfg, s.now()),
 		Level:      st.Level,
 		LevelShown: max(st.Level-1, 0),
 	}

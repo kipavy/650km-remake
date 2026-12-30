@@ -26,8 +26,8 @@
                 <a id="d43" href="#"><i>Sud-Est</i></a>
             </div>{{end}}
             <div id="deplacement-texte">{{template "bloc_texte" .}}</div>
-            {{/* guess : la météo n'est pas modélisée, le GIF capturé (data/meteo/1/69980579.gif) sert de météo fixe */}}
-            <div id="meteo"><img src="/media/7/data/meteo/1/69980579.gif" alt="" /></div>
+            {{/* la météo du jour (game/weather.go) ; le rétro montre toujours data/meteo/1 */}}
+            <div id="meteo"><img src="{{.Weather.Image}}" alt="{{.Weather.Name}}" title="{{.Weather.Name}}" /></div>
         </div>
         {{/* [J]jouer.html:626-756 */}}
         <div id="stats-joueur">

@@ -685,6 +685,19 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### Météo, PhilouZ, ruines (version 1.16)
+
+- **Météo** (`wiki` `Météo.wiki`, `forum` 18034 et 46409) : un temps par jour de jeu, le même pour tous ; mécanique de la V1, retirée de la V2 et du
+  rétro, qui montre toujours la même image. `guess` : les fréquences, les risques (8 à 20 % hors du campement, 40 % de ce risque au campement
+  moins la « résistance aux maladies », moins la médecine et les maîtrises du feu et de l'eau), la maladie de chaque temps (bronchite pour la
+  tornade : `forum` 11077), l'épargne des deux premiers niveaux, l'image de la tempête (celle de la pluie).
+- **Défi de PhilouZ** (`wiki`, `forum` 42243 et 58674) : lettre trouvée en ramassant des citrouilles, un combat par lettre, dans une grotte, fantôme de
+  300 points de vie. `guess` : 10 % de chance par récolte, attaque 80 à 300, 5 % d'énergie, dix citrouilles parfaites.
+- **Issues des ruines** (`wiki`) : voir `extract-log.md` pour les dernières non reprises. `guess` : « arme des anciens » = arc des anciens, épée ou hache
+  de cérémonie ; « parchemin » sans précision = une page du journal de bord ; « cristal de la tenue de l'élu » = une pièce de la tenue ; flèches de
+  Cupidon, seulement nommées par les pages, attaque 14 ; livre de chimie du gros livre violet.
+- Non repris : le trou dans le plafond (événement de mars 2010, sans effet connu), les salles absentes des plans.
+
 ### Les appâts (version 1.15)
 
 - **Plonger admirer les coraux** (`wiki`, 1.15.2) : recherche d'artefact sur la barrière de corail ; énergie, message et chance, ceux du lac souterrain : `guess`.

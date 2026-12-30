@@ -49,22 +49,22 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | terrains | 2 | 31 | 0 | 5 | 38 |
 | islands | 0 | 7 | 0 | 0 | 7 |
 | actions | 8 | 40 | 9 | 15 | 72 |
-| items | 1 | 564 | 41 | 25 | 631 |
+| items | 1 | 564 | 41 | 26 | 632 |
 | recipes | 2 | 254 | 0 | 15 | 271 |
 | levels | 8 | 2 | 0 | 0 | 10 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
-| animals | 0 | 71 | 0 | 1 | 72 |
+| animals | 0 | 71 | 0 | 2 | 73 |
 | diseases | 0 | 11 | 2 | 0 | 13 |
 | shop | 1 | 0 | 2 | 26 | 29 |
 | events | 0 | 42 | 0 | 0 | 42 |
 | haka | 0 | 30 | 6 | 0 | 36 |
-| ruins | 0 | 382 | 1 | 0 | 383 |
+| ruins | 0 | 384 | 1 | 0 | 385 |
 | quests | 0 | 78 | 6 | 4 | 88 |
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
 | presence | 31 | 0 | 0 | 0 | 31 |
-| **Total** | 67 | 1612 | 67 | 104 | 1850 |
+| **Total** | 67 | 1614 | 67 | 106 | 1854 |
 
 ## Part des estimations
 
@@ -76,23 +76,23 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | terrains | 5 | 38 | 13.2 % |
 | islands | 0 | 7 | 0.0 % |
 | actions | 15 | 72 | 20.8 % |
-| items | 25 | 631 | 4.0 % |
+| items | 26 | 632 | 4.1 % |
 | recipes | 15 | 271 | 5.5 % |
 | levels | 0 | 10 | 0.0 % |
 | aptitudes | 0 | 25 | 0.0 % |
-| animals | 1 | 72 | 1.4 % |
+| animals | 2 | 73 | 2.7 % |
 | diseases | 0 | 13 | 0.0 % |
 | shop | 26 | 29 | 89.7 % |
 | events | 0 | 42 | 0.0 % |
 | haka | 0 | 36 | 0.0 % |
-| ruins | 0 | 383 | 0.0 % |
+| ruins | 0 | 385 | 0.0 % |
 | quests | 4 | 88 | 4.5 % |
 | tickets | 2 | 13 | 15.4 % |
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
 | presence | 0 | 31 | 0.0 % |
-| **Total des données** | 104 | 1850 | 5.6 % |
-| config (clés `# guess`) | 47 | — | — |
+| **Total des données** | 106 | 1854 | 5.7 % |
+| config (clés `# guess`) | 48 | — | — |
 
 ## Valeurs devinées (guess)
 
@@ -122,7 +122,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - se_baigner_en_eau_vive
 - se_laver
 
-### items (25)
+### items (26)
 
 - anti_poison_fort
 - anti_poison_leger
@@ -135,6 +135,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - base_du_radeau
 - canne_a_peche
 - dentier_humide
+- fleches_de_cupidon
 - lance_razorback
 - livre_d_armes_6
 - livre_d_outillage_1
@@ -168,8 +169,9 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - radeau_a_moteur
 - radeau_simple
 
-### animals (1)
+### animals (2)
 
+- fantome_de_philouz
 - ours_blanc_en_colere
 
 ### shop (26)
@@ -282,4 +284,5 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 | traps.yield_max.piege_a_loup | 10 |
 | traps.yield_max.piege_a_loup_acere | 15 |
 | travel.energy | 5 |
+| weather.disease_factor | 1 |
 | world.seed | 650 |

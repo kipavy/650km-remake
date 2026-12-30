@@ -2572,6 +2572,16 @@
   book_level: 0
   attack: 10
   source: wiki
+- id: fleches_de_cupidon
+  name: Flèches de Cupidon
+  image: Flèches.gif
+  category: weapon
+  subcategory: armes
+  slot: ""
+  durability: 0
+  book_level: 0
+  attack: 14
+  source: guess
 - id: fleches_des_anciens
   name: Flèches des anciens
   image: Flèches_des_anciens.gif

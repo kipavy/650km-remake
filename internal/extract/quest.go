@@ -113,6 +113,8 @@ func questItems(dir string, log *Log) ([]content.Item, []content.Recipe, error) 
 		}
 	}
 	items = append(items, templeItems...)
+	items = append(items, content.Item{ID: "fleches_de_cupidon", Name: "Flèches de Cupidon", Image: "Flèches.gif", Category: "weapon", Subcategory: "armes",
+		Attack: 14, Source: "guess"}) // the page of the ruins and the forum only name them
 	return items, recipes, nil
 }
 

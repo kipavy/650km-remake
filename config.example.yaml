@@ -116,6 +116,9 @@ shop:                      # fictitious shop currency, research §5 (guesses)
 world:                     # living world (plan 4); the admin overrides live in the database, never here
   seed: 650                # guess: seed of every draw of the world (Haka stock, ruin rooms, events)
 
+weather:                   # météo du jour
+  disease_factor: 1        # guess: risk to fall ill of a bad weather at the daily update; 0: no effect, as in the V2
+
 # --- plan 4a: daily events (events:) and Pirogue de Haka (haka:) ---
 events:                    # mini-événements (Friday 12:00 to Monday 12:00, wiki) and micro-événements; calendar guessed
   weekend_chance: 0.5      # guess: chance that a week-end has a mini-événement

@@ -232,6 +232,9 @@ func ruinCatalogue(rooms []ruinRoom, log *Log) (map[string]any, error) {
 				a.Requires = map[string]int{"rubis": 2}
 				a.Outcomes = []content.RuinOutcome{{Text: "La porte s'ouvre.", Source: "wiki"}}
 			}
+			if len(a.Outcomes) == 0 && strings.Contains(a.Name, "gros livre violet") { // guess: like the other books of the cupboard
+				a.Outcomes = []content.RuinOutcome{{Give: map[string]int{"livre_de_chimie": 1}, Text: "Le livre de chimie", Source: "guess"}}
+			}
 			if len(a.Outcomes) == 0 {
 				log.Add("Ruines", "%s / %s : aucune issue lisible, action non reprise", r.Name, a.Name)
 				continue
@@ -502,6 +505,8 @@ func namesOf[T content.Item | content.Resource](list []T) []string {
 
 // ruinAliases are the other names of the pages, misspellings included.
 var ruinAliases = map[string]string{
+	"parchemin daté du 11-09": "anno_1486_le_11_septembre", "parchemin daté du 2 avril (objet de quête)": "anno_1501_le_2_avril", "parchemin daté du 2 avril": "anno_1501_le_2_avril",
+	"épée des anciens": "epee_de_ceremonie", "fruit": "fruits_et_legumes", "bidouille": "alcool",
 	"soufre": "souffre", "cynorhodon": "cynorrhodon", "muguet": "muget", "sonchus oleraceaus": "laiteron", "veste": "veste_en_cuir", "moût": "mout_dans_une_marmite_en_tole",
 	"casserole": "casserole_en_tole", "machette": "machette_a_bois", "charbon": "charbon_de_bois", "armure conquistador": "armure_de_conquistador",
 	"livre d'armes 4": "livre_d_armes_4", "livre de métallurgie 4": "livre_de_metallurgie_4", "livre de survie 5": "manuel_de_survie_5",
@@ -538,6 +543,7 @@ func newRuinResolver(b *Bundle) *ruinResolver {
 			r.etNames = append(r.etNames, n)
 		}
 	}
+	r.etNames = append(r.etNames, "épée feu et or") // « Epée » in the list of items
 	for name, id := range map[string]string{"bouteille d'alcool": "alcool", "armure du légionnaire": "plastron_de_legionnaire", "bouteille de terre cuite": "bouteille_en_terre_cuite", "plaque en cuivre": "plaque_de_cuivre", "huile de soins fort": "huile_de_soins_forte",
 		"sabre de pirate": "sabre_pirate", "houillse": "houille",
 		"miche de pain": "miche_de_pain_dans_son_torchon", "saucisson": "saucisson_justin_boudou", "saucisson Justin Boudou": "saucisson_justin_boudou",
@@ -557,6 +563,27 @@ func newRuinResolver(b *Bundle) *ruinResolver {
 			}
 		}
 	}
+	add := func(name, id string) { r.sets[nameKey(name)] = append(r.sets[nameKey(name)], id) }
+	for _, id := range []string{"arc_des_anciens", "epee_de_ceremonie", "hache_de_ceremonie"} { // guess: the weapons the pages call « des anciens »
+		add("arme des anciens", id)
+	}
+	for _, it := range b.Items {
+		if it.Category == "bidouille" && it.Subcategory == "sante" {
+			add("bidouilles Santé", it.ID)
+		}
+		if it.Category == artefact && it.Subcategory == "ressource" && it.Rarity != "" {
+			add("artefact de ressources", it.ID)
+		}
+		if it.Category == artefact && it.Rarity != "" {
+			add("artefact", it.ID)
+		}
+		if strings.HasPrefix(it.ID, "anno_") { // guess: the pages of the log book, one of them for any scroll
+			for _, n := range []string{"parchemin", "morceau de parchemin", "parchemin historique"} {
+				add(n, it.ID)
+			}
+		}
+	}
+	r.sets[nameKey("cristal de la tenue de l'élu")] = slices.Clone(chosenClothes) // guess: the crystal turns into a piece of the outfit
 	for _, it := range b.Items {
 		if strings.HasPrefix(it.ID, "appat_") {
 			r.sets[nameKey("appâts")] = append(r.sets[nameKey("appâts")], it.ID)
@@ -650,10 +677,13 @@ var (
 	issueQtyRe      = regexp.MustCompile(`^(\d+)(?:\s*(à|ou)\s*(\d+))?\s+(.+)$`)
 	issueListRe     = regexp.MustCompile(`^(\d+(?:\s*,\s*\d+)+)\s+ou\s+(\d+)\s+(.+)$`)
 	issueUnsignedRe = regexp.MustCompile(`^\d+% `)
-	issueWearOnRe   = regexp.MustCompile(`^-\s*(\d+)(?:\s*à\s*-?(\d+))?\s+points?\s+de\s+solidité\s+(?:à|au|aux|sur) *(?:la |le |les |l'|votre )?(pantalon|veste|arme|protection de tête|calot|gants|équipement)`)
+	issueWearOnRe   = regexp.MustCompile(`^-\s*(\d+)(?:\s*(?:à|ou)\s*-?(\d+))?\s+points?\s+de\s+solidité\s+(?:à|au|aux|sur) *(?:la |le |les |l'|votre )?(pantalon|veste|arme|protection de tête|calot|gants|équipement)`)
 	issueTakeRe     = regexp.MustCompile(`^-\s*(\d+)(?:\s+à\s+-?(\d+))?\s+([^\d%].*)$`)
+	issueGluedRe    = regexp.MustCompile(`(^|\s)(\d)([a-zé]{3})`) // « 1fiole »
+	issueEitherAPRe = regexp.MustCompile(`^(\d+) ou (\d+) points d'aventure$`)
+	issueEitherRe   = regexp.MustCompile(`^1 (.+) ou (?:1 )?(.+)$`)
 	issueLoseRe     = regexp.MustCompile(`^[Vv]ous perdez (.+)$`)
-	issueAPRe       = regexp.MustCompile(`^(\d+)(?:\s*à\s*(\d+))?\s+points? d'aventure`)
+	issueAPRe       = regexp.MustCompile(`^\+?(\d+)(?:\s*à\s*(\d+))?\s+points? d'aventure`)
 	issueFightRe    = regexp.MustCompile(`(?i)^combat(?:tre)?\s+(?:contre\s+)?(?:un |une |le |la )?(.+)$`)
 	issueDiceRe     = regexp.MustCompile(`^Si vous faites \d+\s*:\s*`)
 	issueArticle    = regexp.MustCompile(`^(?:(?:une|un|le|la)\s+|l')`)
@@ -664,6 +694,21 @@ var (
 	issueDuration   = regexp.MustCompile(`\s+pendant\s+\d+\s*heures?.*$`) // « Venin pendant 10 heures (31/03/17) »
 )
 
+// issueRewrites spells out the shortened lines of the page.
+var issueRewrites = [][2]string{
+	{"1 pantalon et 1 veste en cuir", "1 pantalon en cuir et 1 veste en cuir"},
+	{"1 pantalon et 1 veste en tissu", "1 pantalon en tissu et 1 veste en tissu"},
+	{"1 infection ? ( à confirmé ) (infection de 30h le 12/03/2015)", "1 infection"},
+	{"1 pantalon 1 veste en toile", "1 pantalon en toile et 1 veste en toile"},
+	{"1 vêtement de Rackham ou de pirate", "1 vêtement de Rackham ou 1 vêtement de pirate"},
+	{"3 anti-rhume léger ou fort", "3 anti-rhume léger ou 3 anti-rhume fort"},
+	{"5 appâts de poissons ou viandes puantes", "5 appâts de poissons ou 5 appâts de viandes puantes"},
+	{"30% de soif et 30%", "+30% de soif et +30%"},
+	{"1 épée de l'élue 3 appâts pour carnassiers", "1 épée de l'élu et 3 appâts pour carnassiers"},
+	{"1 fil et une aiguille", "1 fil et aiguille"},
+	{"2 fils et aiguilles", "2 fil et aiguille"},
+}
+
 // outcomes parses one issue line of the wiki: alternatives (« 20, 50 ou 100 pierres », « 1 casserole ou 1 tamis »),
 // each a combination of effects joined by « et », « mais », « , » or « + ».
 func (r *ruinResolver) outcomes(raw, room string, log *Log) []content.RuinOutcome {
@@ -671,6 +716,16 @@ func (r *ruinResolver) outcomes(raw, room string, log *Log) []content.RuinOutcom
 	text = strings.TrimSpace(strings.TrimRight(text, " .!"))
 	if text == "" {
 		return nil
+	}
+	text = issueGluedRe.ReplaceAllString(strings.ReplaceAll(text, "\u00a0", " "), "$1$2 $3")
+	for _, w := range issueRewrites {
+		text = strings.Replace(text, w[0], w[1], 1)
+	}
+	if text == "Santé, soif et faim remis au maximum" {
+		return []content.RuinOutcome{{Vitals: map[content.Vital]int{content.Sante: 100, content.Soif: 100, content.Faim: 100}, Text: text, Source: "wiki"}}
+	}
+	if m := issueEitherAPRe.FindStringSubmatch(text); m != nil {
+		return []content.RuinOutcome{{AP: atoi(m[1]), Text: text, Source: "wiki"}, {AP: atoi(m[2]), Text: text, Source: "wiki"}}
 	}
 	var alts []string
 	if m := issueListRe.FindStringSubmatch(text); m != nil {
@@ -731,7 +786,7 @@ func splitAlternatives(text string) []string {
 		return parts
 	}
 	for _, p := range parts[:len(parts)-1] {
-		if regexp.MustCompile(`^\d+$`).MatchString(strings.TrimSpace(p)) || regexp.MustCompile(`\s\d+$`).MatchString(p) {
+		if regexp.MustCompile(`^\d+$`).MatchString(strings.TrimSpace(p)) || regexp.MustCompile(`(?:^|\s|-)\d+$`).MatchString(p) {
 			return []string{text} // « 1 ou 2 appâts », « 17 ou 18 cristaux »
 		}
 	}
@@ -823,6 +878,12 @@ func (r *ruinResolver) effect(o *content.RuinOutcome, part string) bool {
 			o.WearSlots[slot] = n
 		}
 		return true
+	case strings.Contains(low, "point de vie restant"):
+		o.LastBreath = true
+		return true
+	case strings.Contains(low, "maladie divisée par 2"):
+		o.HalfDisease = true
+		return true
 	case strings.Contains(low, "destruction de l'arme"):
 		o.LoseSlot = "arme"
 		return true
@@ -833,6 +894,13 @@ func (r *ruinResolver) effect(o *content.RuinOutcome, part string) bool {
 		return true
 	case strings.Contains(low, "sortie") && strings.Contains(low, "ruine"):
 		o.Exit = true
+		return true
+	}
+	if m := issueAPRe.FindStringSubmatch(part); m != nil {
+		o.AP += atoi(m[1])
+		if hi := atoi(m[2]); hi > atoi(m[1]) {
+			o.APMax = hi
+		}
 		return true
 	}
 	if m := issueVitalRe.FindStringSubmatch(part); m != nil {
@@ -849,13 +917,7 @@ func (r *ruinResolver) effect(o *content.RuinOutcome, part string) bool {
 		}
 		return false
 	}
-	if m := issueAPRe.FindStringSubmatch(part); m != nil {
-		o.AP += atoi(m[1])
-		if hi := atoi(m[2]); hi > atoi(m[1]) {
-			o.APMax = hi
-		}
-		return true
-	}
+
 	if m := issueFightRe.FindStringSubmatch(part); m != nil {
 		name := strings.TrimSpace(m[1])
 		if id, ok := r.animals[nameKey(name)]; ok {
@@ -890,9 +952,32 @@ func (r *ruinResolver) effect(o *content.RuinOutcome, part string) bool {
 		}
 		return ok
 	}
-	if set := r.sets[nameKey(strings.TrimSuffix(strings.TrimSuffix(name, " quelconques"), " quelconque"))]; len(set) > 0 {
+	setName := issueArticle.ReplaceAllString(strings.ToLower(regexp.MustCompile(`\s*\(.*\)$`).ReplaceAllString(name, "")), "")
+	if set := r.sets[nameKey(strings.TrimSuffix(strings.TrimSuffix(setName, " quelconques"), " quelconque"))]; len(set) > 0 {
+		if setName == "vêtement de pirate" && strings.Contains(low, "sabre compris") {
+			set = append(slices.Clone(set), "sabre_pirate")
+		}
+		if len(o.Any) > 0 { // « 20 ressources minérales et 1 artefact »
+			o.Also, o.AlsoQty = set, qty
+			return true
+		}
 		o.Any, o.AnyQty, o.AnyMax = set, qty, hi
 		return true
+	}
+	if set := r.sets[nameKey("vêtement en ivoire")]; setName == "armure complète en ivoire" && len(set) > 0 {
+		o.Give = map[string]int{}
+		for _, id := range set {
+			o.Give[id] = 1
+		}
+		return true
+	}
+	if m := issueEitherRe.FindStringSubmatch(part); m != nil { // « 1 moût dans une marmite en tôle ou 1 sucre » among other things
+		a, okA := r.thing(m[1])
+		b, okB := r.thing(m[2])
+		if okA && okB {
+			o.Any, o.AnyQty = []string{a, b}, 1
+			return true
+		}
 	}
 	id, ok := r.thing(name)
 	if !ok || qty <= 0 {

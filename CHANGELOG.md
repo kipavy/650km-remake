@@ -3,6 +3,18 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.16.0
+
+- **La météo change chaque jour** : beau temps, pluie, sécheresse, mousson, tempête ou tornade, la même sur tout l'archipel. Quand il fait
+  mauvais, vous pouvez tomber malade ; un bon campement et un feu allumé protègent. C'est une mécanique de la première version du jeu, absente du
+  rétro actuel : `weather.disease_factor: 0` dans `config.yaml` la rend purement décorative.
+- **Le défi de PhilouZ** : pendant Halloween, une lettre peut se glisser dans vos citrouilles. Le fantôme de PhilouZ vous attend alors dans une
+  grotte. Les appâts attirent eux aussi les fantômes.
+- **Ruines** : presque toutes les récompenses et sanctions encore ignorées sont reprises (parchemins du journal de bord, artefacts, vêtements de
+  l'élu, paris de la salle des dés, survie avec un seul point de santé, maladie écourtée...).
+
+Estimé, faute de relevé : la fréquence des temps, le risque et la maladie de chacun, la chance de trouver une lettre et le butin du fantôme.
+
 ## v1.15.2
 
 - **Plonger admirer les coraux** : l'action de la barrière de corail est de retour, avec une chance d'y trouver un artefact.

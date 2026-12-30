@@ -121,6 +121,7 @@ type rawConfig struct {
 	Ruins    rawRuins    `yaml:"ruins"`
 	Quests   rawQuests   `yaml:"quests"`
 	Nowel    rawNowel    `yaml:"nowel"`
+	Weather  rawWeather  `yaml:"weather"`
 	Ancients rawAncients `yaml:"ancients"`
 	Ops      rawOps      `yaml:"ops"` // plan 5
 }

@@ -416,13 +416,24 @@ func applyRuinOutcome(s *State, c *content.Content, cfg config.Config, r RNG, o 
 		res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, id)))
 		gave = true
 	}
-	if len(o.Any) > 0 {
+	if o.LastBreath {
+		s.Vitals[content.Sante] = min(s.Vitals[content.Sante], 1)
+		res.Messages = append(res.Messages, "Il ne vous reste qu'un souffle de vie.")
+	}
+	if o.HalfDisease && s.Disease != nil {
+		s.Disease.Until = now.Add(s.Disease.Until.Sub(now) / 2)
+		res.Messages = append(res.Messages, "Votre maladie passera deux fois plus vite.")
+	}
+	drawLot := func(ids []string, qty, most int) {
+		if len(ids) == 0 {
+			return
+		}
 		drawn := map[string]int{}
-		if o.AnyQty > 5 { // a heap of one resource
-			drawn[o.Any[r.Intn(len(o.Any))]] = drawRange(r, o.AnyQty, o.AnyMax)
+		if qty > 5 { // a heap of one resource
+			drawn[ids[r.Intn(len(ids))]] = drawRange(r, qty, most)
 		} else {
-			for range drawRange(r, o.AnyQty, o.AnyMax) {
-				drawn[o.Any[r.Intn(len(o.Any))]]++
+			for range drawRange(r, qty, most) {
+				drawn[ids[r.Intn(len(ids))]]++
 			}
 		}
 		for _, id := range sortedIDs(drawn) {
@@ -430,6 +441,9 @@ func applyRuinOutcome(s *State, c *content.Content, cfg config.Config, r RNG, o 
 			gave = true
 		}
 	}
+	drawLot(o.Any, o.AnyQty, o.AnyMax)
+	drawLot(o.Also, o.AlsoQty, o.AlsoQty)
+
 	for _, id := range sortedIDs(o.Lose) {
 		n := min(o.Lose[id], s.Inventory[id])
 		if s.Inventory[id] -= n; s.Inventory[id] <= 0 {

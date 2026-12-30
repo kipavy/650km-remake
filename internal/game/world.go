@@ -74,6 +74,7 @@ func advanceWorld(s *State, c *content.Content, cfg config.Config, now time.Time
 	advanceHina(s, cfg, now)
 	advancePumpkins(s, cfg, now)
 	advanceRace(s, cfg, now)
+	advanceWeather(s, c, cfg, now)
 }
 
 // worldKind is the handler of the actions whose Kind starts with prefix (content.WorldKindPrefixes, same order).

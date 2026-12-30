@@ -18,6 +18,11 @@ const (
 
 	pumpkinTool, pumpkinCrate = "outils_tres_boooh", "cageot_de_citrouilles"
 
+	// Le défi de PhilouZ (« Objets de quête », forum:58674, 2009): the letter comes with the pumpkins and can be piled up, the ghost of
+	// 300 life points has stolen « un gros lot de citrouilles parfaites ». The chance of a letter is a guess.
+	philouzLetter, philouzGhost = "defi_de_philouz", "fantome_de_philouz"
+	philouzLetterChance         = 0.1
+
 	ghostChance = 0.5 // guess: chance that a hunt meets the ghost instead of the animal it stands for
 )
 
@@ -38,6 +43,8 @@ var ghosts = map[string]string{"ours_brun": "fantome_croquant", "loup": "fantome
 // pumpkinPickers are used in this order, the weakest first.
 var pumpkinPickers = []string{"gants_a_citrouille", "rateau_a_citrouille", "pelle_a_citrouille"}
 
+var philouzTerrains = map[string]bool{"grotte": true, "grotte_humide": true}
+
 var pumpkinTerrains = map[string]bool{"plaine": true, "lisiere": true, "foret_dense": true, "clairiere": true}
 
 var pumpkinActionsAll = map[string]content.Action{
@@ -47,6 +54,8 @@ var pumpkinActionsAll = map[string]content.Action{
 		RetroID: 4991, RetroIDSource: "guess", Source: "wiki"},
 	"citrouille_parfaite": {ID: "citrouille_parfaite", Name: "Embellir une citrouille brillante", Kind: "citrouille_parfaite", Image: "Citrouille_parfaite.gif",
 		RetroID: 4992, RetroIDSource: "guess", Source: "wiki"},
+	"citrouille_defi": {ID: "citrouille_defi", Name: "Relever le défi de PhilouZ", Kind: "citrouille_defi", Image: "PhilouZ.gif",
+		Energy: 5, RetroID: 4996, RetroIDSource: "guess", Source: "wiki"},
 	"citrouille_cageot": {ID: "citrouille_cageot", Name: "Ouvrir un cageot de citrouilles", Kind: "citrouille_cageot", Image: "Cageot.gif",
 		RetroID: 4993, RetroIDSource: "guess", Source: "wiki"},
 }
@@ -94,6 +103,9 @@ func pumpkinActions(s *State, c *content.Content, cfg config.Config, now time.Ti
 	if t, ok := playerTerrain(s, c, s.Pos); ok && pumpkinTerrains[t.ID] && pumpkinPicker(s) != "" {
 		out = append(out, pumpkinActionsAll["citrouille_ramasser"])
 	}
+	if t, ok := playerTerrain(s, c, s.Pos); ok && philouzTerrains[t.ID] && s.Inventory[philouzLetter] > 0 {
+		out = append(out, pumpkinActionsAll["citrouille_defi"])
+	}
 	if s.Inventory[pumpkinTool] > 0 {
 		for i := range pumpkins[:len(pumpkins)-1] {
 			if s.Inventory[pumpkins[i].id] > 0 {
@@ -116,8 +128,17 @@ func pumpkinActionID(_ *content.Content, retroID int) (string, bool) {
 	return "", false
 }
 
-func doPumpkin(s *State, c *content.Content, _ config.Config, r RNG, act content.Action, _ Input, _ time.Time, res *Result) error {
+func doPumpkin(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, _ Input, now time.Time, res *Result) error {
 	switch act.ID {
+	case "citrouille_defi": // one letter, one fight: « oui, à chaque fois, sinon ça serait trop facile »
+		s.Vitals[content.Energie] -= act.Energy
+		removeOne(s, philouzLetter)
+		res.Reload = s.Inventory[philouzLetter] <= 0
+		res.Messages = append(res.Messages, "Vous combattez le fantôme de PhilouZ !")
+		fight(s, c, cfg, r, c.Animals[philouzGhost], now, res)
+		if s.InComa {
+			return nil
+		}
 	case "citrouille_ramasser":
 		s.Vitals[content.Energie] -= act.Energy
 		p := pumpkins[0]
@@ -134,6 +155,10 @@ func doPumpkin(s *State, c *content.Content, _ config.Config, r RNG, act content
 			n = max(a, b)
 		}
 		giveFound(s, c, res, p.id, n)
+		if r.Float64() < philouzLetterChance {
+			giveFound(s, c, res, philouzLetter, 1)
+			res.Messages = append(res.Messages, "Une lettre de défi du grand PhilouZ. Il vous attend dans la grotte la plus proche...")
+		}
 		if tool := pumpkinPicker(s); wearItem(s, c, tool, 1) {
 			res.Messages = append(res.Messages, "Détruit : "+strings.ToLower(Name(c, tool))+".")
 		}
@@ -179,6 +204,7 @@ func advancePumpkins(s *State, cfg config.Config, now time.Time) {
 	for _, p := range pumpkins {
 		delete(s.Inventory, p.id)
 	}
+	delete(s.Inventory, philouzLetter)
 	for _, id := range pumpkinPickers {
 		delete(s.Inventory, id)
 	}

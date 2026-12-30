@@ -66,6 +66,7 @@ type State struct {
 	Referral   *Referral `json:",omitempty"` // rewards of parrainage.html (referral.go)
 	NewsSeen   int       `json:",omitempty"` // id of the last news read (accueil.html)
 
+	WeatherDay   string               `json:",omitempty"` // game day whose weather is applied (weather.go)
 	Race         *RaceRun             `json:",omitempty"` // le trophée 650km (regatta.go), replaced and never changed in place
 	Temple       *TempleState         `json:",omitempty"` // the Temple des devs (temple.go), replaced and never changed in place
 	Hina         *HinaRun             `json:",omitempty"` // le mariage d'Hina (hina.go), replaced and never changed in place
@@ -122,6 +123,7 @@ func NewState(c *content.Content, cfg config.Config, start Pos, now time.Time) S
 		LastHour:   hourFloor(now),
 		LastEnergy: newLastEnergy(cfg, now),
 		LastDay:    dayIn(now, location(cfg)),
+		WeatherDay: gameDay(cfg, now),
 		ShopDay:    dayIn(now, location(cfg)), // no allowance on day 0
 		Created:    now.UTC(),
 	}

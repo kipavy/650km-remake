@@ -43,6 +43,7 @@ animals:
   - {id: fantome_hurlant, name: Fantôme hurlant, image: Fantôme_hurlant.gif, level: 0, attack_min: 15, attack_max: 45, life_min: 25, life_max: 75, loot: {viande: 15, os: 3, rateau_a_citrouille: 1}, ap: 10, marine: false, source: wiki}
   - {id: fantome_flottant, name: Fantôme flottant, image: Fantôme_flottant.gif, level: 0, attack_min: 7, attack_max: 22, life_min: 5, life_max: 15, loot: {viande: 2, gants_a_citrouille: 1}, ap: 0, marine: false, source: wiki}
   # Un chasseur sachant chasser (Animaux évènement.wiki) ; ses récompenses sont dans la quête
+  - {id: fantome_de_philouz, name: Fantôme de PhilouZ, image: PhilouZ.gif, level: 0, attack_min: 80, attack_max: 300, life_min: 300, life_max: 300, loot: {citrouille_parfaite: 10}, ap: 0, marine: false, source: guess} # forum 58674 : 300 PV
   - {id: philouz, name: PhilouZ, image: PhilouZ.gif, level: 0, attack_min: 100, attack_max: 590, life_min: 20, life_max: 120, loot: {}, ap: 0, marine: false, source: wiki}
   # Temple des devs : butin du wiki, attaque et vie de l'ours blanc (guess)
   - {id: ours_blanc_en_colere, name: Ours blanc en colère, image: Ours_Blanc.gif, level: 0, attack_min: 30, attack_max: 90, life_min: 60, life_max: 120, loot: {viande: 40, graisse_animale: 8, os: 35, point_de_developpement: 5, fourrure_d_ours_blanc: 4}, ap: 40, marine: false, source: guess}

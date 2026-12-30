@@ -17,6 +17,7 @@ type WorldConfig struct {
 	Ruins    RuinsConfig
 	Quests   QuestsConfig
 	Nowel    NowelConfig
+	Weather  WeatherConfig
 	Ancients AncientsConfig
 }
 
@@ -31,6 +32,7 @@ func DefaultWorld() WorldConfig {
 		Ruins:    DefaultRuins(),
 		Quests:   DefaultQuests(),
 		Nowel:    DefaultNowel(),
+		Weather:  DefaultWeather(),
 		Ancients: DefaultAncients(),
 	}
 }
@@ -92,5 +94,6 @@ func applyWorld(c *Config, r *rawConfig, bad func(format string, args ...any)) {
 	applyRuins(&c.World.Ruins, r.Ruins, bad)
 	applyQuests(&c.World.Quests, r.Quests, bad)
 	applyNowel(&c.World.Nowel, r.Nowel, bad)
+	applyWeather(&c.World.Weather, r.Weather, bad)
 	applyAncients(&c.World.Ancients, r.Ancients, bad)
 }

@@ -146,14 +146,20 @@ type RuinOutcome struct {
 	WearAll int      `yaml:"wear_all,omitempty"`
 	// LoseSlot takes the item worn there; Strip takes off all the clothes, kept in the bag.
 	LoseSlot string `yaml:"lose_slot,omitempty"`
+	// LastBreath leaves one point of health; HalfDisease halves what is left of the disease.
+	LastBreath  bool `yaml:"last_breath,omitempty"`
+	HalfDisease bool `yaml:"half_disease,omitempty"`
 	// WearSlots is the solidity lost by the items worn there. Any gives AnyQty units (AnyMax at most), each drawn among these items.
 	WearSlots map[string]int `yaml:"wear_slots,omitempty"`
 	Any       []string       `yaml:"any,omitempty"`
 	AnyQty    int            `yaml:"any_qty,omitempty"`
 	AnyMax    int            `yaml:"any_max,omitempty"`
-	Strip     bool           `yaml:"strip,omitempty"`
-	Vitals    map[Vital]int  `yaml:"vitals,omitempty"`
-	Disease   string         `yaml:"disease,omitempty"`
+	// Also is a second draw, after Any.
+	Also    []string      `yaml:"also,omitempty"`
+	AlsoQty int           `yaml:"also_qty,omitempty"`
+	Strip   bool          `yaml:"strip,omitempty"`
+	Vitals  map[Vital]int `yaml:"vitals,omitempty"`
+	Disease string        `yaml:"disease,omitempty"`
 	// Fight is an animal id, or "*" for an animal of the ruine terrain.
 	Fight  string `yaml:"fight,omitempty"`
 	AP     int    `yaml:"ap,omitempty"`

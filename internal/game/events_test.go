@@ -44,6 +44,7 @@ func quietCfg() config.Config {
 	cfg := config.Default()
 	cfg.World.Events.WeekendChance = 0
 	cfg.World.Events.MicroPerDay = 0
+	cfg.World.Weather.DiseaseFactor = 0
 	return cfg
 }
 

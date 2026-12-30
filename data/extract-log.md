@@ -342,11 +342,9 @@
 ## Ruines
 
 - Salle complètement noire : salle fixe absente des plans, non reprise
-- Salle de l'armoire aux lions / Mettre la main sur un gros livre violet (livre de chimie) : aucune issue lisible, action non reprise
 - Salle de l'ocarina : salle fixe absente des plans, non reprise
 - Salle derrière la porte bleue : l'homme en noir : salle sans action modélisée (1 action(s) du wiki ignorées)
 - Salle derrière la porte bleue : le tas d'ordures : salle fixe absente des plans, non reprise
-- Salle du parchemin dans le mur / Récupérer le parchemin : aucune issue lisible, action non reprise
 - Salle du trou dans le plafond / Regarder par un trou dans le plafond : aucune issue lisible, action non reprise
 
 ## Ruines : coûts non modélisés
@@ -361,22 +359,8 @@
 
 ## Ruines : issues non modélisées
 
-- Salle au mur de flammes : "30% de soif / 30% Hygiène"
-- Salle aux bougies lilas : "11 flèches de cupidon"
-- Salle aux bougies lilas : "12 flèches de cupidon"
-- Salle aux bougies lilas : "13 flèches de cupidon"
-- Salle aux bougies lilas : "15 flèches de cupidon"
-- Salle aux bougies lilas : "16 flèches de cupidon"
-- Salle aux bougies lilas : "6 flèches de cupidon"
-- Salle de l'armoire aux lions : "-5"
 - Salle de l'élu : "L'ocarina (nécessite la tenue entière de l'élu équipée)"
-- Salle de l'élu : "Un vêtement de l'élu"
-- Salle de la balance de Roberval : "-10"
-- Salle de la balance de Roberval : "1 point de vie restant"
-- Salle de la boule suspendue : "3 bidouilles Santé quelconques"
 - Salle de la boule suspendue : "Accès à une autre salle"
-- Salle de la caisse : "1 épée feu / or"
-- Salle de la fosse : "1fiole d'anti poison léger"
 - Salle de la porte Bleue : "Fabriquer une paire de lunettes kaléidoscopiques"
 - Salle de la porte Bleue : "Trouver deux verres kaléidoscopiques (ils se trouvent de manière aléatoire dans les coffres / tiroirs)"
 - Salle de la porte Bleue : "Trouver le livre des anciens (dans une armoire à tête de lion"
@@ -384,13 +368,6 @@
 - Salle de la porte Bleue : "dans un tiroir)"
 - Salle de la porte Bleue : "Échanger un complet de pirate (tricorne / pantalon / sabre de pirate) sur l'épave du bateau pirate contre un rubis"
 - Salle de la porte Bleue : "Échanger une hache de cérémonie sur la vieille épave de bateau contre un rubis"
-- Salle de la sculpture recouverte de mousse : "Un parchemin daté du 11-09"
-- Salle de la statue de guerrier : "-1"
-- Salle de la statue de guerrier : "100 ou 200 points d'aventure"
-- Salle de la statue qui se bouche les oreilles : "1 morceau de parchemin"
-- Salle de la toile d'araignée : "1 artefact de ressources"
-- Salle de la toile d'araignée : "1 infection ? ( à confirmé ) (infection de 30h le 12/03/2015)"
-- Salle de la torche : "+15 points d'aventure"
 - Salle derrière la porte bleue : l'homme en noir : "10 barres de céréales10 barres de céréales = 3 hameçons / 1 ou 2 hameçons-grappins ou 1 pomme bleue"
 - Salle derrière la porte bleue : l'homme en noir : "10 bouteilles d'alcool10 bouteilles d'alcool = 1 baril de vin"
 - Salle derrière la porte bleue : l'homme en noir : "10 boîtes d'allumettes10 boites d'allumettes = 1 bidon d'essence"
@@ -424,35 +401,10 @@
 - Salle derrière la porte bleue : l'homme en noir : "Troquer 20 ciseaux à tôle20 Ciseaux à tôle = 20 bois"
 - Salle derrière la porte bleue : l'homme en noir : "Troquer 20 lingettes parfumées20 Lingette parfumée = 300 fruits et légumes"
 - Salle derrière la porte bleue : l'homme en noir : "Troquer 20 longues-vues20 longues vues = 300 tôles"
-- Salle derrière la porte bleue : le tas d'ordures : "1 parchemin"
-- Salle derrière la porte cachée, après le dino sauvage : "1 épée des anciens"
-- Salle derrière la porte cachée, après le dino sauvage : "20 flèches de cupidon"
-- Salle derrière la porte cachée, après le dino sauvage : "L'armure complète en ivoire"
-- Salle des 3 manettes : "127 fruits"
 - Salle des 3 manettes : ":"
-- Salle des Devs : "1 épée de l'élue 3 appâts pour carnassiers"
-- Salle des chaudrons : "Santé / soif / faim remis au maximum"
-- Salle des dés : "1 arme des anciens"
-- Salle des dés : "1 pantalon 1 veste en toile"
-- Salle des dés : "1 pantalon"
-- Salle des dés : "de pirate"
-- Salle des dés : "fort"
-- Salle des dés : "viandes puantes"
-- Salle des graines : "durée de maladie divisée par 2"
 - Salle des plantes : "tas de mousse / de racine sans aucune utilité"
 - Salle des ressources : "X plantes végétales (à compléter)"
-- Salle du cadavre de pirate : "1 vêtement de pirate (sabre compris)"
-- Salle du cadavre de pirate tenant un objet en argile : "1 parchemin historique"
-- Salle du coffre sous les fils : "une aiguille"
-- Salle du fourneau : "2 à 5 bidouilles Santé"
-- Salle du halo lumineux : "1 artefact"
-- Salle du halo lumineux : "une bidouille (alcool)"
-- Salle du laboratoire : "aiguilles"
-- Salle du parchemin dans le mur : "1 morceau de parchemin"
-- Salle du serpent naja aux yeux rouges : "1 parchemin daté du 2 avril (objet de quête)"
 - Salle du tas de feuilles : "Vous sentez soudain comme un courant d'air froid / réalisez qu'il vous a retiré tous vos vêtements en une fraction de seconde. Pris de panique / vous ramassez vos affaires au sol / vous vous enfuyez en courant"
-- Salle effondrée par la forêt : "1 moût dans une marmite en tôle ou 1 sucre"
-- Salle sous le volcan de Melanah : "1 cristal de la tenue de l'élu"
 
 ## Réveil des Anciens (plan 4c)
 

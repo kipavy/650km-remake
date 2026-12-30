@@ -123,3 +123,42 @@ func TestHunterPhilouz(t *testing.T) {
 		t.Errorf("rewards: %d points, %v", s.AP-ap, s.Inventory)
 	}
 }
+
+// forum:58674: letters come with the pumpkins, pile up, and each one buys one fight in a cave.
+func TestPhilouzChallenge(t *testing.T) {
+	c, cfg := loadReal(t), quietCfg()
+	at := paris(2027, 11, 2, 12, 0)
+	s := campAt(t, c, map[string]int{philouzLetter: 2}, at)
+	kind := "citrouille_defi"
+	r := NewRNG(1)
+	try := func() error {
+		s.InComa = false
+		for _, v := range allVitals {
+			s.Vitals[v] = 100
+		}
+		_, err := Do(&s, c, cfg, r, Input{Action: kind}, at)
+		return err
+	}
+	if try() == nil {
+		t.Error("fight out of a cave")
+	}
+	s.Pos, _ = findTerrain(c, "grotte")
+	won := 0
+	for n := range 2 {
+		s.Aptitudes["combat"] = 60
+		before := s.Inventory["citrouille_parfaite"]
+		if err := try(); err != nil {
+			t.Fatalf("fight %d: %v", n, err)
+		}
+		if s.Inventory["citrouille_parfaite"] > before {
+			won++
+		}
+	}
+	if s.Inventory[philouzLetter] != 0 || try() == nil {
+		t.Errorf("a third fight with two letters (%d left, %d won)", s.Inventory[philouzLetter], won)
+	}
+	a := c.Animals[philouzGhost]
+	if a.LifeMin != 300 || a.Loot["citrouille_parfaite"] == 0 {
+		t.Errorf("ghost %+v", a)
+	}
+}

@@ -1,4 +1,11 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 17
+  title: "Version 1.16 : quel temps fait-il ?"
+  date: 30/12/2026
+  paragraphs:
+    - "Pluie, sécheresse, mousson, tempête et même tornade : le ciel de l'archipel change désormais chaque jour. Par mauvais temps, mieux vaut dormir au campement, près d'un bon feu."
+    - "Les ruines livrent de nouvelles trouvailles : parchemins, artefacts, et quelques mauvaises surprises."
+    - "Et à la prochaine récolte de citrouilles, ouvrez l'œil : un certain chasseur pourrait vous lancer un défi..."
 - id: 16
   title: "Version 1.15 : les appâts"
   date: 30/12/2026

@@ -75,7 +75,7 @@ func doBait(s *State, c *content.Content, cfg config.Config, r RNG, act content.
 	}
 	s.Vitals[content.Energie] -= act.Energy
 	removeOne(s, bait)
-	a := c.Animals[ids[r.Intn(len(ids))]]
+	a := ghostOf(c, cfg, r, c.Animals[ids[r.Intn(len(ids))]], now) // « les appats pour ces animaux attirent les fantomes » (forum:58674)
 	res.Messages = append(res.Messages, "Votre appât a attiré un animal : "+a.Name+" !")
 	res.Reload = s.Inventory[bait] <= 0
 	fight(s, c, cfg, r, a, now, res)
