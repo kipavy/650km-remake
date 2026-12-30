@@ -1,4 +1,10 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 11
+  title: "Version 1.10 : Hina se marie"
+  date: 30/12/2026
+  paragraphs:
+    - "Haka mariera sa fille Hina en septembre, et il veut un lâcher de papillons sauvages. Du 17 au 30, passez le voir sur sa pirogue : il aura un sac pour vous."
+    - "Les papillons volent sur Melanah le matin et sur Mokona l'après-midi. Haka sait remercier ceux qui l'aident."
 - id: 10
   title: "Version 1.9 : l'homme en noir"
   date: 30/12/2026

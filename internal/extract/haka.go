@@ -137,9 +137,20 @@ func extractHaka(dir string, b *Bundle, log *Log) error {
 		return err
 	}
 	h.Offers[len(h.Offers)-1].Source = "forum"
+	// The event of March 2008 (forum:29833, prices also in the wiki): four dishes for boîtes d'asticots. The days are those of
+	// its topic, every year (guess).
+	for _, d := range []struct {
+		item string
+		bait int
+	}{{"haka_menu_1", 160}, {"haka_burger", 90}, {"haka_soda", 60}, {"haka_frites", 40}} {
+		if err := add(content.HakaOffer{Item: d.item, Qty: 1, Bait: d.bait, From: "03-14", Until: "03-17", Image: images[d.item]}); err != nil {
+			return err
+		}
+		h.Offers[len(h.Offers)-1].Source = "forum"
+	}
 	log.Add("Pirogue de Haka", "%d offres communes et %d offres de quête ; retro_id d'action %d à %d (guess)", hakaCommonOffers, len(hakaQuestOffers),
 		content.HakaRetroIDMin, retroID-1)
-	log.Add("Pirogue de Haka", "non repris : offres en boîtes d'asticots (Haka menu, Haka burger, haka soda, haka frites) et cageot de citrouilles (« N'est plus disponible »)")
+	log.Add("Pirogue de Haka", "non repris : cageot de citrouilles (« N'est plus disponible »)")
 	log.Add("Valeurs devinées", "Pirogue de Haka : %d offres tirées chaque lundi à 4:00 (haka.offers_per_week), troc à %d %% d'énergie (haka.energy)", 12, 0)
 	if b.Files == nil {
 		b.Files = map[string]any{}

@@ -95,7 +95,7 @@ var (
 		{"l_aventure_c_est_encore_l_aventure", "L'AVENTURE C'EST ENCORE L'AVENTURE !", "07/12/2007 - 12/12/2007",
 			[]content.EventEffect{{Type: content.EffectAnimalAP, Mult: 2}}, nil},
 		{"week_end_criage", "Week-end criage", "01/02/2008 - 04/02/2008",
-			[]content.EventEffect{findable("fusee_de_detresse")}, []string{"appel à l'aide x2 (non modélisé)"}},
+			[]content.EventEffect{findable("fusee_de_detresse"), {Type: content.EffectSurvivorMult, Mult: 2}}, nil},
 		{"un_service_pas_comme_les_autres", "Un service pas comme les autres !", "07/03/2008 - 12/03/2008",
 			[]content.EventEffect{gatherMult(3, fishing)}, nil},
 	}

@@ -420,7 +420,7 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
 - **Karaho F3** (salle des dés) : seule case sans étiquette, déduite comme la seule coordonnée absente des 81 (`wiki`, déduction). **Inaho** : un raccourci sans coordonnée (« ?? ») est noté comme une sortie directe.
 - **Salles** (`wiki`) : extraites de `Salles des ruines.wiki` (actions, icônes, coûts, issues). Les issues qui nomment un objet absent de notre contenu (pierre d'affûtage, bouteille d'alcool, livres de l'armoire…), l'usure de l'équipement, la destruction d'une arme ou les objets « quelconques » ne sont pas modélisés : ils sont ignorés et listés dans `extract-log.md`. Une action dont aucune issue n'est lisible n'est pas reprise.
 - **Probabilités des issues** (`guess`) : uniformes ; le champ `weight` d'une issue permet de les régler. Le nom d'action « Explorer la salle » (`guess`) est donné aux salles dont le wiki ne nomme pas l'action.
-- **Salles invariables sans action** : l'homme en noir (catalogue d'échanges non modélisé) et les salles des papillons (quête temporaire, hors périmètre). La porte bleue (`wiki`) demande les deux rubis et ouvre alors les sorties de sa case ; sans eux, la case est un cul-de-sac.
+- **Salles invariables sans action** : aucune depuis la version 1.9 (l'homme en noir et les papillons). La porte bleue (`wiki`) demande les deux rubis et ouvre alors les sorties de sa case ; sans eux, la case est un cul-de-sac.
 - **Temple des devs** (Namoha) : reporté, son plan (`Plan_du_temple_des_dévotions_complet.jpg`) n'a pas de coordonnées.
 - `retro_id` des actions de salle : `guess`, de 3000 à 3999, dans l'ordre de la page du wiki.
 
@@ -685,6 +685,16 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### Le mariage d'Hina (version 1.10)
+
+- **Le mariage d'Hina** (`wiki` ; `forum` 42905) : du 17 au 30 septembre, le sac chez Haka, 80 à 120 papillons par capture, à Melanah
+  jusqu'à midi puis à Mokona, et les récompenses cumulées. Retour chaque année : `guess`. Énergie : 5 % (`forum`).
+- **Filet et grand sac à papillons** : en boutique pendant ces dates, prix `guess`. Le filet va jusqu'à 500 (`wiki`) ; le `forum` dit 50.
+- Non repris : le concours entre joueurs.
+- **La cuisine de Haka** (`forum` 29833, prix aussi au `wiki`) : menu, burger, soda et frites contre des boîtes d'asticots, du 14 au 17 mars
+  (dates chaque année et 100 points d'aventure de la surprise : `guess`).
+- **Week-end criage** (`wiki`) : la chance de trouver un survivant de passage est doublée.
+
 ### L'homme en noir et les papillons (version 1.9)
 
 - **L'homme en noir** (`wiki`, Salles des ruines ; textes `forum` 45978) : derrière la porte bleue, ses 33 trocs en quatre catégories.
@@ -714,7 +724,7 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
 - `guess` : 10 % de chances en plus de trouver un objet d'événement ; 2 points d'aventure pour les animaux qui n'en donnent pas.
 - **Cadeaux de saison** (`wiki`) : Saint Valentin, castor aux longues dents, souvenir du printemps, poisson d'avril. En vente quelques
   jours par an ; dates et prix `guess`. Durée du souvenir du printemps : 2 heures, `guess`.
-- Toujours absents : l'appel à l'aide doublé, l'armure avalée par un animal marin, les baisses définitives de coûts de 2008.
+- Toujours absents : l'armure avalée par un animal marin, les baisses définitives de coûts de 2008.
 
 ### Objets rares et usure des outils (version 1.6)
 

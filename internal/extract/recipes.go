@@ -173,6 +173,8 @@ var itemRetroIDs = map[string]struct {
 	"poisson_d_avril":                {3095, "guess"},
 	"gratte_algues":                  {3096, "guess"},
 	"gratte_algues_parfait":          {3097, "guess"},
+	"filet_a_papillons":              {3098, "guess"},
+	"haka_menu_1":                    {3099, "guess"},
 	"torche":                         {3089, "guess"},
 }
 

@@ -89,6 +89,24 @@
   items: {gratte_algues_parfait: 1}
   source: guess
   note: "Vendu en boutique (wiki, Objets de quête), prix inconnu. 30 jours d'effet : entre le castor et les packs."
+- id: filet_a_papillons
+  name: Filet à papillons
+  section: Artefacts
+  price: 300
+  items: {filet_a_papillons: 1}
+  from: "09-17"
+  until: "09-30"
+  source: guess
+  note: "Vendu pendant le mariage d'Hina (wiki) ; prix en points inconnu. 12 heures d'effet."
+- id: grand_sac_a_papillons
+  name: Grand sac à papillons
+  section: Artefacts
+  price: 300
+  items: {grand_sac_a_papillons: 1}
+  from: "09-17"
+  until: "09-30"
+  source: guess
+  note: "Vendu pendant le mariage d'Hina (wiki) ; prix en points inconnu. 2 000 papillons de plus, cumulable."
 - id: cadeau_de_la_saint_valentin
   name: "Cadeau de la Saint Valentin"
   section: Artefacts

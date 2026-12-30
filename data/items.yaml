@@ -2401,10 +2401,18 @@
 - id: filet_a_papillons
   name: Filet à papillons
   image: ""
-  category: quete
+  category: artefact
+  subcategory: ressource
+  retro_id: 3098
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      papillons_blancs: 4
+    duration_hours: 12
+  description: Un filet aux mailles très serrées très utile pour attraper ces petites bêtes avec des ailes.
   source: wiki
 - id: fiole_d_anti_poison_leger
   name: Fiole d'anti poison léger
@@ -2941,6 +2949,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  description: Un sac en toile amélioré pour attraper des papillons pour le mariage d'Hina, la fille d'Haka.
   source: wiki
 - id: grand_sac_a_papillons_plein
   name: Grand sac à papillons plein
@@ -3150,6 +3159,28 @@
     vital:
       faim: 50
   source: wiki
+- id: haka_menu_1
+  name: Haka menu 1
+  image: 74240676.gif
+  category: artefact
+  subcategory: caracteristique
+  retro_id: 3099
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    give:
+      haka_burger: 1
+      haka_frites: 1
+      haka_soda: 1
+    give_one:
+      bonnet_de_l_elu: 1
+      sarbacane_etrange: 1
+      slip_d_angelstar: 1
+    give_one_ap: 100
+  description: Un menu très nutritionnel échangé avec Haka contre quelques boîtes d'asticots.
+  source: forum
 - id: haka_soda
   name: Haka soda
   image: Haka_soda.gif
@@ -5011,6 +5042,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  description: De beaux papillons, Haka sera content.
   source: wiki
 - id: parapet_en_brique
   name: Parapet en brique

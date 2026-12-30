@@ -95,7 +95,13 @@ func helpArtefacts() map[string]helpArtefact {
 		"poisson_d_avril": {"Poisson d'avril", "Poisson_d'avril.gif", "ressource", "Une grosse roche brillante en forme de poisson, elle semble contenir quelque chose...",
 			content.ItemUse{GiveOne: map[string]int{"citrine": 100, "corindon": 100, "cuivre": 100, "fer": 100, "gres": 100, "houille": 100, "lapis_lazuli": 100, "magnetite": 100,
 				"obsidienne": 100, "opale": 100, "plomb": 100, "quartz": 100, "zinc": 100, "argile": 100, "sable_a_vert": 100}}},
-		"secateur": {"Sécateur", "Sécateur.gif", "ressource", "Ce sécateur vous permet de récupérer plus de plantes.", content.ItemUse{}}, // gather filled with every plant
+		"haka_menu_1": {"Haka menu 1", "74240676.gif", "caracteristique", "Un menu très nutritionnel échangé avec Haka contre quelques boîtes d'asticots.",
+			content.ItemUse{Give: map[string]int{"haka_burger": 1, "haka_soda": 1, "haka_frites": 1}, // « avec surprise […] ou bien encore des PA » (100: guess)
+				GiveOne: map[string]int{"bonnet_de_l_elu": 1, "slip_d_angelstar": 1, "sarbacane_etrange": 1}, GiveOneAP: 100}},
+		"haka_burger": {"Haka burger", "Haka_burger.gif", "caracteristique", "Les sandwichs préparés par Haka sont toujours un succès.", content.ItemUse{Vital: map[content.Vital]int{content.Energie: 50}}},
+		"haka_soda":   {"Haka soda", "Haka_soda.gif", "caracteristique", "Une boisson préparée par Haka.", content.ItemUse{Vital: map[content.Vital]int{content.Soif: 50}}},
+		"haka_frites": {"Haka frites", "Haka_frites.gif", "caracteristique", "Des frites préparées par Haka.", content.ItemUse{Vital: map[content.Vital]int{content.Faim: 50}}},
+		"secateur":    {"Sécateur", "Sécateur.gif", "ressource", "Ce sécateur vous permet de récupérer plus de plantes.", content.ItemUse{}}, // gather filled with every plant
 	}
 }
 
@@ -167,6 +173,7 @@ func finishArtefacts(items map[string]content.Item) {
 	for id, u := range map[string]content.ItemUse{ // forum:22701 and 45440; the wiki says +500 % for the second, its text « 5 fois plus »
 		"gratte_algues":         gatherBonus(days3, 1, "algues_gluantes"),
 		"gratte_algues_parfait": gatherBonus(30*24, 4, "algues_gluantes"),
+		"filet_a_papillons":     gatherBonus(12, 4, "papillons_blancs"), // « jusqu'à 500 papillons par action pendant 12 heures »
 	} {
 		set(id, func(it *content.Item) { it.Category, it.Subcategory, it.Use = artefact, "ressource", &u })
 	}
@@ -177,6 +184,9 @@ func finishArtefacts(items map[string]content.Item) {
 
 // artefactTexts are the descriptions of the artefacts of the wiki pages (forum:45440, the same as the retro's captures).
 var artefactTexts = map[string]string{
+	"filet_a_papillons":     "Un filet aux mailles très serrées très utile pour attraper ces petites bêtes avec des ailes.",
+	"grand_sac_a_papillons": "Un sac en toile amélioré pour attraper des papillons pour le mariage d'Hina, la fille d'Haka.",
+	"papillons_blancs":      "De beaux papillons, Haka sera content.",
 	"gratte_algues":         "Cet objet étrange vous permet de récupérer 2 fois plus d'algues gluantes.",
 	"gratte_algues_parfait": "Une fois équipé de cet objet, vous ramassez 5 fois plus d'algues à chaque action !",
 	"sac_a_papillons":       "Un petit sac pouvant contenir 1000 papillons.",

@@ -229,3 +229,47 @@ offers:
     retro_id: 2027
     retro_id_source: guess
     source: forum
+  - id: haka_haka_menu_1
+    item: haka_menu_1
+    qty: 1
+    price: 0
+    bait: 160
+    from: 03-14
+    until: 03-17
+    image: 74240676.gif
+    retro_id: 2028
+    retro_id_source: guess
+    source: forum
+  - id: haka_haka_burger
+    item: haka_burger
+    qty: 1
+    price: 0
+    bait: 90
+    from: 03-14
+    until: 03-17
+    image: 4821717.gif
+    retro_id: 2029
+    retro_id_source: guess
+    source: forum
+  - id: haka_haka_soda
+    item: haka_soda
+    qty: 1
+    price: 0
+    bait: 60
+    from: 03-14
+    until: 03-17
+    image: 45464463.gif
+    retro_id: 2030
+    retro_id_source: guess
+    source: forum
+  - id: haka_haka_frites
+    item: haka_frites
+    qty: 1
+    price: 0
+    bait: 40
+    from: 03-14
+    until: 03-17
+    image: 15019436.gif
+    retro_id: 2031
+    retro_id_source: guess
+    source: forum

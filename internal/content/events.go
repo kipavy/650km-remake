@@ -42,6 +42,7 @@ const (
 	EffectCampMult      = "camp_mult"      // gathering of the camp x Mult
 	EffectCraftMult     = "craft_mult"     // ingredients of the recipes of Items x Mult, one unit at least
 	EffectFind          = "find"           // Items can be found by searching a crash site
+	EffectSurvivorMult  = "survivor_mult"  // chance to find a player passing by x Mult
 	EffectAnimalAP      = "animal_ap"      // the animals that give no adventure point give Mult
 )
 
@@ -125,7 +126,7 @@ func (v *validator) validateEffect(file, id string, e EventEffect) {
 	}
 	needMult := true
 	switch e.Type {
-	case EffectGatherMult, EffectEnergyMult, EffectCampMult, EffectAnimalAP:
+	case EffectGatherMult, EffectEnergyMult, EffectCampMult, EffectAnimalAP, EffectSurvivorMult:
 	case EffectCraftMult, EffectFind:
 		needMult = e.Type == EffectCraftMult
 		if len(e.Items) == 0 {

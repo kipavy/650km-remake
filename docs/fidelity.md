@@ -49,22 +49,22 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | terrains | 2 | 31 | 0 | 5 | 38 |
 | islands | 0 | 7 | 0 | 0 | 7 |
 | actions | 8 | 39 | 9 | 15 | 71 |
-| items | 1 | 549 | 40 | 17 | 607 |
+| items | 1 | 549 | 41 | 17 | 608 |
 | recipes | 2 | 240 | 0 | 11 | 253 |
 | levels | 8 | 2 | 0 | 0 | 10 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
 | animals | 0 | 61 | 0 | 0 | 61 |
 | diseases | 0 | 11 | 2 | 0 | 13 |
-| shop | 1 | 0 | 2 | 21 | 24 |
+| shop | 1 | 0 | 2 | 23 | 26 |
 | events | 0 | 42 | 0 | 0 | 42 |
-| haka | 0 | 27 | 1 | 0 | 28 |
+| haka | 0 | 27 | 5 | 0 | 32 |
 | ruins | 0 | 293 | 1 | 1 | 295 |
 | quests | 0 | 46 | 6 | 4 | 56 |
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
 | presence | 31 | 0 | 0 | 0 | 31 |
-| **Total** | 67 | 1448 | 61 | 87 | 1663 |
+| **Total** | 67 | 1448 | 66 | 89 | 1670 |
 
 ## Part des estimations
 
@@ -76,22 +76,22 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | terrains | 5 | 38 | 13.2 % |
 | islands | 0 | 7 | 0.0 % |
 | actions | 15 | 71 | 21.1 % |
-| items | 17 | 607 | 2.8 % |
+| items | 17 | 608 | 2.8 % |
 | recipes | 11 | 253 | 4.3 % |
 | levels | 0 | 10 | 0.0 % |
 | aptitudes | 0 | 25 | 0.0 % |
 | animals | 0 | 61 | 0.0 % |
 | diseases | 0 | 13 | 0.0 % |
-| shop | 21 | 24 | 87.5 % |
+| shop | 23 | 26 | 88.5 % |
 | events | 0 | 42 | 0.0 % |
-| haka | 0 | 28 | 0.0 % |
+| haka | 0 | 32 | 0.0 % |
 | ruins | 1 | 295 | 0.3 % |
 | quests | 4 | 56 | 7.1 % |
 | tickets | 2 | 13 | 15.4 % |
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
 | presence | 0 | 31 | 0.0 % |
-| **Total des données** | 87 | 1663 | 5.2 % |
+| **Total des données** | 89 | 1670 | 5.3 % |
 | config (clés `# guess`) | 47 | — | — |
 
 ## Valeurs devinées (guess)
@@ -156,7 +156,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - munitions_pour_pistolet_a_silex
 - outils_de_jardinage
 
-### shop (21)
+### shop (23)
 
 - cadeau_de_la_saint_valentin
 - castor_aux_longues_dents
@@ -168,7 +168,9 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - compteur_kilometrique_portatif
 - cristal_de_la_tenue_de_l_elu
 - cube_philosophal
+- filet_a_papillons
 - graines_de_guarana_15
+- grand_sac_a_papillons
 - gratte_algues_parfait
 - malle_de_rosiesite
 - paquetage_du_legionnaire

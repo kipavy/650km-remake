@@ -122,8 +122,18 @@ func addBuff(s *State, cfg config.Config, item string, u *content.ItemUse, now t
 func giveOne(s *State, c *content.Content, cfg config.Config, u *content.ItemUse, n int, now time.Time, res *Result) {
 	ids := sortedIDs(u.GiveOne)
 	r := NewRNG(WorldSeed(cfg, fmt.Sprintf("lot:%d:%d", s.Seed, now.UnixNano())))
+	lots := len(ids)
+	if u.GiveOneAP > 0 {
+		lots++
+	}
 	for range n {
-		id := ids[r.Intn(len(ids))]
+		i := r.Intn(lots)
+		if i == len(ids) {
+			s.AP += u.GiveOneAP
+			res.Messages = append(res.Messages, fmt.Sprintf("Vous gagnez %d points d'aventure.", u.GiveOneAP))
+			continue
+		}
+		id := ids[i]
 		giveFound(s, c, res, id, u.GiveOne[id])
 	}
 }

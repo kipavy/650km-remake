@@ -66,6 +66,7 @@ type State struct {
 	Referral   *Referral `json:",omitempty"` // rewards of parrainage.html (referral.go)
 	NewsSeen   int       `json:",omitempty"` // id of the last news read (accueil.html)
 
+	Hina         *HinaRun             `json:",omitempty"` // le mariage d'Hina (hina.go), replaced and never changed in place
 	CampSolidity map[string]int       `json:",omitempty"` // solidity of the elements built with aptitudes (solidity.go)
 	CartLoaded   bool                 `json:",omitempty"` // the camp is on the cart (rare.go)
 	CloverLevel  int                  `json:",omitempty"` // level whose objectives a trèfle reduced

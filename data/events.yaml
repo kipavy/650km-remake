@@ -283,8 +283,8 @@ events:
       - type: find
         items:
           - fusee_de_detresse
-    ignored:
-      - appel à l'aide x2 (non modélisé)
+      - type: survivor_mult
+        mult: 2
     source: wiki
   - id: un_service_pas_comme_les_autres
     name: Un service pas comme les autres !

@@ -3,6 +3,16 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.10.0
+
+- **Le mariage d'Hina** : du 17 au 30 septembre, Haka vous confie un sac et vous demande des papillons sauvages. Plus vous en apportez,
+  plus il vous récompense, jusqu'à la tenue de l'élu.
+- **La cuisine de Haka** : du 14 au 17 mars, un menu avec surprise, un burger, un soda ou des frites contre des boîtes d'asticots.
+- **Filet et grand sac à papillons** : en boutique pendant la fête.
+- **Week-end criage** : deux fois plus de chances de trouver un survivant de passage.
+
+Estimé, faute de relevé : le retour de la fête chaque année et les prix (toujours fictifs).
+
 ## v1.9.0
 
 - **L'homme en noir** : derrière la porte bleue des ruines, il échange enfin vos objets, avec 33 trocs en quatre catégories.

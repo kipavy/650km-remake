@@ -353,7 +353,7 @@ func (c *Content) Validate() error {
 				}
 			}
 			for _, r := range sortedKeys(u.Gather) {
-				if !v.isResource(r) {
+				if !v.isResource(r) && !v.isItem(r) { // the net and the papillons blancs
 					v.add("items.yaml", id, "gather unknown resource %q", r)
 				}
 			}

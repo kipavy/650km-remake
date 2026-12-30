@@ -31,7 +31,7 @@ func hakaWeekStart(now time.Time, loc *time.Location) time.Time {
 func hakaStock(c *content.Content, cfg config.Config, seed int64) []string {
 	var idx []int
 	for i, o := range c.Haka.Offers {
-		if o.Quest == "" {
+		if o.Quest == "" && o.From == "" {
 			idx = append(idx, i)
 		}
 	}
@@ -62,6 +62,9 @@ func hakaPrice(s *State, o content.HakaOffer) int {
 
 // hakaName is the label of an offer: « Troquer 2 x Ficelle contre 20 points d'aventure » (guess, no capture).
 func hakaName(c *content.Content, o content.HakaOffer, price int) string {
+	if o.Bait > 0 {
+		return fmt.Sprintf("Troquer %d x %s contre %d boîtes d'asticots", o.Qty, Name(c, o.Item), o.Bait)
+	}
 	return fmt.Sprintf("Troquer %d x %s contre %d points d'aventure", o.Qty, Name(c, o.Item), price)
 }
 
@@ -81,6 +84,9 @@ func hakaOffers(s *State, c *content.Content, cfg config.Config, now time.Time) 
 		}
 	}
 	for _, o := range c.Haka.Offers {
+		if o.From != "" && inSeason(o.From, o.Until, cfg, now) {
+			out = append(out, o)
+		}
 		if o.Quest == "" {
 			continue
 		}
@@ -122,6 +128,9 @@ func doHaka(s *State, c *content.Content, cfg config.Config, r RNG, act content.
 	if s.AP < price {
 		return refuse("Il vous faut %d points d'aventure pour ce troc, vous n'en avez que %d.", price, s.AP)
 	}
+	if n := s.Inventory[content.HakaBait]; n < o.Bait {
+		return refuse("Il vous faut %d boîtes d'asticots pour ce troc, vous n'en avez que %d.", o.Bait, n)
+	}
 	s.Vitals[content.Energie] -= act.Energy
 	s.AP -= price
 	if s.Inventory == nil {
@@ -129,6 +138,13 @@ func doHaka(s *State, c *content.Content, cfg config.Config, r RNG, act content.
 	}
 	s.Inventory[o.Item] += o.Qty
 	res.Found = map[string]int{o.Item: o.Qty}
+	if o.Bait > 0 {
+		if s.Inventory[content.HakaBait] -= o.Bait; s.Inventory[content.HakaBait] <= 0 {
+			delete(s.Inventory, content.HakaBait)
+		}
+		res.Messages = append(res.Messages, fmt.Sprintf("Vous récupérez %d %s.", o.Qty, Name(c, o.Item)))
+		return nil
+	}
 	res.Messages = append(res.Messages, fmt.Sprintf("Vous récupérez %d %s.", o.Qty, Name(c, o.Item)),
 		fmt.Sprintf("Haka vous prend %d points d'aventure.", price))
 	return nil

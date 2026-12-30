@@ -334,8 +334,8 @@
 
 ## Pirogue de Haka
 
-- 24 offres communes et 3 offres de quête ; retro_id d'action 2000 à 2027 (guess)
-- non repris : offres en boîtes d'asticots (Haka menu, Haka burger, haka soda, haka frites) et cageot de citrouilles (« N'est plus disponible »)
+- 24 offres communes et 3 offres de quête ; retro_id d'action 2000 à 2031 (guess)
+- non repris : cageot de citrouilles (« N'est plus disponible »)
 
 ## Ruines
 
@@ -745,7 +745,6 @@
 - Ouverture des ruines sur 650km! : non repris (ruines (plan 4b))
 - Tous à la plage : effet non modélisé : limité aux plages (appliqué partout)
 - Un week-end qui s'annonce important ! : non repris (offre de la Pirogue de Haka (sac de plantes, déjà au catalogue))
-- Week-end criage : effet non modélisé : appel à l'aide x2 (non modélisé)
 
 ## Îles
 

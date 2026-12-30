@@ -15,6 +15,9 @@ type Haka struct {
 // HakaTerrain is the terrain of the Pirogue de Haka, one cell per island.
 const HakaTerrain = "pirogue_de_haka"
 
+// HakaBait is what the seasonal offers cost (HakaOffer.Bait).
+const HakaBait = "boite_d_asticots"
+
 // Retro ids of the Haka offers (action.html?id=), guessed in the range of plan 4a.
 const HakaRetroIDMin, HakaRetroIDMax = 2000, 2099
 
@@ -27,7 +30,12 @@ type HakaOffer struct {
 	Price         int `yaml:"price"`
 	PricePerLevel int `yaml:"price_per_level,omitempty"`
 	// Quest: offered only while this quest is under way (game.QuestAt), never in the weekly stock.
-	Quest         string `yaml:"quest,omitempty"`
+	Quest string `yaml:"quest,omitempty"`
+	// Bait, when set, is the price in boîtes d'asticots, asked instead of adventure points; From and Until (« 03-14 ») are
+	// the days of the year of the offer, which is then out of the weekly stock.
+	Bait          int    `yaml:"bait,omitempty"`
+	From          string `yaml:"from,omitempty"`
+	Until         string `yaml:"until,omitempty"`
 	Image         string `yaml:"image"` // action icon of the wiki; the object's icon when the wiki has none (guess)
 	RetroID       int    `yaml:"retro_id"`
 	RetroIDSource string `yaml:"retro_id_source"`
@@ -67,10 +75,13 @@ func (v *validator) validateHaka() {
 			v.add(file, id, "duplicate id or id without the prefix haka_")
 		case !v.isItem(o.Item) && !v.isResource(o.Item):
 			v.add(file, id, "unknown object %q", o.Item)
-		case o.Qty < 1 || o.Price < 0 || o.PricePerLevel < 0 || o.Price+o.PricePerLevel == 0:
+		case o.Qty < 1 || o.Price < 0 || o.PricePerLevel < 0 || o.Bait < 0 || o.Price+o.PricePerLevel+o.Bait == 0:
 			v.add(file, id, "qty %d, price %d, price_per_level %d", o.Qty, o.Price, o.PricePerLevel)
 		}
 		ids[id] = true
+		if o.From != "" || o.Until != "" {
+			v.season(file, id, o.From, o.Until)
+		}
 		switch {
 		case o.RetroID < HakaRetroIDMin || o.RetroID > HakaRetroIDMax:
 			v.add(file, id, "retro_id %d outside %d-%d", o.RetroID, HakaRetroIDMin, HakaRetroIDMax)

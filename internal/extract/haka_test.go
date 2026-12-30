@@ -1,6 +1,7 @@
 package extract
 
 import (
+	"reflect"
 	"testing"
 
 	"km650/internal/content"
@@ -17,22 +18,31 @@ func TestHakaCatalogExtracted(t *testing.T) {
 	}
 	byItem := map[string]content.HakaOffer{}
 	common, retro := 0, map[int]bool{}
+	bait := map[string]int{} // the seasonal dishes (forum:29833), paid in boîtes d'asticots
 	for _, o := range h.Offers {
 		byItem[o.Item] = o
-		if o.Quest == "" {
+		if o.From != "" {
+			bait[o.Item] = o.Bait
+			if o.Source != "forum" || o.Price != 0 {
+				t.Errorf("seasonal offer %+v", o)
+			}
+		} else if o.Quest == "" {
 			common++
 		}
 		if o.RetroID < 2000 || o.RetroID > 2099 || o.RetroIDSource != "guess" || retro[o.RetroID] {
 			t.Errorf("%s: retro id %d (%s)", o.ID, o.RetroID, o.RetroIDSource)
 		}
 		retro[o.RetroID] = true
-		if (o.Source != "wiki" && o.Item != "chariot_vide") || o.Image == "" || o.ID != "haka_"+o.Item || o.Qty < 1 {
+		if (o.Source != "wiki" && o.Item != "chariot_vide" && o.From == "") || o.Image == "" || o.ID != "haka_"+o.Item || o.Qty < 1 {
 			t.Errorf("offer %+v", o)
 		}
 	}
 	// The table « Objets communs » of Pirogue de Haka.wiki has 24 rows (the plan counted 23).
 	if common != 25 { // and the chariot vide of forum:45560
 		t.Errorf("%d common offers, want 25", common)
+	}
+	if want := map[string]int{"haka_menu_1": 160, "haka_burger": 90, "haka_soda": 60, "haka_frites": 40}; !reflect.DeepEqual(bait, want) {
+		t.Errorf("seasonal offers %v, want %v", bait, want)
 	}
 	for _, want := range []struct {
 		item       string

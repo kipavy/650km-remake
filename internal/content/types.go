@@ -234,6 +234,8 @@ type ItemUse struct {
 	GatherAll float64        `yaml:"gather_all,omitempty"`
 	Action    string         `yaml:"action,omitempty"`
 	GiveOne   map[string]int `yaml:"give_one,omitempty"`
+	// GiveOneAP is one more lot of GiveOne: adventure points (la surprise du Haka menu).
+	GiveOneAP int `yaml:"give_one_ap,omitempty"`
 	// MoveEnergy is the energy of a move for DurationHours (compteur kilométrique portatif: 1); Clover takes 15 % off the
 	// resources asked by the current level.
 	MoveEnergy int  `yaml:"move_energy,omitempty"`
