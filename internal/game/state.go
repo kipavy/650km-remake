@@ -61,9 +61,10 @@ type State struct {
 
 	// Friends is the number of friends, FriendsAll whether every other survivor is one: they live in the store, the web
 	// layer sets them before the objectives are read or a level is passed.
-	Friends    int  `json:"-"`
-	FriendsAll bool `json:"-"`
-	NewsSeen   int  `json:",omitempty"` // id of the last news read (accueil.html)
+	Friends    int       `json:"-"`
+	FriendsAll bool      `json:"-"`
+	Referral   *Referral `json:",omitempty"` // rewards of parrainage.html (referral.go)
+	NewsSeen   int       `json:",omitempty"` // id of the last news read (accueil.html)
 
 	PausedUntil time.Time `json:",omitzero"` // pause (options.html): the earliest exit; zero when the player is not in pause
 	PausedAt    time.Time `json:",omitzero"` // start of the pause: Unpause shifts the timers by its real length

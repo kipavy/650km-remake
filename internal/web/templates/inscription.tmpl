@@ -13,7 +13,9 @@
         <h2>Rejoindre 650km!</h2>
         <div class="souligne" style="width: 470px;"></div>
         <div class="spacer-10h"></div>
-        <table>
+        {{with .Parrain}}<p><b>{{.}}</b> vous invite sur l'île : à l'inscription, vous devenez son filleul.</p>{{/* parrainage, texte du remake */}}
+        <div class="spacer-10h"></div>
+        {{end}}<table>
             <tr>
                 <td>Login <span class="asterix">*</span> :</td>
                 <td><input type="text" name="joueur.login" value="{{.Login}}" size="40" /></td>

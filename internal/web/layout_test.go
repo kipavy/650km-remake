@@ -143,6 +143,7 @@ func TestMenusMatchCapture(t *testing.T) {
 	if len(wantExtras) != 7 || len(wantIcons) != 11 {
 		t.Fatalf("capture parsed as %d extras, %d icons: %v %v", len(wantExtras), len(wantIcons), wantExtras, wantIcons)
 	}
+	wantExtras = append(wantExtras, menuLink{"/jeu/parrainage.html", "Parrainage"}) // last of the menu on the capture of 2026-12-30
 	e := newEnv(t, "../../assets")
 	c := e.player(t)
 	page := e.get(t, c, "/jeu/jouer.html")
@@ -176,7 +177,7 @@ func TestMenusMatchCapture(t *testing.T) {
 	}
 	// admins get one more link
 	adm := e.get(t, e.admin(t), "/jeu/jouer.html")
-	if got := extras(t, adm); len(got) != 8 || got[7].href != "/admin/" {
+	if got := extras(t, adm); len(got) != 9 || got[8].href != "/admin/" {
 		t.Errorf("admin menu-extras: %v", got)
 	}
 }

@@ -345,6 +345,14 @@ func (s *server) proposerTrocPost(w http.ResponseWriter, r *http.Request) {
 		back(w, r, page, true, refusalText(err))
 		return
 	}
+	switch linked, err := s.st.ReferredSince(uid, friend, now.Add(-game.ReferralNoTrade)); {
+	case err != nil:
+		s.serverError(w, err)
+		return
+	case linked:
+		back(w, r, page, true, "Pas de troc entre parrain et filleul pendant 14 jours.")
+		return
+	}
 	for id, q := range give {
 		if st.Inventory[id] < q {
 			back(w, r, page, true, "Vous n'avez pas assez de "+s.name(id)+".")

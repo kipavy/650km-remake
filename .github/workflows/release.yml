@@ -1,0 +1,24 @@
+# A pushed tag v* gets its GitHub release, with its section of CHANGELOG.md; so does any older tag still without one.
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for tag in $(git tag -l 'v*' | sort -V); do
+            gh release view "$tag" >/dev/null 2>&1 && continue
+            awk -v t="## $tag" '$0 == t {on=1; next} /^## / {on=0} on' CHANGELOG.md > notes.md
+            test -s notes.md || { echo "no section $tag in CHANGELOG.md"; exit 1; }
+            gh release create "$tag" --title "650km $tag" --notes-file notes.md --verify-tag
+          done

@@ -25,6 +25,9 @@ const (
 
 var loginRe = regexp.MustCompile(`^[A-Za-z0-9_-]{3,20}$`)
 
+// ValidLogin reports whether login can be the name of an account.
+func ValidLogin(login string) bool { return loginRe.MatchString(login) }
+
 // dummyHash keeps Authenticate's timing similar for unknown logins.
 var dummyHash, _ = bcrypt.GenerateFromPassword([]byte("dummy-password"), bcrypt.DefaultCost)
 

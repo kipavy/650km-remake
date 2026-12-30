@@ -1,0 +1,203 @@
+{{/*
+  Parrainage. Source : joueur/raw/maj-2026-12-30-_jeu_parrainage_html.html (style, balisage, script et textes). Retirés : le tableau du
+  mécénat en argent réel, Discord, la confirmation du courriel (le remake n'en a pas), les avatars à choisir dans Profil et l'« objet
+  exclusif » non dévoilé. L'inscription du remake reste sur invitation : le lien ne remplace pas le code.
+*/}}{{define "content"}}
+{{template "flash" .Flash}}
+<style type="text/css">
+.npi-s{box-sizing:border-box;width:700px;max-width:100%;font-family:Georgia,serif;color:#3a2a1a;padding:6px 4px 14px;clear:both}
+.npi-s *{box-sizing:border-box}
+.npi-s .btn{display:inline-block;border:0;border-radius:8px;padding:6px 11px;font-family:inherit;font-size:13px;font-weight:bold;cursor:pointer;text-decoration:none;background:#96704a;color:#fff;line-height:1.2}
+.npi-s .btn:hover{background:#7a5a3a;color:#fff}
+.npi-s a.btn,.npi-s a.btn:visited,.npi-s a.btn:hover{color:#fff !important;text-decoration:none !important}
+.npi-s a.btn.clair,.npi-s a.btn.clair:visited,.npi-s a.btn.clair:hover{color:#5a3c1e !important}
+.npi-s .btn.clair{background:#efe3cf;color:#5a3c1e;border:1px solid #d6c2a2;padding:5px 10px}
+.npi-s .btn.clair:hover{background:#e6d5b8;color:#5a3c1e}
+#npi-parr .bloc{background:#fffaf0;border:1px solid #e0d0b4;border-radius:12px;padding:12px 14px;margin:0 0 12px;color:#3a2a1a}
+#npi-parr h3{margin:0 0 8px;font-size:15px;color:#5a3c1e}
+#npi-parr .petit{font-size:12px;color:#7a5a3a}
+#npi-parr .tete{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+#npi-parr .av{width:64px;height:64px;border-radius:50%;background:#ebdbc2 center/cover no-repeat;border:3px solid #d9a441;flex:0 0 64px}
+#npi-parr .av.gris{filter:grayscale(1);opacity:.45;border-color:#d6c2a2}
+#npi-parr .titre{font-size:20px;font-weight:bold;color:#6f4e2c}
+#npi-parr .pts{font-size:13px;color:#7a5a3a}
+#npi-parr .barre{height:12px;background:#efe3cc;border-radius:8px;overflow:hidden;margin-top:6px}
+#npi-parr .barre i{display:block;height:100%;background:linear-gradient(90deg,#d9a441,#b7792b);border-radius:8px;visibility:visible}
+#npi-parr .chemin{border-radius:14px;overflow:hidden;border:1px solid #d6c2a2;background:linear-gradient(180deg,#bfe6f2 0%,#e8f4dd 45%,#cfe0a8 70%,#e9d7a8 100%);margin:0 0 12px}
+#npi-parr .chemin svg{display:block;width:100%;height:auto}
+#npi-parr .lien{display:flex;gap:8px;flex-wrap:wrap}
+#npi-parr .lien input{flex:1;min-width:220px;font-size:13px;padding:6px 8px;border:1px solid #d6c2a2;border-radius:8px;background:#fff;color:#3a2a1a}
+#npi-parr .bt{cursor:pointer;border:1px solid #6f4e2c;background:#6f4e2c;color:#fff !important;border-radius:14px;padding:5px 14px;font-size:13px;text-decoration:none}
+#npi-parr a.aide{cursor:pointer;color:#6f4e2c;font-weight:bold;text-decoration:underline}
+#npi-parr table{width:100%;border-collapse:collapse;font-size:12px}
+#npi-parr th,#npi-parr td{text-align:left;padding:5px 6px;border-bottom:1px solid #eadcc3;vertical-align:middle}
+#npi-parr th{color:#7a5a3a;font-weight:bold}
+#npi-parr td img.mini{width:34px;height:34px;border-radius:50%;background:#ebdbc2;vertical-align:middle;margin-right:6px}
+#npi-parr .fil{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid #eadcc3;flex-wrap:wrap}
+#npi-parr .fil:last-child{border-bottom:0}
+#npi-parr .etapes{display:flex;gap:4px;margin-top:4px}
+#npi-parr .etapes span{font-size:10px;padding:1px 6px;border-radius:9px;background:#efe3cc;color:#9a8466}
+#npi-parr .etapes span.ok{background:#6f9a3e;color:#fff}
+#npi-parr .tip{position:relative;cursor:help}
+#npi-parr .tip:hover::after,#npi-parr .tip:focus::after{content:attr(data-tip);position:absolute;left:0;bottom:calc(100% + 6px);width:230px;background:#3a2a1a;color:#fff;font-size:11px;font-weight:normal;line-height:1.35;padding:7px 9px;border-radius:8px;z-index:50;white-space:normal;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+#npi-parr .tag{font-size:10px;padding:1px 6px;border-radius:9px;background:#f6d9b8;color:#8a4a12;margin-left:4px}
+#npi-parr .role{margin:4px 2px 8px;font-size:13px;font-weight:bold;color:#6f4e2c;text-transform:uppercase;letter-spacing:1px;display:none}
+#npi-parr .bt-equipe{background:#3a2a1a !important;color:#fff !important;border-color:#3a2a1a !important}
+#npi-parr .vide{font-size:13px;color:#7a5a3a;font-style:italic}
+#pr-fond{display:none;position:fixed;inset:0;background:rgba(40,25,10,.55);z-index:9000;align-items:center;justify-content:center;padding:14px}
+#pr-fond.vu{display:flex}
+#pr-fond .boite{background:#fffaf0;border-radius:14px;max-width:560px;width:100%;max-height:85vh;overflow:auto;padding:16px 18px;color:#3a2a1a;box-shadow:0 10px 30px rgba(0,0,0,.35);font-size:13px;line-height:1.45}
+#pr-fond h3{margin:0 0 8px;color:#5a3c1e;font-size:16px}
+#pr-fond h4{margin:12px 0 4px;color:#5a3c1e;font-size:13px}
+#pr-fond ol,#pr-fond ul{margin:4px 0 4px 18px;padding:0}
+#pr-fond .x{float:right;cursor:pointer;border:0;background:#efe3cc;color:#5a3c1e;border-radius:50%;width:28px;height:28px;font-size:16px;line-height:28px}
+</style>
+<div class="npi-s" id="npi-parr">
+  <div class="role" id="pr-role-f">Ton rôle de filleul</div>
+  <div class="bloc" id="pr-parrain-bloc" style="display:none"><h3>Tu es le filleul de <span id="pr-par-nom"></span></h3><div id="pr-parrain"></div></div>
+  <div class="role" id="pr-role-p">Ton rôle de parrain</div>
+  <div class="bloc">
+    <h3>Ton lien de parrainage</h3>
+    <div class="lien"><input type="text" id="pr-lien" readonly="readonly"><button type="button" class="bt" id="pr-copier">Copier</button></div>
+    <div class="petit" style="margin-top:6px">Envoie-le à des amis qui ne jouent pas encore à 650km. Ton ami s'inscrit avec ce lien dans les 30 jours, avec un code d'invitation de l'administrateur : il devient ton filleul. <a class="aide" href="#regles">Les règles</a></div>
+  </div>
+  <div class="bloc">
+    <div class="tete">
+      <div class="av gris" id="pr-av" title="Se débloque au titre de Guide (5 points)"></div>
+      <div><div class="titre" id="pr-titre">Nouveau parrain</div><div class="pts" id="pr-pts">0 point</div></div>
+      <div style="flex:1;min-width:200px"><div class="petit" id="pr-prochain">Prochain titre : Guide à 5 points (encore 5)</div><div class="barre"><i id="pr-barre" style="width:0%"></i></div></div>
+      <div><a class="btn clair" id="pr-aide-haut" href="#regles">Comment ça marche ?</a></div>
+    </div>
+  </div>
+  <div class="chemin" id="pr-chemin"></div>
+  <div class="bloc"><h3>Tes filleuls</h3><div id="pr-filleuls"><div class="vide">Pas encore de filleul. Partage ton lien !</div></div></div>
+  <div class="bloc">
+    <h3>Ce que vous gagnez ensemble</h3>
+    <table id="pr-t-etapes">
+      <tbody><tr><th>Étape du filleul</th><th>Condition</th><th>Ton filleul</th><th>Toi</th><th>Points</th></tr>
+    </tbody></table>
+    <div class="petit" style="margin-top:6px">Les journées validées sont celles de la <a href="/jeu/presence.html"><b>montagne de la fidélité</b></a> : une journée compte quand ton filleul y monte ce jour-là. Chaque filleul vaut les points de son étape. Tes points ne redescendent jamais, sauf si un filleul supprime son compte.</div>
+  </div>
+  <div class="bloc">
+    <h3>Les titres du parrain</h3>
+    <table id="pr-t-titres">
+      <tbody><tr><th>Titre</th><th>Points</th><th>Récompense</th></tr>
+    </tbody></table>
+    <div class="petit" style="margin-top:6px">Et une boîte de thé tous les 10 points sur la barre.</div>
+  </div>
+    <div class="bloc"><h3>Tes derniers gains</h3><div id="pr-gains"><div class="vide">Rien pour l'instant.</div></div></div>
+</div>
+<div id="pr-fond" role="dialog" aria-modal="true" aria-label="Comment marche le parrainage" class="npi-fond-centre">
+  <div class="boite">
+    <button type="button" class="x" id="pr-x" aria-label="Fermer">×</button>
+    <h3>Comment marche le parrainage ?</h3>
+    <ol>
+      <li>Copie ton lien et envoie-le à des personnes qui ne jouent pas encore à 650km.</li>
+      <li>Ils s'inscrivent avec ton lien dans les 30 jours, avec un code d'invitation de l'administrateur : ils deviennent tes filleuls. Un filleul n'a qu'un seul parrain, pour toujours.</li>
+      <li>À chaque étape que ton filleul franchit (Arrivé, Installé, Aguerri, Fidèle), vous gagnez tous les deux une récompense, et tu gagnes des points.</li>
+      <li>Tes points remplissent ta barre : une boîte de thé tous les 10 points, et des titres, dont deux avec une arme introuvable ailleurs.</li>
+    </ol>
+    <h4>Les règles</h4>
+    <ul>
+      <li>Les joueurs qui ont déjà un compte ne peuvent pas devenir filleuls.</li>
+      <li>Au plus 5 nouveaux filleuls comptent pour toi chaque mois.</li>
+      <li>Pas de troc entre parrain et filleul pendant 14 jours.</li>
+      <li>Un gain arrive dans ton inventaire la prochaine fois que tu ouvres la page de jeu ou celle-ci.</li>
+    </ul>
+  </div>
+</div>
+<script type="text/javascript">
+(function(){
+  var E = {{.E}};
+  function $(i){return document.getElementById(i);}
+  var P = {{.Login}};
+  function ech(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  var AV = '/media/7/data/portraits/av-samedi-';
+  var TITRES=[[5,'Guide','guide','le titre de Guide'],[20,'\u00c9claireur','eclaireur','l\'\u00e9p\u00e9e \u00e9quilibr\u00e9e, introuvable ailleurs'],[50,'Esprit','esprit','le titre d\'Esprit'],[100,'L\u00e9gende','legende','l\'\u00e9p\u00e9e feu et or, introuvable ailleurs']];
+  var NOMS=['Arriv\u00e9','Install\u00e9','Aguerri','Fid\u00e8le'], COND=['niveau 5','niveau 15 et 3 journ\u00e9es valid\u00e9es','niveau 25 et 10 journ\u00e9es valid\u00e9es','30 journ\u00e9es valid\u00e9es'];
+  var GF=['10 sachets de th\u00e9','100 PA','un artefact rare','une bo\u00eete de th\u00e9'], GP=['\u2014','100 PA','un artefact rare','une bo\u00eete de th\u00e9'], PTS=[1,2,5,10];
+  var TIP=[], i;
+  for(i=0;i<4;i++) TIP.push(NOMS[i]+' : '+COND[i]+'. Ton filleul re\u00e7oit '+GF[i]+(i?', toi '+GP[i]:'')+'. Il te rapporte '+PTS[i]+' point'+(PTS[i]>1?'s':'')+'.');
+  var pts = E.points||0;
+  // tableau des etapes
+  var te=''; for(i=0;i<4;i++) te+='<tr><td><b class="tip" tabindex="0" data-tip="'+ech(TIP[i])+'">'+NOMS[i]+'</b></td><td>'+COND[i]+'</td><td>'+GF[i]+'</td><td>'+GP[i]+'</td><td>'+PTS[i]+'</td></tr>';
+  $('pr-t-etapes').insertAdjacentHTML('beforeend', te);
+  // tableau des titres
+  var tt=''; TITRES.forEach(function(t){ tt+='<tr><td style="white-space:nowrap"><img class="mini" src="'+AV+t[2]+'.png" alt=""/><b>'+t[1]+'</b></td><td>'+t[0]+'</td><td>'+t[3]+'</td></tr>'; });
+  $('pr-t-titres').insertAdjacentHTML('beforeend', tt);
+  // titre, avatar, barre
+  var prev=0, next=null, cur=null; for(i=0;i<TITRES.length;i++){ if(pts>=TITRES[i][0]){ prev=TITRES[i][0]; cur=TITRES[i]; } else { next=TITRES[i]; break; } }
+  $('pr-titre').textContent = cur ? cur[1] : 'Nouveau parrain';
+  $('pr-pts').textContent = pts + (pts>1?' points':' point');
+  var av=$('pr-av'), montre = cur || TITRES[0];
+  av.style.backgroundImage='url('+AV+montre[2]+'.png)'; av.className = cur ? 'av' : 'av gris';
+  av.title = cur ? 'Baron Samedi '+cur[1]+'' : 'Se d\u00e9bloque au titre de Guide (5 points)';
+  if(next){ $('pr-prochain').textContent = 'Prochain titre : '+next[1]+' \u00e0 '+next[0]+' points (encore '+(next[0]-pts)+')'; $('pr-barre').style.width = Math.round((pts-prev)/(next[0]-prev)*100)+'%'; }
+  else { $('pr-prochain').textContent = 'Tu es une L\u00e9gende de l\'\u00eele. Une bo\u00eete de th\u00e9 tous les 10 points.'; $('pr-barre').style.width='100%'; }
+  // lien
+  $('pr-lien').value = location.protocol+'//'+location.host+'/i/'+encodeURIComponent(P);
+  $('pr-copier').onclick = function(){ var c=$('pr-lien'); c.select(); try{ navigator.clipboard.writeText(c.value); }catch(e){ document.execCommand('copy'); } this.textContent='Copi\u00e9 !'; var b=this; setTimeout(function(){b.textContent='Copier';},2000); };
+  // fenetre des regles
+  var fond=$('pr-fond'); document.body.appendChild(fond); // hors du conteneur du jeu, pour etre centree
+  function caler(){ // centre la fenetre sur la colonne du jeu, pas sur l'ecran
+    var r=$('npi-parr').getBoundingClientRect(), cx=r.left+r.width/2, w=window.innerWidth, d=Math.round(2*cx-w);
+    fond.style.paddingLeft=Math.max(14, 14+d)+'px'; fond.style.paddingRight=Math.max(14, 14-d)+'px'; }
+  function ouvrir(e){ if(e) e.preventDefault(); caler(); fond.className='vu'; }
+  window.addEventListener('resize', function(){ if(fond.className==='vu') caler(); });
+  function fermer(){ fond.className=''; }
+  var liens=document.querySelectorAll('#npi-parr a[href="#regles"]'); for(i=0;i<liens.length;i++) liens[i].onclick=ouvrir;
+  $('pr-x').onclick=fermer; fond.onclick=function(e){ if(e.target===fond) fermer(); };
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') fermer(); });
+  // chemin
+  var W=1000,H=300, d='M 40 225 C 150 240, 170 130, 280 135 S 420 230, 520 200 S 640 70, 760 90 S 890 200, 945 120';
+  var ST=[[0,'D\u00e9part',0],[5,'Guide',1,'guide'],[10,'',2],[20,'\u00c9claireur',1,'eclaireur'],[30,'',2],[40,'',2],[50,'Esprit',1,'esprit'],[60,'',2],[70,'',2],[80,'',2],[90,'',2],[100,'L\u00e9gende',1,'legende']];
+  var NS='http://www.w3.org/2000/svg', svg=document.createElementNS(NS,'svg'); svg.setAttribute('viewBox','0 0 '+W+' '+H);
+  svg.innerHTML = '<defs><filter id="pr-gris"><feColorMatrix type="saturate" values="0"/></filter></defs><path d="M0 215 Q 250 185 500 210 T 1000 200 L1000 300 L0 300 Z" fill="#e3c98f" opacity=".7"/>'
+    + '<path id="pr-route" d="'+d+'" fill="none" stroke="#b89564" stroke-width="16" stroke-linecap="round" opacity=".55"/>'
+    + '<path d="'+d+'" fill="none" stroke="#fff6e2" stroke-width="3" stroke-dasharray="8 9" stroke-linecap="round"/>';
+  $('pr-chemin').appendChild(svg);
+  var route=svg.querySelector('#pr-route'), L=route.getTotalLength();
+  function pt(v){ return route.getPointAtLength(Math.min(1,v/100)*L); }
+  var g='';
+  ST.forEach(function(s,k){ var p=pt(s[0]), atteint = pts>=s[0];
+    if(s[2]===1){ var r=30;
+      g+='<clipPath id="pr-c'+k+'"><circle cx="'+p.x+'" cy="'+p.y+'" r="'+(r-3)+'"/></clipPath>'
+      +'<circle cx="'+p.x+'" cy="'+p.y+'" r="'+r+'" fill="#ebdbc2" stroke="'+(atteint?'#d9a441':'#b8a68a')+'" stroke-width="5"/>'
+      +'<image href="'+AV+s[3]+'.png" x="'+(p.x-r)+'" y="'+(p.y-r)+'" width="'+(2*r)+'" height="'+(2*r)+'" clip-path="url(#pr-c'+k+')"'+(atteint?'':' filter="url(#pr-gris)" opacity=".5"')+'/>'
+      +'<rect x="'+(p.x-20)+'" y="'+(p.y+r-8)+'" width="40" height="19" rx="9" fill="'+(atteint?'#d9a441':'#efe3cc')+'" stroke="#6f4e2c" stroke-width="1.5"/>'
+      +'<text x="'+p.x+'" y="'+(p.y+r+6)+'" text-anchor="middle" font-size="13" font-weight="bold" fill="'+(atteint?'#fff':'#9a8466')+'">'+s[0]+'</text>'
+      +'<text x="'+p.x+'" y="'+(p.y+r+31)+'" text-anchor="middle" font-size="20" font-weight="bold" fill="#5a3c1e">'+ech(s[1])+'</text>'; }
+    else if(s[2]===2){ g+='<circle cx="'+p.x+'" cy="'+p.y+'" r="12" fill="'+(atteint?'#6f9a3e':'#fffaf0')+'" stroke="#6f4e2c" stroke-width="2"/>'
+      +'<text x="'+p.x+'" y="'+(p.y-19)+'" text-anchor="middle" font-size="17" fill="#7a5a3a">'+s[0]+'</text>'; }
+    else { g+='<circle cx="'+p.x+'" cy="'+p.y+'" r="12" fill="#6f4e2c"><title>D\u00e9part</title></circle>'; }
+  });
+  var q=pt(pts); g+='<g><circle cx="'+q.x+'" cy="'+(q.y-44)+'" r="19" fill="#c0263a" stroke="#fff" stroke-width="3"/><path d="M '+(q.x-7)+' '+(q.y-30)+' L '+q.x+' '+(q.y-12)+' L '+(q.x+7)+' '+(q.y-30)+' Z" fill="#c0263a"/>'
+    +'<text x="'+q.x+'" y="'+(q.y-38)+'" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">'+pts+'</text></g>';
+  svg.insertAdjacentHTML('beforeend', g);
+  // filleuls
+  var F=E.filleuls||[], h='';
+  F.forEach(function(f){
+    var et='';
+    for(var j=0;j<4;j++) et+='<span class="tip '+(f.etape>j?'ok':'')+'" tabindex="0" data-tip="'+ech(TIP[j])+'">'+NOMS[j]+'</span>';
+    var tags=(f.hors_plafond?'<span class="tag tip" tabindex="0" data-tip="Tu as d\u00e9j\u00e0 5 nouveaux filleuls ce mois-ci : celui-ci re\u00e7oit ses r\u00e9compenses, mais ne te rapporte rien.">au-del\u00e0 des 5 du mois</span>':'');
+    var suite = f.etape<4 ? 'Prochaine \u00e9tape : '+NOMS[f.etape]+' ('+COND[f.etape]+')' : 'Toutes les \u00e9tapes sont franchies !';
+    h+='<div class="fil"><div><b>'+ech(f.pseudo)+'</b>'+tags+'<div class="etapes">'+et+'</div><div class="petit" style="margin-top:3px">'+ech(suite)+'</div></div>'
+      +'<div class="petit" style="text-align:right">niveau '+f.niveau+' \u00b7 '+f.jours+' journ\u00e9e'+(f.jours>1?'s':'')+'<br/><b>'+f.points+' pt'+(f.points>1?'s':'')+'</b> \u00b7 depuis le '+ech(f.depuis.split('-').reverse().join('/'))+'</div></div>';
+  });
+  $('pr-filleuls').innerHTML = h || '<div class="vide">Pas encore de filleul. Partage ton lien !</div>';
+  if(E.parrain){
+    var ep=E.parrain.etape||0, ch='', k;
+    $('pr-parrain-bloc').style.display='block'; $('pr-role-f').style.display='block'; $('pr-role-p').style.display='block';
+    $('pr-par-nom').textContent = E.parrain.pseudo;
+    for(k=0;k<4;k++) ch+='<span class="tip '+(ep>k?'ok':'')+'" tabindex="0" data-tip="'+ech(NOMS[k]+' : '+COND[k]+'. Tu re\u00e7ois '+GF[k]+(k?', ton parrain aussi':'')+'.')+'">'+NOMS[k]+'</span>';
+    var suite = ep<4 ? 'Prochaine \u00e9tape : <b>'+NOMS[ep]+'</b> ('+COND[ep]+'). Tu recevras '+GF[ep]+'.' : 'Tu as franchi toutes les \u00e9tapes. Merci d\'\u00eatre rest\u00e9 sur l\'\u00eele !';
+    var h2 = '<div><b>'+ech(E.parrain.pseudo)+'</b> t\'a invit\u00e9 sur l\'\u00eele. \u00c0 chaque \u00e9tape que tu franchis, tu re\u00e7ois une r\u00e9compense, et ton parrain aussi.</div>'
+      + '<div class="etapes" style="margin:8px 0 6px">'+ch+'</div><div>'+suite+'</div>'
+      + '<div class="petit" style="margin-top:3px">Aujourd\'hui : niveau '+(E.parrain.niveau||0)+', '+(E.parrain.jours||0)+' journ\u00e9e'+((E.parrain.jours||0)>1?'s':'')+' valid\u00e9e'+((E.parrain.jours||0)>1?'s':'')+' sur la <a href="/jeu/presence.html"><b>montagne de la fid\u00e9lit\u00e9</b></a>.</div>';
+    $('pr-parrain').innerHTML = h2;
+  }
+  var G=E.gains||[];
+  $('pr-gains').innerHTML = G.length ? '<table>'+G.map(function(x){return '<tr><td style="white-space:nowrap">'+ech(x.quand.split(' ')[0].split('-').reverse().join('/'))+'</td><td>'+ech(x.quoi)+'</td></tr>';}).join('')+'</table>' : '<div class="vide">Rien pour l\'instant.</div>';
+})();
+</script>
+{{end}}

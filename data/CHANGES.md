@@ -643,4 +643,13 @@ que les news ne chiffrent pas :
 - **Page News** du remake (`news.yaml`, nos textes) et pastille « Nouveau » du menu.
 
 Pas repris : anti venin et morsure venimeuse, meute et blessures persistantes du sanglier furieux, gains de PA des bêtes furieuses,
-nouvelle image de la plaque en tôle, icône de « Ramasser ce qui traîne », page Parrainage (et rien de ce qui touche au mécénat).
+nouvelle image de la plaque en tôle, icône de « Ramasser ce qui traîne ».
+
+### Parrainage (`parrainage.html`, version 1.1)
+
+Page relevée le 30/12/2026 : style, balisage, script et textes du rétro. `retro` : les quatre étapes, leurs récompenses et leurs
+points, les titres à 5, 20, 50 et 100 points, la boîte de thé tous les 10 points, 5 nouveaux filleuls par mois, pas de troc entre
+parrain et filleul pendant 14 jours. `guess` : une étape demande les précédentes ; l'« artefact rare » est la boussole électronique,
+que la montagne nomme ainsi ; un filleul au-delà des 5 du mois ne rapporte rien, même plus tard. Écarts voulus : le lien ne remplace
+pas le code d'invitation, pas de confirmation du courriel, pas d'avatars à choisir, pas d'« objet exclusif » au titre d'Esprit (non
+dévoilé), pas de vérification de la machine, et rien du tableau lié au mécénat en argent réel.

@@ -1,4 +1,11 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 2
+  title: "Version 1.1 : le parrainage"
+  date: 30/12/2026
+  paragraphs:
+    - "Le menu a une nouvelle page, Parrainage. Elle donne votre lien, à envoyer à vos amis ; ils ont toujours besoin d'un code d'invitation pour s'inscrire."
+    - "Votre filleul franchit quatre étapes, selon son niveau et ses journées sur la montagne. Chacune lui rapporte une récompense et vous donne des points."
+    - "Les points donnent une boîte de thé tous les 10 points et quatre titres. Deux d'entre eux offrent une arme introuvable ailleurs."
 - id: 1
   title: Version 1.0
   date: 30/12/2026

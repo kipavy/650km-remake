@@ -6,6 +6,7 @@ import (
 	"errors"
 	"html/template"
 	"io/fs"
+	"log"
 	"net/http"
 	"path"
 	"slices"
@@ -112,6 +113,7 @@ type publicData struct {
 	Erreur, Info      string
 	Login, Invitation string
 	Objet             string
+	Parrain           string // login of the referral link (parrainage.go)
 }
 
 func (s *server) publicData() (publicData, error) {
@@ -172,7 +174,7 @@ func (s *server) staticPage(name string) http.HandlerFunc {
 }
 
 func (s *server) inscriptionForm(w http.ResponseWriter, r *http.Request) {
-	s.renderPublic(w, "inscription", nil)
+	s.renderPublic(w, "inscription", func(d *publicData) { d.Parrain = referrerOf(r) })
 }
 
 var registerErrors = []struct {
@@ -203,9 +205,10 @@ func (s *server) inscriptionSubmit(w http.ResponseWriter, r *http.Request) {
 	pass := r.PostFormValue("joueur.password")
 	invite := strings.ToUpper(strings.TrimSpace(r.PostFormValue("invitation")))
 	objet := r.PostFormValue("objet")
+	parrain := referrerOf(r)
 	fail := func(msg string) {
 		s.renderPublic(w, "inscription", func(d *publicData) {
-			d.Erreur, d.Login, d.Invitation, d.Objet = msg, login, invite, objet
+			d.Erreur, d.Login, d.Invitation, d.Objet, d.Parrain = msg, login, invite, objet, parrain
 		})
 	}
 	switch {
@@ -221,7 +224,8 @@ func (s *server) inscriptionSubmit(w http.ResponseWriter, r *http.Request) {
 		fail("Choisissez un objet de départ.")
 		return
 	}
-	if _, err := s.st.Register(login, pass, invite, choice.item); err != nil {
+	uid, err := s.st.Register(login, pass, invite, choice.item)
+	if err != nil {
 		for _, e := range registerErrors {
 			if errors.Is(err, e.err) {
 				fail(e.msg)
@@ -230,6 +234,12 @@ func (s *server) inscriptionSubmit(w http.ResponseWriter, r *http.Request) {
 		}
 		s.serverError(w, err)
 		return
+	}
+	if parrain != "" {
+		if _, err := s.st.SetReferrer(uid, parrain); err != nil { // the account exists: a lost referrer is no reason to fail
+			log.Printf("parrainage: %v", err)
+		}
+		http.SetCookie(w, referrerCookie(r, "", -1))
 	}
 	http.Redirect(w, r, "/public/accueil.html?inscrit=1", http.StatusFound)
 }

@@ -5,6 +5,7 @@ import (
 	"encoding/base64"
 	"encoding/binary"
 	"encoding/json"
+	"errors"
 	"fmt"
 	"log"
 	"math"
@@ -17,6 +18,7 @@ import (
 
 	"km650/internal/content"
 	"km650/internal/game"
+	"km650/internal/store"
 )
 
 const (
@@ -453,6 +455,12 @@ func (s *server) objectiveText(o content.Objective) string {
 // ---- handlers ----
 
 func (s *server) jouer(w http.ResponseWriter, r *http.Request) {
+	if uid, ok := currentUser(r); ok { // the rewards of the parrainage arrive with the page
+		if _, err := s.payReferrals(uid); err != nil && !errors.Is(err, store.ErrNoPlayer) {
+			s.serverError(w, err)
+			return
+		}
+	}
 	st, lines, ok := s.load(w, r, func(uid int64) { s.nouveau(w, r, uid) }, true)
 	if !ok {
 		return
