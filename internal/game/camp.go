@@ -190,6 +190,7 @@ func build(s *State, c *content.Content, item string, res *Result) error {
 		return err
 	}
 	s.Inventory[item] = 1
+	setSolidity(s, c, item, "")
 	res.Found = map[string]int{item: 1}
 	res.Messages = append(res.Messages, "Vous avez fabriqué 1 "+strings.ToLower(Name(c, item)))
 	return nil
@@ -228,6 +229,7 @@ func evolve(s *State, c *content.Content, item string, res *Result) error {
 	delete(s.Inventory, item)
 	delete(s.Wear, item)
 	s.Inventory[next] = 1
+	setSolidity(s, c, next, item)
 	res.Found = map[string]int{next: 1}
 	// guess: the retro text of an evolution is not captured; the one of a construction (« Vous avez fabriqué 1 hamac »)
 	res.Messages = append(res.Messages, "Vous avez fabriqué 1 "+strings.ToLower(Name(c, next)))

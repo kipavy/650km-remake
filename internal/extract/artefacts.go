@@ -88,7 +88,10 @@ func helpArtefacts() map[string]helpArtefact {
 		"castor_aux_longues_dents": {"Castor aux longues dents", "Castor_aux_longues_dents.gif", "ressource", "Ce castor vous permet de récupérer entre 25 et 50 unités de bois, grâce à une action spéciale qui ne coûte que 2% d'énergie.",
 			content.ItemUse{Action: "ramassage_de_bois", DurationHours: hoursPerDay}},
 		"souvenir_du_printemps": {"Souvenir du printemps", "Souvenir_du_printemps.gif", "ressource", "A utiliser pour se souvenir du bon vieux printemps.",
-			content.ItemUse{GatherAll: 3, DurationHours: 2}}, // two hours: the « bénédictions » of the spring quest (guess)
+			content.ItemUse{GatherAll: 2, DurationHours: 2}}, // « multipliées par 3 pendant 2 heures » (forum:47981) ; the wiki says +300 %
+		"hirondelle_blessee": {"Hirondelle blessée", "93159142.gif", questCategory, "Une hirondelle trouvée dans la grotte, il semblerait qu'il y ait un mot attaché à sa patte.", content.ItemUse{}},
+		"nid_douillet":       {"Nid douillet", "34907167.gif", questCategory, "Un joli nid pour accueillir et protéger votre hirondelle.", content.ItemUse{}},
+		"nid_d_hirondelle":   {"Nid d'hirondelle", "34907167.gif", questCategory, "Un nid vide laissé par l'hirondelle que vous avez protégé lors de l'évènement du printemps.", content.ItemUse{}},
 		"poisson_d_avril": {"Poisson d'avril", "Poisson_d'avril.gif", "ressource", "Une grosse roche brillante en forme de poisson, elle semble contenir quelque chose...",
 			content.ItemUse{GiveOne: map[string]int{"citrine": 100, "corindon": 100, "cuivre": 100, "fer": 100, "gres": 100, "houille": 100, "lapis_lazuli": 100, "magnetite": 100,
 				"obsidienne": 100, "opale": 100, "plomb": 100, "quartz": 100, "zinc": 100, "argile": 100, "sable_a_vert": 100}}},
@@ -132,6 +135,9 @@ func addHelpArtefacts(items map[string]content.Item, res []content.Resource) {
 		it := content.Item{ID: id, Name: a.name, Image: a.image, Category: artefact, Subcategory: a.sub, Description: a.desc, Use: &u, Source: "forum"}
 		if id == "chariot_vide" || id == "cle_magique" || id == "cube_philosophal" { // owned, not used by themselves
 			it.Use = nil
+		}
+		if a.sub == questCategory {
+			it.Category, it.Subcategory, it.Use = questCategory, "", nil
 		}
 		items[id] = it
 	}

@@ -1,0 +1,61 @@
+id: quete_du_printemps
+name: L'hirondelle fait le printemps
+page: Quête du Printemps
+from: 03-20
+until: 03-31
+leaves:
+  hirondelle_blessee: ""
+  nid_douillet: nid_d_hirondelle
+steps:
+  - id: piaillements
+    where:
+      terrains:
+        - grotte
+        - grotte_humide
+    action:
+      name: Trouver l'origine des piaillements
+      image: Piaillements.gif
+      retro_id: 4037
+      retro_id_source: guess
+    energy: 5
+    gives:
+      hirondelle_blessee: 1
+    text: 'Il semblerait qu''il y ait un mot attaché à sa patte : « Si quelqu''un trouve cette lettre, c''est que la migration s''est mal passée. Cette hirondelle est un esprit du printemps, et elle doit absolument terminer sa migration. Qui que vous soyez veillez sur elle le temps qu''elle reprenne des forces. »'
+    source: forum
+  - id: nid
+    where:
+      camp: true
+    action:
+      name: Construire un nid douillet (-50 bois, -50 feuilles)
+      image: 34907167.gif
+      retro_id: 4038
+      retro_id_source: guess
+    consumes:
+      bois: 50
+      feuille: 50
+      hirondelle_blessee: 1
+    gives:
+      nid_douillet: 1
+    text: Un joli nid pour accueillir et protéger votre hirondelle.
+    source: forum
+  - id: offrande
+    where:
+      camp: true
+    action:
+      name: Faire une offrande au printemps
+      image: 86715964.gif
+      retro_id: 4039
+      retro_id_source: guess
+    needs:
+      nid_douillet: 1
+    consumes:
+      bourrache: 20
+      lierre_terrestre: 20
+      myrte: 20
+      quintefeuille: 20
+      saponaire: 20
+    forever: true
+    bless: souvenir_du_printemps
+    text: 'Vous êtes à présent béni par le printemps : vos récoltes sont triplées pendant 2 heures.'
+    source: forum
+source: forum

@@ -3,6 +3,17 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.8.0
+
+- **L'hirondelle fait le printemps** : la quête du 20 au 31 mars est de retour. Soignez l'hirondelle, bâtissez son nid, et ses
+  bénédictions tripleront vos récoltes.
+- **Poisson d'avril** : il s'attrape sur les côtes du 1er au 5 avril, au lieu d'être vendu en boutique.
+- **Solidité du campement** : Bivouac, Construction, Architecture et Logistique renforcent vos prochaines constructions.
+- **Maîtrise de la nature** aide enfin les maîtrises du feu, de la terre et de l'eau.
+- **Correction** : le souvenir du printemps triple les récoltes, il ne les quadruple plus.
+
+Estimé, faute de relevé : les matériaux du nid et le dosage de ces aptitudes.
+
 ## v1.7.0
 
 - **Neuf événements de plus** : vêtements en tissu à moitié prix, pêche triplée, marée haute, pêche miraculeuse, objets rares à

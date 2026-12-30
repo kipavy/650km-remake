@@ -1,4 +1,11 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 9
+  title: "Version 1.8 : des saisons et des maisons"
+  date: 30/12/2026
+  paragraphs:
+    - "Tendez l'oreille dans les grottes à la fin du mois de mars : une hirondelle aura besoin de vous. Début avril, un drôle de poisson passera près des côtes."
+    - "Les aptitudes Bivouac, Construction, Architecture et Logistique rendent vos prochaines constructions plus solides."
+    - "Maîtrise de la nature aide enfin les maîtrises du feu, de la terre et de l'eau."
 - id: 8
   title: "Version 1.7 : ça bouge le week-end"
   date: 30/12/2026

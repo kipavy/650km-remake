@@ -685,6 +685,17 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### Le printemps et la solidité du camp (version 1.8)
+
+- **L'hirondelle fait le printemps** (`forum` 30237) : du 20 au 31 mars, l'hirondelle des grottes, son nid au campement, et une
+  offrande de plantes qui triple les récoltes pendant 2 heures, autant de fois qu'on veut. Matériaux du nid : `guess`.
+- **Poisson d'avril** (`forum` 30237, 45440, 51037) : à attraper sur les côtes du 1er au 5 avril. Il n'est plus vendu en boutique. Une
+  prise par jour : `guess`.
+- **Souvenir du printemps** : récoltes triplées pendant 2 heures (`forum` 47981), et non quadruplées.
+- **Bivouac, Construction, Architecture, Logistique** (`forum` 42408) : solidité en plus pour les constructions à venir, +1 % par point
+  (`guess`). Aucune source ne montre d'usure du campement dans la V2.
+- **Maîtrise de la nature** aide enfin les trois autres maîtrises (`retro`) ; dosage `guess`.
+
 ### Événements complétés et cadeaux de saison (version 1.7)
 
 - Neuf événements du `wiki` manquaient : week-end de folie, petits niveaux (vêtements en tissu à moitié prix ; frondes, sagaies et

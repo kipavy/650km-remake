@@ -1,0 +1,26 @@
+id: poisson_d_avril
+name: Le retour du poisson d'avril
+page: ""
+from: 04-01
+until: 04-05
+steps:
+  - id: chasser
+    where:
+      terrains:
+        - plage
+        - ilot
+        - lagon
+        - barriere_de_corail
+    action:
+      name: Attraper le poisson d'avril
+      image: Poisson_d'avril.gif
+      retro_id: 4035
+      retro_id_source: guess
+    energy: 5
+    gives:
+      poisson_d_avril: 1
+    daily: true
+    forever: true
+    text: Une grosse roche brillante en forme de poisson, elle semble contenir quelque chose...
+    source: forum
+source: forum

@@ -108,16 +108,7 @@
   from: "03-20"
   until: "03-31"
   source: guess
-  note: "Objet d'événement (wiki), sans prix connu. Vendu pendant les dates de la quête du printemps 2009 : guess."
-- id: poisson_d_avril
-  name: "Poisson d'avril"
-  section: Artefacts
-  price: 300
-  items: {poisson_d_avril: 1}
-  from: "04-01"
-  until: "04-07"
-  source: guess
-  note: "Objet d'événement (wiki), sans prix connu : guess."
+  note: "Prix inconnu. S'achetait à la boutique (forum 47981). Dates de la quête du printemps : guess."
 - id: valise_d_habits_du_survivant
   name: Valise d'habits du survivant
   section: Packs d'équipements

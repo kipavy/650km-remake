@@ -463,7 +463,7 @@ func (s *server) campement(w http.ResponseWriter, r *http.Request) {
 	for _, id := range ids {
 		it := c.Items[id]
 		e := campElement{ID: it.BuildID, Name: strings.ToLower(s.name(id)), Image: s.image(id), Desc: campDescriptions[id]}
-		e.Solidity = it.Durability
+		e.Solidity = game.CampSolidity(&st, c, id)
 		// guess: the evolution is shown only when the wiki conditions of the next level are met (the retro shows it
 		// for level 1 → 2, which has none)
 		if next := game.Evolvable(&st, c, id); next != "" {

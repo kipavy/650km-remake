@@ -544,11 +544,7 @@ func (c *Content) Validate() error {
 			v.add("shop.yaml", id, "price %d must be at least 1", e.Price)
 		}
 		if e.From != "" || e.Until != "" {
-			_, err1 := time.Parse("01-02", e.From)
-			_, err2 := time.Parse("01-02", e.Until)
-			if err1 != nil || err2 != nil || e.From > e.Until {
-				v.add("shop.yaml", id, "season %q to %q, want month-day", e.From, e.Until)
-			}
+			v.season("shop.yaml", id, e.From, e.Until)
 		}
 		if len(e.Items) == 0 {
 			v.add("shop.yaml", id, "items must not be empty")
@@ -565,4 +561,13 @@ func (c *Content) Validate() error {
 
 	v.validateWorld()
 	return errors.Join(v.errs...)
+}
+
+// season checks a yearly period « 03-20 » to « 03-31 ».
+func (v *validator) season(file, id, from, until string) {
+	_, err1 := time.Parse("01-02", from)
+	_, err2 := time.Parse("01-02", until)
+	if err1 != nil || err2 != nil || from > until {
+		v.add(file, id, "season %q to %q, want month-day", from, until)
+	}
 }

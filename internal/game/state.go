@@ -66,9 +66,10 @@ type State struct {
 	Referral   *Referral `json:",omitempty"` // rewards of parrainage.html (referral.go)
 	NewsSeen   int       `json:",omitempty"` // id of the last news read (accueil.html)
 
-	CartLoaded  bool                 `json:",omitempty"` // the camp is on the cart (rare.go)
-	CloverLevel int                  `json:",omitempty"` // level whose objectives a trèfle reduced
-	Tools       map[string]time.Time `json:",omitempty"` // end of the tools in use
+	CampSolidity map[string]int       `json:",omitempty"` // solidity of the elements built with aptitudes (solidity.go)
+	CartLoaded   bool                 `json:",omitempty"` // the camp is on the cart (rare.go)
+	CloverLevel  int                  `json:",omitempty"` // level whose objectives a trèfle reduced
+	Tools        map[string]time.Time `json:",omitempty"` // end of the tools in use
 
 	FireUntil time.Time `json:",omitzero"` // end of the camp fire (fire.go)
 

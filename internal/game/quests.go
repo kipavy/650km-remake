@@ -4,6 +4,7 @@ package game
 
 import (
 	"fmt"
+	"slices"
 	"strings"
 	"time"
 
@@ -58,8 +59,12 @@ func questWants(s *State, c *content.Content, cfg config.Config, id, item string
 
 // advanceQuests, in Advance (through advanceRuin): every quest open to the player and not started is put on its first
 // step; a repeatable quest done starts over.
-func advanceQuests(s *State, c *content.Content, cfg config.Config) {
+func advanceQuests(s *State, c *content.Content, cfg config.Config, now time.Time) {
 	for _, q := range c.Quests.List {
+		if q.From != "" {
+			seasonQuest(s, q, cfg, now)
+			continue
+		}
 		if p, started := s.Quests[q.ID]; started && (p.Step != "" || p.Done) {
 			continue
 		}
@@ -89,6 +94,9 @@ func questStep(s *State, cfg config.Config, q content.Quest) (int, bool) {
 		return 0, false // temporary quests wait for an admin window (none in this plan)
 	}
 	p, started := s.Quests[q.ID]
+	if q.From != "" && !started {
+		return 0, false // opened by advanceQuests at its season
+	}
 	if cfg.World.Quests.QuestClosed(q.ID) && questNotBegun(q, p) {
 		return 0, false
 	}
@@ -151,6 +159,10 @@ func questWhere(s *State, c *content.Content, w content.QuestWhere) bool {
 	case w.Cell != "" && content.CellLabel(s.Pos.Row, s.Pos.Col) != w.Cell:
 		return false
 	}
+	if len(w.Terrains) > 0 {
+		t, ok := playerTerrain(s, c, s.Pos)
+		return ok && slices.Contains(w.Terrains, t.ID)
+	}
 	if w.Terrain != "" {
 		t, ok := playerTerrain(s, c, s.Pos)
 		return ok && t.ID == w.Terrain
@@ -180,6 +192,9 @@ func questActions(s *State, c *content.Content, cfg config.Config, now time.Time
 				continue
 			}
 			if st.Daily && questProgress(s, q).Day == today {
+				continue
+			}
+			if st.Bless != "" && buffActive(s, st.Bless) {
 				continue
 			}
 			out = append(out, content.Action{ID: content.QuestActionID(q.ID, st.ID), Name: st.Action.Name, Kind: "quest_step",
@@ -231,6 +246,9 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 		return refuse("Vous n'avez pas assez d'énergie.")
 	case s.AP < st.APCost:
 		return refuse("Il vous faut %d points d'aventure.", st.APCost)
+	}
+	if st.Bless != "" && buffActive(s, st.Bless) {
+		return refuse("La bénédiction du printemps est encore sur vous.")
 	}
 	if st.Fire && !FireLit(s, now) {
 		return refuse("Il faut d'abord allumer un feu dans votre campement.")
@@ -284,11 +302,18 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 	if s.Vitals[content.Sante] == 0 && !s.InComa {
 		enterComa(s, cfg, now)
 	}
+	if st.Bless != "" {
+		addBuff(s, cfg, st.Bless, c.Items[st.Bless].Use, now)
+	}
 	if reopened { // the current step goes on
 		return nil
 	}
 	p.Count++
 	p.Day = today
+	if st.Forever {
+		setQuest(s, q.ID, p)
+		return nil
+	}
 	if (st.Repeat == 0 || p.Count >= st.Repeat) && ownsAll(s, st.RepeatUntil) {
 		if !questTurn(s, c, r, st, res) {
 			delete(s.Quests, q.ID) // back to the first step

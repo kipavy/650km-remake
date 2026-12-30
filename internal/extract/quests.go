@@ -59,10 +59,10 @@ func extractQuests(dir string, b *Bundle, log *Log) error {
 		if err := dec.Decode(&q); err != nil {
 			return fmt.Errorf("%s: %w", name, err)
 		}
-		if want := strings.TrimSuffix(strings.TrimPrefix(name, "quests/"), ".yaml"); q.ID != want || q.ID != ID(q.Page) {
+		if want := strings.TrimSuffix(strings.TrimPrefix(name, "quests/"), ".yaml"); q.ID != want || (q.ID != ID(q.Page) && (q.Page != "" || q.Source != "forum")) {
 			return fmt.Errorf("%s: id %q, want the file name and the id of the page %q", name, q.ID, q.Page)
 		}
-		if _, err := readPage(dir, q.Page); err != nil {
+		if _, err := readPage(dir, q.Page); err != nil && q.Page != "" {
 			return fmt.Errorf("%s: wiki page: %w", name, err)
 		}
 		for i := range q.Steps {

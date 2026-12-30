@@ -3211,6 +3211,15 @@
   book_level: 0
   defense: 15
   source: wiki
+- id: hirondelle_blessee
+  name: Hirondelle blessée
+  image: 93159142.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  description: Une hirondelle trouvée dans la grotte, il semblerait qu'il y ait un mot attaché à sa patte.
+  source: forum
 - id: huile_de_soins_forte
   name: Huile de soins forte
   image: Huile_de_soins_forte.gif
@@ -4689,6 +4698,24 @@
   evolves_source: wiki
   camp_base: true
   security: 10
+- id: nid_d_hirondelle
+  name: Nid d'hirondelle
+  image: 34907167.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  description: Un nid vide laissé par l'hirondelle que vous avez protégé lors de l'évènement du printemps.
+  source: forum
+- id: nid_douillet
+  name: Nid douillet
+  image: 34907167.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  description: Un joli nid pour accueillir et protéger votre hirondelle.
+  source: forum
 - id: ocarina_de_l_elu
   name: Ocarina de l'élu
   image: Ocarina_de_l'elu.gif
@@ -6160,7 +6187,7 @@
   book_level: 0
   use:
     duration_hours: 2
-    gather_all: 3
+    gather_all: 2
   description: A utiliser pour se souvenir du bon vieux printemps.
   source: forum
 - id: squelette_d_animal

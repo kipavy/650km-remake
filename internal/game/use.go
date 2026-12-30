@@ -136,12 +136,7 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 		res.Messages = append(res.Messages, applyCure(s, c, cfg, u, n, now))
 	}
 	if hasBuff {
-		mult := cfg.TimeMultiplier
-		if mult <= 0 {
-			mult = 1
-		}
-		g := cloneMap(u.Gather)
-		s.Buffs = append(s.Buffs, Buff{Item: item, Gather: g, Boost: u.Boost, VitalAction: u.VitalAction, Night: u.Night, MoveEnergy: u.MoveEnergy, Hourly: u.Hourly, GatherAll: u.GatherAll, Until: now.Add(time.Duration(float64(u.DurationHours) * float64(time.Hour) / mult))})
+		addBuff(s, cfg, item, u, now)
 		res.Messages = append(res.Messages, "Son effet est actif.")
 	}
 	return nil

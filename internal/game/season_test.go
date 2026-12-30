@@ -132,8 +132,8 @@ func TestSeasonGifts(t *testing.T) {
 	}
 	plain, _ := gatherQuantity(&s, c, cfg, NewRNG(3), c.Actions["ramasser_des_feuilles"], noon)
 	use("souvenir_du_printemps", 1)
-	if q, _ := gatherQuantity(&s, c, cfg, NewRNG(3), c.Actions["ramasser_des_feuilles"], noon); q != 4*plain {
-		t.Errorf("souvenir du printemps: %d, want 4 x %d", q, plain)
+	if q, _ := gatherQuantity(&s, c, cfg, NewRNG(3), c.Actions["ramasser_des_feuilles"], noon); q != 3*plain {
+		t.Errorf("souvenir du printemps: %d, want 3 x %d", q, plain)
 	}
 
 	// 4 hours of gifts, against the same player without it
@@ -167,5 +167,87 @@ func TestShopSeason(t *testing.T) {
 		if _, err := Buy(&s, c, cfg, "cadeau_de_la_saint_valentin", 1, tc.at); (err == nil) != tc.ok {
 			t.Errorf("%s: %v", tc.at.Format("02/01 15:04"), err)
 		}
+	}
+}
+
+// forum:30237: the spring quest, from 20 to 31 March, and its blessing as often as wanted.
+func TestSpringQuest(t *testing.T) {
+	c, cfg := loadReal(t), quietCfg()
+	at := paris(2027, 3, 25, 12, 0)
+	s := NewState(c, cfg, shaolanAt("B7"), at) // grotte
+	s.Pos = shaolanAt("B7")
+	camp := shaolanAt("B4")
+	s.Camp = &camp
+	step := func(id string) error {
+		s.Vitals[content.Energie] = 100
+		_, err := Do(&s, c, cfg, NewRNG(1), Input{Action: content.QuestActionID("quete_du_printemps", id)}, at)
+		return err
+	}
+	early := clone(s)
+	early.LastDay = ""
+	if hasAction(Available(&early, c, cfg, at), content.QuestActionID("quete_du_printemps", "piaillements")) {
+		t.Error("listed before the clock opened the quest")
+	}
+	if err := step("piaillements"); err != nil || s.Inventory["hirondelle_blessee"] != 1 {
+		t.Fatalf("grotte: %v", err)
+	}
+	s.Pos = camp
+	for _, id := range []string{"bois", "feuille", "myrte", "bourrache", "lierre_terrestre", "quintefeuille", "saponaire"} {
+		s.Inventory[id] = 50
+	}
+	if err := step("nid"); err != nil || s.Inventory["nid_douillet"] != 1 || s.Inventory["hirondelle_blessee"] != 0 {
+		t.Fatalf("nid: %v", err)
+	}
+	if err := step("offrande"); err != nil || s.Inventory["myrte"] != 30 || !buffActive(&s, "souvenir_du_printemps") {
+		t.Fatalf("offrande: %v", err)
+	}
+	if step("offrande") == nil {
+		t.Error("two blessings at once")
+	}
+	at = at.Add(121 * time.Minute)
+	if err := step("offrande"); err != nil {
+		t.Errorf("second offering, two hours later: %v", err)
+	}
+	at = paris(2027, 4, 1, 0, 5)
+	Advance(&s, c, cfg, at)
+	if _, on := s.Quests["quete_du_printemps"]; on || s.Inventory["nid_d_hirondelle"] != 1 || s.Inventory["nid_douillet"] != 0 {
+		t.Errorf("after the season: %v %v", s.Quests, s.Inventory["nid_d_hirondelle"])
+	}
+}
+
+// forum:30237 and 51037: one poisson a day on the coast, the first days of April.
+func TestAprilFish(t *testing.T) {
+	c, cfg := loadReal(t), quietCfg()
+	id := content.QuestActionID("poisson_d_avril", "chasser")
+	try := func(s *State, at time.Time) error {
+		s.InComa = false
+		for _, v := range allVitals {
+			s.Vitals[v] = 100
+		}
+		_, err := Do(s, c, cfg, NewRNG(1), Input{Action: id}, at)
+		return err
+	}
+	var beachPos Pos
+	for r := range 9 {
+		for col := range 9 {
+			if tid, _ := c.CellTerrain("shaolan", r, col); tid == "plage" {
+				beachPos = Pos{Island: "shaolan", Row: r, Col: col}
+			}
+		}
+	}
+	at := paris(2027, 4, 1, 10, 0)
+	s := NewState(c, cfg, beachPos, at)
+	s.Pos = beachPos
+	if err := try(&s, at); err != nil || s.Inventory["poisson_d_avril"] != 1 {
+		t.Fatalf("1 April: %v", err)
+	}
+	if try(&s, at.Add(time.Hour)) == nil {
+		t.Error("two on the same day")
+	}
+	if err := try(&s, at.AddDate(0, 0, 1)); err != nil {
+		t.Errorf("2 April: %v", err)
+	}
+	if try(&s, at.AddDate(0, 0, 5)) == nil {
+		t.Error("still there on 6 April")
 	}
 }

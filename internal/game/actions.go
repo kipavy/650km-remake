@@ -66,6 +66,7 @@ func clone(s State) State {
 	out.Disease = cloneDisease(s.Disease)
 	out.Kills = cloneMap(s.Kills)
 	out.Wear = cloneMap(s.Wear)
+	out.CampSolidity = maps.Clone(s.CampSolidity)
 	out.Tools = maps.Clone(s.Tools)
 	out.BookCells = cloneMap(s.BookCells)
 	out.Islands = slices.Clone(s.Islands)

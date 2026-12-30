@@ -1,0 +1,17 @@
+# Événement du 1er avril (forum:30237, 45440 ; en 2010 jusqu'au lundi 5, forum:51037) : une action sur les plages, îlots, lagons et
+# barrières de corail. guess : le nom de l'action, son énergie, une prise par jour.
+id: poisson_d_avril
+name: Le retour du poisson d'avril
+source: forum
+from: "04-01"
+until: "04-05"
+steps:
+  - id: chasser
+    where: {terrains: [plage, ilot, lagon, barriere_de_corail]}
+    action: {name: Attraper le poisson d'avril, image: "Poisson_d'avril.gif"}
+    energy: 5
+    gives: {poisson_d_avril: 1}
+    daily: true
+    forever: true
+    text: "Une grosse roche brillante en forme de poisson, elle semble contenir quelque chose..."
+    source: forum

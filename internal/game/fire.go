@@ -18,7 +18,7 @@ import (
 // guesses that fit those readings.
 const (
 	fireBaseHours     = 10 // per level of the protège feu
-	fireHoursPerPoint = 1  // per point of Maîtrise du feu, and of Symbiose
+	fireHoursPerPoint = 1  // per point of Maîtrise du feu, Maîtrise de la nature and Symbiose
 	fireResistance    = 2  // wiki: « Résistance aux maladies : +2 % »; shown only, the V2 has no night disease
 	secretFishery     = "secret_du_pecheur"
 	fishFarm          = "pecher_des_poissons_d_elevage"
@@ -89,7 +89,7 @@ func doFire(s *State, c *content.Content, cfg config.Config, act content.Action,
 		}
 	}
 	s.Vitals[content.Energie] -= act.Energy
-	feedFire(s, cfg, float64(fireBaseHours*firepitLevel(s, c)+fireHoursPerPoint*(Aptitude(s, "maitrise_du_feu")+Aptitude(s, "symbiose"))), now)
+	feedFire(s, cfg, float64(fireBaseHours*firepitLevel(s, c)+fireHoursPerPoint*(Aptitude(s, "maitrise_du_feu")+Aptitude(s, "maitrise_de_la_nature")+Aptitude(s, "symbiose"))), now)
 	res.Messages = append(res.Messages, fmt.Sprintf("Votre feu de camp brûlera encore %d heures.", FireHours(s, cfg, now)))
 	return nil
 }

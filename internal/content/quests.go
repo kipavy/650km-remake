@@ -33,6 +33,11 @@ type Quest struct {
 	MinLevel int      `yaml:"min_level,omitempty"`
 	// Window, when set, limits a temporary quest to an admin override of kind "quest:<id>" (none in this plan).
 	Window bool `yaml:"window,omitempty"`
+	// From and Until (« 03-20 », month and day, both included) open the quest each year at its season. When it ends the
+	// progress is lost and Leaves turns what the player still holds into something else ("": gone).
+	From   string            `yaml:"from,omitempty"`
+	Until  string            `yaml:"until,omitempty"`
+	Leaves map[string]string `yaml:"leaves,omitempty"`
 	// Unlocks names an effect of the end of the quest: "namoha" opens Namoha to the dolphin.
 	Unlocks string      `yaml:"unlocks,omitempty"`
 	Steps   []QuestStep `yaml:"steps"`
@@ -71,6 +76,10 @@ type QuestStep struct {
 	Boss string   `yaml:"boss,omitempty"`
 	// Reopen: the action comes back at a later step while RepeatUntil is not owned any more (the amanites of a new spear).
 	Reopen bool `yaml:"reopen,omitempty"`
+	// Forever: the step stays current to the end of the season. Bless is an item whose lasting effect the step gives; the
+	// action comes back once it is over.
+	Forever bool   `yaml:"forever,omitempty"`
+	Bless   string `yaml:"bless,omitempty"`
 	// Fire: the camp fire must burn. Turns maps an item to the one it becomes at the last repetition; Fail is the chance
 	// that it is lost instead, with FailText, and the quest starts over (the giant egg, forum:41324).
 	Fire     bool              `yaml:"fire,omitempty"`
@@ -84,11 +93,12 @@ type QuestStep struct {
 // QuestWhere is the place of a step: a terrain, a cell of an island, an invariable room of a ruin, the camp, or
 // anywhere when empty.
 type QuestWhere struct {
-	Island  string `yaml:"island,omitempty"`
-	Cell    string `yaml:"cell,omitempty"`
-	Terrain string `yaml:"terrain,omitempty"`
-	Ruin    string `yaml:"ruin,omitempty"` // a cell kind of the ruin plan (inside the ruins of Island)
-	Camp    bool   `yaml:"camp,omitempty"`
+	Island   string   `yaml:"island,omitempty"`
+	Cell     string   `yaml:"cell,omitempty"`
+	Terrain  string   `yaml:"terrain,omitempty"`
+	Terrains []string `yaml:"terrains,omitempty"` // any of them
+	Ruin     string   `yaml:"ruin,omitempty"`     // a cell kind of the ruin plan (inside the ruins of Island)
+	Camp     bool     `yaml:"camp,omitempty"`
 	// Treasure: the cell shown by the treasure map, drawn per player on his start island (guess).
 	Treasure bool `yaml:"treasure,omitempty"`
 }
@@ -153,6 +163,15 @@ func (v *validator) validateQuests() {
 		if len(q.Steps) == 0 {
 			v.add(file, q.ID, "no step")
 		}
+		if q.From != "" || q.Until != "" {
+			v.season(file, q.ID, q.From, q.Until)
+		}
+		for from, to := range q.Leaves {
+			v.thing(file, q.ID, from)
+			if to != "" {
+				v.thing(file, q.ID, to)
+			}
+		}
 		for _, st := range q.Steps {
 			id := q.ID + "/" + st.ID
 			v.source(file, id, st.Source)
@@ -184,6 +203,17 @@ func (v *validator) validateQuests() {
 				if _, _, err := ParseCell(w.Cell); err != nil || w.Island == "" {
 					v.add(file, id, "bad cell %q (an island is needed)", w.Cell)
 				}
+			}
+			for _, t := range w.Terrains {
+				if _, ok := v.c.Terrains[t]; !ok {
+					v.add(file, id, "unknown terrain %q", t)
+				}
+			}
+			if it, ok := v.c.Items[st.Bless]; st.Bless != "" && (!ok || it.Use == nil || !it.Use.Timed()) {
+				v.add(file, id, "bless %q: not an item with a lasting effect", st.Bless)
+			}
+			if st.Forever && q.From == "" {
+				v.add(file, id, "a step without end needs a season")
 			}
 			if w.Terrain != "" {
 				if _, ok := v.c.Terrains[w.Terrain]; !ok {

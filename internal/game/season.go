@@ -80,11 +80,41 @@ func eventAP(c *content.Content, cfg config.Config, now time.Time, a content.Ani
 
 // InSeason reports whether a shop entry is on sale at now: all year without a season.
 func InSeason(e content.ShopEntry, cfg config.Config, now time.Time) bool {
-	if e.From == "" {
-		return true
-	}
+	return e.From == "" || inSeason(e.From, e.Until, cfg, now)
+}
+
+func inSeason(from, until string, cfg config.Config, now time.Time) bool {
 	day := now.In(location(cfg)).Format("01-02")
-	return e.From <= day && day <= e.Until
+	return from <= day && day <= until
+}
+
+// seasonQuest opens a quest of the season, or ends it: what is left turns into Quest.Leaves.
+func seasonQuest(s *State, q content.Quest, cfg config.Config, now time.Time) {
+	_, started := s.Quests[q.ID]
+	switch in := inSeason(q.From, q.Until, cfg, now); {
+	case in && !started && s.Level >= q.MinLevel:
+		setQuest(s, q.ID, QuestProgress{Step: q.Steps[0].ID})
+	case !in && started:
+		delete(s.Quests, q.ID)
+		for id, to := range q.Leaves {
+			if n := s.Inventory[id]; n > 0 {
+				delete(s.Inventory, id)
+				if to != "" {
+					s.Inventory[to] += n
+				}
+			}
+		}
+	}
+}
+
+func buffActive(s *State, item string) bool {
+	return slices.ContainsFunc(s.Buffs, func(b Buff) bool { return b.Item == item })
+}
+
+// addBuff starts the lasting effect of item.
+func addBuff(s *State, cfg config.Config, item string, u *content.ItemUse, now time.Time) {
+	s.Buffs = append(s.Buffs, Buff{Item: item, Gather: cloneMap(u.Gather), Boost: u.Boost, VitalAction: u.VitalAction, Night: u.Night, MoveEnergy: u.MoveEnergy,
+		Hourly: u.Hourly, GatherAll: u.GatherAll, Until: now.Add(time.Duration(float64(u.DurationHours) * float64(time.Hour) / timeMult(cfg)))})
 }
 
 // giveOne gives one of the lots of an item that contains « un de ces choix » (poisson d'avril), with a generator derived
