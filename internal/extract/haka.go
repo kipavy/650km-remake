@@ -148,9 +148,12 @@ func extractHaka(dir string, b *Bundle, log *Log) error {
 		}
 		h.Offers[len(h.Offers)-1].Source = "forum"
 	}
+	// « 200 points d'aventure contre 1 cageot de citrouilles », during the contest (internal/game/halloween.go, same days).
+	if err := add(content.HakaOffer{Item: "cageot_de_citrouilles", Qty: 1, Price: 200, From: "10-31", Until: "11-14", Image: "Cageot_chez_haka.gif"}); err != nil {
+		return err
+	}
 	log.Add("Pirogue de Haka", "%d offres communes et %d offres de quête ; retro_id d'action %d à %d (guess)", hakaCommonOffers, len(hakaQuestOffers),
 		content.HakaRetroIDMin, retroID-1)
-	log.Add("Pirogue de Haka", "non repris : cageot de citrouilles (« N'est plus disponible »)")
 	log.Add("Valeurs devinées", "Pirogue de Haka : %d offres tirées chaque lundi à 4:00 (haka.offers_per_week), troc à %d %% d'énergie (haka.energy)", 12, 0)
 	if b.Files == nil {
 		b.Files = map[string]any{}

@@ -1,0 +1,83 @@
+id: un_chasseur_sachant_chasser
+name: Un chasseur sachant chasser
+page: Un chasseur sachant chasser
+from: 06-17
+until: 06-30
+steps:
+  - id: combattre
+    where:
+      terrain: ruine
+    action:
+      name: Combattre PhilouZ
+      image: PhilouZ.gif
+      retro_id: 4050
+      retro_id_source: guess
+    energy: 10
+    boss: philouz
+    outcomes:
+      - give:
+          fleches_des_anciens: 1
+          fleches_doum_doum: 10
+          viande: 20
+        text: ""
+        source: wiki
+      - give:
+          slip_d_angelstar: 1
+        ap: 300
+        text: ""
+        source: wiki
+      - give:
+          alcool: 1
+          fronde: 1
+          sucre: 1
+        text: ""
+        source: wiki
+      - give:
+          cordelette: 2
+          fil_de_fer: 2
+          peau_argentee: 2
+          piece_de_cuir: 2
+        text: ""
+        source: wiki
+      - give:
+          longue_vue: 1
+          scie_a_metaux: 1
+        text: ""
+        source: wiki
+      - give:
+          silex: 10
+          tole: 10
+        text: ""
+        source: wiki
+      - give:
+          epee_de_l_elu: 1
+          loupe: 1
+          veste_en_cuir_tanne: 1
+        text: ""
+        source: wiki
+      - give:
+          epee_de_ceremonie: 1
+          veste_argentee: 1
+        text: ""
+        source: wiki
+      - give:
+          algues_gluantes: 1
+          arc_rudimentaire: 1
+        text: ""
+        source: wiki
+      - give:
+          arc_rudimentaire: 1
+          baume_de_soins_leger: 1
+        text: ""
+        source: wiki
+      - give:
+          baume_de_soins_leger: 1
+          pansement: 1
+        text: ""
+        source: wiki
+    bare:
+      - arme
+      - pieds
+    by_hour: true
+    source: wiki
+source: wiki

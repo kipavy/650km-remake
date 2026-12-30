@@ -685,6 +685,15 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### Halloween et le chasseur (version 1.12)
+
+- **La grande fête d'Halloween !** (`wiki`) : fantômes à la place de l'ours brun, du loup et de l'aigle, outils à citrouilles (solidité
+  5, 10, 15), lots, points et prix cumulables du `wiki`. `guess` : du 31 octobre au 14 novembre (le concours a eu lieu le 14 novembre
+  2008, en 14 heures), un fantôme sur deux rencontres, 5 % d'énergie, parts de 75, 20 et 5 %, prix en boutique. Les prix tombent à la
+  fin, puis les citrouilles disparaissent. Le costume du premier au classement n'est pas repris.
+- **Un chasseur sachant chasser** (`wiki`) : PhilouZ, sans arme ni chaussures, récompense selon l'heure. Ordre des heures, énergie et
+  dates (17 au 30 juin, d'après `forum` 31016) : `guess`.
+
 ### Trois quêtes du wiki (version 1.11)
 
 - **Dates** : la chimère et le trésor de Brigand étaient temporaires (la case ruine relevée sur le rétro ne montre pas leurs actions). Chimère : du 27 mai

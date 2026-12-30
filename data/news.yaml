@@ -1,4 +1,10 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 13
+  title: "Version 1.12 : Halloween et le chasseur"
+  date: 30/12/2026
+  paragraphs:
+    - "À la fin d'octobre, des fantômes hanteront l'archipel. Ils gardent de quoi ramasser des citrouilles : plus vous en aurez à la fin de la fête, plus les prix seront beaux."
+    - "Et en juin, un étrange chasseur attendra aux ruines ceux qui osent venir sans arme ni chaussures. Sa récompense dépend de l'heure."
 - id: 12
   title: "Version 1.11 : chimère, ocarina et trésor"
   date: 30/12/2026

@@ -17,6 +17,7 @@ items:
   - {id: anti_venin_parfait, name: Anti venin parfait, image: "Fiole_d'anti_poison_léger.gif", category: bidouille, subcategory: sante, retro_id: 3913, retro_id_source: guess, slot: "", durability: 0, book_level: 0, use: {cures: [venin]}, source: guess} # retro : le remède existe ; image et heures guess
 # Les bêtes furieuses : attaque, vie et butin du wiki (Animaux évènement.wiki). « Chaque bête furieuse abattue rapporte maintenant
 # bien plus de points qu'avant » (22/12) : les PA sont guess (le triple des 30 et 200 du wiki). Sans les images d'origine, celles de l'espèce.
+  - {id: bisou_de_yapadesouci, name: Bisou de YaPaDeSouci, image: Bisou_de_YaPaDeSouci.gif, category: quete, slot: "", durability: 0, book_level: 0, source: wiki} # « Moral : +25 % (sans effet) »
 animals:
   - {id: loup_furieux, name: Loup furieux, image: Loup.gif, level: 0, attack_min: 16, attack_max: 33, life_min: 100, life_max: 100, loot: {viande: 30, lame_en_fer: 1}, ap: 90, marine: false, source: wiki}
   - {id: ours_furieux, name: Ours furieux, image: Ours_Brun.gif, level: 0, attack_min: 28, attack_max: 50, life_min: 100, life_max: 100, loot: {viande: 30, calot_en_cuir_tanne: 1}, ap: 90, marine: false, source: wiki}
@@ -30,6 +31,12 @@ animals:
   - {id: python_blanc_agressif, name: Python blanc agressif, image: Python_blanc_agressif.gif, level: 0, attack_min: 31, attack_max: 50, life_min: 150, life_max: 173, loot: {lierre_terrestre: 100, queue_en_os: 1}, ap: 15, marine: false, source: wiki}
   - {id: requin_blanc_agressif, name: Requin blanc agressif, image: Requin_Blanc_Agressif.gif, level: 0, attack_min: 90, attack_max: 95, life_min: 147, life_max: 150, loot: {poisson: 100, gros_os: 1}, ap: 80, marine: false, source: wiki}
   - {id: tigre_blanc_agressif, name: Tigre blanc agressif, image: Tigre_blanc_agressif.gif, level: 0, attack_min: 80, attack_max: 137, life_min: 157, life_max: 181, loot: {viande: 200, amidon: 200, os_casse: 1}, ap: 200, marine: false, source: wiki}
+  # La grande fête d'Halloween ! (Animaux évènement.wiki)
+  - {id: fantome_croquant, name: Fantôme croquant, image: Fantôme_croquant.gif, level: 0, attack_min: 40, attack_max: 120, life_min: 45, life_max: 130, loot: {viande: 50, os: 10, pelle_a_citrouille: 1}, ap: 10, marine: false, source: wiki}
+  - {id: fantome_hurlant, name: Fantôme hurlant, image: Fantôme_hurlant.gif, level: 0, attack_min: 15, attack_max: 45, life_min: 25, life_max: 75, loot: {viande: 15, os: 3, rateau_a_citrouille: 1}, ap: 10, marine: false, source: wiki}
+  - {id: fantome_flottant, name: Fantôme flottant, image: Fantôme_flottant.gif, level: 0, attack_min: 7, attack_max: 22, life_min: 5, life_max: 15, loot: {viande: 2, gants_a_citrouille: 1}, ap: 0, marine: false, source: wiki}
+  # Un chasseur sachant chasser (Animaux évènement.wiki) ; ses récompenses sont dans la quête
+  - {id: philouz, name: PhilouZ, image: PhilouZ.gif, level: 0, attack_min: 100, attack_max: 590, life_min: 20, life_max: 120, loot: {}, ap: 0, marine: false, source: wiki}
 recipes:
   # « Avoir le livre d'armes 6. Réunir 50 plombs et 10 charbons de bois. Tu obtiens 50 billes de plomb d'un coup. »
   - {item: billes_de_plomb, book: livre_d_armes_6, needs: {plomb: 50, charbon_de_bois: 10}, count: 50, retro_id: 5900, retro_id_source: guess, source: retro}

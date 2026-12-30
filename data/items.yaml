@@ -2815,7 +2815,7 @@
   image: 11324297.gif
   category: quete
   slot: ""
-  durability: 0
+  durability: 5
   book_level: 0
   source: wiki
 - id: garde_manger
@@ -5218,7 +5218,7 @@
   image: Pelle_a_citruille.gif
   category: quete
   slot: ""
-  durability: 0
+  durability: 15
   book_level: 0
   source: wiki
 - id: pelle_rudimentaire
@@ -5764,7 +5764,7 @@
   image: 60342002-1-.gif
   category: quete
   slot: ""
-  durability: 0
+  durability: 10
   book_level: 0
   source: wiki
 - id: rateau_de_plage

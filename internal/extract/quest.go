@@ -118,6 +118,9 @@ func questItems(dir string, log *Log) ([]content.Item, []content.Recipe, error) 
 // level1Re is a level-1 heading (=Les diapos de vacances=), which sections() keeps in the body of the previous section.
 var level1Re = regexp.MustCompile(`(?m)^=[^=].*[^=]=\s*$`)
 
+// solidityRe is the solidity of the tools of a quest (« Solidité : 15 »).
+var solidityRe = regexp.MustCompile(`Solidité\s*:\s*(\d+)`)
+
 // questObjects lists every object of « Objets de quête », in page order, first occurrence of an id kept: the rows of
 // the tables of a quest section (image, <h3> name) and the sections that are an object themselves (title = name, the
 // body an image and a description, as « Gant vert »). The sections that only group objects are skipped.
@@ -144,7 +147,11 @@ func questObjects(src string) []content.Item {
 						continue
 					}
 					if m := itemNameRe.FindStringSubmatch(r[1]); m != nil {
+						n := len(out)
 						add(strings.TrimSpace(wikitext.PlainText(m[1])), firstFile(r[0]))
+						if d := solidityRe.FindStringSubmatch(strings.Join(r, "\n")); d != nil && len(out) > n {
+							out[n].Durability = atoi(d[1])
+						}
 					}
 				}
 			}

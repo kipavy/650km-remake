@@ -49,22 +49,22 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | terrains | 2 | 31 | 0 | 5 | 38 |
 | islands | 0 | 7 | 0 | 0 | 7 |
 | actions | 8 | 39 | 9 | 15 | 71 |
-| items | 1 | 549 | 41 | 17 | 608 |
+| items | 1 | 550 | 41 | 17 | 609 |
 | recipes | 2 | 240 | 0 | 11 | 253 |
 | levels | 8 | 2 | 0 | 0 | 10 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
-| animals | 0 | 67 | 0 | 0 | 67 |
+| animals | 0 | 71 | 0 | 0 | 71 |
 | diseases | 0 | 11 | 2 | 0 | 13 |
-| shop | 1 | 0 | 2 | 23 | 26 |
+| shop | 1 | 0 | 2 | 25 | 28 |
 | events | 0 | 42 | 0 | 0 | 42 |
-| haka | 0 | 27 | 5 | 0 | 32 |
+| haka | 0 | 28 | 5 | 0 | 33 |
 | ruins | 0 | 298 | 1 | 0 | 299 |
-| quests | 0 | 56 | 6 | 4 | 66 |
+| quests | 0 | 58 | 6 | 4 | 68 |
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
 | presence | 31 | 0 | 0 | 0 | 31 |
-| **Total** | 67 | 1469 | 66 | 88 | 1690 |
+| **Total** | 67 | 1477 | 66 | 90 | 1700 |
 
 ## Part des estimations
 
@@ -76,22 +76,22 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | terrains | 5 | 38 | 13.2 % |
 | islands | 0 | 7 | 0.0 % |
 | actions | 15 | 71 | 21.1 % |
-| items | 17 | 608 | 2.8 % |
+| items | 17 | 609 | 2.8 % |
 | recipes | 11 | 253 | 4.3 % |
 | levels | 0 | 10 | 0.0 % |
 | aptitudes | 0 | 25 | 0.0 % |
-| animals | 0 | 67 | 0.0 % |
+| animals | 0 | 71 | 0.0 % |
 | diseases | 0 | 13 | 0.0 % |
-| shop | 23 | 26 | 88.5 % |
+| shop | 25 | 28 | 89.3 % |
 | events | 0 | 42 | 0.0 % |
-| haka | 0 | 32 | 0.0 % |
+| haka | 0 | 33 | 0.0 % |
 | ruins | 0 | 299 | 0.0 % |
-| quests | 4 | 66 | 6.1 % |
+| quests | 4 | 68 | 5.9 % |
 | tickets | 2 | 13 | 15.4 % |
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
 | presence | 0 | 31 | 0.0 % |
-| **Total des données** | 88 | 1690 | 5.2 % |
+| **Total des données** | 90 | 1700 | 5.3 % |
 | config (clés `# guess`) | 47 | — | — |
 
 ## Valeurs devinées (guess)
@@ -156,9 +156,10 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - munitions_pour_pistolet_a_silex
 - outils_de_jardinage
 
-### shop (23)
+### shop (25)
 
 - cadeau_de_la_saint_valentin
+- cageot_de_citrouilles
 - castor_aux_longues_dents
 - chariot_vide
 - cle_magique
@@ -173,6 +174,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - grand_sac_a_papillons
 - gratte_algues_parfait
 - malle_de_rosiesite
+- outils_tres_boooh
 - paquetage_du_legionnaire
 - pet_de_lapin_15
 - sachet_de_the

@@ -254,6 +254,11 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 	if st.Fire && !FireLit(s, now) {
 		return refuse("Il faut d'abord allumer un feu dans votre campement.")
 	}
+	for _, slot := range st.Bare {
+		if id := s.Equipped[slot]; id != "" && s.Inventory[id] > 0 {
+			return refuse("Vous devez vous présenter sans arme ni chaussures.")
+		}
+	}
 	for _, id := range st.Equipped {
 		if !questEquipped(s, id) {
 			return refuse("Vous devez être équipé : %s.", Name(c, id))
@@ -300,7 +305,11 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 		giveFound(s, c, res, id, n)
 	}
 	if len(st.Outcomes) > 0 {
-		applyRuinOutcome(s, c, cfg, r, pickOutcome(st.Outcomes, r), now, res)
+		o := pickOutcome(st.Outcomes, r)
+		if st.ByHour {
+			o = st.Outcomes[now.In(location(cfg)).Hour()%len(st.Outcomes)]
+		}
+		applyRuinOutcome(s, c, cfg, r, o, now, res)
 	}
 	if s.Ruin != nil { // the room is done, and its gate opens (salle du lâcher de papillons)
 		if s.Ruin.Done == nil {

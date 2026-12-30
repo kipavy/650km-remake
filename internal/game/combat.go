@@ -136,6 +136,7 @@ func huntAction(s *State, c *content.Content, cfg config.Config, r RNG, act cont
 		res.Messages = append(res.Messages, "Vous n'avez trouvé aucun animal.")
 		return nil
 	}
+	a = ghostOf(c, cfg, r, a, now)
 	res.Messages = append(res.Messages, "Vous rencontrez : "+a.Name+".")
 	fight(s, c, cfg, r, a, now, res)
 	return nil
@@ -188,7 +189,7 @@ func moveEncounter(s *State, c *content.Content, cfg config.Config, r RNG, now t
 		return
 	}
 	sort.Strings(ids)
-	a := c.Animals[ids[r.Intn(len(ids))]]
+	a := ghostOf(c, cfg, r, c.Animals[ids[r.Intn(len(ids))]], now)
 	res.Messages = append(res.Messages, "Un animal vous attaque : "+a.Name+" !")
 	fight(s, c, cfg, r, a, now, res)
 }

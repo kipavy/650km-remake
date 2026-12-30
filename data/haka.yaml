@@ -273,3 +273,13 @@ offers:
     retro_id: 2031
     retro_id_source: guess
     source: forum
+  - id: haka_cageot_de_citrouilles
+    item: cageot_de_citrouilles
+    qty: 1
+    price: 200
+    from: 10-31
+    until: 11-14
+    image: Cageot_chez_haka.gif
+    retro_id: 2032
+    retro_id_source: guess
+    source: wiki

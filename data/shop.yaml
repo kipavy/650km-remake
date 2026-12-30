@@ -107,6 +107,24 @@
   until: "09-30"
   source: guess
   note: "Vendu pendant le mariage d'Hina (wiki) ; prix en points inconnu. 2 000 papillons de plus, cumulable."
+- id: outils_tres_boooh
+  name: Outils très boooh! (lot de 10)
+  section: Artefacts
+  price: 100
+  items: {outils_tres_boooh: 10}
+  from: "10-31"
+  until: "11-14"
+  source: guess
+  note: "Vendus par lot de 10 pendant la fête d'Halloween (wiki) ; prix en points inconnu."
+- id: cageot_de_citrouilles
+  name: Cageot de citrouilles
+  section: Artefacts
+  price: 100
+  items: {cageot_de_citrouilles: 1}
+  from: "10-31"
+  until: "11-14"
+  source: guess
+  note: "Vendu pendant la fête d'Halloween (wiki) ; prix en points inconnu. 500 citrouilles normales."
 - id: cadeau_de_la_saint_valentin
   name: "Cadeau de la Saint Valentin"
   section: Artefacts

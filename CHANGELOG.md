@@ -3,6 +3,13 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.12.0
+
+- **La grande fête d'Halloween !**, du 31 octobre au 14 novembre : chassez les fantômes, ramassez des citrouilles et cumulez les prix.
+- **Un chasseur sachant chasser**, du 17 au 30 juin : affrontez PhilouZ aux ruines, sans arme ni chaussures.
+
+Estimé, faute de relevé : les dates, la fréquence des fantômes, la part de chaque citrouille et les prix en boutique.
+
 ## v1.11.0
 
 - **La chimère d'os**, du 27 mai au 16 juin : retirez le pavé des ruines, affrontez six bêtes blanches et reconstituez la chimère pour une armure en os.

@@ -84,6 +84,9 @@ type QuestStep struct {
 	// Beasts (with Find, no action) maps a terrain to an animal met there while hunting, as long as the player misses one of
 	// the RepeatUntil objects it carries.
 	Beasts map[string]string `yaml:"beasts,omitempty"`
+	// Bare names equipment slots that must be empty. ByHour: the hour picks the outcome, in turn, instead of the draw.
+	Bare   []string `yaml:"bare,omitempty"`
+	ByHour bool     `yaml:"by_hour,omitempty"`
 	// Forever: the step stays current to the end of the season. Bless is an item whose lasting effect the step gives; the
 	// action comes back once it is over.
 	Forever bool   `yaml:"forever,omitempty"`
@@ -265,6 +268,9 @@ func (v *validator) validateQuests() {
 			}
 			if st.Fire && !w.Camp {
 				v.add(file, id, "a fire step happens at the camp")
+			}
+			if st.ByHour && len(st.Outcomes) == 0 {
+				v.add(file, id, "by_hour without outcomes")
 			}
 			if st.Find && len(st.Gives) == 0 && len(st.Beasts) == 0 {
 				v.add(file, id, "a find step gives nothing")
