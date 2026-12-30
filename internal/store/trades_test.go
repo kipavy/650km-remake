@@ -148,63 +148,69 @@ func TestTradeRefusedLeavesBothUntouched(t *testing.T) {
 	}
 }
 
-// The trades of the day: 4 concluded per survivor, sent or received, counted anew at 1:00 (retro, 2026-12-19); the
-// pending proposals hold a place, the cancelled ones give it back.
+// 2 proposals sent per day (a cancelled one counts) and 4 trades concluded, sent or received, counted anew at 1:00.
 func TestTradesPerDay(t *testing.T) {
 	s := openTest(t)
 	a, b, _ := traders(t, s)
 	cfg := config.Default()
 	at := func(d, h, m int) time.Time { return time.Date(2026, 12, d, h, m, 0, 0, cfg.Location) }
 	nop := func(Trade, *game.State, *game.State) error { return nil }
-	propose := func(from, to int64, now time.Time) (int64, error) {
-		return s.ProposeTrade(from, to, map[string]int{"bois": 1}, nil, here, game.TradeDayStart(cfg, now), now)
+	propose := func(from, to int64, now time.Time) int64 {
+		t.Helper()
+		id, err := s.ProposeTrade(from, to, map[string]int{"bois": 1}, nil, here, game.TradeDayStart(cfg, now), now)
+		if err != nil {
+			t.Fatal(err)
+		}
+		return id
 	}
 	left := func(uid int64, now time.Time) int {
+		t.Helper()
 		n, err := s.TradesLeft(uid, game.TradeDayStart(cfg, now))
 		if err != nil {
 			t.Fatal(err)
 		}
 		return n
 	}
-	now := at(20, 20, 0)
-	var last int64
-	for i := range 4 {
-		id, err := propose(a, b, now)
-		if err != nil {
-			t.Fatalf("proposal %d: %v", i, err)
-		}
-		last = id
-	}
-	if _, err := propose(a, b, now); !errors.Is(err, ErrTradeQuota) {
-		t.Fatalf("5th proposal: %v", err)
-	}
-	if err := s.CancelTrade(a, last, now); err != nil {
+	eve, now := at(19, 20, 0), at(20, 20, 0)
+	extra := propose(a, b, eve) // of the day before, still pending: a fifth trade to conclude
+	if err := s.CancelTrade(a, propose(a, b, now), now); err != nil {
 		t.Fatal(err)
 	}
 	if n := left(a, now); n != 1 {
-		t.Errorf("left after a cancellation = %d, want 1", n)
+		t.Errorf("left after a cancelled proposal = %d, want 1", n)
 	}
-	fourth, err := propose(b, a, now) // sent by the other side: it counts for both once concluded
-	if err != nil {
+	propose(a, b, now)
+	if _, err := s.ProposeTrade(a, b, map[string]int{"bois": 1}, nil, here, game.TradeDayStart(cfg, now), now); !errors.Is(err, ErrTradeQuota) {
+		t.Fatalf("3rd proposal: %v", err)
+	}
+	if n, m := left(a, at(21, 0, 59)), left(a, at(21, 1, 0)); n != 0 || m != 2 {
+		t.Errorf("left at 0:59 = %d, at 1:00 = %d", n, m)
+	}
+	// 4 concluded: two of a, two of b, then the one of the eve is refused to both
+	since := game.TradeDayStart(cfg, now)
+	if _, err := s.db.Exec(`UPDATE trades SET state = ? WHERE state = ?`, TradePending, "annulee"); err != nil {
 		t.Fatal(err)
 	}
-	since := game.TradeDayStart(cfg, now)
-	for id := last - 3; id < last; id++ {
-		if err := s.AcceptTrade(b, id, since, now, nop); err != nil {
+	propose(b, a, now)
+	propose(b, a, now)
+	for _, uid := range []int64{a, b} {
+		list, err := s.Trades(uid)
+		if err != nil {
 			t.Fatal(err)
 		}
+		for _, tr := range list {
+			if tr.To == uid && tr.ID != extra {
+				if err := s.AcceptTrade(uid, tr.ID, since, now, nop); err != nil {
+					t.Fatal(err)
+				}
+			}
+		}
 	}
-	if err := s.AcceptTrade(a, fourth, since, now, nop); err != nil {
-		t.Fatal(err)
+	if err := s.AcceptTrade(b, extra, since, now, nop); !errors.Is(err, ErrTradeQuota) {
+		t.Errorf("5th trade: %v", err)
 	}
-	if n, m := left(a, now), left(b, now); n != 0 || m != 0 {
-		t.Errorf("left after 4 trades = %d, %d", n, m)
-	}
-	if n := left(a, at(21, 0, 59)); n != 0 {
-		t.Errorf("left at 0:59 = %d", n)
-	}
-	if n := left(a, at(21, 1, 0)); n != 4 {
-		t.Errorf("left at 1:00 = %d", n)
+	if err := s.AcceptTrade(b, extra, game.TradeDayStart(cfg, at(21, 1, 0)), at(21, 1, 0), nop); err != nil {
+		t.Errorf("the next day: %v", err)
 	}
 }
 

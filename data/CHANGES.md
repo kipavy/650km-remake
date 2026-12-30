@@ -628,8 +628,8 @@ que les news ne chiffrent pas :
 - **Coma** (19/12) : au réveil, l'énergie d'avant le coma plus la récupération, 30 % au moins ; 20 % pour les autres jauges ; la
   maladie reste (`coma.wake_vitals`, `coma.wake_energy`). Textes de `coma.html` relevés le 30/12.
 - **Nouvelle journée à 1 h** (heure de Paris) pour la montagne, les tickets à gratter, les actions quotidiennes et les trocs.
-- **Trocs** : niveau 10, trois jours après l'arrivée, 4 trocs conclus par jour, pour les deux survivants. `guess` : les messages de
-  refus, et une proposition en attente qui réserve sa place.
+- **Trocs** : niveau 10, trois jours après l'arrivée, 4 trocs conclus par jour, pour les deux survivants ; la page
+  affiche toujours 2 propositions par jour (relevé du 30/12, niveau 12). `guess` : les messages de refus.
 - **Objectifs au-delà du niveau 9** : quantités calées sur les niveaux 10 à 12 du joueur autonome (environ 10 unités et 3 PA par
   niveau affiché, les quatre jauges ensemble entre 83 et 98 %). Les objectifs tirés avec les anciennes quantités, et pas encore
   remplis, sont tirés de nouveau une fois. **Niveau 7 : « Posséder 3 ami(s) »**, qui n'était pas modélisé. Choix du remake : sur un

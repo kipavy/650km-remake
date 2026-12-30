@@ -10,8 +10,11 @@ import (
 // Trades between friends on the same cell (mécaniques §11, forum:46409, refonte of 01/10/2008).
 const (
 	// TradesPerDay is the number of trades a survivor may conclude per day, sent or received (retro, news of 2026-12-19:
-	// « chaque survivant peut conclure jusqu'à 4 trocs par jour »). guess: the pending proposals sent count too.
+	// « chaque survivant peut conclure jusqu'à 4 trocs par jour »).
 	TradesPerDay = 4
+	// ProposalsPerDay is the number of proposals a player may send per day: « Vous pouvez encore effectuer 2
+	// proposition(s) de troc » (trocs.html, still so on 2026-12-30 at level 12).
+	ProposalsPerDay = 2
 	// TradeMinLevel is the shown level (State.Level - 1) that opens the trades, TradeMinAge the time since the arrival on
 	// the island (same news: « Il s'ouvre au niveau 10. Il s'ouvre trois jours après ton arrivée »).
 	TradeMinLevel = 10

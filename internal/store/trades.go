@@ -100,27 +100,25 @@ func concludedSince(ctx context.Context, q querier, uid int64, since time.Time) 
 	return n, err
 }
 
-// usedSince counts the trades of the day of uid: those concluded since since and the proposals still pending (guess: a
-// pending proposal holds its place, so that they stay bounded).
-func usedSince(ctx context.Context, q querier, uid int64, since time.Time) (int, error) {
-	n, err := concludedSince(ctx, q, uid, since)
+// proposalsLeft is the number of proposals uid may still send: game.ProposalsPerDay created since since (cancelled ones
+// included, guess), and none beyond the trades that can still be concluded (guess).
+func proposalsLeft(ctx context.Context, q querier, uid int64, since time.Time) (int, error) {
+	concluded, err := concludedSince(ctx, q, uid, since)
 	if err != nil {
 		return 0, err
 	}
-	var pending int
-	err = q.QueryRowContext(ctx, `SELECT COUNT(*) FROM trades WHERE from_uid = ? AND state = ?`, uid, TradePending).Scan(&pending)
-	return n + pending, err
+	var sent int
+	err = q.QueryRowContext(ctx, `SELECT COUNT(*) FROM trades WHERE from_uid = ? AND created_at >= ?`, uid, since.Unix()).Scan(&sent)
+	return max(min(game.ProposalsPerDay-sent, game.TradesPerDay-concluded), 0), err
 }
 
-// TradesLeft is the number of trades uid may still propose since the start of the trade day (game.TradeDayStart).
+// TradesLeft is the number of proposals uid may still send since the start of the trade day (game.TradeDayStart).
 func (s *Store) TradesLeft(uid int64, since time.Time) (int, error) {
-	n, err := usedSince(context.Background(), s.db, uid, since)
-	return max(game.TradesPerDay-n, 0), err
+	return proposalsLeft(context.Background(), s.db, uid, since)
 }
 
 // ProposeTrade records a proposal from a player to a friend, at the proposer's position pos, and notifies the friend.
-// The trades of the day (usedSince) are limited to game.TradesPerDay. The offer is
-// validated by the caller (game.ValidateOffer).
+// The proposals of the day are limited (proposalsLeft). The offer is validated by the caller (game.ValidateOffer).
 func (s *Store) ProposeTrade(from, to int64, give, want map[string]int, pos game.Pos, since, now time.Time) (int64, error) {
 	if want == nil {
 		want = map[string]int{}
@@ -145,11 +143,11 @@ func (s *Store) ProposeTrade(from, to int64, give, want map[string]int, pos game
 		if !ok {
 			return ErrNotFriend
 		}
-		n, err := usedSince(ctx, c, from, since)
+		left, err := proposalsLeft(ctx, c, from, since)
 		if err != nil {
 			return err
 		}
-		if n >= game.TradesPerDay {
+		if left == 0 {
 			return ErrTradeQuota
 		}
 		res, err := c.ExecContext(ctx, `INSERT INTO trades(from_uid, to_uid, give_json, want_json, island, cell, created_at, expires_at)

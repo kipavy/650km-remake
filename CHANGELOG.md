@@ -9,6 +9,7 @@ valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fideli
   étapes (niveau et journées sur la montagne), qui rapportent des récompenses aux deux et des points au parrain : une boîte de thé
   tous les 10 points, quatre titres, deux épées.
 - Le lien ne remplace pas le code d'invitation : le serveur reste fermé.
+- **Trocs** : on envoie de nouveau 2 propositions par jour au plus, comme sur le rétro ; la limite de 4 vaut pour les trocs conclus.
 - Pas de troc entre parrain et filleul pendant 14 jours.
 - Non repris du rétro : tout ce qui touche au mécénat en argent réel, la confirmation du courriel, les avatars.
 

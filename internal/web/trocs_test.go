@@ -17,7 +17,7 @@ func TestTrocsMarkupMatchesCapture(t *testing.T) {
 	c := e.player(t)
 	e.setState(t, func(s *game.State) { s.Pos = cellB3 })
 	body := e.get(t, c, "/jeu/trocs.html")
-	if !strings.Contains(textOf(body), "Vous êtes en B-3 sur Île de test . Vous pouvez encore effectuer 4 proposition(s) de troc.") {
+	if !strings.Contains(textOf(body), "Vous êtes en B-3 sur Île de test . Vous pouvez encore effectuer 2 proposition(s) de troc.") {
 		t.Errorf("#message-information: %s", textOf(section(t, body, `id="message-information"`, "</div>")))
 	}
 	at := 0
@@ -112,7 +112,7 @@ func TestTradeFlowWeb(t *testing.T) {
 	if body := textOf(e.get(t, cb, "/jeu/trocs.html")); !strings.Contains(body, "Robinson") || !strings.Contains(body, "En attente") {
 		t.Errorf("B's list: %s", body)
 	}
-	if body := textOf(e.get(t, ca, "/jeu/trocs.html")); !strings.Contains(body, "Vous pouvez encore effectuer 3 proposition(s)") {
+	if body := textOf(e.get(t, ca, "/jeu/trocs.html")); !strings.Contains(body, "Vous pouvez encore effectuer 1 proposition(s)") {
 		t.Errorf("A's count: %s", body)
 	}
 	// C sees nothing, the same way as an unknown id
@@ -197,14 +197,8 @@ func TestTradeRefusedLeavesBothUntouchedWeb(t *testing.T) {
 	if got := e.answer(t, ca, list[0].ID, "annuler"); got != "Votre proposition de troc a été annulée." {
 		t.Errorf("cancel: %q", got)
 	}
-	// the refused and cancelled ones do not count: four more, not five
-	for i := range game.TradesPerDay {
-		if got := flashText(e.propose(t, ca, b, url.Values{"donne_bois": {"5"}})); got != msgProposed {
-			t.Fatalf("proposal %d: %q", i+1, got)
-		}
-	}
 	if got := flashText(e.propose(t, ca, b, url.Values{"donne_bois": {"5"}})); got != msgNoTradeLeft {
-		t.Errorf("5th proposal: %q", got)
+		t.Errorf("3rd proposal: %q", got)
 	}
 }
 
