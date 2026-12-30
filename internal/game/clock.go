@@ -71,6 +71,16 @@ func energyTick(cfg config.Config) time.Duration {
 	return cfg.EnergyTick
 }
 
+// DailyResetHour is the hour (game time zone) the daily actions, the scratch tickets, the trades and the mountain start
+// anew: « à 1 h du matin (heure de France), comme les tickets à gratter et les actions quotidiennes » (retro, news of
+// 2026-12-19).
+const DailyResetHour = 1
+
+// gameDay is the day of the daily tasks at now: the date of the last DailyResetHour.
+func gameDay(cfg config.Config, now time.Time) string {
+	return dailyResetStart(location(cfg), now, DailyResetHour).Format(dayLayout)
+}
+
 // dailyResetStart is the last hour:00 (in loc) at or before now: the start of a game day that resets at that hour.
 func dailyResetStart(loc *time.Location, now time.Time, hour int) time.Time {
 	l := now.In(loc)

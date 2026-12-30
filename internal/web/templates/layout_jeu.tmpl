@@ -3,7 +3,7 @@
   (head l. 1-50, #menu l. 51-415, #main-menu-div l. 436-442, #environnement l. 446-469, #menu-jeu l. 471-486).
   Les CSS et JS d'origine sont copiés tels quels sous assets/ ; ce qui n'est pas dans la capture est marqué « guess ».
   Absent volontairement : Patreon, Nemo Point Island (#cadre-droite, #decor-npi), Stripe, pied légal de l'éditeur, Discord,
-  onglet Dévotion (masqué par le #menu-jeu à 560 px), pastille « Nouveau » sur News.
+  onglet Dévotion (masqué par le #menu-jeu à 560 px).
 */}}<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
@@ -105,8 +105,9 @@ document.addEventListener("DOMContentLoaded", function () { recaler(); if (windo
 </script>
     </div>
 
-    {{/* #mma1 (News) est absent : pas de news en jeu. #mma2 garde le lien du wiki, sans fenêtre d'avertissement. */}}
+    {{/* #mma1 : News, avec la pastille « Nouveau » tant que la dernière n'est pas lue. #mma2 garde le lien du wiki, sans fenêtre d'avertissement. */}}
     <div id="main-menu-div">
+        <a id="mma1" href="/jeu/accueil.html"><i>News</i>{{if .NewsNew}}<span style="position:absolute;top:15px;right:-12px;background:#d63a2f;color:#fff;font:bold 9px Arial,sans-serif;font-style:normal;text-indent:0;padding:1px 4px;border-radius:7px;line-height:12px;white-space:nowrap;z-index:50">Nouveau</span>{{end}}</a>
         <a id="mma2" href="https://650km.fandom.com/wiki/Accueil" target="_blank" rel="noopener"><i>Aide</i></a>
         <a id="mma6" href="/jeu/options.html"><i>Options</i></a>
         <a id="mma7" href="/jeu/profil.html"><i>Profil</i></a>

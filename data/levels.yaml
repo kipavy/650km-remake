@@ -96,6 +96,9 @@
     - kind: own_resource
       target: bois
       count: 100
+    - kind: friends
+      target: ""
+      count: 3
   source: retro
 - "n": 9
   objectives:

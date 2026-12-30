@@ -90,16 +90,16 @@ func TestTradeAcceptAndOwnership(t *testing.T) {
 	}
 	for _, f := range []func() error{
 		func() error { _, err := s.Trade(c, id); return err },
-		func() error { return s.AcceptTrade(c, id, socialNow, swap) },
+		func() error { return s.AcceptTrade(c, id, socialNow.Add(-time.Hour), socialNow, swap) },
 		func() error { return s.RefuseTrade(c, id, socialNow) },
 		func() error { return s.CancelTrade(c, id, socialNow) },
-		func() error { return s.AcceptTrade(a, id, socialNow, swap) }, // the proposer cannot accept
+		func() error { return s.AcceptTrade(a, id, socialNow.Add(-time.Hour), socialNow, swap) }, // the proposer cannot accept
 	} {
 		if err := f(); !errors.Is(err, ErrNoTrade) {
 			t.Errorf("not his trade: %v", err)
 		}
 	}
-	if err := s.AcceptTrade(b, id, socialNow, swap); err != nil {
+	if err := s.AcceptTrade(b, id, socialNow.Add(-time.Hour), socialNow, swap); err != nil {
 		t.Fatal(err)
 	}
 	sa, _ := s.GetPlayer(a)
@@ -113,7 +113,7 @@ func TestTradeAcceptAndOwnership(t *testing.T) {
 	if in, _ := s.Inbox(a); len(in) != 1 || in[0].Subject != "Troc accepté" {
 		t.Errorf("proposer's message: %+v", in)
 	}
-	if err := s.AcceptTrade(b, id, socialNow, swap); !errors.Is(err, ErrTradeClosed) {
+	if err := s.AcceptTrade(b, id, socialNow.Add(-time.Hour), socialNow, swap); !errors.Is(err, ErrTradeClosed) {
 		t.Errorf("second acceptance: %v", err)
 	}
 }
@@ -126,7 +126,7 @@ func TestTradeRefusedLeavesBothUntouched(t *testing.T) {
 		t.Fatal(err)
 	}
 	ra, rb := rawState(t, s, a), rawState(t, s, b)
-	if err := s.AcceptTrade(b, id, socialNow, swap); err == nil {
+	if err := s.AcceptTrade(b, id, socialNow.Add(-time.Hour), socialNow, swap); err == nil {
 		t.Fatal("accepted without the stock")
 	}
 	if rawState(t, s, a) != ra || rawState(t, s, b) != rb {
@@ -140,7 +140,7 @@ func TestTradeRefusedLeavesBothUntouched(t *testing.T) {
 	}
 	// no longer friends: refused, nothing written
 	s.db.Exec(`DELETE FROM friends`) // below RemoveFriend, which also cancels the trade: the check of AcceptTrade itself
-	if err := s.AcceptTrade(b, id, socialNow, func(Trade, *game.State, *game.State) error { return nil }); !errors.Is(err, ErrNotFriend) {
+	if err := s.AcceptTrade(b, id, socialNow.Add(-time.Hour), socialNow, func(Trade, *game.State, *game.State) error { return nil }); !errors.Is(err, ErrNotFriend) {
 		t.Errorf("not friends: %v", err)
 	}
 	if tradeState(t, s, id) != TradePending || rawState(t, s, a) != ra {
@@ -148,37 +148,63 @@ func TestTradeRefusedLeavesBothUntouched(t *testing.T) {
 	}
 }
 
-func TestTradesPerDayResetAt4(t *testing.T) {
+// The trades of the day: 4 concluded per survivor, sent or received, counted anew at 1:00 (retro, 2026-12-19); the
+// pending proposals hold a place, the cancelled ones give it back.
+func TestTradesPerDay(t *testing.T) {
 	s := openTest(t)
 	a, b, _ := traders(t, s)
 	cfg := config.Default()
-	paris := cfg.Location
-	propose := func(at time.Time) error {
-		_, err := s.ProposeTrade(a, b, map[string]int{"bois": 1}, nil, here, game.TradeDayStart(cfg, at), at)
-		return err
+	at := func(d, h, m int) time.Time { return time.Date(2026, 12, d, h, m, 0, 0, cfg.Location) }
+	nop := func(Trade, *game.State, *game.State) error { return nil }
+	propose := func(from, to int64, now time.Time) (int64, error) {
+		return s.ProposeTrade(from, to, map[string]int{"bois": 1}, nil, here, game.TradeDayStart(cfg, now), now)
 	}
-	// the night summer time ends: 25 October 2026, 3:00 CEST -> 2:00 CET
-	day := time.Date(2026, 10, 24, 20, 0, 0, 0, paris)
-	for i := range 2 {
-		if err := propose(day.Add(time.Duration(i) * time.Minute)); err != nil {
+	left := func(uid int64, now time.Time) int {
+		n, err := s.TradesLeft(uid, game.TradeDayStart(cfg, now))
+		if err != nil {
+			t.Fatal(err)
+		}
+		return n
+	}
+	now := at(20, 20, 0)
+	var last int64
+	for i := range 4 {
+		id, err := propose(a, b, now)
+		if err != nil {
+			t.Fatalf("proposal %d: %v", i, err)
+		}
+		last = id
+	}
+	if _, err := propose(a, b, now); !errors.Is(err, ErrTradeQuota) {
+		t.Fatalf("5th proposal: %v", err)
+	}
+	if err := s.CancelTrade(a, last, now); err != nil {
+		t.Fatal(err)
+	}
+	if n := left(a, now); n != 1 {
+		t.Errorf("left after a cancellation = %d, want 1", n)
+	}
+	fourth, err := propose(b, a, now) // sent by the other side: it counts for both once concluded
+	if err != nil {
+		t.Fatal(err)
+	}
+	since := game.TradeDayStart(cfg, now)
+	for id := last - 3; id < last; id++ {
+		if err := s.AcceptTrade(b, id, since, now, nop); err != nil {
 			t.Fatal(err)
 		}
 	}
-	if err := s.CancelTrade(a, 1, day.Add(time.Hour)); err != nil {
+	if err := s.AcceptTrade(a, fourth, since, now, nop); err != nil {
 		t.Fatal(err)
 	}
-	if err := propose(time.Date(2026, 10, 25, 3, 59, 0, 0, paris)); !errors.Is(err, ErrTradeQuota) {
-		t.Fatalf("3rd at 3:59 (a cancelled one counts): %v", err)
+	if n, m := left(a, now), left(b, now); n != 0 || m != 0 {
+		t.Errorf("left after 4 trades = %d, %d", n, m)
 	}
-	if n, _ := s.TradesLeft(a, game.TradeDayStart(cfg, time.Date(2026, 10, 25, 3, 59, 0, 0, paris))); n != 0 {
-		t.Errorf("TradesLeft at 3:59 = %d", n)
+	if n := left(a, at(21, 0, 59)); n != 0 {
+		t.Errorf("left at 0:59 = %d", n)
 	}
-	at4 := time.Date(2026, 10, 25, 4, 0, 0, 0, paris)
-	if n, _ := s.TradesLeft(a, game.TradeDayStart(cfg, at4)); n != 2 {
-		t.Errorf("TradesLeft at 4:00 = %d", n)
-	}
-	if err := propose(at4); err != nil {
-		t.Fatalf("at 4:00: %v", err)
+	if n := left(a, at(21, 1, 0)); n != 4 {
+		t.Errorf("left at 1:00 = %d", n)
 	}
 }
 
@@ -193,7 +219,7 @@ func TestTradeExpiresAfter5Days(t *testing.T) {
 	if err := s.ExpireTrades(j5.Add(-time.Second)); err != nil || tradeState(t, s, id) != TradePending {
 		t.Fatalf("before J+5: %v %s", err, tradeState(t, s, id))
 	}
-	if err := s.AcceptTrade(b, id, j5, swap); !errors.Is(err, ErrTradeClosed) {
+	if err := s.AcceptTrade(b, id, j5.Add(-time.Hour), j5, swap); !errors.Is(err, ErrTradeClosed) {
 		t.Errorf("acceptance at J+5: %v", err)
 	}
 	if err := s.ExpireTrades(j5); err != nil || tradeState(t, s, id) != TradeExpired {
@@ -224,7 +250,7 @@ func TestAcceptTradeConcurrent(t *testing.T) {
 		wg.Add(1)
 		go func() {
 			defer wg.Done()
-			if err := s.AcceptTrade(b, id, socialNow, swap); err == nil {
+			if err := s.AcceptTrade(b, id, socialNow.Add(-time.Hour), socialNow, swap); err == nil {
 				ok.Add(1)
 			} else if !errors.Is(err, ErrTradeClosed) {
 				t.Error(err)

@@ -131,7 +131,7 @@ func TestComaWakeAtCrashSite(t *testing.T) {
 	if _, err := Do(&s, c, config.Default(), NewRNG(1), Input{Action: ActionComaExit}, late); err != nil {
 		t.Fatal(err)
 	}
-	want := map[content.Vital]int{content.Sante: 50, content.Faim: 50, content.Soif: 50, content.Hygiene: 50, content.Energie: 100}
+	want := map[content.Vital]int{content.Sante: 20, content.Faim: 20, content.Soif: 20, content.Hygiene: 20, content.Energie: 63}
 	if !reflect.DeepEqual(s.Vitals, want) {
 		t.Errorf("vitals %v, want %v", s.Vitals, want)
 	}
@@ -183,9 +183,9 @@ func TestShowerOncePerParisDay(t *testing.T) {
 		t.Error("state changed on refusal")
 	}
 
-	// After midnight in Paris, with the level-2 shower: +10.
+	// After 1:00 in Paris, with the level-2 shower: +10.
 	s.Inventory["douche_fermee"] = 1
-	next := paris(2026, 11, 22, 0, 5)
+	next := paris(2026, 11, 22, 1, 5)
 	if !hasAction(Available(&s, c, cfg, next), "prendre_une_douche") {
 		t.Fatal("shower not listed the next Paris day")
 	}

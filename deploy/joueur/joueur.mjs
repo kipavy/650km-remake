@@ -182,7 +182,11 @@ async function cycle(page) {
     log({ coma: true, url: st.url });
     if (plan.wakeFromComa) {
       const woke = await page.evaluate(() => { const a = document.querySelector('a[href*="sortir_coma"]'); if (!a) return false; a.click(); return true; });
-      if (woke) { await sleep(4000); log({ action: 'sortir du coma', after: await page.evaluate(READ) }); }
+      if (woke) {
+        await sleep(4000); log({ action: 'sortir du coma', after: await page.evaluate(READ) });
+        // one wakes at the camp: a plan that starts there (plan.fromCamp) starts over instead of moving from the wrong cell
+        if (plan.fromCamp) { prog.index = 0; prog.rep = 0; writeJSON(`${D}/progress.json`, prog); }
+      }
     }
     return plan;
   }

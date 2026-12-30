@@ -14,7 +14,9 @@ import (
 var (
 	ErrNoTrade     = errors.New("store: no such trade")
 	ErrTradeClosed = errors.New("store: the trade is no longer pending")
-	ErrTradeQuota  = errors.New("store: no proposal left today")
+	ErrTradeQuota  = errors.New("store: no trade left today")
+	// ErrTradeQuotaOther is ErrTradeQuota for the proposer of the trade being accepted.
+	ErrTradeQuotaOther = errors.New("store: no trade left today for the proposer")
 )
 
 // States of a trade.
@@ -90,20 +92,34 @@ func (s *Store) Trades(uid int64) ([]Trade, error) {
 	return out, rows.Err()
 }
 
-func proposalsSince(ctx context.Context, q querier, uid int64, since time.Time) (int, error) {
+// concludedSince counts the trades uid concluded since since, as proposer or recipient.
+func concludedSince(ctx context.Context, q querier, uid int64, since time.Time) (int, error) {
 	var n int
-	err := q.QueryRowContext(ctx, `SELECT COUNT(*) FROM trades WHERE from_uid = ? AND created_at >= ?`, uid, since.Unix()).Scan(&n)
+	err := q.QueryRowContext(ctx, `SELECT COUNT(*) FROM trades WHERE (from_uid = ? OR to_uid = ?) AND state = ? AND decided_at >= ?`,
+		uid, uid, TradeAccepted, since.Unix()).Scan(&n)
 	return n, err
 }
 
-// TradesLeft is the number of proposals uid may still send since the start of the trade day (game.TradeDayStart).
+// usedSince counts the trades of the day of uid: those concluded since since and the proposals still pending (guess: a
+// pending proposal holds its place, so that they stay bounded).
+func usedSince(ctx context.Context, q querier, uid int64, since time.Time) (int, error) {
+	n, err := concludedSince(ctx, q, uid, since)
+	if err != nil {
+		return 0, err
+	}
+	var pending int
+	err = q.QueryRowContext(ctx, `SELECT COUNT(*) FROM trades WHERE from_uid = ? AND state = ?`, uid, TradePending).Scan(&pending)
+	return n + pending, err
+}
+
+// TradesLeft is the number of trades uid may still propose since the start of the trade day (game.TradeDayStart).
 func (s *Store) TradesLeft(uid int64, since time.Time) (int, error) {
-	n, err := proposalsSince(context.Background(), s.db, uid, since)
+	n, err := usedSince(context.Background(), s.db, uid, since)
 	return max(game.TradesPerDay-n, 0), err
 }
 
 // ProposeTrade records a proposal from a player to a friend, at the proposer's position pos, and notifies the friend.
-// The proposals created since since (cancelled ones included, guess) are limited to game.TradesPerDay. The offer is
+// The trades of the day (usedSince) are limited to game.TradesPerDay. The offer is
 // validated by the caller (game.ValidateOffer).
 func (s *Store) ProposeTrade(from, to int64, give, want map[string]int, pos game.Pos, since, now time.Time) (int64, error) {
 	if want == nil {
@@ -129,7 +145,7 @@ func (s *Store) ProposeTrade(from, to int64, give, want map[string]int, pos game
 		if !ok {
 			return ErrNotFriend
 		}
-		n, err := proposalsSince(ctx, c, from, since)
+		n, err := usedSince(ctx, c, from, since)
 		if err != nil {
 			return err
 		}
@@ -185,7 +201,7 @@ func closedOrUnknown(ctx context.Context, q querier, uid, id int64) error {
 // pending to accepted (UPDATE … WHERE state = 'en_attente', RowsAffected 1: two acceptances apply it once), checks
 // that they are still friends, calls apply on the two states (proposer, recipient) and notifies the proposer. If any
 // step fails, nothing is written: neither state, nor the trade row.
-func (s *Store) AcceptTrade(uid, id int64, now time.Time, apply func(t Trade, from, to *game.State) error) error {
+func (s *Store) AcceptTrade(uid, id int64, since, now time.Time, apply func(t Trade, from, to *game.State) error) error {
 	t, err := s.Trade(uid, id)
 	if err != nil {
 		return err
@@ -194,6 +210,18 @@ func (s *Store) AcceptTrade(uid, id int64, now time.Time, apply func(t Trade, fr
 		return ErrNoTrade
 	}
 	return s.WithPlayers(t.From, t.To, func(ctx context.Context, c *sql.Conn, from, to *game.State) error {
+		for _, who := range []int64{t.To, t.From} {
+			n, err := concludedSince(ctx, c, who, since)
+			if err != nil {
+				return err
+			}
+			if n >= game.TradesPerDay {
+				if who == t.From {
+					return ErrTradeQuotaOther
+				}
+				return ErrTradeQuota
+			}
+		}
 		n, err := decide(ctx, c, uid, id, TradeAccepted, false, now)
 		if err != nil {
 			return err

@@ -9,16 +9,20 @@ import (
 
 // Trades between friends on the same cell (mécaniques §11, forum:46409, refonte of 01/10/2008).
 const (
-	// TradesPerDay is the number of proposals a player may send per day: « Vous pouvez encore effectuer 2
-	// proposition(s) de troc » ([J]trocs.html:278); the received ones are not limited.
-	TradesPerDay = 2
+	// TradesPerDay is the number of trades a survivor may conclude per day, sent or received (retro, news of 2026-12-19:
+	// « chaque survivant peut conclure jusqu'à 4 trocs par jour »). guess: the pending proposals sent count too.
+	TradesPerDay = 4
+	// TradeMinLevel is the shown level (State.Level - 1) that opens the trades, TradeMinAge the time since the arrival on
+	// the island (same news: « Il s'ouvre au niveau 10. Il s'ouvre trois jours après ton arrivée »).
+	TradeMinLevel = 10
+	TradeMinAge   = 3 * 24 * time.Hour
 	// TradeMaxTotal and TradeMaxPerResource bound each side of a trade: 200 units, 100 of one resource (forum:46409).
 	TradeMaxTotal       = 200
 	TradeMaxPerResource = 100
 	// TradeExpiry is when a proposal expires, with a refusal message (forum:46409).
 	TradeExpiry = 5 * 24 * time.Hour
-	// TradeResetHour is the hour of the daily tasks, when the proposals of the day are counted anew (forum:33087).
-	TradeResetHour = 4
+	// TradeResetHour is the hour of the daily tasks, when the trades of the day are counted anew.
+	TradeResetHour = DailyResetHour
 )
 
 // tradeCategories are the categories that can be traded: base, chimique, minérale, végétale (forum:46409); books,
@@ -31,10 +35,21 @@ func Tradable(c *content.Content, id string) bool {
 	return ok && tradeCategories[r.Category]
 }
 
-// TradeDayStart is the last TradeResetHour (game time zone) at or before now: the proposals created since then count
+// TradeDayStart is the last TradeResetHour (game time zone) at or before now: the trades concluded since then count
 // for the day.
 func TradeDayStart(cfg config.Config, now time.Time) time.Time {
 	return dailyResetStart(location(cfg), now, TradeResetHour)
+}
+
+// TradeOpen refuses a trade to a survivor below TradeMinLevel or on the island for less than TradeMinAge (texts: guess).
+func TradeOpen(s *State, now time.Time) error {
+	if s.Level-1 < TradeMinLevel {
+		return refuse("Le troc s'ouvre au niveau %d.", TradeMinLevel)
+	}
+	if now.Before(s.Created.Add(TradeMinAge)) {
+		return refuse("Le troc s'ouvre trois jours après votre arrivée sur l'île.")
+	}
+	return nil
 }
 
 // ValidateOffer checks a proposal: known tradable resources, 1 to TradeMaxPerResource units each, at most TradeMaxTotal
@@ -85,6 +100,12 @@ func ApplyTrade(from, to *State, c *content.Content, cfg config.Config, give, wa
 		return Result{}, Result{}, refuse("Ce survivant est dans le coma.")
 	case fw.Pos != tw.Pos:
 		return Result{}, Result{}, refuse("Vous devez être sur la même case que ce survivant pour accepter.") // guess
+	}
+	if err := TradeOpen(&tw, now); err != nil {
+		return Result{}, Result{}, err
+	}
+	if TradeOpen(&fw, now) != nil {
+		return Result{}, Result{}, refuse("Ce survivant ne peut pas encore troquer.")
 	}
 	for id, q := range give {
 		if fw.Inventory[id] < q {

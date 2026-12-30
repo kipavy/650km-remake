@@ -17,6 +17,9 @@ func tradePair(t *testing.T, now time.Time) (*State, *State) {
 	a := NewState(c, cfg, start, now)
 	b := NewState(c, cfg, start, now)
 	a.Inventory = map[string]int{"bois": 50, "feuille": 10}
+	for _, s := range []*State{&a, &b} {
+		s.Level, s.Created = TradeMinLevel+1, now.Add(-TradeMinAge)
+	}
 	b.Inventory = map[string]int{"feuille": 30, "fruits_et_legumes": 5}
 	return &a, &b
 }
@@ -129,14 +132,41 @@ func TestTradeDayStart(t *testing.T) {
 	cfg := config.Default()
 	paris := cfg.Location
 	for _, c := range []struct{ now, want time.Time }{
-		{time.Date(2026, 11, 21, 3, 59, 0, 0, paris), time.Date(2026, 11, 20, 4, 0, 0, 0, paris)},
-		{time.Date(2026, 11, 21, 4, 0, 0, 0, paris), time.Date(2026, 11, 21, 4, 0, 0, 0, paris)},
+		{time.Date(2026, 11, 21, 0, 59, 0, 0, paris), time.Date(2026, 11, 20, 1, 0, 0, 0, paris)},
+		{time.Date(2026, 11, 21, 1, 0, 0, 0, paris), time.Date(2026, 11, 21, 1, 0, 0, 0, paris)},
 		// end of summer time: 25 October 2026, 3:00 CEST -> 2:00 CET
-		{time.Date(2026, 10, 25, 3, 59, 0, 0, paris), time.Date(2026, 10, 24, 4, 0, 0, 0, paris)},
-		{time.Date(2026, 10, 25, 4, 0, 0, 0, paris), time.Date(2026, 10, 25, 4, 0, 0, 0, paris)},
+		{time.Date(2026, 10, 25, 0, 59, 0, 0, paris), time.Date(2026, 10, 24, 1, 0, 0, 0, paris)},
+		{time.Date(2026, 10, 25, 23, 0, 0, 0, paris), time.Date(2026, 10, 25, 1, 0, 0, 0, paris)},
 	} {
 		if got := TradeDayStart(cfg, c.now); !got.Equal(c.want) {
 			t.Errorf("%v: %v, want %v", c.now, got, c.want)
+		}
+	}
+}
+
+// The trades open at the shown level 10, three days after the arrival (retro, 2026-12-19).
+func TestTradeOpen(t *testing.T) {
+	now := time.Date(2026, 12, 20, 12, 0, 0, 0, time.UTC)
+	a, b := tradePair(t, now)
+	if err := TradeOpen(a, now); err != nil {
+		t.Fatal(err)
+	}
+	c, cfg := loadMini(t), config.Default()
+	for name, edit := range map[string]func(s *State){
+		"level": func(s *State) { s.Level-- },
+		"age":   func(s *State) { s.Created = s.Created.Add(time.Second) },
+	} {
+		x, y := clone(*a), clone(*b)
+		edit(&x)
+		if err := TradeOpen(&x, now); !errors.Is(err, ErrRefused) {
+			t.Errorf("%s: %v", name, err)
+		}
+		give := map[string]int{"feuille": 1}
+		if _, _, err := ApplyTrade(&x, &y, c, cfg, give, nil, now); !errors.Is(err, ErrRefused) {
+			t.Errorf("%s of the proposer: %v", name, err)
+		}
+		if _, _, err := ApplyTrade(&y, &x, c, cfg, give, nil, now); !errors.Is(err, ErrRefused) {
+			t.Errorf("%s of the recipient: %v", name, err)
 		}
 	}
 }

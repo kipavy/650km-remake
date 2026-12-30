@@ -1,0 +1,44 @@
+{{/*
+  News du jeu. Source : joueur/raw/maj-2026-12-30-_jeu_accueil_html.html (style et balisage). Les news sont celles du
+  remake (data/news.yaml) ; sans les liens Discord.
+*/}}{{define "content"}}
+<style type="text/css">
+#npi-news{max-width:690px;margin:12px 0 24px 0;font-size:13px;line-height:1.55;text-align:left}
+#npi-news .carte{background:#fffaf0;border:3px solid #7b3fa0;border-radius:10px;padding:14px 20px 16px;box-shadow:0 4px 16px rgba(0,0,0,.35);color:#2a2a2a}
+#npi-news .etiquette{display:inline-block;background:#7b3fa0;color:#fff;border-radius:10px;padding:1px 10px;font-size:11px;font-weight:bold;letter-spacing:.5px}
+#npi-news h2{margin:8px 0 2px;font-size:20px;color:#4b2463;border:0;background:none;padding:0}
+#npi-news .date{color:#7a6f66;font-size:11px;margin-bottom:10px}
+#npi-news .contenu p{margin:0 0 9px}
+#npi-news .contenu a{color:#5b2d82;font-weight:bold}
+#npi-news .boutons{margin-top:14px;text-align:center}
+#npi-news a.btn{display:inline-block;margin:4px 6px;padding:8px 18px;border-radius:6px;font-weight:bold;text-decoration:none;color:#fff}
+#npi-news a.btn-jeu{background:#4b8a2f}
+#npi-news a.btn:hover{opacity:.88}
+#npi-news .petit{font-size:11px;color:#7a6f66;text-align:center;margin-top:6px}
+#npi-news .anciennes{margin-top:22px}
+#npi-news .anciennes h3{font-size:14px;margin:0 0 8px;color:#4b2463;background:#fffaf0;display:inline-block;padding:2px 10px;border-radius:6px}
+#npi-news .ancienne{background:#fffaf0;border:1px solid #c9b8d6;border-radius:8px;padding:8px 14px;margin-bottom:8px;color:#2a2a2a}
+#npi-news .ancienne summary{cursor:pointer;font-weight:bold;color:#4b2463}
+#npi-news .ancienne .date{display:inline;margin-left:6px}
+</style>
+<div id="npi-news">
+    {{with .Last}}<div class="carte">
+        <span class="etiquette">NEWS DU JEU</span>
+        <h2>{{.Title}}</h2>
+        <div class="date">Le {{.Date}}</div>
+        <div class="contenu">{{range .Paragraphs}}<p>{{.}}</p>
+{{end}}</div>
+        <div class="boutons">
+            <a class="btn btn-jeu" href="/jeu/news-lue.jsp?id={{.ID}}">J'ai lu, retour au jeu</a>
+        </div>
+    </div>{{end}}
+    {{if .Old}}<div class="anciennes"><h3>Les news précédentes</h3>
+    {{range .Old}}<details class="ancienne">
+        <summary>{{.Title}} <span class="date">({{.Date}})</span></summary>
+        <div class="contenu">{{range .Paragraphs}}<p>{{.}}</p>
+{{end}}</div>
+    </details>
+    {{end}}</div>{{end}}
+</div>
+<div class="spacer2"></div>
+{{end}}

@@ -39,6 +39,7 @@ type rawConfig struct {
 	Coma struct {
 		Duration   *duration `yaml:"duration"`
 		WakeVitals *int      `yaml:"wake_vitals"`
+		WakeEnergy *int      `yaml:"wake_energy"`
 		WakeHealth *int      `yaml:"wake_health"` // legacy alias of wake_vitals
 	} `yaml:"coma"`
 	Gather struct {
@@ -182,6 +183,7 @@ func Load(path string) (Config, error) {
 	setDur(&c.ComaDuration, r.Coma.Duration)
 	set(&c.ComaWakeVitals, r.Coma.WakeHealth)
 	set(&c.ComaWakeVitals, r.Coma.WakeVitals)
+	set(&c.ComaWakeEnergy, r.Coma.WakeEnergy)
 	set(&c.GatherBase, r.Gather.Normal)
 	set(&c.GatherBase, r.Gather.Base)
 	set(&c.GatherHigh, r.Gather.High)
@@ -281,6 +283,9 @@ func Load(path string) (Config, error) {
 	}
 	if c.ComaDuration <= 0 {
 		bad("coma.duration: must be > 0, got %v", c.ComaDuration)
+	}
+	if c.ComaWakeEnergy < 0 || c.ComaWakeEnergy > 100 {
+		bad("coma.wake_energy: must be in 0..100, got %d", c.ComaWakeEnergy)
 	}
 	if c.ComaWakeVitals < 1 || c.ComaWakeVitals > 100 {
 		bad("coma.wake_vitals: must be in 1..100, got %d", c.ComaWakeVitals)

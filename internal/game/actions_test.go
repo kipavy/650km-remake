@@ -383,7 +383,7 @@ func TestNapOncePerParisDay(t *testing.T) {
 	if !reflect.DeepEqual(before, s) {
 		t.Error("state changed")
 	}
-	next := paris(2026, 11, 22, 0, 30)
+	next := paris(2026, 11, 22, 1, 0) // the game day starts at 1:00
 	if !hasAction(Available(&s, c, config.Default(), next), "faire_une_sieste") {
 		t.Error("nap not listed next Paris day")
 	}

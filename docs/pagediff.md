@@ -28,9 +28,10 @@ Rapport généré par `go run ./cmd/pagediff > docs/pagediff.md` (correspondance
 
 ## jouer (`/jeu/jouer.html`, état capture)
 
-ids du remake absents de la capture (3) :
+ids du remake absents de la capture (4) :
 
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
 - `resultat-texte`
 
@@ -47,17 +48,21 @@ ids du remake absents de la capture (3) :
 
 ## coma (`/jeu/coma.html`, état coma)
 
-ids du remake absents de la capture (2) :
+ids du remake absents de la capture (4) :
 
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
+- `coma-sans-pet`
 
-Éléments sans id sous un id commun (comptes différents) (8) :
+Éléments sans id sous un id commun (comptes différents) (10) :
 
 - `coma-bas > a : capture 1 / remake 0`
+- `coma-bas > b : capture 1 / remake 0`
 - `coma-bas > div.img-option : capture 1 / remake 0`
 - `coma-bas > div.sous-img-option : capture 1 / remake 0`
 - `coma-bas > img : capture 1 / remake 0`
+- `coma-bas > span.bold_rouge : capture 0 / remake 1`
 - `environnement > object : capture 1 / remake 0`
 - `maincol > div : capture 2 / remake 0`
 - `menu-extras > font : capture 1 / remake 0`
@@ -66,10 +71,11 @@ ids du remake absents de la capture (2) :
 
 ## objectifs (`/jeu/objectifs.html`, état capture)
 
-ids du remake absents de la capture (3) :
+ids du remake absents de la capture (4) :
 
 - `position-actuelle`
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
 
 Éléments sans id sous un id commun (comptes différents) (7) :
@@ -85,10 +91,11 @@ ids du remake absents de la capture (3) :
 
 ## inventaire (`/jeu/inventaire.html`, état capture)
 
-ids du remake absents de la capture (3) :
+ids du remake absents de la capture (4) :
 
 - `position-actuelle`
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
 
 Éléments sans id sous un id commun (comptes différents) (7) :
@@ -104,10 +111,11 @@ ids du remake absents de la capture (3) :
 
 ## artefacts (`/jeu/artefacts.html`, état capture)
 
-ids du remake absents de la capture (3) :
+ids du remake absents de la capture (4) :
 
 - `position-actuelle`
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
 
 Éléments sans id sous un id commun (comptes différents) (7) :
@@ -123,10 +131,11 @@ ids du remake absents de la capture (3) :
 
 ## bidouilles (`/jeu/bidouilles.html`, état capture)
 
-ids du remake absents de la capture (3) :
+ids du remake absents de la capture (4) :
 
 - `position-actuelle`
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
 
 Éléments sans id sous un id commun (comptes différents) (7) :
@@ -142,10 +151,11 @@ ids du remake absents de la capture (3) :
 
 ## livres (`/jeu/livres.html`, état capture)
 
-ids du remake absents de la capture (4) :
+ids du remake absents de la capture (5) :
 
 - `position-actuelle`
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
 - `elements`
 
@@ -164,10 +174,11 @@ ids du remake absents de la capture (4) :
 
 ## outils (`/jeu/outils.html`, état capture)
 
-ids du remake absents de la capture (3) :
+ids du remake absents de la capture (4) :
 
 - `position-actuelle`
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
 
 Éléments sans id sous un id commun (comptes différents) (7) :
@@ -183,10 +194,11 @@ ids du remake absents de la capture (3) :
 
 ## objets_quete (`/jeu/objets_quete.html`, état capture)
 
-ids du remake absents de la capture (3) :
+ids du remake absents de la capture (4) :
 
 - `position-actuelle`
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
 
 Éléments sans id sous un id commun (comptes différents) (7) :
@@ -202,10 +214,11 @@ ids du remake absents de la capture (3) :
 
 ## equipement (`/jeu/equipement.html`, état capture)
 
-ids du remake absents de la capture (3) :
+ids du remake absents de la capture (4) :
 
 - `position-actuelle`
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
 
 Éléments sans id sous un id commun (comptes différents) (7) :
@@ -221,10 +234,11 @@ ids du remake absents de la capture (3) :
 
 ## aptitudes (`/jeu/aptitudes.html`, état capture)
 
-ids du remake absents de la capture (3) :
+ids du remake absents de la capture (4) :
 
 - `position-actuelle`
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
 
 Éléments sans id sous un id commun (comptes différents) (7) :
@@ -240,10 +254,11 @@ ids du remake absents de la capture (3) :
 
 ## fabrication (`/jeu/fabrication.html`, état capture)
 
-ids du remake absents de la capture (3) :
+ids du remake absents de la capture (4) :
 
 - `position-actuelle`
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
 
 Éléments sans id sous un id commun (comptes différents) (7) :
@@ -259,10 +274,11 @@ ids du remake absents de la capture (3) :
 
 ## campement (`/jeu/campement.html`, état capture)
 
-ids du remake absents de la capture (3) :
+ids du remake absents de la capture (4) :
 
 - `position-actuelle`
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
 
 Éléments sans id sous un id commun (comptes différents) (7) :
@@ -278,10 +294,11 @@ ids du remake absents de la capture (3) :
 
 ## boutique (`/jeu/boutique.html`, état capture)
 
-ids du remake absents de la capture (3) :
+ids du remake absents de la capture (4) :
 
 - `position-actuelle`
 - `npi-montagne`
+- `mma1`
 - `banniereimg`
 
 Éléments sans id sous un id commun (comptes différents) (27) :

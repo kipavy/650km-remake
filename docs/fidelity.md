@@ -16,7 +16,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | bois_range | observé 8, 9, 4, 5, 10 | 1–10 | ✓ |
 | campement_energy | 5 % | 5 % | ✓ |
 | coma_duration | coma.duration = 1h | coma.duration = 1h | ✓ |
-| coma_wake_vitals | coma.wake_vitals = 50 | coma.wake_vitals = 50 | ✓ |
+| coma_wake_vitals | coma.wake_vitals = 20 | coma.wake_vitals = 20 | ✓ |
 | energy_mode | energy.mode = hourly | energy.mode = hourly | ✓ |
 | energy_regen | energy.regen = 30 | energy.regen = 30 | ✓ |
 | feuilles_energy | 5 % | 5 % | ✓ |
@@ -49,8 +49,8 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | terrains | 2 | 31 | 0 | 5 | 38 |
 | islands | 0 | 7 | 0 | 0 | 7 |
 | actions | 8 | 30 | 6 | 15 | 59 |
-| items | 1 | 560 | 0 | 6 | 567 |
-| recipes | 1 | 227 | 0 | 0 | 228 |
+| items | 1 | 560 | 0 | 13 | 574 |
+| recipes | 2 | 226 | 0 | 8 | 236 |
 | levels | 8 | 2 | 0 | 0 | 10 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
 | animals | 0 | 56 | 0 | 0 | 56 |
@@ -64,7 +64,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
 | presence | 31 | 1 | 0 | 0 | 32 |
-| **Total** | 66 | 1379 | 9 | 57 | 1511 |
+| **Total** | 67 | 1378 | 9 | 72 | 1526 |
 
 ## Part des estimations
 
@@ -76,8 +76,8 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | terrains | 5 | 38 | 13.2 % |
 | islands | 0 | 7 | 0.0 % |
 | actions | 15 | 59 | 25.4 % |
-| items | 6 | 567 | 1.1 % |
-| recipes | 0 | 228 | 0.0 % |
+| items | 13 | 574 | 2.3 % |
+| recipes | 8 | 236 | 3.4 % |
 | levels | 0 | 10 | 0.0 % |
 | aptitudes | 0 | 25 | 0.0 % |
 | animals | 0 | 56 | 0.0 % |
@@ -91,7 +91,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
 | presence | 0 | 32 | 0.0 % |
-| **Total des données** | 57 | 1511 | 3.8 % |
+| **Total des données** | 72 | 1526 | 4.7 % |
 | config (clés `# guess`) | 47 | — | — |
 
 ## Valeurs devinées (guess)
@@ -122,14 +122,32 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - se_baigner_en_eau_vive
 - se_laver
 
-### items (6)
+### items (13)
 
+- anti_poison_fort
+- anti_poison_leger
+- anti_poison_moyen
+- anti_poison_parfait
 - canne_a_peche
+- lance_razorback
+- livre_d_armes_6
 - livre_d_outillage_1
 - livre_de_cuisine_1
 - livre_de_metallurgie_1
 - livre_de_poterie
 - livre_de_zoologie_1
+- manuel_de_survie_7
+
+### recipes (8)
+
+- anti_poison_fort
+- anti_poison_leger
+- anti_poison_moyen
+- anti_poison_parfait
+- cristaux_luminescents
+- lance_razorback
+- munitions_pour_pistolet_a_silex
+- outils_de_jardinage
 
 ### shop (12)
 

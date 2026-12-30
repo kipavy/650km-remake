@@ -47,7 +47,7 @@ func TestUseLeaveComa(t *testing.T) {
 		t.Fatal("still in coma")
 	}
 	for _, v := range []content.Vital{content.Sante, content.Faim, content.Soif, content.Hygiene} {
-		if s.Vitals[v] != 50 {
+		if s.Vitals[v] != 20 {
 			t.Errorf("%s = %d", v, s.Vitals[v])
 		}
 	}

@@ -21,11 +21,16 @@ func Craftable(s *State, c *content.Content) []content.Recipe {
 		if c.Items[r.Item].Category == "camp" {
 			continue
 		}
-		if owns(s, r.Book) {
+		if owns(s, r.Book) && recipeOpen(s, r) {
 			out = append(out, r)
 		}
 	}
 	return out
+}
+
+// recipeOpen reports whether the quests allow the recipe (Recipe.Quest, Recipe.UntilQuest).
+func recipeOpen(s *State, r content.Recipe) bool {
+	return (r.Quest == "" || QuestDone(s, r.Quest)) && (r.UntilQuest == "" || !QuestDone(s, r.UntilQuest))
 }
 
 // Craft advances the clocks and crafts n units of item. A refusal leaves s untouched.
@@ -63,6 +68,12 @@ func craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 	}
 	if !owns(s, rec.Book) {
 		return refuse("Il vous manque le livre nécessaire.")
+	}
+	if !recipeOpen(s, rec) {
+		return refuse("Vous ne pouvez pas fabriquer cet objet.") // guess
+	}
+	if rec.MaxOwned > 0 && s.Inventory[item]+n*max(rec.Count, 1) > rec.MaxOwned {
+		return refuse("Vous ne pouvez en porter que %d à la fois.", rec.MaxOwned) // guess
 	}
 	if cfg.CraftEnergy > 0 && n > s.Vitals[content.Energie]/cfg.CraftEnergy {
 		return refuse("Vous n'avez pas assez d'énergie.")

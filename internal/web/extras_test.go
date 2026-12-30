@@ -92,7 +92,7 @@ func TestExtrasScratch(t *testing.T) {
 		t.Errorf("second ticket: AP %d", s.AP)
 	}
 	// Next day: one more.
-	e.clock = e.clock.Add(6 * time.Hour) // 00:32 in Paris, within the session
+	e.clock = e.clock.Add(7 * time.Hour) // 01:32 in Paris, within the session
 	e.scratch(t, c, "grattageAventure", sameOrigin)
 	if s := e.state(t); s.AP != 20 {
 		t.Errorf("next day: AP %d", s.AP)

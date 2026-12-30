@@ -1,7 +1,8 @@
 {{/*
   Page coma. Source : sources/retro/2026-11-28-coma/pages/jeu/coma.html:268-309 (ISO-8859-15). La durée et les statistiques au réveil
-  viennent de la configuration (le texte du rétro : une heure, 100/50/50/50/50). guess : le texte avant la fin du coma
-  (la capture est celle d'un compte déjà réveillable) et le message d'erreur d'une sortie trop tôt.
+  viennent de la configuration. Textes du 30/12/2026 (joueur/raw/maj-2026-12-30-_jeu_jouer_html.html) : 20 % au réveil, énergie
+  d'avant le coma, « Il vous reste 1 heure de coma », encart des pets de lapin (monnaie fictive ici ; sans l'image
+  pet_lapin_petit.jpg). guess : le message d'erreur d'une sortie trop tôt.
 */}}{{define "content"}}
 {{template "flash" .Flash}}
 <div id="coma-gauche">
@@ -10,7 +11,8 @@
     <p style="text-align:justify"><br />
     Vous êtes dans le coma suite à une attaque puissante ou à une maladie. La durée du coma est {{.Duration}}. Une fois ce laps de temps écoulé, vous pourrez vous réveiller pour vous retrouver immédiatement dans votre campement.	</p>
     <p><br />Quand vous vous réveillerez, vous aurez les statistiques suivantes: </p><br />
-    {{range $i, $w := .Wake}}<span class="bold_vert">{{$w.Name}}: {{$w.Value}}% </span>{{if lt $i 4}}|
+    <span class="bold_vert">Energie: celle d'avant le coma, plus la récupération ({{.Energy}}% minimum) </span>|
+    {{range $i, $w := .Wake}}<span class="bold_vert">{{$w.Name}}: {{$w.Value}}% </span>{{if lt $i 3}}|
     {{end}}{{end}}
     <br/><br/>
     <p>De plus, votre coma ne vous aura fait perdre aucune ressource</p>
@@ -22,7 +24,7 @@
     <h2>Avancement de la phase de réveil</h2>
     <div class="souligne5"></div>
     <div style="margin-top: 10px; margin-bottom: 10px;">
-        {{if .Ready}}<b>Vous pouvez à présent sortir du coma</b>{{else}}<b>Vous pourrez sortir du coma dans {{.Left}}</b>{{end}}
+        {{if .Ready}}<b>Vous pouvez à présent sortir du coma</b>{{else}}<span class="bold_rouge">Il vous reste {{.Left}} de coma</span>{{end}}
     </div>
     {{if .Ready}}<div class="img-option">
         <div class="sous-img-option" style="padding: 0; margin: 0;">
@@ -30,7 +32,12 @@
                 <img style="padding: 0; margin: 0;" src="/media/7/images/sortir_coma.jpg" alt="Sortir du coma" />
             </a>
         </div>
-    </div>{{end}}
+    </div>{{else}}<div id="coma-sans-pet" style="clear:both;margin:12px auto;max-width:430px;background:#fffaf0;border:2px solid #e0d0b4;border-radius:12px;padding:10px 14px;text-align:center">
+<p style="margin:2px 0"><b>Pas envie d’attendre ?</b></p>
+<p style="margin:2px 0;font-size:12px">Un <b>pet de lapin</b> te sort du coma immédiatement.</p>
+<p style="margin:8px 0 2px"><a href="/jeu/boutique.html" style="display:inline-block;background:#93b61a;color:#fff;font-weight:bold;padding:6px 14px;border-radius:16px;text-decoration:none">Acheter des pets de lapin</a></p>
+<div style="clear:both"></div>
+</div>{{end}}
 </div>
 <div class="spacer2"></div>
 {{end}}

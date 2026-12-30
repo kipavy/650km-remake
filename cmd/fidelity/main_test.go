@@ -82,6 +82,9 @@ func TestFilesCoversAllContentMaps(t *testing.T) {
 		if f.Type.Kind() != reflect.Map && f.Type.Kind() != reflect.Slice {
 			continue
 		}
+		if f.Name == "News" { // texts of the remake, not game data
+			continue
+		}
 		elem := f.Type.Elem()
 		if elem.Kind() != reflect.Struct {
 			t.Errorf("Content.%s holds %s, not a struct with Source", f.Name, elem)

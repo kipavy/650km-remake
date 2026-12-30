@@ -114,7 +114,7 @@ func TestComaLastsOneHour(t *testing.T) {
 	if as := Available(&s, c, cfg, paris(2026, 11, 28, 11, 59)); len(as) != 0 {
 		t.Errorf("actions during the coma: %v", as)
 	}
-	// the hourly energy keeps arriving during the coma, and waking sets it to 100 with the other vitals at 50
+	// the hourly energy keeps arriving during the coma, and waking keeps it (30 at least) with the other vitals at 20 (retro, 2026-12-19)
 	wake := paris(2026, 11, 28, 12, 0)
 	if as := Available(&s, c, cfg, wake); len(as) != 1 || as[0].ID != ActionComaExit {
 		t.Fatalf("at 12:00 the only action must be the coma exit, got %v", as)
@@ -122,7 +122,7 @@ func TestComaLastsOneHour(t *testing.T) {
 	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: ActionComaExit}, wake); err != nil {
 		t.Fatal(err)
 	}
-	if s.InComa || s.Vitals[content.Energie] != 100 || s.Vitals[content.Sante] != 50 || s.Vitals[content.Faim] != 50 {
+	if s.InComa || s.Vitals[content.Energie] != 60 || s.Vitals[content.Sante] != 20 || s.Vitals[content.Faim] != 20 {
 		t.Errorf("after waking: coma %v vitals %v", s.InComa, s.Vitals)
 	}
 }
@@ -399,7 +399,7 @@ func TestEnergyArrivesDuringComa(t *testing.T) {
 	if !s.InComa || s.Vitals[content.Energie] != 40 {
 		t.Fatalf("coma %v energy %d at 12:00, want the coma still on and 40", s.InComa, s.Vitals[content.Energie])
 	}
-	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: ActionComaExit}, paris(2026, 11, 28, 12, 0)); err != nil || s.Vitals[content.Energie] != 100 {
+	if _, err := Do(&s, c, cfg, NewRNG(1), Input{Action: ActionComaExit}, paris(2026, 11, 28, 12, 0)); err != nil || s.Vitals[content.Energie] != 40 {
 		t.Errorf("wake: %v energy %d", err, s.Vitals[content.Energie])
 	}
 }

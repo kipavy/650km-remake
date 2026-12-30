@@ -1,0 +1,11 @@
+# News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 1
+  title: Version 1.0
+  date: 30/12/2026
+  paragraphs:
+    - "Le remake passe en version 1.0. Il reprend les mises à jour que le jeu officiel a reçues en décembre."
+    - "Coma : au réveil, vous gardez l'énergie d'avant le coma, plus celle récupérée pendant (30 % au moins). Les autres jauges reviennent à 20 %."
+    - "Nouvelle journée à 1 h du matin (heure de France) pour la montagne, les tickets à gratter, les actions quotidiennes et les trocs."
+    - "Trocs : ils s'ouvrent au niveau 10, trois jours après votre arrivée, et chaque survivant peut en conclure 4 par jour."
+    - "Objectifs : au-delà du niveau 9, les quantités demandées suivent celles du jeu officiel, bien plus basses qu'avant. Le niveau 7 demande aussi 3 amis."
+    - "Fabrication : billes de plomb (livre d'armes 6), cristaux luminescents, remèdes anti poison, lance Razorback pour les vainqueurs du sanglier furieux, et outils de jardinage avec le manuel de survie 7."

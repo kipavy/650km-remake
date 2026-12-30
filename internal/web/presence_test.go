@@ -47,7 +47,7 @@ func TestPresencePage(t *testing.T) {
 	body := e.get(t, c, "/jeu/presence.html")
 	for _, want := range []string{
 		`<div id="npi-pr">`, `<h2 id="pr-titre">⛰️ La montagne de la fidélité</h2>`,
-		"Une case par jour de présence. Nouvelle journée chaque matin à 6 h (heure de France), minuit au Québec.",
+		"Une case par jour de présence. Nouvelle journée chaque nuit à 1 h (heure de France), 19 h au Québec.",
 		`<div class="carte" id="pr-carte"><div id="pr-pion" class="pion">`, `id="pr-panneau"`, `id="pr-stats"`, `id="pr-aide"`,
 		`"aRecuperer":true`, `"prochaine":1`, `"position":0`, `"serieFlamme":7`, `"prixRachat":300`, `"numero":1`,
 		`"image":"/media/7/data/presence/fond_decembre.jpg"`, `"cases":[[10.62,93.18],[17.4,94.04]`, `[55,13.64]]`,

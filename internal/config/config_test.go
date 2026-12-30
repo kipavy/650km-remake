@@ -34,7 +34,7 @@ func TestConfigDefaults(t *testing.T) {
 	if c.GatherScoutPerPoint != 0.02 || c.GatherMasteryPerPoint != 0.02 || c.GatherHighPerPoint != 0.0667 || c.GatherBonusCap != 1.4 {
 		t.Errorf("Gather bonus = %v %v %v %v", c.GatherScoutPerPoint, c.GatherMasteryPerPoint, c.GatherHighPerPoint, c.GatherBonusCap)
 	}
-	if c.BookOtherChance != 1 || c.CraftEnergy != 0 || c.ComaWakeVitals != 50 {
+	if c.BookOtherChance != 1 || c.CraftEnergy != 0 || c.ComaWakeVitals != 20 || c.ComaWakeEnergy != 30 {
 		t.Errorf("BookOtherChance/CraftEnergy/ComaWakeVitals = %v/%v/%v", c.BookOtherChance, c.CraftEnergy, c.ComaWakeVitals)
 	}
 	if c.Listen != ":8650" || c.DB != "650km.db" || c.Assets != "assets" || c.Data != "data" {

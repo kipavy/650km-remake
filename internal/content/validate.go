@@ -22,7 +22,7 @@ var (
 	validResourceCategory = map[string]bool{"base": true, "chimique": true, "minerale": true, "vegetale": true}
 	validQuantity         = map[string]bool{"": true, "normal": true, "high": true, "small": true}
 	validWeaponType       = map[string]bool{"": true, "hast": true, "distance": true, "corps_a_corps": true}
-	validObjective        = map[string]bool{"own_camp": true, "own_item": true, "own_resource": true, "equipped": true, "kill": true, "ap": true, "vital": true}
+	validObjective        = map[string]bool{"own_camp": true, "own_item": true, "own_resource": true, "equipped": true, "kill": true, "ap": true, "vital": true, "friends": true}
 )
 
 type validator struct {
@@ -390,7 +390,7 @@ func (c *Content) Validate() error {
 		default:
 			usedRecipe[r.RetroID] = r.Item
 		}
-		if !v.isItem(r.Item) {
+		if !v.isItem(r.Item) && !v.isResource(r.Item) { // cristaux luminescents: a resource made since 2026-12
 			v.add("recipes.yaml", r.Item, "unknown item %q", r.Item)
 		}
 		if r.Book != "" {
@@ -422,8 +422,8 @@ func (c *Content) Validate() error {
 				v.add("levels.yaml", id, "objective targets unknown animal %q", o.Target)
 			case o.Kind == "own_camp" && o.Target != "":
 				v.add("levels.yaml", id, "own_camp objective must have no target, got %q", o.Target)
-			case o.Kind == "ap" && o.Target != "":
-				v.add("levels.yaml", id, "ap objective must have no target, got %q", o.Target)
+			case (o.Kind == "ap" || o.Kind == "friends") && o.Target != "":
+				v.add("levels.yaml", id, "ap or friends objective must have no target, got %q", o.Target)
 			case o.Kind == "vital" && !validVitals[Vital(o.Target)]:
 				v.add("levels.yaml", id, "objective targets unknown vital %q", o.Target)
 			case o.Kind == "vital" && (o.Count < 1 || o.Count > 100):

@@ -156,7 +156,7 @@ func questWhere(s *State, c *content.Content, w content.QuestWhere) bool {
 
 // questActions are the actions of the current quest steps on the player's cell (or in the ruin room).
 func questActions(s *State, c *content.Content, cfg config.Config, now time.Time) []content.Action {
-	today := dayIn(now, location(cfg))
+	today := gameDay(cfg, now)
 	var out []content.Action
 	for _, q := range c.Quests.List {
 		i, ok := questStep(s, cfg, q)
@@ -197,7 +197,7 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 	}
 	st := q.Steps[i]
 	p := questProgress(s, q)
-	today := dayIn(now, location(cfg))
+	today := gameDay(cfg, now)
 	if st.Daily && p.Day == today {
 		return refuse("Vous avez déjà fait cela aujourd'hui.")
 	}

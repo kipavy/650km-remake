@@ -187,7 +187,7 @@ func doNowel(s *State, c *content.Content, cfg config.Config, r RNG, act content
 		}
 		return refuse("Action inconnue.")
 	case "nowel_grinch":
-		today := dayIn(now, location(cfg))
+		today := gameDay(cfg, now)
 		if s.DailyDone[grinchKey] == today {
 			return refuse("Le Grinch s'est déjà enfui pour aujourd'hui. Revenez demain !")
 		}

@@ -232,7 +232,7 @@ func TestPresenceRealData(t *testing.T) {
 		t.Fatal(err)
 	}
 	p := c.Presence
-	if len(p.Cells) != 30 || p.ResetHour != 6 || p.FlameDays != 7 || p.BuybackAP != 300 || p.BuybackMaxDays != 3 {
+	if len(p.Cells) != 30 || p.ResetHour != 1 || p.FlameDays != 7 || p.BuybackAP != 300 || p.BuybackMaxDays != 3 {
 		t.Fatalf("presence.yaml: %d cells, %+v", len(p.Cells), p)
 	}
 	for n, want := range map[int]string{7: "boussole_electronique", 21: "veste_en_toile", 28: "arc_de_chasse", 30: "boite_de_the"} {

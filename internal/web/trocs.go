@@ -165,7 +165,7 @@ func (s *server) trocPost(w http.ResponseWriter, r *http.Request) {
 	switch f["choix"] {
 	case "accepter":
 		var res game.Result
-		err = s.st.AcceptTrade(uid, id, now, func(t store.Trade, from, to *game.State) error {
+		err = s.st.AcceptTrade(uid, id, game.TradeDayStart(s.cfg, now), now, func(t store.Trade, from, to *game.State) error {
 			game.Repair(from, s.content)
 			game.Repair(to, s.content)
 			var err error
@@ -190,6 +190,10 @@ func (s *server) trocPost(w http.ResponseWriter, r *http.Request) {
 		back(w, r, tradesPage, true, msgClosed)
 	case errors.Is(err, store.ErrNotFriend):
 		back(w, r, tradesPage, true, msgNotFriend)
+	case errors.Is(err, store.ErrTradeQuota):
+		back(w, r, tradesPage, true, "Vous avez déjà conclu tous vos trocs du jour.")
+	case errors.Is(err, store.ErrTradeQuotaOther):
+		back(w, r, tradesPage, true, "Ce survivant a déjà conclu tous ses trocs du jour.")
 	case errors.Is(err, store.ErrNoPlayer):
 		back(w, r, tradesPage, true, msgNoTrade)
 	case err != nil:
@@ -335,6 +339,10 @@ func (s *server) proposerTrocPost(w http.ResponseWriter, r *http.Request) {
 	}
 	if game.Paused(st) {
 		back(w, r, page, true, game.PausedMessage)
+		return
+	}
+	if err := game.TradeOpen(st, now); err != nil {
+		back(w, r, page, true, refusalText(err))
 		return
 	}
 	for id, q := range give {

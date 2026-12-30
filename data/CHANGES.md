@@ -619,3 +619,28 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
   au sommet, la 2e montagne et les suivantes qui reprennent le même parcours, la page ouverte pendant le coma (montée refusée en pause).
 - **Boussole électronique** (case 7) : absente des données, ajoutée dans `presence.yaml` d'après `Artefacts de chasse.wiki` (`wiki`,
   « +30 Chasse pendant 3 jours », effet non modélisé comme les autres artefacts de chasse).
+
+## Mises à jour de décembre 2026 du rétro (`maj.yaml`, écrit à la main)
+
+Le rétro tient ses « News du jeu » sur `/jeu/accueil.html`, relevées le 30/12/2026. Repris ici, avec la mention `guess` pour tout ce
+que les news ne chiffrent pas :
+
+- **Coma** (19/12) : au réveil, l'énergie d'avant le coma plus la récupération, 30 % au moins ; 20 % pour les autres jauges ; la
+  maladie reste (`coma.wake_vitals`, `coma.wake_energy`). Textes de `coma.html` relevés le 30/12.
+- **Nouvelle journée à 1 h** (heure de Paris) pour la montagne, les tickets à gratter, les actions quotidiennes et les trocs.
+- **Trocs** : niveau 10, trois jours après l'arrivée, 4 trocs conclus par jour, pour les deux survivants. `guess` : les messages de
+  refus, et une proposition en attente qui réserve sa place.
+- **Objectifs au-delà du niveau 9** : quantités calées sur les niveaux 10 à 12 du joueur autonome (environ 10 unités et 3 PA par
+  niveau affiché, les quatre jauges ensemble entre 83 et 98 %). Les objectifs tirés avec les anciennes quantités, et pas encore
+  remplis, sont tirés de nouveau une fois. **Niveau 7 : « Posséder 3 ami(s) »**, qui n'était pas modélisé. Choix du remake : sur un
+  serveur de moins de quatre survivants, être l'ami de tous les autres suffit.
+- **Billes de plomb** (livre d'armes 6 : 50 plombs et 10 charbons de bois donnent 50 billes, `retro`) et munitions du pistolet à silex
+  (billes et poudre noire ; quantités `guess`). **Cristaux luminescents** : fabricables, recette `guess`.
+- **Outils de jardinage** : manuel de survie 7, moins de matériaux (quantités `guess`) ; les possesseurs du manuel 6 reçoivent le 7.
+- **Lance empoisonnée** : une seule à la fois, plus fabricable une fois le sanglier furieux battu. **Lance Razorback** pour les
+  vainqueurs (statistiques et recette `guess`).
+- **Anti poison** léger, moyen, fort, parfait (livres d'herbologie 1 à 4) contre les deux poisons ; recettes et heures `guess`.
+- **Page News** du remake (`news.yaml`, nos textes) et pastille « Nouveau » du menu.
+
+Pas repris : anti venin et morsure venimeuse, meute et blessures persistantes du sanglier furieux, gains de PA des bêtes furieuses,
+nouvelle image de la plaque en tôle, icône de « Ramasser ce qui traîne », page Parrainage (et rien de ce qui touche au mécénat).

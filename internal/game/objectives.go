@@ -12,33 +12,33 @@ import (
 	"km650/internal/content"
 )
 
-// Generator of the objectives of the levels beyond the data (research §6, all values guess).
+// Generator of the objectives of the levels beyond the data. The amounts follow the retro objectifs.html read by the
+// autonomous player (« Vous êtes au niveau 10 » to « 12 », 2026-12-01 to 12-26; the shown level is State.Level - 1):
+//   - 10: 91 fruits, 95 tôle, 86 os, 31 AP to find;  11: 37 AP and the four gauges at 96, 90, 98 and 92 %;
+//   - 12: 119 os, 139 tissu, 131 poisson and the four gauges at 87, 83, 92 and 85 %.
+//
+// So a resource asks for about 10 units per shown level, AP for about 3 per shown level, and the gauges come all four
+// together. The chances of each category, the kills and the crafts are guess (research §6).
 const (
 	resourceChance = 0.7
 	killChance     = 0.2
 	craftChance    = 0.3
-	vitalChance    = 0.1
+	vitalChance    = 0.5
 	apChance       = 0.2
-	apPerLevel     = 15
+	apPerLevel     = 3.3
+	resPerLevel    = 10
 	minObjectives  = 2
-	maxObjectives  = 6
+	maxObjectives  = 8
 	minAPAnimals   = 3 // AP objectives only where that many AP-giving animals are huntable
-	// VitalObjectivePercent is the value a vital objective asks for (guess).
-	VitalObjectivePercent = 80
+	// VitalObjectiveMin and VitalObjectiveMax bound the percentage a gauge objective asks for (83 to 98 seen).
+	VitalObjectiveMin, VitalObjectiveMax = 83, 98
 )
 
-type baseResource struct {
-	id string
-	k  int // amount per level
-}
-
 // baseResources are the resources a generated objective may ask for.
-var baseResources = []baseResource{
-	{"bois", 40}, {"feuille", 40}, {"pierre", 40}, {"tole", 40}, {"silex", 40}, {"os", 40},
-	{"fruits_et_legumes", 40}, {"viande", 40}, {"poisson", 40}, {"coquillage", 120}, {"tissu", 120},
-}
+var baseResources = []string{"bois", "feuille", "pierre", "tole", "silex", "os", "fruits_et_legumes", "viande", "poisson", "coquillage", "tissu"}
 
-var objectiveVitals = []content.Vital{content.Faim, content.Soif, content.Hygiene, content.Sante}
+// objectiveVitals are the gauges of an objective, in the order of the retro page.
+var objectiveVitals = []content.Vital{content.Sante, content.Faim, content.Soif, content.Hygiene}
 
 // HasLevelData reports whether data/levels.yaml lists level n.
 func HasLevelData(c *content.Content, n int) bool {
@@ -61,6 +61,16 @@ func GeneratedLevel(c *content.Content, n int) bool {
 // HasLevel reports whether level n exists, from the data or generated.
 func HasLevel(c *content.Content, n int) bool { return HasLevelData(c, n) || GeneratedLevel(c, n) }
 
+// objectivesRules is the version of the amounts of generateObjectives. 2: the amounts of the retro (2026-12), far below those
+// of the version 0, whose objectives are drawn again unless they are already met.
+const objectivesRules = 2
+
+func objectivesOutdated(s *State) bool {
+	return s.ObjectivesRules < objectivesRules && slices.ContainsFunc(journalObjectives(s, s.Objectives), func(o content.Objective) bool {
+		return !progressOf(s, o).Done
+	})
+}
+
 // ensureObjectives stores the generated objectives of the current level when it lies beyond the
 // data, keeping those already stored for it, and drops stored objectives otherwise.
 func ensureObjectives(s *State, c *content.Content) {
@@ -74,13 +84,17 @@ func ensureObjectives(s *State, c *content.Content) {
 			island = s.Pos.Island
 		}
 		if !slices.ContainsFunc(s.Objectives, func(o content.Objective) bool { return !objectiveValid(c, island, s.Level, o) }) {
-			s.ObjectivesIsland = island
-			return
+			if !objectivesOutdated(s) {
+				s.ObjectivesIsland = island
+				return
+			}
+			log.Printf("repair: objectives %v drawn with old amounts, drawn again", s.Objectives)
+		} else {
+			log.Printf("repair: generated objectives %v cannot be met on %s, regenerated", s.Objectives, island)
 		}
-		log.Printf("repair: generated objectives %v cannot be met on %s, regenerated", s.Objectives, island)
 	}
 	s.Objectives = generateObjectives(s, c, s.Level)
-	s.ObjectivesLevel = s.Level
+	s.ObjectivesLevel, s.ObjectivesRules = s.Level, objectivesRules
 	s.ObjectivesIsland = s.Pos.Island
 }
 
@@ -116,17 +130,18 @@ func levelRNG(s *State, n int) *rand.Rand {
 }
 
 // around returns round(base × U(0.8, 1.2)).
-func around(r *rand.Rand, base int) int {
-	return int(math.Round(float64(base) * (0.8 + 0.4*r.Float64())))
+func around(r *rand.Rand, base float64) int {
+	return int(math.Round(base * (0.8 + 0.4*r.Float64())))
 }
 
-// generateObjectives draws 2 to 6 objectives for level n. Every category is drawn independently;
+// generateObjectives draws 2 to 8 objectives for level n. Every category is drawn independently;
 // targets add to the current stock, kills and AP. Books are never asked.
 func generateObjectives(s *State, c *content.Content, n int) []content.Objective {
 	r := levelRNG(s, n)
-	var bases []baseResource
+	shown := float64(max(n-1, 1))
+	var bases []string
 	for _, b := range baseResources {
-		if _, ok := c.Resources[b.id]; ok {
+		if _, ok := c.Resources[b]; ok {
 			bases = append(bases, b)
 		}
 	}
@@ -135,9 +150,9 @@ func generateObjectives(s *State, c *content.Content, n int) []content.Objective
 
 	var out []content.Objective
 	used := map[string]bool{}
-	addResource := func(b baseResource) {
-		used[b.id] = true
-		out = append(out, content.Objective{Kind: "own_resource", Target: b.id, Count: s.Inventory[b.id] + max(around(r, b.k*n), 1)})
+	addResource := func(id string) {
+		used[id] = true
+		out = append(out, content.Objective{Kind: "own_resource", Target: id, Count: s.Inventory[id] + max(around(r, resPerLevel*shown), 1)})
 	}
 	pickRes, pickKill, pickCraft, pickVital, pickAP := r.Float64() < resourceChance, r.Float64() < killChance,
 		r.Float64() < craftChance, r.Float64() < vitalChance, r.Float64() < apChance
@@ -165,15 +180,13 @@ func generateObjectives(s *State, c *content.Content, n int) []content.Objective
 			out = append(out, content.Objective{Kind: kind, Target: id, Count: s.Inventory[id] + 1})
 		}
 	}
-	addVital := func() {
-		v := objectiveVitals[r.Intn(len(objectiveVitals))]
-		out = append(out, content.Objective{Kind: "vital", Target: string(v), Count: VitalObjectivePercent})
+	addVitals := func() {
+		for _, v := range objectiveVitals {
+			out = append(out, content.Objective{Kind: "vital", Target: string(v), Count: VitalObjectiveMin + r.Intn(VitalObjectiveMax-VitalObjectiveMin+1)})
+		}
 	}
 	addAP := func() {
-		out = append(out, content.Objective{Kind: "ap", Count: s.AP + max(around(r, apPerLevel*n), 1)})
-	}
-	if pickVital {
-		addVital()
+		out = append(out, content.Objective{Kind: "ap", Count: s.AP + max(around(r, apPerLevel*shown), 1)})
 	}
 	apOK := apAllowed(c, s.Pos.Island, n)
 	if pickAP && apOK {
@@ -181,7 +194,7 @@ func generateObjectives(s *State, c *content.Content, n int) []content.Objective
 	} else if pickAP {
 		// too few AP-giving animals here: a resource instead
 		for _, i := range order {
-			if !used[bases[i].id] {
+			if !used[bases[i]] {
 				addResource(bases[i])
 				break
 			}
@@ -192,23 +205,15 @@ func generateObjectives(s *State, c *content.Content, n int) []content.Objective
 		if len(out) >= minObjectives {
 			break
 		}
-		if !used[bases[i].id] {
+		if !used[bases[i]] {
 			addResource(bases[i])
 		}
 	}
 	if len(out) < minObjectives && !pickAP && apOK {
 		addAP()
 	}
-	if len(out) < minObjectives && !pickVital {
-		addVital()
-	}
-	for _, v := range objectiveVitals { // no AP and no resource to ask for
-		if len(out) >= minObjectives {
-			break
-		}
-		if !slices.ContainsFunc(out, func(o content.Objective) bool { return o.Kind == "vital" && o.Target == string(v) }) {
-			out = append(out, content.Objective{Kind: "vital", Target: string(v), Count: VitalObjectivePercent})
-		}
+	if pickVital || len(out) < minObjectives {
+		addVitals() // after the resources and the AP, as on the retro
 	}
 	if len(out) > maxObjectives {
 		keep := r.Perm(len(out))[:maxObjectives]

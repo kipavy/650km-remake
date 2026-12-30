@@ -5,7 +5,7 @@
 # chasse »). Les règles non montrées par la capture sont des estimations, décrites dans internal/game/presence.go.
 name: La montagne de la fidélité
 image: /media/7/data/presence/fond_decembre.jpg
-reset_hour: 6
+reset_hour: 1 # 6 h jusqu'au 19/12/2026 (news du rétro)
 flame_days: 7
 buyback_ap: 300
 buyback_max_days: 3

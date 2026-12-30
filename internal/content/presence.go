@@ -8,7 +8,7 @@ import "fmt"
 type Presence struct {
 	Name  string `yaml:"name"`  // « La montagne de la fidélité » (E.nom)
 	Image string `yaml:"image"` // background of the map (E.image), a retro asset under assets/media/7/data/presence/
-	// ResetHour is the hour (game time zone) a new presence day starts: « Nouvelle journée chaque matin à 6 h ».
+	// ResetHour is the hour (game time zone) a new presence day starts: « Nouvelle journée chaque nuit à 1 h » (6 h before 2026-12-19).
 	ResetHour int `yaml:"reset_hour"`
 	// FlameDays is the streak that lights the flame (E.serieFlamme): the resources of the cells are doubled.
 	FlameDays int `yaml:"flame_days"`

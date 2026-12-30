@@ -14,6 +14,7 @@ const maxScriptedLevel = 10 // from level 11 on, objectives are random (Niveaux.
 var (
 	ownUnitsRe = regexp.MustCompile(`(?i)^Posséder (\d+) unités? (?:de |d'|d’)(.+?)\.?$`)
 	ownRe      = regexp.MustCompile(`(?i)^Posséder (\d+) (.+?)\.?$`)
+	friendsRe  = regexp.MustCompile(`(?i)^Posséder (\d+) amis?(?:\(s\))?\.?$`)
 	equipRe    = regexp.MustCompile(`(?i)^[EÉ]tre équipé d'une? (.+?)\.?$`)
 )
 
@@ -30,7 +31,7 @@ var retroObjectiveKind = map[[2]any]string{
 
 // retroLevelsSeen are the levels whose objectives the autonomous player read on the retro objectifs.html (« Vous êtes
 // au niveau n-1 », 2026-11-29 and 2026-12-01): the wiki values, corrected by retroObjectiveKind, become source retro.
-// Level 8 also asks for « Posséder 3 ami(s) » there, as on the wiki: friends objectives are not modelled.
+// Level 8 also asks for « Posséder 3 ami(s) » there, as on the wiki.
 var retroLevelsSeen = map[int]bool{3: true, 4: true, 5: true, 6: true, 7: true, 8: true}
 
 // retroExtraLevels are levels Niveaux.wiki does not list, read on the retro objectifs.html (joueur/pages
@@ -141,6 +142,9 @@ func objective(line string, isResource map[string]bool, findItem func(string) st
 			return content.Objective{Kind: "own_item", Target: id, Count: atoi(m[1])}, true
 		}
 		return content.Objective{}, false
+	}
+	if m := friendsRe.FindStringSubmatch(line); m != nil {
+		return content.Objective{Kind: "friends", Count: atoi(m[1])}, true
 	}
 	if m := ownRe.FindStringSubmatch(line); m != nil {
 		if ID(m[2]) == "campement" {

@@ -71,7 +71,7 @@ func TestGeneratedObjectivesShape(t *testing.T) {
 	c := loadReal(t)
 	bases := map[string]bool{}
 	for _, b := range baseResources {
-		bases[b.id] = true
+		bases[b] = true
 	}
 	kinds := map[string]int{}
 	for seed := int64(1); seed <= 300; seed++ {
@@ -80,7 +80,7 @@ func TestGeneratedObjectivesShape(t *testing.T) {
 		s.Inventory["manuel_de_survie_1"] = 1
 		n := 9 + int(seed%40)
 		objs := generateObjectives(&s, c, n)
-		if len(objs) < 2 || len(objs) > 6 {
+		if len(objs) < 2 || len(objs) > maxObjectives {
 			t.Fatalf("seed %d level %d: %d objectives", seed, n, len(objs))
 		}
 		seen := map[string]bool{}
@@ -113,7 +113,7 @@ func TestGeneratedObjectivesShape(t *testing.T) {
 					t.Errorf("ap with target %v", o)
 				}
 			case "vital":
-				if !slices.Contains(objectiveVitals, content.Vital(o.Target)) || o.Count != VitalObjectivePercent {
+				if !slices.Contains(objectiveVitals, content.Vital(o.Target)) || o.Count < VitalObjectiveMin || o.Count > VitalObjectiveMax {
 					t.Errorf("bad vital %v", o)
 				}
 			default:
@@ -148,12 +148,8 @@ func TestGeneratedTargetsAddToStock(t *testing.T) {
 	s := realAtLevel(t, c, 12)
 	seed, o := findSeed(t, c, s, 12, "own_resource")
 	s.Seed = seed
-	k := 40
-	if o.Target == "coquillage" || o.Target == "tissu" {
-		k = 120
-	}
-	if o.Count < int(0.8*float64(k*12)) || o.Count > int(1.2*float64(k*12))+1 {
-		t.Errorf("%v: amount outside k*N*[0.8,1.2]", o)
+	if o.Count < 88 || o.Count > 132 { // 10 per shown level (11) * [0.8, 1.2]
+		t.Errorf("%v: amount outside [88, 132]", o)
 	}
 	s.Inventory[o.Target] = 1000
 	after := generateObjectives(&s, c, 12)
@@ -178,8 +174,8 @@ func TestGeneratedTargetsAddToStock(t *testing.T) {
 	s = realAtLevel(t, c, 12)
 	seed, o = findSeed(t, c, s, 12, "ap")
 	s.Seed = seed
-	if o.Count < int(0.8*15*12) || o.Count > int(1.2*15*12)+1 {
-		t.Errorf("%v: AP outside 15*N*[0.8,1.2]", o)
+	if o.Count < 29 || o.Count > 44 { // 3.3 per shown level (11) * [0.8, 1.2]; the retro asked for 37
+		t.Errorf("%v: AP outside [29, 44]", o)
 	}
 	s.AP = 500
 	after = generateObjectives(&s, c, 12)
@@ -201,7 +197,7 @@ func TestLevelUpRealData10To11(t *testing.T) {
 	if err := LevelUp(&s, c, config.Default(), noon); err != nil {
 		t.Fatal(err)
 	}
-	if s.Level != 11 || s.ObjectivesLevel != 11 || len(s.Objectives) < 2 || len(s.Objectives) > 6 {
+	if s.Level != 11 || s.ObjectivesLevel != 11 || len(s.Objectives) < 2 || len(s.Objectives) > maxObjectives {
 		t.Fatalf("level %d, objectives %d %v", s.Level, s.ObjectivesLevel, s.Objectives)
 	}
 	if !GeneratedLevel(c, 11) || GeneratedLevel(c, 10) || GeneratedLevel(c, 9) {
@@ -212,7 +208,7 @@ func TestLevelUpRealData10To11(t *testing.T) {
 		t.Errorf("stock removed: %v", s.Inventory)
 	}
 	for _, o := range s.Objectives {
-		if o.Kind == "own_resource" && slices.ContainsFunc(baseResources, func(b baseResource) bool { return b.id == o.Target }) && o.Count <= s.Inventory[o.Target] {
+		if o.Kind == "own_resource" && slices.Contains(baseResources, o.Target) && o.Count <= s.Inventory[o.Target] {
 			t.Errorf("%v already met with stock %d", o, s.Inventory[o.Target])
 		}
 	}
@@ -273,7 +269,7 @@ func TestProgressGeneratedKinds(t *testing.T) {
 	c.Animals["requin"] = rq
 	s := newBeach(c)
 	s.Level = 3
-	s.ObjectivesLevel = 3
+	s.ObjectivesRules, s.ObjectivesLevel = objectivesRules, 3
 	s.Objectives = []content.Objective{
 		{Kind: "kill", Target: "lapin", Count: 3},
 		{Kind: "ap", Count: 100},

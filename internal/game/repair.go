@@ -2,6 +2,7 @@ package game
 
 import (
 	"log"
+	"time"
 
 	"km650/internal/content"
 )
@@ -73,9 +74,21 @@ func Repair(s *State, c *content.Content) {
 	}
 	assignBookCells(s, c)
 	ensureObjectives(s, c)
+	giveNewManual(s, c)
 	if giveAddon(s, c) {
 		appendLog(s, "Vous recevez : "+Name(c, AddonItem)+".")
 	}
+}
+
+// giveNewManual gives the manuel de survie 7 to the survivors of before 2026-12-31 who own the 6: the outils de jardinage
+// moved from one to the other (retro, news of 2026-12-27: « les possesseurs du manuel 6 reçoivent le 7 »).
+func giveNewManual(s *State, c *content.Content) {
+	const from, to = "manuel_de_survie_6", "manuel_de_survie_7"
+	if _, ok := c.Items[to]; !ok || s.Inventory[from] <= 0 || s.Inventory[to] > 0 || !s.Created.Before(time.Date(2026, 12, 31, 0, 0, 0, 0, time.UTC)) {
+		return
+	}
+	s.Inventory[to] = 1
+	appendLog(s, "Vous recevez : "+Name(c, to)+".")
 }
 
 func (s *State) fallbacks(c *content.Content) []Pos {

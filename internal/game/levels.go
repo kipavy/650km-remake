@@ -46,31 +46,42 @@ func Progress(s *State, c *content.Content) []ObjectiveProgress {
 	}
 	out := make([]ObjectiveProgress, 0, len(objs))
 	for _, o := range objs {
-		have, need := 0, max(o.Count, 1)
-		switch o.Kind {
-		case "own_camp":
-			if s.Camp != nil {
-				have = 1
-			}
-		case "own_item", "own_resource":
-			have = s.Inventory[o.Target]
-		case "kill":
-			have = s.Kills[o.Target]
-		case "ap":
-			have = s.AP
-		case "vital":
-			have = s.Vitals[content.Vital(o.Target)]
-		case "equipped":
-			for _, id := range s.Equipped {
-				if id == o.Target && s.Inventory[id] > 0 {
-					have = 1
-					break
-				}
-			}
-		}
-		out = append(out, ObjectiveProgress{Objective: o, Have: have, Done: have >= need})
+		out = append(out, progressOf(s, o))
 	}
 	return out
+}
+
+// progressOf reports one objective.
+func progressOf(s *State, o content.Objective) ObjectiveProgress {
+	have, need := 0, max(o.Count, 1)
+	switch o.Kind {
+	case "own_camp":
+		if s.Camp != nil {
+			have = 1
+		}
+	case "own_item", "own_resource":
+		have = s.Inventory[o.Target]
+	case "kill":
+		have = s.Kills[o.Target]
+	case "ap":
+		have = s.AP
+	case "friends":
+		// « Posséder 3 ami(s) »; a server with fewer survivors than that would lock everybody at this level, so
+		// being the friend of all of them is enough (choice of the remake).
+		if have = s.Friends; s.FriendsAll {
+			have = max(have, need)
+		}
+	case "vital":
+		have = s.Vitals[content.Vital(o.Target)]
+	case "equipped":
+		for _, id := range s.Equipped {
+			if id == o.Target && s.Inventory[id] > 0 {
+				have = 1
+				break
+			}
+		}
+	}
+	return ObjectiveProgress{Objective: o, Have: have, Done: have >= need}
 }
 
 // LevelUp advances the clocks and passes to the next level when every objective is done and the

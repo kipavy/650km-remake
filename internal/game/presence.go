@@ -3,7 +3,7 @@ package game
 // La montagne de la fidélité (/jeu/presence.html): one cell climbed per day of presence (data/presence.yaml).
 //
 // From the retro page (capture of 2026-12-13, the rules of « Comment ça marche » and its script):
-//   - a presence day starts at Presence.ResetHour (6 h, game time zone); one climb per day;
+//   - a presence day starts at Presence.ResetHour (1 h, game time zone; 6 h before 2026-12-19); one climb per day;
 //   - a missed day never moves the pawn back;
 //   - FlameDays consecutive days light the flame: the "ressource" cells are doubled, from the climb that reaches the
 //     streak (quantiteVue: serieApres() >= serieFlamme); a missed day puts it out;

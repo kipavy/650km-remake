@@ -85,10 +85,10 @@
   key: coma.duration
   expected: "1h"
 - id: coma_wake_vitals
-  ref: "[C]coma.html:272-280"
+  ref: "joueur/raw/maj-2026-12-30-_jeu_jouer_html.html (50 avant décembre 2026, [C]coma.html:272-280)"
   kind: config
   key: coma.wake_vitals
-  expected: "50"
+  expected: "20"
 - id: energy_mode
   ref: "capture-ecarts.md, Relevés en jeu, 14:19 (+30 % d'un coup)"
   kind: config

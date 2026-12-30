@@ -323,6 +323,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 		LevelShown: max(st.Level-1, 0),
 	}
 	d.Player = s.playerChrome(st)
+	d.NewsNew = st.NewsSeen < s.lastNews()
 	d.Monde = s.monde(r, st) // plan 4: jouer.html is built here, not by s.base
 	d.AtCamp = st.Camp != nil && *st.Camp == st.Pos
 	if uid, ok := currentUser(r); ok {
@@ -404,7 +405,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 			Text: s.objectiveText(o), Name: s.name(o.Target), Image: s.image(o.Target),
 			Have: p.Have, Need: need, Remaining: max(need-p.Have, 0), Done: p.Done,
 			Possession: o.Kind == "own_camp" || o.Kind == "own_item" || o.Kind == "equipped",
-			Detail:     o.Kind == "kill" || o.Kind == "ap" || o.Kind == "vital",
+			Detail:     o.Kind == "kill" || o.Kind == "ap" || o.Kind == "vital" || o.Kind == "friends",
 		}
 		allDone = allDone && p.Done
 		switch o.Kind {
@@ -412,6 +413,8 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 			v.Name, v.Image = "Campement", campObjectiveImage
 		case "ap":
 			v.Name = "Points d'aventure"
+		case "friends":
+			v.Name, v.Image = "Ami(s)", friendsObjectiveImage
 		case "vital":
 			v.Name, v.Image = vitalName(content.Vital(o.Target))
 		}
@@ -438,6 +441,8 @@ func (s *server) objectiveText(o content.Objective) string {
 		return "Tuer : " + name
 	case "ap":
 		return "Points d'aventure"
+	case "friends":
+		return "Amis"
 	case "vital":
 		n, _ := vitalName(content.Vital(o.Target))
 		return n + " (%)"

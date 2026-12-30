@@ -313,7 +313,7 @@ func TestValidateGeneratedObjectiveKinds(t *testing.T) {
 		t.Fatalf("ap/vital objectives refused: %v", err)
 	}
 	c.Levels[0].Objectives = []Objective{{Kind: "ap", Target: "bois", Count: 1}, {Kind: "vital", Target: "moral", Count: 80}, {Kind: "vital", Target: "faim", Count: 120}}
-	mustContain(t, c.Validate(), `ap objective must have no target, got "bois"`, `objective targets unknown vital "moral"`, "vital objective count 120")
+	mustContain(t, c.Validate(), `ap or friends objective must have no target, got "bois"`, `objective targets unknown vital "moral"`, "vital objective count 120")
 }
 
 func TestValidateTrapActions(t *testing.T) {

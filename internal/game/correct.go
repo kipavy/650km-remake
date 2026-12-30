@@ -17,7 +17,7 @@ type Correction struct {
 	Island, Cell                        *string // together; Cell as "B3" or "B-3"
 	Item                                *string // with Qty: an item or resource id of the content
 	Qty                                 *int    // >= 0; 0 removes the item
-	WakeComa                            bool    // ends the coma as a normal wake-up (ComaWakeVitals, energy 100)
+	WakeComa                            bool    // ends the coma as a normal wake-up (ComaWakeVitals, ComaWakeEnergy)
 	Cure                                *string // id of the current disease, removed
 }
 

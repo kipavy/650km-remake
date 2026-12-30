@@ -11,14 +11,15 @@ import (
 
 // objectifs.html lists every objective of the level with its state, after the captures
 // sources/retro/2026-11-28-details/pages/jeu/objectifs.html:268-372 (level 0), joueur/pages crawl-jeu_objectifs.html (level 1)
-// and joueur/pages *-goto-jeu_objectifs.html (« niveau 2 » to « niveau 10 »). A card is a title, an optional hint and a
-// state line. Kill and gauge objectives have no capture and their wording is a guess. jouer.html keeps the short
+// and joueur/pages *-goto-jeu_objectifs.html (« niveau 2 » to « niveau 12 »). A card is a title, an optional hint and a
+// state line. Kill objectives have no capture and their wording is a guess. jouer.html keeps the short
 // « Objectifs restants » block.
 
 type objectifCard struct {
 	Image, Name string
 	Class       string // objectif-atteint / objectif-non-atteint
 	Verb, Qty   string // « Posséder », « 50 »
+	Vital       bool   // « Atteindre <span>87% de sante</span>. », « Posséder <span>3 ami(s)</span>. »
 	Unit        string // « unités de » (resources, counted items, adventure points)
 	Equip       bool   // « Etre équipé d'un(e) <span>name</span>. »
 	Hint        string
@@ -36,12 +37,16 @@ type objectifsData struct {
 	LastLevel  bool
 }
 
+const friendsObjectiveImage = "/media/7/images/amis.gif"
+
 // Hints of the retro objectifs.html (joueur/pages captures).
 const (
 	hintResource = "Certaines compétences et artefacts peuvent vous aider à ramasser cette ressource."
 	hintCamp     = "Vous pouvez construire cet élément dans votre campement."
 	hintRecipe   = "Vous pouvez construire cet élément si vous possédez le livre adéquat." // collet tranchant
 	hintBook     = "Les livres se trouvent au hasard de vos déplacements sur l'île."
+	hintFriends  = "Vous pouvez trouver des amis en faisant un appel à l'aide sur les sites de crash."
+	hintVital    = "L'entrainement à la survie n'est pas chose aisée."
 	hintEquip    = "Vous pouvez trouver cet objet ou le fabriquer si vous possédez le livre adéquat."
 )
 
@@ -91,9 +96,13 @@ func (s *server) objectifCard(p game.ObjectiveProgress) objectifCard {
 		c.Name = "point d'aventure"
 		units()
 	case "vital":
-		vn, img := vitalName(content.Vital(o.Target))
-		c.Verb, c.Qty, c.Name, c.Image, c.Guess = "Atteindre", fmt.Sprintf("%d %% de", need), strings.ToLower(vn), img, true
-		c.MissingQty, c.MissingTail = fmt.Sprintf("%d %%", missing), " de "+strings.ToLower(vn)+" pour remplir cet objectif."
+		// retro, level 11 (joueur/pages 2026-12-13T12-17-22-016Z): « sante », « hygiene » without accents
+		_, c.Image = vitalName(content.Vital(o.Target))
+		c.Vital, c.Verb, c.Qty, c.Name, c.Hint = true, "Atteindre", fmt.Sprintf("%d%% de", need), o.Target, hintVital
+		c.MissingQty = fmt.Sprintf("%d%% de %s", missing, o.Target)
+	case "friends":
+		// retro, level 7 (joueur/pages 2026-12-01T21-17-38-856Z); the line of a missing friend is not captured (guess)
+		c.Vital, c.Name, c.Image, c.Hint = true, "ami(s)", friendsObjectiveImage, hintFriends
 	}
 	return c
 }

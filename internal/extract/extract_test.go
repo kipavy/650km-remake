@@ -439,7 +439,7 @@ func TestRetroLevels(t *testing.T) {
 		5:  {{Kind: "own_item", Target: "manuel_de_survie_1", Count: 1}, {Kind: "own_item", Target: "ficelle", Count: 10}, {Kind: "own_item", Target: "hamecon", Count: 5}},
 		6:  {{Kind: "own_item", Target: "livre_de_chasse_1", Count: 1}, {Kind: "own_resource", Target: "viande", Count: 50}, {Kind: "own_item", Target: "collet_tranchant", Count: 1}},
 		7:  {{Kind: "own_item", Target: "livre_de_peche_1", Count: 1}, {Kind: "own_resource", Target: "poisson", Count: 25}, {Kind: "equipped", Target: "canne_a_peche", Count: 1}},
-		8:  {{Kind: "own_resource", Target: "coquillage", Count: 100}, {Kind: "own_resource", Target: "tole", Count: 100}, {Kind: "own_resource", Target: "bois", Count: 100}},
+		8:  {{Kind: "own_resource", Target: "coquillage", Count: 100}, {Kind: "own_resource", Target: "tole", Count: 100}, {Kind: "own_resource", Target: "bois", Count: 100}, {Kind: "friends", Count: 3}},
 		9:  {{Kind: "own_resource", Target: "silex", Count: 100}, {Kind: "own_resource", Target: "os", Count: 100}, {Kind: "own_resource", Target: "tissu", Count: 100}},
 		10: {{Kind: "own_item", Target: "lingette_parfumee", Count: 1}},
 	}

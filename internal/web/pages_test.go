@@ -318,7 +318,7 @@ func TestGeneratedObjectivesOnJouer(t *testing.T) {
 	c := e.player(t)
 	e.setState(t, func(s *game.State) {
 		s.Level = 3
-		s.ObjectivesLevel = 3
+		s.ObjectivesRules, s.ObjectivesLevel = 2, 3
 		s.Objectives = []content.Objective{
 			{Kind: "kill", Target: "crabe", Count: 2},
 			{Kind: "ap", Count: 150},

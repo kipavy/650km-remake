@@ -31,6 +31,8 @@ type pageBase struct {
 	ComaMap        bool          // coma.html: clic_carte.jpg instead of the mini-map
 	Monde          mondeView     // plan 4: data of the bloc_monde_* fragments (monde.go)
 
+	NewsNew bool // a news not read yet: « Nouveau » on the News link
+
 	Options store.UserOptions // options.html of the player (flash headers, tooltips)
 }
 
@@ -65,6 +67,7 @@ func (s *server) base(w http.ResponseWriter, r *http.Request, st *game.State) pa
 	b := s.chrome(r)
 	if st != nil {
 		b.Player = s.playerChrome(st)
+		b.NewsNew = st.NewsSeen < s.lastNews()
 	}
 	b.Monde = s.monde(r, st)
 	b.Flash = takeFlash(w, r)
@@ -76,6 +79,16 @@ func (s *server) base(w http.ResponseWriter, r *http.Request, st *game.State) pa
 func (s *server) loadState(w http.ResponseWriter, r *http.Request, onNew func(uid int64)) (game.State, bool) {
 	st, _, ok := s.load(w, r, onNew, false)
 	return st, ok
+}
+
+// friends is the number of friends of uid, and whether every other survivor is one (game.State.Friends, FriendsAll).
+func (s *server) friends(uid int64) (int, bool, error) {
+	n, err := s.st.FriendCount(uid)
+	if err != nil {
+		return 0, false, err
+	}
+	others, err := s.st.OtherPlayers(uid)
+	return n, n >= others, err
 }
 
 // load is loadState; with takeLog it also returns the log lines not shown yet and marks them seen.
@@ -101,6 +114,10 @@ func (s *server) load(w http.ResponseWriter, r *http.Request, onNew func(uid int
 		return st, nil, false
 	}
 	if err != nil {
+		s.serverError(w, err)
+		return st, nil, false
+	}
+	if st.Friends, st.FriendsAll, err = s.friends(uid); err != nil {
 		s.serverError(w, err)
 		return st, nil, false
 	}
@@ -158,8 +175,14 @@ func (s *server) postHandlerTo(page string, parse func(form url.Values) (mutatio
 		}
 		uid, _ := currentUser(r)
 		var res game.Result
-		err := s.st.WithPlayer(uid, func(st *game.State) error {
+		friends, all, err := s.friends(uid)
+		if err != nil {
+			s.serverError(w, err)
+			return
+		}
+		err = s.st.WithPlayer(uid, func(st *game.State) error {
 			game.Repair(st, s.content) // as loadState, so the mutation sees what a GET shows
+			st.Friends, st.FriendsAll = friends, all
 			var err error
 			res, err = fn(st)
 			return err

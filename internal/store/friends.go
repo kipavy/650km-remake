@@ -86,6 +86,13 @@ func (s *Store) FriendCount(uid int64) (int, error) {
 	return friendCount(context.Background(), s.db, uid)
 }
 
+// OtherPlayers is the number of survivors but uid: the accounts that never played (an admin's) are left out.
+func (s *Store) OtherPlayers(uid int64) (int, error) {
+	var n int
+	err := s.db.QueryRow(`SELECT COUNT(*) FROM players WHERE user_id <> ?`, uid).Scan(&n)
+	return n, err
+}
+
 // mustExist is ErrNoUser when there is no account uid.
 func mustExist(ctx context.Context, q querier, uid int64) error {
 	var n int

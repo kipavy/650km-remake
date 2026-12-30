@@ -1,0 +1,35 @@
+# Mises à jour officielles du rétro après le wiki (écrit à la main, non généré) : news de /jeu/accueil.html, relevées le
+# 30/12/2026 (joueur/raw/maj-2026-12-30-_jeu_accueil_html.html). Les news disent ce qui change, rarement les chiffres : ce
+# qu'elles ne donnent pas est guess (note de chaque entrée). Les recettes remplacent celles de recipes.yaml.
+#
+# Pas repris : les anti venin (la morsure venimeuse des ruines n'est pas dans nos salles, venues du wiki), la meute et les
+# points de vie persistants du sanglier furieux (sa quête donne directement la récompense).
+items:
+  - {id: livre_d_armes_6, name: Livre d'armes 6, image: "Livre_d'arme_5.gif", category: book, slot: "", durability: 0, book_level: 30, source: guess} # retro : le livre existe ; niveau et image guess
+  - {id: manuel_de_survie_7, name: Manuel de survie 7, image: Manuel_de_survie_6.gif, category: book, slot: "", durability: 0, book_level: 35, source: guess} # retro : le livre existe ; niveau et image guess
+  - {id: lance_razorback, name: Lance Razorback, image: 22669162.gif, category: weapon, subcategory: armes, slot: arme, durability: 40, book_level: 0, attack: 30, two_handed: true, weapon_type: hast, source: guess} # retro : « moins redoutable mais bien plus solide » que l'empoisonnée (40, 10)
+  - {id: anti_poison_leger, name: Anti poison léger, image: "Fiole_d'anti_poison_léger.gif", category: bidouille, subcategory: sante, retro_id: 3900, retro_id_source: guess, slot: "", durability: 0, book_level: 0, use: {cures: [poison_leger, poison_virulent], reduce_disease_hours: 10}, source: guess} # retro : le remède existe ; heures comme les autres familles
+  - {id: anti_poison_moyen, name: Anti poison moyen, image: "Fiole_d'anti_poison_léger.gif", category: bidouille, subcategory: sante, retro_id: 3901, retro_id_source: guess, slot: "", durability: 0, book_level: 0, use: {cures: [poison_leger, poison_virulent], reduce_disease_hours: 20}, source: guess} # retro : le remède existe ; heures comme les autres familles
+  - {id: anti_poison_fort, name: Anti poison fort, image: "Fiole_d'anti_poison_léger.gif", category: bidouille, subcategory: sante, retro_id: 3902, retro_id_source: guess, slot: "", durability: 0, book_level: 0, use: {cures: [poison_leger, poison_virulent], reduce_disease_hours: 30}, source: guess} # retro : le remède existe ; heures comme les autres familles
+  - {id: anti_poison_parfait, name: Anti poison parfait, image: "Fiole_d'anti_poison_léger.gif", category: bidouille, subcategory: sante, retro_id: 3903, retro_id_source: guess, slot: "", durability: 0, book_level: 0, use: {cures: [poison_leger, poison_virulent]}, source: guess} # retro : le remède existe ; heures comme les autres familles
+recipes:
+  # « Avoir le livre d'armes 6. Réunir 50 plombs et 10 charbons de bois. Tu obtiens 50 billes de plomb d'un coup. »
+  - {item: billes_de_plomb, book: livre_d_armes_6, needs: {plomb: 50, charbon_de_bois: 10}, count: 50, retro_id: 5900, retro_id_source: guess, source: retro}
+  # « Avec de la poudre noire, elles deviennent des munitions pour le pistolet à silex » : livre et quantités guess
+  - {item: munitions_pour_pistolet_a_silex, book: livre_d_armes_6, needs: {billes_de_plomb: 10, poudre_noire: 1}, count: 10, retro_id: 5907, retro_id_source: guess, source: guess}
+  # « Là encore, un livre t'ouvre la voie » : livre et ingrédients guess
+  - {item: cristaux_luminescents, book: livre_d_outillage_4, needs: {quartz: 10, opale: 5}, count: 1, retro_id: 5901, retro_id_source: guess, source: guess}
+  # manuel 7 : retro ; « demande aussi moins de matériaux » : quantités guess (moitié de celles du wiki)
+  - {item: outils_de_jardinage, book: manuel_de_survie_7, needs: {cordelette: 3, lame_en_fer: 1, pointe_en_fer: 3, tissu_de_polissage: 1}, count: 1, retro_id: 5161, retro_id_source: guess, source: guess}
+  # « Tu ne peux en porter qu'une à la fois, et une fois le sanglier furieux abattu, la quête est terminée pour de bon »
+  - {item: lance_empoisonnee, book: "", needs: {amanite_phalloide: 50, bois: 50, ficelle: 2}, count: 1, until_quest: la_chasse_aux_animaux_dangereux, max_owned: 1, retro_id: 5130, retro_id_source: guess, source: wiki}
+  # « les vainqueurs du sanglier débloquent une nouvelle arme à fabriquer » : ingrédients guess
+  - {item: lance_razorback, book: "", needs: {bois: 50, ficelle: 10, os: 50, lame_en_fer: 1}, count: 1, quest: la_chasse_aux_animaux_dangereux, retro_id: 5902, retro_id_source: guess, source: guess}
+  # anti poison : livres d'herbologie 1 à 4 (retro : « rejoignent les livres d'herbologie », quatre niveaux) ; plantes guess
+  - {item: anti_poison_leger, book: livre_d_herbologie_1, needs: {salsepareille: 20, bois: 20, mortier_pilon: 1}, count: 1, retro_id: 5903, retro_id_source: guess, source: guess}
+  - {item: anti_poison_moyen, book: livre_d_herbologie_2, needs: {scabieuse_succise: 20, bois: 50, casserole_en_tole: 1}, count: 1, retro_id: 5904, retro_id_source: guess, source: guess}
+  - {item: anti_poison_fort, book: livre_d_herbologie_3, needs: {salsepareille: 50, bois: 20, mortier_pilon: 2}, count: 1, retro_id: 5905, retro_id_source: guess, source: guess}
+  - {item: anti_poison_parfait, book: livre_d_herbologie_4, needs: {salsepareille: 50, scabieuse_succise: 50, casserole_en_tole: 1}, count: 1, retro_id: 5906, retro_id_source: guess, source: guess}
+remedies:
+  poison_leger: [anti_poison_leger, anti_poison_moyen, anti_poison_fort, anti_poison_parfait]
+  poison_virulent: [anti_poison_leger, anti_poison_moyen, anti_poison_fort, anti_poison_parfait]

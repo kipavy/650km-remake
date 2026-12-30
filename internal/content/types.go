@@ -234,7 +234,12 @@ type Recipe struct {
 	// RetroIDSource is "retro" for it and "guess" for the ids >= 5000 we gave.
 	RetroID       int    `yaml:"retro_id,omitempty"`
 	RetroIDSource string `yaml:"retro_id_source,omitempty"`
-	Source        string `yaml:"source"`
+	// Quest opens the recipe once that quest is finished, UntilQuest closes it then; MaxOwned, when > 0, refuses a craft that
+	// would leave more units than that (« Tu ne peux en porter qu'une à la fois »).
+	Quest      string `yaml:"quest,omitempty"`
+	UntilQuest string `yaml:"until_quest,omitempty"`
+	MaxOwned   int    `yaml:"max_owned,omitempty"`
+	Source     string `yaml:"source"`
 }
 
 type Objective struct {
@@ -285,6 +290,8 @@ type Content struct {
 	Ancients Ancients
 	Brothers Brothers
 	Presence Presence // la montagne de la fidélité (presence.html)
+	Updates  Updates  // official updates of the retro (updates.go)
+	News     []News   // news of the remake, latest first (updates.go)
 }
 
 // CellLabel returns the label of a grid cell, e.g. (3,3) -> "D4".

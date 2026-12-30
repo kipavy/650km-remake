@@ -195,7 +195,7 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 	if acts, ok := ruinAvailable(s, c, cfg, now); ok {
 		return acts
 	}
-	today := dayIn(now, location(cfg))
+	today := gameDay(cfg, now)
 	camp := atCamp(s)
 	var out []content.Action
 	for _, a := range cellActions(s, c) {
@@ -299,14 +299,15 @@ func leaveComa(s *State, c *content.Content, cfg config.Config, now time.Time, r
 	return nil
 }
 
-// wakeFromComa ends the coma: every gauge at the wake level, energy full, at the wake position.
+// wakeFromComa ends the coma at the wake position: every gauge at the wake level. The energy is that of before the coma
+// plus what Advance recovered during it, at least ComaWakeEnergy (retro, news of 2026-12-19); the disease goes on.
 func wakeFromComa(s *State, c *content.Content, cfg config.Config, res *Result) {
 	s.InComa = false
 	wake := max(cfg.ComaWakeVitals, 1)
 	for _, v := range []content.Vital{content.Sante, content.Faim, content.Soif, content.Hygiene} {
 		s.Vitals[v] = wake
 	}
-	s.Vitals[content.Energie] = 100
+	s.Vitals[content.Energie] = max(s.Vitals[content.Energie], cfg.ComaWakeEnergy)
 	s.Pos = wakePos(s, c)
 	visit(s, s.Pos)
 	res.Messages = append(res.Messages, "Vous sortez du coma.")
@@ -417,7 +418,7 @@ func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Inp
 		return refuse("Vous n'avez pas assez d'énergie.")
 	}
 	if act.OncePerDay {
-		today := dayIn(now, location(cfg))
+		today := gameDay(cfg, now)
 		if s.DailyDone[act.ID] == today {
 			return refuse("Vous avez déjà fait cela aujourd'hui.")
 		}
@@ -492,7 +493,7 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		res.Messages = append(res.Messages, "Vous trouvez 1 x campement.")
 		// The hamac is no longer given here: the retro builds it for free from campement.html (Build).
 	case "nap":
-		today := dayIn(now, location(cfg))
+		today := gameDay(cfg, now)
 		switch {
 		case !atCamp(s):
 			return refuse("Vous devez être à votre campement.")

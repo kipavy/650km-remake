@@ -18,14 +18,14 @@ func ticketKey(minijeu string) string { return "ticket:" + minijeu }
 
 // TicketsLeft is the number of tickets of game minijeu the player can still scratch today (cfg.Location): 1 or 0.
 func TicketsLeft(s *State, cfg config.Config, minijeu string, now time.Time) int {
-	if s.DailyDone[ticketKey(minijeu)] == dayIn(now, location(cfg)) {
+	if s.DailyDone[ticketKey(minijeu)] == gameDay(cfg, now) {
 		return 0
 	}
 	return 1
 }
 
 // Scratch advances the clocks and scratches today's ticket of game minijeu (retro: gratter_ticket.html?minijeu=). One
-// ticket per game and per day, reset at midnight (cfg.Location, forum:37205); the three games are independent. Tickets
+// ticket per game and per day, reset at DailyResetHour (retro, 2026-12-19; midnight before, forum:37205); the three games are independent. Tickets
 // are free and allowed in a coma, as the extras page is outside the island, but refused during a pause, like every
 // action (Do). A refusal leaves s untouched.
 func Scratch(s *State, c *content.Content, cfg config.Config, r RNG, minijeu string, now time.Time) (Result, error) {
@@ -38,7 +38,7 @@ func Scratch(s *State, c *content.Content, cfg config.Config, r RNG, minijeu str
 	if Paused(&w) {
 		return Result{}, refuse(PausedMessage)
 	}
-	key, today := ticketKey(minijeu), dayIn(now, location(cfg))
+	key, today := ticketKey(minijeu), gameDay(cfg, now)
 	if w.DailyDone[key] == today {
 		return Result{}, refuse("Vous avez déjà gratté ce ticket aujourd'hui. Revenez demain !")
 	}

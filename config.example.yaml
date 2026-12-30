@@ -28,7 +28,8 @@ decay:                     # points lost per hour: Grimoire 2008 (forum:46409.5)
 
 coma:
   duration: "1h"           # retro (coma.html:272); V2: 4h
-  wake_vitals: 50          # santé, faim, soif, hygiène at wake-up; énergie goes to 100 (forum:46409)
+  wake_vitals: 20          # retro (coma.html, 2026-12-30): santé, faim, soif, hygiène at wake-up (50 before 2026-12)
+  wake_energy: 30          # retro (news of 2026-12-19): the energy of before the coma plus its recovery, at least this
 
 gather:                    # normal = round(randint(base) x (1 + bonus)), bonus capped at bonus_cap
   base: [1, 10]            # forum:19402.50

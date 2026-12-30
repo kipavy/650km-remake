@@ -17,8 +17,8 @@ func TestPausedActionsRefused(t *testing.T) {
 	ca, a := e.robinson(t)
 	cb, b := e.survivor(t, "Vendredi")
 	e.friends(t, a, b)
-	e.stateOf(t, a, func(s *game.State) { s.Inventory = map[string]int{"bois": 10}; s.Pos = s.Start })
-	e.stateOf(t, b, func(s *game.State) { s.Inventory = map[string]int{"feuille": 10}; s.Pos = s.Start })
+	e.stateOf(t, a, func(s *game.State) { openTrades(s); s.Inventory = map[string]int{"bois": 10}; s.Pos = s.Start })
+	e.stateOf(t, b, func(s *game.State) { openTrades(s); s.Inventory = map[string]int{"feuille": 10}; s.Pos = s.Start })
 	if rec := e.ajaxGet(t, ca, "/jeu/options.html?action=pause", map[string]string{"Sec-Fetch-Site": "cross-site"}); rec.Code != http.StatusForbidden {
 		t.Fatalf("cross-site: %d", rec.Code)
 	}

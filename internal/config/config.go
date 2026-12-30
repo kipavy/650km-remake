@@ -27,6 +27,7 @@ type Config struct {
 	CraftEnergy           int
 	StartTea              int
 	ComaWakeVitals        int
+	ComaWakeEnergy        int // least energy at wake-up; the energy of before the coma and its recovery are kept
 	Disease               DiseaseConfig
 	Hunt                  HuntConfig
 	Travel                TravelConfig
@@ -76,7 +77,8 @@ func Default() Config {
 		BookOtherChance:       1,
 		CraftEnergy:           0,
 		StartTea:              50,
-		ComaWakeVitals:        50,
+		ComaWakeVitals:        20,
+		ComaWakeEnergy:        30,
 		Disease:               DefaultDisease(),
 		Hunt:                  DefaultHunt(),
 		Travel:                DefaultTravel(),

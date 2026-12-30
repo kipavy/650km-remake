@@ -67,9 +67,9 @@ func TestComaPage(t *testing.T) {
 	for _, want := range []string{
 		"Coma", "Vous êtes dans le coma suite à une attaque puissante ou à une maladie. La durée du coma est d'une heure.",
 		"Quand vous vous réveillerez, vous aurez les statistiques suivantes:",
-		"Energie: 100% | Santé: 50% | Faim: 50% | Soif: 50% | Hygiène: 50%",
+		"Energie: celle d'avant le coma, plus la récupération (30% minimum) | Santé: 20% | Faim: 20% | Soif: 20% | Hygiène: 20%",
 		"De plus, votre coma ne vous aura fait perdre aucune ressource", "Avancement de la phase de réveil",
-		"Vous pourrez sortir du coma dans 30 minutes",
+		"Il vous reste 1 heure de coma", "Un pet de lapin te sort du coma immédiatement.",
 	} {
 		if !strings.Contains(text, want) {
 			t.Errorf("coma.html lacks %q", want)
@@ -91,7 +91,7 @@ func TestSortirComaTooEarly(t *testing.T) {
 	c := e.player(t)
 	e.inComa(t, 20*time.Minute)
 	rec := e.ajaxGet(t, c, "/jeu/sortir_coma.html", sameOrigin)
-	if rec.Code != http.StatusOK || !strings.Contains(flat(rec.Body.String()), "Vous pourrez sortir du coma dans 20 minutes") {
+	if rec.Code != http.StatusOK || !strings.Contains(flat(rec.Body.String()), "Il vous reste 1 heure de coma") {
 		t.Fatalf("status %d: %s", rec.Code, flat(rec.Body.String()))
 	}
 	if s := e.state(t); !s.InComa || s.Vitals[content.Energie] != 0 {
@@ -111,7 +111,7 @@ func TestSortirComaTooEarly(t *testing.T) {
 	if rec.Code != http.StatusSeeOther || rec.Header().Get("Location") != "/jeu/jouer.html" {
 		t.Fatalf("exit: %d %q", rec.Code, rec.Header().Get("Location"))
 	}
-	if s := e.state(t); s.InComa || s.Vitals[content.Energie] != 100 || s.Vitals[content.Sante] != 50 {
+	if s := e.state(t); s.InComa || s.Vitals[content.Energie] != 30 || s.Vitals[content.Sante] != 20 {
 		t.Errorf("after the exit: coma %v, energy %d, health %d", s.InComa, s.Vitals[content.Energie], s.Vitals[content.Sante])
 	}
 	if rec := e.ajaxGet(t, c, "/jeu/sortir_coma.html", sameOrigin); rec.Code != http.StatusFound || rec.Header().Get("Location") != "/jeu/jouer.html" {

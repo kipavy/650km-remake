@@ -90,6 +90,18 @@ func fabSectionOf(cat *fabCat, it content.Item) (int, string) {
 	return 0, cat.Title
 }
 
+// fabItem is the product of a recipe as the page files it: the lead balls are quest objects made under « bidouilles
+// d'outillage » (retro, news of 2026-12-23), a resource (cristaux luminescents) goes with the raw materials (guess).
+func (s *server) fabItem(id string) content.Item {
+	it := s.content.Items[id]
+	if _, ok := s.content.Resources[id]; ok {
+		it.Category, it.Subcategory = "bidouille", "matiere_premiere"
+	} else if id == "billes_de_plomb" {
+		it.Category, it.Subcategory = "bidouille", "outillage"
+	}
+	return it
+}
+
 func fabCatOf(it content.Item) *fabCat {
 	for i := range fabCats {
 		for _, c := range fabCats[i].Categories {
@@ -169,7 +181,7 @@ func (s *server) fabrication(w http.ResponseWriter, r *http.Request) {
 	}
 	if cat != nil { // without a known ?id= the retro shows the menu alone
 		for _, rec := range game.Craftable(&st, s.content) {
-			it := s.content.Items[rec.Item]
+			it := s.fabItem(rec.Item)
 			if fabCatOf(it) != cat {
 				continue
 			}
@@ -232,7 +244,7 @@ func (s *server) craftPost() http.HandlerFunc {
 			return nil, "Cette fabrication n'existe pas.", page
 		}
 		back := page
-		if c := fabCatOf(s.content.Items[item]); c != nil {
+		if c := fabCatOf(s.fabItem(item)); c != nil {
 			back += "?id=" + strconv.Itoa(c.ID)
 		}
 		n, err := strconv.Atoi(f["quantite"])

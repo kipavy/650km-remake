@@ -46,6 +46,7 @@ type State struct {
 	Islands          []string            `json:",omitempty"` // discovered island ids, sorted
 	Objectives       []content.Objective `json:",omitempty"` // generated objectives of ObjectivesLevel (levels beyond the data)
 	ObjectivesLevel  int                 `json:",omitempty"`
+	ObjectivesRules  int                 `json:",omitempty"` // objectivesRules they were drawn with
 	ObjectivesIsland string              `json:",omitempty"` // island the generated objectives were drawn for
 	Traps            []Trap              `json:",omitempty"` // placed traps
 	ShopPoints       int                 `json:",omitempty"` // fictitious shop currency
@@ -57,6 +58,12 @@ type State struct {
 	Offering  *Offering                `json:",omitempty"` // offering in progress, at most one (4c)
 	NowelFrom *Pos                     `json:",omitempty"` // cell the player flew to Nowel from, nil off Nowel (4c)
 	Presence  *Presence                `json:",omitempty"` // la montagne de la fidélité (presence.html), nil before the first climb
+
+	// Friends is the number of friends, FriendsAll whether every other survivor is one: they live in the store, the web
+	// layer sets them before the objectives are read or a level is passed.
+	Friends    int  `json:"-"`
+	FriendsAll bool `json:"-"`
+	NewsSeen   int  `json:",omitempty"` // id of the last news read (accueil.html)
 
 	PausedUntil time.Time `json:",omitzero"` // pause (options.html): the earliest exit; zero when the player is not in pause
 	PausedAt    time.Time `json:",omitzero"` // start of the pause: Unpause shifts the timers by its real length

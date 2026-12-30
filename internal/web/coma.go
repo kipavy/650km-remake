@@ -58,6 +58,7 @@ type comaData struct {
 	pageBase
 	Duration string // « d'une heure »
 	Wake     []comaWake
+	Energy   int // least energy at wake-up
 	Ready    bool
 	Left     string // time left before the player can wake up, when not Ready
 }
@@ -85,6 +86,18 @@ func frenchDuration(d time.Duration) string {
 	return fmt.Sprintf("%d minutes", m)
 }
 
+// frenchLeft is the time left on coma.html: « 1 heure » (retro, 2026-12-30: whole hours, rounded up).
+func frenchLeft(d time.Duration) string {
+	if d <= 0 {
+		return "0 minute"
+	}
+	h := int((d + time.Hour - 1) / time.Hour)
+	if h > 1 {
+		return fmt.Sprintf("%d heures", h)
+	}
+	return "1 heure"
+}
+
 func (s *server) comaView(w http.ResponseWriter, r *http.Request, st *game.State, f *flash) comaData {
 	// the real length of a coma: ComaDuration / TimeMultiplier, as enterComa
 	mult := s.cfg.TimeMultiplier
@@ -100,10 +113,11 @@ func (s *server) comaView(w http.ResponseWriter, r *http.Request, st *game.State
 		d.Flash = f
 	}
 	wake := max(s.cfg.ComaWakeVitals, 1)
-	d.Wake = []comaWake{{"Energie", 100}, {"Santé", wake}, {"Faim", wake}, {"Soif", wake}, {"Hygiène", wake}}
+	d.Energy = s.cfg.ComaWakeEnergy
+	d.Wake = []comaWake{{"Santé", wake}, {"Faim", wake}, {"Soif", wake}, {"Hygiène", wake}}
 	d.Ready = !s.now().Before(st.ComaUntil)
 	if !d.Ready {
-		d.Left = frenchDuration(st.ComaUntil.Sub(s.now()))
+		d.Left = frenchLeft(st.ComaUntil.Sub(s.now()))
 	}
 	d.ComaMap = true
 	return d

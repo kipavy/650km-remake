@@ -4,6 +4,7 @@ import (
 	"errors"
 	"math"
 	"testing"
+	"time"
 
 	"km650/internal/config"
 	"km650/internal/content"
@@ -54,12 +55,15 @@ func TestTicketOncePerDay(t *testing.T) {
 			t.Errorf("%s: the games are independent: %v", g, err)
 		}
 	}
-	midnight := paris(2026, 12, 2, 0, 0)
-	if TicketsLeft(&s, cfg, "grattageAventure", midnight) != 1 {
-		t.Error("no new ticket at midnight")
+	reset := paris(2026, 12, 2, 1, 0)
+	if TicketsLeft(&s, cfg, "grattageAventure", reset.Add(-time.Minute)) != 0 {
+		t.Error("a new ticket before 1:00")
 	}
-	if _, err := Scratch(&s, c, cfg, r, "grattageAventure", midnight); err != nil {
-		t.Errorf("next day at 00:00: %v", err)
+	if TicketsLeft(&s, cfg, "grattageAventure", reset) != 1 {
+		t.Error("no new ticket at 1:00")
+	}
+	if _, err := Scratch(&s, c, cfg, r, "grattageAventure", reset); err != nil {
+		t.Errorf("next day at 1:00: %v", err)
 	}
 }
 
