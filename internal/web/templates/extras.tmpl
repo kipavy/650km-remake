@@ -1,7 +1,7 @@
 {{/*
   Page « Mini-jeux ». Source : sources/retro/2026-11-28-details/pages/jeu/extras.html:269-332 (trois tickets à gratter,
-  ids et classes d'origine, y compris les id répétés). Absents volontairement (§19) : le tir aux lapins, son tableau
-  #scorePersonnel et le classement .classement (SWF non capturé, noms de vrais joueurs).
+  ids et classes d'origine, y compris les id répétés), puis le tir aux lapins (l. 334-392 ; les joueurs sont ceux du serveur).
+  guess : les classements des concours en cours, en bas de page.
   guess : le message du ticket gratté en tête de page (la page de résultat d'origine n'est pas capturée) et la classe
   « caution » de « Parties Restantes » à 0 (règle .infos_minijeu_droite .caution de style.css). À 0, le ticket n'est
   plus un lien (guess).
@@ -25,6 +25,50 @@
 <div class="infos_minijeu_droite">
     <p class="titre">Parties Restantes:</p>
     <p class="{{if gt .Left 0}}normal{{else}}caution{{end}}">{{.Left}}</p>
+</div>
+{{end}}
+<div id="extras-texte-jeux" style="width:700px;">
+    <h2>Tir aux lapins</h2>
+    <div class="souligne"></div>
+    Le tir au lapin est un mini-jeu qui vous met dans la peau d'un chasseur <b>(1 partie de 60 secondes par jour)</b>.
+    Tirez sur les cibles et gagnez des lots, plus la cible est éloignée et rapide et plus vous gagnez des points.
+    Seul le meilleur score de la semaine compte. Chaque dimanche soir, le palmarès est arrêté et les 10 meilleurs chasseurs reçoivent leurs lots le lundi matin.
+</div>
+<div class="infos_minijeu_gauche">
+    <h2>Cette semaine</h2>
+    <table id="scorePersonnel">
+        <tr><th>Score</th><th>Place</th></tr>
+        <tr><td>{{if .Lapin.Best}}{{.Lapin.Best}}{{else}}-{{end}}</td><td>{{if .Lapin.Rank}}{{.Lapin.Rank}}{{else}}-{{end}}</td></tr>
+    </table>
+</div>
+<div id="minijeu">
+    {{if gt .Lapin.Left 0}}<a href="/jeu/jouer_tir_lapin.html">
+        <img src="/media/7/images/chasser_lapins.jpg" alt="Jouer" />
+    </a>{{else}}<img src="/media/7/images/chasser_lapins.jpg" alt="Jouer" />{{end}}
+</div>
+<div class="infos_minijeu_droite">
+    <p class="titre">Parties Restantes:</p>
+    <p class="{{if gt .Lapin.Left 0}}normal{{else}}caution{{end}}">{{.Lapin.Left}}</p>
+</div>
+<div class="spacer2" ></div>
+<div class="classement">
+    <p id="titre">Classement des meilleurs scores de la semaine en cours:</p>
+    <ul id="joueurs">
+        {{range $i, $p := .Lapin.Top}}<li>{{if $i}}| {{end}}{{$p.Login}} <b>{{$p.Score}}</b></li>
+        {{else}}<li>Personne n'a encore joué cette semaine.</li>{{end}}
+    </ul>
+    <a class="lien_gauche" href="/jeu/classement_semaine_lapin.html">Détail du classement de la semaine</a>
+    <a class="lien_droite" href="/jeu/historique_lapin.html">Voir l'historique</a>
+</div>
+{{range .Boards}}
+<div class="spacer2" ></div>
+<h2>{{.Name}} : le classement</h2>
+<div class="souligne"></div>
+<div class="classement">
+    <ul id="joueurs">
+        {{range $i, $p := .Top}}<li>{{if $i}}| {{end}}{{$p.Rank}}. {{$p.Login}} <b>{{$p.Score}}</b></li>
+        {{else}}<li>Personne n'est encore classé.</li>{{end}}
+    </ul>
 </div>
 {{end}}
 <div class="spacer2" ></div>

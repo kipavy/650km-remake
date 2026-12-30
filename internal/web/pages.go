@@ -117,6 +117,10 @@ func (s *server) load(w http.ResponseWriter, r *http.Request, onNew func(uid int
 		s.serverError(w, err)
 		return st, nil, false
 	}
+	if err := s.contests(uid, &st); err != nil {
+		s.serverError(w, err)
+		return st, nil, false
+	}
 	if st.Friends, st.FriendsAll, err = s.friends(uid); err != nil {
 		s.serverError(w, err)
 		return st, nil, false

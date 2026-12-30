@@ -170,6 +170,12 @@ func (s *server) ajaxAction(w http.ResponseWriter, r *http.Request) {
 			s.serverError(w, err)
 			return
 		}
+		if err == nil {
+			if err := s.recordScores(uid, &st); err != nil {
+				s.serverError(w, err)
+				return
+			}
+		}
 	}
 	var extra []template.HTML
 	if bad == "" && refused == "" {

@@ -67,6 +67,8 @@ type State struct {
 	NewsSeen   int       `json:",omitempty"` // id of the last news read (accueil.html)
 
 	WeatherDay   string               `json:",omitempty"` // game day whose weather is applied (weather.go)
+	Rabbit       *RabbitHunt          `json:",omitempty"` // le tir aux lapins (rabbit.go), replaced and never changed in place
+	Due          []ContestScore       `json:",omitempty"` // finished contests whose lot is not paid yet (contest.go)
 	Race         *RaceRun             `json:",omitempty"` // le trophée 650km (regatta.go), replaced and never changed in place
 	Temple       *TempleState         `json:",omitempty"` // the Temple des devs (temple.go), replaced and never changed in place
 	Hina         *HinaRun             `json:",omitempty"` // le mariage d'Hina (hina.go), replaced and never changed in place

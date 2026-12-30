@@ -11,7 +11,8 @@ import (
 
 // La grande fête d'Halloween ! (wiki page of that name, « Objets de quête », « Animaux évènement »): ghosts carry the tools
 // that pick pumpkins, worth 1, 10 or 100 points. The contest was held on 14 November 2008 for 14 hours; here it runs from
-// Halloween to that day, every year (guess). The prize of the first player, a costume drawn to order, is left out.
+// Halloween to that day, every year (guess). The prize of the first player, a costume drawn to order, is
+// left out: see contestLots.
 
 const (
 	pumpkinFrom, pumpkinUntil = "10-31", "11-14"
@@ -201,6 +202,7 @@ func advancePumpkins(s *State, cfg config.Config, now time.Time) {
 			}
 		}
 	}
+	addDue(s, ContestScore{ContestHalloween, lastEdition(pumpkinFrom, cfg, now), points})
 	for _, p := range pumpkins {
 		delete(s.Inventory, p.id)
 	}

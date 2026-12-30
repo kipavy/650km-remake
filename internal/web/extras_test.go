@@ -47,10 +47,10 @@ func TestExtrasMarkup(t *testing.T) {
 			t.Errorf("extras.html lacks %q", want)
 		}
 	}
-	if n := strings.Count(body, `id="minijeu"`); n != 3 {
-		t.Errorf("%d tickets", n)
+	if n := strings.Count(body, `id="minijeu"`); n != 4 {
+		t.Errorf("%d games, want three tickets and the rabbits", n)
 	}
-	for _, bad := range []string{"lapin", "Lapin", "classement", "scorePersonnel", "Bientôt", "nemopointisland", "Shotoxy"} {
+	for _, bad := range []string{"Bientôt", "nemopointisland", "Shotoxy"} {
 		if strings.Contains(body, bad) {
 			t.Errorf("extras.html shows %q", bad)
 		}

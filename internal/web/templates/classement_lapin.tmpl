@@ -1,0 +1,71 @@
+{{/*
+  Classement de la semaine et historique du tir aux lapins. Source : sources/retro/2026-11-28-jeu/pages/jeu/classement_semaine_lapin.html et
+  historique_lapin.html (balisage et textes d'origine) ; les joueurs sont ceux du serveur.
+*/}}{{define "content"}}
+<h2>Votre meilleure partie de chasse</h2>
+<div class="souligne"></div>
+<div class="meilleurechasse">
+    Cette semaine:
+    <b>{{if .Lapin.Best}}{{.Lapin.Best}} points{{else}}Vous n'avez pas encore joué{{end}}</b>
+    <b>|</b>{{if .Lapin.Rank}} Place: <b>{{.Lapin.Rank}}</b>{{end}}
+</div>
+<h2>Les héros chasseurs</h2>
+<div class="souligne"></div>
+<div class="heros_chasseurs">
+    Voici les 3 meilleurs chasseurs de tous les temps, battez les et entrez dans la légende.
+    <ul id="joueurs">
+        {{range $i, $p := .Heroes}}<li>{{if $i}}<b>|</b> {{end}}{{$p.Rank}}. <b>{{$p.Login}}</b> <b>{{$p.Score}}</b></li>
+        {{end}}
+    </ul>
+</div>
+{{if .History}}
+<div id="palmares-div">
+    <h2>Palmarès de la semaine du {{.From}} au {{.To}} </h2>
+    <div class="souligne"></div>
+    <table id="palmares_semaine">
+        {{range .Left}}<tr{{if .Class}} class="{{.Class}}"{{end}}>
+            <td class="rang">{{.Rank}}<sup>{{.Ord}}</sup></td>
+            <td class="nom">{{.Name}}</td>
+            <td>{{.Lot}}</td>
+        </tr>
+        {{else}}<tr><td>Personne n'a joué cette semaine-là.</td></tr>{{end}}
+    </table>
+</div>
+<div id="lots">
+    <h2>Historique des classements</h2>
+    <div class="souligne"></div>
+    <p class="liens">
+        <a href="/jeu/historique_lapin.html?date={{.Prev}}">Semaine précédente</a> &lt;
+        <emphasis>Semaine du {{.From}} au {{.To}}</emphasis>
+        {{if .Next}}&gt; <a href="/jeu/historique_lapin.html?date={{.Next}}">Semaine suivante</a>{{end}}
+    </p>
+</div>
+{{else}}
+<div id="palmares-div">
+    <h2>Palmarès de la semaine en cours - <emphasis>fin de la semaine dimanche {{.End}} à minuit</emphasis></h2>
+    <div class="souligne"></div>
+    <ul class="palmares">
+        <li>{{template "palmares_lapin" .Left}}</li>
+        <li class="separator">&nbsp;</li>
+        <li>{{template "palmares_lapin" .Right}}</li>
+    </ul>
+</div>
+<div id="lots">
+    <h2>Les lots de la semaine</h2>
+    <div class="souligne"></div>
+    <table>
+        {{range .Lots}}<tr{{if .Class}} class="{{.Class}}"{{end}}>
+            <td class="rang">{{.Rank}}<sup>{{.Ord}}</sup></td>
+            <td>{{.Lot}}</td>
+        </tr>
+        {{end}}
+    </table>
+</div>
+{{end}}
+<div class="spacer2" ></div>
+{{end}}
+{{define "palmares_lapin"}}<table>
+    <tr><th>NOM</th><th>SCORE</th><th>RANG</th></tr>
+    {{range .}}<tr{{if .Class}} class="{{.Class}}"{{end}}><td class="column_nom">{{.Name}}</td><td>{{.Score}}</td><td class="column_rang">{{.Rank}}</td></tr>
+    {{end}}
+</table>{{end}}

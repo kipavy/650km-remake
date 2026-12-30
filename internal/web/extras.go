@@ -20,10 +20,12 @@ type extrasTicket struct {
 type extrasData struct {
 	pageBase
 	Tickets []extrasTicket
+	Lapin   lapinView
+	Boards  []contestBoard
 }
 
-// extras is GET /jeu/extras.html: the three scratch tickets, without the rabbit shooting nor the players' ranking
-// (out of the plan: SWF not captured, names of real players). Reachable in a coma, as in the retro capture.
+// extras is GET /jeu/extras.html: the three scratch tickets, the rabbit shoot (lapin.go) and the contests
+// under way. Reachable in a coma, as in the retro capture.
 func (s *server) extras(w http.ResponseWriter, r *http.Request) {
 	st, ok := s.loadState(w, r, nil)
 	if !ok {
@@ -34,6 +36,15 @@ func (s *server) extras(w http.ResponseWriter, r *http.Request) {
 	for i, g := range s.content.Tickets.Games {
 		d.Tickets = append(d.Tickets, extrasTicket{ID: g.ID, Name: g.Name, Subtitle: g.Subtitle, Alt: g.Alt,
 			Left: game.TicketsLeft(&st, s.cfg, g.ID, now), First: i == 0})
+	}
+	uid, _ := currentUser(r)
+	var err error
+	if d.Lapin, err = s.lapinView(uid, &st); err == nil {
+		d.Boards, err = s.contestBoards()
+	}
+	if err != nil {
+		s.serverError(w, err)
+		return
 	}
 	s.render(w, "extras", d)
 }

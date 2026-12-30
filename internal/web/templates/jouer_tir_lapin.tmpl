@@ -1,0 +1,38 @@
+{{/*
+  La partie de tir aux lapins : page du remake (l'original était un jeu Flash, non capturé). Textes de l'écran titre de la V2
+  (wiki, La_Chasse_Aux_Lapins_Capture.png). Le jeu est dans /javascript/lapins.js, le score est calculé par le serveur.
+*/}}{{define "content"}}
+<style>
+#lapins{position:relative;width:{{.Width}}px;height:{{.Heigh}}px;overflow:hidden;cursor:crosshair;border:1px solid #557709;user-select:none;-webkit-user-select:none;touch-action:none;
+background:linear-gradient(#7fd0e6 0,#d6f1f4 32%,#b9d98a 34%,#8fbf4d 100%)}
+#lapins .cible{position:absolute;left:0;top:0;pointer-events:none;text-align:center;font-size:11px;font-weight:bold;color:#5a3a12;will-change:transform}
+#lapins .cible img{display:block;width:100%;height:100%}
+#lapins .cible span{position:absolute;left:-40px;right:-40px;top:-14px}
+#lapins .bleu img{filter:sepia(1) saturate(6) hue-rotate(160deg)}
+#lapins .messager:after{content:"✉";position:absolute;right:-4px;bottom:-4px;font-size:20px;color:#8a4a1f}
+#lapins .points{position:absolute;pointer-events:none;font-weight:bold;font-size:16px;color:#a51f1f;text-shadow:0 0 3px #fff}
+#lapins-ecran{position:absolute;left:0;top:0;right:0;bottom:0;padding:22px 40px;background:rgba(240,248,214,.92);cursor:default;font-size:13px;line-height:1.6;box-sizing:border-box}
+#lapins-ecran button{font-size:16px;font-weight:bold;padding:6px 26px;cursor:pointer}
+#lapins-infos{width:{{.Width}}px;font-size:14px;margin:6px 0}
+#lapins-infos b{margin-right:22px}
+</style>
+<h2>La chasse aux lapins !</h2>
+<div class="souligne"></div>
+<div id="lapins-infos">Temps : <b id="lapins-temps">60</b> Silex : <b id="lapins-silex">50</b> Points : <b id="lapins-points">0</b> Série : <b id="lapins-serie">0</b></div>
+<div id="lapins">
+    <div id="lapins-ecran">
+        <p>A l'aide de ton lance-pierre et de silex (munitions), assomme le plus de lapins et de pigeons possible !</p>
+        <ul>
+            <li>Plus tes cibles sont loin et rapides, plus elles rapportent de points. Touche-les d'affilée pour multiplier tes points.</li>
+            <li>Assomme le lapin rose pour gagner 10 précieuses secondes.</li>
+            <li>Touche le pigeon messager pour obtenir 10 silex.</li>
+            <li>Assomme un lapin portant le pseudo d'un joueur pour gagner 1000 points.</li>
+            <li>Attention ! Le lapin bleu te retire 20% du total de tes points.</li>
+        </ul>
+        <p>Tu as 60 secondes : vise bien et bonne chance ! Une seule partie par jour : elle commence dès que tu cliques.</p>
+        <p style="text-align:center"><button type="button" id="lapins-jouer">Jouer</button></p>
+    </div>
+</div>
+<p><a href="/jeu/extras.html">Retour aux mini-jeux</a></p>
+<script type="text/javascript" src="/javascript/lapins.js?v=1"></script>
+{{end}}

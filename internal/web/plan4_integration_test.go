@@ -208,7 +208,7 @@ func TestWorldNoForbiddenContent(t *testing.T) {
 	e.setState(t, func(s *game.State) { s.Pos = game.Pos{Island: srv.content.Nowel.Island, Row: row, Col: col} })
 	grab("jouer (Arbre de Nowel)", "/jeu/jouer.html")
 
-	forbidden := regexp.MustCompile(`(?i)patreon|stripe|€|nemopointisland|nemo point|dekronia|discord|mercredi|mécène|fondateur|tir aux lapins|tir_lapin|classement`)
+	forbidden := regexp.MustCompile(`(?i)patreon|stripe|€|nemopointisland|nemo point|dekronia|discord|mercredi|mécène|fondateur`)
 	players := retroPlayers(t)
 	for name, body := range pages {
 		// the scripts of the original game are served as they are; only the page is checked

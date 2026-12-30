@@ -685,6 +685,17 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### Tir aux lapins et classements (version 1.17)
+
+- **Tir aux lapins** (`retro` `extras.html`, `classement_semaine_lapin.html`, `historique_lapin.html` ; `wiki` `Tir au lapin.wiki` et son écran titre) :
+  une partie par jour, 60 s, 50 silex, bonus et malus de la V2, lots de la semaine. `guess` : taille, vitesse, fréquence et points des cibles,
+  multiplicateur (+10 % par coup d'affilée, jusqu'à x2), partie remise à zéro à l'heure des tickets.
+- Le SWF n'est pas repris. Le serveur tire les cibles et rejoue les tirs ; une partie envoyée plus vite que l'horloge ne compte pas.
+- **Classements** (table `contest_scores`) : lapins, trophée 650km, Halloween. `guess` : leur affichage dans les mini-jeux et les lots du podium des
+  deux concours annuels (d'après `forum` 30237 et 58674), en plus des paliers par distance ou par points ; il faut avoir atteint le
+  premier palier pour y avoir droit.
+- Les joueurs des captures du rétro ne sont pas repris : seuls les comptes du serveur sont classés.
+
 ### Météo, PhilouZ, ruines (version 1.16)
 
 - **Météo** (`wiki` `Météo.wiki`, `forum` 18034 et 46409) : un temps par jour de jeu, le même pour tous ; mécanique de la V1, retirée de la V2 et du

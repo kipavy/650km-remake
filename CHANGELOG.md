@@ -3,6 +3,16 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.17.0
+
+- **Le tir aux lapins** est de retour dans les mini-jeux : une partie de 60 secondes par jour, 50 silex, lapins roses, bleus ou au pseudo d'un
+  autre survivant, pigeons messagers. Les dix meilleurs de la semaine reçoivent les lots du rétro le lundi.
+- **De vrais classements** entre les survivants du serveur : semaine en cours, historique et meilleurs chasseurs de tous les temps. Le trophée
+  650km et Halloween ont aussi le leur pendant leur saison, avec un lot de plus pour les trois premiers.
+
+Le jeu d'origine était en Flash et n'a pas été copié : celui-ci est redessiné d'après ses règles. Vitesses, tailles et points des cibles, et lots
+des podiums de juillet et d'Halloween, sont estimés. Le serveur rejoue chaque tir pour calculer le score.
+
 ## v1.16.0
 
 - **La météo change chaque jour** : beau temps, pluie, sécheresse, mousson, tempête ou tornade, la même sur tout l'archipel. Quand il fait

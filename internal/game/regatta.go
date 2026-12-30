@@ -9,7 +9,8 @@ import (
 )
 
 // Le trophée 650km (wiki page of that name, forum:30237): a raft race from 15 July 2009, noon, to 29 July, noon. Every year from
-// 15 to 29 July here. The prizes went to the first 2000 players; here they go by distance (guess), the real ones left out. The
+// 15 to 29 July here. The prizes went to the first 2000 players; here they go by distance (guess), with a lot more for the first three
+// (contest.go). The
 // recipes, the distances and the prices are guesses: the winner sailed 456 750 km in two weeks.
 
 // RaceRun is the race of the player (State.Race, nil out of the season).
@@ -202,5 +203,6 @@ func advanceRace(s *State, cfg config.Config, now time.Time) {
 	for _, id := range raceItems {
 		delete(s.Inventory, id)
 	}
+	addDue(s, ContestScore{ContestRace, lastEdition(raceFrom, cfg, now), s.Race.Km})
 	s.Race = nil
 }

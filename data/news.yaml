@@ -1,4 +1,10 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 18
+  title: "Version 1.17 : le tir aux lapins"
+  date: 30/12/2026
+  paragraphs:
+    - "À vos lance-pierres ! Une fois par jour, dans les mini-jeux, vous avez 60 secondes et 50 silex pour assommer un maximum de lapins et de pigeons."
+    - "Le palmarès est arrêté chaque dimanche soir, et les dix meilleurs chasseurs reçoivent leurs lots le lundi. Méfiez-vous du lapin bleu..."
 - id: 17
   title: "Version 1.16 : quel temps fait-il ?"
   date: 30/12/2026
