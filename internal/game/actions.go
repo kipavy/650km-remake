@@ -247,6 +247,10 @@ func shown(s *State, c *content.Content, a content.Action) bool {
 		return trapIndex(s, a) >= 0
 	case "hunt_marine":
 		return marineWeapon(s, c)
+	case "search":
+		if len(a.Items) > 0 {
+			return slices.ContainsFunc(a.Items, func(id string) bool { return s.Inventory[id] > 0 })
+		}
 	}
 	return hasRequired(s, c, a)
 }
@@ -453,10 +457,11 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 	case "gather":
 		return gather(s, c, cfg, r, act, now, res)
 	case "search":
-		// Searches that find nothing yet: lac souterrain (guess), minerals
-		// and sable à vert without the livre de minéralogie (forum:51716). What they find otherwise is not modelled.
 		s.Vitals[content.Energie] -= act.Energy
-		if act.ID == civilSearch && civilFind(s, c, cfg, r, res) {
+		if len(act.Finds) > 0 {
+			return searchResource(s, c, cfg, r, act, now, res)
+		}
+		if artefactSearches[act.ID] && civilFind(s, c, cfg, r, res) {
 			return nil
 		}
 		res.Messages = append(res.Messages, act.Message)

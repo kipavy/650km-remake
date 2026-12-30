@@ -226,6 +226,24 @@ func (c *Content) Validate() error {
 		if a.Kind == "search" && a.Message == "" {
 			v.add("actions.yaml", id, "search action needs a message")
 		}
+		if a.Tool != "" && !v.isItem(a.Tool) {
+			v.add("actions.yaml", id, "unknown tool %q", a.Tool)
+		}
+		for _, r := range a.Finds {
+			rs, ok := c.Resources[r]
+			if !ok || a.Kind != "search" {
+				v.add("actions.yaml", id, "finds %q: unknown resource, or not a search", r)
+				continue
+			}
+			if rs.Book != "" && !v.isItem(rs.Book) {
+				v.add("resources.yaml", r, "unknown book %q", rs.Book)
+			}
+			for _, t := range rs.Found {
+				if _, ok := c.Terrains[t]; !ok {
+					v.add("resources.yaml", r, "found on unknown terrain %q", t)
+				}
+			}
+		}
 		if (a.Kind == "make") != (a.Gives != "" || len(a.Costs) > 0) {
 			v.add("actions.yaml", id, "costs and gives belong to make actions, which need both")
 		}

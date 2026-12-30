@@ -425,7 +425,7 @@ var retroIDRanges = []struct {
 	plan     string
 	min, max int
 }{
-	{"base", 1000, 1038},
+	{"base", 1000, 1099},
 	{"3 social", 1500, 1989},
 	{"4a", 2000, 2499},
 	{"4b", 3000, 4999},

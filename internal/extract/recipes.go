@@ -369,7 +369,7 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 	}
 	tools := map[string]bool{boatItemID: true}
 	for _, a := range acts {
-		if a.Requires != "" {
+		if a.Requires != "" && a.Kind != "search" {
 			tools[a.Requires] = true
 		}
 	}

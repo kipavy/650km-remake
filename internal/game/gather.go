@@ -3,6 +3,7 @@ package game
 import (
 	"fmt"
 	"math"
+	"slices"
 	"strings"
 	"time"
 
@@ -92,6 +93,9 @@ func gatherQuantity(s *State, c *content.Content, cfg config.Config, r RNG, act 
 		q, ok = draw(base)
 		q *= 1 + gatherBonusAt(s, c, cfg, act.Yields, now)
 	}
+	if act.ID == "recolter_son_champ" { // culture « Augmente la quantité […] récoltée avec l'action Récolter son champ »
+		q *= 1 + cfg.GatherMasteryPerPoint*float64(s.Aptitudes["culture"])
+	}
 	q *= eventGatherMult(s, c, cfg, now, act)
 	n := int(math.Round(q))
 	if act.CampOnly && act.Requires != "" {
@@ -124,6 +128,33 @@ func gather(s *State, c *content.Content, cfg config.Config, r RNG, act content.
 	s.Inventory[yields] += q
 	res.Found = map[string]int{yields: q}
 	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, yields)))
+	return nil
+}
+
+// searchResource draws one resource among those of act found on this terrain whose livre de minéralogie the player owns,
+// uniformly (guess), in the quantity « normale » of Actions.wiki. Nothing without the tool or the knowledge: « Vos
+// connaissances ne sont peut être pas suffisantes » (forum:51716). The caller has paid the energy.
+func searchResource(s *State, c *content.Content, cfg config.Config, r RNG, act content.Action, now time.Time, res *Result) error {
+	t, _ := playerTerrain(s, c, s.Pos)
+	var cands []string
+	for _, id := range act.Finds {
+		rs := c.Resources[id]
+		if slices.Contains(rs.Found, t.ID) && (rs.Book == "" || s.Inventory[rs.Book] > 0) {
+			cands = append(cands, id)
+		}
+	}
+	if len(cands) == 0 || (act.Tool != "" && s.Inventory[act.Tool] <= 0) {
+		res.Messages = append(res.Messages, act.Message)
+		return nil
+	}
+	act.Yields, act.Quantity = cands[r.Intn(len(cands))], "normal"
+	q, ok := gatherQuantity(s, c, cfg, r, act, now)
+	if !ok {
+		return refuse("Action indisponible.")
+	}
+	s.Inventory[act.Yields] += q
+	res.Found = map[string]int{act.Yields: q}
+	res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, act.Yields)))
 	return nil
 }
 

@@ -683,4 +683,14 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
 - « Ramasser ce qui traîne » et « Plaque en tôle » portent le nom du rétro ; la plaque a son image.
 - **Toujours absents** : cadeau de la Saint Valentin, castor, souvenir du printemps, poisson d'avril, Haka menu, trèfle à quatre
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
-  aptitudes de construction (Bivouac, Construction, Architecture) et Culture.
+  aptitudes de construction (Bivouac, Construction, Architecture).
+
+### Plantes et minerais (version 1.4)
+
+- **Chercher des minéraux** et **Ramasser du sable à vert** trouvent enfin quelque chose (`wiki`, Ressources minérales) : il faut la
+  pioche de mineur ou le tamis, et le livre de minéralogie de chaque minerai, sur ses terrains. Sans eux, le message du rétro.
+- Nouvelles actions du `wiki` : **Cueillir des plantes** (les plantes de chaque terrain), **Chercher de l'argile** (marais, tamis),
+  **Claquer du talon** (bottes à talons creux). Quantité « normale » ; tirage à parts égales entre les ressources possibles : `guess`.
+- `guess` : « Cueillir des plantes » n'apparaît qu'avec un livre d'herbologie. Le rétro ne l'a jamais montrée au joueur de niveau 12.
+- **Fouiller les lieux** et **Plonger dans le lac souterrain** cherchent des artefacts (`forum`, 42408), chance `guess`.
+- **Culture** augmente la récolte du champ ; dosage `guess`, comme les autres maîtrises.

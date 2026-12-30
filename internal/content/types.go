@@ -25,7 +25,11 @@ type Resource struct {
 	Consumable  bool          `yaml:"consumable"`
 	SpoilPerDay int           `yaml:"spoil_per_day"`
 	Eat         map[Vital]int `yaml:"eat"`
-	Source      string        `yaml:"source"`
+	// Found lists the terrains where the plant or the mineral is found (wiki, « Location »), with the livre de minéralogie
+	// Book when it needs one.
+	Found  []string `yaml:"found,omitempty"`
+	Book   string   `yaml:"book,omitempty"`
+	Source string   `yaml:"source"`
 }
 
 type Terrain struct {
@@ -103,8 +107,12 @@ type Action struct {
 	OncePerDay bool    `yaml:"once_per_day,omitempty"`
 	// GainPerLevel is the vital gain per level of the camp equipment used.
 	GainPerLevel int `yaml:"gain_per_level,omitempty"`
-	// Message is the text of a "search" action, which finds nothing yet (crash site, minerals, lac souterrain).
+	// Message is the text of a "search" action that finds nothing.
 	Message string `yaml:"message,omitempty"`
+	// Finds are the resources a "search" may find where Resource.Found and Book allow it, Tool the item it needs for that
+	// (without it the action is listed all the same and finds nothing, as on the retro: pioche de mineur, tamis).
+	Finds []string `yaml:"finds,omitempty"`
+	Tool  string   `yaml:"tool,omitempty"`
 	// Fail is the chance (0..1) that a "gather" action finds nothing: the player spends the energy, loses FailHealth %
 	// of health and reads FailMessage (« Attraper des poissons » on the retro).
 	Fail        float64 `yaml:"fail,omitempty"`

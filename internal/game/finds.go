@@ -27,8 +27,9 @@ func moveFind(s *State, c *content.Content, cfg config.Config, r RNG, res *Resul
 	}
 }
 
-// civilSearch is « Rechercher un objet civilisé » of the crash sites.
-const civilSearch = "rechercher_un_objet_civilise"
+// artefactSearches are the actions « Recherche : permet de trouver un artefact » (forum:42408): crash site, ruins, lac
+// souterrain.
+var artefactSearches = map[string]bool{"rechercher_un_objet_civilise": true, "fouiller_les_lieux": true, "plonger_dans_le_lac_souterrain": true}
 
 // civilFind draws the search of a crash site: SearchChance (rare at Recherche 0: 25 empty searches on the retro, « + de
 // 40 clics et toujours rien » in forum:30143) + the bonus of Recherche.

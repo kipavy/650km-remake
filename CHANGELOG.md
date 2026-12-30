@@ -3,6 +3,17 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.4.0
+
+- **Minerais** : avec une pioche de mineur et les livres de minéralogie, « Chercher des minéraux » donne les minerais de chaque
+  terrain. Le sable à vert demande un tamis. Jusqu'ici, ces recherches ne trouvaient jamais rien.
+- **Plantes** : « Cueillir des plantes » apparaît avec un livre d'herbologie, et chaque terrain a les siennes.
+- **Argile et cristaux luminescents** : « Chercher de l'argile » et « Claquer du talon », comme dans le jeu d'origine.
+- **Artefacts** : on en trouve aussi en fouillant une ruine de l'île ou en plongeant dans le lac souterrain.
+- **Culture** augmente la récolte du champ.
+
+Estimé, faute de relevé : la condition pour cueillir des plantes, les chances de chaque ressource, le dosage de Culture.
+
 ## v1.3.0
 
 - **Artefacts** : 28 artefacts du jeu d'origine sont là, avec leurs effets de l'aide officielle. Appeaux, boussole et crécelle pour la

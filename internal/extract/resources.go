@@ -47,6 +47,9 @@ func resources(dir string, log *Log) ([]content.Resource, error) {
 						continue
 					}
 					r.Category = resourceCategories[title]
+					if s.Title != "Evènements" && title != "Ressources de base" {
+						r.Found, r.Book = whereFound(row)
+					}
 					if seen[r.ID] {
 						log.Add("Ressources", "%s présente deux fois (%s) ; première occurrence gardée", r.ID, title)
 						continue
@@ -59,6 +62,27 @@ func resources(dir string, log *Log) ([]content.Resource, error) {
 	}
 	sort.Slice(out, func(i, j int) bool { return out[i].ID < out[j].ID })
 	return out, nil
+}
+
+var (
+	terrainRefRe = regexp.MustCompile(`\{\{terrain\|([^}|]+)`)
+	mineralRefRe = regexp.MustCompile(`Livre de minéralogie (\d)`)
+)
+
+// whereFound reads the « Location » and « Livre nécessaire » of a plant or a mineral; the Labyrinthe des Ruines is not a
+// terrain (its rooms give the resource).
+func whereFound(row []string) (terrains []string, book string) {
+	for _, cell := range row {
+		for _, m := range terrainRefRe.FindAllStringSubmatch(cell, -1) {
+			if id := ID(m[1]); id != "labyrinthe_des_ruines" {
+				terrains = appendUnique(terrains, id)
+			}
+		}
+		if m := mineralRefRe.FindStringSubmatch(cell); m != nil {
+			book = "livre_de_mineralogie_" + m[1]
+		}
+	}
+	return terrains, book
 }
 
 func resourceRow(row []string, consumable bool) (content.Resource, bool) {

@@ -1,4 +1,11 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 5
+  title: "Version 1.4 : plantes et minerais"
+  date: 30/12/2026
+  paragraphs:
+    - "Prenez votre pioche de mineur et vos livres de minéralogie : chaque terrain livre maintenant ses minerais. Le sable à vert et l'argile se passent au tamis."
+    - "Un livre d'herbologie en poche, vous pouvez cueillir des plantes. Chaque terrain a les siennes."
+    - "Les ruines de l'île et le lac souterrain cachent parfois un artefact, et l'aptitude Culture améliore la récolte de votre champ."
 - id: 4
   title: "Version 1.3 : les artefacts"
   date: 30/12/2026

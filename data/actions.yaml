@@ -159,6 +159,24 @@
   min: 0
   max: 0
   source: wiki
+- id: chercher_de_l_argile
+  name: Chercher de l'argile
+  retro_id: 1040
+  retro_id_source: guess
+  image: Chercher_de_l'argile.gif
+  kind: search
+  energy: 5
+  yields: ""
+  quantity: ""
+  requires: tamis
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  message: Vous n'avez rien trouvé
+  finds:
+    - argile
+  source: wiki
 - id: chercher_des_mineraux
   name: Chercher des minéraux
   retro_id: 1250
@@ -174,6 +192,17 @@
   min: 0
   max: 0
   message: Vous n'avez rien trouvé. Vos connaissances ne sont peut être pas suffisantes
+  finds:
+    - citrine
+    - cuivre
+    - fer
+    - gres
+    - houille
+    - lapis_lazuli
+    - magnetite
+    - opale
+    - quartz
+  tool: pioche_de_mineur
   source: forum
 - id: chercher_des_mineraux_colline
   name: Chercher des minéraux
@@ -190,6 +219,17 @@
   min: 0
   max: 0
   message: Vous n'avez rien trouvé. Vos connaissances ne sont peut être pas suffisantes
+  finds:
+    - citrine
+    - cuivre
+    - fer
+    - gres
+    - houille
+    - lapis_lazuli
+    - magnetite
+    - opale
+    - quartz
+  tool: pioche_de_mineur
   source: forum
 - id: chercher_des_mineraux_source
   name: Chercher des minéraux
@@ -206,6 +246,17 @@
   min: 0
   max: 0
   message: Vous n'avez rien trouvé. Vos connaissances ne sont peut être pas suffisantes
+  finds:
+    - citrine
+    - cuivre
+    - fer
+    - gres
+    - houille
+    - lapis_lazuli
+    - magnetite
+    - opale
+    - quartz
+  tool: pioche_de_mineur
   source: forum
 - id: chercher_des_survivants
   name: Chercher des survivants
@@ -223,6 +274,24 @@
   max: 0
   message: Vous n'avez trouvé aucun survivant
   source: guess
+- id: claquer_du_talon
+  name: Claquer du talon
+  retro_id: 1041
+  retro_id_source: guess
+  image: Claquer_du_talon.gif
+  kind: search
+  energy: 5
+  yields: ""
+  quantity: ""
+  requires: bottes_a_talons_creux
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  message: Vous n'avez rien trouvé
+  finds:
+    - cristaux_luminescents
+  source: wiki
 - id: couper_des_feuilles
   name: Couper des feuilles
   retro_id: 1007
@@ -269,6 +338,52 @@
   max: 0
   items:
     - fosse_a_ours
+  source: wiki
+- id: cueillir_des_plantes
+  name: Cueillir des plantes
+  retro_id: 1039
+  retro_id_source: guess
+  image: Cueillir_des_plantes.gif
+  kind: search
+  energy: 5
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  message: Vous n'avez rien trouvé
+  finds:
+    - agripaume
+    - betoine
+    - bourrache
+    - cerise
+    - coing
+    - cynorrhodon
+    - eucalyptus
+    - euphraise
+    - guimauve
+    - houx
+    - joubarbe
+    - laiteron
+    - lierre_terrestre
+    - millepertuis
+    - millet
+    - muget
+    - myrte
+    - noyer
+    - quintefeuille
+    - salsepareille
+    - saponaire
+    - scabieuse_succise
+    - serpolet
+    - sureau_noir
+  items:
+    - livre_d_herbologie_1
+    - livre_d_herbologie_2
+    - livre_d_herbologie_3
+    - livre_d_herbologie_4
   source: wiki
 - id: excaver_des_pierres
   name: Excaver des pierres
@@ -621,6 +736,9 @@
   min: 0
   max: 0
   message: Vous n'avez rien trouvé. Vos connaissances ne sont peut être pas suffisantes
+  finds:
+    - sable_a_vert
+  tool: tamis
   source: forum
 - id: rechercher_de_la_tole
   name: Rechercher de la tôle

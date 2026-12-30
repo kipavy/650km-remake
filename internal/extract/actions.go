@@ -72,12 +72,50 @@ func actions(dir string, log *Log) ([]content.Action, error) {
 			out = append(out, actionTable(table, isResource, log)...)
 		}
 	}
+	out = append(out, searchActions...)
 	out = applyRetro(out, log)
+	for i, act := range out {
+		out[i].Finds, out[i].Tool = finds(act.ID, res)
+	}
 	sort.Slice(out, func(i, j int) bool { return out[i].ID < out[j].ID })
 	if err := setRetroIDs(out); err != nil {
 		return nil, err
 	}
 	return out, nil
+}
+
+// searchActions are the plant, clay and crystal searches of Actions.wiki (« Quantité : Normale », « Nécessite »); Cueillir
+// des plantes is listed to the owner of a livre d'herbologie only (guess: the retro never showed it to a player of level
+// 12 without one). Their message without a find is a guess, the one of the crash site.
+var searchActions = []content.Action{
+	{ID: "cueillir_des_plantes", Name: "Cueillir des plantes", Image: "Cueillir_des_plantes.gif", Kind: "search", Energy: actionEnergy,
+		Items: []string{"livre_d_herbologie_1", "livre_d_herbologie_2", "livre_d_herbologie_3", "livre_d_herbologie_4"}, Message: "Vous n'avez rien trouvé", Source: "wiki"},
+	{ID: "chercher_de_l_argile", Name: "Chercher de l'argile", Image: "Chercher_de_l'argile.gif", Kind: "search", Energy: actionEnergy,
+		Requires: "tamis", Message: "Vous n'avez rien trouvé", Source: "wiki"},
+	{ID: "claquer_du_talon", Name: "Claquer du talon", Image: "Claquer_du_talon.gif", Kind: "search", Energy: actionEnergy,
+		Requires: "bottes_a_talons_creux", Message: "Vous n'avez rien trouvé", Source: "wiki"},
+}
+
+// finds gives the resources of a search action, by the tool of Ressources minérales.wiki.
+func finds(action string, res []content.Resource) (ids []string, tool string) {
+	sieved := map[string]string{"argile": "chercher_de_l_argile", "sable_a_vert": "ramasser_du_sable_a_vert", "cristaux_luminescents": "claquer_du_talon"}
+	minerals := strings.HasPrefix(action, "chercher_des_mineraux")
+	for _, r := range res {
+		if len(r.Found) == 0 {
+			continue
+		}
+		own := sieved[r.ID]
+		if own == action || (own == "" && (minerals && r.Category == "minerale" || action == "cueillir_des_plantes" && r.Category == "vegetale")) {
+			ids = append(ids, r.ID)
+		}
+	}
+	switch {
+	case minerals:
+		tool = "pioche_de_mineur"
+	case action == "ramasser_du_sable_a_vert":
+		tool = "tamis"
+	}
+	return ids, tool
 }
 
 func actionTable(table [][]string, isResource map[string]bool, log *Log) []content.Action {
@@ -282,6 +320,9 @@ var retroIDs = map[string]retroID{
 	"ramasser_du_sable_a_vert":       {1256, "retro"}, // a#1256, Source C-5, F-7
 	"rechercher_du_tissu_corsair":    {76, "retro"},   // a#76, Vieille épave A-2
 	"fouiller_les_lieux":             {21, "retro"},   // a#21, Ruine (Marae huna D-8)
+	"cueillir_des_plantes":           {1039, "guess"},
+	"chercher_de_l_argile":           {1040, "guess"},
+	"claquer_du_talon":               {1041, "guess"},
 }
 
 // setRetroIDs gives each action its id from retroIDs. There is no automatic numbering: an action missing from the

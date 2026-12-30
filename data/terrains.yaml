@@ -11,6 +11,7 @@
     - relever_un_piege
     - ramasser_des_feuilles
     - ceuillir_des_fruits
+    - cueillir_des_plantes
     - couper_des_feuilles
     - installer_son_campement
     - poser_un_piege_a_loup
@@ -94,6 +95,7 @@
     - relever_un_piege
     - ramasser_des_feuilles
     - ceuillir_des_fruits
+    - cueillir_des_plantes
     - couper_des_feuilles
     - installer_son_campement
     - poser_un_piege_a_loup
@@ -122,6 +124,7 @@
     - couper_des_feuilles
     - recolter_des_champignons
     - recueillir_des_racines
+    - cueillir_des_plantes
     - ramasser_des_pierres
     - chercher_des_mineraux_colline
     - chasser
@@ -159,6 +162,7 @@
     - poser_un_piege
     - relever_un_piege
     - installer_son_campement
+    - claquer_du_talon
     - poser_un_piege_a_loup
     - relever_un_piege_a_loup
   animals:
@@ -191,6 +195,7 @@
   marine: false
   camp_allowed: true
   actions:
+    - cueillir_des_plantes
     - chasser
     - poser_un_piege
     - relever_un_piege
@@ -211,6 +216,7 @@
   marine: false
   camp_allowed: true
   actions:
+    - cueillir_des_plantes
     - chasser
     - poser_un_piege
     - relever_un_piege
@@ -259,6 +265,7 @@
     - relever_un_piege
     - ramasser_des_feuilles
     - ceuillir_des_fruits
+    - cueillir_des_plantes
     - ramasser_du_bois
     - ramasser_des_ossements
     - couper_du_bois
@@ -288,6 +295,7 @@
   marine: false
   camp_allowed: false
   actions:
+    - cueillir_des_plantes
     - chasser
     - boire_de_l_eau_fraiche
     - se_baigner_en_eau_vive
@@ -308,6 +316,7 @@
   marine: false
   camp_allowed: false
   actions:
+    - cueillir_des_plantes
     - chasser
     - boire_de_l_eau_fraiche
     - se_baigner_en_eau_vive
@@ -359,6 +368,7 @@
     - relever_un_piege
     - ramasser_des_feuilles
     - ceuillir_des_fruits
+    - cueillir_des_plantes
     - ramasser_du_bois
     - ramasser_des_ossements
     - couper_du_bois
@@ -427,6 +437,7 @@
     - ramasser_du_bois
     - couper_du_bois
     - recueillir_des_racines
+    - cueillir_des_plantes
     - chasser
     - poser_un_piege
     - relever_un_piege
@@ -456,9 +467,11 @@
   actions:
     - ramasser_des_feuilles
     - couper_des_feuilles
+    - cueillir_des_plantes
     - chercher_des_mineraux
     - chasser
     - installer_son_campement
+    - chercher_de_l_argile
     - creuser_votre_fosse_a_ours
     - verifier_le_contenu_de_votre_fosse_a_ours
   animals:
@@ -480,10 +493,12 @@
     - ramasser_des_oeufs
     - ramasser_des_pierres
     - ramasser_des_silex
+    - cueillir_des_plantes
     - chercher_des_mineraux
     - excaver_des_pierres
     - excaver_des_silex
     - installer_son_campement
+    - claquer_du_talon
     - poser_un_piege_a_loup
     - relever_un_piege_a_loup
   animals:
@@ -508,6 +523,7 @@
     - ramasser_des_silex
     - excaver_des_silex
     - chercher_des_mineraux
+    - cueillir_des_plantes
     - poser_un_piege
     - relever_un_piege
     - installer_son_campement
@@ -539,6 +555,7 @@
   actions:
     - ramasser_des_coquillages
     - ramasser_des_galets
+    - cueillir_des_plantes
     - pecher
     - boire_de_l_eau_salee
     - poser_un_filet
@@ -564,6 +581,7 @@
     - ramasser_des_feuilles
     - couper_des_feuilles
     - recueillir_des_racines
+    - cueillir_des_plantes
     - chasser
     - poser_un_piege
     - relever_un_piege
@@ -669,6 +687,7 @@
     - attraper_des_poissons
     - chercher_des_mineraux_source
     - ramasser_du_sable_a_vert
+    - cueillir_des_plantes
     - pecher
     - poser_un_filet
     - relever_un_filet
@@ -743,10 +762,12 @@
     - ramasser_des_silex
     - excaver_des_silex
     - chercher_des_mineraux
+    - cueillir_des_plantes
     - poser_un_piege
     - relever_un_piege
     - installer_son_campement
     - allumer_une_torche
+    - claquer_du_talon
     - poser_un_piege_a_loup
     - relever_un_piege_a_loup
   animals:

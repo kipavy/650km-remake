@@ -145,14 +145,14 @@ var retroTerrainExtras = []content.Action{
 
 // retroExtraNotes say where each extra action comes from, for the extraction log.
 var retroExtraNotes = map[string]string{
-	"chercher_des_mineraux":          "a#1250, Montagne ; message forum:51716 ; ailleurs sur Terrains.wiki (cratère, marais, pic du volcan, volcan) a#1250 guess ; minéraux trouvés non modélisés",
-	"chercher_des_mineraux_colline":  "a#1251, Colline ; message forum:51716 ; minéraux trouvés non modélisés",
-	"chercher_des_mineraux_source":   "a#1252, Source ; message forum:67954 ; minéraux trouvés non modélisés",
-	"ramasser_du_sable_a_vert":       "a#1256, Source, « Chercher du sable vert » de Terrains.wiki ; message forum:51765 (paraphrase, texte de forum:51716 guess) ; sable trouvé non modélisé",
-	"plonger_dans_le_lac_souterrain": "a#35, Grotte ; recherche d'artefact (forum:42408), artefacts non modélisés, message guess (celui du site de crash) ; grotte humide guess",
+	"chercher_des_mineraux":          "a#1250, Montagne ; message forum:51716 ; ailleurs sur Terrains.wiki (cratère, marais, pic du volcan, volcan) a#1250 guess",
+	"chercher_des_mineraux_colline":  "a#1251, Colline ; message forum:51716",
+	"chercher_des_mineraux_source":   "a#1252, Source ; message forum:67954",
+	"ramasser_du_sable_a_vert":       "a#1256, Source, « Chercher du sable vert » de Terrains.wiki ; message forum:51765 (paraphrase, texte de forum:51716 guess)",
+	"plonger_dans_le_lac_souterrain": "a#35, Grotte ; recherche d'artefact (forum:42408), chance guess, message guess (celui du site de crash) ; grotte humide guess",
 	"allumer_une_torche":             "a#65, site de crash ; -1 bois -5 tissu (forum:42408) ; affichée seulement avec 1 bois et 5 tissu (seuil guess) ; message guess ; volcan et pic du volcan (Terrains.wiki) guess",
 	"rechercher_du_tissu_corsair":    "a#76, Vieille épave ; tissu (forum:42408), quantité normale guess",
-	"fouiller_les_lieux":             "a#21, Ruine (Marae huna D-8) ; recherche d'artefact (forum:42408), « vous n'avez rien trouvé » (forum:3490 #986, 2006) ; artefacts (flèches, forum:3490 #985) et rencontres (forum:8173) non modélisés ; énergie guess (10 % en 2006, forum:3490)",
+	"fouiller_les_lieux":             "a#21, Ruine (Marae huna D-8) ; recherche d'artefact (forum:42408), « vous n'avez rien trouvé » (forum:3490 #986, 2006) ; chance guess ; rencontres (forum:8173) non modélisées ; énergie guess (10 % en 2006, forum:3490)",
 }
 
 // torchItem is the item made by Allumer une torche: the « Torche » of Artefacts spéciaux.wiki (section « Bonus »).

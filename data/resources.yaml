@@ -5,6 +5,8 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - lisiere
   source: wiki
 - id: algues_gluantes
   name: Algues gluantes
@@ -29,6 +31,8 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - marais
   source: wiki
 - id: betoine
   name: Bétoine
@@ -37,6 +41,8 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - clairiere
   source: wiki
 - id: bois
   name: Bois
@@ -53,6 +59,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - colline
+    - montagne
   source: wiki
 - id: cerise
   name: Cerise
@@ -61,6 +70,11 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - plaine
+    - source
+    - colline
+    - lisiere
   source: wiki
 - id: citrine
   name: Citrine
@@ -69,6 +83,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - pic_du_volcan
+  book: livre_de_mineralogie_3
   source: wiki
 - id: coing
   name: Coing
@@ -77,6 +94,8 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - lisiere
   source: wiki
 - id: coquillage
   name: Coquillage
@@ -95,6 +114,7 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  book: livre_de_mineralogie_5
   source: wiki
 - id: cristaux_luminescents
   name: Cristaux luminescents
@@ -103,6 +123,11 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - montagne
+    - cratere
+    - volcan
+    - site_de_crash
   source: wiki
 - id: cuivre
   name: Cuivre
@@ -111,6 +136,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - volcan
+  book: livre_de_mineralogie_3
   source: wiki
 - id: cynorrhodon
   name: Cynorrhodon
@@ -119,6 +147,8 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - lisiere
   source: wiki
 - id: eucalyptus
   name: Eucalyptus
@@ -127,6 +157,8 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - source
   source: wiki
 - id: euphraise
   name: Euphraise
@@ -135,6 +167,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - plaine
+    - clairiere
   source: wiki
 - id: fer
   name: Fer
@@ -143,6 +178,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - montagne
+  book: livre_de_mineralogie_1
   source: wiki
 - id: feuille
   name: Feuille
@@ -169,6 +207,10 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - source
+    - marais
+  book: livre_de_mineralogie_1
   source: wiki
 - id: guimauve
   name: Guimauve
@@ -177,6 +219,11 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - plage
+    - source
+    - grotte
+    - grotte_humide
   source: wiki
 - id: houille
   name: Houille
@@ -185,6 +232,10 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - cratere
+    - volcan
+  book: livre_de_mineralogie_2
   source: wiki
 - id: houx
   name: Houx
@@ -193,6 +244,10 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - jungle
+    - lisiere
+    - foret_dense
   source: wiki
 - id: joubarbe
   name: Joubarbe
@@ -201,6 +256,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - montagne
+    - ruine
   source: wiki
 - id: laiteron
   name: Laiteron
@@ -209,6 +267,8 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - plaine
   source: wiki
 - id: lapis_lazuli
   name: Lapis-lazuli
@@ -217,6 +277,10 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - cratere
+    - marais
+  book: livre_de_mineralogie_2
   source: wiki
 - id: lierre_terrestre
   name: Lierre terrestre
@@ -225,6 +289,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - jungle
+    - foret_dense
   source: wiki
 - id: magnetite
   name: Magnétite
@@ -233,6 +300,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - volcan
+  book: livre_de_mineralogie_2
   source: wiki
 - id: millepertuis
   name: Millepertuis
@@ -241,6 +311,8 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - clairiere
   source: wiki
 - id: millet
   name: Millet
@@ -249,6 +321,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - marais
+    - ruine
   source: wiki
 - id: muget
   name: Muget
@@ -257,6 +332,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - clairiere
+    - jungle
   source: wiki
 - id: myrte
   name: Myrte
@@ -265,6 +343,8 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - plage
   source: wiki
 - id: noyer
   name: Noyer
@@ -273,6 +353,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - jungle
+    - foret_dense
   source: wiki
 - id: obsidienne
   name: Obsidienne
@@ -281,6 +364,7 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  book: livre_de_mineralogie_5
   source: wiki
 - id: opale
   name: Opale
@@ -289,6 +373,10 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - colline
+    - pic_du_volcan
+  book: livre_de_mineralogie_1
   source: wiki
 - id: os
   name: Os
@@ -313,6 +401,7 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  book: livre_de_mineralogie_4
   source: wiki
 - id: poisson
   name: Poisson
@@ -332,6 +421,10 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - cratere
+    - montagne
+  book: livre_de_mineralogie_3
   source: wiki
 - id: quintefeuille
   name: Quintefeuille
@@ -340,6 +433,8 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - colline
   source: wiki
 - id: sable_a_vert
   name: Sable à vert
@@ -348,6 +443,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - source
+  book: livre_de_mineralogie_1
   source: wiki
 - id: salpetre
   name: Salpêtre
@@ -364,6 +462,8 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - ruine
   source: wiki
 - id: saponaire
   name: Saponaire
@@ -372,6 +472,11 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - plaine
+    - lisiere
+    - colline
+    - clairiere
   source: wiki
 - id: scabieuse_succise
   name: Scabieuse succise
@@ -380,6 +485,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - colline
+    - montagne
   source: wiki
 - id: serpolet
   name: Serpolet
@@ -388,6 +496,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - desert
+    - desert_aride
   source: wiki
 - id: silex
   name: Silex
@@ -412,6 +523,9 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  found:
+    - lisiere
+    - ruine
   source: wiki
 - id: tissu
   name: Tissu
@@ -447,4 +561,5 @@
   consumable: false
   spoil_per_day: 0
   eat: {}
+  book: livre_de_mineralogie_4
   source: wiki

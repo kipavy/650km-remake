@@ -14,11 +14,8 @@
 - 43613240 (crique_sauvage)
 - 88511186 (crique_sauvage)
 - appater (arbre_creux, barriere_de_corail, cimetiere, clairiere, colline, cratere, desert, desert_aride, epave_pirate, foret_dense, grotte, grotte_humide, ilot, jungle, lagon, lisiere, marais, montagne, pic_du_volcan, plage, plaine, rocher_pourpre, ruine, site_de_crash, source, vieille_epave, volcan)
-- chercher_de_l_argile (marais)
 - chercher_des_amis (site_de_crash)
 - chercher_des_objets_civilises (site_de_crash)
-- claquer_du_talon (cratere, montagne, volcan)
-- cueillir_des_plantes (arbre_creux, clairiere, colline, desert, desert_aride, foret_dense, grotte, grotte_humide, jungle, lisiere, marais, montagne, pic_du_volcan, plage, plaine, source, volcan)
 - debrousailler (ruine)
 - deplayer_temple_devs (temple_des_devs)
 - entrer_dans_les_ruines (ruine)
@@ -714,23 +711,23 @@
 - attraper_des_poissons : 13 échecs sur 40 (0.325), « Les poissons vous ont esquivé et vous vous plantez la main sur un oursin. » et 1 % de santé perdu
 - attraper_des_poissons : quantité 1 à 3
 - ceuillir_des_fruits : quantité 1 à 10
-- chercher_des_mineraux : « Chercher des minéraux » ajoutée, vue sur le rétro (a#1250, Montagne ; message forum:51716 ; ailleurs sur Terrains.wiki (cratère, marais, pic du volcan, volcan) a#1250 guess ; minéraux trouvés non modélisés)
-- chercher_des_mineraux_colline : « Chercher des minéraux » ajoutée, vue sur le rétro (a#1251, Colline ; message forum:51716 ; minéraux trouvés non modélisés)
-- chercher_des_mineraux_source : « Chercher des minéraux » ajoutée, vue sur le rétro (a#1252, Source ; message forum:67954 ; minéraux trouvés non modélisés)
+- chercher_des_mineraux : « Chercher des minéraux » ajoutée, vue sur le rétro (a#1250, Montagne ; message forum:51716 ; ailleurs sur Terrains.wiki (cratère, marais, pic du volcan, volcan) a#1250 guess)
+- chercher_des_mineraux_colline : « Chercher des minéraux » ajoutée, vue sur le rétro (a#1251, Colline ; message forum:51716)
+- chercher_des_mineraux_source : « Chercher des minéraux » ajoutée, vue sur le rétro (a#1252, Source ; message forum:67954)
 - chercher_des_survivants : message observé, gains devinés (guess, aucun pour l'instant)
 - colline : chercher_des_mineraux remplacée par chercher_des_mineraux_colline
 - crique_sauvage : actions [boire_de_l_eau_salee ramasser_des_coquillages ramasser_des_galets se_laver] vues sur le rétro (Terrains.wiki n'en liste aucune)
 - crique_sauvage : affiché « Repère des dauphins » (Terrains.wiki : « Crique sauvage »)
 - epave_pirate : affiché « Epave pirate » (Terrains.wiki : « Épave pirate »)
-- fouiller_les_lieux : « Fouiller les lieux » ajoutée, vue sur le rétro (a#21, Ruine (Marae huna D-8) ; recherche d'artefact (forum:42408), « vous n'avez rien trouvé » (forum:3490 #986, 2006) ; artefacts (flèches, forum:3490 #985) et rencontres (forum:8173) non modélisés ; énergie guess (10 % en 2006, forum:3490))
+- fouiller_les_lieux : « Fouiller les lieux » ajoutée, vue sur le rétro (a#21, Ruine (Marae huna D-8) ; recherche d'artefact (forum:42408), « vous n'avez rien trouvé » (forum:3490 #986, 2006) ; chance guess ; rencontres (forum:8173) non modélisées ; énergie guess (10 % en 2006, forum:3490))
 - installer_son_campement : 5 % d'énergie (le wiki disait 0)
-- plonger_dans_le_lac_souterrain : « Plonger dans le lac souterrain » ajoutée, vue sur le rétro (a#35, Grotte ; recherche d'artefact (forum:42408), artefacts non modélisés, message guess (celui du site de crash) ; grotte humide guess)
+- plonger_dans_le_lac_souterrain : « Plonger dans le lac souterrain » ajoutée, vue sur le rétro (a#35, Grotte ; recherche d'artefact (forum:42408), chance guess, message guess (celui du site de crash) ; grotte humide guess)
 - ramasser_des_feuilles : quantité 1 à 10
 - ramasser_des_oeufs : affichée « Chercher des oeufs dans le nid » (wiki : « Ramasser des oeufs »)
 - ramasser_des_toles : quantité 2 à 10
 - ramasser_des_toles renommée rechercher_de_la_tole (« Rechercher de la tôle »)
 - ramasser_du_bois : quantité 1 à 10
-- ramasser_du_sable_a_vert : « Ramasser du sable à vert » ajoutée, vue sur le rétro (a#1256, Source, « Chercher du sable vert » de Terrains.wiki ; message forum:51765 (paraphrase, texte de forum:51716 guess) ; sable trouvé non modélisé)
+- ramasser_du_sable_a_vert : « Ramasser du sable à vert » ajoutée, vue sur le rétro (a#1256, Source, « Chercher du sable vert » de Terrains.wiki ; message forum:51765 (paraphrase, texte de forum:51716 guess))
 - ramasser_du_tissu : quantité 1 à 6
 - ramasser_du_tissu renommée rechercher_du_tissu (« Rechercher du tissu »)
 - rechercher_du_tissu_corsair : « Rechercher du tissu corsair » ajoutée, vue sur le rétro (a#76, Vieille épave ; tissu (forum:42408), quantité normale guess)
