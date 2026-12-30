@@ -267,7 +267,10 @@ type Animal struct {
 	Loot      map[string]int `yaml:"loot"`
 	AP        int            `yaml:"ap"` // adventure points
 	Marine    bool           `yaml:"marine"`
-	Source    string         `yaml:"source"`
+	// Bait is the item that draws the animal, on the terrains BaitPlaces (« Appâter »).
+	Bait       string   `yaml:"bait,omitempty"`
+	BaitPlaces []string `yaml:"bait_places,omitempty"`
+	Source     string   `yaml:"source"`
 }
 
 type Disease struct {

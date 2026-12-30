@@ -10,6 +10,11 @@
     viande: 2
   ap: 0
   marine: false
+  bait: appat_de_viande_fine
+  bait_places:
+    - clairiere
+    - volcan
+    - montagne
   source: wiki
 - id: araignee_matoutou
   name: Araignée Matoutou
@@ -23,6 +28,11 @@
     viande: 1
   ap: 2
   marine: false
+  bait: appat_d_insectes
+  bait_places:
+    - ruine
+    - jungle
+    - lisiere
   source: wiki
 - id: belette
   name: Belette
@@ -36,6 +46,11 @@
     viande: 1
   ap: 0
   marine: false
+  bait: appat_de_legumes
+  bait_places:
+    - site_de_crash
+    - lisiere
+    - plaine
   source: wiki
 - id: belier
   name: Bélier
@@ -50,6 +65,11 @@
     viande: 7
   ap: 0
   marine: false
+  bait: appat_d_herbe
+  bait_places:
+    - montagne
+    - cratere
+    - colline
   source: wiki
 - id: belouga
   name: Bélouga
@@ -63,6 +83,10 @@
     poisson: 10
   ap: 0
   marine: true
+  bait: appat_de_poissons
+  bait_places:
+    - vieille_epave
+    - epave_pirate
   source: wiki
 - id: calamar_geant
   name: Calamar Géant
@@ -77,6 +101,10 @@
     viande: 50
   ap: 50
   marine: true
+  bait: appat_pour_grands_carnassiers
+  bait_places:
+    - lagon
+    - barriere_de_corail
   source: wiki
 - id: castor
   name: Castor
@@ -90,6 +118,11 @@
     viande: 2
   ap: 0
   marine: false
+  bait: appat_de_legumes
+  bait_places:
+    - source
+    - ilot
+    - lisiere
   source: wiki
 - id: cerf
   name: Cerf
@@ -104,6 +137,10 @@
     viande: 50
   ap: 0
   marine: false
+  bait: appat_d_herbe
+  bait_places:
+    - lisiere
+    - clairiere
   source: wiki
 - id: chevre
   name: Chèvre
@@ -118,6 +155,11 @@
     viande: 7
   ap: 0
   marine: false
+  bait: appat_d_herbe
+  bait_places:
+    - site_de_crash
+    - clairiere
+    - colline
   source: wiki
 - id: chien_sauvage
   name: Chien Sauvage
@@ -131,6 +173,11 @@
     viande: 5
   ap: 0
   marine: false
+  bait: appat_bouilli
+  bait_places:
+    - plage
+    - ilot
+    - lisiere
   source: wiki
 - id: cochon_sauvage
   name: Cochon Sauvage
@@ -145,6 +192,11 @@
     viande: 10
   ap: 0
   marine: false
+  bait: appat_bouilli
+  bait_places:
+    - colline
+    - montagne
+    - lisiere
   source: wiki
 - id: crabe
   name: Crabe
@@ -158,6 +210,12 @@
     coquillage: 5
   ap: 0
   marine: false
+  bait: appat_de_crustaces
+  bait_places:
+    - plage
+    - ilot
+    - vieille_epave
+    - epave_pirate
   source: wiki
 - id: crocodile
   name: Crocodile
@@ -171,6 +229,14 @@
     viande: 20
   ap: 5
   marine: false
+  bait: appat_pour_carnassiers
+  bait_places:
+    - source
+    - marais
+    - ilot
+    - jungle
+    - lagon
+    - grotte
   source: wiki
 - id: epaulard
   name: Épaulard
@@ -184,6 +250,10 @@
     poisson: 15
   ap: 2
   marine: true
+  bait: appat_pour_grands_carnassiers
+  bait_places:
+    - lagon
+    - barriere_de_corail
   source: wiki
 - id: espadon
   name: Espadon
@@ -197,6 +267,11 @@
     poisson: 15
   ap: 2
   marine: true
+  bait: appat_pour_predateurs
+  bait_places:
+    - lagon
+    - vieille_epave
+    - epave_pirate
   source: wiki
 - id: fourmilier
   name: Fourmilier
@@ -210,6 +285,12 @@
     viande: 7
   ap: 5
   marine: false
+  bait: appat_d_insectes
+  bait_places:
+    - plaine
+    - site_de_crash
+    - jungle
+    - marais
   source: wiki
 - id: fugu
   name: Fugu
@@ -223,6 +304,11 @@
     poisson: 5
   ap: 5
   marine: true
+  bait: appat_de_crustaces
+  bait_places:
+    - barriere_de_corail
+    - vieille_epave
+    - epave_pirate
   source: wiki
 - id: grizzly
   name: Grizzly
@@ -238,6 +324,11 @@
     viande: 40
   ap: 30
   marine: false
+  bait: appat_pour_grands_carnassiers
+  bait_places:
+    - grotte
+    - montagne
+    - ruine
   source: wiki
 - id: lapin
   name: Lapin
@@ -251,6 +342,10 @@
     viande: 5
   ap: 0
   marine: false
+  bait: appat_de_legumes
+  bait_places:
+    - clairiere
+    - plaine
   source: wiki
 - id: lievre
   name: Lièvre
@@ -264,6 +359,10 @@
     viande: 2
   ap: 0
   marine: false
+  bait: appat_de_legumes
+  bait_places:
+    - clairiere
+    - plaine
   source: wiki
 - id: lion
   name: Lion
@@ -278,6 +377,11 @@
     viande: 20
   ap: 15
   marine: false
+  bait: appat_de_viandes_puantes
+  bait_places:
+    - desert
+    - plaine
+    - jungle
   source: wiki
 - id: loup
   name: Loup
@@ -292,6 +396,11 @@
     viande: 15
   ap: 10
   marine: false
+  bait: appat_de_viande_fine
+  bait_places:
+    - colline
+    - montagne
+    - plaine
   source: wiki
 - id: lynx
   name: Lynx
@@ -305,6 +414,12 @@
     viande: 10
   ap: 10
   marine: false
+  bait: appat_de_viandes_puantes
+  bait_places:
+    - colline
+    - montagne
+    - volcan
+    - plaine
   source: wiki
 - id: moustique_tigre
   name: Moustique Tigre
@@ -317,6 +432,12 @@
   loot: {}
   ap: 0
   marine: false
+  bait: appat_d_insectes
+  bait_places:
+    - vieille_epave
+    - source
+    - ilot
+    - marais
   source: wiki
 - id: narval
   name: Narval
@@ -331,6 +452,10 @@
     viande: 1
   ap: 0
   marine: true
+  bait: appat_de_crustaces
+  bait_places:
+    - lagon
+    - barriere_de_corail
   source: wiki
 - id: nasique
   name: Nasique
@@ -345,6 +470,10 @@
     viande: 10
   ap: 0
   marine: false
+  bait: appat_exotique
+  bait_places:
+    - clairiere
+    - jungle
   source: wiki
 - id: oie
   name: Oie
@@ -358,6 +487,11 @@
     viande: 2
   ap: 0
   marine: false
+  bait: appat_de_graines
+  bait_places:
+    - lisiere
+    - colline
+    - site_de_crash
   source: wiki
 - id: ours_blanc
   name: Ours Blanc
@@ -388,6 +522,11 @@
     viande: 50
   ap: 10
   marine: false
+  bait: appat_pour_carnassiers
+  bait_places:
+    - montagne
+    - ruine
+    - grotte
   source: wiki
 - id: panthere_noire
   name: Panthère Noire
@@ -402,6 +541,11 @@
     viande: 30
   ap: 20
   marine: false
+  bait: appat_de_viandes_puantes
+  bait_places:
+    - clairiere
+    - cratere
+    - jungle
   source: wiki
 - id: pelican
   name: Pélican
@@ -415,6 +559,12 @@
     viande: 5
   ap: 0
   marine: false
+  bait: appat_de_poissons
+  bait_places:
+    - ilot
+    - plage
+    - source
+    - ruine
   source: wiki
 - id: petite_araignee
   name: Petite Araignée
@@ -428,6 +578,12 @@
     viande: 1
   ap: 1
   marine: false
+  bait: appat_d_insectes
+  bait_places:
+    - cimetiere
+    - epave_pirate
+    - ilot
+    - lisiere
   source: wiki
 - id: pigeon
   name: Pigeon
@@ -441,6 +597,11 @@
     viande: 1
   ap: 0
   marine: false
+  bait: appat_de_graines
+  bait_places:
+    - plaine
+    - colline
+    - site_de_crash
   source: wiki
 - id: poisson_torpille
   name: Poisson Torpille
@@ -454,6 +615,10 @@
     poisson: 8
   ap: 5
   marine: true
+  bait: appat_de_poissons
+  bait_places:
+    - epave_pirate
+    - vieille_epave
   source: wiki
 - id: python
   name: Python
@@ -467,6 +632,11 @@
     viande: 10
   ap: 2
   marine: false
+  bait: appat_pour_carnassiers
+  bait_places:
+    - clairiere
+    - jungle
+    - ruine
   source: wiki
 - id: renard
   name: Renard
@@ -481,6 +651,11 @@
     viande: 10
   ap: 5
   marine: false
+  bait: appat_de_viande_fine
+  bait_places:
+    - lisiere
+    - colline
+    - plaine
   source: wiki
 - id: renard_argente
   name: Renard Argenté
@@ -495,6 +670,10 @@
     viande: 2
   ap: 40
   marine: false
+  bait: appat_de_viande_fine
+  bait_places:
+    - ruine
+    - cratere
   source: wiki
 - id: requin_bleu
   name: Requin Bleu
@@ -509,6 +688,10 @@
     viande: 10
   ap: 15
   marine: true
+  bait: appat_pour_carnassiers
+  bait_places:
+    - barriere_de_corail
+    - lagon
   source: wiki
 - id: requin_marteau
   name: Requin Marteau
@@ -523,6 +706,11 @@
     viande: 5
   ap: 5
   marine: true
+  bait: appat_pour_predateurs
+  bait_places:
+    - lagon
+    - barriere_de_corail
+    - epave_pirate
   source: wiki
 - id: requin_scie
   name: Requin Scie
@@ -536,6 +724,11 @@
     poisson: 20
   ap: 15
   marine: true
+  bait: appat_pour_predateurs
+  bait_places:
+    - lagon
+    - barriere_de_corail
+    - vieille_epave
   source: wiki
 - id: serpent_naja
   name: Serpent Naja
@@ -549,6 +742,12 @@
     viande: 2
   ap: 2
   marine: false
+  bait: appat_de_viande_fine
+  bait_places:
+    - desert
+    - cratere
+    - grotte
+    - ruine
   source: wiki
 - id: tatou
   name: Tatou
@@ -563,6 +762,12 @@
     viande: 40
   ap: 10
   marine: false
+  bait: appat_exotique
+  bait_places:
+    - site_de_crash
+    - source
+    - volcan
+    - jungle
   source: wiki
 - id: tatou_argente
   name: Tatou Argenté
@@ -578,6 +783,10 @@
     viande: 60
   ap: 30
   marine: false
+  bait: appat_exotique
+  bait_places:
+    - temple_des_devs
+    - ruine
   source: wiki
 - id: termites_carnivores
   name: Termites Carnivores
@@ -591,6 +800,11 @@
     viande: 1
   ap: 5
   marine: false
+  bait: appat_bouilli
+  bait_places:
+    - cimetiere
+    - desert
+    - ruine
   source: wiki
 - id: thon
   name: Thon
@@ -604,6 +818,10 @@
     poisson: 5
   ap: 0
   marine: true
+  bait: appat_de_poissons
+  bait_places:
+    - barriere_de_corail
+    - epave_pirate
   source: wiki
 - id: tigre
   name: Tigre
@@ -618,6 +836,11 @@
     viande: 40
   ap: 30
   marine: false
+  bait: appat_de_viandes_puantes
+  bait_places:
+    - grotte
+    - cratere
+    - jungle
   source: wiki
 - id: varan_venimeux
   name: Varan Venimeux
@@ -632,6 +855,11 @@
     viande: 7
   ap: 2
   marine: false
+  bait: appat_de_viandes_puantes
+  bait_places:
+    - jungle
+    - plage
+    - grotte
   source: wiki
 - id: pingouin_de_nowel
   name: Pingouin de Nowel

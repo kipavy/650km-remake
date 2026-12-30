@@ -1,4 +1,10 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 16
+  title: "Version 1.15 : les appâts"
+  date: 30/12/2026
+  paragraphs:
+    - "Marre de courir après une oie qui ne se montre jamais ? Avec les livres de zoologie, fabriquez des appâts, puis posez-les au bon endroit : l'animal viendra à vous."
+    - "Prévoyez tout de même une bonne arme. Un appât pour grands carnassiers n'attire pas que des amis."
 - id: 15
   title: "Version 1.14 : le trophée 650km"
   date: 30/12/2026

@@ -26,55 +26,55 @@
 
 - moustique_tigre : aucun butin lisible dans « (aucune récompense) »
 
-## Animaux : lieux et appâts non modélisés
+## Animaux : lieux de chasse non modélisés
 
-- aigle : chasse clairiere, montagne ; appât "Appât de viande fine" clairiere, volcan, montagne
-- araignee_matoutou : chasse jungle, lisiere ; appât "Appât d'insectes" ruine, jungle, lisiere
-- belette : chasse lisiere, plaine ; appât "Appât de légumes" site_de_crash, lisiere, plaine
-- belier : chasse montagne, colline ; appât "Appât d'herbe" montagne, cratere, colline
-- belouga : chasse vieille_epave, epave_pirate ; appât "Appât de poissons" vieille_epave, epave_pirate
-- calamar_geant : chasse lagon, barriere_de_corail ; appât "Appât pour grands carnassiers" lagon, barriere_de_corail
-- castor : chasse lisiere, ilot ; appât "Appât de légumes" source, ilot, lisiere
-- cerf : chasse lisiere, clairiere ; appât "Appât d'herbe" lisiere, clairiere
-- chevre : chasse clairiere, colline ; appât "Appât d'herbe" site_de_crash, clairiere, colline
-- chien_sauvage : chasse lisiere, ilot ; appât "Appât bouilli" plage, ilot, lisiere
-- cochon_sauvage : chasse colline, montagne, lisiere ; appât "Appât bouilli" colline, montagne, lisiere
-- crabe : chasse vieille_epave, epave_pirate, ilot ; appât "Appât de crustacés" plage, ilot, vieille_epave, epave_pirate
-- crocodile : chasse jungle, lagon, marais, temple, grotte, ilot ; appât "Appât pour carnassiers" source, marais, ilot, jungle, lagon, grotte
-- epaulard : chasse lagon, barriere_de_corail ; appât "Appât pour grands carnassiers" lagon, barriere_de_corail
-- espadon : chasse lagon, vieille_epave, epave_pirate ; appât "Appât pour prédateurs" lagon, vieille_epave, epave_pirate
-- fourmilier : chasse plaine, jungle, marais, temple ; appât "Appât d'insectes" plaine, site_de_crash, jungle, marais
-- fugu : chasse barriere_de_corail, vieille_epave, epave_pirate ; appât "Appât de crustacés" barriere_de_corail, vieille_epave, epave_pirate
-- grizzly : chasse grotte, montagne ; appât "Appât pour grands carnassiers" grotte, montagne, ruine
-- lapin : chasse clairiere, plaine ; appât "Appât de légumes" clairiere, plaine
-- lievre : chasse clairiere, plaine ; appât "Appât de légumes" clairiere, plaine
-- lion : chasse desert, plaine, jungle ; appât "Appât de viandes puantes" desert, plaine, jungle
-- loup : chasse colline, montagne, plaine ; appât "Appât de viande fine" colline, montagne, plaine
-- lynx : chasse colline, montagne, plaine ; appât "Appât de viandes puantes" colline, montagne, volcan, plaine
-- moustique_tigre : chasse ilot, marais, temple, vieille_epave ; appât "Appât d'insectes" vieille_epave, source, ilot, marais
-- narval : chasse barriere_de_corail, lagon ; appât "Appât de crustacés" lagon, barriere_de_corail
-- nasique : chasse clairiere, jungle ; appât "Appât exotique" clairiere, jungle
-- oie : chasse colline, lisiere ; appât "Appât de graines" lisiere, colline, site_de_crash
-- ours_blanc : chasse temple, ruine ; appât "" temple, ruine
-- ours_brun : chasse grotte, montagne ; appât "Appât pour carnassiers" montagne, ruine, grotte
-- panthere_noire : chasse clairiere, jungle ; appât "Appât de viandes puantes" clairiere, cratere, jungle
-- pelican : chasse epave_pirate, ilot ; appât "Appât de poissons" ilot, plage, source, ruine
-- petite_araignee : chasse cimetiere, epave_pirate, ilot, lisiere ; appât "Appât d'insectes" cimetiere, epave_pirate, ilot, lisiere
-- pigeon : chasse colline, plaine ; appât "Appât de graines" plaine, colline, site_de_crash
-- poisson_torpille : chasse epave_pirate, vieille_epave ; appât "Appât de poissons" epave_pirate, vieille_epave
-- python : chasse clairiere, jungle ; appât "Appât pour carnassiers" clairiere, jungle, ruine
-- renard : chasse colline, lisiere, plaine ; appât "Appât de viande fine" lisiere, colline, plaine
-- renard_argente : chasse temple, ruine ; appât "Appât de viande fine" ruine, cratere
-- requin_bleu : chasse barriere_de_corail, lagon ; appât "Appât pour carnassiers" barriere_de_corail, lagon
-- requin_marteau : chasse barriere_de_corail, epave_pirate, lagon ; appât "Appât pour prédateurs" lagon, barriere_de_corail, epave_pirate
-- requin_scie : chasse barriere_de_corail, vieille_epave ; appât "Appât pour prédateurs" lagon, barriere_de_corail, vieille_epave
-- serpent_naja : chasse cratere, desert, grotte ; appât "Appât de viande fine" desert, cratere, grotte, ruine
-- tatou : chasse jungle ; appât "Appât exotique" site_de_crash, source, volcan, jungle
-- tatou_argente : chasse temple, ruine ; appât "Appât exotique" temple, ruine
-- termites_carnivores : chasse cimetiere, desert ; appât "Appât bouilli" cimetiere, desert, ruine
-- thon : chasse barriere_de_corail, epave_pirate ; appât "Appât de poissons" barriere_de_corail, epave_pirate
-- tigre : chasse grotte, jungle ; appât "Appât de viandes puantes" grotte, cratere, jungle
-- varan_venimeux : chasse grotte, jungle ; appât "Appât de viandes puantes" jungle, plage, grotte
+- aigle : clairiere, montagne
+- araignee_matoutou : jungle, lisiere
+- belette : lisiere, plaine
+- belier : montagne, colline
+- belouga : vieille_epave, epave_pirate
+- calamar_geant : lagon, barriere_de_corail
+- castor : lisiere, ilot
+- cerf : lisiere, clairiere
+- chevre : clairiere, colline
+- chien_sauvage : lisiere, ilot
+- cochon_sauvage : colline, montagne, lisiere
+- crabe : vieille_epave, epave_pirate, ilot
+- crocodile : jungle, lagon, marais, temple, grotte, ilot
+- epaulard : lagon, barriere_de_corail
+- espadon : lagon, vieille_epave, epave_pirate
+- fourmilier : plaine, jungle, marais, temple
+- fugu : barriere_de_corail, vieille_epave, epave_pirate
+- grizzly : grotte, montagne
+- lapin : clairiere, plaine
+- lievre : clairiere, plaine
+- lion : desert, plaine, jungle
+- loup : colline, montagne, plaine
+- lynx : colline, montagne, plaine
+- moustique_tigre : ilot, marais, temple, vieille_epave
+- narval : barriere_de_corail, lagon
+- nasique : clairiere, jungle
+- oie : colline, lisiere
+- ours_blanc : temple, ruine
+- ours_brun : grotte, montagne
+- panthere_noire : clairiere, jungle
+- pelican : epave_pirate, ilot
+- petite_araignee : cimetiere, epave_pirate, ilot, lisiere
+- pigeon : colline, plaine
+- poisson_torpille : epave_pirate, vieille_epave
+- python : clairiere, jungle
+- renard : colline, lisiere, plaine
+- renard_argente : temple, ruine
+- requin_bleu : barriere_de_corail, lagon
+- requin_marteau : barriere_de_corail, epave_pirate, lagon
+- requin_scie : barriere_de_corail, vieille_epave
+- serpent_naja : cratere, desert, grotte
+- tatou : jungle
+- tatou_argente : temple, ruine
+- termites_carnivores : cimetiere, desert
+- thon : barriere_de_corail, epave_pirate
+- tigre : grotte, jungle
+- varan_venimeux : grotte, jungle
 
 ## Aptitudes
 
@@ -353,7 +353,6 @@
 ## Ruines : coûts non modélisés
 
 - Salle de l'armoire aux lions / Mettre la main sur un livre jaune : "livre de couture"
-- Salle de la pêche / Pêcher comme un pro : "1 appât de poissons"
 
 ## Ruines : icônes absentes
 
@@ -363,7 +362,6 @@
 
 ## Ruines : issues non modélisées
 
-- Les kebabs : "2 à 3 appâts de viandes puantes"
 - Salle au mur de flammes : "30% de soif / 30% Hygiène"
 - Salle aux bougies lilas : "11 flèches de cupidon"
 - Salle aux bougies lilas : "12 flèches de cupidon"
@@ -378,7 +376,6 @@
 - Salle de la balance de Roberval : "1 point de vie restant"
 - Salle de la boule suspendue : "3 bidouilles Santé quelconques"
 - Salle de la boule suspendue : "Accès à une autre salle"
-- Salle de la caisse : "1 appât quelconque"
 - Salle de la caisse : "1 épée feu / or"
 - Salle de la fosse : "1fiole d'anti poison léger"
 - Salle de la porte Bleue : "Fabriquer une paire de lunettes kaléidoscopiques"
@@ -392,16 +389,8 @@
 - Salle de la statue de guerrier : "-1"
 - Salle de la statue de guerrier : "100 ou 200 points d'aventure"
 - Salle de la statue qui se bouche les oreilles : "1 morceau de parchemin"
-- Salle de la toile d'araignée : "1 appât d'insectes"
-- Salle de la toile d'araignée : "1 appât de poissons"
-- Salle de la toile d'araignée : "1 appât de viandes fines"
-- Salle de la toile d'araignée : "1 appât exotique"
-- Salle de la toile d'araignée : "1 appât pour prédateurs"
 - Salle de la toile d'araignée : "1 artefact de ressources"
 - Salle de la toile d'araignée : "1 infection ? ( à confirmé ) (infection de 30h le 12/03/2015)"
-- Salle de la toile d'araignée : "1 ou 2 appâts de légumes"
-- Salle de la toile d'araignée : "2 appâts d'herbe"
-- Salle de la toile d'araignée : "2 appâts pour carnassiers"
 - Salle de la torche : "+15 points d'aventure"
 - Salle derrière la porte bleue : l'homme en noir : "10 barres de céréales10 barres de céréales = 3 hameçons / 1 ou 2 hameçons-grappins ou 1 pomme bleue"
 - Salle derrière la porte bleue : l'homme en noir : "10 bouteilles d'alcool10 bouteilles d'alcool = 1 baril de vin"
@@ -441,59 +430,21 @@
 - Salle derrière la porte cachée, après le dino sauvage : "20 flèches de cupidon"
 - Salle derrière la porte cachée, après le dino sauvage : "L'armure complète en ivoire"
 - Salle des 3 manettes : "127 fruits"
-- Salle des 3 manettes : "3 appâts de crustacés"
-- Salle des 3 manettes : "3 appâts de légumes"
-- Salle des 3 manettes : "5 appâts pour prédateurs"
 - Salle des 3 manettes : ":"
 - Salle des Devs : "1 épée de l'élue 3 appâts pour carnassiers"
-- Salle des Devs : "3 appâts bouillis"
-- Salle des Devs : "3 appâts d'herbe"
-- Salle des Devs : "3 appâts d'insectes"
-- Salle des Devs : "3 appâts de crustacés"
-- Salle des Devs : "3 appâts de graines"
-- Salle des Devs : "3 appâts de légumes"
-- Salle des Devs : "3 appâts de poissons"
-- Salle des Devs : "3 appâts de viande fine"
-- Salle des Devs : "3 appâts de viandes puante"
-- Salle des Devs : "3 appâts de viandes puantes"
-- Salle des Devs : "3 appâts exotiques"
-- Salle des Devs : "3 appâts pour carnassiers"
-- Salle des Devs : "3 appâts pour grands carnassiers"
-- Salle des Devs : "3 appâts pour prédateurs"
 - Salle des chaudrons : "Santé / soif / faim remis au maximum"
-- Salle des combats de crabes : "3 appâts de crustacés"
-- Salle des combats de crabes : "3 appâts de graines"
 - Salle des dés : "1 arme des anciens"
 - Salle des dés : "1 pantalon 1 veste en toile"
 - Salle des dés : "1 pantalon"
-- Salle des dés : "2 appâts d'herbe"
-- Salle des dés : "2 appâts d'insectes"
-- Salle des dés : "2 appâts de poissons"
-- Salle des dés : "5 appâts de poissons"
 - Salle des dés : "de pirate"
 - Salle des dés : "fort"
 - Salle des dés : "viandes puantes"
 - Salle des graines : "durée de maladie divisée par 2"
 - Salle des plantes : "tas de mousse / de racine sans aucune utilité"
 - Salle des ressources : "X plantes végétales (à compléter)"
-- Salle des tumuli : "2 à 5 appâts quelconques"
-- Salle du cadavre animal : "5 appâts quelconques"
 - Salle du cadavre de pirate : "1 vêtement de pirate (sabre compris)"
 - Salle du cadavre de pirate tenant un objet en argile : "1 parchemin historique"
 - Salle du coffre sous les fils : "une aiguille"
-- Salle du coffret jauni : "1 appât pour grands carnassiers"
-- Salle du coffret jauni : "1 ou 2 appâts bouillis"
-- Salle du coffret jauni : "1 ou 2 appâts d'herbe"
-- Salle du coffret jauni : "1 ou 2 appâts d'insectes"
-- Salle du coffret jauni : "1 ou 2 appâts de crustacés"
-- Salle du coffret jauni : "1 ou 2 appâts de graines"
-- Salle du coffret jauni : "1 ou 2 appâts de légumes"
-- Salle du coffret jauni : "1 ou 2 appâts de poissons"
-- Salle du coffret jauni : "1 ou 2 appâts de viandes puantes"
-- Salle du coffret jauni : "1 ou 2 appâts exotiques"
-- Salle du coffret jauni : "1 ou 2 appâts pour carnassiers"
-- Salle du coffret jauni : "1 ou 2 appâts pour prédateurs"
-- Salle du coffret jauni : "2 appâts de viandes fines"
 - Salle du fourneau : "2 à 5 bidouilles Santé"
 - Salle du halo lumineux : "1 artefact"
 - Salle du halo lumineux : "une bidouille (alcool)"

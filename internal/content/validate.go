@@ -494,6 +494,9 @@ func (c *Content) Validate() error {
 
 	for _, id := range sortedKeys(c.Animals) {
 		a := c.Animals[id]
+		if a.Bait != "" && !v.isItem(a.Bait) {
+			v.add("animals.yaml", id, "unknown bait %q", a.Bait)
+		}
 		v.source("animals.yaml", id, a.Source)
 		if a.AttackMin < 0 || a.AttackMin > a.AttackMax {
 			v.add("animals.yaml", id, "attack_min %d out of range 0..attack_max %d", a.AttackMin, a.AttackMax)

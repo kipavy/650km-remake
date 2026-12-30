@@ -31,6 +31,7 @@ var itemPages = []itemPage{
 	{"Bidouilles de santé", "bidouille"},
 	{"Bidouilles mécaniques", "bidouille"},
 	{"Matières premières", "bidouille"},
+	{"Appâts", "bidouille"},
 	{"Pièges", "tool"},
 	{"Artefacts de caractéristiques", artefact},
 	{"Artefacts de santé", artefact},
@@ -42,7 +43,7 @@ var itemPages = []itemPage{
 var pageSubcategories = map[string]string{
 	"Bidouilles de fixation": "fixation", "Bidouilles d'outillage": "outillage", "Bidouilles de cuisine": "cuisine",
 	"Bidouilles de fonderie": "fonderie", "Bidouilles de pêche": "peche", "Bidouilles de poterie": "poterie",
-	"Bidouilles de santé": "sante", "Bidouilles mécaniques": "mecanique", "Matières premières": "matiere_premiere",
+	"Bidouilles de santé": "sante", "Bidouilles mécaniques": "mecanique", "Matières premières": "matiere_premiere", "Appâts": "chasse",
 	"Artefacts de caractéristiques": "caracteristique", "Artefacts de santé": "sante", "Artefacts de ressource": "ressource",
 }
 
@@ -601,6 +602,9 @@ func rowItem(p itemPage, s section, row []string, needCol, bookCol, ammoCol, act
 	}
 	if l := lotRe.FindStringSubmatch(all); l != nil {
 		it.Count = atoi(l[1])
+	}
+	if p.Title == "Appâts" {
+		it.Count = 3 // « Les appâts se "fabriquent" par lots de trois. »
 	}
 	if p.Category == "camp" {
 		it.Level = campLevel(s, effect)

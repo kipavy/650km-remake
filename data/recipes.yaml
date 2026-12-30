@@ -234,6 +234,134 @@
   retro_id: 5024
   retro_id_source: guess
   source: wiki
+- item: appat_bouilli
+  book: livre_de_zoologie_3
+  needs:
+    graisse_animale: 5
+    poisson: 10
+    viande: 10
+  count: 3
+  retro_id: 5312
+  retro_id_source: guess
+  source: wiki
+- item: appat_d_herbe
+  book: livre_de_zoologie_3
+  needs:
+    feuille: 50
+    graines: 50
+  count: 3
+  retro_id: 5313
+  retro_id_source: guess
+  source: wiki
+- item: appat_d_insectes
+  book: livre_de_zoologie_2
+  needs:
+    barre_de_cereales: 1
+    insectes_gluants: 2
+  count: 3
+  retro_id: 5314
+  retro_id_source: guess
+  source: wiki
+- item: appat_de_crustaces
+  book: livre_de_zoologie_4
+  needs:
+    boite_d_asticots: 1
+    coquillage: 100
+  count: 3
+  retro_id: 5315
+  retro_id_source: guess
+  source: wiki
+- item: appat_de_graines
+  book: livre_de_zoologie_2
+  needs:
+    graines: 3
+    graisse_animale: 1
+  count: 3
+  retro_id: 5316
+  retro_id_source: guess
+  source: wiki
+- item: appat_de_legumes
+  book: livre_de_zoologie_1
+  needs:
+    fruits_et_legumes: 50
+    graisse_animale: 1
+  count: 3
+  retro_id: 5317
+  retro_id_source: guess
+  source: wiki
+- item: appat_de_poissons
+  book: livre_de_zoologie_5
+  needs:
+    boite_d_asticots: 1
+    coquillage: 80
+    poisson: 80
+  count: 3
+  retro_id: 5318
+  retro_id_source: guess
+  source: wiki
+- item: appat_de_viande_fine
+  book: livre_de_zoologie_4
+  needs:
+    graisse_animale: 5
+    viande: 80
+  count: 3
+  retro_id: 5319
+  retro_id_source: guess
+  source: wiki
+- item: appat_de_viandes_puantes
+  book: livre_de_zoologie_5
+  needs:
+    graisse_animale: 10
+    os: 80
+    viande: 80
+  count: 3
+  retro_id: 5320
+  retro_id_source: guess
+  source: wiki
+- item: appat_exotique
+  book: livre_de_zoologie_2
+  needs:
+    feuille: 50
+    fruits_et_legumes: 50
+    graines: 3
+    insectes_gluants: 3
+  count: 3
+  retro_id: 5321
+  retro_id_source: guess
+  source: wiki
+- item: appat_pour_carnassiers
+  book: livre_de_zoologie_6
+  needs:
+    graisse_animale: 10
+    os: 80
+    poisson: 80
+    viande: 100
+  count: 3
+  retro_id: 5322
+  retro_id_source: guess
+  source: wiki
+- item: appat_pour_grands_carnassiers
+  book: livre_de_zoologie_7
+  needs:
+    graisse_animale: 15
+    os: 200
+    poisson: 200
+    viande: 200
+  count: 3
+  retro_id: 5323
+  retro_id_source: guess
+  source: wiki
+- item: appat_pour_predateurs
+  book: livre_de_zoologie_6
+  needs:
+    graisse_animale: 15
+    os: 100
+    poisson: 150
+    viande: 150
+  count: 3
+  retro_id: 5324
+  retro_id_source: guess
+  source: wiki
 - item: arc_de_chasse
   book: livre_d_armes_3
   needs:

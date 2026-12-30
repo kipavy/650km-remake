@@ -75,7 +75,7 @@ Désaccords carte / wiki (la carte l'emporte) :
   7 lagons + l'îlot = 8 ; Namoha : 18 lagons + le rocher = 19), et le Rocher pourpre est le
   « jumeau » du Lagon. Il faut donc une barque pour y aller.
 - Les actions d'un terrain sont limitées aux actions extraites (voir `extract-log.md`,
-  « Actions de terrain retirées ») : appâts,
+  « Actions de terrain retirées ») :
   cueillette de plantes, recherche de minéraux, plongées, torches, ruines, survivants,
   et les icônes de la Crique sauvage.
 - `banner` est le nom du fichier du wiki (espaces remplacés par `_`, comme dans
@@ -244,9 +244,9 @@ la fiche est gardée). Attaque et vie min/max, butin fixe (`loot`, ressources ou
 « Point d'aventure » du butin vont dans `ap` (0 si la fiche n'en donne pas, comme l'Araignée
 Matoutou d'après Points d'aventure.wiki). L'image est `<Nom>.gif` (Modèle:Ficheanimal).
 Le Moustique tigre n'a aucun butin. Les bonus d'évènement des notes (« +1 Graisse animale
-durant des évènements ») ne sont pas modélisés, ni les lieux de chasse et d'appât ni l'appât
+durant des évènements ») ne sont pas modélisés, ni les lieux de chasse
 de chaque fiche (`chasselieu*`, `appat`, `appatlieu*`) : ils sont recopiés dans
-`extract-log.md` (« Animaux : lieux et appâts non modélisés ») pour les appâts à venir. Les `animals` des terrains renvoient à ces ids
+`extract-log.md` (« Animaux : lieux de chasse non modélisés ») ; les appâts sont repris depuis la version 1.15. Les `animals` des terrains renvoient à ces ids
 (validé) ; aucun animal de terrain n'est sans fiche.
 
 ## Maladies
@@ -285,7 +285,7 @@ deviné à −2 % de santé par heure. Les liens de remède du rhume pointent ve
 ## Non modélisé (plan 2 et suivants)
 
 Maladies en jeu et objets utilisables (données prêtes, logique
-dans les tâches suivantes du plan 2), appâts, pêche en bassin, artefacts sans effet modélisé,
+dans les tâches suivantes du plan 2), pêche en bassin, artefacts sans effet modélisé,
 artefacts de chasse, quêtes et objets de quête, ruines, amis, météo, l'île de Nowel.
 
 ## Images d'objets
@@ -685,6 +685,14 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### Les appâts (version 1.15)
+
+- **Treize appâts** (`wiki`, `Appâts.wiki`) : recettes par lots de trois, débloquées par les livres de zoologie 1 à 7 ; ils s'emploient par « Appâter » sur
+  les terrains de la fiche de chaque animal (`bait`, `bait_places` dans `animals.yaml`), et l'animal vient à coup sûr (`forum` 33427), quelle que
+  soit l'arme (`forum` 32213). Quand l'appât et la fiche d'un animal se contredisent (varan venimeux), la fiche de l'animal l'emporte.
+- `guess` : une action par appât possédé, énergie de la chasse, animal tiré à parts égales, appât perdu même si l'animal s'échappe.
+- Les appâts gagnés dans les ruines et au Temple des devs, ignorés jusqu'ici, sont repris. L'ours blanc n'a pas d'appât (`wiki`).
+
 ### Le trophée 650km (version 1.14)
 
 - **Course de radeaux** (`wiki`, `forum` 30237) : plan chez Haka (énergie à 100 %), radeau, voiles fleur (5 % d'énergie) et pirate (15 %), moteur la
@@ -702,7 +710,7 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
 - **Plan** (`wiki`) : relevé sur `Plan_du_temple_des_dévotions_complet.jpg` (`internal/extract/ruins/namoha.txt`). Les flèches colorées qui se
   partagent mènent à l'une ou l'autre case, au hasard à chaque passage ; F4, absente du dessin, est au centre de E7 : `guess`.
 - **Salles** (`wiki`, `Salle du Temple des devs.wiki`) : 33 salles, leurs coûts, récompenses et sanctions, l'énigme dont la réponse est dans le
-  code source de la page, la fontaine et ses niveaux. Les appâts nommés dans les barbecues n'existent pas dans nos objets : ignorés.
+  code source de la page, la fontaine et ses niveaux.
 - **Entrée** (`wiki`) : 30 % d'énergie, tous les jours, 20 % rendus à la pancarte. La boue était retirée par tous les joueurs ensemble ;
   ici chacun dégage son entrée, 200 kilos, 10 % d'énergie pour 10 à 30 kilos : `guess`.
 - **Méchant loup-garou** (`wiki`) : la quête entière. Une chance sur deux au dernier combat et quête faite une seule fois : `guess`. Le wiki annonce
@@ -726,7 +734,7 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   au 16 juin, à finir après si elle est commencée (`forum` 30237). Brigand : du 14 au 20 mars (`guess`, `forum` 29833).
 - **La chimère d'os** (`wiki`) : pavé et corne aux ruines, six bêtes blanches (fiches du `wiki`), chimère au campement, armure en os.
   Une chasse sur quatre rencontre la bête, et ses blessures restent d'un combat à l'autre : `guess`. Le python, sur les sources où
-  l'on ne chasse pas, attaque à l'arrivée. L'appât pour carnassiers du tigre n'existe pas dans nos objets : ignoré.
+  l'on ne chasse pas, attaque à l'arrivée.
 - **La quête de l'élu légendaire** (`wiki`) : un vêtement de l'élu ou l'ocarina (tenue entière portée), puis les 30 notes de la harpe.
   Le plan d'Inaho n'a pas de salle de l'ocarina : la harpe est dans la salle de l'élu (`guess`).
 - **Le trésor de Brigand le bon Jean** (`wiki`) : parchemin, mât, cale. Cinq fouilles de la cale et chances égales : `guess`.

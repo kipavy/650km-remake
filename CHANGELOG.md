@@ -3,6 +3,13 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.15.0
+
+- **Les appâts** : treize appâts à fabriquer par lots de trois avec les livres de zoologie, et l'action « Appâter » qui attire à coup sûr un des
+  animaux visés, sur les terrains de sa fiche. Les ruines et le Temple des devs en donnent aussi.
+
+Estimé, faute de relevé : l'énergie de l'action et le tirage à parts égales entre les animaux possibles.
+
 ## v1.14.0
 
 - **Le trophée 650km**, du 15 au 29 juillet : plan chez Haka, radeau, voiles, moteur et homme sombre. Plus vous naviguez, plus le lot est beau.

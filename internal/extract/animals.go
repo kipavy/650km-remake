@@ -64,8 +64,15 @@ func animals(dir string, log *Log) ([]content.Animal, error) {
 				log.Add("Animaux", "%s : aucun butin lisible dans « %s »", a.ID, p["donne"])
 			}
 			if hunt, bait := animalPlaces(p, "chasselieu"), animalPlaces(p, "appatlieu"); len(hunt) > 0 || len(bait) > 0 {
-				log.Add("Animaux : lieux et appâts non modélisés", "%s : chasse %s ; appât %q %s", a.ID,
-					strings.Join(hunt, ", "), strings.TrimSpace(p["appat"]), strings.Join(bait, ", "))
+				if a.Bait = ID(strings.TrimSpace(p["appat"])); a.Bait != "" {
+					for i := range bait {
+						if bait[i] == "temple" { // the terrain of Namoha
+							bait[i] = "temple_des_devs"
+						}
+					}
+					a.BaitPlaces = bait
+				}
+				log.Add("Animaux : lieux de chasse non modélisés", "%s : %s", a.ID, strings.Join(hunt, ", "))
 			}
 			if note := strings.TrimSpace(p["note"]); note != "" {
 				log.Add("Non modélisé", "animal %s : note « %s »", a.ID, wikitext.PlainText(objetRe.ReplaceAllString(note, "$1")))

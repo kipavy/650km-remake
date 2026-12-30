@@ -395,6 +395,80 @@ rooms:
             text: 1 ou 2 anti-rhume moyen
             source: wiki
           - give:
+              appat_bouilli: 1
+            give_max:
+              appat_bouilli: 2
+            text: 1 ou 2 appâts bouillis
+            source: wiki
+          - give:
+              appat_d_herbe: 1
+            give_max:
+              appat_d_herbe: 2
+            text: 1 ou 2 appâts d'herbe
+            source: wiki
+          - give:
+              appat_d_insectes: 1
+            give_max:
+              appat_d_insectes: 2
+            text: 1 ou 2 appâts d'insectes
+            source: wiki
+          - give:
+              appat_de_crustaces: 1
+            give_max:
+              appat_de_crustaces: 2
+            text: 1 ou 2 appâts de crustacés
+            source: wiki
+          - give:
+              appat_de_graines: 1
+            give_max:
+              appat_de_graines: 2
+            text: 1 ou 2 appâts de graines
+            source: wiki
+          - give:
+              appat_de_legumes: 1
+            give_max:
+              appat_de_legumes: 2
+            text: 1 ou 2 appâts de légumes
+            source: wiki
+          - give:
+              appat_de_poissons: 1
+            give_max:
+              appat_de_poissons: 2
+            text: 1 ou 2 appâts de poissons
+            source: wiki
+          - give:
+              appat_de_viande_fine: 2
+            text: 2 appâts de viandes fines
+            source: wiki
+          - give:
+              appat_de_viandes_puantes: 1
+            give_max:
+              appat_de_viandes_puantes: 2
+            text: 1 ou 2 appâts de viandes puantes
+            source: wiki
+          - give:
+              appat_exotique: 1
+            give_max:
+              appat_exotique: 2
+            text: 1 ou 2 appâts exotiques
+            source: wiki
+          - give:
+              appat_pour_carnassiers: 1
+            give_max:
+              appat_pour_carnassiers: 2
+            text: 1 ou 2 appâts pour carnassiers
+            source: wiki
+          - give:
+              appat_pour_grands_carnassiers: 1
+            text: 1 appât pour grands carnassiers
+            source: wiki
+          - give:
+              appat_pour_predateurs: 1
+            give_max:
+              appat_pour_predateurs: 2
+            text: 1 ou 2 appâts pour prédateurs
+            source: wiki
+          - give:
               baume_de_soins_leger: 1
             give_max:
               baume_de_soins_leger: 2
@@ -993,6 +1067,23 @@ rooms:
         retro_id: 3016
         retro_id_source: guess
         outcomes:
+          - any:
+              - appat_bouilli
+              - appat_d_herbe
+              - appat_d_insectes
+              - appat_de_crustaces
+              - appat_de_graines
+              - appat_de_legumes
+              - appat_de_poissons
+              - appat_de_viande_fine
+              - appat_de_viandes_puantes
+              - appat_exotique
+              - appat_pour_carnassiers
+              - appat_pour_grands_carnassiers
+              - appat_pour_predateurs
+            any_qty: 1
+            text: 1 appât quelconque
+            source: wiki
           - give:
               barre_de_cereales: 1
             text: 1 barre de céréales
@@ -1827,6 +1918,22 @@ rooms:
               amidon: 9
               graisse_animale: 9
               insectes_gluants: 9
+            any:
+              - appat_bouilli
+              - appat_d_herbe
+              - appat_d_insectes
+              - appat_de_crustaces
+              - appat_de_graines
+              - appat_de_legumes
+              - appat_de_poissons
+              - appat_de_viande_fine
+              - appat_de_viandes_puantes
+              - appat_exotique
+              - appat_pour_carnassiers
+              - appat_pour_grands_carnassiers
+              - appat_pour_predateurs
+            any_qty: 2
+            any_max: 5
             vitals:
               faim: -100
               hygiene: -100
@@ -1876,6 +1983,7 @@ rooms:
         retro_id: 3035
         retro_id_source: guess
         consumes:
+          appat_de_poissons: 1
           lance_de_peche_etrange: 1
         outcomes:
           - give:
@@ -1899,43 +2007,52 @@ rooms:
         retro_id_source: guess
         outcomes:
           - give:
+              appat_pour_predateurs: 1
               coquillage: 12
               sac_de_plantes: 1
             text: 1 sac de plantes, 12 coquillages, 1 appât pour prédateurs
             source: wiki
           - give:
+              appat_de_viande_fine: 1
               pierre: 33
               sac_de_plantes: 1
             text: 1 sac de plantes, 33 Pierre, 1 appât de viandes fines
             source: wiki
           - give:
+              appat_d_herbe: 2
               pierre: 12
               sac_de_plantes: 1
             text: 1 sac de plantes, 12 Pierre, 2 appâts d'herbe
             source: wiki
           - give:
+              appat_pour_carnassiers: 2
               sac_de_plantes: 1
               silex: 20
             text: 1 sac de plantes, 20 silex, 2 appâts pour carnassiers
             source: wiki
           - give:
+              appat_de_legumes: 1
               sac_de_plantes: 1
               tole: 18
             give_max:
+              appat_de_legumes: 2
               tole: 43
             text: 1 sac de plantes, 18 ou 43 tôles, 1 ou 2 appâts de légumes
             source: wiki
           - give:
+              appat_exotique: 1
               sac_de_plantes: 1
               tole: 11
             text: 1 sac de plantes, 11 tôles, 1 appât exotique
             source: wiki
           - give:
+              appat_d_insectes: 1
               sac_de_plantes: 1
               viande: 29
             text: 1 sac de plantes, 29 viandes, 1 appât d'insectes
             source: wiki
           - give:
+              appat_de_poissons: 1
               sac_de_plantes: 1
               viande: 16
             text: 1 sac de plantes, 16 viandes, 1 appât de poissons
@@ -2862,6 +2979,14 @@ rooms:
         retro_id_source: guess
         outcomes:
           - give:
+              appat_de_crustaces: 3
+            text: 3 appâts de crustacés
+            source: wiki
+          - give:
+              appat_de_graines: 3
+            text: 3 appâts de graines
+            source: wiki
+          - give:
               bouteille_en_argile_sechee: 2
             give_max:
               bouteille_en_argile_sechee: 3
@@ -3165,6 +3290,23 @@ rooms:
         retro_id: 3069
         retro_id_source: guess
         outcomes:
+          - any:
+              - appat_bouilli
+              - appat_d_herbe
+              - appat_d_insectes
+              - appat_de_crustaces
+              - appat_de_graines
+              - appat_de_legumes
+              - appat_de_poissons
+              - appat_de_viande_fine
+              - appat_de_viandes_puantes
+              - appat_exotique
+              - appat_pour_carnassiers
+              - appat_pour_grands_carnassiers
+              - appat_pour_predateurs
+            any_qty: 5
+            text: 5 appâts quelconques
+            source: wiki
           - give:
               billes_de_plomb: 1
             text: 1 bille de plomb
@@ -4762,6 +4904,18 @@ rooms:
         retro_id: 3102
         retro_id_source: guess
         outcomes:
+          - give:
+              appat_de_crustaces: 3
+            text: 3 appâts de crustacés
+            source: wiki
+          - give:
+              appat_de_legumes: 3
+            text: 3 appâts de légumes
+            source: wiki
+          - give:
+              appat_pour_predateurs: 5
+            text: 5 appâts pour prédateurs
+            source: wiki
           - vitals:
               sante: -10
             text: -10% Santé
@@ -7642,6 +7796,18 @@ rooms:
             text: 1 lame en fer, 1 maillon en acier, 1 fer de hache ou 2 marmites en fer
             source: wiki
           - give:
+              appat_d_insectes: 2
+            text: 2 appâts d'insectes, 2 appâts de poissons ou 2 appâts d'herbe
+            source: wiki
+          - give:
+              appat_de_poissons: 2
+            text: 2 appâts d'insectes, 2 appâts de poissons ou 2 appâts d'herbe
+            source: wiki
+          - give:
+              appat_d_herbe: 2
+            text: 2 appâts d'insectes, 2 appâts de poissons ou 2 appâts d'herbe
+            source: wiki
+          - give:
               bouteille_d_huile: 2
               marmite_en_tole: 2
               mortier_pilon: 2
@@ -7710,6 +7876,10 @@ rooms:
           - give:
               ramette_de_papier: 1
             text: 1 ramette de papier
+            source: wiki
+          - give:
+              appat_de_poissons: 5
+            text: 5 appâts de poissons ou viandes puantes
             source: wiki
         source: wiki
     source: wiki
@@ -9055,11 +9225,13 @@ rooms:
         outcomes:
           - give:
               amidon: 10
+              appat_de_viandes_puantes: 2
               graisse_animale: 10
               point_de_developpement: 40
               sirop: 1
             give_max:
               amidon: 25
+              appat_de_viandes_puantes: 3
               graisse_animale: 50
             vitals:
               faim: 100
@@ -9069,11 +9241,13 @@ rooms:
             source: wiki
           - give:
               amidon: 10
+              appat_de_viandes_puantes: 2
               graisse_animale: 10
               point_de_developpement: 40
               squelette_d_animal: 1
             give_max:
               amidon: 25
+              appat_de_viandes_puantes: 3
               graisse_animale: 50
             vitals:
               faim: 100
@@ -9083,11 +9257,13 @@ rooms:
             source: wiki
           - give:
               amidon: 10
+              appat_de_viandes_puantes: 2
               graisse_animale: 10
               point_de_developpement: 40
               tube_d_aspirine: 1
             give_max:
               amidon: 25
+              appat_de_viandes_puantes: 3
               graisse_animale: 50
             vitals:
               faim: 100
@@ -9097,11 +9273,13 @@ rooms:
             source: wiki
           - give:
               amidon: 10
+              appat_de_viandes_puantes: 2
               graisse_animale: 10
               point_de_developpement: 40
               vaccin: 1
             give_max:
               amidon: 25
+              appat_de_viandes_puantes: 3
               graisse_animale: 50
             vitals:
               faim: 100
@@ -9992,342 +10170,399 @@ rooms:
           viande: 50
         outcomes:
           - give:
+              appat_d_herbe: 3
               arc_rudimentaire: 1
               balai_a_pelouse: 1
               point_de_developpement: 10
             text: 1 balai à pelouse, 1 arc rudimentaire et 3 appâts d'herbe
             source: wiki
           - give:
+              appat_de_graines: 3
               balai_a_pelouse: 1
               boomerang_en_ivoire: 1
               point_de_developpement: 10
             text: 1 balai à pelouse, 1 boomerang en ivoire et 3 appâts de graines
             source: wiki
           - give:
+              appat_de_viandes_puantes: 3
               balai_a_pelouse: 1
               fronde: 1
               point_de_developpement: 10
             text: 1 balai à pelouse, 1 fronde et 3 appâts de viandes puantes
             source: wiki
           - give:
+              appat_de_legumes: 3
               balai_a_pelouse: 1
               hallebarde: 1
               point_de_developpement: 10
             text: 1 balai à pelouse, 1 hallebarde et 3 appâts de légumes
             source: wiki
           - give:
+              appat_de_graines: 3
               arc_des_anciens: 1
               baril_de_vin: 1
               point_de_developpement: 10
             text: 1 baril de vin, 1 arc des anciens et 3 appâts de graines
             source: wiki
           - give:
+              appat_pour_carnassiers: 3
               baril_de_vin: 1
               point_de_developpement: 10
               sabre_pirate: 1
             text: 1 baril de vin, 1 sabre pirate et 3 appâts pour carnassiers
             source: wiki
           - give:
+              appat_exotique: 3
               baril_de_vin: 1
               point_de_developpement: 10
               sagaie: 1
             text: 1 baril de vin, 1 sagaie et 3 appâts exotiques
             source: wiki
           - give:
+              appat_de_poissons: 3
               arc_de_chasse: 1
               boite_a_pharmacie: 1
               point_de_developpement: 10
             text: 1 boîte à pharmacie, 1 arc de chasse et 3 appâts de poissons
             source: wiki
           - give:
+              appat_pour_predateurs: 3
               arc_des_anciens: 1
               boite_a_pharmacie: 1
               point_de_developpement: 10
             text: 1 boîte à pharmacie, 1 arc des anciens et 3 appâts pour prédateurs
             source: wiki
           - give:
+              appat_pour_grands_carnassiers: 3
               boite_a_pharmacie: 1
               epee_de_ceremonie: 1
               point_de_developpement: 10
             text: 1 boîte à pharmacie, 1 épée de cérémonie et 3 appâts pour grands carnassiers
             source: wiki
           - give:
+              appat_exotique: 3
               boite_a_pharmacie: 1
               point_de_developpement: 10
               sagaie: 1
             text: 1 boîte à pharmacie, 1 sagaie et 3 appâts exotiques
             source: wiki
           - give:
+              appat_bouilli: 3
               boite_d_allumettes: 1
               hallebarde: 1
               point_de_developpement: 10
             text: 1 boîte d'allumettes, 1 hallebarde et 3 appâts bouillis
             source: wiki
           - give:
+              appat_de_viande_fine: 3
               boite_d_allumettes: 1
               point_de_developpement: 10
               sagaie: 1
             text: 1 boîte d'allumettes, 1 sagaie et 3 appâts de viande fine
             source: wiki
           - give:
+              appat_de_graines: 3
               boite_d_allumettes: 1
               point_de_developpement: 10
               sarbacane_etrange: 1
             text: 1 boîte d'allumettes, 1 sarbacane étrange et 3 appâts de graines
             source: wiki
           - give:
+              appat_pour_carnassiers: 3
               arc_des_anciens: 1
               boite_de_pansements: 1
               point_de_developpement: 10
             text: 1 boîte de pansements, 1 arc des anciens et 3 appâts pour carnassiers
             source: wiki
           - give:
+              appat_pour_predateurs: 3
               boite_de_pansements: 1
               boomerang_en_os: 1
               point_de_developpement: 10
             text: 1 boîte de pansements, 1 boomerang en os et 3 appâts pour prédateurs
             source: wiki
           - give:
+              appat_de_poissons: 3
               boite_de_pansements: 1
               epee_de_l_elu: 1
               point_de_developpement: 10
             text: 1 boîte de pansements, 1 épée de l'élu et 3 appâts de poissons
             source: wiki
           - give:
+              appat_de_poissons: 3
               boite_de_pansements: 1
               hallebarde: 1
               point_de_developpement: 10
             text: 1 boîte de pansements, 1 hallebarde et 3 appâts de poissons
             source: wiki
           - give:
+              appat_de_graines: 3
               boite_de_pansements: 1
               lance: 1
               point_de_developpement: 10
             text: 1 boîte de pansements, 1 lance et 3 appâts de graines
             source: wiki
           - give:
+              appat_d_insectes: 3
               boite_de_pansements: 1
               point_de_developpement: 10
               sagaie: 1
             text: 1 boîte de pansements, 1 sagaie et 3 appâts d'insectes
             source: wiki
           - give:
+              appat_bouilli: 3
               coutelas_en_os: 1
               croquettes_pour_chien: 1
               point_de_developpement: 10
             text: 1 croquettes pour chien, 1 coutelas en os et 3 appâts bouillis
             source: wiki
           - give:
+              appat_de_poissons: 3
               croquettes_pour_chien: 1
               hallebarde: 1
               point_de_developpement: 10
             text: 1 croquettes pour chien, 1 hallebarde et 3 appâts de poissons
             source: wiki
           - give:
+              appat_de_poissons: 3
               croquettes_pour_chien: 1
               lance: 1
               point_de_developpement: 10
             text: 1 croquettes pour chien, 1 lance et 3 appâts de poissons
             source: wiki
           - give:
+              appat_de_legumes: 3
               croquettes_pour_chien: 1
               point_de_developpement: 10
               sabre_pirate: 1
             text: 1 croquettes pour chien, 1 sabre pirate et 3 appâts de légumes
             source: wiki
           - give:
+              appat_de_viandes_puantes: 3
               fil_et_aiguille: 1
               hache_de_ceremonie: 1
               point_de_developpement: 10
             text: 1 fil et aiguille, 1 hache de cérémonie et 3 appâts de viandes puantes
             source: wiki
           - give:
+              appat_d_insectes: 3
               fil_et_aiguille: 1
               point_de_developpement: 10
               sagaie_lourde: 1
             text: 1 fil et aiguille, 1 sagaie lourde et 3 appâts d'insectes
             source: wiki
           - give:
+              appat_bouilli: 3
               fusee_de_detresse: 1
               point_de_developpement: 10
               sabre_de_rackham: 1
             text: 1 fusée de détresse, 1 sabre de Rackham et 3 appâts bouillis
             source: wiki
           - give:
+              appat_pour_predateurs: 3
               arc_de_chasse: 1
               hache_de_bucheron: 1
               point_de_developpement: 10
             text: 1 hache de bûcheron, 1 arc de chasse et 3 appâts pour prédateurs
             source: wiki
           - give:
+              appat_exotique: 3
               arc_des_anciens: 1
               hache_de_bucheron: 1
               point_de_developpement: 10
             text: 1 hache de bûcheron, 1 arc des anciens et 3 appâts exotiques
             source: wiki
           - give:
+              appat_pour_carnassiers: 3
               epee_de_ceremonie: 1
               hache_de_bucheron: 1
               point_de_developpement: 10
             text: 1 hache de bucheron, 1 épée de cérémonie et 3 appâts pour carnassiers
             source: wiki
           - give:
+              appat_de_legumes: 3
               epee_magnetique: 1
               hache_de_bucheron: 1
               point_de_developpement: 10
             text: 1 hache de bucheron, 1 épée magnétique et 3 appâts de légumes
             source: wiki
           - give:
+              appat_de_graines: 3
               hache_de_bucheron: 1
               hache_double_rudimentaire: 1
               point_de_developpement: 10
             text: 1 hache de bucheron, 1 hache double rudimentaire et 3 appâts de graines
             source: wiki
           - give:
+              appat_d_herbe: 3
               hache_de_bucheron: 1
               point_de_developpement: 10
               sagaie: 1
             text: 1 hache de bûcheron, 1 sagaie et 3 appâts d'herbe
             source: wiki
           - give:
+              appat_de_viandes_puantes: 3
               hache_de_bucheron: 1
               point_de_developpement: 10
               sarbacane_etrange: 1
             text: 1 hache de bûcheron, 1 sarbacane étrange et 3 appâts de viandes puante
             source: wiki
           - give:
+              appat_de_legumes: 3
               arc_de_chasse: 1
               maillet_en_fonte: 1
               point_de_developpement: 10
             text: 1 maillet en fonte, 1 arc de chasse et 3 appâts de légumes
             source: wiki
           - give:
+              appat_de_poissons: 3
               epee_de_l_elu: 1
               maillet_en_fonte: 1
               point_de_developpement: 10
             text: 1 maillet en fonte, 1 épée de l'élu et 3 appâts de poissons
             source: wiki
           - give:
+              appat_de_legumes: 3
               fronde_de_chasse: 1
               maillet_en_fonte: 1
               point_de_developpement: 10
             text: 1 maillet en fonte, 1 fronde de chasse et 3 appâts de légumes
             source: wiki
           - give:
+              appat_pour_predateurs: 3
               fronde_de_chasse: 1
               maillet_en_fonte: 1
               point_de_developpement: 10
             text: 1 maillet en fonte, 1 fronde de chasse et 3 appâts pour prédateurs
             source: wiki
           - give:
+              appat_exotique: 3
               hache_de_ceremonie: 1
               maillet_en_fonte: 1
               point_de_developpement: 10
             text: 1 maillet en fonte, 1 hache de cérémonie et 3 appâts exotiques
             source: wiki
           - give:
+              appat_de_graines: 3
               lance: 1
               maillet_en_fonte: 1
               point_de_developpement: 10
             text: 1 maillet en fonte, 1 lance et 3 appâts de graines
             source: wiki
           - give:
+              appat_de_viande_fine: 3
               epee_de_ceremonie: 1
               marteau_pointe: 1
               point_de_developpement: 10
             text: 1 marteau-pointe, 1 épée de cérémonie et 3 appâts de viande fine
             source: wiki
           - give:
+              appat_bouilli: 3
               epee_rudimentaire: 1
               marteau_pointe: 1
               point_de_developpement: 10
             text: 1 marteau-pointe, 1 épée rudimentaire et 3 appâts bouillis
             source: wiki
           - give:
+              appat_pour_grands_carnassiers: 3
               lance: 1
               marteau_pointe: 1
               point_de_developpement: 10
             text: 1 marteau-pointe, 1 lance et 3 appâts pour grands carnassiers
             source: wiki
           - give:
+              appat_de_viande_fine: 3
               arc_des_anciens: 1
               petite_scie_a_bois: 1
               point_de_developpement: 10
             text: 1 petite scie à bois, 1 arc des anciens et 3 appâts de viande fine
             source: wiki
           - give:
+              appat_pour_predateurs: 3
               arc_rudimentaire: 1
               petite_scie_a_bois: 1
               point_de_developpement: 10
             text: 1 petite scie à bois, 1 arc rudimentaire et 3 appâts pour prédateurs
             source: wiki
           - give:
+              appat_d_herbe: 3
               hache_rudimentaire: 1
               petite_scie_a_bois: 1
               point_de_developpement: 10
             text: 1 petite scie à bois, 1 hache rudimentaire et 3 appâts d'herbe
             source: wiki
           - give:
+              appat_pour_grands_carnassiers: 3
               petite_scie_a_bois: 1
               point_de_developpement: 10
               sabre_pirate: 1
             text: 1 petite scie à bois, 1 sabre pirate et 3 appâts pour grands carnassiers
             source: wiki
           - give:
+              appat_de_viandes_puantes: 3
               petite_scie_a_bois: 1
               point_de_developpement: 10
               sagaie: 1
             text: 1 petite scie à bois, 1 sagaie et 3 appâts de viandes puantes
             source: wiki
           - give:
+              appat_bouilli: 3
               epee_de_ceremonie: 1
               pioche_de_mineur: 1
               point_de_developpement: 10
             text: 1 pioche de mineur, 1 épée de cérémonie et 3 appâts bouillis
             source: wiki
           - give:
+              appat_d_insectes: 3
               epee_de_ceremonie: 1
               pioche_de_mineur: 1
               point_de_developpement: 10
             text: 1 pioche de mineur, 1 épée de cérémonie et 3 appâts d'insectes
             source: wiki
           - give:
+              appat_d_herbe: 3
               fronde: 1
               pioche_de_mineur: 1
               point_de_developpement: 10
             text: 1 pioche de mineur, 1 fronde et 3 appâts d'herbe
             source: wiki
           - give:
+              appat_de_crustaces: 3
               hache_de_ceremonie: 1
               pioche_de_mineur: 1
               point_de_developpement: 10
             text: 1 pioche de mineur, 1 hache de cérémonie et 3 appâts de crustacés
             source: wiki
           - give:
+              appat_de_crustaces: 3
               epee_de_ceremonie: 1
               point_de_developpement: 10
               rateau_de_plage: 1
             text: 1 râteau de plage, 1 épée de cérémonie et 3 appâts de crustacés
             source: wiki
           - give:
+              appat_pour_predateurs: 3
               point_de_developpement: 10
               rateau_de_plage: 1
               sabre_pirate: 1
             text: 1 râteau de plage, 1 sabre de pirate et 3 appâts pour prédateurs
             source: wiki
           - give:
+              appat_de_legumes: 3
               point_de_developpement: 10
               rateau_de_plage: 1
               sabre_de_rackham: 1
             text: 1 râteau de plage, 1 sabre de Rackham et 3 appâts de légumes
             source: wiki
           - give:
+              appat_de_graines: 3
               point_de_developpement: 10
               rateau_de_plage: 1
               sagaie: 1
             text: 1 râteau de plage, 1 sagaie et 3 appâts de graines
             source: wiki
           - give:
+              appat_pour_predateurs: 3
               arc_de_chasse: 1
               point_de_developpement: 10
               sachet_de_riz: 1
@@ -10339,18 +10574,21 @@ rooms:
             text: 1 tube en acier, 1 épée de l'élue 3 appâts pour carnassiers
             source: wiki
           - give:
+              appat_d_herbe: 3
               hache_double_rudimentaire: 1
               point_de_developpement: 10
               tube_en_acier: 1
             text: 1 tube en acier, 1 hache double rudimentaire et 3 appâts d'herbe
             source: wiki
           - give:
+              appat_bouilli: 3
               javelot: 1
               point_de_developpement: 10
               tube_en_acier: 1
             text: 1 tube en acier, 1 javelot et 3 appâts bouillis
             source: wiki
           - give:
+              appat_de_poissons: 3
               lance: 1
               point_de_developpement: 10
               tube_en_acier: 1

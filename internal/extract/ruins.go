@@ -557,6 +557,11 @@ func newRuinResolver(b *Bundle) *ruinResolver {
 			}
 		}
 	}
+	for _, it := range b.Items {
+		if strings.HasPrefix(it.ID, "appat_") {
+			r.sets[nameKey("appâts")] = append(r.sets[nameKey("appâts")], it.ID)
+		}
+	}
 	for _, rs := range b.Resources {
 		switch rs.Category {
 		case "minerale":
@@ -885,7 +890,7 @@ func (r *ruinResolver) effect(o *content.RuinOutcome, part string) bool {
 		}
 		return ok
 	}
-	if set := r.sets[nameKey(strings.TrimSuffix(name, " quelconques"))]; len(set) > 0 {
+	if set := r.sets[nameKey(strings.TrimSuffix(strings.TrimSuffix(name, " quelconques"), " quelconque"))]; len(set) > 0 {
 		o.Any, o.AnyQty, o.AnyMax = set, qty, hi
 		return true
 	}

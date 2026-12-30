@@ -505,6 +505,123 @@
       - rhume
     reduce_disease_hours: 20
   source: wiki
+- id: appat_bouilli
+  name: Appât bouilli
+  image: Appât_bouilli.gif
+  category: bidouille
+  subcategory: chasse
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: appat_d_herbe
+  name: Appât d'herbe
+  image: Appât_d'herbe.gif
+  category: bidouille
+  subcategory: chasse
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: appat_d_insectes
+  name: Appât d'insectes
+  image: Appât_d'insectes.gif
+  category: bidouille
+  subcategory: chasse
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: appat_de_crustaces
+  name: Appât de crustacés
+  image: Appât_de_crustacés.gif
+  category: bidouille
+  subcategory: chasse
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: appat_de_graines
+  name: Appât de graines
+  image: Appât_de_graines.gif
+  category: bidouille
+  subcategory: chasse
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: appat_de_legumes
+  name: Appât de légumes
+  image: Appât_de_légumes.gif
+  category: bidouille
+  subcategory: chasse
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: appat_de_poissons
+  name: Appât de poissons
+  image: Appât_de_poissons.gif
+  category: bidouille
+  subcategory: chasse
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: appat_de_viande_fine
+  name: Appât de viande fine
+  image: Appât_de_viande_fine.gif
+  category: bidouille
+  subcategory: chasse
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: appat_de_viandes_puantes
+  name: Appât de viandes puantes
+  image: Appât_de_viandes_puantes.gif
+  category: bidouille
+  subcategory: chasse
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: appat_exotique
+  name: Appât exotique
+  image: Appât_exotique.gif
+  category: bidouille
+  subcategory: chasse
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: appat_pour_carnassiers
+  name: Appât pour carnassiers
+  image: Appât_pour_carnassiers.gif
+  category: bidouille
+  subcategory: chasse
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: appat_pour_grands_carnassiers
+  name: Appât pour grands carnassiers
+  image: Appât_pour_grands_carnassiers.gif
+  category: bidouille
+  subcategory: chasse
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
+- id: appat_pour_predateurs
+  name: Appât pour prédateurs
+  image: Appât_pour_prédateurs.gif
+  category: bidouille
+  subcategory: chasse
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: wiki
 - id: arbuste_a_guarana
   name: Arbuste à guarana
   image: Arbuste_à_guarana.gif
