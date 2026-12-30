@@ -117,6 +117,8 @@ var searchActions = []content.Action{
 		Items: []string{"livre_d_herbologie_1", "livre_d_herbologie_2", "livre_d_herbologie_3", "livre_d_herbologie_4"}, Message: "Vous n'avez rien trouvé", Source: "wiki"},
 	{ID: "chercher_de_l_argile", Name: "Chercher de l'argile", Image: "Chercher_de_l'argile.gif", Kind: "search", Energy: actionEnergy,
 		Requires: "tamis", Message: "Vous n'avez rien trouvé", Source: "wiki"},
+	{ID: "plonger_admirer_les_coraux", Name: "Plonger admirer les coraux", Image: "Plonger_admirer_les_coraux.gif", Kind: "search", Energy: actionEnergy,
+		Message: "Vous n'avez rien trouvé", Source: "wiki"},
 	{ID: "claquer_du_talon", Name: "Claquer du talon", Image: "Claquer_du_talon.gif", Kind: "search", Energy: actionEnergy,
 		Requires: "bottes_a_talons_creux", Message: "Vous n'avez rien trouvé", Source: "wiki"},
 }
@@ -356,6 +358,7 @@ var retroIDs = map[string]retroID{
 	"pecher_des_poissons_d_elevage":   {1044, "guess"},
 	"recolter_des_graines_de_guarana": {1045, "guess"},
 	"chasse_avec_le_petit_dino":       {1046, "guess"},
+	"plonger_admirer_les_coraux":      {1051, "guess"},
 	"claquer_du_talon":                {1041, "guess"},
 }
 

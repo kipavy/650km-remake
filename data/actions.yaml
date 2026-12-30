@@ -597,6 +597,22 @@
   once_per_day: true
   tool: epuisette
   source: wiki
+- id: plonger_admirer_les_coraux
+  name: Plonger admirer les coraux
+  retro_id: 1051
+  retro_id_source: guess
+  image: Plonger_admirer_les_coraux.gif
+  kind: search
+  energy: 5
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  message: Vous n'avez rien trouvé
+  source: wiki
 - id: plonger_dans_le_lac_souterrain
   name: Plonger dans le lac souterrain
   retro_id: 35

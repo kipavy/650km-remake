@@ -19,7 +19,6 @@
 - debrousailler (ruine)
 - deplayer_temple_devs (temple_des_devs)
 - entrer_dans_les_ruines (ruine)
-- plonger_admirer_les_coraux (barriere_de_corail)
 - shaolan_icon (crique_sauvage)
 
 ## Animaux

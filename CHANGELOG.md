@@ -3,6 +3,10 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.15.2
+
+- **Plonger admirer les coraux** : l'action de la barrière de corail est de retour, avec une chance d'y trouver un artefact.
+
 ## v1.15.1
 
 - **News** : la page reste lisible pendant le coma (elle renvoyait vers la page du coma).
