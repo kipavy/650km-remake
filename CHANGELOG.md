@@ -3,6 +3,16 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.14.0
+
+- **Le trophée 650km**, du 15 au 29 juillet : plan chez Haka, radeau, voiles, moteur et homme sombre. Plus vous naviguez, plus le lot est beau.
+- **Mais où est passée Ginette ?** : la quête était impossible à finir (saucisson introuvable, objets donnés au lieu d'être perdus). Elle fonctionne.
+- **Ruines** : beaucoup de récompenses et de sanctions du wiki, ignorées jusqu'ici à cause de leur orthographe, sont reprises (cristaux bleus,
+  souffre, livres, vêtements de pirate ou de conquistador, ressources perdues, usure ou renfort d'une seule pièce).
+- Toutes les pages de quêtes du wiki ont maintenant leur équivalent dans le jeu.
+
+Estimé, faute de relevé : les ingrédients du radeau et du moteur, les distances, les prix et les paliers des lots.
+
 ## v1.13.0
 
 - **Le Temple des devs** ouvre sur Namoha (E3) : dégagez la boue, puis explorez 81 cases et 33 salles inédites, tous les jours de la semaine.

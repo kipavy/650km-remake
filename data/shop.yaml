@@ -125,6 +125,15 @@
   until: "11-14"
   source: guess
   note: "Vendu pendant la fête d'Halloween (wiki) ; prix en points inconnu. 500 citrouilles normales."
+- id: bidons_d_essence
+  name: Bidons d'essence (lot de 10)
+  section: Artefacts
+  price: 100
+  items: {bidon_d_essence: 10}
+  from: "07-22"
+  until: "07-29"
+  source: guess
+  note: "Vendus par lots de 3 à 50 pendant le trophée 650km (forum 30237) ; prix en points inconnu."
 - id: cadeau_de_la_saint_valentin
   name: "Cadeau de la Saint Valentin"
   section: Artefacts

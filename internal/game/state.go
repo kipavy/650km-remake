@@ -66,6 +66,7 @@ type State struct {
 	Referral   *Referral `json:",omitempty"` // rewards of parrainage.html (referral.go)
 	NewsSeen   int       `json:",omitempty"` // id of the last news read (accueil.html)
 
+	Race         *RaceRun             `json:",omitempty"` // le trophée 650km (regatta.go), replaced and never changed in place
 	Temple       *TempleState         `json:",omitempty"` // the Temple des devs (temple.go), replaced and never changed in place
 	Hina         *HinaRun             `json:",omitempty"` // le mariage d'Hina (hina.go), replaced and never changed in place
 	CampSolidity map[string]int       `json:",omitempty"` // solidity of the elements built with aptitudes (solidity.go)

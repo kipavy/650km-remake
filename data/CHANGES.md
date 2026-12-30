@@ -685,6 +685,18 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### Le trophée 650km (version 1.14)
+
+- **Course de radeaux** (`wiki`, `forum` 30237) : plan chez Haka (énergie à 100 %), radeau, voiles fleur (5 % d'énergie) et pirate (15 %), moteur la
+  deuxième semaine, un bidon pour 10 courses, homme sombre le 28 juillet (100 points contre 300 km). Du 15 au 29 juillet.
+- `guess` : ingrédients, distances par course, prix des voiles, de l'engrenage et des bidons. Les lots allaient aux 2 000 premiers du
+  classement ; ici ils vont à la distance (3 000, 10 000, 30 000 et 100 000 km). Les lots réels ne sont pas repris.
+- **Ginette et Roger** (`wiki`) : les défis de Melanah ne sont proposés qu'à qui possède les objets (`offered`), et « vous perdez… » les retire.
+- **Issues des ruines** : autres noms et fautes des pages (`ruinAliases`), « 1 vêtement de pirate », « 50 ressources minérales » tirés au hasard dans leur
+  famille (`any`), « -20 tissus » retiré de l'inventaire, usure d'une seule pièce, solidité rendue. Une perte donnée en fourchette
+  prend son milieu : `guess`. Ce qui reste illisible est dans `extract-log.md`.
+- Avec cette version, toutes les pages de quêtes du wiki ont leur équivalent dans le jeu.
+
 ### Le Temple des devs (version 1.13)
 
 - **Plan** (`wiki`) : relevé sur `Plan_du_temple_des_dévotions_complet.jpg` (`internal/extract/ruins/namoha.txt`). Les flèches colorées qui se

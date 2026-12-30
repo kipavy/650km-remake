@@ -283,3 +283,36 @@ offers:
     retro_id: 2032
     retro_id_source: guess
     source: wiki
+  - id: haka_voile_fleur
+    item: voile_fleur
+    qty: 1
+    price: 50
+    from: 07-15
+    until: 07-29
+    image: Voile_Fleur.png
+    retro_id: 2033
+    retro_id_source: guess
+    note: Prix inconnu.
+    source: wiki
+  - id: haka_voile_pirate
+    item: voile_pirate
+    qty: 1
+    price: 50
+    from: 07-15
+    until: 07-29
+    image: Voile_Pirate.png
+    retro_id: 2034
+    retro_id_source: guess
+    note: Prix inconnu.
+    source: wiki
+  - id: haka_engrenage_parfait
+    item: engrenage_parfait
+    qty: 1
+    price: 100
+    from: 07-15
+    until: 07-29
+    image: Engrenage_parfait.gif
+    retro_id: 2035
+    retro_id_source: guess
+    note: Prix inconnu.
+    source: forum

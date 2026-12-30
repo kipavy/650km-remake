@@ -601,6 +601,16 @@ rooms:
               tole: 41
             text: 41 tôles et 13 houilles
             source: wiki
+          - any:
+              - calot_en_cuir
+              - chaussettes_en_cuir
+              - gant_droit_en_cuir
+              - gant_gauche_en_cuir
+              - pantalon_en_cuir
+              - veste_en_cuir
+            any_qty: 1
+            text: 1 vêtement en cuir
+            source: wiki
           - give:
               viande: 12
             give_max:
@@ -631,6 +641,7 @@ rooms:
         retro_id_source: guess
         consumes:
           cordelette: 5
+          engrenage_simple: 1
         outcomes:
           - give:
               acier: 18
@@ -792,6 +803,16 @@ rooms:
               piece_de_cuir: 5
             text: 3 à 5 pièces de cuir
             source: wiki
+          - any:
+              - calot_en_toile
+              - chaussettes_en_toile
+              - gant_droit_en_toile
+              - gant_gauche_en_toile
+              - pantalon_en_toile
+              - veste_en_toile
+            any_qty: 1
+            text: 1 vêtement en toile
+            source: wiki
           - vitals:
               sante: -10
             text: -10% Santé
@@ -915,9 +936,12 @@ rooms:
         outcomes:
           - give:
               lame_en_fer: 5
+            wear_slots:
+              corps: 5
             text: 5 lames en fer mais -5 points de solidité à la veste
             source: wiki
-          - vitals:
+          - wear_all: -30
+            vitals:
               sante: 30
             text: +30 points de solidité à tout l'équipement et +30% Santé
             source: wiki
@@ -1057,7 +1081,8 @@ rooms:
               vieille_couverture: 3
             text: 3 vieilles couvertures
             source: wiki
-          - vitals:
+          - lose_slot: arme
+            vitals:
               sante: -15
             text: -15% Santé et la destruction de l'arme équipée
             source: wiki
@@ -1099,6 +1124,26 @@ rooms:
               faim: 100
             text: +100% Faim
             source: wiki
+          - any:
+              - argile
+              - citrine
+              - corindon
+              - cristaux_luminescents
+              - cuivre
+              - fer
+              - gres
+              - houille
+              - lapis_lazuli
+              - magnetite
+              - obsidienne
+              - opale
+              - plomb
+              - quartz
+              - sable_a_vert
+              - zinc
+            any_qty: 20
+            text: 20 ressources minérales quelconques
+            source: wiki
           - vitals:
               sante: -20
               soif: -100
@@ -1121,6 +1166,10 @@ rooms:
         retro_id: 3019
         retro_id_source: guess
         outcomes:
+          - give:
+              croquettes_pour_chien: 1
+            text: 1 boîte de croquettes pour chien
+            source: wiki
           - give:
               boussole_electronique: 1
             text: 1 boussole électronique
@@ -1264,6 +1313,36 @@ rooms:
           - give:
               pioche_de_mineur: 1
             text: 1 pioche de mineur
+            source: wiki
+          - any:
+              - agripaume
+              - algues_gluantes
+              - amanite_phalloide
+              - betoine
+              - bourrache
+              - cerise
+              - coing
+              - cynorrhodon
+              - eucalyptus
+              - euphraise
+              - guimauve
+              - houx
+              - joubarbe
+              - laiteron
+              - lierre_terrestre
+              - millepertuis
+              - millet
+              - muget
+              - myrte
+              - noyer
+              - quintefeuille
+              - salsepareille
+              - saponaire
+              - scabieuse_succise
+              - serpolet
+              - sureau_noir
+            any_qty: 50
+            text: 50 plantes quelconques
             source: wiki
           - give:
               rateau_de_plage: 1
@@ -1469,7 +1548,9 @@ rooms:
               tube_en_acier: 1
             text: 1 tube en acier
             source: wiki
-          - vitals:
+          - wear_slots:
+              jambes: 5
+            vitals:
               sante: -10
             text: -10% Santé et -5 points de solidité au pantalon
             source: wiki
@@ -1866,6 +1947,16 @@ rooms:
         retro_id: 3037
         retro_id_source: guess
         outcomes:
+          - any:
+              - calot_en_toile
+              - chaussettes_en_toile
+              - gant_droit_en_toile
+              - gant_gauche_en_toile
+              - pantalon_en_toile
+              - veste_en_toile
+            any_qty: 1
+            text: 1 vêtement en toile
+            source: wiki
           - disease: poison_leger
             text: 1 poison léger
             source: wiki
@@ -2073,6 +2164,7 @@ rooms:
           - give:
               maillet_en_fonte: 2
               panier_a_huitres: 2
+              zinc: 8
             text: 2 maillets en fonte, 8 zoncs et 2 paniers à huitres
             source: wiki
           - give:
@@ -2276,6 +2368,10 @@ rooms:
         retro_id: 3046
         retro_id_source: guess
         outcomes:
+          - give:
+              armure_de_conquistador: 1
+            text: 1 armure conquistador
+            source: wiki
           - vitals:
               hygiene: 15
             text: +15% Hygiène
@@ -2303,9 +2399,30 @@ rooms:
         retro_id: 3047
         retro_id_source: guess
         outcomes:
+          - any:
+              - argile
+              - citrine
+              - corindon
+              - cristaux_luminescents
+              - cuivre
+              - fer
+              - gres
+              - houille
+              - lapis_lazuli
+              - magnetite
+              - obsidienne
+              - opale
+              - plomb
+              - quartz
+              - sable_a_vert
+              - zinc
+            any_qty: 20
+            text: 20 ressources minérales et 1 artefact ou une bidouille (alcool)
+            source: wiki
           - vitals:
+              energie: 10
               sante: 10
-            text: +10% Santé et +10% d’énergie
+            text: +10% Santé et +10% d'énergie
             source: wiki
           - vitals:
               hygiene: -15
@@ -2314,11 +2431,53 @@ rooms:
           - wear_all: 3
             text: -3 points de solidité à tout l'équipement
             source: wiki
+          - wear_slots:
+              tete: 5
+            text: -5 points de solidité à votre calot
+            source: wiki
         source: wiki
     source: wiki
   - id: salle_des_plantes
     name: Salle des plantes
     category: inspecteur_gadget
+    actions:
+      - id: salle_des_plantes__arracher_une_poignee_de_plantes_au_hasard
+        name: Arracher une poignée de plantes au hasard
+        image: Plantes_au_sol.gif
+        retro_id: 3048
+        retro_id_source: guess
+        outcomes:
+          - any:
+              - agripaume
+              - algues_gluantes
+              - amanite_phalloide
+              - betoine
+              - bourrache
+              - cerise
+              - coing
+              - cynorrhodon
+              - eucalyptus
+              - euphraise
+              - guimauve
+              - houx
+              - joubarbe
+              - laiteron
+              - lierre_terrestre
+              - millepertuis
+              - millet
+              - muget
+              - myrte
+              - noyer
+              - quintefeuille
+              - salsepareille
+              - saponaire
+              - scabieuse_succise
+              - serpolet
+              - sureau_noir
+            any_qty: 5
+            text: 5 plantes quelconques
+            source: wiki
+        source: wiki
     source: wiki
   - id: salle_du_cadavre
     name: Salle du cadavre
@@ -2327,7 +2486,7 @@ rooms:
       - id: salle_du_cadavre__fouiller_le_cadavre
         name: Fouiller le cadavre
         image: Cadavre.gif
-        retro_id: 3048
+        retro_id: 3049
         retro_id_source: guess
         outcomes:
           - give:
@@ -2362,7 +2521,10 @@ rooms:
               toile_impermeable: 1
             text: 1 toile imperméable
             source: wiki
-          - vitals:
+          - wear_slots:
+              main_droite: 5
+              main_gauche: 5
+            vitals:
               sante: -30
             text: -30% Santé et -5 points de solidité aux gants
             source: wiki
@@ -2380,9 +2542,21 @@ rooms:
       - id: salle_du_cadavre_de_conquistador__fouiller_le_cadavre_du_conquistador
         name: Fouiller le cadavre du conquistador
         image: Cadavre_de_conquistador.gif
-        retro_id: 3049
+        retro_id: 3050
         retro_id_source: guess
         outcomes:
+          - give:
+              chaussettes_en_cuir: 1
+            text: 1 paire de chaussettes en cuir
+            source: wiki
+          - any:
+              - armure_de_conquistador
+              - bottes_de_conquistador
+              - casque_de_conquistador
+              - ceinturon_de_conquistador
+            any_qty: 1
+            text: 1 vêtement de conquistador
+            source: wiki
           - vitals:
               sante: -30
             disease: infection
@@ -2397,7 +2571,7 @@ rooms:
       - id: salle_du_tas_de_pierres_cachant_un_objet__retirer_les_pierres
         name: Retirer les pierres
         image: Tas_de_cailloux_inconnus.gif
-        retro_id: 3050
+        retro_id: 3051
         retro_id_source: guess
         outcomes:
           - give:
@@ -2419,7 +2593,9 @@ rooms:
           - fight: serpent_naja
             text: Combat contre un serpent naja
             source: wiki
-          - vitals:
+          - wear_slots:
+              corps: 20
+            vitals:
               sante: -40
             text: -40% Santé et -20 points de solidité à la veste
             source: wiki
@@ -2432,7 +2608,7 @@ rooms:
       - id: salle_du_coffre__tirer_le_loquet_et_ouvrir_le_coffre
         name: Tirer le loquet et ouvrir le coffre
         image: Coffre.gif
-        retro_id: 3051
+        retro_id: 3052
         retro_id_source: guess
         outcomes:
           - give:
@@ -2468,7 +2644,7 @@ rooms:
       - id: salle_de_la_statue_qui_se_bouche_les_oreilles__extraire_le_parchemin
         name: Extraire le parchemin
         image: Extraire_le_parchemin.gif
-        retro_id: 3052
+        retro_id: 3053
         retro_id_source: guess
         outcomes:
           - text: rien (pas d'ongle pour attraper le parchemin)
@@ -2486,7 +2662,7 @@ rooms:
       - id: salle_de_la_boite__placer_un_tas_de_briques_a_la_place_de_la_boite
         name: Placer un tas de briques à la place de la boîte
         image: Placer_un_tas_de_briques_à_la_place_de_la_boite.gif
-        retro_id: 3053
+        retro_id: 3054
         retro_id_source: guess
         consumes:
           brique: 5
@@ -2523,7 +2699,7 @@ rooms:
       - id: salle_de_la_boite__prendre_la_boite_rapidement
         name: Prendre la boîte rapidement
         image: Prendre_la_boite_rapidement.gif
-        retro_id: 3054
+        retro_id: 3055
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -2552,7 +2728,7 @@ rooms:
       - id: salle_des_ressources__vider_la_salle_d_ossement
         name: Vider la salle d'ossement
         image: Salle_os.gif
-        retro_id: 3055
+        retro_id: 3056
         retro_id_source: guess
         consumes:
           casse_noisette: 2
@@ -2569,11 +2745,15 @@ rooms:
               salpetre: 45
             text: 134 à 289 os, 15 à 45 salpêtres ou 36 soufres
             source: wiki
+          - give:
+              souffre: 36
+            text: 134 à 289 os, 15 à 45 salpêtres ou 36 soufres
+            source: wiki
         source: wiki
       - id: salle_des_ressources__vider_la_salle_de_pierre
         name: Vider la salle de pierre
         image: Salle_pierre.gif
-        retro_id: 3056
+        retro_id: 3057
         retro_id_source: guess
         consumes:
           marteau: 2
@@ -2592,7 +2772,7 @@ rooms:
       - id: salle_des_ressources__vider_la_salle_de_tole
         name: Vider la salle de tôle
         image: Salle_tole.gif
-        retro_id: 3057
+        retro_id: 3058
         retro_id_source: guess
         consumes:
           ciseaux_a_tole: 2
@@ -2602,13 +2782,14 @@ rooms:
             give_max:
               tole: 235
             ap: 25
+            ap_max: 50
             text: 10 à 235 tôles et 25 à 50 points d'aventure
             source: wiki
         source: wiki
       - id: salle_des_ressources__vider_la_salle_de_vegetaux
         name: Vider la salle de végétaux
         image: Salle_vege.gif
-        retro_id: 3058
+        retro_id: 3059
         retro_id_source: guess
         consumes:
           balai_brosse: 2
@@ -2628,7 +2809,7 @@ rooms:
       - id: salle_des_combats_de_crabes__parier_sur_le_crabe_bleu_clair
         name: Parier sur le crabe bleu clair
         image: Parier_sur_le_crabe_bleu_clair.gif
-        retro_id: 3059
+        retro_id: 3060
         retro_id_source: guess
         outcomes:
           - give:
@@ -2666,6 +2847,7 @@ rooms:
             text: 20 plombs
             source: wiki
           - ap: 5
+            ap_max: 17
             text: 5 à 17 points d'aventure
             source: wiki
           - give:
@@ -2676,7 +2858,7 @@ rooms:
       - id: salle_des_combats_de_crabes__parier_sur_le_crabe_bleu_fonce
         name: Parier sur le crabe bleu foncé
         image: Parier_sur_le_crabe_bleu_foncé.gif
-        retro_id: 3060
+        retro_id: 3061
         retro_id_source: guess
         outcomes:
           - give:
@@ -2702,7 +2884,7 @@ rooms:
       - id: salle_du_trou__appeler_quelqu_un_dans_le_trou
         name: Appeler quelqu'un dans le trou
         image: Appeler_quelqu'un_dans_le_trou.gif
-        retro_id: 3061
+        retro_id: 3062
         retro_id_source: guess
         outcomes:
           - give:
@@ -2778,7 +2960,7 @@ rooms:
       - id: salle_du_ruisseau__boire_de_l_eau_du_ruisseau
         name: Boire de l'eau du ruisseau
         image: 4386194.gif
-        retro_id: 3062
+        retro_id: 3063
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -2789,14 +2971,18 @@ rooms:
               soif: 20
             text: +20% de soif
             source: wiki
-          - disease: diarrhee
+          - give:
+              souffre: 10
+            give_max:
+              souffre: 48
+            disease: diarrhee
             text: 10 à 48 soufres mais une diarrhée
             source: wiki
         source: wiki
       - id: salle_du_ruisseau__remplir_une_bouteille_avec_l_eau_du_ruisseau
         name: Remplir une bouteille avec l'eau du ruisseau
         image: 87321499.gif
-        retro_id: 3063
+        retro_id: 3064
         retro_id_source: guess
         consumes:
           bouteille_en_argile_sechee: 1
@@ -2823,7 +3009,7 @@ rooms:
       - id: salle_du_tas_de_neige__fouiller_le_tas_de_neige
         name: Fouiller le tas de neige
         image: Fouiller_le_tas_de_neige.gif
-        retro_id: 3064
+        retro_id: 3065
         retro_id_source: guess
         outcomes:
           - give:
@@ -2852,7 +3038,8 @@ rooms:
               viande: 56
             text: 33 à 56 viandes, 33 à 51 poissons et 45 à 59 fruits et légumes
             source: wiki
-          - vitals:
+          - wear_all: 3
+            vitals:
               sante: -10
             text: -10% Santé et -3 points de solidité à l'équipement
             source: wiki
@@ -2865,7 +3052,7 @@ rooms:
       - id: salle_du_coffre_a_lueur_bleue__ouvrir_le_coffre
         name: Ouvrir le coffre
         image: Coffre_à_lueur_bleue.gif
-        retro_id: 3065
+        retro_id: 3066
         retro_id_source: guess
         outcomes:
           - give:
@@ -2907,7 +3094,7 @@ rooms:
       - id: salle_du_serpent_naja_aux_yeux_rouges__essayer_de_retirer_les_joyaux
         name: Essayer de retirer les joyaux
         image: Cobra_aux_yeux_rouges.gif
-        retro_id: 3066
+        retro_id: 3067
         retro_id_source: guess
         outcomes:
           - give:
@@ -2935,7 +3122,7 @@ rooms:
       - id: salle_de_la_commode__fouiller_le_tiroir
         name: Fouiller le tiroir
         image: Commode.gif
-        retro_id: 3067
+        retro_id: 3068
         retro_id_source: guess
         outcomes:
           - give:
@@ -2949,6 +3136,10 @@ rooms:
           - give:
               hamecon_grappin: 10
             text: 10 hameçons-grappins
+            source: wiki
+          - give:
+              livre_des_anciens: 1
+            text: Le livre des anciens 1
             source: wiki
           - give:
               piece_de_cuir: 5
@@ -2971,7 +3162,7 @@ rooms:
       - id: salle_du_cadavre_animal__fouiller_dans_les_entrailles_de_l_animal
         name: Fouiller dans les entrailles de l'animal
         image: 50819249.gif
-        retro_id: 3068
+        retro_id: 3069
         retro_id_source: guess
         outcomes:
           - give:
@@ -3061,11 +3252,13 @@ rooms:
       - id: salle_de_l_epee_dans_le_mur__tenter_de_desincruster_l_epee
         name: Tenter de désincruster l'épée
         image: Épée_dans_le_mur.gif
-        retro_id: 3069
+        retro_id: 3070
         retro_id_source: guess
         outcomes:
           - give:
               epee_de_ceremonie: 1
+            wear_slots:
+              jambes: 5
             text: 1 épée de cérémonie mais -5 points de solidité sur le pantalon
             source: wiki
           - give:
@@ -3093,7 +3286,7 @@ rooms:
       - id: salle_des_cadavres_pourris__bruler_les_cadavres
         name: Brûler les cadavres
         image: 90062805.gif
-        retro_id: 3070
+        retro_id: 3071
         retro_id_source: guess
         consumes:
           bidon_d_essence: 2
@@ -3117,7 +3310,7 @@ rooms:
       - id: salle_des_cadavres_pourris__dissequer_les_cadavres
         name: Disséquer les cadavres
         image: 29070767.gif
-        retro_id: 3071
+        retro_id: 3072
         retro_id_source: guess
         consumes:
           masque_a_charbon: 1
@@ -3143,7 +3336,7 @@ rooms:
       - id: salle_des_cadavres_pourris__enterrer_les_cadavres
         name: Enterrer les cadavres
         image: 28957193.gif
-        retro_id: 3072
+        retro_id: 3073
         retro_id_source: guess
         energy: 30
         consumes:
@@ -3151,13 +3344,14 @@ rooms:
           pelle_rudimentaire: 1
         outcomes:
           - ap: 20
+            ap_max: 99
             text: 20 à 99 points d'aventure
             source: wiki
         source: wiki
       - id: salle_des_cadavres_pourris__fouiller_la_salle
         name: Fouiller la salle
         image: 27838248.gif
-        retro_id: 3073
+        retro_id: 3074
         retro_id_source: guess
         consumes:
           marteau_pointe: 1
@@ -3178,7 +3372,7 @@ rooms:
       - id: salle_du_plateau__placer_des_pierres_sur_le_plateau
         name: Placer des pierres sur le plateau
         image: Plateaupierre.gif
-        retro_id: 3074
+        retro_id: 3075
         retro_id_source: guess
         consumes:
           pierre: 200
@@ -3188,6 +3382,26 @@ rooms:
               hygiene: -20
               sante: 10
             text: +20% Faim, +10% Santé mais -20% Hygiène
+            source: wiki
+          - any:
+              - argile
+              - citrine
+              - corindon
+              - cristaux_luminescents
+              - cuivre
+              - fer
+              - gres
+              - houille
+              - lapis_lazuli
+              - magnetite
+              - obsidienne
+              - opale
+              - plomb
+              - quartz
+              - sable_a_vert
+              - zinc
+            any_qty: 50
+            text: 50 ressources minérales
             source: wiki
           - vitals:
               sante: -15
@@ -3203,7 +3417,7 @@ rooms:
       - id: salle_de_la_torche__avancer_a_tatons
         name: Avancer à tâtons
         image: Avancer_a_tatons.gif
-        retro_id: 3075
+        retro_id: 3076
         retro_id_source: guess
         outcomes:
           - give:
@@ -3226,7 +3440,7 @@ rooms:
       - id: salle_de_la_torche__utiliser_une_torche
         name: Utiliser une torche
         image: 98367008.gif
-        retro_id: 3076
+        retro_id: 3077
         retro_id_source: guess
         outcomes:
           - give:
@@ -3237,7 +3451,8 @@ rooms:
               alcool: 2
             text: 2 bouteilles d'alcool
             source: wiki
-          - vitals:
+          - wear_all: 15
+            vitals:
               sante: -10
             text: -10% Santé, -15 points de solidité sur tout l'équipement mais +15 points d'aventure
             source: wiki
@@ -3250,7 +3465,7 @@ rooms:
       - id: salle_des_machines__inspecter_les_machines
         name: Inspecter les machines
         image: 60435862.gif
-        retro_id: 3077
+        retro_id: 3078
         retro_id_source: guess
         outcomes:
           - give:
@@ -3270,7 +3485,7 @@ rooms:
       - id: salle_des_chaudrons__faire_du_the_dans_le_chaudron
         name: Faire du thé dans le chaudron
         image: 21567673.gif
-        retro_id: 3078
+        retro_id: 3079
         retro_id_source: guess
         consumes:
           sachet_de_the: 5
@@ -3326,7 +3541,7 @@ rooms:
       - id: salle_des_chaudrons__fouiller_les_lieux
         name: Fouiller les lieux
         image: 588154.gif
-        retro_id: 3079
+        retro_id: 3080
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -3340,7 +3555,8 @@ rooms:
           - fight: '*'
             text: Combat contre un animal
             source: wiki
-          - vitals:
+          - wear_all: 2
+            vitals:
               sante: -15
             text: -15% Santé et -2 points de solidité sur tout l'équipement
             source: wiki
@@ -3355,7 +3571,7 @@ rooms:
       - id: salle_de_l_echo__crier_un_bon_coup
         name: Crier un bon coup...
         image: Crier_un_bon_coup.gif
-        retro_id: 3080
+        retro_id: 3081
         retro_id_source: guess
         outcomes:
           - give:
@@ -3402,6 +3618,8 @@ rooms:
               pierre: 55
             give_max:
               pierre: 149
+            wear_slots:
+              tete: 10
             vitals:
               sante: -10
             text: 55 à 149 Pierre mais -10% Santé et -10 points de solidité à votre protection de tête
@@ -3428,7 +3646,7 @@ rooms:
       - id: salle_du_visage_dans_la_paroi__mettre_la_main_dans_la_bouche
         name: Mettre la main dans la bouche
         image: Visage_dans_le_mur.gif
-        retro_id: 3081
+        retro_id: 3082
         retro_id_source: guess
         outcomes:
           - give:
@@ -3465,7 +3683,7 @@ rooms:
       - id: salle_de_la_mare_bouillonnante__gouter_le_liquide_bleu
         name: Goûter le liquide bleu
         image: Mare_bleue.gif
-        retro_id: 3082
+        retro_id: 3083
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -3500,7 +3718,7 @@ rooms:
       - id: salle_du_squelette_avec_besace__fouiller_la_besace
         name: Fouiller la besace
         image: Squelette_avec_besace.gif
-        retro_id: 3083
+        retro_id: 3084
         retro_id_source: guess
         outcomes:
           - give:
@@ -3514,6 +3732,10 @@ rooms:
           - give:
               fouet_en_os: 1
             text: 1 fouet en os
+            source: wiki
+          - give:
+              sucre: 5
+            text: 5 morceaux de sucre
             source: wiki
           - give:
               petit_appeau: 1
@@ -3545,7 +3767,7 @@ rooms:
       - id: salle_de_la_balance_de_roberval__poser_100_unites_de_silex_sur_la_colonne
         name: Poser 100 unités de silex sur la colonne
         image: Salle_des_colonnes.gif
-        retro_id: 3084
+        retro_id: 3085
         retro_id_source: guess
         outcomes:
           - give:
@@ -3565,6 +3787,7 @@ rooms:
               boite_de_pansements: 1
               boite_de_the: 1
               savon_de_marseille: 1
+            wear_all: -50
             text: 1 boîte de pansements, 1 boîte de thé, 1 baril de vin, 1 savon de Marseille et +50 points de solidité à tout l'équipement
             source: wiki
           - give:
@@ -3594,6 +3817,10 @@ rooms:
           - give:
               laiteron: 20
             text: 20 laiterons
+            source: wiki
+          - give:
+              lierre_terrestre: 20
+            text: 20 lierres
             source: wiki
           - give:
               piece_de_cuir: 10
@@ -3649,7 +3876,9 @@ rooms:
           - wear_all: 20
             text: -10 ou -20 points de solidité à tout l'équipement
             source: wiki
-          - wear_all: 10
+          - give:
+              tissu: 10
+            wear_all: 10
             text: -10 point de solidité à tout l'équipement mais +10 tissus
             source: wiki
         source: wiki
@@ -3666,9 +3895,17 @@ rooms:
       - id: salle_des_cages__ouvrir_la_cage_du_conquistador
         name: Ouvrir la cage du conquistador
         image: Cage_conquistador.gif
-        retro_id: 3085
+        retro_id: 3086
         retro_id_source: guess
         outcomes:
+          - any:
+              - armure_de_conquistador
+              - bottes_de_conquistador
+              - casque_de_conquistador
+              - ceinturon_de_conquistador
+            any_qty: 1
+            text: 1 vêtement de conquistador
+            source: wiki
           - disease: angine
             text: 1 angine, asthme ou bronchite
             source: wiki
@@ -3682,9 +3919,17 @@ rooms:
       - id: salle_des_cages__ouvrir_la_cage_du_pirate
         name: Ouvrir la cage du pirate
         image: Cage_pirate.gif
-        retro_id: 3086
+        retro_id: 3087
         retro_id_source: guess
         outcomes:
+          - any:
+              - bottes_de_pirate
+              - pantalon_de_pirate
+              - tricorne_de_pirate
+              - veste_de_pirate
+            any_qty: 1
+            text: 1 vêtement de pirate
+            source: wiki
           - disease: abces
             text: 1 abcès, angine, asthme, bronchite ou infection
             source: wiki
@@ -3711,7 +3956,7 @@ rooms:
       - id: salle_du_fourneau__mettre_du_bois
         name: Mettre du bois
         image: Mettre_100_unités_de_bois_dans_le_fourneau.gif
-        retro_id: 3087
+        retro_id: 3088
         retro_id_source: guess
         consumes:
           bois: 100
@@ -3727,7 +3972,7 @@ rooms:
         source: wiki
       - id: salle_du_fourneau__mettre_houilles_et_alcool
         name: Mettre houilles et alcool
-        retro_id: 3088
+        retro_id: 3089
         retro_id_source: guess
         consumes:
           alcool: 1
@@ -3814,13 +4059,16 @@ rooms:
             text: 22 zincs, 1 sac de plantes, 1 vieille couverture, 1 Casse-noisette et 1 kit de couture
             source: wiki
           - wear_all: 9
+            vitals:
+              hygiene: -76
+              sante: -42
             text: -5 à -14 points de solidité à tout l'équipement, -19 à -65% Santé et -53 à -99% Hygiène
             source: wiki
         source: wiki
       - id: salle_du_fourneau__mettre_houilles
         name: Mettre houilles
         image: Mettre_250_unités_de_houille_dans_le_fourneau.gif
-        retro_id: 3089
+        retro_id: 3090
         retro_id_source: guess
         consumes:
           houille: 250
@@ -3862,7 +4110,7 @@ rooms:
       - id: salle_aux_murs_de_craie_blancs__dessiner_une_maison_et_un_grooos_soleil
         name: Dessiner une maison et un grooos soleil
         image: Dessiner_une_maisson_et_un_grooos_soleil_(-100_houille).gif
-        retro_id: 3090
+        retro_id: 3091
         retro_id_source: guess
         consumes:
           houille: 100
@@ -3978,6 +4226,7 @@ rooms:
             text: 1 sirop, 2 pommes bleues, 1 sachet de riz, 96 millepertuis mais -20 points Hygiène et -10 points Santé
             source: wiki
           - give:
+              muget: 117
               pomme_bleue: 3
               sachet_de_riz: 1
               sirop: 1
@@ -3997,6 +4246,7 @@ rooms:
             text: 1 squelette animal, 1 pomme bleue, 1 fiole d'anti poison léger, 143 cerises mais -48 points Hygiène et -6 points Santé
             source: wiki
           - give:
+              cynorrhodon: 93
               fiole_d_anti_poison_leger: 1
               pomme_bleue: 2
               squelette_d_animal: 1
@@ -4011,10 +4261,12 @@ rooms:
               sirop: 1
               statue_grecque: 1
             vitals:
+              hygiene: -21
               sante: -10
-            text: 1 statue grecque, 3 pommes bleues, 1 sirop, 81 scabieuses succises mais -21 points d’hygiène et -10 points Santé
+            text: 1 statue grecque, 3 pommes bleues, 1 sirop, 81 scabieuses succises mais -21 points d'hygiène et -10 points Santé
             source: wiki
           - give:
+              laiteron: 125
               pomme_bleue: 1
               tube_d_aspirine: 1
               vaccin: 1
@@ -4036,7 +4288,7 @@ rooms:
       - id: salle_aux_murs_de_craie_blancs__faire_un_gros_kiki_en_relief
         name: Faire un gros kiki en relief
         image: Faire_un_gros_kiki_en_relief_(_-300_argile,_-100_algues_gluantes).gif
-        retro_id: 3091
+        retro_id: 3092
         retro_id_source: guess
         consumes:
           algues_gluantes: 100
@@ -4067,6 +4319,7 @@ rooms:
             text: 1 pantalon de l'élu
             source: wiki
           - ap: 50
+            ap_max: 99
             text: 50 à 99 points d'aventure
             source: wiki
         source: wiki
@@ -4078,7 +4331,7 @@ rooms:
       - id: salle_au_mur_de_flammes__essayer_d_etouffer_le_feu
         name: Essayer d'étouffer le feu
         image: Etoufferfeu.gif
-        retro_id: 3092
+        retro_id: 3093
         retro_id_source: guess
         consumes:
           feuille: 300
@@ -4099,7 +4352,7 @@ rooms:
       - id: salle_au_mur_de_flammes__faire_cuire_de_la_viande
         name: Faire cuire de la viande
         image: Cuireviande.gif
-        retro_id: 3093
+        retro_id: 3094
         retro_id_source: guess
         consumes:
           viande: 5
@@ -4131,7 +4384,7 @@ rooms:
       - id: salle_dans_la_jungle__s_enfoncer_dans_la_jungle
         name: S'enfoncer dans la jungle
         image: S'enfoncer_dans_la_jungle.gif
-        retro_id: 3094
+        retro_id: 3095
         retro_id_source: guess
         outcomes:
           - give:
@@ -4197,7 +4450,7 @@ rooms:
       - id: salle_du_coffre_sous_les_fils__se_faufiler_jusqu_au_coffre
         name: Se faufiler jusqu'au coffre
         image: Se_faufiler_jusqu'au_coffre.gif
-        retro_id: 3095
+        retro_id: 3096
         retro_id_source: guess
         outcomes:
           - give:
@@ -4226,7 +4479,9 @@ rooms:
               citrine: 93
             text: 53 à 93 citrines
             source: wiki
-          - vitals:
+          - give:
+              fil_et_aiguille: 1
+            vitals:
               sante: -10
             text: 1 fil et une aiguille mais -10% Santé
             source: wiki
@@ -4298,9 +4553,13 @@ rooms:
       - id: salle_de_la_fosse_a_os__mettre_100_unites_d_os_dans_le_trou
         name: Mettre 100 unités d'os dans le trou
         image: Fosse_à_os.gif
-        retro_id: 3096
+        retro_id: 3097
         retro_id_source: guess
         outcomes:
+          - give:
+              kit_de_couture: 1
+            text: 1 kit de couture complet
+            source: wiki
           - give:
               mortier_pilon: 2
             text: 2 mortiers-pilons
@@ -4322,9 +4581,10 @@ rooms:
             source: wiki
           - vitals:
               faim: -60
+              hygiene: -30
               sante: -30
               soif: -60
-            text: -30% d’hygiène, -30% Santé, -60% Faim et -60% de soif
+            text: -30% d'hygiène, -30% Santé, -60% Faim et -60% de soif
             source: wiki
         source: wiki
     source: wiki
@@ -4335,7 +4595,7 @@ rooms:
       - id: salle_des_statues_d_ours__grimper_sur_un_ours_au_hasard
         name: Grimper sur un ours au hasard
         image: Statues_d'ours.gif
-        retro_id: 3097
+        retro_id: 3098
         retro_id_source: guess
         outcomes:
           - give:
@@ -4371,9 +4631,19 @@ rooms:
       - id: salle_de_la_fosse__descendre_dans_la_fosse
         name: Descendre dans la fosse
         image: Fosse.gif
-        retro_id: 3098
+        retro_id: 3099
         retro_id_source: guess
         outcomes:
+          - any:
+              - bottes_en_os
+              - casque_en_os
+              - gantelet_droit_en_os
+              - gantelet_gauche_en_os
+              - jambiere_en_os
+              - plastron_en_os
+            any_qty: 1
+            text: 1 vêtement en os
+            source: wiki
           - give:
               vieille_couverture: 2
             text: 2 vieilles couvertures et 1fiole d'anti poison léger
@@ -4398,7 +4668,9 @@ rooms:
               vieille_couverture: 2
             text: 2 vieilles couvertures et 1 vaccin
             source: wiki
-          - vitals:
+          - wear_slots:
+              jambes: 7
+            vitals:
               sante: -7
             text: -7% à -54% Santé, -4 à -10 points de solidité au pantalon
             source: wiki
@@ -4411,12 +4683,13 @@ rooms:
       - id: salle_effondree_par_la_foret__cramer_tout_ce_bois
         name: Cramer tout ce bois
         image: 12536062.gif
-        retro_id: 3099
+        retro_id: 3100
         retro_id_source: guess
         consumes:
           boite_d_allumettes: 1
         outcomes:
-          - vitals:
+          - wear_all: -2
+            vitals:
               hygiene: -62
             text: +1 à +4 points de solidité à tout l'équipement mais -62% à -98% Hygiène
             source: wiki
@@ -4429,6 +4702,14 @@ rooms:
             give_max:
               mortier_pilon: 2
             wear_all: 3
+            any:
+              - calot_en_cuir_tanne
+              - chaussettes_en_cuir_tanne
+              - gant_droit_en_cuir_tanne
+              - gant_gauche_en_cuir_tanne
+              - pantalon_en_cuir_tanne
+              - veste_en_cuir_tanne
+            any_qty: 1
             vitals:
               hygiene: -20
             text: 2 bouteilles d'alcool, 1 bouteille d'huile, 1 marmite en tôle, 2 marmites en fer, 1 ou 2 mortiers-pilons, 1 moût dans une marmite en tôle ou 1 sucre et 1 vêtement en cuir tanné mais -20% à -45% Hygiène et -1 à -5 points de solidité à tout l' équipement
@@ -4437,7 +4718,7 @@ rooms:
       - id: salle_effondree_par_la_foret__trancher_dans_le_tas
         name: Trancher dans le tas
         image: 54088059.gif
-        retro_id: 3100
+        retro_id: 3101
         retro_id_source: guess
         consumes:
           hache_de_bucheron: 1
@@ -4478,7 +4759,7 @@ rooms:
       - id: salle_des_3_manettes__tenter_une_combinaison_bas_bas_bas
         name: 'Tenter une combinaison : Bas-Bas-Bas'
         image: 3_manettes_1.gif
-        retro_id: 3101
+        retro_id: 3102
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -4489,7 +4770,7 @@ rooms:
       - id: salle_des_3_manettes__tenter_une_combinaison_bas_bas_haut
         name: 'Tenter une combinaison : Bas-Bas-Haut'
         image: 3_manettes_2.gif
-        retro_id: 3102
+        retro_id: 3103
         retro_id_source: guess
         outcomes:
           - give:
@@ -4506,11 +4787,13 @@ rooms:
               anti_diarrhee_fort: 3
             text: 3 anti-diarrhée fort
             source: wiki
-          - vitals:
+          - wear_all: 4
+            vitals:
               sante: -11
             text: -11% ou -20% Santé et -3 ou -5 points de solidité à tout l'équipement
             source: wiki
-          - vitals:
+          - wear_all: 4
+            vitals:
               sante: -20
             text: -11% ou -20% Santé et -3 ou -5 points de solidité à tout l'équipement
             source: wiki
@@ -4518,7 +4801,7 @@ rooms:
       - id: salle_des_3_manettes__tenter_une_combinaison_bas_haut_bas
         name: 'Tenter une combinaison : Bas-Haut-Bas'
         image: 3_manettes_3.gif
-        retro_id: 3103
+        retro_id: 3104
         retro_id_source: guess
         outcomes:
           - give:
@@ -4571,11 +4854,23 @@ rooms:
               tissu_de_polissage: 2
             text: 2 tissus de polissage
             source: wiki
+          - vitals:
+              sante: -5
+            text: -5% ou -19% points Santé
+            source: wiki
+          - vitals:
+              sante: -19
+            text: -5% ou -19% points Santé
+            source: wiki
+          - lose:
+              tissu: 20
+            text: -20 tissus
+            source: wiki
         source: wiki
       - id: salle_des_3_manettes__tenter_une_combinaison_bas_haut_haut
         name: 'Tenter une combinaison : Bas-Haut-Haut'
         image: 3_manettes_4.gif
-        retro_id: 3104
+        retro_id: 3105
         retro_id_source: guess
         outcomes:
           - give:
@@ -4595,11 +4890,15 @@ rooms:
               glu: 1
             text: 1 glu et 3 fioles d'anti-poison léger
             source: wiki
-          - vitals:
+          - lose:
+              feuille: 29
+            vitals:
               sante: -10
             text: -10% Santé et -29 feuilles
             source: wiki
-          - vitals:
+          - lose:
+              silex: 36
+            vitals:
               sante: -2
             text: -2% Santé et -36 silexs
             source: wiki
@@ -4607,7 +4906,7 @@ rooms:
       - id: salle_des_3_manettes__tenter_une_combinaison_haut_bas_bas
         name: 'Tenter une combinaison : Haut-Bas-Bas'
         image: 3_manettes_5.gif
-        retro_id: 3105
+        retro_id: 3106
         retro_id_source: guess
         outcomes:
           - give:
@@ -4622,7 +4921,9 @@ rooms:
               tole: 113
             text: 113 tôle
             source: wiki
-          - vitals:
+          - lose:
+              poisson: 32
+            vitals:
               sante: -2
             text: -2% santé et -32 poissons
             source: wiki
@@ -4635,9 +4936,13 @@ rooms:
       - id: salle_des_3_manettes__tenter_une_combinaison_haut_bas_haut
         name: 'Tenter une combinaison : Haut-Bas-Haut'
         image: 3_manettes_6.gif
-        retro_id: 3106
+        retro_id: 3107
         retro_id_source: guess
         outcomes:
+          - give:
+              cynorrhodon: 131
+            text: 131 cynorhodons
+            source: wiki
           - give:
               millet: 106
             text: 106 millets
@@ -4651,7 +4956,7 @@ rooms:
       - id: salle_des_3_manettes__tenter_une_combinaison_haut_haut_bas
         name: 'Tenter une combinaison : Haut-Haut-Bas'
         image: 3_manettes_7.gif
-        retro_id: 3107
+        retro_id: 3108
         retro_id_source: guess
         outcomes:
           - give:
@@ -4755,7 +5060,7 @@ rooms:
       - id: salle_des_3_manettes__tenter_une_combinaison_haut_haut_haut
         name: 'Tenter une combinaison : Haut-Haut-Haut'
         image: 3_manettes_8.gif
-        retro_id: 3108
+        retro_id: 3109
         retro_id_source: guess
         outcomes:
           - give:
@@ -4780,6 +5085,7 @@ rooms:
             text: 76 salpêtres, 149 Pierre, 99 grès, 101 salsepareilles
             source: wiki
           - give:
+              cynorrhodon: 61
               gres: 147
               poisson: 102
               salpetre: 135
@@ -4816,57 +5122,68 @@ rooms:
           - give:
               bois: 146
               corindon: 80
+              cynorrhodon: 114
+              souffre: 147
             text: 147 soufres, 146 bois, 80 corindons, 114 cynorhodons
             source: wiki
           - give:
               bois: 77
               euphraise: 84
               plomb: 64
+              souffre: 137
             text: 137 soufres, 77 bois, 64 plombs, 84 euphraises
             source: wiki
           - give:
               coquillage: 110
               gres: 99
               houx: 106
+              souffre: 61
             text: 61 soufres, 110 coquillages, 99 grès, 106 houx
             source: wiki
           - give:
               coquillage: 118
               gres: 132
               millet: 137
+              souffre: 116
             text: 116 soufres, 118 coquillages, 132 grès, 137 millets
             source: wiki
           - give:
               feuille: 67
               houx: 75
               magnetite: 96
+              souffre: 100
             text: 100 soufres, 67 feuilles, 96 magnétites, 75 houx
             source: wiki
           - give:
               myrte: 118
               opale: 144
+              souffre: 53
             text: 53 soufres, 127 fruits, 144 opales, 118 myrtes
             source: wiki
           - give:
               argile: 136
               os: 149
               scabieuse_succise: 105
+              souffre: 54
             text: 54 soufres, 149 os, 136 argiles, 105 scabieuses succises
             source: wiki
           - give:
               coing: 126
               corindon: 112
               silex: 109
+              souffre: 143
             text: 143 soufres, 109 silex, 112 corindons, 126 coings
             source: wiki
           - give:
               joubarbe: 86
               magnetite: 118
               silex: 88
+              souffre: 77
             text: 77 soufres, 88 silex, 118 magnétites, 86 joubarbes
             source: wiki
           - give:
               citrine: 134
+              souffre: 132
               sureau_noir: 128
               tole: 121
             text: 132 soufres, 121 tôles, 134 citrines, 128 sureaux noirs
@@ -4874,6 +5191,7 @@ rooms:
           - give:
               cuivre: 67
               serpolet: 74
+              souffre: 98
               viande: 60
             text: 98 soufres, 60 viandes, 67 cuivres, 74 serpolets
             source: wiki
@@ -4898,7 +5216,7 @@ rooms:
       - id: salle_du_laboratoire__fouiller_le_laboratoire
         name: Fouiller le laboratoire
         image: Labo.gif
-        retro_id: 3109
+        retro_id: 3110
         retro_id_source: guess
         outcomes:
           - give:
@@ -4909,6 +5227,10 @@ rooms:
               faim: 15
               soif: -40
             text: +15% Faim mais -40% de soif
+            source: wiki
+          - give:
+              fil_et_aiguille: 2
+            text: 2 fils et aiguilles
             source: wiki
           - give:
               gros_aimant_rudimentaire: 1
@@ -4940,7 +5262,7 @@ rooms:
       - id: salle_de_la_statue_de_guerrier__combattre
         name: Combattre
         image: 85136204.gif
-        retro_id: 3110
+        retro_id: 3111
         retro_id_source: guess
         outcomes:
           - give:
@@ -4971,11 +5293,12 @@ rooms:
       - id: salle_de_yapa__engager_la_conversation
         name: Engager la conversation
         image: 1871270.gif
-        retro_id: 3111
+        retro_id: 3112
         retro_id_source: guess
         outcomes:
           - give:
               armoire_normande: 1
+            wear_all: 3
             text: 1 armoire normande, mais -3 points de solidité sur tout l'équipement
             source: wiki
           - give:
@@ -5020,15 +5343,22 @@ rooms:
             source: wiki
           - give:
               ramette_de_papier: 1
+            wear_all: 3
             text: 1 ramette de papier, mais -3 points de solidité sur tout l'équipement
             source: wiki
           - give:
               sirop: 1
+            wear_all: 3
             text: 1 sirop, mais -3 points de solidité sur tout l'équipement
             source: wiki
           - give:
               vaccin: 1
+            wear_all: 3
             text: 1 vaccin, mais -3 points de solidité sur tout l'équipement
+            source: wiki
+          - lose:
+              viande: 91
+            text: -50 à -132 viandes
             source: wiki
           - vitals:
               hygiene: -25
@@ -5039,7 +5369,7 @@ rooms:
       - id: salle_de_yapa__essayer_de_contourner_l_individu_suspect
         name: Essayer de contourner l'individu suspect
         image: Yapa.gif
-        retro_id: 3112
+        retro_id: 3113
         retro_id_source: guess
         outcomes:
           - give:
@@ -5071,7 +5401,7 @@ rooms:
       - id: salle_du_long_couloir_en_pente__courir
         name: Courir !
         image: 41985075.gif
-        retro_id: 3113
+        retro_id: 3114
         retro_id_source: guess
         outcomes:
           - give:
@@ -5089,7 +5419,8 @@ rooms:
               sirop: 1
             text: 1 sirop
             source: wiki
-          - vitals:
+          - wear_all: 10
+            vitals:
               sante: -30
             text: -10 points de solidité sur l'équipement et -30% Santé
             source: wiki
@@ -5104,12 +5435,26 @@ rooms:
       - id: salle_sous_le_volcan_de_melanah__avancer_jusqu_au_bout_de_la_salle
         name: Avancer jusqu'au bout de la salle
         image: Avancer_jusqu'au_bout_de_la_salle_(-1_pioche).gif
-        retro_id: 3114
+        retro_id: 3115
         retro_id_source: guess
+        consumes:
+          pioche_de_mineur: 1
         outcomes:
+          - vitals:
+              energie: 100
+              faim: 100
+              hygiene: 100
+              sante: 100
+              soif: 100
+            text: +100% à toutes les caractéristiques
+            source: wiki
           - give:
               armoire_normande: 1
             text: 1 armoire normande
+            source: wiki
+          - give:
+              tube_d_aspirine: 1
+            text: 1 aspirine
             source: wiki
           - give:
               boussole_electronique: 1
@@ -5181,7 +5526,7 @@ rooms:
       - id: salle_de_la_boule_suspendue__donner_du_bois
         name: Donner du bois
         image: 22699837.gif
-        retro_id: 3115
+        retro_id: 3116
         retro_id_source: guess
         consumes:
           bois: 100
@@ -5215,7 +5560,7 @@ rooms:
       - id: salle_de_la_boule_suspendue__donner_des_coquillages
         name: Donner des coquillages
         image: 75362081.gif
-        retro_id: 3116
+        retro_id: 3117
         retro_id_source: guess
         consumes:
           coquillage: 100
@@ -5223,6 +5568,36 @@ rooms:
           - give:
               cle_cruciforme: 1
             text: 1 clé cruciforme
+            source: wiki
+          - any:
+              - agripaume
+              - algues_gluantes
+              - amanite_phalloide
+              - betoine
+              - bourrache
+              - cerise
+              - coing
+              - cynorrhodon
+              - eucalyptus
+              - euphraise
+              - guimauve
+              - houx
+              - joubarbe
+              - laiteron
+              - lierre_terrestre
+              - millepertuis
+              - millet
+              - muget
+              - myrte
+              - noyer
+              - quintefeuille
+              - salsepareille
+              - saponaire
+              - scabieuse_succise
+              - serpolet
+              - sureau_noir
+            any_qty: 50
+            text: 50 ressources végétales
             source: wiki
           - vitals:
               energie: -20
@@ -5234,12 +5609,14 @@ rooms:
       - id: salle_de_la_boule_suspendue__donner_de_son_sang
         name: Donner de son sang
         image: 14486446.gif
-        retro_id: 3117
+        retro_id: 3118
         retro_id_source: guess
         cost_vitals:
           sante: -25
         outcomes:
-          - vitals:
+          - wear_slots:
+              jambes: 10
+            vitals:
               sante: -30
             text: -30% Santé et -10 points de solidité au pantalon
             source: wiki
@@ -5247,7 +5624,7 @@ rooms:
       - id: salle_de_la_boule_suspendue__attendre_et_regarder_ce_qu_il_se_passe
         name: Attendre et regarder ce qu'il se passe
         image: 30013160.gif
-        retro_id: 3118
+        retro_id: 3119
         retro_id_source: guess
         outcomes:
           - give:
@@ -5306,7 +5683,7 @@ rooms:
       - id: salle_de_la_boule_suspendue__entrer_dans_la_petite_salle_sombre
         name: Entrer dans la petite salle sombre
         image: 79013605.gif
-        retro_id: 3119
+        retro_id: 3120
         retro_id_source: guess
         outcomes:
           - give:
@@ -5315,9 +5692,13 @@ rooms:
             source: wiki
           - give:
               opale: 1
+            wear_slots:
+              jambes: -10
             text: 1 opale et +10 points de solidité au pantalon
             source: wiki
-          - vitals:
+          - wear_slots:
+              jambes: 5
+            vitals:
               sante: -20
             text: -20% Santé et -5 points de solidité au pantalon
             source: wiki
@@ -5329,54 +5710,71 @@ rooms:
       - id: salle_de_la_sphere_enchainee__enfoncer_la_sphere_enchainee
         name: Enfoncer la sphère enchaînée
         image: Sphere.gif
-        retro_id: 3120
+        retro_id: 3121
         retro_id_source: guess
         outcomes:
           - give:
               citrine: 13
+              cristaux_luminescents: 10
             text: 10 cristaux bleus luminescents, 13 citrines
             source: wiki
           - give:
               corindon: 13
+              cristaux_luminescents: 17
             give_max:
               corindon: 24
+              cristaux_luminescents: 18
             text: 17 ou 18 cristaux bleus luminescents, 13 à 24 corindons
             source: wiki
           - give:
+              cristaux_luminescents: 11
               gres: 11
             text: 11 cristaux bleus luminescents, 11 grès
             source: wiki
           - give:
+              cristaux_luminescents: 9
               houille: 20
             give_max:
+              cristaux_luminescents: 12
               houille: 27
             text: 9 à 12 cristaux bleus luminescents, 20 à 27 houilles
             source: wiki
           - give:
+              cristaux_luminescents: 22
               lapis_lazuli: 16
             text: 22 cristaux bleus luminescents, 16 lapis-lazuli
             source: wiki
           - give:
+              cristaux_luminescents: 21
               obsidienne: 12
             text: 21 cristaux bleus luminescents, 12 obsidiennes
             source: wiki
           - give:
+              cristaux_luminescents: 12
               opale: 21
             text: 12 cristaux bleus luminescents, 21 opales
             source: wiki
           - give:
+              cristaux_luminescents: 19
               plomb: 22
             text: 19 cristaux bleus luminescents, 22 plombs
             source: wiki
           - give:
+              cristaux_luminescents: 18
               quartz: 28
             text: 18 cristaux bleus luminescents, 28 quartz
             source: wiki
           - give:
+              cristaux_luminescents: 22
               sable_a_vert: 16
             give_max:
+              cristaux_luminescents: 27
               sable_a_vert: 25
             text: 22 à 27 cristaux bleus luminescents, 16 à 25 sables à vert
+            source: wiki
+          - give:
+              panneton: 1
+            text: 1 panneton en bronze
             source: wiki
           - wear_all: 5
             vitals:
@@ -5393,7 +5791,7 @@ rooms:
       - id: salle_du_dinosaure__combattre_le_dinosaure
         name: Combattre le dinosaure
         image: Dinosaure.gif
-        retro_id: 3121
+        retro_id: 3122
         retro_id_source: guess
         requires:
           lanterne_eternelle: 1
@@ -5415,9 +5813,13 @@ rooms:
       - id: salle_derriere_la_porte_cachee_apres_le_dino_sauvage__donner_de_son_sang
         name: Donner de son sang
         image: Donner_son_sang.gif
-        retro_id: 3122
+        retro_id: 3123
         retro_id_source: guess
         outcomes:
+          - give:
+              manuel_de_survie_5: 1
+            text: Livre de survie 5
+            source: wiki
           - give:
               colle_d_os: 10
             text: 10 colles d'os
@@ -5505,6 +5907,10 @@ rooms:
           - give:
               plaque_de_cuivre: 20
             text: 20 plaques en cuivre
+            source: wiki
+          - give:
+              plaque_de_fer: 50
+            text: 50 plaques en fer
             source: wiki
           - give:
               plaque_de_tole: 50
@@ -5631,7 +6037,7 @@ rooms:
       - id: salle_de_la_porte_bleue__placer_les_rubis
         name: Placer les rubis
         image: Porte_bleue.gif
-        retro_id: 3123
+        retro_id: 3124
         retro_id_source: guess
         requires:
           rubis: 2
@@ -5646,7 +6052,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__choisir_la_categorie_air
         name: Choisir la catégorie Air
         image: Choisir_la_catégorie_Air.gif
-        retro_id: 3124
+        retro_id: 3125
         retro_id_source: guess
         outcomes:
           - text: « Demain je parle, mais ce jour j'échange... »
@@ -5656,7 +6062,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__choisir_la_categorie_eau
         name: Choisir la catégorie Eau
         image: Choisir_la_catégorie_Eau.gif
-        retro_id: 3125
+        retro_id: 3126
         retro_id_source: guess
         outcomes:
           - text: « Demain je parle, mais ce jour j'échange... »
@@ -5666,7 +6072,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__choisir_la_categorie_feu
         name: Choisir la catégorie Feu
         image: Choisir_la_catégorie_Feu.gif
-        retro_id: 3126
+        retro_id: 3127
         retro_id_source: guess
         outcomes:
           - text: « Demain je parle, mais ce jour j'échange... »
@@ -5676,7 +6082,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__choisir_la_categorie_terre
         name: Choisir la catégorie Terre
         image: Choisir_la_catégorie_Terre.gif
-        retro_id: 3127
+        retro_id: 3128
         retro_id_source: guess
         outcomes:
           - text: « Demain je parle, mais ce jour j'échange... »
@@ -5686,7 +6092,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_fusees_de_detresse
         name: Troquer 10 fusées de détresse
         image: Troquer_10_fusées_de_détresse.gif
-        retro_id: 3128
+        retro_id: 3129
         retro_id_source: guess
         consumes:
           fusee_de_detresse: 10
@@ -5704,7 +6110,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_machettes_epaisses
         name: Troquer 10 machettes épaisses
         image: Troquer_10_machettes_épaisses.gif
-        retro_id: 3129
+        retro_id: 3130
         retro_id_source: guess
         consumes:
           machette_epaisse: 10
@@ -5718,7 +6124,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_petits_appeaux
         name: Troquer 10 petits appeaux
         image: Troquer_10_petits_appeaux.gif
-        retro_id: 3130
+        retro_id: 3131
         retro_id_source: guess
         consumes:
           petit_appeau: 10
@@ -5740,7 +6146,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_sachets_de_riz
         name: Troquer 10 sachets de riz
         image: Troquer_10_sachets_de_riz.gif
-        retro_id: 3131
+        retro_id: 3132
         retro_id_source: guess
         consumes:
           sachet_de_riz: 10
@@ -5758,7 +6164,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_20_boites_d_asticots
         name: Troquer 20 boîtes d'asticots
         image: Troquer_20_boites_d'asticot.gif
-        retro_id: 3132
+        retro_id: 3133
         retro_id_source: guess
         consumes:
           boite_d_asticots: 20
@@ -5788,7 +6194,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_20_ciseaux_a_tole
         name: Troquer 20 ciseaux à tôle
         image: Troquer_20_ciseaux_à_tôle.gif
-        retro_id: 3133
+        retro_id: 3134
         retro_id_source: guess
         consumes:
           ciseaux_a_tole: 20
@@ -5810,7 +6216,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_20_lingettes_parfumees
         name: Troquer 20 lingettes parfumées
         image: Troquer_20_lingettes_parfumées.gif
-        retro_id: 3134
+        retro_id: 3135
         retro_id_source: guess
         consumes:
           lingette_parfumee: 20
@@ -5824,7 +6230,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_20_longues_vues
         name: Troquer 20 longues-vues
         image: Troquer_20_longues-vues.gif
-        retro_id: 3135
+        retro_id: 3136
         retro_id_source: guess
         consumes:
           longue_vue: 20
@@ -5838,7 +6244,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_cannes_a_peche
         name: Troquer 10 cannes à pêche
         image: 10_cannes_à_pêche.gif
-        retro_id: 3136
+        retro_id: 3137
         retro_id_source: guess
         consumes:
           canne_a_peche: 10
@@ -5856,7 +6262,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_collets
         name: Troquer 10 collets
         image: 10_collets.gif
-        retro_id: 3137
+        retro_id: 3138
         retro_id_source: guess
         consumes:
           collet: 10
@@ -5870,7 +6276,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_collets_tranchants
         name: Troquer 10 collets tranchants
         image: 10_collets_tranchants.gif
-        retro_id: 3138
+        retro_id: 3139
         retro_id_source: guess
         consumes:
           collet_tranchant: 10
@@ -5884,7 +6290,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_lances_de_peche
         name: Troquer 10 lances de pêche
         image: 10_lancés_de_pêche.gif
-        retro_id: 3139
+        retro_id: 3140
         retro_id_source: guess
         consumes:
           lance_de_peche: 10
@@ -5898,7 +6304,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_100_opales
         name: Troquer 100 opales
         image: 100_opales.gif
-        retro_id: 3140
+        retro_id: 3141
         retro_id_source: guess
         consumes:
           opale: 100
@@ -5916,7 +6322,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_100_tissus
         name: Troquer 100 tissus
         image: 100_tissus.gif
-        retro_id: 3141
+        retro_id: 3142
         retro_id_source: guess
         consumes:
           tissu: 100
@@ -5930,7 +6336,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_coutelas_en_os
         name: Troquer 5 coutelas en os
         image: 5_coutelas_en_os.gif
-        retro_id: 3142
+        retro_id: 3143
         retro_id_source: guess
         consumes:
           coutelas_en_os: 5
@@ -5954,7 +6360,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_50_amidons
         name: Troquer 50 amidons
         image: 50_amidons.gif
-        retro_id: 3143
+        retro_id: 3144
         retro_id_source: guess
         consumes:
           amidon: 50
@@ -5980,7 +6386,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_arcs_de_chasse
         name: Troquer 10 arcs de chasse
         image: 60035290.gif
-        retro_id: 3144
+        retro_id: 3145
         retro_id_source: guess
         consumes:
           arc_de_chasse: 10
@@ -5996,7 +6402,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_arcs_rudimentaires
         name: Troquer 5 arcs rudimentaires
         image: 28993834.gif
-        retro_id: 3145
+        retro_id: 3146
         retro_id_source: guess
         consumes:
           arc_rudimentaire: 5
@@ -6010,7 +6416,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_frondes
         name: Troquer 5 frondes
         image: 33037938.gif
-        retro_id: 3146
+        retro_id: 3147
         retro_id_source: guess
         consumes:
           fronde: 5
@@ -6036,7 +6442,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_haches_doubles_rudimentaires
         name: Troquer 5 haches doubles rudimentaires
         image: 61338825.gif
-        retro_id: 3147
+        retro_id: 3148
         retro_id_source: guess
         consumes:
           hache_double_rudimentaire: 5
@@ -6058,7 +6464,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_haches_rudimentaires
         name: Troquer 5 haches rudimentaires
         image: 53169194.gif
-        retro_id: 3148
+        retro_id: 3149
         retro_id_source: guess
         consumes:
           hache_rudimentaire: 5
@@ -6080,7 +6486,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_hallebardes
         name: Troquer 5 hallebardes
         image: 8472692.gif
-        retro_id: 3149
+        retro_id: 3150
         retro_id_source: guess
         consumes:
           hallebarde: 5
@@ -6096,7 +6502,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_sabres_pirates
         name: Troquer 5 sabres pirates
         image: 39189312.gif
-        retro_id: 3150
+        retro_id: 3151
         retro_id_source: guess
         consumes:
           sabre_pirate: 5
@@ -6110,7 +6516,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_500_fleches_doum_doum
         name: Troquer 500 flèches doum-doum
         image: 350484.gif
-        retro_id: 3151
+        retro_id: 3152
         retro_id_source: guess
         consumes:
           fleches_doum_doum: 500
@@ -6128,7 +6534,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_barres_de_cereales
         name: Troquer 10 barres de céréales
         image: 10_barres_de_céréales.gif
-        retro_id: 3152
+        retro_id: 3153
         retro_id_source: guess
         consumes:
           barre_de_cereales: 10
@@ -6154,7 +6560,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_boites_d_allumettes
         name: Troquer 10 boîtes d'allumettes
         image: 10_boîtes_d'allumettes.gif
-        retro_id: 3153
+        retro_id: 3154
         retro_id_source: guess
         consumes:
           boite_d_allumettes: 10
@@ -6168,7 +6574,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_bouteilles_d_alcool
         name: Troquer 10 bouteilles d'alcool
         image: 10_bouteilles_d'alcool.gif
-        retro_id: 3154
+        retro_id: 3155
         retro_id_source: guess
         consumes:
           alcool: 10
@@ -6194,7 +6600,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_balais_brosses
         name: Troquer 5 balais-brosses
         image: 5_balais-brosses.gif
-        retro_id: 3155
+        retro_id: 3156
         retro_id_source: guess
         consumes:
           balai_brosse: 5
@@ -6208,7 +6614,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_casse_noisettes
         name: Troquer 5 casse-noisettes
         image: 5_casse-noisettes.gif
-        retro_id: 3156
+        retro_id: 3157
         retro_id_source: guess
         consumes:
           casse_noisette: 5
@@ -6224,7 +6630,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_machettes_a_bois
         name: Troquer 5 machettes à bois
         image: 5_machettes_à_bois.gif
-        retro_id: 3157
+        retro_id: 3158
         retro_id_source: guess
         consumes:
           machette_a_bois: 5
@@ -6238,7 +6644,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_marteaux
         name: Troquer 5 marteaux
         image: 5_marteaux.gif
-        retro_id: 3158
+        retro_id: 3159
         retro_id_source: guess
         consumes:
           marteau: 5
@@ -6252,7 +6658,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_masses
         name: Troquer 5 masses
         image: 5_masses.gif
-        retro_id: 3159
+        retro_id: 3160
         retro_id_source: guess
         consumes:
           masse: 5
@@ -6266,7 +6672,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_aspirines
         name: Troquer 5 aspirines
         image: 5_aspirines.gif
-        retro_id: 3160
+        retro_id: 3161
         retro_id_source: guess
         consumes:
           tube_d_aspirine: 5
@@ -6280,7 +6686,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__ecouter_l_homme_sombre
         name: Écouter l'homme sombre
         image: Ecouter_l'homme_sombre.gif
-        retro_id: 3161
+        retro_id: 3162
         retro_id_source: guess
         consumes:
           sac_a_papillons: 1
@@ -6294,7 +6700,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__dire_avec_aplomb_l_oeuf
         name: 'Dire avec aplomb : « L''œuf ! »'
         image: 20793923.gif
-        retro_id: 3162
+        retro_id: 3163
         retro_id_source: guess
         outcomes:
           - lose:
@@ -6320,7 +6726,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__dire_avec_conviction_le_placenta
         name: 'Dire avec conviction : « Le placenta ! »'
         image: Placenta.gif
-        retro_id: 3163
+        retro_id: 3164
         retro_id_source: guess
         outcomes:
           - lose:
@@ -6338,7 +6744,7 @@ rooms:
       - id: salle_derriere_la_porte_bleue_l_homme_en_noir__dire_avec_un_doute_le_telephone_portable
         name: 'Dire avec un doute : « Le téléphone portable ? »'
         image: Telephonne.gif
-        retro_id: 3164
+        retro_id: 3165
         retro_id_source: guess
         outcomes:
           - lose:
@@ -6366,7 +6772,7 @@ rooms:
       - id: salle_de_l_elu__tenter_de_prendre_l_ocarina
         name: Tenter de prendre l'ocarina
         image: Ocarina.gif
-        retro_id: 3165
+        retro_id: 3166
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -6424,7 +6830,7 @@ rooms:
       - id: salle_de_l_elu__jouer_une_note_courte_et_aigue
         name: Jouer une note courte et aiguë
         image: Note_rouge.gif
-        retro_id: 3166
+        retro_id: 3167
         retro_id_source: guess
         outcomes:
           - give:
@@ -6474,7 +6880,7 @@ rooms:
       - id: salle_de_l_elu__jouer_une_note_courte_et_grave
         name: Jouer une note courte et grave
         image: Note_vert.gif
-        retro_id: 3167
+        retro_id: 3168
         retro_id_source: guess
         outcomes:
           - give:
@@ -6524,7 +6930,7 @@ rooms:
       - id: salle_de_l_elu__jouer_une_note_longue_et_aigue
         name: Jouer une note longue et aiguë
         image: Note_bleue.gif
-        retro_id: 3168
+        retro_id: 3169
         retro_id_source: guess
         outcomes:
           - give:
@@ -6574,7 +6980,7 @@ rooms:
       - id: salle_de_l_elu__jouer_une_note_longue_et_grave
         name: Jouer une note longue et grave
         image: Note_jaune.gif
-        retro_id: 3169
+        retro_id: 3170
         retro_id_source: guess
         outcomes:
           - give:
@@ -6628,7 +7034,7 @@ rooms:
       - id: salle_de_l_armoire_aux_lions__fouiller_l_armoire
         name: Fouiller l'armoire
         image: Armoire_aux_Lions.gif
-        retro_id: 3170
+        retro_id: 3171
         retro_id_source: guess
         energy: 15
         outcomes:
@@ -6657,6 +7063,10 @@ rooms:
           - give:
               betoine: 30
             text: 30 bétoines
+            source: wiki
+          - give:
+              bisou_de_yapadesouci: 1
+            text: 1 bisou de YaPaDeSouci
             source: wiki
           - give:
               alcool: 1
@@ -6975,10 +7385,18 @@ rooms:
         source: wiki
       - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_autre_livre_rouge_livre_d_armes
         name: Mettre la main sur un autre livre rouge (livre d'armes)
-        retro_id: 3171
+        retro_id: 3172
         retro_id_source: guess
         energy: 15
         outcomes:
+          - give:
+              livre_d_armes_4: 1
+            text: Le livre d'armes 4
+            source: wiki
+          - wear_slots:
+              arme: 2
+            text: -1 à -3 points de solidité à l'arme
+            source: wiki
           - vitals:
               sante: -50
             text: -50% Santé à cause d'une flèche dans le dos (12/03/2015)
@@ -6987,10 +7405,14 @@ rooms:
       - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_gros_livre_gris_livre_de_metallurgie
         name: Mettre la main sur un gros livre gris (livre de métallurgie)
         image: Gris.gif
-        retro_id: 3172
+        retro_id: 3173
         retro_id_source: guess
         energy: 15
         outcomes:
+          - give:
+              livre_de_metallurgie_4: 1
+            text: Le livre de métallurgie 4
+            source: wiki
           - vitals:
               faim: -40
               hygiene: -40
@@ -7006,10 +7428,14 @@ rooms:
       - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_gros_livre_blanc_livre_de_survie
         name: Mettre la main sur un gros livre blanc (livre de survie)
         image: Blanc.gif
-        retro_id: 3173
+        retro_id: 3174
         retro_id_source: guess
         energy: 15
         outcomes:
+          - give:
+              manuel_de_survie_6: 1
+            text: Le livre de survie 6
+            source: wiki
           - vitals:
               sante: -50
             text: -50% Santé
@@ -7021,13 +7447,21 @@ rooms:
       - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_livre_jaune
         name: Mettre la main sur un livre jaune
         image: 71133253.gif
-        retro_id: 3174
+        retro_id: 3175
         retro_id_source: guess
         energy: 15
         outcomes:
+          - give:
+              manuel_de_couture_5: 1
+            text: Le manuel de couture 5
+            source: wiki
           - vitals:
               sante: -50
             text: -50% Santé
+            source: wiki
+          - wear_slots:
+              corps: 9
+            text: -5 ou -9 points de solidité sur la veste
             source: wiki
         source: wiki
     source: wiki
@@ -7039,18 +7473,56 @@ rooms:
       - id: salle_des_des__miser_veste_et_pantalon_en_cuir
         name: Miser veste et pantalon en cuir
         image: Miser_veste_et_pantalon_de_cuir.gif
-        retro_id: 3175
+        retro_id: 3176
         retro_id_source: guess
         consumes:
           pantalon_en_cuir: 1
+          veste_en_cuir: 1
         outcomes:
           - text: Rien
+            source: wiki
+          - any:
+              - bottes_de_rackham
+              - gant_de_rackham
+              - pantalon_de_rackham
+              - tricorne_de_rackham
+              - veste_de_rackham
+            any_qty: 1
+            text: 1 vêtement de Rackham ou de pirate
+            source: wiki
+          - any:
+              - armure_de_conquistador
+              - bottes_de_conquistador
+              - casque_de_conquistador
+              - ceinturon_de_conquistador
+            any_qty: 1
+            text: 1 vêtement de conquistador
+            source: wiki
+          - any:
+              - bottes_en_os
+              - casque_en_os
+              - gantelet_droit_en_os
+              - gantelet_gauche_en_os
+              - jambiere_en_os
+              - plastron_en_os
+            any_qty: 1
+            text: 1 vêtement en os
+            source: wiki
+          - any:
+              - bonnet_de_l_elu
+              - bottes_de_l_elu
+              - gant_droit_de_l_elu
+              - gant_gauche_de_l_elu
+              - pantalon_de_l_elu
+              - veste_de_l_elu
+            any_qty: 1
+            text: 1 vêtement de l'élu
             source: wiki
         source: wiki
       - id: salle_des_des__miser_des_frondes
         name: Miser des frondes
         image: Miser_des_frondes.gif
-        retro_id: 3176
+        retro_id: 3177
         retro_id_source: guess
         consumes:
           fronde: 10
@@ -7083,7 +7555,7 @@ rooms:
       - id: salle_des_des__miser_des_fleches
         name: Miser des flèches
         image: Miser_des_fleches.gif
-        retro_id: 3177
+        retro_id: 3178
         retro_id_source: guess
         consumes:
           fleches: 100
@@ -7115,7 +7587,7 @@ rooms:
       - id: salle_des_des__miser_de_la_viande
         name: Miser de la viande
         image: Miser_de_la_viande.gif
-        retro_id: 3178
+        retro_id: 3179
         retro_id_source: guess
         consumes:
           viande: 100
@@ -7146,7 +7618,7 @@ rooms:
       - id: salle_des_des__miser_des_boite_d_allumettes
         name: Miser des Boîte d'allumettes
         image: Miser_des_boites_d'allumettes.gif
-        retro_id: 3179
+        retro_id: 3180
         retro_id_source: guess
         consumes:
           boite_d_allumettes: 20
@@ -7189,7 +7661,7 @@ rooms:
       - id: salle_des_des__miser_des_bouteilles_de_the_glace
         name: Miser des bouteilles de thé glacé
         image: Miser_des_bouteilles_de_thé_glacé.gif
-        retro_id: 3180
+        retro_id: 3181
         retro_id_source: guess
         consumes:
           bouteille_de_the_glace: 20
@@ -7216,7 +7688,7 @@ rooms:
       - id: salle_des_des__miser_des_pierres
         name: Miser des pierres
         image: Miser_des_pierres.gif
-        retro_id: 3181
+        retro_id: 3182
         retro_id_source: guess
         consumes:
           pierre: 500
@@ -7249,13 +7721,17 @@ rooms:
       - id: salle_de_l_alcove__degager_l_alcove
         name: Dégager l'alcôve
         image: Alcôve.gif
-        retro_id: 3182
+        retro_id: 3183
         retro_id_source: guess
         consumes:
           casse_noisette: 1
         outcomes:
           - give:
               boite_d_asticots: 1
+            text: 1 Boîte d'asticots, 1 casserole ou 1 tamis
+            source: wiki
+          - give:
+              casserole_en_tole: 1
             text: 1 Boîte d'asticots, 1 casserole ou 1 tamis
             source: wiki
           - give:
@@ -7345,7 +7821,7 @@ rooms:
       - id: salle_aux_bougies_lilas__faire_un_peu_d_aromatherapie
         name: Faire un peu d'aromathérapie
         image: Bougies.gif
-        retro_id: 3183
+        retro_id: 3184
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -7372,7 +7848,7 @@ rooms:
       - id: salle_aux_bougies_lilas__faire_une_sieste
         name: Faire une sieste
         image: Lit.gif
-        retro_id: 3184
+        retro_id: 3185
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -7622,6 +8098,10 @@ rooms:
               sable_a_vert: 6
             text: 11 munitions pour pistolet à silex et 6 sables à vert
             source: wiki
+          - give:
+              saucisson_justin_boudou: 1
+            text: 1 saucisson sec Justin Boudou (objet de quête)
+            source: wiki
           - vitals:
               hygiene: -80
             text: -80% Hygiène
@@ -7636,39 +8116,53 @@ rooms:
     islands:
       - melanah
     actions:
-      - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_a_la_fois_la_miche_de_pain_le_saucisson_et_l_opinel
-        name: (Action proposée si on possède à la fois la miche de pain, le saucisson et l'opinel)
-        retro_id: 3185
+      - id: salle_de_roger_et_ginette__concours_de_casse_dalle
+        name: Concours de casse-dalle
+        image: Cassedalle.gif
+        retro_id: 3186
         retro_id_source: guess
+        requires:
+          miche_de_pain_dans_son_torchon: 1
+          opinel_de_roger: 1
+          saucisson_justin_boudou: 1
+        offered: true
         outcomes:
           - give:
               alcool: 2
               argile: 13
               billes_de_plomb: 10
               bouteille_d_huile: 1
+              houille: 16
             give_max:
               alcool: 4
               argile: 42
               billes_de_plomb: 49
               bouteille_d_huile: 3
+              houille: 33
             vitals:
               faim: 30
             ap: 87
+            ap_max: 208
             text: 1 à 3 bouteilles d'huile, 2 à 4 bouteilles d'alcool, 13 à 42 argiles, 16 à 33 houillse, 10 à 49 billes de plomb, 87 à 208 points d'aventure et +30% Faim
             source: wiki
-          - give:
+          - lose:
               miche_de_pain_dans_son_torchon: 1
               opinel_de_roger: 1
+              saucisson_justin_boudou: 1
             vitals:
               faim: 9
               soif: -10
             text: +9% Faim mais vous perdez le saucisson Justin Boudou, la miche de pain dans son torchon, l'opinel de Roger et -10% de soif
             source: wiki
         source: wiki
-      - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_la_miche_de_pain
-        name: (Action proposée si on possède la miche de pain)
-        retro_id: 3186
+      - id: salle_de_roger_et_ginette__faire_un_concours_de_boulette_de_pain
+        name: Faire un concours de boulette de pain
+        image: Boulette.gif
+        retro_id: 3187
         retro_id_source: guess
+        requires:
+          miche_de_pain_dans_son_torchon: 1
+        offered: true
         outcomes:
           - give:
               cuivre: 14
@@ -7677,16 +8171,22 @@ rooms:
             ap: 24
             text: 28 fers, 13 grès, 14 cuivres et 24 points d'aventure
             source: wiki
-          - wear_all: 3
+          - lose:
+              miche_de_pain_dans_son_torchon: 1
+            wear_all: 3
             vitals:
               sante: -58
             text: Vous perdez la miche de pain dans son torchon, -58% Santé, -3 points de solidité à tout l'équipement
             source: wiki
         source: wiki
-      - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_le_saucisson
-        name: (Action proposée si on possède le saucisson)
-        retro_id: 3187
+      - id: salle_de_roger_et_ginette__faire_un_duel_de_saucisson_justin_boudou
+        name: Faire un duel de saucisson Justin Boudou
+        image: Faire_un_duel_de_saucisson_Justin_Boudou.gif
+        retro_id: 3188
         retro_id_source: guess
+        requires:
+          saucisson_justin_boudou: 1
+        offered: true
         outcomes:
           - give:
               corindon: 9
@@ -7695,16 +8195,22 @@ rooms:
             ap: 69
             text: 21 magnétites, 11 obsidiennes, 9 corindons et 69 points d'aventure
             source: wiki
-          - vitals:
+          - lose:
+              saucisson_justin_boudou: 1
+            vitals:
               hygiene: -50
               sante: -13
             text: Vous perdez le saucisson Justin Boudou, -50% Hygiène et -13% Santé
             source: wiki
         source: wiki
-      - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_l_opinel
-        name: (Action proposée si on possède l'opinel)
-        retro_id: 3188
+      - id: salle_de_roger_et_ginette__jouer_a_la_roulette_romaine_avec_l_opinel_de_roger
+        name: Jouer à la roulette romaine avec l'opinel de Roger
+        image: Rouletteopinel.gif
+        retro_id: 3189
         retro_id_source: guess
+        requires:
+          opinel_de_roger: 1
+        offered: true
         outcomes:
           - give:
               acier: 8
@@ -7723,7 +8229,7 @@ rooms:
       - id: salle_des_graines__jeter_2_graines_de_guarana_dans_une_flaque_de_boue_bleue
         name: Jeter 2 graines de guarana dans une flaque de boue bleue
         image: Jeter_2_graines_de_guarana_dans_une_flaque_de_boue_bleue.gif
-        retro_id: 3189
+        retro_id: 3190
         retro_id_source: guess
         consumes:
           graines_de_guarana: 2
@@ -7738,7 +8244,7 @@ rooms:
       - id: salle_des_graines__jeter_2_graines_de_guarana_dans_une_flaque_de_boue_rouge
         name: Jeter 2 graines de guarana dans une flaque de boue rouge
         image: Jeter_2_graines_de_guarana_dans_une_flaque_de_boue_rouge.gif
-        retro_id: 3190
+        retro_id: 3191
         retro_id_source: guess
         consumes:
           graines_de_guarana: 2
@@ -7751,16 +8257,32 @@ rooms:
               fouet_en_ivoire: 1
             text: 1 fouet en ivoire
             source: wiki
+          - any:
+              - casque_de_legionnaire
+              - ceinturon_de_legionnaire
+              - plastron_de_legionnaire
+              - poignet_de_force_droit_de_legionnaire
+              - poignet_de_force_gauche_de_legionnaire
+              - sandales_de_legionnaire
+            any_qty: 1
+            text: 1 ou 2 vêtements en peau d'ours blanc, 1 vêtement en ivoire et 1 vêtement de légionnaire
+            source: wiki
         source: wiki
       - id: salle_des_graines__jeter_3_graines_de_guarana_dans_une_flaque_de_boue_jaune
         name: Jeter 3 graines de guarana dans une flaque de boue jaune
         image: Jeter_3_graines_de_guarana_dans_une_flaque_de_boue_jaune.gif
-        retro_id: 3191
+        retro_id: 3192
         retro_id_source: guess
         consumes:
           graines_de_guarana: 3
         outcomes:
-          - ap: 12
+          - vitals:
+              energie: 50
+              faim: 50
+              hygiene: 50
+              sante: 50
+              soif: 50
+            ap: 12
             text: +50% à toutes les caractéristiques, durée de maladie divisée par 2, 12 points d'aventure
             source: wiki
         source: wiki
@@ -7771,7 +8293,7 @@ rooms:
       - id: temple_entree__lire_la_pancarte
         name: Lire la pancarte
         image: Lirepancarte.gif
-        retro_id: 3192
+        retro_id: 3193
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -7788,7 +8310,7 @@ rooms:
       - id: temple_cafards__ecraser_les_cafards
         name: Écraser les cafards
         image: Ecrasercafards.png
-        retro_id: 3193
+        retro_id: 3194
         retro_id_source: guess
         energy: 10
         outcomes:
@@ -8010,7 +8532,7 @@ rooms:
       - id: temple_pierre__tirer_sur_la_pierre
         name: Tirer sur la pierre
         image: Tirerpierre.gif
-        retro_id: 3194
+        retro_id: 3195
         retro_id_source: guess
         outcomes:
           - give:
@@ -8116,7 +8638,7 @@ rooms:
       - id: temple_statue__se_prosterner_devant_la_statue
         name: Se prosterner devant la statue
         image: Prosterner.jpg
-        retro_id: 3195
+        retro_id: 3196
         retro_id_source: guess
         outcomes:
           - weight: 3
@@ -8149,7 +8671,7 @@ rooms:
       - id: temple_felin__s_approcher_du_felin
         name: S'approcher du félin
         image: S'approcher_du_félin.gif
-        retro_id: 3196
+        retro_id: 3197
         retro_id_source: guess
         outcomes:
           - give:
@@ -8325,7 +8847,7 @@ rooms:
       - id: temple_vache__traire_la_vache
         name: Traire la vache
         image: Vache.gif
-        retro_id: 3197
+        retro_id: 3198
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -8345,7 +8867,7 @@ rooms:
       - id: temple_flaque__mettre_son_bras_dans_la_flaque
         name: Mettre son bras dans la flaque
         image: Flaque.png
-        retro_id: 3198
+        retro_id: 3199
         retro_id_source: guess
         outcomes:
           - give:
@@ -8401,7 +8923,7 @@ rooms:
       - id: temple_kebabs__se_faire_un_kebab
         name: Se faire un kebab
         image: Dinokebab.jpg
-        retro_id: 3199
+        retro_id: 3200
         retro_id_source: guess
         consumes:
           machette_a_bois: 1
@@ -8451,7 +8973,7 @@ rooms:
       - id: temple_kebabs__se_faire_un_maxi_kebab
         name: Se faire un maxi kebab
         image: Maxidinokebab.jpg
-        retro_id: 3200
+        retro_id: 3201
         retro_id_source: guess
         consumes:
           casserole_en_tole: 1
@@ -8521,7 +9043,7 @@ rooms:
       - id: temple_kebabs__se_faire_un_supreme_dino_kebab
         name: Se faire un suprême Dino-kebab
         image: Supremedinokebab.jpg
-        retro_id: 3201
+        retro_id: 3202
         retro_id_source: guess
         consumes:
           bouteille_d_huile: 1
@@ -8596,7 +9118,7 @@ rooms:
       - id: temple_feuilles__shooter_dans_le_tas_de_feuilles
         name: Shooter dans le tas de feuilles
         image: Shooter_dans_un_tas_de_feuilles.gif
-        retro_id: 3202
+        retro_id: 3203
         retro_id_source: guess
         outcomes:
           - give:
@@ -8755,7 +9277,7 @@ rooms:
       - id: temple_vetements__prendre_un_vetement_en_tissu
         name: Prendre un vêtement en tissu
         image: Prendre_un_vêtement_en_tissus.gif
-        retro_id: 3203
+        retro_id: 3204
         retro_id_source: guess
         outcomes:
           - give:
@@ -8796,7 +9318,7 @@ rooms:
       - id: temple_vetements__prendre_un_vetement_en_peau_argentee
         name: Prendre un vêtement en peau argentée
         image: Prendre_un_vêtement_en_peau_argentée.gif
-        retro_id: 3204
+        retro_id: 3205
         retro_id_source: guess
         outcomes:
           - give:
@@ -8837,7 +9359,7 @@ rooms:
       - id: temple_vetements__prendre_un_vetement_en_cuir_tanne
         name: Prendre un vêtement en cuir tanné
         image: Prendre_un_vêtement_en_cuir_tanné.gif
-        retro_id: 3205
+        retro_id: 3206
         retro_id_source: guess
         outcomes:
           - give:
@@ -8883,7 +9405,7 @@ rooms:
       - id: temple_boutons__appuyer_sur_le_bouton_rouge
         name: Appuyer sur le bouton rouge
         image: Boutonrouge.jpg
-        retro_id: 3206
+        retro_id: 3207
         retro_id_source: guess
         outcomes:
           - give:
@@ -8966,7 +9488,7 @@ rooms:
       - id: temple_boutons__appuyer_sur_le_bouton_vert
         name: Appuyer sur le bouton vert
         image: Boutonvert.jpg
-        retro_id: 3207
+        retro_id: 3208
         retro_id_source: guess
         outcomes:
           - give:
@@ -9058,7 +9580,7 @@ rooms:
       - id: temple_sport__tenter_de_retirer_l_objet
         name: Tenter de retirer l'objet
         image: Engrenage.gif
-        retro_id: 3208
+        retro_id: 3209
         retro_id_source: guess
         consumes:
           casse_noisette: 1
@@ -9099,7 +9621,7 @@ rooms:
       - id: temple_sport__ramer
         name: Ramer
         image: Sallesport.png
-        retro_id: 3209
+        retro_id: 3210
         retro_id_source: guess
         energy: 30
         consumes:
@@ -9270,7 +9792,7 @@ rooms:
       - id: temple_devs__leur_masser_les_pieds
         name: Leur masser les pieds
         image: Masserpieds.gif
-        retro_id: 3210
+        retro_id: 3211
         retro_id_source: guess
         consumes:
           bouteille_d_huile: 1
@@ -9439,7 +9961,7 @@ rooms:
       - id: temple_devs__leur_offrir_1_bouquet
         name: Leur offrir 1 bouquet
         image: Bouquet.gif
-        retro_id: 3211
+        retro_id: 3212
         retro_id_source: guess
         consumes:
           betoine: 20
@@ -9460,7 +9982,7 @@ rooms:
       - id: temple_devs__preparer_un_barbecue
         name: Préparer un barbecue
         image: Barbecue.gif
-        retro_id: 3212
+        retro_id: 3213
         retro_id_source: guess
         consumes:
           baril_de_vin: 1
@@ -9848,7 +10370,7 @@ rooms:
       - id: temple_tubes__tenter_de_retirer_un_tube
         name: Tenter de retirer un tube
         image: Tenter_de_retirer_un_tube.jpg
-        retro_id: 3213
+        retro_id: 3214
         retro_id_source: guess
         outcomes:
           - give:
@@ -9869,7 +10391,7 @@ rooms:
       - id: temple_baiser__embrasser_la_statue
         name: Embrasser la statue
         image: Kissstatue.gif
-        retro_id: 3214
+        retro_id: 3215
         retro_id_source: guess
         consumes:
           bisou_de_yapadesouci: 1
@@ -9904,7 +10426,7 @@ rooms:
       - id: temple_eau__boucher_la_porte_et_se_laisser_porter_par_l_eau
         name: Boucher la porte et se laisser porter par l'eau
         image: Boucherporte.png
-        retro_id: 3215
+        retro_id: 3216
         retro_id_source: guess
         outcomes:
           - give:
@@ -9929,7 +10451,7 @@ rooms:
       - id: temple_ours__faire_confiance_a_son_instinct
         name: Faire confiance à son instinct
         image: Oursblanc.jpg
-        retro_id: 3216
+        retro_id: 3217
         retro_id_source: guess
         outcomes:
           - give:
@@ -9952,7 +10474,7 @@ rooms:
       - id: temple_chapeau__mettre_le_chapeau_sur_sa_tete
         name: Mettre le chapeau sur sa tête
         image: Chapeau.gif
-        retro_id: 3217
+        retro_id: 3218
         retro_id_source: guess
         outcomes:
           - give:
@@ -10043,7 +10565,7 @@ rooms:
       - id: temple_cafe__preparer_un_cafe_chaud
         name: Préparer un café chaud
         image: Cafe.png
-        retro_id: 3218
+        retro_id: 3219
         retro_id_source: guess
         consumes:
           gobelet_a_cafe: 1
@@ -10064,7 +10586,7 @@ rooms:
       - id: temple_oeuf__ramasser_l_oeuf_geant
         name: Ramasser l'œuf géant
         image: Ramasser_un_oeuf_géant.gif
-        retro_id: 3219
+        retro_id: 3220
         retro_id_source: guess
         outcomes:
           - give:
@@ -10094,7 +10616,7 @@ rooms:
       - id: temple_automates__fouiller_les_automates
         name: Fouiller les automates
         image: Automates.png
-        retro_id: 3220
+        retro_id: 3221
         retro_id_source: guess
         consumes:
           loupe: 1
@@ -10112,6 +10634,10 @@ rooms:
               pointe_en_fer: 5
               pointe_en_tole: 5
             text: 1 à 5 élastiques, 2 à 5 pointes en tôle et 1 à 5 pointes en fer
+            source: wiki
+          - give:
+              machette_a_bois: 1
+            text: 1 machette
             source: wiki
           - give:
               masse: 1
@@ -10141,7 +10667,7 @@ rooms:
       - id: temple_enigme__lire_l_inscription
         name: Lire l'inscription
         image: Inscription.png
-        retro_id: 3221
+        retro_id: 3222
         retro_id_source: guess
         outcomes:
           - text: 'Vous soufflez sur la poussière qui recouvre à moitié les caractères et pouvez lire : « Pour un survivant, l''accoutrement se passe de codes, pour vous en convaincre, rendez-vous à la source. »'
@@ -10151,7 +10677,7 @@ rooms:
       - id: temple_enigme__tenter_la_resolution_de_l_enigme
         name: Tenter la résolution de l'énigme
         image: Enigme.png
-        retro_id: 3222
+        retro_id: 3223
         retro_id_source: guess
         outcomes:
           - give:
@@ -10174,7 +10700,7 @@ rooms:
       - id: temple_os__tenter_d_arracher_un_os
         name: Tenter d'arracher un os
         image: Tenter_d'arracher_un_aos.gif
-        retro_id: 3223
+        retro_id: 3224
         retro_id_source: guess
         consumes:
           marteau: 1
@@ -10230,7 +10756,7 @@ rooms:
       - id: temple_tomates__combattre_les_tomates_tueuses
         name: Combattre les tomates tueuses
         image: Les_Tomates_Furieuses.gif
-        retro_id: 3224
+        retro_id: 3225
         retro_id_source: guess
         outcomes:
           - give:
@@ -10252,7 +10778,7 @@ rooms:
       - id: temple_legionnaire__inserer_quelque_chose_dans_le_trou
         name: Insérer quelque chose dans le trou
         image: Insérer_quelque_chose_dans_le_trou.gif
-        retro_id: 3225
+        retro_id: 3226
         retro_id_source: guess
         outcomes:
           - lose:
@@ -10319,7 +10845,7 @@ rooms:
       - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_casque
         name: Tirer sur une chaînette au hasard (casque)
         image: Tirer_sur_une_chainette_au_hasard_casque.gif
-        retro_id: 3226
+        retro_id: 3227
         retro_id_source: guess
         outcomes:
           - give:
@@ -10335,7 +10861,7 @@ rooms:
       - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_armure
         name: Tirer sur une chaînette au hasard (armure)
         image: Tirer_sur_une_chainette_au_hasard_armure.gif
-        retro_id: 3227
+        retro_id: 3228
         retro_id_source: guess
         outcomes:
           - give:
@@ -10355,7 +10881,7 @@ rooms:
       - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_pantalon
         name: Tirer sur une chaînette au hasard (pantalon)
         image: Tirer_sur_une_chainette_au_hasard_pentallon.gif
-        retro_id: 3228
+        retro_id: 3229
         retro_id_source: guess
         outcomes:
           - give:
@@ -10379,7 +10905,7 @@ rooms:
       - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_chaussures
         name: Tirer sur une chaînette au hasard (chaussures)
         image: Tirer_sur_une_chainette_au_hasard_chausure.gif
-        retro_id: 3229
+        retro_id: 3230
         retro_id_source: guess
         outcomes:
           - give:
@@ -10395,7 +10921,7 @@ rooms:
       - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_main_gauche
         name: Tirer sur une chaînette au hasard (main gauche)
         image: Tirer_sur_une_chainette_au_hasard_gauche.gif
-        retro_id: 3230
+        retro_id: 3231
         retro_id_source: guess
         outcomes:
           - give:
@@ -10411,7 +10937,7 @@ rooms:
       - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_main_droite
         name: Tirer sur une chaînette au hasard (main droite)
         image: Tirer_sur_une_chainette_au_hasard_droite.gif
-        retro_id: 3231
+        retro_id: 3232
         retro_id_source: guess
         outcomes:
           - give:
@@ -10423,7 +10949,7 @@ rooms:
       - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_dague
         name: Tirer sur une chaînette au hasard (dague)
         image: Tirer_sur_une_chainette_au_hasard_arme.gif
-        retro_id: 3232
+        retro_id: 3233
         retro_id_source: guess
         outcomes:
           - give:
@@ -10447,7 +10973,7 @@ rooms:
       - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_bouclier
         name: Tirer sur une chaînette au hasard (bouclier)
         image: Tirer_sur_une_chainette_au_hasard_bouclier.gif
-        retro_id: 3233
+        retro_id: 3234
         retro_id_source: guess
         outcomes:
           - give:
@@ -10467,7 +10993,7 @@ rooms:
       - id: temple_fontaine__jeter_mes_points_de_dev_dans_la_fontaine
         name: Jeter mes points de dev dans la fontaine
         image: Jeter_mes_points_de_dev_dans_la_fontaine.gif
-        retro_id: 3234
+        retro_id: 3235
         retro_id_source: guess
         outcomes:
           - text: Vous jetez vos points de développement.
@@ -10497,7 +11023,7 @@ rooms:
       - id: temple_sataniste__signer_le_pacte
         name: Signer le pacte
         image: Signer_le_pacte_(énergie_infinie,_coffre_de_l'armure_de_l'élu...).gif
-        retro_id: 3235
+        retro_id: 3236
         retro_id_source: guess
         outcomes:
           - vitals:

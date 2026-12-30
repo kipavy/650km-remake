@@ -49,22 +49,22 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | terrains | 2 | 31 | 0 | 5 | 38 |
 | islands | 0 | 7 | 0 | 0 | 7 |
 | actions | 8 | 39 | 9 | 15 | 71 |
-| items | 1 | 551 | 41 | 19 | 612 |
-| recipes | 2 | 241 | 0 | 11 | 254 |
+| items | 1 | 551 | 41 | 25 | 618 |
+| recipes | 2 | 241 | 0 | 15 | 258 |
 | levels | 8 | 2 | 0 | 0 | 10 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
 | animals | 0 | 71 | 0 | 1 | 72 |
 | diseases | 0 | 11 | 2 | 0 | 13 |
-| shop | 1 | 0 | 2 | 25 | 28 |
+| shop | 1 | 0 | 2 | 26 | 29 |
 | events | 0 | 42 | 0 | 0 | 42 |
-| haka | 0 | 28 | 5 | 0 | 33 |
-| ruins | 0 | 381 | 1 | 0 | 382 |
+| haka | 0 | 30 | 6 | 0 | 36 |
+| ruins | 0 | 382 | 1 | 0 | 383 |
 | quests | 0 | 78 | 6 | 4 | 88 |
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
 | presence | 31 | 0 | 0 | 0 | 31 |
-| **Total** | 67 | 1582 | 66 | 93 | 1808 |
+| **Total** | 67 | 1585 | 67 | 104 | 1823 |
 
 ## Part des estimations
 
@@ -76,22 +76,22 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | terrains | 5 | 38 | 13.2 % |
 | islands | 0 | 7 | 0.0 % |
 | actions | 15 | 71 | 21.1 % |
-| items | 19 | 612 | 3.1 % |
-| recipes | 11 | 254 | 4.3 % |
+| items | 25 | 618 | 4.0 % |
+| recipes | 15 | 258 | 5.8 % |
 | levels | 0 | 10 | 0.0 % |
 | aptitudes | 0 | 25 | 0.0 % |
 | animals | 1 | 72 | 1.4 % |
 | diseases | 0 | 13 | 0.0 % |
-| shop | 25 | 28 | 89.3 % |
+| shop | 26 | 29 | 89.7 % |
 | events | 0 | 42 | 0.0 % |
-| haka | 0 | 33 | 0.0 % |
-| ruins | 0 | 382 | 0.0 % |
+| haka | 0 | 36 | 0.0 % |
+| ruins | 0 | 383 | 0.0 % |
 | quests | 4 | 88 | 4.5 % |
 | tickets | 2 | 13 | 15.4 % |
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
 | presence | 0 | 31 | 0.0 % |
-| **Total des données** | 93 | 1808 | 5.1 % |
+| **Total des données** | 104 | 1823 | 5.7 % |
 | config (clés `# guess`) | 47 | — | — |
 
 ## Valeurs devinées (guess)
@@ -122,7 +122,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - se_baigner_en_eau_vive
 - se_laver
 
-### items (19)
+### items (25)
 
 - anti_poison_fort
 - anti_poison_leger
@@ -132,6 +132,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - anti_venin_leger
 - anti_venin_moyen
 - anti_venin_parfait
+- base_du_radeau
 - canne_a_peche
 - dentier_humide
 - lance_razorback
@@ -143,8 +144,13 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - livre_de_zoologie_1
 - manuel_de_survie_7
 - maxi_oeuf_au_plat
+- moteur
+- plan_du_moteur
+- plan_du_radeau
+- radeau_a_moteur
+- radeau_simple
 
-### recipes (11)
+### recipes (15)
 
 - anti_poison_fort
 - anti_poison_leger
@@ -154,16 +160,21 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - anti_venin_leger
 - anti_venin_moyen
 - anti_venin_parfait
+- base_du_radeau
 - lance_razorback
+- moteur
 - munitions_pour_pistolet_a_silex
 - outils_de_jardinage
+- radeau_a_moteur
+- radeau_simple
 
 ### animals (1)
 
 - ours_blanc_en_colere
 
-### shop (25)
+### shop (26)
 
+- bidons_d_essence
 - cadeau_de_la_saint_valentin
 - cageot_de_citrouilles
 - castor_aux_longues_dents

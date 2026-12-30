@@ -264,6 +264,7 @@ var (
 	ruinIslandsRe = regexp.MustCompile(`^'''\(([A-Za-zé, ]+)\)'''`)
 	ruinOnlyRe    = regexp.MustCompile(`Seulement dans les ruines d[e']\s*\[\[([^\]|]+)`)
 	ruinImageRe   = regexp.MustCompile(`\[\[(?:Image|Fichier|File):([^\]|]+?)\s*(?:\|[^\]]*)?\]\]`)
+	ruinOfferRe   = regexp.MustCompile(`^''\(Action proposée si on possède (?:à la fois )?(.*)\)''`)
 	ruinActRe     = regexp.MustCompile(`^''([^'].*?)''\s*(\(.*\))?\s*$`)
 	ruinCostRe    = regexp.MustCompile(`^''\((-.*)\)''$`)
 	ruinTableAct  = regexp.MustCompile(`''([^<]+?)''(?:<br|\s*$)`)
@@ -421,6 +422,17 @@ func parseRuinRooms(src string, res *ruinResolver, log *Log) []ruinRoom {
 			}
 			continue
 		}
+		if m := ruinOfferRe.FindStringSubmatch(line); m != nil && act != nil {
+			act.Offered, act.Requires = true, map[string]int{}
+			for _, part := range splitParts(m[1]) {
+				if id, ok := res.thing(issueArticle.ReplaceAllString(part, "")); ok {
+					act.Requires[id] = 1
+				} else {
+					log.Add("Ruines : coûts non modélisés", "%s / %s : possède %q", room.Name, act.Name, part)
+				}
+			}
+			continue
+		}
 		if m := ruinCostRe.FindStringSubmatch(line); m != nil && act != nil {
 			res.cost(act, m[1], room.Name, log)
 			continue
@@ -446,7 +458,8 @@ type ruinResolver struct {
 	things   map[string]string // name key -> item or resource id
 	diseases map[string]string
 	animals  map[string]string
-	etNames  []string // lower-case names containing « et »
+	etNames  []string            // lower-case names containing « et »
+	sets     map[string][]string // « vêtement de pirate », « ressources minérales » -> the ids to draw from
 }
 
 // worldFileItems finds the []content.Item of a world file: a struct field named Items or a map key "items".
@@ -487,6 +500,19 @@ func namesOf[T content.Item | content.Resource](list []T) []string {
 	return out
 }
 
+// ruinAliases are the other names of the pages, misspellings included.
+var ruinAliases = map[string]string{
+	"soufre": "souffre", "cynorhodon": "cynorrhodon", "muguet": "muget", "sonchus oleraceaus": "laiteron", "veste": "veste_en_cuir", "moût": "mout_dans_une_marmite_en_tole",
+	"casserole": "casserole_en_tole", "machette": "machette_a_bois", "charbon": "charbon_de_bois", "armure conquistador": "armure_de_conquistador",
+	"livre d'armes 4": "livre_d_armes_4", "livre de métallurgie 4": "livre_de_metallurgie_4", "livre de survie 5": "manuel_de_survie_5",
+	"livre de survie 6": "manuel_de_survie_6", "manuel de couture 5": "manuel_de_couture_5", "livre de couture": "manuel_de_couture_1", "livre des anciens 1": "livre_des_anciens",
+	"cristaux bleus luminescents": "cristaux_luminescents", "lierre": "lierre_terrestre", "rasoir jetable kic": "rasoir_jetable", "panneton en bronze": "panneton",
+	"fiole d'anti poison léger": "fiole_d_anti_poison_leger", "kit de couture complet": "kit_de_couture", "plaque en fer": "plaque_de_fer",
+	"boîte de croquettes pour chien": "croquettes_pour_chien", "aspirine": "tube_d_aspirine", "morceaux de sucre": "sucre", "zonc": "zinc", "silexs": "silex",
+	"paire de chaussettes en cuir": "chaussettes_en_cuir", "engrenage": "engrenage_simple", "pioche": "pioche_de_mineur", "bisou de YaPaDeSouci": "bisou_de_yapadesouci",
+	"fil": "fil_et_aiguille",
+}
+
 func newRuinResolver(b *Bundle) *ruinResolver {
 	r := &ruinResolver{things: map[string]string{}, diseases: map[string]string{}, animals: map[string]string{}}
 	for _, it := range b.Items {
@@ -513,8 +539,32 @@ func newRuinResolver(b *Bundle) *ruinResolver {
 		}
 	}
 	for name, id := range map[string]string{"bouteille d'alcool": "alcool", "armure du légionnaire": "plastron_de_legionnaire", "bouteille de terre cuite": "bouteille_en_terre_cuite", "plaque en cuivre": "plaque_de_cuivre", "huile de soins fort": "huile_de_soins_forte",
-		"sabre de pirate": "sabre_pirate"} { // other names of the pages
+		"sabre de pirate": "sabre_pirate", "houillse": "houille",
+		"miche de pain": "miche_de_pain_dans_son_torchon", "saucisson": "saucisson_justin_boudou", "saucisson Justin Boudou": "saucisson_justin_boudou",
+		"saucisson sec Justin Boudou": "saucisson_justin_boudou", "opinel": "opinel_de_roger"} { // other names of the pages
 		r.things[nameKey(name)] = id
+	}
+	for name, id := range ruinAliases {
+		r.things[nameKey(name)] = id
+	}
+	r.sets = map[string][]string{}
+	for name, suffix := range map[string]string{"vêtement de conquistador": "_de_conquistador", "vêtement de pirate": "_de_pirate", "vêtement de Rackham": "_de_rackham",
+		"vêtement de l'élu": "_de_l_elu", "vêtement en os": "_en_os", "vêtement en ivoire": "_en_ivoire", "vêtement en toile": "_en_toile", "vêtement en cuir": "_en_cuir",
+		"vêtement en cuir tanné": "_en_cuir_tanne", "vêtement en peau d'ours blanc": "_en_peau_d_ours_blanc", "vêtement de légionnaire": "_de_legionnaire"} {
+		for _, it := range b.Items {
+			if strings.HasSuffix(it.ID, suffix) && it.Slot != "" && it.Slot != "arme" && it.Category != "shield" {
+				r.sets[nameKey(name)] = append(r.sets[nameKey(name)], it.ID)
+			}
+		}
+	}
+	for _, rs := range b.Resources {
+		switch rs.Category {
+		case "minerale":
+			r.sets[nameKey("ressources minérales")] = append(r.sets[nameKey("ressources minérales")], rs.ID)
+		case "vegetale":
+			r.sets[nameKey("ressources végétales")] = append(r.sets[nameKey("ressources végétales")], rs.ID)
+			r.sets[nameKey("plantes")] = append(r.sets[nameKey("plantes")], rs.ID)
+		}
 	}
 	sort.Strings(r.etNames)
 	for _, d := range b.Diseases {
@@ -548,6 +598,9 @@ func nameKey(name string) string {
 
 func (r *ruinResolver) thing(name string) (string, bool) {
 	name = strings.TrimSpace(name)
+	if low := strings.ToLower(name); strings.HasPrefix(low, "le ") || strings.HasPrefix(low, "un ") || strings.HasPrefix(low, "une ") || strings.HasPrefix(low, "l'") {
+		name = low
+	}
 	name = regexp.MustCompile(`^(?:unité\(s\) de |un |une |le |la |les |l'|des )`).ReplaceAllString(name, "")
 	name = regexp.MustCompile(`\s*\(.*\)\s*$`).ReplaceAllString(name, "")
 	name = strings.TrimRight(name, " .!")
@@ -587,22 +640,29 @@ func stripWiki(s string) string {
 var (
 	vitalWords = map[string]content.Vital{"sante": content.Sante, "hygiene": content.Hygiene, "faim": content.Faim,
 		"soif": content.Soif, "energie": content.Energie}
-	issueVitalRe  = regexp.MustCompile(`^([+-])\s*(\d+)\s*(?:%|points?)(?:\s+à\s+[+-]?\d+\s*%)?\s+(?:de |d')?(\S+)`)
-	issueAltVital = regexp.MustCompile(`^([+-]\d+)%\s+ou\s+([+-]\d+)%\s+(.+)$`)
-	issueQtyRe    = regexp.MustCompile(`^(\d+)(?:\s*(à|ou)\s*(\d+))?\s+(.+)$`)
-	issueListRe   = regexp.MustCompile(`^(\d+(?:\s*,\s*\d+)+)\s+ou\s+(\d+)\s+(.+)$`)
-	issueAPRe     = regexp.MustCompile(`^(\d+)(?:\s*à\s*(\d+))?\s+points? d'aventure`)
-	issueFightRe  = regexp.MustCompile(`(?i)^combat(?:tre)?\s+(?:contre\s+)?(?:un |une |le |la )?(.+)$`)
-	issueDiceRe   = regexp.MustCompile(`^Si vous faites \d+\s*:\s*`)
-	issueArticle  = regexp.MustCompile(`^(?:(?:une|un|le|la)\s+|l')`)
-	issueWearRe   = regexp.MustCompile(`^-\s*(\d+)(?:\s*à\s*-?(\d+))?\s+points?\s+de\s+solidité\s+à\s+tou`)
-	issueDuration = regexp.MustCompile(`\s+pendant\s+\d+\s*heures?.*$`) // « Venin pendant 10 heures (31/03/17) »
+	issueVitalRe    = regexp.MustCompile(`^([+-])\s*(\d+)\s*(?:%\s+points?|%|points?)(?:\s+à\s+[+-]?\d+\s*%)?\s+(?:de |d')?(\S+)`)
+	issueAltVital   = regexp.MustCompile(`^([+-]\d+)%\s+ou\s+([+-]\d+)%\s+(.+)$`)
+	issueQtyRe      = regexp.MustCompile(`^(\d+)(?:\s*(à|ou)\s*(\d+))?\s+(.+)$`)
+	issueListRe     = regexp.MustCompile(`^(\d+(?:\s*,\s*\d+)+)\s+ou\s+(\d+)\s+(.+)$`)
+	issueUnsignedRe = regexp.MustCompile(`^\d+% `)
+	issueWearOnRe   = regexp.MustCompile(`^-\s*(\d+)(?:\s*à\s*-?(\d+))?\s+points?\s+de\s+solidité\s+(?:à|au|aux|sur) *(?:la |le |les |l'|votre )?(pantalon|veste|arme|protection de tête|calot|gants|équipement)`)
+	issueTakeRe     = regexp.MustCompile(`^-\s*(\d+)(?:\s+à\s+-?(\d+))?\s+([^\d%].*)$`)
+	issueLoseRe     = regexp.MustCompile(`^[Vv]ous perdez (.+)$`)
+	issueAPRe       = regexp.MustCompile(`^(\d+)(?:\s*à\s*(\d+))?\s+points? d'aventure`)
+	issueFightRe    = regexp.MustCompile(`(?i)^combat(?:tre)?\s+(?:contre\s+)?(?:un |une |le |la )?(.+)$`)
+	issueDiceRe     = regexp.MustCompile(`^Si vous faites \d+\s*:\s*`)
+	issueArticle    = regexp.MustCompile(`^(?:(?:une|un|le|la)\s+|l')`)
+	issueRepairRe   = regexp.MustCompile(`^\+\s*(\d+)(?:\s*à\s*\+?(\d+))?\s+points?\s+de\s+solidité\s+(?:(?:à|sur)\s+tou|au (pantalon))`)
+	issueRangeRe    = regexp.MustCompile(`^-(\d+) à -(\d+)%\s+(\S+)$`)
+	issueAllRe      = regexp.MustCompile(`^\+(\d+)% à toutes les caractéristiques`)
+	issueWearRe     = regexp.MustCompile(`^(?:mais )?-\s*(\d+)(?:\s*(?:à|ou)\s*-?(\d+))?\s+points?\s+de\s+solidité\s+(?:à|sur)\s+tou`)
+	issueDuration   = regexp.MustCompile(`\s+pendant\s+\d+\s*heures?.*$`) // « Venin pendant 10 heures (31/03/17) »
 )
 
 // outcomes parses one issue line of the wiki: alternatives (« 20, 50 ou 100 pierres », « 1 casserole ou 1 tamis »),
 // each a combination of effects joined by « et », « mais », « , » or « + ».
 func (r *ruinResolver) outcomes(raw, room string, log *Log) []content.RuinOutcome {
-	text := issueDiceRe.ReplaceAllString(stripWiki(raw), "")
+	text := strings.ReplaceAll(issueDiceRe.ReplaceAllString(stripWiki(raw), ""), "’", "'")
 	text = strings.TrimSpace(strings.TrimRight(text, " .!"))
 	if text == "" {
 		return nil
@@ -621,9 +681,27 @@ func (r *ruinResolver) outcomes(raw, room string, log *Log) []content.RuinOutcom
 	var out []content.RuinOutcome
 	for _, alt := range alts {
 		o := content.RuinOutcome{Text: text, Source: "wiki"}
-		parsed := 0
+		parsed, losing, sign := 0, false, ""
 		var skipped []string
 		for _, part := range r.splitParts(alt) {
+			// « vous perdez le saucisson, la miche de pain, l'opinel et -10% de soif »
+			if m := issueLoseRe.FindStringSubmatch(part); m != nil {
+				losing, part = true, m[1]
+			}
+			if id, ok := r.thing(issueArticle.ReplaceAllString(part, "")); losing && ok {
+				if o.Lose == nil {
+					o.Lose = map[string]int{}
+				}
+				o.Lose[id]++
+				parsed++
+				continue
+			}
+			if m := issueUnsignedRe.FindStringSubmatch(part); m != nil && o.Vitals != nil && !strings.HasPrefix(part, "+") {
+				part = sign + part // « -30% de faim, 30% de soif »
+			}
+			if part[0] == '-' || part[0] == '+' {
+				sign = part[:1]
+			}
 			if r.effect(&o, part) {
 				parsed++
 			} else {
@@ -701,6 +779,51 @@ func (r *ruinResolver) effect(o *content.RuinOutcome, part string) bool {
 		lo := atoi(m[1])
 		o.WearAll = (lo + max(lo, atoi(m[2]))) / 2
 		return true
+	case issueRepairRe.MatchString(low):
+		m := issueRepairRe.FindStringSubmatch(low)
+		lo := atoi(m[1])
+		n := (lo + max(lo, atoi(m[2]))) / 2
+		if m[3] != "" {
+			o.WearSlots = map[string]int{"jambes": -n}
+		} else {
+			o.WearAll = -n
+		}
+		return true
+	case issueRangeRe.MatchString(part): // « -19 à -65% Santé »: the middle
+		m := issueRangeRe.FindStringSubmatch(part)
+		v, ok := vitalWords[ID(m[3])]
+		if ok {
+			if o.Vitals == nil {
+				o.Vitals = map[content.Vital]int{}
+			}
+			o.Vitals[v] -= (atoi(m[1]) + atoi(m[2])) / 2
+		}
+		return ok
+	case issueAllRe.MatchString(low):
+		o.Vitals = map[content.Vital]int{}
+		for _, v := range vitalWords {
+			o.Vitals[v] = atoi(issueAllRe.FindStringSubmatch(low)[1])
+		}
+		return true
+	case issueWearOnRe.MatchString(low):
+		m := issueWearOnRe.FindStringSubmatch(low)
+		lo := atoi(m[1])
+		n := (lo + max(lo, atoi(m[2]))) / 2
+		if m[3] == "équipement" {
+			o.WearAll = n
+			return true
+		}
+		o.WearSlots = map[string]int{}
+		for _, slot := range map[string][]string{"pantalon": {"jambes"}, "veste": {"corps"}, "arme": {"arme"}, "protection de tête": {"tete"}, "calot": {"tete"}, "gants": {"main_droite", "main_gauche"}}[m[3]] {
+			o.WearSlots[slot] = n
+		}
+		return true
+	case strings.Contains(low, "destruction de l'arme"):
+		o.LoseSlot = "arme"
+		return true
+	case strings.HasSuffix(low, "ocarina détruit"):
+		o.Lose = map[string]int{content.Ocarina: 1}
+		return true
 	case strings.HasPrefix(low, "rien"):
 		return true
 	case strings.Contains(low, "sortie") && strings.Contains(low, "ruine"):
@@ -723,6 +846,9 @@ func (r *ruinResolver) effect(o *content.RuinOutcome, part string) bool {
 	}
 	if m := issueAPRe.FindStringSubmatch(part); m != nil {
 		o.AP += atoi(m[1])
+		if hi := atoi(m[2]); hi > atoi(m[1]) {
+			o.APMax = hi
+		}
 		return true
 	}
 	if m := issueFightRe.FindStringSubmatch(part); m != nil {
@@ -738,6 +864,7 @@ func (r *ruinResolver) effect(o *content.RuinOutcome, part string) bool {
 		o.Disease = id
 		return true
 	}
+	part = strings.TrimSpace(strings.TrimPrefix(part, "+"))
 	qty, hi, name := 1, 0, part
 	if m := issueQtyRe.FindStringSubmatch(part); m != nil {
 		qty, name = atoi(m[1]), m[4]
@@ -746,6 +873,21 @@ func (r *ruinResolver) effect(o *content.RuinOutcome, part string) bool {
 		}
 	} else {
 		name = issueArticle.ReplaceAllString(part, "")
+	}
+	if m := issueTakeRe.FindStringSubmatch(part); m != nil {
+		id, ok := r.thing(m[3])
+		if ok {
+			if o.Lose == nil {
+				o.Lose = map[string]int{}
+			}
+			lo := atoi(m[1])
+			o.Lose[id] += (lo + max(lo, atoi(m[2]))) / 2 // the middle, as for the wear
+		}
+		return ok
+	}
+	if set := r.sets[nameKey(strings.TrimSuffix(name, " quelconques"))]; len(set) > 0 {
+		o.Any, o.AnyQty, o.AnyMax = set, qty, hi
+		return true
 	}
 	id, ok := r.thing(name)
 	if !ok || qty <= 0 {

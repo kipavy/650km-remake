@@ -441,6 +441,9 @@ func (c *Content) Validate() error {
 				v.add("recipes.yaml", r.Item, "%q is not a book", r.Book)
 			}
 		}
+		if r.Plan != "" && !v.isItem(r.Plan) {
+			v.add("recipes.yaml", r.Item, "unknown plan %q", r.Plan)
+		}
 		if r.Instead != "" && !v.isItem(r.Instead) {
 			v.add("recipes.yaml", r.Item, "unknown item %q", r.Instead)
 		}

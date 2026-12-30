@@ -296,7 +296,9 @@ type Recipe struct {
 	Quest      string `yaml:"quest,omitempty"`
 	UntilQuest string `yaml:"until_quest,omitempty"`
 	MaxOwned   int    `yaml:"max_owned,omitempty"`
-	Source     string `yaml:"source"`
+	// Plan is an object to own for the recipe to be offered, kept (the plans of the raft).
+	Plan   string `yaml:"plan,omitempty"`
+	Source string `yaml:"source"`
 }
 
 type Objective struct {

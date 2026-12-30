@@ -113,6 +113,8 @@ type RuinAction struct {
 	Consumes map[string]int `yaml:"consumes,omitempty"`
 	// Requires must be owned, not consumed (porte bleue: the two rubies).
 	Requires map[string]int `yaml:"requires,omitempty"`
+	// Offered: the action is shown only to the owner of Requires (« Action proposée si on possède l'opinel »).
+	Offered bool `yaml:"offered,omitempty"`
 	// CostVitals are paid before the draw (« Donner de son sang » : -25 % de santé).
 	CostVitals map[Vital]int `yaml:"cost_vitals,omitempty"`
 	Outcomes   []RuinOutcome `yaml:"outcomes"`
@@ -143,13 +145,19 @@ type RuinOutcome struct {
 	Worn    []string `yaml:"worn,omitempty"`
 	WearAll int      `yaml:"wear_all,omitempty"`
 	// LoseSlot takes the item worn there; Strip takes off all the clothes, kept in the bag.
-	LoseSlot string        `yaml:"lose_slot,omitempty"`
-	Strip    bool          `yaml:"strip,omitempty"`
-	Vitals   map[Vital]int `yaml:"vitals,omitempty"`
-	Disease  string        `yaml:"disease,omitempty"`
+	LoseSlot string `yaml:"lose_slot,omitempty"`
+	// WearSlots is the solidity lost by the items worn there. Any gives AnyQty units (AnyMax at most), each drawn among these items.
+	WearSlots map[string]int `yaml:"wear_slots,omitempty"`
+	Any       []string       `yaml:"any,omitempty"`
+	AnyQty    int            `yaml:"any_qty,omitempty"`
+	AnyMax    int            `yaml:"any_max,omitempty"`
+	Strip     bool           `yaml:"strip,omitempty"`
+	Vitals    map[Vital]int  `yaml:"vitals,omitempty"`
+	Disease   string         `yaml:"disease,omitempty"`
 	// Fight is an animal id, or "*" for an animal of the ruine terrain.
 	Fight  string `yaml:"fight,omitempty"`
 	AP     int    `yaml:"ap,omitempty"`
+	APMax  int    `yaml:"ap_max,omitempty"`
 	Exit   bool   `yaml:"exit,omitempty"` // forced exit
 	Weight int    `yaml:"weight,omitempty"`
 	Text   string `yaml:"text"` // the wiki line

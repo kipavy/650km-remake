@@ -73,6 +73,7 @@ func advanceWorld(s *State, c *content.Content, cfg config.Config, now time.Time
 	advanceNowel(s, c, cfg, w, now)
 	advanceHina(s, cfg, now)
 	advancePumpkins(s, cfg, now)
+	advanceRace(s, cfg, now)
 }
 
 // worldKind is the handler of the actions whose Kind starts with prefix (content.WorldKindPrefixes, same order).
@@ -92,6 +93,7 @@ var worldKinds = []worldKind{
 	{"hina_", doHina},
 	{"citrouille_", doPumpkin},
 	{"temple_", doTemple},
+	{"regate_", doRace},
 }
 
 func worldHandler(kind string) (worldKind, bool) {
@@ -111,7 +113,7 @@ func worldHandler(kind string) (worldKind, bool) {
 func worldActions(s *State, c *content.Content, cfg config.Config, now time.Time) []content.Action {
 	var out []content.Action
 	for _, f := range []func(*State, *content.Content, config.Config, time.Time) []content.Action{
-		hakaActions, ruinActions, questActions, nowelActions, ancientActions, brotherActions, hinaActions, pumpkinActions, templeActions,
+		hakaActions, ruinActions, questActions, nowelActions, ancientActions, brotherActions, hinaActions, pumpkinActions, templeActions, raceActions,
 	} {
 		out = append(out, f(s, c, cfg, now)...)
 	}
@@ -121,7 +123,7 @@ func worldActions(s *State, c *content.Content, cfg config.Config, now time.Time
 // WorldActionID maps the retro id of a dynamic world action (action.html?id=) to its action id.
 func WorldActionID(c *content.Content, retroID int) (string, bool) {
 	for _, f := range []func(*content.Content, int) (string, bool){
-		hakaActionID, ruinActionID, questActionID, nowelActionID, ancientActionID, brotherActionID, hinaActionID, pumpkinActionID, templeActionID,
+		hakaActionID, ruinActionID, questActionID, nowelActionID, ancientActionID, brotherActionID, hinaActionID, pumpkinActionID, templeActionID, raceActionID,
 	} {
 		if id, ok := f(c, retroID); ok {
 			return id, true

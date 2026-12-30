@@ -64,6 +64,15 @@ func wearAll(s *State, c *content.Content, n int, res *Result) {
 	}
 }
 
+// mend gives n points of solidity back to the worn item, up to its best.
+func mend(s *State, c *content.Content, id string, n int) {
+	if left, worn := s.Wear[id]; worn {
+		if s.Wear[id] = left + n; s.Wear[id] >= c.Items[id].Durability {
+			delete(s.Wear, id)
+		}
+	}
+}
+
 func sortedSlots(m map[string]string) []string {
 	out := make([]string, 0, len(m))
 	for k := range m {

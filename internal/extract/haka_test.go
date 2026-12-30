@@ -25,6 +25,10 @@ func TestHakaCatalogExtracted(t *testing.T) {
 			if o.Price != 200 || o.Bait != 0 || o.From != "10-31" || o.Until != "11-14" {
 				t.Errorf("pumpkin crate %+v", o)
 			}
+		} else if o.From == "07-15" { // the race
+			if o.Bait != 0 || o.Price == 0 || o.Until != "07-29" {
+				t.Errorf("race offer %+v", o)
+			}
 		} else if o.From != "" {
 			bait[o.Item] = o.Bait
 			if o.Source != "forum" || o.Price != 0 {

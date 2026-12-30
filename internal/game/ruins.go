@@ -119,7 +119,7 @@ func ruinRoomActions(s *State, c *content.Content, cfg config.Config) []content.
 	room := c.Ruins.Rooms[RuinRoom(c, cfg, run, run.Cell)]
 	var out []content.Action
 	for _, a := range room.Actions {
-		if a.Note != "" && s.Inventory[content.Ocarina] <= 0 {
+		if (a.Note != "" && s.Inventory[content.Ocarina] <= 0) || (a.Offered && !ownsAll(s, a.Requires)) {
 			continue
 		}
 		if !inChoice(room, a, run.Choice) || (len(a.Islands) > 0 && !containsString(a.Islands, run.Island)) {
@@ -416,6 +416,20 @@ func applyRuinOutcome(s *State, c *content.Content, cfg config.Config, r RNG, o 
 		res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, id)))
 		gave = true
 	}
+	if len(o.Any) > 0 {
+		drawn := map[string]int{}
+		if o.AnyQty > 5 { // a heap of one resource
+			drawn[o.Any[r.Intn(len(o.Any))]] = drawRange(r, o.AnyQty, o.AnyMax)
+		} else {
+			for range drawRange(r, o.AnyQty, o.AnyMax) {
+				drawn[o.Any[r.Intn(len(o.Any))]]++
+			}
+		}
+		for _, id := range sortedIDs(drawn) {
+			giveFound(s, c, res, id, drawn[id])
+			gave = true
+		}
+	}
 	for _, id := range sortedIDs(o.Lose) {
 		n := min(o.Lose[id], s.Inventory[id])
 		if s.Inventory[id] -= n; s.Inventory[id] <= 0 {
@@ -443,12 +457,33 @@ func applyRuinOutcome(s *State, c *content.Content, cfg config.Config, r RNG, o 
 		strip(s, c)
 		res.Messages = append(res.Messages, o.Text)
 	}
+	for _, slot := range sortedIDs(o.WearSlots) {
+		if id := s.Equipped[slot]; id != "" && o.WearSlots[slot] < 0 {
+			mend(s, c, id, -o.WearSlots[slot])
+			res.Messages = append(res.Messages, "Se renforce : "+strings.ToLower(Name(c, id))+".")
+		} else if id != "" {
+			var rd CombatRound
+			wearSlot(s, c, slot, o.WearSlots[slot], &rd)
+			if len(rd.Broken) > 0 {
+				res.Messages = append(res.Messages, "Détruit : "+strings.ToLower(Name(c, id))+".")
+			} else {
+				res.Messages = append(res.Messages, "S'abîme : "+strings.ToLower(Name(c, id))+".")
+			}
+		}
+	}
+	if o.WearAll < 0 {
+		for _, slot := range sortedSlots(s.Equipped) {
+			mend(s, c, s.Equipped[slot], -o.WearAll)
+		}
+		res.Messages = append(res.Messages, "Tout votre équipement est renforcé.")
+	}
 	if o.WearAll > 0 {
 		wearAll(s, c, o.WearAll, res)
 	}
 	if o.AP > 0 {
-		s.AP += o.AP
-		res.Messages = append(res.Messages, fmt.Sprintf("Vous gagnez %d points d'aventure.", o.AP))
+		ap := drawRange(r, o.AP, o.APMax)
+		s.AP += ap
+		res.Messages = append(res.Messages, fmt.Sprintf("Vous gagnez %d points d'aventure.", ap))
 	}
 	if o.Disease != "" {
 		if msg := CatchDisease(s, c, cfg, o.Disease, now); msg != "" {

@@ -18,6 +18,13 @@ items:
 # Les bêtes furieuses : attaque, vie et butin du wiki (Animaux évènement.wiki). « Chaque bête furieuse abattue rapporte maintenant
 # bien plus de points qu'avant » (22/12) : les PA sont guess (le triple des 30 et 200 du wiki). Sans les images d'origine, celles de l'espèce.
   - {id: bisou_de_yapadesouci, name: Bisou de YaPaDeSouci, image: Bisou_de_YaPaDeSouci.gif, category: quete, slot: "", durability: 0, book_level: 0, source: wiki} # « Moral : +25 % (sans effet) »
+  # Trophée 650km (wiki, forum 30237) : les objets sont nommés, images guess
+  - {id: plan_du_radeau, name: Plan de la base du radeau, image: 32067418.gif, category: quete, slot: "", durability: 0, book_level: 0, source: guess}
+  - {id: base_du_radeau, name: Base du radeau, image: 32067418.gif, category: quete, slot: "", durability: 0, book_level: 0, source: guess}
+  - {id: radeau_simple, name: Radeau simple, image: 32067418.gif, category: quete, slot: "", durability: 0, book_level: 0, source: guess}
+  - {id: plan_du_moteur, name: Plan du moteur, image: 63077534.gif, category: quete, slot: "", durability: 0, book_level: 0, source: guess}
+  - {id: moteur, name: Moteur, image: 63077534.gif, category: quete, slot: "", durability: 0, book_level: 0, source: guess}
+  - {id: radeau_a_moteur, name: Radeau à moteur, image: 36392038.gif, category: quete, slot: "", durability: 0, book_level: 0, source: guess}
 animals:
   - {id: loup_furieux, name: Loup furieux, image: Loup.gif, level: 0, attack_min: 16, attack_max: 33, life_min: 100, life_max: 100, loot: {viande: 30, lame_en_fer: 1}, ap: 90, marine: false, source: wiki}
   - {id: ours_furieux, name: Ours furieux, image: Ours_Brun.gif, level: 0, attack_min: 28, attack_max: 50, life_min: 100, life_max: 100, loot: {viande: 30, calot_en_cuir_tanne: 1}, ap: 90, marine: false, source: wiki}
@@ -40,6 +47,11 @@ animals:
   # Temple des devs : butin du wiki, attaque et vie de l'ours blanc (guess)
   - {id: ours_blanc_en_colere, name: Ours blanc en colère, image: Ours_Blanc.gif, level: 0, attack_min: 30, attack_max: 90, life_min: 60, life_max: 120, loot: {viande: 40, graisse_animale: 8, os: 35, point_de_developpement: 5, fourrure_d_ours_blanc: 4}, ap: 40, marine: false, source: guess}
 recipes:
+  # Trophée 650km : étapes, engrenage parfait et ficelles du moteur : forum 30237 ; le reste des ingrédients et les quantités guess
+  - {item: base_du_radeau, book: "", plan: plan_du_radeau, needs: {bois: 100, ficelle: 10}, count: 1, max_owned: 1, retro_id: 5921, retro_id_source: guess, source: guess}
+  - {item: radeau_simple, book: "", plan: plan_du_radeau, needs: {base_du_radeau: 1, tissu: 20, ficelle: 5}, count: 1, max_owned: 1, retro_id: 5922, retro_id_source: guess, source: guess}
+  - {item: moteur, book: "", plan: plan_du_moteur, needs: {engrenage_parfait: 1, tole: 30, ficelle: 10}, count: 1, max_owned: 1, retro_id: 5923, retro_id_source: guess, source: guess}
+  - {item: radeau_a_moteur, book: "", plan: plan_du_moteur, needs: {radeau_simple: 1, moteur: 1}, count: 1, max_owned: 1, retro_id: 5924, retro_id_source: guess, source: guess}
   # Les chicots à Toutou.wiki : « un dentier humide constitué d'un dentier abîmé et de 6 dents cariées »
   - {item: dentier_humide, book: "", needs: {dentier_abime: 1, dent_cariee: 6}, count: 1, retro_id: 5920, retro_id_source: guess, source: wiki}
   # « Avoir le livre d'armes 6. Réunir 50 plombs et 10 charbons de bois. Tu obtiens 50 billes de plomb d'un coup. »

@@ -1,4 +1,11 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 15
+  title: "Version 1.14 : le trophée 650km"
+  date: 30/12/2026
+  paragraphs:
+    - "En juillet, à vos rames ! Récupérez le plan du radeau chez Haka, construisez-le et prenez le large depuis n'importe quelle plage."
+    - "La deuxième semaine sera placée sous le signe de la vitesse : un plan de moteur traîne du côté des sites de crash. L'essence, elle, n'est pas éternelle."
+    - "Dans les ruines, Roger attend toujours des nouvelles de Ginette... et bien des salles livrent de nouvelles trouvailles."
 - id: 14
   title: "Version 1.13 : le Temple des devs"
   date: 30/12/2026

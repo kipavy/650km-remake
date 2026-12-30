@@ -152,6 +152,15 @@ func extractHaka(dir string, b *Bundle, log *Log) error {
 	if err := add(content.HakaOffer{Item: "cageot_de_citrouilles", Qty: 1, Price: 200, From: "10-31", Until: "11-14", Image: "Cageot_chez_haka.gif"}); err != nil {
 		return err
 	}
+	// The race (internal/game/regatta.go, same days): the sails (wiki) and the gear of the engine (forum:30237); prices are guesses.
+	for _, o := range []content.HakaOffer{{Item: "voile_fleur", Price: 50, Source: "wiki"}, {Item: "voile_pirate", Price: 50, Source: "wiki"}, {Item: "engrenage_parfait", Price: 100, Source: "forum"}} {
+		src := o.Source
+		o.Qty, o.From, o.Until, o.Image, o.Note = 1, "07-15", "07-29", images[o.Item], "Prix inconnu."
+		if err := add(o); err != nil {
+			return err
+		}
+		h.Offers[len(h.Offers)-1].Source = src
+	}
 	log.Add("Pirogue de Haka", "%d offres communes et %d offres de quête ; retro_id d'action %d à %d (guess)", hakaCommonOffers, len(hakaQuestOffers),
 		content.HakaRetroIDMin, retroID-1)
 	log.Add("Valeurs devinées", "Pirogue de Haka : %d offres tirées chaque lundi à 4:00 (haka.offers_per_week), troc à %d %% d'énergie (haka.energy)", 12, 0)
