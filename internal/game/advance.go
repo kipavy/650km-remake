@@ -30,6 +30,7 @@ func Advance(s *State, c *content.Content, cfg config.Config, now time.Time) {
 	advanceShop(s, cfg, now)
 	advanceWorld(s, c, cfg, now)
 	pruneBuffs(s, now)
+	wearTools(s, c, now)
 	pruneWear(s)
 	visit(s, s.Pos) // states saved before discovery existed
 }

@@ -1592,6 +1592,16 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: chariot_vide
+  name: Chariot vide
+  image: Chariot_vide.gif
+  category: artefact
+  subcategory: speciaux
+  slot: ""
+  durability: 0
+  book_level: 0
+  description: Un chariot vide, bien solide, profilé pour le charger à mort !
+  source: forum
 - id: chaussettes_argentees
   name: Chaussettes argentées
   image: 45107625.gif
@@ -1730,6 +1740,16 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: cle_magique
+  name: Clé magique
+  image: Clé_magique.gif
+  category: artefact
+  subcategory: speciaux
+  slot: ""
+  durability: 0
+  book_level: 0
+  description: Une clé étrange... Elle doit servir à ouvrir quelque chose, quelque chose de précieux...
+  source: forum
 - id: coffre_au_tresor
   name: Coffre au trésor
   image: No.png
@@ -1773,6 +1793,21 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: compteur_kilometrique_portatif
+  name: Compteur kilométrique portatif
+  image: Compteur_kilométrique_portatif.gif
+  category: artefact
+  subcategory: speciaux
+  retro_id: 3091
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 72
+    move_energy: 1
+  description: Ce compteur kilométrique portatif optimise vos déplacements ! Ils ne coûtent qu'1% d'énergie.
+  source: forum
 - id: cordelette
   name: Cordelette
   image: Cordelette.gif
@@ -1885,6 +1920,16 @@
       chasse: 10
   description: Des croquettes pour attirer les animaux.
   rarity: rare
+  source: forum
+- id: cube_philosophal
+  name: Cube philosophal
+  image: Cube_philosophal.gif
+  category: artefact
+  subcategory: speciaux
+  slot: ""
+  durability: 0
+  book_level: 0
+  description: Ce cube étrange vous permet de transformer 5 unités d'opale, quartz et lapis-lazuli en 5 cristaux luminescents !
   source: forum
 - id: defi_de_philouz
   name: Défi de PhilouZ
@@ -2985,6 +3030,7 @@
   description: L'outil indispensable d'un bon bûcheron. (à utiliser uniquement une fois la compétence Bûcheronnage débloquée).
   rarity: rare
   source: wiki
+  tool_days: 10
 - id: hache_de_ceremonie
   name: Hache de cérémonie
   image: Hache_de_cérémonie.gif
@@ -5241,6 +5287,7 @@
   description: L'outil indispensable d'un bon mineur. (à utiliser uniquement une fois la compétence Excavation débloquée).
   rarity: rare
   source: wiki
+  tool_days: 10
 - id: pistolet_a_silex
   name: Pistolet à silex
   image: Pistolet_à_silex.gif
@@ -6301,6 +6348,20 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: trefle_a_quatre_feuilles
+  name: Trèfle à quatre feuilles
+  image: Trèfle_à_quatre_feuilles.gif
+  category: artefact
+  subcategory: speciaux
+  retro_id: 3090
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    clover: true
+  description: Réduit la quantité d'objets nécessaires pour votre objectif en cours de 15% !
+  source: forum
 - id: tricorne_de_pirate
   name: Tricorne de pirate
   image: 23263521.gif

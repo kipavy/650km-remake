@@ -66,6 +66,10 @@ type State struct {
 	Referral   *Referral `json:",omitempty"` // rewards of parrainage.html (referral.go)
 	NewsSeen   int       `json:",omitempty"` // id of the last news read (accueil.html)
 
+	CartLoaded  bool                 `json:",omitempty"` // the camp is on the cart (rare.go)
+	CloverLevel int                  `json:",omitempty"` // level whose objectives a trèfle reduced
+	Tools       map[string]time.Time `json:",omitempty"` // end of the tools in use
+
 	FireUntil time.Time `json:",omitzero"` // end of the camp fire (fire.go)
 
 	PausedUntil time.Time `json:",omitzero"` // pause (options.html): the earliest exit; zero when the player is not in pause
@@ -81,6 +85,7 @@ type Buff struct {
 	Boost       map[string]int        `json:",omitempty"`
 	VitalAction map[content.Vital]int `json:",omitempty"`
 	Night       map[content.Vital]int `json:",omitempty"`
+	MoveEnergy  int                   `json:",omitempty"`
 }
 
 // Aptitude is the player's points in id, with those lent by the active artefacts.

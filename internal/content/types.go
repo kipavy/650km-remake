@@ -190,6 +190,8 @@ type Item struct {
 	// camp fire needs.
 	Resistance int  `yaml:"resistance,omitempty"`
 	Firepit    bool `yaml:"firepit,omitempty"`
+	// ToolDays is the life of a tool from its first use (hache de bûcheron, pioche de mineur: 10 days, wiki).
+	ToolDays int `yaml:"tool_days,omitempty"`
 	// RequiresBaseLevel: every other base chain must be owned at this level at least (wiki: « tous les autres équipements
 	// de base sont au Niveau N »); RequiresAptitudes are the aptitude points needed (wiki, « Construction : 15 »).
 	RequiresBaseLevel int            `yaml:"requires_base_level,omitempty"`
@@ -226,11 +228,15 @@ type ItemUse struct {
 	RepairWeapon  int `yaml:"repair_weapon,omitempty"`
 	// FireHours is the time the item adds to the camp fire, without bois (torche: 5).
 	FireHours int `yaml:"fire_hours,omitempty"`
+	// MoveEnergy is the energy of a move for DurationHours (compteur kilométrique portatif: 1); Clover takes 15 % off the
+	// resources asked by the current level.
+	MoveEnergy int  `yaml:"move_energy,omitempty"`
+	Clover     bool `yaml:"clover,omitempty"`
 }
 
 // Timed reports an effect that lasts: the retro says « équiper » for these artefacts, « utiliser » for the others.
 func (u *ItemUse) Timed() bool {
-	return u.DurationHours > 0 && len(u.Gather)+len(u.Boost)+len(u.VitalAction)+len(u.Night) > 0
+	return u.DurationHours > 0 && len(u.Gather)+len(u.Boost)+len(u.VitalAction)+len(u.Night)+u.MoveEnergy > 0
 }
 
 // Rarities of the artefacts found while walking or searching a crash site (official help, forum:45440).
@@ -271,6 +277,8 @@ type Recipe struct {
 	Book  string         `yaml:"book"`
 	Needs map[string]int `yaml:"needs"`
 	Count int            `yaml:"count"`
+	// Instead is an item that opens the recipe without the book (cube philosophal).
+	Instead string `yaml:"instead,omitempty"`
 	// RetroID is the hidden fabricable= of fabriquer_objet.html (284 for the treasure map, read in the capture);
 	// RetroIDSource is "retro" for it and "guess" for the ids >= 5000 we gave.
 	RetroID       int    `yaml:"retro_id,omitempty"`

@@ -241,6 +241,7 @@
     - chasser_un_animal_marin
     - recuperer_des_bouts_de_bateau
     - rechercher_du_vieux_tissu_pirate
+    - ouvrir_le_coffre
   animals:
     - crabe
     - pelican
@@ -740,6 +741,7 @@
     - chasser_un_animal_marin
     - rechercher_du_tissu_corsair
     - recuperer_des_bouts_de_bateau
+    - ouvrir_le_coffre
   animals:
     - crabe
     - moustique_tigre

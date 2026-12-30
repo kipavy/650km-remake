@@ -3,6 +3,19 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.6.0
+
+- **Déménager** : le chariot vide emporte tout votre campement pour l'installer sur une autre case. En boutique, ou chez Haka
+  contre 10 000 points d'aventure.
+- **Clé magique** : elle ouvre un coffre au trésor sur l'épave pirate ou la vieille épave.
+- **Trèfle à quatre feuilles** : 15 % de ressources en moins pour l'objectif en cours.
+- **Compteur kilométrique portatif** : trois jours de déplacements à 1 % d'énergie.
+- **Cristaux luminescents** : la vraie recette (5 opales, 5 quartz, 5 lapis-lazuli pour 5 cristaux), avec le livre de minéralogie 4 ou
+  le cube philosophal.
+- **Changement** : la hache de bûcheron et la pioche de mineur s'usent en 10 jours, à partir de leur première utilisation.
+
+Estimé, faute de relevé : le contenu exact des coffres et les prix en boutique (toujours en points fictifs).
+
 ## v1.5.0
 
 - **Feu de camp** : avec un protège feu, allumez-le (30 bois) et entretenez-le (10 bois). Une torche donne 5 heures sans bois.

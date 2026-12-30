@@ -127,6 +127,9 @@ func WorldActionID(c *content.Content, retroID int) (string, bool) {
 
 // actionEnergy is the energy cost of act at now, after the event multipliers (rounded up, never negative).
 func actionEnergy(s *State, c *content.Content, cfg config.Config, act content.Action, now time.Time) int {
+	if act.Kind == "move" {
+		act.Energy = moveCost(s, act.Energy)
+	}
 	m := eventEnergyMult(s, c, cfg, now, act)
 	if m == 1 {
 		return act.Energy

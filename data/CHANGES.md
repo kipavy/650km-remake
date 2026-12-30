@@ -685,6 +685,18 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### Objets rares et usure des outils (version 1.6)
+
+- **Chariot vide** (`forum` 45440, 45560) : charge tout le campement (60 énergie) et le réinstalle ailleurs (60 énergie). Haka le
+  troque contre 10 000 points d'aventure.
+- **Clé magique** (`forum` 47769) : ouvre un coffre sur l'épave pirate ou la vieille épave. Trésors cités par l'annonce, chances `guess`.
+- **Trèfle à quatre feuilles** (`forum` 45440) : -15 % de ressources pour l'objectif en cours, une fois par niveau (`guess`).
+- **Compteur kilométrique portatif** (`forum` 45440) : déplacements à 1 % d'énergie pendant 3 jours.
+- **Cristaux luminescents** (`wiki`, `forum` 46899) : 5 opales, 5 quartz et 5 lapis-lazuli en donnent 5, avec le livre de minéralogie 4 ou
+  le **cube philosophal**. Remplace notre recette devinée.
+- **Hache de bûcheron et pioche de mineur** (`wiki`) : 10 jours, comptés à partir de la première utilisation (`guess`).
+- Prix en boutique (points fictifs) : `guess`.
+
 ### Feu de camp et élevages (version 1.5)
 
 - **Feu de camp** (`wiki`, `forum` 41550) : 30 bois pour l'allumer, 10 pour l'entretenir, protège feu obligatoire. Une torche

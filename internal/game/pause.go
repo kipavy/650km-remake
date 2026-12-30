@@ -77,6 +77,9 @@ func Unpause(s *State, cfg config.Config, now time.Time) error {
 		if s.FireUntil.After(s.PausedAt) {
 			s.FireUntil = s.FireUntil.Add(d)
 		}
+		for id, until := range s.Tools {
+			s.Tools[id] = until.Add(d)
+		}
 		for i := range s.Buffs {
 			s.Buffs[i].Until = s.Buffs[i].Until.Add(d)
 		}

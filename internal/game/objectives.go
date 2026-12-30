@@ -314,7 +314,7 @@ func craftables(s *State, c *content.Content) []string {
 // canMake reports whether Craft can make item from raw resources alone, building the intermediates on the way.
 func canMake(s *State, c *content.Content, item string, depth int) bool {
 	rec, ok := recipeOf(c, item)
-	if !ok || c.Items[item].Category == "camp" || !owns(s, rec.Book) || depth > maxIntermediateDepth {
+	if !ok || c.Items[item].Category == "camp" || !knows(s, rec) || depth > maxIntermediateDepth {
 		return false
 	}
 	return canMakeNeeds(s, c, rec, depth)

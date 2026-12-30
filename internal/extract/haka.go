@@ -132,6 +132,11 @@ func extractHaka(dir string, b *Bundle, log *Log) error {
 			return fmt.Errorf("extract: Haka quest offer %q not found in %s", qo.name, hakaPage)
 		}
 	}
+	// « Troquer 1 chariot vide en échange de 10 000 points d'aventure » (forum:45560), not in the wiki table.
+	if err := add(content.HakaOffer{Item: "chariot_vide", Qty: 1, Price: 10000, Image: images["chariot_vide"]}); err != nil {
+		return err
+	}
+	h.Offers[len(h.Offers)-1].Source = "forum"
 	log.Add("Pirogue de Haka", "%d offres communes et %d offres de quête ; retro_id d'action %d à %d (guess)", hakaCommonOffers, len(hakaQuestOffers),
 		content.HakaRetroIDMin, retroID-1)
 	log.Add("Pirogue de Haka", "non repris : offres en boîtes d'asticots (Haka menu, Haka burger, haka soda, haka frites) et cageot de citrouilles (« N'est plus disponible »)")

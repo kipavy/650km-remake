@@ -21,11 +21,16 @@ func Craftable(s *State, c *content.Content) []content.Recipe {
 		if c.Items[r.Item].Category == "camp" {
 			continue
 		}
-		if owns(s, r.Book) && recipeOpen(s, r) {
+		if knows(s, r) && recipeOpen(s, r) {
 			out = append(out, r)
 		}
 	}
 	return out
+}
+
+// knows reports whether the player owns the book of the recipe, or what replaces it.
+func knows(s *State, r content.Recipe) bool {
+	return owns(s, r.Book) || (r.Instead != "" && owns(s, r.Instead))
 }
 
 // recipeOpen reports whether the quests allow the recipe (Recipe.Quest, Recipe.UntilQuest).
@@ -66,7 +71,7 @@ func craft(s *State, c *content.Content, cfg config.Config, item string, n int, 
 	if c.Items[item].Category == "camp" {
 		return refuse("Cet élément se construit dans votre campement.")
 	}
-	if !owns(s, rec.Book) {
+	if !knows(s, rec) {
 		return refuse("Il vous manque le livre nécessaire.")
 	}
 	if !recipeOpen(s, rec) {
@@ -147,7 +152,7 @@ func makeUnits(s *State, c *content.Content, item string, units, depth int, p *c
 			if !ok || c.Items[id].Category == "camp" || depth >= maxIntermediateDepth {
 				return refuse(MissingResourcesMessage)
 			}
-			if !owns(s, sub.Book) {
+			if !knows(s, sub) {
 				return refuse("Il vous manque le livre nécessaire.")
 			}
 			if err := makeUnits(s, c, id, short, depth+1, p); err != nil {

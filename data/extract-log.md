@@ -338,7 +338,7 @@
 
 ## Pirogue de Haka
 
-- 24 offres communes et 3 offres de quête ; retro_id d'action 2000 à 2026 (guess)
+- 24 offres communes et 3 offres de quête ; retro_id d'action 2000 à 2027 (guess)
 - non repris : offres en boîtes d'asticots (Haka menu, Haka burger, haka soda, haka frites) et cageot de citrouilles (« N'est plus disponible »)
 
 ## Ruines

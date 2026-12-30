@@ -221,3 +221,11 @@ offers:
     retro_id: 2026
     retro_id_source: guess
     source: wiki
+  - id: haka_chariot_vide
+    item: chariot_vide
+    qty: 1
+    price: 10000
+    image: Chariot_vide.gif
+    retro_id: 2027
+    retro_id_source: guess
+    source: forum

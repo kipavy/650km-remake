@@ -90,6 +90,16 @@ func actions(dir string, log *Log) ([]content.Action, error) {
 // des plantes is listed to the owner of a livre d'herbologie only (guess: the retro never showed it to a player of level
 // 12 without one). Their message without a find is a guess, the one of the crash site.
 var searchActions = []content.Action{
+	// forum:45440, chariot vide: « -60 énergie » each.
+	{ID: "charger_le_chariot", Name: "Charger le chariot de TOUT votre campement", Image: "Chariot_vide.gif", Kind: "cart_load", Energy: 60, CampOnly: true,
+		Requires: "chariot_vide", Source: "forum"},
+	{ID: "vider_le_chariot", Name: "Vider le chariot et installer TOUT votre campement", Image: "Installer_son_campement.gif", Kind: "cart_unload", Energy: 60, Source: "forum"},
+	// forum:47769: both wrecks; Items are the « plus exceptionnel » treasures.
+	{ID: "ouvrir_le_coffre", Name: "Ouvrir le coffre", Image: "Coffre.gif", Kind: "chest", Energy: actionEnergy, Requires: "cle_magique",
+		Items: []string{"casque_de_legionnaire", "plastron_de_legionnaire", "ceinturon_de_legionnaire", "poignet_de_force_droit_de_legionnaire",
+			"poignet_de_force_gauche_de_legionnaire", "sandales_de_legionnaire", "glaive_de_legionnaire", "bouclier_de_legionnaire",
+			"capuche_en_peau_d_ours_blanc", "veste_en_peau_d_ours_blanc", "pantalon_en_peau_d_ours_blanc", "bottes_en_peau_d_ours_blanc",
+			"griffe_gauche_d_ours_blanc", "griffe_droite_d_ours_blanc", "hache_de_ceremonie", "epee_magnetique"}, Source: "forum"},
 	// The camp fire (Campement.wiki, forum:41550), without energy (guess: neither gives one).
 	{ID: "allumer_un_feu_de_camp", Name: "Allumer un feu de camp (-30 bois)", Image: "Allumer_un_feu_de_camp.gif", Kind: "fire", CampOnly: true,
 		Costs: map[string]int{"bois": 30}, Source: "wiki"},
@@ -336,6 +346,9 @@ var retroIDs = map[string]retroID{
 	"fouiller_les_lieux":              {21, "retro"},   // a#21, Ruine (Marae huna D-8)
 	"cueillir_des_plantes":            {1039, "guess"},
 	"chercher_de_l_argile":            {1040, "guess"},
+	"charger_le_chariot":              {1047, "guess"},
+	"vider_le_chariot":                {1048, "guess"},
+	"ouvrir_le_coffre":                {1049, "guess"},
 	"allumer_un_feu_de_camp":          {1042, "guess"},
 	"entretenir_le_feu_de_camp":       {1043, "guess"},
 	"pecher_des_poissons_d_elevage":   {1044, "guess"},

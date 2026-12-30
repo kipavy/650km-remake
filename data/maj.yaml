@@ -28,8 +28,8 @@ recipes:
   - {item: billes_de_plomb, book: livre_d_armes_6, needs: {plomb: 50, charbon_de_bois: 10}, count: 50, retro_id: 5900, retro_id_source: guess, source: retro}
   # « Avec de la poudre noire, elles deviennent des munitions pour le pistolet à silex » : livre et quantités guess
   - {item: munitions_pour_pistolet_a_silex, book: livre_d_armes_6, needs: {billes_de_plomb: 10, poudre_noire: 1}, count: 10, retro_id: 5907, retro_id_source: guess, source: guess}
-  # « Là encore, un livre t'ouvre la voie » : livre et ingrédients guess
-  - {item: cristaux_luminescents, book: livre_d_outillage_4, needs: {quartz: 10, opale: 5}, count: 1, retro_id: 5901, retro_id_source: guess, source: guess}
+  # « Là encore, un livre t'ouvre la voie » ; livre, ingrédients et lot de 5 : Matières premières.wiki ; le cube : forum 46899
+  - {item: cristaux_luminescents, book: livre_de_mineralogie_4, instead: cube_philosophal, needs: {lapis_lazuli: 5, opale: 5, quartz: 5}, count: 5, retro_id: 5901, retro_id_source: guess, source: wiki}
   # manuel 7 : retro ; « demande aussi moins de matériaux » : quantités guess (moitié de celles du wiki)
   - {item: outils_de_jardinage, book: manuel_de_survie_7, needs: {cordelette: 3, lame_en_fer: 1, pointe_en_fer: 3, tissu_de_polissage: 1}, count: 1, retro_id: 5161, retro_id_source: guess, source: guess}
   # « Tu ne peux en porter qu'une à la fois, et une fois le sanglier furieux abattu, la quête est terminée pour de bon »

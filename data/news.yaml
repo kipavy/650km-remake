@@ -1,4 +1,11 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 7
+  title: "Version 1.6 : on déménage !"
+  date: 30/12/2026
+  paragraphs:
+    - "Envie de changer d'air ? Le chariot vide emporte tout votre campement sur une autre case. Demandez à Haka, ou passez à la boutique."
+    - "Des coffres attendent sur les épaves : il ne manque que la clé magique. Le trèfle à quatre feuilles, le compteur kilométrique et le cube philosophal sont là aussi."
+    - "Attention, la hache de bûcheron et la pioche de mineur s'usent maintenant : dix jours à partir de leur première utilisation."
 - id: 6
   title: "Version 1.5 : au coin du feu"
   date: 30/12/2026

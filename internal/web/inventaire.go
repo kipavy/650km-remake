@@ -227,6 +227,12 @@ func (s *server) artefactEffects(u *content.ItemUse) []string {
 	if u.RepairClothes > 0 {
 		out = append(out, fmt.Sprintf("Solidité des vêtements portés : +%d (ne peut pas dépasser la solidité de base)", u.RepairClothes))
 	}
+	if u.MoveEnergy > 0 {
+		out = append(out, fmt.Sprintf("Déplacements : %d%% d'énergie", u.MoveEnergy)+during)
+	}
+	if u.Clover {
+		out = append(out, "Ressources de votre objectif en cours : -15%")
+	}
 	if u.FireHours > 0 {
 		out = append(out, fmt.Sprintf("Feu de camp : +%d heures, sans bois", u.FireHours))
 	}
@@ -244,6 +250,9 @@ func (s *server) buffEffects(b game.Buff) []string {
 	}
 	for _, id := range sortedIDs(b.Boost) {
 		out = append(out, fmt.Sprintf("%s : +%d points", s.content.Aptitudes[id].Name, b.Boost[id]))
+	}
+	if b.MoveEnergy > 0 {
+		out = append(out, fmt.Sprintf("Déplacements : %d%% d'énergie", b.MoveEnergy))
 	}
 	if v := vitalEffects(b.VitalAction); v != "" {
 		out = append(out, v+" sur chaque action")
@@ -290,6 +299,13 @@ func (s *server) itemDesc(st *game.State, it content.Item, slot string) []string
 	}
 	if left, total, ok := s.solidity(st, it.ID); ok {
 		out = append(out, fmt.Sprintf("Solidité : %d / %d", left, total))
+	}
+	if it.ToolDays > 0 {
+		if left := game.ToolDaysLeft(st, it.ID, s.now()); left > 0 {
+			out = append(out, fmt.Sprintf("Encore %d jour(s) d'usage", left))
+		} else {
+			out = append(out, fmt.Sprintf("Durée : %d jours à partir de la première utilisation", it.ToolDays))
+		}
 	}
 	if slot != "" {
 		out = append(out, "Équipé : "+slotLabel(slot))

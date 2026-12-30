@@ -3,6 +3,7 @@ package game
 import (
 	"errors"
 	"fmt"
+	"maps"
 	"slices"
 	"sort"
 	"strings"
@@ -65,6 +66,7 @@ func clone(s State) State {
 	out.Disease = cloneDisease(s.Disease)
 	out.Kills = cloneMap(s.Kills)
 	out.Wear = cloneMap(s.Wear)
+	out.Tools = maps.Clone(s.Tools)
 	out.BookCells = cloneMap(s.BookCells)
 	out.Islands = slices.Clone(s.Islands)
 	out.Objectives = slices.Clone(s.Objectives)
@@ -166,6 +168,9 @@ func cellActions(s *State, c *content.Content) []content.Action {
 			}
 		}
 	}
+	if a, ok := c.Actions[unloadCartID]; ok && s.CartLoaded {
+		add(a)
+	}
 	if camp {
 		var ids []string
 		for id, a := range c.Actions {
@@ -202,7 +207,11 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 		switch a.Kind {
 		case "camp_install":
 			t, _ := playerTerrain(s, c, s.Pos)
-			if s.Camp != nil || !t.CampAllowed {
+			if s.Camp != nil || s.CartLoaded || !t.CampAllowed {
+				continue
+			}
+		case "cart_unload":
+			if t, _ := playerTerrain(s, c, s.Pos); !t.CampAllowed {
 				continue
 			}
 		case "nap":
@@ -435,6 +444,10 @@ func doCellAction(s *State, c *content.Content, cfg config.Config, r RNG, in Inp
 	if err := performCellAction(s, c, cfg, r, act, in, now, res); err != nil {
 		return err
 	}
+	useTool(s, c, cfg, act.Requires, now)
+	if act.Tool != "" && act.Tool != act.Requires {
+		useTool(s, c, cfg, act.Tool, now)
+	}
 	rollDisease(s, c, cfg, r, act, risk, now, res)
 	return nil
 }
@@ -465,6 +478,12 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 			return nil
 		}
 		res.Messages = append(res.Messages, act.Message)
+	case "cart_load":
+		return loadCart(s, act, res)
+	case "cart_unload":
+		return unloadCart(s, c, act, res)
+	case "chest":
+		return openChest(s, c, cfg, r, act, res)
 	case "fire", "fire_feed":
 		return doFire(s, c, cfg, act, now, res)
 	case "camp_harvest":
@@ -495,6 +514,9 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		t, _ := playerTerrain(s, c, s.Pos)
 		if s.Camp != nil {
 			return refuse("Vous avez déjà un campement.")
+		}
+		if s.CartLoaded {
+			return refuse("Votre campement est dans le chariot : videz-le ici.")
 		}
 		if !t.CampAllowed {
 			return refuse("Impossible d'installer un campement ici.")

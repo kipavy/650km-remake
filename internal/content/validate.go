@@ -9,7 +9,7 @@ import (
 var (
 	validSources    = map[string]bool{"retro": true, "wiki": true, "forum": true, "guess": true}
 	validVitals     = map[Vital]bool{Faim: true, Soif: true, Hygiene: true, Sante: true, Energie: true}
-	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true, "trap_place": true, "trap_collect": true, "fish": true, "search": true, "make": true, "fire": true, "fire_feed": true, "camp_harvest": true}
+	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true, "trap_place": true, "trap_collect": true, "fish": true, "search": true, "make": true, "fire": true, "fire_feed": true, "camp_harvest": true, "cart_load": true, "cart_unload": true, "chest": true}
 	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true, "quete": true}
 	// validSubcategory lists the sub-menus of the retro inventory pages (artefacts.html, bidouilles.html, equipement.html)
 	// by item category; the other categories have none. Resources have a category of their own (validResourceCategory).
@@ -431,6 +431,9 @@ func (c *Content) Validate() error {
 			} else if b.Category != "book" {
 				v.add("recipes.yaml", r.Item, "%q is not a book", r.Book)
 			}
+		}
+		if r.Instead != "" && !v.isItem(r.Instead) {
+			v.add("recipes.yaml", r.Item, "unknown item %q", r.Instead)
 		}
 		for _, k := range sortedKeys(r.Needs) {
 			if !v.isResource(k) && !v.isItem(k) {

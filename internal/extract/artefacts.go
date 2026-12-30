@@ -76,7 +76,13 @@ func helpArtefacts() map[string]helpArtefact {
 		"statue_grecque":      {"Statue grecque", "Statue_grecque.gif", "ressource", "Une statue en pierre de taille humaine.", box(map[string]int{"pierre": 500})},
 		"vieille_couverture":  {"Vieille couverture", "Vieille_couverture.gif", "ressource", "Une vieille couverture qui gratte.", box(map[string]int{"tissu": 200})}, // wiki, later than the 100 of the help
 		"sac_de_plantes":      {"Sac de plantes", "Sac_de_plantes.gif", "ressource", "Un sac rempli de plantes différentes.", box(plants)},
-		"secateur":            {"Sécateur", "Sécateur.gif", "ressource", "Ce sécateur vous permet de récupérer plus de plantes.", content.ItemUse{}}, // gather filled with every plant
+		// Artefacts spéciaux.wiki
+		"chariot_vide":                   {"Chariot vide", "Chariot_vide.gif", "speciaux", "Un chariot vide, bien solide, profilé pour le charger à mort !", content.ItemUse{}},
+		"cle_magique":                    {"Clé magique", "Clé_magique.gif", "speciaux", "Une clé étrange... Elle doit servir à ouvrir quelque chose, quelque chose de précieux...", content.ItemUse{}},
+		"cube_philosophal":               {"Cube philosophal", "Cube_philosophal.gif", "speciaux", "Ce cube étrange vous permet de transformer 5 unités d'opale, quartz et lapis-lazuli en 5 cristaux luminescents !", content.ItemUse{}},
+		"trefle_a_quatre_feuilles":       {"Trèfle à quatre feuilles", "Trèfle_à_quatre_feuilles.gif", "speciaux", "Réduit la quantité d'objets nécessaires pour votre objectif en cours de 15% !", content.ItemUse{Clover: true}},
+		"compteur_kilometrique_portatif": {"Compteur kilométrique portatif", "Compteur_kilométrique_portatif.gif", "speciaux", "Ce compteur kilométrique portatif optimise vos déplacements ! Ils ne coûtent qu'1% d'énergie.", content.ItemUse{MoveEnergy: 1, DurationHours: days3}},
+		"secateur":                       {"Sécateur", "Sécateur.gif", "ressource", "Ce sécateur vous permet de récupérer plus de plantes.", content.ItemUse{}}, // gather filled with every plant
 	}
 }
 
@@ -113,8 +119,11 @@ func addHelpArtefacts(items map[string]content.Item, res []content.Resource) {
 			}
 			u = gatherBonus(days3, 0.25, plants...)
 		}
-		items[id] = content.Item{ID: id, Name: a.name, Image: a.image, Category: artefact, Subcategory: a.sub,
-			Description: a.desc, Use: &u, Source: "forum"}
+		it := content.Item{ID: id, Name: a.name, Image: a.image, Category: artefact, Subcategory: a.sub, Description: a.desc, Use: &u, Source: "forum"}
+		if id == "chariot_vide" || id == "cle_magique" || id == "cube_philosophal" { // owned, not used by themselves
+			it.Use = nil
+		}
+		items[id] = it
 	}
 }
 
@@ -133,6 +142,9 @@ func finishArtefacts(items map[string]content.Item) {
 	}
 	for _, id := range resourceArtefacts {
 		set(id, func(it *content.Item) { it.Category, it.Subcategory = artefact, "ressource" })
+	}
+	for _, id := range []string{"hache_de_bucheron", "pioche_de_mineur"} { // wiki: « Durée: 10 jours »
+		set(id, func(it *content.Item) { it.ToolDays = 10 })
 	}
 	// « plaque en tôle » and its own icon: retro (news of 2026-12, fabrication.html of 2026-12-30)
 	set("plaque_de_tole", func(it *content.Item) { it.Name, it.Image = "Plaque en tôle", "Plaque_en_tôle.gif" })

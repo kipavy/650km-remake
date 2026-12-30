@@ -74,6 +74,15 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 			return refuse("Cette aptitude ne peut pas dépasser %d.", a.Max)
 		}
 	}
+	if u.Clover {
+		if n > 1 {
+			return refuse("Un seul exemplaire à la fois.")
+		}
+		if err := useClover(s, c); err != nil {
+			return err
+		}
+		res.Messages = append(res.Messages, "Il vous faut 15 % de ressources en moins pour votre objectif en cours.")
+	}
 	if u.FireHours > 0 {
 		switch {
 		case n > 1:
@@ -129,7 +138,7 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 			mult = 1
 		}
 		g := cloneMap(u.Gather)
-		s.Buffs = append(s.Buffs, Buff{Item: item, Gather: g, Boost: u.Boost, VitalAction: u.VitalAction, Night: u.Night, Until: now.Add(time.Duration(float64(u.DurationHours) * float64(time.Hour) / mult))})
+		s.Buffs = append(s.Buffs, Buff{Item: item, Gather: g, Boost: u.Boost, VitalAction: u.VitalAction, Night: u.Night, MoveEnergy: u.MoveEnergy, Until: now.Add(time.Duration(float64(u.DurationHours) * float64(time.Hour) / mult))})
 		res.Messages = append(res.Messages, "Son effet est actif.")
 	}
 	return nil

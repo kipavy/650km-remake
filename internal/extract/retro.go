@@ -224,6 +224,9 @@ func applyRetroTerrains(ts []content.Terrain, log *Log) {
 			kept = appendUnique(kept, a)
 			log.Add("Valeurs observées (retro)", "%s : %s ajoutée (%s)", t.ID, a, retroPlaceNotes[t.ID])
 		}
+		if t.ID == "epave_pirate" || t.ID == "vieille_epave" {
+			kept = append(kept, "ouvrir_le_coffre") // forum:47769
+		}
 		ts[i].Actions = kept
 		if kept == nil {
 			ts[i].Actions = []string{}

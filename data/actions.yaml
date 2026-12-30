@@ -146,6 +146,21 @@
   min: 1
   max: 10
   source: retro
+- id: charger_le_chariot
+  name: Charger le chariot de TOUT votre campement
+  retro_id: 1047
+  retro_id_source: guess
+  image: Chariot_vide.gif
+  kind: cart_load
+  energy: 60
+  yields: ""
+  quantity: ""
+  requires: chariot_vide
+  camp_only: true
+  vital: ""
+  min: 0
+  max: 0
+  source: forum
 - id: chasse_avec_le_petit_dino
   name: Chasse avec le petit dino
   retro_id: 1046
@@ -513,6 +528,38 @@
   min: 0
   max: 0
   source: retro
+- id: ouvrir_le_coffre
+  name: Ouvrir le coffre
+  retro_id: 1049
+  retro_id_source: guess
+  image: Coffre.gif
+  kind: chest
+  energy: 5
+  yields: ""
+  quantity: ""
+  requires: cle_magique
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  items:
+    - casque_de_legionnaire
+    - plastron_de_legionnaire
+    - ceinturon_de_legionnaire
+    - poignet_de_force_droit_de_legionnaire
+    - poignet_de_force_gauche_de_legionnaire
+    - sandales_de_legionnaire
+    - glaive_de_legionnaire
+    - bouclier_de_legionnaire
+    - capuche_en_peau_d_ours_blanc
+    - veste_en_peau_d_ours_blanc
+    - pantalon_en_peau_d_ours_blanc
+    - bottes_en_peau_d_ours_blanc
+    - griffe_gauche_d_ours_blanc
+    - griffe_droite_d_ours_blanc
+    - hache_de_ceremonie
+    - epee_magnetique
+  source: forum
 - id: pecher
   name: Pêcher
   retro_id: 7
@@ -1114,6 +1161,21 @@
     - panier_de_crabes
     - panier_a_huitres
   source: wiki
+- id: vider_le_chariot
+  name: Vider le chariot et installer TOUT votre campement
+  retro_id: 1048
+  retro_id_source: guess
+  image: Installer_son_campement.gif
+  kind: cart_unload
+  energy: 60
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: false
+  vital: ""
+  min: 0
+  max: 0
+  source: forum
 - id: manger_de_la_neige
   name: Manger de la neige
   retro_id: 5001

@@ -26,13 +26,13 @@ func TestHakaCatalogExtracted(t *testing.T) {
 			t.Errorf("%s: retro id %d (%s)", o.ID, o.RetroID, o.RetroIDSource)
 		}
 		retro[o.RetroID] = true
-		if o.Source != "wiki" || o.Image == "" || o.ID != "haka_"+o.Item || o.Qty < 1 {
+		if (o.Source != "wiki" && o.Item != "chariot_vide") || o.Image == "" || o.ID != "haka_"+o.Item || o.Qty < 1 {
 			t.Errorf("offer %+v", o)
 		}
 	}
 	// The table « Objets communs » of Pirogue de Haka.wiki has 24 rows (the plan counted 23).
-	if common != 24 {
-		t.Errorf("%d common offers, want 24", common)
+	if common != 25 { // and the chariot vide of forum:45560
+		t.Errorf("%d common offers, want 25", common)
 	}
 	for _, want := range []struct {
 		item       string
