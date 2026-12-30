@@ -15,7 +15,7 @@ steps:
     action:
       name: Trouver l'origine des piaillements
       image: Piaillements.gif
-      retro_id: 4047
+      retro_id: 4066
       retro_id_source: guess
     energy: 5
     gives:
@@ -28,7 +28,7 @@ steps:
     action:
       name: Construire un nid douillet (-50 bois, -50 feuilles)
       image: 34907167.gif
-      retro_id: 4048
+      retro_id: 4067
       retro_id_source: guess
     consumes:
       bois: 50
@@ -44,7 +44,7 @@ steps:
     action:
       name: Faire une offrande au printemps
       image: 86715964.gif
-      retro_id: 4049
+      retro_id: 4068
       retro_id_source: guess
     needs:
       nid_douillet: 1

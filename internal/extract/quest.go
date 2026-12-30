@@ -112,6 +112,7 @@ func questItems(dir string, log *Log) ([]content.Item, []content.Recipe, error) 
 			items = append(items, it)
 		}
 	}
+	items = append(items, templeItems...)
 	return items, recipes, nil
 }
 

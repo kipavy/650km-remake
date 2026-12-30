@@ -50,8 +50,8 @@ Désaccords carte / wiki (la carte l'emporte) :
   (C8) sont bien sur la carte.
 - **Melanah** : la carte correspond exactement au tableau de Melanah.wiki.
 - **Namoha** : la carte montre un Marais en E3, où `Terrains.wiki` place le Temple des devs
-  (lieu sans doute ajouté après la carte) ; marais 19 contre 18 sur Namoha.wiki. Le temple
-  est gardé dans `special` (E3) au-dessus du marais.
+  (lieu sans doute ajouté après la carte). Depuis la version 1.13, le temple l'emporte : la grille
+  a alors 18 marais, comme Namoha.wiki.
 - **Lieux posés sur un terrain** : la Capitale et Les six frères « ne remplacent pas le
   terrain d'origine » (Terrains.wiki) ; ils ne sont pas dessinés sur les cartes et vont
   seulement dans `special`, aux coordonnées de `Terrains.wiki`. À Namoha, Vince est sur la
@@ -418,10 +418,10 @@ Les valeurs de config (coma, énergie) sont dans `config.example.yaml` et `inter
 - **Plans** (`wiki`) : les 5 plans (`internal/extract/ruins/<île>.txt`) sont relevés dans le dessin vectoriel des PDF du wiki (`Plan_des_ruines_*.pdf`, même dessin que les PNG, « coordonnées exactes du flux XML ») : cases, catégories, salles invariables et sorties G/C/D (position de la flèche sur le bord haut de la case). Contrôle croisé : tous les chemins des pages `Ruines de <Île>.wiki` mènent à la salle annoncée (`TestRuinPathsMatchWiki`), sauf ceux qu'Inaho marque « n'est plus valable ».
 - **Raccourcis** : les cases grises (Shaolan F1, F7, G6, G9, H5…) se traversent sans compter de déplacement : les chemins du wiki ne les comptent pas.
 - **Karaho F3** (salle des dés) : seule case sans étiquette, déduite comme la seule coordonnée absente des 81 (`wiki`, déduction). **Inaho** : un raccourci sans coordonnée (« ?? ») est noté comme une sortie directe.
-- **Salles** (`wiki`) : extraites de `Salles des ruines.wiki` (actions, icônes, coûts, issues). Les issues qui nomment un objet absent de notre contenu (pierre d'affûtage, bouteille d'alcool, livres de l'armoire…), l'usure de l'équipement, la destruction d'une arme ou les objets « quelconques » ne sont pas modélisés : ils sont ignorés et listés dans `extract-log.md`. Une action dont aucune issue n'est lisible n'est pas reprise.
+- **Salles** (`wiki`) : extraites de `Salles des ruines.wiki` (actions, icônes, coûts, issues). Les issues qui nomment un objet absent de notre contenu (pierre d'affûtage, bouteille d'alcool, livres de l'armoire…), la destruction d'une arme ou les objets « quelconques » ne sont pas modélisés : ils sont ignorés et listés dans `extract-log.md`. Une action dont aucune issue n'est lisible n'est pas reprise.
 - **Probabilités des issues** (`guess`) : uniformes ; le champ `weight` d'une issue permet de les régler. Le nom d'action « Explorer la salle » (`guess`) est donné aux salles dont le wiki ne nomme pas l'action.
 - **Salles invariables sans action** : aucune depuis la version 1.9 (l'homme en noir et les papillons). La porte bleue (`wiki`) demande les deux rubis et ouvre alors les sorties de sa case ; sans eux, la case est un cul-de-sac.
-- **Temple des devs** (Namoha) : reporté, son plan (`Plan_du_temple_des_dévotions_complet.jpg`) n'a pas de coordonnées.
+- **Temple des devs** (Namoha) : repris dans la version 1.13.
 - `retro_id` des actions de salle : `guess`, de 3000 à 3999, dans l'ordre de la page du wiki.
 
 #### Moteur des ruines (Task 5)
@@ -684,6 +684,20 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
 - **Toujours absents** : cadeau de la Saint Valentin, castor, souvenir du printemps, poisson d'avril, Haka menu, trèfle à quatre
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
+
+### Le Temple des devs (version 1.13)
+
+- **Plan** (`wiki`) : relevé sur `Plan_du_temple_des_dévotions_complet.jpg` (`internal/extract/ruins/namoha.txt`). Les flèches colorées qui se
+  partagent mènent à l'une ou l'autre case, au hasard à chaque passage ; F4, absente du dessin, est au centre de E7 : `guess`.
+- **Salles** (`wiki`, `Salle du Temple des devs.wiki`) : 33 salles, leurs coûts, récompenses et sanctions, l'énigme dont la réponse est dans le
+  code source de la page, la fontaine et ses niveaux. Les appâts nommés dans les barbecues n'existent pas dans nos objets : ignorés.
+- **Entrée** (`wiki`) : 30 % d'énergie, tous les jours, 20 % rendus à la pancarte. La boue était retirée par tous les joueurs ensemble ;
+  ici chacun dégage son entrée, 200 kilos, 10 % d'énergie pour 10 à 30 kilos : `guess`.
+- **Méchant loup-garou** (`wiki`) : la quête entière. Une chance sur deux au dernier combat et quête faite une seule fois : `guess`. Le wiki annonce
+  185 points de développement, ses étapes en donnent 156 : ce sont les étapes qui comptent.
+- **Les chicots à Toutou** (`wiki`) : le dentier humide se fabrique ; son effet n'est écrit nulle part.
+- **Usure de l'équipement** : les sanctions « -N points de solidité à tout l'équipement » des ruines des cinq autres îles sont maintenant
+  appliquées, ainsi que quelques noms d'objets mal lus (bouteille d'alcool, marteaux, peaux argentées).
 
 ### Halloween et le chasseur (version 1.12)
 

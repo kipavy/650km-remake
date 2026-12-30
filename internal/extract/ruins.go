@@ -8,6 +8,7 @@ import (
 	"fmt"
 	"reflect"
 	"regexp"
+	"slices"
 	"sort"
 	"strconv"
 	"strings"
@@ -74,7 +75,7 @@ func extractRuins(dir string, b *Bundle, log *Log) error {
 	if b.Files == nil {
 		b.Files = map[string]any{}
 	}
-	for _, is := range RuinIslands {
+	for _, is := range append(slices.Clone(RuinIslands), templeIsland) {
 		p, err := ruinPlan(is)
 		if err != nil {
 			return err
@@ -85,7 +86,13 @@ func extractRuins(dir string, b *Bundle, log *Log) error {
 	if err != nil {
 		return err
 	}
-	rooms := parseRuinRooms(src, newRuinResolver(b), log)
+	res := newRuinResolver(b)
+	rooms := parseRuinRooms(src, res, log)
+	temple, err := extractTemple(dir, res, log)
+	if err != nil {
+		return err
+	}
+	rooms = append(rooms, temple...)
 	out, err := ruinCatalogue(rooms, log)
 	if err != nil {
 		return err
@@ -109,7 +116,7 @@ func extractRuins(dir string, b *Bundle, log *Log) error {
 	return nil
 }
 
-var ruinLineRe = regexp.MustCompile(`^([A-I][1-9]) ([a-z0-9_]+) G=([A-I][1-9]|-) C=([A-I][1-9]|-) D=([A-I][1-9]|-)$`)
+var ruinLineRe = regexp.MustCompile(`^([A-I][1-9]) ([a-z0-9_]+) G=([A-I][1-9](?:/[A-I][1-9])?|-) C=([A-I][1-9](?:/[A-I][1-9])?|-) D=([A-I][1-9](?:/[A-I][1-9])?|-)$`)
 
 // ruinPlan reads ruins/<island>.txt: 81 lines "A1 bisounours G=- C=A2 D=-", '#' starts a comment.
 func ruinPlan(island string) (content.RuinPlan, error) {
@@ -139,7 +146,16 @@ func ruinPlan(island string) (content.RuinPlan, error) {
 			}
 			return s
 		}
-		p.Cells = append(p.Cells, content.RuinCell{Cell: m[1], Kind: m[2], G: dash(m[3]), C: dash(m[4]), D: dash(m[5])})
+		var or map[string]string
+		for i, d := range content.RuinExits {
+			if a, b, two := strings.Cut(m[3+i], "/"); two { // « D1/B7 »
+				if or == nil {
+					or = map[string]string{}
+				}
+				m[3+i], or[d] = a, b
+			}
+		}
+		p.Cells = append(p.Cells, content.RuinCell{Cell: m[1], Kind: m[2], G: dash(m[3]), C: dash(m[4]), D: dash(m[5]), Or: or})
 	}
 	if len(p.Cells) != 81 {
 		return p, fmt.Errorf("ruins/%s.txt: %d cells, want 81", island, len(p.Cells))
@@ -190,6 +206,12 @@ func ruinCatalogue(rooms []ruinRoom, log *Log) (map[string]any, error) {
 			fixed[kind][is] = rooms[i].ID
 		}
 	}
+	for i := range rooms { // the fixed rooms of the temple: their id is the kind of their cell
+		if strings.HasPrefix(rooms[i].heading, "temple:") && (rooms[i].Category == "" || rooms[i].ID == "temple_tomates") {
+			fixed[rooms[i].ID] = map[string]string{"": rooms[i].ID}
+			fixedRoom[i] = true
+		}
+	}
 	var out []content.RuinRoom
 	seen := map[string]bool{}
 	next := ruinRetroIDMin
@@ -231,7 +253,7 @@ func ruinCatalogue(rooms []ruinRoom, log *Log) (map[string]any, error) {
 	if next > 4000 {
 		return nil, fmt.Errorf("ruins: %d room actions overflow the 3000-3999 retro ids", next-ruinRetroIDMin)
 	}
-	return map[string]any{"categories": ruinCategories, "fixed": fixed, "rooms": out}, nil
+	return map[string]any{"categories": append(slices.Clone(ruinCategories), templeCategories...), "fixed": fixed, "rooms": out}, nil
 }
 
 var (
@@ -490,6 +512,10 @@ func newRuinResolver(b *Bundle) *ruinResolver {
 			r.etNames = append(r.etNames, n)
 		}
 	}
+	for name, id := range map[string]string{"bouteille d'alcool": "alcool", "armure du légionnaire": "plastron_de_legionnaire", "bouteille de terre cuite": "bouteille_en_terre_cuite", "plaque en cuivre": "plaque_de_cuivre", "huile de soins fort": "huile_de_soins_forte",
+		"sabre de pirate": "sabre_pirate"} { // other names of the pages
+		r.things[nameKey(name)] = id
+	}
 	sort.Strings(r.etNames)
 	for _, d := range b.Diseases {
 		r.diseases[nameKey(d.Name)] = d.ID
@@ -508,6 +534,8 @@ func nameKey(name string) string {
 		switch {
 		case w == "" || w == "l" || w == "d":
 			continue
+		case strings.HasSuffix(w, "eaux"): // marteaux, peaux, sureaux
+			w = strings.TrimSuffix(w, "x")
 		case strings.HasSuffix(w, "aux") && len(w) > 4:
 			w = strings.TrimSuffix(w, "aux") + "al"
 		case len(w) > 2 && (strings.HasSuffix(w, "s") || strings.HasSuffix(w, "x")) && !strings.HasSuffix(w, "ss"):
@@ -567,6 +595,7 @@ var (
 	issueFightRe  = regexp.MustCompile(`(?i)^combat(?:tre)?\s+(?:contre\s+)?(?:un |une |le |la )?(.+)$`)
 	issueDiceRe   = regexp.MustCompile(`^Si vous faites \d+\s*:\s*`)
 	issueArticle  = regexp.MustCompile(`^(?:(?:une|un|le|la)\s+|l')`)
+	issueWearRe   = regexp.MustCompile(`^-\s*(\d+)(?:\s*à\s*-?(\d+))?\s+points?\s+de\s+solidité\s+à\s+tou`)
 	issueDuration = regexp.MustCompile(`\s+pendant\s+\d+\s*heures?.*$`) // « Venin pendant 10 heures (31/03/17) »
 )
 
@@ -667,6 +696,11 @@ func splitParts(s string) []string {
 func (r *ruinResolver) effect(o *content.RuinOutcome, part string) bool {
 	low := strings.ToLower(part)
 	switch {
+	case issueWearRe.MatchString(low): // « -2 à -5 points de solidité à tout l'équipement »: the middle
+		m := issueWearRe.FindStringSubmatch(low)
+		lo := atoi(m[1])
+		o.WearAll = (lo + max(lo, atoi(m[2]))) / 2
+		return true
 	case strings.HasPrefix(low, "rien"):
 		return true
 	case strings.Contains(low, "sortie") && strings.Contains(low, "ruine"):

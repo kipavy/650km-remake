@@ -10,7 +10,7 @@ steps:
     action:
       name: Combattre PhilouZ
       image: PhilouZ.gif
-      retro_id: 4050
+      retro_id: 4069
       retro_id_source: guess
     energy: 10
     boss: philouz

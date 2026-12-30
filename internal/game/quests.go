@@ -172,7 +172,11 @@ func questWhere(s *State, c *content.Content, w content.QuestWhere) bool {
 }
 
 // questReopened reports whether a step already passed offers its action again (QuestStep.Reopen).
-func questReopened(s *State, st content.QuestStep) bool {
+func questReopened(s *State, q content.Quest, i int, st content.QuestStep) bool {
+	if len(st.Again) > 0 {
+		last := slices.IndexFunc(q.Steps, func(o content.QuestStep) bool { return o.ID == st.AgainUntil })
+		return st.Reopen && i <= last && !ownsAll(s, st.Again)
+	}
 	return st.Reopen && !ownsAll(s, st.RepeatUntil)
 }
 
@@ -186,7 +190,7 @@ func questActions(s *State, c *content.Content, cfg config.Config, now time.Time
 			continue
 		}
 		for j, st := range q.Steps[:i+1] {
-			if j != i && !questReopened(s, st) {
+			if j != i && !questReopened(s, q, i, st) {
 				continue
 			}
 			if st.Find || !questWhere(s, c, st.Where) {
@@ -226,8 +230,15 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 	}
 	st := q.Steps[ref.Step]
 	reopened := ref.Step < i
-	if (reopened && !questReopened(s, st)) || !questWhere(s, c, st.Where) || st.Find {
+	if (reopened && !questReopened(s, q, i, st)) || !questWhere(s, c, st.Where) || st.Find {
 		return refuse("Cette action n'est pas possible ici.")
+	}
+	if reopened && len(st.Again) > 0 {
+		res.Messages = append(res.Messages, st.AgainText)
+		for _, id := range sortedIDs(st.Again) {
+			giveFound(s, c, res, id, st.Again[id])
+		}
+		return nil
 	}
 	p := questProgress(s, q)
 	today := gameDay(cfg, now)
@@ -261,7 +272,15 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 	}
 	for _, id := range st.Equipped {
 		if !questEquipped(s, id) {
+			if st.Refusal != "" {
+				return refuse("%s", st.Refusal)
+			}
 			return refuse("Vous devez être équipé : %s.", Name(c, id))
+		}
+	}
+	for v, n := range st.MinVitals {
+		if s.Vitals[v] < n {
+			return refuse("%s", st.Refusal)
 		}
 	}
 	for _, id := range sortedIDs(st.Needs) {
@@ -278,6 +297,9 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 	s.Vitals[content.Energie] -= act.Energy // st.Energy after the event multipliers (4a)
 	if st.Boss != "" && !questFight(s, c, cfg, r, st, &p, now, res) {
 		setQuest(s, q.ID, p)
+		return nil
+	}
+	if st.Duel > 0 && !duel(s, c, r, st, res) {
 		return nil
 	}
 	for _, id := range sortedIDs(cost) {
@@ -311,7 +333,7 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 		}
 		applyRuinOutcome(s, c, cfg, r, o, now, res)
 	}
-	if s.Ruin != nil { // the room is done, and its gate opens (salle du lâcher de papillons)
+	if s.Ruin != nil && (s.Ruin.Island != templeIsland || st.Vanish) { // the room is done, and its gate opens (salle du lâcher de papillons)
 		if s.Ruin.Done == nil {
 			s.Ruin.Done = map[string]bool{}
 		}
@@ -323,6 +345,12 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 	}
 	for v, d := range st.Vitals {
 		addVital(s, v, d)
+	}
+	for v, n := range st.SetVitals {
+		s.Vitals[v] = min(s.Vitals[v], n)
+	}
+	if s.Ruin != nil {
+		res.Reload = true // the next step may be in the same room
 	}
 	if s.Vitals[content.Sante] == 0 && !s.InComa {
 		enterComa(s, cfg, now)

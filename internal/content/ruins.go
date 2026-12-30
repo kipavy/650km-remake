@@ -45,6 +45,8 @@ type RuinCell struct {
 	G    string `yaml:"g,omitempty"`
 	C    string `yaml:"c,omitempty"`
 	D    string `yaml:"d,omitempty"`
+	// Or maps an exit to the other cell it may lead to (the shared arrows of the plan of the temple).
+	Or map[string]string `yaml:"or,omitempty"`
 }
 
 // Exit returns the cell behind exit dir (G, C or D), "" when there is none.
@@ -119,10 +121,16 @@ type RuinAction struct {
 	Opens string `yaml:"opens,omitempty"`
 	In    string `yaml:"in,omitempty"`
 	// Note is a note of the ocarina (J, V, R, B): offered to its owner; the outcomes are those of a wrong note.
-	Note    string   `yaml:"note,omitempty"`
-	Islands []string `yaml:"islands,omitempty"`
-	Source  string   `yaml:"source"`
-	Room    string   `yaml:"-"`
+	Note string `yaml:"note,omitempty"`
+	// Repeat: the action can be done again in the same game. Lacking replaces the refusal when Consumes cannot be paid.
+	Repeat  bool         `yaml:"repeat,omitempty"`
+	Lacking *RuinOutcome `yaml:"lacking,omitempty"`
+	// Riddle: one of these items, another at each game, must be worn. Fountain takes the development points.
+	Riddle   []string `yaml:"riddle,omitempty"`
+	Fountain bool     `yaml:"fountain,omitempty"`
+	Islands  []string `yaml:"islands,omitempty"`
+	Source   string   `yaml:"source"`
+	Room     string   `yaml:"-"`
 }
 
 // RuinOutcome is one possible issue of a room action. Give and GiveMax are a quantity range (GiveMax absent: exact).
@@ -132,10 +140,13 @@ type RuinOutcome struct {
 	// Lose is taken from the player, down to nothing left.
 	Lose map[string]int `yaml:"lose,omitempty"`
 	// Worn: this outcome, and no other, for the player who wears all of it. WearAll is the solidity all the equipment loses.
-	Worn    []string      `yaml:"worn,omitempty"`
-	WearAll int           `yaml:"wear_all,omitempty"`
-	Vitals  map[Vital]int `yaml:"vitals,omitempty"`
-	Disease string        `yaml:"disease,omitempty"`
+	Worn    []string `yaml:"worn,omitempty"`
+	WearAll int      `yaml:"wear_all,omitempty"`
+	// LoseSlot takes the item worn there; Strip takes off all the clothes, kept in the bag.
+	LoseSlot string        `yaml:"lose_slot,omitempty"`
+	Strip    bool          `yaml:"strip,omitempty"`
+	Vitals   map[Vital]int `yaml:"vitals,omitempty"`
+	Disease  string        `yaml:"disease,omitempty"`
 	// Fight is an animal id, or "*" for an animal of the ruine terrain.
 	Fight  string `yaml:"fight,omitempty"`
 	AP     int    `yaml:"ap,omitempty"`
@@ -308,6 +319,11 @@ func (v *validator) validateRuins() {
 				v.add(f, cell.Cell, "unknown kind %q", cell.Kind)
 			}
 			for _, d := range RuinExits {
+				if to := cell.Or[d]; to != "" {
+					if _, ok := p.Cell(to); !ok || cell.Exit(d) == "" {
+						v.add(f, cell.Cell, "other exit %s to %s", d, to)
+					}
+				}
 				if to := cell.Exit(d); to != "" {
 					if _, ok := p.Cell(to); !ok {
 						v.add(f, cell.Cell, "exit %s to unknown cell %s", d, to)
@@ -344,6 +360,12 @@ func (v *validator) ruinAction(file string, a RuinAction) {
 		if _, ok := v.c.Islands[is]; !ok {
 			v.add(file, a.ID, "unknown island %q", is)
 		}
+	}
+	for _, id := range a.Riddle {
+		v.thing(file, a.ID, id)
+	}
+	if a.Lacking != nil {
+		v.outcomes(file, a.ID, []RuinOutcome{*a.Lacking})
 	}
 	v.outcomes(file, a.ID, a.Outcomes)
 }

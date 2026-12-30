@@ -101,6 +101,10 @@ func island(dir, name string, sheets []terrainSheet, byID map[string]terrainShee
 		for col := 0; col < 9; col++ {
 			label := content.CellLabel(r, col)
 			id := img[r][col]
+			if label == "E3" && ID(name) == templeIsland {
+				// The map is older than the temple. Without this cell it has 19 marais, for 18 in Namoha.wiki.
+				id = claimWinner(claims[label], byID)
+			}
 			is.Grid[r][col] = id
 			onImage[id] = true
 			if wiki := claimWinner(claims[label], byID); wiki != "" && wiki != id {

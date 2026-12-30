@@ -3,6 +3,16 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.13.0
+
+- **Le Temple des devs** ouvre sur Namoha (E3) : dégagez la boue, puis explorez 81 cases et 33 salles inédites, tous les jours de la semaine.
+- **Méchant loup-garou** : la grande quête du temple, du Survivant à la dent de loup-garou.
+- **Points de développement** : à gagner dans le temple et à jeter dans la fontaine des devs.
+- **Les chicots à Toutou** : le dentier humide se fabrique.
+- **Ruines** : les sanctions qui abîment l'équipement sont maintenant appliquées sur toutes les îles.
+
+Estimé, faute de relevé : la quantité de boue (chacun dégage son entrée), les portes qui changent de destination et le duel final.
+
 ## v1.12.0
 
 - **La grande fête d'Halloween !**, du 31 octobre au 14 novembre : chassez les fantômes, ramassez des citrouilles et cumulez les prix.

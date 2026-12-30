@@ -8,7 +8,7 @@ steps:
     action:
       name: Préparer un café chaud
       image: Cafe_chaud.gif
-      retro_id: 4043
+      retro_id: 4062
       retro_id_source: guess
     consumes:
       gobelet_a_cafe: 1

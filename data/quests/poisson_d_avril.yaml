@@ -14,7 +14,7 @@ steps:
     action:
       name: Attraper le poisson d'avril
       image: Poisson_d'avril.gif
-      retro_id: 4042
+      retro_id: 4061
       retro_id_source: guess
     energy: 5
     gives:

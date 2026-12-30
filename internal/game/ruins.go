@@ -20,6 +20,7 @@ type RuinRun struct {
 	Session string          // World.RuinSession when the player entered
 	Done    map[string]bool `json:",omitempty"` // cells whose room action was done in this game
 	Notes   string          `json:",omitempty"` // the melody played so far on the ocarina (elu.go)
+	Seed    int64           `json:",omitempty"` // of this game (the riddle of the temple)
 	Choice  string          `json:",omitempty"` // the choice made in the current room (RuinAction.Opens)
 }
 
@@ -173,7 +174,7 @@ func ruinDo(s *State, c *content.Content, cfg config.Config, r RNG, in Input, no
 	case "se_deplacer":
 		return true, moveInRuin(s, c, cfg, in.Dir, now, res)
 	case ActionRuinExit:
-		leaveRuin(s, res, "Vous sortez des ruines.")
+		leaveRuin(s, res, "Vous sortez "+ruinPlace(s)+".")
 		return true, nil
 	}
 	for _, a := range ruinRoomActions(s, c, cfg) {
@@ -285,7 +286,7 @@ func moveInRuin(s *State, c *content.Content, cfg config.Config, dir string, now
 	}
 	plan := c.Ruins.Plans[run.Island]
 	cell, _ := plan.Cell(run.Cell)
-	next := cell.Exit(exit)
+	next := exitTo(s, cfg, cell, exit, now)
 	for i := 0; i < 81; i++ { // shortcuts are crossed without counting a move
 		nc, ok := plan.Cell(next)
 		if !ok || nc.Kind != content.RuinShortcut {
@@ -323,6 +324,13 @@ func doRuinRoom(s *State, c *content.Content, cfg config.Config, r RNG, act cont
 			return refuse("Il vous manque %d %s.", ra.Requires[id]-s.Inventory[id], Name(c, id))
 		}
 	}
+	if len(ra.Riddle) > 0 && !questEquipped(s, riddlePiece(s.Ruin, ra.Riddle)) {
+		return refuse("Rien ne se passe. L'accoutrement n'est sans doute pas le bon...")
+	}
+	if ra.Lacking != nil && !ownsAll(s, ra.Consumes) {
+		lacking := *ra.Lacking
+		ra.Consumes, ra.Outcomes = nil, []content.RuinOutcome{lacking}
+	}
 	for _, id := range sortedIDs(ra.Consumes) {
 		if s.Inventory[id] < ra.Consumes[id] {
 			return refuse("Il vous manque %d %s.", ra.Consumes[id]-s.Inventory[id], Name(c, id))
@@ -350,7 +358,15 @@ func doRuinRoom(s *State, c *content.Content, cfg config.Config, r RNG, act cont
 		}
 		return nil
 	}
-	ruinDone(run)
+	if ra.Fountain {
+		throwDevPoints(s, res)
+		return nil
+	}
+	if ra.Repeat {
+		bow(s, c, res)
+	} else {
+		ruinDone(run)
+	}
 	if len(ra.Outcomes) > 0 {
 		applyRuinOutcome(s, c, cfg, r, pickOutcome(possibleOutcomes(s, ra.Outcomes), r), now, res)
 	}
@@ -417,6 +433,16 @@ func applyRuinOutcome(s *State, c *content.Content, cfg config.Config, r RNG, o 
 		addVital(s, content.Vital(v), d)
 		res.Messages = append(res.Messages, fmt.Sprintf("%s : %+d%%.", vitalName(content.Vital(v)), d))
 	}
+	if id := s.Equipped[o.LoseSlot]; o.LoseSlot != "" && id != "" {
+		removeOne(s, id)
+		delete(s.Equipped, o.LoseSlot)
+		gave = true
+		res.Messages = append(res.Messages, "Vous perdez : "+strings.ToLower(Name(c, id))+".")
+	}
+	if o.Strip {
+		strip(s, c)
+		res.Messages = append(res.Messages, o.Text)
+	}
 	if o.WearAll > 0 {
 		wearAll(s, c, o.WearAll, res)
 	}
@@ -436,10 +462,17 @@ func applyRuinOutcome(s *State, c *content.Content, cfg config.Config, r RNG, o 
 		}
 	}
 	if !gave && len(o.Lose) == 0 && len(o.Vitals) == 0 && o.AP == 0 && o.Disease == "" && o.Fight == "" && !o.Exit {
-		res.Messages = append(res.Messages, "Rien ne se passe.")
+		msg := "Rien ne se passe."
+		if s.Ruin != nil && s.Ruin.Island == templeIsland && o.Text != "" { // the statue has its own answers
+			msg = o.Text
+		}
+		res.Messages = append(res.Messages, msg)
 	}
 	if o.Exit && s.Ruin != nil {
-		leaveRuin(s, res, "Vous êtes rejeté hors des ruines.")
+		if s.Ruin.Island == templeIsland && !o.Strip && !gave {
+			res.Messages = append(res.Messages, o.Text)
+		}
+		leaveRuin(s, res, "Vous êtes rejeté hors "+ruinPlace(s)+".")
 	}
 }
 
@@ -489,6 +522,7 @@ func advanceRuin(s *State, c *content.Content, cfg config.Config, w World, now t
 	switch {
 	case s.InComa:
 		leaveRuin(s, nil, "Vous vous réveillerez hors des ruines.")
+	case s.Ruin.Island == templeIsland && c.Ruins.Plans[templeIsland].Island != "": // open all week
 	case !w.RuinsOpen || w.RuinSession != s.Ruin.Session:
 		leaveRuin(s, nil, "Les ruines se sont refermées : vous voici dehors.")
 	case c.Ruins.Plans[s.Ruin.Island].Island == "":

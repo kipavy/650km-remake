@@ -1,0 +1,263 @@
+island: namoha
+cells:
+  - cell: A1
+    kind: temple_entree
+    c: A2
+  - cell: A2
+    kind: osiris
+    g: A3
+    c: A4
+    d: A5
+  - cell: A3
+    kind: osiris
+    g: A6
+    c: A7
+    d: A8
+  - cell: A4
+    kind: osiris
+    g: A9
+    d: B1
+  - cell: A5
+    kind: osiris
+    g: B2
+    d: B3
+  - cell: A6
+    kind: osiris
+    g: B4
+    d: B5
+  - cell: A7
+    kind: osiris
+  - cell: A8
+    kind: osiris
+    g: B6
+    c: B7
+    d: B8
+  - cell: A9
+    kind: osiris
+    c: B9
+  - cell: B1
+    kind: osiris
+    c: C1
+  - cell: B2
+    kind: osiris
+    c: C2
+  - cell: B3
+    kind: osiris
+    c: C2
+  - cell: B4
+    kind: osiris
+    c: C3
+  - cell: B5
+    kind: osiris
+    g: C4
+    d: C5
+  - cell: B6
+    kind: osiris
+    g: C6
+    d: C7
+  - cell: B7
+    kind: osiris
+    c: C8
+  - cell: B8
+    kind: osiris
+    c: C9
+  - cell: B9
+    kind: osiris
+    g: D1
+    d: D2
+  - cell: C1
+    kind: temple_os
+  - cell: C2
+    kind: osiris
+    c: D3
+  - cell: C3
+    kind: shang_di
+    g: D4
+    c: D5
+  - cell: C4
+    kind: temple_cafe
+  - cell: C5
+    kind: shang_di
+    c: D6
+  - cell: C6
+    kind: thor
+  - cell: C7
+    kind: shang_di
+    c: D7
+  - cell: C8
+    kind: shang_di
+    g: D7
+    d: D8
+  - cell: C9
+    kind: shang_di
+  - cell: D1
+    kind: shang_di
+    c: E7
+  - cell: D2
+    kind: shang_di
+    g: D9
+    d: D1
+    or:
+      D: B7
+  - cell: D3
+    kind: shang_di
+    c: E1
+  - cell: D4
+    kind: temple_enigme
+  - cell: D5
+    kind: shang_di
+    g: B6
+    d: H1
+    or:
+      D: E2
+      G: E7
+  - cell: D6
+    kind: shang_di
+    g: E3
+    c: E4
+    d: E5
+  - cell: D7
+    kind: shang_di
+    c: E6
+  - cell: D8
+    kind: temple_botaniste
+  - cell: D9
+    kind: temple_starlette
+  - cell: E1
+    kind: shang_di
+    g: F7
+    c: F8
+    d: F9
+  - cell: E2
+    kind: tezcatlipoca
+    g: E8
+    d: E9
+  - cell: E3
+    kind: temple_marine
+  - cell: E4
+    kind: tezcatlipoca
+    c: F1
+    or:
+      C: G3
+  - cell: E5
+    kind: tezcatlipoca
+    c: F2
+  - cell: E6
+    kind: tezcatlipoca
+    g: F2
+    c: F3
+    d: F8
+  - cell: E7
+    kind: tezcatlipoca
+    g: F5
+    c: F4
+    d: F6
+  - cell: E8
+    kind: aphrodite
+    c: G1
+  - cell: E9
+    kind: tezcatlipoca
+  - cell: F1
+    kind: tezcatlipoca
+    g: G2
+    d: E1
+  - cell: F2
+    kind: tezcatlipoca
+    c: G4
+    or:
+      C: G3
+  - cell: F3
+    kind: temple_automates
+  - cell: F4
+    kind: temple_survivant
+  - cell: F5
+    kind: tezcatlipoca
+  - cell: F6
+    kind: tezcatlipoca
+    c: G3
+  - cell: F7
+    kind: tezcatlipoca
+  - cell: F8
+    kind: tezcatlipoca
+    g: G5
+    c: G6
+    d: G7
+  - cell: F9
+    kind: tezcatlipoca
+  - cell: G1
+    kind: aphrodite
+    c: I3
+  - cell: G2
+    kind: aphrodite
+    g: G8
+    c: G9
+    d: E2
+  - cell: G3
+    kind: aphrodite
+    g: H2
+    d: H3
+  - cell: G4
+    kind: aphrodite
+    g: H4
+    d: H5
+  - cell: G5
+    kind: aphrodite
+  - cell: G6
+    kind: aphrodite
+    c: H6
+  - cell: G7
+    kind: temple_sataniste
+  - cell: G8
+    kind: aphrodite
+    c: I4
+  - cell: G9
+    kind: aphrodite
+  - cell: H1
+    kind: temple_vieux
+    g: I5
+    d: I6
+  - cell: H2
+    kind: aphrodite
+    c: H7
+    or:
+      C: H8
+  - cell: H3
+    kind: aphrodite
+  - cell: H4
+    kind: aphrodite
+    c: H8
+  - cell: H5
+    kind: aphrodite
+    c: H9
+  - cell: H6
+    kind: aphrodite
+    g: I1
+    d: I2
+  - cell: H7
+    kind: aphrodite
+    c: I7
+  - cell: H8
+    kind: aphrodite
+    g: I8
+    d: I9
+  - cell: H9
+    kind: aphrodite
+  - cell: I1
+    kind: temple_loup_garou
+  - cell: I2
+    kind: temple_fontaine
+  - cell: I3
+    kind: aphrodite
+  - cell: I4
+    kind: temple_oeuf
+  - cell: I5
+    kind: aphrodite
+  - cell: I6
+    kind: aphrodite
+  - cell: I7
+    kind: temple_loup_garou
+  - cell: I8
+    kind: temple_tomates
+  - cell: I9
+    kind: temple_loup_garou
+source: wiki

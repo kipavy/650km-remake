@@ -5,6 +5,7 @@ package content
 import (
 	"fmt"
 	"path/filepath"
+	"slices"
 	"sort"
 )
 
@@ -87,6 +88,19 @@ type QuestStep struct {
 	// Bare names equipment slots that must be empty. ByHour: the hour picks the outcome, in turn, instead of the draw.
 	Bare   []string `yaml:"bare,omitempty"`
 	ByHour bool     `yaml:"by_hour,omitempty"`
+	// MinVitals must be reached; Refusal is said instead of what is missing (Equipped, MinVitals). SetVitals lowers a vital
+	// to a value. Vanish: the character leaves the room until the next game in the ruins.
+	MinVitals map[Vital]int `yaml:"min_vitals,omitempty"`
+	Refusal   string        `yaml:"refusal,omitempty"`
+	SetVitals map[Vital]int `yaml:"set_vitals,omitempty"`
+	Vanish    bool          `yaml:"vanish,omitempty"`
+	// Again (with Reopen) is given back, alone, up to the step AgainUntil included, when the player lost it.
+	Again      map[string]int `yaml:"again,omitempty"`
+	AgainUntil string         `yaml:"again_until,omitempty"`
+	AgainText  string         `yaml:"again_text,omitempty"`
+	// Duel is the chance to win the step, played on the player's health and weapon; DuelLost is said otherwise.
+	Duel     float64 `yaml:"duel,omitempty"`
+	DuelLost string  `yaml:"duel_lost,omitempty"`
 	// Forever: the step stays current to the end of the season. Bless is an item whose lasting effect the step gives; the
 	// action comes back once it is over.
 	Forever bool   `yaml:"forever,omitempty"`
@@ -268,6 +282,15 @@ func (v *validator) validateQuests() {
 			}
 			if st.Fire && !w.Camp {
 				v.add(file, id, "a fire step happens at the camp")
+			}
+			for id := range st.Again {
+				v.thing(file, q.ID, id)
+			}
+			if len(st.Again) > 0 && !slices.ContainsFunc(q.Steps, func(o QuestStep) bool { return o.ID == st.AgainUntil }) {
+				v.add(file, id, "again_until %q: unknown step", st.AgainUntil)
+			}
+			if st.Duel < 0 || st.Duel > 1 || (st.Duel > 0) != (st.DuelLost != "") {
+				v.add(file, id, "duel %v without a text, or out of 0-1", st.Duel)
 			}
 			if st.ByHour && len(st.Outcomes) == 0 {
 				v.add(file, id, "by_hour without outcomes")

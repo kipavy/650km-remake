@@ -4,7 +4,7 @@
      guess. Une sortie absente (ou fermée) n'a pas de lien. Les flèches sont liées par ruines.js (script du remake, chargé
      après ajax.js, qui ne lie que #deplacement-fleche a). #deplacement-case est gardé sous les flèches (guess) : ajax.js
      le remplit après chaque action de salle. */}}{{define "bloc_monde_ruine_deplacement"}}{{with .Monde.B}}{{if .InRuin}}
-            <div id="deplacement-fleche-ruine">
+            <div id="deplacement-fleche-ruine"{{with .Riddle}} data-inscription="{{.}}"{{end}}>
                 {{range .Arrows}}{{if .Active}}<a id="d{{.ID}}" href="#" title="{{.Name}}"><i>{{.Name}}</i></a>
                 {{end}}{{end}}
                 <div id="deplacement-case">{{template "bloc_case" $}}</div>

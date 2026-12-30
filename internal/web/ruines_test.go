@@ -2,6 +2,7 @@ package web
 
 import (
 	"net/http"
+	"strconv"
 	"strings"
 	"testing"
 	"time"
@@ -96,5 +97,27 @@ func TestRuinAjaxMove(t *testing.T) {
 	// cross-site -> 403
 	if rec := e.ajaxGet(t, c, "/jeu/action.html?id=37", map[string]string{"Sec-Fetch-Site": "cross-site"}); rec.Code != 403 {
 		t.Errorf("cross-site: %d", rec.Code)
+	}
+}
+
+// Temple des devs: the answer of the riddle is only in the source of the page (« rendez-vous à la source »).
+func TestTempleRiddleInSource(t *testing.T) {
+	e, c := ruinEnv(t)
+	e.setState(t, func(s *game.State) {
+		s.Pos = game.Pos{Island: "namoha", Row: 4, Col: 2}
+		s.Ruin = &game.RuinRun{Island: "namoha", Cell: "D4", Session: "2026-12-06", Seed: 5}
+	})
+	page := e.get(t, c, "/jeu/jouer.html")
+	if !strings.Contains(page, "BG_Temple_des_devs.jpg") || strings.Contains(page, "data-inscription") {
+		t.Error("before the reading: no banner, or the answer")
+	}
+	acts := game.Available(e.state(t), e.h.(*server).content, e.h.(*server).cfg, e.clock)
+	for _, a := range acts {
+		if a.Name == "Lire l'inscription" {
+			e.ajaxID(t, c, strconv.Itoa(a.RetroID))
+		}
+	}
+	if page = e.get(t, c, "/jeu/jouer.html"); !strings.Contains(page, `data-inscription="Pour résoudre l`) {
+		t.Error("no answer in the source")
 	}
 }

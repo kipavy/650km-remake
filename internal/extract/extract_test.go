@@ -210,7 +210,7 @@ func TestIslandMapOverridesWiki(t *testing.T) {
 	for k, want := range map[string]string{
 		"inaho A3": "pirogue_de_haka", "inaho A4": "plage", // Terrains.wiki and Inaho.wiki: A4
 		"mokona B8": "volcan", "mokona B9": "plage", // Terrains.wiki: B6, B9
-		"namoha E3": "marais", // the map shows no temple
+		"namoha E3": "temple_des_devs", // Temple des devs.wiki; the map is older
 		"karaho C4": "ruine", "karaho G4": "colline",
 	} {
 		if cell[k] != want {

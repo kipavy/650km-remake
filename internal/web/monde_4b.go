@@ -14,6 +14,8 @@ type monde4bView struct {
 	// Arrows are the three arrows of #deplacement-fleche-ruine (NO, N, NE = gauche, centre, droite), active when the
 	// exit exists and is open.
 	Arrows []ruinArrow
+	// Riddle is hidden in the source of the page, as on the original (Temple des devs, « rendez-vous à la source »).
+	Riddle string
 }
 
 type ruinArrow struct {
@@ -36,7 +38,7 @@ func (s *server) monde4b(r *http.Request, st *game.State) monde4bView {
 	for _, e := range game.RuinExitsOpen(s.content, s.cfg, st.Ruin) {
 		open[e] = true
 	}
-	v := monde4bView{InRuin: true}
+	v := monde4bView{InRuin: true, Riddle: game.RuinRiddle(s.content, s.cfg, st.Ruin)}
 	for _, a := range ruinArrows {
 		v.Arrows = append(v.Arrows, ruinArrow{ID: a.id, Name: a.name, Active: open[a.exit]})
 	}

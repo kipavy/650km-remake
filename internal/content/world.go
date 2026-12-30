@@ -9,7 +9,7 @@ import (
 // WorldKindPrefixes are the action kinds of the living world (plan 4): an action whose Kind starts with one of them is
 // valid, and the game hands it to the sub-plan that owns the prefix (game.worldKinds). The events and the tickets
 // have no action of their own (Task 11 removed their empty prefixes event_ and ticket_).
-var WorldKindPrefixes = []string{"haka_", "ruin_", "quest_", "nowel_", "ancien_", "frere_", "hina_", "citrouille_"}
+var WorldKindPrefixes = []string{"haka_", "ruin_", "quest_", "nowel_", "ancien_", "frere_", "hina_", "citrouille_", "temple_"}
 
 // IsWorldKind reports whether kind belongs to the living world.
 func IsWorldKind(kind string) bool {

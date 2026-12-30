@@ -1,4 +1,11 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 14
+  title: "Version 1.13 : le Temple des devs"
+  date: 30/12/2026
+  paragraphs:
+    - "Enfoui depuis des millénaires dans les marais de Namoha, le Temple des devs refait surface. Retirez la boue qui bloque l'entrée et partez à la découverte de ses salles."
+    - "On raconte qu'une bête féroce rôde dans le labyrinthe... Le premier survivant que vous croiserez vous en dira plus."
+    - "Attention, dans toutes les ruines : certaines mésaventures abîment désormais votre équipement."
 - id: 13
   title: "Version 1.12 : Halloween et le chasseur"
   date: 30/12/2026

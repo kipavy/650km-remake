@@ -20,6 +20,21 @@ categories:
   - id: ken_le_survivant
     name: Ken le survivant
     source: wiki
+  - id: osiris
+    name: Osiris
+    source: wiki
+  - id: shang_di
+    name: Shang Di
+    source: wiki
+  - id: tezcatlipoca
+    name: Tezcatlipoca
+    source: wiki
+  - id: aphrodite
+    name: Aphrodite
+    source: wiki
+  - id: thor
+    name: Thor
+    source: wiki
 fixed:
   armoire_aux_lions:
     "": salle_de_l_armoire_aux_lions
@@ -50,6 +65,36 @@ fixed:
     karaho: salle_de_l_alcove
     melanah: salle_de_roger_et_ginette
     shaolan: salle_aux_bougies_lilas
+  temple_automates:
+    "": temple_automates
+  temple_botaniste:
+    "": temple_botaniste
+  temple_cafe:
+    "": temple_cafe
+  temple_enigme:
+    "": temple_enigme
+  temple_entree:
+    "": temple_entree
+  temple_fontaine:
+    "": temple_fontaine
+  temple_loup_garou:
+    "": temple_loup_garou
+  temple_marine:
+    "": temple_marine
+  temple_oeuf:
+    "": temple_oeuf
+  temple_os:
+    "": temple_os
+  temple_sataniste:
+    "": temple_sataniste
+  temple_starlette:
+    "": temple_starlette
+  temple_survivant:
+    "": temple_survivant
+  temple_tomates:
+    "": temple_tomates
+  temple_vieux:
+    "": temple_vieux
 rooms:
   - id: salle_du_tas_de_debris
     name: Salle du tas de débris
@@ -169,6 +214,10 @@ rooms:
           - give:
               bidon_d_essence: 1
             text: 1 bidon d'essence
+            source: wiki
+          - give:
+              alcool: 1
+            text: 1 bouteille d'alcool
             source: wiki
           - give:
               bouteille_de_the_glace: 1
@@ -440,6 +489,12 @@ rooms:
             text: 17 fruits et légumes et 13 lapis-lazuli
             source: wiki
           - give:
+              huile_de_soins_forte: 1
+            give_max:
+              huile_de_soins_forte: 2
+            text: 1 ou 2 huiles de soins forts
+            source: wiki
+          - give:
               lapis_lazuli: 6
             give_max:
               lapis_lazuli: 9
@@ -612,6 +667,12 @@ rooms:
           - give:
               insectes_gluants: 5
             text: 5 insectes gluants
+            source: wiki
+          - give:
+              peau_argentee: 5
+            give_max:
+              peau_argentee: 7
+            text: 5 à 7 peaux argentées
             source: wiki
           - give:
               piece_de_cuir: 11
@@ -917,6 +978,10 @@ rooms:
             text: 1 bidon d'essence
             source: wiki
           - give:
+              alcool: 1
+            text: 1 bouteille d'alcool
+            source: wiki
+          - give:
               bouteille_de_the_glace: 1
             text: 1 bouteille de thé glacé
             source: wiki
@@ -1010,6 +1075,10 @@ rooms:
         retro_id: 3017
         retro_id_source: guess
         outcomes:
+          - give:
+              alcool: 1
+            text: 1 bouteille d'alcool
+            source: wiki
           - vitals:
               energie: 30
             text: +30% d'énergie
@@ -1448,6 +1517,10 @@ rooms:
             text: 2 insectes gluants
             source: wiki
           - give:
+              peau_argentee: 2
+            text: 2 peaux argentées
+            source: wiki
+          - give:
               piece_de_cuir: 2
             text: 2 pièces de cuir
             source: wiki
@@ -1462,6 +1535,10 @@ rooms:
           - give:
               plaque_de_tole: 2
             text: 2 plaques en tôle
+            source: wiki
+          - give:
+              plaque_de_cuivre: 2
+            text: 2 plaques en cuivre
             source: wiki
           - give:
               poudre_noire: 2
@@ -1479,6 +1556,7 @@ rooms:
               fleches_des_anciens: 20
               piece_de_cuir: 5
               viande: 50
+            wear_all: 5
             vitals:
               hygiene: -25
               sante: -25
@@ -1553,6 +1631,12 @@ rooms:
             text: 1 ou 2 insectes gluants
             source: wiki
           - give:
+              peau_argentee: 1
+            give_max:
+              peau_argentee: 3
+            text: 1 à 3 peaux argentées
+            source: wiki
+          - give:
               piece_de_cuir: 1
             give_max:
               piece_de_cuir: 3
@@ -1569,6 +1653,12 @@ rooms:
             give_max:
               plaque_de_fer: 3
             text: 1 à 3 plaques de fer
+            source: wiki
+          - give:
+              plaque_de_cuivre: 1
+            give_max:
+              plaque_de_cuivre: 3
+            text: 1 à 3 plaques en cuivre
             source: wiki
           - give:
               plaque_de_tole: 1
@@ -1988,6 +2078,7 @@ rooms:
           - give:
               collet: 3
               cuivre: 10
+              marteau_pointe: 3
             text: 3 Marteaux-pointes, 10 cuivres et 3 collets
             source: wiki
           - give:
@@ -2149,6 +2240,10 @@ rooms:
               bidon_d_essence: 1
             text: 1 bidon d'essence
             source: wiki
+          - give:
+              alcool: 1
+            text: 1 bouteille d'alcool
+            source: wiki
           - vitals:
               sante: -18
             ap: 20
@@ -2215,6 +2310,9 @@ rooms:
           - vitals:
               hygiene: -15
             text: -15% Hygiène
+            source: wiki
+          - wear_all: 3
+            text: -3 points de solidité à tout l'équipement
             source: wiki
         source: wiki
     source: wiki
@@ -2356,7 +2454,8 @@ rooms:
           - fight: serpent_naja
             text: Combat contre un serpent naja
             source: wiki
-          - vitals:
+          - wear_all: 5
+            vitals:
               sante: -15
             text: -15% Santé et -5 points de solidité à tout l'équipement
             source: wiki
@@ -2476,6 +2575,8 @@ rooms:
         image: Salle_pierre.gif
         retro_id: 3056
         retro_id_source: guess
+        consumes:
+          marteau: 2
         outcomes:
           - give:
               pierre: 328
@@ -2626,6 +2727,7 @@ rooms:
             text: 1 bouteille de thé glacé et 1 masse
             source: wiki
           - give:
+              alcool: 1
               gobelet_a_cafe: 1
             text: 1 gobelet à café et 1 bouteille d'alcool
             source: wiki
@@ -2700,8 +2802,15 @@ rooms:
           bouteille_en_argile_sechee: 1
         outcomes:
           - give:
+              alcool: 1
+            text: 1 bouteille d'alcool
+            source: wiki
+          - give:
               bouteille_d_huile: 1
             text: 1 bouteille d'huile
+            source: wiki
+          - wear_all: 5
+            text: -5 points de solidité à tout l'équipement
             source: wiki
         source: wiki
     source: wiki
@@ -3124,6 +3233,10 @@ rooms:
               armure_de_conquistador: 1
             text: 1 armure de conquistador
             source: wiki
+          - give:
+              alcool: 2
+            text: 2 bouteilles d'alcool
+            source: wiki
           - vitals:
               sante: -10
             text: -10% Santé, -15 points de solidité sur tout l'équipement mais +15 points d'aventure
@@ -3500,6 +3613,10 @@ rooms:
             text: 1 ramette de papier
             source: wiki
           - give:
+              sabre_pirate: 2
+            text: 2 sabres de pirate
+            source: wiki
+          - give:
               tissu: 10
             give_max:
               tissu: 20
@@ -3521,9 +3638,19 @@ rooms:
               sante: -50
             text: -50% Santé et -20% d'énergie
             source: wiki
-          - vitals:
+          - wear_all: 20
+            vitals:
               sante: -50
             text: -50% Santé et -20 points de solidité à tout l'équipement
+            source: wiki
+          - wear_all: 20
+            text: 1 point de vie restant et -20 points de solidité à tout l'équipement
+            source: wiki
+          - wear_all: 20
+            text: -10 ou -20 points de solidité à tout l'équipement
+            source: wiki
+          - wear_all: 10
+            text: -10 point de solidité à tout l'équipement mais +10 tissus
             source: wiki
         source: wiki
     source: wiki
@@ -3603,6 +3730,7 @@ rooms:
         retro_id: 3088
         retro_id_source: guess
         consumes:
+          alcool: 1
           houille: 150
         outcomes:
           - give:
@@ -3684,6 +3812,9 @@ rooms:
               vieille_couverture: 1
               zinc: 22
             text: 22 zincs, 1 sac de plantes, 1 vieille couverture, 1 Casse-noisette et 1 kit de couture
+            source: wiki
+          - wear_all: 9
+            text: -5 à -14 points de solidité à tout l'équipement, -19 à -65% Santé et -53 à -99% Hygiène
             source: wiki
         source: wiki
       - id: salle_du_fourneau__mettre_houilles
@@ -3770,6 +3901,7 @@ rooms:
               boussole_electronique: 1
               pomme_bleue: 1
               sirop: 1
+              sureau_noir: 64
             vitals:
               hygiene: -42
               sante: -6
@@ -3982,7 +4114,8 @@ rooms:
               sante: 25
             text: +25% Santé et +50% Faim
             source: wiki
-          - vitals:
+          - wear_all: 20
+            vitals:
               hygiene: -20
               sante: -50
             text: -50% Santé, -20% Hygiène et -20 points de solidité à tout l'équipement
@@ -4151,7 +4284,8 @@ rooms:
               sante: -10
             text: 1 tube en acier mais -10% Santé
             source: wiki
-          - vitals:
+          - wear_all: 3
+            vitals:
               sante: -29
             text: -29% à -66% Santé et -2 à -4 points de solidité à tous les vêtements
             source: wiki
@@ -4223,7 +4357,8 @@ rooms:
           - fight: '*'
             text: Combat contre un animal
             source: wiki
-          - vitals:
+          - wear_all: 5
+            vitals:
               sante: -10
             text: -10% Santé et -5 points de solidité à tous les vêtements
             source: wiki
@@ -4286,12 +4421,14 @@ rooms:
             text: +1 à +4 points de solidité à tout l'équipement mais -62% à -98% Hygiène
             source: wiki
           - give:
+              alcool: 2
               bouteille_d_huile: 1
               marmite_en_fer: 2
               marmite_en_tole: 1
               mortier_pilon: 1
             give_max:
               mortier_pilon: 2
+            wear_all: 3
             vitals:
               hygiene: -20
             text: 2 bouteilles d'alcool, 1 bouteille d'huile, 1 marmite en tôle, 2 marmites en fer, 1 ou 2 mortiers-pilons, 1 moût dans une marmite en tôle ou 1 sucre et 1 vêtement en cuir tanné mais -20% à -45% Hygiène et -1 à -5 points de solidité à tout l' équipement
@@ -4666,6 +4803,7 @@ rooms:
               poisson: 101
               sable_a_vert: 141
               salpetre: 86
+              sureau_noir: 74
             text: 86 salpêtres, 101 poissons, 141 sables à vert, 74 sureaux noirs
             source: wiki
           - give:
@@ -4729,6 +4867,7 @@ rooms:
             source: wiki
           - give:
               citrine: 134
+              sureau_noir: 128
               tole: 121
             text: 132 soufres, 121 tôles, 134 citrines, 128 sureaux noirs
             source: wiki
@@ -4818,6 +4957,9 @@ rooms:
               sante: -12
             text: -12% à -50% Santé et -1 ou -4 points de solidité à tout l'équipement
             source: wiki
+          - wear_all: 4
+            text: -12% à -50% Santé et -1 ou -4 points de solidité à tout l'équipement
+            source: wiki
         source: wiki
     source: wiki
   - id: salle_de_yapa
@@ -4842,6 +4984,7 @@ rooms:
             text: 1 balai brosse et 1 touillette à café
             source: wiki
           - give:
+              alcool: 1
               poste_a_soudure: 1
             text: 1 bouteille d'alcool et 1 poste à soudure
             source: wiki
@@ -5021,7 +5164,8 @@ rooms:
               statue_grecque: 1
             text: 1 statue grecque
             source: wiki
-          - vitals:
+          - wear_all: 10
+            vitals:
               hygiene: -80
               sante: -30
               soif: -80
@@ -5062,7 +5206,8 @@ rooms:
               sabre_de_rackham: 1
             text: 1 sabre de Rackham
             source: wiki
-          - vitals:
+          - wear_all: 30
+            vitals:
               sante: -50
             text: -50% Santé et -30 points de solidité à tout l'équipement
             source: wiki
@@ -5233,7 +5378,8 @@ rooms:
               sable_a_vert: 25
             text: 22 à 27 cristaux bleus luminescents, 16 à 25 sables à vert
             source: wiki
-          - vitals:
+          - wear_all: 5
+            vitals:
               sante: -20
             text: -20% Santé et -5 points de solidité à tout l'équipement
             source: wiki
@@ -5349,8 +5495,16 @@ rooms:
             text: 50 insectes gluants
             source: wiki
           - give:
+              peau_argentee: 50
+            text: 50 peaux argentées
+            source: wiki
+          - give:
               planches_de_bois: 20
             text: 20 planches de bois
+            source: wiki
+          - give:
+              plaque_de_cuivre: 20
+            text: 20 plaques en cuivre
             source: wiki
           - give:
               plaque_de_tole: 50
@@ -6505,6 +6659,10 @@ rooms:
             text: 30 bétoines
             source: wiki
           - give:
+              alcool: 1
+            text: 1 bouteille d'alcool
+            source: wiki
+          - give:
               bouteille_d_huile: 1
             text: 1 bouteille d'huile
             source: wiki
@@ -6699,6 +6857,12 @@ rooms:
             text: 13 à 46 opales
             source: wiki
           - give:
+              peau_argentee: 29
+            give_max:
+              peau_argentee: 44
+            text: 29 à 44 peaux argentées
+            source: wiki
+          - give:
               piece_de_cuir: 41
             text: 41 pièces de cuir
             source: wiki
@@ -6717,6 +6881,12 @@ rooms:
             give_max:
               plaque_de_tole: 22
             text: 15 à 22 plaques de tôle
+            source: wiki
+          - give:
+              plaque_de_cuivre: 17
+            give_max:
+              plaque_de_cuivre: 33
+            text: 17 à 33 plaques en cuivre
             source: wiki
           - give:
               plomb: 28
@@ -7093,6 +7263,7 @@ rooms:
             text: 1 Boîte d'asticots, 1 casserole ou 1 tamis
             source: wiki
           - give:
+              alcool: 1
               ficelle: 1
             text: 1 bouteille d'alcool, 1 ficelle
             source: wiki
@@ -7471,10 +7642,12 @@ rooms:
         retro_id_source: guess
         outcomes:
           - give:
+              alcool: 2
               argile: 13
               billes_de_plomb: 10
               bouteille_d_huile: 1
             give_max:
+              alcool: 4
               argile: 42
               billes_de_plomb: 49
               bouteille_d_huile: 3
@@ -7504,7 +7677,8 @@ rooms:
             ap: 24
             text: 28 fers, 13 grès, 14 cuivres et 24 points d'aventure
             source: wiki
-          - vitals:
+          - wear_all: 3
+            vitals:
               sante: -58
             text: Vous perdez la miche de pain dans son torchon, -58% Santé, -3 points de solidité à tout l'équipement
             source: wiki
@@ -7590,6 +7764,2751 @@ rooms:
             text: +50% à toutes les caractéristiques, durée de maladie divisée par 2, 12 points d'aventure
             source: wiki
         source: wiki
+    source: wiki
+  - id: temple_entree
+    name: Entrée
+    actions:
+      - id: temple_entree__lire_la_pancarte
+        name: Lire la pancarte
+        image: Lirepancarte.gif
+        retro_id: 3192
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              energie: 20
+            exit: true
+            text: Vous sortez du Temple des devs.
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_cafards
+    name: Salle des cafards
+    category: osiris
+    actions:
+      - id: temple_cafards__ecraser_les_cafards
+        name: Écraser les cafards
+        image: Ecrasercafards.png
+        retro_id: 3193
+        retro_id_source: guess
+        energy: 10
+        outcomes:
+          - give:
+              argile: 10
+              point_de_developpement: 2
+            give_max:
+              argile: 40
+            vitals:
+              hygiene: -25
+            text: 10 à 40 argiles
+            source: wiki
+          - give:
+              boite_d_allumettes: 3
+              point_de_developpement: 2
+            vitals:
+              hygiene: -25
+            text: 3 boîtes d'allumettes
+            source: wiki
+          - give:
+              boite_d_asticots: 2
+              point_de_developpement: 2
+            give_max:
+              boite_d_asticots: 3
+            vitals:
+              hygiene: -25
+            text: 2 à 3 boîtes d'asticots
+            source: wiki
+          - give:
+              casse_noisette: 2
+              point_de_developpement: 2
+            give_max:
+              casse_noisette: 3
+            vitals:
+              hygiene: -25
+            text: 2 à 3 casse-noisettes
+            source: wiki
+          - give:
+              ciseaux_a_tole: 2
+              point_de_developpement: 2
+            give_max:
+              ciseaux_a_tole: 3
+            vitals:
+              hygiene: -25
+            text: 2 à 3 ciseaux à tôle
+            source: wiki
+          - give:
+              citrine: 20
+              point_de_developpement: 2
+            give_max:
+              citrine: 40
+            vitals:
+              hygiene: -25
+            text: 20 à 40 citrines
+            source: wiki
+          - give:
+              corindon: 10
+              point_de_developpement: 2
+            give_max:
+              corindon: 40
+            vitals:
+              hygiene: -25
+            text: 10 à 40 corindons
+            source: wiki
+          - give:
+              cuivre: 30
+              point_de_developpement: 2
+            give_max:
+              cuivre: 40
+            vitals:
+              hygiene: -25
+            text: 30 à 40 cuivres
+            source: wiki
+          - give:
+              fer: 20
+              point_de_developpement: 2
+            give_max:
+              fer: 40
+            vitals:
+              hygiene: -25
+            text: 20 à 40 fers
+            source: wiki
+          - give:
+              gres: 30
+              point_de_developpement: 2
+            give_max:
+              gres: 40
+            vitals:
+              hygiene: -25
+            text: 30 à 40 grès
+            source: wiki
+          - give:
+              houille: 10
+              point_de_developpement: 2
+            give_max:
+              houille: 40
+            vitals:
+              hygiene: -25
+            text: 10 à 40 houilles
+            source: wiki
+          - give:
+              insectes_gluants: 2
+              point_de_developpement: 2
+            give_max:
+              insectes_gluants: 5
+            vitals:
+              hygiene: -25
+            text: 2 à 5 insectes gluants
+            source: wiki
+          - give:
+              lapis_lazuli: 20
+              point_de_developpement: 2
+            give_max:
+              lapis_lazuli: 40
+            vitals:
+              hygiene: -25
+            text: 20 à 40 lapis-lazuli
+            source: wiki
+          - give:
+              lingette_parfumee: 2
+              point_de_developpement: 2
+            give_max:
+              lingette_parfumee: 3
+            vitals:
+              hygiene: -25
+            text: 2 à 3 lingettes parfumées
+            source: wiki
+          - give:
+              magnetite: 10
+              point_de_developpement: 2
+            give_max:
+              magnetite: 40
+            vitals:
+              hygiene: -25
+            text: 10 à 40 magnétites
+            source: wiki
+          - give:
+              marteau: 2
+              point_de_developpement: 2
+            give_max:
+              marteau: 3
+            vitals:
+              hygiene: -25
+            text: 2 à 3 marteaux
+            source: wiki
+          - give:
+              obsidienne: 10
+              point_de_developpement: 2
+            give_max:
+              obsidienne: 40
+            vitals:
+              hygiene: -25
+            text: 10 à 40 obsidiennes
+            source: wiki
+          - give:
+              opale: 20
+              point_de_developpement: 2
+            vitals:
+              hygiene: -25
+            text: 20 opales
+            source: wiki
+          - give:
+              pierre: 10
+              point_de_developpement: 2
+            give_max:
+              pierre: 40
+            vitals:
+              hygiene: -25
+            text: 10 à 40 pierres
+            source: wiki
+          - give:
+              plomb: 40
+              point_de_developpement: 2
+            vitals:
+              hygiene: -25
+            text: 40 plombs
+            source: wiki
+          - give:
+              point_de_developpement: 2
+              quartz: 20
+            give_max:
+              quartz: 40
+            vitals:
+              hygiene: -25
+            text: 20 à 40 quartz
+            source: wiki
+          - give:
+              point_de_developpement: 2
+              sable_a_vert: 10
+            give_max:
+              sable_a_vert: 40
+            vitals:
+              hygiene: -25
+            text: 10 à 40 sables à vert
+            source: wiki
+          - give:
+              point_de_developpement: 2
+              zinc: 30
+            give_max:
+              zinc: 40
+            vitals:
+              hygiene: -25
+            text: 30 à 40 zinc
+            source: wiki
+          - give:
+              point_de_developpement: 1
+            wear_all: 3
+            vitals:
+              hygiene: -100
+              sante: -50
+            text: -50% de santé, -100% d'hygiène, -2 à -5 points de solidité à tout l'équipement
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_pierre
+    name: Salle de la pierre
+    category: osiris
+    actions:
+      - id: temple_pierre__tirer_sur_la_pierre
+        name: Tirer sur la pierre
+        image: Tirerpierre.gif
+        retro_id: 3194
+        retro_id_source: guess
+        outcomes:
+          - give:
+              balai_a_pelouse: 1
+              point_de_developpement: 1
+            text: 1 balai à pelouse
+            source: wiki
+          - give:
+              balai_brosse: 1
+              point_de_developpement: 1
+            text: 1 balai-brosse
+            source: wiki
+          - give:
+              barre_de_cereales: 1
+              point_de_developpement: 1
+            text: 1 barre de céréales
+            source: wiki
+          - give:
+              bidon_d_essence: 1
+              point_de_developpement: 1
+            text: 1 bidon d'essence
+            source: wiki
+          - give:
+              alcool: 1
+              point_de_developpement: 1
+            text: 1 bouteille d'alcool
+            source: wiki
+          - give:
+              bouteille_de_the_glace: 1
+              point_de_developpement: 1
+            text: 1 bouteille de thé glacé
+            source: wiki
+          - give:
+              fusee_de_detresse: 1
+              point_de_developpement: 1
+            text: 1 fusée de détresse
+            source: wiki
+          - give:
+              gobelet_a_cafe: 1
+              point_de_developpement: 1
+            text: 1 gobelet à café
+            source: wiki
+          - give:
+              machette_a_bois: 1
+              point_de_developpement: 1
+            text: 1 machette à bois
+            source: wiki
+          - give:
+              machette_epaisse: 1
+              point_de_developpement: 1
+            text: 1 machette épaisse
+            source: wiki
+          - give:
+              marteau: 1
+              point_de_developpement: 1
+            text: 1 marteau
+            source: wiki
+          - give:
+              masse: 1
+              point_de_developpement: 1
+            text: 1 masse
+            source: wiki
+          - give:
+              pansement: 1
+              point_de_developpement: 1
+            text: 1 pansement
+            source: wiki
+          - give:
+              petit_appeau: 1
+              point_de_developpement: 1
+            text: 1 petit appeau
+            source: wiki
+          - give:
+              point_de_developpement: 1
+              poste_a_soudure: 1
+            text: 1 poste à soudure
+            source: wiki
+          - give:
+              point_de_developpement: 1
+              savon_de_marseille: 1
+            text: 1 savon de Marseille
+            source: wiki
+          - give:
+              point_de_developpement: 1
+              scalpel: 1
+            text: 1 scalpel
+            source: wiki
+          - give:
+              point_de_developpement: 1
+              touillette_a_cafe: 1
+            text: 1 touillette à café
+            source: wiki
+          - vitals:
+              sante: -5
+            text: '- 5% de santé'
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_statue
+    name: Salle de la statue
+    category: osiris
+    actions:
+      - id: temple_statue__se_prosterner_devant_la_statue
+        name: Se prosterner devant la statue
+        image: Prosterner.jpg
+        retro_id: 3195
+        retro_id_source: guess
+        outcomes:
+          - weight: 3
+            text: Vous gagnez l'air con.
+            source: wiki
+          - weight: 3
+            text: Vous gagnez le droit de réessayer.
+            source: wiki
+          - weight: 3
+            text: Vous perdez votre fierté.
+            source: wiki
+          - weight: 3
+            text: Vous perdez votre patience.
+            source: wiki
+          - weight: 3
+            text: Vous perdez votre temps.
+            source: wiki
+          - vitals:
+              hygiene: -50
+              sante: -10
+            text: La statue n'a pas apprécié.
+            source: wiki
+        repeat: true
+        source: wiki
+    source: wiki
+  - id: temple_felin
+    name: Salle du félin
+    category: osiris
+    actions:
+      - id: temple_felin__s_approcher_du_felin
+        name: S'approcher du félin
+        image: S'approcher_du_félin.gif
+        retro_id: 3196
+        retro_id_source: guess
+        outcomes:
+          - give:
+              anti_abces_leger: 2
+            give_max:
+              anti_abces_leger: 4
+            text: 2 à 4 anti-abcès léger
+            source: wiki
+          - give:
+              anti_angine_leger: 2
+            give_max:
+              anti_angine_leger: 4
+            text: 2 à 4 anti-angine léger
+            source: wiki
+          - give:
+              anti_asthme_leger: 2
+            give_max:
+              anti_asthme_leger: 4
+            text: 2 à 4 anti-asthme léger
+            source: wiki
+          - give:
+              anti_bronchite_leger: 2
+            give_max:
+              anti_bronchite_leger: 4
+            text: 2 à 4 anti-bronchite léger
+            source: wiki
+          - give:
+              anti_diarrhee_leger: 2
+            give_max:
+              anti_diarrhee_leger: 4
+            text: 2 à 4 anti-diarrhée léger
+            source: wiki
+          - give:
+              anti_diarrhee_moyen: 2
+            give_max:
+              anti_diarrhee_moyen: 4
+            text: 2 à 4 anti-diarrhée moyen
+            source: wiki
+          - give:
+              anti_diarrhee_fort: 2
+            give_max:
+              anti_diarrhee_fort: 3
+            text: 2 à 3 anti-diarrhée fort
+            source: wiki
+          - give:
+              anti_fievre_leger: 2
+            give_max:
+              anti_fievre_leger: 4
+            text: 2 à 4 anti-fièvre léger
+            source: wiki
+          - give:
+              anti_fievre_moyen: 2
+            give_max:
+              anti_fievre_moyen: 4
+            text: 2 à 4 anti-fièvre moyen
+            source: wiki
+          - give:
+              anti_fievre_fort: 2
+            give_max:
+              anti_fievre_fort: 4
+            text: 2 à 4 anti-fièvre fort
+            source: wiki
+          - give:
+              anti_rhume_leger: 2
+            give_max:
+              anti_rhume_leger: 4
+            text: 2 à 4 anti-rhume léger
+            source: wiki
+          - give:
+              anti_rhume_moyen: 2
+            give_max:
+              anti_rhume_moyen: 4
+            text: 2 à 4 anti-rhume moyen
+            source: wiki
+          - give:
+              anti_rhume_fort: 2
+            give_max:
+              anti_rhume_fort: 4
+            text: 2 à 4 anti-rhume fort
+            source: wiki
+          - give:
+              baume_de_soins_leger: 2
+            give_max:
+              baume_de_soins_leger: 4
+            text: 2 à 4 baumes de soins légers
+            source: wiki
+          - give:
+              baume_de_soins_moyen: 2
+            give_max:
+              baume_de_soins_moyen: 4
+            text: 2 à 4 baumes de soins moyens
+            source: wiki
+          - give:
+              alcool: 2
+            give_max:
+              alcool: 4
+            text: 2 à 4 bouteilles d'alcool
+            source: wiki
+          - give:
+              bouteille_d_huile: 2
+            give_max:
+              bouteille_d_huile: 4
+            text: 2 à 4 bouteilles d'huile
+            source: wiki
+          - give:
+              casserole_en_tole: 2
+            give_max:
+              casserole_en_tole: 4
+            text: 2 à 4 casseroles en tôle
+            source: wiki
+          - give:
+              huile_de_soins_forte: 2
+            give_max:
+              huile_de_soins_forte: 4
+            text: 2 à 4 huiles de soins forts
+            source: wiki
+          - give:
+              marmite_en_fer: 2
+            give_max:
+              marmite_en_fer: 4
+            text: 2 à 4 marmites en fer
+            source: wiki
+          - give:
+              marmite_en_tole: 2
+            give_max:
+              marmite_en_tole: 4
+            text: 2 à 4 marmites en tôle
+            source: wiki
+          - give:
+              mortier_pilon: 2
+            give_max:
+              mortier_pilon: 4
+            text: 2 à 4 mortiers-pilons
+            source: wiki
+          - give:
+              mout_dans_une_marmite_en_tole: 2
+            give_max:
+              mout_dans_une_marmite_en_tole: 4
+            text: 2 à 4 moûts dans une marmite en tôle
+            source: wiki
+          - give:
+              rape_a_legumes: 2
+            give_max:
+              rape_a_legumes: 4
+            text: 2 à 4 râpes à légumes
+            source: wiki
+          - give:
+              sucre: 2
+            give_max:
+              sucre: 4
+            text: 2 à 4 sucres
+            source: wiki
+          - give:
+              tamis: 2
+            give_max:
+              tamis: 4
+            text: 2 à 4 tamis
+            source: wiki
+          - vitals:
+              sante: -10
+            text: -10% de santé
+            source: wiki
+          - vitals:
+              sante: -20
+            text: -20% de santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_vache
+    name: Salle de la vache
+    category: osiris
+    actions:
+      - id: temple_vache__traire_la_vache
+        name: Traire la vache
+        image: Vache.gif
+        retro_id: 3197
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              sante: 25
+            text: +25% de santé
+            source: wiki
+          - vitals:
+              sante: -25
+            text: -25% de santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_flaque
+    name: Salle de la flaque
+    category: shang_di
+    actions:
+      - id: temple_flaque__mettre_son_bras_dans_la_flaque
+        name: Mettre son bras dans la flaque
+        image: Flaque.png
+        retro_id: 3198
+        retro_id_source: guess
+        outcomes:
+          - give:
+              hamecon: 1
+              petit_filet_de_peche: 1
+              point_de_developpement: 2
+              poisson: 10
+            give_max:
+              hamecon: 3
+              poisson: 50
+            text: 10 à 50 poissons, des hameçons et un petit filet de pêche
+            source: wiki
+          - give:
+              hamecon_grappin: 1
+              petit_filet_de_peche: 1
+              point_de_developpement: 2
+              poisson: 10
+            give_max:
+              hamecon_grappin: 3
+              poisson: 50
+            text: 10 à 50 poissons, des hameçons-grappins et un petit filet de pêche
+            source: wiki
+          - vitals:
+              sante: -50
+            text: -50% de santé
+            source: wiki
+          - vitals:
+              sante: -50
+            disease: abces
+            text: -50% de santé et une maladie
+            source: wiki
+          - vitals:
+              sante: -50
+            disease: fievre
+            text: -50% de santé et une maladie
+            source: wiki
+          - vitals:
+              sante: -50
+            disease: poison_leger
+            text: -50% de santé et une maladie
+            source: wiki
+          - vitals:
+              sante: -50
+            disease: rhume
+            text: -50% de santé et une maladie
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_kebabs
+    name: Les kebabs
+    category: shang_di
+    actions:
+      - id: temple_kebabs__se_faire_un_kebab
+        name: Se faire un kebab
+        image: Dinokebab.jpg
+        retro_id: 3199
+        retro_id_source: guess
+        consumes:
+          machette_a_bois: 1
+          pain_pita: 1
+        outcomes:
+          - give:
+              graisse_animale: 5
+              point_de_developpement: 5
+            vitals:
+              faim: 50
+              hygiene: -50
+            text: 5, 10, 15, 20 ou 25 graisses animales
+            source: wiki
+          - give:
+              graisse_animale: 10
+              point_de_developpement: 5
+            vitals:
+              faim: 50
+              hygiene: -50
+            text: 5, 10, 15, 20 ou 25 graisses animales
+            source: wiki
+          - give:
+              graisse_animale: 15
+              point_de_developpement: 5
+            vitals:
+              faim: 50
+              hygiene: -50
+            text: 5, 10, 15, 20 ou 25 graisses animales
+            source: wiki
+          - give:
+              graisse_animale: 20
+              point_de_developpement: 5
+            vitals:
+              faim: 50
+              hygiene: -50
+            text: 5, 10, 15, 20 ou 25 graisses animales
+            source: wiki
+          - give:
+              graisse_animale: 25
+              point_de_developpement: 5
+            vitals:
+              faim: 50
+              hygiene: -50
+            text: 5, 10, 15, 20 ou 25 graisses animales
+            source: wiki
+        source: wiki
+      - id: temple_kebabs__se_faire_un_maxi_kebab
+        name: Se faire un maxi kebab
+        image: Maxidinokebab.jpg
+        retro_id: 3200
+        retro_id_source: guess
+        consumes:
+          casserole_en_tole: 1
+          fruits_et_legumes: 100
+          graisse_animale: 20
+          machette_a_bois: 1
+          maxi_oeuf_au_plat: 1
+          pain_pita: 1
+        outcomes:
+          - give:
+              amidon: 15
+              graisse_animale: 10
+              pioche_de_mineur: 1
+              point_de_developpement: 40
+            give_max:
+              amidon: 25
+              graisse_animale: 40
+            vitals:
+              faim: 100
+              hygiene: -100
+              sante: -5
+            text: 1 pioche de mineur
+            source: wiki
+          - give:
+              amidon: 15
+              baril_de_vin: 2
+              graisse_animale: 10
+              point_de_developpement: 40
+            give_max:
+              amidon: 25
+              graisse_animale: 40
+            vitals:
+              faim: 100
+              hygiene: -100
+              sante: -5
+            text: 2 barils de vin
+            source: wiki
+          - give:
+              amidon: 15
+              graisse_animale: 10
+              petite_scie_a_bois: 1
+              point_de_developpement: 40
+            give_max:
+              amidon: 25
+              graisse_animale: 40
+            vitals:
+              faim: 100
+              hygiene: -100
+              sante: -5
+            text: 1 petite scie à bois
+            source: wiki
+          - give:
+              amidon: 15
+              graisse_animale: 10
+              point_de_developpement: 40
+              sachet_de_riz: 2
+            give_max:
+              amidon: 25
+              graisse_animale: 40
+            vitals:
+              faim: 100
+              hygiene: -100
+              sante: -5
+            text: 2 sachets de riz
+            source: wiki
+        source: wiki
+      - id: temple_kebabs__se_faire_un_supreme_dino_kebab
+        name: Se faire un suprême Dino-kebab
+        image: Supremedinokebab.jpg
+        retro_id: 3201
+        retro_id_source: guess
+        consumes:
+          bouteille_d_huile: 1
+          casserole_en_tole: 1
+          fruits_et_legumes: 300
+          machette_a_bois: 1
+          maxi_oeuf_au_plat: 2
+          pain_pita: 1
+        outcomes:
+          - give:
+              amidon: 10
+              graisse_animale: 10
+              point_de_developpement: 40
+              sirop: 1
+            give_max:
+              amidon: 25
+              graisse_animale: 50
+            vitals:
+              faim: 100
+              hygiene: -100
+              sante: -50
+            text: 1 sirop
+            source: wiki
+          - give:
+              amidon: 10
+              graisse_animale: 10
+              point_de_developpement: 40
+              squelette_d_animal: 1
+            give_max:
+              amidon: 25
+              graisse_animale: 50
+            vitals:
+              faim: 100
+              hygiene: -100
+              sante: -50
+            text: 1 squelette animal
+            source: wiki
+          - give:
+              amidon: 10
+              graisse_animale: 10
+              point_de_developpement: 40
+              tube_d_aspirine: 1
+            give_max:
+              amidon: 25
+              graisse_animale: 50
+            vitals:
+              faim: 100
+              hygiene: -100
+              sante: -50
+            text: 1 tube d'aspirine
+            source: wiki
+          - give:
+              amidon: 10
+              graisse_animale: 10
+              point_de_developpement: 40
+              vaccin: 1
+            give_max:
+              amidon: 25
+              graisse_animale: 50
+            vitals:
+              faim: 100
+              hygiene: -100
+              sante: -50
+            text: 1 vaccin
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_feuilles
+    name: Salle du tas de feuilles
+    category: shang_di
+    actions:
+      - id: temple_feuilles__shooter_dans_le_tas_de_feuilles
+        name: Shooter dans le tas de feuilles
+        image: Shooter_dans_un_tas_de_feuilles.gif
+        retro_id: 3202
+        retro_id_source: guess
+        outcomes:
+          - give:
+              calot_en_tissu: 1
+              feuille: 20
+              point_de_developpement: 5
+            text: 1 calot en tissu, 20 feuilles
+            source: wiki
+          - give:
+              feuille: 10
+              gant_droit_en_tissu: 1
+              point_de_developpement: 5
+            give_max:
+              feuille: 60
+            text: 1 gant droit en tissu, 10 à 60 feuilles
+            source: wiki
+          - give:
+              feuille: 40
+              gant_gauche_en_tissu: 1
+              point_de_developpement: 5
+            give_max:
+              feuille: 70
+            text: 1 gant gauche en tissu, 40 à 70 feuilles
+            source: wiki
+          - give:
+              feuille: 20
+              point_de_developpement: 5
+              veste_en_tissu: 1
+            give_max:
+              feuille: 50
+            text: 1 veste en tissu, 20 à 50 feuilles
+            source: wiki
+          - give:
+              feuille: 20
+              pantalon_en_tissu: 1
+              point_de_developpement: 5
+            give_max:
+              feuille: 50
+            text: 1 pantalon en tissu, 20 à 50 feuilles
+            source: wiki
+          - give:
+              chaussettes_en_tissu: 1
+              feuille: 20
+              point_de_developpement: 5
+            give_max:
+              feuille: 50
+            text: 1 chaussettes en tissu, 20 à 50 feuilles
+            source: wiki
+          - give:
+              calot_en_toile: 1
+              feuille: 30
+              point_de_developpement: 5
+            text: 1 calot en toile, 30 feuilles
+            source: wiki
+          - give:
+              feuille: 20
+              gant_droit_en_toile: 1
+              point_de_developpement: 5
+            give_max:
+              feuille: 70
+            text: 1 gant droit en toile, 20 à 70 feuilles
+            source: wiki
+          - give:
+              feuille: 30
+              gant_gauche_en_toile: 1
+              point_de_developpement: 5
+            give_max:
+              feuille: 60
+            text: 1 gant gauche en toile, 30 à 60 feuilles
+            source: wiki
+          - give:
+              feuille: 30
+              point_de_developpement: 5
+              veste_en_toile: 1
+            text: 1 veste en toile, 30 feuilles
+            source: wiki
+          - give:
+              feuille: 30
+              pantalon_en_toile: 1
+              point_de_developpement: 5
+            give_max:
+              feuille: 70
+            text: 1 pantalon en toile, 30 à 70 feuilles
+            source: wiki
+          - give:
+              chaussettes_en_toile: 1
+              feuille: 10
+              point_de_developpement: 5
+            give_max:
+              feuille: 60
+            text: 1 chaussettes en toile, 10 à 60 feuilles
+            source: wiki
+          - give:
+              calot_argente: 1
+              feuille: 20
+              point_de_developpement: 5
+            give_max:
+              feuille: 60
+            text: 1 calot argenté, 20 à 60 feuilles
+            source: wiki
+          - give:
+              feuille: 20
+              gant_droit_argente: 1
+              point_de_developpement: 5
+            give_max:
+              feuille: 50
+            text: 1 gant droit argenté, 20 à 50 feuilles
+            source: wiki
+          - give:
+              feuille: 30
+              gant_gauche_argente: 1
+              point_de_developpement: 5
+            give_max:
+              feuille: 40
+            text: 1 gant gauche argenté, 30 à 40 feuilles
+            source: wiki
+          - give:
+              feuille: 60
+              point_de_developpement: 5
+              veste_argentee: 1
+            text: 1 veste argentée, 60 feuilles
+            source: wiki
+          - give:
+              feuille: 70
+              pantalon_argente: 1
+              point_de_developpement: 5
+            text: 1 pantalon argenté, 70 feuilles
+            source: wiki
+          - give:
+              chaussettes_argentees: 1
+              feuille: 50
+              point_de_developpement: 5
+            text: 1 chaussettes argentées, 50 feuilles
+            source: wiki
+          - give:
+              feuille: 20
+              pantalon_en_cuir: 1
+              point_de_developpement: 5
+            text: 1 pantalon en cuir, 20 feuilles
+            source: wiki
+          - vitals:
+              hygiene: -20
+              soif: -20
+            text: -20% de soif et -20% d'hygiène
+            source: wiki
+          - strip: true
+            exit: true
+            text: 'Vous sentez soudain comme un courant d''air froid : tous vos vêtements vous ont été retirés en une fraction de seconde. Pris de panique, vous ramassez vos affaires au sol et vous vous enfuyez en courant.'
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_vetements
+    name: Salle des vêtements
+    category: shang_di
+    actions:
+      - id: temple_vetements__prendre_un_vetement_en_tissu
+        name: Prendre un vêtement en tissu
+        image: Prendre_un_vêtement_en_tissus.gif
+        retro_id: 3203
+        retro_id_source: guess
+        outcomes:
+          - give:
+              calot_en_tissu: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              point_de_developpement: 1
+              veste_en_tissu: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              pantalon_en_tissu: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              gant_droit_en_tissu: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              gant_gauche_en_tissu: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              chaussettes_en_tissu: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - vitals:
+              hygiene: -30
+            text: -30% d'hygiène
+            source: wiki
+        source: wiki
+      - id: temple_vetements__prendre_un_vetement_en_peau_argentee
+        name: Prendre un vêtement en peau argentée
+        image: Prendre_un_vêtement_en_peau_argentée.gif
+        retro_id: 3204
+        retro_id_source: guess
+        outcomes:
+          - give:
+              calot_argente: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              point_de_developpement: 1
+              veste_argentee: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              pantalon_argente: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              gant_droit_argente: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              gant_gauche_argente: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              chaussettes_argentees: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - vitals:
+              hygiene: -30
+            text: -30% d'hygiène
+            source: wiki
+        source: wiki
+      - id: temple_vetements__prendre_un_vetement_en_cuir_tanne
+        name: Prendre un vêtement en cuir tanné
+        image: Prendre_un_vêtement_en_cuir_tanné.gif
+        retro_id: 3205
+        retro_id_source: guess
+        outcomes:
+          - give:
+              calot_en_cuir_tanne: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              point_de_developpement: 1
+              veste_en_cuir_tanne: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              pantalon_en_cuir_tanne: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              gant_droit_en_cuir_tanne: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              gant_gauche_en_cuir_tanne: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - give:
+              chaussettes_en_cuir_tanne: 1
+              point_de_developpement: 1
+            text: 1 point de développement et 1 vêtement
+            source: wiki
+          - vitals:
+              hygiene: -30
+            text: -30% d'hygiène
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_boutons
+    name: Salle des boutons vert et rouge
+    category: tezcatlipoca
+    actions:
+      - id: temple_boutons__appuyer_sur_le_bouton_rouge
+        name: Appuyer sur le bouton rouge
+        image: Boutonrouge.jpg
+        retro_id: 3206
+        retro_id_source: guess
+        outcomes:
+          - give:
+              balai_a_pelouse: 1
+            text: 1 balai à pelouse
+            source: wiki
+          - give:
+              baril_de_vin: 1
+            text: 1 baril de vin
+            source: wiki
+          - give:
+              boite_a_pharmacie: 1
+            text: 1 boîte à pharmacie
+            source: wiki
+          - give:
+              boite_d_allumettes: 1
+            text: 1 boîte d'allumettes
+            source: wiki
+          - give:
+              boite_de_pansements: 1
+            text: 1 boîte de pansements
+            source: wiki
+          - give:
+              croquettes_pour_chien: 1
+            text: 1 croquettes pour chien
+            source: wiki
+          - give:
+              fil_et_aiguille: 1
+            text: 1 fil et aiguille
+            source: wiki
+          - give:
+              fusee_de_detresse: 1
+            text: 1 fusée de détresse
+            source: wiki
+          - give:
+              hache_de_bucheron: 1
+            text: 1 hache de bûcheron
+            source: wiki
+          - give:
+              maillet_en_fonte: 1
+            text: 1 maillet en fonte
+            source: wiki
+          - give:
+              marteau_pointe: 1
+            text: 1 marteau-pointe
+            source: wiki
+          - give:
+              petite_scie_a_bois: 1
+            text: 1 petite scie à bois
+            source: wiki
+          - give:
+              pioche_de_mineur: 1
+            text: 1 pioche de mineur
+            source: wiki
+          - give:
+              rateau_de_plage: 1
+            text: 1 râteau de plage
+            source: wiki
+          - give:
+              sachet_de_riz: 1
+            text: 1 sachet de riz
+            source: wiki
+          - give:
+              tube_en_acier: 1
+            text: 1 tube en acier
+            source: wiki
+          - vitals:
+              sante: -20
+            text: -20% de santé
+            source: wiki
+          - vitals:
+              sante: -30
+            text: -30% de santé
+            source: wiki
+          - vitals:
+              sante: -40
+            text: -40% de santé
+            source: wiki
+        source: wiki
+      - id: temple_boutons__appuyer_sur_le_bouton_vert
+        name: Appuyer sur le bouton vert
+        image: Boutonvert.jpg
+        retro_id: 3207
+        retro_id_source: guess
+        outcomes:
+          - give:
+              balai_brosse: 1
+            text: 1 balai-brosse
+            source: wiki
+          - give:
+              barre_de_cereales: 1
+            text: 1 barre de céréales
+            source: wiki
+          - give:
+              bidon_d_essence: 1
+            text: 1 bidon d'essence
+            source: wiki
+          - give:
+              alcool: 1
+            text: 1 bouteille d'alcool
+            source: wiki
+          - give:
+              bouteille_de_the_glace: 1
+            text: 1 bouteille de thé glacé
+            source: wiki
+          - give:
+              fusee_de_detresse: 1
+            text: 1 fusée de détresse
+            source: wiki
+          - give:
+              gobelet_a_cafe: 1
+            text: 1 gobelet à café
+            source: wiki
+          - give:
+              machette_a_bois: 1
+            text: 1 machette à bois
+            source: wiki
+          - give:
+              machette_epaisse: 1
+            text: 1 machette épaisse
+            source: wiki
+          - give:
+              marteau: 1
+            text: 1 marteau
+            source: wiki
+          - give:
+              masse: 1
+            text: 1 masse
+            source: wiki
+          - give:
+              pansement: 1
+            text: 1 pansement
+            source: wiki
+          - give:
+              petit_appeau: 1
+            text: 1 petit appeau
+            source: wiki
+          - give:
+              poste_a_soudure: 1
+            text: 1 poste à soudure
+            source: wiki
+          - give:
+              savon_de_marseille: 1
+            text: 1 savon de Marseille
+            source: wiki
+          - give:
+              scalpel: 1
+            text: 1 scalpel
+            source: wiki
+          - give:
+              touillette_a_cafe: 1
+            text: 1 touillette à café
+            source: wiki
+          - vitals:
+              sante: -10
+            text: -10% de santé
+            source: wiki
+          - vitals:
+              sante: -20
+            text: -20% de santé
+            source: wiki
+          - vitals:
+              sante: -30
+            text: -30% de santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_sport
+    name: Salle de sport
+    category: tezcatlipoca
+    actions:
+      - id: temple_sport__tenter_de_retirer_l_objet
+        name: Tenter de retirer l'objet
+        image: Engrenage.gif
+        retro_id: 3208
+        retro_id_source: guess
+        consumes:
+          casse_noisette: 1
+        outcomes:
+          - give:
+              acier: 1
+            text: 1 acier
+            source: wiki
+          - give:
+              bouteille_en_terre_cuite: 1
+            text: 1 bouteille de terre cuite
+            source: wiki
+          - give:
+              ficelle: 1
+            text: 1 ficelle
+            source: wiki
+          - give:
+              munitions_pour_pistolet_a_silex: 7
+            text: 7 munitions pour pistolet à silex
+            source: wiki
+          - give:
+              peau_argentee: 1
+            text: 1 peau argentée
+            source: wiki
+          - give:
+              pelle_rudimentaire: 1
+            text: 1 pelle rudimentaire
+            source: wiki
+          - give:
+              plaque_de_tole: 1
+            text: 1 plaque en tôle
+            source: wiki
+          - give:
+              sac_de_plantes: 1
+            text: 1 sac de plantes
+            source: wiki
+        source: wiki
+      - id: temple_sport__ramer
+        name: Ramer
+        image: Sallesport.png
+        retro_id: 3209
+        retro_id_source: guess
+        energy: 30
+        consumes:
+          lingette_parfumee: 2
+        outcomes:
+          - give:
+              acier: 2
+            text: 2 aciers
+            source: wiki
+          - give:
+              amidon: 1
+            text: 1 amidon
+            source: wiki
+          - give:
+              billes_de_plomb: 3
+            text: 3 billes de plomb
+            source: wiki
+          - give:
+              bouteille_en_argile_sechee: 1
+            text: 1 bouteille en argile séchée
+            source: wiki
+          - give:
+              bouteille_en_terre_cuite: 1
+            give_max:
+              bouteille_en_terre_cuite: 3
+            text: 1 à 3 bouteilles en terre cuite
+            source: wiki
+          - give:
+              brique: 1
+            text: 1 brique
+            source: wiki
+          - give:
+              colle_d_os: 1
+            text: 1 colle d'os
+            source: wiki
+          - give:
+              cordelette: 2
+            text: 2 cordelettes
+            source: wiki
+          - give:
+              cristaux_luminescents: 1
+            give_max:
+              cristaux_luminescents: 3
+            text: 1 à 3 cristaux luminescents
+            source: wiki
+          - give:
+              elastique: 2
+            give_max:
+              elastique: 3
+            text: 2 à 3 élastiques
+            source: wiki
+          - give:
+              ficelle: 2
+            text: 2 ficelles
+            source: wiki
+          - give:
+              fleches_des_anciens: 4
+            text: 4 flèches des anciens
+            source: wiki
+          - give:
+              fleches_doum_doum: 2
+            text: 2, 7 ou 9 flèches doum-doum
+            source: wiki
+          - give:
+              fleches_doum_doum: 7
+            text: 2, 7 ou 9 flèches doum-doum
+            source: wiki
+          - give:
+              fleches_doum_doum: 9
+            text: 2, 7 ou 9 flèches doum-doum
+            source: wiki
+          - give:
+              fer_de_pioche: 2
+            text: 2 fers de pioche
+            source: wiki
+          - give:
+              fourrure_d_ours_blanc: 2
+            text: 2 fourrures d'ours blanc
+            source: wiki
+          - give:
+              glu: 1
+            give_max:
+              glu: 2
+            text: 1 à 2 glus
+            source: wiki
+          - give:
+              graines: 1
+            give_max:
+              graines: 3
+            text: 1 à 3 graines
+            source: wiki
+          - give:
+              graisse_animale: 3
+            text: 3 graisses animales
+            source: wiki
+          - give:
+              lame_en_fer: 2
+            text: 2 lames en fer
+            source: wiki
+          - give:
+              munitions_pour_pistolet_a_silex: 7
+            give_max:
+              munitions_pour_pistolet_a_silex: 8
+            text: 7 à 8 munitions pour pistolet à silex
+            source: wiki
+          - give:
+              outils_de_poterie_en_os: 2
+            give_max:
+              outils_de_poterie_en_os: 3
+            text: 2 à 3 outils de poterie en os
+            source: wiki
+          - give:
+              peau_argentee: 2
+            text: 2 peaux argentées
+            source: wiki
+          - give:
+              plaque_de_cuivre: 2
+            text: 2 plaques en cuivre
+            source: wiki
+          - give:
+              plaque_de_tole: 3
+            text: 3 plaques en tôle
+            source: wiki
+          - give:
+              poignee_en_bois: 2
+            text: 2 poignées en bois
+            source: wiki
+          - give:
+              pointe_en_fer: 3
+            text: 3 pointes en fer
+            source: wiki
+          - give:
+              pointe_en_tole: 1
+            text: 1 pointe en tôle
+            source: wiki
+          - give:
+              point_de_developpement: 15
+            vitals:
+              sante: 50
+            text: 15 points de développement, +50% de santé
+            source: wiki
+          - give:
+              sac_de_plantes: 1
+            give_max:
+              sac_de_plantes: 2
+            text: 1 à 2 sacs de plantes
+            source: wiki
+          - give:
+              tissu_de_polissage: 3
+            text: 3 tissus de polissage
+            source: wiki
+          - give:
+              toile_impermeable: 3
+            text: 3 toiles imperméables
+            source: wiki
+          - vitals:
+              hygiene: -100
+              sante: 20
+              soif: -50
+            text: +20% de santé, -100% d'hygiène et -50% de soif
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_devs
+    name: Salle des Devs
+    category: tezcatlipoca
+    actions:
+      - id: temple_devs__leur_masser_les_pieds
+        name: Leur masser les pieds
+        image: Masserpieds.gif
+        retro_id: 3210
+        retro_id_source: guess
+        consumes:
+          bouteille_d_huile: 1
+          sureau_noir: 10
+        outcomes:
+          - give:
+              armoire_normande: 1
+              point_de_developpement: 5
+            text: 1 armoire normande
+            source: wiki
+          - give:
+              balai_a_pelouse: 1
+              point_de_developpement: 5
+            text: 1 balai à pelouse
+            source: wiki
+          - give:
+              balai_brosse: 1
+              point_de_developpement: 5
+            text: 1 balai-brosse
+            source: wiki
+          - give:
+              casse_noisette: 1
+              point_de_developpement: 5
+            text: 1 casse-noisettes
+            source: wiki
+          - give:
+              ciseaux_a_tole: 1
+              point_de_developpement: 5
+            text: 1 ciseaux à tôle
+            source: wiki
+          - give:
+              couteau_belge: 1
+              point_de_developpement: 5
+            text: 1 couteau belge
+            source: wiki
+          - give:
+              escabeau: 1
+              point_de_developpement: 5
+            text: 1 escabeau
+            source: wiki
+          - give:
+              feuille_de_bananier: 1
+              point_de_developpement: 5
+            text: 1 feuille de bananier
+            source: wiki
+          - give:
+              fruits_exotiques: 1
+              point_de_developpement: 5
+            text: 1 fruit exotique
+            source: wiki
+          - give:
+              godet_de_fortune: 1
+              point_de_developpement: 5
+            text: 1 godet de fortune
+            source: wiki
+          - give:
+              grosse_branche: 1
+              point_de_developpement: 5
+            text: 1 grosse branche
+            source: wiki
+          - give:
+              hache_de_bucheron: 1
+              point_de_developpement: 5
+            text: 1 hache de bûcheron
+            source: wiki
+          - give:
+              machette_a_bois: 1
+              point_de_developpement: 5
+            text: 1 machette à bois
+            source: wiki
+          - give:
+              machette_epaisse: 1
+              point_de_developpement: 5
+            text: 1 machette épaisse
+            source: wiki
+          - give:
+              maillet_en_fonte: 1
+              point_de_developpement: 5
+            text: 1 maillet en fonte
+            source: wiki
+          - give:
+              marteau: 1
+              point_de_developpement: 5
+            text: 1 marteau
+            source: wiki
+          - give:
+              marteau_pointe: 1
+              point_de_developpement: 5
+            text: 1 marteau-pointe
+            source: wiki
+          - give:
+              masse: 1
+              point_de_developpement: 5
+            text: 1 masse
+            source: wiki
+          - give:
+              panier_en_osier: 1
+              point_de_developpement: 5
+            text: 1 panier en osier
+            source: wiki
+          - give:
+              petite_scie_a_bois: 1
+              point_de_developpement: 5
+            text: 1 petite scie à bois
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              poisson_d_avril: 1
+            text: 1 poisson d'avril
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              poste_a_soudure: 1
+            text: 1 poste à soudure
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              ramette_de_papier: 1
+            text: 1 ramette de papier
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              rateau_de_plage: 1
+            text: 1 râteau de plage
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              sac_de_plantes: 1
+            text: 1 sac de plantes
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              scalpel: 1
+            text: 1 scalpel
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              scie_a_metaux: 1
+            text: 1 scie à métaux
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              secateur: 1
+            text: 1 sécateur
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              squelette_d_animal: 1
+            text: 1 squelette animal
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              statue_grecque: 1
+            text: 1 statue grecque
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              vieille_couverture: 1
+            text: 1 vieille couverture
+            source: wiki
+          - vitals:
+              sante: -15
+            text: -15% de santé
+            source: wiki
+        source: wiki
+      - id: temple_devs__leur_offrir_1_bouquet
+        name: Leur offrir 1 bouquet
+        image: Bouquet.gif
+        retro_id: 3211
+        retro_id_source: guess
+        consumes:
+          betoine: 20
+          joubarbe: 20
+          saponaire: 20
+          serpolet: 20
+        outcomes:
+          - give:
+              bisou_de_yapadesouci: 1
+              point_de_developpement: 8
+            text: 8 points de développement et un bisou de YaPaDeSouci
+            source: wiki
+          - vitals:
+              sante: -15
+            text: -15% de santé
+            source: wiki
+        source: wiki
+      - id: temple_devs__preparer_un_barbecue
+        name: Préparer un barbecue
+        image: Barbecue.gif
+        retro_id: 3212
+        retro_id_source: guess
+        consumes:
+          baril_de_vin: 1
+          bois: 100
+          boite_d_allumettes: 1
+          pointe_en_tole: 3
+          viande: 50
+        outcomes:
+          - give:
+              arc_rudimentaire: 1
+              balai_a_pelouse: 1
+              point_de_developpement: 10
+            text: 1 balai à pelouse, 1 arc rudimentaire et 3 appâts d'herbe
+            source: wiki
+          - give:
+              balai_a_pelouse: 1
+              boomerang_en_ivoire: 1
+              point_de_developpement: 10
+            text: 1 balai à pelouse, 1 boomerang en ivoire et 3 appâts de graines
+            source: wiki
+          - give:
+              balai_a_pelouse: 1
+              fronde: 1
+              point_de_developpement: 10
+            text: 1 balai à pelouse, 1 fronde et 3 appâts de viandes puantes
+            source: wiki
+          - give:
+              balai_a_pelouse: 1
+              hallebarde: 1
+              point_de_developpement: 10
+            text: 1 balai à pelouse, 1 hallebarde et 3 appâts de légumes
+            source: wiki
+          - give:
+              arc_des_anciens: 1
+              baril_de_vin: 1
+              point_de_developpement: 10
+            text: 1 baril de vin, 1 arc des anciens et 3 appâts de graines
+            source: wiki
+          - give:
+              baril_de_vin: 1
+              point_de_developpement: 10
+              sabre_pirate: 1
+            text: 1 baril de vin, 1 sabre pirate et 3 appâts pour carnassiers
+            source: wiki
+          - give:
+              baril_de_vin: 1
+              point_de_developpement: 10
+              sagaie: 1
+            text: 1 baril de vin, 1 sagaie et 3 appâts exotiques
+            source: wiki
+          - give:
+              arc_de_chasse: 1
+              boite_a_pharmacie: 1
+              point_de_developpement: 10
+            text: 1 boîte à pharmacie, 1 arc de chasse et 3 appâts de poissons
+            source: wiki
+          - give:
+              arc_des_anciens: 1
+              boite_a_pharmacie: 1
+              point_de_developpement: 10
+            text: 1 boîte à pharmacie, 1 arc des anciens et 3 appâts pour prédateurs
+            source: wiki
+          - give:
+              boite_a_pharmacie: 1
+              epee_de_ceremonie: 1
+              point_de_developpement: 10
+            text: 1 boîte à pharmacie, 1 épée de cérémonie et 3 appâts pour grands carnassiers
+            source: wiki
+          - give:
+              boite_a_pharmacie: 1
+              point_de_developpement: 10
+              sagaie: 1
+            text: 1 boîte à pharmacie, 1 sagaie et 3 appâts exotiques
+            source: wiki
+          - give:
+              boite_d_allumettes: 1
+              hallebarde: 1
+              point_de_developpement: 10
+            text: 1 boîte d'allumettes, 1 hallebarde et 3 appâts bouillis
+            source: wiki
+          - give:
+              boite_d_allumettes: 1
+              point_de_developpement: 10
+              sagaie: 1
+            text: 1 boîte d'allumettes, 1 sagaie et 3 appâts de viande fine
+            source: wiki
+          - give:
+              boite_d_allumettes: 1
+              point_de_developpement: 10
+              sarbacane_etrange: 1
+            text: 1 boîte d'allumettes, 1 sarbacane étrange et 3 appâts de graines
+            source: wiki
+          - give:
+              arc_des_anciens: 1
+              boite_de_pansements: 1
+              point_de_developpement: 10
+            text: 1 boîte de pansements, 1 arc des anciens et 3 appâts pour carnassiers
+            source: wiki
+          - give:
+              boite_de_pansements: 1
+              boomerang_en_os: 1
+              point_de_developpement: 10
+            text: 1 boîte de pansements, 1 boomerang en os et 3 appâts pour prédateurs
+            source: wiki
+          - give:
+              boite_de_pansements: 1
+              epee_de_l_elu: 1
+              point_de_developpement: 10
+            text: 1 boîte de pansements, 1 épée de l'élu et 3 appâts de poissons
+            source: wiki
+          - give:
+              boite_de_pansements: 1
+              hallebarde: 1
+              point_de_developpement: 10
+            text: 1 boîte de pansements, 1 hallebarde et 3 appâts de poissons
+            source: wiki
+          - give:
+              boite_de_pansements: 1
+              lance: 1
+              point_de_developpement: 10
+            text: 1 boîte de pansements, 1 lance et 3 appâts de graines
+            source: wiki
+          - give:
+              boite_de_pansements: 1
+              point_de_developpement: 10
+              sagaie: 1
+            text: 1 boîte de pansements, 1 sagaie et 3 appâts d'insectes
+            source: wiki
+          - give:
+              coutelas_en_os: 1
+              croquettes_pour_chien: 1
+              point_de_developpement: 10
+            text: 1 croquettes pour chien, 1 coutelas en os et 3 appâts bouillis
+            source: wiki
+          - give:
+              croquettes_pour_chien: 1
+              hallebarde: 1
+              point_de_developpement: 10
+            text: 1 croquettes pour chien, 1 hallebarde et 3 appâts de poissons
+            source: wiki
+          - give:
+              croquettes_pour_chien: 1
+              lance: 1
+              point_de_developpement: 10
+            text: 1 croquettes pour chien, 1 lance et 3 appâts de poissons
+            source: wiki
+          - give:
+              croquettes_pour_chien: 1
+              point_de_developpement: 10
+              sabre_pirate: 1
+            text: 1 croquettes pour chien, 1 sabre pirate et 3 appâts de légumes
+            source: wiki
+          - give:
+              fil_et_aiguille: 1
+              hache_de_ceremonie: 1
+              point_de_developpement: 10
+            text: 1 fil et aiguille, 1 hache de cérémonie et 3 appâts de viandes puantes
+            source: wiki
+          - give:
+              fil_et_aiguille: 1
+              point_de_developpement: 10
+              sagaie_lourde: 1
+            text: 1 fil et aiguille, 1 sagaie lourde et 3 appâts d'insectes
+            source: wiki
+          - give:
+              fusee_de_detresse: 1
+              point_de_developpement: 10
+              sabre_de_rackham: 1
+            text: 1 fusée de détresse, 1 sabre de Rackham et 3 appâts bouillis
+            source: wiki
+          - give:
+              arc_de_chasse: 1
+              hache_de_bucheron: 1
+              point_de_developpement: 10
+            text: 1 hache de bûcheron, 1 arc de chasse et 3 appâts pour prédateurs
+            source: wiki
+          - give:
+              arc_des_anciens: 1
+              hache_de_bucheron: 1
+              point_de_developpement: 10
+            text: 1 hache de bûcheron, 1 arc des anciens et 3 appâts exotiques
+            source: wiki
+          - give:
+              epee_de_ceremonie: 1
+              hache_de_bucheron: 1
+              point_de_developpement: 10
+            text: 1 hache de bucheron, 1 épée de cérémonie et 3 appâts pour carnassiers
+            source: wiki
+          - give:
+              epee_magnetique: 1
+              hache_de_bucheron: 1
+              point_de_developpement: 10
+            text: 1 hache de bucheron, 1 épée magnétique et 3 appâts de légumes
+            source: wiki
+          - give:
+              hache_de_bucheron: 1
+              hache_double_rudimentaire: 1
+              point_de_developpement: 10
+            text: 1 hache de bucheron, 1 hache double rudimentaire et 3 appâts de graines
+            source: wiki
+          - give:
+              hache_de_bucheron: 1
+              point_de_developpement: 10
+              sagaie: 1
+            text: 1 hache de bûcheron, 1 sagaie et 3 appâts d'herbe
+            source: wiki
+          - give:
+              hache_de_bucheron: 1
+              point_de_developpement: 10
+              sarbacane_etrange: 1
+            text: 1 hache de bûcheron, 1 sarbacane étrange et 3 appâts de viandes puante
+            source: wiki
+          - give:
+              arc_de_chasse: 1
+              maillet_en_fonte: 1
+              point_de_developpement: 10
+            text: 1 maillet en fonte, 1 arc de chasse et 3 appâts de légumes
+            source: wiki
+          - give:
+              epee_de_l_elu: 1
+              maillet_en_fonte: 1
+              point_de_developpement: 10
+            text: 1 maillet en fonte, 1 épée de l'élu et 3 appâts de poissons
+            source: wiki
+          - give:
+              fronde_de_chasse: 1
+              maillet_en_fonte: 1
+              point_de_developpement: 10
+            text: 1 maillet en fonte, 1 fronde de chasse et 3 appâts de légumes
+            source: wiki
+          - give:
+              fronde_de_chasse: 1
+              maillet_en_fonte: 1
+              point_de_developpement: 10
+            text: 1 maillet en fonte, 1 fronde de chasse et 3 appâts pour prédateurs
+            source: wiki
+          - give:
+              hache_de_ceremonie: 1
+              maillet_en_fonte: 1
+              point_de_developpement: 10
+            text: 1 maillet en fonte, 1 hache de cérémonie et 3 appâts exotiques
+            source: wiki
+          - give:
+              lance: 1
+              maillet_en_fonte: 1
+              point_de_developpement: 10
+            text: 1 maillet en fonte, 1 lance et 3 appâts de graines
+            source: wiki
+          - give:
+              epee_de_ceremonie: 1
+              marteau_pointe: 1
+              point_de_developpement: 10
+            text: 1 marteau-pointe, 1 épée de cérémonie et 3 appâts de viande fine
+            source: wiki
+          - give:
+              epee_rudimentaire: 1
+              marteau_pointe: 1
+              point_de_developpement: 10
+            text: 1 marteau-pointe, 1 épée rudimentaire et 3 appâts bouillis
+            source: wiki
+          - give:
+              lance: 1
+              marteau_pointe: 1
+              point_de_developpement: 10
+            text: 1 marteau-pointe, 1 lance et 3 appâts pour grands carnassiers
+            source: wiki
+          - give:
+              arc_des_anciens: 1
+              petite_scie_a_bois: 1
+              point_de_developpement: 10
+            text: 1 petite scie à bois, 1 arc des anciens et 3 appâts de viande fine
+            source: wiki
+          - give:
+              arc_rudimentaire: 1
+              petite_scie_a_bois: 1
+              point_de_developpement: 10
+            text: 1 petite scie à bois, 1 arc rudimentaire et 3 appâts pour prédateurs
+            source: wiki
+          - give:
+              hache_rudimentaire: 1
+              petite_scie_a_bois: 1
+              point_de_developpement: 10
+            text: 1 petite scie à bois, 1 hache rudimentaire et 3 appâts d'herbe
+            source: wiki
+          - give:
+              petite_scie_a_bois: 1
+              point_de_developpement: 10
+              sabre_pirate: 1
+            text: 1 petite scie à bois, 1 sabre pirate et 3 appâts pour grands carnassiers
+            source: wiki
+          - give:
+              petite_scie_a_bois: 1
+              point_de_developpement: 10
+              sagaie: 1
+            text: 1 petite scie à bois, 1 sagaie et 3 appâts de viandes puantes
+            source: wiki
+          - give:
+              epee_de_ceremonie: 1
+              pioche_de_mineur: 1
+              point_de_developpement: 10
+            text: 1 pioche de mineur, 1 épée de cérémonie et 3 appâts bouillis
+            source: wiki
+          - give:
+              epee_de_ceremonie: 1
+              pioche_de_mineur: 1
+              point_de_developpement: 10
+            text: 1 pioche de mineur, 1 épée de cérémonie et 3 appâts d'insectes
+            source: wiki
+          - give:
+              fronde: 1
+              pioche_de_mineur: 1
+              point_de_developpement: 10
+            text: 1 pioche de mineur, 1 fronde et 3 appâts d'herbe
+            source: wiki
+          - give:
+              hache_de_ceremonie: 1
+              pioche_de_mineur: 1
+              point_de_developpement: 10
+            text: 1 pioche de mineur, 1 hache de cérémonie et 3 appâts de crustacés
+            source: wiki
+          - give:
+              epee_de_ceremonie: 1
+              point_de_developpement: 10
+              rateau_de_plage: 1
+            text: 1 râteau de plage, 1 épée de cérémonie et 3 appâts de crustacés
+            source: wiki
+          - give:
+              point_de_developpement: 10
+              rateau_de_plage: 1
+              sabre_pirate: 1
+            text: 1 râteau de plage, 1 sabre de pirate et 3 appâts pour prédateurs
+            source: wiki
+          - give:
+              point_de_developpement: 10
+              rateau_de_plage: 1
+              sabre_de_rackham: 1
+            text: 1 râteau de plage, 1 sabre de Rackham et 3 appâts de légumes
+            source: wiki
+          - give:
+              point_de_developpement: 10
+              rateau_de_plage: 1
+              sagaie: 1
+            text: 1 râteau de plage, 1 sagaie et 3 appâts de graines
+            source: wiki
+          - give:
+              arc_de_chasse: 1
+              point_de_developpement: 10
+              sachet_de_riz: 1
+            text: 1 sachet de riz, 1 arc de chasse et 3 appâts pour prédateurs
+            source: wiki
+          - give:
+              point_de_developpement: 10
+              tube_en_acier: 1
+            text: 1 tube en acier, 1 épée de l'élue 3 appâts pour carnassiers
+            source: wiki
+          - give:
+              hache_double_rudimentaire: 1
+              point_de_developpement: 10
+              tube_en_acier: 1
+            text: 1 tube en acier, 1 hache double rudimentaire et 3 appâts d'herbe
+            source: wiki
+          - give:
+              javelot: 1
+              point_de_developpement: 10
+              tube_en_acier: 1
+            text: 1 tube en acier, 1 javelot et 3 appâts bouillis
+            source: wiki
+          - give:
+              lance: 1
+              point_de_developpement: 10
+              tube_en_acier: 1
+            text: 1 tube en acier, 1 lance et 3 appâts de poissons
+            source: wiki
+          - vitals:
+              energie: -5
+              sante: -10
+            text: -5% d'énergie et -10% de santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_tubes
+    name: Salle des tubes
+    category: tezcatlipoca
+    actions:
+      - id: temple_tubes__tenter_de_retirer_un_tube
+        name: Tenter de retirer un tube
+        image: Tenter_de_retirer_un_tube.jpg
+        retro_id: 3213
+        retro_id_source: guess
+        outcomes:
+          - give:
+              tube_en_acier: 1
+            text: 1 tube en acier
+            source: wiki
+          - vitals:
+              sante: -15
+            disease: infection
+            text: -15% de santé et une infection
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_baiser
+    name: Salle de la statue de marbre
+    category: aphrodite
+    actions:
+      - id: temple_baiser__embrasser_la_statue
+        name: Embrasser la statue
+        image: Kissstatue.gif
+        retro_id: 3214
+        retro_id_source: guess
+        consumes:
+          bisou_de_yapadesouci: 1
+        outcomes:
+          - give:
+              lingette_parfumee: 1
+            text: 1 lingette parfumée
+            source: wiki
+          - give:
+              rasoir_jetable: 1
+            text: 1 rasoir jetable kic
+            source: wiki
+          - give:
+              savon_de_marseille: 1
+            text: 1 savon de Marseille
+            source: wiki
+          - give:
+              point_de_developpement: 1
+            text: 1 point de développement
+            source: wiki
+        lacking:
+          vitals:
+            sante: -10
+          text: 'La statue vous gifle : vous n''avez aucun bisou à lui donner.'
+          source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_eau
+    name: Salle de l'eau
+    category: aphrodite
+    actions:
+      - id: temple_eau__boucher_la_porte_et_se_laisser_porter_par_l_eau
+        name: Boucher la porte et se laisser porter par l'eau
+        image: Boucherporte.png
+        retro_id: 3215
+        retro_id_source: guess
+        outcomes:
+          - give:
+              bottes_de_pirate: 1
+              pantalon_de_pirate: 1
+              point_de_developpement: 5
+              tricorne_de_pirate: 1
+              veste_de_pirate: 1
+            text: Une tenue de pirate
+            source: wiki
+          - wear_all: 15
+            vitals:
+              sante: -60
+            text: -60% de santé, -15 points de solidité à tout votre équipement
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_ours
+    name: Salle de l'ours blanc
+    category: aphrodite
+    actions:
+      - id: temple_ours__faire_confiance_a_son_instinct
+        name: Faire confiance à son instinct
+        image: Oursblanc.jpg
+        retro_id: 3216
+        retro_id_source: guess
+        outcomes:
+          - give:
+              viande: 10
+            give_max:
+              viande: 30
+            vitals:
+              hygiene: -20
+            text: 10, 20 ou 30 viandes, -20% d'hygiène
+            source: wiki
+          - fight: ours_blanc_en_colere
+            text: Combat contre un ours blanc en colère
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_chapeau
+    name: Salle du chapeau
+    category: aphrodite
+    actions:
+      - id: temple_chapeau__mettre_le_chapeau_sur_sa_tete
+        name: Mettre le chapeau sur sa tête
+        image: Chapeau.gif
+        retro_id: 3217
+        retro_id_source: guess
+        outcomes:
+          - give:
+              balai_a_pelouse: 1
+              point_de_developpement: 5
+            text: 1 balai à pelouse
+            source: wiki
+          - give:
+              baril_de_vin: 1
+              point_de_developpement: 5
+            text: 1 baril de vin
+            source: wiki
+          - give:
+              boite_a_pharmacie: 1
+              point_de_developpement: 5
+            text: 1 boîte à pharmacie
+            source: wiki
+          - give:
+              boite_d_allumettes: 1
+              point_de_developpement: 5
+            text: 1 boîte d'allumettes
+            source: wiki
+          - give:
+              boite_de_pansements: 1
+              point_de_developpement: 5
+            text: 1 boîte de pansements
+            source: wiki
+          - give:
+              croquettes_pour_chien: 1
+              point_de_developpement: 5
+            text: 1 croquettes pour chien
+            source: wiki
+          - give:
+              fil_et_aiguille: 1
+              point_de_developpement: 5
+            text: 1 fil et aiguille
+            source: wiki
+          - give:
+              fusee_de_detresse: 1
+              point_de_developpement: 5
+            text: 1 fusée de détresse
+            source: wiki
+          - give:
+              hache_de_bucheron: 1
+              point_de_developpement: 5
+            text: 1 hache de bûcheron
+            source: wiki
+          - give:
+              maillet_en_fonte: 1
+              point_de_developpement: 5
+            text: 1 maillet en fonte
+            source: wiki
+          - give:
+              marteau_pointe: 1
+              point_de_developpement: 5
+            text: 1 marteau-pointe
+            source: wiki
+          - give:
+              pioche_de_mineur: 1
+              point_de_developpement: 5
+            text: 1 pioche de mineur
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              rateau_de_plage: 1
+            text: 1 râteau de plage
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              sachet_de_riz: 1
+            text: 1 sachet de riz
+            source: wiki
+          - give:
+              point_de_developpement: 5
+              tube_en_acier: 1
+            text: 1 tube en acier
+            source: wiki
+          - vitals:
+              hygiene: -15
+              sante: -15
+            text: -15% de santé et -15% d'hygiène
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_cafe
+    name: Salle du café chaud
+    actions:
+      - id: temple_cafe__preparer_un_cafe_chaud
+        name: Préparer un café chaud
+        image: Cafe.png
+        retro_id: 3218
+        retro_id_source: guess
+        consumes:
+          gobelet_a_cafe: 1
+          graines_de_guarana: 1
+          sucre: 5
+          touillette_a_cafe: 1
+        outcomes:
+          - give:
+              cafe_chaud: 1
+              point_de_developpement: 5
+            text: 1 café chaud et 5 points de développement
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_oeuf
+    name: Salle de l'œuf géant
+    actions:
+      - id: temple_oeuf__ramasser_l_oeuf_geant
+        name: Ramasser l'œuf géant
+        image: Ramasser_un_oeuf_géant.gif
+        retro_id: 3219
+        retro_id_source: guess
+        outcomes:
+          - give:
+              maxi_oeuf_au_plat: 1
+              point_de_developpement: 2
+            text: 1 maxi œuf sur le plat et 2 points de développement
+            source: wiki
+          - give:
+              oeuf_geant: 1
+              point_de_developpement: 5
+            text: 1 œuf géant et 5 points de développement
+            source: wiki
+          - vitals:
+              sante: -25
+            text: -25% de santé
+            source: wiki
+          - lose_slot: pieds
+            vitals:
+              sante: -25
+            text: -25% de santé ainsi que vos bottes
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_automates
+    name: Salle des automates
+    actions:
+      - id: temple_automates__fouiller_les_automates
+        name: Fouiller les automates
+        image: Automates.png
+        retro_id: 3220
+        retro_id_source: guess
+        consumes:
+          loupe: 1
+        outcomes:
+          - give:
+              dentier_abime: 1
+            text: 1 dentier abîmé
+            source: wiki
+          - give:
+              elastique: 1
+              pointe_en_fer: 1
+              pointe_en_tole: 2
+            give_max:
+              elastique: 5
+              pointe_en_fer: 5
+              pointe_en_tole: 5
+            text: 1 à 5 élastiques, 2 à 5 pointes en tôle et 1 à 5 pointes en fer
+            source: wiki
+          - give:
+              masse: 1
+            text: 1 masse
+            source: wiki
+          - give:
+              petit_appeau: 1
+            text: 1 petit appeau
+            source: wiki
+          - give:
+              savon_de_marseille: 1
+            text: 1 savon de Marseille
+            source: wiki
+          - give:
+              touillette_a_cafe: 1
+            text: 1 touillette à café
+            source: wiki
+          - give:
+              tube_en_acier: 1
+            text: 1 tube en acier
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_enigme
+    name: Inscription de l'énigme
+    actions:
+      - id: temple_enigme__lire_l_inscription
+        name: Lire l'inscription
+        image: Inscription.png
+        retro_id: 3221
+        retro_id_source: guess
+        outcomes:
+          - text: 'Vous soufflez sur la poussière qui recouvre à moitié les caractères et pouvez lire : « Pour un survivant, l''accoutrement se passe de codes, pour vous en convaincre, rendez-vous à la source. »'
+            source: wiki
+        opens: enigme
+        source: wiki
+      - id: temple_enigme__tenter_la_resolution_de_l_enigme
+        name: Tenter la résolution de l'énigme
+        image: Enigme.png
+        retro_id: 3222
+        retro_id_source: guess
+        outcomes:
+          - give:
+              bisou_de_yapadesouci: 1
+            text: 1 bisou de YaPaDeSouci
+            source: wiki
+        in: enigme
+        riddle:
+          - capuche_en_peau_d_ours_blanc
+          - veste_en_peau_d_ours_blanc
+          - pantalon_en_peau_d_ours_blanc
+          - bottes_en_peau_d_ours_blanc
+          - griffe_gauche_d_ours_blanc
+          - griffe_droite_d_ours_blanc
+        source: wiki
+    source: wiki
+  - id: temple_os
+    name: Salle des os
+    actions:
+      - id: temple_os__tenter_d_arracher_un_os
+        name: Tenter d'arracher un os
+        image: Tenter_d'arracher_un_aos.gif
+        retro_id: 3223
+        retro_id_source: guess
+        consumes:
+          marteau: 1
+        outcomes:
+          - give:
+              balai_brosse: 3
+              houille: 7
+            text: 3 balais-brosses et 7 houilles
+            source: wiki
+          - give:
+              dent_cariee: 1
+            text: 1 dent cariée
+            source: wiki
+          - give:
+              gobelet_a_cafe: 1
+              houille: 5
+            text: 1 gobelet à café et 5 houilles
+            source: wiki
+          - give:
+              marteau: 3
+              obsidienne: 9
+            text: 3 marteaux et 9 obsidiennes
+            source: wiki
+          - give:
+              masse: 2
+              quartz: 9
+            text: 2 masses et 9 quartz
+            source: wiki
+          - give:
+              os: 4
+            give_max:
+              os: 16
+            vitals:
+              sante: -20
+            text: 4 à 16 os mais -20% de santé
+            source: wiki
+          - give:
+              corindon: 5
+              pansement: 2
+            text: 2 pansements et 5 corindons
+            source: wiki
+          - give:
+              fer: 5
+              poste_a_soudure: 2
+            text: 2 postes à soudure et 5 fers
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_tomates
+    name: Salle des tomates tueuses
+    category: thor
+    actions:
+      - id: temple_tomates__combattre_les_tomates_tueuses
+        name: Combattre les tomates tueuses
+        image: Les_Tomates_Furieuses.gif
+        retro_id: 3224
+        retro_id_source: guess
+        outcomes:
+          - give:
+              dent_cariee: 1
+            vitals:
+              sante: -95
+            text: 1 dent cariée et -95% de santé
+            source: wiki
+          - vitals:
+              sante: -30
+            text: -30% de santé
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_legionnaire
+    name: Salle de garde de légionnaire
+    category: thor
+    actions:
+      - id: temple_legionnaire__inserer_quelque_chose_dans_le_trou
+        name: Insérer quelque chose dans le trou
+        image: Insérer_quelque_chose_dans_le_trou.gif
+        retro_id: 3225
+        retro_id_source: guess
+        outcomes:
+          - lose:
+              feuille: 10
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              feuille: 50
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              feuille: 100
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              feuille: 150
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              feuille: 200
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              tissu: 10
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              tissu: 50
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              tissu: 100
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              tissu: 150
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              tissu: 200
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              tole: 10
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              tole: 50
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              tole: 100
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              tole: 150
+            text: Le trou avale vos ressources.
+            source: wiki
+          - lose:
+              tole: 200
+            text: Le trou avale vos ressources.
+            source: wiki
+        source: wiki
+      - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_casque
+        name: Tirer sur une chaînette au hasard (casque)
+        image: Tirer_sur_une_chainette_au_hasard_casque.gif
+        retro_id: 3226
+        retro_id_source: guess
+        outcomes:
+          - give:
+              casque_de_legionnaire: 1
+              point_de_developpement: 10
+            text: 1 casque de légionnaire, 10 points de développement
+            source: wiki
+          - vitals:
+              sante: -30
+            text: -30% de santé
+            source: wiki
+        source: wiki
+      - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_armure
+        name: Tirer sur une chaînette au hasard (armure)
+        image: Tirer_sur_une_chainette_au_hasard_armure.gif
+        retro_id: 3227
+        retro_id_source: guess
+        outcomes:
+          - give:
+              plastron_de_legionnaire: 1
+              point_de_developpement: 10
+            text: 1 armure du légionnaire, 10 points de développement
+            source: wiki
+          - give:
+              fil_de_fer: 3
+            text: 3 fils de fer
+            source: wiki
+          - vitals:
+              sante: -30
+            text: -30% de santé
+            source: wiki
+        source: wiki
+      - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_pantalon
+        name: Tirer sur une chaînette au hasard (pantalon)
+        image: Tirer_sur_une_chainette_au_hasard_pentallon.gif
+        retro_id: 3228
+        retro_id_source: guess
+        outcomes:
+          - give:
+              ceinturon_de_legionnaire: 1
+              point_de_developpement: 10
+            text: 1 ceinturon de légionnaire, 10 points de développement
+            source: wiki
+          - give:
+              fil_de_fer: 3
+            text: 3 fils de fer
+            source: wiki
+          - give:
+              point_de_developpement: 1
+            text: 1 point de développement
+            source: wiki
+          - vitals:
+              sante: -30
+            text: -30% de santé
+            source: wiki
+        source: wiki
+      - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_chaussures
+        name: Tirer sur une chaînette au hasard (chaussures)
+        image: Tirer_sur_une_chainette_au_hasard_chausure.gif
+        retro_id: 3229
+        retro_id_source: guess
+        outcomes:
+          - give:
+              fil_de_fer: 3
+            text: 3 fils de fer
+            source: wiki
+          - give:
+              point_de_developpement: 10
+              sandales_de_legionnaire: 1
+            text: 1 sandale de légionnaire, 10 points de développement
+            source: wiki
+        source: wiki
+      - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_main_gauche
+        name: Tirer sur une chaînette au hasard (main gauche)
+        image: Tirer_sur_une_chainette_au_hasard_gauche.gif
+        retro_id: 3230
+        retro_id_source: guess
+        outcomes:
+          - give:
+              fil_de_fer: 3
+            text: 3 fils de fer
+            source: wiki
+          - give:
+              poignet_de_force_gauche_de_legionnaire: 1
+              point_de_developpement: 10
+            text: 1 poignet de force gauche de légionnaire, 10 points de développement
+            source: wiki
+        source: wiki
+      - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_main_droite
+        name: Tirer sur une chaînette au hasard (main droite)
+        image: Tirer_sur_une_chainette_au_hasard_droite.gif
+        retro_id: 3231
+        retro_id_source: guess
+        outcomes:
+          - give:
+              poignet_de_force_droit_de_legionnaire: 1
+              point_de_developpement: 10
+            text: 1 poignet de force droit de légionnaire, 10 points de développement
+            source: wiki
+        source: wiki
+      - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_dague
+        name: Tirer sur une chaînette au hasard (dague)
+        image: Tirer_sur_une_chainette_au_hasard_arme.gif
+        retro_id: 3232
+        retro_id_source: guess
+        outcomes:
+          - give:
+              fil_de_fer: 3
+            text: 3 fils de fer
+            source: wiki
+          - give:
+              glaive_de_legionnaire: 1
+              point_de_developpement: 10
+            text: 1 glaive de légionnaire, 10 points de développement
+            source: wiki
+          - give:
+              point_de_developpement: 1
+            text: 1 point de développement
+            source: wiki
+          - vitals:
+              sante: -30
+            text: -30% de santé
+            source: wiki
+        source: wiki
+      - id: temple_legionnaire__tirer_sur_une_chainette_au_hasard_bouclier
+        name: Tirer sur une chaînette au hasard (bouclier)
+        image: Tirer_sur_une_chainette_au_hasard_bouclier.gif
+        retro_id: 3233
+        retro_id_source: guess
+        outcomes:
+          - give:
+              bouclier_de_legionnaire: 1
+              point_de_developpement: 10
+            text: 1 bouclier de légionnaire, 10 points de développement
+            source: wiki
+          - give:
+              fil_de_fer: 3
+            text: 3 fils de fer
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_fontaine
+    name: Fontaine des devs
+    actions:
+      - id: temple_fontaine__jeter_mes_points_de_dev_dans_la_fontaine
+        name: Jeter mes points de dev dans la fontaine
+        image: Jeter_mes_points_de_dev_dans_la_fontaine.gif
+        retro_id: 3234
+        retro_id_source: guess
+        outcomes:
+          - text: Vous jetez vos points de développement.
+            source: wiki
+        repeat: true
+        fountain: true
+        source: wiki
+    source: wiki
+  - id: temple_survivant
+    name: Le Survivant
+    source: wiki
+  - id: temple_starlette
+    name: La Starlette
+    source: wiki
+  - id: temple_vieux
+    name: Le Petit Vieux
+    source: wiki
+  - id: temple_marine
+    name: Le Marine
+    source: wiki
+  - id: temple_loup_garou
+    name: Le Loup-garou
+    source: wiki
+  - id: temple_sataniste
+    name: Le Sataniste
+    actions:
+      - id: temple_sataniste__signer_le_pacte
+        name: Signer le pacte
+        image: Signer_le_pacte_(énergie_infinie,_coffre_de_l'armure_de_l'élu...).gif
+        retro_id: 3235
+        retro_id_source: guess
+        outcomes:
+          - vitals:
+              sante: -85
+            exit: true
+            text: Sans prendre le temps de lire, vous écrivez votre nom avec une encre d'un rouge sang. Tout devient soudainement flou, la pièce tourne et la dernière chose dont vous vous souviendrez sera le rire machiavélique de l'homme.
+            source: wiki
+        source: wiki
+    source: wiki
+  - id: temple_botaniste
+    name: Le Botaniste
     source: wiki
   - id: salle_des_papillons_1
     name: Salle des papillons (1)

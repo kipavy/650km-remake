@@ -1997,6 +1997,14 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: dentier_humide
+  name: Dentier humide
+  image: Dentier.png
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: guess
 - id: detecteur_de_minerai_a_spectre_faible
   name: Détecteur de minerai à spectre faible
   image: Détecteur_de_minerai_à_spectre_faible.gif
@@ -4300,6 +4308,14 @@
   description: Un outil pratique pour récupérer du silex.
   rarity: peu_commun
   source: wiki
+- id: maxi_oeuf_au_plat
+  name: Maxi œuf au plat
+  image: Oeuf_géant.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
+  source: guess
 - id: meche_blonde
   name: Mèche blonde
   image: Mèche_blonde.gif
@@ -5519,6 +5535,14 @@
   book_level: 0
   attack: 1
   defense: 8
+  source: wiki
+- id: point_de_developpement
+  name: Point de développement
+  image: Point_de_développement.gif
+  category: quete
+  slot: ""
+  durability: 0
+  book_level: 0
   source: wiki
 - id: pointe_en_fer
   name: Pointe en fer

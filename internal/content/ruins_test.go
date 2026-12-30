@@ -10,7 +10,7 @@ func TestRuinPlansValid(t *testing.T) {
 		t.Fatal(err)
 	}
 	r := c.Ruins
-	if len(r.Plans) != 5 {
+	if len(r.Plans) != 6 { // five islands and the temple of Namoha
 		t.Fatalf("%d plans", len(r.Plans))
 	}
 	for is, p := range r.Plans {
