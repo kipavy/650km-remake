@@ -4,6 +4,7 @@ import (
 	"net/http"
 	"strings"
 	"testing"
+	"time"
 
 	"km650/internal/game"
 )
@@ -62,5 +63,18 @@ func TestFriendsObjectivePage(t *testing.T) {
 	e.friends(t, a, b) // the only other survivor of the server
 	if got := strings.Count(flat(e.get(t, c, "/jeu/objectifs.html")), "Bravo vous avez rempli cet objectif."); got != done+1 {
 		t.Errorf("filled objectives %d -> %d", done, got)
+	}
+}
+
+// The news stay open during a coma; « retour au jeu » then goes on to the coma.
+func TestNewsInComa(t *testing.T) {
+	e := newEnvData(t, "../../assets", "../../data")
+	c := e.player(t)
+	e.setState(t, func(s *game.State) { s.InComa, s.ComaUntil = true, e.clock.Add(time.Hour) })
+	if rec := e.ajaxGet(t, c, "/jeu/jouer.html", sameOrigin); rec.Header().Get("Location") != comaPage {
+		t.Errorf("not in a coma: %d", rec.Code)
+	}
+	if body := e.get(t, c, "/jeu/accueil.html"); !strings.Contains(body, `<div id="npi-news">`) {
+		t.Error("no news")
 	}
 }

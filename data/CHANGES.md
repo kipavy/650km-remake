@@ -687,6 +687,7 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
 
 ### Les appâts (version 1.15)
 
+- **News** (1.15.1) : la page reste ouverte pendant le coma (`guess`, non relevé sur le rétro).
 - **Treize appâts** (`wiki`, `Appâts.wiki`) : recettes par lots de trois, débloquées par les livres de zoologie 1 à 7 ; ils s'emploient par « Appâter » sur
   les terrains de la fiche de chaque animal (`bait`, `bait_places` dans `animals.yaml`), et l'animal vient à coup sûr (`forum` 33427), quelle que
   soit l'arme (`forum` 32213). Quand l'appât et la fiche d'un animal se contredisent (varan venimeux), la fiche de l'animal l'emporte.

@@ -15,7 +15,8 @@ import (
 func init() { routeGroups = append(routeGroups, routesNews) }
 
 func routesNews(s *server) {
-	s.handle("GET /jeu/accueil.html", s.jeuPage(http.HandlerFunc(s.news)))
+	// Open during a coma too: reading is no game action (guess: unseen on the retro).
+	s.handle("GET /jeu/accueil.html", s.requireUser(http.HandlerFunc(s.news)))
 	s.handle("GET /jeu/news-lue.jsp", s.requireUser(sameOriginOnly(http.HandlerFunc(s.newsRead))))
 }
 
