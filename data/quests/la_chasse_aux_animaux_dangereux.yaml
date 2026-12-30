@@ -31,6 +31,7 @@ steps:
       amanite_phalloide: 10
     repeat_until:
       amanite_phalloide: 50
+    reopen: true
     source: wiki
   - id: chasser
     where:
@@ -52,7 +53,12 @@ steps:
       lame_en_fer: 2
       manuel_de_survie_5: 1
       viande: 500
-    ap: 200
+    pack:
+      - loup_furieux
+      - ours_furieux
+      - panthere_furieuse
+      - tigre_furieux
+    boss: sanglier_furieux
     text: Vous abattez le sanglier furieux !
     source: wiki
 source: wiki

@@ -57,7 +57,7 @@ disease:                   # risk = action base x health x hygiene x (1 - médec
   medicine_divisor: 60     # guess
   severity_weights: [60, 25, 12, 3]  # guess: draw weights of severities 1..4
   water_mastery_per_point: 0.01      # guess: duration x (1 - this x maîtrise de l'eau)
-  not_random: [poison_leger, poison_virulent]  # never drawn by a risky action
+  not_random: [poison_leger, poison_virulent, venin]  # never drawn by a risky action
 
 hunt:                      # research §2
   encounter_base: 1        # « Chasser » meets an animal with min(encounter_max, base + chasse x per_hunt); retro: 14 encounters out of 14 at chasse 0 (2026-11-29)

@@ -123,7 +123,7 @@ func DefaultDisease() DiseaseConfig {
 		MedicineDivisor:      60,
 		SeverityWeights:      [4]float64{60, 25, 12, 3},
 		WaterMasteryPerPoint: 0.01,
-		NotRandom:            []string{"poison_leger", "poison_virulent"},
+		NotRandom:            []string{"poison_leger", "poison_virulent", "venin"},
 	}
 }
 

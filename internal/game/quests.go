@@ -4,6 +4,7 @@ package game
 
 import (
 	"fmt"
+	"strings"
 	"time"
 
 	"km650/internal/config"
@@ -15,7 +16,10 @@ type QuestProgress struct {
 	Step  string `json:",omitempty"` // current step id, "" before the first
 	Done  bool   `json:",omitempty"`
 	Count int    `json:",omitempty"` // times the current step was done (Repeat)
-	Day   string `json:",omitempty"` // day (cfg.Location) the current step was last done (Daily)
+	// Wounds is the life left of the animals of the pack and of the boss already fought, 0 once dead (never changed in
+	// place: the copies of a state share it).
+	Wounds map[string]int `json:",omitempty"`
+	Day    string         `json:",omitempty"` // day (cfg.Location) the current step was last done (Daily)
 }
 
 // cloneQuests deep-copies the quest progress; clone() of the state calls it.
@@ -154,6 +158,11 @@ func questWhere(s *State, c *content.Content, w content.QuestWhere) bool {
 	return true
 }
 
+// questReopened reports whether a step already passed offers its action again (QuestStep.Reopen).
+func questReopened(s *State, st content.QuestStep) bool {
+	return st.Reopen && !ownsAll(s, st.RepeatUntil)
+}
+
 // questActions are the actions of the current quest steps on the player's cell (or in the ruin room).
 func questActions(s *State, c *content.Content, cfg config.Config, now time.Time) []content.Action {
 	today := gameDay(cfg, now)
@@ -163,16 +172,20 @@ func questActions(s *State, c *content.Content, cfg config.Config, now time.Time
 		if !ok {
 			continue
 		}
-		st := q.Steps[i]
-		if st.Find || !questWhere(s, c, st.Where) {
-			continue
+		for j, st := range q.Steps[:i+1] {
+			if j != i && !questReopened(s, st) {
+				continue
+			}
+			if st.Find || !questWhere(s, c, st.Where) {
+				continue
+			}
+			if st.Daily && questProgress(s, q).Day == today {
+				continue
+			}
+			out = append(out, content.Action{ID: content.QuestActionID(q.ID, st.ID), Name: st.Action.Name, Kind: "quest_step",
+				Image: st.Action.Image, Energy: st.Energy, RetroID: st.Action.RetroID, RetroIDSource: st.Action.RetroIDSource,
+				Source: st.Source})
 		}
-		if st.Daily && questProgress(s, q).Day == today {
-			continue
-		}
-		out = append(out, content.Action{ID: content.QuestActionID(q.ID, st.ID), Name: st.Action.Name, Kind: "quest_step",
-			Image: st.Action.Image, Energy: st.Energy, RetroID: st.Action.RetroID, RetroIDSource: st.Action.RetroIDSource,
-			Source: st.Source})
 	}
 	return out
 }
@@ -192,10 +205,14 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 	}
 	q := c.Quests.ByID[ref.Quest]
 	i, open := questStep(s, cfg, q)
-	if !open || i != ref.Step || !questWhere(s, c, q.Steps[i].Where) || q.Steps[i].Find {
+	if !open || ref.Step > i {
 		return refuse("Cette action n'est pas possible ici.")
 	}
-	st := q.Steps[i]
+	st := q.Steps[ref.Step]
+	reopened := ref.Step < i
+	if (reopened && !questReopened(s, st)) || !questWhere(s, c, st.Where) || st.Find {
+		return refuse("Cette action n'est pas possible ici.")
+	}
 	p := questProgress(s, q)
 	today := gameDay(cfg, now)
 	if st.Daily && p.Day == today {
@@ -232,6 +249,10 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 	}
 	// Everything is there: pay, then give.
 	s.Vitals[content.Energie] -= act.Energy // st.Energy after the event multipliers (4a)
+	if st.Boss != "" && !questFight(s, c, cfg, r, st, &p, now, res) {
+		setQuest(s, q.ID, p)
+		return nil
+	}
 	for _, id := range sortedIDs(cost) {
 		if s.Inventory[id] -= cost[id]; s.Inventory[id] <= 0 {
 			delete(s.Inventory, id)
@@ -260,6 +281,9 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 	if s.Vitals[content.Sante] == 0 && !s.InComa {
 		enterComa(s, cfg, now)
 	}
+	if reopened { // the current step goes on
+		return nil
+	}
 	p.Count++
 	p.Day = today
 	if (st.Repeat == 0 || p.Count >= st.Repeat) && ownsAll(s, st.RepeatUntil) {
@@ -272,6 +296,48 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 		delete(s.Quests, q.ID) // a repeatable quest starts over (QuestAt: "")
 	}
 	return nil
+}
+
+// questFight is one fight of a step with a pack: an animal still standing, drawn at random (guess), then the boss. It
+// records the wounds in p and reports whether the boss fell.
+func questFight(s *State, c *content.Content, cfg config.Config, r RNG, st content.QuestStep, p *QuestProgress, now time.Time, res *Result) bool {
+	standing := func(id string) bool { left, hurt := p.Wounds[id]; return !hurt || left > 0 }
+	var pack []string
+	for _, id := range st.Pack {
+		if standing(id) {
+			pack = append(pack, id)
+		}
+	}
+	id := st.Boss
+	if len(pack) > 0 {
+		id = pack[r.Intn(len(pack))]
+	}
+	a := c.Animals[id]
+	if left, hurt := p.Wounds[id]; hurt {
+		a.LifeMin, a.LifeMax = left, left
+	}
+	res.Messages = append(res.Messages, "Un animal vous attaque : "+a.Name+" !")
+	fight(s, c, cfg, r, a, now, res)
+	left := res.Combat.Life
+	for _, rd := range res.Combat.Rounds {
+		left -= rd.PlayerHit
+	}
+	wounds := map[string]int{id: max(left, 0)}
+	for k, v := range p.Wounds {
+		if k != id {
+			wounds[k] = v
+		}
+	}
+	p.Wounds = wounds
+	if left > 0 {
+		return false
+	}
+	if n := len(pack); n > 1 { // texts of the remake
+		res.Messages = append(res.Messages, fmt.Sprintf("Il reste %d bête(s) dans la meute.", n-1))
+	} else if n == 1 {
+		res.Messages = append(res.Messages, "La meute est tombée : le "+strings.ToLower(c.Animals[st.Boss].Name)+" est à découvert.")
+	}
+	return id == st.Boss
 }
 
 func ownsAll(s *State, m map[string]int) bool {
@@ -309,7 +375,7 @@ func giveFound(s *State, c *content.Content, res *Result, id string, q int) {
 
 // advanceQuest moves p to the step after i, or finishes the quest.
 func advanceQuest(s *State, c *content.Content, q content.Quest, i int, p *QuestProgress, res *Result) {
-	p.Count, p.Day = 0, ""
+	p.Count, p.Day, p.Wounds = 0, "", nil
 	if i+1 < len(q.Steps) {
 		p.Step = q.Steps[i+1].ID
 		return

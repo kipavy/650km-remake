@@ -2,8 +2,7 @@
 # 30/12/2026 (joueur/raw/maj-2026-12-30-_jeu_accueil_html.html). Les news disent ce qui change, rarement les chiffres : ce
 # qu'elles ne donnent pas est guess (note de chaque entrée). Les recettes remplacent celles de recipes.yaml.
 #
-# Pas repris : les anti venin (la morsure venimeuse des ruines n'est pas dans nos salles, venues du wiki), la meute et les
-# points de vie persistants du sanglier furieux (sa quête donne directement la récompense).
+# Le reste du changelog sert de liste de recherche : voir data/CHANGES.md.
 items:
   - {id: livre_d_armes_6, name: Livre d'armes 6, image: "Livre_d'arme_5.gif", category: book, slot: "", durability: 0, book_level: 30, source: guess} # retro : le livre existe ; niveau et image guess
   - {id: manuel_de_survie_7, name: Manuel de survie 7, image: Manuel_de_survie_6.gif, category: book, slot: "", durability: 0, book_level: 35, source: guess} # retro : le livre existe ; niveau et image guess
@@ -12,6 +11,18 @@ items:
   - {id: anti_poison_moyen, name: Anti poison moyen, image: "Fiole_d'anti_poison_léger.gif", category: bidouille, subcategory: sante, retro_id: 3901, retro_id_source: guess, slot: "", durability: 0, book_level: 0, use: {cures: [poison_leger, poison_virulent], reduce_disease_hours: 20}, source: guess} # retro : le remède existe ; heures comme les autres familles
   - {id: anti_poison_fort, name: Anti poison fort, image: "Fiole_d'anti_poison_léger.gif", category: bidouille, subcategory: sante, retro_id: 3902, retro_id_source: guess, slot: "", durability: 0, book_level: 0, use: {cures: [poison_leger, poison_virulent], reduce_disease_hours: 30}, source: guess} # retro : le remède existe ; heures comme les autres familles
   - {id: anti_poison_parfait, name: Anti poison parfait, image: "Fiole_d'anti_poison_léger.gif", category: bidouille, subcategory: sante, retro_id: 3903, retro_id_source: guess, slot: "", durability: 0, book_level: 0, use: {cures: [poison_leger, poison_virulent]}, source: guess} # retro : le remède existe ; heures comme les autres familles
+  - {id: anti_venin_leger, name: Anti venin léger, image: "Fiole_d'anti_poison_léger.gif", category: bidouille, subcategory: sante, retro_id: 3910, retro_id_source: guess, slot: "", durability: 0, book_level: 0, use: {cures: [venin], reduce_disease_hours: 10}, source: guess} # retro : le remède existe ; image et heures guess
+  - {id: anti_venin_moyen, name: Anti venin moyen, image: "Fiole_d'anti_poison_léger.gif", category: bidouille, subcategory: sante, retro_id: 3911, retro_id_source: guess, slot: "", durability: 0, book_level: 0, use: {cures: [venin], reduce_disease_hours: 20}, source: guess} # retro : le remède existe ; image et heures guess
+  - {id: anti_venin_fort, name: Anti venin fort, image: "Fiole_d'anti_poison_léger.gif", category: bidouille, subcategory: sante, retro_id: 3912, retro_id_source: guess, slot: "", durability: 0, book_level: 0, use: {cures: [venin], reduce_disease_hours: 30}, source: guess} # retro : le remède existe ; image et heures guess
+  - {id: anti_venin_parfait, name: Anti venin parfait, image: "Fiole_d'anti_poison_léger.gif", category: bidouille, subcategory: sante, retro_id: 3913, retro_id_source: guess, slot: "", durability: 0, book_level: 0, use: {cures: [venin]}, source: guess} # retro : le remède existe ; image et heures guess
+# Les bêtes furieuses : attaque, vie et butin du wiki (Animaux évènement.wiki). « Chaque bête furieuse abattue rapporte maintenant
+# bien plus de points qu'avant » (22/12) : les PA sont guess (le triple des 30 et 200 du wiki). Sans les images d'origine, celles de l'espèce.
+animals:
+  - {id: loup_furieux, name: Loup furieux, image: Loup.gif, level: 0, attack_min: 16, attack_max: 33, life_min: 100, life_max: 100, loot: {viande: 30, lame_en_fer: 1}, ap: 90, marine: false, source: wiki}
+  - {id: ours_furieux, name: Ours furieux, image: Ours_Brun.gif, level: 0, attack_min: 28, attack_max: 50, life_min: 100, life_max: 100, loot: {viande: 30, calot_en_cuir_tanne: 1}, ap: 90, marine: false, source: wiki}
+  - {id: panthere_furieuse, name: Panthère furieuse, image: Panthère_Noire.gif, level: 0, attack_min: 50, attack_max: 50, life_min: 100, life_max: 100, loot: {viande: 30, fleches_doum_doum: 10}, ap: 90, marine: false, source: wiki}
+  - {id: tigre_furieux, name: Tigre furieux, image: Tigre.gif, level: 0, attack_min: 40, attack_max: 54, life_min: 100, life_max: 100, loot: {viande: 30, couteau_belge: 1}, ap: 90, marine: false, source: wiki}
+  - {id: sanglier_furieux, name: Sanglier furieux, image: Sanglier_furieux.gif, level: 0, attack_min: 20, attack_max: 40, life_min: 130, life_max: 160, loot: {fleches_doum_doum: 20}, ap: 600, marine: false, source: wiki} # le reste du butin est dans la quête
 recipes:
   # « Avoir le livre d'armes 6. Réunir 50 plombs et 10 charbons de bois. Tu obtiens 50 billes de plomb d'un coup. »
   - {item: billes_de_plomb, book: livre_d_armes_6, needs: {plomb: 50, charbon_de_bois: 10}, count: 50, retro_id: 5900, retro_id_source: guess, source: retro}
@@ -30,6 +41,12 @@ recipes:
   - {item: anti_poison_moyen, book: livre_d_herbologie_2, needs: {scabieuse_succise: 20, bois: 50, casserole_en_tole: 1}, count: 1, retro_id: 5904, retro_id_source: guess, source: guess}
   - {item: anti_poison_fort, book: livre_d_herbologie_3, needs: {salsepareille: 50, bois: 20, mortier_pilon: 2}, count: 1, retro_id: 5905, retro_id_source: guess, source: guess}
   - {item: anti_poison_parfait, book: livre_d_herbologie_4, needs: {salsepareille: 50, scabieuse_succise: 50, casserole_en_tole: 1}, count: 1, retro_id: 5906, retro_id_source: guess, source: guess}
+  # anti venin : mêmes livres ; plantes guess
+  - {item: anti_venin_leger, book: livre_d_herbologie_1, needs: {serpolet: 20, bois: 20, mortier_pilon: 1}, count: 1, retro_id: 5910, retro_id_source: guess, source: guess}
+  - {item: anti_venin_moyen, book: livre_d_herbologie_2, needs: {salsepareille: 20, bois: 50, casserole_en_tole: 1}, count: 1, retro_id: 5911, retro_id_source: guess, source: guess}
+  - {item: anti_venin_fort, book: livre_d_herbologie_3, needs: {serpolet: 50, bois: 20, mortier_pilon: 2}, count: 1, retro_id: 5912, retro_id_source: guess, source: guess}
+  - {item: anti_venin_parfait, book: livre_d_herbologie_4, needs: {serpolet: 50, salsepareille: 50, casserole_en_tole: 1}, count: 1, retro_id: 5913, retro_id_source: guess, source: guess}
 remedies:
+  venin: [anti_venin_leger, anti_venin_moyen, anti_venin_fort, anti_venin_parfait]
   poison_leger: [anti_poison_leger, anti_poison_moyen, anti_poison_fort, anti_poison_parfait]
   poison_virulent: [anti_poison_leger, anti_poison_moyen, anti_poison_fort, anti_poison_parfait]

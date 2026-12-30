@@ -1,7 +1,8 @@
 # Relu à la main dans « La chasse aux animaux dangereux.wiki ». Le parchemin ensanglanté se ramasse « sur les Ruine (et
 # non à l'intérieur) » (wiki). Le parchemin tacheté de rouge et le gant vert s'achètent chez Haka (plan 4a, QuestAt =
-# étape « amanites »). Le sanglier furieux n'est pas dans notre bestiaire : « Chasser des animaux puissants » donne
-# directement la récompense du sanglier (guess). Le gant vert protège de la maladie des amanites (non modélisé : il est
+# étape « amanites »). « Chasser des animaux puissants »
+# suit le rétro (news du 22/12/2026) : la meute bête après bête, blessures gardées, puis le sanglier ; bêtes dans data/maj.yaml.
+# Les amanites se ramassent de nouveau quand il en faut pour une autre lance (guess : la lance casse avant la fin). Le gant vert protège de la maladie des amanites (non modélisé : il est
 # exigé). Le manuel de survie 5 de la récompense est donné.
 # Les coûts en énergie des actions de quête sont des guess (le wiki ne les donne pas).
 id: la_chasse_aux_animaux_dangereux
@@ -23,14 +24,16 @@ steps:
     energy: 2
     gives: {amanite_phalloide: 10}
     repeat_until: {amanite_phalloide: 50}
+    reopen: true
     source: wiki
   - id: chasser
     where: {terrain: jungle}
     action: {name: Chasser des animaux puissants, image: Chasser_des_animaux_puissants.gif}
     equipped: [lance_empoisonnee]
+    pack: [loup_furieux, ours_furieux, panthere_furieuse, tigre_furieux]
+    boss: sanglier_furieux
     energy: 5
     consumes: {parchemin_ensanglante: 1, parchemin_tachete_de_rouge: 1}
     gives: {viande: 500, fleches: 20, fleches_des_anciens: 20, lame_en_fer: 2, manuel_de_survie_5: 1}
-    ap: 200
     text: "Vous abattez le sanglier furieux !"
     source: wiki

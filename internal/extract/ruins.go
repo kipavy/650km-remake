@@ -560,7 +560,8 @@ var (
 	issueAPRe     = regexp.MustCompile(`^(\d+)(?:\s*à\s*(\d+))?\s+points? d'aventure`)
 	issueFightRe  = regexp.MustCompile(`(?i)^combat(?:tre)?\s+(?:contre\s+)?(?:un |une |le |la )?(.+)$`)
 	issueDiceRe   = regexp.MustCompile(`^Si vous faites \d+\s*:\s*`)
-	issueArticle  = regexp.MustCompile(`^(?:un|une|l'|le|la)\s*`)
+	issueArticle  = regexp.MustCompile(`^(?:(?:une|un|le|la)\s+|l')`)
+	issueDuration = regexp.MustCompile(`\s+pendant\s+\d+\s*heures?.*$`) // « Venin pendant 10 heures (31/03/17) »
 )
 
 // outcomes parses one issue line of the wiki: alternatives (« 20, 50 ou 100 pierres », « 1 casserole ou 1 tamis »),
@@ -693,7 +694,7 @@ func (r *ruinResolver) effect(o *content.RuinOutcome, part string) bool {
 		}
 		return true
 	}
-	if id, ok := r.diseases[nameKey(issueArticle.ReplaceAllString(strings.TrimPrefix(low, "1 "), ""))]; ok {
+	if id, ok := r.diseases[nameKey(issueDuration.ReplaceAllString(issueArticle.ReplaceAllString(strings.TrimPrefix(low, "1 "), ""), ""))]; ok {
 		o.Disease = id
 		return true
 	}

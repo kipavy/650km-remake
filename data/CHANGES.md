@@ -642,8 +642,7 @@ que les news ne chiffrent pas :
 - **Anti poison** léger, moyen, fort, parfait (livres d'herbologie 1 à 4) contre les deux poisons ; recettes et heures `guess`.
 - **Page News** du remake (`news.yaml`, nos textes) et pastille « Nouveau » du menu.
 
-Pas repris : anti venin et morsure venimeuse, meute et blessures persistantes du sanglier furieux, gains de PA des bêtes furieuses,
-nouvelle image de la plaque en tôle, icône de « Ramasser ce qui traîne ».
+Pas encore repris : nouvelle image de la plaque en tôle, icône de « Ramasser ce qui traîne ».
 
 ### Parrainage (`parrainage.html`, version 1.1)
 
@@ -653,3 +652,16 @@ parrain et filleul pendant 14 jours. `guess` : une étape demande les précéden
 que la montagne nomme ainsi ; un filleul au-delà des 5 du mois ne rapporte rien, même plus tard. Écarts voulus : le lien ne remplace
 pas le code d'invitation, pas de confirmation du courriel, pas d'avatars à choisir, pas d'« objet exclusif » au titre d'Esprit (non
 dévoilé), pas de vérification de la machine, et rien du tableau lié au mécénat en argent réel.
+
+### Bêtes furieuses et venin (version 1.2)
+
+- **Meute du sanglier furieux** (22/12) : « Chasser des animaux puissants » livre un combat contre une bête de la meute (loup, ours,
+  panthère, tigre furieux), qui garde ses blessures d'un combat à l'autre ; le sanglier vient quand elle est tombée. Attaque, vie et
+  butin : `wiki` (Animaux évènement.wiki). `guess` : la bête est tirée au sort parmi celles debout, les PA (90 par bête et 600 pour le
+  sanglier, le triple du wiki, « bien plus de points qu'avant »), et les amanites qui se ramassent de nouveau pour refaire une lance.
+- **Venin** : niveau 3, 10 h, -5 % de santé, -10 % de soif et -20 % d'hygiène par heure (`forum`, 42189.1). Donné par deux salles des
+  ruines (`wiki`). **Anti venin** léger, moyen, fort, parfait (livres d'herbologie 1 à 4) ; recettes et heures `guess`.
+- **Corrigé** : l'extracteur lisait « une infection » comme « e infection » et perdait la maladie. 15 issues des ruines retrouvent la
+  leur (infection, fièvre, bronchite, diarrhée).
+- Déjà conformes : sans lance empoisonnée, la chasse ne coûte pas d'énergie ; le bébé dino ne fait pas perdre la journée ; la fouille
+  du marais réussit à chaque fois.

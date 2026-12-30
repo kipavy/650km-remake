@@ -64,7 +64,13 @@ type QuestStep struct {
 	Repeat int  `yaml:"repeat,omitempty"`
 	Daily  bool `yaml:"daily,omitempty"`
 	// Find: the step has no action; its items are found at random while moving (carte au trésor).
-	Find   bool   `yaml:"find,omitempty"`
+	Find bool `yaml:"find,omitempty"`
+	// Pack is hunted one animal per action, each keeping its wounds from one fight to the next, then Boss, who ends the
+	// step: Consumes is paid and the gifts given at his death only (la chasse aux animaux dangereux, retro 2026-12-22).
+	Pack []string `yaml:"pack,omitempty"`
+	Boss string   `yaml:"boss,omitempty"`
+	// Reopen: the action comes back at a later step while RepeatUntil is not owned any more (the amanites of a new spear).
+	Reopen bool   `yaml:"reopen,omitempty"`
 	Text   string `yaml:"text,omitempty"` // dialogue shown in #resultat
 	Source string `yaml:"source"`
 }

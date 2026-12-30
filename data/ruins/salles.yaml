@@ -1229,6 +1229,7 @@ rooms:
             source: wiki
           - vitals:
               sante: -20
+            disease: infection
             text: -20% Santé et une infection
             source: wiki
         source: wiki
@@ -1995,6 +1996,7 @@ rooms:
             source: wiki
           - vitals:
               sante: -15
+            disease: infection
             text: -15% Santé et une infection
             source: wiki
         source: wiki
@@ -2132,6 +2134,7 @@ rooms:
             source: wiki
           - vitals:
               sante: -30
+            disease: infection
             text: -30% Santé et une infection
             source: wiki
         source: wiki
@@ -2148,6 +2151,7 @@ rooms:
         outcomes:
           - vitals:
               sante: -30
+            disease: infection
             text: -30% Santé et une infection
             source: wiki
         source: wiki
@@ -2459,6 +2463,7 @@ rooms:
           - give:
               pierre: 50
               silex: 50
+            disease: fievre
             text: 50 Pierre et 50 silex mais une fièvre
             source: wiki
           - give:
@@ -2532,6 +2537,9 @@ rooms:
           - vitals:
               soif: 20
             text: +20% de soif
+            source: wiki
+          - disease: diarrhee
+            text: 10 à 48 soufres mais une diarrhée
             source: wiki
         source: wiki
       - id: salle_du_ruisseau__remplir_une_bouteille_avec_l_eau_du_ruisseau
@@ -2649,6 +2657,7 @@ rooms:
             source: wiki
           - vitals:
               sante: -20
+            disease: infection
             text: -20% Santé et une infection
             source: wiki
         source: wiki
@@ -2770,6 +2779,7 @@ rooms:
           - vitals:
               hygiene: -40
               sante: -15
+            disease: infection
             text: -40% Hygiène, -15% Santé et une infection
             source: wiki
         source: wiki
@@ -2795,6 +2805,7 @@ rooms:
           - vitals:
               hygiene: -40
               sante: -20
+            disease: infection
             text: -40% Hygiène, -20% Santé et une infection
             source: wiki
           - vitals:
@@ -2853,6 +2864,7 @@ rooms:
               munitions_pour_pistolet_a_silex: 20
             vitals:
               hygiene: -100
+            disease: infection
             text: 2 à 20 flèches, 2 à 19 flèches doum-doum, 2 à 20 flèches des anciens et 2 à 20 munitions pour pistolet à silex mais -100% Hygiène et une infection
             source: wiki
         source: wiki
@@ -2907,6 +2919,7 @@ rooms:
             source: wiki
           - vitals:
               sante: -15
+            disease: infection
             text: -15% Santé et une infection
             source: wiki
         source: wiki
@@ -2925,6 +2938,7 @@ rooms:
               coutelas_en_os: 1
             vitals:
               sante: -5
+            disease: infection
             text: 1 coutelas en os mais -5% Santé et une infection
             source: wiki
           - give:
@@ -3211,6 +3225,7 @@ rooms:
             source: wiki
           - vitals:
               sante: -10
+            disease: fievre
             text: -10% Santé et une fièvre
             source: wiki
         source: wiki
@@ -4228,6 +4243,7 @@ rooms:
             source: wiki
           - vitals:
               hygiene: -80
+            disease: infection
             text: -80% Hygiène et une infection
             source: wiki
         source: wiki
@@ -4243,6 +4259,7 @@ rooms:
             source: wiki
           - vitals:
               sante: -25
+            disease: venin
             text: -25% Santé et un venin
             source: wiki
         source: wiki
@@ -4478,6 +4495,7 @@ rooms:
               hygiene: -100
               sante: -25
               soif: -100
+            disease: bronchite
             text: -100% Hygiène, -100% de soif, -100% Faim, -25% Santé et une bronchite
             source: wiki
           - text: rien du tout (sur shaolan le 13/03/2015)
@@ -5584,6 +5602,9 @@ rooms:
           - vitals:
               sante: -50
             text: -50% Santé
+            source: wiki
+          - disease: venin
+            text: Venin pendant 10 heures (31/03/17)
             source: wiki
         source: wiki
       - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_livre_jaune

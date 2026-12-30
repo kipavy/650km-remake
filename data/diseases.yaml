@@ -126,3 +126,13 @@
   remedies:
     - vaccin
   source: wiki
+- id: venin
+  name: Venin
+  severity: 3
+  per_hour:
+    hygiene: -20
+    sante: -5
+    soif: -10
+  duration_hours: 10
+  remedies: []
+  source: forum

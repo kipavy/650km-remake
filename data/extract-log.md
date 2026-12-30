@@ -238,7 +238,6 @@
 ## Niveaux
 
 - niveau 10 : objectifs relevés sur le rétro (absents de Niveaux.wiki)
-- niveau 8 : objectif « Posséder 3 amis. » non modélisé, ignoré
 - niveau 9 : objectifs relevés sur le rétro (absents de Niveaux.wiki)
 
 ## Non modélisé
@@ -478,7 +477,6 @@
 - Salle de l'armoire aux lions : "Le livre de métallurgie 4"
 - Salle de l'armoire aux lions : "Le livre de survie 6"
 - Salle de l'armoire aux lions : "Le manuel de couture 5"
-- Salle de l'armoire aux lions : "Venin pendant 10 heures (31/03/17)"
 - Salle de l'engrenage : "11 à 19 plaques en tôle"
 - Salle de l'engrenage : "5 à 7 peaux argentées"
 - Salle de l'objet derrière un rocher : "1 bidon d'essence"
@@ -497,7 +495,6 @@
 - Salle de l'élu : "L'ocarina (nécessite la tenue entière de l'élu équipée)"
 - Salle de l'élu : "Un vêtement de l'élu"
 - Salle de l'épée dans le mur : "-5 points de solidité sur le pantalon"
-- Salle de l'épée dans le mur : "une infection"
 - Salle de l'étrange fleur : "1 armure conquistador"
 - Salle de la balance de Roberval : "+50 points de solidité à tout l'équipement"
 - Salle de la balance de Roberval : "-10 point de solidité à tout l'équipement / +10 tissus"
@@ -571,7 +568,6 @@
 - Salle de la toile d'araignée : "2 appâts pour carnassiers"
 - Salle de la torche : "-15 points de solidité sur tout l'équipement / +15 points d'aventure"
 - Salle de la torche : "2 bouteilles d'alcool"
-- Salle de la torche : "une infection"
 - Salle derrière la porte bleue : l'homme en noir : "1 Boîte d'allumettes"
 - Salle derrière la porte bleue : l'homme en noir : "1 Boîte d'asticots"
 - Salle derrière la porte bleue : l'homme en noir : "1 rasoir jetable kic"
@@ -648,10 +644,6 @@
 - Salle des 3 manettes : "77 soufres"
 - Salle des 3 manettes : "98 soufres"
 - Salle des 3 manettes : "Vous perdez :"
-- Salle des 3 manettes : "un venin"
-- Salle des 3 manettes : "une bronchite"
-- Salle des 3 manettes : "une infection"
-- Salle des cadavres pourris : "une infection"
 - Salle des cages : "1 vêtement de conquistador"
 - Salle des cages : "1 vêtement de pirate"
 - Salle des chaudrons : "-2 points de solidité sur tout l'équipement"
@@ -709,13 +701,10 @@
 - Salle des tumuli : "2 à 5 appâts quelconques"
 - Salle du cadavre : "-5 points de solidité aux gants"
 - Salle du cadavre : "1 ramette de papier"
-- Salle du cadavre : "une infection"
 - Salle du cadavre animal : "5 appâts quelconques"
-- Salle du cadavre animal : "une infection"
 - Salle du cadavre animal avec une sacoche : "1 vêtement en toile"
 - Salle du cadavre de conquistador : "1 paire de chaussettes en cuir"
 - Salle du cadavre de conquistador : "1 vêtement de conquistador"
-- Salle du cadavre de conquistador : "une infection"
 - Salle du cadavre de pirate : "1 vêtement de pirate (sabre compris)"
 - Salle du cadavre de pirate tenant un objet en argile : "1 parchemin historique"
 - Salle du coffre : "-5 points de solidité à tout l'équipement"
@@ -738,7 +727,6 @@
 - Salle du coffret jauni : "1 ou 2 huiles de soins forts"
 - Salle du coffret jauni : "1 vêtement en cuir"
 - Salle du coffret jauni : "2 appâts de viandes fines"
-- Salle du dessin sur le mur : "une infection"
 - Salle du fourneau : "-5 à -14 points de solidité à tout l'équipement / -19 à -65% Santé / -53 à -99% Hygiène"
 - Salle du fourneau : "1 vieille couverture / 1 armoire normande"
 - Salle du fourneau : "1 vieille couverture / 1 statue grecque"
@@ -760,18 +748,15 @@
 - Salle du mannequin : "1 à 3 plaques en tôle"
 - Salle du parchemin dans le mur : "1 morceau de parchemin"
 - Salle du plateau : "50 ressources minérales"
-- Salle du plateau : "une infection"
 - Salle du ruisseau : "-5 points de solidité à tout l'équipement"
 - Salle du ruisseau : "1 bouteille d'alcool"
-- Salle du ruisseau : "10 à 48 soufres / une diarrhée"
+- Salle du ruisseau : "10 à 48 soufres"
 - Salle du serpent naja aux yeux rouges : "1 parchemin daté du 2 avril (objet de quête)"
 - Salle du serpent naja aux yeux rouges : "1 petit appeau"
-- Salle du serpent naja aux yeux rouges : "une infection"
 - Salle du squelette avec besace : "1 bâton de sourcier"
 - Salle du squelette avec besace : "1 crécelle en bois"
 - Salle du squelette avec besace : "1 petit appeau"
 - Salle du squelette avec besace : "5 morceaux de sucre"
-- Salle du squelette avec besace : "une fièvre"
 - Salle du tas de débris : "1 Boîte d'allumettes"
 - Salle du tas de débris : "1 Boîte d'asticots"
 - Salle du tas de débris : "1 Boîte à pharmacie"
@@ -781,7 +766,6 @@
 - Salle du tas de pierres cachant un objet : "1 bidon d'essence"
 - Salle du trou : "1 bidon d'essence / 1 petit appeau"
 - Salle du trou : "1 bouteille d'alcool"
-- Salle du trou : "une fièvre"
 - Salle effondrée par la forêt : "+1 à +4 points de solidité à tout l'équipement"
 - Salle effondrée par la forêt : "2 bouteilles d'alcool / 1 moût dans une marmite en tôle ou 1 sucre / 1 vêtement en cuir tanné / -1 à -5 points de solidité à tout l' équipement"
 - Salle obscure : "1 boite d'allumettes"
@@ -801,7 +785,6 @@
 - Salle sous le volcan de Melanah : "1 ramette de papier"
 - Salle sous le volcan de Melanah : "1 statue grecque"
 - Salle tachée de sang : "1 statue grecque"
-- Salle vide : "une infection"
 
 ## Réveil des Anciens (plan 4c)
 

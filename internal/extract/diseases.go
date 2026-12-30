@@ -19,7 +19,7 @@ var (
 // 03/09/2008, forum:42189.1); the wiki gives none.
 var diseaseSeverity = map[string]int{
 	"abces": 2, "angine": 2, "asthme": 3, "bronchite": 3, "diarrhee": 1, "fievre": 1,
-	"grippe": 4, "infection": 2, "poison_leger": 2, "poison_virulent": 4, "rhume": 1, "tuberculose": 4,
+	"grippe": 4, "infection": 2, "poison_leger": 2, "poison_virulent": 4, "rhume": 1, "tuberculose": 4, "venin": 3,
 }
 
 // diseaseForum replaces a wiki row that is incomplete: the wiki gives « ??? » for the effect of poison léger and
@@ -62,6 +62,10 @@ func diseases(dir string, log *Log) ([]content.Disease, error) {
 			}
 		}
 	}
+	// « Venin », the « morsure venimeuse » of the retro (news of 2026-12-19), is missing from the wiki table; the official
+	// help has its sheet (forum:42189.1: niveau 3, 10h, « Aucun [remède] connu à ce jour »).
+	out = append(out, content.Disease{ID: "venin", Name: "Venin", Severity: diseaseSeverity["venin"], DurationHours: 10,
+		PerHour: map[content.Vital]float64{content.Sante: -5, content.Soif: -10, content.Hygiene: -20}, Remedies: []string{}, Source: "forum"})
 	sort.Slice(out, func(i, j int) bool { return out[i].ID < out[j].ID })
 	return out, nil
 }

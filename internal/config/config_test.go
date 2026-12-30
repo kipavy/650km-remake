@@ -171,7 +171,7 @@ func TestDiseaseDefaultsAndLoad(t *testing.T) {
 	if len(d.HealthSensitive) != 4 || d.HealthSensitive[0] != "boire_de_l_eau_fraiche" || d.HealthSensitive[3] != "recolter_des_champignons" {
 		t.Errorf("health sensitive = %v", d.HealthSensitive)
 	}
-	if len(d.NotRandom) != 2 || d.NotRandom[0] != "poison_leger" || d.NotRandom[1] != "poison_virulent" {
+	if len(d.NotRandom) != 3 || d.NotRandom[0] != "poison_leger" || d.NotRandom[1] != "poison_virulent" || d.NotRandom[2] != "venin" {
 		t.Errorf("not random = %v", d.NotRandom)
 	}
 	c, err := Load(writeCfg(t, "disease:\n  severity_weights: [1, 0, 0, 0]\n  medicine_divisor: 30\n  health_sensitive_actions: []\n"))

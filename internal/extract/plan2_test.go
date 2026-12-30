@@ -46,8 +46,8 @@ func TestDiseases(t *testing.T) {
 	for _, d := range ds {
 		byID[d.ID] = d
 	}
-	if len(ds) != 12 {
-		t.Errorf("%d diseases, want 12", len(ds))
+	if len(ds) != 13 {
+		t.Errorf("%d diseases, want 13", len(ds))
 	}
 	f := byID["fievre"]
 	if !reflect.DeepEqual(f.PerHour, map[content.Vital]float64{content.Hygiene: -5, content.Sante: -1}) || f.DurationHours != 15 || f.Name != "Fièvre" {

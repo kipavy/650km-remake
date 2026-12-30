@@ -1,4 +1,12 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 3
+  title: "Version 1.2 : la traque et le venin"
+  date: 30/12/2026
+  paragraphs:
+    - "Le sanglier furieux ne se montre plus tant que sa meute tient debout. Il faut la battre bête après bête ; chacune garde ses blessures d'un combat à l'autre, et chacune rapporte son butin et bien plus de points d'aventure."
+    - "Si votre lance empoisonnée casse en route, les amanites phalloïdes se ramassent de nouveau sur les collines."
+    - "Le venin existe dans les ruines, et les anti venin rejoignent les livres d'herbologie."
+    - "Quinze pièges des ruines annonçaient une maladie sans la donner. C'est corrigé : prudence !"
 - id: 2
   title: "Version 1.1 : le parrainage"
   date: 30/12/2026

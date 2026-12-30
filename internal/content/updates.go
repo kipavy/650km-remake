@@ -6,6 +6,8 @@ import "fmt"
 // data/maj.yaml (written by hand) over the files extract-wiki generates.
 type Updates struct {
 	Items []Item `yaml:"items"`
+	// Animals join Content.Animals; no terrain has them.
+	Animals []Animal `yaml:"animals"`
 	// Recipes replace the recipe of the same item, or join Content.Recipes.
 	Recipes []Recipe `yaml:"recipes"`
 	// Remedies adds item ids to the remedies of a disease.
@@ -27,6 +29,12 @@ func loadUpdates(dir string, c *Content) error {
 	}
 	if err := addWorldItems(file, c, c.Updates.Items); err != nil {
 		return err
+	}
+	for _, a := range c.Updates.Animals {
+		if _, dup := c.Animals[a.ID]; dup {
+			return fmt.Errorf("%s: animal %q already exists", file, a.ID)
+		}
+		c.Animals[a.ID] = a
 	}
 	at := make(map[string]int, len(c.Recipes))
 	for i, r := range c.Recipes {
@@ -67,6 +75,21 @@ func (v *validator) validateUpdates() {
 	const file = "maj.yaml"
 	for _, it := range v.c.Updates.Items {
 		v.source(file, it.ID, it.Source)
+	}
+	for _, q := range v.c.Quests.List {
+		for _, st := range q.Steps {
+			ids := st.Pack
+			if st.Boss != "" {
+				ids = append(append([]string{}, st.Pack...), st.Boss)
+			} else if len(st.Pack) > 0 {
+				v.add(file, q.ID, "step %s: a pack without a boss", st.ID)
+			}
+			for _, id := range ids {
+				if !v.isAnimal(id) {
+					v.add(file, q.ID, "step %s: unknown animal %q", st.ID, id)
+				}
+			}
+		}
 	}
 	for _, r := range v.c.Recipes {
 		for _, q := range []string{r.Quest, r.UntilQuest} {

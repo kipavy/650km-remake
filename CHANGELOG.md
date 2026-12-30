@@ -3,6 +3,17 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.2.0
+
+- **La traque du sanglier furieux** : sa meute (loup, ours, panthère, tigre furieux) se bat bête après bête. Chacune garde ses
+  blessures d'un combat à l'autre, et le sanglier ne vient qu'à la fin. Plus de points d'aventure, et le butin de chaque bête.
+- **Venin et anti venin** : deux salles des ruines peuvent empoisonner ; quatre remèdes dans les livres d'herbologie.
+- **Corrigé** : quinze issues des salles des ruines annonçaient une maladie sans la donner.
+
+Estimé, faute de relevé : les points d'aventure des bêtes furieuses et les recettes des anti venin.
+
+**Mise à jour d'une instance** : dans `config.yaml`, ajouter `venin` à `disease.not_random`.
+
 ## v1.1.0
 
 - **Parrainage** : nouvelle page du menu, d'après celle du rétro. Chaque joueur a un lien à envoyer. Son filleul franchit quatre
