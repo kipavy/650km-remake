@@ -104,6 +104,9 @@ type rawConfig struct {
 		Chance          *float64           `yaml:"chance"`
 		ObjectiveChance *float64           `yaml:"objective_chance"`
 		Items           map[string]float64 `yaml:"items"` // replaces the default list when set
+		SearchChance    *float64           `yaml:"search_chance"`
+		PerPoint        *float64           `yaml:"per_point"`
+		Rarities        map[string]float64 `yaml:"rarities"`
 	} `yaml:"move_finds"`
 	Shop struct {
 		Daily    *int `yaml:"daily"`
@@ -235,6 +238,11 @@ func Load(path string) (Config, error) {
 	set(&fi.SecretPerPoint, r.Fishing.SecretPerPoint)
 	set(&c.MoveFinds.Chance, r.MoveFinds.Chance)
 	set(&c.MoveFinds.ObjectiveChance, r.MoveFinds.ObjectiveChance)
+	set(&c.MoveFinds.SearchChance, r.MoveFinds.SearchChance)
+	set(&c.MoveFinds.PerPoint, r.MoveFinds.PerPoint)
+	if r.MoveFinds.Rarities != nil {
+		c.MoveFinds.Rarities = r.MoveFinds.Rarities
+	}
 	if r.MoveFinds.Items != nil {
 		c.MoveFinds.Items = r.MoveFinds.Items
 	}
@@ -388,6 +396,14 @@ func Load(path string) (Config, error) {
 	}
 	if oc := c.MoveFinds.ObjectiveChance; oc < 0 || oc > 1 {
 		bad("move_finds.objective_chance: must be in [0,1], got %v", oc)
+	}
+	if mf := c.MoveFinds; mf.SearchChance < 0 || mf.SearchChance > 1 || mf.PerPoint < 0 || mf.PerPoint > 1 {
+		bad("move_finds: search_chance and per_point must be in [0,1], got %v and %v", mf.SearchChance, mf.PerPoint)
+	}
+	for id, w := range c.MoveFinds.Rarities {
+		if w < 0 {
+			bad("move_finds.rarities.%s: must be >= 0, got %v", id, w)
+		}
 	}
 	for id, w := range c.MoveFinds.Items {
 		if w < 0 {

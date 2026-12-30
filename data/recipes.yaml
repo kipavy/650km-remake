@@ -351,6 +351,17 @@
     tole: 200
   count: 1
   source: wiki
+- item: baton_d_explosif_leger
+  book: livre_d_outillage_5
+  needs:
+    ficelle: 5
+    fusee_de_detresse: 10
+    piece_de_cuir: 1
+    souffre: 50
+  count: 1
+  retro_id: 5300
+  retro_id_source: guess
+  source: wiki
 - item: baume_de_soins_leger
   book: livre_d_herbologie_1
   needs:
@@ -388,6 +399,16 @@
     pierre: 10
   count: 1
   retro_id: 5041
+  retro_id_source: guess
+  source: wiki
+- item: bottes_en_peau_d_ours_blanc
+  book: manuel_de_couture_4
+  needs:
+    fil_et_aiguille: 1
+    fourrure_d_ours_blanc: 20
+    piece_de_cuir: 30
+  count: 1
+  retro_id: 5301
   retro_id_source: guess
   source: wiki
 - item: bouclier_en_bois
@@ -498,6 +519,16 @@
     hamecon: 1
   count: 1
   retro_id: 5053
+  retro_id_source: guess
+  source: wiki
+- item: capuche_en_peau_d_ours_blanc
+  book: manuel_de_couture_4
+  needs:
+    fil_et_aiguille: 1
+    fourrure_d_ours_blanc: 25
+    piece_de_cuir: 35
+  count: 1
+  retro_id: 5302
   retro_id_source: guess
   source: wiki
 - item: carte_au_tresor
@@ -1048,6 +1079,28 @@
   retro_id: 5111
   retro_id_source: guess
   source: wiki
+- item: griffe_droite_d_ours_blanc
+  book: manuel_de_couture_4
+  needs:
+    fil_et_aiguille: 1
+    fourrure_d_ours_blanc: 10
+    piece_de_cuir: 20
+    pierre_d_affutage: 1
+  count: 1
+  retro_id: 5303
+  retro_id_source: guess
+  source: wiki
+- item: griffe_gauche_d_ours_blanc
+  book: manuel_de_couture_4
+  needs:
+    fil_et_aiguille: 1
+    fourrure_d_ours_blanc: 10
+    piece_de_cuir: 20
+    pierre_d_affutage: 1
+  count: 1
+  retro_id: 5304
+  retro_id_source: guess
+  source: wiki
 - item: gros_aimant_rudimentaire
   book: livre_d_outillage_5
   needs:
@@ -1238,6 +1291,17 @@
   retro_id: 5130
   retro_id_source: guess
   source: wiki
+- item: lunettes_de_vision_prismatique
+  book: livre_d_outillage_5
+  needs:
+    engrenage_simple: 2
+    fil_de_fer: 10
+    loupe: 1
+    verre_prismatique: 2
+  count: 1
+  retro_id: 5305
+  retro_id_source: guess
+  source: wiki
 - item: machette_a_bois
   book: livre_d_outillage_1
   needs:
@@ -1311,12 +1375,31 @@
   retro_id: 5137
   retro_id_source: guess
   source: wiki
+- item: monocle_de_bijoutier
+  book: livre_d_outillage_6
+  needs:
+    cristaux_luminescents: 100
+    fil_de_fer: 5
+    loupe: 1
+    quartz: 20
+  count: 1
+  retro_id: 5306
+  retro_id_source: guess
+  source: wiki
 - item: monument_d_inaho
   book: journal_des_anciens
   needs:
     engrenage_parfait: 5
     plaque_de_fer: 10
     tole: 500
+  count: 1
+  source: wiki
+- item: monument_de_karaho
+  book: journal_des_anciens
+  needs:
+    boite_a_pharmacie: 1
+    huile_de_soins_forte: 10
+    millepertuis: 500
   count: 1
   source: wiki
 - item: monument_de_melanah
@@ -1539,6 +1622,17 @@
   retro_id: 5163
   retro_id_source: guess
   source: wiki
+- item: panier_de_crabes
+  book: livre_de_peche_5
+  needs:
+    bois: 100
+    boite_d_asticots: 2
+    ficelle: 20
+    hamecon: 20
+  count: 1
+  retro_id: 5307
+  retro_id_source: guess
+  source: wiki
 - item: pantalon_argente
   book: manuel_de_couture_3
   needs:
@@ -1565,6 +1659,16 @@
     silex: 10
   count: 1
   retro_id: 5166
+  retro_id_source: guess
+  source: wiki
+- item: pantalon_en_peau_d_ours_blanc
+  book: manuel_de_couture_4
+  needs:
+    fil_et_aiguille: 2
+    fourrure_d_ours_blanc: 20
+    piece_de_cuir: 40
+  count: 1
+  retro_id: 5308
   retro_id_source: guess
   source: wiki
 - item: pantalon_en_tissu
@@ -2095,6 +2199,16 @@
     silex: 20
   count: 1
   retro_id: 5224
+  retro_id_source: guess
+  source: wiki
+- item: veste_en_peau_d_ours_blanc
+  book: manuel_de_couture_4
+  needs:
+    fil_et_aiguille: 2
+    fourrure_d_ours_blanc: 30
+    piece_de_cuir: 60
+  count: 1
+  retro_id: 5309
   retro_id_source: guess
   source: wiki
 - item: veste_en_tissu

@@ -17,7 +17,7 @@
     <img onMouseOver="affiche('',{{.Name}})" onMouseOut="affiche('cache')" src="{{.Image}}" alt="{{.Name}}" title=""/>
     <div class="inventaire-element-texte">
         <div class="inventaire-element-quantite">
-            {{if .UseID}}<a href="/jeu/utiliser.html?id={{.UseID}}">utiliser</a>{{end}}
+            {{if .UseID}}{{if .Timed}}<a href="/jeu/equiper.html?id={{.UseID}}">équiper</a>{{else}}<a href="/jeu/utiliser.html?id={{.UseID}}">utiliser</a>{{end}}{{end}}
             {{if .Equippable}}<form action="{{.EquipAction}}" method="post" style="float:right;margin:0 0 0 6px"><input type="hidden" name="_csrf" value="{{.CSRF}}" /><button type="submit" name="equip" value="{{.ID}}" style="float:right;border:0;padding:0;background:none;cursor:pointer;font:inherit;color:inherit">équiper</button></form>{{end}}
             {{.Stock}}
         </div>

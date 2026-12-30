@@ -58,7 +58,7 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 			return refuse("Une seule graine à la fois : %s n'a d'effet que si votre énergie est de %d %% ou moins.", it.Name, u.MaxEnergy)
 		}
 	}
-	hasBuff := len(u.Gather) > 0 && u.DurationHours > 0
+	hasBuff := u.Timed()
 	if hasBuff {
 		if n > 1 {
 			return refuse("Un seul exemplaire à la fois.")
@@ -73,6 +73,15 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 		if a, ok := c.Aptitudes[apt]; !ok || s.Aptitudes[apt]+d*n > a.Max {
 			return refuse("Cette aptitude ne peut pas dépasser %d.", a.Max)
 		}
+	}
+	if u.RepairClothes > 0 || u.RepairWeapon > 0 { // refused rather than wasted
+		if n > 1 {
+			return refuse("Un seul exemplaire à la fois.")
+		}
+		if !repairEquipment(s, c, u) {
+			return refuse("Aucun équipement porté n'a besoin de réparation.")
+		}
+		res.Messages = append(res.Messages, "Votre équipement gagne en solidité.")
 	}
 	if len(u.Cures) > 0 && u.ReduceDiseaseHours <= 0 {
 		n = 1 // a full cure needs a single unit, the others stay
@@ -95,6 +104,13 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 		}
 		s.Aptitudes[apt] += d * n
 	}
+	for id, q := range u.Give {
+		if res.Found == nil {
+			res.Found = map[string]int{}
+		}
+		s.Inventory[id] += q * n
+		res.Found[id] += q * n
+	}
 	if len(u.Cures) > 0 || u.ReduceDiseaseHours > 0 {
 		res.Messages = append(res.Messages, applyCure(s, c, cfg, u, n, now))
 	}
@@ -104,10 +120,32 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 			mult = 1
 		}
 		g := cloneMap(u.Gather)
-		s.Buffs = append(s.Buffs, Buff{Item: item, Gather: g, Until: now.Add(time.Duration(float64(u.DurationHours) * float64(time.Hour) / mult))})
+		s.Buffs = append(s.Buffs, Buff{Item: item, Gather: g, Boost: u.Boost, VitalAction: u.VitalAction, Night: u.Night, Until: now.Add(time.Duration(float64(u.DurationHours) * float64(time.Hour) / mult))})
 		res.Messages = append(res.Messages, "Son effet est actif.")
 	}
 	return nil
+}
+
+// repairEquipment applies a kit de couture or a pierre d'affûtage to the equipment worn (forum:45440: the clothes do not
+// go beyond their base solidity, the weapon may); false when nothing changes.
+func repairEquipment(s *State, c *content.Content, u *content.ItemUse) bool {
+	done := false
+	for slot, id := range s.Equipped {
+		it, ok := c.Items[id]
+		if !ok || it.Durability <= 0 {
+			continue
+		}
+		if slot == WeaponSlot && u.RepairWeapon > 0 {
+			startWear(s, c, id)
+			s.Wear[id] += u.RepairWeapon
+			done = true
+		}
+		if left, worn := s.Wear[id]; it.Category == "clothing" && u.RepairClothes > 0 && worn && left < it.Durability {
+			s.Wear[id] = min(left+u.RepairClothes, it.Durability)
+			done = true
+		}
+	}
+	return done
 }
 
 // pruneBuffs drops the buffs that have expired at now.

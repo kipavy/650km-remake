@@ -46,7 +46,8 @@ func DiseaseRisk(s *State, cfg config.Config, act content.Action) float64 {
 		p *= dc.HygieneMid
 	}
 	if dc.MedicineDivisor > 0 {
-		p *= max(0, 1-float64(s.Aptitudes["medecine"])/dc.MedicineDivisor)
+		// maîtrise du feu « Augmente la résistance aux maladies » too (its own factor: guess)
+		p *= max(0, 1-float64(Aptitude(s, "medecine"))/dc.MedicineDivisor) * max(0, 1-float64(Aptitude(s, "maitrise_du_feu"))/dc.MedicineDivisor)
 	}
 	return p
 }
@@ -100,7 +101,7 @@ func drawDisease(c *content.Content, cfg config.Config, r RNG) string {
 // diseaseDuration is the real-time length of disease id for this player: the data
 // duration shortened by maîtrise de l'eau, divided by the time multiplier.
 func diseaseDuration(s *State, cfg config.Config, d content.Disease) time.Duration {
-	hours := float64(d.DurationHours) * max(0, 1-cfg.Disease.WaterMasteryPerPoint*float64(s.Aptitudes["maitrise_de_l_eau"]))
+	hours := float64(d.DurationHours) * max(0, 1-cfg.Disease.WaterMasteryPerPoint*float64(Aptitude(s, "maitrise_de_l_eau")))
 	return time.Duration(hours * float64(time.Hour) / timeMult(cfg))
 }
 

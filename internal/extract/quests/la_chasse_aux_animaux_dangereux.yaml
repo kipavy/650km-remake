@@ -13,7 +13,7 @@ source: wiki
 steps:
   - id: ramasser
     where: {terrain: ruine}
-    action: {name: Ramasser ce qui traine, image: Ramasser_ce_qui_traine.gif}
+    action: {name: Ramasser ce qui traîne, image: Ramasser_ce_qui_traine.gif}
     gives: {parchemin_ensanglante: 1}
     text: "Mais pourquoi tout le monde se dirige vers les ruines ? Forcément quand il y a du monde ça attire les bêtes..."
     source: wiki

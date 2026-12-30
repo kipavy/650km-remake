@@ -100,7 +100,10 @@ fishing:                   # rod fishing, research §3; success = min(max, base 
 
 move_finds:                # artefacts communs trouvés en se déplaçant (forum:26949 « fait le tour de l'île »)
   chance: 0.007            # rétro : 3 trouvailles sur 433 déplacements (relevé trouvailles_deplacement)
-  items:                   # guess: poids d'après la rareté du forum:45440 (commun 2, peu commun 1)
+  search_chance: 0.02      # guess: « Rechercher un objet civilisé » à Recherche 0 (rétro : 0 trouvaille sur 25)
+  per_point: 0.01          # guess: ajouté aux deux chances par point de Recherche (wiki : 1 case sur 3 à 30 points)
+  rarities: {commun: 2, peu_commun: 1, rare: 0.4, precieux: 0.1}  # guess: poids des raretés du forum:45440
+  items:                   # objets vus sur le rétro ou sans rareté connue ; leur poids l'emporte
     lingette_parfumee: 2
     bouteille_de_the_glace: 1
     barre_de_cereales: 1

@@ -156,6 +156,9 @@ type Item struct {
 	Level  int      `yaml:"level,omitempty"`
 	Grants string   `yaml:"grants,omitempty"`
 	Use    *ItemUse `yaml:"use,omitempty"`
+	// Description is the text of the official help (artefacts); Rarity makes the item findable (Commun…Precieux).
+	Description string `yaml:"description,omitempty"`
+	Rarity      string `yaml:"rarity,omitempty"`
 	// TrapUses is the number of collections of a placed trap.
 	TrapUses int    `yaml:"trap_uses,omitempty"`
 	Source   string `yaml:"source"`
@@ -198,7 +201,31 @@ type ItemUse struct {
 	DurationHours int                `yaml:"duration_hours,omitempty"`
 	// Aptitude maps aptitude ids to the points one unit adds for good (idols of the Ancients: +1).
 	Aptitude map[string]int `yaml:"aptitude,omitempty"`
+	// Boost maps aptitude ids to points lent for DurationHours (« Chasse : +30 points pendant 3 jours »).
+	Boost map[string]int `yaml:"boost,omitempty"`
+	// VitalAction maps a vital to the points added to each drink or wash action for DurationHours; Night maps a vital to
+	// the points gained at each change of day meanwhile.
+	VitalAction map[Vital]int `yaml:"vital_action,omitempty"`
+	Night       map[Vital]int `yaml:"night,omitempty"`
+	// Give is what one unit contains (boxes, « A usage unique. Bois : +500 »).
+	Give map[string]int `yaml:"give,omitempty"`
+	// RepairClothes gives solidity to the clothes worn, up to their base; RepairWeapon to the weapon held, even beyond.
+	RepairClothes int `yaml:"repair_clothes,omitempty"`
+	RepairWeapon  int `yaml:"repair_weapon,omitempty"`
 }
+
+// Timed reports an effect that lasts: the retro says « équiper » for these artefacts, « utiliser » for the others.
+func (u *ItemUse) Timed() bool {
+	return u.DurationHours > 0 && len(u.Gather)+len(u.Boost)+len(u.VitalAction)+len(u.Night) > 0
+}
+
+// Rarities of the artefacts found while walking or searching a crash site (official help, forum:45440).
+const (
+	Commun    = "commun"
+	PeuCommun = "peu_commun"
+	Rare      = "rare"
+	Precieux  = "precieux"
+)
 
 type Animal struct {
 	ID        string         `yaml:"id"`

@@ -189,7 +189,7 @@ func fishTool(s *State, c *content.Content, act content.Action) string {
 // FishChance is the success chance of rod fishing with tool (research §3, guess).
 func FishChance(s *State, c *content.Content, cfg config.Config, tool string) float64 {
 	f := cfg.Fishing
-	return min(f.Max, f.Base+f.PerPoint*float64(s.Aptitudes["peche"]+c.Items[tool].Fish))
+	return min(f.Max, f.Base+f.PerPoint*float64(Aptitude(s, "peche")+c.Items[tool].Fish))
 }
 
 // fish casts the best owned tool; the tool wears by one only on a catch.
@@ -208,7 +208,7 @@ func fish(s *State, c *content.Content, cfg config.Config, r RNG, act content.Ac
 		return nil
 	}
 	base := f.Quantity[0] + r.Intn(f.Quantity[1]-f.Quantity[0]+1)
-	q := int(math.Round(float64(base) * (1 + f.SecretPerPoint*float64(s.Aptitudes["secret_du_pecheur"]))))
+	q := int(math.Round(float64(base) * (1 + f.SecretPerPoint*float64(Aptitude(s, "secret_du_pecheur")))))
 	s.Inventory[act.Yields] += q
 	res.Found = map[string]int{act.Yields: q}
 	// shown as the retro's gain block « Vous récupérez 6 unités de poisson » (web.gain drops this line)

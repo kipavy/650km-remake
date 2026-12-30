@@ -1,4 +1,12 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 4
+  title: "Version 1.3 : les artefacts"
+  date: 30/12/2026
+  paragraphs:
+    - "Vingt-huit artefacts rejoignent l'île : appeaux et boussole pour la chasse, asticots pour la pêche, loupe, savon de Marseille, kit de couture, pierre d'affûtage, armoire normande et bien d'autres."
+    - "Ils se trouvent en marchant ou en recherchant un objet civilisé sur un site de crash. Chaque point de Recherche augmente vos chances."
+    - "Zack reprend ses échanges d'artefacts de chasse, et les ruines rendent des dizaines de butins oubliés."
+    - "Recherche, Premiers soins, Maîtrise du feu et Logistique ont maintenant un effet."
 - id: 3
   title: "Version 1.2 : la traque et le venin"
   date: 30/12/2026

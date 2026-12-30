@@ -665,3 +665,22 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   leur (infection, fièvre, bronchite, diarrhée).
 - Déjà conformes : sans lance empoisonnée, la chasse ne coûte pas d'énergie ; le bébé dino ne fait pas perdre la journée ; la fouille
   du marais réussit à chaque fois.
+
+### Artefacts (version 1.3)
+
+- **28 artefacts** de l'aide officielle (`forum`, 45440) étaient absents ou sans effet : amélioration (kit de couture, fil et aiguille,
+  pierre d'affûtage), chasse (appeau, croquettes, boussole, crécelle), recherche (loupe), caractéristiques (asticots, longue vue, fusée,
+  bidon d'essence, allumettes, savon, bâton de sourcier, boîtes), ressources (armoire, ramette, statue...). Table dans
+  `internal/extract/artefacts.go`. Là où le wiki et l'aide divergent : appeau 2 jours et savon 3 jours (aide), couverture 200 (wiki).
+- **Retrouvés avec eux** : 11 recettes, 4 échanges de Zack, des lots de Nowel et des dizaines de butins et de coûts des ruines, que
+  l'extracteur ignorait faute d'objet.
+- **Relevé du 30/12** (`retro`) : 15 identifiants d'artefacts, le lien « équiper » des artefacts à durée, la section « Artefacts de
+  ressources » qui contient marteau, machettes, haches, scies et râteau.
+- **Trouvailles** : les artefacts « Trouvable [commun … précieux] » se trouvent en marchant et par « Rechercher un objet civilisé ».
+  `guess` : chance de la recherche (2 %, le rétro a donné 0 sur 25), +1 % par point de Recherche, poids des raretés.
+- **Aptitudes sans effet jusque-là** : Recherche, Premiers soins (+1 de santé par point à la sieste, `wiki`), Maîtrise du feu
+  (résistance aux maladies, dosage `guess`), Logistique (2 % de pertes en moins par point, `guess`).
+- « Ramasser ce qui traîne » et « Plaque en tôle » portent le nom du rétro ; la plaque a son image.
+- **Toujours absents** : cadeau de la Saint Valentin, castor, souvenir du printemps, poisson d'avril, Haka menu, trèfle à quatre
+  feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
+  aptitudes de construction (Bivouac, Construction, Architecture) et Culture.

@@ -212,6 +212,24 @@ brothers:
       max: 0
       source: guess
     trades:
+      - label: 2 Petit appeau > 1 Croquettes pour chien
+        give:
+          petit_appeau: 2
+        get:
+          croquettes_pour_chien: 1
+        source: wiki
+      - label: 2 Croquettes pour chien > 1 Boussole électronique
+        give:
+          croquettes_pour_chien: 2
+        get:
+          boussole_electronique: 1
+        source: wiki
+      - label: 2 Boussole électronique > 1 Crécelle en bois
+        give:
+          boussole_electronique: 2
+        get:
+          crecelle_en_bois: 1
+        source: wiki
       - label: 3 Casse-noisette > 1 Scalpel
         give:
           casse_noisette: 3
@@ -223,6 +241,12 @@ brothers:
           ciseaux_a_tole: 3
         get:
           poste_a_soudure: 1
+        source: wiki
+      - label: 4 Râteau de plage > 1 Sécateur
+        give:
+          rateau_de_plage: 4
+        get:
+          secateur: 1
         source: wiki
     source: wiki
   - id: buck

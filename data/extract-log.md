@@ -242,10 +242,6 @@
 
 ## Non modélisé
 
-- Zack : échange « 2 Boussole électronique > 1 Crécelle en bois » ignoré (objet non extrait)
-- Zack : échange « 2 Croquettes pour chien > 1 Boussole électronique » ignoré (objet non extrait)
-- Zack : échange « 2 Petit appeau > 1 Croquettes pour chien » ignoré (objet non extrait)
-- Zack : échange « 4 Râteau de plage > 1 Sécateur » ignoré (objet non extrait)
 - action chercher_de_l_argile ignorée : produit ressources_minerales (artefacts, plantes et minéraux aléatoires non modélisés)
 - action chercher_des_mineraux ignorée : produit ressources_minerales (artefacts, plantes et minéraux aléatoires non modélisés)
 - action chercher_des_objets_civilises ignorée : produit artefact (artefacts, plantes et minéraux aléatoires non modélisés)
@@ -273,27 +269,11 @@
 - animal tatou : note « Donne +5 Graisse animale durant des évènements »
 - animal tigre : note « Donne +2 Graisse animale durant des évènements »
 - arbuste_a_guarana : action recolter_des_graines_de_guarana non modélisée, ignorée
-- artefact armoire_normande (Artefacts de ressource) ignoré : effet non modélisé
-- artefact baton_de_sourcier (Artefacts de caractéristiques) ignoré : effet non modélisé
-- artefact boite_a_pharmacie (Artefacts de caractéristiques) ignoré : effet non modélisé
-- artefact boite_de_pansements (Artefacts de caractéristiques) ignoré : effet non modélisé
-- artefact boite_de_the (Artefacts de caractéristiques) ignoré : effet non modélisé
 - artefact cadeau_de_la_saint_valentin (Artefacts de caractéristiques) ignoré : effet non modélisé
 - artefact castor_aux_longues_dents (Artefacts de ressource) ignoré : effet non modélisé
-- artefact feuille_de_bananier (Artefacts de ressource) ignoré : effet non modélisé
-- artefact fruits_exotiques (Artefacts de ressource) ignoré : effet non modélisé
-- artefact grosse_branche (Artefacts de ressource) ignoré : effet non modélisé
 - artefact haka_menu (Artefacts de caractéristiques) ignoré : effet non modélisé
-- artefact loupe (Artefacts de ressource) ignoré : effet non modélisé
 - artefact poisson_d_avril (Artefacts de ressource) ignoré : effet non modélisé
-- artefact ramette_de_papier (Artefacts de ressource) ignoré : effet non modélisé
-- artefact sac_de_plantes (Artefacts de ressource) ignoré : effet non modélisé
-- artefact savon_de_marseille (Artefacts de caractéristiques) ignoré : effet non modélisé
-- artefact secateur (Artefacts de ressource) ignoré : effet non modélisé
 - artefact souvenir_du_printemps (Artefacts de ressource) ignoré : effet non modélisé
-- artefact squelette_d_animal (Artefacts de ressource) ignoré : effet non modélisé
-- artefact statue_grecque (Artefacts de ressource) ignoré : effet non modélisé
-- artefact vieille_couverture (Artefacts de ressource) ignoré : effet non modélisé
 - bassin_de_pisciculture : action pecher_des_poissons_d_elevage non modélisée, ignorée
 - bassin_de_pisciculture_a_bac : action pecher_des_poissons_d_elevage non modélisée, ignorée
 - monument_d_inaho : action faire_une_priere non modélisée, ignorée
@@ -322,17 +302,8 @@
 
 - 9 animaux de Nowel (Animaux évènement.wiki), niveau 0
 - manger_de_la_neige (Actions.wiki) et faire_des_boules_de_neige (guess) ajoutées par l'étape Nowel
-- prendre_un_cadeau_bleu : lot "Bidon d'essence" ignoré (objet non extrait)
 - prendre_un_cadeau_bleu : lot "Bouteille d'alcool" ignoré (objet non extrait)
-- prendre_un_cadeau_bleu : lot "Fusée de détresse" ignoré (objet non extrait)
 - prendre_un_cadeau_bleu : lot "Hache" ignoré (objet non extrait)
-- prendre_un_cadeau_bleu : lot "Petit appeau" ignoré (objet non extrait)
-- prendre_un_cadeau_jaune : lot "Boîte à pharmacie" ignoré (objet non extrait)
-- prendre_un_cadeau_jaune : lot "Croquettes pour chien" ignoré (objet non extrait)
-- prendre_un_cadeau_rouge : lot "Armoire normande" ignoré (objet non extrait)
-- prendre_un_cadeau_rouge : lot "Boussole électronique" ignoré (objet non extrait)
-- prendre_un_cadeau_rouge : lot "Ramette de papier" ignoré (objet non extrait)
-- prendre_un_cadeau_rouge : lot "Statue grecque" ignoré (objet non extrait)
 - prendre_un_cadeau_vert : lot "Malle de rosiesite" ignoré (objet non extrait)
 - prendre_un_cadeau_vert : lot "Paquetage du légionnaire" ignoré (objet non extrait)
 - terrains enneigés (sans fiche dans Terrains.wiki) : nom et icône wiki ; couleur, actions et animaux guess
@@ -358,6 +329,7 @@
 - griffe_gauche_d_ours_blanc décrit aussi dans Vêtements ; fiche de Armes gardée
 - gros_fer_de_masse : livres divergents (Coût de fabrication livre_de_metallurgie_3, fiche objet livre_de_metallurgie_3, Livres.wiki livre_de_metallurgie_5) ; livre_de_metallurgie_3 retenu (majorité)
 - hache_de_bucheron : catégorie tool (objet requis par une action ou barque)
+- longue_vue (objet de quête ou idole) existe déjà ; fiche artefact (forum) gardée
 - machette_a_bois décrit aussi dans Artefacts de ressource ; fiche de Bidouilles d'outillage gardée
 - machette_epaisse décrit aussi dans Artefacts de ressource ; fiche de Bidouilles d'outillage gardée
 - marteau décrit aussi dans Artefacts de ressource ; fiche de Bidouilles d'outillage gardée
@@ -367,18 +339,7 @@
 - piece_de_cuir : livres divergents (Coût de fabrication manuel_de_survie_2, fiche objet manuel_de_survie_3, Livres.wiki manuel_de_survie_3) ; manuel_de_survie_3 retenu (majorité)
 - pioche_de_mineur : catégorie tool (objet requis par une action ou barque)
 - rateau_de_plage décrit aussi dans Artefacts de ressource ; fiche de Bidouilles d'outillage gardée
-- recette baton_d_explosif_leger (Bidouilles d'outillage) ignorée : ingrédient "No / Fusée de détresse" inconnu (artefact ou objet non modélisé)
-- recette bottes_en_peau_d_ours_blanc (Vêtements) ignorée : ingrédient "Fil et aiguille" inconnu (artefact ou objet non modélisé)
-- recette capuche_en_peau_d_ours_blanc (Vêtements) ignorée : ingrédient "Fil et aiguille" inconnu (artefact ou objet non modélisé)
 - recette ficelle : ingrédients map[feuille:10] du rétro (wiki map[feuille:5])
-- recette griffe_droite_d_ours_blanc (Armes) ignorée : ingrédient "Fil et aiguille / Fil et aiguille" inconnu (artefact ou objet non modélisé)
-- recette griffe_gauche_d_ours_blanc (Armes) ignorée : ingrédient "Fil et aiguille / Fil et aiguille" inconnu (artefact ou objet non modélisé)
-- recette lunettes_de_vision_prismatique (Bidouilles d'outillage) ignorée : ingrédient "Loupe / Loupe" inconnu (artefact ou objet non modélisé)
-- recette monocle_de_bijoutier (Bidouilles d'outillage) ignorée : ingrédient "Loupe / Loupe" inconnu (artefact ou objet non modélisé)
-- recette monument_de_karaho (Équipement du campement) ignorée : ingrédient "Boîte à pharmacie" inconnu (artefact ou objet non modélisé)
-- recette panier_de_crabes (Pièges) ignorée : ingrédient "Boîte d'asticots / Boîtes d'asticots" inconnu (artefact ou objet non modélisé)
-- recette pantalon_en_peau_d_ours_blanc (Vêtements) ignorée : ingrédient "Fil et aiguille" inconnu (artefact ou objet non modélisé)
-- recette veste_en_peau_d_ours_blanc (Vêtements) ignorée : ingrédient "Fil et aiguille" inconnu (artefact ou objet non modélisé)
 - sabre_de_rackham décrit aussi dans Vêtements ; fiche de Armes gardée
 - sabre_pirate décrit aussi dans Vêtements ; fiche de Armes gardée
 - tube_en_acier : livres divergents (Coût de fabrication livre_de_metallurgie_4, fiche objet livre_de_metallurgie_2, Livres.wiki livre_de_metallurgie_2) ; livre_de_metallurgie_2 retenu (majorité)
@@ -407,16 +368,10 @@
 
 - Salle de l'armoire aux lions / Mettre la main sur un livre jaune : "livre de couture"
 - Salle de l'engrenage / Fabriquer un engrenage simple et 5 cordelettes : "1 engrenage"
-- Salle de la pêche / Pêcher avec attention : "1 Boîte d'asticots"
 - Salle de la pêche / Pêcher comme un pro : "1 appât de poissons"
-- Salle de la pêche / Pêcher tranquillement : "1 Boîte d'asticots"
-- Salle des cadavres pourris / Brûler les cadavres : "2 bidons d'essence"
-- Salle des cadavres pourris / Brûler les cadavres : "5 Boîte d'allumettes"
-- Salle des dés / Miser des Boîte d'allumettes : "20 Boîte d'allumettes"
 - Salle des dés / Miser veste et pantalon en cuir : "1 veste"
 - Salle des ressources / Vider la salle de pierre : "2 Marteaux"
 - Salle du fourneau / Mettre houilles et alcool : "1 bouteille d'alcool"
-- Salle effondrée par la forêt / Cramer tout ce bois : "1 Boîte d'allumettes"
 - Salle sous le volcan de Melanah / Avancer jusqu'au bout de la salle : "1 pioche"
 
 ## Ruines : icônes absentes
@@ -428,7 +383,6 @@
 ## Ruines : issues non modélisées
 
 - Salle au mur de flammes : "-20 points de solidité à tout l'équipement"
-- Salle au mur de flammes : "1 Boîte d'allumettes"
 - Salle au mur de flammes : "30% de soif / 30% Hygiène"
 - Salle aux bougies lilas : "1 saucisson sec Justin Boudou (objet de quête)"
 - Salle aux bougies lilas : "11 flèches de cupidon"
@@ -439,33 +393,20 @@
 - Salle aux bougies lilas : "6 flèches de cupidon"
 - Salle aux lames acérées : "+30 points de solidité à tout l'équipement"
 - Salle aux lames acérées : "-5 points de solidité à la veste"
-- Salle aux murs de craie blancs : "1 armoire normande"
-- Salle aux murs de craie blancs : "1 boussole électronique / 64 sureaux noirs"
-- Salle aux murs de craie blancs : "1 boussole électronique"
-- Salle aux murs de craie blancs : "1 ramette de papier"
-- Salle aux murs de craie blancs : "1 statue grecque / -21 points d’hygiène"
+- Salle aux murs de craie blancs : "-21 points d’hygiène"
 - Salle aux murs de craie blancs : "117 muguets"
 - Salle aux murs de craie blancs : "125 sonchus oleraceaus"
+- Salle aux murs de craie blancs : "64 sureaux noirs"
 - Salle aux murs de craie blancs : "93 cynorhodons"
-- Salle dans la jungle : "1 Boîte à pharmacie"
-- Salle dans la jungle : "1 croquettes pour chien"
-- Salle dans la jungle : "1 fil / aiguille"
 - Salle de Roger et Ginette : "2 à 4 bouteilles d'alcool / 16 à 33 houillse"
 - Salle de Roger et Ginette : "Vous perdez la miche de pain dans son torchon / -3 points de solidité à tout l'équipement"
 - Salle de Roger et Ginette : "Vous perdez le saucisson Justin Boudou"
 - Salle de Roger et Ginette : "vous perdez le saucisson Justin Boudou"
 - Salle de Yapa : "-50 à -132 viandes"
-- Salle de Yapa : "1 armoire normande / mais -3 points de solidité sur tout l'équipement"
 - Salle de Yapa : "1 bouteille d'alcool"
-- Salle de Yapa : "1 fil / aiguille"
-- Salle de Yapa : "1 petit appeau"
-- Salle de Yapa : "1 ramette de papier / mais -3 points de solidité sur tout l'équipement"
 - Salle de Yapa : "mais -3 points de solidité sur tout l'équipement"
-- Salle de l'alcôve : "1 Boîte d'asticots"
-- Salle de l'alcôve : "1 bidon d'essence"
 - Salle de l'alcôve : "1 bouteille d'alcool"
 - Salle de l'alcôve : "1 casserole"
-- Salle de l'alcôve : "1 petit appeau"
 - Salle de l'armoire aux lions : "-1 à -3 points de solidité à l'arme"
 - Salle de l'armoire aux lions : "-5"
 - Salle de l'armoire aux lions : "-9 points de solidité sur la veste"
@@ -477,21 +418,13 @@
 - Salle de l'armoire aux lions : "Le livre de métallurgie 4"
 - Salle de l'armoire aux lions : "Le livre de survie 6"
 - Salle de l'armoire aux lions : "Le manuel de couture 5"
-- Salle de l'engrenage : "11 à 19 plaques en tôle"
 - Salle de l'engrenage : "5 à 7 peaux argentées"
-- Salle de l'objet derrière un rocher : "1 bidon d'essence"
 - Salle de l'objet derrière un rocher : "1 bouteille d'alcool"
-- Salle de l'objet derrière un rocher : "1 fusée de détresse"
-- Salle de l'objet derrière un rocher : "1 petit appeau"
 - Salle de l'ocarina : "-4 points de solidité à tout l'équipement / l'ocarina détruit"
 - Salle de l'ocarina : "-6 points de solidité à tout l'équipement / l'ocarina détruit"
 - Salle de l'ocarina : "L'ocarina détruit"
 - Salle de l'ocarina : "l'ocarina détruit / 1 bouteille d'alcool"
 - Salle de l'écho : "-10 points de solidité à votre protection de tête"
-- Salle de l'écho : "1 Boîte d'allumettes"
-- Salle de l'écho : "1 Boîte à pharmacie"
-- Salle de l'écho : "1 croquettes pour chien"
-- Salle de l'écho : "1 fusée de détresse"
 - Salle de l'élu : "L'ocarina (nécessite la tenue entière de l'élu équipée)"
 - Salle de l'élu : "Un vêtement de l'élu"
 - Salle de l'épée dans le mur : "-5 points de solidité sur le pantalon"
@@ -502,7 +435,6 @@
 - Salle de la balance de Roberval : "-20 points de solidité à tout l'équipement"
 - Salle de la balance de Roberval : "1 point de vie restant / -20 points de solidité à tout l'équipement"
 - Salle de la balance de Roberval : "1 point de vie restant"
-- Salle de la balance de Roberval : "1 ramette de papier"
 - Salle de la balance de Roberval : "2 sabres de pirate"
 - Salle de la balance de Roberval : "20 lierres"
 - Salle de la boule suspendue : "+10 points de solidité au pantalon"
@@ -513,20 +445,13 @@
 - Salle de la boule suspendue : "50 ressources végétales"
 - Salle de la boule suspendue : "Accès à une autre salle"
 - Salle de la caisse : "1 appât quelconque"
-- Salle de la caisse : "1 bidon d'essence"
 - Salle de la caisse : "1 bouteille d'alcool"
-- Salle de la caisse : "1 fusée de détresse"
-- Salle de la caisse : "1 petit appeau"
 - Salle de la caisse : "1 épée feu / or"
-- Salle de la caisse : "3 vieilles couvertures"
 - Salle de la caisse : "la destruction de l'arme équipée"
-- Salle de la commode : "1 sécateur"
 - Salle de la commode : "Le livre des anciens 1"
 - Salle de la fosse : "-4 à -10 points de solidité au pantalon"
-- Salle de la fosse : "1 vieille couverture"
 - Salle de la fosse : "1 vêtement en os"
-- Salle de la fosse : "2 vieilles couvertures / 1fiole d'anti poison léger"
-- Salle de la fosse : "2 vieilles couvertures"
+- Salle de la fosse : "1fiole d'anti poison léger"
 - Salle de la fosse à os : "-30% d’hygiène"
 - Salle de la fosse à os : "1 kit de couture complet"
 - Salle de la porte Bleue : "Fabriquer une paire de lunettes kaléidoscopiques"
@@ -536,8 +461,6 @@
 - Salle de la porte Bleue : "dans un tiroir)"
 - Salle de la porte Bleue : "Échanger un complet de pirate (tricorne / veste / pantalon / sabre de pirate) sur l'épave du bateau pirate contre un rubis"
 - Salle de la porte Bleue : "Échanger une hache de cérémonie sur la vieille épave de bateau contre un rubis"
-- Salle de la sacoche : "1 ramette de papier"
-- Salle de la sculpture recouverte de mousse : "1 fil / aiguille"
 - Salle de la sculpture recouverte de mousse : "Un parchemin daté du 11-09"
 - Salle de la sphère enchaînée : "-5 points de solidité à tout l'équipement"
 - Salle de la sphère enchaînée : "1 panneton en bronze"
@@ -568,8 +491,6 @@
 - Salle de la toile d'araignée : "2 appâts pour carnassiers"
 - Salle de la torche : "-15 points de solidité sur tout l'équipement / +15 points d'aventure"
 - Salle de la torche : "2 bouteilles d'alcool"
-- Salle derrière la porte bleue : l'homme en noir : "1 Boîte d'allumettes"
-- Salle derrière la porte bleue : l'homme en noir : "1 Boîte d'asticots"
 - Salle derrière la porte bleue : l'homme en noir : "1 rasoir jetable kic"
 - Salle derrière la porte bleue : l'homme en noir : "10 barres de céréales10 barres de céréales = 3 hameçons / 1 ou 2 hameçons-grappins ou 1 pomme bleue"
 - Salle derrière la porte bleue : l'homme en noir : "10 bouteilles d'alcool10 bouteilles d'alcool = 1 baril de vin"
@@ -605,7 +526,6 @@
 - Salle derrière la porte bleue : l'homme en noir : "Troquer 20 lingettes parfumées20 Lingette parfumée = 300 fruits et légumes"
 - Salle derrière la porte bleue : l'homme en noir : "Troquer 20 longues-vues20 longues vues = 300 tôles"
 - Salle derrière la porte bleue : le tas d'ordures : "-5 points de solidité à tout l'équipement"
-- Salle derrière la porte bleue : le tas d'ordures : "1 boussole électronique"
 - Salle derrière la porte bleue : le tas d'ordures : "1 parchemin"
 - Salle derrière la porte bleue : le tas d'ordures : "2 bouteilles d'alcool"
 - Salle derrière la porte bleue : le tas d'ordures : "2 peaux argentées"
@@ -616,7 +536,6 @@
 - Salle derrière la porte cachée, après le dino sauvage : "20 plaques en cuivre"
 - Salle derrière la porte cachée, après le dino sauvage : "50 peaux argentées"
 - Salle derrière la porte cachée, après le dino sauvage : "50 plaques en fer"
-- Salle derrière la porte cachée, après le dino sauvage : "50 plaques en tôle"
 - Salle derrière la porte cachée, après le dino sauvage : "L'armure complète en ivoire"
 - Salle derrière la porte cachée, après le dino sauvage : "Livre de survie 5"
 - Salle des 3 manettes : "-19% points Santé"
@@ -647,15 +566,12 @@
 - Salle des cages : "1 vêtement de conquistador"
 - Salle des cages : "1 vêtement de pirate"
 - Salle des chaudrons : "-2 points de solidité sur tout l'équipement"
-- Salle des chaudrons : "1 fusée de détresse"
 - Salle des chaudrons : "Santé / soif / faim remis au maximum"
 - Salle des combats de crabes : "3 appâts de crustacés"
 - Salle des combats de crabes : "3 appâts de graines"
 - Salle des dés : "1 arme des anciens"
 - Salle des dés : "1 pantalon 1 veste en toile"
 - Salle des dés : "1 pantalon"
-- Salle des dés : "1 petit appeau / 1 crécelle en bois"
-- Salle des dés : "1 ramette de papier"
 - Salle des dés : "1 vêtement de Rackham"
 - Salle des dés : "1 vêtement de conquistador"
 - Salle des dés : "1 vêtement de l'élu"
@@ -663,20 +579,14 @@
 - Salle des dés : "2 appâts d'herbe"
 - Salle des dés : "2 appâts d'insectes"
 - Salle des dés : "2 appâts de poissons"
-- Salle des dés : "5 Boîte d'allumettes"
 - Salle des dés : "5 appâts de poissons"
 - Salle des dés : "de pirate"
 - Salle des dés : "fort"
 - Salle des dés : "viandes puantes"
 - Salle des flèches : "-5 points de solidité au pantalon"
 - Salle des flèches : "-5 points de solidité à toutes vos protections"
-- Salle des flèches : "1 Boîte d'allumettes"
-- Salle des flèches : "1 Boîte à pharmacie"
-- Salle des flèches : "1 croquettes pour chien"
-- Salle des flèches : "1 fusée de détresse"
 - Salle des flèches : "2 peaux argentées"
 - Salle des flèches : "2 plaques en cuivre"
-- Salle des flèches : "2 plaques en tôle"
 - Salle des fumées : "1 bouteille d'alcool"
 - Salle des fumées : "20 ressources minérales quelconques"
 - Salle des graines : "+50% à toutes les caractéristiques / durée de maladie divisée par 2"
@@ -685,22 +595,14 @@
 - Salle des plantes : "tas de mousse / de racine sans aucune utilité"
 - Salle des ressources : "36 soufres"
 - Salle des ressources : "X plantes végétales (à compléter)"
-- Salle des sculptures : "1 plaque en tôle"
 - Salle des sculptures : "1 poisson d'avril"
-- Salle des sculptures : "1 statue grecque"
-- Salle des sculptures : "2 grosses branches"
-- Salle des sculptures : "2 ramettes de papier"
-- Salle des sculptures : "2 statues grecques"
 - Salle des sculptures : "3 Marteaux-pointes"
-- Salle des sculptures : "3 statues grecques"
 - Salle des sculptures : "8 zoncs"
 - Salle des statues d'ours : "-5 points de solidité à tous les vêtements"
 - Salle des tumuli : "1 à 3 peaux argentées"
 - Salle des tumuli : "1 à 3 plaques en cuivre"
-- Salle des tumuli : "1 à 3 plaques en tôle"
 - Salle des tumuli : "2 à 5 appâts quelconques"
 - Salle du cadavre : "-5 points de solidité aux gants"
-- Salle du cadavre : "1 ramette de papier"
 - Salle du cadavre animal : "5 appâts quelconques"
 - Salle du cadavre animal avec une sacoche : "1 vêtement en toile"
 - Salle du cadavre de conquistador : "1 paire de chaussettes en cuir"
@@ -708,9 +610,7 @@
 - Salle du cadavre de pirate : "1 vêtement de pirate (sabre compris)"
 - Salle du cadavre de pirate tenant un objet en argile : "1 parchemin historique"
 - Salle du coffre : "-5 points de solidité à tout l'équipement"
-- Salle du coffre : "3 vieilles couvertures"
 - Salle du coffre sous les fils : "-2 à -4 points de solidité à tous les vêtements"
-- Salle du coffre sous les fils : "1 Boîte d'allumettes"
 - Salle du coffre sous les fils : "1 fil / une aiguille"
 - Salle du coffret jauni : "1 appât pour grands carnassiers"
 - Salle du coffret jauni : "1 ou 2 appâts bouillis"
@@ -728,63 +628,33 @@
 - Salle du coffret jauni : "1 vêtement en cuir"
 - Salle du coffret jauni : "2 appâts de viandes fines"
 - Salle du fourneau : "-5 à -14 points de solidité à tout l'équipement / -19 à -65% Santé / -53 à -99% Hygiène"
-- Salle du fourneau : "1 vieille couverture / 1 armoire normande"
-- Salle du fourneau : "1 vieille couverture / 1 statue grecque"
-- Salle du fourneau : "1 vieille couverture / 1 sécateur"
-- Salle du fourneau : "1 vieille couverture"
 - Salle du fourneau : "2 à 5 bidouilles Santé"
 - Salle du halo lumineux : "+10% d’énergie"
 - Salle du halo lumineux : "-3 points de solidité à tout l'équipement"
 - Salle du halo lumineux : "-5 points de solidité à votre calot"
 - Salle du halo lumineux : "20 ressources minérales / 1 artefact"
 - Salle du halo lumineux : "une bidouille (alcool)"
-- Salle du laboratoire : "2 Boîte à pharmacie"
 - Salle du laboratoire : "2 fils / aiguilles"
 - Salle du long couloir en pente : "-10 points de solidité sur l'équipement"
-- Salle du mannequin : "1 boussole électronique"
 - Salle du mannequin : "1 boîte de croquettes pour chien"
-- Salle du mannequin : "1 crécelle en bois"
-- Salle du mannequin : "1 petit appeau"
-- Salle du mannequin : "1 à 3 plaques en tôle"
 - Salle du parchemin dans le mur : "1 morceau de parchemin"
 - Salle du plateau : "50 ressources minérales"
 - Salle du ruisseau : "-5 points de solidité à tout l'équipement"
 - Salle du ruisseau : "1 bouteille d'alcool"
 - Salle du ruisseau : "10 à 48 soufres"
 - Salle du serpent naja aux yeux rouges : "1 parchemin daté du 2 avril (objet de quête)"
-- Salle du serpent naja aux yeux rouges : "1 petit appeau"
-- Salle du squelette avec besace : "1 bâton de sourcier"
-- Salle du squelette avec besace : "1 crécelle en bois"
-- Salle du squelette avec besace : "1 petit appeau"
 - Salle du squelette avec besace : "5 morceaux de sucre"
-- Salle du tas de débris : "1 Boîte d'allumettes"
-- Salle du tas de débris : "1 Boîte d'asticots"
-- Salle du tas de débris : "1 Boîte à pharmacie"
 - Salle du tas de neige : "-3 points de solidité à l'équipement"
-- Salle du tas de neige : "1 Boîte d'asticots"
 - Salle du tas de pierres cachant un objet : "-20 points de solidité à la veste"
-- Salle du tas de pierres cachant un objet : "1 bidon d'essence"
-- Salle du trou : "1 bidon d'essence / 1 petit appeau"
 - Salle du trou : "1 bouteille d'alcool"
 - Salle effondrée par la forêt : "+1 à +4 points de solidité à tout l'équipement"
 - Salle effondrée par la forêt : "2 bouteilles d'alcool / 1 moût dans une marmite en tôle ou 1 sucre / 1 vêtement en cuir tanné / -1 à -5 points de solidité à tout l' équipement"
-- Salle obscure : "1 boite d'allumettes"
-- Salle obscure : "1 fil / aiguille"
-- Salle obscure : "1 fusée de détresse"
-- Salle obscure : "1 statue grecque"
 - Salle obscure : "50 plantes quelconques"
-- Salle recouverte d'eau : "1 bidon d'essence"
 - Salle recouverte d'eau : "1 bouteille d'alcool"
 - Salle sous le volcan de Melanah : "+100% à toutes les caractéristiques"
 - Salle sous le volcan de Melanah : "-10 points de solidité à tout l'équipement"
-- Salle sous le volcan de Melanah : "1 armoire normande"
 - Salle sous le volcan de Melanah : "1 aspirine"
-- Salle sous le volcan de Melanah : "1 boussole électronique"
 - Salle sous le volcan de Melanah : "1 cristal de la tenue de l'élu"
-- Salle sous le volcan de Melanah : "1 fil / aiguille"
-- Salle sous le volcan de Melanah : "1 ramette de papier"
-- Salle sous le volcan de Melanah : "1 statue grecque"
-- Salle tachée de sang : "1 statue grecque"
 
 ## Réveil des Anciens (plan 4c)
 
@@ -830,7 +700,7 @@
 
 ## Valeurs observées (retro)
 
-- La chasse aux animaux dangereux / ramasser : « Ramasser ce qui traîne », a#135 (Marae huna D-8, forum:47320 ; wiki : « Ramasser ce qui traine »)
+- La chasse aux animaux dangereux / ramasser : « Ramasser ce qui traîne », a#135 (Marae huna D-8, forum:47320 ; wiki : « Ramasser ce qui traîne »)
 - Shaolan C2 : sans le journal des anciens, la statue est cachée : la case s'affiche jungle
 - Shaolan D4 : pas d'accès à pied (« Vous ne pouvez pas vous déplacer sur l'eau sans barque. »)
 - Shaolan D8 : la case des ruines s'affiche « Marae huna »

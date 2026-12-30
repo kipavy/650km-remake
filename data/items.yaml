@@ -565,6 +565,22 @@
     - fleches_des_anciens
   weapon_type: distance
   source: wiki
+- id: armoire_normande
+  name: Armoire normande
+  image: Armoire_normande.gif
+  category: artefact
+  subcategory: ressource
+  retro_id: 3080
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    give:
+      bois: 500
+  description: Une armoire massive en bois.
+  rarity: precieux
+  source: forum
 - id: armure_de_conquistador
   name: Armure de conquistador
   image: Armure_conquistador.gif
@@ -607,6 +623,8 @@
     gather:
       feuille: 0.3
     duration_hours: 120
+  description: Un balai dont le manche est en bon état.
+  rarity: rare
   source: wiki
 - id: balai_brosse
   name: Balai-brosse
@@ -622,6 +640,8 @@
     gather:
       feuille: 0.1
     duration_hours: 120
+  description: Une brosse en parfait état accrochée au bout d'un manche en bois.
+  rarity: peu_commun
   source: wiki
 - id: baril_de_vin
   name: Baril de vin
@@ -638,6 +658,8 @@
       hygiene: -50
       sante: 50
       soif: 50
+  description: Un vieux baril en bois rempli de bon vin.
+  rarity: rare
   source: wiki
 - id: barque
   name: Barque
@@ -652,14 +674,16 @@
   image: Barre_de_céréales.gif
   category: artefact
   subcategory: caracteristique
-  retro_id: 3016
-  retro_id_source: guess
+  retro_id: 20
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
   use:
     vital:
       faim: 30
+  description: Une simple barre de céréales.
+  rarity: peu_commun
   source: wiki
 - id: barriere_en_bois
   name: Barrière en bois
@@ -822,6 +846,22 @@
       lapis_lazuli: 1
     duration_hours: 120
   source: wiki
+- id: baton_de_sourcier
+  name: Bâton de sourcier
+  image: Baton_de_sourcier.gif
+  category: artefact
+  subcategory: caracteristique
+  retro_id: 3072
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 72
+    vital_action:
+      soif: 10
+  description: Une brindille qui trouve les bons points d'eau.
+  source: forum
 - id: baume_de_soins_leger
   name: Baume de soins léger
   image: Baume_de_soins_léger.gif
@@ -859,6 +899,23 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: bidon_d_essence
+  name: Bidon d'essence
+  image: Bidon_d'essence.gif
+  category: artefact
+  subcategory: caracteristique
+  retro_id: 3074
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 72
+    boost:
+      maitrise_du_feu: 10
+  description: Un bidon rempli d’essence.
+  rarity: peu_commun
+  source: forum
 - id: billes_de_plomb
   name: Billes de plomb
   image: 14622004.gif
@@ -875,6 +932,88 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: boite_a_pharmacie
+  name: Boîte à pharmacie
+  image: Boîte_à_pharmacie.gif
+  category: artefact
+  subcategory: caracteristique
+  retro_id: 3070
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 120
+    night:
+      sante: 30
+  description: Une boîte renfermant des éléments de soins.
+  rarity: rare
+  source: forum
+- id: boite_d_allumettes
+  name: Boîte d'allumettes
+  image: Boîte_d'allumettes.gif
+  category: artefact
+  subcategory: caracteristique
+  retro_id: 54
+  retro_id_source: retro
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 3
+    boost:
+      maitrise_du_feu: 5
+  description: Une simple boîte d’allumettes.
+  rarity: rare
+  source: forum
+- id: boite_d_asticots
+  name: Boîte d'asticots
+  image: Boîte_d'asticots.gif
+  category: artefact
+  subcategory: caracteristique
+  retro_id: 41
+  retro_id_source: retro
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 72
+    boost:
+      peche: 10
+  description: Une boîte en métal contenant des asticots assez frais.
+  rarity: commun
+  source: forum
+- id: boite_de_pansements
+  name: Boîte de pansements
+  image: Boîte_de_pansements.gif
+  category: artefact
+  subcategory: caracteristique
+  retro_id: 68
+  retro_id_source: retro
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    give:
+      pansement: 5
+  description: Une petite boîte contenant 5 pansements.
+  rarity: rare
+  source: forum
+- id: boite_de_the
+  name: Boîte de thé
+  image: Boîte_de_thé.gif
+  category: artefact
+  subcategory: caracteristique
+  retro_id: 3069
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    give:
+      sachet_de_the: 20
+  description: Une jolie boîte contenant 20 sachets de thé.
+  source: forum
 - id: bonnet_de_l_elu
   name: Bonnet de l'élu
   image: 30635865.gif
@@ -1088,6 +1227,23 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: boussole_electronique
+  name: Boussole électronique
+  image: Boussole_électronique.gif
+  category: artefact
+  subcategory: chasse
+  retro_id: 67
+  retro_id_source: retro
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 72
+    boost:
+      chasse: 30
+  description: Un petit appareil pouvant aider à se repérer.
+  rarity: precieux
+  source: forum
 - id: bouteille_avec_un_message_dedans
   name: Bouteille avec un message dedans
   image: 60397388.gif
@@ -1110,14 +1266,16 @@
   image: 23782486.gif
   category: artefact
   subcategory: caracteristique
-  retro_id: 3020
-  retro_id_source: guess
+  retro_id: 39
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
   use:
     vital:
       soif: 30
+  description: Une boisson désaltérante.
+  rarity: peu_commun
   source: wiki
 - id: bouteille_en_argile_sechee
   name: Bouteille en argile séchée
@@ -1357,6 +1515,8 @@
     gather:
       os: 0.1
     duration_hours: 120
+  description: Un outil permettant de broyer de petits objets.
+  rarity: commun
   source: wiki
 - id: casserole_en_tole
   name: Casserole en tôle
@@ -1492,8 +1652,8 @@
   image: Ciseaux_à_tôle.gif
   category: artefact
   subcategory: ressource
-  retro_id: 3023
-  retro_id_source: guess
+  retro_id: 51
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
@@ -1501,6 +1661,8 @@
     gather:
       tole: 0.1
     duration_hours: 120
+  description: Des ciseaux capables de couper le métal.
+  rarity: commun
   source: wiki
 - id: ciseaux_de_couturier_plaques_or
   name: Ciseaux de couturier plaqués or
@@ -1640,6 +1802,7 @@
       bois: 1
       feuille: 1
     duration_hours: 72
+  description: Un couteau au design pop-art.
   source: wiki
 - id: couteau_de_chasse
   name: Couteau de chasse
@@ -1677,6 +1840,22 @@
   hunt: 1
   weapon_type: corps_a_corps
   source: wiki
+- id: crecelle_en_bois
+  name: Crécelle en bois
+  image: Crécelle_en_bois.gif
+  category: artefact
+  subcategory: chasse
+  retro_id: 3075
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 72
+    boost:
+      chasse: 100
+  description: Une crécelle en bois, bien bruyante qui va forcément attirer l'attention.
+  source: forum
 - id: crochet_de_rackham
   name: Crochet de Rackham
   image: Crochet_de_Rackham.gif
@@ -1687,6 +1866,23 @@
   book_level: 0
   attack: 5
   source: wiki
+- id: croquettes_pour_chien
+  name: Croquettes pour chien
+  image: Croquettes_pour_chien.gif
+  category: artefact
+  subcategory: chasse
+  retro_id: 3076
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 120
+    boost:
+      chasse: 10
+  description: Des croquettes pour attirer les animaux.
+  rarity: rare
+  source: forum
 - id: defi_de_philouz
   name: Défi de PhilouZ
   image: ""
@@ -2043,6 +2239,7 @@
       feuille: 0.5
       fruits_et_legumes: 0.5
     duration_hours: 72
+  description: Pour atteindre les branches hautes.
   source: wiki
 - id: fer_de_hache
   name: Fer de hache
@@ -2062,6 +2259,21 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: feuille_de_bananier
+  name: Feuille de bananier
+  image: Feuille_de_bananier.gif
+  category: artefact
+  subcategory: ressource
+  retro_id: 3081
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    give:
+      feuille: 50
+  description: Une grande feuille de bananier.
+  source: forum
 - id: ficelle
   name: Ficelle
   image: Ficelle.gif
@@ -2089,6 +2301,21 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: fil_et_aiguille
+  name: Fil et aiguille
+  image: Fil_et_aiguille.gif
+  category: artefact
+  subcategory: amelioration
+  retro_id: 3067
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    repair_clothes: 10
+  description: Une simple bobine de fil avec une belle aiguille en métal.
+  rarity: precieux
+  source: forum
 - id: filet_a_papillons
   name: Filet à papillons
   image: ""
@@ -2257,6 +2484,38 @@
     - silex
   weapon_type: distance
   source: wiki
+- id: fruits_exotiques
+  name: Fruits exotiques
+  image: Fruits_exotiques.gif
+  category: artefact
+  subcategory: ressource
+  retro_id: 3083
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    give:
+      fruits_et_legumes: 50
+  description: De gros fruits exotiques.
+  source: forum
+- id: fusee_de_detresse
+  name: Fusée de détresse
+  image: Troquer_10_fusées_de_détresse.gif
+  category: artefact
+  subcategory: caracteristique
+  retro_id: 55
+  retro_id_source: retro
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 3
+    boost:
+      appel_a_l_aide: 20
+  description: Une fusée de détresse parfaitement conservée.
+  rarity: rare
+  source: forum
 - id: gant_de_rackham
   name: Gant de Rackham
   image: Gant_de_Rackham.gif
@@ -2548,6 +2807,7 @@
     gather:
       argile: 0.25
     duration_hours: 72
+  description: Un gros godet rudimentaire.
   source: wiki
 - id: graines
   name: Graines
@@ -2572,6 +2832,7 @@
     vital:
       energie: 50
     max_energy: 50
+  description: Des petites graines bourrées d'énergie.
   source: retro
 - id: graisse_animale
   name: Graisse animale
@@ -2695,13 +2956,31 @@
   durability: 0
   book_level: 0
   source: wiki
-- id: hache_de_bucheron
-  name: Hache de bûcheron
-  image: Hache_de_bûcheron.gif
-  category: tool
+- id: grosse_branche
+  name: Grosse branche
+  image: Grosse_branche.gif
+  category: artefact
+  subcategory: ressource
+  retro_id: 3079
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    give:
+      bois: 50
+  description: Une grosse branche d'arbre.
+  source: forum
+- id: hache_de_bucheron
+  name: Hache de bûcheron
+  image: Hache_de_bûcheron.gif
+  category: artefact
+  subcategory: ressource
+  slot: ""
+  durability: 0
+  book_level: 0
+  description: L'outil indispensable d'un bon bûcheron. (à utiliser uniquement une fois la compétence Bûcheronnage débloquée).
+  rarity: rare
   source: wiki
 - id: hache_de_ceremonie
   name: Hache de cérémonie
@@ -3027,6 +3306,20 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: kit_de_couture
+  name: Kit de couture
+  image: Kit_de_couture.gif
+  category: artefact
+  subcategory: amelioration
+  retro_id: 3066
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    repair_clothes: 30
+  description: Un kit de couture complet.
+  source: forum
 - id: lame_en_fer
   name: Lame en fer
   image: Lame_en_fer.gif
@@ -3151,14 +3444,16 @@
   image: Lingette_parfumée.gif
   category: artefact
   subcategory: caracteristique
-  retro_id: 3037
-  retro_id_source: guess
+  retro_id: 40
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
   use:
     vital:
       hygiene: 30
+  description: Des lingettes aux senteurs des îles.
+  rarity: commun
   source: wiki
 - id: livre_d_armes_1
   name: Livre d'armes 1
@@ -3587,11 +3882,35 @@
 - id: longue_vue
   name: Longue vue
   image: Longue_vue.gif
-  category: quete
+  category: artefact
+  subcategory: caracteristique
+  retro_id: 3073
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
-  source: wiki
+  use:
+    duration_hours: 120
+    boost:
+      appel_a_l_aide: 50
+  description: Une longue vue dont les lentilles sont intactes.
+  source: forum
+- id: loupe
+  name: Loupe
+  image: Loupe.gif
+  category: artefact
+  subcategory: recherche
+  retro_id: 3078
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 120
+    boost:
+      recherche: 30
+  description: L'ustensile utile du parfait détective.
+  source: forum
 - id: lunettes_de_vision_prismatique
   name: Lunettes de vision prismatique
   image: Lunettes_de_vision_prismatique.gif
@@ -3620,8 +3939,8 @@
 - id: machette_a_bois
   name: Machette à bois
   image: Machette_à_bois.gif
-  category: bidouille
-  subcategory: outillage
+  category: artefact
+  subcategory: ressource
   retro_id: 3039
   retro_id_source: guess
   slot: ""
@@ -3631,14 +3950,16 @@
     gather:
       bois: 0.1
     duration_hours: 120
+  description: Une machette digne d'un aventurier.
+  rarity: peu_commun
   source: wiki
 - id: machette_epaisse
   name: Machette épaisse
   image: Machette_épaisse.gif
-  category: bidouille
-  subcategory: outillage
-  retro_id: 3040
-  retro_id_source: guess
+  category: artefact
+  subcategory: ressource
+  retro_id: 244
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
@@ -3646,6 +3967,8 @@
     gather:
       bois: 0.2
     duration_hours: 72
+  description: Une machette avec une lame très large.
+  rarity: peu_commun
   source: wiki
 - id: maillet_en_fonte
   name: Maillet en fonte
@@ -3661,6 +3984,8 @@
     gather:
       silex: 0.3
     duration_hours: 120
+  description: Un maillet assez lourd pour briser les silex.
+  rarity: rare
   source: wiki
 - id: maillon_en_acier
   name: Maillon en acier
@@ -3780,10 +4105,10 @@
 - id: marteau
   name: Marteau
   image: Marteau.gif
-  category: bidouille
-  subcategory: outillage
-  retro_id: 3042
-  retro_id_source: guess
+  category: artefact
+  subcategory: ressource
+  retro_id: 47
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
@@ -3791,6 +4116,8 @@
     gather:
       pierre: 0.1
     duration_hours: 120
+  description: Un marteau abandonné sur l'île.
+  rarity: peu_commun
   source: wiki
 - id: marteau_pointe
   name: Marteau-pointe
@@ -3806,6 +4133,8 @@
     gather:
       pierre: 0.3
     duration_hours: 120
+  description: Un marteau et une pointe en acier.
+  rarity: rare
   source: wiki
 - id: masque_a_charbon
   name: Masque à charbon
@@ -3818,8 +4147,8 @@
 - id: masse
   name: Masse
   image: Masse.gif
-  category: bidouille
-  subcategory: outillage
+  category: artefact
+  subcategory: ressource
   retro_id: 3044
   retro_id_source: guess
   slot: ""
@@ -3829,6 +4158,8 @@
     gather:
       silex: 0.1
     duration_hours: 120
+  description: Un outil pratique pour récupérer du silex.
+  rarity: peu_commun
   source: wiki
 - id: meche_blonde
   name: Mèche blonde
@@ -3905,6 +4236,8 @@
   durability: 0
   book_level: 0
   source: wiki
+  build_id: 6064
+  build_id_source: guess
 - id: monument_de_melanah
   name: Monument de Melanah
   image: Statue_de_l'ancien_de_Melanah.gif
@@ -4412,6 +4745,7 @@
     gather:
       fruits_et_legumes: 0.1
     duration_hours: 48
+  description: Un petit panier en osier tressé.
   source: wiki
 - id: panier_en_osier_fait_main
   name: Panier en osier fait main
@@ -4442,14 +4776,16 @@
   image: Pansement.gif
   category: artefact
   subcategory: caracteristique
-  retro_id: 3048
-  retro_id_source: guess
+  retro_id: 17
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
   use:
     vital:
       sante: 30
+  description: Le remède idéal pour les petits bobos.
+  rarity: peu_commun
   source: wiki
 - id: pantalon_argente
   name: Pantalon argenté
@@ -4749,6 +5085,23 @@
   use:
     leave_coma: true
   source: wiki
+- id: petit_appeau
+  name: Petit appeau
+  image: Petit_appeau.gif
+  category: artefact
+  subcategory: chasse
+  retro_id: 3077
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 48
+    boost:
+      chasse: 5
+  description: Un petit sifflet qui imite les cris d'animaux.
+  rarity: peu_commun
+  source: forum
 - id: petit_dino
   name: Petit dino
   image: Petit_dino.gif
@@ -4793,8 +5146,8 @@
 - id: petite_scie_a_bois
   name: Petite scie à bois
   image: Petite_scie_à_bois.gif
-  category: bidouille
-  subcategory: outillage
+  category: artefact
+  subcategory: ressource
   retro_id: 3051
   retro_id_source: guess
   slot: ""
@@ -4804,6 +5157,8 @@
     gather:
       bois: 0.3
     duration_hours: 120
+  description: Une petite scie à bois à peine rouillée.
+  rarity: rare
   source: wiki
 - id: photo_dedicacee
   name: Photo dédicacée
@@ -4848,6 +5203,21 @@
   book_level: 0
   trap_uses: 50
   source: wiki
+- id: pierre_d_affutage
+  name: Pierre d'affûtage
+  image: Pierre_d'affûtage.gif
+  category: artefact
+  subcategory: amelioration
+  retro_id: 3068
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    repair_weapon: 10
+  description: Une pierre d’affûtage qui redonne de la solidité aux armes.
+  rarity: precieux
+  source: forum
 - id: pierre_ponce
   name: Pierre ponce
   image: Pierreponce.gif
@@ -4859,10 +5229,13 @@
 - id: pioche_de_mineur
   name: Pioche de mineur
   image: Pioche_de_mineur.gif
-  category: tool
+  category: artefact
+  subcategory: ressource
   slot: ""
   durability: 0
   book_level: 0
+  description: L'outil indispensable d'un bon mineur. (à utiliser uniquement une fois la compétence Excavation débloquée).
+  rarity: rare
   source: wiki
 - id: pistolet_a_silex
   name: Pistolet à silex
@@ -4908,8 +5281,8 @@
   book_level: 0
   source: wiki
 - id: plaque_de_tole
-  name: Plaque de tôle
-  image: Plaque_de_tôle.gif
+  name: Plaque en tôle
+  image: Plaque_en_tôle.gif
   category: bidouille
   subcategory: matiere_premiere
   slot: ""
@@ -5050,6 +5423,8 @@
     gather:
       tole: 0.3
     duration_hours: 120
+  description: Très utile pour débarrasser un avion de son fuselage en un rien de temps.
+  rarity: peu_commun
   source: wiki
 - id: potager
   name: Potager
@@ -5151,6 +5526,22 @@
   two_handed: true
   weapon_type: hast
   source: wiki
+- id: ramette_de_papier
+  name: Ramette de papier
+  image: Ramette_de_papier.gif
+  category: artefact
+  subcategory: ressource
+  retro_id: 3082
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    give:
+      feuille: 500
+  description: Un stock important de feuilles blanches.
+  rarity: precieux
+  source: forum
 - id: rape_a_legumes
   name: Râpe à légumes
   image: Râpe_à_légumes.gif
@@ -5173,6 +5564,7 @@
   use:
     vital:
       hygiene: 20
+  description: Un rasoir jetable Kic en plastique orange.
   source: wiki
 - id: rateau_a_citrouille
   name: Râteau à citrouille
@@ -5185,10 +5577,10 @@
 - id: rateau_de_plage
   name: Râteau de plage
   image: Râteau_de_plage.gif
-  category: bidouille
-  subcategory: outillage
-  retro_id: 3055
-  retro_id_source: guess
+  category: artefact
+  subcategory: ressource
+  retro_id: 249
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
@@ -5196,6 +5588,8 @@
     gather:
       coquillage: 0.2
     duration_hours: 72
+  description: Un râteau pour les grands enfants.
+  rarity: rare
   source: wiki
 - id: recuperateur_d_eau
   name: Récupérateur d'eau
@@ -5377,19 +5771,48 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: sac_de_plantes
+  name: Sac de plantes
+  image: Sac_de_plantes.gif
+  category: artefact
+  subcategory: ressource
+  retro_id: 3087
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    give:
+      agripaume: 5
+      bourrache: 5
+      cynorrhodon: 5
+      eucalyptus: 5
+      euphraise: 5
+      houx: 5
+      joubarbe: 5
+      laiteron: 5
+      lierre_terrestre: 5
+      millepertuis: 5
+      myrte: 5
+      quintefeuille: 5
+      serpolet: 5
+  description: Un sac rempli de plantes différentes.
+  source: forum
 - id: sachet_de_riz
   name: Sachet de riz
   image: Sachet_de_riz.gif
   category: artefact
   subcategory: sante
-  retro_id: 3056
-  retro_id_source: guess
+  retro_id: 43
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
   use:
     cures:
       - diarrhee
+  description: Des féculents pour un effet rapide.
+  rarity: rare
   source: wiki
 - id: sachet_de_the
   name: Sachet de thé
@@ -5466,13 +5889,29 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: savon_de_marseille
+  name: Savon de Marseille
+  image: 36364245.gif
+  category: artefact
+  subcategory: caracteristique
+  retro_id: 3071
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    duration_hours: 72
+    vital_action:
+      hygiene: 30
+  description: Un savon jaune et carré sentant très bon.
+  source: forum
 - id: scalpel
   name: Scalpel
   image: Scalpel.gif
   category: artefact
   subcategory: ressource
-  retro_id: 3057
-  retro_id_source: guess
+  retro_id: 64
+  retro_id_source: retro
   slot: ""
   durability: 0
   book_level: 0
@@ -5480,6 +5919,8 @@
     gather:
       os: 0.3
     duration_hours: 120
+  description: Un scalpel en inox extrêmement tranchant.
+  rarity: peu_commun
   source: wiki
 - id: scie_a_metaux
   name: Scie à métaux
@@ -5495,7 +5936,49 @@
     gather:
       tole: 1
     duration_hours: 24
+  description: Excellent outil pour découper des métaux en tout genre.
   source: wiki
+- id: secateur
+  name: Sécateur
+  image: Sécateur.gif
+  category: artefact
+  subcategory: ressource
+  retro_id: 3088
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    gather:
+      agripaume: 0.25
+      algues_gluantes: 0.25
+      amanite_phalloide: 0.25
+      betoine: 0.25
+      bourrache: 0.25
+      cerise: 0.25
+      coing: 0.25
+      cynorrhodon: 0.25
+      eucalyptus: 0.25
+      euphraise: 0.25
+      guimauve: 0.25
+      houx: 0.25
+      joubarbe: 0.25
+      laiteron: 0.25
+      lierre_terrestre: 0.25
+      millepertuis: 0.25
+      millet: 0.25
+      muget: 0.25
+      myrte: 0.25
+      noyer: 0.25
+      quintefeuille: 0.25
+      salsepareille: 0.25
+      saponaire: 0.25
+      scabieuse_succise: 0.25
+      serpolet: 0.25
+      sureau_noir: 0.25
+    duration_hours: 72
+  description: Ce sécateur vous permet de récupérer plus de plantes.
+  source: forum
 - id: seche_cheveux_portatif
   name: Sèche-cheveux portatif
   image: 13634150.gif
@@ -5525,6 +6008,8 @@
   use:
     cures:
       - rhume
+  description: Un flacon qui apaise la gorge et les bronches.
+  rarity: precieux
   source: wiki
 - id: slip_d_angelstar
   name: Slip d'Angelstar
@@ -5545,6 +6030,38 @@
   durability: 0
   book_level: 0
   source: wiki
+- id: squelette_d_animal
+  name: Squelette d'animal
+  image: Squelette_d'animal.gif
+  category: artefact
+  subcategory: ressource
+  retro_id: 3084
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    give:
+      os: 250
+  description: Le squelette plus ou moins entier d'un animal.
+  rarity: precieux
+  source: forum
+- id: statue_grecque
+  name: Statue grecque
+  image: Statue_grecque.gif
+  category: artefact
+  subcategory: ressource
+  retro_id: 3085
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    give:
+      pierre: 500
+  description: Une statue en pierre de taille humaine.
+  rarity: precieux
+  source: forum
 - id: sucre
   name: Sucre
   image: Sucre.gif
@@ -5799,6 +6316,7 @@
     cures:
       - fievre
       - infection
+  rarity: precieux
   source: wiki
 - id: tube_en_acier
   name: Tube en acier
@@ -5823,6 +6341,8 @@
     cures:
       - grippe
       - tuberculose
+  description: Une seringue dans un emballage stérile.
+  rarity: precieux
   source: wiki
 - id: verre_kaleidoscopique
   name: Verre kaléidoscopique
@@ -5942,6 +6462,21 @@
   book_level: 0
   defense: 4
   source: wiki
+- id: vieille_couverture
+  name: Vieille couverture
+  image: Vieille_couverture.gif
+  category: artefact
+  subcategory: ressource
+  retro_id: 3086
+  retro_id_source: guess
+  slot: ""
+  durability: 0
+  book_level: 0
+  use:
+    give:
+      tissu: 200
+  description: Une vieille couverture qui gratte.
+  source: forum
 - id: vieux_parchemin_pirate
   name: Vieux parchemin pirate
   image: 45944770.gif

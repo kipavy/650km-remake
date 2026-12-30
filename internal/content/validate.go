@@ -337,8 +337,18 @@ func (c *Content) Validate() error {
 			if u.ReduceDiseaseHours < 0 || u.DurationHours < 0 {
 				v.add("items.yaml", id, "negative duration")
 			}
-			if len(u.Gather) > 0 && u.DurationHours == 0 {
-				v.add("items.yaml", id, "gather bonus without duration_hours")
+			if len(u.Gather)+len(u.Boost)+len(u.VitalAction)+len(u.Night) > 0 && u.DurationHours == 0 {
+				v.add("items.yaml", id, "timed bonus without duration_hours")
+			}
+			for _, a := range sortedKeys(u.Boost) {
+				if _, ok := c.Aptitudes[a]; !ok || u.Boost[a] < 1 {
+					v.add("items.yaml", id, "boost %q: unknown aptitude or points %d < 1", a, u.Boost[a])
+				}
+			}
+			for _, g := range sortedKeys(u.Give) {
+				if _, ok := c.Items[g]; (!ok && !v.isResource(g)) || u.Give[g] < 1 {
+					v.add("items.yaml", id, "gives unknown %q or quantity %d < 1", g, u.Give[g])
+				}
 			}
 			for _, a := range sortedKeys(u.Aptitude) {
 				if _, ok := c.Aptitudes[a]; !ok || u.Aptitude[a] < 1 {

@@ -101,6 +101,7 @@ func (s *server) routes() {
 	}
 	s.handle("POST /jeu/equipement.html", s.requireUser(s.equipPost()))
 	s.handle("GET /jeu/utiliser.html", s.requireUser(http.HandlerFunc(s.utiliser)))
+	s.handle("GET /jeu/equiper.html", s.requireUser(http.HandlerFunc(s.utiliser))) // the timed artefacts
 	s.handle("GET /jeu/fabrication.html", s.jeuPage(http.HandlerFunc(s.fabrication)))
 	s.handle("POST /jeu/fabriquer_objet.html", s.requireUser(s.craftPost()))
 	s.handle("GET /jeu/campement.html", s.jeuPage(http.HandlerFunc(s.campement)))

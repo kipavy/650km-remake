@@ -136,8 +136,7 @@ func TestRetroShaolanPlaces(t *testing.T) {
 	if !reflect.DeepEqual(cells, wantCells) {
 		t.Errorf("brothers %v", cells)
 	}
-	// Zack's hunting artefacts and the sécateur are not extracted: 2 of his 6 trades are kept
-	if want := map[string]int{"chuck": 4, "jack": 4, "vince": 6, "zack": 2, "buck": 4, "mike": 7}; !reflect.DeepEqual(trades, want) {
+	if want := map[string]int{"chuck": 4, "jack": 4, "vince": 6, "zack": 6, "buck": 4, "mike": 7}; !reflect.DeepEqual(trades, want) {
 		t.Errorf("trades %v", trades)
 	}
 }

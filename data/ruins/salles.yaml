@@ -66,6 +66,18 @@ rooms:
             text: 1 Balai-brosse
             source: wiki
           - give:
+              boite_a_pharmacie: 1
+            text: 1 Boîte à pharmacie
+            source: wiki
+          - give:
+              boite_d_allumettes: 1
+            text: 1 Boîte d'allumettes
+            source: wiki
+          - give:
+              boite_d_asticots: 1
+            text: 1 Boîte d'asticots
+            source: wiki
+          - give:
               casse_noisette: 1
             text: 1 Casse-noisette
             source: wiki
@@ -155,8 +167,16 @@ rooms:
             text: 1 barre de céréales
             source: wiki
           - give:
+              bidon_d_essence: 1
+            text: 1 bidon d'essence
+            source: wiki
+          - give:
               bouteille_de_the_glace: 1
             text: 1 bouteille de thé glacé
+            source: wiki
+          - give:
+              fusee_de_detresse: 1
+            text: 1 fusée de détresse
             source: wiki
           - give:
               gobelet_a_cafe: 1
@@ -181,6 +201,10 @@ rooms:
           - give:
               pansement: 1
             text: 1 pansement
+            source: wiki
+          - give:
+              petit_appeau: 1
+            text: 1 petit appeau
             source: wiki
           - give:
               poste_a_soudure: 1
@@ -224,6 +248,10 @@ rooms:
           - give:
               sac_de_plantes: 1
             text: 1 sac de plantes
+            source: wiki
+          - give:
+              ramette_de_papier: 1
+            text: 1 ramette de papier
             source: wiki
           - vitals:
               sante: -15
@@ -596,6 +624,12 @@ rooms:
             text: 5 à 17 plaques de fer
             source: wiki
           - give:
+              plaque_de_tole: 11
+            give_max:
+              plaque_de_tole: 19
+            text: 11 à 19 plaques en tôle
+            source: wiki
+          - give:
               planches_de_bois: 12
             give_max:
               planches_de_bois: 19
@@ -741,7 +775,9 @@ rooms:
         retro_id: 3011
         retro_id_source: guess
         outcomes:
-          - vitals:
+          - give:
+              fil_et_aiguille: 1
+            vitals:
               sante: -2
             text: 1 fil et aiguille mais -2% Santé
             source: wiki
@@ -793,6 +829,10 @@ rooms:
           - give:
               houille: 5
             text: 5 houilles
+            source: wiki
+          - give:
+              statue_grecque: 1
+            text: 1 statue grecque
             source: wiki
           - vitals:
               sante: -25
@@ -873,6 +913,10 @@ rooms:
             text: 1 barre de céréales
             source: wiki
           - give:
+              bidon_d_essence: 1
+            text: 1 bidon d'essence
+            source: wiki
+          - give:
               bouteille_de_the_glace: 1
             text: 1 bouteille de thé glacé
             source: wiki
@@ -891,6 +935,10 @@ rooms:
           - give:
               epee_rudimentaire: 1
             text: 1 épée rudimentaire
+            source: wiki
+          - give:
+              fusee_de_detresse: 1
+            text: 1 fusée de détresse
             source: wiki
           - give:
               gobelet_a_cafe: 1
@@ -921,6 +969,10 @@ rooms:
             text: 1 pansement
             source: wiki
           - give:
+              petit_appeau: 1
+            text: 1 petit appeau
+            source: wiki
+          - give:
               sabre_de_rackham: 1
             text: 1 sabre de Rackham
             source: wiki
@@ -935,6 +987,10 @@ rooms:
           - give:
               touillette_a_cafe: 1
             text: 1 touillette à café
+            source: wiki
+          - give:
+              vieille_couverture: 3
+            text: 3 vieilles couvertures
             source: wiki
           - vitals:
               sante: -15
@@ -996,6 +1052,18 @@ rooms:
         retro_id: 3019
         retro_id_source: guess
         outcomes:
+          - give:
+              boussole_electronique: 1
+            text: 1 boussole électronique
+            source: wiki
+          - give:
+              crecelle_en_bois: 1
+            text: 1 crécelle en bois
+            source: wiki
+          - give:
+              petit_appeau: 1
+            text: 1 petit appeau
+            source: wiki
           - vitals:
               sante: -15
             text: -15% Santé
@@ -1038,6 +1106,12 @@ rooms:
         retro_id: 3021
         retro_id_source: guess
         outcomes:
+          - give:
+              plaque_de_tole: 1
+            give_max:
+              plaque_de_tole: 3
+            text: 1 à 3 plaques en tôle
+            source: wiki
           - vitals:
               sante: -25
             text: -25% Santé
@@ -1087,12 +1161,24 @@ rooms:
             text: 1 baril de vin
             source: wiki
           - give:
+              boite_d_allumettes: 1
+            text: 1 boite d'allumettes
+            source: wiki
+          - give:
               fil_de_fer: 10
             text: 10 fils de fer
             source: wiki
           - give:
+              fil_et_aiguille: 1
+            text: 1 fil et aiguille
+            source: wiki
+          - give:
               fleches_doum_doum: 10
             text: 10 flèches doum-doum
+            source: wiki
+          - give:
+              fusee_de_detresse: 1
+            text: 1 fusée de détresse
             source: wiki
           - give:
               hache_de_bucheron: 1
@@ -1113,6 +1199,10 @@ rooms:
           - give:
               rateau_de_plage: 1
             text: 1 râteau de plage
+            source: wiki
+          - give:
+              statue_grecque: 1
+            text: 1 statue grecque
             source: wiki
           - give:
               tube_en_acier: 1
@@ -1255,8 +1345,24 @@ rooms:
             text: 1 baril de vin
             source: wiki
           - give:
+              boite_a_pharmacie: 1
+            text: 1 Boîte à pharmacie
+            source: wiki
+          - give:
+              boite_d_allumettes: 1
+            text: 1 Boîte d'allumettes
+            source: wiki
+          - give:
               boite_de_pansements: 1
             text: 1 boîte de pansements
+            source: wiki
+          - give:
+              croquettes_pour_chien: 1
+            text: 1 croquettes pour chien
+            source: wiki
+          - give:
+              fusee_de_detresse: 1
+            text: 1 fusée de détresse
             source: wiki
           - give:
               hache_de_bucheron: 1
@@ -1352,6 +1458,10 @@ rooms:
           - give:
               plaque_de_fer: 2
             text: 2 plaques de fer
+            source: wiki
+          - give:
+              plaque_de_tole: 2
+            text: 2 plaques en tôle
             source: wiki
           - give:
               poudre_noire: 2
@@ -1461,6 +1571,12 @@ rooms:
             text: 1 à 3 plaques de fer
             source: wiki
           - give:
+              plaque_de_tole: 1
+            give_max:
+              plaque_de_tole: 3
+            text: 1 à 3 plaques en tôle
+            source: wiki
+          - give:
               poudre_noire: 1
             give_max:
               poudre_noire: 3
@@ -1558,6 +1674,7 @@ rooms:
         retro_id: 3033
         retro_id_source: guess
         consumes:
+          boite_d_asticots: 1
           canne_a_peche: 1
         outcomes:
           - give:
@@ -1572,6 +1689,7 @@ rooms:
         retro_id: 3034
         retro_id_source: guess
         consumes:
+          boite_d_asticots: 1
           lance_de_peche: 1
         outcomes:
           - give:
@@ -1794,6 +1912,10 @@ rooms:
             text: 2 plaques de cuivre
             source: wiki
           - give:
+              plaque_de_tole: 1
+            text: 1 plaque en tôle
+            source: wiki
+          - give:
               planches_de_bois: 1
             give_max:
               planches_de_bois: 2
@@ -1842,6 +1964,7 @@ rooms:
             source: wiki
           - give:
               gres: 8
+              grosse_branche: 2
               panier_de_crabes: 2
             text: 2 grosses branches, 8 grès et 2 paniers de crabe
             source: wiki
@@ -1893,6 +2016,7 @@ rooms:
           - give:
               obsidienne: 10
               piege_a_loup_acere: 2
+              ramette_de_papier: 2
             text: 2 ramettes de papier, 10 obsidiennes et 2 pièges à loup acérés
             source: wiki
           - give:
@@ -1916,16 +2040,19 @@ rooms:
           - give:
               argile: 9
               panier_de_crabes: 1
+              statue_grecque: 1
             text: 1 statue grecque, 9 argiles et 1 panier de crabe
             source: wiki
           - give:
               corindon: 10
               panier_de_crabes: 3
+              statue_grecque: 3
             text: 3 statues grecques, 10 corindons et 3 paniers de crabe
             source: wiki
           - give:
               fosse_a_ours: 2
               quartz: 8
+              statue_grecque: 2
             text: 2 statues grecques, 8 quartz et 2 fosses à ours
             source: wiki
           - vitals:
@@ -2016,6 +2143,10 @@ rooms:
           - give:
               balai_brosse: 1
             text: 1 Balai-brosse
+            source: wiki
+          - give:
+              bidon_d_essence: 1
+            text: 1 bidon d'essence
             source: wiki
           - vitals:
               sante: -18
@@ -2121,6 +2252,10 @@ rooms:
             text: 1 hameçon-grappin
             source: wiki
           - give:
+              ramette_de_papier: 1
+            text: 1 ramette de papier
+            source: wiki
+          - give:
               sagaie_lourde: 1
             text: 1 sagaie lourde
             source: wiki
@@ -2167,6 +2302,10 @@ rooms:
         retro_id_source: guess
         outcomes:
           - give:
+              bidon_d_essence: 1
+            text: 1 bidon d'essence
+            source: wiki
+          - give:
               pansement: 1
             text: 1 pansement
             source: wiki
@@ -2208,6 +2347,10 @@ rooms:
           - give:
               panier_en_osier: 1
             text: 1 panier en osier
+            source: wiki
+          - give:
+              vieille_couverture: 3
+            text: 3 vieilles couvertures
             source: wiki
           - fight: serpent_naja
             text: Combat contre un serpent naja
@@ -2467,6 +2610,11 @@ rooms:
             text: 50 Pierre et 50 silex mais une fièvre
             source: wiki
           - give:
+              bidon_d_essence: 1
+              petit_appeau: 1
+            text: 1 bidon d'essence et 1 petit appeau
+            source: wiki
+          - give:
               bouteille_de_the_glace: 1
               machette_epaisse: 1
             text: 1 bouteille de thé glacé et 1 machette épaisse
@@ -2573,6 +2721,10 @@ rooms:
             text: 1 barre de céréales
             source: wiki
           - give:
+              boite_d_asticots: 1
+            text: 1 Boîte d'asticots
+            source: wiki
+          - give:
               pansement: 1
             text: 1 pansement
             source: wiki
@@ -2648,6 +2800,10 @@ rooms:
         retro_id: 3066
         retro_id_source: guess
         outcomes:
+          - give:
+              petit_appeau: 1
+            text: 1 petit appeau
+            source: wiki
           - vitals:
               faim: -30
               hygiene: 30
@@ -2687,6 +2843,10 @@ rooms:
           - give:
               piece_de_cuir: 5
             text: 5 pièces de cuir
+            source: wiki
+          - give:
+              secateur: 1
+            text: 1 sécateur
             source: wiki
           - give:
               verre_kaleidoscopique: 1
@@ -2826,6 +2986,8 @@ rooms:
         retro_id: 3070
         retro_id_source: guess
         consumes:
+          bidon_d_essence: 2
+          boite_d_allumettes: 5
           masque_a_charbon: 1
         outcomes:
           - give:
@@ -3012,6 +3174,10 @@ rooms:
             text: 100 fers
             source: wiki
           - give:
+              fusee_de_detresse: 1
+            text: 1 fusée de détresse
+            source: wiki
+          - give:
               gres: 100
             text: 100 grès
             source: wiki
@@ -3083,12 +3249,28 @@ rooms:
             text: 1 balai à pelouse
             source: wiki
           - give:
+              boite_a_pharmacie: 1
+            text: 1 Boîte à pharmacie
+            source: wiki
+          - give:
+              boite_d_allumettes: 1
+            text: 1 Boîte d'allumettes
+            source: wiki
+          - give:
               boite_de_pansements: 1
             text: 1 boîte de pansements
+            source: wiki
+          - give:
+              croquettes_pour_chien: 1
+            text: 1 croquettes pour chien
             source: wiki
           - vitals:
               energie: 10
             text: +10% d'énergie
+            source: wiki
+          - give:
+              fusee_de_detresse: 1
+            text: 1 fusée de détresse
             source: wiki
           - give:
               hache_de_bucheron: 1
@@ -3208,8 +3390,20 @@ rooms:
         retro_id_source: guess
         outcomes:
           - give:
+              baton_de_sourcier: 1
+            text: 1 bâton de sourcier
+            source: wiki
+          - give:
+              crecelle_en_bois: 1
+            text: 1 crécelle en bois
+            source: wiki
+          - give:
               fouet_en_os: 1
             text: 1 fouet en os
+            source: wiki
+          - give:
+              petit_appeau: 1
+            text: 1 petit appeau
             source: wiki
           - give:
               rasoir_jetable: 1
@@ -3299,6 +3493,10 @@ rooms:
               hache_de_bucheron: 1
               pioche_de_mineur: 1
             text: 1 pioche de mineur et 1 hache de bûcheron
+            source: wiki
+          - give:
+              ramette_de_papier: 1
+            text: 1 ramette de papier
             source: wiki
           - give:
               tissu: 10
@@ -3410,6 +3608,8 @@ rooms:
               corindon: 21
               kit_de_couture: 1
               sac_de_plantes: 1
+              statue_grecque: 1
+              vieille_couverture: 1
             text: 21 corindons, 1 sac de plantes, 1 vieille couverture, 1 statue grecque et 1 kit de couture
             source: wiki
           - give:
@@ -3417,12 +3617,15 @@ rooms:
               kit_de_couture: 1
               sac_de_plantes: 1
               scie_a_metaux: 1
+              vieille_couverture: 1
             text: 26 corindons, 1 sac de plantes, 1 vieille couverture, 1 scie à métaux et 1 kit de couture
             source: wiki
           - give:
               cuivre: 10
               kit_de_couture: 1
               sac_de_plantes: 1
+              secateur: 1
+              vieille_couverture: 1
             text: 10 cuivres, 1 sac de plantes, 1 vieille couverture, 1 sécateur et 1 kit de couture
             source: wiki
           - give:
@@ -3430,18 +3633,23 @@ rooms:
               fer: 13
               kit_de_couture: 1
               sac_de_plantes: 1
+              vieille_couverture: 1
             text: 13 fers, 1 sac de plantes, 1 vieille couverture, 1 Ciseaux à tôle et 1 kit de couture
             source: wiki
           - give:
+              armoire_normande: 1
               gres: 26
               kit_de_couture: 1
               sac_de_plantes: 1
+              vieille_couverture: 1
             text: 26 grès, 1 sac de plantes, 1 vieille couverture, 1 armoire normande et 1 kit de couture
             source: wiki
           - give:
               kit_de_couture: 1
               magnetite: 11
               sac_de_plantes: 1
+              secateur: 1
+              vieille_couverture: 1
             text: 11 magnétites, 1 sac de plantes, 1 vieille couverture, 1 sécateur et 1 kit de couture
             source: wiki
           - give:
@@ -3449,12 +3657,15 @@ rooms:
               opale: 18
               poste_a_soudure: 1
               sac_de_plantes: 1
+              vieille_couverture: 1
             text: 18 opales, 1 sac de plantes, 1 vieille couverture, 1 poste à soudure et 1 kit de couture
             source: wiki
           - give:
               kit_de_couture: 1
               plomb: 11
               sac_de_plantes: 1
+              statue_grecque: 1
+              vieille_couverture: 1
             text: 11 plombs, 1 sac de plantes, 1 vieille couverture, 1 statue grecque et 1 kit de couture
             source: wiki
           - give:
@@ -3462,12 +3673,14 @@ rooms:
               quartz: 12
               sac_de_plantes: 1
               scalpel: 1
+              vieille_couverture: 1
             text: 12 quartz, 1 sac de plantes, 1 vieille couverture, 1 scalpel et 1 kit de couture
             source: wiki
           - give:
               casse_noisette: 1
               kit_de_couture: 1
               sac_de_plantes: 1
+              vieille_couverture: 1
               zinc: 22
             text: 22 zincs, 1 sac de plantes, 1 vieille couverture, 1 Casse-noisette et 1 kit de couture
             source: wiki
@@ -3523,6 +3736,7 @@ rooms:
           houille: 100
         outcomes:
           - give:
+              armoire_normande: 1
               betoine: 124
               pomme_bleue: 1
               sirop: 1
@@ -3532,6 +3746,7 @@ rooms:
             text: 1 armoire normande, 1 pomme bleue, 1 sirop, 124 bétoines mais -36 points Hygiène et -17 points Santé
             source: wiki
           - give:
+              armoire_normande: 1
               eucalyptus: 85
               pomme_bleue: 3
               sachet_de_riz: 1
@@ -3541,6 +3756,7 @@ rooms:
             text: 1 armoire normande, 3 pommes bleues, 1 sachet de riz, 85 eucalyptus mais -34 points Hygiène et -16 points Santé
             source: wiki
           - give:
+              armoire_normande: 1
               noyer: 134
               pomme_bleue: 2
               sachet_de_riz: 1
@@ -3550,6 +3766,7 @@ rooms:
             text: 1 armoire normande, 2 pommes bleues, 1 sachet de riz, 134 noyers mais -21 points Hygiène et -10 points Santé
             source: wiki
           - give:
+              boussole_electronique: 1
               pomme_bleue: 1
               sirop: 1
             vitals:
@@ -3558,6 +3775,7 @@ rooms:
             text: 1 boussole électronique, 1 pomme bleue, 1 sirop, 64 sureaux noirs mais -42 points Hygiène et -6 points Santé
             source: wiki
           - give:
+              boussole_electronique: 1
               pomme_bleue: 1
               quintefeuille: 123
               vaccin: 1
@@ -3567,6 +3785,7 @@ rooms:
             text: 1 boussole électronique, 1 pomme bleue, 1 vaccin, 123 quintefeuilles mais -28 points Hygiène et -8 points Santé
             source: wiki
           - give:
+              boussole_electronique: 1
               lierre_terrestre: 109
               pomme_bleue: 3
               sirop: 1
@@ -3599,6 +3818,7 @@ rooms:
               eucalyptus: 136
               fiole_d_anti_poison_leger: 1
               pomme_bleue: 1
+              ramette_de_papier: 1
             vitals:
               hygiene: -26
               sante: -16
@@ -3608,6 +3828,7 @@ rooms:
               fiole_d_anti_poison_leger: 1
               noyer: 50
               pomme_bleue: 2
+              ramette_de_papier: 1
             vitals:
               hygiene: -31
               sante: -19
@@ -3655,6 +3876,7 @@ rooms:
               pomme_bleue: 3
               scabieuse_succise: 81
               sirop: 1
+              statue_grecque: 1
             vitals:
               sante: -10
             text: 1 statue grecque, 3 pommes bleues, 1 sirop, 81 scabieuses succises mais -21 points d’hygiène et -10 points Santé
@@ -3729,6 +3951,7 @@ rooms:
           feuille: 300
         outcomes:
           - give:
+              boite_d_allumettes: 1
               boite_de_pansements: 1
               pioche_de_mineur: 1
             vitals:
@@ -3786,6 +4009,18 @@ rooms:
             text: 1 baril de vin
             source: wiki
           - give:
+              boite_a_pharmacie: 1
+            text: 1 Boîte à pharmacie
+            source: wiki
+          - give:
+              croquettes_pour_chien: 1
+            text: 1 croquettes pour chien
+            source: wiki
+          - give:
+              fil_et_aiguille: 1
+            text: 1 fil et aiguille
+            source: wiki
+          - give:
               hache_de_bucheron: 1
             text: 1 hache de bûcheron
             source: wiki
@@ -3841,7 +4076,9 @@ rooms:
               barre_de_cereales: 1
             text: 1 barre de céréales
             source: wiki
-          - vitals:
+          - give:
+              boite_d_allumettes: 1
+            vitals:
               sante: -10
             text: 1 Boîte d'allumettes mais -10% Santé
             source: wiki
@@ -4002,19 +4239,27 @@ rooms:
         retro_id_source: guess
         outcomes:
           - give:
+              vieille_couverture: 2
+            text: 2 vieilles couvertures et 1fiole d'anti poison léger
+            source: wiki
+          - give:
               sachet_de_riz: 1
+              vieille_couverture: 1
             text: 1 vieille couverture et 1 sachet de riz
             source: wiki
           - give:
               sirop: 1
+              vieille_couverture: 1
             text: 1 vieille couverture et 1 sirop
             source: wiki
           - give:
               tube_d_aspirine: 1
+              vieille_couverture: 2
             text: 2 vieilles couvertures et 1 tube d'aspirine
             source: wiki
           - give:
               vaccin: 1
+              vieille_couverture: 2
             text: 2 vieilles couvertures et 1 vaccin
             source: wiki
           - vitals:
@@ -4032,6 +4277,8 @@ rooms:
         image: 12536062.gif
         retro_id: 3099
         retro_id_source: guess
+        consumes:
+          boite_d_allumettes: 1
         outcomes:
           - vitals:
               hygiene: -62
@@ -4514,6 +4761,10 @@ rooms:
         retro_id: 3109
         retro_id_source: guess
         outcomes:
+          - give:
+              boite_a_pharmacie: 2
+            text: 2 Boîte à pharmacie
+            source: wiki
           - vitals:
               faim: 15
               soif: -40
@@ -4581,6 +4832,10 @@ rooms:
         retro_id_source: guess
         outcomes:
           - give:
+              armoire_normande: 1
+            text: 1 armoire normande, mais -3 points de solidité sur tout l'équipement
+            source: wiki
+          - give:
               balai_brosse: 1
               touillette_a_cafe: 1
             text: 1 balai brosse et 1 touillette à café
@@ -4591,6 +4846,7 @@ rooms:
             source: wiki
           - give:
               machette_a_bois: 1
+              petit_appeau: 1
             text: 1 machette à bois et 1 petit appeau
             source: wiki
           - give:
@@ -4610,11 +4866,17 @@ rooms:
             source: wiki
           - give:
               pansement: 1
+              petit_appeau: 1
             text: 1 pansement et 1 petit appeau
             source: wiki
           - give:
               balai_brosse: 1
+              petit_appeau: 1
             text: 1 petit appeau et 1 Balai-brosse
+            source: wiki
+          - give:
+              ramette_de_papier: 1
+            text: 1 ramette de papier, mais -3 points de solidité sur tout l'équipement
             source: wiki
           - give:
               sirop: 1
@@ -4636,6 +4898,10 @@ rooms:
         retro_id: 3112
         retro_id_source: guess
         outcomes:
+          - give:
+              fil_et_aiguille: 1
+            text: 1 fil et aiguille
+            source: wiki
           - give:
               hache_de_bucheron: 1
             text: 1 hache de bûcheron
@@ -4698,6 +4964,14 @@ rooms:
         retro_id_source: guess
         outcomes:
           - give:
+              armoire_normande: 1
+            text: 1 armoire normande
+            source: wiki
+          - give:
+              boussole_electronique: 1
+            text: 1 boussole électronique
+            source: wiki
+          - give:
               corindon: 80
             give_max:
               corindon: 120
@@ -4719,6 +4993,10 @@ rooms:
             text: 135 fers
             source: wiki
           - give:
+              fil_et_aiguille: 1
+            text: 1 fil et aiguille
+            source: wiki
+          - give:
               obsidienne: 84
             text: 84 obsidienne
             source: wiki
@@ -4731,8 +5009,16 @@ rooms:
             text: 150 quartz
             source: wiki
           - give:
+              ramette_de_papier: 1
+            text: 1 ramette de papier
+            source: wiki
+          - give:
               sirop: 1
             text: 1 sirop
+            source: wiki
+          - give:
+              statue_grecque: 1
+            text: 1 statue grecque
             source: wiki
           - vitals:
               hygiene: -80
@@ -5064,6 +5350,10 @@ rooms:
           - give:
               planches_de_bois: 20
             text: 20 planches de bois
+            source: wiki
+          - give:
+              plaque_de_tole: 50
+            text: 50 plaques en tôle
             source: wiki
           - give:
               poudre_noire: 50
@@ -5660,6 +5950,11 @@ rooms:
             text: 5 fils barbelés
             source: wiki
           - give:
+              crecelle_en_bois: 1
+              petit_appeau: 1
+            text: 1 petit appeau et 1 crécelle en bois
+            source: wiki
+          - give:
               anti_rhume_leger: 3
             text: 3 anti-rhume léger ou fort
             source: wiki
@@ -5732,6 +6027,8 @@ rooms:
         image: Miser_des_boites_d'allumettes.gif
         retro_id: 3134
         retro_id_source: guess
+        consumes:
+          boite_d_allumettes: 20
         outcomes:
           - text: Rien
             source: wiki
@@ -5806,12 +6103,20 @@ rooms:
           - text: Rien
             source: wiki
           - give:
+              boite_d_allumettes: 5
+            text: 5 Boîte d'allumettes
+            source: wiki
+          - give:
               masse: 2
             text: 2 masses
             source: wiki
           - give:
               poste_a_soudure: 1
             text: 1 poste à soudure
+            source: wiki
+          - give:
+              ramette_de_papier: 1
+            text: 1 ramette de papier
             source: wiki
         source: wiki
     source: wiki
@@ -5829,12 +6134,20 @@ rooms:
           casse_noisette: 1
         outcomes:
           - give:
+              boite_d_asticots: 1
+            text: 1 Boîte d'asticots, 1 casserole ou 1 tamis
+            source: wiki
+          - give:
               tamis: 1
             text: 1 Boîte d'asticots, 1 casserole ou 1 tamis
             source: wiki
           - give:
               ficelle: 1
             text: 1 bouteille d'alcool, 1 ficelle
+            source: wiki
+          - give:
+              bidon_d_essence: 1
+            text: 1 bidon d'essence, 1 colle d'os ou 1 ficelle
             source: wiki
           - give:
               colle_d_os: 1
@@ -5875,6 +6188,7 @@ rooms:
             source: wiki
           - give:
               cordelette: 1
+              petit_appeau: 1
             text: 1 petit appeau, 1 cordelette
             source: wiki
           - give:

@@ -111,12 +111,21 @@ func advanceDays(s *State, c *content.Content, cfg config.Config, now time.Time)
 	if n == 0 {
 		return
 	}
+	for _, b := range s.Buffs { // boîte à pharmacie: « chaque nuit », while it lasts
+		for v, q := range b.Night {
+			if !s.InComa {
+				addVital(s, v, q*n)
+			}
+		}
+	}
+	// logistique « Augmente la durée de conservation des denrées alimentaires »: 2 % less lost per point (guess)
+	keep := max(0, 1-logisticsPerPoint*float64(s.Aptitudes["logistique"]))
 	for id, qty := range s.Inventory {
 		r, ok := c.Resources[id]
 		if !ok || !r.Consumable || r.SpoilPerDay <= 0 {
 			continue
 		}
-		left := qty - n*r.SpoilPerDay
+		left := qty - int(math.Round(float64(n*r.SpoilPerDay)*keep))
 		if left <= 0 {
 			delete(s.Inventory, id)
 		} else {
@@ -124,6 +133,8 @@ func advanceDays(s *State, c *content.Content, cfg config.Config, now time.Time)
 		}
 	}
 }
+
+const logisticsPerPoint = 0.02
 
 func allZero(s *State, vs []content.Vital) bool {
 	for _, v := range vs {

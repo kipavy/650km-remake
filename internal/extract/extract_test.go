@@ -336,7 +336,7 @@ func TestItems(t *testing.T) {
 		"barque": {"tool", ""}, "hamac": {"camp", ""}, "fronde": {"weapon", "arme"},
 		"livre_d_armes_1": {"book", ""}, "veste_en_tissu": {"clothing", "corps"},
 		"abri_de_fortune": {"camp", ""}, "ficelle": {"bidouille", ""},
-		"bouclier_en_bois": {"shield", "bouclier"}, "hache_de_bucheron": {"tool", ""},
+		"bouclier_en_bois": {"shield", "bouclier"}, "hache_de_bucheron": {"artefact", ""},
 	}
 	for id, w := range want {
 		i, ok := byID[id]

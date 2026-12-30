@@ -83,14 +83,14 @@ var itemRetroIDs = map[string]struct {
 	"balai_a_pelouse":                       {3013, "guess"},
 	"balai_brosse":                          {3014, "guess"},
 	"baril_de_vin":                          {3015, "guess"},
-	"barre_de_cereales":                     {3016, "guess"},
+	"barre_de_cereales":                     {20, "retro"},
 	"baton_d_explosif_leger":                {3017, "guess"},
 	"baume_de_soins_leger":                  {3018, "guess"},
 	"baume_de_soins_moyen":                  {3019, "guess"},
-	"bouteille_de_the_glace":                {3020, "guess"},
+	"bouteille_de_the_glace":                {39, "retro"},
 	"cafe_chaud":                            {3021, "guess"},
 	"casse_noisette":                        {3022, "guess"},
-	"ciseaux_a_tole":                        {3023, "guess"},
+	"ciseaux_a_tole":                        {51, "retro"},
 	"ciseaux_de_couturier_plaques_or":       {3024, "guess"},
 	"couteau_belge":                         {3025, "guess"},
 	"detecteur_de_minerai_a_spectre_faible": {3026, "guess"},
@@ -104,28 +104,28 @@ var itemRetroIDs = map[string]struct {
 	"haka_soda":                             {3034, "guess"},
 	"huile_de_soins_forte":                  {3035, "guess"},
 	"lapin_de_paques":                       {3036, "guess"},
-	"lingette_parfumee":                     {3037, "guess"},
+	"lingette_parfumee":                     {40, "retro"},
 	"lunettes_de_vision_prismatique":        {3038, "guess"},
 	"machette_a_bois":                       {3039, "guess"},
-	"machette_epaisse":                      {3040, "guess"},
+	"machette_epaisse":                      {244, "retro"},
 	"maillet_en_fonte":                      {3041, "guess"},
-	"marteau":                               {3042, "guess"},
+	"marteau":                               {47, "retro"},
 	"marteau_pointe":                        {3043, "guess"},
 	"masse":                                 {3044, "guess"},
 	"monocle_de_bijoutier":                  {3045, "guess"},
 	"oeuf_de_paques":                        {3046, "guess"},
 	"panier_en_osier":                       {3047, "guess"},
-	"pansement":                             {3048, "guess"},
+	"pansement":                             {17, "retro"},
 	"pet_de_lapin":                          {3049, "guess"},
 	"petit_moulin_a_eau_rudimentaire":       {3050, "guess"},
 	"petite_scie_a_bois":                    {3051, "guess"},
 	"pomme_bleue":                           {3052, "guess"},
 	"poste_a_soudure":                       {3053, "guess"},
 	"rasoir_jetable":                        {3054, "guess"},
-	"rateau_de_plage":                       {3055, "guess"},
-	"sachet_de_riz":                         {3056, "guess"},
+	"rateau_de_plage":                       {249, "retro"},
+	"sachet_de_riz":                         {43, "retro"},
 	"sachet_de_the":                         {13, "retro"},
-	"scalpel":                               {3057, "guess"},
+	"scalpel":                               {64, "retro"},
 	"scie_a_metaux":                         {3058, "guess"},
 	"sirop":                                 {3059, "guess"},
 	"tube_d_aspirine":                       {18, "retro"},
@@ -136,6 +136,35 @@ var itemRetroIDs = map[string]struct {
 	"idole_de_melanah": {3063, "guess"},
 	"idole_de_mokona":  {3064, "guess"},
 	"idole_de_shaolan": {3065, "guess"},
+	// artefacts of the official help (artefacts.go); « retro »: read on artefacts.html, 2026-12-30
+	"boite_d_asticots":      {41, "retro"},
+	"boite_d_allumettes":    {54, "retro"},
+	"fusee_de_detresse":     {55, "retro"},
+	"boussole_electronique": {67, "retro"},
+	"boite_de_pansements":   {68, "retro"},
+	"kit_de_couture":        {3066, "guess"},
+	"fil_et_aiguille":       {3067, "guess"},
+	"pierre_d_affutage":     {3068, "guess"},
+	"boite_de_the":          {3069, "guess"},
+	"boite_a_pharmacie":     {3070, "guess"},
+	"savon_de_marseille":    {3071, "guess"},
+	"baton_de_sourcier":     {3072, "guess"},
+	"longue_vue":            {3073, "guess"},
+	"bidon_d_essence":       {3074, "guess"},
+	"crecelle_en_bois":      {3075, "guess"},
+	"croquettes_pour_chien": {3076, "guess"},
+	"petit_appeau":          {3077, "guess"},
+	"loupe":                 {3078, "guess"},
+	"grosse_branche":        {3079, "guess"},
+	"armoire_normande":      {3080, "guess"},
+	"feuille_de_bananier":   {3081, "guess"},
+	"ramette_de_papier":     {3082, "guess"},
+	"fruits_exotiques":      {3083, "guess"},
+	"squelette_d_animal":    {3084, "guess"},
+	"statue_grecque":        {3085, "guess"},
+	"vieille_couverture":    {3086, "guess"},
+	"sac_de_plantes":        {3087, "guess"},
+	"secateur":              {3088, "guess"},
 }
 
 // artefact pages only contribute items that have a modelled use.
@@ -209,11 +238,12 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 	}
 	raws = append(raws, clothes(src, log)...)
 
+	helped := helpArtefacts()
 	recipeFrom := map[string]rawItem{}
 	kept := map[string]rawItem{}
 	for _, r := range raws {
 		if r.Category == artefact && r.RawUse == nil {
-			if _, dup := items[r.ID]; !dup {
+			if _, dup := items[r.ID]; !dup && helped[r.ID].name == "" {
 				log.Add("Non modélisé", "artefact %s (%s) ignoré : effet non modélisé", r.ID, r.Page)
 			}
 			continue
@@ -236,6 +266,8 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 			recipeFrom[r.ID] = r
 		}
 	}
+
+	addHelpArtefacts(items, res)
 
 	resolve := func(in ingredient) string {
 		for _, n := range in.Names {
@@ -354,6 +386,8 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 	if _, ok := items[hammockID]; !ok {
 		return nil, nil, fmt.Errorf("item %q not found on the wiki", hammockID)
 	}
+
+	finishArtefacts(items)
 
 	outItems := make([]content.Item, 0, len(items))
 	for _, id := range sortedKeys(items) {

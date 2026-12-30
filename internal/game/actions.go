@@ -453,9 +453,12 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 	case "gather":
 		return gather(s, c, cfg, r, act, now, res)
 	case "search":
-		// Searches that find nothing yet: crash site (retro: « Vous n'avez rien trouvé »), lac souterrain (guess), minerals
+		// Searches that find nothing yet: lac souterrain (guess), minerals
 		// and sable à vert without the livre de minéralogie (forum:51716). What they find otherwise is not modelled.
 		s.Vitals[content.Energie] -= act.Energy
+		if act.ID == civilSearch && civilFind(s, c, cfg, r, res) {
+			return nil
+		}
 		res.Messages = append(res.Messages, act.Message)
 	case "make":
 		return makeItem(s, c, act, res)
@@ -474,6 +477,9 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 			gain = act.Min + r.Intn(act.Max-act.Min+1)
 		}
 		s.Vitals[content.Energie] -= act.Energy
+		for _, b := range s.Buffs { // savon de Marseille, bâton de sourcier
+			gain += b.VitalAction[act.Vital]
+		}
 		addVital(s, act.Vital, gain)
 		res.Messages = append(res.Messages, act.Name+".")
 	case "camp_install":
@@ -504,8 +510,9 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 		}
 		s.NapDay = today
 		s.Vitals[content.Energie] = 100
-		addVital(s, content.Sante, napHealth)
-		res.Messages = append(res.Messages, fmt.Sprintf("Une bonne sieste enfin ! Vous récupérez 100%% d'énergie et %d%% de santé.", napHealth)) // retro text (joueur/pages, actionner.html)
+		health := napHealth + s.Aptitudes["premiers_soins"] // « +1 point de santé avec l'action Faire une sieste »
+		addVital(s, content.Sante, health)
+		res.Messages = append(res.Messages, fmt.Sprintf("Une bonne sieste enfin ! Vous récupérez 100%% d'énergie et %d%% de santé.", health)) // retro text (joueur/pages, actionner.html)
 	default:
 		if k, ok := worldHandler(act.Kind); ok {
 			return k.do(s, c, cfg, r, act, in, now, res)

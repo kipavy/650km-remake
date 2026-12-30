@@ -76,4 +76,5 @@ var campBuildIDs = map[string]retroID{
 	"toit_en_tole_blinde":                 {6061, "guess"},
 	"toit_en_tole_renforce":               {6062, "guess"},
 	"toit_en_tuile":                       {6063, "guess"},
+	"monument_de_karaho":                  {6064, "guess"},
 }

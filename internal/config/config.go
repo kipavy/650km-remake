@@ -231,10 +231,16 @@ type MoveFindsConfig struct {
 	Chance          float64
 	ObjectiveChance float64
 	Items           map[string]float64
+	// SearchChance is the chance of « Rechercher un objet civilisé »; PerPoint is added to it and to Chance for each point
+	// of Recherche; Rarities weigh the findable artefacts (content.Item.Rarity).
+	SearchChance float64
+	PerPoint     float64
+	Rarities     map[string]float64
 }
 
 func DefaultMoveFinds() MoveFindsConfig {
-	return MoveFindsConfig{Chance: 0.007, ObjectiveChance: 0.01, Items: map[string]float64{"lingette_parfumee": 2, "bouteille_de_the_glace": 1, "barre_de_cereales": 1, "sachet_de_the": 1}}
+	return MoveFindsConfig{Chance: 0.007, ObjectiveChance: 0.01, Items: map[string]float64{"lingette_parfumee": 2, "bouteille_de_the_glace": 1, "barre_de_cereales": 1, "sachet_de_the": 1},
+		SearchChance: 0.02, PerPoint: 0.01, Rarities: map[string]float64{"commun": 2, "peu_commun": 1, "rare": 0.4, "precieux": 0.1}}
 }
 
 // ShopConfig holds the fictitious shop currency (research §5, guesses): Daily points are paid for

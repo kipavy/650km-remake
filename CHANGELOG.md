@@ -3,6 +3,16 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.3.0
+
+- **Artefacts** : 28 artefacts du jeu d'origine sont là, avec leurs effets de l'aide officielle. Appeaux, boussole et crécelle pour la
+  chasse, asticots pour la pêche, loupe, savon, longue vue, kit de couture et pierre d'affûtage pour réparer, armoire normande...
+- **Trouvailles** : on les trouve en marchant ou avec « Rechercher un objet civilisé », qui ne donnait jamais rien.
+- **Retrouvés avec eux** : 11 recettes, 4 échanges de Zack, des cadeaux de Nowel et une centaine de butins des ruines.
+- **Aptitudes** : Recherche, Premiers soins, Maîtrise du feu et Logistique ont enfin un effet.
+
+Estimé, faute de relevé : les chances de trouver un artefact, et le dosage de Maîtrise du feu et de Logistique.
+
 ## v1.2.0
 
 - **La traque du sanglier furieux** : sa meute (loup, ours, panthère, tigre furieux) se bat bête après bête. Chacune garde ses

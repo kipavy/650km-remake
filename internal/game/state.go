@@ -75,6 +75,19 @@ type Buff struct {
 	Item   string
 	Gather map[string]float64
 	Until  time.Time
+	// The other timed effects of content.ItemUse; never changed in place (the copies of a state share them).
+	Boost       map[string]int        `json:",omitempty"`
+	VitalAction map[content.Vital]int `json:",omitempty"`
+	Night       map[content.Vital]int `json:",omitempty"`
+}
+
+// Aptitude is the player's points in id, with those lent by the active artefacts.
+func Aptitude(s *State, id string) int {
+	n := s.Aptitudes[id]
+	for _, b := range s.Buffs {
+		n += b.Boost[id]
+	}
+	return n
 }
 
 var allVitals = []content.Vital{content.Faim, content.Soif, content.Hygiene, content.Sante, content.Energie}

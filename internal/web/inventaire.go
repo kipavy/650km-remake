@@ -3,9 +3,11 @@ package web
 import (
 	"errors"
 	"fmt"
+	"maps"
 	"math"
 	"net/http"
 	"net/url"
+	"slices"
 	"sort"
 	"strconv"
 	"strings"
@@ -52,7 +54,7 @@ var invPages = []*invPageDef{
 	}},
 	{Path: "/jeu/artefacts.html", Tmpl: "artefacts", Categories: []string{"artefact"}, Default: 1, Subs: []invSub{
 		{35, "amelioration", "Amélioration", "Artefacts d'amélioration"}, {8, "caracteristique", "Caractéristique", "Artefacts de caractéristiques"},
-		{37, "chasse", "Chasse", "Artefacts de chasse"}, {6, "ressource", "Ressource", "Artefacts de ressource"},
+		{37, "chasse", "Chasse", "Artefacts de chasse"}, {6, "ressource", "Ressource", "Artefacts de ressources"},
 		{36, "recherche", "Recherche", "Artefacts de recherche"}, {1, "sante", "Santé", "Artefacts de santé"},
 		{5, "speciaux", "Spéciaux", "Artefacts spéciaux"},
 	}},
@@ -124,6 +126,7 @@ type invElement struct {
 	Stock           string
 	Desc            []string
 	UseID           int    // utiliser.html?id=, 0 when the item is not usable
+	Timed           bool   // the link reads « équiper » (equiper.html?id=): an artefact whose effect lasts
 	Equippable      bool   // and not equipped
 	EquipAction     string // form action of « équiper » (equipement.html?id=…), with the CSRF token
 	CSRF            string
@@ -200,12 +203,74 @@ func vitalEffects[N int | float64](m map[content.Vital]N) string {
 
 // itemDesc describes an item: the description of the capture when there is one, « A usage unique. » for the usable items,
 // then stats, solidity, slot and use effects (guess for what no capture shows).
+// artefactEffects words the lasting effects, the contents and the repairs as the retro and the official help do (« Chasse :
+// +30 points pendant 3 jours. », « ( ajoute 5 pansements dans l'inventaire ) »).
+func (s *server) artefactEffects(u *content.ItemUse) []string {
+	var out []string
+	during := " pendant " + hoursText(u.DurationHours) + "."
+	for _, id := range sortedIDs(u.Boost) {
+		out = append(out, fmt.Sprintf("%s : +%d points%s", s.content.Aptitudes[id].Name, u.Boost[id], during))
+	}
+	if v := vitalEffects(u.VitalAction); v != "" {
+		out = append(out, v+" sur chaque action"+during)
+	}
+	if v := vitalEffects(u.Night); v != "" {
+		out = append(out, v+" chaque nuit"+during)
+	}
+	if len(u.Give) > 0 {
+		var parts []string
+		for _, id := range sortedIDs(u.Give) {
+			parts = append(parts, strconv.Itoa(u.Give[id])+" "+s.name(id))
+		}
+		out = append(out, "( ajoute "+strings.Join(parts, ", ")+" dans l'inventaire )")
+	}
+	if u.RepairClothes > 0 {
+		out = append(out, fmt.Sprintf("Solidité des vêtements portés : +%d (ne peut pas dépasser la solidité de base)", u.RepairClothes))
+	}
+	if u.RepairWeapon > 0 {
+		out = append(out, fmt.Sprintf("Solidité de l'arme équipée : +%d (peut dépasser la solidité de base)", u.RepairWeapon))
+	}
+	return out
+}
+
+// buffEffects words an active effect.
+func (s *server) buffEffects(b game.Buff) []string {
+	var out []string
+	if len(b.Gather) > 0 {
+		out = append(out, "Récolte : "+s.gatherEffects(b.Gather))
+	}
+	for _, id := range sortedIDs(b.Boost) {
+		out = append(out, fmt.Sprintf("%s : +%d points", s.content.Aptitudes[id].Name, b.Boost[id]))
+	}
+	if v := vitalEffects(b.VitalAction); v != "" {
+		out = append(out, v+" sur chaque action")
+	}
+	if v := vitalEffects(b.Night); v != "" {
+		out = append(out, v+" chaque nuit")
+	}
+	return out
+}
+
+func hoursText(h int) string {
+	switch {
+	case h == 24:
+		return "1 jour"
+	case h%24 == 0:
+		return strconv.Itoa(h/24) + " jours"
+	}
+	return strconv.Itoa(h) + " heures"
+}
+
+func sortedIDs(m map[string]int) []string { return slices.Sorted(maps.Keys(m)) }
+
 func (s *server) itemDesc(st *game.State, it content.Item, slot string) []string {
 	var out []string
 	if d := retroDescriptions[it.ID]; d != "" {
 		out = append(out, d)
+	} else if it.Description != "" {
+		out = append(out, it.Description)
 	}
-	if it.Use != nil {
+	if u := it.Use; u != nil && !u.Timed() && len(u.Give) == 0 && u.RepairClothes+u.RepairWeapon == 0 {
 		out = append(out, "A usage unique.") // artefacts.html (tea, aspirin); guess for the others
 	}
 	var stats []string
@@ -230,6 +295,7 @@ func (s *server) itemDesc(st *game.State, it content.Item, slot string) []string
 		out = append(out, fmt.Sprintf("Relevable %d fois", it.TrapUses))
 	}
 	if u := it.Use; u != nil {
+		out = append(out, s.artefactEffects(u)...)
 		if v := vitalEffects(u.Vital); v != "" {
 			if u.MaxEnergy > 0 {
 				// boutique.html:300 : « (quand son énergie est à 50 % ou moins) »
@@ -279,7 +345,7 @@ func (s *server) invRow(st *game.State, id string, qty int, slotOf map[string]st
 	it := s.content.Items[id]
 	e.Equippable = it.Slot != "" && slotOf[id] == ""
 	if it.Use != nil {
-		e.UseID = it.RetroID
+		e.UseID, e.Timed = it.RetroID, it.Use.Timed()
 	}
 	e.Desc = s.itemDesc(st, it, slotOf[id])
 	return e
@@ -328,7 +394,7 @@ func (s *server) inventairePage(def *invPageDef) http.HandlerFunc {
 				if s.now().Before(b.Until) {
 					d.Effects = append(d.Effects, invElement{ID: b.Item, Name: s.name(b.Item), Image: s.image(b.Item),
 						Stock: "Actif jusqu'au " + b.Until.In(s.cfg.Location).Format("02/01 à 15h04"),
-						Desc:  []string{"Récolte : " + s.gatherEffects(b.Gather)}})
+						Desc:  s.buffEffects(b)})
 				}
 			}
 			sideBySide(d.Effects)

@@ -56,7 +56,7 @@ func (s *server) survivorsHook(r *http.Request, uid int64, st *game.State, res *
 			passing = append(passing, v)
 		}
 	}
-	if s.rng.Float64() < game.SurvivorChance(st.Aptitudes[game.AppelALAide]) && len(passing) > 0 {
+	if s.rng.Float64() < game.SurvivorChance(game.Aptitude(st, game.AppelALAide)) && len(passing) > 0 {
 		found = append(found, passing[s.rng.Intn(len(passing))])
 	}
 	if len(found) == 0 {

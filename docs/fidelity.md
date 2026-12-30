@@ -49,8 +49,8 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | terrains | 2 | 31 | 0 | 5 | 38 |
 | islands | 0 | 7 | 0 | 0 | 7 |
 | actions | 8 | 30 | 6 | 15 | 59 |
-| items | 1 | 560 | 0 | 17 | 578 |
-| recipes | 2 | 226 | 0 | 12 | 240 |
+| items | 1 | 549 | 28 | 17 | 595 |
+| recipes | 2 | 237 | 0 | 12 | 251 |
 | levels | 8 | 2 | 0 | 0 | 10 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
 | animals | 0 | 61 | 0 | 0 | 61 |
@@ -63,8 +63,8 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
-| presence | 31 | 1 | 0 | 0 | 32 |
-| **Total** | 67 | 1383 | 10 | 80 | 1540 |
+| presence | 31 | 0 | 0 | 0 | 31 |
+| **Total** | 67 | 1382 | 38 | 80 | 1567 |
 
 ## Part des estimations
 
@@ -76,8 +76,8 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | terrains | 5 | 38 | 13.2 % |
 | islands | 0 | 7 | 0.0 % |
 | actions | 15 | 59 | 25.4 % |
-| items | 17 | 578 | 2.9 % |
-| recipes | 12 | 240 | 5.0 % |
+| items | 17 | 595 | 2.9 % |
+| recipes | 12 | 251 | 4.8 % |
 | levels | 0 | 10 | 0.0 % |
 | aptitudes | 0 | 25 | 0.0 % |
 | animals | 0 | 61 | 0.0 % |
@@ -90,8 +90,8 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | tickets | 2 | 13 | 15.4 % |
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
-| presence | 0 | 32 | 0.0 % |
-| **Total des données** | 80 | 1540 | 5.2 % |
+| presence | 0 | 31 | 0.0 % |
+| **Total des données** | 80 | 1567 | 5.1 % |
 | config (clés `# guess`) | 47 | — | — |
 
 ## Valeurs devinées (guess)
@@ -236,9 +236,9 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 | hunt.encounter_per_hunt | 0.004 |
 | hunt.move_base | 0.02 |
 | hunt.move_per_hunt | 0.001 |
-| move_finds.items.barre_de_cereales | 1 |
-| move_finds.items.bouteille_de_the_glace | 1 |
-| move_finds.items.lingette_parfumee | 2 |
+| move_finds.per_point | 0.01 |
+| move_finds.rarities | {commun: 2, peu_commun: 1, rare: 0.4, precieux: 0.1} |
+| move_finds.search_chance | 0.02 |
 | nowel.season.from | 12-15 |
 | nowel.season.until | 01-05 |
 | ruins.treasure_find_chance | 0.005 |

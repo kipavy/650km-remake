@@ -56,11 +56,14 @@ gifts:
       sucre_d_orge: 20
     prizes:
       - barre_de_cereales: 1
+      - bidon_d_essence: 1
       - bouteille_de_the_glace: 1
+      - fusee_de_detresse: 1
       - gobelet_a_cafe: 1
       - machette_a_bois: 1
       - machette_epaisse: 1
       - pansement: 1
+      - petit_appeau: 1
       - poste_a_soudure: 1
       - savon_de_marseille: 1
       - scalpel: 1
@@ -87,7 +90,9 @@ gifts:
     prizes:
       - balai_a_pelouse: 1
       - baril_de_vin: 1
+      - boite_a_pharmacie: 1
       - boite_de_pansements: 1
+      - croquettes_pour_chien: 1
       - hache_de_bucheron: 1
       - marteau_pointe: 1
       - petite_scie_a_bois: 1
@@ -115,11 +120,15 @@ gifts:
     cost:
       sucre_d_orge: 150
     prizes:
+      - armoire_normande: 1
+      - boussole_electronique: 1
       - kit_de_couture: 1
       - fil_et_aiguille: 1
       - pierre_d_affutage: 1
+      - ramette_de_papier: 1
       - sirop: 1
       - squelette_d_animal: 1
+      - statue_grecque: 1
       - tube_d_aspirine: 1
       - vaccin: 1
     source: wiki

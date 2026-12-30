@@ -66,7 +66,7 @@ func ammoFor(s *State, weapon content.Item) string {
 // only with ammo, which adds its own attack (wiki:Chasse).
 func Attack(s *State, c *content.Content) int {
 	bonus, _, _ := ancientCombatBonus(s, c)
-	a := s.Vitals[content.Sante]/10 + s.Aptitudes["secret_du_chasseur"] + bonus
+	a := s.Vitals[content.Sante]/10 + Aptitude(s, "secret_du_chasseur") + bonus
 	for slot, it := range owned(s, c) {
 		if slot == WeaponSlot && len(it.Ammo) > 0 {
 			ammo := ammoFor(s, it)
@@ -91,11 +91,10 @@ func Defense(s *State, c *content.Content) int {
 	return d
 }
 
-// Hunt = aptitudes chasse and secret du chasseur + equipment hunt bonus. No active bonus gives
-// hunting yet (artefacts de chasse are not modelled).
+// Hunt = aptitudes chasse (with the artefacts de chasse) and secret du chasseur + equipment hunt bonus.
 func Hunt(s *State, c *content.Content) int {
 	_, _, bonus := ancientCombatBonus(s, c)
-	h := s.Aptitudes["chasse"] + s.Aptitudes["secret_du_chasseur"] + bonus
+	h := Aptitude(s, "chasse") + Aptitude(s, "secret_du_chasseur") + bonus
 	for _, it := range owned(s, c) {
 		h += it.Hunt
 	}

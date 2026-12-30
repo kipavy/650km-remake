@@ -19,31 +19,72 @@ func moveFind(s *State, c *content.Content, cfg config.Config, r RNG, res *Resul
 			return
 		}
 	}
-	if mf.Chance <= 0 {
+	if r.Float64() >= mf.Chance+searchBonus(s, mf) {
 		return
 	}
-	ids := make([]string, 0, len(mf.Items))
-	total := 0.0
+	if id := drawFind(c, mf, r); id != "" {
+		giveFound(s, c, res, id, 1)
+	}
+}
+
+// civilSearch is « Rechercher un objet civilisé » of the crash sites.
+const civilSearch = "rechercher_un_objet_civilise"
+
+// civilFind draws the search of a crash site: SearchChance (rare at Recherche 0: 25 empty searches on the retro, « + de
+// 40 clics et toujours rien » in forum:30143) + the bonus of Recherche.
+func civilFind(s *State, c *content.Content, cfg config.Config, r RNG, res *Result) bool {
+	mf := cfg.MoveFinds
+	if r.Float64() >= mf.SearchChance+searchBonus(s, mf) {
+		return false
+	}
+	id := drawFind(c, mf, r)
+	if id == "" {
+		return false
+	}
+	giveFound(s, c, res, id, 1)
+	return true
+}
+
+// searchBonus is the chance added by Recherche, which « augmente les chances de trouver un artefact civilisé »: at 30
+// points about one cell in three (wiki:Aptitudes).
+func searchBonus(s *State, mf config.MoveFindsConfig) float64 {
+	return mf.PerPoint * float64(Aptitude(s, "recherche"))
+}
+
+// drawFind draws one artefact among those of the official help (Item.Rarity, weighted by mf.Rarities) and mf.Items, whose
+// weights win; "" when there is none.
+func drawFind(c *content.Content, mf config.MoveFindsConfig, r RNG) string {
+	weights := map[string]float64{}
+	for id, it := range c.Items {
+		if w := mf.Rarities[it.Rarity]; it.Rarity != "" && w > 0 {
+			weights[id] = w
+		}
+	}
 	for id, w := range mf.Items {
 		if _, ok := c.Items[id]; ok && w > 0 {
-			ids = append(ids, id)
-			total += w
+			weights[id] = w
 		}
 	}
-	if total <= 0 || r.Float64() >= mf.Chance {
-		return
+	ids := make([]string, 0, len(weights))
+	for id := range weights {
+		ids = append(ids, id)
+	}
+	if len(ids) == 0 {
+		return ""
 	}
 	sort.Strings(ids)
-	x := r.Float64() * total
-	pick := ids[len(ids)-1]
+	total := 0.0
 	for _, id := range ids {
-		if x < mf.Items[id] {
-			pick = id
-			break
-		}
-		x -= mf.Items[id]
+		total += weights[id]
 	}
-	giveFound(s, c, res, pick, 1)
+	x := r.Float64() * total
+	for _, id := range ids {
+		if x < weights[id] {
+			return id
+		}
+		x -= weights[id]
+	}
+	return ids[len(ids)-1]
 }
 
 // wantedFind returns the move-find item that an own_item objective of the current level asks for and that the player
