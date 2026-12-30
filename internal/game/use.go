@@ -74,6 +74,15 @@ func use(s *State, c *content.Content, cfg config.Config, item string, n int, no
 			return refuse("Cette aptitude ne peut pas dépasser %d.", a.Max)
 		}
 	}
+	if u.FireHours > 0 {
+		switch {
+		case n > 1:
+			return refuse("Un seul exemplaire à la fois.")
+		case !atCamp(s) || firepitLevel(s, c) == 0:
+			return refuse("Il faut être à votre campement, avec un protège feu.")
+		}
+		feedFire(s, cfg, float64(u.FireHours), now)
+	}
 	if u.RepairClothes > 0 || u.RepairWeapon > 0 { // refused rather than wasted
 		if n > 1 {
 			return refuse("Un seul exemplaire à la fois.")

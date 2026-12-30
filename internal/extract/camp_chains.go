@@ -45,6 +45,7 @@ var (
 	// « '''Maîtrise de la Terre''' : 20 », « '''Pêche :''' 10 »
 	campAptitudeRe = regexp.MustCompile(`'''([^:\n]+?)\s*:?\s*'''\s*:?\s*(\d+)`)
 	securityRe     = regexp.MustCompile(`Sécurité\s*:\s*\+?(\d+)`)
+	resistanceRe   = regexp.MustCompile(`(?i)Résistance aux? maladies\s*:\s*\+(\d+)`)
 )
 
 // campChains adds to the camp elements their evolution chain, their security, whether they are base equipment and the
@@ -121,6 +122,10 @@ func campChains(dir string, b *Bundle, log *Log) error {
 				if sm := securityRe.FindStringSubmatch(strings.Join(row, "\n")); sm != nil {
 					it.Security = atoi(sm[1])
 				}
+				if rm := resistanceRe.FindStringSubmatch(strings.Join(row, "\n")); rm != nil {
+					it.Resistance = atoi(rm[1])
+				}
+				it.Firepit = strings.HasPrefix(id, "protege_feu")
 				if base {
 					it.CampBase = true
 					if cond != nil {

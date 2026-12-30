@@ -210,7 +210,7 @@ func Available(s *State, c *content.Content, cfg config.Config, now time.Time) [
 				continue
 			}
 		}
-		if !shown(s, c, a) {
+		if !shown(s, c, a) || (strings.HasPrefix(a.Kind, "fire") && !fireShown(s, c, a, now)) {
 			continue
 		}
 		if a.OncePerDay && s.DailyDone[a.ID] == today {
@@ -465,6 +465,10 @@ func performCellAction(s *State, c *content.Content, cfg config.Config, r RNG, a
 			return nil
 		}
 		res.Messages = append(res.Messages, act.Message)
+	case "fire", "fire_feed":
+		return doFire(s, c, cfg, act, now, res)
+	case "camp_harvest":
+		return campHarvest(s, c, r, act, res)
 	case "make":
 		return makeItem(s, c, act, res)
 	case "trap_place":

@@ -159,8 +159,8 @@ var retroExtraNotes = map[string]string{
 const torchItem = "torche"
 
 // torchItems reads the Torche of Artefacts spéciaux.wiki (« Bonus »: « Un morceau de bois dont le tissu est enflammé »,
-// feu de camp without bois for 5 hours, « Trouvable : Crash »). It is made by Allumer une torche; its use (the feu de
-// camp) is not modelled.
+// feu de camp without bois for 5 hours, « Trouvable : Crash »). It is made by Allumer une torche; its use lights or
+// feeds the camp fire.
 func torchItems(dir string, log *Log) ([]content.Item, error) {
 	src, err := readPage(dir, idolPage)
 	if err != nil {
@@ -179,8 +179,7 @@ func torchItems(dir string, log *Log) ([]content.Item, error) {
 				continue
 			}
 			name := strings.TrimSpace(wikitext.PlainText(m[1]))
-			log.Add("Non modélisé", "%s : objet donné par Allumer une torche ; son effet (feu de camp sans bois, 5 heures) n'est pas modélisé", torchItem)
-			return []content.Item{{ID: torchItem, Name: name, Image: firstFile(r[0]), Category: artefact, Subcategory: "speciaux", Source: "wiki"}}, nil
+			return []content.Item{{ID: torchItem, Name: name, Image: firstFile(r[0]), Category: artefact, Subcategory: "speciaux", Source: "wiki", Use: &content.ItemUse{FireHours: 5}}}, nil
 		}
 	}
 	return nil, fmt.Errorf("extract: no %s in the « Bonus » section of %s", torchItem, idolPage)

@@ -356,6 +356,8 @@ type campementData struct {
 	pageBase
 	HasCamp, AtCamp bool
 	Security        int
+	Resistance      int
+	Fire            string // « éteint » or the hours left (« 10H », forum:32533)
 	Info            []campInfoLine
 	Actions         []actionView
 	Elements        []campElement
@@ -447,6 +449,10 @@ func (s *server) campement(w http.ResponseWriter, r *http.Request) {
 	d.HasCamp = true
 	d.AtCamp = *st.Camp == st.Pos
 	d.Security = campSecurity(&st, c)
+	d.Resistance, d.Fire = game.CampResistance(&st, c, s.now()), "éteint"
+	if h := game.FireHours(&st, s.cfg, s.now()); h > 0 {
+		d.Fire = strconv.Itoa(h) + "H"
+	}
 	var ids []string
 	for id, it := range c.Items {
 		if it.Category == "camp" && st.Inventory[id] > 0 {

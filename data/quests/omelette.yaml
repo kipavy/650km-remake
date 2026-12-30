@@ -20,13 +20,37 @@ steps:
       camp: true
     action:
       name: Réchauffer votre oeuf
-      image: Oeuf_géant_coloré.gif
+      image: Oeuf_géant.gif
       retro_id: 4032
       retro_id_source: guess
     needs:
       oeuf_geant: 1
-    repeat: 5
+    repeat: 3
     daily: true
+    fire: true
+    turns:
+      oeuf_geant: oeuf_geant_colore
+    fail: 0.1
+    fail_text: 'L''œuf a trop chauffé : vous voilà avec un œuf au plat géant. Il faut retourner en chercher un au volcan.'
+    text: Il faut juste faire en sorte que ça ne refroidisse pas...
+    source: wiki
+  - id: rechauffer_colore
+    where:
+      camp: true
+    action:
+      name: Réchauffer votre oeuf
+      image: Oeuf_géant_coloré.gif
+      retro_id: 4033
+      retro_id_source: guess
+    needs:
+      oeuf_geant_colore: 1
+    repeat: 2
+    daily: true
+    fire: true
+    turns:
+      oeuf_geant_colore: oeuf_de_bebe_dino
+    fail: 0.1
+    fail_text: 'L''œuf a trop chauffé : vous voilà avec un œuf au plat géant. Il faut retourner en chercher un au volcan.'
     text: Il faut juste faire en sorte que ça ne refroidisse pas...
     source: wiki
   - id: nourrir
@@ -35,25 +59,15 @@ steps:
     action:
       name: Nourrir le bébé dino (100 viandes)
       image: Nourrir_le_bébé_dino_(100_viandes).gif
-      retro_id: 4033
+      retro_id: 4034
       retro_id_source: guess
+    needs:
+      oeuf_de_bebe_dino: 1
     consumes:
       viande: 100
     repeat: 3
     daily: true
+    turns:
+      oeuf_de_bebe_dino: petit_dino
     source: wiki
-  - id: petit_dino
-    where:
-      camp: true
-    action:
-      name: Accueillir le petit dino
-      image: Petit_dino.gif
-      retro_id: 4034
-      retro_id_source: guess
-    consumes:
-      oeuf_geant: 1
-    gives:
-      petit_dino: 1
-    text: 'Le bébé dino a grandi : voici votre petit dino.'
-    source: guess
 source: wiki

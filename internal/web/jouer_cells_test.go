@@ -8,6 +8,7 @@ import (
 	"testing"
 	"time"
 
+	"km650/internal/config"
 	"km650/internal/content"
 	"km650/internal/game"
 )
@@ -129,7 +130,7 @@ var titleRe = regexp.MustCompile(`<div id="deplacement-texte">\s*([^<]*?)\s*<br/
 //     parchemin ensanglanté of the quest;
 //   - C6 « Négocier avec Chuck » (a#1126) answers with the line of Chuck (wiki) and his trades.
 func TestShaolanRetroFixes(t *testing.T) {
-	e := newEnvData(t, "../../assets", "../../data")
+	e := newEnvCfg(t, "../../assets", "../../data", func(cfg *config.Config) { cfg.MoveFinds.SearchChance = 0 }) // a#21 may find an artefact since 1.4
 	c := e.player(t)
 	at := func(label string) game.Pos {
 		r, col, _ := content.ParseCell(label)

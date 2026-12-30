@@ -96,6 +96,9 @@ func gatherQuantity(s *State, c *content.Content, cfg config.Config, r RNG, act 
 	if act.ID == "recolter_son_champ" { // culture « Augmente la quantité […] récoltée avec l'action Récolter son champ »
 		q *= 1 + cfg.GatherMasteryPerPoint*float64(s.Aptitudes["culture"])
 	}
+	if act.ID == fishFarm { // forum:41550: « nombre de points en aptitudes Secret du pêcheur »
+		q *= 1 + cfg.GatherMasteryPerPoint*float64(Aptitude(s, secretFishery))
+	}
 	q *= eventGatherMult(s, c, cfg, now, act)
 	n := int(math.Round(q))
 	if act.CampOnly && act.Requires != "" {
@@ -161,6 +164,9 @@ func searchResource(s *State, c *content.Content, cfg config.Config, r RNG, act 
 // hasRequired reports whether the player owns the item act requires, or any
 // camp equipment that grants act (an upgrade such as the douche fermée).
 func hasRequired(s *State, c *content.Content, act content.Action) bool {
+	if act.Kind == "gather" && !owns(s, act.Tool) { // the épuisette of the bassin de pisciculture
+		return false
+	}
 	return owns(s, act.Requires) || EquipmentLevel(s, c, act) > 0
 }
 

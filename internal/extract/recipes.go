@@ -165,6 +165,7 @@ var itemRetroIDs = map[string]struct {
 	"vieille_couverture":    {3086, "guess"},
 	"sac_de_plantes":        {3087, "guess"},
 	"secateur":              {3088, "guess"},
+	"torche":                {3089, "guess"},
 }
 
 // artefact pages only contribute items that have a modelled use.

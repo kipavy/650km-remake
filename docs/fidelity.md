@@ -48,7 +48,7 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | resources | 0 | 55 | 0 | 0 | 55 |
 | terrains | 2 | 31 | 0 | 5 | 38 |
 | islands | 0 | 7 | 0 | 0 | 7 |
-| actions | 8 | 33 | 6 | 15 | 62 |
+| actions | 8 | 38 | 6 | 15 | 67 |
 | items | 1 | 549 | 28 | 17 | 595 |
 | recipes | 2 | 237 | 0 | 12 | 251 |
 | levels | 8 | 2 | 0 | 0 | 10 |
@@ -59,12 +59,12 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | events | 0 | 33 | 0 | 0 | 33 |
 | haka | 0 | 27 | 0 | 0 | 27 |
 | ruins | 0 | 253 | 0 | 1 | 254 |
-| quests | 0 | 41 | 0 | 5 | 46 |
+| quests | 0 | 42 | 0 | 4 | 46 |
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
 | presence | 31 | 0 | 0 | 0 | 31 |
-| **Total** | 67 | 1385 | 38 | 80 | 1570 |
+| **Total** | 67 | 1391 | 38 | 79 | 1575 |
 
 ## Part des estimations
 
@@ -75,7 +75,7 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | resources | 0 | 55 | 0.0 % |
 | terrains | 5 | 38 | 13.2 % |
 | islands | 0 | 7 | 0.0 % |
-| actions | 15 | 62 | 24.2 % |
+| actions | 15 | 67 | 22.4 % |
 | items | 17 | 595 | 2.9 % |
 | recipes | 12 | 251 | 4.8 % |
 | levels | 0 | 10 | 0.0 % |
@@ -86,12 +86,12 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | events | 0 | 33 | 0.0 % |
 | haka | 0 | 27 | 0.0 % |
 | ruins | 1 | 254 | 0.4 % |
-| quests | 5 | 46 | 10.9 % |
+| quests | 4 | 46 | 8.7 % |
 | tickets | 2 | 13 | 15.4 % |
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
 | presence | 0 | 31 | 0.0 % |
-| **Total des données** | 80 | 1570 | 5.1 % |
+| **Total des données** | 79 | 1575 | 5.0 % |
 | config (clés `# guess`) | 47 | — | — |
 
 ## Valeurs devinées (guess)
@@ -176,13 +176,12 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 
 - action salle_de_l_elu__explorer_la_salle
 
-### quests (5)
+### quests (4)
 
 - juan_sebastian_devient_fou / animal_bizarre
 - juan_sebastian_devient_fou / lanterne
 - mon_reve_etait_trop_beau / algues_gluantes
 - mon_reve_etait_trop_beau / radeau_creux
-- omelette / petit_dino
 
 ### tickets (2)
 

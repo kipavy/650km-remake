@@ -186,6 +186,10 @@ type Item struct {
 	CampBase bool `yaml:"camp_base,omitempty"`
 	// Security is the « Sécurité : +N » of a camp element (wiki).
 	Security int `yaml:"security,omitempty"`
+	// Resistance is the « Résistance aux maladies : +N% » of a camp element (wiki); Firepit marks the protège feu, which the
+	// camp fire needs.
+	Resistance int  `yaml:"resistance,omitempty"`
+	Firepit    bool `yaml:"firepit,omitempty"`
 	// RequiresBaseLevel: every other base chain must be owned at this level at least (wiki: « tous les autres équipements
 	// de base sont au Niveau N »); RequiresAptitudes are the aptitude points needed (wiki, « Construction : 15 »).
 	RequiresBaseLevel int            `yaml:"requires_base_level,omitempty"`
@@ -220,6 +224,8 @@ type ItemUse struct {
 	// RepairClothes gives solidity to the clothes worn, up to their base; RepairWeapon to the weapon held, even beyond.
 	RepairClothes int `yaml:"repair_clothes,omitempty"`
 	RepairWeapon  int `yaml:"repair_weapon,omitempty"`
+	// FireHours is the time the item adds to the camp fire, without bois (torche: 5).
+	FireHours int `yaml:"fire_hours,omitempty"`
 }
 
 // Timed reports an effect that lasts: the retro says « équiper » for these artefacts, « utiliser » for the others.

@@ -512,6 +512,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  grants: recolter_des_graines_de_guarana
   source: wiki
 - id: arc_de_chasse
   name: Arc de chasse
@@ -808,6 +809,7 @@
   durability: 1000
   book_level: 0
   level: 1
+  grants: pecher_des_poissons_d_elevage
   source: wiki
   build_id: 6015
   build_id_source: guess
@@ -823,6 +825,7 @@
   durability: 2000
   book_level: 0
   level: 2
+  grants: pecher_des_poissons_d_elevage
   source: wiki
   build_id: 6016
   build_id_source: guess
@@ -5109,6 +5112,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  grants: chasse_avec_le_petit_dino
   source: wiki
 - id: petit_fer_de_masse
   name: Petit fer de masse
@@ -5485,6 +5489,8 @@
   build_id_source: retro
   evolves_to: protege_feu_renforce
   evolves_source: wiki
+  resistance: 2
+  firepit: true
 - id: protege_feu_renforce
   name: Protège feu renforcé
   image: Protège_feu_renforcé.gif
@@ -5497,6 +5503,8 @@
   build_id: 6050
   build_id_source: guess
   evolves_from: protege_feu
+  resistance: 5
+  firepit: true
 - id: queue_en_os
   name: Queue en os
   image: Queue_en_os.gif
@@ -6155,6 +6163,7 @@
   evolves_from: toit_de_feuilles
   evolves_source: wiki
   camp_base: true
+  resistance: 10
 - id: toit_de_bois_renforce
   name: Toit de bois renforcé
   image: Toit_de_bois_renforcé.gif
@@ -6170,6 +6179,7 @@
   evolves_from: toit_de_bois
   evolves_source: wiki
   camp_base: true
+  resistance: 10
   requires_base_level: 2
   requires_aptitudes:
     construction: 1
@@ -6187,6 +6197,7 @@
   evolves_to: toit_de_bois
   evolves_source: wiki
   camp_base: true
+  resistance: 5
 - id: toit_en_tole
   name: Toit en tôle
   image: Toit_en_tôle.gif
@@ -6202,6 +6213,7 @@
   evolves_from: toit_de_bois_renforce
   evolves_source: wiki
   camp_base: true
+  resistance: 20
   requires_base_level: 2
   requires_aptitudes:
     construction: 1
@@ -6220,6 +6232,7 @@
   evolves_from: toit_en_tole_renforce
   evolves_source: wiki
   camp_base: true
+  resistance: 30
   requires_base_level: 4
   requires_aptitudes:
     architecture: 15
@@ -6238,6 +6251,7 @@
   evolves_from: toit_en_tole
   evolves_source: wiki
   camp_base: true
+  resistance: 25
   requires_base_level: 4
   requires_aptitudes:
     architecture: 1
@@ -6254,6 +6268,7 @@
   build_id_source: guess
   evolves_from: toit_en_tole_blinde
   camp_base: true
+  resistance: 35
   requires_base_level: 4
   requires_aptitudes:
     architecture: 20
@@ -6262,9 +6277,13 @@
   image: Torche.gif
   category: artefact
   subcategory: speciaux
+  retro_id: 3089
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    fire_hours: 5
   source: wiki
 - id: torche_d_amadou
   name: Torche d'amadou

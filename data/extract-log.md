@@ -265,14 +265,11 @@
 - animal renard : note « Donne +1 Graisse animale durant des évènements »
 - animal tatou : note « Donne +5 Graisse animale durant des évènements »
 - animal tigre : note « Donne +2 Graisse animale durant des évènements »
-- arbuste_a_guarana : action recolter_des_graines_de_guarana non modélisée, ignorée
 - artefact cadeau_de_la_saint_valentin (Artefacts de caractéristiques) ignoré : effet non modélisé
 - artefact castor_aux_longues_dents (Artefacts de ressource) ignoré : effet non modélisé
 - artefact haka_menu (Artefacts de caractéristiques) ignoré : effet non modélisé
 - artefact poisson_d_avril (Artefacts de ressource) ignoré : effet non modélisé
 - artefact souvenir_du_printemps (Artefacts de ressource) ignoré : effet non modélisé
-- bassin_de_pisciculture : action pecher_des_poissons_d_elevage non modélisée, ignorée
-- bassin_de_pisciculture_a_bac : action pecher_des_poissons_d_elevage non modélisée, ignorée
 - monument_d_inaho : action faire_une_priere non modélisée, ignorée
 - monument_de_karaho : action faire_une_priere non modélisée, ignorée
 - monument_de_melanah : action faire_une_priere non modélisée, ignorée
@@ -282,7 +279,6 @@
 - oeuf_de_bebe_dino : action nourrir_le_bebe_dino_100_viandes non modélisée, ignorée
 - oeuf_geant : action rechauffer_votre_oeuf non modélisée, ignorée
 - oeuf_geant_colore : action rechauffer_votre_oeuf non modélisée, ignorée
-- petit_dino : action chasse_avec_le_petit_dino non modélisée, ignorée
 - recette alambic_en_fer : condition « Livre de métallurgie 4 » non modélisée
 - recette alambic_en_tole : condition « Livre de métallurgie 2 » non modélisée
 - recette bouteille_d_huile : débloquée par Presse à huile, non modélisé
@@ -293,7 +289,6 @@
 - recette lance_empoisonnee : débloquée par Chasser des animaux puissants, non modélisé
 - recette machette_a_bois : condition « À l'inscription » non modélisée
 - recette pioche_de_mineur : condition « Aptitude Excavation: niveau 1 » non modélisée
-- torche : objet donné par Allumer une torche ; son effet (feu de camp sans bois, 5 heures) n'est pas modélisé
 
 ## Nowel (plan 4c)
 

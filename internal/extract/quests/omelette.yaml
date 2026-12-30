@@ -1,5 +1,6 @@
-# Relu à la main dans « Omelette.wiki ». Non modélisé : le feu allumé exigé pour réchauffer l'œuf, et l'omelette qui
-# remplace le petit dino quand un jour est manqué (guess : les jours n'ont pas à se suivre).
+# Relu à la main dans « Omelette.wiki », « Équipement du campement.wiki » (Petit Dino) et la fiche officielle (forum:41324).
+# guess : la chance d'échec à chaque évolution de l'œuf (la fiche dit seulement « il se peut que ça échoue »). Un jour manqué
+# n'arrête rien : « il va juste arrêter d'évoluer ». Les créneaux « trop tôt / trop tard » (forum:32533) ne sont pas repris.
 id: omelette
 name: Omelette
 page: Omelette
@@ -13,23 +14,34 @@ steps:
     source: wiki
   - id: rechauffer
     where: {camp: true}
-    action: {name: Réchauffer votre oeuf, image: Oeuf_géant_coloré.gif}
+    action: {name: Réchauffer votre oeuf, image: Oeuf_géant.gif}
     needs: {oeuf_geant: 1}
-    repeat: 5
+    fire: true
+    repeat: 3
     daily: true
+    turns: {oeuf_geant: oeuf_geant_colore}
+    fail: 0.1
+    fail_text: "L'œuf a trop chauffé : vous voilà avec un œuf au plat géant. Il faut retourner en chercher un au volcan."
+    text: "Il faut juste faire en sorte que ça ne refroidisse pas..."
+    source: wiki
+  - id: rechauffer_colore
+    where: {camp: true}
+    action: {name: Réchauffer votre oeuf, image: Oeuf_géant_coloré.gif}
+    needs: {oeuf_geant_colore: 1}
+    fire: true
+    repeat: 2
+    daily: true
+    turns: {oeuf_geant_colore: oeuf_de_bebe_dino}
+    fail: 0.1
+    fail_text: "L'œuf a trop chauffé : vous voilà avec un œuf au plat géant. Il faut retourner en chercher un au volcan."
     text: "Il faut juste faire en sorte que ça ne refroidisse pas..."
     source: wiki
   - id: nourrir
     where: {camp: true}
     action: {name: Nourrir le bébé dino (100 viandes), image: Nourrir_le_bébé_dino_(100_viandes).gif}
+    needs: {oeuf_de_bebe_dino: 1}
     consumes: {viande: 100}
     repeat: 3
     daily: true
+    turns: {oeuf_de_bebe_dino: petit_dino}
     source: wiki
-  - id: petit_dino
-    where: {camp: true}
-    action: {name: Accueillir le petit dino, image: Petit_dino.gif}
-    consumes: {oeuf_geant: 1}
-    gives: {petit_dino: 1}
-    text: "Le bébé dino a grandi : voici votre petit dino."
-    source: guess

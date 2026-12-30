@@ -75,7 +75,9 @@ func actions(dir string, log *Log) ([]content.Action, error) {
 	out = append(out, searchActions...)
 	out = applyRetro(out, log)
 	for i, act := range out {
-		out[i].Finds, out[i].Tool = finds(act.ID, res)
+		if act.Kind == "search" {
+			out[i].Finds, out[i].Tool = finds(act.ID, res)
+		}
 	}
 	sort.Slice(out, func(i, j int) bool { return out[i].ID < out[j].ID })
 	if err := setRetroIDs(out); err != nil {
@@ -88,6 +90,18 @@ func actions(dir string, log *Log) ([]content.Action, error) {
 // des plantes is listed to the owner of a livre d'herbologie only (guess: the retro never showed it to a player of level
 // 12 without one). Their message without a find is a guess, the one of the crash site.
 var searchActions = []content.Action{
+	// The camp fire (Campement.wiki, forum:41550), without energy (guess: neither gives one).
+	{ID: "allumer_un_feu_de_camp", Name: "Allumer un feu de camp (-30 bois)", Image: "Allumer_un_feu_de_camp.gif", Kind: "fire", CampOnly: true,
+		Costs: map[string]int{"bois": 30}, Source: "wiki"},
+	{ID: "entretenir_le_feu_de_camp", Name: "Entretenir le feu de camp (-10 bois)", Image: "Feu_allumer.gif", Kind: "fire_feed", CampOnly: true,
+		Costs: map[string]int{"bois": 10}, Source: "wiki"},
+	// The daily gifts of the camp elements (Équipement du campement.wiki); the bassin needs an épuisette (forum:41550).
+	{ID: "pecher_des_poissons_d_elevage", Name: "Pêcher des poissons d'élevage", Image: "Attraper_des_poissons.gif", Kind: "gather", CampOnly: true, OncePerDay: true,
+		Yields: "poisson", Quantity: "normal", Requires: "bassin_de_pisciculture", Tool: "epuisette", Source: "wiki"},
+	{ID: "recolter_des_graines_de_guarana", Name: "Récolter des graines de guarana", Image: "Graines_de_guarana.gif", Kind: "camp_harvest", CampOnly: true, OncePerDay: true,
+		Yields: "graines_de_guarana", Min: 2, Max: 2, Requires: "arbuste_a_guarana", Source: "wiki"},
+	{ID: "chasse_avec_le_petit_dino", Name: "Chasse avec le petit dino", Image: "Chasse_avec_le_petit_dino.gif", Kind: "camp_harvest", CampOnly: true, OncePerDay: true,
+		Yields: "viande", Min: 20, Max: 150, Requires: "petit_dino", Fail: 0.05, FailMessage: "Votre petit dino s'est enfui : il ne reviendra plus.", Source: "wiki"},
 	{ID: "cueillir_des_plantes", Name: "Cueillir des plantes", Image: "Cueillir_des_plantes.gif", Kind: "search", Energy: actionEnergy,
 		Items: []string{"livre_d_herbologie_1", "livre_d_herbologie_2", "livre_d_herbologie_3", "livre_d_herbologie_4"}, Message: "Vous n'avez rien trouvé", Source: "wiki"},
 	{ID: "chercher_de_l_argile", Name: "Chercher de l'argile", Image: "Chercher_de_l'argile.gif", Kind: "search", Energy: actionEnergy,
@@ -312,17 +326,22 @@ var retroIDs = map[string]retroID{
 	"verifier_le_contenu_de_votre_fosse_a_ours":     {1037, "guess"},
 	"verifier_le_contenu_de_votre_panier_de_crabes": {1038, "guess"},
 	// retroTerrainExtras (retro.go), joueur/pages 2026-11-28 to 2026-12-01
-	"allumer_une_torche":             {65, "retro"},   // a#65, site de crash B-3 et H-6
-	"chercher_des_mineraux":          {1250, "retro"}, // a#1250, Montagne A-7, A-8, B-8
-	"chercher_des_mineraux_colline":  {1251, "retro"}, // a#1251, Colline B-6, C-6, C-7, C-8
-	"chercher_des_mineraux_source":   {1252, "retro"}, // a#1252, Source C-5, F-7
-	"plonger_dans_le_lac_souterrain": {35, "retro"},   // a#35, Grotte B-7
-	"ramasser_du_sable_a_vert":       {1256, "retro"}, // a#1256, Source C-5, F-7
-	"rechercher_du_tissu_corsair":    {76, "retro"},   // a#76, Vieille épave A-2
-	"fouiller_les_lieux":             {21, "retro"},   // a#21, Ruine (Marae huna D-8)
-	"cueillir_des_plantes":           {1039, "guess"},
-	"chercher_de_l_argile":           {1040, "guess"},
-	"claquer_du_talon":               {1041, "guess"},
+	"allumer_une_torche":              {65, "retro"},   // a#65, site de crash B-3 et H-6
+	"chercher_des_mineraux":           {1250, "retro"}, // a#1250, Montagne A-7, A-8, B-8
+	"chercher_des_mineraux_colline":   {1251, "retro"}, // a#1251, Colline B-6, C-6, C-7, C-8
+	"chercher_des_mineraux_source":    {1252, "retro"}, // a#1252, Source C-5, F-7
+	"plonger_dans_le_lac_souterrain":  {35, "retro"},   // a#35, Grotte B-7
+	"ramasser_du_sable_a_vert":        {1256, "retro"}, // a#1256, Source C-5, F-7
+	"rechercher_du_tissu_corsair":     {76, "retro"},   // a#76, Vieille épave A-2
+	"fouiller_les_lieux":              {21, "retro"},   // a#21, Ruine (Marae huna D-8)
+	"cueillir_des_plantes":            {1039, "guess"},
+	"chercher_de_l_argile":            {1040, "guess"},
+	"allumer_un_feu_de_camp":          {1042, "guess"},
+	"entretenir_le_feu_de_camp":       {1043, "guess"},
+	"pecher_des_poissons_d_elevage":   {1044, "guess"},
+	"recolter_des_graines_de_guarana": {1045, "guess"},
+	"chasse_avec_le_petit_dino":       {1046, "guess"},
+	"claquer_du_talon":                {1041, "guess"},
 }
 
 // setRetroIDs gives each action its id from retroIDs. There is no automatic numbering: an action missing from the

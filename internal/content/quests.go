@@ -70,9 +70,15 @@ type QuestStep struct {
 	Pack []string `yaml:"pack,omitempty"`
 	Boss string   `yaml:"boss,omitempty"`
 	// Reopen: the action comes back at a later step while RepeatUntil is not owned any more (the amanites of a new spear).
-	Reopen bool   `yaml:"reopen,omitempty"`
-	Text   string `yaml:"text,omitempty"` // dialogue shown in #resultat
-	Source string `yaml:"source"`
+	Reopen bool `yaml:"reopen,omitempty"`
+	// Fire: the camp fire must burn. Turns maps an item to the one it becomes at the last repetition; Fail is the chance
+	// that it is lost instead, with FailText, and the quest starts over (the giant egg, forum:41324).
+	Fire     bool              `yaml:"fire,omitempty"`
+	Turns    map[string]string `yaml:"turns,omitempty"`
+	Fail     float64           `yaml:"fail,omitempty"`
+	FailText string            `yaml:"fail_text,omitempty"`
+	Text     string            `yaml:"text,omitempty"` // dialogue shown in #resultat
+	Source   string            `yaml:"source"`
 }
 
 // QuestWhere is the place of a step: a terrain, a cell of an island, an invariable room of a ruin, the camp, or
@@ -199,6 +205,19 @@ func (v *validator) validateQuests() {
 				if !validVitals[vt] {
 					v.add(file, id, "unknown vital %q", vt)
 				}
+			}
+			for from, to := range st.Turns {
+				v.thing(file, id, from)
+				v.thing(file, id, to)
+				if st.Needs[from] < 1 {
+					v.add(file, id, "turns %q, which the step does not need", from)
+				}
+			}
+			if st.Fail < 0 || st.Fail > 1 || (st.Fail > 0) != (st.FailText != "") || (st.Fail > 0 && len(st.Turns) == 0) {
+				v.add(file, id, "fail needs a chance, a fail_text and turns")
+			}
+			if st.Fire && !w.Camp {
+				v.add(file, id, "a fire step happens at the camp")
 			}
 			if st.Find && len(st.Gives) == 0 {
 				v.add(file, id, "a find step gives nothing")

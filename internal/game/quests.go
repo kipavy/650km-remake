@@ -184,7 +184,7 @@ func questActions(s *State, c *content.Content, cfg config.Config, now time.Time
 			}
 			out = append(out, content.Action{ID: content.QuestActionID(q.ID, st.ID), Name: st.Action.Name, Kind: "quest_step",
 				Image: st.Action.Image, Energy: st.Energy, RetroID: st.Action.RetroID, RetroIDSource: st.Action.RetroIDSource,
-				Source: st.Source})
+				CampOnly: st.Where.Camp, Source: st.Source}) // the camp steps are on campement.html (wiki: « dans l'onglet campement »)
 		}
 	}
 	return out
@@ -231,6 +231,9 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 		return refuse("Vous n'avez pas assez d'énergie.")
 	case s.AP < st.APCost:
 		return refuse("Il vous faut %d points d'aventure.", st.APCost)
+	}
+	if st.Fire && !FireLit(s, now) {
+		return refuse("Il faut d'abord allumer un feu dans votre campement.")
 	}
 	for _, id := range st.Equipped {
 		if !questEquipped(s, id) {
@@ -287,6 +290,10 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 	p.Count++
 	p.Day = today
 	if (st.Repeat == 0 || p.Count >= st.Repeat) && ownsAll(s, st.RepeatUntil) {
+		if !questTurn(s, c, r, st, res) {
+			delete(s.Quests, q.ID) // back to the first step
+			return nil
+		}
 		advanceQuest(s, c, q, i, &p, res)
 	} else if st.Repeat > 0 {
 		res.Messages = append(res.Messages, fmt.Sprintf("(%d / %d)", p.Count, st.Repeat))

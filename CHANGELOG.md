@@ -3,6 +3,18 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.5.0
+
+- **Feu de camp** : avec un protège feu, allumez-le (30 bois) et entretenez-le (10 bois). Une torche donne 5 heures sans bois.
+- **Petit dino** : l'œuf géant se réchauffe au coin du feu, change d'aspect et peut rater. Une fois grand, le petit dino chasse
+  pour vous chaque jour (20 à 150 viandes)... jusqu'au jour où il s'enfuit.
+- **Bassin de pisciculture** : une pêche par jour avec une épuisette, le double avec le bassin à bac.
+- **Arbuste à guarana** : il donne enfin ses deux graines par jour.
+- La page campement affiche la durée du feu et la résistance aux maladies.
+
+Une partie de « Omelette » déjà commencée continue là où elle en était. Estimé, faute de relevé : la durée du feu, les risques
+de rater l'œuf et de voir partir le dino.
+
 ## v1.4.0
 
 - **Minerais** : avec une pioche de mineur et les livres de minéralogie, « Chercher des minéraux » donne les minerais de chaque

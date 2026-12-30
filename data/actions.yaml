@@ -1,3 +1,20 @@
+- id: allumer_un_feu_de_camp
+  name: Allumer un feu de camp (-30 bois)
+  retro_id: 1042
+  retro_id_source: guess
+  image: Allumer_un_feu_de_camp.gif
+  kind: fire
+  energy: 0
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: true
+  vital: ""
+  min: 0
+  max: 0
+  costs:
+    bois: 30
+  source: wiki
 - id: allumer_une_torche
   name: Allumer une torche (-1 bois, -5 tissu)
   retro_id: 65
@@ -129,6 +146,24 @@
   min: 1
   max: 10
   source: retro
+- id: chasse_avec_le_petit_dino
+  name: Chasse avec le petit dino
+  retro_id: 1046
+  retro_id_source: guess
+  image: Chasse_avec_le_petit_dino.gif
+  kind: camp_harvest
+  energy: 0
+  yields: viande
+  quantity: ""
+  requires: petit_dino
+  camp_only: true
+  vital: ""
+  min: 20
+  max: 150
+  once_per_day: true
+  fail: 0.05
+  fail_message: 'Votre petit dino s''est enfui : il ne reviendra plus.'
+  source: wiki
 - id: chasser
   name: Chasser
   retro_id: 18
@@ -385,6 +420,23 @@
     - livre_d_herbologie_3
     - livre_d_herbologie_4
   source: wiki
+- id: entretenir_le_feu_de_camp
+  name: Entretenir le feu de camp (-10 bois)
+  retro_id: 1043
+  retro_id_source: guess
+  image: Feu_allumer.gif
+  kind: fire_feed
+  energy: 0
+  yields: ""
+  quantity: ""
+  requires: ""
+  camp_only: true
+  vital: ""
+  min: 0
+  max: 0
+  costs:
+    bois: 10
+  source: wiki
 - id: excaver_des_pierres
   name: Excaver des pierres
   retro_id: 1010
@@ -481,6 +533,23 @@
     - harpon
     - lance_de_peche_etrange
   source: guess
+- id: pecher_des_poissons_d_elevage
+  name: Pêcher des poissons d'élevage
+  retro_id: 1044
+  retro_id_source: guess
+  image: Attraper_des_poissons.gif
+  kind: gather
+  energy: 0
+  yields: poisson
+  quantity: normal
+  requires: bassin_de_pisciculture
+  camp_only: true
+  vital: ""
+  min: 0
+  max: 0
+  once_per_day: true
+  tool: epuisette
+  source: wiki
 - id: plonger_dans_le_lac_souterrain
   name: Plonger dans le lac souterrain
   retro_id: 35
@@ -832,6 +901,22 @@
   max: 0
   disease: 0.05
   source: guess
+- id: recolter_des_graines_de_guarana
+  name: Récolter des graines de guarana
+  retro_id: 1045
+  retro_id_source: guess
+  image: Graines_de_guarana.gif
+  kind: camp_harvest
+  energy: 0
+  yields: graines_de_guarana
+  quantity: ""
+  requires: arbuste_a_guarana
+  camp_only: true
+  vital: ""
+  min: 2
+  max: 2
+  once_per_day: true
+  source: wiki
 - id: recolter_son_champ
   name: Récolter son champ
   retro_id: 1027

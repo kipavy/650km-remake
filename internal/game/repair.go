@@ -38,6 +38,7 @@ func Repair(s *State, c *content.Content) {
 			s.Disease = nil
 		}
 	}
+	repairOmelette(s, c)
 	if len(s.Log) > LogCap { // saves from before the cap
 		drop := len(s.Log) - LogCap
 		s.Log = append([]string(nil), s.Log[drop:]...)

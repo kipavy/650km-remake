@@ -66,6 +66,8 @@ type State struct {
 	Referral   *Referral `json:",omitempty"` // rewards of parrainage.html (referral.go)
 	NewsSeen   int       `json:",omitempty"` // id of the last news read (accueil.html)
 
+	FireUntil time.Time `json:",omitzero"` // end of the camp fire (fire.go)
+
 	PausedUntil time.Time `json:",omitzero"` // pause (options.html): the earliest exit; zero when the player is not in pause
 	PausedAt    time.Time `json:",omitzero"` // start of the pause: Unpause shifts the timers by its real length
 }

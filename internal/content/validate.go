@@ -9,7 +9,7 @@ import (
 var (
 	validSources    = map[string]bool{"retro": true, "wiki": true, "forum": true, "guess": true}
 	validVitals     = map[Vital]bool{Faim: true, Soif: true, Hygiene: true, Sante: true, Energie: true}
-	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true, "trap_place": true, "trap_collect": true, "fish": true, "search": true, "make": true}
+	validActionKind = map[string]bool{"move": true, "gather": true, "drink": true, "wash": true, "nap": true, "camp_install": true, "hunt": true, "hunt_marine": true, "trap_place": true, "trap_collect": true, "fish": true, "search": true, "make": true, "fire": true, "fire_feed": true, "camp_harvest": true}
 	validCategory   = map[string]bool{"book": true, "camp": true, "bidouille": true, "clothing": true, "weapon": true, "shield": true, "tool": true, "artefact": true, "quete": true}
 	// validSubcategory lists the sub-menus of the retro inventory pages (artefacts.html, bidouilles.html, equipement.html)
 	// by item category; the other categories have none. Resources have a category of their own (validResourceCategory).
@@ -189,7 +189,7 @@ func (c *Content) Validate() error {
 		if a.Min > a.Max {
 			v.add("actions.yaml", id, "min %d greater than max %d", a.Min, a.Max)
 		}
-		if a.Yields != "" && !v.isResource(a.Yields) {
+		if a.Yields != "" && !v.isResource(a.Yields) && !(a.Kind == "camp_harvest" && v.isItem(a.Yields)) {
 			v.add("actions.yaml", id, "yields unknown resource %q", a.Yields)
 		}
 		if a.Requires != "" && !v.isResource(a.Requires) && !v.isItem(a.Requires) {
@@ -218,8 +218,8 @@ func (c *Content) Validate() error {
 		switch {
 		case a.Fail < 0 || a.Fail > 1:
 			v.add("actions.yaml", id, "fail chance %v out of range 0..1", a.Fail)
-		case a.Fail > 0 && (a.Kind != "gather" || a.FailMessage == ""):
-			v.add("actions.yaml", id, "fail belongs to gather actions and needs a fail_message")
+		case a.Fail > 0 && ((a.Kind != "gather" && a.Kind != "camp_harvest") || a.FailMessage == ""):
+			v.add("actions.yaml", id, "fail belongs to gather and camp_harvest actions and needs a fail_message")
 		case a.FailHealth < 0:
 			v.add("actions.yaml", id, "negative fail_health %d", a.FailHealth)
 		}
@@ -244,15 +244,19 @@ func (c *Content) Validate() error {
 				}
 			}
 		}
-		if (a.Kind == "make") != (a.Gives != "" || len(a.Costs) > 0) {
+		paid := a.Kind == "make" || a.Kind == "fire" || a.Kind == "fire_feed"
+		if a.Kind == "camp_harvest" && (!a.CampOnly || a.Requires == "" || a.Yields == "" || a.Min < 1 || a.Max < a.Min) {
+			v.add("actions.yaml", id, "camp_harvest needs camp_only, requires, yields and a range")
+		}
+		if paid != (a.Gives != "" || len(a.Costs) > 0) {
 			v.add("actions.yaml", id, "costs and gives belong to make actions, which need both")
 		}
-		if a.Kind == "make" {
+		if paid {
 			if a.Gives != "" && !v.isItem(a.Gives) {
 				v.add("actions.yaml", id, "gives unknown item %q", a.Gives)
 			}
 			if len(a.Costs) == 0 {
-				v.add("actions.yaml", id, "make action needs costs")
+				v.add("actions.yaml", id, "%s action needs costs", a.Kind)
 			}
 			for _, k := range sortedKeys(a.Costs) {
 				switch {

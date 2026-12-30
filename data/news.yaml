@@ -1,4 +1,11 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 6
+  title: "Version 1.5 : au coin du feu"
+  date: 30/12/2026
+  paragraphs:
+    - "Le feu de camp s'allume : 30 bois, un protège feu, et votre campement se réchauffe. Pensez à l'entretenir."
+    - "L'œuf géant du volcan en a besoin pour éclore. Avec de la patience et beaucoup de viande, un petit dino chassera pour vous chaque jour."
+    - "Le bassin de pisciculture et l'arbuste à guarana donnent maintenant leur récolte quotidienne."
 - id: 5
   title: "Version 1.4 : plantes et minerais"
   date: 30/12/2026

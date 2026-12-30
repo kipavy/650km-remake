@@ -685,6 +685,18 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### Feu de camp et élevages (version 1.5)
+
+- **Feu de camp** (`wiki`, `forum` 41550) : 30 bois pour l'allumer, 10 pour l'entretenir, protège feu obligatoire. Une torche
+  donne 5 heures sans bois. Durée `guess`, calée sur des relevés de joueurs (`forum`, 32533) : 10 h par niveau du protège feu,
+  plus 1 h par point de Maîtrise du feu et de Symbiose.
+- La page campement affiche la durée du feu et la **résistance aux maladies** (`wiki`), sans effet en jeu, comme dans la V2.
+- **Bassin de pisciculture** (`forum` 41550) : une pêche par jour, avec une épuisette ; le double avec le bassin à bac. Le bonus du
+  Secret du pêcheur est dosé en `guess`.
+- **Arbuste à guarana** (`wiki`) : deux graines par jour et par arbuste.
+- **Omelette** (`wiki`, `forum` 41324) : l'œuf demande un feu allumé, change d'aspect à chaque étape et peut rater (10 %, `guess`). Le
+  **petit dino** rapporte 20 à 150 viandes par jour et peut s'enfuir (5 % par chasse, `guess`).
+
 ### Plantes et minerais (version 1.4)
 
 - **Chercher des minéraux** et **Ramasser du sable à vert** trouvent enfin quelque chose (`wiki`, Ressources minérales) : il faut la

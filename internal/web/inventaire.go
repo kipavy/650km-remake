@@ -227,6 +227,9 @@ func (s *server) artefactEffects(u *content.ItemUse) []string {
 	if u.RepairClothes > 0 {
 		out = append(out, fmt.Sprintf("Solidité des vêtements portés : +%d (ne peut pas dépasser la solidité de base)", u.RepairClothes))
 	}
+	if u.FireHours > 0 {
+		out = append(out, fmt.Sprintf("Feu de camp : +%d heures, sans bois", u.FireHours))
+	}
 	if u.RepairWeapon > 0 {
 		out = append(out, fmt.Sprintf("Solidité de l'arme équipée : +%d (peut dépasser la solidité de base)", u.RepairWeapon))
 	}
