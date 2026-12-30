@@ -4,6 +4,7 @@ package game
 
 import (
 	"fmt"
+	"math"
 	"slices"
 	"strings"
 	"time"
@@ -140,7 +141,7 @@ func questProgress(s *State, q content.Quest) QuestProgress {
 // questWhere reports whether the player stands where the step happens.
 func questWhere(s *State, c *content.Content, w content.QuestWhere) bool {
 	if s.Ruin != nil {
-		if w.Ruin == "" || w.Island != s.Ruin.Island {
+		if w.Ruin == "" || w.Island != s.Ruin.Island || w.Choice != s.Ruin.Choice || s.Ruin.Done[s.Ruin.Cell] {
 			return false
 		}
 		cell, _ := c.Ruins.Plans[s.Ruin.Island].Cell(s.Ruin.Cell)
@@ -290,7 +291,22 @@ func doQuest(s *State, c *content.Content, cfg config.Config, r RNG, act content
 		res.Messages = append(res.Messages, st.Text)
 	}
 	for _, id := range sortedIDs(st.Gives) {
-		giveFound(s, c, res, id, st.Gives[id])
+		n := st.Gives[id]
+		if st.Gather {
+			open := cfg
+			open.GatherBonusCap = math.MaxFloat64 // the gratte-algues parfait alone is above the cap
+			n = int(math.Round(float64(n) * (1 + gatherBonusAt(s, c, open, id, now))))
+		}
+		giveFound(s, c, res, id, n)
+	}
+	if len(st.Outcomes) > 0 {
+		applyRuinOutcome(s, c, cfg, r, pickOutcome(st.Outcomes, r), now, res)
+	}
+	if s.Ruin != nil { // the room is done, and its gate opens (salle du lâcher de papillons)
+		if s.Ruin.Done == nil {
+			s.Ruin.Done = map[string]bool{}
+		}
+		s.Ruin.Done[s.Ruin.Cell], res.Reload = true, true
 	}
 	if ap := st.AP + st.APPerLevel*level; ap > 0 {
 		s.AP += ap

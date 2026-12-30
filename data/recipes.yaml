@@ -1079,6 +1079,17 @@
   retro_id: 5111
   retro_id_source: guess
   source: wiki
+- item: gratte_algues
+  book: ""
+  needs:
+    bois: 50
+    ficelle: 40
+    fil_barbele: 1
+    petit_filet_de_peche: 1
+  count: 1
+  retro_id: 5311
+  retro_id_source: guess
+  source: wiki
 - item: griffe_droite_d_ours_blanc
   book: manuel_de_couture_4
   needs:
@@ -1996,6 +2007,15 @@
     pierre: 20
     tissu: 50
   count: 1
+  source: wiki
+- item: sac_a_papillons
+  book: ""
+  needs:
+    ficelle: 10
+    tissu: 200
+  count: 1
+  retro_id: 5310
+  retro_id_source: guess
   source: wiki
 - item: sagaie
   book: livre_d_armes_1

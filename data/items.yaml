@@ -2953,18 +2953,34 @@
 - id: gratte_algues
   name: Gratte-algues
   image: Gratte-algues.gif
-  category: quete
+  category: artefact
+  subcategory: ressource
+  retro_id: 3096
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      algues_gluantes: 1
+    duration_hours: 72
+  description: Cet objet étrange vous permet de récupérer 2 fois plus d'algues gluantes.
   source: wiki
 - id: gratte_algues_parfait
   name: Gratte-algues parfait
   image: Gratte-algues_parfait.gif
-  category: quete
+  category: artefact
+  subcategory: ressource
+  retro_id: 3097
+  retro_id_source: guess
   slot: ""
   durability: 0
   book_level: 0
+  use:
+    gather:
+      algues_gluantes: 4
+    duration_hours: 720
+  description: Une fois équipé de cet objet, vous ramassez 5 fois plus d'algues à chaque action !
   source: wiki
 - id: griffe_droite_d_ours_blanc
   name: Griffe droite d'ours blanc
@@ -5907,6 +5923,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  description: Un petit sac pouvant contenir 1000 papillons.
   source: wiki
 - id: sac_a_papillons_plein
   name: Sac à papillons plein
@@ -5915,6 +5932,7 @@
   slot: ""
   durability: 0
   book_level: 0
+  description: Le sac est à présent rempli de nombreux papillons blancs.
   source: wiki
 - id: sac_de_plantes
   name: Sac de plantes

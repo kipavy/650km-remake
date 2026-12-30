@@ -202,4 +202,6 @@ var recipeRetroIDs = map[string]int{
 	"panier_de_crabes":                              5307,
 	"pantalon_en_peau_d_ours_blanc":                 5308,
 	"veste_en_peau_d_ours_blanc":                    5309,
+	"sac_a_papillons":                               5310,
+	"gratte_algues":                                 5311,
 }

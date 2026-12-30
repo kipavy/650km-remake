@@ -29,6 +29,7 @@ steps:
     action: {name: Récolter des algues gluantes, image: Algues gluantes.gif}
     energy: 2
     gives: {algues_gluantes: 15}
+    gather: true
     repeat_until: {algues_gluantes: 150}
     source: guess
   - id: radeau_creux

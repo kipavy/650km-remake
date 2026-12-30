@@ -171,6 +171,8 @@ var itemRetroIDs = map[string]struct {
 	"castor_aux_longues_dents":       {3093, "guess"},
 	"souvenir_du_printemps":          {3094, "guess"},
 	"poisson_d_avril":                {3095, "guess"},
+	"gratte_algues":                  {3096, "guess"},
+	"gratte_algues_parfait":          {3097, "guess"},
 	"torche":                         {3089, "guess"},
 }
 
@@ -368,6 +370,10 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 	}
 	for _, rec := range qRecipes {
 		recipes[rec.Item] = rec // no book: the quest recipes are free (fabrication.html?id=16 lists the map without any book)
+	}
+
+	for _, rec := range handRecipes {
+		recipes[rec.Item] = rec
 	}
 
 	acts, err := actions(dir, nil)

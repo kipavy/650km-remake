@@ -82,6 +82,13 @@
   items: {cube_philosophal: 1}
   source: guess
   note: "Vendu en boutique (forum 45440), prix inconnu : 1000 points, il ne s'use pas."
+- id: gratte_algues_parfait
+  name: Gratte-algues parfait
+  section: Artefacts
+  price: 500
+  items: {gratte_algues_parfait: 1}
+  source: guess
+  note: "Vendu en boutique (wiki, Objets de quête), prix inconnu. 30 jours d'effet : entre le castor et les packs."
 - id: cadeau_de_la_saint_valentin
   name: "Cadeau de la Saint Valentin"
   section: Artefacts

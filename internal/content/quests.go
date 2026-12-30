@@ -76,6 +76,9 @@ type QuestStep struct {
 	Boss string   `yaml:"boss,omitempty"`
 	// Reopen: the action comes back at a later step while RepeatUntil is not owned any more (the amanites of a new spear).
 	Reopen bool `yaml:"reopen,omitempty"`
+	// Outcomes: one of them is drawn as well. Gather: the gifts grow with the gathering bonuses (algues gluantes).
+	Outcomes []RuinOutcome `yaml:"outcomes,omitempty"`
+	Gather   bool          `yaml:"gather,omitempty"`
 	// Forever: the step stays current to the end of the season. Bless is an item whose lasting effect the step gives; the
 	// action comes back once it is over.
 	Forever bool   `yaml:"forever,omitempty"`
@@ -98,6 +101,7 @@ type QuestWhere struct {
 	Terrain  string   `yaml:"terrain,omitempty"`
 	Terrains []string `yaml:"terrains,omitempty"` // any of them
 	Ruin     string   `yaml:"ruin,omitempty"`     // a cell kind of the ruin plan (inside the ruins of Island)
+	Choice   string   `yaml:"choice,omitempty"`   // the choice made in that room (RuinAction.Opens)
 	Camp     bool     `yaml:"camp,omitempty"`
 	// Treasure: the cell shown by the treasure map, drawn per player on his start island (guess).
 	Treasure bool `yaml:"treasure,omitempty"`
@@ -204,6 +208,7 @@ func (v *validator) validateQuests() {
 					v.add(file, id, "bad cell %q (an island is needed)", w.Cell)
 				}
 			}
+			v.outcomes(file, id, st.Outcomes)
 			for _, t := range w.Terrains {
 				if _, ok := v.c.Terrains[t]; !ok {
 					v.add(file, id, "unknown terrain %q", t)

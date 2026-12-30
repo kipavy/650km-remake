@@ -1,4 +1,10 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 10
+  title: "Version 1.9 : l'homme en noir"
+  date: 30/12/2026
+  paragraphs:
+    - "Derrière la porte bleue des ruines, un homme vêtu d'un long manteau sombre échange vos objets contre d'autres. À Mokona, il paraît même qu'il parle..."
+    - "Pour le savoir, il faudra suivre les papillons, un sac à la main. Le gratte-algues est aussi arrivé dans vos fabrications."
 - id: 9
   title: "Version 1.8 : des saisons et des maisons"
   date: 30/12/2026

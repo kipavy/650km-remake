@@ -164,6 +164,12 @@ func finishArtefacts(items map[string]content.Item) {
 	}
 	// « plaque en tôle » and its own icon: retro (news of 2026-12, fabrication.html of 2026-12-30)
 	set("plaque_de_tole", func(it *content.Item) { it.Name, it.Image = "Plaque en tôle", "Plaque_en_tôle.gif" })
+	for id, u := range map[string]content.ItemUse{ // forum:22701 and 45440; the wiki says +500 % for the second, its text « 5 fois plus »
+		"gratte_algues":         gatherBonus(days3, 1, "algues_gluantes"),
+		"gratte_algues_parfait": gatherBonus(30*24, 4, "algues_gluantes"),
+	} {
+		set(id, func(it *content.Item) { it.Category, it.Subcategory, it.Use = artefact, "ressource", &u })
+	}
 	for id := range maps.Keys(artefactTexts) {
 		set(id, func(it *content.Item) { it.Description = artefactTexts[id] })
 	}
@@ -171,7 +177,11 @@ func finishArtefacts(items map[string]content.Item) {
 
 // artefactTexts are the descriptions of the artefacts of the wiki pages (forum:45440, the same as the retro's captures).
 var artefactTexts = map[string]string{
-	"pansement": "Le remède idéal pour les petits bobos.", "barre_de_cereales": "Une simple barre de céréales.",
+	"gratte_algues":         "Cet objet étrange vous permet de récupérer 2 fois plus d'algues gluantes.",
+	"gratte_algues_parfait": "Une fois équipé de cet objet, vous ramassez 5 fois plus d'algues à chaque action !",
+	"sac_a_papillons":       "Un petit sac pouvant contenir 1000 papillons.",
+	"sac_a_papillons_plein": "Le sac est à présent rempli de nombreux papillons blancs.",
+	"pansement":             "Le remède idéal pour les petits bobos.", "barre_de_cereales": "Une simple barre de céréales.",
 	"bouteille_de_the_glace": "Une boisson désaltérante.", "lingette_parfumee": "Des lingettes aux senteurs des îles.",
 	"sachet_de_riz": "Des féculents pour un effet rapide.", "sirop": "Un flacon qui apaise la gorge et les bronches.",
 	"vaccin": "Une seringue dans un emballage stérile.", "baril_de_vin": "Un vieux baril en bois rempli de bon vin.",
@@ -188,4 +198,11 @@ var artefactTexts = map[string]string{
 	"poste_a_soudure":  "Très utile pour débarrasser un avion de son fuselage en un rien de temps.",
 	"scie_a_metaux":    "Excellent outil pour découper des métaux en tout genre.", "panier_en_osier": "Un petit panier en osier tressé.",
 	"escabeau": "Pour atteindre les branches hautes.", "couteau_belge": "Un couteau au design pop-art.", "godet_de_fortune": "Un gros godet rudimentaire.",
+}
+
+// handRecipes are read by hand, without a book: the bag of the Quête des papillons (its page) and the gratte-algues
+// (Objets de quête.wiki, forum:45440).
+var handRecipes = []content.Recipe{
+	{Item: "sac_a_papillons", Needs: map[string]int{"ficelle": 10, "tissu": 200}, Count: 1, Source: "wiki"},
+	{Item: "gratte_algues", Needs: map[string]int{"bois": 50, "ficelle": 40, "fil_barbele": 1, "petit_filet_de_peche": 1}, Count: 1, Source: "wiki"},
 }

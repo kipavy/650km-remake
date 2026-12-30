@@ -1,0 +1,31 @@
+# Quête des papillons.wiki, Salles des ruines.wiki et les textes des salles (forum:45978). Mokona seulement, les jours de ruines.
+# Deux sacs sont nécessaires : un pour les papillons, un pour que l'homme en noir parle. guess : la quête peut être refaite.
+id: quete_des_papillons
+name: Quête des papillons
+page: Quête des papillons
+source: wiki
+steps:
+  - id: capturer
+    where: {island: mokona, ruin: papillons_1}
+    action: {name: Attraper des papillons à la main, image: Attraper des papillons à la main.gif}
+    consumes: {sac_a_papillons: 1}
+    gives: {sac_a_papillons_plein: 1}
+    text: "Vous êtes émerveillé par cette salle ! La féérie des milliers de papillons qui virevoltent ici est tout simplement magnifique. Votre sac est à présent rempli de nombreux papillons blancs."
+    source: wiki
+  - id: instinct
+    where: {island: mokona, ruin: papillons_2}
+    action: {name: Suivre votre instinct, image: Suivre votre instinct.gif}
+    consumes: {sac_a_papillons_plein: 1}
+    gives: {lettre_a_sur_un_bout_de_tissu: 1, lettre_r_sur_un_bout_de_tissu: 1, lettre_c_sur_un_bout_de_tissu: 1, lettre_h_sur_un_bout_de_tissu: 1, lettre_e_sur_un_bout_de_tissu: 1}
+    text: "« Purus a um, solaris Lepidoptera » : vous relâchez les papillons, qui tracent des lettres sur le mur."
+    source: wiki
+  - id: arche
+    where: {island: mokona, ruin: homme_en_noir, choice: parle}
+    action: {name: "Dire avec une voix légère : « Euh… Arche ? »", image: 82506386.gif}
+    consumes: {lettre_a_sur_un_bout_de_tissu: 1, lettre_r_sur_un_bout_de_tissu: 1, lettre_c_sur_un_bout_de_tissu: 1, lettre_h_sur_un_bout_de_tissu: 1, lettre_e_sur_un_bout_de_tissu: 1}
+    outcomes:
+      - {give: {hache_de_ceremonie: 1}, text: "1 hache de cérémonie", source: wiki}
+      - {give: {veste_de_l_elu: 1, gantelet_gauche_en_os: 1}, text: "1 veste de l'élu + 1 gantelet gauche en os", source: wiki}
+      - {give: {opale: 72, magnetite: 148}, text: "72 opales + 148 magnétites", source: wiki}
+    text: "L'homme sombre écarquille les yeux. « T'es moins bête que t'en as l'air. Tiens prends ça, tu as la bonne réponse. » Il s'agit bien sûr de l'Arche de Noé !"
+    source: wiki

@@ -3,6 +3,15 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.9.0
+
+- **L'homme en noir** : derrière la porte bleue des ruines, il échange enfin vos objets, avec 33 trocs en quatre catégories.
+- **Quête des papillons** à Mokona : fabriquez un sac, capturez les papillons, suivez votre instinct et répondez à l'énigme.
+- **Gratte-algues** : à fabriquer pour doubler la récolte d'algues gluantes ; la version parfaite est en boutique.
+- **Argile et algues gluantes** profitent maintenant de vos aptitudes.
+
+Estimé, faute de relevé : un troc par visite, les chances de chaque lot et le prix (fictif) du gratte-algues parfait.
+
 ## v1.8.0
 
 - **L'hirondelle fait le printemps** : la quête du 20 au 31 mars est de retour. Soignez l'hirondelle, bâtissez son nid, et ses

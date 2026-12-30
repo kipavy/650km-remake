@@ -685,6 +685,16 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### L'homme en noir et les papillons (version 1.9)
+
+- **L'homme en noir** (`wiki`, Salles des ruines ; textes `forum` 45978) : derrière la porte bleue, ses 33 trocs en quatre catégories.
+  Un troc par visite, et des lots à chances égales : `guess`.
+- **Quête des papillons** (`wiki`) à Mokona : le sac (10 ficelles, 200 tissus), la capture, le lâcher, les lettres et l'énigme. Un deuxième
+  sac fait parler l'homme en noir (`forum`). La salle du lâcher de papillons s'ouvre enfin.
+- **Gratte-algues** (`wiki`, `forum` 22701 et 45440) : à fabriquer, algues doublées pendant 3 jours. Le parfait : ×5 pendant 30 jours (le
+  `wiki` dit aussi « +500 % »), en boutique ; prix `guess`.
+- **Argile et algues** profitent de Maîtrise de la terre, Maîtrise de la nature et Symbiose (`forum` 22701).
+
 ### Le printemps et la solidité du camp (version 1.8)
 
 - **L'hirondelle fait le printemps** (`forum` 30237) : du 20 au 31 mars, l'hirondelle des grottes, son nid au campement, et une

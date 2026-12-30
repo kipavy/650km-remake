@@ -5488,6 +5488,721 @@ rooms:
     source: wiki
   - id: salle_derriere_la_porte_bleue_l_homme_en_noir
     name: 'Salle derrière la porte bleue : l''homme en noir'
+    actions:
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__choisir_la_categorie_air
+        name: Choisir la catégorie Air
+        image: Choisir_la_catégorie_Air.gif
+        retro_id: 3124
+        retro_id_source: guess
+        outcomes:
+          - text: « Demain je parle, mais ce jour j'échange... »
+            source: wiki
+        opens: air
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__choisir_la_categorie_eau
+        name: Choisir la catégorie Eau
+        image: Choisir_la_catégorie_Eau.gif
+        retro_id: 3125
+        retro_id_source: guess
+        outcomes:
+          - text: « Demain je parle, mais ce jour j'échange... »
+            source: wiki
+        opens: eau
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__choisir_la_categorie_feu
+        name: Choisir la catégorie Feu
+        image: Choisir_la_catégorie_Feu.gif
+        retro_id: 3126
+        retro_id_source: guess
+        outcomes:
+          - text: « Demain je parle, mais ce jour j'échange... »
+            source: wiki
+        opens: feu
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__choisir_la_categorie_terre
+        name: Choisir la catégorie Terre
+        image: Choisir_la_catégorie_Terre.gif
+        retro_id: 3127
+        retro_id_source: guess
+        outcomes:
+          - text: « Demain je parle, mais ce jour j'échange... »
+            source: wiki
+        opens: terre
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_fusees_de_detresse
+        name: Troquer 10 fusées de détresse
+        image: Troquer_10_fusées_de_détresse.gif
+        retro_id: 3128
+        retro_id_source: guess
+        consumes:
+          fusee_de_detresse: 10
+        outcomes:
+          - give:
+              hamecon: 2
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              lapis_lazuli: 100
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: air
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_machettes_epaisses
+        name: Troquer 10 machettes épaisses
+        image: Troquer_10_machettes_épaisses.gif
+        retro_id: 3129
+        retro_id_source: guess
+        consumes:
+          machette_epaisse: 10
+        outcomes:
+          - give:
+              quartz: 100
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: air
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_petits_appeaux
+        name: Troquer 10 petits appeaux
+        image: Troquer_10_petits_appeaux.gif
+        retro_id: 3130
+        retro_id_source: guess
+        consumes:
+          petit_appeau: 10
+        outcomes:
+          - give:
+              hamecon: 3
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              hamecon_grappin: 2
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              sable_a_vert: 100
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: air
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_sachets_de_riz
+        name: Troquer 10 sachets de riz
+        image: Troquer_10_sachets_de_riz.gif
+        retro_id: 3131
+        retro_id_source: guess
+        consumes:
+          sachet_de_riz: 10
+        outcomes:
+          - give:
+              hamecon_grappin: 2
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              obsidienne: 100
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: air
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_20_boites_d_asticots
+        name: Troquer 20 boîtes d'asticots
+        image: Troquer_20_boites_d'asticot.gif
+        retro_id: 3132
+        retro_id_source: guess
+        consumes:
+          boite_d_asticots: 20
+        outcomes:
+          - give:
+              bois: 300
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              coquillage: 35
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              poisson: 30
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              poisson: 50
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              tissu: 33
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: air
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_20_ciseaux_a_tole
+        name: Troquer 20 ciseaux à tôle
+        image: Troquer_20_ciseaux_à_tôle.gif
+        retro_id: 3133
+        retro_id_source: guess
+        consumes:
+          ciseaux_a_tole: 20
+        outcomes:
+          - give:
+              bois: 20
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              pierre: 300
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              tissu: 40
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: air
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_20_lingettes_parfumees
+        name: Troquer 20 lingettes parfumées
+        image: Troquer_20_lingettes_parfumées.gif
+        retro_id: 3134
+        retro_id_source: guess
+        consumes:
+          lingette_parfumee: 20
+        outcomes:
+          - give:
+              fruits_et_legumes: 300
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: air
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_20_longues_vues
+        name: Troquer 20 longues-vues
+        image: Troquer_20_longues-vues.gif
+        retro_id: 3135
+        retro_id_source: guess
+        consumes:
+          longue_vue: 20
+        outcomes:
+          - give:
+              tole: 300
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: air
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_cannes_a_peche
+        name: Troquer 10 cannes à pêche
+        image: 10_cannes_à_pêche.gif
+        retro_id: 3136
+        retro_id_source: guess
+        consumes:
+          canne_a_peche: 10
+        outcomes:
+          - give:
+              lance_de_peche: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              tole: 42
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: eau
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_collets
+        name: Troquer 10 collets
+        image: 10_collets.gif
+        retro_id: 3137
+        retro_id_source: guess
+        consumes:
+          collet: 10
+        outcomes:
+          - give:
+              piege_a_loup: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: eau
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_collets_tranchants
+        name: Troquer 10 collets tranchants
+        image: 10_collets_tranchants.gif
+        retro_id: 3138
+        retro_id_source: guess
+        consumes:
+          collet_tranchant: 10
+        outcomes:
+          - give:
+              piege_a_loup_acere: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: eau
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_lances_de_peche
+        name: Troquer 10 lances de pêche
+        image: 10_lancés_de_pêche.gif
+        retro_id: 3139
+        retro_id_source: guess
+        consumes:
+          lance_de_peche: 10
+        outcomes:
+          - give:
+              lance_de_peche_etrange: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: eau
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_100_opales
+        name: Troquer 100 opales
+        image: 100_opales.gif
+        retro_id: 3140
+        retro_id_source: guess
+        consumes:
+          opale: 100
+        outcomes:
+          - give:
+              boomerang_en_os: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              pierre: 28
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: eau
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_100_tissus
+        name: Troquer 100 tissus
+        image: 100_tissus.gif
+        retro_id: 3141
+        retro_id_source: guess
+        consumes:
+          tissu: 100
+        outcomes:
+          - give:
+              cordelette: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: eau
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_coutelas_en_os
+        name: Troquer 5 coutelas en os
+        image: 5_coutelas_en_os.gif
+        retro_id: 3142
+        retro_id_source: guess
+        consumes:
+          coutelas_en_os: 5
+        outcomes:
+          - give:
+              balai_brosse: 2
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              marteau: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              rasoir_jetable: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - text: L'homme en noir prend vos objets et ne vous donne rien.
+            source: wiki
+        in: eau
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_50_amidons
+        name: Troquer 50 amidons
+        image: 50_amidons.gif
+        retro_id: 3143
+        retro_id_source: guess
+        consumes:
+          amidon: 50
+        outcomes:
+          - give:
+              hamecon: 2
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              hamecon: 3
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              hamecon: 4
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              pierre_d_affutage: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: eau
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_arcs_de_chasse
+        name: Troquer 10 arcs de chasse
+        image: 60035290.gif
+        retro_id: 3144
+        retro_id_source: guess
+        consumes:
+          arc_de_chasse: 10
+        outcomes:
+          - give:
+              arc_des_anciens: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - text: L'homme en noir prend vos objets et ne vous donne rien.
+            source: wiki
+        in: feu
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_arcs_rudimentaires
+        name: Troquer 5 arcs rudimentaires
+        image: 28993834.gif
+        retro_id: 3145
+        retro_id_source: guess
+        consumes:
+          arc_rudimentaire: 5
+        outcomes:
+          - give:
+              arc_de_chasse: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: feu
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_frondes
+        name: Troquer 5 frondes
+        image: 33037938.gif
+        retro_id: 3146
+        retro_id_source: guess
+        consumes:
+          fronde: 5
+        outcomes:
+          - give:
+              fronde_de_chasse: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              os: 31
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              silex: 32
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              fruits_et_legumes: 20
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: feu
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_haches_doubles_rudimentaires
+        name: Troquer 5 haches doubles rudimentaires
+        image: 61338825.gif
+        retro_id: 3147
+        retro_id_source: guess
+        consumes:
+          hache_double_rudimentaire: 5
+        outcomes:
+          - give:
+              boite_d_asticots: 2
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              ciseaux_a_tole: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              hallebarde: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: feu
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_haches_rudimentaires
+        name: Troquer 5 haches rudimentaires
+        image: 53169194.gif
+        retro_id: 3148
+        retro_id_source: guess
+        consumes:
+          hache_rudimentaire: 5
+        outcomes:
+          - give:
+              balai_brosse: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              hache_double_rudimentaire: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              hallebarde: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: feu
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_hallebardes
+        name: Troquer 5 hallebardes
+        image: 8472692.gif
+        retro_id: 3149
+        retro_id_source: guess
+        consumes:
+          hallebarde: 5
+        outcomes:
+          - give:
+              hache_de_ceremonie: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - text: L'homme en noir prend vos objets et ne vous donne rien.
+            source: wiki
+        in: feu
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_sabres_pirates
+        name: Troquer 5 sabres pirates
+        image: 39189312.gif
+        retro_id: 3150
+        retro_id_source: guess
+        consumes:
+          sabre_pirate: 5
+        outcomes:
+          - give:
+              epee_de_ceremonie: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: feu
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_500_fleches_doum_doum
+        name: Troquer 500 flèches doum-doum
+        image: 350484.gif
+        retro_id: 3151
+        retro_id_source: guess
+        consumes:
+          fleches_doum_doum: 500
+        outcomes:
+          - give:
+              boomerang_en_os: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              fleches_des_anciens: 100
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: feu
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_barres_de_cereales
+        name: Troquer 10 barres de céréales
+        image: 10_barres_de_céréales.gif
+        retro_id: 3152
+        retro_id_source: guess
+        consumes:
+          barre_de_cereales: 10
+        outcomes:
+          - give:
+              hamecon: 3
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              hamecon_grappin: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              hamecon_grappin: 2
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              pomme_bleue: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: terre
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_boites_d_allumettes
+        name: Troquer 10 boîtes d'allumettes
+        image: 10_boîtes_d'allumettes.gif
+        retro_id: 3153
+        retro_id_source: guess
+        consumes:
+          boite_d_allumettes: 10
+        outcomes:
+          - give:
+              bidon_d_essence: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: terre
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_10_bouteilles_d_alcool
+        name: Troquer 10 bouteilles d'alcool
+        image: 10_bouteilles_d'alcool.gif
+        retro_id: 3154
+        retro_id_source: guess
+        consumes:
+          alcool: 10
+        outcomes:
+          - give:
+              baril_de_vin: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              boite_d_allumettes: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              boite_d_asticots: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - give:
+              casse_noisette: 2
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: terre
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_balais_brosses
+        name: Troquer 5 balais-brosses
+        image: 5_balais-brosses.gif
+        retro_id: 3155
+        retro_id_source: guess
+        consumes:
+          balai_brosse: 5
+        outcomes:
+          - give:
+              balai_a_pelouse: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: terre
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_casse_noisettes
+        name: Troquer 5 casse-noisettes
+        image: 5_casse-noisettes.gif
+        retro_id: 3156
+        retro_id_source: guess
+        consumes:
+          casse_noisette: 5
+        outcomes:
+          - give:
+              scalpel: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+          - text: L'homme en noir prend vos objets et ne vous donne rien.
+            source: wiki
+        in: terre
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_machettes_a_bois
+        name: Troquer 5 machettes à bois
+        image: 5_machettes_à_bois.gif
+        retro_id: 3157
+        retro_id_source: guess
+        consumes:
+          machette_a_bois: 5
+        outcomes:
+          - give:
+              petite_scie_a_bois: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: terre
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_marteaux
+        name: Troquer 5 marteaux
+        image: 5_marteaux.gif
+        retro_id: 3158
+        retro_id_source: guess
+        consumes:
+          marteau: 5
+        outcomes:
+          - give:
+              marteau: 2
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: terre
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_masses
+        name: Troquer 5 masses
+        image: 5_masses.gif
+        retro_id: 3159
+        retro_id_source: guess
+        consumes:
+          masse: 5
+        outcomes:
+          - give:
+              maillet_en_fonte: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: terre
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__troquer_5_aspirines
+        name: Troquer 5 aspirines
+        image: 5_aspirines.gif
+        retro_id: 3160
+        retro_id_source: guess
+        consumes:
+          tube_d_aspirine: 5
+        outcomes:
+          - give:
+              fiole_d_anti_poison_leger: 1
+            text: L'homme en noir prend vos objets et vous tend un paquet.
+            source: wiki
+        in: terre
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__ecouter_l_homme_sombre
+        name: Écouter l'homme sombre
+        image: Ecouter_l'homme_sombre.gif
+        retro_id: 3161
+        retro_id_source: guess
+        consumes:
+          sac_a_papillons: 1
+        outcomes:
+          - text: 'L''homme sombre vous regarde d''un regard froid et vous dit ceci : « De mon temps je fus le salut de l''humanité. Mon créateur écouta son parleur. De la vie il devint le sauveur, et de ma mort naquit l''espoir d''un monde meilleur. Qui suis-je ? »'
+            source: wiki
+        opens: parle
+        islands:
+          - mokona
+        source: forum
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__dire_avec_aplomb_l_oeuf
+        name: 'Dire avec aplomb : « L''œuf ! »'
+        image: 20793923.gif
+        retro_id: 3162
+        retro_id_source: guess
+        outcomes:
+          - lose:
+              gres: 94
+            text: 'Mauvaise réponse : l''homme sombre se sert dans vos affaires.'
+            source: wiki
+          - lose:
+              sable_a_vert: 75
+            text: 'Mauvaise réponse : l''homme sombre se sert dans vos affaires.'
+            source: wiki
+          - lose:
+              zinc: 26
+            text: 'Mauvaise réponse : l''homme sombre se sert dans vos affaires.'
+            source: wiki
+          - lose:
+              citrine: 66
+            text: 'Mauvaise réponse : l''homme sombre se sert dans vos affaires.'
+            source: wiki
+        in: parle
+        islands:
+          - mokona
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__dire_avec_conviction_le_placenta
+        name: 'Dire avec conviction : « Le placenta ! »'
+        image: Placenta.gif
+        retro_id: 3163
+        retro_id_source: guess
+        outcomes:
+          - lose:
+              tole: 76
+            text: 'Mauvaise réponse : l''homme sombre se sert dans vos affaires.'
+            source: wiki
+          - lose:
+              viande: 10
+            text: 'Mauvaise réponse : l''homme sombre se sert dans vos affaires.'
+            source: wiki
+        in: parle
+        islands:
+          - mokona
+        source: wiki
+      - id: salle_derriere_la_porte_bleue_l_homme_en_noir__dire_avec_un_doute_le_telephone_portable
+        name: 'Dire avec un doute : « Le téléphone portable ? »'
+        image: Telephonne.gif
+        retro_id: 3164
+        retro_id_source: guess
+        outcomes:
+          - lose:
+              fruits_et_legumes: 37
+            text: 'Mauvaise réponse : l''homme sombre se sert dans vos affaires.'
+            source: wiki
+          - lose:
+              poisson: 16
+            text: 'Mauvaise réponse : l''homme sombre se sert dans vos affaires.'
+            source: wiki
+          - lose:
+              tissu: 97
+            text: 'Mauvaise réponse : l''homme sombre se sert dans vos affaires.'
+            source: wiki
+        in: parle
+        islands:
+          - mokona
+        source: wiki
     source: wiki
   - id: salle_de_l_elu
     name: Salle de l'élu
@@ -5497,7 +6212,7 @@ rooms:
       - id: salle_de_l_elu__explorer_la_salle
         name: Explorer la salle
         image: Ocarina.gif
-        retro_id: 3124
+        retro_id: 3165
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -5524,7 +6239,7 @@ rooms:
       - id: salle_de_l_armoire_aux_lions__fouiller_l_armoire
         name: Fouiller l'armoire
         image: Armoire_aux_Lions.gif
-        retro_id: 3125
+        retro_id: 3166
         retro_id_source: guess
         energy: 15
         outcomes:
@@ -5855,7 +6570,7 @@ rooms:
         source: wiki
       - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_autre_livre_rouge_livre_d_armes
         name: Mettre la main sur un autre livre rouge (livre d'armes)
-        retro_id: 3126
+        retro_id: 3167
         retro_id_source: guess
         energy: 15
         outcomes:
@@ -5867,7 +6582,7 @@ rooms:
       - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_gros_livre_gris_livre_de_metallurgie
         name: Mettre la main sur un gros livre gris (livre de métallurgie)
         image: Gris.gif
-        retro_id: 3127
+        retro_id: 3168
         retro_id_source: guess
         energy: 15
         outcomes:
@@ -5886,7 +6601,7 @@ rooms:
       - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_gros_livre_blanc_livre_de_survie
         name: Mettre la main sur un gros livre blanc (livre de survie)
         image: Blanc.gif
-        retro_id: 3128
+        retro_id: 3169
         retro_id_source: guess
         energy: 15
         outcomes:
@@ -5901,7 +6616,7 @@ rooms:
       - id: salle_de_l_armoire_aux_lions__mettre_la_main_sur_un_livre_jaune
         name: Mettre la main sur un livre jaune
         image: 71133253.gif
-        retro_id: 3129
+        retro_id: 3170
         retro_id_source: guess
         energy: 15
         outcomes:
@@ -5919,7 +6634,7 @@ rooms:
       - id: salle_des_des__miser_veste_et_pantalon_en_cuir
         name: Miser veste et pantalon en cuir
         image: Miser_veste_et_pantalon_de_cuir.gif
-        retro_id: 3130
+        retro_id: 3171
         retro_id_source: guess
         consumes:
           pantalon_en_cuir: 1
@@ -5930,7 +6645,7 @@ rooms:
       - id: salle_des_des__miser_des_frondes
         name: Miser des frondes
         image: Miser_des_frondes.gif
-        retro_id: 3131
+        retro_id: 3172
         retro_id_source: guess
         consumes:
           fronde: 10
@@ -5963,7 +6678,7 @@ rooms:
       - id: salle_des_des__miser_des_fleches
         name: Miser des flèches
         image: Miser_des_fleches.gif
-        retro_id: 3132
+        retro_id: 3173
         retro_id_source: guess
         consumes:
           fleches: 100
@@ -5995,7 +6710,7 @@ rooms:
       - id: salle_des_des__miser_de_la_viande
         name: Miser de la viande
         image: Miser_de_la_viande.gif
-        retro_id: 3133
+        retro_id: 3174
         retro_id_source: guess
         consumes:
           viande: 100
@@ -6026,7 +6741,7 @@ rooms:
       - id: salle_des_des__miser_des_boite_d_allumettes
         name: Miser des Boîte d'allumettes
         image: Miser_des_boites_d'allumettes.gif
-        retro_id: 3134
+        retro_id: 3175
         retro_id_source: guess
         consumes:
           boite_d_allumettes: 20
@@ -6069,7 +6784,7 @@ rooms:
       - id: salle_des_des__miser_des_bouteilles_de_the_glace
         name: Miser des bouteilles de thé glacé
         image: Miser_des_bouteilles_de_thé_glacé.gif
-        retro_id: 3135
+        retro_id: 3176
         retro_id_source: guess
         consumes:
           bouteille_de_the_glace: 20
@@ -6096,7 +6811,7 @@ rooms:
       - id: salle_des_des__miser_des_pierres
         name: Miser des pierres
         image: Miser_des_pierres.gif
-        retro_id: 3136
+        retro_id: 3177
         retro_id_source: guess
         consumes:
           pierre: 500
@@ -6129,7 +6844,7 @@ rooms:
       - id: salle_de_l_alcove__degager_l_alcove
         name: Dégager l'alcôve
         image: Alcôve.gif
-        retro_id: 3137
+        retro_id: 3178
         retro_id_source: guess
         consumes:
           casse_noisette: 1
@@ -6224,7 +6939,7 @@ rooms:
       - id: salle_aux_bougies_lilas__faire_un_peu_d_aromatherapie
         name: Faire un peu d'aromathérapie
         image: Bougies.gif
-        retro_id: 3138
+        retro_id: 3179
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -6251,7 +6966,7 @@ rooms:
       - id: salle_aux_bougies_lilas__faire_une_sieste
         name: Faire une sieste
         image: Lit.gif
-        retro_id: 3139
+        retro_id: 3180
         retro_id_source: guess
         outcomes:
           - vitals:
@@ -6517,7 +7232,7 @@ rooms:
     actions:
       - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_a_la_fois_la_miche_de_pain_le_saucisson_et_l_opinel
         name: (Action proposée si on possède à la fois la miche de pain, le saucisson et l'opinel)
-        retro_id: 3140
+        retro_id: 3181
         retro_id_source: guess
         outcomes:
           - give:
@@ -6544,7 +7259,7 @@ rooms:
         source: wiki
       - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_la_miche_de_pain
         name: (Action proposée si on possède la miche de pain)
-        retro_id: 3141
+        retro_id: 3182
         retro_id_source: guess
         outcomes:
           - give:
@@ -6561,7 +7276,7 @@ rooms:
         source: wiki
       - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_le_saucisson
         name: (Action proposée si on possède le saucisson)
-        retro_id: 3142
+        retro_id: 3183
         retro_id_source: guess
         outcomes:
           - give:
@@ -6579,7 +7294,7 @@ rooms:
         source: wiki
       - id: salle_de_roger_et_ginette__action_proposee_si_on_possede_l_opinel
         name: (Action proposée si on possède l'opinel)
-        retro_id: 3143
+        retro_id: 3184
         retro_id_source: guess
         outcomes:
           - give:
@@ -6599,7 +7314,7 @@ rooms:
       - id: salle_des_graines__jeter_2_graines_de_guarana_dans_une_flaque_de_boue_bleue
         name: Jeter 2 graines de guarana dans une flaque de boue bleue
         image: Jeter_2_graines_de_guarana_dans_une_flaque_de_boue_bleue.gif
-        retro_id: 3144
+        retro_id: 3185
         retro_id_source: guess
         consumes:
           graines_de_guarana: 2
@@ -6614,7 +7329,7 @@ rooms:
       - id: salle_des_graines__jeter_2_graines_de_guarana_dans_une_flaque_de_boue_rouge
         name: Jeter 2 graines de guarana dans une flaque de boue rouge
         image: Jeter_2_graines_de_guarana_dans_une_flaque_de_boue_rouge.gif
-        retro_id: 3145
+        retro_id: 3186
         retro_id_source: guess
         consumes:
           graines_de_guarana: 2
@@ -6631,7 +7346,7 @@ rooms:
       - id: salle_des_graines__jeter_3_graines_de_guarana_dans_une_flaque_de_boue_jaune
         name: Jeter 3 graines de guarana dans une flaque de boue jaune
         image: Jeter_3_graines_de_guarana_dans_une_flaque_de_boue_jaune.gif
-        retro_id: 3146
+        retro_id: 3187
         retro_id_source: guess
         consumes:
           graines_de_guarana: 3

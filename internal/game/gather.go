@@ -20,10 +20,10 @@ var gatherAptitudes = []struct {
 	scout     bool // per point is cfg.GatherScoutPerPoint, else cfg.GatherMasteryPerPoint
 }{
 	{"scout", []string{"bois", "feuille", "pierre"}, true},
-	{"maitrise_de_la_terre", []string{"fruits_et_legumes", "os"}, false},
+	{"maitrise_de_la_terre", []string{"fruits_et_legumes", "os", "argile", "algues_gluantes"}, false},
 	{"maitrise_de_l_eau", []string{"coquillage"}, false},
 	// « donne des bonus aux actions des compétences maîtrise du feu, maîtrise de la terre et maîtrise de l'eau »
-	{"maitrise_de_la_nature", []string{"fruits_et_legumes", "os", "coquillage"}, false},
+	{"maitrise_de_la_nature", []string{"fruits_et_legumes", "os", "coquillage", "argile", "algues_gluantes"}, false},
 }
 
 // highAptitudes maps an action id prefix to the aptitude that scales its high quantity.

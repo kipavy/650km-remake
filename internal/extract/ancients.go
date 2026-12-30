@@ -24,7 +24,7 @@ var ancientGuess = map[string]struct {
 	combat                            bool
 }{
 	"shaolan": {allies: []string{"mokona", "karaho"}, enemies: []string{"inaho", "melanah"},
-		gather: []string{"bois", "feuille", "pierre"}, offering: []string{"bois", "feuille", "fruits_et_legumes"}},
+		gather: []string{"bois", "feuille", "pierre", "argile", "algues_gluantes"}, offering: []string{"bois", "feuille", "fruits_et_legumes"}},
 	"mokona": {allies: []string{"shaolan", "melanah"}, enemies: []string{"karaho", "inaho"},
 		gather: []string{"poisson"}, offering: []string{"viande", "poisson"}, combat: true},
 	"inaho": {allies: []string{"karaho", "melanah"}, enemies: []string{"mokona", "shaolan"},

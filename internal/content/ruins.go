@@ -111,14 +111,21 @@ type RuinAction struct {
 	// CostVitals are paid before the draw (« Donner de son sang » : -25 % de santé).
 	CostVitals map[Vital]int `yaml:"cost_vitals,omitempty"`
 	Outcomes   []RuinOutcome `yaml:"outcomes"`
-	Source     string        `yaml:"source"`
-	Room       string        `yaml:"-"`
+	// Opens is a choice inside the room: the actions In it replace the others, and the room is not done yet. Islands limits
+	// the action to the ruins of these islands (the man in black).
+	Opens   string   `yaml:"opens,omitempty"`
+	In      string   `yaml:"in,omitempty"`
+	Islands []string `yaml:"islands,omitempty"`
+	Source  string   `yaml:"source"`
+	Room    string   `yaml:"-"`
 }
 
 // RuinOutcome is one possible issue of a room action. Give and GiveMax are a quantity range (GiveMax absent: exact).
 type RuinOutcome struct {
 	Give    map[string]int `yaml:"give,omitempty"`
 	GiveMax map[string]int `yaml:"give_max,omitempty"`
+	// Lose is taken from the player, down to nothing left.
+	Lose    map[string]int `yaml:"lose,omitempty"`
 	Vitals  map[Vital]int  `yaml:"vitals,omitempty"`
 	Disease string         `yaml:"disease,omitempty"`
 	// Fight is an animal id, or "*" for an animal of the ruine terrain.
@@ -325,29 +332,41 @@ func (v *validator) ruinAction(file string, a RuinAction) {
 	if len(a.Outcomes) == 0 {
 		v.add(file, a.ID, "no outcome")
 	}
-	for _, o := range a.Outcomes {
-		v.source(file, a.ID, o.Source)
-		for id := range o.Give {
-			v.thing(file, a.ID, id)
+	for _, is := range a.Islands {
+		if _, ok := v.c.Islands[is]; !ok {
+			v.add(file, a.ID, "unknown island %q", is)
 		}
-		for id, hi := range o.GiveMax {
-			if lo, ok := o.Give[id]; !ok || hi < lo {
-				v.add(file, a.ID, "give_max %s without give or below it", id)
+	}
+	v.outcomes(file, a.ID, a.Outcomes)
+}
+
+func (v *validator) outcomes(file, id string, outs []RuinOutcome) {
+	for _, o := range outs {
+		v.source(file, id, o.Source)
+		for ref := range o.Lose {
+			v.thing(file, id, ref)
+		}
+		for ref := range o.Give {
+			v.thing(file, id, ref)
+		}
+		for ref, hi := range o.GiveMax {
+			if lo, ok := o.Give[ref]; !ok || hi < lo {
+				v.add(file, id, "give_max %s without give or below it", ref)
 			}
 		}
 		for vt := range o.Vitals {
 			if !validVitals[vt] {
-				v.add(file, a.ID, "unknown vital %q", vt)
+				v.add(file, id, "unknown vital %q", vt)
 			}
 		}
 		if o.Disease != "" {
 			if _, ok := v.c.Diseases[o.Disease]; !ok {
-				v.add(file, a.ID, "unknown disease %q", o.Disease)
+				v.add(file, id, "unknown disease %q", o.Disease)
 			}
 		}
 		if o.Fight != "" && o.Fight != "*" {
 			if _, ok := v.c.Animals[o.Fight]; !ok {
-				v.add(file, a.ID, "unknown animal %q", o.Fight)
+				v.add(file, id, "unknown animal %q", o.Fight)
 			}
 		}
 	}

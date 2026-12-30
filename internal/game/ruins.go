@@ -4,6 +4,7 @@ package game
 
 import (
 	"fmt"
+	"slices"
 	"sort"
 	"strings"
 	"time"
@@ -18,6 +19,7 @@ type RuinRun struct {
 	Cell    string          // A1..I9 of the ruin plan
 	Session string          // World.RuinSession when the player entered
 	Done    map[string]bool `json:",omitempty"` // cells whose room action was done in this game
+	Choice  string          `json:",omitempty"` // the choice made in the current room (RuinAction.Opens)
 }
 
 // clone deep-copies r (nil stays nil); clone() of the state calls it.
@@ -115,6 +117,9 @@ func ruinRoomActions(s *State, c *content.Content, cfg config.Config) []content.
 	room := c.Ruins.Rooms[RuinRoom(c, cfg, run, run.Cell)]
 	var out []content.Action
 	for _, a := range room.Actions {
+		if !inChoice(room, a, run.Choice) || (len(a.Islands) > 0 && !containsString(a.Islands, run.Island)) {
+			continue
+		}
 		energy := a.Energy
 		if cell, _ := c.Ruins.Plans[run.Island].Cell(run.Cell); cell.Kind == ruinLionsKind {
 			energy = cfg.World.Ruins.LionsEnergy
@@ -123,6 +128,16 @@ func ruinRoomActions(s *State, c *content.Content, cfg config.Config) []content.
 			RetroID: a.RetroID, RetroIDSource: a.RetroIDSource, Source: a.Source})
 	}
 	return out
+}
+
+// inChoice reports whether a is offered after choice: the actions in it, and the other free choices when it was free too
+// (one category of trades after another; the riddle, paid with a bag, stands alone).
+func inChoice(room content.RuinRoom, a content.RuinAction, choice string) bool {
+	if a.In == choice || choice == "" {
+		return a.In == choice
+	}
+	return a.Opens != "" && a.Opens != choice && len(a.Consumes) == 0 &&
+		slices.ContainsFunc(room.Actions, func(o content.RuinAction) bool { return o.Opens == choice && len(o.Consumes) == 0 })
 }
 
 // ruinAvailable replaces Available while the player is in a ruin (ok true): room actions, quest steps of the room,
@@ -277,7 +292,7 @@ func moveInRuin(s *State, c *content.Content, cfg config.Config, dir string, now
 	if _, ok := plan.Cell(next); !ok {
 		return refuse("Vous ne pouvez pas aller dans cette direction.")
 	}
-	run.Cell = next
+	run.Cell, run.Choice = next, ""
 	res.Messages = append(res.Messages, "Vous avancez dans les ruines.")
 	res.Reload = true
 	questOnMove(s, c, cfg, now, res)
@@ -322,8 +337,15 @@ func doRuinRoom(s *State, c *content.Content, cfg config.Config, r RNG, act cont
 	if run.Done == nil {
 		run.Done = map[string]bool{}
 	}
-	run.Done[run.Cell] = true
 	res.Messages = append(res.Messages, act.Name+".")
+	if ra.Opens != "" {
+		run.Choice, res.Reload = ra.Opens, true
+		for _, o := range ra.Outcomes {
+			res.Messages = append(res.Messages, o.Text)
+		}
+		return nil
+	}
+	run.Done[run.Cell] = true
 	if len(ra.Outcomes) > 0 {
 		applyRuinOutcome(s, c, cfg, r, pickOutcome(ra.Outcomes, r), now, res)
 	}
@@ -373,6 +395,13 @@ func applyRuinOutcome(s *State, c *content.Content, cfg config.Config, r RNG, o 
 		res.Messages = append(res.Messages, fmt.Sprintf("Vous trouvez %d x %s.", q, Name(c, id)))
 		gave = true
 	}
+	for _, id := range sortedIDs(o.Lose) {
+		n := min(o.Lose[id], s.Inventory[id])
+		if s.Inventory[id] -= n; s.Inventory[id] <= 0 {
+			delete(s.Inventory, id)
+		}
+		res.Messages = append(res.Messages, fmt.Sprintf("%s Vous perdez %d x %s.", o.Text, n, Name(c, id)))
+	}
 	vitals := make([]string, 0, len(o.Vitals))
 	for v := range o.Vitals {
 		vitals = append(vitals, string(v))
@@ -398,7 +427,7 @@ func applyRuinOutcome(s *State, c *content.Content, cfg config.Config, r RNG, o 
 			fight(s, c, cfg, r, a, now, res)
 		}
 	}
-	if !gave && len(o.Vitals) == 0 && o.AP == 0 && o.Disease == "" && o.Fight == "" && !o.Exit {
+	if !gave && len(o.Lose) == 0 && len(o.Vitals) == 0 && o.AP == 0 && o.Disease == "" && o.Fight == "" && !o.Exit {
 		res.Messages = append(res.Messages, "Rien ne se passe.")
 	}
 	if o.Exit && s.Ruin != nil {

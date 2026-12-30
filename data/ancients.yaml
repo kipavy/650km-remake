@@ -18,6 +18,8 @@ ancients:
       - bois
       - feuille
       - pierre
+      - argile
+      - algues_gluantes
     offering:
       - bois
       - feuille

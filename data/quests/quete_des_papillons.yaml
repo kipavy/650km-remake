@@ -1,0 +1,72 @@
+id: quete_des_papillons
+name: Quête des papillons
+page: Quête des papillons
+steps:
+  - id: capturer
+    where:
+      island: mokona
+      ruin: papillons_1
+    action:
+      name: Attraper des papillons à la main
+      image: Attraper_des_papillons_à_la_main.gif
+      retro_id: 4037
+      retro_id_source: guess
+    consumes:
+      sac_a_papillons: 1
+    gives:
+      sac_a_papillons_plein: 1
+    text: Vous êtes émerveillé par cette salle ! La féérie des milliers de papillons qui virevoltent ici est tout simplement magnifique. Votre sac est à présent rempli de nombreux papillons blancs.
+    source: wiki
+  - id: instinct
+    where:
+      island: mokona
+      ruin: papillons_2
+    action:
+      name: Suivre votre instinct
+      image: Suivre_votre_instinct.gif
+      retro_id: 4038
+      retro_id_source: guess
+    consumes:
+      sac_a_papillons_plein: 1
+    gives:
+      lettre_a_sur_un_bout_de_tissu: 1
+      lettre_c_sur_un_bout_de_tissu: 1
+      lettre_e_sur_un_bout_de_tissu: 1
+      lettre_h_sur_un_bout_de_tissu: 1
+      lettre_r_sur_un_bout_de_tissu: 1
+    text: '« Purus a um, solaris Lepidoptera » : vous relâchez les papillons, qui tracent des lettres sur le mur.'
+    source: wiki
+  - id: arche
+    where:
+      island: mokona
+      ruin: homme_en_noir
+      choice: parle
+    action:
+      name: 'Dire avec une voix légère : « Euh… Arche ? »'
+      image: 82506386.gif
+      retro_id: 4039
+      retro_id_source: guess
+    consumes:
+      lettre_a_sur_un_bout_de_tissu: 1
+      lettre_c_sur_un_bout_de_tissu: 1
+      lettre_e_sur_un_bout_de_tissu: 1
+      lettre_h_sur_un_bout_de_tissu: 1
+      lettre_r_sur_un_bout_de_tissu: 1
+    outcomes:
+      - give:
+          hache_de_ceremonie: 1
+        text: 1 hache de cérémonie
+        source: wiki
+      - give:
+          gantelet_gauche_en_os: 1
+          veste_de_l_elu: 1
+        text: 1 veste de l'élu + 1 gantelet gauche en os
+        source: wiki
+      - give:
+          magnetite: 148
+          opale: 72
+        text: 72 opales + 148 magnétites
+        source: wiki
+    text: L'homme sombre écarquille les yeux. « T'es moins bête que t'en as l'air. Tiens prends ça, tu as la bonne réponse. » Il s'agit bien sûr de l'Arche de Noé !
+    source: wiki
+source: wiki

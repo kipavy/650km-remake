@@ -51,8 +51,8 @@ var ruinFixedRooms = map[string]map[string]string{
 	"papillons_2":       {"": "Salle des papillons (2)"},
 }
 
-// ruinBareRooms are invariable rooms without actions of ours: the man in black trades a catalogue we do not model, the
-// butterfly rooms belong to a temporary quest (out of scope).
+// ruinBareRooms are invariable rooms whose actions are not read in the page: those of the man in black are in
+// homme_en_noir.go, those of the butterfly rooms are the steps of the Quête des papillons.
 var ruinBareRooms = map[string]bool{
 	"Salle derrière la porte bleue : l'homme en noir": true,
 	"Salle des papillons (1)":                         true,
@@ -178,6 +178,9 @@ func ruinCatalogue(rooms []ruinRoom, log *Log) (map[string]any, error) {
 				log.Add("Ruines", "%s : salle sans action modélisée (%d action(s) du wiki ignorées)", heading, len(rooms[i].Actions))
 				rooms[i].Actions = nil
 			}
+			if heading == manInBlackRoom {
+				rooms[i].Actions = manInBlackActions()
+			}
 			rooms[i].Category = ""
 			rooms[i].Gate = ruinGateRooms[heading]
 			fixedRoom[i] = true
@@ -199,7 +202,7 @@ func ruinCatalogue(rooms []ruinRoom, log *Log) (map[string]any, error) {
 		seen[r.ID] = true
 		var acts []content.RuinAction
 		for _, a := range r.Actions {
-			if r.Gate {
+			if r.Gate && len(a.Requires) == 0 {
 				// Salle de la porte Bleue: « La porte s'ouvre si vous avez les deux rubis » (its bullets are the quest).
 				a.Requires = map[string]int{"rubis": 2}
 				a.Outcomes = []content.RuinOutcome{{Text: "La porte s'ouvre.", Source: "wiki"}}

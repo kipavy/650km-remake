@@ -54,6 +54,7 @@ steps:
       algues_gluantes: 15
     repeat_until:
       algues_gluantes: 150
+    gather: true
     source: guess
   - id: radeau_creux
     where:

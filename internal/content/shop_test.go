@@ -82,8 +82,8 @@ func TestRealShop(t *testing.T) {
 	if _, ok := byID["journal_des_anciens"]; ok {
 		t.Fatal("journal des anciens must not be sold")
 	}
-	if len(c.Shop) != 23 {
-		t.Fatalf("want 23 entries, got %d", len(c.Shop))
+	if len(c.Shop) != 24 {
+		t.Fatalf("want 24 entries, got %d", len(c.Shop))
 	}
 	if p := byID["pet_de_lapin"]; p.Price != 200 || p.Items["pet_de_lapin"] != 5 || p.Section != "Pets de lapin" {
 		t.Fatalf("pets: %+v", p)
