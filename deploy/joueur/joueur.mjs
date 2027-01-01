@@ -49,6 +49,26 @@ async function gamePage(browser) {
 // Everything the page shows that matters, read in the page.
 const READ = () => {
   const txt = (s) => (document.querySelector(s)?.innerText || '').replace(/\s+/g, ' ').trim();
+  const neuf = document.getElementById('npi-jouer');
+  if (neuf) { // interface « 2027 » (2026-12-31); same fields as below, gauges on the old scale of 160 px
+    const one = (e, s) => (e.querySelector(s)?.textContent || '').replace(/\s+/g, ' ').trim();
+    const DIR = { 'Nord-Ouest': 'd36', Nord: 'd37', 'Nord-Est': 'd38', Est: 'd39', Ouest: 'd40', 'Sud-Ouest': 'd41', Sud: 'd42', 'Sud-Est': 'd43' };
+    const IDS = ['icone-sante', 'icone-faim', 'icone-hygiene', 'icone-soif'];
+    const lieu = neuf.querySelector('.lieu'), petit = one(neuf, '.lieu small');
+    return {
+      url: location.pathname,
+      energie: (one(neuf, '.jg.en b').match(/\d+\s*%/) || [''])[0],
+      position: `${one(neuf, '.lieu').replace(petit, '').trim()} (${(petit.match(/case (\S+)/) || [])[1] || '?'})`,
+      joueur: one(neuf, '.qui .nom') + ' ' + one(neuf, '.qui .sous'),
+      jauges: [...neuf.querySelectorAll('.jg:not(.en)')].map((g, i) => ({ id: IDS[i], txt: one(g, '.l span').replace(/soigner$/, ''), w: `5/${(parseFloat(g.querySelector('.rp')?.style.width || '0') * 1.6).toFixed(1)}/5` })),
+      actions: [...neuf.querySelectorAll('#j-actions .act')].map((a) => ({ id: a.dataset.id, nom: a.title })),
+      deplacements: [...neuf.querySelectorAll('#j-vois [data-act]')].map((c) => DIR[c.title.split(' : ')[0]]).filter(Boolean),
+      objectifs: { titre: (neuf.querySelector('.bas .t')?.textContent.match(/Objectifs du (niveau \d+)/) || [])[1] || '', items: [...neuf.querySelectorAll('#objectifs .o1')].map((o) => o.innerText.replace(/\s+/g, ' ').trim()) },
+      resultat: neuf.querySelector('#j-res:not(.vide)')?.innerText.replace(/\s+/g, ' ').trim() || '',
+      maladie: one(neuf, '.malade'),
+      interface: 2027,
+    };
+  }
   return {
     url: location.pathname,
     energie: txt('#energie'),
@@ -84,12 +104,18 @@ async function snapshot(page, st, tag) {
 async function doStep(page, step) {
   if (step.act) {
     const ok = await page.evaluate((nom) => {
+      const n = [...document.querySelectorAll('#j-actions .act')].find((x) => x.title === nom);
+      if (n) { n.click(); return true; }
       const a = [...document.querySelectorAll('#actions-disponibles a[id], #actions a[id]')].find((x) => (x.querySelector('img')?.alt || x.title) === nom);
       if (!a) return false; (a.querySelector('img') || a).click(); return true;
     }, step.act);
     if (!ok) return { skipped: `action absente: ${step.act}` };
   } else if (step.move) {
-    const ok = await page.evaluate((id) => { const a = document.getElementById(id); if (!a) return false; a.click(); return true; }, step.move);
+    const ok = await page.evaluate((id) => {
+      const nom = { d36: 'Nord-Ouest', d37: 'Nord', d38: 'Nord-Est', d39: 'Est', d40: 'Ouest', d41: 'Sud-Ouest', d42: 'Sud', d43: 'Sud-Est' }[id];
+      const n = [...document.querySelectorAll('#j-vois [data-act]')].find((c) => c.title.split(' : ')[0] === nom);
+      if (n) { n.click(); return true; }
+      const a = document.getElementById(id); if (!a) return false; a.click(); return true; }, step.move);
     if (!ok) return { skipped: `déplacement absent: ${step.move}` };
   } else if (step.eat) {
     const ok = await page.evaluate((eat) => {
@@ -107,6 +133,13 @@ async function doStep(page, step) {
     await page.goto(new URL(step.craft.page, BASE).href, { waitUntil: 'domcontentloaded', timeout: 60000 });
     await sleep(2500);
     const ok = await page.evaluate((c) => {
+      const neuf = document.getElementById('f-form'); // interface « 2027 »: one form, the recipes are in FAB
+      if (neuf) {
+        const r = (typeof FAB === 'object' ? FAB.recettes : []).find((x) => (c.id ? String(x.id) === String(c.id) : x.nom === c.name));
+        if (!r || (r.ing || []).some((i) => i.stock < i.n * (c.quantite || 1))) return false;
+        neuf.fabricable.value = r.id; neuf.quantite.value = c.quantite || 1;
+        setTimeout(() => neuf.submit(), 100); return true;
+      }
       // c.id: the fabricable id; c.name: the alt of the product image (its form is in the same .fabrication-element-gauche)
       const h = c.id ? document.querySelector(`form[action*="fabriquer_objet"] input[name="fabricable"][value="${c.id}"]`)
         : [...document.querySelectorAll('form[action*="fabriquer_objet"] input[name="fabricable"]')]
@@ -150,6 +183,17 @@ async function doStep(page, step) {
     return { ...st, resultat: fin };
   }
   return page.evaluate(READ);
+}
+
+// {"to": "C-5"}: the arrow that brings the player closer to that cell, '' when there (or no arrow helps).
+function towards(st, to) {
+  const cell = (t) => { const m = String(t).match(/([A-Z])-?(\d+)/); return m && [m[1].charCodeAt(0), +m[2]]; };
+  const a = cell((st.position || '').match(/\(([A-Z]-\d+)\)/)?.[1]), b = cell(to);
+  if (!a || !b) return '';
+  const DIR = { d36: [-1, -1], d37: [-1, 0], d38: [-1, 1], d40: [0, -1], d39: [0, 1], d41: [1, -1], d42: [1, 0], d43: [1, 1] };
+  const dist = (r, c) => Math.max(Math.abs(b[0] - r), Math.abs(b[1] - c)) + 0.01 * (Math.abs(b[0] - r) + Math.abs(b[1] - c));
+  const best = (st.deplacements || []).filter((d) => DIR[d]).map((d) => [dist(a[0] + DIR[d][0], a[1] + DIR[d][1]), d]).sort((x, y) => x[0] - y[0])[0];
+  return best && best[0] < dist(a[0], a[1]) ? best[1] : '';
 }
 
 async function crawl(page) {
@@ -222,7 +266,12 @@ async function cycle(page) {
     }
     if (!(pct(st.energie) > plan.minEnergy)) break;
     if (prog.index >= plan.steps.length) { if (plan.repeat) prog.index = 0; else break; }
-    const step = plan.steps[prog.index];
+    let step = plan.steps[prog.index];
+    if (step.to) {
+      const d = towards(st, step.to);
+      if (!d) { prog.index++; prog.rep = 0; writeJSON(`${D}/progress.json`, prog); continue; }
+      step = { move: d, times: 99, optional: true, vers: step.to }; // until towards() says we are there
+    }
     const before = st.energie;
     const after = await doStep(page, step);
     // step.times: repeat this step N times before moving on; step.optional: a skip never stops the cycle.
