@@ -8,7 +8,7 @@
         return texte('/jeu/jouer.html').then(function (t) {
             var d = new DOMParser().parseFromString(t, 'text/html');
             if (!d.getElementById('m-etat')) { location.href = '/jeu/jouer.html'; return; } // coma, ruines, session finie
-            ['m-etat', 'm-suite', 'm-jauges', 'm-banniere'].forEach(function (i) { var a = document.getElementById(i), n = d.getElementById(i); if (a && n) a.innerHTML = n.innerHTML; });
+            ['m-etat', 'm-faire', 'm-plan', 'm-suite', 'm-jauges', 'm-banniere'].forEach(function (i) { var a = document.getElementById(i), n = d.getElementById(i); if (a && n) a.innerHTML = n.innerHTML; });
             d.querySelectorAll('#m-resultat .m-ligne').forEach(function (l) { ajouter(l.textContent); }); // le journal n'est donné qu'une fois
         });
     }
@@ -42,6 +42,8 @@
     function ajouter(t, c) { var p = document.createElement('p'); p.textContent = t.trim(); if (c) p.className = c; R.appendChild(p); }
     document.addEventListener('click', function (e) {
         var b = e.target.closest('[data-act]'); if (b) { agir(b.getAttribute('data-act')); return; }
+        var s = e.target.closest('[data-pas]');
+        if (s) { var i = s.parentNode.querySelector('input'); i.value = Math.max(0, Math.min(+i.getAttribute('data-stock'), +i.value + +s.getAttribute('data-pas'))) || ''; e.preventDefault(); return; }
         if (e.target.id === 'm-conseil') conseiller();
     });
     /* repas conseillé : les fruits pour la soif, puis le poisson pour la santé et le reste de la faim */

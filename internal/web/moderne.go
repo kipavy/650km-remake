@@ -105,8 +105,9 @@ type aroundCell struct {
 }
 
 type wornView struct {
-	Label string
-	View  *slotView
+	Slot, Label string
+	Shape       string // silhouette of an empty box, images/equipement/<shape>_grand.gif
+	View        *slotView
 }
 
 type teaView struct {
@@ -148,7 +149,7 @@ func (s *server) modernJeu(st *game.State) modernJeu {
 		m.Around = append(m.Around, c)
 	}
 	for _, slot := range wornOrder {
-		w := wornView{Label: slotLabels[slot]}
+		w := wornView{Slot: slot, Label: slotLabels[slot], Shape: retroEquipSlots[slot]}
 		if id := st.Equipped[slot]; id != "" {
 			v := s.equippedView(st, slot, id)
 			w.View = &v
@@ -300,9 +301,17 @@ type modernBooksData struct {
 
 var bookNumber = regexp.MustCompile(`^(.*\S)\s+(\d+)$`)
 
+var bookSeries = regexp.MustCompile(`^(?:Livre|Manuel) (?:de |du |d')`)
+
+// shelfName is « Chasse » for « Livre de chasse ».
+func shelfName(series string) string {
+	r := []rune(bookSeries.ReplaceAllString(series, ""))
+	return strings.ToUpper(string(r[:1])) + string(r[1:])
+}
+
 // modernBooks is the library: one shelf per series of books, the books alone together on the last one.
 func (s *server) modernBooks(b pageBase, st *game.State) modernBooksData {
-	const alone = "Ouvrages uniques"
+	const alone = "Autres"
 	d := modernBooksData{pageBase: b}
 	shelves := map[string]*shelfView{}
 	for id, it := range s.content.Items {
@@ -317,7 +326,7 @@ func (s *server) modernBooks(b pageBase, st *game.State) modernBooksData {
 		}
 		sh := shelves[series]
 		if sh == nil {
-			sh = &shelfView{Name: series}
+			sh = &shelfView{Name: shelfName(series)}
 			shelves[series] = sh
 		}
 		sh.Books = append(sh.Books, bk)

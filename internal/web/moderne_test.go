@@ -26,7 +26,7 @@ func TestModernInterface(t *testing.T) {
 		}
 	}
 	body := e.get(t, c, "/jeu/jouer.html")
-	for _, want := range []string{"Ma case", "Que faire ici ?", "Dernière action", "Se nourrir", `name="_csrf"`, `data-act="37"`} {
+	for _, want := range []string{"m-voisins", "Que faire ici ?", "Dernière action", "Se nourrir", `name="_csrf"`, `data-act="37"`} {
 		if !strings.Contains(body, want) {
 			t.Errorf("jouer lacks %q", want)
 		}

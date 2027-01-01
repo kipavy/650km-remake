@@ -3,6 +3,12 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.19.1
+
+- **Interface moderne redessinée** : la première version avait perdu l'allure du jeu. Retour des bambous, de l'horloge, de la mini-carte, des icônes
+  et des silhouettes d'équipement ; même disposition que l'interface 2027 du rétro, avec notre propre code et sans ses encarts.
+- Fabrication : tri par nom ou par quantité possible, ingrédients en étiquettes. Bibliothèque : un meuble en bois. Repas : boutons − et +.
+
 ## v1.19.0
 
 - **Interface moderne, au choix** dans les Options ; celle de 2009 reste par défaut. L'idée vient de la nouvelle interface du rétro officiel, le

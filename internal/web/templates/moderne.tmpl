@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="/media/7/css/carte/carte.css?v=2" />
     <link rel="stylesheet" href="/media/7/css/equipement/equipement.css?v=1" />
     <link rel="stylesheet" href="/media/7/css/remake.css?v=2" />
-    <link rel="stylesheet" href="/media/7/css/moderne.css?v=1" />
+    <link rel="stylesheet" href="/media/7/css/moderne.css?v=2" />
     <script src="/javascript/infobulle.js"></script>
     <script src="/javascript/mootools.js"></script>
     {{if .Monde.B.InRuin}}<script src="/javascript/ajax.js?v=3"></script>{{end}}
@@ -29,35 +29,53 @@
 <div id="bulle"></div><div id="bulle-image"></div>
 <header class="m-barre">
     <button type="button" class="m-menu-bouton" id="m-ouvrir" aria-controls="m-nav" aria-expanded="false">☰<span class="m-sr"> Menu</span></button>
-    <a class="m-marque" href="/jeu/jouer.html">650km</a>
     <div class="m-jauges" id="m-jauges">{{with .Player}}{{range .Gauges}}<span class="m-mini m-{{.Level}}" title="{{.Name}} : {{.Value}} %"><em aria-hidden="true">{{.Icon}}</em><b>{{.Value}}</b><u style="width:{{.Value}}%"></u></span>{{end}}{{end}}</div>
-    <span class="m-heure">{{printf "%02d:%02d" .Heure .Mn}}</span>
-    <nav class="m-haut"><a href="/jeu/accueil.html">News{{if .NewsNew}} <span class="r-pastille">1</span>{{end}}</a><a href="/jeu/options.html">Options</a><a href="/jeu/profil.html">Profil</a><a href="/j_acegi_logout">Quitter</a></nav>
 </header>
 <div class="m-cadre">
     <nav class="m-nav" id="m-nav" aria-label="Menu du jeu">
-        <p>L'île</p>
-        <a href="/jeu/jouer.html" data-p="jouer">Jouer</a><a href="/jeu/carte.html" data-p="carte">Carte</a><a href="/jeu/campement.html" data-p="campement">Campement</a><a href="/jeu/objectifs.html" data-p="objectifs">Objectifs</a><a href="/jeu/aptitudes.html" data-p="aptitudes">Aptitudes</a><a href="/jeu/presence.html" data-p="presence">Montagne</a>
-        <p>Mon sac</p>
-        <a href="/jeu/inventaire.html" data-p="inventaire">Ressources</a><a href="/jeu/fabrication.html" data-p="fabrication">Fabrication</a><a href="/jeu/equipement.html" data-p="equipement">Équipement</a><a href="/jeu/livres.html" data-p="livres">Bibliothèque</a><a href="/jeu/artefacts.html" data-p="artefacts">Artefacts</a><a href="/jeu/bidouilles.html" data-p="bidouilles">Bidouilles</a><a href="/jeu/outils.html" data-p="outils">Chasse et pêche</a><a href="/jeu/objets_quete.html" data-p="objets_quete">Objets de quête</a>
-        <p>Survivants</p>
-        <a href="/jeu/amis.html" data-p="amis">Amis</a><a href="/jeu/chat.html" data-p="chat">Chat{{if .ChatUnread}} <span class="r-pastille">{{.ChatUnread}}</span>{{end}}</a><a href="/jeu/messagerie.html" data-p="messagerie">Courrier du jeu</a><a href="/jeu/trocs.html" data-p="trocs">Trocs</a><a href="/jeu/parrainage.html" data-p="parrainage">Parrainage</a>
-        <p>Et aussi</p>
-        <a href="/jeu/extras.html" data-p="extras">Mini-jeux</a><a href="/jeu/boutique.html" data-p="boutique">Boutique</a><a href="/jeu/haka.html" data-p="haka">Pirogue de Haka</a><a href="/jeu/devotions.html" data-p="devotions">Dévotions</a><a href="/jeu/goodies.html" data-p="goodies">Fonds d'écran</a>
-        <div class="m-petit"><a href="/jeu/accueil.html">News{{if .NewsNew}} <span class="r-pastille">1</span>{{end}}</a><a href="/jeu/options.html" data-p="options">Options</a><a href="/jeu/profil.html" data-p="profil">Profil</a><a href="/j_acegi_logout">Déconnexion</a></div>
-        {{if .IsAdmin}}<a href="/admin/">Admin</a>{{end}}
+        <div class="m-volet m-horloge"><svg viewBox="0 0 60 60" width="62" height="62" aria-hidden="true"><circle cx="30" cy="30" r="27" fill="#fffdf6" stroke="#86a92b" stroke-width="5"/><g stroke="#6b4a2a" stroke-width="2"><path d="M30 7v5M30 48v5M7 30h5M48 30h5"/></g><g stroke="#4a3018" stroke-linecap="round"><path id="m-h" d="M30 30V18" stroke-width="3.5"/><path id="m-m" d="M30 30V12" stroke-width="2"/></g><circle cx="30" cy="30" r="2.5" fill="#d9821b"/></svg><b id="m-heure" data-h="{{.Heure}}" data-m="{{.Mn}}" data-s="{{.Sec}}">{{printf "%02d:%02d" .Heure .Mn}}</b><small id="m-date"></small></div>
+        <div class="m-volet">
+            {{if .Player}}{{if .Player.Cells}}<div id="m-plan"><ul>{{template "bloc_carte" .}}</ul></div>{{end}}{{end}}
+            <a href="/jeu/jouer.html" data-p="jouer"><img src="/wiki-img/Lisière.png" alt="" />Jouer</a>
+            <a href="/jeu/presence.html" data-p="presence"><img src="/media/7/data/presence/menu_montagne.png" alt="" />Montagne</a>
+            <a href="/jeu/amis.html" data-p="amis"><img src="/wiki-img/Survivant.png" alt="" />Amis</a>
+            <a href="/jeu/chat.html" data-p="chat"><img src="/wiki-img/Chercher_des_survivants.gif" alt="" />Chat{{if .ChatUnread}}<span class="r-pastille">{{.ChatUnread}}</span>{{end}}</a>
+            <a href="/jeu/messagerie.html" data-p="messagerie"><img src="/wiki-img/Message_de_Rackham.gif" alt="" />Messagerie</a>
+            <a href="/jeu/trocs.html" data-p="trocs"><img src="/wiki-img/Faire_un_cadeau.gif" alt="" />Trocs</a>
+            <a href="/jeu/boutique.html" data-p="boutique" class="m-orange-lien"><img src="/wiki-img/Cageot_chez_haka.gif" alt="" />Boutique</a>
+            <a href="/jeu/haka.html" data-p="haka"><img src="/wiki-img/Pirogue_de_Haka.png" alt="" />Haka</a>
+            <a href="/jeu/extras.html" data-p="extras"><img src="/wiki-img/Tire_au_lapin_V2.gif" alt="" />Mini-jeux</a>
+            <a href="/jeu/devotions.html" data-p="devotions"><img src="/wiki-img/Statue_grecque.gif" alt="" />Dévotions</a>
+            <a href="/jeu/goodies.html" data-p="goodies"><img src="/wiki-img/Case_plage.png" alt="" />Fond d'écran</a>
+            <a href="/jeu/parrainage.html" data-p="parrainage"><img src="/wiki-img/Survivant_cabane.png" alt="" />Parrainage</a>
+            {{if .IsAdmin}}<a href="/admin/">Admin</a>{{end}}
+            <div class="m-petit"><a href="/jeu/accueil.html">News{{if .NewsNew}}<span class="r-pastille">1</span>{{end}}</a><a href="/jeu/options.html" data-p="options">Options</a><a href="/jeu/profil.html" data-p="profil">Profil</a><a href="/j_acegi_logout">Déconnexion</a></div>
+        </div>
     </nav>
-    <main class="m-page">
-        {{if and .Player .Player.Banner}}<div class="m-banniere" id="m-banniere"><img src="{{.Player.Banner}}" alt="{{.Player.Terrain}}" /></div>{{end}}
-        {{template "page" .}}
-        <footer class="m-pied"><a href="/public/reglement.html">Conditions d'utilisation</a> · <a href="/public/confidentialite.html">Confidentialité</a> · <a href="/jeu/options.html">Revenir à l'interface d'origine</a></footer>
-    </main>
+    <div class="m-corps-page">
+        <nav class="m-haut" aria-label="Compte"><a href="/jeu/accueil.html">News{{if .NewsNew}}<span class="r-pastille">1</span>{{end}}</a><a href="https://650km.fandom.com/wiki/Accueil" target="_blank" rel="noopener">Aide</a><a href="/jeu/options.html">Options</a><a href="/jeu/profil.html">Profil</a><a href="/j_acegi_logout">Déconnexion</a></nav>
+        <main class="m-page">
+            {{if and .Player .Player.Banner}}<div class="m-banniere" id="m-banniere"><img src="{{.Player.Banner}}" alt="{{.Player.Terrain}}" /></div>{{end}}
+            <nav class="m-icones" aria-label="Mes affaires"><a href="/jeu/objectifs.html" data-p="objectifs" style="--i:0" title="Objectifs"><i></i><span class="m-sr">Objectifs</span></a><a href="/jeu/campement.html" data-p="campement" style="--i:1" title="Campement"><i></i><span class="m-sr">Campement</span></a><a href="/jeu/aptitudes.html" data-p="aptitudes" style="--i:2" title="Aptitudes"><i></i><span class="m-sr">Aptitudes</span></a><a href="/jeu/inventaire.html" data-p="inventaire" style="--i:3" title="Ressources"><i></i><span class="m-sr">Ressources</span></a><a href="/jeu/artefacts.html" data-p="artefacts" style="--i:4" title="Artefacts"><i></i><span class="m-sr">Artefacts</span></a><a href="/jeu/livres.html" data-p="livres" style="--i:5" title="Livres"><i></i><span class="m-sr">Livres</span></a><a href="/jeu/equipement.html" data-p="equipement" style="--i:6" title="Équipement"><i></i><span class="m-sr">Équipement</span></a><a href="/jeu/bidouilles.html" data-p="bidouilles" style="--i:7" title="Bidouilles"><i></i><span class="m-sr">Bidouilles</span></a><a href="/jeu/outils.html" data-p="outils" style="--i:8" title="Chasse et pêche"><i></i><span class="m-sr">Chasse et pêche</span></a><a href="/jeu/objets_quete.html" data-p="objets_quete" style="--i:9" title="Objets de quête"><i></i><span class="m-sr">Objets de quête</span></a><a href="/jeu/fabrication.html" data-p="fabrication" style="--i:10" title="Fabrication"><i></i><span class="m-sr">Fabrication</span></a></nav>
+            {{template "page" .}}
+            <footer class="m-pied"><a href="/public/reglement.html">Conditions d'utilisation</a> - <a href="/public/confidentialite.html">Confidentialité</a> - <a href="/jeu/options.html">Changer d'interface</a></footer>
+        </main>
+    </div>
 </div>
-<nav class="m-pouce" aria-label="Raccourcis"><a href="/jeu/jouer.html" data-p="jouer">Jouer</a><a href="/jeu/inventaire.html" data-p="inventaire">Sac</a><a href="/jeu/fabrication.html" data-p="fabrication">Fabriquer</a><a href="/jeu/campement.html" data-p="campement">Camp</a><a href="/jeu/chat.html" data-p="chat">Chat{{if .ChatUnread}} <span class="r-pastille">{{.ChatUnread}}</span>{{end}}</a></nav>
+<nav class="m-pouce" aria-label="Raccourcis"><a href="/jeu/jouer.html" data-p="jouer">Jouer</a><a href="/jeu/inventaire.html" data-p="inventaire">Sac</a><a href="/jeu/fabrication.html" data-p="fabrication">Fabriquer</a><a href="/jeu/campement.html" data-p="campement">Camp</a><a href="/jeu/chat.html" data-p="chat">Chat{{if .ChatUnread}}<span class="r-pastille">{{.ChatUnread}}</span>{{end}}</a></nav>
 <script>
 (function () {
     var p = (location.pathname.match(/\/jeu\/([a-z_]+)\.html/) || [])[1], n = document.getElementById('m-nav'), b = document.getElementById('m-ouvrir');
-    document.querySelectorAll('[data-p="' + p + '"]').forEach(function (a) { a.className = 'm-ici'; a.setAttribute('aria-current', 'page'); });
+    document.querySelectorAll('[data-p="' + p + '"]').forEach(function (a) { a.classList.add('m-ici'); a.setAttribute('aria-current', 'page'); });
+    var he = document.getElementById('m-heure'), t0 = Date.now(), s0 = he.dataset.h * 3600 + he.dataset.m * 60 + +he.dataset.s;
+    function heure() {
+        var t = Math.floor(s0 + (Date.now() - t0) / 1000) % 86400, h = Math.floor(t / 3600), m = Math.floor(t / 60) % 60;
+        he.textContent = (h < 10 ? '0' : '') + h + ':' + (m < 10 ? '0' : '') + m;
+        document.getElementById('m-h').setAttribute('transform', 'rotate(' + (h % 12 * 30 + m / 2) + ' 30 30)'); document.getElementById('m-m').setAttribute('transform', 'rotate(' + m * 6 + ' 30 30)');
+    }
+    document.getElementById('m-date').textContent = new Date().toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+    heure(); setInterval(heure, 5000);
+    var ic = document.querySelector('.m-icones .m-ici'); if (ic) ic.parentNode.scrollLeft = ic.offsetLeft - 120;
     fetch('/jeu/presence.html?action=etat', { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (r) {
         if (r && r.aRecuperer) { var s = document.createElement('span'); s.className = 'r-pastille'; s.textContent = '!'; s.title = 'Votre case du jour vous attend'; document.querySelector('[data-p="presence"]').appendChild(s); }
     }).catch(function () {});

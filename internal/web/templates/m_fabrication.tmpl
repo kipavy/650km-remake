@@ -1,33 +1,40 @@
 {{/* Fabrication de l'interface moderne : toutes les recettes connues sur une page. Recherche, filtres et favoris sont dans le navigateur. */}}
 {{define "page"}}
 <div class="m-fab" id="m-fab" data-cat="{{.Cat}}">
-    <h1>Fabrication <small><b>{{.Known}}</b> recettes connues, <b>{{.Ready}}</b> à faire maintenant</small></h1>
+    <header class="m-bandeau"><div><h1>Fabrication</h1><small>Tout ce que vous savez fabriquer, sur une seule page.</small></div><span><b>{{.Known}}</b>recettes connues</span><span><b>{{.Ready}}</b>fabricables maintenant</span></header>
     {{with .Flash}}<div class="m-message"><p class="{{if .Error}}m-erreur{{else}}m-bravo{{end}}">{{range .Messages}}{{.}} {{end}}</p></div>{{end}}
+    <div class="m-onglets" role="group" aria-label="Catégories"><button type="button" data-c="">Tout</button><button type="button" data-c="fav">★ Favoris</button>{{range .Menu}}<button type="button" data-c="{{.ID}}">{{.Label}}</button>{{end}}</div>
     <div class="m-filtres">
-        <input type="search" id="m-cherche" placeholder="Chercher un objet ou un ingrédient" aria-label="Chercher un objet ou un ingrédient" />
-        <label><input type="checkbox" id="m-pret" /> Fabricable maintenant</label>
-        <div class="m-onglets" role="group" aria-label="Catégories"><button type="button" data-c="">Tout</button><button type="button" data-c="fav">★ Favoris</button>{{range .Menu}}<button type="button" data-c="{{.ID}}">{{.Label}}</button>{{end}}</div>
+        <input type="search" id="m-cherche" placeholder="Chercher une recette ou un ingrédient" aria-label="Chercher une recette ou un ingrédient" />
+        <label><input type="checkbox" id="m-pret" /> Seulement ce que je peux fabriquer</label>
+        <span class="m-tri">Trier par <button type="button" data-tri="">catégorie</button> <button type="button" data-tri="nom">nom</button> <button type="button" data-tri="max">quantité possible</button></span>
     </div>
-    <p class="m-sous m-aide">En rouge, ce qui vous manque. Le jeu fabrique lui-même les pièces intermédiaires si vos ressources le permettent.</p>
+    <div id="m-liste">
     {{range .Sections}}<section class="m-section"><h2>{{.Short}}</h2>
-        {{range .Recipes}}<article class="m-recette{{if .Max}} m-prete{{end}}" data-id="{{.ID}}" data-c="{{.Cat}}" data-t="{{.Name}}{{range .Ingredients}} {{.Name}}{{end}}">
-            <img src="{{.Image}}" alt="" />
-            <div><h3>{{.Name}} <small>{{.Stock}} en stock{{if gt .Lot 1}} · par {{.Lot}}{{end}}</small></h3>
-                <p>{{range .Ingredients}}<span class="m-ing{{if lt .Have .Need}} m-manque{{end}}"><img src="{{.Image}}" alt="" />{{.Need}} {{.Name}} <small>({{.Have}})</small></span>{{end}}</p></div>
-            <form method="post" action="/jeu/fabriquer_objet.html"><button type="button" class="m-etoile" aria-pressed="false" title="Favori">★</button><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="fabricable" value="{{.ID}}" />
-                <input type="number" name="quantite" min="1" value="1" inputmode="numeric" aria-label="Quantité" />{{if gt .Max 1}}<button type="button" class="m-second" data-max="{{.Max}}">max {{.Max}}</button>{{end}}<button type="submit" class="r-bouton">Fabriquer</button></form>
+        {{range .Recipes}}<article class="m-recette{{if .Max}} m-prete{{end}}" data-id="{{.ID}}" data-c="{{.Cat}}" data-max="{{.Max}}" data-t="{{.Name}}{{range .Ingredients}} {{.Name}}{{end}}">
+            <form method="post" action="/jeu/fabriquer_objet.html"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="fabricable" value="{{.ID}}" />
+                <span class="m-vignette"><img src="{{.Image}}" alt="" /><em title="{{.Stock}} en stock">{{.Stock}}</em></span>
+                <span class="m-pas"><button type="button" data-pas="-1" aria-label="Moins">−</button><input type="number" name="quantite" min="1" value="1" inputmode="numeric" aria-label="Quantité" /><button type="button" data-pas="1" aria-label="Plus">+</button></span>
+                <button type="submit" class="r-bouton">Fabriquer</button></form>
+            <div><h3>{{.Name}}{{if gt .Lot 1}} <small>par {{.Lot}}</small>{{end}}</h3>
+                <p>{{range .Ingredients}}<span class="m-ing{{if lt .Have .Need}} m-manque{{end}}"><img src="{{.Image}}" alt="" /><b>{{.Need}}</b> {{.Name}} <small>({{.Have}})</small></span>{{end}}</p>
+                {{if .Max}}{{if gt .Max 1}}<button type="button" class="m-max" data-max="{{.Max}}">jusqu'à {{.Max}} avec votre stock</button>{{end}}{{else}}<small class="m-avis">Il manque des ingrédients : le jeu essaiera de fabriquer les intermédiaires.</small>{{end}}</div>
+            <button type="button" class="m-etoile" aria-pressed="false">★ <span>favori</span></button>
         </article>{{end}}
     </section>{{else}}<p class="m-carte">Vous ne connaissez encore aucune recette : cherchez des livres en explorant l'île.</p>{{end}}
+    </div>
     <p class="m-carte" id="m-rien" hidden>Aucune recette ne correspond.</p>
 </div>
 <script>
 (function () {
-    var R = document.getElementById('m-fab'), q = document.getElementById('m-cherche'), p = document.getElementById('m-pret'), cle = 'km650-fab', fav = [], c = '';
+    var R = document.getElementById('m-fab'), q = document.getElementById('m-cherche'), p = document.getElementById('m-pret'), cle = 'km650-fab', fav = [], c = '', tri = '', L = document.getElementById('m-liste');
     function lire(s, k) { try { return JSON.parse(s.getItem(k)); } catch (e) { return null; } }
     function ecrire(s, k, v) { try { s.setItem(k, JSON.stringify(v)); } catch (e) {} }
     function simple(t) { return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe'); }
     fav = lire(localStorage, cle + '-favoris') || [];
-    var vu = lire(sessionStorage, cle); c = vu ? vu.c : (R.getAttribute('data-cat') || ''); if (vu) { q.value = vu.q; p.checked = vu.p; }
+    var vu = lire(sessionStorage, cle); c = vu ? vu.c : (R.getAttribute('data-cat') || ''); if (vu) { q.value = vu.q; p.checked = vu.p; tri = vu.t || ''; }
+    var toutes = Array.prototype.slice.call(R.querySelectorAll('.m-recette'));
+    R.querySelectorAll('.m-onglets button').forEach(function (b) { var k = b.getAttribute('data-c'); if (k !== 'fav') { var n = document.createElement('small'); n.textContent = ' ' + toutes.filter(function (a) { return !k || a.getAttribute('data-c') === k; }).length; b.appendChild(n); } });
     function trier() {
         var mots = simple(q.value).split(/\s+/), n = 0;
         R.querySelectorAll('.m-section').forEach(function (s) {
@@ -41,13 +48,18 @@
         });
         document.getElementById('m-rien').hidden = !!n || !R.querySelector('.m-recette');
         R.querySelectorAll('.m-onglets button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-c') === c); });
-        ecrire(sessionStorage, cle, { c: c, q: q.value, p: p.checked });
+        ecrire(sessionStorage, cle, { c: c, q: q.value, p: p.checked, t: tri });
+        L.className = tri ? 'm-plat' : '';
+        toutes.slice().sort(function (a, b) { return (tri === 'max' ? b.getAttribute('data-max') - a.getAttribute('data-max') : 0) || a.getAttribute('data-t').localeCompare(b.getAttribute('data-t'), 'fr'); }).forEach(function (a, i) { a.style.order = i; });
+        R.querySelectorAll('[data-tri]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-tri') === tri); });
     }
     q.addEventListener('input', trier); p.addEventListener('change', trier);
     R.addEventListener('click', function (e) {
         var b = e.target.closest('button'); if (!b) return;
         if (b.hasAttribute('data-c')) { c = b.getAttribute('data-c'); trier(); }
-        if (b.hasAttribute('data-max')) b.form.quantite.value = b.getAttribute('data-max');
+        if (b.hasAttribute('data-max')) b.closest('article').querySelector('[name=quantite]').value = b.getAttribute('data-max');
+        if (b.hasAttribute('data-tri')) { tri = b.getAttribute('data-tri'); trier(); }
+        if (b.hasAttribute('data-pas')) { var i0 = b.parentNode.querySelector('input'); i0.value = Math.max(1, +i0.value + +b.getAttribute('data-pas')); }
         if (b.className === 'm-etoile') { var id = b.closest('article').getAttribute('data-id'), i = fav.indexOf(id); if (i < 0) fav.push(id); else fav.splice(i, 1); ecrire(localStorage, cle + '-favoris', fav); trier(); }
     });
     trier();
