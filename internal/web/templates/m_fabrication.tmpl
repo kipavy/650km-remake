@@ -3,7 +3,8 @@
 <div class="m-fab" id="m-fab" data-cat="{{.Cat}}">
     <header class="m-bandeau"><div><h1>Fabrication</h1><small>Tout ce que vous savez fabriquer, sur une seule page.</small></div><span><b>{{.Known}}</b>recettes connues</span><span><b>{{.Ready}}</b>fabricables maintenant</span></header>
     {{with .Flash}}<div class="m-message"><p class="{{if .Error}}m-erreur{{else}}m-bravo{{end}}">{{range .Messages}}{{.}} {{end}}</p></div>{{end}}
-    <div class="m-onglets" role="group" aria-label="Catégories"><button type="button" data-c="">Tout</button><button type="button" data-c="fav">★ Favoris</button>{{range .Menu}}<button type="button" data-c="{{.ID}}">{{.Label}}</button>{{end}}</div>
+    <details class="m-favs" id="m-favs" open><summary>⭐ Favoris <small id="m-favs-n"></small></summary><p>Cliquez sur l'étoile d'une recette pour la retrouver ici, prête à fabriquer (5 au maximum).</p></details>
+    <div class="m-onglets" role="group" aria-label="Catégories"><button type="button" data-c="">Tout</button>{{range .Menu}}<button type="button" data-c="{{.ID}}">{{.Label}}</button>{{end}}</div>
     <div class="m-filtres">
         <input type="search" id="m-cherche" placeholder="Chercher une recette ou un ingrédient" aria-label="Chercher une recette ou un ingrédient" />
         <label><input type="checkbox" id="m-pret" /> Seulement ce que je peux fabriquer</label>
@@ -34,15 +35,21 @@
     fav = lire(localStorage, cle + '-favoris') || [];
     var vu = lire(sessionStorage, cle); c = vu ? vu.c : (R.getAttribute('data-cat') || ''); if (vu) { q.value = vu.q; p.checked = vu.p; tri = vu.t || ''; }
     var toutes = Array.prototype.slice.call(R.querySelectorAll('.m-recette'));
-    R.querySelectorAll('.m-onglets button').forEach(function (b) { var k = b.getAttribute('data-c'); if (k !== 'fav') { var n = document.createElement('small'); n.textContent = ' ' + toutes.filter(function (a) { return !k || a.getAttribute('data-c') === k; }).length; b.appendChild(n); } });
+    R.querySelectorAll('.m-onglets button').forEach(function (b) { var k = b.getAttribute('data-c'); var n = document.createElement('small'); n.textContent = ' ' + toutes.filter(function (a) { return !k || a.getAttribute('data-c') === k; }).length; b.appendChild(n); });
+    toutes.forEach(function (a) { a.chezElle = a.parentNode; });
+    if (c === 'fav') c = '';
     function trier() {
         var mots = simple(q.value).split(/\s+/), n = 0;
+        fav = fav.filter(function (id) { return toutes.some(function (a) { return a.getAttribute('data-id') === id; }); });
+        var F = document.getElementById('m-favs');
+        toutes.forEach(function (a) { var aime = fav.indexOf(a.getAttribute('data-id')) >= 0; (aime ? F : a.chezElle).appendChild(a); a.hidden = false; a.querySelector('.m-etoile').setAttribute('aria-pressed', aime); });
+        F.querySelector('p').hidden = fav.length > 0; document.getElementById('m-favs-n').textContent = '(' + fav.length + ' / 5)';
         R.querySelectorAll('.m-section').forEach(function (s) {
             var ici = 0;
             s.querySelectorAll('.m-recette').forEach(function (a) {
-                var id = a.getAttribute('data-id'), aime = fav.indexOf(id) >= 0, t = simple(a.getAttribute('data-t'));
-                var ok = (!c || (c === 'fav' ? aime : a.getAttribute('data-c') === c)) && (!p.checked || a.classList.contains('m-prete')) && mots.every(function (m) { return t.indexOf(m) >= 0; });
-                a.hidden = !ok; if (ok) ici++; var e = a.querySelector('.m-etoile'); e.setAttribute('aria-pressed', aime);
+                var id = a.getAttribute('data-id'), t = simple(a.getAttribute('data-t'));
+                var ok = (!c || a.getAttribute('data-c') === c) && (!p.checked || a.classList.contains('m-prete')) && mots.every(function (m) { return t.indexOf(m) >= 0; });
+                a.hidden = !ok; if (ok) ici++;
             });
             s.hidden = !ici; n += ici;
         });
@@ -60,7 +67,7 @@
         if (b.hasAttribute('data-max')) b.closest('article').querySelector('[name=quantite]').value = b.getAttribute('data-max');
         if (b.hasAttribute('data-tri')) { tri = b.getAttribute('data-tri'); trier(); }
         if (b.hasAttribute('data-pas')) { var i0 = b.parentNode.querySelector('input'); i0.value = Math.max(1, +i0.value + +b.getAttribute('data-pas')); }
-        if (b.className === 'm-etoile') { var id = b.closest('article').getAttribute('data-id'), i = fav.indexOf(id); if (i < 0) fav.push(id); else fav.splice(i, 1); ecrire(localStorage, cle + '-favoris', fav); trier(); }
+        if (b.className === 'm-etoile' && (fav.length < 5 || b.getAttribute('aria-pressed') === 'true')) { var id = b.closest('article').getAttribute('data-id'), i = fav.indexOf(id); if (i < 0) fav.push(id); else fav.splice(i, 1); ecrire(localStorage, cle + '-favoris', fav); trier(); }
     });
     trier();
 })();

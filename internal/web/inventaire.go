@@ -550,6 +550,9 @@ func (s *server) equipPost() http.HandlerFunc {
 		if bad != "" {
 			return nil, bad
 		}
+		if best, ok := strings.CutPrefix(f["equip"], "meilleur:"); ok {
+			return s.equipBest(best)
+		}
 		return func(st *game.State) (game.Result, error) {
 			if err := game.Equip(st, s.content, s.cfg, f["equip"], s.now()); err != nil {
 				return game.Result{}, err

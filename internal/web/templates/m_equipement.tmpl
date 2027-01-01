@@ -2,14 +2,26 @@
 {{define "page"}}
 <div class="m-jouer">
     {{template "flash" .Flash}}
-    <div class="m-rang m-rang-eq"><section class="m-carte"><h2>Équipement porté</h2>
-        <p class="m-chiffres"><span><b>{{.Attack}}</b> attaque</span><span><b>{{.Defense}}</b> défense</span></p>
-        <div class="m-tenue m-grande">{{range .Worn}}<div class="m-emplacement m-s-{{.Slot}}"><span class="m-piece{{if not .View}} m-vide{{end}}">{{if .View}}<img src="{{.View.Image}}" alt="" /><u><i style="width:{{.View.Percent}}%"></i></u>{{else if .Shape}}<img src="/media/7/images/equipement/{{.Shape}}_grand.gif" alt="" />{{end}}</span><small>{{if .View}}<b>{{.View.Name}}</b><br />{{.View.Solidity}}{{else}}{{.Label}}{{end}}</small></div>{{end}}</div>
-    </section>
-    <section class="m-carte"><h2>Dans mon sac</h2>
-        {{range .Elements}}<div class="m-objet"><img src="{{.Image}}" alt="" /><div><b>{{.Name}}</b> <small>{{.Stock}}</small>{{range .Desc}}<small class="m-l">{{.}}</small>{{end}}</div>
-            <form action="{{.EquipAction}}" method="post"><input type="hidden" name="_csrf" value="{{.CSRF}}" /><button type="submit" name="equip" value="{{.ID}}" class="r-bouton">Équiper</button></form></div>
-        {{else}}<p class="m-sous">Rien d'autre à équiper. Fabriquez des armes et des vêtements, ou cherchez-en sur l'île.</p>{{end}}
-    </section></div>
+    <header class="m-bandeau"><h1>Équipement</h1></header>
+    <div class="m-eq-haut"><div class="m-tenue m-grande"><span class="m-force">attaque<b>{{.Attack}}</b></span><span class="m-force m-garde">défense<b>{{.Defense}}</b></span>{{range .Worn}}<div class="m-emplacement m-s-{{.Slot}}"><span class="m-piece{{if not .View}} m-vide{{end}}">{{if .View}}<img src="{{.View.Image}}" alt="" />{{else if .Shape}}<img src="/media/7/images/equipement/{{.Shape}}_grand.gif" alt="" />{{end}}</span>{{if .View}}<u title="{{.View.Solidity}}"><i class="{{if lt .View.Percent 26}}m-bas{{else if lt .View.Percent 51}}m-mi{{end}}" style="width:{{.View.Percent}}%"></i></u><b>{{.View.Name}}</b><small>{{.View.Solidity}}</small>{{else}}<em>{{.Label}}</em>{{end}}</div>{{end}}</div>
+    <section class="m-carte"><h2>Équiper le meilleur</h2><p>Le jeu choisit dans votre inventaire les pièces qui augmentent le total.</p>
+        <form action="/jeu/equipement.html" method="post"><input type="hidden" name="_csrf" value="{{.CSRF}}" /><button type="submit" name="equip" value="meilleur:attaque" class="r-bouton">Meilleure attaque</button><button type="submit" name="equip" value="meilleur:defense" class="r-bouton">Meilleure défense</button></form></section></div>
+    <h2 class="m-inv">Votre inventaire</h2>
+    {{if .Elements}}<div class="m-filtres"><input type="search" id="m-cherche" placeholder="Rechercher un objet..." aria-label="Rechercher un objet" /></div>{{end}}
+    <div class="m-objets">{{range .Elements}}<article class="m-objet" data-t="{{.Name}}"><div class="m-h"><img src="{{.Image}}" alt="" /><b>{{.Name}} <small>{{.Stock}}</small></b></div>{{range .Desc}}<small class="m-l">{{.}}</small>{{end}}
+            <form action="{{.EquipAction}}" method="post"><input type="hidden" name="_csrf" value="{{.CSRF}}" /><button type="submit" name="equip" value="{{.ID}}" class="r-bouton">Équiper</button></form></article>
+        {{else}}<p class="m-sous">Rien d'autre à équiper. Fabriquez des armes et des vêtements, ou cherchez-en sur l'île.</p>{{end}}</div>
 </div>
+<script>
+(function () {
+    document.querySelectorAll('.m-l').forEach(function (l) { // « Attaque : +7 | Défense : +6 » en étiquettes
+        if (!/^(Attaque|Défense|Chasse|Pêche) : [+-]\d+( \| |$)/.test(l.textContent)) return;
+        var t = l.textContent.split(' | '); l.textContent = ''; l.classList.add('m-puces');
+        t.forEach(function (x) { var s = document.createElement('span'); s.className = 'm-p-' + x.charAt(0); s.textContent = x.replace(' : ', ' '); l.appendChild(s); });
+    });
+    var q = document.getElementById('m-cherche'); if (!q) return;
+    function simple(t) { return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+    q.addEventListener('input', function () { document.querySelectorAll('.m-objet').forEach(function (a) { a.hidden = simple(a.getAttribute('data-t')).indexOf(simple(q.value)) < 0; }); });
+})();
+</script>
 {{end}}

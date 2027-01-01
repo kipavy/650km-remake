@@ -3,6 +3,12 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.19.2
+
+- **Interface moderne aux mesures du rétro** : largeurs, couleurs, tailles de texte et arrondis relevés sur son interface 2027 ; la feuille de
+  style reste la nôtre. Menu du haut repliable, encart des favoris (5 au maximum), étiquettes d'attaque et de défense.
+- **Équiper le meilleur** : « Meilleure attaque » et « Meilleure défense » choisissent les pièces dans l'inventaire.
+
 ## v1.19.1
 
 - **Interface moderne redessinée** : la première version avait perdu l'allure du jeu. Retour des bambous, de l'horloge, de la mini-carte, des icônes

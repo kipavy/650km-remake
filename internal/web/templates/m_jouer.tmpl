@@ -49,6 +49,6 @@
     </section>
 </div>
 </div>
-<script src="/javascript/moderne.js?v=2"></script>
+<script src="/javascript/moderne.js?v=3"></script>
 {{end}}
 {{define "m_resultat"}}{{with .Gain}}<div class="m-gain">{{if .Image}}<img src="{{.Image}}" alt="" />{{end}}<b>+{{.Qty}}</b> {{.Name}}</div>{{end}}{{with .Flash}}<p{{if .Error}} class="m-erreur"{{end}}>{{range .Messages}}{{.}} {{end}}</p>{{end}}{{template "combat" .Combat}}{{range .Journal}}<p class="m-ligne">{{.}}</p>{{end}}{{if not .Gain}}{{if not .Flash}}{{if not .Journal}}<p class="m-sous">Choisissez une action, ou touchez une case voisine pour vous déplacer.</p>{{end}}{{end}}{{end}}{{end}}

@@ -1,8 +1,11 @@
 package web
 
 import (
+	"net/url"
 	"strings"
 	"testing"
+
+	"km650/internal/game"
 )
 
 // Every game page opens in the modern interface once it is chosen, and the original one comes back when it is not.
@@ -37,9 +40,35 @@ func TestModernInterface(t *testing.T) {
 	}
 }
 
+// « Équiper le meilleur » wears the pieces that raise the total and keeps the others in the bag.
+func TestModernEquipBest(t *testing.T) {
+	e := newEnvData(t, "../../assets", "../../data")
+	c, uid := e.robinson(t)
+	if err := e.st.WithPlayer(uid, func(p *game.State) error {
+		p.Inventory["calot_en_tissu"], p.Inventory["pantalon_en_tissu"], p.Inventory["sagaie"] = 1, 1, 1
+		return nil
+	}); err != nil {
+		t.Fatal(err)
+	}
+	post := func(v string) { e.form(t, c, "/jeu/equipement.html", url.Values{"equip": {v}}) }
+	post("meilleur:attaque")
+	if st, _ := e.st.GetPlayer(uid); st.Equipped["arme"] != "sagaie" {
+		t.Errorf("best attack: %v", st.Equipped)
+	}
+	post("meilleur:defense")
+	if st, _ := e.st.GetPlayer(uid); st.Equipped["tete"] != "calot_en_tissu" || st.Equipped["jambes"] != "pantalon_en_tissu" || st.Equipped["arme"] != "sagaie" {
+		t.Errorf("best defence: %v", st.Equipped)
+	}
+	before, _ := e.st.GetPlayer(uid)
+	post("meilleur:n'importe quoi")
+	if after, _ := e.st.GetPlayer(uid); len(after.Equipped) != len(before.Equipped) {
+		t.Error("an unknown goal changed the equipment")
+	}
+}
+
 // Both interfaces offer the same recipes, with the same ids.
 func TestModernSameRecipes(t *testing.T) {
-	e := newEnv(t, "../../assets")
+	e := newEnvData(t, "../../assets", "../../data")
 	c, uid := e.robinson(t)
 	ids := func(body string) map[string]bool {
 		out := map[string]bool{}
@@ -48,6 +77,13 @@ func TestModernSameRecipes(t *testing.T) {
 		}
 		return out
 	}
+	e.stateOf(t, uid, func(p *game.State) { // the recipes need their books
+		for id, it := range e.h.(*server).content.Items {
+			if it.Category == "book" {
+				p.Inventory[id] = 1
+			}
+		}
+	})
 	old := map[string]bool{}
 	for _, id := range []string{"7", "11", "12", "13", "15", "16"} {
 		for k := range ids(e.get(t, c, "/jeu/fabrication.html?id="+id)) {
@@ -56,7 +92,7 @@ func TestModernSameRecipes(t *testing.T) {
 	}
 	e.st.ToggleOption(uid, "moderne")
 	got := ids(e.get(t, c, "/jeu/fabrication.html"))
-	if len(got) != len(old) {
+	if len(old) < 50 || len(got) != len(old) {
 		t.Errorf("%d recipes, the original pages have %d", len(got), len(old))
 	}
 	for k := range old {

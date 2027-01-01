@@ -1,6 +1,7 @@
 package web
 
 import (
+	"errors"
 	"io/fs"
 	"net/http"
 	"path"
@@ -187,6 +188,51 @@ func (s *server) modernEquip(d invData, def *invPageDef, st *game.State) modernE
 	sideBySide(d.Elements)
 	d.Attack, d.Defense = game.Attack(st, s.content), game.Defense(st, s.content)
 	return modernEquipData{d, s.modernJeu(st).Worn}
+}
+
+// equipBest is « Équiper le meilleur » of the modern page: the owned pieces that raise the attack or the defence. Each is
+// worn by game.Equip, as with its own button; one that is refused or lowers the total is left alone.
+func (s *server) equipBest(goal string) (mutation, string) {
+	total := map[string]func(*game.State, *content.Content) int{"attaque": game.Attack, "defense": game.Defense}[goal]
+	if total == nil {
+		return nil, badRequest
+	}
+	return func(st *game.State) (game.Result, error) {
+		var own []string
+		for id, q := range st.Inventory {
+			if it := s.content.Items[id]; q > 0 && it.Slot != "" && it.Slot != "outil" {
+				own = append(own, id)
+			}
+		}
+		sort.Strings(own)
+		var worn []string
+		for _, id := range own {
+			before := *st // game.Equip replaces the state, it does not change the maps of the old one
+			if err := game.Equip(st, s.content, s.cfg, id, s.now()); errors.Is(err, game.ErrRefused) {
+				if st.InComa || game.Paused(st) {
+					return game.Result{}, err
+				}
+				continue
+			} else if err != nil {
+				return game.Result{}, err
+			}
+			if total(st, s.content) <= total(&before, s.content) {
+				*st = before
+			} else {
+				worn = append(worn, id)
+			}
+		}
+		var names []string
+		for _, id := range worn {
+			if st.Equipped[s.content.Items[id].Slot] == id {
+				names = append(names, strings.ToLower(s.name(id)))
+			}
+		}
+		if len(names) == 0 {
+			return game.Result{Messages: []string{"Vous portez déjà ce que vous avez de mieux."}}, nil
+		}
+		return game.Result{Messages: []string{"Vous équipez : " + strings.Join(names, ", ") + "."}}, nil
+	}, ""
 }
 
 // ---- fabrication ----

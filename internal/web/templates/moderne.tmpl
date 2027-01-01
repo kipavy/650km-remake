@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="/media/7/css/carte/carte.css?v=2" />
     <link rel="stylesheet" href="/media/7/css/equipement/equipement.css?v=1" />
     <link rel="stylesheet" href="/media/7/css/remake.css?v=2" />
-    <link rel="stylesheet" href="/media/7/css/moderne.css?v=2" />
+    <link rel="stylesheet" href="/media/7/css/moderne.css?v=3" />
     <script src="/javascript/infobulle.js"></script>
     <script src="/javascript/mootools.js"></script>
     {{if .Monde.B.InRuin}}<script src="/javascript/ajax.js?v=3"></script>{{end}}
@@ -53,7 +53,7 @@
         </div>
     </nav>
     <div class="m-corps-page">
-        <nav class="m-haut" aria-label="Compte"><a href="/jeu/accueil.html">News{{if .NewsNew}}<span class="r-pastille">1</span>{{end}}</a><a href="https://650km.fandom.com/wiki/Accueil" target="_blank" rel="noopener">Aide</a><a href="/jeu/options.html">Options</a><a href="/jeu/profil.html">Profil</a><a href="/j_acegi_logout">Déconnexion</a></nav>
+        <nav class="m-haut{{if .NewsNew}} m-neuf{{end}}" id="m-haut" aria-label="Compte"><a href="/jeu/accueil.html">News{{if .NewsNew}}<span class="r-pastille">1</span>{{end}}</a><a href="https://650km.fandom.com/wiki/Accueil" target="_blank" rel="noopener">Aide</a><a href="/jeu/options.html">Options</a><a href="/jeu/profil.html">Profil</a><a href="/j_acegi_logout" class="m-sortie">Déconnexion</a><button type="button" id="m-tirer" aria-label="Ouvrir le menu du compte"></button></nav>
         <main class="m-page">
             {{if and .Player .Player.Banner}}<div class="m-banniere" id="m-banniere"><img src="{{.Player.Banner}}" alt="{{.Player.Terrain}}" /></div>{{end}}
             <nav class="m-icones" aria-label="Mes affaires"><a href="/jeu/objectifs.html" data-p="objectifs" style="--i:0" title="Objectifs"><i></i><span class="m-sr">Objectifs</span></a><a href="/jeu/campement.html" data-p="campement" style="--i:1" title="Campement"><i></i><span class="m-sr">Campement</span></a><a href="/jeu/aptitudes.html" data-p="aptitudes" style="--i:2" title="Aptitudes"><i></i><span class="m-sr">Aptitudes</span></a><a href="/jeu/inventaire.html" data-p="inventaire" style="--i:3" title="Ressources"><i></i><span class="m-sr">Ressources</span></a><a href="/jeu/artefacts.html" data-p="artefacts" style="--i:4" title="Artefacts"><i></i><span class="m-sr">Artefacts</span></a><a href="/jeu/livres.html" data-p="livres" style="--i:5" title="Livres"><i></i><span class="m-sr">Livres</span></a><a href="/jeu/equipement.html" data-p="equipement" style="--i:6" title="Équipement"><i></i><span class="m-sr">Équipement</span></a><a href="/jeu/bidouilles.html" data-p="bidouilles" style="--i:7" title="Bidouilles"><i></i><span class="m-sr">Bidouilles</span></a><a href="/jeu/outils.html" data-p="outils" style="--i:8" title="Chasse et pêche"><i></i><span class="m-sr">Chasse et pêche</span></a><a href="/jeu/objets_quete.html" data-p="objets_quete" style="--i:9" title="Objets de quête"><i></i><span class="m-sr">Objets de quête</span></a><a href="/jeu/fabrication.html" data-p="fabrication" style="--i:10" title="Fabrication"><i></i><span class="m-sr">Fabrication</span></a></nav>
@@ -83,6 +83,7 @@
         var i = e.querySelector('img[alt]'), t = e.querySelector('.inventaire-element-texte'), n = document.createElement('b');
         if (i && t) { n.className = 'm-nom'; n.textContent = i.alt; t.insertBefore(n, t.firstChild); }
     });
+    document.getElementById('m-tirer').addEventListener('click', function () { document.getElementById('m-haut').classList.toggle('m-vu'); });
     b.addEventListener('click', function () { var o = document.body.classList.toggle('m-ouvert'); b.setAttribute('aria-expanded', o); });
     document.querySelector('.m-cadre').addEventListener('click', function (e) { if (!n.contains(e.target)) { document.body.classList.remove('m-ouvert'); b.setAttribute('aria-expanded', false); } });
 })();
