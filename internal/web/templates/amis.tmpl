@@ -40,7 +40,8 @@ function SupprimerAmi(id, nom, courante) {
         </div>
         <div class="infos-amis" style="width: 390px;">
             <div class="sous-infos-amis" style="width: 390px;">
-                <a href="/jeu/ecrire_message.html?a={{.ID}}">Écrire</a>
+                <a href="/jeu/chat.html?a={{.ID}}">Chat</a>
+                | <a href="/jeu/ecrire_message.html?a={{.ID}}">Écrire</a>
                 | <a href="/jeu/proposer_troc.html?ami={{.ID}}">Proposer un troc</a>
                 | <a href="#" onclick="SupprimerAmi({{.ID}}, {{.Login}}, {{$.Nb}}); return false;">Supprimer</a>
             </div>

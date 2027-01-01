@@ -1,4 +1,12 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 19
+  title: "Version 1.18 : la pirogue de Haka et le chat"
+  date: 01/01/2027
+  paragraphs:
+    - "Haka a sorti ses caisses sur le pont. Composez votre commande et échangez le tout en une seule fois. Chaque lundi, six pièces rares différentes montent à bord : une de chaque par survivant, pas davantage."
+    - "Entre amis, place au chat : des bulles, l'heure, et un crochet vert quand votre message a été lu."
+    - "Les alambics en fer et en cuivre fonctionnent enfin. Chacun demande son propre moût, et plus il est noble, plus il donne d'alcool."
+    - "Une quarantaine de recettes ont été vérifiées sur le jeu officiel. Attention, le fil de fer demande maintenant 10 tôles."
 - id: 18
   title: "Version 1.17 : le tir aux lapins"
   date: 30/12/2026

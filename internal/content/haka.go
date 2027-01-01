@@ -39,9 +39,17 @@ type HakaOffer struct {
 	Image         string `yaml:"image"` // action icon of the wiki; the object's icon when the wiki has none (guess)
 	RetroID       int    `yaml:"retro_id"`
 	RetroIDSource string `yaml:"retro_id_source"`
-	Note          string `yaml:"note,omitempty"` // remark of the wiki (former price)
-	Source        string `yaml:"source"`
+	// ShopID is the number of the article in the shop of the pirogue (haka.jsp of the retro, 2027-01-01), 0 when unknown.
+	// Always: on board every week; the other offers without a quest or a season are the rare pieces, drawn each Monday, one
+	// per player and per week.
+	ShopID int    `yaml:"shop_id,omitempty"`
+	Always bool   `yaml:"always,omitempty"`
+	Note   string `yaml:"note,omitempty"` // remark of the wiki (former price)
+	Source string `yaml:"source"`
 }
+
+// Rare reports whether o is one of the rare pieces Haka changes every week.
+func (o HakaOffer) Rare() bool { return o.Quest == "" && o.From == "" && !o.Always }
 
 // Offer returns the offer whose action id is id.
 func (h Haka) Offer(id string) (HakaOffer, bool) {

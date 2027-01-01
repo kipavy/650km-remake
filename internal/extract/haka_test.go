@@ -41,13 +41,14 @@ func TestHakaCatalogExtracted(t *testing.T) {
 			t.Errorf("%s: retro id %d (%s)", o.ID, o.RetroID, o.RetroIDSource)
 		}
 		retro[o.RetroID] = true
-		if (o.Source != "wiki" && o.Item != "chariot_vide" && o.From == "") || o.Image == "" || o.ID != "haka_"+o.Item || o.Qty < 1 {
+		if (o.Source != "wiki" && o.Source != "retro" && o.Source != "guess" && o.From == "") || o.Image == "" || o.ID != "haka_"+o.Item || o.Qty < 1 {
 			t.Errorf("offer %+v", o)
 		}
 	}
-	// The table « Objets communs » of Pirogue de Haka.wiki has 24 rows (the plan counted 23).
-	if common != 25 { // and the chariot vide of forum:45560
-		t.Errorf("%d common offers, want 25", common)
+	// The table « Objets communs » of Pirogue de Haka.wiki has 24 rows; with the chariot vide of forum:45560 and the
+	// 8 articles of the retro shop that are not there.
+	if common != 33 {
+		t.Errorf("%d common offers, want 33", common)
 	}
 	if want := map[string]int{"haka_menu_1": 160, "haka_burger": 90, "haka_soda": 60, "haka_frites": 40}; !reflect.DeepEqual(bait, want) {
 		t.Errorf("seasonal offers %v, want %v", bait, want)
@@ -56,12 +57,25 @@ func TestHakaCatalogExtracted(t *testing.T) {
 		item       string
 		qty, price int
 		image      string
-	}{{"ficelle", 2, 20, "83968792.gif"}, {"boite_de_the", 4, 1500, ""}, {"scie_a_metaux", 1, 1000, "64844713.gif"}, {"obsidienne", 150, 150, ""},
+	}{{"ficelle", 1, 10, "83968792.gif"}, {"boite_de_the", 1, 3000, ""}, {"scie_a_metaux", 1, 500, "64844713.gif"}, {"obsidienne", 1, 1000, ""},
 		{"sac_de_plantes", 1, 100, "3215322.gif"}} {
 		o := byItem[want.item]
 		if o.Qty != want.qty || o.Price != want.price || (want.image != "" && o.Image != want.image) {
 			t.Errorf("%s: %+v", want.item, o)
 		}
+	}
+	always := 0
+	for _, r := range hakaRetro {
+		o := byItem[r.item]
+		if o.ShopID != r.id || o.Price != r.price || o.Always != r.always || o.Source != "retro" {
+			t.Errorf("%s: %+v, want the shop of the retro %+v", r.item, o, r)
+		}
+		if o.Always {
+			always++
+		}
+	}
+	if always != 16 || len(hakaRetro) != 22 {
+		t.Errorf("%d permanent articles of %d", always, len(hakaRetro))
 	}
 	// The quest offers: only while the quest is under way.
 	if o := byItem["avis_de_recherche"]; o.Quest != "au_voleur" || o.PricePerLevel != 10 || o.Price != 0 {

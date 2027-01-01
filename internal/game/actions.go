@@ -75,6 +75,7 @@ func clone(s State) State {
 	out.Ruin = s.Ruin.clone()
 	out.Quests = cloneQuests(s.Quests)
 	out.Devotion = cloneMap(s.Devotion)
+	out.HakaTaken = cloneMap(s.HakaTaken)
 	out.Offering = s.Offering.clone()
 	if s.NowelFrom != nil {
 		p := *s.NowelFrom

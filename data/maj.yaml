@@ -25,6 +25,11 @@ items:
   - {id: plan_du_moteur, name: Plan du moteur, image: 63077534.gif, category: quete, slot: "", durability: 0, book_level: 0, source: guess}
   - {id: moteur, name: Moteur, image: 63077534.gif, category: quete, slot: "", durability: 0, book_level: 0, source: guess}
   - {id: radeau_a_moteur, name: Radeau à moteur, image: 36392038.gif, category: quete, slot: "", durability: 0, book_level: 0, source: guess}
+  # News du 31/12/2026 : « Les alambics en fer et en cuivre fonctionnent enfin », « La marmite en cuivre se fabrique » ; images et chiffres guess
+  - {id: marmite_en_cuivre, name: Marmite en cuivre, image: Marmite_en_fer.gif, category: bidouille, subcategory: cuisine, slot: "", durability: 0, book_level: 0, source: guess}
+  - {id: mout_dans_une_marmite_en_fer, name: Moût dans une marmite en fer, image: Moût_dans_une_marmite_en_tôle.gif, category: bidouille, subcategory: cuisine, slot: "", durability: 0, book_level: 0, source: guess}
+  - {id: mout_dans_une_marmite_en_cuivre, name: Moût dans une marmite en cuivre, image: Moût_dans_une_marmite_en_tôle.gif, category: bidouille, subcategory: cuisine, slot: "", durability: 0, book_level: 0, source: guess}
+  - {id: alambic_en_cuivre, name: Alambic en cuivre, image: Alambic_en_fer.gif, category: camp, slot: "", durability: 0, book_level: 0, level: 3, build_id: 6100, build_id_source: guess, evolves_from: alambic_en_fer, source: guess} # build_id libre après les monuments
 animals:
   - {id: loup_furieux, name: Loup furieux, image: Loup.gif, level: 0, attack_min: 16, attack_max: 33, life_min: 100, life_max: 100, loot: {viande: 30, lame_en_fer: 1}, ap: 90, marine: false, source: wiki}
   - {id: ours_furieux, name: Ours furieux, image: Ours_Brun.gif, level: 0, attack_min: 28, attack_max: 50, life_min: 100, life_max: 100, loot: {viande: 30, calot_en_cuir_tanne: 1}, ap: 90, marine: false, source: wiki}
@@ -48,6 +53,16 @@ animals:
   # Temple des devs : butin du wiki, attaque et vie de l'ours blanc (guess)
   - {id: ours_blanc_en_colere, name: Ours blanc en colère, image: Ours_Blanc.gif, level: 0, attack_min: 30, attack_max: 90, life_min: 60, life_max: 120, loot: {viande: 40, graisse_animale: 8, os: 35, point_de_developpement: 5, fourrure_d_ours_blanc: 4}, ap: 40, marine: false, source: guess}
 recipes:
+  # Les alambics (news du 31/12/2026). « Chacun a maintenant son propre moût, à préparer dans la marmite du même métal » ; « les marmites, ainsi
+  # que les alambics en fer et en cuivre, demandent beaucoup moins de plaques et de marteaux qu'avant » : quantités et livres guess
+  - {item: alcool, book: livre_de_chimie, camp: alambic_en_tole, needs: {bouteille_en_terre_cuite: 1, mout_dans_une_marmite_en_tole: 1}, count: 1, retro_id: 5010, retro_id_source: guess, source: wiki}
+  - {item: marmite_en_fer, book: livre_de_metallurgie_3, needs: {plaque_de_fer: 5, pointe_en_fer: 10, marteau: 1}, count: 1, retro_id: 5134, retro_id_source: guess, source: guess}
+  - {item: plaque_de_cuivre, book: livre_de_metallurgie_3, needs: {cuivre: 100, marteau: 1, plaque_de_tole: 4}, count: 1, retro_id: 5928, retro_id_source: guess, source: guess} # comme la plaque de fer
+  - {item: marmite_en_cuivre, book: livre_de_metallurgie_4, needs: {plaque_de_cuivre: 5, pointe_en_fer: 10, marteau: 1}, count: 1, retro_id: 5925, retro_id_source: guess, source: guess}
+  - {item: mout_dans_une_marmite_en_fer, book: livre_de_chimie, needs: {bois: 50, fruits_et_legumes: 500, marmite_en_fer: 1, sucre: 100}, count: 10, retro_id: 5926, retro_id_source: guess, source: guess}
+  - {item: mout_dans_une_marmite_en_cuivre, book: livre_de_chimie, needs: {bois: 50, fruits_et_legumes: 500, marmite_en_cuivre: 1, sucre: 100}, count: 10, retro_id: 5927, retro_id_source: guess, source: guess}
+  - {item: alambic_en_fer, book: livre_de_chimie, needs: {pierre: 500, plaque_de_fer: 10, pointe_en_tole: 25, poste_a_soudure: 1}, count: 1, source: guess}
+  - {item: alambic_en_cuivre, book: livre_de_chimie, needs: {pierre: 500, plaque_de_cuivre: 10, pointe_en_fer: 25, poste_a_soudure: 1}, count: 1, source: guess}
   # Trophée 650km : étapes, engrenage parfait et ficelles du moteur : forum 30237 ; le reste des ingrédients et les quantités guess
   - {item: base_du_radeau, book: "", plan: plan_du_radeau, needs: {bois: 100, ficelle: 10}, count: 1, max_owned: 1, retro_id: 5921, retro_id_source: guess, source: guess}
   - {item: radeau_simple, book: "", plan: plan_du_radeau, needs: {base_du_radeau: 1, tissu: 20, ficelle: 5}, count: 1, max_owned: 1, retro_id: 5922, retro_id_source: guess, source: guess}

@@ -18,6 +18,7 @@
     <link href="/media/7/css/deplacement/deplacement.css?v=1" rel="stylesheet" type="text/css" />
     <link href="/media/7/css/carte/carte.css?v=2" rel="stylesheet" type="text/css" />
     <link href="/media/7/css/equipement/equipement.css?v=1" rel="stylesheet" type="text/css" />
+    <link href="/media/7/css/remake.css?v=1" rel="stylesheet" type="text/css" />{{/* nos pages : Haka, chat */}}
     <script type="text/javascript" src="/javascript/infobulle.js"></script>
     <script type="text/javascript" src="/javascript/mootools.js"></script>
     <script type="text/javascript" src="/javascript/ajax.js?v=3"></script>
@@ -73,7 +74,7 @@
             <li><a href="/jeu/jouer.html">Jouer</a></li>
             <li><a id="npi-montagne" href="/jeu/presence.html">Montagne</a></li>{{/* capture du 2026-12-13 (joueur/raw/presence-2026-12-13.html:60) : la pastille « ! » vient du script ci-dessous */}}
             <li><a href="/jeu/amis.html">Amis</a></li>
-            <li><a href="/jeu/messagerie.html">Messagerie</a></li>
+            <li><a href="/jeu/messagerie.html">Messagerie{{if .ChatUnread}} <span class="r-pastille">{{.ChatUnread}}</span>{{end}}</a></li>
             <li><a href="/jeu/trocs.html">Trocs</a></li>
             <li><a href="/jeu/boutique.html" style="color:#FF8C00;">Boutique</a></li>
             <li><a href="/jeu/extras.html">Mini-jeux</a></li>

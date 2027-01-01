@@ -49,22 +49,22 @@ Ce rapport compte les sources par entrée. Le détail des estimations au niveau 
 | terrains | 2 | 31 | 0 | 5 | 38 |
 | islands | 0 | 7 | 0 | 0 | 7 |
 | actions | 8 | 40 | 9 | 15 | 72 |
-| items | 1 | 564 | 41 | 26 | 632 |
-| recipes | 2 | 254 | 0 | 15 | 271 |
+| items | 1 | 564 | 41 | 30 | 636 |
+| recipes | 10 | 244 | 0 | 22 | 276 |
 | levels | 8 | 2 | 0 | 0 | 10 |
 | aptitudes | 6 | 19 | 0 | 0 | 25 |
 | animals | 0 | 71 | 0 | 2 | 73 |
 | diseases | 0 | 11 | 2 | 0 | 13 |
 | shop | 1 | 0 | 2 | 26 | 29 |
 | events | 0 | 42 | 0 | 0 | 42 |
-| haka | 0 | 30 | 6 | 0 | 36 |
+| haka | 22 | 6 | 5 | 11 | 44 |
 | ruins | 0 | 384 | 1 | 0 | 385 |
 | quests | 0 | 78 | 6 | 4 | 88 |
 | tickets | 3 | 8 | 0 | 2 | 13 |
 | nowel | 0 | 13 | 0 | 6 | 19 |
 | ancients | 5 | 5 | 0 | 5 | 15 |
 | presence | 31 | 0 | 0 | 0 | 31 |
-| **Total** | 67 | 1614 | 67 | 106 | 1854 |
+| **Total** | 97 | 1580 | 66 | 128 | 1871 |
 
 ## Part des estimations
 
@@ -76,23 +76,23 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 | terrains | 5 | 38 | 13.2 % |
 | islands | 0 | 7 | 0.0 % |
 | actions | 15 | 72 | 20.8 % |
-| items | 26 | 632 | 4.1 % |
-| recipes | 15 | 271 | 5.5 % |
+| items | 30 | 636 | 4.7 % |
+| recipes | 22 | 276 | 8.0 % |
 | levels | 0 | 10 | 0.0 % |
 | aptitudes | 0 | 25 | 0.0 % |
 | animals | 2 | 73 | 2.7 % |
 | diseases | 0 | 13 | 0.0 % |
 | shop | 26 | 29 | 89.7 % |
 | events | 0 | 42 | 0.0 % |
-| haka | 0 | 36 | 0.0 % |
+| haka | 11 | 44 | 25.0 % |
 | ruins | 0 | 385 | 0.0 % |
 | quests | 4 | 88 | 4.5 % |
 | tickets | 2 | 13 | 15.4 % |
 | nowel | 6 | 19 | 31.6 % |
 | ancients | 5 | 15 | 33.3 % |
 | presence | 0 | 31 | 0.0 % |
-| **Total des données** | 106 | 1854 | 5.7 % |
-| config (clés `# guess`) | 48 | — | — |
+| **Total des données** | 128 | 1871 | 6.8 % |
+| config (clés `# guess`) | 47 | — | — |
 
 ## Valeurs devinées (guess)
 
@@ -122,8 +122,9 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - se_baigner_en_eau_vive
 - se_laver
 
-### items (26)
+### items (30)
 
+- alambic_en_cuivre
 - anti_poison_fort
 - anti_poison_leger
 - anti_poison_moyen
@@ -144,15 +145,20 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - livre_de_poterie
 - livre_de_zoologie_1
 - manuel_de_survie_7
+- marmite_en_cuivre
 - maxi_oeuf_au_plat
 - moteur
+- mout_dans_une_marmite_en_cuivre
+- mout_dans_une_marmite_en_fer
 - plan_du_moteur
 - plan_du_radeau
 - radeau_a_moteur
 - radeau_simple
 
-### recipes (15)
+### recipes (22)
 
+- alambic_en_cuivre
+- alambic_en_fer
 - anti_poison_fort
 - anti_poison_leger
 - anti_poison_moyen
@@ -163,9 +169,14 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - anti_venin_parfait
 - base_du_radeau
 - lance_razorback
+- marmite_en_cuivre
+- marmite_en_fer
 - moteur
+- mout_dans_une_marmite_en_cuivre
+- mout_dans_une_marmite_en_fer
 - munitions_pour_pistolet_a_silex
 - outils_de_jardinage
+- plaque_de_cuivre
 - radeau_a_moteur
 - radeau_simple
 
@@ -202,6 +213,20 @@ Objectif de la spec (§5.7) : la part de `guess` baisse à chaque relevé.
 - tonneau_du_costume_de_rackham
 - trefle_a_quatre_feuilles
 - valise_d_habits_du_survivant
+
+### haka (11)
+
+- haka_baril_de_vin
+- haka_fer_de_pioche
+- haka_gros_fer_de_masse
+- haka_hache_de_bucheron
+- haka_kit_de_couture
+- haka_lame_en_fer
+- haka_obsidienne
+- haka_petit_fer_de_masse
+- haka_pioche_de_mineur
+- haka_sachet_de_the
+- haka_savon_de_marseille
 
 ### quests (4)
 
@@ -258,7 +283,6 @@ Clés marquées `guess` dans `config.example.yaml` (elles-mêmes ou leur bloc), 
 | gather.mastery_per_point | 0.02 |
 | gather.small | [1, 5] |
 | haka.energy | 0 |
-| haka.offers_per_week | 12 |
 | hunt.encounter_per_hunt | 0.004 |
 | hunt.move_base | 0.02 |
 | hunt.move_per_hunt | 0.001 |

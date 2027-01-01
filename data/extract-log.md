@@ -326,14 +326,22 @@
 - piece_de_cuir : livres divergents (Coût de fabrication manuel_de_survie_2, fiche objet manuel_de_survie_3, Livres.wiki manuel_de_survie_3) ; manuel_de_survie_3 retenu (majorité)
 - pioche_de_mineur : catégorie tool (objet requis par une action ou barque)
 - rateau_de_plage décrit aussi dans Artefacts de ressource ; fiche de Bidouilles d'outillage gardée
+- recette beche : ingrédients map[bois:10 ficelle:10 pierre:5] du rétro (wiki map[bois:10 ficelle:5 pierre:5])
+- recette boomerang_en_os : ingrédients map[glu:10 os:50] du rétro (wiki map[os:50 pierre:10])
+- recette casserole_en_tole : ingrédients map[bois:5 silex:10 tole:5] du rétro (wiki map[bois:5 silex:5 tole:5])
 - recette ficelle : ingrédients map[feuille:10] du rétro (wiki map[feuille:5])
+- recette fil_de_fer : ingrédients map[tole:10] du rétro (wiki map[tole:5])
+- recette fosse_a_ours : ingrédients map[bois:100 feuille:100 pelle_rudimentaire:1] du rétro (wiki map[bois:100 fruits_et_legumes:100 pelle_rudimentaire:1])
+- recette machette_a_bois : ingrédients map[bois:20 colle_d_os:10 fil_de_fer:2 lame_en_fer:1] du rétro (wiki map[bois:20 colle_d_os:2 fil_de_fer:2 lame_en_fer:1])
+- recette plaque_de_tole : ingrédients map[marteau:1 pointe_en_tole:4 tole:50] du rétro (wiki map[marteau:1 pointe_en_tole:10 tole:50])
+- recette pointe_en_tole : lot de 2 sur le rétro (wiki 3)
 - sabre_de_rackham décrit aussi dans Vêtements ; fiche de Armes gardée
 - sabre_pirate décrit aussi dans Vêtements ; fiche de Armes gardée
 - tube_en_acier : livres divergents (Coût de fabrication livre_de_metallurgie_4, fiche objet livre_de_metallurgie_2, Livres.wiki livre_de_metallurgie_2) ; livre_de_metallurgie_2 retenu (majorité)
 
 ## Pirogue de Haka
 
-- 24 offres communes et 3 offres de quête ; retro_id d'action 2000 à 2035 (guess)
+- 24 offres communes et 3 offres de quête ; retro_id d'action 2000 à 2043 (guess)
 
 ## Quêtes : icônes absentes
 
@@ -421,7 +429,7 @@
 - Melanah G8 : la case des ruines s'affiche « Mit-Rahina », nom de Terrains.wiki (guess : casse et accents du rétro non vus)
 - Mokona D8 : la case des ruines s'affiche « La crypte du Krak », nom de Terrains.wiki (guess : casse et accents du rétro non vus)
 - Mokona H7 : sans le journal des anciens, la case de la statue s'affiche plage (terrain classique le plus présent autour, guess)
-- Pirogue de Haka : 12 offres tirées chaque lundi à 4:00 (haka.offers_per_week), troc à 0 % d'énergie (haka.energy)
+- Pirogue de Haka : 6 pièces rares par semaine (haka.offers_per_week, rétro), troc à 0 % d'énergie (haka.energy)
 - Shaolan D4 : la case reste pirogue_de_haka, accessible en barque (guess : type de case du rétro non vu)
 - boire_de_l_eau_d_un_cactus : gain soif 5 à 20 (guess), absent du wiki
 - boire_de_l_eau_de_source : gain soif 10 à 30 (guess, recherche « Écarts »), absent du wiki

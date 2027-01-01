@@ -33,6 +33,8 @@ type pageBase struct {
 
 	NewsNew bool // a news not read yet: « Nouveau » on the News link
 
+	ChatUnread int // chat lines not read yet: the number next to Messagerie
+
 	Options store.UserOptions // options.html of the player (flash headers, tooltips)
 }
 
@@ -58,6 +60,7 @@ func (s *server) chrome(r *http.Request) pageBase {
 	if uid, ok := currentUser(r); ok {
 		b.IsAdmin, _ = s.st.IsAdmin(uid)
 		b.Options, _ = s.st.Options(uid)
+		b.ChatUnread, _ = s.st.ChatUnread(uid)
 	}
 	return b
 }

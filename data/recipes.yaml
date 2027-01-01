@@ -286,8 +286,8 @@
     fruits_et_legumes: 50
     graisse_animale: 1
   count: 3
-  retro_id: 5317
-  retro_id_source: guess
+  retro_id: 322
+  retro_id_source: retro
   source: wiki
 - item: appat_de_poissons
   book: livre_de_zoologie_5
@@ -369,8 +369,8 @@
     fil_de_fer: 5
     silex: 5
   count: 1
-  retro_id: 5025
-  retro_id_source: guess
+  retro_id: 92
+  retro_id_source: retro
   source: wiki
 - item: arc_rudimentaire
   book: livre_d_armes_2
@@ -399,8 +399,8 @@
     tissu: 200
     toile_impermeable: 5
   count: 1
-  retro_id: 5028
-  retro_id_source: guess
+  retro_id: 88
+  retro_id_source: retro
   source: wiki
 - item: barriere_en_bois
   book: ""
@@ -514,21 +514,21 @@
   book: manuel_de_survie_3
   needs:
     bois: 10
-    ficelle: 5
+    ficelle: 10
     pierre: 5
   count: 1
-  retro_id: 5040
-  retro_id_source: guess
-  source: wiki
+  retro_id: 108
+  retro_id_source: retro
+  source: retro
 - item: boomerang_en_os
   book: livre_d_armes_3
   needs:
+    glu: 10
     os: 50
-    pierre: 10
   count: 1
-  retro_id: 5041
-  retro_id_source: guess
-  source: wiki
+  retro_id: 96
+  retro_id_source: retro
+  source: retro
 - item: bottes_en_peau_d_ours_blanc
   book: manuel_de_couture_4
   needs:
@@ -646,8 +646,8 @@
     ficelle: 5
     hamecon: 1
   count: 1
-  retro_id: 5053
-  retro_id_source: guess
+  retro_id: 15
+  retro_id_source: retro
   source: wiki
 - item: capuche_en_peau_d_ours_blanc
   book: manuel_de_couture_4
@@ -674,12 +674,12 @@
   book: livre_de_metallurgie_1
   needs:
     bois: 5
-    silex: 5
+    silex: 10
     tole: 5
   count: 1
-  retro_id: 5054
-  retro_id_source: guess
-  source: wiki
+  retro_id: 110
+  retro_id_source: retro
+  source: retro
 - item: chaine
   book: livre_de_metallurgie_4
   needs:
@@ -752,8 +752,8 @@
     ficelle: 2
     pierre: 5
   count: 1
-  retro_id: 5062
-  retro_id_source: guess
+  retro_id: 26
+  retro_id_source: retro
   source: wiki
 - item: collet_tranchant
   book: livre_de_chasse_1
@@ -762,8 +762,8 @@
     ficelle: 2
     tole: 5
   count: 1
-  retro_id: 5063
-  retro_id_source: guess
+  retro_id: 82
+  retro_id_source: retro
   source: wiki
 - item: cordelette
   book: manuel_de_survie_5
@@ -962,17 +962,17 @@
     fil_de_fer: 50
     os: 200
   count: 1
-  retro_id: 5085
-  retro_id_source: guess
+  retro_id: 37
+  retro_id_source: retro
   source: wiki
 - item: fil_de_fer
   book: manuel_de_survie_2
   needs:
-    tole: 5
+    tole: 10
   count: 1
-  retro_id: 5086
-  retro_id_source: guess
-  source: wiki
+  retro_id: 31
+  retro_id_source: retro
+  source: retro
 - item: fleches
   book: livre_d_armes_2
   needs:
@@ -990,8 +990,8 @@
     fil_de_fer: 50
     silex: 50
   count: 50
-  retro_id: 5088
-  retro_id_source: guess
+  retro_id: 93
+  retro_id_source: retro
   source: wiki
 - item: foret
   book: livre_de_metallurgie_4
@@ -1015,12 +1015,12 @@
   book: livre_de_chasse_4
   needs:
     bois: 100
-    fruits_et_legumes: 100
+    feuille: 100
     pelle_rudimentaire: 1
   count: 1
-  retro_id: 5091
-  retro_id_source: guess
-  source: wiki
+  retro_id: 304
+  retro_id_source: retro
+  source: retro
 - item: fronde
   book: livre_d_armes_1
   needs:
@@ -1039,8 +1039,8 @@
     os: 5
     tissu: 10
   count: 1
-  retro_id: 5093
-  retro_id_source: guess
+  retro_id: 99
+  retro_id_source: retro
   source: wiki
 - item: gant_droit_argente
   book: manuel_de_couture_3
@@ -1184,8 +1184,8 @@
     feuille: 10
     fruits_et_legumes: 10
   count: 1
-  retro_id: 5109
-  retro_id_source: guess
+  retro_id: 131
+  retro_id_source: retro
   source: wiki
 - item: graisse_animale
   book: livre_de_chasse_4
@@ -1194,8 +1194,8 @@
     coutelas_en_os: 1
     viande: 5
   count: 5
-  retro_id: 5110
-  retro_id_source: guess
+  retro_id: 303
+  retro_id_source: retro
   source: wiki
 - item: grand_filet_de_peche
   book: livre_de_peche_2
@@ -1280,8 +1280,8 @@
     silex: 50
     tole: 10
   count: 1
-  retro_id: 5115
-  retro_id_source: guess
+  retro_id: 102
+  retro_id_source: retro
   source: wiki
 - item: hache_rudimentaire
   book: livre_d_armes_2
@@ -1320,8 +1320,8 @@
     fil_de_fer: 1
     hamecon: 3
   count: 1
-  retro_id: 5119
-  retro_id_source: guess
+  retro_id: 35
+  retro_id_source: retro
   source: wiki
 - item: harpon
   book: livre_de_peche_5
@@ -1407,8 +1407,8 @@
     ficelle: 20
     silex: 20
   count: 1
-  retro_id: 5128
-  retro_id_source: guess
+  retro_id: 104
+  retro_id_source: retro
   source: wiki
 - item: lance_de_peche
   book: livre_de_peche_2
@@ -1445,13 +1445,13 @@
   book: livre_d_outillage_1
   needs:
     bois: 20
-    colle_d_os: 2
+    colle_d_os: 10
     fil_de_fer: 2
     lame_en_fer: 1
   count: 1
-  retro_id: 5131
-  retro_id_source: guess
-  source: wiki
+  retro_id: 19
+  retro_id_source: retro
+  source: retro
 - item: machette_epaisse
   book: livre_d_outillage_1
   needs:
@@ -1460,8 +1460,8 @@
     fil_de_fer: 5
     lame_en_fer: 1
   count: 1
-  retro_id: 5132
-  retro_id_source: guess
+  retro_id: 244
+  retro_id_source: retro
   source: wiki
 - item: maillon_en_acier
   book: livre_de_metallurgie_4
@@ -1500,8 +1500,8 @@
     petit_fer_de_masse: 1
     pointe_en_tole: 1
   count: 1
-  retro_id: 5136
-  retro_id_source: guess
+  retro_id: 47
+  retro_id_source: retro
   source: wiki
 - item: masse
   book: livre_d_outillage_2
@@ -1571,8 +1571,8 @@
     pierre: 5
     silex: 5
   count: 1
-  retro_id: 5142
-  retro_id_source: guess
+  retro_id: 113
+  retro_id_source: retro
   source: wiki
 - item: moule_en_sable_a_vert_pour_enclume
   book: livre_du_forgeron_1
@@ -1758,8 +1758,8 @@
     fruits_et_legumes: 10
     millet: 50
   count: 1
-  retro_id: 5163
-  retro_id_source: guess
+  retro_id: 742
+  retro_id_source: retro
   source: wiki
 - item: panier_de_crabes
   book: livre_de_peche_5
@@ -1892,8 +1892,8 @@
     bois: 5
     ficelle: 10
   count: 1
-  retro_id: 5176
-  retro_id_source: guess
+  retro_id: 147
+  retro_id_source: retro
   source: wiki
 - item: petit_moulin_a_eau_rudimentaire
   book: livre_d_outillage_6
@@ -1924,8 +1924,8 @@
     silex: 10
     viande: 10
   count: 1
-  retro_id: 5179
-  retro_id_source: guess
+  retro_id: 133
+  retro_id_source: retro
   source: wiki
 - item: piege_a_loup
   book: livre_de_chasse_2
@@ -1934,8 +1934,8 @@
     silex: 10
     tole: 10
   count: 1
-  retro_id: 5180
-  retro_id_source: guess
+  retro_id: 153
+  retro_id_source: retro
   source: wiki
 - item: piege_a_loup_acere
   book: livre_de_chasse_3
@@ -1964,8 +1964,8 @@
     bois: 20
     colle_d_os: 5
   count: 1
-  retro_id: 5183
-  retro_id_source: guess
+  retro_id: 295
+  retro_id_source: retro
   source: wiki
 - item: plaque_de_fer
   book: livre_de_metallurgie_3
@@ -1981,12 +1981,12 @@
   book: livre_de_metallurgie_1
   needs:
     marteau: 1
-    pointe_en_tole: 10
+    pointe_en_tole: 4
     tole: 50
   count: 1
-  retro_id: 5185
-  retro_id_source: guess
-  source: wiki
+  retro_id: 569
+  retro_id_source: retro
+  source: retro
 - item: poignee_en_bois
   book: manuel_de_survie_4
   needs:
@@ -2011,10 +2011,10 @@
   needs:
     silex: 20
     tole: 20
-  count: 3
-  retro_id: 5188
-  retro_id_source: guess
-  source: wiki
+  count: 2
+  retro_id: 134
+  retro_id_source: retro
+  source: retro
 - item: potager
   book: ""
   needs:
@@ -2183,8 +2183,8 @@
     fruits_et_legumes: 20
     tissu: 1
   count: 2
-  retro_id: 5206
-  retro_id_source: guess
+  retro_id: 136
+  retro_id_source: retro
   source: wiki
 - item: tamis
   book: livre_de_cuisine_2
@@ -2234,8 +2234,8 @@
     fil_de_fer: 5
     tissu: 5
   count: 1
-  retro_id: 5211
-  retro_id_source: guess
+  retro_id: 36
+  retro_id_source: retro
   source: wiki
 - item: toit_de_bois
   book: ""

@@ -206,6 +206,7 @@ type jeuData struct {
 	Terrain         content.Terrain
 	TerrainTile     string
 	AtCamp          bool
+	AtHaka          bool // on the pirogue: link to its shop (haka.html)
 	InComa          bool
 	Weather         game.Weather
 	Disease         *diseaseView
@@ -343,6 +344,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	d.Disease = s.diseaseView(st)
 	d.Terrain, _ = game.PlayerTerrainAt(st, c, st.Pos)
 	d.TerrainTile = imgURL(d.Terrain.Image)
+	d.AtHaka = d.Terrain.ID == content.HakaTerrain
 
 	for _, vn := range vitalNames {
 		n := min(max(st.Vitals[vn.v], 0), 100)

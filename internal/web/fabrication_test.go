@@ -5,6 +5,7 @@ import (
 	"os"
 	"path/filepath"
 	"regexp"
+	"slices"
 	"sort"
 	"strconv"
 	"strings"
@@ -184,29 +185,42 @@ func fabPage(src string, keep map[string]bool) (recipes []string) {
 	return recipes
 }
 
-// TestFabricationArmesBidouillesMatchCaptures: with the stock of the captures, the Armes and Bidouilles pages show the
-// same sections, fabricable ids, quantities and confirmations; the refusal and the craft message are the retro's.
+// TestFabricationArmesBidouillesMatchCaptures: every recipe of the captured Armes and Bidouilles pages is on ours, with the
+// same section, fabricable id and quantities (the player of the captures goes up, their stock and books are not fixed: the
+// confirmations are not compared); the refusal and the craft message are the retro's.
 func TestFabricationArmesBidouillesMatchCaptures(t *testing.T) {
 	e := newEnvData(t, "../../assets", "../../data")
 	c := e.player(t)
 	e.setState(t, func(s *game.State) {
-		s.Inventory["livre_d_armes_1"], s.Inventory["manuel_de_survie_1"] = 1, 1
-		s.Inventory["feuille"], s.Inventory["pierre"], s.Inventory["bois"] = 40, 81, 42 // os, silex, ficelle: 0
+		for id, it := range e.h.(*server).content.Items {
+			if it.Category == "book" {
+				s.Inventory[id] = 1
+			}
+		}
 	})
+	plain := func(lines []string) []string {
+		for i := range lines {
+			lines[i] = strings.NewReplacer(" confirm=true", "", " confirm=false", "").Replace(lines[i])
+		}
+		return lines
+	}
 	for page, capture := range map[string]string{"/jeu/fabrication.html?id=11": retroFabArmes, "/jeu/fabrication.html?id=12": retroFabBidouilles} {
 		raw, err := os.ReadFile(capture)
 		if err != nil {
 			t.Skip("captures of joueur/pages absent")
 		}
-		want := fabPage(decodeLatin9(string(raw)), nil)
-		keep := map[string]bool{}
-		for _, m := range fabFormRe.FindAllStringSubmatch(string(raw), -1) {
-			keep[m[2]] = true
+		want := plain(fabPage(decodeLatin9(string(raw)), nil))
+		got := plain(fabPage(e.get(t, c, page), nil))
+		if len(want) < 2 {
+			t.Errorf("%s: %d recipes in the capture", page, len(want))
 		}
-		// keep: the brique and the lance empoisonnée, whose unlock (atelier de poterie, quest) is not modelled, are listed
-		// by the remake without a book (data/extract-log.md)
-		if got := fabPage(e.get(t, c, page), keep); len(want) != 2 || strings.Join(got, "|") != strings.Join(want, "|") {
-			t.Errorf("%s:\n got %q\nwant %q", page, got, want)
+		for _, w := range want {
+			if strings.Contains(w, ": 762 ") {
+				continue // the fronde à neige belongs to the season of Nowel
+			}
+			if !slices.Contains(got, w) {
+				t.Errorf("%s lacks %q", page, w)
+			}
 		}
 	}
 	e.setState(t, func(s *game.State) { s.Inventory["feuille"], s.Inventory["os"] = 95, 51 })

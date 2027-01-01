@@ -20,6 +20,40 @@ var recipeRetroCaptured = map[string]int{
 	"sagaie":               28,
 	"ficelle":              25,
 	"hamecon":              30,
+	// level 14, 2027-01-01 (the whole list of fabrication.html, new interface)
+	"arc_de_chasse":             92,
+	"fronde_de_chasse":          99,
+	"hache_double_rudimentaire": 102,
+	"lance":                     104,
+	"boomerang_en_os":           96,
+	"fleches_doum_doum":         93,
+	"machette_a_bois":           19,
+	"machette_epaisse":          244,
+	"marteau":                   47,
+	"beche":                     108,
+	"fil_barbele":               37,
+	"pointe_en_tole":            134,
+	"appat_de_legumes":          322,
+	"casserole_en_tole":         110,
+	"mortier_pilon":             113,
+	"pain_pita":                 742,
+	"sucre":                     136,
+	"fil_de_fer":                31,
+	"graisse_animale":           303,
+	"piece_de_cuir":             133,
+	"planches_de_bois":          295,
+	"plaque_de_tole":            569,
+	"toile_impermeable":         36,
+	"hamecon_grappin":           35,
+	"graines":                   131,
+	"barque":                    88,
+	"canne_a_peche":             15,
+	"petit_filet_de_peche":      147,
+	"collet":                    26,
+	"collet_tranchant":          82,
+	"fosse_a_ours":              304,
+	"piege_a_loup":              153,
+	"fronde_a_neige":            762,
 }
 
 // recipeRetroNeeds are the ingredients read on the retro where they differ from the wiki (the number after the icon of each
@@ -28,7 +62,18 @@ var recipeRetroCaptured = map[string]int{
 // the same captures that match the wiki (fronde, sagaie, hameçon) stay wiki.
 var recipeRetroNeeds = map[string]map[string]int{
 	"ficelle": {"feuille": 10},
+	// fabrication.html, 2027-01-01
+	"boomerang_en_os":   {"glu": 10, "os": 50},
+	"machette_a_bois":   {"lame_en_fer": 1, "fil_de_fer": 2, "bois": 20, "colle_d_os": 10},
+	"beche":             {"pierre": 5, "ficelle": 10, "bois": 10},
+	"casserole_en_tole": {"silex": 10, "bois": 5, "tole": 5},
+	"fil_de_fer":        {"tole": 10},
+	"plaque_de_tole":    {"marteau": 1, "tole": 50, "pointe_en_tole": 4},
+	"fosse_a_ours":      {"feuille": 100, "bois": 100, "pelle_rudimentaire": 1},
 }
+
+// recipeRetroCount is the number of units of a batch read on the same page where the wiki differs.
+var recipeRetroCount = map[string]int{"pointe_en_tole": 2}
 
 var recipeRetroIDs = map[string]int{
 	"acier":                                 5007,

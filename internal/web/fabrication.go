@@ -47,13 +47,15 @@ var fabDescriptions = map[string]string{
 	"hamecon":         "Nécessaire à la fabrication de certains matériels de pêche.",
 }
 
-// fabWeaponSections are the div.fabrication of Armes, in page order, by weapon type: « armes à distance » then « armes
-// d'hast » are the capture's (crawl-jeu_fabrication.html__id=11); corps à corps, the shields and their place are a guess.
+// fabWeaponSections are the div.fabrication of Armes, in page order, by weapon type (crawl-jeu_fabrication.html__id=11,
+// 2027-01-01); the shields and their place are a guess. jet (thrown) and munitions are told by fabSectionOf.
 var fabWeaponSections = []struct{ Type, Title string }{
 	{"distance", "Fabriquer des armes à distance"},
+	{"corps_a_corps", "Fabriquer des armes au corps à corps"},
 	{"hast", "Fabriquer des armes d'hast"},
-	{"corps_a_corps", "Fabriquer des armes de corps à corps"}, // guess
-	{"shield", "Fabriquer des boucliers"},                     // guess
+	{"jet", "Fabriquer des armes de jet"},
+	{"munitions", "Fabriquer des armes munitions"},
+	{"shield", "Fabriquer des boucliers"}, // guess
 }
 
 // fabSectionOf is the place and the <h2> of the div.fabrication that lists the item on the page of cat. The retro splits a
@@ -64,8 +66,13 @@ func fabSectionOf(cat *fabCat, it content.Item) (int, string) {
 	switch cat.ID {
 	case 11:
 		typ := it.WeaponType
-		if it.Category == "shield" {
+		switch {
+		case it.Category == "shield":
 			typ = "shield"
+		case strings.HasPrefix(it.ID, "boomerang_"):
+			typ = "jet"
+		case it.Slot == "":
+			typ = "munitions"
 		}
 		for i, sec := range fabWeaponSections {
 			if sec.Type == typ {
@@ -80,6 +87,9 @@ func fabSectionOf(cat *fabCat, it content.Item) (int, string) {
 			}
 			for i, sub := range d.Subs {
 				if sub.Slug == it.Subcategory {
+					if sub.Slug == "matiere_premiere" {
+						return i, "Fabriquer des bidouilles de matière première" // the same capture
+					}
 					r := []rune(sub.Title)
 					return i, "Fabriquer des " + strings.ToLower(string(r[:1])) + string(r[1:])
 				}

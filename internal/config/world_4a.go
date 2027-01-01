@@ -49,11 +49,11 @@ func applyEvents(dst *EventsConfig, r rawEvents, bad func(format string, args ..
 // HakaConfig holds the Pirogue de Haka (haka: section of config.yaml). Both values are guesses: the wiki says only
 // that the offers were « en constante rotation ».
 type HakaConfig struct {
-	OffersPerWeek int // offers drawn each Monday at 4:00 (Paris) among the common ones
+	OffersPerWeek int // rare pieces drawn each Monday at 0:00 UTC (6: retro, 2027-01-01)
 	Energy        int // energy cost of a trade
 }
 
-func DefaultHaka() HakaConfig { return HakaConfig{OffersPerWeek: 12, Energy: 0} }
+func DefaultHaka() HakaConfig { return HakaConfig{OffersPerWeek: 6, Energy: 0} }
 
 type rawHaka struct {
 	OffersPerWeek *int `yaml:"offers_per_week"`

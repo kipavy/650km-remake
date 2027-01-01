@@ -29,6 +29,41 @@ var hakaQuestOffers = []struct {
 	{"parchemin taché de rouge", "parchemin_tachete_de_rouge", "la_chasse_aux_animaux_dangereux", false},
 }
 
+// hakaRetro is the shop of the pirogue on the retro (GET /jeu/haka.jsp?a=etal, 2027-01-01): article number, price of one
+// unit, and whether it is always on board; the others are the six rare pieces of that week. It overrides the wiki.
+var hakaRetro = []struct {
+	item      string
+	id, price int
+	always    bool
+}{
+	{"ficelle", 1, 10, true},
+	{"fil_de_fer", 2, 30, true},
+	{"peau_argentee", 3, 50, true},
+	{"sac_de_plantes", 4, 100, true},
+	{"barre_de_cereales", 37, 150, true},
+	{"bouteille_de_the_glace", 38, 150, true},
+	{"lingette_parfumee", 39, 150, true},
+	{"epuisette", 12, 300, true},
+	{"casse_noisette", 40, 300, true},
+	{"grand_filet_de_peche", 13, 400, true},
+	{"scie_a_metaux", 10, 500, true},
+	{"hallebarde", 17, 1000, true},
+	{"loupe", 14, 1500, true},
+	{"hache_de_ceremonie", 16, 1500, true},
+	{"boite_de_the", 18, 3000, true},
+	{"chariot_vide", 19, 5000, true},
+	{"poste_a_soudure", 11, 1000, false},
+	{"balai_a_pelouse", 29, 1000, false},
+	{"vaccin", 28, 1000, false},
+	{"foret", 21, 1000, false},
+	{"maillon_en_acier", 20, 1000, false},
+	{"fer_de_hache", 22, 1000, false},
+}
+
+// hakaRarePrice is the price of every rare piece seen; the former common offers of the wiki that are not on board join
+// the rare ones at this price (guess).
+const hakaRarePrice = 1000
+
 // hakaItems are the objects Haka trades that the other data files do not define: name and wiki page.
 var hakaItems = [][2]string{
 	{"Sac de plantes", "Artefacts de ressource"},
@@ -161,9 +196,29 @@ func extractHaka(dir string, b *Bundle, log *Log) error {
 		}
 		h.Offers[len(h.Offers)-1].Source = src
 	}
+	// The shop of the retro: one unit per offer, at its prices.
+	images["bouteille_de_the_glace"], images["lingette_parfumee"] = "23782486.gif", "Lingette_parfumée.gif" // the files the archive has (images.go)
+	at := map[string]int{}
+	for i, o := range h.Offers {
+		at[o.Item] = i
+		if o.Quest == "" && o.From == "" {
+			h.Offers[i].Qty, h.Offers[i].Price, h.Offers[i].Source, h.Offers[i].Note = 1, hakaRarePrice, "guess", ""
+		}
+	}
+	for _, r := range hakaRetro {
+		i, ok := at[r.item]
+		if !ok {
+			if err := add(content.HakaOffer{Item: r.item, Qty: 1, Price: r.price, Image: images[r.item]}); err != nil {
+				return err
+			}
+			i = len(h.Offers) - 1
+		}
+		o := &h.Offers[i]
+		o.Price, o.ShopID, o.Always, o.Source = r.price, r.id, r.always, "retro"
+	}
 	log.Add("Pirogue de Haka", "%d offres communes et %d offres de quête ; retro_id d'action %d à %d (guess)", hakaCommonOffers, len(hakaQuestOffers),
 		content.HakaRetroIDMin, retroID-1)
-	log.Add("Valeurs devinées", "Pirogue de Haka : %d offres tirées chaque lundi à 4:00 (haka.offers_per_week), troc à %d %% d'énergie (haka.energy)", 12, 0)
+	log.Add("Valeurs devinées", "Pirogue de Haka : %d pièces rares par semaine (haka.offers_per_week, rétro), troc à %d %% d'énergie (haka.energy)", 6, 0)
 	if b.Files == nil {
 		b.Files = map[string]any{}
 	}

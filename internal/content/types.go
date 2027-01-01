@@ -300,7 +300,9 @@ type Recipe struct {
 	UntilQuest string `yaml:"until_quest,omitempty"`
 	MaxOwned   int    `yaml:"max_owned,omitempty"`
 	// Plan is an object to own for the recipe to be offered, kept (the plans of the raft).
-	Plan   string `yaml:"plan,omitempty"`
+	Plan string `yaml:"plan,omitempty"`
+	// Camp is a camp element to have for the recipe to be offered (the alcool needs its still).
+	Camp   string `yaml:"camp,omitempty"`
 	Source string `yaml:"source"`
 }
 

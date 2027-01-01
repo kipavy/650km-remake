@@ -36,7 +36,7 @@ func knows(s *State, r content.Recipe) bool {
 // recipeOpen reports whether the quests allow the recipe (Recipe.Quest, Recipe.UntilQuest).
 func recipeOpen(s *State, r content.Recipe) bool {
 	return (r.Quest == "" || QuestDone(s, r.Quest)) && (r.UntilQuest == "" || !QuestDone(s, r.UntilQuest)) &&
-		(r.Plan == "" || s.Inventory[r.Plan] > 0)
+		(r.Plan == "" || s.Inventory[r.Plan] > 0) && (r.Camp == "" || s.Inventory[r.Camp] > 0)
 }
 
 // Craft advances the clocks and crafts n units of item. A refusal leaves s untouched.

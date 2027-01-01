@@ -432,6 +432,10 @@ func itemsAndRecipes(dir string, log *Log) ([]content.Item, []content.Recipe, er
 			log.Add(topicItems, "recette %s : ingrédients %v du rétro (wiki %v)", id, needs, rec.Needs)
 			rec.Needs, rec.Source = maps.Clone(needs), "retro"
 		}
+		if n, ok := recipeRetroCount[id]; ok {
+			log.Add(topicItems, "recette %s : lot de %d sur le rétro (wiki %d)", id, n, rec.Count)
+			rec.Count, rec.Source = n, "retro"
+		}
 		switch q, isQuest := questRetro[id]; {
 		case isQuest:
 			rec.RetroID, rec.RetroIDSource = q.ID, "retro"

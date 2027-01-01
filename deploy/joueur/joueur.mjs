@@ -185,15 +185,28 @@ async function doStep(page, step) {
   return page.evaluate(READ);
 }
 
-// {"to": "C-5"}: the arrow that brings the player closer to that cell, '' when there (or no arrow helps).
+// Shaolan on foot, row A to I, column 1 to 9: '#' is water (data/islands/shaolan.yaml).
+const LAND = ['#.####..#', '.........', '.........', '#..##....', '###......', '#........', '.........', '.........', '#........'].map((r) => [...r]);
+// {"to": "C-5"}: first arrow of the shortest way on foot to that cell, '' when there or when no way exists.
+// `blocked` holds the "cell arrow" pairs the game refused.
+const blocked = new Set();
 function towards(st, to) {
-  const cell = (t) => { const m = String(t).match(/([A-Z])-?(\d+)/); return m && [m[1].charCodeAt(0), +m[2]]; };
+  const cell = (t) => { const m = String(t).match(/([A-Z])-?(\d+)/); return m && [m[1].charCodeAt(0) - 65, +m[2] - 1]; };
   const a = cell((st.position || '').match(/\(([A-Z]-\d+)\)/)?.[1]), b = cell(to);
   if (!a || !b) return '';
-  const DIR = { d36: [-1, -1], d37: [-1, 0], d38: [-1, 1], d40: [0, -1], d39: [0, 1], d41: [1, -1], d42: [1, 0], d43: [1, 1] };
-  const dist = (r, c) => Math.max(Math.abs(b[0] - r), Math.abs(b[1] - c)) + 0.01 * (Math.abs(b[0] - r) + Math.abs(b[1] - c));
-  const best = (st.deplacements || []).filter((d) => DIR[d]).map((d) => [dist(a[0] + DIR[d][0], a[1] + DIR[d][1]), d]).sort((x, y) => x[0] - y[0])[0];
-  return best && best[0] < dist(a[0], a[1]) ? best[1] : '';
+  const DIR = { d37: [-1, 0], d39: [0, 1], d40: [0, -1], d42: [1, 0], d36: [-1, -1], d38: [-1, 1], d41: [1, -1], d43: [1, 1] };
+  const seen = new Set([a.join()]), queue = [[a, '']];
+  while (queue.length) {
+    const [c, first] = queue.shift();
+    if (c[0] === b[0] && c[1] === b[1]) return first;
+    for (const d in DIR) {
+      const n = [c[0] + DIR[d][0], c[1] + DIR[d][1]];
+      if (LAND[n[0]]?.[n[1]] !== '.' || seen.has(n.join()) || blocked.has(c.join() + d)) continue;
+      if (!first && !(st.deplacements || []).includes(d)) continue;
+      seen.add(n.join()); queue.push([n, first || d]);
+    }
+  }
+  return '';
 }
 
 async function crawl(page) {
@@ -274,6 +287,11 @@ async function cycle(page) {
     }
     const before = st.energie;
     const after = await doStep(page, step);
+    // a refused arrow (water, fence) is never tried again from that cell
+    if (step.vers && !after.skipped && after.position === st.position) {
+      const m = (st.position || '').match(/\(([A-Z])-(\d+)\)/);
+      if (m) blocked.add([m[1].charCodeAt(0) - 65, +m[2] - 1].join() + step.move);
+    }
     // step.times: repeat this step N times before moving on; step.optional: a skip never stops the cycle.
     prog.rep = (prog.rep || 0) + 1;
     if (after.skipped || prog.rep >= (step.times || 1)) { prog.index++; prog.rep = 0; }

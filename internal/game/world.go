@@ -40,7 +40,7 @@ func WorldAt(c *content.Content, cfg config.Config, now time.Time) World {
 		w.RuinSession = dayIn(from, loc)
 	}
 
-	w.HakaWeek = dayIn(hakaWeekStart(now, loc), loc)
+	w.HakaWeek = dayIn(hakaWeekStart(now), time.UTC)
 	if ov.HakaReroll > 0 {
 		w.HakaWeek += fmt.Sprintf("+%d", ov.HakaReroll)
 	}
@@ -97,6 +97,7 @@ var worldKinds = []worldKind{
 	{"temple_", doTemple},
 	{"regate_", doRace},
 	{"appater_", doBait},
+	{"alambic_", doStill},
 }
 
 func worldHandler(kind string) (worldKind, bool) {
@@ -116,7 +117,7 @@ func worldHandler(kind string) (worldKind, bool) {
 func worldActions(s *State, c *content.Content, cfg config.Config, now time.Time) []content.Action {
 	var out []content.Action
 	for _, f := range []func(*State, *content.Content, config.Config, time.Time) []content.Action{
-		hakaActions, ruinActions, questActions, nowelActions, ancientActions, brotherActions, hinaActions, pumpkinActions, templeActions, raceActions, baitActions,
+		hakaActions, ruinActions, questActions, nowelActions, ancientActions, brotherActions, hinaActions, pumpkinActions, templeActions, raceActions, baitActions, stillActions,
 	} {
 		out = append(out, f(s, c, cfg, now)...)
 	}
@@ -126,7 +127,7 @@ func worldActions(s *State, c *content.Content, cfg config.Config, now time.Time
 // WorldActionID maps the retro id of a dynamic world action (action.html?id=) to its action id.
 func WorldActionID(c *content.Content, retroID int) (string, bool) {
 	for _, f := range []func(*content.Content, int) (string, bool){
-		hakaActionID, ruinActionID, questActionID, nowelActionID, ancientActionID, brotherActionID, hinaActionID, pumpkinActionID, templeActionID, raceActionID, baitActionID,
+		hakaActionID, ruinActionID, questActionID, nowelActionID, ancientActionID, brotherActionID, hinaActionID, pumpkinActionID, templeActionID, raceActionID, baitActionID, stillActionID,
 	} {
 		if id, ok := f(c, retroID); ok {
 			return id, true

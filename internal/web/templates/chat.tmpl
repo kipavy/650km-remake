@@ -1,0 +1,40 @@
+{{define "content"}}{{/* Le chat entre amis : notre page (internal/web/chat.go). */}}
+{{template "flash" .Flash}}
+<div class="r-chat{{if .With}} r-ouvert{{end}}" id="chat">
+    <div class="r-amis">
+        <h2>Chat</h2>
+        {{range .Friends}}<a href="/jeu/chat.html?a={{.ID}}"{{if .Current}} class="r-actif"{{end}}><b>{{.Login}}</b>{{if .Unread}}<em>{{.Unread}}</em>{{end}}<small>{{.When}}</small><span>{{.Last}}</span></a>
+        {{else}}<p>Le chat se fait entre amis. <a href="/jeu/trouver_ami.html">Trouver un ami</a></p>{{end}}
+        <p><a href="/jeu/messagerie.html">Messages du jeu et anciens courriers</a></p>
+    </div>
+    <div class="r-fil">
+        {{with .With}}<div class="r-avec"><a href="/jeu/chat.html">‹ Retour</a> <b>{{.Login}}</b></div>
+        <div class="r-bulles" id="chat-bulles">
+            {{range $.Lines}}{{with .Day}}<p class="r-jour">{{.}}</p>{{end}}<div class="r-bulle{{if .Mine}} r-moi{{end}}">{{.Body}}<small>{{.Time}}{{if .Mine}} <span class="{{if .Read}}r-lu{{end}}" title="{{if .Read}}Lu{{else}}Envoyé{{end}}">✓</span>{{end}}</small></div>
+            {{else}}<p class="r-jour">Aucun message pour l'instant. Dites bonjour !</p>{{end}}
+        </div>
+        <form method="post" action="/jeu/chat.html"><input type="hidden" name="_csrf" value="{{$.CSRF}}" /><input type="hidden" name="a" value="{{.ID}}" />
+            <input type="text" name="texte" id="chat-texte" maxlength="{{$.Max}}" autocomplete="off" placeholder="Votre message" aria-label="Votre message" /><button type="submit" class="r-bouton">Envoyer</button></form>
+        {{else}}<p class="r-jour">Choisissez un ami pour lire votre conversation.</p>{{end}}
+    </div>
+</div>
+<script type="text/javascript">
+(function () {
+    var b = document.getElementById('chat-bulles');
+    if (b) b.scrollTop = b.scrollHeight;
+    if (!window.fetch || !window.DOMParser) return;
+    setInterval(function () { // the page again, without touching what is being typed
+        if (document.hidden) return;
+        fetch(location.href, { credentials: 'same-origin' }).then(function (r) { return r.text(); }).then(function (t) {
+            var d = new DOMParser().parseFromString(t, 'text/html');
+            ['#chat-bulles', '.r-amis'].forEach(function (q) {
+                var a = document.querySelector(q), n = d.querySelector(q);
+                if (!a || !n || a.innerHTML === n.innerHTML) return;
+                var bas = a.scrollHeight - a.scrollTop - a.clientHeight < 40;
+                a.innerHTML = n.innerHTML; if (bas) a.scrollTop = a.scrollHeight;
+            });
+        }).catch(function () {});
+    }, 8000);
+})();
+</script>
+{{end}}

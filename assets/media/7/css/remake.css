@@ -1,0 +1,38 @@
+/* Pages propres au remake : boutique de Haka et chat (interface d'origine et interface moderne). */
+.r-haka, .r-chat { box-sizing: border-box; width: 680px; max-width: 100%; margin: 12px 0; font: 13px/1.4 Georgia, serif; color: #3a2a1a; text-align: left; }
+.r-haka *, .r-chat * { box-sizing: border-box; }
+.r-haka h2, .r-haka h3, .r-chat h2 { background: none; margin: 0; padding: 0; height: auto; width: auto; font: bold 18px/1.3 Georgia, serif; color: #4b6b1a; text-indent: 0; }
+.r-haka p { margin: 4px 0; }
+.r-tete { display: flex; align-items: center; gap: 12px; justify-content: space-between; }
+.r-bourse { text-align: center; background: #fff4d6; border: 1px solid #e3c27a; border-radius: 10px; padding: 6px 14px; }
+.r-bourse small { display: block; color: #7a5a1a; } .r-bourse b { font-size: 20px; }
+.r-avis { background: #fff4ee; border: 1px solid #c9825e; border-radius: 8px; padding: 8px 12px; }
+.r-rayon { margin-top: 14px; background: #f8f1df; border: 1px solid #e0d0b4; border-radius: 12px; padding: 10px; }
+.r-rayon h3 { font-size: 14px; } .r-rayon h3 small { font-weight: normal; font-size: 12px; color: #6b5a40; }
+.r-rayon h3 em { float: right; font-style: normal; font-size: 11px; background: #4b6b1a; color: #fff; border-radius: 9px; padding: 2px 9px; }
+.r-rare { background: #eef4dc; border-color: #b9cf85; }
+.r-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px; margin-top: 8px; }
+.r-article { display: flex; flex-direction: column; align-items: center; gap: 3px; background: #fffdf6; border: 1px solid #d9c8a4; border-radius: 10px; padding: 8px 4px; text-align: center; }
+.r-article img { width: 45px; height: 45px; object-fit: contain; } .r-article b { font-size: 12px; line-height: 1.2; min-height: 29px; }
+.r-article span { color: #4b6b1a; font-weight: bold; } .r-article input { width: 64px; text-align: center; font-size: 14px; padding: 3px; }
+.r-choisi { border-color: #6f9a1f; box-shadow: 0 0 0 2px #c7dd94; } .r-pris { opacity: .55; }
+.r-total { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 12px; padding: 10px 14px; background: #fff; border: 1px solid #b9cf85; border-radius: 12px; }
+.r-bouton { border: 0; border-radius: 8px; background: #5d8a14; color: #fff; font: bold 14px Georgia, serif; padding: 9px 18px; cursor: pointer; } .r-bouton:disabled { background: #b9b6a8; cursor: default; }
+.r-note { font-size: 12px; color: #6b5a40; }
+.r-chat { display: flex; height: 520px; border: 1px solid #e0d0b4; border-radius: 12px; overflow: hidden; background: #fffaf0; }
+.r-amis { width: 230px; flex: none; overflow-y: auto; border-right: 1px solid #e0d0b4; } .r-amis h2, .r-amis p { padding: 10px 12px; margin: 0; }
+.r-amis > a { display: grid; grid-template-columns: 1fr auto auto; gap: 2px 6px; padding: 9px 12px; border-top: 1px solid #efe4cc; text-decoration: none; color: inherit; text-align: left; }
+.r-amis > a:hover, .r-amis > a.r-actif { background: #eef4dc; } .r-amis small { color: #6b5a40; } .r-amis span { grid-column: 1 / -1; color: #6b5a40; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.r-amis em { background: #c8372a; color: #fff; font: bold 11px/17px Arial, sans-serif; border-radius: 9px; min-width: 17px; text-align: center; padding: 0 4px; }
+.r-amis > a b { text-align: left; }
+.r-fil { flex: 1; min-width: 0; display: flex; flex-direction: column; } .r-avec { padding: 10px 12px; border-bottom: 1px solid #e0d0b4; }
+.r-bulles { flex: 1; overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 6px; } .r-jour { text-align: center; color: #6b5a40; font-size: 12px; margin: 8px; }
+.r-bulle { align-self: flex-start; max-width: 78%; background: #fff; border: 1px solid #e0d0b4; border-radius: 4px 12px 12px 12px; padding: 7px 10px; overflow-wrap: anywhere; white-space: pre-wrap; }
+.r-bulle.r-moi { align-self: flex-end; background: #e6f0cb; border-color: #c7dd94; border-radius: 12px 4px 12px 12px; } .r-bulle small { display: block; text-align: right; font-size: 10px; color: #6b5a40; }
+.r-bulle small span { font-style: normal; font-weight: bold; color: #9a927e; } .r-bulle small span.r-lu { color: #2f8a1d; }
+.r-fil form { display: flex; gap: 8px; padding: 10px; border-top: 1px solid #e0d0b4; margin: 0; } .r-fil form input[type=text] { flex: 1; min-width: 0; font-size: 16px; padding: 7px 10px; border: 1px solid #cdb98f; border-radius: 8px; }
+.r-pastille { display: inline-block; min-width: 17px; border-radius: 9px; background: #c8372a; color: #fff; font: bold 11px/17px Arial, sans-serif; text-align: center; padding: 0 3px; margin-left: 4px; }
+@media (max-width: 640px) {
+    .r-chat { height: calc(100dvh - 190px); min-height: 360px; } .r-amis { width: 100%; border: 0; } .r-fil { display: none; }
+    .r-ouvert .r-amis { display: none; } .r-ouvert .r-fil { display: flex; } .r-tete { flex-wrap: wrap; }
+}

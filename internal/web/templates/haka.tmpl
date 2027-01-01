@@ -1,0 +1,40 @@
+{{define "content"}}{{/* La boutique de la pirogue : notre page (internal/web/haka.go), marche aussi sans script. */}}
+{{template "flash" .Flash}}
+<div class="r-haka">
+    <div class="r-tete">
+        <div><h2>La pirogue de Haka</h2><p>« Moi Haka ! Toi donner points d'aventure, Haka donner grands trésors. »</p></div>
+        <div class="r-bourse"><small>Vos points d'aventure</small><b id="haka-solde">{{.Points}}</b></div>
+    </div>
+    {{if not .Here}}<p class="r-avis">Haka n'est pas ici. Rejoignez sa pirogue pour échanger ; en attendant, vous pouvez regarder son étal.</p>{{end}}
+    <form method="post" action="/jeu/haka.html" id="haka-commande">
+        <input type="hidden" name="_csrf" value="{{.CSRF}}" />
+        {{range $sh := .Shelves}}<div class="r-rayon{{if .Rare}} r-rare{{end}}">
+            <h3>{{.Title}} <small>{{.Hint}}</small>{{with .Note}}<em>{{.}}</em>{{end}}</h3>
+            <div class="r-grille">
+            {{range .Articles}}<div class="r-article{{if not .Max}} r-pris{{end}}"{{with .Desc}} title="{{.}}"{{end}}>
+                <img src="{{.Image}}" alt="" />
+                <b>{{if gt .Qty 1}}{{.Qty}} x {{end}}{{.Name}}</b>
+                <span>{{.Price}} {{if .Bait}}boîtes d'asticots{{else}}PA{{end}}</span>
+                {{if not .Max}}<small>déjà pris</small>{{else if $.Here}}<input type="number" min="0" max="{{.Max}}" value="0" name="{{.ID}}" aria-label="Quantité : {{.Name}}"{{if not .Bait}} data-prix="{{.Price}}"{{end}} />{{end}}
+            </div>{{end}}
+            </div>
+        </div>{{end}}
+        {{if .Here}}<div class="r-total"><span>Total : <b id="haka-total">0</b> PA</span><span>Il vous restera <b id="haka-reste">{{.Points}}</b> PA</span><button type="submit" class="r-bouton">Échanger</button></div>
+        <p class="r-note">Un conseil : si vous dépensez vos points pendant un objectif de points d'aventure, il faudra les regagner.</p>{{end}}
+    </form>
+    <p class="r-note"><a href="/jeu/jouer.html">Au revoir Haka</a></p>
+</div>
+<script type="text/javascript">
+(function () {
+    var f = document.getElementById('haka-commande'), t = document.getElementById('haka-total'), r = document.getElementById('haka-reste');
+    if (!t) return;
+    var solde = {{.Points}}, b = f.querySelector('button');
+    function compter() {
+        var somme = 0, n = 0;
+        f.querySelectorAll('input[type=number]').forEach(function (i) { var q = Math.max(0, parseInt(i.value, 10) || 0); n += q; somme += q * (+i.getAttribute('data-prix') || 0); i.parentNode.classList.toggle('r-choisi', q > 0); });
+        t.textContent = somme; r.textContent = solde - somme; b.disabled = !n || somme > solde;
+    }
+    f.addEventListener('input', compter); compter();
+})();
+</script>
+{{end}}

@@ -30,6 +30,12 @@ func loadUpdates(dir string, c *Content) error {
 	if err := addWorldItems(file, c, c.Updates.Items); err != nil {
 		return err
 	}
+	for _, it := range c.Updates.Items { // an element that continues an existing chain
+		if from, ok := c.Items[it.EvolvesFrom]; it.EvolvesFrom != "" && ok {
+			from.EvolvesTo, from.EvolvesSource = it.ID, "retro" // the updates are those of the retro
+			c.Items[from.ID] = from
+		}
+	}
 	for _, a := range c.Updates.Animals {
 		if _, dup := c.Animals[a.ID]; dup {
 			return fmt.Errorf("%s: animal %q already exists", file, a.ID)

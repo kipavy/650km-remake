@@ -34,10 +34,10 @@ func hakaMini(t *testing.T) *content.Content {
 func TestHakaWeeklyStock(t *testing.T) {
 	c := hakaMini(t)
 	cfg := config.Default()
-	mon := paris(2026, 11, 30, 4, 0)
+	mon := time.Date(2026, 11, 30, 0, 0, 0, 0, time.UTC)
 	stock := WorldAt(c, cfg, mon).HakaStock
-	if len(stock) != 12 {
-		t.Fatalf("stock %v, want 12 offers", stock)
+	if len(stock) != 6 {
+		t.Fatalf("stock %v, want 6 offers", stock)
 	}
 	seen := map[string]bool{}
 	for _, id := range stock {
@@ -47,13 +47,13 @@ func TestHakaWeeklyStock(t *testing.T) {
 		}
 		seen[id] = true
 	}
-	for _, at := range []time.Time{mon.Add(time.Minute), paris(2026, 12, 3, 12, 0), paris(2026, 12, 7, 3, 59)} {
+	for _, at := range []time.Time{mon.Add(time.Minute), paris(2026, 12, 3, 12, 0), time.Date(2026, 12, 6, 23, 59, 0, 0, time.UTC)} {
 		if got := WorldAt(c, cfg, at).HakaStock; !reflect.DeepEqual(got, stock) {
 			t.Errorf("%v: stock %v, want %v", at, got, stock)
 		}
 	}
-	next := WorldAt(c, cfg, paris(2026, 12, 7, 4, 0)).HakaStock
-	if len(next) != 12 || reflect.DeepEqual(next, stock) {
+	next := WorldAt(c, cfg, time.Date(2026, 12, 7, 0, 0, 0, 0, time.UTC)).HakaStock
+	if len(next) != 6 || reflect.DeepEqual(next, stock) {
 		t.Errorf("next week: %v", next)
 	}
 	if prev := WorldAt(c, cfg, mon.Add(-time.Minute)).HakaStock; reflect.DeepEqual(prev, stock) {
@@ -187,5 +187,47 @@ func TestHakaPricePerLevel(t *testing.T) {
 		if got := hakaPrice(&s, o); got != want {
 			t.Errorf("level %d: price %d, want %d", level, got, want)
 		}
+	}
+}
+
+func TestHakaShopOrder(t *testing.T) {
+	c, cfg := loadReal(t), config.Default()
+	at := paris(2026, 12, 1, 12, 0)
+	s := NewState(c, cfg, beach, at)
+	s.Pos, _ = findTerrain(c, content.HakaTerrain)
+	s.AP = 1100
+	shop := HakaShop(&s, c, cfg, at)
+	if !shop.Here || len(shop.Permanent) != 16 || len(shop.Rare) != 6 || shop.Left <= 0 || shop.Left > 7*24*time.Hour {
+		t.Fatalf("shop: here %v, %d permanent, %d rare, left %v", shop.Here, len(shop.Permanent), len(shop.Rare), shop.Left)
+	}
+	rare := shop.Rare[0].Offer
+	order := func(b map[string]int) error {
+		_, err := HakaOrder(&s, c, cfg, b, at)
+		return err
+	}
+	for name, b := range map[string]map[string]int{
+		"empty": {}, "two of a rare piece": {rare.ID: 2}, "unknown": {"haka_inconnu": 1}, "negative": {"haka_ficelle": -1},
+		"too dear": {rare.ID: 1, "haka_ficelle": 11}, "quest not under way": {"haka_gant_vert": 1},
+	} {
+		before := clone(s)
+		if err := order(b); err == nil || !reflect.DeepEqual(s, before) {
+			t.Errorf("%s: err %v, state changed %v", name, err, !reflect.DeepEqual(s, before))
+		}
+	}
+	if err := order(map[string]int{rare.ID: 1, "haka_ficelle": 10}); err != nil || s.AP != 0 || s.Inventory["ficelle"] != 10 || s.Inventory[rare.Item] != 1 {
+		t.Fatalf("order: %v, AP %d, %v", err, s.AP, s.Inventory)
+	}
+	// The rare piece is gone for the week, in the shop as among the actions, and back another week when it is drawn.
+	s.AP = 5000
+	if err := order(map[string]int{rare.ID: 1}); err == nil {
+		t.Error("the same rare piece twice in a week")
+	}
+	if hasAction(Available(&s, c, cfg, at), rare.ID) || HakaShop(&s, c, cfg, at).Rare[0].Max != 0 {
+		t.Error("the rare piece is still offered")
+	}
+	// Away from the pirogue the shop can be read, not used.
+	s.Pos = beach
+	if HakaShop(&s, c, cfg, at).Here || order(map[string]int{"haka_ficelle": 1}) == nil {
+		t.Error("trade away from the pirogue")
 	}
 }

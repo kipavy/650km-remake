@@ -58,6 +58,7 @@
 {{/* #actions-objet : vide dans la capture. guess : il porte les pièges posés sur la case, donc rafraîchi par l'AJAX
      (bloc 13). Les actions de campement ne sont pas ici : le rétro les liste sur campement.html (actionner.html). */}}
 {{define "bloc_actions_obj"}}
+                {{if .AtHaka}}<p class="piege-pose" style="clear:both"><a href="/jeu/haka.html"><b>Composer une commande chez Haka</b></a></p>{{end}}{{/* retro 2026-12-31 : la boutique de la pirogue */}}
                 {{range .Traps}}<p class="piege-pose" style="clear:both">{{.}}</p>{{end}}
             {{end}}
 

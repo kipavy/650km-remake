@@ -685,6 +685,17 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### Haka, chat, alambics, recettes (version 1.18)
+
+- **Haka** (`retro` `haka.jsp?a=etal`, 01/01/2027) : 16 articles permanents et 6 rares, numéros, prix à l'unité, un seul exemplaire de chaque
+  pièce rare par semaine, changement le lundi à 0 h UTC (« reste » en secondes). `guess` : les autres offres communes du wiki rejoignent les
+  rares à 1000 PA. Les offres de quête et de saison restent celles du wiki et du forum.
+- **Chat** (`retro` news du 31/12/2026) : notre page et notre table `chat_lines`, hors de la limite de la boîte ; `guess` : 500 caractères
+  par message, 300 messages gardés par conversation.
+- **Alambics** (`retro` même news, sans chiffres) : `guess` : quantités, livres, 1, 2 et 3 fioles. La recette de l'alcool demande l'alambic en
+  tôle, comme sur le wiki.
+- **Recettes** (`retro` `fabrication.html`, niveau 14) : 33 numéros, 7 listes d'ingrédients, 1 lot, titres et ordre des rubriques.
+
 ### Tir aux lapins et classements (version 1.17)
 
 - **Tir aux lapins** (`retro` `extras.html`, `classement_semaine_lapin.html`, `historique_lapin.html` ; `wiki` `Tir au lapin.wiki` et son écran titre) :

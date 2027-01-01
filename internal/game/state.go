@@ -61,10 +61,11 @@ type State struct {
 
 	// Friends is the number of friends, FriendsAll whether every other survivor is one: they live in the store, the web
 	// layer sets them before the objectives are read or a level is passed.
-	Friends    int       `json:"-"`
-	FriendsAll bool      `json:"-"`
-	Referral   *Referral `json:",omitempty"` // rewards of parrainage.html (referral.go)
-	NewsSeen   int       `json:",omitempty"` // id of the last news read (accueil.html)
+	Friends    int               `json:"-"`
+	FriendsAll bool              `json:"-"`
+	Referral   *Referral         `json:",omitempty"` // rewards of parrainage.html (referral.go)
+	HakaTaken  map[string]string `json:",omitempty"` // rare pieces of Haka already taken: offer id -> World.HakaWeek
+	NewsSeen   int               `json:",omitempty"` // id of the last news read (accueil.html)
 
 	WeatherDay   string               `json:",omitempty"` // game day whose weather is applied (weather.go)
 	Rabbit       *RabbitHunt          `json:",omitempty"` // le tir aux lapins (rabbit.go), replaced and never changed in place

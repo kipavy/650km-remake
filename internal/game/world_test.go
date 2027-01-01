@@ -26,12 +26,12 @@ func TestWorldAtDeterministic(t *testing.T) {
 	if WorldAt(c, b, now).HakaSeed == w1.HakaSeed {
 		t.Error("another seed draws the same Haka stock")
 	}
-	// The Haka week starts on Monday at 4:00 (Paris).
-	if got := WorldAt(c, a, paris(2026, 12, 7, 3, 59)); got.HakaWeek != "2026-11-30" || got.HakaSeed != w1.HakaSeed {
-		t.Errorf("Monday 3:59: %+v", got)
+	// The Haka week starts on Monday at 0:00 UTC.
+	if got := WorldAt(c, a, paris(2026, 12, 7, 0, 59)); got.HakaWeek != "2026-11-30" || got.HakaSeed != w1.HakaSeed {
+		t.Errorf("Monday 0:59: %+v", got)
 	}
-	if got := WorldAt(c, a, paris(2026, 12, 7, 4, 0)); got.HakaWeek != "2026-12-07" || got.HakaSeed == w1.HakaSeed {
-		t.Errorf("Monday 4:00: %+v", got)
+	if got := WorldAt(c, a, paris(2026, 12, 7, 1, 0)); got.HakaWeek != "2026-12-07" || got.HakaSeed == w1.HakaSeed {
+		t.Errorf("Monday 1:00: %+v", got)
 	}
 	if got := WorldAt(c, a, paris(2026, 12, 20, 12, 0)); !got.NowelOpen {
 		t.Errorf("20/12: Nowel closed: %+v", got)

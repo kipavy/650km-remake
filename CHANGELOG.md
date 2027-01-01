@@ -3,6 +3,21 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.18.0
+
+Les nouveautés de jeu du rétro officiel du 31 décembre 2026.
+
+- **La boutique de Haka** : une page pour composer sa commande et tout échanger d'un coup. Les seize articles permanents, leurs prix et les six
+  trésors de la semaine sont ceux du rétro. Une pièce rare de chaque par survivant et par semaine, renouvelées le lundi.
+- **Le chat entre amis** : bulles, heure, crochet vert à la lecture. La messagerie garde les messages automatiques et les anciens courriers.
+- **Les alambics en fer et en cuivre** : chacun a son moût et sa marmite ; l'action « Fabriquer de l'alcool » dit ce qu'elle consomme et ce qui
+  manque. La marmite, la plaque et l'alambic en cuivre se fabriquent.
+- **Recettes vérifiées** : 43 recettes comparées à la page Fabrication du rétro, huit corrigées (boomerang en os, machette à bois, bêche,
+  casserole en tôle, fil de fer, plaque en tôle, fosse à ours, pointe en tôle).
+
+Estimé, faute de relevé : les pièces rares des autres semaines (à 1000 points, comme toutes celles vues), les quantités des recettes en fer et en
+cuivre et le nombre de fioles des alambics (1, 2 et 3).
+
 ## v1.17.0
 
 - **Le tir aux lapins** est de retour dans les mini-jeux : une partie de 60 secondes par jour, 50 silex, lapins roses, bleus ou au pseudo d'un
