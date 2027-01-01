@@ -47,7 +47,7 @@ func loadTemplatesFS(fsys fs.FS) map[string]*pageTemplate {
 	for _, f := range files {
 		base := path.Base(f)
 		switch {
-		case base == "layout_public.tmpl":
+		case base == "layout_public.tmpl", modernFile(base):
 		case sharedTemplate(base):
 			shared = append(shared, f)
 			if strings.HasPrefix(base, "blocs_") || strings.HasPrefix(base, "bloc_") {
@@ -84,6 +84,7 @@ func loadTemplatesFS(fsys fs.FS) map[string]*pageTemplate {
 		check(p, append(slices.Clone(shared), "templates/"+p+".tmpl")...)
 		pages[p] = template.Must(template.ParseFS(fsys, append(slices.Clone(shared), "templates/"+p+".tmpl")...))
 	}
+	addModern(fsys, pages, shared, pagesFound, check)
 	check("blocs", blocs...)
 	// the blocks alone, for the answers of ajax.go
 	pages["blocs"] = template.Must(template.ParseFS(fsys, blocs...))
@@ -130,7 +131,13 @@ func (s *server) publicData() (publicData, error) {
 
 func (s *server) render(w http.ResponseWriter, name string, data any) {
 	var buf bytes.Buffer
-	if err := s.pages[name].ExecuteTemplate(&buf, templateRoot(name), data); err != nil {
+	page, root := s.pages[name], templateRoot(name)
+	if b, ok := data.(interface{ modernPage(string) string }); ok {
+		if m := s.pages[b.modernPage(name)]; m != nil {
+			page, root = m, modernLayout
+		}
+	}
+	if err := page.ExecuteTemplate(&buf, root, data); err != nil {
 		s.serverError(w, err)
 		return
 	}

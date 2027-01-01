@@ -111,12 +111,13 @@ type optionsData struct {
 
 // optionMessages are the flashes of the toggles (guess): [on, off].
 var optionMessages = map[string][2]string{
-	"flash":  {"Les en-têtes flash sont désactivés.", "Les en-têtes flash sont réactivés."},
-	"bulles": {"Les infobulles sont désactivées.", "Les infobulles sont réactivées."},
-	"amitie": {"Les demandes d'amitié sont bloquées.", "Les demandes d'amitié sont de nouveau acceptées."},
+	"flash":   {"Les en-têtes flash sont désactivés.", "Les en-têtes flash sont réactivés."},
+	"bulles":  {"Les infobulles sont désactivées.", "Les infobulles sont réactivées."},
+	"moderne": {"L'interface moderne est activée.", "L'interface d'origine est de retour."},
+	"amitie":  {"Les demandes d'amitié sont bloquées.", "Les demandes d'amitié sont de nouveau acceptées."},
 }
 
-// options is GET /jeu/options.html[?action=flash|bulles|amitie|pause]. An action changes the account: it refuses
+// options is GET /jeu/options.html[?action=flash|bulles|moderne|amitie|pause]. An action changes the account: it refuses
 // cross-site requests, then goes back to options.html with a flash.
 func (s *server) options(w http.ResponseWriter, r *http.Request) {
 	action := r.URL.Query().Get("action")

@@ -3,6 +3,17 @@
 Chaque section devient la page de sa [release](../../releases) (`.github/workflows/release.yml`). Le détail des sources et des
 valeurs estimées est dans [`data/CHANGES.md`](data/CHANGES.md) et [`docs/fidelity.md`](docs/fidelity.md).
 
+## v1.19.0
+
+- **Interface moderne, au choix** dans les Options ; celle de 2009 reste par défaut. L'idée vient de la nouvelle interface du rétro officiel, le
+  dessin et le code sont propres au remake.
+  - Page de jeu en cartes : les huit cases voisines se touchent pour s'y déplacer, jauges, équipement, actions, journal des dernières actions,
+    objectifs, « Repas conseillé ». Au clavier : flèches pour bouger, 1 à 9 pour agir.
+  - Fabrication : toutes les recettes connues sur une page, recherche par objet ou ingrédient, catégories, favoris, « Fabricable maintenant ».
+  - Bibliothèque par séries, livres manquants en pâle ; équipement avec la solidité de chaque pièce.
+  - Téléphone : menu déroulant et barre de raccourcis en bas.
+- Les autres pages (campement, trocs, messagerie, mini-jeux, ruines…) gardent leur contenu d'origine dans le nouveau cadre.
+
 ## v1.18.0
 
 Les nouveautés de jeu du rétro officiel du 31 décembre 2026.

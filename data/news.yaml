@@ -1,4 +1,11 @@
 # News du remake (/jeu/accueil.html), la plus récente en tête ; l'id croît avec le temps. Nos textes, pas ceux du rétro.
+- id: 20
+  title: "Version 1.19 : l'interface moderne, au choix"
+  date: 01/01/2027
+  paragraphs:
+    - "Le jeu a une seconde interface. Elle réunit sur une page votre case et ses voisines, vos jauges, votre équipement, les actions, les objectifs et le repas. Elle marche aussi au téléphone."
+    - "La fabrication a une recherche, des favoris et un filtre « Fabricable maintenant ». La bibliothèque range vos livres sur des étagères et montre en pâle ceux qui vous manquent."
+    - "L'interface d'origine reste celle par défaut. Pour changer, allez dans Options, puis « Essayer l'interface moderne ». Vous pouvez revenir en arrière quand vous voulez."
 - id: 19
   title: "Version 1.18 : la pirogue de Haka et le chat"
   date: 01/01/2027

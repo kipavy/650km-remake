@@ -1,0 +1,15 @@
+{{/* Équipement de l'interface moderne : ce qui est porté avec sa solidité, et tout ce qu'on peut équiper. */}}
+{{define "page"}}
+<div class="m-jouer">
+    {{template "flash" .Flash}}
+    <section class="m-carte"><h2>Équipement porté</h2>
+        <p class="m-chiffres"><span><b>{{.Attack}}</b> attaque</span><span><b>{{.Defense}}</b> défense</span></p>
+        <div class="m-portes">{{range .Worn}}<div class="m-porte{{if not .View}} m-vide{{end}}">{{with .View}}<img src="{{.Image}}" alt="" />{{end}}<div><small>{{.Label}}</small>{{with .View}}<b>{{.Name}}</b><u class="m-{{if gt .Percent 50}}vert{{else if gt .Percent 25}}orange{{else}}rouge{{end}}"><i style="width:{{.Percent}}%"></i></u><small>{{if .Solidity}}{{.Solidity}}{{else}}ne s'use pas{{end}}</small>{{else}}<b>rien</b>{{end}}</div></div>{{end}}</div>
+    </section>
+    <section class="m-carte"><h2>Dans mon sac</h2>
+        {{range .Elements}}<div class="m-objet"><img src="{{.Image}}" alt="" /><div><b>{{.Name}}</b> <small>{{.Stock}}</small>{{range .Desc}}<small class="m-l">{{.}}</small>{{end}}</div>
+            <form action="{{.EquipAction}}" method="post"><input type="hidden" name="_csrf" value="{{.CSRF}}" /><button type="submit" name="equip" value="{{.ID}}" class="r-bouton">Équiper</button></form></div>
+        {{else}}<p class="m-sous">Rien d'autre à équiper. Fabriquez des armes et des vêtements, ou cherchez-en sur l'île.</p>{{end}}
+    </section>
+</div>
+{{end}}

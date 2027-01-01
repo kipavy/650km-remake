@@ -11,18 +11,18 @@ func TestOptionsToggle(t *testing.T) {
 	if o, err := s.Options(a); err != nil || o != (UserOptions{}) {
 		t.Fatalf("default: %+v %v", o, err)
 	}
-	for _, name := range []string{"flash", "bulles", "amitie"} {
+	for _, name := range []string{"flash", "bulles", "amitie", "moderne"} {
 		if on, err := s.ToggleOption(a, name); err != nil || !on {
 			t.Fatalf("%s on: %v %v", name, on, err)
 		}
 	}
-	if o, _ := s.Options(a); o != (UserOptions{true, true, true}) {
+	if o, _ := s.Options(a); o != (UserOptions{NoFlash: true, NoBulles: true, BlockInvites: true, Modern: true}) {
 		t.Errorf("all on: %+v", o)
 	}
 	if on, err := s.ToggleOption(a, "bulles"); err != nil || on {
 		t.Fatalf("bulles off: %v %v", on, err)
 	}
-	if o, _ := s.Options(a); o != (UserOptions{NoFlash: true, BlockInvites: true}) {
+	if o, _ := s.Options(a); o != (UserOptions{NoFlash: true, BlockInvites: true, Modern: true}) {
 		t.Errorf("after: %+v", o)
 	}
 	if _, err := s.ToggleOption(a, "no_flash = 0, is_admin"); !errors.Is(err, ErrUnknownOption) {

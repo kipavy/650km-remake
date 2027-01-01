@@ -35,7 +35,9 @@ type pageBase struct {
 
 	ChatUnread int // chat lines not read yet: the number next to Messagerie
 
-	Options store.UserOptions // options.html of the player (flash headers, tooltips)
+	Options store.UserOptions // options.html of the player (flash headers, tooltips, modern interface)
+
+	Original bool // in the modern interface, show the original content of a page that has a modern one (ruins)
 }
 
 // menuIcons maps a page to its #menu-jeu icon; jouer.html has none (capture of the retro, jouer.html).

@@ -174,6 +174,7 @@ type actionView struct {
 	ID, Name, Image string
 	RetroID         int // a#<RetroID>, action.html?id=<RetroID>
 	Energy          int
+	Haka            bool // an offer of Haka: the modern interface has one button for the whole shop
 }
 
 // islandOption is an option of a select (admin correction of a player's island).
@@ -227,6 +228,8 @@ type jeuData struct {
 	CanLevelUp      bool
 	Journal         []string // log lines shown once
 	Combat          *combatView
+
+	modernJeu
 }
 
 type gainView struct {
@@ -354,7 +357,7 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 	}
 	en := min(max(st.Vitals[content.Energie], 0), 100)
 	_, enLevel := vitalLevel(content.Energie, en) // same thresholds as the small bars
-	d.Energy = vitalView{Key: "energie", Name: "Energie", Value: en, Colour: barColours[enLevel], Width: barWidth(en, 24)}
+	d.Energy = vitalView{Key: "energie", Name: "Energie", Value: en, Level: enLevel, Colour: barColours[enLevel], Width: barWidth(en, 24)}
 
 	for _, tr := range game.TrapsAt(st, st.Pos) {
 		next := "prêt à relever"
@@ -364,7 +367,8 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 		d.Traps = append(d.Traps, fmt.Sprintf("Piège posé ici : %s (%d relève(s), %s)", s.name(tr.Item), tr.Uses, next))
 	}
 	view := func(a content.Action) actionView {
-		return actionView{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy, RetroID: a.RetroID}
+		return actionView{ID: a.ID, Name: a.Name, Image: imgURL(a.Image), Energy: a.Energy, RetroID: a.RetroID,
+			Haka: strings.HasPrefix(a.Kind, "haka_")}
 	}
 	for _, a := range game.Available(st, c, s.cfg, now) {
 		switch {
@@ -431,6 +435,10 @@ func (s *server) jeuData(r *http.Request, st *game.State) jeuData {
 		d.Objectives = append(d.Objectives, v)
 	}
 	d.CanLevelUp = allDone && game.HasLevel(c, st.Level+1)
+	if d.Options.Modern {
+		d.Original = d.Monde.B.InRuin // the rooms of the ruins keep their page
+		d.modernJeu = s.modernJeu(st)
+	}
 	return d
 }
 

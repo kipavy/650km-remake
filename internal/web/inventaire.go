@@ -410,6 +410,14 @@ func (s *server) inventairePage(def *invPageDef) http.HandlerFunc {
 			return
 		}
 		d := invData{pageBase: s.base(w, r, &st), Path: def.Path, Title: def.Title}
+		if def.Tmpl == "livres" && d.Options.Modern {
+			s.render(w, "livres", s.modernBooks(d.pageBase, &st))
+			return
+		}
+		if def.Tmpl == "equipement" && d.Options.Modern {
+			s.render(w, "equipement", s.modernEquip(d, def, &st))
+			return
+		}
 		sub := def.pick(r.URL.Query().Get("id"))
 		for _, m := range def.Subs {
 			d.Menu = append(d.Menu, invMenuEntry{ID: m.ID, Label: m.Label})

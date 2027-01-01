@@ -685,6 +685,12 @@ dévoilé), pas de vérification de la machine, et rien du tableau lié au méc�
   feuilles, clé magique, compteur kilométrique, cube philosophal, chariot vide ; durée de 10 jours de la hache et de la pioche ;
   aptitudes de construction (Bivouac, Construction, Architecture).
 
+### Interface moderne (version 1.19)
+
+- Écart voulu, au choix du joueur (`user_options.modern`, 0 par défaut) : `moderne.tmpl`, `m_*.tmpl`, `moderne.css`, `moderne.js`. Les règles
+  du jeu, les routes et les numéros d'action sont les mêmes ; rien n'est repris du code ni des textes de l'interface 2027 du rétro.
+- Une case jamais visitée reste « Inexploré », comme sur la carte. Les favoris de fabrication sont gardés dans le navigateur.
+
 ### Haka, chat, alambics, recettes (version 1.18)
 
 - **Haka** (`retro` `haka.jsp?a=etal`, 01/01/2027) : 16 articles permanents et 6 rares, numéros, prix à l'unité, un seul exemplaire de chaque

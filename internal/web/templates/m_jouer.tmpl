@@ -1,0 +1,53 @@
+{{/* La page de jeu de l'interface moderne. Après une action, le script relit #m-etat et la barre du haut dans jouer.html. */}}
+{{define "page"}}
+<div class="m-jouer">
+<div id="m-etat">
+    <div class="m-rang m-rang-3">
+        <section class="m-carte"><h2>Ma case <small>{{if .AtCamp}}Campement{{else}}{{.Terrain.Name}}{{end}} · {{.CoordDash}}</small></h2>
+            <div class="m-voisins">{{range .Around}}{{if .Here}}<div class="m-case m-moi"{{with .Tile}} style="background-image:url('{{.}}')"{{end}}><span>{{if $.AtCamp}}Campement{{else}}Vous êtes ici{{end}}</span></div>
+            {{else if .MoveID}}<button type="button" class="m-case{{if not .Tile}} m-inconnue{{end}}" data-act="{{.MoveID}}" data-dir="{{.Dir}}" title="{{.DirName}} : {{.Name}}"{{with .Tile}} style="background-image:url('{{.}}')"{{end}}><em aria-hidden="true">{{.Arrow}}</em><span>{{.Name}}</span></button>
+            {{else}}<div class="m-case m-eau"><span>{{.Name}}</span></div>{{end}}{{end}}</div>
+            <p class="m-sous"><img src="{{.Weather.Image}}" alt="" /> {{.Weather.Name}} sur {{.Island}} · <a href="/jeu/carte.html">voir la carte</a></p>
+        </section>
+        <section class="m-carte"><h2>{{.Login}} <small>niveau {{.LevelShown}}{{if .HasDays}} · {{.Days}} jour(s) sur l'île{{end}}</small></h2>
+            <div class="m-jauge m-{{.Energy.Level}}"><span>Énergie</span><b>{{.Energy.Value}} %</b><u><i style="width:{{.Energy.Value}}%"></i></u></div>
+            {{range .Vitals}}<div class="m-jauge m-{{.Level}}" data-v="{{.Key}}" data-n="{{.Value}}"><span>{{.Name}}</span><b>{{.Label}}</b><u><i style="width:{{.Value}}%"></i></u></div>{{end}}
+            {{with .Disease}}<p class="m-malade">{{.Name}}{{if .Effect}} ({{.Effect}}){{end}} jusqu'au {{.Until}}. <a href="/jeu/bidouilles.html?id=32">Se soigner</a></p>{{end}}
+            {{with .Tea}}<a class="m-the" href="/jeu/utiliser.html?id={{.ID}}"><img src="{{.Image}}" alt="" /> Boire un sachet de thé <small>il en reste {{.Qty}}</small></a>{{end}}
+        </section>
+        <section class="m-carte"><h2>Équipement <small><a href="/jeu/equipement.html">gérer</a></small></h2>
+            <p class="m-chiffres"><span><b>{{.Attack}}</b> attaque</span><span><b>{{.Defense}}</b> défense</span></p>
+            <div class="m-tenue">{{range .Worn}}<div class="m-piece{{if not .View}} m-vide{{end}}" title="{{.Label}}{{with .View}} : {{.Name}}{{with .Solidity}} ({{.}}){{end}}{{end}}">{{if .View}}<img src="{{.View.Image}}" alt="{{.View.Name}}" /><u><i style="width:{{.View.Percent}}%"></i></u>{{else}}<span>{{.Label}}</span>{{end}}</div>{{end}}</div>
+        </section>
+    </div>
+    {{if .CanLevelUp}}<form method="post" action="/jeu/niveau_suivant.html" class="m-niveau"><input type="hidden" name="_csrf" value="{{.CSRF}}" /><button type="submit" class="r-bouton">Objectifs remplis : passer au niveau suivant</button></form>{{end}}
+    <section class="m-carte"><h2>Que faire ici ?</h2>
+        <div class="m-actions">{{range .Actions}}{{if not .Haka}}<button type="button" data-act="{{.RetroID}}">{{if .Image}}<img src="{{.Image}}" alt="" />{{end}}<span>{{.Name}}</span></button>{{end}}{{end}}
+        {{if .AtHaka}}<a href="/jeu/haka.html"><img src="/wiki-img/83968792.gif" alt="" /><span>Voir la boutique de Haka</span></a>{{end}}
+        {{if .AtCamp}}<a href="/jeu/campement.html"><img src="/wiki-img/Installer_son_campement.gif" alt="" /><span>Entrer dans mon campement</span></a>{{end}}</div>
+        {{range .Traps}}<p class="m-sous">{{.}}</p>{{end}}
+    </section>
+</div>
+<div class="m-rang m-rang-2">
+    <section class="m-carte" aria-live="polite"><h2>Dernière action</h2><div id="m-resultat">{{template "m_resultat" .}}</div><ol id="m-journal"></ol></section>
+    <div id="m-suite">
+    {{if not .CanLevelUp}}<section class="m-carte"><h2>Objectifs <small><a href="/jeu/objectifs.html">détails</a></small></h2>
+        <ul class="m-objectifs">{{range .Objectives}}<li{{if .Done}} class="m-fait"{{end}}>{{if .Image}}<img src="{{.Image}}" alt="" />{{end}}<span>{{.Name}}<small>{{if .Done}}rempli{{else if .Possession}}à posséder{{else}}encore {{.Remaining}}{{end}}</small></span></li>{{end}}</ul>
+    </section>{{end}}
+    <section class="m-carte"><h2>Se nourrir</h2>
+        <form method="post" action="/jeu/se_nourrir.html" id="m-manger"><input type="hidden" name="_csrf" value="{{.CSRF}}" />
+            <div class="m-repas">
+                <label title="Faim +1, hygiène -1"><img src="/wiki-img/Coquillage.gif" alt="" /><span>Coquillages<small>{{(index .Food 0).Stock}}</small></span><input type="number" min="0" name="coquillages" data-stock="{{(index .Food 0).Stock}}" inputmode="numeric" /></label>
+                <label title="Faim +1, soif +1"><img src="/wiki-img/Fruits_et_légumes.gif" alt="" /><span>Fruits<small>{{(index .Food 1).Stock}}</small></span><input type="number" min="0" name="fruits" data-stock="{{(index .Food 1).Stock}}" inputmode="numeric" /></label>
+                <label title="Santé +1, faim +2, hygiène -1"><img src="/wiki-img/Poisson.gif" alt="" /><span>Poissons<small>{{(index .Food 2).Stock}}</small></span><input type="number" min="0" name="poissons" data-stock="{{(index .Food 2).Stock}}" inputmode="numeric" /></label>
+                <label title="Santé +2, faim +5, hygiène -2"><img src="/wiki-img/Viande.gif" alt="" /><span>Viande<small>{{(index .Food 3).Stock}}</small></span><input type="number" min="0" name="viandes" data-stock="{{(index .Food 3).Stock}}" inputmode="numeric" /></label>
+            </div>
+            <p class="m-boutons"><button type="button" id="m-conseil" class="m-second">Repas conseillé</button><button type="submit" class="r-bouton">Manger</button></p>
+        </form>
+    </section>
+    </div>
+</div>
+</div>
+<script src="/javascript/moderne.js?v=1"></script>
+{{end}}
+{{define "m_resultat"}}{{with .Gain}}<div class="m-gain">{{if .Image}}<img src="{{.Image}}" alt="" />{{end}}<b>+{{.Qty}}</b> {{.Name}}</div>{{end}}{{with .Flash}}<p{{if .Error}} class="m-erreur"{{end}}>{{range .Messages}}{{.}} {{end}}</p>{{end}}{{template "combat" .Combat}}{{range .Journal}}<p class="m-ligne">{{.}}</p>{{end}}{{if not .Gain}}{{if not .Flash}}{{if not .Journal}}<p class="m-sous">Choisissez une action, ou touchez une case voisine pour vous déplacer.</p>{{end}}{{end}}{{end}}{{end}}

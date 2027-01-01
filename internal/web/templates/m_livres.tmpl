@@ -1,0 +1,9 @@
+{{/* La bibliothèque de l'interface moderne : une étagère par série, les livres manquants en pâle. */}}
+{{define "page"}}
+<div class="m-biblio">
+    <h1>Bibliothèque <small><b>{{.BooksOwned}}</b> livres sur {{.BooksAll}}</small></h1>
+    {{template "flash" .Flash}}
+    <p class="m-sous">Les livres pâles vous manquent encore : on les trouve au hasard des déplacements sur l'île.</p>
+    <div class="m-etageres">{{range .Shelves}}<section><div class="m-livres">{{range .Books}}<span{{if not .Owned}} class="m-absent"{{end}} title="{{.Name}}{{if not .Owned}} (à trouver){{end}}"><img src="{{.Image}}" alt="{{.Name}}{{if not .Owned}} (à trouver){{end}}" />{{with .Num}}<small>{{.}}</small>{{end}}</span>{{end}}</div><h2>{{.Name}} <small>{{.Owned}}/{{len .Books}}</small></h2></section>{{end}}</div>
+</div>
+{{end}}

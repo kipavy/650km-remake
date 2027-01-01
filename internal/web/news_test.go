@@ -34,14 +34,14 @@ func TestNewsPage(t *testing.T) {
 			t.Errorf("accueil.html shows %q", bad)
 		}
 	}
-	if rec := e.ajaxGet(t, c, "/jeu/news-lue.jsp?id=19", map[string]string{"Sec-Fetch-Site": "cross-site"}); rec.Code != http.StatusForbidden {
+	if rec := e.ajaxGet(t, c, "/jeu/news-lue.jsp?id=20", map[string]string{"Sec-Fetch-Site": "cross-site"}); rec.Code != http.StatusForbidden {
 		t.Errorf("cross-site: %d", rec.Code)
 	}
-	e.ajaxGet(t, c, "/jeu/news-lue.jsp?id=199999", sameOrigin)
+	e.ajaxGet(t, c, "/jeu/news-lue.jsp?id=209999", sameOrigin)
 	if !badge() {
 		t.Error("an unknown news counts as read")
 	}
-	if rec := e.ajaxGet(t, c, "/jeu/news-lue.jsp?id=19", sameOrigin); rec.Code != http.StatusFound || rec.Header().Get("Location") != "/jeu/jouer.html" {
+	if rec := e.ajaxGet(t, c, "/jeu/news-lue.jsp?id=20", sameOrigin); rec.Code != http.StatusFound || rec.Header().Get("Location") != "/jeu/jouer.html" {
 		t.Errorf("read: %d %q", rec.Code, rec.Header().Get("Location"))
 	}
 	if badge() {

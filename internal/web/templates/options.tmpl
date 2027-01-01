@@ -20,6 +20,13 @@ function Pause() {
 </script>
 {{template "flash" .Flash}}
 
+{{/* remake : l'interface moderne, au choix (le rétro a aussi gardé son ancienne interface dans ses options, 31/12/2026) */}}<h2> Interface du jeu </h2>
+<div class="souligne"></div>
+<div class="r-interface">
+    <p>{{if .Options.Modern}}Vous jouez avec l'<b>interface moderne</b>.{{else}}Vous jouez avec l'<b>interface d'origine</b>, celle de 2009. L'interface moderne réunit le jeu sur une page et s'adapte au téléphone.{{end}}</p>
+    <a class="r-bouton" href="/jeu/options.html?action=moderne">{{if .Options.Modern}}Revenir à l'interface d'origine{{else}}Essayer l'interface moderne{{end}}</a>
+</div>
+
 <h2> Options graphiques </h2>
 <div class="souligne"></div>
 <div class="options">

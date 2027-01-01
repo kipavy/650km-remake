@@ -173,6 +173,10 @@ func (s *server) fabrication(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	d := fabricationData{pageBase: s.base(w, r, &st)}
+	if d.Options.Modern {
+		s.render(w, "fabrication", s.modernFab(r, d.pageBase, &st))
+		return
+	}
 	var cat *fabCat
 	for i := range fabCats {
 		d.Menu = append(d.Menu, invMenuEntry{ID: fabCats[i].ID, Label: fabCats[i].Label})

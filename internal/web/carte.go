@@ -13,7 +13,8 @@ import (
 type playerChrome struct {
 	Banner, Terrain string
 	Island          string
-	Cells           []miniCell // the 81 div.element of #carte, row by row
+	Gauges          []gaugeView // top bar of the modern interface
+	Cells           []miniCell  // the 81 div.element of #carte, row by row
 }
 
 // miniCell is one div.element of the mini-map. Class is "element", plus "<Île>-<Case>" once the cell is discovered
@@ -29,7 +30,7 @@ type miniCell struct {
 func (s *server) playerChrome(st *game.State) *playerChrome {
 	t, _ := game.PlayerTerrainAt(st, s.content, st.Pos)
 	is := s.content.Islands[st.Pos.Island]
-	pc := &playerChrome{Banner: imgURL(t.Banner), Terrain: t.Name, Island: is.Name}
+	pc := &playerChrome{Banner: imgURL(t.Banner), Terrain: t.Name, Island: is.Name, Gauges: gaugesOf(st)}
 	for row := 0; row < 9 && st.Ruin == nil; row++ { // no map in the ruins (wiki: Ruines, plan 4b)
 		for col := 0; col < 9; col++ {
 			p := game.Pos{Island: st.Pos.Island, Row: row, Col: col}

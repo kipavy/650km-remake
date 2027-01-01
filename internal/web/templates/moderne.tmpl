@@ -1,0 +1,74 @@
+{{/*
+  Gabarit de l'interface moderne (option « moderne » d'options.html), au choix à la place de layout_jeu.tmpl. L'idée vient de
+  l'interface 2027 du rétro (une page de jeu en cartes, utilisable au téléphone) ; le dessin, le code et les textes sont les
+  nôtres. Une page sans gabarit m_<page>.tmpl montre son contenu d'origine dans .m-vieux.
+*/}}<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>650km :: Perdu dans l'océan</title>
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={publicPath:"/ruffle/",autoplay:"on",unmuteOverlay:"hidden",splashScreen:false,contextMenu:"off",letterbox:"on",warnOnUnsupportedContent:false,showSwfDownload:false};</script>
+    <link rel="stylesheet" href="/media/7/css/style.css?v=2" />
+    <link rel="stylesheet" href="/media/7/css/carac/carac.css?v=1" />
+    <link rel="stylesheet" href="/media/7/css/nourrir/nourrir.css?v=1" />
+    <link rel="stylesheet" href="/media/7/css/deplacement/deplacement.css?v=1" />
+    <link rel="stylesheet" href="/media/7/css/carte/carte.css?v=2" />
+    <link rel="stylesheet" href="/media/7/css/equipement/equipement.css?v=1" />
+    <link rel="stylesheet" href="/media/7/css/remake.css?v=2" />
+    <link rel="stylesheet" href="/media/7/css/moderne.css?v=1" />
+    <script src="/javascript/infobulle.js"></script>
+    <script src="/javascript/mootools.js"></script>
+    {{if .Monde.B.InRuin}}<script src="/javascript/ajax.js?v=3"></script>{{end}}
+    <script src="/javascript/divers.js?v=1"></script>
+    {{if .Monde.B.InRuin}}<script src="/javascript/ruines.js?v=1"></script>{{end}}
+    {{if .Options.NoBulles}}<script>function affiche(){return false;}</script>{{end}}
+</head>
+<body class="m-corps">
+<div id="bulle"></div><div id="bulle-image"></div>
+<header class="m-barre">
+    <button type="button" class="m-menu-bouton" id="m-ouvrir" aria-controls="m-nav" aria-expanded="false">☰<span class="m-sr"> Menu</span></button>
+    <a class="m-marque" href="/jeu/jouer.html">650km</a>
+    <div class="m-jauges" id="m-jauges">{{with .Player}}{{range .Gauges}}<span class="m-mini m-{{.Level}}" title="{{.Name}} : {{.Value}} %"><em aria-hidden="true">{{.Icon}}</em><b>{{.Value}}</b><u style="width:{{.Value}}%"></u></span>{{end}}{{end}}</div>
+    <span class="m-heure">{{printf "%02d:%02d" .Heure .Mn}}</span>
+    <nav class="m-haut"><a href="/jeu/accueil.html">News{{if .NewsNew}} <span class="r-pastille">1</span>{{end}}</a><a href="/jeu/options.html">Options</a><a href="/jeu/profil.html">Profil</a><a href="/j_acegi_logout">Quitter</a></nav>
+</header>
+<div class="m-cadre">
+    <nav class="m-nav" id="m-nav" aria-label="Menu du jeu">
+        <p>L'île</p>
+        <a href="/jeu/jouer.html" data-p="jouer">Jouer</a><a href="/jeu/carte.html" data-p="carte">Carte</a><a href="/jeu/campement.html" data-p="campement">Campement</a><a href="/jeu/objectifs.html" data-p="objectifs">Objectifs</a><a href="/jeu/aptitudes.html" data-p="aptitudes">Aptitudes</a><a href="/jeu/presence.html" data-p="presence">Montagne</a>
+        <p>Mon sac</p>
+        <a href="/jeu/inventaire.html" data-p="inventaire">Ressources</a><a href="/jeu/fabrication.html" data-p="fabrication">Fabrication</a><a href="/jeu/equipement.html" data-p="equipement">Équipement</a><a href="/jeu/livres.html" data-p="livres">Bibliothèque</a><a href="/jeu/artefacts.html" data-p="artefacts">Artefacts</a><a href="/jeu/bidouilles.html" data-p="bidouilles">Bidouilles</a><a href="/jeu/outils.html" data-p="outils">Chasse et pêche</a><a href="/jeu/objets_quete.html" data-p="objets_quete">Objets de quête</a>
+        <p>Survivants</p>
+        <a href="/jeu/amis.html" data-p="amis">Amis</a><a href="/jeu/chat.html" data-p="chat">Chat{{if .ChatUnread}} <span class="r-pastille">{{.ChatUnread}}</span>{{end}}</a><a href="/jeu/messagerie.html" data-p="messagerie">Courrier du jeu</a><a href="/jeu/trocs.html" data-p="trocs">Trocs</a><a href="/jeu/parrainage.html" data-p="parrainage">Parrainage</a>
+        <p>Et aussi</p>
+        <a href="/jeu/extras.html" data-p="extras">Mini-jeux</a><a href="/jeu/boutique.html" data-p="boutique">Boutique</a><a href="/jeu/haka.html" data-p="haka">Pirogue de Haka</a><a href="/jeu/devotions.html" data-p="devotions">Dévotions</a><a href="/jeu/goodies.html" data-p="goodies">Fonds d'écran</a>
+        <div class="m-petit"><a href="/jeu/accueil.html">News{{if .NewsNew}} <span class="r-pastille">1</span>{{end}}</a><a href="/jeu/options.html" data-p="options">Options</a><a href="/jeu/profil.html" data-p="profil">Profil</a><a href="/j_acegi_logout">Déconnexion</a></div>
+        {{if .IsAdmin}}<a href="/admin/">Admin</a>{{end}}
+    </nav>
+    <main class="m-page">
+        {{if and .Player .Player.Banner}}<div class="m-banniere" id="m-banniere"><img src="{{.Player.Banner}}" alt="{{.Player.Terrain}}" /></div>{{end}}
+        {{template "page" .}}
+        <footer class="m-pied"><a href="/public/reglement.html">Conditions d'utilisation</a> · <a href="/public/confidentialite.html">Confidentialité</a> · <a href="/jeu/options.html">Revenir à l'interface d'origine</a></footer>
+    </main>
+</div>
+<nav class="m-pouce" aria-label="Raccourcis"><a href="/jeu/jouer.html" data-p="jouer">Jouer</a><a href="/jeu/inventaire.html" data-p="inventaire">Sac</a><a href="/jeu/fabrication.html" data-p="fabrication">Fabriquer</a><a href="/jeu/campement.html" data-p="campement">Camp</a><a href="/jeu/chat.html" data-p="chat">Chat{{if .ChatUnread}} <span class="r-pastille">{{.ChatUnread}}</span>{{end}}</a></nav>
+<script>
+(function () {
+    var p = (location.pathname.match(/\/jeu\/([a-z_]+)\.html/) || [])[1], n = document.getElementById('m-nav'), b = document.getElementById('m-ouvrir');
+    document.querySelectorAll('[data-p="' + p + '"]').forEach(function (a) { a.className = 'm-ici'; a.setAttribute('aria-current', 'page'); });
+    fetch('/jeu/presence.html?action=etat', { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (r) {
+        if (r && r.aRecuperer) { var s = document.createElement('span'); s.className = 'r-pastille'; s.textContent = '!'; s.title = 'Votre case du jour vous attend'; document.querySelector('[data-p="presence"]').appendChild(s); }
+    }).catch(function () {});
+    document.querySelectorAll('.m-vieux .inventaire-element-gauche, .m-vieux .inventaire-element-droit').forEach(function (e) { // le nom, que l'origine ne montre qu'au survol
+        var i = e.querySelector('img[alt]'), t = e.querySelector('.inventaire-element-texte'), n = document.createElement('b');
+        if (i && t) { n.className = 'm-nom'; n.textContent = i.alt; t.insertBefore(n, t.firstChild); }
+    });
+    b.addEventListener('click', function () { var o = document.body.classList.toggle('m-ouvert'); b.setAttribute('aria-expanded', o); });
+    document.querySelector('.m-cadre').addEventListener('click', function (e) { if (!n.contains(e.target)) { document.body.classList.remove('m-ouvert'); b.setAttribute('aria-expanded', false); } });
+})();
+</script>
+</body>
+</html>
+{{define "flash"}}{{with .}}<div id="message" class="m-message">{{if .Error}}<div id="message-erreur">{{range .Messages}}{{.}} {{end}}</div>{{else}}<div id="message-information">{{range .Messages}}<b>{{.}}</b><br />{{end}}</div>{{end}}</div>{{end}}{{end}}
